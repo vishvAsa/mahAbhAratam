@@ -29,6 +29,12 @@ title = "04 सन्नियम्येन्द्रियग्राम�
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्दिरियक् कूट्टत्तै नऩ्ऱाग अडक्कि, ऎप्पॊऴुदुम् पिरियमाऩदु, पिरियमऱ्ऱदु अडैयुङ्गाल् सममाऩ पुत्तियुडऩ् इरुप्पवर्गळ् ऎवर्गळो अवर्गळ् ऎल्ला पूदङ्गळुक्कुम् नऩ्मै सॆय्वदिल् ईडु पाडु उडैय ऎऩ्ऩै अडैगिऱार्गळ्।
+
+</details>
+
 </details>
 
   
@@ -39,7 +45,7 @@ title = "04 सन्नियम्येन्द्रियग्राम�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As regards them it needs no saying that they attain Me, for it has been said, '…but the man of Knowledge is the very Self. (This is) My opinion' (7.18). It is certainly not proper to speak of being or not being the best among the yogis with regard to those who have attained identity with the Lord.
+As regards them it needs no saying that they attain Me, for it has been said, '…but the man of Knowledge is the very Self. (This is) My opinion' (7.18).
 
 </details>
 
@@ -51,7 +57,13 @@ As regards them it needs no saying that they attain Me, for it has been said, '�
 
 <details><summary>आनन्दगिरिः</summary>
 
-क्रम् अपरम्परापेक्षयोर् असंभवं विवक्षित्वाह -- **ते य इति।** सर्वेभ्यो भूतेभ्यो हिते रताः सर्वेभ्यो भूतेभ्यो हितम् एव चिन्तयन्तस्तदेवाचरन्ति। ज्ञानवतां यथाज्ञानं भगवत्-प्राप्तेर् अर्थ-सिद्धत्वाद् अनुवाद-मात्रमित्याह -- **नत्विति।** ज्ञानिनो भगवत्-प्राप्तिः सिद्धैवेत्यत्र प्रमाणम् आह -- **ज्ञानी,**त्विति।
+क्रम् अपरम्परापेक्षयोर् असंभवं विवक्षित्वाह -- **ते य इति।** सर्वेभ्यो भूतेभ्यो हिते रताः सर्वेभ्यो भूतेभ्यो हितम् एव चिन्तयन्तस्तदेवाचरन्ति। ज्ञानवतां यथाज्ञानं भगवत्-प्राप्तेर् अर्थ-सिद्धत्वाद् अनुवाद-मात्रमित्याह -- **नत्विति।** ज्ञानिनो भगवत्-प्राप्तिः सिद्धैवेत्यत्र प्रमाणम् आह -- **ज्ञानी,**त्विति। **ज्ञानवतां भगवत्-प्राप्तौ त एव युक्ततमा वक्तव्याः कथं सगुणब्रह्मोपासकान्युक्ततमानुक्तवान् असीत्याशङ्क्याह --** नहीति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवर्गळ् ऎऩ्ऩै वन्दु अडैगिऱार्गळ् ऎऩ्बदैक् कूऱवुम् वेण्डुमो?
 
 </details>
 
@@ -65,7 +77,7 @@ As regards them it needs no saying that they attain Me, for it has been said, '�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But,
+It is certainly not proper to speak of being or not being the best among the yogis with regard to those who have attained identity with the Lord. But,
 
 </details>
 
@@ -77,9 +89,11 @@ But,
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-**ज्ञानवतां भगवत्-प्राप्तौ त एव युक्ततमा वक्तव्याः कथं सगुणब्रह्मोपासकान्युक्ततमानुक्तवान् असीत्याशङ्क्याह --** नहीति।
+(ञाऩियाऩवऩ् ऎऩदु आत्मावे ऎऩ्बदु ऎऩ् अबिप्पिरायम्) ऎऩ्ऱु कूऱप्पट्टदु। पगवत् स्वरूबमागवे उळ्ळवर्गळै मेलाऩ योगत्तुडऩ् कूडियवर्गळ्। मेलाऩ योगत्तै अडैयादवर्गळ् ऎऩ्ऱु कूऱमुडियादु।
+
+आऩाल्
 
 </details>
 

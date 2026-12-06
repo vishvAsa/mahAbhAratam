@@ -23,7 +23,13 @@ title = "12 ये चैव"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.12॥ चिद्-आनन्दयोर् अभिव्यञ्जकानां भावानाम् ईश्वरात्मत्वाभिधानादन्येषामतद्-आत्मत्व-प्राप्ताव् उक्तं **कि़ञ्चेति।** प्राणिनां त्रैविध्ये हेतुं दर्शयन्वाक्यार्थम् आह **ये केचिद् इति।**
+॥7.12॥ चिद्-आनन्दयोर् अभिव्यञ्जकानां भावानाम् ईश्वरात्मत्वाभिधानादन्येषामतद्-आत्मत्व-प्राप्ताव् उक्तं **किञ्चेति।** प्राणिनां त्रैविध्ये हेतुं दर्शयन्वाक्यार्थम् आह **ये केचिद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवै सात्वीगमो अवै सत्वगुणत्तिऩालुण्डाऩ पावबदार्त्तङ्गळ्। राजसम् ऎऩ्बदु रजोगुणत्तिऩाल् आऩदु। तामसम् ऎऩ्बदु तमोगुणत्तिऩालाऩदु। इन्द ऎल्लाप् पिराणिगळुम् तऩ्ऩुडैय कर्माऩुसारत्तिऩ्बडि ऎन्द ऎन्द पावबदार्त्तमाग उण्डागिऩ्ऱवो अवैगळ् ऎल्लाम् ऎऩ्ऩिडत् तिलिरुन्दे उण्डागिऩ्ऱऩ ऎऩ्ऱु इव्वाऱु अऱिन्दुगॊळ्।
 
 </details>
 
@@ -37,19 +43,19 @@ title = "12 ये चैव"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Although they originate from Me, still, tu, however; aham, I; am na tesu, not in them-I am not subject to them, not under their control, as are the transmigrating bengs. Te, they, again; mayi, are in Me, subject to Me, under My control. \[For sattva, rajas, and tamas see note under 2.45 as also Chapters 14, 17 and 18.-Tr.\] 'The world does not know Me, the supreme Lord, even though I am of this kind, and am eternal, pure, intelligent and free by nature, \[See note on p.4.-Tr.\] the Self of all beings, free from all alities, the cause of burning away the seed of the evil of transmigration!'-in this way the Lord expresses regret.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-यद्यपि वे मुझसे उत्पन्न होते हैं तथापि मैं उनमें नहीं हूँ अर्थात् संसारी मनुष्योंकी भाँति मैं उनके वशमें नहीं हूँ परंतु वे मुझमें हैं यानी मेरे वशमें हैं मेरे अधीन हैं।
+Although they originate from Me, still, tu, however; aham, I; am na tesu, not in them-I am not subject to them, not under their control, as are the transmigrating bengs.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तर्हि पितुर् इव पुत्राधीनत्वं त्वत्तो जायमानात् तद् अधीनत्वं तवापि स्याद् इति विक्रियावत्त्व-दूष्यत्व-प्रसक्तिर् इत्य् आशङ्क्याह **यद्य् अपीति।** मम परमार्थत्वात्तेषां कल्पितत्वान्न तद् गुण-दोषौ मयि स्याताम् इत्यर्थः।
+तर्हि पितुर् इव पुत्राधीनत्वं त्वत्तो जायमानात् तद् अधीनत्वं तवापि स्याद् इति विक्रियावत्त्व-दूष्यत्व-प्रसक्तिर् इत्य् आशङ्क्याह **यद्य् अपीति।** मम परमार्थत्वात्तेषां कल्पितत्वान्न तद् गुण-दोषौ मयि स्याताम् इत्यर्थः। तेषामपि तद्वद् एव स्व-तन्त्रता-संभवात् किम् इति कल्पितत्वमित्याशङ्क्याह **ते पुनर् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवैगळ् ऎऩ्ऩिडत्तिलिरुन्दु उण्डाऩालुम् संसारिगळैप् पोल् नाऩ् अवैगळिऩ् वसमावदिल्लै। आऩाल् अवैगळ् ऎऩदु वसत्तिल् इरुक्किऩ्ऱऩ।
 
 </details>
 
@@ -61,9 +67,27 @@ Although they originate from Me, still, tu, however; aham, I; am na tesu, not in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Te, they, again; mayi, are in Me, subject to Me, under My control. \[For sattva, rajas, and tamas see note under 2.45 as also Chapters 14, 17 and 18.-Tr.\] 'The world does not know Me, the supreme Lord, even though I am of this kind, and am eternal, pure, intelligent and free by nature, \[See note on p.4.-Tr.\] the Self of all beings, free from all alities, the cause of burning away the seed of the evil of transmigration!'-in this way the Lord expresses regret.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यद्यपि वे मुझसे उत्पन्न होते हैं तथापि मैं उनमें नहीं हूँ अर्थात् संसारी मनुष्योंकी भाँति मैं उनके वशमें नहीं हूँ परंतु वे मुझमें हैं यानी मेरे वशमें हैं मेरे अधीन हैं।
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-तेषामपि तद्वद् एव स्व-तन्त्रता-संभवात् किम् इति कल्पितत्वमित्याशङ्क्याह **ते पुनर् इति।**
+त्रिविधानां भावानां न स्वातन्त्र्यम् ईश्वर-कार्यत्वेन तद् अधीनत्वात् तथा न कल्पितस्याधिष्ठान-सत्ता-प्रतीतिभ्याम् एव तद्वत्त्वात् तन्-मात्रत्व-सिद्धिर् इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नित्य सुत्त पुत्त मुक्त स्वरूबमायुम्, ऎल्ला पूदङ्गळुक्कुम् आत्मावायुम्, निर्गुणमायुम्, संसार रूब तोषत्तिऩ् कारणत्तै निर्मूलमाक्कुवदऱ्कु कारणमाय् उळ्ळ परमेच्वरऩागिय ऎऩ्ऩै इन्द जगत्ताऩदु अऱिगिऱदिल्लै। आगैयाल् श्रीबगवाऩ् इरक्कप्पट्टु उबदेसिक्किऱार्। ऎदऩाल् अन्द जगत्तिऱ्कु अक्ञाऩम् एऱ्पट्टदु ? ऎऩ्ऱु-
 
 </details>
 
@@ -77,12 +101,6 @@ Although they originate from Me, still, tu, however; aham, I; am na tesu, not in
 <details><summary>गम्भीरानन्दः</summary>
 
 And what is the source of that ignorance in the world; That is being stated:
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-त्रिविधानां भावानां न स्वातन्त्र्यम् ईश्वर-कार्यत्वेन तद् अधीनत्वात् तथा न कल्पितस्याधिष्ठान-सत्ता-प्रतीतिभ्याम् एव तद्वत्त्वात् तन्-मात्रत्व-सिद्धिर् इत्यर्थः।
 
 </details>
 

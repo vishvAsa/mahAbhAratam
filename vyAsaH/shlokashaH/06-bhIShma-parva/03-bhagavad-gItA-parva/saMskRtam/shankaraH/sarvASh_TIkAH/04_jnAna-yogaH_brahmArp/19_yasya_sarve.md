@@ -17,13 +17,19 @@ title = "19 यस्य सर्वे"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.19॥
+॥4.19॥ उपर्युक्त कर्ममें अकर्म और अकर्ममें कर्मदर्शनकी स्तुति करते हैं जिनका प्रारम्भ किया जाता है उनका नाम समारम्भ है इस व्युत्पत्तिसे सम्पूर्ण कर्मोंका नाम समारम्भ है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.19॥
+॥4.19॥ कर्मण्य-कर्म-दर्शनं पूर्वोक्तं स्तोतुम् उत्तर-श्लोकं प्रस्तौति **तद् एतद् इति।** यथोक्त-दर्शित्वं पूर्वोक्त-दर्शन-संपन्नत्वम्। समारम्भ-शब्दस्य कर्म-विषयत्वं न रूढ्या किंतु व्युत्पत्त्येत्याह **समारभ्यन्त इतीति।** काम-संकल्प-वर्जितत्वे कथं कर्मणामनुष्ठानमित्याशङ्क्याह **मुधैवेति।** उद्देश-फलाभावे तेषामनुष्ठानं यादृच्छिकं स्याद् इत्य् आशङ्क्य प्रवृत्तेन निवृत्तेन वा तेषामनुष्ठानं यादृच्छिकं स्याद् इति विकल्प्य क्रमेण निरस्यति **प्रवृत्तेनेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु उळ्ळ यदार्त्त तर्सिगळ् (कर्म, अगर्मत्तिऩ् तत्तु वत्तै उळ्ळबडि अऱिन्दवर्गळ्) सॆय्युम् ऎल्ला कर्मङ्गळुम् कामऩैगळ् अऱ्ऱु, अदऱ्कु कारणमाऩ सङ्गल्बङ्गळ् अऱ्ऱु आऩन्द माग पऱ्ऱु अऱ्ऱु सेष्टा मात्तिरमाग अऩुष्ट्टिक्किऱार्गळ्। पिरवि रुत्ति मार्क्कत्तिल् सॆयल्बट्टाल् अदु उलगोरै नल्वऴिप्पडुत्तु वदऱ्काग निविर्त्ति मार्क्कत्तिल् जीविप्पदऱ्काग मट्टुमे।
 
 </details>
 
@@ -38,19 +44,19 @@ title = "19 यस्य सर्वे"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Finding inaction etc. in action etc. is jnana, wisdom; that itself is agnih, fire. He whose actions, karma, described as good and bad, have been dagdhani, burnt away by that fire of wisdom, is jnana-agni-dagdha-karma. However, one who is a perceiver of 'inaction' etc. \[Perceiver of inaction etc.: He who knows the truth about action and inaction as explained before.-Tr.\] is free from actions owing to the very fact of his seeing 'inaction' etc. He is a monk, who acts merely for the purpose of maintaining the body.
+Finding inaction etc. in action etc. is jnana, wisdom; that itself is agnih, fire. He whose actions, karma, described as good and bad, have been dagdhani, burnt away by that fire of wisdom, is jnana-agni-dagdha-karma.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उपर्युक्त कर्ममें अकर्म और अकर्ममें कर्मदर्शनकी स्तुति करते हैं जिनका प्रारम्भ किया जाता है उनका नाम समारम्भ है इस व्युत्पत्तिसे सम्पूर्ण कर्मोंका नाम समारम्भ है।
+उपर्युक्त प्रकारसे कर्ममें अकर्म और अकर्ममें कर्म देखनेवाले जिस पुरुषके समस्त समारम्भ ( कर्म ) कामनासे और कामनाके कारणरूप संकल्पोंसे भी रहित हो जाते हैं अर्थात् जिसके द्वारा बिना ही किसी अपने प्रयोजनके यदि वह प्रवृत्तिमार्गवाला है तो लोकसंग्रहके लिये और निवृत्तिमार्गवाला है तो जीवनयात्रानिर्वाहके लिये केवल चेष्टामात्र ही क्रिया होती है तथा कर्ममें अकर्म और अकर्ममें कर्मदर्शनरूप ज्ञानाग्निसे जिसके पुण्यपापरूप सम्पूर्ण कर्म दग्ध हो गये हैं ऐसे ज्ञानाग्निदग्धकर्मा पुरुषको ब्रह्मवेत्ताजन वास्तवमें पण्डित कहते हैं।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-कर्मण्य-कर्म-दर्शनं पूर्वोक्तं स्तोतुम् उत्तर-श्लोकं प्रस्तौति **तद् एतद् इति।** यथोक्त-दर्शित्वं पूर्वोक्त-दर्शन-संपन्नत्वम्।
+अव्वाऱेगर्मत्तिल् अगर्मत्तैयुम्, अगर्मत्तिल् कर्मत्तै युम् पार्त्तलागिय कर्मदर्सऩरूब ञाऩाक्किऩियाल् पुण्य, पाबङ्गळागिय ऎल्ला कर्मङ्गळुम् ऎरिन्दुविडुम्। इव्वाऱु ञाऩत्तिऩाल् तगिक्कप्पट्ट कर्मत्तै उडैय पुरुषर्गळै उण्मैयाऩ पण्डि तर्गळ् ऎऩ्ऱु पिरह्मत्तै अऱिन्दवर्गळ् कूऱुवार्गळ्।
 
 </details>
 
@@ -64,13 +70,19 @@ Finding inaction etc. in action etc. is jnana, wisdom; that itself is agnih, fir
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Being so, he does not engage in actions although he might have done so before the dawn of discrimination.
+However, one who is a perceiver of 'inaction' etc. \[Perceiver of inaction etc.: He who knows the truth about action and inaction as explained before.-Tr.\] is free from actions owing to the very fact of his seeing 'inaction' etc. He is a monk, who acts merely for the purpose of maintaining the body.
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-समारम्भ-शब्दस्य कर्म-विषयत्वं न रूढ्या किंतु व्युत्पत्त्येत्याह **समारभ्यन्त इतीति।** काम-संकल्प-वर्जितत्वे कथं कर्मणामनुष्ठानमित्याशङ्क्याह **मुधैवेति।**
+जो कर्ममें अकर्म और अकर्ममें कर्म देखनेवाला है वह यदि विवेक होनेसे पूर्व कर्मोंमें लगा हो तो भी कर्ममें अकर्म और अकर्ममें कर्मका ज्ञान हो जानेसे केवल जीवननिर्वाहमात्रके लिये चेष्टा करता हुआ कर्मरहित संन्यासी ही हो जाता है फिर उसकी कर्मोंमें प्रवृत्ति नहीं होती।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् कर्मत्तिल् अगर्मत्तैयुम्, अगर्मत्तिल् कर्मत्तैयुम् काण्गिऱाऩो अन्द अगर्म तर्सी इन्द (कर्म अगर्मत्तिल्) विवेगम् एऱ्पडुवदऱ्कु मुऩ् कर्मत्तिल् पिरविरुत्तिरुन्दालुम् अगर्मादि तर्सऩत्ताल् अन्द निष्कर्म सन्नियासि जीवऩत् तिऱ्काग उळ्ळ सॆयल्गळ् उडैयवऩाय् कर्मत्तै मेऱ्कॊळ्ळुवदिल्लै।
 
 </details>
 
@@ -83,20 +95,20 @@ Being so, he does not engage in actions although he might have done so before th
 
 <details><summary>गम्भीरानन्दः</summary>
 
-He again who, having been engaged in actions under the influence of past tendencies, later on becomes endowed with the fullest Self-knowledge, he surely renounces (all) \[Ast. adds this word sarva, all.-Tr.\] actions along with their accessories as he does nnot find any purpose in activity. For some reason, if it becomes impossible to renounce actions and he, for the sake of preventing people from going astray, even remains engaged as before in actions-without attachment to those actions and their results because of the absence of any selfish purpose-, still he surely does nothing at all! His actions verily become 'inaction' because of having been burnt away by the fire of wisdom.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-उपर्युक्त प्रकारसे कर्ममें अकर्म और अकर्ममें कर्म देखनेवाले जिस पुरुषके समस्त समारम्भ ( कर्म ) कामनासे और कामनाके कारणरूप संकल्पोंसे भी रहित हो जाते हैं अर्थात् जिसके द्वारा बिना ही किसी अपने प्रयोजनके यदि वह प्रवृत्तिमार्गवाला है तो लोकसंग्रहके लिये और निवृत्तिमार्गवाला है तो जीवनयात्रानिर्वाहके लिये केवल चेष्टामात्र ही क्रिया होती है तथा कर्ममें अकर्म और अकर्ममें कर्मदर्शनरूप ज्ञानाग्निसे जिसके पुण्यपापरूप सम्पूर्ण कर्म दग्ध हो गये हैं ऐसे ज्ञानाग्निदग्धकर्मा पुरुषको ब्रह्मवेत्ताजन वास्तवमें पण्डित कहते हैं। जो कर्ममें अकर्म और अकर्ममें कर्म देखनेवाला है वह यदि विवेक होनेसे पूर्व कर्मोंमें लगा हो तो भी कर्ममें अकर्म और अकर्ममें कर्मका ज्ञान हो जानेसे केवल जीवननिर्वाहमात्रके लिये चेष्टा करता हुआ कर्मरहित संन्यासी ही हो जाता है फिर उसकी कर्मोंमें प्रवृत्ति नहीं होती। अर्थात् जो पहले कर्म करनेवाला हो और पीछे जिसको आत्माका सम्यक् ज्ञान हुआ हो ऐसा पुरुष कर्मोंमें कोई प्रयोजन न देखकर साधनोंसहित कर्मोंका त्याग कर ही देता है।
+Being so, he does not engage in actions although he might have done so before the dawn of discrimination. He again who, having been engaged in actions under the influence of past tendencies, later on becomes endowed with the fullest Self-knowledge, he surely renounces (all) \[Ast. adds this word sarva, all.-Tr.\] actions along with their accessories as he does nnot find any purpose in activity.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-उद्देश-फलाभावे तेषामनुष्ठानं यादृच्छिकं स्याद् इत्य् आशङ्क्य प्रवृत्तेन निवृत्तेन वा तेषामनुष्ठानं यादृच्छिकं स्याद् इति विकल्प्य क्रमेण निरस्यति **प्रवृत्तेनेत्यादिना।** ज्ञानाग्नीत्यादि विभजते **कर्मादाविति** यथोक्त-ज्ञानं योग्यम् एव दहति नायोग्यम्  
+ज्ञानाग्नीत्यादि विभजते **कर्मादाविति** यथोक्त-ज्ञानं योग्यम् एव दहति नायोग्यम्  
 इति विवक्षितत्वात्तस्मिन्नग्निपदम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् पिरारप्त वसत्ताल् कर्मङ्गळ् सॆय्दु कॊण्डि रुप्पदिऩ् पिऱ्कालत्तिल् उण्डाऩ आत्म साक्षात्कारम् उण्डा कलाम्। अन्द आत्म तर्सी कर्मङ्गळिल् पिरयोजऩम् इल्लै ऎऩ्ऱु अऱिन्दु कर्मम् अदऱ्कुत् तेवैयाऩ सादऩङ्गळ् ऎल्लावऱ्ऱैयुम् विट्टु विडुगिऱाऩ्।
 
 </details>
 
@@ -112,19 +124,27 @@ He again who, having been engaged in actions under the influence of past tendenc
 
 <details><summary>गम्भीरानन्दः</summary>
 
-By way of pointing out this idea, the Lord says:
+For some reason, if it becomes impossible to renounce actions and he, for the sake of preventing people from going astray, even remains engaged as before in actions-without attachment to those actions and their results because of the absence of any selfish purpose-, still he surely does nothing at all! His actions verily become 'inaction' because of having been burnt away by the fire of wisdom. By way of pointing out this idea, the Lord says:
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-परंतु किसी कारणसे कर्मोंका त्याग करना असम्भव होनेपर कोई ऐसा पुरुष यदि कर्मोंमें और उनके फलमें आसक्तिरहित होकर केवल लोकसंग्रहके लिये पहलेके सदृश कर्म करता रहता है तो भी निजका प्रयोजन न रहनेके कारण ( वास्तवमें ) वह कुछ भी नहीं करता।
+अर्थात् जो पहले कर्म करनेवाला हो और पीछे जिसको आत्माका सम्यक् ज्ञान हुआ हो ऐसा पुरुष कर्मोंमें कोई प्रयोजन न देखकर साधनोंसहित कर्मोंका त्याग कर ही देता है। परंतु किसी कारणसे कर्मोंका त्याग करना असम्भव होनेपर कोई ऐसा पुरुष यदि कर्मोंमें और उनके फलमें आसक्तिरहित होकर केवल लोकसंग्रहके लिये पहलेके सदृश कर्म करता रहता है तो भी निजका प्रयोजन न रहनेके कारण ( वास्तवमें ) वह कुछ भी नहीं करता।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 यथोक्त-विज्ञान-विरहिणाम् अपि वैशेषिकादीनां पण्डितत्व-प्रसिद्धिम् आशङ्क्य तेषां पण्डिताभासत्वं विवक्षित्वा विशिनष्टि **परमार्थत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एदावदु ऒरु कारणत्तिऩाल् कर्मबरित्यागम् एऱ्पडाद पॊऴु तु, कर्मत्तिलो अदऩ् पलत्तिलो अवऩुक्कु आसक्ति इल्लाददिऩाल् तऩक्कु पिरयोजऩम् इल्लादबोदुम् उलग नऩ्मैक्काग मुऩ्बोल् कर्मत्तिल् पिरविरुत्तिरुन्दालुम् अवऩ् कॊञ्जमुम् कर्मम् सॆय्दवऩ् आगमाट्टाऩ्।
+
+ञाऩाक्किऩियाल् तहिक्कप्पट्ट कारणत्तिऩाल् कर्ममाऩदु अगर्ममागिऱदु ऎऩ्ऱइन्द अर्त्तत्तैक् काण्बिप्पदिल् इच्चै उडैयवरागि काण्बिक्किऱार्-
 
 </details>
 

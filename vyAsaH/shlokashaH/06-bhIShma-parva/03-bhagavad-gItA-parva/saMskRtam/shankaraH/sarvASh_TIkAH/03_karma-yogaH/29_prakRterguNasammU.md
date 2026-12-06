@@ -10,7 +10,7 @@ title = "29 प्रकृतेर्गुणसम्मूढाः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.29 Those again, guna-sammudhah, who are wholly deluded by the gunas; prakrteh, of Nature; sajjante, become attached; guna karmasu, to the activities of the gunas, thining, 'We do actions for results.' Krtsna-vit, the knower of the All, one who is himself a knower of the Self; na vicalayet, should not disturb; tan, those who are attached to actions; (who are) mandan, of dull intellect; akrtsnavidah, who do not know the All, who are all attention on the results of actions. Unsetting of beliefs is itself the disturbance.
+3.29 Those again, guna-sammudhah, who are wholly deluded by the gunas; prakrteh, of Nature; sajjante, become attached; guna karmasu, to the activities of the gunas, thining, 'We do actions for results.' Krtsna-vit, the knower of the All, one who is himself a knower of the Self; na vicalayet, should not disturb; tan, those who are attached to actions; (who are) mandan, of dull intellect; akrtsnavidah, who do not know the All, who are all attention on the results of actions.
 
 </details>
 
@@ -26,6 +26,12 @@ title = "29 प्रकृतेर्गुणसम्मूढाः"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरक्रुदियिऩ् कुणङ्गळाल् नऩ्ऱाग मोहमडैन्दवर्गळ् पलत्तिऩ् पॊरुट्टु नाङ्गळ् कर्मङ्गळ् सॆय्गिऩ्ऱोम् ऎऩ्ऱु इव्वाऱु कुणगर्मङ्गळिल् पऱ्ऱुडैयवर्गळागिऱार्गळ्। अन्द कर् मत्तिल् पऱ्ऱुडैय मुऴुमैयै (पूर्णत्तै) अऱियाद कर्म पलत्तिल् मात्तिरम् इच्चै उडैय मन्द पिरक्ञै (पुत्ति) उडैयवर्गळै, ऎल्लावऱ्ऱैयुम् (पूर्णत्तै) अऱिन्दवर्गळागिय आत्मवित् पेदलिक्कच् चॆय्यलागादु। (कलङ्गच् चॆय्यलागादु)
+
+</details>
+
 </details>
 
   
@@ -35,7 +41,7 @@ title = "29 प्रकृतेर्गुणसम्मूढाः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That he should not do. This is the idea.
+Unsetting of beliefs is itself the disturbance. That he should not do. This is the idea.
 
 </details>
 
@@ -48,6 +54,12 @@ That he should not do. This is the idea.
 <details><summary>आनन्दगिरिः</summary>
 
 प्रकृतेर् उक्त-गुणैर्देहादिभिर् विकारैः संमूढास्तानेवात्मत्वेन मन्यमाना ये ते गुणानां तेषामेव देहादीनां कर्मसु व्यापारेषु सज्जन्ते सक्तिं दृढतरामात्मीयबुद्धिं कुर्वन्तीत्याह **प्रकृतेर् इत्य्-आदिना।** तेषामनात्म-विदां स्वयम् आत्मविद् बुद्धि-भेदं नापादयेद् इत्य् आह **तानित्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पुत्तियै पेदलिक्कच् चॆय्वदे कलङ्गुम्बडि सॆय्दल् अव्वाऱु सॆय्यक्कूडादु ऎऩ्बदे इदऩ् पॊरुळ्।
 
 </details>
 
@@ -67,6 +79,12 @@ Again, in what manner should duties be under-taken by a seeker after Liberation 
 <details><summary>हरिकृष्णदासः</summary>
 
 अभिप्राय यह कि बुद्धिभेद करना ही उनको चलायमान करना है सो न करे।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् कर्मत्तिल् अदिगारमुडैय अक्ञाऩियागिय मुमुक्षु ऎव्वाऱु कर्मम् सॆय्यवेण्डुम्? ऎऩ्ऱु कूऱुगिऱार्।
 
 </details>
 

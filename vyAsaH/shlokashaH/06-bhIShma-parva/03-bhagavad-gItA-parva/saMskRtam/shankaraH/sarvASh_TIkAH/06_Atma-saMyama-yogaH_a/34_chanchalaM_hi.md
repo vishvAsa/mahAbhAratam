@@ -11,7 +11,7 @@ title = "34 चञ्चलं हि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.34 Hi, for, O Krsna-the word krsna is derived from the root krs \[Another derivative meaning may be-'the capacity to draw towards Himself all glorious things of this and the other world'.\], in the sense of 'uprooting'; He is Krsna because He uproots the defects such as sin etc. of devotees-; manah, the mind; is cancalam, unsteady. Not only is it very unsteady, it is also pramathi, turbulent.
+6.34 Hi, for, O Krsna-the word krsna is derived from the root krs \[Another derivative meaning may be-'the capacity to draw towards Himself all glorious things of this and the other world'.\], in the sense of 'uprooting'; He is Krsna because He uproots the defects such as sin etc. of devotees-; manah, the mind; is cancalam, unsteady.
 
 </details>
 
@@ -23,7 +23,13 @@ title = "34 चञ्चलं हि"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.34॥ कृष्ण-पद-परिनिष्पत्ति-प्रकारं सूचयति **कृष्णेतीति।**
+॥6.34॥ कृष्ण-पद-परिनिष्पत्ति-प्रकारं सूचयति **कृष्णेतीति।** कथं कर्षकत्वम् आप्त-कामस्य भगवतः संभवतीत्याशङ्क्याह **भक्तेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+किरुष्ण ऎऩ्ऱबदम् क्रुष् तादुविल् इरुन्दु तोऩ्ऱियदु। क्रुष् ऎऩ्ऱदादुविऱ्कु सुरण्डुदल् ऎऩ्ऱु पॊरुळ्। पक्तर्गळुडैय पाबम् मुदलिय तोषङ्गळै निविर्त्ति सॆय्वदाल् पगवाऩुडैय पॆयर् किरुष्ण ऎऩप्पडुगिऱदु। इङ्गु हे किरुष्ण! ऎऩ्ऩुडैय मऩमाऩदु सञ्जलमायिरुक्किऱदु। (ऎऩ्ऱु अर्जुऩऩ् किरुष्ण ऎऩ्ऱ पदत्तै उबयोगिक्किऱार्)
 
 </details>
 
@@ -36,13 +42,25 @@ title = "34 चञ्चलं हि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It torments, agitates, the body and the organs. It brings them under extraneous control.
+Not only is it very unsteady, it is also pramathi, turbulent. It torments, agitates, the body and the organs. It brings them under extraneous control.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह मन केवल अत्यन्त चञ्चल है इतना ही नही किंतु प्रमथनशील भी है अर्थात् शरीरको क्षुब्ध और इन्द्रियोंको विक्षिप्त यानी परवश कर देता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कथं कर्षकत्वम् आप्त-कामस्य भगवतः संभवतीत्याशङ्क्याह **भक्तेति।** ऐहिकामुष्मिक-सर्व-संपदाम् आकर्षण-शीलत्वाच् चेति द्रष्टव्यम्। प्रमथ्नाति क्षोभयति।
+ऐहिकामुष्मिक-सर्व-संपदाम् आकर्षण-शीलत्वाच् चेति द्रष्टव्यम्। प्रमथ्नाति क्षोभयति। तद् एव क्षोभकत्वं प्रकटयति **विक्षिपतीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩ्ऩुडैय मऩमाऩदु अदिगमाऩ सञ्जलत्तुडऩ् कूडियदाग मट्टुमल्ल सरीरत्तैयुम्, इन्दिरियङ्गळैयुम् तडुमाऱच्चॆय्दु कलक्कुगिऩ्ऱदु। तडुमाऱ्ऱमडैन्द इन्दिरियङ्गळैप् पिऱवऱ्ऱिऩ् वसमाक्कुगिऱदु।
 
 </details>
 
@@ -62,13 +80,19 @@ Besides, it is balavat, strong, not amenable ot anybody's restraint. Again, it i
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यह मन केवल अत्यन्त चञ्चल है इतना ही नही किंतु प्रमथनशील भी है अर्थात् शरीरको क्षुब्ध और इन्द्रियोंको विक्षिप्त यानी परवश कर देता है। तथा बड़ा बलवान् है किसीसे भी वशमें किया जाना अशक्य है।
+तथा बड़ा बलवान् है किसीसे भी वशमें किया जाना अशक्य है। साथ ही यह बड़ा दृढ़ भी है। अर्थात् तन्तुनाग ( गोह ) नामक जलचर जीवकी भाँति अच्छेद्य है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तद् एव क्षोभकत्वं प्रकटयति **विक्षिपतीति।**
+दुर्निवारत्वमभिप्रेताद् विषयादाक्रष्टुमशक्यत्वं विशेषणान्तरम् आह **किञ्चेति।** अच्छेद्यत्वं विशेषणान्तरम् आह **किञ्चदृढम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् अदु मिगवुम् पलत्तुडऩ् कूडियदु। अदै वसप्पडुत्त मुडियादु। मेलुम् मिगत्तिडमाऩ तन्दुनागम् ऎऩप्पडुम् जलत्तिल् वाऴुम् जीवऩ्बोल् इरुक्कुम् अदै वॆट्टि वीऴ्त्त मुडियादु।
 
 </details>
 
@@ -88,13 +112,19 @@ Aham, I; manye, consider; tasya, its-of the mind which is of this kind; nigrahah
 
 <details><summary>हरिकृष्णदासः</summary>
 
-साथ ही यह बड़ा दृढ़ भी है। अर्थात् तन्तुनाग ( गोह ) नामक जलचर जीवकी भाँति अच्छेद्य है।
+ऐसे लक्षणोंवाले इस मनका विरोध करना मैं वायुकी भाँति दुष्कर मानता हूँ। अभिप्राय यह कि जैसे वायुका रोकना दुष्कर है उससे भी अधिक दुष्कर मैं मनका रोकना मानता हूँ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-दुर्निवारत्वमभिप्रेताद् विषयादाक्रष्टुमशक्यत्वं विशेषणान्तरम् आह **किञ्चेति।** अच्छेद्यत्वं विशेषणान्तरम् आह **किञ्चदृढम् इति।** तन्तुनागो वरुण-पाश-शब्दितो जलचारी पदार्थो ऽत्यन्त-दृढतया छेत्तुम् अशक्यत्वेन प्रसिद्धो विवक्षितः। वायोर् इत्य् उक्तं व्यनक्ति **यथेति।**
+तन्तुनागो वरुण-पाश-शब्दितो जलचारी पदार्थो ऽत्यन्त-दृढतया छेत्तुम् अशक्यत्वेन प्रसिद्धो विवक्षितः। वायोर् इत्य् उक्तं व्यनक्ति **यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱुळ्ळ अन्द मऩदै अडक्कुदल् ऎऩ्बदु वायुवै अडक्कुदलुक्कु ऒप्पागुम् ऎऩ्ऱु करुदुगिऱेऩ्। ऎव्वाऱु वायुवै अडक्कुवदु कडिऩमाऩदो अदैविड मऩदै अडक्कुवदु मिगक् कडिऩमाऩदु ऎऩ्बदु अबिप्पिरायम्।
 
 </details>
 
@@ -111,9 +141,11 @@ I consider the control of the mind to be even more difficult than that. This is 
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-ऐसे लक्षणोंवाले इस मनका विरोध करना मैं वायुकी भाँति दुष्कर मानता हूँ। अभिप्राय यह कि जैसे वायुका रोकना दुष्कर है उससे भी अधिक दुष्कर मैं मनका रोकना मानता हूँ।
+ऎव्वाऱु नी कूऱिऩायो अदु इव्वाऱे
+
+श्रीबगवाऩुवास - किरुष्णबगवाऩ् सॊल्वदु
 
 </details>
 

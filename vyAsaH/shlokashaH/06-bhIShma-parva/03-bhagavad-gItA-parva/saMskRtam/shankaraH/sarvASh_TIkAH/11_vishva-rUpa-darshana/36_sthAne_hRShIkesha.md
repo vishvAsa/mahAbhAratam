@@ -12,7 +12,7 @@ title = "36 स्थाने हृषीकेश"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.36 Sthane, it is proper; -what is that;-that the jagat, world; prahrsyati, becomes delighted; tava prakirtya, by Your praise, by reciting Your greatness and hearing it. This is befitting.
+11.36 Sthane, it is proper; -what is that;-that the jagat, world; prahrsyati, becomes delighted; tava prakirtya, by Your praise, by reciting Your greatness and hearing it. This is befitting. This is the idea.
 
 </details>
 
@@ -24,7 +24,13 @@ title = "36 स्थाने हृषीकेश"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.36॥
+॥11.36॥ किं तदर्जुनो भगवन्तं प्रति सगद्गदं वचनमुक्तवानिति तदाह -- **अर्जुन इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पॊरुत्तमाऩदु? अदु ऎदु? हे! ह्रुषीगेसऩे! तङ्गळुडैय महिमैगळै कीर्त्तऩम्, सिरवणम् (केट्टल्) सॆय्व ताल् जगत्ताऩदु मगिऴ्च्चियै अडैगिऱदु। अदु पॊरुत्तमाऩदु ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -38,7 +44,7 @@ title = "36 स्थाने हृषीकेश"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is the idea. Or, the word sthane may be taken as alifying the word 'subject' (understood) : It is proper that the Lord is the subject of joy etc. since the Lord is the Self of all beings and the Friend of all.
+Or, the word sthane may be taken as alifying the word 'subject' (understood) : It is proper that the Lord is the subject of joy etc. since the Lord is the Self of all beings and the Friend of all.
 
 </details>
 
@@ -50,7 +56,13 @@ This is the idea. Or, the word sthane may be taken as alifying the word 'subject
 
 <details><summary>आनन्दगिरिः</summary>
 
-किं तदर्जुनो भगवन्तं प्रति सगद्गदं वचनमुक्तवानिति तदाह -- **अर्जुन इति।** विषयविशेषणत्वमेव व्यनक्ति -- **युक्त इति।**
+विषयविशेषणत्वमेव व्यनक्ति -- **युक्त इति।** भगवतो हर्षादिविषयत्वं युक्तमित्यत्र हेतुमाह -- **यत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द इडत्तिल् स्ताऩम् (पॊरुत्तम्) ऎऩ्ऱबदत्तै विषयत् तिऩुडैय विसेषणमागवुम् ऎडुत्तुक्कॊळ्ळलाम्। पगवाऩ् मगिऴ्च्चि मुदलिय विषयङ्गळुक्कुम् पॊरुत्तमाऩवर् ऎऩ्ऱु ऎडुत् तुक्कॊळ्वदुम् सरिये। एऩ् ऎऩिल् ईस्वरऩ् ऎल्ला पूदङ्गळुक्कुम् आत्मावागवुम् ऎल्ला पूदङ्गळुक्कुम् सुहिरुदमाग इरुक्किऱार्।
 
 </details>
 
@@ -76,7 +88,13 @@ So also it (the world) anurajyate, becomes attracted, becomes drawn (by that pra
 
 <details><summary>आनन्दगिरिः</summary>
 
-भगवतो हर्षादिविषयत्वं युक्तमित्यत्र हेतुमाह -- **यत इति।** तव प्रकीर्त्या हर्षवदनुरागं च गच्छति जगदित्याह -- **तथेति।**
+तव प्रकीर्त्या हर्षवदनुरागं च गच्छति जगदित्याह -- **तथेति।** तच्चेत्यनुरागगमनम्। रक्षःसु जगदेकदेशभूतेषु प्रतिपक्षेषु कुतो जगतो भवति हर्षानुरागावित्याशङ्क्याह -- **किञ्चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे पगवाऩागिय तङ्गळिडत्तिल् उलगमाऩदु पिरेमै यैच् चॆय्गिऱदु। अन्द पॊरुत्तमाऩ विषयत्तिलेये (तङ्गळै ये) अडैगिऱदु। मेलुम् राक्षसर्गळ् पयत्तिऩाल् वियाबिक्कप्पट्ट वर्गळागि तिसैगळै नोक्कि ओडुगिऱार्गळ्। अदुवुम् अन्द पॊरुत् तमाऩ विषयत्तै नोक्किये। सित्तर्गळागिय कबिलर् मुदलियोर् अडङ्गिय कूट्टमॆल्लाम् पॊरुत्तमाऩ विषयमागिय तङ्गळै नोक्किये वणङ्गुगिऱार्गळ्।
 
 </details>
 
@@ -93,9 +111,15 @@ And that sarve, all; the siddha-sanghah, groups of the Siddhas-Kapila and others
 
 </details>
 
+<details><summary>हरिकृष्णदासः</summary>
+
+एवं समस्त कपिलादि सिद्धोंके समुदाय जो नमस्कार कर रहे हैं; यह भी उचित विषयमें ही है।
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-तच्चेत्यनुरागगमनम्। रक्षःसु जगदेकदेशभूतेषु प्रतिपक्षेषु कुतो जगतो भवति हर्षानुरागावित्याशङ्क्याह -- **किञ्चेति।**
+इतश्च जगतो भगवति हर्षादि युक्तमित्याह -- **सर्व इति।**
 
 </details>
 
@@ -112,15 +136,9 @@ He points out the reason for the Lord's being the object of delight etc.:
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-एवं समस्त कपिलादि सिद्धोंके समुदाय जो नमस्कार कर रहे हैं; यह भी उचित विषयमें ही है।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-इतश्च जगतो भगवति हर्षादि युक्तमित्याह -- **सर्व इति।**
+पगवाऩ् मगिऴ्च्चि मुदलियवऱ्ऱिऱ्कु पॊरुत्तमाऩ विषयम् ऎऩ्बदिऩ् कारणत्तैक् कूऱुगिऱार्।
 
 </details>
 

@@ -12,19 +12,27 @@ title = "30 अपरे नियताहाराः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.30 Besides, apare, others; niyata-aharah, having their food regulated; juhvati, offer; pranan, the vital forces, the different kinds of vital forces; pranesu, in the vital forces themselves. Whichever function of the vital forces is brought under control, in it they offer the other functions.
+4.30 Besides, apare, others; niyata-aharah, having their food regulated; juhvati, offer; pranan, the vital forces, the different kinds of vital forces; pranesu, in the vital forces themselves. Whichever function of the vital forces is brought under control, in it they offer the other functions. These latter become, as it were, merged in the former.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.30॥
+॥4.30॥ तथा अन्य कितने ही नियताहारी अर्थात् जिनका आहार नियमित किया हुआ है ऐसे परिमित भोजन करनेवाले प्राणोंको यानी वायुके भिन्नभिन्न भेदोंको प्राणोंमें ही हवन किया करते हैं। भाव यह है कि वे जिसजिस वायुको जीत लेते हैं उसीमें वायुके दूसरे भेदोंको हवन कर देते हैं यानी वे सब वायुभेद उसमें विलीनसे हो जाते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.30॥ प्राणापानयोर् गती श्वास-प्रश्वासौ निरुध्य किं कुर्वन्तीत्यपेक्षायाम् आह **किञ्चेति।**
+॥4.30॥ प्राणापानयोर् गती श्वास-प्रश्वासौ निरुध्य किं कुर्वन्तीत्यपेक्षायाम् आह **किञ्चेति।** प्राणापान-गति-निरोध-रूपं कुम्भकं कृत्वा पुनःपुनर् वायुजयं कुर्वन्तीत्यर्थः। आहारस्य परिमितत्वं हितत्वमेध्यत्वोपलक्षणार्थम्। प्राणानां प्राणेषु होमम् एव विभजते **यस्येति।** जितेषु वायु-भेदेष्व् अजितानां तेषां होम-प्रकारं प्रकटयति **ते तत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वेऱु सिलर् नियममाग अळवाऩ जीवऩत्तिऱ्कु तेवैयाऩ आगारमुडैयवर्गळाय् वायु पेदङ्गळै पिराणऩ्गळिल् होमम् सॆय्गिऱार्गळ्।
+
+ऎन्द ऎन्द वायुक्कळ् जॆयिक्कप्पडुगिऱदो अदिल् मऱ्ऱवायु पेदङ्गळ् होमम् सॆय्यप्पडुगिऱदु। अन्द ऎल्ला वायु पेदङ्गळुम् अदिल् पुगुन्दु विट्टदु पोल् आगिऱदु।
 
 </details>
 
@@ -37,19 +45,25 @@ title = "30 अपरे नियताहाराः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-These latter become, as it were, merged in the former. Sarve api, all; of ete, them; yajna-vidah, are knowers of the sacrifice; and yajna-ksapita-kamasah, have their sins destroyed by the sacrifices as mentioned above.
+Sarve api, all; of ete, them; yajna-vidah, are knowers of the sacrifice; and yajna-ksapita-kamasah, have their sins destroyed by the sacrifices as mentioned above.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा अन्य कितने ही नियताहारी अर्थात् जिनका आहार नियमित किया हुआ है ऐसे परिमित भोजन करनेवाले प्राणोंको यानी वायुके भिन्नभिन्न भेदोंको प्राणोंमें ही हवन किया करते हैं। भाव यह है कि वे जिसजिस वायुको जीत लेते हैं उसीमें वायुके दूसरे भेदोंको हवन कर देते हैं यानी वे सब वायुभेद उसमें विलीनसे हो जाते हैं।
+ये सभी पुरुष यज्ञोंको जाननेवाले और यज्ञोंद्वारा निष्पाप हो गये होते हैं अर्थात् उपर्युक्त यज्ञोंद्वारा जिनके सब पाप नष्ट हो गये हैं वे यज्ञक्षपितकल्मष कहलाते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-प्राणापान-गति-निरोध-रूपं कुम्भकं कृत्वा पुनःपुनर् वायुजयं कुर्वन्तीत्यर्थः। आहारस्य परिमितत्वं हितत्वमेध्यत्वोपलक्षणार्थम्। प्राणानां प्राणेषु होमम् एव विभजते **यस्येति।** जितेषु वायु-भेदेष्व् अजितानां तेषां होम-प्रकारं प्रकटयति **ते तत्रेति।** प्रकृतान् यज्ञानुपसंहरति **सर्वे ऽपीति।**
+प्रकृतान् यज्ञानुपसंहरति **सर्वे ऽपीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इवर्गळ् ऎल्लोरुम् यक्ञत्तै अऱिन्दवर्गळ्। यक्ञत्तिऩाल् पाबमऱ्ऱवर्गळाय् इरुक्किऱार्गळ्। इदऩ् पॊरुळ्- मेले कूऱप्पट्ट यक्ञ मूलमाग ऎवर्गळदु पाबम् नसित्तु विट्टदो अवर्गळ् यक्ञक्षबिद कल्मषा: ऎऩप्पडुगिऩ्ऱऩर्।
 
 </details>
 
@@ -66,9 +80,9 @@ After accomplishing the above-mentioned sacrifices,
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-ये सभी पुरुष यज्ञोंको जाननेवाले और यज्ञोंद्वारा निष्पाप हो गये होते हैं अर्थात् उपर्युक्त यज्ञोंद्वारा जिनके सब पाप नष्ट हो गये हैं वे यज्ञक्षपितकल्मष कहलाते हैं।
+इव्वाऱु मुऱ्कूऱिय यक्ञङ्गळै सम्बादित्तु।
 
 </details>
 

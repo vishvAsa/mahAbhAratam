@@ -13,19 +13,27 @@ title = "28 अव्यक्तादीनि भूतानि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.28 It is not reasonable to grieve even for beings which are constituted by bodies and organs, since 'all beings remain unmanifest' etc. (Bharata, O descendant of Bharata;) bhutani, all beings, avyaktaduni, remain unmainfest in the beginning.
+2.28 It is not reasonable to grieve even for beings which are constituted by bodies and organs, since 'all beings remain unmanifest' etc. (Bharata, O descendant of Bharata;) bhutani, all beings, avyaktaduni, remain unmainfest in the beginning. Those beings, viz sons, friends, and others, constituted by bodies and organs, \[Another reading is karya-karana-sanghata, aggregates formed by material elements acting as causes and effects.-Tr.\] who before their origination have unmanifestedness (avyakta), invisibility, nonperception, as their beginning (adi) are avyaktaadini.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.28॥
+॥2.28॥ कार्यकरणके संघातरूप ही प्राणियोंको माने तो उनके उद्देश्यसे भी शोक करना उचित नहीं है क्योंकि  
+  
+अव्यक्त यानी न दीखना उपलब्ध न होना ही जिनकी आदि है ऐसे ये कार्यकरणके संघातरूप पुत्र मित्र आदि समस्त भूत अव्यक्तादि हैं अर्थात् जन्मसे पहले ये सब अदृश्य थे।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.28॥ आत्मानम् उद्दिश्यानुशोकस्य कर्तुम् अयोग्यत्वे ऽपि भूत-संघातात्मकानि भूतान्य् उद्दिश्य तस्य कर्तव्यत्वमाशङ्क्याह **कार्येति।**
+॥2.28॥ आत्मानम् उद्दिश्यानुशोकस्य कर्तुम् अयोग्यत्वे ऽपि भूत-संघातात्मकानि भूतान्य् उद्दिश्य तस्य कर्तव्यत्वमाशङ्क्याह **कार्येति।** समनन्तर-श्लोकस्तत्र हेतुर् इत्य् आह **यत इति।** चाक्षुष-दर्शन-मात्रवृत्तिं व्यावर्तयति **अनुपलब्धिर् इति।** नहि यथोक्त-संघात-रूपाणि भूतानि पूर्वम् उत्पत्तेर् उपलभ्यन्ते तेन तानि तथा व्यपदेश-भाञ्जि भवन्तीत्यर्थः। किं तन्-मध्यं यद् एषां व्यक्तम् इष्यते तद् आह **उत्पन्नानीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्यक्तम् ऎऩ्ऱालुम् काणप्पडामै ऎऩ्ऱालुम्, अबावम् ऎऩ्ऱालुम् ऒऩ्ऱे। कार्यगरण सङ्गादमाऩ पुत्तिरमित् तिरादियाऩ पूदङ्गळ् तोऩ्ऱुवदऱ्कु मुऩ् इल्लै। एऩॆऩिल् उत्पत्तिक्कु मुऩ् ऎल्लाम् (अदिरुष्टमागवे) इरुन्ददु।
 
 </details>
 
@@ -39,15 +47,26 @@ title = "28 अव्यक्तादीनि भूतानि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Those beings, viz sons, friends, and others, constituted by bodies and organs, \[Another reading is karya-karana-sanghata, aggregates formed by material elements acting as causes and effects.-Tr.\] who before their origination have unmanifestedness (avyakta), invisibility, nonperception, as their beginning (adi) are avyaktaadini. Ca, and; after origination, before death, they become vyakta-madhyani, manifest in the middle. Again, they eva, certainly; become avyakta-nidhanani, unmanifest after death. Those which have unmanifestness (avyakta), invisibility, as their death (nidhana) are avyakta-nidhanani.
+Ca, and; after origination, before death, they become vyakta-madhyani, manifest in the middle. Again, they eva, certainly; become avyakta-nidhanani, unmanifest after death. Those which have unmanifestness (avyakta), invisibility, as their death (nidhana) are avyakta-nidhanani.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-कार्यकरणके संघातरूप ही प्राणियोंको माने तो उनके उद्देश्यसे भी शोक करना उचित नहीं है क्योंकि  
-  
-अव्यक्त यानी न दीखना उपलब्ध न होना ही जिनकी आदि है ऐसे ये कार्यकरणके संघातरूप पुत्र मित्र आदि समस्त भूत अव्यक्तादि हैं अर्थात् जन्मसे पहले ये सब अदृश्य थे।
+उत्पन्न होकर मरणसे पहलेपहल बीचमें व्यक्त हैं दृश्य हैं। और पुनः अव्यक्तनिधन हैं अदृश्य होना ही जिनका निधन यानी मरण है उनको अव्यक्तनिधन कहते हैं अभिप्राय यह कि मरनेके बाद भी ये सब अदृश्य हो ही जाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उत्पत्तेर् ऊर्ध्वं मरणाच् च पूर्वं व्यावहारिकं सत्त्वं मध्यमेषां व्यक्तम् इति तथोच्यते जन्मानुसारित्वं विलयस्य युक्तम् इति मत्वा  
+तात्पर्यार्थम् आह **मरणाद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उत्पत्ति आगिय पिऩ्बुम् मरणत्तिऱ्कु मुऩ्बुम् इवै कळिऩ् मत् तियिल् वियक्तमाग अदावदु त्रुच्यमाग इरुन्ददु। मेलुम् अव्यक् तम् ऎऩ्ऱाल् अदर्सऩम्, निदऩम् ऎऩ्ऱाल् मरणम्, इवैगळ् इरण् डुम् ऎवैगळुक्कु इरुक्किऱदो अवैगळ् अव्यक्तनिदऩाऩि। मरणत्तिऱ्कुप् पिऩ्ऩुम् (व्यक्त माऩ पूदादिगळ्) काणप्पडाद तऩ् मैयै अडैगिऱदु।
 
 </details>
 
@@ -61,16 +80,21 @@ Those beings, viz sons, friends, and others, constituted by bodies and organs, \
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-उत्पन्न होकर मरणसे पहलेपहल बीचमें व्यक्त हैं दृश्य हैं। और पुनः अव्यक्तनिधन हैं अदृश्य होना ही जिनका निधन यानी मरण है उनको अव्यक्तनिधन कहते हैं अभिप्राय यह कि मरनेके बाद भी ये सब अदृश्य हो ही जाते हैं।
+The idea is that even after death they verily attain unmanifestedness.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-समनन्तर-श्लोकस्तत्र हेतुर् इत्य् आह **यत इति।** चाक्षुष-दर्शन-मात्रवृत्तिं व्यावर्तयति **अनुपलब्धिर् इति।** नहि यथोक्त-संघात-रूपाणि भूतानि पूर्वम् उत्पत्तेर् उपलभ्यन्ते तेन तानि तथा व्यपदेश-भाञ्जि भवन्तीत्यर्थः। किं तन्-मध्यं यद् एषां व्यक्तम् इष्यते तद् आह **उत्पन्नानीति।** उत्पत्तेर् ऊर्ध्वं मरणाच् च पूर्वं व्यावहारिकं सत्त्वं मध्यमेषां व्यक्तम् इति तथोच्यते जन्मानुसारित्वं विलयस्य युक्तम् इति मत्वा  
-तात्पर्यार्थम् आह **मरणाद् इति।**
+उक्ते ऽर्थे पौराणिक-संमतिमाह **तथाचेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द पूद सङ्गादमाऩदु काणामलिरुन्दु (अदर्सऩत्तिलिरुन् दु) वन्ददो, मऱुबडियुम् काणात्तऩ्मैयैये (अव्यक्तत्तैये) अडैगिऱदु। अदु उऩ्ऩुडैयदु अल्ल। मेलुम् नी अदऩुडैयदुम् अल्ल। ऎदैक् कुऱित्तु वरुन्दुगिऱाय्। अदु वियर्त्तम् अल्लवा, ऎऩ्ऱु मेलुम् कूऱप्पडुगिऱदु।
 
 </details>
 
@@ -84,32 +108,13 @@ Those beings, viz sons, friends, and others, constituted by bodies and organs, \
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The idea is that even after death they verily attain unmanifestedness. Accordingly has it been said: 'They emerged from invisibility, and have gone back to invisibility. They are not yours, nor are you theirs. What is this fruitless lamentation!' (Mbh. St. 2.13). Ka, what; paridevana, lamentation, or what prattle, can there be; tatra, with regard to them, i.e. with regard to beings which are objects of delusion, which are invisible, (become) visible, (and then) get destroyed!
+Accordingly has it been said: 'They emerged from invisibility, and have gone back to invisibility. They are not yours, nor are you theirs. What is this fruitless lamentation!' (Mbh. St. 2.13). Ka, what; paridevana, lamentation, or what prattle, can there be; tatra, with regard to them, i.e. with regard to beings which are objects of delusion, which are invisible, (become) visible, (and then) get destroyed!
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसे ही कहा भी है कि यह भूतसंघात अदर्शनसे आया और पुनः अदृश्य हो गया।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-उक्ते ऽर्थे पौराणिक-संमतिमाह **तथाचेति।**
-
-</details>
-
-</details>
-
-  
-कथं दुर्विज्ञेयो ऽयमात्मा इत्य् अत आह
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-न वह तेरा है और न तू उसका है व्यर्थ ही शोक किस लिये  
+ऐसे ही कहा भी है कि यह भूतसंघात अदर्शनसे आया और पुनः अदृश्य हो गया। न वह तेरा है और न तू उसका है व्यर्थ ही शोक किस लिये  
 सुतरां इनके विषयमें अर्थात् बिना हुए ही दीखने और नष्ट होनेवाले भ्रान्तिरूप भूतोंके विषयमें चिन्ता ही क्या है रोनापीटना भी किस लिये है।
 
 </details>
@@ -120,7 +125,18 @@ The idea is that even after death they verily attain unmanifestedness. According
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मुदलिल् काणामलिरुन्दु पिऩ्बु तोऩ्ऱि मऱुबडियुम् काणप् पडामल् पोगिऩ्ऱबॊय्याऩ पूदङ्गळैक् कुऱित्तु ऎदऱ्कागप् पुलम्बुगिऱाय्? ऎऩ्बदु पॊरुळ्।
+
+ऎदैप् पऱ्ऱि इन्दप् पिरगरणत्तिल् कूऱप्पडुगिऱदो अन्द आत्मा अऱिवदऱ्कु मिक्क कडिऩमाऩदु। (अऱिवदऱ्कु कडिऩमायिरुप्प तऱ्कु) कारणमाऩ तवऱाऩ अऱिवु (ऎल्लोरुक्कुम्) सममाय् इरुक्क नाऩ् उऩ्ऩैये एऩ् पऴिक्कवेण्डुम्? इन्द आत्मा अऱिवदऱ्कु कडिऩमाऩदु ऎप्पडि? ऎऩ्बदैक् कूऱुगिऱार्।
+
 </details>
+
+</details>
+
+  
+कथं दुर्विज्ञेयो ऽयमात्मा इत्य् अत आह
 
 </details>
 

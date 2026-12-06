@@ -27,6 +27,12 @@ title = "07 इच्छा द्वेषः"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मुऩ्बु सुगत्तैक् कॊडुक्कुम् ऎन्द वगैयाऩ विषयत्तै अडैन्दाऩो, (अऩुबवित्ताऩो) मऱुबडियुम् अदे मादिरियाऩ विषयत्तै अडैन्दाल् सुगम् किडैक्कुम् ऎऩ्ऱु अऱिन्दु अदै अडैय विरुम्बुदले इच्चै ऎऩप्पडुम्। अन्द इच्चै अन्दक्क रण तर्ममागुम्। अदु अऱियप्पडुवदाल् क्षेत्तिरमागुम्।
+
+</details>
+
 </details>
 
   
@@ -43,7 +49,13 @@ So also dvesah, repulsion: Having experienced again an object of that kind which
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा द्वेष -- जिस प्रकारके पदार्थको दुःखका कारण समझकर पहले अनुभव किया हो; फिर उसी जातिके पदार्थके प्राप्त होनेपर जो उससे मनुष्य द्वेष करता है; उस भावका नाम द्वेष है; वह भी ज्ञेय होनेके कारण क्षेत्र ही है। उसी प्रकार सुख; जो कि अनुकूल; प्रसन्नतारूप और सात्त्विक है; ज्ञेय होनेके कारण क्षेत्र ही है तथा प्रतिकूलतारूप दुःख भी ज्ञेय होनेके कारण क्षेत्र ही है।
+तथा द्वेष -- जिस प्रकारके पदार्थको दुःखका कारण समझकर पहले अनुभव किया हो; फिर उसी जातिके पदार्थके प्राप्त होनेपर जो उससे मनुष्य द्वेष करता है; उस भावका नाम द्वेष है; वह भी ज्ञेय होनेके कारण क्षेत्र ही है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे विरुप्पमिल्लाद पॊरुळ् तुक्कत्तिऱ्कु कारण माग अऩुबवित्तवऩ् मऱुबडियुम् अव्वाऱाऩ विषयत्तै अडैन्दाल् अदै वॆऱुक्किऱाऩ्। अन्द वॆऱुप्पाऩदु अऱियप् पडुवदाल् क्षेत्तिरमागुम्।
 
 </details>
 
@@ -61,9 +73,21 @@ Similarly, sukham, happiness- which is favourable, tranil, having the ality of s
 
 </details>
 
+<details><summary>हरिकृष्णदासः</summary>
+
+उसी प्रकार सुख; जो कि अनुकूल; प्रसन्नतारूप और सात्त्विक है; ज्ञेय होनेके कारण क्षेत्र ही है तथा प्रतिकूलतारूप दुःख भी ज्ञेय होनेके कारण क्षेत्र ही है।
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-अनादिमदित्यादिना वक्ष्यमाणविशेषणं क्षेत्रज्ञं स्वयमेव भगवान्विवक्षितविशेषणसहितं ज्ञेयं यत्तदित्यादिना वक्ष्यतीति संबन्धः। किमिति क्षेत्रज्ञो वक्ष्यते तत्राह -- **यस्येति।**
+अनादिमदित्यादिना वक्ष्यमाणविशेषणं क्षेत्रज्ञं स्वयमेव भगवान्विवक्षितविशेषणसहितं ज्ञेयं यत्तदित्यादिना वक्ष्यतीति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे विरुप्पमिल्लाद पॊरुळ् तुक्कत्तिऱ्कु कारण माग अऩुबवित्तवऩ् मऱुबडियुम् अव्वाऱाऩ विषयत्तै अडैन्दाल् अदै वॆऱुक्किऱाऩ्। अन्द वॆऱुप्पाऩदु अऱियप् पडुवदाल् क्षेत्तिरमे। अव्वाऱु सुगमाऩदु अऩुगूलमायुम्, सान्दमायुम्, सत्वस्वरूबमाय् इरुन्दालुम् अऱियप्पडुवदिऩाल् क्षेत्तिरमे। पिरदिगूलमाय् इरुक्कुम् तुक्कमुम् अऱियप्पडुव ताल् अदुवुम् क्षेत्तिरमागुम्।
 
 </details>
 
@@ -78,7 +102,7 @@ Similarly, sukham, happiness- which is favourable, tranil, having the ality of s
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Sanghatah is the aggregate, the combination, of body and organs. Cetana, sentience, is a state of the internal organ, manifest in that aggregate like fire in a heated lump of iron, and pervaded by an essence in the form of a semblance of Consciousness of the Self.
+Sanghatah is the aggregate, the combination, of body and organs. Cetana, sentience, is a state of the internal organ, manifest in that aggregate like fire in a heated lump of iron, and pervaded by an essence in the form of a semblance of Consciousness of the Self. That too is the 'field' because it is an object of knowledge.
 
 </details>
 
@@ -88,9 +112,9 @@ Sanghatah is the aggregate, the combination, of body and organs. Cetana, sentien
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-ज्ञेयं यत्तदित्यतः प्राक्तनग्रन्थस्य तात्पर्यमाह -- **अधुनेति।**
+सरीरम् इन्दिरियङ्गळिऩ् सेर्क्कै सङ्गादम् ऎऩप्पडुम्। अदिल् अबिवियक्तमागुम् (वॆळिप्पडुम्) अन्दक्करण विरुत्तियाऩदु ऎव्वाऱु ऎरिगिऩ्ऱ इरुम्बु उरुण्डैयिल् अक्ऩि इरुप्पदाग तोऩ्ऱुगिऩ्ऱदो अव्वाऱे आत्म सैदऩ्यत्तिऩुडैय आबास रसत्तिल् वियाबित्तिरुक्किऱदु। अन्द सेदऩमुम् अऱियप्प टुम् पॊरुळावदाल् क्षेत्तिरमागुम्।
 
 </details>
 
@@ -104,13 +128,15 @@ Sanghatah is the aggregate, the combination, of body and organs. Cetana, sentien
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That too is the 'field' because it is an object of knowledge. Dhrtih, fortitude, by which are sustained the body and organs when they get exhausted-that too is the 'field' becuase it is an object of knowledge.
+Dhrtih, fortitude, by which are sustained the body and organs when they get exhausted-that too is the 'field' becuase it is an object of knowledge. Desire etc. have been selected as suggestive of all the alities of the internal organ.
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-अमानित्वादिलक्षणं विदधातीत्युत्तरत्र संबन्धः।
+वियागूलमुडैय सरीरमुम्, इन्दिरियङ्गळुम् ऎदऩाल् (तरिक् कुम्बडि) कॊळ्ळुम्बडि सॆय्गिऩ्ऱदो अन्द कॊळ्वदुम् (तिरुत् तियुम्) अऱियप्पडुवदाल् अदुवुम् क्षेत्तिरम्।
+
+अन्दक्करणत्तिऩुडैय ऎल्ला तर्मङ्गळुक्कुम् उबलक्षणमाग इच्चै मुदलियवैगळ् ऎडुत्तुक् कॊळ्ळप्पट्टऩ। इदु वरै ऎदु कूऱप्पट्टदो अदै मुडिक्किऱार्।
 
 </details>
 
@@ -126,7 +152,7 @@ That too is the 'field' because it is an object of knowledge. Dhrtih, fortitude,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Desire etc. have been selected as suggestive of all the alities of the internal organ. The Lord concludes what has been said: Etat, this; ksetram, field; savikaram, together with its modifications beginning from mahat (buddhi); has been samasena, briefly; udahrtam, spoken of.
+The Lord concludes what has been said: Etat, this; ksetram, field; savikaram, together with its modifications beginning from mahat (buddhi); has been samasena, briefly; udahrtam, spoken of. That 'field' which was referred to as, 'This body is called the field' (1), and is constituted by the aggregate of the constituents of the field has been explained in its different forms beginning from the great elements etc. ending with fortitude.
 
 </details>
 
@@ -138,7 +164,13 @@ Desire etc. have been selected as suggestive of all the alities of the internal 
 
 <details><summary>आनन्दगिरिः</summary>
 
-ज्ञानसाधनसमुदायबोधनं कुत्रोपयुज्यते तत्राह -- **यस्मिन्निति**। योग्यमधिकृतमेव विवृणोति -- **यत्पर इति।**
+किमिति क्षेत्रज्ञो वक्ष्यते तत्राह -- **यस्येति।** ज्ञेयं यत्तदित्यतः प्राक्तनग्रन्थस्य तात्पर्यमाह -- **अधुनेति।** अमानित्वादिलक्षणं विदधातीत्युत्तरत्र संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदै मगत्तत्तुवादि विगारङ्गळुडऩ् कूडिय क्षेत्तिरक्ञऩुडैय ऎन्द स्वरूबमुळ्ळदो अदु सुरुक्कमाग कूऱप्पट्टदु। ऎल्ला क्षेत्तिरक्ञङ्गळुडैय पेदक्कूट्टम् इन्द सरीरमागिय क्षेत्रम् ऎऩ्ऱु ऎदु कूऱप्पट्टदो अदु महाबूदङ्गळ् मुदलिय वैगळ् मुदल् तिरुदि वरैयिलुम् उळ्ळ नाऩाविद पेदङ्गळ् इन्द क्षेत्तिरक्ञऩुडैयदु ऎऩ्ऱु वियाक्याऩम् सॆय्यप्पट्टदु।
 
 </details>
 
@@ -151,7 +183,7 @@ Desire etc. have been selected as suggestive of all the alities of the internal 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That 'field' which was referred to as, 'This body is called the field' (1), and is constituted by the aggregate of the constituents of the field has been explained in its different forms beginning from the great elements etc. ending with fortitude. The Knower of the field whose alities are going to be described, and by realizing which Knower of the field along with His majesty Immortality follows-of Him, togehter with His attributes, the Lord Himself will narrate in the verse, 'I shall speak of that which is to be known' (12).
+The Knower of the field whose alities are going to be described, and by realizing which Knower of the field along with His majesty Immortality follows-of Him, togehter with His attributes, the Lord Himself will narrate in the verse, 'I shall speak of that which is to be known' (12). But, for the present, the Lord enjoins the group of disciplines characterized as humility etc. which lead one to the knowledge of That (Knower of the field)-that group of humility etc. which are referred to by the word Knowledge since they lead to Knowledge, and owing to the existence of which one becomes appropriately competent for the realization of that Knowable, and being endued with which a monk is said to be steadfast in Knowledge:
 
 </details>
 
@@ -161,9 +193,9 @@ That 'field' which was referred to as, 'This body is called the field' (1), and 
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-एतज्ज्ञानमिति वचनात्कथमिदं ज्ञानसाधनमित्याशङ्क्याह -- **तमिति।**
+इऩि कूऱप्पोगिऱ विसेषणङ्गळुडऩ् कूडिय ऎन्द क्षेत्तिरक्ञऩ् इरुक्किऱाऩो अन्द क्षेत्तिरक्ञऩुडैय पिरबावत्तै अऱिवदिऩाल्(मऩिदऩ्)अम्रुदत्तुवत्तै अडैगिऱाऩ्। अदै (ञेयम् यत्तत् पिरवक्ष्यामि ऎऩ्बदु मुदलिय वसऩङ्गळिऩाल् पगवाऩे सुयमाग विसेषणङ् गळुडऩ् कूडियदै कूऱप्पोगिऱार्।
 
 </details>
 
@@ -175,15 +207,15 @@ That 'field' which was referred to as, 'This body is called the field' (1), and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-But, for the present, the Lord enjoins the group of disciplines characterized as humility etc. which lead one to the knowledge of That (Knower of the field)-that group of humility etc. which are referred to by the word Knowledge since they lead to Knowledge, and owing to the existence of which one becomes appropriately competent for the realization of that Knowable, and being endued with which a monk is said to be steadfast in Knowledge:
+ज्ञानसाधनसमुदायबोधनं कुत्रोपयुज्यते तत्राह -- **यस्मिन्निति**। योग्यमधिकृतमेव विवृणोति -- **यत्पर इति।** एतज्ज्ञानमिति वचनात्कथमिदं ज्ञानसाधनमित्याशङ्क्याह -- **तमिति।** तद्विधानस्य वक्तृद्वारा दार्ढ्यं सूचयति -- **भगवानिति।**
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-तद्विधानस्य वक्तृद्वारा दार्ढ्यं सूचयति -- **भगवानिति।**
+इप्पॊऴुदु अदै अऱिवदऱ्काऩ सादऩक् कूट्टमागिय अमाऩित्तुवादि लक्षणङ्गळ् ऎवर्गळिडत्तिल् इरुक्किऱदो अन्द अदिगारि अन्द ञेयत्तै अऱिवदऱ्कु योक्कियऩागिऩ् ऱाऩ्। ऎन्द मेलाऩ सन्नियासियागिय ञाऩ निष्ट्टऩ् ऎऩ्ऱु कूऱप् पडुगिऱाऩ्। अन्द अमाऩित्तुवादि कूट्टम् ञाऩसादऩमावदाल् अदऱ्कु ञाऩम् ऎऩ्ऩुम् सॊल्लाल् पगवाऩ् कुऱिप्पिडुगिऱार्।
 
 </details>
 

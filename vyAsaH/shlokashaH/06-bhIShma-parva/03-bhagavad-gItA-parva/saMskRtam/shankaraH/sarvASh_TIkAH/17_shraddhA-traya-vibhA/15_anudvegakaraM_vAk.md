@@ -10,7 +10,7 @@ title = "15 अनुद्वेगकरं वाक्यम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-17.15 Yat, that; vakyam, speech; anudvegakaram, which causes no pain, which is not hurtful to creatures which is satyam, true; priya-hitam, agreeable and beneficial with regard to facts seen or unseen-. 'Speech' is alified by characteristics such as being not hurtful, etc. The ca (and) is used for grouping together the alifying characteristics.
+17.15 Yat, that; vakyam, speech; anudvegakaram, which causes no pain, which is not hurtful to creatures which is satyam, true; priya-hitam, agreeable and beneficial with regard to facts seen or unseen-. 'Speech' is alified by characteristics such as being not hurtful, etc.
 
 </details>
 
@@ -26,6 +26,12 @@ title = "15 अनुद्वेगकरं वाक्यम्"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वाक्काऩदु ऎन्द ऒरु पिराणियैयुम् (कलक्कम्) तुक्कम् सॆय् यक्कूडादु। (अऩुत्वेगम्) अव्वाऱेऎदिरिलुम् मऱैमुगमाग वुम् कूऱुम् वाक्कियङ्गळ् उण्मैयाऩदायुम्, पिरियमाऩदायुम्, ऒरुवरुक्कु हिदत्तै अळिप्पदायुम् इरुक्कवेण्डुम्। इङ्गु अऩुत्वेगम् मुदलिय तर्मङ्गळ् (लक्षणङ्गळ्) कूऱप्पट्टदु। सप्तमाऩदु ऎल्ला लक्षणङ्गळैयुम् ऒऩ्ऱुबडुत्तुवदऱ्काग ऎऩ्ऱु अऱियवेण्डुम्। मऱ्ऱवर्गळुक्कु अदिल् उऱुदि एऱ्पडुत्तु वदऱ्काग (अऱियप्पडुत्तुवदऱ्काग) उण्मैयाऩदायुम्, पिरिय माऩदायुम् हिदमाऩदायुम् ऒरुवरुक्कु कलक्कम् एऱ्पडाद वार्त्तैगळिल् ऒऩ्ऱु, इरण्डु अल्लदु मूऩ्ऱुम् विट्टालो अदु वाङ्मय तबसागादु।
+
+</details>
+
 </details>
 
   
@@ -37,13 +43,19 @@ title = "15 अनुद्वेगकरं वाक्यम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-When a sentence is used in order to make another understand, if it happens to be avoid of one or two or three among the alities-truthfulness, agreeability, beneficialness, and non-hurtfulness-, then it is not austerity of speech.
+The ca (and) is used for grouping together the alifying characteristics. When a sentence is used in order to make another understand, if it happens to be avoid of one or two or three among the alities-truthfulness, agreeability, beneficialness, and non-hurtfulness-, then it is not austerity of speech.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जो वचन किसी प्राणीके अन्तःकरणमें उद्वेगदुःख उत्पन्न करनेवाले नहीं हैं; तथा जो सत्य; प्रिय और हितकारक हैं अर्थात् इस लोक और परलोकमें सर्वत्र हित करनेवाले हैं; यहाँ उद्वेग न करनेवाले इत्यादि लक्षणोंसे वाक्यको विशेषित किया गया है और च शब्द सब लक्षणोंका समुच्चय बतलानेके लिये है ( अतः समझना चाहिये कि ) दूसरेको किसी बातका बोध करानेके लिये कहे हुए वाक्यमें यदि सत्यता; प्रियता; हितकारिता और अनुद्विग्नता -- इन सबका अथवा इनमेंसे किसी एक; दो या तीनका अभाव हो तो वह वाणीसम्बन्धी तप नहीं है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-प्रियहितयोर्विधान्तरेण विभागमाह -- **प्रियेति।** कथमत्र विशेषणविशेष्यत्वं तदाह -- **अनुद्वेगेति।**
+प्रियहितयोर्विधान्तरेण विभागमाह -- **प्रियेति।** कथमत्र विशेषणविशेष्यत्वं तदाह -- **अनुद्वेगेति।** विशेषणानां धर्माणामनुद्वेगकरत्वादीनां विशेषणवाक्येन समुदितानां परस्परमपि समुच्चयद्योती चकार इत्याह -- **विशेषणेति।** किमिति वाक्यमेतैर्विशेष्यते किमिति वा तेषां मिथः समुच्चयस्तत्राह -- **परेति।**
 
 </details>
 
@@ -55,15 +67,27 @@ When a sentence is used in order to make another understand, if it happens to be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+As in the case of a truthful utterance there would occur a want of austerity of speech if it be lacking in one or two or three of the others, so also in the case of an agreeable utterance there would be no austerity of speech were it ot be without one or two or three of the others; and similarly, there would be no austerity of speech even in a beneficial utterance which is without one or two or three of the others.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-जो वचन किसी प्राणीके अन्तःकरणमें उद्वेगदुःख उत्पन्न करनेवाले नहीं हैं; तथा जो सत्य; प्रिय और हितकारक हैं अर्थात् इस लोक और परलोकमें सर्वत्र हित करनेवाले हैं; यहाँ उद्वेग न करनेवाले इत्यादि लक्षणोंसे वाक्यको विशेषित किया गया है और च शब्द सब लक्षणोंका समुच्चय बतलानेके लिये है ( अतः समझना चाहिये कि ) दूसरेको किसी बातका बोध करानेके लिये कहे हुए वाक्यमें यदि सत्यता; प्रियता; हितकारिता और अनुद्विग्नता -- इन सबका अथवा इनमेंसे किसी एक; दो या तीनका अभाव हो तो वह वाणीसम्बन्धी तप नहीं है। जैसे सत्य वाक्य यदि अन्य एक; दो या तीन गुणोंसे हीन हो तो वह वाणीका तप नहीं है; वैसे ही प्रिय वचन भी यदि अन्य एक; दो या तीन गुणोंसे हीन हो तो वह वाणीसम्बन्धी तप नहीं है; तथा हितकारक वचन भी यदि अन्य एक; दो या तीन गुणोंसे हीन हो तो वह वाणीका तप नहीं है। पू₀ -- तो फिर वह वाणीका तप कौनसा है उ₀ -- जो वचन सत्य हो और उद्वेग करनेवाला न हो तथा प्रिय और हितकर भी हो; वह वाणीसम्बन्धी परम तप है।
+जैसे सत्य वाक्य यदि अन्य एक; दो या तीन गुणोंसे हीन हो तो वह वाणीका तप नहीं है; वैसे ही प्रिय वचन भी यदि अन्य एक; दो या तीन गुणोंसे हीन हो तो वह वाणीसम्बन्धी तप नहीं है; तथा हितकारक वचन भी यदि अन्य एक; दो या तीन गुणोंसे हीन हो तो वह वाणीका तप नहीं है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-विशेषणानां धर्माणामनुद्वेगकरत्वादीनां विशेषणवाक्येन समुदितानां परस्परमपि समुच्चयद्योती चकार इत्याह -- **विशेषणेति।** किमिति वाक्यमेतैर्विशेष्यते किमिति वा तेषां मिथः समुच्चयस्तत्राह -- **परेति।** यद्यपि (विधायक) वाक्यमात्रस्याविशेषितस्य वाङ्मयतपस्त्वानुपपत्तिस्तथापि सत्यवाक्यस्य विशेषणान्तराभावेऽपि वाङ्मयतपस्त्वमित्याशङ्क्याह -- **तथेति।**
+यद्यपि (विधायक) वाक्यमात्रस्याविशेषितस्य वाङ्मयतपस्त्वानुपपत्तिस्तथापि सत्यवाक्यस्य विशेषणान्तराभावेऽपि वाङ्मयतपस्त्वमित्याशङ्क्याह -- **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु उण्मैयाऩ वाक्काऩदु ऎव्वाऱु मऱ्ऱ ऒऩ्ऱो, इरण्डो अल्लदु मूऩ्ऱो इल्लामल् पोऩाल् वाङ्मय तबस् आगादो अव्वाऱेबिरिय वाक्किऩालुम्, मऱ्ऱ ऒऩ्ऱो, इरण्डो अल्लदु मूऩ्ऱो लक्षणङ्गळ् कुऱैन्दाल् अदु वाङ्मय तबस् आगादु।अव्वाऱे हिदम् ऎऩ्ऱ वार्त्तैयिलुम् मऱ्ऱऒऩ्ऱो, इरण्डो, अल्लदु मूऩ्ऱो इल्लाविडिल् वाङ्मय तबस् आगादु।
 
 </details>
 
@@ -75,21 +99,23 @@ When a sentence is used in order to make another understand, if it happens to be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-As in the case of a truthful utterance there would occur a want of austerity of speech if it be lacking in one or two or three of the others, so also in the case of an agreeable utterance there would be no austerity of speech were it ot be without one or two or three of the others; and similarly, there would be no austerity of speech even in a beneficial utterance which is without one or two or three of the others.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-जैसे; हे वत्स तू शान्त हो स्वाध्याय और योगमें स्थित हो; इससे तेरा कल्याण होगा इत्यादि वचन हैं तथा यथाविधि स्वाध्यायका अभ्यास करना भी वाणीसम्बन्धी तप कहा जाता है।
+पू₀ -- तो फिर वह वाणीका तप कौनसा है उ₀ -- जो वचन सत्य हो और उद्वेग करनेवाला न हो तथा प्रिय और हितकर भी हो; वह वाणीसम्बन्धी परम तप है। जैसे; हे वत्स तू शान्त हो स्वाध्याय और योगमें स्थित हो; इससे तेरा कल्याण होगा इत्यादि वचन हैं तथा यथाविधि स्वाध्यायका अभ्यास करना भी वाणीसम्बन्धी तप कहा जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तथापि परिणामपथ्यं वाक्यमात्रं तथा भविष्यति नेत्याह -- **तथा हितेति।** कीदृक् तर्हि तपोवाङ्मयमिति प्रश्नपूर्वकं विशदयति -- **किं पुनरिति।** विशिष्टे वाङ्मये तपसि दृष्टान्तमाह -- **यथेति।**
+तथापि परिणामपथ्यं वाक्यमात्रं तथा भविष्यति नेत्याह -- **तथा हितेति।** कीदृक् तर्हि तपोवाङ्मयमिति प्रश्नपूर्वकं विशदयति -- **किं पुनरिति।** विशिष्टे वाङ्मये तपसि दृष्टान्तमाह -- **यथेति।** प्राङ्मुखत्वं पवित्रपाणित्वमित्यादिविधानमनतिक्रम्य स्वाध्यायस्यावर्तनमपि वाङ्मये तपस्यन्तर्भवतीत्याह -- **स्वाध्यायेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु आऩाल् अन्द वाङ्मय तबस् ऎदु?
+
+ऎदु सत्यमाऩदायुम्, कलक्कत्तै उण्डुबण्णाददायुम्, ऒरुवरुक्कु हिदत्तैक् कॊडुप्पदायुम् उळ्ळदो अन्द वाक्के वाङ्मय तबस् आगुम्। हे वत्स! ऎव्वाऱु नी सान्द माय् इरु। ओदुदलैयुम्, योगत्तैयुम् उडैयवऩाय् इरु ऎऩ्बदु पोल् अवैगळ् नऩ्मैयै उण्डाक्कुम्। ऎव्वाऱु सास्ति रत्तिल् विदिक्कप्पट्टदो अव्वाऱु ओदुदलुम्, अप्यासम् सॆय्द लुम् वाङ्मय तबस् आगुम्।
 
 </details>
 
@@ -108,7 +134,7 @@ What, again, is that austerity (of speech); That utterance which is true as also
 
 <details><summary>आनन्दगिरिः</summary>
 
-प्राङ्मुखत्वं पवित्रपाणित्वमित्यादिविधानमनतिक्रम्य स्वाध्यायस्यावर्तनमपि वाङ्मये तपस्यन्तर्भवतीत्याह -- **स्वाध्यायेति।** वाक्प्राचुर्येण प्रस्तुतास्मिन्निति वाङ्मयं वाक्प्रधानमित्यर्थः।
+वाक्प्राचुर्येण प्रस्तुतास्मिन्निति वाङ्मयं वाक्प्रधानमित्यर्थः।
 
 </details>
 

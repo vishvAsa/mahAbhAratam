@@ -29,6 +29,14 @@ title = "28 द्रव्ययज्ञास्तपोयज्ञा"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+यक्ञ पुत्तियुडऩ् तीर्त्तादि तिव्य स्तलङ्गळिल् पॊरुळ्गळै ताऩम् सॆय्बवर्गळ् ऎवर्गळो अवर्गळ् तिरव्य यक्ञर्गळ्।
+
+ऎवर्गळ् तबस्विगळो अवर्गळ् तबो यक्ञर्गळ्। पिराणायाम, पिरत्तियाहारादि लक्षणङ्गळुडऩ् योगम् ऎऩ्ऩुम् यक्ञत्तै उडैयवर्गळ् योग यक्ञर्गळ्।
+
+</details>
+
 </details>
 
   
@@ -40,13 +48,25 @@ title = "28 द्रव्ययज्ञास्तपोयज्ञा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Sacrificers through study are those to whom the study of Rg-veda etc. accroding to rules is a sacrifice. And sacrificers through knowledge are those to whom proper understanding of the meaing of the scriptures is a sacrifice.
+Sacrificers through study are those to whom the study of Rg-veda etc. accroding to rules is a sacrifice.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 प्राणायाम प्रत्याहाररूप योग ही जिनका यज्ञ है वे योगयज्ञा यानी योगरूप यज्ञ करनेवाले हैं। वैसे ही अन्य कई स्वाध्याययज्ञ और ज्ञानयज्ञकरनेवाले भी हैं। जिनका यथाविधि ऋग्वेद आदिका अभ्यासरूप स्वाध्याय ही यज्ञ है वे स्वाध्याययज्ञ करनेवाले हैं और शास्त्रोंका अर्थ जाननारूप ज्ञान जिनका यज्ञ है वे ज्ञानयज्ञ करनेवाले हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रत्याहारादीत्यादि-शब्देन यम-नियमासन-ध्यान-धारणासमाधयो गृह्यन्ते यथाविधि प्राङ्मुखत्व–पवित्र-पाणित्वाद्य्–अङ्ग-विधि-मनतिक्रम्येति यावत् व्रतानां तीक्ष्णीकरणमतिदृढत्वम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विदिप्पडि रिक्कादिगळिल् अप्पियासमे यक्ञमाग उडैय वेऱु सिलर् सुवात्याय यक्ञर्गळ्। सास्तिरत्तिल् उळ्ळ अर्त्तत्तै नऩ्ऱाग विसारित्तु अऱिन्द ञाऩमुडैयवर्गळ् ञाऩयक्ञर्गळ्।
 
 </details>
 
@@ -59,13 +79,19 @@ Sacrificers through study are those to whom the study of Rg-veda etc. accroding 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Others are yatayah, ascetics, who are deligent; samsita-vratah, in following severe vows. Those whose vows (vratah) have been fully sharpened (samsita), made very rigid, are samsita-vratah. \[Six kinds of sacrifices have been enumerated in this verse.\] Further,
+And sacrificers through knowledge are those to whom proper understanding of the meaing of the scriptures is a sacrifice. Others are yatayah, ascetics, who are deligent; samsita-vratah, in following severe vows. Those whose vows (vratah) have been fully sharpened (samsita), made very rigid, are samsita-vratah.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसी तरह कई यत्नशील संशित व्रतवाले हैं।
+इसी तरह कई यत्नशील संशित व्रतवाले हैं। जिनके व्रतनियम अच्छी प्रकार तीक्ष्ण किये हुए यानी सूक्ष्मशुद्ध किये हुए होते हैं वे पुरुष संशितव्रत कहलाते हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सिलर् तीविर मुयऱ्सि उडैयवर्गळाय् तीविरमाग विरदङ्गळैक् कडैप्पिडित्तु सूक्षममायुम्, सुत्तमायुम् उळ्ळ पुत्ति ऎवर्गळुक्कुळ् ळदो अवर्गळ् संसिद विरदर्गळ्।
 
 </details>
 
@@ -76,15 +102,15 @@ Others are yatayah, ascetics, who are deligent; samsita-vratah, in following sev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-जिनके व्रतनियम अच्छी प्रकार तीक्ष्ण किये हुए यानी सूक्ष्मशुद्ध किये हुए होते हैं वे पुरुष संशितव्रत कहलाते हैं।
+\[Six kinds of sacrifices have been enumerated in this verse.\] Further,
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-प्रत्याहारादीत्यादि-शब्देन यम-नियमासन-ध्यान-धारणासमाधयो गृह्यन्ते यथाविधि प्राङ्मुखत्व–पवित्र-पाणित्वाद्य्–अङ्ग-विधि-मनतिक्रम्येति यावत् व्रतानां तीक्ष्णीकरणमतिदृढत्वम्।
+मेलुम्
 
 </details>
 

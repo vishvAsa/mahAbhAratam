@@ -10,21 +10,23 @@ title = "01 ये शास्त्रविधिमुत्सृज्य"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-17.1 Tu, but; of Krsna, ka, what; is the nistha, state; tesam, of those-whosoever they may be; ye, who; being anvitah, endued; sraddhaya, with faith, with the idea that there is something hereafter; yajante, adore gods and others; utsriya, by ignoring, setting aside; sastra-vidhim, the unjunctions of the scriptures, the injunctions of the Vedas and the Smrtis; Is the state of those who are such sattvam, sattva; aho, or; rajah, rajas; or tamah, tamas; This is what is meant: Does the adoration of gods and others that they undertake come under the category of sattva or rajas or tamas; By 'those who, endued with faith, adore by ignoring the injunctions of the scriptures' are here meant those who, not finding any injunction which can be characterized as 'enjoined by the Vedas' 'or enjoined by the Smrtis', worship gods and others by merely observing the conduct of their elders.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.1॥ तस्मात् शास्त्रं प्रमाणं ते इस भगवद्वाक्यसे जिसको प्रश्नका बीज मिला है वह अर्जुन बोला --, जो कोई साधारण मनुष्य; शास्त्रविधिको -- शास्त्रकी आज्ञाको अर्थात् श्रुतिस्मृति आदि शास्त्रोंके विधानको छोड़कर श्रद्धासे अर्थात् आस्तिकबुद्धिसे युक्त यानी सम्पन्न होकर देवादिका पूजन करते हैं।
+॥17.1॥
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.1॥ आस्तिकानां नास्तिकानां च शास्त्रैक-चक्षुषां गतिरुक्ता संप्रत्यास्तिकानाम् एव शास्त्रानभिज्ञानां गति-जिज्ञासया पृच्छतीत्याह -- **तस्माद् इति।** यजन्त इति याग-ग्रहणं दानादेर् उपलक्षणम्।
+॥17.1॥ आस्तिकानां नास्तिकानां च शास्त्रैक-चक्षुषां गतिरुक्ता संप्रत्यास्तिकानाम् एव शास्त्रानभिज्ञानां गति-जिज्ञासया पृच्छतीत्याह -- **तस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(तस्मात् सास्त्रम् प्रमाणम् ते) ऎऩ्ऱबगवाऩुडैय वसऩत्ताल् विऩाविऱ्काऩ पीजम् (कारणम्) किडैत्त -
+
+अर्जुऩऩ् विऩविऩाऩ्।
 
 </details>
 
@@ -37,19 +39,27 @@ title = "01 ये शास्त्रविधिमुत्सृज्य"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But, on the other hand, those who, though aware of some scriptural injunction, discard them and worship the gods and others in ways contrary to the injunctions, are not meant here by 'those who, ignoring scriptural injunctions, adore…' Why; Because of the alifying phrase, 'being endued with faith'.
+17.1 Tu, but; of Krsna, ka, what; is the nistha, state; tesam, of those-whosoever they may be; ye, who; being anvitah, endued; sraddhaya, with faith, with the idea that there is something hereafter; yajante, adore gods and others; utsriya, by ignoring, setting aside; sastra-vidhim, the unjunctions of the scriptures, the injunctions of the Vedas and the Smrtis; Is the state of those who are such sattvam, sattva; aho, or; rajah, rajas; or tamah, tamas; This is what is meant: Does the adoration of gods and others that they undertake come under the category of sattva or rajas or tamas; By 'those who, endued with faith, adore by ignoring the injunctions of the scriptures' are here meant those who, not finding any injunction which can be characterized as 'enjoined by the Vedas' 'or enjoined by the Smrtis', worship gods and others by merely observing the conduct of their elders.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यहाँ ये शास्त्रविधिमुत्सृज्य यजन्ते श्रद्धयान्विताः इस कथनसे श्रुतिरूप या स्मृतिरूप किसी भी शास्त्रके विधानको न जानकर; केवल वृद्ध व्यवहारको आदर्श मानकर; जो श्रद्धापूर्वक देवादिका पूजन करते हैं; वे ही मनुष्य ग्रहण किये गये हैं।
+तस्मात् शास्त्रं प्रमाणं ते इस भगवद्वाक्यसे जिसको प्रश्नका बीज मिला है वह अर्जुन बोला --, जो कोई साधारण मनुष्य; शास्त्रविधिको -- शास्त्रकी आज्ञाको अर्थात् श्रुतिस्मृति आदि शास्त्रोंके विधानको छोड़कर श्रद्धासे अर्थात् आस्तिकबुद्धिसे युक्त यानी सम्पन्न होकर देवादिका पूजन करते हैं। यहाँ ये शास्त्रविधिमुत्सृज्य यजन्ते श्रद्धयान्विताः इस कथनसे श्रुतिरूप या स्मृतिरूप किसी भी शास्त्रके विधानको न जानकर; केवल वृद्ध व्यवहारको आदर्श मानकर; जो श्रद्धापूर्वक देवादिका पूजन करते हैं; वे ही मनुष्य ग्रहण किये गये हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-यदि वेदोक्तं विधिमपश्यन्तस्तमुत्सृजन्ति कथं तर्हि श्रद्दधाना यागादि कुर्वन्ति; नहि मानं विना श्रद्धया यागादि कर्तुं शक्यमित्याशङ्क्याह -- **श्रुतीति।**
+यजन्त इति याग-ग्रहणं दानादेर् उपलक्षणम्। यदि वेदोक्तं विधिमपश्यन्तस्तमुत्सृजन्ति कथं तर्हि श्रद्दधाना यागादि कुर्वन्ति; नहि मानं विना श्रद्धया यागादि कर्तुं शक्यमित्याशङ्क्याह -- **श्रुतीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एदो ऒरु सिलर् सादारण मऩिदर्गळ् सास्तिर विदाऩम् अदावदु सुरुदि, स्मिरुदि आगिय सास्तिरङ्गळिल् उळ्ळ कट्टळैगळै विट्टुविट्टु तेवादिगळै आस्तिक्य पुत्तियुडऩ् अदावदु सिरत्तैयुडऩ् पूजिक्किऱार्गळ्।
+
+इङ्गु (ये सास्त्र विदिमुत्स्रुज्य यजन्दे च्रत्तयाऩ्वि ता) ऎऩ्ऱु कूऱि इरुप्पदाल् सुरुदियिल् कूऱप्पट्ट लक्षणङ्गळै यो, स्म्रुदियिल् कूऱप्पट्ट लक्षणङ्गळैयो अऱियामल् पॆरियोर्गळुडैय नल्ऒऴुक्कत्तैये उदारणमागक् कॊण्डु सिरत्तैयुडऩ् तेवादि पूजै सॆय्गिऩ्ऱार्गळो अवैगळै ऎडुत्तुक् कॊळ्गिऱार्गळ्। आऩाल् ऎन्द मऩिदर्गळ् कॊञ्जम् सास्तिर विदि अऱिन्दिरुन्दालुम् अदै विट्टुविट्टु विदियऱ्ऱु तेवदादिगळै पूजै सॆय्गिऱार्गळो अवर्गळै इङ्गु ऎडुत्तुक् कॊळ्ळप्पडविल्लै।
 
 </details>
 
@@ -60,21 +70,9 @@ But, on the other hand, those who, though aware of some scriptural injunction, d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-For, it cannot be imagined that even when they are aware of some scriptural injunction about worship of gods and others, they discard this out of their faithlessness, and yet they engage in the worship of gods and others enjoined by those scriptures by becoming imbued with faith!
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-किंतु जो मनुष्य कुछ शास्त्रविधिको जानते हुए भी; उसको छोड़कर अविधिपूर्वक देवादिका पूजन करते हैं; वे ये शास्त्रविधिमुत्सृज्य यजन्ते इस कथनसे ग्रहण नहीं किये जा सकते।
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
-ननु शास्त्रीयं विधिं पश्यन्तो ऽपि केचित्तम् उपेक्ष्य स्वोत्प्रेक्षया यागादि कुर्वन्तो दृश्यन्ते तेषामिह ये शास्त्रविधिमुत्सृज्य इति ग्रहो भविष्यति नेत्य् आह -- **ये पुनर् इति।** तेषामत्रापरिग्रहे प्रश्न-पूर्वकं हेतुम् आह -- **कस्माद् इति।**
+ननु शास्त्रीयं विधिं पश्यन्तो ऽपि केचित्तम् उपेक्ष्य स्वोत्प्रेक्षया यागादि कुर्वन्तो दृश्यन्ते तेषामिह ये शास्त्रविधिमुत्सृज्य इति ग्रहो भविष्यति नेत्य् आह -- **ये पुनर् इति।**
 
 </details>
 
@@ -90,19 +88,27 @@ For, it cannot be imagined that even when they are aware of some scriptural inju
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore, by 'those who, endued with faith, adore by ignoring the injunctions of the scriptures' are here meant those very ones mentioned earlier.
+But, on the other hand, those who, though aware of some scriptural injunction, discard them and worship the gods and others in ways contrary to the injunctions, are not meant here by 'those who, ignoring scriptural injunctions, adore…' Why; Because of the alifying phrase, 'being endued with faith'. For, it cannot be imagined that even when they are aware of some scriptural injunction about worship of gods and others, they discard this out of their faithlessness, and yet they engage in the worship of gods and others enjoined by those scriptures by becoming imbued with faith!
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-पू₀ -- किसलिये ( ग्रहण नहीं किये जा सकते ) उ₀ -- श्रद्धासे युक्त हुए ( पूजन करते हैं ) ऐसा विशेषण दिया गया है इसलिये। क्योंकि देवादिके पूजाविषयक किसी भी शास्त्रको जानते हुए ही उसे अश्रद्धापूर्वक छोड़कर; उस शास्त्रद्वारा विधान की हुई देवादिकी पूजामें श्रद्धासे युक्त हुए बर्तते हैं; ऐसी कल्पना नहीं की जा सकती। अतः पहले बतलाये हुए मनुष्य ही ये शास्त्रविधिमुत्सृज्य यजन्ते श्रद्धयान्विताः इस कथनसे ग्रहण किये जाते हैं।
+किंतु जो मनुष्य कुछ शास्त्रविधिको जानते हुए भी; उसको छोड़कर अविधिपूर्वक देवादिका पूजन करते हैं; वे ये शास्त्रविधिमुत्सृज्य यजन्ते इस कथनसे ग्रहण नहीं किये जा सकते। पू₀ -- किसलिये ( ग्रहण नहीं किये जा सकते ) उ₀ -- श्रद्धासे युक्त हुए ( पूजन करते हैं ) ऐसा विशेषण दिया गया है इसलिये। क्योंकि देवादिके पूजाविषयक किसी भी शास्त्रको जानते हुए ही उसे अश्रद्धापूर्वक छोड़कर; उस शास्त्रद्वारा विधान की हुई देवादिकी पूजामें श्रद्धासे युक्त हुए बर्तते हैं; ऐसी कल्पना नहीं की जा सकती। अतः पहले बतलाये हुए मनुष्य ही ये शास्त्रविधिमुत्सृज्य यजन्ते श्रद्धयान्विताः इस कथनसे ग्रहण किये जाते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-शास्त्र-ज्ञानं तद् उपेक्षावतां ग्रहे ऽपि विशेषणम् अविरुद्धमित्याशङ्क्य व्याघातान्मैवमित्याह -- **देवादीति।** अश्रद्दधानतया तद् उत्सृज्येति संबन्धः। शास्त्रोक्तं विधिमधिगच्छताम् अपि तम-वधीर्य स्वेच्छया देव-पूजादौ प्रवृत्तानाम् आसुरेष्वेवान्तर्भावो यस्माद् अनन्तराध्याये सिद्धस् तस्माद् आस्तिकाधिकारे तेषां प्रसङ्गो नास्तीत्युपसंहरति -- **यस्माद् इति।** पूर्वोक्ताः शास्त्रानभिज्ञाः।
+तेषामत्रापरिग्रहे प्रश्न-पूर्वकं हेतुम् आह -- **कस्माद् इति।** शास्त्र-ज्ञानं तद् उपेक्षावतां ग्रहे ऽपि विशेषणम् अविरुद्धमित्याशङ्क्य व्याघातान्मैवमित्याह -- **देवादीति।** अश्रद्दधानतया तद् उत्सृज्येति संबन्धः। शास्त्रोक्तं विधिमधिगच्छताम् अपि तम-वधीर्य स्वेच्छया देव-पूजादौ प्रवृत्तानाम् आसुरेष्वेवान्तर्भावो यस्माद् अनन्तराध्याये सिद्धस् तस्माद् आस्तिकाधिकारे तेषां प्रसङ्गो नास्तीत्युपसंहरति -- **यस्माद् इति।** पूर्वोक्ताः शास्त्रानभिज्ञाः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल्?
+
+सिरत्तैयुडऩ् (पूजै सॆय्गिऱार्गळ्) ऎऩ्ऱु विसेषणम् सॊल्लप्पट्टिरुप्पदाल्। तेवर्गळ् मुदलियोरै ऎव्वाऱु पूजिप्पदु ऎऩ्ऱविदियुडऩ् कूडिय सास्तिरत्तै सिऱिदेऩुम् अऱिन्दे अदिल् सिरत्तै अऱ्ऱु सास्तिरत्तिल् विदिक्कप्पट्ट तेवादि पूजैयै सिरत्तैयुडऩ् सॆय्गिऱार्गळ् ऎऩ्ऱु कल्बिक्क मुडियादु ऎऩ्बदु ऎदऩालो अदऩाल् मुऩ्बु कूऱप्पट्टदै "ये सास्त्रविदिमुत्स्रुज्य यजन्दे च्रत्तयाऩ्विदा (ऎवर्गळ् सास्तिर विदियै विट्टु सिरत्तैयुडऩ् पूजिक्किऱार् कळो) ऎऩ्ऱु इङ्गु ऎडुत्तुक् कॊळ्ळ वेण्डुम्।
 
 </details>
 
@@ -113,15 +119,15 @@ Therefore, by 'those who, endued with faith, adore by ignoring the injunctions o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-An answer to this estion relating to a general topic cannot be given without splitting it up.
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 वृद्ध-व्यवहारानुसारिण इति यावत्। तैः श्रद्धया क्रियमाणं कर्म कुत्र पर्यवस्यतीति पृच्छति -- **तेषामिति।** का निष्ठेत्येतद् विवृणोति -- **सत्त्वम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे किरुष्ण! इप्पडिप्पट्टवर्गळुडैय निष्ट्टै ऎऩ्ऩ? अन्द निष्ट्टै सत्तुवमा? रजसा? अल्लदु तमसा? अवर्गळुडैय तेवदादि विषयमाऩ पूजैयाऩदु सात्वीगमा? राजसमा? अल्लदु तामसमा? ऎऩ्ऱु ऎदु कूऱप्पट्टदागिऱदु।
 
 </details>
 
@@ -136,7 +142,7 @@ An answer to this estion relating to a general topic cannot be given without spl
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence,-
+Therefore, by 'those who, endued with faith, adore by ignoring the injunctions of the scriptures' are here meant those very ones mentioned earlier. An answer to this estion relating to a general topic cannot be given without splitting it up. Hence,-
 
 </details>
 
@@ -149,6 +155,14 @@ Hence,-
 <details><summary>आनन्दगिरिः</summary>
 
 कार्याणां कारणैर् व्यपदेशम् आश्रित्य तात्पर्यम् आह -- **एतद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द विऩावाऩदु सामाऩ्य (मऩिदर्गळुक्काऩ) विषयमागुम्। आगैयाल् इदैप् पिरिक्कामल् पदिल् कूऱुवदु पॊरुत्तमल्ल ऎऩ्ऱु।
+
+श्रीबगवाऩुवास-
 
 </details>
 

@@ -12,19 +12,20 @@ title = "37 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.37 Esah, this; kamah, desire, is the enemy of the whole world, because of which the creatures incur all evil.
+3.37 Esah, this; kamah, desire, is the enemy of the whole world, because of which the creatures incur all evil. This desire when obstructed in any way turns into anger. Therefore, krodhah, anger, is also identical with this (desire).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.37॥
+॥3.37॥ यह काम जो सब लोगोंका शत्रु है जिसके निमित्तसे जीवोंको सब अनर्थोंकी प्राप्ति होती है वहीं यह काम किसी कारणसे बाधित होनेपर क्रोधके रूपमें बदल जाता है इसलिये क्रोध भी यही है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.37॥ संप्रति प्रतिवचनं प्रस्तौति **शृण्विति।** तस्य वैरित्वं स्फोरयति **सर्वेति।**
+॥3.37॥ संप्रति प्रतिवचनं प्रस्तौति **शृण्विति।** तस्य वैरित्वं स्फोरयति **सर्वेति।** अप्रस्तुतं किम् इति प्रस्तूयते तत्राह **यं त्वम् इति।** भगवच्छब्दार्थं निर्धारयितुं पौराणिकं वचनमुदाहरति **ऐश्वर्यस्येति।** समग्रस्येत्येतत् प्रत्य्-एकं विशेषणैः संबध्यते  
+अथ-शब्दस् तथा-शब्द-पर्यायः समुच्चयार्थः। मोक्ष-शब्देन तद् उपायो ज्ञानं विवक्ष्यते। उदाहृत-वचसस् तात्पर्यम् आह **ऐश्वर्यादीति।**
 
 </details>
 
@@ -37,14 +38,13 @@ title = "37 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This desire when obstructed in any way turns into anger. Therefore, krodhah, anger, is also identical with this (desire).
+It is rajoguna-samudbhavah, born of the ality of rajas; or, it is the origin of the ality of rajas.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अप्रस्तुतं किम् इति प्रस्तूयते तत्राह **यं त्वम् इति।** भगवच्छब्दार्थं निर्धारयितुं पौराणिकं वचनमुदाहरति **ऐश्वर्यस्येति।** समग्रस्येत्येतत् प्रत्य्-एकं विशेषणैः संबध्यते  
-अथ-शब्दस् तथा-शब्द-पर्यायः समुच्चयार्थः। मोक्ष-शब्देन तद् उपायो ज्ञानं विवक्ष्यते। उदाहृत-वचसस् तात्पर्यम् आह **ऐश्वर्यादीति।** स वाच्यो भगवान् इति संबन्धः। तत्रैव पौराणिकं वाक्यान्तरं पठति **उत्पत्तिम् इति।** भूतानाम् इति प्रत्य्-एकम् उत्पत्त्यादिभिः संबध्यते।
+स वाच्यो भगवान् इति संबन्धः। तत्रैव पौराणिकं वाक्यान्तरं पठति **उत्पत्तिम् इति।** भूतानाम् इति प्रत्य्-एकम् उत्पत्त्यादिभिः संबध्यते। कारणार्थौ चोत्पति-प्रलय-शब्दौ क्रियामात्रस्य पुरुषान्तर-गोचरत्व-संभवात्। आगतिर् गतिश् चेत्यागामिन्यौ संपदापदौ सूच्येते। वाक्यान्तरस्यापि तात्पर्यम् आह **उत्पत्त्यादीति।**
 
 </details>
 
@@ -58,13 +58,19 @@ This desire when obstructed in any way turns into anger. Therefore, krodhah, ang
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यह काम जो सब लोगोंका शत्रु है जिसके निमित्तसे जीवोंको सब अनर्थोंकी प्राप्ति होती है वहीं यह काम किसी कारणसे बाधित होनेपर क्रोधके रूपमें बदल जाता है इसलिये क्रोध भी यही है। यह काम रजोगुणसे उत्पन्न हुआ है अथवा यों समझो कि रजोगुणका उत्पादक है क्योंकि उत्पन्न हुआ काम ही रजोगुणको प्रकट करके पुरुषको कर्ममें लगाया करता है। तथा रजोगुणके कार्य सेवा आदिमें लगे हुए दुःखित मनुष्योंका ही यह प्रलाप सुना जाता है कि तृष्णा ही हमसे अमुक काम करवाती है इत्यादि।
+यह काम रजोगुणसे उत्पन्न हुआ है अथवा यों समझो कि रजोगुणका उत्पादक है क्योंकि उत्पन्न हुआ काम ही रजोगुणको प्रकट करके पुरुषको कर्ममें लगाया करता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कारणार्थौ चोत्पति-प्रलय-शब्दौ क्रियामात्रस्य पुरुषान्तर-गोचरत्व-संभवात्। आगतिर् गतिश् चेत्यागामिन्यौ संपदापदौ सूच्येते। वाक्यान्तरस्यापि तात्पर्यम् आह **उत्पत्त्यादीति।** वेत्तीत्युक्तः साक्षात्कारो विज्ञानमित्युच्यते समग्रैश्वर्यादि-संपत्ति-समुच्चयार्थश् चकारः। उक्त-लक्षणो भगवान् किमुक्तवान् इति तद् आह **काम इति।** कामस्य सर्व-लोक-शत्रुत्वं विशदयति **यन्निमित्तेति।**
+वेत्तीत्युक्तः साक्षात्कारो विज्ञानमित्युच्यते समग्रैश्वर्यादि-संपत्ति-समुच्चयार्थश् चकारः। उक्त-लक्षणो भगवान् किमुक्तवान् इति तद् आह **काम इति।** कामस्य सर्व-लोक-शत्रुत्वं विशदयति **यन्निमित्तेति।** तथापि कथं तस्यैव क्रोधत्वं तद् आह **स एष इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला उलगङ्गळुक्कुम् सत्तुरुवागिय कामत्तिऩ् निमित्तत्ताल् ऎल्ला पिराणिगळुक्कुम् ऎल्ला अऩर्त्तङ्गळुम् एऱ्पडुगिऱदु। अन्द काममाऩदु एदावदु ऒरु कारणत्तिऩाल् तडैप्पट्टु नासमडैन्दाल् अदुवे क्रोदमाग परिणमिक्किऱदु। आगैयाल् क्रोदमुम् कामम्दाऩ्।
 
 </details>
 
@@ -77,13 +83,19 @@ This desire when obstructed in any way turns into anger. Therefore, krodhah, ang
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It is rajoguna-samudbhavah, born of the ality of rajas; or, it is the origin of the ality of rajas. For, when desire comes into being, it instigates a person by arousing rajas. People who are engaged in service etc., which are effects of rajas, and who are stricken with sorrow are heard to lament, 'I have been led to act by desire indeed!' It is mahaasanah, a great devourer, whose food is enormous.
+For, when desire comes into being, it instigates a person by arousing rajas. People who are engaged in service etc., which are effects of rajas, and who are stricken with sorrow are heard to lament, 'I have been led to act by desire indeed!' It is mahaasanah, a great devourer, whose food is enormous.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तथापि कथं तस्यैव क्रोधत्वं तद् आह **स एष इति।** काम-क्रोधयोर् एव हेयत्वद्योतनार्थं कारणं कथयति **रजो-गुणेति।** कारण-द्वारा कामादेर् एव हेयत्वम् उक्त्वा कार्य-द्वारापि तस्य हेयत्वं सूचयति **रजो-गुणस्येति**।
+काम-क्रोधयोर् एव हेयत्वद्योतनार्थं कारणं कथयति **रजो-गुणेति।** कारण-द्वारा कामादेर् एव हेयत्वम् उक्त्वा कार्य-द्वारापि तस्य हेयत्वं सूचयति **रजो-गुणस्येति**।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्दक् काममाऩदु रजोगुणत्तिलिरुन्दु उण्डागिऱदु। अल् लदु अन्द काममे रजोगुणत्तै उऱ्पत्ति सॆय्यक्कूडियदाय् इरुक्किऱदु। एऩ् ऎऩिल् उत्पऩ्ऩमाऩ कामम्दाऩ् रजोगुणत्तै वॆळिप्पडुत्ति पुरुषऩै कर्मङ्गळिल् पिरविर्त्तिक्कच् चॆय्गिऱदु।
 
 </details>
 
@@ -95,15 +107,9 @@ It is rajoguna-samudbhavah, born of the ality of rajas; or, it is the origin of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-And hence, indeed, it is maha-papma, a great sinner.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा यह काम बहुत खानेवाला है।
+तथा रजोगुणके कार्य सेवा आदिमें लगे हुए दुःखित मनुष्योंका ही यह प्रलाप सुना जाता है कि तृष्णा ही हमसे अमुक काम करवाती है इत्यादि। तथा यह काम बहुत खानेवाला है।
 
 </details>
 
@@ -111,6 +117,12 @@ And hence, indeed, it is maha-papma, a great sinner.
 
 कामस्य पुरुष-प्रवर्तकत्वम् एव  
 न रजो-गुणजनकत्वमित्याशङ्क्याह **कामो हीति।** तत्रैवानुभवानुसारिणीं लोकप्रसिद्धिं प्रमाणयति **तृष्णया हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेरजोगुणत्तिऩुडैय कारियमागिय सेवै मुदलिय कर्मङ्गळिऩाल् तुक्कत्तै अडैन्द मऩिदर्गळ्, आसैयिऩाल् अल्लवा नाऩ् अडिमैयागि इन्द कारियङ्गळै सॆय्दु कॊण्डि रुक्किऱेऩ् ऎऩ्ऱु वरुन्दुगिऱार्गळ्।
 
 </details>
 
@@ -125,13 +137,25 @@ And hence, indeed, it is maha-papma, a great sinner.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For a being commits sin when goaded by desire. Therefore, viddhi, know; enam, this desire; to be vairinam, the enemy; iha, here in this world.
+And hence, indeed, it is maha-papma, a great sinner. For a being commits sin when goaded by desire. Therefore, viddhi, know; enam, this desire; to be vairinam, the enemy; iha, here in this world.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 इसलिये महापापी भी है क्योंकि कामसे ही प्रेरित हुआ जीव पाप किया करता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्य योग्या-योग्य-विभागम् अन्तरेण बहु-विषयत्वं दर्शयति **महाशन इति।** बहु-विषयत्व-प्रयुक्तं कर्म निर्दिशति **अत इति।** सर्व-विषयत्वे ऽपि कुतो ऽस्य पापत्वमित्याशङ्क्याह **कामेनेति।** कामस्योक्त-विशेषणवत्त्वे फलितम् आह **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(काममाऩदु) मिगुन्द पसि उडैयदाल् अदिगमाग साप्पिडक्कूडि यदु। आगैयाल् महाबाबि कामत्तिऩाल् तूण्डप्पट्टल्लवा जीवऩ् पाबत्तैच् चॆय्गिऱदु। आगैयाल् इन्द कामम् ताऩ् इन्द संसारत्तिऩ् विरोदि ऎऩ्ऱु अऱि।
 
 </details>
 
@@ -154,9 +178,9 @@ With the help of examples the Lord explains how it is an enemy:
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-तस्य योग्या-योग्य-विभागम् अन्तरेण बहु-विषयत्वं दर्शयति **महाशन इति।** बहु-विषयत्व-प्रयुक्तं कर्म निर्दिशति **अत इति।** सर्व-विषयत्वे ऽपि कुतो ऽस्य पापत्वमित्याशङ्क्याह **कामेनेति।** कामस्योक्त-विशेषणवत्त्वे फलितम् आह **अत इति।**
+ऎव्वाऱु अदु विरोदि ऎऩ्ऱु तिरुष्ट्टान्दङ्गळिऩाल् तॆळिवुबडुत्तुगिऱार्।
 
 </details>
 

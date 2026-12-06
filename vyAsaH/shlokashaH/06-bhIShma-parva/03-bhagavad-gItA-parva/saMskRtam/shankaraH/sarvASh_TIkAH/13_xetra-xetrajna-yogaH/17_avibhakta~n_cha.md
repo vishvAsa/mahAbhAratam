@@ -18,13 +18,19 @@ title = "17 अविभक्तञ् च"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.17॥
+॥13.17॥ तथा --, वह ज्ञेय प्रत्येक शरीरमें आकाशके समान अविभक्त और एक है। तो भी समस्त प्राणियोंमें विभक्त हुआसा स्थित है क्योंकि उसकी प्रतीति शरीरोंमें ही हो रही है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥13.16॥ ज्ञेयस्यास्तित्वे हेत्वन्तरमाह -- **किञ्चेति।** तद्धि प्रतिदेहं नभोवदेकं तद्भेदे मानाभावाद्भिन्नत्वे च घटवदनात्मत्वापातादतोऽद्वितीयं सर्वत्र प्रत्यग्भूतं ज्ञेयं नास्तीत्यतिसाहसमित्याह -- **अविभक्तं चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगायम् पोल् ऒव्वॊरु तेहत्तिलुम् ञेयवस्तुवाऩदु पिरिक्कप्पडामल् ऒऩ्ऱागवे इरुक्किऱदु। आऩालुम् ऎल् लाप् पिराणिगळिडत्तुम् पिरिक्कप्पट्टदु पोल् इरुक्किऱदु। एऩ् ऎऩिल् अदऩुडैय इरुप्पाऩदु तेहङ्गळिल् वॆळिप्पडैया कक् काणप्पडुवदाल्।
 
 </details>
 
@@ -38,13 +44,19 @@ title = "17 अविभक्तञ् च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And just as a rope etc. are with regard to a snake etc. That are falsely imagined, similarly that Knowable is bhutabhartr, the sustainer of all beings, sinced It sustains all during the period of their existence; grasisnu, the devourer, at the time of dissolution; and prabhavisnu, the originator, at the time of creation.
+And just as a rope etc. are with regard to a snake etc.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-तथा --, वह ज्ञेय प्रत्येक शरीरमें आकाशके समान अविभक्त और एक है।
+कथं तर्हि देहादेर्भेदधीरित्याशङ्क्य कल्पनयेत्याह -- **भूतेष्विति।** तत्र हेतुः -- **देहेष्विति।** कार्याणां स्थितिहेतुत्वाच्च ज्ञेयमस्तीत्याह -- **भूतेति।** निमित्तोपादानतया तेषां प्रलये प्रभवे च कारणत्वाच्च तदस्तीत्याह -- **प्रलयेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पूदङ्गळै स्तिदिगालत्तिल् ताङ्गुवदाल् पूदप्रुत् पिरळय कालत्तिल् ऎल्लाप् पिराणिगळैयुम् विऴुङ्गुवदाल् क्रसिष्णु: उत्पत्ति कालत्तिल् उऱ्पत्ति सॆय्युम् इयल्बिऩदायुम् उळ्ळदु। ऎव्वाऱु कयिऱु मुदलियवैगळिल् पाम्बु मुदलियवैगळ् मित् तैयाग कल्बिक्कप्पडुगिऱदो अव्वाऱु कल्बिक्कप्पडुगिऱदु।
 
 </details>
 
@@ -58,19 +70,25 @@ And just as a rope etc. are with regard to a snake etc. That are falsely imagine
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Further, it the Knowable is not perceived though existing everywhere, then It is darkness; Not!
+That are falsely imagined, similarly that Knowable is bhutabhartr, the sustainer of all beings, sinced It sustains all during the period of their existence; grasisnu, the devourer, at the time of dissolution; and prabhavisnu, the originator, at the time of creation. Further, it the Knowable is not perceived though existing everywhere, then It is darkness; Not!
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तो भी समस्त प्राणियोंमें विभक्त हुआसा स्थित है क्योंकि उसकी प्रतीति शरीरोंमें ही हो रही है। तथा वह ज्ञेय स्थितिकालमें भूतभर्तृ -- भूतोंका धारणपोषण करनेवाला; प्रलयकालमें ग्रसिष्णु -- सबका संहार करनेवाला और उत्पत्तिके समय प्रभविष्णु -- सबको उत्पन्न करनेवाला है; जैसे कि मिथ्याकल्पित सर्पादिके ( उत्पत्ति; स्थिति और नाशके कारण ) रज्जु आदि होते हैं।
+तथा वह ज्ञेय स्थितिकालमें भूतभर्तृ -- भूतोंका धारणपोषण करनेवाला; प्रलयकालमें ग्रसिष्णु -- सबका संहार करनेवाला और उत्पत्तिके समय प्रभविष्णु -- सबको उत्पन्न करनेवाला है; जैसे कि मिथ्याकल्पित सर्पादिके ( उत्पत्ति; स्थिति और नाशके कारण ) रज्जु आदि होते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कथं तर्हि देहादेर्भेदधीरित्याशङ्क्य कल्पनयेत्याह -- **भूतेष्विति।** तत्र हेतुः -- **देहेष्विति।** कार्याणां स्थितिहेतुत्वाच्च ज्ञेयमस्तीत्याह -- **भूतेति।**
+तर्हि,कार्यकारणत्वस्य वस्तुत्वान्नाद्वैतमित्याशङ्क्याह -- **यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎङ्गुम् सत्वस्तुवाऩदु इरुन्दालुम् नमक्कुप् पुलप् पडाददाल् (विळङ्गाददाल्) अन्द ञेयवस्तु इरुळ्(तमस्) ताऩ् ऎऩ्ऱाल् अव्वाऱु अल्ल।
 
 </details>
 
@@ -84,12 +102,6 @@ Further, it the Knowable is not perceived though existing everywhere, then It is
 <details><summary>गम्भीरानन्दः</summary>
 
 What then;
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-निमित्तोपादानतया तेषां प्रलये प्रभवे च कारणत्वाच्च तदस्तीत्याह -- **प्रलयेति।** तर्हि,कार्यकारणत्वस्य वस्तुत्वान्नाद्वैतमित्याशङ्क्याह -- **यथेति।**
 
 </details>
 

@@ -14,19 +14,27 @@ title = "11 बलम् बलवताम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.11 I am the balam, strength, ability, virility; balavatam, of the strong. That strength, again, is kama-raga-vivarjitam, devoid of passion and attachment.
+7.11 I am the balam, strength, ability, virility; balavatam, of the strong. That strength, again, is kama-raga-vivarjitam, devoid of passion and attachment. Kamah is passion, hankering for things not at hand. Ragah is attachment, fondness for things acired. I am the strength that is devoid of them and is necessary merely for the maintenance of the body etc., but not that strength of the worldly which causes hankering and attachment.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.11॥ बलवानोंका जो कामना और आसक्तिसे रहित बल ओज सामर्थ्य है वह मैं हूँ।
+॥7.11॥ बलवानोंका जो कामना और आसक्तिसे रहित बल ओज सामर्थ्य है वह मैं हूँ। ( अभिप्राय यह कि ) अप्राप्त विषयोंकी जो तृष्णा है उसका नाम काम है और प्राप्त विषयोंमें जो प्रीतितन्मयता है उसका नाम राग है उन दोनोंसे रहित केवल देह आदिको धारण करनेके लिये जो बल है वह मैं हूँ। जो संसारी जीवोंका बल कामना और आसक्तिका कारण है वह मैं नहीं हूँ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.11॥ यच् च बलवतां बलं तद् भूते मयि तेषां प्रोतत्वमित्याह **बलम् इति।** कामक्रोधादि-पूर्वकस्यापि बलस्यानुमतिं वारयति **तच् चेति।**
+॥7.11॥ यच् च बलवतां बलं तद् भूते मयि तेषां प्रोतत्वमित्याह **बलम् इति।** कामक्रोधादि-पूर्वकस्यापि बलस्यानुमतिं वारयति **तच् चेति।** कामरागयोर् एकार्थत्वमाशङ्क्यार्थ-भेदम् आवेदयति **कामस्तृष्णेत्यादिना।** विशेषण-सामर्थ्य-सिद्धं व्यावर्त्य दर्शयति **नत्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सामर्त्तियम् उळ्ळवर्गळुळ् सामर्त्तियमाग इरुक्किऱेऩ् अन्द सामर्त्तियम् काममुम्, रागमुमऱ्ऱदु।
+
+किडैक्काद विषयङ्गळिल् उळ्ळ आसै काममागुम्। किडैत्त विषयङ्गळिल् उळ्ळ रुसि रागमागुम्। इवै इरण्डुम् अऱ्ऱुदेहादिगळै ताङ्गुवदऱ्कु मात्तिरम् उळ्ळ सामर्त्तियमाग इरुक् किऱेऩ्। आऩाल् संसारिगळुडैय आसैक्कुम्, पऱ्ऱुक्कुम् (रागत् तिऱ्कुम्) कारणमाऩ सामर्त्तियम् ऎदुवो अदु अल्ल।
 
 </details>
 
@@ -40,19 +48,25 @@ title = "11 बलम् बलवताम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Kamah is passion, hankering for things not at hand. Ragah is attachment, fondness for things acired. I am the strength that is devoid of them and is necessary merely for the maintenance of the body etc., but not that strength of the worldly which causes hankering and attachment. Further, bhutesu, among creatures; I am that kamah, desire-such desires as for eating, drinking, etc. which are for the mere maintenance of the body and so on; which is dharma-aviruddhah, not contrary to righteousness, not opposed to scriptural injunctions; bharatarsabha, O scion of the Bharata dynasty.
+Further, bhutesu, among creatures; I am that kamah, desire-such desires as for eating, drinking, etc. which are for the mere maintenance of the body and so on; which is dharma-aviruddhah, not contrary to righteousness, not opposed to scriptural injunctions; bharatarsabha, O scion of the Bharata dynasty.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-( अभिप्राय यह कि ) अप्राप्त विषयोंकी जो तृष्णा है उसका नाम काम है और प्राप्त विषयोंमें जो प्रीतितन्मयता है उसका नाम राग है उन दोनोंसे रहित केवल देह आदिको धारण करनेके लिये जो बल है वह मैं हूँ। जो संसारी जीवोंका बल कामना और आसक्तिका कारण है वह मैं नहीं हूँ। तथा हे भरतश्रेष्ठ प्राणियोंमें जो धर्मसे अविरुद्ध शास्त्रानुकूल कामना है जैसे देहधारणमात्रके लिये खानेपीनेकी इच्छा आदि वह ( इच्छारूप) काम भी मैं ही हूँ।
+तथा हे भरतश्रेष्ठ प्राणियोंमें जो धर्मसे अविरुद्ध शास्त्रानुकूल कामना है जैसे देहधारणमात्रके लिये खानेपीनेकी इच्छा आदि वह ( इच्छारूप) काम भी मैं ही हूँ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कामरागयोर् एकार्थत्वमाशङ्क्यार्थ-भेदम् आवेदयति **कामस्तृष्णेत्यादिना।** विशेषण-सामर्थ्य-सिद्धं व्यावर्त्य दर्शयति **नत्विति।**
+शास्त्रार्थाविरुद्ध-काम-भूते मयि तथा-विध-कामवतां भूतानां प्रोतत्वं विवक्षित्वाह **किञ्चेति।** धर्माविरुद्धं काममुदाहरति **यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे परदर्षब ! मेलुम् पिराणिगळिडत्तु उळ्ळ तर्मत्तिऱ्कु विरोदमिल्लाद सास्तिरत्तिऱ्कु अऩुगूलमाऩ कामम् (आसै) ऎदुवो अदु तेहत्तै ताङ्गुवदऱ्काग उळ्ळ साप्पिडुदल्, नीर् कुडित्तल् मुदलिय विषयङ्गळिल् उळ्ळ काममागुम्। अन्द काममाग नाऩ् इरुक्किऱेऩ्।
 
 </details>
 
@@ -69,9 +83,9 @@ Moreover,
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-शास्त्रार्थाविरुद्ध-काम-भूते मयि तथा-विध-कामवतां भूतानां प्रोतत्वं विवक्षित्वाह **कि़ञ्चेति।** धर्माविरुद्धं काममुदाहरति **यथेति।**
+मेलुम्
 
 </details>
 

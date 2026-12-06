@@ -12,7 +12,7 @@ title = "10 प्रयाणकाले मनसाऽचलेन"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-8.10 Prayana-kale, at the time of death; after first brining the mind under control in the lotus of the heart, and then lifting up the vital force-through the nerve going upward-by gradually gaining control over (the rudiments of nature such as) earth etc. \[Space, air, fire, water and earth.\] and after that, samyak, avesya, having fully fixed; pranam, the Prana (vital force); madhye, between; the bhruvoh, eye-brows, without losing attention; acalena manasa, with an unwavering mind; he, the yogi possessed of such wisdom, yuktah, imbued; bhaktya, with devotion, deep love; ca eva, as also; yoga-balena, \[Yoga means spiritual absorption, the fixing of the mind on Reality alone, to the exclusion of any other object.\] with the strength of concentration-i.e; imbued with that (strength) also, consisting in steadfastness of the mind arising from accumulation of impressions resulting from spiritual absorption; upaiti, reaches; tam, that; div yam, resplendent; param, supreme; purusam, Person, described as 'the Omniscient, the Ancient,' etc. The Lord again speaks of Brahman which is sought to be attained by the process going to be stated, and which is described through such characteristics as, 'What is declared by the knowers of the Vedas,'etc.:
+8.10 Prayana-kale, at the time of death; after first brining the mind under control in the lotus of the heart, and then lifting up the vital force-through the nerve going upward-by gradually gaining control over (the rudiments of nature such as) earth etc. \[Space, air, fire, water and earth.\] and after that, samyak, avesya, having fully fixed; pranam, the Prana (vital force); madhye, between; the bhruvoh, eye-brows, without losing attention; acalena manasa, with an unwavering mind; he, the yogi possessed of such wisdom, yuktah, imbued; bhaktya, with devotion, deep love; ca eva, as also; yoga-balena, \[Yoga means spiritual absorption, the fixing of the mind on Reality alone, to the exclusion of any other object.\] with the strength of concentration-i.e; imbued with that (strength) also, consisting in steadfastness of the mind arising from accumulation of impressions resulting from spiritual absorption; upaiti, reaches; tam, that; div yam, resplendent; param, supreme; purusam, Person, described as 'the Omniscient, the Ancient,' etc.
 
 </details>
 
@@ -28,6 +28,12 @@ title = "10 प्रयाणकाले मनसाऽचलेन"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मरणगालत्तिल् सलऩमऱ्ऱ मऩदिऩाल् पक्तियुडऩ् कूडिय योग पलम् ऎऩ्ऱाल् समादियिऩाल् उण्डाऩ संस्कारत्तिऩाल् एऱ्पट्ट सित्तत्तिऩ् स्तिरत्तऩ्मैयाऩदु योगबलमागुम्। मुदलिल् सित्तत्तै ह्रुदय पुण्डरीगत्तिल् वसप्पडुत्ति मेले सॆल्लुम् सुषुम्ऩा नाडियिऩाल् सित्तत्तिऩ् ऒव्वॊरु पूमिगैयैयुम् किरममाग जॆयित्तु पुरुवत्तिऩ् मत्तियिल् पिराणऩै निलैनिऱुत्ति नऩ्ऱाग सावदाऩम् सॆय्दुगॊण्डु अप्पडिप्पट्ट पुत्तिमाऩागिय योगि कविम् पुराणम् मुदलिय लक्षणङ्गळुडऩ् कूडिय अन्द सेदऩात्मगमाऩ मेलाऩ पुरुषऩै अडैगिऱाऩ्। अन्द पुरुषऩ् पिरगास वडिविऩऩ्।
+
+</details>
+
 </details>
 
   
@@ -36,9 +42,21 @@ title = "10 प्रयाणकाले मनसाऽचलेन"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+The Lord again speaks of Brahman which is sought to be attained by the process going to be stated, and which is described through such characteristics as, 'What is declared by the knowers of the Vedas,'etc.:
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
 भूमिजयक्रमेणेत्यत्र भूम्यादीनां पञ्चानां भूतानां जयो वशीकरणं तस्य तस्य भूतस्य स्वाधीनचेष्टावैशिष्ट्यं तद्द्वारेणेत्येतदुच्यते। स तमित्यादि व्याचष्टे -- **स एवमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् पगवाऩाऩवर् इऩि कूऱप्पोगुम् उबायङ्गळाल् अडैवदऱ्कु योक्कियमाऩ पिरह्मत्तैप् पऱ्ऱि (वेदवित् वदन्द्ति) मुदलिय विसेषण, विसेष्यङ्गळाल् पिरदिबादऩम् सॆय्यप्पोगिऱार्। (विळक्कि कूऱप्पोगिऱार्)
 
 </details>
 

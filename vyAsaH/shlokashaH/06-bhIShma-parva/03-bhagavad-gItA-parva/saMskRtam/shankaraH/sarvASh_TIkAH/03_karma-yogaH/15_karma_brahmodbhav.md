@@ -10,19 +10,25 @@ title = "15 कर्म ब्रह्मोद्भवम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.15 Again, \[a different reading in place of this is: 'Tat ca vividham karma kuto jatamityaha, From where did those various kinds of action originate; In reply the Lord says…' Still another reading is: 'Tat ca karma brahmodbhavam iti aha, And the Lord says: That action has the Vedas as its origin.'-vide A.A., 1936, p. 116). Astekar's reading is: Tat ca evam vidham karma kuto jatamityaha, And from where has this kind of aciton originated; The answers this.'-Tr.\] viddhi, know; that karma, action; is brahmodbhavam, it has Brahma, the Veda, as its udbhavam, origin. \[Here Ast. adds 'revealer'-Tr.\] Further, Brahma, called the Veda, is aksara-samudbhavam, it has aksara, the Immutable, Brahman, the supreme Self, as its source.
+3.15 Again, \[a different reading in place of this is: 'Tat ca vividham karma kuto jatamityaha, From where did those various kinds of action originate; In reply the Lord says…' Still another reading is: 'Tat ca karma brahmodbhavam iti aha, And the Lord says: That action has the Vedas as its origin.'-vide A.A., 1936, p. 116). Astekar's reading is: Tat ca evam vidham karma kuto jatamityaha, And from where has this kind of aciton originated; The answers this.'-Tr.\] viddhi, know; that karma, action; is brahmodbhavam, it has Brahma, the Veda, as its udbhavam, origin.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.15॥
+॥3.15॥ और उस क्रियारूप कर्मको तू वेदरूप ब्रह्मसे उत्पन्न हुआ जान अर्थात् कर्मकी उत्पत्तिका कारण वेद है ऐसे जान और वेदरूप ब्रह्म अक्षरसे उत्पन्न हुआ है अर्थात् अविनाशी परब्रह्म परमात्मा वेदकी उत्पत्तिका कारण है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.15॥ यद् अपूर्व-हेतुत्वेन कर्मोक्तं तत्किं चैत्य-वन्दनादि किं वाग्निहोत्रादीति संदिहानं प्रत्याह **कर्मेति।**
+॥3.15॥ यद् अपूर्व-हेतुत्वेन कर्मोक्तं तत्किं चैत्य-वन्दनादि किं वाग्निहोत्रादीति संदिहानं प्रत्याह **कर्मेति।** किम् इति कर्मणो ब्रह्मोद्भवत्वमुच्यते सर्वस्य तद् उद्भवत्वाविशेषाद् इत्य् आशङ्क्याह **ब्रह्म वेद इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्ममाऩदु वेदरूबमाऩ पिरह्मत्तिलिरुन्दु उण्डाऩदु ऎऩ्ऱाल् इदऩ् पॊरुळ् कर्मत्तिऩ् उऱ्पत्तिक्कुक् कारणम् वेदमागुम् ऎऩ्ऱु अऱि। इव्वाऱु अऱिन्द वेद रूबमाऩ पिरह्म माऩदु अक्षरत्तिलिरुन्दु उण्डाऩदु। इदऩ् पॊरुळ् ऎऩ्ऩवॆऩिल् अविनासियायुम्, परप्रह्मामायुमुळ्ळ परमात्मा वेदत्तिऩ् उऱ्पत्तिक्कुक् कारणमागिऱदु।
 
 </details>
 
@@ -36,13 +42,13 @@ title = "15 कर्म ब्रह्मोद्भवम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is the meaning.
+\[Here Ast. adds 'revealer'-Tr.\] Further, Brahma, called the Veda, is aksara-samudbhavam, it has aksara, the Immutable, Brahman, the supreme Self, as its source. This is the meaning.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-और उस क्रियारूप कर्मको तू वेदरूप ब्रह्मसे उत्पन्न हुआ जान अर्थात् कर्मकी उत्पत्तिका कारण वेद है ऐसे जान और वेदरूप ब्रह्म अक्षरसे उत्पन्न हुआ है अर्थात् अविनाशी परब्रह्म परमात्मा वेदकी उत्पत्तिका कारण है। वेदरूप ब्रह्म साक्षात् परमात्मा नामक अक्षरसे पुरुषके निःश्वासकी भाँति उत्पन्न हुआ है इसलिये वह सब अर्थोंको प्रकाशित करनेवाला होनेके कारण सर्वगत है।
+ब्रह्म तर्हि वेदाख्यम् अनादि-निधनम् इति तत्राह **ब्रह्म पुनर् इति।** अक्षरात्मनो वेदस्य पुनरक्षरेभ्यः सकाशाद् एव समुद्भवो न संभवतीत्याशङ्क्याह **अक्षरम् इति।**
 
 </details>
 
@@ -63,14 +69,22 @@ Since the Veda came out, like the breath of a man, from the supreme Self Itself,
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा यज्ञविधिमें वेदकी प्रधानता होनेके कारण वह सर्वगत होता हुआ ही सदा यज्ञमें प्रतिष्ठित है।
+वेदरूप ब्रह्म साक्षात् परमात्मा नामक अक्षरसे पुरुषके निःश्वासकी भाँति उत्पन्न हुआ है इसलिये वह सब अर्थोंको प्रकाशित करनेवाला होनेके कारण सर्वगत है। तथा यज्ञविधिमें वेदकी प्रधानता होनेके कारण वह सर्वगत होता हुआ ही सदा यज्ञमें प्रतिष्ठित है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-किम् इति कर्मणो ब्रह्मोद्भवत्वमुच्यते सर्वस्य तद् उद्भवत्वाविशेषाद् इत्य् आशङ्क्याह **ब्रह्म वेद इति।** ब्रह्म तर्हि वेदाख्यम् अनादि-निधनम् इति तत्राह **ब्रह्म पुनर् इति।** अक्षरात्मनो वेदस्य पुनरक्षरेभ्यः सकाशाद् एव समुद्भवो न संभवतीत्याशङ्क्याह **अक्षरम् इति।** ब्रह्मेत्यक्षरमेवोक्तं तत् कथं तस्मादेवोद्भवतीत्याशङ्क्य ब्रह्म-शब्दार्थम् उक्तम् एव स्मारयति **ब्रह्म वेद इति।** ननु ब्रह्म-शब्दितस्य वेदस्यापि पौरुषेयत्वात् प्रामाण्य-संदेहात्  
+ब्रह्मेत्यक्षरमेवोक्तं तत् कथं तस्मादेवोद्भवतीत्याशङ्क्य ब्रह्म-शब्दार्थम् उक्तम् एव स्मारयति **ब्रह्म वेद इति।** ननु ब्रह्म-शब्दितस्य वेदस्यापि पौरुषेयत्वात् प्रामाण्य-संदेहात्  
 कथं त्वद्-उक्तम् अग्निहोत्रादिकं कर्म निर्धारयितुं शक्यते तत्राह **यस्माद् इति।** कथं तर्हि तस्य यज्ञे प्रतिष्ठितत्वं सर्वगतत्वे विशेषायोगाद् इत्याशङ्क्याह **सर्व-गतम् अपीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् वेदरूब पिरह्ममाऩदु साक्षात् परमात्मा ऎऩप्पडुम् अक्षर पुरुषऩिडत्तिल् मूच्चुक्काऱ्ऱु पोल् उत्पऩ् ऩमागिऱदो अदऩाल् ऎल्ला अर्त्तङ्गळैयुम् पिरगासिक्कच् चॆय्वदाल् सर्वगदम् ऎऩप्पडुगिऱदु।
+
+यक्ञविदिगळुक्कु वेदमाऩदु पिरदाऩमाय् इरुप्पदाल् अदु सर्वगदमाय् ऎप्पॊऴुदुम् यक्ञत्तिल् निलैबॆऱ्ऱिरुक्किऱदु।
 
 </details>
 

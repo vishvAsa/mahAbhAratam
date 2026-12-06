@@ -24,7 +24,13 @@ title = "18 ऊर्ध्वङ् गच्छन्ति"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.18॥ सात्त्विकादि-ज्ञान-कर्म-फलान्युक्त्वानुक्त-संग्रहार्थं सामान्येनोपसंहरति -- **किञ्चेति।**
+॥14.18॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सत्वगुणम् विरुत्ति अडैन्दवर्गळ् तेवलोगम् मुदलि वैगळै अडैगिऱार्गळ्। रजोगुणम् विरुत्ति अडैन्दवर् कळ् मत्तियलोग मऩिदर्गळिडत्तिल् पिऱक्किऱार्गळ्।
 
 </details>
 
@@ -39,19 +45,25 @@ title = "18 ऊर्ध्वङ् गच्छन्ति"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Tamasah, those who conform to tamas, jaghanya-gunavrttasthah \[A variant reading is vrttisthah.-Tr.\], who conform to actions of the lowest ality of tamas, those who are attached to its actions-sleep, laziness, etc.-, the foolish; gacchanti, go; adhah, down, (i.e.) they are born among cattle etc. The association, owing to the false ignorance in the form of 'being seated in Nature', that an individual soul has with the gunas-in the form of happiness, sorrow and delusion, and which are matters of experience in such ways as, 'I am happy,' 'I am sorrowful,' 'I am ignorant,'-that (association) is the cause of the individual soul's mundane existence characterized by coming to have births in good and bad species. This was stated briefly in the earlier chapter. Elaborating that here in the text beginning with, 'the alities, viz sattva, rajas and tamas, born of Nature' (5), the Lord has said that the nature of the alities, the conduct conforming to the alities, and the power to bind that the alities have through actions conforming to them, and also the course of a person under the bondage, of behaviour conforming to the alities,-all this is false knowledge; it has ignorance as its root and is the cause of bondage.
+Tamasah, those who conform to tamas, jaghanya-gunavrttasthah \[A variant reading is vrttisthah.-Tr.\], who conform to actions of the lowest ality of tamas, those who are attached to its actions-sleep, laziness, etc.-, the foolish; gacchanti, go; adhah, down, (i.e.) they are born among cattle etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा --, सत्त्वगुणमें यानी सात्त्विक भावोंमें स्थित पुरुष उच्च स्थानको जाते हैं अर्थात् देवलोक आदि उच्च लोकोंमें उत्पन्न होते हैं। और राजस पुरुष बीचमें रहते हैं अर्थात् मनुष्ययोनियोंमें उत्पन्न होते हैं। तथा जघन्य गुणके आचरणोंमें स्थित हुए अर्थात् जो जघन्य -- निन्दनीय गुण है; उस तमोगुणके कार्य -- निद्रा और आलस्य आदिमें स्थित हुए मूढ़ -- तामसी पुरुष नीचे गिरते हैं -- वे पशु; पक्षी आदि योनियोंमें उत्पन्न होते हैं।
+तथा --, सत्त्वगुणमें यानी सात्त्विक भावोंमें स्थित पुरुष उच्च स्थानको जाते हैं अर्थात् देवलोक आदि उच्च लोकोंमें उत्पन्न होते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-वक्ष्यमाण-फल-द्वारापि सत्त्वादि-ज्ञानम् इत्यर्थः। सत्त्व-गुणस्य वृत्तं शोभनं ज्ञानं कर्म वा तत्र तिष्ठन्तीति तथा।
+सात्त्विकादि-ज्ञान-कर्म-फलान्युक्त्वानुक्त-संग्रहार्थं सामान्येनोपसंहरति -- **किञ्चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+निन्दैक्कुरिय कुणमागिय तमसिल् विरुत्ति अडैन्दवर्गळ् तूक्कम्, सोम्बल् मुदलियवैगळिल् आसक्ति उडैयवर् कळायुम् उळ्ळ मूडर्गळागिय तामसर्गळ् पसु मुदलिय कीऴ् पिऱप्पै अडैगिऱार्गळ्।
 
 </details>
 
@@ -68,13 +80,25 @@ Tamasah, those who conform to tamas, jaghanya-gunavrttasthah \[A variant reading
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Now, it is necessary to state that Liberation follows from right knowledge. Hence the Lord says:
+The association, owing to the false ignorance in the form of 'being seated in Nature', that an individual soul has with the gunas-in the form of happiness, sorrow and delusion, and which are matters of experience in such ways as, 'I am happy,' 'I am sorrowful,' 'I am ignorant,'-that (association) is the cause of the individual soul's mundane existence characterized by coming to have births in good and bad species. This was stated briefly in the earlier chapter. Elaborating that here in the text beginning with, 'the alities, viz sattva, rajas and tamas, born of Nature' (5), the Lord has said that the nature of the alities, the conduct conforming to the alities, and the power to bind that the alities have through actions conforming to them, and also the course of a person under the bondage, of behaviour conforming to the alities,-all this is false knowledge; it has ignorance as its root and is the cause of bondage. Now, it is necessary to state that Liberation follows from right knowledge. Hence the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+और राजस पुरुष बीचमें रहते हैं अर्थात् मनुष्ययोनियोंमें उत्पन्न होते हैं। तथा जघन्य गुणके आचरणोंमें स्थित हुए अर्थात् जो जघन्य -- निन्दनीय गुण है; उस तमोगुणके कार्य -- निद्रा और आलस्य आदिमें स्थित हुए मूढ़ -- तामसी पुरुष नीचे गिरते हैं -- वे पशु; पक्षी आदि योनियोंमें उत्पन्न होते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-राजसा रजो-गुण-निमित्ते ज्ञाने कर्मणि वा निरताः।
+वक्ष्यमाण-फल-द्वारापि सत्त्वादि-ज्ञानम् इत्यर्थः। सत्त्व-गुणस्य वृत्तं शोभनं ज्ञानं कर्म वा तत्र तिष्ठन्तीति तथा। राजसा रजो-गुण-निमित्ते ज्ञाने कर्मणि वा निरताः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+प्रक्रुदियिल् निलैबॆऱ्ऱदाऩ (प्रगिरुदियै आत्मावाग ऎण्णिय) मित्या ञाऩमुडैयवऩुक्कु सुग, तुक्क, मोहात्मग माऩ पोग रूप् कुणङ्गळिऩाल् नाऩ् सुगि, तुक्कि, मूडऩ् आग इरुक्किऱेऩ् ऎऩ्ऱु इव्वाऱु पऱ्ऱु ऎवऩुक्कु उळ्ळदो अन्दप् पऱ्ऱुदाऩ् पुरुषऩ् नल्लदायुम्, तीमैयायुम् उळ्ळ पिऱप्पुगळै ऎडुक्कुम् पुरुषऩुडैय संसारत्तिऱ्कुक् कारणमागिऱदु ऎऩ्ऱु सुरुक्कमाग मुऩ् अत्यायत्तिल् ऎदु कूऱप्पट्टदो अदु इङ्गु (सत्वम् रजस् तम इदि कुणा:प्रक्रुदि सम्बवा:) ऎऩ्ऱु आरम्बित्तु, कुणत्तिऩ् स्वरूबम्, कुणङ्गळिऩ् विरुत्तियुम्, (सॆय्गैयुम्) कुणङ्गळ् तमदु विरुत्तियिऩाल् पन्दप्पडुवदुम्, कुणविरुत्ति यिल् पन्दप्पट्ट पुरुषऩुडैय कदि ऎऩ्ऱु कूऱप्पट्ट इवै यॆल्लाम् मित्याञाऩम्, अक्ञाऩमूलम् पन्दगारणम् ऎऩ् पदै विरिवागक् कूऱि इप्पॊऴुदु सम्यक्तर्सऩत्तिऩाल् मोक्षम् कूऱवेण्डुम् ऎऩ्ऱु पगवाऩ् कूऱुगिऱार्-
 
 </details>
 

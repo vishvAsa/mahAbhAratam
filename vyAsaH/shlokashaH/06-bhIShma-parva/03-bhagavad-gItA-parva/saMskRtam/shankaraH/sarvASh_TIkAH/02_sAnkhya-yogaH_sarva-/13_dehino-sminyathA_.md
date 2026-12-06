@@ -27,7 +27,13 @@ title = "13 देहिनोऽस्मिन्यथा देहे"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.13॥ ननु पूर्वं देहं विहायापूर्वं देहमुपाददानस्य विक्रियावत्त्वेनोत्पत्ति-विनाशवत्त्व-विभ्रमः समुद्भवेद् इति शङ्कते **तत्रेति।**
+॥2.13॥ ननु पूर्वं देहं विहायापूर्वं देहमुपाददानस्य विक्रियावत्त्वेनोत्पत्ति-विनाशवत्त्व-विभ्रमः समुद्भवेद् इति शङ्कते **तत्रेति।** अशोच्यत्व-प्रतिज्ञायां नित्यत्वे हेतौ कृते सतीति यावत्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेगमाऩदु ऎवऩुक्कु इरुक्किऱदो अवऩ् तेहि। अन्द तेहियिऩुडैय ऎऩ्ऱाल् तेहत्तै उडैय आत्माविऱ्कु इन्द सरीरत्तिल् ऎव्वाऱु पाल्यावस्त्तै,यौवऩावस्त्तै, जीर्णा वस्त्तैयाऩ मूप्पु ऎऩ्ऱ अऩ्योऩ्य विलक्षण स्वबाव मुडैय मूऩ्ऱु अवस्तैगळ् उडैयदागिऩ्ऱऩ।
 
 </details>
 
@@ -41,13 +47,25 @@ title = "13 देहिनोऽस्मिन्यथा देहे"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-These three states are mutually distinct. On these, when the first state gets destroyed the Self does not get destroyed; when the second state comes into being It is not born.
+These three states are mutually distinct.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इनमें पहली अवस्थाके नाशसे आत्मका नाश नहीं होता और दूसरी अवस्थाकी उत्पत्तिसे आत्माकी उत्पत्ति नहीं होती तो फिर क्या होता है कि निर्विकार आत्माको ही दूसरी और तीसरी अवस्थाकी प्राप्ति होती हुई देखी गयी है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अशोच्यत्व-प्रतिज्ञायां नित्यत्वे हेतौ कृते सतीति यावत्।
+अवस्थाभेदे सत्य् अपि वस्तुतो विक्रियाभावाद् आत्मनो नित्यत्वमुपपन्नमित्य् उत्तर-श्लोकेन दृष्टान्तावष्टम्भेन प्रतिपादयतीत्याह **दृष्टान्तम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द अवस्त्तैगळुळ् मुदल् अवस्तै नासम् आगुम् पॊऴुदु (आत्मा) नासमावदिल्लै। इरण्डावदु अवस्तै उण्डागुम् पॊऴुदु आत्मा उण्डावदिल्लै। आऩाल्, किरियै अऱ्ऱ आत्माविऱ्के इरण्डावदु मूऩ्ऱावदु अवस्तैगळिऩ् प्राप्त्तियाऩदु काणप्पडुगिऱदु।
 
 </details>
 
@@ -61,15 +79,21 @@ These three states are mutually distinct. On these, when the first state gets de
 
 <details><summary>गम्भीरानन्दः</summary>
 
-What then; It is seen that the Self, which verily remains unchanged, acires the second and third states.
+On these, when the first state gets destroyed the Self does not get destroyed; when the second state comes into being It is not born.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इनमें पहली अवस्थाके नाशसे आत्मका नाश नहीं होता और दूसरी अवस्थाकी उत्पत्तिसे आत्माकी उत्पत्ति नहीं होती तो फिर क्या होता है कि निर्विकार आत्माको ही दूसरी और तीसरी अवस्थाकी प्राप्ति होती हुई देखी गयी है। वैसे ही निर्विकार आत्माको ही देहान्तरकी प्राप्ति अर्थात् इस शरीरसे दूसरे शरीरका नाम देहान्तर है  
+वैसे ही निर्विकार आत्माको ही देहान्तरकी प्राप्ति अर्थात् इस शरीरसे दूसरे शरीरका नाम देहान्तर है  
   
 उसकी प्राप्ति होती है ( होती हुईसी दीखती है )।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे (इन्द) तेहत्तैक्काट्टिलुम् वेऱु तेहत्तिऩ् अडैवु ऎऩ्बदु किरियै अऱ्ऱआत्माविऱ्के ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -85,7 +109,7 @@ What then; It is seen that the Self, which verily remains unchanged, acires the 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Tatha, similar, indeed; is Its, the unchanging Self's dehantarapraptih, acisition of another body, a body different from the present one. This is the meaning. Tatra, this being so; dhirah, an intelligent person; na, does not; muhyati, get deluded.
+What then; It is seen that the Self, which verily remains unchanged, acires the second and third states. Tatha, similar, indeed; is Its, the unchanging Self's dehantarapraptih, acisition of another body, a body different from the present one. This is the meaning. Tatra, this being so; dhirah, an intelligent person; na, does not; muhyati, get deluded.
 
 </details>
 
@@ -97,7 +121,15 @@ Tatha, similar, indeed; is Its, the unchanging Self's dehantarapraptih, acisitio
 
 <details><summary>आनन्दगिरिः</summary>
 
-अवस्थाभेदे सत्य् अपि वस्तुतो विक्रियाभावाद् आत्मनो नित्यत्वमुपपन्नमित्य् उत्तर-श्लोकेन दृष्टान्तावष्टम्भेन प्रतिपादयतीत्याह **दृष्टान्तम् इति।** न केवलम् आगमादेवात्मनो नित्यत्वं किंत्ववस्थान्तरवज्-जन्मान्तरे पूर्व-संस्कारानुवृत्तेश्चेत्याह **देहिन इति।** देहवत्त्वं तस्मिन्नहं-ममाभिमान-भाक्त्वम्। तासाम् इति निर्धारणे षष्ठी। आत्मनः श्रुति-स्मृत्य्-उपपत्तिभिर् नित्यत्व-ज्ञानम्। धीमानित्यत्र धीर् विवक्ष्यते। एवं सतीति।
+न केवलम् आगमादेवात्मनो नित्यत्वं किंत्ववस्थान्तरवज्-जन्मान्तरे पूर्व-संस्कारानुवृत्तेश्चेत्याह **देहिन इति।** देहवत्त्वं तस्मिन्नहं-ममाभिमान-भाक्त्वम्। तासाम् इति निर्धारणे षष्ठी। आत्मनः श्रुति-स्मृत्य्-उपपत्तिभिर् नित्यत्व-ज्ञानम्। धीमानित्यत्र धीर् विवक्ष्यते। एवं सतीति। तत्त्वतो विक्रियाभावान् नित्यत्वे समधिगते सतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तीरऩ् ऎऩ्ऱाल् पुत्तिमाऩ् (ञाऩि) ञाऩि ऒरुबॊऴुदुम् मोहत्तै अडैय माट्टाऩ्।
+
+आत्मा नित्तियम् ऎऩ्ऱु ञाऩिक्कु आत्मा विनासम् उण्डु ऎऩ्ऱविषयत्तिल् मोहम् एऱ्पडाविट्टालुम् सीदोष्ण, सुग तुक्कत्तिऩाल् एऱ्पडुवदऩ् कारणमाग एऱ्पडुम् लौगिग मोह मुम्, अव्वाऱेसुगमाऩदु नष्टमागुम् पोदुम् तुक्कमाऩदु एऱ्पडुम् पोदु उण्डागुम् सोगमुम् काणप्पडुगिऱदे ऎऩ्ऱु अर्च्चुऩऩुडैय वसऩमाग सङ्गै सॆय्दु पगवाऩ् मेले कूऱुगिऱार्।
 
 </details>
 
@@ -105,16 +137,6 @@ Tatha, similar, indeed; is Its, the unchanging Self's dehantarapraptih, acisitio
 
   
 इत्य् एतद् अर्जुनस्य वचनम् आशङ्क्य भगवान् आह
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आनन्दगिरिः</summary>
-
-तत्त्वतो विक्रियाभावान् नित्यत्वे समधिगते सतीत्यर्थः।
-
-</details>
-
-</details>
 
 </details>
 

@@ -17,13 +17,19 @@ title = "14 सन्तुष्टः सततम्"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.14॥ तथा जो सदा ही सन्तुष्ट है अर्थात् देह स्थितिके कारणरूप पदार्थोंकी लाभ हानिमें जिसके जो कुछ होता है वही ठीक है ऐसा अलम् भाव हो गया है; इस प्रकार जो गुणयुक्त वस्तुके लाभमें और उसकी हानिमें सदा ही सन्तुष्ट रहता है। तथा जो समाहितचित्त; जीते हुए स्वभाववाला और दृढ़ निश्चयवाला है अर्थात् आत्मतत्त्वके विषयमें जिसका निश्चय स्थिर हो चुका है।
+॥12.14॥ तथा जो सदा ही सन्तुष्ट है अर्थात् देह स्थितिके कारणरूप पदार्थोंकी लाभ हानिमें जिसके जो कुछ होता है वही ठीक है ऐसा अलम् भाव हो गया है; इस प्रकार जो गुणयुक्त वस्तुके लाभमें और उसकी हानिमें सदा ही सन्तुष्ट रहता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥12.14॥ अक्षरोपासकस्य ज्ञानवतो विशेषणान्तराण्याह -- **संतुष्ट इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेहम् निलैत्तऩ् पॊरुट्टु किडैत्तालुम्, किडैक्काविट् टालुम् ऎप्पॊऴुदुम् पोदुम् ऎऩ्ऱमऩप्पाऩ्मैयाल् सन्दोषम् उळ्ळवऩ्। अव्वाऱेनल्लदु किडैत्तालुम् किडैक्काविट्टालुम् ऎप्पॊऴुदुम् मगिऴ्च्चियाय् इरुप्पवऩ्। समनिलैयिल् उळ्ळ सित् तत्तै उडैय योगि, वसम् सॆय्यप्पट्ट (मऩदु) स्वबावम् उडै यवऩ् यदात्मा। आत्मदत्तुव विषयत्तिल् तिड निच्चयमुळ्ळवऩ्।
 
 </details>
 
@@ -37,9 +43,9 @@ title = "14 सन्तुष्टः सततम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-Yogi, who is a yogi, a man of concentrated mind; yata-atma, who has self-control, whose body and organs are under control; drdha-niscayah, who has firm conviction-with regard to the reality of the Self; arpita-mano-buddhih, who has dedicated his mind and intellect; mayi, to Me-(i.e.) a monk whose mind (having hte characteristics of reflection) and intellect (possessed of the faculty of taking decisions) are dedicated to, fixed on, Me alone; sah yah, he who is; such a modbhaktah, devotee of Mine; is priyah, dear; me, to Me.
+तथा जो समाहितचित्त; जीते हुए स्वभाववाला और दृढ़ निश्चयवाला है अर्थात् आत्मतत्त्वके विषयमें जिसका निश्चय स्थिर हो चुका है।
 
 </details>
 
@@ -59,19 +65,25 @@ Yogi, who is a yogi, a man of concentrated mind; yata-atma, who has self-control
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It was hinted in the Seventh Chapter, 'For I am very much dear to the man of Knowledge, and he too is dear to Me' (7.17).
+Yogi, who is a yogi, a man of concentrated mind; yata-atma, who has self-control, whose body and organs are under control; drdha-niscayah, who has firm conviction-with regard to the reality of the Self; arpita-mano-buddhih, who has dedicated his mind and intellect; mayi, to Me-(i.e.) a monk whose mind (having hte characteristics of reflection) and intellect (possessed of the faculty of taking decisions) are dedicated to, fixed on, Me alone; sah yah, he who is; such a modbhaktah, devotee of Mine; is priyah, dear; me, to Me.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा जो मुझमें अर्पण किये हुए मनबुद्धिवाला है अर्थात् जिस संन्यासीका संकल्प विकल्पात्मक मन और निश्चयात्मिका बुद्धि ये दोनों मुझमें समर्पित हैं -- स्थापित हैं। जो ऐसा मेरा भक्त है वह मेरा प्यारा है।
+तथा जो मुझमें अर्पण किये हुए मनबुद्धिवाला है अर्थात् जिस संन्यासीका संकल्प विकल्पात्मक मन और निश्चयात्मिका बुद्धि ये दोनों मुझमें समर्पित हैं -- स्थापित हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-स्थिरत्वं कुतर्कादिनानभिभवनीयत्वम्।
+स्थिरत्वं कुतर्कादिनानभिभवनीयत्वम्। मद्-भक्तो मद्-भजन-परो ज्ञान-वानिति यावत्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सङ्गल्बात्मगमाऩ मऩदैयुम् निच्चयात्मगमाऩ पुत्तियैयुम् ऎऩ्ऩिडत्तिलेये निलैबॆऱच् चॆय्द सन्नियासिये (मयि अर्प्पिद मऩोबुत्ति:) ऎवऩ् इव्वाऱाऩ पक्तऩो अवऩ् ऎऩक्कुप् पिरियमाऩवऩ्।
 
 </details>
 
@@ -84,19 +96,25 @@ It was hinted in the Seventh Chapter, 'For I am very much dear to the man of Kno
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That is being elaborated here.
+It was hinted in the Seventh Chapter, 'For I am very much dear to the man of Knowledge, and he too is dear to Me' (7.17). That is being elaborated here.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ज्ञानीको मैं अत्यन्त प्यारा हूँ और वह मुझे प्रिय है इस प्रकार जो सप्तम अध्यायमें सूचित किया गया था उसीका यहाँ विस्तारपूर्वक वर्णन किया जाता है।
+जो ऐसा मेरा भक्त है वह मेरा प्यारा है। ज्ञानीको मैं अत्यन्त प्यारा हूँ और वह मुझे प्रिय है इस प्रकार जो सप्तम अध्यायमें सूचित किया गया था उसीका यहाँ विस्तारपूर्वक वर्णन किया जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-मद्-भक्तो मद्-भजन-परो ज्ञान-वानिति यावत्। ज्ञानवतो भगवत्-प्रियत्वे प्रमाणम् आह -- **प्रियो हीति।** किमर्थं तर्हि पुनरुच्यते तत्राह -- **तदिहेति।**
+ज्ञानवतो भगवत्-प्रियत्वे प्रमाणम् आह -- **प्रियो हीति।** किमर्थं तर्हि पुनरुच्यते तत्राह -- **तदिहेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+“प्रियो हि ञाऩिऩो अत्यर्त्तमहम् स स मम प्रिय:” ऎऩ्ऱु एऴावदु अत्यायत्तिल् सूसिक्कप्पट्टदु, अदु इङ्गे वर्णऩै सॆय्यप्पट्टुळ्ळदु।
 
 </details>
 

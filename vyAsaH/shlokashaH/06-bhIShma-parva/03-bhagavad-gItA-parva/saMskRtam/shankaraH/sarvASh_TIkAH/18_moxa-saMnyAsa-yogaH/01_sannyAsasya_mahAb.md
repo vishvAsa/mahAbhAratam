@@ -9,21 +9,15 @@ title = "01 सन्न्यासस्य महाबाहो"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-18.1 O mighty-armed Hrsikesa, kesi-nisudana, O slayer of (the demon) Kesi; icchami, I want; veditum, to know; prthak, severally, through their mutual distinctions; tattvam, the truth, the intrinsic nature, i.e. the real meaning; sannyasasya, of sannyasa, i.e. the meaning of the word sannyasa, ca, as also; tyagasya, of tyaga, i.e. the meaning of the word tyaga.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥18.1॥
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 ॥18.1॥ पूर्वैर् अध्यायैर् विस्तरेण यतस्ततो विक्षिप्ततयोक्तमर्थं सुख-प्रतिपत्त्य्-अर्थं संक्षेपेणोपसंहृत्याभिधातुमध्यायान्तरम् अवतारयति -- **सर्वस्यैवेति।** उपसंहृत्य वक्तव्य इति संबन्धः। किं चोपनिषत्सु इतस्ततो विस्तृतस्यार्थस्य बुद्धिसौकर्यार्थमस्मिन्नध्याये संक्षिप्ताभिधानं कर्तव्यम् उपनिषदां गीतानां चैकार्थत्वाद् इत्य् आह -- **सर्वश् चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द अत्यायत्तिल् कीदा सास्तिरम् मुऴुवदिऩ् अर्त्तत् तैयुम्, ऎल्ला वेदङ्गळिऩ् अर्त्तत्तैयुम् सुरुक्कमागक् कूऱवेण्डुम् ऎऩ्ऱु इन्द अत्तियायम् आरम्बिक्कप्पडुगिऱदु।
 
 </details>
 
@@ -37,21 +31,21 @@ title = "01 सन्न्यासस्य महाबाहो"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Kesi was a demon who had assumed the form of a horse, and Lord Vasudeva had killed him.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-इस अध्यायमें पहलेके सभी अध्यायोंमें कहा हुआ अभिप्राय मिलता है।
+॥18.1॥ इस अध्यायमें पहलेके सभी अध्यायोंमें कहा हुआ अभिप्राय मिलता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 कथं सर्वो ऽपि शास्त्रार्थो ऽस्मिन्नध्याये संक्षिप्योपसंह्रियते तत्राह -- **सर्वेषु हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदऱ्कु मुऩ्ऩुळ्ळ अत्तियायङ्गळिल् कूऱप्पट्ट अर्त्तमाऩदु इन्द अत्तियायत्तिल् अऱियप्पडुगिऱदु। अर्जुऩऩ् सन्निया सम्, तियागम् इवैगळिऩ् अर्त्तत्तिऩ् वेऱुबाट्टै अऱिव तऱ्कु इच्चैयुडऩ् कूऱिऩाऩ्।
 
 </details>
 
@@ -64,21 +58,27 @@ Kesi was a demon who had assumed the form of a horse, and Lord Vasudeva had kill
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence He is addressed by that name (Kesi-nisudana) by Arjuna. The word sannyasa and tyaga, used in various places in the preceding chapters, are not explicit in their implications.
+18.1 O mighty-armed Hrsikesa, kesi-nisudana, O slayer of (the demon) Kesi; icchami, I want; veditum, to know; prthak, severally, through their mutual distinctions; tattvam, the truth, the intrinsic nature, i.e. the real meaning; sannyasasya, of sannyasa, i.e. the meaning of the word sannyasa, ca, as also; tyagasya, of tyaga, i.e. the meaning of the word tyaga. Kesi was a demon who had assumed the form of a horse, and Lord Vasudeva had killed him. Hence He is addressed by that name (Kesi-nisudana) by Arjuna.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथापि अर्जुन केवल संन्यास और त्याग -- इन दो शब्दोंके अर्थोंका भेद जाननेकी इच्छासे ही प्रश्न करता है --,अर्जुन बोला -- हे महाबाहो हे हृषीकेश हे केशिनिषूदन मैं संन्यासका अर्थात् संन्यासशब्दके अर्थका और त्यागका अर्थात् त्यागशब्दके अर्थका तत्त्व -- यथार्थ स्वरूप अलगअलग विभागपूर्वक जानना चाहता हूँ। भगवान् वासुदेवने छलसे घोड़ेका रूप धारण करनेवाले केशि नामक असुरको मारा था; इसलिये वे उस,( केशिनिषूदन ) नामसे अर्जुनद्वारा सम्बोधित किये गये हैं।  
-  
-,
+तथापि अर्जुन केवल संन्यास और त्याग -- इन दो शब्दोंके अर्थोंका भेद जाननेकी इच्छासे ही प्रश्न करता है --,अर्जुन बोला -- हे महाबाहो हे हृषीकेश हे केशिनिषूदन मैं संन्यासका अर्थात् संन्यासशब्दके अर्थका और त्यागका अर्थात् त्यागशब्दके अर्थका तत्त्व -- यथार्थ स्वरूप अलगअलग विभागपूर्वक जानना चाहता हूँ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ननु वेदार्थश्चेद-शेषतोऽत्रोपसंजिहीर्षितस् तर्हि किम् इति त्यागेनैके संन्यास-योगाद् इति च वेदार्थैक-देश-विषयं प्रश्न-प्रतिवचनं तत्राह -- **अर्जुनस्त्व् इति।** पृथग् अनयोस् तत्त्वं वेदितुम् इच्छामीति विशेषणादपृथग्-अर्थस्तयोर् अस्तीति गम्यते। बुभुत्सितस्य प्रष्टव्यत्वाद् एकदेशे तद् अभावाद् उक्त-प्रश्नोपपत्तिर् इति भावः।
+ननु वेदार्थश्चेद-शेषतोऽत्रोपसंजिहीर्षितस् तर्हि किम् इति त्यागेनैके संन्यास-योगाद् इति च वेदार्थैक-देश-विषयं प्रश्न-प्रतिवचनं तत्राह -- **अर्जुनस्त्व् इति।** पृथग् अनयोस् तत्त्वं वेदितुम् इच्छामीति विशेषणादपृथग्-अर्थस्तयोर् अस्तीति गम्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे महाबाहो! हे ह्रुषिगेस! हे केसिऩिषू तऩ! सन्नियास अर्त्तत्तैयुम् अदऩुडैय स्वरूबत्तिऩ् उण् मैयाऩ तत्तुवत्तैयुम्, अव्वाऱेदियाग सप्तत्तिऩ् अर्त्तत् तैयुम् अदऩुडैय उण्मैयाऩ तत्तुवत्तैयुम् वॆव्वेऱाग पिरित्तु अऱिय विरुम्बुगिऱेऩ्।
+
+पगवाऩ् वासुदेवऩाऩवर् कुदिरै वडिवॆडुत्त केष ऎऩ्ऱ पॆयरुडैय असुरऩै सम्हारम् सॆय्दार्। अदऩाल् अवर् केसिऩिषूदऩ ऎऩ्ऱु अर्जुऩऩाल् विळिक्कप्पडुगिऱार्।
 
 </details>
 
@@ -92,7 +92,29 @@ Hence He is addressed by that name (Kesi-nisudana) by Arjuna. The word sannyasa 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore, in order to determine them for Arjuna who had put the estion,-
+The word sannyasa and tyaga, used in various places in the preceding chapters, are not explicit in their implications. Therefore, in order to determine them for Arjuna who had put the estion,-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+भगवान् वासुदेवने छलसे घोड़ेका रूप धारण करनेवाले केशि नामक असुरको मारा था; इसलिये वे उस,( केशिनिषूदन ) नामसे अर्जुनद्वारा सम्बोधित किये गये हैं।   
+  
+,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+बुभुत्सितस्य प्रष्टव्यत्वाद् एकदेशे तद् अभावाद् उक्त-प्रश्नोपपत्तिर् इति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अङ्गु मुऩ् अत्यायङ्गळिल् सन्नियासम्, तियागत्तैप् पऱ्ऱि कूऱि इरुन्दालुम् तॆळिवाग इल्लाददिऩाल् (अदऩैक् कुऱित् तुक्) केट्ट अर्जुऩऩुक्कु तॆळिवुबडुत्तुवदऱ्काग:-
+
+श्रीबगवाऩ् कूऱिऩार्-
 
 </details>
 

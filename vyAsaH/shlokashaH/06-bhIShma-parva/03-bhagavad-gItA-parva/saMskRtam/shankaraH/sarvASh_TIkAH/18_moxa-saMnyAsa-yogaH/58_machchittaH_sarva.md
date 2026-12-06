@@ -17,13 +17,19 @@ title = "58 मच्चित्तः सर्वदुर्गाणि"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.58॥
+॥18.58॥ मुझमें चित्तवाला होकर तू समस्त कठिनाइयोंको अर्थात् जन्ममरणरूप संसारके समस्त कारणोंको मेरे अनुग्रहसे तर जायगा -- सबसे पार हो जायगा।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.58॥
+॥18.58॥ किमतो भवति तदाह -- **मच्चित्त इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩ्ऩिडत्तिलेये निलैत्त सित्तमुळ्ळ नी ऎऩ्ऩुडैय अऩुक्किरहत्ताल् संसारत्तिल् उण्डागुम् ऎल्ला कष्ट नष्ट्टङ्गळैयुम् ताण्डिविडुवाय्। आऩाल् ऎऩ्ऩाल् उऩक्कु सॆय्यप्पट्ट उबदेसत्तै अहङ्गारत्ताल् नाऩ् पण्डिदऩ् ऎऩ्ऱु निऩैत्तुक् कॊण्डु नाऩ् केट्कमाट्टेऩ्। नाऩ् किरहिक् कमाट्टेऩ् ऎऩ्ऱाल् अदऩाल् नी नासत्तै अडैवाय्।
 
 </details>
 
@@ -36,19 +42,19 @@ title = "58 मच्चित्तः सर्वदुर्गाणि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Atha cet, if, on the other hand; tvam, you; na srosyasi, will not listen to, will not accept, My words; ahankarat, out of egotism, thinking 'I am learned'; then vinanksyasi, you will get destroyed, will court ruin. And this should not be thought of by you-'I am independent.
+Atha cet, if, on the other hand; tvam, you; na srosyasi, will not listen to, will not accept, My words; ahankarat, out of egotism, thinking 'I am learned'; then vinanksyasi, you will get destroyed, will court ruin.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-मुझमें चित्तवाला होकर तू समस्त कठिनाइयोंको अर्थात् जन्ममरणरूप संसारके समस्त कारणोंको मेरे अनुग्रहसे तर जायगा -- सबसे पार हो जायगा। परंतु यदि तू मेरे कहे हुए वचनोंको अहंकारसे मैं पण्डित हूँ ऐसा समझकर; नहीं सुनेगाग्रहण नहीं करेगा; तो नष्ट हो जायगा -- नाशको प्राप्त हो जायगा।
+परंतु यदि तू मेरे कहे हुए वचनोंको अहंकारसे मैं पण्डित हूँ ऐसा समझकर; नहीं सुनेगाग्रहण नहीं करेगा; तो नष्ट हो जायगा -- नाशको प्राप्त हो जायगा।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-किमतो भवति तदाह -- **मच्चित्त इति।** भीत्यापि प्रवर्तेतेति मन्वानो विपर्यये दोषमाह -- **अथ** **चेदिति।**
+भीत्यापि प्रवर्तेतेति मन्वानो विपर्यये दोषमाह -- **अथ** **चेदिति।**
 
 </details>
 
@@ -62,7 +68,13 @@ Atha cet, if, on the other hand; tvam, you; na srosyasi, will not listen to, wil
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Why should I follow another's bidding;'
+And this should not be thought of by you-'I am independent. Why should I follow another's bidding;'
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नाऩ् स्वदन्दिरमाऩवऩ् ऎदऩ् पॊरुट्टु मऱ्ऱवर् कूऱुवदै सॆय्यवेण्डुम् ऎऩ्ऱु करुदक्कूडादु ऎऩ्बदाल्-
 
 </details>
 

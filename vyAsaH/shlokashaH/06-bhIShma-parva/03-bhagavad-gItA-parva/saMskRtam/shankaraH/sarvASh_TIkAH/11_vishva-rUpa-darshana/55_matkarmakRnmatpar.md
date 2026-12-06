@@ -13,7 +13,7 @@ title = "55 मत्कर्मकृन्मत्परमो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.55 Pandava, O son of Pandu; yah, he who; mat-karma-krt, works for Me: work for Me is mat-karma; one who does it is mat-karma-krt-. Mat-paramah, who accepts Me as the supreme Goal: A servant does work for his master, but does not accept the master as his own supreme Goal to be attained after death; his one, however, who does work for Me, accepts Me alone as the supreme Goal.
+11.55 Pandava, O son of Pandu; yah, he who; mat-karma-krt, works for Me: work for Me is mat-karma; one who does it is mat-karma-krt-. Mat-paramah, who accepts Me as the supreme Goal: A servant does work for his master, but does not accept the master as his own supreme Goal to be attained after death; his one, however, who does work for Me, accepts Me alone as the supreme Goal. Thus he is matparamah-one to whom I am the supreme Goal-.
 
 </details>
 
@@ -29,6 +29,12 @@ title = "55 मत्कर्मकृन्मत्परमो"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩ् पॊरुट्टु कर्मम् सॆय्बवर् मत्कर्मक्रुत्। वेलैक्कारऩ् तऩ् ऎजमाऩुक्कागवे वेलै सॆय्गिऱाऩ्। आऩाल् इऱन्दबिऩ् ऎजमाऩऩै अडैवदिल्लै। आऩाल् ऎऩ् पॊरुट्टु वेलै सॆय्बवऩ् मेलाऩ कदियागिय ऎऩ्ऩैये अडैगिऱाऩ् ऎऩ्बदाल् (मत्परम:) नाऩ् मेलाऩवऩ्, मेलाऩ कदि आगैयाल्।
+
+</details>
+
 </details>
 
   
@@ -39,13 +45,27 @@ title = "55 मत्कर्मकृन्मत्परमो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thus he is matparamah-one to whom I am the supreme Goal-. So also he who is madbhaktah, devoted to me: He adores Me alone in all ways, with his whole being and full enthusiasm. Thus he is madbhaktah-. Sanga-varjitah, who is devoid of attachment for wealth, sons, friends, wife and relatives, Sanga means fondness, love; devoid of them-.
+So also he who is madbhaktah, devoted to me: He adores Me alone in all ways, with his whole being and full enthusiasm. Thus he is madbhaktah-. Sanga-varjitah, who is devoid of attachment for wealth, sons, friends, wife and relatives, Sanga means fondness, love; devoid of them-.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 तथा मेरा ही भक्त है अर्थात् जो सब प्रकारसे सब इन्द्रियोंद्वारा सम्पूर्ण उत्साहसे मेरा ही भजन करता है; ऐसा मेरा भक्त है। तथा जो धन; पुत्र; मित्र; स्त्री और बन्धुवर्गमें सङ्ग -- प्रीति -- स्नेहसे रहित है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न तत्रैव सर्व-प्रकारैर् भजनं धनादि-स्नेहा-कृष्टत्वाद् इत्याशङ्क्याह -- **सङ्गेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु ऎऩ्ऩैये ऎल्लाविदमागवुम्, ऎल्ला इन्दिरियमूल मागवुम् मिगवुम् उऱ्कासमाग तॊऴुगिऱाऩ् ऎऩ्बदाल् मत्पक्त: (ऎऩ् ऩुडैय पक्तऩ्)
+
+सॆल्वम् पुत्तिरऩ्, नण्बऩ्, मऩैवि, पन्दुक्कळ् इवर्गळिडत् तिल् आसै (पऱ्ऱु) अऱ्ऱु इरुत्तल् सङ्गवर्जिद: (पऱ्ऱिल्लादवऩ्)
 
 </details>
 
@@ -63,9 +83,21 @@ Nirvairah, who is free from enmity; sarva-bhutesu, towards all beings-berefit of
 
 </details>
 
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा सब भूतोंमें वैरभावसे रहित है अर्थात् अपना अत्यन्त अनिष्ट करनेकी चेष्टा करनेवालोंमें भी जो शत्रुभावसे रहित है।
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-न तत्रैव सर्व-प्रकारैर् भजनं धनादि-स्नेहा-कृष्टत्वाद् इत्याशङ्क्याह -- **सङ्गेति।**
+द्वेष-पूर्वकानिष्टाचरणं वैरमनपकारिषु तद् अभावे ऽपि भवत्येवापकारिष्विति शङ्कित्वाह -- **आत्मन इति।** एतच् च सर्वं संक्षिप्यानुष्ठानार्थम् उक्तम् एवम् अनुतिष्ठतो भगवत्-प्राप्तिर् अवश्यं-भाविनीत्युपसंहरति -- **अयम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्लाप् पिराणिगळिडत्तुम् अव्वाऱेदऩ्ऩै मिगवुम् कॊडुमै सॆय्बवऩाय् इरुप्पिऩुम् अवऩिडत्तुम् विरोदबावम् इल्लामल् इरुप्पवऩ्। निर्वैर: (विरोदत्तऩ्मै इल्लामल् इरुप्पवऩ्)
 
 </details>
 
@@ -85,13 +117,20 @@ Sah, he who is such a devotee of Mine; eti, attains; mam, Me. I alone am his sup
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा सब भूतोंमें वैरभावसे रहित है अर्थात् अपना अत्यन्त अनिष्ट करनेकी चेष्टा करनेवालोंमें भी जो शत्रुभावसे रहित है। ऐसा जो मेरा भक्त है; हे पाण्डव वह मुझे पाता है अर्थात् मैं ही उसकी परमगति हूँ; उसकी दूसरी कोई गति कभी नहीं होती। यह मैंने तुझे तेरे जाननेके लिये इष्ट उपदेश दिया है।
+ऐसा जो मेरा भक्त है; हे पाण्डव वह मुझे पाता है अर्थात् मैं ही उसकी परमगति हूँ; उसकी दूसरी कोई गति कभी नहीं होती। यह मैंने तुझे तेरे जाननेके लिये इष्ट उपदेश दिया है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-द्वेष-पूर्वकानिष्टाचरणं वैरमनपकारिषु तद् अभावे ऽपि भवत्येवापकारिष्विति शङ्कित्वाह -- **आत्मन इति।**
+तद् एवं भगवतो विश्वरूपस्य सर्वात्मनः सर्वज्ञस्य सर्वेश्वरस्य मत्-कर्मकृद् इत्यादि-न्यायेन क्रमम् उक्ति-फलम् अभिध्यानम् अभिवदता  
+तत्-पद-वाच्यो ऽर्थो व्यवस्थापितः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् इव्विदमाऩ पक्तऩो अदऩाल् अवऩ् ऎऩ्ऩैये अडैगिऱाऩ्। नाऩे अवर्गळुडैय मेलाऩ कदि (अडैयुम् इडम्) वेऱु ऒरु कदि किडैयादु। हे पाण्डव! उऩ्बॊरुट्टु इन्द पिरियमाऩ उबदेसमाऩदु ऎऩ्ऩाल् उबदेसम् सॆय्यप्पट्टदु।
 
 </details>
 
@@ -106,8 +145,13 @@ Sah, he who is such a devotee of Mine; eti, attains; mam, Me. I alone am his sup
 
 <details><summary>आनन्दगिरिः</summary>
 
-एतच् च सर्वं संक्षिप्यानुष्ठानार्थम् उक्तम् एवम् अनुतिष्ठतो भगवत्-प्राप्तिर् अवश्यं-भाविनीत्युपसंहरति -- **अयम् इति।** तद् एवं भगवतो विश्वरूपस्य सर्वात्मनः सर्वज्ञस्य सर्वेश्वरस्य मत्-कर्मकृद् इत्यादि-न्यायेन क्रमम् उक्ति-फलम् अभिध्यानम् अभिवदता  
-तत्-पद-वाच्यो ऽर्थो व्यवस्थापितः। इति श्रीमत्परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ एकादशो ऽध्यायः॥11॥
+इति श्रीमत्परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ एकादशो ऽध्यायः॥11॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ओम् तत्सदीदि श्रीमत्पगवत्कीदासू उबनिषत्सु प्रह्मवित् यायाम् योगसास्त्रे श्रीक्रुष्णार्जुऩ संवादे विच्वरूबदर् सऩम् नाम एगादसोत्याय:
 
 </details>
 

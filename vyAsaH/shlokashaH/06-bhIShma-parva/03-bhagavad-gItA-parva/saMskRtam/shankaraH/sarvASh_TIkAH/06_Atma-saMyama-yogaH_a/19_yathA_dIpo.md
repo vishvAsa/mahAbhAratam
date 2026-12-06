@@ -12,19 +12,25 @@ title = "19 यथा दीपो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.19 Yatha, as; a dipah, lamp; nivata-sthah, kept in a windless place; na ingate, does not flicker; sa upama, such is the simile-that with which something is compared is an upama (smile)-; smrta, thought of, by the knowers of Yoga who understand the movements of the mind; yoginah, for the yogi; yata-citasya, whose mind is under control; and yunjatah, who is engaged in; yogam, concentration; atmanah, on the Self, i.e. who is practising Self-absorption.
+6.19 Yatha, as; a dipah, lamp; nivata-sthah, kept in a windless place; na ingate, does not flicker; sa upama, such is the simile-that with which something is compared is an upama (smile)-; smrta, thought of, by the knowers of Yoga who understand the movements of the mind; yoginah, for the yogi; yata-citasya, whose mind is under control; and yunjatah, who is engaged in; yogam, concentration; atmanah, on the Self, i.e. who is practising Self-absorption. By dint of practising Yoga thus, when the mind, comparable to a lamp in a windless place, becomes concentrated, then-
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.19॥ उस योगीका जो समाधिस्थ चित्त है उसकी उपमा कही जाती है जैसे वायुरहित स्थानमें रखा हुआ दीपक विचलित नहीं होता वही उपमा आत्मध्यानका अभ्यास करनेवाले समाधिमें स्थित हुए योगीके जीते हुए अन्तःकरणकी चित्तगतिको प्रत्यक्ष देखनेवाले योगवेत्ता पुरुषोंने मानी है। जिससे किसीकी समानता की जाय उसका नाम उपमा है।
+॥6.19॥ उस योगीका जो समाधिस्थ चित्त है उसकी उपमा कही जाती है जैसे वायुरहित स्थानमें रखा हुआ दीपक विचलित नहीं होता वही उपमा आत्मध्यानका अभ्यास करनेवाले समाधिमें स्थित हुए योगीके जीते हुए अन्तःकरणकी चित्तगतिको प्रत्यक्ष देखनेवाले योगवेत्ता पुरुषोंने मानी है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.19॥ उपमा योगिनश् चित्त-स्थैर्यस्योदाहरणमित्य् अर्थः।
+॥6.19॥ उपमा योगिनश् चित्त-स्थैर्यस्योदाहरणमित्य् अर्थः। उपमाशब्दस्य प्रदीप-विषयत्व-सिद्ध्य्-अर्थं करणव्युत्पत्तिं दर्शयति **उपमीयत इति।** योगिनो यथोक्त-विशेषणवतश् चित्त-स्थैर्यस्यैति शेषः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु काऱ्ऱु इल्लाद इडत्तिल् वैक्कप्पट्ट तीबमाऩदु असैवऱ्ऱु इरुक्किऱदो ऎऩ्ऱउवमै अन्दक्करणत्तै वसप्पडुत्ति समादियै अडैन्द योगि, योगत्तै अऱिबवराय् सित्तत्तिऩ् पोक्कुगळै पिरत्यक्षमाय् काणुम् तऩ्मैयुळ्ळ योगियिऩ् सित्तत्तैक् कुऱित्तु कूऱप्पट्टदु।
 
 </details>
 
@@ -35,15 +41,15 @@ title = "19 यथा दीपो"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-By dint of practising Yoga thus, when the mind, comparable to a lamp in a windless place, becomes concentrated, then-
+जिससे किसीकी समानता की जाय उसका नाम उपमा है।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-उपमाशब्दस्य प्रदीप-विषयत्व-सिद्ध्य्-अर्थं करणव्युत्पत्तिं दर्शयति **उपमीयत इति।** योगिनो यथोक्त-विशेषणवतश् चित्त-स्थैर्यस्यैति शेषः।
+इव्वाऱु योगाप्पियास पलत्ताल् काऱ्ऱु अऱ्ऱ इडत्तिल् वैक्कप्पट्ट तीबम् पोल् एगाक्रम् (ऒरुमैप्पडुत्तप्पट्ट) सॆय्यप् पट्टदाय्-
 
 </details>
 

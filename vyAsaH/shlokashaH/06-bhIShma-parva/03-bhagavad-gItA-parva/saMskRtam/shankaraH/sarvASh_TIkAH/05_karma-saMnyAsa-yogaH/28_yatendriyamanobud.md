@@ -46,7 +46,7 @@ Having kept them out in this way, and (keeping) the caksuh, eyes; antare, at the
 <details><summary>आनन्दगिरिः</summary>
 
 विषय-प्रावण्यं परित्यज्य चक्षुर् अपि भ्रुवोर् मध्ये विक्षेप-परिहारार्थं कृत्वा प्राणापानौ च नासाभ्यन्तर् अचरण-शीलौ समौ न्यूनाधिक-वर्जितौ कुम्भकेन निरुद्धौ कृत्वा  
-करणानि सर्वाण्य् एवं संयम्य प्राणायामपरो भूत्वा किं कुर्याद् इत्य् अपेक्षायाम् आह **यतेन्द्रियेति।** इन्द्रियादि-संयमं कृत्वा मोक्षमेवापेक्षमाणो मनन-शीलः स्याद् इत्य् अर्थः।
+करणानि सर्वाण्य् एवं संयम्य प्राणायामपरो भूत्वा किं कुर्याद् इत्य् अपेक्षायाम् आह **यतेन्द्रियेति।**
 
 </details>
 
@@ -61,7 +61,7 @@ Having kept them out in this way, and (keeping) the caksuh, eyes; antare, at the
 
 <details><summary>गम्भीरानन्दः</summary>
 
-He should be vigata-iccha-bhaya-krodhah, free from desire, fear and anger. The monk yah, who; sada, ever remains thus; sah, he; is muktah yah, who;sada, ever remains thus; sah, he; is muktah, ever, verily free.
+He should be vigata-iccha-bhaya-krodhah, free from desire, fear and anger.
 
 </details>
 
@@ -73,7 +73,7 @@ He should be vigata-iccha-bhaya-krodhah, free from desire, fear and anger. The m
 
 <details><summary>आनन्दगिरिः</summary>
 
-ज्ञानातिशय-निष्ठस्य सर्वदेच्छादि-शून्यस्य संन्यासिनो मुक्तेर् अनायास-सिद्धत्वान्न तस्य किंचिद् अपि कर्तव्यमस्तीत्याह **विगतेति।**
+इन्द्रियादि-संयमं कृत्वा मोक्षमेवापेक्षमाणो मनन-शीलः स्याद् इत्य् अर्थः। ज्ञानातिशय-निष्ठस्य सर्वदेच्छादि-शून्यस्य संन्यासिनो मुक्तेर् अनायास-सिद्धत्वान्न तस्य किंचिद् अपि कर्तव्यमस्तीत्याह **विगतेति।**
 
 </details>
 
@@ -89,7 +89,7 @@ He should be vigata-iccha-bhaya-krodhah, free from desire, fear and anger. The m
 
 <details><summary>गम्भीरानन्दः</summary>
 
-He has no other Liberation to seek after. What is there to be realized by one who has his mind thus concentrated; The answer this is beig stated:
+The monk yah, who; sada, ever remains thus; sah, he; is muktah yah, who;sada, ever remains thus; sah, he; is muktah, ever, verily free. He has no other Liberation to seek after. What is there to be realized by one who has his mind thus concentrated; The answer this is beig stated:
 
 </details>
 

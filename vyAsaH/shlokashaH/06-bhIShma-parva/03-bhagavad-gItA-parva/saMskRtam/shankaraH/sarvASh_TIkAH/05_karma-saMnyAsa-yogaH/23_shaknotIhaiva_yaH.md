@@ -10,7 +10,7 @@ title = "23 शक्नोतीहैव यः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-5.23 Yah saknoti, one who can, is able to; sodhum, withstand; iha eva, here itself, while alive; prak, before; sarira-vimoksanat, departing from the body, till death-. Death is put as a limit because the impulse of desire and anger is certanily inevitable for a living person.
+5.23 Yah saknoti, one who can, is able to; sodhum, withstand; iha eva, here itself, while alive; prak, before; sarira-vimoksanat, departing from the body, till death-.
 
 </details>
 
@@ -22,7 +22,14 @@ title = "23 शक्नोतीहैव यः"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.23॥ उत्तर-श्लोकस्य तात्पर्यम् आह **अयं चेति।** श्रेयो-मार्ग-प्रतिपक्षत्वं कष्टतमत्वे हेतुस्तत्रैव हेत्वन्तरम् आह **सर्वेति।**
+॥5.23॥ उत्तर-श्लोकस्य तात्पर्यम् आह **अयं चेति।** श्रेयो-मार्ग-प्रतिपक्षत्वं कष्टतमत्वे हेतुस्तत्रैव हेत्वन्तरम् आह **सर्वेति।** प्रयत्नाधिक्यस्य कर्तव्यत्वे हेतुं सूचयति **दुर्निवार्य इति।** प्रसिद्धं हि कामक्रोधोद्भवस्य वेगस्य दुर्निवारत्वं  
+येन मातरम् अपि चाधिरोहति पितरम् अपि हन्ति तम् अवश्यं परिहर्तव्यं दर्शयति **शक्नोतीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द मऩिदऩ् इन्द जऩ्मत्तिलेये सरीरम् विडुवदऱ्कु मुऩ् अदावदु मरणत्तिऱ्कु मुऩ्बु वरैयिलुम् अदावदु जीवित्तुक् कॊण्डु इरुक्कुम्बॊऴुदे (कामक्रोदादिगळै) सहित्तुक् कॊळ्गिऱाऩ्।
 
 </details>
 
@@ -36,20 +43,25 @@ title = "23 शक्नोतीहैव यः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For this impulse has got infinite sources. One should not relax until his death.
+Death is put as a limit because the impulse of desire and anger is certanily inevitable for a living person. For this impulse has got infinite sources. One should not relax until his death.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जीवित पुरुषके अन्तःकरणमें कामक्रोधका वेग अवश्य ही होता है इसलिये मरणपर्यन्तकी सीमा की गयी है क्योंकि वह कामक्रोधजनित वेग अनेक निमित्तोंसे प्रकट होनेवाला है अतः मरनेतक उसका विश्वास न करे। ( सदैव उससे सावधान रहे ) यह अभिप्राय है।
+जीवित पुरुषके अन्तःकरणमें कामक्रोधका वेग अवश्य ही होता है इसलिये मरणपर्यन्तकी सीमा की गयी है क्योंकि वह कामक्रोधजनित वेग अनेक निमित्तोंसे प्रकट होनेवाला है अतः मरनेतक उसका विश्वास न करे।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-प्रयत्नाधिक्यस्य कर्तव्यत्वे हेतुं सूचयति **दुर्निवार्य इति।** प्रसिद्धं हि कामक्रोधोद्भवस्य वेगस्य दुर्निवारत्वं  
-येन मातरम् अपि चाधिरोहति पितरम् अपि हन्ति तम् अवश्यं परिहर्तव्यं दर्शयति **शक्नोतीति।** यथोक्तं वेगं बहिर्-अनर्थरूपेण परिणामात् प्रागेव देहान्तरुत्पन्नं यः सोढुं क्षमते तं स्तौति **स युक्त इति।** मरणसीमाकरणस्य तात्पर्यम् आह **मरणेति।** प्रसिद्धौ हि शब्दः। तत्र हेतुम् आह **अनन्तेति।** व्याध्य्-उपहतानां वृद्धानां च कामादि-वेगो न भवतीत्याशङ्क्याह **यावद् इति।** काम-क्रोधोद्भवं वेगं व्याख्यातुम् आदौ कामं मनो-विकार-विशेषत्वेन व्याचष्टे **काम इति।**
+यथोक्तं वेगं बहिर्-अनर्थरूपेण परिणामात् प्रागेव देहान्तरुत्पन्नं यः सोढुं क्षमते तं स्तौति **स युक्त इति।** मरणसीमाकरणस्य तात्पर्यम् आह **मरणेति।** प्रसिद्धौ हि शब्दः। तत्र हेतुम् आह **अनन्तेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मरणत्तै ऎल्लैयागक् कूऱियदु एऩॆऩिल् जीवित्तुक् कॊण्डिरुप्पवऩुक्कु अवसियम् एऱ्पडक्कूडिय कामक्रोदम् अदऩाल् एऱ्पडुम् वेगम्। आगैयाल् मरणम् वरैयिलुम् अदिल् नम्बिक्कै वैत्तल् कूडादु ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -64,19 +76,29 @@ For this impulse has got infinite sources. One should not relax until his death.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That is the idea. Kama, desire, is the hankering, thirst, with regard to a coveted object-of an earlier experience, and which is a source of pleasure-when it comes within the range of the senses, or is heard of or remembered.
+That is the idea. Kama, desire, is the hankering, thirst, with regard to a coveted object-of an earlier experience, and which is a source of pleasure-when it comes within the range of the senses, or is heard of or remembered. And krodha, anger, is that repulsion one has against what are adverse to oneself and are sources of sorrow, when they are seen, heard of or remembered. That impulse (veda) which has those desire and anger as its source (udbhava) is kama-krodha-udbhava-vegah.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-किसी अनुभव किये हुए सुखदायक इष्टविषयके इन्द्रियगोचर हो जानेपर यानी सुन जानेपर या स्मरण हो जानेपर उसको पानेकी जो लालसा तृष्णा होती है उसका नाम काम है। वैसे ही अपने प्रतिकूल दुःखदायक विषयोंके दीखने सुनायी देने या स्मरण होनेपर उनमें जो द्वेष होता है उसका नाम क्रोध है।
+( सदैव उससे सावधान रहे ) यह अभिप्राय है। किसी अनुभव किये हुए सुखदायक इष्टविषयके इन्द्रियगोचर हो जानेपर यानी सुन जानेपर या स्मरण हो जानेपर उसको पानेकी जो लालसा तृष्णा होती है उसका नाम काम है। वैसे ही अपने प्रतिकूल दुःखदायक विषयोंके दीखने सुनायी देने या स्मरण होनेपर उनमें जो द्वेष होता है उसका नाम क्रोध है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कथम् अस्य मनो-विकार-विशेषत्वं तद् आह **इन्द्रियेति।** कामो गर्धिस् तृष्णेति पर्यायाः सन्तः शब्दा मनो-विकार-विशेषे पर्यवस्यन्तीत्यर्थः। क्रोधश् च मनो-विकार-विशेषस्तद्वद् इत्याह **क्रोधश् चेति।**
+व्याध्य्-उपहतानां वृद्धानां च कामादि-वेगो न भवतीत्याशङ्क्याह **यावद् इति।** काम-क्रोधोद्भवं वेगं व्याख्यातुम् आदौ कामं मनो-विकार-विशेषत्वेन व्याचष्टे **काम इति।** कथम् अस्य मनो-विकार-विशेषत्वं तद् आह **इन्द्रियेति।** कामो गर्धिस् तृष्णेति पर्यायाः सन्तः शब्दा मनो-विकार-विशेषे पर्यवस्यन्तीत्यर्थः। क्रोधश् च मनो-विकार-विशेषस्तद्वद् इत्याह **क्रोधश् चेति।** तम् एव क्रोधं स्पष्टयति **आत्मन इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्दिरियङ्गळुक्कु कोच्चरमागिय (विषयमागिय) इष्ट्ट विषयत्तैक् केट्पदो, निऩैप्पदो अल्लदु अऩुबवित्तलो सुगत्तिऱ्कु कारणम् ऎऩ्ऱु अदिल् आसै वैप्पदे कामम्।
+
+तऩक्कु पिरदिगूलमाग तुक्कत्तिऱ्कु कारणमाऩवैगळै पार्त्तालो, केट्टालो, निऩैत्तालो अदऩाल् एऱ्पडुम्द्वेषम् क्रोदम् ऎऩप्पडुम्।
+
+कामत्तिऩालुम्, क्रोदत्तिऩालुम् वेगम् उण्डागिऱदु। मयिर्सिलिर्त्तल्, मलर्न्द कण्गळ्, मलर्न्द मुगम् मुदलाऩदै अऱिगुऱि याग वैत्तु अन्दक्करणत्तिऩ् कलक्क रूबमागिय कामक्रोदत्तिऩाल् उण्डाऩ वेगम्।
 
 </details>
 
@@ -91,7 +113,7 @@ That is the idea. Kama, desire, is the hankering, thirst, with regard to a covet
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And krodha, anger, is that repulsion one has against what are adverse to oneself and are sources of sorrow, when they are seen, heard of or remembered. That impulse (veda) which has those desire and anger as its source (udbhava) is kama-krodha-udbhava-vegah. The impulse arising from desire is a kind of mental agitation, and has the signs of horripilation, joyful eyes, face, etc. The impulse of anger has the signs of trembling of body, perspiration, bitting of lips, red eyes, etc. He who is able to withstand that impulse arising from desire and anger, sah narah, that man; is yuktah, a yogi; and sukhi, is happy, in this world.
+The impulse arising from desire is a kind of mental agitation, and has the signs of horripilation, joyful eyes, face, etc. The impulse of anger has the signs of trembling of body, perspiration, bitting of lips, red eyes, etc. He who is able to withstand that impulse arising from desire and anger, sah narah, that man; is yuktah, a yogi; and sukhi, is happy, in this world.
 
 </details>
 
@@ -103,8 +125,16 @@ And krodha, anger, is that repulsion one has against what are adverse to oneself
 
 <details><summary>आनन्दगिरिः</summary>
 
-तम् एव क्रोधं स्पष्टयति **आत्मन इति।** एवं काम-क्रोधौ व्याख्याय  
+एवं काम-क्रोधौ व्याख्याय  
 तयोर् उत्कटत्वावस्थात्मनो वेगस्य ताभ्यामुत्पत्तिमुपन्यस्यति **ताविति।** यथोक्त-वेगावगमोपायम् उपदिशति **रोमाञ्चन-हृष्ट-नेत्रेत्यादिना।** उभय-विध-वेगं यो जीवन्नेव सोढुं शक्नोति तं पुरुषधौरेयत्वेन स्तौति **तम् इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उडम्बु पडबडप्पु अडैदल्, वेर्त्तल्, उदट्टैक् कडित्तल्, सिवन्द कण्गळ् मुदलिय लिङ्गङ्गळ् कुरोदत्तिऩाल् उण्डाऩ वेगम्।
+
+ऎन्द मऩिदऩ् कामक्रोदङ्गळिऩाल् उण्डाऩ वेगत्तै सहित्तुक् कॊळ्गिऱाऩो अवऩे योगी। अवऩ् इव्वुलगत्तिल् सुगियुम् आवाऩ्।
 
 </details>
 
@@ -118,6 +148,12 @@ And krodha, anger, is that repulsion one has against what are adverse to oneself
 <details><summary>गम्भीरानन्दः</summary>
 
 What kind of a person, being established in Brahman, attains Brahman; The Lord says:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पडिप्पट्टवऩ् पिरह्म्मत्तिल् निलैत्तु पिरह्म्मत्तै अडैगिऱाऩ् ऎऩ्ऱु कूऱुगिऱार्।
 
 </details>
 

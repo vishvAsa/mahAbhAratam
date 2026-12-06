@@ -23,7 +23,13 @@ title = "06 एतद्योनीनि भूतानि"
 <details><summary>आनन्दगिरिः</summary>
 
 ॥7.6॥ उक्त-प्रकृति-द्वये कार्य-लिङ्गकम् अनुमानं प्रमाणयति **एतद् योनीनीति।** प्रकृति-द्वयस्य जगत्-कारणत्वे कथमीश्वस्य जगत्-कारणत्वं तदुपगतमित्याशङ्क्याह **अहम् इति।** एतद् योनीनीत्युक्ते समनन्तर-प्रकृत–जीव-भूत-प्रकृतावेतच्छब्दस्य  
-अव्यवधानात् प्रवृत्तिम् आशङ्क्य व्याकरोति **एतद् इति।** सर्वाणि चेतनाचेतनानि जनिमन्तीत्यर्थः। सर्व-भूत-कारणत्वेन प्रकृति-द्वयम् अङ्गीकृतं चेत् कथम् अहम् इत्याद्युक्तमित्याशङ्क्याह यस्माद् इति।
+अव्यवधानात् प्रवृत्तिम् आशङ्क्य व्याकरोति **एतद् इति।** सर्वाणि चेतनाचेतनानि जनिमन्तीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द क्षेत्रम्, क्षेत्रक्ञऩ् ऎऩ्ऱ परा, अबरा ऎऩ्ऱ इन्द इरण्डु पिरगिरुदिगळुम् पूदङ्गळुक्कॆल्लाम् पिऱप्पिडमाग इरुक्किऱदु ऎऩ्ऱु अऱि।
 
 </details>
 
@@ -36,13 +42,25 @@ title = "06 एतद्योनीनि भूतानि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Since My two Prakrtis are the source, the cause of all things, therefore, aham, I; am the prabhavah, origin; tatha, as also; the pralayah, end, the termination; krtsnasya, of the whole; jagatah, Universe. The maning is this: I, who am the ominscient God, am the source of the Univese through My two Prakrtis.
+Since My two Prakrtis are the source, the cause of all things, therefore, aham, I; am the prabhavah, origin; tatha, as also; the pralayah, end, the termination; krtsnasya, of the whole; jagatah, Universe.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि मेरी दोनों प्रकृतियाँ ही समस्त भूतोंकी योनि यानी कारण हैं इसलिये समस्त जगत्का प्रभव उत्पत्ति और प्रलय विनाश मैं ही हूँ अर्थात् इन दोनों प्रकृतियोंद्वारा मैं सर्वज्ञ ईश्वर ही समस्त जगत्का कारण हूँ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-मम प्रकृती परमेश्वरस्योपाधितया स्थिते इत्यर्थः।
+सर्व-भूत-कारणत्वेन प्रकृति-द्वयम् अङ्गीकृतं चेत् कथम् अहम् इत्याद्युक्तमित्याशङ्क्याह यस्माद् इति। मम प्रकृती परमेश्वरस्योपाधितया स्थिते इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩॆऩिल् ऎऩ्ऩुडैय इरण्डु पिरगिरुदिगळुम् ऎल्ला पूदङ्गळुक्कुम् कारणम्। आगैयाल् नाऩ् जगत् ऎल्लावऱ्ऱिऩुडैय उत्पत्ति, नासमायुम् इरुक्किऱेऩ्। अव्वाऱे इन्द इरण्डु पिरगिरुदि यिऩ् मूलमाग नाऩ् सर्वक्ञऩ्, जगत्तिऱ्कु कारणमाऩवऩ् ऎऩ्ऱु पॊरुळ्।
 
 </details>
 
@@ -55,19 +73,19 @@ Since My two Prakrtis are the source, the cause of all things, therefore, aham, 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Since this is so, therefore-
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-क्योंकि मेरी दोनों प्रकृतियाँ ही समस्त भूतोंकी योनि यानी कारण हैं इसलिये समस्त जगत्का प्रभव उत्पत्ति और प्रलय विनाश मैं ही हूँ अर्थात् इन दोनों प्रकृतियोंद्वारा मैं सर्वज्ञ ईश्वर ही समस्त जगत्का कारण हूँ।
+The maning is this: I, who am the ominscient God, am the source of the Univese through My two Prakrtis. Since this is so, therefore-
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 तर्हि प्रकृति-द्वयं कारणम् ईश्वरश् चेति जगतो ऽनेकविध-कारणाङ्गीकरणं स्याद् इत्याशङ्क्याह **प्रकृतीति।** अपर-प्रकृतेर् अचेतनत्वात् पर-प्रकृतेश् चेतनत्वे ऽपि किंचिज्ज्ञत्वाद् ईश्वरस्यैव सर्व-कारणत्वं युक्तमित्याह **सर्वज्ञ इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩालो अदऩाल्-
 
 </details>
 

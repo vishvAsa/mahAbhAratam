@@ -17,13 +17,19 @@ title = "55 भक्त्या मामभिजानाति"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.55॥
+॥18.55॥ उसके बाद उस ज्ञानलक्षणा --, भक्तिसे मैं जितना हूँ और जो हूँ; उसको तत्त्वसे जान लेता है। अभिप्राय यह है कि मैं जितना हूँ; यानी उपाधिकृत विस्तारभेदसे जितना हूँ और जो हूँ; यानी वास्तवमें समस्त उपाधिभेदसे रहित; उत्तमपुरुष और आकाशकी तरह ( व्याप्त ) जो मैं हूँ; उस अद्वैत; अजर; अमर; अभय और निधनरहित मुझको तत्त्वसे जान,लेता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.55॥
+॥18.55॥ ननु समाधिसाध्येन परमभक्त्यात्मकेन ज्ञानेन किमपूर्वमवाप्यते तत्राह -- **तत इति।** भक्त्या समाधिजन्यया मां ब्रह्माभिमुख्येन प्रत्यक्तया जानाति व्याप्नोतीत्यर्थः। तदेव ज्ञानं भक्तिपराधीनं विवृणोति -- **यावानिति।** आकाशकल्पत्वमनवच्छिन्नत्वमसङ्गत्वं च। चैतन्यस्य विषयसापेक्षत्वं प्रतिक्षिपति -- **अद्वैतमिति।** ये तु द्रव्यबोधात्मत्वमात्मनो मन्यन्ते तान्प्रत्युक्तं -- **चैतन्यमात्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उबादिगळिऩाल् नाऩ् पलविद पेदङ्गळ् उडैयवऩ् पोल् इरुप्पदागवुम्, नाऩ् उबादि पेदङ्गळऱ्ऱ मेलाऩ पुरुषऩायुम् आगासत्तिऱ्कु ऒप्पाग ऎङ्गुम् निऱैन्दवऩायुम् इरुक्कुम् ऎऩ्ऩै त्वैदमऱ्ऱवऩ्, सैदऩ्य एगरस रूबऩ्, पिऱप्पऱ्ऱवऩ्, मूप्पऱ्ऱवऩ्, मरणमऱ्ऱवऩ्, पयम् अऱ्ऱवऩ्, मुडिवु अऱ्ऱवऩ्, ऎऩ्ऩुडैय तत्तुवत्तै (उण्मैस्वरूबत्तै) पक्तियिऩाल् अऱिगिऱाऩ्।
 
 </details>
 
@@ -38,19 +44,27 @@ title = "55 भक्त्या मामभिजानाति"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Tatah, then; jnatva, having known; mam, Me, thus; tattvatah, in truth; visate, he enters into Me, Myself; tadanantaram, immediately after that (Knowledge). Here, by saing, 'having known, he enters without delay', it is not meant that the acts of 'knowing' and 'entering immediately after' are different.
+Tatah, then; jnatva, having known; mam, Me, thus; tattvatah, in truth; visate, he enters into Me, Myself; tadanantaram, immediately after that (Knowledge).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उसके बाद उस ज्ञानलक्षणा --, भक्तिसे मैं जितना हूँ और जो हूँ; उसको तत्त्वसे जान लेता है। अभिप्राय यह है कि मैं जितना हूँ; यानी उपाधिकृत विस्तारभेदसे जितना हूँ और जो हूँ; यानी वास्तवमें समस्त उपाधिभेदसे रहित; उत्तमपुरुष और आकाशकी तरह ( व्याप्त ) जो मैं हूँ; उस अद्वैत; अजर; अमर; अभय और निधनरहित मुझको तत्त्वसे जान,लेता है। फिर मुझे इस तरह तत्त्वसे जानकर तत्काल मुझमें ही प्रवेश कर जाता है। यहाँ ज्ञात्वा विशते तदनन्तरम् इस कथनसे ज्ञान और उसके अनन्तर प्रवेशक्रिया; यह दोनों भिन्नभिन्न विवक्षित नहीं हैं।
+फिर मुझे इस तरह तत्त्वसे जानकर तत्काल मुझमें ही प्रवेश कर जाता है। यहाँ ज्ञात्वा विशते तदनन्तरम् इस कथनसे ज्ञान और उसके अनन्तर प्रवेशक्रिया; यह दोनों भिन्नभिन्न विवक्षित नहीं हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ननु समाधिसाध्येन परमभक्त्यात्मकेन ज्ञानेन किमपूर्वमवाप्यते तत्राह -- **तत इति।** भक्त्या समाधिजन्यया मां ब्रह्माभिमुख्येन प्रत्यक्तया जानाति व्याप्नोतीत्यर्थः। तदेव ज्ञानं भक्तिपराधीनं विवृणोति -- **यावानिति।** आकाशकल्पत्वमनवच्छिन्नत्वमसङ्गत्वं च। चैतन्यस्य विषयसापेक्षत्वं प्रतिक्षिपति -- **अद्वैतमिति।**
+आत्मनि तन्मात्रेऽपि धर्मान्तरमुपेत्य धर्मधर्मित्वं प्रत्याह -- **एकरसमिति।** सर्वविक्रियाराहित्योक्त्या कौटस्थ्यमात्मनो व्यवस्थापयति -- **अजमिति।** उक्तविक्रियाभावे तद्धेत्वज्ञानासंबन्धं हेतुमाह -- **अभयमिति।** तत्त्वज्ञानमनूद्य तत्फलं विदेहकैवल्यं लम्भयति -- **तत इति।** तत्त्वज्ञानस्य तस्मादनन्तरप्रवेशक्रियायाश्च भिन्नत्वं प्राप्तं प्रत्याह -- **नात्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु ऎऩ्ऩै उळ्ळवाऱु अऱिन्दु अदऩ्बिऩ् ऎऩ्ऩैये अडैगिऩ्ऱाऩ्।
+
+इङ्गु अदै अऱिन्दु, अदऩ् पिऩ् अडैगिऱाऩ् ऎऩ्ऱु कूऱियदु ञाऩम्, अदऩ्बिऩ् अदै अडैवदु ऎऩ्ऱु वॆव्वेऱाग विळक्कप्पडविल्लै। ऎव्वाऱु ऎऩिल् ञाऩमे ताऩ् पलम् अदैक् काट्टिलुम् वेऱु पलऩ् किडैयादु। इदैये क्षेत्रक्ञम् साबि माम् वित्ति ऎऩ्ऱु कूऱप्पट्टदाल्।
 
 </details>
 
@@ -63,13 +77,19 @@ Tatah, then; jnatva, having known; mam, Me, thus; tattvatah, in truth; visate, h
 
 <details><summary>गम्भीरानन्दः</summary>
 
-What then; What is meant is the absolute Knowledge itself that has to no other result, \[In place of phalantarabhava-jnana-matram eva, Ast. reads 'phalantarbhavat jnanamatram eva, absolute Knowledge itself, since there is no other result'.-Tr.\] for it has been said, 'And…understand Me to be the "Knower of the field", (13.2). Opponent: Has it not been contradictory to say, he knows Me through that which is the supreme steadliness (nistha) in Knowledge; Vedantin: If it be asked, How it is contradictory; Opponent: The answer is: Whenever any Knowledge of something arises in a knower, at that very moment the knower knows that object. Hence, he does not depend on steadfastness in Knowledge which consists in the repetition of the act of knowing.
+Here, by saing, 'having known, he enters without delay', it is not meant that the acts of 'knowing' and 'entering immediately after' are different. What then; What is meant is the absolute Knowledge itself that has to no other result, \[In place of phalantarabhava-jnana-matram eva, Ast. reads 'phalantarbhavat jnanamatram eva, absolute Knowledge itself, since there is no other result'.-Tr.\] for it has been said, 'And…understand Me to be the "Knower of the field", (13.2).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तो क्या है फलान्तरके अभावका ज्ञानमात्र ही विवक्षित है क्योंकि क्षेत्रज्ञ भी तू मुझे ही समझ ऐसे कहा गया है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ये तु द्रव्यबोधात्मत्वमात्मनो मन्यन्ते तान्प्रत्युक्तं -- **चैतन्यमात्रेति।** आत्मनि तन्मात्रेऽपि धर्मान्तरमुपेत्य धर्मधर्मित्वं प्रत्याह -- **एकरसमिति।** सर्वविक्रियाराहित्योक्त्या कौटस्थ्यमात्मनो व्यवस्थापयति -- **अजमिति।** उक्तविक्रियाभावे तद्धेत्वज्ञानासंबन्धं हेतुमाह -- **अभयमिति।** तत्त्वज्ञानमनूद्य तत्फलं विदेहकैवल्यं लम्भयति -- **तत इति।** तत्त्वज्ञानस्य तस्मादनन्तरप्रवेशक्रियायाश्च भिन्नत्वं प्राप्तं प्रत्याह -- **नात्रेति।** भिन्नत्वाभावे का गतिर्भेदोक्तेरित्याशङ्क्यौपचारिकत्वमाह -- **किं तर्हीति।**
+भिन्नत्वाभावे का गतिर्भेदोक्तेरित्याशङ्क्यौपचारिकत्वमाह -- **किं तर्हीति।** प्रवेश इति शेषः। ब्रह्मप्राप्तिरेव फलान्तरमित्याशङ्क्य ब्रह्मात्मनोर्भेदाभावान्न ज्ञानातिरिक्ता तत्प्राप्तिरित्याह -- **क्षेत्रज्ञं चेति।**
 
 </details>
 
@@ -87,19 +107,25 @@ What then; What is meant is the absolute Knowledge itself that has to no other r
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And therefore, it is contradictory to say one knows not through knowledge, but through steadfastness in knowledge which is a repetition of the act of knowing. Vedantin: There is no such fault, since the culmination of Knowledge-which (Knowledge) is associated with the causes of its unfoldment and maturity, and which has nothing to contradict it- in the conviction that one's own Self has been realized is what is referred to by the word nistha (consummation): When knowledge-which concerns the identity of the 'Knower of the field' and the supreme Self, and which remains associated with the renunciation of all actions that arise from the perception of the distinction among their accessories such as agent etc., and which unfolds from the instruction of the scriptures and teachers, depending on purity of the intellect etc. and humility etc. which are the auxiliary cuases of the origin and maturity of Knowledge-continues in the form of the conviction that one's own Self has been realized, then that continuance is called the supreme steadfastness (nistha) in Knowledge.
+Opponent: Has it not been contradictory to say, he knows Me through that which is the supreme steadliness (nistha) in Knowledge; Vedantin: If it be asked, How it is contradictory; Opponent: The answer is: Whenever any Knowledge of something arises in a knower, at that very moment the knower knows that object. Hence, he does not depend on steadfastness in Knowledge which consists in the repetition of the act of knowing. And therefore, it is contradictory to say one knows not through knowledge, but through steadfastness in knowledge which is a repetition of the act of knowing.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तो क्या है फलान्तरके अभावका ज्ञानमात्र ही विवक्षित है क्योंकि क्षेत्रज्ञ भी तू मुझे ही समझ ऐसे कहा गया है। पू₀ -- यह कहना विरुद्ध है कि ज्ञानकी जो परा निष्ठा है उससे मुझे जानता है। यदि कहो कि विरुद्ध कैसे है तो बतलाते हैं; जब ज्ञाताको जिस विषयका ज्ञान होता है; वह उसी समय उस विषयको जान लेता है; ज्ञानकी बारम्बार आवृत्ति करनारूप ज्ञाननिष्ठाकी अपेक्षा नहीं करता।
+पू₀ -- यह कहना विरुद्ध है कि ज्ञानकी जो परा निष्ठा है उससे मुझे जानता है। यदि कहो कि विरुद्ध कैसे है तो बतलाते हैं; जब ज्ञाताको जिस विषयका ज्ञान होता है; वह उसी समय उस विषयको जान लेता है; ज्ञानकी बारम्बार आवृत्ति करनारूप ज्ञाननिष्ठाकी अपेक्षा नहीं करता। इसलिये वह ( ज्ञेय पदार्थको ) ज्ञानसे नहीं जानता; ज्ञानावृत्तिरूप ज्ञाननिष्ठासे जानता है यह कहना विरुद्ध है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-प्रवेश इति शेषः।
+ज्ञाननिष्ठया परया भक्त्या मामभिजानातीत्युक्तमाक्षिपति -- **नन्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द ञाऩत्तिऩ् मेलाऩ (परा) निष्ट्टैयो अन्द ञाऩत् ताल् ऎऩ्ऩै अऱियमुडियुम् ऎऩ्ऱु कूऱियदु पॊरुन्दादु। ऎदऩाल् पॊरुन्दादु ऎऩिल् कूऱप्पडुगिऱदु। ऎप्पॊऴुदु ऎन्द विषयत्तिल् ञादाविऱ्कु (अऱिबवऩुक्कु) अन्द विषयत्तिऩ् ञाऩम् उण्डागिऱदो अप्पॊऴुदु ञादा अऱिगिऱाऩ्। अदऱ्कु अडिक्कडि आवर्त्ति सॆय्यवेण्डिय ञाऩनिष्ट्टै तेवैयिल्लै। आगैयाल् ञेयवस्तुवै आत्मावै (तऩ्ऩै) ञाऩत्तिऩाल् अवऩ् अऱिवदिल्लै। ञाऩविरुत्तिरूब ञाऩनिष्ट्टैयिऩाल् अऱिगिऱाऩ् ऎऩ्ऱु कूऱुदल् पॊरुत्तमऱ्ऱदाग इरुक्किऱदु।
 
 </details>
 
@@ -111,21 +137,21 @@ And therefore, it is contradictory to say one knows not through knowledge, but t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-This steadfastness in Knowledge that is such has been spoken of as the highest, the fourth kind of devotion in relation to the three other devotions viz of the afflicted, etc. (cf. 7.16). Through that highest devotion one realizes the Lord in truth.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-इसलिये वह ( ज्ञेय पदार्थको ) ज्ञानसे नहीं जानता; ज्ञानावृत्तिरूप ज्ञाननिष्ठासे जानता है यह कहना विरुद्ध है।
+उ₀ -- यह दोष नहीं है क्योंकि अपनी उत्पत्ति और परिपाकके हेतुओंसे युक्त एवं विरोधरहित ज्ञानका जो अपने स्वरूपानुभवमें निश्चयरूपसे पर्यवसान -- स्थित हो जाना है; उसीको निष्ठा शब्दसे कहा गया है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ब्रह्मप्राप्तिरेव फलान्तरमित्याशङ्क्य ब्रह्मात्मनोर्भेदाभावान्न ज्ञानातिरिक्ता तत्प्राप्तिरित्याह -- **क्षेत्रज्ञं चेति।** ज्ञाननिष्ठया परया भक्त्या मामभिजानातीत्युक्तमाक्षिपति -- **नन्विति।**
+विरुद्धत्वं स्फोरयितुं पृच्छति -- **कथमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द तोषम् ञाऩत्तिऱ्कु इल्लै। एऩ् ऎऩिल् ञाऩम् उण्डावदऱ्कुम् परिबागत्तिऱ्कुम् कारणमुम्, तडैगळ् इल्लाद तुमाय् आत्म अऩुबवत्तिऩाल् निच्चयमाऩ मुडिवु ऎदुवो अदै निष्ट्टै ऎऩ्ऱ सप्तत्तिऩाल् विळक्कप्पडुगिऱदु।
 
 </details>
 
@@ -140,19 +166,25 @@ This steadfastness in Knowledge that is such has been spoken of as the highest, 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Immediately after that the idea of difference between the Lord and the Knower of the field vanishes totally. There-fore the statement, 'one knows Me through devotion in the form of steadfastness in Knowledge', is not contradictory.
+Vedantin: There is no such fault, since the culmination of Knowledge-which (Knowledge) is associated with the causes of its unfoldment and maturity, and which has nothing to contradict it- in the conviction that one's own Self has been realized is what is referred to by the word nistha (consummation): When knowledge-which concerns the identity of the 'Knower of the field' and the supreme Self, and which remains associated with the renunciation of all actions that arise from the perception of the distinction among their accessories such as agent etc., and which unfolds from the instruction of the scriptures and teachers, depending on purity of the intellect etc. and humility etc. which are the auxiliary cuases of the origin and maturity of Knowledge-continues in the form of the conviction that one's own Self has been realized, then that continuance is called the supreme steadfastness (nistha) in Knowledge.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उ₀ -- यह दोष नहीं है क्योंकि अपनी उत्पत्ति और परिपाकके हेतुओंसे युक्त एवं विरोधरहित ज्ञानका जो अपने स्वरूपानुभवमें निश्चयरूपसे पर्यवसान -- स्थित हो जाना है; उसीको निष्ठा शब्दसे कहा गया है। अभिप्राय यह है कि ज्ञानकी उत्पत्ति और परिपाकके हेतु; जो विशुद्धबुद्धि आदि और अमानित्वादि सहकारी कारण हैं; उनकी सहायतासे; शास्त्र और आचार्यके उपदेशसे उत्पन्न हुआ; जो मैं कर्ता हूँ; मेरा यह कर्म है इत्यादि कारकभेदबुद्धिजनित समस्त कर्मोंके संन्याससहित क्षेत्रज्ञ और ईश्वरकी एकताका ज्ञान है; उसका जो अपने स्वरूपके अनुभवमें निश्चयरूपसे स्थित रहना है; उसे परा ज्ञाननिष्ठा कहते हैं।
+अभिप्राय यह है कि ज्ञानकी उत्पत्ति और परिपाकके हेतु; जो विशुद्धबुद्धि आदि और अमानित्वादि सहकारी कारण हैं; उनकी सहायतासे; शास्त्र और आचार्यके उपदेशसे उत्पन्न हुआ; जो मैं कर्ता हूँ; मेरा यह कर्म है इत्यादि कारकभेदबुद्धिजनित समस्त कर्मोंके संन्याससहित क्षेत्रज्ञ और ईश्वरकी एकताका ज्ञान है; उसका जो अपने स्वरूपके अनुभवमें निश्चयरूपसे स्थित रहना है; उसे परा ज्ञाननिष्ठा कहते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-विरुद्धत्वं स्फोरयितुं पृच्छति -- **कथमिति।** विरोधस्फुटीकरणं प्रतिजानीते -- **उच्यत इति।** तत्र ज्ञानस्योत्पत्तेरेव विषयाभिव्यक्तिरित्याह -- **यदेति।**
+विरोधस्फुटीकरणं प्रतिजानीते -- **उच्यत इति।** तत्र ज्ञानस्योत्पत्तेरेव विषयाभिव्यक्तिरित्याह -- **यदेति।** एवकारनिरस्यं दर्शयति -- **न ज्ञानेति।** इत्यावयोः सिद्धमिति शेषः। ज्ञानस्योत्पत्तेरेव विषयाभिव्यक्तत्वेऽपि कथं प्रकृते विरोधधीत्याशङ्क्याह -- **ततश्चेति।** विरुद्धमिति शेषः। शङ्कितं विरोधं निरस्यति -- **नैष दोष इति।** उक्तमेव हेतुं प्रपञ्चयति -- **शास्त्रेति।** यो हि शास्त्रानुसार्याचार्योपदेशस्तेन ज्ञानोत्पत्तिः आचार्यवान्पुरुषो वेद इति श्रुतेः। तस्याश्च परिपाकः संशयादिप्रतिबन्धध्वंसस्तत्र हेतुभूतमुपदेशस्यैव सहकारिकारणं यद्बुद्धिशुद्ध्यादि तदपेक्ष्य तस्मादेवोपदेशाज्जनितं यदैक्यज्ञानं तस्य कारकभेदबुद्धिनिबन्धनानि यानि सर्वाणि कर्माणि तेषां संन्यासेन सहितस्य फलरूपेण स्वात्मन्येव सर्वप्रकल्पनारहिते यदवस्थानं सा ज्ञानस्य परा निष्ठेति व्यवह्रियते प्रामाणिकैरित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सास्तिरम् कुरु उबदेसत्तिऩाल् ञाऩम् उण्डावदऱ्कुम् अदु मुदिर्न्दु पक्कुवत्तिऱ्काऩ कारणत्तिऱ्कु उबयोगमाय् उळ्ळ अमाऩित्तुवादि अन्दक्करण सुत्ति मुदलियवैगळै अबेक्षित्तु उण्डाऩ क्षेत्तिरक्ञ परमात्मा ऒऩ्ऱे ऎऩ्ऱ ञाऩत्तिऱ्कु कर्त्ता मुदलिय कारगबेद पुत्तियिऩाल् पन्दप्पट्ट ऎल्लाक् कर्मङ्गळैयुम् विट्टु नीङ्गियवऩुडैय स्वात्म अऩुबव निच्चय रूबमाग ऎन्द निलैत्तल् उळ्ळदो अदु मेलाऩ ञाऩ निष्ट्टै ऎऩ्ऱु कूऱप्पट्टदु।
 
 </details>
 
@@ -168,7 +200,7 @@ Immediately after that the idea of difference between the Lord and the Knower of
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And, in this sense, all the scriptures-consisting of Vedanta (Upanisads etc.), History, Mythology and Smrtis-, as for instance, 'Knowing (this very Self the Brahmanas) renounce…and lead a mendicant's life' (Br. 3.5.1), 'Therefore they speak of monasticism as excellent among these austerities' (Ma. Na. 24.1), 'Monasticism verily became supreme' (ibid. 21.2), which enjoin renunciation become meaningful. Thus, monasticism means renunciation of rites and duties.
+This steadfastness in Knowledge that is such has been spoken of as the highest, the fourth kind of devotion in relation to the three other devotions viz of the afflicted, etc. (cf. 7.16). Through that highest devotion one realizes the Lord in truth. Immediately after that the idea of difference between the Lord and the Knower of the field vanishes totally.
 
 </details>
 
@@ -180,7 +212,13 @@ And, in this sense, all the scriptures-consisting of Vedanta (Upanisads etc.), H
 
 <details><summary>आनन्दगिरिः</summary>
 
-एवकारनिरस्यं दर्शयति -- **न ज्ञानेति।** इत्यावयोः सिद्धमिति शेषः। ज्ञानस्योत्पत्तेरेव विषयाभिव्यक्तत्वेऽपि कथं प्रकृते विरोधधीत्याशङ्क्याह -- **ततश्चेति।** विरुद्धमिति शेषः। शङ्कितं विरोधं निरस्यति -- **नैष दोष इति।** उक्तमेव हेतुं प्रपञ्चयति -- **शास्त्रेति।** यो हि शास्त्रानुसार्याचार्योपदेशस्तेन ज्ञानोत्पत्तिःआचार्यवान्पुरुषो वेद इति श्रुतेः। तस्याश्च परिपाकः संशयादिप्रतिबन्धध्वंसस्तत्र हेतुभूतमुपदेशस्यैव सहकारिकारणं यद्बुद्धिशुद्ध्यादि तदपेक्ष्य तस्मादेवोपदेशाज्जनितं यदैक्यज्ञानं तस्य कारकभेदबुद्धिनिबन्धनानि यानि सर्वाणि कर्माणि तेषां संन्यासेन सहितस्य फलरूपेण स्वात्मन्येव सर्वप्रकल्पनारहिते यदवस्थानं सा ज्ञानस्य परा निष्ठेति व्यवह्रियते प्रामाणिकैरित्यर्थः। यदि यथोक्ता परा ज्ञाननिष्ठा कथं तर्हि सा चतुर्थी भक्तिरित्युक्तेति तत्राह -- **सेयमिति।**
+यदि यथोक्ता परा ज्ञाननिष्ठा कथं तर्हि सा चतुर्थी भक्तिरित्युक्तेति तत्राह -- **सेयमिति।** यथोक्तया भक्त्या भगवत्तत्त्वज्ञानं सिध्यतीत्याह -- **तयेति।** तत्त्वज्ञानस्य फलमाह -- **यदनन्तरमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द ञाऩनिष्ट्टैयाऩदु आर्त्तऩ् मुदलिय मूऩ्ऱु पक् तिगळैक् काट्टिलुम् मेलाऩदु। इदु नाऩ्गावदागिय पक्ति ऎऩ्ऱु कूऱप्पट्टदु। अन्द मेलाऩ पक्तियिऩाल् पगवाऩै उळ्ळबडि अऱिन्दुगॊळ्गिऱाऩ्। अदऩ् पिऩ्ऩरे ईस्वरऩ् क्षेत्तिरक्ञऩ् ऎऩ्ऱबेदबुत्ति अडियोडु नीङ्गुगिऱदु। आगैयाल् ञाऩ निष्ट्टै रूब पक्तियिऩाल् ऎऩ्ऩै अऱिगिऱाऩ् ऎऩ्ऱु कूऱिय वसऩम् विरुत्तमाऩदु अल्ल।
 
 </details>
 
@@ -193,6 +231,12 @@ And, in this sense, all the scriptures-consisting of Vedanta (Upanisads etc.), H
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+There-fore the statement, 'one knows Me through devotion in the form of steadfastness in Knowledge', is not contradictory. And, in this sense, all the scriptures-consisting of Vedanta (Upanisads etc.), History, Mythology and Smrtis-, as for instance, 'Knowing (this very Self the Brahmanas) renounce…and lead a mendicant's life' (Br. 3.5.1), 'Therefore they speak of monasticism as excellent among these austerities' (Ma. Na. 24.1), 'Monasticism verily became supreme' (ibid. 21.2), which enjoin renunciation become meaningful.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 इसलिये ज्ञाननिष्ठारूप भक्तिसे मुझे जानता है यह कहना विरुद्ध नहीं होता। ऐसा मान लेनेसे वेदान्त; इतिहास; पुराण और स्मृतिरूप समस्त निवृत्तिविधायक शास्त्र; सार्थक हो जाते हैं अर्थात् उन सबका अभिप्राय सिद्ध हो जाता है।
@@ -201,7 +245,15 @@ And, in this sense, all the scriptures-consisting of Vedanta (Upanisads etc.), H
 
 <details><summary>आनन्दगिरिः</summary>
 
-यथोक्तया भक्त्या भगवत्तत्त्वज्ञानं सिध्यतीत्याह -- **तयेति।** तत्त्वज्ञानस्य फलमाह -- **यदनन्तरमिति।** ज्ञाननिष्ठारूपाया भगवद्भक्तेस्तत्त्वज्ञानानतिरेकात्तत्फलस्य चाज्ञाननिवृत्तेस्तन्मात्रत्वाद्भेदोक्तेश्चौपचारिकत्वात्प्रकृतं वाक्यमविरुद्धमित्युपसंहरति -- **अत इति।** औपदेशिकैक्यज्ञानस्य सर्वकर्मसंन्याससहितस्य स्वरूपावस्थानात्मकस्य परमपुरुषार्थौपयिकत्वमित्यस्मिन्नर्थे मानमाह -- **अत्र चेति।**
+ज्ञाननिष्ठारूपाया भगवद्भक्तेस्तत्त्वज्ञानानतिरेकात्तत्फलस्य चाज्ञाननिवृत्तेस्तन्मात्रत्वाद्भेदोक्तेश्चौपचारिकत्वात्प्रकृतं वाक्यमविरुद्धमित्युपसंहरति -- **अत इति।** औपदेशिकैक्यज्ञानस्य सर्वकर्मसंन्याससहितस्य स्वरूपावस्थानात्मकस्य परमपुरुषार्थौपयिकत्वमित्यस्मिन्नर्थे मानमाह -- **अत्र चेति।** तदेव शास्त्रमुदाहरति -- **विदित्वेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुप्पदाल् ऎल्ला निविर्त्ति मार्क्कत्तै विदिक् किऩ्ऱ वेदान्दम्, इदिहासङ्गळ् पुराणङ्गळ् स्मिरुदिगळ् ऎल्लाम् अर्त्तमुळ्ळदागिऩऱ्ऩ।
+
+विदित्वा व्युत्तायाद पिक्षासर्यम् सरन्दि = अऱिन्दु विरक्ति अडैन्दवऩागि पिक्षै ऎडुत्तु सञ्जरिक्किऩ्ऱार्गळ्।, तस्माऩ् न् यासमेषाम् तबसामदिरिक्तमाहु: = इन्द न्यासमाऩदु तबस् सैक् काट्टिलुम् मेलाऩदु ऎऩ्ऱु कूऱुवर्। न्यास एवात्यरेच्च यत् = आगैयाल् सन्नियासत्तैये मेऱ्कॊळ् ऎऩ्बदु सन्निया सम् अदावदु कर्माक्कळै विडुदल् आगुम्। वेदानिमम् स लोगम मुम् स परित्यज्य = वेदङ्गळैयुम्, इगलोगत्तैयुम् मेल् उल कत्तैयुम् तियागम् सॆय्दु, त्यज तर्ममदर्मम् स = तर्मङ्गळ्, अदर् मङ्गळ् (विदि, निषेदङ्गळ्) इरण्डैयुम् विट्टुविडु, ऎऩ्बदु मुदलिय वाक्कियङ्गळाल् काण्बिक्कप्पट्टुळ्ळदु।
 
 </details>
 
@@ -214,13 +266,13 @@ And, in this sense, all the scriptures-consisting of Vedanta (Upanisads etc.), H
 
 <details><summary>गम्भीरानन्दः</summary>
 
-There are also the texts, 'Having renounced the Vedas as well as this world and the next' (Ap. Dh. Su. 2.9.13), and 'Give up religion and irreligion' (Mbh. Sa. 329.40; 331.44), etc. And here (in the Gita) also various relevant) passages have been pointed out. In is not porper that those texts should be meaningless. Nor are they merely eulogistic, since they occur in their own contexts. Besides, Liberation consists in being established in the changeless real nature of the indwelling Self.
+Thus, monasticism means renunciation of rites and duties. There are also the texts, 'Having renounced the Vedas as well as this world and the next' (Ap. Dh. Su. 2.9.13), and 'Give up religion and irreligion' (Mbh. Sa. 329.40; 331.44), etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-आत्माको जानकर ( तीनों तरहकी एषणाओंसे ) विरक्त होकर फिर भिक्षाचरण करते हैं; पुरुषार्थका अन्तरंग साधन होनेके कारण संन्यास ही इन सब तपोंमें अधिक कहा गया है; अकेला संन्यास ही उन सबको उल्लंघन कर जाता है; कर्मोंके त्यागका नाम संन्यास है; वेदोंको तथा इस लोक और परलोकको परित्याग करके; धर्मअधर्मको छोड़ इत्यादि शास्त्रवाक्य हैं। तथा यहाँ भी ( संन्यासपरक ) बहुतसे वचन दिखाये गये हैं।
+आत्माको जानकर ( तीनों तरहकी एषणाओंसे ) विरक्त होकर फिर भिक्षाचरण करते हैं; पुरुषार्थका अन्तरंग साधन होनेके कारण संन्यास ही इन सब तपोंमें अधिक कहा गया है; अकेला संन्यास ही उन सबको उल्लंघन कर जाता है; कर्मोंके त्यागका नाम संन्यास है; वेदोंको तथा इस लोक और परलोकको परित्याग करके; धर्मअधर्मको छोड़ इत्यादि शास्त्रवाक्य हैं।
 
 </details>
 
@@ -234,19 +286,25 @@ There are also the texts, 'Having renounced the Vedas as well as this world and 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Indeed, it is not possible that one who wants to go to the eastern sea and the other who wants to go in the opposite direction to the western sea can have the same course! And steadfastness in Knowledg consists in being totally absorbed in maintaining a current of thought with regard to the indwelling Self.
+And here (in the Gita) also various relevant) passages have been pointed out. In is not porper that those texts should be meaningless. Nor are they merely eulogistic, since they occur in their own contexts. Besides, Liberation consists in being established in the changeless real nature of the indwelling Self.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उन सब वचनोंको व्यर्थ मानना उचित नहीं और अर्थवादरूप मानना भी ठीक नहीं क्योंकि वे अपने प्रकरणमें स्थित हैं। इसके सिवा अन्तरात्माके अविक्रियस्वरूपमें निश्चयरूपसे स्थित हो जाना ही मोक्ष है।
+तथा यहाँ भी ( संन्यासपरक ) बहुतसे वचन दिखाये गये हैं। उन सब वचनोंको व्यर्थ मानना उचित नहीं और अर्थवादरूप मानना भी ठीक नहीं क्योंकि वे अपने प्रकरणमें स्थित हैं। इसके सिवा अन्तरात्माके अविक्रियस्वरूपमें निश्चयरूपसे स्थित हो जाना ही मोक्ष है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तदेव शास्त्रमुदाहरति -- **विदित्वेत्यादिना।** दर्शितानि वाक्यानि सर्वकर्माणि मनसेत्यादीनि।
+दर्शितानि वाक्यानि सर्वकर्माणि मनसेत्यादीनि।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द वाक्कियङ्गळ् अर्त्तमऱ्ऱदागवो, अर्त्तवादमा कवो (कौणमागवो) करुदुदल् सरियल्ल। एऩ् ऎऩिल् तमदु पिरगरणत्तिल् उळ्ळवैगळेयागुम्।
 
 </details>
 
@@ -261,19 +319,27 @@ Indeed, it is not possible that one who wants to go to the eastern sea and the o
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And that is opposed to coexistence with duties, like going to the western sea. It has been the conclusion of those versed in the valid means of knowledge that the difference between them is as wide as that between a mountain and a mustard seed!
+Indeed, it is not possible that one who wants to go to the eastern sea and the other who wants to go in the opposite direction to the western sea can have the same course! And steadfastness in Knowledg consists in being totally absorbed in maintaining a current of thought with regard to the indwelling Self. And that is opposed to coexistence with duties, like going to the western sea.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसलिये भी,( पूर्वोक्त बात ही सिद्ध होती है ) क्योंकि पूर्वसमुद्रपर जानेकी इच्छावालेका उसके प्रतिकूल पश्चिमसमुद्रपर जानेकी इच्छावालेके साथ समान मार्ग नहीं हो सकता। अन्तरात्मविषयक प्रतीतिका निरन्तरता रखनेके आग्रहका नाम ज्ञाननिष्ठा है।
+इसलिये भी,( पूर्वोक्त बात ही सिद्ध होती है ) क्योंकि पूर्वसमुद्रपर जानेकी इच्छावालेका उसके प्रतिकूल पश्चिमसमुद्रपर जानेकी इच्छावालेके साथ समान मार्ग नहीं हो सकता। अन्तरात्मविषयक प्रतीतिका निरन्तरता रखनेके आग्रहका नाम ज्ञाननिष्ठा है। उसका कर्मोंके साथ रहना,( पूर्वकी ओर जानेकी इच्छावालेके लिये ) पश्चिमसमुद्रकी ओर जानेकी मार्गकी भाँति विरुद्ध है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-नन्वेषां वाक्यानामविवक्षितार्थत्वान्नास्ति स्वार्थे प्रामाण्यमित्याशङ्क्याध्ययनविध्युपात्तत्वाद्वेदवाक्यानां तदनुरोधित्वाच्चेतरेषां नैवमित्याह -- **नचेति।** तथापि सोऽरोदीदित्यादिवन्न स्वार्थे मानतेत्याशङ्क्याह -- **नचार्थवादत्वमिति।**
+नन्वेषां वाक्यानामविवक्षितार्थत्वान्नास्ति स्वार्थे प्रामाण्यमित्याशङ्क्याध्ययनविध्युपात्तत्वाद्वेदवाक्यानां तदनुरोधित्वाच्चेतरेषां नैवमित्याह -- **नचेति।** तथापि सोऽरोदीदित्यादिवन्न स्वार्थे मानतेत्याशङ्क्याह -- **नचार्थवादत्वमिति।** इतश्च मुमुक्षोरपेक्षितमोक्षौपयिकज्ञाननिष्ठस्य संन्यासेऽधिकारो न कर्मनिष्ठायामित्याह -- **प्रत्यगिति।** ज्ञाननिष्ठस्य कर्मनिष्ठाविरुद्धेत्यत्र दृष्टान्तमाह -- **नहीति।** ज्ञाननिष्ठास्वरूपानुवादपूर्वकं कर्मनिष्ठया तस्याः सहभावित्वं विरुद्धमिति दार्ष्टान्तिकमाह -- **प्रत्यगात्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मोक्षम् ऎऩ्बदु किरियै अऱ्ऱबिरत्यक् आत्म स्वरू पत्तिल् निच्चय रूबमाग निलैत्तिरुत्तले आगुम्। आगैयाल् किऴक्कु तिसैयिल् उळ्ळ समुत्तिरत्तिऱ्कु सॆल्ल इच्चिप्प वऩुडैय मार्क्कमुम्, मेऱ्कु तिसैयिल् उळ्ळ समुत्तिरत्तिऱ्कु सॆल्ल इच्चिप्पवऩुडैय मार्क्कमुम् ऒरे मार्क्कमाग (वऴियाग) इरुक्कादु।
+
+पिरत्यक् आत्मविषयमाऩ प्रदीदियिऩ् (उणर्विऩ्) तॊडर्च्चियै मिगुन्द ऊक्कत्तुडऩुम्, आक्रोषत्तुडऩ् मेऱ्कॊळ्ळुदले ञाऩनिष्ट्टैयागुम्। अन्द निष्ट्टै याऩदु किऴक्कुत् तिसैयिल् उळ्ळ समुत्तिरत्तिऱ्कु सॆल्लुवदु पोल् आगुम्। कर्म मार्क्कमाऩदु अदऱ्कु मुऱ्ऱिलुम् माऱाऩ मेऱ्कु समुत्तिरत्तिऱ्कु सॆल्लुवदुबोल् विरुत्तमाऩदागुम्।
 
 </details>
 
@@ -287,19 +353,25 @@ And that is opposed to coexistence with duties, like going to the western sea. I
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore it is established that one should have recourse to steadfastness in Knowledge only, by relinishing all rites and duties. The fruit of the attainment of success from the Yoga of Devotion consisting in worshiping the Lord with one's own actions is the ability to remain steadfast in Knowledge, from which, follows stead-fastness in Knowledge, culminating in the result, Liberation.
+It has been the conclusion of those versed in the valid means of knowledge that the difference between them is as wide as that between a mountain and a mustard seed! Therefore it is established that one should have recourse to steadfastness in Knowledge only, by relinishing all rites and duties.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उसका कर्मोंके साथ रहना,( पूर्वकी ओर जानेकी इच्छावालेके लिये ) पश्चिमसमुद्रकी ओर जानेकी मार्गकी भाँति विरुद्ध है। प्रमाणवेत्ताओने उनका पर्वत और राईके समान भेद निश्चित किया है।
+प्रमाणवेत्ताओने उनका पर्वत और राईके समान भेद निश्चित किया है। सुतरां यह सिद्ध हुआ कि सर्वकर्मसंन्यासपूर्वक ही ज्ञाननिष्ठा करनी चाहिये।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-इतश्च मुमुक्षोरपेक्षितमोक्षौपयिकज्ञाननिष्ठस्य संन्यासेऽधिकारो न कर्मनिष्ठायामित्याह -- **प्रत्यगिति।** ज्ञाननिष्ठस्य कर्मनिष्ठाविरुद्धेत्यत्र दृष्टान्तमाह -- **नहीति।** ज्ञाननिष्ठास्वरूपानुवादपूर्वकं कर्मनिष्ठया तस्याः सहभावित्वं विरुद्धमिति दार्ष्टान्तिकमाह -- **प्रत्यगात्मेति।** कथं ज्ञानकर्मणोर्विरोधधीरित्याशङ्क्य कर्मणां ज्ञाननिवर्त्यत्वस्य श्रुतिस्मृतिसिद्धत्वादित्याह -- **पर्वतेति।**
+कथं ज्ञानकर्मणोर्विरोधधीरित्याशङ्क्य कर्मणां ज्ञाननिवर्त्यत्वस्य श्रुतिस्मृतिसिद्धत्वादित्याह -- **पर्वतेति।** अन्तरवानुभयोरेकधर्मिनिष्ठत्वेन साङ्कर्याभावसंपादकभेदवानित्यर्थः। ज्ञानकर्मणोरसमुच्चये फलितमुपसंहरति -- **तस्मादिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मलैक्कुम्, कडुगुक्कुम् उळ्ळदु पोल् वेऱुबाडु उडैयदु ऎऩ्ऱु सास्तिर पिरमाणत्तै अऱिन्दवर्गळुडैय निच्चयमागुम्। आगैयाल् ऎल्लाक् कर्मङ्गळैयुम् विट्टु विट्टे ञाऩनिष्ट् टैयै कैगॊळ्ळवेण्डुम् ऎऩ्बदु सित्तमागिऱदु।
 
 </details>
 
@@ -314,19 +386,13 @@ Therefore it is established that one should have recourse to steadfastness in Kn
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That Yoga of Devotion to the Lord is now being praised in this concluding section dealing with the purport of the Scripture, with a veiw to generating a firm conviction with regard to it (the purport of the Scripture):
+The fruit of the attainment of success from the Yoga of Devotion consisting in worshiping the Lord with one's own actions is the ability to remain steadfast in Knowledge, from which, follows stead-fastness in Knowledge, culminating in the result, Liberation. That Yoga of Devotion to the Lord is now being praised in this concluding section dealing with the purport of the Scripture, with a veiw to generating a firm conviction with regard to it (the purport of the Scripture):
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-सुतरां यह सिद्ध हुआ कि सर्वकर्मसंन्यासपूर्वक ही ज्ञाननिष्ठा करनी चाहिये।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-अन्तरवानुभयोरेकधर्मिनिष्ठत्वेन साङ्कर्याभावसंपादकभेदवानित्यर्थः। ज्ञानकर्मणोरसमुच्चये फलितमुपसंहरति -- **तस्मादिति।**
+तऩ्ऩुडैय कर्मङ्गळिऩालुम् पगवाऩै पूजै सॆय्दल् मुदलिय पक्तियोगत्तिऩाल् ञाऩनिष्ट्टैक्काऩ योक्यदै ऎऩ्ऱबलऩ् अडैयप्पडुगिऱदु। ञाऩनिष्ट्टैयुम् अदऩाल् मुडिवाऩ मोक्षमुम् ऎदऩ् निमित्तत्ताल् एऱ्पडुगिऱदो अन्द पगवत् पक्ति योगत्तै इप्पॊऴुदु सास्तिर अर्त्तत्तै मुडिक् किऩ्ऱ इन्द पिरगरणत्तिल् सास्तिरार्त्तत्तिऩ् निच्चयत्तै तिड माक्कुवदऱ्काग स्तुदिक्किऩ्ऱार् (पुगऴुगिऩ्ऱार्)
 
 </details>
 

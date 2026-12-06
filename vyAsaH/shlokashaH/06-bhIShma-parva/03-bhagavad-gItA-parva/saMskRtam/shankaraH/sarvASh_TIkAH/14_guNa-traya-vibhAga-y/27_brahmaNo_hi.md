@@ -16,13 +16,19 @@ title = "27 ब्रह्मणो हि"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.27॥ ऐसा क्यों होता है सो बतलाते हैं --, क्योंकि ब्रह्म -- परमात्माकी प्रतिष्ठा मैं हूँ।
+॥14.27॥ ऐसा क्यों होता है सो बतलाते हैं --, क्योंकि ब्रह्म -- परमात्माकी प्रतिष्ठा मैं हूँ। जिसमें प्रतिष्ठित हो वह प्रतिष्ठा है; इस व्युत्पत्तिके अनुसार मैं अन्तरात्मा ( ब्रह्मकी ) प्रतिष्ठा हूँ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.27॥ विद्वान् ब्रह्मैवेत्य् अत्र हेतुं पृच्छति -- **कुत इति।** तत्रोत्तरम् आह -- **उच्यत इति।** ब्रह्मशब्दस्यासति बाधके मुख्यार्थ-ग्रहणम् अभिप्रेत्याह -- **परमात्मन इति।**
+॥14.27॥ विद्वान् ब्रह्मैवेत्य् अत्र हेतुं पृच्छति -- **कुत इति।** तत्रोत्तरम् आह -- **उच्यत इति।** ब्रह्मशब्दस्यासति बाधके मुख्यार्थ-ग्रहणम् अभिप्रेत्याह -- **परमात्मन इति।** तं प्रति प्रत्यगात्मनो यत् प्रतिष्ठात्वं तद् उपपादयति -- **प्रतितिष्ठतीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्मावागिय नाऩ् पिरह्मत्तिऱ्कु इरुप्पिडम्। (एऩ् ऎऩिल् पिरह्मम् वेऱु आत्मा वेऱु अल्ल। ऒऩ्ऱे ऎऩ्बदाल्) इरुप्पिडमागिय नाऩ् पिरत्यक् आत्मा।
 
 </details>
 
@@ -38,13 +44,30 @@ title = "27 ब्रह्मणो हि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Of Brahman of what kind; Amrtasya, of that which is indestructible; avyayasya, of that which is immutable; and sasvatasya, of that which is eternal; dharmasya, of that which is the Dharma, realizable through the Yoga of Jnana which is called dharma (virtue); and aikantikasya sukhasya, of that which is the absolute, unfailing Bliss by nature.
+Of Brahman of what kind; Amrtasya, of that which is indestructible; avyayasya, of that which is immutable; and sasvatasya, of that which is eternal; dharmasya, of that which is the Dharma, realizable through the Yoga of Jnana which is called dharma (virtue); and aikantikasya sukhasya, of that which is the absolute, unfailing Bliss by nature. Since the inmost Self is the abode of the supreme Self-which by nature is immortal etc.-, therefore, through perfect Knowledge it (the former) is realized with certainty to be the supreme Self. This has been stated in, 'he alifies for becoming Brahman'.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जिसमें प्रतिष्ठित हो वह प्रतिष्ठा है; इस व्युत्पत्तिके अनुसार मैं अन्तरात्मा ( ब्रह्मकी ) प्रतिष्ठा हूँ। कैसे ब्रह्मकी ( सो कहते हैं -- ) जो अमृत -- अविनाशी; अव्यय -- निर्विकार; शाश्वत -- नित्य; धर्मस्वरूप -- ज्ञानयोगरूप धर्मद्वारा प्राप्तव्य और ऐकान्तिक सुखस्वरूप अर्थात् व्यभिचाररहित आनन्दमय है उस ब्रह्मकी मैं प्रतिष्ठा हूँ। अमृत आदि स्वभाववाले परमात्माकी प्रतिष्ठा अन्तरात्मा ही है क्योंकि यथार्थ ज्ञानसे वही परमात्मारूपसे निश्चित होता है।
+कैसे ब्रह्मकी ( सो कहते हैं -- ) जो अमृत -- अविनाशी; अव्यय -- निर्विकार; शाश्वत -- नित्य; धर्मस्वरूप -- ज्ञानयोगरूप धर्मद्वारा प्राप्तव्य और ऐकान्तिक सुखस्वरूप अर्थात् व्यभिचाररहित आनन्दमय है उस ब्रह्मकी मैं प्रतिष्ठा हूँ। अमृत आदि स्वभाववाले परमात्माकी प्रतिष्ठा अन्तरात्मा ही है क्योंकि यथार्थ ज्ञानसे वही परमात्मारूपसे निश्चित होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यद् ब्रह्म प्रत्यगात्मनि प्रतितिष्ठति तत्-किंविशेषणमित्य् अपेक्षायाम् उक्तम् -- **अमृतस्येत्यादि।** तत्रामृत-शब्देनाव्यय-शब्दस्य पुनरुक्तिं परिहरति -- **अविकारिण इति।** नित्यत्वम् अपक्षय-राहित्यं  
+तेन पूर्वाभ्यामपौनरुक्त्यम्। प्रसिद्धार्थस्य धर्म-शब्दस्य ब्रह्मण्य् अनुपपत्तिमाशङ्क्याह -- **ज्ञानेति।** अर्थेन्द्रिय-संबन्धोत्थं सुखं व्यावर्तयितुमैकान्तिकस्येत्युक्तम्। अक्षरार्थम् उक्त्वा वाक्यार्थम् आह -- **अमृतादीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पडिप्पट्ट पिरह्मत्तिऱ्कु?
+
+नासमऱ्ऱदायुम् विगारमऱ्ऱदायुम् नित्यमायुम् ञाऩयोगम् ऎऩ्ऩुम् तर्मत्ताल् अडैयत्तक्कदायुम्, आऩन्द रूबमायुम्, माऱुबाडु अऱ्ऱदायुम् पिरह्मम् इरुक्किऱदु।
+
+नासमऱ्ऱदऩ्मै मुदलिय स्वबावमुडैय परमात्माविऱ्कु इरुप्पिडम् पिरत्यक् आत्मा एऩॆऩिल् यदार्त्त ञाऩत्तिऩाल् पिरत्यक् आत्मा परमात्मावागिय पिरह्ममे ऎऩ्ऱु निच्चयिक्कप् पडुगिऱदु। इदैये (पिरह्मबूयाय कल्बदे)ऎऩ्ऱ वाक्कियत्ताल् कूऱप्पट्टदु।
 
 </details>
 
@@ -59,7 +82,7 @@ Of Brahman of what kind; Amrtasya, of that which is indestructible; avyayasya, o
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Since the inmost Self is the abode of the supreme Self-which by nature is immortal etc.-, therefore, through perfect Knowledge it (the former) is realized with certainty to be the supreme Self. This has been stated in, 'he alifies for becoming Brahman'.
+The purport is this: Indeed, that power of God through which Brahman sets out, comes forth, for the purpose of favouring the devotees, etc., that power which is Brahman Itself, am I. For, a power and the possesser of that power are non-different.
 
 </details>
 
@@ -71,8 +94,13 @@ Since the inmost Self is the abode of the supreme Self-which by nature is immort
 
 <details><summary>आनन्दगिरिः</summary>
 
-तं प्रति प्रत्यगात्मनो यत् प्रतिष्ठात्वं तद् उपपादयति -- **प्रतितिष्ठतीति।** यद् ब्रह्म प्रत्यगात्मनि प्रतितिष्ठति तत्-किंविशेषणमित्य् अपेक्षायाम् उक्तम् -- **अमृतस्येत्यादि।** तत्रामृत-शब्देनाव्यय-शब्दस्य पुनरुक्तिं परिहरति -- **अविकारिण इति।** नित्यत्वम् अपक्षय-राहित्यं  
-तेन पूर्वाभ्यामपौनरुक्त्यम्। प्रसिद्धार्थस्य धर्म-शब्दस्य ब्रह्मण्य् अनुपपत्तिमाशङ्क्याह -- **ज्ञानेति।** अर्थेन्द्रिय-संबन्धोत्थं सुखं व्यावर्तयितुमैकान्तिकस्येत्युक्तम्। अक्षरार्थम् उक्त्वा वाक्यार्थम् आह -- **अमृतादीति।** प्रतिष्ठा यस्माद् इति पूर्वेण संबन्धः। तस्मात् प्रत्यग्-आत्मा परमात्मतया निश्चीयते सम्यग्-ज्ञानेनेति योजना। अस्य श्लोकस्य पूर्वश्लोकेनैक-वाक्यताम् आह -- **तद् एतद् इति।**
+प्रतिष्ठा यस्माद् इति पूर्वेण संबन्धः। तस्मात् प्रत्यग्-आत्मा परमात्मतया निश्चीयते सम्यग्-ज्ञानेनेति योजना। अस्य श्लोकस्य पूर्वश्लोकेनैक-वाक्यताम् आह -- **तद् एतद् इति।** विवक्षितं वाक्यार्थं प्रपञ्चयति -- **ययेति।** सा शक्तिर्ब्रह्मैवेति कथं सामानाधिकरण्यं तत्राह -- **शक्तीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पक्तर्गळुक्कु अऩुगिरहित्तल् मुदलिय पिरयोजऩत्तिऩ् पॊरुट्टु ऎन्द ईस्वरसक्तियिऩाल् पिरह्मम् पिरविरुत्तिक्किऱदो अन्द सक्ति पिरह्ममे नाऩ्। सक्ति, सक्ति उडैयदैक् काट् टिलुम् वेऱु अल्ल ऎऩ्बदु अबिप्पिरायम्।
 
 </details>
 
@@ -86,13 +114,25 @@ Since the inmost Self is the abode of the supreme Self-which by nature is immort
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The purport is this: Indeed, that power of God through which Brahman sets out, comes forth, for the purpose of favouring the devotees, etc., that power which is Brahman Itself, am I.
+Or, brahman means the conditioned Brahman, since It (too,) is referred to by that word. 'Of that Brahman, I Myself, the unconditioned Brahman-and none else-am the Abode.' (The abode of Brahman) of what alities; Of that which is immortal; of that which has the ality of deathlessness; of that which is immutable; so also, of that which is the eternal; which is the dharma having the characteristics of steadfastness in Knowledge; of that which is the absolute, unestionably certain Bliss born of that (steadfastness);-'I am the Abode' is understood.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 अथवा ( ऐसा समझना चाहिये कि ) ब्रह्मशब्दका वाच्य होनेके कारण यहाँ सगुण ब्रह्मका ग्रहण है; उस सगुण ब्रह्मका मैं निर्विकल्प -- निर्गुण ब्रह्म ही प्रतिष्ठा -- आश्रय हूँ; दूसरा कोई नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+व्याख्यानान्तरम् आह -- **अथवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अल्लदु पिरह्म सप्तम् वाच्चियमाय् इरुप्पदाल् सविगल्ब पिरह्मम् ऎऩ्ऱुम् अन्द पिरह्मत्तिऩुडैय निर्विगल्बम् नाऩे। मऱ्ऱॊरु इरुप्पिडम् इल्लै।
 
 </details>
 
@@ -105,12 +145,6 @@ The purport is this: Indeed, that power of God through which Brahman sets out, c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-For, a power and the possesser of that power are non-different. Or, brahman means the conditioned Brahman, since It (too,) is referred to by that word. 'Of that Brahman, I Myself, the unconditioned Brahman-and none else-am the Abode.' (The abode of Brahman) of what alities; Of that which is immortal; of that which has the ality of deathlessness; of that which is immutable; so also, of that which is the eternal; which is the dharma having the characteristics of steadfastness in Knowledge; of that which is the absolute, unestionably certain Bliss born of that (steadfastness);-'I am the Abode' is understood.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 किन विशेषणोंसे युक्त सगुण ब्रह्मका जो अमृत अर्थात् मरणधर्मसे रहित है और अविनाशी अर्थात् क्षय होनेसे रहित है; उसका। तथा ज्ञाननिष्ठारूप शाश्वतनित्य धर्मका और उससे होनेवाले ऐकान्तिक एकमात्र निश्चित परम आनन्दका भी; मैं ही आश्रय हूँ। अहं प्रतिष्ठा यह पद यहाँ अनुवृत्तिसे लिया गया है।
@@ -119,7 +153,18 @@ For, a power and the possesser of that power are non-different. Or, brahman mean
 
 <details><summary>आनन्दगिरिः</summary>
 
-विवक्षितं वाक्यार्थं प्रपञ्चयति -- **ययेति।** सा शक्तिर्ब्रह्मैवेति कथं सामानाधिकरण्यं तत्राह -- **शक्तीति।** व्याख्यानान्तरम् आह -- **अथवेति।** विशेषणानि पूर्ववदपौनरुक्त्यानि नेतव्यानि।
+विशेषणानि पूर्ववदपौनरुक्त्यानि नेतव्यानि। तद् अनेनाध्यायेन क्षेत्र-क्षेत्रज्ञ-संयोगस्य संसार-कारणत्वं पञ्च-प्रश्न-निरूपणद्वारेण च सम्यग्-ज्ञानस्य सकल-संसारनिवर्तकत्वमित्य् एतद् उपपादयता  
+मुमुक्षोर् यत्न-साध्यं गुणैर् अचाल्यत्वादि मुक्तस्यायत्न-सिद्धं लक्षणम् इति निर्धारितम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द विसेषणङ्गळुडऩ् कूडियदु?
+
+मरणदर्मम् अऱ्ऱदऩ्मैयुम्, माऱुदल् (नासम्) अडैयुम् तऩ्मैयुम् अऱ्ऱदु।
+
+मेलुम् ञाऩनिष्ट्टा रूब सास्वद-नित्तिय तर्मत्तिऱ्कुम् अदऩाल् उण्डागुम् माऱुबडाद, ऒऩ्ऱे ऎऩ्ऱु निच्चयम् सॆय्यप् पट्ट आऩन्दत्तिऱ्कुम् नाऩे इरुप्पिडम्। (अहम् पिरदिष्ट्टा) ऎऩ्ऱ पदम् तॊडर्गिऩ्ऱदु।
 
 </details>
 
@@ -134,8 +179,13 @@ For, a power and the possesser of that power are non-different. Or, brahman mean
 
 <details><summary>आनन्दगिरिः</summary>
 
-तद् अनेनाध्यायेन क्षेत्र-क्षेत्रज्ञ-संयोगस्य संसार-कारणत्वं पञ्च-प्रश्न-निरूपणद्वारेण च सम्यग्-ज्ञानस्य सकल-संसारनिवर्तकत्वमित्य् एतद् उपपादयता  
-मुमुक्षोर् यत्न-साध्यं गुणैर् अचाल्यत्वादि मुक्तस्यायत्न-सिद्धं लक्षणम् इति निर्धारितम्। इति श्रीमत्-परम-हंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ चतुर्दशो ऽध्यायः॥14॥
+इति श्रीमत्-परम-हंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ चतुर्दशो ऽध्यायः॥14॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ओम् तत्सदीदि श्रीमत्पगवत्कीदासू उबनिषत्सु प्रह्म वित्यायाम् योगसास्त्रे श्रीक्रुष्णार्जुऩ संवादे कुणत्रयविबागयोगो नाम् सदुर्दसोत्याय:
 
 </details>
 

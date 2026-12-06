@@ -27,7 +27,13 @@ title = "38 सुखदुःखे समे"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.38॥ पाप-भीरुतया युद्धाय निश्चयं कृत्वा नोत्थातुं शक्नोमीत्याशङ्क्याह **तत्रेति।**
+॥2.38॥ पाप-भीरुतया युद्धाय निश्चयं कृत्वा नोत्थातुं शक्नोमीत्याशङ्क्याह **तत्रेति।** युद्धस्य स्व-धर्मतया कर्तव्यत्वे सतीति यावत्। सुहृज्-जीवनमरणादि-निमित्तयोः सुख-दुःखयोः समताकरणं कथम् इति तत्राह **राग-द्वेषाव् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सुगत्तैयुम्, तुक्कत्तैयुम् सममागप् पावित्तु ऎऩ्ऱाल् राग, तुवेषम् इऩ्ऱि इरुप्पदाम्। अव्वाऱेलाब नष्ट्टङ्गळैयुम्, वॆऱ्ऱि तोल्विगळैयुम् सममाग पावित्तु युत्तत्तै तॊडङ्गुवा याग। इव्वाऱु समत्तऩ्मैयुडऩ् युत्तम् सॆय्दाल् उऩ्ऩैप् पाव माऩदु पऱ्ऱादु, इन्द उबदेसम् ऎऩदु इन्द सन्दर्बत्तिल् पॊरुन्दक् कूडियदु।
 
 </details>
 
@@ -52,9 +58,9 @@ Evam, thus by undertaking the fight; na avapsyasi, you will not incur; papam, si
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-युद्धस्य स्व-धर्मतया कर्तव्यत्वे सतीति यावत्।
+स्वधर्ममपि चावेक्ष्य (स्वदर्ममबि सावेक्ष्य), ऎऩ्बऩ मुदलिय च्लोगङ्गळाल् सोग मोहत्तै नीक्कुवदऱ्काग लौगिग न्या यत्ताल् कूऱप्पट्टदेयऩ्ऱि पारमार्त्तिग तिरुष्टियाल् अल्ल।
 
 </details>
 
@@ -69,19 +75,21 @@ Evam, thus by undertaking the fight; na avapsyasi, you will not incur; papam, si
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The real context here (in 2.12 etc.), however, is of the realization of the supreme Reality. Now, in order to show the distinction between the (two) topics dealt with in this scripture, the Lord concludes that topic which has been presented above (in 2.20 etc.), by saying, 'This (wisdom) has been imparted,' etc. For, if the distinction between the topics of the scripute be shown here, then the instruction relating to the two kinds of adherences as stated later on in, 'through the Yoga of Knowledge for the men of realization; through the Yoga of Action for the yogis' (3.3) will proceed again smoothly, and the hearer also will easily comprehend it by keeping in view the distinction between the topics.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-यहाँ प्रकरण परमार्थदर्शनका है जो कि पहले ( श्लोक 30 ) तक कहा गया है। अब शास्त्रके विषयका विभाग दिखलानेके लिये एषा तेऽभिहिता इस श्लोकद्वारा उस ( परमार्थदर्शन ) का उपसंहार करते हैं।
+The real context here (in 2.12 etc.), however, is of the realization of the supreme Reality. Now, in order to show the distinction between the (two) topics dealt with in this scripture, the Lord concludes that topic which has been presented above (in 2.20 etc.), by saying, 'This (wisdom) has been imparted,' etc.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-सुहृज्-जीवनमरणादि-निमित्तयोः सुख-दुःखयोः समताकरणं कथम् इति तत्राह **राग-द्वेषाव् इति।** लाभः शत्रु-कोषादि-प्राप्ति-लाभस् तद् विपर्ययः न्याय्येन युद्धेनापरिभूतेन परस्य परिभवो जयस्तद्विपर्यस्त्व् अजयस्तयोर् लाभालाभयोर् जयाजययोश् च समताकरणं समानम् एव रागद्वेषावकृत्वेत्य्-एतद्दर्शयितुं तथेत्युक्तम् यथोक्तोपदेश-वशात् परमार्थ-दर्शन-प्रकरणे युद्ध-कर्तव्यतोक्तेः समुच्चय-परत्वं शास्त्रस्य प्राप्तमित्याशङ्क्याह **एष इति।**
+लाभः शत्रु-कोषादि-प्राप्ति-लाभस् तद् विपर्ययः न्याय्येन युद्धेनापरिभूतेन परस्य परिभवो जयस्तद्विपर्यस्त्व् अजयस्तयोर् लाभालाभयोर् जयाजययोश् च समताकरणं समानम् एव रागद्वेषावकृत्वेत्य्-एतद्दर्शयितुं तथेत्युक्तम् यथोक्तोपदेश-वशात् परमार्थ-दर्शन-प्रकरणे युद्ध-कर्तव्यतोक्तेः समुच्चय-परत्वं शास्त्रस्य प्राप्तमित्याशङ्क्याह **एष इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द पिरगरणत्तिल् आरम्बमुदल् (३०वदु सुलोगम् वरैयि लुम्) परमार्त्त तर्सऩत्तै पूर्त्ति सॆय्गिऱार्।
+
+इप्पॊऴुदु सास्त्तिर विषयत्तिऩ् पिरिवुगळै (विबागङ्गळै) काण्बिप्पदऩ् पॊरुट्टु ( एषा तेअबिहिदा), ऎऩ्ऱइन्द सुलोगत्तिऩ् वायिलाग अदै (परमार्त्त तरिसऩत्तै) उबसम्हारम् (मुडिवु) सॆय्गिऩ्ऱार्।
 
 </details>
 
@@ -95,13 +103,25 @@ The real context here (in 2.12 etc.), however, is of the realization of the supr
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence the Lord says:
+For, if the distinction between the topics of the scripute be shown here, then the instruction relating to the two kinds of adherences as stated later on in, 'through the Yoga of Knowledge for the men of realization; through the Yoga of Action for the yogis' (3.3) will proceed again smoothly, and the hearer also will easily comprehend it by keeping in view the distinction between the topics. Hence the Lord says:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ प्रकरण परमार्थदर्शनका है जो कि पहले ( श्लोक 30 ) तक कहा गया है। अब शास्त्रके विषयका विभाग दिखलानेके लिये एषा तेऽभिहिता इस श्लोकद्वारा उस ( परमार्थदर्शन ) का उपसंहार करते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 क्षत्रियस्य तव शर्म-भूत-युद्ध-कर्तव्यतानुवाद-प्रसङ्गागतत्वाद् अस्योपदेशस्य नानेन मिषेण समुच्चयः सिध्य्-अतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩॆऩिल् इङ्गु सास्तिरत्तिल् काण्बिक्कप्पट्ट विबागत्तै अऱिवदिऩाल्, पिऱगु ३म् अत्यायत्तिल् (ञाऩयोगेऩ साङ्ग्याऩाम् कर्मयोगेऩ योगिऩाम्,) ऎऩ्ऱु अन्द इरण्डु निष्ट्टैगळुम् काण्बिक्कप्पट्टदाग सॊल्वदै सुलबमाग किरहिक्कुम् पॊरुट्टुम्, च्रोत्ताक्कळुम् विबागत्तुडऩ् कूडिय विषयत्तै अनायासमाग किरहिक्कुम् पॊरुट्टुम् इव्वाऱु कूऱुगिऱार्।
 
 </details>
 

@@ -10,19 +10,25 @@ title = "12 परम् ब्रह्म"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.12 Bhavan, You; are the param brahma, supreme Brahman, the supreme Self; the param dhama, supreme Light; the paramam pavitram, supreme Sanctifier. Sarve, all; rsayah, the sages-Vasistha and others; tatha, as also; the devarisih, divine sage; naradah, Narada; Asita and Devala ahuh, call; tvam, You; thus: Sasvatam, the eternal; divyam, divine; purusam, Person; adi-devam, the Primal God, the God who preceded all the gods; ajam, the birthless; vibhum, the Omnipresent-capable of assuming diverse forms.
+10.12 Bhavan, You; are the param brahma, supreme Brahman, the supreme Self; the param dhama, supreme Light; the paramam pavitram, supreme Sanctifier. Sarve, all; rsayah, the sages-Vasistha and others; tatha, as also; the devarisih, divine sage; naradah, Narada; Asita and Devala ahuh, call; tvam, You; thus: Sasvatam, the eternal; divyam, divine; purusam, Person; adi-devam, the Primal God, the God who preceded all the gods; ajam, the birthless; vibhum, the Omnipresent-capable of assuming diverse forms. And even Vyasa also speaks in this very way. Ca, and; svayam, You Yourself; eva, verily; bravisi, tell; me, me (so).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.12॥
+॥10.12॥ ऊपर कही हुई भगवान्की विभूतिको और योगको सुनकर अर्जुन बोला --, आप परमब्रह्मपरमात्मा; परमधाम -- परमतेज और परमपावन हैं तथा आप नित्य और दिव्य पुरुष हैं अर्थात् देवलोकमें रहनेवाले अलौकिक पुरुष हैं एवं आप सब देवोंसे पहले होनेवाले आदिदेव; अजन्मा और व्यापक हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.12॥ निरस्ताशेष-विशेषं निरुपाधिकं सोपाधिकं च सर्वात्मत्वादि भगवतो रूपं तद्धीफलं च श्रुत्वा निरुपाधिक-रूपस्य प्राकृत-बुद्ध्य्-अनवगाह्योक्ति-पूर्वकं मन्दानुग्रहार्थं सर्वदा सर्व-बुद्धि-ग्राह्यं सोपाधिकं रूपं विस्तरेण,श्रोतुमिच्छन्पृच्छतीत्याह -- **यथोक्ताम् इति।** परं ब्रह्म भवान् इति लक्ष्य-निर्देशः। तस्य लक्षणार्थं परं धामेत्यादि-विशेषण-त्रयम्। धाम-शब्दस्य स्थान-वाचित्वं व्यावर्तयन् व्याचष्टे **तेज इति।** तस्य चैतन्यस्य परमत्वं जन्मादि-राहित्येन कौटस्थ्यम्। प्रकृष्टं पावनम् अत्यन्त-शुद्धत्वमुच्यते। यद् एवं-लक्षणं परं ब्रह्म तद्भवानेव नान्य इत्य् अर्थः।
+॥10.12॥ निरस्ताशेष-विशेषं निरुपाधिकं सोपाधिकं च सर्वात्मत्वादि भगवतो रूपं तद्धीफलं च श्रुत्वा निरुपाधिक-रूपस्य प्राकृत-बुद्ध्य्-अनवगाह्योक्ति-पूर्वकं मन्दानुग्रहार्थं सर्वदा सर्व-बुद्धि-ग्राह्यं सोपाधिकं रूपं विस्तरेण,श्रोतुमिच्छन्पृच्छतीत्याह -- **यथोक्ताम् इति।** परं ब्रह्म भवान् इति लक्ष्य-निर्देशः। तस्य लक्षणार्थं परं धामेत्यादि-विशेषण-त्रयम्। धाम-शब्दस्य स्थान-वाचित्वं व्यावर्तयन् व्याचष्टे **तेज इति।** तस्य चैतन्यस्य परमत्वं जन्मादि-राहित्येन कौटस्थ्यम्। प्रकृष्टं पावनम् अत्यन्त-शुद्धत्वमुच्यते। यद् एवं-लक्षणं परं ब्रह्म तद्भवानेव नान्य इत्य् अर्थः। कुतस्त्वम् एवम् अज्ञासीरित्याशङ्क्याप्त-वाक्याद् इत्याह -- **पुरुषम् इति।** दिवि परमे व्योम्नि भवतीति दिव्यस्तं सर्व-प्रपञ्चातीतं दीव्यति द्योतत इति देवः स चादिः सर्व-मूलत्वाद् अत एवाजस्तं त्वां सर्व-गतमाहुर् इति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ताङ्गळ् परम्बिरह्म- परमात्मा, परमदेजस्, परमबुऩिदमाऩ वर्। मेलुम् ताङ्गळ् मेलाऩ पुरुषर्, ऎप्पॊऴुदुम् उळ्ळ तिव्य पुरुषर् ऎऩ्ऱाल् तेवलोगत्तिल् वसिप्पवर्। ऎल्ला तेवर्गळुक् कुम् मुऩ्ऩालेये इरुप्पवर्। पिऱप्पऱ्ऱवर् वियाबगर्।
 
 </details>
 
@@ -32,21 +38,9 @@ title = "12 परम् ब्रह्म"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-And even Vyasa also speaks in this very way. Ca, and; svayam, You Yourself; eva, verily; bravisi, tell; me, me (so).
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-ऊपर कही हुई भगवान्की विभूतिको और योगको सुनकर अर्जुन बोला --, आप परमब्रह्मपरमात्मा; परमधाम -- परमतेज और परमपावन हैं तथा आप नित्य और दिव्य पुरुष हैं अर्थात् देवलोकमें रहनेवाले अलौकिक पुरुष हैं एवं आप सब देवोंसे पहले होनेवाले आदिदेव; अजन्मा और व्यापक हैं।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-कुतस्त्वम् एवम् अज्ञासीरित्याशङ्क्याप्त-वाक्याद् इत्याह -- **पुरुषम् इति।** दिवि परमे व्योम्नि भवतीति दिव्यस्तं सर्व-प्रपञ्चातीतं दीव्यति द्योतत इति देवः स चादिः सर्व-मूलत्वाद् अत एवाजस्तं त्वां सर्व-गतमाहुर् इति संबन्धः।
+इव्वाऱु
 
 </details>
 

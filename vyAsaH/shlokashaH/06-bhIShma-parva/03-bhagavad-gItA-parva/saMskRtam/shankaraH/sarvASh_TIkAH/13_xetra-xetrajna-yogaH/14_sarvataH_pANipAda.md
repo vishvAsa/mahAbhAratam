@@ -11,7 +11,7 @@ title = "14 सर्वतः पाणिपादम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.14 Tat, That-the Knowable; sarvatah-pani-padam, which has hands and feet everywhere-. The existence of the Knower of the field is revealed through th adjuncts in the form of the organs of all creatures.
+13.14 Tat, That-the Knowable; sarvatah-pani-padam, which has hands and feet everywhere-. The existence of the Knower of the field is revealed through th adjuncts in the form of the organs of all creatures. And the Knower of the field is spoken of as such because of the limiting adjuncts of the field.
 
 </details>
 
@@ -24,7 +24,16 @@ title = "14 सर्वतः पाणिपादम्"
 <details><summary>आनन्दगिरिः</summary>
 
 ॥13.13॥ सर्व-विशेष-रहितस्यावाङ्मनस-गोचरस्यादृष्टेर्दृष्टेश् च विपरीतस्य प्राप्ते ब्रह्मणः शून्यत्वे प्रत्यक्त्वेन  
-इन्द्रिय-प्रवृत्त्यादि-हेतुत्वेन कल्पित-द्वैत-सत्तास्फूर्ति-प्रदत्वेनेश्वरत्वेन च सत्त्वं दर्शयन्नादौ देहादीनां प्रवृत्तिमतां रथादिवद-चेतनानां प्रेक्षा-पूर्वक-प्रवृत्तिमत्त्वाच्चेतनाधिष्ठि-तत्त्वम् अनुमिमानस् तत्-प्रत्यक्-चेतनं ब्रह्मेत्याह -- **सच्छब्देति।**
+इन्द्रिय-प्रवृत्त्यादि-हेतुत्वेन कल्पित-द्वैत-सत्तास्फूर्ति-प्रदत्वेनेश्वरत्वेन च सत्त्वं दर्शयन्नादौ देहादीनां प्रवृत्तिमतां रथादिवद-चेतनानां प्रेक्षा-पूर्वक-प्रवृत्तिमत्त्वाच्चेतनाधिष्ठि-तत्त्वम् अनुमिमानस् तत्-प्रत्यक्-चेतनं ब्रह्मेत्याह -- **सच्छब्देति।** तद् अस्तित्वम् इति  
+तच्छब्दो ज्ञेय-ब्रह्मार्थः। तद् आशङ्केति तच्छब्देनासत्त्वमुच्यते। ननु सर्व-देहेषु पाणि-पादम् अस्येति कथं पाणीनां च पादानां च देह-स्थत्वेनात्म-धर्मत्वं तत्राह -- **सर्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎङ्गुम् वियाबित्तिरुक्कुम् कैगळ्, पादङ्गळ् ऎवरुक्कु इरुक्किऱदो अवर् सर्वबाणिबादम्। अदुवे ञेयम्। (ञेय वस्तु)
+
+ऎल्ला पिराणिगळुडैय इन्दिरियङ्गळागिय उबादि मूल माग क्षेत्तिरक्ञऩुडैय इरुप्पुत्तऩ्मै वॆळिप्पडुगिऱदु। क्षेत्रक्ञऩुक्कु क्षेत्तिरम् उबादियाय् इरुक्किऱदु। क्षेत्तिर माऩ कै, काल्गळ् मुदलियवैगळाल् अनेगविद वेऱुबाडु उडैयदाय् इरुक्किऱदु।
 
 </details>
 
@@ -40,20 +49,25 @@ title = "14 सर्वतः पाणिपादम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And the Knower of the field is spoken of as such because of the limiting adjuncts of the field. The field, too, is diversely differentiated as hands, feet, etc. All diversity in the Knower of the field, caused by the differences in the adjunct-the field-, is certainly unreal.
+The field, too, is diversely differentiated as hands, feet, etc. All diversity in the Knower of the field, caused by the differences in the adjunct-the field-, is certainly unreal.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-सब प्राणियोंकी इन्द्रियरूप उपाधियोंद्वारा क्षेत्रज्ञका अस्तित्व प्रकट होता है।
+सब प्राणियोंकी इन्द्रियरूप उपाधियोंद्वारा क्षेत्रज्ञका अस्तित्व प्रकट होता है। क्षेत्ररूप उपाधिके कारण ही वह ज्ञेय क्षेत्रज्ञ कहा जाता है। क्षेत्ररूप उपाधि हाथ; पैर आदि भेदसे अनेक प्रकार विभक्त है। वास्तवमें; क्षेत्रकी उपाधियोंके भेदसे किये हुए समस्त भेद क्षेत्रज्ञमें मिथ्या ही हैं; अतः उनको हटाकर ज्ञेयका स्वरूप वह न सत् कहा जा सकता है और न असत् ही कहा जा सकता है ऐसे बतलाया गया है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तद् अस्तित्वम् इति  
-तच्छब्दो ज्ञेय-ब्रह्मार्थः। तद् आशङ्केति तच्छब्देनासत्त्वमुच्यते। ननु सर्व-देहेषु पाणि-पादम् अस्येति कथं पाणीनां च पादानां च देह-स्थत्वेनात्म-धर्मत्वं तत्राह -- **सर्वेति।** करण-प्रवृत्ती रथादि-प्रवृत्ति तत्-प्रेक्षा-पूर्वक-प्रवृत्तिमत्त्वाच्चेतनाधिष्ठातृ-पूर्विकेत्यर्थः। उक्त-प्रवृत्त्या चेतना-स्तित्व-सिद्धाव् अपि कथं क्षेत्र-ज्ञास्तित्वमित्याशङ्क्य चेतनस्यैव क्षेत्रोपाधिना क्षेत्र-ज्ञत्वाच्चेतनास्तित्वं तदस्तित्वमेवेत्याह -- **क्षेत्रज्ञश् चेति**। ,तस्य क्षेत्रोपाधित्वे ऽपि कथं पाणि-पादाक्षि-शिरोमुखादिमत्त्वमित्याशङ्क्याह -- **क्षेत्रं चेति।** अतश्चोपाधितस् तस्मिन् विशेषोक्तिर् इति शेषः।
+करण-प्रवृत्ती रथादि-प्रवृत्ति तत्-प्रेक्षा-पूर्वक-प्रवृत्तिमत्त्वाच्चेतनाधिष्ठातृ-पूर्विकेत्यर्थः। उक्त-प्रवृत्त्या चेतना-स्तित्व-सिद्धाव् अपि कथं क्षेत्र-ज्ञास्तित्वमित्याशङ्क्य चेतनस्यैव क्षेत्रोपाधिना क्षेत्र-ज्ञत्वाच्चेतनास्तित्वं तदस्तित्वमेवेत्याह -- **क्षेत्रज्ञश् चेति**। ,तस्य क्षेत्रोपाधित्वे ऽपि कथं पाणि-पादाक्षि-शिरोमुखादिमत्त्वमित्याशङ्क्याह -- **क्षेत्रं चेति।** अतश्चोपाधितस् तस्मिन् विशेषोक्तिर् इति शेषः। कथं तर्हि न सत्तन्नासदिति निर्विशेषत्वोक्तिरित्याशङ्क्याह -- **क्षेत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+क्षेत्तिरमागिय उबादि पेदङ्गळिऩाल् एऱ्पट्ट ऎल्ला पेदङ् गळुम् क्षेत्तिरक्ञऩिडत्तिल् मित्तैयागवे एऱ्पट्टदु आगैयाल् अदै नीक्कुवदे ञेयत्तुवम् (अऱियप्पडुवदु) ऎऩ्बदाल् (“न सत्तन्नादुच्यदे” = अदु सत् ऎऩ्ऱु सॊल्ल मुडियादु, अदु असत् ऎऩ्ऱु सॊल्लमुडियादु) ऎऩ्ऱु कूऱप्पट्टदु।
 
 </details>
 
@@ -67,19 +81,25 @@ And the Knower of the field is spoken of as such because of the limiting adjunct
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence, by denying it, the nature of the Knowable has been stated, in, 'That is called neither being nor non-being.' Although the unreal form is caused by the limiting adjuncts, still, for the comprehension of Its existence it is said, '(It) has hands and feet everywhere, etc., by assuming this as a ality of the Knowable. Thus, as is well known, there is saying of the people versed in tradition, 'The Transcendental is described with the help of superimposition and its refutation'. Everywhere the hands, feet, etc., which are perceived as limbs of all bodies, perform, their duties due to the presence of the power of the Knowable (Brahman).
+Hence, by denying it, the nature of the Knowable has been stated, in, 'That is called neither being nor non-being.' Although the unreal form is caused by the limiting adjuncts, still, for the comprehension of Its existence it is said, '(It) has hands and feet everywhere, etc., by assuming this as a ality of the Knowable.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-क्षेत्ररूप उपाधिके कारण ही वह ज्ञेय क्षेत्रज्ञ कहा जाता है। क्षेत्ररूप उपाधि हाथ; पैर आदि भेदसे अनेक प्रकार विभक्त है। वास्तवमें; क्षेत्रकी उपाधियोंके भेदसे किये हुए समस्त भेद क्षेत्रज्ञमें मिथ्या ही हैं; अतः उनको हटाकर ज्ञेयका स्वरूप वह न सत् कहा जा सकता है और न असत् ही कहा जा सकता है ऐसे बतलाया गया है।
+तथा ज्ञेयका अस्तित्व समझानेके लिये उपाधिकृत मिथ्यारूपको भी उसके धर्मकी भाँति कल्पना करके उसको सब ओरसे हाथपैरवाला है; इत्यादि प्रकारसे बतलाया जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कथं तर्हि न सत्तन्नासदिति निर्विशेषत्वोक्तिरित्याशङ्क्याह -- **क्षेत्रेति।** पाणि-पादादिमत्त्वमौपाधिकं मिथ्या चेज्ज्ञेय-प्रवचनाधिकारे कथं तद् उक्तिर् इत्याशङ्क्याह -- **उपाधीति।** मिथ्या-रूपम् अपि ज्ञेयवस्तु-ज्ञानोपयोगीत्यत्र वृद्ध-संमतिम् आह -- **तथाहीति।**
+पाणि-पादादिमत्त्वमौपाधिकं मिथ्या चेज्ज्ञेय-प्रवचनाधिकारे कथं तद् उक्तिर् इत्याशङ्क्याह -- **उपाधीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उबादिगळालाऩदु पॊय् वडिवमुळ्ळदायिलुम् (प्रह्मत् तिऩ्) इरुप्पै तॆरिविप्पदऱ्काग, अऱियवेण्डिय पॊरुळाऩ(अदऩ्) तऩ्मै पोलक् कऱ्पऩै सॆय्दु ऎङ्गुम् कै, काल्गळैयुडैयदु ऎऩ्बदु मुदलाऩदु कूऱप्पडुगिऩ्ऱदु।
 
 </details>
 
@@ -95,20 +115,27 @@ Hence, by denying it, the nature of the Knowable has been stated, in, 'That is c
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thus the grounds for the inference of the existence of the Knowable are metaphorically spoken of as belonging to the Knowable. The others have to be explained similarly. That Knowable has hands and feet everwhere.
+Thus, as is well known, there is saying of the people versed in tradition, 'The Transcendental is described with the help of superimposition and its refutation'. Everywhere the hands, feet, etc., which are perceived as limbs of all bodies, perform, their duties due to the presence of the power of the Knowable (Brahman). Thus the grounds for the inference of the existence of the Knowable are metaphorically spoken of as belonging to the Knowable.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा ज्ञेयका अस्तित्व समझानेके लिये उपाधिकृत मिथ्यारूपको भी उसके धर्मकी भाँति कल्पना करके उसको सब ओरसे हाथपैरवाला है; इत्यादि प्रकारसे बतलाया जाता है। सम्प्रदायपरम्पराको जाननेवालोंका भी यही कहना है कि अध्यारोप और अपवादद्वारा प्रपञ्चरहित परमात्माकी व्याख्या की जाती है। सर्वत्र अर्थात् सब शरीरोंके अंगरूपसे स्थित हाथ; पैर आदि इन्द्रियाँ; ज्ञेय शक्तिकी सत्तासे ही स्वकार्यमें समर्थ हो रही हैं; अतः ये सब ज्ञेयकी सत्ताके चिह्न होनेके कारण उपचारसे ज्ञेयके ( धर्म ) कहे जाते हैं।
+सम्प्रदायपरम्पराको जाननेवालोंका भी यही कहना है कि अध्यारोप और अपवादद्वारा प्रपञ्चरहित परमात्माकी व्याख्या की जाती है। सर्वत्र अर्थात् सब शरीरोंके अंगरूपसे स्थित हाथ; पैर आदि इन्द्रियाँ; ज्ञेय शक्तिकी सत्तासे ही स्वकार्यमें समर्थ हो रही हैं; अतः ये सब ज्ञेयकी सत्ताके चिह्न होनेके कारण उपचारसे ज्ञेयके ( धर्म ) कहे जाते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-पाणि-पादादीनाम् अन्य-गतानाम् आत्म-धर्मत्वेनारोप्य व्यपदेशे को हेतुर् इति चेत्तत्राह -- **सर्वत्रेति।** ज्ञेयस्य ब्रह्मणः शक्तिः संनिधि-मात्रेण प्रवर्तन-सामर्थ्यं तत् सत्त्वं निमित्तीकृत्य  
-स्वकार्यवन्तो भवन्ति पाण्याद् अय इति कृत्वेति योजना। सर्वतो ऽक्षीत्यादावुक्तमतिदिशति -- **तथेति।** तज्-ज्ञेयं यथा सर्वतःपाणिपादम् इति व्याख्यातं तथेत्युक्तम् एव स्फुटयति -- **सर्वत इति।**
+मिथ्या-रूपम् अपि ज्ञेयवस्तु-ज्ञानोपयोगीत्यत्र वृद्ध-संमतिम् आह -- **तथाहीति।** पाणि-पादादीनाम् अन्य-गतानाम् आत्म-धर्मत्वेनारोप्य व्यपदेशे को हेतुर् इति चेत्तत्राह -- **सर्वत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे सम्बिरदायम् अऱिन्दवर्गळाल् कूऱप्पट्ट वाक्कु ("अत्यारोबाबवादाप्याम् निष्पिरबञ्जम् प्रबञ्जयदे”) अत्यारोब अबवादङ्गळाल् निष्पिरबञ्जमाऩ पिरह्ममाऩदु वियाक्याऩम् सॆय्यप्पट्टदु आगुम्।
+
+ऎङ्गुम् ऎल्ला काल् कैगळ् मुदलिय तेहत्तिऩ् अवयवङ् गळाग इरुन्दुगॊण्डु ञेय सक्तियिऩ् इरुप्पिऩाल् अवैगळ् तङ्गळुडैय कारियङ्गळिल् सामर्त्तियम् उडैयवैगळागिऩ्ऱऩ। आगैयाल् ऎल्लाम् ञेयत्तिऩ् इरुप्पिऱ्कु लिङ्गङ्गळा किऩ्ऱऩ ऎऩ्ऱु उबसारमागक् कूऱप्पट्टदु। अव्वाऱे मऱ्ऱवै कळैयुम् वियाक्याऩम् सॆय्यवेण्डुम्।
 
 </details>
 
@@ -125,20 +152,27 @@ Thus the grounds for the inference of the existence of the Knowable are metaphor
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That which has eyes, heads, and mouths everywhere is sarvatoksi-siro-mukham. That which has ears every-where is sarvatah-srutimat: sruti means the organs of hearing; that which has it is sruti-mat. Tisthati, It exists, remains established; loke, in the multititude of creatures; avrtya, by pervading; sarvam, them all.
+The others have to be explained similarly. That Knowable has hands and feet everwhere. That which has eyes, heads, and mouths everywhere is sarvatoksi-siro-mukham. That which has ears every-where is sarvatah-srutimat: sruti means the organs of hearing; that which has it is sruti-mat. Tisthati, It exists, remains established; loke, in the multititude of creatures; avrtya, by pervading; sarvam, them all.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसे ही और सबकी भी व्याख्या कर लेनी चाहिये। वह ज्ञेय सब ओर हाथपैरवाला है; तथा सब ओर नेत्र; शिर और मुखवाला है -- जिसके आँख; शिर और मुख सर्वत्र हों; वह सर्वतोऽक्षिशिरोमुख कहलाता है तथा वह सब ओर कानवाला है -- जिसके श्रुति अर्थात् श्रवणेन्द्रिय हो वह श्रुतिमत् ( कानवाला ) कहा जाता है।
+ऐसे ही और सबकी भी व्याख्या कर लेनी चाहिये। वह ज्ञेय सब ओर हाथपैरवाला है; तथा सब ओर नेत्र; शिर और मुखवाला है -- जिसके आँख; शिर और मुख सर्वत्र हों; वह सर्वतोऽक्षिशिरोमुख कहलाता है तथा वह सब ओर कानवाला है -- जिसके श्रुति अर्थात् श्रवणेन्द्रिय हो वह श्रुतिमत् ( कानवाला ) कहा जाता है। इस लोकमें -- समस्त प्राणिसमुदायमें वह सबको व्याप्त करके स्थित है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-सर्वतो ऽक्षीत्यादेर् अक्षरार्थम् आह -- **सर्वतो ऽक्षीति।** अक्षि-श्रवणवत्त्वम् अवशिष्ट-ज्ञानेन्द्रियवत्त्वस्य पाणिपाद-मुखवत्त्वं चावशिष्ट-कर्मेन्द्रियवत्त्वस्य  
+ज्ञेयस्य ब्रह्मणः शक्तिः संनिधि-मात्रेण प्रवर्तन-सामर्थ्यं तत् सत्त्वं निमित्तीकृत्य  
+स्वकार्यवन्तो भवन्ति पाण्याद् अय इति कृत्वेति योजना। सर्वतो ऽक्षीत्यादावुक्तमतिदिशति -- **तथेति।** तज्-ज्ञेयं यथा सर्वतःपाणिपादम् इति व्याख्यातं तथेत्युक्तम् एव स्फुटयति -- **सर्वत इति।** सर्वतो ऽक्षीत्यादेर् अक्षरार्थम् आह -- **सर्वतो ऽक्षीति।** अक्षि-श्रवणवत्त्वम् अवशिष्ट-ज्ञानेन्द्रियवत्त्वस्य पाणिपाद-मुखवत्त्वं चावशिष्ट-कर्मेन्द्रियवत्त्वस्य  
 मनो-बुद्ध्य्-आदिमत्त्वस्य चोपलक्षणम्। एकस्य सर्वत्र पाण्यादिमत्त्वं साधयति -- **सर्वम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎङ्गुम् कैगळ् काल्गळ् उडैयदु ञेयवस्तु। ऎङ्गुम् कण्गळ्, तलैगळ्, मुगङ्गळ् उडैयदु। ऎङ्गुम् केट्कुम् इन्दिरि यमागिय कादुगळ् उळ्ळदु। उलगत्तिल् उळ्ळ ऎल्ला पिराणिगळि टत्तुम् वियाबित्तु निऱ्ऱलै अडैगिऩ्ऱदु।
 
 </details>
 
@@ -155,9 +189,9 @@ With this purpose is view, that as a result of the superimposition of the organs
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-इस लोकमें -- समस्त प्राणिसमुदायमें वह सबको व्याप्त करके स्थित है।
+कै, काल्गळ् मुदलिय उबादिगळ् ञेयत्तिऩिडत्तिल् आरोबिक्कप्पट्टदाल् ञेयत्तिऱ्कु उण्मैयागवे उबादि इरुक्किऱदु ऎऩ्ऱु सन्देहम् वरलाम् ऎऩ्बदाल् इन्द च्लोगम् आरम्बिक्कप्पडुगिऱदु।
 
 </details>
 

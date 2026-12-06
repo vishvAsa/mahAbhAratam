@@ -35,6 +35,14 @@ title = "51 कर्मजम् बुद्धियुक्ता"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मजम् पलम् त्यक्त्वा) ऎऩ्ऱु इडैयिल् उळ्ळ (पुत्तियुक्ता) ऎऩ्ऱ पदत्तै तळ्ळि तॊडर्बु कॊळ्ळ वेण्डुम्।
+
+कर्मत्तिऩाल् विरुम्बिय, विरुम्बाद तेहत्तिऩ् अडैवु आगिय पलऩ् उण्डागुम्, समत्तुव पुत्तियिऩाल् पलऩै विट्टु जऩ्मबन्दङ्गळिलिरुन्दु विडुबट्टवराय् मेलाऩ मोक्षम् ऎऩप्पडुम् अनामयमागिय विष्णुबदत्तै जीवित्तिरुक्कुम्बॊऴुदे ञाऩिगळ् अडैगिऩ्ऱऩर्। अनामयम् ऎऩ्ऱाल् ऎल्ला उबत्तिर वङ्गळुम् अऱ्ऱदु ऎऩ्बदु पॊरुळ्।
+
+</details>
+
 </details>
 
   
@@ -45,6 +53,12 @@ title = "51 कर्मजम् बुद्धियुक्ता"
 बुद्धिर् दर्शिता साक्षात् सुकृत–दुष्कृत-प्रहाणादि-हेतुत्व-श्रवणात्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Or: Since it (buddhi) has been mentioned as the direct cause of the elimination of righteousness and unrighteousness, and so on, therefore what has been presented (in the three verses) beginning with, 'O Dhananjaya,…to the yoga of wisdom' (49), is enlightenment itself, which consists in the realization of the supreme Goal, which is comparable to a flood all around, and which arises from the purification of the mind as a result of Karma-yoga. \[In the first portion of the Commentary buddhi has been taken to mean samattva buddhi (wisdom of eanimity); the alternative meaning of buddhi has been taken as 'enlightenment'. So, action is to be performed by taking the help of the 'wisdom about the supreme Reality' which has been chosen as one's Goal.\]
+
+</details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
@@ -58,6 +72,12 @@ title = "51 कर्मजम् बुद्धियुक्ता"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अल्लदु (बुद्धियोगाद्धनञ्जय पुत्तियोगात् तऩञ्जय) ऎऩ्ऱु आरम्बित्तु ऎल्ला पक्कङ्गळिलुम् निऱैन्द नीर्बॆरुक्कै उडैय एरियै ऒत्तदागिय परमार्त्त तर्सऩमागिय ञाऩमाऩदु (ऎदु) कर्म योगत्तिऩाल् सित्त सुत्ति अडैन्द पुत्तियिऩाल् उण्डावदो अदु काण्बिक्कप्पट्टदु। इन्द पुत्तियाऩदु पुण्णिय, पाबनासत् तिऱ्कु साक्षात्(नेरे) कारणमाग इरुप्पदु वर्णिक्कप्पट्टदाग सॊल्लियिरुक्किऱदु।
+
+</details>
+
 </details>
 
   
@@ -65,15 +85,15 @@ title = "51 कर्मजम् बुद्धियुक्ता"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Or: Since it (buddhi) has been mentioned as the direct cause of the elimination of righteousness and unrighteousness, and so on, therefore what has been presented (in the three verses) beginning with, 'O Dhananjaya,…to the yoga of wisdom' (49), is enlightenment itself, which consists in the realization of the supreme Goal, which is comparable to a flood all around, and which arises from the purification of the mind as a result of Karma-yoga. \[In the first portion of the Commentary buddhi has been taken to mean samattva buddhi (wisdom of eanimity); the alternative meaning of buddhi has been taken as 'enlightenment'. So, action is to be performed by taking the help of the 'wisdom about the supreme Reality' which has been chosen as one's Goal.\]
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 जन्म-बन्धविनिर्मोकादिरादि-शब्दार्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+योगाऩुष्टाऩत्तिऩाल् उण्डाऩ सित्तसुत्तियाल् अडैयप्पडुम् पुत्ति ऎप्पोदु ऎऩ्ऱु कूऱप्पडुगिऱदु।
 
 </details>
 

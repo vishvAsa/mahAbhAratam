@@ -17,13 +17,19 @@ title = "10 न द्वेष्ट्यकुशलम्"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.10॥ विशुद्ध और प्रसन्न अन्तःकरण ही आध्यात्मिक विषयकी आलोचनामें समर्थ होता है।
+॥18.10॥ विशुद्ध और प्रसन्न अन्तःकरण ही आध्यात्मिक विषयकी आलोचनामें समर्थ होता है। अतः इस प्रकार नित्यकर्मोंके अनुष्ठानसे जिसका अन्तःकरण विशुद्ध हो गया है एवं जो आत्मज्ञानके अभिमुख है; उसकी उस आत्मज्ञानमें जिस प्रकार क्रमसे स्थिति होती है; वह कहनी है; इसलिये कहते हैं --, अकुशल -- काम्यकर्मोंसे ( वह ) द्वेष नहीं करता अर्थात् काम्यकर्म पुनर्जन्म देनेवाले होनेके कारण संसारके कारण हैं; इनसे मुझे क्या प्रयोजन है; इस प्रकार उससे द्वेष नहीं करता।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.10॥ एवं पूर्वापर-विरोधं पराकृत्यानन्तर-श्लोक-तात्पर्यम् आह -- **यस्त्विति।** फलरागादि-नेत्यादि-शब्देन कर्म-स्वरूपासङ्गो गृह्यते अन्तःकरणम् अकलुषीक्रियमाणम् इति च्छेदः।
+॥18.10॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नऩ्मैयैत् तराद कामियगर्मङ्गळै तुवेषिक्कक्कूडादु। काम्यगर्मम् मऱुबिऱप्पै अळिक्कवल्लदु। आगैयाल् संसारत् तिऱ्कुक् कारणमागिऱदु। इदऩाल् ऎऩक्कु ऎऩ्ऩ पिरयोजऩम् ऎऩ्ऱु अदै तूषिक्कक्कूडादु।
 
 </details>
 
@@ -34,21 +40,15 @@ title = "10 न द्वेष्ट्यकुशलम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-That is to say, he does not entertain any liking even for it, because he finds no purpose in it.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-अतः इस प्रकार नित्यकर्मोंके अनुष्ठानसे जिसका अन्तःकरण विशुद्ध हो गया है एवं जो आत्मज्ञानके अभिमुख है; उसकी उस आत्मज्ञानमें जिस प्रकार क्रमसे स्थिति होती है; वह कहनी है; इसलिये कहते हैं --, अकुशल -- काम्यकर्मोंसे ( वह ) द्वेष नहीं करता अर्थात् काम्यकर्म पुनर्जन्म देनेवाले होनेके कारण संसारके कारण हैं; इनसे मुझे क्या प्रयोजन है; इस प्रकार उससे द्वेष नहीं करता। कुशलशुभनित्यकर्मोंमें आसक्त नहीं होता। अर्थात् अन्तःकरणकी शुद्धि; ज्ञानकी उत्पत्ति और उसमें स्थितिके हेतु होनेसे नित्यकर्म मोक्षके कारण हैं; इस प्रकार उनमें आसक्त नहीं होता।
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
-विशुद्धे ऽन्तःकरणे किं स्याद् इत्य् आशङ्क्याह -- **विशुद्धम् इति।** मल-विकलत्वं विशुद्धत्वं; संस्क्रियमाणत्वं प्रसन्नत्वम् इति भेदः। क्रमेण श्रवणाद्यावृत्ति-द्वारेणेत्यर्थः। तन्-निष्ठेत्यात्म-ज्ञान-निष्ठोक्ता।
+एवं पूर्वापर-विरोधं पराकृत्यानन्तर-श्लोक-तात्पर्यम् आह -- **यस्त्विति।** फलरागादि-नेत्यादि-शब्देन कर्म-स्वरूपासङ्गो गृह्यते अन्तःकरणम् अकलुषीक्रियमाणम् इति च्छेदः। विशुद्धे ऽन्तःकरणे किं स्याद् इत्य् आशङ्क्याह -- **विशुद्धम् इति।** मल-विकलत्वं विशुद्धत्वं; संस्क्रियमाणत्वं प्रसन्नत्वम् इति भेदः। क्रमेण श्रवणाद्यावृत्ति-द्वारेणेत्यर्थः। तन्-निष्ठेत्यात्म-ज्ञान-निष्ठोक्ता।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नऩ्मैयैत् तरक्कूडिय नित्यगर्मङ्गळ् सित्त सुत्ति वायि लाग ञाऩम् उण्डागि अदिल् निलैप्पदिऩाल् मोक्षत्तिऱ्कु कारणम् इदु ऎऩ्ऱु इव्वाऱु अदिल् आसक्तियुम् कॊळ्ळक् कूडादु। अङ्गुम् तऩक्कुप् पिरयोजऩम् इल्लै ऎऩ्ऱाल् अदिलुम् पिरीदि वैप्पदिल्लै।
 
 </details>
 
@@ -63,19 +63,25 @@ That is to say, he does not entertain any liking even for it, because he finds n
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Who, again, is he; Tyagi, the man of renunciation, who has become so by having given up attachment and rewards of action in the manner stated above. He is a tyagi who performs nityakarmas by relinishing attachment to those acts and (their) results.
+That is to say, he does not entertain any liking even for it, because he finds no purpose in it. Who, again, is he; Tyagi, the man of renunciation, who has become so by having given up attachment and rewards of action in the manner stated above. He is a tyagi who performs nityakarmas by relinishing attachment to those acts and (their) results.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यानी उनमें भी अपना कोई प्रयोजन न देखकर प्रीति नहीं करता। वह कौन है त्यागी; जो कि पूर्वोक्त आसक्ति और फलके त्यागसे सम्पन्न है अर्थात् कर्मोंमें आसक्ति और उनका फल छोड़कर नित्यकर्मोंका अनुष्ठान करनेवाला है; ऐसा त्यागी।
+कुशलशुभनित्यकर्मोंमें आसक्त नहीं होता।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 काम्य-कर्मणि त्याज्यत्वेन द्वेषम् अभिनयति -- **किम् इति।** उभयत्र द्वेषं प्रीतिं च न करोतीति सामान्येनोक्तं कर्तारं प्रश्न-पूर्वकं विशेषतो निर्दिशति -- **कः पुनर् इति।** त्यागीत्य् उक्तं त्यागिनमभिव्यनक्ति -- **पूर्वोक्तेनेति।** कर्मणि सङ्गस्य तत्-फलस्य च त्यागेनेति यावत्। उक्तम् एव त्यागिनं विवृणोति -- **यः कर्मणीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवऩ् यार्? तियागी। मुऩ्बु कूऱप्पट्ट आसक्तियैयुम् पलऩैयुम् तियागम् सॆय्दवऩ् तियागि। ऎवऩ् कर्मङ्गळिल् आसक्ति यैयुम्, पलऩैयुम् तियागम् सॆय्दु नित्तिय कर्मङ्गळै अऩुष्ट्टिक्किऱाऩो अवऩे तियागि।
 
 </details>
 
@@ -86,15 +92,9 @@ Who, again, is he; Tyagi, the man of renunciation, who has become so by having g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Again, it is being stated as to when that person does not hate an unbefitting act and does not become attached to a befitting activity: When he has become sattva-samavistah, imbued with sattva, i.e., when he is filled with, possessed of, sattva, which is the means to the knowledge that discriminates between the Self and the not-Self; and hence medhavi, wise-endowed with intelligence (medha), intuitive experience, characterized as knowledge of the Self; one possessed of that is medhavai (wise)-; and owing to the very fact of being wise, chinnasamsayah, freed from doubts-one whose doubts created by ignorance have been sundered, one who is freed from doubts by his firm conviction that nothing but abiding in the ture nature of the Self is the supreme means to the highest Good. The person competent (for rites and duties) who, having gradually become purified in mind through the practice of Karma-yoga in the way described above, has realized as his own Self the actionless Self, which is devoid of modifications like birth etc., he, '…having given up all actions mentally, remaining at without doing or causing (others) to do anything at all' (cf. 5.13), attains steadfastness in Knowledge, which is characterized as 'actionless-ness'. In this way, the purpose of the aforesaid Karma-yoga has been stated through the present verse.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसा पुरुष किस अवस्थामें; काम्यकर्मोंसे द्वेष नहीं करता और नित्यकर्मोंमें आसक्त नहीं होता सो कहते हैं -- जब कि वह सात्त्विक भावसे युक्त होता है।
+अर्थात् अन्तःकरणकी शुद्धि; ज्ञानकी उत्पत्ति और उसमें स्थितिके हेतु होनेसे नित्यकर्म मोक्षके कारण हैं; इस प्रकार उनमें आसक्त नहीं होता। यानी उनमें भी अपना कोई प्रयोजन न देखकर प्रीति नहीं करता। वह कौन है त्यागी; जो कि पूर्वोक्त आसक्ति और फलके त्यागसे सम्पन्न है अर्थात् कर्मोंमें आसक्ति और उनका फल छोड़कर नित्यकर्मोंका अनुष्ठान करनेवाला है; ऐसा त्यागी।
 
 </details>
 
@@ -102,6 +102,14 @@ Again, it is being stated as to when that person does not hate an unbefitting ac
 
 तत्फलं त्यक्त्वेति संबन्धः। काम्ये निषिद्धे च कर्मणि बन्ध-हेतुर् इति न द्वेष्टि नित्ये नैमित्तिके च मोक्ष-हेतुर् इति न प्रीयते। तत्र काल-विशेषं पृच्छति -- **कदेति।** नित्यादि-कर्मणा फलाभिसन्धि-वर्जितेन क्षपित-कल्मषस्य सत्त्वं यथार्थ-ग्रहण-सामर्थ्यम् उद्बुध्यते  
 तेन समावेश-दशायाम् उक्त-प्रीति-द्वेषयोर् अभावो भवतीत्याह -- **उच्यत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पॊऴुदु अवऩ् नऩ्मै तराद कामिय कर्मङ्गळिल् तुवे षमुम्, नऩ्मै तरुम् नित्य कर्मङ्गळिल् आसक्ति अऱ्ऱुम् इरुप् पाऩ् ऎऩ्बदैक् कूऱुगिऱार्-
+
+ऎप्पॊऴुदु आत्मा अनात्माक्कळिऩ् विवेग ञाऩत्तिऱ्कु कारणमाऩ सत्तुवगुणम् कूडुगिऱदो अप्पॊऴुदु ऎऩ्ग।
 
 </details>
 
@@ -114,15 +122,27 @@ Again, it is being stated as to when that person does not hate an unbefitting ac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Again, it is being stated as to when that person does not hate an unbefitting act and does not become attached to a befitting activity: When he has become sattva-samavistah, imbued with sattva, i.e., when he is filled with, possessed of, sattva, which is the means to the knowledge that discriminates between the Self and the not-Self; and hence medhavi, wise-endowed with intelligence (medha), intuitive experience, characterized as knowledge of the Self; one possessed of that is medhavai (wise)-; and owing to the very fact of being wise, chinnasamsayah, freed from doubts-one whose doubts created by ignorance have been sundered, one who is freed from doubts by his firm conviction that nothing but abiding in the ture nature of the Self is the supreme means to the highest Good.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-अर्थात् आत्मअनात्मविषयक विवेकज्ञानके हेतुस्वरूप सत्त्वगुणसे भरपूर -- भली प्रकार व्याप्त होता है। इसीलिये वह मेधावी है अर्थात् आत्मज्ञानरूप बुद्धिसे युक्त है। मेधावी होनेके कारण ही छिन्नसंशय है -- अविद्याजनित संशयसे रहित है।
+ऐसा पुरुष किस अवस्थामें; काम्यकर्मोंसे द्वेष नहीं करता और नित्यकर्मोंमें आसक्त नहीं होता सो कहते हैं -- जब कि वह सात्त्विक भावसे युक्त होता है। अर्थात् आत्मअनात्मविषयक विवेकज्ञानके हेतुस्वरूप सत्त्वगुणसे भरपूर -- भली प्रकार व्याप्त होता है। इसीलिये वह मेधावी है अर्थात् आत्मज्ञानरूप बुद्धिसे युक्त है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अतएवेति समुद्-बुद्ध-यथार्थ-ग्रहण-समर्थ-समाविष्टत्वादित्यर्थः। छिन्न-संशयत्वम् एव विशदयति -- **आत्मेति।** परं निःश्रेयसं तस्य च साधनं सम्यग्-ज्ञानम् एवेति योजना।
+अतएवेति समुद्-बुद्ध-यथार्थ-ग्रहण-समर्थ-समाविष्टत्वादित्यर्थः। छिन्न-संशयत्वम् एव विशदयति -- **आत्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् ताऩ् तऩ्ऩुडैय मेदा विलासत्ताल् आत्म ञाऩ लक्षणमागिय पिरक्ञैयुडऩ् कूडियवऩ् मेदावी। अवऩुडैय मेदा विलासत्ताल् अवित्यैयिऩाल् उण्डाऩ सन्दे हङ्गळ् नीङ्गि ऎवऩुक्कु आत्मस्वरूबत्तिलेये निलैत्तले मेलाऩ निच्रेयस् सादऩम् मऱ्ऱवैगळ् सिऱिदुम् अल्ल ऎऩ्ऱ निच्चय पुत्तियुडैयवऩ् सन्देहम् अऱ्ऱवऩ्।
 
 </details>
 
@@ -137,13 +157,25 @@ Again, it is being stated as to when that person does not hate an unbefitting ac
 
 <details><summary>गम्भीरानन्दः</summary>
 
-On the other hand, since, for the unenlightened person-who, while being alified (for rites and duties), holds on to the body owing to the erroneous conception that the body is the Self, and who has the firm conviction, 'I am the agent,' because of the persistence of his idea that the Self is the agent-it is not possible to renounce actions totally, therefore he has competence only for performing enjoined duties by giving up fruits of actions. But he is not to renounce them (actions).
+The person competent (for rites and duties) who, having gradually become purified in mind through the practice of Karma-yoga in the way described above, has realized as his own Self the actionless Self, which is devoid of modifications like birth etc., he, '…having given up all actions mentally, remaining at without doing or causing (others) to do anything at all' (cf. 5.13), attains steadfastness in Knowledge, which is characterized as 'actionless-ness'.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अर्थात् आत्मस्वरूपमें स्थित हो जाना ही परम कल्याणका साधन है; और कुछ नहीं; इस निश्चयके कारण संशयरहित हो चुका है। जो अधिकारी पुरुष; पूर्वोंक्त प्रकारसे कर्मयोगके अनुष्ठानद्वारा क्रमसे विशुद्धान्तःकरण होकर; जन्मादि विकारोंसे रहित और क्रियारहित आत्माको भली प्रकार अपना स्वरूप समझ गया है; वह समस्त कर्मोंको मनसे त्यागकर न कुछ करता और न कराता हुआ रहनेवाला ( आत्मज्ञानी ) निष्कर्मतारूप ज्ञाननिष्ठाको भोगता है।
+मेधावी होनेके कारण ही छिन्नसंशय है -- अविद्याजनित संशयसे रहित है। अर्थात् आत्मस्वरूपमें स्थित हो जाना ही परम कल्याणका साधन है; और कुछ नहीं; इस निश्चयके कारण संशयरहित हो चुका है। जो अधिकारी पुरुष; पूर्वोंक्त प्रकारसे कर्मयोगके अनुष्ठानद्वारा क्रमसे विशुद्धान्तःकरण होकर; जन्मादि विकारोंसे रहित और क्रियारहित आत्माको भली प्रकार अपना स्वरूप समझ गया है; वह समस्त कर्मोंको मनसे त्यागकर न कुछ करता और न कराता हुआ रहनेवाला ( आत्मज्ञानी ) निष्कर्मतारूप ज्ञाननिष्ठाको भोगता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+परं निःश्रेयसं तस्य च साधनं सम्यग्-ज्ञानम् एवेति योजना। न द्वेष्टीत्यादिना श्लोकेनोक्तमर्थं संक्षिप्यानुवदति -- **योऽधिकृत इति।** पूर्वोक्त-प्रकारेणेति कर्मणि तत्-फले च सङ्गत्यागेनेत्य् अर्थः। कर्मात्म-योगस्यानुष्ठानेन संस्कृतात्मा सन् क्रमेण श्रवणाद्य्-अनुष्ठान-द्वारेण कूटस्थं ब्रह्म प्रत्यक्त्वेन संबुद्ध इति संबन्धः। परस्य निष्क्रियत्वे हेतुम् आह -- **जन्मादीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द अदिगारि पुरुषऩ् मुऩ्बु कूऱियवाऱु कर्मयोग अऩुष्ट्टाऩत्तिऩाल् किरममाग पण्बडुत्तप्पट्ट अन्दक्करणम् उडैयवऩाय् इरुन्दुगॊण्डु जऩ्मम् मुदलिय विगारङ् गळ् अऱ्ऱु किरियै (सॆयल्) अऱ्ऱआत्मावै आत्मावाग अऱिगिऱाऩो अवऩ् (सर्व कर्माणि मऩसा सन्नियस्य) ऎल्लाक् कर्मङ् गळैयुम् मऩदिऩाल् तियागम् सॆय्दु (नैव कुर्वन्न कारयऩ् सीऩ:) ऒऩ्ऱुम् सॆय्यामलुम्, सॆय्विक्कामलुम् इरुप्पवऩ् नैष्कर्म्य लक्षणमागिय (किरियै अऱ्ऱदागिय) ञाऩ निष्ट् टैयै अडैगिऱाऩ्।
 
 </details>
 
@@ -160,7 +192,7 @@ On the other hand, since, for the unenlightened person-who, while being alified 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In order to point out this idea the Lord says:
+In this way, the purpose of the aforesaid Karma-yoga has been stated through the present verse. On the other hand, since, for the unenlightened person-who, while being alified (for rites and duties), holds on to the body owing to the erroneous conception that the body is the Self, and who has the firm conviction, 'I am the agent,' because of the persistence of his idea that the Self is the agent-it is not possible to renounce actions totally, therefore he has competence only for performing enjoined duties by giving up fruits of actions. But he is not to renounce them (actions). In order to point out this idea the Lord says:
 
 </details>
 
@@ -172,7 +204,15 @@ In order to point out this idea the Lord says:
 
 <details><summary>आनन्दगिरिः</summary>
 
-न द्वेष्टीत्यादिना श्लोकेनोक्तमर्थं संक्षिप्यानुवदति -- **योऽधिकृत इति।** पूर्वोक्त-प्रकारेणेति कर्मणि तत्-फले च सङ्गत्यागेनेत्य् अर्थः। कर्मात्म-योगस्यानुष्ठानेन संस्कृतात्मा सन् क्रमेण श्रवणाद्य्-अनुष्ठान-द्वारेण कूटस्थं ब्रह्म प्रत्यक्त्वेन संबुद्ध इति संबन्धः। परस्य निष्क्रियत्वे हेतुम् आह -- **जन्मादीति।** उक्त-ज्ञानवतः सर्व-कर्म-त्याग-द्वारा मुक्ति-भाक्त्वं दर्शयति -- **स सर्वेति।**
+उक्त-ज्ञानवतः सर्व-कर्म-त्याग-द्वारा मुक्ति-भाक्त्वं दर्शयति -- **स सर्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इन्द मुऩ् कूऱप्पट्ट कर्मयोगत्तिऩुडैय पिर योजऩम् इन्द स्लोगत्तिल् कूऱप्पट्टदु।
+
+मेलुम् ऎवऩ् कर्मादिगारियाय् इरुन्दुगॊण्डु तेहत्तिल् आत्मा ऎऩ्ऱु अबिमाऩम् कॊण्डदिऩाल् तेहत्तै उडैय अक्ञाऩि आत्माविऩिडत्तिल् कर्त्रुत्व ञाऩम् नीङ्गाददिऩाल् नाऩ् कर्त्ता ऎऩ्ऱनिच्चयित्त पुत्ति उडैयवऩाय् इरुत्तलाल् कर् मम् मुऴुवदैयुम् तियागम् सॆय्य मुडियाददिऩाल् कर्मबलत्तै तियागम् सॆय्दु विहिदगर्मावै अऩुष्ट्टाऩम् सॆय्वदि लेये अदिगारम् इरुक्किऱदु। अदै तियागम् सॆय्वदिल् अल्ल ऎऩ्बदै काण्बिप्पदऱ्कागक् कूऱुगिऱार्-
 
 </details>
 

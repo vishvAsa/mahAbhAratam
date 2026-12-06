@@ -14,7 +14,7 @@ title = "23 गतसङ्गस्य मुक्तस्य"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.23 Muktasya, of the liberated person who has become relieved of such bondages as righteousness and unrighteousness, etc.; gatasangasya, who has got rid of attachment, who has become detached from everything; jnana-avasthita-cetasah, whose mind is fixed in Knowledge only; his karma, actions; acaratah, undertaken; yajnaya, for a sacrifice, to accomplish a sacrifice \[A.G. takes yajna to mean Visnu. So, yajnaya will mean 'for Visnu'. Sankaracarya also interprets this word similarly in 3.9.-Tr.\]; praviliyate, gets destroyed; samagram, totally-saha (together) agrena (with its conseence, result). This is the meaning.
+4.23 Muktasya, of the liberated person who has become relieved of such bondages as righteousness and unrighteousness, etc.; gatasangasya, who has got rid of attachment, who has become detached from everything; jnana-avasthita-cetasah, whose mind is fixed in Knowledge only; his karma, actions; acaratah, undertaken; yajnaya, for a sacrifice, to accomplish a sacrifice \[A.G. takes yajna to mean Visnu. So, yajnaya will mean 'for Visnu'. Sankaracarya also interprets this word similarly in 3.9.-Tr.\]; praviliyate, gets destroyed; samagram, totally-saha (together) agrena (with its conseence, result).
 
 </details>
 
@@ -27,7 +27,13 @@ title = "23 गतसङ्गस्य मुक्तस्य"
 <details><summary>आनन्दगिरिः</summary>
 
 ॥4.23॥ गत-सङ्गस्येत्यादि-श्लोकस्य व्यवहितेन संबन्धं वक्तुं वृत्तं कीर्तयति **त्यक्त्वेति।** अनेन श्लोकेन नैव किंचित्करोति सः इत्य्-अत्र कर्माभावः प्रदर्शित इति संबन्धः। कस्य कर्माभावप्रदर्शनमित्याशङ्क्याह **यः** **प्रारब्धेति।** प्रारब्ध-कर्मा सन् योऽवतिष्ठते तस्य कर्माभावः प्रदर्शितश् चेद् विरोधः स्याद् इत्य् आशङ्क्यावस्था-विशेषे तत्-प्रदर्शनान्मैवमित्याह **यद् एति।** ननु ज्ञानवतः क्रिया-कारक-फलाभाव-दर्शिनः कर्म-परित्याग-ध्रौव्यात् कर्माभाव-वचनम्  
-अप्राप्त-प्रतिषेधः स्याद् इत्य् आशङ्क्याह **आत्मन इति।** लोक-संग्रहादि-निमित्तं प्रागेवोक्तमविद्यावस्थायाम् इव पूर्ववद् इत्य् उक्तम्। एवं वृत्तमनूद्योत्तरश्लोकम् अवतारयति **यस्येति।** यथोक्तस्यापि विद्यावतो मुक्तस्य भगवत्-प्रीत्य्-अर्थं कर्मानुष्ठानोपलम्भात्ततो बन्धारम्भः संभाव्येतेत्याशङ्क्याह **यज्ञायेति।** धर्माधर्मादीत्यादि-शब्देन राग-द्वेषादि-संग्रहः। तस्य बन्धनत्वं करण-व्युत्पत्त्या प्रतिपत्तव्यम्। यज्ञ-निर्वृत्त्य्-अर्थं यज्ञ-शब्दितस्य भगवतोऽविष्णोर् नारायणस्य प्रीति-संपत्त्य्-अर्थम् इति यावत्। ज्ञानम् एव वाञ्छतो ज्ञानस्य प्रतिबन्धकं कर्म परिशङ्कितं परिहरति **कर्मेति।**
+अप्राप्त-प्रतिषेधः स्याद् इत्य् आशङ्क्याह **आत्मन इति।** लोक-संग्रहादि-निमित्तं प्रागेवोक्तमविद्यावस्थायाम् इव पूर्ववद् इत्य् उक्तम्। एवं वृत्तमनूद्योत्तरश्लोकम् अवतारयति **यस्येति।** यथोक्तस्यापि विद्यावतो मुक्तस्य भगवत्-प्रीत्य्-अर्थं कर्मानुष्ठानोपलम्भात्ततो बन्धारम्भः संभाव्येतेत्याशङ्क्याह **यज्ञायेति।** धर्माधर्मादीत्यादि-शब्देन राग-द्वेषादि-संग्रहः। तस्य बन्धनत्वं करण-व्युत्पत्त्या प्रतिपत्तव्यम्। यज्ञ-निर्वृत्त्य्-अर्थं यज्ञ-शब्दितस्य भगवतोऽविष्णोर् नारायणस्य प्रीति-संपत्त्य्-अर्थम् इति यावत्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्लावऱ्ऱिलुम् आसक्ति (पऱ्ऱु) अऱ्ऱु, पुण्य, पाबङ्गळ् मुदलियवैगळिलिरुन्दु विडुबट्टु, सित्तम् ऎप्पॊऴुदुम् ञाऩत्ति लेये निलै पॆऱ्ऱु यक्ञत्तिऩ् पॊरुट्टु (पगवाऩिऩ् पॊरुट्टु सॆय्यप्पडुम् (अऩुष्ट्टिक्कप्पडुम्) कर्ममाऩदु पलत्तु टऩ् लीऩमागिऱदु। (अक्र) ऎऩ्ऱाल् पलऩ् ऎऩ्ऱु पॊरुळ्। अदऩुडऩ् कूडिय कर्मत्तै (समक्रगर्म) ऎऩप्पडुम्। इदऩ् अबिप्पिरायम् ऎऩ्ऩ वॆऩिल् पलत्तुडऩ् कूडिय ऎल्ला कर्मङ्गळुम् नसित्तुविडुम् ऎऩ्बदागुम्।
 
 </details>
 
@@ -41,7 +47,7 @@ title = "23 गतसङ्गस्य मुक्तस्य"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For what reason, again, does an action that is underway get destroyed totally without producing its result; This is being answered: Because,
+This is the meaning. For what reason, again, does an action that is underway get destroyed totally without producing its result; This is being answered: Because,
 
 </details>
 
@@ -53,7 +59,13 @@ For what reason, again, does an action that is underway get destroyed totally wi
 
 <details><summary>आनन्दगिरिः</summary>
 
-समग्रेणेत्यङ्गीकृत्य व्याचष्टे **सहेत्यादिना।**
+ज्ञानम् एव वाञ्छतो ज्ञानस्य प्रतिबन्धकं कर्म परिशङ्कितं परिहरति **कर्मेति।** समग्रेणेत्यङ्गीकृत्य व्याचष्टे **सहेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎन्द कारणत्तिऩाल् सॆय्यप्पट्ट कर्ममाऩदु पलऩैक् कॊडुक्कामल् पलत्तुडऩ् कर्मम् मुऴुवदुम् इल्लामल् पोगिऱदु ऎऩ्बदु कूऱप्पडुगिऱदु।
 
 </details>
 

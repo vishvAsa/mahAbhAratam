@@ -24,7 +24,13 @@ title = "09 कार्यमित्येव यत्कर्म"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.9॥
+॥18.9॥ कर्म-त्यागस्तामसो राजसश् चेति द्विविधो दर्शितः; संप्रति सात्त्विकं त्यागं प्रश्न-पूर्वकं वर्णयति -- **कः** **पुनर् इति।** कर्तव्यम् इत्येवेत्य् एव कारेण नित्यस्य भाव्यान्तरं निषिध्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे अर्जुऩ! अवसियम् नित्यगर्मावैच् चॆय्य वेण्डियदे ऎऩ्ऱु अऱिन्दु नित्यगर्माविल् पऱ्ऱऱ्ऱु पलऩैयुम् तुऱन्दु अऩुष्ट्टिक्किऱाऩ्।
 
 </details>
 
@@ -39,7 +45,7 @@ title = "09 कार्यमित्येव यत्कर्म"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-We said that the Lord's utterance is proof of the fruitfulness of daily obligatory duties.
+We said that the Lord's utterance is proof of the fruitfulness of daily obligatory duties. Or, even if the niyakarmas be understood (from the Lord's worlds) to be fruitless, still the ignorant man does certainly imagine that the nityakarmas (daily obligatory duites) when performed produce for oneself a result either in the form of purification of the mind or avoidance of evil.
 
 </details>
 
@@ -51,8 +57,14 @@ We said that the Lord's utterance is proof of the fruitfulness of daily obligato
 
 <details><summary>आनन्दगिरिः</summary>
 
-कर्म-त्यागस्तामसो राजसश् चेति द्विविधो दर्शितः; संप्रति सात्त्विकं त्यागं प्रश्न-पूर्वकं वर्णयति -- **कः** **पुनर् इति।** कर्तव्यम् इत्येवेत्य् एव कारेण नित्यस्य भाव्यान्तरं निषिध्यते। नित्यानां विध्य्-उद्देशे फला-श्रवणात्तेषां फलं त्यक्त्वेत्ययुक्तमित्याशङ्क्याह -- **नित्यानाम् इति।** फलं त्यक्त्वेत्य् अस्य विधान्तरेण तात्पर्यम् आह -- **अथवेति।** नहि विधिना कृतं कर्मानर्थकं विध्यानर्थ-क्यात्तेन श्रौत-फलाभावे ऽपि नित्यं कर्म विधितो ऽनुतिष्ठन्नात्मानमजानन्ननुपहतमनस्त्वोक्त्या तस्मिन् कर्मण्य्-आत्म-संस्कारं फलं कल्पयति  
+नित्यानां विध्य्-उद्देशे फला-श्रवणात्तेषां फलं त्यक्त्वेत्ययुक्तमित्याशङ्क्याह -- **नित्यानाम् इति।** फलं त्यक्त्वेत्य् अस्य विधान्तरेण तात्पर्यम् आह -- **अथवेति।** नहि विधिना कृतं कर्मानर्थकं विध्यानर्थ-क्यात्तेन श्रौत-फलाभावे ऽपि नित्यं कर्म विधितो ऽनुतिष्ठन्नात्मानमजानन्ननुपहतमनस्त्वोक्त्या तस्मिन् कर्मण्य्-आत्म-संस्कारं फलं कल्पयति  
 तद् अकरणे प्रत्यवाय-स्मृत्या तत्-करणं कर्तुर् आत्मनस्तन्निवृत्तिं करोतीति वा नित्ये कर्मण्य् उक्तां कल्पनामनुनिष्पादित-फल-कल्पनां च फलं त्यक्त्वेत्य् अस्य भगवान्निवारयतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नित्यगर्मङ्गळुक्कु पलऩ् इरुक्किऱदु ऎऩ्बदऱ्कु पगवाऩुडैय वाक्के पिरमाणम् ऎऩ्ऱु कूऱिऩोम्। अल्लदु नित्यगर्मा विऱ्कु पलऩ् इरुक्किऱदु ऎऩ्ऱु केट्कप्पडाविट्टालुम् नित्य कर्मा सॆय्वदाल् अन्दक्करण सुत्ति, नरगत्तिलिरुन्दु निविर्त्ति यागिय पलऩ् तऩक्कु उण्डागुम् ऎऩ्ऱु अक्ञाऩि कल्बऩै सॆय्गिऱाऩ्। अङ्गु अन्द कल्बऩैयैयुम् पलऩैत् तुऱन्दु ऎऩ्ऱु कूऱिय वाक्किऩ् पडि तळ्ळत्तक्कदागिऱदु। आगैयाल् सङ् गम् त्यक्त्वा पलम् स ऎऩ्ऱु कूऱियदु सरिये।
 
 </details>
 
@@ -66,7 +78,7 @@ We said that the Lord's utterance is proof of the fruitfulness of daily obligato
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Or, even if the niyakarmas be understood (from the Lord's worlds) to be fruitless, still the ignorant man does certainly imagine that the nityakarmas (daily obligatory duites) when performed produce for oneself a result either in the form of purification of the mind or avoidance of evil. As to this, the Lord aborts even that imagination by saying, 'by giving up the result'.
+As to this, the Lord aborts even that imagination by saying, 'by giving up the result'. Hence it has been well said, 'by giving up attachment and the result'.
 
 </details>
 
@@ -85,15 +97,15 @@ Or, even if the niyakarmas be understood (from the Lord's worlds) to be fruitles
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-Hence it has been well said, 'by giving up attachment and the result'.
+वह त्याग अर्थात् नित्यकर्मोंमें आसक्ति और फलका त्याग सात्त्विक -- सत्त्वगुणसे किया हुआ त्याग माना गया,है। पू₀ -- तीन प्रकारका कर्मपरित्याग संन्यास है; यह प्रकरण है।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-नित्यकर्मसु फल-त्यागोक्तेः संभवे फलितम् आह -- **अत इति।**
+अन्द तियागमाऩदु नित्यगर्मङ्गळिल् सङ्गबल तियागमाय् इरुप्पदाल् सात्विग कुणत्तिऩाल् आऩदु ऎऩ्बदु करुत्तागुम्।
 
 </details>
 
@@ -107,7 +119,19 @@ Hence it has been well said, 'by giving up attachment and the result'.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: Well, is not the threefold relinishment of actions, also called sannyasa, under discussion; As regards this, the renunciation based on tamas and rajas have been stated.
+Objection: Well, is not the threefold relinishment of actions, also called sannyasa, under discussion; As regards this, the renunciation based on tamas and rajas have been stated. Why is the relinishment of attachment and (desire for their) results spoken of here as the third; This is like somody saying, 'Three Brahmanas have come. Of them two are versed in the six auxiliaries \[The six auxiliaries are: Siksa (Phonetics), Kalpa (Code of Rituals and Sacrifices), Vyakarana (Grammar), Nirukta (Etymology), Chandas (Meter, Prosody), and Jyotisa (Astronomy).-Tr.\] of the Vedas; the third is a Ksatirya!' Reply: This is not wrong, for this is meant as a eulogy on the basis of the common factor of renunciation.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नित्यकर्मसु फल-त्यागोक्तेः संभवे फलितम् आह -- **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द सन्दर्प्पत्तिल् कर्मबरित्यागमाऩदु मूऩ्ऱुविदमाऩ सन्नियासमागक् कूऱप्पडुगिऱदु। अवैगळिल् राजसत्यागम्, तामसदियागम् कूऱप्पट्टु विट्टदु। आऩाल् मूऩ्ऱावदाऩ सात्वीग त्यागत्तै कर्मदियागत्तै विट्टु, आसक्ति तियागत् तैये एऩ् कूऱि इरुक्किऱीर्गळ्? मूऩ्ऱावदाग कूऱप्पट्टुळ्ळ ताल् मूऩ्ऱु पिराह्मणर्गळ् वन्दार्गळ् अवर्गळिल् इरुवर् आऱु अङ्गङ्गळैयुम् अऱिन्दवर्गळ्। मऱ्ऱॊरुवर् क्षत्तिरियऩ् ऎऩ्ऱु कूऱुवदु पोल् अल्लवा इरुक्किऱदु।
 
 </details>
 
@@ -121,13 +145,19 @@ Objection: Well, is not the threefold relinishment of actions, also called sanny
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Why is the relinishment of attachment and (desire for their) results spoken of here as the third; This is like somody saying, 'Three Brahmanas have come. Of them two are versed in the six auxiliaries \[The six auxiliaries are: Siksa (Phonetics), Kalpa (Code of Rituals and Sacrifices), Vyakarana (Grammar), Nirukta (Etymology), Chandas (Meter, Prosody), and Jyotisa (Astronomy).-Tr.\] of the Vedas; the third is a Ksatirya!' Reply: This is not wrong, for this is meant as a eulogy on the basis of the common factor of renunciation.
+Between renunciation of actions and renunciation. of hankering for results, there is, indeed, the similarity of the fact of renunciation.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-वह त्याग अर्थात् नित्यकर्मोंमें आसक्ति और फलका त्याग सात्त्विक -- सत्त्वगुणसे किया हुआ त्याग माना गया,है। पू₀ -- तीन प्रकारका कर्मपरित्याग संन्यास है; यह प्रकरण है।
+कर्म तत्-फल-त्यागस्य त्याग-संन्यास-शब्दाभ्यां प्रकृतस्य त्यागो हीति त्रैविध्यं प्रतिज्ञाय प्रतिज्ञानुरोधेन द्वे विधे व्युत्पाद्य तृतीयां विधां तद् विरोधेन व्युत्पादयतो भगवतो ऽकौशलमापतितम् इति शङ्कते -- **नन्व् इति।** प्रक्रम-प्रतिकूलम् उपसंहार-वचनमनुचितमित्यत्र दृष्टान्तम् आह -- **यथेति।** पूर्वोत्तर-विरोधेन प्राप्तमकौशलं प्रत्यादिशति -- **नैष दोष इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द तोषम् इल्लै। एऩ् ऎऩिल् तियागमाऩदु सममाय् इरुप्पदाल् तुदिप्पदऱ्कागवे कूऱप्पट्टदु। कर्म सन्नियासिक्कुम् पलऩैयुम् आसक्तियैयुम् तियागम् सॆय्दवऩुक्कुम् तियाग मात्तिरत्तिल् समाऩत्तऩ्मै इरुक्किऱदु अवैगळिल् कर्मदिया कत्तै राजसम् तामसम् तियागम् ऎऩक्कूऱि अदै निन्दै सॆय् तुविट्टु कर्मबलम्, आसक्ति इवैगळै तियागम् सॆय्दवऩ् सात्वीग तियागम् ऎऩ्ऱु अदैत् तुदि सॆय्गिऱाऩ्।
 
 </details>
 
@@ -141,7 +171,7 @@ Why is the relinishment of attachment and (desire for their) results spoken of h
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Between renunciation of actions and renunciation. of hankering for results, there is, indeed, the similarity of the fact of renunciation. While on this subject, by condemning 'renunciation of actions' on account of its being based on rajas and tamas, the 'renunciation of desire for results of actions' is being praised on account of its being based on sattva, by saying, 'that renunciation is considered to be based on sattva.' The internal organ of a person who is alified for rites and duties, who performs the nityakarmas by giving up attachment and hankering for results, becomes pure on account of its being untainted by attachment to results etc. and refined by the nitya-karmas.
+While on this subject, by condemning 'renunciation of actions' on account of its being based on rajas and tamas, the 'renunciation of desire for results of actions' is being praised on account of its being based on sattva, by saying, 'that renunciation is considered to be based on sattva.' The internal organ of a person who is alified for rites and duties, who performs the nityakarmas by giving up attachment and hankering for results, becomes pure on account of its being untainted by attachment to results etc. and refined by the nitya-karmas.
 
 </details>
 
@@ -153,8 +183,8 @@ Between renunciation of actions and renunciation. of hankering for results, ther
 
 <details><summary>आनन्दगिरिः</summary>
 
-कर्म तत्-फल-त्यागस्य त्याग-संन्यास-शब्दाभ्यां प्रकृतस्य त्यागो हीति त्रैविध्यं प्रतिज्ञाय प्रतिज्ञानुरोधेन द्वे विधे व्युत्पाद्य तृतीयां विधां तद् विरोधेन व्युत्पादयतो भगवतो ऽकौशलमापतितम् इति शङ्कते -- **नन्व् इति।** प्रक्रम-प्रतिकूलम् उपसंहार-वचनमनुचितमित्यत्र दृष्टान्तम् आह -- **यथेति।** पूर्वोत्तर-विरोधेन प्राप्तमकौशलं प्रत्यादिशति -- **नैष दोष इति।** कर्म-त्याग-फल-त्यागयोस् त्यागत्वेन  
-सादृश्यात् कर्म-त्याग-निन्दया तत्-फल-त्याग-स्तुत्य्-अर्थम् इदं वचनमित्य् उपगमान्न विरोधो ऽस्तीत्युक्तम् एव व्यक्तीकुर्वन्नादौ त्याग-सामान्यं विशदयति -- **अस्तीति।**
+कर्म-त्याग-फल-त्यागयोस् त्यागत्वेन  
+सादृश्यात् कर्म-त्याग-निन्दया तत्-फल-त्याग-स्तुत्य्-अर्थम् इदं वचनमित्य् उपगमान्न विरोधो ऽस्तीत्युक्तम् एव व्यक्तीकुर्वन्नादौ त्याग-सामान्यं विशदयति -- **अस्तीति।** सति सामान्ये निर्देशस्य स्तुत्य्-अर्थत्वं समर्थयते -- **तत्रेति।**
 
 </details>
 
@@ -164,16 +194,6 @@ Between renunciation of actions and renunciation. of hankering for results, ther
 यस् तु अधिकृतः सङ्गं त्यक्त्वा फलाभिसंधिं च नित्यं कर्म करोति; तस्य फलरागादिना  
 अकलुषीक्रियमाणम् अन्तःकरणं नित्यैश् च कर्मभिः संस्क्रियमाणं विशुध्यति।
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-When it is pure and tranil, it becomes capable of contemplating on the Self.
-
-</details>
-
-</details>
-
   
 तत् विशुद्धं प्रसन्नम् आत्मा-लोचन-क्षमं भवति।   
 तस्यैव नित्य-कर्मानुष्ठानेन विशुद्धान्तःकरणस्य आत्म-ज्ञानाभिमुखस्य क्रमेण यथा तन्-निष्ठा स्यात्; तत् वक्तव्यम् इति आह --,
@@ -182,7 +202,7 @@ When it is pure and tranil, it becomes capable of contemplating on the Self.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Since, for that very person whose internal organ has become purified by performing the nityakarmas and who has become ready for the knowledge of the Self, the process by which he can become steadfast in it has to be stated, therefore the Lord says:
+When it is pure and tranil, it becomes capable of contemplating on the Self. Since, for that very person whose internal organ has become purified by performing the nityakarmas and who has become ready for the knowledge of the Self, the process by which he can become steadfast in it has to be stated, therefore the Lord says:
 
 </details>
 
@@ -192,9 +212,11 @@ Since, for that very person whose internal organ has become purified by performi
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-सति सामान्ये निर्देशस्य स्तुत्य्-अर्थत्वं समर्थयते -- **तत्रेति।**
+ऎन्द ऒरु कर्मत्तिल् अदिगारम् उळ्ळवऩ् आसक्तियैयुम्, पलत्तिल् इच्चैयैयुम् तियागम् सॆय्दु नित्तिय कर्मावैच् चॆय् किऱाऩो अवऩुडैय पलम्, आसक्ति मुदलिय तोषङ्गळाल् कलङ्गप्पडाद अन्दक्करणम् नित्यगर्माक्कळिऩ् अऩुष्ट् टाऩत्तिऩाल् सुत्तप्पडुत्तप्पट्टु तूय्मै अडैगिऱदु।
+
+सुत्तमायुम्, पिरसऩ्ऩमायुम् उळ्ळ अन्दक्करणम् आत्मवि षयत्तिल् विसारिक्क ( आलोसिक्क) सामर्त्तियमुडैयदागिऱदु। अवऩुक्के नित्तिय कर्माऩुष्ट्टाऩत्ताल् सुत्तान्दक्करणमुडैय आत्मञाऩत्तिऱ्कु ऎदिर्मुगप्पट्टवऩुक्कु ऎव्वाऱु किरम माग अन्द निष्ट्टै उण्डागुम् ऎऩ्बदैक् कूऱवेण्डुम् ऎऩ्ऱु कूऱुगिऱार्-
 
 </details>
 

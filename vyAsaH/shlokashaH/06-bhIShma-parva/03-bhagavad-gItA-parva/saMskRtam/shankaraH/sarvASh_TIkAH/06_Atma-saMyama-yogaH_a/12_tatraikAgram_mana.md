@@ -13,19 +13,28 @@ title = "12 तत्रैकाग्रम् मनः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.12 Pratisthapya, having established; sthiram, firmly; sucau, in a clean; dese, place, which is solitary, either naturally or through improvement; atmanah, his own; asanam, seat; na ati ucchritam, neither too high; na ati nicam, nor even too low; and that made of caila-ajina-kusa-uttram, cloth, skin, and kusa-grass, placed successively one below the other-the successive arrangement of cloth etc. here is in a reverse order to that of the textual reading-. What follows after thus establishing the seat; Upavisya, sitting; tatra, on that; asane, seat; yogam yunjyat, he should concentrate his mind. To what purpose should he concentrate his mind; In answer the Lord says: atma-visuddhaye, for the purification of the internal organ. How; Krtva, making; manah, the mind; ekagram, one-pointed,by withdrawing it from all objects; and yata-citta-indriya-kriyah, keeping the actions (kriyah) of the mind (citta) and senses (indriya) under control (yata).
+6.12 Pratisthapya, having established; sthiram, firmly; sucau, in a clean; dese, place, which is solitary, either naturally or through improvement; atmanah, his own; asanam, seat; na ati ucchritam, neither too high; na ati nicam, nor even too low; and that made of caila-ajina-kusa-uttram, cloth, skin, and kusa-grass, placed successively one below the other-the successive arrangement of cloth etc. here is in a reverse order to that of the textual reading-. What follows after thus establishing the seat; Upavisya, sitting; tatra, on that; asane, seat; yogam yunjyat, he should concentrate his mind.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.12॥ ( आसनको ) स्थिर स्थापन करके क्या करे ( सो कहते हैं ) उस आसनर बैठकर योगका साधन करे।
+॥6.12॥ ( आसनको ) स्थिर स्थापन करके क्या करे ( सो कहते हैं ) उस आसनर बैठकर योगका साधन करे। कैसे करे मनको सब विषयोंसे हटाकर एकाग्र करके तथा यतचित्तेन्द्रियक्रिय यानी चित्त और इन्द्रियोंकी क्रियाओंको जीतनेवाला होकर योगका साधन करे।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.12॥ यथोक्तमासनं संपाद्य किं कर्तव्यम् इति प्रश्न-पूर्वकं कर्तव्यं तन्-निर्दिशति **प्रतिष्ठाप्येति।** योगं युञ्जानस्येतिकर्तव्यता-कलापं पृच्छति **कथम् इति।**
+॥6.12॥ यथोक्तमासनं संपाद्य किं कर्तव्यम् इति प्रश्न-पूर्वकं कर्तव्यं तन्-निर्दिशति **प्रतिष्ठाप्येति।** योगं युञ्जानस्येतिकर्तव्यता-कलापं पृच्छति **कथम् इति।** सर्वेभ्यो विषयेभ्यः सकाशात् प्रत्याहृत्य मनसो यद् एकस्मिन्नेव ध्येये विषये समाधानं यच्-चित्तस्येन्द्रियाणां च बाह्य-क्रियाणां संयमनं तद् उभयं कृत्वा  
+योगम् अनुतिष्ठेद् इत्य् आह **सर्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अङ्गु अन्द आसऩत्तिल् अमर्न्दु योगाप्पियासम् सॆय्यवेण्डुम्।
+
+ऎव्वाऱु ऎऩिल् मऩदै ऎल्ला विषयङ्गळिलिरुन्दुम् इऴुत्तु ऒरुमैप्पडुत्ति अव्वाऱेसित्तम् मऱ्ऱुम् इन्दिरियङ्गळिऩ् किरियैगळै वॆऩ्ऱु योगाप्पियासम् (योगसादऩम्) सॆय्यवेण् डुम्। ऎवरुडैय मऩम्, इन्दिरियङ्गळिऩ् किरियैगळ् अडङ्गि विट्टदो अवऩ् यदसित्तेन्दिरियऩ् ऎऩ्ऱु कूऱप्पडुगिऱाऩ्।
 
 </details>
 
@@ -36,17 +45,30 @@ title = "12 तत्रैकाग्रम् मनः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+To what purpose should he concentrate his mind; In answer the Lord says: atma-visuddhaye, for the purification of the internal organ. How; Krtva, making; manah, the mind; ekagram, one-pointed,by withdrawing it from all objects; and yata-citta-indriya-kriyah, keeping the actions (kriyah) of the mind (citta) and senses (indriya) under control (yata).
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-कैसे करे मनको सब विषयोंसे हटाकर एकाग्र करके तथा यतचित्तेन्द्रियक्रिय यानी चित्त और इन्द्रियोंकी क्रियाओंको जीतनेवाला होकर योगका साधन करे। जिसने मन और इन्द्रियोंकी क्रियाओंका संयम कर लिया हो उसको यतचित्तेन्द्रियक्रिय कहते हैं।
+जिसने मन और इन्द्रियोंकी क्रियाओंका संयम कर लिया हो उसको यतचित्तेन्द्रियक्रिय कहते हैं। वह किसलिये योगका साधन करे सो कहते हैं आत्मशुद्धिके लिये अर्थात् अन्तःकरणकी शुद्धिके लिये करे।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-सर्वेभ्यो विषयेभ्यः सकाशात् प्रत्याहृत्य मनसो यद् एकस्मिन्नेव ध्येये विषये समाधानं यच्-चित्तस्येन्द्रियाणां च बाह्य-क्रियाणां संयमनं तद् उभयं कृत्वा  
-योगम् अनुतिष्ठेद् इत्य् आह **सर्वेति।** आसने यथोक्ते स्थित्वा यथोक्तया रीत्या  
+आसने यथोक्ते स्थित्वा यथोक्तया रीत्या  
 योगानुष्ठानस्य प्रश्न-पूर्वकं फलम् आह **स किमर्थमित्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवऩ् ऎदऩ् पॊरुट्टु योगाप्पियासम् सॆय्गिऱाऩ् ऎऩ्ऱु कूऱुगिऱार्।
+
+अन्दक्करणत्तिऩ् सुत्तियिऩ् पॊरुट्टु सॆय्गिऱाऩ्।
 
 </details>
 
@@ -63,9 +85,9 @@ The external seat has been spoken of. Now is being stated how the posture of the
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-वह किसलिये योगका साधन करे सो कहते हैं आत्मशुद्धिके लिये अर्थात् अन्तःकरणकी शुद्धिके लिये करे।
+वॆळियिल् आसऩत्तैप् पऱ्ऱि कूऱप्पट्टदु। इप्पॊऴुदु सरीरत्तै ऎव्वाऱु वैत्तुक्कॊळ्ळवेण्डुम् ऎऩ्ऱु कूऱप् पोगिऱार्।
 
 </details>
 

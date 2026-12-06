@@ -11,7 +11,7 @@ title = "24 अहं हि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.24 As the Self of the deities (of the sacrifices), aham, I; hi, indeed; am the bhokta, enjoyer; ca eva, as also; the prabhuh, Lord; \[The Lord: 'I being the indwelling Ruler of all.'\] sarva-yajnanam, of all sacrifices enjoined by the Vedas and the Smrtis. A sacrifice is verily presided over by Me, for it has been said earlier, 'I Myself am the entity (called Visnu) that exists in the sacrifice in this body' (8.4).
+9.24 As the Self of the deities (of the sacrifices), aham, I; hi, indeed; am the bhokta, enjoyer; ca eva, as also; the prabhuh, Lord; \[The Lord: 'I being the indwelling Ruler of all.'\] sarva-yajnanam, of all sacrifices enjoined by the Vedas and the Smrtis.
 
 </details>
 
@@ -23,7 +23,16 @@ title = "24 अहं हि"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.24॥
+॥9.24॥ ननु वस्वादित्येन्द्रादि-ज्ञान-पूर्वकम् एव तद् भक्तास् तद् याजिनो भवन्तीति कथमविधि-पूर्वकं तेषां यजनम् इति शङ्कते -- **कस्माद् इति।** देवतान्तर-याजिनां यजनमविधि-पूर्वकमित्यत्र  
+हेत्वर्थत्वेन श्लोकम् उत्थापयति -- **उच्यत इति।** सर्वेषां द्वि-विधानां यज्ञानां वस्वादि-देवतात्वेनाहम् एव भोक्ता स्वेनान्तर्यामि-रूपेण प्रभुश्चाहमेवेति प्रसिद्धम् एतद् इति हि शब्दः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् अवर्गळ् अक्ञाऩत्तोडु पूजै सॆय्गिऱार्गळ्? ऎऩ्ऱु कूऱुगिऱार्। आगैयाल्-
+
+स्रौद, स्मार्त्त ऎऩ्ऱ(सुरुदियिलुम्, स्म्रुदियिलुम् विदिक्कप्पट्ट) ऎल्ला यक्ञङ्गळुक्कुम् तेवदा रूबमाग इरुन्दु कॊण्डु पोक्तावागवुम्, सुवामियागवुम् इरुक्किऩ्ऱेऩ्। नाऩे ऎल्ला यक्ञङ्गळुक्कुम् स्वामियाग इरुप्पदु अधियज्ञोऽहमेवात्र (अदियक्ञो अहमेवात्र) ऎऩ्ऱु स्लोगत्तिल् कूऱप्पट्टुळ्ळदु। आऩाल् अन्द अक्ञाऩिगळ् ऎऩ्ऩुडैय यदार्त्त स्वरूबत्तै अऱिवदिल्लै। आगैयाल् अवित्या पूर्वमाग (विदिक्कु माऱाग) पूजै, यागम् सॆय्दु यागत्तिऩ् पलऩै नऴुव विडुगिऱार्गळ्।
 
 </details>
 
@@ -37,7 +46,7 @@ title = "24 अहं हि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Tu, but; na abhi-jananti, they do not know; mam, Me as such; tattvena, in reality.
+A sacrifice is verily presided over by Me, for it has been said earlier, 'I Myself am the entity (called Visnu) that exists in the sacrifice in this body' (8.4). Tu, but; na abhi-jananti, they do not know; mam, Me as such; tattvena, in reality.
 
 </details>
 
@@ -49,8 +58,7 @@ Tu, but; na abhi-jananti, they do not know; mam, Me as such; tattvena, in realit
 
 <details><summary>आनन्दगिरिः</summary>
 
-ननु वस्वादित्येन्द्रादि-ज्ञान-पूर्वकम् एव तद् भक्तास् तद् याजिनो भवन्तीति कथमविधि-पूर्वकं तेषां यजनम् इति शङ्कते -- **कस्माद् इति।** देवतान्तर-याजिनां यजनमविधि-पूर्वकमित्यत्र  
-हेत्वर्थत्वेन श्लोकम् उत्थापयति -- **उच्यत इति।** सर्वेषां द्वि-विधानां यज्ञानां वस्वादि-देवतात्वेनाहम् एव भोक्ता स्वेनान्तर्यामि-रूपेण प्रभुश्चाहमेवेति प्रसिद्धम् एतद् इति हि शब्दः। प्रभुर् एव चेत्य्-उक्तं विवृणोति -- **मत्स्वामिको हीति।** तत्र पूर्वाध्याय-गत-वाक्यं प्रमाणयति -- **अधियज्ञोऽहमिति।** तथापि देवतान्तर-याजिनां यजनमविधि-पूर्वकम् इति कुतः सिद्धं तत्राह -- **तथेति।**
+प्रभुर् एव चेत्य्-उक्तं विवृणोति -- **मत्स्वामिको हीति।** तत्र पूर्वाध्याय-गत-वाक्यं प्रमाणयति -- **अधियज्ञोऽहमिति।** तथापि देवतान्तर-याजिनां यजनमविधि-पूर्वकम् इति कुतः सिद्धं तत्राह -- **तथेति।** ममैव यज्ञेषु भोक्तृत्वे प्रभुत्वे च सतीति यावत्।
 
 </details>
 
@@ -76,7 +84,7 @@ And atah, therefore, by worshipping ignorantly; te, they; cyavanti, fall from th
 
 <details><summary>आनन्दगिरिः</summary>
 
-ममैव यज्ञेषु भोक्तृत्वे प्रभुत्वे च सतीति यावत्। तयोर् भोक्तृ-प्रभ्वोर्भावस्तत्त्वं  
+तयोर् भोक्तृ-प्रभ्वोर्भावस्तत्त्वं  
 तेन भोक्तृत्वेन प्रभुत्वेन च मां यथावद्यतो न जानन्त्यतो भोक्तृत्वादिना ममाज्ञानान् मय्य्-अनर्पित-कर्माणश् चयवन्ते कर्म-फलाद् इत्याह -- **अतश् चेति।**
 
 </details>

@@ -10,19 +10,25 @@ title = "06 तत्र सत्त्वम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.6 Tatra, among them, among sattva etc.;-the characteristics of sattva itself is being stated first-sattva, nirmalatvat, being pure like a crystal stone;is prakasakam, an illuminator; and anamayam, harmless.
+14.6 Tatra, among them, among sattva etc.;-the characteristics of sattva itself is being stated first-sattva, nirmalatvat, being pure like a crystal stone;is prakasakam, an illuminator; and anamayam, harmless. Anagha, O sinless one; badhnati, it binds.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.6॥
+॥14.6॥ उन सत्त्व आदि तीन गुणोंमेंसे पहले; सत्त्वगुणका लक्षण बतलाया जाता है -- सत्त्वगुण स्फटिकमणिकी भाँति निर्मल होनेके कारण; प्रकाशशील और उपद्रवरहित है ( तो भी ) वह बाँधता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥14.6॥ किंलक्षणो गुणः केन बध्नातीत्यपेक्षायामाह -- **तत्रेति।** निर्धारणार्थतया सप्तमीं व्याचष्टे -- **तत्र सत्त्वादीनामिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सत्तुवगुणम् स्पडिगमणिबोल् निर्मलमाय् इरुप्पदाल् प्र कासम् सॆय्वदायुम्, उबत्तिरवम् (तॊन्दरवु) अऱ्ऱदायुम् इरुक् कुम् अदु (आत्मावै) पन्दप्पडुत्तुगिऱदु।
 
 </details>
 
@@ -35,19 +41,25 @@ title = "06 तत्र सत्त्वम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Anagha, O sinless one; badhnati, it binds. How; Sukhasangena, through attachment to happiness.
+How; Sukhasangena, through attachment to happiness. Bringing about the association of happiness, which is the object, with the Self, which is the subject, in the form of the idea, 'I am happy', is certainly an unreal contact with happiness.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उन सत्त्व आदि तीन गुणोंमेंसे पहले; सत्त्वगुणका लक्षण बतलाया जाता है -- सत्त्वगुण स्फटिकमणिकी भाँति निर्मल होनेके कारण; प्रकाशशील और उपद्रवरहित है ( तो भी ) वह बाँधता है। कैसे बाँधता है सुखकी आसक्तिसे। (वास्तवमें ) विषयरूप सुखका विषयी आत्माके साथ मैं सुखी हूँ इस प्रकार सम्बन्ध जो़ड़ देना यह आत्माको मिथ्या ही सुखमें नियुक्त कर देना है।
+कैसे बाँधता है सुखकी आसक्तिसे। (वास्तवमें ) विषयरूप सुखका विषयी आत्माके साथ मैं सुखी हूँ इस प्रकार सम्बन्ध जो़ड़ देना यह आत्माको मिथ्या ही सुखमें नियुक्त कर देना है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 पुनस्तत्रेत्यनुवादमात्रं; निर्मलत्वं स्वच्छत्वमावरणवारणक्षमत्वं; तस्मात्प्रकाशकं; चैतन्याभिव्यञ्जकं; निरुपद्रवमिति निर्मलं सत्सुखस्याभिव्यञ्जकमित्यर्थः। केन द्वारेण तदात्मानं निबध्नातीति पृच्छति -- **कथमिति।** सुखसङ्गेन बध्नातीत्युत्तरं तदेव विवृणोति -- **सुख्यहमित्यादिना।** मुख्यसुखस्याभिव्यञ्जकसत्त्वपरिणामोऽत्र विषयसंभूतं सुखमुच्यते -- संश्लेषापादनमेव विशदयति -- **मृषैवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु ऎऩिल् सुगम् एऱ्पडुम्बॊऴुदु नाऩ् सुगियायिरुक्किऱेऩ् ऎऩ्ऱु विषय सुगत्तै विषयी आगिय आत्माविडत्तिल् सम्बन्दप्पडुत्ति सुगत्तिल् पऱ्ऱु अडैदल् मित्यैये। अदु इन्द अवित्यै।
 
 </details>
 
@@ -62,19 +74,25 @@ Anagha, O sinless one; badhnati, it binds. How; Sukhasangena, through attachment
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Bringing about the association of happiness, which is the object, with the Self, which is the subject, in the form of the idea, 'I am happy', is certainly an unreal contact with happiness. This as such is nescience, for the ality of an object cannot belong to a subject.
+This as such is nescience, for the ality of an object cannot belong to a subject. And it has been said by the Lord that all the alities, from 'desire' to 'fortitude' (see 13.6), are, indeed, of the field, which is the object.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यही अविद्या है।
+यही अविद्या है। क्योंकि विषयके धर्म विषयीके ( कभी ) नहीं होते और इच्छासे लेकर धृतिपर्यन्त सब धर्म विषयरूप क्षेत्रके ही हैं -- ऐसा भगवान्ने कहा है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-किमिति मृषैवेति विशेषणं सङ्गस्य वस्तुत्वसंभवादित्याशङ्क्याह -- **सैषेति।** नन्विच्छा सङ्गोऽभिनिवेशश्चेत्येकोऽर्थस्तत्रेच्छादेरात्मधर्मत्वात्किमविद्ययेत्याशङ्क्य मनोधर्मत्वादिच्छादेर्नात्मधर्मतेत्याह -- **नहीति।** इच्छादेरनात्मधर्मत्वे किं प्रमाणमित्याशङ्क्याह -- **इच्छादि चेति।** तस्यात्मधर्मत्वासंभवे फलितमाह -- **अत इति।** संजयतीव सत्त्वमिति शेषः।
+किमिति मृषैवेति विशेषणं सङ्गस्य वस्तुत्वसंभवादित्याशङ्क्याह -- **सैषेति।** नन्विच्छा सङ्गोऽभिनिवेशश्चेत्येकोऽर्थस्तत्रेच्छादेरात्मधर्मत्वात्किमविद्ययेत्याशङ्क्य मनोधर्मत्वादिच्छादेर्नात्मधर्मतेत्याह -- **नहीति।** इच्छादेरनात्मधर्मत्वे किं प्रमाणमित्याशङ्क्याह -- **इच्छादि चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विषय तर्ममाऩदु विषयीऩिडत्तिल् एऱ्पडादु। इच्चै मुदल् त्रुदिवरैयिलुम् विषयमागिय क्षेत्तिरऩुडैयदे इन्द तर्मम् ऎऩ्ऱु पगवाऩाल् कूऱप्पट्टदु।
 
 </details>
 
@@ -87,19 +105,25 @@ Bringing about the association of happiness, which is the object, with the Self,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And it has been said by the Lord that all the alities, from 'desire' to 'fortitude' (see 13.6), are, indeed, of the field, which is the object. Therefore, it is certainly through nescience, which is an attribute \[In reality, though nescience has no connection with the Self, yet, since there is none other with which it can become associated and since it has no independence, therefore the Commentator imagines it as an attribute of the Self.\] of the Self and has the characteristics of non-discrimination between object and subject, that sattva apparently brings about the association with happiness, which is not the Self. It makes (the Self) attached, as it were; \[Here Ast. adds 'asangam saktam iva, (makes) the Unattached attached, as it were'.-Tr.\] makes one not possessed of happiness as though possessed of it!
+Therefore, it is certainly through nescience, which is an attribute \[In reality, though nescience has no connection with the Self, yet, since there is none other with which it can become associated and since it has no independence, therefore the Commentator imagines it as an attribute of the Self.\] of the Self and has the characteristics of non-discrimination between object and subject, that sattva apparently brings about the association with happiness, which is not the Self.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-क्योंकि विषयके धर्म विषयीके ( कभी ) नहीं होते और इच्छासे लेकर धृतिपर्यन्त सब धर्म विषयरूप क्षेत्रके ही हैं -- ऐसा भगवान्ने कहा है। सुतरां यह सिद्ध हुआ कि जो आरोपितभावसे आत्माकी स्वकीय धर्मरूपा हो रही है और विषयविषयीका अज्ञान ही जिसका स्वरूप है; ऐसी अविद्याद्वारा ही सत्त्वगुण अनात्मस्वरूप सुखमें ( आत्माको ) मानो,नियुक्त -- आसक्त कर देता है; यानी जो ( वास्तवमें ) सुखके सम्बन्धसे रहित है; उसे सुखीसा कर देता है।
+सुतरां यह सिद्ध हुआ कि जो आरोपितभावसे आत्माकी स्वकीय धर्मरूपा हो रही है और विषयविषयीका अज्ञान ही जिसका स्वरूप है; ऐसी अविद्याद्वारा ही सत्त्वगुण अनात्मस्वरूप सुखमें ( आत्माको ) मानो,नियुक्त -- आसक्त कर देता है; यानी जो ( वास्तवमें ) सुखके सम्बन्धसे रहित है; उसे सुखीसा कर देता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-इवकारप्रयोगे हेतुमाह -- **अविद्ययेति।** तस्या वस्तुतो नात्मसंबन्धस्तथापि संबन्ध्यन्तराभावादस्वातन्त्र्याच्चात्मधर्मत्वमापाद्य दृष्टत्वमाचष्टे -- **स्वकीयेति।** वृत्तिमदन्तःकरणस्य विषयत्वादात्मनः साधकत्वेन तद्विषयत्वेऽपि तदविवेकरूपाविद्येति तत्स्वरूपमाह -- **विषयेति।** यथोक्ताविद्यामाहात्म्यमिदं यदस्वरूपेऽतद्धर्मे च सक्तिसंपादनमित्याह -- **अस्वेति।**
+तस्यात्मधर्मत्वासंभवे फलितमाह -- **अत इति।** संजयतीव सत्त्वमिति शेषः। इवकारप्रयोगे हेतुमाह -- **अविद्ययेति।** तस्या वस्तुतो नात्मसंबन्धस्तथापि संबन्ध्यन्तराभावादस्वातन्त्र्याच्चात्मधर्मत्वमापाद्य दृष्टत्वमाचष्टे -- **स्वकीयेति।** वृत्तिमदन्तःकरणस्य विषयत्वादात्मनः साधकत्वेन तद्विषयत्वेऽपि तदविवेकरूपाविद्येति तत्स्वरूपमाह -- **विषयेति।** यथोक्ताविद्यामाहात्म्यमिदं यदस्वरूपेऽतद्धर्मे च सक्तिसंपादनमित्याह -- **अस्वेति।** तदेव स्फुटयति -- **सक्तमिवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् तऩ्ऩुडैय तर्मत्तैप् पोऩ्ऱदाय् (आत्मा विऩ् तर्मत्तैप् पोऩ्ऱदाय् विषयम्, विषयी इवैगळैप् पगुत्तऱियुम् तऩ्मै (विवेगम्) अऱ्ऱदाऩ अवित्यैयिऩाल् अनात्मरूबमाऩ सुगत्तिल् (आत्मावै) पऱ्ऱच् चॆय्गिऱदु पोल् इरुक्किऱदु। सुगम् अल्लाददिल् सुगम् इरुप्पदु पोल् सॆय्गिऱदु। अव्वाऱे(विषय) ञाऩत्तिलुम् पन्दत्तैच् चॆय्गिऱदु।
 
 </details>
 
@@ -113,7 +137,7 @@ And it has been said by the Lord that all the alities, from 'desire' to 'fortitu
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Similarly, it binds also jnana-sangena, through attachment to knowledge. \[Jnana, derived in the sense of 'that through which one knows,' means an instrument of knowledge, and not Consciousness. (S.: Knowledge arising from the study of the import of various scriptures; or, jnanam, means the scriptures, through which the supreme God is known and which leads to devotional practices, but not to steadfastness in (the absolute) Brahman.\] Because of its concomitance with happiness, knowledge here is an attribute of the internal organ, the field, but not of the Self. Were it an attribute \[If knowledge were a natural attribute of the Self, then there can be no estion of the latter again becoming bound through association with the former.\] of the Self, there could be no contact (between it and the Self), and 'bondage' would become illogical. Association with knowledge etc. should be understood in the same sense as with happiness.
+It makes (the Self) attached, as it were; \[Here Ast. adds 'asangam saktam iva, (makes) the Unattached attached, as it were'.-Tr.\] makes one not possessed of happiness as though possessed of it! Similarly, it binds also jnana-sangena, through attachment to knowledge. \[Jnana, derived in the sense of 'that through which one knows,' means an instrument of knowledge, and not Consciousness. (S.: Knowledge arising from the study of the import of various scriptures; or, jnanam, means the scriptures, through which the supreme God is known and which leads to devotional practices, but not to steadfastness in (the absolute) Brahman.\] Because of its concomitance with happiness, knowledge here is an attribute of the internal organ, the field, but not of the Self. Were it an attribute \[If knowledge were a natural attribute of the Self, then there can be no estion of the latter again becoming bound through association with the former.\] of the Self, there could be no contact (between it and the Self), and 'bondage' would become illogical. Association with knowledge etc. should be understood in the same sense as with happiness.
 
 </details>
 
@@ -125,7 +149,13 @@ Similarly, it binds also jnana-sangena, through attachment to knowledge. \[Jnana
 
 <details><summary>आनन्दगिरिः</summary>
 
-तदेव स्फुटयति -- **सक्तमिवेति।** प्रकारान्तरेण सत्त्वस्य निबन्धनत्वमाह -- **तथेति।** ज्ञायतेऽनेनेति सत्त्वपरिणामो ज्ञानं तेन ज्ञान्यहमिति विपरीताभिमानेन सत्त्वमात्मानं निबध्नातीत्याह -- **ज्ञानमित्यादिना।** विपक्षे दोषमाह -- **आत्मेति।** स्वाभाविकत्वेन प्राप्तत्वात्तत्र स्वतः संयोगात्तद्द्वारा बन्धे च तन्निवृत्त्यनुपपत्तेर्नात्मधर्मत्वमित्यर्थः। ज्ञानैश्वर्यादावपि क्षेत्रधर्मे सङ्गस्य पूर्ववदाविद्यकत्वं सूचयति -- **सुख इवेति।** पापादिदोषहीनस्यैवात्र शास्त्रेऽधिकार इति द्योतयति -- **अनघेति।**
+प्रकारान्तरेण सत्त्वस्य निबन्धनत्वमाह -- **तथेति।** ज्ञायतेऽनेनेति सत्त्वपरिणामो ज्ञानं तेन ज्ञान्यहमिति विपरीताभिमानेन सत्त्वमात्मानं निबध्नातीत्याह -- **ज्ञानमित्यादिना।** विपक्षे दोषमाह -- **आत्मेति।** स्वाभाविकत्वेन प्राप्तत्वात्तत्र स्वतः संयोगात्तद्द्वारा बन्धे च तन्निवृत्त्यनुपपत्तेर्नात्मधर्मत्वमित्यर्थः। ज्ञानैश्वर्यादावपि क्षेत्रधर्मे सङ्गस्य पूर्ववदाविद्यकत्वं सूचयति -- **सुख इवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩमाऩदु सुगत्तुडऩ् सेर्न्दे इरुप्पदाल् क्षेत्तिरत्तिऩुडैय अन्दक्करण तर्ममेयागुम्। आत्माविऩ् तर्ममल्ल। आत्माविऱ्कु तर्मत्तऩ्मैयै इरुप्पदागक् कॊण्डु अदिल् पऱ्ऱुम्, पन्दमुम् इरुप्पदागक् कूऱुवदु पॊरुन्दादु। हे! कुऱ्ऱ मऱ्ऱवऩे! सुगत्तिल् उळ्ळदु पोल् ञाऩ मुदलियवैगळिलुम् पऱ्ऱु इरुक्किऱदु ऎऩ्बदै अऱिन्दु कॊळ्ळवेण्डुम्।
 
 </details>
 
@@ -140,6 +170,12 @@ Similarly, it binds also jnana-sangena, through attachment to knowledge. \[Jnana
 <details><summary>हरिकृष्णदासः</summary>
 
 इसलिये हे निष्पाप अर्थात् व्यसनदोष -- रहित अर्जुन सुखकी भाँति ही ज्ञान आदिके सङ्ग को भी ( बन्धन करनेवाला ) समझना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पापादिदोषहीनस्यैवात्र शास्त्रेऽधिकार इति द्योतयति -- **अनघेति।**
 
 </details>
 

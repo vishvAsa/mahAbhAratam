@@ -11,19 +11,25 @@ title = "03 न रूपमस्येह"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-15.3 But, asya, its-of this Tree of the World which has been described; rupam, form, as it has been presented; na, is not at all; upalabhyate, perceived; iha, here; tatha, in that way. For, being like a dream, water in a mirage, jugglery, an imaginary city seen in the sky, it is by nature destroyed no sooner than it is seen. Therefore, na, there exists neither; its antah, end, limit, termination; so also, neither; its beginning.
+15.3 But, asya, its-of this Tree of the World which has been described; rupam, form, as it has been presented; na, is not at all; upalabhyate, perceived; iha, here; tatha, in that way. For, being like a dream, water in a mirage, jugglery, an imaginary city seen in the sky, it is by nature destroyed no sooner than it is seen.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.3॥ यह जो वर्णन किया हुआ संसारवृक्ष है --, इसका स्वरूप जैसा यहाँ वर्णन किया गया है; वैसा उपलब्ध नहीं होता क्योंकि यह स्वप्नकी वस्तु; मृगतृष्णाके जल और मायारचित गन्धर्वनगरके समान होनेसे; देखतेदेखते नष्ट होनेवाला है।
+॥15.3॥ यह जो वर्णन किया हुआ संसारवृक्ष है --, इसका स्वरूप जैसा यहाँ वर्णन किया गया है; वैसा उपलब्ध नहीं होता क्योंकि यह स्वप्नकी वस्तु; मृगतृष्णाके जल और मायारचित गन्धर्वनगरके समान होनेसे; देखतेदेखते नष्ट होनेवाला है। इसी कारण इसका अन्त अर्थात् अन्तिमावस्थाअवसान या समाप्ति भी नहीं है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥15.3॥ पुनःपुना रागादीना प्रवृत्तत्वेनानादित्वान्न संसार-वृक्षः स्वयम् उच्छिद्यते न चोच्छेत्तुं शक्यते केनापीत्याशङ्क्याह -- **यस्त्विति।** यथा पूर्वं वर्णितं यथा च लोके प्रसिद्धं तथास्य रूपम् इह शास्त्राद् अनुमीयते तथा चास्य ज्ञानापनोद्यत्वं युक्तम् इत्याह -- **यथेति।** तस्याप्रमितत्वे हेतुम् आह -- **स्वप्नेति।** तस्य स्वप्नादि-समत्वे दृष्ट-नष्ट-स्वरूपत्वं हेतुं करोति -- **दृष्टेति।** इत्यमेयतेति शेषः। तम् एवामेयत्वं हेतुं कृत्वावसानम् अपि तस्य न भातीत्याह -- **अत एवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदऩुडैय स्वरूबम् ऎव्वाऱु वर्णिक्कप्पट्टदो अव् वाऱु काणप्पडविल्लै। एऩ् ऎऩिल् स्वप्ऩवस्तु पोलुम्, काऩल् नीर् पोलुम्, मायैयिऩाल् उण्डाक्कप्पट्ट कन्दर्व पट् टणम् पोलुम् पार्त्तुगॊण्डिरुक्कुम् पॊऴुदे इल्लामल् पोय्विडुम्। (नासम् अडैयुम्) स्वबावमुडैयदु। (संसार विरु क्षम् अनादियाय् इरुप्पदाल्) अदऱ्कु ऎल्लैयुम्, मुडिवुम् किडैयादु। (ञाऩत्तिऩाल् मट्टुमे मुडिवु).
 
 </details>
 
@@ -37,19 +43,19 @@ title = "03 न रूपमस्येह"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It is not comprehended by anyone that it comes into existence beginning from any definite point.
+Therefore, na, there exists neither; its antah, end, limit, termination; so also, neither; its beginning. It is not comprehended by anyone that it comes into existence beginning from any definite point. Its sampratistha, continuance, the middle state, too, is not perceived by anyone.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसी कारण इसका अन्त अर्थात् अन्तिमावस्थाअवसान या समाप्ति भी नहीं है। तथा इसका आदि भी नहीं है; अर्थात् यहाँसे आरम्भ होकर यह संसार चला है; ऐसा किसीसे नहीं जाना जा सकता और इसकी संप्रतिष्ठास्थिति भी नहीं है यानी आदि और अन्तके बीचकी अवस्था भी किसीको उपलब्ध नहीं होती।
+तथा इसका आदि भी नहीं है; अर्थात् यहाँसे आरम्भ होकर यह संसार चला है; ऐसा किसीसे नहीं जाना जा सकता और इसकी संप्रतिष्ठास्थिति भी नहीं है यानी आदि और अन्तके बीचकी अवस्था भी किसीको उपलब्ध नहीं होती।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-ज्ञानं विना भ्रान्ति-वासनाकर्मणाम् अन्योन्य-निमित्तत्वान्नावसानमस्तीत्यर्थः। इदं-प्रथमत्वम् अपि नास्य परिच्छेत्तुं शक्यमित्याह -- **तथेति।** आद्यन्तवन्मध्यम् अपि नास्य प्रामाणिकमित्याह -- **मध्यम् इति।**
+अव्वाऱे अदऱ्कु आदियुम् किडैयादु। एऩ् ऎऩिल् इन्द संसारम् ऎप्पॊऴुदु आरम्बमाऩदु ऎऩ्ऱु ऒरुवरालुम् अऱिय मुडियादु। अव्वाऱे अदु नडुविल् इरुप्पदाग ऒरुवरालुम् अऱियमुडियादु।
 
 </details>
 
@@ -65,7 +71,7 @@ It is not comprehended by anyone that it comes into existence beginning from any
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Its sampratistha, continuance, the middle state, too, is not perceived by anyone. Chittva, after felling, uprooting, together with its seeds; enam, this, above described; asvattham, Peepul, the Tree of the World; suvirudha-mulam, whose roots (mula) are well (su) developed (virudham); drdhena, with the strong-hardened by a resolute mind directed towards the supreme Self, and sharpened on the stone of repeated practice of discrimination; asanga-sastrena, sword of detachment-detachment means turn ing away from the desire for progeny, wealth and the worlds; with that sword of detachment-.
+Chittva, after felling, uprooting, together with its seeds; enam, this, above described; asvattham, Peepul, the Tree of the World; suvirudha-mulam, whose roots (mula) are well (su) developed (virudham); drdhena, with the strong-hardened by a resolute mind directed towards the supreme Self, and sharpened on the stone of repeated practice of discrimination; asanga-sastrena, sword of detachment-detachment means turn ing away from the desire for progeny, wealth and the worlds; with that sword of detachment-.
 
 </details>
 
@@ -77,7 +83,13 @@ Its sampratistha, continuance, the middle state, too, is not perceived by anyone
 
 <details><summary>आनन्दगिरिः</summary>
 
-संसार-वृक्षस्याश्वत्थ-शब्दितस्य क्षण-भङ्गुर् अस्य स्वयम् एवोच्छेद-संभवात् तद् उच्छेदार्थं न प्रयतितव्यमित्याशङ्क्याह -- **अश्वत्थम् इति।** व्युत्थानं वैराग्य-पूर्वकं पारिव्राज्यम्। दृढी-कृतत्वम् एव विवेक-पूर्वकत्वेन स्फुटयति -- **पुनः-पुनर् इति।**
+ज्ञानं विना भ्रान्ति-वासनाकर्मणाम् अन्योन्य-निमित्तत्वान्नावसानमस्तीत्यर्थः। इदं-प्रथमत्वम् अपि नास्य परिच्छेत्तुं शक्यमित्याह -- **तथेति।** आद्यन्तवन्मध्यम् अपि नास्य प्रामाणिकमित्याह -- **मध्यम् इति।** संसार-वृक्षस्याश्वत्थ-शब्दितस्य क्षण-भङ्गुर् अस्य स्वयम् एवोच्छेद-संभवात् तद् उच्छेदार्थं न प्रयतितव्यमित्याशङ्क्याह -- **अश्वत्थम् इति।** व्युत्थानं वैराग्य-पूर्वकं पारिव्राज्यम्। दृढी-कृतत्वम् एव विवेक-पूर्वकत्वेन स्फुटयति -- **पुनः-पुनर् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तिडमाग नऩ्ऱाग वेरूऩ्ऱिय इन्द अच्वत्तमरत्तै पुत्र, सॆल्वम्, लोगम् ऎऩ्ऱ मूऩ्ऱु आसैगळ् नीङ्गिय असङ्ग सस्ति रत्तिऩालुम् परमात्माविडत्तिल् तिरुम्बिय निच्चयमाग तिडमाक् कप्पट्ट तिरुप्पि तिरुप्पि तिडमाक्कप्पट्ट विवेग अप्यासत्ताल् कूर्मैयाक्कप्पट्ट कत्तियाल् वॆट्टप्पट्टु अडियोडु ऎडुत्तु
 
 </details>
 

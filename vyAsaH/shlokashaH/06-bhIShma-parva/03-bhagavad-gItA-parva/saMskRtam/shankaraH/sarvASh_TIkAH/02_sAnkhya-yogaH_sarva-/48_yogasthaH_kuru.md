@@ -15,7 +15,7 @@ title = "48 योगस्थः कुरु"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.48 If action is not to be undertaken by one who is under the impulsion of the fruits of action, how then are they to be undertaken; This is being stated: Yogasthah, by becoming established in Yoga; O Dhanajaya, kuru, undertake; karmani, actions, for the sake of God alone; even there, tyaktva, casting off; sangam, attachment, in the form, 'God will be pleased with me.' \['Undertake work for pleasing God, but not for propitiating Him to become favourable towards yourself.'\] Undertake actions bhutva, remaining; samah, eipoised; siddhi-asidhyoh, in success and failure even in the success characterized by the attainment of Knowledge that arises from the purification of the mind when one performs actions without hankering for the results, and in the failure that arises from its opposite. \[Ignorance, arising from the impurity of the mind.\] What is that Yoga with regard to being established in which it is said, 'undertake'; This indeed is that: the samatvam, eanimity in success and failure; ucyate, is called; yogah, Yoga.
+2.48 If action is not to be undertaken by one who is under the impulsion of the fruits of action, how then are they to be undertaken; This is being stated: Yogasthah, by becoming established in Yoga; O Dhanajaya, kuru, undertake; karmani, actions, for the sake of God alone; even there, tyaktva, casting off; sangam, attachment, in the form, 'God will be pleased with me.' \['Undertake work for pleasing God, but not for propitiating Him to become favourable towards yourself.'\] Undertake actions bhutva, remaining; samah, eipoised; siddhi-asidhyoh, in success and failure even in the success characterized by the attainment of Knowledge that arises from the purification of the mind when one performs actions without hankering for the results, and in the failure that arises from its opposite.
 
 </details>
 
@@ -23,13 +23,22 @@ title = "48 योगस्थः कुरु"
 
 ॥2.48॥ यदि कर्मफलसे प्रेरित होकर कर्म नहीं करने चाहिये तो फिर किस प्रकार करने चाहिये इसपर कहते हैं  
   
-हे धनंजय योगमें स्थित होकर केवल ईश्वरके लिय कर्म कर।
+हे धनंजय योगमें स्थित होकर केवल ईश्वरके लिय कर्म कर। उनमें भी ईश्वर मुझपर प्रसन्न हों।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.48॥ आसक्तिर् अकरणे न युक्ता चेत् तर्हि क्लेशात्मकं कर्म किम्-उद्दिश्य कर्तव्यमित्याशङ्काम् अनूद्य श्लोकान्तरम् अवतारयति **यदीत्यादिना।** वक्ष्यमाण-योगम् उद्दिश्य तन्-निष्ठो भूत्वा कर्माणि क्लेशात्मकान्यपि विहितत्वाद् अनुष्ठेयानीत्याह **योगस्थः सन्निति।** कर्मानुष्ठानस्योद्देश्यं दर्शयति **केवलम् इति।**
+॥2.48॥ आसक्तिर् अकरणे न युक्ता चेत् तर्हि क्लेशात्मकं कर्म किम्-उद्दिश्य कर्तव्यमित्याशङ्काम् अनूद्य श्लोकान्तरम् अवतारयति **यदीत्यादिना।** वक्ष्यमाण-योगम् उद्दिश्य तन्-निष्ठो भूत्वा कर्माणि क्लेशात्मकान्यपि विहितत्वाद् अनुष्ठेयानीत्याह **योगस्थः सन्निति।** कर्मानुष्ठानस्योद्देश्यं दर्शयति **केवलम् इति।** फलान्तरापेक्षामन्तरेणेश्वरार्थं  
+तत्-प्रसादनार्थम् अनुष्ठानम् इत्यर्थः। तर्हीश्वर-संतोषो ऽभिलाषगोचरी-भूतो भविष्यति नेत्य् आह **तत्रापीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मबलत्तिल् उळ्ळ इच्चैयिऩाल् एवप्पट्टु कर्मम् सॆय्यक् कूडादु ऎऩिल्, पिऩ् ऎव्वाऱु कर्मम् सॆय्यवेण्डुमॆऩिल्? इदैप् पऱ्ऱि कूऱुगिऱेऩ्।
+
+योगत्तिलेये निलैबॆऱ्ऱु (ऎऩ्ऱाल् सुग, तुक्कङ्गळिल् समनिष्ट्टैयुडऩ्) ईस्वरऩिऩ् पॊरुट्टे कर्मम् सॆय्। अदिलुम् ऎऩक्कु ईस्वरऩ् पिरसऩ्ऩमागि ऎऩ्ऩै सन्दोषप् पडुदट्टुम् ऎऩ्ऱ पऱ्ऱैयुम् विट्टुविट्टु सॆय्।
 
 </details>
 
@@ -42,14 +51,19 @@ title = "48 योगस्थः कुरु"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उनमें भी ईश्वर मुझपर प्रसन्न हों। इस आशारूप आसक्तिको भी छोड़कर कर।
+इस आशारूप आसक्तिको भी छोड़कर कर। फलतृष्णारहित पुरुषद्वारा कर्म किये जानेपर अन्तःकरणकी शुद्धिसे उत्पन्न होनेवाली ज्ञानप्राप्ति तो सिद्धि है और उससे विपरीत ( ज्ञानप्राप्तिका न होना ) असिद्धि है ऐसी सिद्धि और असिद्धिमें भी सम होकर अर्थात् दोनोंको तुल्य समझकर कर्म कर।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-फलान्तरापेक्षामन्तरेणेश्वरार्थं  
-तत्-प्रसादनार्थम् अनुष्ठानम् इत्यर्थः। तर्हीश्वर-संतोषो ऽभिलाषगोचरी-भूतो भविष्यति नेत्य् आह **तत्रापीति।** ईश्वर-प्रसादनार्थे कर्मानुष्ठाने स्थिते ऽपीत्यर्थः। सङ्गं त्यक्त्वा कुर्व् इति पूर्वेण संबन्धः। आकाङ्क्षितं पूरयित्वा सिद्धि-शब्दार्थम् आह **फलेति।** तद् विपर्ययजा सत्त्वाशुद्धि-जन्या। ज्ञान-प्राप्ति-लक्षणेति यावत्।
+ईश्वर-प्रसादनार्थे कर्मानुष्ठाने स्थिते ऽपीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पलत्तिल् इच्चैयै विट्टु सॆय्युम् कर्मत्तिऩाल् सित्त सुत्ति अडैन्दु अदऩाल् (ञाऩम्) पॆऱुदल् एऱ्पट्टालुम्, अदऱ्कु माऱाग ञाऩम् एऱ्पडाविट्टालुम् अवैगळिडत्तिल् सित्ति, असित्ति इरण्डिलुम् समबुत्ति वैत्तु उऩ् कर्मत्तै सॆय्।
 
 </details>
 
@@ -63,16 +77,30 @@ title = "48 योगस्थः कुरु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+\[Ignorance, arising from the impurity of the mind.\] What is that Yoga with regard to being established in which it is said, 'undertake'; This indeed is that: the samatvam, eanimity in success and failure; ucyate, is called; yogah, Yoga.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-फलतृष्णारहित पुरुषद्वारा कर्म किये जानेपर अन्तःकरणकी शुद्धिसे उत्पन्न होनेवाली ज्ञानप्राप्ति तो सिद्धि है और उससे विपरीत ( ज्ञानप्राप्तिका न होना ) असिद्धि है ऐसी सिद्धि और असिद्धिमें भी सम होकर अर्थात् दोनोंको तुल्य समझकर कर्म कर। वह कौनसा योग है जिसमें स्थित होकर कर्म करनेके लिये कहा है यही जो सिद्धि और असिद्धिमें समत्व है इसीको योग कहते हैं।
+वह कौनसा योग है जिसमें स्थित होकर कर्म करनेके लिये कहा है यही जो सिद्धि और असिद्धिमें समत्व है इसीको योग कहते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कर्माननुतिष्ठतो योगम् उद्दिश्य शेषतया प्रकृतम् आकाङ्क्षा-पूर्वकं प्रकटयति **कोऽसावित्यादिना।  
+सङ्गं त्यक्त्वा कुर्व् इति पूर्वेण संबन्धः। आकाङ्क्षितं पूरयित्वा सिद्धि-शब्दार्थम् आह **फलेति।** तद् विपर्ययजा सत्त्वाशुद्धि-जन्या। ज्ञान-प्राप्ति-लक्षणेति यावत्। कर्माननुतिष्ठतो योगम् उद्दिश्य शेषतया प्रकृतम् आकाङ्क्षा-पूर्वकं प्रकटयति **कोऽसावित्यादिना।  
 **
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदिल् निलै पॆऱ्ऱु कर्मम् सॆय्यवेण्डुम् ऎऩ्ऱु कूऱप्पट्टदो अन्द योगम् यादु? ऎऩिल्, इदुदाऩ् अदु। अदु पलऩ् एऱ्पडुवदिलुम् एऱ्पडाददिलुम् उळ्ळ समत्तुव पावऩै योगम् ऎऩप्पडुम्।
+
+मेलुम् ऎन्द समत्तुव पुत्तियुडऩ् ईस्वरऩुडैय आरादऩत् तिऩ् पॊरुट्टु सॆय्यप्पडुम्(निष्काम) कर्मत्तैक् काट्टिलुम्-
 
 </details>
 

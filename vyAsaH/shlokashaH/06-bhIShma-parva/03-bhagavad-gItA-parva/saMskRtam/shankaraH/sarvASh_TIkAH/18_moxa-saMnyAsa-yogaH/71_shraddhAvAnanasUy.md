@@ -11,19 +11,25 @@ title = "71 श्रद्धावाननसूयश्च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.71 Yah narah, any man who; being sraddhavan, reverential; and anasuyah, free from cavilling; srnuyat api, might even hear this text-the word even suggests that one who knows the meaning (of the Scripture) hardly needs to be mentioned-; sah api, he too; becoming muktah, free from sin; prapnuyat, shall attain; subhan, the blessed, auspicious; lokan, worlds; punya-karmanam, of those who perform virtuous deeds, of those who perform rites like Agnihotra etc. In order to ascertaini whether or not the disciple has comprehended the meaning of the Scripture, the Lord asks (the following estion), the intention of the estioner beings, 'If it is known that it has not been comprehended, I shall again make him grasp it through other means.' Hery is shown the duty of the teacher that a student should be made to achieve his goal by taking the help of a different method.
+18.71 Yah narah, any man who; being sraddhavan, reverential; and anasuyah, free from cavilling; srnuyat api, might even hear this text-the word even suggests that one who knows the meaning (of the Scripture) hardly needs to be mentioned-; sah api, he too; becoming muktah, free from sin; prapnuyat, shall attain; subhan, the blessed, auspicious; lokan, worlds; punya-karmanam, of those who perform virtuous deeds, of those who perform rites like Agnihotra etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.71॥ तथा श्रोताको यह ( आगे बतलाया जानेवाला ) फल मिलता है --, जो मनुष्य; इस ग्रन्थको श्रद्धायुक्त और दोषदृष्टिरहित होकर केवल सुनता ही है; वह भी पापोंसे मुक्त होकर; पुण्यकारियोंके अर्थात् अग्निहोत्रादि श्रेष्ठकर्म करनेवालोंके; शुभ लोकोंको प्राप्त हो जाता है। अपिशब्दसे यह पाया जाता है कि अर्थ समझनेवालेकी तो बात ही क्या है।
+॥18.71॥ तथा श्रोताको यह ( आगे बतलाया जानेवाला ) फल मिलता है --, जो मनुष्य; इस ग्रन्थको श्रद्धायुक्त और दोषदृष्टिरहित होकर केवल सुनता ही है; वह भी पापोंसे मुक्त होकर; पुण्यकारियोंके अर्थात् अग्निहोत्रादि श्रेष्ठकर्म करनेवालोंके; शुभ लोकोंको प्राप्त हो जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥18.71॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सिरत्तैयुडऩुम् असूसै अऱ्ऱुम् इरुन्दुगॊण्डु इन्द कीदा सास्तिरत्तैक् केट्पवऩ् पाबत्तिलिरुन्दु विडुबट्टु अक्ऩि होत्तिरम् मुदलिय पुण्य कर्माक्कळैच् चॆय्बवर्गळ् अडैयुम् सुबगरमाऩदुम्, पोऱ्ऱत्तक्कदुमाऩ लोगङ्गळै अडैवाऩ्।
 
 </details>
 
@@ -35,9 +41,27 @@ title = "71 श्रद्धावाननसूयश्च"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+In order to ascertaini whether or not the disciple has comprehended the meaning of the Scripture, the Lord asks (the following estion), the intention of the estioner beings, 'If it is known that it has not been comprehended, I shall again make him grasp it through other means.' Hery is shown the duty of the teacher that a student should be made to achieve his goal by taking the help of a different method.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-शिष्यने शास्त्रका अभिप्राय ग्रहण किया या नहीं यह विवेचन करनेके लिये भगवान् पूछते हैं।
+अपिशब्दसे यह पाया जाता है कि अर्थ समझनेवालेकी तो बात ही क्या है। शिष्यने शास्त्रका अभिप्राय ग्रहण किया या नहीं यह विवेचन करनेके लिये भगवान् पूछते हैं। इसमें पूछनेवालेका यह अभिप्राय है कि शास्त्रका अभिप्राय श्रोताने ग्रहण नहीं किया है -- यह मालूम होनेपर; फिर किसी और उपायसे ग्रहण कराऊँगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रवक्तुरध्येतुश्च फलमुक्त्वा श्रोतुरिदानीं फलं कथयति -- **अथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सिष्यऩ् सास्तिरत्तिऩ् अर्त्तत्तै पुरिन्दुगॊण्डाऩा इल् लैया ऎऩ्ऱु अऱिवदऱ्कु इच्चित्तवराय् पगवाऩ् इव्वाऱु केट् किऱार्। अवऩ् पुरिन्दुगॊळ्ळविल्लै ऎऩ्ऱु तॆरिन्दाल् वेऱु विदमाग (उबायत्ताल्) पुरियवैक्क वेण्डुम् ऎऩ्बदु केट्पव रुडैय अबिप्पिरायम् आगुम्।
 
 </details>
 
@@ -49,15 +73,9 @@ title = "71 श्रद्धावाननसूयश्च"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-इसमें पूछनेवालेका यह अभिप्राय है कि शास्त्रका अभिप्राय श्रोताने ग्रहण नहीं किया है -- यह मालूम होनेपर; फिर किसी और उपायसे ग्रहण कराऊँगा।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-प्रवक्तुरध्येतुश्च फलमुक्त्वा श्रोतुरिदानीं फलं कथयति -- **अथेति।**
+वेऱु वगै मुयऱ्सियिऩालावदु सिष्यऩै पुरिय वैत्तु क्रुदार्त्तऩ् आक्कवेण्डियदु कुरुविऩुडैय (आसारियरुडै य) तर्मम् ऎऩ्ऱु काण्बिक्कप्पट्टदागिऱदु।
 
 </details>
 

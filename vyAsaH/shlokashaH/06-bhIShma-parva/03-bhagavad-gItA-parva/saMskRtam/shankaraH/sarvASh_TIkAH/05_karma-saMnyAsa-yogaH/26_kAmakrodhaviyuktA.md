@@ -11,19 +11,25 @@ title = "26 कामक्रोधवियुक्तानां"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-5.26 Yatinam, to the monks; yata-cetasam, who have control over their internal organ; kama-krodha-viyuktanam, who are free from desire and anger; vidita-atmanam, who have known the Self, i.e. who have full realization; vartate, there is; brahma-nir-vanam, absorption in Brahman, Liberation; abhitah, either way, whether living or dead.
+5.26 Yatinam, to the monks; yata-cetasam, who have control over their internal organ; kama-krodha-viyuktanam, who are free from desire and anger; vidita-atmanam, who have known the Self, i.e. who have full realization; vartate, there is; brahma-nir-vanam, absorption in Brahman, Liberation; abhitah, either way, whether living or dead. Immediate Liberation of the monks who are steadfast in full realization has been stated.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.26॥
+॥5.26॥ तथा जो काम और क्रोध इन दोनों दोषोंसे रहित हो चुके हैं जिन्होंने अन्तःकरणको अपने वशमें कर लिया है जिन्होंने आत्माको जान लिया है ऐसे आत्मज्ञानी सम्यग्दर्शी यती संन्यासियोंको दोनों ओरसे अर्थात् जीवित रहते हुए भी और मरनेके पश्चात् भी दोनों अवस्थाओंमें ब्रह्मनिर्वाण यानी मोक्ष प्राप्त रहता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.26॥ पूर्वं काम-क्रोधयोर् वेगः सोढव्यो दर्शितः संप्रति तावेव त्याज्यावित्याह **किंचेति।**
+॥5.26॥ पूर्वं काम-क्रोधयोर् वेगः सोढव्यो दर्शितः संप्रति तावेव त्याज्यावित्याह **किंचेति।** ननु दर्शित-विशेषणवतां मृतानाम् एव मोक्षो न तु जीवताम् इति चेन्नेत्याह **अभित इति।** अस्मद्-आदीनाम् अपि तर्हि प्रभूत-कामादि-प्रभाव-विधुराणां किम् इति मोक्षो न भवतीत्याशङ्क्य सम्यग्-दर्शन-वैशेष्याभावाद् इत्य् आह **विदितेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कामक्रोदम् इरण्डुम् नीङ्गिऩवरायुम्, वसम् सॆय्यप्पट्ट अन्दक्करणम् उडैयवरागवुम्, उळ्ळ ऎवर्गळुक्कु आत्मञाऩम् एऱ्प्पट्टदो अन्द सम्यक् तर्सियागिय सन्नियासिक्कु इरण्डु विदमागवुम् ऎऩ्ऱाल् जीवित्तुक् कॊण्डिरुक्कुम् पॊऴुदुम्, मरणत्तिऱ्कु पिऩ्ऩुम् इरण्डु अवस्तैगळिलुम् पिरह्म्म निर्वाणम् ऎऩ्ऱ मोक्षमाऩदु उण्डु।
 
 </details>
 
@@ -37,19 +43,19 @@ title = "26 कामक्रोधवियुक्तानां"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Immediate Liberation of the monks who are steadfast in full realization has been stated. And the Lord has said, and will say, at every stage that Karma-yoga, undertaken as a dedication to Brahman, to God, by surrendering all activities \[The activities of body, mind and organs\] to God, leads to Liberation through the stages of purification of the heart, attainment of Knowledge, and renunciation of all actions.
+And the Lord has said, and will say, at every stage that Karma-yoga, undertaken as a dedication to Brahman, to God, by surrendering all activities \[The activities of body, mind and organs\] to God, leads to Liberation through the stages of purification of the heart, attainment of Knowledge, and renunciation of all actions. Thereafter, now, with the idea, 'I shall speak elaborately of the yoga of meditation which is the proximate discipline for full realization,' the Lord gave instruction through some verses in the form of aphorisms:
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा जो काम और क्रोध इन दोनों दोषोंसे रहित हो चुके हैं जिन्होंने अन्तःकरणको अपने वशमें कर लिया है जिन्होंने आत्माको जान लिया है ऐसे आत्मज्ञानी सम्यग्दर्शी यती संन्यासियोंको दोनों ओरसे अर्थात् जीवित रहते हुए भी और मरनेके पश्चात् भी दोनों अवस्थाओंमें ब्रह्मनिर्वाण यानी मोक्ष प्राप्त रहता है। यथार्थ ज्ञानमें निष्ठावाले संन्यासियोंके लिये सद्यः ( तुरंत ही होनेवाली ) मुक्ति बतलायी गयी है तथा सब प्रकार ईश्वरार्पितभावसे पूर्ण ब्रह्म परमात्मामें सब कर्मोंका त्याग करके किया हुआ कर्मयोग भी अन्तःकरणकी शुद्धि ज्ञानप्राप्ति और सर्वकर्मसंन्यासके क्रमसे मोक्षदायक है यह बात भगवान्ने पदपदपर कही है और (आगे भी ) कहेंगे।
+यथार्थ ज्ञानमें निष्ठावाले संन्यासियोंके लिये सद्यः ( तुरंत ही होनेवाली ) मुक्ति बतलायी गयी है तथा सब प्रकार ईश्वरार्पितभावसे पूर्ण ब्रह्म परमात्मामें सब कर्मोंका त्याग करके किया हुआ कर्मयोग भी अन्तःकरणकी शुद्धि ज्ञानप्राप्ति और सर्वकर्मसंन्यासके क्रमसे मोक्षदायक है यह बात भगवान्ने पदपदपर कही है और (आगे भी ) कहेंगे।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-ननु दर्शित-विशेषणवतां मृतानाम् एव मोक्षो न तु जीवताम् इति चेन्नेत्याह **अभित इति।** अस्मद्-आदीनाम् अपि तर्हि प्रभूत-कामादि-प्रभाव-विधुराणां किम् इति मोक्षो न भवतीत्याशङ्क्य सम्यग्-दर्शन-वैशेष्याभावाद् इत्य् आह **विदितेति।**
+सम्यक् तर्सऩ निष्ट्टर्गळागिय सन्नियासिगळुक्कु सत्यो मुक्ति: (सत्यो मुक्ति ऎऩ्ऱाल् उडऩे मोक्षम्) कूऱप्पट्टदु। ईस्वरार्प्पण पावत्तिऩाल् पूर्ण पिरह्म्मागिय परमात्मा विऩिडत्तिल् ऎल्लाक् कर्मङ्गळैयुम् तियागम् सॆय्द कर्मयोगियुम् अन्दक् करण सुत्ति वायिलाग ञाऩत्तै अडैन्दु कर्म सन्नियास मूलमाग किरममाग मोक्षत्तै अडैगिऱाऩ् ऎऩ्ऱु अङ्गङ्गु पगवाऩ् कूऱियुळ्ळार्, मेलुम् कूऱप्पोगिऱार्।
 
 </details>
 
@@ -60,15 +66,15 @@ Immediate Liberation of the monks who are steadfast in full realization has been
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Thereafter, now, with the idea, 'I shall speak elaborately of the yoga of meditation which is the proximate discipline for full realization,' the Lord gave instruction through some verses in the form of aphorisms:
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 उक्ते ऽर्थे श्लोकाक्षराणामन्वयमाचष्टे **कामक्रोधेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदऩ् पिऱगु इप्पॊऴुदु सम्यक् तर्सऩत्तिऱ्कु अन्दरङ्ग सादऩमागिय तियाऩयोगत्तै विस्तारमाग कूऱुगिऱेऩ् ऎऩ्ऱुगूऱि अदैच् चुरुक्कमाग वरुम् स्लोगङ्गळिल् उबदेसिक्किऱार्।
 
 </details>
 

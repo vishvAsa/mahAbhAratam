@@ -12,19 +12,27 @@ title = "43 कामात्मानः स्वर्गपरा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.43 Partha, O son of Prtha; those devoid of one-pointed conviction, who pravadanti, utter; imam, this; yam puspitam vacam, flowery talk, which is going to be stated, which is beautiful like a tree in bloom, pleasant to hear, and appears to be (meaningful) sentences \[Sentences that can be called really meaningful are only those that reveal the self.-Tr.\]; who are they; they are avipascitah, people who are undiscerning, of poor intellect, i.e. non-discriminating; veda-vada-ratah, who remain engrossed in the utterances of the Vedas, in the Vedic sentences which reveal many panegyrics, fruits of action and their means; and vadinah, who declare, are apt tosay; iti, that; na anyat, nothing else \[God, Liberation, etc.\]; asti, exists, apart from the rites and duties conducive to such results as attainment of heaven etc. And they are kamatmanah, have their minds full of desires, i.e. they are swayed by desires, they are, by nature, full of desires; (and) svarga-parah, have heaven as the goal. Those who accept heaven (svarga) as the supreme (para) human goal, to whom heaven is the highest, are svarga-parah.
+2.43 Partha, O son of Prtha; those devoid of one-pointed conviction, who pravadanti, utter; imam, this; yam puspitam vacam, flowery talk, which is going to be stated, which is beautiful like a tree in bloom, pleasant to hear, and appears to be (meaningful) sentences \[Sentences that can be called really meaningful are only those that reveal the self.-Tr.\]; who are they; they are avipascitah, people who are undiscerning, of poor intellect, i.e. non-discriminating; veda-vada-ratah, who remain engrossed in the utterances of the Vedas, in the Vedic sentences which reveal many panegyrics, fruits of action and their means; and vadinah, who declare, are apt tosay; iti, that; na anyat, nothing else \[God, Liberation, etc.\]; asti, exists, apart from the rites and duties conducive to such results as attainment of heaven etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.43॥
+॥2.43॥ तथा वे  
+  
+कामात्माजिन्होंने भोगकामनाको ही अपना स्वभाव बना लिया है ऐसे भोगपरायण और स्वर्गको प्रधान माननेवाले यानी स्वर्ग ही जिनका परम पुरुषार्थ है ऐसे पुरुष जन्मरूप कर्मफलको देनेवाली ही बातें किया करते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥2.43॥ प्रकृतान् प्रवक्तॄन-विवेकिनो व्यवसायात्मक-बुद्धि-भाक्त्वासंभव-सिद्ध्य्-अर्थं विधान्तरेण विशिनष्टि **ते** **चेति।** तेषां संसार-परिवर्तन-परिदर्शनार्थं प्रस्तुतां वाचम् एव विशिनष्टि **जन्मेति।** ननु पुंसां काम-स्वभावत्वमयुक्तं चेतनस्येच्छावतस्तद्-आत्मत्वानुपपत्तेर् इति तत्राह **काम-परा इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कामात्मऩ: ऎऩ्ऱाल् कामस्वबावमुळ्ळवर्गळ्, कामबरर्गळ् (स्वर्गपरा: स्वर्गबरर्गळ्) ऎऩ्ऱाल् स्वर्क्कमे मेलाऩ पुरुषार्त्तम् ऎऩ्ऱुम् सुवर्क्कत्तैये पिरदाऩमाग निऩैप् पार्गळ्। (जन्मकर्मफलप्रदां जऩ्म कर्म पलप्रदाम्) ऎऩ्ऱाल् कर्मत्तिऩुडैय पलम् कर्मबलम् ऎऩप्पडुम्। कर्मबलमाऩदु जऩ्मम्। कर्मबल माऩ जऩ्मत्तैत् तरुवदाल् जऩ्मगर्मबलप्रदम् ऎऩप्पडुगिऱदु। अव्वियवसायिगळ् इन्द वार्त्तैगळैक् कूगिऱार्गळ् ऎऩ्ऱवार्त्तै मुऩ्बगुदियिलिरुन्दु तॊडर्गिऱदु।
 
 </details>
 
@@ -36,21 +44,19 @@ title = "43 कामात्मानः स्वर्गपरा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-They utter that speech ( this is supplied to construct the sentence ) which janma-karma-phala-pradam, promises birth as a result of rites and duties. The result (phala) of rites and duties (karma) is karma-phala. Birth (janma) itself is the karma-phala. That (speech) which promises this is janma-karma-phala-prada.
+And they are kamatmanah, have their minds full of desires, i.e. they are swayed by desires, they are, by nature, full of desires; (and) svarga-parah, have heaven as the goal. Those who accept heaven (svarga) as the supreme (para) human goal, to whom heaven is the highest, are svarga-parah. They utter that speech ( this is supplied to construct the sentence ) which janma-karma-phala-pradam, promises birth as a result of rites and duties.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा वे  
-  
-कामात्माजिन्होंने भोगकामनाको ही अपना स्वभाव बना लिया है ऐसे भोगपरायण और स्वर्गको प्रधान माननेवाले यानी स्वर्ग ही जिनका परम पुरुषार्थ है ऐसे पुरुष जन्मरूप कर्मफलको देनेवाली ही बातें किया करते हैं।
+कर्मके फलका नाम कर्मफल है जन्मरूप कर्मफल जन्मकर्मफल कहलाता है उसको देनेवाली वाणी जन्मकर्मफलप्रदा कही जाती है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्-परत्वं तत् तत्-फलार्थित्वेन तत् तद् उपायेषु कर्मस्वेव प्रवृत्ततया कर्म-संन्यास-पूर्वकाज् ज्ञानाद् बहिर्-मुखत्वम्। ननु कर्म-निष्ठानाम् अपि परम-पुरुषार्थापेक्षया मोक्षोपाये ज्ञाने भवत्याभिमुख्यम् इति नेत्याह **स्वर्गेति।**
+तत्-परत्वं तत् तत्-फलार्थित्वेन तत् तद् उपायेषु कर्मस्वेव प्रवृत्ततया कर्म-संन्यास-पूर्वकाज् ज्ञानाद् बहिर्-मुखत्वम्।
 
 </details>
 
@@ -62,13 +68,25 @@ They utter that speech ( this is supplied to construct the sentence ) which janm
 
 <details><summary>गम्भीरानन्दः</summary>
 
-(This speech) is kriya-visesa-bahulam, full of various special rites; bhoga-aisvarya-gatim-prati, for the attainment of enjoyment and affluence. Special (visesa) rites (kriya) are kriya-visesah. The speech that is full (bahula) of these, the speech by which that is full (bahula) of these, the speech by which these, viz objects such as heaven, animals and sons, are revealed plentifully, is kriya-visesa-bahula.
+The result (phala) of rites and duties (karma) is karma-phala. Birth (janma) itself is the karma-phala. That (speech) which promises this is janma-karma-phala-prada.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-कर्मके फलका नाम कर्मफल है जन्मरूप कर्मफल जन्मकर्मफल कहलाता है उसको देनेवाली वाणी जन्मकर्मफलप्रदा कही जाती है।
+ऐसी वाणी कहा करते हैं। इस प्रकार भोग और ऐश्वर्यकी प्राप्तिके लिये जो क्रियाओंके भेद हैं वे जिस वाणीमें बहुत हों अर्थात् स्वर्ग पशु पुत्र आदि अनेक पदार्थ जिस वाणीद्वारा अधिकतासे बतलाये जाते हों ऐसी बहुतसे क्रियाभेदोंको बतलानेवाली वाणीको बोलनेवाले वे मूढ़ बारंबार संसारचक्रमें भ्रमण करते हैं यह अभिप्राय है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु कर्म-निष्ठानाम् अपि परम-पुरुषार्थापेक्षया मोक्षोपाये ज्ञाने भवत्याभिमुख्यम् इति नेत्याह **स्वर्गेति।** तत्परत्वं तस्मिन्नेवासक्ततया तद् अतिरिक्त-पुरुषार्थ-राहित्य-निश्चयवत्त्वम्। उच्चावच-मध्यम-देह-प्रभेद-ग्रहणं जन्म-वाचो यथोक्त-फल-प्रदत्वमप्रामाणिकमित्याशङ्क्यानुष्ठान-द्वारा तद् उपपत्तिर् इत्य् आह **क्रियेति।** क्रियाणाम् अनुष्ठानानां यागदानादीनां विशेषा देश-कालाधिकारि-प्रयुक्ताः सप्ताहानेकाह-लक्षणास् ते खल्व् अस्यां वाचि प्राचुर्येण प्रतिभान्तीत्यर्थः। कथं यथोक्तायां वाचि क्रिया-विशेषाणां बाहुल्येनावस्थानमित्याशङ्क्य प्रकाश्यत्वेनेत्य् एतद् विशदयति **स्वर्गेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(क्रियाविशेषबहुलां किरियाविसे षबहुलाम्) ऎऩ्ऱाल् अनेग कर्म विसेषङ्गळ् सुवर्क्कम्, पसु, पुत्तिरऩ् मुदलिय अर्त्तङ्गळ् (पॊरुळ्गळ्) अन्द वाक्किऩाल् अदिगमाग पिरगासिक्कप्पडुगिऩ्ऱऩ। (अवर्गळ् अदैप् पऱ्ऱिये कूऱुगिऱार्गळ्) (भोगैश्वर्यगतिं प्रति पोगैच्वर्य कदिम् पिरिदि) ऎऩ्ऱाल् पोगत्तैयुम् ऐस्वर्यत्तैयुम् अडैदल्, पोग ऐस्वर् यत्तै अडैवदऱ्कु सादऩङ्गळुडऩ् कूडिय अनेग कर्मविसेषङ्गळै अनेग वार्त् तैगळाल् कूऱुगिऩ्ऱमूडर्गळ् संसार सक्करत्तिल् उऴण्डु कॊण् डिरुप्पार्गळ् ऎऩ्बदु अबिप्पिरायम्।
 
 </details>
 
@@ -80,19 +98,13 @@ They utter that speech ( this is supplied to construct the sentence ) which janm
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Bhoga, enjoyment, and aisvarya, affluence, are bhoga-aisvarya. Their attainment (gatih) is bhoga-aisvarya-gatih. (They utter a speech) that is full of the specialized rites, prati, meant for that (attainment).
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-ऐसी वाणी कहा करते हैं।
+(This speech) is kriya-visesa-bahulam, full of various special rites; bhoga-aisvarya-gatim-prati, for the attainment of enjoyment and affluence. Special (visesa) rites (kriya) are kriya-visesah. The speech that is full (bahula) of these, the speech by which that is full (bahula) of these, the speech by which these, viz objects such as heaven, animals and sons, are revealed plentifully, is kriya-visesa-bahula. Bhoga, enjoyment, and aisvarya, affluence, are bhoga-aisvarya. Their attainment (gatih) is bhoga-aisvarya-gatih. (They utter a speech) that is full of the specialized rites, prati, meant for that (attainment). The fools who utter that speech move in the cycle of transmigration.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्परत्वं तस्मिन्नेवासक्ततया तद् अतिरिक्त-पुरुषार्थ-राहित्य-निश्चयवत्त्वम्। उच्चावच-मध्यम-देह-प्रभेद-ग्रहणं जन्म-वाचो यथोक्त-फल-प्रदत्वमप्रामाणिकमित्याशङ्क्यानुष्ठान-द्वारा तद् उपपत्तिर् इत्य् आह **क्रियेति।** क्रियाणाम् अनुष्ठानानां यागदानादीनां विशेषा देश-कालाधिकारि-प्रयुक्ताः सप्ताहानेकाह-लक्षणास् ते खल्व् अस्यां वाचि प्राचुर्येण प्रतिभान्तीत्यर्थः। कथं यथोक्तायां वाचि क्रिया-विशेषाणां बाहुल्येनावस्थानमित्याशङ्क्य प्रकाश्यत्वेनेत्य् एतद् विशदयति **स्वर्गेति।** तथापि तेषां मोक्षोपायत्वोपपत्तेस् तन्-निष्ठानां मोक्षाभिमुख्यं भविष्यति नेत्य् आह **भोगेति।** यथोक्तां वाचम् अभिवदतां पर्यवसानं दर्शयति **तद् बहुलाम् इति।  
+तथापि तेषां मोक्षोपायत्वोपपत्तेस् तन्-निष्ठानां मोक्षाभिमुख्यं भविष्यति नेत्य् आह **भोगेति।** यथोक्तां वाचम् अभिवदतां पर्यवसानं दर्शयति **तद् बहुलाम् इति।  
 **
 
 </details>
@@ -106,13 +118,7 @@ Bhoga, enjoyment, and aisvarya, affluence, are bhoga-aisvarya. Their attainment 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The fools who utter that speech move in the cycle of transmigration. This is the idea.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-इस प्रकार भोग और ऐश्वर्यकी प्राप्तिके लिये जो क्रियाओंके भेद हैं वे जिस वाणीमें बहुत हों अर्थात् स्वर्ग पशु पुत्र आदि अनेक पदार्थ जिस वाणीद्वारा अधिकतासे बतलाये जाते हों ऐसी बहुतसे क्रियाभेदोंको बतलानेवाली वाणीको बोलनेवाले वे मूढ़ बारंबार संसारचक्रमें भ्रमण करते हैं यह अभिप्राय है।
+This is the idea.
 
 </details>
 

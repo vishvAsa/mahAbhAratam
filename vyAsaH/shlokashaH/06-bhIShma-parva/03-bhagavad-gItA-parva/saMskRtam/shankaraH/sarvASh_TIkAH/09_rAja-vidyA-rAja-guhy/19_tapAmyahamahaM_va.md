@@ -11,19 +11,25 @@ title = "19 तपाम्यहमहं वर्षम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.19 O Arjuna, aham, I, in the form of the sun; tapami, give heat through some intense rays.
+9.19 O Arjuna, aham, I, in the form of the sun; tapami, give heat through some intense rays. Through some rays utsrjami, I pour down; varsam, rain.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.19॥
+॥9.19॥ तथा --, मैं ही सूर्य होकर अपनी कुछ प्रखर रश्मियोंसे सबको तपाता हूँ और कुछ किरणोंसे वर्षा करता हूँ तथा वर्षा कर चुकनेपर फिर कुछ रश्मियोंद्वारा आठ महीनेतक जलका शोषण करता रहता हूँ और वर्षाकाल आनेपर फिर बरसा देता हूँ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥9.19॥ इतश् च सर्वात्मत्वे भगवतो न विवदितव्यमित्याह -- **किञ्चेति।**आदित्याज् जायते वृष्टिः इति स्मृतिम् अवष्टभ्य व्याचष्टे -- **कैश्चिदिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नाऩ् सूरियऩाग इरुन्दुगॊण्डु सिल कडुमैयाऩ किरणङ्गळाल् वॆप्पत्तै उण्डाक्कुगिऱेऩ्। नाऩ् सिल किरणङ्गळाल् मऴै पॊऴियच् चॆय्गिऱेऩ्। मऱुबडियुम् ऎट्टु मादङ्गळ् निऱुत्ति पिऩ् मऴै कालत्तिल् मऴैयै पॊऴिविक्किऱेऩ्।
 
 </details>
 
@@ -37,13 +43,7 @@ title = "19 तपाम्यहमहं वर्षम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Through some rays utsrjami, I pour down; varsam, rain. Having poured down, again nigrhnami, I withdraw it through some rays-for eight months.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-तथा --, मैं ही सूर्य होकर अपनी कुछ प्रखर रश्मियोंसे सबको तपाता हूँ और कुछ किरणोंसे वर्षा करता हूँ तथा वर्षा कर चुकनेपर फिर कुछ रश्मियोंद्वारा आठ महीनेतक जलका शोषण करता रहता हूँ और वर्षाकाल आनेपर फिर बरसा देता हूँ।
+Having poured down, again nigrhnami, I withdraw it through some rays-for eight months. Again I pour it down in the rainy season. I am eva ca, verily; the amrtam, nectar of the gods; and mrtyuh, death of the mortals.
 
 </details>
 
@@ -63,7 +63,7 @@ Through some rays utsrjami, I pour down; varsam, rain. Having poured down, again
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Again I pour it down in the rainy season. I am eva ca, verily; the amrtam, nectar of the gods; and mrtyuh, death of the mortals. I Myself am sat, existence-the effect which has come into bneing in relation to its cause; and its opposite, asat, nonexistence. \[Nonexistence: the cause which has not become manifest as the effect possessing name and form, It cannot be admitted that the effect has absolute existence, for the Upanisad says, 'All transformation has speech as it basis, and it is name only' (Ch.6. 1. 4). Nor can it be said that the cause has absolute non-existence, for there is the text,'…by what logic can the existent come verily out of nonexistence; But surely,…all this was Existence, one without a second' (op. cit. 6.2.2).\] It is not that the Lord is Himself absolutely nonexistence; nor are effect and cause (absolutely) existence and nonexistent (respectively).
+I Myself am sat, existence-the effect which has come into bneing in relation to its cause; and its opposite, asat, nonexistence. \[Nonexistence: the cause which has not become manifest as the effect possessing name and form, It cannot be admitted that the effect has absolute existence, for the Upanisad says, 'All transformation has speech as it basis, and it is name only' (Ch.6. 1. 4). Nor can it be said that the cause has absolute non-existence, for there is the text,'…by what logic can the existent come verily out of nonexistence; But surely,…all this was Existence, one without a second' (op. cit. 6.2.2).\] It is not that the Lord is Himself absolutely nonexistence; nor are effect and cause (absolutely) existence and nonexistent (respectively).
 
 </details>
 
@@ -76,7 +76,15 @@ Again I pour it down in the rainy season. I am eva ca, verily; the amrtam, necta
 <details><summary>आनन्दगिरिः</summary>
 
 यस्य कारणस्य संबन्धित्वेन,यत्-कार्यम् अभिषज्यते तद् इह सदित्युच्यते; कारण-संबन्धेनानभिव्यक्तं कारणम् एव  
-अनभिव्यक्त-नामरूपम् असद् इति व्यवह्रियते तद् एतद् आह -- **सद् इति।** शून्य-वादं व्युदस्यति -- **न पुनर् इति।** भगवतो ऽत्यन्तासत्त्वे कार्य-कारण-कल्पना निरधिष्ठाना न तिष्ठतीत्यर्थः।
+अनभिव्यक्त-नामरूपम् असद् इति व्यवह्रियते तद् एतद् आह -- **सद् इति।** शून्य-वादं व्युदस्यति -- **न पुनर् इति।** भगवतो ऽत्यन्तासत्त्वे कार्य-कारण-कल्पना निरधिष्ठाना न तिष्ठतीत्यर्थः। तर्हि यथाश्रुतं कार्यस्य सत्त्वं कारणस्य चासत्त्वमास्थेयमित्याशङ्क्य वाशब्देन निषेधति -- **कार्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे अर्जुऩ! तेवर्गळदु मरणमऱ्ऱदऩ्मैयागवुम् मऩिदर्गळिऩ् मरणत्तऩ्मैयागवुम् नाऩ् इरुक्किऱेऩ्। ऎदऩदु सम्बन्दत्तिऩाल् इरुक्किऱदो (वॆळिप्पडुगिऱदो) अदु सत्। अदऱ्कु विबरीदमाऩदु (नेर् ऎदिर्मऱैयाऩदु) असत्। अन्द सत्तागवुम्, असत्तागवुम् इरुक्किऱेऩ्।
+
+मेलुम् पगवाऩ् मुऱ्ऱिलुम् असत्ताग आगमाट्टार्। कारियम्- सत् ऎऩ्ऱुम्, कारणम् असत् ऎऩ्ऱुम् कारणमागिय परम्बॊरुळ् अऱि यवेण्डुम्। (सत् ऎऩ्ऱाल् नामरूबम् वॆळिप्पट्टदु-व्यक्तम्) असत् ऎऩ्ऱाल् वॆळिप्पडाददु-अव्यक्तम्)
 
 </details>
 
@@ -85,19 +93,6 @@ Again I pour it down in the rainy season. I am eva ca, verily; the amrtam, necta
   
 ये पूर्वोक्तैः निवृत्ति-प्रकारैः एकत्व-पृथक्त्वादि-विज्ञानैः यज्ञैः मां पूजयन्तः उपासते  
 ज्ञान-विदः; ते यथाविज्ञानं माम् एव प्राप्नुवन्ति।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आनन्दगिरिः</summary>
-
-तर्हि यथाश्रुतं कार्यस्य सत्त्वं कारणस्य चासत्त्वमास्थेयमित्याशङ्क्य वाशब्देन निषेधति -- **कार्येति।**
-
-</details>
-
-</details>
-
-  
-ये पुनः अज्ञाः काम-कामाः --,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -116,6 +111,25 @@ Those men of Knowledge who meditate of Me while worshpping Me according to the r
 <details><summary>आनन्दगिरिः</summary>
 
 नहि कार्यस्यात्यन्तिकं सत्त्वं वाचारम्भण-श्रुतेर्नापीतरस्यात्यन्तिकमसत्त्वं-कुतस् तु खलु इत्यादि-श्रुतेर् इत्यर्थः। उक्तैर् ज्ञान-यज्ञैर् भगवद्-अभिनिविष्ट-बुद्धीनां किं फलमित्य् आशङ्क्यह सद्यो वा क्रमेण वा मुक्तिर् इत्य् आह -- **य इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळ् मुऩ्बु कूऱिय किरमत्तै अऩुसरित्तु एगत्तुवम् (ऒऩ्ऱु ऎऩ्ऩुम् तऩ्मै) पिरुदक्तुवम् (वेऱु ऎऩ्ऱदऩ्मै) मुदलिय ञाऩत् तुडऩ् कूडिय यक्ञत्तिऩाल् पूजै सॆय्गिऱार्गळो अवर्गळ् ऎऩ्ऩै उबासऩै सॆय्गिऱार्गळ्। ञाऩत्तै अऱिन्दवर्गळ्, अवर्गळिऩ् विक्ञाऩम् ऎव्वाऱु उळ्ळदो अदऱ्केऱ्प ऎऩ् ऩैये अडैगिऱार्गळ्।
+
+</details>
+
+</details>
+
+  
+ये पुनः अज्ञाः काम-कामाः --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎन्द अक्ञाऩिगळ् काम विषयङ्गळिल् आसै उळ्ळ वर्गळाय् इरुक्किऱार्गळो-
 
 </details>
 

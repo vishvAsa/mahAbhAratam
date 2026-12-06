@@ -10,7 +10,7 @@ title = "26 अश्वत्थः सर्ववृक्षाणाम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.26 Sarva-vrksanam, among all trees, (I am) the Asvatta; and Narada devarsinam, among the divine sages-those who were gods and became sages by virtue of visualizing Vedic mantras; among them I am Narada. Gandharvanam, among the gandharvas, I am the gandharva called Citraratha.
+10.26 Sarva-vrksanam, among all trees, (I am) the Asvatta; and Narada devarsinam, among the divine sages-those who were gods and became sages by virtue of visualizing Vedic mantras; among them I am Narada.
 
 </details>
 
@@ -26,6 +26,12 @@ title = "26 अश्वत्थः सर्ववृक्षाणाम्"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्लामरङ्गळुळ्ळुम् अच्वत्तमागवुम्, तेवरिषिगळुळ् नार तरागवुम्, कन्दर्वर्गळुळ् सित्ररदऩागवुम्, पिऱक्कुम्बॊऴुदे तर्मम्, ञाऩम्, वैराक्कियम् ऐच्वर्यम् इवैगळै अदिगमाग पॆऱ्ऱवर्गळुळ् कबिल मुऩियाग इरुक्किऱेऩ्।
+
+</details>
+
 </details>
 
   
@@ -36,7 +42,7 @@ title = "26 अश्वत्थः सर्ववृक्षाणाम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Siddhanam, among the perfected ones, among those who, from their very birth, were endowed with an abundance of the wealth of virtue, knowledge and renunciation; (I am) munih, the sage Kapila.
+Gandharvanam, among the gandharvas, I am the gandharva called Citraratha. Siddhanam, among the perfected ones, among those who, from their very birth, were endowed with an abundance of the wealth of virtue, knowledge and renunciation; (I am) munih, the sage Kapila.
 
 </details>
 

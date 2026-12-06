@@ -12,19 +12,27 @@ title = "35 एतच्छ्रुत्वा वचनम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.35 Srutva, hearing; etat, this, aforesaid; vacanam, utterance; kesavasya, of Kesava; Kiriti, krtanjalih, with joined palms; and vepamanah, trembling; nama-skrtva, prostrating himself; aha, said; bhuyah eva, again; krsnam, to Krsna; sa-gadgadam, with a faltering voice-. A person's throat becomes choked with phlegm and his eyes full of tears when, on being struck with fear, he is overcome by sorrow, and when, on being overwhelmed with affection, he is filled with joy.
+11.35 Srutva, hearing; etat, this, aforesaid; vacanam, utterance; kesavasya, of Kesava; Kiriti, krtanjalih, with joined palms; and vepamanah, trembling; nama-skrtva, prostrating himself; aha, said; bhuyah eva, again; krsnam, to Krsna; sa-gadgadam, with a faltering voice-. A person's throat becomes choked with phlegm and his eyes full of tears when, on being struck with fear, he is overcome by sorrow, and when, on being overwhelmed with affection, he is filled with joy. The indistinctness and feleness of sound in speech that follows as a result is what is called faltering (gadgada). A speech that is accompanied with (saha) this is sa-gadgadam.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.35॥ संजय बोला -- केशवके इनउपर्युक्त वचनोंको सुनकर अर्जुन काँपता हुआ हाथ जोड़कर नमस्कार करके फिर श्रीकृष्णसे इस प्रकार गद्गद वाणीसे बोला। जब दुःख प्राप्त होनेके कारण भयभीत पुरुषके और हर्षोत्पत्तिके कारण स्नेहयुक्त पुरुषके नेत्र आँसुओंसे परिपूर्ण हो जाते हैं और कण्ठ कफसे रुक जाता है; उस समय जो वाणीमें अपटुता और शब्दमें मन्दता हो जाती है; उसका नाम गद्गद है; जो उससे युक्थ थे ऐसे सगद्गद वचन बोला।
+॥11.35॥ संजय बोला -- केशवके इनउपर्युक्त वचनोंको सुनकर अर्जुन काँपता हुआ हाथ जोड़कर नमस्कार करके फिर श्रीकृष्णसे इस प्रकार गद्गद वाणीसे बोला। जब दुःख प्राप्त होनेके कारण भयभीत पुरुषके और हर्षोत्पत्तिके कारण स्नेहयुक्त पुरुषके नेत्र आँसुओंसे परिपूर्ण हो जाते हैं और कण्ठ कफसे रुक जाता है; उस समय जो वाणीमें अपटुता और शब्दमें मन्दता हो जाती है; उसका नाम गद्गद है; जो उससे युक्थ थे ऐसे सगद्गद वचन बोला। यहाँ सगद्गद शब्द बोलनारूप क्रियाका विशेषण है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.35॥
+॥11.35॥ पराजय-भयात् करिष्यति सन्धिम् इति बुद्ध्या संजयो राज्ञे वृत्तान्तमुक्तवानित्याह -- **संजय इति।** पूर्वोक्त-वचनं कालो ऽस्मीत्यादि।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+केसवऩुडैय मुऩ्बु कूऱप्पट्ट इन्द वसऩत्तैक् केट्टु क्री टत्तै अणिन्द अर्जुऩऩ् नडुङ्गिऩवऩाय् कैगूप्पि वणङ्गि मऱुबडियुम् किरुष्णरैप् पार्त्तु विक्कित्तु विक्कित्तु पेसलाऩाऩ्।
+
+पयत्तुडऩ् कूडिऩवऩुम् तुक्कत्तिऩाल् ताक्कप्पट्टालुम्, सिनेहत्तिऩाल् सन्दोषम् उण्डावदालुम् कण्गळिल् कण्णीर् निरम्बि तॊण्डैयिल् कबम् अडैप्पदाल् कुरल् मन्दप्पडुम्। अन्द मन्दक् कुरलुडऩ् पेसुवदु सगत्कदम् (विक्कित्तु विक्कित्तु पेसुवदु) ऎऩप्पडुम्। पयत्तिऩाल् वियाबिक्कप्पट्ट मऩदिऩऩाय् मऱुबडियुम् मऱुबडियुम् वणङ्गिप् पेसलाऩाऩ्। (आह--आह) ऎऩ्बदु पेसुद लॆऩ्ऩुम् विऩैक्कु विसेषणम् ऎऩ्ग। (वणङ्गि ऎऩ्बदऩोडु सम्बन्दम्)
 
 </details>
 
@@ -38,13 +46,13 @@ title = "35 एतच्छ्रुत्वा वचनम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The indistinctness and feleness of sound in speech that follows as a result is what is called faltering (gadgada). A speech that is accompanied with (saha) this is sa-gadgadam. It is used adverbially to the act of utterance. Pranamya, bowing down with humility; bhita-bhitah, overcome by fits of fear, with his mind struck again and again with fear-this is to be connected with the remote word aha (said).
+It is used adverbially to the act of utterance. Pranamya, bowing down with humility; bhita-bhitah, overcome by fits of fear, with his mind struck again and again with fear-this is to be connected with the remote word aha (said).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यहाँ सगद्गद शब्द बोलनारूप क्रियाका विशेषण है।
+इस प्रकार भयभीतभयसे बारंबार विह्वलचित्त हुआ प्रणाम करके अत्यन्त नम्र होकर बोला।
 
 </details>
 
@@ -65,13 +73,19 @@ At this juncture the words of Sanjaya have a purpose in view. How; It is thus: T
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इस प्रकार भयभीतभयसे बारंबार विह्वलचित्त हुआ प्रणाम करके अत्यन्त नम्र होकर बोला। यहाँपर संजयके वचन इस गूढ़ अभिप्रायसे भरे हुए हैं कि द्रोणादि चार अजेय शूरवीरोंका अर्जुनके द्वारा नाश हो जानेपर आश्रयरहित दुर्योधन तो मरा हुआ ही है; ऐसा मानकर विजयसे निराश हुआ धृतराष्ट्र सन्धि कर लेगा और उससे दोनों पक्षवालोंकी शान्ति हो जायगी।
+यहाँपर संजयके वचन इस गूढ़ अभिप्रायसे भरे हुए हैं कि द्रोणादि चार अजेय शूरवीरोंका अर्जुनके द्वारा नाश हो जानेपर आश्रयरहित दुर्योधन तो मरा हुआ ही है; ऐसा मानकर विजयसे निराश हुआ धृतराष्ट्र सन्धि कर लेगा और उससे दोनों पक्षवालोंकी शान्ति हो जायगी।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-पराजय-भयात् करिष्यति सन्धिम् इति बुद्ध्या संजयो राज्ञे वृत्तान्तमुक्तवानित्याह -- **संजय इति।** पूर्वोक्त-वचनं कालो ऽस्मीत्यादि। विश्वरूप-दर्शन-दशायाम् अर्जुनस्य भगवता संवाद-वचनं किम् इति संजयो राज्ञे व्यजिज्ञपद् इत्य् आशङ्क्य तद् उक्तेस् तात्पर्यम् आह -- **अत्रेति।** तमेवाभिप्रायं प्रश्नद्वारा विशदयति -- **कथम् इत्यादिना।**
+विश्वरूप-दर्शन-दशायाम् अर्जुनस्य भगवता संवाद-वचनं किम् इति संजयो राज्ञे व्यजिज्ञपद् इत्य् आशङ्क्य तद् उक्तेस् तात्पर्यम् आह -- **अत्रेति।** तमेवाभिप्रायं प्रश्नद्वारा विशदयति -- **कथम् इत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द समयत्तिल् सञ्जयऩुडैय कूऱ्ऱिल् उळ्गरुत्तु उळ्ळदु। ऎव्वाऱॆऩिल्, तुरोणर् मुदलिय नाल्वरैयुम् अर्जुऩऩाल् मरणम् एऱ्पट्टु तोल्वि अडैन्ददाल् तुरियोदऩऩ् आसिरयमऱ्ऱु कॊल्लप्पडुवाऩ् ऎऩ्ऱु तिरुदराष्ट्रऩ् वॆऱ्ऱि अडैवदिल् आसैयऱ्ऱु समादाऩम् सॆय्दुगॊळ्वाऩ्। अदऩाल् इरुबक्कत्ता रुक्कुम् सान्दि एऱ्पडुम् ऎऩ्ऱु। आऩाल् विदिवसत्ताल् तिरुदराष्ट् रऩ् अदऩैयुम् केट्कविल्लै।
 
 </details>
 
@@ -90,7 +104,7 @@ From that will follow peace on either side. Under the influence of fate, Dhrtara
 
 <details><summary>हरिकृष्णदासः</summary>
 
-परंतु भावीके वशमें होकर धृतराष्ट्रने ऐसे वचन भी नहीं सुने।  
+परंतु भावीके वशमें होकर धृतराष्ट्रने ऐसे वचन भी नहीं सुने।   
   
 ,
 
@@ -99,6 +113,12 @@ From that will follow peace on either side. Under the influence of fate, Dhrtara
 <details><summary>आनन्दगिरिः</summary>
 
 तर्हि संजय-वचनं श्रुत्वा किम् इति राजा संधिं न कारयामासेति तत्राह -- **तद् अपीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अर्जुऩऩ् पे४लाऩाऩ्।
 
 </details>
 

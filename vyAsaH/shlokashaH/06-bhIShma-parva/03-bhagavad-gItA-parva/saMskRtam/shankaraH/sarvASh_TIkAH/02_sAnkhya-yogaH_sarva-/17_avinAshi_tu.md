@@ -9,12 +9,6 @@ title = "17 अविनाशि तु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-2.17 Tu, but this word is used for distinguishing (reality) from unreality; tat viddhi, know That; to be avinasi, indestructible, by nature not subject to destruction; what; (that) yena, by which, by which Brahman called Reality; sarvam, all; idam, this, the Universe together with space; is tatam, pervaded, as pot etc. are pervaded by space.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥2.17॥ तो जो निस्सन्देह सत् है और सदैव रहता है वह क्या है इसपर कहा जाता है  
@@ -29,6 +23,12 @@ title = "17 अविनाशि तु"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अविनासि ऎऩ्ऱाल् नष्ट्टम् अडैवदऱ्कु योक्कियदै अऱ्ऱदु ऎऩ्ऱु पॊरुळ् तु ऎऩ्ऱसप्तमाऩदु असत्तैक्काट्टिलुम् सत्तिऱ्कु विसेषणत्तैक्काट्टुम् पॊरुट्टागुम्।
+
+</details>
+
 </details>
 
   
@@ -37,9 +37,27 @@ title = "17 अविनाशि तु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+2.17 Tu, but this word is used for distinguishing (reality) from unreality; tat viddhi, know That; to be avinasi, indestructible, by nature not subject to destruction; what; (that) yena, by which, by which Brahman called Reality; sarvam, all; idam, this, the Universe together with space; is tatam, pervaded, as pot etc. are pervaded by space.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 उसको तू ( अविनाशी ) जान समझ किसको जिस सत् शब्दवाच्य ब्रह्मसे यह आकाशसहित सम्पूर्ण विश्व आकाशसे घटादिके सदृश व्याप्त है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्मातिरिक्तानां विशेषाणां कार्यत्वाङ्गीकारात् प्रलयावस्थायामनवस्थानाद् आत्मनस् तु सामान्यात्मनो धर्मित्वाद् उक्त-दोषाद् द्वितीये तु स्वरूपस्य व्यावृत्तत्वे कल्पितत्वाद् विनाशित्वमनुवृत्तत्वे तस्यैव सामान्यतया प्राग्-उक्त-दोषानुषक्तिरिति मन्वानश् चोदयति **किं** **पुनर् इति।** सामान्य-विशेष-भाव-शून्यम् अखण्डैक-रसं सद् एवेत्यादि-श्रुति-प्रमितं सर्व-विक्रिया-रहितं वस्तु प्रकृतं सद्विवक्षितमित्य् उत्तरम् आह **उच्यत इति।** आत्मनः सद्-आत्मनो विनाश-राहित्य-विज्ञाने सर्व-जगद्-व्यापकत्वं हेतुम् आह **येनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदै अऱि ऎदै ऎऩिल् आगासत्ताल् इन्द कडादिगळ् विया पिक्कप्पट्टदु पोल् अन्द सत् ऎऩप्पडुम् प्रह्मत्तिऩाल् आगासमुम् इन्द ऎल्ला जगत्तुम् वियाबिक्कप्पट्टदु।
 
 </details>
 
@@ -53,15 +71,29 @@ title = "17 अविनाशि तु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Na kascit, none; arhati, can; kartum, bring about; vinasam, the destruction, disappearance, nonexistence; asya, of this avyayasya, of the Immutable, that which does not undergo growth and depletion.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-इस अव्ययका अर्थात् जिसका व्यय नहीं होता जो घटताबढ़ता नहीं उसे अव्यय कहते हैं उसका विनाशअभाव ( करनेके लिये कोई भी समर्थ नहीं है )। क्योंकि यह सत् नामक ब्रह्म अवयवरहित होनेके कारण देहादिकी तरह अपने स्वरूपसे नष्ट नहीं होता अर्थात् इसका व्यय नहीं होता।
+इस अव्ययका अर्थात् जिसका व्यय नहीं होता जो घटताबढ़ता नहीं उसे अव्यय कहते हैं उसका विनाशअभाव ( करनेके लिये कोई भी समर्थ नहीं है )।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-आत्मातिरिक्तानां विशेषाणां कार्यत्वाङ्गीकारात् प्रलयावस्थायामनवस्थानाद् आत्मनस् तु सामान्यात्मनो धर्मित्वाद् उक्त-दोषाद् द्वितीये तु स्वरूपस्य व्यावृत्तत्वे कल्पितत्वाद् विनाशित्वमनुवृत्तत्वे तस्यैव सामान्यतया प्राग्-उक्त-दोषानुषक्तिरिति मन्वानश् चोदयति **किं** **पुनर् इति।** सामान्य-विशेष-भाव-शून्यम् अखण्डैक-रसं सद् एवेत्यादि-श्रुति-प्रमितं सर्व-विक्रिया-रहितं वस्तु प्रकृतं सद्विवक्षितमित्य् उत्तरम् आह **उच्यत इति।** आत्मनः सद्-आत्मनो विनाश-राहित्य-विज्ञाने सर्व-जगद्-व्यापकत्वं हेतुम् आह **येनेति।** आत्मनो विनाशाभावे युक्तिमाह **विनाशम् इति।** आत्मनो विनाशम् इच्छता स्वतो वा परतो वा नाशस्तस्येष्यते। नाद्य इत्य् आह **अविनाशीति।** देहादिद्वैतमसदुच्यते ततः सतो विशेषणं स्वतो नाश-राहित्यम्। तस्य द्योतको निपात इत्य् आह **तुशब्द इति।** आकाङ्क्षापूर्वकं विशेष्यं दर्शयति **किम् इत्य्-आदिना।** विमतमविनाशि व्यापकत्वाद् आकाशवत् नहि प्रमितमेवोदाहरणं किंतु प्रसिद्धम् अपीति भावः। न द्वितीय इत्य् आह **विनाशम् इति।** न खल्वस्य विनाशं कर्तुं कश्चिद् अर्हतीति संबन्धः। विनाशस्य सावशेषत्व-निरवशेषत्वाभ्यां द्वैराश्यमाश्रित्य व्याकरोति **अदर्शनम् इति।** न कश्चिद् अस्याभावं कर्तुं शक्नोतीत्यत्र हेतुम् आह **अव्ययस्येति।** ब्रह्म हि स्वरूपेण व्येति स्व-संबन्धिना वेति विकल्प्याद्यं दूषयति **नैतदिति।** नहि निरवयवस्य स्वावय-वापचय-रूप-व्ययः संभवतीत्यत्र वैधर्म्य-दृष्टान्तम् आह **देहादिवदिति।** द्वितीयं निरस्यति **नापीति।** तद् एव व्यतिरेक-दृष्टान्तेन स्पष्टयति  **यथेति।** द्वि-विधे ऽपि व्ययायोगे फलितम् आह **अत इति।** किञ्च ब्रह्म परतो न नश्यत्य्-आत्मत्वाद्धटवद् इत्य् आह **न कश्चिद् इति।**
+आत्मनो विनाशाभावे युक्तिमाह **विनाशम् इति।** आत्मनो विनाशम् इच्छता स्वतो वा परतो वा नाशस्तस्येष्यते। नाद्य इत्य् आह **अविनाशीति।** देहादिद्वैतमसदुच्यते ततः सतो विशेषणं स्वतो नाश-राहित्यम्। तस्य द्योतको निपात इत्य् आह **तुशब्द इति।** आकाङ्क्षापूर्वकं विशेष्यं दर्शयति **किम् इत्य्-आदिना।** विमतमविनाशि व्यापकत्वाद् आकाशवत् नहि प्रमितमेवोदाहरणं किंतु प्रसिद्धम् अपीति भावः। न द्वितीय इत्य् आह **विनाशम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्ययम् ऎऩ्ऱाल् व्ययम् (माऱुबाडु) अडैयादु (ऎऩ्ऱु पॊरुळ्) अदऱ्कु वळर्दलो कुऱैदलो अडैयादु अदऩाल् अव्ययम्। अन्द अव्ययत्तिऱ्कु विनासमो अल्लदु अबावमो एऱ्पडादु।
+
+इन्द सत् ऎऩप्पडुम् पिरह्ममाऩदु निरवयवमाय् इरुप्पदाल् तऩ्ऩुडैय निलैयिलिरुन्दु तेहादिगळैप् पोल् नऴुवादु।
 
 </details>
 
@@ -77,13 +109,27 @@ title = "17 अविनाशि तु"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Na kascit, none; arhati, can; kartum, bring about; vinasam, the destruction, disappearance, nonexistence; asya, of this avyayasya, of the Immutable, that which does not undergo growth and depletion. By Its very nature this Brahman called Reality does not suffer mutation, because, unlike bodies etc., It has no limbs; nor (does It suffer mutation) by (loss of something) belonging to It, because It has nothing that is Its own. Brahman surely does not suffer loss like Devadatta suffering from loss of wealth. Therefore no one can bring about the destruction of this immutable Brahman. No one, not even God Himself, can destroy his own Self, because the Self is Brahman. Besides, action with regard to one's Self is self-contradictory.
+By Its very nature this Brahman called Reality does not suffer mutation, because, unlike bodies etc., It has no limbs; nor (does It suffer mutation) by (loss of something) belonging to It, because It has nothing that is Its own. Brahman surely does not suffer loss like Devadatta suffering from loss of wealth. Therefore no one can bring about the destruction of this immutable Brahman. No one, not even God Himself, can destroy his own Self, because the Self is Brahman.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा इसका कोई निजी पदार्थ नहीं होनेके कारण निजी पदार्थोंके नाशसे भी इसका नाश नहीं होता जैसे देवदत्त अपने धनकी हानिसे हानिवाला होता है ऐसे ब्रह्म नहीं होता। इसलिये कहते हैं कि इस अविनाशी ब्रह्मका विनाश करनेके लिये कोई भी समर्थ नहीं है।
+क्योंकि यह सत् नामक ब्रह्म अवयवरहित होनेके कारण देहादिकी तरह अपने स्वरूपसे नष्ट नहीं होता अर्थात् इसका व्यय नहीं होता। तथा इसका कोई निजी पदार्थ नहीं होनेके कारण निजी पदार्थोंके नाशसे भी इसका नाश नहीं होता जैसे देवदत्त अपने धनकी हानिसे हानिवाला होता है ऐसे ब्रह्म नहीं होता। इसलिये कहते हैं कि इस अविनाशी ब्रह्मका विनाश करनेके लिये कोई भी समर्थ नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न खल्वस्य विनाशं कर्तुं कश्चिद् अर्हतीति संबन्धः। विनाशस्य सावशेषत्व-निरवशेषत्वाभ्यां द्वैराश्यमाश्रित्य व्याकरोति **अदर्शनम् इति।** न कश्चिद् अस्याभावं कर्तुं शक्नोतीत्यत्र हेतुम् आह **अव्ययस्येति।** ब्रह्म हि स्वरूपेण व्येति स्व-संबन्धिना वेति विकल्प्याद्यं दूषयति **नैतदिति।** नहि निरवयवस्य स्वावय-वापचय-रूप-व्ययः संभवतीत्यत्र वैधर्म्य-दृष्टान्तम् आह **देहादिवदिति।** द्वितीयं निरस्यति **नापीति।** तद् एव व्यतिरेक-दृष्टान्तेन स्पष्टयति  **यथेति।** द्वि-विधे ऽपि व्ययायोगे फलितम् आह **अत इति।** किञ्च ब्रह्म परतो न नश्यत्य्-आत्मत्वाद्धटवद् इत्य् आह **न कश्चिद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तऩ्ऩैच् चेर्न्ददिऩ् मऱैवालुम् एऩॆऩिल् तऩ्ऩुडैयदु ऎऩ्ऱु ऒऩ्ऱु इल्लाददाल्, ऎव्वाऱॆऩिल् तेवदत्तऩाऩवऩ् पणनष्टत्तिऩाल् अवऩ् नष्टम् अडैवदु पोल पिरह्म् ममाऩदु माऱुबडुवदिल्लै (नष्टमडैवदिल्लै)
+
+आगैयाल् अव्ययमाऩ पिरह्म्मत्तै विनासम् सॆय्वदऱ्कु ऒरुवरालुम् मुडियादु। कडवुळाग इरुन्दालुम्
 
 </details>
 
@@ -97,7 +143,7 @@ Na kascit, none; arhati, can; kartum, bring about; vinasam, the destruction, dis
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Which, again, is that 'unreal' that is said to change its own nature; This is being answered:
+Besides, action with regard to one's Self is self-contradictory. Which, again, is that 'unreal' that is said to change its own nature; This is being answered:
 
 </details>
 
@@ -110,6 +156,14 @@ Which, again, is that 'unreal' that is said to change its own nature; This is be
 <details><summary>आनन्दगिरिः</summary>
 
 आत्मत्वहेतोरसिद्धिमुद्धरति **आत्मा हीति।** तादात्म्य-श्रुतिर् अत्र हीति हेतू क्रियते। अस्तु तर्हि स्वयम् एव ब्रह्मात्मनो नाशकमुद्बन्धनादि-दर्शनान्नेत्याह **स्वात्मनीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्मादाऩल्लवा प्रह्मम् तऩ्ऩिडम् तऩक्कु किरियै एऱ्पडादु।
+
+ऎदु तऩ् इरुत्तलै विट्टु माऱुमो अदु ऎऩ्ऩ ऎऩ्ऱाल् कूऱप्पडुगिऱदु -
 
 </details>
 

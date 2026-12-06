@@ -13,7 +13,7 @@ title = "30 प्रकृत्यैव च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.30 And yah, he who; pasyati, sees, realizes; karmani, actions, those performed through speech, mind and body; as kriyamanani, being done, being accomplished; sarvasah, in various ways; prakrtya, by Nature-Nature is God's Maya consisting of the three alities, as is said in the Upanisadic text, 'However, know Maya as Nature' (Sv. 4.10); by that Nature; eva, itself-not by the other \[Not by the Pradhana of the Sankhyas, known otherwise as prakrti.\] which transforms itself in the form of cause and effects such as Mahat etc.; tatha, and also; atmanam, the Self, the Knower of the field; as akartaram, the non-agent, devoid of all adjuncts; sah, he; pasyati, sees-he is the one who has realized the supreme Reality. This is the idea.
+13.30 And yah, he who; pasyati, sees, realizes; karmani, actions, those performed through speech, mind and body; as kriyamanani, being done, being accomplished; sarvasah, in various ways; prakrtya, by Nature-Nature is God's Maya consisting of the three alities, as is said in the Upanisadic text, 'However, know Maya as Nature' (Sv. 4.10); by that Nature; eva, itself-not by the other \[Not by the Pradhana of the Sankhyas, known otherwise as prakrti.\] which transforms itself in the form of cause and effects such as Mahat etc.; tatha, and also; atmanam, the Self, the Knower of the field; as akartaram, the non-agent, devoid of all adjuncts; sah, he; pasyati, sees-he is the one who has realized the supreme Reality. This is the idea. What is implied is that there is no valid proof about differences in the Non-agent who is devoid of alities and is unconditioned like space.
 
 </details>
 
@@ -25,7 +25,15 @@ title = "30 प्रकृत्यैव च"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.29॥ श्लोकान्तरं शङ्कोत्तरत्वेनावतारयितुमनुवदति -- **सर्वेति।** प्रतिदेहं धर्माधर्मादिमत्त्वेनात्मनो भेदभानान्न सम्यग्दर्शनमिति शङ्कते -- **तदिति।** स्वगुणैः सुखदुःखादिभिः स्वकर्मभिश्च धर्माधर्माख्यैर्वैलक्षण्यात्प्रतिदेहं भेदे तद्विशिष्टेष्वात्मसु कथं साम्येन दर्शनमित्येतदाशङ्क्य परिहरतीत्याह -- **एतदिति।** प्रकृतिशब्दस्य स्वभाववाचित्वं व्यावर्तयति -- **प्रकृतिरिति।** मायाशब्दस्य संवित्पर्यायत्वं प्रत्याह -- **त्रिगुणेति।** उक्ता परस्य शक्तिर्मायेत्यत्र श्रुतिसंमतिमाह -- **मायां त्विति।** अन्येन केनचित्क्रियमाणानि न भवन्ति कर्माणीत्येवकारार्थमाह -- **नान्येनेति।**
+॥13.29॥ श्लोकान्तरं शङ्कोत्तरत्वेनावतारयितुमनुवदति -- **सर्वेति।** प्रतिदेहं धर्माधर्मादिमत्त्वेनात्मनो भेदभानान्न सम्यग्दर्शनमिति शङ्कते -- **तदिति।** स्वगुणैः सुखदुःखादिभिः स्वकर्मभिश्च धर्माधर्माख्यैर्वैलक्षण्यात्प्रतिदेहं भेदे तद्विशिष्टेष्वात्मसु कथं साम्येन दर्शनमित्येतदाशङ्क्य परिहरतीत्याह -- **एतदिति।** प्रकृतिशब्दस्य स्वभाववाचित्वं व्यावर्तयति -- **प्रकृतिरिति।** मायाशब्दस्य संवित्पर्यायत्वं प्रत्याह -- **त्रिगुणेति।** उक्ता परस्य शक्तिर्मायेत्यत्र श्रुतिसंमतिमाह -- **मायां त्विति।** अन्येन केनचित्क्रियमाणानि न भवन्ति कर्माणीत्येवकारार्थमाह -- **नान्येनेति।** किं तदन्यन्निषेध्यमित्युक्ते साङ्ख्याभिप्रेता प्रधानाख्या प्रकृतिरित्याह -- **महदादीति।** सर्वप्रकारत्वं काम्यत्वनिषिद्धत्वादिना प्रकारबाहुल्यमात्मानमुक्तविशेषणं यः पश्यतीति पूर्वेण संबन्धः। स पश्यतीत्ययुक्तं पुनरुक्तेरित्याशङ्क्याह -- **स परमार्थेति।** आत्मनां प्रतिदेहं भिन्नत्वे तेषु समदर्शनमयुक्तमित्युक्तस्य कः समाधिरित्याशङ्क्याह -- **निर्गुणस्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+("मायाम् तु प्रक्रुदिम् वित्यात्") ऎऩ्बदु मुदलिय मन्दिरङ्गळाल् पगवाऩुडैय मुक्कुण वडिवमाऩ मायै प्रक् रुदि ऎऩप्पडुगिऱदु। अदु महत् तत्तुवम् मुदलियवै कारिय, करण वडिवङ्गळाग परिणमिक्किऱदु। अन्द प्रक्रुदियिऩ् वायिलागवे मऩो वाक्कु कायङ्गळाल् सॆय्यप्पडुम् ऎल्लाक् कर्मङ्गळुम् ऎल्ला विदमागवुम् सम्बादिक्कप्पडुगिऱदु (सॆय्दु मुडिक्कप्पडुगिऱदु) वेऱु ऒऩ्ऱाल् अऩ्ऱु। इव्विदमागप् पार्क्क वेण्डुम्।
+
+अव्वाऱु क्षेत्तिरक्ञऩागियुम् अगर्त्तावागियुम् उबादि कळऱ्ऱदायुम् परमार्त्त तर्सि पार्क्किऱाऩ् ऎऩ्बदु अबिप्पिरायम्। आगायम् पोल् निर्गुणमायुम्, अगर्त्तावायुम् निर्विसेषमा युळ्ळ आत्माविडत्तिल् पेदम् उण्डु ऎऩ्बदऱ्कु पिरमाणम् इल्लै ऎऩ्बदु अबिप्पिरायम्।
 
 </details>
 
@@ -38,7 +46,7 @@ title = "30 प्रकृत्यैव च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-What is implied is that there is no valid proof about differences in the Non-agent who is devoid of alities and is unconditioned like space. The Lord elaborates again in other words that very true knowledge:
+The Lord elaborates again in other words that very true knowledge:
 
 </details>
 
@@ -48,9 +56,9 @@ What is implied is that there is no valid proof about differences in the Non-age
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-किं तदन्यन्निषेध्यमित्युक्ते साङ्ख्याभिप्रेता प्रधानाख्या प्रकृतिरित्याह -- **महदादीति।** सर्वप्रकारत्वं काम्यत्वनिषिद्धत्वादिना प्रकारबाहुल्यमात्मानमुक्तविशेषणं यः पश्यतीति पूर्वेण संबन्धः। स पश्यतीत्ययुक्तं पुनरुक्तेरित्याशङ्क्याह -- **स परमार्थेति।** आत्मनां प्रतिदेहं भिन्नत्वे तेषु समदर्शनमयुक्तमित्युक्तस्य कः समाधिरित्याशङ्क्याह -- **निर्गुणस्येति।**
+मऱुबडियुम् सम्यक् तर्सऩत्तैप् पऱ्ऱियुम् यदार्त्त ञाऩत् तैप् पऱ्ऱियुम् वेऱु विदमाग विळक्कुगिऱार्।
 
 </details>
 

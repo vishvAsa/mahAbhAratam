@@ -10,7 +10,7 @@ title = "12 युक्तः कर्मफलम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-5.12 Tyaktva, giving up; karma-phalam, the result of work; yuktah, by becoming resolute in faith, by having this conviction thus-'Actions are for God, not for my gain'; apnoti, attains; santim, Peace, called Liberation; naisthikim arising from steadfastness.
+5.12 Tyaktva, giving up; karma-phalam, the result of work; yuktah, by becoming resolute in faith, by having this conviction thus-'Actions are for God, not for my gain'; apnoti, attains; santim, Peace, called Liberation; naisthikim arising from steadfastness. It is to be understood that he attains this through the stages of purification of the heart, acisition of Knowledge, renunciation of all actions, and steadfastness in Knowledge.
 
 </details>
 
@@ -23,7 +23,15 @@ title = "12 युक्तः कर्मफलम्"
 <details><summary>आनन्दगिरिः</summary>
 
 ॥5.12॥ इतश् च सङ्गं त्यक्त्वा कर्मानुष्ठानं त्वया कर्तव्यम् इत्याह **यस्माच् चेति।** युक्तः सन्फलं त्यक्त्वा  
-कर्म कुर्वन्मोक्षाख्यां शान्तिं यस्माद् आप्नोति तस्माच् च त्वया सङ्गं त्यक्त्वा कर्म कर्तव्यम् इति योजना। विपक्षे दोषम् आह **अयुक्त इति।** युक्तत्वं व्याकरोति **ईश्वरायेति।** फलं परित्यज्य कर्म कुर्वन्निति शेषः।
+कर्म कुर्वन्मोक्षाख्यां शान्तिं यस्माद् आप्नोति तस्माच् च त्वया सङ्गं त्यक्त्वा कर्म कर्तव्यम् इति योजना। विपक्षे दोषम् आह **अयुक्त इति।** युक्तत्वं व्याकरोति **ईश्वरायेति।** फलं परित्यज्य कर्म कुर्वन्निति शेषः। नैष्ठिकी शान्तिर् इत्य् एतद् एव विशदयति **सत्त्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्लाक्कर्मङ्गळुम् ईस्वरऩुक्के। ऎऩ्ऩुडैय पलत्तिऩ् पॊरुट्टु अऩ्ऱु ऎऩ्ऱु मऩदै निलैनिऱुत्तिक्कॊण्डु कर्मबलत्तै तियागम् सॆय्दु ञाऩनिष्ट्टैयाल् मोक्षम् ऎऩप्पडुम् सान्दियै अडैगिऱाऩ्।
+
+इङ्गु मुदलिल् अन्दक्करण सुत्ति, पिऩ् ञाऩप्राप्ति अदऩ्बिऩ् कर्म सन्नियास रूब ञाऩनिष्ट्टैयिऩ् पिराप्त्ति इन्द पिरगारम् क्रममाग सान्दियै अडैगिऱाऩ् ऎऩ्बदु वाक्कियत्तिल् तॊक्कि निऱ्किऱदु।
 
 </details>
 
@@ -38,19 +46,25 @@ title = "12 युक्तः कर्मफलम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It is to be understood that he attains this through the stages of purification of the heart, acisition of Knowledge, renunciation of all actions, and steadfastness in Knowledge. On the other hand, however, he who is ayuktah, lacking in resolute faith; he, phale saktah, being attached to result; thinking, 'I am doing this work for my gain'; kama-karena, under the impulsion of desire-kara is the same as karana (action); the action of desire (kama-kara; under that impulsion of desire, i.e. being prompted by desire; nibadhyate, gets bound. Therefore you become resolute in faith. This is the idea. But one who has experienced the supreme Reality-
+On the other hand, however, he who is ayuktah, lacking in resolute faith; he, phale saktah, being attached to result; thinking, 'I am doing this work for my gain'; kama-karena, under the impulsion of desire-kara is the same as karana (action); the action of desire (kama-kara; under that impulsion of desire, i.e. being prompted by desire; nibadhyate, gets bound.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-परंतु जो अयुक्त है अर्थात् उपर्युक्त निश्चयवाला नहीं है वह कामकी प्रेरणासे अपने फलके लिये यह कर्म मैं करता हूँ इस प्रकार फलमें आसक्त होकर बँधता है।
+परंतु जो अयुक्त है अर्थात् उपर्युक्त निश्चयवाला नहीं है वह कामकी प्रेरणासे अपने फलके लिये यह कर्म मैं करता हूँ इस प्रकार फलमें आसक्त होकर बँधता है। इसलिये तू युक्त हो अर्थात् उपर्युक्त निश्चयवाला हो यह अभिप्राय है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-नैष्ठिकी शान्तिर् इत्य् एतद् एव विशदयति **सत्त्वेति।**
+द्वितीयमर्धं विभजते **यस्त्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎवऩदु मऩम् ऒरुनिलैप्पडविल्लैयो अवऩ् कामत्तिऩाल् पिरेरिक्कप्पट्टु ऎऩ्ऩुडैय पलत्तिऩ् पॊरुट्टु इन्द कर्मत्तैच् चॆय्गिऱेऩ् ऎऩ्ऱु इव्वाऱु पलत्तिल् आसै उळ् ळवऩागि पन्दप्पडुगिऱाऩ्। आगैयाल् नी कर्मयोगत्तिल् ऒरु निलैप्पट्ट मऩत्तिऩै उडैयवऩागि इरु ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -61,15 +75,27 @@ It is to be understood that he attains this through the stages of purification o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore you become resolute in faith. This is the idea. But one who has experienced the supreme Reality-
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-इसलिये तू युक्त हो अर्थात् उपर्युक्त निश्चयवाला हो यह अभिप्राय है। करणका नाम कार है कामके करणका नाम कामकार है उसमें तृतीया विभक्ति जो़ड़नेसे कामके कारणसे अर्थात् कामकी प्रेरणासे यह अर्थ हुआ।
+करणका नाम कार है कामके करणका नाम कामकार है उसमें तृतीया विभक्ति जो़ड़नेसे कामके कारणसे अर्थात् कामकी प्रेरणासे यह अर्थ हुआ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-द्वितीयमर्धं विभजते **यस्त्विति।** असमाधाने दोषाद् अर्जुनस्य नियोगं दर्शयति **अतस्त्वम् इति।**
+असमाधाने दोषाद् अर्जुनस्य नियोगं दर्शयति **अतस्त्वम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् परमार्त्त तर्सियो (यदार्त्त ञाऩियो) अवऩ् -
 
 </details>
 

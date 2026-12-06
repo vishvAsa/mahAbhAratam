@@ -20,19 +20,29 @@ title = "07 ममैवांशो जीवलोके"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-15.7 It is eva, verily amsah, a part, portion, limb, fragment-these are all synonymous; mama, of mine, of the supreme Self; \[Here Ast. adds 'narayanasya, of Narayana':-Tr.\] which, jiva-bhutah sanatanah, becoming the eternal individual soul, will known as the enjoyer and agent; jiva-loke, in the region of living beings, (i.e.) in the world-.
+15.7 It is eva, verily amsah, a part, portion, limb, fragment-these are all synonymous; mama, of mine, of the supreme Self; \[Here Ast. adds 'narayanasya, of Narayana':-Tr.\] which, jiva-bhutah sanatanah, becoming the eternal individual soul, will known as the enjoyer and agent; jiva-loke, in the region of living beings, (i.e.) in the world-. As the sun (reflected) in water is a part of the (actual) sun, and goes to the sun itself and does not return when the water, the cause of the reflection, is removed, so also even this part becomes similarly united with that very Self; or, as space enclosed in a pot etc., delimited by such adjuncts as the pot etc., being a part of Space does not return after being united with Space when the cause (of limitation), viz pot etc., is destroyed.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.7॥ उ₀ -- उसमें जो कारण है वह सुन --, जीवलोकमें अर्थात् संसारमें; जो जीवरूप शक्ति; भोक्ता; कर्ता इत्यादि नामोंसे प्रसिद्ध है; वह मुझ परमात्माका ही सनातन अंश है; अर्थात् अंग; भाग; एकदेश जो भी कुछ कहो; एक ही अभिप्राय है।
+॥15.7॥ उ₀ -- उसमें जो कारण है वह सुन --, जीवलोकमें अर्थात् संसारमें; जो जीवरूप शक्ति; भोक्ता; कर्ता इत्यादि नामोंसे प्रसिद्ध है; वह मुझ परमात्माका ही सनातन अंश है; अर्थात् अंग; भाग; एकदेश जो भी कुछ कहो; एक ही अभिप्राय है। जैसे जलमें प्रतीत होनेवाला सूर्यका अंश -- प्रतिबिम्ब; जलरूप निमित्तका नाश होनेपर; सूर्यको ही प्राप्त होकर फिर नहीं लौटता; वैसे ही उस परमात्माका यह अंश भी; उस परमात्मासे ही संयुक्त हो जाता है। फिर नहीं लौटता। अथवा जैसे घट आदि उपाधिसे परिच्छिन्न घटादिका आकाश; आकाशका ही अंश है और वह घट आदि निमित्तके नाश होनेपर; आकाशको ही प्राप्त होकर फिर नहीं लौटता; वैसे ही इसके विषयमें भी समझना चाहिये।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.7॥ उक्तमनूद्याक्षिपति -- **यद्गत्वेति।**
+॥15.7॥ उक्तमनूद्याक्षिपति -- **यद्गत्वेति।** तत्र प्रसिद्धिं प्रमाणयति -- **संयोगा इति।** गमनस्यागमनान्तत्वप्रसिद्धेरयुक्तं यद्गत्वेत्याद्युपसंहरति -- **कथमिति।** आक्षेपं परिहरति -- **शृण्विति।** भगवत्प्राप्तेर्निवृत्त्यन्तत्वाभावः सप्तम्यर्थः। जीवस्य परांशत्वेऽपि कथमुक्तदोषसमाधिरित्याशङ्क्य प्रतिबिम्बपक्षमादाय दृष्टान्तेन प्रत्याचष्टे -- **यथेति।** अवच्छेदपक्षमाश्रित्य दृष्टान्तान्तरेणोक्तदोषसमाधिं दर्शयति -- **यथा वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+जीव लोगम् ऎऩ्ऩुम् संसारत्तिल् जीवऩाग इरुन्दु कॊण्डु कर्त्ता पोक्ता ऎऩ्ऱु पिरसित्तमाय् इरुक्किऱदु। अदु ऎऩ्ऩुडैय परमार्त्त स्वरूबत्तिल् सऩादऩ अंसमाग इरुक्किऱदु। अदै पागम्, अवयवम्, एगदेसम् (ओर् इडत्तिल् ऎप्पॊऴु तावदु इरुत्तल्) इवै ऎल्लाम् ऒरु पॊरुळैक् कुऱिप्पदागुम्।
+
+ऎव्वाऱु जलत्तिल् पिरदिबिम्बित्त सूरियऩ् सूरियऩिऩ् अंस माग इरुन्दुगॊण्डु जलरूबमाऩ निमित्तम् नासमाऩबॊऴुदु सूरियऩै अडैन्दु मऱुबडियुम् तिरुम्बुवदिल्लैयो अव् वाऱे इन्द (जीवऩागिय अंसमुम् अन्द परमात्मावैये सॆऩ्ऱडैगिऱदु।
+
+अल्लदु ऎव्वाऱु कडम् मुदलियवैगळाल् परिच्चिऩ्ऩमाऩ कडम् मुदलिय आगासङ्गळ् आगास अंसमाग इरुन्दुगॊण्डु कडम् मुदलिय निमित्तङ्गळ् नासमडैन्दबॊऴुदु आगासत्तै अडैन्दु तिरुम्बुवदिल्लैयो, अव्वाऱे जीवऩुम् परमात् मावै अडैन्दु मीण्डुम् तिरुम्बुवदिल्लै ऎऩ्ऱाल् परप्रह्म स्वरूबमागवे इरुक्किऱदु ऎऩ्बदु यत्कत्वा न निवर्त्तन्दे ऎऩ्ऱु कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -48,19 +58,25 @@ title = "07 ममैवांशो जीवलोके"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As the sun (reflected) in water is a part of the (actual) sun, and goes to the sun itself and does not return when the water, the cause of the reflection, is removed, so also even this part becomes similarly united with that very Self; or, as space enclosed in a pot etc., delimited by such adjuncts as the pot etc., being a part of Space does not return after being united with Space when the cause (of limitation), viz pot etc., is destroyed.
+This being so, it has been rightly stated, 'by reaching which they do not return.' Objection: How can the partless supreme Self have any limb, fragment or part; If it has limbs, then there arises the contingency of Its becoming destroyed through the dismemberment of the limbs!
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जैसे जलमें प्रतीत होनेवाला सूर्यका अंश -- प्रतिबिम्ब; जलरूप निमित्तका नाश होनेपर; सूर्यको ही प्राप्त होकर फिर नहीं लौटता; वैसे ही उस परमात्माका यह अंश भी; उस परमात्मासे ही संयुक्त हो जाता है। फिर नहीं लौटता।
+सुतरां जहाँ जाकर नहीं लौटते यह कहना उचित ही है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्र प्रसिद्धिं प्रमाणयति -- **संयोगा इति।** गमनस्यागमनान्तत्वप्रसिद्धेरयुक्तं यद्गत्वेत्याद्युपसंहरति -- **कथमिति।** आक्षेपं परिहरति -- **शृण्विति।** भगवत्प्राप्तेर्निवृत्त्यन्तत्वाभावः सप्तम्यर्थः। जीवस्य परांशत्वेऽपि कथमुक्तदोषसमाधिरित्याशङ्क्य प्रतिबिम्बपक्षमादाय दृष्टान्तेन प्रत्याचष्टे -- **यथेति।** अवच्छेदपक्षमाश्रित्य दृष्टान्तान्तरेणोक्तदोषसमाधिं दर्शयति -- **यथा वेति।** आक्षेपसमाधिमुपसंहरति -- **अत इति।**
+आक्षेपसमाधिमुपसंहरति -- **अत इति।** परस्य निरवयवत्वात्तदंशत्वं जीवस्यायुक्तमिति शङ्कते -- **नन्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवयवमऱ्ऱबरमात्माविऱ्कु अवयवम्, एगदेसम्, अंसम् ऎऩ्ऱु ऎव्वाऱु एऱ्पडुम्? इव्वाऱु परमात्माविऱ्कु अवय वत्तै ऒप्पुक्कॊण्डाल् अदऱ्कु विबागङ्गळ् इरुप्पदाल् अदऱ्कु नासत्तै ऒप्पुक्कॊळ्ळ वेण्डुमॆऩिल्,
 
 </details>
 
@@ -76,19 +92,25 @@ As the sun (reflected) in water is a part of the (actual) sun, and goes to the s
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This being so, it has been rightly stated, 'by reaching which they do not return.' Objection: How can the partless supreme Self have any limb, fragment or part; If it has limbs, then there arises the contingency of Its becoming destroyed through the dismemberment of the limbs! Reply: This fault does not arise, since Its fragment, which is delimited by an adjunct arising out of ignorance, is imagined to be a part, as it were.
+Reply: This fault does not arise, since Its fragment, which is delimited by an adjunct arising out of ignorance, is imagined to be a part, as it were.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अथवा जैसे घट आदि उपाधिसे परिच्छिन्न घटादिका आकाश; आकाशका ही अंश है और वह घट आदि निमित्तके नाश होनेपर; आकाशको ही प्राप्त होकर फिर नहीं लौटता; वैसे ही इसके विषयमें भी समझना चाहिये। सुतरां जहाँ जाकर नहीं लौटते यह कहना उचित ही है। पू₀ -- अवयवरहित परमात्माका अवयव; एकदेश अथवा अंश; कैसे हो सकता है और यदि उसे अवयवयुक्त मानें; तो उन अवयवोंका विभाग होनेसे परमात्माके नाशका प्रसङ्ग आ जायगा। उ₀ -- यह दोष नहीं है क्योंकि अविद्याकृत उपाधिसे परिच्छिन्न; एकदेश ही अंशकी भाँति माना गया है।
+पू₀ -- अवयवरहित परमात्माका अवयव; एकदेश अथवा अंश; कैसे हो सकता है और यदि उसे अवयवयुक्त मानें; तो उन अवयवोंका विभाग होनेसे परमात्माके नाशका प्रसङ्ग आ जायगा। उ₀ -- यह दोष नहीं है क्योंकि अविद्याकृत उपाधिसे परिच्छिन्न; एकदेश ही अंशकी भाँति माना गया है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-परस्य निरवयवत्वात्तदंशत्वं जीवस्यायुक्तमिति शङ्कते -- **नन्विति।** तस्य निरवयवत्वं साधयति -- **सावयवत्वे चेति।**
+तस्य निरवयवत्वं साधयति -- **सावयवत्वे चेति।** वस्तुतो निरंशस्यापि परस्य कल्पनया जीवो ऽंशो भविष्यतीति परिहरति -- **नैष दोष इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द तोषमे किडैयादु। एऩ् ऎऩिल् अवित्यैयिऩाल् उण्डाऩ उबादिगळाल् परिच्चिऩ्ऩमाऩ एगदेस अंसम् पोल कल्बिक्कप्पडुवदाल् इन्द तोषमे किडैयादु। इङ्गु विळक्कप् पट्ट इन्द अर्त्तमाऩदु क्षेत्र अत्तियायत्तिल् विरिवाग विळक्कप्पडुम्।
 
 </details>
 
@@ -107,13 +129,29 @@ This being so, it has been rightly stated, 'by reaching which they do not return
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And this idea has been fully explained in the chapter (13) dealing with the 'field'.
+And this idea has been fully explained in the chapter (13) dealing with the 'field'. How that individual soul, imagined as a part of Mine, enters into the world and leaves the body are being stated: Karsati, it draws to itself; indriyani, the (sense-) organs-ear etc.; manah-sasthani, which have the mind as their sixth; and prakrti-sthani, which abide in Nature, which are located in their respective spheres such as the orifice of the ear etc. When (does it draw the organs);
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह बात क्षेत्राध्यायमें विस्तारपूर्वकर दिखलायी गयी है। वह मेरा अंशरूप माना हुआ जीव; संसारमें कैसे आता है और कैसे शरीर छोड़कर जाता है; सो बतलाते हैं -- ( यह जीवात्मा ) मन जिनमें छठा है; ऐसी कर्णछिद्रादि अपनेअपने गोलकरूप प्रकृतियोंमें स्थित हुई; श्रोत्रादि इन्द्रियोंको आकर्षित करता है।   
+  
+,
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-वस्तुतो निरंशस्यापि परस्य कल्पनया जीवोंऽशो भविष्यतीति परिहरति -- **नैष दोष इति।** वस्तुतस्तु जीवस्य नांशत्वं परमात्मना तावन्मात्रताया दर्शितत्वादित्याह -- **दर्शितश्चेति।** यदि परस्यांशत्वेन कल्पितो जीवो वस्तुतस्तदात्मैव न तर्हि तस्य संसारित्वमुत्क्रान्तिर्वेति शङ्कते -- **कथमिति।** जीवस्य संसरणमुत्क्रमणं चोपपादयितुमुपक्रमते -- **उच्यत इति।**
+वस्तुतस्तु जीवस्य नांशत्वं परमात्मना तावन्मात्रताया दर्शितत्वादित्याह -- **दर्शितश्चेति।** यदि परस्यांशत्वेन कल्पितो जीवो वस्तुतस्तदात्मैव न तर्हि तस्य संसारित्वमुत्क्रान्तिर्वेति शङ्कते -- **कथमिति।** जीवस्य संसरणमुत्क्रमणं चोपपादयितुमुपक्रमते -- **उच्यत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द जीवऩ् ऎऩ्ऩुडैय अंसमाग कल्बिक्कप्पट्टु ऎव् वाऱु वाऴ्गिऱाऩ्? ऎव्वाऱु सरीरत्तै विट्टु सॆल्गिऱाऩ्? ऎऩ्ब तैक् कूऱुगिऱेऩ्।
+
+मऩदै आऱावदु इन्दिरियमागक्कॊण्डु सॆवि मुदलिय इन्दिरियङ्गळै तऩ्, तऩ् स्ताऩङ्गळिल् अदावदु तऩदु कोल करूब पिरक्रुदियिल् इरुन्दु (जीवऩ्) इऴुत्तुच् चॆल्गिऩ्ऱदु।
 
 </details>
 
@@ -124,17 +162,9 @@ And this idea has been fully explained in the chapter (13) dealing with the 'fie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-How that individual soul, imagined as a part of Mine, enters into the world and leaves the body are being stated: Karsati, it draws to itself; indriyani, the (sense-) organs-ear etc.; manah-sasthani, which have the mind as their sixth; and prakrti-sthani, which abide in Nature, which are located in their respective spheres such as the orifice of the ear etc. When (does it draw the organs);
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-यह बात क्षेत्राध्यायमें विस्तारपूर्वकर दिखलायी गयी है। वह मेरा अंशरूप माना हुआ जीव; संसारमें कैसे आता है और कैसे शरीर छोड़कर जाता है; सो बतलाते हैं -- ( यह जीवात्मा ) मन जिनमें छठा है; ऐसी कर्णछिद्रादि अपनेअपने गोलकरूप प्रकृतियोंमें स्थित हुई; श्रोत्रादि इन्द्रियोंको आकर्षित करता है।  
-  
-,
+ऎप्पॊऴुदु (इऴुत्तुच्चॆल्गिऱदु)
 
 </details>
 

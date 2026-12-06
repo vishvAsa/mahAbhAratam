@@ -16,19 +16,29 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.12 These trividham, threefold-of three kinds; phalam, results; karmanah, of actions characterized as the righteous and the unritheous; anistam, the undesirable, consisting in (birth in) hell, (among) animals, etc.; istam, the desirable, consisting in (birth as) gods and others; and misram, the mixed, having a mixture of the desirable and the undesirable, consisting in (birht as) human beings;-these results that are of these kinds, bhavati, accrues; pretya, after death, after the fall of the body; atyaginam, to those who do not resort to renunciation, to the unilllumined, the men with rites and duties, who are not men of renunciation in the truest sense. The derivative sense of the word phala (pha-la) is this: On accunt of being accomplished through the operation of diverse external accessories, and a result of ignorance, comparable to the charm cast by jugglery, a source of great delusion and appearing as though close to the indwelling Self, it is phalgu (unsubstantial), and as a conseence it undergoes layam (disappearance). (The result that is of this kind accrues to those who do not resort to renunciation).
+18.12 These trividham, threefold-of three kinds; phalam, results; karmanah, of actions characterized as the righteous and the unritheous; anistam, the undesirable, consisting in (birth in) hell, (among) animals, etc.; istam, the desirable, consisting in (birth as) gods and others; and misram, the mixed, having a mixture of the desirable and the undesirable, consisting in (birht as) human beings;-these results that are of these kinds, bhavati, accrues; pretya, after death, after the fall of the body; atyaginam, to those who do not resort to renunciation, to the unilllumined, the men with rites and duties, who are not men of renunciation in the truest sense. The derivative sense of the word phala (pha-la) is this: On accunt of being accomplished through the operation of diverse external accessories, and a result of ignorance, comparable to the charm cast by jugglery, a source of great delusion and appearing as though close to the indwelling Self, it is phalgu (unsubstantial), and as a conseence it undergoes layam (disappearance).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.12॥ सर्व कर्मोंका त्याग करनेसे जो फल होता है; वह क्या है इसपर कहते हैं; --, अनिष्ट -- नरक और पशुपक्षी आदि योनिरूप इष्ट -- देवयोनिरूप तथा मिश्र -- इष्ट और अनिष्टमिश्रित मनुष्ययोनिरूप; इस प्रकार यह पुण्यपापरूप कर्मोंका फल तीन प्रकारका होता है। जो पदार्थ बाह्य कर्ता; कर्म; क्रिया आदि अनेक कारकोंद्वारा निष्पन्न हुआ हो और बाजीगरकी मायाके समान; अविद्याजनित; महामोहकारक हो; एवं जीवात्माके आश्रितसा प्रतीत होता हो और साररहित होनेके कारण तत्काल ही लय -- नष्ट हो जाताहो; उसका नाम फल है। यह फल शब्दकी व्याख्या है। ऐसा यह तीन प्रकारका फल; अत्यागियोंको अर्थात् परमार्थसंन्यास न करनेवाले कर्मनिष्ठ अज्ञानियोंको ही; मरनेके पीछे मिलता है।
+॥18.12॥ सर्व कर्मोंका त्याग करनेसे जो फल होता है; वह क्या है इसपर कहते हैं; --, अनिष्ट -- नरक और पशुपक्षी आदि योनिरूप इष्ट -- देवयोनिरूप तथा मिश्र -- इष्ट और अनिष्टमिश्रित मनुष्ययोनिरूप; इस प्रकार यह पुण्यपापरूप कर्मोंका फल तीन प्रकारका होता है। जो पदार्थ बाह्य कर्ता; कर्म; क्रिया आदि अनेक कारकोंद्वारा निष्पन्न हुआ हो और बाजीगरकी मायाके समान; अविद्याजनित; महामोहकारक हो; एवं जीवात्माके आश्रितसा प्रतीत होता हो और साररहित होनेके कारण तत्काल ही लय -- नष्ट हो जाताहो; उसका नाम फल है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.12॥ उक्ताधिकारिणः सर्वकर्मसंन्यासासंभवेऽपि फलाभावे कुतस्तस्य कर्तव्यतेति शङ्कते -- **किं** **पुनरिति।** गौणस्य मुख्यस्य वा संन्यासस्य फलं पिपृच्छिषितमिति विकल्पयति -- **उच्यत इति।** सर्वकर्मत्यागो नाम तदनुष्ठानेऽपि तत्फलाभिसन्धित्यागः। स चामुख्यसंन्यासस्तस्य फलमाह -- **अनिष्टमिति।** मुख्ये तु संन्यासे सर्वकर्मत्यागे सम्यग्धीद्वारा सर्वसंसारोच्छित्तिरेव फलमित्याह -- **नत्विति।** पादत्रयं व्याकरोति -- **अनिष्टमित्यादिना।** तिर्यगादीत्यादिपदमवशिष्टनिकृष्टयोनिसंग्रहार्थं;,देवादीत्यादिपदमवशिष्टोत्कृष्टयोनिग्रहणायेति विभागः। फलशब्दं व्युत्पादयति -- **बाह्येति।** करणद्वारकमनेकविधत्वमुक्त्वा मिथ्यात्वमाह -- **अविद्येति।** तत्कृतत्वेन दृष्टिमात्रदेहत्वे दृष्टान्तमाह -- **इन्द्रेति।** प्रतीतितो रमणीयत्वं सूचयति -- **महामोहेति।** अविद्योत्थस्याविद्याश्रितत्वादात्माश्रितत्वं वस्तुतो नास्तीत्याह -- **प्रत्यगिति।** उक्तं फलं कर्मिणामिष्यते चेदमुख्यसंन्यासफलोक्तिपरत्वं पादत्रयस्य कथमिष्टमित्याशङ्क्याह -- **अपरमार्थेति।** फलाभिसंधिविकलानां कर्मिणां देहपातादूर्ध्वं कर्मानुरोधिफलमावश्यकमित्यर्थः।
+॥18.12॥ उक्ताधिकारिणः सर्वकर्मसंन्यासासंभवेऽपि फलाभावे कुतस्तस्य कर्तव्यतेति शङ्कते -- **किं** **पुनरिति।** गौणस्य मुख्यस्य वा संन्यासस्य फलं पिपृच्छिषितमिति विकल्पयति -- **उच्यत इति।** सर्वकर्मत्यागो नाम तदनुष्ठानेऽपि तत्फलाभिसन्धित्यागः। स चामुख्यसंन्यासस्तस्य फलमाह -- **अनिष्टमिति।** मुख्ये तु संन्यासे सर्वकर्मत्यागे सम्यग्धीद्वारा सर्वसंसारोच्छित्तिरेव फलमित्याह -- **नत्विति।** पादत्रयं व्याकरोति -- **अनिष्टमित्यादिना।** तिर्यगादीत्यादिपदमवशिष्टनिकृष्टयोनिसंग्रहार्थं;,देवादीत्यादिपदमवशिष्टोत्कृष्टयोनिग्रहणायेति विभागः। फलशब्दं व्युत्पादयति -- **बाह्येति।** करणद्वारकमनेकविधत्वमुक्त्वा मिथ्यात्वमाह -- **अविद्येति।** तत्कृतत्वेन दृष्टिमात्रदेहत्वे दृष्टान्तमाह -- **इन्द्रेति।** प्रतीतितो रमणीयत्वं सूचयति -- **महामोहेति।** अविद्योत्थस्याविद्याश्रितत्वादात्माश्रितत्वं वस्तुतो नास्तीत्याह -- **प्रत्यगिति।** उक्तं फलं कर्मिणामिष्यते चेदमुख्यसंन्यासफलोक्तिपरत्वं पादत्रयस्य कथमिष्टमित्याशङ्क्याह -- **अपरमार्थेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अनिष्ट्टम् ऎऩ्ऱाल् नरगम् मऱ्ऱुम् पसुबक्षि मुदलिय पिऱप्पु कळ्। इष्ट्टम् ऎऩ्ऱाल् तेवर्गळ् मुदलिय पिऱप्पु, अव्वाऱे मिस्रम् (कलप्पु) ऎऩ्ऱाल् इस्ट्टम्, अनिष्ट्टम् आगियवै कलन्द मऩिदप्पिऱप्पु ऎऩ्ऱु इव्वाऱाग पुण्य, पाबङ्गळुडऩ् कूडिय कर्मबलऩ्गळ् मूऩ्ऱुविदमाग इरुक्किऩ्ऱऩ।
+
+कर्मबलऩ् वॆळियिल् उळ्ळ पल कर्त्ता, कर्मम् मुदलिय कारगङ्गळिऩ् वियाबारत्तोडु कूडिय पाव पदार्त्तम् अवित् यैयिऩाल् उण्डाऩदु। इन्दिर जालत्तिऱ्कु ऒप्पाऩदु। पिरत्यक् आत्मावै अडैन्दिरुप्पदु पोल् मोहत्तैच् चॆय्गिऱदु। सारमऱ्ऱदाल् इल्लामऱ्पोगिऱदु ऎऩ्बदाल् पलऩ् ऎऩप्पट्टदु। इव्वाऱु कर्मबलऩाऩदु वियाक्याऩम् सॆय्यप्पट्टदु।
+
+उण्मैयाऩ सन्नियासत्तैक् कॊळ्ळाद कर्मिगळागिय अक् ञाऩिगळ् इन्द सरीरम् वीऴ्न्दबिऩ् इव्वाऱु इन्द लक्षणङ्गळोडु कूडिय अनित्तिय पलत्तै अडैगिऱार्गळ्। केवलम् ञाऩनिष्ट्टैयै मात्तिरम् उडैय परमहंस सन्नियासिगळ् ऒरुनाळुम् इन्द पलत्तै अडैयमाट्टार्गळ्।
 
 </details>
 
@@ -46,19 +56,27 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Tu, but; na kvacit, never; sannyasinam, to those who resort tomonasticism for the sake of the highest Reality, to the class of monks called paramahamsas who remain steadfast in Knowledge alone. For, it cannot be that those who are devoted wholly to steadfastness in complete enlightenment do not dig out the seed of transmigration. This is the meaning. Therefore it is only for those who have realized the supreme Truth that it is possible to become a monk who renounces actions totally, because action, accessories and results are superimmpositions on the Self through ignorance. But the renunciation of all actions is not possible for an unenlightened person who perceives the locus (the body etc.), action, agentship and accessories as the Self. This the Lord shows in the following verses:
+(The result that is of this kind accrues to those who do not resort to renunciation). Tu, but; na kvacit, never; sannyasinam, to those who resort tomonasticism for the sake of the highest Reality, to the class of monks called paramahamsas who remain steadfast in Knowledge alone. For, it cannot be that those who are devoted wholly to steadfastness in complete enlightenment do not dig out the seed of transmigration. This is the meaning. Therefore it is only for those who have realized the supreme Truth that it is possible to become a monk who renounces actions totally, because action, accessories and results are superimmpositions on the Self through ignorance. But the renunciation of all actions is not possible for an unenlightened person who perceives the locus (the body etc.), action, agentship and accessories as the Self. This the Lord shows in the following verses:
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-केवल ज्ञाननिष्ठामें स्थित परमहंसपरिव्राजक वास्तविक संन्यासियोंको; कभी नहीं मिलता। क्योंकि ( वे ) केवल सम्यग्ज्ञाननिष्ठ पुरुष; संसारके बीजरूप अविद्यादि दोषोंका मूलोच्छेद नहीं करते; ऐसा कभी नहीं हो सकता।
+यह फल शब्दकी व्याख्या है। ऐसा यह तीन प्रकारका फल; अत्यागियोंको अर्थात् परमार्थसंन्यास न करनेवाले कर्मनिष्ठ अज्ञानियोंको ही; मरनेके पीछे मिलता है। केवल ज्ञाननिष्ठामें स्थित परमहंसपरिव्राजक वास्तविक संन्यासियोंको; कभी नहीं मिलता। क्योंकि ( वे ) केवल सम्यग्ज्ञाननिष्ठ पुरुष; संसारके बीजरूप अविद्यादि दोषोंका मूलोच्छेद नहीं करते; ऐसा कभी नहीं हो सकता।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कर्मिणामेव सतामफलाभिसंधीनाममुख्यसंन्यासित्वात्तदीयामुख्यसंन्यासस्य फलमुक्त्वा चतुर्थपादं व्याचष्टे -- **नत्विति।** अमुख्यसंन्यासमनन्तरप्रकृतं व्यवच्छिनत्ति -- **परमार्थेति।** तेषां प्रधानं धर्ममुपदिशति -- **केवलेति।** क्वचिद्देशे काले वा नास्ति यथोक्तं फलं तेषामिति संबन्धः। तर्हि परमार्थसंन्यासोऽफलत्वान्नानुष्ठियेतेत्याशङ्क्य तस्य मोक्षावसायित्वान्मैवमित्याह -- **नहीति।**
+फलाभिसंधिविकलानां कर्मिणां देहपातादूर्ध्वं कर्मानुरोधिफलमावश्यकमित्यर्थः। कर्मिणामेव सतामफलाभिसंधीनाममुख्यसंन्यासित्वात्तदीयामुख्यसंन्यासस्य फलमुक्त्वा चतुर्थपादं व्याचष्टे -- **नत्विति।** अमुख्यसंन्यासमनन्तरप्रकृतं व्यवच्छिनत्ति -- **परमार्थेति।** तेषां प्रधानं धर्ममुपदिशति -- **केवलेति।** क्वचिद्देशे काले वा नास्ति यथोक्तं फलं तेषामिति संबन्धः। तर्हि परमार्थसंन्यासोऽफलत्वान्नानुष्ठियेतेत्याशङ्क्य तस्य मोक्षावसायित्वान्मैवमित्याह -- **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+केवल सम्यक् तर्सऩ निष्टैयाऩदु संसारत्तिऱ्कु कारणमाऩ अवित्यैयैप् पोक्कामल् ऒरुबॊऴुदुम् इरुक्कादऩ्ऱो ऎऩ्बदु पॊरुळ्।
+
+आगैयाल् किरिया, कारग मऱ्ऱुम् पलऩ् मुदलियवैगळ् आत्माविडत्तिल् आरोबम् सॆय्यप्पट्टिरुप्पदाल् परमार्त्त तर्सी (आत्मक्ञाऩि) ऎल्ला कर्मङ्गळैयुम् मिच्चम् इल्लामल् तियागम् सॆय्य मुडियुम्। कर्मङ्गळ् सॆय्युम् अक्ञाऩि सरीरम् मुदलिय अदिष्ट्टाऩङ्गळाल् सॆय्यप्पडुम् किरियै, कर्त्ता मुदलिय कारगङ्गळै आत्मावागवे पार्प्पदाल् कर्मङ्गळ् मुऴुवदैयुम् तियागम् सॆय्दल् ऎऩ्बदु मुडियादु। अन्द इन्द विषयत्तै इऩिवरुम् स्लोगङ्गळिल् काण्बिक्किऩ्ऱार्।
 
 </details>
 

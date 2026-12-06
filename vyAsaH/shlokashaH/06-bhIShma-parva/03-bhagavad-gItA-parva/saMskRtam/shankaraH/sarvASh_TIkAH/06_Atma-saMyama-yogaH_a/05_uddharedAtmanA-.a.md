@@ -22,7 +22,13 @@ title = "05 उद्धरेदात्मनाऽऽत्मानन्"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.5॥ योगारूढस्य किं स्याद् इत्याशङ्क्याह **यदैवम् इति।**
+॥6.5॥ योगारूढस्य किं स्याद् इत्याशङ्क्याह **यदैवम् इति।** योगारोहस्य दृष्टादृष्टोपायैर् अवश्य-कर्तव्यतायै मुक्ति-हेतुत्वं तद् विपर्ययस्याधःपतन-हेतुत्वं च दर्शयति **अत इति।** तत्र हेतुम् आह **आत्मैव हीति।** उद्धरणापेक्षाम् आत्मनः सूचयति **संसारेति।** संसाराद् ऊर्ध्वं हरणं कीदृगित्याशङ्क्याह **योगारूढताम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+संसारक्कडलिल् मूऴ्गिऩ तऩ्ऩैत्ताऩागवे मेले तूक्कि योगारूड अवस्ताऩत्तै अडैयवेण्डुम् ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -36,19 +42,15 @@ title = "05 उद्धरेदात्मनाऽऽत्मानन्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Na avasadayet, one should not lower, dase; atmanam, oneself. Hi, for; atma eva, oneself is verily; atmanah one's own; bandhuh, friend. Centainly there is no other friend who can bring about liberation from this world.
+Na avasadayet, one should not lower, dase; atmanam, oneself. Hi, for; atma eva, oneself is verily; atmanah one's own; bandhuh, friend.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-अपना अधःपतन नहीं करना चाहिये अर्थात् अपने आत्माको नीचे नहीं गिरने देना चाहिये। क्योंकि यह आप ही अपना बन्धु है।
+तऩ्ऩैक् कीऴे मूऴ्गिप् पोगुम्बडि सॆय्यक्कूडादु।
 
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-योगारोहस्य दृष्टादृष्टोपायैर् अवश्य-कर्तव्यतायै मुक्ति-हेतुत्वं तद् विपर्ययस्याधःपतन-हेतुत्वं च दर्शयति **अत इति।** तत्र हेतुम् आह **आत्मैव हीति।** उद्धरणापेक्षाम् आत्मनः सूचयति **संसारेति।**
+एऩॆऩिल् आत्मा तऩक्कुत्ताऩे पन्दु। संसारत्तिलिरुन्दु विडुबडुवदऱ्कु तऩ्ऩैत्तविर वेऱु पन्दु इल्लै। तऩ्ऩैत् तविर मऱ्ऱवर्गळ् पन्दुक्कळाय् इरुन्दाल् प्रेमै मुदलियवै पन्दत् तिऱ्कु कारणमावदाल् मोक्षत्तिऱ्कु पिरदिगूलमागुम्। आगैयाल् तऩक्कुत्ताऩे पन्दु ऎऩ्ऱु निच्चयित्तुक् कूऱप् पट्टदु पॊरुत्तमे।
 
 </details>
 
@@ -61,13 +63,19 @@ Na avasadayet, one should not lower, dase; atmanam, oneself. Hi, for; atma eva, 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In fact, even a friend is an obstacle to Liberation, he being the source of such bondages as love etc. Therefore the emphatic statement, 'For one is one's own friend, is justifiable.
+Centainly there is no other friend who can bring about liberation from this world. In fact, even a friend is an obstacle to Liberation, he being the source of such bondages as love etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-दूसरा कोई ( ऐसा ) बन्धु नहीं है जो संसारसे मुक्त करनेवाला हो। प्रेमादि भाव बन्धनके स्थान होनेके कारण सांसारिक बन्धु भी ( वास्तवमें ) मोक्षमार्गका तो विरोधी ही होता है।
+अपना अधःपतन नहीं करना चाहिये अर्थात् अपने आत्माको नीचे नहीं गिरने देना चाहिये। क्योंकि यह आप ही अपना बन्धु है। दूसरा कोई ( ऐसा ) बन्धु नहीं है जो संसारसे मुक्त करनेवाला हो।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+योग-प्राप्तावनास्था तु न कर्तव्येत्याह **नात्मानम् इति।** योग-प्राप्त्य्-उपायश्चेन्नानुष्ठीयते तदा योगाभावे संसार-परिहारासंभवाद् आत्माधो नीतः स्याद् इत्यर्थः।
 
 </details>
 
@@ -82,19 +90,25 @@ In fact, even a friend is an obstacle to Liberation, he being the source of such
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Atma eva, oneself verily; is atmanah, one's own: ripuh, enemy. Anyone else who is an external harmful enemy, even he is of one's own making! Therefore the firm conclusion, 'oneself verily is one's own enemy's is reasonable.
+Therefore the emphatic statement, 'For one is one's own friend, is justifiable. Atma eva, oneself verily; is atmanah, one's own: ripuh, enemy. Anyone else who is an external harmful enemy, even he is of one's own making! Therefore the firm conclusion, 'oneself verily is one's own enemy's is reasonable.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसलिये निश्चयपूर्वक यह कहना ठीक ही है कि आप ही अपना बन्धु है। तथा आप ही अपना शत्रु है।
+प्रेमादि भाव बन्धनके स्थान होनेके कारण सांसारिक बन्धु भी ( वास्तवमें ) मोक्षमार्गका तो विरोधी ही होता है। इसलिये निश्चयपूर्वक यह कहना ठीक ही है कि आप ही अपना बन्धु है। तथा आप ही अपना शत्रु है। जो कोई दूसरा अनिष्ट करनेवाला बाह्य शत्रु है वह भी अपना ही बनाया हुआ होता है इसलिये आप ही अपना शत्रु है इस प्रकार केवल अपनेको ही शत्रु बतलाना भी ठीक ही है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-संसाराद् ऊर्ध्वं हरणं कीदृगित्याशङ्क्याह **योगारूढताम् इति।** योग-प्राप्तावनास्था तु न कर्तव्येत्याह **नात्मानम् इति।** योग-प्राप्त्य्-उपायश्चेन्नानुष्ठीयते तदा योगाभावे संसार-परिहारासंभवाद् आत्माधो नीतः स्याद् इत्यर्थः। नन्वात्मानं संसारे निमग्नं तदीयो बन्धुस् तस्माद् उद्धरिष्यति नेत्य् आह **आत्मैव हीति।** कुतो ऽवधारणमन्यस्यापि प्रसिद्धस्य बन्धोः संभवात्तत्राह **नहीति।** अन्यो बन्धुः सन्नपि संसारमुक्तये न भवतीत्येतद्-उपपादयति **बन्धुर् अपीति।** स्नेहादीत्यादि-शब्दात् तद् अनुगुण-प्रवृत्ति-विषयत्वं गृह्यते। आत्मातिरिक्तस्यापि शत्रोर् अपकारिणः सुप्रसिद्धत्वाद् अवधारणमनुचितमित्याशङ्क्याह **योऽन्य इति।**
+नन्वात्मानं संसारे निमग्नं तदीयो बन्धुस् तस्माद् उद्धरिष्यति नेत्य् आह **आत्मैव हीति।** कुतो ऽवधारणमन्यस्यापि प्रसिद्धस्य बन्धोः संभवात्तत्राह **नहीति।** अन्यो बन्धुः सन्नपि संसारमुक्तये न भवतीत्येतद्-उपपादयति **बन्धुर् अपीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे तऩक्कुत्ताऩे विरोदि।तीमैगळैच् चॆय्बवऩाल् तऩ्ऩैक्काट्टिलुम् वॆळियिल् उळ्ळ विरोदि ऎवऩो अवऩैयुम् तऩक्कुत्ताऩे पगैवऩाय् सॆय्दुगॊळ्गिऱाऩ् ऎऩ्बदाल् तऩक्कुत्ताऩे विरोदियावाऩ् ऎऩ्ऱु निच्चयित्तुक् कूऱप्पट्टदुम् पॊरुत्तमे।
 
 </details>
 
@@ -109,13 +123,19 @@ Atma eva, oneself verily; is atmanah, one's own: ripuh, enemy. Anyone else who i
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It has been said that 'oneself is verily one's own friend, oneself verily is one's own enemy.' As to that, (the self) \[Ast. has this additional word, atma, self.-Tr.\] of what kind is one's own friend, or (the self) of what kind is one's own enemy; This is being answered:
+It has been said that 'oneself is verily one's own friend, oneself verily is one's own enemy. ' As to that, (the self) \[Ast. has this additional word, atma, self.-Tr.\] of what kind is one's own friend, or (the self) of what kind is one's own enemy; This is being answered:
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-जो कोई दूसरा अनिष्ट करनेवाला बाह्य शत्रु है वह भी अपना ही बनाया हुआ होता है इसलिये आप ही अपना शत्रु है इस प्रकार केवल अपनेको ही शत्रु बतलाना भी ठीक ही है।
+स्नेहादीत्यादि-शब्दात् तद् अनुगुण-प्रवृत्ति-विषयत्वं गृह्यते। आत्मातिरिक्तस्यापि शत्रोर् अपकारिणः सुप्रसिद्धत्वाद् अवधारणमनुचितमित्याशङ्क्याह **योऽन्य इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तऩक्कुत्ताऩे पन्दु अव्वाऱे तऩक्कुत्ताऩेविरोदि ऎऩ्ऱु कूऱप्पट्टदु। अङ्गु तऩक्कुत्ताऩे पन्दु ऎऩ्बदिऩ् लक्षणम् ऎऩ्ऩ? तऩक्कुत्ताऩे विरोदि ऎऩ्बदऩ् लक्षणम् ऎऩ्ऩ? ऎऩ्बदैप् पऱ्ऱि कूऱुगिऱार्।
 
 </details>
 

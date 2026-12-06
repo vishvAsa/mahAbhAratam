@@ -26,6 +26,12 @@ title = "14 ततः स"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तऩञ्जयऩ् अन्द विच्वरूबत्तैप् पार्त्तु आच्चरियत्तैयुम्, मयिर्सिलिर्त्तलैयुम् अडैन्दाऩ्। विच्वरूबत्तुडऩ् इरुप्पवरै ताऴ्मैयुडऩ् नऩ्ऱाग तलैवणङ्गि पिऩ् वणङ्गुवदऱ्काग इरु कैगळैयुम् कूप्पिक्कॊण्डु इव्वाऱु कूऱिऩाऩ्।
+
+</details>
+
 </details>
 
 **प्रणम्य** प्रकर्षेण नमनं कृत्वा  
@@ -37,6 +43,14 @@ title = "14 ततः स"
 <details><summary>गम्भीरानन्दः</summary>
 
 Becoming filled with humility, pranamya, bowing down, bowing down fully; \[With abundant respect and devotion.\] sirasa, with his head; devam, to the Lord, who had assumed the Cosmic form; abhasata, he said; krta-anjalih, with folded hands, with palms joined in salutation: How; 'I am seeing the Cosmic form that has been revealed by You'-thus expressing his own experience,
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+फिर; उसको देखकर वह धनंजय आश्चर्ययुक्त और प्रफुल्लित रोमवाला हो गया अर्थात् उसके रोंगटे खड़े हो गये; फिर वह विश्वरूपधारी परमात्मदेवको शिरसे प्रणाम करके अर्थात् नम्रतापूर्वक भली प्रकार नमस्कार करके पुनः नमस्कारके लिये हाथ जोड़कर बोला।   
+  
+,
 
 </details>
 
@@ -54,17 +68,17 @@ Becoming filled with humility, pranamya, bowing down, bowing down fully; \[With 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
-
-फिर; उसको देखकर वह धनंजय आश्चर्ययुक्त और प्रफुल्लित रोमवाला हो गया अर्थात् उसके रोंगटे खड़े हो गये; फिर वह विश्वरूपधारी परमात्मदेवको शिरसे प्रणाम करके अर्थात् नम्रतापूर्वक भली प्रकार नमस्कार करके पुनः नमस्कारके लिये हाथ जोड़कर बोला।  
-  
-,
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 आश्चर्य-बुद्धिर् विस्मयः; रोम्णां हृष्टत्वं पुलकितत्वं; प्रकर्षो भक्तिश्रद्धयोर् अतिशयः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उङ्गळाल् काण्बिक्कप्पट्ट ऎन्द विच्वरूबमुळ्ळदो अदै नाऩ् ऎव्वाऱु काण्गिऱेऩ् ऎऩ्ऱु तऩ्ऩुडैय अऩुबवत्तै वॆळिप्पडुत्ति-
+
+अर्जुऩ उवास —
 
 </details>
 

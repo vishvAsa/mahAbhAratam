@@ -9,12 +9,6 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-16.1 Abhayam, fearlessness; sattva-samsuddhih, purtiy of the mind (sattva), mentally avoiding fraud, trickery, falsehood, etc. in dealings, i.e., honest behaviour; jnana-yoga-vyavasthitih, persistence in knowledge and yoga-jnana means knowledge of such subjects as the Self, learnt from scriptures and teachers; yoga means making those things that have been learnt matters of one's own personal experience through concentration by means of withdrawl of the organs etc.; persistence, steadfastness, in those two, knowledge and yoga;-this \[This-refers to all the three from 'fearlessness' to 'persistence in knowledge and yoga'.\] is the principal divine characteristic which is sattvika (born of the sattva ality).
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥16.1॥
@@ -23,7 +17,13 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.1॥ व्यवहितेन संबन्धं वदन्नध्यायान्तरम् अवतारयति -- **दैवीति।**
+॥16.1॥ व्यवहितेन संबन्धं वदन्नध्यायान्तरम् अवतारयति -- **दैवीति।** दैवी सूचिता राक्षसीमासुरीं चैव प्रकृतिं मोहिनीमित्यादाविति शेषः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तैवी, आसुरी, राक्षसी ऎऩ्ऱु पिराणिगळिऩ् पिरक्रुदिगळ् ऒऩ्बदावदु अत्यायत्तिल् काण्बिक्कप्पट्टदु। अवैगळै विस्तारमाग तॆरिविक्कुम्बॊरुट्टु (अबयम् सत्तुवसम् सुत्ति: मुदलिय स्लोगङ्गळाल् इन्द अत्यायत्तै आरम्बिक्किऱार्।
 
 </details>
 
@@ -42,13 +42,17 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>आनन्दगिरिः</summary>
 
-दैवी सूचिता राक्षसीमासुरीं चैव प्रकृतिं मोहिनीमित्यादाविति शेषः। प्रकृतीनां विस्तरेण दर्शनं कुत्रोपयोगीत्याशङ्क्य विभज्योपयोगम् आह -- **संसारेति।** अतीते चाध्याये कर्मानुबन्धीन्यधश् च मूलान्य् अनुसंततानीत्य्-अत्र कर्म-व्यङ्ग्या वासनाः संसारस्यावान्तर-मूलत्वेनोक्तास्ता मनुष्य-देहे प्राग्भवीयकर्मानुसारेण व्यज्यमानाः सात्त्विकादि-भेदेन दैव्यादि-प्रकृति-त्रयत्वेन विभक्ता विस्तितीर्षुर् भगवानुक्तवानित्याह -- **भगवान् इति।**
+प्रकृतीनां विस्तरेण दर्शनं कुत्रोपयोगीत्याशङ्क्य विभज्योपयोगम् आह -- **संसारेति।** अतीते चाध्याये कर्मानुबन्धीन्यधश् च मूलान्य् अनुसंततानीत्य्-अत्र कर्म-व्यङ्ग्या वासनाः संसारस्यावान्तर-मूलत्वेनोक्तास्ता मनुष्य-देहे प्राग्भवीयकर्मानुसारेण व्यज्यमानाः सात्त्विकादि-भेदेन दैव्यादि-प्रकृति-त्रयत्वेन विभक्ता विस्तितीर्षुर् भगवानुक्तवानित्याह -- **भगवान् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इवै मूऩ्ऱिऩुळ् तैवी, प्रक्रुदि संसारत्तिलिरुन्दु विडुब टच्चॆय्गिऱदु। आसुरी, राक्षसी ऎऩ्ऱ इव्विरण्डु पिरक्रुदिगळुम् पन्दप्पडुत्तुवदाल् तैवी पिरक्रुदियै सम्बादिप्पदऱ्कागवुम् मऱ्ऱ इरण्डैयुम् विडुवदिऩ् पॊरुट्टुम् अवैगळै ऎडुत्तुग काट्टुगिऱार्।
 
 </details>
 
 </details>
-
-
 
 ॥16.1॥ --,**अभयम्** अभीरुता।   
 **सत्त्व-संशुद्धिः** सत्त्वस्य अन्तःकरणस्य संशुद्धिः संव्यवहारेषु  
@@ -56,9 +60,21 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+16.1 Abhayam, fearlessness; sattva-samsuddhih, purtiy of the mind (sattva), mentally avoiding fraud, trickery, falsehood, etc. in dealings, i.e., honest behaviour; jnana-yoga-vyavasthitih, persistence in knowledge and yoga-jnana means knowledge of such subjects as the Self, learnt from scriptures and teachers; yoga means making those things that have been learnt matters of one's own personal experience through concentration by means of withdrawl of the organs etc.; persistence, steadfastness, in those two, knowledge and yoga;-this \[This-refers to all the three from 'fearlessness' to 'persistence in knowledge and yoga'.\] is the principal divine characteristic which is sattvika (born of the sattva ality).
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-अभीरुता शास्त्रोपदिष्टे ऽर्थे संदेहं हित्वानुष्ठान-निष्ठत्वं; परवञ्चना परस्य व्याजेन वशीकरणम्; माया हृदये ऽन्यथा कृत्वा बहिर्-अन्यथा व्यवहरणम्; अनृतमयथादृष्ट-कथनम्।
+अभीरुता शास्त्रोपदिष्टे ऽर्थे संदेहं हित्वानुष्ठान-निष्ठत्वं; परवञ्चना परस्य व्याजेन वशीकरणम्; माया हृदये ऽन्यथा कृत्वा बहिर्-अन्यथा व्यवहरणम्; अनृतमयथादृष्ट-कथनम्। आदि-पदेन विप्रलम्भादि-ग्रहः। उक्तम् अर्थं संक्षिप्याह -- **शुद्धेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अबयम् - पयमिऱ्ऱिरुत्तल्, सत्वसंसुत्ति- अन्दक्करण सुत्ति, वियवहारङ्गळिल् मऱ्ऱवर्गळै वञ्जित्तल्, कळ्ळम् पॊय् मुदलिय तीय कुणङ्गळै विट्टु सुत्त पावऩैयुडऩ् वियवहा रम् सॆय्दलागुम्।
 
 </details>
 
@@ -70,12 +86,6 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-That nature which may occur in persons competent in their respective spheres, \[Persons treading the path of Jnana-yoga or Karma-yoga have sattvika alities. Some of the alities mentioned in the first three verses occur only in the former, whereas the others are found in both or only in the latter.-Tr.\]-that is said to be their sattvika attribute.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ज्ञान और योगमें निरन्तर स्थिति -- शास्त्र और आचार्यसे आत्मादि पदार्थोंको जानना ज्ञान है और उन जाने हुए पदार्थोंका इन्द्रियादिके निग्रहसे ( प्राप्त ) एकाग्रताद्वारा अपने आत्मामें प्रत्यक्ष अनुभव कर लेना योग है। उन ज्ञान और योग दोनोंमें स्थिति अर्थात् स्थिर हो जाना -- तन्मय हो जाना; यही प्रधान सात्त्विकी -- दैवी संपद् है।
@@ -84,7 +94,13 @@ That nature which may occur in persons competent in their respective spheres, \[
 
 <details><summary>आनन्दगिरिः</summary>
 
-आदि-पदेन विप्रलम्भादि-ग्रहः। उक्तम् अर्थं संक्षिप्याह -- **शुद्धेति।**
+एषेत्यभयाद्या ज्ञानादि-स्थित्य्-अन्ता त्रिधोक्तेति यावत्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩत्तिलुम् योगत्तिलुम् ऎप्पॊऴुदुम् निलैत्तु निऱ्ऱल्। सास्तिरम्, आच्चारियार् इवर्गळिडमिरुन्दु आत्मा मुदलिय पदार्त्तङ्गळै अऱिवदु ञाऩम्। अन्द अऱिन्द पदार्त्तङ्गळै इन्दिरियम् मुदलियवैगळै अडक्कि एगाक्किरत्तुडऩ् (ऒरे सिन् दऩैयुडऩ्) तऩ्ऩुडैय आत्मावै पिरत्यक्ष अऩुबवमाक्कु तल् योगम् ऎऩप्पडुम्। अन्द ञाऩम् योगम् इवऱ्ऱिल् स्तिर माग इरुन्दु अदे मयमाग आगुदल् मुक्कियमाऩ तैवी सात्विगी सम्बत् आगुम्।
 
 </details>
 
@@ -96,15 +112,27 @@ That nature which may occur in persons competent in their respective spheres, \[
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+That nature which may occur in persons competent in their respective spheres, \[Persons treading the path of Jnana-yoga or Karma-yoga have sattvika alities. Some of the alities mentioned in the first three verses occur only in the former, whereas the others are found in both or only in the latter.-Tr.\]-that is said to be their sattvika attribute.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-और भी जिन अधिकारियोंकी जिस विषयमें जो सात्त्विकी प्रकृति हो सकती है वह कही जाती है -- दान -- अपनी शक्तिके अनुसार अन्नादि वस्तुओंका विभाग करना। दम -- बाह्य इन्द्रियोंका संयम।
+और भी जिन अधिकारियोंकी जिस विषयमें जो सात्त्विकी प्रकृति हो सकती है वह कही जाती है -- दान -- अपनी शक्तिके अनुसार अन्नादि वस्तुओंका विभाग करना।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-एषेत्यभयाद्या ज्ञानादि-स्थित्य्-अन्ता त्रिधोक्तेति यावत्। तामेव सात्त्विकीं प्रकृतिं प्रकटयति -- **यत्रेति**। ज्ञाने कर्मणि वाधिकृतानामभीरुताद्या या प्रकृतिः सा तेषां तत्र सात्त्विकी संपदित्य् अर्थः। महा-भाग्यानाम् अत्युत्तमा दैवी संपदुक्ता; संप्रति सर्वेषां यथासंभवं संपदं व्यपदिशति -- **दानम् इति।**
+तामेव सात्त्विकीं प्रकृतिं प्रकटयति -- **यत्रेति**। ज्ञाने कर्मणि वाधिकृतानामभीरुताद्या या प्रकृतिः सा तेषां तत्र सात्त्विकी संपदित्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎङ्गु ऎन्द अदिगारिगळुक्कु ऎन्द विषयत्तिल् ऎन्द सात्विगी प्रक्रुदि उण्डागिऱदो अदैक् कूऱुगिऱार्।
 
 </details>
 
@@ -116,21 +144,21 @@ That nature which may occur in persons competent in their respective spheres, \[
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Danam, charity, distribution of food etc. according to one's ability; and damah, control of the external organs-the control of the internal organ, santih, will be referred to later; yajnah, sacrifices-Agnihotra etc. sanctioned by the Vedas, and sacrifices in honour of gods and others \[Others: Those in honour of the manes, humans and other beings. Brahma-yajna, the fifth sacrifice, is referred to separately by svadhyaya.\] sanctioned by the Smrtis: svadhyayah, study of the Rg-veda etc. for unseen results; tapah, austerity, those concerning the body, etc., which will be stated (17.14-16); arjavam, rectitude, straigthforwardness at all times-.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-अन्तःकरणकी उपरामता तो शान्तिके नामसे आगे कही जायगी। यज्ञ -- अग्निहोत्रादि श्रौतयज्ञ और देवपूजनादि स्मार्तयज्ञ।
+दम -- बाह्य इन्द्रियोंका संयम। अन्तःकरणकी उपरामता तो शान्तिके नामसे आगे कही जायगी।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-बाह्य-करण-विशेषे कारणम् आह -- **अन्तःकरणस्येति।**
+महा-भाग्यानाम् अत्युत्तमा दैवी संपदुक्ता; संप्रति सर्वेषां यथासंभवं संपदं व्यपदिशति -- **दानम् इति।** बाह्य-करण-विशेषे कारणम् आह -- **अन्तःकरणस्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ताऩम् ऎऩ्बदु तऩदु सक्तिक्कु एऱ्ऱवाऱु अऩ्ऩम् मुदलियवैगळै पिऱरुक्कुक् कॊडुत्तल्। वॆळि इन्दिरियङ् गळिऩ् अडक्कम् तमम्। अन्दक्करणत्तिऩ् अडक्कम् उबसमम्, ऎऩ्ऱुम् सान्दि ऎऩ्ऱुम् कूऱप्पोगिऱार्।
 
 </details>
 
@@ -142,15 +170,29 @@ Danam, charity, distribution of food etc. according to one's ability; and damah,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Danam, charity, distribution of food etc. according to one's ability; and damah, control of the external organs-the control of the internal organ, santih, will be referred to later; yajnah, sacrifices-Agnihotra etc. sanctioned by the Vedas, and sacrifices in honour of gods and others \[Others: Those in honour of the manes, humans and other beings. Brahma-yajna, the fifth sacrifice, is referred to separately by svadhyaya.\] sanctioned by the Smrtis: svadhyayah, study of the Rg-veda etc. for unseen results; tapah, austerity, those concerning the body, etc., which will be stated (17.14-16); arjavam, rectitude, straigthforwardness at all times-.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-स्वाध्याय -- अदृष्टलाभके लिये ऋक् आदि वेदोंका अध्ययन करना।
+यज्ञ -- अग्निहोत्रादि श्रौतयज्ञ और देवपूजनादि स्मार्तयज्ञ। स्वाध्याय -- अदृष्टलाभके लिये ऋक् आदि वेदोंका अध्ययन करना।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 देव-यज्ञादिर् इत्यादि-शब्देन पितृ-यज्ञो भूत-यज्ञो मनुष्य-यज्ञश् चेति त्रयम् उक्तम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+यक्ञम् ऎऩ्बदु सुरुदिगळिल् कूऱप्पट्टुळ्ळ अक्ऩिहोत्रा तिगळ्, तेवयक्ञम् मुदलियवैगळ् स्मिरुदियिल् कूऱप्पट्टवै।
+
+रिक् मुदलिय वेदङ्गळै ओदुदल् मऱुमैयिऩ् पॊरुट्टा कुम्, अदु स्वात्यायम् ऎऩप्पडुम्।
 
 </details>
 
@@ -178,6 +220,14 @@ Further,
 <details><summary>आनन्दगिरिः</summary>
 
 ब्रह्म-यज्ञस्य स्वाध्यायेन पृथक्-करणात्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तबस् ऎऩ्बदु सरीरत्तैप् पऱ्ऱियदु मुदलाग कूऱप्पडुगिऱदु। आर्जवम् ऎऩ्बदु ऎप्पॊऴुदुम् नेर्मैयुडऩ् इरुत्तलागुम्।
+
+मेलुम्-
 
 </details>
 

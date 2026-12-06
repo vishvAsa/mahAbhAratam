@@ -26,6 +26,12 @@ title = "24 पुरोधसाञ् च"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे पार्त्त! राज पुरोहिदर्गळुळ् नाऩ् मुक्कियमाऩ पुरो हिदरागिय पिरुहस्पदियाग इरुक्किऱेऩ्। एऩॆऩिल् इन्दिरऩुक् कुम् पिरदाऩ(मुक्किय) पुरोहिदर्। सेऩादिबदिगळिल् तेवर्गळिऩ् सेऩादिबदियागिय स्कन्दऩाग इरुक्किऱेऩ्। तेवर्गळाल् एऱ्पडुत् तप्पट्ट एरिगळुळ् नाऩ् समुत्तिरमाग इरुक्किऱेऩ्।
+
+</details>
+
 </details>
 
 स हि इन्द्रस्येति मुख्यः स्यात् पुरोधाः।   
@@ -39,6 +45,18 @@ Being as he is the priest of Indra, he should be the foremost. Senaninam, among 
 
 </details>
 
+<details><summary>हरिकृष्णदासः</summary>
+
+सेनापतियोंमें मैं देवोंका सेनापति कार्तिकेय हूँ तथा सरोवरोंमें अर्थात् जो देवनिर्मित सरोवर हैं उनमें समुद्र हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+पुरोहितेषु बृहस्पतेर्मुख्यत्वे हेतुमाह -- **स हीति।**
+
+</details>
+
 </details>
 
   
@@ -49,18 +67,6 @@ Being as he is the priest of Indra, he should be the foremost. Senaninam, among 
 <details><summary>गम्भीरानन्दः</summary>
 
 Sarasam, among large expanses of water, among reservoirs dug by gods (i.e. among nature reservoirs); I am sagarah, the sea.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-सेनापतियोंमें मैं देवोंका सेनापति कार्तिकेय हूँ तथा सरोवरोंमें अर्थात् जो देवनिर्मित सरोवर हैं उनमें समुद्र हूँ।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-पुरोहितेषु बृहस्पतेर्मुख्यत्वे हेतुमाह -- **स हीति।**
 
 </details>
 

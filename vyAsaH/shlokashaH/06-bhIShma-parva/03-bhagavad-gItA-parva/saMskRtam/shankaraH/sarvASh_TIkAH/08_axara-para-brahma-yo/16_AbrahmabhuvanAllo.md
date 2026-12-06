@@ -13,20 +13,28 @@ title = "16 आब्रह्मभुवनाल्लोकाः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-8.16 O Arjuna, all the lokah, worlds; abrahma-bhuvanat, together with the world of Brahma-bhuvana is that (place) in which creatures are born, and brahma-bhuvana means the world of Brahma; punah avartinah, are subject to return, are by nature liable to come again; Tu, but; kaunteya, O son of Kunti, na vidyate, there is no; punarjanma, rirth; upetya, after reaching; mam, Me alone. Why are all the worlds together with the realm of Brahma subject to return; Becuase they are limited by time.
+8.16 O Arjuna, all the lokah, worlds; abrahma-bhuvanat, together with the world of Brahma-bhuvana is that (place) in which creatures are born, and brahma-bhuvana means the world of Brahma; punah avartinah, are subject to return, are by nature liable to come again; Tu, but; kaunteya, O son of Kunti, na vidyate, there is no; punarjanma, rirth; upetya, after reaching; mam, Me alone.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.16॥ तो क्या आपके सिवा अन्य स्थानको प्राप्त होनेवाले पुरुष फिर संसारमें आते हैं इसपर कहा जाता है --, जिसमें प्राणी उत्पन्न होते और निवास करते हैं उसका नाम भुवन है ब्रह्मलोक ब्रह्मभुवन कहलाता है। हे अर्जुन ब्रह्मलोकपर्यन्त अर्थात् ब्रह्मलोकसहित समस्त लोक पुनरावर्ती हैं अर्थात् जिनमें जाकर फिर संसारमें जन्म लेना पड़े ऐसे हैं। परंतु हे कुन्तीपुत्र केवल एक मुझे प्राप्त होनेपर फिर पुनर्जन्म -- पुनरुत्पत्ति नहीं होती।
+॥8.16॥ तो क्या आपके सिवा अन्य स्थानको प्राप्त होनेवाले पुरुष फिर संसारमें आते हैं इसपर कहा जाता है --, जिसमें प्राणी उत्पन्न होते और निवास करते हैं उसका नाम भुवन है ब्रह्मलोक ब्रह्मभुवन कहलाता है। हे अर्जुन ब्रह्मलोकपर्यन्त अर्थात् ब्रह्मलोकसहित समस्त लोक पुनरावर्ती हैं अर्थात् जिनमें जाकर फिर संसारमें जन्म लेना पड़े ऐसे हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥8.16॥ अपाम सोमम् अमृता अभूम इति श्रुतेः स्वर्गादि-गतानाम् अपि समानैवानावृत्तिर् इत्य् आशङ्क्यते -- **किं पुनर् इति।** अर्थ-वाद-श्रुतौ कर्मिणाममृतत्वस्यापेक्षिकत्वं विवक्षित्वा परिहरति -- **उच्यत इति।** एतेन भूर्-आदि-लोक-चतुष्टयं प्रविष्टानां पुनर्-आवृत्ताव् अपि जन आदि-लोक-त्रयं प्राप्तानाम् अपुनर्-आवृत्तिर् इति विभागोक्तिरप्रामाणिकत्वाद् एव हेयेत्यवधेयम्। तर्हि तद्वद् एवेश्वरं प्राप्तानाम् अपि  
-पुनर्-आवृत्तिः शङ्क्यते नेत्य् आह -- **माम् इति।**
+पुनर्-आवृत्तिः शङ्क्यते नेत्य् आह -- **माम् इति।** यावत्-संपात-श्रुतिवदीश्वरं प्राप्तानां निवृत्ताविद्यानां पुनर्-आवृत्तिरप्रामाणिकीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदिल् पिराणिगळ् उऱ्पत्ति आगिऩ्ऱऩवो, ऎदिल् वसिक्किऩ् ऱदो अदऩुडैय पॆयर् पुवऩम्। पिरह्म पुवऩम्, पिरह्मलोगम् ऎऩ्बदु पॊरुळ्।
+
+हे अर्जुऩा! पिरह्म्मलोगम् मुदल् ऎल्ला लोगङ्गळुम् पुऩराविर्त्ति (मऱुबडियुम्, मऱुबडियुम् पिऱन्दु इऱत्तल्) उडैयदु। आगैयाल् ऎऩ् ऒरुवऩैये अडैन्ददाल् हे कौन्देय! पुऩर्जऩ्मम् (मऱुबडियुम्, मऱुबडियुम् पिऱत्तल्) ऎऩ्बदु किडैयादु।
 
 </details>
 
@@ -40,13 +48,25 @@ title = "16 आब्रह्मभुवनाल्लोकाः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-How;
+Why are all the worlds together with the realm of Brahma subject to return; Becuase they are limited by time. How;
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु हे कुन्तीपुत्र केवल एक मुझे प्राप्त होनेपर फिर पुनर्जन्म -- पुनरुत्पत्ति नहीं होती।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-यावत्-संपात-श्रुतिवदीश्वरं प्राप्तानां निवृत्ताविद्यानां पुनर्-आवृत्तिरप्रामाणिकीत्यर्थः। यस्य स्वाभाविकी वंश-प्रयुक्ता च शुद्धिस् तस्यैवोक्तेऽर्थे बुद्धिरुदेतीति मत्वा संबुद्धि-द्वयम्।
+यस्य स्वाभाविकी वंश-प्रयुक्ता च शुद्धिस् तस्यैवोक्तेऽर्थे बुद्धिरुदेतीति मत्वा संबुद्धि-द्वयम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरह्म्म लोगत्तुडऩ् ऎल्ला लोगङ्गळुम् एऩ् पुऩरावि रुत्ति उडैयऩवाय् इरुक्किऩ्ऱऩ। कालप्परिच्चिऩ्ऩमाय् इरुप् पदाल्, अदु ऎव्वाऱु-
 
 </details>
 

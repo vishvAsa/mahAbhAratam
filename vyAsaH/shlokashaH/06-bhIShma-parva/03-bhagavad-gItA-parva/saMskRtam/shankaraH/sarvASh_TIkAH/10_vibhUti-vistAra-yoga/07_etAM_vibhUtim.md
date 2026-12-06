@@ -11,7 +11,7 @@ title = "07 एतां विभूतिम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.7 Yah, one who; vetti, knows; tattvatah, truly, i.e. just as it is; etam, this, aforesaid; vibhutim. majesty, (divine) manifestations; \[Omnipresence.\] and yogam, yoga, action, My own ability to achieve \[God's omnipotence. (God's power of accomplishing the impossible.-M.S.)\]-or, the capacity for mystic powers, the omniscience resulting from yoga (meditation), is called yoga; sah, he; yujyate, becomes imbued with; avikampena, unwavering; yogena, Yoga, consisting in steadfastness in perfect knowledge. \[After realizing the personal God, he attains the transcendental Reality; the earlier knowledge leads to the latter.\] There is no samsayah, doubt; atra, about this. With what kind of unwavering Yoga does he become endued; This is being answered:
+10.7 Yah, one who; vetti, knows; tattvatah, truly, i.e. just as it is; etam, this, aforesaid; vibhutim. majesty, (divine) manifestations; \[Omnipresence.\] and yogam, yoga, action, My own ability to achieve \[God's omnipotence. (God's power of accomplishing the impossible.-M.S.)\]-or, the capacity for mystic powers, the omniscience resulting from yoga (meditation), is called yoga; sah, he; yujyate, becomes imbued with; avikampena, unwavering; yogena, Yoga, consisting in steadfastness in perfect knowledge.
 
 </details>
 
@@ -23,7 +23,15 @@ title = "07 एतां विभूतिम्"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.7॥ सोपाधिकं प्रभावं भगवतो दर्शयित्वा तज्ज्ञानफलमाह -- **एतामिति।** बुद्ध्याद्युपादानत्वेन विविधा भूतिर्भवनं वैभवं सर्वात्मकत्वं तदाह -- **विस्तारमिति।** ईश्वरस्य तत्तदर्थसंपादनसामर्थ्यं योगस्तदाह -- **आत्मन** **इति।** योगस्तत्फलमैश्वर्यं सर्वज्ञत्वं सर्वेश्वरत्वं च मदीयं शक्तिज्ञानलेशमाश्रित्य मन्वादयो भृग्वादयश्चेशते जानते च तदाह -- **अथवेति।**
+॥10.7॥ सोपाधिकं प्रभावं भगवतो दर्शयित्वा तज्ज्ञानफलमाह -- **एतामिति।** बुद्ध्याद्युपादानत्वेन विविधा भूतिर्भवनं वैभवं सर्वात्मकत्वं तदाह -- **विस्तारमिति।** ईश्वरस्य तत्तदर्थसंपादनसामर्थ्यं योगस्तदाह -- **आत्मन** **इति।** योगस्तत्फलमैश्वर्यं सर्वज्ञत्वं सर्वेश्वरत्वं च मदीयं शक्तिज्ञानलेशमाश्रित्य मन्वादयो भृग्वादयश्चेशते जानते च तदाह -- **अथवेति।** यथा तौ विभूतियोगौ तथा वेदनस्य निरङ्कुशत्वं दर्शयति -- **यथावदिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेले कूऱप्पट्ट ऎऩ्ऩुडैय विबूदियाऩदु विस्तारमाऩदु। योगत्तुडऩुम् युक्तियुडऩुम् कूडियदु ऎऩ्ऱाल् तऩ्ऩुडैय मायैयिऩ् सॆयल् अल्लदु योगत्तिऩाल् उण्डाऩ सर्वक्ञ तऩ्मैया किय सामर्त्तियत्तै (वल्लमै) योगम् ऎऩ्ऱु कूऱप्पडुगिऱदु। ऎवऩ् ऎऩ्ऩुडैय यदार्त्त तत्तुवत्तै अऱिगिऱाऩो
+
+अवऩ् सलऩमऱ्ऱयोगत्तिऩाल् यदार्त्त ञाऩत्तै स्तिरमा क(तिडमाग) अडैगिऱाऩ्। इन्द विषयत्तिल् सन्देहमे इल्लै।
 
 </details>
 
@@ -35,9 +43,21 @@ title = "07 एतां विभूतिम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+\[After realizing the personal God, he attains the transcendental Reality; the earlier knowledge leads to the latter.\] There is no samsayah, doubt; atra, about this. With what kind of unwavering Yoga does he become endued; This is being answered:
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-यथा तौ विभूतियोगौ तथा वेदनस्य निरङ्कुशत्वं दर्शयति -- **यथावदिति।** सोपाधिकं ज्ञानं निरुपाधिकज्ञाने द्वारमित्याह -- **सोऽविकम्पेनेति।** उक्तेऽर्थे प्रतिबन्धाभावमाह -- **नास्मिन्निति।**
+सोपाधिकं ज्ञानं निरुपाधिकज्ञाने द्वारमित्याह -- **सोऽविकम्पेनेति।** उक्तेऽर्थे प्रतिबन्धाभावमाह -- **नास्मिन्निति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पडिप्पट्ट सलऩमऱ्ऱयोगत्तै अडैगिऱाऩ् ऎऩ्ऱु कूऱुगिऱार्।
 
 </details>
 

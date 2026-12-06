@@ -10,7 +10,7 @@ title = "02 यं सन्न्यासमिति"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.2 Yam, that which is characterized by the giving up of all actions and their results; which prahuh, they, the knowers of the Vedas and the Smrtis, call; sannyasam iti, monasticism, in the real sense; viddhi, known; tam, that monasticism in the real sense; to be yogam, Yoga, consisting in the performance of actions, O Pandava. Accepting what kind of similarity between Karma-yoga, which is characterized by engagement (in actions), and its opposite, renunciation in the real sense, which is characterized by cessation from work, has their eation been stated; When such an apprehension arises, the answer is this; From the point of view of the agent, there does exist a simialrity of Karma-yoga with real renunciation.
+6.2 Yam, that which is characterized by the giving up of all actions and their results; which prahuh, they, the knowers of the Vedas and the Smrtis, call; sannyasam iti, monasticism, in the real sense; viddhi, known; tam, that monasticism in the real sense; to be yogam, Yoga, consisting in the performance of actions, O Pandava.
 
 </details>
 
@@ -23,8 +23,13 @@ title = "02 यं सन्न्यासमिति"
 <details><summary>आनन्दगिरिः</summary>
 
 ॥6.2॥ उत्तर-श्लोकस्य तात्पर्यं दर्शयितुं  
-व्यावर्त्यामाशङ्कां दर्शयति **ननु चेति।** प्रसिद्धिं परित्यज्याप्रसिद्धिर् उपादीयमाना प्रसिद्धि-विरुद्धेति चोद्यं दूषयति **नैष दोष इति।** उभयस्य साग्नौ सक्रिये च संन्यासित्वस्य योगित्वस्य चेत्य्-अर्थः। गुण-वृत्त्योभय-संपादनं प्रश्न-पूर्वकं प्रकटयति **तत् कथम् इत्य्-आदिना।** संभवति मुख्ये संन्यासित्वादौ किम् इति गौणम् उभयम् अभीष्टमित्याशङ्क्य  
-मुख्यस्य कर्मण्य-संभवाद् गौणम् एव स्तुति-सिद्ध्य्-अर्थं तदिष्टमित्य् अभिप्रेत्याह **न पुनर् इति।** चित्तव्याकुलत्व-हेतु-कामना-त्यागाच् चित्त-समाधान-सिद्धेर् योगित्वं कर्मिणोऽपि युक्तं संन्यासित्वं तु तस्य विरुद्धम् इति शङ्कमानं प्रत्युक्ते ऽर्थे श्लोकम् अवतारयति **इत्य्-एतम् इति।** परमार्थ-संन्यासं प्राहुर् इति संबन्धः।
+व्यावर्त्यामाशङ्कां दर्शयति **ननु चेति।** प्रसिद्धिं परित्यज्याप्रसिद्धिर् उपादीयमाना प्रसिद्धि-विरुद्धेति चोद्यं दूषयति **नैष दोष इति।** उभयस्य साग्नौ सक्रिये च संन्यासित्वस्य योगित्वस्य चेत्य्-अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे! पाण्डव! स्रुदि स्मिरुदिगळै अऱिन्द वित्वाऩ्गळ् कर्मङ्गळैयुम्, अदऩ् पलऩ्गळैयुम् तियागम् सॆय्दल् आगिय लक्षणङ्गळ् उडैयवऩे वास्तव सन्नियास ऎऩ्ऱु कूऱुगिऱार्गळ्, अन्द उण्मैयाऩ सन्नियासत्तै निष्काम कर्मङ्गळै अऩुष्ट्टित्तल् योगम् ऎऩ्ऱु अऱिन्दु कॊळ्
 
 </details>
 
@@ -42,7 +47,7 @@ title = "02 यं सन्न्यासमिति"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For he who is a monk in the real sense, from the very fact of his having given up all the means needed for accomplishing actions, gives up the thought of all actions and their results-the source of desire that leads to engagement in work. \[Thoughts about an object lead to the desire for it, which in turn leads to actions for getting it. (Also see note under 4.19)\] also, even while performing actions, gives up the thought for results.
+Accepting what kind of similarity between Karma-yoga, which is characterized by engagement (in actions), and its opposite, renunciation in the real sense, which is characterized by cessation from work, has their eation been stated; When such an apprehension arises, the answer is this; From the point of view of the agent, there does exist a simialrity of Karma-yoga with real renunciation. For he who is a monk in the real sense, from the very fact of his having given up all the means needed for accomplishing actions, gives up the thought of all actions and their results-the source of desire that leads to engagement in work.
 
 </details>
 
@@ -54,7 +59,16 @@ For he who is a monk in the real sense, from the very fact of his having given u
 
 <details><summary>आनन्दगिरिः</summary>
 
-इतीत्थं संन्यासस्य प्रामाणिकाभ्युपगतत्वादितीतिशब्दो योज्यः। योगं फल-तृष्णां परित्यज्य समाहित-चेतस्तयेति शेषः। यद् उक्तं संन्यासित्वं योगित्वं च गृहस्थस्य गौणम् इति तद् उत्तरार्धयोजनया प्रकटयितुमुत्तरार्धमुत्थापयति **कर्म-योगस्येति।** कर्मयोगस्य परमार्थ-संन्यासेन कर्तृद्वारकं साम्यमुक्तं व्यक्तीकरोति **यो हीति।** त्यक्तानि सर्वाणि कर्माणि साधनानि च येन स तथोक्तस्तस्य भावस्तत्ता तया सर्व-कर्म-विषयं तत्-फल-विषयं च संकल्पं त्यजतीत्यर्थः। संकल्प-त्यागे तत्-कार्य-कामत्यागस्तत्-त्यागे तज्-जन्य-प्रवृत्ति-त्यागश् च सिध्यतीत्यभिसंधाय विशिनष्टि **प्रवृत्तीति।**
+गुण-वृत्त्योभय-संपादनं प्रश्न-पूर्वकं प्रकटयति **तत् कथम् इत्य्-आदिना।** संभवति मुख्ये संन्यासित्वादौ किम् इति गौणम् उभयम् अभीष्टमित्याशङ्क्य  
+मुख्यस्य कर्मण्य-संभवाद् गौणम् एव स्तुति-सिद्ध्य्-अर्थं तदिष्टमित्य् अभिप्रेत्याह **न पुनर् इति।** चित्तव्याकुलत्व-हेतु-कामना-त्यागाच् चित्त-समाधान-सिद्धेर् योगित्वं कर्मिणोऽपि युक्तं संन्यासित्वं तु तस्य विरुद्धम् इति शङ्कमानं प्रत्युक्ते ऽर्थे श्लोकम् अवतारयति **इत्य्-एतम् इति।** परमार्थ-संन्यासं प्राहुर् इति संबन्धः। इतीत्थं संन्यासस्य प्रामाणिकाभ्युपगतत्वादितीतिशब्दो योज्यः। योगं फल-तृष्णां परित्यज्य समाहित-चेतस्तयेति शेषः। यद् उक्तं संन्यासित्वं योगित्वं च गृहस्थस्य गौणम् इति तद् उत्तरार्धयोजनया प्रकटयितुमुत्तरार्धमुत्थापयति **कर्म-योगस्येति।** कर्मयोगस्य परमार्थ-संन्यासेन कर्तृद्वारकं साम्यमुक्तं व्यक्तीकरोति **यो हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मयोगत्तोडु कूडिय पिरविर्त्ति लक्षणत्तिऱ्कुम् अदऱ्कु विबरीदमाऩ निविर्त्ति लक्षणत्तिऱ्कुम् ऒरे मादिरियाऩ (समाऩमाऩ) परमार्त्त सन्नियासत्तै अङ्गीगरित्तल् ऎव्वाऱु ऎऩ्ऱु सङ्गै ऎऴुम्बॊऴुदु कूऱुगिऱार्।
+
+परमार्त्त सन्नियासत्तिऱ्कु ऒप्पाग कर्मयोगत्तिऱ्कुम् कर्त्तुरु विषयत्तिल् समाऩत्तऩ्मै उळ्ळदु। ऎन्द परमार्त्त सन्नियासि इरुक्किऱाऩो अवऩ् सर्वगर्म सादऩङ्गळ्, सर्वगर्मङ्गळ् अदऩ् पलऩ्गळ् विषयमाऩ पिरविरुत्तिक्कु कारणमागिय कामम्, अदऩ् सङ्गल्बङ्गळैयुम् सन्नियासम् सॆय्गिऩ्ऱाऩ्। अदे पोल् कर्मयोगियुम् कर्मङ्गळै सॆय्दु कॊण्डे पल विषयमाऩ सङ्गल्बत्तै सन्नियसिक्किऱाऩ् ऎऩ्ऱु इन्द करुत्तैक् काण्बित्तुक् कूऱुगिऱार्।
 
 </details>
 
@@ -71,7 +85,7 @@ For he who is a monk in the real sense, from the very fact of his having given u
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Pointing out this idea, the Lord says: Hi, for; kascit, nobody, no man of action whosoever; asannyasta-sankalpah, who has not given up expactaions-one by whom has not been renounced expectation, anticipation, of results;bhavati, becomes, i.e. can become; yogi, a yogi, a man of concentration, because thought of results is the cause of the disturbance of mind. Therefore, any man of action who gives up the thought of results would become a yogi, a man of concentration with an unperturbed mind, because of his having given up thought of results which is the cause of mental distractions.
+\[Thoughts about an object lead to the desire for it, which in turn leads to actions for getting it. (Also see note under 4.19)\] also, even while performing actions, gives up the thought for results. Pointing out this idea, the Lord says: Hi, for; kascit, nobody, no man of action whosoever; asannyasta-sankalpah, who has not given up expactaions-one by whom has not been renounced expectation, anticipation, of results;bhavati, becomes, i.e. can become; yogi, a yogi, a man of concentration, because thought of results is the cause of the disturbance of mind.
 
 </details>
 
@@ -83,7 +97,13 @@ Pointing out this idea, the Lord says: Hi, for; kascit, nobody, no man of action
 
 <details><summary>आनन्दगिरिः</summary>
 
-कर्मिण्यपि यथोक्त-संकल्प-संन्यासित्वमस्तीत्याह **अयम् अपीति।** तद् अपरित्यागे व्याकुल-चेतस्तया कर्मानुष्ठानस्यैव दुःशकत्वादित्यर्थः। उक्तम् एव साम्यं व्यक्तीकुर्वन्व्यतिरेकं दर्शयति **इत्य्-एतम् इति।**
+त्यक्तानि सर्वाणि कर्माणि साधनानि च येन स तथोक्तस्तस्य भावस्तत्ता तया सर्व-कर्म-विषयं तत्-फल-विषयं च संकल्पं त्यजतीत्यर्थः। संकल्प-त्यागे तत्-कार्य-कामत्यागस्तत्-त्यागे तज्-जन्य-प्रवृत्ति-त्यागश् च सिध्यतीत्यभिसंधाय विशिनष्टि **प्रवृत्तीति।** कर्मिण्यपि यथोक्त-संकल्प-संन्यासित्वमस्तीत्याह **अयम् अपीति।** तद् अपरित्यागे व्याकुल-चेतस्तया कर्मानुष्ठानस्यैव दुःशकत्वादित्यर्थः। उक्तम् एव साम्यं व्यक्तीकुर्वन्व्यतिरेकं दर्शयति **इत्य्-एतम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पडियॆऩिल् पलविषयमाऩ सङ्गल्बत्तै विट्टॊऴिक्काद कर्मि ऒरु पॊऴुदुम् सित्तत्तिल् समादाऩत्तै अडैयमाट्टाऩ्, एऩॆऩिल् पल सङ्गल्बमाऩदु सित्त विक्षेबत्तिऩाल् उण्डाव ताल् योगियाग निलैबॆऱुवदु सम्बविक्कादु ऎऩ्बदु करुत्तु।
 
 </details>
 
@@ -97,13 +117,25 @@ Pointing out this idea, the Lord says: Hi, for; kascit, nobody, no man of action
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is the purport.
+Therefore, any man of action who gives up the thought of results would become a yogi, a man of concentration with an unperturbed mind, because of his having given up thought of results which is the cause of mental distractions.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 अर्थात् ऐसे पुरुषका चित्त समाधिस्थ होना सम्भव नहीं है क्योंकि फलका संकल्प ही चित्तके विक्षेपका कारण है। इसलिये जो कोई कर्मी फलविषयक संकल्पोंका त्याग कर देता है वही योगी होता है। अभिप्राय यह है कि चित्तविक्षेपका कारण जो फलविषयक संकल्प है उसके त्यागसे ही मनुष्य समाधानयुक्त यानी चित्तविक्षेपसे रहित योगी होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+फल-संकल्पापरित्यागे किम् इति समाधानवत्त्वाभावस्तत्राह **फलेति।** व्यतिरेकमुखेनोक्तमर्थमन्वयमुखेनोपसंहरति **तस्माद् इति।** हि शब्दार्थस्य यस्माद् इत्य् उक्तस्य तस्माद् इत्य् अनेन संबन्धः। कर्मिणं प्रति यथोक्त-विधौ हेतु-हेतुमद्भावम् अभिप्रेत्य द्वितीय-विधौ हेतुम् आह **चित्त-विक्षेपेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् ऎन्द ऒरु कर्मियाऩवऩ् पल सङ्गल्बत्तै सन्नियासम् सॆय्दाऩो (विट्टाऩो)अवऩे योगि। अवऩे सित्त समादाऩम् अडैन्दवऩ्। अवऩे विक्षिप्त सित्तम् अऱ्ऱवऩ् आवाऩ्। एऩॆऩिल् सित्त विक्षेबत्तिऱ्कु कारणमाऩ पल सङ्गल्बत्तै सन्नियासम् सॆय्दाल् ऎऩ्बदु अबिप्पिरायम्।
 
 </details>
 
@@ -115,6 +147,12 @@ This is the purport.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+This is the purport. Thus, because of the similarity of real monasticism with Karma-yoga from the point of veiw of giving up by the agent, Karma-yoga is extolled as monasticism in, 'That which they call monasticism, know that to be Yoga, O Pandava.' Since Karma-yoga, which is independent of results, is the remote help to Dhyana-yoga, therefore it has been praised as monasticism.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 इस प्रकार परमार्थसंन्यासकी और कर्मयोगकी कर्त्ताके भावसे सम्बन्ध रखनेवाली जो त्यागविषयक समानता है उसकी अपेक्षासे ही कर्मयोगकी स्तुति करनेके लिये यं संन्यासमिति प्राहुर्योगं तं विद्धि पाण्डव इस श्लोकमें उसे संन्यास बतलाया है।
@@ -123,7 +161,13 @@ This is the purport.
 
 <details><summary>आनन्दगिरिः</summary>
 
-फल-संकल्पापरित्यागे किम् इति समाधानवत्त्वाभावस्तत्राह **फलेति।** व्यतिरेकमुखेनोक्तमर्थमन्वयमुखेनोपसंहरति **तस्माद् इति।** हि शब्दार्थस्य यस्माद् इत्य् उक्तस्य तस्माद् इत्य् अनेन संबन्धः।
+पूर्व-श्लोके पूर्वोत्तरार्धाभ्याम् उक्तम् अनुवदति **एवम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु परमार्त्त सन्नियास, कर्मङ्गळुक्कु कर्त्तिरु पावरूब सम्बन्दत्तिऩाल् इरुवरुक्कुम् सन्नियासत्तिल् समत्तु वत्तै अऩुसरित्तु यं संन्यासमिति प्राहुर्योगं तं विद्धि पाण्डव - (यम् सन्नि यासमिदि प्राहुर्योगम् तम् वित्ति पाण्डव) ऎऩ्ऱु कर्मयो कत्तै पुगऴ्वदिऩ् पॊरुट्टु सन्नियासत्तुवमाऩदु कूऱप्पट्टदु।
 
 </details>
 
@@ -138,13 +182,13 @@ This is the purport.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thus, because of the similarity of real monasticism with Karma-yoga from the point of veiw of giving up by the agent, Karma-yoga is extolled as monasticism in, 'That which they call monasticism, know that to be Yoga, O Pandava.' Since Karma-yoga, which is independent of results, is the remote help to Dhyana-yoga, therefore it has been praised as monasticism. Thereafter, now the Lord shows how Karma-yoga is helpful to Dhyana-yoga:
+Thereafter, now the Lord shows how Karma-yoga is helpful to Dhyana-yoga:
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-कर्मिणं प्रति यथोक्त-विधौ हेतु-हेतुमद्भावम् अभिप्रेत्य द्वितीय-विधौ हेतुम् आह **चित्त-विक्षेपेति।** पूर्व-श्लोके पूर्वोत्तरार्धाभ्याम् उक्तम् अनुवदति **एवम् इति।**
+त्याऩयोगत्तिऱ्कु पलत्तिल् इच्चैयऱ्ऱगर्मयोगम् पहिरङ्ग सादऩम् ऎऩ्बदाल् सन्नियास योगमॆऩ्ऱु स्तुदि सॆय्दु इप्पॊऴुदु कर्मयोगम् तियाऩ योगत्तिऱ्कु ऎव्वाऱु सादऩम् आगिऱदु ऎऩ्बदैक् काण्बिक्किऱार्।
 
 </details>
 

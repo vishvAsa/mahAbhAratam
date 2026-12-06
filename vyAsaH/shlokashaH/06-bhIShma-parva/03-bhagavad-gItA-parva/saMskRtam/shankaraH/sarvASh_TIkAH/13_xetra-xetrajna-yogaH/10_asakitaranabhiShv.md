@@ -11,19 +11,27 @@ title = "10 असक्तिरनभिष्वङ्गः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.10 Asaktih, non-attachment-attachment means merely the kind for things arising from association; the absence of that is asaktih; and anabhisvangah, absence of fondness-abhisvangah, is in fact a special kind of attachment consisting of the idea of self-identification; as for instance, thinking 'I myself am happy,' or, 'I am sorrowful,' when somody else is happy or unhappy, and thinking 'I live', or, 'I shall die,' when some- body else lives or dies-With regard to what; In answer the Lord says: putra-dara-grhadisu, with regard to sons, wives, homes, etc. From the use of 'etc.' (it is understood that this fondness is) even with regard to others who are liked very much-retinue of sevants and so on.
+13.10 Asaktih, non-attachment-attachment means merely the kind for things arising from association; the absence of that is asaktih; and anabhisvangah, absence of fondness-abhisvangah, is in fact a special kind of attachment consisting of the idea of self-identification; as for instance, thinking 'I myself am happy,' or, 'I am sorrowful,' when somody else is happy or unhappy, and thinking 'I live', or, 'I shall die,' when some- body else lives or dies-With regard to what; In answer the Lord says: putra-dara-grhadisu, with regard to sons, wives, homes, etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.10॥
+॥13.10॥ तथा --, असक्ति -- आसत्तिनिमित्तक विषयोंमें प्रीतिमात्रका नाम सक्ति है; उसका अभाव। अनभिष्वंग -- अभिष्वगंका अभाव।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥13.9॥ ज्ञानस्यान्तरङ्गमेव हेत्वन्तरमाह -- **किञ्चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+असक्ति- पऱ्ऱुक्कु निमित्तमाग उळ्ळ विषयङ्गळिल् उळ्ळ प्रीदि (पिरियम्) मात्तिरम् पऱ्ऱागुम्। अदु इऩ्मै असक्ति ऎऩप्पडुम्(पऱ्ऱिऩ्मै ऎऩप्पडुम्)
+
+अनबिष्वङ्गम् - ऎऩ्ऱाल् पऱ्ऱिऩ्मैयिऩ् इऩ्ऩुमॊरु विसेषमागुम्।
 
 </details>
 
@@ -34,21 +42,21 @@ title = "10 असक्तिरनभिष्वङ्गः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-And since both these (absence of attachment and fondness) lead to Knowledge, therefore they are called Knowledge.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा --, असक्ति -- आसत्तिनिमित्तक विषयोंमें प्रीतिमात्रका नाम सक्ति है; उसका अभाव। अनभिष्वंग -- अभिष्वगंका अभाव। मोहपूर्वक अनन्य आत्मभावनारूप जो विशेष आसक्ति है उसका नाम अभिष्वंग है। जैसे दूसरेके सुखी या दुःखी होनेपर यह मानना कि मैं ही सुखीदुःखी हूँ।
+मोहपूर्वक अनन्य आत्मभावनारूप जो विशेष आसक्ति है उसका नाम अभिष्वंग है। जैसे दूसरेके सुखी या दुःखी होनेपर यह मानना कि मैं ही सुखीदुःखी हूँ। अथवा किसी अन्यके जीनेमरनेपर मैं ही जीता हूँ या मर जाऊँगा; ऐसा मानना।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 नन्वसक्तिरेवाभिष्वङ्गाभावस्तथाच पुनरुक्तिरित्याशङ्क्याभिष्वङ्गोक्तिद्वारा निरस्यति -- **अभिष्वङ्गो नामेति।** अन्यस्मिन्नेव पुत्रादावन्यत्वधिया तद्गते सुखादावात्मनि तद्भावनाख्यं शक्तिविशेषमेवोदाहरति -- **यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अबिष्वङ्गम्- ऎऩ्ऱाल् मोहत्तिऩाल् एऱ्पडुम् पऱ्ऱु, तऩ्ऩैत् तविर वेऱु ऒऩ्ऱैयुम् पाविक्कामल् ताऩुम् पॊरुळुम् ऒऩ्ऱॆऩ पाविक्कुम् पऱ्ऱागुम्। ऎव्वाऱु मऱ्ऱवर् कळिडत्तिल् सुगमो, तुक्कमो एऱ्पट्टाल् नाऩ् सुगि, तुक्कि ऎऩ्ऱुम् अव्वाऱे जीवित्तिरुक्कुम् मऱ्ऱवर्गळ् जीवित्तिरुन् दालुम्, मरणमडैन्दालुम् नाऩ् जीवित्तिरुक्किऱेऩ्, मरण मडैवेऩ् ऎऩ्ऱु करुदुगिऱाऩ्।
 
 </details>
 
@@ -59,15 +67,21 @@ And since both these (absence of attachment and fondness) lead to Knowledge, the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-अथवा किसी अन्यके जीनेमरनेपर मैं ही जीता हूँ या मर जाऊँगा; ऐसा मानना। ( ऐसा अभिष्वंग ) कहाँ होता है ( सो कहते हैं ) पुत्र; स्त्री और घर आदिमें अर्थात् पुत्रमें; स्त्रीमें; घरमें तथा आदि शब्दका ग्रहण होनेसे अन्य जो कोई दासवर्ग आदि अत्यन्त प्रिय होते हैँ उनमें भी।
+From the use of 'etc.' (it is understood that this fondness is) even with regard to others who are liked very much-retinue of sevants and so on.
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-उक्तविशेषणयोराकाङ्क्षाद्वारा विषयमाह -- **क्वेत्यादिना।** उक्तविशेषणयोर्ज्ञानशब्दस्योपपत्तिमाह -- **तच्चेति।**
+( ऐसा अभिष्वंग ) कहाँ होता है ( सो कहते हैं ) पुत्र; स्त्री और घर आदिमें अर्थात् पुत्रमें; स्त्रीमें; घरमें तथा आदि शब्दका ग्रहण होनेसे अन्य जो कोई दासवर्ग आदि अत्यन्त प्रिय होते हैँ उनमें भी।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱाऩ अबिष्वङ्गम् ऎङ्गु एऱ्पडुगिऱदु? ऎऩिल्, पुत्ति रर्गळिडत्तिलुम् मऩैवियिऩिडत्तुम्, वीडुगळिडत्तुम् मुदलिय वैगळ् ऎऩ्ऱु कूऱियदाल् मऱ्ऱमिगवुम् पिरियमाऩ वेलैक्कारर् कळिडत्तुम् एऱ्पडुगिऱदु। आगैयाल् इन्द असक्ति, अनबिष्वङ् गम् इरण्डुम् ञाऩत्तिऱ्कु हेदुवाय् इरुप्पदाल् ञाऩम् ऎऩ्ऱु कूऱप्पट्टदु।
 
 </details>
 
@@ -83,7 +97,7 @@ And since both these (absence of attachment and fondness) lead to Knowledge, the
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And nityam, constant; sama-cittatvam, eanimity of mind, mental eipoise;-with regard to what;-ista-anista-upapattisu, the attainment of the desirable and the undesirable; mental eipoise with regard to them, always, without exception. One does not become happy on the attainment of the desirable, nor does he become angry on the attainment of the undesirable.
+And since both these (absence of attachment and fondness) lead to Knowledge, therefore they are called Knowledge. And nityam, constant; sama-cittatvam, eanimity of mind, mental eipoise;-with regard to what;-ista-anista-upapattisu, the attainment of the desirable and the undesirable; mental eipoise with regard to them, always, without exception.
 
 </details>
 
@@ -95,7 +109,13 @@ And nityam, constant; sama-cittatvam, eanimity of mind, mental eipoise;-with reg
 
 <details><summary>आनन्दगिरिः</summary>
 
-सदा हर्षविषादशून्यमनस्त्वमपि ज्ञानहेतुरित्याह -- **नित्यं चेति।** तदेव विभजते -- **इष्टेति।**
+उक्तविशेषणयोराकाङ्क्षाद्वारा विषयमाह -- **क्वेत्यादिना।** उक्तविशेषणयोर्ज्ञानशब्दस्योपपत्तिमाह -- **तच्चेति।** सदा हर्षविषादशून्यमनस्त्वमपि ज्ञानहेतुरित्याह -- **नित्यं चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पॊऴुदुम् मऩम् समनिलैयिल् इरुप्पदु। ऎवैगळिल् ऎऩिल् पिरियमाऩवैगळिलुम्, पिरियमऱ्ऱवैगळिलुम् ऎप्पॊऴुदु मऩमाऩदु ऒरे पडित्ताय् इरुत्तल्। इष्ट वस्तु किडैप्प तिऩाल् सन्दोषमो, इष्ट्टमिल्लाद वस्तु अडैवदिऩाल् कोबमो एऱ्पडामल् समसित्तत्तुडऩ् इरुप्पदु। अन्द इन्द ऎप् पॊऴुदुम् उळ्ळ समसित्तत्वम् (ञाऩत्तिऱ्कु हेदुवाय् इरुप्प ताल्) ञाऩम् ऎऩप्पडुगिऱदु।
 
 </details>
 
@@ -110,7 +130,7 @@ And nityam, constant; sama-cittatvam, eanimity of mind, mental eipoise;-with reg
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And that constant eanimity of mind which is of this kind is Knowledge Further,
+One does not become happy on the attainment of the desirable, nor does he become angry on the attainment of the undesirable. And that constant eanimity of mind which is of this kind is Knowledge Further,
 
 </details>
 
@@ -122,7 +142,13 @@ And that constant eanimity of mind which is of this kind is Knowledge Further,
 
 <details><summary>आनन्दगिरिः</summary>
 
-तस्य ज्ञानहेतुत्वं निगमयति -- **तच्चैतदिति।**
+तदेव विभजते -- **इष्टेति।** तस्य ज्ञानहेतुत्वं निगमयति -- **तच्चैतदिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
 
 </details>
 

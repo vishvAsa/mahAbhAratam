@@ -12,7 +12,7 @@ title = "14 प्रशान्तात्मा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.14 Dharayan, holding; kaya-siro-girvam, the body (torso), head and neck; samam, erect; and acalam, still-movement is possible for one (even while) holding these erect; therefore it is specified, 'still'-; sthirah, being steady, i.e. remaining steady; sampreksya, looking svam nasikagram, at tip of his own nose -looking at it intently, as it were; ca, and; anavalokayan, not looking; disah, around, i.e. not glancing now and then in various directions-. The words 'as it were' are to be understood because what is intended here is not an injunction for looking at the tip of one's own nose!
+6.14 Dharayan, holding; kaya-siro-girvam, the body (torso), head and neck; samam, erect; and acalam, still-movement is possible for one (even while) holding these erect; therefore it is specified, 'still'-; sthirah, being steady, i.e. remaining steady; sampreksya, looking svam nasikagram, at tip of his own nose -looking at it intently, as it were; ca, and; anavalokayan, not looking; disah, around, i.e. not glancing now and then in various directions-. The words 'as it were' are to be understood because what is intended here is not an injunction for looking at the tip of one's own nose! What then; It is the fixing the gaze of the eyes by withdrawing it from external objects; and that is enjoined with a veiw to concentrating the mind. \[What is sought to be presented here as the primary objective is the concentration of mind. If the gaze be directed outward, then it will result in interrupting that concentration. Therefore the purpose is to first fix the gaze of the eyes within.\] If the intention were merely the looking at the tip of the nose, then the mind would remain fixed there itself, not on the Self!
 
 </details>
 
@@ -24,7 +24,13 @@ title = "14 प्रशान्तात्मा"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.14॥ योगं युञ्जानस्य विशेषणान्तराणि दर्शयति **किञ्चेति।** अन्तःकरणस्य प्रशान्ती राग-द्वेषादि-दोष-राहित्यं तस्याश् च प्रकर्षो रागादि-हेतोर् अपि निवृत्तिः विगत-भयत्वं सर्व-कर्म-परित्यागे शास्त्रीय-निश्चय-वशान् निः-संदिग्ध-बुद्धित्वम्।
+॥6.14॥ योगं युञ्जानस्य विशेषणान्तराणि दर्शयति **किञ्चेति।** अन्तःकरणस्य प्रशान्ती राग-द्वेषादि-दोष-राहित्यं तस्याश् च प्रकर्षो रागादि-हेतोर् अपि निवृत्तिः विगत-भयत्वं सर्व-कर्म-परित्यागे शास्त्रीय-निश्चय-वशान् निः-संदिग्ध-बुद्धित्वम्। भिक्षा-भुक्त्यादीत्यादि-शब्देन त्रिषवण-स्नानशौचाचमनादि गृह्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नऩ्ऱाग सान्दमडैन्द अन्दक्करणम् उडैयवऩ् ऎवऩो अवऩ् पिरसान्दात्मा। पयम् अऱ्ऱवऩ् विगदबी: पिरह्म्मच्चरिय विरदम् ऎऩ्ऱाल् कुरुविऱ्कु पणिविडै, पिक्षाऩ्ऩम् पुजित्तल् मुदलियवै। अदिलेये निलैत्तु अऩुष्ट्टाऩम् सॆय्बवऩ् (कडैप्पिडिप्पवऩ्) पिरह्म्मच्चारि विरदऩ् ऎऩ्बदु पॊरुळ्। मेलुम् मऩदिऩुडैय विरुत्तिगळै अडक्कि परमेस्वरऩागिय ऎऩ्ऩिडत् तिऩे सित्तत्तै वैत्तु उळ्ळवऩ् मत्सित्त: अप्पडिप्पट्टवऩ् समाहिद सित्तत्तै अडैन्दु इरुक्क वेण्डुम्। आऩाल् अवऩ् अवऩैये मेलागक् करुदामल् ऎऩ्ऩैये मेलाग (स्रेष्ट्टमाग) करुदुगिऱाऩ्। ऎवऩ् ऎऩ्ऩै तऩक्कु मेलाग करुदुगिऱाऩो अवऩ् मत्पर:
 
 </details>
 
@@ -38,13 +44,13 @@ title = "14 प्रशान्तात्मा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-What then; It is the fixing the gaze of the eyes by withdrawing it from external objects; and that is enjoined with a veiw to concentrating the mind. \[What is sought to be presented here as the primary objective is the concentration of mind. If the gaze be directed outward, then it will result in interrupting that concentration. Therefore the purpose is to first fix the gaze of the eyes within.\] If the intention were merely the looking at the tip of the nose, then the mind would remain fixed there itself, not on the Self! In, 'Making the mind fixed in the Self' (25), the Lord will speak of concentrating the mind verily on the Self. Therefore, owing to the missing word iva (as it were), it is merely the withdrawl of the gaze that is implied by sampreksya (looking). Further, prasantatma, with a placid mind, with a mind completely at peace; vigata-bhih, free from fear sthitah, firm; brahmacari-vrate, in the vow of a celibate, the vow cosisting in serivce of the teacher, eating food got by beggin, etc.-firm in that, i.e. he should follow these; besides, mat-cittah, with the mind fixed on Me who am the supreme God; samyamya, by controlling; manah, the mind, i.e. by stopping the modifications of the mind; yuktah, through concentration, i.e. by becoming concentrated; asita, he should remain seated; matparah, with Me as the supreme Goal.
+In, 'Making the mind fixed in the Self' (25), the Lord will speak of concentrating the mind verily on the Self. Therefore, owing to the missing word iva (as it were), it is merely the withdrawl of the gaze that is implied by sampreksya (looking). Further, prasantatma, with a placid mind, with a mind completely at peace; vigata-bhih, free from fear sthitah, firm; brahmacari-vrate, in the vow of a celibate, the vow cosisting in serivce of the teacher, eating food got by beggin, etc.-firm in that, i.e. he should follow these; besides, mat-cittah, with the mind fixed on Me who am the supreme God; samyamya, by controlling; manah, the mind, i.e. by stopping the modifications of the mind; yuktah, through concentration, i.e. by becoming concentrated; asita, he should remain seated; matparah, with Me as the supreme Goal.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-भिक्षा-भुक्त्यादीत्यादि-शब्देन त्रिषवण-स्नानशौचाचमनादि गृह्यते। विशेषणान्तरम् आह **किञ्चेति।** उपसंहृत्य योग-निष्ठो भवेद् इति शेषः। मनो-वृत्त्य्-उपसंहारे ध्यानम् अपि न सिध्येत् तस्य तद् वृत्त्य्-आवृत्ति-रूपत्वाद् इत्य् आशङ्क्याह **मच्चित्त इति।**
+विशेषणान्तरम् आह **किञ्चेति।** उपसंहृत्य योग-निष्ठो भवेद् इति शेषः। मनो-वृत्त्य्-उपसंहारे ध्यानम् अपि न सिध्येत् तस्य तद् वृत्त्य्-आवृत्ति-रूपत्वाद् इत्य् आशङ्क्याह **मच्चित्त इति।**
 
 </details>
 
@@ -58,19 +64,25 @@ What then; It is the fixing the gaze of the eyes by withdrawing it from external
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Some passionate person may have his mind on a woman, but he does not accept the woman as his supreme Goal. What then; He accepts the king or Sive as his goal.
+Some passionate person may have his mind on a woman, but he does not accept the woman as his supreme Goal.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-कोई स्त्रीप्रेमी स्त्रीमें चित्तवाला हो सकता है परंतु वह स्त्रीको सबसे श्रेष्ठ नहीं समझता।
+कोई स्त्रीप्रेमी स्त्रीमें चित्तवाला हो सकता है परंतु वह स्त्रीको सबसे श्रेष्ठ नहीं समझता। तो किसको समझता है वह राजाको या महादेवको स्त्रीकी अपेक्षा श्रेष्ठ समझता है परंतु यह साधक तो चित्त भी मुझमें ही रखता है और मुझे ही सबसे अधिक श्रेष्ठ भी समझता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-विषयान्तर-विषयम् अनो-वृत्त्य्-उपसंहारेणात्मन्येव तन्-नियमनान्न ध्यानानुपपत्तिर् इत्यर्थः।
+विषयान्तर-विषयम् अनो-वृत्त्य्-उपसंहारेणात्मन्येव तन्-नियमनान्न ध्यानानुपपत्तिर् इत्यर्थः। मच्-चित्तत्वेनैव मत्-परत्वस्य सिद्धत्वान् मत्पर इति पृथग्-विशेषणमनर्थकमित्याशङ्क्याह **भवतीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कामविगारमुडैयवऩ् स्तिरीयिऩिडत्तिलेये सित्तत्तै सॆलुत्ति इरुन्दालुम् अवळै ऎल्लोरिलुम् मेलाऩवळाग करुदुवदिल्लै। आऩाल् अरसऩैयावदु अल्लदु महादेवऩै यावदु मेलाऩवऩागक् कॊळ्गिऱाऩ्। आऩाल् इवऩो ऎऩ्ऩिडत्तिलेये मऩदैच् चॆलुत्ति ऎऩ्ऩैये मेलाऩवऩागक् कॊळ्गिऱाऩ्।
 
 </details>
 
@@ -84,19 +96,19 @@ Some passionate person may have his mind on a woman, but he does not accept the 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But this one (the yogi) not only has his mind on Me but has Me as his Goal. After that, now is being stated the result of Yoga:
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-तो किसको समझता है वह राजाको या महादेवको स्त्रीकी अपेक्षा श्रेष्ठ समझता है परंतु यह साधक तो चित्त भी मुझमें ही रखता है और मुझे ही सबसे अधिक श्रेष्ठ भी समझता है।
+What then; He accepts the king or Sive as his goal. But this one (the yogi) not only has his mind on Me but has Me as his Goal. After that, now is being stated the result of Yoga:
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-मच्-चित्तत्वेनैव मत्-परत्वस्य सिद्धत्वान् मत्पर इति पृथग्-विशेषणमनर्थकमित्याशङ्क्याह **भवतीति।** अन्तःकरण-शुद्धिर् योगस्यावान्तर-फलम्।
+अन्तःकरण-शुद्धिर् योगस्यावान्तर-फलम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिऱगु इप्पॊऴुदु योगत्तिऩ् पलऩ् कूऱप्पडुगिऱदु।
 
 </details>
 

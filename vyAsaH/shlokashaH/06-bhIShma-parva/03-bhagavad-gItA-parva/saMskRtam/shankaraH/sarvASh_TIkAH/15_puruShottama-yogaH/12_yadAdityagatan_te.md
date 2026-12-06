@@ -12,19 +12,25 @@ title = "12 यदादित्यगतन् तेजो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-15.12 Yat, that which is; aditya-gatam, in the sun, which abides in the sun;-what is that-the tejah, light, brilliance, radiance; which bhasayate, illumines, reveals; akhilam, the whole, entire; jagat, world; yat, that ulluminating light which is; candramasi, in the moon; ca, and yat, which is; agnau, in fire, the carrier of oblations; viddhi, know; tat, that; tejah, light; to be mamakam, Mine.
+15.12 Yat, that which is; aditya-gatam, in the sun, which abides in the sun;-what is that-the tejah, light, brilliance, radiance; which bhasayate, illumines, reveals; akhilam, the whole, entire; jagat, world; yat, that ulluminating light which is; candramasi, in the moon; ca, and yat, which is; agnau, in fire, the carrier of oblations; viddhi, know; tat, that; tejah, light; to be mamakam, Mine. That light belong to Me who am Visnu.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.12॥
+॥15.12॥ सबको प्रकाशित करनेवाली अग्नि; सूर्य आदि ज्योतियाँ भी जिस परमपदको प्रकाशित नहीं कर सकतीं; जिस परमपदको प्राप्त हुए मुमुक्षुजन फिर संसारकी ओर नहीं लौटते; जैसे घट आदिके आकाश महाकाशके अंश हैं; वैसे ही उपाधिजनित भेदसे विभिन्न हुए जीव; जिस परमपदके ( कल्पितभावसे ) अंश हैं; उस परमपदका; सर्वात्मत्व और समस्त व्यवहारका आधारत्व; बतलानेकी इच्छासे भगवान् चार श्लोकोंद्वारा संक्षेपसे विभूतियोंका वर्णन करते हैं --, जो तेजदीप्ति प्रकाश; सूर्यमें स्थित हुआ अर्थात् सूर्यके आश्रित हुआ समस्त जगत्को प्रकाशित करता है; जो प्रकाश करनेवाला तेज शशाङ्क -- चन्द्रमामें स्थित है और जो अग्निमें वर्तमान है; उस तेजको तू मुझ विष्णुकी अपनी ज्योति समझ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.12॥ अनन्तर-श्लोक-चतुष्टयस्य वृत्तानुवाद-द्वारा तात्पर्यार्थम् आह -- **यत् पदम् इति।**
+॥15.12॥ अनन्तर-श्लोक-चतुष्टयस्य वृत्तानुवाद-द्वारा तात्पर्यार्थम् आह -- **यत् पदम् इति।** जीवात्मत्वेन चिद्-रूपत्वम् उक्त्वा तदीयचैतन्येनादित्यादीनामवभासकत्वाच् च ब्रह्मणश् चिद्-रूपत्वमित्याह -- **यद् आदित्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सूरियऩ् ऎदै आसिरयित्तु इन्द जगत् मुऴुवदैयुम् पिरगा सिक्कच् चॆय्गिऩ्ऱदु। ऎदु सन्दिरऩ् मुदलियैैवगळिलुम् अक् किऩियिलुम् इरुक्किऱदो अदु तेजस् आगुम्। अन्द तेजस् विष्णुवागिय ऎऩ्ऩुडैय ज्योदि ऎऩ्ऱु अऱि।
 
 </details>
 
@@ -39,13 +45,25 @@ title = "12 यदादित्यगतन् तेजो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That light belong to Me who am Visnu. Or: The light that is Consciousness, which is in the sun, which is in the moon, and which is in fire, know that light to be Mine.
+Or: The light that is Consciousness, which is in the sun, which is in the moon, and which is in fire, know that light to be Mine. That light belongs to Me who am Visnu.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-सबको प्रकाशित करनेवाली अग्नि; सूर्य आदि ज्योतियाँ भी जिस परमपदको प्रकाशित नहीं कर सकतीं; जिस परमपदको प्राप्त हुए मुमुक्षुजन फिर संसारकी ओर नहीं लौटते; जैसे घट आदिके आकाश महाकाशके अंश हैं; वैसे ही उपाधिजनित भेदसे विभिन्न हुए जीव; जिस परमपदके ( कल्पितभावसे ) अंश हैं; उस परमपदका; सर्वात्मत्व और समस्त व्यवहारका आधारत्व; बतलानेकी इच्छासे भगवान् चार श्लोकोंद्वारा संक्षेपसे विभूतियोंका वर्णन करते हैं --, जो तेजदीप्ति प्रकाश; सूर्यमें स्थित हुआ अर्थात् सूर्यके आश्रित हुआ समस्त जगत्को प्रकाशित करता है; जो प्रकाश करनेवाला तेज शशाङ्क -- चन्द्रमामें स्थित है और जो अग्निमें वर्तमान है; उस तेजको तू मुझ विष्णुकी अपनी ज्योति समझ। अथवा जो तेज यानी चैतन्यमय ज्योति; सूर्यमें स्थित है; तथा जो चन्द्रमा और अग्निमें स्थित है; उस तेजको तू मुझ विष्णुकी स्वकीय ( चेतनमयी ) ज्योति समझ।
+अथवा जो तेज यानी चैतन्यमय ज्योति; सूर्यमें स्थित है; तथा जो चन्द्रमा और अग्निमें स्थित है; उस तेजको तू मुझ विष्णुकी स्वकीय ( चेतनमयी ) ज्योति समझ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+चिद्-रूपस्यैव ब्रह्मणः सर्वात्मकत्व-प्रतिपादकत्वेन श्लोकं व्याचष्टे -- **यद् इत्य्-आदिना।** आदित्यादौ तत्र तत्र स्थितं ब्रह्म-चैतन्य-ज्योतिः सर्वावभासकमित्यर्थः। ब्रह्मणः सर्वज्ञत्वेन चिद्-रूपत्वम् अत्र विवक्षितम् इति व्याख्यान्तरम् आह -- **अथवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अल्लदु सूरियऩिडत्तिल् इरुक्कुम् तेजस् ऎऩप्पडुम् सैदऩ्यात्मगमाऩ ज्योदियाऩदु ऎदुवो अदु सन्दिरऩिडत् तिलुम्, अक्ऩियिलुम् इरुक्किऱदु। अन्द तेजस् विष्णुवागिय ऎऩ्ऩुडैय ज्योदि ऎऩ्ऱु अऱि।
 
 </details>
 
@@ -57,12 +75,6 @@ That light belong to Me who am Visnu. Or: The light that is Consciousness, which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-That light belongs to Me who am Visnu. Objection; Is it not that the light that is Consciousness exists eally in the moving and the non-moving; Such being the case, why is this particular mention, 'That light in the sun which…,'etc; Reply: This defect does not arise, because, owing to the abundance of the sattva ality, there can be an abundane \[Ast. reads avistaratva (amplitude) in place of adhikya.-Tr.\] (of Consciousness).
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 पू₀ -- वह चेतनमयी ज्योति तो चराचर; सभी पदार्थोंमें समानभावसे स्थित है; फिर यह विशेषता कैसे बतलायी कि जो तेज सूर्यमें स्थित है इत्यादि।
@@ -71,7 +83,13 @@ That light belongs to Me who am Visnu. Objection; Is it not that the light that 
 
 <details><summary>आनन्दगिरिः</summary>
 
-जीवात्मत्वेन चिद्-रूपत्वम् उक्त्वा तदीयचैतन्येनादित्यादीनामवभासकत्वाच् च ब्रह्मणश् चिद्-रूपत्वमित्याह -- **यद् आदित्येति।** चिद्-रूपस्यैव ब्रह्मणः सर्वात्मकत्व-प्रतिपादकत्वेन श्लोकं व्याचष्टे -- **यद् इत्य्-आदिना।** आदित्यादौ तत्र तत्र स्थितं ब्रह्म-चैतन्य-ज्योतिः सर्वावभासकमित्यर्थः।
+चैतन्य-ज्योतिषः सर्वत्राविशेषादाद् इत्यादि-गतत्व-विशेषणम् अयुक्तम् इति शङ्कते -- **नन्व् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आऩाल् इन्द सैदऩ्य मयमाऩ ज्योदि सरासरमाऩ ऎल्ला पॊरुळ्गळिलुम् समाऩमाग इरुक्किऱदु ऎऩिल् ऎदऱ्काग विसेषमाग सूरियऩिडत्तिल् इरुक्कुम् ज्योदि ऎऩ्बदु मुदलिय वैगळाल् कूऱप्पडुगिऱदु।
 
 </details>
 
@@ -86,19 +104,25 @@ That light belongs to Me who am Visnu. Objection; Is it not that the light that 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Since in the sun etc. the sattva is very much in evidence, is greatly brilliant, therefore there is an abundance of the light (of Consciousness) in them alone. And so it (sun etc.) is specially mentioned.
+Objection; Is it not that the light that is Consciousness exists eally in the moving and the non-moving; Such being the case, why is this particular mention, 'That light in the sun which…,'etc; Reply: This defect does not arise, because, owing to the abundance of the sattva ality, there can be an abundane \[Ast. reads avistaratva (amplitude) in place of adhikya.-Tr.\] (of Consciousness). Since in the sun etc. the sattva is very much in evidence, is greatly brilliant, therefore there is an abundance of the light (of Consciousness) in them alone. And so it (sun etc.) is specially mentioned. But it is not that it (Consciousness) is abundant only there.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उ₀ -- सत्त्व -- स्वच्छताकी अधिकतासे उनमें अधिकता सम्भव होनेके कारण यह दोष नहीं है क्योंकि सूर्य आदिमें सत्त्वअत्यन्त प्रकाश अत्यन्त स्वच्छता है; अतः उनमें ही ब्रह्मज्योति अत्यन्त प्रत्यक्ष प्रतिभासित होती है; इसीसे उनकी विशेषता बतलायी गयी है।
+उ₀ -- सत्त्व -- स्वच्छताकी अधिकतासे उनमें अधिकता सम्भव होनेके कारण यह दोष नहीं है क्योंकि सूर्य आदिमें सत्त्वअत्यन्त प्रकाश अत्यन्त स्वच्छता है; अतः उनमें ही ब्रह्मज्योति अत्यन्त प्रत्यक्ष प्रतिभासित होती है; इसीसे उनकी विशेषता बतलायी गयी है। यह बात नहीं कि वहीं कुछ बह्मज्योति अधिक है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ब्रह्मणः सर्वज्ञत्वेन चिद्-रूपत्वम् अत्र विवक्षितम् इति व्याख्यान्तरम् आह -- **अथवेति।** चैतन्य-ज्योतिषः सर्वत्राविशेषादाद् इत्यादि-गतत्व-विशेषणम् अयुक्तम् इति शङ्कते -- **नन्व् इति।** सर्वत्र सत्त्वे ऽपि क्वचिद् एवाभिव्यक्ति-विशेषाद् विशेषणम् इति परिहरति -- **नैष दोष इति।**
+सर्वत्र सत्त्वे ऽपि क्वचिद् एवाभिव्यक्ति-विशेषाद् विशेषणम् इति परिहरति -- **नैष दोष इति।** तद् एव प्रपञ्चयति -- **आदित्यादिष्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदु तोषम् इल्लै। एऩॆऩिल् सत्तुवगुणम् अदिगमाग इरुक्कुमिडत्तिल् (ज्योदि) अदिगमागप् पुलप्पडुगिऱदु। सूरियऩ् मुदलियवैगळिडत्तिल् सत्तुवगुणम् अदिगमाग इरुप्पदाल् अदिगमाग वॆळिप्पडुगिऱदु। अदिगमाग स्वच्चमायिरुक्किऱदु। अवैगळिडत्तिल् (पिरह्म्म) जोदि मिगवुम् पिरत्यक्षमाग पुलप्पडुगिऱदिऩाल् अदऱ्कु विसेषत् तऩ्मै कूऱप्पडुगिऱदु। आदित्यादिगळिडत्तिल् ज्योदि अदिगमाग इरुक्किऱदु ऎऩ्बदु अल्ल। (समाऩमागवे ऎङ्गुम् इरुक्किऱदु)
 
 </details>
 
@@ -111,19 +135,25 @@ Since in the sun etc. the sattva is very much in evidence, is greatly brilliant,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But it is not that it (Consciousness) is abundant only there. Indeed, as in the world, a face, though in the same position, is not reflected in wood, a wall, etc., but in a mirror etc. it is reflected according to the degree in which they are more and more transparent, so is it here.
+Indeed, as in the world, a face, though in the same position, is not reflected in wood, a wall, etc., but in a mirror etc. it is reflected according to the degree in which they are more and more transparent, so is it here.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यह बात नहीं कि वहीं कुछ बह्मज्योति अधिक है। जैसे संसारमें देखा जाता है कि समान भावसे सम्मुखसामने स्थित होनेपर भी; काष्ठ या भित्ति आदिमें मुखका प्रतिबिम्ब नहीं दीखता; पर दर्पण आदि पदार्थमें; जो जितना स्वच्छ और स्वच्छतर होता है उसमें उसी तारतम्यसे; स्वच्छ और स्वच्छतर दीखता है; वैसे ही ( इस विषयमें समझो )।
+जैसे संसारमें देखा जाता है कि समान भावसे सम्मुखसामने स्थित होनेपर भी; काष्ठ या भित्ति आदिमें मुखका प्रतिबिम्ब नहीं दीखता; पर दर्पण आदि पदार्थमें; जो जितना स्वच्छ और स्वच्छतर होता है उसमें उसी तारतम्यसे; स्वच्छ और स्वच्छतर दीखता है; वैसे ही ( इस विषयमें समझो )।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तद् एव प्रपञ्चयति -- **आदित्यादिष्विति।** सर्वत्र चैतन्य-ज्योतिषस्तुल्यत्वे ऽपि क्वचिद् एवाभिव्यक्त्या विशेषणोपपत्तिं दृष्टान्तेन स्पष्टयति -- **यथाहीति।**
+सर्वत्र चैतन्य-ज्योतिषस्तुल्यत्वे ऽपि क्वचिद् एवाभिव्यक्त्या विशेषणोपपत्तिं दृष्टान्तेन स्पष्टयति -- **यथाहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु उलगिल् मुगमाऩदु समाऩमाग इरुन्दबोदिलुम् कट्टै, सुवर् मुदलियवैगळिल् तोऩ्ऱादु। आऩाल् स्वच्चमाग वुम्, अदिग स्वच्चमागवुम् उळ्ळ कण्णाडिगळिल् (मुगमाऩदु) अदऱ्केऱ्ऱवाऱु तॆळिवागवो, मिगत्तॆळिवागवो तोऩ्ऱुगि ऱदु पोल् आगुम्।
 
 </details>
 
@@ -137,6 +167,12 @@ But it is not that it (Consciousness) is abundant only there. Indeed, as in the 
 <details><summary>गम्भीरानन्दः</summary>
 
 Further,
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
 
 </details>
 

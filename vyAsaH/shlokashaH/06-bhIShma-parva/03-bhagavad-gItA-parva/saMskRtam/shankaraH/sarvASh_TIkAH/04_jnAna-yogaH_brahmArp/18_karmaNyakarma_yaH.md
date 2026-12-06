@@ -17,7 +17,7 @@ title = "18 कर्मण्यकर्म यः"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.18॥
+॥4.18॥ कर्मादिका वह तत्त्व क्या है जो कि जाननेयोग्य है जिसके लिये आपने यह प्रतिज्ञा की थी कि कहूँगा। इसपर कहते हैं जो कुछ किया जाय उस चेष्टामात्रका नाम कर्म है। उस कर्ममें जो अकर्म देखता है अर्थात् कर्मका अभाव देखता है तथा अकर्ममें शरीरादिकी चेष्टाके अभावमें जो कर्म देखता है। अर्थात् कर्मका करना और न करना दोनों ही कर्ताके अधीन हैं। तथा आत्मतत्त्वकी प्राप्तिसे पूर्व अज्ञानावस्थामें ही सब क्रियाकारक आदि व्यवहार है ( इसीलिये कर्मका त्याग भी कर्म ही है ) इस प्रकार जो अकर्ममें कर्म देखता है। वह मनुष्योंमें बुद्धिमान् है वह योगी है और वह समस्त कर्मोंको करनेवाला है इस प्रकार कर्ममें अकर्म और अकर्ममें कर्म देखनेवालेकी स्तुति की जाती है।
 
 </details>
 
@@ -29,6 +29,14 @@ title = "18 कर्मण्यकर्म यः"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सॆय्यप्पडुगिऱदु ऎऩ्बदु सॆयल् अल्लदु कर्मम् (तॊऴिल्) ऎऩप् पडुम्। अन्द कर्मत्तिल् ऎवऩ् कर्म अबावत्तै अदावदु अगर्मत् तैप् पार्क्किऱाऩो। अव्वाऱेअगर्मत्तिल् सरीरादि सेष्ट्टैगळ् अऱ्ऱदिल् कर्मावैप् पार्क्किऱाऩो। इदऩ् पॊरुळ् ऎऩ्ऩवॆऩिल् कर्मत्तैच् चॆय्दल्, कर्मत्तैच् चॆय्यामल् इरुत्तल् इवै इरण् डुम् कर्त्ताविऩुडैय अदीऩमागिऱदु। अव्वाऱेआत्मदत्तुवत्तै अऱिवदऱ्कु मुऩ् अक्ञाऩ अवस्तैयिल् ऎल्ला किरिया कारगङ्गळागिय वियवहारङ्गळ् इरुक्कुम्। इव्वाऱु अवित्तिया अवस्तैयिल् अगर्माविल् कर्मत्तैप् पार्क्किऱाऩ्।
+
+ऎवऩ् कर्मत्तिल् अगर्मत्तैप् पार्क्किऱाऩो अगर्मत्तिल् कर्मत्तैप् पार्क्किऱाऩो अवऩ् मऩिदर्गळुल् पुत्तिमाऩ्, योगि, ऎल्ला कर्मङ्गळैयुम् सॆय्दु मुडित्तवऩ् ऎऩ्ऱु तुदिक्कप्पडुगिऱाऩ्।
+
+</details>
+
 </details>
 
   
@@ -37,15 +45,27 @@ title = "18 कर्मण्यकर्म यः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+One who discriminates between action and actions. One who discriminates between action and inaction is praised thus. Objection: Well, what is meant by this contradictory statement, 'He who finds inaction in action', and 'action in inaction'; For action cannot become inaction, nor inaction action.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-कर्मादिका वह तत्त्व क्या है जो कि जाननेयोग्य है जिसके लिये आपने यह प्रतिज्ञा की थी कि कहूँगा। इसपर कहते हैं जो कुछ किया जाय उस चेष्टामात्रका नाम कर्म है।
+पू₀ जो कर्ममें अकर्म देखता है और अकर्ममें कर्म देखता है यह विरुद्ध बात किस भावसे कही जा रही है क्योंकि कर्म तो अकर्म नहीं हो सकता और अकर्म कर्म नहीं हो सकता तब देखनेवाला विरुद्ध कैसे देखे उ₀ वास्तवमें जो अकर्म है वही मूढमति लोगोंको कर्मके सदृश भास रहा है और उसी तरह कर्म अकर्मके सदृश भास रहा है उसमें यथार्थ तत्त्व देखनेके लिये भगवान्ने कर्मणि अकर्म यः पश्येत् इत्यादि वाक्य कहे हैं इसलिये ( उनका कहना ) विरुद्ध नहीं है क्योंकि बुद्धिमान् आदि विशेषण भी तभी सम्भव हो सकते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-श्लोकस्य शब्दोत्थे ऽर्थे दर्शिते तात्पर्यार्था-परिज्ञानान् मिथो विरोधं शङकते **नन्व् इति।** कथम् इदं विरुद्धमित्याशङ्क्य कर्मणीति विषय-सप्तमी वा स्याद् अधिकरण-सप्तमी वेति विकल्प्याद्ये ऽन्याकारं ज्ञानम् अन्यावलम्बनम् इति स्पष्टो विरोधः स्याद् इत्य् आह **नहीति।**
+श्लोकस्य शब्दोत्थे ऽर्थे दर्शिते तात्पर्यार्था-परिज्ञानान् मिथो विरोधं शङ्कते **नन्व् इति।** कथम् इदं विरुद्धमित्याशङ्क्य कर्मणीति विषय-सप्तमी वा स्याद् अधिकरण-सप्तमी वेति विकल्प्याद्ये ऽन्याकारं ज्ञानम् अन्यावलम्बनम् इति स्पष्टो विरोधः स्याद् इत्य् आह **नहीति।** अन्यस्यान्य् आत्मता-योगात् कर्माकर्मणोरभेदासंभवादकर्माकारं कर्मावलम्बनं ज्ञानमयुक्तमित्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मत्तिल् अगर्मत्तैप् पार्क्किऱाऩ्, अगर्मत्तिल् कर्मत्तैप् पार्क्किऱाऩ् ऎऩ्ऱु ऎदऩाल् इन्द विरुत्तमाऩ पावत्तैक् कूऱुगिऱीर्गळ्? ऒरु पॊऴुदुम् कर्मम् अगर्ममागादु अगर्ममुम् कर्ममा कादु, ऎऩ्ऱविडत्तु ऎव्वाऱु त्रष्टावाऩवऩ् विरुत्तत्तैप् (पॊरुन्दाददैप्) पार्प्पाऩ्?
 
 </details>
 
@@ -59,13 +79,27 @@ title = "18 कर्मण्यकर्म यः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-One who discriminates between action and actions. One who discriminates between action and inaction is praised thus.
+That being so, how can a witness have (such) an incongruous perception; Vedantin: Is it not that \[Ast. reads na in place of nanu.-Tr.\] to an ordinary foolsih observer, that which is reality is inaction appears as action, and similarly, action itself as inaction; That being so, in order to show things as they are the Lord says, 'He who finds inaction in action', etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उस कर्ममें जो अकर्म देखता है अर्थात् कर्मका अभाव देखता है तथा अकर्ममें शरीरादिकी चेष्टाके अभावमें जो कर्म देखता है। अर्थात् कर्मका करना और न करना दोनों ही कर्ताके अधीन हैं।
+इसके सिवा यथार्थ ज्ञानको ही जाननेयोग्य कहा जा सकता है ( मिथ्या ज्ञानको नहीं )। तथा जिसको जानकर अशुभसे मुक्त हो जायगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+द्वितीयं दूषयति **तत्रेति।** कर्मण्य् अधिकरणे ततो विरुद्धमकर्म  
+कथम् आधेयं द्रष्टा द्रष्टुम् ईष्टे। नहि कर्माकर्मणोर् मिथो-विरुद्धयोर् आधाराधेय-भावः संभवतीत्यर्थः। विषय-सप्तमीम् अभ्युपेत्य सिद्धान्ती परिहरति **नन्वकर्मैवेति।** लोकस्य मूढ-दृष्टेर् विवेक-वर्जितस्य परमार्थतो ब्रह्माकर्माक्रियम् एव सद् भ्रान्त्या कर्म-सहितं क्रियावद् इव प्रतिभातीत्यक्षरार्थः। परस्-पराध्या-समभ्युपेत्योक्तं **तथेति।** यथा खल्वकर्म ब्रह्म कर्मवद् उपलभ्यते तथा कर्म सक्रियम् एव द्वैतम् अक्रिये ब्रह्मण्य् अधिष्ठाने  
+संसृष्टं तद्वद्-भातीत्यक्षर-योजना।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अप्पडियऩ्ऱु उण्मैयिल् अगर्ममे उळ्ळदु। आऩाल् लोगत्तिल् उळ्ळ मूडबुत्ति उडैयवर्गळुक्कु कर्मम् पोल् तोऩ् ऱुगिऱदु। अव्वाऱु कर्मम् अगर्मम् पोल् तोऩ्ऱुगिऱदु। अङ्गु अवर्गळुक्कु यदार्त्त तत्तुवत्तैक् काण्बिप्पदऱ्काग पगवाऩ् (कर्मणि अगर्म य: पच्येत्) ऎऩ्बदु मुदलिय कीदा स्लोगङ्गळाल् कूऱिऩार्। आगैयाल् अदु विरुत्तमागादु। अऱिवुडमै मुदलि यवै अमैवदाल्, यदार्त्त ञाऩत्तैत्ताऩ् अऱिवदऱ्कु योक्किय मुडैयदु ऎऩ्ऱु कूऱप्पडुगिऱदु।
 
 </details>
 
@@ -77,22 +111,9 @@ One who discriminates between action and actions. One who discriminates between 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Objection: Well, what is meant by this contradictory statement, 'He who finds inaction in action', and 'action in inaction'; For action cannot become inaction, nor inaction action. That being so, how can a witness have (such) an incongruous perception; Vedantin: Is it not that \[Ast. reads na in place of nanu.-Tr.\] to an ordinary foolsih observer, that which is reality is inaction appears as action, and similarly, action itself as inaction; That being so, in order to show things as they are the Lord says, 'He who finds inaction in action', etc. Therefore there is no incongruity.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-तथा आत्मतत्त्वकी प्राप्तिसे पूर्व अज्ञानावस्थामें ही सब क्रियाकारक आदि व्यवहार है ( इसीलिये कर्मका त्याग भी कर्म ही है ) इस प्रकार जो अकर्ममें कर्म देखता है। वह मनुष्योंमें बुद्धिमान् है वह योगी है और वह समस्त कर्मोंको करनेवाला है इस प्रकार कर्ममें अकर्म और अकर्ममें कर्म देखनेवालेकी स्तुति की जाती है। पू₀ जो कर्ममें अकर्म देखता है और अकर्ममें कर्म देखता है यह विरुद्ध बात किस भावसे कही जा रही है क्योंकि कर्म तो अकर्म नहीं हो सकता और अकर्म कर्म नहीं हो सकता तब देखनेवाला विरुद्ध कैसे देखे उ₀ वास्तवमें जो अकर्म है वही मूढमति लोगोंको कर्मके सदृश भास रहा है और उसी तरह कर्म अकर्मके सदृश भास रहा है उसमें यथार्थ तत्त्व देखनेके लिये भगवान्ने कर्मणि अकर्म यः पश्येत् इत्यादि वाक्य कहे हैं इसलिये ( उनका कहना ) विरुद्ध नहीं है क्योंकि बुद्धिमान् आदि विशेषण भी तभी सम्भव हो सकते हैं।
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
-अन्यस्यान्य् आत्मता-योगात् कर्माकर्मणोरभेदासंभवादकर्माकारं कर्मावलम्बनं ज्ञानमयुक्तमित्य् अर्थः। द्वितीयं दूषयति **तत्रेति।** कर्मण्य् अधिकरणे ततो विरुद्धमकर्म  
-कथम् आधेयं द्रष्टा द्रष्टुम् ईष्टे।
+कर्माकर्मणोर् इतरेतराध्यासे सिद्धे सम्यग्-दर्शन-सिद्ध्य्-अर्थं भगवतो वचनमुचितमित्याह **तत्रेति।**
 
 </details>
 
@@ -106,21 +127,21 @@ Objection: Well, what is meant by this contradictory statement, 'He who finds in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Besides, the alifications such as 'intelligent' etc. (thus) become logical. And by saying, 'there is something to be known', is implied the perception of things as they are.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-इसके सिवा यथार्थ ज्ञानको ही जाननेयोग्य कहा जा सकता है ( मिथ्या ज्ञानको नहीं )।
+यह भी कहा है सो विपरीत ज्ञानद्वारा ( जन्ममरणरूप ) अशुभसे मुक्ति नहीं हो सकती।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-नहि कर्माकर्मणोर् मिथो-विरुद्धयोर् आधाराधेय-भावः संभवतीत्यर्थः। विषय-सप्तमीम् अभ्युपेत्य सिद्धान्ती परिहरति **नन्वकर्मैवेति।**
+यथा यद् इदं रजतम् इति प्रतिपन्नं तद् इदानीं शुक्ति-शकलं पश्येति भ्रम-सिद्ध-रजत-रूप-विषयानुवादेन तद् अधिष्ठानं शुक्ति-मात्रम् उपदिश्यते तथा भ्रम-सिद्ध-कर्माद्य्-आत्मक-विषयानुवादेन तद् अधिष्ठानं कर्मादि-रहितं कूटस्थं ब्रह्म भगवता व्यपदिश्यते तथाच भगवद्-वचनमविरुद्धमित्याह **अत इति।** इतश् चाध्यारोपित-कर्माद्य्-अनुवाद-पूर्वकं तद् अधिष्ठानस्य कर्मादि-रहितस्य निर्विशेषस्य ब्रह्मणो भगवता बोध्यमानत्वान्न तत्र विरोधाशङ्कावकाशो भवतीत्याह **बुद्धिमत्त्वादीति।** कूट-स्थाद्ब्रह्मणो ऽन्यस्य सर्वस्य माया-मात्रत्वाद् अन्यज्ञानाद् बुद्धिमत्त्व-युक्तत्व–सर्व-कर्म-कृत्त्वानामनुपपत्तेर् अत्र नस बुद्धिमान् इत्यादिना बुद्धिमत्त्वादि-निर्देशाद् ब्रह्म-ज्ञानाद् एव तद् उपपत्तेः सर्व-विक्रिया-रहित-ब्रह्म-ज्ञानम् एव विवक्षितमित्यर्थः। बोध-शब्दस्य सम्यग्-ज्ञाने प्रसिद्धत्वात् कर्माकर्म-विकर्मणां स्व-रूपं बोद्धव्यमस्तीति वदता सम्यग्-ज्ञानोपदेशस्य विवक्षितत्वाद् अपि कूटस्थं ब्रह्मात्राभिप्रेतमित्याह **बोद्धव्यम् इति चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+असुबमागिय विबरीदञाऩत्तिऩाल् मोक्षम् उण्डागादु ऎऩ् पदै यत् ज्ञात्वा मोक्ष्यसेऽशुभात् (यक्ञात्वा मोक्षयसे असुबात्) ऎऩ्ऱु कूऱप्पट्टदु।
 
 </details>
 
@@ -133,20 +154,25 @@ Besides, the alifications such as 'intelligent' etc. (thus) become logical. And 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Moreover, freedom from evil cannot follow from an erroneous perception; whereas it has been said, 'by knowing which you will become free from evil'. Therefore, one account of action and inaction being perceived contrarily by the creatures, the Lord's utterance, 'he who finds inaction in action,' etc. is for dispelling their contrary perception.
+Therefore there is no incongruity. Besides, the alifications such as 'intelligent' etc. (thus) become logical. And by saying, 'there is something to be known', is implied the perception of things as they are. Moreover, freedom from evil cannot follow from an erroneous perception; whereas it has been said, 'by knowing which you will become free from evil'. Therefore, one account of action and inaction being perceived contrarily by the creatures, the Lord's utterance, 'he who finds inaction in action,' etc. is for dispelling their contrary perception.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा जिसको जानकर अशुभसे मुक्त हो जायगा।
+सुतरां प्राणियोंने जो कर्म और अकर्मको विपरीतरूपसे समझ रक्खा है उस विपरीत ज्ञानको हटानेके लिये ही भगवान्के कर्मण्यकर्म यः इत्यादि वचन हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-लोकस्य मूढ-दृष्टेर् विवेक-वर्जितस्य परमार्थतो ब्रह्माकर्माक्रियम् एव सद् भ्रान्त्या कर्म-सहितं क्रियावद् इव प्रतिभातीत्यक्षरार्थः। परस्-पराध्या-समभ्युपेत्योक्तं **तथेति।** यथा खल्वकर्म ब्रह्म कर्मवद् उपलभ्यते तथा कर्म सक्रियम् एव द्वैतम् अक्रिये ब्रह्मण्य् अधिष्ठाने  
-संसृष्टं तद्वद्-भातीत्यक्षर-योजना। कर्माकर्मणोर् इतरेतराध्यासे सिद्धे सम्यग्-दर्शन-सिद्ध्य्-अर्थं भगवतो वचनमुचितमित्याह **तत्रेति।** यथा यद् इदं रजतम् इति प्रतिपन्नं तद् इदानीं शुक्ति-शकलं पश्येति भ्रम-सिद्ध-रजत-रूप-विषयानुवादेन तद् अधिष्ठानं शुक्ति-मात्रम् उपदिश्यते तथा भ्रम-सिद्ध-कर्माद्य्-आत्मक-विषयानुवादेन तद् अधिष्ठानं कर्मादि-रहितं कूटस्थं ब्रह्म भगवता व्यपदिश्यते तथाच भगवद्-वचनमविरुद्धमित्याह **अत इति।** इतश् चाध्यारोपित-कर्माद्य्-अनुवाद-पूर्वकं तद् अधिष्ठानस्य कर्मादि-रहितस्य निर्विशेषस्य ब्रह्मणो भगवता बोध्यमानत्वान्न तत्र विरोधाशङ्कावकाशो भवतीत्याह **बुद्धिमत्त्वादीति।**
+फल-वचन-पर्यालोचनायाम् अपि कूटस्थं ब्रह्मात्राभिप्रेतं प्रतिभातीत्याह **न चेति।** सम्यग्-ज्ञानाधीन-फलम् अत्र न श्रुतमित्याशङ्क्याह **यज्ज्ञात्वेति।** अध्यारोपापवादार्थं भगवद्-वचनमविरुद्धमित्य् उपपादितमुपसंहरति **तस्माद् इति।** तद् विपर्ययेत्यत्र तच्छब्देन प्राणिनो गृह्यन्ते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्म अगर्मङ्गळैप् पऱ्ऱि पिराणिगळ् विबरीदमाग पुरिन्दु कॊण्डिरुप्पदाल् अन्द विबरीदमाग पुरिन्दु कॊण्डदै निविर्त्ति कर्मणि अकर्म यः (कर्मणि अगर्म य) ऎऩ्बदु मुदलिय पगवाऩुडैय वसऩङ्गळ्।
 
 </details>
 
@@ -160,13 +186,25 @@ Moreover, freedom from evil cannot follow from an erroneous perception; whereas 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Not that in the empirical plane inaction has action as its receptacle, like a plum in a bowl!
+Not that in the empirical plane inaction has action as its receptacle, like a plum in a bowl! Nor even has action inaction as its receptacle, because inaction is a negation of action.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यह भी कहा है सो विपरीत ज्ञानद्वारा ( जन्ममरणरूप ) अशुभसे मुक्ति नहीं हो सकती।
+यहाँ कुण्डेमें बेरोंकी तरह कर्मका आधार अकर्म नहीं है और उसी तरह अकर्मका आधार कर्म भी नहीं है क्योंकि कर्मके अभावका नाम अकर्म है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विषय-सप्तमी-परिग्रहेण परिहारम् अभिधायाधिकरण-सप्तमी-पक्षे दर्शितं दूषणमनङ्गी-कारेण परिहरति **न चेति।** व्यवहार-भूमिरत्रेत्युच्यते योग्यत्वे सत्य् अनुपलब्धेर् इत्यर्थः। अकर्माधिकरणं कर्म न संभवतीत्यत्र हेत्वन्तरम् आह **कर्माभावत्वाद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इलन्दबलत्तिऱ्कु इडम् (ऒरु पाण्डम्) आदारमाग इरुप्पदु पोल् कर्मत्तिऱ्कु अगर्मम् आदारमाग इल्लै। अव्वाऱे अगर्मत्तिऱ्कु कर्मम् आदारमल्ल। एऩॆऩिल् अगर्मम् ऎऩ्बदु कर्मम् इल्लादिरुत्तले।
 
 </details>
 
@@ -181,19 +219,32 @@ Not that in the empirical plane inaction has action as its receptacle, like a pl
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Nor even has action inaction as its receptacle, because inaction is a negation of action. Therefore, action and inaction are actually perceived contrarily by the ordinary persons-like seeing water in a mirage, or silver in nacre.
+Therefore, action and inaction are actually perceived contrarily by the ordinary persons-like seeing water in a mirage, or silver in nacre. Objection: Is it not that to every one action is action itself; Never is there an exception to this. Vedantin: That is not so, becuase when a boat is moving, motionless trees on the bank appear to move in the opposite direction to a man on the boat; an absence of motion is noticed in distant moving things which are not near one's eyes. Similarly, here also occurs the contrary perceptions, viz seeing action in inaction under the idea, 'I am doing', \[Ast. omits 'aham karomi iti, under the idea, "I am doing"'.-Tr.\] and seeing, inaction in acion,-because of which it is said, 'He who finds inaction in action,' etc. in order to eliminate them.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-सुतरां प्राणियोंने जो कर्म और अकर्मको विपरीतरूपसे समझ रक्खा है उस विपरीत ज्ञानको हटानेके लिये ही भगवान्के कर्मण्यकर्म यः इत्यादि वचन हैं। यहाँ कुण्डेमें बेरोंकी तरह कर्मका आधार अकर्म नहीं है और उसी तरह अकर्मका आधार कर्म भी नहीं है क्योंकि कर्मके अभावका नाम अकर्म है। इसलिये ( यही सिद्ध हुआ कि ) मृगतृष्णामें जलकी भाँति एवं सीपमें चाँदीकी तरह लोगोंने कर्म और अकर्मको विपरीत मान रक्खा है। पू₀ कर्मको सब कर्म ही मानते हैं इसमें कभी फेरफार नहीं होता। उ₀ यह बात नहीं क्योंकि नाव चलते समय नौकामें बैठे हुए पुरुषको तटके अचल वृक्षोंमें प्रतिकूल गतिदीखती है अर्थात् वे वृक्ष उलटे चलते हुए दीखते हैं और जो ( नक्षत्रादि ) पदार्थ नेत्रोंके पास नहीं होते बहुत दूर होते हैं उन चलते हुए पदार्थोंमें भी गतिका अभाव दीख पड़ता है अर्थात् वे अचल दीखते हैं। इसी तरह यहाँ भी अकर्ममें ( क्रियारहित आत्मामें ) मैं करता हूँ यह कर्मका देखना और ( त्यागरूप ) कर्ममें ( मैं कुछ नहीं करता इस ) अकर्मका देखना ऐसे विपरीत देखना होता है अतः उसका निराकरण करनेके लिये कर्मणि अकर्म यः पश्येत् इत्यादि वचन भगवान् कहते हैं।
+इसलिये ( यही सिद्ध हुआ कि ) मृगतृष्णामें जलकी भाँति एवं सीपमें चाँदीकी तरह लोगोंने कर्म और अकर्मको विपरीत मान रक्खा है। पू₀ कर्मको सब कर्म ही मानते हैं इसमें कभी फेरफार नहीं होता। उ₀ यह बात नहीं क्योंकि नाव चलते समय नौकामें बैठे हुए पुरुषको तटके अचल वृक्षोंमें प्रतिकूल गतिदीखती है अर्थात् वे वृक्ष उलटे चलते हुए दीखते हैं और जो ( नक्षत्रादि ) पदार्थ नेत्रोंके पास नहीं होते बहुत दूर होते हैं उन चलते हुए पदार्थोंमें भी गतिका अभाव दीख पड़ता है अर्थात् वे अचल दीखते हैं। इसी तरह यहाँ भी अकर्ममें ( क्रियारहित आत्मामें ) मैं करता हूँ यह कर्मका देखना और ( त्यागरूप ) कर्ममें ( मैं कुछ नहीं करता इस ) अकर्मका देखना ऐसे विपरीत देखना होता है अतः उसका निराकरण करनेके लिये कर्मणि अकर्म यः पश्येत् इत्यादि वचन भगवान् कहते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कूट-स्थाद्ब्रह्मणो ऽन्यस्य सर्वस्य माया-मात्रत्वाद् अन्यज्ञानाद् बुद्धिमत्त्व-युक्तत्व–सर्व-कर्म-कृत्त्वानामनुपपत्तेर् अत्र नस बुद्धिमान् इत्यादिना बुद्धिमत्त्वादि-निर्देशाद् ब्रह्म-ज्ञानाद् एव तद् उपपत्तेः सर्व-विक्रिया-रहित-ब्रह्म-ज्ञानम् एव विवक्षितमित्यर्थः।
+नहि तुच्छस्याधिकरणं क्वचिद् द्रष्टुम् इष्टं चेत्य्-अर्थः। निरूप्यमाणे कर्माकर्मणोर् अधिकरणाधिकर्तव्य-भावासंभवे फलितम् आह **अत इति।** शास्त्र-परिचय-विरहिणामध्यारोपमुदाहरति **यथेति।** कर्माकर्मणोर् आरोपितत्वम् उक्तम् अमृष्यमाणः सन्नाशङ्कते **नन्व् इति।** कर्म कर्मैवेत्य् अत्राकर्म चाकर्मैवेति द्रष्टव्यं। विमतं सत्यम् अव्यभिचारित्वाद् ब्रह्मवद् इत्यर्थः। तत्र कर्म तत्त्वतो नाव्यभिचारि कर्मत्वान् नौस्थस्य तटस्थ-वृक्ष-गमनवद् इत्य्-अव्यभिचारित्वं कर्मण्य-सिद्धम् इति परिहरति **तन्नेति।** अकर्म च तत्त्वतो नाव्यभिचारि कर्माभावत्वाद् दूर-प्रदेशे चैत्रमैत्रादिषु गच्छत्स्वेव चक्षुषा संनिधान-विधुरेषु दृश्यमानगत्य्-अभाववद् इत्याह **दूरेष्व् इति।** दूरत्वाद् एव विशेषतः संनिकर्ष-विरहितेषु तेषु स्वरूपेण चक्षुः-संनिकृष्टेषु चक्षुषा गत्य्-अभाव-दर्शनाद् इति योजना। गति-रहितेषु तरुषु गति-दर्शनवत् प्रकृते ब्रह्मण्य-विक्रिये कर्म-दर्शनं सक्रिये च द्वैत-प्रपञ्चे चितिमत्सु चैत्रादिषु गत्य्-अभाव-दर्शनवत् कर्माभावस्य विपरीतस्य दर्शनं येन हेतुना संभवति तेन तस्य विपरीत दर्शनस्य निरसनार्थं  
+भगवद्-वचनम् इति दार्ष्टान्तिकं निगमयति **एवम् इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् उलगोर्गळ् (सामाऩ्य जऩङ्गळाल्) विबरीदमाग काऩलिल् नीर् कऱ्पिक्कप्पट्टदु पोलुम्, सिप्पियिल् वॆळ्ळियै कऱ्पित् तदुबोल् कर्मत्तिल् अगर्ममाऩदु विबरीदमाग कल्बिक्कप्पट्टुळ्ळदु।
+
+आऩाल् ऎल्लोरुक्कुम् कर्मम् कर्मम्दाऩ्। ऒरुबोदुम् माऱुबडादु।
+
+अव्वाऱु अल्ल। ओडत्तिल् सॆल्बवऩुक्कु करैयिल् सॆल्लुदल् अऱ्ऱमरङ्गळ् सॆल्लुदल् पोऩ्ऱविबरीद तोऱ्ऱम् काणप्पडुगिऱदु। अव्वाऱेदूरत्तिल् सॆऩ्ऱु कॊण्डिरुप्पवऩिऩ् सॆल्लुदल् ऎऩ्बदु काणप्पडादु।
+
+इव्वाऱु इङ्गुम् अगर्मत्तिल् नाऩ् कर्मम् सॆय्गिऱेऩ् ऎऩ्ऱगर्मदर्सऩमुम्, कर्मत्तिल् अगर्मत्तैप् पार्क्किऩ्ऱेऩ् ऎऩ्ऱ विबरीद तर्सऩम् ऎदऩालो अदै निरागरिप्पदऱ्काग (कर्मणि अगर्म य: पच्येत्) इवै मुदलियवैगळाल् कूऱप्पट्टदु।
 
 </details>
 
@@ -207,7 +258,7 @@ Nor even has action inaction as its receptacle, because inaction is a negation o
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: Is it not that to every one action is action itself; Never is there an exception to this. Vedantin: That is not so, becuase when a boat is moving, motionless trees on the bank appear to move in the opposite direction to a man on the boat; an absence of motion is noticed in distant moving things which are not near one's eyes. Similarly, here also occurs the contrary perceptions, viz seeing action in inaction under the idea, 'I am doing', \[Ast. omits 'aham karomi iti, under the idea, "I am doing"'.-Tr.\] and seeing, inaction in acion,-because of which it is said, 'He who finds inaction in action,' etc. in order to eliminate them.
+As such, although this answer has been given more than once, still a man becomes repeatedly deluded under the influence of a totally opposite perception. And forgetting the truth that has been heard again and again, he repeatedly raises false issues and estions! And therefore, observing that the subject is difficult to understand, the Lord gives His answer again and again.
 
 </details>
 
@@ -219,7 +270,14 @@ Objection: Is it not that to every one action is action itself; Never is there a
 
 <details><summary>आनन्दगिरिः</summary>
 
-बोध-शब्दस्य सम्यग्-ज्ञाने प्रसिद्धत्वात् कर्माकर्म-विकर्मणां स्व-रूपं बोद्धव्यमस्तीति वदता सम्यग्-ज्ञानोपदेशस्य विवक्षितत्वाद् अपि कूटस्थं ब्रह्मात्राभिप्रेतमित्याह **बोद्धव्यम् इति चेति।** फल-वचन-पर्यालोचनायाम् अपि कूटस्थं ब्रह्मात्राभिप्रेतं प्रतिभातीत्याह **न चेति।** सम्यग्-ज्ञानाधीन-फलम् अत्र न श्रुतमित्याशङ्क्याह **यज्ज्ञात्वेति।** अध्यारोपापवादार्थं भगवद्-वचनमविरुद्धमित्य् उपपादितमुपसंहरति **तस्माद् इति।** तद् विपर्ययेत्यत्र तच्छब्देन प्राणिनो गृह्यन्ते। विषय-सप्तमी-परिग्रहेण परिहारम् अभिधायाधिकरण-सप्तमी-पक्षे दर्शितं दूषणमनङ्गी-कारेण परिहरति **न चेति।** व्यवहार-भूमिरत्रेत्युच्यते योग्यत्वे सत्य् अनुपलब्धेर् इत्यर्थः। अकर्माधिकरणं कर्म न संभवतीत्यत्र हेत्वन्तरम् आह **कर्माभावत्वाद् इति।** नहि तुच्छस्याधिकरणं क्वचिद् द्रष्टुम् इष्टं चेत्य्-अर्थः। निरूप्यमाणे कर्माकर्मणोर् अधिकरणाधिकर्तव्य-भावासंभवे फलितम् आह **अत इति।** शास्त्र-परिचय-विरहिणामध्यारोपमुदाहरति **यथेति।** कर्माकर्मणोर् आरोपितत्वम् उक्तम् अमृष्यमाणः सन्नाशङ्कते **नन्व् इति।**
+ननु कर्म तद् अभावयोर् आरोपितत्वाद् अविक्रियस्य ब्रह्मणो ज्ञान-मात्राभिप्रेतं चेदव्यक्तो ऽयमचिन्त्यो ऽयं न जायते म्रियते वेत्यादिना पौनरुक्त्यं प्राप्तं तत्रैव ब्रह्मात्मनो निर्विकारत्वस्योक्तत्वाद् इति तत्राह **तद् एतद् इति।** तद् एतदात्मनि शङ्कितं सक्रियत्वमसकृद् उक्त-प्रतिवचनम् अपि निर्विकारात्मवस्त्व्-अपेक्षयात्यन्त-विपरीत-दर्शनं मिथ्याज्ञानं तेन भावितत्वं तत्-संस्कार-प्रचयवत्त्वं ततो ऽतिशयेन मोहमापद्यमानो लोकः श्रुतम् अपि तत्त्वं विस्मृत्य पुनर् यत् किंचित्प्रसङ्गमापाद्य  
+सक्रियत्वमेवात्मनश्चोदयतीति पुनः पुनस्तत्त्व-भूतम् उत्तरं भगवानभिधत्ते। वस्तुनश् च दुर्विज्ञेयत्वात् पुनः पुनः प्रतिपादनं तत् तद् भ्रम-निराकरणार्थमुपयुज्यते। तथाच नास्ति पुनर्-उक्तिर् इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द विषयत्तैक् कुऱित्त (अनेग सङ्गैगळुक्कु) मऱुबडियुम् मऱुबडियुम् मऱुमॊऴि अळित्तालुम् मिगुन्द विबरीद तर्सऩ पावऩैयिऩाल् मोहमडैन्ददिऩाल् अनेगदडवै केट्टालुम् उलगोर्गळ् तत्तुवत्तै मऱन्दु मित्तिय विषयत्तिल् अडिक्कडि पुगुन्दु सङ्गै सॆय्गिऱार्गळ् ऎऩ्बदालुम्, वस्तुवै अऱिवदु मिग कडिऩमाऩदु ऎऩ्बदालुम् पगवाऩ् मऱुबडियुम् मऱुबडियुम् उत्तरम् (पदिल्) अळिक्किऱार्।
 
 </details>
 
@@ -233,7 +291,7 @@ Objection: Is it not that to every one action is action itself; Never is there a
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As such, although this answer has been given more than once, still a man becomes repeatedly deluded under the influence of a totally opposite perception.
+The absence of action in the Self-well-known from the Vedas, Smrtis and logic, as stated in, '(It is said that) This is unmanifest; This is inconceivable' (2.25), 'Never is this One born, and never does It die' (2.20; Ka. 1.2.18), etc.-has been and will be spoken of.
 
 </details>
 
@@ -245,7 +303,13 @@ As such, although this answer has been given more than once, still a man becomes
 
 <details><summary>आनन्दगिरिः</summary>
 
-कर्म कर्मैवेत्य् अत्राकर्म चाकर्मैवेति द्रष्टव्यं। विमतं सत्यम् अव्यभिचारित्वाद् ब्रह्मवद् इत्यर्थः।
+असकृद् उक्त-प्रतिवचनमेवानुवदति **अव्यक्तोऽयमिति।** कर्माभाव उक्त इति संबन्धः। उक्तस्य न जायते म्रियते वा विपश्चिदि त्यादिश्रुतौ प्रकृत-स्मृतावसङ्गत्वादि-न्यायेन च प्रसिद्धत्वमस्तीत्याह **श्रुतीति।** न केवलम् उक्तः कर्माभावः किंतु सर्व-कर्माणि मनसा संन्यस्येत्यादौ वक्ष्यमाणश्चेत्याह **वक्ष्यमाणश् चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सुरुदि, स्मिरुदि, युक्तिगळिल् पिरसित्तमाऩ आत्माविडत्तिल् कर्म अबावत्तै अव्यक्तोऽयमचिन्त्योऽयम्’ (अव्यक्तोयमसिन्द्योयम्) न जायते म्रियते (न जायदे मरियदे) मुदलिय स्लोगङ्गळिल् कूऱि इरुक्किऱार्। इऩि मेल् स्लोगङ्गळिल् कूऱप्पोगिऱार्।
 
 </details>
 
@@ -257,15 +321,24 @@ As such, although this answer has been given more than once, still a man becomes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-And forgetting the truth that has been heard again and again, he repeatedly raises false issues and estions! And therefore, observing that the subject is difficult to understand, the Lord gives His answer again and again.
+उस क्रियारहित आत्मामें अर्थात् अकर्ममें कर्मका देखनारूप जो विपरीत दर्शन है यह लोगोंमें अत्यन्त स्वाभाविकसा हो गया है। क्योंकि कर्म क्या है और अकर्म क्या है इस विषयमें बुद्धिमान् भी मोहित हैं।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-उस क्रियारहित आत्मामें अर्थात् अकर्ममें कर्मका देखनारूप जो विपरीत दर्शन है यह लोगोंमें अत्यन्त स्वाभाविकसा हो गया है।
+ननु कर्मणो देहादि-निर्वर्त्यत्वेन त्रैविध्यात्  
+कूटस्थ-स्वभावस्यात्मनो ऽसङ्गत्वात् तद् व्यापार-रूपस्य कर्मणो ऽप्रसिद्धत्वान्न तस्मिन्नकर्मणि विपरीतस्य कर्मणो दर्शनं सिध्य्-अतीत्याशङ्क्याह **तस्मिन्निति।** कर्मैव विपरीतं तस्य दर्शनम् इति यावत्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द किरियै अऱ्ऱआत्माविऩिडत्तिल् (अगर्मत्तिल्) कर्ममागिय विबरीदत्तैप् पार्त्तल् ऎऩ्बदु उलगत्तिल् स्वबा वमागवे वेरूऩ्ऱि इरुक्किऱदु।
+
+एऩॆऩिल् कर्मम् ऎदु? अगर्मम् ऎदु? ऎऩ्ऱविषयत्तिल् पुत्तिमाऩ्गळुम् मोहमडैन्दिरुक्किऱार्गळ्।
 
 </details>
 
@@ -281,21 +354,27 @@ And forgetting the truth that has been heard again and again, he repeatedly rais
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The absence of action in the Self-well-known from the Vedas, Smrtis and logic, as stated in, '(It is said that) This is unmanifest; This is inconceivable' (2.25), 'Never is this One born, and never does It die' (2.20; Ka. 1.2.18), etc.-has been and will be spoken of. The contrary perception of action in that actionless Self, i.e. in inaction, is very deep-rooted, owing to which 'even the intelligent are confounded as to what is action and what is inaction.' And as a conseence of the superimposition of aciton pertaining to the body etc. on the Self, there arises such ideas as, 'I am an agent; this is my action; its result is to be enjoyed by me.' Similarly, with the idea, 'I shall remain iet, whery I shall be free from exertion, free from activity, and happy', and superimposing on the Self the cessation of activities pertaining to the body and organs and the resulting happiness, a man imagines, 'I shall not do anything; I shall sit ietly and happily.' That being so, the Lord says, 'he who finds inaction in action,' etc. with a view to removing this contrary understanding of man.
+The contrary perception of action in that actionless Self, i.e. in inaction, is very deep-rooted, owing to which 'even the intelligent are confounded as to what is action and what is inaction.' And as a conseence of the superimposition of aciton pertaining to the body etc. on the Self, there arises such ideas as, 'I am an agent; this is my action; its result is to be enjoyed by me.' Similarly, with the idea, 'I shall remain iet, whery I shall be free from exertion, free from activity, and happy', and superimposing on the Self the cessation of activities pertaining to the body and organs and the resulting happiness, a man imagines, 'I shall not do anything; I shall sit ietly and happily.' That being so, the Lord says, 'he who finds inaction in action,' etc. with a view to removing this contrary understanding of man. And here in this world, though action belonging to the body and organs continues to be action, still it is superimposed by everyone on the acitonless, unchanging Self, as a result of which even a learned person things, 'I act.' Therefore, in action (karmani), which is universally considered by all people to be inherent in the Self, like the perception of motion in the (stationary) trees on the bank of a river-(in that action) he who contrariwise finds the fact of inaction, like perceiving absence of motion in those trees-. And, in inaction (akarmani) in the cessation of the activities pertaining to the body and organs and ascribed to the Self in the same way that actions are ascribed-, in that action, he who sees action because of egoism being implicit in the idea, 'I am happily seated ietly, without doing anything'-; he who knows thus the distinction between action and inaction, is wise, is learned among men; he is engaged in yoga, he is a yogi, and a performer of all actions.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-क्योंकि कर्म क्या है और अकर्म क्या है इस विषयमें बुद्धिमान् भी मोहित हैं। अर्थात् देहइन्द्रियादिसे होनेवाले कर्मोंका आत्मामें अध्यारोप करके मैं कर्ता हूँ मेरा यह कर्म है मुझे इसका फल भोगना है इस प्रकार ( लोग मानते हैं। ) तथा मैं चुप होकर बैठता हूँ जिससे कि परिश्रमरहित और कर्मरहित होकर सुखी हो जाऊँ इस प्रकार देहइन्द्रियोंके व्यापारकी उपरामताका और उससे होनेवाले सुखीपनका आत्मामें अध्यारोप करके मैं कुछ भी नहीं करता हूँ चुपचाप सुखसे बैठा हूँ इस प्रकार लोग मानते हैं।
+अर्थात् देहइन्द्रियादिसे होनेवाले कर्मोंका आत्मामें अध्यारोप करके मैं कर्ता हूँ मेरा यह कर्म है मुझे इसका फल भोगना है इस प्रकार ( लोग मानते हैं। ) तथा मैं चुप होकर बैठता हूँ जिससे कि परिश्रमरहित और कर्मरहित होकर सुखी हो जाऊँ इस प्रकार देहइन्द्रियोंके व्यापारकी उपरामताका और उससे होनेवाले सुखीपनका आत्मामें अध्यारोप करके मैं कुछ भी नहीं करता हूँ चुपचाप सुखसे बैठा हूँ इस प्रकार लोग मानते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्र कर्म तत्त्वतो नाव्यभिचारि कर्मत्वान् नौस्थस्य तटस्थ-वृक्ष-गमनवद् इत्य्-अव्यभिचारित्वं कर्मण्य-सिद्धम् इति परिहरति **तन्नेति।** अकर्म च तत्त्वतो नाव्यभिचारि कर्माभावत्वाद् दूर-प्रदेशे चैत्रमैत्रादिषु गच्छत्स्वेव चक्षुषा संनिधान-विधुरेषु दृश्यमानगत्य्-अभाववद् इत्याह **दूरेष्व् इति।** दूरत्वाद् एव विशेषतः संनिकर्ष-विरहितेषु तेषु स्वरूपेण चक्षुः-संनिकृष्टेषु चक्षुषा गत्य्-अभाव-दर्शनाद् इति योजना। गति-रहितेषु तरुषु गति-दर्शनवत् प्रकृते ब्रह्मण्य-विक्रिये कर्म-दर्शनं सक्रिये च द्वैत-प्रपञ्चे चितिमत्सु चैत्रादिषु गत्य्-अभाव-दर्शनवत् कर्माभावस्य विपरीतस्य दर्शनं येन हेतुना संभवति तेन तस्य विपरीत दर्शनस्य निरसनार्थं  
-भगवद्-वचनम् इति दार्ष्टान्तिकं निगमयति **एवम् इत्य्-आदिना।** ननु कर्म तद् अभावयोर् आरोपितत्वाद् अविक्रियस्य ब्रह्मणो ज्ञान-मात्राभिप्रेतं चेदव्यक्तो ऽयमचिन्त्यो ऽयं न जायते म्रियते वेत्यादिना पौनरुक्त्यं प्राप्तं तत्रैव ब्रह्मात्मनो निर्विकारत्वस्योक्तत्वाद् इति तत्राह **तद् एतद् इति।** तद् एतदात्मनि शङ्कितं सक्रियत्वमसकृद् उक्त-प्रतिवचनम् अपि निर्विकारात्मवस्त्व्-अपेक्षयात्यन्त-विपरीत-दर्शनं मिथ्याज्ञानं तेन भावितत्वं तत्-संस्कार-प्रचयवत्त्वं ततो ऽतिशयेन मोहमापद्यमानो लोकः श्रुतम् अपि तत्त्वं विस्मृत्य पुनर् यत् किंचित्प्रसङ्गमापाद्य  
-सक्रियत्वमेवात्मनश्चोदयतीति पुनः पुनस्तत्त्व-भूतम् उत्तरं भगवानभिधत्ते। वस्तुनश् च दुर्विज्ञेयत्वात् पुनः पुनः प्रतिपादनं तत् तद् भ्रम-निराकरणार्थमुपयुज्यते। तथाच नास्ति पुनर्-उक्तिर् इत्यर्थः।
+अहं कर्तेत्यात्म-समानाधिकरणस्य व्यापारस्यानुभवात् कर्म-भ्रमस्तावद् आत्मन्यत्यन्तरूढो ऽस्तीत्यर्थः। आत्मनि कर्म-विभ्रमो ऽस्तीत्य्-अत्र हेतुम् आह **यत इति।** आत्मनो निष्क्रियत्वे कुतस् तस्मिन् यथोक्तो विभ्रमः संभवेदित्याशङ्क्याह **देहेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेहादिगळै आसिरयित्त कर्मावै आत्माविऩिडत्तिल् आरोबित्तु नाऩ् कर्त्ता, ऎऩ्ऩुडैय कर्मम्, ऎऩ्ऩाल् पलमाऩदु अऩुबविक्कप्पड वेण्डुम् ऎऩ्ऱु (निऩैक्किऱार्गळ्)
+
+अव्वाऱेनाऩ् सुम्मा इरुक्किऱेऩ्। ऎदऩाल् नाऩ् आसै अऱ्ऱु अगर्मावायुम् सुगियागवुम् इरुप्पेऩ् ऎऩ्ऱु कारिय करण आसिरिय वियाबारमऱ्ऱु अदऩाल् एऱ्पडुम् सुगत्तै आत्माविल् एऱ्ऱि नाऩ् ऒऩ्ऱुम् सॆय्यविल्लै। सुम्मा सुगमाग इरुन्देऩ् ऎऩ्ऱु उलगत्तोर् निऩैक्किऱार्गळ्।
 
 </details>
 
@@ -307,12 +386,6 @@ The absence of action in the Self-well-known from the Vedas, Smrtis and logic, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-And here in this world, though action belonging to the body and organs continues to be action, still it is superimposed by everyone on the acitonless, unchanging Self, as a result of which even a learned person things, 'I act.' Therefore, in action (karmani), which is universally considered by all people to be inherent in the Self, like the perception of motion in the (stationary) trees on the bank of a river-(in that action) he who contrariwise finds the fact of inaction, like perceiving absence of motion in those trees-.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 लोगोंके इस विपरीत ज्ञानको हटानेके लिये कर्मणि अकर्म यः पश्येत् इत्यादि वचन भगवान्ने कहे हैं।
@@ -321,8 +394,17 @@ And here in this world, though action belonging to the body and organs continues
 
 <details><summary>आनन्दगिरिः</summary>
 
-असकृद् उक्त-प्रतिवचनमेवानुवदति **अव्यक्तोऽयमिति।** कर्माभाव उक्त इति संबन्धः। उक्तस्य न जायते म्रियते वा विपश्चिदि त्यादिश्रुतौ प्रकृत-स्मृतावसङ्गत्वादि-न्यायेन च प्रसिद्धत्वमस्तीत्याह **श्रुतीति।** न केवलम् उक्तः कर्माभावः किंतु सर्व-कर्माणि मनसा संन्यस्येत्यादौ वक्ष्यमाणश्चेत्याह **वक्ष्यमाणश् चेति।** ननु कर्मणो देहादि-निर्वर्त्यत्वेन त्रैविध्यात्  
-कूटस्थ-स्वभावस्यात्मनो ऽसङ्गत्वात् तद् व्यापार-रूपस्य कर्मणो ऽप्रसिद्धत्वान्न तस्मिन्नकर्मणि विपरीतस्य कर्मणो दर्शनं सिध्य्-अतीत्याशङ्क्याह **तस्मिन्निति।** कर्मैव विपरीतं तस्य दर्शनम् इति यावत्। अहं कर्तेत्यात्म-समानाधिकरणस्य व्यापारस्यानुभवात् कर्म-भ्रमस्तावद् आत्मन्यत्यन्तरूढो ऽस्तीत्यर्थः। आत्मनि कर्म-विभ्रमो ऽस्तीत्य्-अत्र हेतुम् आह **यत इति।**
+इदानीमात्मन्य-कर्म-भ्रममुदाहरति **तथेत्यादिना।** यथा शुक्तौ स्वाभाविक-मरूप्यत्वं रूप्यत्वमारोपितं तदभावोऽप्यारोप्याभावत्वाद् आरोपपक्षपाती  
+तथात्मनो ऽपि स्वाभाविकमविक्रियत्वं सक्रियत्वं पुनर् अध्यस्तं तद् अभावत्वात्  
+कर्माभावोऽप्यध्यस्त एवेति मन्वानः सन्नुपसंहरति **तत्रेदम् इति।** आत्मनि कर्मादि-विभ्रमे लौकिके सिद्धे सतीदं कर्मणीत्यादि-वचनं तत्-परिहारार्थं भगवानुक्तवानित्यर्थः। संप्रत्युक्तेर्थे श्लोकाक्षर-समन्वयं दर्शयितुं कर्मणीत्यादि व्याचिख्या-सुर्भूमिकां करोति **अत्र चेति।** व्यवहार-भूमौ कार्य-करणाधिकरणं कर्म स्वेनैव रूपेण व्यवस्थितं सद्-आत्मन्यविक्रिये कार्य-करणारोपण-द्वारेण सर्वैर् आरोपितम् इत्य् अत्र हेतुम् आह **यत इति।** अविवेकिनां तु कर्तृत्वाभिमानः सुतराम् इति वक्तुम् अपि शब्दः। एवमात्मनि कर्मारोपम् उपपाद्य प्रथम-पादं व्याचष्टे **अत इति।** आत्मनि कर्म-रहिते कर्मारोपे दृष्टान्तम् आह **नदीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उलगत्तिल् उळ्ळ इन्द विबरीद तरिसऩत्तैप् पोक्कुवदऱ्काग पगवाऩ् (कर्मणि अगर्म य: पच्येत्) मुदलिय सुलोगङ्गळिल् कूऱुगिऱार्।
+
+इङ्गु तेहेन्दिरियादिगळै आच्रयित्तिरुक्कुम् कर्मम् कर्ममागवे इरुन्दुगॊण्डु कर्ममिल्लाद निर्विगारियागिय आत्माविडत्तिल् अत्यारोबम् सॆय्यप्पट्टुळ्ळदु। एऩॆऩिल् पुत्तिमाऩुम् कूड नाऩ् सॆय्गिऱेऩ् ऎऩ्ऱु निऩैक्किऱाऩ्।
 
 </details>
 
@@ -335,7 +417,7 @@ And here in this world, though action belonging to the body and organs continues
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And, in inaction (akarmani) in the cessation of the activities pertaining to the body and organs and ascribed to the Self in the same way that actions are ascribed-, in that action, he who sees action because of egoism being implicit in the idea, 'I am happily seated ietly, without doing anything'-; he who knows thus the distinction between action and inaction, is wise, is learned among men; he is engaged in yoga, he is a yogi, and a performer of all actions. And he, freed from evil, attains fulfilment.
+And he, freed from evil, attains fulfilment. This is the meaning.
 
 </details>
 
@@ -347,7 +429,18 @@ And, in inaction (akarmani) in the cessation of the activities pertaining to the
 
 <details><summary>आनन्दगिरिः</summary>
 
-आत्मनो निष्क्रियत्वे कुतस् तस्मिन् यथोक्तो विभ्रमः संभवेदित्याशङ्क्याह **देहेति।**
+आरोपवशाद् आत्मनिष्ठत्वेन कर्मणि सर्व-लोक-प्रसिद्धे कर्माभावं यः पश्येत् स बुद्धिमान् इति संबन्धः। अकर्म-दर्शनस्य यथाभूतत्वं सम्यक्त्वम्। तत्र दृष्टान्तम् आह **गत्य्-अभावमिवेति।** द्वितीय-पादं व्याकरोति **अकर्मणि चेति।** अध्यारोपमभिनयति **तूष्णीम् इति।** अकर्मणि कर्म-दर्शने युक्तिम् आह **अहंकारेति।** पूर्वार्धेनोक्तमनूद्योत्तरार्धं विभजते **य एवम् इति।** आत्मनि कार्य-करण-संघात-समारोपद्वारेण  
+तद् व्यापार-मात्रे कर्मणि शुक्तिकायाम् इव रजतम् आरोपित-विषये तद् अभावम् अकर्म वस्तुतो यो रजताभाववद्-अनुभवत्य-कर्मणि च संघात-व्यापारोपरमे तद् द्वारा स्वात्मन्यहं तूष्णीमासे सुखमित्य् आरोपिते गोचरे कर्माहंकार-हेतुकं यस्तत्त्वतो मन्यते स रूप्य तद् अभाव-विभाग-हीन-शुक्ति-मात्रवद् आत्म-मात्रं कर्म तद् अभाव-विभाग-शून्यं कूटस्थं परमार्थतोऽवगच्छन्बुद्धिमान् इत्यादि-स्तुति-योग्यतां गच्छतीत्येवं स्वाभिप्रायेण श्लोकं व्याख्यायात्र वृत्ति-कार-व्याख्यानम् उत्थापयति **अयम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(ओडत्तिल् सॆल्बवऩुक्कु) नदिदीरत्तिल् उळ्ळ मरत्तिल् सॆल्लुदलै पिरान्दियिऩाले तोऩ्ऱुवदु पोल अक्ञाऩत्तिऩाल् ऎवऩ् आत्मावोडु ऒत्तिरुप्पदाग सगल जऩङ्गळुम् विबरीदमाग अऱिन्दुळ्ळ कर्मत्तिले उण्मैयिल् नदिक्करैयिल् उळ्ळवऩुक्कु मरम् सॆल्लुदलाऩ विबरीदञाऩम् इल्लैयो अव्वाऱेगर्मत्तिल् अगर्मत्तैप् पार्क्किऱाऩ्। अदावदु कर्म अबावत्तैप् पार्क्किऱाऩ्।
+
+तेह इन्दिरियादिगळ् उबसान्दि अडैन्द अगर्ममागिय आत्माविडत्तिल् नाऩ् सुम्मा इरुन्देऩ्, ऒऩ्ऱुम् सॆय्यविल्लै सुगमाय् इरुन्देऩ् ऎऩ्ऱु कर्मत्तैप् पोल आरोबम् सॆय्यप्पट्ट पॊऴुदु अहङ्गारत्तिऩ् सम्बन्दम् एऱ्पडुव तिऩाल् अगर्मत्तिल् कर्मत्तै ऎवऩ् पार्क्किऱाऩो (अवऩ् ऒऩ्ऱुम् सॆय्यविल्लै ऎऩ्ऱालुम् कर्मम् ताऩ्)
+
+ऎवऩ् इव्वाऱु कर्म अगर्म विगारङ्गळै अऱिन्दाऩो अवऩ् मऩिदर्गळुळ् पुत्तिमाऩ्। अवऩे योगि। ऎल्ला कर्मङ्गळैयुम् सॆय्दु मुडित्तवऩ्। अवऩ् असुबत्तिलिरुन्दु विडुबट्टवऩा वाऩ् अवऩे किरुदगिरुत्तियऩ् ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -361,7 +454,25 @@ And, in inaction (akarmani) in the cessation of the activities pertaining to the
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is the meaning. This verse is interpreted by some in another way.
+This verse is interpreted by some in another way.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कई टीकाकार इस श्लोककी दूसरी तरहसे ही व्याख्या करते हैं। कैसे ईश्वरके लिये किये जानेवाले जो ( पञ्च महायज्ञादि ) नित्यकर्म हैं उनका फल नहीं मिलता इस कारण वे गौणी वृत्तिसे अकर्म कहे जाते हैं ( इसी प्रकार ) उन नित्यकर्मोंके न करनेका नाम अकर्म है वह भी पापरूप फलके देनेवाला होनेके कारण गौणरूपसे ही कर्म कहा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अन्यथा-व्याख्यानम् एव प्रश्नद्वारा प्रकटयति **कथम् इत्य्-आदिना।** ईश्वरार्थेनानुष्ठाने फलाभाव-वचनं व्याहतम् इति मत्वाह **किलेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द स्लोगत्तैक् कुऱित्तु एदो ऒरु वियाक्कियाऩगारर् वेऱु विदमाग वियाक्याऩम् सॆय्दुळ्ळार्। ऎव्वाऱु ऎऩिल्? नित्य कर्माक्कळै ईस्वरार्प्पणमाग सॆय्बवर्गळुक्कु पलप्राप्ति इल्लाददाल् अदैये अगर्मम् ऎऩ्ऱु कौणविरुत्तियिऩाल् कूऱुगिऱार्गळ्। अवर्गळुक्कु कर्मम् सॆय्यामल् इरुप्पदे अगर्म। अदु नरग मुदलिय पलत्तैक् कॊडुप्पदाल् कौण विरुत्तियाल् अदु कर्मम् आगुम्।
 
 </details>
 
@@ -376,21 +487,19 @@ This is the meaning. This verse is interpreted by some in another way.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-How; (Thus:) 'Since the daily obligatory duties (nityakarmas) certainly have no results when performed as a dedication to God, therefore, in a secondary sense, they are said to be inaction. Again, the non-performance of these (nitya-karmas) is inaction; since this produces an evil result, therefore it is called action, verily in a figurative sense.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-कई टीकाकार इस श्लोककी दूसरी तरहसे ही व्याख्या करते हैं। कैसे ईश्वरके लिये किये जानेवाले जो ( पञ्च महायज्ञादि ) नित्यकर्म हैं उनका फल नहीं मिलता इस कारण वे गौणी वृत्तिसे अकर्म कहे जाते हैं ( इसी प्रकार ) उन नित्यकर्मोंके न करनेका नाम अकर्म है वह भी पापरूप फलके देनेवाला होनेके कारण गौणरूपसे ही कर्म कहा जाता है। जैसे कोई गौ ब्यायी हुई होनेपर भी यदि दूधरूप फल नहीं देती तो वह अगौ कह दी जाती है वैसे ही नित्यकर्ममें उसके फलका अभाव होनेके कारण जो अकर्म देखता है और नित्यकर्मका न करनारूप जो अकर्म है उसमें कर्म देखता है क्योंकि वह नरकादि विपरीत फल देनेवाला है।
+How; (Thus:) 'Since the daily obligatory duties (nityakarmas) certainly have no results when performed as a dedication to God, therefore, in a secondary sense, they are said to be inaction. Again, the non-performance of these (nitya-karmas) is inaction; since this produces an evil result, therefore it is called action, verily in a figurative sense. That being so, he who sees inaction in the daily obligatory duties (nitya-karmas) owing to the obsence of their results-in the same way as a cow that does not yield milk is said to be not a cow, though in reality it is so-so also, in the non-performance of the daily obligatory duties, i.e. in inaction, he who sees action since that yields results such as hell etc…' This explanation is not logical, because freedom from evil as a result of such knowledge is unreasonable, and the utterance of the Lord in the sentence, '…by knowing which you will become freed from evil', will be contradicted.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-इदानीमात्मन्य-कर्म-भ्रममुदाहरति **तथेत्यादिना।** यथा शुक्तौ स्वाभाविक-मरूप्यत्वं रूप्यत्वमारोपितं तदभावोऽप्यारोप्याभावत्वाद् आरोपपक्षपाती  
-तथात्मनो ऽपि स्वाभाविकमविक्रियत्वं सक्रियत्वं पुनर् अध्यस्तं तद् अभावत्वात्  
-कर्माभावोऽप्यध्यस्त एवेति मन्वानः सन्नुपसंहरति **तत्रेदम् इति।** आत्मनि कर्मादि-विभ्रमे लौकिके सिद्धे सतीदं कर्मणीत्यादि-वचनं तत्-परिहारार्थं भगवानुक्तवानित्यर्थः। संप्रत्युक्तेर्थे श्लोकाक्षर-समन्वयं दर्शयितुं कर्मणीत्यादि व्याचिख्या-सुर्भूमिकां करोति **अत्र चेति।** व्यवहार-भूमौ कार्य-करणाधिकरणं कर्म स्वेनैव रूपेण व्यवस्थितं सद्-आत्मन्यविक्रिये कार्य-करणारोपण-द्वारेण सर्वैर् आरोपितम् इत्य् अत्र हेतुम् आह **यत इति।** अविवेकिनां तु कर्तृत्वाभिमानः सुतराम् इति वक्तुम् अपि शब्दः।
+नित्यानामकर्मत्वमप्रसिद्धमित्याशङ्क्य फल-राहित्य-गुण-योगात्तेष्वकर्मत्व-व्यवहारः सिध्य्-अतीत्याह **गौण्येति।** नित्यानाम् अकरणं मुख्य-वृत्त्यैवाकर्म वाच्यमित्याह **तेषां चेति।** तत्र कर्म-शब्दस्य प्रत्यवायाख्य-फल-हेतुत्व-गुण-योगाद् गौण्यैव वृत्त्या प्रवृत्तिर् इत्याह **तच् चेति।** पात-निकाम् एवं कृत्वा श्लोकाक्षराणि व्याचष्टे **तत्रेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु पसुवाऩदु पाल् ऎऩ्ऱबलऩैक् कॊडुक्काविडिल् पसुवल्ल (अबसु) ऎऩ्गिऱोमो अव्वाऱेनित्तिय कर्माविल् ऎवऩ् अगर्मत्तैप् पार्क्किऱाऩो अव्वाऱेनित्तिय कर्मावैच् चॆय्याद अगर्मत्तिल् कर्मत्तैप् पार्क्किऱाऩो अवऩ् नरग मुदलिय पलत्तै अडैवाऩ्।
 
 </details>
 
@@ -403,22 +512,15 @@ How; (Thus:) 'Since the daily obligatory duties (nityakarmas) certainly have no 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-That being so, he who sees inaction in the daily obligatory duties (nitya-karmas) owing to the obsence of their results-in the same way as a cow that does not yield milk is said to be not a cow, though in reality it is so-so also, in the non-performance of the daily obligatory duties, i.e. in inaction, he who sees action since that yields results such as hell etc…' This explanation is not logical, because freedom from evil as a result of such knowledge is unreasonable, and the utterance of the Lord in the sentence, '…by knowing which you will become freed from evil', will be contradicted. How; Even if it be that liberation from evil follows from the performance of nitya-karmas, it cannot, however, follow from the knowledge of the absence of their results.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-यह व्याख्या ठीक नहीं है क्योंकि इस प्रकार जाननेसे अशुभसे मुक्ति नहीं हो सकती अर्थात् जन्ममरणबन्धन नहीं टूट सकता।
+जैसे कोई गौ ब्यायी हुई होनेपर भी यदि दूधरूप फल नहीं देती तो वह अगौ कह दी जाती है वैसे ही नित्यकर्ममें उसके फलका अभाव होनेके कारण जो अकर्म देखता है और नित्यकर्मका न करनारूप जो अकर्म है उसमें कर्म देखता है क्योंकि वह नरकादि विपरीत फल देनेवाला है। यह व्याख्या ठीक नहीं है क्योंकि इस प्रकार जाननेसे अशुभसे मुक्ति नहीं हो सकती अर्थात् जन्ममरणबन्धन नहीं टूट सकता। अतः यह अर्थ मान लेनेसे भगवान्के कहे हुए ये वचन कि जिसको जानकर तू अशुभसे मुक्त हो जायगा।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-एवमात्मनि कर्मारोपम् उपपाद्य प्रथम-पादं व्याचष्टे **अत इति।** आत्मनि कर्म-रहिते कर्मारोपे दृष्टान्तम् आह **नदीति।** आरोपवशाद् आत्मनिष्ठत्वेन कर्मणि सर्व-लोक-प्रसिद्धे कर्माभावं यः पश्येत् स बुद्धिमान् इति संबन्धः। अकर्म-दर्शनस्य यथाभूतत्वं सम्यक्त्वम्। तत्र दृष्टान्तम् आह **गत्य्-अभावमिवेति।** द्वितीय-पादं व्याकरोति **अकर्मणि चेति।** अध्यारोपमभिनयति **तूष्णीम् इति।** अकर्मणि कर्म-दर्शने युक्तिम् आह **अहंकारेति।** पूर्वार्धेनोक्तमनूद्योत्तरार्धं विभजते **य एवम् इति।** आत्मनि कार्य-करण-संघात-समारोपद्वारेण  
-तद् व्यापार-मात्रे कर्मणि शुक्तिकायाम् इव रजतम् आरोपित-विषये तद् अभावम् अकर्म वस्तुतो यो रजताभाववद्-अनुभवत्य-कर्मणि च संघात-व्यापारोपरमे तद् द्वारा स्वात्मन्यहं तूष्णीमासे सुखमित्य् आरोपिते गोचरे कर्माहंकार-हेतुकं यस्तत्त्वतो मन्यते स रूप्य तद् अभाव-विभाग-हीन-शुक्ति-मात्रवद् आत्म-मात्रं कर्म तद् अभाव-विभाग-शून्यं कूटस्थं परमार्थतोऽवगच्छन्बुद्धिमान् इत्यादि-स्तुति-योग्यतां गच्छतीत्येवं स्वाभिप्रायेण श्लोकं व्याख्यायात्र वृत्ति-कार-व्याख्यानम् उत्थापयति **अयम् इति।**
+अकर्मणि चेत्यादि व्याकरोति **तथेति।** स बुद्धिमान् इत्यादि पूर्ववत्। परकीयं व्याख्यानं व्युदस्यति **नैतदिति।**
 
 </details>
 
@@ -430,15 +532,15 @@ That being so, he who sees inaction in the daily obligatory duties (nitya-karmas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-For it has not been enjoined (anywhere) that knowledge of the nityakarmas (themselves), leads to the result of freedom from evil. Nor has this been stated here by the Lord Himself.
+कट जायँगे।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-अतः यह अर्थ मान लेनेसे भगवान्के कहे हुए ये वचन कि जिसको जानकर तू अशुभसे मुक्त हो जायगा। कट जायँगे।
+इन्द वियाक्कियाऩम् पॊरुन्दादु। एऩॆऩिल् असुबत्तिलि रुन्दु मोक्षमाऩदु किडैक्कादु। यत् ञात्वा मोक्षयसे असुबात् ऎऩ्ऱु पगवत् वसऩम् उळ्ळदु अव्वसऩम् पादिक्कप्पट्टुविडुम्। आदलाल् ञाऩत्तिऩाल् असुबत्तिलिरुन्दु मोक्षमाऩदु एऱ्पडुम् ऎऩ्ऱु अऱियवेण्डुम्।
 
 </details>
 
@@ -452,19 +554,25 @@ For it has not been enjoined (anywhere) that knowledge of the nityakarmas (thems
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hery is refuted the 'seeing of action in inaction' \[As explained by others.-Tr.\], for (according to the opponent) 'seeing of action in inaction' has not been enjoined here \[Here, in the present verse.\] as a duty, but (what has been enjoined is) merely that performance of the nityakarmas is obligatory. Moreover, no result can accrue from the knowledge that evil arises from non-performance of nityakramas.
+How; Even if it be that liberation from evil follows from the performance of nitya-karmas, it cannot, however, follow from the knowledge of the absence of their results. For it has not been enjoined (anywhere) that knowledge of the nityakarmas (themselves), leads to the result of freedom from evil.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-क्योंकि नित्यकर्मोंके अनुष्ठानसे तो शायद अशुभसे छुटकारा हो भी जाय परंतु उन नित्यकर्मोंका फल नहीं होता इस ज्ञानसे तो मोक्ष हो ही नहीं सकता।
+क्योंकि नित्यकर्मोंके अनुष्ठानसे तो शायद अशुभसे छुटकारा हो भी जाय परंतु उन नित्यकर्मोंका फल नहीं होता इस ज्ञानसे तो मोक्ष हो ही नहीं सकता। क्योंकि नित्यकर्मोंका फल नहीं होता यह ज्ञान या नित्यकर्मोंका ज्ञान अशुभसे मुक्त कर देनेवाला है ऐसा शास्त्रोंमें कहीं नहीं कहा और न भगवान्ने ही गीताशास्त्रमें कहीं ऐसा कहा है। इसी युक्तिसे ( उनके बतलाये हुए ) अकर्ममें कर्मदर्शनका भी खण्डन हो जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अन्यथा-व्याख्यानम् एव प्रश्नद्वारा प्रकटयति **कथम् इत्य्-आदिना।** ईश्वरार्थेनानुष्ठाने फलाभाव-वचनं व्याहतम् इति मत्वाह **किलेति।** नित्यानामकर्मत्वमप्रसिद्धमित्याशङ्क्य फल-राहित्य-गुण-योगात्तेष्वकर्मत्व-व्यवहारः सिध्य्-अतीत्याह **गौण्येति।** नित्यानाम् अकरणं मुख्य-वृत्त्यैवाकर्म वाच्यमित्याह **तेषां चेति।**
+नित्यं कर्माकर्म नित्याकरणं कर्मेति ज्ञानाद् दुरित-निवृत्त्य्-अनुपपत्तेर् भगवद्-वचनं वृत्तिकार-मते बाधितं स्याद् इत्यर्थः। धर्मेण पापम् अपनुदति इति श्रुतेर् नित्यानुष्ठानाद् दुरित-निबर्हण-प्रसिद्धेस् तद् अनुष्ठानस्य फलान्तराभावात्तदकर्मेति ज्ञात्वानुष्ठाने क्रियमाणे कथम् अशुभक्षयो नेति शङ्कते **कथम् इति।**क्षेत्रज्ञस्येश्वर-ज्ञानादि-शुद्धिः परमा मता इति स्मरणात् कर्मणात्यन्तिकाशुभक्षयाभावेऽप्यङ्गीकृत्य परिहरति **नित्यानाम् इति।** नित्यानुष्ठानाद् अशुभक्षये ऽपि नास्मिन् प्रकरणे तद् विवक्षितं यज् ज्ञात्वा मोक्ष्यसे ऽशुभाद् इति ज्ञानादशुभक्षयस्य प्रतिज्ञातत्वात् न च तज्-ज्ञान-फलाभाव-विषयम् एषितव्यम् इत्याह **नत्विति।** अशुभस्य फलाभावाज्ञान-कार्यत्वाभावान्न फलाभाव-ज्ञानात् क्षयः सिध्यतीत्यर्थः। किंचातीन्द्रियो ऽर्थः शास्त्रान्निश्चीयते न च नित्य-कर्मणां फलाभाव-ज्ञानादशुभनिवृत्तिरित्यत्र शास्त्रमस्तीत्याह **नहीति।** नित्याकरणं कर्मेति ज्ञानम् अपि नाशुभ-निवृत्ति-फलत्वेन चोदितमस्तीत्याह **नित्य-कर्मेति।** भगवद्-वचनम् एवात्र प्रमाणमित्याशङ्क्याह **न चेति।** साधारणम् एव यज्ज्ञात्वेत्यादि भगवतो वचनं न तु नित्यानां फलाभावं ज्ञात्वेति विशेषविषयमित्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु ऎऩिल्, नित्तिय कर्माक्कळै अऩुष्ट्टाऩम् सॆय्वदाल् असुबङ्गळिलिरुन्दु विडुबडलाम्। आऩाल् अन्द नित्तिय कर्माक्कळिऩाल् पलऩ् एऱ्पडादु। ऎऩ्ऱइन्द ञाऩत्तिऩाल् मोक्षम् एऱ्पडादु। एऩॆऩिल् नित्तिय कर्माक्कळिऩाल् पलऩ् किडैक्कादु ऎऩ्ऱञाऩत्तिऩालो, नित्य कर्म ञाऩत्तिऩालो असुबत्तिलिरुन्दु विडुदलै किडैक्कुम् ऎऩ्बदु ऎन्द सास्तिरत् तिलुम् कूऱप्पडविल्लै। अव्वाऱेबगवाऩालुम् इन्द कीदा सास्तिरत्तिलुम् कूऱप्पडविल्लै।
 
 </details>
 
@@ -480,19 +588,25 @@ Hery is refuted the 'seeing of action in inaction' \[As explained by others.-Tr.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Nor even has non-performance of nityakarmas. been enjoined as something that should be known.
+Nor has this been stated here by the Lord Himself. Hery is refuted the 'seeing of action in inaction' \[As explained by others.-Tr.\], for (according to the opponent) 'seeing of action in inaction' has not been enjoined here \[Here, in the present verse.\] as a duty, but (what has been enjoined is) merely that performance of the nityakarmas is obligatory.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-क्योंकि नित्यकर्मोंका फल नहीं होता यह ज्ञान या नित्यकर्मोंका ज्ञान अशुभसे मुक्त कर देनेवाला है ऐसा शास्त्रोंमें कहीं नहीं कहा और न भगवान्ने ही गीताशास्त्रमें कहीं ऐसा कहा है। इसी युक्तिसे ( उनके बतलाये हुए ) अकर्ममें कर्मदर्शनका भी खण्डन हो जाता है। क्योंकि यहाँ ( गीतामें ) नित्यकर्मोंके अभावरूप अकर्ममें कर्म देखनेको कहीं कर्तव्यरूपसे विधान नहीं किया केवल नित्यकर्मकी कर्तव्यताका विधान है।
+क्योंकि यहाँ ( गीतामें ) नित्यकर्मोंके अभावरूप अकर्ममें कर्म देखनेको कहीं कर्तव्यरूपसे विधान नहीं किया केवल नित्यकर्मकी कर्तव्यताका विधान है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्र कर्म-शब्दस्य प्रत्यवायाख्य-फल-हेतुत्व-गुण-योगाद् गौण्यैव वृत्त्या प्रवृत्तिर् इत्याह **तच् चेति।** पात-निकाम् एवं कृत्वा श्लोकाक्षराणि व्याचष्टे **तत्रेत्यादिना।** अकर्मणि चेत्यादि व्याकरोति **तथेति।**
+अशुभ-मोक्षणासंभव-प्रदर्शनेन कर्मण्य-कर्म-दर्शन-निराकरणन्यायेनाकर्मणि कर्म-दर्शनं निराकरोति **एतेनेति।** नामादिषु फलाय ब्रह्म-दृष्टिवद-कर्मण्य् अपि फलार्थं कर्म-दृष्टि-विधानान्नाशुभ-मोक्षणानुपपत्तिर् इत्य् आशङ्क्याह **नहीति।** अत्र हि श्लोके नित्यस्य कर्तव्यतामात्रं परमते विवक्षित-मतश्चाकर्मणि कर्म-दर्शनं विधीयते तत्फलायेति कल्पना परस्य सिद्धान्ताविरुद्धेत्याह **नित्यस्य त्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द युक्तियिऩालुम् (अवर्गळ् कूऱियबडि उळ्ळ) अगर्मत्तिल् कर्मत्तैप् पार्त्तल् कण्डऩत्तिऱ्कु उरियदागिऱदु। एऩॆऩिल् इङ्गु (कीदा सास्तिरत्तिल्) नित्यगर्माक्कळैच् चॆय्यामल् इरुत्तले अगर्मा (ऎऩ्ऱइडत्तिल्) कर्मत्तैप् पार्त्तल् ऎऩ्बदै सॆय्यप्पड वेण्डियदाग कूऱविल्लै। मऱ्ऱुम् नित्य कर्मावै सॆय्यवेण्डुम् ऎऩ्ऱु विदिक्किऱार्।
 
 </details>
 
@@ -507,7 +621,7 @@ Nor even has non-performance of nityakarmas. been enjoined as something that sho
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Besides, such results as freedom from evil, wisdom, engagement in yoga, and being a performer of all actions cannot reasonably follow from a false perception of action as inaction. Nor is this a eulogy of false perception. \[The stated results accrue from correct knowledge, not from false perception; and correct knowledge alone is praise-worthy.\] Indeed, false perception is itself an abvious form of evil!
+Moreover, no result can accrue from the knowledge that evil arises from non-performance of nityakramas. Nor even has non-performance of nityakarmas. been enjoined as something that should be known.
 
 </details>
 
@@ -519,7 +633,13 @@ Besides, such results as freedom from evil, wisdom, engagement in yoga, and bein
 
 <details><summary>आनन्दगिरिः</summary>
 
-स बुद्धिमान् इत्यादि पूर्ववत्। परकीयं व्याख्यानं व्युदस्यति **नैतदिति।** नित्यं कर्माकर्म नित्याकरणं कर्मेति ज्ञानाद् दुरित-निवृत्त्य्-अनुपपत्तेर् भगवद्-वचनं वृत्तिकार-मते बाधितं स्याद् इत्यर्थः।
+परमते ऽपि नित्यस्य कर्तव्यता-मात्रम् अत्र श्लोके न विवक्षितं किंतु नित्यानुष्ठाने प्रवृत्ति-सिद्ध्य्-अर्थं नित्याकरणात् प्रत्यवायो भवतीति ज्ञानम् अपि कर्तव्यत्वेनात्र विवक्षितमेवेत्याशङ्क्याह **न चेति।** न तावत् प्रवृत्तिर् अस्य विज्ञानस्य फलं नियोगाद् एव तद् उपपत्तेर् नापि फलान्तरमनुपलम्भाद् अतो ऽफलत्वाद् अकरणात् प्रत्यवायो भवतीति ज्ञानं नात्र कर्तव्यत्वेन विवक्षितमित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नित्य कर्मावै सॆय्याददिऩाल् पाबम् एऱ्पडुम् ऎऩ्ऱञाऩत्तिऩाल् ऒरुबलऩुम् एऱ्पडादु। अन्द नित्तिय कर्मावै सॆय्या तिरुत्तले अगर्मम् ऎऩ्ऱसास्तिरत्तिल् अऱिन्दु कॊळ्ळ वेण्डिय विषयम् सिऱिदळवुम् इल्लै।
 
 </details>
 
@@ -533,7 +653,7 @@ Besides, such results as freedom from evil, wisdom, engagement in yoga, and bein
 
 <details><summary>गम्भीरानन्दः</summary>
 
-How can it bring about liberation from another evil; Surely, darkness does not become the remover of darkness! Opponent: Well, the seeing of inaction in action, or the seeing of action in inaction-that is not a false perception.
+Besides, such results as freedom from evil, wisdom, engagement in yoga, and being a performer of all actions cannot reasonably follow from a false perception of action as inaction. Nor is this a eulogy of false perception. \[The stated results accrue from correct knowledge, not from false perception; and correct knowledge alone is praise-worthy.\] Indeed, false perception is itself an abvious form of evil! How can it bring about liberation from another evil; Surely, darkness does not become the remover of darkness!
 
 </details>
 
@@ -545,7 +665,14 @@ How can it bring about liberation from another evil; Surely, darkness does not b
 
 <details><summary>आनन्दगिरिः</summary>
 
-धर्मेण पापम् अपनुदति इति श्रुतेर् नित्यानुष्ठानाद् दुरित-निबर्हण-प्रसिद्धेस् तद् अनुष्ठानस्य फलान्तराभावात्तदकर्मेति ज्ञात्वानुष्ठाने क्रियमाणे कथम् अशुभक्षयो नेति शङ्कते **कथम् इति।**क्षेत्रज्ञस्येश्वर-ज्ञानादि-शुद्धिः परमा मता इति स्मरणात् कर्मणात्यन्तिकाशुभक्षयाभावेऽप्यङ्गीकृत्य परिहरति **नित्यानाम् इति।** नित्यानुष्ठानाद् अशुभक्षये ऽपि नास्मिन् प्रकरणे तद् विवक्षितं यज् ज्ञात्वा मोक्ष्यसे ऽशुभाद् इति ज्ञानादशुभक्षयस्य प्रतिज्ञातत्वात् न च तज्-ज्ञान-फलाभाव-विषयम् एषितव्यम् इत्याह **नत्विति।** अशुभस्य फलाभावाज्ञान-कार्यत्वाभावान्न फलाभाव-ज्ञानात् क्षयः सिध्यतीत्यर्थः।
+किंचाकरणे कर्म-दृष्टि-विधावकरणस्यालम्बनत्वेन प्रधानत्वाज् ज्ञेयत्वं वक्तव्यं तच् च तुच्छत्वादनुपपन्नमित्याह **नापीति।** अकरणस्यासतो नामादिवदाश्रयत्वेन दर्शनासंभवे ऽपि सामानाधिकरण्येनेदं रजतम्  
+इतिवद् दर्शनं भविष्यतीत्याशङ्क्याह **नापि कर्मेति।** आदि-शब्देन सर्वोत्कर्षादि गृह्यते फलवत्त्वं स्तुतिर् वा सम्यग्-ज्ञानस्य युक्तं न मिथ्या-ज्ञानस्यानुपपत्तेर् इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु मऱ्ऱवियाक्कियाऩक्कारर्गळुडैय कॊळ्गैया किय कर्मत्तिल् अगर्मत्तैप् पार्त्तल्, अगर्मत्तिल् कर्मत्तैप् पार्त्तल् रूब मित्या तर्सऩत्तिऩाल् असुबत्तिलिरुन्दु विडुबडुदल्, पुत्तिमाऩाय् इरुत्तल्, युक्ति उडैयवराय् इरुत्तल् ऎल्लाक् करुमङ्गळैयुम् सॆय्द तऩ्मै आगिय पलऩ्गळ् एऱ्पडादु। मेलुम् मित्या ञाऩमाऩदु पोऱ्ऱुदलुक्कु उरियदागादु।
 
 </details>
 
@@ -557,12 +684,6 @@ How can it bring about liberation from another evil; Surely, darkness does not b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Vadantin: What then; Opponent: It is a figurative statement based on the existence or the non-existence of results. Vedantin: Not so, because there is no such scriptural statement that something results from knowing action as inaction and inaction as action, even in a figurative sense.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 जब कि मिथ्याज्ञान स्वयं ही अशुभरूप है तब वह दूसरे अशुभसे किसीको कैसे मुक्त कर सकेगा क्योंकि अन्धकार ( कभी ) अन्धकारका नाशक नहीं हो सकता।
@@ -571,7 +692,14 @@ Vadantin: What then; Opponent: It is a figurative statement based on the existen
 
 <details><summary>आनन्दगिरिः</summary>
 
-किंचातीन्द्रियो ऽर्थः शास्त्रान्निश्चीयते न च नित्य-कर्मणां फलाभाव-ज्ञानादशुभनिवृत्तिरित्यत्र शास्त्रमस्तीत्याह **नहीति।** नित्याकरणं कर्मेति ज्ञानम् अपि नाशुभ-निवृत्ति-फलत्वेन चोदितमस्तीत्याह **नित्य-कर्मेति।** भगवद्-वचनम् एवात्र प्रमाणमित्याशङ्क्याह **न चेति।** साधारणम् एव यज्ज्ञात्वेत्यादि भगवतो वचनं न तु नित्यानां फलाभावं ज्ञात्वेति विशेषविषयमित्य् अर्थः।
+स्वप्ने मिथ्या-ज्ञानम् अपि फलवदुपलब्धमित्याशङ्क्य  
+मिथ्या-ज्ञानस्याशुभाविरोधित्वान्न तस्मात् तन्-निवृत्तिर् इत्याह **मिथ्या-ज्ञानम् एवेति।** अशुभादेवाशुभानि-वृत्तौ दृष्टान्तम् आह **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मित्तिया ञाऩमाऩदु सुयमागवे असुबम्। अन्द असुबमाऩदु मऱ्ऱॊरु असुबत्तै ऎव्वाऱु नीक्कुम्? इरुळै इरुळ् पोक्कादु।
 
 </details>
 
@@ -585,7 +713,7 @@ Vadantin: What then; Opponent: It is a figurative statement based on the existen
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Besides, nothing particular is gained by rejecting what is heard of (in the scriptures) and imagining something that is not. Further, it was possible (for the Lord) to express in His own words that there is no result from the nityakarmas, and that by their non-performance one would have to go to hell.
+Opponent: Well, the seeing of inaction in action, or the seeing of action in inaction-that is not a false perception. Vadantin: What then; Opponent: It is a figurative statement based on the existence or the non-existence of results. Vedantin: Not so, because there is no such scriptural statement that something results from knowing action as inaction and inaction as action, even in a figurative sense. Besides, nothing particular is gained by rejecting what is heard of (in the scriptures) and imagining something that is not.
 
 </details>
 
@@ -597,7 +725,15 @@ Besides, nothing particular is gained by rejecting what is heard of (in the scri
 
 <details><summary>आनन्दगिरिः</summary>
 
-अशुभ-मोक्षणासंभव-प्रदर्शनेन कर्मण्य-कर्म-दर्शन-निराकरणन्यायेनाकर्मणि कर्म-दर्शनं निराकरोति **एतेनेति।** नामादिषु फलाय ब्रह्म-दृष्टिवद-कर्मण्य् अपि फलार्थं कर्म-दृष्टि-विधानान्नाशुभ-मोक्षणानुपपत्तिर् इत्य् आशङ्क्याह **नहीति।** अत्र हि श्लोके नित्यस्य कर्तव्यतामात्रं परमते विवक्षित-मतश्चाकर्मणि कर्म-दर्शनं विधीयते तत्फलायेति कल्पना परस्य सिद्धान्ताविरुद्धेत्याह **नित्यस्य त्विति।** परमते ऽपि नित्यस्य कर्तव्यता-मात्रम् अत्र श्लोके न विवक्षितं किंतु नित्यानुष्ठाने प्रवृत्ति-सिद्ध्य्-अर्थं नित्याकरणात् प्रत्यवायो भवतीति ज्ञानम् अपि कर्तव्यत्वेनात्र विवक्षितमेवेत्याशङ्क्याह **न चेति।**
+अविवेक-पूर्वकम् इदं रजतम् इति सद-सतोः सामानाधिकरण्यान् मिथ्या-ज्ञानं युक्तं कर्माकर्मणोस् तु विवेकेन भासमानयोः सामानाधिकरण्याधीनं ज्ञानं सिंह-देवदत्तयोर् इव गौणं न मिथ्या-ज्ञानम् इति शङ्कते **नन्व् इति।** कर्माकर्मेति दर्शने फलाभावो गुणो ऽकर्म कर्मेति दर्शने तु फलाभावो गुणस् तन्-निमित्तम् इदं ज्ञानं गौणमित्याह **फलेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मत्तिल् अगर्मत्तैप् पार्त्तल्, अगर्मत्तिल् कर्मत्तैप् पार्त् तल् ऎऩ्बदु मित्तिया ञाऩम् अल्ल। आऩाल् पलऩ् एऱ्पडुदल्, पलऩ् एऱ्पडाददु ऎऩ्ऱगारणत्तिऩाल् कौण रूबमाग पार्क्कप्पडुगिऱदु।
+
+इव्वाऱु कूऱुवदु सरियल्ल। एऩॆऩिल् कर्मत्तिल् अगर्मत्तैप् पार्त्तल्, अगर्मत्तिल् कर्मत्तैप् पार्त्तल् ऎऩ्बदै कौणमाग ऎडुत्तुक् कॊण्डालुम् अदऱ्कु पलऩ् उण्डु ऎऩ्बदु (सुरुदियिल्) केट्कप्पडविल्लै। (इदै विडुत्तु) सुरुदियिल् सित्तमाऩदै विट्टु सुरुदिक्कु विरोदमाऩदै कल्बऩै सॆय्वदाल् ऒरु विसेषमुम्गाणप्पडविल्लै।
 
 </details>
 
@@ -613,21 +749,27 @@ Besides, nothing particular is gained by rejecting what is heard of (in the scri
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Under such circumstances, what was the need of the ambiguous statement, 'He who sees inaction in action,' etc., which is misleading to others; This being the case, such an explanation by anyone will be clearly tantamount to imagining that statement of the Lord as meant for deluding people. Moreover, this subject-matter (performance of nityakarmas) is not something to be protected with mystifying words.
+Further, it was possible (for the Lord) to express in His own words that there is no result from the nityakarmas, and that by their non-performance one would have to go to hell. Under such circumstances, what was the need of the ambiguous statement, 'He who sees inaction in action,' etc., which is misleading to others; This being the case, such an explanation by anyone will be clearly tantamount to imagining that statement of the Lord as meant for deluding people.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसके सिवा श्रुतिसिद्ध बातको छोड़कर श्रुतिविरुद्ध बातकी कल्पना करनेमें कोई विशेषता भी नहीं दिखलायी देती। ( भगवान्को यदि यही अभीष्ट होता तो वे ) उसी प्रकारके शब्दोंसे भी स्पष्ट कह सकते थे कि नित्यकर्मोंका कोई फल नहीं है और उनके न करनेसे नरकप्राप्ति होती है।
+इसके सिवा श्रुतिसिद्ध बातको छोड़कर श्रुतिविरुद्ध बातकी कल्पना करनेमें कोई विशेषता भी नहीं दिखलायी देती। ( भगवान्को यदि यही अभीष्ट होता तो वे ) उसी प्रकारके शब्दोंसे भी स्पष्ट कह सकते थे कि नित्यकर्मोंका कोई फल नहीं है और उनके न करनेसे नरकप्राप्ति होती है। फिर इस प्रकार कर्ममें जो अकर्म देखता है इत्यादि दूसरोंको मोहित करनेवाले मायायुक्त वचन कहनेसे क्या प्रयोजन था। इस प्रकार उपर्युक्त अर्थ करनेवालोंका तो स्पष्ट ही यह मानना हुआ कि भगवान्द्वारा कहे हुए वचन संसारको मोहित करनेके लिये हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-न तावत् प्रवृत्तिर् अस्य विज्ञानस्य फलं नियोगाद् एव तद् उपपत्तेर् नापि फलान्तरमनुपलम्भाद् अतो ऽफलत्वाद् अकरणात् प्रत्यवायो भवतीति ज्ञानं नात्र कर्तव्यत्वेन विवक्षितमित्यर्थः। किंचाकरणे कर्म-दृष्टि-विधावकरणस्यालम्बनत्वेन प्रधानत्वाज् ज्ञेयत्वं वक्तव्यं तच् च तुच्छत्वादनुपपन्नमित्याह **नापीति।** अकरणस्यासतो नामादिवदाश्रयत्वेन दर्शनासंभवे ऽपि सामानाधिकरण्येनेदं रजतम्  
-इतिवद् दर्शनं भविष्यतीत्याशङ्क्याह **नापि कर्मेति।** आदि-शब्देन सर्वोत्कर्षादि गृह्यते फलवत्त्वं स्तुतिर् वा सम्यग्-ज्ञानस्य युक्तं न मिथ्या-ज्ञानस्यानुपपत्तेर् इत्यर्थः। स्वप्ने मिथ्या-ज्ञानम् अपि फलवदुपलब्धमित्याशङ्क्य  
-मिथ्या-ज्ञानस्याशुभाविरोधित्वान्न तस्मात् तन्-निवृत्तिर् इत्याह **मिथ्या-ज्ञानम् एवेति।** अशुभादेवाशुभानि-वृत्तौ दृष्टान्तम् आह **नहीति।** अविवेक-पूर्वकम् इदं रजतम् इति सद-सतोः सामानाधिकरण्यान् मिथ्या-ज्ञानं युक्तं कर्माकर्मणोस् तु विवेकेन भासमानयोः सामानाधिकरण्याधीनं ज्ञानं सिंह-देवदत्तयोर् इव गौणं न मिथ्या-ज्ञानम् इति शङ्कते **नन्व् इति।**
+यथोक्त-ज्ञानस्य गौणत्वे ऽपि प्रामाणिक-फलाभावान्न तद् गौणतोचितेति दूषयति **नेत्यादिना।** कर्माकर्मेत्यादि-गौण-विज्ञानोपन्यास-व्याजेन नित्य-कर्मणः कर्तव्यतया विवक्षितत्वाद् गौण-ज्ञानस्याफलत्वमदूषणमित्याशङ्क्याह **नापीति।** ज्ञानाद् अशुभ-मोक्षणस्य श्रुतस्य हानिरश्रुतस्य नित्यानुष्ठानस्य कल्पनेत्य् अनेन व्यापार-गौरवेण न कश्चिद् विशेषः सिध्यतीत्यर्थः। उक्तम् एव प्रपञ्चयति **स्व-शब्देनेति।** नरक-पातः स्याद् अतो विधेरेवानुष्ठेयानि तानीति शेषः। यथोक्त-वाचक-शब्द-प्रयोगादेवापेक्षितार्थ-सिद्धि-संभवे भगवतो व्याज-वचन-कल्पनमनुचितमित्याह **तत्रेति।** प्रकृते श्लोके वृत्तिकृतां व्याख्यानेन परमाप्तस्यैव भगवतो विप्रलम्भकत्वमापादितम् इति तदीयं व्याख्यानम् उपेक्षितव्यम् इति फलितम् आह **तत्रैवम् इति।** नित्य-कर्मानुष्ठान-सिद्ध्य्-अर्थं व्याज-रूपम् इति भगवद्वचनमुचितमित्याशङ्क्यस्वशब्देनापीत्यादि-प्राग्-उक्त-परिपाट्या तद् अनुष्ठान-बोधन-संभवान्मैवमित्याह **नचैतदिति।** वस् तुशब्देन नित्य-कर्मानुष्ठानमुच्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(पगवाऩुडैय अबिप्पिरायम् इव्वाऱु इरुन्दाल्) नित्तिय कर् माविऱ्कु पलऩ् इल्लै। अदै सॆय्याददिऩाल् नरग प्राप्ति एऱ्पडुम् ऎऩ्ऱु कूऱि इरुक्कलाम्। मऱ्ऱो वियामोहम् सॆय्यक्कूडिय कर्मत्तिल् अगर्मत्तैप् पार्त्तल्, अगर्मत्तिल् कर्मत्तैप् पार्त्तल् ऎऩ्ऱमित्या वसऩत्तैक् कूऱुदलिऩाल् ऎऩ्ऩ पयऩ्?
+
+इव्वाऱु मेले कूऱियवाऱु अर्त्तम् सॆय्दवर्गळ् इन्द पग वाऩुडैय वाक्कियत्तै उलगत्तोर् मोहम् अडैवदऱ्काग कूऱप्पट्ट वसऩम् ऎऩ्ऱु कल्बिप्पार्गळ्।
 
 </details>
 
@@ -640,19 +782,26 @@ Under such circumstances, what was the need of the ambiguous statement, 'He who 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It is not even logical to say that the subject-matter will become easy for comprehension if it is stated again and again through different words. For, the subject-matter that was stated more clearly in, 'Your right is for action alone' (2.47), does not need any repetition.
+Moreover, this subject-matter (performance of nityakarmas) is not something to be protected with mystifying words. It is not even logical to say that the subject-matter will become easy for comprehension if it is stated again and again through different words.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-फिर इस प्रकार कर्ममें जो अकर्म देखता है इत्यादि दूसरोंको मोहित करनेवाले मायायुक्त वचन कहनेसे क्या प्रयोजन था। इस प्रकार उपर्युक्त अर्थ करनेवालोंका तो स्पष्ट ही यह मानना हुआ कि भगवान्द्वारा कहे हुए वचन संसारको मोहित करनेके लिये हैं।
+इसके सिवा न तो यह कहना ही उचित है कि यह नित्यकर्मअनुष्ठानरूप विषय मायायुक्त वचनोंसे गुप्त रखनेयोग्य है और न यही कहना ठीक है कि ( यह विषय बड़ा गहन है इसलिये ) बारंबार दूसरेदूसरे शब्दोंद्वारा कहनेसे सुबोध होगा।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कर्माकर्मेति दर्शने फलाभावो गुणो ऽकर्म कर्मेति दर्शने तु फलाभावो गुणस् तन्-निमित्तम् इदं ज्ञानं गौणमित्याह **फलेति।**
+यथात्म-प्रतिपादनं सुबोधत्व-सिद्ध्य्-अर्थं पौनःपुन्येन क्रियते तथा नित्यानाम् अपि कर्मणाम् अनुष्ठानं कर्मण्य-कर्मेत्यादि-शब्दान्तरेणोच्यमानं  
+सुबोधं स्याद् इति भगवतः शब्दान्तरं युक्तमित्याशङ्क्य तस्य नित्यानुष्ठान-वाचकत्वाभावान्मैवमित्याह **नापीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् इन्द (नित्य कर्माऩुष्ट्टमाऩ) विषयमाऩदु रहस्य रूबमाऩ वाक्कियत्ताल् काप्पाऱ्ऱबड वेण्डियदिल्लै। मेलुम् मऱुबडियुम्, मऱुबडियुम् वेऱु वेऱु सॊल्गळाल् कूऱप् पट्टालुम् नऩ्ऱाग अऱियमुडियुम् ऎऩ्ऱु सॊल्लमुडियादु।
 
 </details>
 
@@ -666,19 +815,28 @@ It is not even logical to say that the subject-matter will become easy for compr
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And everwhere it is said that whatever is good and ought to be practised deserves to be understood; anything purposeloss does not deserve to be known.
+For, the subject-matter that was stated more clearly in, 'Your right is for action alone' (2.47), does not need any repetition. And everwhere it is said that whatever is good and ought to be practised deserves to be understood; anything purposeloss does not deserve to be known.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसके सिवा न तो यह कहना ही उचित है कि यह नित्यकर्मअनुष्ठानरूप विषय मायायुक्त वचनोंसे गुप्त रखनेयोग्य है और न यही कहना ठीक है कि ( यह विषय बड़ा गहन है इसलिये ) बारंबार दूसरेदूसरे शब्दोंद्वारा कहनेसे सुबोध होगा। क्योंकि कर्मण्येवाधिकारस्ते इस श्लोकमें स्पष्ट कहे हुए अर्थको फिर कहनेकी आवश्यकता नहीं होती।
+क्योंकि कर्मण्येवाधिकारस्ते इस श्लोकमें स्पष्ट कहे हुए अर्थको फिर कहनेकी आवश्यकता नहीं होती। तथा सभी जगह जो बात करनेयोग्य होती है वही प्रशसंनीय और जाननेयोग्य बतलायी जाती है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-यथोक्त-ज्ञानस्य गौणत्वे ऽपि प्रामाणिक-फलाभावान्न तद् गौणतोचितेति दूषयति **नेत्यादिना।** कर्माकर्मेत्यादि-गौण-विज्ञानोपन्यास-व्याजेन नित्य-कर्मणः कर्तव्यतया विवक्षितत्वाद् गौण-ज्ञानस्याफलत्वमदूषणमित्याशङ्क्याह **नापीति।** ज्ञानाद् अशुभ-मोक्षणस्य श्रुतस्य हानिरश्रुतस्य नित्यानुष्ठानस्य कल्पनेत्य् अनेन व्यापार-गौरवेण न कश्चिद् विशेषः सिध्यतीत्यर्थः। उक्तम् एव प्रपञ्चयति **स्व-शब्देनेति।**
+किञ्च पूर्वम् एव नित्यानुष्ठानस्य स्पष्टम् उपदिष्टत्वान्न तस्य सुबोधनार्थं शब्दान्तरमपेक्षितमित्याह **कर्मण्य् एवेति।** कर्माकर्मादि-विज्ञान-व्याजेन नित्य-कर्मानुष्ठान-कर्तव्यतायां तात्पर्यमित्य् एतन्निराकृत्य-कर्माकर्मादि-दर्शनं गौणम् इति पक्षे दूषणान्तरम् आह **सर्वत्र चेति।** लोके वेदे च यथा प्रशस्तं देवतादि-तत्त्वं यच् च कर्तव्यम् अनुष्ठानार्हमग्निहोत्रादि  
+तद् एव बोद्धव्यमित्युच्यते न निष्फलं काक-दन्तादि कर्मण्य-कर्मदर्शनमकर्मणि च कर्म-दर्शनं गौणत्वादेवाप्रशस्तमकर्तव्यं च नातस्तद्-बोद्धव्यम् इति वचनम् अर्हतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(कर्मण्येवादिगारस्ते) ऎऩ्ऱु ऎऩ्ऩाल् नऩ्ऱाग विळक्कमागक् कूऱप्पट्ट अर्त्तमाऩदु मऱुबडियुम् कूऱत्तेवैयिल्लै।
+
+ऎङ्गु पिरसित्तमायुम् अवसियम् सॆय्यप्पडवेण्डियदायुम् उळ् ळदै तॆरिन्दु कॊळ्ळवेण्डियदे तविर पलऩ् अऱ्ऱदै (निष्पिर योजऩत्तै) तॆरिय वेण्डियदिल्लै ऎऩ्ऱु कूऱप्पट्टदु।
 
 </details>
 
@@ -698,13 +856,19 @@ Besides, neither is false knowledge worth aciring nor is the semblance of an obj
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा सभी जगह जो बात करनेयोग्य होती है वही प्रशसंनीय और जाननेयोग्य बतलायी जाती है।
+निरर्थक बातको जाननेयोग्य है ऐसा नहीं कहा जाता। मिथ्याज्ञान या उसके द्वारा स्थापित की हुई आभासमात्र वस्तु जाननेयोग्य नहीं हो सकती।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-नरक-पातः स्याद् अतो विधेरेवानुष्ठेयानि तानीति शेषः। यथोक्त-वाचक-शब्द-प्रयोगादेवापेक्षितार्थ-सिद्धि-संभवे भगवतो व्याज-वचन-कल्पनमनुचितमित्याह **तत्रेति।**
+किञ्च कर्मादेर् माया-मात्रत्वाद् गौणम् अपि तद् विषयं ज्ञानं मिथ्या-ज्ञानम् इति न तस्य बोद्धव्यत्व-सिद्धिर् इत्याह **न चेति।** मिथ्याज्ञानस्य बोद्धव्यत्वाभावे ऽपि तद् विषयस्य बोद्धव्यता सिध्येद् इत्य् आशङ्क्य वस्त्व्-आभासत्वान्मैवमित्याह **तत्-प्रत्य्-उपस्थापितं चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मित्या ञाऩमो अल्लदु अदऩ् वायिलाग अऱियप्पट्ट आबास मात्तिर वस्तुवो अऱिवदऱ्कु योक्कियमाऩदल्ल।
 
 </details>
 
@@ -718,22 +882,26 @@ Besides, neither is false knowledge worth aciring nor is the semblance of an obj
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Nor even can any evil, which is an entity, arise from the non-performance of nityakarmas, which is a non-entity, for there is the statement, 'Of the unreal there is no being' (2.16), and (in the Upanisad) it has been pointed out, 'How can existence originate from nonexistence;' (Ch. 4.2.2). Since emergence of the existent from the nonexistent has been denied, therefore anyone's assertion that the existent originates from the nonexistent will amount to saying that a non-entity becomes an entity, and an entity becomes a non-entity! And that is not rational because it runs counter to all the means of valid knowledge.
+Nor even can any evil, which is an entity, arise from the non-performance of nityakarmas, which is a non-entity, for there is the statement, 'Of the unreal there is no being' (2.16), and (in the Upanisad) it has been pointed out, 'How can existence originate from nonexistence;' (Ch. 4.2.2).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-निरर्थक बातको जाननेयोग्य है ऐसा नहीं कहा जाता। मिथ्याज्ञान या उसके द्वारा स्थापित की हुई आभासमात्र वस्तु जाननेयोग्य नहीं हो सकती। इसके सिवा नित्यकर्मोंके न करनेरूप अभावसे प्रत्यवायरूप भावकी उत्पत्ति भी नहीं हो सकती। क्योंकि नासतो विद्यते भावः इत्यादि भगवान्के वाक्य हैं तथा असत्से सत् कैसे उत्पन्न हो सकता है इत्यादि श्रुतिवाक्य भी पहले दिखलाये जा चुके हैं।
+इसके सिवा नित्यकर्मोंके न करनेरूप अभावसे प्रत्यवायरूप भावकी उत्पत्ति भी नहीं हो सकती। क्योंकि नासतो विद्यते भावः इत्यादि भगवान्के वाक्य हैं तथा असत्से सत् कैसे उत्पन्न हो सकता है इत्यादि श्रुतिवाक्य भी पहले दिखलाये जा चुके हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-प्रकृते श्लोके वृत्तिकृतां व्याख्यानेन परमाप्तस्यैव भगवतो विप्रलम्भकत्वमापादितम् इति तदीयं व्याख्यानम् उपेक्षितव्यम् इति फलितम् आह **तत्रैवम् इति।** नित्य-कर्मानुष्ठान-सिद्ध्य्-अर्थं व्याज-रूपम् इति भगवद्वचनमुचितमित्याशङ्क्यस्वशब्देनापीत्यादि-प्राग्-उक्त-परिपाट्या तद् अनुष्ठान-बोधन-संभवान्मैवमित्याह **नचैतदिति।** वस् तुशब्देन नित्य-कर्मानुष्ठानमुच्यते। यथात्म-प्रतिपादनं सुबोधत्व-सिद्ध्य्-अर्थं पौनःपुन्येन क्रियते तथा नित्यानाम् अपि कर्मणाम् अनुष्ठानं कर्मण्य-कर्मेत्यादि-शब्दान्तरेणोच्यमानं  
-सुबोधं स्याद् इति भगवतः शब्दान्तरं युक्तमित्याशङ्क्य तस्य नित्यानुष्ठान-वाचकत्वाभावान्मैवमित्याह **नापीति।** किञ्च पूर्वम् एव नित्यानुष्ठानस्य स्पष्टम् उपदिष्टत्वान्न तस्य सुबोधनार्थं शब्दान्तरमपेक्षितमित्याह **कर्मण्य् एवेति।** कर्माकर्मादि-विज्ञान-व्याजेन नित्य-कर्मानुष्ठान-कर्तव्यतायां तात्पर्यमित्य् एतन्निराकृत्य-कर्माकर्मादि-दर्शनं गौणम् इति पक्षे दूषणान्तरम् आह **सर्वत्र चेति।** लोके वेदे च यथा प्रशस्तं देवतादि-तत्त्वं यच् च कर्तव्यम् अनुष्ठानार्हमग्निहोत्रादि  
-तद् एव बोद्धव्यमित्युच्यते न निष्फलं काक-दन्तादि कर्मण्य-कर्मदर्शनमकर्मणि च कर्म-दर्शनं गौणत्वादेवाप्रशस्तमकर्तव्यं च नातस्तद्-बोद्धव्यम् इति वचनम् अर्हतीत्यर्थः। किञ्च कर्मादेर् माया-मात्रत्वाद् गौणम् अपि तद् विषयं ज्ञानं मिथ्या-ज्ञानम् इति न तस्य बोद्धव्यत्व-सिद्धिर् इत्याह **न चेति।** मिथ्याज्ञानस्य बोद्धव्यत्वाभावे ऽपि तद् विषयस्य बोद्धव्यता सिध्येद् इत्य् आशङ्क्य वस्त्व्-आभासत्वान्मैवमित्याह **तत्-प्रत्य्-उपस्थापितं चेति।** यत् पुनर् अकरणस्य प्रत्यवाय-हेतुत्वमकरणे गौण्या वृत्त्या  
+यत् पुनर् अकरणस्य प्रत्यवाय-हेतुत्वमकरणे गौण्या वृत्त्या  
 कर्म-शब्द-प्रयोगे निमित्तम् इति तद् दूषयति **नापीति।** अकरणात् प्रत्यवायो भवतीत्यत्र श्रुति-स्मृति-विरोधम् अभिधाय युक्ति-विरोधम् अभिदधाति **असत** **इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नित्य कर्मावै सॆय्याददिऩाल् अबावत्तिलिरुन्दु पावत्तिऩ् उऱ्पत्तियाऩदु उण्डागादु। नासतो विद्यते भावः (नासदो वित्यदे पाव:) पॊय्प्पॊरुळुक्कु इरुप्पु इल्लै ऎऩ्ऱ कीदा वसऩत्तिलुम् कथं असतः सज्जायेत (कदमसद: सज्जायेद) असत्तिलिरुन्दु सत्तु ऎप्पडि उण्डागुम्? ऎऩ्ऱु सान्दोक्किय उबनिषत्तिलुम् काट्टप्पट्टुळ्ळदु।
 
 </details>
 
@@ -747,7 +915,7 @@ Nor even can any evil, which is an entity, arise from the non-performance of nit
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Further, the scriptures cannot enjoin fruitless actions, they being naturally painful; and it is illogical that what is painful should be done intentionally. Also, if it is admitted that falling into hell results from their non-performance (i.e. of the nityakarmas), then that too is surely a source of evil.
+Since emergence of the existent from the nonexistent has been denied, therefore anyone's assertion that the existent originates from the nonexistent will amount to saying that a non-entity becomes an entity, and an entity becomes a non-entity! And that is not rational because it runs counter to all the means of valid knowledge.
 
 </details>
 
@@ -763,6 +931,12 @@ Further, the scriptures cannot enjoin fruitless actions, they being naturally pa
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+असत्तिलिरुन्दु सत् उऱ्पत्तियादल् सम्बविक्काददाल् असत् तिलिरुन्दु सत् उऱ्पत्तियै कूऱुबवराल् असत्तिलिरुन्दु सत्तुम्, सत्तिलिरुन्दु असत्तुम् उण्डागुम् ऎऩ्ऱु कूऱप्पट्टदागुम्। इदु ऎल्ला पिरमाणङ्गळुक्कुम् विरोदमाय् इरुप्पदाल् अदु पॊरुन्दादु।
+
+</details>
+
 </details>
 
   
@@ -772,7 +946,7 @@ Further, the scriptures cannot enjoin fruitless actions, they being naturally pa
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In either case, whether one undertakes them or not, the scriptures will be imagined to be useless. And there will be a contradiction with your own standpoint when, after holding that the nityakarmas are fruitless, you assert that they lead to Liberation.
+Further, the scriptures cannot enjoin fruitless actions, they being naturally painful; and it is illogical that what is painful should be done intentionally. Also, if it is admitted that falling into hell results from their non-performance (i.e. of the nityakarmas), then that too is surely a source of evil. In either case, whether one undertakes them or not, the scriptures will be imagined to be useless.
 
 </details>
 
@@ -788,6 +962,12 @@ In either case, whether one undertakes them or not, the scriptures will be imagi
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे सास्तिरमुम् निष्पलत्तुडऩ् कूडिय नित्य कर्मत्तै ऒरुनाळुम् विदिक्कादु। एऩ् ऎऩिल् ऎल्लाक्कर्मङ्गळुम् तुक्कत्तु टऩ् कूडियदु। मेलुम् पिरयोजऩम् इल्लै ऎऩ्ऱु अऱिन्दु ऒरुव रुम् तुक्करूबमाऩ कारियत्तिल् पिरविर्त्तिप्पदिल्लै।
+
+</details>
+
 </details>
 
   
@@ -798,19 +978,21 @@ In either case, whether one undertakes them or not, the scriptures will be imagi
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore, the meaning of 'He who finds inaction in action,' etc. is just what stands out literally. And the verse has been explained by us accordingly.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-तथा उन नित्यकर्मोंको न करनेसे नरकप्राप्ति होती है ऐसा शास्त्रका आशय मान लेनेपर तो यह मानना हुआ कि कर्म करने और न करनेमें दोनों प्रकारसे शास्त्र अनर्थका ही कारण है अतः व्यर्थ है। इसके सिवा नित्यकर्मोंका फल नहीं है ऐसा मानकर फिर उनको मोक्षरूप फलके देनेवाला कहनेसे उन व्याख्याकारोंके मतमें स्वचोविरोध भी होता है।
+And there will be a contradiction with your own standpoint when, after holding that the nityakarmas are fruitless, you assert that they lead to Liberation.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-स्वर्गादि-फलाभावे ऽपि नित्यानाम् अकरण-निमित्त-निरय-निरासार्थं दुःख-रूपाणाम् अपि स्याद् अनुष्ठेयत्वमित्याशङ्क्याह **तद् अकरणे चेति।** फलान्तराभावे ऽपि मोक्ष-साधनत्वान् मुमुक्षुणा नित्यानि कर्माण्य् अनुष्ठेयानीत्याशङ्क्याह **स्वाभ्युपगमेति।** वृत्तिकार-व्याख्यान् आसद्-भावे फलितमुपसंहरति **तस्माद् इति।**
+स्वर्गादि-फलाभावे ऽपि नित्यानाम् अकरण-निमित्त-निरय-निरासार्थं दुःख-रूपाणाम् अपि स्याद् अनुष्ठेयत्वमित्याशङ्क्याह **तद् अकरणे चेति।** फलान्तराभावे ऽपि मोक्ष-साधनत्वान् मुमुक्षुणा नित्यानि कर्माण्य् अनुष्ठेयानीत्याशङ्क्याह **स्वाभ्युपगमेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे नित्य कर्मत्तै सॆय्याददिऩाल् नरगप् पिराप्ति एऱ् पडुवदिऩाल् अनर्त्तमेयागुम्। आगैयाल् नित्तियगर्मा अऩुष्ट् टित्तल्, अऩुष्ट्टिक्कामल् इरुत्तल् आगिय इरु वगैयालुम् अनर्त्तत्तिऩ् पॊरुट्टागिय सास्तिरमाऩदु वीण् ऎऩ्ऱु कॊळ्ळप्पट्टदागिविडुम्।
+
+इदैत्तविर नित्यगर्मावै अऩुष्ट्टिप्पदाल् पलऩिल्लै ऎऩ्ऱु विळक्किविट्टु अवर्गळे पिऩ् नित्यगर्मा मोक्षरूब पलत्तै अळिक्कवल्लदु ऎऩ्ऱु सॊल्लुवदाल् अन्द वियाक्कियाऩगारर्गळुक्कु तङ्गळुडैय कॊळ्गैयिल् विरोदम् उण्डागुम्।
 
 </details>
 
@@ -825,19 +1007,27 @@ Therefore, the meaning of 'He who finds inaction in action,' etc. is just what s
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The aforesaid perception of 'inaction in action,' etc. is being praised:
+Therefore, the meaning of 'He who finds inaction in action,' etc. is just what stands out literally. And the verse has been explained by us accordingly. The aforesaid perception of 'inaction in action,' etc. is being praised:
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-सुतरां कर्मणि अकर्म यः पश्येत् इत्यादि श्लोकका अर्थ जैसा ( गुरुपरम्परासे ) सुना गया है वही ठीक है और हमने भी उसीके अनुसार इस श्लोककी व्याख्या की है।
+तथा उन नित्यकर्मोंको न करनेसे नरकप्राप्ति होती है ऐसा शास्त्रका आशय मान लेनेपर तो यह मानना हुआ कि कर्म करने और न करनेमें दोनों प्रकारसे शास्त्र अनर्थका ही कारण है अतः व्यर्थ है। इसके सिवा नित्यकर्मोंका फल नहीं है ऐसा मानकर फिर उनको मोक्षरूप फलके देनेवाला कहनेसे उन व्याख्याकारोंके मतमें स्वचोविरोध भी होता है। सुतरां कर्मणि अकर्म यः पश्येत् इत्यादि श्लोकका अर्थ जैसा ( गुरुपरम्परासे ) सुना गया है वही ठीक है और हमने भी उसीके अनुसार इस श्लोककी व्याख्या की है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-को ऽसौ यथाश्रुतो ऽर्थः श्लोकस्येत्याशङ्क्याह **तथाचेति।**
+वृत्तिकार-व्याख्यानासद्-भावे फलितमुपसंहरति **तस्माद् इति।** को ऽसौ यथाश्रुतो ऽर्थः श्लोकस्येत्याशङ्क्याह **तथाचेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् (कर्मणि अगर्म: य: पच्येत्) मुदलिय स्लोगङ्गळिऩ् अर्त्तत्तै कुरु परम्बरै मूलमाग केट्टदै अऩुसरित्तु इन्द स्लोगत्तिऱ्कु वियाक्कियाऩम् सॆय्यप्पट्टदु।
+
+अन्द इन्द कर्मत्तिल् अगर्मत्तैक् काण्बदैयुम्, अगर्मत् तिल् कर्मत्तै काण्बदैयुम् पुगऴ्न्दु कूऱुगिऱार्।
 
 </details>
 

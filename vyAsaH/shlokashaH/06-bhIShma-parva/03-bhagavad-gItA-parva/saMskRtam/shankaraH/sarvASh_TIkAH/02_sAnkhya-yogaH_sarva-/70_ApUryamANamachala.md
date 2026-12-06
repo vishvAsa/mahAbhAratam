@@ -18,7 +18,7 @@ title = "70 आपूर्यमाणमचलप्रतिष्ठं"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.70 Sah, that man; apnoti, attains; santim, peace Liberation; yam, into whom, into which person; sarve, all; kamah, desires, all forms of wishes; pravisanti, enter, from all directions, like waters entering into a sea, without overwhelming him even in the presence of objects; they vanish in the Self, they do not bring It under their own influence, tadvat, in the same way; yadvat, as; apah, waters, coming from all sides; pravisanti, flow into; samudram, a sea; that remains acala-pratistham, unchanged, that continues to be its own self, without any change; apuryamanam, (even) when filled up from all sides with water. Na, not so the other; who is kama-kami, desirous of objects. Kama means objects which are sought after. He who is given to desire them is kama-kami.
+2.70 Sah, that man; apnoti, attains; santim, peace Liberation; yam, into whom, into which person; sarve, all; kamah, desires, all forms of wishes; pravisanti, enter, from all directions, like waters entering into a sea, without overwhelming him even in the presence of objects; they vanish in the Self, they do not bring It under their own influence, tadvat, in the same way; yadvat, as; apah, waters, coming from all sides; pravisanti, flow into; samudram, a sea; that remains acala-pratistham, unchanged, that continues to be its own self, without any change; apuryamanam, (even) when filled up from all sides with water. Na, not so the other; who is kama-kami, desirous of objects. Kama means objects which are sought after. He who is given to desire them is kama-kami. The idea implied is that he never attains (peace).
 
 </details>
 
@@ -28,7 +28,8 @@ title = "70 आपूर्यमाणमचलप्रतिष्ठं"
   
 जिस प्रकार जलसे परिपूर्ण अचल प्रतिष्ठावाले समुद्रमें अर्थात् अचल भावसे जिसकी प्रतिष्ठा स्थिति है ऐसे अपनी मर्यादामें स्थित समुद्रमें सब ओरसे गये हुए जल उसमें किसी प्रकारका विकार उत्पन्न किये बिना  
   
-ही समा जाते हैं।
+ही समा जाते हैं। उसीप्रकार विषयोंका सङ्ग होनेपर भी जिस पुरुषमें समस्त इच्छाएँ समुद्रमें जलकी भाँति कोई भी विकार उत्पन्न न करती हुई सब ओरसे प्रवेश कर जाती हैं अर्थात् जिसकी समस्त कामनाएँ आत्मामें लीन हो जाती हैं उसको अपने वशमें नहीं कर सकतीं  
+उस पुरुषको शान्ति मोक्ष मिलता है दूसरेको अर्थात् भोगोंकी कामना करनेवालेको नहीं मिलता। अभिप्राय यह कि जिनको पानेके लिये इच्छा की जाती है उन भोगोंका नाम काम है उनको पानेकी इच्छा करना जिसका स्वभाव है वह कामकामी है वह उस शान्तिको कभी नहीं पाता।
 
 </details>
 
@@ -36,6 +37,16 @@ title = "70 आपूर्यमाणमचलप्रतिष्ठं"
 
 ॥2.70॥ नन्वसंन्यासिनापि विद्यावतां विद्याफलस्य मोक्षस्य लब्धुं शक्यत्वात् किम् इति विदुषः संन्यासो नियम्यते तत्राह  **विदुष इति।** आपात-ज्ञानवतो विवेक-वैराग्यादि-विशिष्टस्यैषणाभ्यः सर्वाभ्यो ऽभ्युत्थितस्य श्रवणादि-द्वारा समुत्पन्न–साक्षात्-कारवतो मुख्यस्य संन्यासिनो मोक्षो नान्यस्य विषय-तृष्णापरिभूतस्येत्येतद्दृष्टान्तेन प्रतिपादयितुमिच्छन्राग-द्वेष-वियुक्तैस् तु इति श्लोकोक्तमेवार्थं पुनर् आहेति योजना। अद्भिः समुद्रस्य समन्तात्पूर्यमाणत्वे वृद्धि-ह्रासवती तदीया स्थितिर् आपतेदित्याशङ्क्याह **अचलेति।** नहि समद्रस्योदकात्मकं प्रतिनियतं रूपं कदाचिद्विवर्धते ह्रसते वा तेन तदीया स्थितिरेक-रूपैवेत्यर्थः। तत्-तन्नादेयाश्चेदापः समुद्रान्तर्गच्छन्ति तर्हि तस्य विक्रियावत्त्वाद् अप्रतिष्ठा स्याद् इत्याशङ्क्याह **स्वात्मस्थमिति।** इच्छाविशेषा विषयाणामसंनिधौ विदुषि निर्विकारे प्रविशन्तो ऽपि संनिधाने तस्मिन् प्रविशन्तो विकारमापादयेयुर् इत्य् आशङ्क्याह **विषयेति।** प्रवेशं विशदयति **सर्वत इति।** **योऽकाम इत्यादि।** श्रुतेर् विषय-विमुखस्य निष्काम् अस्य मोक्षो न कामकामुकस्येत्याह **स शान्तिम् इति।  
 **
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु जलमाऩदु पूरणमाग निऱैन्दु सलऩमऱ्ऱु स्तिरमाग निलैबॆऱ्ऱिरुक्किऱसमुत्तिरत्तै ऎल्ला पक्कङ्गळिलिरुन्दुम् वरुगिऩ्ऱ जलमाऩदु अडैगिऩ्ऱ पोदिलुम् समुत्तिरमाऩदु तऩ् निलैयिलिरुन्दु ऒरुविदत्तालुम् विगारम् अडैयामल् ऎल्लैयै (करैयै) ताण्डामल् इरुक्किऱदो?
+
+अव्वाऱु विषय सम्बन्दमुळ्ळ कामऩैगळुम् उण्डाऩा लुम् ऎन्द पुरुषऩ् अन्द ऎल्ला इच्चा विषेसङ्गळै ऎव्वाऱु समुत्तिरत्तै जलमडैगिऱदो अव्वाऱु आत्माविऩिडत्तिल् लीऩम् सॆय्गिऩ्ऱाऩ्। अवैगळ् इवऩै तऩ् वसप्पडुत्तमुडियादु।
+
+अवऩ् मोक्षत्तै अडैगिऱाऩ्। विषयङ्गळै विरुम्बुव तिल् सामर्त्तियमुडैय कामगामि मोक्षत्तै अडैयमाट्टाऩ्।
 
 </details>
 
@@ -48,14 +59,13 @@ title = "70 आपूर्यमाणमचलप्रतिष्ठं"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The idea implied is that he never attains (peace). Since this is so, therefore.
+Since this is so, therefore.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-उसीप्रकार विषयोंका सङ्ग होनेपर भी जिस पुरुषमें समस्त इच्छाएँ समुद्रमें जलकी भाँति कोई भी विकार उत्पन्न न करती हुई सब ओरसे प्रवेश कर जाती हैं अर्थात् जिसकी समस्त कामनाएँ आत्मामें लीन हो जाती हैं उसको अपने वशमें नहीं कर सकतीं  
-उस पुरुषको शान्ति मोक्ष मिलता है दूसरेको अर्थात् भोगोंकी कामना करनेवालेको नहीं मिलता। अभिप्राय यह कि जिनको पानेके लिये इच्छा की जाती है उन भोगोंका नाम काम है उनको पानेकी इच्छा करना जिसका स्वभाव है वह कामकामी है वह उस शान्तिको कभी नहीं पाता।
+एऩॆऩिऩ् इव्वाऱु इरुप्पदाल्
 
 </details>
 

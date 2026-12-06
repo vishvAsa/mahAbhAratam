@@ -11,7 +11,7 @@ title = "10 रजस्तमश्चाभिभूय सत्त्वम�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.10 O scion of the Bharata dynasty, sattva bhavati, increases, comes into being; abhibhuya, by subduing both rajas and tamas.
+14.10 O scion of the Bharata dynasty, sattva bhavati, increases, comes into being; abhibhuya, by subduing both rajas and tamas. When sattva increases, then, coming to its own, it produces its own effects-knowledge, happiness, etc.
 
 </details>
 
@@ -27,6 +27,12 @@ title = "10 रजस्तमश्चाभिभूय सत्त्वम�
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे पारद! ऎप्पॊऴुदु रजोगुणमुम्, तमोगुणमुम् अमुङ्गि सत्तुवगुणम् मेल् ऎऴुम्बुगिऱदो(किळम्बुगिऱदो) अप्पॊऴुदु तऩ् स्वरूबत्तै अडैन्द सत्वगुणम् तऩ्ऩुडैय कारियङ्गळागिय सुगम्, ञाऩम् मुदलियवैगळै सॆय्गिऩ् ऱदु। (आरम्बिक्किऩ्ऱदु)
+
+</details>
+
 </details>
 
 तथा रजो-गुणः **सत्त्वं तमश् च एव उभा**वपि अभिभूय वर्धते  
@@ -36,7 +42,7 @@ title = "10 रजस्तमश्चाभिभूय सत्त्वम�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-When sattva increases, then, coming to its own, it produces its own effects-knowledge, happiness, etc. Similarly, when the ality of rajas increases by overpowering both sattva and tamas, then it produces its own effects-activity and hankering.
+Similarly, when the ality of rajas increases by overpowering both sattva and tamas, then it produces its own effects-activity and hankering.
 
 </details>
 
@@ -52,6 +58,12 @@ When sattva increases, then, coming to its own, it produces its own effects-know
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे रजोगुणमुम् सत्वम्, तमस् इरण्डुम् अमुङ्गि वळर्गिऩ्ऱबॊऴुदु कर्मङ्गळिल्, तिरुष्णा (आसै) मुदलिवै कळै आरम्बिक्किऩ्ऱदु।
+
+</details>
+
 </details>
 
   
@@ -62,7 +74,7 @@ When sattva increases, then, coming to its own, it produces its own effects-know
 
 <details><summary>गम्भीरानन्दः</summary>
 
-When the ality called tamas increases by similarly dominating over sattva and rajas, it then produces its own effects-obscuring of knowledge, etc. When any ality preponderates, then what is its indication; This is being answered:
+When the ality called tamas increases by similarly dominating over sattva and rajas, it then produces its own effects-obscuring of knowledge, etc.
 
 </details>
 
@@ -80,6 +92,12 @@ When the ality called tamas increases by similarly dominating over sattva and ra
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सत्व, रजस्, इरण्डुम् अमुङ्गुम्बॊऴुदु तमोगुणमाऩदु वळरुम्बॊऴुदु ञाऩत्तै मऱैत्तल् मुदलिय तऩ्ऩुडैय कारियङ्गळै आरम्बिक्किऱदु।
+
+</details>
+
 </details>
 
   
@@ -87,9 +105,21 @@ When the ality called tamas increases by similarly dominating over sattva and ra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+When any ality preponderates, then what is its indication; This is being answered:
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
 तमसोऽपि विवृद्धिं तत्कार्यं च निर्दिशति -- **तम इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पॊऴुदु ऎन्द कुणम् मेल् ऎऴुगिऱदो अप्पॊऴुदु अदऩ् लिङ्गम् (अडैयाळम्) ऎऩ्ऩ? ऎऩ्बदैक् कूऱुगिऱार्-
 
 </details>
 

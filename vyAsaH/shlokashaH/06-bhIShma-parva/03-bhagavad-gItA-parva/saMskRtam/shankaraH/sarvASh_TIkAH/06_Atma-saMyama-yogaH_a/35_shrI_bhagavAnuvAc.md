@@ -10,19 +10,25 @@ title = "35 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.35 Mahabaho, O mighty-armed one; asamsayam, undoubtedly-there is no doubt with regard to this; that the manah, mind; is durnigraham, untractable; and calm, restless. Tu, but; it-the modifications of the mind in the form of distractions-grhyate, is brought under control; abhyasena, through practice- abhyasa means repetition of some idea or thought of the mind one some mental plane \['Some mental plane' suggests some object of concentration.\]-; and vairagyena, through detachment-vairagya means absence of hankering for enjoyment of desirable things, seen or unseen, as a result of the practice of discerning their defect.
+6.35 Mahabaho, O mighty-armed one; asamsayam, undoubtedly-there is no doubt with regard to this; that the manah, mind; is durnigraham, untractable; and calm, restless.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.35॥ श्रीभगवान् बोले कि जैसे तू कहता है यह ठीक ऐसा ही है हे महाबाहो मन चञ्चल और कठिनतासे वशमें होनेवाला है इसमें ( कोई ) संदेह नहीं। किंतु अभ्याससे अर्थात् किसी चित्तभूमिमें एक समान वृत्तिकी बारंबार आवृत्ति करनेसे और दृष्ट तथा अदृष्ट प्रिय भोगोंमें बारंबार दोषदर्शनके अभ्यासद्वारा उत्पन्न हुए अनिच्छारूप वैराग्यसे चित्तके विक्षेपरूप प्रचार ( चञ्चलता ) को रोका जा सकता है।
+॥6.35॥ श्रीभगवान् बोले कि जैसे तू कहता है यह ठीक ऐसा ही है हे महाबाहो मन चञ्चल और कठिनतासे वशमें होनेवाला है इसमें ( कोई ) संदेह नहीं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥6.35॥ प्रश्नमङ्गीकृत्य प्रतिवचनम् उत्थापयति **श्रीभगवान् इति।** कुत्र संशय-राहित्यं तत्राह **मन इति।** कथं तर्हि मनो-निरोधो भवति तत्राह **किं त्विति।** अभ्यास-स्वरूपं सामान्येन निदर्शयति **अभ्यासो नामेति।** कस्यांचिच्चित्तभूमावित्य-विशेषितो ध्येयो विषयो निर्दिश्यते समान-प्रत्ययावृत्तिर् विजातीय-प्रत्ययान्तरितेति शेषः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे महाबाहो! मऩमाऩदु सञ्जलत्तऩ्मै उडैयदुम्, अदै नीक्कुवदु मिक्क कडिऩमाऩदु ऎऩ्बदिल् सन्देहमिल्लै। आऩाल् अप्पियासत्तिऩालुम्, वैराक्कियत्तिऩालुम् वसप्पडुत्त मुडियुम्। अप्यासम् ऎऩ्ऱाल् सित्तत्तिल् (मऩदिल्) ऒरे विदमाऩ ऎण्णत्तै तिरुप्पि तिरुप्पि सॆय्दु मऩदै एगाक्रप् पडुत्तुदल्। वैराक्कियम् ऎऩ्ऱाल् इहलोग परलोग पोगङ्गळिल् तोषदिरुष्टियै पऴगुवदाल् अदिल् आसै अऱ्ऱु पोदल्। इव्वाऱु मऩमाऩदु वसप्पडुत्तप्पडुगिऱदु।
 
 </details>
 
@@ -37,14 +43,20 @@ title = "35 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That mind is thus brought undr control, restrained, i.e. completely subdued.
+Tu, but; it-the modifications of the mind in the form of distractions-grhyate, is brought under control; abhyasena, through practice- abhyasa means repetition of some idea or thought of the mind one some mental plane \['Some mental plane' suggests some object of concentration.\]-; and vairagyena, through detachment-vairagya means absence of hankering for enjoyment of desirable things, seen or unseen, as a result of the practice of discerning their defect.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+किंतु अभ्याससे अर्थात् किसी चित्तभूमिमें एक समान वृत्तिकी बारंबार आवृत्ति करनेसे और दृष्ट तथा अदृष्ट प्रिय भोगोंमें बारंबार दोषदर्शनके अभ्यासद्वारा उत्पन्न हुए अनिच्छारूप वैराग्यसे चित्तके विक्षेपरूप प्रचार ( चञ्चलता ) को रोका जा सकता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 चित्तस्येति षष्ठी प्रत्ययस्य तद् विकारत्वद्योतनार्था। वैराग्य-स्वरूपं निरूपयति **वैराग्यम् इति।** तेषु वैतृष्ण्यं वैराग्यं नामेति संबन्धः। तत्र हेतुं सूचयति **दोषेति।** विषयेषु तृष्णाविषयेषु  
-दोष-दर्शनम् अभ्यस्यते तेन वैतृष्ण्यं जायते।
+दोष-दर्शनम् अभ्यस्यते तेन वैतृष्ण्यं जायते। निगृह्यमाणं निर्दिशति **विक्षेपेति।**
 
 </details>
 
@@ -58,7 +70,7 @@ That mind is thus brought undr control, restrained, i.e. completely subdued.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-By him, however, who has not controlled his mind-
+That mind is thus brought undr control, restrained, i.e. completely subdued. By him, however, who has not controlled his mind-
 
 </details>
 
@@ -70,7 +82,13 @@ By him, however, who has not controlled his mind-
 
 <details><summary>आनन्दगिरिः</summary>
 
-निगृह्यमाणं निर्दिशति **विक्षेपेति।** तस्मिन् गृहीते निरुद्धे मनो-निरोधे ऽस्य किं स्याद् इत्य् अपेक्षायाम् आह **एवम् इति।** अभ्यास-हेतुक–वैराग्य-द्वारा चित्त-प्रचार-निरोधे निरुद्ध-वृत्तिकं मनो विषयविमुखमन्तर्निष्ठं भवतीत्यर्थः।
+तस्मिन् गृहीते निरुद्धे मनो-निरोधे ऽस्य किं स्याद् इत्य् अपेक्षायाम् आह **एवम् इति।** अभ्यास-हेतुक–वैराग्य-द्वारा चित्त-प्रचार-निरोधे निरुद्ध-वृत्तिकं मनो विषयविमुखमन्तर्निष्ठं भवतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎवऩ् मऩदै वसप्पडुत्तविल्लैयो अदऩाल्-
 
 </details>
 

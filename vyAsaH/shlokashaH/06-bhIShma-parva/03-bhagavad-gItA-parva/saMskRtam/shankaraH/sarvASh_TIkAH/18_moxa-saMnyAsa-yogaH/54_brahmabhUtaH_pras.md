@@ -13,7 +13,7 @@ title = "54 ब्रह्मभूतः प्रसन्नात्मा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.54 Brahma-bhutah, one who has become Brahman, attained Brahman through the above process; and prasanna-atma, \[Prasada means the manifestation of the supreme Bliss of the Self as a result of the total cessation of all evils. Prasanna-atma is one who has attained this in the present life itself.\] has attained the blissful Self, the indwelling Self; na, does not; socati, grieve-does not lament for the loss of something or the lack of some ality in oneself; nor kanksati, desire.
+18.54 Brahma-bhutah, one who has become Brahman, attained Brahman through the above process; and prasanna-atma, \[Prasada means the manifestation of the supreme Bliss of the Self as a result of the total cessation of all evils. Prasanna-atma is one who has attained this in the present life itself.\] has attained the blissful Self, the indwelling Self; na, does not; socati, grieve-does not lament for the loss of something or the lack of some ality in oneself; nor kanksati, desire. By saying 'he does not grieve nor desire', this nature of one who has attained Brahman is being restated. For it does not stand to reason that in the case of a knower of Brahman there can be any hankering for something unattained.
 
 </details>
 
@@ -26,7 +26,15 @@ title = "54 ब्रह्मभूतः प्रसन्नात्मा"
 <details><summary>आनन्दगिरिः</summary>
 
 ॥18.54॥ अपेक्षितं पूरयन्नुत्तरश्लोकम् अवतारयति -- **अनेनेति।** बुद्ध्या विशुद्धयेत्यादिर् अत्र क्रमः; ब्रह्म-प्राप्तो जीवन्नेव निवृत्ताशेषानर्थो निरतिशयानन्दं ब्रह्मात्मत्वेनानुभवन्नित्यर्थः। अध्यात्मं प्रत्यग्-आत्मा तस्मिन् प्रसादः सर्वानर्थ-निवृत्त्या  
-परम् आनन्दाविर्भावः स लब्धो येन जीवन्मुक्तेन स तथा। न शोचतीत्यादौ तात्पर्यम् आह -- **ब्रह्म-भूतस्येति।**
+परम् आनन्दाविर्भावः स लब्धो येन जीवन्मुक्तेन स तथा। न शोचतीत्यादौ तात्पर्यम् आह -- **ब्रह्म-भूतस्येति।** प्राप्तव्य-परिहार्याभाव–निश्चयादित्यर्थः। स्वभावानुवादमुपपादयति -- **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरह्मत्तै अडैन्दवऩ् अत्यात्म पिरसादत्तै अडैन्दु तुक्कत्तै अडैवदिल्लै। आसैप्पडुवदुम् इल्लै (इच्चिप्पदुम् इल्लै). पदार्त्तम् नष्ट्टमाऩालुम्, तऩक्कु कुऱैवु इरुन्दालुम् अदैक् कुऱित्तु तुक्कप्पडुवदु इल्लै। ऒरु पॊरुळैयुम् इच्चिप्पदुम् इल्लै।
+
+"न सोसदि न काङ्ग्षदि” ऎऩ्ऱु कूऱि पिरह्मत्तै अडैन्दवऩुडैय स्वबावमाऩदु ऎडुत्तुरैक्कप्पट्टदु।
 
 </details>
 
@@ -40,7 +48,7 @@ title = "54 ब्रह्मभूतः प्रसन्नात्मा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-By saying 'he does not grieve nor desire', this nature of one who has attained Brahman is being restated. For it does not stand to reason that in the case of a knower of Brahman there can be any hankering for something unattained.
+Or, (in place of kanksati) teh reading may be na hrsyati, does not become elated.
 
 </details>
 
@@ -52,7 +60,15 @@ By saying 'he does not grieve nor desire', this nature of one who has attained B
 
 <details><summary>आनन्दगिरिः</summary>
 
-प्राप्तव्य-परिहार्याभाव–निश्चयादित्यर्थः। स्वभावानुवादमुपपादयति -- **नहीति।** तस्याप्राप्त-विषयाभावान् नापि परिहार्यापरिहार-प्रयुक्तः शोकः परिहार्यस्यैवाभावादित्यर्थः।
+तस्याप्राप्त-विषयाभावान् नापि परिहार्यापरिहार-प्रयुक्तः शोकः परिहार्यस्यैवाभावादित्यर्थः। पाठान्तरे तु रमणीयं प्राप्य न प्रमोदते तदभावादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩॆऩिल् पिरह्मत्तै अऱिन्दवऩ् अडैयाद विषयङ्गळिल् आसै वैक्कमाट्टाऩ्। अल्लदु नगाङ्ग्षदि ऎऩ्बदऱ्कु पदिलाग नह्रुष्यदि ऎऩ्ऱबाडमुम् उळ्ळदु।
+
+समम् ऎऩ्ऱाल् ऎल्ला जीवर्गळिडत्तुम् उळ्ळ सुगम्, तुक्कम् तऩक्कु उळ्ळदुबोल् सममागप् पार्प्पदु आगुम्। इव्विडत्तिल् आत्मावै समबावमाग काण्बदु अल्ल। एऩॆऩिल् इऩिवरुम् स्लोगत्तिल् पक्त्या मामबिजाऩादि ऎऩ्ऱु कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -66,7 +82,7 @@ By saying 'he does not grieve nor desire', this nature of one who has attained B
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Or, (in place of kanksati) teh reading may be na hrsyati, does not become elated. Becoming samah, the same; sarvesu bhutesu, towards all being-i.e., he verily judges what is happiness and sorrow in all beings by the same standard as he would apply to himself (cf. 6.32); but the meaning is not 'seeing the Self alike in all beings', for this will be spoken of in (the next verse), 'Through devotion he knows Me'-; he, the one who is of this kind and steadfast in Knowledge, labhate, attains; param, supreme; madbhaktim, devotion to Me, to the supreme Lord; (he attains) devotion which is described as Knowledge, as the 'fourth' in, '…four classes of people…adore Me' (7.16).
+Becoming samah, the same; sarvesu bhutesu, towards all being-i.e., he verily judges what is happiness and sorrow in all beings by the same standard as he would apply to himself (cf. 6.32); but the meaning is not 'seeing the Self alike in all beings', for this will be spoken of in (the next verse), 'Through devotion he knows Me'-; he, the one who is of this kind and steadfast in Knowledge, labhate, attains; param, supreme; madbhaktim, devotion to Me, to the supreme Lord; (he attains) devotion which is described as Knowledge, as the 'fourth' in, '…four classes of people…adore Me' (7.16).
 
 </details>
 
@@ -78,8 +94,14 @@ Or, (in place of kanksati) teh reading may be na hrsyati, does not become elated
 
 <details><summary>आनन्दगिरिः</summary>
 
-पाठान्तरे तु रमणीयं प्राप्य न प्रमोदते तदभावादित्यर्थः। विवक्षितं सम-दर्शनं विशदयति -- **आत्मेति।** ननु सर्वेषु भूतेष्व् आत्मनः समस्य निर्विशेषस्य दर्शनम्  
+विवक्षितं सम-दर्शनं विशदयति -- **आत्मेति।** ननु सर्वेषु भूतेष्व् आत्मनः समस्य निर्विशेषस्य दर्शनम्  
 अत्राभिप्रेतं किं नेष्यते तत्राह -- **नात्मेति।** उक्त-विशेषणवतो जीवन्मुक्तस्य ज्ञान-निष्ठा प्राग्-उक्त-क्रमेण प्राप्ता सुप्रतिष्ठिता भवतीत्याह -- **एवं-भूत इति।** श्रवणम् अनन-निदिध्यासनवतः शमादि-युक्तस्याभ्यस्तैः श्रवणादिभिर् ब्रह्मात्मन्यपरोक्षं मोक्ष-फलं ज्ञानं सिध्यतीत्यर्थः। आर्तादि-भक्ति-त्रयापेक्षया ज्ञान-लक्षणा भक्तिश् चतुर्थीत्युक्ता। तत्र सप्तम-स्थ-वाक्यम् अनुकूलयति -- **चतुर्-विधा इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱुळ्ळ ञाऩनिष्ट्ट पुरुषऩ् ऎऩ्ऩुडैय परमेस् वर स्वरूबत्तिऩिडत्तिल् ञाऩरूबमाऩ नाऩ्गावदाऩ मेलाऩ पक्तियै अडैगिऱाऩ् ऎऩ्ऱु सदुर्विदा पजन्देमाम् ऎऩ्ऱु कूऱप्पट्टदु।
 
 </details>
 
@@ -93,6 +115,12 @@ Or, (in place of kanksati) teh reading may be na hrsyati, does not become elated
 <details><summary>गम्भीरानन्दः</summary>
 
 Then,
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदऩ्बिऩ् ञाऩमागिय-
 
 </details>
 

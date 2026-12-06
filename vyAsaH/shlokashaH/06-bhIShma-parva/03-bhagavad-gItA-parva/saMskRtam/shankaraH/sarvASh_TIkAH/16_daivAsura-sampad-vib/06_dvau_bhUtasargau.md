@@ -11,19 +11,27 @@ title = "06 द्वौ भूतसर्गौ"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-16.6 Dvau, two, in number; are the (kinds of) bhuta-sargau, creation of beings, of men. Sarga is derived from srj in the sense of that which is created.
+16.6 Dvau, two, in number; are the (kinds of) bhuta-sargau, creation of beings, of men. Sarga is derived from srj in the sense of that which is created. The persons themselves, who are created with the natures of gods and demons, are being spoken of as 'two creations of beings', which accords with the Upanisadic text, 'There were two classes of Prajapati's sons, the gods and the demons' (Br. 1.3.1).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.6॥ इस संसारमें मनुष्योंकी दो सृष्टियाँ हैं।
+॥16.6॥ इस संसारमें मनुष्योंकी दो सृष्टियाँ हैं। जिसकी रचना की जाय वह सृष्टि है; अतः दैवी,सम्पत्ति और आसुरी सम्पत्तिसे युक्त रचे हुए प्राणी ही; यहाँ भूतसृष्टिके नामसे कहे जाते हैं। प्रजापतिकी दो संतानें हैं देव और असुर इस श्रुतिसे भी यही बात सिद्ध होती है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥16.6॥ निर्दयानां रक्षसां संपत्तृतीयास्ति सा कस्मान्नोक्तेत्याशङ्क्यासुर्यामन्तर्भावाद् इत्याह -- **द्वाविति।** भूतानां द्वैविध्ये मानत्वेनोद्गीथ-ब्राह्मणमुदाहरति -- **द्वया हेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द संसारत्तिल् मऩिदर्गळुडैय सिरुष्ट्टि इरुवगैया कुम्। ऎदु उण्डाक्कप्पट्टदो अदु सिरुष्ट्टि, आगैयाल् तैवसम्बत्तुडऩ्, असुर सम्बत्तुडऩ् ऎवै उण्डाक्कप् पट्टदो अन्द पिराणिगळ् इङ्गु इरण्डु पूद स्रुष्ट्टिगळ् ऎऩप्पडुगिऱदु।
+
+(त्वया ह प्रजाबत्या तेवाच्चासुराच्च = पिरजाबदियाल् इरुवगैयाग तेवर्गळ्, असुरर्गळ् ऎऩ्ऱु) इव्वाऱु सुरुदियि लुम् इव्विषयम् कूऱप्पट्टुळ्ळदु। इन्द संसारत्तिल् ऎल्ला पिराणिगळुम् इरुवगैयेयागुम्।
 
 </details>
 
@@ -37,13 +45,19 @@ title = "06 द्वौ भूतसर्गौ"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The persons themselves, who are created with the natures of gods and demons, are being spoken of as 'two creations of beings', which accords with the Upanisadic text, 'There were two classes of Prajapati's sons, the gods and the demons' (Br. 1.3.1). For, asmin, in this; loke, world, all (persons) can rationally be divided into two classes. Which are those two creations of beings; The answer is, the two are the daiva, divine; eva ca, and; the asura, the demoniacal which are being discussed.
+For, asmin, in this; loke, world, all (persons) can rationally be divided into two classes. Which are those two creations of beings; The answer is, the two are the daiva, divine; eva ca, and; the asura, the demoniacal which are being discussed.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जिसकी रचना की जाय वह सृष्टि है; अतः दैवी,सम्पत्ति और आसुरी सम्पत्तिसे युक्त रचे हुए प्राणी ही; यहाँ भूतसृष्टिके नामसे कहे जाते हैं। प्रजापतिकी दो संतानें हैं देव और असुर इस श्रुतिसे भी यही बात सिद्ध होती है। क्योंकि इस संसारमें सभी प्राणियोंके दो प्रकार हो सकते हैं।
+क्योंकि इस संसारमें सभी प्राणियोंके दो प्रकार हो सकते हैं। प्राणियोंकी वे दो प्रकारकी सृष्टियाँ कौनसी हैं इसपर कहते हैं कि इस प्रकरणमें कही हुई दैवी और आसुरी।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पूद स्रुष्ट्टियिल् ऎन्द इरुवर् ऎऩिल् प्रगरणत्तिल् कूऱप् पट्ट तैव, आसुरमुमे।
 
 </details>
 
@@ -62,7 +76,15 @@ The Lord speaks of the need of restating the two that have been already referred
 
 <details><summary>हरिकृष्णदासः</summary>
 
-प्राणियोंकी वे दो प्रकारकी सृष्टियाँ कौनसी हैं इसपर कहते हैं कि इस प्रकरणमें कही हुई दैवी और आसुरी। कही हुई दोनों सृष्टियोंका पुनः अनुवाद करनेका कारण बतलाते हैं -- दैवी सृष्टिका वर्णन तो अभयं सत्त्वसंशुद्धिः इत्यादि श्लोकोंद्वारा; विस्तारपूर्वक किया गया।
+कही हुई दोनों सृष्टियोंका पुनः अनुवाद करनेका कारण बतलाते हैं -- दैवी सृष्टिका वर्णन तो अभयं सत्त्वसंशुद्धिः इत्यादि श्लोकोंद्वारा; विस्तारपूर्वक किया गया।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कूऱप्पट्ट इव्विरण्डैयुम् मऱुबडियुम् कूऱियदिऩ् पिरयो जऩम् ऎऩ्ऩ ऎऩ्बदैक् कूऱुगिऱार्-
+
+तैव पूद सिरुष्ट्टियाऩदु अबयम् सत्तुवसुत्ति: मुदलिय स्लोगङ्गळाल् विस्तारमागक् कूऱप्पट्टदु। आऩाल् आसुर पूद सिरुष्ट्टियै विस्तारमाग कूऱप्पडविल्लै। आगैयाल् अन्द आसुर सम्बत्तै निवर्त्तिप्पदऱ्काग विस्तारमागक् कूऱप्पडुवदै हे पार्त्त! केळ्। (नऩ्ऱाग पुरिन्दुगॊळ्)
 
 </details>
 
@@ -82,7 +104,7 @@ Upto the end of the chapter the demoniacal nature is being presented as the alit
 
 <details><summary>हरिकृष्णदासः</summary>
 
-परंतु आसुरी सृष्टिका वर्णन विस्तारसे नहीं हुआ। अतः हे पार्थ उसका त्याग करनेके लिये; उस आसुरी सृष्टिको; तू मुझसेमेरे वचनोंसे; विस्तारपूर्वक सुन; यानी सुनकर निश्चय कर।  
+परंतु आसुरी सृष्टिका वर्णन विस्तारसे नहीं हुआ। अतः हे पार्थ उसका त्याग करनेके लिये; उस आसुरी सृष्टिको; तू मुझसेमेरे वचनोंसे; विस्तारपूर्वक सुन; यानी सुनकर निश्चय कर।   
   
 ,
 
@@ -92,6 +114,12 @@ Upto the end of the chapter the demoniacal nature is being presented as the alit
 
 संपद्-द्वय-युतेभ्यो ऽतिरिक्तानाम् अपि  
 प्राणि-भेदानां संभवात् कुतो भूतानां द्वित्व-नियतिर् इत्य् आशङ्क्याह -- **सर्वेषाम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द अत्यायम् मुडियुम् वरैयिलुम् सिल पिराणिगळुडैय विसेषणवायिलाग आसुरी सम्बत्ताऩदु काट्टप्पडुगिऱदु। एऩॆऩिल् अदै नऩ्ऱाग अऱिन्दाल् अल्लवा अदै नीक्क मुडियुम् ऎऩ्ऱु -
 
 </details>
 

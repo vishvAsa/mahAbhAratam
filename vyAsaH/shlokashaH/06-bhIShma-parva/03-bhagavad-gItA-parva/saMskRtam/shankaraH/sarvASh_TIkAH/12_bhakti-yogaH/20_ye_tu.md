@@ -24,7 +24,14 @@ title = "20 ये तु"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.20॥
+॥12.20॥ अद्वेष्टेत्यादि-धर्म-जातं ज्ञानवतो लक्षणमुक्तं तद् उपपादितमनूद्योपसंहारश्लोकम् अवतारयति -- **अद्वेष्टेत्यादिना।** चतुर्थ-पादस्य तात्पर्यम् आह -- **प्रियो हीति।** यद्यपि यथोक्तं धर्म-जातं ज्ञानवतो लक्षणं तथापि जिज्ञासूनां ज्ञानोपायत्वेन यत्नाद् अनुष्ठेयम् इति वाक्यार्थमुपसंहरति -- **यस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द सन्नियासियाऩवर् तर्मत्तिलिरुन्दु नऴुवादवरागवुम्, मरणमऱ्ऱदऩ्मैक्कु हेदुवाऩ अम्रुदम् ऎऩ्ऩुम् तर्मत्तै (अत्वेष्टा सर्वबूदाऩाम्) ऎऩ्ऱु कूऱियबडि सिरत्तैयुडऩ् अऩुष्ट्टाऩम् सॆय्बवर्गळ्। कूऱप्पट्टवाऱु नाऩ् अक्षर आत्मा, नाऩे मेलाऩ कदि ऎऩ्ऱु इरुप्पवर्गळ् ऎवर्गळो अवर्गळ् मत्परमा।  
+उत्तममाऩ परमार्त्त ञाऩ लक्षणत्तुडऩ् कूडिय पक्तियै आच्रयित्तवर्गळ् ऎऩक्कु मिगवुम् पिरियमाऩवर्गळ्।
 
 </details>
 
@@ -34,21 +41,15 @@ title = "20 ये तु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-After having explained what was hinted in, 'For I am very much dear to the man of Knowledge…'(7.17), that has been concluded here in, 'Those devotees are very dear to Me.' Since by seeking for this ambrosia which is indistinguishable from the virtues as stated above one becomes very dear to Me, who am theLord Vishnu, the supreme God, therefore this nectar which is indistinguishable from the virtues has to be diligently sought for by one who is a seeker of Liberation, who wants to attain the coveted Abode of Visnu.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 प्रियो हि ज्ञानिनोऽत्यर्थम् इस प्रकार जो विषय सूत्ररूपसे कहा गया था यहाँ उसकी व्याख्या करके भक्तास्तेऽतीव मे प्रियाः इस वचनसे उसका उपसंहार किया गया है।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-अद्वेष्टेत्यादि-धर्म-जातं ज्ञानवतो लक्षणमुक्तं तद् उपपादितमनूद्योपसंहारश्लोकम् अवतारयति -- **अद्वेष्टेत्यादिना।** चतुर्थ-पादस्य तात्पर्यम् आह -- **प्रियो हीति।**
+“(प्रियो हि ञाऩिऩो अत्यर्त्तम्)” ऎऩ्ऱु ऎदु कुऱिप्पिडप् पट्टदो अदु इङ्गु वियाक्याऩम् सॆय्दु “(पक्तास्ते अदीव मे प्रिया:)” ऎऩ्ऱवाक्कियत्तिऩाल् अदै मुडिक्किऱार्।
 
 </details>
 
@@ -60,21 +61,27 @@ After having explained what was hinted in, 'For I am very much dear to the man o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>आनन्दगिरिः</summary>
-
-यद्यपि यथोक्तं धर्म-जातं ज्ञानवतो लक्षणं तथापि जिज्ञासूनां ज्ञानोपायत्वेन यत्नाद् अनुष्ठेयम् इति वाक्यार्थमुपसंहरति -- **यस्माद् इति।** तद् एवं सोपाधिकाभिध्यान-परिपाकान्निरुपाधिकमनुसंदधानस्याद् वेष्टा सर्व-भूतानाम् इत्यादि-धर्म-विशिष्टस्य मुख्यस्याधिकारिणः श्रवणाद्यावर्तयतस् तत्त्व–साक्षात्-कार-संभवात्ततो मुक्त्य्-उपपत्तेस् तद्धेतुवाक्यार्थधीविष(योऽन्व)य योग्यस् तत्-पदार्थो ऽनुसंधेय इति सिद्धम्।
-
-</details>
-
 <details><summary>गम्भीरानन्दः</summary>
 
-This is the purport of the sentence. \[Thus, after the consummation of meditation on the alified Brahman, one who aspires after the unalified Brahman, who has the alifications mentioned in, 'He who is not hateful towards any creature,' etc., who is pre-eminently fit for this purpose, and who practises sravana etc. has the possibility of realizing the Truth from which his Liberation logically follows. Hence, the conclusion is that the meaning of the word tat (in the sentence tattvamasi) has to be sought for, since his has the power to arouse the comprehension of the meaning of that sentence, which is the means to Liberation.\]
+After having explained what was hinted in, 'For I am very much dear to the man of Knowledge…'(7.17), that has been concluded here in, 'Those devotees are very dear to Me.' Since by seeking for this ambrosia which is indistinguishable from the virtues as stated above one becomes very dear to Me, who am theLord Vishnu, the supreme God, therefore this nectar which is indistinguishable from the virtues has to be diligently sought for by one who is a seeker of Liberation, who wants to attain the coveted Abode of Visnu. This is the purport of the sentence. \[Thus, after the consummation of meditation on the alified Brahman, one who aspires after the unalified Brahman, who has the alifications mentioned in, 'He who is not hateful towards any creature,' etc., who is pre-eminently fit for this purpose, and who practises sravana etc. has the possibility of realizing the Truth from which his Liberation logically follows. Hence, the conclusion is that the meaning of the word tat (in the sentence tattvamasi) has to be sought for, since his has the power to arouse the comprehension of the meaning of that sentence, which is the means to Liberation.\]
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 कहनेका अभिप्राय यह है कि इस यथोक्त धर्मयुक्त अमृतरूप उपदेशका अनुष्ठान करनेवाला मनुष्य मुझ साक्षात् परमेश्वर विष्णुभगवान्का अत्यन्त प्रिय हो जाता है; इसलिये विष्णुके प्यारे परमधामको प्राप्त करनेकी इच्छावाले मुमुक्षु पुरुषको इस धर्मयुक्त अमृतका यत्नपूर्वक अनुष्ठान करना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् एवं सोपाधिकाभिध्यान-परिपाकान्निरुपाधिकमनुसंदधानस्याद् वेष्टा सर्व-भूतानाम् इत्यादि-धर्म-विशिष्टस्य मुख्यस्याधिकारिणः श्रवणाद्यावर्तयतस् तत्त्व–साक्षात्-कार-संभवात्ततो मुक्त्य्-उपपत्तेस् तद्धेतुवाक्यार्थधीविष(योऽन्व)य योग्यस् तत्-पदार्थो ऽनुसंधेय इति सिद्धम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् इन्द तर्मत्तुडऩ् कूडिय अम्रुदत्तै उबदेसम् सॆय् तबडि अनुष्टिप्पदाल् पगवाऩागिय विष्णु ऎऩप्पडुम् परमेच्वरऩागिय ऎऩक्कु मिगवुम् पिरियमेऱ्पडुगिऱदो अदऩाल् विष्णुविऱ् कुप् पिरियमाऩ परमबदत्तै अडैवदऱ्कु इच्चै उळ्ळ मुमूक्ष वाऩवऩ् इन्द तर्मत्तुडऩ् कूडिय अम्रुदत्तै मुयऱ्सियुडऩ् अनुष्ट्टाऩम् सॆय्यवेण्डुम्।
 
 </details>
 
@@ -90,6 +97,12 @@ This is the purport of the sentence. \[Thus, after the consummation of meditatio
 <details><summary>आनन्दगिरिः</summary>
 
 इति श्रीमत्-परमहंस-परिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ द्वादशो ऽध्यायः॥12॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ओम् तत्सदीदि श्रीमत्पगवत्कीदासू उबनिषत्सु प्रह्मवित् यायाम् योगसास्त्रे श्रीक्रुष्णार्जुऩ संवादे पक्तियोगो नाम त्वादसोत्याय:
 
 </details>
 

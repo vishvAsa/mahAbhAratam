@@ -13,19 +13,27 @@ title = "23 नैनञ् छिन्दन्ति"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.23 Why does It verily remain unchanged; This is being answered in, 'Weapons do not cut It,' etc. Sastrani, weapons; na, do not; chindanti, cut; enam, It, the embodied one under discussion. It being partless, weapons like sword etc. do not cut off Its limbs.
+2.23 Why does It verily remain unchanged; This is being answered in, 'Weapons do not cut It,' etc. Sastrani, weapons; na, do not; chindanti, cut; enam, It, the embodied one under discussion.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.23॥
+॥2.23॥ आत्मा सदा निर्विकार किस कारणसे है सो कहते हैं  
+  
+इस उपर्युक्त आत्माको शस्त्र नहीं काटते अभिप्राय यह कि अवयवरहित होनेके कारण तलवार आदि शस्त्र इसके अङ्गोंके टुकड़े नहीं कर सकते।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.23॥
+॥2.23॥ पृथिव्य्-आदि-भूत-चतुष्टय-प्रयुक्त-विक्रिया-भाक्त्वाद् आत्मनोऽसिद्धमविक्रियत्वम् इति शङ्कते **कस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु मुऩ्बु कूऱप्पट्ट आत्मावै निरवयवमाय् इरुप्प ताल् सस्तिरङ्गळिऩाल् (कत्ति मुदलियवैगळाल्) वॆट्ट मुडियादु। कत्ति मुदलिय सस्तिरङ्गळ् (आत्मा निरवयवमाय् इरुप्पदाल्) अङ् गङ्गळै तऩित्तऩियाग पिरिक्कमुडियादु।
 
 </details>
 
@@ -41,21 +49,21 @@ title = "23 नैनञ् छिन्दन्ति"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-So also, even pavakah, fire; na dahati enam, does not burn, does not reduce It to ashes. Ca, and similarly; apah, water; na enam kledayanti, does not moisten It.
+It being partless, weapons like sword etc. do not cut off Its limbs. So also, even pavakah, fire; na dahati enam, does not burn, does not reduce It to ashes. Ca, and similarly; apah, water; na enam kledayanti, does not moisten It. For water has the power of disintegrating a substance that has parts, by the process of moistening it.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-आत्मा सदा निर्विकार किस कारणसे है सो कहते हैं  
-  
-इस उपर्युक्त आत्माको शस्त्र नहीं काटते अभिप्राय यह कि अवयवरहित होनेके कारण तलवार आदि शस्त्र इसके अङ्गोंके टुकड़े नहीं कर सकते। वैसे ही अग्नि इसको जला नहीं सकता अर्थात् अग्नि भी इसको भस्मीभूत नहीं कर सकता।
+वैसे ही अग्नि इसको जला नहीं सकता अर्थात् अग्नि भी इसको भस्मीभूत नहीं कर सकता। जल इसको भिगो नहीं सकता क्योंकि सावयव वस्तुको ही भिगोकर उसके अङ्गोंको पृथक्पृथक् कर देनेमें जलकी सामर्थ्य है।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-पृथिव्य्-आदि-भूत-चतुष्टय-प्रयुक्त-विक्रिया-भाक्त्वाद् आत्मनोऽसिद्धमविक्रियत्वम् इति शङ्कते **कस्माद् इति।**
+अव्वाऱे अक्ऩियाऩदु इदै (आत्मावै) ऎरिक्कादु। साम्ब लाक्कादु।
+
+अव्वाऱेनीराऩदु इदै अऴुगवैक्कादु। नीराऩदु अवय वमुडैयवैगळैये तिरवमाक्कि अवयवयङ्गळैप् पिरिप्पदिल् सामर्त्तियमुडैयदु। ऎऩवे निरवयवमाऩ आत्माविल् इदु मुडियादु।
 
 </details>
 
@@ -70,13 +78,13 @@ So also, even pavakah, fire; na dahati enam, does not burn, does not reduce It t
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For water has the power of disintegrating a substance that has parts, by the process of moistening it. That is not possible in the case of the partless Self. Similarly, air destroys an oil substance by drying up the oil. Even marutah, air; na sosayati, does not dry; (enam, It,) one's own Self. \[Ast. reads 'enam tu atmanam, but this Self', in place of enam svatmanam.-Tr.\]
+That is not possible in the case of the partless Self. Similarly, air destroys an oil substance by drying up the oil. Even marutah, air; na sosayati, does not dry; (enam, It,) one's own Self. \[Ast. reads 'enam tu atmanam, but this Self', in place of enam svatmanam.-Tr.\]
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जल इसको भिगो नहीं सकता क्योंकि सावयव वस्तुको ही भिगोकर उसके अङ्गोंको पृथक्पृथक् कर देनेमें जलकी सामर्थ्य है। निरवयव आत्मामें ऐसा होना सम्भव नहीं।
+निरवयव आत्मामें ऐसा होना सम्भव नहीं। उसी तरह वायु आर्द्र द्रव्यका गीलापन शोषण करके उसको नष्ट करता है अतः वह वायु भी इस स्वस्वरूप आत्माका शोषण नहीं कर सकता।
 
 </details>
 
@@ -87,6 +95,12 @@ For water has the power of disintegrating a substance that has parts, by the pro
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे ईरमुडैय पॊरुळै काऱ्ऱाऩदु उलर्त्तुम्। इन्द स्वस्वरूबत्तै काऱ्ऱाऩदु उलर्त्त मुडियादु।
+
+</details>
+
 </details>
 
   
@@ -94,9 +108,9 @@ For water has the power of disintegrating a substance that has parts, by the pro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-उसी तरह वायु आर्द्र द्रव्यका गीलापन शोषण करके उसको नष्ट करता है अतः वह वायु भी इस स्वस्वरूप आत्माका शोषण नहीं कर सकता।
+इव्वाऱु इरुप्पदिऩाल्
 
 </details>
 

@@ -14,7 +14,7 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-17.25 After uttering the word tat, which is a name of Brahman, yajna-tapah-kriyah, acts of sacrifice and austerity; ca, as also; vividhah, the various; dana-kriyah, acts of charity, such as gift of land, gold, etc.; kriyante, are performed; anabhisandhaya, without regard for; phalam, results of actions; moksa-kanksibhih, by persons aspiring for Liberation. The use of the words Om and tat has been stated.
+17.25 After uttering the word tat, which is a name of Brahman, yajna-tapah-kriyah, acts of sacrifice and austerity; ca, as also; vividhah, the various; dana-kriyah, acts of charity, such as gift of land, gold, etc.; kriyante, are performed; anabhisandhaya, without regard for; phalam, results of actions; moksa-kanksibhih, by persons aspiring for Liberation.
 
 </details>
 
@@ -26,7 +26,13 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.25॥
+॥17.25॥ शब्दस्य विनियोगमुक्त्वा तच्छब्दस्य विनियोगमाह -- **तदित्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तत् ऎऩ्ऱबिरह्मत्तिऩुडैय नामत्तै उच्चरित्तुम् पलत्तिल् इच्चैयऱ्ऱुम्, सॆय्यप्पडुम् नानाविदमाऩ यक्ञम् तबस् अव्वाऱे पूमि, सेऩैगळ् मुदलियवैगळै ताऩम् सॆय्वदु मुदलिय किरियैगळ्(सॆयल्गळ्) मोक्षत्तै अडैय विरुम्बु पवर्गळाल् सॆय्यप्पडुगिऱदु।
 
 </details>
 
@@ -40,13 +46,13 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thereafter, the use of the word sat is bieng presently stated:
+The use of the words Om and tat has been stated. Thereafter, the use of the word sat is bieng presently stated:
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-शब्दस्य विनियोगमुक्त्वा तच्छब्दस्य विनियोगमाह -- **तदित्यादिना।**
+ओम् तत् सप्तङ्गळिऩ् पिरयोगम् सॊल्लप्पट्टदु। इप्पॊऴुदु सत् सप्तत्तिऩ् पिरयोगत्तैक् कूऱुगिऱार्।
 
 </details>
 

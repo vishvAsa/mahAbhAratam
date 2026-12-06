@@ -9,21 +9,21 @@ title = "03 तेजः क्षमा"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-16.3 Tajah, vigour, not the brightness of the skin; ksama, forgiveness, absence of internal perturbation when offened or assulated-absence of anger has been explained by us as the calming down of a perturbed mind; thus, forgiveness and absence of anger are distinguished; dhrtih, fortitude, a particular function of the mind which removes the tedium of the body and organs when they become exhausted, and being rejuvenated by which the body and organs do not feel any fatigue; saucam, purity-is of two kinds: external, with the help of earth and water; and internal, the cleanliness of mind and intellect, the absence of such impurities as trickery, attachment, etc.; purity of these two kinds; adrohah, freedom from malice, absence of the desire to injure others, absence of hatred; na-atimanita, absence of haughtiness-too much self-esteem (mana) is atimanah; one having that is atimani; its abstract form is atimanita; absence of that, na-atimanita, i.e., absence of the feeling of one's being too honourable.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-॥16.3॥ तथा --, तेज प्रागल्भ्य ( तेजस्विता ); चमड़ीकी चमक नहीं। क्षमा -- गाली दी जाने या ताड़ना दी जानेपर भी अन्तःकरणमें विकार उत्पन्न न होना।
+॥16.3॥ तथा --, तेज प्रागल्भ्य ( तेजस्विता ); चमड़ीकी चमक नहीं। क्षमा -- गाली दी जाने या ताड़ना दी जानेपर भी अन्तःकरणमें विकार उत्पन्न न होना। उत्पन्न हुए विकारको शान्ति कर देना तो पहले अक्रोधके नामसे कह चुके हैं। क्षमा और अक्रोधका इतना ही भेद है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.3॥ दैवीं संपदं प्राप्तस्य विशेषणान्तराण्यपि सन्तीत्याह -- **किञ्चेति।**
+॥16.3॥ दैवीं संपदं प्राप्तस्य विशेषणान्तराण्यपि सन्तीत्याह -- **किञ्चेति।** व्यावर्त्यं कीर्तयति -- **नेति।** अध्यात्माधिकारादिति शेषः। क्षमाक्रोधयोरेकार्थत्वेन पौनरुक्त्यमाशङ्क्य परिहरति -- **उत्पन्नायामिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+क्षमा - पॊऱुमै, पिऱर् वैदालुम्, अडित्तालुम् अन्दक्क रण विगारमऱ्ऱिरुत्तल्, विगारम् एऱ्पट्टाल् अदै अडक्कुदल् कोबम् अऱ्ऱदु - अक्रोद: ऎऩ्ऱु कूऱिऩोम्, इव्वाऱु पॊऱु मैक्कुम्, अक्रोदत्तिऱ्कुम् (कोबमऱ्ऱदऩ्मैक्कुम्) वित्तिया सम् (पेदम्) उळ्ळदु।
 
 </details>
 
@@ -36,15 +36,27 @@ title = "03 तेजः क्षमा"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+16.3 Tajah, vigour, not the brightness of the skin; ksama, forgiveness, absence of internal perturbation when offened or assulated-absence of anger has been explained by us as the calming down of a perturbed mind; thus, forgiveness and absence of anger are distinguished; dhrtih, fortitude, a particular function of the mind which removes the tedium of the body and organs when they become exhausted, and being rejuvenated by which the body and organs do not feel any fatigue; saucam, purity-is of two kinds: external, with the help of earth and water; and internal, the cleanliness of mind and intellect, the absence of such impurities as trickery, attachment, etc.; purity of these two kinds; adrohah, freedom from malice, absence of the desire to injure others, absence of hatred; na-atimanita, absence of haughtiness-too much self-esteem (mana) is atimanah; one having that is atimani; its abstract form is atimanita; absence of that, na-atimanita, i.e., absence of the feeling of one's being too honourable.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-उत्पन्न हुए विकारको शान्ति कर देना तो पहले अक्रोधके नामसे कह चुके हैं।
+धृति शरीर और इन्द्रियादिमें थकावट उत्पन्न होनेपर; उस थकावटको हटानेवाली जो अन्तःकरणकी वृत्ति है; उसका नाम धृति है; जिसके द्वारा उत्साहित की हुई इन्द्रियाँ और शरीर कार्यमें नहीं थकते।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-व्यावर्त्यं कीर्तयति -- **नेति।** अध्यात्माधिकारादिति शेषः।
+तयोरेवं विशेषादपौनरुक्त्यं फलतीत्याह -- **इत्थमिति।** वृत्तिविशेषमेव विशदयति -- **येनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+त्रुदि – तैरियम्, तेहम् इन्दिरियङ्गळ् तळर्वडैयुम्बॊऴुदु अदै तडुत्तल्। ऎन्द अन्दक्करण विरुत्ति विसेषत्तिऩाल् इन्दिरियङ्गळुम्, तेहमुम् उऱ्सागमडैन्दु तळर्वु अडैवदिल्लैयो अदु त्रुदिदैरियम्)
 
 </details>
 
@@ -55,21 +67,21 @@ title = "03 तेजः क्षमा"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-These (alities) beginning with fearlessness and ending with this, O scion of the Bharata dynasty, bhavanti, are; (the alities) abhijatasya, of one destined to have;-what kind of nature;-the daivim, divine; sampadam, nature-of one destined to have divine attributes, of one who is worthy of the excellence of the gods, i.e., of one who would be illustrations in future.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-क्षमा और अक्रोधका इतना ही भेद है। धृति शरीर और इन्द्रियादिमें थकावट उत्पन्न होनेपर; उस थकावटको हटानेवाली जो अन्तःकरणकी वृत्ति है; उसका नाम धृति है; जिसके द्वारा उत्साहित की हुई इन्द्रियाँ और शरीर कार्यमें नहीं थकते। शौच दो प्रकारकी शुद्धि; अर्थात् मिट्टी और जल आदिसे बाहरकी शुद्धि; एवं कपट और रागादिकी कालिमाका अभाव होकर मनबुद्धिकी निर्मलतारूप भीतरकी शुद्धि; इस प्रकार दो तरह की शुद्धि।
+शौच दो प्रकारकी शुद्धि; अर्थात् मिट्टी और जल आदिसे बाहरकी शुद्धि; एवं कपट और रागादिकी कालिमाका अभाव होकर मनबुद्धिकी निर्मलतारूप भीतरकी शुद्धि; इस प्रकार दो तरह की शुद्धि।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-क्षमाक्रोधयोरेकार्थत्वेन पौनरुक्त्यमाशङ्क्य परिहरति -- **उत्पन्नायामिति।** तयोरेवं विशेषादपौनरुक्त्यं फलतीत्याह -- **इत्थमिति।** वृत्तिविशेषमेव विशदयति -- **येनेति।**
+शौचस्य द्वैविध्यमेव प्रकटयति -- **मृज्जलेत्यादिना।** नैर्मल्यमेव स्फोरयति -- **मायेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सौसम् - परिसुत्तम् ऎऩ्बदु इरुवगै। ऒऩ्ऱु मण्, जलम् इवैगळैक् कॊण्डु वॆळियिल् उळ्ळ सुत्तम्। मऱ्ऱॊऩ्ऱु माया, रागम् मुदलियवैगळाल् कलङ्गप्पडाद मऩम्, पुत्तिगळुडैय आन्दिर सौसमागुम्। इव्वाऱु परिसुत्तम् इरुवगैयागुम्।
 
 </details>
 
@@ -89,7 +101,15 @@ These (alities) beginning with fearlessness and ending with this, O scion of the
 
 <details><summary>आनन्दगिरिः</summary>
 
-शौचस्य द्वैविध्यमेव प्रकटयति -- **मृज्जलेत्यादिना।** नैर्मल्यमेव स्फोरयति -- **मायेति।**
+उक्तमुपसंहरति -- **एवमिति।** अतिमानित्वाभावमेव व्यनक्ति -- **आत्मन इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अत्रोह:- तुरोगम् अऱ्ऱिरुत्तल्- मऱ्ऱवर्गळै तुऩ्बुऱुत्तुवदिल् इच्चै अऱ्ऱिरुत्तल्, हिंसै सॆय्यादिरुत्तल्।
+
+सॆरुक्किऩ्मै - पिऱर् तऩ्ऩै मिगवुम् मदिक्क वेण्डुम् ऎऩ्ऱु ऎवऩुक्किऱदो अवऩ् अदिमाऩि, अदऩुडैय पावम् अदिमाऩिदा। अदु इल्लाददु ञादिमाऩिदा- तऩ्ऩैप् पिऱर् पोऱ्ऱवेण्डुम् ऎऩ्ऱ निऩैप्पु अऱ्ऱिरुत्तल् ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -100,15 +120,27 @@ These (alities) beginning with fearlessness and ending with this, O scion of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+These (alities) beginning with fearlessness and ending with this, O scion of the Bharata dynasty, bhavanti, are; (the alities) abhijatasya, of one destined to have;-what kind of nature;-the daivim, divine; sampadam, nature-of one destined to have divine attributes, of one who is worthy of the excellence of the gods, i.e., of one who would be illustrations in future.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-हे भारत अभय से लेकर यहाँतकके ये सब लक्षण; सम्पत्तियुक्त उत्पन्न हुए पुरुषमें होते हैं।
+हे भारत अभय से लेकर यहाँतकके ये सब लक्षण; सम्पत्तियुक्त उत्पन्न हुए पुरुषमें होते हैं। कैसी सम्पत्तिसे युक्त पुरुषमें होते हैं जो दैवी सम्पत्तिको साथ लेकर उत्पन्न हुआ है; अर्थात् जो देवताओंकी विभूतिका योग्य पात्र है और भविष्यमें जिसका कल्याण होना निश्चित है; उस पुरुषके ये लक्षण होते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-उक्तमुपसंहरति -- **एवमिति।** अतिमानित्वाभावमेव व्यनक्ति -- **आत्मन इति।**
+कस्यैतानि विशेषणानीत्यपेक्षायामाह -- **भवन्तीति।** साधकस्य मनुष्यदेहस्थस्यैव कथं दैवीं संपदमभिलक्ष्य जातत्वमित्याशङ्क्याह -- **दैवीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे! पारद! अबयम् मुदल् इदुवरैयिलुम् कूऱप्पट्ट ऎल्ला लक्षणङ्गळुम् सम्बत्तुडऩ् कूडिय पुरुषऩुक्कु उण्डा कुम्। ऎप्पडिप्पट्ट सम्बत् उडैयवऩुक्कु एऱ्पडुम् ऎऩिल् ऎवऩ् तेवदैगळिऩ् विबूदिगळै अडैवदऱ्कु योक्कियऩागवुम्, इऩि वरुम् कालत्तिल् ऎवऩुक्कु कल्याणम् (मङ्गळम्) नऩ्मै उण्डावदिल् निच्चयम् एऱ्पट्टुळ्ळदो अन्द पुरुषऩुक्कु अन्द लक्षणङ्गळ् उण्डागुम् ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -125,15 +157,9 @@ Thereafter, the demoniacal nature is now being stated:
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-कैसी सम्पत्तिसे युक्त पुरुषमें होते हैं जो दैवी सम्पत्तिको साथ लेकर उत्पन्न हुआ है; अर्थात् जो देवताओंकी विभूतिका योग्य पात्र है और भविष्यमें जिसका कल्याण होना निश्चित है; उस पुरुषके ये लक्षण होते हैं।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-कस्यैतानि विशेषणानीत्यपेक्षायामाह -- **भवन्तीति।** साधकस्य मनुष्यदेहस्थस्यैव कथं दैवीं संपदमभिलक्ष्य जातत्वमित्याशङ्क्याह -- **दैवीति।**
+इऩि इप्पॊऴुदु आसुरि सम्बत् कूऱप्पोगिऱार्-
 
 </details>
 

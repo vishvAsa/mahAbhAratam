@@ -9,21 +9,21 @@ title = "22 पुरुषः स"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-8.22 O son of Prtha, sah, that; parah purusah, supreme, unsurpassable Person-(the word purusa) derived in the sense of 'residing in the heart' or 'all-pervasiveness'; that Person, compared to whom there is nothing superior-; yasya, in whom, in which Person; antahsthani, are included; bhutani, (all) the beings which are Its products-for a product remains inherent in its cause; and yena, by whom, by which Person; tatam, is pervaded; sarvam, all; idam, this, the Universe, as pot etc. are by space; is tu, indeed; labhyah, reached; through ananyaya, one-pointed; bhaktya, through devotion, characterized as Knowledge; ananyaya, which is one pointed, which relates to the Self.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.22॥
+॥8.22॥ उस परमधामकी प्राप्तिका उपाय बतलाया जाता है --, शरीररूप पुरमें शयन करनेसे या सर्वत्र परिपूर्ण होनेसे परमात्माका नाम पुरुष है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.22॥ नन्वव्यक्तादतिरिक्तस्य तद्विलक्षणस्य परमपुरुषस्य प्राप्तौ कश्चिदसाधारणो हेतुरेषितव्यो यस्मिन्प्रेक्षापूर्वकारी तत्प्रेक्षया प्रवृत्तो निर्वृणोति तत्राह -- **तल्लब्धेरिति।**
+॥8.22॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे पार्त्ता! सरीर रूबमाय् उळ्ळ पुरत्तिल् तङ्गि इरुप्पदाल् अल्लदु ऎङ्गुम् परिबूरणमाय् इरुप्पदालुम् परमात्मा पुरुषऩ् ऎऩप्पडुगिऱार्। ऎदऩाल् अन्द पुरुषऩैक् काट्टिलुम् मेलाऩदु सिऱिदुम् इल्लैयो अन्द पुरुषऩ् ञाऩलक्षणत्तुडऩ् कूडिय आत्म विषयमाऩ अनऩ्ऩिय पक्तियाल् अडैयक्कूडियवर्। अन्द पुरुषऩिडत्तिल् उळ्ळे ऎल्लाक् कारियबूदङ्गळुम् इरुक्किऩ्ऱऩ। एऩॆऩिल् कारियमाऩदु कारणत्तुळ् इरुक्किऱदु। कडम् मुदलियवैगळुळ् आगासम् वियाबित्तु इरुप्पदुबोल् इन्द पुरुषऩाल् जगत् मुऴुवदुम् व्याबिक्कप्पट्टु इरुक्किऱदु।
 
 </details>
 
@@ -37,19 +37,19 @@ title = "22 पुरुषः स"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The Northern Path meant for the attainment of Braman by the yogis under discussion, who have superimposed the idea of Brahman on the syllable Om and who are destined to get Liberation in due course, has to be stated. Hence, in order to present the intended idea the verse, '(O best of the Bharata dynasty) of that time…at which,' etc. is being recited.
+8.22 O son of Prtha, sah, that; parah purusah, supreme, unsurpassable Person-(the word purusa) derived in the sense of 'residing in the heart' or 'all-pervasiveness'; that Person, compared to whom there is nothing superior-; yasya, in whom, in which Person; antahsthani, are included; bhutani, (all) the beings which are Its products-for a product remains inherent in its cause; and yena, by whom, by which Person; tatam, is pervaded; sarvam, all; idam, this, the Universe, as pot etc. are by space; is tu, indeed; labhyah, reached; through ananyaya, one-pointed; bhaktya, through devotion, characterized as Knowledge; ananyaya, which is one pointed, which relates to the Self.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उस परमधामकी प्राप्तिका उपाय बतलाया जाता है --, शरीररूप पुरमें शयन करनेसे या सर्वत्र परिपूर्ण होनेसे परमात्माका नाम पुरुष है। हे पार्थ वह निरतिशय परमपुरुष जिससे पर ( सूक्ष्मश्रेष्ठ ) अन्य कुछ भी नहीं है जिस पुरुषके अन्तर्गत समस्त कार्यरूप भूत स्थित हैं -- क्योंकि कार्य कारणके अन्तर्वर्ती हुआ करता है -- और जिस पुरुषसे यह सारा संसार आकाशसे घट आदिकी भाँति व्याप्त है।
+हे पार्थ वह निरतिशय परमपुरुष जिससे पर ( सूक्ष्मश्रेष्ठ ) अन्य कुछ भी नहीं है जिस पुरुषके अन्तर्गत समस्त कार्यरूप भूत स्थित हैं -- क्योंकि कार्य कारणके अन्तर्वर्ती हुआ करता है -- और जिस पुरुषसे यह सारा संसार आकाशसे घट आदिकी भाँति व्याप्त है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-परस्य पुरुषस्य सर्वकारणत्वं सर्वव्यापकत्वं च विशेषणद्वयमुदाहरति -- **यस्येति।** निरतिशयत्वं विशदयति -- **यस्मादिति।** तुशब्दोऽवधारणार्थः। भक्तिर्भजनम् सेवा प्रदक्षिणप्रणामादिलक्षणा तां व्यावर्तयति -- **ज्ञानेति।** उक्ताया भक्तेर्विषयतो वैशिष्ट्यमाह -- **अनन्ययेति।** कोऽसौ पुरुषो यद्विषया भक्तिस्तत्प्राप्तौ पर्याप्तेत्याशङ्क्योत्तरार्धं व्याचष्टे -- **यस्येति।** कथंभूतानां तदन्तःस्थत्वं तत्राह -- **कार्यं हीति।**स पर्यगात् इति श्रुतिमाश्रित्याह -- **येनेति।**
+नन्वव्यक्तादतिरिक्तस्य तद्विलक्षणस्य परमपुरुषस्य प्राप्तौ कश्चिदसाधारणो हेतुरेषितव्यो यस्मिन्प्रेक्षापूर्वकारी तत्प्रेक्षया प्रवृत्तो निर्वृणोति तत्राह -- **तल्लब्धेरिति।** परस्य पुरुषस्य सर्वकारणत्वं सर्वव्यापकत्वं च विशेषणद्वयमुदाहरति -- **यस्येति।** निरतिशयत्वं विशदयति -- **यस्मादिति।** तुशब्दोऽवधारणार्थः। भक्तिर्भजनम् सेवा प्रदक्षिणप्रणामादिलक्षणा तां व्यावर्तयति -- **ज्ञानेति।** उक्ताया भक्तेर्विषयतो वैशिष्ट्यमाह -- **अनन्ययेति।**
 
 </details>
 
@@ -63,13 +63,25 @@ The Northern Path meant for the attainment of Braman by the yogis under discussi
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The description of the Path of Return (in verse 25) is by way of praising the other Path (of Departure, in verse 24):
+The Northern Path meant for the attainment of Braman by the yogis under discussion, who have superimposed the idea of Brahman on the syllable Om and who are destined to get Liberation in due course, has to be stated. Hence, in order to present the intended idea the verse, '(O best of the Bharata dynasty) of that time…at which,' etc. is being recited. The description of the Path of Return (in verse 25) is by way of praising the other Path (of Departure, in verse 24):
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसा परमात्मा अनन्य भक्तिसे अर्थात् आत्मविषयक ज्ञानरूप भक्तिसे प्राप्त होने योग्य है।  ,
+ऐसा परमात्मा अनन्य भक्तिसे अर्थात् आत्मविषयक ज्ञानरूप भक्तिसे प्राप्त होने योग्य है।   ,
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कोऽसौ पुरुषो यद्विषया भक्तिस्तत्प्राप्तौ पर्याप्तेत्याशङ्क्योत्तरार्धं व्याचष्टे -- **यस्येति।** कथंभूतानां तदन्तःस्थत्वं तत्राह -- **कार्यं हीति।**स पर्यगात् इति श्रुतिमाश्रित्याह -- **येनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळ् पिरणवत्तिल् पिरह्म पुत्तियै वैत्तवर्गळो अवर्गळ् कालान्दरत्तिल् मुक्ति अडैबवर्गळ्। पिरह्मत्तै अडैवदऱ्कु उत्तरमार्क्कत्तै अवसियम् कूऱवेण्डुम् ऎऩ्बदाल् (यत्र काले) मुदलियवैगळ् सॊल्लक् करुदिय विषयत्तै तॆळिवाक्कुवदऱ् पॊरुट्टु कूऱप्पट्टदु। इङ्गु पुऩराविर्त्ति मार्क्कत्तै पऱ्ऱि वर्णिप्पदु मऱ्ऱ मार्क्कत्तै स्तुदि सॆय्वदऱ्काग-
 
 </details>
 

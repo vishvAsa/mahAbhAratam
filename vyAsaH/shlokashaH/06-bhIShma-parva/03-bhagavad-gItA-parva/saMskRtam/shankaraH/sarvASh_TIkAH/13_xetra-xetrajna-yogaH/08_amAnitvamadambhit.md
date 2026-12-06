@@ -13,21 +13,6 @@ title = "08 अमानित्वमदम्भित्वमहिंस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-13.8 **Amanitvam**, humility-the ality of a vain person is **manitvam**, boasting about oneself; the absence of that is **amanitvam**.
-
-**Adambhitvam**, unpretentiousness-  
-proclaming one's own virtues is **dambhitvam**; the absence of that is **adambhitvam**.
-
-**Ahimsa**, non-injury, absence of cruely towards creatures;
-
-**ksantih**, for-bearance, remaining undisturbed when offended by others;
-
-**arjavam**, sincerity, uprightness, absence of crookedness; **acarya-upasanam**, service of the teacher, attending on the teacher who instructs in the disciplines for Liberation, through acts of service etc.; saucam, cleanliness-washing away the dirt from the body with earth and water, and internally, removing the 'dirt' of the mind such as attachment etc. by thinking of their opposites; sthairyam, steadiness, perseverance in the path to Liberation alone; atma-vinigrahah, control of the aggregate of body and organs which is referred to by the word 'self', but which is inimical to the Self; restricting only to the right path that (aggregate) which naturally strays away in all directions.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥13.8॥ यहाँ पहले उस ( क्षेत्रज्ञ ) के जाननेका उपायरूप जो अमानित्व आदि साधनसमुदाय है; जिसके होनेसे उस ज्ञेयको जाननेके लिये मनुष्य योग्य अधिकारी बन जाता है; जिसके परायण हुआ संन्यासी ज्ञाननिष्ठ कहा जाता है और जो ज्ञानका साधन होनेके कारण ज्ञान नामसे पुकारा जाता है; उस अमानित्वादि गुणसमुदायका भगवान् विधान करते हैं --, अमानित्व -- मानीका भाव अर्थात् अपना बड़प्पन प्रकट करना जो मानित्व है; उसका अभाव अमानित्व कहलाता है।
@@ -37,6 +22,14 @@ proclaming one's own virtues is **dambhitvam**; the absence of that is **adambhi
 <details><summary>आनन्दगिरिः</summary>
 
 अमानित्वादि-निष्ठस्यान्तर्धियो ज्ञानम् इति,नियमार्थम् आह -- **अमानित्वम् इति।** मानस्तिरोहितो ऽवलेपः। स चात्मन्युत्कर्षारोपहेतुः सो ऽस्येति मानी न मान्यमानी तस्य भावो ऽमानित्वम् इति व्याकरोति -- **अमानित्वमित्यादिना।** प्रतियोगिमुखेनादम्भित्वं विवृणोति -- **अदम्भित्वम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+माऩि ऎऩ्ऱाल् तऱ्पुगऴ्च्चि अदु इल्लामै अमाऩित्तुवम्।
+
+तऩ्ऩुडैय ऒऴुक्कत्तैप् पऱ्ऱि पॆरुमैक्काग ऎल्लो रुक्कुम् पिरसित्तप्पडुत्तुदल् टम्बत् तऩ्मैयागुम्। अदु इल्लामै अदम्बित्तुवम्।
 
 </details>
 
@@ -65,6 +58,16 @@ proclaming one's own virtues is **dambhitvam**; the absence of that is **adambhi
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अहिंसा पिराणिगळै इंसै पडुत्तामल् इरुप्पदु।
+
+क्षान्दि - मऱ्ऱॊरुवर् तऩक्कु तीङ्गु सॆय्युमिडत्तु पॊऱुमै कात्तल्।
+
+आर्जवम् - नेर्मैयाग इरुत्तल्, नेर्मैयऱ्ऱवऴियिल् (कुऱुक्कु वऴियिल्) सॆल्लादिरुत्तल्
+
+</details>
+
 </details>
 
   
@@ -73,15 +76,38 @@ proclaming one's own virtues is **dambhitvam**; the absence of that is **adambhi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+13.8 **Amanitvam**, humility-the ality of a vain person is **manitvam**, boasting about oneself; the absence of that is **amanitvam**.
+
+**Adambhitvam**, unpretentiousness-  
+proclaming one's own virtues is **dambhitvam**; the absence of that is **adambhitvam**.
+
+**Ahimsa**, non-injury, absence of cruely towards creatures;
+
+**ksantih**, for-bearance, remaining undisturbed when offended by others;
+
+**arjavam**, sincerity, uprightness, absence of crookedness; **acarya-upasanam**, service of the teacher, attending on the teacher who instructs in the disciplines for Liberation, through acts of service etc.; saucam, cleanliness-washing away the dirt from the body with earth and water, and internally, removing the 'dirt' of the mind such as attachment etc. by thinking of their opposites; sthairyam, steadiness, perseverance in the path to Liberation alone; atma-vinigrahah, control of the aggregate of body and organs which is referred to by the word 'self', but which is inimical to the Self; restricting only to the right path that (aggregate) which naturally strays away in all directions.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-**क्षमा** -- दूसरोंका अपने प्रति अपराध देखकर भी विकाररहित रहना। **आर्जव** -- सरलता; अकुटिलता।
+**क्षमा** -- दूसरोंका अपने प्रति अपराध देखकर भी विकाररहित रहना। **आर्जव** -- सरलता; अकुटिलता। **आचार्यकी उपासना** -- मोक्षसाधनका उपदेश करनेवाले गुरुका शुश्रूषा आदि प्रयोगोंसे सेवन करना। **शौच** -- शारीरिक मलोंको मिट्टी और जल आदिसे साफ करना और अन्तःकरणके रागद्वेष आदि मलोंको प्रतिपक्षभावनासे दूर करना।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-उपनीय तु यः शिष्यम् इत्यादिनोक्तमाचार्यं व्यवच्छिनत्ति -- **मोक्षेति।** शुश्रूषादीत्यादि-पदं नमस्कारादि-विषयम्। बाह्यमाभ्यन्तरं च द्वि-प्रकारं शौचं क्रमेण विभजते --,**शौचमित्यादिना।** मनसो रागादि-मलानाम् इति संबन्धः।
+उपनीय तु यः शिष्यम् इत्यादिनोक्तमाचार्यं व्यवच्छिनत्ति -- **मोक्षेति।** शुश्रूषादीत्यादि-पदं नमस्कारादि-विषयम्। बाह्यमाभ्यन्तरं च द्वि-प्रकारं शौचं क्रमेण विभजते --,**शौचमित्यादिना।** मनसो रागादि-मलानाम् इति संबन्धः। तापनयोपायम् उपदिशति -- **प्रतिपक्षेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आच्चारिय उबासऩम् मोक्ष सादऩत्तै उबदेसिक्कुम् आसारियरुक्कु सिसुरुषै मुदलियवैगळाल् सेवै सॆय्दल्।
+
+सौसम्- सरीरत्तिल् उळ्ळ अऴुक्कुगळै मण्, नीर् मुदलिय वैगळैक् कॊण्डु सुत्तम् सॆय्दल्। उळ्ळे मऩदिऩ् अऴुक्कु कळै रागत्तुवेषादिगळै अदऱ्कु माऱाऩ नल्ल कुणङ्गळिऩ् पावऩैयाल् अवैगळै नीक्कुवदु सौसमागुम्।
 
 </details>
 
@@ -96,13 +122,21 @@ proclaming one's own virtues is **dambhitvam**; the absence of that is **adambhi
 
 <details><summary>हरिकृष्णदासः</summary>
 
-**आचार्यकी उपासना** -- मोक्षसाधनका उपदेश करनेवाले गुरुका शुश्रूषा आदि प्रयोगोंसे सेवन करना। **शौच** -- शारीरिक मलोंको मिट्टी और जल आदिसे साफ करना और अन्तःकरणके रागद्वेष आदि मलोंको प्रतिपक्षभावनासे दूर करना।
+**स्थिरता** -- स्थिरभाव; मोक्षमार्गमें ही निश्चित निष्ठा कर लेना। **आत्मविनिग्रह** -- आत्माका अपकार करनेवाला और आत्मा शब्दसे कहे जानेवाला; जो कार्यकरणका संघातरूप यह शरीर है; इसका निग्रह अर्थात् इसे स्वाभाविक प्रवृत्तिसे हटाकर सन्मार्गमें ही नियुक्त कर रखना।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तापनयोपायम् उपदिशति -- **प्रतिपक्षेति।** रागादि-प्रतिकूलस्य भावनाविषयेषु दोष-दृष्ट्या वृत्तिस् तयेति यावत्। स्थिर-भावम् एव विशदयति -- **मोक्षेति।**
+रागादि-प्रतिकूलस्य भावनाविषयेषु दोष-दृष्ट्या वृत्तिस् तयेति यावत्। स्थिर-भावम् एव विशदयति -- **मोक्षेति।** आत्मनो नित्य-सिद्धस्यानाधेयातिशयस्य कुतो विनिग्रहस् तत्राह -- **आत्मन इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+स्तैरियम्- स्तिरबावम्। मोक्ष मार्क्कत्तिल् उऱुदियाग पऱ्ऱि निऱ्ऱल्।
+
+आत्मविनिक्रह: (तऩ्ऩडक्कम्) आत्माविऱ्कु अबहा रम्/इडैञ्जल् सॆय्गिऩ्ऱदुम्, आत्म सप्तत्तिऩाल् कुऱिप्पिडप्पडुगिऩ्ऱ कारियगरण सङ्गादमागिय ऎन्द सरीरम् उण्डो अदु स्वबावमागवे ऎल्ला वऴिगळिलुम् सॆल्वदै सऩ्मार्क्कत् तिल् ईडुबडुत्तुवदे आत्मविनिक्रहमागुम्।
 
 </details>
 
@@ -119,15 +153,9 @@ Further,
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-**स्थिरता** -- स्थिरभाव; मोक्षमार्गमें ही निश्चित निष्ठा कर लेना। **आत्मविनिग्रह** -- आत्माका अपकार करनेवाला और आत्मा शब्दसे कहे जानेवाला; जो कार्यकरणका संघातरूप यह शरीर है; इसका निग्रह अर्थात् इसे स्वाभाविक प्रवृत्तिसे हटाकर सन्मार्गमें ही नियुक्त कर रखना।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-आत्मनो नित्य-सिद्धस्यानाधेयातिशयस्य कुतो विनिग्रहस् तत्राह -- **आत्मन इति।**
+मेलुम्।
 
 </details>
 

@@ -23,7 +23,13 @@ title = "40 नमः पुरस्तादथ"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.40॥ विधान्तरेण भगवन्तं स्तुत्या नमस्कुर्वन्नभिमुखीकरोति -- **तथेति।** यस्यां दिशि सवितोदेति सा पूर्वा दिगुच्यते।
+॥11.40॥ विधान्तरेण भगवन्तं स्तुत्या नमस्कुर्वन्नभिमुखीकरोति -- **तथेति।** यस्यां दिशि सवितोदेति सा पूर्वा दिगुच्यते। तस्यां व्यवस्थितं सर्वं त्वमेव तस्मै ते तुभ्यं ननोऽस्त्वित्याह -- **नम इति।** अथशब्दः समुच्चये। पश्चादपि स्थितं सर्वं त्वमेव तस्मै ते तुभ्यं नमोऽस्त्वित्याह -- **अथेति।** किं बहुना यावन्त्यो दिशस्तत्र सर्वत्र यद्वर्तते तदशेषं त्वमेव तस्मै तुभ्यं प्रह्वीभावः स्यादित्याह -- **नमोऽस्त्विति।** फलितं सर्वात्मत्वं सूचयति -- **हे सर्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तङ्गळुक्कु किऴक्कु तिसै नोक्कि नमस्कारम्। अव्वाऱे पिऩ् ऩालिरुन्दु नमस्कारम्। ऎल्ला तिक्कुगळिलुम् इरुक्किऩ्ऱदङ्गळुक्कु नमस्कारम्। अळविडमुडियाद वल्लमैयै उडैयवराग वुम्, मिगुन्द पराक्किरमसालियायुम् ताङ्गळ् इरुक्किऱीर्गळ्।
 
 </details>
 
@@ -35,9 +41,21 @@ title = "40 नमः पुरस्तादथ"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Tvam, You; are ananta-virya-amita-vikramah, possessed of infinite strength and infinite heroism. virya is strength, and vikramah is heroism. Someone though possessing strength for the use of weapons etc. \[Ast. reads 'satru-vadha-visaye, in the matter of killing an enemy'.-Tr.\] may lack heroism or have little heroism.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-आप अनन्तवीर्य और अपार पराक्रमवाले हैं। वीर्य सामर्थ्यको कहते हैं और विक्रम पराक्रमको।
+आप अनन्तवीर्य और अपार पराक्रमवाले हैं। वीर्य सामर्थ्यको कहते हैं और विक्रम पराक्रमको। कोई व्यक्ति सामर्थ्यवान् होकर भी शस्त्रादि चलानेमें पराक्रम नहीं दिखा सकता; अथवा मन्दपराक्रमी होता है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वीर्यम् ऎऩ्ऱाल् वल्लमै, पराक्किरमम् ऎऩ्ऱाल् तुणिवु, ऒरुवऩुक्कु वल्लमै इरुन्दालुम् सस्तिर मुदलियवैगळिल् मिगुन्द तुणिवु इरुक्कादु। तुणिवाऩदु मन्दमाग इरुक्कुम्। आऩाल् नीङ् गळ् अळवऱ्ऱवल्लमैयुडऩुम्, अळवऱ्ऱ तुणिवुडऩुम् इरुक्किऱीर्गळ्। आगैयाल् ताङ्गळ् अनन्दवीर्य, अमिदविक्रमर् ऎऩप्पडुगिऱीर्।
 
 </details>
 
@@ -52,19 +70,27 @@ title = "40 नमः पुरस्तादथ"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Tvam, You; are ananta-virya-amita-vikramah, possessed of infinite strength and infinite heroism. virya is strength, and vikramah is heroism. Someone though possessing strength for the use of weapons etc. \[Ast. reads 'satru-vadha-visaye, in the matter of killing an enemy'.-Tr.\] may lack heroism or have little heroism. But You are possessed of infinite strength and infinite heroism. Samapnosi, You pervade, interpenetrate; sarvam, everything, the whole Universe, by Your single Self. Tatah, hence; asi, You are; sarvah, All, i.e., no entity exists without You. 'Since I am guilty of not knowing Your greatness, therefore,'-
+But You are possessed of infinite strength and infinite heroism. Samapnosi, You pervade, interpenetrate; sarvam, everything, the whole Universe, by Your single Self. Tatah, hence; asi, You are; sarvah, All, i.e., no entity exists without You. 'Since I am guilty of not knowing Your greatness, therefore,'-
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-कोई व्यक्ति सामर्थ्यवान् होकर भी शस्त्रादि चलानेमें पराक्रम नहीं दिखा सकता; अथवा मन्दपराक्रमी होता है। परन्तु आप तो अनन्तवीर्य और अमित पराक्रमसे युक्त हैं।
+परन्तु आप तो अनन्तवीर्य और अमित पराक्रमसे युक्त हैं। इसलिये आप अनन्तवीर्य और अमितपराक्रमी हैं। आप अपने एक स्वरूपसे सारे जगत्को व्याप्त किये हुए स्थित हैं; इसलिये आप सर्वरूप हैं; अर्थात् आपसे अतिरिक्त कुछ भी नहीं है।   
+  
+,
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तस्यां व्यवस्थितं सर्वं त्वमेव तस्मै ते तुभ्यं ननोऽस्त्वित्याह -- **नम इति।** अथशब्दः समुच्चये। पश्चादपि स्थितं सर्वं त्वमेव तस्मै ते तुभ्यं नमोऽस्त्वित्याह -- **अथेति।** किं बहुना यावन्त्यो दिशस्तत्र सर्वत्र यद्वर्तते तदशेषं त्वमेव तस्मै तुभ्यं प्रह्वीभावः स्यादित्याह -- **नमोऽस्त्विति।** फलितं सर्वात्मत्वं सूचयति -- **हे सर्वेति।** वीर्यविक्रमयोर्न पौनरुक्त्यमित्याह -- **वीर्यमित्यादिना।** वीर्यवतो विक्रमाव्यभिचारादर्थपौनरुक्त्यमाशङ्क्याह -- **वीर्यवानिति।** भगवति लोकतो विशेषमाह -- **त्वं त्विति।**
+वीर्यविक्रमयोर्न पौनरुक्त्यमित्याह -- **वीर्यमित्यादिना।** वीर्यवतो विक्रमाव्यभिचारादर्थपौनरुक्त्यमाशङ्क्याह -- **वीर्यवानिति।** भगवति लोकतो विशेषमाह -- **त्वं त्विति।** उक्तं सर्वात्मत्वं प्रपञ्चयति -- सर्वमिति। सप्रपञ्चत्वं वारयति -- **त्वयेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु आत्मावागिय ऒऩ्ऱिऩाल् जगत्तु मुऴुवदैयुम् वियाबित्तुळ्ळदऩाल् नीङ्गळ् सगलमुमाग इरुक्किऱीर्गळ् नीङ्गळिल्लाद ऒऩ्ऱुम् इल्लै ऎऩ्बदु करुत्तु।
 
 </details>
 
@@ -75,17 +101,9 @@ Tvam, You; are ananta-virya-amita-vikramah, possessed of infinite strength and i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-इसलिये आप अनन्तवीर्य और अमितपराक्रमी हैं। आप अपने एक स्वरूपसे सारे जगत्को व्याप्त किये हुए स्थित हैं; इसलिये आप सर्वरूप हैं; अर्थात् आपसे अतिरिक्त कुछ भी नहीं है।  
-  
-,
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-उक्तं सर्वात्मत्वं प्रपञ्चयति -- सर्वमिति। सप्रपञ्चत्वं वारयति -- **त्वयेति।**
+ऎदऩाल् तङ्गळुडैय महिमैयै अऱियाददिऩाल् कुऱ्ऱमुळ् ळवऩाग इरुक्किऱेऩो अदऩाल्
 
 </details>
 

@@ -23,7 +23,13 @@ title = "41 सखेति मत्वा"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.41॥ अज्ञाननिमित्तमपराधं क्षमापयति -- **यत इति।**
+॥11.41॥ अज्ञाननिमित्तमपराधं क्षमापयति -- **यत इति।** इदं शब्दार्थमाह -- **विश्वरूपमिति।** नहीदमित्यस्य महिमानमित्यस्य च सामानाधिकरण्यं लिङ्गव्यत्ययादित्याह -- **तवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तङ्गळुडैय इन्द ईस्वररागिय उङ्गळुडैय विच्वरूबत् तिऩ् महिमैयै अऱियामैयाल् समाऩ वयदुडैय नण्बऩाय् निऩैत्तु ऎऩ्ऩुडैय मूडत्तऩ्मैयिऩालुम्, विबरीदबुत्तियिऩालुम् असट्टैयाग हे किरुष्णा! हे यादवा! हे नण्बा! ऎऩ्ऱु कूऱप्पट्टदो
 
 </details>
 
@@ -37,7 +43,7 @@ title = "41 सखेति मत्वा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In the clause, 'tava idam mahimanam, ajanata, without knowing this greatness of Yours,' idam (this) (in the neutor gender) is connected with mahimanam (greatness) (in masculine gender) by a change of gender. If the reading be tava imam, then both the words would be in the same gender.
+In the clause, 'tava idam mahimanam, ajanata, without knowing this greatness of Yours,' idam (this) (in the neutor gender) is connected with mahimanam (greatness) (in masculine gender) by a change of gender.
 
 </details>
 
@@ -49,7 +55,13 @@ In the clause, 'tava idam mahimanam, ajanata, without knowing this greatness of 
 
 <details><summary>आनन्दगिरिः</summary>
 
-इदं शब्दार्थमाह -- **विश्वरूपमिति।** नहीदमित्यस्य महिमानमित्यस्य च सामानाधिकरण्यं लिङ्गव्यत्ययादित्याह -- **तवेति।**
+पाठान्तरसंभावनायां सामानाधिकरण्योपपत्तिमाह -- **तवेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(तव इदम् महिमाऩम् अजाऩदा) ऎऩ्ऩुमिडत्तिल् इदम् ऎऩ्ऱबदम् नबुंसगलिङ्गम् (अह्ऱिणै) आगैयाल् इदऱ्कु वियाग रणत्तिल् विसेष्य, विसेषण पाव सम्बन्दमिरुक्किऱदु। (इदम्) ऎऩ्ऱबदत्तिऱ्कु पदिलाग (इमम्) ऎऩ्ऱबाडम् इरुन्दाल् अदु समाऩादि करण सम्मन्दम् आगुम्।
 
 </details>
 
@@ -61,6 +73,12 @@ In the clause, 'tava idam mahimanam, ajanata, without knowing this greatness of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+If the reading be tava imam, then both the words would be in the same gender.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 इसके सिवा प्रमादसे यानी विक्षिप्तचित्त होनेके कारण अथवा प्रणयसे भी -- स्नेहनिमित्तक विश्वासका नाम प्रणय है; उसके कारण भी मैंने जो कुछ कहा है।
@@ -69,7 +87,13 @@ In the clause, 'tava idam mahimanam, ajanata, without knowing this greatness of 
 
 <details><summary>आनन्दगिरिः</summary>
 
-पाठान्तरसंभावनायां सामानाधिकरण्योपपत्तिमाह -- **तवेत्यादिना।** यदुक्तवानस्मि तदहं क्षामये त्वामिति संबन्धः।
+यदुक्तवानस्मि तदहं क्षामये त्वामिति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अल्लदु अऱियामैयिऩाल् एऱ्पट्ट सित्तगलक्कत्तिऩालुम् सिनेगत्तिऩाल् उण्डाऩ अऩ्बिऩ् (विच्वासत्तिऩ्) कारणत्तिऩा लुम् नाऩ् कूऱिऩवऩाग उळ्ळेऩ्।
 
 </details>
 

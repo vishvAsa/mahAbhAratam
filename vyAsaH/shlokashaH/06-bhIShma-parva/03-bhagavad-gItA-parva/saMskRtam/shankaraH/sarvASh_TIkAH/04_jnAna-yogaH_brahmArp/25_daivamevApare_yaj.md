@@ -11,7 +11,7 @@ title = "25 दैवमेवापरे यज्ञम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.25 Apare, other; yoginah, yogis, ritualists; pari-upasate, undertake; yajnam, sacrifice; daivam, to gods; eva, alone. A sacrifice by which the gods are adored is daiva-yajna; they perform only that.
+4.25 Apare, other; yoginah, yogis, ritualists; pari-upasate, undertake; yajnam, sacrifice; daivam, to gods; eva, alone. A sacrifice by which the gods are adored is daiva-yajna; they perform only that. This is the meaning.
 
 </details>
 
@@ -23,7 +23,13 @@ title = "25 दैवमेवापरे यज्ञम्"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.25॥ ज्ञानस्य यज्ञत्वं संपाद्य पूर्व-श्लोके स्थिते सत्य् अधुना तस्यैव ज्ञानस्य स्तुत्य्-अर्थं यज्ञान्तर-निर्देशार्थम् उत्तर-ग्रन्थ-प्रवृत्तिर् इत्य् आह **तत्रेति।** सर्वस्य श्रेयः-साधनस्य मुख्य-गौण-वृत्तिभ्यां यज्ञत्वं दर्शयन्नादौ यज्ञ-द्वयम् आदर्शयति **दैवम् एवेत्यादिना।** प्रतीकम् आदाय दैव-यज्ञं व्याचष्टे **देवा इति।** सम्यग्-ज्ञानाख्यं यज्ञं विभजते **ब्रह्माग्नाविति।**
+॥4.25॥ ज्ञानस्य यज्ञत्वं संपाद्य पूर्व-श्लोके स्थिते सत्य् अधुना तस्यैव ज्ञानस्य स्तुत्य्-अर्थं यज्ञान्तर-निर्देशार्थम् उत्तर-ग्रन्थ-प्रवृत्तिर् इत्य् आह **तत्रेति।** सर्वस्य श्रेयः-साधनस्य मुख्य-गौण-वृत्तिभ्यां यज्ञत्वं दर्शयन्नादौ यज्ञ-द्वयम् आदर्शयति **दैवम् एवेत्यादिना।** प्रतीकम् आदाय दैव-यज्ञं व्याचष्टे **देवा इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द यक्ञत्तिऩ् मूलमाग तेवर्गळ् (इन्दिरऩ् मुदलियवर्गळ्) उबासिक्कप्पडुगिऱार्गळो अदु तेव सम्बन्दमाऩ यक्ञमागुम्। मऱ्ऱ योगिगळागिय कर्मम् सॆय्बवर्गळ् अन्द तेव यक्ञत्तैच् चॆय्गिऱार्गळ्। (अऩुष्ट्टिक्किऱार्गळ्)
 
 </details>
 
@@ -37,19 +43,25 @@ title = "25 दैवमेवापरे यज्ञम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is the meaning. Brahma-agnau, in the fire of Brahman: By the word brahman is meant That which is referred to in such sentences as, 'Brahman is Truth, knowledge and infinite' (Tai. 2.1), 'Knowledge, Bliss, Brahman' (Br. 3.9.28), 'the Brahman that is immediate and direct-the self that is within all' (Br.3.4.1), which is devoid of all worldly characteristiscs like hunger etc. and which is beyond all particular alifications-as stated in, 'Not this, not this' (Br.4.4.22). That which is Brahman is the fire. \[Brahman is called fire because, as reflected in wisdom, It burns away everything, i.e. ignorance, or because everything merges into It during dissolution (pralaya).\] And it is spoken of as Brahmagni with a view to referring to It as that into which the offering is made.
+Brahma-agnau, in the fire of Brahman: By the word brahman is meant That which is referred to in such sentences as, 'Brahman is Truth, knowledge and infinite' (Tai. 2.1), 'Knowledge, Bliss, Brahman' (Br. 3.9.28), 'the Brahman that is immediate and direct-the self that is within all' (Br.3.4.1), which is devoid of all worldly characteristiscs like hunger etc. and which is beyond all particular alifications-as stated in, 'Not this, not this' (Br.4.4.22).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अन्य ( ब्रह्मवेत्ता पुरुष ) ब्रह्माग्निमें ( हवन करते हैं ) अर्थात् ब्रह्म सत्यज्ञानअनन्तस्वरूप है विज्ञान और आनन्द ही ब्रह्म है जो साक्षात् अपरोक्ष ( प्रत्यक्ष ) है वह ब्रह्म है जो सर्वान्तर आत्मा है वह ब्रह्म है इत्यादि वचनोंसे जिसका वर्णन किया गया है जो भूखप्यास आदि समस्त सांसारिक धर्मोंसे रहित है जो ऐसा नहीं ऐसा नहीं इस प्रकार वेदवाक्योंद्वारा सब विशेषणोंसे परे बतलाया गया है वह ब्रह्म शब्दसे कहा जाता है। हवनका अधिकरण बतलानेके लिये उस ब्रह्मको ही यहाँ अग्नि कह दिया है। उस ब्रह्मरूप अग्निमें कितने ही ब्रह्मवेत्ता ज्ञानी यज्ञद्वारा यज्ञको हवन करते हैं।
+अन्य ( ब्रह्मवेत्ता पुरुष ) ब्रह्माग्निमें ( हवन करते हैं ) अर्थात् ब्रह्म सत्यज्ञानअनन्तस्वरूप है विज्ञान और आनन्द ही ब्रह्म है जो साक्षात् अपरोक्ष ( प्रत्यक्ष ) है वह ब्रह्म है जो सर्वान्तर आत्मा है वह ब्रह्म है इत्यादि वचनोंसे जिसका वर्णन किया गया है जो भूखप्यास आदि समस्त सांसारिक धर्मोंसे रहित है जो ऐसा नहीं ऐसा नहीं इस प्रकार वेदवाक्योंद्वारा सब विशेषणोंसे परे बतलाया गया है वह ब्रह्म शब्दसे कहा जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्र ब्रह्म-शब्दार्थं श्रुत्य्-अवष्टम्भेन स्पष्टयति **सत्यम् इति।** यद् अजम् अनृतं विपरीतमपरिच्छिन्नं ब्रह्म तस्य परमानन्दत्वेन परम-पुरुषार्थत्वम् आह **विज्ञानम् इति।** तस्य ज्ञानाधिकरणत्वेन ज्ञानत्वमौपचारिकमित्याशङ्क्याह **यत् साक्षाद् इति।** जीव-ब्रह्म-विभागे कथमपरिच्छिन्नत्वमित्याशङ्क्य विशिनष्टि **य आत्मेति।** परस्यैवात्मत्वं सर्वस्माद्देहादेरव्याकृतान्तादान्तरत्वेन साधयति **सर्वान्तर इति।** विधि-मुखं सर्वम् एवोपनिषद्-वाक्यं ब्रह्म-विषयमादि-शब्दार्थः। निषेध-मुखं ब्रह्म-विषयम् उपनिषद्-वाक्यम् अशेषमेवार्थतो निबध्नाति **अशनायेति।** ब्रह्मण्य् अग्नि-शब्द-प्रयोगे निमित्तम् आह **स होमेति।** बुद्ध्यारूढतया सर्वस्य दाहकत्वाद् विलयस्य वा हेतुत्वाद् इति द्रष्टव्यम्। यज्ञ-शब्दस्यात्मनि त्वं-पदार्थे प्रयोगे हेतुम् आह **आत्मनामस्विति।** आधाराधेय-भावेन वास्तव-भेदं ब्रह्मात्मनोर् व्यावर्तयति **परमार्थत इति।**
+सम्यग्-ज्ञानाख्यं यज्ञं विभजते **ब्रह्माग्नाविति।** तत्र ब्रह्म-शब्दार्थं श्रुत्य्-अवष्टम्भेन स्पष्टयति **सत्यम् इति।** यद् अजम् अनृतं विपरीतमपरिच्छिन्नं ब्रह्म तस्य परमानन्दत्वेन परम-पुरुषार्थत्वम् आह **विज्ञानम् इति।** तस्य ज्ञानाधिकरणत्वेन ज्ञानत्वमौपचारिकमित्याशङ्क्याह **यत् साक्षाद् इति।** जीव-ब्रह्म-विभागे कथमपरिच्छिन्नत्वमित्याशङ्क्य विशिनष्टि **य आत्मेति।** परस्यैवात्मत्वं सर्वस्माद्देहादेरव्याकृतान्तादान्तरत्वेन साधयति **सर्वान्तर इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सत्यम् ञाऩम् अऩन्दम् पिरह्म्म, विक्ञाऩमाऩन्दम् पिरह्म्म, यत् साक्षात् अबरोक्षात् पिरह्म य आत्मा सर्वान्दर: मुदलिय वसऩङ्गळाल् वर्णिक्कप्पट्टदो पसि, तागम् मुदलिय संसार तर्ममऱ्ऱदो नेदि नेदि ऎऩ्ऱवेद वाक्कियत्तिऩाल् ऎल्ला विसेषणङ्गळुम् तळ्ळप्पट्ट पिऩ् ऎदु मिच्चमायिऱ्ऱो अदु पिरह्मम् ऎऩ्ऱ सप्तत्तिऩाल् कूऱप्पडुगिऱदु।
 
 </details>
 
@@ -66,19 +78,27 @@ This is the meaning. Brahma-agnau, in the fire of Brahman: By the word brahman i
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In that fire of Brahman, apare, others, other knowers of Brahman; upa-juhvati, offer; yajnam, the Self, which is referred to by the word yajna (sacrifice), it, having, been presented as a synonym of the Self;-that Self, which is a sacrifice, which is reality is verily the supreme Brahman, which is associated with such limiting adjuncts as the intellect etc., which is associated with all the alities of the limiting adjuncts superimposed on it, and which is the oblation, (they offer) yajnena, by the Self itself as described above. The offering (of the Self) in that (Brahman) is nothing but the realization of that Self which is assoicated with the limiting adjuncts to be the supreme Brahman which is free from adjuncts. The monks, steadfast in the realization of the identity of Brahman and the Self, make that offering.
+That which is Brahman is the fire. \[Brahman is called fire because, as reflected in wisdom, It burns away everything, i.e. ignorance, or because everything merges into It during dissolution (pralaya).\] And it is spoken of as Brahmagni with a view to referring to It as that into which the offering is made. In that fire of Brahman, apare, others, other knowers of Brahman; upa-juhvati, offer; yajnam, the Self, which is referred to by the word yajna (sacrifice), it, having, been presented as a synonym of the Self;-that Self, which is a sacrifice, which is reality is verily the supreme Brahman, which is associated with such limiting adjuncts as the intellect etc., which is associated with all the alities of the limiting adjuncts superimposed on it, and which is the oblation, (they offer) yajnena, by the Self itself as described above. The offering (of the Self) in that (Brahman) is nothing but the realization of that Self which is assoicated with the limiting adjuncts to be the supreme Brahman which is free from adjuncts. The monks, steadfast in the realization of the identity of Brahman and the Self, make that offering.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-आत्माके नामोंमें यज्ञ शब्दका पाठ होनेसे आत्माका नाम यज्ञ है जो कि वास्तवमें परब्रह्म ही है परंतु बुद्धि आदि उपाधियोंसे युक्त हुआ उपाधियोंके धर्मोंको अपनेमें मान रहा है। उस आहुतिरूप आत्माको उपर्युक्त आत्माद्वारा ही हवन करते हैं। सारांश यह कि उपाधियुक्त आत्माको जो उपाधिरहित परब्रह्मरूपसे साक्षात् करना है वही उसका उसमें हवन करना है ब्रह्म और आत्माके एकत्वज्ञानमें स्थित हुए वे संन्यासी लोग ऐसा हवन किया करते हैं।
+हवनका अधिकरण बतलानेके लिये उस ब्रह्मको ही यहाँ अग्नि कह दिया है। उस ब्रह्मरूप अग्निमें कितने ही ब्रह्मवेत्ता ज्ञानी यज्ञद्वारा यज्ञको हवन करते हैं। आत्माके नामोंमें यज्ञ शब्दका पाठ होनेसे आत्माका नाम यज्ञ है जो कि वास्तवमें परब्रह्म ही है परंतु बुद्धि आदि उपाधियोंसे युक्त हुआ उपाधियोंके धर्मोंको अपनेमें मान रहा है। उस आहुतिरूप आत्माको उपर्युक्त आत्माद्वारा ही हवन करते हैं। सारांश यह कि उपाधियुक्त आत्माको जो उपाधिरहित परब्रह्मरूपसे साक्षात् करना है वही उसका उसमें हवन करना है ब्रह्म और आत्माके एकत्वज्ञानमें स्थित हुए वे संन्यासी लोग ऐसा हवन किया करते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कथं तर्हि होमो नहि तस्यैव तत्र होमः संभवतीत्याशङ्क्याह **बुद्ध्यादीति।** उपाधि-संयोग-फलं कथयति **अध्यस्तेति।** उपाध्य्-अध्यास-द्वारा तद् धर्माध्यासे प्राप्तम् अर्थं निर्दिशति **आहुतीति।** इत्थं-भूत-लक्षणां तृतीयाम् एव व्याकरोति **उक्तेति।** अशनायादि-सर्व-संसार-धर्म-वर्जितेन निर्विशेषेण स्वरूपेणेति यावत्। आत्मनो ब्रह्मणि होमम् एव प्रकटयति **सोपाधिकस्येति।**
+विधि-मुखं सर्वम् एवोपनिषद्-वाक्यं ब्रह्म-विषयमादि-शब्दार्थः। निषेध-मुखं ब्रह्म-विषयम् उपनिषद्-वाक्यम् अशेषमेवार्थतो निबध्नाति **अशनायेति।** ब्रह्मण्य् अग्नि-शब्द-प्रयोगे निमित्तम् आह **स होमेति।** बुद्ध्यारूढतया सर्वस्य दाहकत्वाद् विलयस्य वा हेतुत्वाद् इति द्रष्टव्यम्। यज्ञ-शब्दस्यात्मनि त्वं-पदार्थे प्रयोगे हेतुम् आह **आत्मनामस्विति।** आधाराधेय-भावेन वास्तव-भेदं ब्रह्मात्मनोर् व्यावर्तयति **परमार्थत इति।** कथं तर्हि होमो नहि तस्यैव तत्र होमः संभवतीत्याशङ्क्याह **बुद्ध्यादीति।** उपाधि-संयोग-फलं कथयति **अध्यस्तेति।** उपाध्य्-अध्यास-द्वारा तद् धर्माध्यासे प्राप्तम् अर्थं निर्दिशति **आहुतीति।** इत्थं-भूत-लक्षणां तृतीयाम् एव व्याकरोति **उक्तेति।** अशनायादि-सर्व-संसार-धर्म-वर्जितेन निर्विशेषेण स्वरूपेणेति यावत्। आत्मनो ब्रह्मणि होमम् एव प्रकटयति **सोपाधिकस्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+होमत्तिऱ्कु अदिगरणम् कूऱुवदऱ्काग अन्द पिरह्मम् इङ्गु अक्ऩि ऎऩ्ऱु सॊल्लप्पडुगिऱदु। अन्द पिरह्म रूब अक्ऩियिल् मऱ्ऱॊरु पिरह्म वेदावाऩवर् यक्ञ मूलमाग यक्ञमागिय होमम् सॆय्यप्पडुगिऱदु। इङ्गु यक्ञम् ऎऩ्ऱाल् यक्ञ सप्त वाक्कि यम् आत्मा। आत्माविऩुडैय नामङ्गळिल् यक्ञ सप्त पाडमुम् इरुप्पदाल् यक्ञम् ऎऩप्पडुम् आत्मा उण्मैयिल् मेलाऩ पिरह्ममे। आऩाल् पुत्ति मुदलिय उबादिगळुडऩ् कूडि अत्यासम् सॆय्यप्पट्ट उबादिगळुऩुडैय तर्मङ्गळुडऩ् (तऩ्मैगळै) कूडिय आगुदि रूबमाऩ यक्ञम् ऎऩप्पडुम् आत्मावै मेलुम् कूऱप्पट्ट आत्मा वायिलाग होमम् सॆय्यप्पडुगिऱदु।
+
+इदऩुडैय सारांसम् - उबादियुडऩ् कूडिय आत्मा, उबादि अऱ्ऱ परप्रह्म रूबमाग साक्षात्करित्तले अदु अदिल् होमम् सॆय्यप्पट्टदागिऱदु। प्रह्मात्मैग तत्व तर्सऩ निष्ट्टर्गळा किय सन्नियासिगळ् अदैच् चॆय्गिऱार्गळ्।
 
 </details>
 
@@ -106,6 +126,12 @@ This is the meaning. Beginning with, 'The ladle is Brahman' etc., this sacrifice
 <details><summary>आनन्दगिरिः</summary>
 
 अपर इत्य्-अस्यार्थं स्फोरयति **ब्रह्मेति।** उक्तस्य ज्ञान-यज्ञस्य दैव यज्ञादिषु ब्रह्मार्पणमित्यादि-श्लोकैर् उपक्षिप्यमाणत्वं दर्शयति **सोऽयमिति।** उपक्षेप-प्रयोजनम् आह **श्रेयान् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+प्रह्मार्प्पणम् ऎऩ्ऱु तॊडङ्गुम् स्लोगत्तिल् ऎडुत्तुक् काट्टप्पट्ट सम्यक्तर्सऩम् ऎऩ्ऱ इन्द यक्ञत्तै च्रेयाऩ् तिरव्यमयात्यक्ञाज् ञाऩयक्ञ: परन्दब, मुदलिय स्लोगङ् गळाल् पुगऴुम् पॊरुट्टु तैव यक्ञम् मुदलिय यक्ञङ्गळिऩ् (मत्तियिल्) वैत्तिरुक्किऱार्।
 
 </details>
 

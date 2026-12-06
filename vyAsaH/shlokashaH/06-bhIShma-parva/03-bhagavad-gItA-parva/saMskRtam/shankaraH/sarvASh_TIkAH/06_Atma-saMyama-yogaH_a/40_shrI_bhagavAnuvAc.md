@@ -27,6 +27,12 @@ title = "40 श्री भगवानुवाच"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे! पार्त्त! इन्द योगबिरष्टऩुक्कु (योगत्तिलिरुन्दु नऴुवियवऩुक्कु) इन्द लोगत्तिलो, परलोगत्तिलो नासम् ऎऩ्बदु किडैयादु। मुन्दिऩ जऩ्मावैक् काट्टिलुम् कीऴाऩ जऩ्मत्तिऩ् अडैवे नासम् ऎऩप्पडुगिऱदु। अन्द नासम् योगबिरष्ट्टऩुक्कु एऱ्पडुवदिल्लै।
+
+</details>
+
 </details>
 
   
@@ -47,6 +53,18 @@ Hi, for; na kascit, no one; kalyana-krt, engaged in good; gacchati, meets with; 
 
 </details>
 
+<details><summary>आनन्दगिरिः</summary>
+
+तत्र हेतु-भागं विभजते **न हीत्यादिना।** उभय-भ्रष्टस्यापि श्रद्धेन्द्रिय-संयमादेः सामिकृत-श्रवणादेश् च भावाद् उपपन्नं शुभकृत्त्वम्। तातेति कथं पुत्र-स्थानीयःशिष्यः संबोध्यते पितुर् एव तात-शब्दत्वाद् इत्याशङ्क्याह **तनोतीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩ् ऎऩिल् हे! ताद! सुब कारियङ्गळै सॆय्बवऩ् ऒरुनाळुम् कीऴाऩ कदिक्कुच् चॆल्लमाट्टाऩ्। ताद, ऎऩ्ऱु विऴित्तदिऩ् कारणम् ऎऩ्ऩवॆऩिल् पिदा आऩवऩ् पुत्तिर रूबमाग विरुत्ति अडैगिऱाऩ्। आगैयाल् पिदा ताद ऎऩप्पडुगिऱार्। अव्वाऱेबिदावुम् पुत्तिररूबमाग तोऩ्ऱुगिऱार्। आगैयाल् पुत्तिरऩैयुम् ताद ऎऩ्गिऱोम्। सिष्यऩुम् पुत्तिरऩुक्कु ऒप्पाऩवऩ्। आगैयाल् अवऩैयुम् ताद ऎऩ्ऱु कूऱुगिऱार्।
+
+</details>
+
 </details>
 
   
@@ -58,7 +76,7 @@ Hi, for; na kascit, no one; kalyana-krt, engaged in good; gacchati, meets with; 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Since the father himself becomes the son, therefore the son also is called tata. A disciple is called putra (son). \[Sri krsna addressed Arjuna thus because the latter was his disciple.\] But what happens to him;
+Since the father himself becomes the son, therefore the son also is called tata. A disciple is called putra (son).
 
 </details>
 
@@ -70,7 +88,7 @@ Since the father himself becomes the son, therefore the son also is called tata.
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्र हेतु-भागं विभजते **न हीत्यादिना।** उभय-भ्रष्टस्यापि श्रद्धेन्द्रिय-संयम् आदेः सामिकृत-श्रवणादेश् च भावाद् उपपन्नं शुभकृत्त्वम्। तातेति कथं पुत्र-स्थानीयःशिष्यः संबोध्यते पितुर् एव तात-शब्दत्वाद् इत्याशङ्क्याह **तनोतीति।** तेन पुत्र-स्थानीयस्य शिष्यस्य तातेति संबोधनमविरुद्धमित्यर्थः। न गच्छति कुत्सितां गतिं कल्याण-कारित्वाद् इति नाशाभावः।
+तेन पुत्र-स्थानीयस्य शिष्यस्य तातेति संबोधनमविरुद्धमित्यर्थः। न गच्छति कुत्सितां गतिं कल्याण-कारित्वाद् इति नाशाभावः।
 
 </details>
 
@@ -78,6 +96,22 @@ Since the father himself becomes the son, therefore the son also is called tata.
 
   
 किं तु अस्य भवति
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+\[Sri krsna addressed Arjuna thus because the latter was his disciple.\] But what happens to him;
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आऩाल् इवऩुक्कु ऎऩ्ऩ एऱ्पडुगिऱदु -
+
+</details>
+
+</details>
 
 </details>
 

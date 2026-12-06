@@ -14,19 +14,27 @@ title = "21 निराशीर्यतचित्तात्मा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.21 Nirasih, one who is without solicitation-one from whom asisah \[Asih is a kind of desire that can be classed under prayer. (Some translate it as desire, hope.-Tr.)\], solicitations, have departed; yata-citta-atma, who has the mind and organs under control-one by whom have been controlled (yatau) both the internal organ (citta) and the external aggregate of body and organs (atma); (and) is tyakta-sarva-parigrahah, \[ Parigraha: receiving, accepting, possessions, belongings.-V.S.A\] totally without possessions- one by whom have been renounced (tyaktah) all (sarvah) possessions (parigrahah); na apnoti, he does not incur; kilbisam, sin, in the form of evil as also rigtheousness-to one aspiring for Liberation, even righteousness is surely an evil because it brings bondage-; \[Here Ast. adds tasmat tabhyam mukto bhavati samsarat mukto bhavati ityarthah, therefore, he becomes free from both of them, i.e. he becomes liberated from transmigration.-Tr.\] kurvan, by performing; karma, actions; kevalam, merely; sariram, for the purpose of maintaining the body-without the idea of agenship even with regard to these (actions). Further, in the expression, 'kevalam sariram karma', do the words sariram karma mean 'actions done by the body' or 'actions merely for the purpose of maintaining the body; Again, what does it matter if by (the words) sariram karma is meant 'actions done by the body' or 'actions merely for the purpose of maintaning the body; The answer is: If by sariram karma is meant actions done by the body, then it will amount to a contradiction \[Contradiction of the scriptures.\] when the Lord says, 'one does not incur sin by doing with his body any action meant for seen or unseen purposes, even though it be prohibited.' Even if the Lord were to say that 'one does not incur sin by doing with his body some scripturally sanctioned action intended to secure a seen or an unseen end', then there arises the contingency of His denying something (some evil) that has not come into being!
+4.21 Nirasih, one who is without solicitation-one from whom asisah \[Asih is a kind of desire that can be classed under prayer. (Some translate it as desire, hope.-Tr.)\], solicitations, have departed; yata-citta-atma, who has the mind and organs under control-one by whom have been controlled (yatau) both the internal organ (citta) and the external aggregate of body and organs (atma); (and) is tyakta-sarva-parigrahah, \[ Parigraha: receiving, accepting, possessions, belongings.-V.S.A\] totally without possessions- one by whom have been renounced (tyaktah) all (sarvah) possessions (parigrahah); na apnoti, he does not incur; kilbisam, sin, in the form of evil as also rigtheousness-to one aspiring for Liberation, even righteousness is surely an evil because it brings bondage-; \[Here Ast. adds tasmat tabhyam mukto bhavati samsarat mukto bhavati ityarthah, therefore, he becomes free from both of them, i.e. he becomes liberated from transmigration.-Tr.\] kurvan, by performing; karma, actions; kevalam, merely; sariram, for the purpose of maintaining the body-without the idea of agenship even with regard to these (actions).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.21॥ वह केवल शरीरयात्राके लिये चेष्टा करनेवाला ज्ञाननिष्ठ यति इस लोक और परलोकके समस्त इच्छित भोगोंको आशासे रहित होनेके कारण इस लोक और परलोकके भोगरूप फल देनेवाले कर्मोंमें अपना कोई भी प्रयोजन न देखकर कर्मोंको और कर्मोंके साधनोंको त्यागकर मुक्त हो जाता है। इसी भावको दिखलानेके लिये ( अगला श्लोक ) कहते हैं जिसकी सम्पूर्ण आशाएँ दूर हो गयी हैं वह निराशीः है जिसने चित्त यानी अन्तःकरणको और आत्मा यानी बाह्य कार्यकरणके संघातरूप शरीरको इन दोनोंको भलीप्रकार अपने वशमें कर लिया है वह यतचित्तात्मा कहलाता है जिसने समस्त परिग्रहका अर्थात् भोगोंकी सामग्रीका सर्वथा त्याग कर दिया है वह त्यक्तसर्वपरिग्रह है।
+॥4.21॥ वह केवल शरीरयात्राके लिये चेष्टा करनेवाला ज्ञाननिष्ठ यति इस लोक और परलोकके समस्त इच्छित भोगोंको आशासे रहित होनेके कारण इस लोक और परलोकके भोगरूप फल देनेवाले कर्मोंमें अपना कोई भी प्रयोजन न देखकर कर्मोंको और कर्मोंके साधनोंको त्यागकर मुक्त हो जाता है। इसी भावको दिखलानेके लिये ( अगला श्लोक ) कहते हैं जिसकी सम्पूर्ण आशाएँ दूर हो गयी हैं वह निराशीः है जिसने चित्त यानी अन्तःकरणको और आत्मा यानी बाह्य कार्यकरणके संघातरूप शरीरको इन दोनोंको भलीप्रकार अपने वशमें कर लिया है वह यतचित्तात्मा कहलाता है जिसने समस्त परिग्रहका अर्थात् भोगोंकी सामग्रीका सर्वथा त्याग कर दिया है वह त्यक्तसर्वपरिग्रह है। ऐसा पुरुष केवल शरीरस्थितिमात्रके लिये किये जानेवाले और अभिमानरहित कर्मोंको करता हुआ पापकोअर्थात् अनिष्टरूप पुण्य पाप दोनोंको नहीं प्राप्त होता।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.21॥
+॥4.21॥ सत्य् अपि विक्षेपके कर्मणि कूट-स्थात्मानुसंधानस्य सिद्धे कैवल्य-हेतुत्वे विक्षेपाभावे सुतरां तस्य तद्धेतुत्व-सिद्धिर् इत्य् अभिप्रेत्याह **यः पुनर् इति।** पूर्वोक्त-विपरीतत्वं लोक-संग्रहादि-निरपेक्षत्वं। तद् एव वैपरीत्यं स्फोरयति **प्राग् एवेति।** ससाधन-सर्व–कर्म-संन्यासे शरीर-स्थितिर् अपि कथम् इत्य् आशङ्क्याह **शरीरेति।** तर्हि तथा-विध-चेष्टा-निविष्ट-चेतस्तया सम्यग्-ज्ञान-बहिर्-मुखस्य कुतो मुक्तिर् इत्य् आशङ्क्य यथोपदिष्ट-चेष्टायामनादरान्नैवमित्याह **ज्ञान-निष्ठ इति।** इति दर्शयितुम् इमं श्लोकं प्राहेति पूर्ववत्। आशिषः प्रार्थनाभेदास्तृष्णा-विशेषाः। आशिषां विदुषो निर्गतत्वे हेतुम् आह **यतेति।** चित्तवद् आत्मनः संयमनं कथम् इत्य् आशङ्क्याह **आत्मा बाह्य इति।** द्वयोः संयमने सत्य् अर्थ-सिद्धम् अर्थम् आह **त्यक्तेति।** सर्व-परिग्रह-परित्यागे देह-स्थितिर् अपि दुःस्था स्यादित्याशङ्क्याह **शरीरम् इति।** मात्र-शब्देन पौनरुक्त्यादनर्थकं केवलं पदमित्याशङ्क्याह **तत्रापीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळ् ऎल्ला आसैगळैयुम् विट्टॊऴित्तार्गळो (निरासी) आसै अऱ्ऱवर्गळ्। (सित्तम्, अन्दक्करणम्, आत्मा-(वॆळि यिल् उळ्ळ कारिय कारण सङ्गादम्) अन्दक्करणमुम्, पाहिय कारिय करण सङ्गादमागिय इरण्डुम् ऎवर् वसम् इरुक्किऱदो अवर् यद सित्तात्मा। तऩदु ऎल्ला उडैमै कळैयुम् तियागम् सॆय्दवर् (त्यक्त्त सर्व परिक्रह:)
+
+सरीर स्तिदि मात्तिरमे पिरयोजऩमागिय कर्मत्तै अबिमाऩ मऱ्ऱु कर्मम् सॆय्दु अनिष्टरूबमाऩ पाबत्तैयो, पुण्यत्तैयो अडैयमाट्टाऩ्। मुमुक्षुविऱ्कु पुण्यमुम् पन्दत्तिऱ्कु कारणमावदाल् पाबत्तिऱ्कु ऒप्पाऩदे।
 
 </details>
 
@@ -45,19 +53,30 @@ title = "21 निराशीर्यतचित्तात्मा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-(Further,) from the specification, sariram karma kurvan (by doing actions with the body), and from the use of the word kevala (only), it will amount to saying that one incurs sin by performing actions, called righteous and unrighteous, which can be accomplished with the mind and speech and which come within the purview of injunction and prohibition.
+Further, in the expression, 'kevalam sariram karma', do the words sariram karma mean 'actions done by the body' or 'actions merely for the purpose of maintaining the body; Again, what does it matter if by (the words) sariram karma is meant 'actions done by the body' or 'actions merely for the purpose of maintaning the body; The answer is: If by sariram karma is meant actions done by the body, then it will amount to a contradiction \[Contradiction of the scriptures.\] when the Lord says, 'one does not incur sin by doing with his body any action meant for seen or unseen purposes, even though it be prohibited.' Even if the Lord were to say that 'one does not incur sin by doing with his body some scripturally sanctioned action intended to secure a seen or an unseen end', then there arises the contingency of His denying something (some evil) that has not come into being!
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसा पुरुष केवल शरीरस्थितिमात्रके लिये किये जानेवाले और अभिमानरहित कर्मोंको करता हुआ पापकोअर्थात् अनिष्टरूप पुण्य पाप दोनोंको नहीं प्राप्त होता। बन्धनकारक होनेसे धर्म भी मुमुक्षुके लिये तो पाप ही है। यहाँ शारीरं केवलं कर्म इस पदमें शरीरद्वारा होनेवाले कर्म शारीरिक कर्म माने गये हैं या शरीरनिर्वाहमात्रके लिये जानेवाले कर्म शारीरिक कर्म माने गये हैं चाहे शरीरद्वारा होनेवाले कर्म शारीरिक कर्म माने जायँ या शरीरनिर्वाहमात्रके लिये किये जानेवाले कर्म शारीरिक कर्म माने जायँ इस विवेचनसे क्या प्रयोजन है इसपर कहते हैं जो शरीरद्वारा होनेवाले कर्मोंका नाम शारीरिक कर्म मान लिया जाय तो इस लोकमें या परलोकमें फल देनेवाले निषिद्ध कर्मोंको भी शरीरद्वारा करता हुआ मनुष्य पापको प्राप्त नहीं होता ऐसा कहनेसे भगवान्के कथनमें विरुद्ध विधानका दोष आता है।
+बन्धनकारक होनेसे धर्म भी मुमुक्षुके लिये तो पाप ही है। यहाँ शारीरं केवलं कर्म इस पदमें शरीरद्वारा होनेवाले कर्म शारीरिक कर्म माने गये हैं या शरीरनिर्वाहमात्रके लिये जानेवाले कर्म शारीरिक कर्म माने गये हैं चाहे शरीरद्वारा होनेवाले कर्म शारीरिक कर्म माने जायँ या शरीरनिर्वाहमात्रके लिये किये जानेवाले कर्म शारीरिक कर्म माने जायँ इस विवेचनसे क्या प्रयोजन है इसपर कहते हैं जो शरीरद्वारा होनेवाले कर्मोंका नाम शारीरिक कर्म मान लिया जाय तो इस लोकमें या परलोकमें फल देनेवाले निषिद्ध कर्मोंको भी शरीरद्वारा करता हुआ मनुष्य पापको प्राप्त नहीं होता ऐसा कहनेसे भगवान्के कथनमें विरुद्ध विधानका दोष आता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-सत्य् अपि विक्षेपके कर्मणि कूट-स्थात्मानुसंधानस्य सिद्धे कैवल्य-हेतुत्वे विक्षेपाभावे सुतरां तस्य तद्धेतुत्व-सिद्धिर् इत्य् अभिप्रेत्याह **यः पुनर् इति।** पूर्वोक्त-विपरीतत्वं लोक-संग्रहादि-निरपेक्षत्वं। तद् एव वैपरीत्यं स्फोरयति **प्राग् एवेति।** ससाधन-सर्व–कर्म-संन्यासे शरीर-स्थितिर् अपि कथम् इत्य् आशङ्क्याह **शरीरेति।** तर्हि तथा-विध-चेष्टा-निविष्ट-चेतस्तया सम्यग्-ज्ञान-बहिर्-मुखस्य कुतो मुक्तिर् इत्य् आशङ्क्य यथोपदिष्ट-चेष्टायामनादरान्नैवमित्याह **ज्ञान-निष्ठ इति।** इति दर्शयितुम् इमं श्लोकं प्राहेति पूर्ववत्। आशिषः प्रार्थनाभेदास्तृष्णा-विशेषाः। आशिषां विदुषो निर्गतत्वे हेतुम् आह **यतेति।** चित्तवद् आत्मनः संयमनं कथम् इत्य् आशङ्क्याह **आत्मा बाह्य इति।** द्वयोः संयमने सत्य् अर्थ-सिद्धम् अर्थम् आह **त्यक्तेति।** सर्व-परिग्रह-परित्यागे देह-स्थितिर् अपि दुःस्था स्यादित्याशङ्क्याह **शरीरम् इति।** मात्र-शब्देन पौनरुक्त्यादनर्थकं केवलं पदमित्याशङ्क्याह **तत्रापीति।** शारीरं केवलम् इत्यादौ शरीर-पदार्थं स्फुटी-कर्तुम् उभयथा संभावनया विकल्पयति **शारीरम् इति।** शरीर-निर्वर्त्यं शारीरमित्य् अस्मिन् पक्षे किं दूषणं शरीर-स्थिति-मात्रं शारीरमित्यस्मिन्वा पक्षे किं फलम् इति पूर्ववादी पृच्छति **किञ्चात इति।** शरीर-निर्वर्त्यं शारीरमित्य् अस्मिन् पक्षे सिद्धान्ती दूषणम् आह **उच्यत** **इति।** शरीरेण यन् निर्वर्त्यं तत्किं प्रतिषिद्धं विहितं वा प्रथमे विरोधः स्याद् इत्य् आह **यद् एति।**
+शारीरं केवलम् इत्यादौ शरीर-पदार्थं स्फुटी-कर्तुम् उभयथा संभावनया विकल्पयति **शारीरम् इति।** शरीर-निर्वर्त्यं शारीरमित्य् अस्मिन् पक्षे किं दूषणं शरीर-स्थिति-मात्रं शारीरमित्यस्मिन्वा पक्षे किं फलम् इति पूर्ववादी पृच्छति **किञ्चात इति।** शरीर-निर्वर्त्यं शारीरमित्य् अस्मिन् पक्षे सिद्धान्ती दूषणम् आह **उच्यत** **इति।** शरीरेण यन् निर्वर्त्यं तत्किं प्रतिषिद्धं विहितं वा प्रथमे विरोधः स्याद् इत्य् आह **यद् एति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गु सारीरम् केवलम् कर्म ऎऩ्ऱबदङ्गळिऩाल् सरीरत्तिऩाल् सॆय्यप्पडुम् कर्मम् सारीरग कर्मम् ऎऩ्ऱु ऎडुत्तुक् कॊळ्वदा? अल्लदु सरीर स्तिदि मात्तिरम् पिरयोजऩमाग उडैय कर्मत्तै सारीरग कर्मम् ऎऩ्ऱु ऎडुत्तुक्कॊळ्वदा?
+
+आगैयाल् मेलुम् सरीर कर्मा अल्लदु सरीरस्तिदि मात्तिर पिरयोजऩमाग उडैयगर्मम् सारीरमा ऎऩ्ऱु कूऱुगिऱार्।
+
+मेलुम् सरीरत्तिऩाल् सॆय्यप्पडुम् कर्मम् सारीरग कर्मम् ऎऩ्ऱाल् अप्पॊऴुदु सरीरत्तिऩाल् इगलोग परलोग पलऩुडैय कर्मा, निषित्त कर्मावाग इरुन्दालुम् अवऩ् पाबत्तै अडैय माट्टाऩ् ऎऩ्ऱु कूऱिऩाल् (सास्तिरत्तिऱ्कु) विरुत्तमागुम्। (माऱुबट्टदागुम्). इगलोग परलोग पलत्तैत् तरुम् सास्तिरत्तिऩाल् विदिक्कप्पट्ट कर्मावै सॆय्वदिऩाल् पाबत्तै अडैयमाट्टाऩ् ऎऩ्ऱु कूऱिऩाल् अडैयाददै नीक्कुदल् ऎऩ्ऩुम् कुऱ्ऱमागुम्।  
+(सारीरग कर्मम् ऎऩ्ऱाल् सरीरम् निलैत्तिरुत्तलुक्कागवे सॆय्यप्पडुम् कर्मा).
 
 </details>
 
@@ -69,12 +88,6 @@ title = "21 निराशीर्यतचित्तात्मा"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Even there, the statement that one incurs sin by performing enjoined actions through the mind and speech will involve a contradiction; even in the case of doing what is prohibited, it will amount to a mere purposeless restatement of a known fact.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 और इस लोक या परलोकमें फल देनेवाले शास्त्रविहित कर्मोंको शरीरद्वारा करता हुआ मनुष्य पापको प्राप्त नहीं होता ऐसा कहनेसे भी बिना प्राप्त हुए दोषके प्रतिषेध करनेका प्रसङ्ग आ जाता है।
@@ -83,7 +96,7 @@ Even there, the statement that one incurs sin by performing enjoined actions thr
 
 <details><summary>आनन्दगिरिः</summary>
 
-प्रतिषिद्धाचरणे ऽपि नानिष्ट-प्राप्तिर् इत्य् उक्ते प्रतिषेध-शास्त्र-विरोधः स्याद् इत्यर्थः। द्वितीये विहित-करणे सत्य् अनिष्ट-प्राप्त्य्-अभावाद् अप्राप्त-प्रतिषेधः स्याद् इत्य् आह **शास्त्रीयं चेति।** दृष्ट-प्रयोजनं कारीर्यादिकं कर्म अदृष्ट-प्रयोजनं स्वर्ग-साधनं ज्योतिष्टोमादिकं कर्मेति विभागः।
+प्रतिषिद्धाचरणे ऽपि नानिष्ट-प्राप्तिर् इत्य् उक्ते प्रतिषेध-शास्त्र-विरोधः स्याद् इत्यर्थः। द्वितीये विहित-करणे सत्य् अनिष्ट-प्राप्त्य्-अभावाद् अप्राप्त-प्रतिषेधः स्याद् इत्य् आह **शास्त्रीयं चेति।**
 
 </details>
 
@@ -97,19 +110,19 @@ Even there, the statement that one incurs sin by performing enjoined actions thr
 
 <details><summary>गम्भीरानन्दः</summary>
 
-On the other hand, when the sense conveyed by sariram karma is taken as acctions merely for the purpose of maintaining the body, then the implication will be that he does not do any other work as can be accomplished physically, orally, or mentally, which are known from injunctions and prohibitions (of the scriptures) and which have in view seen or unseen results; while he appears to people to be working with those very body (speech) etc. merely for the purpose of maintaining the body, yet he does not incur sin by merely making movements of the body etc., because from the use of the word kevala, (merely) it follows that he is devoid of the sense of agentship implicit in the idea, 'I do.' Since there is no possibility of a person who has reached such a state incurring evil as suggest by the word sin, therefore he does not become subject to the evil of transmigration. That is to say, he certainly becomes free without any obstacle since he has all his actions burnt away by the fire of wisdom.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-तथा शारीरिक कर्म करता हुआ इस विशेषणसे और केवल शब्दके प्रयोगसे ( उपर्युक्त मान्यताके अनुसार ) भगवान्का यह कहना हो जाता है कि ( शरीरके सिवा ) मनवाणीद्वारा किये जानेवाले विहित और प्रतिषिद्ध कर्मोंको जो कि धर्म और अधर्म नामसे कहे जाते हैं करता हुआ मनुष्य पापको प्राप्त होता है।
+(Further,) from the specification, sariram karma kurvan (by doing actions with the body), and from the use of the word kevala (only), it will amount to saying that one incurs sin by performing actions, called righteous and unrighteous, which can be accomplished with the mind and speech and which come within the purview of injunction and prohibition.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-शरीर-निर्वर्त्यं कर्म शारीरम् अभिमतम् इति पक्षे दूषणान्तरम् आह **शारीरम् इति।**
+दृष्ट-प्रयोजनं कारीर्यादिकं कर्म अदृष्ट-प्रयोजनं स्वर्ग-साधनं ज्योतिष्टोमादिकं कर्मेति विभागः। शरीर-निर्वर्त्यं कर्म शारीरम् अभिमतम् इति पक्षे दूषणान्तरम् आह **शारीरम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(सारीरग कर्मत्तैच् चॆय्बवऩ्) ऎऩ्ऩुम् विसेषणत्तालुम् मात्तिरम् ऎऩ्ऱुम् सॊल्लिऩ् पिरयोगत्तालुम् (सरीरत्तै विट्टु) मऩो वाक्किऩाल् सॆय्यप्पडुम् विदि निषेदङ्गळुक्कु विषयङ्गळागिय तर्मादर्मम् ऎऩप्पडुम् कर्मत्तै सॆय्दु पाबत्तै अडैगिऱाऩ् ऎऩ्ऱु (पगवाऩाल्) सॊल्लप्पट्टदु ऎऩ्ऱु आगिविडुम्।
 
 </details>
 
@@ -123,19 +136,25 @@ On the other hand, when the sense conveyed by sariram karma is taken as acctions
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This verse is only a reiteration of the result of full illumination stated earlier.
+Even there, the statement that one incurs sin by performing enjoined actions through the mind and speech will involve a contradiction; even in the case of doing what is prohibited, it will amount to a mere purposeless restatement of a known fact.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उसमें भी मनवाणीद्वारा विहित कर्मोंको करता हुआ पापको प्राप्त होता है यह कहना तो विरुद्ध विधान होगा और निषिद्ध कर्मोंको करता हुआ पापको प्राप्त होता है यह कहना अनुवादमात्र होनेसे व्यर्थ होगा।
+तथा शारीरिक कर्म करता हुआ इस विशेषणसे और केवल शब्दके प्रयोगसे ( उपर्युक्त मान्यताके अनुसार ) भगवान्का यह कहना हो जाता है कि ( शरीरके सिवा ) मनवाणीद्वारा किये जानेवाले विहित और प्रतिषिद्ध कर्मोंको जो कि धर्म और अधर्म नामसे कहे जाते हैं करता हुआ मनुष्य पापको प्राप्त होता है। उसमें भी मनवाणीद्वारा विहित कर्मोंको करता हुआ पापको प्राप्त होता है यह कहना तो विरुद्ध विधान होगा और निषिद्ध कर्मोंको करता हुआ पापको प्राप्त होता है यह कहना अनुवादमात्र होनेसे व्यर्थ होगा।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-वाचा मनसा चाकर्मणो ऽनुष्ठाने संन्यासिनो भवत्य् एव किल्बिष-प्राप्तिर् इत्याशङ्क्याह **तत्रापीति।**
+वाचा मनसा चाकर्मणो ऽनुष्ठाने संन्यासिनो भवत्य् एव किल्बिष-प्राप्तिर् इत्याशङ्क्याह **तत्रापीति।** वाङ्मनोभ्यां विहितानुष्ठाने वा प्रतिषिद्ध-करणे वा किल्बिष-प्राप्तिः संन्यासिनः स्याद् इति विकल्प्याद्ये जपध्यान-विधि-विरोधः स्याद् इत्य् उक्त्वा द्वितीयं दूषयति **प्रतिषिद्धेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अङ्गुम् मऩो वाक्काल् विहिदगर्मावै अऩुष्ट्टिप्पदाल् पाबम् एऱ्पडुम् ऎऩ्ऩुम् पक्षम् विरुत्तमागुम्। (प्रदिषित्त) निषेद कर्मावै सॆय्युम् पक्षत्तिलुम् मुऩ्बु कूऱियदैये मऱुबडियुम्, मऱुबडियुम् कूऱुदल् ऎऩ्ऱ अनर्त्तम् उण्डागिविडुम्।
 
 </details>
 
@@ -149,7 +168,7 @@ This verse is only a reiteration of the result of full illumination stated earli
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It becomes faultless by accepting the interpretation of sariram karma thus.
+On the other hand, when the sense conveyed by sariram karma is taken as acctions merely for the purpose of maintaining the body, then the implication will be that he does not do any other work as can be accomplished physically, orally, or mentally, which are known from injunctions and prohibitions (of the scriptures) and which have in view seen or unseen results; while he appears to people to be working with those very body (speech) etc. merely for the purpose of maintaining the body, yet he does not incur sin by merely making movements of the body etc., because from the use of the word kevala, (merely) it follows that he is devoid of the sense of agentship implicit in the idea, 'I do.' Since there is no possibility of a person who has reached such a state incurring evil as suggest by the word sin, therefore he does not become subject to the evil of transmigration.
 
 </details>
 
@@ -161,7 +180,13 @@ It becomes faultless by accepting the interpretation of sariram karma thus.
 
 <details><summary>आनन्दगिरिः</summary>
 
-वाङ्मनोभ्यां विहितानुष्ठाने वा प्रतिषिद्ध-करणे वा किल्बिष-प्राप्तिः संन्यासिनः स्याद् इति विकल्प्याद्ये जपध्यान-विधि-विरोधः स्याद् इत्य् उक्त्वा द्वितीयं दूषयति **प्रतिषिद्धेति।** शरीर-निर्वर्त्यं कर्म शारीरम् इति पक्षम् एवं प्रतिक्षिप्य द्वितीय-पक्षे लाभं दर्शयति **यदा त्विति।**
+शरीर-निर्वर्त्यं कर्म शारीरम् इति पक्षम् एवं प्रतिक्षिप्य द्वितीय-पक्षे लाभं दर्शयति **यदा त्विति।** अन्य-देह-स्थिति-प्रयोजनात् कर्मणः सकाशाद् इति शेषः। तत्रापि विदुषः स्व-दृष्ट्या न प्रवृत्तिर् इति सूचयति **लोकेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पॊऴुदु सरीरत्तिऩ् स्तिदियिऩ् मात्तिरम् पिरयोजऩमाग उडैयदु सारीर्ग कर्मा ऎऩ्ऱु अबिप्पिरायम् एऱ्पट्टबोदु मऩोवाक्कु कायङ्गळाल् सॆय्यप्पडुम् इहलोग, परलोग पयऩैयुडैय विदि, निषेद कर्मङ्गळैयुम्, मऱ्ऱगर्मङ्गळैयुम् सॆय्यामल् अवर्गळ् मऩो वाक्कु कायङ्गळाल् सरीर स्तिदि मात्तिरमे पिरयोजऩमाग उडैयदायुम्, मात्तिरम् ऎऩ्ऱसॊल् पिर योगत्तिऩालुम् नाऩ् सॆय्गिऩ्ऱेऩ् ऎऩ्ऱअबिमाऩम् अऱ्ऱु लोग तिरुष्टियिऩाल् सरीरादिगळिल् सेष्ट्टिप्पवऩ् पोल् (सॆयल्गळ् सॆय्बवऩ् पोल्) इरुन्दु कॊण्डु पाबत्तै अडैय माट्टाऩ्।
 
 </details>
 
@@ -174,19 +199,27 @@ It becomes faultless by accepting the interpretation of sariram karma thus.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In the case of the monk who has renounced all possessions, since owning food etc. meant for the bare sustenance of the body is absent, therefore it becomes imperative to beg for alms etc. for the upkeep of the body.
+That is to say, he certainly becomes free without any obstacle since he has all his actions burnt away by the fire of wisdom. This verse is only a reiteration of the result of full illumination stated earlier.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसे पुरुषको पापरूप किल्बिष प्राप्त होना तो असम्भव है इसलिये यहाँ यह समझना चाहिये कि वह किल्बिषको यानी संसारको प्राप्त नहीं होता। ज्ञानरूप अग्निद्वारा उसके समस्त कर्मोंका नाश हो जानेके कारण वह बिना किसी प्रतिबन्धके मुक्त ही हो जाता है। यह पहले कहे हुए यथार्थ आत्मज्ञानके फलका अनुवादमात्र है।
+ऐसे पुरुषको पापरूप किल्बिष प्राप्त होना तो असम्भव है इसलिये यहाँ यह समझना चाहिये कि वह किल्बिषको यानी संसारको प्राप्त नहीं होता।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अन्य-देह-स्थिति-प्रयोजनात् कर्मणः सकाशाद् इति शेषः। तत्रापि विदुषः स्व-दृष्ट्या न प्रवृत्तिर् इति सूचयति **लोकेति।** विद्वानुक्तया रीत्या वर्तमानो नाप्नोति किल्बिषमित्य् अत्र विवक्षितम् अर्थम् आह **एवं-भूतस्येति।**
+विद्वानुक्तया रीत्या वर्तमानो नाप्नोति किल्बिषमित्य् अत्र विवक्षितम् अर्थम् आह **एवं-भूतस्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अप्पडिप्पट्टवऩ् पाबम् ऎऩ्ऱु सॊल्लक्कूडिय किल्बिषम् अडैदल् ऎऩ्बदु सम्बविक्कक्कूडियदल्ल। आगैयाल् अवऩ् किल्बिषम् ऎऩ्गिऱसंसारत्तै अडैवदिल्लै।
+
+ञाऩाक्किऩियिऩाल् ऎल्लाक्कर्मङ्गळुम् तहिक्कप्पट्टदाल् तडैयऱ्ऱवऩाय् विडुबडुगिऱाऩ्।
 
 </details>
 
@@ -202,19 +235,27 @@ In the case of the monk who has renounced all possessions, since owning food etc
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Under this circumstance, by way of pointing out the means of obtaining food etc. for the maintenance of the body of a monk as permitted by the text, 'What comes unasked for, without forethought and spontaneously…' \[Unasked for: what comes before the monk gets ready for going out for alms; without forethought: alms that are not given with abuses, and have not fallen on the ground, but collected from five or seven houses without any plan; spontaneously: alms brought to one spontaneously by devoted people.\] (Bo. Sm. 21. 8. 12) etc., the Lord says:
+It becomes faultless by accepting the interpretation of sariram karma thus. In the case of the monk who has renounced all possessions, since owning food etc. meant for the bare sustenance of the body is absent, therefore it becomes imperative to beg for alms etc. for the upkeep of the body. Under this circumstance, by way of pointing out the means of obtaining food etc. for the maintenance of the body of a monk as permitted by the text, 'What comes unasked for, without forethought and spontaneously…' \[Unasked for: what comes before the monk gets ready for going out for alms; without forethought: alms that are not given with abuses, and have not fallen on the ground, but collected from five or seven houses without any plan; spontaneously: alms brought to one spontaneously by devoted people.\] (Bo. Sm. 21. 8. 12) etc., the Lord says:
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-शारीरं केवलं कर्म इस वाक्यका इस प्रकार अर्थ मान लेनेसे वह अर्थ निर्दोष सिद्ध होता है।
+ज्ञानरूप अग्निद्वारा उसके समस्त कर्मोंका नाश हो जानेके कारण वह बिना किसी प्रतिबन्धके मुक्त ही हो जाता है। यह पहले कहे हुए यथार्थ आत्मज्ञानके फलका अनुवादमात्र है। शारीरं केवलं कर्म इस वाक्यका इस प्रकार अर्थ मान लेनेसे वह अर्थ निर्दोष सिद्ध होता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 विधि-निषेध-गम्यं कर्म देह-स्थिति-हेतुव्यतिरिक्तम् अकुर्वत इत्य् अर्थः। शारीरं केवलं कर्म कुर्वन्नाप्नोति किल्बिषम् इत्यस्योक्तेन प्रकारेण परिग्रहे शारीरं केवलम् इति विशेषण-द्वयं निर्दोषं सिध्यतीति फलितम् आह **एवम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदु मुऩ्बु कूऱप्पट्ट सम्यक् तर्सऩबलत्तिऩ् (आत्मञाऩत् तिऩ्) अनुवादमे। अव्वाऱे(सारीरम् केवलम् कर्म) ऎऩ्ऱु इव्वाऱु अर्त्तम् सॆय्दाल् अन्द अर्त्तमाऩदु तोषमऱ्ऱदागिविडुगिऱदु।
+
+ऎल्लावऱ्ऱैयुम् तियागम् सॆय्द सन्नियासिक्कु सरीर स्तिदिक्कु कारणरूबमाऩ अऩ्ऩादिगळै ऎडुत्तुक्कॊळ्ळाददिऩाल् सरीरादि कळिऩ् स्तिदियिऩ् पॊरुट्टु यासगम् मुदलियवै सॆय्यवेण्डियदु अवसियमागिऱदु। (अयासिदम् असम्ग्लुप्तमुप्पऩ्ऩम् यत्रुच्चया) ऎऩ्ऱु मुदलिय स्मिरुदि वसऩङ्गळाल् सन्नियासियिऩुडैय सरीरस्तिदिक्कु कारणमाऩ अऩ्ऩादिगळै अडैवदऱ्काऩ वऴिगळ् अऩुमदिक्कप्पट्टिरुप्पदाल् अदै विळक्कमागक् कूऱुगिऱार्।
 
 </details>
 

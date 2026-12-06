@@ -11,19 +11,25 @@ title = "20 प्रकृतिम् पुरुषम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.20 Viddhi, know; ubhau, both; prakrtim Nature; and also the purusam, individual soul;-these two; Nature and the soul. the aspects of God-to be api, verily; anadi, without beginning. Those two that have no beginning (adi), are anadi.
+13.20 Viddhi, know; ubhau, both; prakrtim Nature; and also the purusam, individual soul;-these two; Nature and the soul. the aspects of God-to be api, verily; anadi, without beginning.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.20॥ सातवें अध्यायमें ईश्वरकी क्षेत्र और क्षेत्रज्ञरूप अपरा और परा -- दो प्रकृतियाँ बतलायी गयी हैं तथा यह भी कहा गया है कि ये दोनों प्रकृतियाँ समस्त प्राणियोंकी योनि ( कारण ) हैं। अब यह बात बतलायी जाती है कि वे क्षेत्र और क्षेत्रज्ञरूप दोनों प्रकृतियाँ सब भूतोंकी योनि किस प्रकार हैं --, प्रकृति और पुरुष जो कि ईश्वरकी प्रकृतियाँ हैं; उन दोनोंको ही तू अनादि जान। जिनका आदि न हो उनका नाम अनादि है।
+॥13.20॥ सातवें अध्यायमें ईश्वरकी क्षेत्र और क्षेत्रज्ञरूप अपरा और परा -- दो प्रकृतियाँ बतलायी गयी हैं तथा यह भी कहा गया है कि ये दोनों प्रकृतियाँ समस्त प्राणियोंकी योनि ( कारण ) हैं। अब यह बात बतलायी जाती है कि वे क्षेत्र और क्षेत्रज्ञरूप दोनों प्रकृतियाँ सब भूतोंकी योनि किस प्रकार हैं --, प्रकृति और पुरुष जो कि ईश्वरकी प्रकृतियाँ हैं; उन दोनोंको ही तू अनादि जान।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥13.19॥ प्रकृतिमित्यादि वक्ष्यमाणम् अनन्तर-पूर्व-ग्रन्थ-संबन्धीत्याशङ्क्य व्यवहितेन संबन्धार्थं व्यवहितमनुवदति -- **तत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+प्रगिरुदियुम्, पुरुषऩुम् ईस्वरऩुडैय इरु प्रक्रुदिगळ्। अव्विरु प्रक्रुदि, पुरुषर्गळुम् अनादि ऎऩ्ऱु अऱि। अवैगळुक्कु आदि इल्लाददिऩाल् अव्विरण्डुम् अनादि।
 
 </details>
 
@@ -37,13 +43,25 @@ title = "20 प्रकृतिम् पुरुषम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Since the godhood of God is eternal, therefore it is logical that even His aspects also should have eternality. For God's god-hood consists verily in having the two aspects.
+Those two that have no beginning (adi), are anadi. Since the godhood of God is eternal, therefore it is logical that even His aspects also should have eternality. For God's god-hood consists verily in having the two aspects.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+जिनका आदि न हो उनका नाम अनादि है। ईश्वरका ईश्वरत्व नित्य होनेके कारण उसकी दोनों प्रकृतियोंका भी नित्य होना उचित ही है क्योंकि इन दोनों प्रकृतियोंसे युक्त होना ही ईश्वरकी ईश्वरता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 तयोश् च प्रकृत्योर् उक्तं भूत-कारणत्वमित्याह -- **एतद् इति।** भूतानाम् इव प्रकृत्योर् अपि प्रकृत्य्-अन्तरापेक्षयानवस्थानान्न भूत-योनितेति शङ्कते -- **क्षेत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ईस्वरऩुडैय ईस्वरत्तुवम् नित्यमाऩदिऩाल् ईस्वरऩुडैय अव्विरु प्रक्रुदिगळुम् नित्यमाय् इरुत्तल् पॊरुत्तमुडैयदागुम्। इन्द इरण्डु प्रक्रुदिगळै उडैयवऩ् आदलाल् ताऩ् अऩ्ऱो ईस्वरऩुडैय ईस्वरत्तुवम्।
 
 </details>
 
@@ -63,7 +81,13 @@ Those two aspects through which God becomes the cause of creation, continuance a
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ईश्वरका ईश्वरत्व नित्य होनेके कारण उसकी दोनों प्रकृतियोंका भी नित्य होना उचित ही है क्योंकि इन दोनों प्रकृतियोंसे युक्त होना ही ईश्वरकी ईश्वरता है। जिन दोनों प्रकृतियोंद्वारा ईश्वर जगत्की उत्पत्ति स्थिति और प्रलयका कारण है; वे दोनों अनादिसिद्ध ही संसारकी कारण हैं।
+जिन दोनों प्रकृतियोंद्वारा ईश्वर जगत्की उत्पत्ति स्थिति और प्रलयका कारण है; वे दोनों अनादिसिद्ध ही संसारकी कारण हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्विरु प्रक्रुदियिऩाल् ईस्वरऩ् जगत्तिऩ् उऱ्पत्ति, स्ति ति, लयत्तिऱ्कु कारणमागिऱाऩ्। अव्विरु अनादियिऩ् इरुप्पु सम् सारत्तिऱ्कु कारणमागिऱदु।
 
 </details>
 
@@ -79,7 +103,7 @@ Those two aspects through which God becomes the cause of creation, continuance a
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Some interpret the phrase anadi in the tatpurusa \[Tatpurusa: Name of a class of compounds in which the first member determines the sense of the other members, or in which the last member is defined or alified by the first, without losing its original independence.-V.S.A.\] sense of na adi, not primeval (not cause). (According to them) thery indeed is established the causality of God. Again, if Nature and soul themselves be eternal, the mundane existence would surely be their creation, and the causality of the mundane existence would not be God's. That is wrong because, there being nothing to rule over before the emergence of Nature and soul, there will arise the contingency of God ceasing to be God!
+Some interpret the phrase anadi in the tatpurusa \[Tatpurusa: Name of a class of compounds in which the first member determines the sense of the other members, or in which the last member is defined or alified by the first, without losing its original independence.-V.S.A.\] sense of na adi, not primeval (not cause). (According to them) thery indeed is established the causality of God. Again, if Nature and soul themselves be eternal, the mundane existence would surely be their creation, and the causality of the mundane existence would not be God's.
 
 </details>
 
@@ -91,7 +115,13 @@ Some interpret the phrase anadi in the tatpurusa \[Tatpurusa: Name of a class of
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्राकृताभ्यागमादि-वारणाय बन्धस्य निदान-ज्ञानार्थमात्मनो विक्रियावत्त्वादि-दोष-निरासार्थं च प्रकृति-पुरुषयोर् अनादित्वं क्षेत्रत्वेनोक्तानां प्रकृतिंप्रति विकार-भावं च दर्शयति -- **अयम् अर्थ इति।** स च यो यत् स्वभावश्चेत्युद्दिष्टं व्याचष्टे -- **प्रकृतिम् इति।** ईश्वस्यापरा प्रकृतिर् अत्र प्रकृति-शब्देनोक्ता परा तु प्रकृतिर् जीवाख्या पुरुष-शब्देन विवक्षितेति व्याकरोति -- **ईश्वरस्येति।** तयोर् अनादित्वं व्युत्पादयति -- **नेत्यादिना।** तत्र युक्तिम् आह -- **नित्यत्वाद् ईश्वरस्येति।** ईश्वरस्योक्त-प्रकृति-द्वयवत्त्वं कथम् इत्य् आशङ्क्याह -- **प्रकृतीति।** तस्य जगज्-जन्मादौ स्वातन्त्र्यम् एवेश्वरत्वं न प्रकृतिद्वयवत्वमित्याशङ्क्याह -- **याभ्याम् इति।** प्रकृत्योर् अनादित्वं कुत्रोपयुक्तमित्याशङ्क्याह -- **ते इति।** मतान्तरम् आह -- **नेत्यादिना।** तयोर् मूल-कारणत्वाभावे कस्य तद् एष्टव्यम् इत्याशङ्क्याह -- **तेन हीति।** प्रकृत्योर् एव मूल-कारणत्वे श्रुति-स्मृति-सिद्धम् ईश्वरस्य तथात्वं न स्याद् इत्याह -- **यदीति।** प्रकृति-द्वयस्य कार्यत्व-पक्षं प्रत्याह -- **तद् असद् इति।**
+तत्राकृताभ्यागमादि-वारणाय बन्धस्य निदान-ज्ञानार्थमात्मनो विक्रियावत्त्वादि-दोष-निरासार्थं च प्रकृति-पुरुषयोर् अनादित्वं क्षेत्रत्वेनोक्तानां प्रकृतिंप्रति विकार-भावं च दर्शयति -- **अयम् अर्थ इति।** स च यो यत् स्वभावश्चेत्युद्दिष्टं व्याचष्टे -- **प्रकृतिम् इति।** ईश्वस्यापरा प्रकृतिर् अत्र प्रकृति-शब्देनोक्ता परा तु प्रकृतिर् जीवाख्या पुरुष-शब्देन विवक्षितेति व्याकरोति -- **ईश्वरस्येति।** तयोर् अनादित्वं व्युत्पादयति -- **नेत्यादिना।** तत्र युक्तिम् आह -- **नित्यत्वाद् ईश्वरस्येति।** ईश्वरस्योक्त-प्रकृति-द्वयवत्त्वं कथम् इत्य् आशङ्क्याह -- **प्रकृतीति।** तस्य जगज्-जन्मादौ स्वातन्त्र्यम् एवेश्वरत्वं न प्रकृतिद्वयवत्वमित्याशङ्क्याह -- **याभ्याम् इति।** प्रकृत्योर् अनादित्वं कुत्रोपयुक्तमित्याशङ्क्याह -- **ते इति।** मतान्तरम् आह -- **नेत्यादिना।** तयोर् मूल-कारणत्वाभावे कस्य तद् एष्टव्यम् इत्याशङ्क्याह -- **तेन हीति।** प्रकृत्योर् एव मूल-कारणत्वे श्रुति-स्मृति-सिद्धम् ईश्वरस्य तथात्वं न स्याद् इत्याह -- **यदीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आदि इल्लै ऎऩ्बदु अनादि ऎऩ्ऱु तत्पुरुष समासत्ताल् सिलर् वर्णिक्किऱार्गळ्। अदऩाल् अल्लवा ईस्वरऩुक्कु कारणत्तुवम् सित्तिक्किऱदु। प्रक्रुदि, पुरुषऩ् इवर्गळै नित्यम् ऎऩक्कॊण्डाल् संसारमाऩदु अवैगळाल् एऱ्पट्टदु ऎऩ आगुम्। ईस्वरऩ् जगत्तिऱ्कु कर्त्ता ऎऩ्बदु सित्तिक्कादु।
 
 </details>
 
@@ -105,13 +135,29 @@ Some interpret the phrase anadi in the tatpurusa \[Tatpurusa: Name of a class of
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And if the mundane state be uncaused \[Uncaused, i.e. not caused by Nature and soul, but by God independently of those two aspects.\] there arises the contingency of the absence of Liberation, \[If God were. Himself the sole cause of mundane existence, independently of His two aspects, then it would be endless because there would be nothing to prevent liberated souls from being put under bondage again.\] the scriptures becoming useless, and the absence of bondage and freedom. On the other hand, all these become justifiable if God and the two aspects be eternal.
+That is wrong because, there being nothing to rule over before the emergence of Nature and soul, there will arise the contingency of God ceasing to be God! And if the mundane state be uncaused \[Uncaused, i.e. not caused by Nature and soul, but by God independently of those two aspects.\] there arises the contingency of the absence of Liberation, \[If God were. Himself the sole cause of mundane existence, independently of His two aspects, then it would be endless because there would be nothing to prevent liberated souls from being put under bondage again.\] the scriptures becoming useless, and the absence of bondage and freedom.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 तथा संसारको बिना निमित्तके उत्पन्न हुआ माननेसे उसके अन्तके अभावका प्रसङ्ग; शास्त्रकी व्यर्थताका प्रसङ्ग और बन्धमोक्षके अभावका प्रसङ्ग प्राप्त होता है; ( इसलिये भी उपर्युक्त अर्थ ठीक नहीं है। ) परंतु ईश्वरकी इन दोनों प्रकृतियोंको नित्य मान लेनेसे यह सब व्यवस्था ठीक हो जाती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रकृति-द्वयस्य कार्यत्व-पक्षं प्रत्याह -- **तद् असद् इति।** किञ्च प्रकृति-द्वयम् अनपेक्ष्येश्वरस्य संसार-हेतुत्वे स्वातन्त्र्यान् मुक्तानाम् अपि ततः  
+  
+संसाराप् तेरनिषेधान् मोक्ष-शास्त्राप्रामाण्यान्न तस्यैव संसार-हेतुतेत्याह -- **संसारस्येति।** निर्निमित्तत्वं प्रकृति-द्वयापेक्षाम् ऋते परस्यैव निमित्तत्वम् इति यावत्। किञ्च कार्यत्वे प्रकृत्योस् तद् उदयात् पूर्वं बन्धाभावे तद् विश्लेषात्मनो मोक्षस्याभावात् कदाचिद् उभयाभावे पुनस् तदप्रसङ्गान्न प्रकृति-द्वयस्य कार्यतेत्याह -- **बन्धेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु कूऱुवदु सरियल्ल। एऩ् ऎऩिल् प्रक्रुदि, पुरुषऩ्, उत्पत्तिक्कु मुऩ् ईस्वरऩुक्कु ईस्वरत्तुवम् इल्लाददाल् ईस् वरत्तऩ्मै अऱ्ऱदागिविडुम् तोषम् एऱ्पडुम्।
+
+अव्वाऱाऩाल् संसारत्तिऱ्कु निमित्तम् इल्लाददिऩाल् मोक्षम् इल्लै ऎऩ्ऱागिविडुम्। आदलाल् पन्दमोक्षम् इल्लाददिऩाल् सास्तिरम् वीण् ऎऩ्ऱु आगिविडुम्।
 
 </details>
 
@@ -128,21 +174,29 @@ And if the mundane state be uncaused \[Uncaused, i.e. not caused by Nature and s
 
 <details><summary>गम्भीरानन्दः</summary>
 
-How; Viddhi, know; the vikaran, modifications that will be spoken of-the intellect etc., the body and the organs; ca eva, as also; gunan, the alities (sattva etc.)-manifest in the form of the mental states of happiness, sorrow and attachment; as prakriti-sambhavan, born of Nature. Nature, Maya, is the power of God, which is the cause of the modifications and which consists of the three alities.
+On the other hand, all these become justifiable if God and the two aspects be eternal. How; Viddhi, know; the vikaran, modifications that will be spoken of-the intellect etc., the body and the organs; ca eva, as also; gunan, the alities (sattva etc.)-manifest in the form of the mental states of happiness, sorrow and attachment; as prakriti-sambhavan, born of Nature. Nature, Maya, is the power of God, which is the cause of the modifications and which consists of the three alities. Those modifications and alities, which have that Nature as their source,-know those modifications and alities as 'born of Nature', as transformations of Nature.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-कैसे ( सो कहते हैं -- ) विकारोंको और गुणोंको तू प्रकृतिसे उत्पन्न जान अर्थात् बुद्धिसे लेकर शरीर और इन्द्रियोंतक अगले श्लोकमें बतलाये हुए विकारोंको तथा सुखदुःख और मोह आदि वृत्तियोंके रूपमें परिणत हुए तीनों गुणोंको तू प्रकृतिसे उत्पन्न हुए जान। अभिप्राय यह है कि विकारोंकी कारणरूपा जो ईश्वरकी त्रिगुणमयी माया शक्ति है; उसका नाम प्रकृति है।
+कैसे ( सो कहते हैं -- ) विकारोंको और गुणोंको तू प्रकृतिसे उत्पन्न जान अर्थात् बुद्धिसे लेकर शरीर और इन्द्रियोंतक अगले श्लोकमें बतलाये हुए विकारोंको तथा सुखदुःख और मोह आदि वृत्तियोंके रूपमें परिणत हुए तीनों गुणोंको तू प्रकृतिसे उत्पन्न हुए जान। अभिप्राय यह है कि विकारोंकी कारणरूपा जो ईश्वरकी त्रिगुणमयी माया शक्ति है; उसका नाम प्रकृति है। वह जिन विकारों और गुणोंको उत्पन्न करनेवाली है; उन विकारों और गुणोंको तू प्रकृतिजनित -- प्रकृतिके ही परिणाम समझ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-किञ्च प्रकृति-द्वयम् अनपेक्ष्येश्वरस्य संसार-हेतुत्वे स्वातन्त्र्यान् मुक्तानाम् अपि ततः  
-  
-संसाराप् तेरनिषेधान् मोक्ष-शास्त्राप्रामाण्यान्न तस्यैव संसार-हेतुतेत्याह -- **संसारस्येति।** निर्निमित्तत्वं प्रकृति-द्वयापेक्षाम् ऋते परस्यैव निमित्तत्वम् इति यावत्। किञ्च कार्यत्वे प्रकृत्योस् तद् उदयात् पूर्वं बन्धाभावे तद् विश्लेषात्मनो मोक्षस्याभावात् कदाचिद् उभयाभावे पुनस् तदप्रसङ्गान्न प्रकृति-द्वयस्य कार्यतेत्याह -- **बन्धेति।** प्रकृत्योर् मूल-कारणत्वे नानुपपत्तिर् इत्याह -- **नित्यत्व इति।** स्व-पक्षे दोषाभावं प्रश्न-पूर्वकं प्रपञ्चयति -- **कथम् इत्य्-आदिना।** संभवः सत्ता-प्रापको हेतुः प्रकृतेरनादित्वे विकाराणां गुणानां च तत्-कार्यत्वाद् आत्मनो निर्विकारत्वं निर्गुणत्वं च सिध्यतीति भावः।
+प्रकृत्योर् मूल-कारणत्वे नानुपपत्तिर् इत्याह -- **नित्यत्व इति।** स्व-पक्षे दोषाभावं प्रश्न-पूर्वकं प्रपञ्चयति -- **कथम् इत्य्-आदिना।** संभवः सत्ता-प्रापको हेतुः प्रकृतेरनादित्वे विकाराणां गुणानां च तत्-कार्यत्वाद् आत्मनो निर्विकारत्वं निर्गुणत्वं च सिध्यतीति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु
+
+इऩि कूऱप्पोगिऱबुत्ति मुदलिय तेहेन्दिरिय विगारङ्गळागिय अन्द कुणङ्गळै सुग, तुक्क, मोह, विरुत्तिगळाग परिणामम् अडैन्दवैगळ् प्रक्रुदियिऩाल् उण्डाऩवै ऎऩ्ऱु अऱि।
+
+विगारङ्गळिऩ् कारणरूबमाऩ ऎन्द त्रिगुणात्मग माया सक्ति इरुक्किऱदो अदऩुडैय पॆयर् प्रक्रुदि। ऎन्द विगारङ्गळुम्, कुणङ्गळुम् उण्डागिऩ्ऱऩवो अन्द विगारङ्गळुम्, कुणङ्गळुम् प्रक्रुदियिऩाल् उण्डाऩवै। प्रक्रुदियिऩ् परि णामम् ऎऩ्ऱु अऱि।
 
 </details>
 
@@ -155,13 +209,13 @@ How; Viddhi, know; the vikaran, modifications that will be spoken of-the intelle
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Those modifications and alities, which have that Nature as their source,-know those modifications and alities as 'born of Nature', as transformations of Nature. Which again, are those modifications and alities born of Nature;
+Which again, are those modifications and alities born of Nature;
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-वह जिन विकारों और गुणोंको उत्पन्न करनेवाली है; उन विकारों और गुणोंको तू प्रकृतिजनित -- प्रकृतिके ही परिणाम समझ।
+पिरक्रुदियिऩाल् उण्डाऩ अन्द विगारङ्गळुम्, कुणङ्गळुम् ऎवै?
 
 </details>
 

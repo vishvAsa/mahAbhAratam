@@ -27,6 +27,12 @@ title = "22 एतैर्विमुक्तः कौन्तेय"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे कौन्देय! ऎन्द कामम् मुदलिय तुक्कम् मऱ्ऱुम् मोहरूबमाऩदु इरुळ्मयमाऩ नरगत्तिऱ्कु वायिलाग इरुक्किऱदो इन्द मूऩ्ऱु तीयगुणङ्गळै विट्ट मऩिदऩ् सादऩै सॆय् किऩ्ऱाऩ्। ऎन्द सादऩत्तैच् चॆय्गिऱाऩ्? आत्माविऱ्कु नऩ्मै यैच् चॆय्युम् सादऩत्तैच् चॆय्गिऱाऩ्। मुऩ्बु ऎन्द कामादिवसत्ताल् ऎन्द नल्ल सादऩत्तैच् चॆय्यविल्लैयो, अदै नासम् सॆय्वदिऩ् पॊरुट्टु नल्ल सादऩत्तैक् कडैप्पिडिक्किऩ्ऱाऩ्। अदऩाल् मेलाऩ मोक्षत्तै अडैगिऩ्ऱाऩ्।
+
+</details>
+
 </details>
 
   
@@ -37,7 +43,7 @@ title = "22 एतैर्विमुक्तः कौन्तेय"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Tatah, thery, as a result of that striving; yati, he attains; the param, suprme; gatim, Goal, i.e. Liberation, as well. \[Not only does he attain Liberation by renouncing the demoniacal alities, but he also secures happiness in this world.\] The scripture is instrumental in this complete renunciation of the demoniacal alities and striving for what is good.
+Tatah, thery, as a result of that striving; yati, he attains; the param, suprme; gatim, Goal, i.e. Liberation, as well.
 
 </details>
 
@@ -57,7 +63,19 @@ Tatah, thery, as a result of that striving; yati, he attains; the param, suprme;
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Both can be undertaken on the authority of the scriptures, not otherwise.
+\[Not only does he attain Liberation by renouncing the demoniacal alities, but he also secures happiness in this world.\] The scripture is instrumental in this complete renunciation of the demoniacal alities and striving for what is good. Both can be undertaken on the authority of the scriptures, not otherwise.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्या साधन करता है आत्मकल्याणका साधन; पहले जिन कामादिके वशमें होनेसे नहीं करता था; अब उनका नाश हो जानेसे करता है; और उस साधनसे ( वह ) परमगतिको; अर्थात् मोक्षको भी प्राप्त कर लेता है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द ऎल्ला असुर सम्बत्तुक्कळै विडुवदऱ्कुम्, मोक्ष मार्क्कत्तैक् कडैप्पिडिप्पदऱ्कुम् सास्तिरम् कारणमागुम्, सास्तिर प्रमाणत्ताल् मात्तिरमे इव्विरण्डैयुम् सॆय्यमुडि युम्। सास्तिरत्तैत् तविर वेऱु पिरमाणम् ऒऩ्ऱुमिल्लै-
 
 </details>
 
@@ -71,12 +89,6 @@ Both can be undertaken on the authority of the scriptures, not otherwise.
 <details><summary>गम्भीरानन्दः</summary>
 
 Hence,
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-क्या साधन करता है आत्मकल्याणका साधन; पहले जिन कामादिके वशमें होनेसे नहीं करता था; अब उनका नाश हो जानेसे करता है; और उस साधनसे ( वह ) परमगतिको; अर्थात् मोक्षको भी प्राप्त कर लेता है।
 
 </details>
 

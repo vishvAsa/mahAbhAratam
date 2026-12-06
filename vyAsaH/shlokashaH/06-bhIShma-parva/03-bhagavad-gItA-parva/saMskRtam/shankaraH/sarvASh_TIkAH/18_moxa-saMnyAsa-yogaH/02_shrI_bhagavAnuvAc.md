@@ -11,19 +11,25 @@ title = "02 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.2 Some kavayah, learned ones; viduh, know; sannyasam, sannyasa, the meaning of the word sannyasa, the non-performance of what comes as a duty; to be the nyasam, giving up; karmanam, of actions; kamyanam, done with a desire for reward, e.g.
+18.2 Some kavayah, learned ones; viduh, know; sannyasam, sannyasa, the meaning of the word sannyasa, the non-performance of what comes as a duty; to be the nyasam, giving up; karmanam, of actions; kamyanam, done with a desire for reward, e.g. Horse-sacrifice etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.2॥
+॥18.2॥ पहले अध्यायोंमें जिनका जगहजगह निर्देश किया गया है; वे संन्यास और त्याग -- दोनों शब्द स्पष्टार्थयुक्त नहीं हैं; इसलिये ( उनका स्पष्ट अर्थ जाननेकी इच्छासे ) पूछनेवाले अर्जुनको उनका निर्णय सुनानेके लिये श्रीभगवान् बोले --, कितने ही बुद्धिमान -- पण्डित लोग; अश्वमेधादि सकाम कर्मोंके त्यागको संन्यास समझते हैं अर्थात् कर्तव्यरूपसे प्राप्त ( शास्त्रविहित ) सकाम कर्मोंके न करनेको संन्यास शब्दका अर्थ समझते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.2॥ ननु पूर्वेष्व् अध्यायेषु तत्र तत्र संन्यास-त्यागयोर् उक्तत्वात्किमिति पुनस्तौ पृच्छ्येते ज्ञाते तदयोगात्तत्राह -- **तत्र तत्रेति।** न निर्लुण्ठितार्थौ न निकृष्टार्थौ न विविक्तार्थावित्यर्थः। बुभुत्सया प्रश्नस्य प्रवृत्तत्वात् प्रष्टुर् अभिप्रायं प्रश्नेन प्रतिपद्य भगवानुत्तरमुक्तवानित्याह -- **अत इति।** पक्ष-द्वयोपन्यासेन संन्यास-त्याग-शब्दयोर् अर्थ-भेदं कथयति -- **काम्यानाम् इति।**
+॥18.2॥ ननु पूर्वेष्व् अध्यायेषु तत्र तत्र संन्यास-त्यागयोर् उक्तत्वात्किमिति पुनस्तौ पृच्छ्येते ज्ञाते तदयोगात्तत्राह -- **तत्र तत्रेति।** न निर्लुण्ठितार्थौ न निकृष्टार्थौ न विविक्तार्थावित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सिल पण्डिदर्गळ् (सास्तिरत्ताल् विदिक्कप्पट्ट) अऩुष्ट्टाऩम् सॆय्यवेण्डिय अच्वमेदम् मुदलिय कामिय कर्मङ्गळै अऩुष्ट्टिक्कामल् इरुप्पदे सन्नियासम् ऎऩ्ऱबदत्तिऩ् अर्त्तम् ऎऩ्ऱु अऱिगिऱार्गळ्।
 
 </details>
 
@@ -39,7 +45,25 @@ title = "02 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Horse-sacrifice etc. Sarva-karma-phala-tyagah, abandonment of the results of all actions, means the giving up of the results accruing to oneself from all actions- the daily obligatory and the occasional (nitya and naimittika) that are performed. Vicaksanah, the adepts, the learned ones; prahuh, call, speak of that; as tyagam, tyaga, as the meaning of the word tyaga.
+Sarva-karma-phala-tyagah, abandonment of the results of all actions, means the giving up of the results accruing to oneself from all actions- the daily obligatory and the occasional (nitya and naimittika) that are performed. Vicaksanah, the adepts, the learned ones; prahuh, call, speak of that; as tyagam, tyaga, as the meaning of the word tyaga.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कुछ विचक्षण पण्डितजन अनुष्ठान किये जानेवाले नित्यनैमित्तिक सम्पूर्ण कर्मोंके; अपनेसे सम्बन्ध रखनेवाले फलका परित्याग करनारूप जो सर्वकर्मफलत्याग है; उसे ही त्याग कहते हैं; अर्थात् त्याग शब्दका वे ऐसा अभिप्राय बतलाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+बुभुत्सया प्रश्नस्य प्रवृत्तत्वात् प्रष्टुर् अभिप्रायं प्रश्नेन प्रतिपद्य भगवानुत्तरमुक्तवानित्याह -- **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अऩुष्टिक्कप्पडुगिऩ्ऱ नित्यनैमित्तिग कर्मङ्गळॆल् ला वऱ्ऱिऩुडैय (पलऩुम् सॆय्बवऩैत् तॊडरुमादलाल् अव्वाऱु) तऩ्ऩैत् तॊडर्न्दु वरुम् पलऩै परित्यागम् सॆय्वदु सर्व कर्म पलत्तियागमॆऩप्पडुगिऱदु। अदवदु विट्टुविडुदलै त्यागमॆऩ्ऩुम् सप्तदत्तिऩ् पॊरुळाग ञाऩिगळ् कूऱुगिऱार्गळ्।
 
 </details>
 
@@ -59,13 +83,19 @@ Even if 'the giving up of actions for desired results' or 'the abandonment of re
 
 <details><summary>हरिकृष्णदासः</summary>
 
-पहले अध्यायोंमें जिनका जगहजगह निर्देश किया गया है; वे संन्यास और त्याग -- दोनों शब्द स्पष्टार्थयुक्त नहीं हैं; इसलिये ( उनका स्पष्ट अर्थ जाननेकी इच्छासे ) पूछनेवाले अर्जुनको उनका निर्णय सुनानेके लिये श्रीभगवान् बोले --, कितने ही बुद्धिमान -- पण्डित लोग; अश्वमेधादि सकाम कर्मोंके त्यागको संन्यास समझते हैं अर्थात् कर्तव्यरूपसे प्राप्त ( शास्त्रविहित ) सकाम कर्मोंके न करनेको संन्यास शब्दका अर्थ समझते हैं। कुछ विचक्षण पण्डितजन अनुष्ठान किये जानेवाले नित्यनैमित्तिक सम्पूर्ण कर्मोंके; अपनेसे सम्बन्ध रखनेवाले फलका परित्याग करनारूप जो सर्वकर्मफलत्याग है; उसे ही त्याग कहते हैं; अर्थात् त्याग शब्दका वे ऐसा अभिप्राय बतलाते हैं। कहनेका अभिप्राय; चाहे काम्य कर्मोंका ( स्वरूपसे ) त्याग करना हो और चाहे समस्त कर्मोंका फल छोड़ना ही हो; सभी प्रकारसे संन्यास और त्याग इन दोनों शब्दोंका अर्थ तो; एकमात्र त्याग ही है।
+कहनेका अभिप्राय; चाहे काम्य कर्मोंका ( स्वरूपसे ) त्याग करना हो और चाहे समस्त कर्मोंका फल छोड़ना ही हो; सभी प्रकारसे संन्यास और त्याग इन दोनों शब्दोंका अर्थ तो; एकमात्र त्याग ही है। ये दोनों शब्द घड़ा और वस्त्र आदि शब्दोंकी भाँति भिन्न जातीय अर्थके बोधक नहीं हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत् किम् इदानीं संन्यास-त्याग-शब्दयोर् आत्यन्तिकं भिन्नार्थत्वं तथा प्रसिद्धि-विरोधः स्याद् इत्याशङ्क्यावान्तर-भेदे ऽपि नात्यन्तिकभेदोऽस्तीत्याह -- **यदीति।**
+पक्ष-द्वयोपन्यासेन संन्यास-त्याग-शब्दयोर् अर्थ-भेदं कथयति -- **काम्यानाम् इति।** तत् किम् इदानीं संन्यास-त्याग-शब्दयोर् आत्यन्तिकं भिन्नार्थत्वं तथा प्रसिद्धि-विरोधः स्याद् इत्याशङ्क्यावान्तर-भेदे ऽपि नात्यन्तिकभेदोऽस्तीत्याह -- **यदीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कामिय कर्म परित्यागत्तिऩ् अर्त्तमो, पलबरित्यागत्तिऩ् अर्त्तमो कूऱवेण्डिय इडत्तिल् सन्नियासम्, तियागम् इरण् डिऩ् अर्त्तमुम् ऎप्पॊऴुदुम् तियागम् ऎऩ्ऱऒरे अर्त्तमागुम्। कुडम्, वस्तिरम् ऎऩ्बदु पोल् वॆव्वेऱु जादियिऩ् अर्त् तत्तै विळक्कुवदल्ल।
 
 </details>
 
@@ -81,19 +111,25 @@ Even if 'the giving up of actions for desired results' or 'the abandonment of re
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: Well, is it not that they say the daily obligatory (nitya) and the occasional (naimittika) rites and duties have no results at all; How is the giving up of their results spoken of-like the abandoning of a son of a barren woman;! Reply: This defect does not desire.
+Objection: Well, is it not that they say the daily obligatory (nitya) and the occasional (naimittika) rites and duties have no results at all; How is the giving up of their results spoken of-like the abandoning of a son of a barren woman;! Reply: This defect does not desire. It is the intention of the Lord that the nitya-karmas (daily obligatory duties) also have results; for the Lord will say, 'The threefold results of actions-the undesirable, the desirable and the mixed-accrue after death to those who do not resort to tyaga', and also, 'but never to those who resort to sannyasa (monks)' (12).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ये दोनों शब्द घड़ा और वस्त्र आदि शब्दोंकी भाँति भिन्न जातीय अर्थके बोधक नहीं हैं। पू₀ -- जब ऐसा कहा जाता है; कि नित्य और नैमित्तिक कर्मोंका तो फल ही नहीं होता; फिर यहां वन्ध्याके पुत्रत्यागकी भाँति; उनके फलका त्याग करनेके लिये कैसे कहा जाता है उ₀ -- नित्यकर्मोंका भी फल होता है -- यह बात भगवान्को इष्ट है; इसलिये यह दोष नहीं है।
+पू₀ -- जब ऐसा कहा जाता है; कि नित्य और नैमित्तिक कर्मोंका तो फल ही नहीं होता; फिर यहां वन्ध्याके पुत्रत्यागकी भाँति; उनके फलका त्याग करनेके लिये कैसे कहा जाता है उ₀ -- नित्यकर्मोंका भी फल होता है -- यह बात भगवान्को इष्ट है; इसलिये यह दोष नहीं है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-पुत्राभावाद् वन्ध्यायास् तत्-त्यागा-योगवन्नित्य-नैमित्तिक-कर्मणामफलानां फलत्यागानुपपत्तेर् उक्तस् त्याग-शब्दार्थो न सिद्ध्यतीति शङ्कते -- **नन्व् इति।** नित्य-नैमित्तिक-कर्म-फलस्य वन्ध्या-पुत्र-सादृश्याभावात् तत्-त्याग-संभवाद् उक्तस् त्याग-शब्दार्थः संभवतीति समाधत्ते -- **नैष दोष इति।** भगवता तेषां फलवत्त्वमिष्टमित्यत्र वाक्य-शेषम् अनुकूलयति -- **वक्ष्यतीति।**
+पुत्राभावाद् वन्ध्यायास् तत्-त्यागा-योगवन्नित्य-नैमित्तिक-कर्मणामफलानां फलत्यागानुपपत्तेर् उक्तस् त्याग-शब्दार्थो न सिद्ध्यतीति शङ्कते -- **नन्व् इति।** नित्य-नैमित्तिक-कर्म-फलस्य वन्ध्या-पुत्र-सादृश्याभावात् तत्-त्याग-संभवाद् उक्तस् त्याग-शब्दार्थः संभवतीति समाधत्ते -- **नैष दोष इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नित्तिय नैमित्तिय कर्मङ्गळुक्कु पलऩे इल्लै। अव्वाऱु इरुक्कुम्बॊऴुदु ऎव्वाऱु पलत्तियागत्तैक् कूऱ लाम्? वन्दिया पुत्तिरऩैत् त्यागम् सॆय्वदु पोल् (अल्लवा इरुक्किऱदु)
 
 </details>
 
@@ -107,7 +143,7 @@ Objection: Well, is it not that they say the daily obligatory (nitya) and the oc
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It is the intention of the Lord that the nitya-karmas (daily obligatory duties) also have results; for the Lord will say, 'The threefold results of actions-the undesirable, the desirable and the mixed-accrue after death to those who do not resort to tyaga', and also, 'but never to those who resort to sannyasa (monks)' (12). Indeed, by showing that, it is only in the case of sannyasins (monks) alone that there is no connection with the results of actions, the Lord asserts in, '…accrue after death to those who do not resort to tyaga (renunciation)' (abid.), that the result of daily obligatory (nitya) duties accrue to those who are not sannyasins (monks).
+Indeed, by showing that, it is only in the case of sannyasins (monks) alone that there is no connection with the results of actions, the Lord asserts in, '…accrue after death to those who do not resort to tyaga (renunciation)' (abid.), that the result of daily obligatory (nitya) duties accrue to those who are not sannyasins (monks).
 
 </details>
 
@@ -119,7 +155,13 @@ It is the intention of the Lord that the nitya-karmas (daily obligatory duties) 
 
 <details><summary>आनन्दगिरिः</summary>
 
-तर्हि संन्यासिनाम् असंन्यासिनां च नित्याद्य्-अनुष्ठायिनाम् अविशेषेण तत्फलं स्याद् इति चेन्नैवेत्याह -- **नत्विति।** वक्ष्यतीत्यनुकर्षणं च कारार्थः। प्रसक्तस्य वचसो ऽर्थं प्रकृतोपयोगित्वेन संगृह्य स्मारयति -- **संन्यासिनाम् इति।**
+भगवता तेषां फलवत्त्वमिष्टमित्यत्र वाक्य-शेषम् अनुकूलयति -- **वक्ष्यतीति।** तर्हि संन्यासिनाम् असंन्यासिनां च नित्याद्य्-अनुष्ठायिनाम् अविशेषेण तत्फलं स्याद् इति चेन्नैवेत्याह -- **नत्विति।** वक्ष्यतीत्यनुकर्षणं च कारार्थः। प्रसक्तस्य वचसो ऽर्थं प्रकृतोपयोगित्वेन संगृह्य स्मारयति -- **संन्यासिनाम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द तोषम् पॊरुन्दादु। नित्य कर्मङ्गळुक्कु पलऩ् एऱ्पडुगिऱदु ऎऩ्बदिल् पगवाऩुक्कु इष्टमाऩदिऩाल्, इऩिबगवाऩ् कूऱप्पोगिऱार्।अनिष्ट्टम् ऎऩ्ऱुम् नदु सन्निया सिऩाम् ऎऩ्ऱुम्। सन्नियासिगळुक्कु कर्मबलत्तिल् सम्बन्दम् इल्लाददैयुम् सन्नियासि अल्लादवर्गळुक्कु नित्य कर्मत्तिऩाल् पलत्तिऩ् अडैवैयुम् पवत्यत्यागिऩाम् प्रेत्य ऎऩ्ऱु इऩि काण्बिक्कप्पोगिऱार्।
 
 </details>
 

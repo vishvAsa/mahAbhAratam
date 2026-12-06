@@ -24,7 +24,13 @@ title = "21 बाह्यस्पर्शेष्वसक्तात्�
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.21॥ शब्दादि-विषय-प्रीति-प्रतिबन्धान्न कस्यचिद् अपि ब्रह्मणि स्थितिः सिध्येदित्याशङ्क्याह **किंचेति।** न केवलं पूर्वोक्त-रीत्या ब्रह्मणि स्थितो हर्ष-विषाद-रहितः किंतु विद्यान्तरेणापीत्यर्थः। यावद्यावद् विषयेषु राग-रूपम् आवरणं निवर्तते तावत्तावद् आत्म-स्वरूप-सुखम् अभिव्यक्तं भवतीत्याह **बाह्ये।** न केवलम् असक्तात्मा शम-वशाद् एव सुखं विन्दति किंतु ब्रह्म-समाधिना समाहितान्तःकरणः सुखम् अनन्तं प्राप्नोतीत्याह **स ब्रह्मेति।** तत्र पूर्वार्धं व्याचष्टे **बाह्याश् चेति।**
+॥5.21॥ शब्दादि-विषय-प्रीति-प्रतिबन्धान्न कस्यचिद् अपि ब्रह्मणि स्थितिः सिध्येदित्याशङ्क्याह **किंचेति।** न केवलं पूर्वोक्त-रीत्या ब्रह्मणि स्थितो हर्ष-विषाद-रहितः किंतु विद्यान्तरेणापीत्यर्थः। यावद्यावद् विषयेषु राग-रूपम् आवरणं निवर्तते तावत्तावद् आत्म-स्वरूप-सुखम् अभिव्यक्तं भवतीत्याह **बाह्ये।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्दिरियङ्गळिऩ् वऴियाग स्पर्सम् (ञाऩम्) एऱ्पडुगिऱदो अदु स्पर्सम् ऎऩप्पडुम् वियुत्पत्तियिऩाल् सप्तादि वॆळि विषयङ्गळ् स्पर्सम् ऎऩप्पडुम्। अन्द वॆळि विषयङ्गळिल् पऱ्ऱिल्लाद अन्दक्करणम् ऎवऩुक्कु उळ्ळदो अवऩ् असक्तात्मा (पऱ्ऱऱ्ऱ आत्मा) अन्द असक्तात्मा विषयङ्गळिल् आसै अऱ्ऱु आत्मावागिय तऩ्ऩिडत्तिल् सुगत्तै अडैगिऱाऩ्।
 
 </details>
 
@@ -40,13 +46,25 @@ title = "21 बाह्यस्पर्शेष्वसक्तात्�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Brahma-yoga-yukta-atma, with his heart absorbed in meditation on Brahman-meditation (yoga) on Brahman is brahma-yoga; one whose internal organ (atma) is absorbed in (yukta), engaged in, that meditation on Brahman is brahma-yoga-yukta-atma; he asnute, acires; aksayam, undecaying; sukham, Bliss. So, he who cherishes undecaying happiness in the Self should withdraw the organs from the momentary happiness in external objects. This is the meaning.
+Brahma-yoga-yukta-atma, with his heart absorbed in meditation on Brahman-meditation (yoga) on Brahman is brahma-yoga; one whose internal organ (atma) is absorbed in (yukta), engaged in, that meditation on Brahman is brahma-yoga-yukta-atma; he asnute, acires; aksayam, undecaying; sukham, Bliss.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 तथा वह ब्रह्मयोगयुक्तात्मा ब्रह्ममें जो समाधि है उसका नाम ब्रह्मयोग है उस ब्रह्मयोगसे जिसका अन्तःकरण युक्त है अच्छी प्रकार उसमें समाहित है लगा हुआ है ऐसा पुरुष अक्षय सुखको अनुभव करता है प्राप्त होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न केवलम् असक्तात्मा शम-वशाद् एव सुखं विन्दति किंतु ब्रह्म-समाधिना समाहितान्तःकरणः सुखम् अनन्तं प्राप्नोतीत्याह **स ब्रह्मेति।** तत्र पूर्वार्धं व्याचष्टे **बाह्याश् चेति।** समाधानाधीन-सम्यग्-ज्ञान-द्वारा निरतिशय-सुख-प्राप्तिमुत्तरार्धव्याख्यानेन कथयति **ब्रह्मणीत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरह्म्मत्तिल् ऎवऩुक्कु समादियो अवऩ् पिरह्मयोगी। अन्द पिरह्मयोगत्तुडऩ् कूडि अन्दक्करणमाऩदु अदिलेये नऩ्ऱाग समादाऩम् अडैन्द अन्द पिरह्मयोग युक्तात्मा अऴिवऱ्ऱ सुगत्तै अडैगिऱाऩ्।
 
 </details>
 
@@ -60,7 +78,7 @@ Brahma-yoga-yukta-atma, with his heart absorbed in meditation on Brahman-meditat
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For this reason also one should withdraw:
+So, he who cherishes undecaying happiness in the Self should withdraw the organs from the momentary happiness in external objects. This is the meaning. For this reason also one should withdraw:
 
 </details>
 
@@ -72,8 +90,16 @@ For this reason also one should withdraw:
 
 <details><summary>आनन्दगिरिः</summary>
 
-समाधानाधीन-सम्यग्-ज्ञान-द्वारा निरतिशय-सुख-प्राप्तिमुत्तरार्धव्याख्यानेन कथयति **ब्रह्मणीत्यादिना।** शब्दादि-विषय–विमुखस्यानन्त-सुखाप्ति-संभवात्  
+शब्दादि-विषय–विमुखस्यानन्त-सुखाप्ति-संभवात्  
 तद् अर्थिना प्रयत्नेन विषय-वैमुख्यं कर्तव्यम् इति शिष्य-शिक्षार्थम् आह **तस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् अक्षयसुगत्तिल् प्रीदि उडैयवर्गळ् क्षणिग विषयङ्गळिलिरुन्दु इन्दिरियङ्गळैक् कट्टुप्पडुत्तवेण्डुम् ऎऩ्बदु पॊरुळ्।
+
+आगैयाल् (इन्दिरिय विषयङ्गळिलिरुन्दु) निविर्त्ति आगवेण्डुम् (विडुबड वेण्डुम्)
 
 </details>
 

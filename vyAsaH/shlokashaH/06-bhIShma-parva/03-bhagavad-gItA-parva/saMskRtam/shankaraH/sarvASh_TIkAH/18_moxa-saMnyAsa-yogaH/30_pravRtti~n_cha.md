@@ -11,19 +11,27 @@ title = "30 प्रवृत्तिञ् च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.30 O Partha, sa, that; buddhih, intellect; is sattviki, born of sattva; ya, which; vetti, understands; pravrttim, action, the path of rites and duties, which is the cause of bondage; and nivrttim, withdrawal, the path of renunciation, which is the cause of Liberation-since action and withdrawal are mentioned in the same sentence along with bondage and freedom, therefore they mean 'the path of rites and duties and of renunciation'-; karya-akarye, duty and what is not duty, i.e. what is enjoined or prohibited, \[Ast. adds laukike vaidike va (ordinary or Vedic injunctions and prohibitions) after vihita-pratisiddhe; and it adds sastrabuddheh before kartavya-akartavye-what ougth to be done or ought not to be done by one who relies on the scriptures.-Tr.\] what ought to be done or ought not to be done, action and inaction.
+18.30 O Partha, sa, that; buddhih, intellect; is sattviki, born of sattva; ya, which; vetti, understands; pravrttim, action, the path of rites and duties, which is the cause of bondage; and nivrttim, withdrawal, the path of renunciation, which is the cause of Liberation-since action and withdrawal are mentioned in the same sentence along with bondage and freedom, therefore they mean 'the path of rites and duties and of renunciation'-; karya-akarye, duty and what is not duty, i.e. what is enjoined or prohibited, \[Ast. adds laukike vaidike va (ordinary or Vedic injunctions and prohibitions) after vihita-pratisiddhe; and it adds sastrabuddheh before kartavya-akartavye-what ougth to be done or ought not to be done by one who relies on the scriptures.-Tr.\] what ought to be done or ought not to be done, action and inaction. With regard to what; With regard to action leading to seen or unseen, results, undertaken according to place, time, etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.30॥ जो बुद्धि; प्रवृत्तिको -- बन्धनके हेतुरूप कर्ममार्गको और निवृत्तिको -- मोक्षके हेतुरूप संन्यासमार्गको जानती है। बन्ध और मोक्षके साथ प्रवृत्ति और निवृत्तिकी समानवाक्यता है; इससे यह निश्चय होता है कि प्रवृत्ति और निवृत्तिका अर्थ कर्म मार्ग और संन्यासमार्ग ही है।
+॥18.30॥ जो बुद्धि; प्रवृत्तिको -- बन्धनके हेतुरूप कर्ममार्गको और निवृत्तिको -- मोक्षके हेतुरूप संन्यासमार्गको जानती है। बन्ध और मोक्षके साथ प्रवृत्ति और निवृत्तिकी समानवाक्यता है; इससे यह निश्चय होता है कि प्रवृत्ति और निवृत्तिका अर्थ कर्म मार्ग और संन्यासमार्ग ही है। तथा कर्तव्य और अकर्तव्यको -- विधि और प्रतिषेधको; यानी करनेयोग्य और न करनेयोग्यको ( भी जानती है )। यह कहना किसके सम्बन्धमें है देशकाल आदिकी अपेक्षासे जिनके दृष्ट और अदृष्ट फल होते हैं; उन कर्मोंके सम्बन्धमें।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.30॥ तत्रादौ सात्त्विकीं बुद्धिं निर्दिशति -- **प्रवृत्तिं चेति।** प्रवृत्तिर् आचरण-मात्रम्; अनाचरण-मात्रं च निवृत्तिर् इति किं नेष्यते तत्राह -- **बन्धेति।** यस्मिन् वाक्ये बन्ध-मोक्षावुच्येते तस्मिन्नेव प्रवृत्ति-निवृत्त्योर् उक्तत्वात् कर्ममार्गस्य बन्ध-हेतुत्वान् मोक्ष-हेतुत्वाच् च संन्यासमार्गस्य तावेवात्र ग्राह्यावित्यर्थः।
+॥18.30॥ तत्रादौ सात्त्विकीं बुद्धिं निर्दिशति -- **प्रवृत्तिं चेति।** प्रवृत्तिर् आचरण-मात्रम्; अनाचरण-मात्रं च निवृत्तिर् इति किं नेष्यते तत्राह -- **बन्धेति।** यस्मिन् वाक्ये बन्ध-मोक्षावुच्येते तस्मिन्नेव प्रवृत्ति-निवृत्त्योर् उक्तत्वात् कर्ममार्गस्य बन्ध-हेतुत्वान् मोक्ष-हेतुत्वाच् च संन्यासमार्गस्य तावेवात्र ग्राह्यावित्यर्थः। ,करणाकरणयोर् निर्विषयत्वायोगाद् विषयापेक्षाम् अवतार्य योग्यं विषयं निर्दिशति -- **कस्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरविरुत्ति ऎऩ्बदु पन्दत्तिऱ्कु हेदुवागिय कर्ममार्क्कमा कुम्। निविरुत्ति ऎऩ्बदु मोक्षत्तिऱ्कु हेदुवागिय सन्नियास मार्क् कमागुम्। पन्दम्, मोक्षङ्गळुडऩ् पिरविरुत्ति, निविरुत्तियुम् सम माऩ वाक्कियमाय् इरुप्पदाल् पिरविरुत्तियुम् निविरुत्तियुम् कर्म सन्नियासम् ऎऩ्गिऩ्ऱ इरु योगङ्गळ् ऎऩ्ऱु अऱियप्पडुगिऩ्ऱदु।
+
+विदिक्कप्पट्ट कर्मम्, विलक्कप्पट्ट कर्मम्, सॆय्यप्पड वेण्डियदु, सॆय्यक्कूडाददु, सॆय्वदुम् सॆय्याददुम् आगियवै यैयुम् अऱिगिऱाऩ्। अदु ऎदऩुडैय सम्बन्दत्ताल् ऎऩिल् तेसम्, कालम् इवैगळै अऩुसरित्तु ऎन्द तिरुष्ट्ट अदिरुष्ट्ट पलऩ् एऱ्पडुगिऱदो अन्द कर्म सम्बन्दत्ताल् आगुम्।
 
 </details>
 
@@ -34,21 +42,21 @@ title = "30 प्रवृत्तिञ् च"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-With regard to what; With regard to action leading to seen or unseen, results, undertaken according to place, time, etc. Bhaya-abhaye, the sources of fear and fearlessness, i.e. the causes of fear and fearlessness, with regard to seen or unseen objects; bandham, bondage, along with its cause; and moksam, freedom, along with its cause.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा कर्तव्य और अकर्तव्यको -- विधि और प्रतिषेधको; यानी करनेयोग्य और न करनेयोग्यको ( भी जानती है )। यह कहना किसके सम्बन्धमें है देशकाल आदिकी अपेक्षासे जिनके दृष्ट और अदृष्ट फल होते हैं; उन कर्मोंके सम्बन्धमें।
+तथा जो बुद्धि भय और अभयको(जानती है )।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-,करणाकरणयोर् निर्विषयत्वायोगाद् विषयापेक्षाम् अवतार्य योग्यं विषयं निर्दिशति -- **कस्येति।** अनिष्ट-साधनं भयम् इष्ट-साधनम् अभयम् इति विभजते -- **भयेति।** बन्धादि-मात्र-ज्ञानस्य बुद्ध्य्-अन्तरे ऽपि संभवाद् विशेषणम्। ननु बुद्धि-शब्दितस्य ज्ञानस्य प्रागेव त्रैविध्य-प्रतिपादनात् किम् इति बुद्धेर् इदानीं त्रैविध्यं प्रतिज्ञाय व्युत्पाद्यते तत्राह -- **ज्ञानम् इति।**
+अनिष्ट-साधनं भयम् इष्ट-साधनम् अभयम् इति विभजते -- **भयेति।** बन्धादि-मात्र-ज्ञानस्य बुद्ध्य्-अन्तरे ऽपि संभवाद् विशेषणम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदऩाल् पयप्पडुदल् पयम् आगुम्। पयत्तिऱ्कु माऱाऩदु अबयम्। इव्विरण्डैयुम् अदावदु इम्मै मऱुमै विषयत् तिल् पयम्, अबयम् इवऱ्ऱिऩ् कारणत्तैयुम् पुत्ति अऱिगिऱदु। हे पार्त्त अव्वाऱे कारणत्तुडऩ् पन्दत्तैयुम् मोक्षत् तैयुम् ऎन्द पुत्ति अऱिगिऱदो अदु सात्वीग पुत्तियागुम्।
 
 </details>
 
@@ -61,13 +69,25 @@ With regard to what; With regard to action leading to seen or unseen, results, u
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In this context, knowing is a function of the intellect; but the intellect is the possesser of the function.
+Bhaya-abhaye, the sources of fear and fearlessness, i.e. the causes of fear and fearlessness, with regard to seen or unseen objects; bandham, bondage, along with its cause; and moksam, freedom, along with its cause. In this context, knowing is a function of the intellect; but the intellect is the possesser of the function. Fortitude also is only a particular function of the intellect.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा जो बुद्धि भय और अभयको(जानती है )। जिससे मनुष्य भयभीत होता है; उसका नाम भय है और उससे विपरीतका नाम अभय है उन दोनोंको; यानी दृष्टादृष्टविषयक जो भय और अभय हैं उन दोनोंके कारणोंको जानता है; एवं हेतुसहित बन्धन और मोक्षको भी जानती है; हे पार्थ वह बुद्धि सात्त्विकी है।
+जिससे मनुष्य भयभीत होता है; उसका नाम भय है और उससे विपरीतका नाम अभय है उन दोनोंको; यानी दृष्टादृष्टविषयक जो भय और अभय हैं उन दोनोंके कारणोंको जानता है; एवं हेतुसहित बन्धन और मोक्षको भी जानती है; हे पार्थ वह बुद्धि सात्त्विकी है। पहले जो ज्ञान कहा गया है; वह बुद्धिकी एक वृत्तिविशेष है और बुद्धि वृत्तिवाला है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु बुद्धि-शब्दितस्य ज्ञानस्य प्रागेव त्रैविध्य-प्रतिपादनात् किम् इति बुद्धेर् इदानीं त्रैविध्यं प्रतिज्ञाय व्युत्पाद्यते तत्राह -- **ज्ञानम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩम् पुत्तियिऩुडैय विरुत्तियागुम्। पुत्ति विरुत्तियुडऩ् कूडियदागुम्। उऱुदियुम् (त्रुदियुम्) पुत्तियिऩुडैय विरुत्ति विसे षमेयागुम्।
 
 </details>
 
@@ -78,15 +98,9 @@ In this context, knowing is a function of the intellect; but the intellect is th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Fortitude also is only a particular function of the intellect.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-पहले जो ज्ञान कहा गया है; वह बुद्धिकी एक वृत्तिविशेष है और बुद्धि वृत्तिवाला है। धृति भी बुद्धिकी वृत्तिविशेष ही है।
+धृति भी बुद्धिकी वृत्तिविशेष ही है।
 
 </details>
 

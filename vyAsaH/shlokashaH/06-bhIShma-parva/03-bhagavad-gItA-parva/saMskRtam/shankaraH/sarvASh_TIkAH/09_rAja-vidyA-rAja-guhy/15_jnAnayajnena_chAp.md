@@ -12,7 +12,7 @@ title = "15 ज्ञानयज्ञेन चाप्यन्ये"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.15 Anye, others, giving up others forms of adoration; ca, verily; upasate, worship; mam, Me, God; yajantah, by adoring, glorifying; api, exclusively; jnana-yajnene ekatvena, through the sacrifice of the knowledge of oneness-knowledge of God itself being the sacrifice; and that knowledge consists in the realization of the highest truth that the supreme Brahman is verily one. Adoring with that (knowledge) they worship Me.
+9.15 Anye, others, giving up others forms of adoration; ca, verily; upasate, worship; mam, Me, God; yajantah, by adoring, glorifying; api, exclusively; jnana-yajnene ekatvena, through the sacrifice of the knowledge of oneness-knowledge of God itself being the sacrifice; and that knowledge consists in the realization of the highest truth that the supreme Brahman is verily one.
 
 </details>
 
@@ -24,7 +24,13 @@ title = "15 ज्ञानयज्ञेन चाप्यन्ये"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.15॥ उपासनप्रकारभेदप्रतिपित्सया पृच्छति -- **ते केनेति।**
+॥9.15॥ उपासनप्रकारभेदप्रतिपित्सया पृच्छति -- **ते केनेति।** तत्प्रकारभेदोदीरणार्थं श्लोकमवतारयति -- **उच्यत इति।** इज्यते पूज्यते परमेश्वरोऽनेनेति प्रकृते ज्ञाने यज्ञशब्दः। ईश्वरं चेति चकारोऽवधारणे।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऱ्ऱ उबासऩैगळैट्टु विट्टु पगवत्विषयमान ञाऩरूब यक्ञत्तिऩाल् ईस्वरऩागिय ऎऩ्ऩै पूजिक्किऱार्गळ्। परमात्मा ऒरुवऩे ऎऩ्ऱएगत्तुवरूब परमार्त्त ञाऩत्तिऩाल् पूजै सॆय्बवर्गळ् ऎऩ्ऩैये उबासिक्किऱार्गळ्।
 
 </details>
 
@@ -42,7 +48,7 @@ title = "15 ज्ञानयज्ञेन चाप्यन्ये"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And some others Me prthaktvena, multifariously-in different forms as the sun, moon, etc. They worship (Me) by thinking that, Visnu who is God Himself exists in different forms as the sun etc. Still others worship Me thinking that, that very God who is visvatomukhah, mulitiformed, who has His facr everywhere, i.e., who is the Cosmic Person; exists bahudha, variously. In numerous ways they worship Him, the Cosmic Person, who has His face everywhere. 'If they worship in numerous ways, how is it that they worship You alone;' Hence the Lord says:
+Adoring with that (knowledge) they worship Me. And some others Me prthaktvena, multifariously-in different forms as the sun, moon, etc. They worship (Me) by thinking that, Visnu who is God Himself exists in different forms as the sun etc. Still others worship Me thinking that, that very God who is visvatomukhah, mulitiformed, who has His facr everywhere, i.e., who is the Cosmic Person; exists bahudha, variously. In numerous ways they worship Him, the Cosmic Person, who has His face everywhere. 'If they worship in numerous ways, how is it that they worship You alone;' Hence the Lord says:
 
 </details>
 
@@ -54,7 +60,17 @@ And some others Me prthaktvena, multifariously-in different forms as the sun, mo
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्प्रकारभेदोदीरणार्थं श्लोकमवतारयति -- **उच्यत इति।** इज्यते पूज्यते परमेश्वरोऽनेनेति प्रकृते ज्ञाने यज्ञशब्दः। ईश्वरं चेति चकारोऽवधारणे। देवतान्तरध्यानत्यागमपिशब्दसूचितं दर्शयति -- **अन्यामिति।** अन्ये ब्रह्मनिष्ठामिति यावत्। ज्ञानयज्ञमेव विभजते -- **तच्चेति।** उत्तमाधिकारिणामुपासनमुक्त्वा मध्यमानामधिकारिणामुपासनप्रकारमाह -- **केचिच्चेति।** तेषामेव प्रकारान्तरेणोपासनमुदीरयति -- **केचिदिति।** बहुप्रकारेणाग्न्यादित्यादिरूपेणेति यावत्।
+देवतान्तरध्यानत्यागमपिशब्दसूचितं दर्शयति -- **अन्यामिति।** अन्ये ब्रह्मनिष्ठामिति यावत्। ज्ञानयज्ञमेव विभजते -- **तच्चेति।** उत्तमाधिकारिणामुपासनमुक्त्वा मध्यमानामधिकारिणामुपासनप्रकारमाह -- **केचिच्चेति।** तेषामेव प्रकारान्तरेणोपासनमुदीरयति -- **केचिदिति।** बहुप्रकारेणाग्न्यादित्यादिरूपेणेति यावत्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सिलर् सूरियऩ् वेऱु सन्दिरऩ् वेऱु ऎऩ्ऱबेदरूबमाग अन्द पगवाऩ् विष्णुवे अन्द सूरियऩ् मुदलिय रूबमाग इरुक्किऱार् ऎऩ्ऱु उबासिक्किऩ्ऱऩर्।
+
+सिलर् अनेग विदमाग इरुक्किऩ्ऱअवरे पगवाऩ् (सर्वदो मुग) ऎङ्गुम् मुगम् उळ्ळवर् विस्वरूबर् ऎऩ्ऱु अन्द सर्वदोमुग मायुळ्ळ विस्वरूबरै अनेग पिरगारमाग उबासिक्किऱार्गळ्।
+
+अनेग विदमाग उबासिप्पवर्गळ् उम्मैये उबासिक्किऩ्ऱार् कळ् ऎऩ्बदु ऎव्वाऱु? अदै कूऱुगिऩ्ऱार्।
 
 </details>
 

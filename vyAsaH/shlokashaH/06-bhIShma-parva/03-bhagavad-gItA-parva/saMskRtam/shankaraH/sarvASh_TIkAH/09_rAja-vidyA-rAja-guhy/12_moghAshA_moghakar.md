@@ -11,7 +11,7 @@ title = "12 मोघाशा मोघकर्माणो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.12 Moghasah, of vain hopes.
+9.12 Moghasah, of vain hopes. So also, mogha-karmanah, of vain actions: their rites, such as Agnihotra etc. which are undertaken by them, verily become vain, fruitless actions, because of dishonouring the Lord, disregarding Him who is their own Self. In this way they are of vain actions.
 
 </details>
 
@@ -23,7 +23,13 @@ title = "12 मोघाशा मोघकर्माणो"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.12॥ भगवन्तमवजानतां प्रश्न-पूर्वकं शोच्यत्वं विशदयति -- **कथम् इति।**
+॥9.12॥ भगवन्तमवजानतां प्रश्न-पूर्वकं शोच्यत्वं विशदयति -- **कथम् इति।** भगवन्-निन्दापराणां न काचिद् अपि प्रार्थनार्थवतीत्याह -- **वृथेति।** ननु भगवन्तं निन्दन्तो ऽपि नित्यं नैमित्तिकं वा कर्मानुतिष्ठन्ति; तद् अनुष्ठानाच्च तेषां प्रार्थनाः सार्था भविष्यन्तीति नेत्याह -- **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वीणाऩ आसै उडैयवर्गळ् वीणाऩ कर्मङ्गळैच् चॆय्गिऱार्गळ्। एऩॆऩिल् तङ्गळुडैय अन्दरात्मावाग इरुक्कुम् पगवाऩै अलट्चियम् सॆय्दु सॆय्युम् अक्किऩि होत्तिरादि कर्मङ्गळ् पलऩ् अऱ्ऱवैगळागिऩ्ऱऩ। आगैयाल् अवैगळ् मोग कर्मा ऎऩप्पडुगिऱदु।
 
 </details>
 
@@ -36,7 +42,7 @@ title = "12 मोघाशा मोघकर्माणो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-So also, mogha-karmanah, of vain actions: their rites, such as Agnihotra etc. which are undertaken by them, verily become vain, fruitless actions, because of dishonouring the Lord, disregarding Him who is their own Self. In this way they are of vain actions.
+Similarly, mogha-jnanah, of vain knowledge: of fruitless knowledge; even their knowledge verily becomes useless.
 
 </details>
 
@@ -48,7 +54,13 @@ So also, mogha-karmanah, of vain actions: their rites, such as Agnihotra etc. wh
 
 <details><summary>आनन्दगिरिः</summary>
 
-भगवन्-निन्दापराणां न काचिद् अपि प्रार्थनार्थवतीत्याह -- **वृथेति।** ननु भगवन्तं निन्दन्तो ऽपि नित्यं नैमित्तिकं वा कर्मानुतिष्ठन्ति; तद् अनुष्ठानाच्च तेषां प्रार्थनाः सार्था भविष्यन्तीति नेत्याह -- **तथेति।** परिभवस् तिरस्-करणम्; अवज्ञानम् अनादरणम्। तेषामपि शास्त्रार्थाज्ञानवतां तद् द्वारा प्रार्थनार्थवत्त्वमित्याशङ्क्याह -- **तथा मोघेति।**
+परिभवस् तिरस्-करणम्; अवज्ञानम् अनादरणम्। तेषामपि शास्त्रार्थाज्ञानवतां तद् द्वारा प्रार्थनार्थवत्त्वमित्याशङ्क्याह -- **तथा मोघेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् अवर्गळुडैय अऱिवुम् पलऩऱ्ऱदागवे आगुम्। अवर्गळ् विवेगमऱ्ऱवर्गळागवे इरुक्किऱार्गळ् ऎऩ्बदु अबिप्पिरायम्।
 
 </details>
 
@@ -64,20 +76,26 @@ So also, mogha-karmanah, of vain actions: their rites, such as Agnihotra etc. wh
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Similarly, mogha-jnanah, of vain knowledge: of fruitless knowledge; even their knowledge verily becomes useless. And vicetasah, senseless: i.e., they lose their power of discrimination. Besides, \[Besides, in the next birth…\] they become sritah, possessed of; the mohinim, self-deceptive, self-delusive; prakritim, disposition; raksasim, of fiends; and asurim, of demons-according to which the body is the Self; i.e., they become habitually inclined to act cruelly, saying, 'cut, break, drink, eat, steal others' wealth,' etc. \[The habit to cut, break, drink, eat, etc. is characteristic of fiends. The habit of stealing others' wealth, etc. is characteristic of demons.\] This is stated in the Sruti, 'Those worlds of devils (are covered by blinding darkness)' (Is. 3).
+And vicetasah, senseless: i.e., they lose their power of discrimination. Besides, \[Besides, in the next birth…\] they become sritah, possessed of; the mohinim, self-deceptive, self-delusive; prakritim, disposition; raksasim, of fiends; and asurim, of demons-according to which the body is the Self; i.e., they become habitually inclined to act cruelly, saying, 'cut, break, drink, eat, steal others' wealth,' etc. \[The habit to cut, break, drink, eat, etc. is characteristic of fiends. The habit of stealing others' wealth, etc. is characteristic of demons. \] This is stated in the Sruti, 'Those worlds of devils (are covered by blinding darkness)' (Is. 3).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-और वे विचेता अर्थात् विवेकहीन भी होते हैं। तथा वे मोह उत्पन्न करनेवाली देहात्मवादिनी राक्षसी और आसुरी प्रकृतिका यानी राक्षसोंके और असुरोंके स्वभावका आश्रय करनेवाले हो जाते हैं।
+और वे विचेता अर्थात् विवेकहीन भी होते हैं। तथा वे मोह उत्पन्न करनेवाली देहात्मवादिनी राक्षसी और आसुरी प्रकृतिका यानी राक्षसोंके और असुरोंके स्वभावका आश्रय करनेवाले हो जाते हैं। अभिप्राय यह कि तोड़ो; फोड़ो; पिओ; खाओ; दूसरोंका धन लूट लो इत्यादि वचन बोलनेवाले और बड़े क्रूरकर्मा हो जाते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 तथापि यौक्तिक-विवेक-वशात् तत्-प्रार्थनासा-फल्यम्  
-इत्य् आशङ्क्याह -- **विचेतस इति।** न केवल-मुक्त-विशेषणवत्त्वम् एव तेषां किंतु वर्तमान-देह-पाताद् अनन्तरं तत् तद् अतिक्रूर-योनि-प्राप्तिश् च निश्चितेत्याह -- **किञ्चेति।** मोहकरीमिति प्रकृति-द्वये ऽपि तुल्यं विशेषणं; छिन्धि भिन्धि पिब खादेति प्राणिहिंसारूपो रक्षसां स्वभावः; असुराणां स्वभावस् तु न देहि नो जुहुधि परस्वमेवापहरेत्यादि-रूपः; मोहो मिथ्याज्ञानम्।
+इत्य् आशङ्क्याह -- **विचेतस इति।** न केवल-मुक्त-विशेषणवत्त्वम् एव तेषां किंतु वर्तमान-देह-पाताद् अनन्तरं तत् तद् अतिक्रूर-योनि-प्राप्तिश् च निश्चितेत्याह -- **किञ्चेति।** मोहकरीमिति प्रकृति-द्वये ऽपि तुल्यं विशेषणं; छिन्धि भिन्धि पिब खादेति प्राणिहिंसारूपो रक्षसां स्वभावः; असुराणां स्वभावस् तु न देहि नो जुहुधि परस्वमेवापहरेत्यादि-रूपः; मोहो मिथ्याज्ञानम्। उक्तम् एव स्फुटयति -- **छिन्धीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् अवर्गळ् मोहत्तैच् चॆय्वदागिय असुर सुबावत्तै अडैन्दु तेहमे आत्मावॆऩ्ऱु अदै आसिरयित्त असुरर्गळ् वॆट्टु, पिळ, कुडि, साप्पिडु, पिऱरुडैय पॊरुळै अब हरि ऎऩ्ऱु इव्वाऱु कूऱुवदिल् वल्लवर्गळायुम् कॊडूरमाऩ सॆयल्गळै उडैयवर्गळायुम् आगिऱार्गळ् ऎऩ्बदु पॊरुळ्। (अ सुर्या नाम ते लोगा असुरिया ऎऩ्ऱअन्द लोगङ्गळै अडैगिऱार्गळ् ऎऩ्ऱु सुरुदियिल् कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -90,13 +108,13 @@ Similarly, mogha-jnanah, of vain knowledge: of fruitless knowledge; even their k
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अभिप्राय यह कि तोड़ो; फोड़ो; पिओ; खाओ; दूसरोंका धन लूट लो इत्यादि वचन बोलनेवाले और बड़े क्रूरकर्मा हो जाते हैं। श्रुति भी कहती है कि वे असुरोंके रहने योग्य लोक प्रकाशहीन हैं इत्यादि।
+श्रुति भी कहती है कि वे असुरोंके रहने योग्य लोक प्रकाशहीन हैं इत्यादि।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-उक्तम् एव स्फुटयति -- **छिन्धीति।**
+मेलुम् ऎवर्गळ् सिरत्तैयुडऩ् पगवत्पक्तियुडऩ् मोक्षमार्क् कत्तिल् पिरवेसिक्किऩ्ऱार्गळो अवर्गळ्-
 
 </details>
 

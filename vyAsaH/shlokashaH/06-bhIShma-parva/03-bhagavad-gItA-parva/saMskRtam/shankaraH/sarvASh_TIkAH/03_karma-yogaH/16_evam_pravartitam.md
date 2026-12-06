@@ -16,7 +16,7 @@ title = "16 एवम् प्रवर्तितम्"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.16॥
+॥3.16॥ इस लोकमें जो मनुष्य कर्माधिकारी होकर इस प्रकार ईश्वरद्वारा वेद और यत्नपूर्वक चलाये हुए इस जगत्चक्रके अनुसार ( वेदाध्ययनयज्ञादि ) कर्म नहीं करता हे पार्थ वह पापायु अर्थात् पापमय जीवनवाला और इन्द्रियारामी अर्थात् इन्द्रियोंद्वारा विषयोंमें रमण करनेवाला व्यर्थ ही जीता है उस पापीका जीना व्यर्थ ही है।
 
 </details>
 
@@ -26,32 +26,16 @@ title = "16 एवम् प्रवर्तितम्"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु ईस्वरऩाल् वेदम् यक्ञमूलमाग इन्द जगत्सक्ति पिरविर्त्तिक्कप्पट्टदै कर्मत्तिल् अदिगारियाय् इरुन्दुम् अऩुरिक् कविल्लैयो अवर्गळ् पाब जीवऩत्तै उडैयवर्गळागिऱार्गळ्। मेलुम् इन्दिरियाराम ऎऩ्ऱाल् इन्दिरियङ्गळ् मूलमाग विषयङ्गळिलेये रमित्तुक्कॊण्डिरुप्पवर्गळ् आगिय पाबिगळ् जीवऩम् वीणागिऱदु।
+
+</details>
+
 </details>
 
   
 **इन्द्रियारामः** इन्द्रियैः आरामः आरमणम् आक्रीडा विषयेषु यस्य सः इन्द्रियारामः **मोघं** वृथा **हे पार्थ स जीवति**॥
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-Therefore, the gist of the topic under discussion is that action must be undertaken by one who is alified (for action) but is unenlightened.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-इस लोकमें जो मनुष्य कर्माधिकारी होकर इस प्रकार ईश्वरद्वारा वेद और यत्नपूर्वक चलाये हुए इस जगत्चक्रके अनुसार ( वेदाध्ययनयज्ञादि ) कर्म नहीं करता हे पार्थ वह पापायु अर्थात् पापमय जीवनवाला और इन्द्रियारामी अर्थात् इन्द्रियोंद्वारा विषयोंमें रमण करनेवाला व्यर्थ ही जीता है उस पापीका जीना व्यर्थ ही है।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-जगच्चक्रस्य प्राग्-उक्तप्रकारेणानुवर्तने वृथा जीवनम् अघसाधनं यस्मात्तस्माज्जीवता नियतं कर्म कर्तव्यम् इत्यर्थः।
-
-</details>
-
-</details>
 
   
 तस्मात् अज्ञेन अधिकृतेन कर्तव्यम् एव कर्मेति प्रकरणार्थः।   
@@ -62,7 +46,7 @@ Therefore, the gist of the topic under discussion is that action must be underta
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In the verses beginning from, '(A person does not attain freedom from action by adstaining from action' (4) and ending with, 'You perform the obligatory duties…And, through inaction, even the maintenance of your body will not be possible' (8), it has been proved that before one attains fitness for steadfastness in the knowledge of the Self, it is the bounden duty of a person who is alified for action, but is not enlightened, to undertake Karma-yoga for that purpose. And then, also in the verses commencing from '(This man becomes bound) by actions other than that action meant for God' (9) and ending with 'O Partha, he lives in vain,' many reasons \[Such as, that it pleases God, secures the affection of the gods, and so on.\] have been incidentally stated as to why a competent person has to undertake actions; and the evils arising from their non-performance have also been emphatically declared.
+Therefore, the gist of the topic under discussion is that action must be undertaken by one who is alified (for action) but is unenlightened. In the verses beginning from, '(A person does not attain freedom from action by adstaining from action' (4) and ending with, 'You perform the obligatory duties…And, through inaction, even the maintenance of your body will not be possible' (8), it has been proved that before one attains fitness for steadfastness in the knowledge of the Self, it is the bounden duty of a person who is alified for action, but is not enlightened, to undertake Karma-yoga for that purpose. And then, also in the verses commencing from '(This man becomes bound) by actions other than that action meant for God' (9) and ending with 'O Partha, he lives in vain,' many reasons \[Such as, that it pleases God, secures the affection of the gods, and so on.\] have been incidentally stated as to why a competent person has to undertake actions; and the evils arising from their non-performance have also been emphatically declared.
 
 </details>
 
@@ -74,9 +58,19 @@ In the verses beginning from, '(A person does not attain freedom from action by 
 
 <details><summary>आनन्दगिरिः</summary>
 
-यद्य्-अधिकृतेन कर्तव्यम् एव कर्म तर्हि किम् इत्यज्ञेनेति विशिष्यते ज्ञान-निष्ठेनापि तत्कर्तव्यमेवाधिकृतत्वाविशेषाद् इत्याशङ्क्य  
+जगच्चक्रस्य प्राग्-उक्तप्रकारेणानुवर्तने वृथा जीवनम् अघसाधनं यस्मात्तस्माज्जीवता नियतं कर्म कर्तव्यम् इत्यर्थः। यद्य्-अधिकृतेन कर्तव्यम् एव कर्म तर्हि किम् इत्यज्ञेनेति विशिष्यते ज्ञान-निष्ठेनापि तत्कर्तव्यमेवाधिकृतत्वाविशेषाद् इत्याशङ्क्य  
 पूर्वोक्तमनुवदति **प्राग् इति।** नहि ज्ञान-कर्मणोर्विरोधाज्ज्ञान-निष्ठेन कर्म कर्तुं शक्यते तथा चानात्मज्ञेनैव चित्तशुद्ध्यादि-परंपरया  
-ज्ञानार्थं कर्मानुष्ठेयम् इति प्रतिपादितमित्यर्थः। तर्हि यज्ञार्थाद् इत्यादि।
+ज्ञानार्थं कर्मानुष्ठेयम् इति प्रतिपादितमित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् अक्ञाऩियागि कर्मत्तिल् अदिगारमुडैयवऩुक्के कर्मम् अवसियम् सॆय्यवेण्डुम् ऎऩ्बदु इन्द पिरगरणत् तिऩ् (सन्दर्प्पत्तिऩ्) पॊरुळ्।
+
+कर्मत्तिल् अदिगारमुडैय अनात्म पुरुषऩाल् आत्मञाऩत् तिऱ्काऩ योक्यदै अडैवदऱ्कुमुऩ् अदै अडैवदिऩ् पॊरुट्टु कर्मयोगम् अवसियम् कडैबिडिक्कवेण्डुम्। इदैये, न कर्मणामनारम्भात्, ऎऩ्ऱु तॊडङ्गि शरीरयात्रापि च ते न प्रसिध्येदकर्मणः ऎऩ्ऱु इव्वाऱु मुडियक् कूऱि-
+
+यज्ञार्थात्कर्मणोऽन्यत्र ऎऩ्ऱु आरम्बित्तु मोघं पार्थ स जीवति ऎऩ्ऱु इव्वाऱु किरन्दत्तिल् कर्मत्तिल् अदिगारमुडैय अनात्म वित्तिऱ्कु कर्माऩुष्ट्टाऩम् अवसियम् ऎऩ्बदिल् अनेगगारणङ्गळ् कूऱप्पट्टुळ्ळदु। अव्वाऱेगर्मानुष्टाऩम् सॆय्याविडिल् अदऩाल् एऱ्पडुम् तोषमुम् कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -108,8 +102,16 @@ Such being the conclusion, the estion arises whether the wheel thus set in motio
 
 <details><summary>आनन्दगिरिः</summary>
 
-किमर्थं नहि तत्र ज्ञान-निष्ठा प्रतिपाद्यते कर्म-निष्ठा तु पूर्वम् एवोक्तत्वान् नात्र वक्तव्येत्याशङ्क्य वृत्तम् अर्थान्तरमनुवदति **प्रतिपाद्येति।** प्रासङ्गिकमज्ञस्य कर्म-कर्तव्यतोक्ति-प्रसङ्गागतम् इति यावद् बहु-कारणम् ईश्वर-प्रसादो देवताप्रीतिश् चेत्यादि  
+तर्हि यज्ञार्थाद् इत्यादि। किमर्थं नहि तत्र ज्ञान-निष्ठा प्रतिपाद्यते कर्म-निष्ठा तु पूर्वम् एवोक्तत्वान् नात्र वक्तव्येत्याशङ्क्य वृत्तम् अर्थान्तरमनुवदति **प्रतिपाद्येति।** प्रासङ्गिकमज्ञस्य कर्म-कर्तव्यतोक्ति-प्रसङ्गागतम् इति यावद् बहु-कारणम् ईश्वर-प्रसादो देवताप्रीतिश् चेत्यादि  
 दोष-संकीर्तनंतैर्दत्तानप्रदाय इत्यादि।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुक्कुम्बॊऴुदु इव्वाऱु पिरविर्त्तिक्किऩ्ऱसम् सार सक्किरमाऩदु ऎल्लोरालुम् अनुष्टिक्कवेण्डियदा? अल्लदु आत्मावै अऱियादवऩ् मुऩ् कूऱप्पट्ट कर्माऩुष्ट्टाऩ रूब उबायत्तिऩाल् अडैयक्कूडियदुम्, आत्मक्ञाऩिगळाल् साङ्गियर्गळाल् अऩुष्ट्टिक्कत्तक्कदुमाऩ ञाऩ योग निष्ट्टैयै पॆऱुव ताल् मात्तिरमे अनुष्टिक्क वेण्डियदा? ऎऩ्ऱु इव्वाऱु इन्द किरन्दत्तिऩ् पॊरुळ् नऩ्ऱाग विळङ्गुम्बडि अर्जुऩऩुडैय विऩावाग पगवाऩ् स्वयमागवे सङ्गित्तुक् कूऱुगिऱार्।
+
+ऎन्द अन्द पिरसित्त आत्मा उळ्ळदो अदै अऱिन्दु तऩ्ऩुडैय मित्या ञाऩत्तै नीक्किय महात्माक्कळागिय पिरामणर्गळ् यक्ञत्तै अऩुष्टिप्पदऱ्कु अवसियमाऩ पुत्तिरादिगळिल् आसै अऱ्ऱवर्गळागि सरीर यात्तिरैक्कुत् तेवैयाऩ पिक्षै मुदलाऩ कर्मङ्गळैच् चॆय्गिऱार्गळ्। अप्पडिप्पट्ट आत्मञाऩिगळुक्कु आत्म ञाऩ निष्ट्टै तविर वेऱु सॆय्यवेण्डिय कर्माक्कळ् ऒऩ्ऱुमिल्लै। (पिरुहदारण्यग सुरुदि) इन्द सुरुदि तात्परियत्तै इन्द कीदा सास्तिरत्तिल् पिरदिबादिप्पदऱ्कु (ऎडुत्तु विळक्कुवदऱ्कु) इच्चित्तवरागि पगवाऩ् इव्वाऱु कूऱलाऩार्।
 
 </details>
 

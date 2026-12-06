@@ -10,7 +10,7 @@ title = "14 अनन्यचेताः सततम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-8.14 Partha, O son of Prtha, tasya yoginah, to that yogi; nitya-yuktasya, of constant concentration, who is ever absorbed (in God); and ananya-cetah, of single-minded attention, a yogi whose mind is not drawn to any other object; yah, who; smarati, remembers; mam, Me, the supreme God; satatam, uninteruptedly; and nityasah, for long-. By satatam, uninterrupteldy, is meant 'without any break'.
+8.14 Partha, O son of Prtha, tasya yoginah, to that yogi; nitya-yuktasya, of constant concentration, who is ever absorbed (in God); and ananya-cetah, of single-minded attention, a yogi whose mind is not drawn to any other object; yah, who; smarati, remembers; mam, Me, the supreme God; satatam, uninteruptedly; and nityasah, for long-.
 
 </details>
 
@@ -26,6 +26,12 @@ title = "14 अनन्यचेताः सततम्"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऱ्ऱ विषयङ्गळिल् मऩदै सॆलुत्तामल् ऎवऩ् परमेच्वरऩा किय ऎऩ्ऩैये ऎप्पॊऴुदुम् सिन्दित्तुक्कॊण्डु
+
+</details>
+
 </details>
 
 सततम् इति नैरन्तर्यम् उच्यते नित्यशः  
@@ -36,7 +42,7 @@ title = "14 अनन्यचेताः सततम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-By niryasah, is meant along duration. Not six months, nor even a year!
+By satatam, uninterrupteldy, is meant 'without any break'. By niryasah, is meant along duration. Not six months, nor even a year!
 
 </details>
 
@@ -48,7 +54,13 @@ By niryasah, is meant along duration. Not six months, nor even a year!
 
 <details><summary>आनन्दगिरिः</summary>
 
-ननु वायु-निरोध-विधुराणाम् उदीरितया रीत्या स्वेच्छा-प्रयुक्तोत्क्रमणा-संभवाद् दुर्लभा परमा गतिर् आपतेद् इति तत्राह -- **किञ्चेति।** इतश् च भगवद्-अनुस्मरणे प्रयतितव्यमित्य् अर्थः। सततं नित्यश इति विशेषणयोरपुनर्-उक्तत्वम् आह -- **सततम् इत्य्-आदिना।** उक्तमेवापौनरुक्त्यं व्यक्तीकरोति -- **नेत्यादिना।** जितासुरिच्छया देहं त्यजति तद् इतरस् तु कर्म-क्षयेणैवेति विशेषं विवक्षयन्नाह -- **यत इति।**
+ननु वायु-निरोध-विधुराणाम् उदीरितया रीत्या स्वेच्छा-प्रयुक्तोत्क्रमणा-संभवाद् दुर्लभा परमा गतिर् आपतेद् इति तत्राह -- **किञ्चेति।** इतश् च भगवद्-अनुस्मरणे प्रयतितव्यमित्य् अर्थः। सततं नित्यश इति विशेषणयोरपुनर्-उक्तत्वम् आह -- **सततम् इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गु (सददम्) ऎऩ्ऱ सॊल्लाल् ऎप्पॊऴुदुम् ऎऩ्ऱुम् (नित्यस:) ऎऩ्ऱ सॊल्लाल् वॆगुगालम् ऎऩ्ऱुम् कूऱप्पडुगिऱदु। आऱुमादङ्गळो, ऒरुवरुडमो अल्ल। पिऩ् ऎऩ्ऩवॆऩिल् उयिर् उळ्ळवरै इडैविडामल् ऎप्पॊऴुदुम् परमेच्वरऩागिय ऎऩ्ऩै ऎवऩ् निऩैक्किऱाऩो ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -68,7 +80,19 @@ What then; The meaning is: He who remembers Me for his whole life, continuously.
 
 <details><summary>हरिकृष्णदासः</summary>
 
-हे पार्थ उस नित्यसमाधिस्थ योगीके लिये मैं सुलभ हूँ। अर्थात् उसको मैं अनायास प्राप्त हो जाता हूँ।
+हे पार्थ उस नित्यसमाधिस्थ योगीके लिये मैं सुलभ हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तमेवापौनरुक्त्यं व्यक्तीकरोति -- **नेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे पार्त्त! अन्द ऎप्पॊऴुदुम् समाहिदमाय् उळ्ळ योगिक्कु नाऩ् सुलबमाग अडैयप्पडुवेऩ्। इव्वाऱु इरुप्पदाल् मऱ्ऱवैगळिल् मऩदैच् चॆलुत्तामल् ऎप्पॊऴुदुम् परमेच्वरऩा किय ऎऩ्ऩिडत्तिलेये समाहिद सित्तमुळ्ळवऩाय् इरु।
 
 </details>
 
@@ -88,13 +112,19 @@ Since this is so, therefore one should remain ever absorbed in Me, with mind giv
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जब कि यह बात है इसलिये ( मनुष्यको ) अनन्य चित्तवाला होकर सदा ही मुझमें समाहितचित्त रहना चाहिये।
+अर्थात् उसको मैं अनायास प्राप्त हो जाता हूँ। जब कि यह बात है इसलिये ( मनुष्यको ) अनन्य चित्तवाला होकर सदा ही मुझमें समाहितचित्त रहना चाहिये।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अनन्य-चेतसं समाहित-चेतसं प्रतीश्वरस्य सौलभ्यम् एवमित्युच्यते।
+जितासुरिच्छया देहं त्यजति तद् इतरस् तु कर्म-क्षयेणैवेति विशेषं विवक्षयन्नाह -- **यत इति।** अनन्य-चेतसं समाहित-चेतसं प्रतीश्वरस्य सौलभ्यम् एवमित्युच्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तङ्गळै सुलबमाग अडैवदाल् ऎऩ्ऩ एऱ्पडुम्? ऎऩ्ऱाल् कूऱुगिऱेऩ् ऎऩ्ऩै सुलबमाय् अडैवदिऩाल् ऎऩ्ऩ एऱ्पडुगिऩ्ऱदो अदैक्केळ्। केळ्-
 
 </details>
 

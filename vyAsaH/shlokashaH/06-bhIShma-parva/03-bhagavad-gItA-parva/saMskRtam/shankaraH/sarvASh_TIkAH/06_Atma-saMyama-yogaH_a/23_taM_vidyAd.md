@@ -12,7 +12,7 @@ title = "23 तं विद्याद्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.23 Vidyat, one should know; tat, that; duhkha-samyoga-viyogam, severance (viyoga) of contact (samyoga) with sorrow (duhkha); to be verily yoga-sanjnitam, what is called Yoga-i.e. oen should know it through a negative definition. After concluding the topic of the result of Yoga, the need for pursuing Yoga is again being spoken of in another way in order to enjoin 'preservance' and 'freedom from depression' as the disciplines for Yoga: Sah, that; yogah, Yoga, which has the results as stated above; yoktavyah, has to be practised; niscayena, with perservance; and anirvinnacetasa, with an undepressed heart.
+6.23 Vidyat, one should know; tat, that; duhkha-samyoga-viyogam, severance (viyoga) of contact (samyoga) with sorrow (duhkha); to be verily yoga-sanjnitam, what is called Yoga-i.e. oen should know it through a negative definition.
 
 </details>
 
@@ -28,6 +28,12 @@ title = "23 तं विद्याद्"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तुक्कत्तै अडैवदु तुक्क सम्योगम्। अन्द तुक्क सम्योगत् तिलिरुन्दु विडुबडुदल् वियोगम्। अन्द तुक्क सम्योगत्तिल् वियोगत्तै योगम् ऎऩ्ऱु मूडऩै पुत्तिसालि ऎऩ्ऱु कूऱुवदु पोल् विबरीद लक्षणैयिऩाल् अऱियवेण्डुम् ऎऩ्बदु पॊरुळ्।
+
+</details>
+
 </details>
 
   
@@ -35,12 +41,6 @@ title = "23 तं विद्याद्"
 योगस्य कर्तव्यता उच्यते निश्चयानिर्वेदयोः योग-साधनत्व-विधानार्थम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-That which is not (a) depressed (nirvinnam) is anirvinnam. What is that; The heart. (One has to practise Yoga) with that heart which is free from depression.
-
-</details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
@@ -50,7 +50,13 @@ That which is not (a) depressed (nirvinnam) is anirvinnam. What is that; The hea
 
 <details><summary>आनन्दगिरिः</summary>
 
-उपसंहृते योग-फले किम् इति पुनर्-योगस्य कर्तव्यत्वमुच्यते तत्राह **योग-फलम् इति।** प्रकारान्तरेण योगस्य कर्तव्यत्वोपदेशारम्भो ऽत्रान्वारम्भः योगं युञ्जानस् तत्-क्षणाद् उक्तां संसिद्धिमलभमानः संशयानो निवर्तेतेति तन्-निवृत्त्य्-अर्थं पुनः कर्तव्यत्वोपदेशोऽर्थवान् इति मत्वाह **निश्चयेति।** तयोः साधनत्व-विधानम् एवाक्षर-योजनया साधयति **स यथेति।**
+उपसंहृते योग-फले किम् इति पुनर्-योगस्य कर्तव्यत्वमुच्यते तत्राह **योग-फलम् इति।** प्रकारान्तरेण योगस्य कर्तव्यत्वोपदेशारम्भो ऽत्रान्वारम्भः योगं युञ्जानस् तत्-क्षणाद् उक्तां संसिद्धिमलभमानः संशयानो निवर्तेतेति तन्-निवृत्त्य्-अर्थं पुनः कर्तव्यत्वोपदेशोऽर्थवान् इति मत्वाह **निश्चयेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदुवरै कूऱिय योगबलत्तै मुडित्तुविट्टु इप्पॊऴुदु तिडमा कवुम् निच्चयमागवुम् योगविषयत्तिल् रुसि उण्डावदऱ्काग योग सादऩत्तैप् पऱ्ऱि कूऱुवदऱ्काग मेलुम् वेऱु ऒरु पिरगारमाग योगत्तै अवसियम् अप्पियासम् सॆय्यवेण्डुम् ऎऩ्ऱु कूऱुगिऱार्।
 
 </details>
 
@@ -64,13 +70,27 @@ That which is not (a) depressed (nirvinnam) is anirvinnam. What is that; The hea
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is the meaning.
+After concluding the topic of the result of Yoga, the need for pursuing Yoga is again being spoken of in another way in order to enjoin 'preservance' and 'freedom from depression' as the disciplines for Yoga: Sah, that; yogah, Yoga, which has the results as stated above; yoktavyah, has to be practised; niscayena, with perservance; and anirvinnacetasa, with an undepressed heart. That which is not (a) depressed (nirvinnam) is anirvinnam. What is that; The heart.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 जिस चित्तमें निर्विण्णता ( उद्वेग ) न हो वह अनिर्विण्णचित्त है ऐसे अनिर्विण्ण ( न उकताये हुए ) चित्तसे निश्चयपूर्वक योगका साधन करना चाहिये यह अभिप्राय है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तयोः साधनत्व-विधानम् एवाक्षर-योजनया साधयति **स यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द मुऩ्बु कूऱप्पट्ट पलऩुडैय योगि कलङ्गिय तुक्कम् अऱ्ऱमऩदिऩाल् उऱुदियाग योगत्तै अऩुष्ट्टिक्कवेण्डुम्।
+
+ऎन्द सित्तमाऩदु (मऩमाऩदु) कलङ्गामल् इरुक्किऱदो अदु अनिर्विण्णसेदस्, अप्पडिप्पट्ट कलङ्गाद मऩत्तिऩाल् तिडमाग योगाप्पियासम् सॆय्यवेण्डुम् ऎऩ्बदु अबिप्पिरायम्।
 
 </details>
 
@@ -84,13 +104,19 @@ This is the meaning.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Again,
+(One has to practise Yoga) with that heart which is free from depression. This is the meaning. Again,
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 इह जन्मनि जन्मान्तरे वा सेत्स्यतीत्यध्यवसापः। योक्तव्यः कर्तव्यः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
 
 </details>
 

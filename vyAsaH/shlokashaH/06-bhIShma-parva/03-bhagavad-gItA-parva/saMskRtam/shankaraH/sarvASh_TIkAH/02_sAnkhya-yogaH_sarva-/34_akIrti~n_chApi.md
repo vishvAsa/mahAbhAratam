@@ -14,7 +14,7 @@ title = "34 अकीर्तिञ् चापि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.34 Not only will there be the giving up of your duty and fame, but bhutani, people; ca api, also; kathayisyanti, will speak; te, of your; avyayam, unending, perpetual; akrtim, infamy. Ca, and; sambhavitasya, to an honoured person, to a person honoured with such epithets as 'virtuous', 'heroic', etc.; akirtih, infamy; atiricyate, is worse than; maranat, death.
+2.34 Not only will there be the giving up of your duty and fame, but bhutani, people; ca api, also; kathayisyanti, will speak; te, of your; avyayam, unending, perpetual; akrtim, infamy. Ca, and; sambhavitasya, to an honoured person, to a person honoured with such epithets as 'virtuous', 'heroic', etc.; akirtih, infamy; atiricyate, is worse than; maranat, death. The meaning is that, to an honoured person death is perferable to infamy.
 
 </details>
 
@@ -22,14 +22,21 @@ title = "34 अकीर्तिञ् चापि"
 
 ॥2.34॥ केवल स्वधर्म और कीर्तिका त्याग होगा इतना ही नहीं  
   
-सब लोग तेरी बहुत दिनोंतक स्थायी रहनेवाली अपकीर्ति ( निन्दा ) भी किया करेंगे। धर्मात्मा शूरवीर इत्यादि गुणोंसे प्रतिष्ठा पाये हुए पुरुषके लिये अपकीर्ति मरणसे भी अधिक होती है।
+सब लोग तेरी बहुत दिनोंतक स्थायी रहनेवाली अपकीर्ति ( निन्दा ) भी किया करेंगे। धर्मात्मा शूरवीर इत्यादि गुणोंसे प्रतिष्ठा पाये हुए पुरुषके लिये अपकीर्ति मरणसे भी अधिक होती है। अभिप्राय यह है कि संभावित ( इज्जतदार ) पुरुषके लिये अपकीर्तिकी अपेक्षा मरना अच्छा है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥2.34॥ युद्धाकरणे क्षत्रियस्य प्रत्यवायमामुष्मिकमापाद्य शिष्ट-गर्हा-लक्षणं दीर्घ-काल-भाविन मैहिकम् अपि प्रत्यवायं प्रतिलम्भयति **न केवलम् इति।** युद्धे स्व-स्मरण-संदेहात्  
-तत्-परिहारार्थमकीर्तिर् अपि सोढव्या आत्म-संरक्षणस्य श्रेयस्करत्वाद् इत्याशङ्क्याह  **धर्मात्मेति।**
+तत्-परिहारार्थमकीर्तिर् अपि सोढव्या आत्म-संरक्षणस्य श्रेयस्करत्वाद् इत्याशङ्क्याह  **धर्मात्मेति।** मान्यानाम् अकीर्तिर् भवति मरणाद् अपि दुः-सहेति तात्पर्यार्थम् आह **संभावितस्येति।  
+**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उलगत्तिल् उळ्ळ ऎल्लोरुम् उऩ्ऩुडैय अबगीर्त्तियै (पऴियै ) वॆगुगालम् कूऱुवार्गळ्। तर्मात्मा, सूरऩ् मुदलिय नऱ्कुणङ्गळैप् पॆऱ्ऱवऩुक्कु अबगीर्त्तियाऩदु मरणत्तैक् काट्टि लुम् अदिगमाऩदागुम्, ऎऩवे अबगीर्त्तियैक् काट्टिलुम् मरणमाऩदु मेल् ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -40,22 +47,9 @@ title = "34 अकीर्तिञ् चापि"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-The meaning is that, to an honoured person death is perferable to infamy.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-अभिप्राय यह है कि संभावित ( इज्जतदार ) पुरुषके लिये अपकीर्तिकी अपेक्षा मरना अच्छा है।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-मान्यानाम् अकीर्तिर् भवति मरणाद् अपि दुः-सहेति तात्पर्यार्थम् आह **संभावितस्येति।  
-**
+मेलुम्
 
 </details>
 

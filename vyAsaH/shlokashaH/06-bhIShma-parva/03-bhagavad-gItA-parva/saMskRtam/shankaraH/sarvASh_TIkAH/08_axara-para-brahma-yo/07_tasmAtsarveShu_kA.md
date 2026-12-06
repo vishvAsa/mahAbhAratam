@@ -17,14 +17,20 @@ title = "07 तस्मात्सर्वेषु कालेषु"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.7॥
+॥8.7॥ क्योंकि इस प्रकार अन्तकालकी भावना ही अन्य शरीरकी प्राप्तिका कारण है --, इसलिये तू हर समय मेरा स्मरण कर और शास्त्राज्ञानुसार स्वधर्मरूप युद्ध भी कर।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥8.7॥ सतत-भावना प्रतिनियत-फल-प्राप्ति-निमित्तान्त्य-प्रत्यय-हेतुर्  
-इत्य् अङ्गीकृत्यानन्तर-श्लोकम् अवतारयति -- **तस्माद् इति।** विशेषण-त्रयवतो भगवद्-अनुस्मरणस्य भगवत्-प्राप्ति-हेतुत्वं तस्मादित्युच्यते। सर्वेषु कालेष्वादर-नैरन्तर्याभ्यां सहेति यावत्। भगवद्-अनुस्मरणे विशेषण-त्रय-साहित्यं यथा-शास्त्रम् इति द्योत्यते। भगवद्-अनुसंधानं कर्तव्यम् उक्त्वा तेन सह स्व-धर्मम् अपि कुरु युद्धमित्य् उपदिशता भगवता समुच्चयो ज्ञान-कर्मणोर् अङ्गीकृतो भातीत्याशङ्क्याह -- **मयीति।**
+इत्य् अङ्गीकृत्यानन्तर-श्लोकम् अवतारयति -- **तस्माद् इति।** विशेषण-त्रयवतो भगवद्-अनुस्मरणस्य भगवत्-प्राप्ति-हेतुत्वं तस्मादित्युच्यते। सर्वेषु कालेष्वादर-नैरन्तर्याभ्यां सहेति यावत्। भगवद्-अनुस्मरणे विशेषण-त्रय-साहित्यं यथा-शास्त्रम् इति द्योत्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् ऎप्पॊऴुदुम् ऎऩ्ऩैये निऩै। सास्तिरत्तिल् विदित्तबडि स्वदर्ममागिय युत्तत्तैच् चॆय्। वासुदेवऩागिय ऎऩ्ऩिडत्तिलेये मऩदैयुम्, पुत्तियैयुम् सॆलुत्तियवऩाय् नीसिन्दित्तवाऱु अदैये अडैवाय्। इदिल् सन्देहमिल्लै।
 
 </details>
 
@@ -37,20 +43,20 @@ title = "07 तस्मात्सर्वेषु कालेषु"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Asamsayah, there is no doubt in this matter; that arpita-mano-buddhih, by dedicating your mind and intellect; mayi; to Me; esyasi, you-you who have thus dedicated our mind and intellect to Me, Vasudeva-will attain; mam eva, Me alone, as I shall be remembered. \[When the Lord instructs Arjuna to think of Him, and at the same time engage in war, it may seem that He envisages a combination of Knowledge and action. But this is not so, because when one thinks of all actions, accessories and results that come within the purview of the mind and the intellect as Brahman, it is denied that actions etc. have any separate reality apart from Brahman. Therefore no combination is involved here.\] Besides,
+Asamsayah, there is no doubt in this matter; that arpita-mano-buddhih, by dedicating your mind and intellect; mayi; to Me; esyasi, you-you who have thus dedicated our mind and intellect to Me, Vasudeva-will attain; mam eva, Me alone, as I shall be remembered.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-क्योंकि इस प्रकार अन्तकालकी भावना ही अन्य शरीरकी प्राप्तिका कारण है --, इसलिये तू हर समय मेरा स्मरण कर और शास्त्राज्ञानुसार स्वधर्मरूप युद्ध भी कर।
+इस प्रकार मुझ वासुदेवमें जिसके मनबुद्धि अर्पित हैं ऐसा तू मुझमें अर्पित किये हुए मनबुद्धिवाला होकर मुझको ही अर्थात् मेरे यथाचिन्तित स्वरूपको ही प्राप्त हो जायगा इसमें संशय नहीं है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-मनो-बुद्धि-गोचरं क्रिया-कारक-फल-जातं सकलम् अपि ब्रह्मैवेति  
-भावयन्युध्यस्वेति ब्रुवता क्रियादि-कलापस्य ब्रह्मातिरिक्तस्याभावाभिलापान् नात्र समुच्चयो विवक्षित इत्य् अर्थः। उक्त-रीत्या स्व-धर्ममनुवर्तमानस्य प्रयोजनम् आह -- **माम् एवेति।**
+भगवद्-अनुसंधानं कर्तव्यम् उक्त्वा तेन सह स्व-धर्मम् अपि कुरु युद्धमित्य् उपदिशता भगवता समुच्चयो ज्ञान-कर्मणोर् अङ्गीकृतो भातीत्याशङ्क्याह -- **मयीति।** मनो-बुद्धि-गोचरं क्रिया-कारक-फल-जातं सकलम् अपि ब्रह्मैवेति  
+भावयन्युध्यस्वेति ब्रुवता क्रियादि-कलापस्य ब्रह्मातिरिक्तस्याभावाभिलापान् नात्र समुच्चयो विवक्षित इत्य् अर्थः। उक्त-रीत्या स्व-धर्ममनुवर्तमानस्य प्रयोजनम् आह -- **माम् एवेति।** उक्त-साधन-वशात् फल-प्राप्तौ प्रतिबन्धाभावं सूचयति -- **असंशय इति।**
 
 </details>
 
@@ -61,15 +67,15 @@ Asamsayah, there is no doubt in this matter; that arpita-mano-buddhih, by dedica
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-इस प्रकार मुझ वासुदेवमें जिसके मनबुद्धि अर्पित हैं ऐसा तू मुझमें अर्पित किये हुए मनबुद्धिवाला होकर मुझको ही अर्थात् मेरे यथाचिन्तित स्वरूपको ही प्राप्त हो जायगा इसमें संशय नहीं है।
+\[When the Lord instructs Arjuna to think of Him, and at the same time engage in war, it may seem that He envisages a combination of Knowledge and action. But this is not so, because when one thinks of all actions, accessories and results that come within the purview of the mind and the intellect as Brahman, it is denied that actions etc. have any separate reality apart from Brahman. Therefore no combination is involved here.\] Besides,
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-उक्त-साधन-वशात् फल-प्राप्तौ प्रतिबन्धाभावं सूचयति -- **असंशय इति।**
+मेलुम्
 
 </details>
 

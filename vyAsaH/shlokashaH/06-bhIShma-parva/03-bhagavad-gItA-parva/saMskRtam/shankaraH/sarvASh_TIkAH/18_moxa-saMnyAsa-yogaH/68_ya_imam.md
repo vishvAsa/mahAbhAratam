@@ -22,7 +22,13 @@ title = "68 य इमम्"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.68॥
+॥18.68॥ शास्त्र-संप्रदाय-प्रवृत्त्य्-अर्थम् उत्तर-श्लोकप्रवृत्तिं दर्शयति -- **संप्रदायस्येति।** य इत्य् अध्यापको निर्दिश्यते। परमत्वं ग्रन्थस्य निरतिशय-पुरुषार्थ-साधनत्वमित्याह -- **परमम् इति।** गोप्यत्वम् अस्य रहस्यार्थ-विषयत्वात्। यथोक्त-संवादस्य ग्रन्थतोऽर्थतश् च भक्तेषु स्थापने दृष्टान्तम् आह -- **यथेति।** मयि वासुदेवे भगवति; अनन्य-भक्ते त्वयि यथा मया ग्रन्थो ऽर्थतः स्थापितस् तथा मद्-भक्तेष्व् अन्येष्व् अपि यो ग्रन्थम् इमं स्थापयिष्यति तस्येदं फलमित्य् उत्तरत्र संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् इन्द मेलाऩ निच्च्रेयस् पलऩै मुऩ्बु कूऱप्पट्ट वाऱु किरुष्णार्जुऩ संवाद रूबमाऩ मिगवुम् रहस्यमाऩ इन्द कीदा सास्तिरत्तै ऎऩ्ऩिडम् पक्ति उळ्ळ पक्तर्गळैये केट्कच्चॆय्वाऩाग। किरन्द रूबमागवो अल्लदु अर्त्तत् तुडऩ् तॆरिविप्पायाग ऎऩ्बदु पॊरुळ्। नाऩ् ऎप्पडि उऩक्कु उबदेसम् सॆय्देऩो अव्वाऱे तॆरिविप्पायाग।
 
 </details>
 
@@ -37,7 +43,7 @@ title = "68 य इमम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-How will present; This is being stated: Krtva, entertaining; param, supreme; bhaktim, devotion; mayi, to Me, i.e., entertainting an idea thus-'A service is being rendered by me to the Lord who is the supreme Teacher'-. Tho him comes this result: esyati, he will reach; mam, Me; eva, alone. He is certainly freed. No doubt should be entertained in this regard.
+How will present; This is being stated: Krtva, entertaining; param, supreme; bhaktim, devotion; mayi, to Me, i.e., entertainting an idea thus-'A service is being rendered by me to the Lord who is the supreme Teacher'-. Tho him comes this result: esyati, he will reach; mam, Me; eva, alone. He is certainly freed. No doubt should be entertained in this regard. By the repetition of (the word) bhakti (devotion) \[In the word madbhaktesu.\], it is understood that one becomes fit for being taught (this) Scripture by virtue of devotion alone to Him.
 
 </details>
 
@@ -49,7 +55,17 @@ How will present; This is being stated: Krtva, entertaining; param, supreme; bha
 
 <details><summary>आनन्दगिरिः</summary>
 
-शास्त्र-संप्रदाय-प्रवृत्त्य्-अर्थम् उत्तर-श्लोकप्रवृत्तिं दर्शयति -- **संप्रदायस्येति।** य इत्य् अध्यापको निर्दिश्यते। परमत्वं ग्रन्थस्य निरतिशय-पुरुषार्थ-साधनत्वमित्याह -- **परमम् इति।** गोप्यत्वम् अस्य रहस्यार्थ-विषयत्वात्। यथोक्त-संवादस्य ग्रन्थतोऽर्थतश् च भक्तेषु स्थापने दृष्टान्तम् आह -- **यथेति।** मयि वासुदेवे भगवति; अनन्य-भक्ते त्वयि यथा मया ग्रन्थो ऽर्थतः स्थापितस् तथा मद्-भक्तेष्व् अन्येष्व् अपि यो ग्रन्थम् इमं स्थापयिष्यति तस्येदं फलमित्य् उत्तरत्र संबन्धः। नाभक्तायेति भक्तेर् अधिकारि-विशेषणत्वोक्तेर्मद्-भक्तेष्व् इति पुनर् भक्ति-ग्रहणमनर्थकमित्याशङ्क्याह -- **भक्तेर् इति।** शुश्रूषादि-सहकारि-राहित्यं केवल-शब्दार्थः। यद्यपि मात्र-शब्देन सूचितमेतत्तथापीतरेण स्फुटीकृतमित्य् अविरोधः। प्रश्न-पूर्वकम् अभिधान-प्रकारमभिनयति -- **कथम् इत्य्-आदिना।** भगवति भक्ति-करण-प्रकारं प्रकटयति -- **भगवत इति।**
+नाभक्तायेति भक्तेर् अधिकारि-विशेषणत्वोक्तेर्मद्-भक्तेष्व् इति पुनर् भक्ति-ग्रहणमनर्थकमित्याशङ्क्याह -- **भक्तेर् इति।** शुश्रूषादि-सहकारि-राहित्यं केवल-शब्दार्थः। यद्यपि मात्र-शब्देन सूचितमेतत्तथापीतरेण स्फुटीकृतमित्य् अविरोधः। प्रश्न-पूर्वकम् अभिधान-प्रकारमभिनयति -- **कथम् इत्य्-आदिना।** भगवति भक्ति-करण-प्रकारं प्रकटयति -- **भगवत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऱुबडियुम् पक्तियैक् कुऱिप्पिडुवदाल् मऩिदऩ् केवल पक्ति यिऩालेये सास्तिरत्तै अऱिवदऱ्कु पात्तिरऩागिऱाऩ् ऎऩ्ऱु अऱियप्पडुगिऱदु।
+
+ऎव्वाऱु केट्कच् चॆय्यवेण्डुम् ऎऩ्बदैक् कूऱुगिऱार्-
+
+ऎऩ्ऩिडत्तिल् परमबक्तियै सॆय्दु ऎऩ्ऱाल् पगवाऩुक्कुम्, कुरुविऱ्कुम् नाऩ् पणिविडै सॆय्यवेण्डुम् ऎऩ्ऱु सॆय्ब वऩ् ऎऩ्ऩै अडैन्दु मुक्ति अडैवाऩ् ऎऩ्बदिल् सन्दे हमे कॊळ्ळवेण्डियदिल्लै।
 
 </details>
 
@@ -64,7 +80,7 @@ How will present; This is being stated: Krtva, entertaining; param, supreme; bha
 
 <details><summary>गम्भीरानन्दः</summary>
 
-By the repetition of (the word) bhakti (devotion) \[In the word madbhaktesu.\], it is understood that one becomes fit for being taught (this) Scripture by virtue of devotion alone to Him. Besides,
+Besides,
 
 </details>
 
@@ -77,6 +93,12 @@ By the repetition of (the word) bhakti (devotion) \[In the word madbhaktesu.\], 
 <details><summary>आनन्दगिरिः</summary>
 
 यच्छब्दापेक्षितं पूरयति -- **तस्येति।** मामेष्यत्येवेत्यन्वयं गृहीत्वा व्याचष्टे -- **मुच्यत** **एवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
 
 </details>
 

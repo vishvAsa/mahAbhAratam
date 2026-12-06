@@ -12,19 +12,25 @@ title = "33 तस्मात्त्वमुत्तिष्ठ यशो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.33 Tasmat, therefore; tvam, you; uttistha, rise up; (and) labhasva, gain; the yasah, fame, that Arjuna has conered the Atirathas \[Atiratha-see note under 1.4.6.-Tr.\], Bhisma, Drona and others, who are unconerable even by the gods. Such fame can be acired only by virtuous actions.
+11.33 Tasmat, therefore; tvam, you; uttistha, rise up; (and) labhasva, gain; the yasah, fame, that Arjuna has conered the Atirathas \[Atiratha-see note under 1.4.6.-Tr.\], Bhisma, Drona and others, who are unconerable even by the gods.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.33॥ क्योंकि ऐसा है --, इसलिये तू खड़ा हो और देवोंसे भी न जीते जानेवाले भीष्म; द्रोण आदि महारथियोंको अर्जुनने जीत लिया ऐसे निर्मल यशको लाभ कर। ऐसा यश पुण्योंसे ही मिलता है। दुर्योधनादि शत्रुओंको जीतकर समृद्धिसम्पन्न निष्कण्टक राज्य भोग।
+॥11.33॥ क्योंकि ऐसा है --, इसलिये तू खड़ा हो और देवोंसे भी न जीते जानेवाले भीष्म; द्रोण आदि महारथियोंको अर्जुनने जीत लिया ऐसे निर्मल यशको लाभ कर।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.33॥ तवौदासीन्येऽपि प्रतिकूलानीकस्था मत्प्रातिकूल्यादेव न भविष्यन्तीत्येवं यस्मान्निश्चितं तस्मात्त्वदौदासीन्यमकिंचित्करमित्याह -- **यस्मादिति।** उत्तिष्ठ युद्धायोन्मुखीभवेत्यर्थः। यशोलाभमभिनयति -- **भीष्मेति।** किं तेनापुमर्थेनेत्याशङ्क्याह -- **पुण्यैरिति।**
+॥11.33॥ तवौदासीन्येऽपि प्रतिकूलानीकस्था मत्प्रातिकूल्यादेव न भविष्यन्तीत्येवं यस्मान्निश्चितं तस्मात्त्वदौदासीन्यमकिंचित्करमित्याह -- **यस्मादिति।** उत्तिष्ठ युद्धायोन्मुखीभवेत्यर्थः। यशोलाभमभिनयति -- **भीष्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् नी ऎऴुन्दिरुप्पायाग। तेवर्गळालुम् वॆल्लमुडि याद पीष्मर्, त्रोणर् मुदलिय अदिरदर्गळै अर्जुऩऩ् वॆऩ् ऱाऩ् ऎऩ्ऱबुण्यङ्गळिऩाल् मट्टुमे किडैक्कुम् पुगऴ् उऩक्कु किडैक्कुम्। तुरियोदऩऩ् मुदलिय सत्रुक्कळै वॆऩ्ऱु ऎदिरिगळऱ्ऱराज्जियम् मुऴुवदैयुम् अऩुबविप्पायाग।
 
 </details>
 
@@ -39,19 +45,25 @@ title = "33 तस्मात्त्वमुत्तिष्ठ यशो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Jitva, by defeating; satrun, the enemies, Duryodhana and others; bhunksva, enjoy; a rajyam, kingdom; that is samrddham, propersous, free from enemies and obstacles. Ete, these; nihatah, have been definitely killed, made lifeless; eva maya, verily by Me; eva purvam, even earlier. Bhava, be you; nimitta-matram, merely an instrument, O Savyasachin. Arjuna was called so because he could shoot arrows even with his left hand.
+Such fame can be acired only by virtuous actions. Jitva, by defeating; satrun, the enemies, Duryodhana and others; bhunksva, enjoy; a rajyam, kingdom; that is samrddham, propersous, free from enemies and obstacles. Ete, these; nihatah, have been definitely killed, made lifeless; eva maya, verily by Me; eva purvam, even earlier. Bhava, be you; nimitta-matram, merely an instrument, O Savyasachin. Arjuna was called so because he could shoot arrows even with his left hand.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ये सब ( शूरवीर ) मेरेद्वारा निःसन्देह पहले ही मारे हुए हैं अर्थात् प्राणविहीन किये हुए हैं। हे सव्यसाचिन् तू केवल निमित्तमात्र बन जा। बायें हाथसे भी बाण चलानेका अभ्यास होनेके कारण अर्जुन सव्यसाची कहलाता है।
+ऐसा यश पुण्योंसे ही मिलता है। दुर्योधनादि शत्रुओंको जीतकर समृद्धिसम्पन्न निष्कण्टक राज्य भोग। ये सब ( शूरवीर ) मेरेद्वारा निःसन्देह पहले ही मारे हुए हैं अर्थात् प्राणविहीन किये हुए हैं। हे सव्यसाचिन् तू केवल निमित्तमात्र बन जा। बायें हाथसे भी बाण चलानेका अभ्यास होनेके कारण अर्जुन सव्यसाची कहलाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-राज्यभोगेऽपेक्षिते किमनपेक्षितेनेत्याशङ्क्याह -- **जित्वेति।** भीष्मादिष्वतिरथेषु सत्सु कुतो जयाशङ्केत्याशङ्क्याह -- **मयैवैत इति।** तर्हि मृतमारणार्थं न मे प्रवृत्तिस्तत्राह -- **निमित्तेति।** सव्यसाचीपदं विभजते -- **वामेनेति।**
+किं तेनापुमर्थेनेत्याशङ्क्याह -- **पुण्यैरिति।** राज्यभोगेऽपेक्षिते किमनपेक्षितेनेत्याशङ्क्याह -- **जित्वेति।** भीष्मादिष्वतिरथेषु सत्सु कुतो जयाशङ्केत्याशङ्क्याह -- **मयैवैत इति।** तर्हि मृतमारणार्थं न मे प्रवृत्तिस्तत्राह -- **निमित्तेति।** सव्यसाचीपदं विभजते -- **वामेनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩ्ऩाल् मुऩ्बे अवर्गळुडैय पिराणऩ्गळ् निच्चयमाग इल्लामल् सॆय्यप्पट्टदु। इडदु कैगळालुम् पाणङ्गळै विडुव तिल् सामर्त्तियम् उळ्ळवऩे! नी निमित्तमात्तिरमाय् इरु।
 
 </details>
 

@@ -11,7 +11,7 @@ title = "14 असौ मया"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-16.14 Asau, that; unconerable satruh, enemy, named Devadatta; hatah, has been killed; naya, by me; and hanisye, I shall kill; aparan, the other wretched ones. What will these pitiable persons do; There is none eal to me at all.
+16.14 Asau, that; unconerable satruh, enemy, named Devadatta; hatah, has been killed; naya, by me; and hanisye, I shall kill; aparan, the other wretched ones.
 
 </details>
 
@@ -23,7 +23,13 @@ title = "14 असौ मया"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.14॥ यथोक्ते मदभिप्राये प्रतिबन्धकः शत्रुरपि न संभवतीत्याह -- **असाविति।** त्वत्तो विहीनानां त्वया परिभवेऽपि त्वत्तुल्यानां शत्रूणां परिभवो निश्चितो न भवतीत्याशङ्क्याह -- **सर्वथेति।**
+॥16.14॥ यथोक्ते मदभिप्राये प्रतिबन्धकः शत्रुरपि न संभवतीत्याह -- **असाविति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द तेवदत्तऩ् ऎऩ्ऱबॆयरुडैयवऩ् ऎऩ्ऩाल् कॊल्लप्पट्टाऩ्। वॆल्लुवदऱ्कु अरिय विरोदियै नाऩ् कॊल्लुवेऩ्। अव्वाऱे मऱ्ऱबगैवरैयुम् वॆल्वेऩ्। मिक्क पलम् कुऱैन्दवर्गळागिय तबस्विगळाल् ऎऩ्ऩ सॆय्य मुडियुम्? ऎव्वगैयालुम् ऎऩक्कु समाऩमाग ऎवरुम् इल्लै। नाऩ्दाऩ् ईच्वरऩ्, नाऩ् पोगि। ऎल्लाप् पिरगारमागवुम् पुत्तिरर्गळ्, पेरऩ्मार्गळ्, सॊन्दक्कारर्गळ् ऎऩ्ऱु ऎल्लोरैयुम् अडैयप् पॆऱ्ऱवऩाग इरुक्किऱेऩ्। नाऩ् मऩिदऩ्। अदु मट् टुमल्ल, पलवाऩागवुम् सुगियागवुम् इरुक्किऱेऩ्। मऱ्ऱवर्गळ् पूमियिऩ् पारत्तिऩ् पॊरुट्टु पिऱन्दवर्गळ्।
 
 </details>
 
@@ -39,7 +45,7 @@ title = "14 असौ मया"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Aham, I; am the isvarah, lord; I am the bhogi, enjoyer; and I am siddhah, well-established in every respect-I am blessed with sons, and grandsons born of sons and daughters. Not only am I a man, but I am also balavan, mighty; and I myself am sukhi, happpy; others are born to be but a burden to the earth!
+What will these pitiable persons do; There is none eal to me at all. Aham, I; am the isvarah, lord; I am the bhogi, enjoyer; and I am siddhah, well-established in every respect-I am blessed with sons, and grandsons born of sons and daughters. Not only am I a man, but I am also balavan, mighty; and I myself am sukhi, happpy; others are born to be but a burden to the earth!
 
 </details>
 
@@ -51,7 +57,7 @@ Aham, I; am the isvarah, lord; I am the bhogi, enjoyer; and I am siddhah, well-e
 
 <details><summary>आनन्दगिरिः</summary>
 
-ऐश्वर्यातिरेकेऽपि कुतस्ते भोगसामर्थ्यमित्याशङ्क्याह -- **अहमिति।** सिद्धत्वमेव स्फुटयति -- **संपन्न इति।** बलवानोजस्वी; सुखी रोगरहितः।
+त्वत्तो विहीनानां त्वया परिभवेऽपि त्वत्तुल्यानां शत्रूणां परिभवो निश्चितो न भवतीत्याशङ्क्याह -- **सर्वथेति।** ऐश्वर्यातिरेकेऽपि कुतस्ते भोगसामर्थ्यमित्याशङ्क्याह -- **अहमिति।** सिद्धत्वमेव स्फुटयति -- **संपन्न इति।** बलवानोजस्वी; सुखी रोगरहितः।
 
 </details>
 

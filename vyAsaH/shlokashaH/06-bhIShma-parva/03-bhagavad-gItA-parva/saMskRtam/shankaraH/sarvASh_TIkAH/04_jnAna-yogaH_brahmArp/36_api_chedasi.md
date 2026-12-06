@@ -11,20 +11,26 @@ title = "36 अपि चेदसि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.36 Api cet asi, even if you be; papa-krt-tamah, the worst sinner, extremely sinful; sarvhyah, among all; paphyah, the sinners (papa, lit. sin, means here sinner) ; still santarisyasi, you will cross over; sarvam, all; the vrjinam, wickedness, the ocean of wickedness, sin; \[Ast. reads papa-samudram, (ocean of sin) in place of papam.-Tr.\] jnana-plavena eva, with the raft of Knowledge alone, by using Knowledge alone as a float. Here \[Here, in the scriptures imparting spiritual instructions.\], righteousness (formal religious observance), too, is said to be an evil in the case of one aspiring for Liberation.
+4.36 Api cet asi, even if you be; papa-krt-tamah, the worst sinner, extremely sinful; sarvhyah, among all; paphyah, the sinners (papa, lit. sin, means here sinner) ; still santarisyasi, you will cross over; sarvam, all; the vrjinam, wickedness, the ocean of wickedness, sin; \[Ast. reads papa-samudram, (ocean of sin) in place of papam.-Tr.\] jnana-plavena eva, with the raft of Knowledge alone, by using Knowledge alone as a float.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.36॥ इस ज्ञान का माहात्म्य क्या है ( सो सुन ) यदि तू पाप करने वाले सब पापियों से अधिक पाप करनेवाला अति पापी भी है तो भी ज्ञानरूप नौका द्वारा अर्थात् ज्ञान को ही नौका बनाकर समस्त पापरूप समुद्रसे अच्छी तरह पार उतर जायगा। यहाँ मुमुक्षु के लिये धर्म भी पाप ही कहा जाता है।
+॥4.36॥ इस ज्ञान का माहात्म्य क्या है ( सो सुन ) यदि तू पाप करने वाले सब पापियों से अधिक पाप करनेवाला अति पापी भी है तो भी ज्ञानरूप नौका द्वारा अर्थात् ज्ञान को ही नौका बनाकर समस्त पापरूप समुद्रसे अच्छी तरह पार उतर जायगा।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥4.36॥ ज्ञानस्य प्रकारान्तरेण प्रशंसां प्रस्तौति **किञ्चेति।** पाप-कारिभ्यः सर्वेभ्यः सकाशाद् अतिशयेन  
-पाप-कारित्वमेकस्मिन्नसंभावितम् अपि ज्ञानमाहात्म्य-प्रसिद्ध्य्-अर्थम् अङ्गीकृत्य ब्रवीति **अपि चेद् इति।**
+पाप-कारित्वमेकस्मिन्नसंभावितम् अपि ज्ञानमाहात्म्य-प्रसिद्ध्य्-अर्थम् अङ्गीकृत्य ब्रवीति **अपि चेद् इति।** ब्रह्मात्मैक्य-ज्ञानस्य सर्व-पाप-निवर्तकत्वेन माहात्म्यम् इदानीं प्रकटयति **सर्वम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला पाबिक्कळैक् काट्टिलुम् अदिग पाबम् सॆय्दवर् अदिबाबि। अव्वाऱु अदिबाबियाग इरुन्दालुम् ञाऩ ओडत्तिऩाल् ऎऩ्ऱाल् ञाऩत्तैये ओडमाक्कि पाबरूब समुत्तिरत्तै सुलबमाग नऩ्ऱाग कडन्दुविडुवाय्। इङ्गु मुमूक्षविऱ्कु पुण्यमुम् पाबम् ऎऩ्ऱे करुदप्पडुगिऱदु।
 
 </details>
 
@@ -37,13 +43,25 @@ title = "36 अपि चेदसि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-How Knowledge destroys sin is being told with the help of an illustration:
+Here \[Here, in the scriptures imparting spiritual instructions.\], righteousness (formal religious observance), too, is said to be an evil in the case of one aspiring for Liberation. How Knowledge destroys sin is being told with the help of an illustration:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यहाँ मुमुक्षु के लिये धर्म भी पाप ही कहा जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ब्रह्मात्मैक्य-ज्ञानस्य सर्व-पाप-निवर्तकत्वेन माहात्म्यम् इदानीं प्रकटयति **सर्वम् इति।** अधर्मे निवृत्ते ऽपि धर्म-प्रतिबन्धाज्ज्ञानवतो ऽपि मोक्षः संभवतीत्याशङ्क्याह **धर्मो ऽपीति।** इहेत्य्-अध्यात्म-शास्त्रं गृह्यते।
+अधर्मे निवृत्ते ऽपि धर्म-प्रतिबन्धाज्ज्ञानवतो ऽपि मोक्षः संभवतीत्याशङ्क्याह **धर्मो ऽपीति।** इहेत्य्-अध्यात्म-शास्त्रं गृह्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩम् ऎव्वाऱु पाबत्तैप् पोक्कुगिऱदु ऎऩ्बदै तिरुष्टान्दम् मूलमागक् कूऱुगिऱार्।
 
 </details>
 

@@ -11,7 +11,7 @@ title = "19 इति क्षेत्रम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.19 Iti, thus; uktam, has been spoken-commencing from 'I shall speak of that which is to be known' (12) and ending with 'It is spoken of as beyond darkness' (17); samasatah, in brief; the ksetram, field -beginning with the 'great elements' and ending with 'for titude' (5,6); tatha, as also; jnanam, Knowledge-beginning from 'humility' (7) and ending with 'contemplation on the Goal of the knowledge of Reality' (11); and the jneyam, Knowable. All this has been stated by way of summarizing the purport of the Vedas and the Gita.
+13.19 Iti, thus; uktam, has been spoken-commencing from 'I shall speak of that which is to be known' (12) and ending with 'It is spoken of as beyond darkness' (17); samasatah, in brief; the ksetram, field -beginning with the 'great elements' and ending with 'for titude' (5,6); tatha, as also; jnanam, Knowledge-beginning from 'humility' (7) and ending with 'contemplation on the Goal of the knowledge of Reality' (11); and the jneyam, Knowable.
 
 </details>
 
@@ -27,6 +27,12 @@ title = "19 इति क्षेत्रम्"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु महाबूद मुदल् त्रुदि(तैरियम्) वरैयिलुम् क्षेत्तिरम् ऎऩ्ऱुम् अव्वाऱे अमाऩित्तुवादि मुदल् तत्तुव ञाऩम् वरैयिलुम् ञाऩम् ऎऩ्ऱुम्, ञेय वस्तु ऎऩ्बदु ञेयम् यत्तत् मुदल् आरम्बित्तु तमस: परमुच्यदे वरैयिलुम् सुरुक्कमाग कूऱप्पट्टदु।
+
+</details>
+
 </details>
 
   
@@ -38,13 +44,27 @@ title = "19 इति क्षेत्रम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Who is fit for this true knowledge; The answer is: madbhaktah, My devotee, who attributes the fact of being the Self of all to Me who am God, Vasudeva, the Omniscient, the supreme Teacher, (and) whose conviction has been saturated with the idea that whatever he sees, hears or touches, all that verily is Lord Vasudeva.
+All this has been stated by way of summarizing the purport of the Vedas and the Gita. Who is fit for this true knowledge; The answer is: madbhaktah, My devotee, who attributes the fact of being the Self of all to Me who am God, Vasudeva, the Omniscient, the supreme Teacher, (and) whose conviction has been saturated with the idea that whatever he sees, hears or touches, all that verily is Lord Vasudeva.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह सब वेदोंका और गीताका अर्थ इकट्ठा करके कहा गया है। इस यथार्थ ज्ञानका अधिकारी कौन है; सो कहा जाता है -- मेरा भक्त अर्थात् मुझ सर्वज्ञ; परमगुरु; वासुदेव परमेश्वरमें अपने सारे भावोंको जिसने अर्पण कर दिया है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-पूर्वार्धं विभजते -- **इत्येवमिति।**
+पूर्वार्धं विभजते -- **इत्येवमिति।** वक्तव्यान्तरे सति किमिति त्रितयमेव संक्षिप्योपसंहृतं तत्राह -- **एतावानिति।** उत्तरार्धमाकाङ्क्षाद्वारावतारयति -- **अस्मिन्निति।** ईश्वरे समर्पितसर्वात्मभावमेवाभिनयति -- **यत्पश्यतीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला वेदङ्गळिऩ् अर्त्तङ्गळुम्, कीदैयिऩ् अर्त्तङ्गळुम् इव्वळवुदाऩ् ऎऩ्ऱु कूऱप्पट्टदु। इन्द सम्यक् तर्सऩत् तिल् (यदार्त्त ञाऩत्तिल्) ऎवर् अदिगारि ऎऩ्ऱु कूऱप्पडुगिऱदु।
+
+ऎऩ्ऩुडैय पक्तऩ् ईस्वरऩाऩ, सर्वक्ञऩाऩ, परम् कुरु वाऩ वासुदेवऩाऩ ऎऩ्ऩिडत्तिल् वैत्त सर्वात्म पावऩै यिऩाल् ऎदैप् पार्क्किऱाऩो, केट्किऱाऩो, तॊडुगिऱाऩो अवै ऎल्लाम् पगवाऩ् वासुदेवऩे ऎऩ्ऱ निच्चयमाऩ पुत्ति ऎवऩुक्कु उळ्ळदो अवऩ् ऎऩ्ऩुडैय पक्तऩ्।
 
 </details>
 
@@ -64,13 +84,13 @@ Vijnaya, by understanding; etat, this, the aforesaid true knowledge; he upa-pady
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यह सब वेदोंका और गीताका अर्थ इकट्ठा करके कहा गया है। इस यथार्थ ज्ञानका अधिकारी कौन है; सो कहा जाता है -- मेरा भक्त अर्थात् मुझ सर्वज्ञ; परमगुरु; वासुदेव परमेश्वरमें अपने सारे भावोंको जिसने अर्पण कर दिया है।
+जिस किसी भी वस्तुको देखता; सुनता और स्पर्श करता है; उस सबमें सब कुछ भगवान् वासुदेव ही है ऐसी निश्चित बुद्धिवाला जो मेरा भक्त है।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-वक्तव्यान्तरे सति किमिति त्रितयमेव संक्षिप्योपसंहृतं तत्राह -- **एतावानिति।**
+ऎवऩ् सम्यक्तर्सऩत्तैक् कूऱप्पट्टवाऱु अऱिन्दु ऎऩ्ऩुडैय परमात्म पावत्तै अडैगिऱाऩो अवऩ् मोक्षत्तै अडैगिऱाऩ्।
 
 </details>
 
@@ -87,15 +107,9 @@ There in the Seventh Chapter have been presented the two aspects \[Cf. 15.16-18.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-जिस किसी भी वस्तुको देखता; सुनता और स्पर्श करता है; उस सबमें सब कुछ भगवान् वासुदेव ही है ऐसी निश्चित बुद्धिवाला जो मेरा भक्त है।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-उत्तरार्धमाकाङ्क्षाद्वारावतारयति -- **अस्मिन्निति।** ईश्वरे समर्पितसर्वात्मभावमेवाभिनयति -- **यत्पश्यतीति।**
+अङ्गु एऴावदु अत्तियायत्तिल् ईस्वरऩुडैय क्षेत्र, क्षेत्रक्ञ रूबमाऩ परम्, अबरम् आगिय इरण्डु पिरगिरुदिगळ् उबदेसिक्कप्पट्टदु। (इन्द इरण्डु पिरगिरुदिगळुम्) ऎल्ला पूदङ् गळुक्कुम् कारणमाय् इरुक्किऩ्ऱऩ ऎऩ्ऱु कूऱप्पट्टदु। ऎल्ला पूदङ्गळुक्कु ऎव्वाऱु क्षेत्र क्षेत्रक्ञ रूबमाऩ इरण्डु प्रक्रुदिगळुम् कारणमागिऱदु ऎऩ्ऱ इन्द अर्त्तत्तै इप्पॊऴुदु कूऱुगिऱार्।
 
 </details>
 

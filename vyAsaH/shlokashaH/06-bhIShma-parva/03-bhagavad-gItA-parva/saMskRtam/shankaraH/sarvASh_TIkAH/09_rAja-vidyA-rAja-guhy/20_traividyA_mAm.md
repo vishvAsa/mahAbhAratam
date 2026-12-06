@@ -12,7 +12,7 @@ title = "20 त्रैविद्या माम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.20 Those, again, who are ignorant and desirous of pleasures, trai-vidyah, who are versed in the three Vedas, who know the Rk, Yajus and Sama Vedas; somapah, who are drinkers of Soma; and who, as a result of that very drinking of Soma, are puta-papah, purified of sin; prarthayante, pray for; the svargatim, heavenly goal, the attainment of heaven-heaven itself being the goal \[Ast. adds this portion-svareva gatih, heaven itself being the goal.-Tr.\]-; istva, by worshipping; mam, Me, existing in the forms of gods such as the Vasus and others; yajnaih, through sacrifices such as the Agnistoma etc. And asadya, having reached; surendra-lokam, the place (world) of the kind of gods, of Indra; (which is) punyam, the result of righteousness; te, they; asnanti, enjoy; divi, in heaven; the devyan, divine, heavenly, supernatural;; deva-bhogan, pleasures of gods.
+9.20 Those, again, who are ignorant and desirous of pleasures, trai-vidyah, who are versed in the three Vedas, who know the Rk, Yajus and Sama Vedas; somapah, who are drinkers of Soma; and who, as a result of that very drinking of Soma, are puta-papah, purified of sin; prarthayante, pray for; the svargatim, heavenly goal, the attainment of heaven-heaven itself being the goal \[Ast. adds this portion-svareva gatih, heaven itself being the goal.-Tr.\]-; istva, by worshipping; mam, Me, existing in the forms of gods such as the Vasus and others; yajnaih, through sacrifices such as the Agnistoma etc.
 
 </details>
 
@@ -24,7 +24,13 @@ title = "20 त्रैविद्या माम्"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.20॥ भगवद्-भक्तानाम् अपि निष्कामाना(णा)मेव मुक्तिर् इति दर्शयितुं सकामानां पुंसां संसारम् अवतारयति -- **ये पुनर् इति।** तिस्रो विद्या अधीयते विदन्तीति वा; त्रैविद्या वेद-विदस् तद् आह -- **ऋग् इति।** वस्वादीत्यादि-शब्देन सवन-द्वयेशानाद् इत्यारुद्राश् च गृह्यन्ते। शुद्ध-किल्बिषाः निरस्त-पापा इति यावत्।
+॥9.20॥ भगवद्-भक्तानाम् अपि निष्कामाना(णा)मेव मुक्तिर् इति दर्शयितुं सकामानां पुंसां संसारम् अवतारयति -- **ये पुनर् इति।** तिस्रो विद्या अधीयते विदन्तीति वा; त्रैविद्या वेद-विदस् तद् आह -- **ऋग् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+रिक्, यजुर्, सामम् ऎऩप्पडुम् मूऩ्ऱु वेदङ्गळैयुम् अऱिन्द वर्गळायुम् सोमबाऩत्तैप् परुगियवर्गळायुम् सोमबाऩत्तैप् परुगियदाल् पाबमऱ्ऱवर्गळायुम् उळ्ळ सगामबुरुषर्गळ् वसु मुद लिय तेवर्गळुडैय रूबत्तिल् इरुक्कुम् परमात्मावागिय ऎऩ्ऩै अक्ऩिष्टोमादि यक्ञङ्गळ् मूलमाग पूजै सॆय्दु सुवर्गत्तै अडैवदऱ्कु पिरार्त्तिक्किऱार्गळ्। अवर्गळ् नूऱुयागमुडैय इन् दिरऩदु उलगै पुण्यत्तिऩ् पयऩाग अडैन्दु अङ्गुळ्ळ तिव्य माऩ तेवर्गळुडैय पोगङ्गळै अऩुबविक्किऱार्गळ्।
 
 </details>
 
@@ -35,9 +41,21 @@ title = "20 त्रैविद्या माम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+And asadya, having reached; surendra-lokam, the place (world) of the kind of gods, of Indra; (which is) punyam, the result of righteousness; te, they; asnanti, enjoy; divi, in heaven; the devyan, divine, heavenly, supernatural;; deva-bhogan, pleasures of gods.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 वे अपने पुण्यके फलस्वरूप इन्द्रके स्थानको पाकर स्वर्गमें देवताओंके दिव्य भोगोंको भोगते हैं अर्थात् देवताओंके जो स्वर्गमें होनेवाले अप्राकृत भोग हैं उनको भोगते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+वस्वादीत्यादि-शब्देन सवन-द्वयेशानाद् इत्यारुद्राश् च गृह्यन्ते। शुद्ध-किल्बिषाः निरस्त-पापा इति यावत्।
 
 </details>
 

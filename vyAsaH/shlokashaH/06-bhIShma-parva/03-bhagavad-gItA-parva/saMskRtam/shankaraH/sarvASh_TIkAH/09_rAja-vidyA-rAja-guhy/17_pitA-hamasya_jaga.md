@@ -10,7 +10,7 @@ title = "17 पिताऽहमस्य जगतो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.17 Asya, of this; jagatah, world; aham, I; am pita, the father; mata, the mother; dhata, ordainer, dispenser of the results of their actions to the creatures; (and the) pirtamahah, grand-father. I am the vedayam, knowable-that which has to be known; the pavitram, sanctifier; \[Virtuous actions.\] and the onkarah, syllable Om; eva ca, as also Rk, Sama and Yajus. \[Brahman, which has to be known, is realizable through Om, regarding which fact the three Vedas are the authority. The ca (as also) is suggestive of the Atharva-veda.\] Moreover,
+9.17 Asya, of this; jagatah, world; aham, I; am pita, the father; mata, the mother; dhata, ordainer, dispenser of the results of their actions to the creatures; (and the) pirtamahah, grand-father. I am the vedayam, knowable-that which has to be known; the pavitram, sanctifier; \[Virtuous actions.\] and the onkarah, syllable Om; eva ca, as also Rk, Sama and Yajus.
 
 </details>
 
@@ -22,7 +22,14 @@ title = "17 पिताऽहमस्य जगतो"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.17॥ इतश् च भगवतः सर्वात्मकत्वमनुमन्तव्यमित्याह -- **किञ्चेति।** पवित्रं पूयते ऽनेनेति व्युत्पत्त्या परिशुद्धि-कारणं पुण्यं कर्मेत्याह -- **पावनम् इति।**
+॥9.17॥ इतश् च भगवतः सर्वात्मकत्वमनुमन्तव्यमित्याह -- **किञ्चेति।** पवित्रं पूयते ऽनेनेति व्युत्पत्त्या परिशुद्धि-कारणं पुण्यं कर्मेत्याह -- **पावनम् इति।** वेदितव्ये ब्रह्मणि वेदन-साधनम्  
+ओङ्कारस्तत्र प्रमाणमृगादि। चकाराद् अथर्वाङ्गिरसो गृह्यन्ते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द जगत्तिऩ् तन्दैयुम् नाऩे। तायुम् नाऩे। पिराणिगळुक्कु (अवर्गळिऩ् कर्मङ्गळुक्कु एऱ्ऱवाऱु) कर्मबलऩ्गळैप् पिरित्तुक् कॊडुप्पवऩुम् नाऩे। तन्दैयिऩ् तन्दैयुम् अऱियप्पड वेण्डियदुम् पुऩिदमाऩदुम्, ओम्गारमुम्, रिक्,यजुर्, साम वेदङ्गळुम् नाऩे।
 
 </details>
 
@@ -32,10 +39,15 @@ title = "17 पिताऽहमस्य जगतो"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-वेदितव्ये ब्रह्मणि वेदन-साधनम्  
-ओङ्कारस्तत्र प्रमाणमृगादि। चकाराद् अथर्वाङ्गिरसो गृह्यन्ते।
+\[Brahman, which has to be known, is realizable through Om, regarding which fact the three Vedas are the authority. The ca (as also) is suggestive of the Atharva-veda.\] Moreover,
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
 
 </details>
 

@@ -12,7 +12,7 @@ title = "65 मन्मना भव"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.65 Bhava manmana, have your mind fixed on Me; be mad-bhaktah, My devotee; be a madyaji,sacrificer to Me, be engaged in sacrifices to Me; namaskuru, bow down; mam, to Me. Offer ever your salutations to Me alone.
+18.65 Bhava manmana, have your mind fixed on Me; be mad-bhaktah, My devotee; be a madyaji,sacrificer to Me, be engaged in sacrifices to Me; namaskuru, bow down; mam, to Me.
 
 </details>
 
@@ -24,7 +24,13 @@ title = "65 मन्मना भव"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.65॥
+॥18.65॥ तदेव प्रश्नद्वारा विवृणोति -- **किं तदित्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩ्ऩैये सिन्दिप्पवऩाग आगु। ऎऩ्ऩुडैय पक्तऩाग वुम्, ऎऩ्ऩैये पजिप्पवऩागवुम् आगु। ऎऩ्ऩैये पजऩै सॆय्। ऎऩ्ऩैये नमस्कारम् सॆय्।
 
 </details>
 
@@ -38,7 +44,7 @@ title = "65 मन्मना भव"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Continuing thus in them, by surrendering all ends, means and needs to Vasudeva only, esyasi, you will come; mam, to Me; eva, alone.
+Offer ever your salutations to Me alone. Continuing thus in them, by surrendering all ends, means and needs to Vasudeva only, esyasi, you will come; mam, to Me; eva, alone.
 
 </details>
 
@@ -50,7 +56,13 @@ Continuing thus in them, by surrendering all ends, means and needs to Vasudeva o
 
 <details><summary>आनन्दगिरिः</summary>
 
-तदेव प्रश्नद्वारा विवृणोति -- **किं तदित्यादिना।** उत्तरार्धं व्याचष्टे -- **तत्रेति।** एवमुक्तया रीत्या वर्तमानस्त्वं तस्मिन्नेव वासुदेवे भगवत्यर्पितसर्वभावो मामेवागमिष्यसीति संबन्धः।
+उत्तरार्धं व्याचष्टे -- **तत्रेति।** एवमुक्तया रीत्या वर्तमानस्त्वं तस्मिन्नेव वासुदेवे भगवत्यर्पितसर्वभावो मामेवागमिष्यसीति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुन्दुगॊण्डु वासुदेवऩागिय ऎऩ्ऩिडत्तिल् ऎल्ला सादऩ सात्तियङ्गळिऩ् पिरयोजऩङ्गळै अर्प्पित्तदऩ् पिरयोजऩमागिय ऎऩ्ऩैये अडैवाय्। इन्द विषयत्तिल् उऩक्कु सत्तियम् सॆय्गिऱेऩ्। एऩॆऩिल् ऎऩक्कु नी पिरियमाऩव ऩाय् इरुक्किऱाय्।
 
 </details>
 
@@ -63,7 +75,13 @@ Continuing thus in them, by surrendering all ends, means and needs to Vasudeva o
 
 <details><summary>गम्भीरानन्दः</summary>
 
-(This) satyam, truth: do I pratijane, promise; te, to you, i.e. in this matter I make this true promise. For, asi, you are; priyah, dear; me, to Me. The idea conveyed by the passage is: Having thus understood that the Lord is true in His pormise, and knowing for certain that liberation is the unfailing result of devotion to the Lord, one should have dedication to God as his only supreme goal.
+(This) satyam, truth: do I pratijane, promise; te, to you, i.e. in this matter I make this true promise. For, asi, you are; priyah, dear; me, to Me.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस विषयमें मैं तुझसे सत्य प्रतिज्ञा करता हूँ क्योंकि तू मेरा प्रिय है।
 
 </details>
 
@@ -77,19 +95,25 @@ Continuing thus in them, by surrendering all ends, means and needs to Vasudeva o
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Having summed up surrender to God as the highest secret of steadiness in Karma-yoga, there-after, with the idea that complete realization, which is the fruit of adherence to Karma-yoga and which has been enjoined in all the Upanisads, has to be spoken about, the Lord says:
+The idea conveyed by the passage is: Having thus understood that the Lord is true in His pormise, and knowing for certain that liberation is the unfailing result of devotion to the Lord, one should have dedication to God as his only supreme goal. Having summed up surrender to God as the highest secret of steadiness in Karma-yoga, there-after, with the idea that complete realization, which is the fruit of adherence to Karma-yoga and which has been enjoined in all the Upanisads, has to be spoken about, the Lord says:
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इस विषयमें मैं तुझसे सत्य प्रतिज्ञा करता हूँ क्योंकि तू मेरा प्रिय है। कहनेका अभिप्राय यह है कि इस प्रकार भगवान्को सत्यप्रतिज्ञ जानकर तथा भगवान्की भक्तिका फल निःसन्देह -- ऐकान्तिक मोक्ष है -- यह समझकर; मनुष्यको केवल एकमात्र भगवान्की शरणमें ही तत्पर हो जाना चाहिये।
+कहनेका अभिप्राय यह है कि इस प्रकार भगवान्को सत्यप्रतिज्ञ जानकर तथा भगवान्की भक्तिका फल निःसन्देह -- ऐकान्तिक मोक्ष है -- यह समझकर; मनुष्यको केवल एकमात्र भगवान्की शरणमें ही तत्पर हो जाना चाहिये।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 सत्यप्रतिज्ञाकरणे हेतुमाह -- **यत इति।** इदानीं वाक्यार्थं श्रेयोऽर्थिनां प्रवृत्त्युपयोगित्वेन संगृह्णाति -- **एवमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु पगवाऩुडैय सत्य पिरदिक्ञैयै अऱिन्दु पग वाऩै पक्ति सॆय्वदिऩाल् अवसियम् मोक्षबलऩ् किडैक्कुम् ऎऩ्ऱु अऱिन्दु पगवाऩै सरणडैदलिलेये ईडुबाडु एऱ्पड वेण्डुम् ऎऩ्बदु वाक्कियार्त्तमागुम्।
 
 </details>
 

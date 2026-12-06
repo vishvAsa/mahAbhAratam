@@ -11,19 +11,25 @@ title = "13 अप्रकाशोऽप्रवृत्तिश्च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.13 Kuru-nandana, O descendant of the Kuru dynasty; when the ality of tamas vivrddhe, predominates; etani, these indications; eva, surely; jayante, come into being; extreme aprakasah, non-discrimination; and apravrttih, inactivity; its \[i.e. of non-discrimination.\] effects, pramadah, in-advertence; and mohah, delusion, i.e. stupidity, which is a from of non-discrimination. Whatever result is achieved even after death, that is also owing to attachment and desire; every-thing is certainly caused by the alities.
+14.13 Kuru-nandana, O descendant of the Kuru dynasty; when the ality of tamas vivrddhe, predominates; etani, these indications; eva, surely; jayante, come into being; extreme aprakasah, non-discrimination; and apravrttih, inactivity; its \[i.e. of non-discrimination.\] effects, pramadah, in-advertence; and mohah, delusion, i.e. stupidity, which is a from of non-discrimination.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.13॥
+॥14.13॥ हे कुरुनन्दन अप्रकाश अर्थात् अत्यन्त अविवेक; प्रवृत्तिका अभाव; उसका कार्य प्रमाद और मोह अर्थात् अविवेकरूप मूढ़ता -- ये सब चिह्न तमोगुणकी वृद्धि होनेपर उत्पन्न होते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.13॥
+॥14.13॥ उद्भूतस्य तमसो लिङ्गम् आह -- **अप्रकाश इति।** सर्वथैव ज्ञान-कर्मणोर् अभावो विशेषणाभ्याम् उक्तः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे कुरुनन्दऩ! अप्पिरगास ऎऩ्ऱाल् मिगुन्द अविवेगत्तिऩाल् पिरविर्त्तिक्कामल् इरुप्पदु। अदऩुडैय कारियङ्गळ् पिर मादमुम्, मोहमुम् आगुम्। अदुवे अविवेगमुम्, मूडत्तऩ् मैयुमागुम्। तमोगुणमाऩदु विरुत्ति अडैयुम्बॊऴुदु इन्द लिङ्गङ्गळ् उण्डागुम्।
 
 </details>
 
@@ -37,19 +43,19 @@ title = "13 अप्रकाशोऽप्रवृत्तिश्च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-By way of showing this the Lord says:
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-हे कुरुनन्दन अप्रकाश अर्थात् अत्यन्त अविवेक; प्रवृत्तिका अभाव; उसका कार्य प्रमाद और मोह अर्थात् अविवेकरूप मूढ़ता -- ये सब चिह्न तमोगुणकी वृद्धि होनेपर उत्पन्न होते हैं।
+Whatever result is achieved even after death, that is also owing to attachment and desire; every-thing is certainly caused by the alities. By way of showing this the Lord says:
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-उद्भूतस्य तमसो लिङ्गम् आह -- **अप्रकाश इति।** सर्वथैव ज्ञान-कर्मणोर् अभावो विशेषणाभ्याम् उक्तः। तत्कार्यम् इति तच्छब्दो दर्शिता-विवेकार्थः। प्रमादो व्याख्यातः। मोहो वेदितव्यस्यान्यथा-वेदनम्। तस्यैव मौढ्यान्तरम् आह -- **अविवेक इति।** अविवेकातिशयादिना प्रवृद्धं तमो ज्ञेयम् इति भावः।
+तत्कार्यम् इति तच्छब्दो दर्शिता-विवेकार्थः। प्रमादो व्याख्यातः। मोहो वेदितव्यस्यान्यथा-वेदनम्। तस्यैव मौढ्यान्तरम् आह -- **अविवेक इति।** अविवेकातिशयादिना प्रवृद्धं तमो ज्ञेयम् इति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मरणत्तिऩ् वायिलाग ऎन्दप् पलऩ् अडैयप्पडुगिऩ्ऱदो अदुवुम् आसक्तियिऩालुम्, रागत्तिऩालुम् उण्डाऩ कुणङ्गळिऩाल् एऱ्पट्टदे ऎऩ्ऱु उणर्त्तुम् पॊरुट्टुक् कूऱुगिऱार्-
 
 </details>
 

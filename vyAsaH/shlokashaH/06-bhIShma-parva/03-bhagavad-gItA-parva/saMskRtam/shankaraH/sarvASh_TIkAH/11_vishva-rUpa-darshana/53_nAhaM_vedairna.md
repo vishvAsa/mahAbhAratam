@@ -12,19 +12,25 @@ title = "53 नाहं वेदैर्न"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.53 Na vedaih, not through the Vedas, not even through the four Vedas-Rk, Yajus, Sama and Atharvan; na tapasa, not by austerity, not by severe austerities like the Candrayana; not danena, by gifts, by gifts of cattle, land, gold, etc.; na ca, nor even; ijyaya, by sacrifices or worship; sakyah aham, can I; drastum, be seen evamvidhah, in this form, in the manner as was shown; yatha, as; drstavan asi, you have seen mam, Me. 'How again, can You be seen; This is being answered:
+11.53 Na vedaih, not through the Vedas, not even through the four Vedas-Rk, Yajus, Sama and Atharvan; na tapasa, not by austerity, not by severe austerities like the Candrayana; not danena, by gifts, by gifts of cattle, land, gold, etc.; na ca, nor even; ijyaya, by sacrifices or worship; sakyah aham, can I; drastum, be seen evamvidhah, in this form, in the manner as was shown; yatha, as; drstavan asi, you have seen mam, Me.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.53॥
+॥11.53॥ किस लिये --, जिस प्रकार मुझे तूने देखा है ऐसे पहले दिखलाये हुए रूपवाला मैं न तो ऋक्; यजु; साम और अथर्व आदि चारों वेदोंसे; न चान्द्रायण आदि उग्र तपोंसे; न गौ; भूमि तथा सुवर्ण आदिके दानसे और न यजनसे ही देखा जा सकता हूँ अर्थात् यज्ञ या पूजासे भी मैं ( इस प्रकार ) नहीं देखा जा सकता।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.53॥ दर्शनोपायाभावाद्दुर्दर्शत्वमिति शङ्क्यते -- **कस्मादिति।**
+॥11.53॥ दर्शनोपायाभावाद्दुर्दर्शत्वमिति शङ्क्यते -- **कस्मादिति।** वेदादिषूपायेषु सत्स्वपि भगवानुक्तरूपो न शक्यो द्रष्टुमित्याह -- **नाहमिति।** तर्हि दर्शनायोग्यत्वाद्द्रष्टुमशक्यत्वमित्याशङ्क्याह -- **दृष्टवानिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नी ऎव्वाऱु ऎऩ्ऩैप् पार्त्तायो अन्द ऎऩ्ऩुडैय रूबत्तै रिक्, यजुर्, सामम्, अदर्वणम् आगिय नाऩ्गु वेदङ्गळालुम्, सान्दिरायऩम् मुदलिय कडिऩमाऩ तबसालुम्, पसु, निलम्, तङ्गम् इवैगळै ताऩम् सॆय्वदालुम् यक्ञत्तिऩालो, (पूजैयालो) अऱियमुडियादु। पार्क्कमुडियादु।
 
 </details>
 
@@ -35,15 +41,15 @@ title = "53 नाहं वेदैर्न"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-किस लिये --, जिस प्रकार मुझे तूने देखा है ऐसे पहले दिखलाये हुए रूपवाला मैं न तो ऋक्; यजु; साम और अथर्व आदि चारों वेदोंसे; न चान्द्रायण आदि उग्र तपोंसे; न गौ; भूमि तथा सुवर्ण आदिके दानसे और न यजनसे ही देखा जा सकता हूँ अर्थात् यज्ञ या पूजासे भी मैं ( इस प्रकार ) नहीं देखा जा सकता।
+'How again, can You be seen; This is being answered:
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-वेदादिषूपायेषु सत्स्वपि भगवानुक्तरूपो न शक्यो द्रष्टुमित्याह -- **नाहमिति।** तर्हि दर्शनायोग्यत्वाद्द्रष्टुमशक्यत्वमित्याशङ्क्याह -- **दृष्टवानिति।**
+मेलुम् ऎव्वाऱु मुडियुम् ऎऩ्बदैक् कूऱुगिऱार्-
 
 </details>
 

@@ -24,7 +24,13 @@ title = "25 यान्ति देवव्रता"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.25॥ यद्य् अन्य-देवता-भक्ता भगवत्-तत्त्वाज्ञानात् कर्म-फलाच् च्यवन्ते तर्हि तेषां देवतान्तर-यजनमकिंचित्करमित्याशङ्क्याह -- **ये ऽपीति।** देवतान्तर-याजिनाम् अनावृत्ति-फलाभावे ऽपि तत् तद् देवता-यागानुरूप-फल-प्राप्ति-ध्रौव्यान्न तदकिंचित्करमित्यर्थः। देवतान्तर-याजिनाम् आवश्यकं तत् फलम् आशङ्कापूर्वकमुदाहरति -- **कथम् इत्य्-आदिना।**
+॥9.25॥ यद्य् अन्य-देवता-भक्ता भगवत्-तत्त्वाज्ञानात् कर्म-फलाच् च्यवन्ते तर्हि तेषां देवतान्तर-यजनमकिंचित्करमित्याशङ्क्याह -- **ये ऽपीति।** देवतान्तर-याजिनाम् अनावृत्ति-फलाभावे ऽपि तत् तद् देवता-यागानुरूप-फल-प्राप्ति-ध्रौव्यान्न तदकिंचित्करमित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळ् मऱ्ऱदेवदैगळिडम् पक्तियुडऩ् अवित्या पूर्वगमाग (पूजै) यक्ञम् सॆय्गिऩ्ऱार्गळो अवर्गळुक्कुम् यागबलऩ् अवसियम् उण्डागुम्। ऎव्वाऱु?
 
 </details>
 
@@ -34,12 +40,6 @@ title = "25 यान्ति देवव्रता"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Pitr-vratah, the votaries of the manes, those who are occupied with such rites as obseies etc., who are devoted to the manes; go pitrn, to the manes such as Agnisvatta and others. Bhutejyah, the Beings such as Vinayaka, the group of Sixteen (divine) Mothers, the Four Sisters, and others. And madyajinah, those who worship Me, those who are given to worshipping Me, the devotees of Visnu; reach mam, Me alone.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 कैसे ( सो कहा जाता है -- )  
@@ -48,9 +48,9 @@ Pitr-vratah, the votaries of the manes, those who are occupied with such rites a
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-नियमो बल्य्-उपहार-प्रदक्षिण-प्रह्वीभावादिर् इत्यर्थः।
+ऎवर्गळुक्कु नियममुम्, पक्तियुम् तेवर्गळिडत्तिलिरुक्किऱदो अप्पडिप्पट्ट तेवविरदर्गळ् तेवर्गळै अडैगिऱार्गळ्। (तेव लोगत्तै अडैगिऱार्गळ्) सिरार्त्तम् मुदलिय किरियैगळिल् सिरत्तै उडैय पित्रु पक्तर्गळ् अक्ऩिष्वात्तर् मुदलिय पित्रुक् कळै अडैगिऱार्गळ्। (पित्रु लोगत्तै अडैवार्गळ्) पूदङ् गळै पूजिप्पवर्गळ् विनायगर्, मात्रुक्कळिऩ् कूट्टम्, नाऩ्गु पगिऩिगळ् मुदलाऩ पूदङ्गळै (अवर्गळुडैय उलगङ्गळै) अडैगिऱार्गळ्। ऎऩ्ऩैये पूजिक्कुम् वैष्णव पक्तर्गळ् ऎऩ् ऩैये अडैवार्गळ्। अक्ञाऩिगळ् सिरमम् ऒऩ्ऱागवे इरुन्दा लुम् ऎऩ्ऩैये पूजिप्पदिल्लै। आदलाल् अवर्गळ् अल्ब पिरयोऩमुडैयवर्गळ् ऎऩ्बदु पॊरुळ्। (अल्ब पिरयोजऩम् ऎऩ्ऱाल् तिरुम्बि वरुदलै उडैय पिरयोजऩम्)
 
 </details>
 
@@ -64,7 +64,7 @@ Pitr-vratah, the votaries of the manes, those who are occupied with such rites a
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Although the effort (involved) is the same, still owing to ingorance they do not worship Me exclusively. Thery they attain lesser results.
+Pitr-vratah, the votaries of the manes, those who are occupied with such rites as obseies etc., who are devoted to the manes; go pitrn, to the manes such as Agnisvatta and others. Bhutejyah, the Beings such as Vinayaka, the group of Sixteen (divine) Mothers, the Four Sisters, and others. And madyajinah, those who worship Me, those who are given to worshipping Me, the devotees of Visnu; reach mam, Me alone.
 
 </details>
 
@@ -76,7 +76,7 @@ Although the effort (involved) is the same, still owing to ingorance they do not
 
 <details><summary>आनन्दगिरिः</summary>
 
-देवतान्तराराधनस्यान्तवत् फलम् उक्त्वा  
+देवतान्तर-याजिनाम् आवश्यकं तत् फलम् आशङ्कापूर्वकमुदाहरति -- **कथम् इत्य्-आदिना।** नियमो बल्य्-उपहार-प्रदक्षिण-प्रह्वीभावादिर् इत्यर्थः। देवतान्तराराधनस्यान्तवत् फलम् उक्त्वा  
 भगवद्-आराधनस्यानन्त-फलत्वम् आह -- **यान्तीति।**
 
 </details>
@@ -91,7 +91,7 @@ Although the effort (involved) is the same, still owing to ingorance they do not
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is the meaning. 'Not only do My devotees get the everlasting result in the form of non-return (to this world), but My worship also is easy.' How;
+Although the effort (involved) is the same, still owing to ingorance they do not worship Me exclusively. Thery they attain lesser results. This is the meaning. 'Not only do My devotees get the everlasting result in the form of non-return (to this world), but My worship also is easy.' How;
 
 </details>
 
@@ -106,7 +106,7 @@ This is the meaning. 'Not only do My devotees get the everlasting result in the 
 <details><summary>आनन्दगिरिः</summary>
 
 भगवद्-आराधनस्यानन्त-फलत्वे  
-देवतान्तराराधनं त्यक्त्वा भगवद्-आराधनम् एव युक्तम् आयास-साभ्यात् फलातिरेकाच्चेत्याशङ्क्याह -- **समाने ऽपीति।** अज्ञानाधीनत्वेन देवतान्तराराधनवतां फलतो न्यूनतां दर्शयति -- **तेनेति।**
+देवतान्तराराधनं त्यक्त्वा भगवद्-आराधनम् एव युक्तम् आयास-साम्यात् फलातिरेकाच्चेत्याशङ्क्याह -- **समाने ऽपीति।** अज्ञानाधीनत्वेन देवतान्तराराधनवतां फलतो न्यूनतां दर्शयति -- **तेनेति।**
 
 </details>
 

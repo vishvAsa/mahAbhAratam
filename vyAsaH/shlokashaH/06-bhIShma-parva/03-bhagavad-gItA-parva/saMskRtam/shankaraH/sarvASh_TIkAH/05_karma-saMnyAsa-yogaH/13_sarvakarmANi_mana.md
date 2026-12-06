@@ -12,19 +12,25 @@ title = "13 सर्वकर्माणि मनसा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-5.13 Aste, he continues; sukham, happily; sannyasya, having given up; sarva-karmani, all actions-nitya, naimittika, kamya and nisiddha (prohibited actions); \[See note on p. 128.-Tr.\] manasa, mentally, through discriminating wisdom-i.e. having given up (all actions) by seeing inaction in action, etc. Freed from the activities of speech, mind and body, effortles, placid in mind, and devoid of all external wants which are different from the Self, he continues happily.
+5.13 Aste, he continues; sukham, happily; sannyasya, having given up; sarva-karmani, all actions-nitya, naimittika, kamya and nisiddha (prohibited actions); \[See note on p. 128.-Tr.\] manasa, mentally, through discriminating wisdom-i.e. having given up (all actions) by seeing inaction in action, etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.13॥
+॥5.13॥ परंतु जो यथार्थ ज्ञानी है वह ( वशी जितेन्द्रिय पुरुष ) समस्त कर्मोंको मनसे छोड़कर अर्थात् नित्य नैमित्तिक काम्य और निषिद्ध इन सब कर्मोंको कर्मादिमें अकर्मदर्शनरूप विवेकबुद्धिके द्वारा त्यागकर सुखपूर्वक स्थित हो जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.13॥
+॥5.13॥ तर्हि फले सक्तिं त्यक्त्वा सर्वैर् अपि कर्तव्यम् इति कर्म-संन्यासस्य निरवकाशत्वमित्याशङ्क्या ऽविदुषः सकाशाद् विदुषो विशेषं दर्शयति **यस्त्विति।** सर्व-कर्म-परित्यागे प्राप्तं मरणं व्यावर्तयति **आस्त इति।** वृत्तिं लभमानो ऽपि शरीरतापेनाध्यात्मिकादिना तप्यमानस्तिष्ठतीति चेन्नेत्याह **सुखम् इति।** कार्य-करण-संघात-पारवश्यं पर्युदस्यति **वशीति।** आसनस्यापेक्षितम् अधिकरणं निर्दिशति **न वेति।** देह-संबन्धाभिमानाभासवत्त्वम् आह **देहीति।** मनसा सर्व-कर्म-संन्यासे ऽपि लोक-संग्रहार्थं बहिः सर्वं कर्म कर्तव्यम् इति प्राप्तं प्रत्याह **नैवेति।** तान्येव सर्वाणि कर्माणि परित्याज्यानि विशिनष्टि **नित्यम् इति।** तेषां परित्यागे हेतुम् आह तानीति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्लाक् कर्मङ्गळुम् ऎऩ्ऱाल् नित्य, नैमित्तिग, काम्य, पिरदिषित्तम् मुदलिय कर्माक्कळ्। अन्द ऎल्लाक् कर्मङ्गळैयुम् विवेग पुत्तियाल् कर्मङ्गळिल् अगर्मत्तैप् पार्प्पदिऩ् वायिलाग तिडमाग तियागम् सॆय्दु सुगमाग (आऩन्दमाग) इरुक्किऱाऩ्।
 
 </details>
 
@@ -38,19 +44,25 @@ title = "13 सर्वकर्माणि मनसा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is what has been said.
+Freed from the activities of speech, mind and body, effortles, placid in mind, and devoid of all external wants which are different from the Self, he continues happily. This is what has been said.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-परंतु जो यथार्थ ज्ञानी है वह ( वशी जितेन्द्रिय पुरुष ) समस्त कर्मोंको मनसे छोड़कर अर्थात् नित्य नैमित्तिक काम्य और निषिद्ध इन सब कर्मोंको कर्मादिमें अकर्मदर्शनरूप विवेकबुद्धिके द्वारा त्यागकर सुखपूर्वक स्थित हो जाता है। मन वाणी और शरीरकी चेष्टाको छोड़कर परिश्रमरहित प्रसन्नचित्त और आत्मासे अतिरिक्त अन्य सब बाह्य प्रयोजनोंसे निवृत्त हुआ ( वह ) सुखपूर्वक स्थित होता है ऐसे कहा जाता है।
+मन वाणी और शरीरकी चेष्टाको छोड़कर परिश्रमरहित प्रसन्नचित्त और आत्मासे अतिरिक्त अन्य सब बाह्य प्रयोजनोंसे निवृत्त हुआ ( वह ) सुखपूर्वक स्थित होता है ऐसे कहा जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तर्हि फले सक्तिं त्यक्त्वा सर्वैर् अपि कर्तव्यम् इति कर्म-संन्यासस्य निरवकाशत्वमित्याशङ्क्या ऽविदुषः सकाशाद् विदुषो विशेषं दर्शयति **यस्त्विति।** सर्व-कर्म-परित्यागे प्राप्तं मरणं व्यावर्तयति **आस्त इति।** वृत्तिं लभमानो ऽपि शरीरतापेनाध्यात्मिकादिना तप्यमानस्तिष्ठतीति चेन्नेत्याह **सुखम् इति।** कार्य-करण-संघात-पारवश्यं पर्युदस्यति **वशीति।** आसनस्यापेक्षितम् अधिकरणं निर्दिशति **न वेति।**
+यद् उक्तं सुखमास्त इति तद् उपपादयति **त्यक्तेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऩम्, वाक्कु, कायङ्गळिऩ् सॆयल्गळैत् तुऱन्दवऩ् आयासम् अऱ्ऱवऩ् तॆळिन्द मऩदुडैयवऩ् मऱ्ऱवॆळियिल् तोऩ्ऱुम् पिरयोजऩङ्गळिल् इरुन्दु विडुबट्टु सुगमाग इरुक्किऱाऩ् ऎऩ्ऱु कूऱप्पट्टदु।
 
 </details>
 
@@ -67,7 +79,7 @@ This is what has been said.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Where and how does the vasi, man of self-control, i.e. one who has his organs under control, remain; This is being answered: Nava-dvare pure, in the town with nine gates, of which seven \[Two ears, two eyes nostrils, and mouth.\] are in the head for one's own experiences, and two are below for urination and defecation. As possessed of those gates, it is called the 'town with nine gates'.
+Where and how does the vasi, man of self-control, i.e. one who has his organs under control, remain; This is being answered: Nava-dvare pure, in the town with nine gates, of which seven \[Two ears, two eyes nostrils, and mouth.\] are in the head for one's own experiences, and two are below for urination and defecation. As possessed of those gates, it is called the 'town with nine gates'. Being like a town, the body is called a town with the Self as its only master. And it is inhabited by the organs, mind, intellect and objects, like citizens, as it were, which serve its needs and which are productive of many results and experience.
 
 </details>
 
@@ -79,7 +91,15 @@ Where and how does the vasi, man of self-control, i.e. one who has his organs un
 
 <details><summary>आनन्दगिरिः</summary>
 
-देह-संबन्धाभिमानाभासवत्त्वम् आह **देहीति।** मनसा सर्व-कर्म-संन्यासे ऽपि लोक-संग्रहार्थं बहिः सर्वं कर्म कर्तव्यम् इति प्राप्तं प्रत्याह **नैवेति।** तान्येव सर्वाणि कर्माणि परित्याज्यानि विशिनष्टि **नित्यम् इति।** तेषां परित्यागे हेतुम् आह तानीति। यद् उक्तं सुखमास्त इति तद् उपपादयति **त्यक्तेति।** जितेन्द्रियत्वं काय-वशीकारस्याप्युपलक्षणम् द्वे श्रोत्रे द्वे चक्षुषी द्वे नासिके वागेकेति सप्त शीर्षण्यानि शिरोगतानि शब्दाद्य्-उपलब्धि-द्वाराणि।
+जितेन्द्रियत्वं काय-वशीकारस्याप्युपलक्षणम् द्वे श्रोत्रे द्वे चक्षुषी द्वे नासिके वागेकेति सप्त शीर्षण्यानि शिरोगतानि शब्दाद्य्-उपलब्धि-द्वाराणि। अथापि कथं नवद्वारत्वमधोगताभ्यां पायूपस्थाभ्यां सहेत्याह **अर्वाग् इति।** शरीरस्य पुर-साम्यं स्वामिना पौरैश् चाधिष्ठितत्वेन दर्शयति **आमेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वसि ऎऩ्ऱाल् इन्दिरियङ्गळै जॆयित्तवऩ् ऎऩ्ऱु पॊरुळ्। ऎङ्गु ऎप्पडि इरुप्पाऩॆऩ्ऱु कूऱुगिऱार्।
+
+ऒऩ्बदु वायिल्गळ् उळ्ळ नगरत्तिल् वसिक्किऱाऩ्। इदऩ् अबिप् पिरायम् इरण्डु कण्गळ्, इरण्डु कादुगळ्, मूक्कुत्तुवारङ्गळ् इरण्डु, ऒरुवाय् आगिय इन्द एऴुवायिल्ऩगळुम् आत्मा सप्तादि विषयङ्गळै उणर्वदऱ्काऩ वायिल्गळाय् इरुप्पदाल् सिरसिल् इरुक्किऱदु। मल, मूत्तिरादिगळै विडुवदऱ्काऩ वऴिगळ् सरीरत्तिऩ् कीऴ्बागत्तिल् उळ्ळऩ। इव्वाऱु ऒऩ्बदु तुवारङ्गळै उडैयदाग इरुप्पदाल् सरीरम् पुरम् ऎऩ्ऱु कूऱप्पडुगिऱदु। सरीरमुम् ऒरु पुरम् पोल् काणप्पडुगिऱदु। अदऩुडैय ऎजमाऩऩ् आत्मा। इन्द आत्माविऱ् कुत्ताऩ् ऎल्ला पलऩ्गळुम् अव्वाऱेअनेग पलऩ्गळैयुम्, विक्ञाऩत्तैयुम् उऱ्पत्ति सॆय्गिऱदाय् इरुक्किऱदु। इन्द इन्दिरिय, मऩ, पुत्ति मेलुम् विषय रूब पुरवासिगळुडऩ् कूडि इरुक्किऱदु। अन्द ऒऩ्बदु वायिल्गळुडैय पुरमागिय तेहत्तिल् तेहियाऩवऩ् ऎल्लाक् कर्मङ्गळैयुम् तियागम् सॆय्दु तङ्गि इरुक्किऱाऩ्।
 
 </details>
 
@@ -92,19 +112,25 @@ Where and how does the vasi, man of self-control, i.e. one who has his organs un
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Being like a town, the body is called a town with the Self as its only master. And it is inhabited by the organs, mind, intellect and objects, like citizens, as it were, which serve its needs and which are productive of many results and experience.
+Renouncing all actions, the dehi, embodied one, resides in that town with nine gates. Objection: What is the need of this specification; For all embodied beings, be they monks or not, reside in bodies to be sure! That being so, the specification is needless.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-पू₀ इस विशेषणसे क्या सिद्ध हुआ संन्यासी हो चाहे असंन्यासी सभी जीव शरीरमें ही रहते हैं।
+पू₀ इस विशेषणसे क्या सिद्ध हुआ संन्यासी हो चाहे असंन्यासी सभी जीव शरीरमें ही रहते हैं। इस स्थलमें विशेषण देना व्यर्थ है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अथापि कथं नवद्वारत्वमधोगताभ्यां पायूपस्थाभ्यां सहेत्याह **अर्वाग् इति।** शरीरस्य पुर-साम्यं स्वामिना पौरैश् चाधिष्ठितत्वेन दर्शयति **आमेत्यादिना।** यद्यपि देहे जीवनत्वाद् देह-संबन्धाभिमानाभास-वानवतिष्ठते तथापि प्रवासीव पर-गेहे तत्-पूजापरिभवादिभिरप्रहृष्य्-अन्नविषीदन्व्यामोहादि-रहितश् च तिष्ठतीति मत्वाह **तस्मिन्निति।** विशेषणम् आक्षि-पति **किम् इति।** तद् अनुपपत्तिम् एव दर्शयति **सर्वो हीति।** सर्व-साधारणे देहावस्थाने संन्य् अस्य देहे तिष्ठति विद्वान् इति विशेषणम् अकिंचित्करम् इति फलितम् आह **तत्रेति।**
+यद्यपि देहे जीवनत्वाद् देह-संबन्धाभिमानाभास-वानवतिष्ठते तथापि प्रवासीव पर-गेहे तत्-पूजापरिभवादिभिरप्रहृष्य्-अन्नविषीदन्व्यामोहादि-रहितश् च तिष्ठतीति मत्वाह **तस्मिन्निति।** विशेषणम् आक्षि-पति **किम् इति।** तद् अनुपपत्तिम् एव दर्शयति **सर्वो हीति।** सर्व-साधारणे देहावस्थाने संन्य् अस्य देहे तिष्ठति विद्वान् इति विशेषणम् अकिंचित्करम् इति फलितम् आह **तत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द विसेषणत्ताल् आवदॆऩ्ऩ? ऎल्ला तेहियुम् सन्नि यासियाऩालुम्, सन्नियासि अऱ्ऱवऩाऩालुम् तेहत्तिल् ताऩ् तङ्गि इरुक्किऱार्गळ्। इन्द इडत्तिल् विसेषणम् पिरयोजऩम् अऱ्ऱदागुम्। (वियर्त्तमागुम्)
 
 </details>
 
@@ -117,13 +143,25 @@ Being like a town, the body is called a town with the Self as its only master. A
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Renouncing all actions, the dehi, embodied one, resides in that town with nine gates.
+The answer is: The embodied one, however, who is unenlightened, who perceives merely the aggregate of the body and organs as the Self, he, in his totality, thinks, 'I am in a house, on the ground, or on the seat.' For one who experiences the body alone as the Self, there can certainly be no such conviction as, 'I am in the body, like one's being in a house.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इस स्थलमें विशेषण देना व्यर्थ है।
+उ₀ जो अज्ञानी जीव शरीर और इन्द्रियोंके संघातमात्रको आत्मा माननेवाले हैं। वे सब घरमें भूमिपर या आसनपर बैठता हूँ ऐसे ही माना करते हैं क्योंकि देहमात्रमें आत्मबुद्धियुक्त अज्ञानियोंको घरकी भाँति शरीरमें रहता हूँ यह ज्ञान होना सम्भव नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विशेषण-फलं दर्शयन्नुत्तरम् आह **उच्यत इति।** किमविवेकिनं प्रति विशेषणानर्थक्यं चोद्यते किं वा विवेकिनं प्रतीति विकल्प्याद्यमङ्गीकरोति **यस्त्विति।** अज्ञत्वं देहित्वे हेतुः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु कूऱप्पडुगिऱदु। जीवऩ्, तेहम् इन्दिरियम् इवैगळैयुडैय सेर्क्कैयै मात्तिरमे आत्मावाग अऱियुम् अक्ञाऩि अवै ऎल्लाम् सेर्न्दु वीट्टिल्, पूमियिल् अल्लदु इरुक् कैयिल् तङ्गि इरुक्किऱेऩ् ऎऩ्ऱु निऩैक्किऩ्ऱाऩ्, एऩॆऩिल् तेह मात्तिरत्तिल् आत्मबुत्तियुडैय अक्ञाऩि कळुक्कु वीट्टिल् इरुप्पदुबोल् सरीरत्तिल् इरुक्किऩ्ऱेऩ् ऎऩ्ऱ ञाऩम् एऱ्पडादु।
 
 </details>
 
@@ -137,19 +175,25 @@ Renouncing all actions, the dehi, embodied one, resides in that town with nine g
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: What is the need of this specification; For all embodied beings, be they monks or not, reside in bodies to be sure! That being so, the specification is needless.
+' But, for one who realizes the Self as distinct from the aggregate of body etc. it becomes reasonable to have the conviction, 'I am in the bdoy.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उ₀ जो अज्ञानी जीव शरीर और इन्द्रियोंके संघातमात्रको आत्मा माननेवाले हैं। वे सब घरमें भूमिपर या आसनपर बैठता हूँ ऐसे ही माना करते हैं क्योंकि देहमात्रमें आत्मबुद्धियुक्त अज्ञानियोंको घरकी भाँति शरीरमें रहता हूँ यह ज्ञान होना सम्भव नहीं।
+परंतु देहादिसंघातसे आत्मा भिन्न है ऐसा जाननेवाले विवेकीको मैं शरीरमें रहता हूँ यह प्रतीति हो सकती है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-विशेषण-फलं दर्शयन्नुत्तरम् आह **उच्यत इति।** किमविवेकिनं प्रति विशेषणानर्थक्यं चोद्यते किं वा विवेकिनं प्रतीति विकल्प्याद्यमङ्गीकरोति **यस्त्विति।** अज्ञत्वं देहित्वे हेतुः। तद् एव देहित्वं स्फुटयति **देहेति।** संघातात्म-दर्शिनो ऽपि देहे स्थिति-प्रतिभासः स्याद् इति चेन्नेत्याह **नहीति।** द्वितीयं दूषयति **देहादीति।** गृहादिषु देहस्यावस्थानेनात्मावस्थान-भ्रम-व्यावृत्त्य्-अर्थं देहे विद्वानास्त इति विशेषणम् उपपद्यते विवेकवतो देहे ऽवस्थान-प्रतिभास-संभवादित्यर्थः।
+तद् एव देहित्वं स्फुटयति **देहेति।** संघातात्म-दर्शिनो ऽपि देहे स्थिति-प्रतिभासः स्याद् इति चेन्नेत्याह **नहीति।** द्वितीयं दूषयति **देहादीति।** गृहादिषु देहस्यावस्थानेनात्मावस्थान-भ्रम-व्यावृत्त्य्-अर्थं देहे विद्वानास्त इति विशेषणम् उपपद्यते विवेकवतो देहे ऽवस्थान-प्रतिभास-संभवादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आऩाल् तेहादि सङ्गादत्तैक् काट्टिलुम् आत्मा वेऱु ऎऩ्ऱु अऱिन्दवऩुक्कु नाऩ् सरीरत्तिल् इरुक्किऱेऩ् ऎऩ्ऱ ञाऩम् एऱ्पडुम्।
 
 </details>
 
@@ -163,19 +207,25 @@ Objection: What is the need of this specification; For all embodied beings, be t
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The answer is: The embodied one, however, who is unenlightened, who perceives merely the aggregate of the body and organs as the Self, he, in his totality, thinks, 'I am in a house, on the ground, or on the seat.' For one who experiences the body alone as the Self, there can certainly be no such conviction as, 'I am in the body, like one's being in a house.' But, for one who realizes the Self as distinct from the aggregate of body etc. it becomes reasonable to have the conviction, 'I am in the bdoy. It is reasonable that as a result of knowledge in the form of discriminating wisdom, there can be a mental renunciation of the actions of others, which have been ignorantly superimposed on the supreme Self.
+It is reasonable that as a result of knowledge in the form of discriminating wisdom, there can be a mental renunciation of the actions of others, which have been ignorantly superimposed on the supreme Self.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-परंतु देहादिसंघातसे आत्मा भिन्न है ऐसा जाननेवाले विवेकीको मैं शरीरमें रहता हूँ यह प्रतीति हो सकती है। तथा निर्लेप आत्मामें अविद्यासे आरोपित जो परकीय ( देहइन्द्रियादिके ) कर्म हैं उनका विवेकविज्ञानरूप विद्याद्वारा मनसे संन्यास होना भी सम्भव है।
+तथा निर्लेप आत्मामें अविद्यासे आरोपित जो परकीय ( देहइन्द्रियादिके ) कर्म हैं उनका विवेकविज्ञानरूप विद्याद्वारा मनसे संन्यास होना भी सम्भव है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ननु विवेकिनो देहावस्थान-प्रतिभाने ऽपि वाङ्मनो-देह-व्यापारात्मनां कर्मणां तस्मिन् प्रसङ्गाभावात् तत्-त्यागेन कुतस् तस्य देहे ऽवस्थानमुच्यते तत्राह **पर-कर्मणां चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे असङ्ग आत्माविडत्तिल् अवित्तैयिऩाल् आरोबिक्कप्पट्ट मऱ्ऱॊऩ्ऱिऩ् (तेहेन्दिरियङ्गळिऩ्) कर्माक् कळुक्कु विवेग ञाऩत्तिऩाल् मऩदळविल् सन्नियासम् कूडुम्।
 
 </details>
 
@@ -203,6 +253,12 @@ Even in the case of one in whom has arisen discriminating wisdom and who has ren
 
 ननु विवेकिनो दिगाद्य्-अनवच्छिन्न-बाह्याभ्यन्तराविक्रिय-ब्रह्मात्मतां मन्यमानस्य कुतो देहे ऽवस्थानमास्थातुं शक्यते तत्राह **उत्पन्नेति।** तत्र हेतुम् आह **प्रारब्धेति।** यदि प्रारब्ध-फलं धर्माधर्मात्मकं कर्म तस्योपभुक्तस्य शेषाद् अनुपभुक्ताद्देहादि-संस्कारो ऽनुवर्तते  
 तद् अनुवृत्त्या च तत्रैव देहे विशेष-विज्ञानम् अवस्थान-विषयम् उपपद्यते ऽतो विवेकवतः संन्यासिनो देहे ऽवस्थान-व्यपदेशः संभवतीत्यर्थः। अविद्वत् प्रत्ययापेक्षया विशेषणासंभवे ऽपि विद्वत् प्रत्ययापेक्षया विशेषणमर्थवदित्युपसंहरति **देह एवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विवेग ञाऩम् पॆऱ्ऱसर्वगर्म सन्नियासि आयिऩुम् वीट्टिल् पोल् इन्द नवत्तुवारत्तुडऩ् कूडिय पुरमागिय सरीरत्तिल् इरुक्किऱेऩ् ऎऩ्ऱ ऎण्णम् पिरारप्त कर्म संस्कारत्तिऩ् मिच्चत्तिऩ् तॊडर्च्चियाल् एऱ्पडुगिऱदु। एऩॆऩिल् तेहत्तिल् अल्लवा विसेष विक्ञाऩम् एऱ्पडुगिऱदु।
 
 </details>
 
@@ -234,6 +290,16 @@ Form the point of veiw of the difference between the convictions of the enlighte
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् ञाऩि, अक्ञाऩि इवर्गळुडैय ऎण्णङ्गळिऩ् पेदत्तै अबेक्षित्तु तेहत्तिलेये तङ्गि इरुक्किऱाऩ् ऎऩ्ऱ विसेषणत्तिऱ्कु अवसियम् पलऩ् इरुक्किऱदु।
+
+कारिय अवित्यैयिऩाल् आत्माविऩिडत्तिल् एऱ्ऱप्पट्ट कारिय, करणङ्गळिऩ् कर्मङ्गळै (सॆयल्गळै) तियागम् सॆय्दवऩाय् इरुन्दालुम्, आत्मावुडऩ् नित्य सम्बन्दमुडैय नाऩ् सॆयल्बडु पवऩ्, सॆयल्बडुत्तुबवऩ् ऎऩ्ऱदऩ्मै इरुक्कलामे ऎऩ्ऱु सङ्गित् तुक् कूऱुगिऱार्।
+
+नाऩ् किरियैगळिल् पिरविर्त्तित्तुक् कॊण्डु सॆयल्बडु पवऩुम् इल्लै। कारिय कारणङ्गळै (सरीर इन्दिरियङ्गळै) सॆयल्बडुत्तुबवऩुम् इल्लै।
+
+</details>
+
 </details>
 
   
@@ -242,6 +308,12 @@ Form the point of veiw of the difference between the convictions of the enlighte
 न अस्ति आत्मनः स्वतः कर्तृत्वं कारयितृत्वं च।
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+Objection: Is it that the direct or indirect agentship of the embodied one inheres in the Self and ceases to be after renunciation, as the movement of a traveller ceases with the stoppage of his movement; Or, is it that they do not exist owing to the very nature of the Self; As to this, the answer is: The Self by Its nature has neither direct nor indirect agentship.
+
+</details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
@@ -252,7 +324,13 @@ Form the point of veiw of the difference between the convictions of the enlighte
 <details><summary>आनन्दगिरिः</summary>
 
 पूर्वस्यापि शतुर् एवम् एव संबन्धः। कर्तृत्वं कारयितृत्वं चात्मनो नेत्य्-अत्र विचारयति **किम् इति।** यत् कर्तृत्वं कारयितृत्वं च तत् किं देहिनः स्वात्म-समवायि  
-सद् एव संन्यासान्न भवतीत्युच्यते यथा गच्छतो देवदत्तस्य स्वगतैव गतिस् तत्-स्थित्या त्यागान्न भवत्य् अथ वा स्वारस्येन कर्तृत्वं कारयितृत्वं चात्मनो नास्तीति वक्तव्यमाद्ये सक्रियत्वं द्वितीये कूटस्थत्वमित्य् अर्थः।
+सद् एव संन्यासान्न भवतीत्युच्यते यथा गच्छतो देवदत्तस्य स्वगतैव गतिस् तत्-स्थित्या त्यागान्न भवत्य् अथ वा स्वारस्येन कर्तृत्वं कारयितृत्वं चात्मनो नास्तीति वक्तव्यमाद्ये सक्रियत्वं द्वितीये कूटस्थत्वमित्य् अर्थः। द्वितीयं पक्षम् आश्रित्योत्तरम् आह **अत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नडप्पवऩुडैय नडत्तल् सॆयलाऩदु नडत्तल् ऎऩ्ऱ वियाबा रत्तै (सॆयलै) विट्टदिऩाल् इल्लामल् पोगिऱदु। अव्वाऱे तेहियाऩवऩ् सॆय्बवऩ्, सॆय्विप्पवऩ् ऎऩ्ऱ समवायित्तऩ्मै (नित्यसम्बन्दत् तऩ्मै)यिऩ् सन्नियासत्तिऩाल् आत्माविडत्तिल् ऒऩ्ऱियिरुत्तल् एऱ्पडविल्लैया अल्लदु सुयमागवे आत्मा विऱ्कु (अन्द सम्बन्दम्) इल्लैया? ऎऩ्बदु
 
 </details>
 
@@ -266,19 +344,25 @@ Form the point of veiw of the difference between the convictions of the enlighte
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: Is it that the direct or indirect agentship of the embodied one inheres in the Self and ceases to be after renunciation, as the movement of a traveller ceases with the stoppage of his movement; Or, is it that they do not exist owing to the very nature of the Self; As to this, the answer is: The Self by Its nature has neither direct nor indirect agentship. For it was stated, 'It is said that…This (Self) is unchangeable' (2.25). 'O son of Kunti, although existing in the body, It does not act, nor is It affected' (13.31).
+For it was stated, 'It is said that…This (Self) is unchangeable' (2.25). 'O son of Kunti, although existing in the body, It does not act, nor is It affected' (13.31). And it is also stated in the Upanisad, 'It seems to meditate, as it were; It seems to move, as it were' (Br. 4.3.7).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-हे कौन्तेय यह आत्मा शरीरमें स्थित हुआ भी न करता है और न लिप्त होता है। ऐसा कह चुके हैं एवं ध्यान करता हुआसा क्रिया करता हुआसा।
+हे कौन्तेय यह आत्मा शरीरमें स्थित हुआ भी न करता है और न लिप्त होता है। ऐसा कह चुके हैं एवं ध्यान करता हुआसा क्रिया करता हुआसा। इस श्रुतिसे भी यही सिद्ध होता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-द्वितीयं पक्षम् आश्रित्योत्तरम् आह **अत्रेति।** उक्ते ऽर्थे वाक्योपक्रमम् अनुकूलयति **उक्तं हीति।** तत्रैव वाक्य-शेषम् अपि संवादयति **शरीरस्थो ऽपीति।**
+उक्ते ऽर्थे वाक्योपक्रमम् अनुकूलयति **उक्तं हीति।** तत्रैव वाक्य-शेषम् अपि संवादयति **शरीरस्थो ऽपीति।** स्मृत्युक्ते ऽर्थे श्रुतिम् अपि दर्शयति **ध्यायतीवेति।** उपाधिगतैव सर्वा विक्रिया नात्मनि स्वतो ऽस्तीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गु कूऱप्पडुगिऱआत्माविऱ्कु सुयमागवे सॆय्बवऩ्, सॆय् विप्पवऩ् ऎऩ्ऱदऩ्मै किडैयादु। सुरुदियिलुम् स्मिरुदियिलुम् कूऱप्पट्टुळ्ळदु। अविकार्योऽयमुच्यते (अविगार्यो अयमुच्यदे) शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते (सरीरस्तोबि कॆळ्न्देय न करोदि न लिप्यदे) ध्यायतीव लेलायतीव (त्यायदीव लेलायदीव) ऎऩ्ऱु।
 
 </details>
 
@@ -289,21 +373,9 @@ Objection: Is it that the direct or indirect agentship of the embodied one inher
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-And it is also stated in the Upanisad, 'It seems to meditate, as it were; It seems to move, as it were' (Br. 4.3.7).
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-इस श्रुतिसे भी यही सिद्ध होता है।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-स्मृत्युक्ते ऽर्थे श्रुतिम् अपि दर्शयति **ध्यायतीवेति।** उपाधिगतैव सर्वा विक्रिया नात्मनि स्वतो ऽस्तीत्यर्थः।
+मेलुम्
 
 </details>
 

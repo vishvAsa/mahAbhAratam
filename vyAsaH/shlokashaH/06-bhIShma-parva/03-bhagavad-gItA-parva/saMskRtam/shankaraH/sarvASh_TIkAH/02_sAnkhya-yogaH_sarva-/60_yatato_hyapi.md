@@ -12,7 +12,7 @@ title = "60 यततो ह्यपि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.60 Hi, for; kaunteya, O son of Kunti; pramathini, the turbulent; indriyani, organs; prasabham, violently; haranti, snatch away; manah, the mind; vipascitah, of an intelligent; purusasya, person; api, even; yatatah, while he is striving diligently \[Repeatedly being mindful of the evils that arise from sense-objects.\] (or,) the words purusasya vipascitah (of an intelligent person) are to be connected with the remote word api (even). \[The Commentator says that api may be construed either with yatatah or with vipascitah purusasya.-Tr.\] Indeed, the organs confound a person who is inclined towards objects, and after confounding him, violently carry away his mind endowed with discriminating knoweldge, even when he is aware of this.
+2.60 Hi, for; kaunteya, O son of Kunti; pramathini, the turbulent; indriyani, organs; prasabham, violently; haranti, snatch away; manah, the mind; vipascitah, of an intelligent; purusasya, person; api, even; yatatah, while he is striving diligently \[Repeatedly being mindful of the evils that arise from sense-objects.\] (or,) the words purusasya vipascitah (of an intelligent person) are to be connected with the remote word api (even).
 
 </details>
 
@@ -24,7 +24,14 @@ title = "60 यततो ह्यपि"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.60॥ श्लोकान्तरम् अवतारयति **सम्यग्-दर्शनेति।** मनसः स्ववशत्वाद् एव प्रज्ञास्थैर्य-संभवे किम्-अर्थम् इन्द्रियाणां स्ववशत्वापादनमित्याशङ्क्याह **यस्माद् इति।** ननु विवेकवतो विषय-दोष-दर्शिनो विषयेभ्यः स्वयम् एवेन्द्रियाणि व्यावर्तन्ते किं तत्र प्रज्ञास्थैर्यं चिकीर्षता कर्तव्यम् इति तत्राह **यततो हीति।**
+॥2.60॥ श्लोकान्तरम् अवतारयति **सम्यग्-दर्शनेति।** मनसः स्ववशत्वाद् एव प्रज्ञास्थैर्य-संभवे किम्-अर्थम् इन्द्रियाणां स्ववशत्वापादनमित्याशङ्क्याह **यस्माद् इति।** ननु विवेकवतो विषय-दोष-दर्शिनो विषयेभ्यः स्वयम् एवेन्द्रियाणि व्यावर्तन्ते किं तत्र प्रज्ञास्थैर्यं चिकीर्षता कर्तव्यम् इति तत्राह **यततो हीति।** विषयेषु भूयो भूयो दोष-दर्शनम् एव प्रयत्नः। हि शब्दस्य यस्माद् अर्थस्य समाप्तौ संबन्धं वक्ष्यति। अपि शब्दस्य प्रयत्नं कुर्वतो ऽपीति संबन्धं गृहीत्वा  
+संबन्धान्तरम् आह **पुरुषस्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे कौन्देय! मुयऱ्सियुडऩ् कूडिय विसारसीलर्गळाऩ, पुत्तिमाऩ्गळाऩ मेदाविगळैयुम् मयङ्गच्चॆय्युम् तऩ्मैयुडैय इन्दिरियङ्गळ् अन्द विषयत्तिल् ईडुबडुम् पुरुषर्गळै कुऴम्बच् चॆय्गिऩ्ऱऩ। मेलुम् व्यागुलम् सॆय्द पिऩ्ऩुम् (विषयङ्गळिऩ् कॆडुदिगळैप्) पार्त्तुक् कॊण्डिरुक्कुम्बॊऴुदे वित्वाऩ्गळिऩ् विवेग ञाऩमुडैय मऩदै कवर्न्दु इऴुत्तु विडुगिऱदु।
 
 </details>
 
@@ -35,10 +42,23 @@ title = "60 यततो ह्यपि"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+\[The Commentator says that api may be construed either with yatatah or with vipascitah purusasya.-Tr.\] Indeed, the organs confound a person who is inclined towards objects, and after confounding him, violently carry away his mind endowed with discriminating knoweldge, even when he is aware of this.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यथार्थ ज्ञानरूप बुद्धिकी स्थिरता चाहनेवाले पुरुषोंको पहले इन्द्रियोंको अपने वशमें कर लेना चाहिये क्योंकि उनको वशमें न करनेसे दोष बतलाते हैं  
+  
+हे कौन्तेय जिससे की प्रयत्न करनेवाले विचारशील बुद्धिमान् पुरुषकी भी प्रमथनशील इन्द्रियाँ उस विषयाभिमुख हुए पुरुषको क्षुब्ध कर देती हैं व्याकुल कर देती हैं और व्याकुल करके ( उस ) केवल प्रकाशको ही देखनेवाले विद्वान्के विवेकविज्ञानयुक्त मनको ( भी ) बलात्कारसे विचलित कर देती हैं।
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-विषयेषु भूयो भूयो दोष-दर्शनम् एव प्रयत्नः। हि शब्दस्य यस्माद् अर्थस्य समाप्तौ संबन्धं वक्ष्यति। अपि शब्दस्य प्रयत्नं कुर्वतो ऽपीति संबन्धं गृहीत्वा  
-संबन्धान्तरम् आह **पुरुषस्येति।** प्रमथन-शीलत्वं प्रकटयति **विषयेति।** विक्षोभस्याकुली-करणस्य फलम् आह **आकुली-कृत्येति।** प्रकाशम् एवेत्युक्तं विशदयति **पश्यत इति।** विपश्चितो विदुषो ऽपि प्रकाशम् एव प्रकाश-शब्दित-विवेकाख्य-विज्ञानेन युक्तम् एव मनो हरन्तीन्द्रियाणीति संबन्धः। हि शब्दार्थम् अनूद्य तस्माद् इन्द्रियाणि स्व-वशे स्थापयितव्यानीति पूर्वेण संबन्धमभिसन्धायाह **यतस् तस्माद् इति।  
+प्रमथन-शीलत्वं प्रकटयति **विषयेति।** विक्षोभस्याकुली-करणस्य फलम् आह **आकुली-कृत्येति।** प्रकाशम् एवेत्युक्तं विशदयति **पश्यत इति।** विपश्चितो विदुषो ऽपि प्रकाशम् एव प्रकाश-शब्दित-विवेकाख्य-विज्ञानेन युक्तम् एव मनो हरन्तीन्द्रियाणीति संबन्धः। हि शब्दार्थम् अनूद्य तस्माद् इन्द्रियाणि स्व-वशे स्थापयितव्यानीति पूर्वेण संबन्धमभिसन्धायाह **यतस् तस्माद् इति।  
 **
 
 </details>
@@ -56,11 +76,9 @@ Since this is so, therefore,
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-यथार्थ ज्ञानरूप बुद्धिकी स्थिरता चाहनेवाले पुरुषोंको पहले इन्द्रियोंको अपने वशमें कर लेना चाहिये क्योंकि उनको वशमें न करनेसे दोष बतलाते हैं  
-  
-हे कौन्तेय जिससे की प्रयत्न करनेवाले विचारशील बुद्धिमान् पुरुषकी भी प्रमथनशील इन्द्रियाँ उस विषयाभिमुख हुए पुरुषको क्षुब्ध कर देती हैं व्याकुल कर देती हैं और व्याकुल करके ( उस ) केवल प्रकाशको ही देखनेवाले विद्वान्के विवेकविज्ञानयुक्त मनको ( भी ) बलात्कारसे विचलित कर देती हैं।
+इव्वाऱु इरुप्पदाल्
 
 </details>
 

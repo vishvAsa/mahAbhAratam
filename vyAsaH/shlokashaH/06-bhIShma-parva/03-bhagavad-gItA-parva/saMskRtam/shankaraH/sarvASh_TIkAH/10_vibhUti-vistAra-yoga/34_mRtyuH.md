@@ -10,7 +10,7 @@ title = "34 मृत्युः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.34 Death which is of two kinds-one destroying wealth, and the other destroying life-, \[Here Ast. adds: tatra yah prana-harah sah (sarva-harah ucyate)-Among them, that which destroys life (is called sarva-harah).-Tr.\] is called sarva-harah, the destroyer of all. I am that. This is the meaning.
+10.34 Death which is of two kinds-one destroying wealth, and the other destroying life-, \[Here Ast. adds: tatra yah prana-harah sah (sarva-harah ucyate)-Among them, that which destroys life (is called sarva-harah).-Tr.\] is called sarva-harah, the destroyer of all. I am that.
 
 </details>
 
@@ -26,6 +26,12 @@ title = "34 मृत्युः"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+म्रुत्यु ऎऩ्बदु सॆल्वत्तिऩ् नासमागवुम्, पिराण नासमागवुम् इरुविदमाग इरुक्किऱदु। अदुवे सर्वनासमागुम्। अन्द सर्वनासमे नाऩ् ऎऩ्बदु पॊरुळ्। अल्लदु परमेच्वरऩ् पिरळय कालत्तिल् ऎल् लावऱ्ऱैयुम् नासम् सॆय्वदाल् सर्वहरऩ् ऎऩप्पडुगिऱाऩ्। अन्द सर्वहरऩे नाऩ्।
+
+</details>
+
 </details>
 
   
@@ -36,7 +42,7 @@ title = "34 मृत्युः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Or, the supreme God is the all-destroyer because He destroys everything during dissolution. I am He. And I am udbhavah, prosperity, eminence, and the means to it. Of whom; Bhavisyatam, of those destined to be prosperous, i.e. of those who are fit for attaining eminence.
+This is the meaning. Or, the supreme God is the all-destroyer because He destroys everything during dissolution. I am He. And I am udbhavah, prosperity, eminence, and the means to it.
 
 </details>
 
@@ -52,6 +58,12 @@ Or, the supreme God is the all-destroyer because He destroys everything during d
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इऩिवरुम् कालत्तिल् पॆरुम् सॆल्वत्तै अडैबवर्गळुक्कु अदावदु सॆल्वत्तै अडैय तगुदि उडैयवर्गळुक्कु अवर्गळिऩ् मिगुन्द सॆल्वमागवुम्, अदै अडैवदऱ्कु कारणमागवुम् इरुक्किऱेऩ्।
+
+</details>
+
 </details>
 
   
@@ -62,7 +74,7 @@ Or, the supreme God is the all-destroyer because He destroys everything during d
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Narinam, of the feminine alities; I am kirtih, fame; srih, beauty; vak, speech; smrtih, memory; medha, intelligence dhrtih, fortitude; and ksama, forbearance. I am these excellent feminine ialities, by coming to possess even a trace of which one considers himself successful.
+Of whom; Bhavisyatam, of those destined to be prosperous, i.e. of those who are fit for attaining eminence. Narinam, of the feminine alities; I am kirtih, fame; srih, beauty; vak, speech; smrtih, memory; medha, intelligence dhrtih, fortitude; and ksama, forbearance. I am these excellent feminine ialities, by coming to possess even a trace of which one considers himself successful.
 
 </details>
 
@@ -75,6 +87,12 @@ Narinam, of the feminine alities; I am kirtih, fame; srih, beauty; vak, speech; 
 <details><summary>आनन्दगिरिः</summary>
 
 श्रीर् लक्ष्मीः; कान्तिः शोभा; वाग्वाणी सर्वस्य प्रकाशिका; स्मृतिश्चिरानुभूत-स्मरण-शक्तिः; मेधा ग्रन्थ-धारण-शक्तिः; धृतिर् धैर्यम्; क्षमा मानापमानयोर् अविकृत-चित्तता। स्त्रीषु कीर्त्यादीनामुत्तमत्वमुपपादयति -- **यासाम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+स्त्रीगळुळ् ऎवरुक्कु कीर्त्ति, सॆल्वम्, कल्वि, स्मिरुदि, पुत्ति, तैर्यम्, पॊऱुमै इवैगळ् ऎल्लाम् उळ्ळ उत्तम स्त्रीयै पोलियाग सम्बन्दम् एऱ्पट्टालुम् ताङ्गळ् पेऱु पॆऱ्ऱदाग निऩैक् किऱार्गळो अन्द उत्तमस्त्रीयागवुम् नाऩ् इरुक्किऱेऩ्।
 
 </details>
 

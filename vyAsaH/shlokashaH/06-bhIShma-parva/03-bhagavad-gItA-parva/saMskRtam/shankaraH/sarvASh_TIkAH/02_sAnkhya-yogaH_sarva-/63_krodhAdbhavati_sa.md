@@ -13,19 +13,25 @@ title = "63 क्रोधाद्भवति सम्मोहः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.63 Pumsah, in the case of a person; dhyayatah, who dwells on, thinks of; visayan, the objects, the specialities \[Specialities: The charms imagined in them.\] of the objects such as sound etc.; upajayate, there arises; sangah, attachment, fondness, love; tesu, for them, for those objects. Sangat, from attachment, from love; sanjayate, grows; kamah, hankering, thirst.
+2.63 Pumsah, in the case of a person; dhyayatah, who dwells on, thinks of; visayan, the objects, the specialities \[Specialities: The charms imagined in them.\] of the objects such as sound etc.; upajayate, there arises; sangah, attachment, fondness, love; tesu, for them, for those objects. Sangat, from attachment, from love; sanjayate, grows; kamah, hankering, thirst. When that is obstructed from any arter, kamat, from hankering; abhijayate, springs; krodhah, anger. Krodhat, from anger; bhavati, follows; sammohah, delusion, absence of discrimination with regard to what should or should not be done.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.63॥
+॥2.63॥ क्रोधसे संमोह अर्थात् कर्तव्यअकर्तव्यविषयक अविवेक उत्पन्न होता है क्योंकि क्रोधी मनुष्य मोहित होकर गुरुको ( बड़ेको ) भी गोली दे दिया करता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.63॥ क्रोधस्य संमोह-हेतुत्वमनुभवेन द्रढयति **क्रुद्धो हीति।**
+॥2.63॥ क्रोधस्य संमोह-हेतुत्वमनुभवेन द्रढयति **क्रुद्धो हीति।** आक्रोशत्यधिक्षिपति तद् अयोग्यत्वमपेरर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+क्रोदत्तिलिरुन्दु सम्मोहमाऩदु उण्डागिऱदु। सम्मो हम् ऎऩ्ऱाल् सॆय्यवेण्डियदु सॆय्यक्कूडाददु ऎऩ्बदिल् अविवेगम्। क्रोदत्तिऩाल् मूडऩ् कुरुवैयुम् पऴिक्किऩ्ऱाऩ्।
 
 </details>
 
@@ -38,19 +44,25 @@ title = "63 क्रोधाद्भवति सम्मोहः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-When that is obstructed from any arter, kamat, from hankering; abhijayate, springs; krodhah, anger. Krodhat, from anger; bhavati, follows; sammohah, delusion, absence of discrimination with regard to what should or should not be done. For, an angry man, becoming deluded, abuses even a teacher. Sammohat, from delusion; (comes) smrti-vibhramah, failure of memory originating from the impressions acired from the instructions of the scriptures and teachers.
+For, an angry man, becoming deluded, abuses even a teacher. Sammohat, from delusion; (comes) smrti-vibhramah, failure of memory originating from the impressions acired from the instructions of the scriptures and teachers.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-क्रोधसे संमोह अर्थात् कर्तव्यअकर्तव्यविषयक अविवेक उत्पन्न होता है क्योंकि क्रोधी मनुष्य मोहित होकर गुरुको ( बड़ेको ) भी गोली दे दिया करता है। मोहसे स्मृतिका विभ्रम होता है अर्थात् शास्त्र और आचार्यद्वारा सुने हुए उपदेशके संस्कारोंसे जो स्मृति उत्पन्न होती है उसके प्रकट होनेका निमित्त प्राप्त होनेपर वह प्रकट नहीं होती।
+मोहसे स्मृतिका विभ्रम होता है अर्थात् शास्त्र और आचार्यद्वारा सुने हुए उपदेशके संस्कारोंसे जो स्मृति उत्पन्न होती है उसके प्रकट होनेका निमित्त प्राप्त होनेपर वह प्रकट नहीं होती।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-आक्रोशत्यधिक्षिपति तद् अयोग्यत्वमपेरर्थः।
+संमोह-कार्यं कथयति **संमोहाद् इति।** स्मृतेर् निमित्त-निवेदन-द्वारा स्वरूपं निरूपयति **शास्त्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+स्ममोहत्तिलिरुन्दु (मयक्कत्तिलिरुन्दु) (स्मृतिविभ्रमः स्मिरुदि विप्रम:) एऱ्पडुगिऱदु। स्मिरुदि विप्रम: ऎऩ्ऱाल् सास्तिर कुरु उबदे सत्तिऩाल् एऱ्पडुम् संस्कारत्तिऩाल् तर्मङ्गळिऩ् निऩैवुक्कु एऱ्पडुम् मयक्कम् उण्डागिऱदु। स्मिरुदियिऩ् उत्पत्तिक्कु कारणम् इरुन्दालुम् अदु (निऩैवु) उण्डागाद निलै।
 
 </details>
 
@@ -76,7 +88,13 @@ When there is an occasion for memory to rise, it does not occur. Smrti-bhramsat,
 
 <details><summary>आनन्दगिरिः</summary>
 
-संमोह-कार्यं कथयति **संमोहाद् इति।** स्मृतेर् निमित्त-निवेदन-द्वारा स्वरूपं निरूपयति **शास्त्रेति।** क्षणिकत्वाद् एव तस्याः स्वतो नाश-संभवान्न संमोहाधीनत्वं तस्येत्याशङ्क्याह **स्मृतीति।** स्मृति-भ्रंशे ऽपि कथं बुद्धि-नाशः स्वरूपतः सिध्यति तत्राह **कार्येति।**
+क्षणिकत्वाद् एव तस्याः स्वतो नाश-संभवान्न संमोहाधीनत्वं तस्येत्याशङ्क्याह **स्मृतीति।** स्मृति-भ्रंशे ऽपि कथं बुद्धि-नाशः स्वरूपतः सिध्यति तत्राह **कार्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द निऩैवु तवऱुवदाल् पुत्तियिऩ् नासम् एऱ्पडुगिऱदु। अन् दक्करणत्तिल् सॆय्यवेण्डियदु, सॆय्यक्कूडाददु ऎऩ्ऱ विषयत् तिल् विवेग योक्यदै इऩ्मैये पुत्तिनासम् ऎऩप्पडुगिऱदु।
 
 </details>
 
@@ -90,15 +108,19 @@ When there is an occasion for memory to rise, it does not occur. Smrti-bhramsat,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The unfitness of the mind to discriminate between what should or should not be done is called loss of understanding. Buddhi-nasat, from the loss of understanding; pranasyati, he perishes.
+The unfitness of the mind to discriminate between what should or should not be done is called loss of understanding. Buddhi-nasat, from the loss of understanding; pranasyati, he perishes. Indeed, a man continues tobe himself so long as his mind remains fit to distinguish between what he ought to and ought not do.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ननु पुरुषस्य नित्य-सिद्धस्य बुद्धि-नाशे ऽपि प्रणाशो न कल्पते तत्राह **तावद् एवेति।** कार्याकार्य-विवेचन–योग्यान्तःकरणाभावे सतो ऽपि पुरुषस्य करणाभावाद् अपगत-तत्त्व–विवेक-विवक्षया  
-नष्टत्व-व्यपदेशः तद् एतद् आह **पुरुषार्थेति।  
-**
+ननु पुरुषस्य नित्य-सिद्धस्य बुद्धि-नाशे ऽपि प्रणाशो न कल्पते तत्राह **तावद् एवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पुत्तिनासत्तिऩाल् अऴिन्दु विडुगिऱाऩ्। अन्दक्करणत्तिऱ्कु ऎव्वळवु कालम् मऩिदऩुडैय अन्दक्करणम् सॆय्यवेण्डियदु सॆय्यक्कूडाददु ऎऩ्ऱविषयत्तिल् पिरित्तु अऱियक्कूडिय सामर्त्ति यम् उळ्ळदो अव्वळवु कालम् मट्टुमे मऩिदऩ्। इन्द विवेग पुत्तियाऩदु इल्लाविडिल् अवऩ् अऴिन्दवऩागिऩ्ऱाऩ्।
 
 </details>
 
@@ -113,13 +135,27 @@ The unfitness of the mind to discriminate between what should or should not be d
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Indeed, a man continues tobe himself so long as his mind remains fit to distinguish between what he ought to and ought not do. When it becomes unfit, a man is verily ruined. Therefore, when his internal organ, his understanding, is destroyed, a man is ruined, i.e. he becomes unfit for the human Goal.
+When it becomes unfit, a man is verily ruined. Therefore, when his internal organ, his understanding, is destroyed, a man is ruined, i.e. he becomes unfit for the human Goal.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 बुद्धिका नाश होनेसे ( यह मनुष्य ) नष्ट हो जाता है क्योंकि वह तबतक ही मनुष्य है जबतक उसका अन्तःकरण कार्यअकार्यके विवेचनमें समर्थ है ऐसी योग्यता न रहनेपर मनुष्य नष्टप्राय ( मनुष्यतासे हीन ) हो जाता है। अतः उस अन्तःकरणकी ( विवेकशक्तिरूप ) बुद्धिका नाश होनेसे पुरुषका नाश हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कार्याकार्य-विवेचन–योग्यान्तःकरणाभावे सतो ऽपि पुरुषस्य करणाभावाद् अपगत-तत्त्व–विवेक-विवक्षया  
+नष्टत्व-व्यपदेशः तद् एतद् आह **पुरुषार्थेति।  
+**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् अवऩुडैय अन्दक्करण पुत्तिनासत्तिऩाल् पुरुषार्त्तत्तिल् योक्कियदै अऱ्ऱुप् पोगिऱाऩ्।
 
 </details>
 
@@ -140,6 +176,12 @@ Thinking of objects has been said to be the root of all evils. After that, this 
 <details><summary>हरिकृष्णदासः</summary>
 
 इस कथनका यह अभिप्राय है कि वह पुरुषार्थके अयोग्य हो जाता है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला अऩर्त्तत्तिऱ्कुम् कारणम् विषय सिन्दऩैये। पिऩ् इप्पॊऴुदु मोक्षत्तिऩ् कारणत्तै कूऱुगिऱार्।
 
 </details>
 

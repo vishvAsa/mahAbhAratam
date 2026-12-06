@@ -13,7 +13,7 @@ title = "35 यया स्वप्नम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.35 That firmness is mata, considered to be; tamasi, born of tamas; yaya, due to which; durmedha, a person with a corrupt intellect; na vimuncati, does not give up-indeed, holds fast to; svapnam, sleep; bhayam, fear; sokam, sorrow; visadam, despondency; eva ca, as also; madam, sensuality, enjoyment of objects-mentally holding these as things that must always be resorted to, considering them to be greatly important to himself, like a drunkard thinking of wine. The threefold division of action as also of agents according to the differences of the gunas has been stated.
+18.35 That firmness is mata, considered to be; tamasi, born of tamas; yaya, due to which; durmedha, a person with a corrupt intellect; na vimuncati, does not give up-indeed, holds fast to; svapnam, sleep; bhayam, fear; sokam, sorrow; visadam, despondency; eva ca, as also; madam, sensuality, enjoyment of objects-mentally holding these as things that must always be resorted to, considering them to be greatly important to himself, like a drunkard thinking of wine.
 
 </details>
 
@@ -29,6 +29,12 @@ title = "35 यया स्वप्नम्"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द उऱुदियिऩाल् तूक्कम्, पयम्, तुक्कम्, मदम् अदावदु विषयङ्गळै अऩुबविप्पदुवे मेलाऩ पुरुषार्त्तम् ऎऩ्ऱु अदिलेये मदम् पिडित्तवऩ् पोल् अदैये ऎप्पॊऴुदुम् अवसियम् सॆय्दु कॊण्डु इरुक्कवेण्डुम् ऎऩ्ऱु निऩैत्तु कुऱुगिय पुत्ति उडैय मऩिदऩ् अदैये सॆय्दु कॊण्डु अदि लिरुन्दु विडुबडमाट्टाऩ्। अप्पडिप्पट्टवऩुडैय उऱुदियाऩदु तामसमागुम्।
+
+</details>
+
 </details>
 
   
@@ -39,13 +45,19 @@ title = "35 यया स्वप्नम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-After that, now is being stated the threefold division of results and happiness:
+The threefold division of action as also of agents according to the differences of the gunas has been stated. After that, now is being stated the threefold division of results and happiness:
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 यानी धारण ही किये रहता है। उसकी जो धृति है; वह तामसी मानी गयी है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सॆयल्गळुक्कुम् सॆय्गैगळुक्कुम् कुणङ्गळिऩाल् उळ्ळ मूऩ्ऱु विद पेदम् कूऱप्पट्टदु । इप्पॊऴुदु पलऩागिय सुगत् तिऱ्कु उळ्ळ मूऩ्ऱु विद पेदम् कूऱप्पडुगिऱदु।
 
 </details>
 

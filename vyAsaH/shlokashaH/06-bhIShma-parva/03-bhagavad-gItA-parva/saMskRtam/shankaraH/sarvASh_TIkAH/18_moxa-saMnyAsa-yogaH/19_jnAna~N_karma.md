@@ -11,7 +11,7 @@ title = "19 ज्ञानङ् कर्म"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.19 Jnanam, knowledge; karma, action-not the objective case in the technical sense, which is defined as 'that which is most cheirshed by the subject'; and karta, agent, the accomplisher of actions; procyate, are stated; guna-sankhyane, in the teaching about the gunas, in the philosophy of Kapila; to be eva, only (-only is used for emphasis, by way of showing that they have no classification other than that based on the gunas-); tridha, of three kinds; guna-bhedatah, according to the differences of the gunas, i.e. according to the differences of sattva etc. Even that philosophy teaching about the gunas is certainly vaild so far as it concerns the experiencer of the gunas, though it is contradictory so far as the non-duality of the supreme Reality, Brahman, is concerned.
+18.19 Jnanam, knowledge; karma, action-not the objective case in the technical sense, which is defined as 'that which is most cheirshed by the subject'; and karta, agent, the accomplisher of actions; procyate, are stated; guna-sankhyane, in the teaching about the gunas, in the philosophy of Kapila; to be eva, only (-only is used for emphasis, by way of showing that they have no classification other than that based on the gunas-); tridha, of three kinds; guna-bhedatah, according to the differences of the gunas, i.e. according to the differences of sattva etc.
 
 </details>
 
@@ -23,7 +23,13 @@ title = "19 ज्ञानङ् कर्म"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.19॥ अनन्तरश्लोकदशकतात्पर्यमाह -- **अथेति।**
+॥18.19॥ अनन्तरश्लोकदशकतात्पर्यमाह -- **अथेति।** ज्ञानादिप्रस्तावानन्तर्यमथशब्दार्थः। इदानीं प्रस्तुतज्ञानाद्यवान्तरभेदापेक्षायामित्यर्थः। तेषां गुणभेदात्त्रैविध्ये हेतुमाह -- **गुणात्मकत्वादिति।** वक्तव्यो वक्ष्यमाणश्लोकनवकेनेति शेषः। एवं स्थिते प्रथममवान्तरभेदप्रतिज्ञा क्रियत इत्याह -- **इत्यारभ्यत इति।** कर्तुरीप्सिततमं कर्मेति यत्तत्परिभाष्यते तन्नात्र कर्मशब्दवाच्यमित्याह -- **नेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गु कर्मम् ऎऩ्ऱदु किरियै (सॆयल्) ऎऩ्ऱ पॊरुळिल् वन् दुळ्ळदु। कर्त्ताविऩुडैय मिगुन्द विरुप्पत्तिऱ्काग सॆय्यप्पडु किऩ्ऱगर्मम् पारिबाषिगमागक् कूऱप्पट्ट कारगमऩ्ऱु। कर्त्ता ऎऩ् ऱाल् कारियत्तैच् चॆय्दु मुडिप्पवऩ्। ञाऩम्, कर्मम्, कर्त्ता आगिय इवै मूऩ्ऱिऱ्कुम् कुणङ्गळाल् वेऱ्ऱुमैयैत् तविर वेऱु वगैयाग इल्लै ऎऩ्बदै विळक्कुवदऱ्काग मूऩ्ऱु वगै ऎऩक्कूऱप्पट्टदु। सॆयल्गळ् मूऩ्ऱु विदमागवे कूऱप्पट् टदु कुणत्तै विडुत्तु वेऱु जादि इल्लै ऎऩ्बदैक् काट्टुव तऱ्काग सत्तुवादिबेदम् काट्टप्पट्टदु ऎऩ्बदु पॊरुळ्। कुणङ् गळै आराय्न्दु कूऱुम् कबिलरुडैय साङ्गिय सास्तिरत्तिलुम् इव्वाऱु कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -35,12 +41,6 @@ title = "19 ज्ञानङ् कर्म"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Those followers of Kapila are acknoweldge authorities in the ascertainment of the functions of the gunas and their derivatives. Hence, that scripture, too, is being referred to by way of eulogy of the subject-matter going to be spoken of.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 यहाँ त्रिधाके साथ एव शब्द जोड़कर यह आशय प्रकट किया गया है; कि उक्त तीनों पदार्थ गुणोंसे अतिरिक्त अन्य जातिके नहीं हैं।
@@ -49,7 +49,13 @@ Those followers of Kapila are acknoweldge authorities in the ascertainment of th
 
 <details><summary>आनन्दगिरिः</summary>
 
-ज्ञानादिप्रस्तावानन्तर्यमथशब्दार्थः। इदानीं प्रस्तुतज्ञानाद्यवान्तरभेदापेक्षायामित्यर्थः। तेषां गुणभेदात्त्रैविध्ये हेतुमाह -- **गुणात्मकत्वादिति।** वक्तव्यो वक्ष्यमाणश्लोकनवकेनेति शेषः।
+गुणातिरेकेण विधान्तरं ज्ञानादिषु नेति निर्धारयितुमवधारणमित्याह -- **गुणेति।** ज्ञानादीनां प्रत्येकं गुणभेदप्रयुक्ते त्रैविध्ये प्रमाणमाह -- **प्रोच्यत** **इति।** नतु कापिलं पातञ्जलमित्यादि शास्त्रं विरुद्धार्थत्वादप्रमाणं कथमिह प्रमाणीक्रियते तत्राह -- **तदपीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द कुणसाङ्गिय सास्तिरमुम् कुणङ्गळुडैय पोक्ता विदत्तिऱ्कु पिरमाणमे अऩ्ऱि परमार्त्त पिरह्म ऐक्य ञाऩ विषयत्तिऱ्कु माऱाऩदागुम्।
 
 </details>
 
@@ -64,19 +70,25 @@ Those followers of Kapila are acknoweldge authorities in the ascertainment of th
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore there is no contradiction. Srnu, hear; tani, about them; api, also; yathavat, as they are, as established by reason and as propounded in the scriptures.
+Even that philosophy teaching about the gunas is certainly vaild so far as it concerns the experiencer of the gunas, though it is contradictory so far as the non-duality of the supreme Reality, Brahman, is concerned. Those followers of Kapila are acknoweldge authorities in the ascertainment of the functions of the gunas and their derivatives.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-वह गुणोंकी संख्या करनेवाला कापिलशास्त्र यद्यपि परमार्थब्रह्मकी एकताके विषयमें (भगवान्के सिद्धान्तसे) विरुद्ध है तो भी गुणोंके भोक्ता ( जीव ) के विषयमें तो प्रमाण है ही।
+वह गुणोंकी संख्या करनेवाला कापिलशास्त्र यद्यपि परमार्थब्रह्मकी एकताके विषयमें (भगवान्के सिद्धान्तसे) विरुद्ध है तो भी गुणोंके भोक्ता ( जीव ) के विषयमें तो प्रमाण है ही। वे कापिलसाङ्ख्यके अनुयायी; गुण और गुणके व्यापारका निरूपण करनेमें निपुण हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-एवं स्थिते प्रथममवान्तरभेदप्रतिज्ञा क्रियत इत्याह -- **इत्यारभ्यत इति।** कर्तुरीप्सिततमं कर्मेति यत्तत्परिभाष्यते तन्नात्र कर्मशब्दवाच्यमित्याह -- **नेति।** गुणातिरेकेण विधान्तरं ज्ञानादिषु नेति निर्धारयितुमवधारणमित्याह -- **गुणेति।** ज्ञानादीनां प्रत्येकं गुणभेदप्रयुक्ते त्रैविध्ये प्रमाणमाह -- **प्रोच्यत** **इति।** नतु कापिलं पातञ्जलमित्यादि शास्त्रं विरुद्धार्थत्वादप्रमाणं कथमिह प्रमाणीक्रियते तत्राह -- **तदपीति।** विषयविशेषे विरोधेऽपि प्रकृतेऽर्थे प्रामाण्यमविरुद्धमित्यर्थः। यद्यपि कापिलादयो गुणवृत्तिविचारे गौणव्यापारस्य भोगादेर्निरूपणे च निपुणास्तथापि कथं तदीयं शास्त्रमत्र प्रमाणीकृतमित्याशङ्क्याह -- **ते हीति।**
+विषयविशेषे विरोधेऽपि प्रकृतेऽर्थे प्रामाण्यमविरुद्धमित्यर्थः। यद्यपि कापिलादयो गुणवृत्तिविचारे गौणव्यापारस्य भोगादेर्निरूपणे च निपुणास्तथापि कथं तदीयं शास्त्रमत्र प्रमाणीकृतमित्याशङ्क्याह -- **ते हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळ् कबिल साङ्गियत्तैप् पऱ्ऱुगिऱार्गळो अवर्गळ् कुणम्, कुणत्तिऩ् वियाबारत्तै (सॆयलै) निरूबिप्पदिल् वल्ल वर्गळ्। आगैयाल् अन्द सास्तिरमाऩदु इऩि कूऱप्पो किऱविषयत्तै पुगऴुवदऱ्काग ऎडुत्तुक्कॊळ्ळप्पडुगिऱदु। आगैयाल् अन्द सास्तिरम् विरोदमल्ल।
 
 </details>
 
@@ -90,19 +102,25 @@ Therefore there is no contradiction. Srnu, hear; tani, about them; api, also; ya
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hear about knowledge etc. and all their diversities created by the differences of the gunas.
+Hence, that scripture, too, is being referred to by way of eulogy of the subject-matter going to be spoken of. Therefore there is no contradiction. Srnu, hear; tani, about them; api, also; yathavat, as they are, as established by reason and as propounded in the scriptures. Hear about knowledge etc. and all their diversities created by the differences of the gunas. The idea is , 'Concentrate your mind on the subject going to be taught.' And now the threefold classification of knowledge is being stated:
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-वे कापिलसाङ्ख्यके अनुयायी; गुण और गुणके व्यापारका निरूपण करनेमें निपुण हैं। इसलिये उनका शास्त्र भी आगे कहे हुए अभिप्रायकी स्तुति करनेके लिये प्रमाणरूपसे ग्रहण किया जाता है; सुतरां कोई विरोध नहीं है। उनको अर्थात् ज्ञान; कर्म और कर्ताको तथा गुणोंके अनुसार किये हुए उनके सात्त्विक आदि समस्त भेदोंको; तू यथावत् -- जैसा शास्त्रमें न्यायानुसार कहा है उसी प्रकार सुन अर्थात् आगे कही जानेवाली बातमें चित्त लगा।
+इसलिये उनका शास्त्र भी आगे कहे हुए अभिप्रायकी स्तुति करनेके लिये प्रमाणरूपसे ग्रहण किया जाता है; सुतरां कोई विरोध नहीं है। उनको अर्थात् ज्ञान; कर्म और कर्ताको तथा गुणोंके अनुसार किये हुए उनके सात्त्विक आदि समस्त भेदोंको; तू यथावत् -- जैसा शास्त्रमें न्यायानुसार कहा है उसी प्रकार सुन अर्थात् आगे कही जानेवाली बातमें चित्त लगा।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ज्ञानादिषु प्रत्येकमवान्तरभेदो वक्ष्यमाणोऽर्थस्तस्य तन्त्रान्तरेऽपि प्रसिद्धिकथनं स्तुतिस्तादर्थ्येन कापिलादिमतोपादानमिहोपयोगीत्यर्थः।
+ज्ञानादिषु प्रत्येकमवान्तरभेदो वक्ष्यमाणोऽर्थस्तस्य तन्त्रान्तरेऽपि प्रसिद्धिकथनं स्तुतिस्तादर्थ्येन कापिलादिमतोपादानमिहोपयोगीत्यर्थः। तृतीयपादस्याविरुद्धार्थत्वं निगमयति -- **नेति।** यथावदित्यादिव्याचष्टे -- **यथान्यायमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩम्, कर्मम्, कर्त्ता ऎऩ्बऩवऱ्ऱैयुम् कुणङ्गळिऩ् पेदत्तालाऩ अवैगळिऩ् पेदत्तैयुम् युक्तिक्कुम् सास्त्तिरत् तिऱ्कुम् पॊरुन्दुमाऱु (कूऱुगिऱेऩ्) केळ्। इऩिक्कूऱप्पोगुम् विषयत्तिल् मऩदै अलैयविडामल् ऒरुमुगप्पडुत्तु ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -113,15 +131,9 @@ Hear about knowledge etc. and all their diversities created by the differences o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-The idea is , 'Concentrate your mind on the subject going to be taught.' And now the threefold classification of knowledge is being stated:
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-तृतीयपादस्याविरुद्धार्थत्वं निगमयति -- **नेति।** यथावदित्यादिव्याचष्टे -- **यथान्यायमिति।**
+मुदलिल् ञाऩत्तिऱ्कुळ्ळ मूऩ्ऱुविदबेदम् कूऱप्पट्टुळ्ळदु-
 
 </details>
 

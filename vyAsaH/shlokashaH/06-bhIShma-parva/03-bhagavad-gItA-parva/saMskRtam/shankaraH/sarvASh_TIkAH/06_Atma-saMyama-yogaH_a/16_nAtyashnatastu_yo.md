@@ -23,7 +23,13 @@ title = "16 नात्यश्नतस्तु योगोऽस्ति"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.16॥
+॥6.16॥ आहारादीत्यादि-शब्देन विहार-जागरितादि चोच्यते आत्म-संमितम् अन्न-परिमाणम् अष्ट-ग्रासादि।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगारत्तै तऩक्कुत् तेवैयाऩ अळवैत् तविर अदिगमाग उण्बवऩ् अत्यच्ऩऩ्, अव्वाऱु तेवैयाऩ उणवै उण्णामल् अदिगमागवो, कुऱैवागवो उण्णुबवऩुक्कु योगम् कूडुवदिल्लै। मेलुम्
 
 </details>
 
@@ -43,7 +49,13 @@ This accords with the Vedic text, 'As is well known, if one eats that much food 
 
 <details><summary>आनन्दगिरिः</summary>
 
-आहारादीत्यादि-शब्देन विहार-जागरितादि चोच्यते आत्म-संमितम् अन्न-परिमाणम् अष्ट-ग्रासादि। आहार-नियमे शतपथश्रुतिं प्रमाणयति **यदु ह वा इति**। तद् अन्नं भुज्यमानं यदु ह वा इति प्रसिद्ध्यानूदितम् अवति अनुष्ठान-योग्यतामापाद्यानुष्ठान-द्वारेण भोक्तारं रक्षति न पुनस् तद् अन्नम् अस्यानर्थाय भवतीत्यर्थः। यत् पुनर् आत्म-संमिताद् भूयो ऽधिकतरं शास्त्रम् अतिक्रम्य भुज्यते तद् आत्मानं हिनस्ति भोक्तुर् अनर्थाय भवति। यच्चान्नं कनीयो ऽल्पतरं शास्त्र-निश्चयाभावादद्यते तद् अन्नम् अनुष्ठान-योग्यतादि-द्वारा न रक्षितुं क्षमते। तस्मादत्यधिकमत्यल्पं चान्नं योगमारुर् उक्षता त्याज्यम् इत्य् अर्थः। श्रुति-सिद्धम् अर्थं निगमयति **तस्माद् इति।**
+आहार-नियमे शतपथश्रुतिं प्रमाणयति **यदु ह वा इति**। तद् अन्नं भुज्यमानं यदु ह वा इति प्रसिद्ध्यानूदितम् अवति अनुष्ठान-योग्यतामापाद्यानुष्ठान-द्वारेण भोक्तारं रक्षति न पुनस् तद् अन्नम् अस्यानर्थाय भवतीत्यर्थः। यत् पुनर् आत्म-संमिताद् भूयो ऽधिकतरं शास्त्रम् अतिक्रम्य भुज्यते तद् आत्मानं हिनस्ति भोक्तुर् अनर्थाय भवति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(यदु ह वा आत्मसम्मिदमऩ्ऩम् तदवदि तऩ्ऩ हिऩस्ति तत्यत्कनीयो न तदवदि) ऎऩ्ऱ सुरुदियिऩाल् अऱिगिऱोम्। इदऩ् पॊरुळ् ऎवऩ् अवऩुडैय सरीरत्तिऱ्कु एऱ्ऱ अऩ्ऩत्तै उण्गिऱाऩो अवऩै अन्द अऩ्ऩम् अवऩैक् काप्पाऱ्ऱुगिऱदु। अवऩैक् कष्ट्टप्पडुत्तुवदिल्लै, ऎवऩ् अदिगम् पुसिक्किऱाऩो अवऩैयुम्, कुऱैवाग पुसिप्पवऩैयुम् कष्ट्टम् सॆय्गिऩ्ऱदु ऎऩ्ऱु कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -57,13 +69,27 @@ This accords with the Vedic text, 'As is well known, if one eats that much food 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore, a yogi should not eat food more or less than what is suitable for him. Or the meaning is that Yoga is not for one who eats more food than what is prescribed for a yogi in the scriptures on Yoga. Indeed, the antity has been mentioned in, 'One half of the stomach is to be filled with food including curries; the third arter is to be filled with water; but the fourth arter is to be left for the movement of air,' etc. Similarly, Yoga is not for ati svapna-silasya, one who habitually sleeps too long; and Yoga is na eva, surely not; jagratah, for one who keeps awake too long.
+Therefore, a yogi should not eat food more or less than what is suitable for him. Or the meaning is that Yoga is not for one who eats more food than what is prescribed for a yogi in the scriptures on Yoga.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 अब योगीके आहार आदिके नियम कहे जाते हैं अधिक खानेवालेका अर्थात् अपनी शक्तिका उल्लङ्घन करके शक्तिसे अधिक भोजन करनेवालाका योग सिद्ध नहीं होता और बिल्कुल न खानेवालेका भी योग सिद्ध नहीं होता क्योंकि यह श्रुति है कि जो अपने शरीरकी शक्तिके अनुसार अन्न खाया जाता है वह रक्षा करता है वह कष्ट नहीं देता ( बिगाड़ नहीं करता ) जो उससे अधिक होता है वह कष्ट देता है और जो प्रमाणसे कम होता है वह रक्षा नहीं करता। इसलिये योगीको चाहिये कि अपने लिये जितना उपयुक्त हो उससे कम या ज्यादा अन्न न खाय। अथवा यह अर्थ समझो कि योगीके लिये योगशास्त्रमें बतलाया हुआ जो अन्नका परिमाण है उससे अधिक खानेवालेका योग सिद्ध नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यच्चान्नं कनीयो ऽल्पतरं शास्त्र-निश्चयाभावादद्यते तद् अन्नम् अनुष्ठान-योग्यतादि-द्वारा न रक्षितुं क्षमते। तस्मादत्यधिकमत्यल्पं चान्नं योगमारुर् उक्षता त्याज्यम् इत्य् अर्थः। श्रुति-सिद्धम् अर्थं निगमयति **तस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् योगि तऩक्कु तेवैयाऩ अळवु अऩ्ऩत्तैत् तविर अदिगमागवो, कुऱैवागवो अऩ्ऩत्तै उण्णक्कूडादु।
+
+अल्लादु योगियाऩवऩ् योग सास्त्तिरत्तिल् ऎव्वळवु अऩ्ऩम् पुसिक्कवेण्डुम् ऎऩ्ऱु कूऱप्पट्टुळ्ळदो अदैक् काट्टिलुम् अदिगमाग उण्बवऩुक्कु योगम् सित्तिप्पदिल्लै।
 
 </details>
 
@@ -75,6 +101,12 @@ Therefore, a yogi should not eat food more or less than what is suitable for him
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Indeed, the antity has been mentioned in, 'One half of the stomach is to be filled with food including curries; the third arter is to be filled with water; but the fourth arter is to be left for the movement of air,' etc.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 वहाँ यह परिमाण बतलाया है कि पेटका आधा भाग अर्थात् दो हिस्से तो शाकपात आदि व्यञ्जनोंसहित भोजनसे और तीसरा हिस्सा जलसे पूर्ण करना चाहिये तथा चौथा वायुके आनेजानेके लिये खाली रखना चाहिये इत्यादि।
@@ -84,6 +116,12 @@ Therefore, a yogi should not eat food more or less than what is suitable for him
 <details><summary>आनन्दगिरिः</summary>
 
 नेत्यादेर् व्याख्यानान्तरम् आह **अथवेति।** किं तद् अन्न-परिमाणं योग-शास्त्रोक्तं यद् अधिकं न्यूनं वाभ्यवहरतो योगानुपपत्तिर् इत्य् आशङ्क्याह **उक्तं** **हीति।**पूरये दशनेनार्धं तृतीयम् उदकेन तु। वायोः संचरणार्थं तु चतुर्थमवशेषयेत्॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अळवु इव्वाऱु कूऱप्पट्टुळ्ळदु। अऩ्ऩम्, काय्गऱि मुदलाऩवै वयिऱ्ऱिल् पादिबागमुम्, तण्णीर् काल्बागमुम्, मीदमुळ्ळ काल् पागत्तै काऱ्ऱु सञ्जरिप्पदऱ्काग कालियाग वैत्तिरुक्कवेण्डुम्।
 
 </details>
 
@@ -98,7 +136,7 @@ Therefore, a yogi should not eat food more or less than what is suitable for him
 
 <details><summary>गम्भीरानन्दः</summary>
 
-How, again, does Yoga become possibel; This is being stated:
+Similarly, Yoga is not for ati svapna-silasya, one who habitually sleeps too long; and Yoga is na eva, surely not; jagratah, for one who keeps awake too long. How, again, does Yoga become possibel; This is being stated:
 
 </details>
 
@@ -111,6 +149,14 @@ How, again, does Yoga become possibel; This is being stated:
 <details><summary>आनन्दगिरिः</summary>
 
 इति वाक्यम् आदि-शब्दार्थः। यथा अत्यन्तमश्नतो ऽनश्नतश् च योगो न संभवति तथात्यन्तं स्वपतो जाग्रतश् च न योगः संभवतीत्याह **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे अर्जुऩा! ऎवऩ् अदिगम् तूङ्गुगिऩ्ऱाऩो अवऩुक्कुम्, ऎवऩ् कुऱैवाग तूङ्गुगिऩ्ऱाऩो अवऩुक्कुम् योगम् सित्तिक्कादु।
+
+मेलुम् ऎव्वाऱु योगम् सित्तिक्किऱदु ऎऩ्बदैक् कूऱुगिऱार्
 
 </details>
 

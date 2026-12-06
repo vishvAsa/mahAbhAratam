@@ -16,13 +16,19 @@ title = "15 मामुपेत्य पुनर्जन्म"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥8.15॥
+॥8.15॥ आपके सुलभ हो जानेसे क्या होगा इसपर कहते हैं कि मेरी सुलभ प्राप्तिसे जो होता है वह सुन --, मुझ ईश्वरको पाकर अर्थात् मेरे भावको प्राप्त करके फिर ( वे महापुरुष ) पुनर्जन्मको नहीं पाते।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.15॥
+॥8.15॥ किं त्वां प्राप्तास् त्वय्येवावतिष्ठन्ते किं वा पुनर्-आवर्तन्ते चन्द्र-लोकादिवेति संदेहात् पृच्छति -- **तवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ईस्वरऩागिय ऎऩ्ऩै अडैन्दु ऎऩ्ऩुडैय पावमागवे आगि मऱुजऩ्मत्तै (मऱुबिऱप्पै) अडैयमाट्टार्गळ्।
 
 </details>
 
@@ -34,21 +40,17 @@ title = "15 मामुपेत्य पुनर्जन्म"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-As to what kind of rirth they do not get, the Lord states its characteristics-duhkhalayam, which is an abode of sorrows, a resort of physical and other sorrows, i.e. a birth to which sorrows adhere. It is not merely an abode of sorrows, but also asavatam, impermanent, having no fixity of nature.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-आपके सुलभ हो जानेसे क्या होगा इसपर कहते हैं कि मेरी सुलभ प्राप्तिसे जो होता है वह सुन --, मुझ ईश्वरको पाकर अर्थात् मेरे भावको प्राप्त करके फिर ( वे महापुरुष ) पुनर्जन्मको नहीं पाते।
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
-किं त्वां प्राप्तास् त्वय्येवावतिष्ठन्ते किं वा पुनर्-आवर्तन्ते चन्द्र-लोकादिवेति संदेहात् पृच्छति -- **तवेति।** तत्रोत्तर-श्लोकेन निश्चयं दर्शयति -- **उच्यत इति।** ईश्वरोपगमनं न सामीप्य-मात्रम् इति व्याचष्टे -- **मद्-भावम् इति।**
+तत्रोत्तर-श्लोकेन निश्चयं दर्शयति -- **उच्यत इति।** ईश्वरोपगमनं न सामीप्य-मात्रम् इति व्याचष्टे -- **मद्-भावम् इति।** पुनर्जन्मनो ऽनिष्टत्वं प्रश्नद्वारा स्पष्टयति -- **किम् इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पडिप्पट्ट पुऩर्जऩ्मत्तै अडैयमाट्टार्गळ् ऎऩ्बदऩ् विसेषणत्तैक् कूऱुगिऱार्-
+
+तुक्कालयत्तै अडैयमाट्टार्गळ्। तुक्कालयम् ऎऩ्ऱाल् आत्यात्मिगम् मुदलाऩ तुक्कङ्गळिऩ् इरुप्पिडम्। अदुवे जऩ्मा (पिऱप्पु) तुक्कालयम् मट्टुमल्ल। निलैयऱ्ऱदुम् कूड। मेलाऩ मोक्षप् पिराप्तियै अडैन्द महात्माक्कळागिय सन्नियासिगळ् तुक्कालयमागवुम् निलैयऱ्ऱदायुम् उळ्ळ पुऩर्जऩ्मावै अडैय माट्टार्गळ्। मऱुबडियुम् ऎवर्गळ् ऎऩ्ऩै अडैयविल्लैयो अवर्गळ् मीण्डुम्, मीण्डुम् पिऱप्पार्गळ्।
 
 </details>
 
@@ -62,7 +64,7 @@ As to what kind of rirth they do not get, the Lord states its characteristics-du
 
 <details><summary>गम्भीरानन्दः</summary>
 
-On the other hand, those who do not reach Me, they come again.
+As to what kind of rirth they do not get, the Lord states its characteristics-duhkhalayam, which is an abode of sorrows, a resort of physical and other sorrows, i.e. a birth to which sorrows adhere. It is not merely an abode of sorrows, but also asavatam, impermanent, having no fixity of nature.
 
 </details>
 
@@ -74,7 +76,7 @@ On the other hand, those who do not reach Me, they come again.
 
 <details><summary>आनन्दगिरिः</summary>
 
-पुनर्जन्मनो ऽनिष्टत्वं प्रश्नद्वारा स्पष्टयति -- **किम् इत्य्-आदिना।** महात्मत्वं प्रकृष्ट-सत्त्व-वैशिष्ट्यम्।
+महात्मत्वं प्रकृष्ट-सत्त्व-वैशिष्ट्यम्। ,यतयस्तस्मिन्नेवेश्वरे समुत्पन्न-सम्यग्-दर्शिनो भूत्वेति शेषः।
 
 </details>
 
@@ -88,7 +90,7 @@ On the other hand, those who do not reach Me, they come again.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Again, 'Is it that those who attain someone other than You return;' This is being answered:
+On the other hand, those who do not reach Me, they come again. Again, 'Is it that those who attain someone other than You return;' This is being answered:
 
 </details>
 
@@ -100,7 +102,13 @@ Again, 'Is it that those who attain someone other than You return;' This is bein
 
 <details><summary>आनन्दगिरिः</summary>
 
-,यतयस्तस्मिन्नेवेश्वरे समुत्पन्न-सम्यग्-दर्शिनो भूत्वेति शेषः। भगवन्तमुपगतानाम् अपुनर्-आवृत्तौ ततो विमुखानाम् अनुपजात-सम्यग्-धियां पुनर्-आवृत्तिर् अर्थसिद्धेत्याह -- **ये पुनर् इति।**
+भगवन्तमुपगतानाम् अपुनर्-आवृत्तौ ततो विमुखानाम् अनुपजात-सम्यग्-धियां पुनर्-आवृत्तिर् अर्थसिद्धेत्याह -- **ये पुनर् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् उऩ्ऩैत् तविर मऱ्ऱदै अडैन्दवर्गळ् मीण्डुम् मीण्डुम् पिऱप्पार्गळा? ऎऩ्ऱु?
 
 </details>
 

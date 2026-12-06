@@ -9,12 +9,6 @@ title = "02 अहिंसा"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-16.2 Ahimsa, non-injury, abstaining from giving pain to creatures; satyam, truthfulness, speaking of things as they are, without unpleasantness and prevarication; akrodhah, absence of anger, control of anger that might result when offened or assulatd by others; tyagah, renunciation, monasticism-for, charity has been mentioned earlier; santih, control of the internal organ; apaisunam, absence of vilification-paisunam means backbiting; its absence is apaisunam; daya, kindness; bhutesu, to creatures in distress; aloluptvam, non-conveteousness, absence of excitement of the organs in the presence of objects; mardavam, gentleness, absence of hard-heartedness; hrih, modesty;; acapalam, freedom from restlessness, absence of unnecessary use of organs such as speech, hands and feet-.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥16.2॥ तथा --, अहिंसा -- किसी भी प्राणीको कष्ट न देना; सत्यअप्रियता और असत्यसे रहित यथार्थ वचन।
@@ -24,6 +18,13 @@ title = "02 अहिंसा"
 <details><summary>आनन्दगिरिः</summary>
 
 ॥16.2॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अहिंसै- पिराणिगळै इंसै पडुत्तादिरुत्तल् अहिम् सैयागुम्।  
+सत्यम् - पिरियमऱ्ऱदैयुम्, पॊय्यैयुम् नीक्कि उळ्ळदै उळ्ळबडि कूऱुदल् सत्यमागुम्।
 
 </details>
 
@@ -37,13 +38,20 @@ title = "02 अहिंसा"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अक्रोध -- दूसरोंके द्वारा गाली दी जाने या ताड़ना दी जानेपर उत्पन्न हुए क्रोधको शान्त कर लेना।
+अक्रोध -- दूसरोंके द्वारा गाली दी जाने या ताड़ना दी जानेपर उत्पन्न हुए क्रोधको शान्त कर लेना। त्याग -- संन्यास ( दान नहीं ) क्योंकि दान पहले कहा जा चुका है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-दैवीं संपदमभिजातस्य विशेषणान्तराणि दर्शयति -- **किञ्चेति।**
+दैवीं संपदमभिजातस्य विशेषणान्तराणि दर्शयति -- **किञ्चेति।** त्यागशब्देन दानं कस्मान्नोच्यते तत्राह -- **पूर्वमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अक्रोद:- पिऱर् वैदलालुम्, अडित्तलालुम् एऱ्पट्ट कोबत्तै अडक्कुदल् कोबमिऩ्मैयागुम्।  
+त्याग:- मुऩ्बु ताऩमागक् कूऱप्पट्टदाल्, इङ्गु सन्निया समे तियागम् ऎऩ्ऱु ऎडुत्तुक् कॊळ्ळप्पट्टदु।
 
 </details>
 
@@ -55,9 +63,22 @@ title = "02 अहिंसा"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+16.2 Ahimsa, non-injury, abstaining from giving pain to creatures; satyam, truthfulness, speaking of things as they are, without unpleasantness and prevarication; akrodhah, absence of anger, control of anger that might result when offened or assulatd by others; tyagah, renunciation, monasticism-for, charity has been mentioned earlier; santih, control of the internal organ; apaisunam, absence of vilification-paisunam means backbiting; its absence is apaisunam; daya, kindness; bhutesu, to creatures in distress; aloluptvam, non-conveteousness, absence of excitement of the organs in the presence of objects; mardavam, gentleness, absence of hard-heartedness; hrih, modesty;; acapalam, freedom from restlessness, absence of unnecessary use of organs such as speech, hands and feet-.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-त्याग -- संन्यास ( दान नहीं ) क्योंकि दान पहले कहा जा चुका है।
+शान्ति -- अन्तःकरणका संकल्परहित होना; अपैशुन -- अपिशुनता किसी दूसरेके सामने पराये छिद्रोंको प्रकट करना पिशुनता ( चुगली ) है; उसका न होना अपिशुनता है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सान्दि-अन्दक्करण अडक्कम् सान्दि ऎऩप्पडुम्।  
+अबैसुऩम्- मऱ्ऱवर्गळिडम् मऱ्ऱवर्गळैक् कुऱित्तु कुऱैगूऱुदल् पुऱङ्गूऱुदलागुम्। अदु अऱ्ऱदु।
 
 </details>
 
@@ -72,13 +93,13 @@ title = "02 अहिंसा"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-शान्ति -- अन्तःकरणका संकल्परहित होना; अपैशुन -- अपिशुनता किसी दूसरेके सामने पराये छिद्रोंको प्रकट करना पिशुनता ( चुगली ) है; उसका न होना अपिशुनता है। भूतोंपर दया -- दुखी प्राणियोंपर कृपा करना; अलोलुपता -- विषयोंके साथ संयोग होनेपर भी इन्द्रियोंमें विकार न होना; मार्दवकोमलता अर्थात् अक्रूरता।
+भूतोंपर दया -- दुखी प्राणियोंपर कृपा करना; अलोलुपता -- विषयोंके साथ संयोग होनेपर भी इन्द्रियोंमें विकार न होना; मार्दवकोमलता अर्थात् अक्रूरता।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-त्यागशब्देन दानं कस्मान्नोच्यते तत्राह -- **पूर्वमिति।**
+तया- किरुबै (तया) ऎल्ला तुक्कमुडैय जीवर्गळिडत्तुम् करुणै। अलोलुप्त्वम्- विषयङ्गळिडत्तु इन्दिरियङ्गळुक्कु सम्बन्दम् इरुन्दालुम् विगारमऱ्ऱिरुत्तल् अवा इऩ्मै। मार्दवम् - मॆऩ्मैयाय् इरुत्तल् अदावदु कोबमऱ्ऱिरुत्तल्।
 
 </details>
 
@@ -106,6 +127,15 @@ Besides,
 <details><summary>आनन्दगिरिः</summary>
 
 लज्जाऽकार्यनिवृत्तिहेतुगर्हानिमित्ता मनोवृत्तिः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+लज्जै, वॆट्कम्।  
+असाबलम् - पिरयोजऩमऱ्ऱवैगळिल् वाक्कु, पाणि पादम् मुदलिय इन्दिरियङ्गळ् सॆयल्बडुत्तामलिरुप्पदु, सॆयलऱ्ऱिरुप्पदु।
+
+मेलुम्-
 
 </details>
 

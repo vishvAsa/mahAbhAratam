@@ -11,7 +11,7 @@ title = "34 मन्मना भव"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.34 Manmana bhava, have your mind fixed on Me; \[Here Ast. adds the word vasudeva.-Tr\] and also be madbhakah, devoted to Me. Madyaji, sacrifice to Me, be engaged in sacrificing to Me.
+9.34 Manmana bhava, have your mind fixed on Me; \[Here Ast. adds the word vasudeva.-Tr\] and also be madbhakah, devoted to Me. Madyaji, sacrifice to Me, be engaged in sacrificing to Me. And namaskuru, bow down; only mam, to Me.
 
 </details>
 
@@ -19,13 +19,19 @@ title = "34 मन्मना भव"
 
 ॥9.34॥ किस प्रकार ( भजनसेवा करें सो कहा जाता है -- )  
   
-तू मन्मना -- मुझमें ही मनवाला हो।
+तू मन्मना -- मुझमें ही मनवाला हो। मद्भक्त -- मेरा ही भक्त हो।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.34॥
+॥9.34॥ भगवद्-भक्तेर् इत्थं-भावं पृच्छति -- **कथम् इति।** ईश्वर-भजन इति-कर्तव्यतां दर्शयति -- **मन्मना इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩ्ऩिडत्तिलेये मऩमुडैयवऩागवुम्, ऎऩ्ऩिडत्तिल् पक्ति उळ्ळवऩागवुम्, ऎऩ्ऩैये पूजै सॆय्बवऩागवुम्, इरु। ऎऩ्ऩैये वणङ्गु, सित्तत्तैच् चमादाऩम् सॆय्दु ऎऩ्ऩैये मेलाऩ स्ताऩमाग निऩैत्तु ईस्वरऩागिय ऎऩ्ऩैये अडैवाय्। इव्वाऱु नाऩे ऎल्लाप् पिराणिगळुक्कुम् आत्मा, नाऩे मेलाऩ अडैयुम् इडम्। इव्वाऱु ऎऩ्ऩैये अडैवाय्। इव्वाऱु ऎऩ्ऩै ऎऩ्ऱसप्तम् आत्माऩम् ऎऩ्ऱसप्तत्तुडऩ् सम्बन्दमिरुक्किऱदु।
 
 </details>
 
@@ -39,13 +45,19 @@ title = "34 मन्मना भव"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And namaskuru, bow down; only mam, to Me. Yuktva, by concentrating your mind; and mat-parayanah, by accepting Me as the supreme Goal; esyasi eva, you shall surely attain; mam, Me who am God.
+Yuktva, by concentrating your mind; and mat-parayanah, by accepting Me as the supreme Goal; esyasi eva, you shall surely attain; mam, Me who am God.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-मद्भक्त -- मेरा ही भक्त हो। मद्याजी -- मेरा ही पूजन करनेवाला हो और मुझे ही नमस्कार किया कर।
+मद्याजी -- मेरा ही पूजन करनेवाला हो और मुझे ही नमस्कार किया कर।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+एवं भगवन्तं भजमानस्य मम किं स्याद् इत्य् आशङ्क्याह -- **मामेवेति।** समाधाय भगवत्य् एवेति शेषः।
 
 </details>
 
@@ -72,7 +84,7 @@ You shall attain Me evam atmanam, who am thus the Self: I indeed am the Self of 
 
 <details><summary>आनन्दगिरिः</summary>
 
-भगवद्-भक्तेर् इत्थं-भावं पृच्छति -- **कथम् इति।** ईश्वर-भजन इति-कर्तव्यतां दर्शयति -- **मन्मना इति।** एवं भगवन्तं भजमानस्य मम किं स्याद् इत्य् आशङ्क्याह -- **मामेवेति।** समाधाय भगवत्य् एवेति शेषः। एवम् आत्मानम् इत्य् एतद् विवृणोति -- **अहंहीति।** अहम् एव परमयनं तवेति मत्परायणस् तथा-भूतः सन्मामेवात्मानमेष्य् असीति संबन्धः। तद् एवं मध्यमानां ध्येयं निरूप्य नवमेनाधमानामाराध्याभिधान-मुखेन निजेन पारमार्थिकेन रूपेण प्रत्युक्तेन ज्ञानं परमेश्वरस्य परमाराधनमित्य् अभिदधता सोपाधिकं तत्-पद-वाच्यं निरुपाधिकं च तत्-पद-लक्ष्यं व्याख्यातम्।
+एवम् आत्मानम् इत्य् एतद् विवृणोति -- **अहंहीति।** अहम् एव परमयनं तवेति मत्परायणस् तथा-भूतः सन्मामेवात्मानमेष्य् असीति संबन्धः। तद् एवं मध्यमानां ध्येयं निरूप्य नवमेनाधमानामाराध्याभिधान-मुखेन निजेन पारमार्थिकेन रूपेण प्रत्युक्तेन ज्ञानं परमेश्वरस्य परमाराधनमित्य् अभिदधता सोपाधिकं तत्-पद-वाच्यं निरुपाधिकं च तत्-पद-लक्ष्यं व्याख्यातम्।
 
 </details>
 
@@ -86,6 +98,12 @@ You shall attain Me evam atmanam, who am thus the Self: I indeed am the Self of 
 <details><summary>आनन्दगिरिः</summary>
 
 इति श्रीमत्-परमहंसपरिव्राजकाचार्य-श्रीमच्छुद्धानन्द-पूज्य-पाद-शिष्यानन्द-गिरि-कृतौ नवमो ऽध्यायः॥9॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ओम् तत्सदीदि श्रीमत्पगवत्कीदासूउबनिषत्सु प्रह्मवित्यायाम् योगसास्त्रे श्रीक्रुष्णार्जुऩसंवादे राजवित्याराजगुह्ययोगो नाम नवमोत्याय:
 
 </details>
 

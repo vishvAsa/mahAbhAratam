@@ -8,12 +8,6 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-15.1 Urdhva-mulam, that which has its roots upwards:- Brahman, possessed of the unmanifest power in the form of Maya, is referred to by the word 'upward' because of Its subtleness in point of time by virtue of Its being the Cause, and also because of Its eternality and vastness; and That is the root (mulam) of this world.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥15.1॥
@@ -22,7 +16,13 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.1॥
+॥15.1॥ ज्ञानेन गुणात्यये दर्शिते नाशित्वे तेषां विना ज्ञानेनानत्ययादनाशित्वे तेनापि तद् योग्यत्वान्न ज्ञानं गुणात्यय-हेतुर् इत्य् आशङ्कां निरस्य साक्षाद् एव श्रवणादिहेतुं संन्यासं विधित्सुर् ब्रह्मत्वस्य परम-पुरुषार्थतां च विवक्षुरध्यायान्तरमारभते -- **यस्माद् इति।** कर्मिणो ज्ञानिनश् च शास्त्रे ऽधिकृतास् तत्र कर्मिणां कर्मानुकूलं फलम् ईश्वरायत्तं-फलम् अत उपपत्तेः इति न्यायाज्ज्ञानिनाम् अपि तत्-फलम् ईश्वरायत्तम् एव ततो ह्यस्य बन्ध-विपर्ययौ इत्य्-उक्तत्वाद्; यस्माद् एवं तस्माद्ये भक्त्य्-आख्येन योगेन मामेव सेवन्ते ते मत्-प्रसाद-द्वारा ज्ञानं प्राप्य गुणातीताः मुक्ता भवन्तीति स्थितमित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् कर्मम् सॆय्बवर्गळुक्कु कर्मबलऩुम्, ञाऩिगळुक्कु ञाऩबलऩुम् ऎऩ्ऩुडैय अदीऩमाग इरुक्किऱदो अदऩाल् ऎऩ्ऩै पक्तियोगत्ताल् ऎवर्गळ् सेविक्किऩ्ऱार्गळो अवर्गळ् ऎऩ्ऩुडैय पिरसादत्ताल् किरममाग ञाऩम् अडैवदिऩ् वायिलाग कुणङ्गळैक् कडन्दु मोक्षत्तै अडैगिऩ्ऱऩर्। अव्वाऱु इरुक्कैयिल् आत्मदत् तुवत्तै नऩ्ऱाग अऱिन्दवर्गळैप् पऱ्ऱि कूऱवुम् वेण्डुमो? आगैयाल् अर्जुऩऩाल् आत्मदत्तुवत्तैप् पऱ्ऱि केट्का विट्टालुम् अदैप्पऱ्ऱि विळक्कुवदऱ्कु इच्चै उळ्ळवरागिक् कूऱुगिऱार्। ऊर्त्वमूलम् मुदलिय सुलोगङ्गळाल्।
 
 </details>
 
@@ -35,21 +35,9 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-The Tree of the World which is such, is urdhva-mulam. This accords with the Upanisadic text, 'This has its roots above and branches below' (Ka. 2.6.1).
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-यहाँ पहले वैराग्यके लिये वृक्षस्वरूपकी कल्पना करके; संसारके स्वरूपका वर्णन करते हैं क्योंकि संसारसे विरक्त हुए पुरुषको ही भगवान्का तत्त्व जाननेमें अधिकार है; अन्यको नहीं। अतः श्रीभगवान् बोले --, ( यह संसाररूप वृक्ष ) ऊर्ध्वमूलवाला है।
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
-ज्ञानेन गुणात्यये दर्शिते नाशित्वे तेषां विना ज्ञानेनानत्ययादनाशित्वे तेनापि तद् योग्यत्वान्न ज्ञानं गुणात्यय-हेतुर् इत्य् आशङ्कां निरस्य साक्षाद् एव श्रवणादिहेतुं संन्यासं विधित्सुर् ब्रह्मत्वस्य परम-पुरुषार्थतां च विवक्षुरध्यायान्तरमारभते -- **यस्माद् इति।** कर्मिणो ज्ञानिनश् च शास्त्रे ऽधिकृतास् तत्र कर्मिणां कर्मानुकूलं फलम् ईश्वरायत्तं-फलम् अत उपपत्तेः इति न्यायाज्ज्ञानिनाम् अपि तत्-फलम् ईश्वरायत्तम् एव ततो ह्यस्य बन्ध-विपर्ययौ इत्य्-उक्तत्वाद्; यस्माद् एवं तस्माद्ये भक्त्य्-आख्येन योगेन मामेव सेवन्ते ते मत्-प्रसाद-द्वारा ज्ञानं प्राप्य गुणातीताः मुक्ता भवन्तीति स्थितमित्यर्थः। ये त्वात्मनस्तत्त्वम् एव संदेहाद्यपोहेन जानन्ति ते तेन ज्ञानेन गुणातीताः सन्तो मुक्तिं गच्छन्तीति किमु वक्तव्यम् इत्यर्थ-सिद्धम् अर्थम् आह -- **किमु वक्तव्यम् इति।** आत्म-तत्त्वाज्ञानं यतः संसार-हेतुः; ज्ञानं मोक्षानुकूलमतो ऽर्जुनेन किं तद् इत्य् अपृष्टम् अपि तत्त्वं भगवानुक्तवान् प्रश्नाभावे ऽपि तस्य तद्व्युत्पादनाभिमानादित्याह -- **अति इति।** तत्त्वे विवक्षिते किम् इति संसारो वर्ण्यते तत्राह -- **तत्रेति।** अध्यायादिः सप्तम्य्-अर्थः। वैराग्यम् अपि किम् इति मृग्यते तत्राह -- **विरक्तस्येति।** इति वैराग्याय संसार-वर्णनम् इति शेषः। नाशस-भावनायै वृक्ष-रूपकं बन्धहेतोर्दर्शयति -- **ऊर्ध्वम् ऊलम् इति।**
+ये त्वात्मनस्तत्त्वम् एव संदेहाद्यपोहेन जानन्ति ते तेन ज्ञानेन गुणातीताः सन्तो मुक्तिं गच्छन्तीति किमु वक्तव्यम् इत्यर्थ-सिद्धम् अर्थम् आह -- **किमु वक्तव्यम् इति।** आत्म-तत्त्वाज्ञानं यतः संसार-हेतुः; ज्ञानं मोक्षानुकूलमतो ऽर्जुनेन किं तद् इत्य् अपृष्टम् अपि तत्त्वं भगवानुक्तवान् प्रश्नाभावे ऽपि तस्य तद्व्युत्पादनाभिमानादित्याह -- **अति इति।**
 
 </details>
 
@@ -60,9 +48,21 @@ The Tree of the World which is such, is urdhva-mulam. This accords with the Upan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-In the Purana also we have: It sprouts from the Root in the form of the Unmanifest; it grows through the sturdiness of that very One.
+यहाँ पहले वैराग्यके लिये वृक्षस्वरूपकी कल्पना करके; संसारके स्वरूपका वर्णन करते हैं क्योंकि संसारसे विरक्त हुए पुरुषको ही भगवान्का तत्त्व जाननेमें अधिकार है; अन्यको नहीं। अतः श्रीभगवान् बोले --, ( यह संसाररूप वृक्ष ) ऊर्ध्वमूलवाला है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्त्वे विवक्षिते किम् इति संसारो वर्ण्यते तत्राह -- **तत्रेति।** अध्यायादिः सप्तम्य्-अर्थः। वैराग्यम् अपि किम् इति मृग्यते तत्राह -- **विरक्तस्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+संसारत्तिल् विरक्ति उळ्ळवऩुक्के पगवाऩुडैय तत्वञाऩत्तिल् अदिगारम् मऱ्ऱवर्गळुक्कु अल्ल ऎऩ्बदाल् मररूबमाग कल्बऩै सॆय्दु वैराक्कियम् एऱ्पडुवदऱ्काग संसारत्तिऩ् स्वरूबत्तै विळक्कुगिऱार्।
 
 </details>
 
@@ -75,13 +75,25 @@ In the Purana also we have: It sprouts from the Root in the form of the Unmanife
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And it has abundance of intelligence as its trunk, and the appertures of the organs as the hollows. The great elements are its boughs \[A.G. takes the word visakha (boughs) in the sense of stambha, perhaps meaning the aerial roots.-Tr.\]; so also, it has the objects of perception as its leaves.
+15.1 Urdhva-mulam, that which has its roots upwards:- Brahman, possessed of the unmanifest power in the form of Maya, is referred to by the word 'upward' because of Its subtleness in point of time by virtue of Its being the Cause, and also because of Its eternality and vastness; and That is the root (mulam) of this world. The Tree of the World which is such, is urdhva-mulam. This accords with the Upanisadic text, 'This has its roots above and branches below' (Ka. 2.6.1). In the Purana also we have: It sprouts from the Root in the form of the Unmanifest; it grows through the sturdiness of that very One. And it has abundance of intelligence as its trunk, and the appertures of the organs as the hollows. The great elements are its boughs \[A.G. takes the word visakha (boughs) in the sense of stambha, perhaps meaning the aerial roots.-Tr.\]; so also, it has the objects of perception as its leaves. It has virtue and vice as its beautiful flowers, and happiness and sorrow are the fruits it bears. This eternal Tree presided over by Brahman is a means of livelihood to all creatures. And this verily is the resort of Brahman \[Or, etat brahma-vanam means: This Tree has Brahman as its object of adoration, its support. For, the world has nothing but Brahman as its support.\] in it Brahman dwells for ever.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 कालकी अपेक्षा भी सूक्ष्म; सबका कारण; नित्य और महान् होनेके कारण अव्यक्तमायाशक्तियुक्त ब्रह्म सबसे ऊँचा कहा जाता है; वही इसका मूल है; इसलिये यह संसारवृक्ष ऊपरकी ओर मूलवाला है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इति वैराग्याय संसार-वर्णनम् इति शेषः। नाशस-भावनायै वृक्ष-रूपकं बन्धहेतोर्दर्शयति -- **ऊर्ध्वम् ऊलम् इति।** कथं कालतः सूक्ष्मत्वं तद् आह -- **कारणत्वाद् इति।** तद् एव कथं कार्यापेक्षया नियत-पूर्व-भावित्वाद् इत्य् आह -- **नित्यत्वाद् इति।** सर्व-व्यापित्वाच्चोत्कर्षं संभावयति -- **महत्त्वाच् चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(इन्द संसाररूब विरुक्षम् = मरम्) अदु वेरै मेले उडै यदाय् इरुक्किऱदु। कालत्तैक् काट्टिलुम् सूट्चुममायुम्, कारणमा युम्, नित्यमायुम्, महत्तायुम्, अव्यक्तमाऩ मायासक्तियुडऩ् कूडिय पिरह्मम् वेराय् इरुक्किऱदु। अन्द संसार विरुक्षत्तिऩ् वेर् मेले इरुक्किऱदु। आगैयाल् अदु ऊर्त्वमूलम् ऎऩप्पडु किऱदु। सुरुदियिलुम् "ऊर्त्वमूल: अवाक्साग।' = मेले वेर्, कीऴे किळैगळै उडैयदु ऎऩ्ऱु कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -93,21 +105,23 @@ And it has abundance of intelligence as its trunk, and the appertures of the org
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-It has virtue and vice as its beautiful flowers, and happiness and sorrow are the fruits it bears.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-ऊपर मूल और नीचे शाखावाला इस श्रुतिसे भी यही प्रमाणित होता है। पुराणमें भी कहा है -- अव्यक्तरूप मूलसे उत्पन्न हुआ उसीके अनुग्रहसे बढ़ा हुआ; बुद्धिरूप प्रधान शाखासे युक्त; बीचबीचमें इन्द्रियरूप कोटरोंवाला; महाभूतरूप शाखाप्रतिशाखाओंवाला; विषयरूप पत्तोंवाला; धर्म और अधर्मरूप सुन्दर पुष्पोंवाला तथा जिसमें सुख दुःखरूप फल लगे हुए हैं ऐसा यह सब भूतोंका आजीव्य सनातन ब्रह्मवृक्ष है। यही ब्रह्मवन है; इसीमें ब्रह्म सदा रहता है।
+ऊपर मूल और नीचे शाखावाला इस श्रुतिसे भी यही प्रमाणित होता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कथं कालतः सूक्ष्मत्वं तद् आह -- **कारणत्वाद् इति।** तद् एव कथं कार्यापेक्षया नियत-पूर्व-भावित्वाद् इत्य् आह -- **नित्यत्वाद् इति।** सर्व-व्यापित्वाच्चोत्कर्षं संभावयति -- **महत्त्वाच् चेति।** ऊर्ध्वम् उच्छ्रितम् उत्कृष्टम् इति यावत्। तस्य कूटस्थस्य कथं मूलत्वमित्याशङ्क्याह -- **अव्यक्तेति।** स्मृति-मूलत्वेन श्रुतिमुदाहरति -- **श्रुतेश् चेति।** अवाञ्च्यो निकृष्टाः शाखा इव महद्-आद्या यस्य स तथा। प्रकृते संसार-वृक्षे पुराण-संमतिमाह -- **पुराणे चेति।**
+ऊर्ध्वम् उच्छ्रितम् उत्कृष्टम् इति यावत्। तस्य कूटस्थस्य कथं मूलत्वमित्याशङ्क्याह -- **अव्यक्तेति।** स्मृति-मूलत्वेन श्रुतिमुदाहरति -- **श्रुतेश् चेति।** अवाञ्च्यो निकृष्टाः शाखा इव महद्-आद्या यस्य स तथा। प्रकृते संसार-वृक्षे पुराण-संमतिमाह -- **पुराणे चेति।** अव्यक्तम् अव्याकृतं तद् एव मूलं तस्मात् प्रभवनं प्रभवो यस्य स तथा तस्यैव मूलस्याव्यक्तस्यानुग्रहादतिदृढत्वाद् उत्थितः संवर्धितः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पुराणङ्गळिलुम्-
+
+पिरह्म विरुक्षमाऩदु अव्यक्त रूब मूलत्तिलिरुन्दु उण् डागि, अदऩुडैय अऩुक्किरहत्तिऩाल् पॆरिदागि, वळर्न्दु पुत्ति रूबमाऩ पिरदाऩमागिय अडिमरमाय् उळ्ळदु। इन्दिरिय तुवारङ्गळागिय पॊन्दुगळैयुम्, महाबूदङ्गळागिय किळैग ळैयुम्, विषयङ्गळागिय इलैगळैयुम्, अव्वाऱे पुण्य पाबङ्गळ् ऎऩ्गिऩ्ऱ पुष्पङ्गळैयुम्,सुग तुक्कङ्गळैयुम् उडै तु ऎल्ला जीवर्गळुम् जीविप्पदऱ्कु आच्रयमागिय सऩादऩ माऩ प्रह्मविरुक्षमागुम्। अदुवे प्रह्मवऩम्। इदिल् पिरह् मम् ऎप्पॊऴुदुम् इरुक्किऱदु। इव्वाऱु उळ्ळ पिरह्म विरु क्षत्तै ञाऩमॆऩ्गिऱ(वलिमैयाऩ) उत्तममाऩ कत्तियिऩाल् वॆट्टिप्पिळन्दु अदऩाल् आत्माऩन्दत्तैप् पॆऱ्ऱवऩ् मऱुबडियुम् तिरुम्बुवदिल्लै ऎऩ्ऱु विळक्कप्पट्टुळ्ळदु।
 
 </details>
 
@@ -120,15 +134,15 @@ It has virtue and vice as its beautiful flowers, and happiness and sorrow are th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-This eternal Tree presided over by Brahman is a means of livelihood to all creatures.
+पुराणमें भी कहा है -- अव्यक्तरूप मूलसे उत्पन्न हुआ उसीके अनुग्रहसे बढ़ा हुआ; बुद्धिरूप प्रधान शाखासे युक्त; बीचबीचमें इन्द्रियरूप कोटरोंवाला; महाभूतरूप शाखाप्रतिशाखाओंवाला; विषयरूप पत्तोंवाला; धर्म और अधर्मरूप सुन्दर पुष्पोंवाला तथा जिसमें सुख दुःखरूप फल लगे हुए हैं ऐसा यह सब भूतोंका आजीव्य सनातन ब्रह्मवृक्ष है।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-ऐसे इसी ब्रह्मवृक्षका ज्ञानरूप श्रेष्ठ खड्गद्वारा छेदनभेदन करके और आत्मामें प्रीतिलाभ करके फिर वहाँसे नहीं लौटता इत्यादि।
+तस्य लौकिक-वृक्ष-साधर्म्यम् आह -- **बुद्धीत्यादिना।**
 
 </details>
 
@@ -143,20 +157,13 @@ This eternal Tree presided over by Brahman is a means of livelihood to all creat
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And this verily is the resort of Brahman \[Or, etat brahma-vanam means: This Tree has Brahman as its object of adoration, its support. For, the world has nothing but Brahman as its support.\] in it Brahman dwells for ever. Having felled and split this Tree with the great sword of Knowledge, and then attaining the bliss of the Self, one does not return from that (bliss).' (Cf. Mbh. As. 47.12-15.) That Tree which has its roots upwards and is constituted by the enchantment of mundane existence, and adhah-sakham, which has the branches downwards-mahat, \[See under 7.4.-Tr.\] egoism, subtle elements, etc. are its branches (sakhah), as it were, extending downwards (adhah); so, it has its branches downwards-; that Tree with its branches downwards, which does not (a) last (stha) even for the morrow (svah), is asvatthah (lit. Peepul tree).
+Having felled and split this Tree with the great sword of Knowledge, and then attaining the bliss of the Self, one does not return from that (bliss). ' (Cf. Mbh. As. 47.12-15.) That Tree which has its roots upwards and is constituted by the enchantment of mundane existence, and adhah-sakham, which has the branches downwards-mahat, \[See under 7.4.-Tr.\] egoism, subtle elements, etc. are its branches (sakhah), as it were, extending downwards (adhah); so, it has its branches downwards-; that Tree with its branches downwards, which does not (a) last (stha) even for the morrow (svah), is asvatthah (lit. Peepul tree).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसे ऊपर मूल और नीचे शाखावाले इस मायामय संसारवृक्षको; अर्थात् महत्तत्त्व; अहंकार; तन्मात्रादि; शाखाकी भाँति जिसके नीचे हैं; ऐसे इस नीचेकी ओर शाखावाले और कलतक भी न रहनेवाले इस क्षणभङ्गुर अश्वत्थ वृक्षको अव्यय कहते हैं। यह मायामय संसार; अनादि कालसे चला आ रहा है; इसीसे यह संसारवृक्ष अव्यय माना जाता है तथा यह आदिअन्तसे रहित शरीर आदिकी परम्पराका आश्रय सुप्रसिद्ध है; अतः इसको अव्यय कहते हैं।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-अव्यक्तम् अव्याकृतं तद् एव मूलं तस्मात् प्रभवनं प्रभवो यस्य स तथा तस्यैव मूलस्याव्यक्तस्यानुग्रहादतिदृढत्वाद् उत्थितः संवर्धितः। तस्य लौकिक-वृक्ष-साधर्म्यम् आह -- **बुद्धीत्यादिना।** वृक्षस्य हि शाखाः स्कन्धादुद्भवन्ति संसारस्य च बुद्धेः सकाशान् नाना-परिणामा जायन्ते तेन बुद्धिर् एव स्कन्धस् तन्-मयस् तत्-प्रचुरो ऽयं संसार-तरुर् इन्द्रियाणाम् अन्तराणि छिद्राणि कोटराणि यस्य स तथा। महान्ति भूतानि पृथिव्यादीन्याकाशान्तानि विशाखाः स्तम्भा यस्य स तथा। आजीव्यत्वमुपजीव्यत्वं; ब्रह्मणाधिष्ठितो वृक्षो ब्रह्म-वृक्षस् तथापि ज्ञानं विना छेत्तुम् अशक्यतया सनातनश् चिरंतनः। एतच् च ब्रह्मणः परस्यात्मनो वनं वननीयं संभजनीयम् अत्र हि ब्रह्म प्रतिष्ठितं वृक्षस्य तस्य संसाराख्यस्य तद् एव ब्रह्म सारभूतमथवास्य ब्रह्म-वृक्षस्यानवच्छिन्नस्य संसार-मण्डलस्य  
-तद् एतद् ब्रह्म वनम् इव वनं वननीयं संभजनीयं नहि ब्रह्मातिरिक्तं संसारस्यास्पदम् अस्ति ब्रह्मैवाविद्यया संसरतीत्यभ्युपगमादित्यर्थः।
+यही ब्रह्मवन है; इसीमें ब्रह्म सदा रहता है। ऐसे इसी ब्रह्मवृक्षका ज्ञानरूप श्रेष्ठ खड्गद्वारा छेदनभेदन करके और आत्मामें प्रीतिलाभ करके फिर वहाँसे नहीं लौटता इत्यादि।
 
 </details>
 
@@ -170,15 +177,21 @@ And this verily is the resort of Brahman \[Or, etat brahma-vanam means: This Tre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-Ahuh, they say; that the asvatthah, Peepul Tree, undergoing destruction every moment; is avyayam, imperishable, and constituted by the enchantments of mundane existence. Having been in existence from time without beginning, that Tree of the World is imperishable.
+ऐसे ऊपर मूल और नीचे शाखावाले इस मायामय संसारवृक्षको; अर्थात् महत्तत्त्व; अहंकार; तन्मात्रादि; शाखाकी भाँति जिसके नीचे हैं; ऐसे इस नीचेकी ओर शाखावाले और कलतक भी न रहनेवाले इस क्षणभङ्गुर अश्वत्थ वृक्षको अव्यय कहते हैं।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-उस संसारवृक्षका ही यह अन्य विशेषण ( कहा जाता ) है।
+वृक्षस्य हि शाखाः स्कन्धादुद्भवन्ति संसारस्य च बुद्धेः सकाशान् नाना-परिणामा जायन्ते तेन बुद्धिर् एव स्कन्धस् तन्-मयस् तत्-प्रचुरो ऽयं संसार-तरुर् इन्द्रियाणाम् अन्तराणि छिद्राणि कोटराणि यस्य स तथा। महान्ति भूतानि पृथिव्यादीन्याकाशान्तानि विशाखाः स्तम्भा यस्य स तथा।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द मायामयमाऩ संसारत्तै मेले वेर् उडैय विरुक्षमागवुम्, महत्, अहङ्गारम्, तऩ्मात्तिरैगळ् मुदलिय वैगळ् किळैगळैप् पोल कीऴे इरुक्किऩ्ऱऩ। कीऴे किळै कळै उडैयदु अद: साग: ऎऩप्पडुवदु, नाळै वरैक्कुम् कूड इरुक्काददु। मेलुम् उडऩे नासम् अडैवदु। आगैयाल् अदै अच्वत्तम् ऎऩवुम्, अव्ययम् ऎऩवुम् कूऱुगिऱार्गळ्।
 
 </details>
 
@@ -193,19 +206,26 @@ Ahuh, they say; that the asvatthah, Peepul Tree, undergoing destruction every mo
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It is, indeed, will known as the sustainer of the beginningless and ceaseless series of bodies etc. They call that the imperishable.
+Ahuh, they say; that the asvatthah, Peepul Tree, undergoing destruction every moment; is avyayam, imperishable, and constituted by the enchantments of mundane existence. Having been in existence from time without beginning, that Tree of the World is imperishable. It is, indeed, will known as the sustainer of the beginningless and ceaseless series of bodies etc. They call that the imperishable.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ऋक् यजु और सामरूप वेद; जिस संसारवृक्षके पत्तोंकी भाँति रक्षा करनेवाले होनेसे पत्ते हैं। जैसे पत्ते वृक्षकी रक्षा करनेवाले होते हैं; वैसे ही वेद धर्मअधर्म; उनके कारण और फलको प्रकाशित करनेवाले होनेसे; संसाररूप वृक्षकी रक्षा करनेवाले हैं।
+यह मायामय संसार; अनादि कालसे चला आ रहा है; इसीसे यह संसारवृक्ष अव्यय माना जाता है तथा यह आदिअन्तसे रहित शरीर आदिकी परम्पराका आश्रय सुप्रसिद्ध है; अतः इसको अव्यय कहते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अहं ब्रह्मेति दृढ-ज्ञानेनोक्तं संसार-वृक्षं छित्त्वा प्रतिबन्धकाभावाद् आत्मनिष्ठो भूत्वा पुनर्-आवृत्ति-रहितं कैवल्यं प्राप्नोतीत्याह -- **एतद् इति।** अधःशाखमित्य् एतद् व्याचष्टे -- **महद् इति।** आदि-शब्देनेन्द्रियादि-संग्रहः। संसार-वृक्षस्याति चञ्चलत्वे प्रमाणम् आह -- **प्राहुर् इति।**
+आजीव्यत्वमुपजीव्यत्वं; ब्रह्मणाधिष्ठितो वृक्षो ब्रह्म-वृक्षस् तथापि ज्ञानं विना छेत्तुम् अशक्यतया सनातनश् चिरंतनः। एतच् च ब्रह्मणः परस्यात्मनो वनं वननीयं संभजनीयम् अत्र हि ब्रह्म प्रतिष्ठितं वृक्षस्य तस्य संसाराख्यस्य तद् एव ब्रह्म सारभूतमथवास्य ब्रह्म-वृक्षस्यानवच्छिन्नस्य संसार-मण्डलस्य  
+तद् एतद् ब्रह्म वनम् इव वनं वननीयं संभजनीयं नहि ब्रह्मातिरिक्तं संसारस्यास्पदम् अस्ति ब्रह्मैवाविद्यया संसरतीत्यभ्युपगमादित्यर्थः। अहं ब्रह्मेति दृढ-ज्ञानेनोक्तं संसार-वृक्षं छित्त्वा प्रतिबन्धकाभावाद् आत्मनिष्ठो भूत्वा पुनर्-आवृत्ति-रहितं कैवल्यं प्राप्नोतीत्याह -- **एतद् इति।** अधःशाखमित्य् एतद् व्याचष्टे -- **महद् इति।** आदि-शब्देनेन्द्रियादि-संग्रहः। संसार-वृक्षस्याति चञ्चलत्वे प्रमाणम् आह -- **प्राहुर् इति।** क्षण-ध्वंसिनो ऽव्ययत्वं विरुद्धमित्याशङ्क्याह -- **संसारेति।** तदेवोपपादयति -- **अनादीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द मायामयमाऩ संसारम् अनादिगालमाग पिरविर्त्तित् तुक्कॊण्डु इरुप्पदाल् इन्द संसार विरुक्षम् अव्ययम् ऎऩप्पडुगिऱदु।
 
 </details>
 
@@ -218,13 +238,28 @@ It is, indeed, will known as the sustainer of the beginningless and ceaseless se
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Of that very Tree of the World here is another alification: Yasya, that Tree of the World of which; chandamsi-chandas being derived in the sense of covering (protecting)-, the Vedas in the form of Rk, Yajus and Sama; are the parnani, leaves, as it were. As leaves serve as protectors of a tree, so the Vedas serve as the protectors of the world; for they reveal what are virtue and vice as also their causes and results.
+Of that very Tree of the World here is another alification: Yasya, that Tree of the World of which; chandamsi-chandas being derived in the sense of covering (protecting)-, the Vedas in the form of Rk, Yajus and Sama; are the parnani, leaves, as it were.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसा जो यह विस्तारपूर्वक बतलाया हुआ संसारवृक्ष है; इसको जो मूलके सहित जानता है; वह वेदको जाननेवाला अर्थात् वेदके अर्थको जाननेवाला है।
+उस संसारवृक्षका ही यह अन्य विशेषण ( कहा जाता ) है। ऋक् यजु और सामरूप वेद; जिस संसारवृक्षके पत्तोंकी भाँति रक्षा करनेवाले होनेसे पत्ते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+छादनं रक्षणं प्रावरणं वा कर्म-काण्डानि खल्वारोहावरोह-फलानि  
+नाना-विधार्थ-वाद-युक्तानि संसार-वृक्षं रक्षन्ति तन्-निष्ठं दोषं चावृण्वन्ति तेन तानि छन्दांसि पर्णानीव भवन्तीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे आदियुम्, मुडिवुम् इल्लाद इन्द सरीरम् मुदलिय वैगळिऩ् परम्बरैयै (तॊडर्च्चियै) सार्न्दु इरुप्पदु पिरसित्तमागुम्। आगैयाल् इदै अव्ययम् ऎऩ्गिऱोम्।
+
+सन्दस्कळ् ऎदऱ्कु इलैगळ् पोलवो, रिक्, यजुर्, सामवे तङ्गळ् संसार विरुक्षत्तै इलैगळ् पोल् पादुगाप्पदिऩाल् अवैगळ् संसारविरुक्षत्तिऱ्कु इलैगळ् ऎव्वाऱु विरु क्षत्तै इलैगळ् रक्षिक्किऱदो अव्वाऱु वेदङ्गळ् पुण्य पाब पलऩ्गळिऩ् कारणमागिय कर्मङ्गळ् अदऩ् पलऩ्गळ् इवै कळैक् कुऱित्तु विळक्कुवदाल् (पिरगासप्पडुत्तुवदाल्) संसार रूब विरुक्षत्तै रक्षिक्किऩ्ऱऩ।
 
 </details>
 
@@ -235,15 +270,15 @@ Of that very Tree of the World here is another alification: Yasya, that Tree of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-क्योंकि इस मूलसहित संसारवृक्षसे अतिरिक्त अन्य जाननेयोग्य वस्तु अणुमात्र भी नहीं है।
+As leaves serve as protectors of a tree, so the Vedas serve as the protectors of the world; for they reveal what are virtue and vice as also their causes and results.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-क्षण-ध्वंसिनो ऽव्ययत्वं विरुद्धमित्याशङ्क्याह -- **संसारेति।** तदेवोपपादयति -- **अनादीति।**
+तद् एव प्रपञ्चयति -- **यथेति।** उक्ते ऽर्थे हेतुम् आह -- **धर्मेति।**
 
 </details>
 
@@ -264,14 +299,21 @@ Yah, he who; veda, knows; tam, that-the Tree of the World along with its root, a
 
 <details><summary>हरिकृष्णदासः</summary>
 
-सुतरां जो इस प्रकार वेदार्थको जाननेवाला है वह सर्वज्ञ है। इस प्रकार मूलसहित संसारवृक्षके ज्ञानकी स्तुति करते हैं।
+जैसे पत्ते वृक्षकी रक्षा करनेवाले होते हैं; वैसे ही वेद धर्मअधर्म; उनके कारण और फलको प्रकाशित करनेवाले होनेसे; संसाररूप वृक्षकी रक्षा करनेवाले हैं। ऐसा जो यह विस्तारपूर्वक बतलाया हुआ संसारवृक्ष है; इसको जो मूलके सहित जानता है; वह वेदको जाननेवाला अर्थात् वेदके अर्थको जाननेवाला है। क्योंकि इस मूलसहित संसारवृक्षसे अतिरिक्त अन्य जाननेयोग्य वस्तु अणुमात्र भी नहीं है। सुतरां जो इस प्रकार वेदार्थको जाननेवाला है वह सर्वज्ञ है। इस प्रकार मूलसहित संसारवृक्षके ज्ञानकी स्तुति करते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-छादनं रक्षणं प्रावरणं वा कर्म-काण्डानि खल्वारोहावरोह-फलानि  
-नाना-विधार्थ-वाद-युक्तानि संसार-वृक्षं रक्षन्ति तन्-निष्ठं दोषं चावृण्वन्ति तेन तानि छन्दांसि पर्णानीव भवन्तीत्यर्थः। तद् एव प्रपञ्चयति -- **यथेति।** उक्ते ऽर्थे हेतुम् आह -- **धर्मेति।** कर्म-काण्डानां वेदानाम् इति शेषः। कर्म-ब्रह्माख्य-सर्व-वेदार्थस्य तत्रान्तर्भावम् उपेत्य व्याचष्टे -- **वेदार्थेति।** समूल-संसार-वृक्ष-ज्ञाने(कुतूहलं)ऽमूलं हित्वा मूलम् एव निष्कृष्य ज्ञातुं शक्यम् इति तज्-ज्ञानार्थं प्रयतितव्यम् इति मत्वा तज् ज्ञान-स्तुतिर् अत्र विवक्षितेत्याह -- **नहीति।**
+कर्म-काण्डानां वेदानाम् इति शेषः। कर्म-ब्रह्माख्य-सर्व-वेदार्थस्य तत्रान्तर्भावम् उपेत्य व्याचष्टे -- **वेदार्थेति।** समूल-संसार-वृक्ष-ज्ञाने(कुतूहलं)ऽमूलं हित्वा मूलम् एव निष्कृष्य ज्ञातुं शक्यम् इति तज्-ज्ञानार्थं प्रयतितव्यम् इति मत्वा तज् ज्ञान-स्तुतिर् अत्र विवक्षितेत्याह -- **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वेरुडऩ् संसार विरुक्षत्तै वियाक्याऩम् सॆय्यप्पट्ट वाऱु ऎवऩ् अऱिगिऱाऩो अवऩ् वेदत्तिऩ् अर्त्तत्तै अऱिन् दवऩ् ऎऩ्बदु पॊरुळ्।
+
+इन्द मूलत्तुडऩ् कूडिय संसारत्तैक् काट्टिलुम् अऱिय वेण्डिय पॊरुळ् अणुमात्तिरमुम् इल्लै। आदलाल् ऎवऩ् वेदार्दत्तै अऱिन्दवऩो अवऩ् सर्वक्ञऩ् ऎऩ्ऱु मूलत्तु टऩ् कूडिय विरुक्षत्तिऩ् ञाऩत्तै पुगऴ्गिऱार्।
 
 </details>
 
@@ -291,6 +333,12 @@ An imagery of the other parts of that very Tree of the World is being presented:
 <details><summary>हरिकृष्णदासः</summary>
 
 उसी संसारवृक्षके अन्य अङ्गोंकी कल्पना कही जाती है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द संसार विरुक्षत्तिऱ्के वेऱु अवयवङ्गळैक् कऱ्पऩै सॆय्दु कूऱुगिऱार्।
 
 </details>
 

@@ -11,19 +11,27 @@ title = "52 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.52 Idam, this; rupam, form; mama, of Mine; yat, which; drstavan, asi, you have seen is; sudur-darsam, very difficult to see. Api, even; the devah, gods; are nityam, ever; darsana-kanksinah, desirous of a vision; asya, of this; rupasya, form of Mine.
+11.52 Idam, this; rupam, form; mama, of Mine; yat, which; drstavan, asi, you have seen is; sudur-darsam, very difficult to see. Api, even; the devah, gods; are nityam, ever; darsana-kanksinah, desirous of a vision; asya, of this; rupasya, form of Mine. The idea is that though they want to see, they have not seen in the way you have, nor will they see!
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥11.52॥ श्रीभगवान् बोले -- मेरे जिस रूपको तूने देखा है; वह बड़ा दुर्दर्श है अर्थात् जिसका दर्शन बड़ी कठिनतासे हो; ऐसा है। देवता लोग भी मेरे इस रूपका दर्शन करनेकी सदा इच्छा करते हैं।
+॥11.52॥ श्रीभगवान् बोले -- मेरे जिस रूपको तूने देखा है; वह बड़ा दुर्दर्श है अर्थात् जिसका दर्शन बड़ी कठिनतासे हो; ऐसा है। देवता लोग भी मेरे इस रूपका दर्शन करनेकी सदा इच्छा करते हैं। अभिप्राय यह है कि दर्शनकी इच्छा करते हुए भी उन्होंने तेरी भाँति ( मेरा रूप ) देखा नहीं है और देखेंगे भी नहीं।   
+  
+,
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥11.52॥ उपास्यत्वाय विश्वरूपं स्तोतुं भगवदुक्तिमुत्थापयति -- **भगवानिति।** त्वद्व्यतिरिक्तानामिदं रूपं द्रष्टुमशक्यमित्येतद्विशदयति -- **देवादय इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द ऎऩ् रूबत्तै पार्प्पदऱ्कु मिगक्कडिऩमो अदै नी पार्त् तिरुक्किऱाय्। तेवर्गळुम् कूड अदै ऎऩ्ऩुडैय इन्द रूबत्तै ऎप्पॊऴुदुम् पार्प्पदऱ्कु इच्चिक्किऱार्गळ्। अवर्गळ् पार्प्पदऱ्कु इच्चिप्पवर्गळाय् इरुन्दालुम् उऩ्ऩैप् पोल् अवर्गळ् पार्त्त तिल्लै। इऩि पार्क्कप् पोवदुम् इल्लै ऎऩ्बदु अबिप्पिरायम्।
 
 </details>
 
@@ -36,15 +44,13 @@ title = "52 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The idea is that though they want to see, they have not seen in the way you have, nor will they see! Why so;
+Why so;
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-अभिप्राय यह है कि दर्शनकी इच्छा करते हुए भी उन्होंने तेरी भाँति ( मेरा रूप ) देखा नहीं है और देखेंगे भी नहीं।  
-  
-,
+ऎदऩाल्?
 
 </details>
 

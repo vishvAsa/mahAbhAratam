@@ -11,28 +11,6 @@ title = "66 सर्वधर्मान्परित्यज्य"
 सर्व-वेदान्त-सारं विहितं  
 वक्तव्यम् इत्य् आह -- **सर्व-धर्मान् इति** इति।
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-18.66 Sarva-dharman, all forms of rites and duties: Here the word dharma (righteousness) includes adharma (unrighteousness) as well; for, what is intended is total renunciation of all actions, as is enjoined in Vedic and Smrti texts like, 'One who has not desisted from bad actions' (Ka. 1.2.24), 'Give up religions and irreligion' (Mbh. Sa. 329.40), etc. Parityajya, abandoning all rites and duties; \[Being a Ksatriya, Arjuna is not alified for steadfastness in Knowledge through monasticism in the primary sense. Still, the Gita being meant for mankind as a whole, monasticism is spoken of here by accepting Arjuna as a representative man.\] saranam vraja, take refuge; mam ekam, in Me alone, the Self of all, the same in all, existing in all beings, the Lord, the Imperishable, free from being in the womb, birth, old age and death-by knowing that I am verily so.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥18.66॥
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-॥18.66॥
-
-</details>
-
-</details>
-
 ॥18.66॥ -- **सर्व-धर्मान्** सर्वे च ते धर्माश् च सर्व-धर्माः  
 तान् -- धर्म-शब्देन अत्र अधर्मो ऽपि गृह्यते;  
 नैष्कर्म्यस्य विवक्षितत्वात्;
@@ -48,13 +26,27 @@ title = "66 सर्वधर्मान्परित्यज्य"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That is, know it for certain that there is nothing besides Me.
+18.66 Sarva-dharman, all forms of rites and duties: Here the word dharma (righteousness) includes adharma (unrighteousness) as well; for, what is intended is total renunciation of all actions, as is enjoined in Vedic and Smrti texts like, 'One who has not desisted from bad actions' (Ka. 1.2.24), 'Give up religions and irreligion' (Mbh. Sa. 329.40), etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-कर्मयोगनिष्ठाके परम रहस्य ईश्वरशरणागतिका उपसंहार करके; उसके पश्चात् अब कर्मयोगनिष्ठाका फलस्वरूप; समस्त वेदान्तोंमें कहा हुआ यथार्थ ज्ञान कहना है; इसलिये ( भगवान् ) बोले --, समस्त धर्मोंको; अर्थात् जितने भी धर्म हैं उन सबको; यहाँ नैष्कर्म्य ( कर्माभाव ) का प्रतिपादन करना है; इसलिये धर्म शब्दसे अधर्मका भी ग्रहण किया जाता है। जो बुरे चरित्रोंसे विरक्त नहीं हुआ धर्म और अधर्म दोनोंको छोड़ इत्यादि श्रुतिस्मृतियोंसे भी यही सिद्ध होता है।
+॥18.66॥ कर्मयोगनिष्ठाके परम रहस्य ईश्वरशरणागतिका उपसंहार करके; उसके पश्चात् अब कर्मयोगनिष्ठाका फलस्वरूप; समस्त वेदान्तोंमें कहा हुआ यथार्थ ज्ञान कहना है; इसलिये ( भगवान् ) बोले --, समस्त धर्मोंको; अर्थात् जितने भी धर्म हैं उन सबको; यहाँ नैष्कर्म्य ( कर्माभाव ) का प्रतिपादन करना है; इसलिये धर्म शब्दसे अधर्मका भी ग्रहण किया जाता है। जो बुरे चरित्रोंसे विरक्त नहीं हुआ धर्म और अधर्म दोनोंको छोड़ इत्यादि श्रुतिस्मृतियोंसे भी यही सिद्ध होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥18.66॥ वृत्तमनूद्यानन्तरश्लोकतात्पर्यमाह -- **कर्मयोगेति।** धर्मविशेषणादधर्मानुज्ञां वारयति -- **धर्मेति।** ज्ञाननिष्ठेन मुमुक्षुणा धर्माधर्मयोस्त्याज्यत्वे श्रुतिस्मृती उदाहरति -- **नाविरत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मयोग निष्ट्टैयिऩ् परमरहस्यमाऩ ईस्वर सरणा कदियै मुडित्तबिऩ् इप्पॊऴुदु कर्मयोगनिष्टैयिऩ् पल रूबमागिय ऎल्ला वेदान्दङ्गळिलुम् उणर्त्तप्पट्ट सम्यक् तर् सऩत्तै (यदार्त्त ञाऩत्तै) विळक्कवेण्डुम् ऎऩ्बदऱ्काग पगवाऩ् कूऱुगिऱार्-
+
+ऎल्ला तर्मङ्गळैयुम् ऎऩ्गिऩ्ऱबॊऴुदु अदर्मत्तैयुम् कॊळ्ळवेण्डुम्। एऩ् ऎऩिल् नैष्कर्म्यम् = कर्ममऱ्ऱ तऩ्मै, विळक्कप्पट्टुळ्ळदाल् (नाविरदो तुच्चरिदात् = ऎवऩ् कॆट्ट नडत्तैगळिलिरुन्दु विरक्ति अडैयविल्लैयो, त्यज तर्ममदर्मम् स = तर्मत्तैयुम् अदर्मत्तैयुम् विट्टुविडु ऎऩ्ऱु सुरुदि स्मिरुदिगळिलुम् कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -70,7 +62,7 @@ __ **माम् एकं** सर्वात्मानं समं सर
 
 <details><summary>गम्भीरानन्दः</summary>
 
-By revealing My real nature, aham, I; moksayisyami, shall free; tva, you, who have this certitude of understanding; sarva-paphyah, from all sins, from all bondages in the form of righteousness and unrighteousness. It has also been stated, 'I, residing in their hearts, destroy the dark-ness born of ignorance with the luminous lamp of Knowledge' (10.11).
+Parityajya, abandoning all rites and duties; \[Being a Ksatriya, Arjuna is not alified for steadfastness in Knowledge through monasticism in the primary sense. Still, the Gita being meant for mankind as a whole, monasticism is spoken of here by accepting Arjuna as a representative man.\] saranam vraja, take refuge; mam ekam, in Me alone, the Self of all, the same in all, existing in all beings, the Lord, the Imperishable, free from being in the womb, birth, old age and death-by knowing that I am verily so. That is, know it for certain that there is nothing besides Me.
 
 </details>
 
@@ -80,18 +72,46 @@ By revealing My real nature, aham, I; moksayisyami, shall free; tva, you, who ha
 
 </details>
 
+<details><summary>आनन्दगिरिः</summary>
+
+मामेकमित्यादेस्तात्पर्यमाह -- **न मत्तोऽन्यदिति।**
+
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
+ऎल्ला तर्मङ्गळैयुम् तियागम् सॆय् ऎऩ्ऱाल् ऎल्ला कर्मङ् गळैयुम् तियागम् सॆय् ऎऩ्ऱु अर्त्तम् सॆय्यवेण्डुम्। ऎल्ला वऱ्ऱिऱ्कुम् आत्मावायुम्, सममायुम्, ऎल्ला पूदङ्गळिडत्तुम् निलै पॆऱ्ऱिरुक्कुम् ईस्वरऩायुम्, नऴुवुदल् अऱ्ऱवऩायुम्, कर्प्पत्तिल् इरुत्तल्, पिऱप्पु, मूप्पु, मरणम् आगियवैगळ् अऱ्ऱनाऩे ऎऩ्ऱु इव्वाऱु ऎऩ् ऒरुवऩैये सरणम् अडै। ऎऩ्ऩैत् तविऱवेऱु ऒऩ्ऱुमिल्लै ऎऩ्ऱु अऱिन्दुगॊळ् ऎऩ्ऱु पॊरुळ्।
+
+</details>
+
+</details>
 
 **अहं त्वा** त्वाम् एवं निश्चितबुद्धिं **सर्वपापेभ्यः** सर्व-धर्माधर्म-बन्धन-रूपेभ्यः **मोक्षयिष्यामि**  
 स्वात्मभाव-प्रकाशी-करणेन।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+By revealing My real nature, aham, I; moksayisyami, shall free; tva, you, who have this certitude of understanding; sarva-paphyah, from all sins, from all bondages in the form of righteousness and unrighteousness.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-तुझ इस प्रकार निश्चयवालेको मैं अपना स्वरूप प्रत्यक्ष कराके; समस्त धर्माधर्मबन्धनरूप पापोंसे मुक्त कर दूँगा। पहले कहा भी है कि -- मैं हृदयमें स्थित हुआ प्रकाशमय ज्ञानदीपकसे (अज्ञानजनित अन्धकारका) नाश करता हूँ इसलिये तू शोक न कर अर्थात् चिन्ता मत कर।
+तुझ इस प्रकार निश्चयवालेको मैं अपना स्वरूप प्रत्यक्ष कराके; समस्त धर्माधर्मबन्धनरूप पापोंसे मुक्त कर दूँगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अर्जुनस्य क्षत्रियत्वादुक्तसंन्यासद्वारा ज्ञाननिष्ठायां मुख्यानधिकारेऽपि तं पुरस्कृत्याधिकारिभ्यस्तस्योपदिदिक्षितत्वादविरोधमभिप्रेत्याह -- **अहं त्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नाऩ् इव्वाऱु निच्चय पुत्तियुळ्ळ उऩ्ऩै ऎल्ला तर्मादर् मङ्गळिऩाल् पन्द रूबमाऩ ऎल्ला पाबङ्गळिल् इरुन्दुम् स्वात्म पावत्तै पिरगासिक्कच् चॆय्दु विडुविप्पेऩ्। नासयाम् यात्मबावस्तो ञाऩदीबेऩ पास्वदा = नाऩ् इदयत्तिल् इरुक्किऩ्ऱबिरगास मयमाऩ ञाऩ तीबत्तिऩाल् नासम् सॆय्वेऩ्, ऎऩ्ऱु कूऱप्पट्टदु आगैयाल् सोगम् (वरुत्तम्) कॊळ्ळादे ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -105,7 +125,19 @@ By revealing My real nature, aham, I; moksayisyami, shall free; tva, you, who ha
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore, ma, do not; sucah, grieve, i.e. do not sorrow.
+It has also been stated, 'I, residing in their hearts, destroy the dark-ness born of ignorance with the luminous lamp of Knowledge' (10.11). Therefore, ma, do not; sucah, grieve, i.e. do not sorrow.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+पहले कहा भी है कि -- मैं हृदयमें स्थित हुआ प्रकाशमय ज्ञानदीपकसे (अज्ञानजनित अन्धकारका) नाश करता हूँ इसलिये तू शोक न कर अर्थात् चिन्ता मत कर।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्तेऽर्थे दाशमिकं वाक्यमनुकूलयति -- **उक्तंचेति।** ईश्वरस्य त्वदीयबन्धननिरसनद्वारा त्वत्पालयितृत्वान्न ते शोकावकाशोऽस्तीत्याह -- **अत इति।**
 
 </details>
 
@@ -123,7 +155,7 @@ Therefore, ma, do not; sucah, grieve, i.e. do not sorrow.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In this scripture, the Gita, has knowledge been established as the supreme means to Liberation, or is it action, or both; Why does the doubt arise; (Because) the passages like, '…by realizing which one attains Immortality' (13.12), 'Then, having known Me in truth, he enters (into Me) immediately after that (Knowledge)' (55), etc. point to the attainment of Liberation through Knowledge alone. Texts like, 'Your right is for action alone' (2.47), '(you undertake) action itself (4.15), etc. show that actions have to be under-taken as a matter of compulsory duty. Since both Knowledge and action are thus enjoined as duties, therefore the doubt may arise that they, in combination as well, may become the cause of Liberation. Objection: What, again, would be the result of this iniry; Vedantin: Well, the resut will verily be this: The ascertainment of one of these as the cuase of the highest good.
+In this scripture, the Gita, has knowledge been established as the supreme means to Liberation, or is it action, or both; Why does the doubt arise; (Because) the passages like, '…by realizing which one attains Immortality' (13.12), 'Then, having known Me in truth, he enters (into Me) immediately after that (Knowledge)' (55), etc. point to the attainment of Liberation through Knowledge alone.
 
 </details>
 
@@ -132,6 +164,22 @@ In this scripture, the Gita, has knowledge been established as the supreme means
 ( शास्त्रके उपसंहारका प्रकरण )  
   
 , यह विचार करना चाहिये कि इस गीताशास्त्रमें निश्चय किया हुआ; परम कल्याण ( मोक्ष ) का साधन ज्ञान है या कर्म; अथवा दोनों पू₀ -- यह सन्देह क्यों होता है उ₀ -- जिसको जानकर अमरता प्राप्त कर लेता है तदनन्तर मुझे तत्त्वसे जानकर मुझमें ही प्रविष्ट हो जाता है इत्यादि वाक्य तो केवल ज्ञानसे मोक्षकी प्राप्ति दिखला रहे हैं तथा तेरा कर्ममें ही अधिकार है तू कर्म ही कर इत्यादि वाक्य कर्मोंकी अवश्यकर्तव्यता दिखला रहे हैं। इस प्रकार ज्ञान और कर्म दोनोंकी कर्तव्यताका उपदेश होनेसे ऐसा संशय भी हो सकता है कि सम्भवतः दोनों समुच्चित ( मिलकर ) ही मोक्षके साधन होंगे। पू₀ -- परंतु इस मीमांसाका फल क्या होगा उ₀ -- यही कि इन तीनोंमेंसे किसी एकको ही परम कल्याणका साधन निश्चय करना।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥18.67॥ पूर्वापरा-लोचनातो गीताशास्त्रं व्याख्यायोपसंहृत्य तत्-तात्पर्यार्थं निर्धारितम् अपि विचार-द्वारा निर्धारयितुं विचारम् अवतारयति -- **अस्मिन्निति।** किं-शब्दार्थम् एव त्रेधा विभजते -- **ज्ञानम् इति।** निमित्ताभावे संशयस्याभासत्वान्न निरस्येति मत्वा पृच्छति -- **कुत इति।** तत् तद् अर्थावद्योतकानेक-वाक्य-दर्शनं तन्निमित्तमित्याह -- **यज्ज्ञात्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द कीदा सास्तिरत्तिल् निच्रेयस्सिऱ्काऩ अदावदु मोक्षत्तिऱ्काऩ सादऩम् ञाऩमा? कर्ममा? अल्लदु इरण्डुमा?
+
+ऎदऱ्काग ४न्देगम् ?
+
+यज्ञात्वा अम्रुदमच्ऩुदे = ऎदै अऱिन्दु अमिरुदत्तै अडैगिऱाऩ्, तदो माम् तत्वदो ञात्वा विसदे तदऩन्दरम् = पिऱगु ऎऩ्ऩै उळ्ळवाऱु अऱिन्दु अदऩ्बिऩ् अडैगिऱाऩ्, ऎऩ्बदु मुदलिय वाक्कियङ्गळाल् ञाऩत्तिऩाल् मट्टुमे मोक्षत्तै अडैय मुडियुम् ऎऩ्ऱु काण्बिक्किऱार्। अव्वाऱे कर्मण्येवादिगारस्ते, कुरु कर्मैव, मुदलिय वाक्कियङ्गळाल् कर्मङ्गळै अवसियम् कडैबिडिक्कवेण्डियदै उबदे सिक्किऱार्।
 
 </details>
 
@@ -145,15 +193,13 @@ In this scripture, the Gita, has knowledge been established as the supreme means
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence this has to be investigated more extensively. Knowledge of the Self, however, is exclusively the cause of the highest good; for, through the removal of the idea of differences, it culminates in the result that is Liberation.
+Texts like, 'Your right is for action alone' (2.47), '(you undertake) action itself (4.15), etc. show that actions have to be under-taken as a matter of compulsory duty.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-अतः इसकी विस्तारपूर्वक मीमांसा कर लेनी चाहिये। ( सिद्धान्तका प्रतिपादन )  
-  
-, केवल आत्मज्ञान ही परम कल्याण ( मोक्ष ) का हेतु ( साधन ) है क्योंकि भेदप्रतीतिका निवर्तक होनेके कारण; कैवल्य ( मोक्ष ) की प्राप्ति ही उसकी अवधि है।
+कर्मणाम् अवश्य-कर्तव्यत्वोपलम्भात्तेभ्यो ऽपि निःश्रेयस-प्राप्तिर् भातीत्याह -- **कर्मण्य् एवेति।** तथापि समुच्चय-प्रापकं नास्तीत्याशङ्क्याह -- **एवम् इति।** सत्यां सामग्र्यां कार्यम् अवश्यंभावीत्युपसंहरति -- **इति भवेद् इति।**
 
 </details>
 
@@ -166,13 +212,13 @@ Hence this has to be investigated more extensively. Knowledge of the Self, howev
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The idea of distinction among action, agent and result is ever active with regard to the Self because of ignorance.
+Since both Knowledge and action are thus enjoined as duties, therefore the doubt may arise that they, in combination as well, may become the cause of Liberation.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-आत्मामें क्रिया; कारक और फलविषयक भेदबुद्धि अविद्याके कारण सदासे प्रवृत्त हो रही है।
+इव्वाऱु ञाऩम् कर्मम् इवैगळैक् कडैप्पिडिक्क वेण्डिय अवसियत्तैप् पोदिप्पदाल् इरण्डैयुम् सेर्त्ते (समुच्चयम् सॆय्दु) कडैबिडिप्पदे मोक्षत्तिऱ्कु सादऩम् आगलाम् ऎऩ्ऱ सन्देगम् उण्डागलाम्।
 
 </details>
 
@@ -187,7 +233,28 @@ The idea of distinction among action, agent and result is ever active with regar
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This ignorance in the form, 'My work; I am the agent; I shall do this work for that resut', has been at work from time without beginning. The dispeller of this ignorance is this Knowledge regarding the Self-in the form, 'I am the absolute, non agent, free from action and result; there is none else other than myself because, when it (Knowledge) arises it despels the idea of differences which is the cause of engagement in action.
+Objection: What, again, would be the result of this iniry; Vedantin: Well, the resut will verily be this: The ascertainment of one of these as the cuase of the highest good. Hence this has to be investigated more extensively.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः इसकी विस्तारपूर्वक मीमांसा कर लेनी चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संदिग्धं सफलं च विचार्यम् इति स्थितेर् असति फले संदिग्धम् अपि न विचार्यम् इति बुद्ध्या पृच्छति -- **किं पुनर् इति।** प्रत्येकं ज्ञान-कर्मणोः समुच्चितयोर् वा मुक्तिं प्रति परम् असाधनता  
+इत्यवधारणम् एव विचार-फलम् इति परिहरति -- **नन्व् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गु इन्द विसारत्तिऩ् (मीमांसैयिऩ्) पलऩ्दाऩ् ऎऩ्ऩ?
+
+अदऩाल् इवैगळ् मूऩ्ऱिऩुळ् एदावदु ऒऩ्ऱे मोक्षत् तिऱ्कु सादऩमागुम्। आगैयाल् इदऱ्कु विस्तारमाग विसारम् सॆय्य वेण्डियदु आगुम्।
 
 </details>
 
@@ -206,13 +273,29 @@ This ignorance in the form, 'My work; I am the agent; I shall do this work for t
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The word 'however' above is used for ruling out the other two alternatives.
+Knowledge of the Self, however, is exclusively the cause of the highest good; for, through the removal of the idea of differences, it culminates in the result that is Liberation. The idea of distinction among action, agent and result is ever active with regard to the Self because of ignorance. This ignorance in the form, 'My work; I am the agent; I shall do this work for that resut', has been at work from time without beginning.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-कर्म मेरे हैं; मैं उनका कर्त्ता हूँ; मैं अमुक फलके लिये यह कर्म करता हूँ यह अविद्या अनादिकालसे प्रवृत्त हो रही है। यह केवल; ( एकमात्र ) अकर्ता; क्रियारहित और फलसे रहित आत्मा मैं हूँ; मुझसे भिन्न और कोई भी नहीं है ऐसा आत्मविषयक ज्ञान इस अविद्याका नाशक है क्योंकि यह उत्पन्न होते ही; कर्मप्रवृत्तिकी हेतुरूप भेदबुद्धिका नाश करनेवाला है। उपर्युक्त वाक्यमें तु शब्द दोनों पक्षोंकी निवृत्तिके लिये है अर्थात् मोक्ष न तो केवल कर्मसे मिलता है और न ज्ञानकर्मके समुच्चयसे ही। इस प्रकार तु शब्द दोनों पक्षोंका खण्डन करता है। मोक्ष अकार्य अर्थात् स्वतःसिद्ध है; इसलिये कर्मोंको उसका साधन मानना नहीं बन सकता क्योंकि कोई भी नित्य ( स्वतःसिद्ध ) वस्तु कर्म या ज्ञानसे उत्पन्न नहीं की जाती।
+( सिद्धान्तका प्रतिपादन )  
+  
+, केवल आत्मज्ञान ही परम कल्याण ( मोक्ष ) का हेतु ( साधन ) है क्योंकि भेदप्रतीतिका निवर्तक होनेके कारण; कैवल्य ( मोक्ष ) की प्राप्ति ही उसकी अवधि है। आत्मामें क्रिया; कारक और फलविषयक भेदबुद्धि अविद्याके कारण सदासे प्रवृत्त हो रही है। कर्म मेरे हैं; मैं उनका कर्त्ता हूँ; मैं अमुक फलके लिये यह कर्म करता हूँ यह अविद्या अनादिकालसे प्रवृत्त हो रही है। यह केवल; ( एकमात्र ) अकर्ता; क्रियारहित और फलसे रहित आत्मा मैं हूँ; मुझसे भिन्न और कोई भी नहीं है ऐसा आत्मविषयक ज्ञान इस अविद्याका नाशक है क्योंकि यह उत्पन्न होते ही; कर्मप्रवृत्तिकी हेतुरूप भेदबुद्धिका नाश करनेवाला है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संदेह-प्रयोजनयोर् विचार-प्रयोजकयोर्भावाद् विचार-द्वारा परमम् उक्ति-साधनं निर्धारणीयम् इति निगमयति -- **अत इति।** एवं विचारम् अवतार्य सिद्धान्तं संगृह्णाति -- **आत्मेति।** संग्रह-वाक्यं विवृण्व्-अन्नादाव् आत्म-ज्ञानापोह्यामविद्यां दर्शयति -- **क्रियेति।** आश्रयोक्त्या तद् अनादित्वम् आह -- **आत्मनीति।** तामेवाविद्यामनाद्यविद्योत्थामनर्थात्मिकां प्रपञ्चयति -- **ममेति।** अनाद्यविद्या-कार्यत्वात् प्रवाह-रूपेणानादित्वमस्या विवक्षित्वा विशिनष्टि -- **अनादीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्मक्ञाऩमे मोक्षत्तिऱ्कु परम सादऩमागुम्। एऩ्ऎऩिल् पेदक्ञाऩत्तै निवर्त्ति सॆय्दु कैवल्य पदत्तिल् मुडिवदाय् इरुप्पदाल्।
+
+किरिया कारग पलबेद पुत्ति अवित्यैयिऩाल् आत्माविडत् तिल् ऎप्पॊऴुदुम् पिरविर्त्तिक्किऩ्ऱदु। एऩॆऩिल् इदु ऎऩ्ऩुडैय कर्मा अदऱ्कु नाऩ् कर्त्तावाग इरुक्किऱेऩ्। नाऩ् इन्द पलऩुक्काग कर्मम् सॆय्यप्पोगिऱेऩ् ऎऩ्ऱु अवित्यैयिऩाल् अनादिगालमाग पिरविरुत्तिक्किऱदु।
 
 </details>
 
@@ -231,7 +314,19 @@ The word 'however' above is used for ruling out the other two alternatives.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This refutes the two other alternative views by showing that the highest good cannot be attained through mere actions, nor by a combination of Knowledge and action. Besides, since Liberation is not a product, therefore it is illogical that it should have action as its means.
+The dispeller of this ignorance is this Knowledge regarding the Self-in the form, 'I am the absolute, non agent, free from action and result; there is none else other than myself because, when it (Knowledge) arises it despels the idea of differences which is the cause of engagement in action. The word 'however' above is used for ruling out the other two alternatives. This refutes the two other alternative views by showing that the highest good cannot be attained through mere actions, nor by a combination of Knowledge and action. Besides, since Liberation is not a product, therefore it is illogical that it should have action as its means.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्र कारणाविद्या-निवर्तकत्वम् आत्म-ज्ञानस्योपन्यस्यति -- **अस्या इति।** ननु नेदमुत्पन्नं ज्ञानं निवर्तयत्यविरोधेनोत्पन्नत्वान्न चानुत्पन्नमलब्धात्मकस्यार्थ-क्रिया-कारित्वाभावात्तत्राह -- **उत्पद्यमानम् इति।** कथं तस्य कारणाविद्यानिवर्तकत्वमित्याशङ्क्य कार्याविद्या-निवर्तकत्व-दृष्टेर् इत्य् आह -- **कर्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नाऩ् ऒऩ्ऱे, अगर्त्ता किरियै अऱ्ऱवऩ्, पलऩ् अऱ्ऱवऩ्, ऎऩ्ऩैक् काट्टिलुम् वेऱु ऒऩ्ऱुमिल्लै ऎऩ्ऱ आत्मविषय माऩ ञाऩम् इन्द अवित्यैयै नासम् सॆय्यक् कूडियदु। एऩॆऩिल् इव्वाऱाग उण्डागुम् आत्मञाऩम् कर्म पिरविर्त्तिक्कु कारणमाऩ पेदबुत्तियै नीक्कुवदाल् आगुम्।
 
 </details>
 
@@ -244,15 +339,21 @@ This refutes the two other alternative views by showing that the highest good ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-Indeed, an eternal entity cannot be produced by either action of Knowledge.
+उपर्युक्त वाक्यमें तु शब्द दोनों पक्षोंकी निवृत्तिके लिये है अर्थात् मोक्ष न तो केवल कर्मसे मिलता है और न ज्ञानकर्मके समुच्चयसे ही। इस प्रकार तु शब्द दोनों पक्षोंका खण्डन करता है।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-, पू₀ -- तब तो केवल ज्ञान भी व्यर्थ ही है उ₀ -- यह बात नहीं है क्योंकि अविद्याका नाशक होनेके कारण उसकी मोक्षप्राप्तिरूप फलपर्यन्तता प्रत्यक्ष है। अर्थात् जैसे दीपकके प्रकाशका; रज्जु आदि वस्तुओंमें होनेवाली सर्पादिकी भ्रान्तिको और अन्धकारको; नष्ट कर देना ही फल है और जैसे उस प्रकाशका फल सर्पविषयक विकल्पको हटाकर; केवल रज्जुको प्रत्यक्ष कराके; समाप्त हो जाता है; वैसे ही अविद्यारूप अन्धकारके नाशक आत्मज्ञानका भी फल; केवल,आत्मस्वरूपको प्रत्यक्ष कराके ही समाप्त होता देखा गया है।
+आत्म-ज्ञानस्येत्यादि-संग्रह-वाक्ये तुशब्दद्योत्यविशेषाभावात्तदानर्थ-क्यमाशङ्क्याह -- **तुशब्द इति।** पक्ष-द्वय-व्यावर्तकत्वमेवास्य स्फुटयति -- **नेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तु ऎऩ्ऱ सॊल्लाऩदु कर्मत्तिऩालो अल्लदु ञाऩगर्म समुच्चयत्तिऩालो मोक्षप् पिराप्ति अडैय मुडियादु ऎऩ्ब ताल् इन्द इरण्डु पक्षङ्गळुम् तळ्ळप्पट्टदागिऱदु।
 
 </details>
 
@@ -266,13 +367,25 @@ Indeed, an eternal entity cannot be produced by either action of Knowledge.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: In that case, ever exclusive Knowledge is purposeless. Vedantin: No, since Knowledge, being the destroyer of ignorance, culminates in Liberation which is directly experienced result.
+Indeed, an eternal entity cannot be produced by either action of Knowledge.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जिनका फल प्रत्यक्ष है; ऐसी जो लकड़ीको चीरना अथवा अरणीमन्थनद्वारा अग्नि उत्पन्न करना आदि क्रियाएँ हैं; उनमें लगे हुए कर्ता आदि कारकोंकी; जैसे अलगअलग टुकड़े हो जाना; अथवा अग्नि प्रज्वलित हो जाना आदि फलसे अतिरिक्त किसी अन्य फल देनेवाले कर्ममें प्रवृत्ति नहीं हो सकती; वैसे ही जिसका फल प्रत्यक्ष है; ऐसी ज्ञाननिष्ठारूप क्रियामें लगे हुए ज्ञाता आदि कारकोंकी भी आत्मकैवल्यरूप फलसे अतिरिक्त फलवाले किसी अन्य कर्ममें प्रवृत्ति नहीं हो सकती। अतः ज्ञाननिष्ठा कर्मसहित नहीं हो सकती।
+मोक्ष अकार्य अर्थात् स्वतःसिद्ध है; इसलिये कर्मोंको उसका साधन मानना नहीं बन सकता क्योंकि कोई भी नित्य ( स्वतःसिद्ध ) वस्तु कर्म या ज्ञानसे उत्पन्न नहीं की जाती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इतश् च कर्मासाध्यता मुक्तेर् इत्य् आह -- **अकार्यत्वाच् चेति।**एष नित्यो महिमा इति श्रुतेर् नित्यत्वेन मोक्षस्याकार्यत्वान्न तत्र हेत्व्-अपेक्षेत्युपपादयति -- **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मोक्षमाऩदु कारियम् अल्ल। आगैयाल् कर्मम् अदऱ्कु सादऩमागादु। मेलुम् ऎन्द ऒरु नित्य वस्तुवुम् (स्वद: सित्तवस्तुवुम्) कर्मत्तिऩालो, ञाऩत्तिऩालो उण्डाक्क मुडियादु।
 
 </details>
 
@@ -287,19 +400,27 @@ Objection: In that case, ever exclusive Knowledge is purposeless. Vedantin: No, 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The fact that Knowledge, which removes the darkness of ignorance, culminates in Liberation as its result is directly perceived in the same way as is the result of the light of a lamp which removes ignorance the form of sanke etc. and darkness from objects such as rope etc. Indeed, the result of light amounts to the mere (awareness of the) rope, free from the wrong notions of snake etc. So is the case with Knowledge. As in the case of the acts like 'cutting down', 'producing fire by friction' etc., in which accessories such as the agent and others operate, and which have perceivable results, there is no possiblity of (the agent etc.) engaging in any other activity giving some other result apart from 'splitting into two', 'seeing (or lighting of) fire' etc, similarly, in the case of the agent and the other factors engaged in the 'act' of steadfastness in Knowledge which has a tangible result, there is no possibility of (their) engagement in any other action which has a result different from that in the form of the sole existence of the Self.
+Objection: In that case, ever exclusive Knowledge is purposeless. Vedantin: No, since Knowledge, being the destroyer of ignorance, culminates in Liberation which is directly experienced result.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यदि कहो कि भोजन और अग्निहोत्र आदि क्रियाओंके समान ( इसमें भी समुच्चय ) हो सकता है तो ऐसा कहना ठीक नहीं क्योंकि जिसका फल कैवल्य ( मोक्ष ) है; उस ज्ञानके प्राप्त होनेके पश्चात् कर्मफलकी इच्छा नहीं रह सकती; जैसे सब ओरसे परिपूर्ण जलाशयके प्राप्त हो जानेपर कूपतालाब आदिकी जलके लिये चाह नहीं रहता; उसी प्रकार मोक्ष जिसका फल है; ऐसे ज्ञानकी प्राप्ति होनेके बाद क्षणिक सुखरूप फलान्तरकी या उसकी साधनभूत क्रियाकी इच्छुकता नहीं रह सकती। क्योंकि जो मनुष्य राज्य प्राप्त करा देनेवाले कर्ममें लगा हुआ है उसकी प्रवृत्ति; क्षेत्रप्राप्ति ही जिसका फल है ऐसे कर्ममें नहीं होती और उस कर्मके फलकी इच्छा भी नहीं होता।
+, पू₀ -- तब तो केवल ज्ञान भी व्यर्थ ही है उ₀ -- यह बात नहीं है क्योंकि अविद्याका नाशक होनेके कारण उसकी मोक्षप्राप्तिरूप फलपर्यन्तता प्रत्यक्ष है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-वृत्तमनूद्यानन्तरश्लोकतात्पर्यमाह -- **कर्मयोगेति।**
+ज्ञानेनापि मोक्षो न क्रियते चेत् तर्हि केवलम् अपि ज्ञानं मुक्त्य्-अनुपयुक्तम् इति कुतस् तस्य तत्र हेतुत्वधीरित्याशङ्कते -- **केवलेति।** ज्ञानानर्थक्यं दूषयति -- **नेति।** तद् एव प्रपञ्चयति -- **अविद्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱाऩाल् केवलम् ञाऩमुम् अर्त्तमऱ्ऱदागि विडुमे?
+
+अव्वाऱु अल्ल एऩॆऩिल् अवित्यै ञाऩत्तिऩाल् निवर्त्ति आवदिऩालेये मोक्षत्तिऩ् अडैवु आगिय मुडि वाऩ पलऩ् काणप्पडुगिऱदु। अवित्यै आगिय तमसै निवर्त्ति सॆय्गिऩ्ऱञाऩत्तिऩुडैय कैवल्य पलत्तिऩ् अडैवाऩदु पिरत्यक्षमाय् इरुक्किऱदु। ऎव्वाऱु कयिऱु मुदलिय विषयत्तिल् सर्प्पम् मुदलिय अक्ञाऩमागिय तमसै पोक्कडिक्कक् कूडिय तीब पिरगासत्तिऩ् पलऩागिय सर्प्पत्तिऩ् (ञाऩत्तै) विगल् पत्तै नीक्कुदले रज्जुवै (कयिऱ्ऱै) मात्तिरम् मुडिवागक् कॊण्डदो अव्वाऱे ञाऩमागुम्।
 
 </details>
 
@@ -313,7 +434,20 @@ The fact that Knowledge, which removes the darkness of ignorance, culminates in 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence, steadfastness in Knowledge combined with action is not logical.
+The fact that Knowledge, which removes the darkness of ignorance, culminates in Liberation as its result is directly perceived in the same way as is the result of the light of a lamp which removes ignorance the form of sanke etc. and darkness from objects such as rope etc. Indeed, the result of light amounts to the mere (awareness of the) rope, free from the wrong notions of snake etc. So is the case with Knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अर्थात् जैसे दीपकके प्रकाशका; रज्जु आदि वस्तुओंमें होनेवाली सर्पादिकी भ्रान्तिको और अन्धकारको; नष्ट कर देना ही फल है और जैसे उस प्रकाशका फल सर्पविषयक विकल्पको हटाकर; केवल रज्जुको प्रत्यक्ष कराके; समाप्त हो जाता है; वैसे ही अविद्यारूप अन्धकारके नाशक आत्मज्ञानका भी फल; केवल,आत्मस्वरूपको प्रत्यक्ष कराके ही समाप्त होता देखा गया है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यद् उक्तमविद्या-निवर्तक-ज्ञानस्य  
+कैवल्य-फलावसायित्वं दृष्टम् इति तत्र दृष्टान्तम् आह -- **रज्ज्व्-आदीति।** उक्ते विषये तमो-निवर्तक-प्रकाशस्य कस्मिन् फले पर्यवसानं तत्राह -- **विनिवृत्तेति।** प्रदीप-प्रकाशस्य सर्प-भ्रम-निवृत्ति-द्वारा रज्जु-मात्रे पर्यवसानवद् आत्म-ज्ञानस्यापि तदविद्या-निवृत्त्य्-आत्म-कैवल्यावसानम् इति दार्ष्टान्तिकम् आह -- **तथेति।**
 
 </details>
 
@@ -327,13 +461,25 @@ Hence, steadfastness in Knowledge combined with action is not logical.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: May it not be argued that this is possible like the acts of eating and Agnihotra sacrifice etc.; \[As such a common action as eating can go hand in hand with such Vedic rites as the Agnihotra-sacrifice, so, actions can be combined with Knowledge.\] Vedantin: No, since it is unreasonable that, when Knowledge which resutls in Liberation is attained, there can remain a hankering for results of actions. Just as there is no desire for an action or its result \[Action, i.e. digging etc.; result, i.e. bathing etc.\] in connection with a well, pond, etc. when there is a flood all around, similarly when Knowledge which has Liberation for its result is attained there can be no possibility of hankering for any other result or any action which leads to it.
+As in the case of the acts like 'cutting down', 'producing fire by friction' etc., in which accessories such as the agent and others operate, and which have perceivable results, there is no possiblity of (the agent etc.) engaging in any other activity giving some other result apart from 'splitting into two', 'seeing (or lighting of) fire' etc, similarly, in the case of the agent and the other factors engaged in the 'act' of steadfastness in Knowledge which has a tangible result, there is no possibility of (their) engagement in any other action which has a result different from that in the form of the sole existence of the Self. Hence, steadfastness in Knowledge combined with action is not logical.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-सुतरां यह सिद्ध हुआ कि परम कल्याणका साधन न तो कर्म है और न ज्ञानकर्मका समुच्चय ही है तथा कैवल्य ( मोक्ष ) ही जिसका फल है; ऐसे ज्ञानको कर्मोंकी सहायता भी अपेक्षित नहीं है क्योंकि ज्ञान अविद्याका नाशक है इसलिये उसका कर्मोंसे विरोध है। यह प्रसिद्ध ही है कि अन्धकारका नाशक अन्धकार नहीं हो सकता। इसलिये केवल ज्ञान ही परम कल्याणका साधन है।
+जिनका फल प्रत्यक्ष है; ऐसी जो लकड़ीको चीरना अथवा अरणीमन्थनद्वारा अग्नि उत्पन्न करना आदि क्रियाएँ हैं; उनमें लगे हुए कर्ता आदि कारकोंकी; जैसे अलगअलग टुकड़े हो जाना; अथवा अग्नि प्रज्वलित हो जाना आदि फलसे अतिरिक्त किसी अन्य फल देनेवाले कर्ममें प्रवृत्ति नहीं हो सकती; वैसे ही जिसका फल प्रत्यक्ष है; ऐसी ज्ञाननिष्ठारूप क्रियामें लगे हुए ज्ञाता आदि कारकोंकी भी आत्मकैवल्यरूप फलसे अतिरिक्त फलवाले किसी अन्य कर्ममें प्रवृत्ति नहीं हो सकती। अतः ज्ञाननिष्ठा कर्मसहित नहीं हो सकती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञात्रादीनां ज्ञान-निष्ठा-हेतूनां कर्मान्तरे प्रवृत्ति-संभवात् कर्म-सहितैव सा कैवल्यावसायिनीति चेत्तत्राह -- **दृष्टार्थायाम् इति।** कर्म-साहित्यं ज्ञान-निष्ठाया दृष्टान्तेन साधयन्नाशङ्कते -- **भुजीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वॆट्टुदल्, नॆरुप्पै उण्डाक्कुवदऱ्काग कडैदल् मुद लिय सॆय्गैगळिल् कर्त्ता मुदलिय कारगङ्गळ् सॆयल्बडुम्बॊऴुदु इरण्डाक्कुदल् नॆरुप्पै अडैदल् मुदलिय पलऩ्गळैक् काट्टिलुम् वेऱु पलऩ्गळुडैय वेऱु कर्मङ्गळिल् ऎडुबडमुडि याददु पोल् पयऩुडऩ् कूडिय ञाऩनिष्ट्टैयागिय ञादा मुद लिय कारगङ्गळिल् आत्म कैवल्यबलत्तैक् काट्टिलुम् वेऱु पलऩुडैय वेऱु कर्मङ्गळिल् पिरवर्त्तिक्कमाट्टाऩ्। आगै याल् ञाऩ निष्ट्टैयाऩदु कर्मत्तुडऩ् कूडियदु आगादु।
 
 </details>
 
@@ -347,13 +493,25 @@ Objection: May it not be argued that this is possible like the acts of eating an
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Indeed, when somody is engaged in actions aimed at winning a kingdom, there can be no possibility of his engaging in any activity for securing a piece of land, or having a longing for it!
+Objection: May it not be argued that this is possible like the acts of eating and Agnihotra sacrifice etc.; \[As such a common action as eating can go hand in hand with such Vedic rites as the Agnihotra-sacrifice, so, actions can be combined with Knowledge.\] Vedantin: No, since it is unreasonable that, when Knowledge which resutls in Liberation is attained, there can remain a hankering for results of actions. Just as there is no desire for an action or its result \[Action, i.e. digging etc.; result, i.e. bathing etc.\] in connection with a well, pond, etc. when there is a flood all around, similarly when Knowledge which has Liberation for its result is attained there can be no possibility of hankering for any other result or any action which leads to it. Indeed, when somody is engaged in actions aimed at winning a kingdom, there can be no possibility of his engaging in any activity for securing a piece of land, or having a longing for it!
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-पू₀ -- यह सिद्धान्त ठीक नहीं क्योंकि नित्यकर्मोंके न करनेसे प्रत्यवाय होता है और मोक्ष नित्य है। भाव यह कि -- पहले जो यह कहा गया कि केवल ज्ञानसे ही मोक्ष मिलता है; ठीक नहीं क्योंकि वेदशास्त्रमें कहे हुए नित्यकर्मोंके न करनेसे नरकादिकी प्राप्तिरूप प्रत्यवाय होगा।
+यदि कहो कि भोजन और अग्निहोत्र आदि क्रियाओंके समान ( इसमें भी समुच्चय ) हो सकता है तो ऐसा कहना ठीक नहीं क्योंकि जिसका फल कैवल्य ( मोक्ष ) है; उस ज्ञानके प्राप्त होनेके पश्चात् कर्मफलकी इच्छा नहीं रह सकती; जैसे सब ओरसे परिपूर्ण जलाशयके प्राप्त हो जानेपर कूपतालाब आदिकी जलके लिये चाह नहीं रहता; उसी प्रकार मोक्ष जिसका फल है; ऐसे ज्ञानकी प्राप्ति होनेके बाद क्षणिक सुखरूप फलान्तरकी या उसकी साधनभूत क्रियाकी इच्छुकता नहीं रह सकती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भुजि-क्रियाया लौकिक्या वैदिक्याश्चाग्निहोत्रादि-क्रियायाः सहानुष्ठानवद्-अग्निहोत्रादि-क्रियाया ज्ञान-निष्ठायाश् च साहित्यमित्य् अर्थः। भुजि-फले तृष्णाख्ये प्राप्ते ऽपि स्वर्गादौ तद्धेतौ चाग्निहोत्रादावर्थित्व-दृष्टेर् युक्तं तत्र साहित्यं न तथा मुक्ति-फल-ज्ञान-निष्ठा-लाभे स्वर्गादौ तद्धेतौ वा कर्मण्य् अर्थित्वं तेन ज्ञान-निष्ठा-कर्मणोर् न साहित्यम् इति परिहरति -- **नेत्यादिना।** संग्रह-वाक्यं विवृणोति -- **कैवल्येति।** ज्ञाने फलवति लब्धे फलान्तरे तद्धेतौ च नार्थितेत्य्-अत्र दृष्टान्तम् आह -- **सर्वत इति।** सर्वत्र संप्लुतं व्याप्तम् उदकम् इति समुद्रोक्तिस्तत्-फलं स्नानादि तस्मिन् प्राप्ते न तडागादि-निर्माण-क्रियायां तद् अधीने च स्नानादौ कस्यचिद् अर्थित्वं तथा प्रकृते पीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+साप्पिडुदल्, अक्ऩिहोत्रम् मुदलिय किरियैगळुक्कु समाऩमागलाम् ऎऩ्ऱाल्, कूऱुवदु सरियल्ल। एऩॆऩिल् कैवल्य पलत्तै उडैय ञाऩत्तिल् कर्म पलत्तिल् इच्चै एऱ्पडादु। ऎव्वाऱु पूर्णमाग नीर् पॆरुगुगिऩ्ऱबॆरुम् कुळम् इरुक्कैयिल् किणऱु, सिऱु कुळम् मुदलियवैगळै एऱ्पडुत्तुवदऱ्कु विरुम्बु वदिल्लैयो अव्वाऱे वेऱु पलऩै अडैवदऱ्काऩ सादऩमागिय वेऱु कर्मङ्गळिल् विरुप्पमाऩदु अमैयादु।
 
 </details>
 
@@ -364,15 +522,21 @@ Indeed, when somody is engaged in actions aimed at winning a kingdom, there can 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-Hence, action does not constitute the means to the highest good. Nor do Knowledge and action in combination.
+क्योंकि जो मनुष्य राज्य प्राप्त करा देनेवाले कर्ममें लगा हुआ है उसकी प्रवृत्ति; क्षेत्रप्राप्ति ही जिसका फल है ऐसे कर्ममें नहीं होती और उस कर्मके फलकी इच्छा भी नहीं होता।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-यदि कहो कि ऐसा होनेसे तो कर्मोंसे छुटकारा ही न होगा; अतः मोक्षके अभावका प्रसङ्ग आ जायगा; तो ऐसा दोष नहीं है क्योंकि मोक्ष नित्यसिद्ध है। नित्यकर्मोंका आचरण करनेसे तो प्रत्यवाय न होगा; निषिद्ध कर्मोंका सर्वथा त्याग कर देनेसे अनिष्ट ( बुरे ) शरीरोंकी प्राप्ति न होगी; काम्यकर्मोंका त्याग कर देनेके कारण इष्ट ( अच्छे ) शरीरोंकी प्राप्ति न होगी तथा वर्तमान शरीरको उत्पन्न करनेवाले कर्मोंका; फलके उपभोगसे क्षय हो जानेपर; इस शरीरका नाश हो जानेके पश्चात्; दूसरे शरीरकी उत्पत्तिका कोई कारण नहीं रहनेसे तथा शरीरसम्बन्धी आसक्ति आदिके न करनेसे; जो स्वरूपमें स्थित हो जाना है वही कैवल्य है; अतः बिना प्रयत्नके ही कैवल्य सिद्ध हो जायगा।
+निरतिशय-फले ज्ञाने लब्धे सातिशय-फले कर्मणि नार्थित्वमित्य् एतद् दृष्टान्तेन स्फुटयति -- **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऒरे राज्यत्तैये अडैय विरुप्पमुऱ्ऱु अदऱ्काऩ कर् मत्तिल् ईडुबट्टवऩ् सिऱिय वयलै अडैवदऱ्काग मुयऱ्सियुम्, विरुप्पमुम् कॊळ्ळमाट्टाऩो अव्वाऱु आगुम्।
 
 </details>
 
@@ -388,13 +552,26 @@ Hence, action does not constitute the means to the highest good. Nor do Knowledg
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Further, Knowledge which has Liberation as its result can have no dependence on the assistance of action, because, being the remover of ignorance, it is opposed (to action).
+Hence, action does not constitute the means to the highest good. Nor do Knowledge and action in combination. Further, Knowledge which has Liberation as its result can have no dependence on the assistance of action, because, being the remover of ignorance, it is opposed (to action). Verily, darkness cannot be the dispeller of darkness. Therefore Knowledge alone is the means to the highest good. Objection: Not so, because from non-performance of nityakarmas one incurs sin.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उ₀ -- किंतु भूतपूर्व अनेक जन्मोंके किये हुए जो स्वर्गनरक आदिकी प्राप्तिरूप फल देनेवाले अनेक अनारब्धफल -- सञ्चित कर्म हैं; उनके फलका उपभोग न होनेके कारण; उनका तो नाश नहीं होगा -- ऐसा कहें तो पू₀ -- यह बात नहीं है क्योंकि नित्यकर्मके अनुष्ठानमें होनेवाले परिश्रमरूप दुःखभोगको; उस कर्मोंके फलका उपभोग माना जा सकता है। अथवा प्रायश्चित्तकी भाँति नित्य कर्म भी पूर्वकृत पापका नाश करनेवाले मान लिये जायँगे तथा प्रारब्धकर्मका फलभोगसे नाश हो जायगा; फिर नये कर्मोंका आरम्भ न करनेसे कैवल्य,बिना यज्ञके सिद्ध हो जायगा।
+सुतरां यह सिद्ध हुआ कि परम कल्याणका साधन न तो कर्म है और न ज्ञानकर्मका समुच्चय ही है तथा कैवल्य ( मोक्ष ) ही जिसका फल है; ऐसे ज्ञानको कर्मोंकी सहायता भी अपेक्षित नहीं है क्योंकि ज्ञान अविद्याका नाशक है इसलिये उसका कर्मोंसे विरोध है। यह प्रसिद्ध ही है कि अन्धकारका नाशक अन्धकार नहीं हो सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मणः सातिशय-फलत्वम् उक्तम् उपजीव्य फलितम् आह -- **तस्मान्नेति।** ज्ञान-कर्मणोः साहित्या-संभवम् अपि पूर्वोक्तं निगमयति -- **न चेति।** नहि प्रकाशतमसोर् इव मिथो विरुद्धयोस् तयोः साक्षादेकस्मिन् फले साहित्यमित्य् अर्थः। ननु ज्ञानम् एव मोक्षं साधयद् आत्म-सहायत्वेन कर्मापेक्षते,करणस्योपकरणापेक्षत्वात्तत्राह -- **नापीति।** ज्ञानम् उत्पत्तौ यज्ञाद्य्-अपेक्षम् अपि नोत्पन्नं फले तद् अपेक्षं स्वोत्पत्तिनान्तरीयकत्वेन मुक्तेस्  
+तन्-मात्रायत्तत्वादित्यर्थः। यद् उक्तम् इति-कर्तव्यत्वेन ज्ञानं कर्मापेक्षम् इति तत्राह -- **अविद्येति।** ज्ञानस्याज्ञान-निवर्तकत्वात् तत्र कर्मणो विरुद्धतया सहकारित्वायोगान्न फले तद् अपेक्षेत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् ऒरुनाळुगमाऩदु मोक्षत्तिऱ्कु सादऩ मागादु। अव्वाऱेञाऩ कर्म समुच्चयमुम् आगादु। मोक्षत् तैप् पलमाग उडैय ञाऩत्तिऱ्कु कर्मत्तिऩुडैय सहायत्तै युम् (उदवियैयुम्) अबेक्षिक्कविल्लै। एऩॆऩिल् ञाऩम् अवित्यैयै नासम् सॆय्गिऱदु। आगैयाल् ञाऩम् कर्मत्तिऱ्कु विरोदियागुम्।
 
 </details>
 
@@ -409,7 +586,27 @@ Further, Knowledge which has Liberation as its result can have no dependence on 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Verily, darkness cannot be the dispeller of darkness. Therefore Knowledge alone is the means to the highest good.
+Besides, freedom (of the Self) is eternal. As for the view that Liberation is attainable through Knowledge alone, it is wrong.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये केवल ज्ञान ही परम कल्याणका साधन है। पू₀ -- यह सिद्धान्त ठीक नहीं क्योंकि नित्यकर्मोंके न करनेसे प्रत्यवाय होता है और मोक्ष नित्य है। भाव यह कि -- पहले जो यह कहा गया कि केवल ज्ञानसे ही मोक्ष मिलता है; ठीक नहीं क्योंकि वेदशास्त्रमें कहे हुए नित्यकर्मोंके न करनेसे नरकादिकी प्राप्तिरूप प्रत्यवाय होगा। यदि कहो कि ऐसा होनेसे तो कर्मोंसे छुटकारा ही न होगा; अतः मोक्षके अभावका प्रसङ्ग आ जायगा; तो ऐसा दोष नहीं है क्योंकि मोक्ष नित्यसिद्ध है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मणो ऽपि ज्ञानवद् अज्ञान-निवर्तकत्वे कुतो विरुद्धतेत्याशङ्क्याह -- **नहीति।** केवलस्य समुच्चितस्य वा कर्मणो मोक्षे साक्षाद् अनन्वये फलितम् आह -- **अत इति।** केवलं ज्ञानं मुक्ति-साधनमित्य् उक्तं तन्-निषेधयन्नाशङ्कते -- **नेत्यादिना।** निषेध्यम् अनूद्य नञर्थम् आह -- **यत्तावदिति।** नित्याकरणे प्रत्यवायाप्राप्तेर् इति हेतुं प्रपञ्चयति -- **यत इति।** ज्ञानवतो ऽपि नित्यानुष्ठानस्यावश्यकत्वान्न केवल-ज्ञानस्य कैवल्य-हेतुतेत्यर्थः। कैवल्यस्य च नित्यत्वादित्यस्य व्यावर्त्यं दर्शयति -- **नन्व् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इरुळै इरुळ् पोक्कादु अल्लवा। आगैयाल् ञाऩमात् तिरमे मोक्षत्तिऱ्कु सादऩमागुम्।
+
+इव्वाऱु कूऱुवदु सरियल्ल। नित्यगर्मावै सॆय्याददिऩाल् तीङ्गु विळैयुम्। मोक्षमो नित्यमाऩदु। इव्वाऱु इरुप्पदिऩाल् ञाऩत्तिऩाल् मात्तिरम् मोक्षत्तिऩ् अडैवु उण्डा कुम् ऎऩिल्, अदु पॊरुन्दादु। एऩॆऩिल् सुरुदियिल् विदिक्कप् पट्ट नित्यगर्मङ्गळै अऩुष्ट्टिक्काविडिल् नरगम् मुदलिय तीमैगळ् उण्डागुम्।
 
 </details>
 
@@ -419,22 +616,6 @@ Verily, darkness cannot be the dispeller of darkness. Therefore Knowledge alone 
 यत् तावत् केवलाज्ज्ञानात् कैवल्य-प्राप्तिः  
 इत्य् एतत्; तत् असत् यतः नित्यानां कर्मणां श्रुत्युक्तानाम् अकरणे प्रत्यवायः  
 नरकादि-प्राप्ति-लक्षणः स्यात्।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-Objection: Not so, because from non-performance of nityakarmas one incurs sin.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-उ₀ -- यह सिद्धान्त ठीक नहीं है क्योंकि उस ( परमात्मा ) को जानकर ही मनुष्य मृत्युसे तरता है मोक्षप्राप्तिके लिये दूसरा मार्ग नहीं है इस प्रकार मोक्षके लिये विद्याके अतिरिक्त अन्य मार्गका अभाव बतलानेवाली श्रुति है तथा जैसे चमड़ेकी भाँति आकाशको लपेटना असम्भव है; उसी प्रकार अज्ञानीकी मुक्ति असम्भव बतलानेवाली भी श्रुति है; एवं पुराण और स्मृतियोंमें भी यही कहा गया है कि ज्ञानसे ही कैवल्यकी प्राप्ति होती है। इसके सिवा ( उस सिद्धान्तमें ) जिनका फल मिलना आरम्भ नहीं हुआ ऐसे पूर्वकृत पुण्योंके नाशकी उत्पत्ति न होनेसे भी; यह पक्ष ठीक नहीं है। अर्थात् जिस प्रकार पूर्वकृत सञ्चित पुण्योंका होना सम्भव है; उसी प्रकार सञ्चित पापोंका होना भी सम्भव है ही अतः देहान्तरको उत्पन्न किये बिना उनका क्षय सम्भव न होनेसे ( इस पक्षके अनुसार ) मोक्ष सिद्ध नहीं हो सकेगा।
-
-</details>
-
-</details>
 
   
 ननु एवं तर्हि कर्मभ्यो मोक्षो नास्ति इति अनिर्मोक्ष एव।   
@@ -451,13 +632,25 @@ Objection: Not so, because from non-performance of nityakarmas one incurs sin.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Besides, freedom (of the Self) is eternal. As for the view that Liberation is attainable through Knowledge alone, it is wrong.
+For, if nityakarmas \[As also the occasional duties (naimittika-karmas).\] which are prescribed by the Vedas are not performed, then one will incur evil in the form of going to hell etc. Counter-objection: If this be so, then, since Liberation cannot come from action, will there not arise the contingency of there being no Liberation at all; Pseudo-Vedantin: Not so, for Liberation is eternal. as a result of performing nityakarmas there will not be incurring of evil, and as a result of not doing any prohibited action (nisiddha-karma) there will not be any possibility of birth in an undesirable body; from relinishing actions meant for desired results (kamya-karmas) there will be no possibility of being born in some desirable body. Since there is no cause to produce another body when the present body falls after the results of actions that produced this body get exhausted by experiencing them, and since one does not have attachment etc., therefore Liberation consists in the mere continuance of the Self in Its own natural state. Thus, Liberation is attained without effort.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसके सिवा; पुण्यपापके कारणरूप राग; द्वेष और मोह आदि दोषोंका; बिना आत्मज्ञानके मूलोच्छेद होना सम्भव न होनेके कारण भी; पुण्यपापका उच्छेद होना सम्भव नहीं।
+नित्यकर्मोंका आचरण करनेसे तो प्रत्यवाय न होगा; निषिद्ध कर्मोंका सर्वथा त्याग कर देनेसे अनिष्ट ( बुरे ) शरीरोंकी प्राप्ति न होगी; काम्यकर्मोंका त्याग कर देनेके कारण इष्ट ( अच्छे ) शरीरोंकी प्राप्ति न होगी तथा वर्तमान शरीरको उत्पन्न करनेवाले कर्मोंका; फलके उपभोगसे क्षय हो जानेपर; इस शरीरका नाश हो जानेके पश्चात्; दूसरे शरीरकी उत्पत्तिका कोई कारण नहीं रहनेसे तथा शरीरसम्बन्धी आसक्ति आदिके न करनेसे; जो स्वरूपमें स्थित हो जाना है वही कैवल्य है; अतः बिना प्रयत्नके ही कैवल्य सिद्ध हो जायगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यदि नित्य-नैमित्तिक-कर्माणि श्रौतान्य-करणे प्रत्यवाय-कारीण्यवश्यानुष्ठेयान्य् एवं तर्हि तेभ्यः समुच्चितेभ्यो ऽसमुच्चितेभ्यश् च मोक्षो नेत्य् उक्तत्वात् केवल-ज्ञानस्य चातद्धेतुत्वादनिबन्धना मुक्तिर् न सिध्येद् इत्य् अर्थः। कैवल्यस्य चेत्यादि व्याकुर्वन्न-निर्मोक्ष-प्रसङ्गं प्रत्यादिशति -- **नैष दोष इति।** मुक्तेर् नित्यत्वेनायत्न-सिद्धेर् न तद् अभाव-शङ्केत्युक्तं प्रपञ्चयति -- **नित्यानाम् इति।** काम्य-कर्म-वशाद् इष्ट-शरीरापत्तिं शङ्कित्वोक्तं -- **काम्यानां चेति।** आरब्ध-कर्म-वशात् तर्हि देहान्तरं नेत्य् आह -- **वर्तमानेति।** तर्हि देहान्तरं शेष-कर्मणा स्याद् इत्याशङ्क्य कर्माशयस्यैक-भविकत्वान्नेत्याह -- **पतितेऽस्मिन्निति।** रागादिना कर्मान्तरं ततो देहान्तरं च भविष्यतीत्याशङ्क्याह -- **रागादीनां चेति।** आत्मनः स्वरूपावस्थानम् इति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱाऩाल् कर्मङ्गळिऩाल् मोक्षम् किडैयादु ऎऩ्ब ताल् मोक्षमे इल्लै ऎऩ्ऱागिविडुम्। आऩाल् मोक्षम् नित्तियमाय् इरुप्पदाल् इन्द तोषम् एऱ्पडादु। नित्य कर्मङ् गळै अऩुष्ट्टाऩम् सॆय्वदाल् तीमै उण्डागादु। निषित्त (तडै सॆय्यप्पट्ट) कर्मङ्गळै अऩुष्ट्टिक्काददिऩाल् विरुम्बत्तगाद सरीरत्तिऩ् अडैवु उण्डावदिल्लै। कामिय कर् मङ्गळै अऩुष्ट्टिक्काददाल् विरुप्पमुळ्ळ सरीरत्तिऩ् अडैवुम् एऱ्पडादु। अव्वाऱे इप्पॊऴुदु उळ्ळ सरीरम् ऎडुत्तदऱ्कु कारणमाऩ पिरारप्त कर्ममुम् अदऩ् पलऩ् अऩुबवित्तु तीर्न्द पिऩ् इन्द सरीरम् वीऴ्न्द पिऩ् वेऱु तेहत्तै ऎडुप्पदऱ्काऩ कारणम् इल्लामैयाल् सरीरत्तिल् उळ्ळ पऱ्ऱिऩाल् एऱ्पडुम् नरगम् मुदलियवैगळ् नीङ्गि तऩ् सुवरूबत्तिलेये निलैत्तल् ताऩ् मोक्षम् ऎऩ्बदिऩाल् पिरयत्तऩम् इल्लामलेये मोक्षम् अडैय मुडियुम् ऎऩिल्।
 
 </details>
 
@@ -470,13 +663,27 @@ Besides, freedom (of the Self) is eternal. As for the view that Liberation is at
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For, if nityakarmas \[As also the occasional duties (naimittika-karmas).\] which are prescribed by the Vedas are not performed, then one will incur evil in the form of going to hell etc. Counter-objection: If this be so, then, since Liberation cannot come from action, will there not arise the contingency of there being no Liberation at all; Pseudo-Vedantin: Not so, for Liberation is eternal. as a result of performing nityakarmas there will not be incurring of evil, and as a result of not doing any prohibited action (nisiddha-karma) there will not be any possibility of birth in an undesirable body; from relinishing actions meant for desired results (kamya-karmas) there will be no possibility of being born in some desirable body. Since there is no cause to produce another body when the present body falls after the results of actions that produced this body get exhausted by experiencing them, and since one does not have attachment etc., therefore Liberation consists in the mere continuance of the Self in Its own natural state.
+Objection: May it not be argued that, since in the case of actions done in many past lives-which are calculated to yield such results as attainment of heaven, hell, etc. but have not commenced bearing results-there is no possiblity of their being experienced, therefore they cannot be exhausted; Pseudo-Vedantin: No, since the suffering of pain from the effort involved in the nityakarmas can reasonably be (considered to be) the experiencing of their \[i.e. of actions done in past lives, which have not commenced bearing their fruits.-Tr.\] results.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा श्रुतिमें नित्यकर्मोंका पुण्यलोककी प्राप्तिरूप फल बतलाया जानेके कारण और अपने कर्मोंमें स्थित वर्णाश्रमावलम्बी इत्यादि स्मृतिवाक्योंद्वारा भी यही बात कही जानेके कारण भी कर्मोंका क्षय ( मानना ) सिद्ध नहीं होता। तथा जो यह कहते हैं कि नित्यकर्म दुःखरूप होनेके कारण पूर्वकृत पापोंका फल ही है; उनका अपने स्वरूपसे अतिरिक्त और कोई फल नहीं है क्योंकि श्रुतिमें उनका कोई फल नहीं बतलाया गया तथा उनका,विधान जीवननिर्वाह आदिके लिये किया गया है।
+उ₀ -- किंतु भूतपूर्व अनेक जन्मोंके किये हुए जो स्वर्गनरक आदिकी प्राप्तिरूप फल देनेवाले अनेक अनारब्धफल -- सञ्चित कर्म हैं; उनके फलका उपभोग न होनेके कारण; उनका तो नाश नहीं होगा -- ऐसा कहें तो पू₀ -- यह बात नहीं है क्योंकि नित्यकर्मके अनुष्ठानमें होनेवाले परिश्रमरूप दुःखभोगको; उस कर्मोंके फलका उपभोग माना जा सकता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अतीतासंख्य-जन्म-भेदेष्व् अर्जितस्य कर्मणो नाना-फलस्यानारब्धस्य भोगेन विनाक्षयात्ततो देहान्तरारम्भादैक-भविकत्वस्याप्रामाणिकत्वान्न मुक्तेर-यत्न-सिद्धतेति चोदयति -- **अतिक्रान्तेति।** नोक्तकर्म-निमित्तं देहान्तरं शङ्कितव्यमित्याह -- **नेति।** नित्य-नैमित्तिक-कर्माणि श्रौतान्यवश्यमनुष्ठेयानि तद् अनुष्ठाने च महान् आयासस्ततो दुःखोपभोगस् तस्योक्तानारब्ध-कर्म-फल-भोगत्वोपगमान्न ततो देहान्तरमित्याह -- **नित्येति।** नित्यादिना दुरित-निवृत्ताव् अप्य् अविरोधान्न सुकृत-निवृत्तिस्ततो देहान्तरमित्याशङ्क्य सुकृतस्य नित्यादेर् अन्यत्वेनारब्धत्वे च न्याय-विरुद्धस्य तस्यासिद्धत्वात्ततो देहान्तरायोगान्नित्यादेर् अनन्यत्वे च न तस्य फलान्तरम् इति मत्वा यथा प्रायश्चित्तम् उपात्त-दुरित-निबर्हणार्थं  
+न फलान्तरापेक्षं तथेदं सर्वम् अपि नित्यादि-कर्मोपात्त-पाप-निराकरणार्थं  
+तस्मिन्नेव पर्यवस्यन्न देहान्तरारम्भकम् इति पक्षान्तरम् आह -- **प्रायश्चित्तवदिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कडन्द पल जऩ्मङ्गळिल् सॆय्द स्वर्क्कम् नरगम् मुदलिय वऱ्ऱै पलऩाग उडैयदुम् इदुवरै पयऩैक् कॊडुक्कत् तलैप्पडाद सञ्जिद कर्मङ्गळै अऩुबविक्काददाल् अन्द कर्मङ्गळ् अऴिन्दु पोगविल्लै ऎऩ्ऱाल्?
 
 </details>
 
@@ -490,13 +697,26 @@ For, if nityakarmas \[As also the occasional duties (naimittika-karmas).\] which
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thus, Liberation is attained without effort.
+Or, since the nityakarmas, like expiations, may be considered as being meant for eliminating the sins incurred earlier, and since actions that have begun bearing their fruits get exhausted merely through their being experienced, therefore Liberation is attained without effort-provided no fresh actions are performed.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उनका कहना ठीक नहीं है क्योंकि जो कर्म फल देनेके लिये प्रवृत्त नहीं हुए; उनका फल होना असम्भव है और नित्यकर्मके अनुष्ठानका परिश्रम; अन्य कर्मका फलविशेष है यह बात भी सिद्ध नहीं की जा सकेगी। तुमने जो यह कहा; कि पूर्वजन्मकृत पापकर्मोंका फल; नित्यकर्मोंके अनुष्ठानमें होनेवाले परिश्रमरूप दुःखके द्वारा भोगा जाता है; सो ठीक नहीं क्योंकि मरनेके समय जो कर्म भविष्यमें फल देनेके लिये अङ्कुरित नहीं हुए उनका फल दूसरे कर्मोंद्वारा उत्पन्न हुए शरीरमें भोगा जाता है; यह कहना युक्तियुक्त नहीं है।
+अथवा प्रायश्चित्तकी भाँति नित्य कर्म भी पूर्वकृत पापका नाश करनेवाले मान लिये जायँगे तथा प्रारब्धकर्मका फलभोगसे नाश हो जायगा; फिर नये कर्मोंका आरम्भ न करनेसे कैवल्य,बिना यज्ञके सिद्ध हो जायगा।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथापि प्रारब्ध-वशाद् एव देहान्तरं शङ्क्यते  
+नाना-जन्मारम्भकाणाम् अपि तेषां यावद्-अधिकार-न्यायेन संभवाद् इत्याशङ्क्याह -- **आरब्धानां चेति।** पूर्वार्जित-कर्मणाम् एवं क्षीणत्वे ऽपि कानिचित्पूर्व-कर्माणि देहान्तरमारभेरन्नित्याशङ्क्याह -- **अपूर्वाणां चेति।** विना ज्ञानं कर्मणैव मुक्तिर् इति पक्षं श्रुत्य्-अवष्टम्भेन निराचष्टे -- **नेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु कूऱुवदु सरियल्ल। एऩॆऩिल् नित्यगर्माऩुष्ट्टाऩम् सॆय्युम्बॊऴुदु उण्डागुम् परिसिरमागिय तुक्काऩुबवमाऩदु, अन्द (पाब) कर्मत्तिऩ् पलऩै अऩुबवित्तागिऱदु। अल्लदु पिरायच्चित्त कर्मा पोल् नित्य कर्मावुम् मुऩ्बु सॆय्द पाबत्तै नासम् सॆय्वदाय् इरुक्किऱदु। पिरारप्त कर्ममाऩदु अऩुबविप्प तालेये नासम् अडैगिऱदु। अबूर्व कर्मङ्गळ् (पुदिय कर्मङ्गळ्) आरम्बम् आगाददिऩाल् पिरयत्तऩम् इल्लामलेये मोक्षम् मोहम् अडैयक्कूडियदागिऱदु।
 
 </details>
 
@@ -511,13 +731,26 @@ Thus, Liberation is attained without effort.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: May it not be argued that, since in the case of actions done in many past lives-which are calculated to yield such results as attainment of heaven, hell, etc. but have not commenced bearing results-there is no possiblity of their being experienced, therefore they cannot be exhausted; Pseudo-Vedantin: No, since the suffering of pain from the effort involved in the nityakarmas can reasonably be (considered to be) the experiencing of their \[i.e. of actions done in past lives, which have not commenced bearing their fruits.-Tr.\] results. Or, since the nityakarmas, like expiations, may be considered as being meant for eliminating the sins incurred earlier, and since actions that have begun bearing their fruits get exhausted merely through their being experienced, therefore Liberation is attained without effort-provided no fresh actions are performed.
+Vedantin: No, since there is the Upanisadic text, 'Knowing Him alone, one goes beyond death; there is no other way to go by' (Sv. 3.8), which states that for Liberation there is no other path but enlightenment; also because there is the Upanisadic statement that Liberation for an unenlightened person is as impossible as the rolling up of the sky like leather (Sv. 6.20); and since it is mentioned in the Puranas and the Smrtis that Liberation follows only from Knowledge. (From your view) it also follows that there is no possibility of the exhaustion of the results of virtuous deeds which have not as yet begun yielding their fruits.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यदि ऐसा न हो तो स्वर्गरूप फलका भोग करनेके लिये अग्निहोत्रादि कर्मोंसे उत्पन्न हुए जन्ममें; नरकके कारणभूत कर्मोंका फल भोगा जाना भी; युक्तिविरुद्ध नहीं होगा।
+उ₀ -- यह सिद्धान्त ठीक नहीं है क्योंकि उस ( परमात्मा ) को जानकर ही मनुष्य मृत्युसे तरता है मोक्षप्राप्तिके लिये दूसरा मार्ग नहीं है इस प्रकार मोक्षके लिये विद्याके अतिरिक्त अन्य मार्गका अभाव बतलानेवाली श्रुति है तथा जैसे चमड़ेकी भाँति आकाशको लपेटना असम्भव है; उसी प्रकार अज्ञानीकी मुक्ति असम्भव बतलानेवाली भी श्रुति है; एवं पुराण और स्मृतियोंमें भी यही कहा गया है कि ज्ञानसे ही कैवल्यकी प्राप्ति होती है। इसके सिवा ( उस सिद्धान्तमें ) जिनका फल मिलना आरम्भ नहीं हुआ ऐसे पूर्वकृत पुण्योंके नाशकी उत्पत्ति न होनेसे भी; यह पक्ष ठीक नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विद्यते ऽयनायेति श्रुतेर् इति संबन्धः। एव कारार्थं विवृण्वन्नेत्यादि-भागं व्याकरोति -- **अन्य इति।**यदा चर्मवद् आकाशं वेष्टयिष्यन्ति मानवाः। तदा देवम् अविज्ञाय दुःखस्यान्तो भविष्यति इति श्रुतिमर्थतो ऽनुवदति -- **चर्मवद् इति।** श्रौतार्थे स्मृतिं संवादयति -- **ज्ञानाद् इति।** किञ्च त्वदीय-न्यायस्यानुग्राह्यमान-हीनत्वेन  
+अभासतया पुण्य-कर्मणाम् अनारब्ध-फलानां क्षयाभावे देहान्तरारम्भ-संभवान्न ज्ञानं विना मुक्तिर् इत्य् आह -- **अनारब्धेति।** तथाविधानां कर्मणां नास्ति संभावनेत्याशङ्क्याह -- **यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नीर् कूऱुम् सित्तान्दम् सरियल्ल। एऩॆऩिल् तमेव विदित् तुवादिम्रुत्युमेदि नाऩ्य: पन्दा वित्यदे अयऩाय = अदै अऱिन्दु मिरुत्युवैक् कडक्किऱाऩ्। इदैत् तविऱ वेऱु मार्क्कम् इल्लै ऎऩ्ऱु मोक्षत्तै अडैवदऱ्कु वित्यैयैत् तविऱ (ञाऩत्तै तविऱ) वेऱु वऴियिल्लै ऎऩ्ऱु सुरुदियिऩालुम् उरैक्कप्पट्टुळ्ळदु। अव्वाऱे आगासत्तै सुरुट्टुवदु ऎव्वाऱु असात्तियमो अव्वाऱु मोक्षम् ऎऩ्बदु अक्ञाऩिक्कु असात्तियम् ऎऩ्ऱु सुरुदि कूऱुगिऱदु। ञाऩत्तिऩालेये मोक्षत्तै अडैगिऱाऩ् ऎऩ्ऱु पुराणङ्गळिलुम् स्मिरुदिगळिलुम् कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -531,13 +764,13 @@ Objection: May it not be argued that, since in the case of actions done in many 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Vedantin: No, since there is the Upanisadic text, 'Knowing Him alone, one goes beyond death; there is no other way to go by' (Sv. 3.8), which states that for Liberation there is no other path but enlightenment; also because there is the Upanisadic statement that Liberation for an unenlightened person is as impossible as the rolling up of the sky like leather (Sv. 6.20); and since it is mentioned in the Puranas and the Smrtis that Liberation follows only from Knowledge.
+And, as there is the possibility of the persistence of sins which were incurred in the past but have not yet commenced yielding results, similarly there can be the possibility of the persistence of virtues which have not yet begun bearing fruits.
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-धर्मविशेषणादधर्मानुज्ञां वारयति -- **धर्मेति।**
+पलऩैक् कॊडुक्कत् तलैबडाद पुण्यगर्मङ्गळ् नासम् अडैयादु। ऎव्वाऱु मुऩ्बु सॆय्द पाबगर्मङ्गळ् पलऩैक् कॊडुक्क तलैप्पडविल्लैयो अव्वाऱे पुण्य कर्मङ्ग ळुम् पलऩैक् कॊडुक्कत् तलैप्पडाददागिऱदु। अवर्गळुक्कु वेऱु तेहम् ऎडुक्कामल् अवैगळै नासमाक्क मुडियाददाल् मोक्षमाऩदु किडैक्कादु।
 
 </details>
 
@@ -552,7 +785,27 @@ Vedantin: No, since there is the Upanisadic text, 'Knowing Him alone, one goes b
 
 <details><summary>गम्भीरानन्दः</summary>
 
-(From your view) it also follows that there is no possibility of the exhaustion of the results of virtuous deeds which have not as yet begun yielding their fruits. And, as there is the possibility of the persistence of sins which were incurred in the past but have not yet commenced yielding results, similarly there can be the possibility of the persistence of virtues which have not yet begun bearing fruits.
+And so, if there be no scope of their being exhausted without creating another body, then there is no possibility of Liberation. And since attachment, hatred and delusion, which are the causes of virtue and vice, cannot be eradicated through any means other than Knowledge, therefore the eradication of virtue and vice becomes impossible.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अर्थात् जिस प्रकार पूर्वकृत सञ्चित पुण्योंका होना सम्भव है; उसी प्रकार सञ्चित पापोंका होना भी सम्भव है ही अतः देहान्तरको उत्पन्न किये बिना उनका क्षय सम्भव न होनेसे ( इस पक्षके अनुसार ) मोक्ष सिद्ध नहीं हो सकेगा। इसके सिवा; पुण्यपापके कारणरूप राग; द्वेष और मोह आदि दोषोंका; बिना आत्मज्ञानके मूलोच्छेद होना सम्भव न होनेके कारण भी; पुण्यपापका उच्छेद होना सम्भव नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अनारब्ध-फल-पुण्य-कर्माभावे ऽपि कथं मोक्षानुपपत्तिर् इति तत्राह -- **तेषां चेति।** इतश् च कर्म-क्षयानुपपत्त्या  
+मोक्षानुपपत्तिर् इति तत्राह -- **धर्मेति।**कर्मणा पितृ-लोकः इति श्रुतिम् आश्रित्य  
+कर्माक्षये हेत्वन्तरम् आह -- **नित्यानाम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदैत् तविर पुण्यम् पाबङ्गळुक्कु कारणङ्गळागिय रागम्, तुवेषम् मोहम् इवैगळै आत्मक्ञाऩम् इल्ला मल् वेरुडऩ् पोक्क मुडियाददाल् पुण्य, पाबङ्गळैयुम् पोक्कमुडियादु।
 
 </details>
 
@@ -565,7 +818,25 @@ Vedantin: No, since there is the Upanisadic text, 'Knowing Him alone, one goes b
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And so, if there be no scope of their being exhausted without creating another body, then there is no possibility of Liberation.
+Besides, since the Sruti \[See Ch. .2.23.1 and Br. 1.5.16-Tr.\] mentions that nityakarmas have heaven as their result, and there is the Smrti text, 'Persons belonging to castes and stages of life, and engaged in their own duties' \['…attain to a high, immeasurable happiness.'-Tr.\] (Ap. Dh. Su. 2.2.2.3), etc., therefore the exhaustion of (the fruits of) actions (through nityakarmas) is not possible. As for those who say, 'The nityakarmas, being painful in themselves, must surely be the result of evil deeds done in the past; but apart from being what they are, they have no other result because this is not mentioned in the Vedas and they are enjoined on the basis of the mere fact that one is alive'-(this is) not so, because actions which have not become operative cannot yield any result. Besides, there is no ground for experiencing a particular conseence in the form of pain \[Pain involved in the performance of nityakarmas.\] The statement, that the pain one suffers from the effort involved in performing the nityakarmas is the result of sinful acts done in past lives, is false.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा श्रुतिमें नित्यकर्मोंका पुण्यलोककी प्राप्तिरूप फल बतलाया जानेके कारण और अपने कर्मोंमें स्थित वर्णाश्रमावलम्बी इत्यादि स्मृतिवाक्योंद्वारा भी यही बात कही जानेके कारण भी कर्मोंका क्षय ( मानना ) सिद्ध नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्मृत्यापि यथोक्तम् अर्थं समर्थयति -- **वर्णा इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् नित्य कर्माक्कळुक्कु पुण्यलोगत्तिऩ् अडैवु स्रुदिगळिल् कूऱप्पट्टुळ्ळदु। अव्वाऱे वर्णा:आच्रमाच्च स्वगर्मनिष्ट्टा: = ऎऩ्ऱु स्मिरुदियिल् कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -574,16 +845,6 @@ And so, if there be no scope of their being exhausted without creating another b
   
 ये तु आहुः -- नित्यानि कर्माणि दुःख-रूपत्वात् पूर्व-कृत–दुरित-कर्मणां फलम् एव; न तु तेषां स्व-रूप–व्यतिरेकेण अन्यत् फलम् अस्ति; अश्रुतत्वात्; जीवनादि-निमित्ते च विधानात् इति।
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-And since attachment, hatred and delusion, which are the causes of virtue and vice, cannot be eradicated through any means other than Knowledge, therefore the eradication of virtue and vice becomes impossible. Besides, since the Sruti \[See Ch. .2.23.1 and Br. 1.5.16-Tr.\] mentions that nityakarmas have heaven as their result, and there is the Smrti text, 'Persons belonging to castes and stages of life, and engaged in their own duties' \['…attain to a high, immeasurable happiness.'-Tr.\] (Ap. Dh. Su. 2.2.2.3), etc., therefore the exhaustion of (the fruits of) actions (through nityakarmas) is not possible.
-
-</details>
-
-</details>
-
   
 न; अप्रवृत्तानां कर्मणां फल-दानासंभवात् दुःख-फल-विशेषानुपपत्तिश् च स्यात्।   
 यद् उक्तं पूर्व-जन्म-कृत-दुरितानां कर्मणां फलं  
@@ -591,15 +852,23 @@ And since attachment, hatred and delusion, which are the causes of virtue and vi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-As for those who say, 'The nityakarmas, being painful in themselves, must surely be the result of evil deeds done in the past; but apart from being what they are, they have no other result because this is not mentioned in the Vedas and they are enjoined on the basis of the mere fact that one is alive'-(this is) not so, because actions which have not become operative cannot yield any result.
+तथा जो यह कहते हैं कि नित्यकर्म दुःखरूप होनेके कारण पूर्वकृत पापोंका फल ही है; उनका अपने स्वरूपसे अतिरिक्त और कोई फल नहीं है क्योंकि श्रुतिमें उनका कोई फल नहीं बतलाया गया तथा उनका,विधान जीवननिर्वाह आदिके लिये किया गया है। उनका कहना ठीक नहीं है क्योंकि जो कर्म फल देनेके लिये प्रवृत्त नहीं हुए; उनका फल होना असम्भव है और नित्यकर्मके अनुष्ठानका परिश्रम; अन्य कर्मका फलविशेष है यह बात भी सिद्ध नहीं की जा सकेगी। तुमने जो यह कहा; कि पूर्वजन्मकृत पापकर्मोंका फल; नित्यकर्मोंके अनुष्ठानमें होनेवाले परिश्रमरूप दुःखके द्वारा भोगा जाता है; सो ठीक नहीं क्योंकि मरनेके समय जो कर्म भविष्यमें फल देनेके लिये अङ्कुरित नहीं हुए उनका फल दूसरे कर्मोंद्वारा उत्पन्न हुए शरीरमें भोगा जाता है; यह कहना युक्तियुक्त नहीं है।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-इसके सिवा यह ( नित्यकर्मके अनुष्ठानमें होनेवाला परिश्रमरूप दुःख ) पापोंकी फलरूप दुःखविशेष सिद्ध न हो सकनेके कारण भी तुम्हारा कहना ठीक नहीं है क्योंकि भिन्नभिन्न प्रकारके दुःखसाधनरूप फल देनेवाले; अनेक ( सञ्चित) पापोंके होनेकी सम्भावना होते हुए भी; नित्यकर्म अनुष्ठानके परिश्रममात्रको ही उन सबका फल मान लेनेपर; शीतोष्णादि द्वन्द्वोंकी अथवा रोगादिकी पीड़ासे होनेवाले दुःखोंको पापोंका फल नहीं माना जा सकेगा तथा यह हो भी कैसे सकता है कि नित्यकर्मके अनुष्ठानका परिश्रम ही पूर्वकृत पापोंका फल है; सिरपर पत्थर आदि ढोनेका दुःख उसका फल नहीं इसके सिवा; नित्यकर्मोंके अनुष्ठानसे होनेवाला परिश्रमरूप दुःख पूर्वकृत पापोंका फल है; यह कहना प्रकरणविरुद्ध भी है। पू₀ -- कैसे उ₀ -- जो पूर्वकृत पाप; फल देनेके लिये अङ्कुरित नहीं हुए हैं; उनका क्षय नहीं हो सकता ऐसा प्रकरण है; उसमें तुमने; फल देनेके लिये प्रस्तुत हुए पूर्वकृत पापोंका ही फल; नित्यकर्मोंके अनुष्ठानसे होनेवाला परिश्रमरूप दुःख बतलाया है; जो कर्म फल देनेके लिये प्रस्तुत नहीं हुए हैं उनका फल नहीं बतलाया। यदि तुम यह मानते हो; कि पूर्वकृत सभी पाप कर्म; फल देनेके लिये प्रवृत्त हो चुके हैं; तो फिर नित्यकर्मोंके अनुष्ठानका परिश्रमरूप दुःख ही उनका फल है; यह विशेषण देना अयुक्त ठहरता है। और नित्यकर्मविधायक शास्त्रको भी व्यर्थ माननेका प्रसङ्ग आ जाता है। क्योंकि फल देनेके लिये अङ्कुरित हुए पापोंका तो उपभोगसे ही क्षय हो जायगा ( उनके लिये नित्यकर्मोंकी क्या आवश्यकता है )। इसके सिवा ( वास्तवमें ) वेदविहित नित्यकर्मोंसे होनेवाला परिश्रमरूप दुःख यदि कर्मका फल हो तो वह उन ( विहित नित्यकर्मों ) का ही फल होना चाहिये क्योंकि वह व्यायाम आदिकी भाँति; उनके ही अनुष्ठानसे होता हुआ दिखलायी देता है; अतः यह कल्पना करना कि वह किसी अन्य कर्मका फल है युक्तियुक्त नहीं है। नित्यकर्मोंका विधान जीवनादिके लिये किया गया है इसलिये भी नित्यकर्मोंको प्रायश्चित्तकी भाँति पूर्वकृत पापोंका फल मानना युक्तियुक्त नहीं है। जिस पापकर्मके लिये जो प्रायश्चित विहित है; वह उस पापका फल नहीं है। तथापि यदि ऐसा मानें; कि प्रायश्चित्तरूप दुःख ( जिसके लिये प्रायश्चित्त किया जाय ) उस पापरूप निमित्तका ही फल होता है; तो जीवनादिके लिये किये जानेवाले नित्यकर्मोंका परिश्रमरूप दुःख भी; जीवन आदि हेतुओंका ही फल सिद्ध होगा क्योंकि नित्य और प्रायश्चित्त ये दोनों ही किसीनकिसी निमित्तसे किये जानेवाले हैं; इनमें कोई भेद नहीं है। इसके सिवा दूसरा दोष यह भी है कि नित्यकर्मके परिश्रमकी और काम्यअग्निहोत्रादि कर्मके परिश्रमकी समानता होनेके कारण; नित्यकर्मका परिश्रम ही पूर्वकृत पापका फल है; काम्यकर्मानुष्ठानका परिश्रमरूप दुःख उसका फल नहीं है; ऐसा माननेके लिये कोई विशेष कारण नहीं है; अतः वह काम्यकर्मका परिश्रमरूप दुःख भी; पूर्वकृत पापका ही फल माना जायगा।
+प्रेत्य कर्म-फलम् अनुभूय ततः शेषेण विशिष्ट-जात्य्-आदि-भाजो जन्म प्रतिपद्य्-अन्त इत्य् एतद् आदि-पदार्थः। यत् तु नित्यानुष्ठानायास-दुःख-भोगस्य तत्-फल-भोगत्वम् इति तद् इदानीम् अनुभवति -- **ये त्विति।** नित्यान्य् अनुष्ठीयमाना-न्यायास-पर्यन्तानीति शेषः। तथापि नित्यानां काम्यानाम् इव स्वरूपातिरिक्तं फलम् आशङ्क्य विध्युद्देशे तद् अश्रवणान्मैवमित्याह -- **नत्विति।** विध्युद्देशे फलाश्रुतौ तत्-कामनाया निमित्तस्याभावान्न नित्यानि विधीयेरन्-नित्याशङ्क्याह -- **जीवनादीति।** न नित्यानां विध्य-सिद्धिर् इति शेषः। अनुभाषितं दूषयति -- **नेत्यादिना।** तद् एव विवृण्वन्निषेध्यम् अनूद्य नञर्थम् आह -- **यद् उक्तम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नित्यगर्मङ्गळ् तुक्करूबमाय् इरुप्पदाल् मुऩ्बु सॆय्द पाब कर्मङ्गळिऩ् पलऩे आगुम्। अदैत् तविर वेऱाऩ पलऩ् उण्डु ऎऩ्ऱु सुरुदियिल् केट्कप्पडाददालुम् जीवित्तिरुप्पदऱ्का कवे विदिक्कप्पट्टुळ्ळदु ऎऩ्ऱु ऎवर्गळ् कूऱुगिऱार्गळो अन्द कॊळ्गै सरियाऩदु अल्ल। एऩॆऩिल् कर्मबलत्तैत् तरक्कूडिय कर्मङ्गळ् सॆयल्बड तुवङ्गविल्लै। आगैयाल् पलऩ् एऱ्पडादु। अव्वाऱे नित्यगर्मा अऩुष्ट्टिप्पदिल् एऱ्पडुम् सिरममुम् वेऱु कर्मत्तिऩ् पलऩेयागुम्।
+
+मुऩ् जऩ्मङ्गळिल् सॆय्द पाबगर्मङ्गळिऩ् पलऩाल् ताऩ् नित्यगर्माऩुष्ट्टाऩत्ताल् एऱ्पडुम् सिरममागिय तुक्कत्तै अऩुबविक्किऩ्ऱाऩ् ऎऩ्ऱु नी कूऱिऩायागिल् अदु सरियल्ल। अव्वाऱे मरणगालत्तिल् पलऩैक् कॊडुक्कक्कूडिय कर्मत्तिऩ् मुऩैये किळम्बाद कर्मत्तिऩाल् वेऱु कर्मत्तिऩाल् आरम्बिक् कप्पडुम् जऩ्मत्तिल् अऩुबविप्पदु ऎऩ्बदु पॊरुन्दादु।
 
 </details>
 
@@ -612,13 +881,13 @@ As for those who say, 'The nityakarmas, being painful in themselves, must surely
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Besides, there is no ground for experiencing a particular conseence in the form of pain \[Pain involved in the performance of nityakarmas.\] The statement, that the pain one suffers from the effort involved in performing the nityakarmas is the result of sinful acts done in past lives, is false. Indeed, it does not stand to reason that the result of any action which did not become operative at the time of death to yield its fruit is experienced in a life produced by some other actions.
+Indeed, it does not stand to reason that the result of any action which did not become operative at the time of death to yield its fruit is experienced in a life produced by some other actions.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-ऐसा होनेसे नित्यकर्मोंका फल नहीं बतलाया गया है और उनके अनुष्ठानका विधान किया गया है; उस विधानकी अन्य प्रकारसे उपपत्ति न होनेके कारण; नित्यकर्मोंके अनुष्ठानसे होनेवाला दुःख; पूर्वकृत पापोंका ही फल है; इस प्रकारकी जो अर्थापत्तिकी कल्पना की गयी थी; उसका खण्डन हो गया। इस तरह प्रकारान्तरसे नित्यकर्मोंके विधानकी अनुपपत्ति होनेसे और नित्यकर्मोंका अनुष्ठानसम्बन्धी परिश्रमरूप दुःखके सिवा दूसरा फल होता है; ऐसा अनुमान होनेसे भी ( यह पक्ष खण्डित हो जाता है )।
+अप्रवृत्तानाम् इत्यादिहेतुं प्रपञ्चयति -- **नहीति।**
 
 </details>
 
@@ -636,13 +905,27 @@ Besides, there is no ground for experiencing a particular conseence in the form 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Otherwise, there will be no reason why the fruit of some action that is to lead to hell should not be experienced in a life that is produced by such actions as Agnihotra etc. and is meant for enjoying the result in the form of heaven! Besides, that (pain arising from the effort in performing nityakarmas) cannot be the same as the conseence in the form of the particular suffering arising from sin.
+Otherwise, there will be no reason why the fruit of some action that is to lead to hell should not be experienced in a life that is produced by such actions as Agnihotra etc. and is meant for enjoying the result in the form of heaven!
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसके सिवा ऐसा माननेमें विरोध होनेके कारण भी ( यह पक्ष कट जाता है )।
+यदि ऐसा न हो तो स्वर्गरूप फलका भोग करनेके लिये अग्निहोत्रादि कर्मोंसे उत्पन्न हुए जन्ममें; नरकके कारणभूत कर्मोंका फल भोगा जाना भी; युक्तिविरुद्ध नहीं होगा। इसके सिवा यह ( नित्यकर्मके अनुष्ठानमें होनेवाला परिश्रमरूप दुःख ) पापोंकी फलरूप दुःखविशेष सिद्ध न हो सकनेके कारण भी तुम्हारा कहना ठीक नहीं है क्योंकि भिन्नभिन्न प्रकारके दुःखसाधनरूप फल देनेवाले; अनेक ( सञ्चित) पापोंके होनेकी सम्भावना होते हुए भी; नित्यकर्म अनुष्ठानके परिश्रममात्रको ही उन सबका फल मान लेनेपर; शीतोष्णादि द्वन्द्वोंकी अथवा रोगादिकी पीड़ासे होनेवाले दुःखोंको पापोंका फल नहीं माना जा सकेगा तथा यह हो भी कैसे सकता है कि नित्यकर्मके अनुष्ठानका परिश्रम ही पूर्वकृत पापोंका फल है; सिरपर पत्थर आदि ढोनेका दुःख उसका फल नहीं इसके सिवा; नित्यकर्मोंके अनुष्ठानसे होनेवाला परिश्रमरूप दुःख पूर्वकृत पापोंका फल है; यह कहना प्रकरणविरुद्ध भी है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मान्तरारब्धे ऽपि देहे दुरित-फलं नित्यानुष्ठानायास-दुःखं भुज्यतां कानुपपत्तिर् इत्याशङ्क्याह -- **अन्यथेति।** यद् उक्तं दुःख-फल-विशेषानुपपत्तिश् च स्याद् इति तद् उपपादयति -- **तस्येति।** संभावितानि तावद् अनन्तानि संचितानि दुरितानि तानि च नानादुःख-फलानि यदि तानि नित्यानुष्ठानायास-रूपं दुःखं तन्-मात्र-फलानि कल्प्येरंस्तदा तेष्वेवं कल्प्य-मानेषु सत्सु नित्यस्यानुष्ठितस्यायासमासादयतो यो दुरित-कृतो दुःख-विशेषो न तत्फलं दुरित-फलानां दुःखानां बहुत्वाद् अतो नित्यं कर्म यथाविशेषं तं दुरित-कृत-दुःख-विशेषफलकमित्यक्तमित्यर्थः। किञ्च नित्यानुष्ठानायास-दुःख-मात्र-फलानि चेद्दुरितानि कल्प्यन्ते,तदा द्वन्द्व-शब्दितरागादि-बाधस्य रोगादि-बाधायाश् च दुरित-निमित्तत्वानुपपत्तेः सुकृत-कृतत्वस्य चासंभवाद् अनुपपत्तिर् एवोदीरित-बाधायाः स्याद् इत्याह -- **द्वन्द्वेति।** इतश् च नित्यानुष्ठानायास-दुःखम् एव दुरित-फलम् इत्ययुक्तमित्याह -- **नित्येति।** दुःखम् इति न शक्यते कल्पयितुम् इति पूर्वेण संबन्धः। यदि तद् एव तत् फलं न तर्हि शिरसा पाषाण-वहनादि-दुःखं दुरित-कृतं न च तत्-कारणं सुकृतं दुःखस्यातत्-कार्यत्वाद् अतस् तद् आकस्मिकं स्याद् इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱॆऩिल् स्वर्क्क पल पोगत्तिऩ् पॊरुट्टु अक्ऩिहोत्रादि कर्मङ्गळाल् आरम्बिक्कप्पट्ट जऩ्मत्तिलेये नरगत्तैत् तोऱ्ऱुविक्कक्कूडिय कर्मबलऩै अऩुबवित्तल् पॊरुन्दामै आगादु (पॊरुन्दुम्)
+
+मेलुम् नित्तिय कर्मानुष्ट्टाऩत्तिऩाल् एऱ्पडुम् सिरम मागिय तुक्कम् पाबङ्गळिऩ् पल रूब तुक्कमाग आगाददाल् कूऱुवदु पॊरुन्दादु। एऩॆऩिल् मेलुम् अनेग तुक्क रूब पलऩ्गळै मात्तिरमे उण्डाक्कुम् अनेग विदमागक् कल्बिक् कप्पडुगिऩ्ऱ तुक्क पलऩैक् कॊडुक्कक्कूडिय सादऩङ्गळिल् त्वन्दुवङ्गळ्, वियादि मुदलियवैगळुक्कु कारणमाग कूऱ मुडियादु। अव्वाऱे नित्य कर्माऩुष्ट्टाऩत्तिऩाल् एऱ्पडुम् आयास तुक्कम् मुऩ् सॆय्द पाबगर्मङ्गळिऩ् पलऩ् इल्लै यॆऩ्ऱाल् तलैयिल् कल्लै सुमत्तल् अदऩ् पलऩागादा?
 
 </details>
 
@@ -655,15 +938,25 @@ Otherwise, there will be no reason why the fruit of some action that is to lead 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-Since there can be numerous kinds of sins with results productive of various kinds of sorrows, therefore, if it be imagined that their (sins') result will be merely in the form of pain arising from the effort in undertaking the nityakarmas, then it will certainly not be possible to suppose that they (the sins incurred in the past) are the causes of such obstacles as the pairs of opposites (heat and cold, etc.), disease etc., and that the result of sins incurred in the past will be only the pain arising from the exertion in performing nityakarmas, but not the sufferings like carrying stones on the head etc. Further, it is out of context to say this, that the pain resulting from the effort in performing nityakarmas is the result of sinful acts done in the past.
+पू₀ -- कैसे उ₀ -- जो पूर्वकृत पाप; फल देनेके लिये अङ्कुरित नहीं हुए हैं; उनका क्षय नहीं हो सकता ऐसा प्रकरण है; उसमें तुमने; फल देनेके लिये प्रस्तुत हुए पूर्वकृत पापोंका ही फल; नित्यकर्मोंके अनुष्ठानसे होनेवाला परिश्रमरूप दुःख बतलाया है; जो कर्म फल देनेके लिये प्रस्तुत नहीं हुए हैं उनका फल नहीं बतलाया।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-नित्यकर्मोंका अनुष्ठान करते हुए दूसरे कर्मोंका फल भोगा जाता है; ऐसा मान लेनेसे यह कहना होता है कि वह उपभोग ही नित्यकर्मका फल है।
+नित्यानुष्ठानायास-दुःखम् उपात्त-दुरितफलमित्य् एतद् अप्रकृतत्वाच्चायुक्तं वक्तुम् इत्याह -- **अप्रकृतं चेति।** तद् एव प्रपञ्चयितुं पृच्छति -- **कथम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अऩ्ऱियुम् नित्यगर्मङ्गळै अनुष्टिप्पदिलेयुळ्ळ सिरममुम्, तुक्कमुम् मुऩ्सॆय्द पाब कर्मत्तिऩ् पयऩ् ऎऩ्बदु पिरगरणत्तिऩ् करुत्तल्लाददाग इदु कूऱप्पडुगिऩ्ऱदु।
+
+ऎव्वाऱु?
+
+मुऩ् सॆय्द पाब कर्मत्तिऩ् पलऩ् कॊडुक्कत् तलैप्पडाद पॊऴुदु अन्द पलत्तिऱ्कु नासम् एऱ्पडादु ऎऩ्बदु पिरगरणत् तिऩ् करुत्तु। अन्द इडत्तिल् वॆळिप्पट्ट कर्मत्तिऩ् पलऩ् नित्य कर्माऩुष्ट्टाऩत्तिऩाल् उण्डागुम् आयास तुक्कम् ऎऩ्ऱु पग वाऩ् कूऱिऩार्। आऩाल् अदु वॆळिप्पडाद पाब कर्मत्तिऩ् पल ऩैक् कूऱविल्लै।
 
 </details>
 
@@ -675,15 +968,21 @@ Since there can be numerous kinds of sins with results productive of various kin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-Objection: How; Vedantin: What is under discussion is that the sin committed in the past, which has not begun to bear fruit, cannot be dissipated. In that context you say that pain resulting from the effort in undertaking nityakarmas is the result of action which has begun bearing fruit, not of that which has not yet commenced yielding fruit!
+यदि तुम यह मानते हो; कि पूर्वकृत सभी पाप कर्म; फल देनेके लिये प्रवृत्त हो चुके हैं; तो फिर नित्यकर्मोंके अनुष्ठानका परिश्रमरूप दुःख ही उनका फल है; यह विशेषण देना अयुक्त ठहरता है।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-और साथ ही यह भी प्रतिपादन करते जाते हो कि नित्यकर्मका फल नहीं है अतः यह कथन परस्पर विरुद्ध होता है। इसके अतिरिक्त ( तुम्हारे मतानुसार ) काम्यअग्निहोत्रादिका अनुष्ठान करते हुए तन्त्रसे नित्यअग्निहोत्रादि भी उन्हींके साथ अनुष्ठित हो जाते हैं।
+तत्रादौ प्रकृतम् आह -- **अप्रसूतेति।** तथापि कथम् अस्माकम् अप्रकृत-वादित्वं तत्राह -- **तत्रेति।** प्रसूत-फलत्वम् अप्रसूत-फलत्वम् इति प्राचीन–दुरित–गत-विशेषानुपगमाद् अविशेषेण सर्वस्यैव तस्य प्रसूत-फलत्वान्नित्यानुष्ठानायास-दुःख-फलत्व-संभवान्नाप्रकृत-वादितेति शङ्कते -- **अथेति।** पूर्वोपात्त-दुरितस्याविशेषेणारब्ध-फलत्वे विशेषणानर्थक्यम् इति परिहरति -- **तत इति।** दुरित-मात्रस्यारब्ध-फलत्वेनानारब्ध-फलस्य तस्योक्त-फल-विशेषवत्त्वानुपपत्तेर् इत्य् अर्थः। पूर्वोपात्त-दुरितम् आरब्ध-फलं चेद्भोगेनैव तत्-क्षय-संभवात् तन्-निवृत्त्य्-अर्थं नित्यं कर्म न विधातव्यम् इति दोषान्तरम् आह -- **नित्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् मुऩ्बु सॆय्द ऎल्ला पाबगर्मङ्गळ्, पलऩै कॊडुक्कत् तलैप्पट्टदु ऎऩ्ऱु नीङ्गळ् करुदिऩाल् नित्यगर्माऩुष्टाऩत्तिऩाल् एऱ्पडुम् आयास तुक्कमे पलम् ऎऩ्बदु पॊरुन्दादु। अव्वाऱे अऩुबवित्तुत्ताऩ् पलऩैक् कॊडुक् कत् तलैप्पट्ट पाबगर्मङ्गळिऩ् विऩै तीरुम् ऎऩ्ऱु नित्यगर् मङ्गळै विदिक्कुम् सास्तिरम् वीण् आगिविडुम्।
 
 </details>
 
@@ -699,13 +998,28 @@ Objection: How; Vedantin: What is under discussion is that the sin committed in 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-On the other hand, if you think that all sins committed in the past have begun yielding their results, then it is unreasonable to specify that the pain resulting from the exertion in performing the nitya-karmas is their only result.
+Besides, that (pain arising from the effort in performing nityakarmas) cannot be the same as the conseence in the form of the particular suffering arising from sin. Since there can be numerous kinds of sins with results productive of various kinds of sorrows, therefore, if it be imagined that their (sins') result will be merely in the form of pain arising from the effort in undertaking the nityakarmas, then it will certainly not be possible to suppose that they (the sins incurred in the past) are the causes of such obstacles as the pairs of opposites (heat and cold, etc.), disease etc., and that the result of sins incurred in the past will be only the pain arising from the exertion in performing nityakarmas, but not the sufferings like carrying stones on the head etc. Further, it is out of context to say this, that the pain resulting from the effort in performing nityakarmas is the result of sinful acts done in the past. Objection: How; Vedantin: What is under discussion is that the sin committed in the past, which has not begun to bear fruit, cannot be dissipated. In that context you say that pain resulting from the effort in undertaking nityakarmas is the result of action which has begun bearing fruit, not of that which has not yet commenced yielding fruit! On the other hand, if you think that all sins committed in the past have begun yielding their results, then it is unreasonable to specify that the pain resulting from the exertion in performing the nitya-karmas is their only result. And there arises the contingency of the injunction to perform nityakarmas becoming void, because the sinful deed which has begun bearing fruit can ligically be dissipated only be experiencing its result. Further, if pain be the result of nityakarmas enjoined by the Vedas, then it is seen to arise from the very effort in undertaking nityakarmas-as in the case of excercise etc. To imagine that it is the result of something else is illogical. \[The pain arising from bodily excercise is the result of the excercise itself, and not the result of any past sin! Similarly, the pain resulting from undertaking nityakarmas is the conseence of that performance itself, and need not be imagined to be the result of any past sin.\] And if the nityakarmas have been enjoined simply on the basis of a person's being alive, it is unreasonable that it should be the result of sins committed in the past, any more than expiation is. An expiation that has been enjoined following a particular sinful act is not the result of that sin! On the other hand, if the suffering arising from expiation be the reslut of that very sin which is its cause, then the pain from the effort in performing nityakarmas, though prescribed merely on the fact of one's being alive, may become the fruit of that very fact of one's being alive-which was itself the occasion (for enjoining the nityakarmas)-, because both the nityakarmas and expiatory duties are indistinguishable so far as their being occasioned by something is concerned. Moreover, there is the other fact: There can be no such distinction that only the pain resulting from the performance of nityakarmas is the result of past sinful deeds, but not so the pain from performing kamya-karmas (rites and duties undertaken for desired results), because the pain in performing Agnihotra-sacrifice etc. is the same when it is performed as a nityakarma or as a kamya-karma. Thus the latter also may be the result of past sinful acts. This being the case, it is untenable to assume on the ground of circumstantial inference that, since no result is enjoined in the Vedas for nityakarmas and since its prescription cannot be justified on any other ground, therefore pain from the effort in performing nityakarmas is the result of sinful past deeds. Thus, the (Vedic) injunction being unjustifiable otherwise, it can be inferred that nityakarmas have got some result other than the pain arising from the effort in undertaking them.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अतः उस परिश्रमरूप दुःखभोगसे ही काम्यअग्निहोत्रादिका फल भी क्षीण हो जायगा क्योंकि वह उसके अधीन है। यदि ऐसा मानें कि काम्यअग्निहोत्रादिका स्वर्गादि प्राप्तिरूप दूसरा ही फल होता है तो उनके अनुष्ठानमें होनेवाले परिश्रमरूप दुःखको भी नित्यकर्मके परिश्रमसे भिन्न मानना आवश्यक होगा।
+और नित्यकर्मविधायक शास्त्रको भी व्यर्थ माननेका प्रसङ्ग आ जाता है। क्योंकि फल देनेके लिये अङ्कुरित हुए पापोंका तो उपभोगसे ही क्षय हो जायगा ( उनके लिये नित्यकर्मोंकी क्या आवश्यकता है )। इसके सिवा ( वास्तवमें ) वेदविहित नित्यकर्मोंसे होनेवाला परिश्रमरूप दुःख यदि कर्मका फल हो तो वह उन ( विहित नित्यकर्मों ) का ही फल होना चाहिये क्योंकि वह व्यायाम आदिकी भाँति; उनके ही अनुष्ठानसे होता हुआ दिखलायी देता है; अतः यह कल्पना करना कि वह किसी अन्य कर्मका फल है युक्तियुक्त नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इतश् च नित्यानुष्ठानायास-दुःखं नोपात्त-दुरितफलमित्याह -- **किञ्चेति।** तद् एव स्फोरयति -- **श्रुतस्येति।  
+  
+यथा व्यायामगमनादि-कृतं दुःखं नान्यस्य दुरितस्येष्यते तत्-फलत्व-संभवात् तथा नित्यस्यापि श्रुत्य्-उक्तस्यानुष्ठितस्यायास-पर्यन्तस्य फलान्तरानुपगमाद् अनुष्ठानायास-दुःखम् एव चेत् फलं तर्हि तस्माद् एव तद् दर्शनात् तस्य न दुरित-फलत्वं कल्प्यं नित्य-फलत्व-संभवादित्यर्थः।  
+दुःख-फलत्वे नित्यानाम् अननुष्ठानम् एव श्रेयः स्याद् इत्याशङ्क्याह --** जीवनाद् इति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् वेदत्तिल् विदिक्कप्पट्ट नित्यगर्मत्तै अऩुष्ट् टाऩम् सॆय्वदाल् उण्डागुम् आयास तुक्कमे तेह पयिऱ्सि सॆय्युम् पॊऴुदु उण्डागुम् सिरमम् पोल् कर्मत्तिऩ् पलऩ् ऎऩ्ऱाल् अदै वेऱु कर्मत्तिऩ् पलऩ् ऎऩ्ऱु कॊळ्ळक्कूडादु।
 
 </details>
 
@@ -717,15 +1031,21 @@ On the other hand, if you think that all sins committed in the past have begun y
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-And there arises the contingency of the injunction to perform nityakarmas becoming void, because the sinful deed which has begun bearing fruit can ligically be dissipated only be experiencing its result. Further, if pain be the result of nityakarmas enjoined by the Vedas, then it is seen to arise from the very effort in undertaking nityakarmas-as in the case of excercise etc. To imagine that it is the result of something else is illogical. \[The pain arising from bodily excercise is the result of the excercise itself, and not the result of any past sin! Similarly, the pain resulting from undertaking nityakarmas is the conseence of that performance itself, and need not be imagined to be the result of any past sin.\] And if the nityakarmas have been enjoined simply on the basis of a person's being alive, it is unreasonable that it should be the result of sins committed in the past, any more than expiation is.
+नित्यकर्मोंका विधान जीवनादिके लिये किया गया है इसलिये भी नित्यकर्मोंको प्रायश्चित्तकी भाँति पूर्वकृत पापोंका फल मानना युक्तियुक्त नहीं है। जिस पापकर्मके लिये जो प्रायश्चित विहित है; वह उस पापका फल नहीं है।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-परंतु प्रत्यक्ष प्रमाणसे विरुद्ध होनेके कारण यह नहीं हो सकता।
+**नित्यानां दुरित-फलत्वानुपपत्तौ हेत्वन्तरम् आह --** प्रायश्चित्तवदिति। **दृष्टान्तं प्रपञ्चयति --** यस्मिन्निति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+जीवित्तल् मुदलियवऱ्ऱिऱ्काग विदिक्कप्पट्ट नित्यगर्मङ्गळ् पिरायच्चित्त कर्मङ्गळैप् पोल् मुऩ्बु सॆय्द पाबगर्मङ्गळिऩ् पलऩाग एऱ्ऱुक्कॊळ्ळ मुडियादु। ऎप्पॊऴुदु पाब कर्मङ्गळुक्कु पिरायच्चित्त कर्मम् विदिक्कप्पट्टदो अप्पॊऴुदु अदु पाबत्तिऩ् पलऩागादु। आगैयाल् अन्द पाब कर्मत्तिऩ् कारणत्तिऱ्कुत्ताऩ् पिरायच्चित्त कर्मत्तै अऩुष्ट्टिप्पदिऩाल् एऱ्पडुम् आयास तुक्कम् पलऩ् ऎऩिल् जीवित्तल् मुदलियवऱ्ऱिऩ् कारणत्तिऱ्कुम् नित्यगर्माऩुष्ट्टाऩत्ताल् एऱ्पडुम् आयास तुक्कम् पलऩागुम्। आगैयाल् नित्य कर्ममुम्, पिरायच् चित्तगर्म मुम् ऒरे वगैदाऩ्।
 
 </details>
 
@@ -738,15 +1058,16 @@ And there arises the contingency of the injunction to perform nityakarmas becomi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-An expiation that has been enjoined following a particular sinful act is not the result of that sin!
+तथापि यदि ऐसा मानें; कि प्रायश्चित्तरूप दुःख ( जिसके लिये प्रायश्चित्त किया जाय ) उस पापरूप निमित्तका ही फल होता है; तो जीवनादिके लिये किये जानेवाले नित्यकर्मोंका परिश्रमरूप दुःख भी; जीवन आदि हेतुओंका ही फल सिद्ध होगा क्योंकि नित्य और प्रायश्चित्त ये दोनों ही किसीनकिसी निमित्तसे किये जानेवाले हैं; इनमें कोई भेद नहीं है।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-क्योंकि काम्यकर्मोंके अनुष्ठानसे होनेवाले परिश्रमरूप दुःखसे; केवल नित्यकर्मअनुष्ठानमें होनेवाले परिश्रमरूप दुःखका भेद नहीं है। इसके सिवा दूसरी बात यह भी है कि जो कर्म न विहित हो और न प्रतिषिद्ध हो; वही तत्काल फल देनेवाला होता है; शास्त्रविहित या प्रतिषिद्ध कर्म तत्काल फल देनेवाला नहीं होता।
+**तथा जीवनादि-निमित्ते विहितानां नित्यानां दुरित-फलत्वासिद्धिर् इति शेषः।  
+सत्यं प्रायश्चित्तं न निमित्तस्य पापस्य फलं किंतु तद् अनुष्ठानायास-दुःखं तस्य पापस्य फलम् इति शङ्कते --** अथेति। **प्रायश्चित्तानुष्ठानायास-दुःखस्य निमित्त-भूतपाप-फलत्वे जीवनादि-निमित्तमित्याद्य्-अनुष्ठानायास-दुःखम् अपि जीवनादेर् एव फलं स्यान्नोपात्त-दुरितस्येति परिहरति --** जीवनाद् इति। **प्रायश्चित्तदुःखस्य तन्-निमित्त-पाप-फलत्ववज्जीवनादि-निमित्त-कर्मकृतम् अपि दुःखं जीवनादिफलमित्यत्र हेतुम् आह --** नित्येति।
 
 </details>
 
@@ -759,15 +1080,24 @@ An expiation that has been enjoined following a particular sinful act is not the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-On the other hand, if the suffering arising from expiation be the reslut of that very sin which is its cause, then the pain from the effort in performing nityakarmas, though prescribed merely on the fact of one's being alive, may become the fruit of that very fact of one's being alive-which was itself the occasion (for enjoining the nityakarmas)-, because both the nityakarmas and expiatory duties are indistinguishable so far as their being occasioned by something is concerned. Moreover, there is the other fact: There can be no such distinction that only the pain resulting from the performance of nityakarmas is the result of past sinful deeds, but not so the pain from performing kamya-karmas (rites and duties undertaken for desired results), because the pain in performing Agnihotra-sacrifice etc. is the same when it is performed as a nityakarma or as a kamya-karma.
+इसके सिवा दूसरा दोष यह भी है कि नित्यकर्मके परिश्रमकी और काम्यअग्निहोत्रादि कर्मके परिश्रमकी समानता होनेके कारण; नित्यकर्मका परिश्रम ही पूर्वकृत पापका फल है; काम्यकर्मानुष्ठानका परिश्रमरूप दुःख उसका फल नहीं है; ऐसा माननेके लिये कोई विशेष कारण नहीं है; अतः वह काम्यकर्मका परिश्रमरूप दुःख भी; पूर्वकृत पापका ही फल माना जायगा।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-यदि ऐसा होता तो स्वर्ग आदि लोकोंका प्रतिपादन करनेमें और अदृष्ट फलोंके बतलानेमें शास्त्रकी प्रवृत्ति नहीं होती।
+**इतश् च नित्यानुष्ठानायास-दुःखम् एवोपात्त-दुरितफलमित्याशङ्क्य वक्तुम् इत्याह --** किञ्चेति। **काम्यानुष्ठानायास-दुःखम् अपि दुरितफलमित्य् उपगमात् प्रसङ्गस्येष्टत्वमाशङ्क्याह --** तथाचेति। **विहितानि तावन्नित्यानि न च तेषु फलं श्रुतं न च विना फलं विधिस् तेन दुरितनिबर्हणार्थानि नित्यानीत्य् अर्थापत्त्या कल्प्यते न च सा युक्ता काम्यानुष्ठानाद् अपि दुरित-निवृत्ति-संभवादित्यर्थः।  
+किञ्च नित्यान्य् अनुष्ठानायास-दुःखातिरिक्त-फलानि विहितत्वात् काम्यवद् इत्य् अनुमानान्न तेषां दुरित-निवृत्त्य्-अर्थतेत्याह --** एवम् इति। **काम्यादि-कर्म दृष्टान्तयितुम् एवम् इत्य् उक्तम्।  
+स्वोक्ति-व्याघाताच् च नित्यानुष्ठानाद् दुरित-फलभोगोक्तिर-युक्तेत्याह --** विरोधाच् चेति। **तद् एव प्रपञ्चयति --** विरुद्धं चेति। **इदं-शब्दार्थम् एव विशदयति --** नित्येति। **अन्यस्य कर्मणो दुरितस्येति यावत्।** स एवेति। **यद् अनन्तरं यद् भवति तत् तस्य कार्यम् इति नियमादित्यर्थः।  
+इतश् च नित्यानुष्ठाने दुरित-फल-भोगो न सिध्यतीत्याह --** किञ्चेति। **काम्यानुष्ठानस्य नित्यानुष्ठानस्य च यौगपद्यान्नित्यानुष्ठानायास-दुःखेन दुरित-फल-भोगवत् काम्य-फलस्यापि मुक्तत्व-संभवाद् इति हेतुम् आह --** तत्-तन्त्रत्वाद् इति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् वेऱु ऒरु तोषम् उळ्ळदु। अदु ऎऩ्ऩवॆऩिल् नित्यगर्मावै अऩुष्ट्टिप्पदाल् उण्डागुम् तुक्कमुम्, कामियगर्मङ्गळागिय अक्ऩि होत्तिरादिगळ् सॆय्युम्बॊऴुदु एऱ्पडुम् सिरममुम् ऒऩ्ऱेयागुम्। आदलाल् नित्यगर्माविऩाल् उण्डागुम् सिरमम् मुऩ्बु सॆय्द पाब कर्मत्तिऩ् पलऩ् ऎऩ्ऱुम्, कामिय कर्म अऩुष्ट्टाऩत्तिऩाल् एऱ्पडुम् सिरममागिय तुक्कम् अदऩ् पलऩागादु ऎऩ्ऱु इव्वाऱु एऱ्ऱुक्कॊळ्वदऱ्कु विसेष कारणम् ऒऩ्ऱुमिल्लै। आगैयाल् कामिय कर्मङ्गळै अऩुष्ट्टित्ताल् उण्डागुम् आयास तुक्कमुम् मुऩ्बु सॆय्द पाबगर्मत्तिऩ् पलऩे आगुम् ऎऩ्ऱु आगिविडुम्।
 
 </details>
 
@@ -778,21 +1108,17 @@ On the other hand, if the suffering arising from expiation be the reslut of that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Thus the latter also may be the result of past sinful acts.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-कर्मत्वमें किसी प्रकारका भेद न होनेपर तथा अंग और इतिकर्तव्यता आदिकी कोई विशेषता न होनेपर भी; केवल नित्यअग्निहोत्रादिका फल तो अनुष्ठानजनित परिश्रमरूप दुःखके उपभोगसे क्षय हो जाता है और फलेच्छुकतामात्रकी अधिकतासे काम्यअग्निहोत्रादिका स्वर्गादि महाफल होता है; ऐसी कल्पना नहीं की जा सकती। सुतरां नित्यकर्मोंका अदृष्ट फल नहीं होता यह बात कभी भी सिद्ध नहीं हो सकती। इसलिये यह सिद्ध हुआ कि अविद्यापूर्वक होनेवाले सभी शुभाशुभ कर्मोंका; अशेषतः नाश करनेवाला हेतु; विद्या ( ज्ञान ) ही है; नित्यकर्मका अनुष्ठान नहीं।
+ऐसा होनेसे नित्यकर्मोंका फल नहीं बतलाया गया है और उनके अनुष्ठानका विधान किया गया है; उस विधानकी अन्य प्रकारसे उपपत्ति न होनेके कारण; नित्यकर्मोंके अनुष्ठानसे होनेवाला दुःख; पूर्वकृत पापोंका ही फल है; इस प्रकारकी जो अर्थापत्तिकी कल्पना की गयी थी; उसका खण्डन हो गया। इस तरह प्रकारान्तरसे नित्यकर्मोंके विधानकी अनुपपत्ति होनेसे और नित्यकर्मोंका अनुष्ठानसम्बन्धी परिश्रमरूप दुःखके सिवा दूसरा फल होता है; ऐसा अनुमान होनेसे भी ( यह पक्ष खण्डित हो जाता है )।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-ज्ञाननिष्ठेन मुमुक्षुणा धर्माधर्मयोस्त्याज्यत्वे श्रुतिस्मृती उदाहरति -- **नाविरत इति।**
+अव्वाऱु इरुक्कैयिल् वेदत्तिल् नित्यगर्माक्कळुक्कु पलऩ् कूऱामैयाल् अवऱ्ऱैविदित्तल् ऎऩ्बदु पॊरुन्दाददाय् इरुप्पदाल् नित्य अऩुष्ट्टाऩ आयास तुक्कम् मुऩ्बु सॆय्द पाबत्तिऩ् पलऩे ऎऩ्ऱअर्त्ता पत्ति पिरमाणम् पॊरुन्दादु।
+
+इव्वाऱाग नित्य कर्मविदियाऩदु पॊरुन्दाददाल् नित्यगर् मङ्गळै अऩुष्ट्टित्तलाल् उण्डागुम् आयास तुक्कङ्गळैक् काट्टिलुम् वेऱु पयऩ् इरुक्किऱदु ऎऩ्ऱु अऩुमाऩिक्क वेण्डिवरुम्।
 
 </details>
 
@@ -807,13 +1133,19 @@ Thus the latter also may be the result of past sinful acts.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This being the case, it is untenable to assume on the ground of circumstantial inference that, since no result is enjoined in the Vedas for nityakarmas and since its prescription cannot be justified on any other ground, therefore pain from the effort in performing nityakarmas is the result of sinful past deeds. Thus, the (Vedic) injunction being unjustifiable otherwise, it can be inferred that nityakarmas have got some result other than the pain arising from the effort in undertaking them.
+It also involves this contradiction: It is contradictory to say that through the performance of nityakarma a result of some other action is experienced. And when this is admitted, it is again a contradiction to say that that very experience is the result of the nityakarma, and yet that niyakarma has no result!
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-क्योंकि सभी कर्म अविद्या और कामनामूलक हैं।
+इसके सिवा ऐसा माननेमें विरोध होनेके कारण भी ( यह पक्ष कट जाता है )। नित्यकर्मोंका अनुष्ठान करते हुए दूसरे कर्मोंका फल भोगा जाता है; ऐसा मान लेनेसे यह कहना होता है कि वह उपभोग ही नित्यकर्मका फल है। और साथ ही यह भी प्रतिपादन करते जाते हो कि नित्यकर्मका फल नहीं है अतः यह कथन परस्पर विरुद्ध होता है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदु विरोदमाय् इरुप्पदाल् नित्य कर्मावै अऩुष्ट्टित्त लाल् वेऱु कर्माविऩ् पलऩै अऩुबविक्किऱाऩ् ऎऩ्ऱु कूऱुदल् पॊरुत्तमागादु। एऩॆऩिल् अव्वाऱु ऎडुत्तुक्कॊण्डाल् अन्द अऩुबविक्कप्पट्ट पलऩुम् नित्य कर्माविऩ् पलऩागुम् ऎऩ्बदुम् नित्यगर्माविऱ्कु पलऩिल्लै ऎऩ्ऱु कूऱुवदुम् विरोदमागुम्।
 
 </details>
 
@@ -828,13 +1160,19 @@ This being the case, it is untenable to assume on the ground of circumstantial i
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It also involves this contradiction: It is contradictory to say that through the performance of nityakarma a result of some other action is experienced. And when this is admitted, it is again a contradiction to say that that very experience is the result of the nityakarma, and yet that niyakarma has no result!
+Moreover, when Agnihotra and other sacrifices are performed for desirable results (Kamya-Agnihotra), then the Agnihotra etc. which are performed as nityakarma (Nitya-Agnihotra) become accomplished simultaneously (on a account of its being a part ofthe former). Hence, since the Kamya-Agnihotra (as an act) is dependent on and not different from the Nitya-Agnihotra, therefore the result of the Agnihotra and other sacrifices performed with a desire for results will get exhausted through the suffering involved in the exertion in undertaking it (the Nitya-Agnihotra). On the other hand, if the result of Kamya-Agnihotra etc. be different, viz heaven etc., then even the suffering arising from the exertion in performing them ought to be necessarily different (from the suffering involved in the Nitya-Agnihotra). And that is not the fact, because it contradicts what is directly perceived; for the pain resulting from the effort in performing only the Nitya-(-Agnihotra) does not differ from the pain resulting from the exertion in undertaking the Kamya (-Agnihotra).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसा ही हमने सिद्ध किया है; कि अज्ञानीका विषय कर्म है और ज्ञानीका विषय सर्वकर्मसंन्यासपूर्वक ज्ञाननिष्ठा है।
+इसके अतिरिक्त ( तुम्हारे मतानुसार ) काम्यअग्निहोत्रादिका अनुष्ठान करते हुए तन्त्रसे नित्यअग्निहोत्रादि भी उन्हींके साथ अनुष्ठित हो जाते हैं। अतः उस परिश्रमरूप दुःखभोगसे ही काम्यअग्निहोत्रादिका फल भी क्षीण हो जायगा क्योंकि वह उसके अधीन है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् कामिय अक्किऩिहोत्तिरम् मुदलियवैगळ् अऩुष्ट्टिक्कुम्बॊऴुदु नित्य अक्ऩि होत्तिरादिगळुम् ऒरे मुऱैयिलेये अऩुष्ट्टिक्कप्पडुगिऩ्ऱऩ। आगैयाल् अन्द आयास तुक्कत्तै अऩुबविप्पदालेये काम्य अक्ऩि होत्तिरादिगळिऩ् पलऩुम् नासमागिविडुम्। एऩॆऩिल् पलऩ् अदऩुडैय अदीऩमाय् इरुप्पदाल् आगुम्।
 
 </details>
 
@@ -846,9 +1184,21 @@ It also involves this contradiction: It is contradictory to say that through the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-Moreover, when Agnihotra and other sacrifices are performed for desirable results (Kamya-Agnihotra), then the Agnihotra etc. which are performed as nityakarma (Nitya-Agnihotra) become accomplished simultaneously (on a account of its being a part ofthe former).
+यदि ऐसा मानें कि काम्यअग्निहोत्रादिका स्वर्गादि प्राप्तिरूप दूसरा ही फल होता है तो उनके अनुष्ठानमें होनेवाले परिश्रमरूप दुःखको भी नित्यकर्मके परिश्रमसे भिन्न मानना आवश्यक होगा। परंतु प्रत्यक्ष प्रमाणसे विरुद्ध होनेके कारण यह नहीं हो सकता। क्योंकि काम्यकर्मोंके अनुष्ठानसे होनेवाले परिश्रमरूप दुःखसे; केवल नित्यकर्मअनुष्ठानमें होनेवाले परिश्रमरूप दुःखका भेद नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**नित्य-काम्यानुष्ठानयोर्यौगपद्ये ऽपि नित्यानुष्ठानायास-दुःखाद् अन्यद् एव काम्यानुष्ठान-फलं श्रुतत्वाद् इति शङ्कते --** अथेति। **काम्यानुष्ठान-फलं नित्यानुष्ठानायास-दुःखाद् भिन्नं चेत् तर्हि काम्यानुष्ठानायास-दुःखं नित्यानुष्ठानायास-दुःखं च मिथो भिन्नं स्याद् इत्याह --** तद् अनुष्ठानेति। **प्रसङ्गस्येष्टत्वम् आशङ्क्य निराचष्टे --** न चेति। **दृष्ट-विरोधम् एव स्पष्टयति --** नहीति। **आत्माज्ञानवद्-अग्निहोत्रादीनां मोक्षे साक्षाद्-अन्वयो नेत्य्-अत्रान्यद् अपि कारणमस्तीत्याह --** किञ्चान्यदिति। **तद् एव कारणं विवृणोति --** अविहितम् इति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु करुदिऩाल् कामिय अक्ऩिहोत्तिरम् मुदलियवऱ् ऱिऩ् पलऩागिय सुवर्क्कम् मुदलियवैगळ् वेऱु अदै अऩुष्ट्टिप्पदिल् उळ्ळ आयास तुक्कबलऩ् वेऱु ऎऩ्ऱु आगि विडुम्। इदिल् विरोदम् काणप्पडुवदाल्, अव्वाऱु अल्ल। कामिय कर्माक्कळ् अऩुष्ट्टिक्कप्पडुम् आयास तुक्कत्तैक् काट्टिलुम् केवल नित्यगर्मावै अऩुष्ट्टित्तलाल् एऱ्पडुम् आयास तुक्कम् वेऱु अल्ल।
 
 </details>
 
@@ -862,7 +1212,26 @@ Moreover, when Agnihotra and other sacrifices are performed for desirable result
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence, since the Kamya-Agnihotra (as an act) is dependent on and not different from the Nitya-Agnihotra, therefore the result of the Agnihotra and other sacrifices performed with a desire for results will get exhausted through the suffering involved in the exertion in undertaking it (the Nitya-Agnihotra). On the other hand, if the result of Kamya-Agnihotra etc. be different, viz heaven etc., then even the suffering arising from the exertion in performing them ought to be necessarily different (from the suffering involved in the Nitya-Agnihotra).
+Besides, there is this other consideration: Actions which have not been enjoined or prohibited (by the scriptures) produce immediate results. But those enjoined or prohibited by the scriptures do not produce immediate results; were they to do so, then there would be no effort even with regard to heaven etc. and injunctions concerning unseen results.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसके सिवा दूसरी बात यह भी है कि जो कर्म न विहित हो और न प्रतिषिद्ध हो; वही तत्काल फल देनेवाला होता है; शास्त्रविहित या प्रतिषिद्ध कर्म तत्काल फल देनेवाला नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**यत्कर्म मर्दन-भोजनादि तन् न शास्त्रेण विहितं निषिद्धं वा तद् अनन्तर-फलं तथानुभवादित्यर्थः।  
+शास्त्रीयं कर्म तु नानन्तर् अफलम् आनन्तर्यस्याचोदितत्वाद् अतो ज्ञाने दृष्ट-फले नादृष्ट-फलं कर्म सहकारि भवति; नापि स्वयम् एव दृष्ट-फले मोक्षे कर्म प्रवृत्ति-क्षमम् इति विवक्षित्वाह --** नत्विति। **शास्त्रीयस्याग्निहोत्रादेर् अपि फलानन्तर्ये स्वर्गादीनाम् अनन्तरम् अनुपलब्धिर् विरुद्ध्येत ततस्तेष्वदृष्टे ऽपि तथा-विध-फलापेक्षया प्रवृत्तिर् अग्निहोत्रादिषु न स्याद् इत्याह --** तद् एति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् विदिक्कप्पट्ट, विलक्कप्पट्ट कर्मङ्गळैक् काट्टि लुम् वेऱु कर्मा अदै अऩुष्ट्टिक्कुम् समयत्तिलेये पलऩैक् कॊडुप्पदाय् इरुक्किऱदु। सास्तिरत्तिल् विदिक्कप्पट्ट, विलक्कप्पट्ट कर्ममो अन्द समयत्तिलेये पलऩैक् कॊडुप् पदाय् इल्लै। अव्वाऱु कॊडुप्पदाय् इरुन्दाल् अदिरुष्ट्ट पलऩ्गळागिय स्वर्क्कम् मुदलिय पलऩ्गळैक् कुऱित्तु ऒरुव रुम् मुयऱ्सि सॆय्यमाट्टार्गळ्।
 
 </details>
 
@@ -881,7 +1250,29 @@ Hence, since the Kamya-Agnihotra (as an act) is dependent on and not different f
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And that is not the fact, because it contradicts what is directly perceived; for the pain resulting from the effort in performing only the Nitya-(-Agnihotra) does not differ from the pain resulting from the exertion in undertaking the Kamya (-Agnihotra). Besides, there is this other consideration: Actions which have not been enjoined or prohibited (by the scriptures) produce immediate results. But those enjoined or prohibited by the scriptures do not produce immediate results; were they to do so, then there would be no effort even with regard to heaven etc. and injunctions concerning unseen results.
+And it cannot be imagined that only the fruit of (Nitya-) Agnihotra etc. gets exhausted through the suffering arising from the effort in performing them, but the Kamya (-Agnihotra) has exalted results like heaven etc. merely as a conseence of the fact of desire for results, though as acts there is no essential difference between them (the Nitya and the Kamya) and there is no additional subsidiary part, processes of performance, etc. (in the kamya-Agnihotra). Therefore, it can never be established that nitya-karmas have no unseen results. And hence, enlightenment alone, not the performance of nityakarmas, is the cuase of the total dissipation of actions done through ignorance, be they good or bad. For, all actions have for their origin ignorance and desire.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यदि ऐसा होता तो स्वर्ग आदि लोकोंका प्रतिपादन करनेमें और अदृष्ट फलोंके बतलानेमें शास्त्रकी प्रवृत्ति नहीं होती। कर्मत्वमें किसी प्रकारका भेद न होनेपर तथा अंग और इतिकर्तव्यता आदिकी कोई विशेषता न होनेपर भी; केवल नित्यअग्निहोत्रादिका फल तो अनुष्ठानजनित परिश्रमरूप दुःखके उपभोगसे क्षय हो जाता है और फलेच्छुकतामात्रकी अधिकतासे काम्यअग्निहोत्रादिका स्वर्गादि महाफल होता है; ऐसी कल्पना नहीं की जा सकती। सुतरां नित्यकर्मोंका अदृष्ट फल नहीं होता यह बात कभी भी सिद्ध नहीं हो सकती। इसलिये यह सिद्ध हुआ कि अविद्यापूर्वक होनेवाले सभी शुभाशुभ कर्मोंका; अशेषतः नाश करनेवाला हेतु; विद्या ( ज्ञान ) ही है; नित्यकर्मका अनुष्ठान नहीं। क्योंकि सभी कर्म अविद्या और कामनामूलक हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**किञ्च नित्यानाम् अग्नि-होत्रादीनां नादृष्टं फलं तेषामेव काम्यानां तादृक् फलं न च हेतुं विनायं विभागो भावीत्याह --** अग्नि-होत्रादीनाम् इति। फल-कामित्वमात्रेणेति। **न स्याद् इति पूर्वेण संबन्धः।  
+यानि नित्यान्य् अग्निहोत्रादीनि यानि च काम्यानि तेषामुभयेषाम् एव कर्म-स्वरूप-विशेषाभावे ऽपि नित्यानां तेषामनुष्ठानायास-दुःख-मात्रेण क्षयो न फलान्तरम् अस्ति;,तेषामेव काम्यानाम् अङ्गाद्याधिक्याभावे ऽपि फल-कामित्वमधिकारिण्यस्तीत्येतावन्-मात्रेण स्वर्गादि-महाफलत्वमित्य् अयं विभागो न प्रमाणवानित्यर्थः।  
+उक्त-विभागायोगे फलितम् आह --** तस्मान्नेति। **काम्यवन् नित्यानाम् अपि पितृ-लोकाद्यदृष्ट-फलवत्त्वे दुरित-निवृत्त्य्-अर्थत्वायोगात्ताद्-अर्थ्येनात्म-विद्यैवाभ्युपगन्तव्येत्याह --** अतश् चेति। **शुभा-शुभात्मकं कर्म सर्वम् अविद्या-पूर्वकं चेद् अशेषतस् तर्हि तस्य क्षय-कारणं विद्येत्युपपद्यते न तु सर्वं कर्माविद्या-पूर्वकम् इति सिद्धमित्याशङ्क्याह --** अविद्येति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अक्ऩिहोत्रम् मुदलिय इयल्बागवे पेदम् इल्लादु इरुन्दाल् अन्द नित्यगर्मा अऩुष्ट्टिक्कुम्बॊऴुदु एऱ्पडुम् आयास तुक्कत्तै अऩुबविप्पदालेये वेऱु पलऩ् इल्लामल् पोवदुम्, काम्य कर्मावै अऩुष्ट्टिप्पदऱ्कु नित्यगर्मावै अऩुष्ट्टिप्पदिल् उळ्ळ सिरममे इरुक्किऱदु। अदऱ्कु कुऱै वाग इल्लै। इरुन्दबोदिलुम् पलऩै विरुम्बुवदालेये सुवर्क्कम् मुदलिय पलऩ्गळ् किडैक्कुम् ऎऩ्ऱु कल्बिक्कमुडियादु।
+
+आगैयाल् ऎप्पॊऴुदुम् नित्य कर्माविऱ्कु अदिरुष्ट्ट पलऩे एऱ्पडादु ऎऩ्बदु ऒरुबॊऴुदुम् सित्तिक्कादु। आगै याल् ऎल्ला सुब, असुब कर्मङ्गळुक्कुम् अवित्यै कारणमाय् इरुप्पदाल् ञाऩत्तिऩालेये अवै मुऱ्ऱिलुम् नासत्तै अडैयुम्, नित्य कर्माऩुष्ट्टाऩत्तिऩाल् अल्ल ऎऩ्बदु सित् तिक्किऱदु।
 
 </details>
 
@@ -899,13 +1290,36 @@ And that is not the fact, because it contradicts what is directly perceived; for
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And it cannot be imagined that only the fruit of (Nitya-) Agnihotra etc. gets exhausted through the suffering arising from the effort in performing them, but the Kamya (-Agnihotra) has exalted results like heaven etc. merely as a conseence of the fact of desire for results, though as acts there is no essential difference between them (the Nitya and the Kamya) and there is no additional subsidiary part, processes of performance, etc. (in the kamya-Agnihotra). Therefore, it can never be established that nitya-karmas have no unseen results. And hence, enlightenment alone, not the performance of nityakarmas, is the cuase of the total dissipation of actions done through ignorance, be they good or bad. For, all actions have for their origin ignorance and desire. Thus has it been established (in the following passages) that action (rites and duties) is meant for the ignorant, and steadfastness in Knowledge-after renunciation of all actions-is meant for the enlightened: 'both of them do not know' (2.19); 'he who knows this One as indestructible, eternal' (2.21); 'through the Yoga of Knowledge for the men of realization; through the Yoga of Action for the yogis' (3.3); 'the ignorant, who are attached to work' (3.26); 'But…the one who is a knower…does not become attached, thinking thus: "The organs rest on the objects of the organs"' (3.28); 'The embodied man…having given up all actions mentally, continues' (5.13); 'Remaining absorbed in the Self, the knower of Reality should think, "I certainly do not do anything"' (5.8); i.e; the unenlightened person thinks, 'I do'; 'For (the sage) who wishes to ascend (to Dhyana-yoga), action is said to be the means…when he has ascended (when he is established in the Yoga of Meditation), inaction alone is said to be the means' (6.3); 'noble indeed' are all the three (classes of) unenlightened persons, 'but the man of Knowledge is the very Self. (This is) My opinion' (7.18); the unenlightened who perform their rites and duties, 'who are desirous of pleasures, attain the state of going and returning' (9.21); 'becoming non-different from Me and meditative' (9.22) and endowed with steadfast devotion, they worship (Me) the Self which has been described as comparable to space and taintless; and 'I grant that possession of wisdom by which they reach Me' (10.10); i.e., the unenlightened persons who perform rites and duties 'do not reach Me.' Those who perform works for the Lord and who, though they be the most devout, are ignorant persons performing rites and duties,-they remain involved in practices which, in a descending order, culminate in giving up the fruit of actions (cf. 12.6-11).
+Thus has it been established (in the following passages) that action (rites and duties) is meant for the ignorant, and steadfastness in Knowledge-after renunciation of all actions-is meant for the enlightened: 'both of them do not know' (2.19); 'he who knows this One as indestructible, eternal' (2.21); 'through the Yoga of Knowledge for the men of realization; through the Yoga of Action for the yogis' (3.3); 'the ignorant, who are attached to work' (3.26); 'But…the one who is a knower…does not become attached, thinking thus: "The organs rest on the objects of the organs"' (3.28); 'The embodied man…having given up all actions mentally, continues' (5.13); 'Remaining absorbed in the Self, the knower of Reality should think, "I certainly do not do anything"' (5.8); i.e; the unenlightened person thinks, 'I do'; 'For (the sage) who wishes to ascend (to Dhyana-yoga), action is said to be the means…when he has ascended (when he is established in the Yoga of Meditation), inaction alone is said to be the means' (6.3); 'noble indeed' are all the three (classes of) unenlightened persons, 'but the man of Knowledge is the very Self. (This is) My opinion' (7.18); the unenlightened who perform their rites and duties, 'who are desirous of pleasures, attain the state of going and returning' (9.21); 'becoming non-different from Me and meditative' (9.22) and endowed with steadfast devotion, they worship (Me) the Self which has been described as comparable to space and taintless; and 'I grant that possession of wisdom by which they reach Me' (10.10); i.e., the unenlightened persons who perform rites and duties 'do not reach Me.' Those who perform works for the Lord and who, though they be the most devout, are ignorant persons performing rites and duties,-they remain involved in practices which, in a descending order, culminate in giving up the fruit of actions (cf. 12.6-11).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उभौ तौ न विजानीतः वेदाविनाशिनं नित्यम् ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिनाम् अज्ञानां कर्मसङ्गिनाम् तत्त्ववित्तु गुणा गुणेषु वर्तन्त इति मत्वा न सज्जते सर्वकर्माणि मनसा संन्यस्यास्ते, नैव किंचित् करोमीति युक्तो मन्येत तत्त्ववित् इत्यादि वाक्योंके अर्थसे यही सिद्ध होता है; कि अज्ञानी ही,मैं कर्म करता हूँ ऐसा मानता है ( ज्ञानी नहीं )। आरुरुक्षुके लिये कर्म कर्तव्य बतलाये हैं और आरूढके लिये अर्थात् योगस्थ पुरुषके लिये उपशम कर्तव्य बतलाया है। तथा ( ऐसा भी कहा है कि ) तीनों प्रकारके अज्ञानी भक्त भी उदार हैं; पर ज्ञानी तो मेरा स्वरूप ही है; ऐसा मैं मानता हूँ। कर्म करनेवाले सकाम अज्ञानी लोग आवागमनको प्राप्त होते हैं और अनन्य भक्त नित्ययुक्त होकर चिन्तन करते हुए आत्मस्वरूप; आकाशके सदृश; मुझ निष्पाप परमात्माकी उपासना किया करते हैं। उनको मैं वह बुद्धियोग देता हैं जिससे वे मुझे प्राप्त हो जाते हैं इससे यह सिद्ध होता है कि कर्म करनेवाले अज्ञानी भगवान्को प्राप्त नहीं होते। भगवदर्थ कर्म करनेवाले जो युक्ततम होनेपर भी कर्मी होनेके नाते अज्ञानी हैं; वे चित्तसमाधानसे लेकर कर्मफलत्यागपर्यन्त उत्तरोत्तर हीन बतलाये हुए साधनोंसे युक्त होते हैं। तथा जो अनिर्देश्य अक्षरके उपासक हैं वे अद्वेष्टा सर्वभूतानाम् आदिसे लेकर; बारहवें अध्यायकी समाप्तिपर्यन्त बतलाये हुए साधनोंसे सम्पन्न और तेरहवें अध्यायसे लेकर तीन अध्यायोंमें बतलाये हुए ज्ञानसाधनोंसे भी युक्त होते हैं। अधिष्ठानादि पाँच जिसके कारण हैं; ऐसे समस्त कर्मोंका जो संन्यास करनेवाले हैं; जो आत्माके एकत्व और अकर्तृत्वको जाननेवाले हैं; जो ज्ञानकी परानिष्ठामें स्थित हो गये हैं; जो भगवत्स्वरूप और आत्माके एकत्वज्ञानकी शरण हो चुके हैं ऐसे भगवान्के तत्त्वको जाननेवाले परमहंस परिव्राजकोंको इष्टअनिष्ट और मिश्र -- ऐसा त्रिविध कर्मफल नहीं मिलता। इनसे अन्य जो संन्यास न करनेवाले कर्म परायण अज्ञानी हैं उनको कर्मका फल अवश्य भोगना पड़ता है यही गीताशास्त्रमें कहे हुए कर्तव्य और अकर्तव्यका विभाग है। पू₀ -- सभी कर्मोंको अविद्यामूलक मानना युक्तिसङ्गत नहीं है।
+ऐसा ही हमने सिद्ध किया है; कि अज्ञानीका विषय कर्म है और ज्ञानीका विषय सर्वकर्मसंन्यासपूर्वक ज्ञाननिष्ठा है। उभौ तौ न विजानीतः वेदाविनाशिनं नित्यम् ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिनाम् अज्ञानां कर्मसङ्गिनाम् तत्त्ववित्तु गुणा गुणेषु वर्तन्त इति मत्वा न सज्जते सर्वकर्माणि मनसा संन्यस्यास्ते, नैव किंचित् करोमीति युक्तो मन्येत तत्त्ववित् इत्यादि वाक्योंके अर्थसे यही सिद्ध होता है; कि अज्ञानी ही,मैं कर्म करता हूँ ऐसा मानता है ( ज्ञानी नहीं )। आरुरुक्षुके लिये कर्म कर्तव्य बतलाये हैं और आरूढके लिये अर्थात् योगस्थ पुरुषके लिये उपशम कर्तव्य बतलाया है। तथा ( ऐसा भी कहा है कि ) तीनों प्रकारके अज्ञानी भक्त भी उदार हैं; पर ज्ञानी तो मेरा स्वरूप ही है; ऐसा मैं मानता हूँ। कर्म करनेवाले सकाम अज्ञानी लोग आवागमनको प्राप्त होते हैं और अनन्य भक्त नित्ययुक्त होकर चिन्तन करते हुए आत्मस्वरूप; आकाशके सदृश; मुझ निष्पाप परमात्माकी उपासना किया करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**तत्र हि शब्दद्योतितां युक्तिं दर्शयति --** तथेति। **इतश्चाविद्वद् विषयं कर्मेत्याह --** अविद्वदिति। **अधिकारि-भेदेन निष्ठाद्वयमित्य् अत्र  
+वाक्योपक्रममनुकूलयन्नात्मनि कर्तृत्वं कर्मत्वं चारोपयन्न जानात्यात्मानम् इति वदता कर्माज्ञान-मूलम् इति दर्शितमित्याह --** उभाविति। **आत्मानं याथातथ्येन जानन्कर्तृत्वादि-रहितो भवतीति ब्रुवता कर्म-संन्यासे ज्ञानवतो ऽधिकारित्वं सूचितमित्याह --** वेदेति। **निष्ठा-द्वयम् अधिकारि-भेदेन बोद्धव्यमित्य् अत्रैव वाक्यान्तरम् आह --** ज्ञानेति। **न बुद्धि-भेदं जनयेद् इत्य् अत्र चाविद्या-मूलत्वं कर्मणः सूचयता कर्म-निष्ठा विद्वद् विषयानुमोदितेत्याह --** अज्ञानाम् इति। **यद् उक्तं विद्वद् विषया संन्यास-पूर्विका ज्ञान-निष्ठेति  
+तत्रतत्त्ववित्तु महा-बाहो गुण-कर्म-विभागयोः इत्यादि वाक्यमुदाहरति --** तत्त्व-वित्त्विति। **तत्रैव वाक्यान्तरं पठति --** सर्वेति। **विदुषो ज्ञान-निष्ठेत्यत्रैव पाञ्चमिकं वाक्यान्तरम् आह --** नैवेति। **तत्रैवार्थ-सिद्धम् अर्थं कथयति --** अज्ञ इति। **मन्यत इति संबन्धः।  
+अज्ञस्य चित्त-शुद्ध्य्-अर्थं कर्म शुद्ध-चित्तस्य कर्म-संन्यासो ज्ञान-प्राप्तौ हेतुर् इत्य् अत्र वाक्यान्तरम् आह --** आरुरुक्षोर् इति। **यथोक्ते विभागे साप्तमिकं वाक्यमनुगुणमित्याह --** उदारा इति। **एवं त्रयी-धर्मम् इत्यादि नावमिकं वाक्यमविद्वद्विषयं कर्मेत्यत्र प्रमाणयति --** अज्ञा इति। **विदुषः संन्यास-पूर्विका ज्ञान-निष्ठेत्यत्रैव नावमिकं वाक्यान्तरम् आह --** अनन्या इति। **माम् इत्य् एतद्व्याचष्टे --** यथोक्तम् इति। **तेषां सतत-युक्तानाम् इत्यादि दाशमिकं वाक्यं तत्रैव प्रमाणयति --** ददामीति। **विद्यावताम् एव भगवत्-प्राप्तिनिर्देशाद् इतरेषां तद् अप्राप्तिः सूचितेत्यर्थ-सिद्धम् अर्थम् आह --** अर्थाद् इति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩॆऩिल् ऎल्लाक् कर्मङ्गळुम् अवित्यै, कामम् इवै कळै कारणमुडैयदाय् इरुक्किऱदु। अव्वाऱेउणर्त् तप्पट्टदु। कर्मम् अवित्वाऩ् (अक्ञाऩि) विषयमागुम्। वित्वाऩुडैय (ञाऩियिऩुडैय) विषयम् ऎल्लाक् कर्मङ्गळैयुम् तियागम् सॆय्दलुडऩ् कूडिय ञाऩनिष्ट्टैयागुम्।
+
+उबौ तौ न विजाऩिद: = अव्विरुवरुम् अऱियविल्लै। वेदाविनासिऩम् नित्यम् = अऴियाददाग नित्यम् अऱिगिऱाऩ्। ञाऩयोगेऩ साङ्गियाऩाम्, कर्मयोगेऩ योगिऩाम् = ञाऩ योगत्ताल् साङ्गियर्गळुक्कुम् कर्म योगत्ताल् कर्मयो किगळुक्कुम्, अक्ञाऩाम् कर्मसङ्गिऩाम् = कर्मत्तिल् पऱ्ऱुळ्ळ अक्ञाऩिगळुक्कु तत्ववित्तु = तत्तुवत्तै अऱिन्दवऩ्, कुणा कुणेषु वर्दन्दे इदि मत्वा न सज्जदे = कुणङ्गळ् कुणङ्गळिलेये इरुक्किऩ्ऱऩ ऎऩ्ऱु अदिल् पन्दप्पडुवदिल्लै। सर्व कर्माणि मऩसा सन्यस्यास्ते = ऎल्लाक् कर्मङ्गळैयुम् सय्दु विट्टु इरुक्किऱाऩ्। नैव किञ्ज्सित् करोमीदि युक्तो मऩ्येद तत्ववित् = तत्तुवत्तै अऱिन्द ञाऩि नाऩ् सॆय्देऩ् ऎऩ्ऱु सिऱिदुम् निऩैप्पदिल्लै, ऎऩ्ऱाल् अक्ञाऩि ताऩ् अव्वाऱु निऩैप्पाऩ्।
+
+सित्त सुत्ति अडैन्दु मेल् निलैयै अडैय विरुम्बुबवऩुक्कु कर्मम् सादऩमागुम्। सित्ति अडैन्दवऩाय् ञाऩ योगत् तिल् निऱ्पदऱ्कु सममे, (अगक्करण तण्डमे) कारणमागुम्। अक् ञाऩिगळागिय मूऩ्ऱु वगैयाऩ पक्तर्गळुम् मेलाऩवर्गळे। आऩालुम् ञाऩिये आत्मावागिय ऎऩदु सॊरूबमागुम् ऎऩ् पदु ऎऩ् करुत्तागुम्।
+
+अक्ञाऩिगळागिय कर्मिगळ् वन्दु पोगिऩ्ऱगामऩैगळै अडैगिऱार्गळ्। ऎप्पॊऴुदुम् वेऱु ऒऩ्ऱैयुम् निऩैक्कामल् मुऩ्बु कूऱप्पट्ट लक्षणङ्गळोडु कूडिय आगायत्तिऱ्कु ऒप्पा युम्, निर्मलमायुम् उळ्ळ आत्मावागिय ऎऩ्ऩैये सिन्दित्तुक् कॊण्डु उबासिक्किऱार्गळ्।
+
+तदामि पुत्तियोगम् तम् तेऩ मामुबयान्दि ते = नाऩ् अवर्गळुक्कु पुत्तियोगत्तैत् तरुगिऱेऩ् अदऩाल् अवर्गळ् ऎऩ्ऩै अडैगिऱार्गळ्, ऎऩ्बदाल् कर्मिगळागिय अक्ञाऩिगळ् ऎऩ्ऩै अडैयमाट्टार्गळ् ऎऩ्बदागुम्।
 
 </details>
 
@@ -922,6 +1336,28 @@ But those who meditate on the indefinable Immutable take recourse to the discipl
 
 </details>
 
+<details><summary>हरिकृष्णदासः</summary>
+
+उनको मैं वह बुद्धियोग देता हैं जिससे वे मुझे प्राप्त हो जाते हैं इससे यह सिद्ध होता है कि कर्म करनेवाले अज्ञानी भगवान्को प्राप्त नहीं होते। भगवदर्थ कर्म करनेवाले जो युक्ततम होनेपर भी कर्मी होनेके नाते अज्ञानी हैं; वे चित्तसमाधानसे लेकर कर्मफलत्यागपर्यन्त उत्तरोत्तर हीन बतलाये हुए साधनोंसे युक्त होते हैं। तथा जो अनिर्देश्य अक्षरके उपासक हैं वे अद्वेष्टा सर्वभूतानाम् आदिसे लेकर; बारहवें अध्यायकी समाप्तिपर्यन्त बतलाये हुए साधनोंसे सम्पन्न और तेरहवें अध्यायसे लेकर तीन अध्यायोंमें बतलाये हुए ज्ञानसाधनोंसे भी युक्त होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**ननु भगवत्-कर्मकारिणां युक्ततमत्वात् कर्मिणोऽपि भगवन्तं यान्तीत्याशङ्क्याह --** भगवद् इति। **ये मत्-कर्मकृद् इत्यादि-न्यायेन भगवत्-कर्म-कारिणस्ते यद्यपि युक्ततमास् तथापि कर्मिणोऽज्ञाः सन्तो न भगवन्तं सहसा गन्तुम् अर्हन्तीत्यर्थः।  
+तेषामज्ञत्वे गमकं दर्शयति --** उत्तरोत्तरेति। **चित्त-समाधानम् आरभ्य फल-त्याग-पर्यन्तं पाठ-क्रमेणोत्तरोत्तरं हीन-साधनोपादानाद् अभ्यासासमर्थस्य भगवत्-कर्म-कारित्वाभिधानाद् भगवत्-कर्मकारिणामज्ञत्वं विज्ञातमित्य् अर्थः।  
+ये त्वक्षरमनिर्देश्यमित्यादि-वाक्यावष्टम्भेन विद्वद् विषयत्वं संन्यास-पूर्वक-ज्ञान-निष्ठाया निर्धारयति --** अनिर्देश्येति। **उक्त-साधनास्तेन ते संन्यास-पूर्वक-ज्ञान-निष्ठायाम् अधिक्रियेरन्निति शेषः। किञ्च त्रयोदशे यान्यमानित्वादीनि चतुर्-दशे च प्रकाशं च प्रवृत्तिं चेत्यादीनि यानि पञ्चदशे च यान्यसङ्गत्वादीन् युक्तानि तैः सर्वैः साधनैः सहिता भवन्त्य-निर्देश्याक्षरोपासकास्ततो ऽपि ते ज्ञान-निष्ठायामेवाधिक्रियेरन्नित्याह --** क्षेत्रेति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पगवाऩिऩ् पॊरुट्टु कर्मत्तैच् चॆय्युम् उत्तममाऩ योगिगळायिऩुम् कर्मिगळाऩ अक्ञाऩिगळे। अवर्गळ् पलऩै तियागम् सॆय्गिऩ्ऱवरैयिल् उळ्ळ ऎल्ला ताऴ्न्द सादऩङ्गळिल् ईडुबट्टवर्गळागिऱार्गळ्।
+
+इव्वाऱुदाऩ् इरुक्किऱदु ऎऩ्ऱु निर्देसम् सॆय्यमुडियाद अक्षरत्तै उबासिप्पवर्गळ्, अत्वेष्ट्टा सर्वबूदाऩाम् = ऎल्ला पूदङ्गळिडत्तुम् तुवेषम् इल्लादवऩ्, ऎऩ्बदु मुदल् अत्तियायम् मुडियुम् वरैयिलुम् कूऱप्पट्ट सादऩङ्गळैयुम्, पदिमूऩ्ऱावदु अत्यायम् मुदल् मूऩ्ऱु अत्तियायङ्गळिलुम् कूऱप्पट्ट सादऩङ्गळै उडैयवर्गळ्।
+
+</details>
+
 </details>
 
   
@@ -931,9 +1367,28 @@ But those who meditate on the indefinable Immutable take recourse to the discipl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+The three results of actions, viz the undesirable etc. (cf. 12), do not accrue only to the mendicants belonging to the Order of Paramahamsas (the highest Order of monks)-who have renounced all actions that originate from the five causes beginning with the locus (cf. 14), who possess the knowledge of the oneness and non-agentship of the Self (17,20), who continue in the supreme steadfastness in Knowledge, who know the real nature of the Lord, and who have taken refuge in the unity of the real nature of the Lord with the Self. It does accrue to the others who are not monks, the ignorant persons who perform rites and duties.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-उ₀ -- नहीं; ब्रह्महत्यादि निषिद्ध कर्मोंकी भाँति ( सभी कर्म अविद्यामलूक हैं ) नित्यकर्म यद्यपि शास्त्रप्रतिपादित हैं तो भी वे अविद्यायुक्त पुरुषके ही कर्म हैं। जैसे प्रतिषेधशास्त्रसे कहे हुए भी अनर्थके कारणरूप ब्रह्महत्यादि निषिद्ध कर्म अविद्या और कामनादि दोषोंसे युक्त पुरुषके द्वारा ही हो सकते हैं क्योंकि दूसरी तरह उनमें प्रवृत्ति नहीं हो सकती।
+अधिष्ठानादि पाँच जिसके कारण हैं; ऐसे समस्त कर्मोंका जो संन्यास करनेवाले हैं; जो आत्माके एकत्व और अकर्तृत्वको जाननेवाले हैं; जो ज्ञानकी परानिष्ठामें स्थित हो गये हैं; जो भगवत्स्वरूप और आत्माके एकत्वज्ञानकी शरण हो चुके हैं ऐसे भगवान्के तत्त्वको जाननेवाले परमहंस परिव्राजकोंको इष्टअनिष्ट और मिश्र -- ऐसा त्रिविध कर्मफल नहीं मिलता। इनसे अन्य जो संन्यास न करनेवाले कर्म परायण अज्ञानी हैं उनको कर्मका फल अवश्य भोगना पड़ता है यही गीताशास्त्रमें कहे हुए कर्तव्य और अकर्तव्यका विभाग है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**निष्ठा-द्वयम् अधिकारि-भेदेन प्रतिष्ठाप्य  
+ज्ञान-निष्ठानाम् अनिष्टमिष्टं मिश्रम् इति त्रि-विधं कर्म-फलं न भवति किंतु मुक्तिर् एव कर्म-निष्ठानां तु त्रिविधं कर्म-फलं न मुक्तिर् इति शास्त्रार्थ-विभागमभिप्रेतमुपसंहरति --** अधिष्ठानादीति। **यद् उक्तम् अविद्याकाम-बीजं सर्वं कर्मेति तन् न शास्त्रावगतस्य कर्मणो ऽविद्या-पूर्वकत्वानुपपत्तेर् इत्य् आक्षिपति --** अविद्येति। **दृष्टान्तेन समाधत्ते --** नेति। **तत्राभिमतां प्रतिज्ञां विभजते --** यद्य् अपीति। **उक्तं दृष्टान्तं व्याचष्टे --** यथेति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदिष्ट्टाऩम् (उडम्बु) मुदलिय ऐन्दु कारणङ्गळुडऩ् कूडिय ऎल्ला कर्मङ्गळैयुम् तियागम् सॆय्द, आत्मा ऒऩ्ऱे ऎऩ्ऱुम् किरियै अऱ्ऱवर् ऎऩ्ऱुम् अऱिन्द, मेलाऩ ञाऩ निष्ट्टैयिल् निलैत्तिरुक्किऩ्ऱ पगवाऩुडैय तत्तुवत्तै अऱिन्द, पगवाऩुडैय स्वरूबमागिय आत्म एगत्वत्तै सरणडैन्द परमहंस परिव्राजग सन्नियासिगळुक्कु पावम्, पुण् यम्, मिच्रम् आगिय कर्मबलऩ्गळ् मूऩ्ऱुम् किडैयादु। मऱ्ऱवर् कळ् सन्नियासम् अऱ्ऱवर्गळागिय कर्मिगळुक्कु इन्द मूऩ्ऱु पलऩ् कळुम् उण्डु ऎऩ्ऱु इन्द कीदा सास्तिरत्तिल् कर्त्तव्यम् (सॆय्य वेण्डियदु) अगर्त्तव्यम् (सॆय्यवेण्डियदिल्लै) ऎऩ्ऱु इरण्डु विदमाग पिरित्तुक् कूऱप्पट्टदु।
 
 </details>
 
@@ -946,9 +1401,31 @@ But those who meditate on the indefinable Immutable take recourse to the discipl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Such is this distinction made in the scripture Gita with regard to what is duty and what is not. Objection: May it not be argued that it cannot be proved that all actions are due to ignorance; Reply: No, (it can be proved,) as in the case of slaying a Brahmin. Although the nityakarmas are known from the scriptures, still they are meant only for the ignorant.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-उसी प्रकार नित्यनैमित्तिक और काम्य आदि कर्म भी; अविद्या और कामनासे युक्त मनुष्यसे ही हो सकते हैं। पू₀ -- परंतु आत्माको शरीरसे पृथक् समझे बिना नित्यनैमित्तिक आदि कर्मोंमें प्रवृत्तिका होना असम्भव है। उ₀ -- यह कहना ठीक नहीं; क्योंकि आत्मा जिसका कर्ता नहीं है ऐसे चलनरूप कर्ममें ( अज्ञानियोंकी ) मैं करता हूँ ऐसी प्रवृत्ति देखी जाती है।
+पू₀ -- सभी कर्मोंको अविद्यामूलक मानना युक्तिसङ्गत नहीं है। उ₀ -- नहीं; ब्रह्महत्यादि निषिद्ध कर्मोंकी भाँति ( सभी कर्म अविद्यामलूक हैं ) नित्यकर्म यद्यपि शास्त्रप्रतिपादित हैं तो भी वे अविद्यायुक्त पुरुषके ही कर्म हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**अविद्यादिमतो ब्रह्म-हत्यादि कर्मेत्यत्र हेतुम् आह --** अन्यथेति। **दार्ष्टान्तिकं गृह्णाति --** तथेति। **तान्यप्यविद्यादिमतो भवन्तीत्यविद्यादि-पूर्वकत्वं तेषामेषितव्यमित्यर्थः।  
+पार-लौकिककर्मसु देहाद्य्-अतिरिक्तात्म-ज्ञानं विना प्रवृत्त्य-योगान् न तेषामविद्या-पूर्वकतेति शङ्कते --** व्यतिरिक्त इति। **सत्य् अपि व्यतिरिक्तात्म-ज्ञाने पारमार्थिकात्म-ज्ञानाभावान् मिथ्या-ज्ञानाद् एव नित्यादिकर्मसु प्रवृत्तेर् अविद्या-पूर्वकत्वं तेषामप्रतिहतम् इति परिहरति --** नेत्यादिना। **कर्मणश् चलनात्मकत्वान्नात्म-कर्तृकत्वं तस्य निष्क्रियत्वाद्देहादि-संघातस्य तु सक्रियत्वात् तत्-कर्तृकं कर्म युक्तं तथापि संघाते ऽहम्-अभिमान-द्वाराहं करोमीत्यात्मनो मिथ्याधीपूर्विका कर्मणि प्रवृत्तिर् दृष्टा तेनाविद्या-पूर्वकत्वं तस्य युक्तमित्य् अर्थः।  
+यद् उक्तं देहादि-संघाते ऽहम्-अभिमानस्य मिथ्याज्ञानत्वं तद् आक्षिपति --** देहादीति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्लाक् कर्मङ्गळुम् अवित्यैयै कारणमाग उडैयदु ऎऩ्बदु पॊरुन्दविल्लै ऎऩ्ऱाल्।
+
+अव्वाऱु अल्ल। पिरह्म्महत्ति मुदलिय पाब कर्मङ्गळैप् पोल् ऎल्लाक् कर्मङ्गळुम् अवित्तैयिऩाल् एऱ्पट्टवैये। नित्य कर्मा सास्तिरत्तिल् विदिक्कप्पट्टिरुन्दालुम् अदु अवित्यै उडैय पुरुषऩुक्के अन्द कर्मा विदिक्कप्पट्टिरुक्किऱदु।
 
 </details>
 
@@ -962,13 +1439,19 @@ But those who meditate on the indefinable Immutable take recourse to the discipl
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The three results of actions, viz the undesirable etc. (cf. 12), do not accrue only to the mendicants belonging to the Order of Paramahamsas (the highest Order of monks)-who have renounced all actions that originate from the five causes beginning with the locus (cf. 14), who possess the knowledge of the oneness and non-agentship of the Self (17,20), who continue in the supreme steadfastness in Knowledge, who know the real nature of the Lord, and who have taken refuge in the unity of the real nature of the Lord with the Self. It does accrue to the others who are not monks, the ignorant persons who perform rites and duties.
+As such an action as killing a Brahmin, even though known to be a source of evil from the scripture prohibiting it, is still perpetrated by one who has defects such as ignorance, passion, etc.-because impulsion to any action is otherwise not possible-, so also is it with regard to the nitya, naimittika and kamya actions.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यदि कहो कि शरीर आदिमें जो अहंभाव है वह गौण है; मिथ्या नहीं है।
+जैसे प्रतिषेधशास्त्रसे कहे हुए भी अनर्थके कारणरूप ब्रह्महत्यादि निषिद्ध कर्म अविद्या और कामनादि दोषोंसे युक्त पुरुषके द्वारा ही हो सकते हैं क्योंकि दूसरी तरह उनमें प्रवृत्ति नहीं हो सकती। उसी प्रकार नित्यनैमित्तिक और काम्य आदि कर्म भी; अविद्या और कामनासे युक्त मनुष्यसे ही हो सकते हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु विलक्कप्पट्ट सास्तिरत्तिल् उळ्ळ पिरह्महत्ति मुदलिय कर्मङ्गळै सॆय्वदऱ्कु अनर्त्तत्तिऱ्कु कारणमागिय अवित्यै मुदलिय तोषङ्गळे कारणमागिऱदु। वेऱु कारणमल्ल। अव्वाऱे नित्य, नैमित्तिग, कामिय कर्मङ्गळिल् प्रविर्त्तिप्पदऱ्कुम् अवित्या, कामम् मुदलिय तोषङ्गळे कारणमागुम्।
 
 </details>
 
@@ -981,19 +1464,21 @@ The three results of actions, viz the undesirable etc. (cf. 12), do not accrue o
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Such is this distinction made in the scripture Gita with regard to what is duty and what is not.
+Objection: May it not be held that impulsion to nityakarma etc. is not possible if the Self be not known as a distinct entity; \[Unless one knows the Self to be distinct from the body etc. he will not perform the nityakarmas etc. meant for results in the other worlds, viz heaven etc. (Tr.:) In place of vyatiriktatmani, Ast. reads 'deha-vyatiriktatmani, the Self which is distinct from the body'.\] Reply: No, since it is seen that with regard to actions which are of the nature of motion and are accomplished by the not-Self, one engages in them with the idea, 'I do.' \[The actionless Self is not the agent of the movements of the body etc. Still agentship is superimposed on It through ignorance.\] Objection: Can it not be said that the notion of egoism with regard to the aggregate of body etc. occurs in a figurative sense; it is not false; Reply: No, since its effects \[i.e. the effects of the notion of egoism.\] also will become figurative. Objection: The notion of 'I' with regard to the aggregate of one's own body etc. occurs in a figurative sense.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तो ऐसा कहना ठीक नहीं; क्योंकि ऐसा माननेसे उनके कार्यमें भी गौणता सिद्ध होगी।
+पू₀ -- परंतु आत्माको शरीरसे पृथक् समझे बिना नित्यनैमित्तिक आदि कर्मोंमें प्रवृत्तिका होना असम्भव है। उ₀ -- यह कहना ठीक नहीं; क्योंकि आत्मा जिसका कर्ता नहीं है ऐसे चलनरूप कर्ममें ( अज्ञानियोंकी ) मैं करता हूँ ऐसी प्रवृत्ति देखी जाती है।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-मामेकमित्यादेस्तात्पर्यमाह -- **न मत्तोऽन्यदिति।**
+आऩाल् आत्मावै सरीरत्तैक् काट्टिलुम् वेऱु ऎऩ्ऱु अऱियामल् नित्य नैमित्तिग मुदलिय कर्मङ्गळिल् पिरविर्त्तियाऩदु एऱ्पडादु।
+
+अव्वाऱु कूऱुवदु सरियल्ल। एऩॆऩिल् आत्मा ऎदऱ्कु कर्त्ता वाग इल्लैयो अव्वाऱे असैदल् रूबमाऩ(अक्ञाऩिगळिऩ्) कर्मत्तिल् नाऩ् कर्त्ता ऎऩ्ऱबिरविर्त्तियाऩदु काणप्पडुगिऱदु।
 
 </details>
 
@@ -1007,13 +1492,29 @@ Such is this distinction made in the scripture Gita with regard to what is duty 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: May it not be argued that it cannot be proved that all actions are due to ignorance; Reply: No, (it can be proved,) as in the case of slaying a Brahmin. Although the nityakarmas are known from the scriptures, still they are meant only for the ignorant.
+As with regard to one's own son it is said (in the Veda), 'It is you yourself who is called the son' (Sa. Br. 14.9.4.26), and in common parlance also it is said, 'This cow is my very life', so is the case here. \[As the use of the word 'I' with regard to a son is figurative, so also with regard to the body.\] This is certainly not a false notion.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-पू₀ -- जैसे हे पुत्र तू मेरा आत्मा ही है इस श्रुतिवाक्यके अनुसार; अपने पुत्रमें अहंभाव होता है तथा संसारमें भी जैसे यह गौ मेरा प्राण ही है इस प्रकार प्रिय वस्तुमें अहंभाव होता देखा जाता है; उसी प्रकार अपने शरीरादि संघातमें भी अहंभाव गौण ही है। यह प्रतीति मिथ्या नहीं है। मिथ्या प्रतीति तो वह है कि जो स्थाणु और पुरुषके भेदको न जानकर स्थाणुमें पुरुषकी प्रतीति होती है।
+यदि कहो कि शरीर आदिमें जो अहंभाव है वह गौण है; मिथ्या नहीं है। तो ऐसा कहना ठीक नहीं; क्योंकि ऐसा माननेसे उनके कार्यमें भी गौणता सिद्ध होगी। पू₀ -- जैसे हे पुत्र तू मेरा आत्मा ही है इस श्रुतिवाक्यके अनुसार; अपने पुत्रमें अहंभाव होता है तथा संसारमें भी जैसे यह गौ मेरा प्राण ही है इस प्रकार प्रिय वस्तुमें अहंभाव होता देखा जाता है; उसी प्रकार अपने शरीरादि संघातमें भी अहंभाव गौण ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**अहं-धियो गौणत्वे तत्-पूर्वककर्मस्वपि गौणत्वापत्तेर् आत्मनो ऽनर्थाभावात्  
+तन्-निवृत्त्य्-अर्थं हेत्वन्वेषणं न स्याद् इति दूषयति --** नेति। **एतद् एव प्रपञ्चयन्नादौ चोद्यं प्रपञ्चयति --** आत्मीयेति। **तत्र श्रुत्य्-अवष्टम्भेन दृष्टान्तम् आह --** यथेति। **दर्शित-श्रुतेर् आत्मीये पुत्रे ऽहं-प्रत्ययो गौणो यथा संघातेऽप्यात्मीये ऽहं-प्रत्ययस् तथा युक्त इत्य्-अर्थः।  
+भेदधीपूर्वकत्वं गौण-धियो लोके प्रसिद्धमित्याह --** लोके चेति। **लोकवेदानुरोधेनात्मीये संघाते ऽहंधीरपि गौणी स्याद् इति दार्ष्टान्तिकम् आह --** तद्वद् इति। **मिथ्याधियो ऽपि भेदधीपूर्वकत्व-संभवाद् आत्मीये संघाते ऽहं-धियो मिथ्यात्वम् एव किं न स्याद् इत्याशङ्क्याह --** नैवायम् इति। **भेदधीपूर्वकत्वाभावे कथं मिथ्याधीरुदेतीत्याशङ्क्याह --** मिथ्येति। ,अधिष्ठानारोप्ययोर् विवेकाग्रहात् तद् उत्पत्तिर् इत्यर्थः। देहादावहं-धियो गौणतेति चोद्ये विवृते तत्-कार्येष्व् अपीत्यादि-परिहारं विवृणोति -- **नेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेहम् मुदलियवऱ्ऱिऩ् सेर्क्कैयिऩालेये नाऩ् ऎऩ्ऱुम् ऎण्णम् उबसारमाग विळङ्गुगिऱदु। मित्तै अल्ल ऎऩ्ऱु कूऱुदल् सरियल्ल। एऩॆऩिल् अव्वाऱु ऎडुत्तुक्कॊण्डाल् अवैगळिऩ् कारियङ्गळुम् उबसारमागवे इरुक्कुम्।
+
+ऎव्वाऱु आत्मावै पुत्र नामासि = ए पुत्तिरऩे! नी ऎऩ्ऩुडैय आत्मा, ऎऩ्ऱ सुरुदियिल् कूऱि उळ्ळवाऱु तऩ्ऩुडैय पुत्तिरऩ् नाऩ् ऎऩ्ऱ पावत्तै अडैगिऱाऩ्। अव्वाऱे संसारत् तिल् (उलगिल्) इन्द पसु ऎऩ्ऩुडैय पिराणऩ् ऎऩ्ऱु तऩक्कुप् पिरियमाऩ वस्तुक्कळिल् नाऩ् ऎऩ्ऱ पावम् एऱ्पडुगिऱदो अव्वाऱे तेहम् मुदलिय सेर्क्कैयिलुम् नाऩ् ऎऩ्ऱ पावम् विळङ्गुगिऱदु। अदु मित्तै अल्ल। मित्तैयागवे तोऩ्ऱिऩाल् अदु ऎव्वाऱु स्ताणु (कट्टै) पुरुषऩ् ऎऩ्ऱ पेदम् अऱिया मल् स्ताणुविऩिडत्तिल् पुरुषऩुडैय तोऱ्ऱम् उण्डागिऱदु।
 
 </details>
 
@@ -1028,13 +1529,25 @@ Objection: May it not be argued that it cannot be proved that all actions are du
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As such an action as killing a Brahmin, even though known to be a source of evil from the scripture prohibiting it, is still perpetrated by one who has defects such as ignorance, passion, etc.-because impulsion to any action is otherwise not possible-, so also is it with regard to the nitya, naimittika and kamya actions.
+However, a false notion (of identity) occurs in the case of a stump and a man, when the distinction between them is not evident (due to darkness). Reply: A figuratively expressed notion cannot lead to an effect in the real sense, because that (notion) is used for the eulogy of its basis with the help of a word of comparison which remains understood.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उ₀ -- ( यह कहना ठीक नहीं; क्योंकि ) गौण प्रयोग लुप्तोपमा शब्दद्वारा अधिकरणकी स्तुति करनेके लिये होता है; इसलिये गौण प्रतीतिसे मुख्यके कार्यकी सिद्धि नहीं होती।
+यह प्रतीति मिथ्या नहीं है। मिथ्या प्रतीति तो वह है कि जो स्थाणु और पुरुषके भेदको न जानकर स्थाणुमें पुरुषकी प्रतीति होती है। उ₀ -- ( यह कहना ठीक नहीं; क्योंकि ) गौण प्रयोग लुप्तोपमा शब्दद्वारा अधिकरणकी स्तुति करनेके लिये होता है; इसलिये गौण प्रतीतिसे मुख्यके कार्यकी सिद्धि नहीं होती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+हेतु-भागं विभजते -- **यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु उबसारमाग वन्द ऎण्णम् मुक्कियमाऩ कारियत् तिऱ्कु पयऩ्बडादु। उबमै उरुबु तॊक्कि निऱ्ऱलाल् इन्द पिरगरणत्तै तुदिप्पदऱ्काग वन्ददागुम्।
 
 </details>
 
@@ -1046,15 +1559,23 @@ As such an action as killing a Brahmin, even though known to be a source of evil
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Objection: May it not be held that impulsion to nityakarma etc. is not possible if the Self be not known as a distinct entity; \[Unless one knows the Self to be distinct from the body etc. he will not perform the nityakarmas etc. meant for results in the other worlds, viz heaven etc. (Tr.:) In place of vyatiriktatmani, Ast. reads 'deha-vyatiriktatmani, the Self which is distinct from the body'.\] Reply: No, since it is seen that with regard to actions which are of the nature of motion and are accomplished by the not-Self, one engages in them with the idea, 'I do.' \[The actionless Self is not the agent of the movements of the body etc. Still agentship is superimposed on It through ignorance.\] Objection: Can it not be said that the notion of egoism with regard to the aggregate of body etc. occurs in a figurative sense; it is not false; Reply: No, since its effects \[i.e. the effects of the notion of egoism.\] also will become figurative. Objection: The notion of 'I' with regard to the aggregate of one's own body etc. occurs in a figurative sense.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 जैसे कोई कहे कि देवदत्त सिंह है; या बालक अग्नि है; तो उसका यह कहना; देवदत्त सिंहके सदृश क्रूर और बालक अग्निके समान पिङ्गल ( गौर ) वर्ण; इस प्रकारकी समानताके कारण देवदत्त और बालकरूप अधिष्ठानकी स्तुतिके लिये ही है। क्योंकि गौण शब्द या गौण ज्ञानसे कोई सिंहका कार्य ( किसीको भक्षण कर जाना ) या अग्निका कार्य ( किसीको जला डालना ) सिद्ध नहीं किया जा सकता। परंतु मिथ्या प्रत्ययका कार्य ( जन्ममरणरूप ) अनर्थ; ( मनुष्य ) अनुभव कर रहा है। इसके सिवा गौण प्रतीतिके विषयको मनुष्य ऐसा जानता भी है कि वास्तवमें यह देवदत्त सिंह नहीं है और यह बालक अग्नि नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सिंहो देवदत्त इति वाक्यं देवदत्तः सिंह इवेत्य्-उपमया  
+देवदत्तं क्रौर्याद्य्-अधिकरणं स्तोतुं प्रवृत्तमग्निर्माणवक इत्य् अपि वाक्यं  
+माणवको ऽग्निरिवेत्य् उपमया माणवकस्य पैङ्गल्याधिकरणस्य स्तुत्य्-अर्थम् एव न तथा मनुष्योऽहमिति वाक्यस्याधिकरणस्तुत्य्-अर्थता भातीत्यर्थः। देवदत्तमाणव-कयोर् अधिकरणत्वं कथम् इत्य् आशङ्क्याह -- **क्रौर्येति।** किञ्च गौण-शब्दं तत्-प्रत्ययं च निमित्तं कृत्वा सिंहकार्यं न किंचिद् देवदत्ते साध्यते नापि माणवके किंचिद् अग्नि-कार्यं मिथ्याधीकार्यं त्वनर्थमात्मानुभवत्यतो न देहादावहंधीर्गौणीत्याह -- **नत्विति।** इतो ऽपि देहादौ नाहंधीर्गौणीत्याह -- **गौणेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु तेवदत्तऩ् सिङ्गमायिरुक्किऱाऩ्, माणवऩ् नॆरुप्पायिरुक्किऱाऩ् ऎऩ्ऱु सिङ्गम् पोल् कुरूरमायुम्, नॆरुप्पु पोल् पॊऩ्ऩिऱमायिरुक्किऱाऩ् ऎऩ्ऱ ऒप्पुवमैयाल् माणाक्कऩैप् पुगऴुम् पॊरुट्टेयाम्। उबसार वासगमाऩदु सिह्मत्तिऩुडैय कार्यम् पोऩ्ऱदु, अक्ऩियिऩ् कार्यम् पोऩ् ऱदु ऎऩ्ऱु कुऱिप्पिडुवदऱ्कु सिऱिदुम् कारणमाग आगादु। आऩाल् (जऩ्म मरणरूबमाऩ) मित्या कार्यमागिय अनर्त्तम् (पुरुषऩाल्) अऩुबविक्कप्पडुगिऱदु।
 
 </details>
 
@@ -1069,7 +1590,25 @@ Objection: May it not be held that impulsion to nityakarma etc. is not possible 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As with regard to one's own son it is said (in the Veda), 'It is you yourself who is called the son' (Sa. Br. 14.9.4.26), and in common parlance also it is said, 'This cow is my very life', so is the case here. \[As the use of the word 'I' with regard to a son is figurative, so also with regard to the body.\] This is certainly not a false notion.
+As for instance, such sentences as, 'Devadatta is a lion', 'The boy is a fire'-implying 'like a lion', 'like a fire', on the basis of the similarity of cruelty, the tawny colour, etc.-are meant only for eulogizing Devadatta and the boy who are the basis (i.e. the subjects of the two sentences). But no action of a lion or a fire is accomplished because of the use of the figurative words or ideas. On the contrary, one experiences the evil effects of false notions. \[Therefore the idea of 'I' with regard to one's body etc. does not occur in a secondary sense, but it does so falsely.\] And with regard to the subjects of the figurative notions, one understands, 'This Devadatta cannot be a lion; this boy cannot be a fire.' Similarly, actions done by the aggregate of body etc., which is the 'Self' in a figurative sense, cannot be held to have been done by the Self which is the real subject of the notion of 'I'. For, actions done by the figurative lion or fire cannot be considered to have been accomplished by the real lion or fire. Nor is any action of the real lion and fire accomplished through the (figurative) cruelty or tawnyaness; for, their purpose is fully served by being used for eulogy.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+( यदि उपर्युक्त प्रकारसे शरीरादि संघातमें भी आत्मभाव गौण होता तो ) शरीरादिके संघातरूप गौण आत्माद्वारा किये हुए कर्म; अहंभावके मुख्य विषय आत्माके किये हुए नहीं माने जाते। क्योंकि गौण सिंह,( देवदत्त ) और गौण अग्नि ( बालक ) द्वारा किये हुए कर्म मुख्य सिंह और अग्निके नहीं माने जाते। तथा उस क्रूरता और पिङ्गलताद्वारा कोई मुख्य सिंह और मुख्य अग्निका कार्य नहीं किया जा सकता; क्योंकि वे केवल स्तुतिके लिये कहे हुए होनेसे हीनशक्ति हैं। जिनकी स्तुति की जाती है वे ( देवदत्त और बालक ) भी यह जानते हैं कि मैं सिंह नहीं हूँ; मैं अग्नि नहीं हूँ तथा सिंहका कर्म मेरा नहीं है; अग्निका कर्म मेरा नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यो देवदत्तो माणवको वा गौण्या धियो विषयस् तं परो नैष सिंहो नायम् अग्निर् इति जानाति नैवमविद्वानात्मनः संघातस्य च सत्य् अपि भेदे संघातस्यानात्मत्वं प्रत्येत्यतो न संघाते ऽहं-शब्द-प्रत्ययौ गौणावित्यर्थः। संघाते तयोर्गौणत्वे दोषान्तरं समुच्चिनोति -- **तथेति।** तथा सत्यात्मनि कर्तृत्वादि-प्रतिभासासिद्धिर् इति शेषः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् उबच्चार वार्त्तैगळागुम् ऎण्णत्तिऩाल् कुऱिक्कप्पडुम् (तेवदत्तऩैयुम्, माणवणैयुम्) इवऩ् सिङ्गमिल्लै, इवऩ् नॆरुप्पिल्लै ऎऩऩ वेऱु ऒरुवऩ् अऱिगिऱाऩ्, अव्वाऱे उडम्बु मुदलियवऱ्ऱिऩ् सेर्क्कैयागिय कौण (उबच्चार) आत्माविऩाल् सॆय्यप्पट्ट सॆय्गै याऩदु, नाऩ् ऎऩ्ऩुम् ऎण्णत्तिऩाल् कुऱिक्कप्पडुम् वास्तव आत्माविऩाल् सॆय्यप्पट्टदागादु। कौण सिङ्गत्तालुम् कौण नॆरुप्पिऩालुम् सॆय्यप्पट्ट सॆय्गैयाऩदु वास्तव सिङ्गत्तालुम् वास्तव नॆरुप्पिऩालुम् (माणवऩदु) पॊऩ्निऱत्तिऩालुम् वास्तव सिङ्गत्तिऱऱ्कुम्, नॆरुप्पिऱ्कुम् ऒरु कार्यमुम् सॆय्यप्पडुवदिल्लै। स्तुदि सॆय्युम् पॊरुट्टाय्त् तीर्न्दु (उबक्षण) पोऩमैयाल्।
 
 </details>
 
@@ -1078,22 +1617,6 @@ As with regard to one's own son it is said (in the Veda), 'It is you yourself wh
   
 न हि गौण-सिंहाग्निभ्यां कृतं कर्म मुख्य-सिंहाग्निभ्यां कृतं स्यात्।   
 न च क्रौर्येण पैङ्गल्येन वा मुख्य-सिंहाग्न्योः कार्यं किञ्चित् क्रियते; स्तुत्य्-अर्थत्वेन उपक्षीणत्वात्।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-However, a false notion (of identity) occurs in the case of a stump and a man, when the distinction between them is not evident (due to darkness). Reply: A figuratively expressed notion cannot lead to an effect in the real sense, because that (notion) is used for the eulogy of its basis with the help of a word of comparison which remains understood.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-( यदि उपर्युक्त प्रकारसे शरीरादि संघातमें भी आत्मभाव गौण होता तो ) शरीरादिके संघातरूप गौण आत्माद्वारा किये हुए कर्म; अहंभावके मुख्य विषय आत्माके किये हुए नहीं माने जाते। क्योंकि गौण सिंह,( देवदत्त ) और गौण अग्नि ( बालक ) द्वारा किये हुए कर्म मुख्य सिंह और अग्निके नहीं माने जाते। तथा उस क्रूरता और पिङ्गलताद्वारा कोई मुख्य सिंह और मुख्य अग्निका कार्य नहीं किया जा सकता; क्योंकि वे केवल स्तुतिके लिये कहे हुए होनेसे हीनशक्ति हैं।
-
-</details>
-
-</details>
 
   
 स्तूयमानौ च जानीतः न अहं सिंहः न अहम् अग्निः  
@@ -1105,13 +1628,26 @@ However, a false notion (of identity) occurs in the case of a stump and a man, w
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As for instance, such sentences as, 'Devadatta is a lion', 'The boy is a fire'-implying 'like a lion', 'like a fire', on the basis of the similarity of cruelty, the tawny colour, etc.-are meant only for eulogizing Devadatta and the boy who are the basis (i.e. the subjects of the two sentences).
+And those who are praised know, 'I am not a lion; I am not fire; and neither is the work of a lion or fire mine.' So the more ligical notion is, 'The action of the aggregate (of body etc.) do not belong to me who am the real Self', and not, 'I am the agent; it is my work.' As for the assertion made by some that the Self acts through Its own memory, deisre and effort, which are the causes of activity-that is not so, for they are based on false knowledge.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जिनकी स्तुति की जाती है वे ( देवदत्त और बालक ) भी यह जानते हैं कि मैं सिंह नहीं हूँ; मैं अग्नि नहीं हूँ तथा सिंहका कर्म मेरा नहीं है; अग्निका कर्म मेरा नहीं है।
+इसी प्रकार ( यदि शरीर आदिमें गौण भावना होती तो ) संघातके कर्म मुझ मुख्य आत्माके नहीं हैं -- ऐसी ही प्रतीति होनी चाहिये थी; ऐसी नहीं कि मैं कर्ता हूँ; मेरे कर्म हैं ( सुतरां यह सिद्ध हुआ कि शरीरमें आत्मभाव गौण नहीं; मिथ्या है )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+गौणेन कृतं न मुख्येन कृतमित्य् उदाहरणेन स्फुटयति -- **नहीति।** यद्यपि देव-दत्तमाणवकाभ्यां कृतं कार्यं मुख्याभ्यां सिंहाग्निभ्यां न क्रियते  
+तथापि देव-दत्त-गत-क्रौर्येण मुख्य-सिंहस्य माण-वक-निष्ठ-पैङ्गल्येन मुख्याग्नेर् इव च संघातगतेनापि जडत्वेनात्मनो मुख्यस्य किंचित्कार्यं कृतं भविष्यतीत्याशङ्क्याह -- **न चेति।** देहादावहं-धियो गौणत्वायोगे हेत्वन्तरम् आह -- **स्तूयमानाव् इति।** देव-दत्तमाणवकयोः सिंहाग्निभ्यां भेदधीपूर्वकं तद् व्यापारवत्त्वाभाव–धीवद् आत्मनो ऽपि मुख्यस्य संघाताद् भेदधीद्वारा तदीय-व्यापार-राहित्यमात्मनि दृष्टं स्याद् इत्यर्थः। व्यावर्त्यं दर्शयति -- **न पुनर् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उबच्चार वार्त्तैगळाल् पुगऴुम्बॊऴुदु नाऩ् इन्द सिम्हम् इल्लै, नाऩ् इन्द नॆरुप्पु इल्लै ऎऩ्ऱु तेवदत्तऩुक्कु (अन्द माणाक्कऩुक्कु) तॆरियुम्। अव्वाऱेसरीरम् मुदलिय सेर्क्कैयिऩाल् आऩ कौण आत्माविऩाल् सॆय्यप् पट्ट कर्मङ्गळ् अहम् पावमागिय (नाऩ् ऎऩ्ऱबावमागिय) उण्मैयाऩ मुक्किय आत्मावागिय ऎऩ्ऩुडैयदु अल्ल ऎऩ्ऱ ऎण्णमाऩदु पॊरुन्दुम्। मऱुबडियुम् नाऩ् कर्त्ता, ऎऩ्ऩुडैयदु कर्मा ऎऩ्बदु पॊरुन्दाददाग आगुम्।
 
 </details>
 
@@ -1123,15 +1659,22 @@ As for instance, such sentences as, 'Devadatta is a lion', 'The boy is a fire'-i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-But no action of a lion or a fire is accomplished because of the use of the figurative words or ideas. On the contrary, one experiences the evil effects of false notions. \[Therefore the idea of 'I' with regard to one's body etc. does not occur in a secondary sense, but it does so falsely.\] And with regard to the subjects of the figurative notions, one understands, 'This Devadatta cannot be a lion; this boy cannot be a fire.' Similarly, actions done by the aggregate of body etc., which is the 'Self' in a figurative sense, cannot be held to have been done by the Self which is the real subject of the notion of 'I'.
+जो ऐसा कहते हैं कि अपने स्मृति; इच्छा और प्रयत्न इन कर्महेतुओंके द्वारा आत्मा कर्म किया करता है; उनका कथन ठीक नहीं क्योंकि ये सब मिथ्या प्रतीतिपूर्वक ही होनेवाले हैं।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-इसी प्रकार ( यदि शरीर आदिमें गौण भावना होती तो ) संघातके कर्म मुझ मुख्य आत्माके नहीं हैं -- ऐसी ही प्रतीति होनी चाहिये थी; ऐसी नहीं कि मैं कर्ता हूँ; मेरे कर्म हैं ( सुतरां यह सिद्ध हुआ कि शरीरमें आत्मभाव गौण नहीं; मिथ्या है )। जो ऐसा कहते हैं कि अपने स्मृति; इच्छा और प्रयत्न इन कर्महेतुओंके द्वारा आत्मा कर्म किया करता है; उनका कथन ठीक नहीं क्योंकि ये सब मिथ्या प्रतीतिपूर्वक ही होनेवाले हैं।
+संघाते ऽहंधियो मिथ्याधीत्वेऽपि  
+न तत्-कृतमात्मनि कर्तृत्वं किं चात्मीयैर् ज्ञानेच्छा-प्रयत्नैर् अस्य कर्तृत्वं वास्तवम् इति मतम् अनुवदति -- **यच् चेति।** ज्ञानादि-कृतम् अपि कर्तृत्वं मिथ्याधीकृतम् एव ज्ञानादीनां मिथ्याधीकार्यत्वाद् इति दूषयति -- **न तेषामिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तऩ्ऩुडैय स्मिरुदि (ञाबगम्) इच्चै मेलुम् पिरयत्तिऩम् मुदलिय कर्मङ्गळिऩ् हेदुविऩालेये आत्मा कर्मङ्गळै सॆय्गिऱदु ऎऩ्ऱु कूऱुवदुम् सरियल्ल। एऩ् ऎऩिल् अवै ऎल्लाम् मित्या ञाऩत्तिऩ् कारणत्ताल् तोऩ्ऱुगिऩ्ऱऩ। मित्या ञाऩत् तिऩाल् इष्ट्ट अनिष्ट्ट रूबमाग अऩुबवित्त कर्मबलत्तिऩाल् उण्डाऩ संस्कारत्ताल् स्म्रुदि (ञाबगम्) इच्चै, पिरयत्तऩम् मुदलियवैगळ् उण्डा किऩ्ऱऩ।
 
 </details>
 
@@ -1142,15 +1685,15 @@ But no action of a lion or a fire is accomplished because of the use of the figu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-For, actions done by the figurative lion or fire cannot be considered to have been accomplished by the real lion or fire. Nor is any action of the real lion and fire accomplished through the (figurative) cruelty or tawnyaness; for, their purpose is fully served by being used for eulogy.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 अर्थात् स्मृति; इच्छा और प्रयत्न आदि सब मिथ्या प्रतीतिसे होनेवाले; इष्टअनिष्टरूप अनुभूत कर्मफलजनित संस्कारोंको; लेकर ही होते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् एव प्रपञ्चयति -- **मिथ्येति।** मिथ्याज्ञानं निमित्तं कृत्वा किंचिद् इष्टं किंचिदनिष्टमित्यारोप्य तद् द्वारानुभूते तस्मिन् प्रेप्साजिहासाभ्यां क्रियां निर्वर्त्य तयेष्टमनिष्टं च फलं भुक्त्वा तेन संस्कारेण तत्-पूर्विकाः स्मृत्यादयः स्वात्मनि क्रियां कुर्वन्तीति युक्तं कर्तृत्वस्य मिथ्यात्वमित्य् अर्थः।
 
 </details>
 
@@ -1164,13 +1707,25 @@ For, actions done by the figurative lion or fire cannot be considered to have be
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And those who are praised know, 'I am not a lion; I am not fire; and neither is the work of a lion or fire mine.' So the more ligical notion is, 'The action of the aggregate (of body etc.) do not belong to me who am the real Self', and not, 'I am the agent; it is my work.' As for the assertion made by some that the Self acts through Its own memory, deisre and effort, which are the causes of activity-that is not so, for they are based on false knowledge.
+Memory, desire, effort, etc. indeed follow from the tendencies born from the experience of the desirable and the undesirable results of actions (-which actions themselves arise from the notions of the 'desirable' and the 'undesirable') caused by false knowledge. \[False knowledge gives rise to the ideas of the desirable and the undesirable. From these arise desire and repulsion. Actions which follow give rise to the experience of their desirable and undesirable results. Such experiences create impressions in the mind, from which are born memory etc.\] Just as in this life virtue, vice and the experience of their results are cuased by the identification (of the Self) with the aggregate of body etc. and attraction, repulsion, etc., so also was it in the previous birth, and even in the life preceding that. Thus it can be inferred that past and future mundane existence is without beginning and is a product of ignorance.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 जिस प्रकार इस वर्तमान जन्ममें धर्म; अधर्म और उनके फलोंका अनुभव ( सुखदुःख ) शरीरादि संघातमें आत्मबुद्धि और रागद्वेषादिद्वारा किये हुए होते हैं; वैसे ही भूतपूर्व जन्ममें और उससे पहलेके जन्मोंमें भी थे। इस न्यायसे यह अनुमान करना चाहिये कि यह बीता हुआ और आगे होनेवाला ( जन्ममरणरूप ) संसार अनादि एवं अविद्याकर्तृक ही है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अतीतानागत-जन्मनोर् इव वर्तमाने ऽपि जन्मनि कर्तृत्वादि-संसारस्य वस्तुत्वमाशङ्क्याह -- **यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु इन्द जऩ्मत्तिल् तेहम् मुदलियवैगळिऩ् सेर्क् कैयिऩ् अबिमाऩत्तिऩाल् रागत्तुवेषत्तिऩाल् सॆय्यप्पट्ट तर्मम्, अदर्मम् कर्माक्कळिऩ् पलऩै अऩुबविक्किऱामो अव्वाऱे कडन्द अदऱ्कुम् कडन्द जऩ्मङ्गळिलुम् अव्वाऱे इरुन्ददाल् मुऩ्बु अऩुबवित्तदुम् इऩि वरप्पोगिऱदुमाऩ संसारमाऩदु (जऩ्ममरणत्तुडऩ् कूडियदु) अवित्यैयिऩाल् क्कप्पट्टदु ऎऩ्ऱु अऩुमाऩम् सॆय्यवेण्डुम्।
 
 </details>
 
@@ -1184,13 +1739,25 @@ And those who are praised know, 'I am not a lion; I am not fire; and neither is 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Memory, desire, effort, etc. indeed follow from the tendencies born from the experience of the desirable and the undesirable results of actions (-which actions themselves arise from the notions of the 'desirable' and the 'undesirable') caused by false knowledge. \[False knowledge gives rise to the ideas of the desirable and the undesirable. From these arise desire and repulsion. Actions which follow give rise to the experience of their desirable and undesirable results. Such experiences create impressions in the mind, from which are born memory etc.\] Just as in this life virtue, vice and the experience of their results are cuased by the identification (of the Self) with the aggregate of body etc. and attraction, repulsion, etc., so also was it in the previous birth, and even in the life preceding that. Thus it can be inferred that past and future mundane existence is without beginning and is a product of ignorance.
+And from this it becomes proved that the absolute cessation of mundane existence is caused by steadfastness in Knowledge, accompanied by renunciation of all rites and duties.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 इससे यह सिद्ध होता है; कि ज्ञाननिष्ठामें सर्वकर्मोंके संन्याससे संसारकी आत्यन्तिक निवृत्ति हो जाती है क्योंकि देहाभिमान अविद्यारूप है अतः उसकी निवृत्ति हो जानेपर शरीरान्तरकी प्राप्ति न होनेके कारण,( जन्ममरणरूप ) संसारकी प्राप्ति नहीं हो सकती।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विमतौ कालावविद्या-कृत-संसार-वन्तौ कालत्वाद् वर्तमानकालवद् इत्य् अर्थः। संसारस्याविद्या-कृतत्वे फलितम् आह -- **ततश् चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् ऎल्लाक् कर्मङ्गळैयुम् विडुदलागिय ञाऩ निष्ट्टैयिऩाल् संसारमाऩदु मुऱ्ऱिलुम् निवर्त्तियागिऱदु ऎऩ्ऱु सित्तिक्किऱदु। तेह अबिमाऩमाऩदु अवित्या रूबमाय् अन्द अवित्यैयै निवर्त्ति सॆय्वदाल् तेहप् पिराप्ति (वेऱु तेहत्तै अडैदल्) इल्लाददाल् संसारत्तै अडैय माट्टाऩ्।
 
 </details>
 
@@ -1204,13 +1771,25 @@ Memory, desire, effort, etc. indeed follow from the tendencies born from the exp
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And from this it becomes proved that the absolute cessation of mundane existence is caused by steadfastness in Knowledge, accompanied by renunciation of all rites and duties.
+Besides, since self-identification with the body is nothing but ignorance, therefore, when the (ignorance) ceases, there remains so possibility of re-birth, and so, mundane existence becomes impossible. The identification of the Self with the aggregate of body etc. is nothing but ignorance, because in common life it is not seen that anybody who knows, 'I am different from cattle etc., and the cattle etc. are different from me', entertains the notion of 'I' with regard to them. However, mistaken perceiving a stump to be a man, one may out of indiscrimination entertain the idea of 'I' with regard to the aggregate of body etc.; not so when perceiving them as distinct.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-शरीरादि संघातमें जो आत्माभिमान है वह अविद्यारूप है क्योंकि संसारमें भी मैं गौ आदिसे अन्य हूँ और गौ आदि वस्तुएँ मुझसे अन्य हैं ऐसा जाननेवाला कोई भी मनुष्य उनमें ऐसी बुद्धि नहीं करता कि यह मैं हूँ। न जाननेवाला ही स्थाणुमें पुरुषकी भ्रान्तिके समान अविवेकके कारण; शरीरादि संघातमें मैं हूँ ऐसा आत्मभाव कर सकता है पर विवेकपूर्वक जाननेवाला नहीं कर सकता।
+शरीरादि संघातमें जो आत्माभिमान है वह अविद्यारूप है क्योंकि संसारमें भी मैं गौ आदिसे अन्य हूँ और गौ आदि वस्तुएँ मुझसे अन्य हैं ऐसा जाननेवाला कोई भी मनुष्य उनमें ऐसी बुद्धि नहीं करता कि यह मैं हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तस्याविद्यत्वेन विद्यापोह्यत्वे हेत्वन्तरम् आह -- **अविद्येति।** कुतो ऽस्याविद्या-कृतत्वं धर्माधर्म-कृतत्व-संभवाद् इत्याशङ्क्याह -- **देहादीति।** आत्मनो धर्मादि-कर्तृत्वस्याविद्यत्वान्नाविद्यां विना कर्मिणां देहाभिमानः संभवत्य् अतश् चात्मनः संघाते ऽहम्-अभिमानस्याविद्या-विद्यमानतेत्यर्थः। आत्मनो देहाद्य्-अभिमानस्याविद्यकत्वम् अन्वय-व्यतिरेकाभ्यां साधयन्व्यतिरेकं दर्शयति -- **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेहम् मुदलियवैयिऩ् सेर्क्कैयिल् उळ्ळ नाऩ् ऎऩ्ऱ अबिमाऩम् अवित्यैयिऩाल् आऩदु। उलगत्तिल् पसु मुद लियवैगळैक् काट्टिलुम् नाऩ् वेऱु। ऎऩ्ऩैक् काट्टिलुम् पसु मुदलियवैगळ् वेऱु ऎऩ्ऱु अऱिन्दवऩ् अवैगळिल् नाऩ् ऎऩ्ऱु ऒरुनाळुम् ऎण्णमाट्टाऩ्। (निऩैक्कमाट्टाऩ्) अऱिया मैयाल् स्ताणुविल् पुरुषऩै ऎव्वाऱु पार्क्किऱाऩो अव्वाऱे विवेगमऱ्ऱवऩ् तेह मुदलिय सेर्क्कैयिल् नाऩ् ऎऩ्ऱु पाविक्कलाम्। आऩाल् विवेगत्तुडऩ् कूडियवऩ् अव्वाऱु सॆय्यमाट्टाऩ्।
 
 </details>
 
@@ -1222,9 +1801,21 @@ And from this it becomes proved that the absolute cessation of mundane existence
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-Besides, since self-identification with the body is nothing but ignorance, therefore, when the (ignorance) ceases, there remains so possibility of re-birth, and so, mundane existence becomes impossible. The identification of the Self with the aggregate of body etc. is nothing but ignorance, because in common life it is not seen that anybody who knows, 'I am different from cattle etc., and the cattle etc. are different from me', entertains the notion of 'I' with regard to them.
+न जाननेवाला ही स्थाणुमें पुरुषकी भ्रान्तिके समान अविवेकके कारण; शरीरादि संघातमें मैं हूँ ऐसा आत्मभाव कर सकता है पर विवेकपूर्वक जाननेवाला नहीं कर सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अन्वयं दर्शयन्व्यतिरेकमनुवदति -- **अजानन्निति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् ऒरुवऩ् आत्मा वै पुत्र नामासि = पुत्तिरऩे! नी ऎऩ्ऩुडैय आत्मा, ऎऩ्ऱु पुत्तिरऩिडत्तिल् उळ्ळ (अगम्) उबसार (कौण) मागुम्। इव्वाऱु उबसारमाग कूऱप्पट्ट आत्माविऩाल् साप्पिडुदल् मुदलियवऱ्ऱैप् पोल् उण्मै याऩ कारियत्तैच् चॆय्य मुडियादु। ऎव्वाऱु ऎऩिल् उबसार वाक् यङ्गळागिय सिम्हम् अक्ऩि मुदलियवैगळ् मुक्य सिम्हम्, नॆरुप्पु मुदलियवैगळिऩ् कारियत्तै सॆय्याददु पोलागुम्।
 
 </details>
 
@@ -1238,7 +1829,7 @@ Besides, since self-identification with the body is nothing but ignorance, there
 
 <details><summary>गम्भीरानन्दः</summary>
 
-However, mistaken perceiving a stump to be a man, one may out of indiscrimination entertain the idea of 'I' with regard to the aggregate of body etc.; not so when perceiving them as distinct.
+As for that notion of considering the son to be oneself-as mentioned in, 'It is you yourself who is called the son' (Sa. Br. 14.9.4.26)-, that is a metaphor based on the relationship between the begotten and the begetter.
 
 </details>
 
@@ -1250,7 +1841,7 @@ However, mistaken perceiving a stump to be a man, one may out of indiscriminatio
 
 <details><summary>आनन्दगिरिः</summary>
 
-अर्जुनस्य क्षत्रियत्वादुक्तसंन्यासद्वारा ज्ञाननिष्ठायां मुख्यानधिकारेऽपि तं पुरस्कृत्याधिकारिभ्यस्तस्योपदिदिक्षितत्वादविरोधमभिप्रेत्याह -- **अहं त्वेति।**
+पुत्रे पितुर् अहं-धीवद् आत्मीये देहादावहंधीर्गौणीत्युक्तमनुवदति -- **यस्त्विति।** तत्र दृष्टान्त-श्रुतेर् गौणात्म-विषयत्वम् उक्तम् अङ्गीकरोति -- **स त्विति।**
 
 </details>
 
@@ -1263,13 +1854,20 @@ However, mistaken perceiving a stump to be a man, one may out of indiscriminatio
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As for that notion of considering the son to be oneself-as mentioned in, 'It is you yourself who is called the son' (Sa. Br. 14.9.4.26)-, that is a metaphor based on the relationship between the begotten and the begetter. And no real action like eating etc.can be accomplished through something considered metaphorically as the Self, just as actions of the real lion or fire (cannot be accomplished) by someone metaphorically thought of to be a lion or fire.
+And no real action like eating etc.can be accomplished through something considered metaphorically as the Self, just as actions of the real lion or fire (cannot be accomplished) by someone metaphorically thought of to be a lion or fire.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जैसे कि गौण सिंह और गौण अग्निरूप देवदत्त और बालकद्वारा; मुख्य सिंह और मुख्य अग्निका कार्य नहीं किया जा सकता। पू₀ -- स्वर्गादि अदृष्ट पदार्थोंके लिये कर्मोंका विधान करनेवाली श्रुतिका प्रमाणत्व होनेसे; यह सिद्ध होता है कि शरीरइन्द्रिय आदि गौण आत्माओंके द्वारा मुख्य आत्माके कार्य किये जाते हैं। उ₀ -- ऐसा कहना ठीक नहीं; क्योंकि उनका आत्मत्व अविद्याकर्तृक है। अर्थात् शरीर; इन्द्रिय आदि गौण आत्मा नहीं हैं ( किंतु मिथ्या हैं )।
+जैसे कि गौण सिंह और गौण अग्निरूप देवदत्त और बालकद्वारा; मुख्य सिंह और मुख्य अग्निका कार्य नहीं किया जा सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तर्हि देहादावपि तथैव स्वकीये स्याद् अहंधीर्गौणीत्याशङ्क्याह -- **गौणेनेति।** नहि स्वकीयेन पुत्रादिना गौणात्मना पितृ-भोजनादि-कार्यं क्रियते तथा देहादेर् अपि गौणात्मत्वे  
+तेन कर्तृत्वादिकार्यमात्मनो न वास्तवं सिद्ध्य्-अतीत्यर्थः। गौणात्मना मुख्यात्मनो नास्ति वास्तवं कार्यमित्य् अत्र दृष्टान्तम् आह -- **गौणेति।** नहि गौण-सिंहेन देवदत्तेन मुख्य-सिंह-कार्यं क्रियते नापि गौणाग्निना माणवकेन मुख्याग्नि-कार्यं दाह-पाकादि तथा देहादिना गौणात्मना मुख्यात्मनो न वास्तवं कार्यं कर्तृत्वादि कर्तुं शक्यमित्य् अर्थः।
 
 </details>
 
@@ -1288,7 +1886,21 @@ Objection: Since an injunction relating to an unseen result is valid, therefore,
 
 <details><summary>हरिकृष्णदासः</summary>
 
-पू₀ -- तो फिर ( इनमें आत्मभाव ) कैसे होता है उ₀ -- मिथ्या प्रतीतिसे ही सङ्गरहित आत्माकी सङ्गति मानकर; इनसे आत्मभाव किया जाता है क्योंकि उस मिथ्याप्रतीतिके रहते हुए ही उनमें आत्मभावकी सत्ता है; उसके अभावसे आत्मभावनाका भी अभाव हो जाता है। अभिप्राय यह कि मूर्ख अज्ञानियोंका ही अज्ञानकालमें मैं बड़ा हूँ ; मैं गौर हूँ इस प्रकार शरीरइन्द्रिय आदिके संघातमें आत्माभिमान देखा जाता है।
+पू₀ -- स्वर्गादि अदृष्ट पदार्थोंके लिये कर्मोंका विधान करनेवाली श्रुतिका प्रमाणत्व होनेसे; यह सिद्ध होता है कि शरीरइन्द्रिय आदि गौण आत्माओंके द्वारा मुख्य आत्माके कार्य किये जाते हैं। उ₀ -- ऐसा कहना ठीक नहीं; क्योंकि उनका आत्मत्व अविद्याकर्तृक है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्वर्ग-कामादि-वाक्य-प्रामाण्याद् आत्मनो देहाद्यतिरेक-ज्ञानात् तस्य च केवलस्याकर्तृत्वात् तत्-कर्तव्यं कर्म गौणैर् एव देहाद्यात्मभिः संपाद्यते नहि सत्य् एव श्रौतातिरेक-ज्ञाने देहादावात्मत्वमात्मनो मुख्यं युक्तम् इति चोदयति -- **अदृष्टेति।** न देहादीनामात्मत्वं गौणं तदीयात्मत्वस्याविद्यत्वेन मुख्यत्वाद् अतो न गौणात्मभिर् आत्म-कर्तव्यं कर्म क्रियते किंतु मिथ्यात्मभिर् इति परिहरति -- **नाविद्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सुवर्क्कम् मुदलिय अदिरुष्ट्ट पलऩै अडैवदऱ्काग कर् मङ्गळै विदित्त सुरुदि पिरमाणमाय् इरुप्पदाल्, सरीरम् इन्दि रिय मुदलिय कौण आत्मावैक् कॊण्डु मुक्य आत्मा कारि यम् सॆय्यलाम् ऎऩ्ऱु एऱ्पडुगिऱदु।
+
+इव्वाऱु कूऱुवदु सरियल्ल। एऩ् ऎऩिल् अदऩुडैय आत्म पावम् (नाऩ् ऎऩ्ऩुम् पावम्) अवित्यैयिऩाल् उण्डाऩदु। सरी रम् इन्दिरियम् कौण आत्मा अल्ल। (मित्तैये)
 
 </details>
 
@@ -1302,13 +1914,27 @@ Objection: Since an injunction relating to an unseen result is valid, therefore,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The body, organs, etc. are not the Self in a figurative sense. Objection: How then; Reply: Although the Self is devoid of relationship, still, by an ascription of relationship (to the Self), they (body etc.) come to be regarded as the Self, verily through a false notion.
+The body, organs, etc. are not the Self in a figurative sense. Objection: How then; Reply: Although the Self is devoid of relationship, still, by an ascription of relationship (to the Self), they (body etc.) come to be regarded as the Self, verily through a false notion. For, this identification (of body etc.) with the Self exists so long as the false notion is there, and ceases to exist when it is not there.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-परंतु मैं शरीरादि संघातसे अलग हूँ ऐसा समझनेवाले विवेकशीलोंकी; उस समय शरीरादि संघातमें अहंबुद्धि नहीं होती। सुतरां; मिथ्याप्रतीतिके अभावसे देहात्मबुद्धिका अभाव हो जानेके कारण; यह सिद्ध होता है कि शरीरादिमें आत्मबुद्धि अविद्याकृत ही है; गौण नहीं।
+अर्थात् शरीर; इन्द्रिय आदि गौण आत्मा नहीं हैं ( किंतु मिथ्या हैं )। पू₀ -- तो फिर ( इनमें आत्मभाव ) कैसे होता है उ₀ -- मिथ्या प्रतीतिसे ही सङ्गरहित आत्माकी सङ्गति मानकर; इनसे आत्मभाव किया जाता है क्योंकि उस मिथ्याप्रतीतिके रहते हुए ही उनमें आत्मभावकी सत्ता है; उसके अभावसे आत्मभावनाका भी अभाव हो जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् एव विवृण्वन्नञर्थं स्फुटयति -- **न गौणा इति।** कथं तर्हि देहादि-विषयात्मत्व-प्रथेत्याशङ्क्याविद्या-कृतेत्यादिहेतुं विभजते -- **कथं तर्हीति।** देहादीनामनात्मनाम् एव सताम् आत्मत्वं मिथ्याप्रत्ययकृतमित्य् अत्रान्वय-व्यतिरेकावुदाहरति -- **तद्भाव इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिऩ् ऎव्वाऱु?
+
+मित्या ञाऩत्तिऩालेये असङ्गमागिय आत्माविऱ्कु सङ्ग आत्मत्तुवम् एऱ्पडुगिऱदु। आगैयाल् मित्या ञाऩम् इरुक्कुम् वरै (उडम्बु मुदलियवै) आत्मावागक् कॊळ्ळप्पडुगिऩ्ऱऩ। मित्या ञाऩम् अऴिन्दुविडिल् (उडम्बु मुदलियवैगळिल् उळ्ळ) आत्मा ऎऩ्ऱ पुत्ति नीङ्गिविडुगिऱदु।
 
 </details>
 
@@ -1322,7 +1948,25 @@ The body, organs, etc. are not the Self in a figurative sense. Objection: How th
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For, this identification (of body etc.) with the Self exists so long as the false notion is there, and ceases to exist when it is not there. So long as ignorance lasts, identification of the Self with the aggregate of body and organs is seen only in the case of non-discriminating, immature, ignorant poeple who say, 'I am tall', 'I am fair'.
+So long as ignorance lasts, identification of the Self with the aggregate of body and organs is seen only in the case of non-discriminating, immature, ignorant poeple who say, 'I am tall', 'I am fair'. But in the case of discriminating persons who possess the knowledge, 'I am different from the aggregate of body etc.', there does not arise the idea of egoism with regard to the body etc. at that time (i.e. simultaneously with that knowledge).
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह कि मूर्ख अज्ञानियोंका ही अज्ञानकालमें मैं बड़ा हूँ ; मैं गौर हूँ इस प्रकार शरीरइन्द्रिय आदिके संघातमें आत्माभिमान देखा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+उक्ते ऽन्वये शास्त्रीय-संस्कार-शून्यानाम् अनुभवं प्रमाणयति -- **अविवेकिनाम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अक्ञाऩ कालत्तिल् विवेगमऱ्ऱमन्द पुत्ति उळ्ळवर्गळुक्कु नाऩ् पॆरियवऩ्, नाऩ् कौरवमाऩवऩ् ऎऩ्ऱु तेहम् मुदलियवऱ्ऱिऩ् सेर्क्कैयिल् नाऩ् ऎऩ्ऱ ऎण्णम् तोऩ्ऱुम्। आऩाल् नाऩ् सरीरम् मुदलिय सङ्गादत्तैक् काट्टिलुम् वेऱु ऎऩ्ऱ अऱिवु उडैय विवेगिगळुक्कु अन्द समयत्तिल् सरीरम् मुदलिय सङ्गादत्तिल् नाऩ् ऎऩ्ऱ पुत्ति तोऩ्ऱादु।
 
 </details>
 
@@ -1336,13 +1980,29 @@ For, this identification (of body etc.) with the Self exists so long as the fals
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But in the case of discriminating persons who possess the knowledge, 'I am different from the aggregate of body etc.', there does not arise the idea of egoism with regard to the body etc. at that time (i.e. simultaneously with that knowledge).
+Hence, since it (i.e. identification of the Self with the body etc.) ceases in the absence of the false notion, therefore it is a creation of that (false notion), and not a figurative notion. It is only when the common and the uncommon features of the lion and Devadatta, or of fire and the boy, are known distinctly, that a figurative notion or verbal expression can occur; not when the common and the uncommon features are unknown.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जिनकी समानता और विशेषता अलगअलग समझ ली गयी है; ऐसे सिंह और देवदत्तमें या अग्नि और बालक आदिमें ही गौण प्रतीति या गौण शब्दका प्रयोग हो सकता है जिनकी समानता और विशेषता नहीं समझी गयी उनमें नहीं। तुमने जो कहा कि श्रुतिको प्रमाणरूप माननेसे यह पक्ष सिद्ध होता है कि वह भी ठीक नहीं क्योंकि उसकी प्रमाणता अदृष्टविषयक है।
+परंतु मैं शरीरादि संघातसे अलग हूँ ऐसा समझनेवाले विवेकशीलोंकी; उस समय शरीरादि संघातमें अहंबुद्धि नहीं होती। सुतरां; मिथ्याप्रतीतिके अभावसे देहात्मबुद्धिका अभाव हो जानेके कारण; यह सिद्ध होता है कि शरीरादिमें आत्मबुद्धि अविद्याकृत ही है; गौण नहीं। जिनकी समानता और विशेषता अलगअलग समझ ली गयी है; ऐसे सिंह और देवदत्तमें या अग्नि और बालक आदिमें ही गौण प्रतीति या गौण शब्दका प्रयोग हो सकता है जिनकी समानता और विशेषता नहीं समझी गयी उनमें नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+व्यतिरेके ऽपि दर्शिते  
+शास्त्राभिज्ञानामनुभवम् अनुकूलयति -- **नत्विति।** अन्वय-व्यतिरेकाभ्यामनुभवानुसारिणां सिद्धमर्थमुपसंहरति -- **तस्माद् इति।** तत्-कृत एव देहादावहं-प्रत्यय इति शेषः। किञ्च व्यवहार-भूमौ भेद-ग्रहस्य गौणत्व-व्यापकत्वात्  
+तस्य प्रकृते ऽभावान्न देहादावहं-शब्द-प्रत्ययौ गौणावित्याह -- **पृथग् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् मित्या पुत्ति इऩ्मैयाल् तेहात्म पुत्तियुम् नीङ्गिविडुवदाल् सरीरत्तिल् उळ्ळ नाऩ् ऎऩ्ऱ पुत्ति अवित्यैयिऩाल् एऱ्पट्टदे अऩ्ऱि कौण विरुत्तियिऩाल् अल्ल ऎऩ्ऱु सित्तिक्किऱदु।
+
+ऎदऩिडत्तिल् विसेषमागवुम्, सामाऩ्यमागवुम् तऩित्तऩि याग अऱियप्पडुगिऱदो अप्पॊऴुदु ताऩ् सिम्ह तेवदत्तऩ्, अक्ऩि माणाक्कऩ् ऎऩ्ऱ कौण पुत्तियो अल्लदु कौण सप्त पिरयोगमो इरुक्कुम्। सामाऩियम् ऎऩ्ऱु विसेषम् किरहिक्कप्पडाद पोदु एऱ्पडादु।
 
 </details>
 
@@ -1357,13 +2017,26 @@ But in the case of discriminating persons who possess the knowledge, 'I am diffe
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence, since it (i.e. identification of the Self with the body etc.) ceases in the absence of the false notion, therefore it is a creation of that (false notion), and not a figurative notion. It is only when the common and the uncommon features of the lion and Devadatta, or of fire and the boy, are known distinctly, that a figurative notion or verbal expression can occur; not when the common and the uncommon features are unknown.
+As for the argument that (the figurative notion should be accepted) on the authority of the Vedas, we say, 'No', because their validity concerns unseen results. The validity of the Vedas holds good only with regard to matters concerning the relation between ends and means of Agnihotra etc., which are not known through such valid means of knowledge as direct perception; but not with regard to objects of direct perception etc., because the validity of the Vedas lies in revealing what is beyond direct perception.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अर्थात् प्रत्यक्षादि प्रमाणोंसे उपलब्ध न होनेवाले अग्निहोत्रादिके; साध्य; साधन और सम्बन्धके विषयमें ही श्रुतिकी प्रमाणता है प्रत्यक्षादि प्रमाणोंसे उपलब्ध हो जानेवालेविषयोंमें नहीं। क्योंकि श्रुतिकी प्रमाणता अदृष्ट विषयको दिखलानेके लिये ही है ( अर्थात् अप्रत्यक्ष विषयको बतलाना ही उसका काम है )।
+तुमने जो कहा कि श्रुतिको प्रमाणरूप माननेसे यह पक्ष सिद्ध होता है कि वह भी ठीक नहीं क्योंकि उसकी प्रमाणता अदृष्टविषयक है। अर्थात् प्रत्यक्षादि प्रमाणोंसे उपलब्ध न होनेवाले अग्निहोत्रादिके; साध्य; साधन और सम्बन्धके विषयमें ही श्रुतिकी प्रमाणता है प्रत्यक्षादि प्रमाणोंसे उपलब्ध हो जानेवालेविषयोंमें नहीं। क्योंकि श्रुतिकी प्रमाणता अदृष्ट विषयको दिखलानेके लिये ही है ( अर्थात् अप्रत्यक्ष विषयको बतलाना ही उसका काम है )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अदृष्ट-विषय-चोदनाप्रामाण्यात् कर्तुर् आत्मनो व्यतिरेकावधारणात् तस्य देहादावहम्-अभिमानस्य गौणतेत्युक्तमनुवदति -- **यत्त्विति।  
+,श्रुति-प्रामाण्यस्याज्ञातार्थ-विषयत्वान् मानान्तर-सिद्धे व्यतिरिक्तात्मनि चोदनाप्रामाण्याभावान्न तद् अवष्टम्भेन देहादावात्माभिमानस्य गौणतेत्युत्तरम् आह --** न तद् इति। **श्रुति-प्रामाण्यस्यादृष्ट-विषयत्वं स्पष्टयति --** प्रत्यक्षादीति। **अज्ञातार्थ-ज्ञापकं प्रमाणम् इति स्थितेर् न ज्ञाते श्रुति-प्रामाण्यमित्याह --** अदृष्टेति। **अज्ञात-साध्य-साधन-संबन्ध-बोधिनः शास्त्रस्यातिरिक्तात्मन्यौदासीन्ये फलितम् आह --** तस्माद् इति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सुरुदि पिरमाणत्ताल् इन्द पक्षमाऩदु सित्तिक्किऱदु ऎऩ्ऱु कूऱियदु सरियल्ल। एऩॆऩिल् अन्द पिरमाणम् अदिरुष्ट्ट विषयत्तैक् कुऱित्तदागुम्। पिरत्यक्षादि पिरमाणङ्गळुक्कु ऎट्टाद विषयङ्गळागिय अक्ऩि होत्तिरादि सात्य, सादऩ सम् पन्द विषयत्तिलेये सुरुदि पिरमाणमागुम्। एऩॆऩिल् अदिरुष्ट्ट विषयत्तै तॆरिविप्पदऱ्कागवे सुरुदिप् पिरमाणम् आगुम्। पिरत्यक्षादि पिरमाऩङ्गळाल् अऱियप्पडुम् विषयत्तिल् इल्लै।
 
 </details>
 
@@ -1377,13 +2050,28 @@ Hence, since it (i.e. identification of the Self with the body etc.) ceases in t
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As for the argument that (the figurative notion should be accepted) on the authority of the Vedas, we say, 'No', because their validity concerns unseen results.
+Therefore it is not possible to imagine that the idea of egism with regard to the aggregate of body etc., arising from an obviously of false knowledge, is a figurative notion.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 सुतरां देहादिसंघातमें; प्रत्यक्ष ही मिथ्या ज्ञानसे होनेवाली अहंप्रतीतिको; गौण मानना नहीं बन सकता। क्योंकि अग्नि ठण्डा है या अप्रकाशक है ऐसा कहनेवाली सैकड़ों श्रुतियाँ भी प्रमाणरूप नहीं मानी जा सकतीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**अन्वय-व्यतिरेकाभ्यां दृष्टो मिथ्या-ज्ञान-निमित्तो देहादि-संघातो ऽहं-प्रत्ययस्तस्येति यावत्।  
+अन्य-विषयत्वाच् चोदनाया नातिरिक्तात्म-विषयतेत्युक्तम् इदानीं तद् विषयत्वाङ्गीकारे ऽपि न तन्-निर्वोढुं शक्यं प्रत्यक्ष-विरोधाद् इत्याह --** नहीति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् तेहादि सङ्गादत्तिल् पिरत्यक्षमागवे मित्या ञाऩत्तिऩाल् तोऩ्ऱुम् अगम् (नाऩ्)ऎऩ्ऱ पुत्तियै कौणम् ऎऩ्ऱु कूऱुवदु पॊरुन्दादु।
+
+अक्ऩियाऩदु कुळिर्च्चियागवुम् पिरगासमऱ्ऱदायुम् इरुक्किऱदु ऎऩ्ऱु नूऱ्ऱुक्कणक्काऩ सुरुदिगळ् कूऱिऩालुम्, अन्द सुरुदिगळ् पिरमाणमाग आगादु। सुरुदियिल् अक्ऩि कुळिर्च्चि याऩदु, पिरगासमऱ्ऱदु ऎऩ्ऱु कूऱियिरुन्दालुम् अन्द सुरुदिक्कु वेऱु ऒरु अर्त्तत्तैक् काट्टुवदऱ्काग ऎऩ्ऱु ऎडुत्तुक्कॊळ्ळ वेण्डुम्। एऩॆऩिल् वेऱु विदमाग अदऩुडैय पिरमाणम् सित्तिक्कादु। पिरत्यक्षम् मुदलिय वेऱु पिरमाणत्तिऱ्कु विरोद मागवो सुरुदियिऩुडैय तऩदु वसऩत्तिऱ्कु विरुत्तमागवो सुरुदियिऩुडैय अर्त्तत्तैक् कल्बऩै सॆय्वदु उसिदमल्ल।
 
 </details>
 
@@ -1397,13 +2085,13 @@ As for the argument that (the figurative notion should be accepted) on the autho
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The validity of the Vedas holds good only with regard to matters concerning the relation between ends and means of Agnihotra etc., which are not known through such valid means of knowledge as direct perception; but not with regard to objects of direct perception etc., because the validity of the Vedas lies in revealing what is beyond direct perception. Therefore it is not possible to imagine that the idea of egism with regard to the aggregate of body etc., arising from an obviously of false knowledge, is a figurative notion.
+Surely, even a hundred Vedic texts cannot become valid if they assert that fire is cold or non-luminous! Should a Vedic text say that fire is cold or non-luminous, even then one has to assume that the intended meaning of the text is different, for otherwise (its) validity cannot be maintained; but one should not assume its meaning in a way that might contradict some other valid means of knowledge or contradict its own statement.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यदि श्रुति ऐसा कहे कि अग्नि ठण्डा है अथवा अप्रकाशक है तो ऐसा मान लेना चाहिये कि श्रुतिको कोई और ही अर्थ अभीष्ट है। क्योंकि अन्य प्रकारसे उसकी प्रामाणिकता सिद्ध नहीं हो सकती।
+यदि श्रुति ऐसा कहे कि अग्नि ठण्डा है अथवा अप्रकाशक है तो ऐसा मान लेना चाहिये कि श्रुतिको कोई और ही अर्थ अभीष्ट है। क्योंकि अन्य प्रकारसे उसकी प्रामाणिकता सिद्ध नहीं हो सकती। परंतु प्रत्यक्षादि अन्य प्रमाणोंके विरुद्ध या श्रुतिके अपने वचनोंके विरुद्ध श्रुतिके अर्थकी कल्पना करना उचित नहीं।
 
 </details>
 
@@ -1416,13 +2104,27 @@ The validity of the Vedas holds good only with regard to matters concerning the 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Surely, even a hundred Vedic texts cannot become valid if they assert that fire is cold or non-luminous!
+Objection: May it not be said that since actions are undertaken by one possessed of a false idea of agentship, therefore, when the agent ceases to be so \['According to you (the Vedantin), an ignorant man alone can be an agent. Therefore, when he becomes illumined, he will cease to be ignorant and conseently the Vedas will cease to be valid for him.'\] the Vedas will become invalid; Reply: No, since the Vedas become logically meaningful in respect of knowledge of Brahman.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-परंतु प्रत्यक्षादि अन्य प्रमाणोंके विरुद्ध या श्रुतिके अपने वचनोंके विरुद्ध श्रुतिके अर्थकी कल्पना करना उचित नहीं। पू₀ -- कर्म मिथ्या ज्ञानयुक्त पुरुषद्वारा ही किये जानेवाले हैं; ऐसा माननेसे वास्तवमें कर्ताका अभाव हो जानेके कारण श्रुतिकी अप्रमाणता ( अनर्थकता ) ही सिद्ध होती है ऐसा कहें तो उ₀ -- नहीं; क्योंकि ब्रह्मविद्यामें उसकी सार्थकता सिद्ध होती है।
+पू₀ -- कर्म मिथ्या ज्ञानयुक्त पुरुषद्वारा ही किये जानेवाले हैं; ऐसा माननेसे वास्तवमें कर्ताका अभाव हो जानेके कारण श्रुतिकी अप्रमाणता ( अनर्थकता ) ही सिद्ध होती है ऐसा कहें तो उ₀ -- नहीं; क्योंकि ब्रह्मविद्यामें उसकी सार्थकता सिद्ध होती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**अपौरुषेयायाः श्रुतेर् असंभावित-दोषाया मानान्तर-विरोधे ऽपि प्रामाण्यमप्रत्याख्येयमित्य् अभिप्रेत्याह --** यदीति। **स्वार्थं बोधयन्त्याः श्रुतेर् अविरोधापेक्षत्वाद् विरुद्धार्थ-वादित्वे तत्परिहाराय विवक्षितमर्थान्तरमविरुद्धं तस्याः स्वीकर्तव्यं विरोधे तत्प्रामाण्यानुपपत्तेर् इत्य् आह --** तथापीति। **अविरोधम् अवधा\[धी\]र्य श्रुत्य्-अर्थ-कल्पना न युक्तेति व्यावर्त्यम् आह --** नत्विति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्ममाऩदु मित्या ञाऩमुडैय पुरुषऩाल् अल्लवा सॆय्यप्पडुगिऱदु। अव्वाऱागिल् उण्मैयिल् कर्त्ता इल्लै ऎऩ्बदाल् सुरुदिक्कु पिरमाण्य तऩ्मै इल्लामल् पोय्विडुमे ऎऩ्ऱाल्।
+
+अव्वाऱु अल्ल। एऩॆऩिल् पिरह्म वित्यैक्कु पयऩ् पडुवदाल्।
 
 </details>
 
@@ -1435,13 +2137,25 @@ Surely, even a hundred Vedic texts cannot become valid if they assert that fire 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Should a Vedic text say that fire is cold or non-luminous, even then one has to assume that the intended meaning of the text is different, for otherwise (its) validity cannot be maintained; but one should not assume its meaning in a way that might contradict some other valid means of knowledge or contradict its own statement. Objection: May it not be said that since actions are undertaken by one possessed of a false idea of agentship, therefore, when the agent ceases to be so \['According to you (the Vedantin), an ignorant man alone can be an agent. Therefore, when he becomes illumined, he will cease to be ignorant and conseently the Vedas will cease to be valid for him.'\] the Vedas will become invalid; Reply: No, since the Vedas become logically meaningful in respect of knowledge of Brahman. \[Though the Vedic injunctions about rituals etc. be inapplicable in the case of an enlightened person, still they have empirical validity before enlightenment. Besides, the Vedas have real validity with regard to the knowledge of Brahman.\] Objection: May it not be said that there arises the contingency of the Vedic texts enjoining knowledge of Brahman becoming as invalid as those texts enjoining rites and duties; Reply: No, since there cannot possibly be any notion which can remove (the knowledge of Brahman).
+\[Though the Vedic injunctions about rituals etc. be inapplicable in the case of an enlightened person, still they have empirical validity before enlightenment. Besides, the Vedas have real validity with regard to the knowledge of Brahman.\] Objection: May it not be said that there arises the contingency of the Vedic texts enjoining knowledge of Brahman becoming as invalid as those texts enjoining rites and duties; Reply: No, since there cannot possibly be any notion which can remove (the knowledge of Brahman).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 पू₀ -- कर्मविधायक श्रुतिकी भाँति ब्रह्मविद्याविधायक श्रुतिकी अप्रमाणताका प्रसङ्ग आ जायगा; ऐसा माने तो उ₀ -- यह ठीक नहीं; क्योंकि उसका कोई बाधक प्रत्यय नहीं हो सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**अविद्यावत्कर्तृकं कर्मेति त्वयोपगमाद् उत्पन्नायां विद्यायामविद्या-भावे तद् अधीन-कर्तुरभावाद् अन्तरेण कर्तारम् अनुष्ठानासिद्धौ कर्मकाण्डाप्रामाण्यमित्य् अध्ययन-विधि-विरोधः स्याद् इति शङ्कते --** कर्मण इति। **कर्म-काण्ड-श्रुतेर् विद्योदयात् पूर्वं व्यावहारिक-प्रामाण्यस्य तात्त्विक-प्रामाण्याभावे ऽपि संभवाद् ब्रह्म-काण्ड-श्रुतेश् च तात्त्विक-प्रामाण्यस्य ब्रह्म-विद्या-जनकत्वेनोपपन्नत्वान्नाध्ययन-विधि-विरोध इति परिहरति --** न ब्रह्मेति। **कर्म-काण्डश्रुतेस्तात्त्विक-प्रामाण्याभावे ब्रह्म-काण्ड-श्रुतेर् अपि तद् असिद्धिर् अविशेषाद् इति शङ्कते --** कर्मेति। **उत्पन्नाया ब्रह्म-विद्याया बाधकाभावेन प्रमाणत्वात्तद्धेतुश्रुतेस्तात्त्विकं प्रामाण्यम् इति दूषयति --** न बाधकेति। **ब्रह्म-विद्याया बाधकानुपपत्तिं दृष्टान्तेन साधयति --** यथेति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मत्तै विदिक्किऩ्ऱ सुरुदिबोल् पिरह्मवित्या सुरुदियुम् पिरमाणम् आगामल् आगिविडुमे ऎऩिल्
 
 </details>
 
@@ -1466,6 +2180,19 @@ Unlike the manner in which the idea of egoism with regard to the aggregate of bo
 
 </details>
 
+<details><summary>आनन्दगिरिः</summary>
+
+**देहादि-संघातवद् इत्यपेरर्थः।  
+लौकिकावगतेरिवात्मावगतेर् अपि फला-व्यतिरेकमुदाहरणेन स्फोरयति --** यथेति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु कूऱुवदु सरियल्ल। एऩ् ऎऩिल् अदै पादिक्कुम् (नीक्कुम्) पुत्ति इल्लाददिऩाल्। ऎव्वाऱु पिरह्म वित्यैयै विदिक्कुम् सुरुदियिऩाल् आत्मसाक्षात्कारम् अडैन्दवऩुक्कु तेहम् मुदलिय सङ्गादत्तिल् उळ्ळ आत्मबुत्ति पादिक्कप् पडुगिऱदो अव्वाऱु आत्माविल् एऱ्पट्ट आत्म (नाऩ् ऎऩ्ऱ) पावऩै ऎदऩालुम्, ऎप्पॊऴुदुम् ऎव्विदमागवुम् पादिक्क (नीक्क) मुडियादु। आत्मक्ञाऩत्तिऱ्कु आत्मावे पलऩागुम्। अदऱ्कु वेऱु पलऩ् किडैयादु। ऎव्वाऱु अक्ऩि उष्णमायुम् पिरगासमायुम् इरुप्पदु पोल् आगुम्।
+
+</details>
+
 </details>
 
   
@@ -1475,19 +2202,27 @@ Unlike the manner in which the idea of egoism with regard to the aggregate of bo
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Besides, the Vedic texts enjoining rites (and duties) etc. are not invalid, because they, through the generation of successively newer tendencies by eliminating the successively preceding tendencies, are meant for creating the tendency to turn towards the indwelling Self. \[The Vedic injunctions make people up rituals etc. by giving up their earlier worldly tendencies. Thery their minds become purified. The purified mind then aspires to know the indwelling Self. Thus, since the ritualistic injunctions are meant for making a person turn towards the knowledge ofthe indwelling Self, they are not invalid.\] Although the means be unreal (in itself), still it may be meaningful in relation to the truth of the purpose it serves, as are the eulogistic sentences (arthavada) \[See note on p. 40.-Tr.\] occuring along with injunctions. Even in the world, when it becomes necessary to make to child or a lunatic drink milk etc. it is said that it will help growth of hair \[Cuda, lit. hair on the top of the head; or single lock of hair left on the crown of the head after tonsure. See V.S.A.\] etc.!
+Besides, the Vedic texts enjoining rites (and duties) etc. are not invalid, because they, through the generation of successively newer tendencies by eliminating the successively preceding tendencies, are meant for creating the tendency to turn towards the indwelling Self.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसके सिवा ( वास्तवमें ) कर्मविधायक श्रुति भी अप्रामाणिक नहीं है; क्योंकि वह पूर्वपूर्व ( स्वाभाविक ) प्रवृत्तियोंको रोकरोककर उत्तरोत्तर नयीनयी ( शास्त्रीय ) प्रवृत्तिको उत्पन्न करती हुई ( अन्तमें अन्तःकरणकी शुद्धिद्वारा साधकको ) अन्तरात्माके सम्मुख करनेवाली प्रवृत्ति उत्पन्न करती है। अतः उपाय मिथ्या होते हुए भी; उपेयकी सत्यतासे; उसकी सत्यता ही है जैसे कि विधिवाक्यके अन्तमें कहे जानेवाले अर्थवादवाक्योंकी सत्यता मानी जाती है।
+इसके सिवा ( वास्तवमें ) कर्मविधायक श्रुति भी अप्रामाणिक नहीं है; क्योंकि वह पूर्वपूर्व ( स्वाभाविक ) प्रवृत्तियोंको रोकरोककर उत्तरोत्तर नयीनयी ( शास्त्रीय ) प्रवृत्तिको उत्पन्न करती हुई ( अन्तमें अन्तःकरणकी शुद्धिद्वारा साधकको ) अन्तरात्माके सम्मुख करनेवाली प्रवृत्ति उत्पन्न करती है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-उक्तेऽर्थे दाशमिकं वाक्यमनुकूलयति -- **उक्तंचेति।**
+**फलम् अज्ञान-निवृत्तिः। कर्मविधिश्रुतिवदित्य् उक्तं दृष्टान्तं विघटयति --** न चेति। **अनादि-काल-प्रवृत्त-स्वाभाविक-प्रवृत्तिव्यक्तीनां प्रतिबन्धेन यागाद्य्-अलौकिक-प्रवृत्ति-व्यक्तीर् जनयति;  
+कर्म-काण्डश्रुतिस्तज्-जननं च चित्त-शुद्धि-द्वारा प्रत्यग्-आत्माभिमुख्य-प्रवृत्तिम् उत्पादयति; तथाच कर्म-विधि-श्रुतीनां पारंपर्येण प्रत्यगात्म-ज्ञानार्थत्वात् तात्त्विक-प्रामाण्य-सिद्धिर् इत्यर्थः।  
+नन्व् एवम् अपि श्रुतेर् मिथ्यात्वाद्धूमाभासवद् अप्रामाण्यम् इति चेन्नेत्याह --** मिथ्यात्वे ऽपीति। **स्वरूपेणासत्यत्वे ऽपि सत्योपेय-द्वारा प्रामाण्यमित्यत्र दृष्टान्तम् आह --** यथेति। **मन्त्रार्थ-वादेतिहास-पुराणानां श्रुते ऽर्थे प्रामाण्याभावे ऽपि शेषिविध्य्-अनुरोधेन प्रामाण्य-वत् प्रकृते ऽपि श्रुतेः स्वरूपेणासत्याया विषय-सत्यतयाः सत्यत्वे प्रामाण्यमविरुद्धमित्यर्थः वाक्यस्य शेषिविध्य्-अनुरोधेन प्रामाण्यं नालौकिकमित्याह --** लोके ऽपीति। **कर्म-काण्ड-श्रुतीनाम् उक्त-रीत्या परं-परया प्रामाण्ये ऽपि साक्षात्प्रामाण्यमुपेक्षितमित्याशङ्क्याह --** प्रकारान्तरेति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मविदि सुरुदियुम् पिरमाणमऱ्ऱदाग आगादु। एऩॆऩिल् मुन्दिय। मुन्दिय (स्वाबाविगमाऩ) पिरविर्त्तिगळैत् तडुत्तु पुदिय पुदिय मुयऱ्सिगळै उण्डाक्कि (अन्दक्करण सुत्ति वायिला क) अन्दरात्मावै ऎदिर्नोक्कि तिरुप्पुवदऱ्काऩ मुयऱ्सियै युम् ऊक्कत्तैयुम् कॊडुक्क वल्लदाय् इरुक्किऱदु। उबायङ्गळ् (करुविगळ्) मित्तैयाय् इरुन्दालुम् उबायम् अदावदु पलऩ् सत् यमाय् इरुक्किऱदु। आगैयाल् उबायमुम् सत्यमे ऎऩप्पडुगिऱ तु।अव्वाऱे विदि वाक्कियत्तिऩ् मुडिविल् कूऱप्पडुम् अर्त्त वाक्कियङ्गळुम् सत्यम् ऎऩ्ऱु आगिऱदु।
 
 </details>
 
@@ -1498,15 +2233,15 @@ Besides, the Vedic texts enjoining rites (and duties) etc. are not invalid, beca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-Before the dawn of Knowledge, the (ritualistic) Vedic texts concerned with a different situation \[The situation obtaining before the dawn of Self-knowledge.\] are also as valid in themselves as are direct perception etc. occuring due to Self-identification with the body etc. On the other hand, as for your view 'The Self, though inactive by Itself, acts through Its mere proximity; and that itself constitutes agentship of the Self in the primary sense. Just as it is well known that a king, though not himself engaged in a battle, is, merely by virtue of his being in charge, said to be fighting when his soldiers are fighting, and that he is victorious or defeated; similarly, as the ;nder of an army acts through his mere orders, and it is seen that the results of the actions accrue to the king or to the ;nder; or, just as the actions of the priests are ascribed to the sacrificer,-in that very manner are the actions done by the body etc. ought to be of the Self because the result of those actions accrues to the Self.
+अतः उपाय मिथ्या होते हुए भी; उपेयकी सत्यतासे; उसकी सत्यता ही है जैसे कि विधिवाक्यके अन्तमें कहे जानेवाले अर्थवादवाक्योंकी सत्यता मानी जाती है।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-लोकव्यवहारमें भी ( देखा जाता है कि ) उन्मत्त और बालक आदिको दूध आदि पिलानेके लिये चोटी बढ़ने आदिकी बात कही जाती है।
+उलगत्तिल् सिऱुवर्गळ् उऩ्मत्तर्गळ् मुदलियोर्गळैक् कुडिक्कच् चॆय्वदऱ्कु पाल् कुडित्ताल् मुडि वळरुम् पोऩ्ऱवार्त् तैगळ् कूऱुवदु पोलागुम्।
 
 </details>
 
@@ -1519,13 +2254,25 @@ Before the dawn of Knowledge, the (ritualistic) Vedic texts concerned with a dif
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And, as the agentship of a magnet which, in fact, is not active, is attributed to it in the primary sense because it causes a piece of iron to move, similar is the agentship of the Self'-that is wrong, since it will amunt to an inactive entity becoming an agent.
+\[The Vedic injunctions make people up rituals etc. by giving up their earlier worldly tendencies. Thery their minds become purified. The purified mind then aspires to know the indwelling Self. Thus, since the ritualistic injunctions are meant for making a person turn towards the knowledge ofthe indwelling Self, they are not invalid.\] Although the means be unreal (in itself), still it may be meaningful in relation to the truth of the purpose it serves, as are the eulogistic sentences (arthavada) \[See note on p. 40.-Tr.\] occuring along with injunctions. Even in the world, when it becomes necessary to make to child or a lunatic drink milk etc. it is said that it will help growth of hair \[Cuda, lit. hair on the top of the head; or single lock of hair left on the crown of the head after tonsure. See V.S.A.\] etc.! Before the dawn of Knowledge, the (ritualistic) Vedic texts concerned with a different situation \[The situation obtaining before the dawn of Self-knowledge.\] are also as valid in themselves as are direct perception etc. occuring due to Self-identification with the body etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा आत्मज्ञान होनेसे पहले; देहाभिमाननिमित्तक प्रत्यक्षादि प्रमाणोंके प्रमाणत्वकी भाँति प्रकारान्तरमें स्थित,( कर्मविधायक ) श्रुतियोंकी साक्षात् प्रमाणता भी सिद्ध होती है।
+लोकव्यवहारमें भी ( देखा जाता है कि ) उन्मत्त और बालक आदिको दूध आदि पिलानेके लिये चोटी बढ़ने आदिकी बात कही जाती है। तथा आत्मज्ञान होनेसे पहले; देहाभिमाननिमित्तक प्रत्यक्षादि प्रमाणोंके प्रमाणत्वकी भाँति प्रकारान्तरमें स्थित,( कर्मविधायक ) श्रुतियोंकी साक्षात् प्रमाणता भी सिद्ध होती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**आत्म-ज्ञानोदयात् प्राग्-अवस्था प्रकारान्तरं; तत्र स्थितानां कर्म श्रुतीनाम् अज्ञात-संबन्ध-बोधकत्वेन साक्षाद् एव प्रामाण्यम् इष्टम् इत्यर्थः। ज्ञानात् पूर्वं कर्म-श्रुतीनां व्यावहारिक-प्रामाण्ये दृष्टान्तम् आह --** प्राग् इति। **प्रातीतिक-कर्तृत्वस्याविद्यकत्वेऽपि श्रुति-प्रामाण्यमप्रत्यूहमित्युक्तं संप्रति कर्तृत्वस्य प्रकारान्तरेण पारमार्थिकत्वमुत्थापयति --** यत्त्विति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्मक्ञाऩम् उण्डावदऱ्कु मुऩ् तेह अबिमाऩत्ताल् पिरत्यक्षम् मुदलिय पिरमाणङ्गळुक्कु वेऱु वगैयिले उळ्ळ (कर्मत्तै विदिक्कुम्) सुरुदिक्कु पिरमाणत् तऩ्मै अमैन्दुळ्ळदु।
 
 </details>
 
@@ -1538,15 +2285,21 @@ And, as the agentship of a magnet which, in fact, is not active, is attributed t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Objection: May not agentship be of various kinds; Reply: No, for in the case of the 'king' and others it is seen that they have agentship even in the primary sense. As for the king, he fights even through his personal engagement.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 तुम जो यह मानते हो; कि आत्मा स्वयं क्रिया न करता हुआ भी सन्निधिमात्रसे कर्म करता है; यही आत्माका मुख्य कर्तापन है। जैसे राजा स्वयं युद्ध न करते हुए भी सन्निधिमात्रसे ही अन्य योद्धाओंके युद्ध करनेसे राजा युद्ध करता है ऐसे कहा जाता है तथा वह जीत गया; हार गया ऐसे भी कहा जाता है। इसी प्रकार सेनापति भी केवल वाणीसे ही आज्ञा करता है। फिर भी राजा और सेनापतिका उस क्रियाके फलसे सम्बन्ध होता देखा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**स्व-व्यापाराभावे संनिधि-मात्रेण कुतो मुख्यं कर्तृत्वम् इत्य् आशङ्क्य दृष्टान्तम् आह --** यथेति। **स्वयम् अयुध्यमानत्वे कथं तत्फलवत्त्वमित्याशङ्क्य प्रसिद्धि-वशाद् इत्य् आह --** जित इति। **कायिक-व्यापाराभावे ऽपि कर्तृत्वस्य मुख्यत्वे दृष्टान्तम् आह --** सेनापतिर् इति। **तस्यापि फलवत्त्वं राजवदविशिष्टमित्याह --** क्रियेति। **अन्य-कर्मणान्यस्य संनिहितस्य मुख्ये कर्तृत्वे वैदिकम् उदाहरणम् आह --** यथा चेति। **कथ-मृत्विजां कर्म यजमानस्येत्याशङ्क्याह --** तत्-फलस्येति। **स्व-व्यापाराद् ऋते संनिधेर् एवान्य-व्यापार-हेतोर् मुख्य-कर्तृत्वे दृष्टान्तान्तरम् आह --** यथा चेति। **क्रियां कुर्वत् कारणं कारकमित्य् अङ्गीकारविरोधान्नैतदिति दूषयति --** तद् असद् इति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्मा सुयमाग कर्मा सॆय्यामल् इरुन्दालुम् अदऩ् सन्निदि मात्तिरत्तालेये कर्मा सॆय्गिऱदु। आगैयाल् आत्मा विऱ्कु मुक्किय कर्त्तिरुत्तुवम् उळ्ळदु ऎऩ्ऱु नी निऩैप्पदु, ऎव्वाऱु राजा ताऩ् सुयमाग युत्तम् सॆय्याविडिऩुम् मऱ्ऱयुत्त वीरर् युत्तम् सॆय्वदै राजा युत्तम् सॆय्गिऱार् ऎऩ्ऱु उबसारमाग कूऱप्पडुगिऱदो अव्वाऱे राजा जॆयिक्किऱार्, तोऱ्किऱार् ऎऩ्ऱु कूऱप्पडुगिऱदु। अव्वाऱे सेऩैत्तलैवरुम् वॆऱुम् वार्त्तैयिऩालेये कट्टळैयिडुगिऱार्। अप्पडि इरुन्दालुम् राजावुम्, सेऩैत्तलैवरुम् अन्द युत्तत्तिऩ् पलऩिल् सम्बन् दप्पडुगिऱार्गळ्। अव्वाऱे रित्विक्कुगळ् सॆय्युम् कर्मम् ऎजमा ऩ्ऩुडैयदागिऱदु। इदुबोल् तेहादि सङ्गादङ्गळिऩ् कर्मम् आत्माविऩाल् सॆय्यप्पट्टदाग आगिऱदु। एऩॆऩिल् अदऩ् पलऩ् आत्मावैये अडैगिऱदु ऎऩ्बदु उबसारमागुम्।
 
 </details>
 
@@ -1560,13 +2313,19 @@ Objection: May not agentship be of various kinds; Reply: No, for in the case of 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And he has agentship in the primary sense by virtue of making (his) warriors fight, distributing wealth, and also reaping the fruits of victory or defeat.
+On the other hand, as for your view 'The Self, though inactive by Itself, acts through Its mere proximity; and that itself constitutes agentship of the Self in the primary sense. Just as it is well known that a king, though not himself engaged in a battle, is, merely by virtue of his being in charge, said to be fighting when his soldiers are fighting, and that he is victorious or defeated; similarly, as the ;nder of an army acts through his mere orders, and it is seen that the results of the actions accrue to the king or to the ;nder; or, just as the actions of the priests are ascribed to the sacrificer,-in that very manner are the actions done by the body etc. ought to be of the Self because the result of those actions accrues to the Self. And, as the agentship of a magnet which, in fact, is not active, is attributed to it in the primary sense because it causes a piece of iron to move, similar is the agentship of the Self'-that is wrong, since it will amunt to an inactive entity becoming an agent.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 तथा जैसे ऋत्विक्के कर्म यजमानके माने जाते हैं; वैसे ही देहादि संघातके कर्म आत्मकृत हो सकते हैं; क्योंकि उनका फल आत्माको ही मिलता है। तथा जैसे भ्रामक ( भ्रमण करानेवाला चुम्बक ) स्वयं क्रिया नहीं करता; तो भी वह लोहेका चलानेवाला है; इसलिये उसीका मुख्य कर्तापन है; वैसे ही आत्माका मुख्य कर्तापन है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदऱ्कु मऱ्ऱुमॊरु उदारणम्। कान्दक्कल्लाऩदु ताऩ् सुय माग सॆय्गैयऱ्ऱु इरुन्दालुम् इरुम्बै आट्टि वैक्किऱदु। आगैयाल् अदु मुक्किय कर्त्ता आवदु पोल् आत्मावुम् मुक्किय कर्त्तावागिऱदु।
 
 </details>
 
@@ -1580,13 +2339,27 @@ And he has agentship in the primary sense by virtue of making (his) warriors fig
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Similarly, the agentship of a sacrificer is primary by virtue of his offering the main oblation and giving gifts due to the priests. Therefore it is understood that the agentship which is attributed to an inactive entity is figurative.
+Objection: May not agentship be of various kinds; Reply: No, for in the case of the 'king' and others it is seen that they have agentship even in the primary sense.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसा मानना ठीक नहीं; क्योंकि ऐसा माननेसे न करनेवालेको कारक माननेका प्रसङ्ग आ जायगा।
+ऐसा मानना ठीक नहीं; क्योंकि ऐसा माननेसे न करनेवालेको कारक माननेका प्रसङ्ग आ जायगा। यदि कहो कि कारक तो अनेक प्रकारके होते हैं; तो भी तुम्हारा कहना ठीक नहीं क्योंकि राजा आदिका मुख्य कर्तापन भी देखा जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**कारक-विशेष-विषयत्वेनाङ्गीकारोपपत्तिर् इति शङ्कते --** कारकम् इति। **स्व-व्यापारम् अन्तरेण न किंचिद् अपि कारकम् इति परिहरति --** न राजेति। **दर्शनम् एव विशदयति --** राजेति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु करुदुवदु सरियल्ल। एऩॆऩिल् अव्वाऱु करुदिऩाल् किरियै अऱ्ऱआत्माविऱ्कु कारगत्तै (सॆय्दलै) ऒप्पुक्कॊण्डदागुम्। आगैयाल् इदु उबसारमे (कौणमे) आगुम्।
+
+सॆयल्गळ् (कारगम्) अनेगविदमाय् इरुक्किऩ्ऱदु ऎऩ्ऱाल् अव्वाऱु अल्ल। एऩॆऩिल् राजा मुदलियोरिडत्तुम् मुक्किय सॆयल्बाडुगळ् काणप्पडुगिऱदु। राजा सुयमागवुम् युत्तम् सॆय्गिऱार्। युत्तवीरर्गळै वैत्तुम् युत्तम् सॆय्गिऱार्। अव्वाऱे अवर्गळुक्कु सॆल्वत्तैक् कॊडुत्तुम् युत्तत्तै सॆय्विक्किऱार्। आगैयाल् सन्देहमिल्लामल् अवर् मुक्किय कर्त्तावाग इरुक्किऱार्। अव्वाऱेवॆऱ्ऱि, तोल्वि मुदलिय पलऩ्गळै अऩुबविप्पदुम् मुक्य सॆयलागुम्।
 
 </details>
 
@@ -1598,15 +2371,15 @@ Similarly, the agentship of a sacrificer is primary by virtue of his offering th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-If primary agentship consisting in their personal engagement is not perceived in the case of the king, a sacrificer and others, then it could be assumed that they have primary agentship owing to the mere fact of their presence, just as a magnet has by virtue of making the iron move.
+अर्थात् राजा अपने निजी व्यापारद्वारा भी युद्ध करता है। तथा योद्धाओंसे युद्ध कराने और उन्हें धन देनेसे भी निःसन्देह उसका मुख्य कर्तापन है; उसी प्रकार जयपराजय आदि फलभोगोंमें भी उसकी मुख्यता है।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-यदि कहो कि कारक तो अनेक प्रकारके होते हैं; तो भी तुम्हारा कहना ठीक नहीं क्योंकि राजा आदिका मुख्य कर्तापन भी देखा जाता है। अर्थात् राजा अपने निजी व्यापारद्वारा भी युद्ध करता है। तथा योद्धाओंसे युद्ध कराने और उन्हें धन देनेसे भी निःसन्देह उसका मुख्य कर्तापन है; उसी प्रकार जयपराजय आदि फलभोगोंमें भी उसकी मुख्यता है।
+**तथा राज्ञो युद्धे योधयितृत्वेन धन-दानेन च मुख्यं कर्तृत्वं तथा फल-भोगे ऽपि मुख्यम् एव तस्य कर्तृत्वम् इत्य् आह --** तथेति। **यद् उक्तमृत्विक् कर्म यजमानस्येति तत्राह --** यजमानस्यापीति। **स्व-व्यापाराद् एव मुख्यं कर्तृत्वम् इति स्थिते फलितम् आह --** यस्माद् इति। **तद् एव प्रपञ्चयति --** यदीति। **तर्हि संनिधानाद् एव मुख्यं कर्तृत्वं राजादीनामुपगतम् इति नेत्याह --** न तथेति। **राजादीनां स्व-व्यापारवत्त्वे पूर्वोक्तं सिद्धमित्याह --** तस्माद् इति। **राज-प्रभृतीनां संनिधेर् एव कर्तृत्वस्य गौणत्वे जयादि-फलवत्त्वस्यापि सिद्धं गौणत्वमित्याह --** तथा चेति।
 
 </details>
 
@@ -1620,13 +2393,21 @@ If primary agentship consisting in their personal engagement is not perceived in
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But in the case of the king and others it is not perceived that they have no personal engagement in that way. Therefore, even the agentship owing to mere presence is a figurative one.
+As for the king, he fights even through his personal engagement. And he has agentship in the primary sense by virtue of making (his) warriors fight, distributing wealth, and also reaping the fruits of victory or defeat.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 वैसे ही यजमानका भी प्रधान आहुति स्वयं देनेके कारण और दक्षिणा देनेके कारण निःसन्देह मुख्य कर्तृत्व है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे (कर्मावैच् चॆय्युम्) ऎजमाऩऩुम् पिरदाऩमाऩ आहूदियै ताऩम् कॊडुप्पदालुम्, अव्वाऱे तक्षिणैक् कॊडुप्पदालुम् मुक्किय सॆयलागुम् अदावदु मुक्किय कर्त्ता वागिऱाऩ्।
+
+किरियै अऱ्ऱवस्तुविल् कर्त्तिरुत्वत्तै एऱ्ऱिक् कूऱल् उबसारमागुम्। अदावदु कौणम् ऎऩ्ऱु अऱियप्पडुगिऱदु। राजा, यजमाऩऩ् मुदलियोरिडत्तु तऩदु सॊन्द सॆयलागिय मुक्किय कर्त्तिरुत्तुवमाऩदु काणप्पडविल्लैयायिऩ् कान्दत्तिऩ् सन्नि तियिल् इरुम्बाऩदु सॆयल्बडुवदु पोल् कर्त्तिरुत्तुवत्तै कौणमाग ऎडुत्तुक्कॊळ्ळलाम्। राजा मुदलियोरिडत्तु अव् वाऱु काणप्पडविल्लै आगैयाल् सन्निदि मात्तिरत्ताल् उळ्ळ कर्त्तिरुत्तुवमुम् कौणमेयागुम्।
 
 </details>
 
@@ -1639,9 +2420,15 @@ But in the case of the king and others it is not perceived that they have no per
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-And if that be so, the connection with the result of such agentship will also be figurative.
+इससे यह निश्चित होता है कि क्रियारहित वस्तुमें जो कर्तापनका उपचार है वह गौण है। यदि राजा और यजमान आदिमें स्वव्यापाररूप मुख्य कर्तापन न पाया जाता तो उनका सन्निधिमात्रसे भी मुख्य कर्तापन माना जा सकता था; जैसे कि लोहेको चलानेमें चुम्बकका सन्निधिमात्रसे मुख्य कर्तापन माना जाता है; परंतु चुम्बककी भाँति राजा और यजमानका स्वव्यापार उपलब्ध न होता होऐसी बात नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**तत्र पूर्वोक्तं हेतुत्वेन स्मारयति --** नेति। **अन्य-व्यापारेणान्यस्य मुख्य-कर्तृत्वाभावे फलितमुपसंहरति --** तस्माद् इति।
 
 </details>
 
@@ -1656,13 +2443,19 @@ And if that be so, the connection with the result of such agentship will also be
 
 <details><summary>गम्भीरानन्दः</summary>
 
-No action in the primary sense is performed by an agent figuratively thought to be so. Hence the assertion is certainly wrong that owing to the activities of the body etc. the actionless Self becomes an agent and experiencer.
+Similarly, the agentship of a sacrificer is primary by virtue of his offering the main oblation and giving gifts due to the priests. Therefore it is understood that the agentship which is attributed to an inactive entity is figurative. If primary agentship consisting in their personal engagement is not perceived in the case of the king, a sacrificer and others, then it could be assumed that they have primary agentship owing to the mere fact of their presence, just as a magnet has by virtue of making the iron move. But in the case of the king and others it is not perceived that they have no personal engagement in that way. Therefore, even the agentship owing to mere presence is a figurative one. And if that be so, the connection with the result of such agentship will also be figurative.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इससे यह निश्चित होता है कि क्रियारहित वस्तुमें जो कर्तापनका उपचार है वह गौण है। यदि राजा और यजमान आदिमें स्वव्यापाररूप मुख्य कर्तापन न पाया जाता तो उनका सन्निधिमात्रसे भी मुख्य कर्तापन माना जा सकता था; जैसे कि लोहेको चलानेमें चुम्बकका सन्निधिमात्रसे मुख्य कर्तापन माना जाता है; परंतु चुम्बककी भाँति राजा और यजमानका स्वव्यापार उपलब्ध न होता होऐसी बात नहीं है। सुतरां सन्निधिमात्रसे जो कर्तापन है वह भी गौण ही है। ऐसा होनेसे उसके फलका सम्बन्ध भी गौण ही होगा; क्योंकि गौण कर्ताद्वारा मुख्य कार्य नहीं किया जा सकता।
+सुतरां सन्निधिमात्रसे जो कर्तापन है वह भी गौण ही है। ऐसा होनेसे उसके फलका सम्बन्ध भी गौण ही होगा; क्योंकि गौण कर्ताद्वारा मुख्य कार्य नहीं किया जा सकता।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱाऩाल् अदऩुडैय पलत्तिऩ् सम्बन्दमुम् कौण मेयागुम्। एऩॆऩिल् कौण कर्त्तावाल् मुक्किय (उण्मैयाऩ) कारियत्तैच् चॆय्यमुडियादु। इदऩाल् इदु मित्यै आगुम्। इन्द मित्यैयाल् निष्क्रियमाऩ आत्मा (किरियै अऱ्ऱआत्मा) तेह मुदलियवैगळिऩ् किरियैयिऩाल् कर्त्ता, पोक्तावागिऱदु।
 
 </details>
 
@@ -1677,13 +2470,25 @@ No action in the primary sense is performed by an agent figuratively thought to 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But everything becomes possible due to error. This is just as it happens in dream or in jugglery!
+No action in the primary sense is performed by an agent figuratively thought to be so. Hence the assertion is certainly wrong that owing to the activities of the body etc. the actionless Self becomes an agent and experiencer.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अतः यह मिथ्या ही कहा जाता है कि निष्क्रिय आत्मा देहादिकी क्रियासे कर्ताभोक्ता हो जाता है।
+अतः यह मिथ्या ही कहा जाता है कि निष्क्रिय आत्मा देहादिकी क्रियासे कर्ताभोक्ता हो जाता है। परंतु भ्रान्तिके कारण सब कुछ हो सकता है। जैसे कि स्वप्न और मायामें होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**कथं तर्हि त्वयात्मनि कर्तृत्वादि स्वीकृतं नहि बुद्धेस् तद् इष्टं कर्ता शास्त्रार्थवत्त्वाद् इति न्यायात्तत्राह --** भ्रान्तीति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु सॊप्पऩत्तिल् मायैयाल् ऎल्लाम् उण्डागिऱदो अव्वाऱे ऎल्लाम् पिरान्दियिऩाल् उण्डागिऩ्ऱऩ।सरीरम् मुदलियवैगळिल् नाऩ् ऎऩ्ऱ पुत्ति रूब अक्ञाऩत्तिऩ् तॊडर्च्चि तडैबडुम् पॊऴुदु सुऴुत्ति, समादि आगिय अवस्तै कळिल् कर्त्तिरुत्तुव, पोक्तिरुत्तुव मुदलिय अनर्त्तङ्गळ् अऱियमुडियादु।
 
 </details>
 
@@ -1697,13 +2502,19 @@ But everything becomes possible due to error. This is just as it happens in drea
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Besides, in deep sleep, absorption in Brahman, etc. where the current of the mistaken idea of Self-identity with the body etc. ceases, evils like agentship, enjoyership, etc. are not perceived.
+But everything becomes possible due to error. This is just as it happens in dream or in jugglery! Besides, in deep sleep, absorption in Brahman, etc. where the current of the mistaken idea of Self-identity with the body etc. ceases, evils like agentship, enjoyership, etc. are not perceived.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-परंतु भ्रान्तिके कारण सब कुछ हो सकता है। जैसे कि स्वप्न और मायामें होता है। परंतु शरीरादिमें,आत्मबुद्धिरूप अज्ञानसन्ततिका विच्छेद हो जानेपर; सुषुप्ति और समाधि आदि अवस्थाओंमें कर्तृत्व; भोक्तृत्व आदि अनर्थ उपलब्ध नहीं होता।
+परंतु शरीरादिमें,आत्मबुद्धिरूप अज्ञानसन्ततिका विच्छेद हो जानेपर; सुषुप्ति और समाधि आदि अवस्थाओंमें कर्तृत्व; भोक्तृत्व आदि अनर्थ उपलब्ध नहीं होता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+**कर्तृत्वाद्यात्मनि भ्रान्तमित्य् एतद् उदाहरणेन स्फोरयति --** यथेति। **मिथ्या-ज्ञान-कृतमात्मनि,कर्तृत्वादीत्यत्र व्यतिरेकं दर्शयति --** न चेति।
 
 </details>
 
@@ -1717,13 +2528,25 @@ Besides, in deep sleep, absorption in Brahman, etc. where the current of the mis
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore this delusion of mundane existence is surely due to false knowledge; but it is not reality. Conseently, it is established that it ceases absolutely as a result of full enlightenment.
+Therefore this delusion of mundane existence is surely due to false knowledge; but it is not reality.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इससे यह सिद्ध हुआ; कि यह संसारभ्रम मिथ्या ज्ञाननिमित्तक ही है; वास्तविक नहीं; अतः पूर्ण तत्त्वज्ञानसे उसकी आत्यन्तिक निवृत्ति हो जाती है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ईश्वरस्य त्वदीयबन्धननिरसनद्वारा त्वत्पालयितृत्वान्न ते शोकावकाशोऽस्तीत्याह -- **अत इति।**
+**उक्त-व्यतिरेक-फलं कथयति --** तस्माद् इति। **संसार-भ्रमस्याविद्या-कृतत्वे सिद्धे परमप्रकृतमुपसंहरति --** इति सम्यग् इति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् पिरान्दि ञाऩत्तिऩाल्दाऩ् इन्द संसार मयक् कम्। उण्मैयिल् इल्लै। इन्द संसार पिरममाऩदु सम्यक् ञाऩत्ताल् मुऱ्ऱिलुम् सान्दि अडैगिऱदु। (नीङ्गुगिऱदु)
 
 </details>
 
@@ -1737,13 +2560,21 @@ Therefore this delusion of mundane existence is surely due to false knowledge; b
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Having summed up in this chapter the import of the whole of the scripture Gita, and having again summarized it specially here at the end (in verse 66) for the sake of emphasizing the purport of the Scripture, now after that, the Lord states the rules for handing down the Scripture:
+Conseently, it is established that it ceases absolutely as a result of full enlightenment. Having summed up in this chapter the import of the whole of the scripture Gita, and having again summarized it specially here at the end (in verse 66) for the sake of emphasizing the purport of the Scripture, now after that, the Lord states the rules for handing down the Scripture:
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-इससे यह सिद्ध हुआ; कि यह संसारभ्रम मिथ्या ज्ञाननिमित्तक ही है; वास्तविक नहीं; अतः पूर्ण तत्त्वज्ञानसे उसकी आत्यन्तिक निवृत्ति हो जाती है।
+**शास्त्र-तात्पर्यार्थं विचार-द्वारा निर्धार्यानन्तर-श्लोकम् अवतारयति --** सर्वम् इति। **प्रकृते खल्व् अष्टाद् अशाध्याये गीताशास्त्रार्थं सर्वं प्रतिपत्तिसौकर्यार्थमुपसंहृत्यान्ते च सर्व-धर्मान् परित्यज्येत्यादौ विशेषस् तस्य संक्षेपेणोपसंहारं कृत्वा  
+संप्रदाय-विधि-वचनस्यावसरे सतीदानीम् इति योजना।  
+किम् इति विस्तरेणोपसंहृतः शास्त्रार्थः संक्षिप्योपसंह्रियते तत्राह --** शास्त्रार्थेति। **संक्षेप-विस्तराभ्यामुक्तो ऽर्थः सर्वेषां दृढतया बुद्धिमधिरोहतीत्यर्थः।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कीदा सास्तिरम् मुऴुवदैयुम् मुडित्तु इन्द अत्यायत्तिऩ् मुडिविल् विसेषमाग सास्तिरत्तिऩ् अर्त्तत्तै तिडमाक्कुवदऱ् काग सुरुक्कमागक् कूऱि मुडित्तबिऩ् इप्पॊऴुदु सास्तिर सम्बिर ताय विदियैक् कूऱुगिऱार्।
 
 </details>
 

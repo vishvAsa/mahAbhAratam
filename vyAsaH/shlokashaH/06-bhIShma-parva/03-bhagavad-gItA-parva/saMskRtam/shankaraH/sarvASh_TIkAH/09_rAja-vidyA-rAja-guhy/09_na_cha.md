@@ -26,6 +26,12 @@ title = "09 न च"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द पिराणि वर्क्कत्तिऩ् एऱ्ऱदाऴ्वुळ्ळवर्गळाग सिरुष्ट्टिप्पदऱ्कु कारणमाग उळ्ळ कर्मङ्गळ् ईच्वरऩागिय ऎऩ् ऩैक् कट्टुप्पडुत्तुवदु इल्लै। हे! तऩञ्जय!
+
+</details>
+
 </details>
 
 तत्र कर्मणां असंबन्धित्वे कारणम् आह -- **उदासीनवत् आसीनं** यथा उदासीनः उपेक्षकः कश्चित् तद्वत् आसीनम्; आत्मनः अविक्रियत्वात्; **असक्तं** फलासङ्ग-रहितम्; अभिमान-वर्जितम् अहं करोमि इति **तेषु कर्मसु।**
@@ -34,19 +40,27 @@ title = "09 न च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As to that, the Lord states the reason for His not becoming associated with the actions: Asinam, remaining (as I do); udasinavat, like one unconcerned, like some indifferent spectator- for the Self is not subject to any change; and asaktam, unattached; tesu karmasu, to those actions-free from attachment to results, free from the egoism that 'I do.' Hence, even int he case of any other person also, the absence of the idea of agentship and the absence of attachment to results are the causes of not getting bound. Otherwise, like the silkworm, a foolish man becomes bound by acitons.
+As to that, the Lord states the reason for His not becoming associated with the actions: Asinam, remaining (as I do); udasinavat, like one unconcerned, like some indifferent spectator- for the Self is not subject to any change; and asaktam, unattached; tesu karmasu, to those actions-free from attachment to results, free from the egoism that 'I do.' Hence, even int he case of any other person also, the absence of the idea of agentship and the absence of attachment to results are the causes of not getting bound.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उन कर्मोंका सम्बन्ध न होनेमें कारण बतलाते हैं -- मैं उन कर्मोंमें उदासीनकी भाँति स्थित रहता हूँ अर्थात् आत्मा निर्विकार है; इसलिये जैसे कोई उदासीन -- उपेक्षा करनेवाला स्थित हो उसीकी भाँति मैं स्थित रहता हूँ।
+उन कर्मोंका सम्बन्ध न होनेमें कारण बतलाते हैं -- मैं उन कर्मोंमें उदासीनकी भाँति स्थित रहता हूँ अर्थात् आत्मा निर्विकार है; इसलिये जैसे कोई उदासीन -- उपेक्षा करनेवाला स्थित हो उसीकी भाँति मैं स्थित रहता हूँ। तथा उन कर्मोंमें फलसम्बन्धी आसक्तिसे और मैं करता हूँ इस अभिमानसे भी मैं रहित हूँ ( इस कारण वे कर्म मुझे नहीं बाँधते )।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 तत्रेति सप्तम्या परमेश्वरो निरुच्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अङ्गु कर्माक्कळिऩ् सम्बन्दमऱ्ऱिरुप्पदऱ्काऩ कारणत्तैक् कूऱुगिऱार्-
+
+ऎव्वाऱु उदासीऩऩाऩ (ऒऩ्ऱिलुम् सम्बन्दम् इल्लामल्) ऒरुवऩ् इरुप्पवऩाग इरुप्पाऩो अव्वाऱु उदासीऩऩाय् इरुक्किऱेऩ्। एऩॆऩिल् आत्मा किरियै अऱ्ऱदिऩाल् पलत्तिल् सङ्गमऱ्ऱवऩायुम्, अन्दक् कर्मङ्गळिल् नाऩ् सॆय्गिऱेऩ् ऎऩ्ऱ अबिमाऩम् अऱ्ऱवऩायुम् इरुक्किऱेऩ्।
 
 </details>
 
@@ -59,19 +73,25 @@ As to that, the Lord states the reason for His not becoming associated with the 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is the idea.
+Otherwise, like the silkworm, a foolish man becomes bound by acitons. This is the idea.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा उन कर्मोंमें फलसम्बन्धी आसक्तिसे और मैं करता हूँ इस अभिमानसे भी मैं रहित हूँ ( इस कारण वे कर्म मुझे नहीं बाँधते )। इससे यह अभिप्राय समझ लेना चाहिये कि कर्तापनके अभिमानका अभाव और फलसम्बन्धी आसक्तिका अभाव दूसरोंको भी बन्धनरहित कर देनेवाला है।
+इससे यह अभिप्राय समझ लेना चाहिये कि कर्तापनके अभिमानका अभाव और फलसम्बन्धी आसक्तिका अभाव दूसरोंको भी बन्धनरहित कर देनेवाला है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ईश्वरस्य फलासङ्गाभावात् कर्तृत्वाभिमानाभावाच् च कर्मासंबन्धवद् ईश्वराद् अन्यस्यापि तद् उभयाभावो धर्माद्यसंबन्धे कारणमित्याह -- **अतो ऽन्यस्येति।**
+ईश्वरस्य फलासङ्गाभावात् कर्तृत्वाभिमानाभावाच् च कर्मासंबन्धवद् ईश्वराद् अन्यस्यापि तद् उभयाभावो धर्माद्यसंबन्धे कारणमित्याह -- **अतो ऽन्यस्येति।** यदि कर्मसु कर्तृत्वाभिमानो वा कस्यचित् कर्म-फल-सङ्गो वा स्यात्तत्राह -- **अन्यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् मऱ्ऱ अदिगारि कूड कर्त्रुत्व अबिमाऩम् अऱ्ऱ वरायुम्, पलत्तिल् पऱ्ऱु अऱ्ऱवरायुम् इरुप्पदाल् अवरुक्कु पन्दत्तिऩ् कारणम् एऱ्पडादु। (अऱ्ऱु विडुम्) इवर्गळै विड विबरीदमाऩ मऱ्ऱमूडर्गळ् कोसारप्पुऴुक्कळ् पोल् कर्मङ्गळिऩ् पिणैक्कप्पडुगिऱार्गळ् ऎऩ्बदु अबिप्पिरायम्।
 
 </details>
 
@@ -90,15 +110,15 @@ There (in th previous two verses) it involves a contradiction to say, 'Remaining
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसके सिवा अन्य प्रकारसे किये हुए कर्मोंद्वारा मूर्खलोग कोशकार ( रेशमके कीड़े ) की भाँति बन्धनमें पड़ते हैं।  
+इसके सिवा अन्य प्रकारसे किये हुए कर्मोंद्वारा मूर्खलोग कोशकार ( रेशमके कीड़े ) की भाँति बन्धनमें पड़ते हैं।   
   
 ,
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-यदि कर्मसु कर्तृत्वाभिमानो वा कस्यचित् कर्म-फल-सङ्गो वा स्यात्तत्राह -- **अन्यथेति।**
+अङ्गु उदासीऩऩ् पोल् इरुन्दु कॊण्डु इन्द पिराणि वर्क्कत्तै सिरुष्ट्टिक्किऱेऩ् ऎऩ्ऱु पॊरुत्तमऱ्ऱदु कूऱप्पट्टदे ऎऩिल् अदऩै (अन्द सङ्गैयै) नीक्कुवदिऩ् पॊरुट्टु कूऱुगिऱार्-
 
 </details>
 

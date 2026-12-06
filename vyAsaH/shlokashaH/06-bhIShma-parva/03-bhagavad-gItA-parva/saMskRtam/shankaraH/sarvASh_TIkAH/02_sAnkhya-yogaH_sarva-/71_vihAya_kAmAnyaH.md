@@ -13,7 +13,7 @@ title = "71 विहाय कामान्यः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.71 Sah puman, that man who has become thus, the sannyasin, the man of steady wisdom, the knower of Brahman; adhi-gacchati, attains; santim, peace, called Nirvana, consisting in the cessation of all the sorrows of mundane existence, i.e. he becomes one with Brahman; yah, who; vihaya, after rejecting; sarvan, all; kaman, desires, without a trace, fully; carati, moves about, i.e. wanders about, making efforts only for maintaining the body; nihsprhah, free from hankering, becoming free from any longing even for the maintenance of the body; nirmamah, without the idea of ('me' and) 'mine', without the deeprooted idea of 'mine' even when accepting something needed merely for the upkeep of the body; and nir-ahankarah, devoid of pride, i.e. free from self esteem owing to learning etc. This steadfastness in Knowledge, which is such, is being praised:
+2.71 Sah puman, that man who has become thus, the sannyasin, the man of steady wisdom, the knower of Brahman; adhi-gacchati, attains; santim, peace, called Nirvana, consisting in the cessation of all the sorrows of mundane existence, i.e. he becomes one with Brahman; yah, who; vihaya, after rejecting; sarvan, all; kaman, desires, without a trace, fully; carati, moves about, i.e. wanders about, making efforts only for maintaining the body; nihsprhah, free from hankering, becoming free from any longing even for the maintenance of the body; nirmamah, without the idea of ('me' and) 'mine', without the deeprooted idea of 'mine' even when accepting something needed merely for the upkeep of the body; and nir-ahankarah, devoid of pride, i.e. free from self esteem owing to learning etc.
 
 </details>
 
@@ -31,6 +31,12 @@ title = "71 विहाय कामान्यः"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्लाक् कामऩैगळैयुम् मिच्चमिल्लामल् ऎल्ला पोगङ्गळैयुम् तियागम् सॆय्दु जीविप्पदऱ्कु मट्टुम् वेण्डिय सॆयल् कळै मिच्चम् वैत्तुक्कॊण्डु अलैन्दु कॊण्डिरुक्किऱाऩ् ऎऩ्बदु पॊरुळ्।
+
+</details>
+
 </details>
 
   
@@ -41,13 +47,23 @@ title = "71 विहाय कामान्यः"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा जो स्पृहासे रहित हुआ है अर्थात् शरीरजीवनमात्रमें भी जिसकी लालसा नहीं है।
+तथा जो स्पृहासे रहित हुआ है अर्थात् शरीरजीवनमात्रमें भी जिसकी लालसा नहीं है। ममतासे रहित है अर्थात् शरीरजीवनमात्रके लिये आवश्यक पदार्थोंके संग्रहमें भी यह मेरा है ऐसे भावसे रहित है। तथा अहंकारसे रहित है अर्थात् विद्वत्ता आदिके सम्बन्धसे होनेवाले आत्माभिमानसे भी रहित है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-शब्दादि-विषय-प्रवणस्य तत् तद् इच्छा-भेदमानिनो न मुक्तिर् इति व्यतिरेकस्य सिद्धत्वात् पूर्वोक्तमन्वयं निगमयितुमनन्तरं वाक्यमित्य् अर्थः। अशेष-विषय-त्यागे जीवनम् अपि कथम् इत्य् आशङ्क्याह **जीवनेति।** संभव-द्रागद्वेषादिके देशे निवास-व्यावृत्त्य्-अर्थं चरतीत्येतद् व्याचष्टे **पर्यटतीति।** विहाय कामानित्यनेन पुनरुक्तिं परिहरति **शरीरेति।** निःस्पृहत्वम् उक्त्वा निर्ममत्वं पुनर्वदन् कथं पुनर्-उक्तिमार्थिकीं न पश्यसीत्याशङ्क्याह **शरीर-जीवनेति।**
+शब्दादि-विषय-प्रवणस्य तत् तद् इच्छा-भेदमानिनो न मुक्तिर् इति व्यतिरेकस्य सिद्धत्वात् पूर्वोक्तमन्वयं निगमयितुमनन्तरं वाक्यमित्य् अर्थः। अशेष-विषय-त्यागे जीवनम् अपि कथम् इत्य् आशङ्क्याह **जीवनेति।** संभव-द्रागद्वेषादिके देशे निवास-व्यावृत्त्य्-अर्थं चरतीत्येतद् व्याचष्टे **पर्यटतीति।** विहाय कामानित्यनेन पुनरुक्तिं परिहरति **शरीरेति।** निःस्पृहत्वम् उक्त्वा निर्ममत्वं पुनर्वदन् कथं पुनर्-उक्तिमार्थिकीं न पश्यसीत्याशङ्क्याह **शरीर-जीवनेति।** सत्य् अहं-कारे मम-कारस्यावश्यकत्वान्निरहंकारत्वं व्याकरोति **विद्यावत्त्वादीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेऎवऩ् पऱ्ऱऱ्ऱवऩ् ऎऩप्पडुगिऱाऩो अवऩ् सरीर जीवऩत्तिऩ् पॊरुट्टुम् पऱ्ऱु इल्लादु इरुप्पाऩ्।
+
+निर्मम ऎऩ्ऱाल् सरीर जीवऩत्तिऱ्कु मिग अवसियमाऩ पदार्त्तङ्गळिल् ऎऩ्ऩुडैयदु इदु ऎऩ्ऱुम् अबिनिवेसम् अऱ्ऱु इरुप्पवऩ्
+
+निरहङ्गारम् ऎऩ्ऱाल् वित्या(कल्वियुडमै)वत् सम्बन्दत्तिऩाल् एऱ्पडुम् आत्माबिमाऩम् अऱ्ऱिरुप्पवऩ्।
 
 </details>
 
@@ -62,13 +78,19 @@ title = "71 विहाय कामान्यः"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ममतासे रहित है अर्थात् शरीरजीवनमात्रके लिये आवश्यक पदार्थोंके संग्रहमें भी यह मेरा है ऐसे भावसे रहित है। तथा अहंकारसे रहित है अर्थात् विद्वत्ता आदिके सम्बन्धसे होनेवाले आत्माभिमानसे भी रहित है।
+वह ऐसा स्थितप्रज्ञ ब्रह्मवेत्ता ज्ञानी संसारके सर्वदुःखोंकी निवृत्तिरूप मोक्ष नामक परम शान्तिको पाता है अर्थात् ब्रह्मरूप हो जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-सत्य् अहं-कारे मम-कारस्यावश्यकत्वान्निरहंकारत्वं व्याकरोति **विद्यावत्त्वादीति।** स शान्तिमाप्नोतीत्युक्तमुपसंहरति **स एवं-भूत इति।** संन्यासिनो मोक्षमपेक्षमाणस्य सर्व-काम-परित्यागादीनि श्लोकोक्तानि विशेषणानि यत्न-साध्यानि तत्-संमतिफलं तु कैवल्यमित्य् अर्थः।
+स शान्तिमाप्नोतीत्युक्तमुपसंहरति **स एवं-भूत इति।** संन्यासिनो मोक्षमपेक्षमाणस्य सर्व-काम-परित्यागादीनि श्लोकोक्तानि विशेषणानि यत्न-साध्यानि तत्-संमतिफलं तु कैवल्यमित्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुक्किऩ्ऱस्तिदप्रक्ञऩुडैय पिरह्म वित्ताऩ ञाऩि संसारत्तिल् उळ्ळ ऎल्ला तुक्क निविर्त्ति रूबमाऩ मोक्षम् ऎऩप्पडुम् परम सान्दियै अडैगिऩ्ऱाऩ् ऎऩ्ऱाल् पिरह्ममागवे आगिऩ्ऱाऩ् ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -79,9 +101,15 @@ title = "71 विहाय कामान्यः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-वह ऐसा स्थितप्रज्ञ ब्रह्मवेत्ता ज्ञानी संसारके सर्वदुःखोंकी निवृत्तिरूप मोक्ष नामक परम शान्तिको पाता है अर्थात् ब्रह्मरूप हो जाता है।
+This steadfastness in Knowledge, which is such, is being praised:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द इन्द ञाऩ निष्ट्टैयाऩदु पोऱ्ऱप्पडुगिऱदु (तुदिक्कप्पडुगिऱदु).
 
 </details>
 

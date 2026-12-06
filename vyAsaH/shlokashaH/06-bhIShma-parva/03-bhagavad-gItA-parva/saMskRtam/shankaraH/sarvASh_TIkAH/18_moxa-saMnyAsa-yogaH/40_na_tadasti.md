@@ -18,13 +18,19 @@ title = "40 न तदस्ति"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.40॥
+॥18.40॥ इसके उपरान्त अब प्रकरणका उपसंहार करनेवाला श्लोक कहा जाता है --, ऐसा कोई सत्त्व; अर्थात् मनुष्यादि प्राणी या अन्य कोई भी प्राणरहित वस्तुमात्र; पृथिवीमें; स्वर्गमें अथवा देवताओंमें भी नहीं है; जो कि इन प्रकृतिसे उत्पन्न हुए सत्त्वादि तीनों गुणोंसे मुक्त अर्थात् रहित हो।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥18.40॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सत्वम् ऎऩ्ऱाल् मऩिदर्गळ् मुदलिय पिराणऩ् उडैयवैगळुम्, पिराणऩ् इल्लाद पॊरुळ्गळुम् इव्वुलगिलो, स्वर्क् कत्तिलो, तेवदैगळिडमो इन्द पिरगिरुदियिऩालाऩ सत्व, रजस्,तमसागिऱ मूऩ्ऱु कुणङ्गळै विट्टु ऒरुबोदुम् इल्लै।
 
 </details>
 
@@ -39,19 +45,27 @@ title = "40 न तदस्ति"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It has been said that the entire transmigratory state together with its roots, characterized by action, agent and resuls-consisting of the gunas, sattva, rajas and tamas-, and projected by ignorance, is an evil. And this also has been said through the imagery of the Tree in the verse, '…which has its roots upward' etc. (15.1). It has been further said that, 'after felling that (Tree), with the strong sword of detachment, thereafter, that State has to be sought for' (15.3-4). And, as to that, since all things consist of the three gunas, there arises the impossibility of the eradication of the cause of worldly existence. Hence, it has to be shown how it can be eradicated. Besides, the purport of the scripture Gita has to be summed up, and it has also to be shown that the import of all the Vedas and the Smrtis, which must be put into practice by those who long for the Goal of human life, is verily this much.
+It has been said that the entire transmigratory state together with its roots, characterized by action, agent and resuls-consisting of the gunas, sattva, rajas and tamas-, and projected by ignorance, is an evil. And this also has been said through the imagery of the Tree in the verse, '…which has its roots upward' etc. (15.1). It has been further said that, 'after felling that (Tree), with the strong sword of detachment, thereafter, that State has to be sought for' (15.3-4).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसके उपरान्त अब प्रकरणका उपसंहार करनेवाला श्लोक कहा जाता है --, ऐसा कोई सत्त्व; अर्थात् मनुष्यादि प्राणी या अन्य कोई भी प्राणरहित वस्तुमात्र; पृथिवीमें; स्वर्गमें अथवा देवताओंमें भी नहीं है; जो कि इन प्रकृतिसे उत्पन्न हुए सत्त्वादि तीनों गुणोंसे मुक्त अर्थात् रहित हो। ऐसा कोई नहीं है इस पूर्वके पदसे इस वाक्यका सम्बन्ध है। क्रिया; कारक और फल ही जिसका स्वरूप है; ऐसा यह सारा संसार सत्त्व; रज और तम -- इन तीनों गुणोंका ही विस्तार है; अविद्यासे कल्पित है और अनर्थरूप है; ( पंद्रहवें अध्यायमें ) वृक्षरूपकी कल्पना करके ऊर्ध्वमूलम् इत्यादि वाक्योंद्वारा मूलसहित इसका वर्णन किया गया है।
+ऐसा कोई नहीं है इस पूर्वके पदसे इस वाक्यका सम्बन्ध है। क्रिया; कारक और फल ही जिसका स्वरूप है; ऐसा यह सारा संसार सत्त्व; रज और तम -- इन तीनों गुणोंका ही विस्तार है; अविद्यासे कल्पित है और अनर्थरूप है; ( पंद्रहवें अध्यायमें ) वृक्षरूपकी कल्पना करके ऊर्ध्वमूलम् इत्यादि वाक्योंद्वारा मूलसहित इसका वर्णन किया गया है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 क्रिया-कारक-फलात्मनः संसारस्य प्रत्येकं सात्त्विकादि-भेदेन त्रैविध्यम् उक्त्वा संसारान्तर्भूतम् एव किंचिद् गुण-त्रयास्पृष्टम् अपि क्वचिद् भविष्यतीत्याशङ्क्याह -- **अथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला संसारत्तैयुम् सॆयल्, सॆयल्बाडुगळ् पलऩ्गळ् आगिय लक्षणङ्गळुडैयवैयायुम्, सत्व, रजस्, तमो कुण मयमाऩदायुम्, अवित्यैयिऩाल् कल्बिक्कप्पट्टदायुम्, कारणत्तुडऩ् कूडियदायुम् अऩर्त्तमायुम् विरुक्ष (मर) रूबमाग कल्बऩै सॆय्दु (ऊर्त्तुव मूलम्) ऎऩ्बदु मुदलियवैगळाल् कूऱप्पट्टदु।
+
+अव्वाऱे अदै असङ्गसस्त्रेण त्रुडेन सित्त्वा तद: पदम् तत् परिमार्क्कि तव्यम् = अदै तिडमाऩ पऱ्ऱिऩ्मैयागिय कोडालियाल् वॆट्टियबिऩ् अन्द निलैयैत् तेडवेण्डुम् ऎऩ्ऱु कूऱप्पट्टदु।
 
 </details>
 
@@ -66,7 +80,7 @@ It has been said that the entire transmigratory state together with its roots, c
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence begin the verses, 'The duties of the Brahmanas, the Ksatriyas and the Vaisyas…', etc.
+And, as to that, since all things consist of the three gunas, there arises the impossibility of the eradication of the cause of worldly existence. Hence, it has to be shown how it can be eradicated. Besides, the purport of the scripture Gita has to be summed up, and it has also to be shown that the import of all the Vedas and the Smrtis, which must be put into practice by those who long for the Goal of human life, is verily this much. Hence begin the verses, 'The duties of the Brahmanas, the Ksatriyas and the Vaisyas…', etc.
 
 </details>
 
@@ -79,6 +93,14 @@ Hence begin the verses, 'The duties of the Brahmanas, the Ksatriyas and the Vais
 <details><summary>आनन्दगिरिः</summary>
 
 संसारस्य सर्वस्यैव गुण-त्रय-संस्पृष्टत्वं प्रकरणम्; अन्यद्वाऽप्राणीत्यत्राप्राणि-शब्देन प्रसिद्ध्या स्थावरादि गृह्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अङ्गु ऎल्लाम् मुक्कुणत्तिऩ् कारियमाय् इरुप्पदाल् संसा रत्तिऩुडैय कारणम् निविरुत्ति (नासम्) आगाददाल् अदै ऎन्द उबायत्ताल् नासम् सॆय्य मुडियुमो अन्द उबायत्तैक् कूऱ वेण्डुम्।
+
+कीदा सास्तिरत्तिऩ् पॊरुळ् मुऴुवदैयुम् मुडिप्पदऱ्काग ऎल्ला वेदङ्गळिऩ् अर्त्तमुम्, स्म्रुदिगळिऩ् अर्त्तमुम्, मोक्षमागिय परम पुरुषार्त्तत्तै अडैय विरुम्बुवोराल् कडैबिडिक्कवेण्डियदुम् इव्वळवुदाऩ् ऎऩ्बदै ऎडुत्तुक् काट्टुवदऱ्काग प्राह्मणक्षत्रियविसाम् ऎऩ्बदु मुदलिय स्लोगङ्गळै आरम्बिक्किऩ्ऱार्।
 
 </details>
 

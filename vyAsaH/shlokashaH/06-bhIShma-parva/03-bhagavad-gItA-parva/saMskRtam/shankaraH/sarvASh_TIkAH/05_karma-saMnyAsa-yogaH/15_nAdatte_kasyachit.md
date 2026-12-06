@@ -10,7 +10,7 @@ title = "15 नादत्ते कस्यचित्पापम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-5.15 Vibhuh, the Omnipresent; na adatte, neither accetps; kasyacit, anybody's-even a adevotee's; papam, sin; na ca eva, nor even; does He accept sukrtam, virtue offered by devotees. Why then are such virtuous acts as worship etc. as also sacrifices, charity, oblation, etc. worship etc. as also sacrifices, charity, oblation, etc. offered by devotees; To this the Lord says: Jnanam, knowledge, discriminating wisdom; remains avrtam, covered; ajnanena, by ignorance.
+5.15 Vibhuh, the Omnipresent; na adatte, neither accetps; kasyacit, anybody's-even a adevotee's; papam, sin; na ca eva, nor even; does He accept sukrtam, virtue offered by devotees.
 
 </details>
 
@@ -22,7 +22,13 @@ title = "15 नादत्ते कस्यचित्पापम्"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.15॥ कर्तृत्व-भोक्तृत्वैश्वर्याण्य् आत्मनो ऽविद्या-कृतानीत्य् उक्तम् इदानीम् ईश्वरे संन्यस्त-समस्त-व्यापारस्य तद् एक-शरणस्य दुरितं सुकृतं वा तद् अनुग्रहार्थं भगवानादत्ते मद्-एक-शरणो मत्-प्रीत्य्-अर्थं कर्म कुर्वाणो दुष्कृताद्य्-अनुमोदनेनानुग्राह्यो मयेति प्रत्ययभाक्त्वादित्याशङ्क्य सो ऽपि परमार्थतो नास्यास्त्य-विक्रियत्वाद् इत्याह **परमार्थतस्त्व् इति।**
+॥5.15॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विबुवाऩवर् (सर्वव्याबि) ऎन्द ऒरु पक्तऩुडैय पाबत्तैयुम् एऱ्ऱुक्कॊळ्ळमाट्टार्। अव्वाऱेबक्तर्गळाल् अर्प्पणिक्कप् पट्ट पुण्णियत्तैयुम् एऱ्पदिल्लै।
 
 </details>
 
@@ -36,7 +42,7 @@ title = "15 नादत्ते कस्यचित्पापम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Tena, thery; jantavah, the creatures, the non-discriminating people in the world; muhyanti, become deluded thus-'I do; I make others do; I eat; I make others eat.'
+Why then are such virtuous acts as worship etc. as also sacrifices, charity, oblation, etc. worship etc. as also sacrifices, charity, oblation, etc. offered by devotees; To this the Lord says: Jnanam, knowledge, discriminating wisdom; remains avrtam, covered; ajnanena, by ignorance. Tena, thery; jantavah, the creatures, the non-discriminating people in the world; muhyanti, become deluded thus-'I do; I make others do; I eat; I make others eat.'
 
 </details>
 
@@ -48,7 +54,15 @@ Tena, thery; jantavah, the creatures, the non-discriminating people in the world
 
 <details><summary>आनन्दगिरिः</summary>
 
-पूर्वार्धगतान्यक्षराणि व्याख्यायाकाङ्क्षा-पूर्वकम् उत्तरार्धम् अवतार्य व्याचष्टे **किमर्थमित्यादिना।**
+कर्तृत्व-भोक्तृत्वैश्वर्याण्य् आत्मनो ऽविद्या-कृतानीत्य् उक्तम् इदानीम् ईश्वरे संन्यस्त-समस्त-व्यापारस्य तद् एक-शरणस्य दुरितं सुकृतं वा तद् अनुग्रहार्थं भगवानादत्ते मद्-एक-शरणो मत्-प्रीत्य्-अर्थं कर्म कुर्वाणो दुष्कृताद्य्-अनुमोदनेनानुग्राह्यो मयेति प्रत्ययभाक्त्वादित्याशङ्क्य सो ऽपि परमार्थतो नास्यास्त्य-विक्रियत्वाद् इत्याह **परमार्थतस्त्व् इति।** पूर्वार्धगतान्यक्षराणि व्याख्यायाकाङ्क्षा-पूर्वकम् उत्तरार्धम् अवतार्य व्याचष्टे **किमर्थमित्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱागिल् ऎदऩ् पॊरुट्टु पूजै मुदलिय नऱ्कर्मङ्गळै युम् यागम्, ताऩम्, होमम् मुदलिय पुण्य कर्माक्कळैयुम् एऩ् अर्प्पणिक्किऱार्गळ् (सॆय्गिऱार्गळ्) इदैक् कुऱित्तुक् कूऱुगिऱार्।
+
+अक्ञाऩत्तिऩाल् मऱैक्कप्पट्ट विवेग ञाऩत्तिऩाल् नाऩ् सॆय्गिऱेऩ्, सॆय्विक्किऱेऩ् ऎऩ्ऱुम् अऩुबवक्किऱेऩ्, अऩुबविक्कच् चॆय्गिऱेऩ् ऎऩ्ऱु इव्वाऱाग अविवेगिगळाऩ संसारि जीवर्गळ् मोहमडैगिऱार्गळ्।
 
 </details>
 

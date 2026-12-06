@@ -9,21 +9,21 @@ title = "20 न प्रहृष्येत्प्रियम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-5.20 Brahmavit, a knower of Brahman, as described; sthitah, who is established; brahmani in Brahman- who is not a performer of actions, i.e. one who has renounced all actions; sthira-buddhih, should have his intellect steady-the man of steady intellect is one who has the unwavering, firm conviction of the existence of the one and the same taintless Self in all beings; and further, asammudhah, he should not be deluded, he should be free from delusion. Na prahrsyet, he should not get delighted; prapya, by getting; priyam, what is desirable; na ca udvijet, and surely, neither should he become dejected; prapya, by getting; apriyam, what is undesirable-because the acisition of the desirable and the undesirable are causes of \[Ast.'s reading is 'horsa-visadau kurvate, cause happiness and sorrow' in place of 'harsa-visada-sthane, sources of happiness and sorrow', which (latter) reading occurs in G1. Pr. and A.A.-Tr.\] happiness and sorrow for one who considers the body as the Self; not for the one who has realized the absolute Self, since in his case there can be no acisition of desirable and undesirable objects.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.20॥
+॥5.20॥ क्योंकि निर्दोष और सम ब्रह्म ही आत्मा है इसलिये प्रिय वस्तुको प्राप्त करके तो हर्षित न हो अर्थात् इष्टवस्तु पाकर तो हर्ष न माने और अप्रिय अनिष्ट पदार्थके मिलनेपर उद्वेग न करे।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.20॥
+॥5.20॥ नन्विष्टानिष्ट-प्राप्तिभ्यां हर्ष-विषादौ विद्वान् अपि कुर्वन्निर्दोषे ब्रह्मणि कथं स्थितिं लभेतेत्याशङ्क्याकाङ्क्षितं पूरयन्नुत्तर-श्लोकम् उत्थापयति **यस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरियमाऩ पॊरुळ् किडैत्ताल् सन्दोषमो पिरियमिल्लाद पॊरुळ् किडैत्ताल् तुक्कमो पडक्कूडादु।
 
 </details>
 
@@ -37,7 +37,20 @@ title = "20 न प्रहृष्येत्प्रियम्"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-क्योंकि निर्दोष और सम ब्रह्म ही आत्मा है इसलिये प्रिय वस्तुको प्राप्त करके तो हर्षित न हो अर्थात् इष्टवस्तु पाकर तो हर्ष न माने और अप्रिय अनिष्ट पदार्थके मिलनेपर उद्वेग न करे। क्योंकि देहमात्रमें आत्मबुद्धिवाले पुरुषको ही प्रियकी प्राप्ति हर्ष देनेवाली और अप्रियकी प्राप्ति शोक उत्पन्न करनेवाली हुआ करती है केवल उपाधिरहित आत्माका साक्षात् करनेवाले पुरुषको नहीं। कारण उसके लिये ( वास्तवमें ) प्रिय और अप्रियकी प्राप्ति असम्भव है।
+क्योंकि देहमात्रमें आत्मबुद्धिवाले पुरुषको ही प्रियकी प्राप्ति हर्ष देनेवाली और अप्रियकी प्राप्ति शोक उत्पन्न करनेवाली हुआ करती है केवल उपाधिरहित आत्माका साक्षात् करनेवाले पुरुषको नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+आत्म-ज्ञान-निष्ठावतो विदुषो हर्ष-विषाद-निमित्ताभावान्न तावुचितावित्याह **स्थिर-बुद्धिर् इति।** ननु हर्ष-विषाद-निमित्तत्वं प्रियाप्रिययोः सिद्धम् इति कथं तत्-प्राप्त्या हर्षोद्वेगौ न कर्तव्याविति नियुज्यते तत्राह **देहेति।** विदुषो ऽपि प्रियाप्रिय-प्राप्ति-सामर्थ्याद् एव  
+हर्ष-विषादौ दुर्वारावित्याशङ्क्याह **न केवलेति।** अद्वितीयात्म-दर्शन-शीलस्य व्यतिरिक्त-प्रियाप्रिय-प्राप्त्य-योगान् न तन्-निमित्तौ हर्ष-विषादावित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेहमे आत्मा ऎऩ्ऱु काण्बवर्गळुक्के पिरियमाऩदु किडैप्पदिलुम् पिरियमिल्लाददु किडैप्पदिलुम् सन्दोषमुम्, वरुत्तमुम् एऱ्पडुगिऱदु। आऩाल् केवल आत्मावैये तर्सिप्पवर् कळुक्कु पिरियाबिरियम् ऎऩ्बदु एऱ्पडाददिऩाल् सन्दोषम्, वरुत्तम् इरण्डुम् एऱ्पडादु।
 
 </details>
 
@@ -52,20 +65,27 @@ title = "20 न प्रहृष्येत्प्रियम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Further, the one who is established in Brahman-
+5.20 Brahmavit, a knower of Brahman, as described; sthitah, who is established; brahmani in Brahman- who is not a performer of actions, i.e. one who has renounced all actions; sthira-buddhih, should have his intellect steady-the man of steady intellect is one who has the unwavering, firm conviction of the existence of the one and the same taintless Self in all beings; and further, asammudhah, he should not be deluded, he should be free from delusion. Na prahrsyet, he should not get delighted; prapya, by getting; priyam, what is desirable; na ca udvijet, and surely, neither should he become dejected; prapya, by getting; apriyam, what is undesirable-because the acisition of the desirable and the undesirable are causes of \[Ast.'s reading is 'horsa-visadau kurvate, cause happiness and sorrow' in place of 'harsa-visada-sthane, sources of happiness and sorrow', which (latter) reading occurs in G1. Pr. and A.A.-Tr.\] happiness and sorrow for one who considers the body as the Self; not for the one who has realized the absolute Self, since in his case there can be no acisition of desirable and undesirable objects. Further, the one who is established in Brahman-
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-सब भूतोंमें आत्मा एक है सम है और निर्दोष है ऐसी संशयरहित बुद्धि जिसकी स्थिर हो चुकी है और जो मोह अज्ञानसे रहित है वह स्थिरबुद्धि ब्रह्मज्ञानी ब्रह्ममें ही स्थित है। अर्थात् वह कर्म न करनेवाला सर्व कर्मोंका त्यागी ही है।
+कारण उसके लिये ( वास्तवमें ) प्रिय और अप्रियकी प्राप्ति असम्भव है। सब भूतोंमें आत्मा एक है सम है और निर्दोष है ऐसी संशयरहित बुद्धि जिसकी स्थिर हो चुकी है और जो मोह अज्ञानसे रहित है वह स्थिरबुद्धि ब्रह्मज्ञानी ब्रह्ममें ही स्थित है। अर्थात् वह कर्म न करनेवाला सर्व कर्मोंका त्यागी ही है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-नन्विष्टानिष्ट-प्राप्तिभ्यां हर्ष-विषादौ विद्वान् अपि कुर्वन्निर्दोषे ब्रह्मणि कथं स्थितिं लभेतेत्याशङ्क्याकाङ्क्षितं पूरयन्नुत्तर-श्लोकम् उत्थापयति **यस्माद् इति।** आत्म-ज्ञान-निष्ठावतो विदुषो हर्ष-विषाद-निमित्ताभावान्न तावुचितावित्याह **स्थिर-बुद्धिर् इति।** ननु हर्ष-विषाद-निमित्तत्वं प्रियाप्रिययोः सिद्धम् इति कथं तत्-प्राप्त्या हर्षोद्वेगौ न कर्तव्याविति नियुज्यते तत्राह **देहेति।** विदुषो ऽपि प्रियाप्रिय-प्राप्ति-सामर्थ्याद् एव  
-हर्ष-विषादौ दुर्वारावित्याशङ्क्याह **न केवलेति।** अद्वितीयात्म-दर्शन-शीलस्य व्यतिरिक्त-प्रियाप्रिय-प्राप्त्य-योगान् न तन्-निमित्तौ हर्ष-विषादावित्यर्थः। इत्य् अपि विदुषो हर्ष-विषादावसंभावितावित्याह **किंचेति।** निर्दोषे ब्रह्मणि प्राग्-उक्ते दृढ-प्रतिपत्तिः संमोहेन हर्षादि-हेतुना रहितो यथोक्ते सर्व-दोष-रहिते ब्रह्मण्य् अहम् अस्मीति विद्या-वान-शेष-दोष-शून्ये तस्मिन्नेव ब्रह्मणि स्थितस् तद् अनुरोधात् कर्माण्यमृष्यमाणो नैव हर्ष-विषादभागी भवितुम् अलम् इत्यर्थः।
+इत्य् अपि विदुषो हर्ष-विषादावसंभावितावित्याह **किंचेति।** निर्दोषे ब्रह्मणि प्राग्-उक्ते दृढ-प्रतिपत्तिः संमोहेन हर्षादि-हेतुना रहितो यथोक्ते सर्व-दोष-रहिते ब्रह्मण्य् अहम् अस्मीति विद्या-वान-शेष-दोष-शून्ये तस्मिन्नेव ब्रह्मणि स्थितस् तद् अनुरोधात् कर्माण्यमृष्यमाणो नैव हर्ष-विषादभागी भवितुम् अलम् इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला पूदङ्गळिडत्तुम् (पिराणिगळिडत्तुम्) आत्मा एगमाय्, सममाय्, तोषमऱ्ऱदाय् इरुक्किऱदु ऎऩ्ऱु सन्देहमऱ्ऱबुत्ति ऎवर्गळुक्कु उळ्ळदो अवर्गळ् स्तिर पुत्ति उडैयवर्गळायुम् मोहमऱ्ऱिरुप्पदाल् मूडमऱ्ऱवरागवुम् मुऩ्बु इव्वाऱु कूऱप्पट्ट पिरह्म्म वित् पिरह्म्मत्तिलेये निलैबॆऱ्ऱिरुक्किऱार्। अवरे अगर्मक्रुत् (कर्ममऱ्ऱवर्) सर्व कर्म सन्नियासि आवार् ऎऩ्बदु पॊरुळ्।
+
+मेलुम् पिरह्म्मत्तिलेये निलैत्तवऩ्-
 
 </details>
 

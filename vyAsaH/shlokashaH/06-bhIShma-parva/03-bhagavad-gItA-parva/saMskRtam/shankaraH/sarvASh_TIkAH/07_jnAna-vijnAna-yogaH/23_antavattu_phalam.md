@@ -11,19 +11,25 @@ title = "23 अन्तवत्तु फलम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.23 Since those non-discriminating men with desires are engaged in disciplines for limited results, therefore, tat phalam, that result; tesam, of theirs; alpamedhasam, who are of poor intellect, of poor wisdom; antavat tu bhavati, is limited, ephemeral, indeed. Deva-yajah, the worshippers of gods; yanti, go; devan, to the gods. Madbhaktah, My devotees; yanti, to; mam api, to Me alone. 'Thus, though the effort needed is the same, they do not resort to me alone for the unlimited result. Alas! they are surely in a pitiable condition.' In this manner the Lord expresses his compassion. 'Why do they not take refuge in Me alone;' The answer is:
+7.23 Since those non-discriminating men with desires are engaged in disciplines for limited results, therefore, tat phalam, that result; tesam, of theirs; alpamedhasam, who are of poor intellect, of poor wisdom; antavat tu bhavati, is limited, ephemeral, indeed. Deva-yajah, the worshippers of gods; yanti, go; devan, to the gods.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.23॥ क्योंकि वे कामी और अविवेकी पुरुष विनाशशील साधनकी चेष्टा करनेवाले होते हैं इसलिये उन अल्पबुद्धिवालोंका वह फल नाशवान् विनाशशील होता है।
+॥7.23॥ क्योंकि वे कामी और अविवेकी पुरुष विनाशशील साधनकी चेष्टा करनेवाले होते हैं इसलिये उन अल्पबुद्धिवालोंका वह फल नाशवान् विनाशशील होता है। देवयाजी अर्थात् जो देवोंका पूजन करनेवाले हैं वे देवोंको पाते हैं और मेरे भक्त मुझको ही पाते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.23॥ प्रेक्षापूर्वकारिणि कामानां हितत्वाभावे हेतुम् आह **यस्माद् इति।** किञ्च ये कामिनस् ते न विवेकिनस्ततश्चाविवेकपूर्वकत्वात् कामानां कुतो हितत्वाशङ्केत्याह **अविवेकिन इति।** कामानाम् अनन्त-फलत्वेन हितत्वमाशङ्क्याह **अत इति।** तेषामविवेकपूर्वकत्वम् अतः-शब्दार्थः। तु शब्दो ऽवधारणार्थः। काम-फलस्य विनाशित्वेकिमिति कामनिष्ठत्वं जन्तूनाम् इत्याशङ्क्य प्रज्ञा-मान्द्यादित्याह **अल्पेति।** किं तर्हि साधनम् अनन्त-फलायेत्याशङ्क्य भगवद्-भक्तिर् इत्याह **मद्-भक्ता इति।** अक्षरार्थम् उक्त्वा श्लोकस्य तात्पर्यार्थम् आह **एवम् इति।**
+॥7.23॥ प्रेक्षापूर्वकारिणि कामानां हितत्वाभावे हेतुम् आह **यस्माद् इति।** किञ्च ये कामिनस् ते न विवेकिनस्ततश्चाविवेकपूर्वकत्वात् कामानां कुतो हितत्वाशङ्केत्याह **अविवेकिन इति।** कामानाम् अनन्त-फलत्वेन हितत्वमाशङ्क्याह **अत इति।** तेषामविवेकपूर्वकत्वम् अतः-शब्दार्थः। तु शब्दो ऽवधारणार्थः। काम-फलस्य विनाशित्वेकिमिति कामनिष्ठत्वं जन्तूनाम् इत्याशङ्क्य प्रज्ञा-मान्द्यादित्याह **अल्पेति।** किं तर्हि साधनम् अनन्त-फलायेत्याशङ्क्य भगवद्-भक्तिर् इत्याह **मद्-भक्ता इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द अल्ब पुत्ति उडैयवर्गळुडैय पलम् नासमुडैय तागिऱदु। वेऱु तेवदैगळै पूजै सॆय्बवर्गळ् अन्द अन्द तेवदैगळै अडैगिऱार्गळ्। ऎऩ्ऩुडैय पक्तर्गळ् ऎऩ्ऩैये अडैगिऱार्गळ्।
 
 </details>
 
@@ -34,15 +40,27 @@ title = "23 अन्तवत्तु फलम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Madbhaktah, My devotees; yanti, to; mam api, to Me alone. 'Thus, though the effort needed is the same, they do not resort to me alone for the unlimited result. Alas! they are surely in a pitiable condition.' In this manner the Lord expresses his compassion. 'Why do they not take refuge in Me alone;' The answer is:
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-देवयाजी अर्थात् जो देवोंका पूजन करनेवाले हैं वे देवोंको पाते हैं और मेरे भक्त मुझको ही पाते हैं। अहो बड़े दुःखकी बात है कि इस प्रकार समानपरिश्रम होनेपर भी लोग अनन्त फलकी प्राप्ति के लिये केवल मुझ परमेश्वरकी ही शरणमें नहीं आते। इस प्रकार भगवान् करुणा प्रकट करते हैं।
+अहो बड़े दुःखकी बात है कि इस प्रकार समानपरिश्रम होनेपर भी लोग अनन्त फलकी प्राप्ति के लिये केवल मुझ परमेश्वरकी ही शरणमें नहीं आते।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-देवताप्राप्तौ चेति शेषः। मामवेत्यादौ देवताविशेषं प्रपद्यन्ते ऽन्तवत् फलायेति वक्तव्यम्। उक्त-वैपरीत्ये कारणम् अविवेकातिरिक्तं नास्तीत्यभिप्रेत्याह **अहो खल्व् इति।**
+अक्षरार्थम् उक्त्वा श्लोकस्य तात्पर्यार्थम् आह **एवम् इति।** देवताप्राप्तौ चेति शेषः। मामवेत्यादौ देवताविशेषं प्रपद्यन्ते ऽन्तवत् फलायेति वक्तव्यम्। उक्त-वैपरीत्ये कारणम् अविवेकातिरिक्तं नास्तीत्यभिप्रेत्याह **अहो खल्व् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु पूजै सॆय्वदिल् सममाऩ आयासम् इरुन्दालुम्, (वेऱु तेवदैगळै पूजै सॆय्बवर्गळ्) नासमडैयाद पलत्तै अडैवदऱ्कु ऎऩ्ऩै सरणमडैवदिल्लै। इव्वाऱाग पगवाऩ् इरक्कत्तैक् काट्टुगिऱार्।
 
 </details>
 
@@ -50,6 +68,22 @@ title = "23 अन्तवत्तु फलम्"
 
   
 किंनिमित्तं मामेव न प्रपद्यन्ते इत्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार भगवान् करुणा प्रकट करते हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩ् पॊरुट्टु अवर्गळ् ऎऩ्ऩैये सरणम् अडैवदिल् लै? ऎऩ्बदैक् कूऱुगिऱार्
+
+</details>
+
+</details>
 
 </details>
 

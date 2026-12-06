@@ -18,13 +18,21 @@ title = "24 य एवम्"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.24॥
+॥13.24॥ इस प्रकार उस उपर्युक्त लक्षणोंसे युक्त आत्माको --, उस पुरुषको जो मनुष्य उपर्युक्त प्रकारसे अर्थात् साक्षात् आत्मभावसे कि यही मैं हूँ इस प्रकार जानता है और उपर्युक्त अविद्यारूप प्रकृतिको भी; अपने विकाररूप गुणोंके सहित; विद्याद्वारा निवृत्त की हुई -- अभावको प्राप्त की हुई जानता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥13.23॥ यथोक्त-प्रकारेण जीवेश्वरादि-सर्व-कल्पनाधिष्ठानत्वेनेत्य् अर्थः। साक्षाद् अपरोक्षत्वेनेति यावत्। यथोक्तामनाद्य्-अनिर्वाच्यां सर्वानर्थोपाधिभूतामित्यर्थः। विद्यया प्राग्-उक्तैकत्व-गोचरया प्रकृतिम् अविद्या-रूपां सकार्यामभावमापादितां यो वेत्तीति संबन्धः। सर्व-प्रकारेण विहितेन निषिद्धेन चेत्य्-अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् ऒरुवऩ् मुऩ्बु कूऱप्पट्टवाऱु अन्द आत्मावै (पुरुषऩै)साक्षात् नाऩ् ऎऩ्ऱु अऱिगिऱाऩो, अव्वाऱे मुऩ्बु कूऱप्पट्ट अवित्या रूबमाऩ प्रक्रुदियुम्, तऩ्ऩुडैय विगाररूबमाऩ कुणङ्गळुडऩ् वित्यैयिऩाल् (ञाऩत्तिऩाल्) निवर्त्ति सॆय्दु अदै इल्लाददाग अऱिगिऱाऩो।
+
+ऎव्वाऱु इरुन्दालुम् अन्द ञाऩि(वित्वाऩ्) मऱुबडियुम् पिऱप्पदिल्लै। ञाऩियिऩुडैय सरीरम् वीऴ्न्दबिऩ् वेऱु तेहत्तै अडैवदिल्लै। वेऱु तेहत्तै ऎडुप्पदिल्लै।
 
 </details>
 
@@ -41,20 +49,28 @@ title = "24 य एवम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-From the word api it is understood that, it goes without saying that one who is firm in his own duty is not rorn. Objection: Though it has been said that there is absence of rirth after the dawn of Knowledge, still is not illogical that actions done (in the present life) before the rise of Knowledge and those done subseently, as also those done in the many past lives, should be destroyed without yielding their results; Hence there should be three births!
+From the word api it is understood that, it goes without saying that one who is firm in his own duty is not rorn. Objection: Though it has been said that there is absence of rirth after the dawn of Knowledge, still is not illogical that actions done (in the present life) before the rise of Knowledge and those done subseently, as also those done in the many past lives, should be destroyed without yielding their results; Hence there should be three births! For destruction of acired merit is not logical, to the same extent as actions that have produced the present birth and are yielding their proper results (cannot be destroyed).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इस प्रकार उस उपर्युक्त लक्षणोंसे युक्त आत्माको --, उस पुरुषको जो मनुष्य उपर्युक्त प्रकारसे अर्थात् साक्षात् आत्मभावसे कि यही मैं हूँ इस प्रकार जानता है और उपर्युक्त अविद्यारूप प्रकृतिको भी; अपने विकाररूप गुणोंके सहित; विद्याद्वारा निवृत्त की हुई -- अभावको प्राप्त की हुई जानता है। वह सब प्रकारसे बर्तता हुआ भी; इस विद्वत्शरीरके नाश होनेपर फिर दूसरे शरीरमें जन्म नहीं लेता अर्थात् दूसरे शरीरको ग्रहण नहीं करता। अपि शब्दसे यह अभिप्राय है कि अपने वर्णाश्रमधर्मके अनुकूल बर्तनेवाला पुनः उत्पन्न नहीं होता; इसमें तो कहना ही क्या है पू₀ -- यद्यपि ज्ञान उत्पन्न होनेके पश्चात् पुनर्जन्मका अभाव बतलाया गया है; तथापि ज्ञान उत्पन्न होनेसे पहले किये हुए; ज्ञानोत्पत्तिके पश्चात् किये जानेवाले और अनेक भूतपूर्व जन्मोंमें किये हुए जो कर्म हैं; फल प्रदान किये बिना उनका नाश मानना युक्तियुक्त नहीं है; अतः ( ज्ञान प्राप्त होनेके बाद भी ) तीन जन्म और होने चाहिये।
+वह सब प्रकारसे बर्तता हुआ भी; इस विद्वत्शरीरके नाश होनेपर फिर दूसरे शरीरमें जन्म नहीं लेता अर्थात् दूसरे शरीरको ग्रहण नहीं करता। अपि शब्दसे यह अभिप्राय है कि अपने वर्णाश्रमधर्मके अनुकूल बर्तनेवाला पुनः उत्पन्न नहीं होता; इसमें तो कहना ही क्या है पू₀ -- यद्यपि ज्ञान उत्पन्न होनेके पश्चात् पुनर्जन्मका अभाव बतलाया गया है; तथापि ज्ञान उत्पन्न होनेसे पहले किये हुए; ज्ञानोत्पत्तिके पश्चात् किये जानेवाले और अनेक भूतपूर्व जन्मोंमें किये हुए जो कर्म हैं; फल प्रदान किये बिना उनका नाश मानना युक्तियुक्त नहीं है; अतः ( ज्ञान प्राप्त होनेके बाद भी ) तीन जन्म और होने चाहिये।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 पुनर् नकारो ऽन्वयार्थः। निपात-सूचितं न्यायम् आह -- **अपीति।** न स भूयो ऽभिजायत इत्य्-उक्तम् आक्षिपति -- **नन्व् इति।** ज्ञानोत्पत्त्य्-अनन्तरं जन्माभावस्योक्तत्वात् पुनर्देहारम्भम् उपेत्य  
-नाक्षेपः स्याद् इत्याशङ्क्याह -- **यद्य् अपीति।** तथापि स्युस् त्रीणि जन्मानीति संबन्धः। वर्तमान-देहे ज्ञानात् पूर्वोत्तर-कालानां कर्मणां फलम् अदत्त्वा नाशा-योगाज् जन्म-द्वयम् आवश्यकम् अतीतानेक-देहेष्व् अपि,कृत-कर्मणांनाभुक्तं क्षीयते कर्म इत्य् एव स्मृतेर् अदत्त्वा फल-मनाशाद् अस्ति तृतीयम् अपि जन्मेत्याह -- **प्राग् इति।** फल-दानं विनापि कर्म-नाशे दोषम् आह -- **कृतेति।** न युक्त इति कृत्वा फलम् अदत्त्वा कर्म-नाशो नेति शेषः।
+नाक्षेपः स्याद् इत्याशङ्क्याह -- **यद्य् अपीति।** तथापि स्युस् त्रीणि जन्मानीति संबन्धः। वर्तमान-देहे ज्ञानात् पूर्वोत्तर-कालानां कर्मणां फलम् अदत्त्वा नाशा-योगाज् जन्म-द्वयम् आवश्यकम् अतीतानेक-देहेष्व् अपि,कृत-कर्मणांनाभुक्तं क्षीयते कर्म इत्य् एव स्मृतेर् अदत्त्वा फल-मनाशाद् अस्ति तृतीयम् अपि जन्मेत्याह -- **प्राग् इति।** फल-दानं विनापि कर्म-नाशे दोषम् आह -- **कृतेति।** न युक्त इति कृत्वा फलम् अदत्त्वा कर्म-नाशो नेति शेषः। विमतानि कर्माणि फलम् अदत्त्वा न क्षीयन्ते वैदिक-कर्मत्वाद् आरब्धकर्मवदिति मत्वाह -- **यथेति।** नाशो न ज्ञानाद् इति शेषः। नन्व् अनारब्ध-कर्मणां ज्ञानान्नाशो युक्तो ऽप्रवृत्त-फलवत्त्वाद् आरब्ध-कर्मणां तु प्रवृत्त-फलवत्त्वेन बलवत्त्वान्न ज्ञानात् तन्-निवृत्तिर् इत्य् आह -- **न चेति।** अज्ञानोत्थत्वेन ज्ञान-विरोधित्वाविशेषात् प्रवृत्ता प्रवृत्तफलत्वमनुपयुक्तम् इति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उम् ऎऩ्ऱु सॊऩ्ऩदाल् नल्नडत्तै उळ्ळवऩ् पिऱप्पॆडुप्पदिल्लै ऎऩ्ऱु सॊल्लवुम् वेण्डुमो?
+
+ञाऩमुण्डाऩबिऩ् जऩ्मम् इल्लै ऎऩ्ऱु कूऱप्पट्टालुम् ञाऩम् उण्डावदऱ्कु सॆय्द कर्मङ्गळुम् इऩि वरुम् कालत् तिल् सॆय्यप्पोगिऩ्ऱ कर्मङ्गळुम् ऎवै इरुक्किऩ्ऱऩवो अव्वाऱे इदऱ्कुमुऩ् अनेग जऩ्मङ्गळिल् सॆय्द कर्मङ्गळुम् अदऩुडैय पलऩ्गळै अऩुबविक्कामल् नासमागुम् ऎऩ् पदु पॊरुन्दादागैयाल् मूऩ्ऱु विद कर्मङ्गळाल् मूऩ्ऱु जऩ् मङ्गळ् ऎडुक्कवेण्डियदु वरुम्।
 
 </details>
 
@@ -68,7 +84,25 @@ From the word api it is understood that, it goes without saying that one who is 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For destruction of acired merit is not logical, to the same extent as actions that have produced the present birth and are yielding their proper results (cannot be destroyed).
+Besides, it is not understood that actions have distinctions \[Since all actions arise from ignorance, they are on the same level so far so they are opposed to Knowledge; i.e., there can be no such distinction among actions as 'those which have started yielding results' and 'those that have not'.\]. Therefore, the actions of the three kinds, without exception, will produce three births or they all collectively will produce one birth.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह है कि सभी कर्म समान हैं; उनमें कोई भेद प्रतीत नहीं होता; अतः फल देनेके लिये प्रवृत्त हुए जन्मारम्भ करनेवाले प्रारब्ध कर्मोंके समान ही किये हुए अन्य कर्मोंका भी ( बिना फल दिये ) नाश ( मानना ) उचित नहीं; सुतरां तीनों प्रकारके कर्म तीन जन्मोंका आरम्भ करेंगे अथवा सब मिलकर एक जन्मका ही आरम्भ करेंगे ( ऐसा मानना चाहिये )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मणां फलम् अदत्त्वा नाशाभावे फलितम् आह -- **तस्माद् इति।** ननु कर्मणां बहुत्वात् तत्-फलेषु जन्मसु कुतस् त्रित्वम् आरम्भ-कर्मणां त्रि-प्रकारत्वाद् इति चेन्नाना-रब्धत्वेनैक-प्रकारकत्व-संभवात्तत्राह -- **संहतानीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सॆय्यप्पट्ट कर्मत्तिऱ्कु (अऩुबवियामल्) नासम् इल्लै ऎऩ्बदाल् ऎल्ला कर्मङ्गळुम् सममे। अदिल् पेदम् इल्लै। आगैयाल् पलत्तैक् कॊडुप्पदऱ्काग पिऱप्पै उण्डु पण् णिय पिरारप्त कर्मत्तिऱ्कु सममाऩदे मऱ्ऱगर्मङ्गळुम् (सञ्जि तम्, आगामियम् मुदलियवैगळुम्) पलऩैक् कॊडुक्कामल् नास मडैयादु। आगैयाल् मूऩ्ऱु वगैयाऩ कर्मङ्गळ् मूऩ्ऱु जऩ्माक्कळैक् कॊडुक्किऩ्ऱऩ। अल्लदु मूऩ्ऱु कर्माक्कळुम् सेर्न्दु ऒरु जऩ्मावैक् कॊडुक्किऱदु।
 
 </details>
 
@@ -82,13 +116,25 @@ For destruction of acired merit is not logical, to the same extent as actions th
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Besides, it is not understood that actions have distinctions \[Since all actions arise from ignorance, they are on the same level so far so they are opposed to Knowledge; i.e., there can be no such distinction among actions as 'those which have started yielding results' and 'those that have not'.\]. Therefore, the actions of the three kinds, without exception, will produce three births or they all collectively will produce one birth.
+Otherwise, if the acired merits become destroyed, it will lead to loss of faith everywhere as well as to the purposelessness of scriptures.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अभिप्राय यह है कि सभी कर्म समान हैं; उनमें कोई भेद प्रतीत नहीं होता; अतः फल देनेके लिये प्रवृत्त हुए जन्मारम्भ करनेवाले प्रारब्ध कर्मोंके समान ही किये हुए अन्य कर्मोंका भी ( बिना फल दिये ) नाश ( मानना ) उचित नहीं; सुतरां तीनों प्रकारके कर्म तीन जन्मोंका आरम्भ करेंगे अथवा सब मिलकर एक जन्मका ही आरम्भ करेंगे ( ऐसा मानना चाहिये )। नहीं तो किये हुए कर्मोंका ( बिना फल दिये ) नाश माननेसे; सर्वत्र अविश्वासका प्रसंग आ जायगा और शास्त्रकी व्यर्थता सिद्ध हो जायगी। अतः यह कहना कि वह फिर जन्म नहीं लेता ठीक नहीं है।
+नहीं तो किये हुए कर्मोंका ( बिना फल दिये ) नाश माननेसे; सर्वत्र अविश्वासका प्रसंग आ जायगा और शास्त्रकी व्यर्थता सिद्ध हो जायगी। अतः यह कहना कि वह फिर जन्म नहीं लेता ठीक नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नास्ति ज्ञानस्यैकान्तिक-फलत्वम् इति शेषः। उक्त-कर्मणां जन्मानारम्भकत्वे प्राग्-उक्तं दोषम् अनुभाष्यं तस्याति-प्रसञ्जकत्वम् आह -- **अन्यथेति।** सर्वत्रेत्यारब्ध-कर्मस्वपीति यावत्। फल-जनकत्वानिश्चयो ऽनाश्वासः। कर्मणां जन्मानारम्भकत्वे कर्म-काण्डानर्थक्यं दोषान्तरम् आह -- **शास्त्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(पलऩैक् कॊडुक्कामल्) सॆय्द कर्माविऱ्कु नासम् एऱ्पट्टाल् ऎङ्गुम् विसुवासम् इरुक्कादु।अव्वाऱे सास्त्तिर मुम् वीणागिविडुम्। आगैयाल् मऱुबिऱप्पु इल्लै ऎऩ्ऱु कूऱुवदु पॊरुन्दादु।
 
 </details>
 
@@ -101,19 +147,19 @@ Besides, it is not understood that actions have distinctions \[Since all actions
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Otherwise, if the acired merits become destroyed, it will lead to loss of faith everywhere as well as to the purposelessness of scriptures. Therefore it has been illogical to say, 'he will not be born again.' Reply: No, for the burning away of all the actions of the man of knowledge has been stated in hundreds of Upanisadic texts such as: 'And all one's actions become dissipated' (Mu. 2.2.8); 'Anyone who knows (that supreme) Brahman, becomes Brahman' (op. cit. 3.2.9); 'For him the delay is for so long only (as he does not become freed)' (Ch. 6.14.2); 'As the fibres at the tip of a blade of reed (become completely burnt…,' so) all actions 'get completely burnt' (op. cit. 5.24.3).
+Therefore it has been illogical to say, 'he will not be born again.' Reply: No, for the burning away of all the actions of the man of knowledge has been stated in hundreds of Upanisadic texts such as: 'And all one's actions become dissipated' (Mu. 2.2.8); 'Anyone who knows (that supreme) Brahman, becomes Brahman' (op. cit. 3.2.9); 'For him the delay is for so long only (as he does not become freed)' (Ch. 6.14.2); 'As the fibres at the tip of a blade of reed (become completely burnt…,' so) all actions 'get completely burnt' (op. cit. 5.24.3).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उ₀ -- यह बात नहीं क्योंकि इसके समस्त कर्म क्षय हो जाते हैं ब्रह्मको जाननेवाला ब्रह्म ही हो जाता है उसके ( मोक्षमें ) तभीतककी देर है अग्निमें तृणके अग्रभागकी भाँति उसके समस्त कर्म भस्म हो जाते हैं इत्यादि सैकड़ों श्रुतियोंद्वारा विद्वान्के सब कर्मोंका दाह होना कहा गया है।
+उ₀ -- यह बात नहीं क्योंकि इसके समस्त कर्म क्षय हो जाते हैं ब्रह्मको जाननेवाला ब्रह्म ही हो जाता है उसके ( मोक्षमें ) तभीतककी देर है अग्निमें तृणके अग्रभागकी भाँति उसके समस्त कर्म भस्म हो जाते हैं इत्यादि सैकड़ों श्रुतियोंद्वारा विद्वान्के सब कर्मोंका दाह होना कहा गया है। यहाँ गीताशास्त्रमें भी यथैधांसि इत्यादि श्लोकमें समस्त कर्मोंका दाह कहा गया है और आगे भी कहेंगे।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-विमतानि कर्माणि फलम् अदत्त्वा न क्षीयन्ते वैदिक-कर्मत्वाद् आरब्धकर्मवदिति मत्वाह -- **यथेति।** नाशो न ज्ञानाद् इति शेषः। नन्व् अनारब्ध-कर्मणां ज्ञानान्नाशो युक्तो ऽप्रवृत्त-फलवत्त्वाद् आरब्ध-कर्मणां तु प्रवृत्त-फलवत्त्वेन बलवत्त्वान्न ज्ञानात् तन्-निवृत्तिर् इत्य् आह -- **न चेति।** अज्ञानोत्थत्वेन ज्ञान-विरोधित्वाविशेषात् प्रवृत्ता प्रवृत्तफलत्वमनुपयुक्तम् इति भावः।
+(न, क्षयन्दे सास्य कर्माणि= इन्द कर्माक्कळ् नसित्तु विडुम्) (“पिरह्म वेद प्रह्मैव पवदि = पिरह्मत्तै अऱिन्द वऩ् पिरह्ममे आगिऱाऩ्।) ("तस्यदावदेव सिरम्" = अवऩुक्कु अव्वळवे इरुप्पु) ("ईषिगादूलवत् सर्वाणि कर्माणि प्रदूयन्दे”= कर्मङ्गळ् ऎल्लाम् नाणल् पूक्कळ् पोल् ऎरिक्कप् पडुगिऩ्ऱऩ) ऎऩ्बदु मुदलिय सुरुदि वाक्कियङ्गळाल् वित्वाऩ् कळुक्कु ऎल्ला कर्मङ्गळुम् ऎरिक्कप्पडुगिऩ्ऱऩ ऎऩ्बदै अऱिगिऱोम्।
 
 </details>
 
@@ -127,19 +173,30 @@ Otherwise, if the acired merits become destroyed, it will lead to loss of faith 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Here too the burning of all actions has been stated in, 'as a blazing fire reduces pieces of wood to ashes,…'etc. (4.37), and He will also say so (later) \[See 18.66: 'I shall free you from all sins,' etc.-Tr.\].
+Here too the burning of all actions has been stated in, 'as a blazing fire reduces pieces of wood to ashes,…'etc. (4.37), and He will also say so (later) \[See 18.66: 'I shall free you from all sins,' etc.-Tr.\]. This accords with reason also. Verily, actions, which arise from the seed of evils \[Klesas, evils-see note under 8.19-Tr.\] like ignorance and desires, germinate the sprout of rirth. Here also it has been said by the Lord in various places that actions which are associated with egoism and desire for results bear fruits, not the others.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यहाँ गीताशास्त्रमें भी यथैधांसि इत्यादि श्लोकमें समस्त कर्मोंका दाह कहा गया है और आगे भी कहेंगे। युक्तिसे भी यही बात सिद्ध होती है क्योंकि अविद्या; कामना आदि क्लेशरूप बीजोंसे युक्त हुए ही कारणरूप कर्म अन्य जन्मरूप अंकुरका आरम्भ किया करते हैं।
+युक्तिसे भी यही बात सिद्ध होती है क्योंकि अविद्या; कामना आदि क्लेशरूप बीजोंसे युक्त हुए ही कारणरूप कर्म अन्य जन्मरूप अंकुरका आरम्भ किया करते हैं। यहाँ गीताशास्त्रमें भी भगवान्ने जगहजगह कहा है कि अहंकार और फलाकाङ्क्षायुक्त कर्म ही फलका आरम्भ करनेवाले होते हैं; अन्य नहीं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कर्मणां फलम् अदत्त्वा नाशाभावे फलितम् आह -- **तस्माद् इति।** ननु कर्मणां बहुत्वात् तत्-फलेषु जन्मसु कुतस् त्रित्वम् आरम्भ-कर्मणां त्रि-प्रकारत्वाद् इति चेन्नाना-रब्धत्वेनैक-प्रकारकत्व-संभवात्तत्राह -- **संहतानीति।** नास्ति ज्ञानस्यैकान्तिक-फलत्वम् इति शेषः। उक्त-कर्मणां जन्मानारम्भकत्वे प्राग्-उक्तं दोषम् अनुभाष्यं तस्याति-प्रसञ्जकत्वम् आह -- **अन्यथेति।** सर्वत्रेत्यारब्ध-कर्मस्वपीति यावत्। फल-जनकत्वानिश्चयो ऽनाश्वासः। कर्मणां जन्मानारम्भकत्वे कर्म-काण्डानर्थक्यं दोषान्तरम् आह -- **शास्त्रेति।** अनारब्ध-कर्मणां सत्य् अपि ज्ञाने जन्मान्तरारम्भकत्व-ध्रौव्ये फलितम् आह -- **इत्य् अत इति।** श्रुत्य्-अवष्टम्भेन परिहरति -- **नेत्यादिना।** ज्ञानाद् अनारब्ध-कर्मदाहे भगवतो ऽपि संमतिम् आह -- **इहापीति।** ज्ञानाधीन–सर्व-कर्मदाहे सर्व-धर्मान् परित्यज्येति वाक्य-शेषो ऽपि प्रमाणीभवतीत्याह -- **वक्ष्यति चेति।** ज्ञानाद् अनारब्धाशेष-कर्म-क्षये युक्तिर् अपि वक्तुं शक्येत्याह -- **उपपत्तेश् चेति।**
+अनारब्ध-कर्मणां सत्य् अपि ज्ञाने जन्मान्तरारम्भकत्व-ध्रौव्ये फलितम् आह -- **इत्य् अत इति।** श्रुत्य्-अवष्टम्भेन परिहरति -- **नेत्यादिना।** ज्ञानाद् अनारब्ध-कर्मदाहे भगवतो ऽपि संमतिम् आह -- **इहापीति।** ज्ञानाधीन–सर्व-कर्मदाहे सर्व-धर्मान् परित्यज्येति वाक्य-शेषो ऽपि प्रमाणीभवतीत्याह -- **वक्ष्यति चेति।** ज्ञानाद् अनारब्धाशेष-कर्म-क्षये युक्तिर् अपि वक्तुं शक्येत्याह -- **उपपत्तेश् चेति।** तामेव विवृणोति -- **अविद्येति।** अज्ञस्याविद्यास्मितारागद्वेषाभिनिवेशाख्य-क्लेशात्मकानि सर्वानर्थ-बीजानि तानि निमित्तीकृत्य  
+यानि धर्माधर्म-कर्माणि तानि जन्मान्तरारम्भकाणि यानि तु विदुषो विद्यादग्धक्लेश-बीजस्य प्रतिभास-मात्र-शरीराणि कर्माणि न तानि शरीरारम्भकाणि दग्धपटवदर्थ-क्रिया-सामर्थ्याभावादित्यर्थः। प्रतीति-मात्र-देहानां कर्माभासानां न फलारम्भकतेत्यस्मिन्नर्थे भगवतो ऽपि संमतिम् आह -- **इहापीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गुम् अव्वाऱे कूऱप्पट्टुळ्ळदु।यदैदांसि मुदलिय वैगळाल् ऎल्ला कर्मङ्गळुम् ऎरिक्कप्पडुवदैक् कूऱप् पोगिऱार्।
+
+युक्तियिऩालुम् अवित्यै, काम क्लेसङ्गळुक्कु पीज कारणमागिय कर्मङ्गळिऩाल् ताऩ् मऱुबिऱप्पिऱ्काऩ मुळै किळम्बुगिऱदु ऎऩ्ऱु अऱिगिऱोम्।
+
+इङ्गुम् अहङ्गारत्तुडऩ् कूडिय कर्मङ्गळाल्दाऩ् पलऩ् कळ् एऱ्पडुगिऩ्ऱऩ। मऱ्ऱ कर्मङ्गळिऩाल् अऩ्ऱु ऎऩ्ऱु अङ्गु अङ्गु पगवाऩाल् कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -153,13 +210,25 @@ Here too the burning of all actions has been stated in, 'as a blazing fire reduc
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This accords with reason also. Verily, actions, which arise from the seed of evils \[Klesas, evils-see note under 8.19-Tr.\] like ignorance and desires, germinate the sprout of rirth.
+And there is also the verse: 'As seeds burnt by fire do not germinate, so also the Self does not acire another body due to evils that have been burnt by Knowledge (cf. Mbh. Va. 199. 107).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यहाँ गीताशास्त्रमें भी भगवान्ने जगहजगह कहा है कि अहंकार और फलाकाङ्क्षायुक्त कर्म ही फलका आरम्भ करनेवाले होते हैं; अन्य नहीं। तथा जैसे अग्निमें दग्ध हुए बीज फिर नहीं उगते; वैसे ही ज्ञानसे दग्ध हुए क्लेशोंद्वारा आत्मा पुनः शरीर,ग्रहण नहीं करता ऐसा भी ( शास्त्रोंका वचन है )।
+तथा जैसे अग्निमें दग्ध हुए बीज फिर नहीं उगते; वैसे ही ज्ञानसे दग्ध हुए क्लेशोंद्वारा आत्मा पुनः शरीर,ग्रहण नहीं करता ऐसा भी ( शास्त्रोंका वचन है )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तत्त्व-ज्ञानाद् ऊर्ध्वं प्रातीतिक-क्लेशानां कर्म-द्वारा देहानारम्भकत्वे वाक्यान्तरम् अपि प्रमाणयति -- **बीजानीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+("पीजाऩ्यक्ऩ्युबदुक्ताऩि न रोहन्दि यदा पुन: ञाऩदक् तैस्तदा क्लेसैर् नात्मा सम्बत्यदे पुऩ?" = नॆरुप्पिऩाल् वऱुबट्ट विदै ऎव्वाऱु मऱुबडियुम् मुळैक्कादो अव्वाऱे ञाऩाक्ऩियिऩाल् सुडप्पट्ट क्लेसङ्गळाल् (कर्मङ्गळाल्) मऱुबडियुम् पिऱप्पॆडुप्पदिल्लै। ऎऩ्ऱु कूऱप्पट्टदु।
 
 </details>
 
@@ -171,12 +240,6 @@ This accords with reason also. Verily, actions, which arise from the seed of evi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Here also it has been said by the Lord in various places that actions which are associated with egoism and desire for results bear fruits, not the others.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 पू₀ -- ज्ञान होनेके पश्चात् किये हुए कर्मोंका ज्ञानद्वारा दाह हो सकता है क्योंकि वे ज्ञानके साथ होते हैं। परंतु इस जन्ममें ज्ञान उत्पन्न होनेसे पहले किये हुए और भूतपूर्व अनेक जन्मोंमें किये हुए कर्मोंका; ज्ञानद्वारा नाश मानना उचित नहीं।
@@ -185,7 +248,13 @@ Here also it has been said by the Lord in various places that actions which are 
 
 <details><summary>आनन्दगिरिः</summary>
 
-तामेव विवृणोति -- **अविद्येति।**
+ज्ञानानन्तर-भाविकर्मणां ज्ञानेन दाहम् अङ्गीकरोति -- **अस्त्व् इति।** विरोधिग्रस्तानामेवोत्पत्तिर् इति हेतुम् आह -- **ज्ञानेति।** अस्मिञ्जन्मनि जन्मान्तरे वा ज्ञानात् पूर्व-भाविकर्मणां न ततो दाहो विरोधिनं विना प्रवृत्तेर् इत्य् आह -- **नत्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु इरुक्कट्टुम्। ञाऩम् एऱ्पट्टबिऩ् सॆय्द कर्मङ् गळ् वेण्डुमाऩाल् ञाऩत्तिऩाल् तहिक्कप्पडलाम्। एऩ् ऎऩिल् ञाऩत्तुडऩ् सेर्न्दु उण्डावदाल् एऱ्पडलाम्। आऩाल् इन्द जऩ्मत्तिल् ञाऩम् एऱ्पडुवदऱ्कु मुऩ्ऩाल् कडन्द अनेग जऩ्मङ्गळिल् सॆय्द कर्मङ्गळिऩ् नासम् एऱ्पडुम् ऎऩ्बदु पॊरुन्दादु ऎऩ्ऱाल्
 
 </details>
 
@@ -199,20 +268,27 @@ Here also it has been said by the Lord in various places that actions which are 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And there is also the verse: 'As seeds burnt by fire do not germinate, so also the Self does not acire another body due to evils that have been burnt by Knowledge (cf. Mbh. Va. 199. 107). Objection: It may be granted for the present that actions performed after the rise of Knowledge are burnt by Knowledge, since they coexist with Knowledge.
+Objection: It may be granted for the present that actions performed after the rise of Knowledge are burnt by Knowledge, since they coexist with Knowledge. But the burning away of actions done in this life prior to the rise of Knowledge and those done in the many past lives is not reasonable. Reply: No, because of the alification, 'all actions' (4.37). Objection: May it not be that 'all actions' means those that are undertaken after Illumination; Reply: No, for there is no reason for the restriction (of the meaning).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उ₀ -- यह कहना ठीक नहीं क्योंकि सारे कर्म ( दग्ध हो जाते हैं ) ऐसा विशेषण दिया गया है।
+उ₀ -- यह कहना ठीक नहीं क्योंकि सारे कर्म ( दग्ध हो जाते हैं ) ऐसा विशेषण दिया गया है। पू₀ -- यदि ऐसा मानें कि ज्ञानके पश्चात् होनेवाले सब कर्मोंका ही ( ज्ञानद्वारा दाह होता है तो ) उ₀ -- यह बात नहीं है। क्योंकि ( इस प्रकारके ) संकोचका ( कोई ) कारण नहीं सिद्ध होता।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अज्ञस्याविद्यास्मितारागद्वेषाभिनिवेशाख्य-क्लेशात्मकानि सर्वानर्थ-बीजानि तानि निमित्तीकृत्य  
-यानि धर्माधर्म-कर्माणि तानि जन्मान्तरारम्भकाणि यानि तु विदुषो विद्यादग्धक्लेश-बीजस्य प्रतिभास-मात्र-शरीराणि कर्माणि न तानि शरीरारम्भकाणि दग्धपटवदर्थ-क्रिया-सामर्थ्याभावादित्यर्थः। प्रतीति-मात्र-देहानां कर्माभासानां न फलारम्भकतेत्यस्मिन्नर्थे भगवतो ऽपि संमतिम् आह -- **इहापीति।** तत्त्व-ज्ञानाद् ऊर्ध्वं प्रातीतिक-क्लेशानां कर्म-द्वारा देहानारम्भकत्वे वाक्यान्तरम् अपि प्रमाणयति -- **बीजानीति।** ज्ञानानन्तर-भाविकर्मणां ज्ञानेन दाहम् अङ्गीकरोति -- **अस्त्व् इति।** विरोधिग्रस्तानामेवोत्पत्तिर् इति हेतुम् आह -- **ज्ञानेति।** अस्मिञ्जन्मनि जन्मान्तरे वा ज्ञानात् पूर्व-भाविकर्मणां न ततो दाहो विरोधिनं विना प्रवृत्तेर् इत्य् आह -- **नत्विति।**
+श्रुति-स्मृति-विरोधान् नैवम् इति परिहरति -- **नेत्यादिना।** सर्व-शब्द-श्रुतेः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नी कूऱुवदु सरियल्ल। एऩ् ऎऩिल् ऎल्ला कर्मङ्गळुम् ऎऩ्ऱ विसेषणम् किडैप्पदाल्
+
+ञाऩम् एऱ्पट्टबिऩ् उण्डागुम् ऎल्ला कर्मङ्गळुम् ऎऩ्ऱाल्
 
 </details>
 
@@ -225,19 +301,25 @@ And there is also the verse: 'As seeds burnt by fire do not germinate, so also t
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But the burning away of actions done in this life prior to the rise of Knowledge and those done in the many past lives is not reasonable. Reply: No, because of the alification, 'all actions' (4.37).
+On the other hand, as for the statement, 'just as actions that have produced the present birth and are already active in producing their results do not get dissipated even after Illumination, similarly it is not reasonable that actions which have not commenced producing their results should get dissipated,'-that is wrong.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-पू₀ -- यदि ऐसा मानें कि ज्ञानके पश्चात् होनेवाले सब कर्मोंका ही ( ज्ञानद्वारा दाह होता है तो ) उ₀ -- यह बात नहीं है। क्योंकि ( इस प्रकारके ) संकोचका ( कोई ) कारण नहीं सिद्ध होता। तुमने जो कहा कि जैसे ज्ञान हो जानेपर भी; वर्तमान जन्मका आरम्भ करनेवाले; फल देनेके लिये प्रवृत्त हुए प्रारब्धकर्म नष्ट नहीं होते; वैसे ही जिनका फल आरम्भ नहीं हुआ है; उन कर्मोंका भी नाश ( मानना ) युक्तियुक्त नहीं है; सो ऐसा कहना भी ठीक नहीं।
+तुमने जो कहा कि जैसे ज्ञान हो जानेपर भी; वर्तमान जन्मका आरम्भ करनेवाले; फल देनेके लिये प्रवृत्त हुए प्रारब्धकर्म नष्ट नहीं होते; वैसे ही जिनका फल आरम्भ नहीं हुआ है; उन कर्मोंका भी नाश ( मानना ) युक्तियुक्त नहीं है; सो ऐसा कहना भी ठीक नहीं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-श्रुति-स्मृति-विरोधान् नैवम् इति परिहरति -- **नेत्यादिना।** सर्व-शब्द-श्रुतेः। संकोचं शङ्कते -- **ज्ञानेति।** प्रकरणादि-संकोचकाभावान्नैवमित्याह -- **नेति।** आक्षेप-दशायाम् उक्तम् अनुमानम् अनुवदति -- **यत्त्विति।** आभासत्वाद् इदम् असाधकम् इति दूषयति -- **तद् असद् इति।**
+संकोचं शङ्कते -- **ज्ञानेति।** प्रकरणादि-संकोचकाभावान्नैवमित्याह -- **नेति।** आक्षेप-दशायाम् उक्तम् अनुमानम् अनुवदति -- **यत्त्विति।** आभासत्वाद् इदम् असाधकम् इति दूषयति -- **तद् असद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु अल्ल। एऩ् ऎऩिल् इव्वळवुदाऩ् ऎऩ्ऱु वरैयऱुप्पदऱ्काग कारणम् इल्लाददिऩाल्। मेलुम् ऎव्वाऱु इप्पॊऴुदु उळ्ळ पिऱप्पु आरम्बिप्पदऱ्कुक् कारणमाऩ कर्मङ्गळ् ञाऩम् एऱ्पट्ट पलऩैक् कॊडुक्कामल् नासमागदो अव्वाऱे आरम्बमागाद सञ्जिद कर्मङ्गळुम् नासम् आगादु ऎऩ्ऱु कूऱिऩाल् अदु सरियल्ल।
 
 </details>
 
@@ -253,7 +335,7 @@ But the burning away of actions done in this life prior to the rise of Knowledge
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: May it not be that 'all actions' means those that are undertaken after Illumination; Reply: No, for there is no reason for the restriction (of the meaning).
+Objection: Why; Reply: Since they have already begun producing results, like an arrow that has been shot: As an arrow, freed earlier from a bow for hitting a target, even after piercing through the target comes to a stop only after falling down as a result of the dissipation of its initial momentum, similarly, actions that produced the (present) body verily continue, even after fulfilling the purpose of maintaining the body, to exist as before until the dissipation of their inherent tendencies.
 
 </details>
 
@@ -269,6 +351,12 @@ Objection: May it not be that 'all actions' means those that are undertaken afte
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱॆऩिल्, एवप्पट्ट अम्बु पोल् पलऩैक् कॊडुप्प तिल् सॆयल्बट्टुळ्ळदाल्। ऎव्वाऱु मुदलिल् लक्षियत्तैक् कुऱित्तु तुळैक्क एवप्पट्ट अम्बाऩदु विल्लिल्-इरुन्दु विडु पट्टु लक्ष्यत्तै तुळैत्त पिऩ्बुम् आरम्बित्त वेगमाऩदु कीऴे विऴुन्दबिऩ् ओय्गिऱदु। अव्वाऱेसरीरत्तै आरम्बित्त कर्ममाऩदु सरीरत्तिऩ् इरुप्पिऩ् पयऩ् नीङ्गिऩालुम् संसार वेगत्तिऩ् नासम् वरैयिलुम् मुऩ्बुबोल् इरुक्कुम्।
+
+</details>
+
 </details>
 
   
@@ -281,7 +369,13 @@ Objection: May it not be that 'all actions' means those that are undertaken afte
 
 <details><summary>गम्भीरानन्दः</summary>
 
-On the other hand, as for the statement, 'just as actions that have produced the present birth and are already active in producing their results do not get dissipated even after Illumination, similarly it is not reasonable that actions which have not commenced producing their results should get dissipated,'-that is wrong. Objection: Why; Reply: Since they have already begun producing results, like an arrow that has been shot: As an arrow, freed earlier from a bow for hitting a target, even after piercing through the target comes to a stop only after falling down as a result of the dissipation of its initial momentum, similarly, actions that produced the (present) body verily continue, even after fulfilling the purpose of maintaining the body, to exist as before until the dissipation of their inherent tendencies.
+But, as that very arrow, when it has not acired the momentum, needed for action, when it has not been shot even though fixed on the bow, can be withdrawn, similarly, actions which have not begun yielding their results may be rendered unproductive by Knowledge, even while existing in their receptacle.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अतः इस विद्वत्शरीरके गिरनेके पीछे वह फिर उत्पन्न नहीं होता यह कहना उचित ही है; यह बात सिद्ध हुई।
 
 </details>
 
@@ -289,6 +383,14 @@ On the other hand, as for the statement, 'just as actions that have produced the
 
 यत्र ज्ञानेनादाह्यत्व तत्र प्रवृत्तफलत्वमित्य् अन्वये ऽपि यत्राप्रवृत्त-फलत्वं तत्र ज्ञान-दाह्यत्वम् इति न व्यतिरेक-सिद्धिर् इत्याशङ्क्याह -- **स एवेति।** प्रवृत्तौ निमित्त-भूतो ऽनारब्धो वेगो ऽनेनेति विग्रहः। स्वाश्रय-स्थानि साभासान्तःकरण-निष्ठानीति यावत्। विमतानि तत्त्वधीनिमित्त-निवृत्तीनि तत्-कृत-कारण-निवृत्तित्वाद् रज्जुसर्पादिवदिति व्यतिरेक-सिद्धिर् इति भावः। विदुषो वर्तमान-देहपाते देह-हेत्व्-अभावात्  
 तत्व–धीरैकान्तिक-फलेत्युपसंहरति -- **पतित इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द अम्बे पिरविर्त्तियिऩ् पॊरुट्टु विल्लिल् तॊडुक् कप्पट्टालुम् सॆलुत्तुवदऱ्कु तेवैयाऩ वेगम् इल्लाविडिल् लक्षियत्तै नोक्किच् चॆल्लामल् तिरुम्बि विडुगिऩ्ऱदो अव्वाऱे आरम्बिक्कप्पडाद कर्मङ्गळ् तऩ् आच्रयत्तिल् इरुन्दु कॊण्डे ञाऩत्तिऩाल् मुळैक्कुम् सक्तियऱ्ऱविदै (पीजम्)पोल् आगिऩ्ऱऩ।
+
+ऎऩ्बदाल् इन्द ञाऩियिऩ् सरीरम् वीऴ्न्दबिऩ् "न स पूयो अबि जायदे "= अवऩ् मऱुबडियुम् पिऱप्पदिल्लै) ऎऩ्ऱु कूऱि यदु पॊरुत्तम् ऎऩ्बदु सित्तमागिऱदु।
 
 </details>
 
@@ -301,13 +403,13 @@ On the other hand, as for the statement, 'just as actions that have produced the
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But, as that very arrow, when it has not acired the momentum, needed for action, when it has not been shot even though fixed on the bow, can be withdrawn, similarly, actions which have not begun yielding their results may be rendered unproductive by Knowledge, even while existing in their receptacle. \[The internal organ bearing the reflection of Consciousness.\] Hence, it is established that , it has been reasonable to state that on the fall of the present body of an enlightened person, 'He is not born again.' Here are being presented these meditation etc. which are the alternative means for the realization of the Self:
+\[The internal organ bearing the reflection of Consciousness.\] Hence, it is established that , it has been reasonable to state that on the fall of the present body of an enlightened person, 'He is not born again.' Here are being presented these meditation etc. which are the alternative means for the realization of the Self:
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-अतः इस विद्वत्शरीरके गिरनेके पीछे वह फिर उत्पन्न नहीं होता यह कहना उचित ही है; यह बात सिद्ध हुई।
+इङ्गु आत्मदर्सऩत्तिऩ् पॊरुट्टु अनेगविद तियाऩम् मुदलिय सादऩङ्गळैक् कूऱुगिऱार्-
 
 </details>
 

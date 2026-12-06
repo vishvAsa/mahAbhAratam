@@ -8,12 +8,6 @@ title = "19 तुल्यनिन्दास्तुतिर्मौन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-12.19 Narah, the person; tulya-ninda-stutih, to whom denunciation and praise are the same; mauni, who is silent, restrained in speech; santustah, content; yena-kenacit, with anything-for the mere maintenance of the body, as has been said in, 'The gods know him to be a Brahmana who is clad by anyone whosoever' (Mbh. Sa. 245.12); further, aniketah, he who is homeless, who has no fixed place of residence-'without a home' \[ The whole verse is 'He,however is certainly the knower of Liberation who has attachment neither for a hut, nor for water, nor cloth, nor the three places of pilgrimage, nor a home, nor a seat, nor food.'\], as said in another Smrti; sthira-matih, steady-minded, whose thought is steady with regard to the Reality which is the supreme Goal; and bhaktiman, who is full of devotion-(he) is dear to Me. \[There is a repeated mention of Bhakti in this Chapter because it is means to the Knowledge which leads to the supreme Goal.\] The group of alities of the monks who meditate on the Immutable, who have renounced all desires, who are steadfast in the knowledge of the supreme Goal-which (alities) are under discussion beginning from 'He who is not hateful towards any creature' (13), is being concluded:
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥12.19॥
@@ -22,7 +16,13 @@ title = "19 तुल्यनिन्दास्तुतिर्मौन�
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.19॥
+॥12.19॥ वाग्यतत्वादि-विशेषणम् अपि ज्ञान-निष्ठस्यास्तीत्याह -- **किञ्चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऒरुवर् निन्दै सॆय्दालुम्, तुदि सॆय्दालुम् इरण्डैयुम् सम माग पार्प्पवऩ्। मौनी। अदावदु वाक्कै अडक्कियवऩ्। ऎव्वगै यायिलुम् सरीरत्तिऩ् इरुप्पु मात्तिरत्तिल् सन्दोषमडैबवऩ्।
 
 </details>
 
@@ -42,7 +42,15 @@ title = "19 तुल्यनिन्दास्तुतिर्मौन�
 
 <details><summary>आनन्दगिरिः</summary>
 
-वाग्यतत्वादि-विशेषणम् अपि ज्ञान-निष्ठस्यास्तीत्याह -- **किञ्चेति।** निन्दा दोष-संकीर्तनं; स्तुतिर् गुण-गणनम्; देह-स्थिति-मात्र-फलेनान्नादिना ज्ञानिनः संतुष्टत्वे स्मृतिं प्रमाणयति -- **तथा चेति।**
+निन्दा दोष-संकीर्तनं; स्तुतिर् गुण-गणनम्; देह-स्थिति-मात्र-फलेनान्नादिना ज्ञानिनः संतुष्टत्वे स्मृतिं प्रमाणयति -- **तथा चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेगूऱप्पट्टुळ्ळदु।
+
+ऎदैयावदु उडुत्तिक् कॊळ्वाऩ्। ऎदैयायिऩुम् साप्पिडु वाऩ्। ऎङ्गावदु पडुप्पाऩ्। अप्पडिप्पट्टवऩै तेवर्गळ् पिराह्मणर्गळ् ऎऩ्ऱु अऱिगिऱार्गळ्। (महाबारदम्- सान्दि) ऎऩ्ऱु।
 
 </details>
 
@@ -54,6 +62,12 @@ title = "19 तुल्यनिन्दास्तुतिर्मौन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+12.19 Narah, the person; tulya-ninda-stutih, to whom denunciation and praise are the same; mauni, who is silent, restrained in speech; santustah, content; yena-kenacit, with anything-for the mere maintenance of the body, as has been said in, 'The gods know him to be a Brahmana who is clad by anyone whosoever' (Mbh. Sa. 245.12); further, aniketah, he who is homeless, who has no fixed place of residence-'without a home' \[ The whole verse is 'He,however is certainly the knower of Liberation who has attachment neither for a hut, nor for water, nor cloth, nor the three places of pilgrimage, nor a home, nor a seat, nor food.'\], as said in another Smrti; sthira-matih, steady-minded, whose thought is steady with regard to the Reality which is the supreme Goal; and bhaktiman, who is full of devotion-(he) is dear to Me.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 कहा भी है कि जो जिस किसी ( अन्य ) मनुष्यद्वारा ही वस्त्रादिसे ढका जाता है; एवं जिस किसी ( दूसरे ) के द्वारा ही जिसको भोजन कराया जाता है और जो जहाँ कहीं भी सोनेवाला होता है उसको देवता लोग ब्राह्मण समझते हैं।
@@ -63,6 +77,12 @@ title = "19 तुल्यनिन्दास्तुतिर्मौन�
 <details><summary>आनन्दगिरिः</summary>
 
 नियत-निवास-राहित्यम् अपि ज्ञानवतो विशेषणमित्याह -- **किञ्चेति।**न कुड्यां नोदके सङ्गो न चैले न त्रि-पुष्करे। नागारे नासने नान्ने यस्य वै मोक्षवित्तु सः इति स्मृति-मुक्ते ऽर्थे प्रमाणयति -- **नेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेऎवऩुक्कु इङ्गु ताऩ् वसिक्कवेण्डुम् ऎऩ्ऱनियदि इल्लैयो अवऩ् “(अनिगेद:)” स्मिरुदियिलुम् “(अनागार:)” ऎऩ्ऱु कूऱप्पट्टुळ्ळदु। परमार्त्त वस्तु विषयत्तिल् स्तिरमाऩ पुत्ति ऎवऩुक्कुळ्ळदो अवऩ् “(स्तिरमदि:)” इव्वाऱुळ्ळ ऎऩक्कु पिरियमाऩवऩ्।
 
 </details>
 
@@ -77,6 +97,12 @@ title = "19 तुल्यनिन्दास्तुतिर्मौन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+\[There is a repeated mention of Bhakti in this Chapter because it is means to the Knowledge which leads to the supreme Goal.\] The group of alities of the monks who meditate on the Immutable, who have renounced all desires, who are steadfast in the knowledge of the supreme Goal-which (alities) are under discussion beginning from 'He who is not hateful towards any creature' (13), is being concluded:
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 तथा जो स्थानसे रहित है अर्थात् जिसका कोई नियत निवासस्थान नहीं है; अन्य स्मृतियोंमें भी अनागारः इत्यादि वचनोंसे यही कहा है; तथा जो स्थिरबुद्धि है -- जिसकी परमार्थविषयक बुद्धि स्थिर हो चुकी है; ऐसा भक्तिमान् पुरुष मेरा प्यारा है।
@@ -86,6 +112,12 @@ title = "19 तुल्यनिन्दास्तुतिर्मौन�
 <details><summary>आनन्दगिरिः</summary>
 
 पुनः-पुनर्भक्तेर् ग्रहणम् अपवर्गमार्गस्य परमार्थ-ज्ञानस्योपायत्वार्थम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला ई षणैगळैयुम् अऱ्ऱवरायुम्, परमार्त्त ञाऩ निष्टै उडैयवरायुम्, अक्षरत्तै उबासिक्किऩ्ऱवरायुम् उळ्ळ सन्नियासिगळुडैय ऒऴुक्कत्तै (अत्वेष्टा सर्वबूदाऩाम्) ऎऩ्ऱ स्लोगत्तिलिरुन्दु आरम्बित्तु इप्पॊऴुदु मुडिक्किऩ्ऱार्।
 
 </details>
 

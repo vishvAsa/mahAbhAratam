@@ -23,7 +23,13 @@ title = "18 गतिर्भर्ता प्रभुः"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.18॥ भगवतः सर्वात्मकत्वे हेत्वन्तरमाह -- **किञ्चेति।** गम्यत इति प्रकृतिविलयान्तं कर्मफलं गतिरित्याह -- **कर्मेति।** पोष्टा कर्मफलस्य प्रदाता।
+॥9.18॥ भगवतः सर्वात्मकत्वे हेत्वन्तरमाह -- **किञ्चेति।** गम्यत इति प्रकृतिविलयान्तं कर्मफलं गतिरित्याह -- **कर्मेति।** पोष्टा कर्मफलस्य प्रदाता। कार्यकरणप्रपञ्चस्याधिष्ठानमित्याह -- **निवास इति।** शीर्यते दुःखमस्मिन्निति व्युत्पत्तिमाश्रित्याह -- **शरणमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मबलऩ्, ऎल्लोरैयुम् पोषिक्किऱवऩुम्, ऎल्लोरुक्कुम् तलैवऩुम्,पिराणिगळ्गर्मम् सॆय्दल् सॆय्यामलिरुत्तलुक्कु सा ऎदिल् पिराणिगळ् वसिक्किऩ्ऱऩवो, सरणमडैन्द तुक्कमडैन्द वर्गळिऩ् तुक्कत्तैप् पोक्कुगिऱवऩुम्, पिरदि उबगारत्तै ऎदिर् पारामल् उदवि सॆय्बवऩुम्, जगत्तिऩ् उऱ्पत्तिक्कुक् कारणमाऩ वऩुम्, ऎदिल् ऎल्लाम् लयम् अडैगिऱदो अन्द पिरळयमुम् नाऩे।
 
 </details>
 
@@ -38,7 +44,7 @@ title = "18 गतिर्भर्ता प्रभुः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-So also, (I am) the sthanam, foundation on which the world rests; the nidhanam, store, which is for future enjoyment of creatures; and the avyayam, imperishable; bijam, seed, the cause of growth of all things which germinate. The seed is imperishable because it continues so long as the world lasts. Indeed, nothing springs up without a seed.
+So also, (I am) the sthanam, foundation on which the world rests; the nidhanam, store, which is for future enjoyment of creatures; and the avyayam, imperishable; bijam, seed, the cause of growth of all things which germinate. The seed is imperishable because it continues so long as the world lasts. Indeed, nothing springs up without a seed. And since creation is noticed to be continuous, it is understood that the continuity of the seed never ends.
 
 </details>
 
@@ -50,7 +56,15 @@ So also, (I am) the sthanam, foundation on which the world rests; the nidhanam, 
 
 <details><summary>आनन्दगिरिः</summary>
 
-कार्यकरणप्रपञ्चस्याधिष्ठानमित्याह -- **निवास इति।** शीर्यते दुःखमस्मिन्निति व्युत्पत्तिमाश्रित्याह -- **शरणमिति।** प्रभवत्यस्माज्जगदिति व्युत्पत्तिमादायोक्तम् -- **उत्पत्तिरिति।** कारणस्य कथमव्ययत्वमित्याशङ्क्याह -- **यावदिति।** कारणमन्तरेणापि कार्यं कदाचिदुदेष्यति किं कारणेनेत्याशङ्क्याह -- **नहीति।** मा भूत्तर्हि संसारदशायामेव कदाचित्कार्योत्पत्तिरित्याशङ्क्याह -- **नित्यं चेति।**
+प्रभवत्यस्माज्जगदिति व्युत्पत्तिमादायोक्तम् -- **उत्पत्तिरिति।** कारणस्य कथमव्ययत्वमित्याशङ्क्याह -- **यावदिति।** कारणमन्तरेणापि कार्यं कदाचिदुदेष्यति किं कारणेनेत्याशङ्क्याह -- **नहीति।** मा भूत्तर्हि संसारदशायामेव कदाचित्कार्योत्पत्तिरित्याशङ्क्याह -- **नित्यं चेति।** कारणव्यक्तेर्नाशमङ्गीकृत्य तदन्यतमव्यक्तिशून्यत्वं पूर्वकालस्य नास्तीति सिद्धवत्कृत्य विशिनष्टि -- **बीजेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेऎल्लाम् अदिल् निलैबॆऱ्ऱुळ्ळदु। पिराणिगळुक्कु कालान्दिरत्तिल् अऩुबविक्कप्पडुम् पॊरुळ्गळ् वैक्कप्पट्ट इडमाय् इरुक्किऱेऩ् मुळैप्पदऱ्कुळ्ळ सक्ति उळ्ळवैगळुक्कु मुळैक्कुम् कारणमाय् (विदैयाय्) इरुक्किऱेऩ्। अवैगळुक् कॆल्लाम् अऴिविल्लाद कारणमाय् इरुक्किऱेऩ्।
+
+ऎदुवरैयिल् संसारम् उळ्ळदो अदुवरैयिल् उळ्ळदाल् अन्द वित्यैयाऩदु अऴियाददु। विदै (कारणम्) इल्लाददु ऒरु पोदुम् मुळैक्कादु। ऎप्पॊऴुदुम् मुळैत्तुक् कॊण्डिरुप्पदाल् विदैयिऩ् तॊडर्च्चि एऱ्पडुगिऱदु। ऒरुबॊऴुदुम् नासम् अडैयादु ऎऩ्बदु अऱियप्पडुगिऱदु।
 
 </details>
 
@@ -63,13 +77,13 @@ So also, (I am) the sthanam, foundation on which the world rests; the nidhanam, 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And since creation is noticed to be continuous, it is understood that the continuity of the seed never ends. Further,
+Further,
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-कारणव्यक्तेर्नाशमङ्गीकृत्य तदन्यतमव्यक्तिशून्यत्वं पूर्वकालस्य नास्तीति सिद्धवत्कृत्य विशिनष्टि -- **बीजेति।**
+मेलुम्
 
 </details>
 

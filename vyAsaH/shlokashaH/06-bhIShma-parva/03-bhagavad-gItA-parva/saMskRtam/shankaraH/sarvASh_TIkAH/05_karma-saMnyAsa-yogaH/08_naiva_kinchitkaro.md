@@ -17,13 +17,19 @@ title = "08 नैव किञ्चित्करोमीति"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.8॥
+॥5.8॥ तत्त्वको समझकर कब और किस प्रकार ऐसे माने सो कहते हैं ( देखता सुनता छूता सूँघता खाता चलता सोता श्वास लेता बोलता त्याग करता ग्रहण करता तथा आँखोंको खोलता और मूँदता हुआ भी इन्द्रियाँ इन्द्रियोंके विषयमें बर्त रही हैं ऐसे समझकर ) ऐसे माने कि मैं कुछ भी नहीं करता।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥5.8॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्माविऩ् यदार्त्त तत्तुवत्तै अऱिन्द तत्ववित् मऩदै ऒरुनिलैप्पडुत्तिक्कॊण्डु नाऩ् ऒऩ्ऱुम् सॆय्वदिल्लै ऎऩ्ऱु निऩैक्किऱाऩ्, तत्ववित् ऎऩ्ऱाल् परम्बॊरुळैप् पार्प्पवर् (परमार्त्तदर्सी) ऎऩ्ऱु पॊरुळ्।
 
 </details>
 
@@ -38,19 +44,27 @@ title = "08 नैव किञ्चित्करोमीति"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-All these are to be connected with the above manyeta (should think).
+All these are to be connected with the above manyeta (should think). For the man who has known the Truth thus, who finds nothing but inaction in action-in all the movements of the body and organs-, and who has full realization, there is competence only for giving up all actions because of his realization of the nonexistence of actions.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तत्त्वको समझकर कब और किस प्रकार ऐसे माने सो कहते हैं ( देखता सुनता छूता सूँघता खाता चलता सोता श्वास लेता बोलता त्याग करता ग्रहण करता तथा आँखोंको खोलता और मूँदता हुआ भी इन्द्रियाँ इन्द्रियोंके विषयमें बर्त रही हैं ऐसे समझकर ) ऐसे माने कि मैं कुछ भी नहीं करता। इस प्रकार इसका पहलेके आधे श्लोकसे सम्बन्ध है। जो इस प्रकार तत्त्वज्ञानी है अर्थात् सब इन्द्रियाँ और अन्तःकरणोंकी चेष्टारूप कर्मोंमें अकर्म देखनेवाला है वह अपनेमें कर्मोंका अभाव देखता है इसलिये उस यथार्थ ज्ञानीका सर्वकर्मसंन्यासमें ही अधिकार है।
+इस प्रकार इसका पहलेके आधे श्लोकसे सम्बन्ध है। जो इस प्रकार तत्त्वज्ञानी है अर्थात् सब इन्द्रियाँ और अन्तःकरणोंकी चेष्टारूप कर्मोंमें अकर्म देखनेवाला है वह अपनेमें कर्मोंका अभाव देखता है इसलिये उस यथार्थ ज्ञानीका सर्वकर्मसंन्यासमें ही अधिकार है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 कर्माण्य् अङ्गीकृत्य तैरस्य विदुषो बन्धो नास्तीत्युक्तम् इदानीं वस्तुतस् तस्य कर्माण्य् एव न सन्तीत्याह **न चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तत्तुवत्तै नऩ्ऱाग अऱिन्दवऩ् ऎऩ्ऱु ऎप्पॊऴुदु ऎव्वाऱु कॊळ्ळवेण्डुम्? ऎऩ्ऱु कूऱुवोम्।
+
+इव्वाऱु तत्तुववित् ऎल्ला कारियगरण सेष्ट्टैगळाऩ कर् मङ्गळिल् अगर्मत्तैप् पार्क्किऱाऩो अन्द सम्यक्तर्सिये सर्व कर्म सन्नियासत्तिऱ्कु अदिगारि। एऩॆऩिल् कर्मत्तिल् अबावदर्सऩम् काण्बदाल्।
 
 </details>
 
@@ -64,7 +78,13 @@ All these are to be connected with the above manyeta (should think).
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For the man who has known the Truth thus, who finds nothing but inaction in action-in all the movements of the body and organs-, and who has full realization, there is competence only for giving up all actions because of his realization of the nonexistence of actions.
+Indeed, one who proceeds to drink water in a mirage thinking that water is there, surely does not go there itself for drinking water even after knowing that no water exists there!
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि मृगतृष्णिकामें जल समझकर उसको पीनेके लिये प्रवृत्त हुआ मनुष्य उसमें जलके अभावका ज्ञान हो जानेपर फिर भी वही जल पीनेके लिये प्रवृत्त नहीं होता।
 
 </details>
 
@@ -72,6 +92,12 @@ For the man who has known the Truth thus, who finds nothing but inaction in acti
 
 लोक-दृष्ट्या विदुषो ऽपि कर्माणि सन्तीत्याशङ्क्य स्व-दृष्ट्या  
 तद् अभावमभिप्रेत्याह **नैवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩ् ऎऩिल्, काऩल् नीरैप् पार्त्तु जलम् ऎऩ्ऱु निऩैत्तु अदैक् कुडिप्पदऱ्कु मुयल्बवऩ् अदु अङ्गु उण्मैयिल् जलम् इल्लै ऎऩ्ऱु अऱिन्ददुम् अङ्गु तण्णीर् अरुन्दुवदऱ्काग पिर विर्त्तिप्पदु इल्लै।
 
 </details>
 
@@ -83,15 +109,9 @@ For the man who has known the Truth thus, who finds nothing but inaction in acti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-Indeed, one who proceeds to drink water in a mirage thinking that water is there, surely does not go there itself for drinking water even after knowing that no water exists there!
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-क्योंकि मृगतृष्णिकामें जल समझकर उसको पीनेके लिये प्रवृत्त हुआ मनुष्य उसमें जलके अभावका ज्ञान हो जानेपर फिर भी वही जल पीनेके लिये प्रवृत्त नहीं होता।
+मेलुम् अवऩ् तत्तुवञाऩियल्ल। अवऩ् कर्मयोगत्तै मेऱ् कॊळ्ळुगिऱाऩ्।
 
 </details>
 

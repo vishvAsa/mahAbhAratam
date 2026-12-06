@@ -27,6 +27,12 @@ title = "04 निश्चयं श्रृणु"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+परदगुलत्तिल् मिगच् चिऱन्दवऩे! तियागम् मऱ्ऱुम् सन्नियास विगल्बङ्गळै ऎऩ्ऩुडैय वसऩत्तिऩाल् ऎप्पडि उणर्त्तप् पट्टदो अव्वाऱु निच्चयित्तुक् कॊळ्।
+
+</details>
+
 </details>
 
   
@@ -40,7 +46,7 @@ title = "04 निश्चयं श्रृणु"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hi, for; purusavyaghra, O greatest among men; tyagah, tyaga; samprakirtitah, has been clearly declared, has been distinctly spoken of in the scriptures; to be trividhah, of three kinds, threefold, under the classes of tamasa (those based on tamas \[Tamas: darkness, mental darkness, ignorance; one of the three alities of everything in Nature. Also see 14.8, and note under 2.45.-Tr.\], etc. The Lord has used the word tyaga with the idea that the (primary) meanings of tyaga and sannyasa are verily the same. Since it is difficult to comprehend this idea, that the primary meanings of the words tyaga and sannyasa can be threefold under the classification based on tamas etc. in the case of one who is unenlightened and who is alified for rites and duties-but not in the case of one who has realized the supreme Goal-,therefore no one else is capable of speaking the truth in this connection. Hence, listen to the firm conclusion of the Lord with regard to the supreme Truth as revealved by the scriptures. Which, again, is this firm conclusion; In reply the Lord says:
+Hi, for; purusavyaghra, O greatest among men; tyagah, tyaga; samprakirtitah, has been clearly declared, has been distinctly spoken of in the scriptures; to be trividhah, of three kinds, threefold, under the classes of tamasa (those based on tamas \[Tamas: darkness, mental darkness, ignorance; one of the three alities of everything in Nature. Also see 14.8, and note under 2.45.-Tr.\], etc. The Lord has used the word tyaga with the idea that the (primary) meanings of tyaga and sannyasa are verily the same. Since it is difficult to comprehend this idea, that the primary meanings of the words tyaga and sannyasa can be threefold under the classification based on tamas etc. in the case of one who is unenlightened and who is alified for rites and duties-but not in the case of one who has realized the supreme Goal-,therefore no one else is capable of speaking the truth in this connection.
 
 </details>
 
@@ -52,7 +58,15 @@ Hi, for; purusavyaghra, O greatest among men; tyagah, tyaga; samprakirtitah, has
 
 <details><summary>आनन्दगिरिः</summary>
 
-तम् एव निश्चयं दर्शयितुम् आदौ त्याग-गतम् अवान्तर-विभागम् आह -- **त्यागो हीति।** ननु त्याग-संन्यासयोर् उभयोर् अपि प्रकृतत्वाविशेषे त्यागस्यैवावान्तर-विभागाभिधाने संन्यासस्योपेक्षितत्वमापद्येत नेत्य् आह -- **त्यागेति।**
+तम् एव निश्चयं दर्शयितुम् आदौ त्याग-गतम् अवान्तर-विभागम् आह -- **त्यागो हीति।** ननु त्याग-संन्यासयोर् उभयोर् अपि प्रकृतत्वाविशेषे त्यागस्यैवावान्तर-विभागाभिधाने संन्यासस्योपेक्षितत्वमापद्येत नेत्य् आह -- **त्यागेति।** सात्त्विको राजसस् तामसश् चेत् युक्ते ऽर्थे त्रैविध्ये ऽपि स्वयम् एव निश्चया-संभवात्किमत्र भागवतेन निश्चयेनेत्याशङ्क्याह -- **यस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तियागम्, सन्नियासम् ऎऩ्ऱ सॊऱ्कळिऩ् पॊरुळ् ऒऩ्ऱे ऎऩ्ऱ अबिप्पिरायत्ताल् तियागम् ऎऩ्ऱु कूऱुगिऱार्। हे मऩिदरुळ् सिम् मम् पोऩ्ऱवऩे अन्द तियागमाऩदु सास्तिरङ्गळिल् तामसम् मुदलिय मूऩ्ऱुविदमाग (नऩ्ऱाग) तिडमागक् कूऱप्पट्टुळ्ळदु।
+
+ऎदऩाल् कर्मत्तिल् अदिगारमुडैय कर्मिगळागिय अक्ञाऩिगळुक्कु तामस मुदलिय पेदङ्गळिऩाल् तियाग, सन्नियास सॊऱ्कळुडैय पॊरुळ् मूऩ्ऱुविदमागक् कूऱप्पडुगिऱदो अव्वाऱु परमार्त्त ञाऩिक्कु किडैयादु ऎऩ्बदाल् इदै अऱिवदु मिगक् कडिऩम् आगैयाल् इन्द विषयत्तिल् इदऩ् तत्तुवत्तै मऱ्ऱवर्गळाल् कूऱमुडियादु। आगैयाल् निच्चयमाऩ उण्मैयाऩ सास्तिर विषयत्तिल् ऎऩ्ऩाल् निर्णयम् सॆय्यप्पट्ट अबिप्पिरायत्तैक् केळ्।
 
 </details>
 
@@ -64,9 +78,21 @@ Hi, for; purusavyaghra, O greatest among men; tyagah, tyaga; samprakirtitah, has
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Hence, listen to the firm conclusion of the Lord with regard to the supreme Truth as revealved by the scriptures. Which, again, is this firm conclusion; In reply the Lord says:
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-सात्त्विको राजसस् तामसश् चेत् युक्ते ऽर्थे त्रैविध्ये ऽपि स्वयम् एव निश्चया-संभवात्किमत्र भागवतेन निश्चयेनेत्याशङ्क्याह -- **यस्माद् इति।** भगवतो ऽन्येनोक्त-विभागे तत्त्वा निश्चयाद् भागवत-निश्चयस्य श्रोतव्यतेति निगमयति -- **तस्माद् इति।**
+भगवतो ऽन्येनोक्त-विभागे तत्त्वा निश्चयाद् भागवत-निश्चयस्य श्रोतव्यतेति निगमयति -- **तस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इऩि अन्द निच्चयमाऩदु ऎदु? ऎऩ्बदैक् कूऱुगिऱार्–
 
 </details>
 

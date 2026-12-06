@@ -10,7 +10,7 @@ title = "04 साङ्ख्ययोगौ पृथग्बालाः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-5.4 Balah, the fools; na panditah, not the learned ones; pravadanti, speak of; sankhya-yogau, Sankhya \[Sankhya, i.e. monasticism, is that which is suited for sankhya, Self-iniry.\] (the Path of Knowledge) and (Karma-)yoga; as prthak, different, having opposite and different results. The learned ones, the wise, however, admit one, unconflicting result.
+5.4 Balah, the fools; na panditah, not the learned ones; pravadanti, speak of; sankhya-yogau, Sankhya \[Sankhya, i.e. monasticism, is that which is suited for sankhya, Self-iniry.\] (the Path of Knowledge) and (Karma-)yoga; as prthak, different, having opposite and different results.
 
 </details>
 
@@ -22,7 +22,15 @@ title = "04 साङ्ख्ययोगौ पृथग्बालाः"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.4॥ यद् उक्तं संन्यास-कर्मयोगयोर् निःश्रेय-सकरत्वं तदाक्षिपति **संन्यासेति।**
+॥5.4॥ यद् उक्तं संन्यास-कर्मयोगयोर् निःश्रेय-सकरत्वं तदाक्षिपति **संन्यासेति।** तत्रोत्तरत्वेनोत्तर-श्लोकम् अवतारयति **इति प्राप्त इति।** विवेकिनस्तर्हि कथं वदन्तीत्याकाङ्क्षायाम् आह **एकम् इति।** संख्याम् आत्म-समीक्षामर्हतीतिसाङ्ख्यं संन्यासो योगस् तु कर्म-योगस्तावुभावपि पृथग् इत्यस्यार्थम् आह **विरुद्धेति।** शास्त्रार्थ-विवेक-शून्यत्वं बालत्वम्। उत्तरार्धमवतारयितुं भूमिकां करोति **पण्डितास्त्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सिऱ्ऱऱिवु उडैयवर्गळ् साङ्गियम् (सन्नियास) योगम्, कर्म योगम् इव्विरण्डिऱ्कुम् वॆव्वेऱु पलऩ् कॊडुप्पवै ऎऩ्ऱु कूऱुवार्गळ्। आऩाल् पण्डिदर्गळ् अव्वाऱु कूऱमाट्टार्गळ्।
+
+पण्डिदर्गळागिय ञाऩिगळ् अव्विरण्डिऱ्कुम् माऱुबाडु अऱ्ऱ ऒरे पलत्तैक् कॊळ्गिऱार्गळ्।
 
 </details>
 
@@ -35,13 +43,19 @@ title = "04 साङ्ख्ययोगौ पृथग्बालाः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-How; Any one who samyak, properly; asthitah, resorts to, i.e. follows; ekam api, even one, between the Path of Knowledge and (Karma-) yoga; vindate, gets; phalam, the result; ubhayoh, of both. For, the result of both is that Liberation itself.
+The learned ones, the wise, however, admit one, unconflicting result. How; Any one who samyak, properly; asthitah, resorts to, i.e. follows; ekam api, even one, between the Path of Knowledge and (Karma-) yoga; vindate, gets; phalam, the result; ubhayoh, of both.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-ज्ञानी पण्डितजन तो दोनोंका अविरुद्ध और एक ही फल मानते हैं।
+ज्ञानिनो योगिनश् चेति शेषः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु ऎऩिल् साङ्गिययोगम्, कर्मयोगम् इव् विरण्डिल् एदावदु ऒऩ्ऱैनऩ्ऱाग अऩुष्ट्टिप्पवऩागिल् इरण्डिऩुडैय पयऩैयुम् अडैगिऱाऩ्।
 
 </details>
 
@@ -58,19 +72,29 @@ How; Any one who samyak, properly; asthitah, resorts to, i.e. follows; ekam api,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore there is no conflict with regard to the result.
+For, the result of both is that Liberation itself. Therefore there is no conflict with regard to the result. Objection: After beginning the topic with the words, 'renunciation' and '(Karma-) yoga', how is it that the Lord speaks of the identity of the results of the path of Knowledge and (Karma-) yoga, which is beside the point; Reply: This defect does not arise.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-क्योंकि साङ्ख्य और योगइन दोनोंमेंसे एकका भी भलीभाँति अनुष्ठान कर लेनेवाला पुरुष दोनोंका फल पा लेता है। कारण दोनोंका वही ( एक ) कल्याणरूप ( परमपद ) फल है इसलिये फलमें विरोध नहीं है। पू₀ संन्यास और कर्मयोग इन शब्दोंसे प्रकरण उठाकर फिर यहाँ प्रकरणविरुद्ध साङ्ख्य और योगके फलकी एकता कैसे कहते हैं उ₀ यह दोष नहीं है। यद्यपि अर्जुनने केवल संन्यास और कर्मयोगको पूछनेके अभिप्रायसे ही प्रश्न कियाथा परंतु भगवान्ने उसके अभिप्रायको न छोड़कर ही अपना विशेष अभिप्राय जोड़ते हुए साङ्ख्य और योग ऐसे इन दूसरे शब्दोंसे उनका वर्णन करके उत्तर दिया है। क्योंकि वे संन्यास और कर्मयोग ही ( क्रमानुसार ) ज्ञानसे और उसके उपायरूप समबुद्धि आदि भावोंसे युक्त हो जानेपर साङ्ख्य और योगके नामसे कहे जाते हैं यह भगवान्का मत है अतः यह वर्णन प्रकरणविरुद्ध नहीं है।
+ज्ञानी पण्डितजन तो दोनोंका अविरुद्ध और एक ही फल मानते हैं। क्योंकि साङ्ख्य और योगइन दोनोंमेंसे एकका भी भलीभाँति अनुष्ठान कर लेनेवाला पुरुष दोनोंका फल पा लेता है। कारण दोनोंका वही ( एक ) कल्याणरूप ( परमपद ) फल है इसलिये फलमें विरोध नहीं है। पू₀ संन्यास और कर्मयोग इन शब्दोंसे प्रकरण उठाकर फिर यहाँ प्रकरणविरुद्ध साङ्ख्य और योगके फलकी एकता कैसे कहते हैं उ₀ यह दोष नहीं है। यद्यपि अर्जुनने केवल संन्यास और कर्मयोगको पूछनेके अभिप्रायसे ही प्रश्न कियाथा परंतु भगवान्ने उसके अभिप्रायको न छोड़कर ही अपना विशेष अभिप्राय जोड़ते हुए साङ्ख्य और योग ऐसे इन दूसरे शब्दोंसे उनका वर्णन करके उत्तर दिया है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्रोत्तरत्वेनोत्तर-श्लोकम् अवतारयति **इति प्राप्त इति।** विवेकिनस्तर्हि कथं वदन्तीत्याकाङ्क्षायाम् आह **एकम् इति।** संख्याम् आत्म-समीक्षामर्हतीतिसाङ्ख्यं संन्यासो योगस् तु कर्म-योगस्तावुभावपि पृथग् इत्यस्यार्थम् आह **विरुद्धेति।** शास्त्रार्थ-विवेक-शून्यत्वं बालत्वम्। उत्तरार्धमवतारयितुं भूमिकां करोति **पण्डितास्त्विति।** ज्ञानिनो योगिनश् चेति शेषः। द्वयोर् अविरुद्ध-फलत्वम् एव प्रश्न-पूर्वकं प्रकटयति **कथम् इत्य्-आदिना।** एकं साधनम् अनुष्ठितवतो द्वयोर् अपि फलं भवतीति विरुद्धमित्याशङ्क्याह **उभयोर् इति।** साङ्ख्य-योगयोः संन्यास-कर्मानुष्ठानयोस् तत्त्व-ज्ञान-द्वारा निःश्रेयस-फलत्वान्न विरुद्ध-फलत्वशङ्केत्यर्थः। साङ्ख्य-योगयोर् एक-फलत्व-वचनं प्रकरणाननुगुणम् इति शङ्कते **नन्व् इति।** अप्रकृतत्वम् असिद्धम् इति परिहरति **नैष दोष इति।** संन्यासं कर्मणामित्यादिना संन्यासं कर्मयोगं चाङ्गीकृत्य प्रश्ने संन्यासः कर्मयोगश् चेत्यादिना तथैव प्रतिवचने च कथं साङ्ख्य-योगयोर् एकफलत्वमप्रकृतं न भवतीत्युच्यते तत्राह **यद्य् अपीति।** प्रतिवचनम् अपि तद् अनुरूपम् एव भगवता निरूपितम् इति विशेषानुपपत्तिर् इत्य् आशङ्क्याह **भगवांस्त्विति।** तद् अपरित्यागेनेत्य् अत्र तत्-पदेन प्रष्ट्रा प्रतिनिर्दिष्टौ कर्म-संन्यास-कर्म-योगावुच्येते। साङ्ख्य-योगाविति शब्दान्तर-वाच्यतया तयोर् एव संन्यास-कर्मयोगयोर् अत्यागेन स्वाभिप्रेतं च विशेषं संयोज्य भगवान् प्रतिवचनं ददाविति योजना। यद् उक्तं स्वाभिप्रेतं च विशेषं संयोज्येति तद् एतद् व्यक्तीकरोति **तावेवेति।**
+द्वयोर् अविरुद्ध-फलत्वम् एव प्रश्न-पूर्वकं प्रकटयति **कथम् इत्य्-आदिना।** एकं साधनम् अनुष्ठितवतो द्वयोर् अपि फलं भवतीति विरुद्धमित्याशङ्क्याह **उभयोर् इति।** साङ्ख्य-योगयोः संन्यास-कर्मानुष्ठानयोस् तत्त्व-ज्ञान-द्वारा निःश्रेयस-फलत्वान्न विरुद्ध-फलत्वशङ्केत्यर्थः। साङ्ख्य-योगयोर् एक-फलत्व-वचनं प्रकरणाननुगुणम् इति शङ्कते **नन्व् इति।** अप्रकृतत्वम् असिद्धम् इति परिहरति **नैष दोष इति।** संन्यासं कर्मणामित्यादिना संन्यासं कर्मयोगं चाङ्गीकृत्य प्रश्ने संन्यासः कर्मयोगश् चेत्यादिना तथैव प्रतिवचने च कथं साङ्ख्य-योगयोर् एकफलत्वमप्रकृतं न भवतीत्युच्यते तत्राह **यद्य् अपीति।** प्रतिवचनम् अपि तद् अनुरूपम् एव भगवता निरूपितम् इति विशेषानुपपत्तिर् इत्य् आशङ्क्याह **भगवांस्त्विति।** तद् अपरित्यागेनेत्य् अत्र तत्-पदेन प्रष्ट्रा प्रतिनिर्दिष्टौ कर्म-संन्यास-कर्म-योगावुच्येते। साङ्ख्य-योगाविति शब्दान्तर-वाच्यतया तयोर् एव संन्यास-कर्मयोगयोर् अत्यागेन स्वाभिप्रेतं च विशेषं संयोज्य भगवान् प्रतिवचनं ददाविति योजना।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सन्नियास योगम्, कर्मयोगम् इरण्डिऱ्कुम् निच्रेयस् (साङ्गिय) पलम् अदावदु मोक्ष पलम्। आगैयाल् पलत्तिल् विरोदम् किडैयादु।
+
+सन्नियास योगम्, कर्मयोगम् ऎऩ्ऱु इरण्डु विद सप्तङ्गळाल् इन्दप् पिरगरणङ्गळिल् ऎडुत्तुक्कूऱि पिऩ् साङ्गियत्तिऱ्कुम्, कर्मयोगत्तिऱ्कुम् इन्द इडत्तिल् पॊरुत्तमिल् लामल् ऒरे पलत्तै ऎव्वाऱु कूऱुगिऱीर्गळ्।
+
+इदु तोषमल्ल। अर्जुऩऩ् केवलम् सन्नियास योगम्, केवलम् कर्म योगत्तैप् पऱ्ऱि केळ्वि केट्टाऩ् ऎऩ्ऱालुम्, साङ्गियम्, योगम् इरण्डुम् वेऱु सॊऱ्कळाल् कूऱप्पडुवदाल् पगवाऩ् अवऱ्ऱैविडामले तऩ्ऩुडैय अबिप्पिरायमागिय विसेषत्तै युम् सेर्त्तु मऱुमॊऴि तन्दरुळिऩार् साङ्गियम्, योगम् ऎऩ्ऱु
 
 </details>
 
@@ -84,13 +108,25 @@ Therefore there is no conflict with regard to the result.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: After beginning the topic with the words, 'renunciation' and '(Karma-) yoga', how is it that the Lord speaks of the identity of the results of the path of Knowledge and (Karma-) yoga, which is beside the point; Reply: This defect does not arise. Although the estion was put by Arjuna merely with regard to renunciation and Karma-yoga, yet the Lord, without actually avoiding them, and by adding something special which was intended by Him, gave the answer by expressing them through other words, 'Sankhya' and '(Karma-) yoga'. Those very 'renunciation and 'Karma-yoga', when they are (respectively) associated with Knowledge and such of Its means as eanimity etc., are meant by the words 'Sankhya' and 'yoga'. This is the Lord's veiw.
+Although the estion was put by Arjuna merely with regard to renunciation and Karma-yoga, yet the Lord, without actually avoiding them, and by adding something special which was intended by Him, gave the answer by expressing them through other words, 'Sankhya' and '(Karma-) yoga'. Those very 'renunciation and 'Karma-yoga', when they are (respectively) associated with Knowledge and such of Its means as eanimity etc., are meant by the words 'Sankhya' and 'yoga'. This is the Lord's veiw.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+क्योंकि वे संन्यास और कर्मयोग ही ( क्रमानुसार ) ज्ञानसे और उसके उपायरूप समबुद्धि आदि भावोंसे युक्त हो जानेपर साङ्ख्य और योगके नामसे कहे जाते हैं यह भगवान्का मत है अतः यह वर्णन प्रकरणविरुद्ध नहीं है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-सम-बुद्धित्वादीत्यादि-शब्देन ज्ञानोपाय-भूतं शमादिरादीयते प्रकृतयोर् एव संन्यास-कर्मयोगयोर् उपादाने फलितम् आह **अत इति।** साङ्ख्य-योगावित्यादिश्लोक-व्याख्यान-समाप्तिर् इति-शब्दार्थः।
+यद् उक्तं स्वाभिप्रेतं च विशेषं संयोज्येति तद् एतद् व्यक्तीकरोति **तावेवेति।** सम-बुद्धित्वादीत्यादि-शब्देन ज्ञानोपाय-भूतं शमादिरादीयते प्रकृतयोर् एव संन्यास-कर्मयोगयोर् उपादाने फलितम् आह **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩॆऩिल् सन्नियास योगम्, कर्मयोगम् इव्विरण्डिऱ्कुम् ञाऩमुम् अदऱ्कु उबाय रूब समबुत्ति मुदलिय पावङ्गळुडऩ् कूडि उळ्ळदै अऱिन्दु, साङ्गिय योगम्, कर्मयोगम् ऎऩ्ऱबॆयर्गळाल् कूऱप्पट्टदु। इदु पगवाऩुडैय करुत्तु। आगैयाल् इव्वाऱु वर्णिक्कप्पट्टदु, पिरगरणत्तिऩ् विरुत्तमागादु।
 
 </details>
 
@@ -105,6 +141,18 @@ Objection: After beginning the topic with the words, 'renunciation' and '(Karma-
 <details><summary>गम्भीरानन्दः</summary>
 
 Therefore there is no discussion out of the context. How can the result of both be attained by the proper performance of only one; The answer is:
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+साङ्ख्य-योगावित्यादिश्लोक-व्याख्यान-समाप्तिर् इति-शब्दार्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऒऩ्ऱैयेऩुम् नऩ्ऱाग अऩुष्ट्टित्तलिऩाल् ऎव्वाऱु इरण्डिल् पलत्तै अडैवाऩ्? इदैक् कुऱित्तु कूऱुगिऱार्।
 
 </details>
 

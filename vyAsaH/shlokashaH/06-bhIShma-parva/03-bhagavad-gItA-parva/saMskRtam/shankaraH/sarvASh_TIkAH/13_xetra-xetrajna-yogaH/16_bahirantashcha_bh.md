@@ -17,13 +17,19 @@ title = "16 बहिरन्तश्च भूतानामचरम्"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.16॥
+॥13.16॥ तथा --, अविद्याद्वारा आत्मभावसे कल्पित शरीरको त्वचापर्यन्त अवधि मानकर उसीकी अपेक्षासे ज्ञेयको उसके बाहर बतलाते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.15॥
+॥13.15॥ इतोऽपि ज्ञेयं ब्रह्मास्तीत्याह -- **किञ्चेति।** बहिरिति व्याख्येयमादाय व्याचष्टे -- **त्वगिति।** भूतेभ्यो बहिर्बाह्यविषयाद्यात्मकमित्यर्थः। कथमनात्मन एवात्मत्वं कल्पनयेत्याह -- **आत्मत्वेनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवित्यैयिऩाल् आत्मावाग कल्बिक्कप्पट्ट सरीरत्तिऩ् तोल्वरै ऎल्लैयागक् कॊण्डु वॆळियिल् (ञेय वस्तु वियाबित्तुळ्ळदु) ऎऩ्ऱु कूऱप्पट्टदु। अव्वाऱे पिरत्यक् आत् मावै अबेक्षित्तु तेहत्तै ऎल्लैयागक् कॊण्डु उळ्ळे (ञेयवस्तु वियाबित्तुळ्ळदु) ऎऩ्ऱु कूऱप्पट्टदु।
 
 </details>
 
@@ -38,19 +44,27 @@ title = "16 बहिरन्तश्च भूतानामचरम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Similarly, the word antah, inside, is used with reference to the indwelling Self, making the body itself as the boundary. When 'outside' and 'inside' are used, there may arise the contingency of the nonexistence of That in the middle.
+Similarly, the word antah, inside, is used with reference to the indwelling Self, making the body itself as the boundary. When 'outside' and 'inside' are used, there may arise the contingency of the nonexistence of That in the middle. Hence this is said: acaram caram eva ca, moving as well as not moving-even that which appears as the body, moving or not moving, is nothing but the Knowable, in the same way as the appearance of a snake on a rope (is nothing but the rope).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा --, अविद्याद्वारा आत्मभावसे कल्पित शरीरको त्वचापर्यन्त अवधि मानकर उसीकी अपेक्षासे ज्ञेयको उसके बाहर बतलाते हैं। वैसे ही अन्तरात्माको लक्ष्य करके तथा शरीरको ही अवधि मानकर ज्ञेयको उसके भीतर ( व्याप्त ) बतलाया जाता है।
+वैसे ही अन्तरात्माको लक्ष्य करके तथा शरीरको ही अवधि मानकर ज्ञेयको उसके भीतर ( व्याप्त ) बतलाया जाता है। बाहर और भीतर व्याप्त है -- ऐसा कहनेसे मध्यमें उसका अभाव प्राप्त हुआ; इसलिये कहते हैं -- चर और अचररूप भी वही है अर्थात् रज्जुमें सर्पकी भाँति प्रतीत होनेवाले जो चरअचररूप शरीरके आभास हैं; वह भी उस ज्ञेयका ही स्वरूप है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-इतोऽपि ज्ञेयं ब्रह्मास्तीत्याह -- **किञ्चेति।** बहिरिति व्याख्येयमादाय व्याचष्टे -- **त्वगिति।** भूतेभ्यो बहिर्बाह्यविषयाद्यात्मकमित्यर्थः। कथमनात्मन एवात्मत्वं कल्पनयेत्याह -- **आत्मत्वेनेति।** अन्तःशब्दार्थमाह -- **तथेति।**
+अन्तःशब्दार्थमाह -- **तथेति।** भूतानां चराचराणामन्तर्मध्ये प्रत्यग्भूतमित्यर्थः। द्वितीयं पादमवतार्य व्याचष्टे -- **बहिरित्यादिना।** यन्मध्ये भूतात्मकं नानाविधदेहात्मना भासमानं तदपि ज्ञेयान्तर्भूतं तत्त्वं सदित्यर्थः। कथं चराचरात्मनो भूतजातस्य ज्ञेयत्वं तत्राह -- **यथेति।** अधिष्ठाने रज्ज्वां कल्पितसर्पादेरन्तर्भाववद्देहाभासस्यापि ज्ञेयान्तर्भावान्नासत्त्वं मध्ये ज्ञेयस्य शङ्कितव्यमित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वॆळियिलुम् उळ्ळुम् वियाबित्तिरुक्किऱदु ऎऩ्ऱु कूऱुवदाल् मत्तियिल् इल्लैयॆऩ्ऱु आगिविडुम् आदलाल् इव्वाऱु कूऱप् पडुगिऱदु।
+
+कयिऱ्ऱिल् पाम्बिऩ् आबासम् पोल् विळङ्गुगिऩ्ऱ ऎन्द सर, असर रूबमाऩ सरीरत्तिऩ् आबासम् आगुमो। अदुवुम् अन्द ञेयवस्तुविऩ् सॊरूबमे।
 
 </details>
 
@@ -63,19 +77,27 @@ Similarly, the word antah, inside, is used with reference to the indwelling Self
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence this is said: acaram caram eva ca, moving as well as not moving-even that which appears as the body, moving or not moving, is nothing but the Knowable, in the same way as the appearance of a snake on a rope (is nothing but the rope).
+In all empirical things, moving as also non-moving, be the Knowable, why should It not be known by all as such; In answer it is said: It is true that It shines through everything; still it is subtle like space.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-बाहर और भीतर व्याप्त है -- ऐसा कहनेसे मध्यमें उसका अभाव प्राप्त हुआ; इसलिये कहते हैं -- चर और अचररूप भी वही है अर्थात् रज्जुमें सर्पकी भाँति प्रतीत होनेवाले जो चरअचररूप शरीरके आभास हैं; वह भी उस ज्ञेयका ही स्वरूप है। यदि चर और अचररूप समस्त व्यवहारका विषय वह ज्ञेय ( परमात्मा ) ही है; तो फिर वह यह है इस प्रकार सबसे क्यों नहीं जाना जा सकता इस पर कहते हैं -- ठीक है; सारा दृश्य उसीका स्वरूप है; तो भी वह ज्ञेय आकाशकी भाँति अति सूक्ष्म है।
+यदि चर और अचररूप समस्त व्यवहारका विषय वह ज्ञेय ( परमात्मा ) ही है; तो फिर वह यह है इस प्रकार सबसे क्यों नहीं जाना जा सकता इस पर कहते हैं -- ठीक है; सारा दृश्य उसीका स्वरूप है; तो भी वह ज्ञेय आकाशकी भाँति अति सूक्ष्म है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-भूतानां चराचराणामन्तर्मध्ये प्रत्यग्भूतमित्यर्थः। द्वितीयं पादमवतार्य व्याचष्टे -- **बहिरित्यादिना।** यन्मध्ये भूतात्मकं नानाविधदेहात्मना भासमानं तदपि ज्ञेयान्तर्भूतं तत्त्वं सदित्यर्थः। कथं चराचरात्मनो भूतजातस्य ज्ञेयत्वं तत्राह -- **यथेति।** अधिष्ठाने रज्ज्वां कल्पितसर्पादेरन्तर्भाववद्देहाभासस्यापि ज्ञेयान्तर्भावान्नासत्त्वं मध्ये ज्ञेयस्य शङ्कितव्यमित्यर्थः। सर्वात्मकं चेज्ज्ञेयं सर्वैरिदमिति किमिति न गृह्येतेति शङ्कते -- **यदीति।** इदमिति ग्राह्यत्वयोग्यत्वाभावान्नेत्याह -- **उच्यत इति।** सर्ववस्त्वात्मना भासते तदयोग्यत्वं कथमित्याशङ्क्याह -- **सत्यमिति।** सूक्ष्मत्वेऽपि किं स्यादित्याशङ्क्याह -- **अत इति।**
+सर्वात्मकं चेज्ज्ञेयं सर्वैरिदमिति किमिति न गृह्येतेति शङ्कते -- **यदीति।** इदमिति ग्राह्यत्वयोग्यत्वाभावान्नेत्याह -- **उच्यत इति।** सर्ववस्त्वात्मना भासते तदयोग्यत्वं कथमित्याशङ्क्याह -- **सत्यमिति।** सूक्ष्मत्वेऽपि किं स्यादित्याशङ्क्याह -- **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वियवहार विषयमागिय सरम्, असरम् (स्तावर, जङ्गमम्) ऎल्लाम् ञेय वस्तुवे। अव्वाऱु इरुक्कुम्बॊऴुदु ऎदऩाल् ऎल्लोरालुम् इदु (ञेय वस्तु) ऎऩ्ऱु सुट्टि अऱियप्पडुव तिल्लै ऎऩ्ऱु कूऱुगिऱार्-
+
+उण्मैदाऩ् अदु (ञेय वस्तु): ऎल्ला आबास वस्तुक्कळुम् (त्रुच्य वस्तुक्कळुम्) अदऩुडैय स्वरूबमे आऩालुम् आगायम् पोल् मिगवुम् सूक्ष्ममाऩदु। आगैयाल् अदु तऩ् स्वरूबत्ताल् अऱियत्तक्कदायिऩुम् अक्ञाऩिगळाल् अऱिय मुडियादु।
 
 </details>
 
@@ -89,19 +111,25 @@ Hence this is said: acaram caram eva ca, moving as well as not moving-even that 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In all empirical things, moving as also non-moving, be the Knowable, why should It not be known by all as such; In answer it is said: It is true that It shines through everything; still it is subtle like space.
+Therefore, although It is the Knowable, tat, It; is avijneyam, incomprehensible to the ignorant people; suksmatvat, due to Its intrinsic subtleness. But to the enlightened It is ever known from the valid means of knowledge such as (the texts), 'All this is verily the Self' (Ch. 7.25.2), 'Brahman alone is all this' (Nr. Ut.7), etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अतः यद्यपि वह आत्मरूपसे ज्ञेय है; तो भी सूक्ष्म होनेके कारण अज्ञानियोंके लिये अविज्ञेय ही है।
+अतः यद्यपि वह आत्मरूपसे ज्ञेय है; तो भी सूक्ष्म होनेके कारण अज्ञानियोंके लिये अविज्ञेय ही है। ज्ञानी पुरुषोंके लिये तो; यह सब कुछ आत्मा ही है यह सब कुछ ब्रह्म ही है इत्यादि प्रमाणोंसे वह सदा ही प्रत्यक्ष रहता है। वह ज्ञेय अज्ञात होनेके कारण और हजारोंकरोड़ों वर्षोंतक भी प्राप्त न हो सकनेके कारण अज्ञानियोंके लिये बहुत दूर है; किंतु ज्ञानियोंका तो वह आत्मा ही है अतः उनके निकट ही है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 सूक्ष्मत्वमतीन्द्रियत्वम् तस्याविज्ञेयत्वे कुतस्तज्ज्ञानान्मुक्तिस्तत्राह -- **अविदुषामिति।** विशेषणफलमाह -- **विदुषां त्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩिगळुक्कोवॆऩिल् “आत्मैवेदम् सर्वम्” = इवै ऎल्लाम् आत्मावे) ("प्रह्मैवेदम् सर्वम्" = इवै ऎल्लाम् पिरह्ममे) ऎऩ्बदु मुदलिय पिरमाणङ्गळाल् ऎप्पॊऴुदुम् अऱियप्पट्टदाग इरुक्किऱदु।
 
 </details>
 
@@ -115,19 +143,19 @@ In all empirical things, moving as also non-moving, be the Knowable, why should 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore, although It is the Knowable, tat, It; is avijneyam, incomprehensible to the ignorant people; suksmatvat, due to Its intrinsic subtleness. But to the enlightened It is ever known from the valid means of knowledge such as (the texts), 'All this is verily the Self' (Ch. 7.25.2), 'Brahman alone is all this' (Nr. Ut.7), etc. It is durastham, far away, since, to the unenlightened, It is unattainable even in millions of years. And tat, That; is antike, near, since It is the Self of the enlightened.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-ज्ञानी पुरुषोंके लिये तो; यह सब कुछ आत्मा ही है यह सब कुछ ब्रह्म ही है इत्यादि प्रमाणोंसे वह सदा ही प्रत्यक्ष रहता है।
+It is durastham, far away, since, to the unenlightened, It is unattainable even in millions of years. And tat, That; is antike, near, since It is the Self of the enlightened.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तेषामात्मत्वेन ज्ञातं चेत्कथं दूरस्थत्वमित्याशङ्क्याह -- **अविज्ञाततयेति।** कथं तर्हि तस्य प्रत्यक्त्वं तत्राह -- **अन्तिके चेति।**
+तेषामात्मत्वेन ज्ञातं चेत्कथं दूरस्थत्वमित्याशङ्क्याह -- **अविज्ञाततयेति।** कथं तर्हि तस्य प्रत्यक्त्वं तत्राह -- **अन्तिके चेति।** विद्वदविद्वद्भेदापेक्षयादूरात्सुदूरे तदिहान्तिके च इति श्रुतिस्तदर्थोऽत्र प्रसङ्गादनूदित इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अऱियप्पडाददिऩाल् तूरमाग इरुक्किऱदु। आगैयाल् आयि रम् कोडि वरुषङ्गळाऩालुम् अक्ञाऩिगळुक्कु अडैयमुडि याददाय् इरुक्किऱदु। आऩाल् ञाऩिगळुक्कोवॆऩिल् अवर्गळुडैय आत्मावागवे इरुप्पदाल् अरुगिल् इरुक्किऱदु।
 
 </details>
 
@@ -138,15 +166,9 @@ Therefore, although It is the Knowable, tat, It; is avijneyam, incomprehensible 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-वह ज्ञेय अज्ञात होनेके कारण और हजारोंकरोड़ों वर्षोंतक भी प्राप्त न हो सकनेके कारण अज्ञानियोंके लिये बहुत दूर है; किंतु ज्ञानियोंका तो वह आत्मा ही है अतः उनके निकट ही है।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-विद्वदविद्वद्भेदापेक्षयादूरात्सुदूरे तदिहान्तिके च इति श्रुतिस्तदर्थोऽत्र प्रसङ्गादनूदित इत्यर्थः।
+मेलुम्
 
 </details>
 

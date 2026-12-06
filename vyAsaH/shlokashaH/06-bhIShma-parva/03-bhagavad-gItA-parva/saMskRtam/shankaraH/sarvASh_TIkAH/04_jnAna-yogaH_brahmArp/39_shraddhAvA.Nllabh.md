@@ -11,7 +11,7 @@ title = "39 श्रद्धावाल्ँ लभते ज्ञानम
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.39 Sraddhavan, the man who has faith; labhate, attains; jnanam, Knowledge. Even when one has faith, he may be indolent.
+4.39 Sraddhavan, the man who has faith; labhate, attains; jnanam, Knowledge. Even when one has faith, he may be indolent. Therefore the Lord says, tatparah, who is diligent, steadfast in the service of the teacher, etc., which are the means of attaining Knowledge.
 
 </details>
 
@@ -27,6 +27,14 @@ title = "39 श्रद्धावाल्ँ लभते ज्ञानम
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सिरत्तैयुडऩ् कूडियवऩ् मोक्षत्तै अडैगिऱाऩ्।
+
+सिरत्तैयुडऩ् कूडिऩवऩायिऩुम् मन्दमाग पिरयत्ऩम् सॆय्बवऩागवुम् इरुप्पाऩ्। आगैयाल् अवऩ् सेवै मुदलिय उबायङ्गळाल् ञाऩत्तै अडैयवेण्डुम्। कुरुसेवै मुदलिय उबायङ्गळ् (तत्पर:) ऎऩ्बदागुम्।
+
+</details>
+
 </details>
 
   
@@ -37,7 +45,25 @@ title = "39 श्रद्धावाल्ँ लभते ज्ञानम
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore the Lord says, tatparah, who is diligent, steadfast in the service of the teacher, etc., which are the means of attaining Knowledge. Even when one has faith and is diligent, one may not have control over the organs. Hence the Lord says, samyata-indriyah, who has control over the organs-he whose organs (indriyani) have been withdrawn (samyata) from objects.
+Even when one has faith and is diligent, one may not have control over the organs. Hence the Lord says, samyata-indriyah, who has control over the organs-he whose organs (indriyani) have been withdrawn (samyata) from objects. He who is such, who is full of faith, diligent, and has control over the organs, does surely attain Knowledge.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+श्रद्धावान् और तत्पर होकर भी कोई अजितेन्द्रिय हो सकता है इसलिये कहते हैं कि संयतेन्द्रिय भी होनाचाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अभियुक्तो निष्ठावान् उपासनादावित्यादि-शब्देन श्रवणादि गृह्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सिरत्तावाऩायुम्, तत्परऩायुम् इरुन्दालुम् इन्दिरिय कट्टुप्पाडु अऱ्ऱवऩाय् इरुक्कलाम्। आगैयाल् सम्यदेन् दिरयऩाग वेण्डुम् (इन्दिरियङ्गळै तऩ् वसप्पडुत्त वेण्डुम्) विषयङ्गळिल् इन्दिरियङ्गळ् सॆल्लविडामल् तडुक्क वेण्डुम्।
 
 </details>
 
@@ -52,20 +78,28 @@ Therefore the Lord says, tatparah, who is diligent, steadfast in the service of 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-He who is such, who is full of faith, diligent, and has control over the organs, does surely attain Knowledge. However, prostrations etc., which are external, are not invariably fruitful, for there is scope for dissimulation faith etc. But this is not so in the case of one possessing faith etc. Hence they are the unfailing means of acquiring Knowledge.
+However, prostrations etc., which are external, are not invariably fruitful, for there is scope for dissimulation faith etc. But this is not so in the case of one possessing faith etc. Hence they are the unfailing means of acquiring Knowledge.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-श्रद्धावान् और तत्पर होकर भी कोई अजितेन्द्रिय हो सकता है इसलिये कहते हैं कि संयतेन्द्रिय भी होनाचाहिये। जिसकी इन्द्रियाँ वशमें की हुई हों यानी विषयोंसे निवृत्त कर ली गयी हों वह संयतेन्द्रिय कहलाता है। जो इस प्रकार श्रद्धावान् तत्पर और संयतेन्द्रिय भी होता है वह अवश्य ही ज्ञानको प्राप्त कर लेता है।
+जिसकी इन्द्रियाँ वशमें की हुई हों यानी विषयोंसे निवृत्त कर ली गयी हों वह संयतेन्द्रिय कहलाता है। जो इस प्रकार श्रद्धावान् तत्पर और संयतेन्द्रिय भी होता है वह अवश्य ही ज्ञानको प्राप्त कर लेता है। जो दण्डवत्प्रणामादि उपाय हैं वे तो बाह्य हैं और कपटी मनुष्यद्वारा भी किये जा सकते हैं इसलिये वे ( ज्ञानरूप फल उत्पन्न करनेमें ) अनिश्चित भी हो सकते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अभियुक्तो निष्ठावान् उपासनादावित्यादि-शब्देन श्रवणादि गृह्यते। न च श्रद्धा तात्पर्यं चेत्य् उभयम् एव ज्ञान-कारणं किंतु संयतेन्द्रियत्वम् अपि तद् अभावे श्रद्धादेर् अकिंचित्करत्वाद् इत्याशयेनाह **श्रद्धावान् इति।** उक्त-साधनानां ज्ञानेन सहैकान्तिकत्वम् आह **य एवं-भूत इति।**तद् विद्धि प्रणिपातेन इत्यादौ प्राग् एव प्रणिपातादेर् ज्ञान-हेतोर् उक्तत्वात्  
-किमितीदानीं हेत्वन्तरमुच्यते तत्राह **प्रणिपातादिस्त्विति।** तद् धि बहिर्-अङ्गम् इदं पुनर् अन्तरङ्गं न च तत्र ज्ञाने प्रतिनियमो मनस्य्-अन्यथा कृत्वा बहिर् अन्यथा-प्रदर्शनात्मनो मायावित्वस्य संभवाद् विप्रलम्भकत्वादेर् अपि संभावनोपनीतत्वादित्यर्थः।
+न च श्रद्धा तात्पर्यं चेत्य् उभयम् एव ज्ञान-कारणं किंतु संयतेन्द्रियत्वम् अपि तद् अभावे श्रद्धादेर् अकिंचित्करत्वाद् इत्याशयेनाह **श्रद्धावान् इति।** उक्त-साधनानां ज्ञानेन सहैकान्तिकत्वम् आह **य एवं-भूत इति।**तद् विद्धि प्रणिपातेन इत्यादौ प्राग् एव प्रणिपातादेर् ज्ञान-हेतोर् उक्तत्वात्  
+किमितीदानीं हेत्वन्तरमुच्यते तत्राह **प्रणिपातादिस्त्विति।** तद् धि बहिर्-अङ्गम् इदं पुनर् अन्तरङ्गं न च तत्र ज्ञाने प्रतिनियमो मनस्य्-अन्यथा कृत्वा बहिर् अन्यथा-प्रदर्शनात्मनो मायावित्वस्य संभवाद् विप्रलम्भकत्वादेर् अपि संभावनोपनीतत्वादित्यर्थः। मायावित्वादेः श्रद्धावत्त्व-तात्पर्यादावपि संभवादनैकान्तिकत्वमविशिष्टमित्याशङ्क्याह **नत्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु सिरत्तै उळ्ळवऩायुम्, तत्परऩायुम्, इन्दिरि यङ्गळै तऩ्वसम् सॆय्दवऩायुम् उळ्ळवऩ् ञाऩत्तै अडैगिऱाऩ्।
+
+साष्ट्टाङ्ग नंस्कार मुदलिय उबायङ्गळ् पाह्यमायुम्, कळ्ळत्तऩमुळ्ळवऩालुम् सॆय्य मुडियुम्। आगैयाल् इदु निच्चय मऱ्ऱदु। आऩाल् सिरत्तै मुदलिय उबायङ्गळ् कबडङ्गळाग मुडियादु। आगैयाल् अवर्गळ् निच्चयमाग ञाऩत्तै अडैवार्गळ्।
 
 </details>
 
@@ -79,19 +113,27 @@ He who is such, who is full of faith, diligent, and has control over the organs,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-What, again, will result from gaining Knowledge; This is being answered: Labdhva, achieving; jnanam, Knowledge; adhigacchati, one attains; acirena, soon indeed; param, supreme; santim, Peace, supreme detachment called Liberation. That Liberation soon follows from full Knowledge is a fact well ascertained from all the scriptures and reasoning. One should not entertain any doubt in this matter.
+What, again, will result from gaining Knowledge; This is being answered: Labdhva, achieving; jnanam, Knowledge; adhigacchati, one attains; acirena, soon indeed; param, supreme; santim, Peace, supreme detachment called Liberation.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जो दण्डवत्प्रणामादि उपाय हैं वे तो बाह्य हैं और कपटी मनुष्यद्वारा भी किये जा सकते हैं इसलिये वे ( ज्ञानरूप फल उत्पन्न करनेमें ) अनिश्चित भी हो सकते हैं। परंतु श्रद्धालुता आदि उपायोंमें कपट नहीं चल सकता इसलिये ये निश्चयरूपसे ज्ञानप्राप्तिके उपाय हैं।
+परंतु श्रद्धालुता आदि उपायोंमें कपट नहीं चल सकता इसलिये ये निश्चयरूपसे ज्ञानप्राप्तिके उपाय हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-मायावित्वादेः श्रद्धावत्त्व-तात्पर्यादावपि संभवादनैकान्तिकत्वमविशिष्टमित्याशङ्क्याह **नत्विति।** नहि मायया विप्रलम्भेन वा श्रद्धा-तात्पर्य-संयमाभियोगतो ऽनुष्ठातुमर्हन्तीत्यर्थः। उत्तरार्धं प्रश्न-पूर्वकम् अवतार्य व्याकरोति **किं-पुनर् इत्य्-आदिना।**
+नहि मायया विप्रलम्भेन वा श्रद्धा-तात्पर्य-संयमाभियोगतो ऽनुष्ठातुमर्हन्तीत्यर्थः। उत्तरार्धं प्रश्न-पूर्वकम् अवतार्य व्याकरोति **किं-पुनर् इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ञाऩत्तै अडैवदिऩाल् ऎऩ्ऩ आगुम्?
+
+ञाऩम् अडैन्द पिऩ्ऩर् मोक्षमॆऩ्ऱु मेलाऩ सान्दियैयुम् उबक्रमत्तैयुम् वॆगु सीक्रम् अडैगिऱाऩ्।
 
 </details>
 
@@ -106,7 +148,7 @@ What, again, will result from gaining Knowledge; This is being answered: Labdhva
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For doubt is the most vicious thing. Why; The answer is being stated:
+That Liberation soon follows from full Knowledge is a fact well ascertained from all the scriptures and reasoning. One should not entertain any doubt in this matter. For doubt is the most vicious thing. Why; The answer is being stated:
 
 </details>
 
@@ -119,6 +161,14 @@ For doubt is the most vicious thing. Why; The answer is being stated:
 <details><summary>आनन्दगिरिः</summary>
 
 सम्यग्-ज्ञानाद् अभ्यासादि-साधनानपेक्षान् मोक्षो भवतीत्यत्र प्रमाणम् आह **सम्यग्-दर्शनाद् इति।** शास्त्र-शब्देनतम् एव विदित्वाज्ञानाद् एव तु कैवल्यम् इत्यादि विवक्षितम् न्यायस् तु ज्ञानाद् अज्ञान-विवृत्ते रज्ज्वादौ प्रसिद्धत्वाद् आत्म-ज्ञानाद् अपि निरपेक्षाद् अज्ञान तत्-कार्य-प्रक्षय-लक्षणो मोक्षः स्याद् इत्य् एवं-लक्षणः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+यदार्त्त ञाऩत्तिऩाल् सीक्किरम् मोक्षम् एऱ्पडुगिऱदु ऎऩ्बदु ऎल्ला सास्तिरङ्गळालुम् युक्तिगळालुम् सित्तम् सॆय्यप्पट्ट निच्चयमाऩ पॊरुळागुम्।
+
+पाबिष्ट्टऩुक्कल्लवा सन्देहम् वरुम्। इङ्गु सन्देहम् कॊळ्ळवेण्डियदिल्लै। ऎव्वाऱु? ऎऩ्ऱु कूऱुगिऱार्।
 
 </details>
 

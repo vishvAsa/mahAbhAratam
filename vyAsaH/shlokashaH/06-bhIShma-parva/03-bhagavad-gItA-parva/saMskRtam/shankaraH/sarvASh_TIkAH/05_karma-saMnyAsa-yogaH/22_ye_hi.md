@@ -11,19 +11,25 @@ title = "22 ये हि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-5.22 Hi, since; bhogah, enjoyments; ye samsparsajah, that result from contact with objects, that arise from contact between the objects and the organs; are eva, verily; duhkha-yonayah, sources of sorrow, because they are creations of ignorance. It is certainly a matter of experience that physical and other sorrows are created by that itself.
+5.22 Hi, since; bhogah, enjoyments; ye samsparsajah, that result from contact with objects, that arise from contact between the objects and the organs; are eva, verily; duhkha-yonayah, sources of sorrow, because they are creations of ignorance.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.22॥ इसलिये भी ( इन्द्रियोंको विषयोंसे ) हटा लेना चाहिये क्योंकि विषय और इन्द्रियोंके सम्बन्धसे उत्पन्न जो भोग हैं वे सब अविद्याजन्य होनेसे केवल दुःखके ही कारण हैं क्योंकि आध्यात्मिक आदि ( तीनों प्रकारके ) दुःख उनके ही निमित्तसे होते हुए देखे जाते हैं। एव शब्दसे यह भी प्रकट होता है कि ये जैसे इस लोकमें दुःखप्रद हैं वैसे ही परलोकमें भी दुःखद हैं।
+॥5.22॥ इसलिये भी ( इन्द्रियोंको विषयोंसे ) हटा लेना चाहिये क्योंकि विषय और इन्द्रियोंके सम्बन्धसे उत्पन्न जो भोग हैं वे सब अविद्याजन्य होनेसे केवल दुःखके ही कारण हैं क्योंकि आध्यात्मिक आदि ( तीनों प्रकारके ) दुःख उनके ही निमित्तसे होते हुए देखे जाते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥5.22॥ तत्रैव हेत्वन्तर-परत्वेनोत्तरश्लोकमुदाहरति **इतश् चेति।** विषयेभ्यः सकाशाद् इन्द्रियाणीति शेषः। वैराग्यार्थम् एव वैषयिकाणि सुखानि दूषयति **ये हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩॆऩिल् विषय इन्दिरिय सम्बन्दत्तिऩाल् उण्डाऩ पोगङ् गळ् ऎल्लाम् अवित्तैयिऩाल् एऱ्प्पट्टदाल् अवै तुक्कत्तिऱ्कु कारणमागिऱदु। आत्यात्मिगम् मुदलिय तुक्कङ्गळ् अदऩ् निमित्तमे ऎऩ्ऱु काणप्पडुगिऱदु।
 
 </details>
 
@@ -37,13 +43,13 @@ title = "22 ये हि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-By the use of the word eva (verily), it is understood that, as it happens here in this world, so does it even in the other world. Realizing that there is not the least trace of happiness in the world, one should withdraw the organs from the objects which are comparable to a mirage. Not only are they sources of sorrow, they also adi-antavantah, have a beginning and an end.
+It is certainly a matter of experience that physical and other sorrows are created by that itself. By the use of the word eva (verily), it is understood that, as it happens here in this world, so does it even in the other world.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-संसारमें सुखकी गन्धमात्र भी नहीं है यह समझकर विषयरूप मृगतृष्णिकासे इन्द्रियोंको हटा लेना चाहिये।
+ऎव्वाऱु इव्वुलगिलो अव्वाऱे अव्वुलगिलुम् ऎऩ्ऱु एव कार सप्तत्तिऩाल् अऱियमुडिगिऱदु।
 
 </details>
 
@@ -59,19 +65,29 @@ By the use of the word eva (verily), it is understood that, as it happens here i
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Adi (beginning) of enjoyments consists in the contact between objects and senses, and their end (anta), indeed, is the loss of that contact. Hence, they have a beginning and an end, they are impermanent, being present in the intervening moment.
+Realizing that there is not the least trace of happiness in the world, one should withdraw the organs from the objects which are comparable to a mirage. Not only are they sources of sorrow, they also adi-antavantah, have a beginning and an end. Adi (beginning) of enjoyments consists in the contact between objects and senses, and their end (anta), indeed, is the loss of that contact. Hence, they have a beginning and an end, they are impermanent, being present in the intervening moment.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ये विषयभोग केवल दुःखके कारण हैं इतना ही नहीं किंतु ये आदिअन्तवाले भी हैं विषय और इन्द्रियोंका संयोग होना भोगोंका आदि है और वियोग होना ही अन्त है। इसलिये जो आदिअन्तवाले हैं वे केवल बीचके क्षणमें ही प्रतीतिवाले होनेसे अनित्य हैं।
+एव शब्दसे यह भी प्रकट होता है कि ये जैसे इस लोकमें दुःखप्रद हैं वैसे ही परलोकमें भी दुःखद हैं। संसारमें सुखकी गन्धमात्र भी नहीं है यह समझकर विषयरूप मृगतृष्णिकासे इन्द्रियोंको हटा लेना चाहिये। ये विषयभोग केवल दुःखके कारण हैं इतना ही नहीं किंतु ये आदिअन्तवाले भी हैं विषय और इन्द्रियोंका संयोग होना भोगोंका आदि है और वियोग होना ही अन्त है। इसलिये जो आदिअन्तवाले हैं वे केवल बीचके क्षणमें ही प्रतीतिवाले होनेसे अनित्य हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ननु विषयेन्द्रिय-संप्रयोग-संप्रसूतेषु भोगेषु जन्तूनाम् अभिरुचि-दर्शनात् कुतस् तेषां दुःख-योनित्वमित्याशङ्क्या-विवेकिनां तेष्वासङ्गे ऽपि न विवेकिनाम् इत्य् आह **आद्यन्तवन्त इति।** यस्माद् आधिव्याधि-जरामरणादि-सहितेभ्यः समागमनादि-क्लेश-रूप-भागिभ्यश् च विषयेन्द्रिय-संबन्धेभ्यो भोगाः सुखल-वानुभवा जायन्ते तस्मात् ते दुःख-हेतवो भवन्तीति योजना। अविद्या-कार्यत्वाद्दुःखानां कुतो भोगजन्यत्वमित्याशङ्क्य भोगानाम् अविद्या-प्रयुक्तत्वात् तन्-निबन्धनत्वं दुःखानां युक्तमित्य् अभिप्रेत्याह **अविद्येति।** भोगानां दुःख-योनित्वे मानवमनुभवमुपन्यस्यति **दृश्यन्ते हीति।** ऐहिकानां भोगानां दुःख-निमित्तत्वे ऽपि नामुष्मिकाणां तथात्वम् अनुभवाभावाद् इत्याशङ्क्यावधारण-सामर्थ्य-सिद्धम् अर्थम् आह **यथेति।** पूर्वार्धस्याक्षरार्थम् उक्त्वा तात्पर्यार्थम् आह **नेत्यादिना।** इतश् च विषयेभ्यः सकाशाद् इन्द्रियाणि निवर्तयितव्यानीत्याह **न केवलम् इति।** आद्यन्तवत्त्वे मध्यक्षण-वर्तित्वेन क्षण-भङ्गुरत्वाद् उपेक्षणीयत्वं भोगानां सिध्यति। अस्ति हि तेषां क्षण-भङ्गुरत्वं क्षणिक-विषयाकारम् अनो-वृत्ति-व्यङ्ग्यत्वाद् इति मन्वानः सन्नाह **अत इति।**
+ननु विषयेन्द्रिय-संप्रयोग-संप्रसूतेषु भोगेषु जन्तूनाम् अभिरुचि-दर्शनात् कुतस् तेषां दुःख-योनित्वमित्याशङ्क्या-विवेकिनां तेष्वासङ्गे ऽपि न विवेकिनाम् इत्य् आह **आद्यन्तवन्त इति।** यस्माद् आधिव्याधि-जरामरणादि-सहितेभ्यः समागमनादि-क्लेश-रूप-भागिभ्यश् च विषयेन्द्रिय-संबन्धेभ्यो भोगाः सुखल-वानुभवा जायन्ते तस्मात् ते दुःख-हेतवो भवन्तीति योजना। अविद्या-कार्यत्वाद्दुःखानां कुतो भोगजन्यत्वमित्याशङ्क्य भोगानाम् अविद्या-प्रयुक्तत्वात् तन्-निबन्धनत्वं दुःखानां युक्तमित्य् अभिप्रेत्याह **अविद्येति।** भोगानां दुःख-योनित्वे मानवमनुभवमुपन्यस्यति **दृश्यन्ते हीति।** ऐहिकानां भोगानां दुःख-निमित्तत्वे ऽपि नामुष्मिकाणां तथात्वम् अनुभवाभावाद् इत्याशङ्क्यावधारण-सामर्थ्य-सिद्धम् अर्थम् आह **यथेति।** पूर्वार्धस्याक्षरार्थम् उक्त्वा तात्पर्यार्थम् आह **नेत्यादिना।** इतश् च विषयेभ्यः सकाशाद् इन्द्रियाणि निवर्तयितव्यानीत्याह **न केवलम् इति।** आद्यन्तवत्त्वे मध्यक्षण-वर्तित्वेन क्षण-भङ्गुरत्वाद् उपेक्षणीयत्वं भोगानां सिध्यति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+संसारत्तिल् वासऩैक्कुक् कूड सुगम् इल्लै ऎऩ्ऱु अऱिन्दु काऩल् नीरुक्कु ऒप्पाऩ विषयङ्गळिलिरुन्दु इन्दिरियङ्गळै अडक्कवेण्डुम्।
+
+विषय पोगङ्गळ् तुक्कत्तिऱ्कु मट्टुम् कारणमल्ल। विषय इन्दिरियङ्गळ् सम्बन्दमे पोगङ्गळुक्कु आदियुम्, अवैगळिऩ् पिरिवे मुडिवुमागुम्।
+
+आगैयाल् आदियुम्, मुडिवुम् उडैयदालुम् नडुविल् क्षण मात्तिरमाय् इरुप्पदालुम् (पोगङ्गळ्) अनित्तियमे।
 
 </details>
 
@@ -85,7 +101,7 @@ Adi (beginning) of enjoyments consists in the contact between objects and senses
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is the meaning. (Therefore) O son of Kunti, budhah, the wise one, the discriminating person who has realized the Reality which is the supreme Goal; na ramate, does not delight; tesu, in them, in enjoyments. For delight in objects is seen only in very foolish beings, as for instance in animals etc. This extremely painful evil, which is opposed to the path of Bliss and is the source of getting all miseries, is difficult to resist.
+This is the meaning. (Therefore) O son of Kunti, budhah, the wise one, the discriminating person who has realized the Reality which is the supreme Goal; na ramate, does not delight; tesu, in them, in enjoyments.
 
 </details>
 
@@ -97,7 +113,13 @@ This is the meaning. (Therefore) O son of Kunti, budhah, the wise one, the discr
 
 <details><summary>आनन्दगिरिः</summary>
 
-बुद्धि-पूर्वकारिणां विवेकवतां भोगेषूपेक्षोपलब्धेश् च तेषामाभासत्वं प्रतिभातीत्याह **न तेष्विति।**
+अस्ति हि तेषां क्षण-भङ्गुरत्वं क्षणिक-विषयाकारम् अनो-वृत्ति-व्यङ्ग्यत्वाद् इति मन्वानः सन्नाह **अत इति।** बुद्धि-पूर्वकारिणां विवेकवतां भोगेषूपेक्षोपलब्धेश् च तेषामाभासत्वं प्रतिभातीत्याह **न तेष्विति।** प्रतीकोपादानम् आद्यम् इदं पुनर् व्याख्यानम् इति न पुनर्-उक्तिः। ननु केषांचिद्-भोगेष्व् अभिरुचिर् उपलभ्यते तत्राह **अत्यन्तेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे! कौन्देय! परमार्त्त तत्तुवत्तै अऱिन्द विवेगिगळ् पोगङ्गळिल् रमिक्कमाट्टार्गळ्। ऎव्वाऱु पसु मुदलियवैगळो अव्वाऱु अत्तियन्द मूडर्गळ् विषयङ्गळिल् रमिप्पदु काणप्पडुगिऱदु।
 
 </details>
 
@@ -110,7 +132,7 @@ This is the meaning. (Therefore) O son of Kunti, budhah, the wise one, the discr
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore one must make the utmost effort to avoid it. Hence the Lord says:;
+For delight in objects is seen only in very foolish beings, as for instance in animals etc. This extremely painful evil, which is opposed to the path of Bliss and is the source of getting all miseries, is difficult to resist. Therefore one must make the utmost effort to avoid it. Hence the Lord says:;
 
 </details>
 
@@ -120,9 +142,9 @@ Therefore one must make the utmost effort to avoid it. Hence the Lord says:;
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-प्रतीकोपादानम् आद्यम् इदं पुनर् व्याख्यानम् इति न पुनर्-उक्तिः। ननु केषांचिद्-भोगेष्व् अभिरुचिर् उपलभ्यते तत्राह **अत्यन्तेति।**
+इन्द च्रेयो मार्क्कत्तिऩ् तडैयाऩदु (काम, क्रोद मुदलियवै) मिक्क तोषमुडैयदु। तुक्कत्तैक् कॊडुक्कक् कूडियदु। ऎल्ला अऩर्त्तङ्गळुक्कुम् कारणमागिऱदु। अदै निविर्त्ति सॆय्वदुम् मिक्क कडिऩम्। आगैयाल् अदै नीक्कुवदऱ्कु अदिगप् पिरयत्ऩम् सॆय्यवेण्डुम् ऎऩ्ऱु पगवाऩ् कूऱुगिऱार्-
 
 </details>
 

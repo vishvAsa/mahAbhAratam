@@ -10,7 +10,7 @@ title = "24 अव्यक्तं व्यक्तिमापन्नम�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.24 Abuddhayah, the unintelligent, the non-discriminating ones; ajanantah, unaware; mama, of My; param, supreme; bhavam, state, My reality as the supreme Self; which is avyayam, immutable, undecaying; and anuttanam, unsurpassable; manyante, think; mam, of Me; as avyaktam, the unmanifest, the invisible; apannam, that has become; vyaktim, manifest, visible, at present \[At present, after being embodied as an Incarnation.\]-though I am the ever well-known God. They think so because they are unaware of My reality.
+7.24 Abuddhayah, the unintelligent, the non-discriminating ones; ajanantah, unaware; mama, of My; param, supreme; bhavam, state, My reality as the supreme Self; which is avyayam, immutable, undecaying; and anuttanam, unsurpassable; manyante, think; mam, of Me; as avyaktam, the unmanifest, the invisible; apannam, that has become; vyaktim, manifest, visible, at present \[At present, after being embodied as an Incarnation.\]-though I am the ever well-known God. They think so because they are unaware of My reality. This is the idea.
 
 </details>
 
@@ -27,6 +27,12 @@ title = "24 अव्यक्तं व्यक्तिमापन्नम�
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पॊऴुदुम् पिरसित्तमाग उळ्ळ ऎऩ्ऩै अविवेगिगळ् ऎऩ् ऩुडैय निर्विगार, निरदिसय परमात्म स्वरूबत्तै अऱियादवर्गळ्, इन्दिरियङ्गळाल् अऱियप्पडामल् इरुन्द नाऩ् इप्पॊऴुदु अऱियप् पट्टवऩाय् (किरुष्णऩाय्) इरुक्किऱेऩ् ऎऩ्ऱु निऩैक्किऱार्गळ्।
+
+</details>
+
 </details>
 
   
@@ -36,7 +42,7 @@ title = "24 अव्यक्तं व्यक्तिमापन्नम�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is the idea. What is the reason for their ignorance; This is being stated:
+What is the reason for their ignorance; This is being stated:
 
 </details>
 
@@ -49,6 +55,12 @@ This is the idea. What is the reason for their ignorance; This is being stated:
 <details><summary>आनन्दगिरिः</summary>
 
 तद् विवृणोति **परम् इति।** परमनुत्तमम् इति विशेषण-द्वयं सोपाधिक-निरुपाधिक-भावार्थम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवर्गळुडैय अक्ञाऩम् ऎन्द कारणत्ताल् उण्डाऩदु ऎऩ्ऱु कूऱुगिऱार्-
 
 </details>
 

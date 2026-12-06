@@ -11,7 +11,7 @@ title = "05 क्लेशोऽधिकतरस्तेषामव्य�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-12.5 Tesam, for them; avyakta-asakta-cetasam, who have their minds attached to the Unmanifest; klesah,the struggle; is adhika-tarah, greater.
+12.5 Tesam, for them; avyakta-asakta-cetasam, who have their minds attached to the Unmanifest; klesah,the struggle; is adhika-tarah, greater. Although the trouble is certainly great for those who are engaged in works etc. for Me, still owing to the need of giving up self-identification with the body, it is greater in the case of those who accept the Immutable as the Self and who kept in view the supreme Reality.
 
 </details>
 
@@ -23,7 +23,13 @@ title = "05 क्लेशोऽधिकतरस्तेषामव्य�
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.5॥ सगुणोपासकेष्व् अपि कथम् इत्याह -- **किंत्व् इति।**
+॥12.5॥ सगुणोपासकेष्व् अपि कथम् इत्याह -- **किंत्व् इति।** अक्षरोपासनस्य दुष्करत्वाद् उपासनान्तरस्य सुकरत्वाद् इत्य् अभिप्रेत्याह -- **क्लेश इति।** अधिक एवेतरेभ्यो द्वैतदर्शिभ्यः कामिभ्य इति शेषः। तेषां क्लेशस्याधिकतरत्वे हेतुं मत्वा विशिनष्टि -- **देहेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩ् पॊरुट्टु सॆय्युम् यक्ञादि कर्मङ्गळ् पिरयासै(कडिऩ) याऩदायिऩुम् ऎवर्गळुडैय सित्तमाऩदु अव्यक्तमागिय परमात् माविऩिडत्तिल् मिगवुम् ईडुबट्टु उळ्ळदो अवर्गळुक्कु अक्षर पिरह्म्मत्तैये सिन्दिक्कुम् परमार्त्त तर्सिगळुक्कु तेह अबिमाऩत्तै विडवेण्डियदाल् अप्पडिप्पट्ट अव्यक्त आसक्त्त मऩदुडैयवर्गळुक्कु पिरयासै अदिगमाऩदागुम्।
 
 </details>
 
@@ -35,15 +41,9 @@ title = "05 क्लेशोऽधिकतरस्तेषामव्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Although the trouble is certainly great for those who are engaged in works etc. for Me, still owing to the need of giving up self-identification with the body, it is greater in the case of those who accept the Immutable as the Self and who kept in view the supreme Reality.
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
-अक्षरोपासनस्य दुष्करत्वाद् उपासनान्तरस्य सुकरत्वाद् इत्य् अभिप्रेत्याह -- **क्लेश इति।** अधिक एवेतरेभ्यो द्वैतदर्शिभ्यः कामिभ्य इति शेषः। तेषां क्लेशस्याधिकतरत्वे हेतुं मत्वा विशिनष्टि -- **देहेति।** अव्यक्तम् अत्यन्तसूक्ष्मं निर्विशेषमक्षरं तस्मिन्नासक्तमभिनिविष्टं चेतो येषां तेषामिति यावत्।
+अव्यक्तम् अत्यन्तसूक्ष्मं निर्विशेषमक्षरं तस्मिन्नासक्तमभिनिविष्टं चेतो येषां तेषामिति यावत्।
 
 </details>
 
@@ -70,6 +70,12 @@ Hi, for; avyakta gatih, the Goal which is the Unmanifest-(the goal) which stands
 <details><summary>आनन्दगिरिः</summary>
 
 अक्षरोपासकानां क्लेशस्याधिकतरत्वे भगवानेव हेतुम् आह -- **अव्यक्तेति।** दुःखं दुःखेन कृच्छ्रेणेति यावत्; अतो देहाभिमानत्यागादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् अक्षरात्मावाऩदु वॆळिप्पडैयाग इल्लाददिऩाल् तेहाबिमाऩम् उडैयवर्गळुक्कु मिक्क पिरयासै सॆय्य वेण्डियदागिऱदु। अक्षरत्तै उबासिप्पवर्गळ् वाऴ्क्कैयिल् ऎव्वाऱु नडन्दु कॊळ्ळवेण्डुम् ऎऩ्बदै मेले कूऱुगिऱोम्।
 
 </details>
 

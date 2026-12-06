@@ -10,19 +10,27 @@ title = "24 ब्रह्मार्पणम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.24 Brahma-arpanam, the ladle is Brahman: The knower of Brahman perceives the instrument with which he offers oblation in the fire as Brahman Itself.
+4.24 Brahma-arpanam, the ladle is Brahman: The knower of Brahman perceives the instrument with which he offers oblation in the fire as Brahman Itself. He perceives it as not existing separately from the Self, as one sees the non-existence of silver in nacre. In this sense it is that Brahman Itself is the ladle-just as what appears as silver is only narcre.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.24॥
+॥4.24॥ किये जानेवाले कर्म अपना कार्य आरम्भ किये बिना ही ( कुछ फल दिये बिना ही ) किस कारणसे फलसहित विलीन हो जाते हैं इसपर कहते हैं ब्रह्मवेत्ता पुरुष जिस साधनद्वारा अग्निमें हवि अर्पण करता है उस साधनको ब्रह्मरूप ही देखा करता है अर्थात् आत्माके सिवा उसका अभाव देखता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.24॥ नाभुक्तं क्षीयते कर्म इति स्मृतिमाश्रित्य शङ्कते **कस्मादिति।**
+॥4.24॥ नाभुक्तं क्षीयते कर्म इति स्मृतिमाश्रित्य शङ्कते **कस्मादिति।** समस्तस्य क्रियाकारकफलात्मकस्य द्वैतस्य ब्रह्ममात्रत्वेन बाधितत्वाद्ब्रह्मविदा ब्रह्ममात्रस्य कर्म प्रविलीयते सर्वमिति युक्तमित्याह **उच्यत इति।** ब्रह्मविदो ब्रह्मैव सर्वक्रियाकारकफलजातं द्वैतमित्यत्र हेतुत्वेनानन्तरश्लोकमवतारयति **यत इति।** अर्पणशब्दस्य करणाविषयत्वं दर्शयन्नर्पणं ब्रह्मेति पदद्वयपक्षे सामानाधिकरण्यं साधयति **येनेति।** यद्रजतं सा शुक्तिरितिवद्बाधायामिदं सामानाधिकरण्यमित्याह **तस्येति।** तत्र दृष्टान्तमाह **यथेति।** उक्तेऽर्थे पदद्वयमवतारयति **तद्वदुच्यत इति।** उक्तमेवार्थं स्पष्टयति यथा यदिति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरह्मवित् ऎन्द सादऩत्तिऩ् वायिलाग हविसै अक्ऩियिल् अर्प्पणिक्किऱाऩो अन्द सादऩत्तै पिरह्म रूबमागवे पार्क्किऱाऩ्। अवऩ् आत्मावैत् तविर वेऱु इल्लै ऎऩ्ऱु काण्गिऱाऩ्।
+
+ऎव्वाऱु सिप्पियिल् वॆळ्ळियिऩ् अबावत्तैक् काण्गिऱाऩो अदुबोल पिरह्ममे अर्प्पणमागुम् ऎऩ्बदु (प्रह्मार्प्पणम्) ऎऩ्ऱुम् पदत्ताल् सॊल्लप्पट्टदु। ऎव्वाऱु ऎऩिल् ऎदै वॆळ्ळि ऎऩ्ऱरूबत्तिल् पार्त्तोमो अदु सिप्पिये ऎऩ्ऱु तोऩ्ऱुदल् ऎऩ्ग। पिरह्मम्, अर्प्पणम् ऎऩ्बदु तऩित् तऩियाऩ पदङ्गळागुम्।
 
 </details>
 
@@ -36,19 +44,25 @@ title = "24 ब्रह्मार्पणम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-He perceives it as not existing separately from the Self, as one sees the non-existence of silver in nacre.
+(The two words brahma and arpanam are not parts of a compound word, samasa.) The meaning is that, to a knower of Brahman, what is perceived in the world as ladle is Brahman Itself.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-किये जानेवाले कर्म अपना कार्य आरम्भ किये बिना ही ( कुछ फल दिये बिना ही ) किस कारणसे फलसहित विलीन हो जाते हैं इसपर कहते हैं ब्रह्मवेत्ता पुरुष जिस साधनद्वारा अग्निमें हवि अर्पण करता है उस साधनको ब्रह्मरूप ही देखा करता है अर्थात् आत्माके सिवा उसका अभाव देखता है। जैसे ( सीपको जाननेवाला ) सीपमें चाँदीका अभाव देखता है ब्रह्म ही अर्पण है इस पदसे भी वही बात कही जाती है। अर्थात् जैसे यह समझता है कि जो चाँदीके रूपमें दीख रही है वह सीप ही है। ( वैसे ही ब्रह्मवेत्ता भी समझता है कि जो अर्पण दीखता है वह ब्रह्म ही है ) ब्रह्म और अर्पण यह दोनों पद अलगअलग हैं। अभिप्राय यह कि संसारमें जो अर्पण माने जाते हैं वे स्रुक् स्रुव आदि सब पदार्थ उस ब्रह्मवेत्ताकी दृष्टिमें ब्रह्म ही हैं।
+जैसे ( सीपको जाननेवाला ) सीपमें चाँदीका अभाव देखता है ब्रह्म ही अर्पण है इस पदसे भी वही बात कही जाती है। अर्थात् जैसे यह समझता है कि जो चाँदीके रूपमें दीख रही है वह सीप ही है। ( वैसे ही ब्रह्मवेत्ता भी समझता है कि जो अर्पण दीखता है वह ब्रह्म ही है ) ब्रह्म और अर्पण यह दोनों पद अलगअलग हैं। अभिप्राय यह कि संसारमें जो अर्पण माने जाते हैं वे स्रुक् स्रुव आदि सब पदार्थ उस ब्रह्मवेत्ताकी दृष्टिमें ब्रह्म ही हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-समस्तस्य क्रियाकारकफलात्मकस्य द्वैतस्य ब्रह्ममात्रत्वेन बाधितत्वाद्ब्रह्मविदा ब्रह्ममात्रस्य कर्म प्रविलीयते सर्वमिति युक्तमित्याह **उच्यत इति।** ब्रह्मविदो ब्रह्मैव सर्वक्रियाकारकफलजातं द्वैतमित्यत्र हेतुत्वेनानन्तरश्लोकमवतारयति **यत इति।** अर्पणशब्दस्य करणाविषयत्वं दर्शयन्नर्पणं ब्रह्मेति पदद्वयपक्षे सामानाधिकरण्यं साधयति **येनेति।** यद्रजतं सा शुक्तिरितिवद्बाधायामिदं सामानाधिकरण्यमित्याह **तस्येति।**
+समाससंख्यां व्यावर्तयति **ब्रह्मेति।** पदद्वयपक्षे विवक्षितमर्थं कथयति **यदर्पणेति।** ब्रह्महविरिति पदद्वयमवतार्य व्याचष्टे **ब्रह्मेत्यादिना।** यदर्पणबुद्ध्या गृह्यते तद्ब्रह्मविदो ब्रह्मैवेति यथोक्तं तथेहापीत्याह **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उलगत्तिल् ऎदु ऎल्लाम् अर्प्पण पुत्तियाल् किरहिक्कप् पडुगिऱदो अवै ऎल्लाम् अन्द पिरह्मत्तै अऱिन्दवऩुक्कु पिरह्ममे ऎऩ्बदु पॊरुळ्। (पिरह्मवित्तिऱ्कु)
 
 </details>
 
@@ -62,13 +76,27 @@ He perceives it as not existing separately from the Self, as one sees the non-ex
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In this sense it is that Brahman Itself is the ladle-just as what appears as silver is only narcre. (The two words brahma and arpanam are not parts of a compound word, samasa.) The meaning is that, to a knower of Brahman, what is perceived in the world as ladle is Brahman Itself. Similarly, brahma-havih, the oblations is Brahman: To him, what is seen as oblations is nothing but Brahman.
+Similarly, brahma-havih, the oblations is Brahman: To him, what is seen as oblations is nothing but Brahman. In the same way, brahma-agnau, (-this is a compound word-) in the fire of Brahman: The fire into which oblation is hutam, poured; brahmana, by Brahman, by the agent, is Brahman Itself.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वैसे ही जो वस्तु हविरूपसे मानी जाती है वह भी उसकी दृष्टिमें ब्रह्म ही होता है। ब्रह्माग्नौ यह पद समासयुक्त है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्र दृष्टान्तमाह **यथेति।** उक्तेऽर्थे पदद्वयमवतारयति **तद्वदुच्यत इति।** उक्तमेवार्थं स्पष्टयति यथा यदिति।
+अस्येति षष्ठी ब्रह्मविदमधिकरोति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु हवि: ऎऩ्बदु पिरह्मबुत्तियाल् किरहिक्कप्पट्टदो अव्वाऱु हविर्बुत्तियाल् ऎदु किरहिक्कप्पडुगिऱदो अदुवुम् पिरह्ममे। ऎव्वाऱु अर्प्पणबुत्तियाल् किरहिक्कप्पट्टदु प्रह् ममो अव्वाऱु हविर्बुत्तियाल् किरहिक्कप्पडुवदुम् प्रह्ममे।
+
+अव्वाऱेबिरह्माक्ऩौ ऎऩ्बदु समस्तबदम्।(पिरह्म मागिऱ अक्ऩियिल्)
 
 </details>
 
@@ -80,9 +108,27 @@ In this sense it is that Brahman Itself is the ladle-just as what appears as sil
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+The meaning is that Brahman Itself is the agent (of the offering). That he makes the offering-the act of offering-, that is also Brahman.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये यह अर्थ हुआ कि ब्रह्मरूप कर्ताद्वारा जिसमें हवन किया जाता है वह अग्नि भी ब्रह्म ही है और वह कर्ता भी ब्रह्म ही है और जो उसके द्वारा हवनरूप क्रिया की जाती है वह भी ब्रह्म ही है।
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-समाससंख्यां व्यावर्तयति **ब्रह्मेति।** पदद्वयपक्षे विवक्षितमर्थं कथयति **यदर्पणेति।** ब्रह्महविरिति पदद्वयमवतार्य व्याचष्टे **ब्रह्मेत्यादिना।**
+पूर्ववदसमासमाशङ्क्य व्यावर्तयन्पदान्तरमवतार्य व्याकरोति **तथेति।** प्रागुक्तासमासवदिति व्यतिरेकः। तत्र विवक्षितमर्थमाह **अग्निरपीति।** ब्रह्मणेति पदस्याभिमतमर्थमाह **ब्रह्मणेति।** कर्त्रा हूयत इति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अक्ऩियुम् पिरह्ममे। ऎङ्गु पिरह्ममागिय कर्त्तावाल् हवऩम् सॆय्यप्पडुगिऱदो ऎऩ्ऱविडत्तिल् अक्ऩियुम् पिरह्ममे। हवऩत्तिऱ् कुरिय कर्त्तावुम् पिरह्ममे। ऎदु कर्दावाल् आगुदि सॆय्यप्पट्टदो अन्द कॊडुत्तल् ऎऩ्ऩुम् सॆयल् अदुवुम् पिरह्ममे।
 
 </details>
 
@@ -97,19 +143,27 @@ In this sense it is that Brahman Itself is the ladle-just as what appears as sil
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In the same way, brahma-agnau, (-this is a compound word-) in the fire of Brahman: The fire into which oblation is hutam, poured; brahmana, by Brahman, by the agent, is Brahman Itself.
+And the result that is gantavyam, to be reached by him; that also is brahma eva, surely Brahman. Brahma-karma-samadhina, by him who has concentration on Brahman as the objective: Brahman Itself is the objective (karma); he who has concentration (samadhi) on That is brahma-karma-samdhih. The goal to be reached by him is Brahman alone.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-वैसे ही जो वस्तु हविरूपसे मानी जाती है वह भी उसकी दृष्टिमें ब्रह्म ही होता है। ब्रह्माग्नौ यह पद समासयुक्त है। इसलिये यह अर्थ हुआ कि ब्रह्मरूप कर्ताद्वारा जिसमें हवन किया जाता है वह अग्नि भी ब्रह्म ही है और वह कर्ता भी ब्रह्म ही है और जो उसके द्वारा हवनरूप क्रिया की जाती है वह भी ब्रह्म ही है।
+उस ब्रह्मकर्ममें स्थित हुए पुरुषद्वारा प्राप्त करनेयोग्य जो फल है वह भी ब्रह्म ही है। अर्थात् ब्रह्मरूप कर्ममें जिसके चित्तका समाधान हो चुका है उस पुरुषद्वारा प्राप्त किये जानेयोग्य जो फल है वह भी ब्रह्म ही है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-यदर्पणबुद्ध्या गृह्यते तद्ब्रह्मविदो ब्रह्मैवेति यथोक्तं तथेहापीत्याह **तथेति।** अस्येति षष्ठी ब्रह्मविदमधिकरोति। पर्ववदसमासमाशङ्क्य व्यावर्तयन्पदान्तरमवतार्य व्याकरोति **तथेति।** प्रागुक्तासमासवदिति व्यतिरेकः।
+कर्ता ब्रह्मणः सकाशाद्व्यतिरिक्तो नास्तीत्येतदभिमतमित्याह **ब्रह्मैवेति।** हुतमित्यस्य विवक्षितमर्थमाह **यत्तेनेति।** ब्रह्मैव तेनेत्यादि भागं विभजते **ब्रह्मैवेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदऩाल् अडैयप्पडुम् पलमो अदुवुम् पिरह्ममे।
+
+पिरह्ममे कर्मम्, अदुवे अदिल्समादि ऎदऱ्को अदु पिरह्मगर्मसमादि, अन्द पिरह्म्म कर्म समादियिऩाल् पिरह्म्मत् तैये अडैय वेण्डुम्। प्रह्ममे कर्मम् अन्द प्रह्ममागिय कर्मत्तिल् ऒऩ्ऱुदल् ऎऩ्बदु पिरह्मगर्मसमादि, अदऩाल् अडैयप् पडुवदु प्रह्ममे।
 
 </details>
 
@@ -124,19 +178,27 @@ In the same way, brahma-agnau, (-this is a compound word-) in the fire of Brahma
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The meaning is that Brahman Itself is the agent (of the offering).
+Thus, even the action undertaken by one who desires to prevent mankind from going astray is in reality inaction, for it has been sublated by the realization of Brahman. This being so, in the case of the monk from whom aciton has dropped off, who has renounced all activity, viewing his Knowledge as a (kind of) sacrifice, too, becomes all the more justifiable from the point of view of praising full realization. That is, whatever is well known as ladle etc. in the context of a sacrifice, all that, in the context of the Self, is Brahman Itself to one who has realized the supreme Truth.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उस ब्रह्मकर्ममें स्थित हुए पुरुषद्वारा प्राप्त करनेयोग्य जो फल है वह भी ब्रह्म ही है। अर्थात् ब्रह्मरूप कर्ममें जिसके चित्तका समाधान हो चुका है उस पुरुषद्वारा प्राप्त किये जानेयोग्य जो फल है वह भी ब्रह्म ही है।
+इस प्रकार लोकसंग्रह करना चाहनेवाले पुरुषद्वारा किये हुए कर्म भी ब्रह्मबुद्धिसे बाधित होनेके कारण अर्थात् फल उत्पन्न करनेकी शक्तिसे रहित कर दिये जानेके कारण वास्तवमें अकर्म ही हैं। ऐसा अर्थ मान लेनेपर कर्मोंको छोड़ देनेवाले कर्म संन्यासीके ज्ञानको भी यथार्थ ज्ञानकी स्तुतिके लिये यज्ञरूप समझना भली प्रकार बन सकता है अधियज्ञमें जो स्रुवादि वस्तुएँ प्रसिद्ध हैं वे सब इस यथार्थ ज्ञानी संन्यासीके ( सम्यक्ज्ञानरूप ) अध्यात्मयज्ञमें ब्रह्म ही हैं। उपर्युक्त अर्थ नहीं माननेसे वास्तवमें सब ही ब्रह्मरूप होनेके कारण केवल स्रुव आदिको ही विशेषतासे ब्रह्मरूप बतलाना व्यर्थ होगा।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्र विवक्षितमर्थमाह **अग्निरपीति।** ब्रह्मणेति पदस्याभिमतमर्थमाह **ब्रह्मणेति।** कर्त्रा हूयत इति संबन्धः।
+ब्रह्म कर्मेत्याद्यवतार्य व्याकरोति **ब्रह्मेति।** कर्मत्वं ब्रह्मणो ज्ञेयत्वात्प्राप्यत्वाच्च प्रतिपत्तव्यम्। एवं ब्रह्मार्पणमन्त्रस्याक्षरार्थमुक्त्वा तात्पर्यार्थमाह **एवमिति।** निवृत्तकर्माणं संन्यासिनं प्रति कथमस्य मन्त्रस्य प्रवृत्तिरित्याशङ्क्याह **निवृत्तेति।** यथा बाह्ययज्ञानुष्ठानासमर्थस्याज्ञस्य संकल्पात्मकयज्ञो दृष्टस्तथा ज्ञानस्य यज्ञत्वसंपादनं स्तुत्यर्थं सुतरामुपपद्यते तेन स्तुतिलाभात्कल्पनायाः स्वाधीनत्वाद्वेत्यर्थः। ज्ञानस्य यज्ञत्वसंपादनमभिनयति **यदर्पणादीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु लोग नऩ्मैयिऩ् पॊरुट्टु इच्चै उडैयवर्गळाल् सॆय्यप्पडुम् कर्मम् पिरह्म्म पुत्ति पावत्ताल् पलत्तै उण्डुबण्णुम् सत्तियऱ्ऱदाल् उण्मैयिल् अदु अगर्ममे।
+
+इव्वाऱु इरुक्कैयिल् ऎल्लागर्मङ्गळैयुम् तियागम् सॆय्द कर्मसन्नियासियिऩ् यदार्त्त ञऩत्तै पुगऴ्वदिऩ् पॊरुट्टु ञाऩत्तिले यक्ञत्तै एऱ्ऱिक्कूऱुदल् पॊरुन्दुम्, अदियक्ञत्तिल् हविस्सै अर्बणिप्पदऱ्काऩ करुवि मुदलियवैगळ् ऎवैयो अवैगळ् परमार्त्तदरिसिक्कु तऩ् आत्मावाऩ पिरह्ममेदाऩ्।
 
 </details>
 
@@ -150,13 +212,27 @@ The meaning is that Brahman Itself is the agent (of the offering).
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That he makes the offering-the act of offering-, that is also Brahman. And the result that is gantavyam, to be reached by him; that also is brahma eva, surely Brahman.
+If not so, then, since all in Brahman, it would have been uselesss to specifically mention ladle etc. as Brahman. Therefore, all actions cease to exist for the man of realization who knows that Brahman Itself is all this.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां यह सब कुछ ब्रह्म ही है इस प्रकार समझनेवाले ज्ञानीके लिये वास्तवमें सब कर्मोंका अभाव ही हो जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कर्ता ब्रह्मणः सकाशाद्व्यतिरिक्तो नास्तीत्येतदभिमतमित्याह **ब्रह्मैवेति।** हुतमित्यस्य विवक्षितमर्थमाह **यत्तेनेति।** ब्रह्मैव तेनेत्यादि भागं विभजते **ब्रह्मैवेत्यादिना।** ब्रह्म कर्मेत्याद्यवतार्य व्याकरोति **ब्रह्मेति।**
+केन प्रमाणेनात्र यज्ञत्वसंपादनमवगतमित्याशङ्क्य अर्पणादीनां विशेषतो ब्रह्मत्वाभिधानानुपपत्त्येत्याह **अन्यथेति।** ज्ञानस्य यज्ञत्वे संपादिते फलितमाह **तस्मादिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेले कूऱप्पट्टवाऱु ऎडुत्तुक्कॊळ्ळविल्लै ऎऩिल् उण्मैयिल् ऎल्लाम् पिरह्म रूबमाय् इरुक्किऩ्ऱबोदिलुम् अर्प्पणादिगळुक्कु मट्टुम् पिरह्ममाग विसेषित्तुक् कूऱुवदु वियर्त्तमागुम्। (पयऩिल्लाददागुम्)
+
+आगैयाल् इवै ऎल्लाम् पिरह्ममे ऎऩ्ऱु अऱिन्द ञाऩिक्कु उण्मैयिल् ऎल्लाक् कर्मङ्गळुम् अबावमाय् इरुक्किऱदु।
 
 </details>
 
@@ -170,15 +246,31 @@ That he makes the offering-the act of offering-, that is also Brahman. And the r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+And this follows also from the absence (in him) of the idea of accessories. \[See note on p.211.-Tr.\] For the act called 'sacarifice' is not seen to exist without being in association with the idea of accessories. All such acts as Agnihotra etc. are associated with the ideas of such accessories as making an offering etc. to the particular gods who are revealed in the scriptures, and with the idea of agentship as also desire for results. But they are not found bereft of the ideas of such distinctions as exist among action, accessories and results, or unassociated with the ideas of agentship hankering for results.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-इस प्रकार लोकसंग्रह करना चाहनेवाले पुरुषद्वारा किये हुए कर्म भी ब्रह्मबुद्धिसे बाधित होनेके कारण अर्थात् फल उत्पन्न करनेकी शक्तिसे रहित कर दिये जानेके कारण वास्तवमें अकर्म ही हैं। ऐसा अर्थ मान लेनेपर कर्मोंको छोड़ देनेवाले कर्म संन्यासीके ज्ञानको भी यथार्थ ज्ञानकी स्तुतिके लिये यज्ञरूप समझना भली प्रकार बन सकता है अधियज्ञमें जो स्रुवादि वस्तुएँ प्रसिद्ध हैं वे सब इस यथार्थ ज्ञानी संन्यासीके ( सम्यक्ज्ञानरूप ) अध्यात्मयज्ञमें ब्रह्म ही हैं। उपर्युक्त अर्थ नहीं माननेसे वास्तवमें सब ही ब्रह्मरूप होनेके कारण केवल स्रुव आदिको ही विशेषतासे ब्रह्मरूप बतलाना व्यर्थ होगा।
+तथा उसके अन्तःकरणमें ( क्रिया फल आदि ) कारकसम्बन्धी भेदबुद्धिका अभाव होनेके कारण भी यही सिद्ध होता है क्योंकि कोई भी यज्ञ नामक कर्म कारकसम्बन्धी भेदबुद्धिसे रहित नहीं देखा गया। अभिप्राय यह है कि अग्निहोत्रादि सभी कर्म ( इन्द्राय वरुणाय आदि ) शब्दोंद्वारा हवि आदि द्रव्य जिनके अर्पण किये जाते हैं उन देवताविशेषरूप सम्प्रदान आदि कारकबुद्धिवाले तथा कर्तापनके अभिमानसे और फलकी इच्छासे युक्त देखे गये हैं। जिसमेंसे क्रिया कारक और फलसम्बन्धी भेदबुद्धि नष्ट हो गयी हो तथा जो कर्तापनके अभिमानसे और फलकी इच्छासे रहित हो ऐसा यज्ञ नहीं देखा गया।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कर्मत्वं ब्रह्मणो ज्ञेयत्वात्प्राप्यत्वाच्च प्रतिपत्तव्यम्। एवं ब्रह्मार्पणमन्त्रस्याक्षरार्थमुक्त्वा तात्पर्यार्थमाह **एवमिति।** निवृत्तकर्माणं संन्यासिनं प्रति कथमस्य मन्त्रस्य प्रवृत्तिरित्याशङ्क्याह **निवृत्तेति।**
+आत्मैवेदं सर्वमित्यात्मव्यतिरेकेण सर्वस्यावस्तुत्वं प्रतिपाद्यमानस्य कर्माभावे हेत्वन्तरमाह **कारकेति।** कारकबुद्धेस्तेष्वभिमानस्याभावेऽपि किमिति कर्म न स्यादित्याशङ्क्याह **नहीति।** उक्तमेवान्वयव्यतिरेकाभ्यां द्रढयति **सर्वमेवेति।** इन्द्रायेत्यादिना शब्देन समर्पितो देवताविशेषः संप्रदानं कारकम् आदिशब्दाद् व्रीह्यादिकरणकारकं तद्विषयबुद्धिमत्कर्तास्मीत्यभिमानपूर्वकं मोक्षफलमस्येति फलाभिसंधिमच्च कर्म दृष्टमिति योजना। अन्वयमुक्त्वा व्यतिरेकमाह **नेत्यादिना।** उपमृदिता क्रियादिभेदविषया बुद्धिर्यस्य तत्कर्म तथा कर्तृत्वाभिमानपूर्वको मोक्षे फलमस्येति योऽभिसंधिस्तेन रहितं च न कर्म दृष्टमित्यन्वयः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कारग पुत्तियिल्लै। (अवऩुडैय अन्दक्करणत्तिल् सॆय्बवऩ्, सॆय्गै मुदलिय पेद पुत्ति इल्लाददिऩाल् अदु सात्तियमागिऱदु) कारग पुत्तियिल्लामल् यक्ञम् ऎऩप्पडुम् कर्मम् ऎङ्गुम् काणप्पडविल्लै।
+
+ऎल्ला अक्किऩिहोत्तिरादि कर्मङ्गळुम् इन्दिरऩिऩ् पॊरुट्टु, तिरवियङ्गळ् अन्द अन्द तेवदैगळुक्कु विसेषमाग अर्प्पणिक्किऱेऩ् ऎऩ्ऱ सम्बिरदाऩ कारग पुत्ति उडैयवऩागवुम् अव्वाऱेनाऩ् कर्त्ता ऎऩ्ऱ अबिमाऩमुडैयवऩागवुम्, मेलुम् पलत्तिल् इच्चै उडैयवऩागवुम् काणप्पडुगिऱाऩ्।
+
+किरिया, कारगम् मेलुम् पलम् आगिय पेद पुत्ति नष्ट्टमडैन् दालुम् अव्वाऱेनाऩ् कर्त्ता ऎऩ्ऱअबिमाऩमुम्, पलत्तिल् इच्चै आसै (इच्चै) इल्लाद ऒरु कर्ममुम् (यक्ञमुम्) काणप्पडविल्लै।
 
 </details>
 
@@ -194,19 +286,27 @@ That he makes the offering-the act of offering-, that is also Brahman. And the r
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Brahma-karma-samadhina, by him who has concentration on Brahman as the objective: Brahman Itself is the objective (karma); he who has concentration (samadhi) on That is brahma-karma-samdhih. The goal to be reached by him is Brahman alone.
+This (apparent) (activity of the man of Knowledge), however, stands dissociated from the ideas of differences among the accessories like ladle etc., actions and results, which get destroyed by the Knowledge of Brahman. Hence, it is inaction to be sure. And thus has it been shown in, 'He who finds inaction in action' (18), 'he really does not do anything even though engaged in action' (20), 'the organs act on the objects of the organs' (3.28), 'Remaining absorbed in the Self, the knower of Reality should think, "I certainly do not do anything"' (5.8), etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-सुतरां यह सब कुछ ब्रह्म ही है इस प्रकार समझनेवाले ज्ञानीके लिये वास्तवमें सब कर्मोंका अभाव ही हो जाता है। तथा उसके अन्तःकरणमें ( क्रिया फल आदि ) कारकसम्बन्धी भेदबुद्धिका अभाव होनेके कारण भी यही सिद्ध होता है क्योंकि कोई भी यज्ञ नामक कर्म कारकसम्बन्धी भेदबुद्धिसे रहित नहीं देखा गया। अभिप्राय यह है कि अग्निहोत्रादि सभी कर्म ( इन्द्राय वरुणाय आदि ) शब्दोंद्वारा हवि आदि द्रव्य जिनके अर्पण किये जाते हैं उन देवताविशेषरूप सम्प्रदान आदि कारकबुद्धिवाले तथा कर्तापनके अभिमानसे और फलकी इच्छासे युक्त देखे गये हैं। जिसमेंसे क्रिया कारक और फलसम्बन्धी भेदबुद्धि नष्ट हो गयी हो तथा जो कर्तापनके अभिमानसे और फलकी इच्छासे रहित हो ऐसा यज्ञ नहीं देखा गया। परंतु यह उपर्युक्त कर्म तो ऐसा है कि जिसमें सर्वत्र ब्रह्मबुद्धि हो जानेके कारण अर्पणादि कारक क्रिया और फलसम्बन्धी भेदबुद्धि नष्ट हो गयी है। इसलिये यह अकर्म ही है। यही बात कर्मण्यकर्म यः पश्येत् कर्मण्यभिप्रवृत्तोऽपि नैव किंचित्करोति सः गुणा गुणेषु वर्तन्ते नैव किंचित्करोमीति युक्तो मन्येत तत्त्ववित् इत्यादि श्लोकोंद्वारा भी दिखलायी गयी है।
+परंतु यह उपर्युक्त कर्म तो ऐसा है कि जिसमें सर्वत्र ब्रह्मबुद्धि हो जानेके कारण अर्पणादि कारक क्रिया और फलसम्बन्धी भेदबुद्धि नष्ट हो गयी है। इसलिये यह अकर्म ही है। यही बात कर्मण्यकर्म यः पश्येत् कर्मण्यभिप्रवृत्तोऽपि नैव किंचित्करोति सः गुणा गुणेषु वर्तन्ते नैव किंचित्करोमीति युक्तो मन्येत तत्त्ववित् इत्यादि श्लोकोंद्वारा भी दिखलायी गयी है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-यथा बाह्ययज्ञानुष्ठानासमर्थस्याज्ञस्य संकल्पात्मकयज्ञो दृष्टस्तथा ज्ञानस्य यज्ञत्वसंपादनं स्तुत्यर्थं सुतरामुपपद्यते तेन स्तुतिलाभात्कल्पनायाः स्वाधीनत्वाद्वेत्यर्थः। ज्ञानस्य यज्ञत्वसंपादनमभिनयति **यदर्पणादीति।** केन प्रमाणेनात्र यज्ञत्वसंपादनमवगतमित्याशङ्क्य अर्पणादीनां विशेषतो ब्रह्मत्वाभिधानानुपपत्त्येत्याह **अन्यथेति।**
+तथापि ब्रह्मविदो भासमानकर्माभावे किमायातमित्याशङ्क्याह **इदमिति।** यदिदं ब्रह्मविदो दृश्यमानं कर्म तदहमस्मि ब्रह्मेति बुद्ध्या निराकृतकारकादिभेदविषयबुद्धिमदतश्च कर्मैव न भवति तत्त्वज्ञाने सति व्यापकं कारकादिव्यावर्तमानं व्याप्यं कर्मापि व्यावर्तयति तत्त्वविदः शरीरादिचेष्टाकर्माभावः कर्म व्यापकरहितत्वात्सुषुप्तचेष्टावदित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदुवो (इन्द ञाऩ यक्ञमो) (हविस्सै) अर्प्पणम् सॆय्युम् करुवि मुदलाऩ कारगम्, किरिया, पलम् ऎऩप्पडुम् पेदबुत्ति याऩदु ऎल्लाम् पिरह्ममे ऎऩ्ऱबुत्तियिऩाल् अऴिन्दु पोगिऱदु। आगैयाल् अदु अगर्ममे।
+
+अव्वाऱे कर्मण्यगर्म य: पच्येत्, कर्मण्यबि प्रव्रुत्तोबि नैव किञ्जित् करोदि स:, कुणा कुणेषु वर्दन्दे, नैव किञ्जित् करोमीदि युक्तो मऩ्येद तत्तुववित् मुदलिय स्लोगङ्गळिल् काट्टप्पट्टुळ्ळदु।
 
 </details>
 
@@ -220,13 +320,27 @@ Brahma-karma-samadhina, by him who has concentration on Brahman as the objective
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thus, even the action undertaken by one who desires to prevent mankind from going astray is in reality inaction, for it has been sublated by the realization of Brahman.
+While pointing out thus, the Lord demolishes in various places the ideas of differences among actions, accessories and results. And it is also seen in the case of rites such as Agnihotra undertaken for results (kamya), that the Agnihotra etc. cease to be (kamya) rites undertaken for selfish motives when the desire for their results is destroyed. Similarly, it is seen that actions done intentionally and unintentionally yeild different results.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+और इसी प्रकार दिखलाते हुए भगवान् जगहजगह क्रिया कारक और फलसम्बन्धी भेदबुद्धिका निषेध कर रहे हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ज्ञानस्य यज्ञत्वे संपादिते फलितमाह **तस्मादिति।** आत्मैवेदं सर्वमित्यात्मव्यतिरेकेण सर्वस्यावस्तुत्वं प्रतिपाद्यमानस्य कर्माभावे हेत्वन्तरमाह **कारकेति।** कारकबुद्धेस्तेष्वभिमानस्याभावेऽपि किमिति कर्म न स्यादित्याशङ्क्याह **नहीति।** उक्तमेवान्वयव्यतिरेकाभ्यां द्रढयति **सर्वमेवेति।**
+ज्ञानवतो दृश्यमानं कर्माकर्मैवेत्यत्र भगवदनुमतिमाह **तथाचेति।** ब्रह्मविदो दृष्टं कर्म नास्तीत्युक्तेऽपि तत्कारणानुपमर्दात्पुनर्भविष्यतीत्याशङ्क्याह **तथाच दर्शयन्निति।** अविद्वानिव विद्वानपि कर्मणि प्रवर्तमानो दृश्यते तथापि तस्य कर्माकर्मैवेत्यत्र दृष्टान्तमाह **दृष्टा चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेअङ्गु अङ्गु ऎडुत्तुक्काट्टि किरिया, कारग पलबेदबुत्तियै निषेदम् सॆय्गिऱार्।
+
+कामऩैयिऩाल् सॆय्यप्पडुम् अक्ऩिहोत्रादिगळिल् कामत्तै विट्टॊऴित्तलाल् अक्ऩि होत्रादिगळ् सगामऩै (कामत्तुडऩ्) कूडियदु आगादु।
 
 </details>
 
@@ -241,19 +355,27 @@ Thus, even the action undertaken by one who desires to prevent mankind from goin
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This being so, in the case of the monk from whom aciton has dropped off, who has renounced all activity, viewing his Knowledge as a (kind of) sacrifice, too, becomes all the more justifiable from the point of view of praising full realization. That is, whatever is well known as ladle etc. in the context of a sacrifice, all that, in the context of the Self, is Brahman Itself to one who has realized the supreme Truth.
+So, here as well, in the case of one who has his ideas of distinctions among accessories like ladle etc., actions and results eliminated by the knowledge of Brahman, even activites which are merely external movements amount to inaction.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-और इसी प्रकार दिखलाते हुए भगवान् जगहजगह क्रिया कारक और फलसम्बन्धी भेदबुद्धिका निषेध कर रहे हैं।
+देखा भी गया है कि सकाम अग्निहोत्रादिमें कामना न रहनेपर वे सकाम अग्निहोत्रादि नहीं रहते। ( उनकी सकामता नष्ट हो जाती है। ) तथा यह भी देखा गया है कि जानबूझकर किये हुए और अनजानमें किये हुए कर्म भिन्नभिन्न कार्योंके आरम्भक होते हैं अर्थात् उनका फल अलगअलग होता है। वैसे ही यहाँ भी जिस पुरुषकी सर्वत्र ब्रह्मबुद्धि हो जानेसे ( स्रुव हवि आदिमें ) क्रिया कारक और फलसम्बन्धी भेदबुद्धि नष्ट हो गयी है उस ज्ञानी पुरुषके बाह्य चेष्टामात्रसे होनेवाले कर्म भी अकर्म हो जाते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-इन्द्रायेत्यादिना शब्देन समर्पितो देवताविशेषः संप्रदानं कारकम् आदिशब्दाद् व्रीह्यादिकरणकारकं तद्विषयबुद्धिमत्कर्तास्मीत्यभिमानपूर्वकं मोक्षफलमस्येति फलाभिसंधिमच्च कर्म दृष्टमिति योजना। अन्वयमुक्त्वा व्यतिरेकमाह **नेत्यादिना।** उपमृदिता क्रियादिभेदविषया बुद्धिर्यस्य तत्कर्म तथा कर्तृत्वाभिमानपूर्वको मोक्षे फलमस्येति योऽभिसंधिस्तेन रहितं च न कर्म दृष्टमित्यन्वयः।
+विद्वत्कर्मापि कर्मत्वाविशेषादितरकर्मवत्फलारम्भकमित्यपि शङ्का न युक्तेत्याह **तथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेबुत्ति पूर्वमागवो अबुत्ति पूर्वमागवो सॆय्यप् पडुम् कर्मङ्गळिऩाल् वॆव्वेऱु कारियङ्गळ् आरम्बम् आगिऱदु। अदावदु अवऱ्ऱिऩ् पलऩ्गळ् वॆव्वेऱागुम्।
+
+अव्वाऱे इङ्गुम् ऎन्द पुरुषऩुक्कु ऎङ्गुम् पिरह्म्म पुत्ति उण्डाऩदिऩाल् (हविस् मुदलियवैगळिल्) किरिया, कारग, पलम् मुदलिय पेदबुत्ति नष्ट्टमायिऱ्ऱो अन्द ञाऩियिऩ् पाहिय (वॆळिच्) चॆयल्गळागिय कर्मङ्गळ् अगर्ममेयागुम्। आगैयाल् ऎल्ला पलत्तुडऩ् (कर्मङ्गळ्) लीऩमाय् विट्टदु ऎऩ्ऱु। (करैन्दु विट्टदॆऩ्ऱु)
 
 </details>
 
@@ -267,13 +389,25 @@ This being so, in the case of the monk from whom aciton has dropped off, who has
 
 <details><summary>गम्भीरानन्दः</summary>
 
-If not so, then, since all in Brahman, it would have been uselesss to specifically mention ladle etc. as Brahman.
+Hence it was said, 'gets totally destroyed.' Here some say: That which is Brahman is the ladle etc. It is surely Brahman Itself which exists in the five forms \[Asscessories that can be indicated by the five grammatical case-ending, viz Nominative, Objective, Instrumental, Dative and Locative. (As for instance, the sacrificer, oblation, ladle, sacrificial fire, and Brahman.-Tr.) of accessories such as the ladle etc. and it is Itself which undertakes actions.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये कहा है कि उसके फलसहित कर्म विलीन हो जाते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तथापि ब्रह्मविदो भासमानकर्माभावे किमायातमित्याशङ्क्याह **इदमिति।** यदिदं ब्रह्मविदो दृश्यमानं कर्म तदहमस्मि ब्रह्मेति बुद्ध्या निराकृतकारकादिभेदविषयबुद्धिमदतश्च कर्मैव न भवति तत्त्वज्ञाने सति व्यापकं कारकादिव्यावर्तमानं व्याप्यं कर्मापि व्यावर्तयति तत्त्वविदः शरीरादिचेष्टाकर्माभावः कर्म व्यापकरहितत्वात्सुषुप्तचेष्टावदित्यर्थः। ज्ञानवतो दृश्यमानं कर्माकर्मैवेत्यत्र भगवदनुमतिमाह **तथाचेति।** ब्रह्मविदो दृष्टं कर्म नास्तीत्युक्तेऽपि तत्कारणानुपमर्दात्पुनर्भविष्यतीत्याशङ्क्याह **तथाच दर्शयन्निति।**
+इदं कर्मैव कर्तव्यमस्य च फलं भोक्तव्यमिति मतिस्तत्पूर्वकाण्यतत्पूर्वकाणि च कर्माणि तेषामवान्तरभेदसंग्रहार्थमादिपदम्। दार्ष्टान्तिकमाह **तथेति।** सप्तम्या विद्वत्प्रकरणं परामृष्टम्। षष्ठ्यौ समानाधिकरणे। उक्तेऽर्थे पूर्ववाक्यमनुकूलयति **अत इति।** ब्रह्मार्पणमन्त्रस्य स्वव्याख्यानमुक्त्वा स्वयूथ्यव्याख्यानमनुवदति **अत्रेति।** प्रसिद्धोद्देशेनाप्रसिद्धविधानस्य न्याय्यत्वादप्रसिद्धोद्देशेन प्रसिद्धविधानं कथमित्याशङ्क्याह **ब्रह्मैवेति।** किलेत्यस्मिन्व्याख्याने सिद्धान्तिनोऽसंप्रतिपत्तिं सूचयति। कर्तृकर्मकरणसंप्रदानाधिकरणरूपेण पञ्चविधेन ब्रह्मैव व्यवस्थितं कर्म करोतीत्यङ्गीकारात्तदप्रसिद्ध्यभावात्तदनुवादेनार्पणादिष्वविरुद्धस्तद्दृष्टिविधिरित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द विषयत्तिल् वेऱु सिलर् कूऱुवर्। ऎदु पिरह्ममो अदु अर्प्पणत्तिऱ्कुरिय करुवि मुदलियवऩवाम्। प्रह्मम्दाऩ् अल्लवा अर्प्पणिक्कुम् करुवि मुदलाऩ ऐन्दु विदमाऩ कारगङ्गळाग इरुन्दु कॊण्डु अदुवे कर्मङ्गळैच् चॆय्गिऱदु ऎऩक् कूऱुवर्। मुऩ्बु कूऱप्पट्ट यक्ञादिगळिल् (कर्मङ्गळिल्) अर्प्पणिक्कुम् करुवि मुदलिय पुत्ति नीक्कप्पडुवदिल्लै। आऩाल् अदिल् पिरह्म पुत्तियाऩदु स्ताबिक्कप् पडुगिऱदु। ऎव्वाऱु ऎऩिल् विक्किरगङ्गळिल् विष्णु मुदलिय तेवदादि पुत्ति पोलवुम्, अव्वाऱे नामङ्गळिल् पिरह्म्म पुत्ति पोलवुम् ऎऩ्ऱु अऱिन्दु कॊळ्ळवेण्डुम्।
 
 </details>
 
@@ -287,19 +421,19 @@ If not so, then, since all in Brahman, it would have been uselesss to specifical
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore, all actions cease to exist for the man of realization who knows that Brahman Itself is all this.
+There the ideas of ladle etc. are not eradicated, but the idea of Brahman is attributed to the ladle etc. as one does the ideas of Visnu etc. to images etc., or as one does the idea of Brahman ot name etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-देखा भी गया है कि सकाम अग्निहोत्रादिमें कामना न रहनेपर वे सकाम अग्निहोत्रादि नहीं रहते।
+इस विषयमें कोईकोई टीकाकार कहते हैं कि जो ब्रह्म है वही स्रुव आदि है अर्थात् ब्रह्म ही स्रुव आदि पाँच प्रकारके कारकोंके रूपमें स्थित है और वही कर्म किया करता है ( उनके सिद्धान्तानुसार ) उपर्युक्त यज्ञमें स्रुव आदि बुद्धि निवृत्त नहीं की जाती किंतु स्रुव आदिमें ब्रह्मबुद्धि स्थापित की जाती है जैसे कि मूर्ति आदिमें विष्णु आदि देवबुद्धि या नाम आदिमें ब्रह्मबुद्धि की जाती है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अविद्वानिव विद्वानपि कर्मणि प्रवर्तमानो दृश्यते तथापि तस्य कर्माकर्मैवेत्यत्र दृष्टान्तमाह **दृष्टा चेति।** विद्वत्कर्मापि कर्मत्वाविशेषादितरकर्मवत्फलारम्भकमित्यपि शङ्का न युक्तेत्याह **तथेति।** इदं कर्मैव कर्तव्यमस्य च फलं भोक्तव्यमिति मतिस्तत्पूर्वकाण्यतत्पूर्वकाणि च कर्माणि तेषामवान्तरभेदसंग्रहार्थमादिपदम्।
+दृष्टिविधिपक्षे सिद्धान्ताद्विशेषं दर्शयति **तत्रेति।** अर्पणादिषु कर्तव्यां ब्रह्मबुद्धिं दृष्टान्ताभ्यां स्पष्टयति **यथेत्यादिना।**
 
 </details>
 
@@ -314,19 +448,27 @@ Therefore, all actions cease to exist for the man of realization who knows that 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And this follows also from the absence (in him) of the idea of accessories. \[See note on p.211.-Tr.\] For the act called 'sacarifice' is not seen to exist without being in association with the idea of accessories.
+Reply: True, this could have been so as well if the context were not meant for the praise of jnanayajna (Knowledge considered as a sacrifice). Here, however, after presenting full realization as expressed by the word jnana-yajna, and the varieties of rites as referred to by the word yajna (sacrifice), Knowledge has been praised by the Lord in, 'Jnana-yajna (Knowledge considered as a sacrifice) is greater than sacrifices reiring materials' (33).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-( उनकी सकामता नष्ट हो जाती है। ) तथा यह भी देखा गया है कि जानबूझकर किये हुए और अनजानमें किये हुए कर्म भिन्नभिन्न कार्योंके आरम्भक होते हैं अर्थात् उनका फल अलगअलग होता है। वैसे ही यहाँ भी जिस पुरुषकी सर्वत्र ब्रह्मबुद्धि हो जानेसे ( स्रुव हवि आदिमें ) क्रिया कारक और फलसम्बन्धी भेदबुद्धि नष्ट हो गयी है उस ज्ञानी पुरुषके बाह्य चेष्टामात्रसे होनेवाले कर्म भी अकर्म हो जाते हैं।
+ठीक है यदि यह प्रकरण ज्ञानयज्ञकी स्तुतिके लिये न होता तो यह अर्थ भी हो सकता था। परंतु इस प्रकरणमें तो यज्ञ नामसे कहे जानेवाले अलगअलग बहुतसे क्रियाभेदोंको कहकर फिर द्रव्यमय यज्ञकी अपेक्षा ज्ञानयज्ञ कल्याणकर है इस कथनद्वारा ज्ञानयज्ञ शब्दसे कथित सम्यक् दर्शनकी स्तुति करते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-दार्ष्टान्तिकमाह **तथेति।** सप्तम्या विद्वत्प्रकरणं परामृष्टम्। षष्ठ्यौ समानाधिकरणे। उक्तेऽर्थे पूर्ववाक्यमनुकूलयति **अत इति।**
+दृष्टिविधाने विधेयदृष्टेर्मानसक्रियात्वेन सम्यग्ज्ञानत्वाभावात्प्रकरणभङ्गः स्यादित्यभिप्रेत्य परिहरति **सत्यमेवमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उण्मैदाऩ्, ऎन्द पिरगरणमाऩदु ञाऩयक्ञत्तैप् पुगऴ्वदऱ्काग इल्लैयो अप्पॊऴुदु इप्पडियुम् इरुक्कलाम्।
+
+आऩाल् इन्दप् पिरगरणत्तिल् यक्ञम् ऎऩ्ऱु सॊल्लप्पट्ट अनेग किरिया विषेसङ्गळैक् कूऱि तिरवियमय यक्ञत्तैक् काट्टिलुम् ञाऩयक्ञम् मेलाऩदु ऎऩ्ऱु कूऱुवदऩ् वायिलाग ञाऩयक्ञम् ऎऩ्ऱसप्तत्तिऩाल् सॊल्लप्पट्ट सम्यक् तर्सऩत्तै स्तुदि सॆय्गिऱार् (पुगऴ्गिऱार्)
 
 </details>
 
@@ -340,19 +482,25 @@ And this follows also from the absence (in him) of the idea of accessories. \[Se
 
 <details><summary>गम्भीरानन्दः</summary>
 
-All such acts as Agnihotra etc. are associated with the ideas of such accessories as making an offering etc. to the particular gods who are revealed in the scriptures, and with the idea of agentship as also desire for results. But they are not found bereft of the ideas of such distinctions as exist among action, accessories and results, or unassociated with the ideas of agentship hankering for results.
+And in the present context, this statement, 'the ladle is Brahman' etc., is capable of presenting Knowledge as a sacrifice; otherwise, since Brahman is everything, it will be purposeless to speak specially only of ladle etc. as Brahman.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसलिये कहा है कि उसके फलसहित कर्म विलीन हो जाते हैं।
+तथा इस प्रकरणमें जो ब्रह्मार्पणम् इत्यादि वचन है यह ज्ञानको यज्ञरूपसे सम्पादन करनेमें समर्थ भी है नहीं तो वास्तवमें सब कुछ ब्रह्मरूप होनेके कारण केवल अर्पण ( स्रुव ) आदिको ही अलग करके ब्रह्मरूपसे विधान करना व्यर्थ होगा।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ब्रह्मार्पणमन्त्रस्य स्वव्याख्यानमुक्त्वा स्वयूथ्यव्याख्यानमनुवदति **अत्रेति।** प्रसिद्धोद्देशेनाप्रसिद्धविधानस्य न्याय्यत्वादप्रसिद्धोद्देशेन प्रसिद्धविधानं कथमित्याशङ्क्याह **ब्रह्मैवेति।** किलेत्यस्मिन्व्याख्याने सिद्धान्तिनोऽसंप्रतिपत्तिं सूचयति।
+विधित्सितदृष्टिस्तुतिपरमेव प्रकरणं न ज्ञानस्तुतिपरमित्याशङ्क्य प्रकरणपर्यालोचनया ज्ञानस्तुतिरेवात्र प्रतिभातीति प्रतिपादयति **अत्र त्विति।** किञ्च ब्रह्मार्पणमन्त्रस्यापि सम्यग्ज्ञानस्तुतौ सामर्थ्यं प्रतिभातीत्याह **अत्र चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेइन्दप् पिरगरणत्तिल् प्रह्म्मार्प्पणम् मुदलिय वसऩङ्गळ् इरुक्किऱदो, अदु ञाऩत्तै यक्ञरूबमाग कल्बित्तुक् कूऱुवदिले करुत्तुडैयदु। अव्वाऱु इल्लैयॆऩिल् ऎल्लाम् पिरह्म्ममाय् इरुक्क अर्प्पणादिगळुक्कु मात्तिरम् पिरम्मत्तु वत्तै विसेषित्तुक् कूऱुदल् वियर्त्तमागुम्।
 
 </details>
 
@@ -366,19 +514,25 @@ All such acts as Agnihotra etc. are associated with the ideas of such accessorie
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This (apparent) (activity of the man of Knowledge), however, stands dissociated from the ideas of differences among the accessories like ladle etc., actions and results, which get destroyed by the Knowledge of Brahman.
+But those who maintain that one has to superimpose the idea of Brahman on the ladle etc., like superimposing the idea of Visnu and others on images etc. and of Brahman on name etc., for them the knowledge of Brahma stated (in the verse) cannot be the intended subject-matter dealt with here, because according to them ladle etc. are the (primary) objects of knowledge (in the context of the present verse).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इस विषयमें कोईकोई टीकाकार कहते हैं कि जो ब्रह्म है वही स्रुव आदि है अर्थात् ब्रह्म ही स्रुव आदि पाँच प्रकारके कारकोंके रूपमें स्थित है और वही कर्म किया करता है ( उनके सिद्धान्तानुसार ) उपर्युक्त यज्ञमें स्रुव आदि बुद्धि निवृत्त नहीं की जाती किंतु स्रुव आदिमें ब्रह्मबुद्धि स्थापित की जाती है जैसे कि मूर्ति आदिमें विष्णु आदि देवबुद्धि या नाम आदिमें ब्रह्मबुद्धि की जाती है। ठीक है यदि यह प्रकरण ज्ञानयज्ञकी स्तुतिके लिये न होता तो यह अर्थ भी हो सकता था।
+जो ऐसा कहते हैं कि यहाँ मूर्तिमें विष्णु आदिकी दृष्टिके सदृश या नामादिमें ब्रह्मबुद्धिकी भाँति अर्पण ( स्रुव ) आदि यज्ञकी सामग्रीमें ब्रह्मबुद्धि स्थापन करायी गयी है उनकी दृष्टिसे सम्भवतः इस प्रकरणमें ब्रह्मविद्या नहीं कही गयी है क्योंकि ( उनके मतानुसार ) ज्ञानका विषय स्रुव आदि यज्ञकी सामग्री ही है ब्रह्म नहीं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कर्तृकर्मकरणसंप्रदानाधिकरणरूपेण पञ्चविधेन ब्रह्मैव व्यवस्थितं कर्म करोतीत्यङ्गीकारात्तदप्रसिद्ध्यभावात्तदनुवादेनार्पणादिष्वविरुद्धस्तद्दृष्टिविधिरित्यर्थः। दृष्टिविधिपक्षे सिद्धान्ताद्विशेषं दर्शयति **तत्रेति।** अर्पणादिषु कर्तव्यां ब्रह्मबुद्धिं दृष्टान्ताभ्यां स्पष्टयति **यथेत्यादिना।**
+नन्वर्पणादिषु ब्रह्मदृष्टिं कुर्वतामपि ब्रह्मविद्यैवात्र विवक्षितेति पक्षभेदासिद्धिरिति चेत्तत्राह **येत्विति।** यथा ब्रह्मदृष्ट्या नामादिकमुपास्यं तथार्पणादिषु ब्रह्मदृष्टिकरणे सत्यर्पणादिकमेव प्राधान्येन ज्ञेयमिति ब्रह्मविद्या यथोक्तेन वाक्येन विवक्षिता न स्यादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळ् अर्प्पणादिगळै विक्रहङ्गळिल् विष्णु मुदलिय तिरुष्ट्टियैप् पोलुम् अव्वाऱेनामादिगळिल् पिरह्म्म तिरुष्ट्टिवैप्पदुबोल् अर्प्पणादिगळाऩ यक्ञत्तिऩुडैय सामक्रियैगळिल् पिरह्म्म पुत्तियै वैक्किऱार्गळो अवर्गळुडैय करुत्तुप्पडि कूऱ विरुम्बियदु पिरह्म्म वित्तैयल्ल। एऩॆऩिल् अवर्गळ् मदप्पडि ञाऩत्तिऩुडैय विषयम् अर्प्पणादि यक्ञ सामक्किरिय विषयमागुम्। पिरह्मत्तैप् पऱ्ऱिय विषयमल्ल।
 
 </details>
 
@@ -393,19 +547,25 @@ This (apparent) (activity of the man of Knowledge), however, stands dissociated 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence, it is inaction to be sure.
+Besides, knowledge in the form of superimposition of an idea cannot lead to Liberation as its result; and what is said here is, 'Brahman alone in to be realized by him'. Also, it is inconsistent to maintain that the result of Liberation can be achieved without full realization.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-परंतु इस प्रकरणमें तो यज्ञ नामसे कहे जानेवाले अलगअलग बहुतसे क्रियाभेदोंको कहकर फिर द्रव्यमय यज्ञकी अपेक्षा ज्ञानयज्ञ कल्याणकर है इस कथनद्वारा ज्ञानयज्ञ शब्दसे कथित सम्यक् दर्शनकी स्तुति करते हैं। तथा इस प्रकरणमें जो ब्रह्मार्पणम् इत्यादि वचन है यह ज्ञानको यज्ञरूपसे सम्पादन करनेमें समर्थ भी है नहीं तो वास्तवमें सब कुछ ब्रह्मरूप होनेके कारण केवल अर्पण ( स्रुव ) आदिको ही अलग करके ब्रह्मरूपसे विधान करना व्यर्थ होगा।
+इस प्रकार केवल ब्रह्मदृष्टि सम्पादनरूप ज्ञानसे मोक्षरूप फल नहीं मिल सकता और यहाँ ( स्पष्ट ही ) यह कहा है कि उसके द्वारा प्राप्त किया जानेवाला फल ब्रह्म ही है फिर बिना यथार्थ ज्ञानके मोक्षरूप फल मिलता है यह कहना सर्वथा विपरीत है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-दृष्टिविधाने विधेयदृष्टेर्मानसक्रियात्वेन सम्यग्ज्ञानत्वाभावात्प्रकरणभङ्गः स्यादित्यभिप्रेत्य परिहरति **सत्यमेवमिति।**
+किञ्च ब्रह्मैव तेन गन्तव्यमिति ब्रह्मप्राप्तिफलाभिधानादपि दृष्टिविधानमश्लिष्टमित्याह **नचेति।** नचार्पणाद्यालम्बना दृष्टिर्ब्रह्म प्रापयत्यप्रतीकालम्बनान्नयतीति न्यायविरोधादिति भावः। दृष्टिविधानेऽपि नियोगबलादेव स्वर्गवददृष्टो मोक्षो भविष्यतीत्याशङ्क्याह **विरुद्धं चेति।** ज्ञानादेव कैवल्यमुक्त्वा मार्गान्तरापवादिन्या श्रुत्या विरुद्धं मोक्षस्याविद्यानिवृत्तिलक्षणस्य दृष्टस्य नैयोगिकत्ववचनमित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द पिरगारम् पिरह्म्मदिरुष्ट्टि एऱ्पडुवदऱ्कु हेदुवागि ञाऩत्ताल् मोक्ष रूबमाऩ पलऩाऩदु किडैक्कादु। मेलुम् सम्यक् तर्सऩत्तै (यदार्त्त ञाऩत्तै) तविर मऱ्ऱञाऩत्ताल् मोक्ष पलम् किडैक्कुम् ऎऩ्ऱु कूऱुवदु ऎन्द विदत्तिलुम् विरोदमे।
 
 </details>
 
@@ -419,19 +579,25 @@ Hence, it is inaction to be sure.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And thus has it been shown in, 'He who finds inaction in action' (18), 'he really does not do anything even though engaged in action' (20), 'the organs act on the objects of the organs' (3.28), 'Remaining absorbed in the Self, the knower of Reality should think, "I certainly do not do anything"' (5.8), etc. While pointing out thus, the Lord demolishes in various places the ideas of differences among actions, accessories and results.
+And it goes against the context-the context being of full realization. This is supported by the fact that (the subject of ) full realization is introduced in the verse, 'He who finds inaction in action,' and at the end (of this chapter) the conclusion pertains to that very subject-matter.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जो ऐसा कहते हैं कि यहाँ मूर्तिमें विष्णु आदिकी दृष्टिके सदृश या नामादिमें ब्रह्मबुद्धिकी भाँति अर्पण ( स्रुव ) आदि यज्ञकी सामग्रीमें ब्रह्मबुद्धि स्थापन करायी गयी है उनकी दृष्टिसे सम्भवतः इस प्रकरणमें ब्रह्मविद्या नहीं कही गयी है क्योंकि ( उनके मतानुसार ) ज्ञानका विषय स्रुव आदि यज्ञकी सामग्री ही है ब्रह्म नहीं। इस प्रकार केवल ब्रह्मदृष्टि सम्पादनरूप ज्ञानसे मोक्षरूप फल नहीं मिल सकता और यहाँ ( स्पष्ट ही ) यह कहा है कि उसके द्वारा प्राप्त किया जानेवाला फल ब्रह्म ही है फिर बिना यथार्थ ज्ञानके मोक्षरूप फल मिलता है यह कहना सर्वथा विपरीत है।
+इसके सिवा ( ऐसा मान लेनेसे ) प्रकरणमें भी विरोध आता है। अभिप्राय यह है कि जो कर्ममें अकर्म देखता है इस प्रकार यहाँ आरम्भमें सम्यक् ज्ञानका ही प्रकरण है तथा उसीमें उपसंहार होनेके कारण अन्तमें भी यथार्थ ज्ञानका ही प्रकरण है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-विधित्सितदृष्टिस्तुतिपरमेव प्रकरणं न ज्ञानस्तुतिपरमित्याशङ्क्य प्रकरणपर्यालोचनया ज्ञानस्तुतिरेवात्र प्रतिभातीति प्रतिपादयति **अत्र त्विति।** किञ्च ब्रह्मार्पणमन्त्रस्यापि सम्यग्ज्ञानस्तुतौ सामर्थ्यं प्रतिभातीत्याह **अत्र चेति।** नन्वर्पणादिषु ब्रह्मदृष्टिं कुर्वतामपि ब्रह्मविद्यैवात्र विवक्षितेति पक्षभेदासिद्धिरिति चेत्तत्राह **येत्विति।** यथा ब्रह्मदृष्ट्या नामादिकमुपास्यं तथार्पणादिषु ब्रह्मदृष्टिकरणे सत्यर्पणादिकमेव प्राधान्येन ज्ञेयमिति ब्रह्मविद्या यथोक्तेन वाक्येन विवक्षिता न स्यादित्यर्थः। किञ्च ब्रह्मैव तेन गन्तव्यमिति ब्रह्मप्राप्तिफलाभिधानादपि दृष्टिविधानमश्लिष्टमित्याह **नचेति।** नचार्पणाद्यालम्बना दृष्टिर्ब्रह्म प्रापयत्यप्रतीकालम्बनान्नयतीति न्यायविरोधादिति भावः।
+दृष्टिनियोगान्मोक्षो भवतीत्येतत्प्रकरणविरुद्धं चेत्याह **प्रकृतेति।** तदेव प्रपञ्चयति **सम्यग्दर्शनं चेति।** अन्ते च सम्यग्दर्शनं प्रकृतमिति संबन्धः। तत्र हेतुः **तस्यैवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(इव्वाऱु ऎडुत्तुक्कॊण्डाल्) इन्दप् पिरगरणत्तिल् विरोदम् उण्डागुम्। (इदऩ् अबिप्पिरायम् ऎऩ्ऩवॆऩिल्) पिरगरणत्तिऩ् आरम्बत्तिल् कर्मण्यगर्म य: पच्येत् ऎऩ्ऱु सम्यक् तर्सऩत्तै (सम्यक् ञाऩत्तै) पऱ्ऱि उळ्ळदाल् अव्वाऱे मुडिय वेण्डिय कारणत्तिऩाल् सम्यक् तर्सऩ विषयमे इन्द पिरगरणत्तिऩ् मुडिवागुम्।
 
 </details>
 
@@ -444,19 +610,25 @@ And thus has it been shown in, 'He who finds inaction in action' (18), 'he reall
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And it is also seen in the case of rites such as Agnihotra undertaken for results (kamya), that the Agnihotra etc. cease to be (kamya) rites undertaken for selfish motives when the desire for their results is destroyed. Similarly, it is seen that actions done intentionally and unintentionally yeild different results.
+The chapter comes to a close by eulozing full realization itself in, 'Jnana-yajna (Knowledge considered as a sacrifice) is greater than sacrifices reiring materials', 'Achieving Knowledge, one…attains supreme Peace,' (39) etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसके सिवा ( ऐसा मान लेनेसे ) प्रकरणमें भी विरोध आता है। अभिप्राय यह है कि जो कर्ममें अकर्म देखता है इस प्रकार यहाँ आरम्भमें सम्यक् ज्ञानका ही प्रकरण है तथा उसीमें उपसंहार होनेके कारण अन्तमें भी यथार्थ ज्ञानका ही प्रकरण है।
+क्योंकि द्रव्यमय यज्ञकी अपेक्षा ज्ञानयज्ञ श्रेष्ठतर है ज्ञानको पाकर परम शान्तिको तुरंत ही प्राप्त हो जाता है इत्यादि वचनोंसे यथार्थ ज्ञानकी स्तुति करते हुए ही यह अध्याय समाप्त हुआ है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-दृष्टिविधानेऽपि नियोगबलादेव स्वर्गवददृष्टो मोक्षो भविष्यतीत्याशङ्क्याह **विरुद्धं चेति।** ज्ञानादेव कैवल्यमुक्त्वा मार्गान्तरापवादिन्या श्रुत्या विरुद्धं मोक्षस्याविद्यानिवृत्तिलक्षणस्य दृष्टस्य नैयोगिकत्ववचनमित्यर्थः। दृष्टिनियोगान्मोक्षो भवतीत्येतत्प्रकरणविरुद्धं चेत्याह **प्रकृतेति।**
+सम्यग्ज्ञानेनोपक्रम्य तेनैवोपसंहारेऽपि मध्ये किंचिदन्यदुक्तमिति प्रकरणस्यातद्विषयत्वमित्याशङ्क्याह **श्रेयानिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+च्रेयाऩ्दिरव्य मयात्यक्ञात् ञाऩयक्ञ: ञाऩम् लप्त्वा पराम् सान्दिम् मुदलियवैगळाल् सम्यक् तर्सऩत्तै स्तुदि सॆय्दु इन्द अत्तियायम् मुडिगिऱदु।
 
 </details>
 
@@ -470,19 +642,25 @@ And it is also seen in the case of rites such as Agnihotra undertaken for result
 
 <details><summary>गम्भीरानन्दः</summary>
 
-So, here as well, in the case of one who has his ideas of distinctions among accessories like ladle etc., actions and results eliminated by the knowledge of Brahman, even activites which are merely external movements amount to inaction. Hence it was said, 'gets totally destroyed.' Here some say: That which is Brahman is the ladle etc. It is surely Brahman Itself which exists in the five forms \[Asscessories that can be indicated by the five grammatical case-ending, viz Nominative, Objective, Instrumental, Dative and Locative. (As for instance, the sacrificer, oblation, ladle, sacrificial fire, and Brahman.-Tr.) of accessories such as the ladle etc. and it is Itself which undertakes actions. There the ideas of ladle etc. are not eradicated, but the idea of Brahman is attributed to the ladle etc. as one does the ideas of Visnu etc. to images etc., or as one does the idea of Brahman ot name etc. Reply: True, this could have been so as well if the context were not meant for the praise of jnanayajna (Knowledge considered as a sacrifice). Here, however, after presenting full realization as expressed by the word jnana-yajna, and the varieties of rites as referred to by the word yajna (sacrifice), Knowledge has been praised by the Lord in, 'Jnana-yajna (Knowledge considered as a sacrifice) is greater than sacrifices reiring materials' (33). And in the present context, this statement, 'the ladle is Brahman' etc., is capable of presenting Knowledge as a sacrifice; otherwise, since Brahman is everything, it will be purposeless to speak specially only of ladle etc. as Brahman. But those who maintain that one has to superimpose the idea of Brahman on the ladle etc., like superimposing the idea of Visnu and others on images etc. and of Brahman on name etc., for them the knowledge of Brahma stated (in the verse) cannot be the intended subject-matter dealt with here, because according to them ladle etc. are the (primary) objects of knowledge (in the context of the present verse). Besides, knowledge in the form of superimposition of an idea cannot lead to Liberation as its result; and what is said here is, 'Brahman alone in to be realized by him'. Also, it is inconsistent to maintain that the result of Liberation can be achieved without full realization. And it goes against the context-the context being of full realization. This is supported by the fact that (the subject of ) full realization is introduced in the verse, 'He who finds inaction in action,' and at the end (of this chapter) the conclusion pertains to that very subject-matter. The chapter comes to a close by eulozing full realization itself in, 'Jnana-yajna (Knowledge considered as a sacrifice) is greater than sacrifices reiring materials', 'Achieving Knowledge, one…attains supreme Peace,' (39) etc. That being so, it is unjustifiable to suddenly say out of context that one has to superimpose the idea of Brahman on the ladle etc. like the superimposition of the idea of Visnu on images. Therefore this verse bears the meaing just as it has been already explained. As to that, after having presented Knowledge as a sacrifice, other sacrifices also are being mentioned now in, the verses beginning with, '(Other yogis undertake) sacrifice to gods alone,' etc., for eulogizing that Knowledge:
+That being so, it is unjustifiable to suddenly say out of context that one has to superimpose the idea of Brahman on the ladle etc. like the superimposition of the idea of Visnu on images.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-क्योंकि द्रव्यमय यज्ञकी अपेक्षा ज्ञानयज्ञ श्रेष्ठतर है ज्ञानको पाकर परम शान्तिको तुरंत ही प्राप्त हो जाता है इत्यादि वचनोंसे यथार्थ ज्ञानकी स्तुति करते हुए ही यह अध्याय समाप्त हुआ है। फिर बिना प्रकरण अकस्मात् मूर्तिमें विष्णुदृष्टिकी भाँति स्रुव आदिमें ब्रह्मदृष्टिका विधान बतलाना उपयुक्त नहीं।
+फिर बिना प्रकरण अकस्मात् मूर्तिमें विष्णुदृष्टिकी भाँति स्रुव आदिमें ब्रह्मदृष्टिका विधान बतलाना उपयुक्त नहीं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तदेव प्रपञ्चयति **सम्यग्दर्शनं चेति।** अन्ते च सम्यग्दर्शनं प्रकृतमिति संबन्धः। तत्र हेतुः **तस्यैवेति।** सम्यग्ज्ञानेनोपक्रम्य तेनैवोपसंहारेऽपि मध्ये किंचिदन्यदुक्तमिति प्रकरणस्यातद्विषयत्वमित्याशङ्क्याह **श्रेयानिति।**
+प्रकरणे सम्यग्ज्ञानविषये सत्यनुपपन्नो दर्शनविधिरिति फलितमाह फलितमाह **तत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुक्कैयिल् विक्रहत्तिल् विष्णुवैप् पार्प्पदु पोल् अर्प्पणादिगळिल् पिरह्म्मत्तैप् पार्त्तल् पॊरुत्त मिल्लाद इडत्तिल् कारणम् एदुमिऩ्ऱि कूऱुदल् पॊरुन्दादु।
 
 </details>
 
@@ -495,6 +673,12 @@ So, here as well, in the case of one who has his ideas of distinctions among acc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Therefore this verse bears the meaing just as it has been already explained. As to that, after having presented Knowledge as a sacrifice, other sacrifices also are being mentioned now in, the verses beginning with, '(Other yogis undertake) sacrifice to gods alone,' etc., for eulogizing that Knowledge:
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 सुतरां जिस प्रकार इसकी व्याख्या की गयी है इस श्लोकका अर्थ वैसा ही है।
@@ -503,7 +687,15 @@ So, here as well, in the case of one who has his ideas of distinctions among acc
 
 <details><summary>आनन्दगिरिः</summary>
 
-प्रकरणे सम्यग्ज्ञानविषये सत्यनुपपन्नो दर्शनविधिरिति फलितमाह फलितमाह **तत्रेति।** ब्रह्मार्पणमन्त्रे परकीयव्याख्यानासंभवे स्वकीयव्याख्यानं व्यवस्थितमित्युपसंहरति **तस्मादिति।**
+ब्रह्मार्पणमन्त्रे परकीयव्याख्यानासंभवे स्वकीयव्याख्यानं व्यवस्थितमित्युपसंहरति **तस्मादिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् यदार्त्तमाऩ वाक्यार्त्तत्तैक् कूऱुवदुदाऩ् इन्द स्लोगम्।
+
+अङ्गु इप्पॊऴुदु सम्यक्तर्सऩत्तिऱ्कु यक्ञ रूबत्तै एऱ्ऱि कूऱि अदै पुगऴ्वदिऩ् पॊरुट्टु तैवम् एव, मुदलिय स्लोगङ् गळाल् मऱ्ऱयक्ञङ्गळैयुम् ऎडुत्तुक् कूऱुगिऱार्।
 
 </details>
 

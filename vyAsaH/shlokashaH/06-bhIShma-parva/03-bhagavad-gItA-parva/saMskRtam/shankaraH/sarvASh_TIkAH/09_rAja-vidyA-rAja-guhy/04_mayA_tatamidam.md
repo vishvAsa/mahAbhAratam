@@ -23,7 +23,13 @@ title = "04 मया ततमिदम्"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.4॥ स्तुतिनिन्दाभ्यां ज्ञाननिष्ठां महीकृत्य ज्ञानं व्याख्यातुमारभते -- **स्तुत्येति।**
+॥9.4॥ स्तुतिनिन्दाभ्यां ज्ञाननिष्ठां महीकृत्य ज्ञानं व्याख्यातुमारभते -- **स्तुत्येति।** सोपाधिकस्य व्याप्त्यसंभवमभिप्रेत्य विशिनष्टि -- **ममेति।** अनवच्छिन्नस्य भगवद्रूपस्य निरुपाधिकत्वमेव साधयति -- **करणेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩ्ऩुडैय मेलाऩ पावमागिय इन्दिरियङ्गळुक्कुप् पुलप्पडाद अव्यक्त मूर्त्तियागिय ऎऩ्ऩाल् (वियक्त मूर्त्तियिऩाल् अल् ल) इन्द जगत् मुऴुवदुम् वियाबिक्कप्पट्टिरुक्किऱदु।
 
 </details>
 
@@ -38,7 +44,7 @@ title = "04 मया ततमिदम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Sarva-bhutani, all beings, from Brahma to a clump of grass; matsthani, exist in Me, are established in Me in that unmanifest form. For, no created thing that is bereft of the Self (i.e. of Reality) can be conceived of as an object of practical use. Therefore, being possessed of their reality through Me who am their Self, they exist in Me. Hence they are said to be established in Me. I Myself am the Self of those created things.
+Sarva-bhutani, all beings, from Brahma to a clump of grass; matsthani, exist in Me, are established in Me in that unmanifest form. For, no created thing that is bereft of the Self (i.e. of Reality) can be conceived of as an object of practical use.
 
 </details>
 
@@ -50,7 +56,13 @@ Sarva-bhutani, all beings, from Brahma to a clump of grass; matsthani, exist in 
 
 <details><summary>आनन्दगिरिः</summary>
 
-सोपाधिकस्य व्याप्त्यसंभवमभिप्रेत्य विशिनष्टि -- **ममेति।** अनवच्छिन्नस्य भगवद्रूपस्य निरुपाधिकत्वमेव साधयति -- **करणेति।** व्याप्यव्यापकत्वेन जगतो भगवतश्च परिच्छेदमाशङ्क्याह -- **तस्मिन्निति।**
+व्याप्यव्यापकत्वेन जगतो भगवतश्च परिच्छेदमाशङ्क्याह -- **तस्मिन्निति।** तथापि भगवतो भूतानां चाधाराधेयत्वेन भेदः स्यादित्याशङ्क्याह -- **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द अव्यक्त रूबमाऩ परमात्मावागिय ऎऩ्ऩिडत्तिल् पिरह्मा मुदल् स्तम्बम् वरैयिलुम् उळ्ळ ऎल्ला पिराणिगळुम् ऎऩ्ऩिडत्तिलेये निलैबॆऱ्ऱिरुक्किऩ्ऱऩ।
 
 </details>
 
@@ -66,19 +78,27 @@ Sarva-bhutani, all beings, from Brahma to a clump of grass; matsthani, exist in 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Conseently, it appears to people of little understanding that I dwell in them. Hence I say: Na ca aham, but I am not; avasthitah, contained; tesu, in them, in the created things. Since unlike gross objects I am not in contact with anything, therefore I am certainly the inmost core even of space.
+Therefore, being possessed of their reality through Me who am their Self, they exist in Me. Hence they are said to be established in Me. I Myself am the Self of those created things. Conseently, it appears to people of little understanding that I dwell in them. Hence I say: Na ca aham, but I am not; avasthitah, contained; tesu, in them, in the created things. Since unlike gross objects I am not in contact with anything, therefore I am certainly the inmost core even of space.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अतः वे सब मुझमें स्थित हैं अर्थात् मुझ परमात्मासे ही आत्मवान् हो रहे हैं; इसलिये मुझमें स्थित कहे जाते हैं। उन भूतोंका वास्तविक स्वरूप मैं ही हूँ इसलिये अज्ञानियोंको ऐसी प्रतीति होती है कि मैं उनमें स्थित हूँ; अतः कहता हूँ कि मैं उन भूतोंमें स्थित नहीं हूँ। क्योंकि साकार वस्तुओंकी भाँति मुझमें संसर्गदोष नहीं है।
+अतः वे सब मुझमें स्थित हैं अर्थात् मुझ परमात्मासे ही आत्मवान् हो रहे हैं; इसलिये मुझमें स्थित कहे जाते हैं। उन भूतोंका वास्तविक स्वरूप मैं ही हूँ इसलिये अज्ञानियोंको ऐसी प्रतीति होती है कि मैं उनमें स्थित हूँ; अतः कहता हूँ कि मैं उन भूतोंमें स्थित नहीं हूँ। क्योंकि साकार वस्तुओंकी भाँति मुझमें संसर्गदोष नहीं है। इसलिये मैं बिना संसर्गके सूक्ष्मभावसे आकाशके भी अन्तर्व्यापी हूँ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तथापि भगवतो भूतानां चाधाराधेयत्वेन भेदः स्यादित्याशङ्क्याह -- **नहीति।** निरात्मकस्य व्यवहारानर्हत्वे फलितमाह -- **अत इति।** ईश्वरस्य भूतात्मत्वे तेषु स्थितिः स्यादित्याशङ्क्याह -- **तेषामिति।** तस्य तेषु स्थित्यभावं व्यवस्थापयति -- **मूर्तवदिति।**
+निरात्मकस्य व्यवहारानर्हत्वे फलितमाह -- **अत इति।** ईश्वरस्य भूतात्मत्वे तेषु स्थितिः स्यादित्याशङ्क्याह -- **तेषामिति।** तस्य तेषु स्थित्यभावं व्यवस्थापयति -- **मूर्तवदिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आत्मावऩ्ऱि ऎन्द ऒरु पिराणिक्कुम् वियवगारम् इरुप्पदाग कल्बिक्कमुडियादु। आगैयाल् ऎल्लाम् ऎऩ्ऩिलेये निलैबॆऱ्ऱि रुक्किऩ्ऱऩ। आगैयाल् (मत्स्ताऩि) ऎऩप्पट्टदु। परमात्मावागिय ऎऩ्ऩाल् ऎल्लाप्पिराणिगळुम् आत्मत्तुवत्तुडऩ् इरुक्किऩ्ऱऩ। आगैयाल् ऎऩ्ऩिडत्तिल् निलैबॆऱ्ऱिरुक्किऩ्ऱऩ कूऱप्पडुगिऱदु।
+
+अन्द पिराणिगळुक्कु नाऩे आत्मावाग इरुप्पदाल् मूडबुत्ति उळ्ळवर्गळुक्कु नाऩ् अवैगळिल् इरुक्किऱेऩ् ऎऩ्ऱु तोऩ्ऱुगिऱदु। आगैयाल् नाऩ् कूऱुगिऱेऩ् अन्द पिराणिगळिडत्तिल् नाऩ् उरुवम् उळ्ळवै पोल् सेर्क्कै पावत्तिल् निलैबॆऱविल्लै। एऩॆऩिल् नाऩ् आगासत्तै विड मिगवुम् सूट्चुममाग इरुप्पवऩ्। सेर्क्कै अऱ्ऱऎन्द वस्तुवुम् आदेय पावत्तिल् (ऒऩ्ऱै आदारमुडैयदाग) इरुक्कादु।
 
 </details>
 
@@ -98,13 +118,19 @@ For, a thing that has no contact with anything cannot exist like something conta
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसलिये मैं बिना संसर्गके सूक्ष्मभावसे आकाशके भी अन्तर्व्यापी हूँ। सङ्गहीन वस्तु कहीं भी आधेयभावसे स्थित नहीं होती; यह प्रसिद्ध है।
+सङ्गहीन वस्तु कहीं भी आधेयभावसे स्थित नहीं होती; यह प्रसिद्ध है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 संश्लेषाभावेऽपि किमिति नाधेयत्वमत आह -- **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् ताऩ् ऎऩक्कु ऒऩ्ऱुडऩुम् सेर्क्कै इल्लै-
 
 </details>
 

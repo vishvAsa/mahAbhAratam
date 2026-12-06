@@ -14,7 +14,7 @@ title = "55 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.55 In the verses beginning from, 'When one fully renounces…', and ending with the completion the Chapter, instruction about the characteristics of the man of steady wisdom and the disciplines (he had to pass through) is being given both for the one who has, indeed, applied himself to steadfastness in the Yoga of Knowledge after having renounced rites and duties from the very beginning \[Even while he is in the stage of celibacy.\], and for the one who has (applied himself to this after having passed) through the path of Karma-yoga. For in all the scriptures without exception, dealing, with spirituality, whatever are the characteristics of the man of realization are themselves presented as the disciplines for an aspirant, because these (characteristics) are the result of effort. And those that are the disciplines reiring effort, they become the characteristics (of the man of realization). \[There are two kinds of sannyasa vidvat (renunciation that naturally follows Realization), and vividisa, formal renunciation for undertaking the disciplines which lead to that Realization. According to A.G. the characteristics presented in this and the following verses describe not only the vidvat-sannyasin, but are also meant as disciplines for the vividisa-sannyasin.-Tr.\] O Partha, yada, when, at the time when; prajahati, one fully renounces; sarvan, all; the kaman, desires, varieties of desires; manogatan, that have entered the mind, entered into the heart .
+2.55 In the verses beginning from, 'When one fully renounces…', and ending with the completion the Chapter, instruction about the characteristics of the man of steady wisdom and the disciplines (he had to pass through) is being given both for the one who has, indeed, applied himself to steadfastness in the Yoga of Knowledge after having renounced rites and duties from the very beginning \[Even while he is in the stage of celibacy.\], and for the one who has (applied himself to this after having passed) through the path of Karma-yoga.
 
 </details>
 
@@ -26,7 +26,13 @@ title = "55 श्री भगवानुवाच"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.55॥ प्रतिवचनम् अवतारयितुं पातनिकां करोति **यो हीति।** हि शब्देन कर्म-संन्यास-कारणी-भूत-विरागता-संपत्तिः सूच्यते। आदितो ब्रह्मचर्यावस्थायाम् इति यावत्।
+॥2.55॥ प्रतिवचनम् अवतारयितुं पातनिकां करोति **यो हीति।** हि शब्देन कर्म-संन्यास-कारणी-भूत-विरागता-संपत्तिः सूच्यते। आदितो ब्रह्मचर्यावस्थायाम् इति यावत्। ज्ञानम् एव योगो ब्रह्मात्मभाव-प्रापकत्वात् तस्मिन् निष्ठा परिसमाप्तिस् तस्याम् इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे! पार्त्त ऎप्पॊऴुदु मऩिदऩ् मऩदिल् इरुक्किऩ्ऱ, इरुदयत्तिल् पुगुन्दुळ्ळ ऎल्ला कामऩैगळाऩ इच्चाबेदङ् गळैयुम् पूर्णमाग विट्टॊऴिक्किऩ्ऱाऩो
 
 </details>
 
@@ -43,7 +49,7 @@ title = "55 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-If all desires are renounced while the need for maintaining the body persists, then, in the absence of anything to bring satisfaction, there may arise the possibility of one's behaving like lunatics or drunkards. \[A lunatic is one who has lost his power of discrimination, and a drunkard is one who has that power but ignores it.\] Hence it is said: Tustah, remains satisfied; atmani eva, in the Self alone, in the very nature of the inmost Self; atmana, by the Self which is his own indifferent to external gains, and satiated with everything else on account of having attained the nector of realization of the supreme Goal; tada, then; ucyate, he is called; sthita-prajnah, a man of steady wisdom, a man of realization, one whose wisdom, arising from the discrimination between the Self and the not-Self, is stable.
+For in all the scriptures without exception, dealing, with spirituality, whatever are the characteristics of the man of realization are themselves presented as the disciplines for an aspirant, because these (characteristics) are the result of effort. And those that are the disciplines reiring effort, they become the characteristics (of the man of realization). \[There are two kinds of sannyasa vidvat (renunciation that naturally follows Realization), and vividisa, formal renunciation for undertaking the disciplines which lead to that Realization. According to A.G. the characteristics presented in this and the following verses describe not only the vidvat-sannyasin, but are also meant as disciplines for the vividisa-sannyasin.-Tr.\] O Partha, yada, when, at the time when; prajahati, one fully renounces; sarvan, all; the kaman, desires, varieties of desires; manogatan, that have entered the mind, entered into the heart . If all desires are renounced while the need for maintaining the body persists, then, in the absence of anything to bring satisfaction, there may arise the possibility of one's behaving like lunatics or drunkards. \[A lunatic is one who has lost his power of discrimination, and a drunkard is one who has that power but ignores it.\] Hence it is said: Tustah, remains satisfied; atmani eva, in the Self alone, in the very nature of the inmost Self; atmana, by the Self which is his own indifferent to external gains, and satiated with everything else on account of having attained the nector of realization of the supreme Goal; tada, then; ucyate, he is called; sthita-prajnah, a man of steady wisdom, a man of realization, one whose wisdom, arising from the discrimination between the Self and the not-Self, is stable.
 
 </details>
 
@@ -56,11 +62,19 @@ If all desires are renounced while the need for maintaining the body persists, t
 
 <details><summary>आनन्दगिरिः</summary>
 
-ज्ञानम् एव योगो ब्रह्मात्मभाव-प्रापकत्वात् तस्मिन् निष्ठा परिसमाप्तिस् तस्याम् इत्यर्थः। कर्मैव योगस् तेन कर्माण्यसंन्यस्य तन्-निष्ठायाम् एव प्रवृत्त इति शेषः। ननु तत् कथम् एकेन वाक्येनार्थ-द्वयम् उपदिश्यते द्वैयर्थो वाक्य-भेदात् न च लक्षणम् एव साधनं कृतार्थ-लक्षणस्य तत्-स्वरूपत्वेन फलत्वे साधनत्वानुपपत्तेर् इति तत्राह **सर्वत्रैवेति।** यद्यपि कृतार्थस्य ज्ञानिनो ज्ञान-लक्षणं तद् रूपेण फलत्वान्न साधनत्वमधिगच्छति तथापि जिज्ञासोस् तद् एव प्रयत्न-साध्यतया साधनं संपद्यते लक्षणं चात्र ज्ञान-सामर्थ्य-लब्धमनूद्यते न विधीयते विदुषो विधि-निषेधागोचरत्वात् तेन जिज्ञासोः साधनानुष्ठानाय लक्षणानुवादाद् एकस्मिन्नेव साधनानुष्ठाने तात्पर्यम् इत्यर्थः। उक्ते ऽर्थे भगवद्-वाक्यम् उत्थापयति **यानीति।** लक्षणानि च ज्ञानसामर्थ्यलभ्यान्य-यत्न-साध्यानीति शेषः। स्थित-प्रज्ञस्य का भाषेति प्रथमप्रश्नस्योत्तरम् आह **प्रजहातीति।** कामत्यागस्य प्रकर्षो वासना-राहित्यं कामानाम् आत्मनिष्ठत्वं कैश्चिदिष्यते तद-युक्तं तेषां मनो-निष्ठत्व-श्रुतेर् इत्य् आशय-वानाह **मनोगतान् इति।** आत्मन्येवात्मनेत्याद्य्-उत्तर-भाग-निरस्यं चोद्यम् अनुवदति  
+कर्मैव योगस् तेन कर्माण्यसंन्यस्य तन्-निष्ठायाम् एव प्रवृत्त इति शेषः। ननु तत् कथम् एकेन वाक्येनार्थ-द्वयम् उपदिश्यते द्वैयर्थो वाक्य-भेदात् न च लक्षणम् एव साधनं कृतार्थ-लक्षणस्य तत्-स्वरूपत्वेन फलत्वे साधनत्वानुपपत्तेर् इति तत्राह **सर्वत्रैवेति।** यद्यपि कृतार्थस्य ज्ञानिनो ज्ञान-लक्षणं तद् रूपेण फलत्वान्न साधनत्वमधिगच्छति तथापि जिज्ञासोस् तद् एव प्रयत्न-साध्यतया साधनं संपद्यते लक्षणं चात्र ज्ञान-सामर्थ्य-लब्धमनूद्यते न विधीयते विदुषो विधि-निषेधागोचरत्वात् तेन जिज्ञासोः साधनानुष्ठानाय लक्षणानुवादाद् एकस्मिन्नेव साधनानुष्ठाने तात्पर्यम् इत्यर्थः। उक्ते ऽर्थे भगवद्-वाक्यम् उत्थापयति **यानीति।** लक्षणानि च ज्ञानसामर्थ्यलभ्यान्य-यत्न-साध्यानीति शेषः। स्थित-प्रज्ञस्य का भाषेति प्रथमप्रश्नस्योत्तरम् आह **प्रजहातीति।** कामत्यागस्य प्रकर्षो वासना-राहित्यं कामानाम् आत्मनिष्ठत्वं कैश्चिदिष्यते तद-युक्तं तेषां मनो-निष्ठत्व-श्रुतेर् इत्य् आशय-वानाह **मनोगतान् इति।** आत्मन्येवात्मनेत्याद्य्-उत्तर-भाग-निरस्यं चोद्यम् अनुवदति  
   
 **सर्व-कामेति।** तर्हि प्रवर्तकाभावाद् विदुषः  
 सर्व-प्रवृत्तेर् उपशान्तिर् इति नेत्याह **शरीरेति।** उन्मादवानुन्मत्तो  
-विवेक-विरहित-बुद्धि-भ्रमभागी प्रकर्षेण मदम् अनुभवन् विद्यमानम् अपि विवेकं निरस्यन् भ्रान्तवद्व्यवहरन् प्रमत्त इति विभागः। उत्तरार्धम् अवतार्य व्याकरोति **उच्यत इति।** आत्मन्येवेत्य् एव कारस्यात्मनेत्य्-अत्रापि संबन्धं द्योतयति **स्वेनैवेति।** बाह्य-लाभनिरपेक्षत्वेन तुष्टिम् एव स्पष्टयति **परमार्थेति।** स्थित-प्रज्ञ-पदं विभजते **स्थितेति।** प्रज्ञा-प्रतिबन्धक-सर्व-काम-विगमावस्था तद् एति निर्दिश्यते। उक्तम् एव प्रपञ्चयति **त्यक्तेति।**
+विवेक-विरहित-बुद्धि-भ्रमभागी प्रकर्षेण मदम् अनुभवन् विद्यमानम् अपि विवेकं निरस्यन् भ्रान्तवद्व्यवहरन् प्रमत्त इति विभागः। उत्तरार्धम् अवतार्य व्याकरोति **उच्यत इति।** आत्मन्येवेत्य् एव कारस्यात्मनेत्य्-अत्रापि संबन्धं द्योतयति **स्वेनैवेति।** बाह्य-लाभनिरपेक्षत्वेन तुष्टिम् एव स्पष्टयति **परमार्थेति।** स्थित-प्रज्ञ-पदं विभजते **स्थितेति।** प्रज्ञा-प्रतिबन्धक-सर्व-काम-विगमावस्था तद् एति निर्दिश्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्लाक्कामऩैगळैयुम् तियागम् सॆय्वदाल् सन्दोषत् तिऱ्कु कारणम् इल्लामल् इरुप्पदालुम् सरीरदारणत्तिऱ्कु हेदुवाऩ पिराप्तत्तिऩ् अबावमाऩदु एऱ्पडाददालुम् उऩ्मत्त पिरमत्तऩुडैय (पुत्ति स्वादीऩमऱ्ऱवऩुडैय) (नडवडिक्कैगळ्) सॆयल्गळ् पोल् एऱ्पडुमे ऎऩिल् इव्वाऱु कूऱप्पडुगिऱदु।
+
+प्रत्यक् आत्मस्वरूबत्तिलेये मऱ्ऱबाह्य लाबङ् गळै इच्चिक्कामल् तऩक्कुत्ताऩे सन्दुष्टऩाय् परमार्त्त तर्सऩ अम्रुदरस लाबत्तिऩाले मऱ्ऱअनात्म विषयङ्गळिल् पोदुम् ऎऩ्ऱबावऩै उडैयवऩ् स्तिदप्पिरक्ञऩ् ऎऩप्पडुगिऱाऩ्। आत्मानात्मा विवेगदत्तिऩाल् उण्डाऩ पुत्तियाऩदु स्तिरमाग ऎवऩुक्कु इरुक्किऱदो अवऩ् स्तिदप्रक्ञऩ्। अन्द स्तिदप्रक् ञऩ् ञाऩि ऎऩप्पडुगिऱाऩ्।
 
 </details>
 
@@ -85,8 +99,16 @@ The idea is that the man of steady wisdom is a monk, who has renounced the desir
 
 <details><summary>आनन्दगिरिः</summary>
 
-आत्मानं जिज्ञासमानो वैराग्य-द्वारा सर्वैषणात्यागात्मकं संन्यासम् आसाद्य श्रवणाद् यावृत्त्या तज्-ज्ञानं प्राप्य  
+उक्तम् एव प्रपञ्चयति **त्यक्तेति।** आत्मानं जिज्ञासमानो वैराग्य-द्वारा सर्वैषणात्यागात्मकं संन्यासम् आसाद्य श्रवणाद् यावृत्त्या तज्-ज्ञानं प्राप्य  
 तस्मिन्नेवासक्त्या विषय-वैमुख्येन तत्-फल-भूतां परितुष्टिं तत्रैव प्रतिलभमानः स्थित-प्रज्ञ-व्यपदेशभागित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पुत्तिरऩ्, तऩम्, लोगम् ऎऩ्ऱईषणत्तिरयङ्गळै (पऱ्ऱुदल्गळ् मूऩ्ऱैयुम्) विट्ट सन्नियासि आत्मारामऩ्, आत्मक्रीडऩ्, स्तिदप्पिरक्ञऩ् ऎऩप्पडुगिऱाऩ्।
+
+मेलुम्
 
 </details>
 

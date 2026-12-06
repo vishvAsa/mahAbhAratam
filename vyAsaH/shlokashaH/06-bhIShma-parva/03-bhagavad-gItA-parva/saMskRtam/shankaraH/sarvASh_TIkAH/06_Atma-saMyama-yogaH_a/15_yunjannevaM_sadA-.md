@@ -12,7 +12,7 @@ title = "15 युञ्जन्नेवं सदाऽऽत्मानम�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.15 Yunjan, concentrating; atmanam, the mind; evam, thus, according to the methods shown above; sada, for ever; the yogi, niyata-manasah, of controlled mind; adhi-gacchati, achieves; santim, the Peace, the indifference to worldly attachments and possessions; nirvana-paramam, which culminates in Liberation; and mat-samstham, which abides in Me. Now are bieng mentioned the rules about the yogi's food etc.:
+6.15 Yunjan, concentrating; atmanam, the mind; evam, thus, according to the methods shown above; sada, for ever; the yogi, niyata-manasah, of controlled mind; adhi-gacchati, achieves; santim, the Peace, the indifference to worldly attachments and possessions; nirvana-paramam, which culminates in Liberation; and mat-samstham, which abides in Me.
 
 </details>
 
@@ -24,7 +24,13 @@ title = "15 युञ्जन्नेवं सदाऽऽत्मानम�
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.15॥ संप्रति परम-फल-कथन-परत्वेनानन्तर-श्लोकम् आदत्ते **अथेति।** योग–स्वरूपं तद् अङ्गमासन-द्वयं तत्-कर्तृ-विशेषणमित्य् अस्यार्थस्य प्रकथनानन्तरमित्य् अथ-शब्दार्थः। आत्मानं युञ्जन्निति संबन्धः। आत्म-शब्दो मनो-विषयः। यथोक्तो विधिर् आसनादिः। उक्त-विशेषण-त्रयद्योतनार्थं सदेत्युक्तम्। योगी ध्यायी संन्यासीत्यर्थः।
+॥6.15॥ संप्रति परम-फल-कथन-परत्वेनानन्तर-श्लोकम् आदत्ते **अथेति।** योग–स्वरूपं तद् अङ्गमासन-द्वयं तत्-कर्तृ-विशेषणमित्य् अस्यार्थस्य प्रकथनानन्तरमित्य् अथ-शब्दार्थः। आत्मानं युञ्जन्निति संबन्धः। आत्म-शब्दो मनो-विषयः। यथोक्तो विधिर् आसनादिः। उक्त-विशेषण-त्रयद्योतनार्थं सदेत्युक्तम्। योगी ध्यायी संन्यासीत्यर्थः। मनः-संयम् अस्य योगं प्रत्य् असाधारणत्वं दर्शयति **नियतेति।** शान्ति-शब्दितोपरतेः सर्व-संसार-निवृत्ति-पर्यवसायित्वं मत्वा विशिनष्टि **निर्वाणेति।** यथोक्ताया मुक्तेर् ब्रह्मस्वरूपावस्थानाद् अनर्थान्तरत्वम् आह **मत्संस्थाम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऩदै इव्वाऱु ऒरुनिलैप्पडुत्ति इदुवरै कूऱप्पट्टबडि ऎप्पॊऴुदुम् मऩदै अडक्कि आत्माविऩिडत्तिल् स्तिरमाग वैत्तु मोक्षमागिय ऎऩ् स्ताऩत्तै अडैन्दु सान्दियै पॆऱुगिऱाऩ्।
 
 </details>
 
@@ -35,9 +41,21 @@ title = "15 युञ्जन्नेवं सदाऽऽत्मानम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Now are bieng mentioned the rules about the yogi's food etc.:
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-मनः-संयम् अस्य योगं प्रत्य् असाधारणत्वं दर्शयति **नियतेति।** शान्ति-शब्दितोपरतेः सर्व-संसार-निवृत्ति-पर्यवसायित्वं मत्वा विशिनष्टि **निर्वाणेति।** यथोक्ताया मुक्तेर् ब्रह्मस्वरूपावस्थानाद् अनर्थान्तरत्वम् आह **मत्संस्थाम् इति।** मद्-अधीनां मदात्मिकामित्यर्थः।
+मद्-अधीनां मदात्मिकामित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इप्पॊऴुदु योगिगळिऩ् आगारादि नियमङ्गळ् कूऱप्पोगिऱार्।
 
 </details>
 

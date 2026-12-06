@@ -9,12 +9,6 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-12.16 Anapeksah, he who has no desires with regard to covetable things like body, organs, objects, (their inter-) relationship, etc.; sucih, who is pure, endowed with external and internal purity; daksah, who is dextrous, who is able to promptly understand in the right way the duties that present themselves; udasinah, who is impartial, the monk who does not side with anybody-friends and others; gatavyathah, who is free from fear; sarva-arambha-parityagi, who has renounced every undertaking-works under-taken are arambhah; sarva-arambhah means works undertaken out of desire for results to be enjoyed here or hereafter; he who is apt to give them up (pari-tyaga) is sarva-arambha-parityahi; he who is such a madbhaktah, devotee of Mine; he is priyah, dear; me, to Me.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥12.16॥ जो शरीर; इन्द्रिय; विषय और उनके सम्बन्ध आदि स्पृहाके विषयोंमें अपेक्षारहित -- निःस्पृह है; बाहरभीतरकी शुद्धिसे सम्पन्न है; और चतुर अर्थात् अनेक कर्त्तव्योंके प्राप्त होनेपर उनमेंसे तुरंत ही यथार्थ कर्त्तव्यको निश्चित करनेमें समर्थ है।
@@ -23,7 +17,13 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.16॥
+॥12.16॥ निरपेक्षत्वादिकम् अपि ज्ञानिनो विशेषणमित्याह -- **अनपेक्ष इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेहम्, इन्दिरियम्, विषयम् मेलुम् सम्बन्दम् मुदलिय अवा उळ्ळ विषयङ्गळिल् अवा अऱ्ऱिरुप्पवर्। वॆळियिलुम्, उळ्ळे युम् सुत्तमाग इरुप्पवर्। सॆय्यवेण्डिय अनेग कारियङ्गळिल् अदिल् ऎदु यदार्त्तमाग सॆय्यवेण्डुमो अदै निच्चयम् सॆय्व तिल् सामर्त्तियम्। (तक्ष:)
 
 </details>
 
@@ -41,6 +41,12 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+12.16 Anapeksah, he who has no desires with regard to covetable things like body, organs, objects, (their inter-) relationship, etc.; sucih, who is pure, endowed with external and internal purity; daksah, who is dextrous, who is able to promptly understand in the right way the duties that present themselves; udasinah, who is impartial, the monk who does not side with anybody-friends and others; gatavyathah, who is free from fear; sarva-arambha-parityagi, who has renounced every undertaking-works under-taken are arambhah; sarva-arambhah means works undertaken out of desire for results to be enjoyed here or hereafter; he who is apt to give them up (pari-tyaga) is sarva-arambha-parityahi; he who is such a madbhaktah, devotee of Mine; he is priyah, dear; me, to Me.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 तथा जो उदासीन अर्थात् किसी मित्र आदिका पक्षपात न करनेवाला संन्यासी है और गतव्यथ यानी निर्भय है। तथा जो समस्त आरम्भोंका त्याग करनेवाला है -- जो आरम्भ किये जायँ उनका नाम आरम्भ है; इसके अनुसार इस लोक और परलोकके फलभोगके लिये किये जानेवाले समस्त कामनाहेतुक कर्मोंका नाम सर्वारम्भ है; उन्हें त्यागनेका जिसका स्वभाव है ऐसा जो मेरा भक्त है वह मेरा प्यारा है।
@@ -49,7 +55,15 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 
 <details><summary>आनन्दगिरिः</summary>
 
-निरपेक्षत्वादिकम् अपि ज्ञानिनो विशेषणमित्याह -- **अनपेक्ष इति।** आदि-पदम् अपेक्षणीय-सर्व-संग्रहार्थं; प्रतिपत्तव्येषु प्रतिपत्तुं कर्तव्येषु कर्तुं चेत्य्-अर्थः। परैस्ताडितस्यापि गता व्यथा भयम् अस्येति व्युत्पत्तिमाश्रित्याह -- **गतेति।**
+आदि-पदम् अपेक्षणीय-सर्व-संग्रहार्थं; प्रतिपत्तव्येषु प्रतिपत्तुं कर्तव्येषु कर्तुं चेत्य्-अर्थः। परैस्ताडितस्यापि गता व्यथा भयम् अस्येति व्युत्पत्तिमाश्रित्याह -- **गतेति।** न च क्षमीत्य्-अनेन पौनरुक्त्यं प्रत्युत्पन्नायाम् अपि व्यथायामपकर्तृष्व् अनप-कर्तृत्वं क्षमित्वमित्य् अभ्युपगमात्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उदासीऩ: ऎऩ्ऱाल् सिनेगिदऩ् मुदलियवर्गळिडत्तु पक्षबादम् इल्लाद सन्नियासि। कदव्यद: ऎऩ्ऱाल् पयम् अऱ्ऱवऩ्।
+
+इगलोग, परलोग पोगम् वेण्डुबवर्गळ् कामऩैगळै अडैवदऱ्कु कारणमागिय कर्मङ्गळै आरम्बिक्कामल् इरुप्पदे (सर्वारम्ब परित्यागि) इव्वाऱुळ्ळवऩ् ऎवऩो अन्द पक्तऩ् ऎऩक्कु पिरियमाऩवऩ्।
 
 </details>
 
@@ -66,9 +80,9 @@ Further,
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-न च क्षमीत्य्-अनेन पौनरुक्त्यं प्रत्युत्पन्नायाम् अपि व्यथायामपकर्तृष्व् अनप-कर्तृत्वं क्षमित्वमित्य् अभ्युपगमात्।
+मेलुम्
 
 </details>
 

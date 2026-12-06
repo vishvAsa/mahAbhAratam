@@ -16,13 +16,19 @@ title = "02 राजविद्या राजगुह्यम्"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥9.2॥ वह ज्ञान --, अतिशय प्रकाशयुक्त होनेके कारण समस्त विद्याओंका राजा है।
+॥9.2॥ वह ज्ञान --, अतिशय प्रकाशयुक्त होनेके कारण समस्त विद्याओंका राजा है। ब्रह्मविद्या सब विद्याओंमें अतिशय देदीप्यमान है यह प्रसिद्ध ही है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.2॥ तदाभिमुख्यसिद्धये तज्ज्ञानं स्तौति -- **तच्चेति।** ब्रह्मविद्या विद्यानां राजा श्रेष्ठेत्यत्र हेतुमाह -- **दीप्तीति।** कुतो ब्रह्मविद्याया विद्यान्तरेभ्यो दीप्त्यतिशयवत्त्वं तदाह -- **दीप्यते हीति।** दृश्यते हि विद्वदन्तरेभ्यो लोके पूजातिरेको ब्रह्मविदामिति भावः।
+॥9.2॥ तदाभिमुख्यसिद्धये तज्ज्ञानं स्तौति -- **तच्चेति।** ब्रह्मविद्या विद्यानां राजा श्रेष्ठेत्यत्र हेतुमाह -- **दीप्तीति।** कुतो ब्रह्मविद्याया विद्यान्तरेभ्यो दीप्त्यतिशयवत्त्वं तदाह -- **दीप्यते हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मिगुन्द पिरगासत्तै उडैयदाल् ऎल्ला वित्तैगळुक्कुम् राजा। इन्द पिरह्म वित्या ऎल्ला वित्यैगळैक् काट्टिलुम् मिगुन्द पिरगासम् उडैयदाय् इरुक्किऱदु।
 
 </details>
 
@@ -36,13 +42,25 @@ title = "02 राजविद्या राजगुह्यम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Indeed, this knowledge of Brahman shines most brilliantly among all kiinds of learning \[The word raja means a king, or figuratively, the greatest; or, derived from the root raj, to shine, it may mean shining.-Tr.\] So also, idam, this; is raja-guhyam, the Sovereign Profundity, the kind among profundities; uttamam, the best; pavitram, sanctifier. This knowledge of Brahman, which sanctifies all things that purify, is the greatest. Shine it reduces to ashes in a moment (the results of) all actions-righteous, unrighteous and others-together with their roots, accumulated over many thousands of births, therefore, what to speak of its sanctifying power!
+Indeed, this knowledge of Brahman shines most brilliantly among all kiinds of learning \[The word raja means a king, or figuratively, the greatest; or, derived from the root raj, to shine, it may mean shining.-Tr.\] So also, idam, this; is raja-guhyam, the Sovereign Profundity, the kind among profundities; uttamam, the best; pavitram, sanctifier. This knowledge of Brahman, which sanctifies all things that purify, is the greatest.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ब्रह्मविद्या सब विद्याओंमें अतिशय देदीप्यमान है यह प्रसिद्ध ही है। तथा ( यह ज्ञान ) समस्त गुप्त रखनेयोग्य भावोंका भी राजा है।
+तथा ( यह ज्ञान ) समस्त गुप्त रखनेयोग्य भावोंका भी राजा है। एवं यह बड़ा पवित्र और उत्तम भी है; अर्थात् सम्पूर्ण पवित्र करनेवालोंको पवित्र करनेवाला यह ब्रह्मज्ञान सबसे उत्कृष्ट है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+दृश्यते हि विद्वदन्तरेभ्यो लोके पूजातिरेको ब्रह्मविदामिति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेरहस्यमाऩवैगळुक्कॆल्लाम् राजा। मेलुम् इदु पवित्तिरमाऩदु, ऎल्लावऱ्ऱिलुम् उत्तममाऩदु, ऎल्ला सुत्ति सॆय्ब वैगळुळ् इन्द पिरह्म वित्या मिगवुम् मेलाऩदु। आयिरक्कणक् काऩ अनेग जऩ्मङ्गळिल् सेर्त्त पुण्य पाब मुदलिय कर्मङ्गळै मूलत्तुडऩ् (कारणत्तुडऩ्) क्षणमात्तिरत्तिल् साम्बलाक्कुगिऱदु ऎऩ्ऱाल् अदऩ् पवित्तिरत्तऩ्मैयै पऱ्ऱि ऎऩ्ऩ कूऱुवदु?
 
 </details>
 
@@ -56,13 +74,13 @@ Indeed, this knowledge of Brahman shines most brilliantly among all kiinds of le
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Besides, it is pratyaksavagamam, directly realizable, directly perceivable like happiness etc. Even though possessed of many alities, a thing may be noticed to be contrary to righteousness. The knowledge of the Self is not opposed to righteousness, in that way, but it is dharmyam, righteous, not divorced from righteousness. Eeve so, it may be difficult to practice.
+Shine it reduces to ashes in a moment (the results of) all actions-righteous, unrighteous and others-together with their roots, accumulated over many thousands of births, therefore, what to speak of its sanctifying power!
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-एवं यह बड़ा पवित्र और उत्तम भी है; अर्थात् सम्पूर्ण पवित्र करनेवालोंको पवित्र करनेवाला यह ब्रह्मज्ञान सबसे उत्कृष्ट है। जो अनेक सहस्र जन्मोंमें इकट्ठे हुए पुण्य पापादि कर्मोंको क्षणमात्रमें मूलसहित भस्म कर देता है उसकी पवित्रताका क्या कहना है साथ ही यह ज्ञान प्रत्यक्ष अनुभवमें आनेवाला है; अर्थात् सुख आदिकी भाँति जिसका प्रत्यक्ष अनुभव हो सके; ऐसा है।
+जो अनेक सहस्र जन्मोंमें इकट्ठे हुए पुण्य पापादि कर्मोंको क्षणमात्रमें मूलसहित भस्म कर देता है उसकी पवित्रताका क्या कहना है साथ ही यह ज्ञान प्रत्यक्ष अनुभवमें आनेवाला है; अर्थात् सुख आदिकी भाँति जिसका प्रत्यक्ष अनुभव हो सके; ऐसा है।
 
 </details>
 
@@ -82,19 +100,27 @@ Besides, it is pratyaksavagamam, directly realizable, directly perceivable like 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence the Lord says it is susukham, very easy; kartum to practise, like the knowledge of the distinction among jewels. It is seen (in the world) that, actions which reire little effort and are accomplished easily yield meagre results, whereas those that are difficult to accomplish yield great results.
+Besides, it is pratyaksavagamam, directly realizable, directly perceivable like happiness etc. Even though possessed of many alities, a thing may be noticed to be contrary to righteousness. The knowledge of the Self is not opposed to righteousness, in that way, but it is dharmyam, righteous, not divorced from righteousness. Eeve so, it may be difficult to practice.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अनेक गुणोंसे युक्त वस्तुका भी धर्मसे विरोध देखा जाता है; परंतु आत्मज्ञान उनकी तरह धर्मविरोधी नहीं है बल्कि धर्म्य -- धर्ममय है अर्थात् धर्मसे युक्त है। ऐसा पदार्थ भी दुःसम्पाद्य ( प्राप्त करनेमें बड़ा कठिन ) हो सकता है।
+अनेक गुणोंसे युक्त वस्तुका भी धर्मसे विरोध देखा जाता है; परंतु आत्मज्ञान उनकी तरह धर्मविरोधी नहीं है बल्कि धर्म्य -- धर्ममय है अर्थात् धर्मसे युक्त है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 न शास्त्रैकगम्यमिदं ज्ञानं किंतु प्रत्यक्षप्रमेयमित्याह -- **किञ्चेति।** प्रत्यक्षमवगमो मानमस्मिन्निति तथा; यद्वावगम्यत इत्यवगमः फलं प्रत्यक्षोऽवगमोऽस्येति दृष्टफलत्वं ज्ञानस्योच्यते। धर्म्यमित्येतद्व्याकरोति -- **अनपेतमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् पिरत्यक्षमाय् अऩुबविक्कप्पडुगिऱदु। सुगादिगळैप् पिरत्यक्षमाय् अऱिवदु पोल् पिरह्म्म वित्यैयुम् (पिरह्म ञाऩमुम्) पिरत्यक्षमाय् अऱियप्पडुगिऱदु।
+
+अनेग कुणङ्गळुडऩ् कूडिय वस्तुविऱ्कु तर्मत्तिल् विरोदम् काणप्पडुगिऱदु। आऩाल् आत्मक्ञाऩम् अव्वाऱु तर्मत्तिऱ्कु विरोदि अल्ल। आऩाल् तर्ममागवे इरुक्किऱदु।
 
 </details>
 
@@ -109,19 +135,27 @@ Hence the Lord says it is susukham, very easy; kartum to practise, like the know
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thus the contingency arises that this (knowledge of Brahman), however. which is easily attained, perishes when its result gets exhausted. Therefore the Lord says it is avyayam, imperishable.
+Hence the Lord says it is susukham, very easy; kartum to practise, like the knowledge of the distinction among jewels. It is seen (in the world) that, actions which reire little effort and are accomplished easily yield meagre results, whereas those that are difficult to accomplish yield great results. Thus the contingency arises that this (knowledge of Brahman), however. which is easily attained, perishes when its result gets exhausted.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसलिये कहते हैं कि वह ज्ञान रत्नोंके विवेकविज्ञानकी भाँति समझनेमें बड़ा सुगम है। परंतु संसारमें अल्प परिश्रमसे सुखपूर्वक सम्पन्न होनेवाले कर्मोंका अल्प फल और कठिनतासे सम्पन्न होनेवाले कर्मोंका महान् फल देखा गया है; अतः यह ज्ञान भी सुगमतासे सम्पन्न होनेवाला होनेके कारण अपने फलका क्षय होनेपर क्षीण हो जायगा; ऐसी शङ्का प्राप्त होनेपर कहते हैं -- यह ज्ञान अव्यय है अर्थात् कर्मोंकी भाँति फलनाशके द्वारा इसका नाश नहीं होता।
+ऐसा पदार्थ भी दुःसम्पाद्य ( प्राप्त करनेमें बड़ा कठिन ) हो सकता है। इसलिये कहते हैं कि वह ज्ञान रत्नोंके विवेकविज्ञानकी भाँति समझनेमें बड़ा सुगम है। परंतु संसारमें अल्प परिश्रमसे सुखपूर्वक सम्पन्न होनेवाले कर्मोंका अल्प फल और कठिनतासे सम्पन्न होनेवाले कर्मोंका महान् फल देखा गया है; अतः यह ज्ञान भी सुगमतासे सम्पन्न होनेवाला होनेके कारण अपने फलका क्षय होनेपर क्षीण हो जायगा; ऐसी शङ्का प्राप्त होनेपर कहते हैं -- यह ज्ञान अव्यय है अर्थात् कर्मोंकी भाँति फलनाशके द्वारा इसका नाश नहीं होता।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-धर्मस्येव तस्य क्लेशसाध्यत्वमाशङ्क्याह -- **एवमपीति।** तत्र रत्नविषयं विवेकज्ञानं संप्रयोगादुपदेशापेक्षादनायासेन दृष्टं तथेदं ब्रह्मज्ञानमित्याह -- **तथेति।** अव्ययमिति विशेषणमाशङ्कापूर्वकं विवृणोति -- **तत्रेत्यादिना।** व्यवहारभूमिः सप्तम्यर्थः। ज्ञानस्याक्षयफलत्वे फलितमाह -- **अत इति।**
+धर्मस्येव तस्य क्लेशसाध्यत्वमाशङ्क्याह -- **एवमपीति।** तत्र रत्नविषयं विवेकज्ञानं संप्रयोगादुपदेशापेक्षादनायासेन दृष्टं तथेदं ब्रह्मज्ञानमित्याह -- **तथेति।** अव्ययमिति विशेषणमाशङ्कापूर्वकं विवृणोति -- **तत्रेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु इरुन्दालुम् अदै अडैवदु मिगक्कडिऩम्। आगै याल् कूऱुगिऱार्, ऎव्वाऱु रत्तिऩङ्गळै पिरित्तु अऱिगिऱोमो अव्वाऱु विवेग ञाऩत्ताल् ऎळिदाय् अऱियमुडियुम्।
+
+अङ्गु कुऱैन्द पिरयासै उळ्ळ सुगत्तैत् तरक्कूडिय कर्मङ्गळुक्कु सिऱिदुबलऩुम्, मिक्कप् पिरयासै उडैयवर्गळुक्कु मिगुन्द पलमुम् काणप्पडुगिऱदु ऎऩ्बदाल् इदुवुम् (आत्मक्ञाऩ मुम्) सुगत्तैत् तरक्कूडियदाल् पलत्तिऱ्कु अऴिवु एऱ्पडुम् ऎऩ्ऱु आगिविडुम् आगैयाल् कूऱुगिऱार्-
 
 </details>
 
@@ -136,13 +170,27 @@ Thus the contingency arises that this (knowledge of Brahman), however. which is 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-From the point of view of its result, it is not perishable like (the results of) actions. Hence the knowledge of the Self should be highly regarded.
+Therefore the Lord says it is avyayam, imperishable. From the point of view of its result, it is not perishable like (the results of) actions. Hence the knowledge of the Self should be highly regarded.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 अतः यह आत्मज्ञान श्रद्धा करने योग्य है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+व्यवहारभूमिः सप्तम्यर्थः। ज्ञानस्याक्षयफलत्वे फलितमाह -- **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द आत्मञाऩत्तिऩ् पलऩाऩदु अव्ययम्। कर्मबलऩ् पोल् विययम् (नासम्) अडैयाददिऩाल् अव्विययम्। आगैयाल् आत्मक्ञाऩत्तै सिरत्तैयुडऩ् नाडवेण्डुम्।
+
+मेलुम् ऎवर्गळ्
 
 </details>
 

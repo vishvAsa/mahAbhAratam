@@ -12,19 +12,25 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.1 Anasritah, without depending on;-on what;-on that which is karma-phalam, the result of action- i.e. without craving for the result of action-. He who craves for the results of actions becomes dependent on the results of actions. But this person is the opposite of such a one.
+6.1 Anasritah, without depending on;-on what;-on that which is karma-phalam, the result of action- i.e. without craving for the result of action-. He who craves for the results of actions becomes dependent on the results of actions.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.1॥
+॥6.1॥ इसी भावसे वह संन्यासी और योगी है इस प्रकार उसकी स्तुति की जाती है भगवान् श्रीकृष्ण बोले जिसने आश्रय नहीं लिया हो वह अनाश्रित है किसका कर्मफलका अर्थात् जो कर्मोंके फलका आश्रय न लेनेवाला कर्मफलकी तृष्णासे रहित है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥6.1॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आच्रयिक्कादवऩ् - (अनाच्रिद:) - ऎदऩै? - कर्मत्तिऩ् पयऩै- कर्मङ्गळिऩ् पयऩ् ऎदुवो, अदऩै आच्रयिक्कादवऩ् अदावदु - कर्मबलत्तिल् आसैयऱ्ऱिरुन्दल् ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -39,19 +45,27 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence (it is said), 'wihtout depending on the result of action. Having become so, yah he who; karoti, performs accomplishes; (karma, an action;) which is his karyam, duty, the nityakarmas such as Agnihotra etc. which are opposed to the kamya-karmas-. Whoever is a man of action of this kind is distinguished from the other men of action. In order to express this idea the Lord says, sah, he ; is a sannyasi, monk, and a yogi.
+But this person is the opposite of such a one. Hence (it is said), 'wihtout depending on the result of action. Having become so, yah he who; karoti, performs accomplishes; (karma, an action;) which is his karyam, duty, the nityakarmas such as Agnihotra etc. which are opposed to the kamya-karmas-. Whoever is a man of action of this kind is distinguished from the other men of action. In order to express this idea the Lord says, sah, he ; is a sannyasi, monk, and a yogi. Sanyyasa, means renunciation. he who is possessed of this is a sannyasi, a monk.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसी भावसे वह संन्यासी और योगी है इस प्रकार उसकी स्तुति की जाती है भगवान् श्रीकृष्ण बोले जिसने आश्रय नहीं लिया हो वह अनाश्रित है किसका कर्मफलका अर्थात् जो कर्मोंके फलका आश्रय न लेनेवाला कर्मफलकी तृष्णासे रहित है। क्योंकि जो कर्मफलकी तृष्णावाला होता है वही कर्मफलका आश्रय लेता है यह उससे विपरीत है इसलिये कर्मफलका आश्रय न लेनेवाला है। ऐसा ( कर्मफलके आश्रयसे रहित ) होकर जो पुरुष कर्तव्यकर्मोंको अर्थात् काम्यकर्मोंसे विपरीत नित्य अग्निहोत्रादि कर्मोंको पूरा करता है ऐसा जो कोई कर्मी है वह दूसरे कर्मियोंकी अपेक्षा श्रेष्ठ है इसी अभिप्रायसे यह कहा है कि वह संन्यासी भी है और योगी भी है। संन्यास नाम त्यागका है वह जिसमें हो वही संन्यासी है और चित्तके समाधानका नाम योग है वह जिसमें हो वही योगी है अतः वह कर्मयोगी भी इन गुणोंसे सम्पन्न माना जाना चाहिये।
+क्योंकि जो कर्मफलकी तृष्णावाला होता है वही कर्मफलका आश्रय लेता है यह उससे विपरीत है इसलिये कर्मफलका आश्रय न लेनेवाला है। ऐसा ( कर्मफलके आश्रयसे रहित ) होकर जो पुरुष कर्तव्यकर्मोंको अर्थात् काम्यकर्मोंसे विपरीत नित्य अग्निहोत्रादि कर्मोंको पूरा करता है ऐसा जो कोई कर्मी है वह दूसरे कर्मियोंकी अपेक्षा श्रेष्ठ है इसी अभिप्रायसे यह कहा है कि वह संन्यासी भी है और योगी भी है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ध्यान-योग-प्रस्तावानन्तरं तद् योग्यता-हेतु-कर्मणः स्तुतिं भगवानुक्तवानित्याह **श्री-भगवान् इति।** पूर्वोत्तराध्याययोः सङ्गतिमभिदधानो वृत्तमनूद्याध्यायान्तरम् अवतारयति **अतीतेति।** सम्यग्-दर्शन-प्रकरणे ध्यान-योगस्य प्रसङ्गाभावं व्युदस्यति **सम्यग् इति।** संग्रह-विवरणयोर् अतीतानन्तराध्याययोर् युक्तं हेतु-हेतुमत्त्वम् इति भावः। अध्याय-संबन्धमभिधायानाश्रितः कर्म-फलमित्यादि-श्लोक-द्वयस्य तात्पर्यम् आह **तत्रेति।** कर्मयोगस्य संन्यास-हेतोर् मर्यादां दर्शयितुं साङ्गं च योगं विचारयितुमध्याये प्रवृत्ते सतीति सप्तम्य्-अर्थः। संन्यासिना कर्तव्यं कर्मेत्येवं प्रतिभासं व्युदस्यति **गृहस्थेनेति।** कर्तव्यत्वं स्तुति-योग्यत्वम् अतः-शब्दार्थः। समुच्चय-वादी सीमाकरणमाक्षिपति **नन्व् इति।** यावज्जीव-श्रुति-वशाद् ध्यानारोहण-सामर्थ्ये सत्य् अपि कर्मानुष्ठानस्य दुर्वारत्वाद् इति हेतुम् आह **यावतेति।** भार्यावियोगादि-प्रतिबन्धाद्यावज्जीव-श्रुति-चोदित-कर्माननुष्ठानवद् वैराग्य-प्रतिबन्धाद् अपि तद् अननुष्ठान-संभवाद् भगवतो विशेष-वचनाच् च न यावज्-जीवं कर्मानुष्ठान-प्रसक्तिर् इति परिहरति **नारुरुक्षोर् इति।** उक्तम् एवार्थं व्यतिरेक-द्वारेण विवृणोति **आरुरुक्षोर् इत्यादिना।** आरोढुमिच्छतीत्यारुरुक्षुर् इत्यत्रारोहणेच्छा-विशेषणम् आरोहणं कृत-वानित्या-रूढ इत्य्-अत्र पुनर्-इच्छा-विषय-भूतम् आरोहणं विशेषणम् एवं शम-कर्म-विषययोर् भेदेन विशेषणं मर्याद् आकरणानङ्गीकरणे विरुद्धमापद्येत तयोर् एवं विभाग-करणं च भागवतसीमानङ्गीकारे न युज्येतेत्यर्थः। विशेषण-विभाग-कारणयोर् अन्यथोपपत्तिमाशङ्कते **तत्रेति।** व्यवहार-भूमिः सप्तम्य्-अर्थः। षष्ठी निर्धारणे। भवत्व-धिकारिणां त्रैविध्यं तथापि प्रकृते विशेषणादौ किमायातमित्याशङ्क्य तृतीयापेक्षया तद् उपपत्तिर् इत्याह **तानपेक्ष्येति।** आरुरुक्षोरारूढस्य च भेदे तस्यैवेति प्रकृत-परामर्शानुपपत्तिर् इति दूषयति **न तस्येति।** यद्यनारुरुक्षुं पुरुषम् अपेक्ष्यारुरुक्षोर् इति विशेषणं तस्य च कर्मारोहण-कारणम् अनारूढं च पुरुषम् अपेक्ष्या-रूढस्येति विशेषणं तस्य च शमः संन्यासो योग-फल-प्राप्तौ कारणम् इति विशेषण-विभाग-करणयोरुपपत्तिस्तद्-आरुरुक्षोरारूढस्य च भिन्नत्वात् प्रकृत-परामर्शिनस्तच्छब्दस्यानुपपत्तेर् न युक्तम् इत्थं विशेषणाद्य्-उपपादनम् इत्यर्थः। किञ्च-योगम् आरुरुक्षोस्तदारोहणे कारणं कर्मेत्युक्त्वा पुनर्योगारूढस्येति योग-शब्द-प्रयोगाद्यो योगं पूर्वम् आरुरुक्षुर् आसीत्तस्यैवापेक्षितं योगम् आरूढस्य तत्-फल-प्राप्तौ कर्म-संन्यासः शम-शब्द-वाच्यो हेतुत्वेन कर्तव्य इति वचनाद् आरुरुक्षोरारूढस्य चाभिन्नत्व-प्रत्यभिज्ञानान्न तयोर् भिन्नत्वं शङ्कितुं शक्यमित्याह **पुनर् इति।** यत्तु यावज्जीव-श्रुतिविरोधाद्योगारोहणसीमाकरणं कर्मणो ऽनुचितम् इति तत्राह **अत इति।** पूर्वोक्त-रीत्या कर्म तत्-त्यागयोर् विभागोपपत्तौ श्रुतेर् अन्य-विषयत्वाद् योगम् आरूढस्य मुमुक्षोर् जिज्ञासमानस्य नित्य-नैमित्तिककर्मस्वपि परित्याग-सिद्धिर् इत्यर्थः। इतश् च यावज्-जीवं कर्म कर्तव्यं न भवतीत्याह **योगेति।** संन्यासिनो योग-भ्रष्टस्य विनाश-शङ्कावचनान्न यावज्-जीवं कर्म कर्तव्यं प्रतिभातीत्यर्थः। ननु योग-भ्रष्ट-शब्देन गृहस्थस्यैवाभिधानात्तस्यैवास्मिन्नध्याये योग-विधानाद्योगारोहणयोग्यत्वे सत्य् अपि यावज्-जीवं कर्म कर्तव्यम् इति नेत्याह **गृहस्थस्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् कर्मबलत्तिल् इच्चैगळ् उळ्ळवऩो अवऩ् कर्मबलत्तै आसिरयित्तवऩ्। पलत्तिल् इच्चै अऱ्ऱवऩ् अनाच्रिद कर्मबलत्तै उडैयवऩ् (पलऩै आच्रयिक्कादवऩ्)
+
+इव्वाऱु उळ्ळवऩ् अक्ऩिहोत्तिरादि नित्तिय कर्माक्कळै कामऩै इल्लामल् सॆय्गिऩ्ऱइप्पडिप्पट्ट कर्मि मऱ्ऱगाम्य कर्मिगळैक् काट्टिलुम् विसेषमाऩवऩ् (मेलाऩवऩ्) ऎऩ्ऱु काण्बिप्पदऱ्काग अवऩै सन्नियासि, योगी ऎऩ्ऱु कूऱिऩार्।
 
 </details>
 
@@ -65,13 +79,13 @@ Hence (it is said), 'wihtout depending on the result of action. Having become so
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Sanyyasa, means renunciation. he who is possessed of this is a sannyasi, a monk. And he is also a yogi. Yoga means concentration of mind. He who has that is a yogi.
+And he is also a yogi. Yoga means concentration of mind. He who has that is a yogi. It is to be understood that this man is possessed of these alities. It is not to be understood that, only that person who does not keep a fire (niragnih) and who is actionless (akriyah) is a monk and a yogi.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-केवल अग्निरहित और क्रियारहित पुरुष ही संन्यासी और योगी है ऐसा नहीं मानना चाहिये।
+संन्यास नाम त्यागका है वह जिसमें हो वही संन्यासी है और चित्तके समाधानका नाम योग है वह जिसमें हो वही योगी है अतः वह कर्मयोगी भी इन गुणोंसे सम्पन्न माना जाना चाहिये। केवल अग्निरहित और क्रियारहित पुरुष ही संन्यासी और योगी है ऐसा नहीं मानना चाहिये।
 
 </details>
 
@@ -81,6 +95,14 @@ Sanyyasa, means renunciation. he who is possessed of this is a sannyasi, a monk.
   
 काम्य-प्रतिषिद्धयोर् अकरणात् कृतयोश् च नित्य-नैमित्तिकयोर् अफलत्वात् कथं तदीयस्य कर्मणो नियमेन फलारम्भकत्वं तत्राह **नित्यस्य चेति।** चकारेण नैमित्तिकं कर्मानुकृष्यते। वेद-प्रमाणकत्वेऽपि नित्य-नैमित्तिकयोर् अफलत्वे दोषम् आह **अन्यथेति।** कर्मणो ऽनुष्ठितस्य फलारम्भकत्व–ध्रौव्याद् गृहस्थो योग-भ्रष्टो ऽपि कर्मगतिं गच्छतीति न तस्य नाशा-शङ्केति शेषः। इतो ऽपि गृहस्थो योग-भ्रष्ट-शब्द-वाच्यो न भवतीत्याह **न चेति।** ज्ञानं कर्म चेत्य् उभयं ततो विभ्रष्टो ऽयं नश्यतीति वचनं गृहस्थे कर्मणि सति नार्थवद्भवितुम् अलं तस्य कर्मनिष्ठस्य कर्मणो विभ्रंशे हेत्व्-अभावात्  
 तत्-फलस्यावश्यकत्वादित्यर्थः। कृतस्य कर्मणो मुमुक्षुणा भगवति समर्पणात् कर्तरि फलानारम्भकत्वाद् अस्ति विभ्रंश-कारणम् इति शङ्कते **कर्मेति।** राजाराधन-बुद्ध्या धन-धान्यादि-समर्पणस्याधिक-फल-हेतुत्वोपलम्भाद् ईश्वरे समर्पणं न भ्रंशकारणम् इति दूषयति **नेत्यादिना।** अधिक-फल-हेतुत्वे ऽपि मोक्ष-हेतुत्वम् इष्यताम् इति शङ्कते **मोक्षायेति।** तद् एव चोद्यं विवृणोति **स्व-कर्मणाम् इति।** सहकारि-सामर्थ्यात् तस्य फलान्तरं प्रत्य् उपायत्वासिद्धिर् इति हेतुं सूचयति **योगेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+परित्तियागम् ऎवऩुक्कु इरुक्किऱदो अवऩ् सन्नियासि। योगम् ऎऩ्ऱाल् सित्तसमादाऩम्। अन्द सित्त समादाऩम् ऎवऩुक्कु इरुक्किऱदो अवऩ् योगी। इव्वाऱु इन्द कुणङ्गळै उडै यवऩ् ऎऩ्ऱु अऱिन्दुगॊळ्ळवेण्डुम्।
+
+अक्ऩि अऱ्ऱवऩ्, किरियै अऱ्ऱवऩ् ऎऩ्बदिऩालेये अवऩै सन्नियासि ऎऩ्ऱुम्, योगी ऎऩ्ऱुम् करुदक्कूडादु।
 
 </details>
 
@@ -94,13 +116,25 @@ Sanyyasa, means renunciation. he who is possessed of this is a sannyasi, a monk.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It is to be understood that this man is possessed of these alities. It is not to be understood that, only that person who does not keep a fire (niragnih) and who is actionless (akriyah) is a monk and a yogi. Niragnih is one from whom the fires \[viz Garhapatya, Ahavaniya, Anvaharya-pacana, etc.\], which are the accessories of rites, have bocome dissociated. By kriya are mean austerity, charity, etc. which are performed wityout fire. Akriyah, actionless, is he who does not have even such kriyas.
+Niragnih is one from whom the fires \[viz Garhapatya, Ahavaniya, Anvaharya-pacana, etc.\], which are the accessories of rites, have bocome dissociated. By kriya are mean austerity, charity, etc. which are performed wityout fire. Akriyah, actionless, is he who does not have even such kriyas.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+कर्मोंके अङ्गभूत गार्हपत्यादि अग्नि जिससे छूट गये हैं वह निरग्नि है और बिना अग्निके होनेवाली तपदानादि क्रिया भी जो नहीं करता वह अक्रिय है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ध्यान-सहितस्य संन्यासस्य मोक्षौपयिकत्वे कुतो योग-भ्रष्टम् अधिकृत्य नाशाशङ्केत्याशङ्क्याह **योगाच् चेति।** सहकार्यभावे सामग्र्यभावात् फलानुपपत्तेर् युक्ता नाशाशङ्केत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मङ्गळुक्कु अङ्गबूदमाग उळ्ळ अक्ऩि ऎवऩुक्कु इल्लैयो अवऩ्, अक्ऩि अऱ्ऱवऩागिऱाऩ्। अवऩुक्कु अक्ऩि मुदलियवैगळ् इल्लाद तबस्, ताऩादिगिरियैगळुम् इल्लाद तिऩाल् (अक्किरिय:) किरियै अऱ्ऱवऩ् ऎऩप्पडुगिऱाऩ्।
 
 </details>
 
@@ -114,13 +148,13 @@ It is to be understood that this man is possessed of these alities. It is not to
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: Is it not only with regard to one who does not keep a fire and is acitonless that monasticsm and meditativeness are well known in the Vedas, Smrtis and scriptures dealing with meditation; Why are monasticism and meditativeness spoken of here with regard to one who keeps a fire and is a man of action-which is not accepted as a fact; Reply: This defect does not arise, because both are sought to be asserted in some secondary sense. Objection: How is that; Reply: His being monk is by virtue of his having given up hankering for the results of actions; and his being a man of meditation is from the fact of his doing actions as accesories to meditation or from his rejection of thoughts for the results of actions which cause disturbances in the mind. Thus both are used in a figurative sense.
+Objection: Is it not only with regard to one who does not keep a fire and is acitonless that monasticsm and meditativeness are well known in the Vedas, Smrtis and scriptures dealing with meditation; Why are monasticism and meditativeness spoken of here with regard to one who keeps a fire and is a man of action-which is not accepted as a fact; Reply: This defect does not arise, because both are sought to be asserted in some secondary sense.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-कर्मोंके अङ्गभूत गार्हपत्यादि अग्नि जिससे छूट गये हैं वह निरग्नि है और बिना अग्निके होनेवाली तपदानादि क्रिया भी जो नहीं करता वह अक्रिय है। पू₀ जब कि निरग्नि और अक्रिय पुरुषके लिये ही श्रुति स्मृति और योगशास्त्रोंमें संन्यासित्व और योगित्व प्रसिद्ध है तब यहाँ अग्नियुक्त और क्रियायुक्त पुरुषके लिये अप्रसिद्ध संन्यासित्व और योगित्वका प्रतिपादन कैसे किया जाता है उ₀ यह दोष नहीं है क्योंकि किसी एक गुणवृत्तिसे ( किसी एक गुणविशेषको लेकर ) संन्यासित्व और योगित्व इन दोनों भावोंको उसमें ( गृहस्थमें ) सम्पादन करना भगवान्को इष्ट है।
+पू₀ जब कि निरग्नि और अक्रिय पुरुषके लिये ही श्रुति स्मृति और योगशास्त्रोंमें संन्यासित्व और योगित्व प्रसिद्ध है तब यहाँ अग्नियुक्त और क्रियायुक्त पुरुषके लिये अप्रसिद्ध संन्यासित्व और योगित्वका प्रतिपादन कैसे किया जाता है उ₀ यह दोष नहीं है क्योंकि किसी एक गुणवृत्तिसे ( किसी एक गुणविशेषको लेकर ) संन्यासित्व और योगित्व इन दोनों भावोंको उसमें ( गृहस्थमें ) सम्पादन करना भगवान्को इष्ट है।
 
 </details>
 
@@ -128,6 +162,12 @@ Objection: Is it not only with regard to one who does not keep a fire and is aci
 
 ध्यान-सहितम् ईश्वरे कर्म-समर्पणं मोक्षायेत्यत्र प्रमाणाभावाद् गृहस्थो योग-भ्रष्ट-शब्द-वाच्यो न भवतीति दूषयति **नेति।** गृहस्थस्य योग-भ्रष्ट-शब्द-वाच्यत्वाभावे हेत्वन्तरम् आह **एकाकीति।** न खल्व् एतानि विशेषणानि गृहस्थ-समवायीनि संभवन्ति तेन तस्य ध्यान-योग-विध्यभावान्न तं प्रति योग-भ्रष्ट-शब्द-वचनम् उचितम् इत्यर्थः। एकाकित्व-वचनं गृहस्थस्यापि ध्यान-काले स्त्री-सहायत्वाभावाभिप्रायेण भविष्यतीत्याशङ्क्याग्निहोत्रादिवद्ध्यानस्य पत्नी-साध्यत्वाभावाद् अप्राप्त-प्रतिषेधान्मैवमित्याह **न चात्रेति।** विशेषणान्तर-पर्यालोचनयापि नायम् एकाकिशब्दो गृहस्थ-परो भवितुम् अर्हतीत्याह **न चेति।** किञ्चगृहस्थस्यैवैकाकित्वादि विवक्षित्वा ध्यान-योग-विधौ तं प्रत्य् उभय-भ्रष्ट-प्रश्नो नोपपद्यत इत्य् आह **उभयेति।** नहि गृहस्थं प्रत्युभयस्माज्ज्ञानात्कर्मणश् च विभ्रष्टत्वम् उपेत्य प्रष्टुं युज्यते तस्य ज्ञानाद् भ्रंशे ऽपि कर्मणस् तद् अभावाद् अनुष्ठीयमान-कर्म-भ्रंशे ऽपि प्राग् अनुष्ठित-कर्म-वशात् फल-प्रतिलम्भाद् अतो यथोक्त-प्रश्नालोचनया न गृहस्थं प्रति ध्यान-विधानोपपत्तिर् इत्यर्थः। ननु भगवता संन्यासस्य प्रतिषिद्धत्वाद् गृहस्थस्यैव योग-विधानात्तस्यैव योग-भ्रष्ट-शब्द-वाच्यत्वम् इति शङ्कते **अनाश्रित इत्य्-अनेनेति।** भगवद्-वाक्यं न प्रतिषेध-परम् इति परिहरति **न।  
 ध्यानेति।** स्तुति-परत्वम् एव स्फोरयति **न केवलम् इति।** सत्त्व-शुद्ध्यर्थमनुतिष्ठन्निति संबन्धः। वाक्यस्योभय-परत्वम् आशङ्क्य वाक्य-भेद-प्रसङ्गान्मैवमित्याह **न चेति।** इतो ऽपि भगवतः संन्यासाश्रमप्रतिषेधो ऽभिप्रेतो न भवतीत्याह **न च प्रसिद्धम् इति।** तस्य प्रसिद्धं संन्यासित्वं योगित्वं चेति संबन्धः। प्रसिद्धत्वम् एव व्याकरोति **श्रुतीति।** इतो ऽपि संन्यासाश्रमं भगवान् न प्रतिषेधतीत्याह **स्व-वचनेति।** विरोधम् एव साधयति **सर्व-कर्माणीत्यादिना।** अनाश्रित इत्यादि-वाक्यस्य यथाश्रुतार्थत्वानुपपत्तेः स्तुति-परत्वम् उपपादितमुपसंहरति **तस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱाऩाल् अक्किऩि अऱ्ऱवऩुम्, किरियै अऱ्ऱवऩुम् सन्नियासियागवुम्, योगियागवुम् इरुक्किऱाऩ् ऎऩ्बदु स्रुदि, स्म्रुदि, योगसास्तिरङ्गळिल् तॆळिवागक् कूऱप्पट्टिरुक्किऱदु। इप्पडि इरुक्कुम्बॊऴुदु अक्ऩि उडैयवऩुम्, किरियै उडै यवऩुम् सन्नियासियागवुम् योगियागवुम् इरुक्किऱाऩ् ऎऩ्ऱु अप्र सित्तमाऩदै पगवाऩ् ऎक्कारणत्तिऩ् पॊरुट्टु उबदेसिक्किऱार् ऎऩ्बदु ऎप्पडि?
 
 </details>
 
@@ -141,7 +181,7 @@ Objection: Is it not only with regard to one who does not keep a fire and is aci
 
 <details><summary>गम्भीरानन्दः</summary>
 
-On the contrary, it is not that monasticism and meditativeness are meant in the primary sense. With a veiw to pointing out this idea, the Lord says:
+Objection: How is that; Reply: His being monk is by virtue of his having given up hankering for the results of actions; and his being a man of meditation is from the fact of his doing actions as accesories to meditation or from his rejection of thoughts for the results of actions which cause disturbances in the mind. Thus both are used in a figurative sense. On the contrary, it is not that monasticism and meditativeness are meant in the primary sense. With a veiw to pointing out this idea, the Lord says:
 
 </details>
 
@@ -155,6 +195,18 @@ On the contrary, it is not that monasticism and meditativeness are meant in the 
 
 कर्म-फल-संन्यासित्वम् अत्र मुनि-शब्दार्थः। स्तुति-परं वाक्यम् अक्षर-योजनार्थमुदाहरति **अनाश्रित इति।** कर्म-फले ऽभिलाषो नास्तीत्येतावता कथं तद् अनाश्रितत्व-वाचो-युक्तिर्  
 इत्याशङ्क्य व्यतिरेक-मुखेन विशदयति **यो हीति।** कार्यमित्यादि व्याकरोति **एवं-भूतः सन्निति।** कथं कर्मिणः संन्यासित्वं योगित्वं च कर्मित्व-विरोधाद् इत्याशङ्क्याह **ईदृश इति।** स्तुतेर् अत्र विवक्षितत्वान्नानुपपत्तिश् चोदनीयेति मन्वानः सन्नाह **इत्य्-एवम् इति।** न निरग्निर् इत्य्-आदेर् अर्थम् आह **न केवलम् इति।** अग्नयो गार्हपत्याहवनीयान्वाहार्य-पचन-प्रभृतयः। नन्व् अनग्नित्वे सिद्धम् अक्रियत्वम् अग्नि-साध्यत्वात् क्रियाणां तथाच न निरग्निर् इत्य् एतावतैवापेक्षित-सिद्धेर् न चाक्रिय इत्य्-अनर्थकम् अर्थ-पुनरुक्तेर् इति तत्राह **अनग्नीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द तोषम् एऱ्पडादु। एऩॆऩिल् इन्द कौणविरुत्तियिऩाल् सन्नियासित्तुवम् योगत्तुवम् आगिय इव्विरुबावङ्गळ् किरुहस्तऩाल् सम्मदिक्कवेण्डुम् (एऱ्ऱुक्कॊळ्ळ वेण्डुम्)
+
+अदु ऎव्वाऱु?
+
+कर्मबलत्तिल् सङ्गल्बत्तै त्यागम् सॆय्दल् सन्निया सित्तुवमुम् योगत्तिऩ् अङ्गरूबमाऩ कर्मत्तै अऩुष्ट्टाऩम् सॆय्युम्बॊऴुदु सित्त विक्षेबत्तिऱ्कु कारणमाऩ कर्मबलत्तिऩ् सङ्गल्बत्तै परित्यागम् सॆय्वदाल् योगित्तुवमुम् एऱ्पडुगिऱदु। इव्वाऱु इव्विरण्डु पावङ्गळुम् कौण रूबमाग ऎडुक्कप् पट्टुळ्ळदु।
+
+आगैयाल् मुक्किय सन्नियासित्तुवमुम्, योगित्तुवमुम् अवरुक्कु विरुप्पमाऩदु अल्ल। आगैयाल् इन्द करुत्तैत् तॆरिविक्कुम् पॊरुट्टु कूऱुगिऱार्।
 
 </details>
 

@@ -12,7 +12,7 @@ title = "22 यत्तु"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.22 But tat, that knowledge; is udahrtam, said to be; tamasam, born of tamas; yat, which is; saktam, confined; ekasmin, to one; karye, from, to one body or to an external image etc., krtsnavat, as though it were all, as though it comprehended everything, thinking, 'The Self, or God, is only this much; there is nothing beyond it,'-as the naked Jainas hold that the soul conforms to and has the size of the body, or (as others hold) that God is merely a stone or wood-, remaining confined thus to one form; ahaitukam, which is irrational, bereft of logic; a-tattvarthavat, not concerned with truth-tattvartha, truth, means some-thing just as it is; that (knowledge) which has this (truth) as its object of comprehension is tattvarthavat; that without this is ; a-tattvarthavat-; and which, on account of the very fact of its being irrational, is alpam, trivial, because it is concerned with trifles or is productive of little result. This kind of knowledge is indeed found in non-discriminating creatures in whom tamas predominates.
+18.22 But tat, that knowledge; is udahrtam, said to be; tamasam, born of tamas; yat, which is; saktam, confined; ekasmin, to one; karye, from, to one body or to an external image etc., krtsnavat, as though it were all, as though it comprehended everything, thinking, 'The Self, or God, is only this much; there is nothing beyond it,'-as the naked Jainas hold that the soul conforms to and has the size of the body, or (as others hold) that God is merely a stone or wood-, remaining confined thus to one form; ahaitukam, which is irrational, bereft of logic; a-tattvarthavat, not concerned with truth-tattvartha, truth, means some-thing just as it is; that (knowledge) which has this (truth) as its object of comprehension is tattvarthavat; that without this is ; a-tattvarthavat-; and which, on account of the very fact of its being irrational, is alpam, trivial, because it is concerned with trifles or is productive of little result.
 
 </details>
 
@@ -24,7 +24,15 @@ title = "22 यत्तु"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.22॥ सक्तत्वमेव व्यनक्ति -- **एतावानिति।** एकस्मिन्कार्ये ज्ञानस्य सक्तत्वमेव दृष्टान्तेन साधयति -- **यथेत्यादिना।**
+॥18.22॥ सक्तत्वमेव व्यनक्ति -- **एतावानिति।** एकस्मिन्कार्ये ज्ञानस्य सक्तत्वमेव दृष्टान्तेन साधयति -- **यथेत्यादिना।** यन्निर्युक्तिकत्वं तदेव ज्ञानस्याभासत्वे कारणमित्याह -- **अहैतुकत्वादिति।** स्वरूपतो विषयतश्चाभासत्वं फलतो वेत्याह -- **अल्पेमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पूदविगारङ्गळ् पलवायिरुक्क ऒरे कारियमाऩ तेहत् तिलो अल्लदु वॆळियिल् विक्रहङ्गळिल् इव्वळवुदाऩ् आत्मा अल्लदु ईस्वरऩ् इदऱ्कुमेल् इल्लै ऎऩ्ऱु करुदियदिऩाल् आत्मा परम्(मेलाऩदु अल्ल ऎऩ्ऱु ऎव्वाऱु तिगम्बर जैऩर्गळ् आत्मा सरीरम् ऎन्द अळवु इरुक्किऱदो अन्द अळवु परिणामम् अडैन्द जीवऩ् ईस्वरऩ् ऎऩ्ऱुम् अल्लदु कल्, कट्टै मुदलियैवगळाल् ऎव्वळवु अळवो अव्वळवे आत्मा अल्लदु ईस्वरऩ् ऎऩ्ऱु ऒरे कारियत्तिल् पऱ्ऱु कॊळ्गिऱाऩ्।
+
+इदु युक्तिक्कुप् पॊरुन्दादु। ऎव्वाऱु उळ्ळदो अव्वाऱु अऱिवदु तत्तुवार्त्तमागुम्। अव्वाऱु अल्लाददु अदत्तुवार्त् तमागुम्। अवऩुक्कु अदु अऱियप्पडवेण्डियदु। अदु ञेयमा कुम्, अदुवे तत्तुवार्त्तमागुम्। अन्द तत्तुवार्त्तमिल्ला विडिल् अदु अदत्तुवार्त्तमागुम्। अदऱ्कु हेदु (कारणम्) इल्लाददाल् अदु अल्बमागुम्। एऩ् ऎऩिल् अदु अल्ब विषयमुम्, अल्ब पलऩुम् उडैयदु। आगैयाल् अन्द ञाऩम् तामसम् ऎऩप्पडुम्। तामस कुणमुडैय जीवर्गळागिय अविवेगिगळुक्कु इव्वाऱाऩ ञाऩम् काणप्पडुगिऱदु।
 
 </details>
 
@@ -38,13 +46,19 @@ title = "22 यत्तु"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Now is being stated the threehold division of action:
+This kind of knowledge is indeed found in non-discriminating creatures in whom tamas predominates. Now is being stated the threehold division of action:
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-यन्निर्युक्तिकत्वं तदेव ज्ञानस्याभासत्वे कारणमित्याह -- **अहैतुकत्वादिति।** स्वरूपतो विषयतश्चाभासत्वं फलतो वेत्याह -- **अल्पेमिति।** तामसं ज्ञानमुक्तलक्षणमित्यत्रानुभवं प्रमाणयति -- **तामसानां हीति।**
+तामसं ज्ञानमुक्तलक्षणमित्यत्रानुभवं प्रमाणयति -- **तामसानां हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इप्पॊऴुदु कर्मत्तिऩुडैय मूऩ्ऱुविद पेदमाऩदु कूऱप् पडुगिऱदु-
 
 </details>
 

@@ -11,21 +11,23 @@ title = "06 न तद्भासयते"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-15.6 Na suryah, niether the sun-though possessed of the power of illumining everything; so also, na sasankah, nor the moon; na pavakah, nor even fire; bhasayate, illumines; tat, That \[-this (word) refers to the remote word dhama (Abode) at the end of the verse-\], that Abode which is of the nature of light.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-॥15.6॥ वही पद फिर अन्य विशेषणोंसे बतलाया जाता है --, तत् शब्दका आगेवाले -- व्यवधानयुक्त धाम शब्दके साथ सम्बन्ध है।
+॥15.6॥ वही पद फिर अन्य विशेषणोंसे बतलाया जाता है --, तत् शब्दका आगेवाले -- व्यवधानयुक्त धाम शब्दके साथ सम्बन्ध है। उस तेजोमय धामको यानी परमपदको; सूर्य -- आदित्य सबको प्रकाशित करनेकी शक्तिवाला होनेपर भी प्रकाशित नहीं कर सकता।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥15.6॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तत् सप्तत्तिऱ्कु पिऩ् वरुम् ताम ऎऩ्ऱ सप्तम् वियवदाऩत्तु टऩ् कूडि ताम ऎऩ्ऱसप्तत्तुडऩ् कूडि सम्बन्दमागुम्।
+
+सूरियऩ् ऎल्लावऱ्ऱैयुम् विळक्कुम् (पिरगासिक्कुम्) सक्ति पडैत्तदाय् इरुन्दालुम्, तेजोस्वरूबमाऩ पदत्तै (तामत्तै) विळक्कमुडियादु(पिरगासिक्कच् चॆय्यमुडियादु) अव्वाऱे सन्दिरऩालुम्, अक्किऩियिऩालुम् मुडियादु।
 
 </details>
 
@@ -42,13 +44,13 @@ title = "06 न तद्भासयते"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That abode, the State of Visnu, gatva, reaching, attaining; yat, which; they na, do not; nivartante, return, and which the sun etc. do not illumine; tat, that; is mama, My, Visnu's; paramam, supreme; dhama, Abode, State. Objection: It has been said, 'reaching which they do not return'.
+15.6 Na suryah, niether the sun-though possessed of the power of illumining everything; so also, na sasankah, nor the moon; na pavakah, nor even fire; bhasayate, illumines; tat, That \[-this (word) refers to the remote word dhama (Abode) at the end of the verse-\], that Abode which is of the nature of light. That abode, the State of Visnu, gatva, reaching, attaining; yat, which; they na, do not; nivartante, return, and which the sun etc. do not illumine; tat, that; is mama, My, Visnu's; paramam, supreme; dhama, Abode, State.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उस तेजोमय धामको यानी परमपदको; सूर्य -- आदित्य सबको प्रकाशित करनेकी शक्तिवाला होनेपर भी प्रकाशित नहीं कर सकता। वैसे ही शशाङ्क -- चन्द्रमा और पावक -- अग्नि भी प्रकाशित नहीं कर सकता। जिस परमधामको यानी वैष्णवपदको पाकर मनुष्य पीछे नहीं लौटते और जिसको सूर्यादि ज्योतियाँ प्रकाशित नहीं कर सकतीं; वह मुझ विष्णुका परमधाम -- पद है। पू₀ -- जहाँ जाकर फिर नहीं लौटते यह बात कही गयी।
+वैसे ही शशाङ्क -- चन्द्रमा और पावक -- अग्नि भी प्रकाशित नहीं कर सकता। जिस परमधामको यानी वैष्णवपदको पाकर मनुष्य पीछे नहीं लौटते और जिसको सूर्यादि ज्योतियाँ प्रकाशित नहीं कर सकतीं; वह मुझ विष्णुका परमधाम -- पद है।
 
 </details>
 
@@ -58,9 +60,13 @@ That abode, the State of Visnu, gatva, reaching, attaining; yat, which; they na,
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द परमबदमागिय वैष्णव पदत्तै अडैन्दु मऱुबडि युम् तिरुम्बुवदिल्लैयो, ऎन्द पदत्तै सूरियऩ् मुदलियवैगळालुम् पिरगासिक्कच् चॆय्य मुडियविल्लैयो अन्दबदम् विष् णुवागिय ऎऩ्ऩुडैयदु।
+
 </details>
 
-
+</details>
 
 > ननु _सर्वा हि गतिः_ आगत्य्-अन्ता;  
 > "संयोगाः विप्रयोगान्ताः" इति प्रसिद्धम्।
@@ -73,13 +79,21 @@ That abode, the State of Visnu, gatva, reaching, attaining; yat, which; they na,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Is it not well known that all goings end, verily, in returning, and unions are followed by separations; How is it said that there is no return for those who come to that Abode; Reply: As to that, listen to the reason:
+Objection: It has been said, 'reaching which they do not return'. Is it not well known that all goings end, verily, in returning, and unions are followed by separations; How is it said that there is no return for those who come to that Abode; Reply: As to that, listen to the reason:
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-परंतु सभी गतियाँ; अन्तमें पुनरागमनयुक्त होती हैं और सभी संयोग अन्तमें वियोगवाले होते हैं; यह बात प्रसिद्ध है। फिर यह बात कैसे कही जाती है कि उस धामको प्राप्त हुए पुरुषोंका पुनरागमन नहीं होता
+पू₀ -- जहाँ जाकर फिर नहीं लौटते यह बात कही गयी। परंतु सभी गतियाँ; अन्तमें पुनरागमनयुक्त होती हैं और सभी संयोग अन्तमें वियोगवाले होते हैं; यह बात प्रसिद्ध है। फिर यह बात कैसे कही जाती है कि उस धामको प्राप्त हुए पुरुषोंका पुनरागमन नहीं होता
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+"यत् कत्वा न निवर्दन्दे” = ऎदै अडैन्दु तिरुम्बुवदिल् लैयो, ) ऎऩ्ऱु कूऱप्पट्टदु। आऩाल् ऎल्ला सॆल्लुदलुम् तिरुम्बुदलै उडैयदाय् इरुक्किऱदु। अव्वाऱे ऒऩ्ऱु सेर्न्द तॆल्लाम् पिरिदलै उडैयदाय् इरुक्किऱदु ऎऩ्बदु पिरसित्तम्। अप्पडि इरुक्कुम्बॊऴुदु अन्द पदत्तै अडैन्दवर्गळ् तिरुम्बुवदिल्लै ऎऩ्ऱु ऎव्वाऱु कूऱप्पडुगिऱदु ऎऩ्बदऱ्कु
+
+अदऩ् कारणत्तैक् केळ्
 
 </details>
 

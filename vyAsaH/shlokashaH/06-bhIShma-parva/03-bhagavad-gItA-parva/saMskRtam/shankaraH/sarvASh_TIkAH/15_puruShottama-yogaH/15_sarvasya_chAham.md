@@ -12,7 +12,7 @@ title = "15 सर्वस्य चाहम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-15.15 And aham, I, as the Self; san-nivistah, am seated; hrdi, in the hearts, in the intellects; sarvasya, of all creatures. Therefore, with regard to all the creatures, mattah, from Me, from the Self; are Smrtih, memory; jnanam, knowledge; and their apohanam, loss.
+15.15 And aham, I, as the Self; san-nivistah, am seated; hrdi, in the hearts, in the intellects; sarvasya, of all creatures. Therefore, with regard to all the creatures, mattah, from Me, from the Self; are Smrtih, memory; jnanam, knowledge; and their apohanam, loss. The knowledge and memory of these creatures who perform good deeds come from Me in accordance with the good deeds; similarly, the loss, deterioration, of memory and knowledge of those who perform evil deeds comes from Me in accordance with the evil deeds.
 
 </details>
 
@@ -29,6 +29,12 @@ title = "15 सर्वस्य चाहम्"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नाऩ् ऎल्ला जीवरासिगळिऩ् अन्दक्करणत्तिल् आत्मावाग इरुक्किऱेऩ्। आगैयाल् ऎल्ला पिराणिगळुडैय स्मिरुदि, ञाऩम् अवैगळुडैय मऱैवुगळ्, ऎऩ्ऩुडैय आत्मावि ऩाल् उण्डागिऩ्ऱऩ। ऎवर्गळ् पुण्यगर्मा सॆय्दार्गळो अवर्गळुडैय पुण्यत्तिऱ्कु तगुन्दवाऱु ञाऩमुम्, स्मिरुदियुम् उण्डागिऱदु। अव्वाऱे पाबगर्मङ्गळ् सॆय्दवर् कळुक्कु पाबगर्मा अऩुसरणैयाग स्मिरुदियुम्, ञाऩमुम् लोबमडैगिऱदु। (मऱैगिऱदु).
+
+</details>
+
 </details>
 
   
@@ -40,13 +46,19 @@ title = "15 सर्वस्य चाहम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The knowledge and memory of these creatures who perform good deeds come from Me in accordance with the good deeds; similarly, the loss, deterioration, of memory and knowledge of those who perform evil deeds comes from Me in accordance with the evil deeds. Aham eva, I alone, the supreme Self; am the vedyah, object to be known; sarvaih, through all; vedaih, the Vedas. I am also the vedanta-krt, the originator of the Vedanta, i.e., the source of the traditional school of the teachings of Vedanta; and aham eva, I Myself; am the veda-vit, knower of the Vedas, the knower of the teachings of the Vedas.
+Aham eva, I alone, the supreme Self; am the vedyah, object to be known; sarvaih, through all; vedaih, the Vedas. I am also the vedanta-krt, the originator of the Vedanta, i.e., the source of the traditional school of the teachings of Vedanta; and aham eva, I Myself; am the veda-vit, knower of the Vedas, the knower of the teachings of the Vedas.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 समस्त वेदोंद्वारा मैं परमात्मा ही जाननेयोग्य हूँ।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला वेदङ्गळालुम् परमात्मावागिय नाऩे अऱियप्पड वेण्डियवऩ्। नाऩे वेदान्दत्तिऱ्कु कर्त्ता ऎऩ्ऱाल् वेदान्द अर्त्तत्तुक्कु सम्बिरदाय कर्त्ता ऎऩ्बदु पॊरुळ्। नाऩे वेदान्दत्तिऩ् अर्त्तत्तै अऱिन्दवऩ्।
 
 </details>
 
@@ -65,9 +77,21 @@ In the verses beginning with, 'That light in the sun which…' (12), etc. have b
 
 </details>
 
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा वेदान्तका कर्ता; अर्थात् वेदान्तार्थके सम्प्रदायका कर्ता और वेदके अर्थको समझनेवाला भी मैं ही हूँ।
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-स्मृतिर् जन्मान्तरादावनुभूतस्य परामर्शः।
+स्मृतिर् जन्मान्तरादावनुभूतस्य परामर्शः। देश-काल-स्वभाव–विप्रकृष्टस्यापि ज्ञानम् अनुभवः। धर्माधर्माभ्यां विचित्रं कुर्वतो नेश्वरस्य वैषम्यम् इति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पगवाऩागिय नारायणऩ् ऎऩप्पडुम् ईस्वरऩुडैय उत्तम माऩ उबादियिऩाल् उण्डागुम् विबूदिगळ् सुरुक्कमाग "यदा आदित्य कदम् तेज" ऎऩ्बदु मुदलिय स्लोगङ्गळाल् कूऱप्पट्टदु।
 
 </details>
 
@@ -86,13 +110,19 @@ Now then, the succeeding verses are begun with a view to determining the real na
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा वेदान्तका कर्ता; अर्थात् वेदान्तार्थके सम्प्रदायका कर्ता और वेदके अर्थको समझनेवाला भी मैं ही हूँ।
+यदादित्यगतं तेजः इत्यादि चार श्लोकोंद्वारा नारायण नामक भगवान् ईश्वरकी; विशेषउत्तम उपाधियोंसे,होनेवाली विभूतियाँ संक्षेपसे कही गयीं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-देश-काल-स्वभाव–विप्रकृष्टस्यापि ज्ञानम् अनुभवः। धर्माधर्माभ्यां विचित्रं कुर्वतो नेश्वरस्य वैषम्यम् इति भावः। वेद-वेद्यं परं ब्रह्म भगवतो ऽन्यदिति शङ्कां वारयति -- **वेदैर् इति।**
+वेद-वेद्यं परं ब्रह्म भगवतो ऽन्यदिति शङ्कां वारयति -- **वेदैर् इति।** वेदान्तानां पौरुषेयत्वं परिहरति -- **वेदेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इप्पॊऴुदु क्षरम् अक्षरम् ऎऩ्ऱ इन्द उबादिगळैयुम् तऩित्तऩियागक् कूऱि अन्द उबादिगळऱ्ऱ अन्द सुत्त परमार्त्त स्वरूबत्तै इदुदाऩ् ऎऩ्ऱु निच्चयम् सॆय्वदऱ्काग इऩिवरुम् स्लोगङ्गळ् आरम्बिक्कप्पडुगिऩ्ऱऩ। अवैगळिल् मुऩ्बु कूऱप् पट्टऩवुम् इऩि वरुम् अत्तियायङ्गळिल् कूऱप्पोगिऱ ऎल्ला अर्त्तङ्गळैयुम् मूऩ्ऱु विदमागप् पिरित्तुक् कूऱुगिऱार्।
 
 </details>
 
@@ -109,15 +139,9 @@ In that connection, after dividing into three parts \[The two limiting adjuncts-
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
-
-यदादित्यगतं तेजः इत्यादि चार श्लोकोंद्वारा नारायण नामक भगवान् ईश्वरकी; विशेषउत्तम उपाधियोंसे,होनेवाली विभूतियाँ संक्षेपसे कही गयीं।
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
-वेदान्तानां पौरुषेयत्वं परिहरति -- **वेदेति।** तद् अर्थ-संप्रदाय-प्रवर्तकत्वार्थं  
+तद् अर्थ-संप्रदाय-प्रवर्तकत्वार्थं  
 तद् अर्थ-याथातथ्य-ज्ञानवत्त्वम् आह -- **वेदार्थेति।**
 
 </details>

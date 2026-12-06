@@ -9,12 +9,6 @@ title = "04 दम्भो दर्पोऽभिमानश्च"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-16.4 O son of Prtha, dambhah, religious ostentation; darpah, pride arising from wealth, relatives, etc.; atimanah, haughtiness, as explained earlier; and krodhah, anger; eva ca, as also; parusyam, redeness, using unkind words, e.g. to speak of a blind person as having eyes, an ugly person as handsome, a lowly born man as born of aristocracy, and so on; and ajnanam, ignorance, non-discriminating knowledge, false conception regarding what ought to be and ought not to be done; are (the attributes) abhijatasya, of one destined to have;-destined for what; in answer the Lord says-asurim, demoniacal; sampadam, nature.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥16.4॥
@@ -23,7 +17,15 @@ title = "04 दम्भो दर्पोऽभिमानश्च"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥16.4॥
+॥16.4॥ आदेयत्वेन दैवीं संपदम् उक्त्वा हेयत्वेनासुरीं संपदम् आह -- **अथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तम्बम्-नल्ल कुणङ्गळ्, नऱ्सॆयल्गळ् उळ्ळवऩ् पोल् नडित्तल्।  
+तर्प्पम्- सॆरुक्कु- सॆल्वत्तिऩालुम् सॊन्द पन्दङ्गळ् मुद लियवऱ्ऱिऩाल् एऱ्पडुम् कर्वम् अदिमाऩिदा, क्रोदम् (मुऩ्बे कूऱप्पट्टदु)  
+कडुम् सॊऱ्कळ्- ऎव्वाऱु कण् इल्लादवऩै कण्गळ् उळ् ळवऩ् ऎऩ्ऱुम्, अऴगऱ्ऱवऩै अऴगाऩवऩ् ऎऩ्ऱुम्, कीऴाऩ वरै मेऩ्मैयाऩवर्गळ् ऎऩ्ऱु कूऱुम् कडुम् सॊऱ्कळ्। (केलि याग पेसुदल्)
 
 </details>
 
@@ -42,6 +44,12 @@ title = "04 दम्भो दर्पोऽभिमानश्च"
 
 </details>
 
+<details><summary>आनन्दगिरिः</summary>
+
+उत्सेको मदो महद्-अवधीरणाहेतुः; आत्मन्युत्कृष्टत्वाध्यारोपो ऽतिमानः; क्रोधस् तु कोपापर-पर्यायः स्व-परापकार-प्रवृत्ति-हेतुर् नेत्रादि-विकार–लिङ्गो ऽन्तःकरण-वृत्ति-विशेषः।
+
+</details>
+
 </details>
 
   
@@ -49,6 +57,12 @@ title = "04 दम्भो दर्पोऽभिमानश्च"
 **अभिजातस्य पार्थ।** किम् अभिजातस्येति; आह -- संपदम् आसुरीम् असुराणां **संपत्** आसुरी ताम् अभिजातस्य इत्य् अर्थः॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+16.4 O son of Prtha, dambhah, religious ostentation; darpah, pride arising from wealth, relatives, etc.; atimanah, haughtiness, as explained earlier; and krodhah, anger; eva ca, as also; parusyam, redeness, using unkind words, e.g. to speak of a blind person as having eyes, an ugly person as handsome, a lowly born man as born of aristocracy, and so on; and ajnanam, ignorance, non-discriminating knowledge, false conception regarding what ought to be and ought not to be done; are (the attributes) abhijatasya, of one destined to have;-destined for what; in answer the Lord says-asurim, demoniacal; sampadam, nature.
+
+</details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
@@ -60,7 +74,14 @@ title = "04 दम्भो दर्पोऽभिमानश्च"
 
 <details><summary>आनन्दगिरिः</summary>
 
-आदेयत्वेन दैवीं संपदम् उक्त्वा हेयत्वेनासुरीं संपदम् आह -- **अथेति।** उत्सेको मदो महद्-अवधीरणाहेतुः; आत्मन्युत्कृष्टत्वाध्यारोपो ऽतिमानः; क्रोधस् तु कोपापर-पर्यायः स्व-परापकार-प्रवृत्ति-हेतुर् नेत्रादि-विकार–लिङ्गो ऽन्तःकरण-वृत्ति-विशेषः। परुषो निष्ठुरः प्रत्यक्ष-रूक्षवाक् तस्य भावः पारुष्यं। तदुदाहरति -- **यथेति।**
+परुषो निष्ठुरः प्रत्यक्ष-रूक्षवाक् तस्य भावः पारुष्यं। तदुदाहरति -- **यथेति।** तामभिजातस्य दम्भादीन् यज्ञानान्तानि भवन्तीत्यनुषज्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अक्ञाऩम् सॆय्य वेण्डिय, सॆय्यक्कूडाद मुदलिय विषयङ्गळिल् उळ्ळ मित्या ञाऩमे अविवेगञाऩम्, अदुवे अक्ञाऩमागुम्।  
+हे पार्त्त, इवैगळुडऩ् पिऱन्दवऩुक्कु ऎऩ्ऱाल् ऎऩ्ऩ वॆऩिल् कूऱुगिऱार्- आसुरी सम्बत्तुडऩ् पिऱन्दवऩुक्कु मुऱ् कूऱिय लक्षणङ्गळ् अडैयाळङ्गळ् आगुम् ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -77,9 +98,9 @@ The conseences of these natures are being stated:
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-तामभिजातस्य दम्भादीन् यज्ञानान्तानि भवन्तीत्यनुषज्यते।
+इव्विरु सम्बत्तुक्कळुडैय कारियम् कूऱुगिऱार्-
 
 </details>
 

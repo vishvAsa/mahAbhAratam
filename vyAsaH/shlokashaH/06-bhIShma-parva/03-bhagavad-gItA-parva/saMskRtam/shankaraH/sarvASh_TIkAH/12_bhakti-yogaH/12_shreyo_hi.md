@@ -21,13 +21,21 @@ title = "12 श्रेयो हि"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥12.12॥
+॥12.12॥ अब सर्व कर्मोंके फलत्यागकी स्तुति करते हैं --, निःसंन्देह ज्ञान श्रेष्ठतर है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥12.12॥
+॥12.12॥ उत्तर-श्लोक-तात्पर्यम् आह -- **इदानीम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इप्पॊऴुदु ऎल्लाक् कर्मङ्गळिऩ् पलत्तियागत्तैप् पुगऴ्गिऱार् -
+
+ञाऩमाऩदु सन्देहमिल्लामल् मिगवुम् मेऩ्मैयाऩदु। ऎदैविड ऎऩ्ऱाल् विवेगमिल्लामल् सॆय्युम् अप्यासत्तैक् काट्टिलुम् मेलाऩादु। अदैक् काट्टिलुम् ञाऩत्तुडऩ् सॆय्युम् तियाऩम् मेलाऩदु। ञाऩत्तुडऩ् कूडिय तियाऩत्तैक् काट्टिलुम् कर्मब लत्तियागमाऩदु मेलाऩदु।
 
 </details>
 
@@ -47,13 +55,13 @@ Dhyanam, meditation, undertaken along with knowledge; visisyate, surpasses even 
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अब सर्व कर्मोंके फलत्यागकी स्तुति करते हैं --, निःसंन्देह ज्ञान श्रेष्ठतर है। किससे अविवेकपूर्वक किये हुए अभ्याससे उस ज्ञानसे भी ज्ञानपूर्वक ध्यान श्रेष्ठ है; और ( इसी प्रकार ) ज्ञानयुक्त ध्यानसे भी कर्मफलका त्याग अधिक श्रेष्ठ है।
+किससे अविवेकपूर्वक किये हुए अभ्याससे उस ज्ञानसे भी ज्ञानपूर्वक ध्यान श्रेष्ठ है; और ( इसी प्रकार ) ज्ञानयुक्त ध्यानसे भी कर्मफलका त्याग अधिक श्रेष्ठ है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-उत्तर-श्लोक-तात्पर्यम् आह -- **इदानीम् इति।** ज्ञानं शब्द-युक्तिभ्याम् आत्म-निश्चयः। अभ्यासो ज्ञानार्थ-श्रवणाभ्यासो निश्चय-पूर्वको ध्यानाभ्यासो वा। तस्य विशिष्यमाणत्वे साक्षात्-कार-हेतुत्वं हेतुः। त्यागस्य विशिष्टत्वे हेतुम् आह -- **एवम् इति।**
+ज्ञानं शब्द-युक्तिभ्याम् आत्म-निश्चयः। अभ्यासो ज्ञानार्थ-श्रवणाभ्यासो निश्चय-पूर्वको ध्यानाभ्यासो वा। तस्य विशिष्यमाणत्वे साक्षात्-कार-हेतुत्वं हेतुः। त्यागस्य विशिष्टत्वे हेतुम् आह -- **एवम् इति।**
 
 </details>
 
@@ -69,19 +77,29 @@ Dhyanam, meditation, undertaken along with knowledge; visisyate, surpasses even 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-('Excels' has to be supplied.) Tyagat, from this renunciation of the results of actions, in the way described before; \[By dedicating all actions to God with the idea, 'May God be pleased.'\] santih, Peace, the cessation of transmigratory existence together with its cause; follows anantaram, immediately; not that it awaits another accasion. Should the unenlightened person engaged in works be unable to practise the disciplines enjoined earlier, then, for him has been enjoined renunciation of the results of all works as a means to Liberation.
+('Excels' has to be supplied.) Tyagat, from this renunciation of the results of actions, in the way described before; \[By dedicating all actions to God with the idea, 'May God be pleased.'\] santih, Peace, the cessation of transmigratory existence together with its cause; follows anantaram, immediately; not that it awaits another accasion.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-पहले बतलाये हुए विशेषणोंसे युक्त पुरुषको इस कर्मफलत्यागसे तुरंत ही शान्ति हो जाती है; अर्थात् हेतुसहित समस्त संसारकी निवृत्ति तत्काल ही हो जाती है।
+पहले बतलाये हुए विशेषणोंसे युक्त पुरुषको इस कर्मफलत्यागसे तुरंत ही शान्ति हो जाती है; अर्थात् हेतुसहित समस्त संसारकी निवृत्ति तत्काल ही हो जाती है। कालान्तरकी अपेक्षा नहीं रहती। कर्मोंमें लगे हुए अज्ञानीके लिये; पूर्वोक्त उपायोंका अनुष्ठान करनेमें असमर्थ होनेपर ही; सर्वकर्मोंके फलत्यागरूप कल्याणसाधनका उपदेश किया गया है; सबसे पहले नहीं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+प्रीणातु भगवान् इति तस्मिन् कर्म-संन्यास-पूर्वकम् इत्यर्थः। पूर्व-विशेषणवतो नियत-चित्तस्य पुंसो यथोक्तत्यागादित्यर्थः। अनन्तरम् एवेत्युक्तं व्यनक्ति -- **नत्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु कर्मबलदियागत्तिऩाल् मुऩ् कूऱप्पट्ट सिऱप्पुगळ् (मेऩ्मै) उडैयवऩुक्कु कारणत्तुडऩ् संसारमाऩदु उडऩेये ऒऴिन्दुविडुम्। अदु कालान्दरत्तै अबेक्षिप्पदिल्लै। (वेण्डुवदु इल्लै।)
 
 </details>
 
 </details>
-
-
 
 अज्ञस्य कर्मणि प्रवृत्तस्य पूर्वोपदिष्टोपायानुष्ठानाशक्तौ  
 सर्व-कर्मणां फल-त्यागः श्रेयः-साधनम् उपदिष्टम्; न प्रथमम् एव।
@@ -90,13 +108,19 @@ Dhyanam, meditation, undertaken along with knowledge; visisyate, surpasses even 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But this has not been done at the very beginning. And for this reason renunciation of the results of all works has been praised in, 'Knowledge is surely superior to practice,' etc. by teaching about the successive excellence.
+Should the unenlightened person engaged in works be unable to practise the disciplines enjoined earlier, then, for him has been enjoined renunciation of the results of all works as a means to Liberation. But this has not been done at the very beginning.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-कालान्तरकी अपेक्षा नहीं रहती। कर्मोंमें लगे हुए अज्ञानीके लिये; पूर्वोक्त उपायोंका अनुष्ठान करनेमें असमर्थ होनेपर ही; सर्वकर्मोंके फलत्यागरूप कल्याणसाधनका उपदेश किया गया है; सबसे पहले नहीं।
+न तु कर्म-फल-त्यागस्य सद्यः-शान्तिकरत्वे सम्यग्धीरेव तथेति श्रुति-स्मृति-प्रसिद्धिर् विरुध्येत तत्राह -- **अज्ञस्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मत्तिलेये ईडुबट्टुळ्ळ अक्ञाऩियिऩ् पॊरुट्टु मुऩ्बु कूऱप्पट्ट उबायङ्गळै अऩुष्टाऩम् सॆय्वदिल् सामर्त्तियम् इल्लादवर्गळुक्कु ऎल्ला कर्मबलऩ्गळिऩ् तियाग रूब मेऩ्मै तरक्कूडिय सादऩमाऩदु उबदेसम् सॆय्यप्पट्टदु। आऩाल् आरम्बत्तिलेये अऩ्ऱु, आगैयाल् च्रेयो हि ञाऩमप्यासात् ऎऩ्बदु मुदलियवैगळाल् पिऩ्ऩाल् वरुवदु ऒऩ्ऱैक् काट्टिलुम् ऒऩ्ऱु मेलाऩदु ऎऩ्ऱु कूऱि कर्मबल त्यागत्तैप् पुगऴ्गिऱार्। एऩ् ऎऩिल् उत्तममाऩ सादऩङ्गळै अऩुष्ट्टाऩम् सॆय्वदिल् सामर्त्तियम् इल्लामैयाल् इन्द सादऩत्तै अऩुष्टाऩम् सॆय्वदिल् ईडुबाडु एऱ्पडुत्तुवदऱ्काग कर्मबलत्यागत्तैच् चिऱप्पित्तुक् कूऱिऩार्।
 
 </details>
 
@@ -107,6 +131,12 @@ But this has not been done at the very beginning. And for this reason renunciati
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+And for this reason renunciation of the results of all works has been praised in, 'Knowledge is surely superior to practice,' etc. by teaching about the successive excellence.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 इसलिये श्रेयो हि ज्ञानमभ्यासात् इत्यादिसे उत्तरोत्तर श्रेष्ठता बतलाकर सर्वकर्मोंके फलत्यागकी स्तुति करते हैं क्योंकि उत्तम साधनोंका अनुष्ठान करनेमें असमर्थ होनेपर यह साधन भी अनुष्ठान करने योग्य माना गया है।
@@ -115,7 +145,7 @@ But this has not been done at the very beginning. And for this reason renunciati
 
 <details><summary>आनन्दगिरिः</summary>
 
-प्रीणातु भगवान् इति तस्मिन् कर्म-संन्यास-पूर्वकम् इत्यर्थः। पूर्व-विशेषणवतो नियत-चित्तस्य पुंसो यथोक्तत्यागादित्यर्थः। अनन्तरम् एवेत्युक्तं व्यनक्ति -- **नत्विति।** न तु कर्म-फल-त्यागस्य सद्यः-शान्तिकरत्वे सम्यग्धीरेव तथेति श्रुति-स्मृति-प्रसिद्धिर् विरुध्येत तत्राह -- **अज्ञस्येति।** दीर्घेण कालेनादरनैरन्तर्यानुष्ठिताद्ध्यानाद् वस्तु-साक्षात्-कार-द्वारा संसार-दुःखोपशान्तेस् तथा-विधाद् ध्यानात् त्यागस्य विशिष्टत्वोक्तेस्तदीय-स्तुतिरत्रेष्टेत्याह -- **अतश् चेति।**
+दीर्घेण कालेनादरनैरन्तर्यानुष्ठिताद्ध्यानाद् वस्तु-साक्षात्-कार-द्वारा संसार-दुःखोपशान्तेस् तथा-विधाद् ध्यानात् त्यागस्य विशिष्टत्वोक्तेस्तदीय-स्तुतिरत्रेष्टेत्याह -- **अतश् चेति।** तत्र हेतुम् आह -- **संपन्नेति।**
 
 </details>
 
@@ -128,13 +158,29 @@ But this has not been done at the very beginning. And for this reason renunciati
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For it has been taught as being fit to be adopted by one in case he is unable to practise the disciplines already presented \[Presented from verse 3 onwards.\] Objection: From what similarly does the eulogy follow; Reply: In the verse, 'When all desires clinging to one's heart fall off' (Ka, 2.3.14), it has been stated that Immortality results from the rejection of all desires. That is well known. And 'all desires' means the 'result of all rites and duties enjoined in the Vedas and Smrtis'.
+For it has been taught as being fit to be adopted by one in case he is unable to practise the disciplines already presented \[Presented from verse 3 onwards.\] Objection: From what similarly does the eulogy follow; Reply: In the verse, 'When all desires clinging to one's heart fall off' (Ka, 2.3.14), it has been stated that Immortality results from the rejection of all desires. That is well known.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-पू₀ -- कौनसी समानताके कारण यह स्तुति की गयी हैं उ₀ -- जब (इसके हृदयमें स्थित ) समस्त कामनाएँ नष्ट हो जाती हैं इस श्रुतिसे समस्त कामनाओंके नाशसे अमृतत्वकी प्राप्ति बतलायी गयी है; यह प्रसिद्ध है। समस्त श्रौतस्मार्तकर्मोंके फलोंका नाम काम है; उनके त्यागसे ज्ञाननिष्ठ विद्वान्को तुरंत ही शान्ति मिलती है।
+पू₀ -- कौनसी समानताके कारण यह स्तुति की गयी हैं उ₀ -- जब (इसके हृदयमें स्थित ) समस्त कामनाएँ नष्ट हो जाती हैं इस श्रुतिसे समस्त कामनाओंके नाशसे अमृतत्वकी प्राप्ति बतलायी गयी है; यह प्रसिद्ध है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संपन्नानि प्राप्तानि  
+  
+साधनान्यक्षरोपासनादीनि तेषां मध्ये पूर्व-पूर्वस्यानुष्ठानाशक्तावुत्तरोत्तरस्यानुष्ठेयत्वेनोपदेशात् त्यागे चोपदेश-पर्यवसानादित्यर्थः। त्यागे विशिष्टत्व-वचनस्य केन साधर्म्येण तं प्रति स्तुतित्वम् इति पृच्छति -- **केनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऱ्कु सममाग स्तुदिक्कप्पडुगिऱदु।
+
+“यदा सर्वे प्रमुच्यन्दे” ऎऩ्ऱु ऎल्ला कामऩैगळैयुम् ऒऴिप्पदाल् अम्रुदत्वम् ऎऩ्ऱु कूऱप्पट्टुळ्ळदु ऎऩ्बदु पिरसित्तम्। कामऩैगळ् ऎऩ्ऱाल् सुरुदियिलुम्, स्मिरुदियिलुम् कूऱप्पट्टुळ्ळ ऎल्ला कर्मङ्गळिऩ् पलऩ्गळागुम्। ञाऩ निष्ट्टै उडैय वित्वाऩुक्कु अदैत् तियागम् सॆय्वदिऩाल् उडऩेये सान्दि एऱ्पडुम्।
 
 </details>
 
@@ -149,13 +195,13 @@ For it has been taught as being fit to be adopted by one in case he is unable to
 
 <details><summary>गम्भीरानन्दः</summary>
 
-From the renunciation of these, Peace surely comes immediately to the enlightened man who is steadfast in Knowledge. There is a similarity between renunciation of all desires and renunciation of the results of actions by an unenlightened person.
+And 'all desires' means the 'result of all rites and duties enjoined in the Vedas and Smrtis'. From the renunciation of these, Peace surely comes immediately to the enlightened man who is steadfast in Knowledge. There is a similarity between renunciation of all desires and renunciation of the results of actions by an unenlightened person. Hence, on account of that similarity this eulogy of renunciation of the results of all actions is meant for rousing interest.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अज्ञानीके कर्मफलत्यागमें भी सर्व कामनाओंका त्याग है ही;  
+समस्त श्रौतस्मार्तकर्मोंके फलोंका नाम काम है; उनके त्यागसे ज्ञाननिष्ठ विद्वान्को तुरंत ही शान्ति मिलती है। अज्ञानीके कर्मफलत्यागमें भी सर्व कामनाओंका त्याग है ही;  
 अतः इस सर्व कामनाओंके त्यागकी समानताके कारण रुचि उत्पन्न करनेके लिये  
 यह सर्वकर्मफलत्यागकी स्तुति की गयी।
 
@@ -163,9 +209,13 @@ From the renunciation of these, Peace surely comes immediately to the enlightene
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्र हेतुम् आह -- **संपन्नेति।** संपन्नानि प्राप्तानि  
-  
-साधनान्यक्षरोपासनादीनि तेषां मध्ये पूर्व-पूर्वस्यानुष्ठानाशक्तावुत्तरोत्तरस्यानुष्ठेयत्वेनोपदेशात् त्यागे चोपदेश-पर्यवसानादित्यर्थः। त्यागे विशिष्टत्व-वचनस्य केन साधर्म्येण तं प्रति स्तुतित्वम् इति पृच्छति -- **केनेति।** उत्तरम् आह -- **यद् एति।** अमृतत्वमुक्तम्अथ मर्त्यो ऽमृतो भवति इति शेषाद् इति शेषः। कामप्रहाणस्यामृतत्वार्थत्वमथाकामयमान इत्यादावपि सिद्धमित्याह -- **तद् इति।** कामत्यागस्यामृतत्व-हेतुत्वे ऽपि कथं कर्म-फल-त्यागस्य तद्धेतुत्वमित्याशङ्क्याह -- **कामाश् चेति।** कर्म-फल-त्यागाद् एव शान्तिश्चेज्ज्ञान-निष्ठोपेक्षितेत्याशङ्क्याह -- **तत्-त्यागे चेति।**
+उत्तरम् आह -- **यद् एति।** अमृतत्वमुक्तम्अथ मर्त्यो ऽमृतो भवति इति शेषाद् इति शेषः। कामप्रहाणस्यामृतत्वार्थत्वमथाकामयमान इत्यादावपि सिद्धमित्याह -- **तद् इति।** कामत्यागस्यामृतत्व-हेतुत्वे ऽपि कथं कर्म-फल-त्यागस्य तद्धेतुत्वमित्याशङ्क्याह -- **कामाश् चेति।** कर्म-फल-त्यागाद् एव शान्तिश्चेज्ज्ञान-निष्ठोपेक्षितेत्याशङ्क्याह -- **तत्-त्यागे चेति।** तथापि कथम् अज्ञस्य कर्म-फल-त्याग-स्तुतिर् इत्य् आशङ्क्याह -- **इति सर्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(ञाऩियिऩुडैय) सर्व काम त्यागमाऩदु अक्ञाऩियिऩुडैय सर्वगर्म पलत्तियागत्तिऱ्कु समाऩमाग इरुक्किऱदु ऎऩ्बदु सर्वगर्म पलत्तियागत्तिल् रुसि एऱ्पडुत्तुवदऱ्काग सिऱप्पित्तुक् कूऱप्पडुगिऱदु।
 
 </details>
 
@@ -179,13 +229,21 @@ From the renunciation of these, Peace surely comes immediately to the enlightene
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence, on account of that similarity this eulogy of renunciation of the results of all actions is meant for rousing interest. As for instance, by saying that the sea was drunk up by the Brahmana Agastya, the Brahmanas of the present day are also praised owing to the similarity of Brahminhood.
+As for instance, by saying that the sea was drunk up by the Brahmana Agastya, the Brahmanas of the present day are also praised owing to the similarity of Brahminhood. In this way it was been said that Karma-yoga becomes a means for Liberation,since it involves renunciaton of the rewards of works. Here, again, the Yoga consisting in the concentration of mind on God as the Cosmic Person, as also the performance of actions etc. for God, have been spoken of by assuming a difference between God and Self.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जैसे अगस्त्य ब्राह्मणने समुद्र पी लिया था इसलिये आजकलके ब्राह्मणोंके भी ब्राह्मणत्वकी समानताके कारण स्तुति की जाती है।
+जैसे अगस्त्य ब्राह्मणने समुद्र पी लिया था इसलिये आजकलके ब्राह्मणोंके भी ब्राह्मणत्वकी समानताके कारण स्तुति की जाती है। इस प्रकार कर्मफलके त्यागसे कर्मयोगकी कल्याणसाधनता बतलायी गयी है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु मुऩ्बु अगस्तियर् ऎऩ्ऱबिराह्मणराल् समुत्तिरमाऩदु कुडिक्कप्पट्टदु ऎऩ्बदै इप्पॊऴुदुळ्ळ पिराह्मणर्गळै युम् पिराह्मणत्तुवत्ताल् समाऩमाग पुगऴ्वदैप् पोल् ऎऩ्ग।
+
+इव्वाऱु कर्मबलत् तियागत्तिऩाल् कर्मयोगत्तिऩ् सिऱप्पाऩदु मुक्तिक्कु सादऩमाम् ऎऩ्ऱु उबदेसिक्कप्पट्टदु
 
 </details>
 
@@ -199,15 +257,15 @@ Hence, on account of that similarity this eulogy of renunciation of the results 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-In this way it was been said that Karma-yoga becomes a means for Liberation,since it involves renunciaton of the rewards of works. Here, again, the Yoga consisting in the concentration of mind on God as the Cosmic Person, as also the performance of actions etc. for God, have been spoken of by assuming a difference between God and Self.
+यहाँ आत्मा और ईश्वरके भेदको स्वीकार करके विश्वरूप ईश्वरमें चित्तका समाधान करनारूप योग कहा है और ईश्वरके लिये कर्म करने आदिका भी उपदेश किया है।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-इस प्रकार कर्मफलके त्यागसे कर्मयोगकी कल्याणसाधनता बतलायी गयी है। यहाँ आत्मा और ईश्वरके भेदको स्वीकार करके विश्वरूप ईश्वरमें चित्तका समाधान करनारूप योग कहा है और ईश्वरके लिये कर्म करने आदिका भी उपदेश किया है।
+इङ्गु आत्मा ईस्वर पेदत्तै वैत्तुक्कॊण्डु विच्वरूबत् तुडऩ् कूडिय ईस्वररिडत्तिल् सित्तत्तै ऒरुनिलैप् पडुत्तुम् योगमाऩदु कूऱप्पट्टदु। मेलुम् ईस्वरऩ् पॊरुट्टु कर्माऩुष्ट् टाऩम् मुदलियवै उबदेसिक्कप्पट्टदु।
 
 </details>
 
@@ -231,13 +289,14 @@ In, 'If you are unable to do even this' (11) since it has been hinted that it (K
 
 <details><summary>हरिकृष्णदासः</summary>
 
-परंतु अथैतदप्यशक्तोऽसि इस कथनके द्वारा ( कर्मयोगको ) अज्ञानका कार्य सूचित करते हुए भगवान् यह दिखलाते हैं कि जो अव्यक्त अक्षरकी उपासना करनेवाले अभेददर्शी हैं उनके लिये कर्मयोग सम्भव नहीं है।
+परंतु अथैतदप्यशक्तोऽसि इस कथनके द्वारा ( कर्मयोगको ) अज्ञानका कार्य सूचित करते हुए भगवान् यह दिखलाते हैं कि जो अव्यक्त अक्षरकी उपासना करनेवाले अभेददर्शी हैं उनके लिये कर्मयोग सम्भव नहीं है। साथ ही कर्मयोगियोंके लिये  
+अक्षरकी उपासना असम्भव दिखलाते हैं।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-तथापि कथम् अज्ञस्य कर्म-फल-त्याग-स्तुतिर् इत्य् आशङ्क्याह -- **इति सर्वेति।**
+(अदैददप्यसक्तोअसि) ऎऩ्ऱु अक्ञाऩ कारियत्तै सूसग माग कुऱिप्पिट्टुळ्ळदाल् इदु अबेद तर्सिगळागिय अक्षर पिरह् मत्तै उबदेसिप्पवर्गळुक्कु कर्मयोगमाऩदु पॊरुन्दादु ऎऩ्ऱु काण्बिक्किऱार्। अव्वाऱेबगवाऩ् कर्मयोगिगळुक्कु अक्षर पिरह्म्मोबासऩै पॊरुन्दादु ऎऩ्बदैयुम् काण्बिक्किऱार्।
 
 </details>
 
@@ -253,14 +312,13 @@ In, 'If you are unable to do even this' (11) since it has been hinted that it (K
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In (the verse), 'they…attain Me alone' (4), having declared that those who meditate on the Immutable are independent so far as the attainment of Liberation is concerned, the Lord has shown in, '…I become the Deliverer' (7), that others have no independence; they are dependent on God.
+In (the verse), 'they…attain Me alone' (4), having declared that those who meditate on the Immutable are independent so far as the attainment of Liberation is concerned, the Lord has shown in, '…I become the Deliverer' (7), that others have no independence; they are dependent on God. For, if they (the former) be considered to have become identified with God, they would be the same as the Immutable on account of (their) having realized non-difference. Conseently, speaking of them as objects of the act of deliverance will become inappropriate!
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-साथ ही कर्मयोगियोंके लिये  
-अक्षरकी उपासना असम्भव दिखलाते हैं। इसके सिवाय ( उन्होंने ) "ते प्राप्नुवन्ति मामेव" इस कथनसे  
+इसके सिवाय ( उन्होंने ) "ते प्राप्नुवन्ति मामेव" इस कथनसे  
 अक्षरकी उपासना करनेवालोंके लिये  
 मोक्षप्राप्तिमें स्वतन्त्रता बतलाकर  
 "तेषामहं समुद्धर्ता" इस कथनसे दूसरोंके लिये परतन्त्रता अर्थात् ईश्वराधीनता दिखलायी है।
@@ -270,6 +328,12 @@ In (the verse), 'they…attain Me alone' (4), having declared that those who med
 <details><summary>आनन्दगिरिः</summary>
 
 विद्यावतस्त्यागवदविद्वत्त्यागस्यापि त्यागत्वाविशेषाद् विशिष्टत्वोक्तिर्युक्तेति स्तुतिमुपसंहरति -- **इति,**तत्-सामान्याद् इति। **किमर्था स्तुतिर् इत्य् आशङ्क्य त्यागे रुचिम् उत्पाद्य प्रवर्तयितुमित्याह --** प्ररोचनार्थेति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(ते पिराप्नुवन्दि मामेव) ऎऩ्ऱु अक्षर पिरह्मत्तै उबासिप् पवर्गळुक्कु कैवल्यम् अडैवदिल् सुदन्दिरत् तऩ्मैयैक् कूऱि मऱ्ऱवर्गळुक्कु उळ्ळ परदन्दिरत्तै ईस्वरादीऩमाग उळ्ळ तऩ् मैयै (ते षाम् अहम् समुत्तर्त्ता) अवर्गळै नाऩ् करैयेऱ् ऱुवेऩ् ऎऩ्ऱु काण्बिक्किऱार्।
 
 </details>
 
@@ -284,7 +348,7 @@ In (the verse), 'they…attain Me alone' (4), having declared that those who med
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For, if they (the former) be considered to have become identified with God, they would be the same as the Immutable on account of (their) having realized non-difference. Conseently, speaking of them as objects of the act of deliverance will become inappropriate! And, since the Lord in surely the greatest well-wisher of Arjuna, He imparts instructions only about Karma-yoga, which involves perception of duality and is not associated with full Illumination.
+And, since the Lord in surely the greatest well-wisher of Arjuna, He imparts instructions only about Karma-yoga, which involves perception of duality and is not associated with full Illumination.
 
 </details>
 
@@ -297,6 +361,18 @@ For, if they (the former) be considered to have become identified with God, they
 
 </details>
 
+<details><summary>आनन्दगिरिः</summary>
+
+**त्यागस्तुतिं दृष्टान्तेन स्पष्टयति --** यथेति। **फल-त्यागः श्रेयो हेतुश् चेत् कर्मत्यागाद् अपि फल-त्याग-सिद्धेर् अलं कर्मानुष्ठानेनेत्याशङ्क्याह --** एवं कर्मेति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द कर्मयोगिगळ् अवर्गळ् ईस्वर स्वरूबमागवे आगिविडुवदाल् अवर्गळुम् अबेद तर्सिगळाग आगिविडुवदाल् अवर्गळ् अक्षरस्वरूबमागवे आगिविडुगिऱार्गळ्। आगैयाल् अवर्गळै नाऩ् करैयेऱ्ऱुगिऱेऩ् ऎऩ्बदु पॊरुन्दाददागलाम्।
+
+</details>
+
 </details>
 
 यस्माच् चार्जुनस्यात्यन्तम् एव हितैषी भगवान्  
@@ -304,12 +380,6 @@ For, if they (the former) be considered to have become identified with God, they
 भेद-दृष्टिम् अन्तम् एवोपदिशति।
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-Also, no one who has realized his Self as God through valid means of knowledge would like subordination to another, since it involves a contradiction.
-
-</details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
@@ -321,7 +391,13 @@ Also, no one who has realized his Self as God through valid means of knowledge w
 
 <details><summary>आनन्दगिरिः</summary>
 
-**त्यागस्तुतिं दृष्टान्तेन स्पष्टयति --** यथेति। **फल-त्यागः श्रेयो हेतुश् चेत् कर्मत्यागाद् अपि फल-त्याग-सिद्धेर् अलं कर्मानुष्ठानेनेत्याशङ्क्याह --** एवं कर्मेति।
+**फलाभिलाषं त्यक्त्वा कर्मानुष्ठानस्यार्पितस्येश्वरे श्रेयो-हेतुतया विवक्षितत्वान्नानुष्ठानानर्थक्यमित्य् अर्थः।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् पगवाऩ् अर्जुऩऩिडत्तिल् मिगुन्द नलत्तै विरुम्बिऩारो अदऩाल् अवऩुक्कु सम्यक् ञाऩत्तुडऩ् कलक्कप्पडाद पेद तिरुष्ट्टियुडऩ् कूडिय कर्मयोगत्तैत् ताऩ् उबदेसित्तार्।
 
 </details>
 
@@ -335,7 +411,7 @@ Also, no one who has realized his Self as God through valid means of knowledge w
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore, with the idea, 'I shall speak of the group of virtues (as stated in), "He hwo is not hateful towards any creature," etc. which are the direct means to Immortality, to those monks who meditate on the Immutable,who are steadfast in full enlightenment and have given up all desires,' the Lord proceeds:
+Also, no one who has realized his Self as God through valid means of knowledge would like subordination to another, since it involves a contradiction. Therefore, with the idea, 'I shall speak of the group of virtues (as stated in), "He hwo is not hateful towards any creature," etc. which are the direct means to Immortality, to those monks who meditate on the Immutable,who are steadfast in full enlightenment and have given up all desires,' the Lord proceeds:
 
 </details>
 
@@ -347,9 +423,9 @@ Therefore, with the idea, 'I shall speak of the group of virtues (as stated in),
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-**फलाभिलाषं त्यक्त्वा कर्मानुष्ठानस्यार्पितस्येश्वरे श्रेयो-हेतुतया विवक्षितत्वान्नानुष्ठानानर्थक्यमित्य् अर्थः।**
+पिरमाणत्ताल् आत्मावै ईस्वरऩ् ऎऩ्ऱु अऱिन्दबिऩ् ऒरुव रुक्कुम् कीऴ् उळ्ळवऩाग आगमाट्टाऩ्। एऩॆऩिल् सेवगऩ्, तलै वऩ् ऎऩ्ऱविरोदम् वरुवदाल्।
 
 </details>
 

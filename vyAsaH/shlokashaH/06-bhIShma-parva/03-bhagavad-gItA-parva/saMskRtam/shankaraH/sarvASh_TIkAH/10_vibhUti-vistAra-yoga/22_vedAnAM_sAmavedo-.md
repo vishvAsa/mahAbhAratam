@@ -13,19 +13,25 @@ title = "22 वेदानां सामवेदोऽस्मि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.22 Vedanam, among the Vedas; I am the Sama-veda. Devanam, among the gods-such as Rudras, Adityas and others; I am vasavah, Indra. Indriyanam, among the eleven organs, viz eye etc.; I am the manah, mind.
+10.22 Vedanam, among the Vedas; I am the Sama-veda. Devanam, among the gods-such as Rudras, Adityas and others; I am vasavah, Indra. Indriyanam, among the eleven organs, viz eye etc.; I am the manah, mind. I am the mind which is of the nature of reflection and doubt.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.22॥ मैं वेदोमें सामवेद हूँ; रुद्र; आदित्य आदि देवोंमें इन्द्र हूँ और चक्षु आदि एकादश इन्द्रियोंमें संकल्पविकल्पात्मक मन हूँ।
+॥10.22॥ मैं वेदोमें सामवेद हूँ; रुद्र; आदित्य आदि देवोंमें इन्द्र हूँ और चक्षु आदि एकादश इन्द्रियोंमें संकल्पविकल्पात्मक मन हूँ। सब प्राणियोंमें ( मैं ) चेतना हूँ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.22॥ मन्त्र-ब्राह्मण-समुदायानामृगादीनां मध्ये साम-वेदो ऽस्मीति।
+॥10.22॥ मन्त्र-ब्राह्मण-समुदायानामृगादीनां मध्ये साम-वेदो ऽस्मीति। ध्यानान्तरमुदाहरति -- **वेदानाम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वेदङ्गळुळ् नाऩ् सामवेदमाग इरुक्किऱेऩ्। रुत्र आदित्यर् मुदलिय तेवर्गळुळ् नाऩ् इन्दिरऩाग इरुक्किऱेऩ्। कण्गळ् मुदलिय पदिऩोरु इन्दिरियङ्गळुळ् नाऩ् सङ्गल्ब विगल्बङ्गळोडु कूडिय मऩमाग इरुक्किऱेऩ्। ऎल्लाबिराणिगळुक्कुम् नाऩ् सेदऩ माग इरुक्किऱेऩ्। कारिय करण सङ्गादमागिय सरीरत्तिऩाल् ऎप्पॊऴुदुम् पिरगासित्तुक् कॊण्डिरुप्पदु पुत्ति विरुत्तियागुम्। अदुवे सेदऩम्।
 
 </details>
 
@@ -39,19 +45,19 @@ title = "22 वेदानां सामवेदोऽस्मि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-I am the mind which is of the nature of reflection and doubt. And I am the cetana, intelligence \[It is the medium for the manifestation of Consciousness.\], the function of the intellect ever manifest in the aggregate of body and organs; bhtanam, in creatures.
+And I am the cetana, intelligence \[It is the medium for the manifestation of Consciousness.\], the function of the intellect ever manifest in the aggregate of body and organs; bhtanam, in creatures.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-सब प्राणियोंमें ( मैं ) चेतना हूँ। कार्यकरणके समुदायरूप शरीरमें सदा प्रकाशित रहनेवाली जो बुद्धिवृत्ति है; उसका नाम चेतना है।
+कार्यकरणके समुदायरूप शरीरमें सदा प्रकाशित रहनेवाली जो बुद्धिवृत्ति है; उसका नाम चेतना है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ध्यानान्तरमुदाहरति -- **वेदानाम् इति।** संघाते  
+संघाते  
 जीवाधिष्ठिते यावत्-पञ्चत्वं सर्वत्र व्यापिनी चैतन्याभिव्यञ्जिकेति शेषः।
 
 </details>

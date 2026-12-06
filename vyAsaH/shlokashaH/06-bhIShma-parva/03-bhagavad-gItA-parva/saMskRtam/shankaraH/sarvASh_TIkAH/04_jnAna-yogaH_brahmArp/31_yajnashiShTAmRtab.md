@@ -8,21 +8,21 @@ title = "31 यज्ञशिष्टामृतभुजो यान्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-4.31 Yajna-sista-amrta-bhujah, those who partake of the nectar left over after a sacrifice, i.e. those who, after performing the sacrifices described above, eat, during the leisure after the sacrifice, the food called nectar, as prescribed by the injunctions; yanti, reach; sanatanam brahma, the eternal Brahman.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.31॥
+॥4.31॥ इस प्रकार उपर्युक्त यज्ञोंका सम्पादन करके यज्ञोंके शेषका नाम यज्ञशिष्ट है वही अमृत है उसको जो भोगते हैं वे यज्ञशिष्ट अमृतभोजी हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥4.31॥ यथोक्त-यज्ञ-निर्वर्तनानन्तरं क्षीणे कल्मषे किं स्याद् इत्य् आशङ्क्याह **एवम् इति।** यथोक्तानां यज्ञानां मध्ये केनचिद् अपि यज्ञेनाविशेषितस्य पुरुषस्य प्रत्यवायं दर्शयति **नायम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+यक्ञत्तिऩुडैय मिच्चम् यक्ञ सिष्ट्टमागुम्। अदुवे अम्रुदम्। अदै ऎवर्गळ् पोजऩम् सॆय्गिऱार्गळो अवर्गळ् यक्ञ सिष्ट्ट अम्रुद पोजी। मुऩ्बु कूऱिय यक्ञम् सॆय्द कालम् पोग मीदम् उळ्ळ कालत्तिल् तमक्कु विदिक्कप्पट्ट अम्रुदम् ऎऩ्ऩुम् यक्ञ सिष्ट्टत्तै विदिप्पडि पुजिक्किऱार्गळो अन्द यक्ञ सिष्ट्ट पोजीयाऩवऩ् सऩादऩमाऩ (ऎप्पॊऴुदुम् उळ्ळ) पिरह्म्मत्तै अडैगिऱाऩ्।
 
 </details>
 
@@ -34,15 +34,27 @@ title = "31 यज्ञशिष्टामृतभुजो यान्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+4.31 Yajna-sista-amrta-bhujah, those who partake of the nectar left over after a sacrifice, i.e. those who, after performing the sacrifices described above, eat, during the leisure after the sacrifice, the food called nectar, as prescribed by the injunctions; yanti, reach; sanatanam brahma, the eternal Brahman. For the sake of consistency (with the Upanisads) it is understood that if they (the sacrificers) are seekers of liberation, (then they reach Brahman) in due course of time.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-इस प्रकार उपर्युक्त यज्ञोंका सम्पादन करके यज्ञोंके शेषका नाम यज्ञशिष्ट है वही अमृत है उसको जो भोगते हैं वे यज्ञशिष्ट अमृतभोजी हैं। उपर्युक्त यज्ञोंको करके उससे बचे हुए समयद्वारा यथाविधि प्राप्त अमृतरूप विहित अन्नको भक्षण करनेवाले यज्ञशिष्ट अमृतभोजी पुरुष सनातन यानी चिरन्तन ब्रह्मको प्राप्त होते हैं। यहाँ यान्ति इस गतिविषयक शब्दकी शक्तिसे यह पाया जाता है कि यदि यज्ञ करनेवाले मुमुक्षु होते हैं तो कालातिक्रमकी अपेक्षासे ( मरनेके बाद कितने ही कालतक ब्रह्मलोकमें रहकर फिर प्रलयके समय ) ब्रह्मको प्राप्त होते हैं।
+उपर्युक्त यज्ञोंको करके उससे बचे हुए समयद्वारा यथाविधि प्राप्त अमृतरूप विहित अन्नको भक्षण करनेवाले यज्ञशिष्ट अमृतभोजी पुरुष सनातन यानी चिरन्तन ब्रह्मको प्राप्त होते हैं। यहाँ यान्ति इस गतिविषयक शब्दकी शक्तिसे यह पाया जाता है कि यदि यज्ञ करनेवाले मुमुक्षु होते हैं तो कालातिक्रमकी अपेक्षासे ( मरनेके बाद कितने ही कालतक ब्रह्मलोकमें रहकर फिर प्रलयके समय ) ब्रह्मको प्राप्त होते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कथं यथोक्त-यज्ञानुष्ठायिनामवशिष्टेन कालेन विहितान्नभुजां ब्रह्म-प्राप्तिर् इत्य् आशङ्क्य मुमुक्षुत्वे सति चित्त-शुद्धि-द्वारेत्याह **मुमुक्षवश् चेद् इति।** तत् किम् इदानीं साक्षाद् एव मोक्षो विवक्षितः तथाच गति-श्रुति-विरोधः स्याद् इत्य् आशङ्क्य गति-निर्देश-सामर्थ्यात्क्रममुक्तिरत्राभिप्रेतेत्याह **कालातीति।** तृतीयं पादं व्याचष्टे **नायम् इति।** विवक्षितं कैमुतिक-न्यायम् आह **कुत इति।**
+कथं यथोक्त-यज्ञानुष्ठायिनामवशिष्टेन कालेन विहितान्नभुजां ब्रह्म-प्राप्तिर् इत्य् आशङ्क्य मुमुक्षुत्वे सति चित्त-शुद्धि-द्वारेत्याह **मुमुक्षवश् चेद् इति।** तत् किम् इदानीं साक्षाद् एव मोक्षो विवक्षितः तथाच गति-श्रुति-विरोधः स्याद् इत्य् आशङ्क्य गति-निर्देश-सामर्थ्यात्क्रममुक्तिरत्राभिप्रेतेत्याह **कालातीति।** तृतीयं पादं व्याचष्टे **नायम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मुमूक्षुक्कळाय् इरुन्दाल् कालक्किरमप्पडि (सऩादऩमाऩ पिरह्म्मत्तै) अदै अडैगिऱार्गळ्।
 
 </details>
 
@@ -55,7 +67,19 @@ title = "31 यज्ञशिष्टामृतभुजो यान्त�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For the sake of consistency (with the Upanisads) it is understood that if they (the sacrificers) are seekers of liberation, (then they reach Brahman) in due course of time. \[The Upanisads describe the different stages through which those who do good deeds and practise meditation have to pass before reaching the alified Brahman after death. For liberation there is need also of purification of the heart, Thus, they reach Brahman by stages, and not immediately after death. (See Ch. 8.5 and subseent portion; also, Br. 4.3.35 to 4.4.25, etc.)\] Even ayam lokah, this world, common to all beings; na asti, ceases to exist; ayajnasya, for one who does not perform sacrifices, for him who does not have to his credit even a single one of the above sacrifices.
+\[The Upanisads describe the different stages through which those who do good deeds and practise meditation have to pass before reaching the alified Brahman after death. For liberation there is need also of purification of the heart, Thus, they reach Brahman by stages, and not immediately after death. (See Ch. 8.5 and subseent portion; also, Br. 4.3.35 to 4.4.25, etc.)\] Even ayam lokah, this world, common to all beings; na asti, ceases to exist; ayajnasya, for one who does not perform sacrifices, for him who does not have to his credit even a single one of the above sacrifices.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+हे कुरुश्रेष्ठ जो मनुष्य उपर्युक्त यज्ञोंमेंसे एक भी यज्ञ नहीं करता उस यज्ञरहित पुरुषको सब प्राणियोंके लिये जो साधारण है ऐसा यह लोक भी नहीं मिलता फिर विशेष साधनोंद्वारा प्राप्त होनेवाला अन्य लोक तो मिल ही कैसे सकता है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे कुरुच्रेष्ट्टरे! ऎन्द ऒरुवरुम् मुऩ्बु कूऱिय कर्मङ्गळिल् एदावदु ऒऩ्ऱैयेऩुम् सॆय्यविल्लै ऎऩिल्, अन्द यक्ञम् अऱ्ऱअन्द पुरुषऩुक्कु सगलबिराणिगळुक्कुम् पॊदुवाऩ इव्वुलगम् इल्लैयॆऩ्ऱाल् विसेषमाऩ सादऩङ्गळिऩाल् (ज्योदिष्टोमम्) मुदलियवैगळिऩाल् अडैयक्कूडिय मऱ्ऱैय उलगम् ऎव्वाऱु किडैक्कुम्?
 
 </details>
 
@@ -72,15 +96,9 @@ Kutah anyah, what to speak of the other world which can be achieved through spec
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
-
-हे कुरुश्रेष्ठ जो मनुष्य उपर्युक्त यज्ञोंमेंसे एक भी यज्ञ नहीं करता उस यज्ञरहित पुरुषको सब प्राणियोंके लिये जो साधारण है ऐसा यह लोक भी नहीं मिलता फिर विशेष साधनोंद्वारा प्राप्त होनेवाला अन्य लोक तो मिल ही कैसे सकता है।
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
-साधारण-लोकाभावे पुनर् असाधारण–लोक-प्राप्तिर् दूर-निरस्तेत्यर्थः। यथोक्ते ऽर्थे बुद्धि-समाधानं कुरु-कुल-प्रधानस्यार्जुनस्यानायास-लभ्यम् इति वक्तुं कुरु-सत्तमेत्युक्तम्।
+विवक्षितं कैमुतिक-न्यायम् आह **कुत इति।** साधारण-लोकाभावे पुनर् असाधारण–लोक-प्राप्तिर् दूर-निरस्तेत्यर्थः। यथोक्ते ऽर्थे बुद्धि-समाधानं कुरु-कुल-प्रधानस्यार्जुनस्यानायास-लभ्यम् इति वक्तुं कुरु-सत्तमेत्युक्तम्।
 
 </details>
 

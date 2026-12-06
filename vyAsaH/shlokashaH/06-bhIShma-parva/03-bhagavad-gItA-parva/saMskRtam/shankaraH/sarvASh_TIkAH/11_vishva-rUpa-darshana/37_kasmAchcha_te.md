@@ -11,7 +11,7 @@ title = "37 कस्माच्च ते"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.37 Ca, and; since You are the Primal Creator, the Cause, api, even; brahmanah, of Brahma, of Hiranyagarbha; therefore, kasmat, why, for what reason; should they na nameran, not bow down; te, to You; mahatman, O exalted One; gariyase, who are greater (than all)! Hence, why should these not bow down adi-karte, to the first Creator; Therefore You are fit for, i.e. the fit object of, delight etc. and salutation as well.
+11.37 Ca, and; since You are the Primal Creator, the Cause, api, even; brahmanah, of Brahma, of Hiranyagarbha; therefore, kasmat, why, for what reason; should they na nameran, not bow down; te, to You; mahatman, O exalted One; gariyase, who are greater (than all)!
 
 </details>
 
@@ -23,7 +23,13 @@ title = "37 कस्माच्च ते"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.37॥
+॥11.37॥ उक्तेऽर्थे हेत्वर्थत्वेनोत्तरश्लोकमवतारयति -- **भगवत इति।** महात्मत्वमक्षुद्रचेतस्त्वम्। गुरुतरत्वान्नमस्कारादियोग्यत्वमाह -- **गुरुतरायेति।** तत्रैव हेत्वन्तरमाह -- **यत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे पगवाऩे! नीङ्गळ् मिगप्पॆरियवर्। एऩ् ऎऩिल् हिरण्यगर् परुक्कुम् आदिगर्त्तावागिय कारणमाय् इरुप्पदाल् नीङ्गळ् आदि कर्त्ता। उङ्गळै ऎदऩाल् नमस्कारम् सॆय्यामलिरुप्पार्गळ्? आगैयाल् मगिऴ्च्चि मुदलियवैगळुक्कुम्, नमस्कारत्तिऱ्कुम् ताङ्गळ् उरियवरे (पॊरुत्तमाऩवरे) ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -37,13 +43,25 @@ title = "37 कस्माच्च ते"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Ananta, O infinite One; devesa, supreme God; jagannivasa, Abode of the Universe; tvam, You; are the aksaram, Immutable; tat param yat, that which is Transcendental, which is heard of in the Upanisads;-what is that;-sad-asat, being and nonbeing.
+Hence, why should these not bow down adi-karte, to the first Creator; Therefore You are fit for, i.e. the fit object of, delight etc. and salutation as well. Ananta, O infinite One; devesa, supreme God; jagannivasa, Abode of the Universe; tvam, You; are the aksaram, Immutable; tat param yat, that which is Transcendental, which is heard of in the Upanisads;-what is that;-sad-asat, being and nonbeing.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 अभिप्राय यह कि उपर्युक्त कारणसे आप हर्षादिके और नमस्कारके योग्य पात्र हैं। हे अनन्त हे देवेश हे जगन्निवास वह परम अक्षर ( ब्रह्म ) आप ही हैं; जो वेदान्तोंमें सुना जाता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+महात्मत्वादिहेतूनां मुक्तानां फलमाह -- **अत इति।** तत्रैव हेत्वन्तराणि सूचयति -- **हे अनन्तेति।** अनवच्छिन्नत्वं सर्वदेवनियन्तृत्वं सर्वजगदाश्रयत्वं च तव नमस्कारादियोग्यत्वे कारणमित्यर्थः। तत्रैव हेत्वन्तरमाह -- **त्वमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे अऩन्दऩे! तेवर्गळुक्कॆल्लाम् ईसऩे! जगऩ्ऩिवा सऩे! ताङ्गळ् अऴियादवर्। वेदान्दङ्गळिल् ऎदु केट्कप्पडुगिऱदो अन्दप् परम्बॊरुळ् नीरे।
 
 </details>
 
@@ -70,7 +88,13 @@ Being is that which exists, and non-being is that with regard to which the idea 
 
 <details><summary>आनन्दगिरिः</summary>
 
-उक्तेऽर्थे हेत्वर्थत्वेनोत्तरश्लोकमवतारयति -- **भगवत इति।** महात्मत्वमक्षुद्रचेतस्त्वम्। गुरुतरत्वान्नमस्कारादियोग्यत्वमाह -- **गुरुतरायेति।** तत्रैव हेत्वन्तरमाह -- **यत इति।** महात्मत्वादिहेतूनां मुक्तानां फलमाह -- **अत इति।** तत्रैव हेत्वन्तराणि सूचयति -- **हे अनन्तेति।** अनवच्छिन्नत्वं सर्वदेवनियन्तृत्वं सर्वजगदाश्रयत्वं च तव नमस्कारादियोग्यत्वे कारणमित्यर्थः। तत्रैव हेत्वन्तरमाह -- **त्वमिति।** तत्र मानमाह -- **यदिति।** कथमेकस्यैव सदसद्रूपत्वं तत्राह -- **ते इति।**
+तत्र मानमाह -- **यदिति।** कथमेकस्यैव सदसद्रूपत्वं तत्राह -- **ते इति।** कथं सतोऽसतश्चाक्षरं प्रत्युपाधित्वं तदाह -- **यद्द्वारेणेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदु ऎऩ्ऩ? अदु सत्, असत्। ऎदु इरुक्किऱदो अदु सत्। ऎदिल् इल्लै ऎऩ्ऱबुत्ति एऱ्पडुगिऱदो अदु असत्। इन्द सत्तुम्, असत् तुम् अक्षरत्तिऩ् उबादियाऩ कारणत्तिऩाल् अन्द पिरह्मम् उबसारमाग सत् असत् ऎऩ्ऱु कूऱप्पडुगिऱदु। आऩाल् अन्द सत्, असत्तिऱ्कुम् मेलाऩदु। ऎदै वेदत्तै अऱिन्दवर्गळ् अक्षरम् ऎऩ्ऱु कूऱुगिऱार्गळो अन्द अक्षरम् ताङ्गळे। मऱ्ऱवै अल्ल ऎऩ्ऱु कूऱुगिऱार्गळ् ऎऩ्बदु अबिप्पिरायम्।
 
 </details>
 
@@ -84,13 +108,21 @@ Being is that which exists, and non-being is that with regard to which the idea 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But in reality that Immutable is transcendental to being and non-being. 'That Immutable which the knowers of the Vedas declare' (8.11; cf. Ka. 1.2.15)-that is You Yourself, nothing else. This is the idea.
+But in reality that Immutable is transcendental to being and non-being. 'That Immutable which the knowers of the Vedas declare' (8.11; cf. Ka. 1.2.15)-that is You Yourself, nothing else.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अभिप्राय यह कि आपसे अतिरिक्त दूसरा कोई नहीं है।   
+  
+,
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कथं सतोऽसतश्चाक्षरं प्रत्युपाधित्वं तदाह -- **यद्द्वारेणेति।**
+तत्परं यदित्येतद्व्याचष्टे -- **परमार्थतस्त्विति।** अनन्तत्वादिना भगवतो नमस्कारादियोग्यत्वमुक्तम्।
 
 </details>
 
@@ -103,21 +135,13 @@ But in reality that Immutable is transcendental to being and non-being. 'That Im
 
 <details><summary>गम्भीरानन्दः</summary>
 
-He praises again:
+This is the idea. He praises again:
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-अभिप्राय यह कि आपसे अतिरिक्त दूसरा कोई नहीं है।  
-  
-,
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-तत्परं यदित्येतद्व्याचष्टे -- **परमार्थतस्त्विति।** अनन्तत्वादिना भगवतो नमस्कारादियोग्यत्वमुक्तम्।
+मऱुबडियुम् तुदिसॆय्गिऱार्।
 
 </details>
 

@@ -11,7 +11,7 @@ title = "05 यज्ञदानतपःकर्म न"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.5 Yajna-dana-tapah-karma, the practice of sacrifice, charity and austerity-this threefold practice; na tyajyam, is not to be abandoned; tat, it; is eva, surely; karyam, to be undertaken. Why; Yajnah, sacrifice; danam, charity; and tapah, austerity; are eva, verily; pavanani, the purifiers, the causes of sanctification; manisinam, of the wise, i.e. of those who do not seek results for themselves.
+18.5 Yajna-dana-tapah-karma, the practice of sacrifice, charity and austerity-this threefold practice; na tyajyam, is not to be abandoned; tat, it; is eva, surely; karyam, to be undertaken.
 
 </details>
 
@@ -23,7 +23,13 @@ title = "05 यज्ञदानतपःकर्म न"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.5॥ तमेव भगवतो निश्चयं विशेषतो निर्धारयितुं प्रश्नपूर्वकमनन्तरश्लोकप्रवृत्तिं दर्शयति -- **कः पुनरिति।** यज्ञादीनां कर्तव्यत्वे हेतुमाह -- **यज्ञ इति।**
+॥18.5॥ तमेव भगवतो निश्चयं विशेषतो निर्धारयितुं प्रश्नपूर्वकमनन्तरश्लोकप्रवृत्तिं दर्शयति -- **कः पुनरिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+यक्ञम्, ताऩम्, तबस् ऎऩ्ऱइन्द मूऩ्ऱु विदक् कर्मङ्गळै विडक्कूडादु। अदु अवसियम् सॆय्यप्पडवेण्डियदे। एऩॆऩिल् यक्ञम्, ताऩम्, तबस् ऎऩ्बवैगळ् तूय्मैप्पडुत्तु वदे। मऩीषिणाम् ऎऩ्ऱाल् पलत्तिल् इच्चै अऱ्ऱवर्गळुक्कु इवैगळ् तूय्मैप्पडुत्तुवऩ आगुम्।
 
 </details>
 
@@ -35,9 +41,15 @@ title = "05 यज्ञदानतपःकर्म न"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Why; Yajnah, sacrifice; danam, charity; and tapah, austerity; are eva, verily; pavanani, the purifiers, the causes of sanctification; manisinam, of the wise, i.e. of those who do not seek results for themselves.
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-न केवलमत्याज्यं किंतु कर्तव्यमेवेत्याह -- **कार्यमिति।** प्रतिज्ञातमेवं विभज्य हेतुं विभजते -- **कस्मादिति।**
+यज्ञादीनां कर्तव्यत्वे हेतुमाह -- **यज्ञ इति।** न केवलमत्याज्यं किंतु कर्तव्यमेवेत्याह -- **कार्यमिति।** प्रतिज्ञातमेवं विभज्य हेतुं विभजते -- **कस्मादिति।**
 
 </details>
 

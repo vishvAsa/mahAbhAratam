@@ -19,13 +19,19 @@ title = "25 ध्यानेनात्मनि पश्यन्ति"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.25॥
+॥13.25॥ यहाँ आत्मदर्शनके विषयमें ये ध्यान आदि भिन्नभिन्न साधन विकल्पसे कहे जाते हैं --, शब्दादि विषयोंसे श्रोत्रादि इन्द्रियोंको हटाकर उनका मनमें निरोध करके और मनको अन्तरात्मामें ( निरोध करके ) जो एकाग्रभावसे चिन्तन करते रहना है; उसका नाम ध्यान है। तथा जैसे बगुला ध्यान करता है जैसे पृथिवी ध्यान करती है जैसे पर्वत ध्यान करते हैं इत्यादि उपमा दी जानेके कारण तैलधाराकी भाँति निरन्तर अविच्छिन्नभावसे चिन्तन करनेका नाम ध्यान है; उस ध्यानद्वारा कितने ही योगीलोग आत्मामें -- बुद्धिमें; आत्माको यानी प्रत्यक्चेतनको आत्मासे -- ध्यानाभ्यासद्वारा शुद्ध हुए अन्तःकरणसे -- देखते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.24॥ ज्ञेयं यत्तदित्यादिना तत्-पदार्थस्त्वं-पदार्थश् चानन्तरम् एव शोधितौ तयोर् ऐक्यं चक्षेत्रज्ञं चापि मां विद्धि इत्य्-उक्तम् इदानीं तद् दृष्टि-हेतून् यथाधिकारं कथयति -- **अत्रेति।** ध्यानाख्यं साधनं किं-रूपम् इति पृच्छति -- **ध्यानं** **नामेति।** तद् रूपं वदन्नुत्तरम् आह -- **शब्दादिभ्य इति।**
+॥13.24॥ ज्ञेयं यत्तदित्यादिना तत्-पदार्थस्त्वं-पदार्थश् चानन्तरम् एव शोधितौ तयोर् ऐक्यं चक्षेत्रज्ञं चापि मां विद्धि इत्य्-उक्तम् इदानीं तद् दृष्टि-हेतून् यथाधिकारं कथयति -- **अत्रेति।** ध्यानाख्यं साधनं किं-रूपम् इति पृच्छति -- **ध्यानं** **नामेति।** तद् रूपं वदन्नुत्तरम् आह -- **शब्दादिभ्य इति।** एकाग्रतयोपसंहृत्येति संबन्धः। यच्-चिन्तनं प्रत्यक्चेतयितरीति पूर्वेणान्वयः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+त्याऩम् ऎऩ्ऱाल् सप्तम् मुदलिय वॆळिविषयङ्गळिलि रुन्दु कादु मुदलिय इन्दिरियङ्गळै मऩदिल् अडक्कि मऩदै अन्दरात्माविडत्तिल् ऒडुक्कि अदैये ऒरु मऩदुडऩ् इडैयऱादु सिन्दिप्पदु आगुम्। अव्वाऱे"त्यायदीव पग?" = कॊक्कु तियाऩिप्पदु पोल्) ("त्यायदीव प्रुत्वी त्यायन्दीव पर्वदा?' = प्रुत्वी त्याऩिप्पदु पोलुम्, मलैगळ् तियाऩिप्पदु पोलुम्) ऎऩ्ऱु उदारणङ्गळाल् कूऱप्पट्टदाल् तैलदारै पोल् तॊडर्च्चियाग इडैविडामल् ऎण्णुदल् तियाऩम्। अन्द तियाऩत्तिऩाल् पिरत्यक् आत्मावै पुत्तियिल् तियाऩत्तिऩाल् पण्ब टुत्तप्पट्ट अन्दक्करणत्तिऩाल् सिलयोगिगळ् पार्क्किऱार्गळ्।
 
 </details>
 
@@ -42,15 +48,9 @@ Through that meditation, kecit, some yogis; pasyanti, realize; the indwelling co
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
-
-यहाँ आत्मदर्शनके विषयमें ये ध्यान आदि भिन्नभिन्न साधन विकल्पसे कहे जाते हैं --, शब्दादि विषयोंसे श्रोत्रादि इन्द्रियोंको हटाकर उनका मनमें निरोध करके और मनको अन्तरात्मामें ( निरोध करके ) जो एकाग्रभावसे चिन्तन करते रहना है; उसका नाम ध्यान है। तथा जैसे बगुला ध्यान करता है जैसे पृथिवी ध्यान करती है जैसे पर्वत ध्यान करते हैं इत्यादि उपमा दी जानेके कारण तैलधाराकी भाँति निरन्तर अविच्छिन्नभावसे चिन्तन करनेका नाम ध्यान है; उस ध्यानद्वारा कितने ही योगीलोग आत्मामें -- बुद्धिमें; आत्माको यानी प्रत्यक्चेतनको आत्मासे -- ध्यानाभ्यासद्वारा शुद्ध हुए अन्तःकरणसे -- देखते हैं।
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
-एकाग्रतयोपसंहृत्येति संबन्धः। यच्-चिन्तनं प्रत्यक्चेतयितरीति पूर्वेणान्वयः। किं तच्चिन्तनमित्य् उक्ते दृष्टान्त-द्वारा श्रुत्य्-अवष्टम्भेन ध्यानं प्रपञ्चयति -- **तथेति।** विवक्षितध्यानानुरोधेनेति यावत्; आत्मानं पश्यन्ति परमात्मतयेति शेषः।
+किं तच्चिन्तनमित्य् उक्ते दृष्टान्त-द्वारा श्रुत्य्-अवष्टम्भेन ध्यानं प्रपञ्चयति -- **तथेति।** विवक्षितध्यानानुरोधेनेति यावत्; आत्मानं पश्यन्ति परमात्मतयेति शेषः।
 
 </details>
 
@@ -65,7 +65,7 @@ Through that meditation, kecit, some yogis; pasyanti, realize; the indwelling co
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Anye, others; sankhyena yogena, through Sankhya-yoga: Sankhya means thinking, 'These alities, viz sattva, rajas and tamas, are objects of my perception; I am the Self, distinct from them, a witness of their functions, eternal and different from the alities.' This Sankhya is Yoga. \[By Sankhya is meant that knowledge which arises from the foregoing reflection. This knowledge is itself called Yoga (concentration of mind) inasmuch as it is similar to Yoga in leading to the realization of the Self.\] Through that they realize the Self with the help of the internal organ. This is how it is to be construed. And anye, others; karma-yogena, through Karma-yoga-action itself being the Yoga: Action performed with the idea of dedication to God is figuratively called Yoga since it leads to Yoga.
+Anye, others; sankhyena yogena, through Sankhya-yoga: Sankhya means thinking, 'These alities, viz sattva, rajas and tamas, are objects of my perception; I am the Self, distinct from them, a witness of their functions, eternal and different from the alities.' This Sankhya is Yoga. \[By Sankhya is meant that knowledge which arises from the foregoing reflection. This knowledge is itself called Yoga (concentration of mind) inasmuch as it is similar to Yoga in leading to the realization of the Self.\] Through that they realize the Self with the help of the internal organ. This is how it is to be construed.
 
 </details>
 
@@ -77,7 +77,13 @@ Anye, others; sankhyena yogena, through Sankhya-yoga: Sankhya means thinking, 'T
 
 <details><summary>आनन्दगिरिः</summary>
 
-केचिद् इत्य् उत्तमाधिकारिणो गृह्यन्ते। मध्यमाधिकारिणो निर्दिशति -- **अन्य इति।** साङ्ख्य-शब्दितं साधनं किं नामेत्युक्ते विचार-जन्यं ज्ञानं तद् एव ज्ञानं,हेतुतया योग-तुल्यत्वाद् योगशब्दितमित्याह -- **साङ्ख्यम् इति।** अधमानधिकारिणः संगिरते -- **कर्मेति।** चित्तैकाग्र्यं योगस्तादर्थ्यं कर्मणः शुद्धि-हेतोर् अस्ति तेन गौण्या वृत्त्या योग-शब्दितं कर्मेत्याह -- **गुणत इति।**
+केचिद् इत्य् उत्तमाधिकारिणो गृह्यन्ते। मध्यमाधिकारिणो निर्दिशति -- **अन्य इति।** साङ्ख्य-शब्दितं साधनं किं नामेत्युक्ते विचार-जन्यं ज्ञानं तद् एव ज्ञानं,हेतुतया योग-तुल्यत्वाद् योगशब्दितमित्याह -- **साङ्ख्यम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वेऱु सिलर् साङ्गिय योगत्तिऩाल् पार्क्किऱार्गळ्। साङ्गि यम् ऎऩ्ऱाल् सत्तुव, रज। तमो कुणङ्गळ् ऎऩ्ऩाल् अऱियप्पडु किऱदु। आगैयाल् अवैगळैक् काट्टिलुम् वेऱाऩवऩ्। अदऩुडैय सॆयल्गळुक्कॆल्लाम् सा। नित्यऩ्, कुणङ्गळैक् काट्टिलुम् वेऱाऩवऩ् ऎऩ्ऱु ऎण्णुदल् आगुम्। इन्द साङ् गिय योगत्तिऩाल् आत्माविल् आत्मावैप् पार्क्किऱार्गळ्।
 
 </details>
 
@@ -92,7 +98,7 @@ Anye, others; sankhyena yogena, through Sankhya-yoga: Sankhya means thinking, 'T
 
 <details><summary>गम्भीरानन्दः</summary>
 
-(others realize) with the help of that (action), through purification of the mind and rise of Knowledge. \[The best among the yogis are competent for meditation (dhyana); the modiocre for reflection (Sankhya); and the lowest for Karma-yoga.\]
+And anye, others; karma-yogena, through Karma-yoga-action itself being the Yoga: Action performed with the idea of dedication to God is figuratively called Yoga since it leads to Yoga. (others realize) with the help of that (action), through purification of the mind and rise of Knowledge. \[The best among the yogis are competent for meditation (dhyana); the modiocre for reflection (Sankhya); and the lowest for Karma-yoga.\]
 
 </details>
 
@@ -104,7 +110,13 @@ Anye, others; sankhyena yogena, through Sankhya-yoga: Sankhya means thinking, 'T
 
 <details><summary>आनन्दगिरिः</summary>
 
-अपरे पश्यन्त्य् आत्मानम् आत्मनेति पूर्ववद् अनुषङ्गमङ्गीकृत्याह -- **तेनेति।**
+अधमानधिकारिणः संगिरते -- **कर्मेति।** चित्तैकाग्र्यं योगस्तादर्थ्यं कर्मणः शुद्धि-हेतोर् अस्ति तेन गौण्या वृत्त्या योग-शब्दितं कर्मेत्याह -- **गुणत इति।** अपरे पश्यन्त्य् आत्मानम् आत्मनेति पूर्ववद् अनुषङ्गमङ्गीकृत्याह -- **तेनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्ममे योगम् कर्मयोगम्, ईस्वरार्प्पण पुत्तियिऩाल् सॆय्यप्पडुम् कर्मम् योगत्तिऱ्कु सादऩमावदाल् कौणमाग योगम् ऎऩप्पडुगिऱदु। अन्द कर्मयोगत्तिऩाल् सित्तसुत्ति एऱ् पट्टु अदऩाल् ञाऩम् उण्डागि किरममाग आत्मावै आत्मा वागवे सिलर् पार्क्किऱार्गळ्।
 
 </details>
 

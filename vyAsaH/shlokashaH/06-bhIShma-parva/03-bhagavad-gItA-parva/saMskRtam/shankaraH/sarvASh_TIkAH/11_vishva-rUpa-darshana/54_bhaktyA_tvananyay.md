@@ -22,7 +22,15 @@ title = "54 भक्त्या त्वनन्यया"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.54॥ केनोपायेन तर्हि द्रष्टुं शक्यो भगवानिति पृच्छति -- **कथमिति।** शास्त्रीयज्ञानद्वारा तद्दर्शनं सफलं सिध्यतीत्याह -- **उच्यत इति।**
+॥11.54॥ केनोपायेन तर्हि द्रष्टुं शक्यो भगवानिति पृच्छति -- **कथमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पक्तियिऩाल् काणप्पडुवीर्गळॆऩिल् ऎव्विद पक्तियिऩाल् काणत्तक्कवर् ऎऩिल्-
+
+हे अर्जुऩ! पगवाऩैत् तविर वेऱु ऒरु वस्तुविल् ऎप्पॊऴुदुम् पक्ति एऱ्पडादो अदु अनन्य पक्ति। अव्वाऱेऎन्द पक्तियिऩाल् इन्दिरियङ्गळ् ऎल्लाम् वासुदेवऩैत् तविर वेऱु ऒऩ्ऱै युम् अऱिवदिल्लैयो अदुवे अऩऩ्य पक्ति। इन्द विदमाऩ पक्ति विच्वरूबत्तुडऩ् उळ्ळ नाऩ् सास्तिर मूलमागवे अऱियप्पडुगि ऱेऩ्। हे परन्दब! सास्तिरङ्गळाल् ऎऩ् विच्वरूबत्तै अऱिवदु मात्तिरमल्ल उळ्ळबडि साक्षात्कारम् अडैयवुम् मोक्षत्तै अडैयवुम् मुडियुम्।
 
 </details>
 
@@ -36,13 +44,19 @@ title = "54 भक्त्या त्वनन्यया"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That is called single-minded devotion which does not turn to anything else other than the Lord, and owing to which nothing else but Vasudeva is perceived by all the organs. With that devotion, aham sakyah, am I able; evamvidhah, in this form-in the aspect of the Cosmic form; jnatum, to to known-from the scriptures; not merely to be known from the scriptures, but also drastum, to be seen , to be realized directly; tattvena, in reality; and also pravestum, to be entered into-for attaining Liberation; parantapa, O destroyer of foes.
+That is called single-minded devotion which does not turn to anything else other than the Lord, and owing to which nothing else but Vasudeva is perceived by all the organs.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तो फिर आपके दर्शन किस प्रकार हो सकते हैं इस पर कहते हैं --, भक्तिसे दर्शन हो सकते हैं; सो किस प्रकारकी भक्तिसे हो सकते हैं; यह बतलाते हैं --, हे अर्जुन अनन्य भक्तिसे अर्थात् जो भगवान्को छोड़कर अन्य किसी पृथक् वस्तुमें कभी भी नहीं होती वह अनन्य भक्ति है एवं जिस भक्तिके कारण ( भक्तिमान् पुरुषको ) समस्त इन्द्रियोंद्वारा एक वासुदेव परमात्माके अतिरिक्त अन्य किसीकी भी उपलब्धि नहीं होती; वह अनन्य भक्ति है।
+तो फिर आपके दर्शन किस प्रकार हो सकते हैं इस पर कहते हैं --, भक्तिसे दर्शन हो सकते हैं; सो किस प्रकारकी भक्तिसे हो सकते हैं; यह बतलाते हैं --, हे अर्जुन अनन्य भक्तिसे अर्थात् जो भगवान्को छोड़कर अन्य किसी पृथक् वस्तुमें कभी भी नहीं होती वह अनन्य भक्ति है एवं जिस भक्तिके कारण ( भक्तिमान् पुरुषको ) समस्त इन्द्रियोंद्वारा एक वासुदेव परमात्माके अतिरिक्त अन्य किसीकी भी उपलब्धि नहीं होती; वह अनन्य भक्ति है। ऐसी अनन्य भक्तिद्वारा इस प्रकारके रूपवाला अर्थात् विश्वरूपवाला मैं परमेश्वर शास्त्रोंद्वारा जाना जा सकता हूँ।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+शास्त्रीयज्ञानद्वारा तद्दर्शनं सफलं सिध्यतीत्याह -- **उच्यत इति।**
 
 </details>
 
@@ -54,15 +68,23 @@ That is called single-minded devotion which does not turn to anything else other
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+With that devotion, aham sakyah, am I able; evamvidhah, in this form-in the aspect of the Cosmic form; jnatum, to to known-from the scriptures; not merely to be known from the scriptures, but also drastum, to be seen , to be realized directly; tattvena, in reality; and also pravestum, to be entered into-for attaining Liberation; parantapa, O destroyer of foes.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसी अनन्य भक्तिद्वारा इस प्रकारके रूपवाला अर्थात् विश्वरूपवाला मैं परमेश्वर शास्त्रोंद्वारा जाना जा सकता हूँ।
+केवल शास्त्रोंद्वारा जाना जा सकता हूँ इतना ही नहीं; हे परन्तप तत्त्वसे देखा भी जा सकता हूँ अर्थात् साक्षात् भी किया जा सकता हूँ और प्राप्त भी किया जा सकता हूँ अर्थात् मोक्ष भी प्राप्त करा सकता हूँ।   
+  
+,
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-न भक्तिमात्रं तत्र हेतुरिति तुशब्दार्थं स्फुटयति -- **किमित्यादिना।** अन्यां।
+न भक्तिमात्रं तत्र हेतुरिति तुशब्दार्थं स्फुटयति -- **किमित्यादिना।**
 
 </details>
 
@@ -79,17 +101,15 @@ Now the essential purport of the whole scripture, the Gita, which is meant for L
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-केवल शास्त्रोंद्वारा जाना जा सकता हूँ इतना ही नहीं; हे परन्तप तत्त्वसे देखा भी जा सकता हूँ अर्थात् साक्षात् भी किया जा सकता हूँ और प्राप्त भी किया जा सकता हूँ अर्थात् मोक्ष भी प्राप्त करा सकता हूँ।  
-  
-,
+अन्यां। भक्तिमेव व्यनक्ति -- **सर्वैरिति।**
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-भक्तिमेव व्यनक्ति -- **सर्वैरिति।**
+इप्पॊऴुदु कीदासास्तिरत्तिऩ् मुऴुवदिऩ् सारमाऩ मोक्षत्तै अडैवदऱ्काऩ अऩुष्ट्टिक्कप्पडवेण्डियवै कळै तिरट्टिक् कूऱुगिऱार्-
 
 </details>
 

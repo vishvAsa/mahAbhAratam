@@ -13,7 +13,7 @@ title = "58 यदा संहरते"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.58 And besides, yada, when; ayam, this one, the sannyasin practising steadfastness in Knowledge; samharate, fully withdraws; \['Fully' suggests absolute firmness in withdrawal, and 'withdraws' suggests full control over the organs\] indriyani, the senses; indriya-arthhyah, from all the objects of the senses; iva, as; kurmah, a tortoise; sarvasah, wholly (withdraws); angani, its limbs, from all sides out of fear; when the man engaged in steadfastness to Knowledge withdraws thus, then tasya, his; prajna, wisdom; pratisthita, remains established (the meaning of this portion has already been explained). As to that, \[That is , so far as the phenomenal world is concerned.\] the organs of a sick person, too, cease to be active when the refrains from sense-objects; they get fully withdrawn like the limbs of a tortoise. but not so the hankering for those objects.
+2.58 And besides, yada, when; ayam, this one, the sannyasin practising steadfastness in Knowledge; samharate, fully withdraws; \['Fully' suggests absolute firmness in withdrawal, and 'withdraws' suggests full control over the organs\] indriyani, the senses; indriya-arthhyah, from all the objects of the senses; iva, as; kurmah, a tortoise; sarvasah, wholly (withdraws); angani, its limbs, from all sides out of fear; when the man engaged in steadfastness to Knowledge withdraws thus, then tasya, his; prajna, wisdom; pratisthita, remains established (the meaning of this portion has already been explained).
 
 </details>
 
@@ -27,7 +27,13 @@ title = "58 यदा संहरते"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.58॥ जिज्ञासोर् एव कर्तव्यान्तरं सूचयति **किञ्चेति।** इन्द्रियाणां विषयेभ्यो वैमुख्यस्य प्रज्ञास्थैर्ये कारणत्वाद् आदौ जिज्ञासुना तद् अनुष्ठेयमित्याह **यद् एति।** मुमुक्षुणा मोक्षहेतुं प्रज्ञां प्रार्थयमानेन सर्वेभ्यो विषयेभ्यः सर्वाणीन्द्रियाणि विमुखानि कर्तव्यानीति श्लोक-व्याख्यानेन कथयति **यद् एत्यादिना।**
+॥2.58॥ जिज्ञासोर् एव कर्तव्यान्तरं सूचयति **किञ्चेति।** इन्द्रियाणां विषयेभ्यो वैमुख्यस्य प्रज्ञास्थैर्ये कारणत्वाद् आदौ जिज्ञासुना तद् अनुष्ठेयमित्याह **यद् एति।** मुमुक्षुणा मोक्षहेतुं प्रज्ञां प्रार्थयमानेन सर्वेभ्यो विषयेभ्यः सर्वाणीन्द्रियाणि विमुखानि कर्तव्यानीति श्लोक-व्याख्यानेन कथयति **यद् एत्यादिना।** उपसंहारः स्व-वशत्वापादनं तस्य च सम्यक्त्वमतिदृढत्वम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आमैयाऩदु ऎव्वाऱु पयत्तिऩाल् ऎल्लाप्पक्कङ्गळिलुम् तऩ् अङ्गङ्गळै ऎल्लाम् उळ् इऴुत्तुक्कॊळ्गिऱदो, अव्वाऱु ञाऩनिष्ट्टैयिल् ईडुबट्ट सन्नियासियाऩ ञाऩनिष्ट्टऩ् इन्दिरियङ्गळै ऎल्ला विषयङ्गळिलिरुन्दुम् उळ्ळे इऴुत्तुक् कॊळ्गिऱाऩ्। अप्पडिप्पट्टवऩुडैय पिरक्ञैयाऩदु (ञाऩमाऩदु) स्तिरमाग इरुक्किऱदु।
 
 </details>
 
@@ -42,7 +48,7 @@ title = "58 यदा संहरते"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-How that (hankering) gets completely withdrawn is being stated:
+As to that, \[That is , so far as the phenomenal world is concerned.\] the organs of a sick person, too, cease to be active when the refrains from sense-objects; they get fully withdrawn like the limbs of a tortoise. but not so the hankering for those objects. How that (hankering) gets completely withdrawn is being stated:
 
 </details>
 
@@ -54,9 +60,15 @@ How that (hankering) gets completely withdrawn is being stated:
 
 <details><summary>आनन्दगिरिः</summary>
 
-उपसंहारः स्व-वशत्वापादनं तस्य च सम्यक्त्वमतिदृढत्वम्। अयम् इति प्रकृत-स्थित-प्रज्ञ-ग्रहणं व्यावर्तयति **ज्ञान-निष्ठायाम् इति।** इन्द्रियोपसंहारस्य प्रलय-रूपत्वं व्यावर्त्य  
+अयम् इति प्रकृत-स्थित-प्रज्ञ-ग्रहणं व्यावर्तयति **ज्ञान-निष्ठायाम् इति।** इन्द्रियोपसंहारस्य प्रलय-रूपत्वं व्यावर्त्य  
 संकोचात्मकत्वं दृष्टान्तेन दर्शयति **कूर्म इति।** दृष्टान्तं व्याकरोति **यथेति।** दार्ष्टान्तिके योजयन्ज्ञान-निष्ठापदं तत्र प्रवर्तयति **एवम् इति।** इन्द्रियाणां विषयेभ्यो वैमुख्य-करणं प्रज्ञास्थैर्य-हेतुर् इत्युक्तमुपसंहरति **तस्येति।  
 **
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विषयङ्गळिल् ईडुबाडु अऱ्ऱनोयाळिक्कुम् इन्दिरियङ्गळ् आमैयिऩ् अङ्गङ्गळ्बोल् ऒडुङ्गुगिऩ्ऱऩ। आऩालुम् रागमाऩदु नीङ्गविल्लै। अन्द आसै ऎव्वाऱु ऒडुङ्गुम् ऎऩ्ऱु कूऱप् पडुगिऱदु
 
 </details>
 

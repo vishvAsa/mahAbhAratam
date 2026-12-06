@@ -11,19 +11,25 @@ title = "04 यजन्ते सात्त्विका"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-17.4 Sattvikah, those having the sattva ality, those steadfast in sattva; yajante, worship; devan, the gods; rajasah, those having rajas; (worship) yaksa-raksamsi, the demi-gods and ogres; and anye, other; janah, people; tamasah, possessed of tamas; yajante, worship; pretan, ghosts; and bhuta-ganan, the hosts of spirits-Sapta-matrkas (the Seven Mothers) and others. Thus, in the context of abandonment of scriptural injunctions, the states of sattva etc. have been determined through their effects.
+17.4 Sattvikah, those having the sattva ality, those steadfast in sattva; yajante, worship; devan, the gods; rajasah, those having rajas; (worship) yaksa-raksamsi, the demi-gods and ogres; and anye, other; janah, people; tamasah, possessed of tamas; yajante, worship; pretan, ghosts; and bhuta-ganan, the hosts of spirits-Sapta-matrkas (the Seven Mothers) and others.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥17.4॥
+॥17.4॥ इसलिये कार्यरूप चिह्नसे अर्थात् ( उन श्रद्धाओंके कारण होनेवाली ) देवादिकी पूजासे;,सात्त्विक आदि निष्ठाओंका अनुमान कर लेना चाहिये; यह कहते हैं --, सात्त्विक निष्ठावाले पुरुष देवोंका पूजन करते हैं; राजसी पुरुष यक्ष और राक्षसोंका तथा अन्य जो तामसी मनुष हैं; वे प्रेतों और सप्तमातृकादि भूतगणोंका पूजन किया करते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.4॥
+॥17.4॥ तथापि कथं सत्त्वादि-निष्ठा यथोक्तस्य पुरुषस्य ज्ञातुं शक्येत्याशङ्क्याह -- **ततश् चेति।** अधिकृतस्य पुरुषस्य श्रद्धा-प्रधानत्वाद् इति यावत्; देवा वस्वादयः; यक्षाः कुबेर् आदयः; रक्षांसि नैः तादयः; स्व-धर्मात् प्रच्युता विप्रादयो देह-पाताद् ऊर्ध्वं वायु-देहमापन्नाः प्रेताः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सात्वीग निष्ट्टै उडैयवर्गळ् तेवदादि पूजै सॆय्गिऱार्गळ्। राजसी पुरुषर्गळ्, यक्षर्गळ्, राक्षसर्गळ् इवर्गळै पूजै सॆय्गिऱार्गळ्। अव्वाऱेदामसी पुरुषर्गळ् पिरेदङ्गळै युम्, सप्तमात्रुक्कळागिय पूदगणङ्गळैयुम् पूजै सॆय्गिऱार्गळ्।
 
 </details>
 
@@ -38,13 +44,19 @@ title = "04 यजन्ते सात्त्विका"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As regards that, it is only one in thousands who, being established in sattva, becomes devoted to the adoration of gods. But, to be sure, creatures are mostly rooted deeply in rajas or tamas.
+Thus, in the context of abandonment of scriptural injunctions, the states of sattva etc. have been determined through their effects. As regards that, it is only one in thousands who, being established in sattva, becomes devoted to the adoration of gods. But, to be sure, creatures are mostly rooted deeply in rajas or tamas.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तथापि कथं सत्त्वादि-निष्ठा यथोक्तस्य पुरुषस्य ज्ञातुं शक्येत्याशङ्क्याह -- **ततश् चेति।** अधिकृतस्य पुरुषस्य श्रद्धा-प्रधानत्वाद् इति यावत्; देवा वस्वादयः; यक्षाः कुबेर् आदयः; रक्षांसि नैः तादयः; स्व-धर्मात् प्रच्युता विप्रादयो देह-पाताद् ऊर्ध्वं वायु-देहमापन्नाः प्रेताः।
+एभ्यश्च यथायथमाराध्य-देवादयः सात्त्विक-राजस-तामसान् प्रकामान् प्रयच्छन्तीति सामर्थ्याद् अवगन्तव्यम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु सत्तुवादि निष्ट्टैगळ् (सिरत्तैगळ्) कारियत्तै वैत्तु निर्णयम् सॆय्यप्पट्टदु। आयिरम् मऩिदर्गळुळ् ऒरु वऩ् सास्त्र विदियै विट्टालुम् तेवदादि पूजैगळै सॆय्दवऩाय् सात्वीग सिरत्तै (निष्ट्टै) उडैयवऩाय् इरुक्किऱाऩ्। मऩिदर्गळ् अदिगमाग राजसी, तामसी, निष्ट्टै(सिरत्तै) उडैय वर्गळाय् इरुक्किऱार्गळ्-
 
 </details>
 
@@ -58,18 +70,6 @@ As regards that, it is only one in thousands who, being established in sattva, b
 <details><summary>गम्भीरानन्दः</summary>
 
 How;
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-इसलिये कार्यरूप चिह्नसे अर्थात् ( उन श्रद्धाओंके कारण होनेवाली ) देवादिकी पूजासे;,सात्त्विक आदि निष्ठाओंका अनुमान कर लेना चाहिये; यह कहते हैं --, सात्त्विक निष्ठावाले पुरुष देवोंका पूजन करते हैं; राजसी पुरुष यक्ष और राक्षसोंका तथा अन्य जो तामसी मनुष हैं; वे प्रेतों और सप्तमातृकादि भूतगणोंका पूजन किया करते हैं।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-एभ्यश्च यथायथमाराध्य-देवादयः सात्त्विक-राजस-तामसान् प्रकामान् प्रयच्छन्तीति सामर्थ्याद् अवगन्तव्यम्।
 
 </details>
 

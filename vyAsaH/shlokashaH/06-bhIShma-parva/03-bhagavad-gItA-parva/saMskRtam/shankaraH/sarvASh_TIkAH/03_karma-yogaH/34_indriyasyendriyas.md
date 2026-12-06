@@ -12,19 +12,29 @@ title = "34 इन्द्रियस्येन्द्रियस्य�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.34 Raga-dvesau, attraction and repulsion, in the following manner-attraction towards desirable things, and repulsion against undesirable things; (vyavasthitau, are ordained,) are sure to occur, arthe, with regard to objects such as sound etc.; indriyasya indriyasya, of all the organs, with regard to each of the organs. As to that, the scope of personal effort and scriptural purpose are being stated as follows: One who is engaged in the subject-matter of the scriptures should, in the very beginning, not come under the influence of love and hatred.
+3.34 Raga-dvesau, attraction and repulsion, in the following manner-attraction towards desirable things, and repulsion against undesirable things; (vyavasthitau, are ordained,) are sure to occur, arthe, with regard to objects such as sound etc.; indriyasya indriyasya, of all the organs, with regard to each of the organs.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.34॥
+॥3.34॥ यदि सभी जीव अपनीअपनी प्रकृतिके अनुरूप ही चेष्टा करते हैं प्रकृतिसे रहित कोई है ही नहीं तब तो पुरुषके प्रयत्नकी आवश्यकता न रहनेसे विधिनिषेध बतलानेवाला शास्त्र निरर्थक होगा इसपर यह कहते हैं इन्द्रिय इन्द्रियके अर्थमें अर्थात् सभी इन्द्रियोंके शब्दादि विषयोंमें राग और द्वेष स्थित हैं अर्थात् इष्टमें राग और अनिष्टमें द्वेष ऐसे प्रत्येक इन्द्रियके विषयमें राग और द्वेष दोनों अवश्य रहते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.34॥ सर्वस्य भूत-वर्गस्य प्रकृति-वश-वर्तित्वे लौकिक-वैदिक-पुरुष-कार-विषयाभावाद् विधि-निषेधानर्थक्यम् इति शङ्कते **यदीति।** ननु यस्य न प्रकृतिर् अस्ति तस्य पुरुषकार-संभवाद् अर्थवत्त्वं तद् विषये विधि-निषेधयोर् भविष्यति नेत्याह **न चेति।** शङ्कित-दोषं श्लोकेन परिहरति **इदम् इत्य्-आदिना।**
+॥3.34॥ सर्वस्य भूत-वर्गस्य प्रकृति-वश-वर्तित्वे लौकिक-वैदिक-पुरुष-कार-विषयाभावाद् विधि-निषेधानर्थक्यम् इति शङ्कते **यदीति।** ननु यस्य न प्रकृतिर् अस्ति तस्य पुरुषकार-संभवाद् अर्थवत्त्वं तद् विषये विधि-निषेधयोर् भविष्यति नेत्याह **न चेति।** शङ्कित-दोषं श्लोकेन परिहरति **इदम् इत्य्-आदिना।** वीप्सायाः सर्व-करणागोचरत्वं दर्शयति **सर्वेति।** प्रत्यर्थं राग-द्वेषयोर् अव्यवस्थायाः  
+प्राप्तौ प्रत्यादिशति **इष्ट इति।** प्रतिविषयं विभागेन तयोर् अन्यतरस्यावश्यकत्वेऽपि  
+पुरुषकार-विषयाभावप्रयुक्त्या प्राग्-उक्तं दूषणं कथं समाधेयमित्याशङ्क्याह **तत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला इन्दिरियङ्गळुक्कुम् सप्तादि विषयङ्गळिल् इष्ट्टमाऩ विषयत्तिल् रागमुम्, अनिष्ट्टमाऩ विषयत्तिल् तुवेषमुम् एऱ्पडुवदिऩाल् ऒव्वॊरु इन्दिरिय विषयत्तिलुम् राग, त्वेषमाऩदु अवसियम् एऱ्पडुम्।
+
+अङ्गु पुरुषप् पिरयत्तिऩत्तैयुम्, सास्तिरत्तिऩुडैय अवसियत्तैप् पऱ्ऱिय विषयत्तैयुम् कूऱुगिऱार्।
 
 </details>
 
@@ -38,21 +48,21 @@ title = "34 इन्द्रियस्येन्द्रियस्य�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For, that which is the nature of a person impels him to his actions, verily under the influence eof love and hatred. And then follow the rejection of one's own duty and the undertaking of somody else's duty.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-यदि सभी जीव अपनीअपनी प्रकृतिके अनुरूप ही चेष्टा करते हैं प्रकृतिसे रहित कोई है ही नहीं तब तो पुरुषके प्रयत्नकी आवश्यकता न रहनेसे विधिनिषेध बतलानेवाला शास्त्र निरर्थक होगा इसपर यह कहते हैं इन्द्रिय इन्द्रियके अर्थमें अर्थात् सभी इन्द्रियोंके शब्दादि विषयोंमें राग और द्वेष स्थित हैं अर्थात् इष्टमें राग और अनिष्टमें द्वेष ऐसे प्रत्येक इन्द्रियके विषयमें राग और द्वेष दोनों अवश्य रहते हैं। वहाँ पुरुषप्रयत्नकी और शास्त्रकी आवश्यकताका विषय इस प्रकार बतलाते हैं शास्त्रानुसार बर्तनेमें लगे हुए मनुष्यको चाहिये कि वह पहलेसे ही रागद्वेषके वशमें न हो।
+As to that, the scope of personal effort and scriptural purpose are being stated as follows: One who is engaged in the subject-matter of the scriptures should, in the very beginning, not come under the influence of love and hatred. For, that which is the nature of a person impels him to his actions, verily under the influence eof love and hatred.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-वीप्सायाः सर्व-करणागोचरत्वं दर्शयति **सर्वेति।** प्रत्यर्थं राग-द्वेषयोर् अव्यवस्थायाः  
-प्राप्तौ प्रत्यादिशति **इष्ट इति।** प्रतिविषयं विभागेन तयोर् अन्यतरस्यावश्यकत्वेऽपि  
-पुरुषकार-विषयाभावप्रयुक्त्या प्राग्-उक्तं दूषणं कथं समाधेयमित्याशङ्क्याह **तत्रेति।** तयोर् इत्याद्य्-अवतारितं भागं विभजते **शास्त्रार्थ इति।** प्रकृति-वशत्वाज्जन्तोर् नैव नियोज्यत्वमित्याशङ्क्याह **या** **हीति।**
+तयोर् इत्याद्य्-अवतारितं भागं विभजते **शास्त्रार्थ इति।** प्रकृति-वशत्वाज्जन्तोर् नैव नियोज्यत्वमित्याशङ्क्याह **या** **हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सास्तिर विषयत्तिल् पिरविर्त्तित्तवऩ् मुदलिलेये (मुऩ्बे) रागदुवेषङ्गळिऩ् वसम् आगक्कूडादु।
+
+ऎन्द ऒरु पुरुषऩुडैय सुबावमाऩदु (पिरगिरुदियाऩदु) रागत्वेष पूर्वगमाग मऩुष्यऩै तऩ्ऩुडैय कारियत्तिल् ईडुबडुत्तुगिऱदो अप्पॊऴुदु सुव तर्मत्तै विट्टु परदर्म अऩुष्ट्टाऩत्तिल् ईडुबडुत्तुगिऱदु।
 
 </details>
 
@@ -67,13 +77,13 @@ For, that which is the nature of a person impels him to his actions, verily unde
 
 <details><summary>गम्भीरानन्दः</summary>
 
-On the other hand, when a person controls love and hatred with the help of their opposites \[Ignorance, the cause of love and hatred, has discrimination as its opposite.\], then he becomes mindful only of the scriptural teachings; he ceases to be led by his nature.
+And then follow the rejection of one's own duty and the undertaking of somody else's duty. On the other hand, when a person controls love and hatred with the help of their opposites \[Ignorance, the cause of love and hatred, has discrimination as its opposite.\], then he becomes mindful only of the scriptural teachings; he ceases to be led by his nature.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अभिप्राय यह कि मनुष्यकी जो प्रकृति है वह रागद्वेषपूर्वक ही अपने कार्यमें मनुष्यको नियुक्त करती है।
+वहाँ पुरुषप्रयत्नकी और शास्त्रकी आवश्यकताका विषय इस प्रकार बतलाते हैं शास्त्रानुसार बर्तनेमें लगे हुए मनुष्यको चाहिये कि वह पहलेसे ही रागद्वेषके वशमें न हो। अभिप्राय यह कि मनुष्यकी जो प्रकृति है वह रागद्वेषपूर्वक ही अपने कार्यमें मनुष्यको नियुक्त करती है। तब स्वाभाविक ही स्वधर्मका त्याग और परधर्मका अनुष्ठान होता है। परंतु जब यह जीव प्रतिपक्षभावनासे रागद्वेषका संयम कर लेता है तब केवल शास्त्रदृष्टिवाला हो जाता है फिर यह प्रकृतिके वशमें नहीं रहता।
 
 </details>
 
@@ -82,6 +92,12 @@ On the other hand, when a person controls love and hatred with the help of their
 राग-द्वेष-द्वारा प्रकृति-वश-वर्तित्वे  
 स्व-धर्म-त्यागादि दुर्वारमित्य् उक्तम् इदानीं विवेक-विज्ञानेन रागादि-निवारणे शास्त्रीय-दृष्ट्या प्रकृति-पारवश्यं परिहर्तुं शक्यमित्याह **यद् एति।** मिथ्या-ज्ञान-निबन्धनौ हि राग-द्वेषौ तत्-प्रतिपक्षत्वं विवेक-विज्ञानस्य  
 मिथ्या-ज्ञान-विरोधित्वाद् अवधेयम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎप्पॊऴुदु रागत्वेषत्तै तडुत्तु निऱुत्तुगिऱाऩो अप्पॊऴुदु अन्द पुरुषऩुक्कु सास्त्तिर त्रुष्ट्टि एऱ्पडुगिऱदु। अवऩ् पिरगिरुदि वसमागिऱदिल्लै।
 
 </details>
 
@@ -94,26 +110,7 @@ On the other hand, when a person controls love and hatred with the help of their
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore, na agacchet, one should not come; vasam, under the sway; tayoh, of these two, of love and hatred; hi because; tau, they; are asya, his, this person's pari-panthinau, adversaries, who, like robbers, put obstacles on his way to Liberation. This is the meaning. In this world, one impelled by love and hatred misinterprets even the teaching of the scriptures, and thinks that somody else's duty, too, has to be undertaken just because it is a duty!
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-तब स्वाभाविक ही स्वधर्मका त्याग और परधर्मका अनुष्ठान होता है। परंतु जब यह जीव प्रतिपक्षभावनासे रागद्वेषका संयम कर लेता है तब केवल शास्त्रदृष्टिवाला हो जाता है फिर यह प्रकृतिके वशमें नहीं रहता।
-
-</details>
-
-</details>
-
-  
-तत्र रागद्वेष-प्रयुक्तो मन्यते शास्त्रार्थमप्यन्यथा परधर्मो ऽपि धर्मत्वात् अनुष्ठेय एव इति तद् असत्
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-That is wrong:
+Therefore, na agacchet, one should not come; vasam, under the sway; tayoh, of these two, of love and hatred; hi because; tau, they; are asya, his, this person's pari-panthinau, adversaries, who, like robbers, put obstacles on his way to Liberation. This is the meaning.
 
 </details>
 
@@ -126,6 +123,31 @@ That is wrong:
 <details><summary>आनन्दगिरिः</summary>
 
 राग-द्वेषयोर् मूल-निवृत्त्या निवृत्तौ प्रतिबन्ध-ध्वंसे कार्य-सिद्धिमभिसंधायोक्तं **तद् एति।** एव कारस्यान्य-योग-व्यवच्छेदकत्वं दर्शयति **नेति।** पूर्वोक्तं नियोगमुपसंहरति **तस्माद् इति।** तत्र हेतुम् आह **यत इति।** हि शब्दोपात्तो हेतुर् यत इति प्रकटितः स च पूर्वेण तच्छब्देन संबन्धनीयः। पुरुष-परिपन्थित्वम् एव तयोः सोदाहरणं स्फोरयति **श्रेयोमार्गस्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् अन्द रागदुवेषङ्गळ् वसम् आगक्कूडादु। एऩ्ऎऩिल् अन्द पुरुषऩुडैय मेलाऩ मार्क्कत्तिल् तडैयै उण्डाक्कुगिऩ्ऱदिरुडर्गळैप् पोल्, अवै (रागत्तुवेषम्) उळ्ळऩ ऎऩ्बदु पॊरुळ्।
+
+</details>
+
+</details>
+
+  
+तत्र रागद्वेष-प्रयुक्तो मन्यते शास्त्रार्थमप्यन्यथा परधर्मो ऽपि धर्मत्वात् अनुष्ठेय एव इति तद् असत्
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+In this world, one impelled by love and hatred misinterprets even the teaching of the scriptures, and thinks that somody else's duty, too, has to be undertaken just because it is a duty! That is wrong:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+रागदुवेषमुडैय पुरुषऩ् परदर्ममुम् सास्तिरत्तिल् कूऱिय तर्मम्दाऩ्। आगैयाल् तऩ्ऩाल् अऩुष्टिक्क वेण्डियदुदाऩ् ऎऩ्ऱु सास्तिरत्तिऩ् अर्त्तत्तै माऱाग पुरिन्दुगॊळ्गिऱाऩ्। अदु सरियऩ्ऱु–
 
 </details>
 

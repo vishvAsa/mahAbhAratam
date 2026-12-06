@@ -10,21 +10,21 @@ title = "25 मानापमानयोस्तुल्यस्तुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-14.25 Further, tulyah, he who is the same, unperturbed; mana-apamanayoh, under honour and dishonour; tulyah, who is eally disposed; mitra-ari-paksayoh, both towards the side of the friend and of the foe-although from their own standpoint some may be unattached, still, in others' view they may appear to be siding either with friends or foes; hence it is said, 'eally disposed both towards the side of the friend and of the foe'; sarva-arambha-parityagi, who has renounced all enterprise (-those which are undertaken are arambhah, actions intended for seen or unseen results-), i.e. who is apt to give up all undertakings, who has given up all actions other than those needed merely for the maintenance of the body; sah, he; ucyate, is said to have; gunatitah, gone beyond the alities.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.25॥
+॥14.25॥ तथा --, जो मान और अपमानमें समान अर्थात् निर्विकार रहता है तथा मित्र और शत्रुपक्षके लिये तुल्य है। यद्यपि कोईकोई पुरुष अपने विचारसे तो उदासीन होते हैं; परंतु दूसरोंकी समझसे वे मित्र या शत्रुपक्षवालेसे ही होते हैं इसलिये कहते हैं कि जो मित्र और शत्रुपक्षके लिये तुल्य है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.25॥ इतश् च गुणातीतः शक्यो ज्ञातुम् इत्य् आह -- **किञ्चेति।**
+॥14.25॥ इतश् च गुणातीतः शक्यो ज्ञातुम् इत्य् आह -- **किञ्चेति।** मानः सत्-कारस् तिरस्कारो ऽपमानः। पर-दृष्ट्या यौ सखिशत्रू तयोः पक्षयोर् निर्विशेषो न कस्यचित् पक्षे तिष्ठतीत्याह -- **तुल्य इति।** विदुषो मित्रादि-बुद्ध्यभावात्तुल्यो मित्रारिपक्षयोर् इत्ययुक्तमित्याशङ्क्याह -- **यद्य् अपीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+माऩ अवमाऩङ्गळै सममाय् पार्प्पवऩ्। माऱुबाडु अऱ्ऱ वऩ्।अव्वाऱे नण्बऩिडत्तिलुम् ऎदिरियिऩिडत्तिलुम् सममाय् पार्प्पवऩ्। ऒरुवऩ् तऩ्ऩुडैय अबिप्पिरायत्तिल् उदासीऩऩाय् इरुन्दालुम् पिऱरुक्कु अवऩ् नण्बऩ् अल्लदु विरोदि पक्कम् इरुक्किऱाऩ् ऎऩ्ऱु करुदुवदाल् इङ्गु नण्बऩ् अल्लदु विरोदियिऩ् पक्कम् इरुप्पदु पोल् ऎऩ्ऱु कूऱुगिऱार्।
 
 </details>
 
@@ -40,19 +40,25 @@ title = "25 मानापमानयोस्तुल्यस्तुल�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The disciplines leading to the state of transcendence of the alities, which have been stated (in the verses) beginning from 'he who, sitting like one indifferent,' and ending with 'he is said to have gone beyond the alities,' have to be practised by a monk, a seeker of Liberation, so long as they are to be achieved through effort.
+14.25 Further, tulyah, he who is the same, unperturbed; mana-apamanayoh, under honour and dishonour; tulyah, who is eally disposed; mitra-ari-paksayoh, both towards the side of the friend and of the foe-although from their own standpoint some may be unattached, still, in others' view they may appear to be siding either with friends or foes; hence it is said, 'eally disposed both towards the side of the friend and of the foe'; sarva-arambha-parityagi, who has renounced all enterprise (-those which are undertaken are arambhah, actions intended for seen or unseen results-), i.e. who is apt to give up all undertakings, who has given up all actions other than those needed merely for the maintenance of the body; sah, he; ucyate, is said to have; gunatitah, gone beyond the alities.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा --, जो मान और अपमानमें समान अर्थात् निर्विकार रहता है तथा मित्र और शत्रुपक्षके लिये तुल्य है। यद्यपि कोईकोई पुरुष अपने विचारसे तो उदासीन होते हैं; परंतु दूसरोंकी समझसे वे मित्र या शत्रुपक्षवालेसे ही होते हैं इसलिये कहते हैं कि जो मित्र और शत्रुपक्षके लिये तुल्य है।
+तथा जो सारे आरम्भोंका त्याग करनेवाला है। दृष्ट और अदृष्ट फलके लिये जानेवाले कर्मोंका नाम आरम्भ है; ऐसे समस्त आरम्भोंका त्याग करनेका जिसका स्वभाव है वह सर्वारम्भपरित्यागी है अर्थात् जो केवल शरीरधारणके लिये आवश्यक कर्मोंके सिवा सारे कर्मोंका त्याग कर देनेवाला है; वह पुरुष गुणातीत कहलाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-मानः सत्-कारस् तिरस्कारो ऽपमानः। पर-दृष्ट्या यौ सखिशत्रू तयोः पक्षयोर् निर्विशेषो न कस्यचित् पक्षे तिष्ठतीत्याह -- **तुल्य इति।** विदुषो मित्रादि-बुद्ध्यभावात्तुल्यो मित्रारिपक्षयोर् इत्ययुक्तमित्याशङ्क्याह -- **यद्य् अपीति।** सर्व-कर्म-त्यागे देह-धारणम् अपि निमित्ताभावान्न स्यादित्याशङ्क्याह -- **देहेति।**
+सर्व-कर्म-त्यागे देह-धारणम् अपि निमित्ताभावान्न स्यादित्याशङ्क्याह -- **देहेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तिरुष्ट्ट पलऩ्, अदिरुष्ट्ट पलऩ्गळैत् तरक्कूडिय कर्माक्कळै विट्टॊऴित्तवऩ्, सर्वारम्बम् ऎऩ्ऱाल् इगबर लोग पलऩ्गळैक् कॊडुक्कुम् कर्माक्कळैक् कुऱिक्किऱदु। अदै विट्टॊऴित्तवऩ्। तेहत्तै ताङ्गुवदऱ्काग मट्टुमे उळ्ळ कर्मङ्गळैक् काट्टिलुम् मऱ्ऱ कर्मङ्गळै विट्टॊऴित्त वऩ् सर्वगर्मबरित्यागि। अवऩ् कुणादीदऩ् ऎऩप्पडुगिऱाऩ्।
 
 </details>
 
@@ -66,19 +72,25 @@ The disciplines leading to the state of transcendence of the alities, which have
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But when they become firmly ingrained, they become the indications, perceivable to himself, of a monk who has transcended the alities.
+The disciplines leading to the state of transcendence of the alities, which have been stated (in the verses) beginning from 'he who, sitting like one indifferent,' and ending with 'he is said to have gone beyond the alities,' have to be practised by a monk, a seeker of Liberation, so long as they are to be achieved through effort. But when they become firmly ingrained, they become the indications, perceivable to himself, of a monk who has transcended the alities. Now the Lord gives the reply to the estion, 'And how does he transcend the alties;'
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा जो सारे आरम्भोंका त्याग करनेवाला है। दृष्ट और अदृष्ट फलके लिये जानेवाले कर्मोंका नाम आरम्भ है; ऐसे समस्त आरम्भोंका त्याग करनेका जिसका स्वभाव है वह सर्वारम्भपरित्यागी है अर्थात् जो केवल शरीरधारणके लिये आवश्यक कर्मोंके सिवा सारे कर्मोंका त्याग कर देनेवाला है; वह पुरुष गुणातीत कहलाता है। उदासीनवत् यहाँसे लेकर गुणातीतः स उच्यते यहाँतक जो भाव बतलाये गये हैं; वे सब जबतक प्रयत्नसे सम्पादन करनेयोग्य रहते हैं; तबतक तो मुमुक्षु -- संन्यासीके लिये अनुष्ठान करनेयोग्य गुणातीतत्वप्राप्तिके साधन हैं और जब वे स्थिर हो जाते हैं; तो गुणातीत संन्यासीके स्वसंवेद्य लक्षण बन जाते हैं।
+उदासीनवत् यहाँसे लेकर गुणातीतः स उच्यते यहाँतक जो भाव बतलाये गये हैं; वे सब जबतक प्रयत्नसे सम्पादन करनेयोग्य रहते हैं; तबतक तो मुमुक्षु -- संन्यासीके लिये अनुष्ठान करनेयोग्य गुणातीतत्वप्राप्तिके साधन हैं और जब वे स्थिर हो जाते हैं; तो गुणातीत संन्यासीके स्वसंवेद्य लक्षण बन जाते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 उक्त-विशेषणो गुणातीतो ज्ञातव्य इत्य् आह -- **गुणेति।** यद् उक्तम् उपेक्षकत्वादि तद् विद्योदयात् पूर्वं यत्न-साध्यं विद्याधिकारिणा ज्ञान-साधनत्वेनानुष्ठेयमुत्पन्नायां तु विद्यायां जीवन्मुक्तस्योक्त-धर्म-जातं स्थिरीभूतं स्वानुभव-सिद्ध-लक्षणत्वेन तिष्ठतीत्युक्ते धर्म-जाते विभागं दर्शयति -- **उदासीनवद् इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उदासीऩवत् ऎऩ्ऱ स्लोगम् मुदल् कुणादीद उच्यदे ऎऩ्ऱु इऱुदि वरैयिलुम्(ऎदु) कूऱप्पट्टदो अदु पिरयत्ऩत्ताल् सम्बादिक्कत्तक्कदु। मुमूक्षवागिय सन्नियासियिऩाल् अऩुष्ट् टाऩम् सॆय्वदु कुणादीदत्तुवत्तै अडैवदऱ्काऩ सादऩमा कुम्। मेलुम् मुमूक्षविऱ्कु स्तिरमाग निलैत्तु ताऩे उणरक् कूडिय ऎऩ्ऱाल् अऩुबवत्तिऩ् मुदिर्च्चियाय् मुयऱ्सि इल्लामल् इयल्बागवे अमैयुम्बॊऴुदु कुणादीदऩुक्कु अवैगळ् लक्षणङ्गळागिऩ्ऱऩ।
 
 </details>
 
@@ -90,9 +102,9 @@ But when they become firmly ingrained, they become the indications, perceivable 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-Now the Lord gives the reply to the estion, 'And how does he transcend the alties;'
+इऩि मुक्कुणङ्गळैयुम् ऎप्पडि कडन्दवरागिऱाऩ्? ऎऩ्ऩुम् विऩाविऱ्कु मऱुमॊऴि अरुळिच् चॊल्गिऱार्-
 
 </details>
 

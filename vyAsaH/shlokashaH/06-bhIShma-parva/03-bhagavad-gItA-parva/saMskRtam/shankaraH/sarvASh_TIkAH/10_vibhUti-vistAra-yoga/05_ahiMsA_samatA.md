@@ -11,19 +11,25 @@ title = "05 अहिंसा समता"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.5 Buddhih, intelligence-the power of the internal organ to know of things which are subtle etc. Indeed, people talk of a man possessed of this (power) as intelligent. Jnanam, wisdom-knowledge of entities such as the Self etc. Asammohah, non-delusion-proceeding with discrimination with regard to things that are to be known as they present them-selves. Ksama, forgiveness-unperturbability of the mind of one who is abused or assulted. Satyam, truth-an utterance regarding what one has seen, heard, and felt oneself, communicated as such to others for their understanding, is said to be truth.
+10.5 Buddhih, intelligence-the power of the internal organ to know of things which are subtle etc. Indeed, people talk of a man possessed of this (power) as intelligent.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥10.5॥ अहिंसा -- प्राणियोंको किसी प्रकार पीड़ा न पहुँचाना; समता -- चित्तका समभाव; संतोष -- जो कुछ मिले उसीको यथेष्ट समझना; तप -- इन्द्रियसंयमपूर्वक शरीरको सुखाना; दान -- अपनी शक्तिके अनुसार धनका विभाग करना ( दूसरोंको बाँटना ); यश -- धर्मके निमित्तसे होनेवाली कीर्ति; अपयश -- अधर्मके निमित्तसे होनेवाली अपकीर्ति।
+॥10.5॥
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥10.5॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिराणिगळै तुऩ्बुऱुत्तामल् इरुप्पदु अहिंसै। मऩम् ऒरे निलैयिल् इरुप्पदु समत्तऩ्मै (समदा). तुष्टि,सन्दोषम्, तेडियबॊरुळ्गळिऩ् मेल्बोदुमॆऩ्ऩुम् ऎण्णम् इन्दिरि यङ्गळै अडक्कि सरीरत्तै वरुत्तिक्कॊळ्वदु तबस्। तऩ्ऩाल् मुडियुमळवु पगिर् न्दु अळित्तल्। तर्मत्तिऩ् मूलमाग किडैक्कुम् पुगऴ्। अदर्मत्तिऩाल् एऱ्पडुम् अवमाऩम् पुगऴ् अऱ्ऱदु (अयस्)
 
 </details>
 
@@ -38,13 +44,19 @@ title = "05 अहिंसा समता"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Damah, control of the external organs. Samah, control of the internal organs. Sukham, happiness. Duhkham, sorrow. Bhavah, birth; and its opposite abhavah, death. And bhayam, fear; as also its opposite abhayam, fearlessness.
+Jnanam, wisdom-knowledge of entities such as the Self etc. Asammohah, non-delusion-proceeding with discrimination with regard to things that are to be known as they present them-selves. Ksama, forgiveness-unperturbability of the mind of one who is abused or assulted. Satyam, truth-an utterance regarding what one has seen, heard, and felt oneself, communicated as such to others for their understanding, is said to be truth. Damah, control of the external organs. Samah, control of the internal organs.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अहिंसा -- प्राणियोंको किसी प्रकार पीड़ा न पहुँचाना; समता -- चित्तका समभाव; संतोष -- जो कुछ मिले उसीको यथेष्ट समझना; तप -- इन्द्रियसंयमपूर्वक शरीरको सुखाना; दान -- अपनी शक्तिके अनुसार धनका विभाग करना ( दूसरोंको बाँटना ); यश -- धर्मके निमित्तसे होनेवाली कीर्ति; अपयश -- अधर्मके निमित्तसे होनेवाली अपकीर्ति।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-**यथा-शक्तीति।**
+**यथा-शक्तीति।** पात्रे श्रद्धया स्व-शक्तिम् अनतिक्रम्यार्थानां देश-कालानुगुण्येन प्रतिपादनमित्य् अर्थः।
 
 </details>
 
@@ -59,13 +71,25 @@ Damah, control of the external organs. Samah, control of the internal organs. Su
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Ahimsa, non-injury-non-cruely towards creatures. Samata, eanimity. Tustih, satisfaction-the idea of sufficiency with regard to things acired. Tapah, austerity-disciplining the body through control of the organs. Danam, charity-distribution (of wealth) according to one's capacity. Yasah, fame-renown arising from righteousness. On the contrary, ayasah is infamy due to unrighteousness. (These) prthak-vidhah, different; bhavah, dispositions-intelligence etc. as described; bhuanam, of beings, of living bengs. bhavanti, spring; mattah, eva, from Me alone, \[This is said in the sesne that none of these dispositions can exist without the Self.\] from God, in accordanced with their actions.
+Sukham, happiness. Duhkham, sorrow. Bhavah, birth; and its opposite abhavah, death. And bhayam, fear; as also its opposite abhayam, fearlessness. Ahimsa, non-injury-non-cruely towards creatures. Samata, eanimity. Tustih, satisfaction-the idea of sufficiency with regard to things acired. Tapah, austerity-disciplining the body through control of the organs. Danam, charity-distribution (of wealth) according to one's capacity. Yasah, fame-renown arising from righteousness. On the contrary, ayasah is infamy due to unrighteousness. (These) prthak-vidhah, different; bhavah, dispositions-intelligence etc. as described; bhuanam, of beings, of living bengs. bhavanti, spring; mattah, eva, from Me alone, \[This is said in the sesne that none of these dispositions can exist without the Self.\] from God, in accordanced with their actions.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इस प्रकार जो प्राणियोंके अपने अपने कर्मोंके अनुसार होनेवाले बुद्धि आदि नाना प्रकारके भाव हैं; वे सब मुझ ईश्वरसे ही होते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-पात्रे श्रद्धया स्व-शक्तिम् अनतिक्रम्यार्थानां देश-कालानुगुण्येन प्रतिपादनमित्य् अर्थः। उक्तानां बुद्ध्यादीनां साश्रयाणामीश्वरादुत्पत्तिं प्रतिजानीते -- **भवन्तीति।** नानाविधत्वे हेतुम् आह -- **स्वकर्मेति।**
+उक्तानां बुद्ध्यादीनां साश्रयाणामीश्वरादुत्पत्तिं प्रतिजानीते -- **भवन्तीति।** नानाविधत्वे हेतुम् आह -- **स्वकर्मेति।** कथंचिद् अपि तेषामात्मातिरेकेणाभावान् मत्त एवेत्युक्तम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु पिराणिगळुक्कु तङ्गळुडैय कर्माऩुसारमाग (कर्मत्तिऱ्कु एऱ्ऱवाऱु) एऱ्पडुम् पुत्ति मुदलिय पलविदमाऩ तऩ्मै कळ् यावुम् ईच्वरऩागिय ऎऩ्ऩिडमिरुन्दे एऱ्पडुगिऩ्ऱऩ।
 
 </details>
 
@@ -82,15 +106,9 @@ Moreover,
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-इस प्रकार जो प्राणियोंके अपने अपने कर्मोंके अनुसार होनेवाले बुद्धि आदि नाना प्रकारके भाव हैं; वे सब मुझ ईश्वरसे ही होते हैं।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-कथंचिद् अपि तेषामात्मातिरेकेणाभावान् मत्त एवेत्युक्तम्।
+मेलुम्
 
 </details>
 

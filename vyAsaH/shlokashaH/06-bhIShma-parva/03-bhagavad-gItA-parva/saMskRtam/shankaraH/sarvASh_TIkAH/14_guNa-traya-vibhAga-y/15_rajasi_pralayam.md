@@ -12,19 +12,25 @@ title = "15 रजसि प्रलयम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.15 Pralayam gatva, when one does; rajasi, while the ality of rajas predominates; jayate, he is born; karma-sangisu, among people attached to activity, among human beings having attachment to work. Tatha, similarly, in that very way; pralinah, when one dies; tamasi, while tamas predominates; jayate, he takes birth; mudha-yonisu, among the stupid species, such as animals etc. A summary of the idea of the preceding (three) verses is being stated:
+14.15 Pralayam gatva, when one does; rajasi, while the ality of rajas predominates; jayate, he is born; karma-sangisu, among people attached to activity, among human beings having attachment to work. Tatha, similarly, in that very way; pralinah, when one dies; tamasi, while tamas predominates; jayate, he takes birth; mudha-yonisu, among the stupid species, such as animals etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥14.15॥
+॥14.15॥ रजोगुणकी वृद्धिके समय मरनेपर कर्मसंगियोंमें अर्थात् कर्मोंमें आसक्त हुए मनुष्योंमें उत्पन्न होता है और वैसे ही तमोगुणके बढ़नेपर मरा हुआ मनुष्य मूढ़योनिमें अर्थात् पशु आदि योनियोंमें उत्पन्न होता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥14.15॥ रजः-समुद्रेके मृतस्य फल-विशेषं दर्शयति -- **रजसीति।** जायते शरीरं गृह्णातीत्यर्थः। यथा सत्त्वे रजसि च प्रवृद्धे मृतो ब्रह्म-लोकादिषु मनुष्य-लोके च देवादिषु मनुष्येषु च जायते तथैवेत्याह -- **तद्वद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+रजोगुणम् मेल् ऎऴुम्बि इरुक्कुम्बॊऴुदु मरणमडैन् दवऩ् कर्मत्तिल् मिगुन्द पऱ्ऱु उडैय मऩिद कुलत्तिल् पिऱप्पाऩ्। अव्वाऱे तमसाऩदु मेल् ओङ्गि इरुक्कुम्बॊऴुदु मरणम् टैन्दवऩ् मूडजऩ्मङ्गळाऩ पसु मुदलियवैगळिल् पिऱप्पाऩ्।
 
 </details>
 
@@ -35,9 +41,15 @@ title = "15 रजसि प्रलयम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-रजोगुणकी वृद्धिके समय मरनेपर कर्मसंगियोंमें अर्थात् कर्मोंमें आसक्त हुए मनुष्योंमें उत्पन्न होता है और वैसे ही तमोगुणके बढ़नेपर मरा हुआ मनुष्य मूढ़योनिमें अर्थात् पशु आदि योनियोंमें उत्पन्न होता है।
+A summary of the idea of the preceding (three) verses is being stated:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कडन्द स्लोगङ्गळिल् कूऱप्पट्ट अर्त्तत्तैये सुरुक्क मागक् कूऱुगिऱार्-
 
 </details>
 

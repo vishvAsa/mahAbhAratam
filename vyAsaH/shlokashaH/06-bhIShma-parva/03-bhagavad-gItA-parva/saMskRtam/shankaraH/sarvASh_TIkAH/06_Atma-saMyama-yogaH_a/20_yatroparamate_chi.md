@@ -14,19 +14,25 @@ title = "20 यत्रोपरमते चित्तम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.20 Yatra, at the time when; cittam, the mind; niruddham, restrained, entirely prevented from wandering; uparamate, gets withdrawn; yoga-sevaya, through the practice of Yoga; ca, and; yatra eva, just when, at the very moment when; pasyan, by seeing, by experiencing; atmanam, the Self, which by nature is the supreme light of Consciousness; atmana, by the self, by the mind purified by concentration; tusyati, one remains contented, gets delighted; atmani eva, in one's own Self alone-. \[Samadhi is of two kinds, Samprajnata and Asamprajnata. The concentration called right knowledge (Samprajnata) is that which is followed by reasoning, discrimination, blisss and unqualified egoism. Asamprajnata is that which is attained by the constant practice of cessation of all mental activity, in which the citta retains only the unmanifested impressions.-Cf. C. W., Vol. I, 1962, pp. 210, 212. According to A.G. the verses upto 6.20 state in a general way the characteristics of samadhi. From the present verse to the 25th, Asamprajnata-samadhi is introduced and defined.-Tr.\] Besides,
+6.20 Yatra, at the time when; cittam, the mind; niruddham, restrained, entirely prevented from wandering; uparamate, gets withdrawn; yoga-sevaya, through the practice of Yoga; ca, and; yatra eva, just when, at the very moment when; pasyan, by seeing, by experiencing; atmanam, the Self, which by nature is the supreme light of Consciousness; atmana, by the self, by the mind purified by concentration; tusyati, one remains contented, gets delighted; atmani eva, in one's own Self alone-.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥6.20॥ इस प्रकार योगाभ्यासके बलसे वायुरहित स्थानमें रखे हुए दीपककी भाँति एकाग्र किया हुआ योगसाधनसे निरुद्ध किया हुआ सब ओरसे चञ्चलतारहित किया हुआ चित्त जिस समय उपरत होता है उपरतिको प्राप्त होता है।
+॥6.20॥ इस प्रकार योगाभ्यासके बलसे वायुरहित स्थानमें रखे हुए दीपककी भाँति एकाग्र किया हुआ योगसाधनसे निरुद्ध किया हुआ सब ओरसे चञ्चलतारहित किया हुआ चित्त जिस समय उपरत होता है उपरतिको प्राप्त होता है। तथा जिस कालमें समाधिद्वारा अति निर्मल ( स्वच्छ ) हुए अन्तःकरणसे परम चैतन्य ज्योतिःस्वरूप आत्माका साक्षात् करता हुआ वह अपने आपमें ही संतुष्ट हो जाता है तृप्ति लाभ कर लेता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.20॥ द्वि-विधः समाधिः संप्रज्ञातो ऽसंप्रज्ञातश् च ध्येयैकाकार-सत्त्व-वृत्तिर् भेदेन कथंचिज्ज्ञायमाना संप्रज्ञातः समाधिः कथम् अपि पृथग् अज्ञायमाना सैव सत्त्व-वृत्तिर् असंप्रज्ञातः समाधिः तत्र सामान्येन समाधिलक्षणमभिधाया-संप्रज्ञातस्य समाधेरधुना लक्षणं विवक्षन्नाह **एवम् इति।** काले समाध्युपलक्षिते। एव कारस् तुष्यतीत्यनेन संबध्यते। चकारस्य संबन्धम् आह **यस्मिंश्चेति।**
+॥6.20॥ द्वि-विधः समाधिः संप्रज्ञातो ऽसंप्रज्ञातश् च ध्येयैकाकार-सत्त्व-वृत्तिर् भेदेन कथंचिज्ज्ञायमाना संप्रज्ञातः समाधिः कथम् अपि पृथग् अज्ञायमाना सैव सत्त्व-वृत्तिर् असंप्रज्ञातः समाधिः तत्र सामान्येन समाधिलक्षणमभिधाया-संप्रज्ञातस्य समाधेरधुना लक्षणं विवक्षन्नाह **एवम् इति।** काले समाध्युपलक्षिते। एव कारस् तुष्यतीत्यनेन संबध्यते। चकारस्य संबन्धम् आह **यस्मिंश्चेति।** कालस् तु पूर्ववत्। कर्म-कारकत्वेन निर्दिष्टमात्मानं तत्-पदार्थत्वेन व्याचष्टे **परम् इति।** आत्मनीत्य् अस्य त्वं-पदार्थ-विषयत्वम् आह **स्व एवेति।** परमात्मानं प्रतीच्येव तद् भावेनापरोक्षी-कुर्वन्न-तुष्टि-हेत्वभावात्तुष्यत्य् एवेत्यर्थः। तस्मिन् काले योग-सिद्धिर् भवतीति शेषः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+योगाप्पियासत्ताल् वसम् सॆय्यप्पट्टु ऒरु पक्कमुम् असैयाद (सञ्जलमऱ्ऱ) सित्तम् ऎप्पॊऴुदु उबरमम् अडैगिऱदो, ऎन्द समयत्तिल् समादियिऩाल् अन्दक्करणम् निर्मलमागिऱदो अप्पॊऴुदु अन्द अन्दक्करणत्तिऩाल् परम सैदऩ्य ज्योदि स्वरूबमाऩ आत्मावै साक्षात्कारम् सॆय्दु तऩक्कुत्ताऩे आऩन्दत्तै अडैगिऱाऩ्।
 
 </details>
 
@@ -37,15 +43,15 @@ title = "20 यत्रोपरमते चित्तम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-तथा जिस कालमें समाधिद्वारा अति निर्मल ( स्वच्छ ) हुए अन्तःकरणसे परम चैतन्य ज्योतिःस्वरूप आत्माका साक्षात् करता हुआ वह अपने आपमें ही संतुष्ट हो जाता है तृप्ति लाभ कर लेता है।
+\[Samadhi is of two kinds, Samprajnata and Asamprajnata. The concentration called right knowledge (Samprajnata) is that which is followed by reasoning, discrimination, blisss and unqualified egoism. Asamprajnata is that which is attained by the constant practice of cessation of all mental activity, in which the citta retains only the unmanifested impressions.-Cf. C. W., Vol. I, 1962, pp. 210, 212. According to A.G. the verses upto 6.20 state in a general way the characteristics of samadhi. From the present verse to the 25th, Asamprajnata-samadhi is introduced and defined.-Tr.\] Besides,
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-कालस् तु पूर्ववत्। कर्म-कारकत्वेन निर्दिष्टमात्मानं तत्-पदार्थत्वेन व्याचष्टे **परम् इति।** आत्मनीत्य् अस्य त्वं-पदार्थ-विषयत्वम् आह **स्व एवेति।** परमात्मानं प्रतीच्येव तद् भावेनापरोक्षी-कुर्वन्न-तुष्टि-हेत्वभावात्तुष्यत्य् एवेत्यर्थः। तस्मिन् काले योग-सिद्धिर् भवतीति शेषः।
+मेलुम्
 
 </details>
 

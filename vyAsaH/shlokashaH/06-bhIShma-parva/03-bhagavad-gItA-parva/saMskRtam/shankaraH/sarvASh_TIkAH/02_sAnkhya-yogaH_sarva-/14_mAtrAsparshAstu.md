@@ -13,7 +13,7 @@ title = "14 मात्रास्पर्शास्तु"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.14 'In the case of a man who knows that the Self is eternal, although there is no possibility of delusion concerning the destruction of the Self, still delusion, as of ordinary people, caused by the experience of cold, heat, happiness and sorrow is noticed in him. Delusion arises from being deprived of happiness, and sorrow arises from contact with pain etc.' apprehending this kind of a talk from Arjuna, the Lord said, 'But the contacts of the organs,' etc. Matra-sparsah, the contacts of the organs with objects; are sita-usna-sukha-duhkha-dah, producers of cold, heat, happiness and sorrow. Matrah means those by which are marked off (measured up) sounds etc., i.e. the organs of hearing etc. The sparsah, contacts, of the organs with sound etc. are matra-sparsah. Or, sparsah means those which are contacted, i.e. objects, viz sound etc. Matra-sparsah, the organs and objects, are the producers of cold, heat, happiness and sorrow.
+2.14 'In the case of a man who knows that the Self is eternal, although there is no possibility of delusion concerning the destruction of the Self, still delusion, as of ordinary people, caused by the experience of cold, heat, happiness and sorrow is noticed in him. Delusion arises from being deprived of happiness, and sorrow arises from contact with pain etc.' apprehending this kind of a talk from Arjuna, the Lord said, 'But the contacts of the organs,' etc.
 
 </details>
 
@@ -33,6 +33,12 @@ title = "14 मात्रास्पर्शास्तु"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(मात्तिरा) ऎऩ्ऱाल् सप्तादि विषयङ्गळै अऱिगिऩ्ऱ कादु मुद लिय इन्दिरियङ्गळ्। (मात्राणाम् स्पर्सा) ऎऩ्ऱाल् सप्तादि विषयङ्गळुडऩ् अन्द इन्दिरियङ्गळिऩ् सम्बन्दमे कुळिर्च्चि, उष्णम्, सुगम्, मेलुम् तुक्कम् इवैगळै तरुगिऩ्ऱऩ ऎऩ्बदु (पॊरुळ्)
+
+</details>
+
 </details>
 
   
@@ -43,20 +49,20 @@ title = "14 मात्रास्पर्शास्तु"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Cold sometimes produces pleasure, and sometimes pain.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-अथवा जिनका स्पर्श किया जाता है वे स्पर्श अर्थात् शब्दादि विषय ( इस व्युत्पत्तिके अनुसार यह अर्थ होगा कि ) मात्रा और स्पर्श यानी श्रोत्रादि इन्द्रियाँ और शब्दादि विषय ( ये सब ) शीतउष्ण और सुखदुःख देनेवाले हैं।
+Matra-sparsah, the contacts of the organs with objects; are sita-usna-sukha-duhkha-dah, producers of cold, heat, happiness and sorrow.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 षष्ठी-समासं दर्शयन् भाव-व्युत्पत्त्या स्पर्श-शब्दार्थम् आह **मात्राणाम् इति।** तेषामर्थ-क्रियामादर्शयति **ते शीतेति।** संप्रति शब्द-द्वयस्य कर्म-व्युत्पत्त्या शब्दादि-विषय-परत्वम् उपेत्य  
-समासान्तरं दर्शयन् विषयाणां कार्यं कथयति **अथवेति।** ननु शीतोष्णप्रदत्वे सुख-दुःखप्रदत्वस्य सिद्धत्वात्किमिति शीतोष्णयोः सुख-दुःखाभ्यां पृथक् ग्रहणम् इति तत्राह **शीतम् इति।**
+समासान्तरं दर्शयन् विषयाणां कार्यं कथयति **अथवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अल्लदु स्पर्सङ्गळै ऎऩ्ऱाल् (इन्दिरियङ्गळाल्) स्परिसिक् कप्पडुगिऩ्ऱसप्तादि विषयङ्गळ्। इन्दिरियङ्गळुम्, विषयङ्गळुम् सीदोष्ण सुगदुक्कङ्गळै तरुगिऩ्ऱऩ। (कॊडुक्किऩ्ऱऩ)
 
 </details>
 
@@ -71,13 +77,19 @@ Cold sometimes produces pleasure, and sometimes pain.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Similarly the nature of heat, too, is unpredictable. On the other hand, happiness and sorrow have definite natures since they do not change.
+Matrah means those by which are marked off (measured up) sounds etc., i.e. the organs of hearing etc. The sparsah, contacts, of the organs with sound etc. are matra-sparsah. Or, sparsah means those which are contacted, i.e. objects, viz sound etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-शीत कभी सुखरूप होता है कभी दुःखरूप इसी तरह उष्ण भी अनिश्चितरूप है परंतु सुख और दुःख निश्चितरूप हैं क्योंकि उनमें व्यभिचार ( फेरफार ) नहीं होता।
+अथवा जिनका स्पर्श किया जाता है वे स्पर्श अर्थात् शब्दादि विषय ( इस व्युत्पत्तिके अनुसार यह अर्थ होगा कि ) मात्रा और स्पर्श यानी श्रोत्रादि इन्द्रियाँ और शब्दादि विषय ( ये सब ) शीतउष्ण और सुखदुःख देनेवाले हैं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कुळिर्च्चियाऩदु सिल समयम् सुगमायुम्, सिल समयम् तुक्कमाग वुम् इरुक्कुम्। अव्वाऱेउष्णमुम्। आगैयाल् अवै इरण्डुम् अनित्तियमाऩवै। मेलुम् सुगमुम्, तुक्कमुम् ऎप्पॊऴुदुम् माऱाददु ऎऩवे ऒरे सादऩमाऩवै। आगैयाल् अव् विरण्डिऩुम् सीदोष्णङ्गळ् तऩियाग कूऱियुळ्ळदु।
 
 </details>
 
@@ -93,19 +105,25 @@ Similarly the nature of heat, too, is unpredictable. On the other hand, happines
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence they are mentioned separately from cold and heat. Since they, the organs, the contacts, etc., agamapayinah, have a beginning and an end, are by nature subject to origination and destruction; therefore, they are anityah, transient.
+Matra-sparsah, the organs and objects, are the producers of cold, heat, happiness and sorrow. Cold sometimes produces pleasure, and sometimes pain. Similarly the nature of heat, too, is unpredictable. On the other hand, happiness and sorrow have definite natures since they do not change. Hence they are mentioned separately from cold and heat. Since they, the organs, the contacts, etc., agamapayinah, have a beginning and an end, are by nature subject to origination and destruction; therefore, they are anityah, transient.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसलिये सुखदुःखसे अलग शीत और उष्णका ग्रहण किया गया है।
+शीत कभी सुखरूप होता है कभी दुःखरूप इसी तरह उष्ण भी अनिश्चितरूप है परंतु सुख और दुःख निश्चितरूप हैं क्योंकि उनमें व्यभिचार ( फेरफार ) नहीं होता। इसलिये सुखदुःखसे अलग शीत और उष्णका ग्रहण किया गया है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-विषयेभ्यस्तु पृथक्-कथनं तद् अन्तर्भूतयोर् एव तयोः सुख-दुःखहेत्वोरानुकूल्य-प्रातिकूल्ययोर् उपलक्षणार्थम्।
+ननु शीतोष्णप्रदत्वे सुख-दुःखप्रदत्वस्य सिद्धत्वात्किमिति शीतोष्णयोः सुख-दुःखाभ्यां पृथक् ग्रहणम् इति तत्राह **शीतम् इति।** विषयेभ्यस्तु पृथक्-कथनं तद् अन्तर्भूतयोर् एव तयोः सुख-दुःखहेत्वोरानुकूल्य-प्रातिकूल्ययोर् उपलक्षणार्थम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् अन्द इन्दिरिय विषयङ्गळ् मुदलियवै वन्दु पोगक्कूडियवैगळो अदऩाल् अनित्तियङ्गळ्। आगैयाल् अन्द सीदोष्णादिगळैप् पॊऱुत्तुक्कॊळ्। अवैगळिल् सन्दोषमो, वरुत्तमो कॊळ्ळादे ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -133,6 +151,12 @@ Hence, titiksasva, bear; tan, them cold, heart, etc., i.e. do not be happy or so
 <details><summary>आनन्दगिरिः</summary>
 
 अध्यात्मं हि शीतम् उष्णं वा आनुकूल्यं प्रातिकूल्यं वा संपाद्य बाह्या विषयाः सुखादि जनयन्ति। ननु विषयेन्द्रिय-संयोगस्यात्मनि सदा सत्त्वात् तत्-प्रयुक्तशीतादेर् अपि तथात्वात् तन्-निमित्तौ हर्ष-विषादौ तस्मिन्नापन्नावित्याशङ्क्योत्तरार्धं व्याचष्टे **यस्माद् इत्य्-आदिना।** अत्र च कौन्तेय भारतेति संबोध-नाभ्याम् उभय-कुल-शुद्धस्यैव विद्याधिकारित्वमित्य् एतद् एव द्योत्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सीदोष्णादिगळै सगित्तिरुप्पवऩुक्कु ऎऩ्ऩ उण्डागु मॆऩिऩ् केळ्-
 
 </details>
 

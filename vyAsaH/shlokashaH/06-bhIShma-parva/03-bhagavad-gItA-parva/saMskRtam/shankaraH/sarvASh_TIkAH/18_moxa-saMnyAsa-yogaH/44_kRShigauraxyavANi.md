@@ -12,19 +12,27 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.44 Svabyavajam, the natural; vaisya-karma, duties of the Vaisyas, of the Vaisya caste; are krsi-gauraksyavanijyam, agriculture, cattle rearing and trade: Krsi is tilling of land. Orre who rears cattle (go) is goraksa; the abstract form of that word is gauraksyam, animal-husbandry.
+18.44 Svabyavajam, the natural; vaisya-karma, duties of the Vaisyas, of the Vaisya caste; are krsi-gauraksyavanijyam, agriculture, cattle rearing and trade: Krsi is tilling of land. Orre who rears cattle (go) is goraksa; the abstract form of that word is gauraksyam, animal-husbandry. Vanijyam means the occupation of a trader, consisting of buying and selling. Sudrasya, of the Sudra; api, too; svabhavajam, the natural; karma, duty; is paricaryatmakam, in the form of service.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.44॥ कृषि; गोरक्षा और वाणिज्य -- भूमिमें हल चलानेका नाम कृषि है; गौओंकी रक्षा करनेवाला गोरक्ष है; उसका भाव गौरक्ष्य यानी पशुओंको पालना है तथा क्रयविक्रयरूप वणिक् कर्मका नाम वाणिज्य है ये तीनों वैश्यकर्म हैं अर्थात् वैश्यजातिके स्वाभाविक कर्म हैं।
+॥18.44॥ कृषि; गोरक्षा और वाणिज्य -- भूमिमें हल चलानेका नाम कृषि है; गौओंकी रक्षा करनेवाला गोरक्ष है; उसका भाव गौरक्ष्य यानी पशुओंको पालना है तथा क्रयविक्रयरूप वणिक् कर्मका नाम वाणिज्य है ये तीनों वैश्यकर्म हैं अर्थात् वैश्यजातिके स्वाभाविक कर्म हैं। वैसे ही शूद्रका भी; परिचर्यात्मक अर्थात् सेवारूप कर्म; स्वाभाविक है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.44॥
+॥18.44॥ वैश्यशूद्रयोः कर्म विवक्षयानुवदति -- **कृषीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उऴुदल्, पसुक्कळै रक्षिप्पदु, वियाबारम् सॆय्दल् इवै वैसियर्गळुडैय स्वबावमाग एऱ्पट्ट कर्मा। उऴुदल् ऎऩ् पदु निलत्तै उऴुदल्, पसुक्कळैक् काप्पाऱ्ऱुम् तऩ्मै, विऱ्ऱल्, वाङ्गुदल् आगिय तऩ्मै उडैयदु वियाबारम्।
+
+मऱ्ऱ मूऩ्ऱु वरुणदत्तारालिडप्पट्ट पणि सॆय्वदु (उऴियम् सॆय्वदु) सूत्तिरऩुक्कु इयल् पायुण्डागिय करुमम्।
 
 </details>
 
@@ -40,19 +48,27 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Vanijyam means the occupation of a trader, consisting of buying and selling. Sudrasya, of the Sudra; api, too; svabhavajam, the natural; karma, duty; is paricaryatmakam, in the form of service.
+When rightly pursued, the natural result of these duties enjoined for the castes is the attainment of heaven-which act is evident from such Smrti texts as, 'People belonging to the castes and stages of life, who are true to their own duties, experience after death the fruit of their actions. And after that, as a result of the remnants of their merits they are born in some excellent region, caste and family, with greater piety, longevity, learning, conduct, wealth, happiness and intelligence' (Ap. Dh. Su. 2.2.2.3), etc. And in the Puranas also it is particularly mentioned that poeple belonging to the (different) castes and stages of life come to have specific results in the form of different worlds.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-वैसे ही शूद्रका भी; परिचर्यात्मक अर्थात् सेवारूप कर्म; स्वाभाविक है। जातिके उद्देश्यसे कहे हुए इन कर्मोंका भलीप्रकार अनुष्ठान किये जानेपर स्वर्गकी प्राप्तिरूप स्वाभाविक फल होता है। क्योंकि अपने कर्मोंमें तत्पर हुए वर्णाश्रमावलम्बी मरकर; परलोकमें कर्मोंका फल भोगकर; बचे हुए कर्मफलके अनुसार श्रेष्ठ देश; काल; जाति; कुल; धर्म; आयु; विद्या; आचार; धन; सुख और मेधा आदिसे युक्त; जन्म ग्रहण करते हैं इत्यादि स्मृतिवचन हैं और पुराणमें भी वर्णाश्रमियोंके लिये अलगअलग लोकप्राप्तिरूप फलभेद बतलाया गया है।
+जातिके उद्देश्यसे कहे हुए इन कर्मोंका भलीप्रकार अनुष्ठान किये जानेपर स्वर्गकी प्राप्तिरूप स्वाभाविक फल होता है। क्योंकि अपने कर्मोंमें तत्पर हुए वर्णाश्रमावलम्बी मरकर; परलोकमें कर्मोंका फल भोगकर; बचे हुए कर्मफलके अनुसार श्रेष्ठ देश; काल; जाति; कुल; धर्म; आयु; विद्या; आचार; धन; सुख और मेधा आदिसे युक्त; जन्म ग्रहण करते हैं इत्यादि स्मृतिवचन हैं और पुराणमें भी वर्णाश्रमियोंके लिये अलगअलग लोकप्राप्तिरूप फलभेद बतलाया गया है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-वैश्यशूद्रयोः कर्म विवक्षयानुवदति -- **कृषीति।**
+स्पष्टार्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द जादिगळुक्कु विदिक्कप्पट्ट कर्मङ्गळै नऩ्ऱाग अऩुष्ट्टिप्पवर्गळुक्कु (कडैबिडिप्पवर्गळुक्कु) स्वबावमा कवे स्वर्क्कत्तै अडैयुम् पलऩ् उण्डागुम्।
+
+तङ्गळुडैय कर्मत्तिलेये निलैत्त वर्णास्रमत्तवर् कळ् सरीरत्तिलिरुन्दु किळम्बि कर्मबलत्तै अऩुबवित्तुविट्टु अदिल् उळ्ळ मीदमुळ्ळ कर्मबलत्तिऱ्कु एऱ्ऱ सिऱन्द तेसम्,कालम्, जादि, कुलम्, तर्मम्, आयुळ्, वित्या(कल्वि), नडत्तै, सॆल्वम्, सुगम्, मेदै मुदलियवैगळुडऩ् कूडिय जऩ्मावै ऎडुक्किऱार् कळ् ऎऩ्बदु मुदलिय स्म्रुदिगळिलुम्, पुराणङ्गळिलुम् वर्णास्रमिगळुक्कु एऱ्ऱवाऱु लोगप् पिराप्तियागिय पल पेदमाऩदु कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -65,13 +81,13 @@ Vanijyam means the occupation of a trader, consisting of buying and selling. Sud
 
 <details><summary>गम्भीरानन्दः</summary>
 
-When rightly pursued, the natural result of these duties enjoined for the castes is the attainment of heaven-which act is evident from such Smrti texts as, 'People belonging to the castes and stages of life, who are true to their own duties, experience after death the fruit of their actions. And after that, as a result of the remnants of their merits they are born in some excellent region, caste and family, with greater piety, longevity, learning, conduct, wealth, happiness and intelligence' (Ap. Dh. Su. 2.2.2.3), etc. And in the Puranas also it is particularly mentioned that poeple belonging to the (different) castes and stages of life come to have specific results in the form of different worlds. But this result that is going to be stated follows from a different cause:
+But this result that is going to be stated follows from a different cause:
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-स्पष्टार्थः।
+इऩि कूऱप्पोगिऱ इन्द पलमुम् वेऱु कारणत्ताल् विळक्कप्पडुगिऱदु।
 
 </details>
 

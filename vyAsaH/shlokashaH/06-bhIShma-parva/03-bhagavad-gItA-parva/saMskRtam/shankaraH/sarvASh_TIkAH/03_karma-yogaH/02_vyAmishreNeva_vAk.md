@@ -10,7 +10,7 @@ title = "02 व्यामिश्रेणेव वाक्येन"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.2 'Though the Lord speaks lucidly, still, to me who am of a dull understanding, the Lord's utterance appears to be conflicting.' 'Mohayasi, You bewilder; me, any; buddhim, understanding; iva, as it were; vyamisrena iva, by that seemingly conflicting; vakyena, statement! You have surely undertaken to dispel the confusion of my understanding; but why do You bewildered (it); Hence I say, "You bewildered my understanding, as it were."' However, if You \[In some readings, 'tvam tu, however, you', is substituted by 'tatra, as to that'.-Tr.\] think that it is impossible for a single person to pursue both Knowledge and action, which can be undertaken (only) by different persons then, that being the case, vada, tell me; niscitya, for certain; tadekam, one of these, either Knowledge or action: "This indeed is fit for Arjuna, according to his understanding, strength and situation"; yena, by which, by one of either Knowledge or action; aham, I; apnuyam, may attain; sreyah, the highest Good.' Even if Knowledge had been spoken of at all by the Lord as being subsidiary to steadfastness in action, how then could there be the desire in Arjuna to know of only one of them, as expressed in 'Tell me one of these two;' Certainly the Lord did not say, 'I shall speak of only one among Knowledge and action, but surely not of both', owing to which, Arjuna, considering it impossible for himself to acire both, should have prayed for one only!
+3.2 'Though the Lord speaks lucidly, still, to me who am of a dull understanding, the Lord's utterance appears to be conflicting.
 
 </details>
 
@@ -22,7 +22,13 @@ title = "02 व्यामिश्रेणेव वाक्येन"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.2॥
+॥3.2॥ यत्तु वृत्ति-कारैर् उक्तं श्रौतेन स्मार्तेन च कर्मणा समुच्चयो गृहस्थानां श्रेयः-साधनम् इतरेषां स्मार्तेनैवेति भगवतोक्तमर्जुनेन च निर्वारितम् इति तद् एतद् अनुवदति **अथेति।** तत्रापि तत् किम् इत्याद्य्-उपालम्भव-चनम् अनुपपन्नं कर्म-मात्र-समुच्चय-वादिनो भगवतो नियोजनाभावाद् इति दूषयति **तत् किम् इति।** इतश् च प्रश्नः समुच्चयानुसारी न भवतीत्याह **किञ्चेति।** भगवतो विविक्तार्थ-वादित्वादयुक्तं व्यामिश्रेणेत्यादिवचनमित्याशङ्क्याह **यद्य् अपीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पगवाऩ् स्पष्टमाग ऎडुत्तु विळक्किऩालुम् ऎऩ्ऩुडैय मन्द पुत्तियिऩाल् पगवाऩुडैय वाक्कियम् मलैक्कच् चॆय्वदु पोल् इरुक्किऱदु। आगैयाल् ऎऩ्ऩुडैय पुत्तियै मयक्कम् अडैवदु पोल् सॆय्गिऱीर्गळ्।
 
 </details>
 
@@ -40,15 +46,29 @@ title = "02 व्यामिश्रेणेव वाक्येन"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+' 'Mohayasi, You bewilder; me, any; buddhim, understanding; iva, as it were; vyamisrena iva, by that seemingly conflicting; vakyena, statement! You have surely undertaken to dispel the confusion of my understanding; but why do You bewildered (it); Hence I say, "You bewildered my understanding, as it were."' However, if You \[In some readings, 'tvam tu, however, you', is substituted by 'tatra, as to that'.-Tr.\] think that it is impossible for a single person to pursue both Knowledge and action, which can be undertaken (only) by different persons then, that being the case, vada, tell me; niscitya, for certain; tadekam, one of these, either Knowledge or action: "This indeed is fit for Arjuna, according to his understanding, strength and situation"; yena, by which, by one of either Knowledge or action; aham, I; apnuyam, may attain; sreyah, the highest Good.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-वास्तवमें आप तो मेरी बुद्धिका मोह दूर करनेके लिये प्रवृत्त हुए हैं फिर मुझे मोहित कैसे करते इसीलिये कहता हूँ कि आप मेरी बुद्धिको मोहितसी करते हैं। आप यदि अलगअलग अधिकारियोंद्वारा किये जाने योग्य ज्ञान और कर्मका अनुष्ठान एक पुरुषद्वारा किया जाना असम्भव मानते हैं तो उन दोनोंमेंसे ज्ञान या कर्म यही एक बुद्धि शक्ति और अवस्थाके अनुसार अर्जुनके लिये योग्य है ऐसा निश्चय करके मुझसे कहिये जिस ज्ञान या कर्म किसी एकसे में कल्याणको प्राप्त कर सकूँ। यदि कर्मनिष्ठामें गौणरूपसे भी ज्ञानको भगवान्ने कहा होता तो दोनोंमेंसे एक कहिये इस प्रकार एकहीको सुननेकी अर्जुनकी इच्छा कैसे होती क्योंकि ज्ञान और कर्म इन दोनोंमेंसे मैं तुझसे एक ही कहूँगा दोनों नहीं ऐसा भगवान्ने कहीं नहीं कहा कि जिससे अर्जुन अपने लिये दोनोंकी प्राप्ति असम्भव मानकर एकके लिये ही प्रार्थना करता।
+वास्तवमें आप तो मेरी बुद्धिका मोह दूर करनेके लिये प्रवृत्त हुए हैं फिर मुझे मोहित कैसे करते इसीलिये कहता हूँ कि आप मेरी बुद्धिको मोहितसी करते हैं। आप यदि अलगअलग अधिकारियोंद्वारा किये जाने योग्य ज्ञान और कर्मका अनुष्ठान एक पुरुषद्वारा किया जाना असम्भव मानते हैं तो उन दोनोंमेंसे ज्ञान या कर्म यही एक बुद्धि शक्ति और अवस्थाके अनुसार अर्जुनके लिये योग्य है ऐसा निश्चय करके मुझसे कहिये जिस ज्ञान या कर्म किसी एकसे में कल्याणको प्राप्त कर सकूँ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-यत्तु वृत्ति-कारैर् उक्तं श्रौतेन स्मार्तेन च कर्मणा समुच्चयो गृहस्थानां श्रेयः-साधनम् इतरेषां स्मार्तेनैवेति भगवतोक्तमर्जुनेन च निर्वारितम् इति तद् एतद् अनुवदति **अथेति।** तत्रापि तत् किम् इत्याद्य्-उपालम्भव-चनम् अनुपपन्नं कर्म-मात्र-समुच्चय-वादिनो भगवतो नियोजनाभावाद् इति दूषयति **तत् किम् इति।** इतश् च प्रश्नः समुच्चयानुसारी न भवतीत्याह **किञ्चेति।** भगवतो विविक्तार्थ-वादित्वादयुक्तं व्यामिश्रेणेत्यादिवचनमित्याशङ्क्याह **यद्य् अपीति।** यदि भगवद्-वचनं संकीर्णम् इव ते भाति तर्हि तेन त्वदीय-बुद्धि-व्यामोहनम् एव तस्य विवक्षितम् इति किम् इति मोहयसीवेत्युच्यते तत्राह **ममेति।** ज्ञान-कर्मणी मिथो विरोधाद् युगपद् एक-पुरुषाननुष्ठेयतया भिन्न-कर्तृके कथ्येत तथाच तयोर् अन्यतरस्मिन्नेव त्वं नियुक्तो न तु ते बुद्धि-व्यामोहनम् अभिमतम् इति भगवतो मतम् अनुवदति **त्वं त्विति।** तद् एकमित्यादि-श्लोकार्थेनोत्तरम् आह **तत्रेति।** उक्तं भागवतमतं सप्तम्या परामृश्यते। एकमित्य् उक्त-प्रकारोक्तिः। एकमित्य् उक्तम् एव स्फुटयति **बुद्धिम् इति।** निश्चय-प्रकारं प्रकटयति **इदम् इति।**
+यदि भगवद्-वचनं संकीर्णम् इव ते भाति तर्हि तेन त्वदीय-बुद्धि-व्यामोहनम् एव तस्य विवक्षितम् इति किम् इति मोहयसीवेत्युच्यते तत्राह **ममेति।** ज्ञान-कर्मणी मिथो विरोधाद् युगपद् एक-पुरुषाननुष्ठेयतया भिन्न-कर्तृके कथ्येत तथाच तयोर् अन्यतरस्मिन्नेव त्वं नियुक्तो न तु ते बुद्धि-व्यामोहनम् अभिमतम् इति भगवतो मतम् अनुवदति **त्वं त्विति।** तद् एकमित्यादि-श्लोकार्थेनोत्तरम् आह **तत्रेति।** उक्तं भागवतमतं सप्तम्या परामृश्यते। एकमित्य् उक्त-प्रकारोक्तिः। एकमित्य् उक्तम् एव स्फुटयति **बुद्धिम् इति।** निश्चय-प्रकारं प्रकटयति **इदम् इति।** योग्यत्वं स्पष्टयति **बुद्धीति।** अस्य क्षत्रियस्य सतो ऽन्तःकरणस्य देह-शक्तेः समर-समारम्भाव-स्थायाश् चेदम् एव ज्ञानं कर्म वानुगुणम् इति निर्धार्य ब्रूहीत्यर्थः। निश्चित्यान्यतरोक्तौ तेन श्रोतुः श्रेयोवाप्तिं फलम् आह **येनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩ्ऩुडैय पुत्तियिऩ् वियामोहत्तैप् पोक्कुवदऱ्काग ईडुबट्ट ताङ्गळ् ऎप्पडि ऎऩ्ऩै मोहिक्कच् चॆय्वीर्गळ्। आगै याल् ताऩ् नाऩ् ऎऩ्ऩुडैय पुत्तियै मोहम् अडैवदु पोल् सॆय्गिऱीर्गळ् ऎऩ्ऱु कूऱुगिऱेऩ्।
+
+वॆव्वेऱु अदिगारिगळाल् अऩुष्ट्टाऩम् (कडैबिडिक्क वेण्डिय) सॆय्यप्पडुम् ञाऩ कर्मङ्गळ् ऒरे अदिगारियाल् कडै पिडिक्कमुडियादु ऎऩ्ऱु निऩैत्तायागिल् अवैगळिल् एदावदु ऒऩ्ऱैगर्मत्तै अल्लदु ञाऩत्तै अर्जुऩऩागिय ऎऩ्ऩुडैय पुत्ति वल्लमैक्कुम्, ऎऩ्ऩुडैय इप्पोदैय निलैमैक् कुम् ऎन्द ऒऩ्ऱु एऱ्ऱदु ऎऩ्ऱु निच्चयम् सॆय्दु कूऱुवायाग। ञाऩत् तिऩाला, कर्मत्तिऩाला अल्लदु वेऱु एदावदु ऒऩ्ऱिऩाला नाऩ् ऎदऩाल् नऩ्मै अडैवेऩ्? (अदऩैक् कूऱि अरुळ्वीर्)
 
 </details>
 
@@ -59,10 +79,22 @@ title = "02 व्यामिश्रेणेव वाक्येन"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>हरिकृष्णदासः</summary>
+
+यदि कर्मनिष्ठामें गौणरूपसे भी ज्ञानको भगवान्ने कहा होता तो दोनोंमेंसे एक कहिये इस प्रकार एकहीको सुननेकी अर्जुनकी इच्छा कैसे होती क्योंकि ज्ञान और कर्म इन दोनोंमेंसे मैं तुझसे एक ही कहूँगा दोनों नहीं ऐसा भगवान्ने कहीं नहीं कहा कि जिससे अर्जुन अपने लिये दोनोंकी प्राप्ति असम्भव मानकर एकके लिये ही प्रार्थना करता।
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-योग्यत्वं स्पष्टयति **बुद्धीति।** अस्य क्षत्रियस्य सतो ऽन्तःकरणस्य देह-शक्तेः समर-समारम्भाव-स्थायाश् चेदम् एव ज्ञानं कर्म वानुगुणम् इति निर्धार्य ब्रूहीत्यर्थः। निश्चित्यान्यतरोक्तौ तेन श्रोतुः श्रेयोवाप्तिं फलम् आह **येनेति।** तद् एकमित्यादि-वाक्यस्याक्षरोत्थम्-अर्थम् उक्त्वा  
+तद् एकमित्यादि-वाक्यस्याक्षरोत्थम्-अर्थम् उक्त्वा  
 समुच्चयस्य शास्त्रार्थत्वाभावे तात्पर्यम् आह **यदि हीति।** गुण-भूतम् अपीत्यादिना प्रधान-भूतम् अपि वेति विवक्षितं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मानुष्टाऩत्तिल् कौणमाऩ ञाऩत्तै पगवाऩ् कूऱियि रुन्दाल् अव्विरण्डिऩुळ् ऒऩ्ऱैक्कूऱु ऎऩ्ऱु ऒरे विषयत्तैप् पऱ्ऱि अर्जुऩऩाल् ऎव्वाऱु केट्टिरुक्क मुडियुम्?
 
 </details>
 
@@ -73,9 +105,21 @@ title = "02 व्यामिश्रेणेव वाक्येन"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+' Even if Knowledge had been spoken of at all by the Lord as being subsidiary to steadfastness in action, how then could there be the desire in Arjuna to know of only one of them, as expressed in 'Tell me one of these two;' Certainly the Lord did not say, 'I shall speak of only one among Knowledge and action, but surely not of both', owing to which, Arjuna, considering it impossible for himself to acire both, should have prayed for one only!
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
 न तूभय-प्राप्त्य्-असंभवमात्मनो मन्यमानस्यार्जुनस्यान्यतर-विषया शुश्रूषा भविष्यति नेत्य् आह **नहीति।** यथोक्त-भगवद्-वचनाभावे द्वय-प्राप्त्य्-असंभव-बुद्ध्या नान्यतर-प्रार्थना संभवतीत्याह **येनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩ्ऎऩिल् ञाऩम्, कर्मम् इरण्डिल् एदावदु ऒऩ्ऱैत्ताऩ् कूऱुवेऩ् इरण्डैयुम् अल्ल ऎऩ्ऱु पगवाऩ् कूऱविल्लै। ऎदऩाल् इरण्डुम् (ऒरे समयत्तिल् ऒरुवराल्) अडैय मुडियादु ऎऩ्ऱु अऱिन्दु तऩक्कु ऒऩ्ऱैये (पगवाऩिडम्) वेण्डुगिऱाऩ्।
 
 </details>
 
@@ -95,6 +139,14 @@ The answer was in accordance witht the estion:
 <details><summary>आनन्दगिरिः</summary>
 
 नहि तथाविधं भगवद्-वचनं भवतेष्टं भगवतः समुच्चयवादित्वाङ्गीकाराद् अतस् तद् अभावाद् उक्त-बुद्ध्या न युक्तान्यतर-प्रार्थनेत्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विऩाविऱ्कु तक्कवाऱेबदिल् (मऱुमॊऴि)
+
+पगवाऩ् कूऱुगिऱार्।
 
 </details>
 

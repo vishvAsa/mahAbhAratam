@@ -23,7 +23,13 @@ title = "23 उदासीनवदासीनो गुणैर्यो"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥14.23॥ कैर्लिङ्गैर् इत्यादि परिहृत्य द्वितीयं प्रश्नं परिहरति -- **अथेति।**
+॥14.23॥ कैर्लिङ्गैर् इत्यादि परिहृत्य द्वितीयं प्रश्नं परिहरति -- **अथेति।** दृष्टान्तं व्याचष्टे -- **यथेति।** उपेक्षकस्य पक्षपाते तत्त्वायोगादित्यर्थः। आत्मविद् आत्म-कौटस्थ्यज्ञानेनासीनो निवृत्त-कर्तृत्वाभिमानो ऽप्रयतमानो भवतीति दार्ष्टान्तिकम् आह -- **तथेति।** गुणातीतत्वोपायमार्गो ज्ञानम् एव। शब्दादिभिर् विषयैर् अस्य कूट-स्थत्व-ज्ञानात् प्रच्यवनम् आशङ्क्याह -- **गुणैर् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उदासीऩऩाय् इरुप्पवऩ् ऎन्द ऒरु पक्कमुम् सायादवऩाय् इरुप्पदु पोल् आत्मञाऩियागिय सन्नियासि कुणादीदऩावदऱ्काऩ उबाय मार्क्कत्तिल् इरुन्दु कॊण्डु विवेग विक्ञाऩत्तिलिरुन्दु कुणङ्गळाल् नऴुवुवदु इल्लै। (असैक्कप्पडुवदु इल्लै)
 
 </details>
 
@@ -35,15 +41,21 @@ title = "23 उदासीनवदासीनो गुणैर्यो"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-This point is being clarified as such: Yah, he who; thinking iti, that; gunah, the alities, which have trasnformed into body, organs and objects; vartante, act on one another; avatisthati, remains firm-avatisthati (instead of avatisthate) is used in the Parasmaipada to avoid a break in the metre, or there is different reading, 'yah anutisthati, who acts'-;\[His apparent activity consists in the mere continuance of actions which have been subjectively sublated through enlightenment.\] and an, does not; ingate, move; i.e., becomes eva, surely settled in his own nature-.
+इसीको स्पष्ट करते हैं कि कार्यकरण और विषयोंके आकारमें परिणत हुए गुण ही एकमें एक बर्त रहे हैं -- जो ऐसा समझकर स्थित रहता है; चलायमान नहीं होता अर्थात् अविचलभावसे स्वरूपमें ही स्थित रहता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-दृष्टान्तं व्याचष्टे -- **यथेति।** उपेक्षकस्य पक्षपाते तत्त्वायोगादित्यर्थः। आत्मविद् आत्म-कौटस्थ्यज्ञानेनासीनो निवृत्त-कर्तृत्वाभिमानो ऽप्रयतमानो भवतीति दार्ष्टान्तिकम् आह -- **तथेति।** गुणातीतत्वोपायमार्गो ज्ञानम् एव। शब्दादिभिर् विषयैर् अस्य कूट-स्थत्व-ज्ञानात् प्रच्यवनम् आशङ्क्याह -- **गुणैर् इति।** उपनतानां विषयाणां राग-द्वेष-द्वारा प्रवर्तकत्वमित्य् एतत् प्रपञ्चयति -- **तद् एतद् इति।**
+उपनतानां विषयाणां राग-द्वेष-द्वारा प्रवर्तकत्वमित्य् एतत् प्रपञ्चयति -- **तद् एतद् इति।** योऽवतिष्ठति स गुणातीत इत्य् उत्तरत्र संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदै स्पष्ट्टमाग विळक्कुगिऱार्। कारिय, करण मऱ्ऱुम् विषयागारमाग परिणामम् अडैन्द कुणङ्गळ् ऒऩ्ऱिल् ऒऩ्ऱु इरुक्किऩ्ऱऩ ऎऩ्ऱु अऱिन्दु निलैत्तिरुक्किऱार्। सन्दसुक्कु पङ् गम् एऱ्पडुम् ऎऩ्ऱु अवदिष्टदि ऎऩ्ऱु परस्मैबदि पिरयोगम् सॆय्यप्पट्टुळ्ळदु,वेऱु विदमाग अऩुदिष्टदि ऎऩ्ऱ पाडमुम् उळ्ळदु। असैवदिल्लै ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -55,15 +67,21 @@ This point is being clarified as such: Yah, he who; thinking iti, that; gunah, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+This point is being clarified as such: Yah, he who; thinking iti, that; gunah, the alities, which have trasnformed into body, organs and objects; vartante, act on one another; avatisthati, remains firm-avatisthati (instead of avatisthate) is used in the Parasmaipada to avoid a break in the metre, or there is different reading, 'yah anutisthati, who acts'-;\[His apparent activity consists in the mere continuance of actions which have been subjectively sublated through enlightenment.\] and an, does not; ingate, move; i.e., becomes eva, surely settled in his own nature-.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-इसीको स्पष्ट करते हैं कि कार्यकरण और विषयोंके आकारमें परिणत हुए गुण ही एकमें एक बर्त रहे हैं -- जो ऐसा समझकर स्थित रहता है; चलायमान नहीं होता अर्थात् अविचलभावसे स्वरूपमें ही स्थित रहता है। यहाँ छन्दोभङ्ग होनेके भयसे आत्मनेपद ( अवतिष्ठते ) के स्थानमें परस्मैपद ( अवतिष्ठति ) का प्रयोग किया गया है अथवा योऽवतिष्ठति के स्थानमें योऽनुतिष्ठति ऐसा पाठान्तर समझना चाहिये।
+यहाँ छन्दोभङ्ग होनेके भयसे आत्मनेपद ( अवतिष्ठते ) के स्थानमें परस्मैपद ( अवतिष्ठति ) का प्रयोग किया गया है अथवा योऽवतिष्ठति के स्थानमें योऽनुतिष्ठति ऐसा पाठान्तर समझना चाहिये।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-योऽवतिष्ठति स गुणातीत इत्य् उत्तरत्र संबन्धः। अवपूर्वस्य तिष्ठतेर् आत्मने पदे प्रयोक्तव्ये कथं परस्मैपदमित्याशङ्क्याह -- **छन्दोभङ्गेति।**
+अवपूर्वस्य तिष्ठतेर् आत्मने पदे प्रयोक्तव्ये कथं परस्मैपदमित्याशङ्क्याह -- **छन्दोभङ्गेति।** पाठान्तरे तु बाधितानुवृत्ति-मात्रम् अनुष्ठानम्। करणाकार-परिणतानां गुणानां विषयाकार-परिणतेषु तेषु प्रवृत्तिर् न ममेति पश्यन्न-चलतया कूटस्थ-दृष्टिमात्मनो न जहातीत्याह -- **नेङ्गत इति।**
 
 </details>
 
@@ -74,9 +92,9 @@ This point is being clarified as such: Yah, he who; thinking iti, that; gunah, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-पाठान्तरे तु बाधितानुवृत्ति-मात्रम् अनुष्ठानम्। करणाकार-परिणतानां गुणानां विषयाकार-परिणतेषु तेषु प्रवृत्तिर् न ममेति पश्यन्न-चलतया कूटस्थ-दृष्टिमात्मनो न जहातीत्याह -- **नेङ्गत इति।**
+मेलुम्-
 
 </details>
 

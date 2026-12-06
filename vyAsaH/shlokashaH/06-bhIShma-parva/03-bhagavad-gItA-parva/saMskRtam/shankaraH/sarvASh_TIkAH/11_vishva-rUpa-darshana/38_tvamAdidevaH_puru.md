@@ -12,7 +12,7 @@ title = "38 त्वमादिदेवः पुरुषः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.38 You are the adi-devah, primal Deity, because of being the creator of the Universe; the puranah, ancient, eternal; purusah, Person-(derived) in the sense of 'staying in the town (pura) that is the body'.
+11.38 You are the adi-devah, primal Deity, because of being the creator of the Universe; the puranah, ancient, eternal; purusah, Person-(derived) in the sense of 'staying in the town (pura) that is the body'. You verily are the param, suprem; nidhanam, Resort, in which this entire Universe comes to rest at the time of final dissolution etc.
 
 </details>
 
@@ -24,7 +24,13 @@ title = "38 त्वमादिदेवः पुरुषः"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.38॥ संप्रति जगत्स्रष्टृत्वादिनापि तद्योग्यत्वमस्तीति स्तुतिद्वारा दर्शयति -- **पुनरपीति।** जगतः स्रष्टा पुरुषो हिरण्यगर्भ इति पक्षं प्रत्याह -- **पुराण इति।**
+॥11.38॥ संप्रति जगत्स्रष्टृत्वादिनापि तद्योग्यत्वमस्तीति स्तुतिद्वारा दर्शयति -- **पुनरपीति।** जगतः स्रष्टा पुरुषो हिरण्यगर्भ इति पक्षं प्रत्याह -- **पुराण इति।** स्रष्टृत्वं निमित्तमेवेति तटस्थेश्वरवादिनस्तान्प्रत्युक्तं -- **त्वमेवेति।** महाप्रलयादावित्यादिपदमवान्तरप्रलयार्थम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उलगै सिरुष्टि सॆय्ददाल् ताङ्गळे आदिदेवऩ्। सरीरमागिय पुरत्तिल् वसिप्पदाल् पुरुषऩ्। ताङ्गळ् ऎप्पॊऴुदुम् इरुप्पदाल् पुरादऩर्। ताङ्गळे इन्द विच्वत्तिऱ्कॆल्लाम् (उलगिऱ्कॆल्लाम्) उत्तम स्ताऩम् आगुम्। ऎव्वाऱॆऩिल् महा पिरळय कालत्तिल् इन्द उलगम् मुऴुवदुम् तङ्गुमिडम्।
 
 </details>
 
@@ -38,7 +44,7 @@ title = "38 त्वमादिदेवः पुरुषः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-You verily are the param, suprem; nidhanam, Resort, in which this entire Universe comes to rest at the time of final dissolution etc. Besides, You are the vetta, knower of all things to be known. You are also the vedyam, object of knowledge-that which is fit to be known; and the param, supreme; dhama, Abode, the supreme State of Visnu.
+Besides, You are the vetta, knower of all things to be known. You are also the vedyam, object of knowledge-that which is fit to be known; and the param, supreme; dhama, Abode, the supreme State of Visnu.
 
 </details>
 
@@ -50,7 +56,13 @@ You verily are the param, suprem; nidhanam, Resort, in which this entire Univers
 
 <details><summary>आनन्दगिरिः</summary>
 
-स्रष्टृत्वं निमित्तमेवेति तटस्थेश्वरवादिनस्तान्प्रत्युक्तं -- **त्वमेवेति।** महाप्रलयादावित्यादिपदमवान्तरप्रलयार्थम्। ईश्वरस्योभयथा कारणत्वं सर्वज्ञत्वेन साधयति -- **किञ्चेति।** वेद्यवेदितृभावेनाद्वैतानुपपत्तिमाशङक्याह -- **यच्चेति।** मुक्त्यालम्बनस्य ब्रह्मणोऽर्थान्तरत्वमाशङ्कित्वोक्तं -- **परं चेति।** यत्परमं पदं तदपि च त्वमेवेति संबन्धः।
+ईश्वरस्योभयथा कारणत्वं सर्वज्ञत्वेन साधयति -- **किञ्चेति।** वेद्यवेदितृभावेनाद्वैतानुपपत्तिमाशङ्क्याह -- **यच्चेति।** मुक्त्यालम्बनस्य ब्रह्मणोऽर्थान्तरत्वमाशङ्कित्वोक्तं -- **परं चेति।** यत्परमं पदं तदपि च त्वमेवेति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् अव्वाऱे अऱियप्पड वेण्डिय पॊरुळ्गळै यॆल्लाम् ताङ्गळ् अऱिबवराय् इरुक्किऱीर्। अऱियप्पडवेण्डिय पॊरुळ् ऎदुवो अदुवुम् ताङ्गळागवे इरुक्किऩ्ऱीर्। मेलाऩ वैष्णव पदमाग इरुक्किऩ्ऱीर्। तङ्गळाल् इन्द उलगम् मुऴुवदुम् वियाबिक्कप्पट्टुळ्ळदु। उङ्गळुडैय रूबङ्गळुक्कु मुडिवे किडैयादु।
 
 </details>
 
@@ -79,6 +91,12 @@ Anantarupa, O You of infinite forms, who have no limit to Your own forms; the en
 <details><summary>आनन्दगिरिः</summary>
 
 तस्य पूर्णत्वमाह -- **त्वयेति।** व्याप्यव्यापकत्वेन भेदं शङ्कित्वा कल्पितत्वात्तस्य मैवमित्याह -- **अनन्तेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
 
 </details>
 

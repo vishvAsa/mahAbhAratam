@@ -12,7 +12,7 @@ title = "05 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.5 O Arjuna, bahuni, many; janmani, lives; me, of Mine; vyatitani, have passed; tava ca, and so have yours. Aham, I; veda know; tani, them; sarvani, all; (but) tvam, you; va vetta, know not, due to your power of understanding being obstructed by righteousness, unrighteousness, etc. However, parantapa, O scorcher of foes; aham, I know, possessing as I do unobstructed power of knowledge, because by nature I am enternal, pure, enlightened and free. 'In that case, how, in spite of the absence of righteousness and unrighteousness, can there be any birth for You who are the eternal God;' That is beng answered:
+4.5 O Arjuna, bahuni, many; janmani, lives; me, of Mine; vyatitani, have passed; tava ca, and so have yours. Aham, I; veda know; tani, them; sarvani, all; (but) tvam, you; va vetta, know not, due to your power of understanding being obstructed by righteousness, unrighteousness, etc.
 
 </details>
 
@@ -24,7 +24,13 @@ title = "05 श्री भगवानुवाच"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.5॥
+॥4.5॥ भगवत्य-ज्ञानान् मनुष्यत्वशङ्कां वारयितुं प्रतिवचनम् अवतारयति **या वासुदेव इति।** अन्यथाप्रश्ने कथम् आशङ्कान्तरं परिहर्तुं भगवद्-वचनमित्याशङ्क्य प्रश्न-प्रतिवचनयोर् एकार्थत्वम् आह **यद् अर्थो हीति।** यस्य शङ्कितस्य विरोधस्य परिहारार्थो यस्य प्रश्नस्तम् एव परिहारं वक्तुं भगवद्-वचनमित्यर्थः। अतीतानेक-जन्मवत्त्वं ममैव नासाधारणं किंतु सर्व-प्राणि-साधारणमित्याह **तव चेति।** तानि प्रमाणाभावान्न प्रतिभान्तीत्याशङ्क्याह **तानीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे! अर्जुऩ! उऩक्कुम् ऎऩक्कुम् इदऱ्कुमुऩ् अनेग जऩ् मङ्गळ् ऎडुत्तु ताण्डि वन्दुळ्ळोम्। अवैगळै ऎल्लाम् नाऩ् अऱिवेऩ्। आऩाल् पुण्य, पाब मुदलिय संसार पन्दत्तिऩाल् उऩ्ऩुडैय ञाऩ सक्तियाऩदु मऱैक्कप्पट्टुळ्ळदु। आदलाल् नी अऱियमाट्टाय्।
 
 </details>
 
@@ -36,6 +42,12 @@ title = "05 श्री भगवानुवाच"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+However, parantapa, O scorcher of foes; aham, I know, possessing as I do unobstructed power of knowledge, because by nature I am enternal, pure, enlightened and free. 'In that case, how, in spite of the absence of righteousness and unrighteousness, can there be any birth for You who are the eternal God;' That is beng answered:
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 उन सबको मैं जानता हूँ तू नहीं जानता क्योंकि पुण्यपाप आदिके संस्कारोंसे तेरी ज्ञानशक्ति आच्छादित हो रही है। परंतु मैं तो नित्यशुद्धबुद्धमुक्तस्वभाववाला हूँ इस कारण मेरी ज्ञानशक्ति आवरणरहित है इसलिये हे परन्तप मैं ( सब कुछ ) जानता हूँ।
@@ -44,7 +56,15 @@ title = "05 श्री भगवानुवाच"
 
 <details><summary>आनन्दगिरिः</summary>
 
-भगवत्य-ज्ञानान् मनुष्यत्वशङ्कां वारयितुं प्रतिवचनम् अवतारयति **या वासुदेव इति।** अन्यथाप्रश्ने कथम् आशङ्कान्तरं परिहर्तुं भगवद्-वचनमित्याशङ्क्य प्रश्न-प्रतिवचनयोर् एकार्थत्वम् आह **यद् अर्थो हीति।** यस्य शङ्कितस्य विरोधस्य परिहारार्थो यस्य प्रश्नस्तम् एव परिहारं वक्तुं भगवद्-वचनमित्यर्थः। अतीतानेक-जन्मवत्त्वं ममैव नासाधारणं किंतु सर्व-प्राणि-साधारणमित्याह **तव चेति।** तानि प्रमाणाभावान्न प्रतिभान्तीत्याशङ्क्याह **तानीति।** ईश्वरस्यानावृत-ज्ञानत्वादित्यर्थः। किम् इति तर्हि तानि मम न प्रतीयन्ते तवावृत-ज्ञानत्वाद् इत्याह **न** **त्वम् इति।** परान् परिकल्प्य तत्परिभवार्थं प्रवृत्तत्वात् तव ज्ञानावरणं विज्ञेयम् इत्य् आह **परं-तपेति।** अर्जुनस्य भगवता सहातीतानेक-जन्मवत्त्वे तुल्ये ऽपि ज्ञान-वैषम्ये हेतुम् आह **धर्मेति।** आदि-शब्देन रागलोभादयो गृह्यन्ते। ईश्वरस्यातीतानागत-वर्तमान-सर्वार्थ-विषय-ज्ञानवत्त्वे हेतुम् आह **अहम् इति।**
+ईश्वरस्यानावृत-ज्ञानत्वादित्यर्थः। किम् इति तर्हि तानि मम न प्रतीयन्ते तवावृत-ज्ञानत्वाद् इत्याह **न** **त्वम् इति।** परान् परिकल्प्य तत्परिभवार्थं प्रवृत्तत्वात् तव ज्ञानावरणं विज्ञेयम् इत्य् आह **परं-तपेति।** अर्जुनस्य भगवता सहातीतानेक-जन्मवत्त्वे तुल्ये ऽपि ज्ञान-वैषम्ये हेतुम् आह **धर्मेति।** आदि-शब्देन रागलोभादयो गृह्यन्ते। ईश्वरस्यातीतानागत-वर्तमान-सर्वार्थ-विषय-ज्ञानवत्त्वे हेतुम् आह **अहम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे! परन्दब! मेलुम् नाऩ् नित्य सुत्त पुक्त मुक्त स्वबाव मुडैयवराय् इरुप्पदाल् मऱैक्कप्पडाद सक्ति उडैयवऩ् ऎऩ्ऱु अऱि।
+
+नित्यमाऩ ईस्वरऩिडत्तिल् पुण्यबाबम् इल्लामैयाल् ऎव् वाऱु जऩ्मम् उण्डागिऱदु ऎऩ्ऱु कूऱुगिऱार्।
 
 </details>
 

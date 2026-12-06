@@ -29,6 +29,14 @@ title = "19 बहूनाञ् जन्मनामन्ते"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मीण्डुम् ञाऩियैप् पुगऴ्गिऱार्-
+
+ञाऩत्तिऱ्काऩ नल्ल वासऩैगळै सम्बादिप्पदऱ्कु इडमाय् उळ्ळ पलजऩ्मङ्गळिऩ् मुडिविल् परिबक्कुवमडैन्द ञाऩि पिरत्यक् आत्मावागिय वासुदेवऩागिय ऎऩ्ऩै पिरत्यक्षमाग अडैगिऩ् ऱाऩ्। ऎव्वाऱॆऩिल् ऎल्लाम् वासुदेवऩे ऎऩ्ऱु।
+
+</details>
+
 </details>
 
   
@@ -40,13 +48,19 @@ title = "19 बहूनाञ् जन्मनामन्ते"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Sah, such a one, who realizes Me \[Here Ast. adds the word Narayana.-Tr.\] thus as the Self of all; is mahatma, a high-souled one. There is none else who can eal or excel him. Therefore he is su-durlabhah, very rare among thousands of men, as it has been said (in verse 3).
+Sah, such a one, who realizes Me \[Here Ast. adds the word Narayana.-Tr.\] thus as the Self of all; is mahatma, a high-souled one. There is none else who can eal or excel him.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ज्ञानवतो भगवत्प्रतिपत्तिं प्रश्नद्वारा विवृणोति **कथम् इति।** यथोक्त-ज्ञानस्य तद्वतश् च दुर्लभत्वं सूचयति **य एवम् इति।** महत्-सर्वोत्कृष्टम् आत्म-शब्दितं वैभवम् अस्येति महात्मा।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळ् इव्वाऱु परमात्मावागिय ऎऩ्ऩै अडैगिऱार् कळो अवर्गळ् महात्माक्कळ्। अवरुक्कु सममागवो, अदिगमा कवो ऒरुवरुम् इल्लै। आगैयाल् आयिरक्कणक्काऩ मऩिदर्गळुळ् इव्वाऱाऩ ऒरुवर् किडैप्पदु मिगवुम् अरिदु ऎऩ्ऱु कूऱप्पट्टदु।
 
 </details>
 
@@ -59,7 +73,7 @@ Sah, such a one, who realizes Me \[Here Ast. adds the word Narayana.-Tr.\] thus 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The reason why one does not realize that all this is verily Vasudeva, the Self, is being stated:
+Therefore he is su-durlabhah, very rare among thousands of men, as it has been said (in verse 3). The reason why one does not realize that all this is verily Vasudeva, the Self, is being stated:
 
 </details>
 

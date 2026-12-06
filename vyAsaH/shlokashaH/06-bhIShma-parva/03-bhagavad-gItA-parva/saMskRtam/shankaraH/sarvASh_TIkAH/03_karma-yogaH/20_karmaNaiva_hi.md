@@ -10,19 +10,27 @@ title = "20 कर्मणैव हि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.20 Hi, for; in the olden days, the leaned Ksatriyas, janakadayah, Janaka and others such as Asvapati; asthitah, strove to attain; samsiddim, Liberation; karmana eva, through action itself.
+3.20 Hi, for; in the olden days, the leaned Ksatriyas, janakadayah, Janaka and others such as Asvapati; asthitah, strove to attain; samsiddim, Liberation; karmana eva, through action itself. If it be that they were possessed of the fullest realization, then the meaning is that they remained established in Liberation whlile continuing, because of past momentum, to be associated with action itself-without renouncing it-with a veiw to preventing mankind from going astray.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥3.20॥
+॥3.20॥ एक और भी कारण है क्योंकि पहले जनकअश्वपति प्रभृति विद्वान् क्षत्रिय लोग कर्मोंद्वारा ही मोक्षप्राप्तिके लिये प्रवृत्त हुए थे।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.20॥
+॥3.20॥ यद्यपि जितेन्द्रियो ऽपि विवेकी श्रवणादिभिर् अजस्रं ब्रह्मणि निष्ठातुं शक्नोति तथापि क्षत्रियेण त्वया विहितं कर्म न त्याज्यम् इत्य् आह **यस्माच् चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् ऎऩिल्
+
+मुऩ्बु जऩगर्, अच्वबदि मुदलिय क्षत्तिरिय वित्वाऩ्गळ् कर्मत्तिऩ् वायिलाग मोक्षत्तै अडैवदिऩ् पॊरुट्टु अदिल् ईडुबट्टार्गळ्।
 
 </details>
 
@@ -35,21 +43,21 @@ title = "20 कर्मणैव हि"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-If it be that they were possessed of the fullest realization, then the meaning is that they remained established in Liberation whlile continuing, because of past momentum, to be associated with action itself-without renouncing it-with a veiw to preventing mankind from going astray.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-एक और भी कारण है क्योंकि पहले जनकअश्वपति प्रभृति विद्वान् क्षत्रिय लोग कर्मोंद्वारा ही मोक्षप्राप्तिके लिये प्रवृत्त हुए थे। यहाँ इस श्लोककी व्याख्या इस प्रकार करनी चाहिये कि यदि वे जनकादि यथार्थ ज्ञानको प्राप्त हो चुके थे तब तो वे प्रारब्धकर्मा होनेके कारण लोकसंग्रहके लिये कर्म करते हुए ही अर्थात् संन्यास ग्रहण किये बिना ही परम सिद्धिको प्राप्त हुए और यदि वे जनकादि यथार्थ ज्ञानको प्राप्त नहीं थे तो वे अन्तःकरणकी शुद्धिके साधनरूप कर्मोंसे क्रमशः परम सिद्धिको प्राप्त हुए।
+यहाँ इस श्लोककी व्याख्या इस प्रकार करनी चाहिये कि यदि वे जनकादि यथार्थ ज्ञानको प्राप्त हो चुके थे तब तो वे प्रारब्धकर्मा होनेके कारण लोकसंग्रहके लिये कर्म करते हुए ही अर्थात् संन्यास ग्रहण किये बिना ही परम सिद्धिको प्राप्त हुए और यदि वे जनकादि यथार्थ ज्ञानको प्राप्त नहीं थे तो वे अन्तःकरणकी शुद्धिके साधनरूप कर्मोंसे क्रमशः परम सिद्धिको प्राप्त हुए।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-यद्यपि जितेन्द्रियो ऽपि विवेकी श्रवणादिभिर् अजस्रं ब्रह्मणि निष्ठातुं शक्नोति तथापि क्षत्रियेण त्वया विहितं कर्म न त्याज्यम् इत्य् आह **यस्माच् चेति।** तस्मात्त्वम् अपि कर्म कर्तुमर्हसीति संबन्धः। इतो ऽपि त्वया विहितं कर्म कर्तव्यमित्याह **लोकेति।** पूर्वार्धं विभजते **कर्मणैवेति।** कथं जनकादीनां कर्मणा संसिद्धि-प्राप्तिरुच्यते कर्मत्यजां हि सम्यग्-दर्शनवतां प्रसिद्धा संसिद्धिर् इति। तत्र किं जनकादयो ऽपि प्राप्त-सम्यग्-दर्शनाः स्युर् उताप्राप्त-सम्यग्-दर्शना भवेयुर् इति विकल्प्य प्रथमं प्रत्याह **यदीति।** लोक-संग्रहार्थं कर्मणा सहैव संसिद्धिमास्थिता इति संबन्धः। कर्मणा सहैवेत्य् एतद् व्याकरोति **असंन्यस्यैव कर्मेति।**
+तस्मात्त्वम् अपि कर्म कर्तुमर्हसीति संबन्धः। इतो ऽपि त्वया विहितं कर्म कर्तव्यमित्याह **लोकेति।** पूर्वार्धं विभजते **कर्मणैवेति।** कथं जनकादीनां कर्मणा संसिद्धि-प्राप्तिरुच्यते कर्मत्यजां हि सम्यग्-दर्शनवतां प्रसिद्धा संसिद्धिर् इति। तत्र किं जनकादयो ऽपि प्राप्त-सम्यग्-दर्शनाः स्युर् उताप्राप्त-सम्यग्-दर्शना भवेयुर् इति विकल्प्य प्रथमं प्रत्याह **यदीति।** लोक-संग्रहार्थं कर्मणा सहैव संसिद्धिमास्थिता इति संबन्धः। कर्मणा सहैवेत्य् एतद् व्याकरोति **असंन्यस्यैव कर्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवर्गळ् यदार्त्त ञाऩत्तै अडैन्दवर्गळाय् इरुन्दाल् अवर्गळ् उलग सङ्गिरहत्तिऩ् पॊरुट्टु कर्मत्तुडऩ् कूडिय सन्नि यासम् मेऱ्कॊळ्ळामले मोक्षत्तै अडैगिऱार्गळ्। अवर्गळ् यदार्त्त ञाऩत्तै अडैयादवर्गळाय् इरुन्दार्गळॆऩिल् अप्पॊऴुदु अवर्गळ् कर्मत्तिऩ् मूलमाग सित्त सुत्तियै अडैन्दु किरममाग मोक्षत्तै अडैवार्गळ् ऎऩ्बदु इन्द स्लोगत्तिऩ् व्याक्याऩम्।
 
 </details>
 
@@ -78,7 +86,7 @@ Again, if (it be that) Janaka and others had not attained fullest realization, t
 
 <details><summary>गम्भीरानन्दः</summary>
 
-On the other hand, if you think, 'Obligatory duty was performed even by Janaka and others of olden days who were surely unenlightened. \[Ajanadbhih: This is also translated as, 'surely because they were unenlightened'.-Tr.\] There by it does not follow that action has to be undertaken by somody else who has the fullest enlightenment and has reached his Goal', nevertheless, tvam, you, who are under the influence of past actions; arhasi, ought; kartum, to perform (your duties); sampasyan api, keeping also in view; loka-sangraham, \[V.S.A gives the meanings of the phrase as 'the welfare of the world', and 'propitiation of mankind'.-Tr. \] the prevention of mankind from going astray; even that purpose. By whom, and how, is mankind to be prevented from going astray; That is being stated: \[In Ast. this introductory sentence is as follows:loka-samgrahah kimartham kartavyam iti ucyate.-Tr.\]
+On the other hand, if you think, 'Obligatory duty was performed even by Janaka and others of olden days who were surely unenlightened. \[Ajanadbhih: This is also translated as, 'surely because they were unenlightened'.-Tr.\] There by it does not follow that action has to be undertaken by somody else who has the fullest enlightenment and has reached his Goal', nevertheless, tvam, you, who are under the influence of past actions; arhasi, ought; kartum, to perform (your duties); sampasyan api, keeping also in view; loka-sangraham, \[V.S.A gives the meanings of the phrase as 'the welfare of the world', and 'propitiation of mankind'.-Tr. \] the prevention of mankind from going astray; even that purpose.
 
 </details>
 
@@ -96,10 +104,34 @@ On the other hand, if you think, 'Obligatory duty was performed even by Janaka a
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+जऩगादि मुऩ्ऩोर्गळुम् आत्मदत्तुवत्तै अऱियाद पॊऴुदुदाऩ् सॆय्यवेण्डिय कर्मत्तै सॆय्दार्गळ्। आगैयाल् आत्मञाऩत्तै अडैन्द किरुदार्त्तऩ् अवसियम् नित्यगर्मावै सॆय्यवेण्डियदिल्लै ऎऩ्ऱु नी निऩैत्तालुम्।
+
+पिरारप्त कर्मत्तिऱ्कु अदीऩमाय् उळ्ळ नी उलगम् तीयवऴियिल् सॆल्लुदलै तडुत्तल् ऎऩ्गिऱलोग सङ्ग्रहार्त्तम् ऎऩ्ऱबिरयो जऩत्तै नऩ्ऱाग सिन्दित्तु कर्मत्तैच् चॆय्यवेण्डुम्।
+
+</details>
+
 </details>
 
   
 लोक-संग्रहः किमर्थं कर्तव्य इत्युच्यते
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+By whom, and how, is mankind to be prevented from going astray; That is being stated: \[In Ast. this introductory sentence is as follows:loka-samgrahah kimartham kartavyam iti ucyate.-Tr.\]
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+लोग सङ्गिरहत्तै ऎवर् सॆय्वदऱ्कु तगुदि उडैयवर्? ऎव्वाऱु सॆय्यवेण्डुम्? ऎऩ्बदैक् कूऱुवोम्।
+
+</details>
+
+</details>
 
 </details>
 

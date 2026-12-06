@@ -11,19 +11,25 @@ title = "27 इच्छाद्वेषसमुत्थेन"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.27 Iccha-dvesa-samutthena, by what arises from likes and dislikes: iccha, likes, and dvesa, dislikes, are iccha-dvesau; anything arising from them is icchadvesa-samutthah.
+7.27 Iccha-dvesa-samutthena, by what arises from likes and dislikes: iccha, likes, and dvesa, dislikes, are iccha-dvesau; anything arising from them is icchadvesa-samutthah. (Creatures are duluded) by that.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.27॥ आपका तत्त्व जाननेमें ऐसा कौन प्रतिबन्धक है जिससे मोहित हुए सभी उत्पत्तिशील प्राणी आपको नहीं जान पाते यह जाननेकी इच्छा होनेपर कहते हैं इच्छा और द्वेष इन दोनोंसे जो उत्पन्न होता है उसका नाम इच्छाद्वेषसमुत्थ है उससे ( प्राणी मोहित होते हैं। ) वह कौन है ऐसी विशेष जिज्ञासा होनेपर यह कहते हैं द्वन्द्वोंके निमित्तसे होनेवाला जो मोह है उस द्वन्द्वमोहसे ( सब मोहित होते हैं )।
+॥7.27॥
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.27॥ भगवत्-तत्त्व-विज्ञान-प्रतिबन्धकं मूलाज्ञानातिरिक्तं प्रश्नद्वारेणोदाहरति **केनेत्यादिना।**
+॥7.27॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विरुप्पु वॆऱुप्पु इव्विरण्डुम् एऱ्पडुगिऱदु।
 
 </details>
 
@@ -40,13 +46,27 @@ title = "27 इच्छाद्वेषसमुत्थेन"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-(Creatures are duluded) by that. By what; When that is thus sought to be known in particular, the Lord answers: dvandva-mohena, by the delusion of duality. Delusion (moha) that originates from duality (advandva) is dvandva-moha.
+By what; When that is thus sought to be known in particular, the Lord answers: dvandva-mohena, by the delusion of duality. Delusion (moha) that originates from duality (advandva) is dvandva-moha.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+आपका तत्त्व जाननेमें ऐसा कौन प्रतिबन्धक है जिससे मोहित हुए सभी उत्पत्तिशील प्राणी आपको नहीं जान पाते यह जाननेकी इच्छा होनेपर कहते हैं इच्छा और द्वेष इन दोनोंसे जो उत्पन्न होता है उसका नाम इच्छाद्वेषसमुत्थ है उससे ( प्राणी मोहित होते हैं। ) वह कौन है ऐसी विशेष जिज्ञासा होनेपर यह कहते हैं द्वन्द्वोंके निमित्तसे होनेवाला जो मोह है उस द्वन्द्वमोहसे ( सब मोहित होते हैं )। शीत और उष्णकी भाँति परस्परविरुद्ध ( स्वभाववाले ) और सुखदुःख तथा उनके कारणोंमें रहनेवाले वे इच्छा और द्वेष ही यथासमय सब भूतप्राणियोंसे सम्बन्धयुक्त होकर द्वन्द्व नामसे कहे जाते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-पुनः-शब्दात् प्रतिबन्धकान्तर-विवक्षा गम्यते। अपरोक्षम् अवान्तर-प्रतिबन्धकमिदमा गृह्यते। विशेषम् आकाङ्क्षा-पूर्वकं निक्षिपति **केनेति।** **विशेषापेक्षायाम् इति।** द्वन्द्व-शब्देन गृहीतयोर् अपीच्छाद्वेषयोर् ग्रहणं द्वन्द्व-शब्दार्थोपलक्षणार्थमित्य् अभिप्रेत्याह **तावेवेति।**
+भगवत्-तत्त्व-विज्ञान-प्रतिबन्धकं मूलाज्ञानातिरिक्तं प्रश्नद्वारेणोदाहरति **केनेत्यादिना।** पुनः-शब्दात् प्रतिबन्धकान्तर-विवक्षा गम्यते। अपरोक्षम् अवान्तर-प्रतिबन्धकमिदमा गृह्यते। विशेषम् आकाङ्क्षा-पूर्वकं निक्षिपति **केनेति।** **विशेषापेक्षायाम् इति।** द्वन्द्व-शब्देन गृहीतयोर् अपीच्छाद्वेषयोर् ग्रहणं द्वन्द्व-शब्दार्थोपलक्षणार्थमित्य् अभिप्रेत्याह **तावेवेति।** तयोरपर्यायमेकत्रानुपपत्तिं गृहीत्वा विशिनष्टि **यथा-कालम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द वि सेषत्ताल् ऎऩ्बदैक् कूऱुगिऱार्-
+
+तुवन्दुवङ्गळाल् एऱ्पडुम् मोहत्तिऩाल् इच्चै, तुवेषम् इरण्डुम्, कुळिर्च्चि, वॆप्पम् इवैगळ् पोल् ऒऩ्ऱुक्कॊऩ्ऱु विरुत्तमायुम्, सुग तुक्कत्तिऱ्कु कारणमाऩ विषयङ्गळ् कालत्तिऱ् केऱ्प ऎल्ला पूदङ्गळुडऩ् (पिराणिगळुडऩ्) सम्बन्दम् अडैयुम् पोदु अवै तुवन्दुवङ्गळ् ऎऩप्पडुगिऱदु। ऎप्पॊऴुदु इच्चै, तुवेषङ्गळुम् अव्वाऱे सुग, तुक्कङ्गळुम् अवऱ्ऱिऩ् कारणङ्ग ळुम् वन्दु अडैयप्पट्टदो अप्पॊऴुदु अवै इरण्डुम् ऎल्ला पूदङ्गळुडैय अऱिवैयुम् तऩ् वसप्पडुत्तिक् कॊण्डु परमार्त्तत्तत्तुव विषय ञाऩत्तिऩ् उऱ्पत्तिक्कु तडैयाय् उळ्ळ मोहत्तै उण्डाक्कुगिऱदु।
 
 </details>
 
@@ -60,7 +80,19 @@ title = "27 इच्छाद्वेषसमुत्थेन"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Those very likes and dislikes, which are mutually opposed like heat and cold, which relate to happiness and sorrow and their causes, and which come into association with all beings in due course, are termed as duality (and this deludes all creatures).
+Those very likes and dislikes, which are mutually opposed like heat and cold, which relate to happiness and sorrow and their causes, and which come into association with all beings in due course, are termed as duality (and this deludes all creatures). As regards them, when likes and dislikes arise from the experience of happiness, sorrow and their causes, then, by bringing the wisdom of all beings under their control, they create bewilderment which is the cause of the impediment to the rise of knowledg about the reality of Self, the suprem Truth.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सो ये इच्छा और द्वेष जब इस प्रकार सुखदुःख और उनके कारणकी प्राप्ति होनेपर प्रकट होते हैं तब वे सब भूतोंकी बुद्धिको अपने वशमें करके परमार्थतत्त्वविषयक ज्ञानकी उत्पत्तिका प्रतिबन्ध करनेवाले मोहको उत्पन्न करते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+न च तयोर् अनधिकरणं किंचिद् अपि भूतं संसार-मण्डले संभवतीत्याह **सर्व-भूतैर् इति।** तथापि कथं तयोर् मोह-हेतुत्वमित्याशङ्क्याह **तत्रेति।**
 
 </details>
 
@@ -74,19 +106,19 @@ Those very likes and dislikes, which are mutually opposed like heat and cold, wh
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As regards them, when likes and dislikes arise from the experience of happiness, sorrow and their causes, then, by bringing the wisdom of all beings under their control, they create bewilderment which is the cause of the impediment to the rise of knowledg about the reality of Self, the suprem Truth.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-शीत और उष्णकी भाँति परस्परविरुद्ध ( स्वभाववाले ) और सुखदुःख तथा उनके कारणोंमें रहनेवाले वे इच्छा और द्वेष ही यथासमय सब भूतप्राणियोंसे सम्बन्धयुक्त होकर द्वन्द्व नामसे कहे जाते हैं। सो ये इच्छा और द्वेष जब इस प्रकार सुखदुःख और उनके कारणकी प्राप्ति होनेपर प्रकट होते हैं तब वे सब भूतोंकी बुद्धिको अपने वशमें करके परमार्थतत्त्वविषयक ज्ञानकी उत्पत्तिका प्रतिबन्ध करनेवाले मोहको उत्पन्न करते हैं।
+Indeed, exact knowledg about objects even in the external world does not arise in one whose mind is overpowered by the defects, viz likes and dislikes. It goes without saying that knowledge of the indwelling Self, beset with many obstacles as it is, does not arise in a completely bewildered person whose intelligence has been overcome by them.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तयोरपर्यायमेकत्रानुपपत्तिं गृहीत्वा विशिनष्टि **यथा-कालम् इति।** न च तयोर् अनधिकरणं किंचिद् अपि भूतं संसार-मण्डले संभवतीत्याह **सर्व-भूतैर् इति।** तथापि कथं तयोर् मोह-हेतुत्वमित्याशङ्क्याह **तत्रेति।**
+तयोर् आश्रयः सप्तम्य्-अर्थः। उक्तम् एवार्थं कैमुतिक-न्यायेन प्रपञ्चयति **नहीति।** पूर्व-भागानुवाद-पूर्वकम् उत्तर-भागेन फलितम् आह **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवरुडैय सित्तम् इच्चै, तुवेषङ्गळुक्कु वसप्पट्टदो अवरुक्कु वॆळिविषयङ्गळिल् यदार्त्त ञाऩम् एऱ्पडुवदिल्लै। अव्वाऱु इरुक्कैयिल् इच्चा तुवेषङ्गळाल् मऱैक्कप्पट्ट पुत्तियुडैय मूडर्गळुक्कु मिगुन्द पिरदिबन्दमुळ्ळदाल् पिरत्यक् आत्माविडत्तिल् ञाऩम् उण्डावदिल्लै ऎऩ्बदिल् ऎऩ्ऩ कूऱुवदु?
 
 </details>
 
@@ -99,7 +131,7 @@ As regards them, when likes and dislikes arise from the experience of happiness,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Indeed, exact knowledg about objects even in the external world does not arise in one whose mind is overpowered by the defects, viz likes and dislikes. It goes without saying that knowledge of the indwelling Self, beset with many obstacles as it is, does not arise in a completely bewildered person whose intelligence has been overcome by them. Therefore, bharata, O scion of the Bharata dynasty; owing to that delusion of duality arising from likes and dislikes, sarvabhutani, all creatures become deluded. Parantapa, O destroyer of foes; they yanti sammoham, become bewildered, come under delusion; sarge, at the time of their birth, i.e. at the time of their origination.
+Therefore, bharata, O scion of the Bharata dynasty; owing to that delusion of duality arising from likes and dislikes, sarvabhutani, all creatures become deluded. Parantapa, O destroyer of foes; they yanti sammoham, become bewildered, come under delusion; sarge, at the time of their birth, i.e. at the time of their origination.
 
 </details>
 
@@ -111,7 +143,13 @@ Indeed, exact knowledg about objects even in the external world does not arise i
 
 <details><summary>आनन्दगिरिः</summary>
 
-तयोर् आश्रयः सप्तम्य्-अर्थः। उक्तम् एवार्थं कैमुतिक-न्यायेन प्रपञ्चयति **नहीति।**
+प्रत्यग्-आत्मन्यहंकारादि-प्रतिबन्ध-प्रभावतो ज्ञानोत्पत्तेरसंभवो ऽतः-शब्दार्थः। कुल-प्रसूत्य्-अभिमानेन स्वरूप-शक्त्या च युक्तस्यैव यथोक्त-प्रतिबन्ध-प्रतिविधान-सामर्थ्यम् इति द्योतनार्थं भारत परं-तपेति संबोधन-द्वयम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् हे! पारद! ऎऩ्ऱाल् परद कुलत्तिल् पिऱन्द अर्जुऩा! परन्दब अन्द इच्चा तुवेषत्तिऩाल् उण्डाऩ तुवन्दुवङ् गळिऩ् निमित्तत्ताल् उण्डाऩ मोहत्तिऩाल् ऎल्लाप्पिराणिगळुम् मोहिक्कप्पट्टु इरुक्किऩ्ऱऩ। आगैयाल् पिऱक्कुम्बॊऴुदे ऎल्लाप्पिराणिगळुम् मोहत्तिऩाल् मोहिक्कप्पट्टु मूडर्गळाग पिऱक्किऱार्गळ्।
 
 </details>
 
@@ -124,6 +162,12 @@ Indeed, exact knowledg about objects even in the external world does not arise i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+The idea is that all creatures that come into being do so prepossessed by delusion. 'Since this is so, therefore all creatures, being deluded and having their wisdom obstructed by that delusion of duality, do not know Me who am their Self. Hence, they do not adore Me as their Self.' 'Who, again, are those that, becoming free from the delusion of duality, come to know You, and adore You as the Self in accordance with the scriptures;' In order to elaborate the subject enired about, it is being said:
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 अभिप्राय यह है कि उत्पत्तिशील समस्त प्राणी मोहके वशीभूत हुए ही उत्पन्न होते हैं। ऐसा होनेके कारण द्वन्द्वमोहसे जिनका ज्ञान प्रतिबद्ध हो गया है वे मोहित हुए समस्त प्राणी अपने आत्मारूप मुझ ( परमात्मा ) को नहीं जानते और इसीलिये वे आत्मभावसे मुझे नहीं भजते।
@@ -132,7 +176,15 @@ Indeed, exact knowledg about objects even in the external world does not arise i
 
 <details><summary>आनन्दगिरिः</summary>
 
-पूर्व-भागानुवाद-पूर्वकम् उत्तर-भागेन फलितम् आह **अत इति।** प्रत्यग्-आत्मन्यहंकारादि-प्रतिबन्ध-प्रभावतो ज्ञानोत्पत्तेरसंभवो ऽतः-शब्दार्थः। कुल-प्रसूत्य्-अभिमानेन स्वरूप-शक्त्या च युक्तस्यैव यथोक्त-प्रतिबन्ध-प्रतिविधान-सामर्थ्यम् इति द्योतनार्थं भारत परं-तपेति संबोधन-द्वयम्। तत्त्व-ज्ञान-प्रतिबन्धे प्रकृत-भवान्तर-कारणमुपसंहरति **मोहेति।** जायमान-भूतानां मोह-पर-तन्त्रत्वे फलितम् आह **यत इति।**
+तत्त्व-ज्ञान-प्रतिबन्धे प्रकृत-भवान्तर-कारणमुपसंहरति **मोहेति।** जायमान-भूतानां मोह-पर-तन्त्रत्वे फलितम् आह **यत इति।** भगवत्-तत्त्व-वेदनाभावे तन्-निष्ठत्व-वैधुर्यं फलतीत्याह **अतएवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिऱक्किऩ्ऱ ऎल्ला जीवरासिगळुम् मोहत्तिऩालेये पिऱप्पॆडुक्किऩ्ऱऩर् ऎऩ्बदु अबिप्पिरायम्।
+
+इव्वाऱु इरुप्पदाल् अन्द तुवन्दुव मोहत्तिऩाल् पिरदिबन् दप्पडुत्तप्पट्ट ञाऩमुडैय ऎल्लाप् पिराणिगळुम् नऩ्ऱाग मोहम् अडैन्दुळ्ळदाल् आत्मावाऩ ऎऩ्ऩै अऱिवदिल्लै। आगैयाल् ताऩ् आत्मावाऩ ऎऩ्ऩैत् तॊऴुवदिल्लै।
 
 </details>
 
@@ -145,15 +197,9 @@ Indeed, exact knowledg about objects even in the external world does not arise i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-The idea is that all creatures that come into being do so prepossessed by delusion. 'Since this is so, therefore all creatures, being deluded and having their wisdom obstructed by that delusion of duality, do not know Me who am their Self. Hence, they do not adore Me as their Self.' 'Who, again, are those that, becoming free from the delusion of duality, come to know You, and adore You as the Self in accordance with the scriptures;' In order to elaborate the subject enired about, it is being said:
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-भगवत्-तत्त्व-वेदनाभावे तन्-निष्ठत्व-वैधुर्यं फलतीत्याह **अतएवेति।**
+मेलुम् ऎवर्गळ् इन्द तुवन्दुव मोहत्तिरुन्दु विडुबट्टु उऩ्ऩै सास्तिरत्तिल् उळ्ळबडि अऱिन्दु आत्मावाग तॊऴुगिऱार् कळो ऎऩ्ऱ अर्त्तत्तै अबेक्षित्तु (सार्न्दु) विषयत्तै उणर्त्तुम् पॊरुट्टु कूऱुगिऱार्-
 
 </details>
 

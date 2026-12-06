@@ -16,13 +16,19 @@ title = "20 त्यक्त्वा कर्मफलासङ्गम्"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.20॥
+॥4.20॥ क्योंकि ज्ञानरूप अग्निद्वारा भस्मीभूत हो जानेके कारण उसके कर्म अकर्म ही हो जाते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥4.20॥ विवेकात् पूर्वं कर्मणि प्रवृत्ताव् अपि सति विवेके तत्र न प्रवृत्तिर् इत्य् आशङ्क्याङ्गीकरोति **यस्त्विति।** विवेकात् पूर्वम् अभिनिवेशेन प्रवृत्तस्य विवेकानन्तरमभिनिवेशाभावात् प्रवृत्त्यसंभवे ऽपि जीवन-मात्रम् उद्दिश्य प्रवृत्त्याभ्यासः संभवतीत्यर्थः। सत्य् अपि विवेके तत् तत्-साक्षात्-कारानुदयात् कर्मणि प्रवृत्तस्य कथं तत्-त्यागः स्याद् इत्य् आशङ्क्याह **यस् तु प्रारब्धेति।**
+॥4.20॥ विवेकात् पूर्वं कर्मणि प्रवृत्ताव् अपि सति विवेके तत्र न प्रवृत्तिर् इत्य् आशङ्क्याङ्गीकरोति **यस्त्विति।** विवेकात् पूर्वम् अभिनिवेशेन प्रवृत्तस्य विवेकानन्तरमभिनिवेशाभावात् प्रवृत्त्यसंभवे ऽपि जीवन-मात्रम् उद्दिश्य प्रवृत्त्याभ्यासः संभवतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मुऩ्बु कूऱप्पट्ट ञाऩत्तिऩ् पिरबावत्ताल् कर्मङ्गळिल् अबिमाऩत्तैयुम् पलत्तिल् आसक्तियैयुम् विट्टु नित्य तिरुप्तऩाय्इरु। ऎऩ्ऱाल् विषयङ्गळिल् आसैयऱ्ऱु इरु ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -36,13 +42,19 @@ title = "20 त्यक्त्वा कर्मफलासङ्गम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Asraya means that on which a person leans, desiring to achieve some human goal. The idea is that he is dependent of any support which may be a means of attaining some coveted seen or unseen result. In reality, actions done by a man of Knowledge are certainly inactions, since he is endowed with the realization of the actionless Self.
+Asraya means that on which a person leans, desiring to achieve some human goal. The idea is that he is dependent of any support which may be a means of attaining some coveted seen or unseen result.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-क्योंकि ज्ञानरूप अग्निद्वारा भस्मीभूत हो जानेके कारण उसके कर्म अकर्म ही हो जाते हैं। इसी आशयको दिखानेकी इच्छासे भगवान् कहते हैं उपर्युक्त ज्ञानके प्रभावसे कर्मोंमें अभिमान और फलासक्तिका त्याग करके जो नित्यतृप्त है अर्थात् विषयकामनासे रहित हो गया है तथा आश्रयसे रहित है। जिस फलका आश्रय लेकर मनुष्य पुरुषार्थ सिद्ध करनेकी इच्छा किया करता है उसका नाम आश्रय है ऐसे इस लोक और परलोकके इष्टफलसाधनरूप आश्रयसे जो रहित है उस ज्ञानीद्वारा किये हुए कर्म वास्तवमें अकर्म ही हैं क्योंकि वह निष्क्रिय आत्माके ज्ञानसे सम्पन्न है।
+इसी आशयको दिखानेकी इच्छासे भगवान् कहते हैं उपर्युक्त ज्ञानके प्रभावसे कर्मोंमें अभिमान और फलासक्तिका त्याग करके जो नित्यतृप्त है अर्थात् विषयकामनासे रहित हो गया है तथा आश्रयसे रहित है। जिस फलका आश्रय लेकर मनुष्य पुरुषार्थ सिद्ध करनेकी इच्छा किया करता है उसका नाम आश्रय है ऐसे इस लोक और परलोकके इष्टफलसाधनरूप आश्रयसे जो रहित है उस ज्ञानीद्वारा किये हुए कर्म वास्तवमें अकर्म ही हैं क्योंकि वह निष्क्रिय आत्माके ज्ञानसे सम्पन्न है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु आच्रयमऱ्ऱदु। ऎन्द पलत्तै आसिरयित्तु मऩिदऩ् पुरुषार्त्तत्तै अडैय इच्चै कॊळ्गिऱाऩो अदुआच्रयमागुम्। इव्वाऱु इन्द लोग, परलोग पलत्तिऱ्काऩ सादऩङ्गळै आसिरयिक्कादवऩ् ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -58,7 +70,7 @@ Asraya means that on which a person leans, desiring to achieve some human goal. 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Actions together with their accessories must be relinished by one who has become thus, because they have no end to serve. This being so, api, even though; he remains abhi-pravrttah, engaged as before; karmani, in actions-getting out of those (actions) being impossible-, either with the intention of preventing people from going astray or with a view to avoiding the censure of the wise people; sah, he; eva, really; na karoti, does not do; kincit, anything, because he is endued with the realization of the actionless Self. \[From the subjective standpoint of the enlightened there are no actions, but ordinary people mistakenly think them to be actions, which in reality are a mere semblance of it.\] On the other hand, one who is the opposite of the above-mentioned one, (and) in whom, even before undertaking works, has dawned the realization of his identity with Brahman, the all-pervasive, inmost, actionless Self; who,being bereft of solicitation for desirable objects seen or unseen, has renounced actions along with their accessories, by virtue of seeing no purpose to be served by undertaking actions meant to secure some seen or unseen result, and makes effort only for the maintenance of the body, he, the monk steadfast in Knowledge, becomes free.
+In reality, actions done by a man of Knowledge are certainly inactions, since he is endowed with the realization of the actionless Self. Actions together with their accessories must be relinished by one who has become thus, because they have no end to serve. This being so, api, even though; he remains abhi-pravrttah, engaged as before; karmani, in actions-getting out of those (actions) being impossible-, either with the intention of preventing people from going astray or with a view to avoiding the censure of the wise people; sah, he; eva, really; na karoti, does not do; kincit, anything, because he is endued with the realization of the actionless Self.
 
 </details>
 
@@ -70,8 +82,18 @@ Actions together with their accessories must be relinished by one who has become
 
 <details><summary>आनन्दगिरिः</summary>
 
-त्यक्तेत्यादि समनन्तर-श्लोकम् अवतारयितुं भूमिकां कृत्वा  
-तद् अवतारण-प्रकारं दर्शयति **स कुतश्चिद् इति।** लोक-संग्रहादि-निमित्तं विवक्षितं कर्म परित्यागासंभवे सति तस्मिन् प्रवृत्तो ऽपि नैव करोति किंचिद् इति संबन्धः। कर्मणि प्रवृत्तो न करोति कर्मेति कथमुच्यते तत्राह **स्व-प्रयोजनाभावाद् इति।** कथं तर्हि कर्मणि प्रवर्तते तत्राह **लोकेति।** प्रवृत्तेर् अर्थ-क्रिया-कारित्वाभावं-पश्वादिभिश् चाविशेषात् इति न्यायेन व्यावर्तयति **पूर्ववद् इति।** कथं तर्हि विवेकिनाम् अविवेकिनां च विशेषः स्याद् इत्य् आशङ्क्य कर्मादौ सङ्गासङ्गाभ्यामित्याह **कर्मणीति।** उक्ते ऽर्थे समनन्तर-श्लोकम् अवतारयति **ज्ञानाग्नीति।** एतम् अर्थं दर्शयिष्यन्निमं श्लोक-माहेति योजना। यथोक्तं ज्ञानं कूट-स्थात्म-दर्शनं तेन स्वरूप-भूतं सुखं साक्षाद्-अनुभूय कर्मणि तत्-फले च सङ्गम् अपास्य विषयेषु निरपेक्षश् चेष्टते विद्वानित्याह **त्यक्त्वेत्यादिना।** इष्ट-साधन-सापेक्षस्य कुतो निरपेक्षत्वमित्याशङ्क्य विशिनष्टि **निराश्रय** **इति।** यद् आश्रित्येति यच्छब्देन फल-साधनमुच्यते। आश्रय-रहितम् इत्यस्यार्थं स्पष्टयति **दृष्टेति।** तेन ज्ञानवता पुरुषेणैवं-भूतेन। त्यक्त्वा कर्म-फलासङ्गमित्यादिना विशेषितेनेत्य् अर्थः। ततः ससाधनात् कर्मणः सकाशाद् इति यावत्। निर्गमासंभवे हेतुम् आह **लोकेत्यादिना।** पूर्ववज्ज्ञानोदयात् प्राग्-अवस्थायामिवेत्यर्थः। अभिप्रवृत्तो ऽपि लोकदृष्ट्येति शेषः। नैव करोति किंचिद् इति स्वदृष्ट्येति द्रष्टव्यम्।
+सत्य् अपि विवेके तत् तत्-साक्षात्-कारानुदयात् कर्मणि प्रवृत्तस्य कथं तत्-त्यागः स्याद् इत्य् आशङ्क्याह **यस् तु प्रारब्धेति।** त्यक्तेत्यादि समनन्तर-श्लोकम् अवतारयितुं भूमिकां कृत्वा  
+तद् अवतारण-प्रकारं दर्शयति **स कुतश्चिद् इति।** लोक-संग्रहादि-निमित्तं विवक्षितं कर्म परित्यागासंभवे सति तस्मिन् प्रवृत्तो ऽपि नैव करोति किंचिद् इति संबन्धः। कर्मणि प्रवृत्तो न करोति कर्मेति कथमुच्यते तत्राह **स्व-प्रयोजनाभावाद् इति।** कथं तर्हि कर्मणि प्रवर्तते तत्राह **लोकेति।** प्रवृत्तेर् अर्थ-क्रिया-कारित्वाभावं-पश्वादिभिश् चाविशेषात् इति न्यायेन व्यावर्तयति **पूर्ववद् इति।** कथं तर्हि विवेकिनाम् अविवेकिनां च विशेषः स्याद् इत्य् आशङ्क्य कर्मादौ सङ्गासङ्गाभ्यामित्याह **कर्मणीति।** उक्ते ऽर्थे समनन्तर-श्लोकम् अवतारयति **ज्ञानाग्नीति।** एतम् अर्थं दर्शयिष्यन्निमं श्लोक-माहेति योजना। यथोक्तं ज्ञानं कूट-स्थात्म-दर्शनं तेन स्वरूप-भूतं सुखं साक्षाद्-अनुभूय कर्मणि तत्-फले च सङ्गम् अपास्य विषयेषु निरपेक्षश् चेष्टते विद्वानित्याह **त्यक्त्वेत्यादिना।** इष्ट-साधन-सापेक्षस्य कुतो निरपेक्षत्वमित्याशङ्क्य विशिनष्टि **निराश्रय** **इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पण्डिदर्गळाल् (ञाऩ वायिलाग) सॆय्यप्पडुम् कर्मम् उण्मैयिल् अगर्ममे। एऩ्ऎऩिल् अदु (अगर्म) निष्किरिय आत्म ञाऩत्तुडऩ् कूडियदु।
+
+आगैयाल् इव्वाऱु पिरयोजऩमऱ्ऱदाय् इरुप्पदाल् सादऩत्तुडऩ् कूडिय कर्मत्तै तियागम् अवसियम् सॆय्य वेण्डुम् ऎऩ्ऱु एऱ्पडुम्बॊऴुदु-
+
+इन्द कर्मङ्गळिलिरुन्दु निविर्त्ति अडैयाददिऩ् कारणत्तिऩाल् उलग नऩ्मैयिल् इच्चै उडैयवरागियुम्, पॆरियोर्गळै निन्दै सॆय्युम् सॆयलै नीक्कुवदिल् इच्चै उडैयवरागिय ञाऩि मुऩ्बु पोल् कर्मम् सॆय्दालुम् अन्द निष्किरिय आत्म ञाऩत्तै अडैन्द कारणत्तिऩाल् उण्मैयिल् ऒऩ्ऱुम् सॆय्यादवरागिऱार्।
 
 </details>
 
@@ -86,13 +108,27 @@ Actions together with their accessories must be relinished by one who has become
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence, in order to express this idea the Lord says:
+\[From the subjective standpoint of the enlightened there are no actions, but ordinary people mistakenly think them to be actions, which in reality are a mere semblance of it.\] On the other hand, one who is the opposite of the above-mentioned one, (and) in whom, even before undertaking works, has dawned the realization of his identity with Brahman, the all-pervasive, inmost, actionless Self; who,being bereft of solicitation for desirable objects seen or unseen, has renounced actions along with their accessories, by virtue of seeing no purpose to be served by undertaking actions meant to secure some seen or unseen result, and makes effort only for the maintenance of the body, he, the monk steadfast in Knowledge, becomes free. Hence, in order to express this idea the Lord says:
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 परंतु जो उससे विपरीत है अर्थात् उपर्युक्त प्रकारसे कर्म करनेवाला नहीं है कर्मोंका आरम्भ करनेसे पहले ( गृहस्थी न बनकर ब्रह्मचर्य आश्रममें ) ही जिसका सबके अंदर व्यापक अन्तरात्मारूप निष्क्रिय ब्रह्ममें आत्मभाव प्रत्यक्ष हो गया है
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यद् आश्रित्येति यच्छब्देन फल-साधनमुच्यते। आश्रय-रहितम् इत्यस्यार्थं स्पष्टयति **दृष्टेति।** तेन ज्ञानवता पुरुषेणैवं-भूतेन। त्यक्त्वा कर्म-फलासङ्गमित्यादिना विशेषितेनेत्य् अर्थः। ततः ससाधनात् कर्मणः सकाशाद् इति यावत्। निर्गमासंभवे हेतुम् आह **लोकेत्यादिना।** पूर्ववज्ज्ञानोदयात् प्राग्-अवस्थायामिवेत्यर्थः। अभिप्रवृत्तो ऽपि लोकदृष्ट्येति शेषः। नैव करोति किंचिद् इति स्वदृष्ट्येति द्रष्टव्यम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् ऒरुवऩ् मुऩ्बु कूऱप्पट्टदिऱ्कु माऱाग, कर्मम् सॆय्य आरम्बिप्पदऱ्कु मुऩ्बे (किरहस्तास्रमत्तिऩिऩ्ऱुम् पिरह्मच्चर्य आच्रमत्तिलेये) ऎल्लावऱ्ऱिलुम् ऊडुरुवियुळ्ळ अन्दरात् मावाऩ निष्क्रिय रूबमाऩ पिरह्मत्तिऩिडत्तिल् आत्म पावत्तै अडैन्दवऩाय्
+
+अन्द केवल सरीर यात्तिरैक्कु वेण्डिय (कर्मङ्गळै) सॆयल् कळै मट्टुम् सॆय्दु कॊण्डु इरुक्कुम् ञाऩ निष्ट्टरागिय यदि (सन्नियासि) इगलोग परलोग विषयत्तिल् आसै अऱ्ऱदिऩाल् इगलोग, परलोगत्तिऩ् पॊरुट्टु सॆय्युम् कर्मत्तिल् पलऩ् काणामैयाल् कर्मङ्गळैयुम्, कर्मङ्गळुडैय सादऩङ्गळैयुम् तियागम् सॆय्दु मुक्ति अडैगिऱार्गळ् ऎऩ्बदै तॆरिविप्पदऱ्काग कूऱुगिऱार्।
 
 </details>
 

@@ -11,19 +11,25 @@ title = "07 मत्तः परतरम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.7 O Dhananjaya, asti, there is; na anyat kincit, nothing else whatsoever, no other cause; parataram, higher; mattah, than Me, the supreme God; i.e.
+7.7 O Dhananjaya, asti, there is; na anyat kincit, nothing else whatsoever, no other cause; parataram, higher; mattah, than Me, the supreme God; i.e. I Myself am the source of the world.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥7.7॥
+॥7.7॥ ऐसा होनेके कारण मुझ परमेश्वरसे परतर ( अतिरिक्त ) जगत्का कारण अन्य कुछ भी नहीं है अर्थात् मैं ही जगत्का एकमात्र कारण हूँ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.7॥ प्रधानात् परतो ऽक्षरात् पुरुषवत् परमात्मनो ऽपि पराद् अन्यत् परं स्याद् इत्य् आशङ्क्य प्रकृति-द्वय-द्वारा सर्व-कारणत्वमीश्वरस्योक्तमुपजीव्य परिहरति **यतस् तस्माद् इति।** नान्यद् अस्ति परमित्यत्र हेतुम् आह **मयीति।** परतर-शब्दार्थम् आह **अन्यद् इति।** स्वातन्त्र्य-व्यावृत्त्य्-अर्थम् अन्तर-शब्दः। निषेध-फलं कथयति **अहम् एवेति।**
+॥7.7॥ प्रधानात् परतो ऽक्षरात् पुरुषवत् परमात्मनो ऽपि पराद् अन्यत् परं स्याद् इत्य् आशङ्क्य प्रकृति-द्वय-द्वारा सर्व-कारणत्वमीश्वरस्योक्तमुपजीव्य परिहरति **यतस् तस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+परमेच्वरऩागिय ऎऩ्ऩैक् काट्टिलुम् मेलाऩ कारणम् सिऱि तुम् इल्लै। नाऩे जगत्तिऱ्कु कारणम् ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -37,19 +43,25 @@ title = "07 मत्तः परतरम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-I Myself am the source of the world. Since this is so, therefore, sarvam, all; idam, this, all things, the Universe; protam,is strung, woven, connected, i.e. transfixed; mayi, on Me, the supreme God; like cloth in the warp, \[Like cloth formed by threads constituting its warp and woof.\] and iva, like; maniganah, peals; sutre,on a string. 'What alities are You endowed with, by virtue of which all this is strung on You; This is being answered:
+Since this is so, therefore, sarvam, all; idam, this, all things, the Universe; protam,is strung, woven, connected, i.e. transfixed; mayi, on Me, the supreme God; like cloth in the warp, \[Like cloth formed by threads constituting its warp and woof.\] and iva, like; maniganah, peals; sutre,on a string.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसा होनेके कारण मुझ परमेश्वरसे परतर ( अतिरिक्त ) जगत्का कारण अन्य कुछ भी नहीं है अर्थात् मैं ही जगत्का एकमात्र कारण हूँ। हे धनंजय क्योंकि ऐसा है इसलिये यह सम्पूर्ण जगत् और समस्त प्राणी मुझ परमेश्वरमें दीर्घ तन्तुओंमें वस्त्रकी भाँति तथा सूत्रमें मणियोंकी भाँति पिरोया हुआ अनुस्यूत अनुगत बिंधा हुआ गूँथा हुआ है।
+हे धनंजय क्योंकि ऐसा है इसलिये यह सम्पूर्ण जगत् और समस्त प्राणी मुझ परमेश्वरमें दीर्घ तन्तुओंमें वस्त्रकी भाँति तथा सूत्रमें मणियोंकी भाँति पिरोया हुआ अनुस्यूत अनुगत बिंधा हुआ गूँथा हुआ है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-सर्व-जगत्-कारणत्वेन सिद्धम् अर्थं द्वितीयार्धव्याख्यानेन विशदयति **यस्माद् इति।**
+नान्यद् अस्ति परमित्यत्र हेतुम् आह **मयीति।** परतर-शब्दार्थम् आह **अन्यद् इति।** स्वातन्त्र्य-व्यावृत्त्य्-अर्थम् अन्तर-शब्दः। निषेध-फलं कथयति **अहम् एवेति।** सर्व-जगत्-कारणत्वेन सिद्धम् अर्थं द्वितीयार्धव्याख्यानेन विशदयति **यस्माद् इति।** अतो (यथा) दीर्घेषु तिर्यक्षु च पट-घटितेषु तन्तुषु पटस्यावगतिर् अवगम्यते तद्वन् मय्येवानुगतं जगद् इत्य् आह **दीर्घेति।** यथा च मणयः सूत्रे ऽनुस्यूतास् तेनैव ध्रियन्ते तद् अभावे विप्रकीर्यन्ते यथा मयैवात्म-भूते न सर्वं व्याप्तं ततो निकृष्टं विनष्टम् एव स्याद् इति श्लोकोक्तं दृष्टान्तम् आह **सूत्र इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे तऩञ्जय! ऎदऩाल् इव्वाऱो अदऩाल् ऎल्लाप् पिराणिगळुम्, इन्द जगत् मुऴुवदुम् परमेच्वरऩागिय ऎऩ्ऩिडत् तिल् नीण्ड नूल्गळिल् आडैगळ् उळ्ळदु पोलवुम् नूलिल् रत्तिऩङ्गळ् कोर्क्कप्पट्टदु पोलवुम् पिणैत्तु, ऊडुरुवि, कोर्क्कप्पट्टुळ्ळदु।
 
 </details>
 
@@ -60,9 +72,15 @@ I Myself am the source of the world. Since this is so, therefore, sarvam, all; i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-अतो (यथा) दीर्घेषु तिर्यक्षु च पट-घटितेषु तन्तुषु पटस्यावगतिर् अवगम्यते तद्वन् मय्येवानुगतं जगद् इत्य् आह **दीर्घेति।** यथा च मणयः सूत्रे ऽनुस्यूतास् तेनैव ध्रियन्ते तद् अभावे विप्रकीर्यन्ते यथा मयैवात्म-भूते न सर्वं व्याप्तं ततो निकृष्टं विनष्टम् एव स्याद् इति श्लोकोक्तं दृष्टान्तम् आह **सूत्र इति।**
+'What alities are You endowed with, by virtue of which all this is strung on You; This is being answered:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द, ऎन्द विसेषदर्मङ्गळुडैय उङ्गळिडत्तिल् इवै ऎल्लाम् कोर्क्कप्पट्टिरुक्किऱदु ऎऩ्बदै कुऱित्तुक् कूऱुगिऱार्-
 
 </details>
 

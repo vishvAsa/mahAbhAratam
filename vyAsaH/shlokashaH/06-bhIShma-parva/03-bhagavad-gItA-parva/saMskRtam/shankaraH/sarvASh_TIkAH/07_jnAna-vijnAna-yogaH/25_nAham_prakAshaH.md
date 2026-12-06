@@ -15,7 +15,7 @@ title = "25 नाहम् प्रकाशः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.25 Yoga-maya-samavrtah, being enveloped by yoga-maya-Yoga means the combination, the coming together, of the (three) gunas; that (combination) is itself maya, yoga-maya; being enveloped, i.e. veiled, by that yoga-maya; aham, I; na prakasah, do not become manifest; sarvasya, to all, to the world.
+7.25 Yoga-maya-samavrtah, being enveloped by yoga-maya-Yoga means the combination, the coming together, of the (three) gunas; that (combination) is itself maya, yoga-maya; being enveloped, i.e. veiled, by that yoga-maya; aham, I; na prakasah, do not become manifest; sarvasya, to all, to the world. The idea is that I become manifest only to some devotees of Mine.
 
 </details>
 
@@ -27,8 +27,13 @@ title = "25 नाहम् प्रकाशः"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.25॥ अविवेक-रूपम् अज्ञानं भगवन्-निष्ठा-प्रतिबन्धकमुक्तं तस्मिन्नपि निमित्तं प्रश्न-पूर्वकम् अनाद्य्-अज्ञानम् उपन्यस्यति **तदीयमज्ञानमित्यादिना।** त्रिभिर् गुणमयैर् इत्य् अनौपाधिक-रूपस्याप्रतिपत्तौ कारणम् उक्तम् अत्र तु सोपाधिकस्यापीति विशेषं गृहीत्वा व्याचष्टे **नाहम् इति।** तर्हि भगवद्-भक्तिर् अनुपयुक्तेत्याशङ्क्याह **केषांचिदिति।** सर्वस्य लोकस्य न प्रकाशोऽहमित्य्-अत्र हेतुम् आह **योगेति।** अनाद्य-निर्वाच्याज्ञानाच्छन्नत्वाद् एव  
-मद्-विषये लोकस्य मौढ्यं ततश् च मदीय-स्वरूप–विवेकाभावान् मन्-निष्ठत्व-राहित्यमित्याह **अतएवेति।**
+॥7.25॥ अविवेक-रूपम् अज्ञानं भगवन्-निष्ठा-प्रतिबन्धकमुक्तं तस्मिन्नपि निमित्तं प्रश्न-पूर्वकम् अनाद्य्-अज्ञानम् उपन्यस्यति **तदीयमज्ञानमित्यादिना।** त्रिभिर् गुणमयैर् इत्य् अनौपाधिक-रूपस्याप्रतिपत्तौ कारणम् उक्तम् अत्र तु सोपाधिकस्यापीति विशेषं गृहीत्वा व्याचष्टे **नाहम् इति।** तर्हि भगवद्-भक्तिर् अनुपयुक्तेत्याशङ्क्याह **केषांचिदिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला उलगत्तारुक्कुम् वॆळिप्पडैयाग काणप्पडुवदिल् लै। नाऩ् ऎऩ्बक्तर्गळागिय सिलरुक्कु मट्टुमे वॆळिप्पडैयाग काणप्पडुगिऱेऩ् ऎऩ्बदु अबिप्पिरायम्। मूऩ्ऱु कुणङ्गळिऩ् सेर्क्कैये मायै ऎऩ्ऱ योगमाया। अन्द योगमायैयिऩाल् मऱैक्कप्पट्ट मूडर्गळ् पिऱप्पऱ्ऱवऩ्, नासमऱ्ऱवऩागिय ऎऩ्ऩै अऱिवदिल्लै।
 
 </details>
 
@@ -46,7 +51,26 @@ title = "25 नाहम् प्रकाशः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The idea is that I become manifest only to some devotees of Mine. For this very reason, ayam, this; mudhah, deluded; lokah, world; na abhijanati, does not know; mam, Me; who am ajam, birthless; and avyayam, undecaying. \[In verse 13 the reason for the non-realization of the supreme, unalified Brahman was stated. The present verse states the reason for the non-realization of the alified Brahman.\] 'That yoga-maya, because of My being covered by which the world does not know Me- that yoga-maya, since it belongs to Me, does not obstruct the knowlege of Me who am God, the possessor of maya, just as the magic of any other magician does not cover his knowledge.' Since this is so, therefore-
+For this very reason, ayam, this; mudhah, deluded; lokah, world; na abhijanati, does not know; mam, Me; who am ajam, birthless; and avyayam, undecaying. \[In verse 13 the reason for the non-realization of the supreme, unalified Brahman was stated. The present verse states the reason for the non-realization of the alified Brahman.\] 'That yoga-maya, because of My being covered by which the world does not know Me- that yoga-maya, since it belongs to Me, does not obstruct the knowlege of Me who am God, the possessor of maya, just as the magic of any other magician does not cover his knowledge.' Since this is so, therefore-
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसलिये यह मूढ़ जगत् ( प्राणिसमुदाय ) मुझ जन्मरहित अविनाशी परमात्माको नहीं जानता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+सर्वस्य लोकस्य न प्रकाशोऽहमित्य्-अत्र हेतुम् आह **योगेति।** अनाद्य-निर्वाच्याज्ञानाच्छन्नत्वाद् एव  
+मद्-विषये लोकस्य मौढ्यं ततश् च मदीय-स्वरूप–विवेकाभावान् मन्-निष्ठत्व-राहित्यमित्याह **अतएवेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द योगमायैयिऩाल् मऱैक्कप्पट्ट ऎऩ्ऩै उलगत्तोर् अऱियमाट्टार्गळो अन्द योगमायै ईस्वरऩागिय ऎऩ्ऩुडै यदाय् इरुप्पदाल् ऎऩ्ऩैप् पन्दप्पडुत्तुवदिल्लै। ऎव्वाऱु उलगिल् अऩ्यमायावियिऩुडैय (मायाजालक्कारऩुडैय) मायैयाऩदु अवऩुडैय ञाऩत्तैत् तडुप्पदिल्लैयो अव् वाऱु ऎऩ्ग। इव्वाऱिरुत्तलाल्-
 
 </details>
 
@@ -55,16 +79,6 @@ The idea is that I become manifest only to some devotees of Mine. For this very 
   
   
 यतः एवम् अतः
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-इसलिये यह मूढ़ जगत् ( प्राणिसमुदाय ) मुझ जन्मरहित अविनाशी परमात्माको नहीं जानता।
-
-</details>
-
-</details>
 
 </details>
 

@@ -26,7 +26,13 @@ title = "41 व्यवसायात्मिका"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.41॥ ननु बुद्धि-द्वयातिरिक्तानि बुद्ध्य्-अन्तराण्य् अपि काणादादि-शास्त्र-प्रसिद्धानि विद्यन्ते। तथाच कथं बुद्धि-द्वयम् एव भगवतोपदिष्टम् इति तत्राह **येयमिति।**
+॥2.41॥ ननु बुद्धि-द्वयातिरिक्तानि बुद्ध्य्-अन्तराण्य् अपि काणादादि-शास्त्र-प्रसिद्धानि विद्यन्ते। तथाच कथं बुद्धि-द्वयम् एव भगवतोपदिष्टम् इति तत्राह **येयमिति।** सैवैका प्रमाण-भूता बुद्धिर् इत्य् आह **व्यवसायात्मिकेति।** बुद्ध्य्-अन्तराण्य-विवेक-मूलान्य-प्रमाणानीत्याह **बहु-शाखा हीति।** व्यवसायात्मिकाया बुद्धेः श्रेयो-मार्गे प्रवृत्ताया विवक्षितं फलम् आह **इतरेति।** प्रकृत-बुद्धि-द्वयापेक्षयेतरा विपरीताश् चाप्रमाण-जनिताः स्व-कपोल-कल्पिता या बुद्धयस् तासां शाखा-भेदो यः संसार-हेतुस् तस्य बाधिकेति यावत्। तत्र हेतुः **सम्यग् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे! कुरु नन्दऩ! इन्द च्रेयोमार्क्कमाऩ व्यवसात्मिगा, ऎऩ्ऱाल् निच्चय स्वबावमुडैय पुत्ति अदु ऒऩ्ऱे। ऎन्द इन्द पुत्तियाऩदु पिरमाणत्तिऩाल् उण्डाऩदाल् मऱ्ऱविबरीद पुत्तियिल् उळ्ळ सागा पेदङ्गळै (पल किळैगळाग पिरिन्दु निऱ्कुम् संसा रत्तिल् उळ्ळ पेदङ्गळै) पादिक्किऱदु। (नीक्कुगिऱदु)
 
 </details>
 
@@ -40,20 +46,28 @@ title = "41 व्यवसायात्मिका"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It is resolute by nature and annuls the numerous branches of the other opposite thoughts, since it originates from the right source of knowledge. \[The right source of knowledge, viz the Vedic texts, which are above criticism.\] Those again, which are the other buddhayah, thoughts; they are bahu-sakhah, possessed of numerous branches, i.e. possessed of numerous variations. Owing to the influence of their many branches the worldly state becomes endless, limitless, unceasing, ever-growing and extensive. \[Endless, because it does not cease till the rixe of full enlightenment; limitless, because the worldly state, which is an effect, springs from an unreal source.\] But even the worldly state ceases with the cessation of the infinite branches of thoughts, under the influence of discriminating wisdom arising from the valid source of knowledge.
+It is resolute by nature and annuls the numerous branches of the other opposite thoughts, since it originates from the right source of knowledge. \[The right source of knowledge, viz the Vedic texts, which are above criticism.\] Those again, which are the other buddhayah, thoughts; they are bahu-sakhah, possessed of numerous branches, i.e. possessed of numerous variations. Owing to the influence of their many branches the worldly state becomes endless, limitless, unceasing, ever-growing and extensive. \[Endless, because it does not cease till the rixe of full enlightenment; limitless, because the worldly state, which is an effect, springs from an unreal source.\] But even the worldly state ceases with the cessation of the infinite branches of thoughts, under the influence of discriminating wisdom arising from the valid source of knowledge. (And those thoughts are) hi, indeed; anantah, innumerable under every branch.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जो इतर ( दूसरी ) बुद्धियाँ हैं जिनके शाखाभेदके विस्तारसे संसार अनन्त अपार और अनुपरत होता है अर्थात् निरन्तर अत्यन्त विस्तृत होता है उन अनन्त भेदोंवाली बुद्धियोंका प्रमाणजनित विवेकबुद्धिके बलसे अन्त हो जानेपर संसारका भी अन्त हो जाता है। परंतु जो अव्यवसायी हैं जो प्रमाणजनित विवेकबुद्धिसे रहित हैं उनकी वे बुद्धियाँ बहुत शाखा अर्थात् बहुत भेदोंवाली और प्रतिशाखाभेदसे अनन्त होती हैं।
+जो इतर ( दूसरी ) बुद्धियाँ हैं जिनके शाखाभेदके विस्तारसे संसार अनन्त अपार और अनुपरत होता है अर्थात् निरन्तर अत्यन्त विस्तृत होता है उन अनन्त भेदोंवाली बुद्धियोंका प्रमाणजनित विवेकबुद्धिके बलसे अन्त हो जानेपर संसारका भी अन्त हो जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-सैवैका प्रमाण-भूता बुद्धिर् इत्य् आह **व्यवसायात्मिकेति।** बुद्ध्य्-अन्तराण्य-विवेक-मूलान्य-प्रमाणानीत्याह **बहु-शाखा हीति।** व्यवसायात्मिकाया बुद्धेः श्रेयो-मार्गे प्रवृत्ताया विवक्षितं फलम् आह **इतरेति।** प्रकृत-बुद्धि-द्वयापेक्षयेतरा विपरीताश् चाप्रमाण-जनिताः स्व-कपोल-कल्पिता या बुद्धयस् तासां शाखा-भेदो यः संसार-हेतुस् तस्य बाधिकेति यावत्। तत्र हेतुः **सम्यग् इति।** निर्दोष-वेद-वाक्य-समुत्थत्वाद् उक्तम् उपायोपेय-भूतं बुद्धि-द्वयं साक्षात् पारम्पर्याभ्यां संसार-हेतु-बाधकमित्य् अर्थः। उत्तरार्धं व्याचष्टे **याः पुनर् इति।** प्रकृत-बुद्धि-द्वयापेक्षयार्थान्तरत्वमितरत्वम्। तासाम् अनर्थ-हेतुत्वं दर्शयति **यासाम् इति।** अप्रामाणिक-बुद्धीनां प्रसक्तानुप्रसक्त्या जायमानानाम् अतीव  
+निर्दोष-वेद-वाक्य-समुत्थत्वाद् उक्तम् उपायोपेय-भूतं बुद्धि-द्वयं साक्षात् पारम्पर्याभ्यां संसार-हेतु-बाधकमित्य् अर्थः। उत्तरार्धं व्याचष्टे **याः पुनर् इति।** प्रकृत-बुद्धि-द्वयापेक्षयार्थान्तरत्वमितरत्वम्। तासाम् अनर्थ-हेतुत्वं दर्शयति **यासाम् इति।** अप्रामाणिक-बुद्धीनां प्रसक्तानुप्रसक्त्या जायमानानाम् अतीव  
 बुद्धि-परिणाम-विशेषाः शाखा-भेदास् तेषां प्रचारः प्रवृत्तिस् तद् वशाद् इत्य् एतत् अनन्तत्वं सम्यग्-ज्ञानम् अन्तरेण निवृत्ति-विरहितत्वम् अपरत्वं कार्यस्यैव सतो वस्तु-भूत-कारण-विरहितत्वम्। अनुपरतत्वं स्फोरयति **नित्येति।** कथं तर्हि तन्-निवृत्त्या पुरुषार्थ-परिसमाप्तिस् तत्राह **प्रमाणेति।** अन्वय-व्यतिरेकाख्येनानुमानेनागमेन च पदार्थ-परिशोधन–परिनिष्पन्ना विवेकात्मिका या बुद्धिस्तां निमित्तीकृत्य समुत्पन्न-सम्यग्-बोधानुरोधात् प्रकृता विपरीत-बुद्धयो व्यावर्तन्ते तास्वसंख्यातासु व्यावृत्तासु सतीषु निरालम्बनतया संसारो ऽपि स्थातुमशक्नुवन्नुपरतो भवतीत्यर्थः। याः पुनर् इत्य् उपक्रान्तास् तत्त्व-ज्ञानापनोद्याः संसारास्पदी-भूता विपरीत-बुद्धीर् अनुक्रामति  **ता बुद्धय इति।** बुद्धीनां वृक्षस्येव कुतो बहु-शाखित्वं तत्राह **बहु-भेदा इत्य् एतद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ऎन्द मऱ्ऱबुत्तिगळुण्डो अदऩुडैय सागा (किळै) पेदङ्गळिऩ् पिरच्चारत्तिऩाल् संसारमाऩदु अनन्दमायुम् कडक्क मुडियाददायुम्, अऩुबरदमायुम् (तळ्ळत्तगाददायुम्) निरन्दरमाग मिगवुम् विरिन्ददायुम् इरुक्किऩ्ऱऩ। इन्द अऩन्द पुत्ति पेदङ् गळ् पिरमाणत्तिऩाल् उण्डाऩ विवेग पुत्तियिऩाल् मुडिवु अडै युम् पॊऴुदु संसारमुम् मुडिवडैगिऱदु।
+
+आऩाल् ऎवर्गळ् अव्वियवसायिगळाय् (निच्चयबुत्ति अऱ्ऱवर् कळाय् इरुक्किऱार्गळो अवर्गळ् पिरमाणत्तिऩाल् उण्डाऩ विवेग पुत्ति अऱ्ऱवर्गळाय् इरुक्किऱार्गळ्। अवर्गळुडैय पुत्तियिल् पेदङ्गळ् (सागा) उळ्ळऩ। ऒव्वॊरु सागैयिलुम् मुडिवऱ्ऱ पेदङ्गळ् उळ्ळऩ।
 
 </details>
 
@@ -67,7 +81,20 @@ It is resolute by nature and annuls the numerous branches of the other opposite 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-(And those thoughts are) hi, indeed; anantah, innumerable under every branch. Whose thoughts; Avyavasayinam, of the irresolute ones, i.e. of those who are devoid of discriminating wisdom arising from the right source of knowledg.
+Whose thoughts; Avyavasayinam, of the irresolute ones, i.e. of those who are devoid of discriminating wisdom arising from the right source of knowledg.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+परंतु जो अव्यवसायी हैं जो प्रमाणजनित विवेकबुद्धिसे रहित हैं उनकी वे बुद्धियाँ बहुत शाखा अर्थात् बहुत भेदोंवाली और प्रतिशाखाभेदसे अनन्त होती हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+एकैकां बुद्धिं प्रति शाखा-भेदो ऽवान्तर-विशेषस् तेन बुद्धीनामसंख्यत्वं प्रख्यातमित्याह **प्रतिशाखेति।** बुद्धीनाम् आनन्त्यप्रसिद्धि-प्रद्योतनार्थो हि शब्दः। सम्यग्-ज्ञानवतां यथोक्त-बुद्धि-भेद-भाक्त्वमप्रसिद्धमित्याशङ्क्य प्रत्याह **केषामित्यादिना।  
+**
 
 </details>
 
@@ -78,10 +105,9 @@ It is resolute by nature and annuls the numerous branches of the other opposite 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-एकैकां बुद्धिं प्रति शाखा-भेदो ऽवान्तर-विशेषस् तेन बुद्धीनामसंख्यत्वं प्रख्यातमित्याह **प्रतिशाखेति।** बुद्धीनाम् आनन्त्यप्रसिद्धि-प्रद्योतनार्थो हि शब्दः। सम्यग्-ज्ञानवतां यथोक्त-बुद्धि-भेद-भाक्त्वमप्रसिद्धमित्याशङ्क्य प्रत्याह **केषामित्यादिना।  
-**
+ऎवर्गळुक्कु वियवसायात्मिगा (तीर्माऩम् एऱ्पडुत्तप्पट्ट) पुत्ति इल्लैयो अवर्गळ्-
 
 </details>
 

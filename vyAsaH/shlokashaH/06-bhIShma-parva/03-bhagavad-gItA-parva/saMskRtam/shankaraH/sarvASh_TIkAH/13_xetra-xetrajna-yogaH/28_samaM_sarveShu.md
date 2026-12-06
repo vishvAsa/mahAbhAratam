@@ -17,13 +17,20 @@ title = "28 समं सर्वेषु"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.28॥
+॥13.28॥ न स भूयोऽभिजायते इस कथनसे पूर्णज्ञानका फल; अविद्या आदि संसारके बीजोंकी निवृत्तिद्वारा पुनर्जन्मका अभाव बतलाया गया; तथा अविद्याजनित क्षेत्र और क्षेत्रज्ञके संयोगको जन्मका कारण बतलाया गया। इसलिये उस अविद्याको निवृत्ति करनेवाला पूर्ण ज्ञान; यद्यपि पहले कहा जा चुका है तो भी दूसरे शब्दोंमें फिर कहा जाता है --, ( जो पुरुष ) ब्रह्मासे लेकर स्थावरपर्यन्त समस्त प्राणियोंमें समभावसे स्थित -- ( व्याप्त ) हुए परमेश्वरको अर्थात् शरीर; इन्द्रिय; मन; बुद्धि अव्यक्त और आत्माकी अपेक्षा जो परम ईश्वर है; उस परमेश्वरको सब भूतोंमें समभावसे स्थित देखता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.27॥ उत्तर-ग्रन्थम् अवतारयितुं व्यवहितं वृत्तं कीर्तयति -- **नेत्यादिना।**
+॥13.27॥ उत्तर-ग्रन्थम् अवतारयितुं व्यवहितं वृत्तं कीर्तयति -- **नेत्यादिना।** अविद्यानाद्य्–अनिर्वाच्यमज्ञानं मिथ्याज्ञानं तत्-संस्कारश्चादिशब्दार्थः। व्यवहित-मनूद्याव्यवहितमनुवदति -- **जन्मेति।** व्यवधाना-व्यवधानाभ्यां सर्वानर्थ-मूलत्वाद् अज्ञानस्य  
+तन्-निवर्तकं सम्यग्-ज्ञानं वक्तव्यमित्याह -- **अत इति।** तस्यासकृद् उक्तत्वात् तद् उक्तार्थ-प्रवृत्तिर्वृथेत्याशङ्क्यातिसूक्ष्मार्थस्य शब्द-भेदेन पुनःपुनर्-वचनम् अधिकारिभेदानुग्रहायेति मत्वाह -- **उक्तम् इति।** सर्वत्र परस्यैकत्वान्नोत्कर्षापकर्षवत्त्वमित्याह -- **समम् इति।** परमत्वमीश्वरत्वं चोपपादयति -- **देहेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सममाग वेऱ्ऱुमै इल्लामल् निलैबॆऱ्ऱुळ्ळाऩ्। ऎदिल्? ऎल्ला पिरह्मा मुदल् स्तावरम् वरैयिलुम् उळ्ळ पिराणिगळिडत्तिल् ऎवर् निलैबॆऱ्ऱुळ्ळार् ऎऩिल् परमेच्वरऩ्। तेहम् इन्दिरियम् मऩम् पुत्ति अव्यक्तम् जीवात्मा इवर्गळैक् काट्टिलुम् परमेच्वरऩ्। (मेलाऩ ईस्वरऩ्) अन्द ऎल्ला पूदङ्गळिलुम् (पिराणिगळिलुम्) सममाग इरुप्पवऩ्।
 
 </details>
 
@@ -36,20 +43,25 @@ title = "28 समं सर्वेषु"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The Lord specifies them by the word vinasyatsu, among the perishable; and He also specifies Him, the supreme Lord, by the word avinasyantam, the Imperishable. This is meant for showing the absolute difference between the living things and God. How; For, all the modifications \[See note 3 on p.38.-Tr.\] of an existing thing have as their root that modification of an existing thing described as birth.
+The Lord specifies them by the word vinasyatsu, among the perishable; and He also specifies Him, the supreme Lord, by the word avinasyantam, the Imperishable.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-न स भूयोऽभिजायते इस कथनसे पूर्णज्ञानका फल; अविद्या आदि संसारके बीजोंकी निवृत्तिद्वारा पुनर्जन्मका अभाव बतलाया गया; तथा अविद्याजनित क्षेत्र और क्षेत्रज्ञके संयोगको जन्मका कारण बतलाया गया। इसलिये उस अविद्याको निवृत्ति करनेवाला पूर्ण ज्ञान; यद्यपि पहले कहा जा चुका है तो भी दूसरे शब्दोंमें फिर कहा जाता है --, ( जो पुरुष ) ब्रह्मासे लेकर स्थावरपर्यन्त समस्त प्राणियोंमें समभावसे स्थित -- ( व्याप्त ) हुए परमेश्वरको अर्थात् शरीर; इन्द्रिय; मन; बुद्धि अव्यक्त और आत्माकी अपेक्षा जो परम ईश्वर है; उस परमेश्वरको सब भूतोंमें समभावसे स्थित देखता है। यहाँ भूतोंसे परमेश्वरकी अत्यन्त विलक्षणता दिखलानेके निमित्त भूतोंके लिये विनाशशील और परमेश्वरके लिये अविनाशी विशेषण देते हैं।
+यहाँ भूतोंसे परमेश्वरकी अत्यन्त विलक्षणता दिखलानेके निमित्त भूतोंके लिये विनाशशील और परमेश्वरके लिये अविनाशी विशेषण देते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अविद्यानाद्य्–अनिर्वाच्यमज्ञानं मिथ्याज्ञानं तत्-संस्कारश्चादिशब्दार्थः। व्यवहित-मनूद्याव्यवहितमनुवदति -- **जन्मेति।** व्यवधाना-व्यवधानाभ्यां सर्वानर्थ-मूलत्वाद् अज्ञानस्य  
-तन्-निवर्तकं सम्यग्-ज्ञानं वक्तव्यमित्याह -- **अत इति।** तस्यासकृद् उक्तत्वात् तद् उक्तार्थ-प्रवृत्तिर्वृथेत्याशङ्क्यातिसूक्ष्मार्थस्य शब्द-भेदेन पुनःपुनर्-वचनम् अधिकारिभेदानुग्रहायेति मत्वाह -- **उक्तम् इति।** सर्वत्र परस्यैकत्वान्नोत्कर्षापकर्षवत्त्वमित्याह -- **समम् इति।** परमत्वमीश्वरत्वं चोपपादयति -- **देहेति।** आत्मा जीवस्तमित्यादीनान्वयोक्तिः। आश्रय-नाशाद् आश्रितस्यापि नाशम् आशङ्क्याह -- **तं चेति।** अविनश्यन्तम् इति विशिनष्टीति संबन्धः। उभयत्र विशेषण-द्वयस्य तात्पर्यम् आह -- **भूतानाम् इति।** नाशानाशाभ्यां वैलक्षण्ये ऽपि कथम् अत्यन्त-वैलक्षण्यं सविशेषत्व-भिन्नत्वयोस्तुल्यत्वाद् इति शङ्कते -- **कथम् इति।** भूतानां सविशेषत्वादिभावे ऽपि परस्य तद् अभावाद् अत्यन्त-वैलक्षण्यम् इति वक्तुं जन्मनो भावविकारेष्वादित्वम् आह -- **सर्वेषाम् इति।**
+आत्मा जीवस्तमित्यादीनान्वयोक्तिः। आश्रय-नाशाद् आश्रितस्यापि नाशम् आशङ्क्याह -- **तं चेति।** अविनश्यन्तम् इति विशिनष्टीति संबन्धः। उभयत्र विशेषण-द्वयस्य तात्पर्यम् आह -- **भूतानाम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गु पिराणिगळैक् काट्टिलुम् परमेच्वरऩुडैय विलक्षणत्तऩ्मैयै (वेऱ्ऱुमैयै) काट्टुवदऱ्काग पिराणिगळ् नासत्तऩ्मै उडैयवै ऎऩ्ऱुम्, परमेच्वरऩ् अविनासि नास मऱ्ऱत् तऩ्मैयऩ् ऎऩ्ऱुम् विसेषणम् कूऱप्पट्टदु।
 
 </details>
 
@@ -63,13 +75,27 @@ The Lord specifies them by the word vinasyatsu, among the perishable; and He als
 
 <details><summary>गम्भीरानन्दः</summary>
 
-All other modifications of existing things that follow birth end with destruction. After destruction there is no modification of an existing thing, because the object itself becomes nonexistent.
+This is meant for showing the absolute difference between the living things and God. How; For, all the modifications \[See note 3 on p.38.-Tr.\] of an existing thing have as their root that modification of an existing thing described as birth. All other modifications of existing things that follow birth end with destruction. After destruction there is no modification of an existing thing, because the object itself becomes nonexistent.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 पू₀ -- इससे परमेश्वरकी विलक्षणता कैसे सिद्ध होती है उ₀ -- सभी भावविकारोंका जन्मरूप; भावविकार मूल है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नाशानाशाभ्यां वैलक्षण्ये ऽपि कथम् अत्यन्त-वैलक्षण्यं सविशेषत्व-भिन्नत्वयोस्तुल्यत्वाद् इति शङ्कते -- **कथम् इति।** भूतानां सविशेषत्वादिभावे ऽपि परस्य तद् अभावाद् अत्यन्त-वैलक्षण्यम् इति वक्तुं जन्मनो भावविकारेष्वादित्वम् आह -- **सर्वेषाम् इति।** तत्र हेतुम् आह -- **जन्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु
+
+ऎल्ला पावविगारङ्गळुडैय पिऱप्पाऩदु पाव विगारत् तिऩ् मूल कारणमागुम्। पिऱप्पिऱ्कु पिऱगु उण्डागुम् मऱ्ऱ ऎल्ला पाव विगारङ्गळुम् नासत्तै मुडिवाग उडैयवै। पाव विगारङ्गळ् उण्मैयिल् पावम् इल्लाददाल् विनासत्तिऱ्कुप् पिऩ् ऒऩ्ऱुम् इरुप्पदिल्लै। एऩ् ऎऩिल् तर्मि इरुन्दाल् अल्लवा तर्मम् इरुक्कुम्।
 
 </details>
 
@@ -84,13 +110,25 @@ All other modifications of existing things that follow birth end with destructio
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Indeed, alities can exist so long as the thing alified exists. Therefore, by the reiteration of the absence of the last modification of an existing thing, all its preceding modifications become negated along with their effects. Hence it is established that the supreme Lord is very greatly different from all beings, and is also Unconditioned \[Free from all modifications that things are subject to.\] and One.
+Indeed, alities can exist so long as the thing alified exists.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 अन्य सब भावविकार जन्मके पीछे होनेवाले और विनाशमें समाप्त होनेवाले हैं। भावका अभाव हो जानेके कारण विनाशके पश्चात् कोई भी भावविकार नहीं रहता क्योंकि धर्मीके रहते ही धर्म रहते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नहि जन्मान्तरेणोत्तरे विकारा युज्यन्ते जन्मवतस् तद् उपलम्भादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगवे विनासम् ऎऩ्ऱ इऱुदियाऩ पावविगारमाऩदु इल्लै ऎऩ्ऱु अऩुवादित्तलाल् अदऱ्कु मुऩ् उण्डाऩ ऎल्ला पावविगारङ्गळुम् कारियङ्गळुडऩ् इल्लामल् पोगिऱदु।
 
 </details>
 
@@ -104,7 +142,7 @@ Indeed, alities can exist so long as the thing alified exists. Therefore, by the
 
 <details><summary>गम्भीरानन्दः</summary>
 
-He sees who thus sees the supreme Lord as described. Objection: Is it not that all poeple see; What is the need of specification; Reply: True, they see; but they see contrarily!
+Therefore, by the reiteration of the absence of the last modification of an existing thing, all its preceding modifications become negated along with their effects. Hence it is established that the supreme Lord is very greatly different from all beings, and is also Unconditioned \[Free from all modifications that things are subject to.\] and One. He sees who thus sees the supreme Lord as described.
 
 </details>
 
@@ -114,9 +152,9 @@ He sees who thus sees the supreme Lord as described. Objection: Is it not that a
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-तत्र हेतुम् आह -- **जन्मेति।** नहि जन्मान्तरेणोत्तरे विकारा युज्यन्ते जन्मवतस् तद् उपलम्भादित्यर्थः।
+आगैयाल् ऎल्ला पूदङ्गळैक् काट्टिलुम् परमेच्वरऩ् मुऱ्ऱिलुम् वेऱुबट्टवऩ् आगैयाल् निर्विसेषत्तुवमुम्, एगत्तुवमुम् सित्तिक्किऱदु। ऎवऩ् ऒरुवऩ् इव्वाऱु कूऱप्पट्ट पडि परमेच्वरऩैप् पार्क्किऱाऩो अवऩे पार्क्किऱाऩ्।
 
 </details>
 
@@ -131,19 +169,27 @@ He sees who thus sees the supreme Lord as described. Objection: Is it not that a
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence the Lord specifies, 'He alone sees'.
+Objection: Is it not that all poeple see; What is the need of specification; Reply: True, they see; but they see contrarily! Hence the Lord specifies, 'He alone sees'.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अतः जो इस प्रकार उपर्युक्त भावसे परमेश्वरको देखता है वही देखता है।
+अतः जो इस प्रकार उपर्युक्त भावसे परमेश्वरको देखता है वही देखता है। पू₀ -- सभी लोग देखते हैं फिर वही देखता है इस विशेषणसे क्या प्रयोजन है उ₀ -- ठीक है; ( अन्य सब भी ) देखते हैं परंतु विपरीत देखते हैं; इसलिये वह विशेषण दिया गया है कि वही देखता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-विनाशानन्तर् अभाविनो ऽपि विकारस्य कस्यचिद् उपपत्तेर् न तस्यान्त्य-विकारत्वमित्याशङ्क्याह -- **विनाशाद् इति।** तस्यान्त्य-विकारत्वे सिद्धे फलितम् आह -- **अत इति।** तेषां जन्मादीनां कार्याणि कादाचित्क-सत्त्वानि तद् अधिकरणानि तैः सहेति यावत्। परमेश्वरस्य भूतेभ्यो ऽत्यन्त-वैलक्षण्यमुक्तमुपसंहरति -- **तस्माद् इति।** निर्विशेषत्वं सर्व-भाव–विकार-विरहितत्वं कूट-स्थत्वमेकत्वमद्वितीयत्वम्। यः पश्यतीत्यादि व्याचष्टे -- **य एवम् इति।** उक्त-विशेषणम् ईश्वरं पश्यन्नेव पश्यतीत्युक्तमाक्षिपति -- **नन्व् इति।**
+विनाशानन्तर् अभाविनो ऽपि विकारस्य कस्यचिद् उपपत्तेर् न तस्यान्त्य-विकारत्वमित्याशङ्क्याह -- **विनाशाद् इति।** तस्यान्त्य-विकारत्वे सिद्धे फलितम् आह -- **अत इति।** तेषां जन्मादीनां कार्याणि कादाचित्क-सत्त्वानि तद् अधिकरणानि तैः सहेति यावत्। परमेश्वरस्य भूतेभ्यो ऽत्यन्त-वैलक्षण्यमुक्तमुपसंहरति -- **तस्माद् इति।** निर्विशेषत्वं सर्व-भाव–विकार-विरहितत्वं कूट-स्थत्वमेकत्वमद्वितीयत्वम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अप्पडियॆऩ्ऱाल् उलगत्तोर् ऎल्लोरुमे काण्गिऱार् कळ् आऩाल् अवऩ् काण्गिऱाऩ् ऎऩ्ऱु विसेषित्तुक् कूऱियदु ऎदऩाल्? ऎऩ्ऱु।
+
+(अवऩ्-ञाऩि) सत्यत्तैप् पार्क्किऱाऩ्। आऩाल् (उलगत्तोर्) अदऱ्कु विबरीदमागप् पार्क्किऱार्गळ्। आगैयाल् स एव पच्यदि' = अवऩ् ताऩ् पार्क्किऱाऩ्) ऎऩ्ऱु विसेषित्तु कूऱुगिऱार्।
 
 </details>
 
@@ -158,13 +204,25 @@ Hence the Lord specifies, 'He alone sees'.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As in comparison with one who, suffering from the (eye) disease called Timira, sees many moons, the person who sees one moon is distingusihed by saying, 'He alone sees,' similarly, here as well, the man who sees the one undivided Self as described above is distinguished from those who contrarily see many and differentiated selves, by saying 'He alone sees'. Others, though seeing, do not see because they see contrarily like the person who sees many moons. This is the meaning.
+As in comparison with one who, suffering from the (eye) disease called Timira, sees many moons, the person who sees one moon is distingusihed by saying, 'He alone sees,' similarly, here as well, the man who sees the one undivided Self as described above is distinguished from those who contrarily see many and differentiated selves, by saying 'He alone sees'.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-पू₀ -- सभी लोग देखते हैं फिर वही देखता है इस विशेषणसे क्या प्रयोजन है उ₀ -- ठीक है; ( अन्य सब भी ) देखते हैं परंतु विपरीत देखते हैं; इसलिये वह विशेषण दिया गया है कि वही देखता है। जैसे कोई तिमिररोगसे दूषित हुई दृष्टिवाला अनेक चन्द्रमाओंको देखता है; उसकी अपेक्षा एक चन्द्र देखनेवालेकी यह विशेषता बतलायी जाती है कि वही ठीक देखता है। वैसे ही यहाँ भी जो आत्माको उपर्युक्त प्रकारसे विभागरहित एक देखता है; उसकी अलगअलग अनेक आत्मा देखनेवाले विपरीतदर्शियोंकी अपेक्षा यह विशेषता बतलायी जाती है कि वही ठीकठीक देखता है।
+जैसे कोई तिमिररोगसे दूषित हुई दृष्टिवाला अनेक चन्द्रमाओंको देखता है; उसकी अपेक्षा एक चन्द्र देखनेवालेकी यह विशेषता बतलायी जाती है कि वही ठीक देखता है। वैसे ही यहाँ भी जो आत्माको उपर्युक्त प्रकारसे विभागरहित एक देखता है; उसकी अलगअलग अनेक आत्मा देखनेवाले विपरीतदर्शियोंकी अपेक्षा यह विशेषता बतलायी जाती है कि वही ठीकठीक देखता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यः पश्यतीत्यादि व्याचष्टे -- **य एवम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु कण्गळिल् तिमिर तोषमुडैयवर्गळ् अनेग सन् दिरऩ्गळैप् पार्क्किऩ्ऱार्गळो अवर्गळै नोक्क ऒरे सन्दिरऩैप् पार्प्पवऩ् विसेषमागप् पार्क्किऱवऩ्। अवऩे पार्प्पवऩ्। अव्वाऱे कूऱप्पट्ट एगमायुम्, पिरिक्कप्पडाद तायुम् उळ्ळ आत्मावै ऎवऩ् पार्क्किऱाऩो अवऩ् वॆव् वेऱाग पिरिक्कप्पट्ट अनेग आत्माक्कळाग विबरीदमागप् पार्क् कप्पट्टवऩैक् काट्टिलुम् विसेषित्तिरुक्किऱाऩ्। अवऩे पार्प्पवऩ्।
 
 </details>
 
@@ -178,7 +236,7 @@ As in comparison with one who, suffering from the (eye) disease called Timira, s
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The obove-described true knowledge has to be praised by stating its result. Hence the verse begins:
+Others, though seeing, do not see because they see contrarily like the person who sees many moons. This is the meaning. The obove-described true knowledge has to be praised by stating its result. Hence the verse begins:
 
 </details>
 
@@ -190,7 +248,15 @@ The obove-described true knowledge has to be praised by stating its result. Henc
 
 <details><summary>आनन्दगिरिः</summary>
 
-ईश्वर-पराङ्मुखस्यानात्मनिष्ठस्य तद् दर्शित्वेऽपि विपरीत-दर्शित्वादीश्वर-प्रवणस्यैव सम्यग्-दर्शित्वम् इति विवक्षित्वा विशेषणम् इति परिहरति -- **सत्यम् इति।** उक्तम् एव दृष्टान्तेन विवृणोति -- **यथेत्यादिना।** यः पश्यतीत्यादेरर्थमुपसंहरति -- **इतर इति।** परवस्तुनिष्ठेभ्यो व्यतिरिक्ता इत्य् अर्थः।
+उक्त-विशेषणम् ईश्वरं पश्यन्नेव पश्यतीत्युक्तमाक्षिपति -- **नन्व् इति।** ईश्वर-पराङ्मुखस्यानात्मनिष्ठस्य तद् दर्शित्वेऽपि विपरीत-दर्शित्वादीश्वर-प्रवणस्यैव सम्यग्-दर्शित्वम् इति विवक्षित्वा विशेषणम् इति परिहरति -- **सत्यम् इति।** उक्तम् एव दृष्टान्तेन विवृणोति -- **यथेत्यादिना।** यः पश्यतीत्यादेरर्थमुपसंहरति -- **इतर इति।** परवस्तुनिष्ठेभ्यो व्यतिरिक्ता इत्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऱ्ऱवर्गळ् पार्त्तुक् कॊण्डिरुप्पवर्गळाग इरुन्दालुम् पार्प्पवर्गळ् अल्ल। एऩ् ऎऩिल् अनेग सन्दिरऩैप् पार्प्पवर् कळ् पोल् विबरीद तर्सऩमुडैयवर्गळादलाल्।
+
+कूऱप्पट्ट सम्यक्तर्सऩत्तिऩुडैय पलऩैक् कूऱुवदऩ् वायिलाग स्तुदि सॆय्य वेण्डुम् ऎऩ्ऱु इन्द स्लोगत्तै आरम्बिक्किऱार्।
 
 </details>
 

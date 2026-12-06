@@ -10,7 +10,7 @@ title = "03 मनुष्याणां सहस्रेषु"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.3 Sahasresu manusyanam, among thousands, among a multitude of men; kascit, a rare one; yatati, endeavours; siddhaye, for perfection. \[For perfection: for the rise of Knowledge through the purification of the mind.\] Siddhanam api, even of the perfected one; yatatam, who are diligent-they (those diligent ones themselves) being (considered to be) verily perfect because they are striving for Liberation; of them-; kascit, one perchance, indeed; vetti, knows; mam, Me; tattvatah, in truth.
+7.3 Sahasresu manusyanam, among thousands, among a multitude of men; kascit, a rare one; yatati, endeavours; siddhaye, for perfection.
 
 </details>
 
@@ -26,6 +26,12 @@ title = "03 मनुष्याणां सहस्रेषु"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आयिरक्कणक्काऩ अनेग मऩिदर्गळुळ् ऒरुवऩ् मोक्षम् अडैवदऱ्काग पिरयत्ऩम् सॆय्गिऱाऩ्। ऎवर्गळ् मोक्षत्तिऱ्काग पिरयत्ऩम् सॆय्गिऱार्गळो अवर्गळ् सित्तर्गळ्, (ऎऩ्ऱाल् अडैन् दवर्गळैअडैन्दवर्गळ् ऎऩ्ऱु कूऱुवदिऩ् करुत्तु अडैयप्पो किऱवर्गळै अडैन्दवर्गळ् ऎऩ्ऱु उबसारमागक् कूऱुदल्). पिरयत् ऩम् सॆय्द सित्तर्गळुळ् ऎवऩो ऒरुवऩ्दाऩ् ऎऩ्ऩै उळ्ळबडि अऱिगिऱाऩ्।
+
+</details>
+
 </details>
 
   
@@ -33,6 +39,18 @@ title = "03 मनुष्याणां सहस्रेषु"
 यतन्ते तेषां **कश्चित्** एव हि **मां वेत्ति तत्त्वतः** यथावत्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+\[For perfection: for the rise of Knowledge through the purification of the mind.\] Siddhanam api, even of the perfected one; yatatam, who are diligent-they (those diligent ones themselves) being (considered to be) verily perfect because they are striving for Liberation; of them-; kascit, one perchance, indeed; vetti, knows; mam, Me; tattvatah, in truth.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह ( दुलर्भ ) कैसे है सो कहते हैं हजारों मनुष्योंमें कोई एक ही ( मोक्षरूप ) सिद्धिके लिये प्रयत्न करता है और उन यत्न करनेवाले सिद्धोंमें भी जो मोक्षके लिये यत्न करते हैं वे ( एक तरहसे ) सिद्ध ही हैं उनमें भी कोई एक ही मुझे तत्त्वसे यथार्थ जान पाता है।
+
+</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -53,9 +71,9 @@ Having drawn the attention of the hearer by arousing interest, the Lord says:
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-यह ( दुलर्भ ) कैसे है सो कहते हैं हजारों मनुष्योंमें कोई एक ही ( मोक्षरूप ) सिद्धिके लिये प्रयत्न करता है और उन यत्न करनेवाले सिद्धोंमें भी जो मोक्षके लिये यत्न करते हैं वे ( एक तरहसे ) सिद्ध ही हैं उनमें भी कोई एक ही मुझे तत्त्वसे यथार्थ जान पाता है।
+केट्पवऩै उऱ्सागप्पडुत्तप्पट्टदाल् केट्पदिलेये मऩदै ऒरुमुगप्पडुत्ति कूऱुगिऩ्ऱार्-
 
 </details>
 

@@ -10,7 +10,7 @@ title = "11 अवजानन्ति माम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-9.11 Ajanatah, not knowing; mama, My; param, supreme; bhavam, nature-My supreme Reality, which is like space, nay, which is subtler and more pervasive than space; as bhuta-maheswaram, the Lord of all beings, the great Lord of all beings who is their Self; mudhah, foolish people, the non-discriminating ones; avajananti, disregard, belittle; mam, Me, although I am by nature thus eternal, pure, intelligent, free and the Self of all beings; and asritam, who have taken; manusim tanum, a human body common to men, i.e… when I act with the help of a human body. As a result of that, as a result of continously disrespecting Me, those wretches get ruined.
+9.11 Ajanatah, not knowing; mama, My; param, supreme; bhavam, nature-My supreme Reality, which is like space, nay, which is subtler and more pervasive than space; as bhuta-maheswaram, the Lord of all beings, the great Lord of all beings who is their Self; mudhah, foolish people, the non-discriminating ones; avajananti, disregard, belittle; mam, Me, although I am by nature thus eternal, pure, intelligent, free and the Self of all beings; and asritam, who have taken; manusim tanum, a human body common to men, i.e… when I act with the help of a human body.
 
 </details>
 
@@ -22,7 +22,13 @@ title = "11 अवजानन्ति माम्"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥9.11॥ सर्वाध्यक्षः सर्वभूताधिवासो नित्य-मुक्तश् चेत्त्वं तर्हि किम् इति त्वामेवात्मत्वेन भेदेन वा सर्वे न भजन्ते तत्राह -- **एवम् इति।** विपर्यस्त-बुद्धित्वं भगवद्-अवज्ञायां कारणमित्याह -- **मूढा इति।** भगवतो मनुष्य-देह-संबन्धात् तस्मिन् विपर्यासः संभवतीत्याह -- **मानुषीम् इति।** अस्मद्-आदिवद्देह-तादात्म्याभिमानं भगवतो व्यावर्तयति -- **मनुष्येति।**
+॥9.11॥ सर्वाध्यक्षः सर्वभूताधिवासो नित्य-मुक्तश् चेत्त्वं तर्हि किम् इति त्वामेवात्मत्वेन भेदेन वा सर्वे न भजन्ते तत्राह -- **एवम् इति।** विपर्यस्त-बुद्धित्वं भगवद्-अवज्ञायां कारणमित्याह -- **मूढा इति।** भगवतो मनुष्य-देह-संबन्धात् तस्मिन् विपर्यासः संभवतीत्याह -- **मानुषीम् इति।** अस्मद्-आदिवद्देह-तादात्म्याभिमानं भगवतो व्यावर्तयति -- **मनुष्येति।** भगवन्तमवजानताम् अविवेक-मूलाज्ञानं हेतुम् आह -- **परम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विवेगमऱ्ऱवर्गळ् ऎऩ्ऩुडैय मेलाऩ परमात्मावायुम् आगासत्तैक् काट्टिलुम् सूक्ष्ममायुम् ऎल्लाप् पिराणिगळुक्कुम् पॆरिय ईस्वरऩ् पिराणिगळुक्कु अवर्गळुडैय आत्मावाग इरुक्कुम् ऎऩ्ऩुडैय यदार्त्तत्तै अऱियामल् ऎऩ्ऩै मऩिद तेहत्तै तरित्तु (ऎडुत्तु) वियवहारम् सॆय्गिऱेऩ् ऎऩ्ऱु ऎऩ्ऩै एळऩम् सॆय्गिऱार्गळ्।
 
 </details>
 
@@ -36,7 +42,7 @@ title = "11 अवजानन्ति माम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-How;
+As a result of that, as a result of continously disrespecting Me, those wretches get ruined. How;
 
 </details>
 
@@ -48,7 +54,15 @@ How;
 
 <details><summary>आनन्दगिरिः</summary>
 
-भगवन्तमवजानताम् अविवेक-मूलाज्ञानं हेतुम् आह -- **परम् इति।** ईश्वरावज्ञानात् किं भवतीत्यपेक्षायां तद् अवज्ञान-प्रतिबद्ध-बुद्धयः शोच्या भवन्तीत्याह -- **ततश् चेति।** भगवद्-अवज्ञानाद् एव हेतोर् अवजानन्तस् ते जन्तवो वराकाः शोच्याः सर्व-पुरुषार्थ-बाह्याः स्युर् इति संबन्धः। तत्र हेतुं सूचयति -- **तस्येति।** प्रकृतस्य भगवतो ऽवज्ञानम् अनादरणं निन्दनं वा तस्य भावनं पौनःपुन्यं तेनाहतास् तज्-जनित-दुरित-प्रभावात् प्रतिबद्धबुद्धय इत्य् अर्थः।
+ईश्वरावज्ञानात् किं भवतीत्यपेक्षायां तद् अवज्ञान-प्रतिबद्ध-बुद्धयः शोच्या भवन्तीत्याह -- **ततश् चेति।** भगवद्-अवज्ञानाद् एव हेतोर् अवजानन्तस् ते जन्तवो वराकाः शोच्याः सर्व-पुरुषार्थ-बाह्याः स्युर् इति संबन्धः। तत्र हेतुं सूचयति -- **तस्येति।** प्रकृतस्य भगवतो ऽवज्ञानम् अनादरणं निन्दनं वा तस्य भावनं पौनःपुन्यं तेनाहतास् तज्-जनित-दुरित-प्रभावात् प्रतिबद्धबुद्धय इत्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् ऎऩ्ऩै अलट्चियप्पडुत्तुवदिऩाल् अन्द अवि वेगिगळ् अऴिन्दु पोगिऱार्गळ्।
+
+ऎव्वाऱु
 
 </details>
 

@@ -18,13 +18,19 @@ title = "64 सर्वगुह्यतमम् भूयः"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.64॥
+॥18.64॥ फिर भी मैं जो कुछ कहता हूँ उसे सुन --, सर्व गुह्योंमें अत्यन्त गुह्य -- रहस्ययुक्त मेरे परम उत्तम वचन तू फिर भी सुन अर्थात् जो वचन मैंने पहले अनेक बार कहे हैं उनको तू फिरसे सुन।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.64॥
+॥18.64॥ गीताशास्त्रस्य पौर्वापर्येण विमर्शनद्वारा तात्पर्यार्थं प्रतिपत्तुमसमर्थं प्रत्याह -- **भूयोऽपीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला रहस्यङ्गळिलुम् मिगवुम् रहस्यमाऩदु उऩक्कु कूऱि इरुन्दालुम् मऱुबडियुम् कूऱप्पोगुम् ऎऩदु मेलाऩ वसऩत्तैक् केळ्।
 
 </details>
 
@@ -39,32 +45,7 @@ title = "64 सर्वगुह्यतमम् भूयः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Neither from fear nor even for the sake of money am I speaking! What then; Iti, since, considering that; asi, you are; drdham, ever, unwaveringly; istah, dear; me, to Me; tatah, therefore, for that reason; vaksyami, I shall speak; what is hitam, beneficial; te, to you, what is the highest means of attaining Knowledge.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-फिर भी मैं जो कुछ कहता हूँ उसे सुन --, सर्व गुह्योंमें अत्यन्त गुह्य -- रहस्ययुक्त मेरे परम उत्तम वचन तू फिर भी सुन अर्थात् जो वचन मैंने पहले अनेक बार कहे हैं उनको तू फिरसे सुन।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-गीताशास्त्रस्य पौर्वापर्येण विमर्शनद्वारा तात्पर्यार्थं प्रतिपत्तुमसमर्थं प्रत्याह -- **भूयोऽपीति।** किमर्थमिच्छन्पुनःपुनरभिदधासीत्याशङ्क्याह -- **न भयादिति।**
-
-</details>
-
-</details>
-
-  
-किं तत् इति; आह --,
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-That is indeed the most beneficial of all beneficial things. 'What is that (You are going to tell me);' In answer the Lord says:
+Neither from fear nor even for the sake of money am I speaking! What then; Iti, since, considering that; asi, you are; drdham, ever, unwaveringly; istah, dear; me, to Me; tatah, therefore, for that reason; vaksyami, I shall speak; what is hitam, beneficial; te, to you, what is the highest means of attaining Knowledge. That is indeed the most beneficial of all beneficial things. 'What is that (You are going to tell me);' In answer the Lord says:
 
 </details>
 
@@ -76,7 +57,26 @@ That is indeed the most beneficial of all beneficial things. 'What is that (You 
 
 <details><summary>आनन्दगिरिः</summary>
 
-हितमिति साधारणनिर्देशे कथं परममित्यादिविशेषणमित्याशङ्क्याह -- **तद्धीति।**
+किमर्थमिच्छन्पुनःपुनरभिदधासीत्याशङ्क्याह -- **न भयादिति।** हितमिति साधारणनिर्देशे कथं परममित्यादिविशेषणमित्याशङ्क्याह -- **तद्धीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नाऩ् पयत्तिऩालो अल्लदु पॊरुळुक्कु आसैप्पट्टो सॊल्लविल्लै आऩाल् नी ऎऩक्कु तिडमाऩ अदावदु माऱु पट्ट मिगवुम् पिरियऩाय् इरुक्किऱाय्। आगैयाल् उऩक्कु हिद माऩ ञाऩप्पिराप्ति सादऩत्तैक् कूऱुगिऱेऩ्। अदुवे ऎल्ला हिदत्तिऱ्कुळ् मिगवुम् हिदमाऩदु। (नऩ्मै तरुबवैगळुळ् मिगवुम् नऩ्मै तरक्कूडियदु) आगुम्।
+
+</details>
+
+</details>
+
+  
+किं तत् इति; आह --,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदु ऎदु ऎऩ्ऱु कूऱुगिऱार्
 
 </details>
 

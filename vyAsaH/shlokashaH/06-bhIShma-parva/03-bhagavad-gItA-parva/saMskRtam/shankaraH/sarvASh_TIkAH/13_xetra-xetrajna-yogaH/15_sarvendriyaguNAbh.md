@@ -17,13 +17,19 @@ title = "15 सर्वेन्द्रियगुणाभासं"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.15॥
+॥13.15॥ उपाधिरूप हाथ; पैर आदि इन्द्रियोंके अध्यारोपसे किसीको ऐसी शङ्का न हो कि ज्ञेय उन उपाधियोंवाला है; इस अभिप्रायसे यह श्लोक कहते हैं --, वह ज्ञेय समस्त इन्द्रियोंके गुणोंसे अवभासित ( प्रतीत ) होनेवाला है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.14॥ आरोपादृते साक्षाद् एव ज्ञेयस्य पाण्यादिमत्त्वमाशङ्क्याह -- **उपाधीति।** इन्द्रिय-विशेषणी-भूत-सर्व-शब्दाज्ज्ञेयोपाधित्व-न्याया-विशेषाच् चात्र बुद्ध्यादेर् अपि ग्रहणमित्याह -- **अन्तःकरणे चेति।**
+॥13.14॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्ला इन्दिरियङ्गळुडैय सॆय्गैगळिऩाल् विळङ्गुवदु। (अन्द ञेय वस्तुवाऩदु) कादु मुदलिय ञाऩेन्दिरियङ्गळ्, वाक् मुदलिय कर्मेन्दिरियङ्गळ् ऎऩप्पडुगिऩ्ऱऎल्ला इन्दिरिय ङ्गळ् ऎऩ्ऱदऩाल् पुत्ति मऩम् ऎऩ्ऱु अन्दक्करणत्तैयुम् ऎडुत्तुक्कॊळ्ळ वेण्डुम्। कादु मुदलियवऱ्ऱोडु सममायिरुत् तलाल् ञेयत्तिऱ्कु उबादियाग कॊळ्ळवेण्डुम्। मेलुम् अन् दक्करणम् इरुप्पदाल्दाऩ् कादु मुदलियवैगळुक्कुम् उबादित् तुवम् इरुक्किऱदु।
 
 </details>
 
@@ -38,19 +44,27 @@ title = "15 सर्वेन्द्रियगुणाभासं"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Besides, the organs of hearing etc. become the limiting adjuncts from the very fact of the internal organ becoming so. Hence, the Knowable gets expressed through determination, thinking, hearing, speaking, etc. that are the functions of all the organs, internal and external, which are the limiting adjuncts.
+Besides, the organs of hearing etc. become the limiting adjuncts from the very fact of the internal organ becoming so. Hence, the Knowable gets expressed through determination, thinking, hearing, speaking, etc. that are the functions of all the organs, internal and external, which are the limiting adjuncts. In this way, It is manifest through the functions of all the organs. The idea is that, that Knowable appears to be as though active owing to the functions of all the organs, as it is said in the Upanisadic text, 'It thinks, as it were, and shakes, as it were' (Br. 4.3.7).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उपाधिरूप हाथ; पैर आदि इन्द्रियोंके अध्यारोपसे किसीको ऐसी शङ्का न हो कि ज्ञेय उन उपाधियोंवाला है; इस अभिप्रायसे यह श्लोक कहते हैं --, वह ज्ञेय समस्त इन्द्रियोंके गुणोंसे अवभासित ( प्रतीत ) होनेवाला है। यहाँ श्रोत्रादि ज्ञानेन्द्रियाँ; वाक् आदि कर्मेन्द्रियाँ तथा मन और बुद्धि ये दोनों अन्तःकरण -- इन सबका सर्व इन्द्रियोंके नामसे ग्रहण है क्योंकि अन्तःकरण भी ज्ञेयकी उपाधिके रूपमें अन्य इन्द्रियोंके समान ही है; बल्कि श्रोत्रादिका भी उपाधित्व अन्तःकरणरूप उपाधिके द्वारा ही है। इसलिये यह अभिप्राय है कि उपाधिरूप अन्तःकरण और बाह्यकरण; इन सभी इन्द्रियोंके गुण जो निश्चय; संकल्प; श्रवण और भाषण आदि हैं; उनके द्वारा वह ज्ञेय प्रतिभासित होता है अर्थात् उन इन्द्रियोंकी क्रियासे वह क्रियावान्सा दिखलायी देता है।
+यहाँ श्रोत्रादि ज्ञानेन्द्रियाँ; वाक् आदि कर्मेन्द्रियाँ तथा मन और बुद्धि ये दोनों अन्तःकरण -- इन सबका सर्व इन्द्रियोंके नामसे ग्रहण है क्योंकि अन्तःकरण भी ज्ञेयकी उपाधिके रूपमें अन्य इन्द्रियोंके समान ही है; बल्कि श्रोत्रादिका भी उपाधित्व अन्तःकरणरूप उपाधिके द्वारा ही है। इसलिये यह अभिप्राय है कि उपाधिरूप अन्तःकरण और बाह्यकरण; इन सभी इन्द्रियोंके गुण जो निश्चय; संकल्प; श्रवण और भाषण आदि हैं; उनके द्वारा वह ज्ञेय प्रतिभासित होता है अर्थात् उन इन्द्रियोंकी क्रियासे वह क्रियावान्सा दिखलायी देता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-श्रोत्रादीनां ज्ञेयोपाधित्वस्य मनो-बुद्धि-द्वारत्वाद् अपि तयोर् इह ग्रहणमित्याह -- **अपि चेति।** तयोर् अपीहोपादाने फलितम् आह -- **इत्यत इति।**
+आरोपादृते साक्षाद् एव ज्ञेयस्य पाण्यादिमत्त्वमाशङ्क्याह -- **उपाधीति।** इन्द्रिय-विशेषणी-भूत-सर्व-शब्दाज्ज्ञेयोपाधित्व-न्याया-विशेषाच् चात्र बुद्ध्यादेर् अपि ग्रहणमित्याह -- **अन्तःकरणे चेति।** श्रोत्रादीनां ज्ञेयोपाधित्वस्य मनो-बुद्धि-द्वारत्वाद् अपि तयोर् इह ग्रहणमित्याह -- **अपि चेति।** तयोर् अपीहोपादाने फलितम् आह -- **इत्यत इति।** अक्षरार्थम् उक्त्वा वाक्यार्थम् आह -- **सर्वेति।** उपाधि-द्वारा कल्पित-व्यापारवत्त्वे मानम् आह -- **ध्यायतीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् अगक्करण, पुऱक्करण उबादिगळागिय ऎल्ला इन्दिरियङ्गळिऩ् कुणङ्गळागिय निच्चयित्तल्, सङ्गल्बङ्गळ्, केट्टल्, उऱैत्तल् आगिय सॆयल्गळ् मूलमाग ञेयवस्तुवाऩदु वॆळिप्पडुगिऱदु। अन्द ञेयवस्तुवाऩदु ऎल्ला इन्दिरि यङ्गळिऩ् सॆयल्बाट्टुगळिऩाल् ऎल्ला इन्दिरियङ्गळालुम् सॆयल्बडुबवऩ् पोल् तोऩ्ऱुगिऱदु ऎऩ्बदु अऱियत्तक्कदागुम् ऎऩ्बदु पॊरुळ्।
+
+"त्यायदीव लेलायदीवि" तियाऩिप्पदु पोल्, लीलै सॆय्वदुबोल्) ऎऩ्ऱु सुरुदि वाक्कियत्तिल् उळ्ळवाऱु।
 
 </details>
 
@@ -64,7 +78,7 @@ Besides, the organs of hearing etc. become the limiting adjuncts from the very f
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In this way, It is manifest through the functions of all the organs. The idea is that, that Knowable appears to be as though active owing to the functions of all the organs, as it is said in the Upanisadic text, 'It thinks, as it were, and shakes, as it were' (Br. 4.3.7). For that reason, again, is It not perceived as being actually active; In answer the Lord says: It is sarva-indriya-varitam, devoid of all the organs, i.e. bereft of all the instruments of action.
+For that reason, again, is It not perceived as being actually active; In answer the Lord says: It is sarva-indriya-varitam, devoid of all the organs, i.e. bereft of all the instruments of action.
 
 </details>
 
@@ -76,7 +90,15 @@ In this way, It is manifest through the functions of all the organs. The idea is
 
 <details><summary>आनन्दगिरिः</summary>
 
-अक्षरार्थम् उक्त्वा वाक्यार्थम् आह -- **सर्वेति।** उपाधि-द्वारा कल्पित-व्यापारवत्त्वे मानम् आह -- **ध्यायतीति।** कल्पितमेवास्य व्यापारवत्त्वं न वास्तवमित्यत्र भगवतो ऽपि संमतिमाकाङ्क्षाद् वारा दर्शयति -- **कस्माद् इत्यादिना।** सर्व-करण-राहित्ये फलम् आह -- **अत इति।**
+कल्पितमेवास्य व्यापारवत्त्वं न वास्तवमित्यत्र भगवतो ऽपि संमतिमाकाङ्क्षाद् वारा दर्शयति -- **कस्माद् इत्यादिना।** सर्व-करण-राहित्ये फलम् आह -- **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऱुबडियुम् ऎदऩाल् ञेयवस्तुवाऩदु सॆयल्बडुवदु इल्लै ऎऩ्ऱु अऱियप्पडुगिऱदु ऎऩिल् कूऱुगिऱार्-
+
+ऎल्ला करणङ्गळुम् (इन्दिरियङ्गळुम्) इल्लाददिऩाल् अन्द ञेयवस्तुवाऩदु सॆयल्बडुवदिल्लै।
 
 </details>
 
@@ -93,19 +115,25 @@ In this way, It is manifest through the functions of all the organs. The idea is
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence the Knowable is not active through the functioning of the instruments of action.
+Hence the Knowable is not active through the functioning of the instruments of action. As for the Upanisadic verse, 'Without hands and feet He moves swiftly and grasps; without eyes He sees, without ears He hears' (Sv. 3.19), etc.-that is meant for showing that that Knowable has the power of adapting Itself to the functions of all the organs which are Its limiting adjuncts; but it is not meant to show that It really has such activity as moving fast etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तो फिर उस ज्ञेयको स्वयं क्रिया करनेवाला ही क्यों नहीं मान लिया जाता इसपर कहते हैं -- वह ज्ञेय समस्त इन्द्रियोंसे रहित है अर्थात् सब करणोंसे रहित है। इसलिये वह इन्द्रियोंके व्यापारसे ( वास्तवमें ) व्यापारवाला नहीं होता।
+तो फिर उस ज्ञेयको स्वयं क्रिया करनेवाला ही क्यों नहीं मान लिया जाता इसपर कहते हैं -- वह ज्ञेय समस्त इन्द्रियोंसे रहित है अर्थात् सब करणोंसे रहित है। इसलिये वह इन्द्रियोंके व्यापारसे ( वास्तवमें ) व्यापारवाला नहीं होता। यह जो मन्त्र है कि वह ( ईश्वर ) बिना पैर और हाथके चलता और ग्रहण करता है; बिना चक्षुके देखता और बिना कानोंके सुनता है सो इस अभिप्रायको दिखानेके लिये है कि वह ज्ञेय समस्त इन्द्रियरूप उपाधियोंके गुणोंकी अनुरूपता प्राप्त करनेमें समर्थ है; उसे साक्षात् गमनादि क्रियाओँसे युक्त बतलानेके लिये यह मन्त्र नहीं है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-साक्षाद् एव ज्ञेयस्य वेगवद् विहरणादि-क्रियावत्ताया मान्त्र-वर्णिकत्वात् कुतो ऽस्य करण-व्यापारैरव्यापृतत्वमित्याशङ्क्यानुवाद-पूर्वकं मन्त्रस्य प्रकृतानुगुणत्वम् आह -- **यस्त्विति।** करण-गुणानुगुण्य-भजनम् अन्तरेण साक्षाद् एव जवनादि-क्रियावत्त्व-प्रदर्शन-परत्वे मन्त्रस्य मुख्यार्थत्वं स्याद् इत्य् आशङ्क्य तदसंभवान्नैवमित्याह -- **अन्ध इति।**
+साक्षाद् एव ज्ञेयस्य वेगवद् विहरणादि-क्रियावत्ताया मान्त्र-वर्णिकत्वात् कुतो ऽस्य करण-व्यापारैरव्यापृतत्वमित्याशङ्क्यानुवाद-पूर्वकं मन्त्रस्य प्रकृतानुगुणत्वम् आह -- **यस्त्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द इन्द मन्दिरम् उळ्ळदो अन्द मन्दिरमावदु- "अबाणिबादो जवऩो क्रहीदा पच्यत्यसक्ष: स च्रुणोत्यगर्ण?" = अन्द (पिरह्मम्) कैगळ् काल्गळ् इल्ला मल् सॆल्गिऱदु, पिडित्तुक् कॊळ्गिऱदु। कण्गळ् इल्लामल् पार्क्किऱदु। कादुगळ् इल्लामल् केट्किऱदु) ऎऩ्बदु मुदलिय सुरुदियिऩाल् ऎदु तॆरिविक्कप्पडुगिऱदो अदु अन्द ञेय वस्तुवाऩदु इन्दिरियङ्गळागिय उबादिगळिऩ् सॆय्गैगळुक्कु उडन्दै याय् इरुप्पदिल् सामर्त्तियमुडैयदु ऎऩ्बदैक् काट्टुगिऱदु ऎऩ्ऱु काट्टुवदऱ्काग अल्ल।
 
 </details>
 
@@ -119,19 +147,27 @@ Hence the Knowable is not active through the functioning of the instruments of a
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As for the Upanisadic verse, 'Without hands and feet He moves swiftly and grasps; without eyes He sees, without ears He hears' (Sv. 3.19), etc.-that is meant for showing that that Knowable has the power of adapting Itself to the functions of all the organs which are Its limiting adjuncts; but it is not meant to show that It really has such activity as moving fast etc. The meaning of that verse is like that of the Vedic text, 'The blind one discoverd a gem' (Tai, Ar. 1.11). \[This is an artha-veda (see note on p.530), which is not to be taken literally but interpreted in accordance with the context.\] Since the Knowable is devoid of all the instruments of actions, therefore It is asaktam, unattached, devoid of all associations.
+The meaning of that verse is like that of the Vedic text, 'The blind one discoverd a gem' (Tai, Ar. 1.11). \[This is an artha-veda (see note on p.530), which is not to be taken literally but interpreted in accordance with the context.\] Since the Knowable is devoid of all the instruments of actions, therefore It is asaktam, unattached, devoid of all associations. Although It is of this kind, yet it is ca eva, also verily; the sarva-bhrt, supporter of all.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यह जो मन्त्र है कि वह ( ईश्वर ) बिना पैर और हाथके चलता और ग्रहण करता है; बिना चक्षुके देखता और बिना कानोंके सुनता है सो इस अभिप्रायको दिखानेके लिये है कि वह ज्ञेय समस्त इन्द्रियरूप उपाधियोंके गुणोंकी अनुरूपता प्राप्त करनेमें समर्थ है; उसे साक्षात् गमनादि क्रियाओँसे युक्त बतलानेके लिये यह मन्त्र नहीं है। अन्धेने मणि प्राप्त की इत्यादि मन्त्रोंके अर्थकी भाँति उस मन्त्रका अर्थ है वह ज्ञेय समस्त इन्द्रियोंसे रहित है; इसलिये संगरहित है अर्थात् सब प्रकारके सम्बन्धोंसे रहित है।
+अन्धेने मणि प्राप्त की इत्यादि मन्त्रोंके अर्थकी भाँति उस मन्त्रका अर्थ है वह ज्ञेय समस्त इन्द्रियोंसे रहित है; इसलिये संगरहित है अर्थात् सब प्रकारके सम्बन्धोंसे रहित है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अर्थ-वादस्य श्रुते ऽर्थे तात्पर्याभावान्न प्रकृत-प्रतिकूलतेत्यर्थः। सर्व-करण-राहित्यं तद् व्यापार-राहित्यस्योपलक्षणमित्य् अङ्गीकृत्योक्तमेव हेतुं कृत्वा वस्तुतः सर्व-सङ्ग-वर्जितत्वम् आह -- **यस्माद् इति।**
+करण-गुणानुगुण्य-भजनम् अन्तरेण साक्षाद् एव जवनादि-क्रियावत्त्व-प्रदर्शन-परत्वे मन्त्रस्य मुख्यार्थत्वं स्याद् इत्य् आशङ्क्य तदसंभवान्नैवमित्याह -- **अन्ध इति।** अर्थ-वादस्य श्रुते ऽर्थे तात्पर्याभावान्न प्रकृत-प्रतिकूलतेत्यर्थः। सर्व-करण-राहित्यं तद् व्यापार-राहित्यस्योपलक्षणमित्य् अङ्गीकृत्योक्तमेव हेतुं कृत्वा वस्तुतः सर्व-सङ्ग-वर्जितत्वम् आह -- **यस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+"अन्दो मणिमविन्दत्" = कुरुडऩ् मणियै अडैन्दाऩ्) ऎऩ्बदु मुदलाऩ मन्दिरत्तिऱ्कु उळ्ळ अर्त्तम् पोल् इन्द मन्दि रत्तिऱ्कुम् अर्त्तम् कॊळ्ळवेण्डुम्।
+
+ऎदऩाल् ञेयवस्तुवाऩदु ऎल्ला इन्दिरियङ्गळ् अऱ्ऱिरुक् किऱदो अदऩाल् ऎल्लावऱ्ऱिऩुडऩुम् सम्बन्दमऱ्ऱिरुक्किऱदु।
 
 </details>
 
@@ -145,19 +181,25 @@ As for the Upanisadic verse, 'Without hands and feet He moves swiftly and grasps
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Although It is of this kind, yet it is ca eva, also verily; the sarva-bhrt, supporter of all. Indeed, everything has existence as its basis, because the idea of 'existence' is present everywhere.
+Indeed, everything has existence as its basis, because the idea of 'existence' is present everywhere. Verily, even mirage etc. do not occur without some basis.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यद्यपि यह बात है तो भी वह ज्ञेय सबको धारण करनेवाला है। सत्बुद्धि सर्वत्र व्याप्त है; अतः सत् ही,सबका अधिष्ठान है।
+यद्यपि यह बात है तो भी वह ज्ञेय सबको धारण करनेवाला है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 वस्तुतः सर्व-सङ्गाभावे ऽपि सर्वाधिष्ठानत्वम् आह -- **यद्य् अपीति।** स्व-सत्तामात्रेणाधिष्ठानतया सर्वं पुष्णातीत्येतद्-उपपादयति -- **सद् इति।** विमतं सति कल्पितं प्रत्येकं सद्-अनुविद्धधीबोध्यत्वात् प्रत्येकं चन्द्र-भेदानुविद्धधीबोध्य-चन्द्रभेदवद् इत्यर्थः। सर्वं सदास्पदमित्ययुक्तं मृग-तृष्णिकादीनां तद् अभावाद् इत्याशङ्क्याह -- **नहीति।** तेषामपि कल्पितत्वे निरधिष्ठानत्वायोगान्निरूप्यमाणे तद् अधिष्ठानं सद् एवेति सर्वस्य सति कल्पितत्त्वमविरुद्धमित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् इव्वाऱो अदऩाल् ऎल्लावऱ्ऱैयुम् अन्द ञेय वस्तुवे ताङ्गुगिऱदु। सत्पुत्तियाऩदु ऎङ्गुम् वियाबित्ति रुक्किऱदु। आगैयाल् सत्ताऩ ऎल्लावऱ्ऱिऱ्कुम् अदिष्टाऩ माय् इरुक्किऱदु। काऩल् नीर् मुदलिय मित्या वस्तुक्कळुम् अदिष्ट्टाऩम् इल्लामल् अदऱ्कु इरुप्पिल्लै। आगैयाल् सत्वस्तुवागि ञेयमे ऎल्लावऱ्ऱैयुम् ताङ्गुगिऱदु।
 
 </details>
 
@@ -173,19 +215,25 @@ Although It is of this kind, yet it is ca eva, also verily; the sarva-bhrt, supp
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Verily, even mirage etc. do not occur without some basis. Therefore, It is sarva-bhrt, the supporter of all-It upholds everything. There can be this other organs as well for the realization of the existence of the Knowable: Nirgunam, without ality-the alities are sattva, rajas and tamas; that Knowable is free from them; and yet It is the guna-bhoktr, perceiver of alities; i.e., that Knowable is the enjoyer and experiencer of the alities, sattva, rajas and tamas, which, assuming the forms of sound etc., transform them-selves into happiness, sorrow, delusion, etc. Further,
+Therefore, It is sarva-bhrt, the supporter of all-It upholds everything. There can be this other organs as well for the realization of the existence of the Knowable: Nirgunam, without ality-the alities are sattva, rajas and tamas; that Knowable is free from them; and yet It is the guna-bhoktr, perceiver of alities; i.e., that Knowable is the enjoyer and experiencer of the alities, sattva, rajas and tamas, which, assuming the forms of sound etc., transform them-selves into happiness, sorrow, delusion, etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-मृगतृष्णिकादि मिथ्या पदार्थ भी बिना अधिष्ठानके नहीं होते; इसलिये वह ज्ञेय सबका धारण करनेवाला है। उस ज्ञेयकी सत्ताको बतलानेवाला यह दूसरा साधन भी है। वह ज्ञेय निर्गुण यानी सत्त्व; रज और तम इन तीनों गुणोंसे अतीत है तो भी गुणोंका भोक्ता है अर्थात् वह ज्ञेय सुखदुःख और मोहके रूपमें परिणत हुए तीनों गुणोंका शब्दादिद्वारा भोग करनेवाला -- उन्हें उपलब्ध करनेवाला है।
+सत्बुद्धि सर्वत्र व्याप्त है; अतः सत् ही,सबका अधिष्ठान है। मृगतृष्णिकादि मिथ्या पदार्थ भी बिना अधिष्ठानके नहीं होते; इसलिये वह ज्ञेय सबका धारण करनेवाला है। उस ज्ञेयकी सत्ताको बतलानेवाला यह दूसरा साधन भी है। वह ज्ञेय निर्गुण यानी सत्त्व; रज और तम इन तीनों गुणोंसे अतीत है तो भी गुणोंका भोक्ता है अर्थात् वह ज्ञेय सुखदुःख और मोहके रूपमें परिणत हुए तीनों गुणोंका शब्दादिद्वारा भोग करनेवाला -- उन्हें उपलब्ध करनेवाला है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-सर्वाधिष्ठानत्वेन ज्ञेयस्य ब्रह्मणो ऽस्तित्वमुक्तमुपसंहरति -- **अत इति।** इतश् च ज्ञेयं ब्रह्मास्तीत्याह -- **स्याद् इदं चेति।**
+सर्वाधिष्ठानत्वेन ज्ञेयस्य ब्रह्मणो ऽस्तित्वमुक्तमुपसंहरति -- **अत इति।** इतश् च ज्ञेयं ब्रह्मास्तीत्याह -- **स्याद् इदं चेति।** नहि तस्योपलब्धृत्वमसत्त्वे सिध्यतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञेयवस्तुविऩ् इरुप्पै तॆरिविप्पदाऩ वेऱु ऒरु सादऩमुम् इरुक्किऱदु। अन्द ञेय वस्तु सत्तुव, रजस्, तमस् आगिय कुणङ्गळैक् कडन्दु निऱ्किऱदु। अव्वाऱु इरुन्दालुम् ञेय वस्तुवाऩदु कुणङ्गळिऩ् पोक्तावाग सप्तम् मुदलिय विषयङ्गळ् मूलमाग सुग, तुक्क, मोहम् मुदलियवैगळाग परिणमित्त (माऱिय) मुक्कुणङ्गळै अऩुबविप्पदु अन्द ञेयवस्तु। इदऱ्कु उणर्वदु ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -196,9 +244,15 @@ Verily, even mirage etc. do not occur without some basis. Therefore, It is sarva
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-नहि तस्योपलब्धृत्वमसत्त्वे सिध्यतीत्यर्थः।
+Further,
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
 
 </details>
 

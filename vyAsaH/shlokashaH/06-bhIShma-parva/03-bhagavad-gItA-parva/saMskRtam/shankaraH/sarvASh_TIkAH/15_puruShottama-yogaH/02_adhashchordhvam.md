@@ -14,7 +14,7 @@ title = "02 अधश्चोर्ध्वम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-15.2 Sakhah, the branches, as it were; tasya, of that Tree; prasrtah, extending; adhah, downwards, from the human beings to the immobile (trees etc.); ca, and; urdhvam, upwards, upto Brahma-beginning from the Creator of the Cusmos to Dharma (Death) \[According to A.G. 'human beings' stands for the world of human beings, and 'Brahma ' for the 'world of Brahma' (Satva-loka). So Dharma may mean the 'world of Death' (pitr-loka).-Tr.\], which, 'in accordance with their work and in conformity with their knowledge' (Ka. 2.2.7), are the results of knowledge and actions; are guna-pravrddhah, strengthened, made stout, by the alities sattva, rajas and tamas, which are their materials; and visaya-pravalah, have the sense-objects as their shoots. The sense-objects (sound etc.) sprout, as it were, like new leaves from the branches (bodies etc.) which are the results of actions.
+15.2 Sakhah, the branches, as it were; tasya, of that Tree; prasrtah, extending; adhah, downwards, from the human beings to the immobile (trees etc.); ca, and; urdhvam, upwards, upto Brahma-beginning from the Creator of the Cusmos to Dharma (Death) \[According to A.G. 'human beings' stands for the world of human beings, and 'Brahma ' for the 'world of Brahma' (Satva-loka). So Dharma may mean the 'world of Death' (pitr-loka).-Tr.\], which, 'in accordance with their work and in conformity with their knowledge' (Ka. 2.2.7), are the results of knowledge and actions; are guna-pravrddhah, strengthened, made stout, by the alities sattva, rajas and tamas, which are their materials; and visaya-pravalah, have the sense-objects as their shoots. The sense-objects (sound etc.) sprout, as it were, like new leaves from the branches (bodies etc.) which are the results of actions. Thery the branches are said to have sense-objects as their shoots.
 
 </details>
 
@@ -26,7 +26,13 @@ title = "02 अधश्चोर्ध्वम्"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.2॥ अवयवसंबन्धिन्य–परा प्राग्-उक्ताद् अतिरिक्ता कल्पनेति यावत्। आमनुष्य-लोकादाविरिञ्चेर् इत्य् अधः-शब्दार्थम् आह -- **मनुष्यादिभ्य इति।** तस्माद् एवारभ्य आसत्य-लोकादित्यूर्ध्व-शब्दार्थम् आह -- **यावद् इति।** शाखा-शब्दार्थं दर्शयति -- **ज्ञानेति।**
+॥15.2॥ अवयवसंबन्धिन्य–परा प्राग्-उक्ताद् अतिरिक्ता कल्पनेति यावत्। आमनुष्य-लोकादाविरिञ्चेर् इत्य् अधः-शब्दार्थम् आह -- **मनुष्यादिभ्य इति।** तस्माद् एवारभ्य आसत्य-लोकादित्यूर्ध्व-शब्दार्थम् आह -- **यावद् इति।** शाखा-शब्दार्थं दर्शयति -- **ज्ञानेति।** तेषां हेत्व्-अनुगुणत्वेन बहु-विधत्वं सूचयति -- **यथेति।** प्रत्यक्षाणां शब्दादि-विषयाणां प्रवालत्वं शाखासु पल्लवत्वम्। अङ्कुरत्वं स्फोरयति -- **देहादीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कीऴे ऎऩ्बदु मऩिदर्गळ् आरम्बित्तु स्तावरम् वरैयिलुम् आगुम्। मेले ऎऩ्बदु मऩिदऩिल् आरम्बित्तु पिरबञ्जत्तै युम्, तर्मत्तैयुम् पडैत्त पिरह्मा वरैयिलुम् कर्मत्तिऱ्कुत् तक्कवाऱु, ञाऩत्तिऱ्कुत् तक्कवाऱु उण्डाऩ ञाऩगर्म पलऩ् कळ् अन्द विरुक्षत्तिऱ्कु किळैबोल् विरिन्दु निऱ्किऩ्ऱऩ। सत्तु व, रजस्, तमो कुणङ्गळाल् स्तूलमाक्कप्पट्ट उबादाऩ (पू तङ्गळाल्) कारणत्ताल् सप्तम् मुदलिय विषयङ्गळ् तुळिर्गळ् पोल् तङ्गळुडैय कर्मबलऩ्गळागिय तेहादि किळैगळिल् तोऩ्ऱुगिऩ्ऱऩ। आगैयाल् विषयङ्गळ् ऎऩ्गिऩ्ऱ तुळिर्गळ् उळ्ळवैगळाग किळैगळ् इरुक्किऩ्ऱऩ।
 
 </details>
 
@@ -44,19 +50,25 @@ title = "02 अधश्चोर्ध्वम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thery the branches are said to have sense-objects as their shoots. The supreme Root, the material cause of the Tree of the World, has been stated earlier. And now, the latent impressions of attraction, repulsion, etc. born of the results of action are the subsidiary roots, as it were, which grow later on and become the cause of involvement in righteousness and and unrighteousness. And those mulani, roots; karma-anubandhini, which are followed by actions; anu-santatani, spread, enter; adhah, downwards, as compared with the world of gods; manusya-loke, into the world of human beings particularly-for it is well known that (only) here men have competence for rites and duties. They (these roots) are said to be karma-anubandhini since actions (karma) that are characterized as righteous and unrighteous follow as their product (anubandha), (i.e.) succeed the rise of those (attraction, repulsion, etc.).
+The supreme Root, the material cause of the Tree of the World, has been stated earlier. And now, the latent impressions of attraction, repulsion, etc. born of the results of action are the subsidiary roots, as it were, which grow later on and become the cause of involvement in righteousness and and unrighteousness. And those mulani, roots; karma-anubandhini, which are followed by actions; anu-santatani, spread, enter; adhah, downwards, as compared with the world of gods; manusya-loke, into the world of human beings particularly-for it is well known that (only) here men have competence for rites and duties. They (these roots) are said to be karma-anubandhini since actions (karma) that are characterized as righteous and unrighteous follow as their product (anubandha), (i.e.) succeed the rise of those (attraction, repulsion, etc.).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-संसारवृक्षका परम मूल -- उपादानकारण पहले बतलाया जा चुका है। अब कर्मफलजनित रागद्वेष आदिकी वासनाएँ जो मूलके समान धर्माधर्मविषयक प्रवृत्तिका कारण और अवान्तरसे ( आगेपीछे ) होनेवाली हैं ( उनको कहते हैं )। वे मनुष्यलोकमें कर्मानुबन्धिनी वासनारूप मूलें देवादिकी अपेक्षा नीचे भी; अविच्छिन्नरूपसे फैली हुई हैं। पुण्यपापरूप कर्म जिनका अनुबन्ध यानी पीछेपीछे होनेवाला है; अर्थात् जिनकी उत्पत्तिका अनुवर्तन करनेवाला है; वे कर्मानुबन्धी कहलाती हैं।
+संसारवृक्षका परम मूल -- उपादानकारण पहले बतलाया जा चुका है। अब कर्मफलजनित रागद्वेष आदिकी वासनाएँ जो मूलके समान धर्माधर्मविषयक प्रवृत्तिका कारण और अवान्तरसे ( आगेपीछे ) होनेवाली हैं ( उनको कहते हैं )। वे मनुष्यलोकमें कर्मानुबन्धिनी वासनारूप मूलें देवादिकी अपेक्षा नीचे भी; अविच्छिन्नरूपसे फैली हुई हैं। पुण्यपापरूप कर्म जिनका अनुबन्ध यानी पीछेपीछे होनेवाला है; अर्थात् जिनकी उत्पत्तिका अनुवर्तन करनेवाला है; वे कर्मानुबन्धी कहलाती हैं। यहाँ मनुष्योंका ही विशेषरूपसे कर्ममें अधिकार प्रसिद्ध है ( इसलिये वे मूलें मनुष्यलोकमें कर्मानुबन्धिनी बतलायी गयी हैं )।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तेषां हेत्व्-अनुगुणत्वेन बहु-विधत्वं सूचयति -- **यथेति।** प्रत्यक्षाणां शब्दादि-विषयाणां प्रवालत्वं शाखासु पल्लवत्वम्। अङ्कुरत्वं स्फोरयति -- **देहादीति।** ऊर्ध्वमूलमित्यत्र संसार-वृक्षस्य मूलमुक्तं किम् इदानीम् अधश् च मूलानीत्युच्यते तत्राह -- **संसारेति।** अनुप्रविष्टत्वं सर्वेषु लिङ्गेष्व् अनुगततया संततत्वमविच्छिन्नत्वम्। रागादीनां कर्म-फल-जन्यत्वं प्रकटयति -- **कर्मेति।**
+ऊर्ध्वमूलमित्यत्र संसार-वृक्षस्य मूलमुक्तं किम् इदानीम् अधश् च मूलानीत्युच्यते तत्राह -- **संसारेति।** अनुप्रविष्टत्वं सर्वेषु लिङ्गेष्व् अनुगततया संततत्वमविच्छिन्नत्वम्। रागादीनां कर्म-फल-जन्यत्वं प्रकटयति -- **कर्मेति।** कर्मणां रागादीनां मिथो हेतु-हेतुमत्त्वम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+संसार विरुक्षत्तिऱ्कु मुदल् (उबादऩ) कारणम् आणिवेर् ऎऩ्ऱु मुऩ्बु कूऱप्पट्टदु। इप्पॊऴुदु कर्मबलत्तिऩाल् उण्डा किऩ्ऱराग, त्वेष वासऩैगळ् पुण्य, पाबङ्गळिल् पिरविर्त्तिप् पदऱ्कुक् कारणमाग इडैयिल् तोऩ्ऱुम् वेर्गळ् पोल् कूऱप्पडुगिऱदु। तेवर्गळ् मुदलाऩोरैक् काट्टिलुम्, कीऴे उळ्ळ मऩिद उलगत्तिल् अन्द वेर्गळ् ऒऩ्ऱोडु ऒऩ्ऱु पिऩ्ऩिप्पिणैन्दु तर्मादर्म लक्षणङ्गळुडैय कर्मत्तिल् पन्दप्पडुत्तु किऱदु। पिऩ्ऩाल् तोऩ्ऱुम् कर्मबलऩ् वॆळिप्पडुम्बॊऴुदु अऩुबवत्ताल् कर्माऩुबन्दम् ऎऩप्पडुगिऱदु। (कर्मत्तिल् पन्दप्पडुगिऱाऩ् ऎऩ्बदु) विसेषमाग उलगिल् मऩिदर्गळुक्कु कर्मत्तिल् अदिगारम् ऎऩ्बदु पिरसित्तम्।
 
 </details>
 
@@ -68,15 +80,15 @@ Thery the branches are said to have sense-objects as their shoots. The supreme R
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-यहाँ मनुष्योंका ही विशेषरूपसे कर्ममें अधिकार प्रसिद्ध है ( इसलिये वे मूलें मनुष्यलोकमें कर्मानुबन्धिनी बतलायी गयी हैं )।
+तेषां तथात्वेनानवच्छिन्नतया,प्रवृत्तिर् विशेषतो मनुष्य-लोके भवतीत्य्-अत्र हेतुम् आह -- **अत्र हीति।** कर्म-व्युत्पत्त्या प्राणि-निकायो लोकः। मनुष्यश् चासौ लोकश् चेत्यधिकृतो ब्राह्मण्यादि-विशिष्टो देहो मनुष्य-लोकः।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-कर्मणां रागादीनां मिथो हेतु-हेतुमत्त्वम्। तेषां तथात्वेनानवच्छिन्नतया,प्रवृत्तिर् विशेषतो मनुष्य-लोके भवतीत्य्-अत्र हेतुम् आह -- **अत्र हीति।** कर्म-व्युत्पत्त्या प्राणि-निकायो लोकः। मनुष्यश् चासौ लोकश् चेत्यधिकृतो ब्राह्मण्यादि-विशिष्टो देहो मनुष्य-लोकः।
+ऎन्द इन्द संसारविरुक्षम् वर्णिक्कप्पट्टदो अन्द-
 
 </details>
 

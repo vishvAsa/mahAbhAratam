@@ -10,7 +10,7 @@ title = "32 सर्गाणामादिरन्तश्च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.32 O Arjuna sarganam, of creations; I am the adih, beginning; ca, and ; he antah, end; ca eva, as also; the madhyam, middle-I am the origin, continuance and dissolution. At the commencement (verse 20) origin, end, etc. only of things possessed of souls were spoken of, but here the mention is of all creations in general.
+10.32 O Arjuna sarganam, of creations; I am the adih, beginning; ca, and ; he antah, end; ca eva, as also; the madhyam, middle-I am the origin, continuance and dissolution.
 
 </details>
 
@@ -22,7 +22,13 @@ title = "32 सर्गाणामादिरन्तश्च"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥10.32॥
+॥10.32॥ अहमादिश्चेत्यादावुक्तम् एव पुनरिहोच्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे अर्जुऩा! सिरुष्ट्टियिऩ् आदियुम्, मुडिवुम्, मत्तियिल् इरुप्पदुम् नाऩे। उऱ्पत्ति, स्तिदि, लयम् आगियवै नाऩे। आरम्बत्तिल् पगवाऩ् तऩ्ऩै सेदऩत्तै अदिष्ट्टाऩम् उडैय जीवर्गळुक्कुत्ताऩ् आदि, अन्दम् मुदलियवैगळै कूऱिऩार्। आऩाल् इङ्गु जगत् अदावदु सिरुष्ट्टिक्कप्पट्ट ऎल्लावऱ् ऱिऱ्कुम् मुऴुवदऱ्कुम् आदि, अन्दम्(मुडिवु), मत्तियिल् इरुप्पदु ऎऩ्ब वैगळैक् कूऱुगिऱार् ऎऩ्बदु विसे षम्।
 
 </details>
 
@@ -36,7 +42,7 @@ title = "32 सर्गाणामादिरन्तश्च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is the difference.
+At the commencement (verse 20) origin, end, etc. only of things possessed of souls were spoken of, but here the mention is of all creations in general. This is the difference.
 
 </details>
 
@@ -48,7 +54,7 @@ This is the difference.
 
 <details><summary>आनन्दगिरिः</summary>
 
-अहमादिश्चेत्यादावुक्तम् एव पुनरिहोच्यते। तथाच न पुनर्-उक्तिर् इत्याशङ्क्याह -- **भूतानाम् इति।**
+तथाच न पुनर्-उक्तिर् इत्याशङ्क्याह -- **भूतानाम् इति।**
 
 </details>
 
@@ -68,13 +74,19 @@ Vidyanam, among knowledges; I am the adhyatma-vidya, knowledge of the Self, it b
 
 <details><summary>हरिकृष्णदासः</summary>
 
-समस्त विद्याओंमें जो कि मोक्ष देनेवाली होनेके कारण प्रधान है; वह अध्यात्मविद्या मैं हूँ।
+समस्त विद्याओंमें जो कि मोक्ष देनेवाली होनेके कारण प्रधान है; वह अध्यात्मविद्या मैं हूँ। शंकासमाधान करनेके समय बोले जानेवाले वाक्योंमें जो अर्थनिर्णयका हेतु होनेसे प्रधान है वह वाद नामक वाक्य मैं हूँ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 सर्ग-शब्देन सृज्य्-अन्त इति सर्वाणि कार्याणि गृह्यन्ते -- **अध्यात्म-विद्येति।** आत्मन्यन्तःकरणपरिणतिर् अविद्यानिवर्तिका गृहीता। प्रवदतां संबन्धी वादो वीतराग-कथा तत्त्व-निर्णयावसाना।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वित्यैगळिल् मोक्षत्तै कॊडुप्पदाल् आत्मवित्यै मुक् यमाऩदाग इरुक्किऱदु। अन्द आत्मवित्यैयाग इरुक्किऱेऩ्। तर्क्कम् सॆय्बवर्गळिल् अर्त्तम् सॆय्वदिल् उबयोगमाऩ वादम् मुक्कियमाग इरुक्किऱदु। अन्द वादरूबमाऩ वाक्कागवुम् नाऩ् इरुक्किऱेऩ्। इङ्गु पिरवददाम् ऎऩ्ऱबदत्तिऱ्कु ऒरु वगैप् पेच्चुक् कळागिय वादम्, जल्बम्, विदण्डावादम् इवैगळै ऎडुत्तुक् कॊळ्ळ वेण्डुम्। इवैगळुळ् उण्मैयाऩ पॊरुळै अऱिन्दु कॊळ्वदऱ्कु सादगमाग इरुप्पदाल् वादत्तै मुक्कियमाऩदाग करुदवेण्डुम्।
 
 </details>
 
@@ -94,7 +106,7 @@ By the word pravadatam are here meant the different kinds of date held by dators
 
 <details><summary>हरिकृष्णदासः</summary>
 
-शंकासमाधान करनेके समय बोले जानेवाले वाक्योंमें जो अर्थनिर्णयका हेतु होनेसे प्रधान है वह वाद नामक वाक्य मैं हूँ। यहाँ प्रवदताम् इस पदसे वक्ताद्वारा बोले जानेवाले वाद; जल्प और वितण्डा -- इन तीन प्रकारके वचनभेदोंका ही ग्रहण है ( बोलनेवालोंका नहीं )।
+यहाँ प्रवदताम् इस पदसे वक्ताद्वारा बोले जानेवाले वाद; जल्प और वितण्डा -- इन तीन प्रकारके वचनभेदोंका ही ग्रहण है ( बोलनेवालोंका नहीं )।
 
 </details>
 

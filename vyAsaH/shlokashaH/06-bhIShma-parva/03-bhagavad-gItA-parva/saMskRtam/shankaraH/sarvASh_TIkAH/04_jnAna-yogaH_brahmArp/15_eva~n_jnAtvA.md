@@ -14,20 +14,29 @@ title = "15 एवञ् ज्ञात्वा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.15 Jnatva, having known; evam, thus, that 'I am not an agent; I have no desire for the results of actions'; karma, duties; krtam, were undertaken; api, even; purvaih, by the ancient; mumuksubhih, seekers of Liberation. Tasmat, therefore; tvam, you; kuru, undertake; karma, action; eva, itself.
+4.15 Jnatva, having known; evam, thus, that 'I am not an agent; I have no desire for the results of actions'; karma, duties; krtam, were undertaken; api, even; purvaih, by the ancient; mumuksubhih, seekers of Liberation. Tasmat, therefore; tvam, you; kuru, undertake; karma, action; eva, itself. You ought not to sit ietly, or even renounce. Therefore, you (undertake actions) because they were performed by the ancients as well-if you have no Self-knowledge, then (undertake actions) for self-purification; or, if you have Self-knowledge, then (undertake actions) in order to prevent people from going astray-, as were krtam, performed; purvataram, earlier; purvaih, by the ancient ones, Janaka and others; not actions as are undertaken in the present day.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.15॥ मैं न तो कर्मोंका कर्ता ही हूँ और न मुझे कर्मफलकी चाहना ही है ऐसा समझकर ही पूर्वकालके मुमुक्षु पुरुषोंने भी कर्म किये थे।
+॥4.15॥ मैं न तो कर्मोंका कर्ता ही हूँ और न मुझे कर्मफलकी चाहना ही है ऐसा समझकर ही पूर्वकालके मुमुक्षु पुरुषोंने भी कर्म किये थे। इसलिये तू भी कर्म ही कर। तेरे लिये चुपचाप बैठ रहना या संन्यास लेना यह दोनों ही कर्तव्य नहीं है। क्योंकि पूर्वजोंने भी कर्मका आचरण किया है इसलिये यदि तू आत्मज्ञानी नहीं है तब तो अन्तःकरणकी शुद्धिके लिये और यदि तत्त्वज्ञानी है तो लोकसंग्रहके लिये जनकादि पूर्वजोंद्वारा सदासे किये हुए (प्रकारसे ही ) कर्म कर नये ढंगसे किये जानेवाले कर्म मत कर।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥4.15॥ तव कर्म तत्-फल-संबन्धाभावे तथा ज्ञानवतश् च तद-संबन्धे ममापि किं कर्मणेत्याशङ्क्य कर्मणि कर्तृत्वाभिमानं तत्फले स्पृहां चाकृत्वा मुमुक्षुवत्त्वया कर्म कर्तव्यमेवेत्याह **नाहमित्यादिना।** नाहं कर्तेत्येवम्-आदि एव मा परामृश्यते  
-तेन पूर्वैर् मुमुक्षुभिर् अनुष्ठितत्वेन हेतुनेत्य् अर्थः। कर्मैवेत्य् एव कारार्थम् आह **नेत्यादिना।** त्वं-शब्दस्य क्रियापदेन संबन्धः। तस्माद् इत्य् उक्तम् एव स्फुटयति **पूर्वैर् इति।** यद् उक्तं किं मम कर्मणेति तत्र त्वम् अज्ञो वा तत्त्वविद्वा। यद्य् अज्ञस् तदा चित्त-शुद्ध्य्-अर्थं कुरु कर्मेत्याह **यदीति।**
+तेन पूर्वैर् मुमुक्षुभिर् अनुष्ठितत्वेन हेतुनेत्य् अर्थः। कर्मैवेत्य् एव कारार्थम् आह **नेत्यादिना।** त्वं-शब्दस्य क्रियापदेन संबन्धः। तस्माद् इत्य् उक्तम् एव स्फुटयति **पूर्वैर् इति।** यद् उक्तं किं मम कर्मणेति तत्र त्वम् अज्ञो वा तत्त्वविद्वा। यद्य् अज्ञस् तदा चित्त-शुद्ध्य्-अर्थं कुरु कर्मेत्याह **यदीति।** द्वितीयं प्रत्याह **तत्त्वविदिति।** कुरु कर्मेति संबन्धः। पूर्वैर् मूढैर् आचरितमित्य् एतावता किम् इति विवेकवता मया तत्-कर्तव्यम्  
+इत्याशङ्क्याह **जनकादिभिर् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु अऱिन्द मुऩ्ऩोर्गळागिय मुमुक्षक्कळुम् कर्मम् सॆय्दार्गळ्। आगैयाल् कर्मम् सॆय्। ऒऩ्ऱुम् सॆय्यामल् अमर्न्दि रुक्कक्कूडादु। सन्नियासमुम् सॆय्यक्कूडादु।
+
+आगैयाल् मुऩ्ऩोर्गळ् अऩुष्ट्टित्तदिऩाल् नी अक्ञाऩि याय् इरुन्दाल् सित्त सुत्तियिऩ् पॊरुट्टुम्, नी ञाऩियाय् इरुन्दाल् लोगसङ्ग्रहत्तिऩ् पॊरुट्टुम् जऩगर् मुदलिय मुऩ्ऩोर्गळ् अऩुष्ट्टित्तदुबोल् अऩुष्टिक्कवेण्डुम्। (इदऱ्कु माऱाग उळ्ळ) इप्पॊऴुदु उळ्ळवर्गळ् अऩुष्ट् टिप्पदु पोल् कूडादु।
 
 </details>
 
@@ -42,19 +51,19 @@ title = "15 एवञ् ज्ञात्वा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-You ought not to sit ietly, or even renounce. Therefore, you (undertake actions) because they were performed by the ancients as well-if you have no Self-knowledge, then (undertake actions) for self-purification; or, if you have Self-knowledge, then (undertake actions) in order to prevent people from going astray-, as were krtam, performed; purvataram, earlier; purvaih, by the ancient ones, Janaka and others; not actions as are undertaken in the present day. \[This last portion of the sentence is translated by some as follows: You should not undertake actions which are done in the present manner (i.e. do not perform actions in the manner undertakne by people nowadays, which neither purifies the mind nor helps people). (See G1. Pr. p. 114.) 'If action has to be undertaken here, then I shall do so following Your instruction itself. What is the use of specifying that it was done earlier by the ancient ones;' 'The answer is: Because there is a great difficult as regards actions.' How;
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-इसलिये तू भी कर्म ही कर। तेरे लिये चुपचाप बैठ रहना या संन्यास लेना यह दोनों ही कर्तव्य नहीं है। क्योंकि पूर्वजोंने भी कर्मका आचरण किया है इसलिये यदि तू आत्मज्ञानी नहीं है तब तो अन्तःकरणकी शुद्धिके लिये और यदि तत्त्वज्ञानी है तो लोकसंग्रहके लिये जनकादि पूर्वजोंद्वारा सदासे किये हुए (प्रकारसे ही ) कर्म कर नये ढंगसे किये जानेवाले कर्म मत कर।
+\[This last portion of the sentence is translated by some as follows: You should not undertake actions which are done in the present manner (i.e. do not perform actions in the manner undertakne by people nowadays, which neither purifies the mind nor helps people). (See G1. Pr. p. 114.) 'If action has to be undertaken here, then I shall do so following Your instruction itself. What is the use of specifying that it was done earlier by the ancient ones;' 'The answer is: Because there is a great difficult as regards actions.' How;
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-द्वितीयं प्रत्याह **तत्त्वविदिति।**
+ते तावद् एवं संपाद्य कर्म कृतवन्तो न तद् इदानीमप्रामाणिकत्वाद् अनुष्ठेयमित्याशङ्क्याह **पूर्वतरम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मम् अवसियम् सॆय्यवेण्डियदु ऎऩ्ऱु उङ्गळुडैय आक् ञैयिऩ्बडि नाऩ् सॆय्गिऱेऩ्। ऎदऩ् पॊरुट्टु विसे षमाग मुऩ् ऩोर्गळ् पोल् ऎऩ्ऱु कुऱिप्पिडवेण्डुम् ऎऩिल्, कर्म विषयत्तिल् मिगुन्द विषमत्तऩ्मै (विरोदत्तऩ्मै) उळ्ळदाल्। अदु ऎव् वाऱु ऎऩ्ऱु कूऱुगिऱेऩ्।
 
 </details>
 
@@ -62,17 +71,6 @@ You ought not to sit ietly, or even renounce. Therefore, you (undertake actions)
 
   
 कथम्
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आनन्दगिरिः</summary>
-
-कुरु कर्मेति संबन्धः। पूर्वैर् मूढैर् आचरितमित्य् एतावता किम् इति विवेकवता मया तत्-कर्तव्यम्  
-इत्याशङ्क्याह **जनकादिभिर् इति।** ते तावद् एवं संपाद्य कर्म कृतवन्तो न तद् इदानीमप्रामाणिकत्वाद् अनुष्ठेयमित्याशङ्क्याह **पूर्वतरम् इति।**
-
-</details>
-
-</details>
 
 </details>
 

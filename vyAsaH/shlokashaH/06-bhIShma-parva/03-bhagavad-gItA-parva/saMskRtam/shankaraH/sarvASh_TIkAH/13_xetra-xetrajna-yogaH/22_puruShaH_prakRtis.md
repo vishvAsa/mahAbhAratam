@@ -16,13 +16,19 @@ title = "22 पुरुषः प्रकृतिस्थो"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥13.22॥
+॥13.22॥ यह जो कहा कि सुखदुःखोंका भोक्तृत्व ही पुरुषका संसारित्व है; सो वह उसमें किस कारणसे है यह बतलाते हैं --, क्योंकि पुरुष -- जीवात्मा प्रकृतिमें स्थित है अर्थात् कार्य और करणके रूपमें परिणत हुई अविद्यारूपा प्रकृतिमें स्थित है -- प्रकृतिको अपना स्वरूप मानता है; इसलिये वह प्रकृतिसे उत्पन्न हुए सुखदुःख और मोहरूपसे प्रकट गुणोंको मैं सुखी हूँ; दुःखी हूँ; मूढ़ हूँ; पण्डित हूँ इस प्रकार मानता हुआ भोगता है अर्थात् उनका उपभोग करता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.21॥ श्लोकान्तरं प्रश्नोत्तरत्वेनावतारयति -- **यदिति।**
+॥13.21॥ श्लोकान्तरं प्रश्नोत्तरत्वेनावतारयति -- **यदिति।** निमित्तं वक्तुमादौ संसारित्वमस्याविद्यैक्याध्यासादित्याह -- **पुरुष इति।** यस्मात्प्रकृतिमात्मत्वेन गतस्तस्माद्भुङ्क्त इति योजना।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩ् ऎऩिल् पुरुषऩ् (जीवात्मा) पोक्त्ता। पिरक्रुदियिल् इरुक्किऱदु ऎऩ्ऱाल् पुरुषऩ् कारिय, करण (तेहेन्दिरिय) रूबमाग परिणमित्त अवित्यारूबमाऩ पिरक्रुदियिल् इरुन्दु कॊण्डु अदै तऩ् सॊरूबमाग निऩैक्किऱाऩ्। आगैयाल् अऩुबविक्किऩ्ऱाऩ् ऎऩ्बदु पॊरुळ्। प्रक्रुदियिऩाल् उण्डाऩ सुग, तुक्क मोहङ्गळाग वॆळिप्पट्ट कुणङ्गळै वैत्तु नाऩ् सुगि, नाऩ् तुक्कि, नाऩ् मूडऩ्, नाऩ् पण्डिदऩ् ऎऩ्ऱु निऩैक्किऱाऩ्।
 
 </details>
 
@@ -33,21 +39,9 @@ title = "22 पुरुषः प्रकृतिस्थो"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-That very fact is stated here: Gunasangah, contact with the alities; is karanam, the cause; asya, of its, the soul's, the experiencer's; sad-asad-yoni-janmasu, births in good and evil wombs.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-यह जो कहा कि सुखदुःखोंका भोक्तृत्व ही पुरुषका संसारित्व है; सो वह उसमें किस कारणसे है यह बतलाते हैं --, क्योंकि पुरुष -- जीवात्मा प्रकृतिमें स्थित है अर्थात् कार्य और करणके रूपमें परिणत हुई अविद्यारूपा प्रकृतिमें स्थित है -- प्रकृतिको अपना स्वरूप मानता है; इसलिये वह प्रकृतिसे उत्पन्न हुए सुखदुःख और मोहरूपसे प्रकट गुणोंको मैं सुखी हूँ; दुःखी हूँ; मूढ़ हूँ; पण्डित हूँ इस प्रकार मानता हुआ भोगता है अर्थात् उनका उपभोग करता है। यद्यपि जन्मका कारण अविद्या है तो भी भोगे जाते हुए सुखदुःख और मोहरूप गुणोंमें जो आसक्त हो जाना है -- तद्रूप हो जाना है; वह जन्मरूप संसारका प्रधान कारण है।
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
-निमित्तं वक्तुमादौ संसारित्वमस्याविद्यैक्याध्यासादित्याह -- **पुरुष इति।** यस्मात्प्रकृतिमात्मत्वेन गतस्तस्माद्भुङ्क्त इति योजना।
+गुणविषयं भोगमभिनयति -- **सुखीति।**
 
 </details>
 
@@ -61,19 +55,25 @@ That very fact is stated here: Gunasangah, contact with the alities; is karanam,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Self-identification with the alities is the cause of the experience of births in good and evil wombs.
+That very fact is stated here: Gunasangah, contact with the alities; is karanam, the cause; asya, of its, the soul's, the experiencer's; sad-asad-yoni-janmasu, births in good and evil wombs. Self-identification with the alities is the cause of the experience of births in good and evil wombs.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-वह जैसी कामनावाला होता है वैसा ही कर्म करता है इस श्रुतिसे भी यही बात सिद्ध होती है।
+यद्यपि जन्मका कारण अविद्या है तो भी भोगे जाते हुए सुखदुःख और मोहरूप गुणोंमें जो आसक्त हो जाना है -- तद्रूप हो जाना है; वह जन्मरूप संसारका प्रधान कारण है। वह जैसी कामनावाला होता है वैसा ही कर्म करता है इस श्रुतिसे भी यही बात सिद्ध होती है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-गुणविषयं भोगमभिनयति -- **सुखीति।** अविद्याया भोगहेतुत्वात्किं कारणान्वेषणयेत्याशङ्क्याह -- **सत्यमपीति।**
+अविद्याया भोगहेतुत्वात्किं कारणान्वेषणयेत्याशङ्क्याह -- **सत्यमपीति।** सङ्गस्य जन्मादौ संसारे प्रधानहेतुत्वे मानमाह -- **स यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऐऩ्मत्तिऱ्कु (पिऱप्पिऱ्कु)क् कारणम् अवित्यैयाय् इरुन् दालुम् सुगम्, तुक्कम्, मोहम् मुदलिय कुणङ्गळागिय पोक्य वस्तुक्कळै आत्मबावत्तुडऩ् सम्बन्दम् कॊळ्वदे संसारत् तिऱ्कु मुक्किय कारणम् (“स यदागामो पवदि तत्क्रुदुर्बवदि” = ऎप्पॊऴुदु आसै एऱ्पडुगिऱदो अप्पॊऴुदु अदऱ्काग कर्मत्तै सॆय्बवऩागिऱाऩ्) ऎऩ्बदु मुदलिय सुरुदिगळाल् अऱियप्पडुगिऱदु।
 
 </details>
 
@@ -86,12 +86,6 @@ Self-identification with the alities is the cause of the experience of births in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Or the meaning is, 'Self-identification with the alities is the cause or its worldly existence through birth in good and evil wombs,' where the words 'of worldly existence' have to be supplied.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 इसी बातको भगवान् कहते हैं कि गुणोंका सङ्ग ही अर्थात् गुणोंमें जो आसक्ति है वही इस भोक्ता पुरुषके अच्छीबुरी योनियोंमें जन्म लेनेका कारण है। अच्छी और बुरी योनियोंका नाम सदसत् योनि है; उनमें जन्मोंका होना सदसद्योनिजन्म है; इन भोग्यरूप सदसद्योनिजन्मोंका कारण गुणोंका सङ्ग ही है।
@@ -100,7 +94,15 @@ Or the meaning is, 'Self-identification with the alities is the cause or its wor
 
 <details><summary>आनन्दगिरिः</summary>
 
-सङ्गस्य जन्मादौ संसारे प्रधानहेतुत्वे मानमाह -- **स यथेति।** उक्तेऽर्थे द्वितीयार्धमवतार्य व्याचष्टे -- **तदेतदित्यादिना।**
+उक्तेऽर्थे द्वितीयार्धमवतार्य व्याचष्टे -- **तदेतदित्यादिना।** साध्याहारं योजनान्तरमाह -- **अथवेति।** सदसद्योनीर्विविच्य व्याचष्टे -- **सद्योनय इति।** योनिद्वयनिर्देशान्मध्यवर्तिन्यो मनुष्ययोनयोऽपि ध्वनिता इत्याह -- **सामर्थ्यादिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द इदैक् कुऱित्तुक् कूऱुगिऱार्। पोक्तावागिय पुरुषऩुक्कु कुणङ्गळिऩ् मीदुळ्ळ अबिमाऩमे उऩ्ऩदमाऩ पिऱविगळो, कीऴ्दरमाऩ पिऱविगळो ऎडुप्पदऱ्कुक् कारणमागुम्।
+
+उऩ्ऩदमाऩ, अल्लदु कीऴ्त्तरमाऩ पिऱविगळै सदसत् योऩि ऎऩ्गिऱोम्। (सदसत् पिऱविगळ्) इन्द पोगरूबमाऩ सत् असत् पिऱप्पुगळुक्कु कुणङ्गळुडऩ् (सुग, तुक्क, मोह मुदलिय वैगळुडऩ्) पुरुषऩुडैय सम्बन्दमे कारणम्।
 
 </details>
 
@@ -115,7 +117,7 @@ Or the meaning is, 'Self-identification with the alities is the cause or its wor
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The good wombs are he wombs of gods and others; evil wombs are the wombs of gods and others; evil wombs are the wombs of beasts etc. From the force of the context it is to be understood that there is no contradiction in including even human wombs among 'good and evil wombs'. It amounts to saying that ignorance-called 'being seated in Nature'-and the contact with. i.e. the desire for, the alities are the causes of worldly existence.
+Or the meaning is, 'Self-identification with the alities is the cause or its worldly existence through birth in good and evil wombs,' where the words 'of worldly existence' have to be supplied. The good wombs are he wombs of gods and others; evil wombs are the wombs of gods and others; evil wombs are the wombs of beasts etc. From the force of the context it is to be understood that there is no contradiction in including even human wombs among 'good and evil wombs'.
 
 </details>
 
@@ -127,7 +129,15 @@ The good wombs are he wombs of gods and others; evil wombs are the wombs of gods
 
 <details><summary>आनन्दगिरिः</summary>
 
-साध्याहारं योजनान्तरमाह -- **अथवेति।** सदसद्योनीर्विविच्य व्याचष्टे -- **सद्योनय इति।** योनिद्वयनिर्देशान्मध्यवर्तिन्यो मनुष्ययोनयोऽपि ध्वनिता इत्याह -- **सामर्थ्यादिति।**
+सङ्गस्य संसारकारणत्वे नाविद्यायास्तत्कारणत्वमेकस्मादेव हेतोस्तदुपपत्तेरित्याशङ्क्याह -- **एतदिति।** अविद्योपादानं सङ्गो निमित्तमित्युभयोरपि कारणत्वं सिध्यतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अल्लदु नल्ल पिऱविगळ्, तीय पिऱविगळ् ऎडुक्कुम् विषयत् तिल् कुणङ्गळिडत्तिल् उळ्ळ सम्बन्दमाऩदु संसारत्तिऱ्कुक् कारणमागुम्।
+
+नल्ल पिऱविगळ् तेवादि पिऱप्पुगळ्, तीय पिऱविगळ् पसु मुद लिय पिऱप्पुगळ् आगुम्। इन्द पिरगरणत्तिऩ् सामर्त्तियत्ताल् मऩिदप् पिऱप्पुगळिलुम्, तीय, नल्ल पिऱप्पुगळ् इरुक्किऩ्ऱऩ ऎऩ्ऱु ऎडुत्तुक्कॊळ्वदिल् विरोदमिल्लै ऎऩ्ऱु अऱिन्दुगॊळ्ळ वेण्डुम्।
 
 </details>
 
@@ -141,7 +151,7 @@ The good wombs are he wombs of gods and others; evil wombs are the wombs of gods
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And this is said so that they can be avoided.
+It amounts to saying that ignorance-called 'being seated in Nature'-and the contact with. i.e. the desire for, the alities are the causes of worldly existence. And this is said so that they can be avoided.
 
 </details>
 
@@ -151,9 +161,9 @@ And this is said so that they can be avoided.
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-सङ्गस्य संसारकारणत्वे नाविद्यायास्तत्कारणत्वमेकस्मादेव हेतोस्तदुपपत्तेरित्याशङ्क्याह -- **एतदिति।** अविद्योपादानं सङ्गो निमित्तमित्युभयोरपि कारणत्वं सिध्यतीत्यर्थः।
+प्रक्रुदियिल् इरुप्पदु अवित्या। मेलुम् कुणङ्गळिल् उळ्ळ सम्बन्दम् (पऱ्ऱु) आऩदु। काममागुम्। इन्द अवित्यैयुम् काममुम् संसारत्तिऱ्कुक् कारणमागुम्। अवै इरण्डैयुम् नीक् कुवदऱ्कागक् कूऱप्पट्टदु।
 
 </details>
 
@@ -174,13 +184,19 @@ And in the scripture Gita it is a well-known fact that knowledge and dispassion,
 
 <details><summary>हरिकृष्णदासः</summary>
 
-गीताशास्त्रमें इनकी निवृत्तिके साधन संन्यासके सहित ज्ञान और वैराग्य प्रसिद्ध हैं। वह क्षेत्रक्षेत्रज्ञविषयक ज्ञान पहले बतलाया ही गया है।
+गीताशास्त्रमें इनकी निवृत्तिके साधन संन्यासके सहित ज्ञान और वैराग्य प्रसिद्ध हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-द्विविधहेतूक्तेर्विवक्षितं फलमाह -- **तच्चेति।** सासङ्गस्याज्ञानस्य स्वतोऽनिवृत्तेस्तन्निवर्तकं वाच्यमित्याशङ्क्याह -- **अस्येति।**
+द्विविधहेतूक्तेर्विवक्षितं फलमाह -- **तच्चेति।** सासङ्गस्याज्ञानस्य स्वतोऽनिवृत्तेस्तन्निवर्तकं वाच्यमित्याशङ्क्याह -- **अस्येति।** वैराग्ये सति संन्यासस्तत्पूर्वकं च ज्ञानं सासङ्गाज्ञाननिवर्तकमित्यर्थः। उक्ते ज्ञाने मानमाह -- **गीतेति।** अध्यायादौ चोक्तं ज्ञानमुदाहृतमित्याह -- **तच्चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कीदा सास्तिरत्तिल् ञाऩवैराक्कियत्तिऩुडऩ् कूडिय सन्निया समे इवै इरण्डिऩ् (अवित्यै, कामम्) नीक्कत्तिऱ्कु कारणम् ऎऩ्बदु पिरसित्तमागुम्।
 
 </details>
 
@@ -194,13 +210,25 @@ And in the scripture Gita it is a well-known fact that knowledge and dispassion,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That knowledge about the field and the Knower of the field, too, has been presented earlier.
+That knowledge about the field and the Knower of the field, too, has been presented earlier. This has also been said in, '…by realizing which one attains Immortality' (12), etc., through the process of refutation of elements alien (to the Self) and superimposition of alities belonging to others (that are not the Self). \[Verse 12 deals with the refutation of alien elements, and vere 13 with the superimposition of alities belonging to others.\] A direct presentation is again being made of that (knowledge) itself:
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+वह क्षेत्रक्षेत्रज्ञविषयक ज्ञान पहले बतलाया ही गया है। साथ ही ( न सत्तन्नासदुच्यते इत्यादि कथनसे ) अन्यों ( धर्मों ) का निषेध करके और ( सर्वतः पाणिपादम् इत्यादि कथनसे ) अनात्म धर्मोंका अध्यारोप करके ज्ञेयके स्वरूपका भी यज्ज्ञात्वामृतमश्नुते आदि वचनोंसे प्रतिपादन किया गया है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-वैराग्ये सति संन्यासस्तत्पूर्वकं च ज्ञानं सासङ्गाज्ञाननिवर्तकमित्यर्थः। उक्ते ज्ञाने मानमाह -- **गीतेति।**
+तदेव ज्ञानं यज्ज्ञात्वेत्यादिना न सत्तन्नासदित्यन्तेनान्यनिषेधेन सर्वतःपाणिपादमित्यादिना चातद्धर्माध्यासेनोक्तमित्याह -- **यज्ज्ञात्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द क्षेत्तिर क्षेत्तिरक्ञ विषय ञाऩमाऩदु मुऩ्बे उबदेसिक्कप्पट्टदु। मऱ्ऱ तर्मङ्गळै विलक्कियुम् अनात्म तर् मङ्गळै अदऩिडत्तिल् आरोबित्तुम् ऎव्वाऱॆऩिल् ऎङ्गुम् काल्गळुम् कैगळुम् ऎऩ्ऱु, "यत्ञात्तुवा अम्रुदमच्ऩुदे” = ऎदै अऱिन्दु अम्रुदत्तै अडैवाऩ् ऎऩ्ऱु कूऱप्पट्टदु।
 
 </details>
 
@@ -211,21 +239,9 @@ That knowledge about the field and the Knower of the field, too, has been presen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-This has also been said in, '…by realizing which one attains Immortality' (12), etc., through the process of refutation of elements alien (to the Self) and superimposition of alities belonging to others (that are not the Self). \[Verse 12 deals with the refutation of alien elements, and vere 13 with the superimposition of alities belonging to others.\] A direct presentation is again being made of that (knowledge) itself:
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-साथ ही ( न सत्तन्नासदुच्यते इत्यादि कथनसे ) अन्यों ( धर्मों ) का निषेध करके और ( सर्वतः पाणिपादम् इत्यादि कथनसे ) अनात्म धर्मोंका अध्यारोप करके ज्ञेयके स्वरूपका भी यज्ज्ञात्वामृतमश्नुते आदि वचनोंसे प्रतिपादन किया गया है।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-अध्यायादौ चोक्तं ज्ञानमुदाहृतमित्याह -- **तच्चेति।** तदेव ज्ञानं यज्ज्ञात्वेत्यादिना न सत्तन्नासदित्यन्तेनान्यनिषेधेन सर्वतःपाणिपादमित्यादिना चातद्धर्माध्यासेनोक्तमित्याह -- **यज्ज्ञात्वेति।**
+अदैये मऱुबडियुम् कुऱिप्पिट्टु उणर्त्तुगिऱार्-
 
 </details>
 

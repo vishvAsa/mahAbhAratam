@@ -24,7 +24,13 @@ title = "69 या निशा"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.69॥
+॥2.69॥ आत्म-विदः स्थित-प्रज्ञस्य सर्व-कर्म-परित्यागे ऽधिकारस् तद् विपरीतस्याज्ञस्य कर्मणीत्येतस्मिन्नर्थे समनन्तर-श्लोकम् अवतारयति **योऽयमिति।** अविद्यानिवृत्तौ सर्व-कर्म-निवृत्तिश् चेत् तन्-निवृत्तिर् एव कथम् इत्य् आशङ्क्याह **अविद्यायाश् चेति।** स्फुटीकुर्वन् बाह्याभ्यन्तर-करणानां पराक् प्रत्यक् प्रवृत्तिवत्तथा-विधे दर्शने च मिथो विरुध्येते पराग्-दर्शनस्यानाद्यात्मावरणाविद्या-कार्यत्वाद् आत्म-दर्शनस्य च तन्-निवर्तकत्वात्ततश्चात्मदर्शनार्थमिन्द्रियाण्यर्थेभ्यो निगृह्णीयाद् इत्याहेति योजना। सर्व-प्राणिनां निशा पदार्थाविवेक-करीत्य्-अत्र हेतुम् आह **तमः-स्वभावत्वाद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तामस स्वबावत्तिऩाल् ऎल्ला पदार्त्तङ्गळैयुम् विवेग मऱ्ऱवैगळाय् सॆय्युम् रात्तिरि (इरवु) ऎऩप्पडुम् निषा ऎल्ला पूदङ्गळुक्कुम् (निषा ऎऩ्ऱ) इरवागुम्।
 
 </details>
 
@@ -54,7 +60,13 @@ As that which verily appears as day to the nocturnal creatures is night for othe
 
 <details><summary>आनन्दगिरिः</summary>
 
-आत्म-विदः स्थित-प्रज्ञस्य सर्व-कर्म-परित्यागे ऽधिकारस् तद् विपरीतस्याज्ञस्य कर्मणीत्येतस्मिन्नर्थे समनन्तर-श्लोकम् अवतारयति **योऽयमिति।** अविद्यानिवृत्तौ सर्व-कर्म-निवृत्तिश् चेत् तन्-निवृत्तिर् एव कथम् इत्य् आशङ्क्याह **अविद्यायाश् चेति।** स्फुटीकुर्वन् बाह्याभ्यन्तर-करणानां पराक् प्रत्यक् प्रवृत्तिवत्तथा-विधे दर्शने च मिथो विरुध्येते पराग्-दर्शनस्यानाद्यात्मावरणाविद्या-कार्यत्वाद् आत्म-दर्शनस्य च तन्-निवर्तकत्वात्ततश्चात्मदर्शनार्थमिन्द्रियाण्यर्थेभ्यो निगृह्णीयाद् इत्याहेति योजना। सर्व-प्राणिनां निशा पदार्थाविवेक-करीत्य्-अत्र हेतुम् आह **तमः-स्वभावत्वाद् इति।** सर्व-प्राणि-साधारणीं प्रसिद्धां निशां दर्शयित्वा तामेव प्रकृतानुगुणत्वेन प्रश्न-पूर्वकं विशदयति **किं तद् इत्य्-आदिना।** स्थित-प्रज्ञ-विषयस्य परमार्थ-तत्त्वस्य प्रकाशैक-स्वभावस्य कथम् अज्ञानं प्रति निशात्वमित्याशङ्क्याह **यथेति।**
+सर्व-प्राणि-साधारणीं प्रसिद्धां निशां दर्शयित्वा तामेव प्रकृतानुगुणत्वेन प्रश्न-पूर्वकं विशदयति **किं तद् इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदु ऎदु ऎऩिल् स्तिदप्रक्ञऩुडैय विषयमाऩ परमार्त्त तत्तुवमागुम्। ऎव्वाऱु इरविल् सञ्जरिक्कुम् (आन्दै मुदलिय वैगळुक्कु) पगले इरवागुमो अव्वाऱे इरविल् सञ्जरिप्पवैगळुक्कु ऒप्पाऩवर्गळ् ऎल्ला अक्ञाऩ पुरुषर्गळुम्। अवर्ग ळुक्कु परमार्त्त तत्तुव विषयत्तै पुत्तियाऩदु अऱिया तदिऩाले ऎल्ला पिराणिगळुम् अक्ञाऩम् एऱ्पडुवदिऩाल् अन्द परमार्त्त तत्तुवमाऩदु अवर्गळुक्कु इरवु पोल् इरुक्किऱदु।
 
 </details>
 
@@ -72,6 +84,24 @@ Samyami, the self-restrained man, whose organs are under control, i.e. the yogi 
 
 </details>
 
+<details><summary>हरिकृष्णदासः</summary>
+
+जैसे उल्लू आदि रजनीचरोंके लिये दूसरोंका दिन भी रात होती है वैसे ही निशाचरस्थानीय जो सम्पूर्ण अज्ञानी मनुष्य हैं जिनमें परमार्थतत्त्वविषयक बुद्धि नहीं है उन सब भूतोंके लिये अज्ञात होनेके कारण यह परमार्थतत्त्व रात्रिकी भाँति रात्रि है। उस परमार्थतत्त्वरूप रात्रिमें अज्ञाननिद्रासे जगा हुआ संयमी अर्थात् जितेन्द्रिय योगी जागता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+स्थित-प्रज्ञ-विषयस्य परमार्थ-तत्त्वस्य प्रकाशैक-स्वभावस्य कथम् अज्ञानं प्रति निशात्वमित्याशङ्क्याह **यथेति।** तत्र हेतुम् आह **अगोचरत्वाद् इति।** अतद्-बुद्धीनां परमार्थ-तत्त्वातिरिक्ते द्वैत-प्रपञ्चे प्रवृत्त-बुद्धीनामप्रतिपन्नत्वात् परमार्थ-तत्त्वं निशेवाविदुषामित्यर्थः। तस्याम् इत्यादि व्याचष्टे **तस्याम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द परमार्त्त तत्तुवरूबमाऩ इरवागिय अक्ञाऩ नित्ति रैयिलिरुन्दु विऴिप्पडैन्दवऩ् (सम्यमि) अदावदु जिदेन्दिरियऩ् (इन्दिरियङ्गळै जॆयित्तवऩ्) योगि ऎऩप्पडुवाऩ् ऎऩ्बदु पॊरुळ्।
+
+</details>
+
 </details>
 
   
@@ -83,19 +113,25 @@ Samyami, the self-restrained man, whose organs are under control, i.e. the yogi 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-That night of ignorance, characterized by the distinctions of subjects and objects, yasyam in which; bhutani, the creatures, who are really asleep; are said to be jagrati, keeping awake, in which night they are like dreamers in sleep; sa nisa, it is night; pasyatah, to the seeing; muneh, sage, who perceives the Reality that is the supreme Goal, because that (night) is ignorance by nature. Therefore, rites and duties are enjoined only during the state of ignorance, not in the state of enlightenment.
+That night of ignorance, characterized by the distinctions of subjects and objects, yasyam in which; bhutani, the creatures, who are really asleep; are said to be jagrati, keeping awake, in which night they are like dreamers in sleep; sa nisa, it is night; pasyatah, to the seeing; muneh, sage, who perceives the Reality that is the supreme Goal, because that (night) is ignorance by nature.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जैसे उल्लू आदि रजनीचरोंके लिये दूसरोंका दिन भी रात होती है वैसे ही निशाचरस्थानीय जो सम्पूर्ण अज्ञानी मनुष्य हैं जिनमें परमार्थतत्त्वविषयक बुद्धि नहीं है उन सब भूतोंके लिये अज्ञात होनेके कारण यह परमार्थतत्त्व रात्रिकी भाँति रात्रि है। उस परमार्थतत्त्वरूप रात्रिमें अज्ञाननिद्रासे जगा हुआ संयमी अर्थात् जितेन्द्रिय योगी जागता है। ग्राह्यग्राहकभेदरूप जिस अविद्यारात्रिमें सोते हुए भी सब प्राणी जागते हैं ऐसे कहा जाता है अर्थात् जिस रात्रिमें सब प्राणी सोते हुए स्वप्न देखनेवालोंके सदृश जागते हैं।
+ग्राह्यग्राहकभेदरूप जिस अविद्यारात्रिमें सोते हुए भी सब प्राणी जागते हैं ऐसे कहा जाता है अर्थात् जिस रात्रिमें सब प्राणी सोते हुए स्वप्न देखनेवालोंके सदृश जागते हैं। वह ( सारा दृश्य ) अविद्यारूप होनेके कारण परमार्थतत्त्वको जाननेवाले मुनिके लिये रात्रि है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्र हेतुम् आह **अगोचरत्वाद् इति।** अतद्-बुद्धीनां परमार्थ-तत्त्वातिरिक्ते द्वैत-प्रपञ्चे प्रवृत्त-बुद्धीनामप्रतिपन्नत्वात् परमार्थ-तत्त्वं निशेवाविदुषामित्यर्थः। तस्याम् इत्यादि व्याचष्टे **तस्याम् इति।** निशावदुक्तायामवस्थायाम् इति यावत् योगीति ज्ञानी कथ्यते। द्वितीयार्धं विभजते **यस्याम् इति।** प्रसुप्तानां जागरणं विरुद्धमित्याशङ्क्याह **प्रसुप्ता** **इवेति।** परमार्थ-तत्त्वम् अनुभवतो निवृत्ताविद्यस्य संन्यासिनो द्वैतावस्था निशेत्यत्र हेतुम् आह **अविद्या-रूपत्वाद् इति।** परमार्थावस्था निशेत्यविदुषां विदुषां तु द्वैतावस्था तथेति स्थिते फलितम् आह **अत इति।**
+निशावदुक्तायामवस्थायाम् इति यावत् योगीति ज्ञानी कथ्यते। द्वितीयार्धं विभजते **यस्याम् इति।** प्रसुप्तानां जागरणं विरुद्धमित्याशङ्क्याह **प्रसुप्ता** **इवेति।** परमार्थ-तत्त्वम् अनुभवतो निवृत्ताविद्यस्य संन्यासिनो द्वैतावस्था निशेत्यत्र हेतुम् आह **अविद्या-रूपत्वाद् इति।** परमार्थावस्था निशेत्यविदुषां विदुषां तु द्वैतावस्था तथेति स्थिते फलितम् आह **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द ग्राह्यग्राहकभेदलक्षणायाम् (क्राह्य किराहगबेद लक्षणा याम्) उणर्वदुम्, उणरप्पडुवदुमाऩ पेदमागिय अवित्तिया ऎऩ्ऱइरविल् उऱङ्गुगिऩ्ऱबिराणिगळ् विऴित्तिरुक्किऩ्ऱऩर् ऎऩ्ऱु कूऱप्पडुगिऱदु। ऎन्द इरविल् तूङ्गिऩवैबोल् सॊप्ऩम् काण्गिऩ्ऱऩवो अवै अक्ञाऩमादलाल्, परमार्त्त तत्तु वत्तै अऱिन्द ञाऩिक्कु अदु इरवागुम्।
 
 </details>
 
@@ -109,13 +145,19 @@ That night of ignorance, characterized by the distinctions of subjects and objec
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For, when Knowledge dawns, ignorance becomes eradicated like the darkness of night after sun-rise. \[It may be argued that even after illumination the phenomenal world, though it is known to be false, will continue to be perceived because of the persistence of past impressions; therefore there is scope for the validity of the scriptural injunctions even in the case of an illumined soul. The answer is that there will be no scope for the injunctions, because the man of realization will then have no ardent leaning towards this differentiated phenomenal world which makes an injunction relevant.\] Before the rise of Knowledge, ignorance, accepted as a valid means of knowledge and presenting itself in the different forms of actions, means and results, becomes the cause of all rites and duties. It cannot reasonably become the source of rites and duties (after Realization) when it is understood as an invalid means of knowledge.
+Therefore, rites and duties are enjoined only during the state of ignorance, not in the state of enlightenment. For, when Knowledge dawns, ignorance becomes eradicated like the darkness of night after sun-rise.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-वह ( सारा दृश्य ) अविद्यारूप होनेके कारण परमार्थतत्त्वको जाननेवाले मुनिके लिये रात्रि है।
+सुतरां ( यह सिद्ध हुआ कि ) अविद्याअवस्थामें ही ( मनुष्यके लिये ) कर्मोंका विधान किया जाता है विद्यावस्थामें नहीं क्योंकि जैसे सूर्यके उदय होनेपर रात्रिसम्बन्धी अन्धकार दूर हो जाता है उसी प्रकार ज्ञान उदय होनेपर अज्ञान नष्ट हो जाता है।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् कर्मङ्गळ् अवित्तिया अवस्तैयिल्दाऩ् विदिक्कप्पडुगिऩ्ऱऩ। वित्तिया अवस्तैयिल् (ञाऩ कालत्तिल्) अल्ल। सूरियऩ् उदित्तबॊऴुदु इरविऩ् इरुळाऩदु ऎव्वाऱु नीङ्गु किऱदो अव्वाऱु ञाऩम् उण्डाऩ उडऩ् अक्ञाऩम् मुऴुवदुम् नासमागिऱदु।
 
 </details>
 
@@ -131,19 +173,26 @@ For, when Knowledge dawns, ignorance becomes eradicated like the darkness of nig
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For an agent becomes engaged in actions when he has the idea, 'Actions have been enjoined as a duty for me by the Vedas, which are a valid means of knowledge'; but not when he understands that 'all this is mere ignorance, like the night'.
+\[It may be argued that even after illumination the phenomenal world, though it is known to be false, will continue to be perceived because of the persistence of past impressions; therefore there is scope for the validity of the scriptural injunctions even in the case of an illumined soul. The answer is that there will be no scope for the injunctions, because the man of realization will then have no ardent leaning towards this differentiated phenomenal world which makes an injunction relevant.\] Before the rise of Knowledge, ignorance, accepted as a valid means of knowledge and presenting itself in the different forms of actions, means and results, becomes the cause of all rites and duties. It cannot reasonably become the source of rites and duties (after Realization) when it is understood as an invalid means of knowledge. For an agent becomes engaged in actions when he has the idea, 'Actions have been enjoined as a duty for me by the Vedas, which are a valid means of knowledge'; but not when he understands that 'all this is mere ignorance, like the night'.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-सुतरां ( यह सिद्ध हुआ कि ) अविद्याअवस्थामें ही ( मनुष्यके लिये ) कर्मोंका विधान किया जाता है विद्यावस्थामें नहीं क्योंकि जैसे सूर्यके उदय होनेपर रात्रिसम्बन्धी अन्धकार दूर हो जाता है उसी प्रकार ज्ञान उदय होनेपर अज्ञान नष्ट हो जाता है। ज्ञानोत्पत्तिसे पहलेपहले प्रमाणबुद्धिसे ग्रहण की हुई अविद्या ही क्रिया कारक और फल आदिके भेदोंमें परिणत होकर सब कर्म करवानेका हेतु बन सकती है अप्रमाणबुद्धिसे ग्रहण की हुई ( अविद्या ) कर्म करवानेका कारण नहीं बन सकती।
+ज्ञानोत्पत्तिसे पहलेपहले प्रमाणबुद्धिसे ग्रहण की हुई अविद्या ही क्रिया कारक और फल आदिके भेदोंमें परिणत होकर सब कर्म करवानेका हेतु बन सकती है अप्रमाणबुद्धिसे ग्रहण की हुई ( अविद्या ) कर्म करवानेका कारण नहीं बन सकती।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अविद्यावस्थायाम् एव क्रिया-कारक-फल-भेद-प्रतिभानादित्यर्थः।
+अविद्यावस्थायाम् एव क्रिया-कारक-फल-भेद-प्रतिभानादित्यर्थः। विद्योदये ऽपि तत्-प्रतिभानाविशेषात् पूर्वम् इव कर्माणि विधीयेरन्नित्याशङ्क्याह **विद्यायाम् इति।** अविद्यानिवृत्तौ बाधितानुवृत्त्या विभाग-भाने ऽपि नास्ति कर्म-विधिर्-विभागाभिनिवेशाभावादित्यर्थः। अविद्यावस्थायाम् एव कर्मणीत्युक्तं व्यक्तीकरोति **प्राग् इति।** विद्योदयात् पूर्वं बाधकाभावादबाधिता विद्या क्रियादि-भेदम् आपाद्य प्रमाण-रूपया बुद्ध्या ग्राह्यतां प्राप्य कर्म-हेतुर् भवति क्रियादि-भेदाभिमानस्य तद्धेतुत्वादित्यर्थः। न विद्यावस्थायामित्य् उक्तं प्रपञ्चयति **नाप्रमाणेति।** उत्पन्नायां च विद्यायामविद्याया निवृत्तत्वात् क्रियादि-भेद-भानम् अप्रमाणम् इति बुद्धिर् उत्पद्यते तथा गृह्यमाणा यथोक्त-विभाग-भागिन्य् अप्य् अविद्या न कर्म-हेतुत्वं प्रतिपद्यते बाधितत्वेन  
+अभासतया तद्धेतुत्वायोगादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩ उऱ्पत्तिक्कु मुऩ् पिरमाण पुत्तियिऩाल् किरहिक्कप्पट्ट अक्ञाऩमाऩदु सॆय्गै, सॆय्बवऩ्, पलम् मुदलिय पेदरूबत्तै अडैन्दु ऎल्लाक् कर्मङ्गळुक्कुम् कारणत् तऩ्मैयै अडैगिऩ्ऱदु। प्रमाणमल्ल ऎऩ्ऱ पुत्तियिऩाल् किरहिक्कप्पट्ट (अऱिविऱ्कु) कर्माविऩ् कारणमागुम् तऩ्मै किडैयादु।
 
 </details>
 
@@ -155,12 +204,6 @@ For an agent becomes engaged in actions when he has the idea, 'Actions have been
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Again, the man to whom has come the Knowledge that all these differences in their totality are mere ignorance like the night, to that man who has realized the Self, there is eligibility only for renouncing all actions, not for engaging in actions. In accordance with this the Lord will show in the verse, 'Those who have their intellect absorbed in That, whose Self is That' (5.17) etc., that he has competence only for steadfastness in Knowledge.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 क्योंकि प्रमाणस्वरूप वेदने मेरे लिये अमुक कर्तव्यकर्मोंका विधान किया है ऐसा मानकर ही कर्ता कर्ममें प्रवृत्त होता है यह सब रात्रिकी भाँति अविद्यामात्र है इस तरह समझकर नहीं होता।
@@ -169,9 +212,14 @@ Again, the man to whom has come the Knowledge that all these differences in thei
 
 <details><summary>आनन्दगिरिः</summary>
 
-विद्योदये ऽपि तत्-प्रतिभानाविशेषात् पूर्वम् इव कर्माणि विधीयेरन्नित्याशङ्क्याह **विद्यायाम् इति।** अविद्यानिवृत्तौ बाधितानुवृत्त्या विभाग-भाने ऽपि नास्ति कर्म-विधिर्-विभागाभिनिवेशाभावादित्यर्थः। अविद्यावस्थायाम् एव कर्मणीत्युक्तं व्यक्तीकरोति **प्राग् इति।** विद्योदयात् पूर्वं बाधकाभावादबाधिता विद्या क्रियादि-भेदम् आपाद्य प्रमाण-रूपया बुद्ध्या ग्राह्यतां प्राप्य कर्म-हेतुर् भवति क्रियादि-भेदाभिमानस्य तद्धेतुत्वादित्यर्थः। न विद्यावस्थायामित्य् उक्तं प्रपञ्चयति **नाप्रमाणेति।** उत्पन्नायां च विद्यायामविद्याया निवृत्तत्वात् क्रियादि-भेद-भानम् अप्रमाणम् इति बुद्धिर् उत्पद्यते तथा गृह्यमाणा यथोक्त-विभाग-भागिन्य् अप्य् अविद्या न कर्म-हेतुत्वं प्रतिपद्यते बाधितत्वेन  
-अभासतया तद्धेतुत्वायोगादित्यर्थः। विद्या-विद्या-विभागेनोक्तमेव विशेषं विवृणोति **प्रमाण-भूतेनेति।** यथोक्तेन वेदेन कामनाजीवनादि-मतो मम कर्म विहितं तेन मया तत्-कर्तव्यम् इति मन्वानः सन् कर्मण्य् अज्ञो ऽधिक्रियते  
+विद्या-विद्या-विभागेनोक्तमेव विशेषं विवृणोति **प्रमाण-भूतेनेति।** यथोक्तेन वेदेन कामनाजीवनादि-मतो मम कर्म विहितं तेन मया तत्-कर्तव्यम् इति मन्वानः सन् कर्मण्य् अज्ञो ऽधिक्रियते  
 तं प्रति साधन-विशेष-वादिनो वेदस्य प्रवर्तकत्वादित्यर्थः। सर्वमेवेदम् अविद्या-मात्रं द्वैतं निषेवेतेति मन्वानस् तु न प्रवर्तते कर्मणीति व्यावर्त्यमाह **नाविद्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरमाणमाग उळ्ळ वेदत्तिल् ऎऩक्कु विदिक्कप्पट्टदु कर्ममाऩदु ऎऩ्ऩाल् सॆय्यप्पडवेण्डुम् ऎऩ्ऱु ऎण्णियल्लवो कर्त्तावाऩवऩ् कर्मत्तिल् पिरविर्त्तिक्किऩ्ऱाऩ्। आऩाल् इवै ऎल्लाम् अवित्यैदाऩ्। इरवैप् पोल ऎऩ्ऱु निऩैत्तवऩुक्कु कर्मा ऎप्पडि वरुम्?
 
 </details>
 
@@ -185,7 +233,7 @@ Again, the man to whom has come the Knowledge that all these differences in thei
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: May it not be argued that, there will be no reason for being engaged even in that (steadfastness in Knowledge) if there be no valid means of knowledge \[Vedic injunctions.\] to impel one to that. \[Because, without an injunction nobody would engage in a duty, much less in steadfastness to Knowledge.\] Answer: No, since 'knowledge of the Self' relates to one's own Self.
+Again, the man to whom has come the Knowledge that all these differences in their totality are mere ignorance like the night, to that man who has realized the Self, there is eligibility only for renouncing all actions, not for engaging in actions. In accordance with this the Lord will show in the verse, 'Those who have their intellect absorbed in That, whose Self is That' (5.17) etc., that he has competence only for steadfastness in Knowledge.
 
 </details>
 
@@ -202,6 +250,12 @@ Objection: May it not be argued that, there will be no reason for being engaged 
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎऩवे ऎवऩुक्कु इन्द ऎल्ला पेद कूट्टङ्गळुम् इरवु पोल् (अक्ञाऩमे) अवित्या मात्तिरमाय् तोऩ्ऱुगिऱञाऩम् उण्डागिऱदो (अवऩुक्कु) अन्द आत्म ञाऩिक्कु ऎल्ला कर्मङ्गळैयुम् तियागम् (सन्नियासम्) सॆय्वदिलेये अदिगारमे अऩ्ऱि पिरविर्त्तियिलिल्लै।
+
+</details>
+
 </details>
 
   
@@ -213,19 +267,29 @@ Objection: May it not be argued that, there will be no reason for being engaged 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Indeed, by the very fact that It is the Self, and since the validity of all the means of knowledge culminates in It, \[The validity of all the means of knowledge holds good only so long as the knowledge of the Self has not arisen.\] therefore the Self does not depend on an injunction to impel It towards Itself. \[Does the injunction relate to the knowledge of the Self. or to the Self Itself; The first alternative is untenable because a valid means of knowledge reveals its objects even without an injunction. The second alternative also is untenable because the Self is self-revealing, whereas an injunction is possible in the case of something yet to be achieved. And one's own Self is not an object of that kind.\] Surely, after the realization of the true nature of the Self, there is no scope again for any means to, or end of, knowledge. The last valid means of (Self-) knowledge eradicates the possibility of the Self's becoming a perceiver.
+Objection: May it not be argued that, there will be no reason for being engaged even in that (steadfastness in Knowledge) if there be no valid means of knowledge \[Vedic injunctions.\] to impel one to that. \[Because, without an injunction nobody would engage in a duty, much less in steadfastness to Knowledge.\] Answer: No, since 'knowledge of the Self' relates to one's own Self. Indeed, by the very fact that It is the Self, and since the validity of all the means of knowledge culminates in It, \[The validity of all the means of knowledge holds good only so long as the knowledge of the Self has not arisen.\] therefore the Self does not depend on an injunction to impel It towards Itself.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इस प्रकार तद्बुद्धयस्तदात्मानः इत्यादि श्लोकोंसे उस ज्ञानीका अधिकार ज्ञाननिष्ठामें ही दिखलायेंगे। पू₀ उस ज्ञाननिष्ठामें भी ( तत्त्ववेत्ताको ) प्रवृत्त करनेवाले प्रमाणका ( विधिवाक्यका ) अभाव है इसलिये उसमें भी उसकी प्रवृत्ति नहीं हो सकती।
+इस प्रकार तद्बुद्धयस्तदात्मानः इत्यादि श्लोकोंसे उस ज्ञानीका अधिकार ज्ञाननिष्ठामें ही दिखलायेंगे। पू₀ उस ज्ञाननिष्ठामें भी ( तत्त्ववेत्ताको ) प्रवृत्त करनेवाले प्रमाणका ( विधिवाक्यका ) अभाव है इसलिये उसमें भी उसकी प्रवृत्ति नहीं हो सकती। उ₀ यह कहना ठीक नहीं क्योंकि आत्मज्ञान अपने स्वरूपको विषय करनेवाला है अतः अपने स्वरूपज्ञानके विषयमें प्रवृत्त करनेवाले प्रमाणकी अपेक्षा नहीं होती।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 तस्यात्मज्ञस्य फल-भूतसंन्यासाधिकारे वाक्य-शेषं प्रमाणयति **तथाचेति।** प्रवर्तकं प्रमाणं विधिस् तद् अभावे कर्मस्विव विदुषो ज्ञान-निष्ठायाम् अपि प्रवृत्तेर् अनुपपत्तेराश्रयणीयो ज्ञानवतो ऽपि विधिर् इति शङ्कते **तत्रापीति।** किमात्मज्ञानं विधिम् अपेक्षते किं वात्मा। नाद्यः। तस्य स्वरूप-विषयस्य यथा प्रमाण-प्रमेयमुत्पत्तेर् विध्य्-अनपेक्षत्वाद् इत्य् आह  **न स्वात्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेगाण्बिक्कप् पोगिऱार् -
+
+अदिले (पिरह्मत्तिले) पुत्तियै उडैयवराय् ऎऩ्ऱ मुदलिय सुलोगङ्गळाल् अवऩुक्कु ञाऩ निष्ट्टैयिल् ताऩ् अदिगारम् ऎऩ्बदैक् काट्टुगिऱार्।
+
+अन्द ञाऩ निष्ट्टैयिल् (तत्तुव वेत्ताविऱ्कु) पिरविर्त्ति इल्लादबोदु अन्द ञाऩ निष्ट्टैयिलुम् पिरविर्त्ति मेऱ्कॊळ्ळ मुडियादु ऎऩ्ऱाल्
 
 </details>
 
@@ -239,19 +303,19 @@ Indeed, by the very fact that It is the Self, and since the validity of all the 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And even as it eradicates, it loses its own authoritativeness, in the same way as the means of knowledge which is valid in dream becomes unauthoritative during the waking state.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-उ₀ यह कहना ठीक नहीं क्योंकि आत्मज्ञान अपने स्वरूपको विषय करनेवाला है अतः अपने स्वरूपज्ञानके विषयमें प्रवृत्त करनेवाले प्रमाणकी अपेक्षा नहीं होती।
+\[Does the injunction relate to the knowledge of the Self. or to the Self Itself; The first alternative is untenable because a valid means of knowledge reveals its objects even without an injunction. The second alternative also is untenable because the Self is self-revealing, whereas an injunction is possible in the case of something yet to be achieved. And one's own Self is not an object of that kind.\] Surely, after the realization of the true nature of the Self, there is no scope again for any means to, or end of, knowledge. The last valid means of (Self-) knowledge eradicates the possibility of the Self's becoming a perceiver.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 न द्वितीय इत्य् आह **नहीति।** प्रवर्तक-प्रमाण-शब्दितस्य विधेः साध्य-विषयत्वाद् आत्मनश् चासाध्यत्वाद् इति हेतुम् आह **आत्मत्वाद् एवेति।** आत्मतज्-ज्ञानयोर् विध्य्-अनपेक्षत्वे ऽपि ज्ञानिनो मानम् एव व्यवहारं प्रति नियमार्थं विध्य्-अपेक्षा स्याद् इत्याशङ्क्याह **तद् अन्तत्वाच् चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु अल्ल, एऩॆऩिल् आत्मञाऩमाऩदु तऩ् विषयमाग स्वात्म (सॊन्द) विषयमाय् इरुप्पदाल्। तऩ्ऩुडैय स्वस्वरूब विषयत्तिल् पिरविर्त्ति सॆय्वदऱ्कु पिरमाणत्तिऩ् अबेक्षै वेण्डियदिल्लै अल्लवा। (विदिक्कप्पडुवदिल्लै). अन्द आत्मञाऩम् ताऩे आत्मावाग इरुप्पदाल् स्वदस्सित् तमाय् इरुक्किऱदु। मेलुम् अदिल् ऎल्ला पिरमाणङ्गळुडैय पिरमाणत्तुत्वत्तिऱ्कु मुडिवाऩदु एऱ्पडुगिऱदु। आत्मञाऩम् एऱ् पडुंवरै पिरमाणङ्गळुक्कु पिरमाणत्तुवम् इरुक्किऱदु। आगैयाल् आत्म स्वरूबत्तै साक्षात्करित्तबॊऴुदु मीण्डुम् पिरमाण, पिरमेय वियवहारमाऩदु एऱ्पडवे मुडियादु।
 
 </details>
 
@@ -265,19 +329,25 @@ And even as it eradicates, it loses its own authoritativeness, in the same way a
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In the world, too, after the preception of an abject, the valid means of that perception is not seen to be a cause impelling the knower (to any action with regard to that object).
+And even as it eradicates, it loses its own authoritativeness, in the same way as the means of knowledge which is valid in dream becomes unauthoritative during the waking state.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-वह आत्मज्ञान स्वयं आत्मा होनेके कारण स्वतःसिद्ध है और उसीमें सब प्रमाणोंके प्रमाणत्वका अन्त है अर्थात् आत्मज्ञान होनेतक ही प्रमाणोंका प्रमाणत्व है अतः आत्मस्वरूपका साक्षात् होनेके बाद प्रमाण और प्रमेयका व्यवहार नहीं बन सकता। ( आत्मज्ञानरूप ) अन्तिम प्रमाण आत्माके प्रमातापनको भी निवृत्त कर देता है।
+वह आत्मज्ञान स्वयं आत्मा होनेके कारण स्वतःसिद्ध है और उसीमें सब प्रमाणोंके प्रमाणत्वका अन्त है अर्थात् आत्मज्ञान होनेतक ही प्रमाणोंका प्रमाणत्व है अतः आत्मस्वरूपका साक्षात् होनेके बाद प्रमाण और प्रमेयका व्यवहार नहीं बन सकता।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-सर्वेषां प्रमाणानां प्रामाण्यस्यात्म-ज्ञानोदयावसानत्वात्तस्मिन्नुत्पन्ने व्यवहारस्य निरवकाशत्वान्न तत्-प्रति नियमाय ज्ञानिनो विधिर् इत्यर्थः। उक्तम् एव व्यक्तीकरोति **नहीति।**
+सर्वेषां प्रमाणानां प्रामाण्यस्यात्म-ज्ञानोदयावसानत्वात्तस्मिन्नुत्पन्ने व्यवहारस्य निरवकाशत्वान्न तत्-प्रति नियमाय ज्ञानिनो विधिर् इत्यर्थः। उक्तम् एव व्यक्तीकरोति **नहीति।** धर्माधिगमवद् आत्माधिगमे ऽपि किम् इति यथोक्तो व्यवहारो न भवतीत्याशङ्क्याह **प्रमातृत्वंहीति।** तन्-निवृत्तौ कथम् अद्वैत-ज्ञानस्य प्रामाण्यमित्याशङ्क्याह **निवर्तयद् एवेति।** निवर्तयद् अद्वैत-ज्ञानं स्वयं निवृत्तेर् न प्रमाणमित्य् अत्र दृष्टान्तम् आह **स्वप्नेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(आत्मञाऩरूब) अन्दिमप् पिरमाणमाऩ ञाऩम् आत्मा विऱ्कु पिरमादावाग इरुक्कुम् तऩ्मैयैये नीक्कुगिऱदु। (आत्म ञाऩ रूब अन्दिमप् पिरमाणमाऩदु) (पिरमादा तऩ्मैयै) नीक्कि ञाऩम् (पिरबोदम्) एऱ्पट्टवुडऩ् स्वप्ऩगाल प्रमाणम् पोल अप्रमाणमागिऱदु।
 
 </details>
 
@@ -291,20 +361,28 @@ In the world, too, after the preception of an abject, the valid means of that pe
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence, it is established that, for an knower of the Self, there remains no eligibility for rites and duties. The attainment of Liberation is only for the sannyasin \[Liberation is attained only by one who, after aciring an intellectual knowledge of the Self in a general way, is endowed with discrimination and detachment, has arisen above all desires, has become a monk in the primary sense, and has directly realized the Self by going through the process of sravana (understanding of Upanisadic texts about the Self), etc.\], the man of enlightenment, who has renounced all desires and is a man of steady wisdom; but not for him who has not renounced and is desirious of the objects (of the senses).
+In the world, too, after the preception of an abject, the valid means of that perception is not seen to be a cause impelling the knower (to any action with regard to that object). Hence, it is established that, for an knower of the Self, there remains no eligibility for rites and duties.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उसको निवृत्त करता हुआ वह स्वयं भी जागनेके बाद स्वप्नकालके प्रमाणकी भाँति अप्रमाणी हो जाता है अर्थात् लुप्त हो जाता है। क्योंकि व्यवहारमें भी वस्तु प्राप्त होनेके बाद कोई प्रमाण ( उस वस्तुकी प्राप्तिके लिये ) प्रवृत्तिका हेतु होता नहीं देखा जाता। इसलिये यह सिद्ध हुआ कि आत्मज्ञानीका कर्मोंमें अधिकार नहीं है।
+( आत्मज्ञानरूप ) अन्तिम प्रमाण आत्माके प्रमातापनको भी निवृत्त कर देता है। उसको निवृत्त करता हुआ वह स्वयं भी जागनेके बाद स्वप्नकालके प्रमाणकी भाँति अप्रमाणी हो जाता है अर्थात् लुप्त हो जाता है। क्योंकि व्यवहारमें भी वस्तु प्राप्त होनेके बाद कोई प्रमाण ( उस वस्तुकी प्राप्तिके लिये ) प्रवृत्तिका हेतु होता नहीं देखा जाता। इसलिये यह सिद्ध हुआ कि आत्मज्ञानीका कर्मोंमें अधिकार नहीं है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-धर्माधिगमवद् आत्माधिगमे ऽपि किम् इति यथोक्तो व्यवहारो न भवतीत्याशङ्क्याह **प्रमातृत्वंहीति।** तन्-निवृत्तौ कथम् अद्वैत-ज्ञानस्य प्रामाण्यमित्याशङ्क्याह **निवर्तयद् एवेति।** निवर्तयद् अद्वैत-ज्ञानं स्वयं निवृत्तेर् न प्रमाणमित्य् अत्र दृष्टान्तम् आह **स्वप्नेति।** आत्म-ज्ञानस्य विध्य्-अनपेक्षत्वे हेत्वन्तरम् आह **लोके चेति।** व्यवहार-भूमौ हि प्रमाणस्य वस्तु-निश् चय-फल-पर्यन्तत्वे सति प्रवर्तक-विधि-सापेक्षत्वानुपलम्भादद्वैत-ज्ञानम् अपि प्रमाणवान्न विधिम् अपेक्षते रज्ज्वादि-ज्ञानवद् इत्यर्थः। आत्म-ज्ञान-वतस् तन्-निष्ठा-विधिम् अन्तरेण ज्ञानमाहात्म्येनैव सिद्धत्वात् तस्य कर्म-संन्यासे ऽधिकारो न कर्मणीत्युपसंहरति **तस्माद् इति।  
+आत्म-ज्ञानस्य विध्य्-अनपेक्षत्वे हेत्वन्तरम् आह **लोके चेति।** व्यवहार-भूमौ हि प्रमाणस्य वस्तु-निश् चय-फल-पर्यन्तत्वे सति प्रवर्तक-विधि-सापेक्षत्वानुपलम्भादद्वैत-ज्ञानम् अपि प्रमाणवान्न विधिम् अपेक्षते रज्ज्वादि-ज्ञानवद् इत्यर्थः। आत्म-ज्ञान-वतस् तन्-निष्ठा-विधिम् अन्तरेण ज्ञानमाहात्म्येनैव सिद्धत्वात् तस्य कर्म-संन्यासे ऽधिकारो न कर्मणीत्युपसंहरति **तस्माद् इति।  
 **
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+प्रमाणमाऩदु ऎङ्गेयुमे उलगिल् प्रविरुत्तियैत् तूण्डुवदिल्लै।
+
+आगैयाल् आत्मावै अऱिन्दवर्गळुक्कु कर्मत्तिल् अदिगारम् इल्लै ऎऩ्ऱु तीर्माऩमागिऱदु।
 
 </details>
 
@@ -318,7 +396,13 @@ Hence, it is established that, for an knower of the Self, there remains no eligi
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Such being the case, with a view to establishing this with the help of an illustration, the Lord says:
+The attainment of Liberation is only for the sannyasin \[Liberation is attained only by one who, after aciring an intellectual knowledge of the Self in a general way, is endowed with discrimination and detachment, has arisen above all desires, has become a monk in the primary sense, and has directly realized the Self by going through the process of sravana (understanding of Upanisadic texts about the Self), etc.\], the man of enlightenment, who has renounced all desires and is a man of steady wisdom; but not for him who has not renounced and is desirious of the objects (of the senses). Such being the case, with a view to establishing this with the help of an illustration, the Lord says:
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ए षणात्रयङ्गळै तियागम् सॆय्द स्तिदप्पिरक् ञऩायुम्, वित्वाऩायुम् उळ्ळ सन्नियासिदाऩ् मोक्षत्तै अडैवाऩ्। कामत्तै विरुम्बुगिऱसन्नियासमऱ्ऱवऩ् अडैयमाट्टाऩ् ऎऩ्ऱबॊरुळै तिरुष्टान्द मूलमाग ऎडुत्तुक् काट्टि कूऱुगिऱार्।-
 
 </details>
 

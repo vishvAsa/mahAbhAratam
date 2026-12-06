@@ -13,7 +13,7 @@ title = "18 नैव तस्य"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.18 Moreover, tasya, for him, who rejoices in the supreme Self; na, there is no; artham, concern; eva, at all; krtena, with performing action. Objection: In that case, let there be some evil called sin owing to non-performance! Reply: Iha, here, in this world; na, nor is there; for him kascana, any (concern); akrtena, with nonperfromance.
+3.18 Moreover, tasya, for him, who rejoices in the supreme Self; na, there is no; artham, concern; eva, at all; krtena, with performing action. Objection: In that case, let there be some evil called sin owing to non-performance! Reply: Iha, here, in this world; na, nor is there; for him kascana, any (concern); akrtena, with nonperfromance. Certainly there is no evil in the form of incurring sin or in the form of self-destruction.
 
 </details>
 
@@ -25,7 +25,17 @@ title = "18 नैव तस्य"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.18॥ इतश्चात्मविदो न किंचित्कर्तव्यमित्याह **किञ्चेति।** अभ्युदय-निःश्रेयसयोर् अन्यतरत्-प्रयोजनं कृतेन सुकृतेनात्म-विदो भविष्यतीत्याशङ्क्याह **नैवेति।** प्रत्यवाय-निवृत्तये स्व-रूप-प्रच्युति-प्रत्याख्यानाय वा कर्म स्याद् इत्य् आशङ्क्याह **नेत्यादिना।**
+॥3.18॥ इतश्चात्मविदो न किंचित्कर्तव्यमित्याह **किञ्चेति।** अभ्युदय-निःश्रेयसयोर् अन्यतरत्-प्रयोजनं कृतेन सुकृतेनात्म-विदो भविष्यतीत्याशङ्क्याह **नैवेति।** प्रत्यवाय-निवृत्तये स्व-रूप-प्रच्युति-प्रत्याख्यानाय वा कर्म स्याद् इत्य् आशङ्क्याह **नेत्यादिना।** ब्रह्मादिषु स्थावरान्तेषु भूतेषु कंचिद्भूत-विशेषम् आश्रित्य कश्चिद् अर्थो विदुषः साध्यो भविष्यति तदर्थं तेन कर्तव्यं कर्मेत्याशङ्क्याह **न चेति।** तत्राद्यं पादम् आदत्ते **नैवेति।** तं व्याचष्टे **तस्येति।** आत्म-विदः स्वर्गाद्य्-अभ्युदयानर्थित्वं निःश्रेयसस्य च प्राप्तत्वान्न कृतं कर्मार्थवद् इत्य्-अर्थः। आत्म-विदा चेत् कर्म न क्रियते तर्हि तेनाकृतेन तस्यानर्थो भविष्यतीति तत्-प्रत्याख्यानार्थं तस्य कर्तव्यं कर्मेति शङ्कते **तर्हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पॊऴुदुम् परमात्माविऩिडत्तिलेये रमित्तिरुप्पवऩुक्कु सॆय्युम् कर्मङ्गळिऩाल् पिरयोजऩमिल्लै।
+
+सरि, अव्वाऱागिल् सॆय्यवेण्डिय कर्मावै सॆय्याददिऩाल् उण्डागुम् अनर्त्तम् (पाबम्) एऱ्पडुम् ऎऩिल्।
+
+अवऩुक्कु इन्द उलगिल् सॆय्यवेण्डिय कर्मावै सॆय्याद तिऩाल् कुऱ्ऱम् (पाबम्) वायिलाग एऱ्पडुम् आत्महाऩि (आत्मावै अऱियामै) रूबमाऩ अनर्त्तमाऩदु अवऩुक्कु एऱ्पडादु। पिरह्म्मा मुदल् स्तावरम् वरै उळ्ळ विषयङ्गळिडत्तु ऒरु पिरयोजऩत्तिऱ्काग सार्न्दु इरुक्क वेण्डियदिल्लै।
 
 </details>
 
@@ -41,7 +51,7 @@ title = "18 नैव तस्य"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Certainly there is no evil in the form of incurring sin or in the form of self-destruction. Ca, moreover; asya, for him; na asti, there is no; kascit artha-vyapasrayah sarva-bhutesu, dependence on any object, from Brahma to an unmoving thing, to serve any purpose. Vyapasrayah is the same as vyapasrayanam, dependence, which is possible of being created by action promted by necessity.
+Ca, moreover; asya, for him; na asti, there is no; kascit artha-vyapasrayah sarva-bhutesu, dependence on any object, from Brahma to an unmoving thing, to serve any purpose. Vyapasrayah is the same as vyapasrayanam, dependence, which is possible of being created by action promted by necessity. (For him) there is no end to gain by depending on any praticular object, due to which there can be some action for that purpose. 'You (Arjuna) are not established in this fullest realization which is comparable to a flood all around.'
 
 </details>
 
@@ -53,7 +63,13 @@ Certainly there is no evil in the form of incurring sin or in the form of self-d
 
 <details><summary>आनन्दगिरिः</summary>
 
-ब्रह्मादिषु स्थावरान्तेषु भूतेषु कंचिद्भूत-विशेषम् आश्रित्य कश्चिद् अर्थो विदुषः साध्यो भविष्यति तदर्थं तेन कर्तव्यं कर्मेत्याशङ्क्याह **न चेति।** तत्राद्यं पादम् आदत्ते **नैवेति।** तं व्याचष्टे **तस्येति।** आत्म-विदः स्वर्गाद्य्-अभ्युदयानर्थित्वं निःश्रेयसस्य च प्राप्तत्वान्न कृतं कर्मार्थवद् इत्य्-अर्थः। आत्म-विदा चेत् कर्म न क्रियते तर्हि तेनाकृतेन तस्यानर्थो भविष्यतीति तत्-प्रत्याख्यानार्थं तस्य कर्तव्यं कर्मेति शङ्कते **तर्हीति।** द्वितीय-पादेनोत्तरम् आह **नेत्यादिना।** अतो न तन्-निवृत्त्य्-अर्थं कृतम् अर्थवद् इति शेषः। द्वितीयं भागं विभजते **नचास्येति।** व्यपाश्रयणमालम्बनं नेति संबन्धः। पदार्थम् उक्त्वा वाक्यार्थम् आह **कंचिदिति।** भूत-विशेषस्याश्रितस्यापि क्रियाद्वारा प्रयोजन-प्रसवहेतुत्वम् इति मत्वाह **येनेति।**
+द्वितीय-पादेनोत्तरम् आह **नेत्यादिना।** अतो न तन्-निवृत्त्य्-अर्थं कृतम् अर्थवद् इति शेषः। द्वितीयं भागं विभजते **नचास्येति।** व्यपाश्रयणमालम्बनं नेति संबन्धः। पदार्थम् उक्त्वा वाक्यार्थम् आह **कंचिदिति।** भूत-विशेषस्याश्रितस्यापि क्रियाद्वारा प्रयोजन-प्रसवहेतुत्वम् इति मत्वाह **येनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरयोजऩत्तुडऩ् कूडिय किरिया सात्तिय आस्रयमाऩदु व्य पास्रय: ऎऩप्पडुम्। आऩाल् इन्द ञाऩिक्कु आच्रयित्तु (सार्न्दु) पिरयोजऩम् एऱ्पडुवदिल्लै। ऎन्द पिरयोजऩत्तिऩ् पॊरुट्टु अवऩ् कर्मत्तै अऩुष्टिक्कवेण्डुम्?.
 
 </details>
 
@@ -65,12 +81,6 @@ Certainly there is no evil in the form of incurring sin or in the form of self-d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-(For him) there is no end to gain by depending on any praticular object, due to which there can be some action for that purpose. 'You (Arjuna) are not established in this fullest realization which is comparable to a flood all around.'
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 परन्तु तू इस सब ओरसे परिपूर्ण जलाशयस्थानीय यथार्थ ज्ञानमें स्थित नहीं है।
@@ -80,6 +90,14 @@ Certainly there is no evil in the form of incurring sin or in the form of self-d
 <details><summary>आनन्दगिरिः</summary>
 
 तर्हि मयापि यथोक्तं तत्त्वम् आश्रित्य त्याज्यम् एव कर्मेत्यर्जुनस्य मतम् आशङ्क्याह **न त्वम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नी इङ्गु ऎङ्गुम् परिबूर्णमाग निऱैन्द नीर्बॆरुक्कत्तिऱ्कु ऒप् पाऩ सम्यक्तर्सऩत्तिल् (आत्म स्वरूबत्तिलेये) निलै पॆऱ्ऱवऩाग इल्लै।
+
+ऎदऩाल् इव्वाऱु (इरुक्किऱायो)
 
 </details>
 

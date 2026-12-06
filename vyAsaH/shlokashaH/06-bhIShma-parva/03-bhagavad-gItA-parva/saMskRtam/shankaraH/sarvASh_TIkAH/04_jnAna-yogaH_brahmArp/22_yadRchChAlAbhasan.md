@@ -17,13 +17,19 @@ title = "22 यदृच्छालाभसन्तुष्टो"
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.22॥
+॥4.22॥ जिसने समस्त संग्रहका त्याग कर दिया है ऐसे संन्यासीके पास शरीरनिर्वाहके कारणरूप अन्नादिका संग्रह नहीं होता इसलिये उसको याचनादिद्वारा शरीरनिर्वाह करनेकी योग्यता प्राप्त हुई।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥4.22॥ पूर्वश्लोकेन संगतिं दर्शयन्नुत्तर-श्लोकम् उत्थापयति **त्यक्तेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नाम् केट्कामलेये अडैयप्पडुवदु यत्रुच्चालाबम्। अदऩाल् (किडैत्तदैक्कॊण्डु) सन्दोषम् अडैदल् अदावदु तिरुप्त्ति अडैदल्। पोदुम् ऎऩ्गिऱऎण्णम् उडैयवऩ्।
 
 </details>
 
@@ -42,16 +48,18 @@ Dvandva-atitah,having transcended the dualities-one is said to be beyond dualiti
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
-
-जिसने समस्त संग्रहका त्याग कर दिया है ऐसे संन्यासीके पास शरीरनिर्वाहके कारणरूप अन्नादिका संग्रह नहीं होता इसलिये उसको याचनादिद्वारा शरीरनिर्वाह करनेकी योग्यता प्राप्त हुई।
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 अन्नादेर् इत्यादि-शब्देन पादुकाच्छादनादि गृह्यते याचनादिनेत्यादि-पदेन सेवाकृष्याद्य्-उपादीयते भिक्षाटनार्थमुद्योगात् प्राक्-काले केनापि योग्येन निवेदितं भैक्ष्यम् अयाचितम् अभिशस्तं पतितं च वर्जयित्वा  
-संकल्पम् अन्तरेण पञ्चभ्यः सप्तभ्यो वा गृहेभ्यः समानीतं भैक्ष्यमसंकॢप्त-सिद्धम् अन्नं भक्त-जनैः स्व-समीपमुपानीतमुपपन्नं यद् ऋच्छया। स्वकीय-प्रयत्न-व्यतिरेकेणेति यावत्। आदि-शब्देनमाधूकरमसंकॢप्तं प्राक् प्रणीतमयाचितम्।
+संकल्पम् अन्तरेण पञ्चभ्यः सप्तभ्यो वा गृहेभ्यः समानीतं भैक्ष्यमसंकॢप्त-सिद्धम् अन्नं भक्त-जनैः स्व-समीपमुपानीतमुपपन्नं यद् ऋच्छया।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सीदोष्णादि तुवन्दङ्गळिऩाल् हिंसिक्कप्पट्टालुम् ऎवऩ् तुऩ्बप्पडविल्लैयो अवऩ् त्वन्द्वादीदऩ् (तुवन्दुवङ्गळैक् कडन्दवऩ्)
+
+विमत्सर: ऎऩ्ऱाल् पॊऱामै अऱ्ऱिरुत्तल् अल्लदु वैरमऱ् ऱिरुत्तल्। सम: ऎऩ्ऱाल् ऎदिर्बार्क्कामल् किडैप्पदु। अदु किडैत् तालुम् किडैक्काविट्टालुम् सम पावऩैयुडऩ् इरुत्तल्।
 
 </details>
 
@@ -69,19 +77,27 @@ Dvandva-atitah,having transcended the dualities-one is said to be beyond dualiti
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The monk who is such, who is eipoised, not delighted or sorrowful in getting or not getting food etc. for the sustenance of the body, who sees inaction etc. in action etc., who is ever poised in the realization of the Self as It is, who, with regard to the activities accomplished by the body etc. in the course of going about for alms etc. for the bare maintenance of the body, is ever clearly conscious of the fact, 'I certainly do not anything; the organs act on the objects of the organs' (see 5.8; 3.28), he, realizing the absence of agentship in the Self, certainly does not do any actions like going about for alms etc. But when, abserving similarly with common human behaviour, agentship is attributed to him by ordinary poeple, then he (apparently) becomes an agent with regard to such actions as moving about for alms etc. However, from the standpoint of his own realization which has arisen from the valid means of knowledge presented in the scriptures, he is surely not an agent. He, to whom is thus ascribed agentship by others, na nibadhyate, is not bound; api, even; krtva, by performing such actions as moving about for alms merely for the maintenance of the body, because action which is a source of bondage has been burnt away along with its cause by the fire of wisdom.
+The monk who is such, who is eipoised, not delighted or sorrowful in getting or not getting food etc. for the sustenance of the body, who sees inaction etc. in action etc., who is ever poised in the realization of the Self as It is, who, with regard to the activities accomplished by the body etc. in the course of going about for alms etc. for the bare maintenance of the body, is ever clearly conscious of the fact, 'I certainly do not anything; the organs act on the objects of the organs' (see 5.8; 3.28), he, realizing the absence of agentship in the Self, certainly does not do any actions like going about for alms etc. But when, abserving similarly with common human behaviour, agentship is attributed to him by ordinary poeple, then he (apparently) becomes an agent with regard to such actions as moving about for alms etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसपर बिना याचना किये बिना संकल्पके अथवा बिना इच्छा किये प्राप्त हुए इत्यादि वचनोंसे जो शास्त्रमें संन्यासीके शरीरनिर्वाहके लिये अन्नादिकी प्राप्तिके द्वार बतलाये गये हैं उनको प्रकट करते हुए कहते हैं जो बिना माँगे अपनेआप मिले हुए पदार्थसे संतुष्ट है अर्थात् उसीमें जिसके मनका यह भाव हो जाता है कियही पर्याप्त है जो द्वन्द्वोंसे अतीत है अर्थात् शीतउष्ण आदि द्वन्द्वोंसे सताये जानेपर भी जिसके चित्तमें विषाद नहीं होता जो ईर्ष्यासे रहित अर्थात् निर्वैरबुद्धिवाला है और जो अपनेआप प्राप्त हुए लाभकी सिद्धिअसिद्धिमें भी सम रहता है जो ऐसा शरीरस्थितिके हेतुरूप अन्नादिके प्राप्त होने या न होनेमें भी हर्षशोकसे रहित समदर्शी है और कर्मादिमें अकर्मादि देखनेवाला यथार्थ आत्मदर्शननिष्ठ एवं शरीरस्थितिमात्रके लिये किये जानेवाले और शरीरादिद्वारा होनेवाले भिक्षाटनादि कर्मोंमें भी मैं कुछ नहीं करता गुण ही गुणोंमें बर्त रहे हैं इस प्रकार सदा देखनेवाला है वह यति अपनेमें कर्तापनका अभाव देखनेसे अर्थात् आत्माको अकर्ता समझ लेनेसे वास्तवमें भिक्षाटनादि कुछ भी कर्म नहीं करता है। ऐसा पुरुष लोकव्यवहारकी साधारण दृष्टिसे तो सांसारिक पुरुषोंद्वारा आरोपित किये हुए कर्तापनके कारण भिक्षाटनादि कर्मोंका कर्ता होता है।
+इसपर बिना याचना किये बिना संकल्पके अथवा बिना इच्छा किये प्राप्त हुए इत्यादि वचनोंसे जो शास्त्रमें संन्यासीके शरीरनिर्वाहके लिये अन्नादिकी प्राप्तिके द्वार बतलाये गये हैं उनको प्रकट करते हुए कहते हैं जो बिना माँगे अपनेआप मिले हुए पदार्थसे संतुष्ट है अर्थात् उसीमें जिसके मनका यह भाव हो जाता है कियही पर्याप्त है जो द्वन्द्वोंसे अतीत है अर्थात् शीतउष्ण आदि द्वन्द्वोंसे सताये जानेपर भी जिसके चित्तमें विषाद नहीं होता जो ईर्ष्यासे रहित अर्थात् निर्वैरबुद्धिवाला है और जो अपनेआप प्राप्त हुए लाभकी सिद्धिअसिद्धिमें भी सम रहता है जो ऐसा शरीरस्थितिके हेतुरूप अन्नादिके प्राप्त होने या न होनेमें भी हर्षशोकसे रहित समदर्शी है और कर्मादिमें अकर्मादि देखनेवाला यथार्थ आत्मदर्शननिष्ठ एवं शरीरस्थितिमात्रके लिये किये जानेवाले और शरीरादिद्वारा होनेवाले भिक्षाटनादि कर्मोंमें भी मैं कुछ नहीं करता गुण ही गुणोंमें बर्त रहे हैं इस प्रकार सदा देखनेवाला है वह यति अपनेमें कर्तापनका अभाव देखनेसे अर्थात् आत्माको अकर्ता समझ लेनेसे वास्तवमें भिक्षाटनादि कुछ भी कर्म नहीं करता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत् तत्-कालोपपन्नं च भैक्ष्यं पञ्चविधं स्मृतम् इत्यादि गृह्यते। आविष्कुर् वन् निदं वाक्यम् आहेति योजनीयम्।
+स्वकीय-प्रयत्न-व्यतिरेकेणेति यावत्। आदि-शब्देनमाधूकरमसंकॢप्तं प्राक् प्रणीतमयाचितम्। तत् तत्-कालोपपन्नं च भैक्ष्यं पञ्चविधं स्मृतम् इत्यादि गृह्यते। आविष्कुर् वन् निदं वाक्यम् आहेति योजनीयम्। परोत्कर्षाम् अर्षपूर्विका स्वस्योत्कर्षाभिवाञ्छा विगता यस्माद् इति व्युत्पत्तिम् आश्रित्य विवक्षितम्-अर्थम् आह **निर्वैरेति।** संक्षेपतो दर्शितम् अर्थं विशदयति **य एवं-भूत इति।** तथापि प्रकृतस्य यतेर्भिक्षाटनादौ कर्तृत्वं प्रतिभाति तद् अभावे भिक्षाटनाद्य्-अभावेन जीवनाभाव-प्रसङ्गाद् इत्य् आशङ्क्याह **लोकेति।** लौकिकैर् अविवेकिभिः सह व्यवहारस्य स्नानाचमन-भोजनादि-लक्षणस्य विदुषापि सामान्येन दर्शनात् तद् अनुसारेण लौकिकैर् अध्यारोपित-कर्तृत्व-भोक्तृत्वाद् विद्वान् अपि लोक-दृष्ट्या भिक्षाटनादौ कर्तृत्वम् अनुभवतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु सरीर स्तिदिक्कु कारणरूबमाऩ अऩ्ऩादिगळ् किडैत्तालुम् किडैक्काविट्टालुम् अदऱ्काग सन्दोषमो वरुत् तमो कॊळ्ळामल् सममागप् पार्प्पवऩुम्, कर्मत्तिल् अगर्मत्तैप् पार्प्पवऩुम्, यदार्त्त आत्म तर्सऩ निष्टऩुम् आगिय सन्नियासि सरीरमाऩ पिच्चै ऎडुत्तल् मुदलिय कर्मङ्गळ्, सरीरङ्गळ् मुदलियवै कळिऩ् मूलमाग सॆय्यप्पट्टालुम् नाऩ् ऒऩ्ऱुम् सॆय्यविल्लै ऎऩ्ऱुम् इन्दिरियङ्गळ् विषयङ्गळिल् सॆल्लुगिऱदु ऎऩ्ऱु इव्वाऱु ऎप्पॊऴुदुम् विसारणै सॆय्दु कॊण्डु तऩक्कु कर्त्रुबावम् इल्लै ऎऩ्बदै अऱिन्ददिऩाल् उण्मैयिल् पिच्चै ऎडुत्तल् मुदलिय कर्मङ्गळै सॆय्दालुम् सॆय्ददाग आगादु।
+
+लोगवियवहार सामाऩ्य तिरुष्ट्टियिऩाल् लौगिगर्गळाल् पिच्चै ऎडुत्तल् मुदलिय कर्मङ्गळिल् कर्त्तिरुत्तुवत्तै अप् पडिप्पट्ट पुरुषर्गळिडत्तिल् आरोबित्तु अवर्गळै कर्त्ता ऎऩप् पडुगिऱार्। आऩाल् अन्द पुरुषर्गळ् सास्तिर पिरमाण मुदलियवै कळाल् उण्डाऩ सुवाऩुबवत्तिऩाल् अगर्त्तावे।
 
 </details>
 
@@ -96,19 +112,25 @@ The monk who is such, who is eipoised, not delighted or sorrowful in getting or 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thus, this is only a restatement of what has been said earilier. When a person who has already started works becomes endowed with the realization of the identity of the Self with the actionless Brahman, then it follows that in the case of that man, who has experienced the absence of agentship, actions and purposes in the Self, actions become relinished.
+However, from the standpoint of his own realization which has arisen from the valid means of knowledge presented in the scriptures, he is surely not an agent. He, to whom is thus ascribed agentship by others, na nibadhyate, is not bound; api, even; krtva, by performing such actions as moving about for alms merely for the maintenance of the body, because action which is a source of bondage has been burnt away along with its cause by the fire of wisdom.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-परंतु शास्त्रप्रमाण आदिसे उत्पन्न अपने अनुभवसे ( वस्तुतः ) वह अकर्ता ही रहता है।
+ऐसा पुरुष लोकव्यवहारकी साधारण दृष्टिसे तो सांसारिक पुरुषोंद्वारा आरोपित किये हुए कर्तापनके कारण भिक्षाटनादि कर्मोंका कर्ता होता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-परोत्कर्षाम् अर्षपूर्विका स्वस्योत्कर्षाभिवाञ्छा विगता यस्माद् इति व्युत्पत्तिम् आश्रित्य विवक्षितम्-अर्थम् आह **निर्वैरेति।** संक्षेपतो दर्शितम् अर्थं विशदयति **य एवं-भूत इति।**
+कथं तर्हि तस्याकर्तृत्वं तत्राह **स्वानुभवेनेति।** यद् ऋच्छेत्यादि-पाद-त्रयं व्याख्याय कृत्वापीत्यादि-चतुर्थ-पादं व्याचष्टे **स** **एवम् इति।** भिक्षाटनादिना प्रातिभासिकेन कर्मणा विदुषो बद्धत्वाभावे ऽपि कर्मान्तरेण निबद्धत्वं भविष्यतीत्याशङ्क्याह **बन्धेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु पिऱराल् अत्यारोबम् सॆय्यप्पट्ट कर्त्तिरुत्तुवमुडैयवऩ् सरीरस्तिदि मात्तिरम् पिरयोजऩमाग उडैय पिच्चै ऎडुत्तल् मुदलिय कर्मत्तैच् चॆय्दालुम् अवऩैक् कट्टुप्पडुत् तादु। एऩ्ऎऩिल् पन्दत्तिऱ्कु हेदुवाऩ कर्ममुम्, अदऩ् कारणमुम् ञाऩाक्किऩियिऩाल् तहिक्कप्पट्टदिऩाल् ऎऩ्ऱु मुऩ् कूऱिय अऩुवादमे इदु।
 
 </details>
 
@@ -124,19 +146,25 @@ Thus, this is only a restatement of what has been said earilier. When a person w
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But if this becomes impossible for some reason and he continues to be engaged in those acitons as before, still he certainly does not do anything. This absence of action has been shown in the verse, 'Having given up attachment to the results of action…' (20).
+Thus, this is only a restatement of what has been said earilier. When a person who has already started works becomes endowed with the realization of the identity of the Self with the actionless Brahman, then it follows that in the case of that man, who has experienced the absence of agentship, actions and purposes in the Self, actions become relinished. But if this becomes impossible for some reason and he continues to be engaged in those acitons as before, still he certainly does not do anything. This absence of action has been shown in the verse, 'Having given up attachment to the results of action…' (20).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इस प्रकार दूसरोंद्वारा जिसपर कर्तापनका अध्यारोप किया गया है ऐसा वह पुरुष शरीरनिर्वाहमात्रके लिये किये जानेवाले भिक्षाटनादि कर्मोंको करता हुआ भी नहीं बँधता क्योंकि ज्ञानरूप अग्निद्वारा उसके ( समस्त ) बन्धनकारक कर्म हेतुसहित भस्म हो चुके हैं।
+परंतु शास्त्रप्रमाण आदिसे उत्पन्न अपने अनुभवसे ( वस्तुतः ) वह अकर्ता ही रहता है। इस प्रकार दूसरोंद्वारा जिसपर कर्तापनका अध्यारोप किया गया है ऐसा वह पुरुष शरीरनिर्वाहमात्रके लिये किये जानेवाले भिक्षाटनादि कर्मोंको करता हुआ भी नहीं बँधता क्योंकि ज्ञानरूप अग्निद्वारा उसके ( समस्त ) बन्धनकारक कर्म हेतुसहित भस्म हो चुके हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तथापि प्रकृतस्य यतेर्भिक्षाटनादौ कर्तृत्वं प्रतिभाति तद् अभावे भिक्षाटनाद्य्-अभावेन जीवनाभाव-प्रसङ्गाद् इत्य् आशङ्क्याह **लोकेति।** लौकिकैर् अविवेकिभिः सह व्यवहारस्य स्नानाचमन-भोजनादि-लक्षणस्य विदुषापि सामान्येन दर्शनात् तद् अनुसारेण लौकिकैर् अध्यारोपित-कर्तृत्व-भोक्तृत्वाद् विद्वान् अपि लोक-दृष्ट्या भिक्षाटनादौ कर्तृत्वम् अनुभवतीत्यर्थः। कथं तर्हि तस्याकर्तृत्वं तत्राह **स्वानुभवेनेति।** यद् ऋच्छेत्यादि-पाद-त्रयं व्याख्याय कृत्वापीत्यादि-चतुर्थ-पादं व्याचष्टे **स** **एवम् इति।** भिक्षाटनादिना प्रातिभासिकेन कर्मणा विदुषो बद्धत्वाभावे ऽपि कर्मान्तरेण निबद्धत्वं भविष्यतीत्याशङ्क्याह **बन्धेति।** ज्ञानाग्नि-दग्धत्वाद् इत्य् एवं शारीरं केवलम् इत्य् आदावुक्तस्यायम् अनुवाद इति योजना।
+ज्ञानाग्नि-दग्धत्वाद् इत्य् एवं शारीरं केवलम् इत्य् आदावुक्तस्यायम् अनुवाद इति योजना। यथोक्तस्य कर्मणो युक्त्या महा-विरोधाभ्युपगमसूचनार्थो ऽपिशब्दः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् कर्मत्तै आरम्बित्तु सॆय्दु वरुम्बॊऴुदु निष्किरिय मागिय प्रह्मात्म तर्सऩत्तै अडैगिऱाऩो अप्पॊऴुदु तऩक्कु कर्त्ता, कर्म अदऩाल् एऱ्पडुम् पिरयोजऩम् इवैगळ् इल्लाददैक् काण्गिऱवऩुक्कु कर्मत्तियागम् एऱ्पट्ट समयत्तिल् एदो ऒरु कारणत्तिऩाल् अदु एऱ्पडादबॊऴुदु मुऩ् पोल् अन्द कर्मत्तिल् पिरविर्त्तालुम् अवऩ् कॊञ्जमुम् कर्मम् सॆय्दवऩाग माट्टाऩ् ऎऩ्ऱु कर्म अबावमाऩदु काण्बिक्कप्पट्टदु। इव्वाऱु ऎवऩुक्कु कर्म अबावम् उणर्त्तप्पट्टदो अवऩुक्कागवे-
 
 </details>
 
@@ -156,12 +184,6 @@ Of that very person with regard to whom has been shown the absence of aciton-
 <details><summary>हरिकृष्णदासः</summary>
 
 यह पहले कहे हुएका ही अनुवादमात्र है।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-यथोक्तस्य कर्मणो युक्त्या महा-विरोधाभ्युपगमसूचनार्थो ऽपिशब्दः।
 
 </details>
 

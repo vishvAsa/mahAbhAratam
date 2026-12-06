@@ -14,19 +14,27 @@ title = "20 न जायते"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.20 Na kadacit, neverl; is ayam, this One; jayate, born i.e. the Self has no change in the form of being born to which matter is subject ; va, and ( va is used in the sense of and); na mriyate, It never dies. By this is denied the final change in the form of destruction.
+2.20 Na kadacit, neverl; is ayam, this One; jayate, born i.e. the Self has no change in the form of being born to which matter is subject ; va, and ( va is used in the sense of and); na mriyate, It never dies.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥2.20॥
+॥2.20॥ आत्मा निर्विकार कैसे है इसपर दूसरा मन्त्र ( इस प्रकार है )  
+  
+यह आत्मा उत्पन्न नहीं होता अर्थात् उत्पत्तिरूप वस्तुविकार आत्मामें नहीं होता और यह मरता भी नहीं। वा शब्द यहाँ च के अर्थमें है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.20॥
+॥2.20॥ तद् एव साधयितुं न जायते म्रियते वा विपश्चिद् इत्यादि-मन्त्रान्तरम् अवतारयति **कथम् इति।** सर्व-विक्रिया-राहित्य-प्रदर्शनेन हेतुं विशदयन्मन्त्रम् एव पठति **न जायत इति।** जन्म-मरण-विक्रिया-द्वय-प्रतिषेधं साधयति **नायम् इति।** अयम् आत्मा भूत्वा नाभविता न वा भूत्वा भूयो भवितेति योजना। न केवलं विक्रिया-द्वयम् एवात्र निषिध्यते किंतु सर्वम् एव विक्रिया-जातमित्याह **अज इति।** वाच्यम् अर्थम् उक्त्वा विवक्षितम् अर्थम् आह **जनि-लक्षणेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द आत्माविऱ्कु उऱ्पत्ति किडैयादु ऎऩ्बदु ऎऩ्ऩवॆऩ् ऱाल् उऱ्पत्तिरूब (जऩ्मरूब) वस्तु विगारमाऩदु आत्माविऱ्कु किडैयादु। मेलुम् मरणमुम् किडैयादु। वा ऎऩ्ऱ सप्तमाऩदु इङ्गु उम् ऎऩ्ऱअर्त्तत्तिल् वरुगिऱदु।
 
 </details>
 
@@ -41,13 +49,27 @@ title = "20 न जायते"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The word (na) kadacit), never, is connected with the denial of all kinds of changes thus never, is It born never does It die, and so on.
+By this is denied the final change in the form of destruction. The word (na) kadacit), never, is connected with the denial of all kinds of changes thus never, is It born never does It die, and so on.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+मरता भी नहीं इस कथनसे विनाशरूप अन्तिम विकारका प्रतिषेध किया जाता है। कदाचित् शब्द सभी विकारोंके प्रतिषेधके साथ सम्बन्ध रखता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तद् एव साधयितुं न जायते म्रियते वा विपश्चिद् इत्यादि-मन्त्रान्तरम् अवतारयति **कथम् इति।** सर्व-विक्रिया-राहित्य-प्रदर्शनेन हेतुं विशदयन्मन्त्रम् एव पठति **न जायत इति।** जन्म-मरण-विक्रिया-द्वय-प्रतिषेधं साधयति **नायम् इति।** अयम् आत्मा भूत्वा नाभविता न वा भूत्वा भूयो भवितेति योजना। न केवलं विक्रिया-द्वयम् एवात्र निषिध्यते किंतु सर्वम् एव विक्रिया-जातमित्याह **अज इति।**
+विकल्पार्थत्वं व्यावर्तयति **वेति।** निष्पन्नम् अर्थं निर्दिशति **नेत्यादिना।** संबन्धमेवाभिनयति **न** **कदाचिद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मरणम् किडैयादु ऎऩ्बदाल् कडैसियाऩ विनास लक्षण माऩ विगारमुम् निरागरिक्कप्पडुगिऱदु।
+
+कदासित् ऒरुबॊऴुम् ऎऩ्ऱसप्तमाऩदु ऎल्ला विगारङ्गळैयुम् निषेदम् सॆय्वदिल् सम्बन्दिक्किऱदु। ऎव्वाऱु ऎऩिल् ऒरुबोदुम् पिऱप्पदिल्लै, ऒरुबोदुम् मरणमडैवदिल्लै ऎऩ्ऱु इव्वाऱु
 
 </details>
 
@@ -61,21 +83,25 @@ The word (na) kadacit), never, is connected with the denial of all kinds of chan
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Since ayam, this Self; bhutva, having come to exist, having experienced the process of origination; na, will not; bhuyah, again; abhavita, cease to be thereafter, therefore It does not die. For, in common parlance, that which ceases to exist after coming into being is said to die.
+Since ayam, this Self; bhutva, having come to exist, having experienced the process of origination; na, will not; bhuyah, again; abhavita, cease to be thereafter, therefore It does not die.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-आत्मा निर्विकार कैसे है इसपर दूसरा मन्त्र ( इस प्रकार है )  
-  
-यह आत्मा उत्पन्न नहीं होता अर्थात् उत्पत्तिरूप वस्तुविकार आत्मामें नहीं होता और यह मरता भी नहीं। वा शब्द यहाँ च के अर्थमें है। मरता भी नहीं इस कथनसे विनाशरूप अन्तिम विकारका प्रतिषेध किया जाता है। कदाचित् शब्द सभी विकारोंके प्रतिषेधके साथ सम्बन्ध रखता है।
+जैसे यह आत्मा न कभी जन्मता है न कभी मरता है इत्यादि। जिससे कि यह आत्मा उत्पन्न होकर अर्थात् उत्पत्तिरूप विकारका अनुभव करके फिर अभावको प्राप्त होनेवाला नहीं है इसलिये मरता नहीं क्योंकि जो उत्पन्न होकर फिर नहीं रहता वह मरता है इस प्रकार लोकमें कहा जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-वाच्यम् अर्थम् उक्त्वा विवक्षितम् अर्थम् आह **जनि-लक्षणेति।**
+अन्त्य-विक्रियाभावे हेतुत्वेन नायम् इत्यादि व्याचष्टे **यस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् इन्द आत्मावाऩदु उण्डागि ऎऩ्ऱाल् उऱ्पत्ति रूब विगारत्तै अऩुबवित्तु अदऩ्बिऩ् इल्लामल् पोवदाग इल्लैयो अदऩाल् अदऱ्कु मरणमाऩदु किडैयादु। एऩॆऩिल् उण्डागि इल्लामल् पोवदैत्ताऩ् मरणम् ऎऩ्ऱु उलगत्तिल् कूऱप्पडुगिऱदु।
 
 </details>
 
@@ -89,19 +115,25 @@ Since ayam, this Self; bhutva, having come to exist, having experienced the proc
 
 <details><summary>गम्भीरानन्दः</summary>
 
-From the use of the word va, nor, and na, it is understood that, unlike the body, this Self does not again come into existence after having been non-existent. Therefore It is not born. For, the words, 'It is born', are used with regard to something which comes into existence after having been non-existent.
+For, in common parlance, that which ceases to exist after coming into being is said to die. From the use of the word va, nor, and na, it is understood that, unlike the body, this Self does not again come into existence after having been non-existent.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जैसे यह आत्मा न कभी जन्मता है न कभी मरता है इत्यादि। जिससे कि यह आत्मा उत्पन्न होकर अर्थात् उत्पत्तिरूप विकारका अनुभव करके फिर अभावको प्राप्त होनेवाला नहीं है इसलिये मरता नहीं क्योंकि जो उत्पन्न होकर फिर नहीं रहता वह मरता है इस प्रकार लोकमें कहा जाता है। वा शब्दसे और न शब्दसे यह भी पाया जाता है कि यह आत्मा शरीरकी भाँति पहले न होकर फिर होनेवाला नहीं है इसलिये यह जन्मता नहीं क्योंकि जो न होकर फिर होता है वहीं जन्मता है यह कहा जाता है।
+वा शब्दसे और न शब्दसे यह भी पाया जाता है कि यह आत्मा शरीरकी भाँति पहले न होकर फिर होनेवाला नहीं है इसलिये यह जन्मता नहीं क्योंकि जो न होकर फिर होता है वहीं जन्मता है यह कहा जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-विकल्पार्थत्वं व्यावर्तयति **वेति।** निष्पन्नम् अर्थं निर्दिशति **नेत्यादिना।** संबन्धमेवाभिनयति **न** **कदाचिद् इति।**
+उक्तम् एव व्यनक्ति **यो हीति।** आत्मनि तु भूत्वा पुनर्भवनाभावान् नास्ति मृत्युर् इत्यर्थः। आत्मनो जन्माभावे ऽपि हेतुर् इहैव विवक्षित इत्य् आह **वा शब्दाद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वा ऎऩ्ऱसप्तत्तिऩालुम् न ऎऩ्ऱसप्तत्तिऩालुम् इन्द आत्मा तेहत्तैप् पोल् मुदलिल् इल्लामल् इरुन्दु पिऩ्बु इरुत् तलै अडैयविल्लै। आगैयाल् अदऱ्कु जऩ्ममाऩदु इल्लै। उलगिल् ऎदु इल्लामल् इरुन्दु उण्डागिऱदो अदैप् पिऱप्पु ऎऩ्ऱु सॊल्लुवर्। अव्वाऱु आत्मा इल्ला तदिऩाल् अदऱ्कु पिऱप्पु किडैयादु।
 
 </details>
 
@@ -116,13 +148,13 @@ From the use of the word va, nor, and na, it is understood that, unlike the body
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The Self is not like this. Therfore It is not born.
+Therefore It is not born.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अन्त्य-विक्रियाभावे हेतुत्वेन नायम् इत्यादि व्याचष्टे **यस्माद् इति।** उक्तम् एव व्यनक्ति **यो हीति।** आत्मनि तु भूत्वा पुनर्भवनाभावान् नास्ति मृत्युर् इत्यर्थः।
+अभूत्वेति च्छेदः। देहवद् इति व्यतिरेकोदाहरणम्। उक्तम् एवार्थं साधयति **यो हीति।**
 
 </details>
 
@@ -139,7 +171,7 @@ The Self is not like this. Therfore It is not born.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Since this is so, therefore It is ajah, birthless; and since It does not die, therefore It is nityah, eternal. Although all changes become negated by the denial of the first and the last kinds of changes, still changes occuring in the middle \[For the six kinds of changes see note under verse 2.10.-Tr.\] should be denied with their own respective terms by which they are implied.
+For, the words, 'It is born', are used with regard to something which comes into existence after having been non-existent. The Self is not like this. Therfore It is not born. Since this is so, therefore It is ajah, birthless; and since It does not die, therefore It is nityah, eternal. Although all changes become negated by the denial of the first and the last kinds of changes, still changes occuring in the middle \[For the six kinds of changes see note under verse 2.10.-Tr.\] should be denied with their own respective terms by which they are implied.
 
 </details>
 
@@ -148,6 +180,22 @@ Since this is so, therefore It is ajah, birthless; and since It does not die, th
 आत्मा ऐसा नहीं है इसलिये नहीं जन्मता। ऐसा होनेके कारण आत्मा अज है और मरता नहीं इसलिये नित्य है। यद्यपि आदि और अन्तके दो विकारोंके प्रतिषेधसे ( बीचके ) सभी विकारोंका प्रतिषेध हो जाता है तो भी बीचमें होनेवाले विकारोंका भी उनउन विकारोंके प्रतिषेधार्थक खासखास शब्दोंद्वारा प्रतिषेध करना उचित  
   
 है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+जन्माभावे तत्-पूर्विकास्तित्व-विक्रियापि नात्मनोऽस्तीत्याह **यस्माद् इति।** प्राण-वियोगाद् आत्मनो मृतेर् अभावे सावशेषनाशाभाववन्निरवशेषनाशाभावो ऽपि सिध्यतीत्याह **यस्माद् इति।** ननु  
+  
+जन्म-नाशयोर् निषेधे तद् अन्तर्गतानां विक्रियान्तराणाम् अपि निषेध-सिद्धेस् तन्-निषेधार्थं न पृथक् प्रयतितव्यम् इति तत्राह **यद्य् अपीति।** स्व-शब्दैः मध्य-वर्ति-विक्रिया-निषेध-वाचकैर् इति यावत्। आर्थिके ऽपि निषेधे निषेधस्य सिद्धतया शाब्दो निषेधो न पृथग्-अर्थवानित्याशङ्क्याह **अनुक्तानाम् इति।** नित्य-शब्देन शाश्वत-शब्दस्य पौनरुक्त्यं परिहरन्व्याकरोति **शाश्वत इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् इव्वाऱु (पिऱप्पऱ्ऱदाय्) इरुक्किऱदो अदऩाल् अज:, ऎदऩाल् मरणम् इल्लैयो अदऩाल् नित्तियम्
+
+आदियिलुम् मुडिविलुम् उळ्ळ विगारङ्गळै (जऩ्म, मरणङ्गळै) नीक्किविट्टाल् नडुविल् उळ्ळ मऱ्ऱविगारङ्गळुम् (कौमार मुदलियवै) नीक्किविट्टदाग आगुम्। आऩालुम् कूऱप्पडाद अन्द नडुविल् उळ्ळ विगारङ्गळैप् पोक्कुवदऱ्कु अदऩुडैय सप्तत्तिऩालुम्, अदऩ् अर्त्तदिऩालुम् यौवऩ मुदलिय ऎल्ला विगारङ्गळैयुम् ऎव्वाऱु पिरदिषेदम् (नीक्कम्) सॆय्य मुडियुमो अव्वाऱे(असैदल् मुदलिय) मऱ्ऱविगारङ् गळैयुम् (सास्वद) मुदलिय सप्तङ्गळाल् कूऱुगिऱार्।
 
 </details>
 
@@ -162,7 +210,7 @@ Since this is so, therefore It is ajah, birthless; and since It does not die, th
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore the text says sasvatah, undecaying,. so that all the changes, viz youth etc., which have not been mentioned may become negated. The change in the form of decay is denied by the word sasvata, that which lasts for ever. In Its own nature It does not decay because It is free from parts.
+Therefore the text says sasvatah, undecaying,. so that all the changes, viz youth etc., which have not been mentioned may become negated. The change in the form of decay is denied by the word sasvata, that which lasts for ever.
 
 </details>
 
@@ -175,7 +223,13 @@ Therefore the text says sasvatah, undecaying,. so that all the changes, viz yout
 
 <details><summary>आनन्दगिरिः</summary>
 
-आत्मनो जन्माभावे ऽपि हेतुर् इहैव विवक्षित इत्य् आह **वा शब्दाद् इति।** अभूत्वेति च्छेदः। देहवद् इति व्यतिरेकोदाहरणम्। उक्तम् एवार्थं साधयति **यो हीति।** जन्माभावे तत्-पूर्विकास्तित्व-विक्रियापि नात्मनोऽस्तीत्याह **यस्माद् इति।**
+अपक्षयो हि स्वरूपेण वा स्याद् गुणापचयतो वेति विकल्प्य क्रमेण दूषयति **नेत्यादिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पॊऴुदुम् (ऒरे पडित्ताय्) इरुप्पदै साच्वदम् ऎऩ्गिऱोम्। (साच्वद) ऎऩ्ऱसप्तत्तिऩाल् क्षयमागक्कूडिय विगारमाऩदु मऱुक्कप्पडुगिऱदु। एऩ् ऎऩिल् आत्मावाऩदु अवयवम् अऱ्ऱदिऩ् कारणत्तिऩाले अदऩुडैय स्वरूबत्तिऱ्कु नासमाऩदु (क्षयमाऩदु) एऱ्पडादु। मेलुम् निर्गुणमाय् इरुप्पदिऩाल् कुणत्तिऩालुम् अदऱ्कु क्षयमाऩदु (कुऱैवाऩदु) एऱ्पडादु।
 
 </details>
 
@@ -189,7 +243,7 @@ Therefore the text says sasvatah, undecaying,. so that all the changes, viz yout
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And again, since it is without alities, there is no degeneration owing to the decay of any ality. Change in the form of growth, which is opposed to decay, is also denied by the word puranah, ancient.
+In Its own nature It does not decay because It is free from parts.
 
 </details>
 
@@ -201,9 +255,13 @@ And again, since it is without alities, there is no degeneration owing to the de
 
 <details><summary>आनन्दगिरिः</summary>
 
-प्राण-वियोगाद् आत्मनो मृतेर् अभावे सावशेषनाशाभाववन्निरवशेषनाशाभावो ऽपि सिध्यतीत्याह **यस्माद् इति।** ननु  
-  
-जन्म-नाशयोर् निषेधे तद् अन्तर्गतानां विक्रियान्तराणाम् अपि निषेध-सिद्धेस् तन्-निषेधार्थं न पृथक् प्रयतितव्यम् इति तत्राह **यद्य् अपीति।** स्व-शब्दैः मध्य-वर्ति-विक्रिया-निषेध-वाचकैर् इति यावत्।
+पुराण-पदस्यागतार्थत्वं कथयति **अपक्षयेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेय्दलुक्कु विबरीदमाऩ विरुत्ति (वळर्दल्) ऎऩ्ऱ लक्षणत्तै उडैय विगारत्तै (पुराण) ऎऩ्ऱ सप्तमाऩदु विळक्कुगिऱदु। ऎन्दबदार्त्तत्तिऩदु अवयवमाऩदु उत्पत्तियागि, पॆरिदागि वळर्गिऱदो अदै (अबिनव) ऎऩ्ऱु कूऱप्पडुगिऱदु। इन्द आत्मावाऩदु निरवयमाय् इरुप्पदाल् मुऩ्ऩालुम् पुदिदागवे इरुन्ददु ऎऩ्बदाल् अदु (पुराण) ऎऩप्पडुगिऱदु। आगैयाल् अदऱ्कु वळर्च्चि ऎऩ्बदिल्लै।
 
 </details>
 
@@ -217,7 +275,7 @@ And again, since it is without alities, there is no degeneration owing to the de
 
 <details><summary>गम्भीरानन्दः</summary>
 
-A thing that grows by the addition of some parts is said to increase and is also said to be new. But this Self was fresh even in the past due to Its partlessness. Thus It is puranah, i.e.
+And again, since it is without alities, there is no degeneration owing to the decay of any ality. Change in the form of growth, which is opposed to decay, is also denied by the word puranah, ancient. A thing that grows by the addition of some parts is said to increase and is also said to be new. But this Self was fresh even in the past due to Its partlessness. Thus It is puranah, i.e.
 
 </details>
 
@@ -229,7 +287,7 @@ A thing that grows by the addition of some parts is said to increase and is also
 
 <details><summary>आनन्दगिरिः</summary>
 
-आर्थिके ऽपि निषेधे निषेधस्य सिद्धतया शाब्दो निषेधो न पृथग्-अर्थवानित्याशङ्क्याह **अनुक्तानाम् इति।** नित्य-शब्देन शाश्वत-शब्दस्य पौनरुक्त्यं परिहरन्व्याकरोति **शाश्वत इत्य्-आदिना।** अपक्षयो हि स्वरूपेण वा स्याद् गुणापचयतो वेति विकल्प्य क्रमेण दूषयति **नेत्यादिना।** पुराण-पदस्यागतार्थत्वं कथयति **अपक्षयेति।** तद् एव स्फुटयति **यो हीति।**
+तद् एव स्फुटयति **यो हीति।**
 
 </details>
 
@@ -256,7 +314,15 @@ It does not grow. So also, na hanyate, It is puranah, i.e.
 
 <details><summary>आनन्दगिरिः</summary>
 
-न म्रियते वेत्य्-अनेन चतुर्थ-पादस्य पौनरुक्त्यमाशङ्क्य व्याचष्टे **तथेत्यादिना।**
+न म्रियते वेत्य्-अनेन चतुर्थ-पादस्य पौनरुक्त्यमाशङ्क्य व्याचष्टे **तथेत्यादिना।** ननु हिंसार्थो हन्तिः श्रूयते तत्कथं विपरिणामो निषिध्यते तत्राह **हन्तिर् इति।** हिंसार्थत्व-संभवे किम् इत्यर्थान्तरं हन्तेर् इष्यते तत्राह **अपुनरुक्तताया** **इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सरीरम् नासमुम् (विगारमुम्) माऱुबाडुम् अडैन्दालुम् आत्मा नासमुम्, विगारमुम् अडैयादु।
+
+इङ्गु (हऩ्दि) कॊल्लुदल् ऎऩ्ऱगिरियैयैक् कूऱुम् सॊल्लाऩदु पुऩरुक्ति (सॊल्लुदलै सॊल्लुदल्) तोषम् उण्डागवण् णम् परिणामत्तै कुऱिक्किऱदु ऎऩ्ऱु अऱिय वेण्डुम्। आत्मा ऒरुबोदुम् तऩ्निलैयिलिरुन्दु माऱुबडुवदिल्लै ऎऩ्ऱु पॊरुळ्।
 
 </details>
 
@@ -271,13 +337,19 @@ It does not grow. So also, na hanyate, It is puranah, i.e.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It does not grow. So also, na hanyate, It is not killed, It does not get transformed; even when sarire, the body; hanyamane, is killed, transformed.
+It does not grow. So also, na hanyate, It is not killed, It does not get transformed; even when sarire, the body; hanyamane, is killed, transformed. The verb 'to kill' has to be understood here in the sense of transformation, so that a tautology \[This verse has already mentioned 'death' in the first line. If the verb han, to kill, is also taken in the sense of killing, then a tautology is unavoidable.-Tr.\] may be avoided. In this mantra the six kinds of transformations, the material changes seen in the world, are denied in the Self.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-यहाँ हन्ति क्रियाका अर्थ पुनरुक्तिदोषसे बचनेके लिये विपरीत परिणाम समझना चाहिये इसलिये यह अर्थ हुआ कि आत्मा अपने स्वरूपसे बदलता नहीं। इस मन्त्रमें लौकिक वस्तुओंमें होनेवाले छः भावविकारोंका आत्मामें अभाव दिखलाया जाता है।
+हिंसार्थत्वे मृति-निषेधेन पौनरुक्त्यं स्यात् तन्-निषेधार्थं विपरिणामार्थत्वम् एष्टव्यम् इत्यर्थः। पूर्वावस्थात्यागेनावस्थान्तरापत्तिर् विपरिणामस्तद्-अर्थश् चेद् अत्र हन्तिर् इष्यते तदा निष्पन्नम् अर्थम् आह **नेति।** न जायत इत्यादि-मन्त्रार्थमुपसंहरति **अस्मिन्निति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द मन्दिरत्तिल् लौगिग विषयङ्गळिल् तोऩ्ऱुम् षट्पाव विगारङ्गळुम् आत्माविडत्तिल् मऱुक्कप्पट्टुळ्ळऩ। ऎल्ला विदमागवुम् इन्द आत्मा विगारङ्गळ् अऱ्ऱदु ऎऩ्बदु इम् मन्दिरत्तिऩ् वाक्कियार्त्तमागुम्।
 
 </details>
 
@@ -292,22 +364,28 @@ It does not grow. So also, na hanyate, It is not killed, It does not get transfo
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The verb 'to kill' has to be understood here in the sense of transformation, so that a tautology \[This verse has already mentioned 'death' in the first line. If the verb han, to kill, is also taken in the sense of killing, then a tautology is unavoidable.-Tr.\] may be avoided. In this mantra the six kinds of transformations, the material changes seen in the world, are denied in the Self.
+The meaning of the sentence is that the Self is devoid of all kinds of changes.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-आत्मा सब प्रकारके विकारोंसे रहित है यह इस मन्त्रका वाक्यार्थ है। ऐसा होनेके कारण वे दोनों ही ( आत्मस्वरूपको ) नहीं जानते। इस प्रकार पूर्व मन्त्रसे इसका सम्बन्ध है।
+यहाँ हन्ति क्रियाका अर्थ पुनरुक्तिदोषसे बचनेके लिये विपरीत परिणाम समझना चाहिये इसलिये यह अर्थ हुआ कि आत्मा अपने स्वरूपसे बदलता नहीं। इस मन्त्रमें लौकिक वस्तुओंमें होनेवाले छः भावविकारोंका आत्मामें अभाव दिखलाया जाता है। आत्मा सब प्रकारके विकारोंसे रहित है यह इस मन्त्रका वाक्यार्थ है। ऐसा होनेके कारण वे दोनों ही ( आत्मस्वरूपको ) नहीं जानते। इस प्रकार पूर्व मन्त्रसे इसका सम्बन्ध है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ननु हिंसार्थो हन्तिः श्रूयते तत्कथं विपरिणामो निषिध्यते तत्राह **हन्तिर् इति।** हिंसार्थत्व-संभवे किम् इत्यर्थान्तरं हन्तेर् इष्यते तत्राह **अपुनरुक्तताया** **इति।** हिंसार्थत्वे मृति-निषेधेन पौनरुक्त्यं स्यात् तन्-निषेधार्थं विपरिणामार्थत्वम् एष्टव्यम् इत्यर्थः। पूर्वावस्थात्यागेनावस्थान्तरापत्तिर् विपरिणामस्तद्-अर्थश् चेद् अत्र हन्तिर् इष्यते तदा निष्पन्नम् अर्थम् आह **नेति।** न जायत इत्यादि-मन्त्रार्थमुपसंहरति **अस्मिन्निति।** षण्णां विकाराणामात्मनि प्रतिषेधे फलितम् आह **सर्वेति।** आत्मनः  
+षण्णां विकाराणामात्मनि प्रतिषेधे फलितम् आह **सर्वेति।** आत्मनः  
   
 सर्व-विक्रिया-राहित्ये ऽपि किमायातमित्याशङ्क्याह **यस्माद् इति।  
 **
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩाल् इव्वाऱो अदऩाल् अन्द इरुवरुम् (आत्म स्वरूबत्तै) सरियाग अऱिन्दवर् आगार् ऎऩ्ऱु इदऱ्कु मुन्दिय मन्दिरत्तुडऩ् इन्द मन्दिरत्तै सम्बन्दम् सॆय्य वेण्डुम्।
 
 </details>
 
@@ -321,7 +399,13 @@ The verb 'to kill' has to be understood here in the sense of transformation, so 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The meaning of the sentence is that the Self is devoid of all kinds of changes. Since this is so, therefore 'both of them do not know' this is how the present mantra is connected to the earlier mantra.
+Since this is so, therefore 'both of them do not know' this is how the present mantra is connected to the earlier mantra.
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(अ।कै) (य एऩम् वेत्ति हन्दारम्) ऎऩ्ऱ मन्दिरत्तिऩाल् कॊल्लुदल् ऎऩ्ऱसॆयलुक्कु कर्त्तावुम्, कर्ममुम् (कर्त्तावुम्, सॆयप्पडुबॊरुळुम्) आगा ऎऩ्ऱबिरदिक्ञै सॆय्दु न जायदे ऎऩ्ऱ च्लोगत्तिऩाल् (आत्माविऱ्कु) निर्विगार तऩ्मैयिऩ् कारणत्तैक् कूऱियुम् पिरिदिक्ञै सॆय्द विषयत्तैक् कूऱियुम् मुडिवु सॆय्गिऱार्।
 
 </details>
 

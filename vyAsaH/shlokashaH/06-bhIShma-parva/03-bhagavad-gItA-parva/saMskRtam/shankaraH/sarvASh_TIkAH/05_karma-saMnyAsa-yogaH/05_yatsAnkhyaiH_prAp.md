@@ -12,19 +12,29 @@ title = "05 यत्साङ्ख्यैः प्राप्यते"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-5.5 Sthanam, the State called Liberation; yat prapyate, that is reached; sankhyaih, by the Sankhyas, by the monks steadfast in Knowledge; tat prapyate, that is reached; yogaih, by the yogis; api, as well. The yogis are those who, as a means to the attainment of Knowledge, undertake actions by dedicating them to God without seeking any result for themselves.
+5.5 Sthanam, the State called Liberation; yat prapyate, that is reached; sankhyaih, by the Sankhyas, by the monks steadfast in Knowledge; tat prapyate, that is reached; yogaih, by the yogis; api, as well. The yogis are those who, as a means to the attainment of Knowledge, undertake actions by dedicating them to God without seeking any result for themselves. The purport is that, by them also that Stated is reached through the process of aciring monasticism which is a result of the knowledge of the supreme Reality.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥5.5॥ एकका भी भली प्रकार अनुष्ठान कर लेनेसे दोनोंका फल कैसे पा लेता है इसपर कहा जाता है साङ्ख्योगियोंद्वारा अर्थात् ज्ञाननिष्ठायुक्त संन्यासियोंद्वारा जो मोक्ष नामक स्थान प्राप्त किया जाता है वही कर्मयोगियोंद्वारा भी ( प्राप्त किया जाता है )।
+॥5.5॥ एकका भी भली प्रकार अनुष्ठान कर लेनेसे दोनोंका फल कैसे पा लेता है इसपर कहा जाता है साङ्ख्योगियोंद्वारा अर्थात् ज्ञाननिष्ठायुक्त संन्यासियोंद्वारा जो मोक्ष नामक स्थान प्राप्त किया जाता है वही कर्मयोगियोंद्वारा भी ( प्राप्त किया जाता है )। जो पुरुष अपने लिये ( कर्मोंका ) फल न चाहकर सब कर्म ईश्वरमें अर्पण करके और उसे ज्ञानप्राप्तिका उपाय मानकर उनका अनुष्ठान करते हैं वे योगी हैं उनको भी परमार्थज्ञानरूप संन्यासप्राप्तिके द्वारा ( वही मोक्षरूप फल ) मिलता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥5.5॥ प्रश्न-पूर्वकं श्लोकान्तरम् अवतारयति **एकस्यापीति।**
+॥5.5॥ प्रश्न-पूर्वकं श्लोकान्तरम् अवतारयति **एकस्यापीति।** केचिद् एव तयोरेकफलत्वं पश्यन्तीत्याशङ्क्य  
+तेषामेव सम्यग्-दर्शित्वं नेतरेषामित्याह **एकम् इति।** तिष्ठत्य् अस्मिन् न च्यवते  
+पुनर् इति व्युत्पत्तिमाश्रित्याह **मोक्षाख्यम् इति।** योग-शब्दार्थम् आह **ज्ञान-प्राप्तीति।** ये हि जिज्ञासवः सर्वाणि कर्माणि भगवत्-प्रीत्य्-अर्थत्वेन तेषां फलाभिलाषम् अकृत्वा ज्ञान-प्राप्तौ बुद्धि-शुद्धि-द्वारेणोपायत्वेनानुतिष्ठन्ति ते ऽत्र योगा विवक्ष्यन्ते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+साङ्गियर्गळागिय ञाऩनिष्ट्टैयुडऩ् कूडिय सन्नियासि कळ् मोक्षम् ऎऩप्पडुम् ऎन्द स्ताऩत्तै अडैगिऱार्गळो अन्द स्ताऩत्तै योगिगळुम् अडैगिऱार्गळ्।
+
+ऎन्द योगिगळ् तऩक्काग कर्मबलत्तै विरुम्बामल् ऎल्लाक् कर्मङ्गळैयुम् ईस्वरार्प्पणमाग सॆय्दु अव्वाऱेगर्मयो कत्तै ञाऩप्पिराप्तिक्कु उबायमागक् करुदि कर्मङ्गळै नऩ्ऱाग अऩुष्ट्टिक्किऱार्गळो अवर्गळुक्कुम् परमार्त्त ञाऩ सन्नि यासप् पिराप्ति वायिलाग अदे मोक्षत्तै अडैगिऱार्गळ् ऎऩ्बदु अबिप्पिरायम्।
 
 </details>
 
@@ -40,21 +50,29 @@ title = "05 यत्साङ्ख्यैः प्राप्यते"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The purport is that, by them also that Stated is reached through the process of aciring monasticism which is a result of the knowledge of the supreme Reality. Therefore, sah, he; pasyati, sees truly; yah, who; pasyati, sees; Sankhya and yoga as ekam, one, because of the identity of their results. This is the meaning. Objection: If this be so, then monasticism itself excels yoga!
+Therefore, sah, he; pasyati, sees truly; yah, who; pasyati, sees; Sankhya and yoga as ekam, one, because of the identity of their results. This is the meaning. Objection: If this be so, then monasticism itself excels yoga! Why, then, is it said, 'Among the two, Karma-yoga, however, excels renunciation of actions'; Reply: Hear the reason for this: Having is veiw the mere giving up of actions and Karma-yoga, your estion was as to which one was better of the two.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जो पुरुष अपने लिये ( कर्मोंका ) फल न चाहकर सब कर्म ईश्वरमें अर्पण करके और उसे ज्ञानप्राप्तिका उपाय मानकर उनका अनुष्ठान करते हैं वे योगी हैं उनको भी परमार्थज्ञानरूप संन्यासप्राप्तिके द्वारा ( वही मोक्षरूप फल ) मिलता है। यह अभिप्राय है।
+यह अभिप्राय है। इसलिये फलमें एकता होनेके कारण जो साङ्ख्य और योगको एक देखता है वही यथार्थ देखता है। पू₀ यदि ऐसा है तब तो कर्मयोगसे कर्मसंन्यास ही श्रेष्ठ है फिर यह कैसे कहा कि उन दोनोंमें कर्मसंन्यासकी अपेक्षा कर्मयोग श्रेष्ठ है उ₀ उसमें जो कारण है सो सुनो तुमने केवल कर्मसंन्यास और केवल कर्मयोगके अभिप्रायसे पूछा था कि उन दोनोंमें कौनसा एक कल्याणकारक है उसीके अनुरूप मैंने यह उत्तर दिया कि ज्ञानरहित कर्मसंन्यासकी अपेक्षा तो कर्मयोग ही श्रेष्ठ है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-केचिद् एव तयोरेकफलत्वं पश्यन्तीत्याशङ्क्य  
-तेषामेव सम्यग्-दर्शित्वं नेतरेषामित्याह **एकम् इति।** तिष्ठत्य् अस्मिन् न च्यवते  
-पुनर् इति व्युत्पत्तिमाश्रित्याह **मोक्षाख्यम् इति।** योग-शब्दार्थम् आह **ज्ञान-प्राप्तीति।**
+अच्प्रत्ययस्य मत्व्-अर्थत्वं गृहीत्वोक्तं **योगिन इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् साङ्गिय योगम्, कर्म योगम् इरण्डिऱ्कुम् पयऩ् ऒऩ्ऱागवे इरुप्पदाल् इरण्डुम् ऒऩ्ऱेऎऩ्ऱु पार्क्किऱाऩो अवऩ् नऩ्ऱाग अऱिन्दवऩागिऱाऩ् ऎऩ्बदु करुत्तु।
+
+इव्वाऱु कर्मयोगत्तैक् काट्टिलुम् ञाऩयोगमे मेलाऩदाय् इरुप्पदाल् ऎदऩाल् इव्वाऱु कुऱिप्पिट्टार्। तयोस्तु कर्मसंन्यासात् कर्मयोगो विशिष्यते (तयोस्तु कर्म सन्नियासात् कर्म योगा विसिष्यदे) ञाऩ योगत्तैक् काट्टिलुम् कर्मयोगमे मेल् ऎऩ्ऱु।
+
+अदिल् कारणत्तैक् केळ्। केवलम् कर्म सन्नियासम् केवलम् कर्मयोगत्तै अबिप्पिरायमागक् कॊण्डु अवै इरण्डिऩुळ् ऎदु मेलाऩदु ऎऩ्ऱु उऩ्ऩाल् केट्कप्पट्टदु। अदै वैत्तु अदऱ्कु तगुन्दवाऱु ञाऩमऱ्ऱगर्म सन्नियासत्तैक् काट्टिलुम् कर्मयोगम् मेल् ऎऩ्ऱु अदऱ्कुप् पदिल् कूऱप्पट्टदु।
 
 </details>
 
@@ -68,19 +86,19 @@ The purport is that, by them also that Stated is reached through the process of 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Why, then, is it said, 'Among the two, Karma-yoga, however, excels renunciation of actions'; Reply: Hear the reason for this: Having is veiw the mere giving up of actions and Karma-yoga, your estion was as to which one was better of the two. My answer was accordingly given that Karma-yoga excels renunciation of actions (resorted to) without Knowledge is Sankhya. This is what was meant by me. And that is indeed yoga in the highest sense. However, that which is the Vedic Karma-yoga is figuratively spoken of as yoga and renunciation since it leads to it (supreme Knowledge).
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-इसलिये फलमें एकता होनेके कारण जो साङ्ख्य और योगको एक देखता है वही यथार्थ देखता है। पू₀ यदि ऐसा है तब तो कर्मयोगसे कर्मसंन्यास ही श्रेष्ठ है फिर यह कैसे कहा कि उन दोनोंमें कर्मसंन्यासकी अपेक्षा कर्मयोग श्रेष्ठ है उ₀ उसमें जो कारण है सो सुनो तुमने केवल कर्मसंन्यास और केवल कर्मयोगके अभिप्रायसे पूछा था कि उन दोनोंमें कौनसा एक कल्याणकारक है उसीके अनुरूप मैंने यह उत्तर दिया कि ज्ञानरहित कर्मसंन्यासकी अपेक्षा तो कर्मयोग ही श्रेष्ठ है।
+My answer was accordingly given that Karma-yoga excels renunciation of actions (resorted to) without Knowledge is Sankhya. This is what was meant by me. And that is indeed yoga in the highest sense. However, that which is the Vedic Karma-yoga is figuratively spoken of as yoga and renunciation since it leads to it (supreme Knowledge).
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ये हि जिज्ञासवः सर्वाणि कर्माणि भगवत्-प्रीत्य्-अर्थत्वेन तेषां फलाभिलाषम् अकृत्वा ज्ञान-प्राप्तौ बुद्धि-शुद्धि-द्वारेणोपायत्वेनानुतिष्ठन्ति ते ऽत्र योगा विवक्ष्यन्ते। अच्प्रत्ययस्य मत्व्-अर्थत्वं गृहीत्वोक्तं **योगिन इति।**
+सर्वो ऽपि द्वैत-प्रपञ्चो न वस्तुभूतो माया-विलासत्वाद् आत्मा त्वविक्रियो ऽद्वितीयो वस्तुसन्निति प्रयोजक-ज्ञानं परमार्थ-ज्ञानं तत्-पूर्वक-संन्यास-द्वारेण कर्मिभिर् अपि तद् एव स्थानं प्राप्यम् इत्येक-फलत्वं संन्यास-कर्मयोगयोरविरुद्धमित्याह **तैरपीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩॆऩिल् ञाऩत्तुडऩ् कूडिय सन्नियासमे साङ्गियम् ऎऩ् पदु ऎऩदु अबिप्पिरायम्। अदुदाऩ् उण्मैयाऩ योगम्, अदु परमार्त्त योगम् ऎऩप्पडुम्।
 
 </details>
 
@@ -107,7 +125,13 @@ How does it lead to that; The answer is:
 
 <details><summary>आनन्दगिरिः</summary>
 
-सर्वो ऽपि द्वैत-प्रपञ्चो न वस्तुभूतो माया-विलासत्वाद् आत्मा त्वविक्रियो ऽद्वितीयो वस्तुसन्निति प्रयोजक-ज्ञानं परमार्थ-ज्ञानं तत्-पूर्वक-संन्यास-द्वारेण कर्मिभिर् अपि तद् एव स्थानं प्राप्यम् इत्येक-फलत्वं संन्यास-कर्मयोगयोरविरुद्धमित्याह **तैरपीति।** फलैकत्वे फलितम् आह **अत इति।**
+फलैकत्वे फलितम् आह **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎन्द वैदिग (निष्काम) कर्मयोगमो अदु ञाऩयोगत्तिऱ्कु सादऩमाय् इरुप्पदाल् उबसारमाग योगम् ऎऩ्ऱुम् सन्नियासम् ऎऩ्ऱुम् कूऱप्पडुगिऱदु ऎव्वाऱु अदऱ्कु सादऩमागुम् ऎऩ्बदैक् कूऱुगिऱार्।
 
 </details>
 

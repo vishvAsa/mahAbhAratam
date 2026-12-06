@@ -12,7 +12,7 @@ title = "06 कर्षयन्तः शरीरस्थम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-17.6 (And who,) acetasah, being non-discriminating; karsayantah, torture; bhuta-gramam, all the organs; sarirastham, in the body, ca, as also; torture eva, even; mam, Me; antah-sarira-stham, who reside in the body as the witness of its actions and intellect-non-adherence to My injunctions itself is 'torturing Me'; viddhi, know; tan, them; asura-niscayan, as possessed of demoniacal convictions.
+17.6 (And who,) acetasah, being non-discriminating; karsayantah, torture; bhuta-gramam, all the organs; sarirastham, in the body, ca, as also; torture eva, even; mam, Me; antah-sarira-stham, who reside in the body as the witness of its actions and intellect-non-adherence to My injunctions itself is 'torturing Me'; viddhi, know; tan, them; asura-niscayan, as possessed of demoniacal convictions. Know them so that they may be avoided. This is an instruction.
 
 </details>
 
@@ -24,7 +24,13 @@ title = "06 कर्षयन्तः शरीरस्थम्"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥17.6॥ रजोनिष्ठान्प्राधान्येन प्रदर्श्य तमोनिष्ठान्प्राधान्येन दर्शयति -- **कर्शयन्त इति।**
+॥17.6॥ रजोनिष्ठान्प्राधान्येन प्रदर्श्य तमोनिष्ठान्प्राधान्येन दर्शयति -- **कर्शयन्त इति।** कथं शरीरादिसाक्षिणमीश्वरं प्रति कृशीकरणं प्राणिनां प्रकल्प्यते तत्राह -- **मदनुशासनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अविवेगि पुरुषर्गळ् सरीरत्तिल् उळ्ळ इन्दिरिय मुदलिय करणरूबमाग परिणामम् अडैन्द पूदक्कूट्टत्तैयुम्, अव्वाऱे सरीरत्तिऩुळ् कर्मङ्गळुक्कुम् पुत्तिक्कुम् साक्षियाय् अन्द रात्मरूबमाय् उळ्ळ ईस्वरऩाग उळ्ळ ऎऩ्ऩैयुम् मॆलिवडैयच् चॆय्गिऱार्गळ्। ऎऩ्ऩुडैय कट्टळैयै मीऱुदले (सॆय् यामल् इरुत्तले) ऎऩ्ऩै मॆलियच् चॆय्वदागुम्। इव्वाऱु ऎऩ्ऩै मॆलिय सॆय्बवर्गळागिय अवर्गळुक्कु आसुरमाऩदु निच्चयम् उण्डागुम्। अदै परिहारम् सॆय्वदऱ्काग अदै अऱिवाय् ऎऩ्बदु उबदेसम्।
 
 </details>
 
@@ -38,7 +44,13 @@ title = "06 कर्षयन्तः शरीरस्थम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Know them so that they may be avoided. This is an instruction. The liking of persons possessing the alities of sattva, rajas and tamas for foods that are divided into three groups, viz succulent, oleaginous, etc., is respectively being shown here so that, by knowing the presence of the alities of sattva, rajas and tamas (in oneself) from the indications of the degree of one's preference for particular foods as are succulent, oleaginous, etc., one may avoid foods having the characteristics of rajas and tamas, and accept food with the characteristics of sattva. Similarly, sacrifices etc. also are being explained here under three categories according to the distinguishing ality of sattva etc. So that one may reject those known to be born of rajas and tamas, and undertake only those born of sattva.
+The liking of persons possessing the alities of sattva, rajas and tamas for foods that are divided into three groups, viz succulent, oleaginous, etc., is respectively being shown here so that, by knowing the presence of the alities of sattva, rajas and tamas (in oneself) from the indications of the degree of one's preference for particular foods as are succulent, oleaginous, etc., one may avoid foods having the characteristics of rajas and tamas, and accept food with the characteristics of sattva.
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सुवै, नॆय् मुदलिय आहारङ्गळिल् तऩक्कु ऎदिल् अदिग पिरियम् उळ्ळदो अदै लक्षणमागक् (लिङ्गमागक्) कॊण्डु तऩक्कु सात्वीगमा? राजसमा? तामसमा? ऎदु उळ्ळदु ऎऩ्ऱु अऱिन्दु राजस, तामस लिङ्गङ्गळ् उळ्ळ आहारत्तैत् तविर्त्तु सात्वीग लिङ्गमुळ्ळ आगारत्तैक् कॊळ्ळुवदऱ्कागवुम् इङ्गु सुवै, नॆय् मुदलियवैगळ् मूऩ्ऱु वगैगळाग पिरिक्कप्पट्ट आहारङ्गळिल् मुऱैयाग सात्वीग, राजस मेलुम् तामस पुरुषर्गळुडैय तऩित्तऩ्मैयाऩ विरुप्पत्तैक् काण्बिक् कप्पडुगिऱदु। अव्वाऱे सात्वीग मुदलिय कुणङ्गळिऩ् पेदङ्गळिऩाल् यक्ञम् मुदलियवैगळिऩ् पेदङ्गळुम् कूऱप्पट्टदु। एऩ् ऎऩिल् राजस, तामस यक्ञादिगळै अऱिन्दु ऎव्वाऱु अदै मऩिदर्गळ् तविर्प्पदु ऎऩ्ऱु अऱिन्दु सात्वीग यक्ञादिगळैये सॆय्यवेण्डुम् ऎऩ्बदु इदऩ् पॊरुळ्।
 
 </details>
 
@@ -51,28 +63,15 @@ Know them so that they may be avoided. This is an instruction. The liking of per
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-जिनका असुरोंकासा निश्चय हो; वे आसुरी निश्चयवाले कहलाते हैं।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-कथं शरीरादिसाक्षिणमीश्वरं प्रति कृशीकरणं प्राणिनां प्रकल्प्यते तत्राह -- **मदनुशासनेति।**
+Similarly, sacrifices etc. also are being explained here under three categories according to the distinguishing ality of sattva etc. So that one may reject those known to be born of rajas and tamas, and undertake only those born of sattva.
 
 </details>
-
-</details>
-
-  
-आह --,
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उनका सङ्ग त्याग करनेके लिये तू उनको जान; यह उपदेश है।
+जिनका असुरोंकासा निश्चय हो; वे आसुरी निश्चयवाले कहलाते हैं। उनका सङ्ग त्याग करनेके लिये तू उनको जान; यह उपदेश है।
 
 </details>
 
@@ -83,6 +82,9 @@ Know them so that they may be avoided. This is an instruction. The liking of per
 </details>
 
 </details>
+
+  
+आह --,
 
 </details>
 

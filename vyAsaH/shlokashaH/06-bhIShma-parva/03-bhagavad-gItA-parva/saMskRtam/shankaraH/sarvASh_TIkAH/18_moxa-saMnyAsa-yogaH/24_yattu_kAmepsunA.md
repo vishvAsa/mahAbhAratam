@@ -10,7 +10,7 @@ title = "24 यत्तु कामेप्सुना"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.24 But tat, that; karma, action; udahrtam, is said to be; rajasam, born of rajas; yat, which; is kriyate, done; kamepsuna by one desirous of results; va, or; saahankarena, by one who is egotistic; and bahulaayasam, which is highly strenuous, accomplished by the agent with great effort. 'Egotistic' is not used in contrast to knowledge of Truth. What then; It is used in contrast to the absence of egotism in an ordinary person versed in the Vedic path.
+18.24 But tat, that; karma, action; udahrtam, is said to be; rajasam, born of rajas; yat, which; is kriyate, done; kamepsuna by one desirous of results; va, or; saahankarena, by one who is egotistic; and bahulaayasam, which is highly strenuous, accomplished by the agent with great effort. 'Egotistic' is not used in contrast to knowledge of Truth.
 
 </details>
 
@@ -26,6 +26,14 @@ title = "24 यत्तु कामेप्सुना"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पोगरूब पलत्तिल् इच्चै उडैयवऩाय् अल्लदु अहङ् गारत्तुडऩ् कूडियवऩाय् उळ्ळवऩाल् सॆय्यप्पडुम् कर्मम्-
+
+इन्द स्लोगत्तिल् कूऱिय अहङ्गारत्तुडऩ् ऎऩ्ऱु कूऱि यदु तत्तुव ञाऩत्तै अबेक्षित्तुक् कूऱविल्लै। एऩ् ऎऩिल् वेद सास्तिरत्तै अऱिन्द लौगिगर्गळुडैय अहङ्गा रत्तै अबेक्षित्तुक् कूऱप्पट्टदागुम्। ऎवऩॊरुवऩ् उण् मैयाऩ (परमार्त्त)अहङ्गारम् अऱ्ऱ आत्मवित्तो अन्द आत्मावै अऱिन्दवऩुक्कु कामत्तिल् उळ्ळ इच्चैयाल् मिगुन्द पिरयासैयुडऩ् कूडिय कर्त्तिरुत्तुवमाऩदु किडैयादु।
+
+</details>
+
 </details>
 
   
@@ -36,7 +44,7 @@ title = "24 यत्तु कामेप्सुना"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For in the case of the knower of the Self, who is not egotistic in the real sense, there is no estion of his being desirous of results or of being an agent of actions reiring great effort. Even of actions born of sattva, the agent is one who has not realized the Self and is possessed of egoism; what to speak of actions born of rajas and tamas!
+What then; It is used in contrast to the absence of egotism in an ordinary person versed in the Vedic path. For in the case of the knower of the Self, who is not egotistic in the real sense, there is no estion of his being desirous of results or of being an agent of actions reiring great effort.
 
 </details>
 
@@ -62,13 +70,27 @@ For in the case of the knower of the Self, who is not egotistic in the real sens
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In common parlance, a person versed in the Vedic path, even though not possessing knowledge of the Self, is spoken of as being free from egotism thus-'This Brahmana is free from egotism'.
+Even of actions born of sattva, the agent is one who has not realized the Self and is possessed of egoism; what to speak of actions born of rajas and tamas! In common parlance, a person versed in the Vedic path, even though not possessing knowledge of the Self, is spoken of as being free from egotism thus-'This Brahmana is free from egotism'.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 सात्त्विक कर्मका भी कर्ता; आत्मतत्त्वको न जाननेवाला अहंकारयुक्त मनुष्य ही होता है; फिर राजसतामस कर्मोंके कर्ताकी तो बात ही क्या है संसारमें आत्मतत्त्वको न जाननेवाला भी; वेदशास्त्रका ज्ञाता पुरुष निरहंकारी कहा जाता है। जैसे अमुक ब्राह्मण निरहंकारी है ऐसा प्रयोग होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विशेषणान्तर-वशाद् एव तत्त्व-विदो निवारितत्वान्न तद् अपेक्षम् इदं विशेषणमित्य् अर्थः। साहंकारस्यैव राजसे कर्मणि कर्तृत्वम् इत्य् एतत् कैमुतिक-न्यायेन साधयति -- **सात्त्विकस्येति।** नन्व् आत्म-विदो ऽन्यस्य निरहंकारत्वायोगात् कथं तद् अपेक्षया साहंकारेणेत्युक्तं तत्राह -- **लोक इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सात्विग कर्मावैच् चॆय्युम् अक्ञाऩियागिय कर्त्ता (आत्मदत्तुवत्तै अऱियादवऩ्) अहङ्गारत्तुडऩ् कूडियवऩागिऱाऩ्। अव्वाऱु इरुक्कुम्बॊऴुदु राजस, तामस कर्त्ताक्कळैप् पऱ्ऱि कूऱवुम् वेण्डुमो?
+
+उलगिल् आत्मदत्तुवत्तै अऱियादवऩै इन्द पिराह्मणऩ् सास्तिरत्तै अऱिन्दवऩ्, अहङ्गारमऱ्ऱवऩ् ऎऩ्ऱु कूऱु किऱार्गळ्। आगैयाल् अदै अबेक्षित्तु अहङ्गारत्तुडऩ् कूडिय कर्त्ता ऎऩ्ऱु कूऱप्पट्टदु। पुऩ:ऎऩ्ऱ सॊल्लाऩदु अन्द पादत्तै मुडिप्पदऱ्काग ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -94,9 +116,9 @@ Therefore, 'sahan-karena va' is said in contrast to him only. Punah (again) is u
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-विशेषणान्तर-वशाद् एव तत्त्व-विदो निवारितत्वान्न तद् अपेक्षम् इदं विशेषणमित्य् अर्थः। साहंकारस्यैव राजसे कर्मणि कर्तृत्वम् इत्य् एतत् कैमुतिक-न्यायेन साधयति -- **सात्त्विकस्येति।** नन्व् आत्म-विदो ऽन्यस्य निरहंकारत्वायोगात् कथं तद् अपेक्षया साहंकारेणेत्युक्तं तत्राह -- **लोक इति।**
+कर्त्तावाल् मिगुन्द पिरयासैयुडऩ् ऎन्द कर्ममाऩदु सॆय् यप्पडुगिऱदो अदु राजसम् ऎऩप्पडुम्।
 
 </details>
 

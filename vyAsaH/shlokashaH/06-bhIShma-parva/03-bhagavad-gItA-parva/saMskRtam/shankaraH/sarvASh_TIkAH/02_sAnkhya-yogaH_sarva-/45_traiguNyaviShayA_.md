@@ -24,13 +24,17 @@ title = "45 त्रैगुण्यविषया वेदा"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.45॥ अविवेकिनाम् अपि वेदाभ्यासवतां विवेक-बुद्धिर् उदेष्य्-अतीत्याशङ्क्याह **य एवम् इति।** तर्हि वेदार्थतया कामात्मता प्रशस्तेत्याशङ्क्याह **निस्त्रैगुण्य इति।**
+॥2.45॥ अविवेकिनाम् अपि वेदाभ्यासवतां विवेक-बुद्धिर् उदेष्य्-अतीत्याशङ्क्याह **य एवम् इति।** तर्हि वेदार्थतया कामात्मता प्रशस्तेत्याशङ्क्याह **निस्त्रैगुण्य इति।** भवेति पदं निर्द्वन्द्वादि-विशेषणेष्व् अपि प्रत्येकं संबध्यते। त्रयाणां सत्त्वादीनां गुणानां पुण्य-पाप-व्यामिश्र-कर्म तत्-फल-संबन्ध-लक्षणः समाहारस् त्रैगुण्यमित्य् अङ्गीकृत्य व्याचष्टे **संसार इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वेदमाऩदु त्रैगुण्यविषयमाय् इरुक्किऱदु, एऩॆऩ्ऱाल् मुक्कुणङ्गळिऩ् कारिय रूबमाऩ संसारत्तैप् पिरगासम् सॆय्वदाय् इरुप्पदाल्, (कर्मगाण्डम्) हे ! अर्जुऩा! (नी निस्त् रैगुण्यो असंसारि) आवाय्। मेलुम् काममऱ्ऱवऩाय् आवाय्।
 
 </details>
 
 </details>
-
-
 
 त्वं तु **निस्त्रैगुण्यो भव अर्जुन** निष्-कामो भव इत्यर्थः।
 
@@ -40,7 +44,7 @@ title = "45 त्रैगुण्यविषया वेदा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But you bhava, become; nistraigunyah, free from the three alities, i.e. be free from desires. \[There is a seeming conflict between the advices to be free from the three alities and to be ever-poised in the ality of sattva. Hence, the Commentator takes the phrase nistraigunya to mean niskama, free from desires.\] (Be) nirdvandvah, free from the pairs of duality by the word dvandva, duality, are meant the conflicting pairs \[Of heat and cold, etc.\] which are the causes of happiness and sorrow; you become free from them. \[From heat, cold, etc. That is, forbear them.\] You become nitya-sattvasthah, ever-poised in the ality of sattva; (and) so also niryoga-ksemah, without (desire for) acisition and protection. Yoga means acisition of what one has not, and ksema means the protection of what one has. For one who as 'acisition and protection' foremost in his mind, it is difficult to seek Liberation.
+But you bhava, become; nistraigunyah, free from the three alities, i.e. be free from desires. \[There is a seeming conflict between the advices to be free from the three alities and to be ever-poised in the ality of sattva. Hence, the Commentator takes the phrase nistraigunya to mean niskama, free from desires.\] (Be) nirdvandvah, free from the pairs of duality by the word dvandva, duality, are meant the conflicting pairs \[Of heat and cold, etc.\] which are the causes of happiness and sorrow; you become free from them.
 
 </details>
 
@@ -52,7 +56,13 @@ But you bhava, become; nistraigunyah, free from the three alities, i.e. be free 
 
 <details><summary>आनन्दगिरिः</summary>
 
-भवेति पदं निर्द्वन्द्वादि-विशेषणेष्व् अपि प्रत्येकं संबध्यते। त्रयाणां सत्त्वादीनां गुणानां पुण्य-पाप-व्यामिश्र-कर्म तत्-फल-संबन्ध-लक्षणः समाहारस् त्रैगुण्यमित्य् अङ्गीकृत्य व्याचष्टे **संसार इति।** वेद-शब्देनात्र कर्म-काण्डम् एव गृह्यते तद् अभ्यासवतां तद् अर्थानुष्ठान-द्वारा संसार-ध्रौव्यान्न विवेकावसरो ऽस्तीत्यर्थः। तर्हि संसार-परिवर्जनार्थं विवेक-सिद्धये किं कर्तव्यम् इत्याशङ्क्याह  **त्वं त्विति।** कथं निस्त्रैगुण्यो भवेति गुण-त्रय-राहित्यं विधीयते नित्य-सत्त्वस्थो भवेति वाक्य-शेष-विरोधाद् इत्याशङ्क्याह **निष्काम** **इति।** सप्रतिपक्षत्वं परस्पर-विरोधित्वं पदार्थौ शीतोष्णादि-लक्षणौ।
+वेद-शब्देनात्र कर्म-काण्डम् एव गृह्यते तद् अभ्यासवतां तद् अर्थानुष्ठान-द्वारा संसार-ध्रौव्यान्न विवेकावसरो ऽस्तीत्यर्थः। तर्हि संसार-परिवर्जनार्थं विवेक-सिद्धये किं कर्तव्यम् इत्याशङ्क्याह  **त्वं त्विति।** कथं निस्त्रैगुण्यो भवेति गुण-त्रय-राहित्यं विधीयते नित्य-सत्त्वस्थो भवेति वाक्य-शेष-विरोधाद् इत्याशङ्क्याह **निष्काम** **इति।** सप्रतिपक्षत्वं परस्पर-विरोधित्वं पदार्थौ शीतोष्णादि-लक्षणौ।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(निर्दुवन्द:) ऎऩ्ऱाल् सुग तुक्कङ्गळुक्कु कारणमायुम्, परस्पर विरोदियाऩ इरट्टैप् पदार्त्तङ्गळै त्वन्द्वम् ऎऩ्गिऱोम्। तुवन्दुवम् अऱ्ऱदु (निर्दुवन्दग: ) नी तुवन्दुवम् अऱ्ऱवऩायुम्, ऎप्पॊऴुदुम् सत्वगुणत्तै आच्रियत्तवऩायुम् इरु।
 
 </details>
 
@@ -66,7 +76,7 @@ But you bhava, become; nistraigunyah, free from the three alities, i.e. be free 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence, you be free from acisition and protection.
+\[From heat, cold, etc. That is, forbear them.\] You become nitya-sattvasthah, ever-poised in the ality of sattva; (and) so also niryoga-ksemah, without (desire for) acisition and protection. Yoga means acisition of what one has not, and ksema means the protection of what one has. For one who as 'acisition and protection' foremost in his mind, it is difficult to seek Liberation. Hence, you be free from acisition and protection.
 
 </details>
 
@@ -80,6 +90,12 @@ Hence, you be free from acisition and protection.
 
 निष्कामत्वे द्वन्द्वान् निर्गतत्वं  
 शीतोष्णादि-सहिष्णुत्वं हेतुम् उक्त्वा तत्रापि हेत्व्-अपेक्षायां सदा सत्व-गुणाश्रितत्वं हेतुम् आह **नित्येति।** योग-क्षेम-व्यापृत-चेतसो रजस्-तमोभ्यामसंस्पृष्टे सत्त्व-मात्रे समाश्रितत्वमशक्यमित्याशङ्क्याह **तथेति।** योग-क्षेमयोर् जीवन-हेतुतया पुरुषार्थ-साधनत्वान्निर्योगक्षेमो भवेति कुतो विधिर् इत्य् आशङ्क्याह **योगेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेयोगक्षेमम् अऱ्ऱवऩायिरु। अडैयप्पडाद वस्तुवै अडैवदे योगम्। अडैन्द वस्तुवैक् काप्पाऱ्ऱु तल् क्षेमम्। योगक्षेमत्तै पिरदाऩमाय् निऩैप्पवर्गळुक्कु च्रेयस् मार्क्कत्तिल् पिरविर्त्तित्तल् मिगक्कडिऩमागुम्। आगैयाल् योगक्षेमम् अऱ्ऱवऩाय् इरु।
 
 </details>
 
@@ -105,6 +121,12 @@ And also be atmavan, self-collected, vigilant. This is the advice given to you w
 
 योग-क्षेम-प्रधानत्वं सर्वस्य स्वारसिकम् इति ततो निर्गमनमशक्यमित्याशङ्क्याह **आत्मवान् इति।** अप्रमादो मनसो विषय-पार-वश्य-शून्यत्वम्। अथ यथोक्तोपदेशस्य मुमुक्षु-विषयत्वाद् अर्जुनस्य मुमुक्षुत्वम् इह विवक्षितम् इति नेत्य् आह **एष इति।  
 **
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+(आत्मावाऩ् पव) ऎऩिल् एमाऱ्ऱम् अऱ्ऱवऩाय् इरु। नी स्वदर् मत्तै अऩुष्टिक्कुम्बॊऴुदु (उऩ्ऩुडैय निलै ऎव्वाऱु इरुक्कवेण्डुम् ऎऩ्ऱ) उबदेसम् इदुवागुम्।
 
 </details>
 

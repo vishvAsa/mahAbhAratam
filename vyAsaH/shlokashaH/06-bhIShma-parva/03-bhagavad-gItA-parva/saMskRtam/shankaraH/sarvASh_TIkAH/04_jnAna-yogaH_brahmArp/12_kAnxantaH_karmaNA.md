@@ -12,19 +12,29 @@ title = "12 काङ्क्षन्तः कर्मणाम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.12 Kanksantah, longing for, praying for; siddim, fruition, fructification of the results; karmanam, of actions; yajante, they worship; iha, here, in this world; devatah, the gods, Indra, Fire and others- which accords with the Upanisadic text, 'While he who worships another god thinking, "He is one, and I am another," does not know. He is like an animal to the gods' (Br. 1.4.10). \[This text points out that the reason for adoring other deties is the ignorance of the Self, which gives rise to the ideas of difference between the worshipped and the worshipper. As animals are beneficial to human beings, so also is the sacrificer to the gods, because through oblations he works for their pleasure!\] Hi, for, in the case of those, indeed, who sacrifice to other gods and long for results; (siddhih, success; karmaja, from action;) bhavati, comes; ksiparm, ickly; manuse-loke, in the human world, because the authority of the scriptures extends only over the human world.
+4.12 Kanksantah, longing for, praying for; siddim, fruition, fructification of the results; karmanam, of actions; yajante, they worship; iha, here, in this world; devatah, the gods, Indra, Fire and others- which accords with the Upanisadic text, 'While he who worships another god thinking, "He is one, and I am another," does not know. He is like an animal to the gods' (Br. 1.4.10).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥4.12॥
+॥4.12॥ यदि रागादि दोषोंका अभाव होनेके कारण सभी प्राणियोंपर आप ईश्वरकी दया समान है एवं आप सब फल देनेमें समर्थ भी हैं तो फिर सभी मनुष्य मुमुक्षु होकर यह सारा विश्व वासुदेवरूप है इस प्रकारके ज्ञानसे केवल आपको ही क्यों नहीं भजते इसका कारण सुन कर्मोंकी सिद्धि चाहनेवाले अर्थात् फलप्राप्तिकी कामना करनेवाले मनुष्य इस लोकमें इन्द्र अग्नि आदि देवोंकी पूजा किया करते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥4.12॥ अनुग्राह्याणां ज्ञान-कर्मानुरोधेन भगवता तेष्वनुग्रह-विधानात् तस्य रागद्वेषौ यदि न भवतस् तर्हि तस्य रागाद्य्-अभावाद् एव सर्वेषु प्राणिष्वनुग्रहेच्छा तुल्या प्राप्ता न च तस्यां सत्याम् एव फलस्याल्पीयसः संपादने सामर्थ्यं न तु भगवतो महतो मोक्षाख्यस्य फलस्य प्रदाने ऽशक्तिर् इति युक्तम् अप्रतिहत-ज्ञानेच्छा-क्रिया-शक्ति-मतस् तव सर्व-फल-प्रदान-सामर्थ्यात् तथाच यथोक्तानुजिघृक्षायां सत्यां त्वयि च यथोक्त-सामर्थ्यवति सति सर्वे फल्गुफलाद् अभ्युदयाद् विमुखा मोक्षमेवापेक्षमाणा ज्ञानेन त्वामेव किम् इति न प्रतिपद्येरन्निति चोदयति **यद् ईति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कर्मबलत्तिल् इच्चै उडैय मऩिदर्गळ् इन्द लोगत्तिल् इन्दिरऩ्, अक्नि मुदलिय तेवदैगळुक्कु पूजै सॆय्गिऱार्गळ्।
+
+अद यो अऩ्याम् तेवदामुबास्ते अऩ्यो असावाऩ्यो अहमस्मीदि न स वेदयदा पसुरेवम् स तेवाऩाम्, सुरुदियिल् इव्वाऱु कूऱप्पट्टुळ्ळदु। इन्द पावऩैयुडऩ् ऎवर्गळ् मऱ्ऱदेवदैगळै पूजै सॆय्गिऱार्गळो अवर्गळ्।
+
+अन्द तेवदै वेऱु नाऩ् वेऱु ऎऩ्ऱु कॊञ्जमुम् अऱियाद ताल् मऩिदर्गळुक्कु आडु, माडु मुदलियवै ऎव्वाऱो अव्वाऱे तेवदैगळुक्कु आगिऱार्गळ्।
 
 </details>
 
@@ -35,15 +45,15 @@ title = "12 काङ्क्षन्तः कर्मणाम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-By the specific statement, 'For, in the human world, success comes ickly,' the Lord shows that results of actions can accrue even in the other worlds.
+श्रुतिमें कहा है कि जो अन्य देवताकी इस भावसे उपासना करता है कि वह ( देवता ) दूसरा है और मैं ( उपासक ) दूसरा हूँ वह कुछ नहीं जानता जैसे पशु होता है वैसे ही वह देवताओंका पशु है।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-यदि रागादि दोषोंका अभाव होनेके कारण सभी प्राणियोंपर आप ईश्वरकी दया समान है एवं आप सब फल देनेमें समर्थ भी हैं तो फिर सभी मनुष्य मुमुक्षु होकर यह सारा विश्व वासुदेवरूप है इस प्रकारके ज्ञानसे केवल आपको ही क्यों नहीं भजते इसका कारण सुन कर्मोंकी सिद्धि चाहनेवाले अर्थात् फलप्राप्तिकी कामना करनेवाले मनुष्य इस लोकमें इन्द्र अग्नि आदि देवोंकी पूजा किया करते हैं। श्रुतिमें कहा है कि जो अन्य देवताकी इस भावसे उपासना करता है कि वह ( देवता ) दूसरा है और मैं ( उपासक ) दूसरा हूँ वह कुछ नहीं जानता जैसे पशु होता है वैसे ही वह देवताओंका पशु है।
+वेऱुबलत्तिल् इच्चै उडैयवर्गळागि वेऱु तेवदैगञक्कु पूजै सॆय्गिऱमऩिदर्गळुक्कु इन्द मऩिद उलगत्तिल् विरै वागवे पलऩ् किडैक्किऱदु। एऩॆऩिल् मऩिद लोगत्तिल् ताऩ् सास्तिरत्तिऱ्कु अदिगारम् उळ्ळदु।
 
 </details>
 
@@ -57,6 +67,12 @@ By the specific statement, 'For, in the human world, success comes ickly,' the L
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+\[This text points out that the reason for adoring other deties is the ignorance of the Self, which gives rise to the ideas of difference between the worshipped and the worshipper. As animals are beneficial to human beings, so also is the sacrificer to the gods, because through oblations he works for their pleasure!\] Hi, for, in the case of those, indeed, who sacrifice to other gods and long for results; (siddhih, success; karmaja, from action;) bhavati, comes; ksiparm, ickly; manuse-loke, in the human world, because the authority of the scriptures extends only over the human world. By the specific statement, 'For, in the human world, success comes ickly,' the Lord shows that results of actions can accrue even in the other worlds. The difference lies in this that, in the human world eligibility for \[Ast. and A.A. omit 'adhikara, elegibility for', and read karmani.-Tr.\] actions is according to castes, stages of life, etc. The fruition of the results of those actions of persons who are eligible according to castes, stages of life, etc. comes ickly.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 ऐसे उन भिन्नरूपसे देवताओंका पूजन करनेवाले फलेच्छुक मनुष्योंकी इस मनुष्यलोकमें ( कर्मसे उत्पन्न हुई ) सिद्धि शीघ्र ही हो जाती है क्योंकि मनुष्यलोकमें शास्त्रका अधिकार है ( यह विशेषता है )। क्षिप्रं हि मानुषे लोके इस वाक्यमें क्षिप्र विशेषणसे भगवान् अन्य लोकोंमें भी कर्मफलकी सिद्धि दिखलाते हैं।
@@ -66,9 +82,15 @@ By the specific statement, 'For, in the human world, success comes ickly,' the L
 <details><summary>आनन्दगिरिः</summary>
 
 मोक्षापेक्षाभावात् तद् उपाय-भूत-ज्ञानाद् अपि वैमुख्याद् भगवत्-प्राप्त्य्-अभावे हेतुमभिदधानः समाधत्ते **शृण्व् इति।** कर्म-फल-सिद्धिम् इच्छता किम् इति मानुषे लोके देवता-पूजनम् इष्यते तत्राह **क्षिप्रं हीति।** कर्म-फल-संपत्त्य्-अर्थिनां यष्टृयष्टव्य-विभाग-दर्शिनां तद् दर्शने कारणम् आत्म-ज्ञानमित्य् अत्र  
-बृहद्-आरण्यक-श्रुति-मुदाहरति **अथेति।** अविद्या-प्रकरणोपक्रमार्थमथेत्युक्तम्। उपासनं भेददर्शनमित्य् अनूद्य कारणम् आत्माज्ञानं न तत्रेति दर्शयति **नेति।** यथास्मद्-आदीनां हल-वहनादिना पशुरुपकरोत्य् एवम् अज्ञो देवादीनां यागादिभिर् उपकरोतीत्याह **यथेति।** किम् इति ते फलाकाङ्क्षिणो भिन्न-देवता-याजिनो ज्ञान-मार्गं नापेक्षन्ते तत्रोत्तरार्धमुत्तरत्वेन योजयति **तेषामित्यादिना।** यस्माद् यथोक्तानाम् अधिकारिणां कर्म-प्रयुक्तं फलं लोक-विशेषे झटिति सिध्यति तस्मात्तेषां मोक्ष-मार्गाद् अस्ति वैमुख्यम् इत्यर्थः। मानुष-लोक-विशेषणं किमर्थमित्याशङ्क्याह **मनुष्य-लोके हीति।** लोकान्तरेषु तर्हि कर्म-फल-सिद्धिर् नास्तीत्याशङ्क्य  
-क्षि-प्रविशेषणस्य तात्पर्यम् आह **क्षिप्रम् इति।** क्वचित् कर्म-फल-सिद्धिर् अविलम्बेन भवत्य् अन्यत्र तु विलम्बेनेति विभागे को हेतुर् इत्य् आशङ्क्य सामग्री-भावाभावाभ्यामित्याह **मानुष इति।** मनुष्य-लोके कर्म-फल-सिद्धेः शैघ्र्यात्  
-तद् अभिमुखानां ज्ञानमार्गवैमुख्यं प्रायिकमित्युपसंहरति **तेषामिति।**
+बृहद्-आरण्यक-श्रुति-मुदाहरति **अथेति।** अविद्या-प्रकरणोपक्रमार्थमथेत्युक्तम्। उपासनं भेददर्शनमित्य् अनूद्य कारणम् आत्माज्ञानं न तत्रेति दर्शयति **नेति।** यथास्मद्-आदीनां हल-वहनादिना पशुरुपकरोत्य् एवम् अज्ञो देवादीनां यागादिभिर् उपकरोतीत्याह **यथेति।** किम् इति ते फलाकाङ्क्षिणो भिन्न-देवता-याजिनो ज्ञान-मार्गं नापेक्षन्ते तत्रोत्तरार्धमुत्तरत्वेन योजयति **तेषामित्यादिना।** यस्माद् यथोक्तानाम् अधिकारिणां कर्म-प्रयुक्तं फलं लोक-विशेषे झटिति सिध्यति तस्मात्तेषां मोक्ष-मार्गाद् अस्ति वैमुख्यम् इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऩिदलोगत्तिल् ऎङ्गु विरैवाग ऎऩ्ऱविसेषणत्तिऩाल् मऱ्ऱलोगङ्गळिलुम् कूड कर्मबलऩ्गळ् एऱ्पडुम् ऎऩ्बदै पगवाऩ् काण्बिक्किऱार्।
+
+मऩिदलोगत्तिल् वर्णाच्रम मुदलियवैक्कु तगुन्दवाऱु कर्मत्तिल् अदिगारम् इरुत्तले अन्द विसेषणम्, अन्द वर्णाच्रम मुदलियवऱ्ऱिल् अदिगारमुडैयवऩुडैय कर्मत्तिऱ्कु एऱ्प कर्मत्तिऩाल् एऱ्पडुम् पलऩ् विरैवागवे सित्तिक्किऱदु।
 
 </details>
 
@@ -83,7 +105,7 @@ By the specific statement, 'For, in the human world, success comes ickly,' the L
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The difference lies in this that, in the human world eligibility for \[Ast. and A.A. omit 'adhikara, elegibility for', and read karmani.-Tr.\] actions is according to castes, stages of life, etc. The fruition of the results of those actions of persons who are eligible according to castes, stages of life, etc. comes ickly.
+What is the reason for the rule that the competence for rites and duties according to castes, stages of life, etc. obtains only in the human world, but not in the other worlds; Or:-It has been said, 'Human beings, having such divisions as castes, stages of life, etc., follow My path in every way.' For what reason, again, do they as a rule follow Your path alone, but not of others; This is being answered:
 
 </details>
 
@@ -93,18 +115,28 @@ The difference lies in this that, in the human world eligibility for \[Ast. and 
 
 </details>
 
+<details><summary>आनन्दगिरिः</summary>
+
+मानुष-लोक-विशेषणं किमर्थमित्याशङ्क्याह **मनुष्य-लोके हीति।** लोकान्तरेषु तर्हि कर्म-फल-सिद्धिर् नास्तीत्याशङ्क्य  
+क्षि-प्रविशेषणस्य तात्पर्यम् आह **क्षिप्रम् इति।** क्वचित् कर्म-फल-सिद्धिर् अविलम्बेन भवत्य् अन्यत्र तु विलम्बेनेति विभागे को हेतुर् इत्य् आशङ्क्य सामग्री-भावाभावाभ्यामित्याह **मानुष इति।** मनुष्य-लोके कर्म-फल-सिद्धेः शैघ्र्यात्  
+तद् अभिमुखानां ज्ञानमार्गवैमुख्यं प्रायिकमित्युपसंहरति **तेषामिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मऩिदलोगत्तिल् मात्तिरमे वर्णाच्रम कर्मङ्गळुक्कु अदिगारि। आऩाल् मऱ्ऱलोगङ्गळिल् इल्लै ऎऩ् पदु नियमम्। इन्द नियमम् ऎन्द निमित्तत्ताल्-
+
+अल्लदु वर्णाच्रमादि विबागङ्गळुडैय मऩिदऩ् ऎप्पॊऴु तुम् ऎऩ् मार्क्कत्तैये अऩुसरिक्किऩ्ऱाऩ् ऎऩ्ऱु कूऱिऩीर्गळ्। मऱु पडियुम् नियममाग ऎऩ्ऩुडैय मार्क्कत्तै अऩुसरिक्कामल् मऱ्ऱमार्क्कत्तिल् ईडुबडुगिऩ्ऱऩर् ऎऩ्ऱु ऎन्द कारणत्तैक् कॊण्डु कूऱि अरुळिऩीर्गळ् ऎऩ्ऱाल् कूऱुगिऱेऩ्-
+
+</details>
+
 </details>
 
   
 कस्मात् पुनः कारणात् नियमेन तवैव वर्त्म अनुवर्तन्ते न अन्यस्य इति उच्यते
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-What is the reason for the rule that the competence for rites and duties according to castes, stages of life, etc. obtains only in the human world, but not in the other worlds; Or:-It has been said, 'Human beings, having such divisions as castes, stages of life, etc., follow My path in every way.' For what reason, again, do they as a rule follow Your path alone, but not of others; This is being answered:
-
-</details>
 
 <details><summary>हरिकृष्णदासः</summary>
 

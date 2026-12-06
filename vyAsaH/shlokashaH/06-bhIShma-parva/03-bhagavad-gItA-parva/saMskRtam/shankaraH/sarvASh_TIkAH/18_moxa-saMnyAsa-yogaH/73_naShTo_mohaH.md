@@ -25,7 +25,13 @@ title = "73 नष्टो मोहः"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.73॥
+॥18.73॥ प्रेमोपदिष्टात्मज्ञानस्य अज्ञानसंदेहविपर्यासरहितस्य पृष्टस्य भगवदनुग्रहप्राप्तिकथनेन भगवन्तं परितोषयिष्यन्नर्जुनो विज्ञापितवानित्याह -- **अर्जुन इति।** अज्ञानोत्थस्याविवेकस्य नष्टत्वमेव स्पष्टयति -- **समस्त** **इति।** स्वयंज्योतिषि प्रतीचि ब्रह्मण्यविद्याभ्रमं विद्यापनयति नाविदितं प्रकाशयतीति मत्वाह -- **स्मृतिश्चेति।** स्मृतिलाभे किं स्यादिति चेत्तदाह -- **यस्या इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे अच्युद! ऎऩ्ऩुडैय अक्ञाऩत्तिऩाल् उण्डाऩ मोहमाऩदु ऎल्ला संसार रूब अनर्त्तङ्गळुक्कुम् कारण माय् इरुन्ददु। अदैक् कडप्पदु कडलैत् ताण्डुवदु पोल् मिग वुम् कडिऩमाऩदु। अन्द अक्ञाऩ मोहमाऩदु नष्ट्टमागि विट्टदु। तङ्गळुडैय करुणैयिऩाल् आत्मदत्तुव विष यत्तै अडैन्देऩ्। अदै अडैन्ददाल् ऎल्ला मुडिच्चुगळिलि रुन्दु (सन्देहङ्गळ् ऎऩ्ऩुम् मुडिच्चिलिरुन्दु) विडुबट्टेऩ्। उऩ्ऩुडैय पिरसादत्तै आच्रयित्तिऩालेये पॆऱप्पट्टेऩ्।
 
 </details>
 
@@ -38,13 +44,25 @@ title = "73 नष्टो मोहः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-By this estion about the destruction of delusion and the answer to it, it becomes conclusively revealed that the fruit derived from understanding the import of the entire Scripture is this much alone-which is the destruction of delusion arising from ignorance and the regaining of the memory about the Self. And similarly, in the Upanisadic text beginning with 'I grieve because I am not a knower of the Self' (Ch. 7.1.3), it is shown that all bonds become destroyed when the Self is realized.
+By this estion about the destruction of delusion and the answer to it, it becomes conclusively revealed that the fruit derived from understanding the import of the entire Scripture is this much alone-which is the destruction of delusion arising from ignorance and the regaining of the memory about the Self.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 इस मोहनाशविषयक प्रश्नोत्तरसे यह बात निश्चितरूपसे दिखलायी गयी है कि जो यह अज्ञानजनित मोहका नाश और आत्मविषयक स्मृतिका लाभ है; बस; इतना ही समस्त शास्त्रोंके अर्थज्ञानका फल है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+मोहनाशे स्मृतिप्रतिलम्भे चासाधारणं कारणमाह -- **त्वत्प्रसादादिति।** प्रकृतेन प्रश्नप्रतिवचनेन लब्धमर्थं कथयति -- **अनेनेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मोह नासत्तिऩ् विषयमाग उण्डाऩ केळ्वि, पदिल् मूल माग अक्ञाऩत्तिऩाल् उण्डाऩ मोहत्तिऩ् नासमुम्, आत्म विषयत्तिऩ् अडैवुम् तिडमाऩ निच्चयत्ताल् काण्बिक्कप्पट्टदु। इदुवे ऎल्ला सास्तिरङ्गळिऩ् अर्त्त ञाऩत्तिऩ् पलऩागुम्।
 
 </details>
 
@@ -57,7 +75,7 @@ By this estion about the destruction of delusion and the answer to it, it become
 
 <details><summary>गम्भीरानन्दः</summary>
 
-There are also the words of the Upanisadic verses, 'The knot of the heart gets untied' (Mu. 2.2.8); 'at that time (or to that Self) what delusion and what sorrow can there be for that seer of oneness;' (Is.7).
+And similarly, in the Upanisadic text beginning with 'I grieve because I am not a knower of the Self' (Ch. 7.1.3), it is shown that all bonds become destroyed when the Self is realized. There are also the words of the Upanisadic verses, 'The knot of the heart gets untied' (Mu. 2.2.8); 'at that time (or to that Self) what delusion and what sorrow can there be for that seer of oneness;' (Is.7).
 
 </details>
 
@@ -69,7 +87,15 @@ There are also the words of the Upanisadic verses, 'The knot of the heart gets u
 
 <details><summary>आनन्दगिरिः</summary>
 
-प्रेमोपदिष्टात्मज्ञानस्य अज्ञानसंदेहविपर्यासरहितस्य पृष्टस्य भगवदनुग्रहप्राप्तिकथनेन भगवन्तं परितोषयिष्यन्नर्जुनो विज्ञापितवानित्याह -- **अर्जुन इति।** अज्ञानोत्थस्याविवेकस्य नष्टत्वमेव स्पष्टयति -- **समस्त** **इति।** स्वयंज्योतिषि प्रतीचि ब्रह्मण्यविद्याभ्रमं विद्यापनयति नाविदितं प्रकाशयतीति मत्वाह -- **स्मृतिश्चेति।** स्मृतिलाभे किं स्यादिति चेत्तदाह -- **यस्या इति।** मोहनाशे स्मृतिप्रतिलम्भे चासाधारणं कारणमाह -- **त्वत्प्रसादादिति।** प्रकृतेन प्रश्नप्रतिवचनेन लब्धमर्थं कथयति -- **अनेनेति।** यदुक्तं स्मृतिप्रतिलम्भादशेषतो हृदयग्रन्थीनां विप्रमोक्षः स्यादिति तत्र प्रमाणमाह -- **तथाचेति।** ज्ञानादज्ञानतत्कार्यनिवृत्तौ श्रुत्यन्तरमपि संवादयति -- **भिद्यत इति।**
+यदुक्तं स्मृतिप्रतिलम्भादशेषतो हृदयग्रन्थीनां विप्रमोक्षः स्यादिति तत्र प्रमाणमाह -- **तथाचेति।** ज्ञानादज्ञानतत्कार्यनिवृत्तौ श्रुत्यन्तरमपि संवादयति -- **भिद्यत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे सुरुदियिलुम् अनात्मवित् सोसामि = नाऩ् आत् मावै अऱियाददिऩाल् सोगत्तै अडैगिऱेऩ् ऎऩ्ऱु कूऱि अदै आत्मक्ञाऩत्तिऩाल् ऎल्ला मुडिच्चुगळैयुम् नीक्क वेण्डुम् ऎऩ्ऱु कूऱप्पट्टुळ्ळदु।
+
+पित्यदे ह्रुदयक्रन्दि: = ह्रुदय मुडिच्चाऩदु नष्ट्टमा किऱदु ऎऩ्ऱुम्, तत्र को मोह: क: सोग एगत्वमनुबच्यद: : अङ्गु ऎल्लाम् ऒऩ्ऱागवे अऩुबविप्पवऩुक्कु ऎव्वाऱु मोहमो, सोगमो एऱ्पडुम्? ऎऩ्ऱु उबनिषत् मन्दिरङ्गळिल् वर्णिक्कप्पट्टुळ्ळदु।
 
 </details>
 
@@ -90,13 +116,19 @@ Now then, sthitah, asmi, I stand under Your ;nd; gata-sandehah, with (my) doubts
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अब मैं संशयरहित हुआ आपकी आज्ञाके अधीन खड़ा हूँ। मैं आपका कहना करूँगा।
+अब मैं संशयरहित हुआ आपकी आज्ञाके अधीन खड़ा हूँ। मैं आपका कहना करूँगा। अभिप्राय यह है कि मैं आपकी कृपासे कृतार्थ हो गया हूँ ( अब ) मेरा कोई कर्तव्य शेष नहीं है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 भगवदनुग्रहादज्ञानकृतमोहदाहानन्तरमात्मज्ञाने प्रतिलब्धे त्वदाज्ञाप्रतीक्षोऽहमित्युत्तरार्धं व्याकरोति -- **अथेति।** तव वचनं करिष्येऽहमित्यत्र तात्पर्यमाह -- **अहमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इप्पॊऴुदु उङ्गळुडैय आक्ञैप्पडि (कट्टळैप्पडि) इरुक्किऩ्ऱेऩ्। ऎऩक्कु सन्देहम् नीङ्गिविट्टदु। नीङ्गळ् कूऱिय पडि सॆय्गिऱेऩ्। नाऩ् उङ्गळुडैय पिरसादत्ताल् किरुदार्त्तऩ् आगिविट्टेऩ्। ऎऩक्कु सॆय्यवेण्डियदु ऒऩ्ऱुम् इल्लै ऎऩ् पदु अबिप्पिरायम्।
 
 </details>
 
@@ -114,9 +146,11 @@ The teaching of the Scripture is concluded. There-after, now in order to show th
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-अभिप्राय यह है कि मैं आपकी कृपासे कृतार्थ हो गया हूँ ( अब ) मेरा कोई कर्तव्य शेष नहीं है।
+सास्तिर अर्त्तमाऩदु मुडिविऱ्कु वन्ददु। आगैयाल् इप् पॊऴुदु कदैयिऩ् सम्बन्दत्तै काण्बिक्कुम् पॊरुट्टु सञ्ज यऩ् कूऱिऩार्-
+
+सञ्जयऩ् कूऱुगिऱार्-
 
 </details>
 

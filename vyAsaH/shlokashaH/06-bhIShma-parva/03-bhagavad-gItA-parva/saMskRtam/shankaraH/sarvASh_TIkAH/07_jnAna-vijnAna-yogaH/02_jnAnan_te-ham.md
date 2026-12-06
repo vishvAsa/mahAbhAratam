@@ -10,7 +10,7 @@ title = "02 ज्ञानन् तेऽहम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-7.2 Aham, I; vaksyami, shall tell; te, you; asesatah, in detail, fully; of that (Knowledge) about Myself, which is idam, this; jnanam, Knowlege; which is savijnanam, combined with realization, associated with personal enlightenment; yat jnatva, after experiencing which Knowledge; avasisyate, there remains; na anyat, nothing else, anything that can be a means to human ends; jnatavyam, to be known; bhuyah, again; iha, here. (In this way) the Lord praises that Knowledge which is intended to be spoken, in order ot draw the attention of the hearer.
+7.2 Aham, I; vaksyami, shall tell; te, you; asesatah, in detail, fully; of that (Knowledge) about Myself, which is idam, this; jnanam, Knowlege; which is savijnanam, combined with realization, associated with personal enlightenment; yat jnatva, after experiencing which Knowledge; avasisyate, there remains; na anyat, nothing else, anything that can be a means to human ends; jnatavyam, to be known; bhuyah, again; iha, here.
 
 </details>
 
@@ -22,7 +22,13 @@ title = "02 ज्ञानन् तेऽहम्"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥7.2॥ ज्ञास्यसीत्युक्त्या परोक्ष-ज्ञान-शङ्कायां तन्-निवृत्त्य्-अर्थं तद् उक्ति-प्रकारम् एव विवृणोति **तच् चेति।** इदम् अपरोक्षं ज्ञानं चैतन्यम्।
+॥7.2॥ ज्ञास्यसीत्युक्त्या परोक्ष-ज्ञान-शङ्कायां तन्-निवृत्त्य्-अर्थं तद् उक्ति-प्रकारम् एव विवृणोति **तच् चेति।** इदम् अपरोक्षं ज्ञानं चैतन्यम्। तस्य सविज्ञानस्य प्रतिलम्भे किं स्याद् इत्याशङ्क्याह **यज्ज्ञात्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+विक्ञाऩत्तुडऩ् कूडिय अदावदु स्वानुबवत्तुडऩ् कूडिय ञाऩत्तै मिच्चमिल्लामल् मुऴुमैयाग उऩक्कु नाऩ् कूऱुगिऱेऩ्।
 
 </details>
 
@@ -36,7 +42,7 @@ title = "02 ज्ञानन् तेऽहम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thus, 'he who knows Me in reality becomes omniscient.' This is the idea. Therefore Knowledge is difficult to attain because of its superexcellent result.
+(In this way) the Lord praises that Knowledge which is intended to be spoken, in order ot draw the attention of the hearer.
 
 </details>
 
@@ -48,7 +54,15 @@ Thus, 'he who knows Me in reality becomes omniscient.' This is the idea. Therefo
 
 <details><summary>आनन्दगिरिः</summary>
 
-तस्य सविज्ञानस्य प्रतिलम्भे किं स्याद् इत्याशङ्क्याह **यज्ज्ञात्वेति।** इदमा चैतन्यस्य परोक्षत्वं व्यावर्त्यते।
+इदमा चैतन्यस्य परोक्षत्वं व्यावर्त्यते। तद् एव सविज्ञानम् इति विशेषणेन स्फुटयति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+केट्पवऩ् (सिरवणम् सॆय्बवऩै) अदिल् ञाऩत्तिल् नऩ्ऱाग ईडुबडुत्तुवदऱ्काग विळक्कप्पट्ट (उबदेसिक्कप्पट्ट) ञाऩत्तैप् पुगऴ्गिऱार्।
+
+ऎन्द ञाऩत्तै अऱिन्ददाल् मऱुबडियुम् इङ्गु अऱिय वेण्डिय पुरुषार्त्त सादऩम् मिच्चमाय् इल्लैयो ऎऩ्ऱु पुगऴ्गिऱार्। ऎवऩ् ऎऩ्ऩुडैय तत्तुवत्तै मुऴुमैयाग अऱिन्द वऩो अवऩ् सर्वक्ञऩ् ऎऩ्ऱु पॊरुळ्। आगैयाल् ञाऩमाऩदु उत्तमबलऩै उडैयदाल् अडैवदु मिक्क कडिऩम्।
 
 </details>
 
@@ -63,7 +77,7 @@ Thus, 'he who knows Me in reality becomes omniscient.' This is the idea. Therefo
 
 <details><summary>गम्भीरानन्दः</summary>
 
-How so; This is being answered:
+Thus, 'he who knows Me in reality becomes omniscient.' This is the idea. Therefore Knowledge is difficult to attain because of its superexcellent result. How so; This is being answered:
 
 </details>
 
@@ -75,7 +89,13 @@ How so; This is being answered:
 
 <details><summary>आनन्दगिरिः</summary>
 
-तद् एव सविज्ञानम् इति विशेषणेन स्फुटयति। अनवशेषेण तद् वेदन-फलोपन्यासेन श्रोतारं तच्छवण-प्रवणं करोति **तज्-ज्ञानम् इति।** एक-विज्ञानेन सर्व-विज्ञान-श्रुतिमाश्रित्योत्तरार्ध-तात्पर्यम् आह **यज्ज्ञात्वेति।** भगवत्-तत्त्व-ज्ञानस्य विशिष्ट-फलत्वम् उक्त्वा फलितम् आह **अत इति।**
+अनवशेषेण तद् वेदन-फलोपन्यासेन श्रोतारं तच्छवण-प्रवणं करोति **तज्-ज्ञानम् इति।** एक-विज्ञानेन सर्व-विज्ञान-श्रुतिमाश्रित्योत्तरार्ध-तात्पर्यम् आह **यज्ज्ञात्वेति।** भगवत्-तत्त्व-ज्ञानस्य विशिष्ट-फलत्वम् उक्त्वा फलितम् आह **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पडि ऎऩ्बदैक् कूऱुगिऱार्।
 
 </details>
 

@@ -12,7 +12,7 @@ title = "22 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.22 Na dvesti, he neither dislikes these; prakasam, illumination (knowledge), an effect of sattva; pravrttim, activity, an effect of rajas; and moham, delusion, an effect of tamas; sampravrttani, when they appear, when they fully emerge in the form of objects (of experience)-. 'In me has arisen a perception which is a result of tamas; thery I have become deluded'; so also, 'In me has risen (the inclination to) action which is painful and is born of rajas. By that rajas I have been actuated, carried away from my own nature. This is a matter of sorrow to me that there has been a deviation from my own nature'; similarly, 'The ality of sattva, in the form of illumination that is knowledge, binds me by attributing discrimination to me and making me attached to happiness'-(by thinking) in these ways one dislikes them because of his being not fully enlightened. The person who has transcended the alities does not dislike them in this manner. Unlike a person having sattva etc., who longs for the effects of sattva etc. which withdraw themselves after becoming manifest to him, the person who has gone beyond the alities na kanksati, does not long for them in that way; nivrttani, when they disappear.
+14.22 Na dvesti, he neither dislikes these; prakasam, illumination (knowledge), an effect of sattva; pravrttim, activity, an effect of rajas; and moham, delusion, an effect of tamas; sampravrttani, when they appear, when they fully emerge in the form of objects (of experience)-. 'In me has arisen a perception which is a result of tamas; thery I have become deluded'; so also, 'In me has risen (the inclination to) action which is painful and is born of rajas. By that rajas I have been actuated, carried away from my own nature. This is a matter of sorrow to me that there has been a deviation from my own nature'; similarly, 'The ality of sattva, in the form of illumination that is knowledge, binds me by attributing discrimination to me and making me attached to happiness'-(by thinking) in these ways one dislikes them because of his being not fully enlightened.
 
 </details>
 
@@ -28,6 +28,14 @@ title = "22 श्री भगवानुवाच"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सत्तुवगुणत्तिऩ् कारियम् विळक्कमागुम्, (पिरगासम्) रजोगुणत्तिऩ् कारियम् पिरविरुत्तियागुम्। तमोगुणत्तिऩ् कारियम् मयक्कमागुम्। इवैगळ् ऎल्लाम् नऩ्ऱाग विषय पावङ् गळाग उण्डाऩदिऩाल् अदै वॆऱुक्कवेण्डियदिल्लै।
+
+ऎऩक्कु तामसमाऩ ऎण्णङ्गळ् उण्डाऩदाल् नाऩ् मूडऩाय् इरुक्किऱेऩ्।अव्वाऱे तुक्करूबमाऩ राजस प्रविरुत्ति ऎऩ्ऩिडत्तिल् उण्डायिरुक्किऱदु। अन्द राजस पावऩैयिऩाल् पिरविरुत्तिक्कच् चॆय्दु ऎऩ् स्वरूबत्तिलिरुन्दु नऴुवच् चॆय्गिऱ तु। तऩ्ऩुडैय स्वरूब स्तिदियिलिरुन्दु नऴुवियदाल् ऎऩक्कु मिगवुम् तुक्कम् एऱ्पट्टिरुक्किऱदु। अव्वाऱे विळक्क स्वरूब माऩ सात्वीग कुणमाऩदु ऎऩक्कु विवेगत्तै उण्डु पण्णि सुगत्तै अळित्तु पन्दप्पडुत्तुगिऱदु ऎऩ्ऱु असम्यक्तर्सी (सादा रण मऩिदऩ्) कुणङ्गळै वॆऱुक्किऱाऩ्। आऩाल् कुणङ्गळैक् कडन्दवऩ् इव्वाऱु तुवेषिप्पदिल्लै।
+
+</details>
+
 </details>
 
   
@@ -39,19 +47,25 @@ title = "22 श्री भगवानुवाच"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is the idea.
+The person who has transcended the alities does not dislike them in this manner. Unlike a person having sattva etc., who longs for the effects of sattva etc. which withdraw themselves after becoming manifest to him, the person who has gone beyond the alities na kanksati, does not long for them in that way; nivrttani, when they disappear.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा जैसे सात्त्विक; राजस और तामस पुरुष; जब सात्त्विक आदि भाव अपना स्वरूप प्रत्यक्ष कराकर निवृत्त हो जाते हैं; तब ( पुनः ) उनको चाहते हैं।
+तथा जैसे सात्त्विक; राजस और तामस पुरुष; जब सात्त्विक आदि भाव अपना स्वरूप प्रत्यक्ष कराकर निवृत्त हो जाते हैं; तब ( पुनः ) उनको चाहते हैं। वैसे गुणातीत उन निवृत्त हुए गुणोंके कार्योंको नहीं चाहता यह अभिप्राय है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-न निवृत्तानीत्यादि व्याचष्टे -- **यथा चेति।**
+न निवृत्तानीत्यादि व्याचष्टे -- **यथा चेति।** तेषामनात्मीयत्वं सम्यक् पश्यन्नात्मानुकूलप्रतिकूलतारोपणेन नोद्विजते तेभ्यश् च न स्पृहयतीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु सात्विगादि पुरुषऩ् सात्विगादिगळिऩ् कारियङ्गळ् तऩ्ऩैक् कुऱित्तु पिरगासित्तु, निविरुत्ति अडैन्ददै विरुम्बिगिऱाऩो अव्वाऱु कुणङ्गळैक् कडन्दवऩ् निविर्त्ति अडैन्द वैगळै विरुम्बमाट्टाऩ्।
 
 </details>
 
@@ -66,19 +80,25 @@ This is the idea.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-This is not an indication that can be perceived by others. What then; Since this characteristic is perceivable to oneself, it is merely subjective.
+This is the idea. This is not an indication that can be perceived by others. What then; Since this characteristic is perceivable to oneself, it is merely subjective.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-वैसे गुणातीत उन निवृत्त हुए गुणोंके कार्योंको नहीं चाहता यह अभिप्राय है। ( परंतु ये **2()৷৷)** 2सब लक्षण दूसरोंको प्रत्यक्ष होनेवाले नहीं हैं।
+( परंतु ये **2()৷৷)** 2सब लक्षण दूसरोंको प्रत्यक्ष होनेवाले नहीं हैं। तो कैसे हैं अपने आपको ही प्रत्यक्ष होनेके कारण ये स्वसंवेद्य ही हैं क्योंकि अपने आपमें होनेवाले द्वेष या आकाङ्क्षाको दूसरा नहीं देख सकता।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तेषामनात्मीयत्वं सम्यक् पश्यन्नात्मानुकूलप्रतिकूलतारोपणेन नोद्विजते तेभ्यश् च न स्पृहयतीत्यर्थः। स्वानुभव-सिद्धं गुणातीतस्य लक्षणम् उक्तम् इत्याह -- **एतन्नेति।** पर-प्रत्यक्षत्वाभावं प्रपञ्चयति -- **नहीति।**
+स्वानुभव-सिद्धं गुणातीतस्य लक्षणम् उक्तम् इत्याह -- **एतन्नेति।** पर-प्रत्यक्षत्वाभावं प्रपञ्चयति -- **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द ऎल्ला लक्षणङ्गळुम् (अडैयाळङ्गळुम्) मऱ्ऱवर्गळुक्कुप् पिरत्यक्षमागादु। यारुक्कु आगुम्? ऎऩिल् तऩक्कुत् ताऩे पिरत्यक्षमावदाल् स्वसंवेदियमागुम्। एऩॆऩिल् तऩ्ऩुडैय सॊन्द विषयमागिय तुवेषमो, विरुप्पो मऱ्ऱवर्गळाल् अऱिय मुडियादु।
 
 </details>
 
@@ -95,15 +115,15 @@ For dislike or longing, which is a subjective experience of a person, is not see
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
-
-तो कैसे हैं अपने आपको ही प्रत्यक्ष होनेके कारण ये स्वसंवेद्य ही हैं क्योंकि अपने आपमें होनेवाले द्वेष या आकाङ्क्षाको दूसरा नहीं देख सकता।
-
-</details>
-
 <details><summary>आनन्दगिरिः</summary>
 
 आश्रयो विषयः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इप्पॊऴुदु कुणङ्गळैक् कडन्दवऩुडैय नडत्तै ऎऩ्ऩ? ऎऩ्ऱ केळ्विक्कु पदिल् कूऱुगिऱार्-
 
 </details>
 

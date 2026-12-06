@@ -10,7 +10,7 @@ title = "27 उच्चैःश्रवसमश्वानां"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.27 Asvanam, among horses; viddhi, know; mam, Me; to be the horse named Uccaihsravas; amrta-udbhavam, born of nectar-born when (the sea was) churned (by the gods) for nectar. Airavata, the son of Iravati, gajendranam, among the Lordly elephants; 'know Me to be so' remains understood.
+10.27 Asvanam, among horses; viddhi, know; mam, Me; to be the horse named Uccaihsravas; amrta-udbhavam, born of nectar-born when (the sea was) churned (by the gods) for nectar.
 
 </details>
 
@@ -26,6 +26,12 @@ title = "27 उच्चैःश्रवसमश्वानां"
 
 </details>
 
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कुदिरैगळुळ् अमिर्दम् पाऱ्कडलैक् कडैन्ददिलिरुन्दु उण्डाऩ उच्चैच्रवस् ऎऩ्ऱबॆयरुळ्ळ कुदिरै ऎऩ्ऱु ऎऩ्ऩै अऱि। याऩैत् तलैवर्गळुळ् इरावदियिऩ् पुत्तिरऩाऩ ऐरावदऩाग ऎऩ्ऩै अऱि। मऩिदर्गळुळ् ऎऩ्ऩै अरसऩाग अऱि।
+
+</details>
+
 </details>
 
   
@@ -36,7 +42,7 @@ title = "27 उच्चैःश्रवसमश्वानां"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And naranam, among men; know Me as the naradhipam, King of men.
+Airavata, the son of Iravati, gajendranam, among the Lordly elephants; 'know Me to be so' remains understood. And naranam, among men; know Me as the naradhipam, King of men.
 
 </details>
 

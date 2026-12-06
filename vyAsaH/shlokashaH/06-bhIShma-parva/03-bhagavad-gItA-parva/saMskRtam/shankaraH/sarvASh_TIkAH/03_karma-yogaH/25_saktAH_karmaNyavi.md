@@ -11,7 +11,7 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.25 O scion of the Bharata dynasty, yatha, as; some avidvamsah, unenlightened poele; kurvanti, act. saktah, with attachment; karmani, to work, (thinking) 'The reward of this work will accrue to me'; tatha, so; should vidvan, the enlightened person, the knower of the Self; kuryat, act; asaktah, without attachment, remaining unattached. \[Giving up the idea of agentship and the hankering for the rewards of actions to oneself.\] Whay does he (the enlightened person) act like him (the former); Listen to that: Cikirsuh, being desirous of achieving; lokasamgraham, prevention of people from going astray. 'Neither for Me who am a knower of the Self, nor for any other (knower of the Self) who wants thus prevent people from going astray, is there any duty apart from working for the welfare of the world. Hence, the following advice is being given to such a knower of the Self:'
+3.25 O scion of the Bharata dynasty, yatha, as; some avidvamsah, unenlightened poele; kurvanti, act. saktah, with attachment; karmani, to work, (thinking) 'The reward of this work will accrue to me'; tatha, so; should vidvan, the enlightened person, the knower of the Self; kuryat, act; asaktah, without attachment, remaining unattached.
 
 </details>
 
@@ -23,7 +23,13 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.25॥
+॥3.25॥ दृष्टान्त-दार्ष्टान्तिक-रूपं श्लोकं व्याकरोति **सक्ता इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हे पारद! ऎन्द सिल अवित्वाऩ्गळ् ऎऩक्कु इन्द कर्मत्तिऩुडैय पलऩ् किडैक्कवेण्डुम् ऎऩ्ऱबऱ्ऱुडऩ् कर्मत्तै सॆय्वार् कळो अव्वाऱेवित्वाऩागिय आत्मवित् (आत्मावै अऱिन्दवऩ्) पऱ्ऱऱ्ऱवऩाय् कर्मत्तै सॆय्य वेण्डुम्।
 
 </details>
 
@@ -36,18 +42,11 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-दृष्टान्त-दार्ष्टान्तिक-रूपं श्लोकं व्याकरोति **सक्ता इत्य्-आदिना।** असक्तः सन् कर्तृत्वाभिमानं फलाभिसन्धिं वा कुर्वन्निति यावत्।
-
-</details>
+\[Giving up the idea of agentship and the hankering for the rewards of actions to oneself.\] Whay does he (the enlightened person) act like him (the former); Listen to that: Cikirsuh, being desirous of achieving; lokasamgraham, prevention of people from going astray. 'Neither for Me who am a knower of the Self, nor for any other (knower of the Self) who wants thus prevent people from going astray, is there any duty apart from working for the welfare of the world. Hence, the following advice is being given to such a knower of the Self:'
 
 </details>
-
-  
-ततः तस्य आत्म-विदः इदम् उपदिश्यते
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>हरिकृष्णदासः</summary>
 
@@ -55,7 +54,24 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 
 </details>
 
+<details><summary>आनन्दगिरिः</summary>
+
+असक्तः सन् कर्तृत्वाभिमानं फलाभिसन्धिं वा कुर्वन्निति यावत्।
+
 </details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎदऩ् पॊरुट्टु अव्वाऱु सॆय्गिऱाऩ् ऎऩिल्, उलग नऩ्मैयिऩ् पॊरुट्टु। (लोगसङ्गिरहार्त्तम्।
+
+उलगत्तिऩ् नऩ्मैयिल् इच्चै उडैय आत्मवित्ताऩ (परमात्मावागिय) ऎऩक्को अल्लदु मऱ्ऱआत्मञाऩिक्को उलग नऩ्मैयिऩ् पॊरुट्टु सॆय्यवेण्डियदु इल्लै। आगैयाल् आत्मवेत्ताविऩ् पॊरुट्टु इन्द उबदेसमाऩदु सॆय्यप्पडुगिऱदु।
+
+</details>
+
+</details>
+
+  
+ततः तस्य आत्म-विदः इदम् उपदिश्यते
 
 </details>
 

@@ -12,7 +12,7 @@ title = "06 एतान्यपि तु"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.6 Tu, but; api, even; etani, these; karmani, actions, viz sacrifice, charity and austerity, which have been spoken of as purifiers; kartavyani, have to be undertaken; tyaktva, by renouncing; sangam, attachment to them; and by giving up (hankering for) their phalani, results.
+18.6 Tu, but; api, even; etani, these; karmani, actions, viz sacrifice, charity and austerity, which have been spoken of as purifiers; kartavyani, have to be undertaken; tyaktva, by renouncing; sangam, attachment to them; and by giving up (hankering for) their phalani, results. Iti, this; is me, My; niscitam, firm; and uttamam, best; matam, conculsion.
 
 </details>
 
@@ -24,7 +24,13 @@ title = "06 एतान्यपि तु"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥18.6॥ प्रतिज्ञातमर्थमुपसंहरति -- **एतान्यपीति।**
+॥18.6॥ प्रतिज्ञातमर्थमुपसंहरति -- **एतान्यपीति।** उपसंहारश्लोकाक्षराणि व्याकरोति -- **एतानीत्यादिना।** अक्षरार्थमुक्त्वा तात्पर्यार्थमाह -- **निश्चयमिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+यक्ञम्, ताऩम्, तबस् आगिय कर्मङ्गळ् तूय्मैप्पडुत्तुब वैगळाऩालुम् अदऩ् विषयत्तिल् आसक्ति अऱ्ऱु (पऱ्ऱऱ्ऱु) अव्वाऱे पलत्तिल् आसै अऱ्ऱु अन्दक् कर्मङ्गळै अऩुष्ट् टिक्क वेण्डुम् ऎऩ्बदु ऎऩदु निच्चयमाऩ मेलाऩ करुत्तागुम्।
 
 </details>
 
@@ -39,19 +45,25 @@ title = "06 एतान्यपि तु"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Iti, this; is me, My; niscitam, firm; and uttamam, best; matam, conculsion.
+Having promised, 'hear from Me the firm conclusion regarding that (tyaga)' (4) and also adduced the reason that they are purifiers, the utterance, 'Even these actions have to be performed. This is the firm and best conclusion', is only by way of concluding the promised subject-matter; this sentence does not introduce a fresh topic. For it stands to reason that the phrase 'even these' refers to some immediate topic under discussion. The implication of the word api (even) is: 'Even these acts, which are causes of bondage to one who has attachment and who hankers after their results, have to be undertaken by a seeker of Liberation.' But the phrase 'even these' is not used in relation to other acts.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यह मेरा निश्चय किया हुआ उत्तम मत है।
+यह मेरा निश्चय किया हुआ उत्तम मत है। इस विषयमें मेरा निश्चय सुन इस प्रकार प्रतिज्ञा करके और ( उनकी कर्तव्यतामें ) पावनत्वरूप हेतु बतलाकर जो ऐसा कहना है कि; ये कर्म किये जाने चाहिये यह मेरा निश्चित उत्तम मत है यह प्रतिज्ञा किये हुए विषयका उपसंहार ही है; किसी अपूर्व विषयका वर्णन नहीं है क्योंकि एतानि शब्दका आशय प्रकरणमें अत्यन्त निकटवर्ती विषयको ही लक्ष्य कराना होता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-उपसंहारश्लोकाक्षराणि व्याकरोति -- **एतानीत्यादिना।** अक्षरार्थमुक्त्वा तात्पर्यार्थमाह -- **निश्चयमिति।**
+प्रकृतार्थोपसंहारे गमकमाह -- **एतान्यपीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+निच्चयम् च्रुणु मे तत्र = इन्द विषयत्तिल् ऎऩ्ऩुडैय निच्चयत्तैक् केळ्। ऎऩ्ऱु पिरदिक्ञै सॆय्दु तूय्मैप्पडुत्तुव तिल् कारणत्तैक् (हेदुवैक् ) कूऱि इन्दक् कर्मङ्गळ् ऎल्लाम् अवसियम् सॆय्यवेण्डियदे ऎऩ्ऱु इन्द निच्चयमाऩ मेलाऩ करुत्तु ऎऩ्ऱु पिरदिक्ञै सॆय्ददै मुडिप्पदऱ्कागवे अऩ्ऱि अबूर्वमाऩ विषयत्तिऩ् विळक्कमल्ल। एऩॆऩिल् ए ताऩि=इवैगळ् ऎऩ्ऱ सॊल् इन्द पिरगरणत्तिल् मिगवुम् पक्कत् तिल् उळ्ळ विषयत्तैक् कुऱिक्किऱदु।
 
 </details>
 
@@ -63,15 +75,21 @@ Iti, this; is me, My; niscitam, firm; and uttamam, best; matam, conculsion.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-Having promised, 'hear from Me the firm conclusion regarding that (tyaga)' (4) and also adduced the reason that they are purifiers, the utterance, 'Even these actions have to be performed. This is the firm and best conclusion', is only by way of concluding the promised subject-matter; this sentence does not introduce a fresh topic.
+आसक्तियुक्त और फलेच्छुक मनुष्योंके लिये यद्यपि ये ( यज्ञ; दान और तपरूप ) कर्म बन्धनके कारण हैं; तो भी मुमुक्षुको ( फलआसक्तिसे रहित होकर ) करने चाहिये; यही अपि शब्दका अभिप्राय है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-प्रकृतार्थोपसंहारे गमकमाह -- **एतान्यपीति।** अपिशब्दस्य विवक्षितमर्थं दर्शयति -- **सासङ्गस्येति।**
+अपिशब्दस्य विवक्षितमर्थं दर्शयति -- **सासङ्गस्येति।** व्यावर्त्यं कीर्तयति -- **नत्विति।** एतान्यपीत्यादिवाक्यं न नित्यकर्मविषयमिति मतमुपन्यस्यति -- **अन्य इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आसक्तियुम् पलत्तिल् इच्चै उळ्ळवर्गळाल् सॆय्यप्पडुम् कर्मङ्गळ् पन्दत्तिऱ्कु हेदुवाय् इरुन्दालुम् पलत्तिल् इच्चै यऱ्ऱमुमूक्षुक्कळालुम् अवसियम् सॆय्यवेण्डुम् ऎऩ्बदैक् काट्टुवदऱ्काग वन्द (अबि= उम्) ऎऩ्ऱसॊल्लिऩ् अर्त्तमागुम्। इङ्गु मऱ्ऱगामिय कर्मङ्गळैक् कुऱित्तु एदाऩि ऎऩ्ऱसॊल्लु टऩ् अबि ऎऩ्ऱसॊल्लिऩ् पिरयोगम् अल्ल ऎऩ्बदागुम्।
 
 </details>
 
@@ -86,19 +104,25 @@ Having promised, 'hear from Me the firm conclusion regarding that (tyaga)' (4) a
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For it stands to reason that the phrase 'even these' refers to some immediate topic under discussion. The implication of the word api (even) is: 'Even these acts, which are causes of bondage to one who has attachment and who hankers after their results, have to be undertaken by a seeker of Liberation.' But the phrase 'even these' is not used in relation to other acts.
+Others explain (thus): Since the nityakarmas have no results, therefore (in their case) it is illogical to say, 'by giving up attachment and (hankering for their) results'. The meaning of the phrase etani api (even these) is that, 'even these rites and duties, which are undertaken for desired results and are different from the nityakarmas, have to be undertaken. What to speak of the nityakarmas like sacrifice, charity and austerity!' (Reply:) This is wrong since it has been established by the text, 'sacrifice, charity and austerity are verily the purifiers,' that even the nityakarmas have results.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इस विषयमें मेरा निश्चय सुन इस प्रकार प्रतिज्ञा करके और ( उनकी कर्तव्यतामें ) पावनत्वरूप हेतु बतलाकर जो ऐसा कहना है कि; ये कर्म किये जाने चाहिये यह मेरा निश्चित उत्तम मत है यह प्रतिज्ञा किये हुए विषयका उपसंहार ही है; किसी अपूर्व विषयका वर्णन नहीं है क्योंकि एतानि शब्दका आशय प्रकरणमें अत्यन्त निकटवर्ती विषयको ही लक्ष्य कराना होता है। आसक्तियुक्त और फलेच्छुक मनुष्योंके लिये यद्यपि ये ( यज्ञ; दान और तपरूप ) कर्म बन्धनके कारण हैं; तो भी मुमुक्षुको ( फलआसक्तिसे रहित होकर ) करने चाहिये; यही अपि शब्दका अभिप्राय है। यहाँ,( यज्ञ; दान और तपसे अतिरिक्त ) अन्य ( काम्य ) कर्मोंको लक्ष्य करके एतानि के साथ अपि शब्दका,प्रयोग नहीं है। कुछ अन्य टीकाकार कहते हैं कि नित्यकर्मोंके फलका अभाव होनेके कारण उनको फल और आसक्ति छोड़कर कर्तव्य बतलाना नहीं बन सकता; ( अतः ) एतान्यपि इस पदका अभिप्राय यह है कि जो नित्यकर्मोंसे अतिरिक्त काम्य कर्म है वे भी करने चाहिये; फिर यज्ञ; दान और तपरूप नित्यकर्मोंके विषयमें तो कहना ही क्या है।
+यहाँ,( यज्ञ; दान और तपसे अतिरिक्त ) अन्य ( काम्य ) कर्मोंको लक्ष्य करके एतानि के साथ अपि शब्दका,प्रयोग नहीं है। कुछ अन्य टीकाकार कहते हैं कि नित्यकर्मोंके फलका अभाव होनेके कारण उनको फल और आसक्ति छोड़कर कर्तव्य बतलाना नहीं बन सकता; ( अतः ) एतान्यपि इस पदका अभिप्राय यह है कि जो नित्यकर्मोंसे अतिरिक्त काम्य कर्म है वे भी करने चाहिये; फिर यज्ञ; दान और तपरूप नित्यकर्मोंके विषयमें तो कहना ही क्या है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-व्यावर्त्यं कीर्तयति -- **नत्विति।** एतान्यपीत्यादिवाक्यं न नित्यकर्मविषयमिति मतमुपन्यस्यति -- **अन्य इति।** न चेदिदं नित्यकर्मविषयं किंविषयं तर्हीत्याशङ्क्य वाक्यमवतार्य व्याकरोति -- **एतानीत्यादिना।**
+न चेदिदं नित्यकर्मविषयं किंविषयं तर्हीत्याशङ्क्य वाक्यमवतार्य व्याकरोति -- **एतानीत्यादिना।** नित्यानामफलत्वमुपेत्य यच्चोद्यं तदयुक्तमिति दूषयति -- **तदसदिति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वेऱु सिलर् नित्तिय कर्माक्कळुक्कु पलऩ् इल्लाददिऩाल् पलत्तै विडुवदु ऎऩ्बदु पॊरुन्दादु ऎऩ्ऱु कूऱुवर्। आगै याल् एदाऩि ऎऩ्ऱ पदत्तिऩ् अबिप्पिरायम् ऎऩ्ऩवॆऩिल् नित्तिय कर्माक्कळैक् काट्टिलुम् कामियगर्माक्कळ् वेऱु आऩालुम् सॆय्यवेण्डियदे। इव्वाऱु इरुक्कुम्बॊऴुदु यक्ञ, ताऩ, तबस् आगिय नित्यगर्माक्कळै कुऱित्तुक् कूऱवुम् वेण्डुमो?
 
 </details>
 
@@ -109,21 +133,15 @@ For it stands to reason that the phrase 'even these' refers to some immediate to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Others explain (thus): Since the nityakarmas have no results, therefore (in their case) it is illogical to say, 'by giving up attachment and (hankering for their) results'.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 यह अर्थ ( करना ) ठीक नहीं क्योंकि यज्ञो दानं तपश्चैव पावनानि इत्यादि वचनोंसे नित्यकर्मोंका भी फल होता है यह सिद्ध किया गया है।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-नित्यानामफलत्वमुपेत्य यच्चोद्यं तदयुक्तमिति दूषयति -- **तदसदिति।** यत्तु काम्यान्यपि कर्तव्यानीति तन्निरस्यति -- **नित्यान्यपीति।**
+अदु पॊरुन्दादु। एऩॆऩिल् नित्तिय कर्माक्कळुक्कुम् पलऩ् इरुप्पदु कूऱप्पट्टिरुप्पदाल्। (यक्ञो ताऩम् तबच्चैव पावऩाऩि) यक्ञम् ताऩम्, तबस् इवैगळ् तूय्मैप्पडुत्तुबवै ऎऩ्बदु मुदलिय वसऩङ्गळाल् कूऱप्पट्टिरुप्पदाल्।
 
 </details>
 
@@ -136,7 +154,7 @@ Others explain (thus): Since the nityakarmas have no results, therefore (in thei
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The meaning of the phrase etani api (even these) is that, 'even these rites and duties, which are undertaken for desired results and are different from the nityakarmas, have to be undertaken. What to speak of the nityakarmas like sacrifice, charity and austerity!' (Reply:) This is wrong since it has been established by the text, 'sacrifice, charity and austerity are verily the purifiers,' that even the nityakarmas have results. For a seeker of Liberation who wants to give up even the nityakarmas from fear of their being causes of bondage, how can there be any association with actions done for desired results; Moreover, the phrase etani api cannot apply to actions done for desired results (kamyakarmas), since they have been denigrated in, '…indeed, actions is ite inferior' (2.49), and in, '…by actions other than that action meant for God' (3.9), and since, on the strength of the texts \[Which support the two earlier arguments.\], 'the Vedas have the three alities as their object' (2.45), 'Those who are versed in the Vedas, who are drinkers of Soma,…(pray for the heavenly goal by worshipping) Me' (9.20), and 'they enter into the human world on the exhaustion of their merit' (9.21), it has been definitely stated that actions done for desired results are causes of bondage; and also because they are far removed from the context.
+For a seeker of Liberation who wants to give up even the nityakarmas from fear of their being causes of bondage, how can there be any association with actions done for desired results; Moreover, the phrase etani api cannot apply to actions done for desired results (kamyakarmas), since they have been denigrated in, '…indeed, actions is ite inferior' (2.49), and in, '…by actions other than that action meant for God' (3.9), and since, on the strength of the texts \[Which support the two earlier arguments.\], 'the Vedas have the three alities as their object' (2.45), 'Those who are versed in the Vedas, who are drinkers of Soma,…(pray for the heavenly goal by worshipping) Me' (9.20), and 'they enter into the human world on the exhaustion of their merit' (9.21), it has been definitely stated that actions done for desired results are causes of bondage; and also because they are far removed from the context.
 
 </details>
 
@@ -148,7 +166,15 @@ The meaning of the phrase etani api (even these) is that, 'even these rites and 
 
 <details><summary>आनन्दगिरिः</summary>
 
-किञ्च काम्यानां भगवता निन्दितत्वान्न तेषु मुमुक्षोरनुष्ठानमित्याह -- **दूरेणेति।** किञ्च मुमुक्षोरपेक्षितमोक्षापेक्षया विरुद्धफलत्वात्काम्यकर्मणां न तेषु तस्यानुष्ठानमित्याह -- **यज्ञार्थादिति।**
+यत्तु काम्यान्यपि कर्तव्यानीति तन्निरस्यति -- **नित्यान्यपीति।** किञ्च काम्यानां भगवता निन्दितत्वान्न तेषु मुमुक्षोरनुष्ठानमित्याह -- **दूरेणेति।** किञ्च मुमुक्षोरपेक्षितमोक्षापेक्षया विरुद्धफलत्वात्काम्यकर्मणां न तेषु तस्यानुष्ठानमित्याह -- **यज्ञार्थादिति।** काम्यानां बन्धहेतुत्वं निश्चितमित्यत्रैव पूर्वोत्तरवाक्यानुकूल्यं दर्शयति -- **त्रैगुण्येति।** किञ्च पूर्वश्लोके यज्ञादिनित्यकर्मणां प्रकृतत्वादेतच्छब्देन संनिहितवाचिना परामर्शात्काम्यकर्मणां चकाम्यानां कर्मणाम् इति व्यवहितानां संनिहितपरामर्शकैतच्छब्दाविषयत्वान्न काम्यकर्माण्येतान्यपीति व्यपदेशमर्हतीत्याह -- **दूरेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नित्तिय कर्मङ्गळुम् पन्दत्तिऱ्कु हेदु (कारणम्) ऎऩ्ऱु सङ्गित्तु अदै विडुवदऱ्कु इच्चै उळ्ळ मुमूक्षक्कळ् कामिय कर्मङ्गळिल् ऎव्वाऱु पिरविरुत्तिप्पार्गळ्।
+
+तूरेण ह्यवरम् कर्म) सगाम कर्मम् मिगवुम् कीऴाऩदु ऎऩ्ऱु निन्दित्तलालुम्, (यक्ञार्त्तात्कर्मणोअऩ्यत्र) यक्ञार्त्त कर्मङ्गळैक् काट्टिलुम् मऱ्ऱगर्मङ्गळ् पन्दत्तिऱ्कु कारणमागिऱदु ऎऩ्ऱु निच्चयित्तलालुम्, (त्रैगुण्यविषया वेदा:) मूऩ्ऱु कुणङ्गळिऩ् विषयङ्गळ् वेदङ्गळ्, त्रैवित्या माम् सोमबा: = मूऩ्ऱुवेदङ्गळै अऱिन्दवर्गळ् सोमबाऩत्तै अरुन्दियवर्गळ् आवार्गळ्। क्षणे पुण्ये मर्त्तिय लोगम् विसन्दि = पुण्यङ्गळ् तीर्न्द उडऩ् मऩुष्य लोगत्तै अडैगिऱार्गळ् ऎऩ्ऱु काम्यगर्म विषयङ्गळै मिगवुम् तूरमाग ऒदुक्कि उळ्ळदालुम् एदाऩ्यबि ऎऩ्ऱु कूऱियदु कामिय कर्म विषयङ्गळिल् अल्ल ऎऩ्बदु आगुम्।
 
 </details>
 
@@ -159,9 +185,9 @@ The meaning of the phrase etani api (even these) is that, 'even these rites and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-काम्यानां बन्धहेतुत्वं निश्चितमित्यत्रैव पूर्वोत्तरवाक्यानुकूल्यं दर्शयति -- **त्रैगुण्येति।** किञ्च पूर्वश्लोके यज्ञादिनित्यकर्मणां प्रकृतत्वादेतच्छब्देन संनिहितवाचिना परामर्शात्काम्यकर्मणां चकाम्यानां कर्मणाम् इति व्यवहितानां संनिहितपरामर्शकैतच्छब्दाविषयत्वान्न काम्यकर्माण्येतान्यपीति व्यपदेशमर्हतीत्याह -- **दूरेति।**
+आगैयाल् अक्ञाऩियागिय कर्मादिगारि मुमूक्षविऩ् पॊरुट्टु -
 
 </details>
 

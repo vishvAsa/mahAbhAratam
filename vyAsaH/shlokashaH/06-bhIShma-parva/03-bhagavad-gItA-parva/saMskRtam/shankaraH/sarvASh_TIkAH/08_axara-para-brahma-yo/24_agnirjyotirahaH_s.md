@@ -23,7 +23,13 @@ title = "24 अग्निर्ज्योतिरहः शुक्लः"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥8.24॥ यथोपक्रमं व्याख्याय यथाश्रुतं व्याख्याति -- **अथवेति।**
+॥8.24॥
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अक्ऩि काल अबिमाऩिऩि तेवदै। अव्वाऱे जोदियुम् काला पिमाऩिऩी तेवदैये। अल्लदु अक्ऩियुम्,जोदियुम् पिरसित्तमाऩ वैदिग तेवदैगळागुम्।
 
 </details>
 
@@ -49,7 +55,13 @@ Or fire and light are the well-known Vedic deities.
 
 <details><summary>आनन्दगिरिः</summary>
 
-कथं तर्हि देवतानामतिनेत्रीणां ग्रहणे कालप्राधान्येन निर्देशः श्लिष्यते तत्राह -- **भूयसां त्विति।** मार्गद्वयेऽपि कालाद्यभिमानिन्यो देवताः कालशब्देनोच्यन्ते।
+यथोपक्रमं व्याख्याय यथाश्रुतं व्याख्याति -- **अथवेति।** कथं तर्हि देवतानामतिनेत्रीणां ग्रहणे कालप्राधान्येन निर्देशः श्लिष्यते तत्राह -- **भूयसां त्विति।** मार्गद्वयेऽपि कालाद्यभिमानिन्यो देवताः कालशब्देनोच्यन्ते। कालाभिमानिनीनां भूयस्त्वात्कालशब्देन सर्वासां देवतानामुपलक्षणत्वं विवक्षित्वा कालकथनमित्यर्थः। यथाम्राणां भूयस्त्वाद्विद्यमानेष्वपि द्रुमान्तरेषु आम्रैरेव वनं निर्दिश्यते तद्वदित्युदाहरणमाह -- **आम्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+वऩत्तिल्(काट्टिल्) मामरङ्गळ् अदिगमाग इरुन्दाल् अदै मामरक्काडु ऎऩ्बदुबोल् इङ्गुम् कालाबिमाऩिऩि तेवदैगळिऩ् वर्णऩै अदिगमाग इरुप्पदाल् (यत्रगाले, तम्गालम्) ऎऩ्ऱु कालवासगमाऩदु पिरयोगम् सॆय्यप्पट्टदु।
 
 </details>
 
@@ -63,19 +75,25 @@ Or fire and light are the well-known Vedic deities.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As the expression 'mango grove' is used with regard to a place where mango trees are more numerous, similarly, the expressions 'at which time' and 'that time' (in the earlier verse) are used in view of the predominance (of the deities presiding over time). \[If the first two (fire and light) are taken as Vedic deities, then the remaining three are the only deities of time. Still, the latter being numerically greater, all the five deities are referred to as deities of time. The deities of both the Paths-of gods and manes, or of the Northern and the Southern Paths as they are called-who are gods of time, are referred to here as 'time' by such words as day, fortnight, six months, etc.\] So also, ahah, daytime, means the deity of daytime. Suklah, the bright fortnight, implies the deity presiding over the bright fortnight.
+As the expression 'mango grove' is used with regard to a place where mango trees are more numerous, similarly, the expressions 'at which time' and 'that time' (in the earlier verse) are used in view of the predominance (of the deities presiding over time). \[If the first two (fire and light) are taken as Vedic deities, then the remaining three are the only deities of time. Still, the latter being numerically greater, all the five deities are referred to as deities of time. The deities of both the Paths-of gods and manes, or of the Northern and the Southern Paths as they are called-who are gods of time, are referred to here as 'time' by such words as day, fortnight, six months, etc.\] So also, ahah, daytime, means the deity of daytime. Suklah, the bright fortnight, implies the deity presiding over the bright fortnight. Sanmasah uttarayanam, the six months of the Northern solstice-here, too, is understood the deity presiding over the Path.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-( अभिप्राय यह कि जिस मार्गमें अग्निदेवता ज्योतिदेवता ) दिनका देवता शुक्लपक्षका देवता और उत्तरायणके छः महीनोंका देवता है उस मार्गमें ( अर्थात् उपर्युक्त देवताओंके अधिकारमें ) मरकर गये हुए ब्रह्मवेत्ता यानी ब्रह्मकी उपासनामें तत्पर हुए पुरुष क्रमसे ब्रह्मको प्राप्त होते हैं। यहाँ उत्तरायण मार्ग भी देवताका ही वाचक हैं क्योंकि अन्यत्र ( ब्रह्मसूत्रमें ) भी यही न्याय माना गया है।
+( अभिप्राय यह कि जिस मार्गमें अग्निदेवता ज्योतिदेवता ) दिनका देवता शुक्लपक्षका देवता और उत्तरायणके छः महीनोंका देवता है उस मार्गमें ( अर्थात् उपर्युक्त देवताओंके अधिकारमें ) मरकर गये हुए ब्रह्मवेत्ता यानी ब्रह्मकी उपासनामें तत्पर हुए पुरुष क्रमसे ब्रह्मको प्राप्त होते हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-कालाभिमानिनीनां भूयस्त्वात्कालशब्देन सर्वासां देवतानामुपलक्षणत्वं विवक्षित्वा कालकथनमित्यर्थः। यथाम्राणां भूयस्त्वाद्विद्यमानेष्वपि द्रुमान्तरेषु आम्रैरेव वनं निर्दिश्यते तद्वदित्युदाहरणमाह -- **आम्रेति।** ननु मार्गचिह्नानां भोगभूमीनां वा तत्तच्छब्दैरुपादानसंभवे किमिति देवताग्रहणमित्याशङ्क्यातिवाहिकास्तल्लिङ्गादिति न्यायेनोत्तरमाह -- **इति स्थित इति।**
+ननु मार्गचिह्नानां भोगभूमीनां वा तत्तच्छब्दैरुपादानसंभवे किमिति देवताग्रहणमित्याशङ्क्यातिवाहिकास्तल्लिङ्गादिति न्यायेनोत्तरमाह -- **इति स्थित इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे पगल्देवदै, सुक्लबक्षदेवदै ऎऩ्ऱुम् उत्तरायणत्तिऩ् आऱुमादङ्गळिऩ् तेवदै। अदुवे मार्क्कमागिऱदु (वऴियागिऱदु) इन्द नियायम् वेऱु इडत्तिलुम् (पिरह्म्म सूत्तिरत्तिलुम्) काणप्पडुगिऱदु। पिरह्मोबासऩैयिल् ईडुबट्ट पिरह्म्म वित्तुक्कळ् मरित्तवुडऩ् अन्द मार्क्कत्तिल् सॆल्लु किऱार्गळ्, (कालक्) किरममाग ऎऩ्ऱु ऎडुत्तुक्कॊळ्ळ वेण्डुम्।
 
 </details>
 
@@ -89,13 +107,13 @@ As the expression 'mango grove' is used with regard to a place where mango trees
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Sanmasah uttarayanam, the six months of the Northern solstice-here, too, is understood the deity presiding over the Path. This is the principle (of interpretation followed elsewhere (in the Upanisads also). Tatra, following this Path; janah, persons; who are brahma-vidah, knowers of Brahman, those engaged in meditation on (the alified) Brahman; gacchanti, attain; brahma, Brahman; prayatah, when they die. It is understood that they attain Brahman through stages. Indeed, according to the Upanisadic text, 'His vital forces do not depart' (Br. 4.4.46), there is neither going nor coming back for those established in full realization, who are fit for immediate Liberation. Having their organs merged in Brahman, they are suffused with Brahman, they are verily identified with Brahman.
+This is the principle (of interpretation followed elsewhere (in the Upanisads also). Tatra, following this Path; janah, persons; who are brahma-vidah, knowers of Brahman, those engaged in meditation on (the alified) Brahman; gacchanti, attain; brahma, Brahman; prayatah, when they die. It is understood that they attain Brahman through stages.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तेषामग्न्यादीनां समीपमिति सामीप्ये तत्रेति सप्तमी। ब्रह्म कार्योपाधिकं परं वा ब्रह्म परंपरया मुक्त्यालम्बनम्।
+तेषामग्न्यादीनां समीपमिति सामीप्ये तत्रेति सप्तमी। ब्रह्म कार्योपाधिकं परं वा ब्रह्म परंपरया मुक्त्यालम्बनम्। अतएव क्रमेणेत्युक्तम्। निर्गुणमप्रपञ्चं ब्रह्मास्मीति विद्यावतो व्यवच्छिनत्ति -- **ब्रह्मोपासनेति।**
 
 </details>
 
@@ -107,15 +125,27 @@ Sanmasah uttarayanam, the six months of the Northern solstice-here, too, is unde
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Indeed, according to the Upanisadic text, 'His vital forces do not depart' (Br. 4.4.46), there is neither going nor coming back for those established in full realization, who are fit for immediate Liberation.
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
-जो पूर्ण ज्ञाननिष्ठ सद्योमुक्तिके पात्र होते हैं उनका आनाजाना कहीं नहीं होता श्रुति भी कहती है उसके प्राण निकलकर कहीं नहीं जाते।
+यहाँ उत्तरायण मार्ग भी देवताका ही वाचक हैं क्योंकि अन्यत्र ( ब्रह्मसूत्रमें ) भी यही न्याय माना गया है। जो पूर्ण ज्ञाननिष्ठ सद्योमुक्तिके पात्र होते हैं उनका आनाजाना कहीं नहीं होता श्रुति भी कहती है उसके प्राण निकलकर कहीं नहीं जाते।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-अतएव क्रमेणेत्युक्तम्।
+ननु ब्रह्मशब्दस्य मुख्यार्थत्वार्थं परब्रह्मविदामेवेयं गतिरुच्यते न बादर्यधिकरणविरोधादित्याह -- **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+एऩॆऩिल् यदार्त्त ञाऩनिष्ट्टैयिऩाल् उडऩे मुक्तियै अडैबवर्गळुक्कु पोवदुम्, वरुवदुम् ऎऩ्बदु किडैयादु। (नदस्य प्राणा उत्किरामन्दि) ऎऩ्ऱु सुरुदि कूऱुगिऱदु। पिरह्म्मत् तिलेये लयमडैन्द पिराणऩै उडैयवर्गळ् पिरह्ममागवे आगिऱार्गळ्।
 
 </details>
 
@@ -126,15 +156,15 @@ Sanmasah uttarayanam, the six months of the Northern solstice-here, too, is unde
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>गम्भीरानन्दः</summary>
 
-वे तो ब्रह्मसंलीनप्राण अर्थात् ब्रह्ममय -- ब्रह्मरूप ही हैं।
+Having their organs merged in Brahman, they are suffused with Brahman, they are verily identified with Brahman.
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-निर्गुणमप्रपञ्चं ब्रह्मास्मीति विद्यावतो व्यवच्छिनत्ति -- **ब्रह्मोपासनेति।** ननु ब्रह्मशब्दस्य मुख्यार्थत्वार्थं परब्रह्मविदामेवेयं गतिरुच्यते न बादर्यधिकरणविरोधादित्याह -- **नहीति।**
+वे तो ब्रह्मसंलीनप्राण अर्थात् ब्रह्ममय -- ब्रह्मरूप ही हैं।
 
 </details>
 

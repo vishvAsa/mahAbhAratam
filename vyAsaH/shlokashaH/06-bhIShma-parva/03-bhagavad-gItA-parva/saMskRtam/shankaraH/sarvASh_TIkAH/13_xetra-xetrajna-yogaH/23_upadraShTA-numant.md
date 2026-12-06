@@ -13,7 +13,7 @@ title = "23 उपद्रष्टाऽनुमन्ता च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-13.23 He who is the upadrasta, Witness, who while staying nearby does not Himself become involved: As when the priests and the performer of a sacrifice remain engaged in duties connected with the sacrifice, there is another (called Brahma) remaining nearby who is unengaged, is versed in the science of sacrifices and witnesses the merit or demerit of the activities of the priest and the performer of the sacrifice, similarly, He who is not engaged in the activities of and is different from the body and organs, who has characteristics other than theirs, and is the proximate (upa) observer (drasta) of the body and organs engaged in their duties, is the upa-drasta. Or: The observers are the body, eyes, mind, intellect and the soul.
+13.23 He who is the upadrasta, Witness, who while staying nearby does not Himself become involved: As when the priests and the performer of a sacrifice remain engaged in duties connected with the sacrifice, there is another (called Brahma) remaining nearby who is unengaged, is versed in the science of sacrifices and witnesses the merit or demerit of the activities of the priest and the performer of the sacrifice, similarly, He who is not engaged in the activities of and is different from the body and organs, who has characteristics other than theirs, and is the proximate (upa) observer (drasta) of the body and organs engaged in their duties, is the upa-drasta.
 
 </details>
 
@@ -25,7 +25,13 @@ title = "23 उपद्रष्टाऽनुमन्ता च"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥13.22॥ प्रकृतस्यैव मोक्षहेतोर्ज्ञानस्य साक्षान्निर्देशायोत्तरश्लोकमुत्थापयति -- **तस्येति।**
+॥13.22॥ प्रकृतस्यैव मोक्षहेतोर्ज्ञानस्य साक्षान्निर्देशायोत्तरश्लोकमुत्थापयति -- **तस्येति।** कार्यकारणानां व्यापारवतां समीपे स्थितः संनिधिमात्रेण तेषां साक्षीत्येवमर्थत्वेनोपद्रष्टेति पदं व्याचष्टे -- **समीपस्थ इति।** लौकिकस्येव द्रष्टुरस्यापि स्वव्यापारविशिष्टतया निष्क्रियत्वविरोधमाशङ्क्याह -- **स्वयमिति।** स्वव्यापारादृते संनिधिरेव द्रष्टृत्वं।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+उबदिरुष्ट्टा ऎऩ्ऱाल् समीबत्तिल् इरुन्दुगॊण्डु ताऩ् ऒरु सॆयलिलुम् ईडुबडादवऩाय् पार्त्तुक्कॊण्डिरुप्पवऩ्। यक्ञम् मुदलिय कर्मङ्गळिल् रित्विक्, यजमाऩऩ् इवर्गळ् सॆय्युम् कर्मङ्गळै, इवर्गळैक् काट्टिलुम् वेऱाग इरुन्दु कॊण्डु यक्ञ वित्यैगळै नऩ्गु कऱ्ऱऱिन्दवऩ् साट्चियाग इरुन्दुगॊण्डु अवऱ्ऱिल् उळ्ळ नल्लवैगळैयुम् कुऱ्ऱङ्गळैयुम् पार्त्तुक्कॊण्डिरुप्पदु पोल् कारिय करण वियाबारङ् गळिल् ताऩ् अदिल् ईडुबडामल् अवैगळैक् काट्टिलुम् आत्मा वेऱाग इरुन्दु कॊण्डु अन्द वियाबगत्तुडऩ् कूडिय कारिय, करणङ्गळिऩ् समीबत्तिल् इरुप्पदु पोऩ्ऱबावऩैयिऩाल् पार्क्किऱीर्।
 
 </details>
 
@@ -39,7 +45,7 @@ title = "23 उपद्रष्टाऽनुमन्ता च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Of them the body is the external observer. Proceeding inwards from that (body), the Self is the inmost as also the proximate observer, compared with which there is no other higher and inner observer.
+Or: The observers are the body, eyes, mind, intellect and the soul. Of them the body is the external observer. Proceeding inwards from that (body), the Self is the inmost as also the proximate observer, compared with which there is no other higher and inner observer. The Self, because of being the most proximate observer, is the upadrasta.
 
 </details>
 
@@ -51,7 +57,13 @@ Of them the body is the external observer. Proceeding inwards from that (body), 
 
 <details><summary>आनन्दगिरिः</summary>
 
-कार्यकारणानां व्यापारवतां समीपे स्थितः संनिधिमात्रेण तेषां साक्षीत्येवमर्थत्वेनोपद्रष्टेति पदं व्याचष्टे -- **समीपस्थ इति।** लौकिकस्येव द्रष्टुरस्यापि स्वव्यापारविशिष्टतया निष्क्रियत्वविरोधमाशङ्क्याह -- **स्वयमिति।** स्वव्यापारादृते संनिधिरेव द्रष्टृत्वं। दृष्टान्तेन स्पष्टयति -- **यथेति।**
+दृष्टान्तेन स्पष्टयति -- **यथेति।** उपद्रष्टेत्यस्यार्थान्तरमाह -- **अथवेति।** बहूनां द्रष्टृत्वेऽपि कस्योपद्रष्टृत्वं तत्राह -- **तेषामिति।** उपोपसर्गस्य सामीप्यार्थत्वेन प्रत्यगर्थत्वात्तत्रैव सामीप्यावसानात्प्रत्यगात्मा च द्रष्टा चेत्युपद्रष्टा सर्वसाक्षी प्रत्यगात्मेत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेहम्, कण्, मऩम्, पुत्ति, पार्प्पवैगळ् (त्रुष्ट्टार:) अवैगळिऩ् वॆळियिल् इरुन्दु पार्प्पदु सरीरम्। अदिलिरुन्दु आरम्बित्तु मिगवुम् उळ्ळे उळ्ळदुम्, मिग समीबत्तिलिरुन्दु पार्क्कुम् पॊरुळ् इल्लाददिऩाल् अदु मिगवुम् समीबत्तिलिरुन्दु पार्प्पदाल् उबदिरुष्ट्टा (समीबत्तिलिरुन्दु पार्क्कुम् पॊरुळ्) ऎऩप्पडुगिऱदु।
 
 </details>
 
@@ -65,13 +77,27 @@ Of them the body is the external observer. Proceeding inwards from that (body), 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The Self, because of being the most proximate observer, is the upadrasta. Or, It is the upadrasta since, like the non-looker of a sarifice, It witness everything. And He is the anu-manta, Permitter: Anumananam, approval, means satisfaction with those performers (viz body and organs) as also their perfomances.
+Or, It is the upadrasta since, like the non-looker of a sarifice, It witness everything. And He is the anu-manta, Permitter: Anumananam, approval, means satisfaction with those performers (viz body and organs) as also their perfomances. The agent of that (approval) is the anumanta.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+तथा यह अनुमन्ता है -- क्रिया करनेमें लगे हुए अन्तःकरण और इन्द्रियादिकी क्रियाओंमें सन्तोषरूप अनुमोदनका नाम अनुमनन है; उसका करनेवाला है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-उपद्रष्टेत्यस्यार्थान्तरमाह -- **अथवेति।** बहूनां द्रष्टृत्वेऽपि कस्योपद्रष्टृत्वं तत्राह -- **तेषामिति।** उपोपसर्गस्य सामीप्यार्थत्वेन प्रत्यगर्थत्वात्तत्रैव सामीप्यावसानात्प्रत्यगात्मा च द्रष्टा चेत्युपद्रष्टा सर्वसाक्षी प्रत्यगात्मेत्यर्थः।
+उक्तमेव व्यनक्ति -- **यत इति।** यथा यजमानस्य ऋत्विजां च यज्ञकर्मणि गुणं दोषं वा सर्वयज्ञाभिज्ञः सन्नुपद्रष्टा विषयीकरोति तथायमात्मा चिन्मात्रस्वभावः सर्वं गोचरयतीत्युपद्रष्टेति पक्षान्तरमाह -- **यज्ञेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अल्लदु यक्ञत्तै समीबत्तिलिरुन्दु ऎल्लावऱ्ऱैयुम् मेल् पार्वै इडुवदु पोल् ऎल्लावऱ्ऱैयुम् मेल् पार्वै इडुव ताल् उबदिरुष्ट्टा।
+
+अऩुमदित्तल्। (तेहेन्दिरियङ्गळ्) सॆयल्गळिल् सॆयल्बडुम्बॊऴुदु अदै सन्दोषमाग अऩुमदिप्पवऩ्।
 
 </details>
 
@@ -85,13 +111,25 @@ The Self, because of being the most proximate observer, is the upadrasta. Or, It
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The agent of that (approval) is the anumanta.
+Or, He is the anumanta since, even though Himself not engaged in the activities of the body and organs, He appears to be favourably disposed towards and engaged in them. Or, He is the anumanta because, when the body and organs are engaged in their own functions, He remains as a witness and never dissuades them.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा यह अनुमन्ता है -- क्रिया करनेमें लगे हुए अन्तःकरण और इन्द्रियादिकी क्रियाओंमें सन्तोषरूप अनुमोदनका नाम अनुमनन है; उसका करनेवाला है। अथवा यह इसीलिये अनुमन्ता है कि कार्यकरणकी प्रवृत्तिमें स्वयं प्रवृत्त न होता हुआ भी उनके अनुकूल प्रवृत्त हुआ सा दीखता है।
+अथवा यह इसीलिये अनुमन्ता है कि कार्यकरणकी प्रवृत्तिमें स्वयं प्रवृत्त न होता हुआ भी उनके अनुकूल प्रवृत्त हुआ सा दीखता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अनुमन्ता चेत्येतद्व्याकरोति -- **अनुमन्तेति।** ये स्वयं कुर्वन्तो व्यापारयन्तो भवन्ति तेषु कुर्वत्सु सत्सु यास्तेषां क्रियास्तासु पार्श्वस्थस्य परितोषोऽनुमननं तच्चानुमोदनं तस्य संनिधिमात्रेण कर्ता यः सोऽनुमन्तेत्यर्थः। व्याख्यान्तरमाह -- **अथवेति।** तदेव स्फुटयति -- **कार्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अल्लदु तेहम्, इन्दिरियङ्गळ् सॆयल्बट्टालुम् ताऩ् सॆयल्बडामल् इरुन्दुगॊण्डु सॆयल्बडुबवऩ् पोल् अदऱ्कु अऩुगूलमाग इरुप्पदाल् अऩुमन्दा।
 
 </details>
 
@@ -107,7 +145,7 @@ The agent of that (approval) is the anumanta.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Or, He is the anumanta since, even though Himself not engaged in the activities of the body and organs, He appears to be favourably disposed towards and engaged in them. Or, He is the anumanta because, when the body and organs are engaged in their own functions, He remains as a witness and never dissuades them. It is the bharta, Sustainer: Bharanam means the continuance in their own state of the body, organs, mind and intellect, which reflect consciousness and have become aggregated owing to the need of serving the purpose \[Viz enjoyment, or Liberation.-Tr.\] of some other entity, viz the conscious Self.
+It is the bharta, Sustainer: Bharanam means the continuance in their own state of the body, organs, mind and intellect, which reflect consciousness and have become aggregated owing to the need of serving the purpose \[Viz enjoyment, or Liberation.-Tr.\] of some other entity, viz the conscious Self. And that (continuance) is verily due to the consciousness that is the Self.
 
 </details>
 
@@ -119,7 +157,15 @@ Or, He is the anumanta since, even though Himself not engaged in the activities 
 
 <details><summary>आनन्दगिरिः</summary>
 
-उक्तमेव व्यनक्ति -- **यत इति।** यथा यजमानस्य ऋत्विजां च यज्ञकर्मणि गुणं दोषं वा सर्वयज्ञाभिज्ञः सन्नुपद्रष्टा विषयीकरोति तथायमात्मा चिन्मात्रस्वभावः सर्वं गोचरयतीत्युपद्रष्टेति पक्षान्तरमाह -- **यज्ञेति।** अनुमन्ता चेत्येतद्व्याकरोति -- **अनुमन्तेति।** ये स्वयं कुर्वन्तो व्यापारयन्तो भवन्ति तेषु कुर्वत्सु सत्सु यास्तेषां क्रियास्तासु पार्श्वस्थस्य परितोषोऽनुमननं तच्चानुमोदनं तस्य संनिधिमात्रेण कर्ता यः सोऽनुमन्तेत्यर्थः। व्याख्यान्तरमाह -- **अथवेति।** तदेव स्फुटयति -- **कार्येति।** अर्थान्तरमाह -- **अथवेत्यादिना।** भर्तेति पदमादाय किं भरणं नामेति पृच्छति -- **भर्तेति।**
+अर्थान्तरमाह -- **अथवेत्यादिना।** भर्तेति पदमादाय किं भरणं नामेति पृच्छति -- **भर्तेति।** तद्रूपं निरूपयन्नात्मनो भर्तृत्वं साधयति -- **देहेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अल्लदु तऩ्ऩुडैय वियाबारङ्गळिल् सॆयल्बडुम् पॊऴुदु साक्षियाय् इरुन्दुगॊण्डु ऒरुबॊऴुदुम् अदै तडुप्पदिल्लै। आगैयाल् अऩुमन्दा।
+
+पर्त्ता ताङ्गुगिऩ्ऱवऩ्, ऎऩ्ऱाल् सैदऩ्यत्तिऩ् आबासङ् गळाय् ऒऩ्ऱु सेर्न्दुळ्ळ तेह इन्दिरियमऩो पुत्ति मुदलिय स्वरूबङ्गळै ऎदु परमार्त्तमाऩ सैदऩ्यात्म निमित्तत्ताल् ताङ्गप्पडुगिऱदो अदु आत्मसैदऩ्यत्ताल् ताऩ्। आगैयाल् आत्मा पर्त्ता (ताङ्गुबवऩ्) ऎऩ्ऱु कूऱप्पडुगिऱदु।
 
 </details>
 
@@ -132,19 +178,25 @@ Or, He is the anumanta since, even though Himself not engaged in the activities 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And that (continuance) is verily due to the consciousness that is the Self. In this sense the Self is said to be the Sustainer.
+In this sense the Self is said to be the Sustainer. It is the bhokta, Experiencer: As heat is by fire, similarly, the experiences of the intellect-in the form of happiness, sorrow and delusion in relation to all objects-, when born as though permeated by the consciousness that is the Self, are manifested differently by the Self which is of the nature of eternal Consciousness.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-आत्मा भोक्ता है। अग्निके उष्णत्वकी भाँति नित्यचैतन्य आत्मसत्तासे समस्त विषयोंमें पृथक्पृथक् होनेवाली जो बुद्धिकी सुखदुःख और मोहरूप प्रतीतियाँ हैं; वे सब चैतन्य आत्माद्वारा ग्रस्त की हुईसी दीखती हैं; अतः आत्माको भोक्ता कहा जाता है। आत्मा महेश्वर है।
+आत्मा भोक्ता है। अग्निके उष्णत्वकी भाँति नित्यचैतन्य आत्मसत्तासे समस्त विषयोंमें पृथक्पृथक् होनेवाली जो बुद्धिकी सुखदुःख और मोहरूप प्रतीतियाँ हैं; वे सब चैतन्य आत्माद्वारा ग्रस्त की हुईसी दीखती हैं; अतः आत्माको भोक्ता कहा जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तद्रूपं निरूपयन्नात्मनो भर्तृत्वं साधयति -- **देहेति।** भोक्तेत्युक्ते क्रियावत्त्वे प्राप्ते भोगश्चिदवसानतेति न्यायेन विभजते -- **अग्नीति।** विशेषणान्तरमादाय व्याचष्टे -- **महेश्वर इति।**
+भोक्तेत्युक्ते क्रियावत्त्वे प्राप्ते भोगश्चिदवसानतेति न्यायेन विभजते -- **अग्नीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+सुग, तुक्क, मोह वडिवङ्गळाय् उळ्ळ ऎल्ला विषयङ्गळैक् कुऱित्तुमुळ्ळ पुत्तियिऩ् उणर्च्चिगळ् एऱ्पडुम्बॊऴुदु आत्म सैदऩ्यत्ताल् विऴुङ्गप्पट्टदु पोल् तोऩ्ऱुगिऱदु। अक्ऩियिल् सूडु पोल ऎप्पॊऴुदुम् अऱिवु सॊरूबमाय् उळ्ळ आत्म सैदऩ्यत्ताल् वॆव्वेऱाग नऩ्ऱागप् पार्क्कप्पडुगिऩ्ऱऩ। आगैयाल् आत्मा पोक्ता ऎऩप्पडुगिऱदु।
 
 </details>
 
@@ -158,19 +210,27 @@ And that (continuance) is verily due to the consciousness that is the Self. In t
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It is the bhokta, Experiencer: As heat is by fire, similarly, the experiences of the intellect-in the form of happiness, sorrow and delusion in relation to all objects-, when born as though permeated by the consciousness that is the Self, are manifested differently by the Self which is of the nature of eternal Consciousness. In this sense the Self is said to be the Experiencer.
+In this sense the Self is said to be the Experiencer. He is maheswarah, the great God, because, as the Self of all and independent, He is the great Ruler. He is paramatma, the transcendental Self, because He is the Self which has the characteristics of being the supreme Witness etc. of (all) those-beginning from the body and ending with the intellect-which are imagined through ignorance to be the indwelling Self.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-वह सबका आत्मा होनेके कारण और स्वतन्त्र होनेके कारण महान् ईश्वर है; इसलिये महेश्वर है। वह परमात्मा है।
+आत्मा महेश्वर है। वह सबका आत्मा होनेके कारण और स्वतन्त्र होनेके कारण महान् ईश्वर है; इसलिये महेश्वर है। वह परमात्मा है। अविद्याद्वारा प्रत्यक् आत्मारूप माने हुए जो शरीरसे लेकर बुद्धिपर्यन्त ( आत्मशब्दवाच्य पदार्थ ) हैं। उन सबसे उपद्रष्टा आदि लक्षणोंवाला आत्मा परम ( श्रेष्ठ ) है -- इसलिये वह परमात्मा है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-परमात्मत्वमुपपादयति -- **देहादीनामिति।** अविद्यया कल्पितानामिति संबन्धः। परमत्वं प्रकृष्टत्वम्। स पूर्वोक्तविशेषणवानिति यावत्।
+विशेषणान्तरमादाय व्याचष्टे -- **महेश्वर इति।** परमात्मत्वमुपपादयति -- **देहादीनामिति।** अविद्यया कल्पितानामिति संबन्धः। परमत्वं प्रकृष्टत्वम्। स पूर्वोक्तविशेषणवानिति यावत्। परमात्मशब्दस्य प्रकृतात्मविषयत्वे श्रुतिमनुकूलयति -- **अन्त इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मगेच्वरऩ्। सर्वाऩ्मावाग इरुप्पदालुम्, स्वदन्दिरमाय् इरुप्पदालुम् महा ईस्वरऩ्। आगैयाल् मगेच्वरऩ्।
+
+परमात्मा। तेहम् मुदल् पुत्ति वरैयिलुम् पिरत्यक् आत्मा वाग अवित्यैयिऩाल् कल्बिक्कप्पट्टवैगळुक्कॆल्लाम् मेलाऩवऩ्। आगैयाल् उबत्रुष्टा मुदलिय लक्षणमाऩ आत्मा परमात्मा ऎऩप्पट्टदु।
 
 </details>
 
@@ -184,19 +244,27 @@ It is the bhokta, Experiencer: As heat is by fire, similarly, the experiences of
 
 <details><summary>गम्भीरानन्दः</summary>
 
-He is maheswarah, the great God, because, as the Self of all and independent, He is the great Ruler. He is paramatma, the transcendental Self, because He is the Self which has the characteristics of being the supreme Witness etc. of (all) those-beginning from the body and ending with the intellect-which are imagined through ignorance to be the indwelling Self. He is api ca, also; uktah, spoken of, referred to, in the Upanisads; iti, as, with the words; 'He is the indwelling One, the paramatma, the transcendental Self.' \[Ast reads atah in place of antah. So the translation of the sentence will be: Therefore He is also referred to as the transcendental Self in the Upanisads.-Tr.\] Where is He; The parah, suprem; purusah, Person, who is higher than the Unmanifest and who will be spoken of in, 'But different is the supreme Person who is spoken of as the transcendental Self' (15.17); is asmin, in this; dehe, body.
+He is api ca, also; uktah, spoken of, referred to, in the Upanisads; iti, as, with the words; 'He is the indwelling One, the paramatma, the transcendental Self.' \[Ast reads atah in place of antah. So the translation of the sentence will be: Therefore He is also referred to as the transcendental Self in the Upanisads.-Tr.\] Where is He; The parah, suprem; purusah, Person, who is higher than the Unmanifest and who will be spoken of in, 'But different is the supreme Person who is spoken of as the transcendental Self' (15.17); is asmin, in this; dehe, body.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अविद्याद्वारा प्रत्यक् आत्मारूप माने हुए जो शरीरसे लेकर बुद्धिपर्यन्त ( आत्मशब्दवाच्य पदार्थ ) हैं। उन सबसे उपद्रष्टा आदि लक्षणोंवाला आत्मा परम ( श्रेष्ठ ) है -- इसलिये वह परमात्मा है। श्रुतिमें भी वह भीतर व्यापक परमात्मा है इन शब्दोंसे उसका वर्णन किया गया है।
+श्रुतिमें भी वह भीतर व्यापक परमात्मा है इन शब्दोंसे उसका वर्णन किया गया है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-परमात्मशब्दस्य प्रकृतात्मविषयत्वे श्रुतिमनुकूलयति -- **अन्त इति।** तस्य ताटस्थ्यं प्रश्नद्वारा प्रत्याचष्टे -- **क्वेति।** कस्मात्परत्वं तदाह -- **अव्यक्तादिति।** तत्रैव वाक्यशेषानुकूल्यमाह -- **उत्तम इति।** सोऽस्मिन्देहे परः पुरुष इति संबन्धः।
+तस्य ताटस्थ्यं प्रश्नद्वारा प्रत्याचष्टे -- **क्वेति।** कस्मात्परत्वं तदाह -- **अव्यक्तादिति।** तत्रैव वाक्यशेषानुकूल्यमाह -- **उत्तम इति।** सोऽस्मिन्देहे परः पुरुष इति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+("सो अन्द: परमात्मा ” = अदु उळ् इरुक्कुम् परमात्मा) ऎऩ्ऱ वसऩत्तिऩाल् स्रुदियिलुम् कूऱप्पट्टुळ्ळदु।
+
+अन्द आत्मा ऎङ्गुळ्ळदु? अव्यक्तत्तैक् काट्टिलुम् मेलाऩ पुरुषऩ् इन्द सरीरत्तिल् इरुक्किऱाऩ्। "उत्तम: पुरु षस्त्वदऩ्य; परमात्मेत्युदाह्रुद?") ऎऩ्ऱु कूऱप्पोगिऱदुम्, "क्षेत्तिरक्ञम् साबि माम् वित्ति”) ऎऩ्ऱुम् वियाक्याऩम् सॆय्दु मुडिक्किऱार्।
 
 </details>
 
@@ -224,6 +292,12 @@ What has been presented in, '…also understand Me to be the Knower of the field
 <details><summary>आनन्दगिरिः</summary>
 
 शोधितार्थयोरैक्यज्ञानं प्रागुक्तं फलोक्त्या स्तौति -- **क्षेत्रज्ञं चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द इव्वाऱु कूऱप्पट्ट लक्षणत्तोडु कूडिय आत्मावै।
 
 </details>
 

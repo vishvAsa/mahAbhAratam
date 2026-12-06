@@ -14,7 +14,7 @@ title = "44 पूर्वाभ्यासेन तेनैव"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.44 Hi, for; tena eva, by that very; purva-abhyasena, past practice-the powerful habit formed in the past life; hiryate, he, the yogi who had fallen from Yoga, is carried forward; avasah api, even inspite of himself. If he had not committed any act which could be characterized as unrigtheous etc. and more powerful than the tendency created by the practice of Yoga, then he is carried forward by the tendency created by the practice of Yoga. If he had committed any unrighteous act which was more powerful, then, even the tendency born of Yoga gets surely overpowered. But when that is exhausted, the tendency born of Yoga begins to take effect by itself.
+6.44 Hi, for; tena eva, by that very; purva-abhyasena, past practice-the powerful habit formed in the past life; hiryate, he, the yogi who had fallen from Yoga, is carried forward; avasah api, even inspite of himself. If he had not committed any act which could be characterized as unrigtheous etc. and more powerful than the tendency created by the practice of Yoga, then he is carried forward by the tendency created by the practice of Yoga. If he had committed any unrighteous act which was more powerful, then, even the tendency born of Yoga gets surely overpowered. But when that is exhausted, the tendency born of Yoga begins to take effect by itself. The idea is that it does not get destroyed, even though it may lie in abeyance over a long period.
 
 </details>
 
@@ -26,7 +26,17 @@ title = "44 पूर्वाभ्यासेन तेनैव"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥6.44॥ यदि पूर्व-संस्कारोऽस्येच्छामुपनयन्न प्रवर्तयति तथाच प्रवृत्तिर् अनिच्छया स्याद् इत्य् आशङ्क्याह **पूर्वेति।** स हि योग-भ्रष्टः समनन्तर-जन्म-कृत-संस्कार-वशादुत्तरस्मिञ्जन्मनि अनिच्छन्नपि योगं प्रत्येवाकृष्टो भवतीत्यर्थः। तत्र कैमुतिक-न्यायं सूचयति **जिज्ञासुर् इति।** पूर्वार्धं विभजते **यः पूर्वेति।** तस्मान्नेच्छया तस्य प्रवृत्तिर् इति शेषः। योग-भ्रष्टस्याधर्मादि-प्रतिबन्धे ऽपि तर्हि पूर्वाभ्यास-वशाद् बुद्धि-संबन्धः स्याद् इत्य् आशङ्क्याह **नेत्यादिना।** यदि योग-भ्रष्टेन योगाभ्यास-जनित-संस्कार-प्राबल्यात्प्रबलमरधर्म-प्रभेद-रूपं कर्म न कृतं स्यात् तदा तेन संस्कारेण वशीकृतः सन्निच्छादि-रहितो ऽपि बुद्धि-संबन्धभाग्भवतीत्यर्थः। विपक्षे योग-संस्कारस्याभिभूतत्वान्न कार्यारम्भकत्वमित्याह **अधर्मश् चेद् इति।** योगज-संस्कारस्याधर्माभिभूतस्य कार्यमकृत्वैवाभिभावक-प्राबल्ये प्रणाशः स्याद् इत्याशङ्क्याह **तत्-क्षये त्विति।** काल-व्यवधानान्निवृत्तिं शङ्कित्वोक्तं **नेति।**
+॥6.44॥ यदि पूर्व-संस्कारोऽस्येच्छामुपनयन्न प्रवर्तयति तथाच प्रवृत्तिर् अनिच्छया स्याद् इत्य् आशङ्क्याह **पूर्वेति।** स हि योग-भ्रष्टः समनन्तर-जन्म-कृत-संस्कार-वशादुत्तरस्मिञ्जन्मनि अनिच्छन्नपि योगं प्रत्येवाकृष्टो भवतीत्यर्थः। तत्र कैमुतिक-न्यायं सूचयति **जिज्ञासुर् इति।** पूर्वार्धं विभजते **यः पूर्वेति।** तस्मान्नेच्छया तस्य प्रवृत्तिर् इति शेषः। योग-भ्रष्टस्याधर्मादि-प्रतिबन्धे ऽपि तर्हि पूर्वाभ्यास-वशाद् बुद्धि-संबन्धः स्याद् इत्य् आशङ्क्याह **नेत्यादिना।** यदि योग-भ्रष्टेन योगाभ्यास-जनित-संस्कार-प्राबल्यात्प्रबलमरधर्म-प्रभेद-रूपं कर्म न कृतं स्यात् तदा तेन संस्कारेण वशीकृतः सन्निच्छादि-रहितो ऽपि बुद्धि-संबन्धभाग्भवतीत्यर्थः। विपक्षे योग-संस्कारस्याभिभूतत्वान्न कार्यारम्भकत्वमित्याह **अधर्मश् चेद् इति।** योगज-संस्कारस्याधर्माभिभूतस्य कार्यमकृत्वैवाभिभावक-प्राबल्ये प्रणाशः स्याद् इत्याशङ्क्याह **तत्-क्षये त्विति।** काल-व्यवधानान्निवृत्तिं शङ्कित्वोक्तं **नेति।** तृण-जलायुकादृष्टान्त-श्रुत्या संस्कारस्य दीर्घतायाः समधिगतत्वाद् इति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पूर्वजऩ्मत्तिल् सॆय्द अप्यासम् पूर्वाप्यासम्। अन्द अप्या सत्तिऩ् पलत्ताल् योगप्रष्ट्टऩाऩवऩ् योगत्तिल् विरुप्पम् इल्लाविट्टालुम् अदिल् इऴुक्कप्पडुगिऩ्ऱाऩ्।
+
+योगाप्यासत्ताल् उण्डाऩ संस्कारत्तैक् काट्टिलुम् पलमाऩ अदर्मादि लक्षणङ्गळुडऩ् कूडिय कर्मत्तैच् चॆय्यविल्लै ऎऩिल् योगाप्पियासत्तिऩाल् उण्डाऩ संस्का रत्ताल् इऴुक्कप्पडुगिऩ्ऱाऩ्। आऩाल् अदर्मम् पलमाग इरुन्दाल् योगत्तिऩालुण्डाऩ (संस्कारम्) अप्पियासमुम् (कुऱैन्दु) मऱैन्दु पोगिऱदु।
+
+आऩाल् योगाप्पियासत्ताल् उण्डाऩ संस्कारत्ताल् पाबगर् ममाऩदु क्षयम् अडैन्दालुम् तऩ् कार्यत्तै आरम्बिक्कवे सॆय्गिऱदु। ऎव्वळवु कालमाऩालुम् अदऱ्कु नासम् ऎऩ्बदु किडैयादु।
 
 </details>
 
@@ -42,7 +52,7 @@ title = "44 पूर्वाभ्यासेन तेनैव"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The idea is that it does not get destroyed, even though it may lie in abeyance over a long period. Jijnasuh api, even a seeker; yogasya, of Yoga from the force of the context, the person implied is a monk who had engaged in the path of Yoga with a desire to known his true nature, but had falled from Yoga-; ;even he, ativartate, trascends-will free himself from; sabda-brahma, the result of the performance of Vedic ritual. What to speak of him who after understanding Yoga, may undertake it with steadfastness! And why is the state of Yoga higher;
+Jijnasuh api, even a seeker; yogasya, of Yoga from the force of the context, the person implied is a monk who had engaged in the path of Yoga with a desire to known his true nature, but had falled from Yoga-; ;even he, ativartate, trascends-will free himself from; sabda-brahma, the result of the performance of Vedic ritual. What to speak of him who after understanding Yoga, may undertake it with steadfastness! And why is the state of Yoga higher;
 
 </details>
 
@@ -54,7 +64,13 @@ The idea is that it does not get destroyed, even though it may lie in abeyance o
 
 <details><summary>आनन्दगिरिः</summary>
 
-तृण-जलायुकादृष्टान्त-श्रुत्या संस्कारस्य दीर्घतायाः समधिगतत्वाद् इति भावः। कैमुतिक-न्यायोक्ति–परम् उत्तरार्धं विभजते **जिज्ञासुर् अपीत्यादिना।** अत्रापि संन्यासीति विशेषणं पूर्ववद् अवधेयमित्याह **सामर्थ्याद् इति।** नहि कर्मी कर्म-मार्गे प्रवृत्तस्ततो भ्रष्टः शङ्कितुं शक्यते अतः संन्यासी पूर्वोक्तैर् विशेषणैर् विशिष्टो योग-भ्रष्टो ऽभीष्टः सो ऽपि वैदिकं कर्म तत्फलं चातिवर्तते किमुत योगं बुद्ध्वा तन्निष्ठः सदाभ्यासं कुर्वन्कर्म तत्फलं चातिवर्तत इति वक्तव्यम् इति योजना। योग-निष्ठस्य कर्म तत्-फलातिवर्तनं ततो ऽधिकफलावाप्तिर् विवक्ष्यते।
+कैमुतिक-न्यायोक्ति–परम् उत्तरार्धं विभजते **जिज्ञासुर् अपीत्यादिना।** अत्रापि संन्यासीति विशेषणं पूर्ववद् अवधेयमित्याह **सामर्थ्याद् इति।** नहि कर्मी कर्म-मार्गे प्रवृत्तस्ततो भ्रष्टः शङ्कितुं शक्यते अतः संन्यासी पूर्वोक्तैर् विशेषणैर् विशिष्टो योग-भ्रष्टो ऽभीष्टः सो ऽपि वैदिकं कर्म तत्फलं चातिवर्तते किमुत योगं बुद्ध्वा तन्निष्ठः सदाभ्यासं कुर्वन्कर्म तत्फलं चातिवर्तत इति वक्तव्यम् इति योजना। योग-निष्ठस्य कर्म तत्-फलातिवर्तनं ततो ऽधिकफलावाप्तिर् विवक्ष्यते।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+योगत्तिऩुडैय जिक्ञासु ऎऩ्ऱाल् ऎवऩ् ऒरुवऩ् योगत्तिऩुडैय स्वरूबत्तै अऱिवदऱ्काग योगमार्क्कत्तिल् इरुक्किऩ्ऱ योगप्रष्ट्ट सन्नियासि योगबलत्तिऩुडैय सामर्त्तियत्ताल् सप्त पिरह्म्मत्तैयुम् कडन्दुविडुगिऱाऩ्। (सप्तप्रह्मम् ऎऩ्ऱाल् वेदत्तिल् कूऱप्पट्ट कर्माऩुष्ट्टाऩत्तिऩाल् उण्डाऩ पलऩैक् कडन्दुविडुगिऱाऩ् ऎऩ्ऱाल् तुऱन्दुविडुगिऩ्ऱाऩ्) ऎवऩ् योगत्तै अऱिन्दु अदिल् निलैत्तु अप्पियासम् सॆय्गिऱाऩो अवऩैप् पऱ्ऱि कूऱवुम् वेण्डुमो?
 
 </details>
 

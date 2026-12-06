@@ -12,7 +12,7 @@ title = "42 इन्द्रियाणि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.42 The learned ones ahuh, say; that indriyani, the five \[Five sense-organs: of vision, hearning, taste, smell and touch; five motor-organs: hands, feet, speech, and for excretion and generation-these latter five are also understood in the present context.\] organs-ear etc., are parani, superior, to the external, gross and limited body, from the point of view of subtlety, inner position, pervasiveness, etc. So also, manah, the mind, having the nature of thinking and doubting; \[Sankalpa: will, volition, intention, thought, reflection, imangination, etc. vikalpa:doubt, uncertainly, indecision, suspicion, error, etc.-V.S.A.\] is param, superior; indriyhyah, to the organs.
+3.42 The learned ones ahuh, say; that indriyani, the five \[Five sense-organs: of vision, hearning, taste, smell and touch; five motor-organs: hands, feet, speech, and for excretion and generation-these latter five are also understood in the present context.\] organs-ear etc., are parani, superior, to the external, gross and limited body, from the point of view of subtlety, inner position, pervasiveness, etc.
 
 </details>
 
@@ -24,7 +24,13 @@ title = "42 इन्द्रियाणि"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥3.42॥ पूर्वोक्तम् अनूद्य कामत्यागस्य दुष्करत्वं मन्वानो रसोऽप्यस्येत्यत्रोक्तमेव स्पष्टीकर्तुं प्रश्न-पूर्वकं श्लोकान्तरम् अवतारयति **इन्द्रियाणीत्यादिना।**
+॥3.42॥ पूर्वोक्तम् अनूद्य कामत्यागस्य दुष्करत्वं मन्वानो रसोऽप्यस्येत्यत्रोक्तमेव स्पष्टीकर्तुं प्रश्न-पूर्वकं श्लोकान्तरम् अवतारयति **इन्द्रियाणीत्यादिना।** पञ्चेति ज्ञानेन्द्रियवत् कर्मेन्द्रियाण्यपि वागादीनि गृह्यन्ते। किम् अपेक्षया तेषां परत्वं तत्राह **देहम् इति।** तथापि केन प्रकारेण परत्वं तद् आह **सौक्ष्म्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पण्डिदर्गळ् परिच्चिऩ्ऩमायुम् पाह्यमायुम् उळ्ळ स्तूल सरीरत्तैक् काट्टिलुम्, सूक्ष्मदऩ्मैयुम्, उळ्ळे इरुक्कुम् तऩ्मै युम्, वियाबगत् तऩ्मैयुम् इरुप्पदाल् सुरोत्रादि पञ्ज इन्दिरियङ् गळ् मेलाऩदु ऎऩ्ऱु कूऱुगिऱार्गळ्।
 
 </details>
 
@@ -38,7 +44,7 @@ title = "42 इन्द्रियाणि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Similarly, buddhih, the intellect, having the nature of determination; is para, superior; manasah, to the mind.
+So also, manah, the mind, having the nature of thinking and doubting; \[Sankalpa: will, volition, intention, thought, reflection, imangination, etc. vikalpa:doubt, uncertainly, indecision, suspicion, error, etc.-V.S.A.\] is param, superior; indriyhyah, to the organs. Similarly, buddhih, the intellect, having the nature of determination; is para, superior; manasah, to the mind.
 
 </details>
 
@@ -48,9 +54,9 @@ Similarly, buddhih, the intellect, having the nature of determination; is para, 
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-पञ्चेति ज्ञानेन्द्रियवत् कर्मेन्द्रियाण्यपि वागादीनि गृह्यन्ते। किम् अपेक्षया तेषां परत्वं तत्राह **देहम् इति।** तथापि केन प्रकारेण परत्वं तद् आह **सौक्ष्म्येति।**
+अव्वाऱेइन्दिरियङ्गळैक् काट्टिलुम् सङ्गल्बविगल्बग आत्मगमाऩ मऩदु मेलाऩदु। अव्वाऱेमऩदैक् काट्टिलुम् निच्चयात्मगमाऩ पुत्ति मेलाऩदु।
 
 </details>
 
@@ -59,20 +65,6 @@ Similarly, buddhih, the intellect, having the nature of determination; is para, 
   
 तथा **यः** सर्व-दृश्येभ्यः बुद्ध्य्-अन्तेभ्यः  
 आभ्यन्तरः यं देहिनम् इन्द्रियादिभिः आश्रयैः युक्तः कामः ज्ञानावरण-द्वारेण मोहयति इत्य्-उक्तम्।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आनन्दगिरिः</summary>
-
-आदिशब्देन कारणत्वादि गृह्यते। इन्द्रियापेक्षया सूक्ष्मत्वादिना मनसः स्वरूपोक्तिपूर्वकं परत्वं कथयति **तथेति।** मनसि दर्शितं न्यायं बुद्धाव् अतिदिशति **तथा मनसस्त्व् इति।** यो बुद्धेर् इत्यादि व्याचष्टे **तथेत्यादिना।** आत्मनो यथोक्त-विशेषणस्याप्रकृतत्वमाशङ्क्याह **यं देहिनम् इति।**
-
-</details>
-
-</details>
-
-  
-**बुद्धेः परतस् तु सः** **सः बुद्धेः** द्रष्टा परमात्मा॥   
-ततः किम्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -88,7 +80,23 @@ And yah, the one who is innermost as compared with all the objects of perception
 
 </details>
 
+<details><summary>आनन्दगिरिः</summary>
+
+आदिशब्देन कारणत्वादि गृह्यते। इन्द्रियापेक्षया सूक्ष्मत्वादिना मनसः स्वरूपोक्तिपूर्वकं परत्वं कथयति **तथेति।** मनसि दर्शितं न्यायं बुद्धाव् अतिदिशति **तथा मनसस्त्व् इति।** यो बुद्धेर् इत्यादि व्याचष्टे **तथेत्यादिना।** आत्मनो यथोक्त-विशेषणस्याप्रकृतत्वमाशङ्क्याह **यं देहिनम् इति।**
+
 </details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु ऎवर् (तेहम् मुदल् पुत्ति ईऱाग उळ्ळ पदार्त्तङ्गळिल् अन्दर्यामियाय् इरुक्किऱदो, ऎन्द काममाऩदु इन्दिरियादिगळै आसिरयित्तु ञाऩत्तै मऱैप्पदाल् तेहियै मोहमडैयच् चॆय्गिऩ्ऱदु ऎऩ कूऱप्पट्टदो अदु पुत्तियिऩ् त्रुष्ट्टा परमात्मा।
+
+</details>
+
+</details>
+
+  
+**बुद्धेः परतस् तु सः** **सः बुद्धेः** द्रष्टा परमात्मा॥   
+ततः किम्
 
 </details>
 

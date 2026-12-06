@@ -10,7 +10,7 @@ title = "12 दिवि सूर्यसहस्रस्य"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.12 Should the bhah, effulgence; surya-sahasrasya, of a thousand suns; utthita bhavet, blaze forth; yugapat, simultaneously; divi, in the sky, or in heaven which is the third as counted (from this earth);sa, that; yadi syat, might be-or it might not be-; sadrsi, similar; to the bhasah, radiance; tasya, of that; mahat-manah, exalted One, the Cosmic Person Himself. The idea is that the brillinace of the Cosmic Person surely excels even this!
+11.12 Should the bhah, effulgence; surya-sahasrasya, of a thousand suns; utthita bhavet, blaze forth; yugapat, simultaneously; divi, in the sky, or in heaven which is the third as counted (from this earth);sa, that; yadi syat, might be-or it might not be-; sadrsi, similar; to the bhasah, radiance; tasya, of that; mahat-manah, exalted One, the Cosmic Person Himself.
 
 </details>
 
@@ -22,7 +22,13 @@ title = "12 दिवि सूर्यसहस्रस्य"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥11.12॥ ननु प्रकृष्टस्य भगवतो रूपस्य दीप्तिर् अस्ति न वा; न चेत् काष्ठादि-साम्यं; यद्य् अस्ति कीदृशी सेत्याशङ्क्याह -- **या पुनर् इति।** सा यदि स्यात् तद् भासः सदृशी सेति योजना।
+॥11.12॥ ननु प्रकृष्टस्य भगवतो रूपस्य दीप्तिर् अस्ति न वा; न चेत् काष्ठादि-साम्यं; यद्य् अस्ति कीदृशी सेत्याशङ्क्याह -- **या पुनर् इति।** सा यदि स्यात् तद् भासः सदृशी सेति योजना। असंभाविताभ्युपगमार्थो यदि-शब्दः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+नडुवाऩिलावदु, मूऩ्ऱावदु उलगमागिय स्वर्क्कत्तिलावदु आयिरम् सूरियऩ्गळ् ऒरे समयत्तिल् उदित्ताल् ऎव्वळवु पिरगास मुळ्ळदो अदऱ्कु, विष्वरूबत्तिऩुडैय पिरगासम् ऒप्पागादु ऎऩ्ऱाल् अन्द सूरियऩ्गळुडैय पिरगासत्तैक् काट्टिलुम् मिग अदिगमाऩदु ऎऩ्बदु अबिप्पिरायम्।
 
 </details>
 
@@ -35,13 +41,19 @@ title = "12 दिवि सूर्यसहस्रस्य"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Further,
+The idea is that the brillinace of the Cosmic Person surely excels even this! Further,
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-असंभाविताभ्युपगमार्थो यदि-शब्दः। स्याच् छब्दो निश्चयार्थः। सा कथंचित्सदृशी संभवति ननु भवत्य् एवेति विवक्षित्वाह -- **यदि वेति।**
+स्याच् छब्दो निश्चयार्थः। सा कथंचित्सदृशी संभवति ननु भवत्य् एवेति विवक्षित्वाह -- **यदि वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम्
 
 </details>
 

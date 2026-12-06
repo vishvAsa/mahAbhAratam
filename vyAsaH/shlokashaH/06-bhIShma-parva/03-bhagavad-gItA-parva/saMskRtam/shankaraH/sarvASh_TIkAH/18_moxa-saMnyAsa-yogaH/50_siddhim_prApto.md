@@ -11,19 +11,25 @@ title = "50 सिद्धिम् प्राप्तो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.50 Nibodha, understand for certain; me, from Me, from My utterance-.
+18.50 Nibodha, understand for certain; me, from Me, from My utterance-. Is it elaborately; The Lord says, no, samasena, in brief; eva, indeed, O son of Kunti, how siddhim praptah, one who has achieved success, one who, by worshipping God through one's duties, has achieved success in the form of fitness of the body and organs for steadfastness in Knowledge, which comes from His grace; (-the reiteration of the phrase siddhim praptah is meant for introducing what follows; what is that succeeding subject for which this reiteration stands is being answered:) yatha tatha, that process by which, that process in the form of steadfastness in Knowledge, by which that process of aciring steadfastness in Knowledge by which; apnoti, attains; brahma, Brahman, th supreme Self-.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-॥18.50॥
+॥18.50॥ पूर्वोक्त स्वधर्मानुष्ठानद्वारा ईश्वरार्चनरूप साधनसे उत्पन्न हुई; ज्ञाननिष्ठाप्राप्तिकी योग्यतारूप सिद्धिको; जो प्राप्त कर चुका है और जिसमें आत्मविषयक विवेकज्ञान उत्पन्न हो गया है; उस पुरुषको; जिस क्रमसे केवल आत्मज्ञाननिष्ठारूप नैष्कर्म्यसिद्धि मिलती है; वह ( क्रम ) बतलाना है; अतः कहते हैं --, सिद्धिको प्राप्त हुआ; अर्थात् अपने कर्मोंद्वारा ईश्वरकी पूजा करके; उसकी कृपासे उत्पन्न हुई शरीर और इन्द्रियोंकी ज्ञाननिष्ठाप्राप्तिका योग्यतारूप सिद्धिको प्राप्त हुआ पुरुष -- यह पुनरुक्ति आगे कहे जानेवाले वचनोंके साथ सम्बन्ध जो़ड़नेके लिये है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ॥18.50॥ ज्ञान-प्राप्ति-योग्यतावतो जातसम्यग्धियस् तत्-फल-प्राप्तौ मुक्तावुक्तायां वक्तव्य-शेषो नास्तीत्याशङ्क्याह -- **पूर्वोक्तेनेति।** क्रमाख्यं वस्तु तदित्युच्यते। सिद्धिं प्राप्त इत्य्-उक्तम् एव कस्माद् अनूद्यते तत्राह -- **तद् अनुवाद इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तऩ्ऩुडैय कर्मत्ताल् ईस्वरऩै नऩ्ऱाग पूजित्तु अन्द पिरगासत्ताल् कायम्, इन्दिरियङ्गळुक्कु ञाऩनिष्ट्टै अडै वदऱ्काऩ योक्यदै अडैन्द पुरुषऩ् ऎऩ्ऱु कूऱियदु पिऩ्व रुम् विषयत्तै कुऱिप्पिडुवदऱ्काग अऩुवदिक्कप्पट्टदु। (कूऱप् पट्टदु)
 
 </details>
 
@@ -38,19 +44,27 @@ title = "50 सिद्धिम् प्राप्तो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Is it elaborately; The Lord says, no, samasena, in brief; eva, indeed, O son of Kunti, how siddhim praptah, one who has achieved success, one who, by worshipping God through one's duties, has achieved success in the form of fitness of the body and organs for steadfastness in Knowledge, which comes from His grace; (-the reiteration of the phrase siddhim praptah is meant for introducing what follows; what is that succeeding subject for which this reiteration stands is being answered:) yatha tatha, that process by which, that process in the form of steadfastness in Knowledge, by which that process of aciring steadfastness in Knowledge by which; apnoti, attains; brahma, Brahman, th supreme Self-. In order to point out-as 'It is this'-the realization of Brahman which was promised in, 'that process by which one…attains Brahman,' the Lord says; ya, which; is the para, supreme; nistha, consummation, i.e. the supreme culmination; jnanasya, of Knowledge.
+In order to point out-as 'It is this'-the realization of Brahman which was promised in, 'that process by which one…attains Brahman,' the Lord says; ya, which; is the para, supreme; nistha, consummation, i.e. the supreme culmination; jnanasya, of Knowledge.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-पूर्वोक्त स्वधर्मानुष्ठानद्वारा ईश्वरार्चनरूप साधनसे उत्पन्न हुई; ज्ञाननिष्ठाप्राप्तिकी योग्यतारूप सिद्धिको; जो प्राप्त कर चुका है और जिसमें आत्मविषयक विवेकज्ञान उत्पन्न हो गया है; उस पुरुषको; जिस क्रमसे केवल आत्मज्ञाननिष्ठारूप नैष्कर्म्यसिद्धि मिलती है; वह ( क्रम ) बतलाना है; अतः कहते हैं --, सिद्धिको प्राप्त हुआ; अर्थात् अपने कर्मोंद्वारा ईश्वरकी पूजा करके; उसकी कृपासे उत्पन्न हुई शरीर और इन्द्रियोंकी ज्ञाननिष्ठाप्राप्तिका योग्यतारूप सिद्धिको प्राप्त हुआ पुरुष -- यह पुनरुक्ति आगे कहे जानेवाले वचनोंके साथ सम्बन्ध जो़ड़नेके लिये है। वे आगे कहे जानेवाले वचन कौनसे हैं जिनके लिये पुनरुक्ति है सो बतलाते हैं -- जिस ज्ञाननिष्ठारूप प्रकारसे ( साधक ब्रह्मको) -- परमात्माको पाता है; उस प्रकारको ; यानी ज्ञाननिष्ठाप्राप्तिके क्रमको; तू मेरे वचनोंसे निश्चयपूर्वक समझ।
+वे आगे कहे जानेवाले वचन कौनसे हैं जिनके लिये पुनरुक्ति है सो बतलाते हैं -- जिस ज्ञाननिष्ठारूप प्रकारसे ( साधक ब्रह्मको) -- परमात्माको पाता है; उस प्रकारको ; यानी ज्ञाननिष्ठाप्राप्तिके क्रमको; तू मेरे वचनोंसे निश्चयपूर्वक समझ।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-उत्तरम् एव प्रश्न-पूर्वकं स्फोरयति -- **किं तद् इत्य्-आदिना।** ज्ञान-निष्ठा-प्राप्ति-क्रमस्य विस्तरेणोक्तौ दुर्बोधत्वम् आशङ्क्य परिहरति -- **किम् इति।**
+उत्तरम् एव प्रश्न-पूर्वकं स्फोरयति -- **किं तद् इत्य्-आदिना।** ज्ञान-निष्ठा-प्राप्ति-क्रमस्य विस्तरेणोक्तौ दुर्बोधत्वम् आशङ्क्य परिहरति -- **किम् इति।** चतुर्थ-पादस्य पूर्वेणासङ्गतिमाशङ्क्याह -- **यथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिऩ्ऩाल् ऎदऱ्काग अऩुवदिक्कप्पट्टदो अन्द पिऩ्ऩाल् वरुम् विषयम् यादु? ऎऩ्ऱु कूऱप्पडुगिऱदु।
+
+ऎव्वाऱु ञाऩनिष्ट्टैयागिय परमात्मावै अडैवाऩो अव्वाऱु ञाऩनिष्ट्टैयै अडैवदऱ्काऩ किरमत्तै ऎऩ्ऩुडैय वसऩङ्गळाल् नी निच्चयमाग अऱिन्दुगॊळ्।
 
 </details>
 
@@ -61,21 +75,15 @@ Is it elaborately; The Lord says, no, samasena, in brief; eva, indeed, O son of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Of what; Of the knowledge of Brahman. Of what kind is it; It is of the same kind as the realization of the Self.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 क्या ( उसका ) विस्तारपूर्वक ( वर्णन करेंगे ) इसपर कहते हैं कि नहीं। हे कौन्तेय समाससे अर्थात् संक्षेपसे ही; जिस क्रमसे ब्रह्मको प्राप्त होता है; उसे समझ।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-चतुर्थ-पादस्य पूर्वेणासङ्गतिमाशङ्क्याह -- **यथेति।** निष्ठायाः सापेक्षत्वात्प्रतिसंबन्धि प्रतिनिर्देष्टव्यमित्याह -- **कस्येति।**
+अन्द ञाऩ निष्टैयाऩदु विस्तारमाग कूऱप्पडुमा? ऎऩिल्, इल्लै हे कौन्देय! सुरुक्कमाग कूऱुगिऱेऩ्। ऎव् वाऱु पिरह्मत्तै अडैय मुडियुमो अव्वाऱु अऱिन्दुगॊळ् ऎऩ्ऱु इन्द वाक्कियत्ताल् पिरदिक्ञै सॆय्गिऱार्। अदऩाल् इदु ताऩ् ऎऩ्ऱु स्पष्ट्टमाग काण्बिप्पदऱ्काग ञाऩत्तिऩ् परा निष्ट्टा (मेलाऩ निष्ट्टै) ऎऩ्ऱु कूऱुगिऱार्। अदैक् केळ्। निष्ट्टै ऎऩ्बदु परिसमाप्ति अदावदु मुडिवाऩ निलै। अदु ऎदु ऎऩिल् पिरह्म ञाऩमागिय मेलाऩ परा परिसमाप्तियागुम्, अल्लदु मुडिवाऩ निलैयागुम्।
 
 </details>
 
@@ -89,19 +97,13 @@ Of what; Of the knowledge of Brahman. Of what kind is it; It is of the same kind
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Of what kind is that; As is the Self.
+Of what; Of the knowledge of Brahman.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 इस वाक्यसे जिस ब्रह्मप्राप्तिके लिये प्रतिज्ञा की थी; उसे इदंरूपसे ( स्पष्ट ) दिखानेके लिये कहते हैं कि ज्ञानकी जो परानिष्ठा है उसको सुन।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-या ब्रह्म-ज्ञानस्य परा निष्ठा सा प्रकृतस्य ज्ञानस्य निष्ठेत्याह -- **ब्रह्मेति।** तस्य परा निष्ठा न प्रसिद्धेति कृत्वा साधनानुष्ठानाधीनतया साध्येति मत्वा पृच्छति -- **कीदृशीति।** प्रसिद्धम् आत्म-ज्ञानमनुरुध्य ब्रह्म-ज्ञान-निष्ठा सुज्ञानेत्याह -- **यादृशम् इति।** तत्रापि प्रसिद्धिर् असिद्धेति शङ्कते -- **कीदृगिति।** अर्थेनैव विशेषो हीति न्यायेनोत्तरम् आह -- **यादृश इति।** तस्मिन्नपि विप्रतिपत्तेर् अप्रसिद्धिम् अभिसंधाय पृच्छति -- **कीदृश इति।** भगवद्-वाक्यान्य् उपनिषद्-वाक्यानि चाश्रित्य परिहरति -- **यादृश इति।**
 
 </details>
 
@@ -116,13 +118,19 @@ Of what kind is that; As is the Self.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Of what nature is It; As has been described by the Lord and the Upanisadic texts, and established through reason. Objection: Is it not that knowledge takes the form of its object; But it is not admitted anywhere that the Self is an object, or even that It has form.
+Of what kind is it; It is of the same kind as the realization of the Self. Of what kind is that; As is the Self.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अन्तिम अवधिपरिसमाप्तिका नाम निष्ठा है।
+अन्तिम अवधिपरिसमाप्तिका नाम निष्ठा है। ऐसी जो ब्रह्मज्ञानकी परमावधि है ( उसको सुन )। वह ( ब्रह्मज्ञानकी निष्ठा ) कैसी है जैसा कि आत्मज्ञान है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+निष्ठायाः सापेक्षत्वात्प्रतिसंबन्धि प्रतिनिर्देष्टव्यमित्याह -- **कस्येति।** या ब्रह्म-ज्ञानस्य परा निष्ठा सा प्रकृतस्य ज्ञानस्य निष्ठेत्याह -- **ब्रह्मेति।** तस्य परा निष्ठा न प्रसिद्धेति कृत्वा साधनानुष्ठानाधीनतया साध्येति मत्वा पृच्छति -- **कीदृशीति।** प्रसिद्धम् आत्म-ज्ञानमनुरुध्य ब्रह्म-ज्ञान-निष्ठा सुज्ञानेत्याह -- **यादृशम् इति।** तत्रापि प्रसिद्धिर् असिद्धेति शङ्कते -- **कीदृगिति।** अर्थेनैव विशेषो हीति न्यायेनोत्तरम् आह -- **यादृश इति।** तस्मिन्नपि विप्रतिपत्तेर् अप्रसिद्धिम् अभिसंधाय पृच्छति -- **कीदृश इति।**
 
 </details>
 
@@ -138,19 +146,25 @@ Of what nature is It; As has been described by the Lord and the Upanisadic texts
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Pseudo-Vedantin: Is it not heard of in such texts as, 'radiant like the sun' (Sv. 3.8), 'Of the nature of effulgence' (Ch. 3.14.2) and 'Self-effulgent' (Br. 4.3.9), that the Self has form; Objection: No, because those sentences are meant for refuting the idea that the Self is of the nature of darkness.
+Of what nature is It; As has been described by the Lord and the Upanisadic texts, and established through reason. Objection: Is it not that knowledge takes the form of its object; But it is not admitted anywhere that the Self is an object, or even that It has form.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसी जो ब्रह्मज्ञानकी परमावधि है ( उसको सुन )। वह ( ब्रह्मज्ञानकी निष्ठा ) कैसी है जैसा कि आत्मज्ञान है।
+वह कैसा है जैसा आत्मा है। वह,( आत्मा ) कैसा है जैसा भगवान्ने बतलाया है तथा जैसा उपनिषद्वाक्योंद्वारा कहा गया है और जैसा न्यायसे सिद्ध है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-न जायते म्रियते वेत्यादीनि वाक्यानि। कूट-स्थत्वमसङ्गत्वमित्यादि-न्यायः।
+भगवद्-वाक्यान्य् उपनिषद्-वाक्यानि चाश्रित्य परिहरति -- **यादृश इति।** न जायते म्रियते वेत्यादीनि वाक्यानि। कूट-स्थत्वमसङ्गत्वमित्यादि-न्यायः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अन्द आत्मञाऩ निष्ट्टै) ऎप्पडिप्पट्टदु? आत्मक्ञाऩम् ऎव्विदमो अव्विदम्। अदु ऎप्पडिप्पट्टदु? पगवाऩाल् ऎव्वाऱु कूऱप्पट्टदो अव्वाऱे उबनिषत् वाक्कियङ्गळिलुम् कूऱप्पट्टुळ्ळदु। मेलुम् अव्वाऱे युक्तिगळालुम् सित्तिक्किऱदु।
 
 </details>
 
@@ -163,22 +177,24 @@ Pseudo-Vedantin: Is it not heard of in such texts as, 'radiant like the sun' (Sv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-When the Self is denied of possessing forms of substance, ality, etc., the contingency arises of the Self's being of the nature of darkness. The sentences, 'radiant like the sun,' etc. are meant for ruting this.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-वह कैसा है जैसा आत्मा है। वह,( आत्मा ) कैसा है जैसा भगवान्ने बतलाया है तथा जैसा उपनिषद्वाक्योंद्वारा कहा गया है और जैसा न्यायसे सिद्ध है। पू₀ -- ज्ञान विषयाकार होता है; परंतु आत्मा न तो कहीं भी विषय माना जाता है और न आकारवान् ही।
+पू₀ -- ज्ञान विषयाकार होता है; परंतु आत्मा न तो कहीं भी विषय माना जाता है और न आकारवान् ही। उ₀ -- किंतु आदित्यवर्ण प्रकाशस्वरूप स्वयंज्योति इस तरह आत्माका आकारवान् होना तो श्रुतिमें कहा है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 ज्ञानस्य,विषयाकारत्वाद् आत्मनश्चाविषयत्वाद् अनाकारत्वाच् च तद् आकार-ज्ञानायोगाद् आत्म-प्रसिद्धाव् अपि  
-नात्मज्ञान-प्रसिद्धिर् इति शङ्कते -- **नन्व् इति।** आकारवत्त्वम् आत्मनः श्रुति-सिद्धम् इति सिद्धान्ती शङ्कते -- **नन्वादित्येति।** उक्त-वाक्यानाम् अन्यार्थत्व-दर्शनेन पूर्व-वादी परिहरति -- **नेत्यादिना।** संग्रह-वाक्यं प्रपञ्चयति -- **द्रव्येति।**
+नात्मज्ञान-प्रसिद्धिर् इति शङ्कते -- **नन्व् इति।** आकारवत्त्वम् आत्मनः श्रुति-सिद्धम् इति सिद्धान्ती शङ्कते -- **नन्वादित्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩम् विषयागारमागुम्। आऩाल् आत्मा विषयमो, वडिवम् उडैयदागवो ऎव्वगैयालुम् आगादु।
+
+आऩालुम् आदित्यवर्णम्, पारूब:, स्वयम्ज्योदि: ऎऩ्ऱु वडिवम् आत्माविऱ्कु इरुप्पदु पोल् स्रुदियिल् कूऱप्पट्टुळ् ळदे ऎऩिल्
 
 </details>
 
@@ -196,19 +212,25 @@ When the Self is denied of possessing forms of substance, ality, etc., the conti
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And this follows from the specific denial of from by saying, 'Formless' (Ka. 1.3.15), and from such texts as, 'His form does not exist within the range of vision; nobody sees Him with the eye' (Ka. 2.3.9: Sv. 4.20), 'soundless, touchless' (ka. 1.3.15), etc. which show that the Self is not an object of perception. Therefore it remains unproved that there can be any knowledge which takes the form of the Self. How, then, can there be the knowledge of the Self; For, all knowledge that there can be with regard to objects assumes their respective forms.
+Pseudo-Vedantin: Is it not heard of in such texts as, 'radiant like the sun' (Sv. 3.8), 'Of the nature of effulgence' (Ch. 3.14.2) and 'Self-effulgent' (Br. 4.3.9), that the Self has form; Objection: No, because those sentences are meant for refuting the idea that the Self is of the nature of darkness. When the Self is denied of possessing forms of substance, ality, etc., the contingency arises of the Self's being of the nature of darkness. The sentences, 'radiant like the sun,' etc. are meant for ruting this. And this follows from the specific denial of from by saying, 'Formless' (Ka. 1.3.15), and from such texts as, 'His form does not exist within the range of vision; nobody sees Him with the eye' (Ka. 2.3.9: Sv. 4.20), 'soundless, touchless' (ka. 1.3.15), etc. which show that the Self is not an object of perception.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उ₀ -- किंतु आदित्यवर्ण प्रकाशस्वरूप स्वयंज्योति इस तरह आत्माका आकारवान् होना तो श्रुतिमें कहा है। पू₀ -- यह कहना ठीक नहीं क्योंकि वे वाक्य तमःस्वरूपत्वका निषेध करनेके लिये कहे गये हैं। अर्थात् आत्मामें द्रव्यगुण आदिके आकारका प्रतिषेध करनेपर जो आत्माके अन्धकाररूप माने जानेकी आशङ्का होती है; उसका प्रतिषेध करनेके लिये ही आदित्यवर्णम् इत्यादि वाक्य हैं क्योंकि अरूपम् आदि वाक्योंसे विशेषतः रूपका प्रतिषेध किया गया है और इसका ( आत्माका ) रूप इन्द्रियोंके सामने नहीं ठहरता; इसको ( आत्माको ) कोई भी आंखोंसे नहीं देख सकता यह अशब्द है; अस्पर्श है इत्यादि वचनोंसे भी आत्मा किसीका विषय नहीं है; यह बात कही गयी है।
+पू₀ -- यह कहना ठीक नहीं क्योंकि वे वाक्य तमःस्वरूपत्वका निषेध करनेके लिये कहे गये हैं। अर्थात् आत्मामें द्रव्यगुण आदिके आकारका प्रतिषेध करनेपर जो आत्माके अन्धकाररूप माने जानेकी आशङ्का होती है; उसका प्रतिषेध करनेके लिये ही आदित्यवर्णम् इत्यादि वाक्य हैं क्योंकि अरूपम् आदि वाक्योंसे विशेषतः रूपका प्रतिषेध किया गया है और इसका ( आत्माका ) रूप इन्द्रियोंके सामने नहीं ठहरता; इसको ( आत्माको ) कोई भी आंखोंसे नहीं देख सकता यह अशब्द है; अस्पर्श है इत्यादि वचनोंसे भी आत्मा किसीका विषय नहीं है; यह बात कही गयी है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-इतश्चाकारवत्त्वमात्मनो नास्तीत्याह -- **अरूपम् इति।** यद् आत्मनो विषयत्वाभावात् तद् विषयं ज्ञानं न संभवतीत्युक्तं तद् उपपादयति -- **अविषयत्वाच् चेति।** आत्मनो ऽविषयत्वे श्रुतिमुदाहरति -- **नेत्यादिना।** संदृशे सम्यग्-दर्शन-विषयत्वायास्यात्मनो रूपं न तिष्ठतीत्यर्थः। तद् एव करणागोचरत्वेनोपपादयति -- **नेति।** शब्दादि-शून्यत्वाच्चात्मा विषयो न भवतीत्याह -- **अशब्दम् इति।**
+उक्त-वाक्यानाम् अन्यार्थत्व-दर्शनेन पूर्व-वादी परिहरति -- **नेत्यादिना।** संग्रह-वाक्यं प्रपञ्चयति -- **द्रव्येति।** इतश्चाकारवत्त्वमात्मनो नास्तीत्याह -- **अरूपम् इति।** यद् आत्मनो विषयत्वाभावात् तद् विषयं ज्ञानं न संभवतीत्युक्तं तद् उपपादयति -- **अविषयत्वाच् चेति।** आत्मनो ऽविषयत्वे श्रुतिमुदाहरति -- **नेत्यादिना।** संदृशे सम्यग्-दर्शन-विषयत्वायास्यात्मनो रूपं न तिष्ठतीत्यर्थः। तद् एव करणागोचरत्वेनोपपादयति -- **नेति।** शब्दादि-शून्यत्वाच्चात्मा विषयो न भवतीत्याह -- **अशब्दम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु अल्ल। अन्द वाक्कियङ्गळ् तमो कुण वडिव मुळ्ळवैगळै निरागरिप्पदऱ्काग कूऱप्पट्टवै। आत्माविऱ्कु तिरवियम् कुणम् मुदलियवऱ्ऱिऩ् आगारङ्गळै निषेदिक्क इरुळ्वडिवत् तऩ्मै एऱ्पडुमे ऎऩ्ऱ सन्देहम् एऱ्पडुम्। अदै नीक्कुवदऱ्काग आदित्यवर्णम् मुदलिय वाक्कियङ्गळ् कूऱप्पट्टऩ। विसेषमाग अदऱ्कु रूबम् इल्लै ऎऩ्बदैक् काट्टुवदऱ्काग ऎऩ्ऱुम् कूऱप्पट्टदु। आत्मा ऒऩ्ऱुक्कुम् विष यमल्ल ऎऩ्बदु: न सम्द्रुसे तिष्टदि रूबमस्य न सक्षषा पच्यदि कच्चऩैऩम्, असप्तमस्पर्षम् मुदलिय वाक्कियङ् गळाल् कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -222,13 +244,27 @@ And this follows from the specific denial of from by saying, 'Formless' (Ka. 1.3
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And it has been said that the Self has no form. Moreover, if both knowledge and the Self be formless, then how can there be the consummation \[Firmness in Self-realization.\] of the (repeated) contemplation on that (knowledge of the Self); Vedantin: No.
+Therefore it remains unproved that there can be any knowledge which takes the form of the Self. How, then, can there be the knowledge of the Self; For, all knowledge that there can be with regard to objects assumes their respective forms. And it has been said that the Self has no form.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+सुतरां जैसा आत्मा है वैसा ही ज्ञान है यह कहना युक्तियुक्त नहीं है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 आत्मनो विषयत्वाकारवत्त्वयोर् अभावे फलितम् आह -- **तस्माद् इति।** ज्ञानस्यात्माकारत्वाभावे सत्य् आत्म-ज्ञानम् इति व्यपदेशासिद्धिर् इत्य् एक-देशी शङ्कते -- **कथं तर्हीति।** कात्रानुपपत्तिर् इत्याशङ्क्याह -- **सर्वं हीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् आत्मागारम् ञाऩम् ऎऩ्ऱु कूऱुवदु पॊरुन्दादु।
+
+ऎव्वाऱु आत्माविऩुडैय ञाऩम् एऱ्पडुम्? ऎल्ला ञाऩङ्गळुम् ऎन्द विषयत्तै अऱिगिऱदो अन्द अन्द आगार मागिऱदु। आत्मावो आगारमऱ्ऱदु। (निर्विगारमागुम्) ऎऩ्ऱु कूऱप्पट्टुळ्ळदु। ञाऩम्, आत्मा इरण्डुम् निरागारमाय् इरुप् पदाल् ऎव्वाऱु अन्द पावऩा (तियाऩ) निष्ट्टैयागुम्।
 
 </details>
 
@@ -243,19 +279,25 @@ And it has been said that the Self has no form. Moreover, if both knowledge and 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Since it can be established that the Self is supremely taintless, pure and subtle, and it can also be established that the intellect can have taintlessness etc. like the Self, therefore it stands to reason that the intellect can take a form resembling the consciousness of the Self. The mind becomes impressed with the semblance of the intellect; the organs become impressed with the semblance of the mind; and the body becomes impressed with the semblance of hte organs.
+Moreover, if both knowledge and the Self be formless, then how can there be the consummation \[Firmness in Self-realization.\] of the (repeated) contemplation on that (knowledge of the Self); Vedantin: No.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-सुतरां जैसा आत्मा है वैसा ही ज्ञान है यह कहना युक्तियुक्त नहीं है। तब फिर आत्माका ज्ञान कैसे होता है क्योंकि सभी ज्ञान; जिसको विषय करते हैं उसीके आकारवाले होते हैं और आत्मा निराकार है ऐसा कहा है। फिर ज्ञान और आत्मा दोनों निराकार होनेसे उसमें भावना और निष्ठा कैसे हो सकती है उ₀ -- यह कहना ठीक नहीं क्योंकि आत्माका अत्यन्त निर्मलत्व; स्वच्छत्व और सूक्ष्मत्व सिद्ध है और बुद्धिका भी आत्माके सदृश निर्मलत्व आदि सिद्ध है; इसलिये उसका आत्मचैतन्यके आकारसे आभासित होना बन सकता है।
+तब फिर आत्माका ज्ञान कैसे होता है क्योंकि सभी ज्ञान; जिसको विषय करते हैं उसीके आकारवाले होते हैं और आत्मा निराकार है ऐसा कहा है। फिर ज्ञान और आत्मा दोनों निराकार होनेसे उसमें भावना और निष्ठा कैसे हो सकती है उ₀ -- यह कहना ठीक नहीं क्योंकि आत्माका अत्यन्त निर्मलत्व; स्वच्छत्व और सूक्ष्मत्व सिद्ध है और बुद्धिका भी आत्माके सदृश निर्मलत्व आदि सिद्ध है; इसलिये उसका आत्मचैतन्यके आकारसे आभासित होना बन सकता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-आत्मनो ऽपि तर्हि विषयत्वेन ज्ञानस्य तद् आकारत्वं स्याद् इत्याशङ्क्याह -- **निराकारश् चेति।** आत्मनो विषयत्व-राहित्यं च कारार्थः। आत्मवत्तज्-ज्ञानस्यापि तर्हि निराकारत्वं भविष्यतीत्यत्राह -- **ज्ञानेति।** तच्छब्देनात्म-ज्ञानं गृह्यते। तस्य भावना पौनःपुन्येनानुसन्धानं तस्यानिष्ठा समाप्तिर् आत्म-साक्षात्-कार-दार्ढ्यं नचैतत्सर्वमात्मनो ज्ञानस्य वा निराकारत्वे सिध्य्-अतीत्यर्थः।
+आत्मनो ऽपि तर्हि विषयत्वेन ज्ञानस्य तद् आकारत्वं स्याद् इत्याशङ्क्याह -- **निराकारश् चेति।** आत्मनो विषयत्व-राहित्यं च कारार्थः। आत्मवत्तज्-ज्ञानस्यापि तर्हि निराकारत्वं भविष्यतीत्यत्राह -- **ज्ञानेति।** तच्छब्देनात्म-ज्ञानं गृह्यते। तस्य भावना पौनःपुन्येनानुसन्धानं तस्यानिष्ठा समाप्तिर् आत्म-साक्षात्-कार-दार्ढ्यं नचैतत्सर्वमात्मनो ज्ञानस्य वा निराकारत्वे सिध्य्-अतीत्यर्थः। ज्ञानात्मनोः साम्योपन्यासेन सिद्धान्ती समाधत्तेनेत्यादिना।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱु कूऱुवदु सरियल्ल। एऩॆऩिल् आत्मा मुऱ्ऱिलुम् निर्मलमायुम्, स्वच्चमायुम्, सूक्ष्ममायुम् इरुक्किऱदु। अव् वाऱे पुत्तिक्कुम् आत्माविऱ्कु सममाऩ निर्मलम् मुदलियवै कळ् इरुक्किऩ्ऱऩ। आगैयाल् अदऱ्कु आत्म सैदऩ्य आगार माऩ आबासम् एऱ्पडुगिऱदु।
 
 </details>
 
@@ -270,13 +312,19 @@ Since it can be established that the Self is supremely taintless, pure and subtl
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence it is that the idea of the body itself being the Self is held by ordinary people.
+Since it can be established that the Self is supremely taintless, pure and subtle, and it can also be established that the intellect can have taintlessness etc. like the Self, therefore it stands to reason that the intellect can take a form resembling the consciousness of the Self. The mind becomes impressed with the semblance of the intellect; the organs become impressed with the semblance of the mind; and the body becomes impressed with the semblance of hte organs.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ज्ञानात्मनोः साम्योपन्यासेन सिद्धान्ती समाधत्तेनेत्यादिना। यथोक्त-साम्यानुसाराद् आत्मचैतन्याभासव्याप्ता ज्ञान-परिणामवती बुद्धिः साभास-बुद्धि-व्याप्तं मनः साभासमनो-व्याप्तानीन्द्रियाणि साभासेन्द्रिय-व्याप्तः स्थूलो देहः।
+यथोक्त-साम्यानुसाराद् आत्मचैतन्याभासव्याप्ता ज्ञान-परिणामवती बुद्धिः साभास-बुद्धि-व्याप्तं मनः साभासमनो-व्याप्तानीन्द्रियाणि साभासेन्द्रिय-व्याप्तः स्थूलो देहः। तत्र लौकिकभ्रान्तिं प्रमाणयति -- **अत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पुत्ति आबासम् मऩम्, मऩदिऩ् आबासम् इन्दिरियङ्गळ्, इन् दिरियङ्गळिऩ् आबासम् तेहमागुम्। आगैयाल् लौगिगर्गळ् तेहमात्तिरत्तिलेये आत्म तिरुष्ट्टियैच् चॆय्गिऱार्गळ्।
 
 </details>
 
@@ -291,19 +339,19 @@ Hence it is that the idea of the body itself being the Self is held by ordinary 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The Lokayatikas (materialists), who hold that the body is identical with consciousness, say that a person is a body endowed with consciousness; so also there are others who say that the organs are identical with consciousness; there are others who say that the mind is identical with consciousness, and still others who say that the intellect is identical with consciousness. Some accept as the Self the Unmanifest \[The inmost Ruler (antaryamin), possessing a semblance of Consciousness.\], called the Undifferentiated, which is more internal than that (intellect) and is within the domain of (primordial) ignorance.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-बुद्धिसे आभासित मन; मनसे आभासित इन्द्रियाँ और इन्द्रियोंसे आभासित स्थूल शरीर है।
+Hence it is that the idea of the body itself being the Self is held by ordinary people. The Lokayatikas (materialists), who hold that the body is identical with consciousness, say that a person is a body endowed with consciousness; so also there are others who say that the organs are identical with consciousness; there are others who say that the mind is identical with consciousness, and still others who say that the intellect is identical with consciousness.
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्र लौकिकभ्रान्तिं प्रमाणयति -- **अत इति।** आत्म-दृष्टेर् देह-मात्रे दृष्टत्वात् तत्र चैतन्याभास-व्याप्तिर् इन्द्रिय-द्वारा कल्प्यत इन्द्रियेषु च तद् दृष्टि-दर्शनाच्चैतन्याभासवत्त्वं मनोद्वारा सिध्यति मनसि चात्मदृष्टेश्चैतन्याभासवत्त्वं बुद्धि-द्वारा लभ्यते बुद्धौ चात्मदृष्टेर् अज्ञान-द्वारा चैतन्याभास-सिद्धिर् इत्यर्थः। देहे लौकिकम् आत्मत्व-दर्शनं न्यायाभावाद् उपेक्षितमित्याशङ्क्याह -- **देहेति।**
+आत्म-दृष्टेर् देह-मात्रे दृष्टत्वात् तत्र चैतन्याभास-व्याप्तिर् इन्द्रिय-द्वारा कल्प्यत इन्द्रियेषु च तद् दृष्टि-दर्शनाच्चैतन्याभासवत्त्वं मनोद्वारा सिध्यति मनसि चात्मदृष्टेश्चैतन्याभासवत्त्वं बुद्धि-द्वारा लभ्यते बुद्धौ चात्मदृष्टेर् अज्ञान-द्वारा चैतन्याभास-सिद्धिर् इत्यर्थः। देहे लौकिकम् आत्मत्व-दर्शनं न्यायाभावाद् उपेक्षितमित्याशङ्क्याह -- **देहेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तेहमे आत्मा ऎऩ्गिऩ्ऱ वादिगळ् लोगायदर्गळ् सैदऩ् यत्तुडऩ् कूडिय तेहमे आत्मा ऎऩ्गिऱार्गळ्। अव्वाऱे इन् दिरिय सैदऩ्यवादिगळ्, इन्दिरियमे सैदऩ्यम् ऎऩ्गिऱार्गळ्। मऩदै सैदऩ्यम् ऎऩ्ऱुम् वेऱु सिलर् पुत्तियै सैदऩ्यम् ऎऩ्ऱुम् कूऱुगिऩ्ऱऩर्।
 
 </details>
 
@@ -317,19 +365,25 @@ The Lokayatikas (materialists), who hold that the body is identical with conscio
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Indeed, in every case, beginning from the intellect to the body, the cause of mis-conceived Selfhood is the semblance of the Consciousness that is the Self.
+Some accept as the Self the Unmanifest \[The inmost Ruler (antaryamin), possessing a semblance of Consciousness.\], called the Undifferentiated, which is more internal than that (intellect) and is within the domain of (primordial) ignorance.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसलिये सांसारिक मनुष्य देहमात्रमें ही आत्मदृष्टि करते हैं। देहात्मवादी लोकायतिक; चेतनाविशिष्ट शरीर ही आत्मा है ऐसा कहते हैं; दूसरे; इन्द्रियोंको चेतन कहनेवाले हैं तथा कोई मनको और कोई बुद्धिको चेतन कहनेवाले हैं।
+बुद्धिसे आभासित मन; मनसे आभासित इन्द्रियाँ और इन्द्रियोंसे आभासित स्थूल शरीर है। इसलिये सांसारिक मनुष्य देहमात्रमें ही आत्मदृष्टि करते हैं। देहात्मवादी लोकायतिक; चेतनाविशिष्ट शरीर ही आत्मा है ऐसा कहते हैं; दूसरे; इन्द्रियोंको चेतन कहनेवाले हैं तथा कोई मनको और कोई बुद्धिको चेतन कहनेवाले हैं। कितने ही; उस बुद्धिके भी भीतर व्याप्त; अव्यक्तकोअव्याकृतसंज्ञक अविद्यावस्थ ( चिदाभास ) को आत्मरूपसे समझनेवाले हैं।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तथापि कथम् इन्द्रियाणां न्याय-हीनमात्मत्वमिष्टमित्याशङ्क्याह -- **तथेति।** तथापि मनसो यद् आत्मत्वं तन्-न्याय-शून्यमित्याशङ्क्याह -- **अन्य इति।** बुद्धेर् आत्मत्वम् अपि न्यायोपेतम् इति सूचयति -- **अन्ये बुद्धीति।** देहादौ बुध्यन्ते परमात्मत्व-बुद्धिर्नान्यत्रेति नियमं वारयति -- **ततो ऽपीति।**
+तथापि कथम् इन्द्रियाणां न्याय-हीनमात्मत्वमिष्टमित्याशङ्क्याह -- **तथेति।** तथापि मनसो यद् आत्मत्वं तन्-न्याय-शून्यमित्याशङ्क्याह -- **अन्य इति।** बुद्धेर् आत्मत्वम् अपि न्यायोपेतम् इति सूचयति -- **अन्ये बुद्धीति।** देहादौ बुध्यन्ते परमात्मत्व-बुद्धिर्नान्यत्रेति नियमं वारयति -- **ततो ऽपीति।** तत्र हि साभासे ऽन्तर्यामिणि कारणोपासकानाम् आत्मत्व–धीर-स्तीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदैक् काट्टिलुम् उळ्ळे वियाबित्तिरुक्किऩ्ऱ अव्यक्तम्, अव्यागिरुदम् ऎऩप्पडुगिऩ्ऱअवित्यैयै आत्मावाग सिलर् अऱिगिऩ्ऱार्गळ्।
 
 </details>
 
@@ -343,19 +397,25 @@ Indeed, in every case, beginning from the intellect to the body, the cause of mi
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence, knowledge about the Self is not a subject for injunction. What then; Only the eradication of the superimposition of name, form, etc., which are not the Self, is what has to be undertaken, but not the knowledge of the Self that is Consciousness.
+Indeed, in every case, beginning from the intellect to the body, the cause of mis-conceived Selfhood is the semblance of the Consciousness that is the Self.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-कितने ही; उस बुद्धिके भी भीतर व्याप्त; अव्यक्तकोअव्याकृतसंज्ञक अविद्यावस्थ ( चिदाभास ) को आत्मरूपसे समझनेवाले हैं। बुद्धिसे लेकर शरीरपर्यन्त सभी जगह आत्मचैतन्यका आभास ही उनमें आत्माकी भ्रान्तिका कारण है।
+बुद्धिसे लेकर शरीरपर्यन्त सभी जगह आत्मचैतन्यका आभास ही उनमें आत्माकी भ्रान्तिका कारण है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तत्र हि साभासे ऽन्तर्यामिणि कारणोपासकानाम् आत्मत्व–धीर-स्तीत्यर्थः। बुद्ध्यादौ देहान्ते लौकिक-परीक्षकाणाम् आत्मत्व-भ्रान्तौ साघारणं कारणम् आह -- **सर्वत्रेति।**
+बुद्ध्यादौ देहान्ते लौकिक-परीक्षकाणाम् आत्मत्व-भ्रान्तौ साघारणं कारणम् आह -- **सर्वत्रेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पुत्ति मुदल् तेहम् वरैयिलुम् ऎङ्गुम् उळ्ळ आत्म सैदऩ्य आबासमाऩदु एऱ्पड आत्मबिरान्दि कारणमागुम्।
 
 </details>
 
@@ -368,19 +428,25 @@ Hence, knowledge about the Self is not a subject for injunction. What then; Only
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For it is the Self which is experienced as possessed of the forms of all the various objects that are superimposed (on It) through ignorance. It is evidently because of this that the Buddhists who uphold the view of (momentary) consciousness have concluded that there is no substance at all apart from (momentary) consciousness, and that it is not in need of any other valid proof since they hold that it is self-cognized.
+Hence, knowledge about the Self is not a subject for injunction. What then; Only the eradication of the superimposition of name, form, etc., which are not the Self, is what has to be undertaken, but not the knowledge of the Self that is Consciousness. For it is the Self which is experienced as possessed of the forms of all the various objects that are superimposed (on It) through ignorance.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अतः ( यह सिद्ध हुआ कि ) आत्मविषयक ज्ञान विधेय नहीं है।
+अतः ( यह सिद्ध हुआ कि ) आत्मविषयक ज्ञान विधेय नहीं है। तो क्या विधेय है नामरूप आदि अनात्मा वस्तुओंका जो आत्मामें अध्यारोप है उसकी निवृत्ति ही कर्तव्य है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 आत्म-ज्ञानस्य लौकिक-परीक्षक-प्रसिद्धत्वाद् एव विधि-विषयत्वम् अपि परेष्टं परास्तम् इत्य् आह -- **इत्यत इति।** ज्ञानस्य विधेयत्वाभावे किं कर्तव्यं द्रष्टव्यादि-वाक्यैर् इत्य् आशङ्क्याह -- **किंतर्हीति।** आत्मज्ञानस्याविधेयत्वे प्राग्-उक्त-मतः-शब्दितं हेतुं विवृणोति -- **अविद्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् आत्मञाऩ विषयम् विदिक्कप्पट्टदु अल्ल। आऩाल् ऎदु विदिक्कप्पट्टदु ऎऩिल् नाम रूब मुदलिय अनात्म अत्यारोबमे निविर्त्तिक्क सॆयल्बडवेण्डुमे तविर आत्म सैदऩ्य ञाऩत्तिल् सॆयल्बडवेण्डियदु ऒऩ्ऱुमिल्लै। एऩॆऩिल् आत्माविडत्तिल् अवित्या अत्यारोबत्तिऩालेये ऎल्ला पदार्त्ता कारत्तुडऩ् कूडियदाग किरहिक्कप्पट्टदाल् आगुम्।
 
 </details>
 
@@ -393,19 +459,25 @@ For it is the Self which is experienced as possessed of the forms of all the var
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore, what is to be undertaken is only the elimination of the superimposition on Brahman through ignorance, but no effort is needed for knowing Brahman (Consciousness), for It is ite self-evident!
+It is evidently because of this that the Buddhists who uphold the view of (momentary) consciousness have concluded that there is no substance at all apart from (momentary) consciousness, and that it is not in need of any other valid proof since they hold that it is self-cognized.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तो क्या विधेय है नामरूप आदि अनात्मा वस्तुओंका जो आत्मामें अध्यारोप है उसकी निवृत्ति ही कर्तव्य है। आत्मचैतन्यका विज्ञान प्राप्त करना नहीं है क्योंकि ज्ञान; अविद्याद्वारा आरोपित समस्त पदार्थोंके आकारमें ही विशेषरूपसे ग्रहण किया हुआ है।
+आत्मचैतन्यका विज्ञान प्राप्त करना नहीं है क्योंकि ज्ञान; अविद्याद्वारा आरोपित समस्त पदार्थोंके आकारमें ही विशेषरूपसे ग्रहण किया हुआ है। यही कारण है कि विज्ञानवादी बौद्ध विज्ञानसे अतिरिक्त अन्य कोई वस्तु ही नहीं है इस प्रकार मानते हैं और उस ज्ञानको स्वसंवेद्य माननेके कारण प्रमाणान्तरकी आवश्यकता नहीं मानते।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
 देहेन्द्रिय-मनो-बुद्ध्य्-अव्यक्तैर् उपलभ्यमानैः सहोपलभ्यते चैतन्यं नान्यथा तेषामुपलम्भो जडत्वादित्यत्र विज्ञान-वादिभ्रान्तिं प्रमाणयति -- **अतएवेति।** सर्वं ज्ञेयं ज्ञान-व्याप्तम् एव ज्ञायते तेन ज्ञानातिरिक्तं नास्त्य् एव वस्तु; संमतं हि स्वप्न-दृष्टं वस्तु ज्ञानातिरिक्तं नास्तीति ते भ्राम्यन्तीत्यर्थः। ज्ञानस्यापि ज्ञेयत्वाज् ज्ञातृ वस्त्वन्तरम् एष्टव्यम् इत्याशङ्क्याह -- **प्रमाणान्तरेति।** ज्ञानस्य स्वेनैव ज्ञेयत्वोपगमनेनातिरिक्त-प्रमाण-निरपेक्षतां च प्रतिपन्ना इति संबन्धः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् विक्ञाऩवादिगळागिय पौत्तर्गळ् विक्ञाऩत् तैक् काट्टिलुम् वेऱु ऒरु वस्तु इल्लै ऎऩ्ऱ मुडिविऱ्कु वन्द वर्गळ् स्वसंवेदियत्तैप् (तऩक्कुत् ताऩे अऱिवदै) पऱ्ऱिक् कॊण्डु मऱ्ऱबिरमाणङ्गळै सरियॆऩक् कॊळ्वदिल्लै।
 
 </details>
 
@@ -418,19 +490,25 @@ Therefore, what is to be undertaken is only the elimination of the superimpositi
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It is because the intellect is distracted by particular appearances of name and form imagined through ignorance that Brahman, even though self-evident, easily realizable, nearer than all else and identical with oneself, appears to be concealed, difficult to realize, very far and different, But to those whose intellect has become free from external appearances and who have obtained the grace of a teacher and serenity of mind, there is nothing more blissful, manifest, well known, easily realized and nearer to oneself than this Self. And thus it has been declared, 'directly realizable, righteous,' etc. (9.2).
+Therefore, what is to be undertaken is only the elimination of the superimposition on Brahman through ignorance, but no effort is needed for knowing Brahman (Consciousness), for It is ite self-evident! It is because the intellect is distracted by particular appearances of name and form imagined through ignorance that Brahman, even though self-evident, easily realizable, nearer than all else and identical with oneself, appears to be concealed, difficult to realize, very far and different, But to those whose intellect has become free from external appearances and who have obtained the grace of a teacher and serenity of mind, there is nothing more blissful, manifest, well known, easily realized and nearer to oneself than this Self.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यही कारण है कि विज्ञानवादी बौद्ध विज्ञानसे अतिरिक्त अन्य कोई वस्तु ही नहीं है इस प्रकार मानते हैं और उस ज्ञानको स्वसंवेद्य माननेके कारण प्रमाणान्तरकी आवश्यकता नहीं मानते।
+सुतरां ब्रह्ममें जो अविद्याद्वारा अध्यारोप किया गया है; उसका निराकरणमात्र कर्तव्य है। ब्रह्मज्ञानके लिये प्रयत्न कर्तव्य नहीं है क्योंकि ब्रह्म तो अत्यन्त प्रसिद्ध ही है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ब्रह्मात्मनि ज्ञानस्य सिद्धत्वेनाविधेयत्वे फलितम् आह -- **तस्माद् इति।** यत्नो ऽत्र भावना। ब्रह्मणस्तज्-ज्ञानस्य चात्यन्त-प्रसिद्धत्वे कथं ब्रह्मण्य् अन्यथा प्रथा लौकिकानाम् इत्य् अत्राह -- **अविद्येति।** यथा-प्रतिभासं दुर्विज्ञेयत्वादि-रूपम् एव ब्रह्म किं न स्यात्तत्राह -- **बाह्येति।**
+ब्रह्मात्मनि ज्ञानस्य सिद्धत्वेनाविधेयत्वे फलितम् आह -- **तस्माद् इति।** यत्नो ऽत्र भावना।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् अवित्या अत्यारोबत्तै नीक्कुवदु मात्तिरमे पिरह्मत्तिडत्तिल् कर्त्तव्यम् (अवसियम् सॆयल्बडवेण्डियदु). आऩाल् पिरह्मञाऩत्तिल् कर्त्तव्यम् किडैयादु। एऩॆऩिल् पिरह्ममाऩदु मिगप्पिरसित्तमाय् इरुप्पदाल्।
 
 </details>
 
@@ -442,22 +520,21 @@ It is because the intellect is distracted by particular appearances of name and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-However, some wiseacres assert that the intellect cannot comprehend the entity called the Self since It is formless; hence, complete steadfastness in Knowledge is impossible.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
-सुतरां ब्रह्ममें जो अविद्याद्वारा अध्यारोप किया गया है; उसका निराकरणमात्र कर्तव्य है। ब्रह्मज्ञानके लिये प्रयत्न कर्तव्य नहीं है क्योंकि ब्रह्म तो अत्यन्त प्रसिद्ध ही है। ब्रह्म यद्यपि अत्यन्त प्रसिद्ध; सुविज्ञेय; अति समीप और आत्मस्वरूप है तो भी वह विवेकरहित मनुष्योंको; अविद्याकल्पित नामरूपके भेदसे उनकी बुद्धि भ्रमित हो जानेके कारण; अप्रसिद्ध; दुर्विज्ञेय; अति दूर और दूसरासा प्रतीत हो रहा है।
+ब्रह्म यद्यपि अत्यन्त प्रसिद्ध; सुविज्ञेय; अति समीप और आत्मस्वरूप है तो भी वह विवेकरहित मनुष्योंको; अविद्याकल्पित नामरूपके भेदसे उनकी बुद्धि भ्रमित हो जानेके कारण; अप्रसिद्ध; दुर्विज्ञेय; अति दूर और दूसरासा प्रतीत हो रहा है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-गुरु-प्रसादः शुश्रूषया तोषित-बुद्धेर्  
-आचार्यस्य करुणातिरेकाद् एव तत्त्वं बुध्यताम् इति निरवग्रहो ऽनुग्रहः; आत्म-प्रसादस्त्व् अधिगत-पद-शक्ति-वाक्य-तात्पर्यस्य श्रौत-युक्त्य्-अनुसंधानाद् आत्मनो मनसो विषय-व्यावृत्तस्य प्रत्यग्-एकाग्रतया तत्-प्रावण्यमिति विवेकः। आत्म-ज्ञानस्यात्मद्वारा प्रसिद्धत्वे वाक्योपक्रमं प्रमाणयति -- **तथाचेति।**
+ब्रह्मणस्तज्-ज्ञानस्य चात्यन्त-प्रसिद्धत्वे कथं ब्रह्मण्य् अन्यथा प्रथा लौकिकानाम् इत्य् अत्राह -- **अविद्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+पिरह्ममाऩदु मिगवुम् पिरसित्तमायुम्, नऩ्गु अऱियप्पट्ट तायुम्, मिग अरुगिल् इरुप्पदायुम् आत्म स्वरूबमाय् इरुन्दा लुम्, विवेगमऱ्ऱ मऩिदर्गळुक्कु अवित्यैयिऩाल् कल्बिक्कप् पट्ट नामरूब पेदत्तिऩाल् अवर्गळुडैय पुत्तियाऩदु कवरप् पट्टदाल् अप्रसित्तमायुम् अऱिवदऱ्कु मिगक् कडिऩमायुम्, मिग तूरत्तिल् इरुप्पदायुम्, वेऱाग इरुप्पदायुम् तोऩ्ऱुगिऱदु।
 
 </details>
 
@@ -468,15 +545,21 @@ However, some wiseacres assert that the intellect cannot comprehend the entity c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-This is truly so for those who have not associated with a traditional line of teachers; who have not heard the Upanisads; whose intellects are too much engrossed with external objects; and who have not applied themselves diligently to the perfect means of knowledge. For those, on the other hand, who are the opposite of these, it is absolutely impossible to have the idea of reality with regard to empirical objects, which are within the realm of duality involving the knower and the known, because in their case there is no perception of any other thing apart from the Consciousness that is the Self.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 परंतु जिनकी बाह्याकार बुद्धि निवृत्त हो गयी है; जिन्होंने गुरु और आत्माकी कृपा लाभ कर ली है; उनके लिये इससे अधिक सुप्रसिद्ध; सुविज्ञेय; सुखस्वरूप और अपने समीप कुछ भी नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+यथा-प्रतिभासं दुर्विज्ञेयत्वादि-रूपम् एव ब्रह्म किं न स्यात्तत्राह -- **बाह्येति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कुरु, किरुबै उडैय वॆळिविषयङ्गळिल् इरुन्दुम् विल किय पुत्तियुडैयवर्गळ्। आगैयाल् अदैक् काट्टिलुम् मेलाऩ सुगमाऩदायुम् मिगवुम् पिरसित्तमाऩदायुम्, नऩ्गु अऱियप्पट्ट तायुम् मिगवुम् अरुगिल् इरुप्पदायुम् उळ्ळदु वेऱु किडैयादु। अव्वाऱे पिरत्यक्षावगमम् तर्म्यम् ऎऩ्बदु मुदलियवै कळाल् कूऱप्पट्टुळ्ळदु।
 
 </details>
 
@@ -490,13 +573,26 @@ This is truly so for those who have not associated with a traditional line of te
 
 <details><summary>गम्भीरानन्दः</summary>
 
-We have already said how this is certainly so and not otherwise. It has been stated by the Lord also, 'That during which creatures keep awake, it is night to the seeing sage' (2.69).
+And thus it has been declared, 'directly realizable, righteous,' etc. (9.2).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 प्रत्यक्षउपलब्ध धर्ममय इत्यादि वाक्योंसे भी यही बात कही गयी है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+गुरु-प्रसादः शुश्रूषया तोषित-बुद्धेर्  
+आचार्यस्य करुणातिरेकाद् एव तत्त्वं बुध्यताम् इति निरवग्रहो ऽनुग्रहः; आत्म-प्रसादस्त्व् अधिगत-पद-शक्ति-वाक्य-तात्पर्यस्य श्रौत-युक्त्य्-अनुसंधानाद् आत्मनो मनसो विषय-व्यावृत्तस्य प्रत्यग्-एकाग्रतया तत्-प्रावण्यमिति विवेकः। आत्म-ज्ञानस्यात्मद्वारा प्रसिद्धत्वे वाक्योपक्रमं प्रमाणयति -- **तथाचेति।** आत्मनो निराकारत्वात् तस्मिन् बुद्धेर-प्रवृत्तेः सम्यग्-ज्ञान-निष्ठा न सुसंपाद्येति मतम् उत्थापयति -- **केचित्त्विति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ताङ्गळ् पण्डिदर्गळ् ऎऩ्ऱु निऩैत्तुक् कॊण्ड सिलर् आत्मा निरागारमाऩदाल् (वडिवमऱ्ऱदाल्) पुत्ति अदै अडैय मुडियादु। आगैयाल् सम्यक् ञाऩ निष्ट्टैयै अडैय मुडियादु ऎऩ्ऱु कूऱुवर्।
 
 </details>
 
@@ -510,7 +606,7 @@ We have already said how this is certainly so and not otherwise. It has been sta
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore, the cessation of the perception of differences in the form of external things is alone the cause of resting in the reality of the Self.
+However, some wiseacres assert that the intellect cannot comprehend the entity called the Self since It is formless; hence, complete steadfastness in Knowledge is impossible. This is truly so for those who have not associated with a traditional line of teachers; who have not heard the Upanisads; whose intellects are too much engrossed with external objects; and who have not applied themselves diligently to the perfect means of knowledge.
 
 </details>
 
@@ -522,7 +618,13 @@ Therefore, the cessation of the perception of differences in the form of externa
 
 <details><summary>आनन्दगिरिः</summary>
 
-आत्मनो निराकारत्वात् तस्मिन् बुद्धेर-प्रवृत्तेः सम्यग्-ज्ञान-निष्ठा न सुसंपाद्येति मतम् उत्थापयति -- **केचित्त्विति।** बहिर्-मुखानाम् अन्तर्मुखानां वा ब्रह्मणि सम्यग्-ज्ञान-निष्ठा दुःसाध्येति विकल्प्याद्य-मनूद्याङ्गीकरोति -- **सत्यम् इति।** पूर्व-पूर्व-विशेषणम् उत्तरोत्तर-विशेषणे हेतुत्वेन योजनीयम्।
+बहिर्-मुखानाम् अन्तर्मुखानां वा ब्रह्मणि सम्यग्-ज्ञान-निष्ठा दुःसाध्येति विकल्प्याद्य-मनूद्याङ्गीकरोति -- **सत्यम् इति।** पूर्व-पूर्व-विशेषणम् उत्तरोत्तर-विशेषणे हेतुत्वेन योजनीयम्।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+कुरु किरुबै अऱ्ऱवर्गळुक्कुम् वेदान्द सिरवणम्, अऱ्ऱ वर्गळायुम् विषयत्तिल् मिगुन्द पऱ्ऱुडैय पुत्ति उडैयवर्गळायुम् नल्ल पिरमाणङ्गळिल् मुयऱ्सि इल्लादवर्गळुक्कु अडैवदु कडिऩमागुम्। आऩाल् अवर्गळैक् काट्टिलुम् माऱा ऩवर्गळुक्कु लौगिग अऱिबडुम्, अऱिबडाद तुवैद वस्तुक् कळै सत्तिय वस्तुवाग अऱिवदु ऎऩ्बदु मिगवुम् कडिऩमागुम्। एऩॆऩिल् अवर्गळुक्कु आत्म सैदऩ्यत्तै तविर वेऱु वस्तु इरुप्पदागक् काण्बदिल्लै।
 
 </details>
 
@@ -535,7 +637,7 @@ Therefore, the cessation of the perception of differences in the form of externa
 
 <details><summary>गम्भीरानन्दः</summary>
 
-For, that which is called the Self is never an object which is not well known, attainable, rejectable or acceptable to anyone at any time.
+For those, on the other hand, who are the opposite of these, it is absolutely impossible to have the idea of reality with regard to empirical objects, which are within the realm of duality involving the knower and the known, because in their case there is no perception of any other thing apart from the Consciousness that is the Self. We have already said how this is certainly so and not otherwise. It has been stated by the Lord also, 'That during which creatures keep awake, it is night to the seeing sage' (2.69).
 
 </details>
 
@@ -547,8 +649,13 @@ For, that which is called the Self is never an object which is not well known, a
 
 <details><summary>आनन्दगिरिः</summary>
 
-द्वितीयं दूषयति -- **तद् विपरीतानाम् इति।** अद्वैत-निष्ठानां द्वैत-विषये सम्यग्-बुद्धेर् अतिशयेन दुः-संपाद्यत्वे हेतुम् आह -- **आत्मेति।** तद् व्यतिरेकेण वस्त्व्-अन्तरस्यासत्त्वं कथम् इत्य् आशङ्क्याह -- **तथा चेति।** अद्वैतम् एव वस्तु द्वैतं त्वाविद्यकं नान्यथा तात्त्विकमित्य् एतद् एवम् एव यथा स्यात्तथोक्तवन्तो वयं तत्र तत्राध्यायेष्व् इति योजना। अन्तर्निष्ठानाम् अद्वैत-दर्शिनां द्वैते नास्ति सद्बुद्धिरित्यत्र भगवतो ऽपि संमतिमाह -- **उक्तंचेति।** परमतं निराकृत्य प्रकृतमुपसंहरन्नात्मनो निराकारत्वे  
-ज्ञानस्य तद् आलम्बनत्वे किं कारणमित्याशङ्क्याह -- **तस्माद् इति।** नन्व्-आत्मा कथंचित्सम्यग्-ज्ञान-क्रिया-साध्यश्चेत्तस्य हेयोपादेयान्यतर-कोटि-निवेशात् प्राप्तं स्वर्गादिवत्कि्रयासाध्यत्वेनाप्रसिद्धत्वं नेत्य् आह -- **नहीति।** आत्मत्वाद् एव प्रसिद्धत्वेन प्राप्तत्वाद् अनात्मवत् तस्य हेयोपादेयत्वयोर् अयोगान्न क्रिया-साध्यतेत्यर्थः।
+द्वितीयं दूषयति -- **तद् विपरीतानाम् इति।** अद्वैत-निष्ठानां द्वैत-विषये सम्यग्-बुद्धेर् अतिशयेन दुः-संपाद्यत्वे हेतुम् आह -- **आत्मेति।** तद् व्यतिरेकेण वस्त्व्-अन्तरस्यासत्त्वं कथम् इत्य् आशङ्क्याह -- **तथा चेति।** अद्वैतम् एव वस्तु द्वैतं त्वाविद्यकं नान्यथा तात्त्विकमित्य् एतद् एवम् एव यथा स्यात्तथोक्तवन्तो वयं तत्र तत्राध्यायेष्व् इति योजना। अन्तर्निष्ठानाम् अद्वैत-दर्शिनां द्वैते नास्ति सद्बुद्धिरित्यत्र भगवतो ऽपि संमतिमाह -- **उक्तंचेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदु ऎव्वाऱु कूऱप्पट्टदो अव्वाऱुदाऩ्। वेऱुविदमाग इल्लै ऎऩ्ऱु कूऱिऩोम्। पगवाऩुम् यस्याम् जाक्रदि पूदाऩि सा निसा पच्यदे मुऩे: ऎऩ्ऱु कूऱियुळ्ळार्।
 
 </details>
 
@@ -564,13 +671,27 @@ For, that which is called the Self is never an object which is not well known, a
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Were that Self to be indeed not self-evident, all activities would become meaningless. \[According to Ast. the latter portion of this sentence is: svarthah sarvah pravrttayah vyarthah prasajyeran, all activities meant for one's own benefit would become meaningless.-Tr.\]. For it cannot be imagined that they could be undertaken for unconscious objects like the body etc. Besides, it cannot be that pleasure is for pleasure's sake, or that sorrow is for sorrow's sake. Moreover, all empirical dealings are meant for culminating in the realization of the Self. \[According to B.S. 3.4.26, 'On the strength of the Upanisadic sanction of sacrifices etc. all religious activities as well are necessary…', sacrifices etc. are meant for leading to the realization of the Self, without which they would become meaningless.\] Therefore, just as for knowing one's own body there is no need of any other (external) means of knowledge so also there is no need of any other means of knowledge, for the realization of the Self which is innermost (in relation to the body etc.).
+Therefore, the cessation of the perception of differences in the form of external things is alone the cause of resting in the reality of the Self. For, that which is called the Self is never an object which is not well known, attainable, rejectable or acceptable to anyone at any time.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+यह बात हम पहले सिद्ध कर आये हैं और भगवान्ने भी कहा है कि जिसमें सब प्राणी जागते हैं; ज्ञानी मुनिकी वही रात्रि है इत्यादि। सुतरां आत्मस्वरूपके अवलम्बनमें; बाह्य नानाकार भेदबुद्धिकी निवृत्ति ही कारण है क्योंकि आत्मा कभी किसीके भी लिये अप्रसिद्ध; प्राप्तव्य; त्याज्य या उपादेय नहीं हो सकता। आत्माको अप्रसिद्ध मान लेनेपर तो सभी प्रवृत्तियोंको निरर्थक मानना सिद्ध होगा।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-आत्मनश्चेदृते क्रियामसिद्धत्वं,तदा सर्व-प्रवृत्तीनाम् अभ्युदय-निःश्रेयसार्थानामात्मार्थत्वायोगाद् अर्थिनो ऽभावे स्वार्थत्वमप्रामाणिकं स्याद् इत्य् आह -- **अप्रसिद्धे हीति।** ननु प्रवृत्तीनां स्वार्थत्वं देहादीनामन्यतमस्यार्थित्वेन तादर्थ्याद् इत्याशङ्क्य घटादिवद-चेतनस्यार्थित्वायोगान्नैवमित्याह -- **न चेति।** ननु प्रवृत्तीनां फलावसायितया सुख-दुःखयोर् अन्यतरार्थत्वान्न स्वार्थत्वं तत्राह -- **न चेति।** प्रवृत्तीनां सुख-दुःखार्थत्त्वेऽपि तयोः स्वार्थत्वासिद्धेर् अर्थित्वेनात्मा सिध्य्-अतीत्यर्थः।
+परमतं निराकृत्य प्रकृतमुपसंहरन्नात्मनो निराकारत्वे  
+ज्ञानस्य तद् आलम्बनत्वे किं कारणमित्याशङ्क्याह -- **तस्माद् इति।** नन्व्-आत्मा कथंचित्सम्यग्-ज्ञान-क्रिया-साध्यश्चेत्तस्य हेयोपादेयान्यतर-कोटि-निवेशात् प्राप्तं स्वर्गादिवत्क्रियासाध्यत्वेनाप्रसिद्धत्वं नेत्य् आह -- **नहीति।** आत्मत्वाद् एव प्रसिद्धत्वेन प्राप्तत्वाद् अनात्मवत् तस्य हेयोपादेयत्वयोर् अयोगान्न क्रिया-साध्यतेत्यर्थः। आत्मनश्चेदृते क्रियामसिद्धत्वं,तदा सर्व-प्रवृत्तीनाम् अभ्युदय-निःश्रेयसार्थानामात्मार्थत्वायोगाद् अर्थिनो ऽभावे स्वार्थत्वमप्रामाणिकं स्याद् इत्य् आह -- **अप्रसिद्धे हीति।** ननु प्रवृत्तीनां स्वार्थत्वं देहादीनामन्यतमस्यार्थित्वेन तादर्थ्याद् इत्याशङ्क्य घटादिवद-चेतनस्यार्थित्वायोगान्नैवमित्याह -- **न चेति।** ननु प्रवृत्तीनां फलावसायितया सुख-दुःखयोर् अन्यतरार्थत्वान्न स्वार्थत्वं तत्राह -- **न चेति।** प्रवृत्तीनां सुख-दुःखार्थत्त्वेऽपि तयोः स्वार्थत्वासिद्धेर् अर्थित्वेनात्मा सिध्य्-अतीत्यर्थः। किञ्च सर्वापेक्षा-न्यायाद् आत्मावगत्य्-अवसानः सर्वो व्यवहारः; नचात्मन्य-प्रसिद्धे यज्ञादि-व्यवहारस्य तज्-ज्ञानार्थत्वं  
+तेनात्म-प्रसिद्धिर् एष्टव्येत्याह -- **आत्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् वॆळित्तोऱ्ऱमुडैय नाना पेदबुत्तियिऩ् नीक् कमे आत्मस्वरूबत्तै अडैवदऱ्कुक् कारणमागिऱदु। आगै याल् आत्मा ऎऩ्बदु ऒरुवरुक्कुम्, ऒरुबॊऴुदुम् पिरसित्तम् अऱ्ऱु इल्लै। अव्वाऱे कॊळ्ळक्कूडिय पॊरुळागवो तळ् ळक्कूडिय पॊरुळागवो इल्लै।
 
 </details>
 
@@ -585,20 +706,19 @@ Were that Self to be indeed not self-evident, all activities would become meanin
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence it is established that steadfastness in the knowledge of the Self is a fact very well known to the discriminating people.
+Were that Self to be indeed not self-evident, all activities would become meaningless. \[According to Ast. the latter portion of this sentence is: svarthah sarvah pravrttayah vyarthah prasajyeran, all activities meant for one's own benefit would become meaningless.-Tr.\]. For it cannot be imagined that they could be undertaken for unconscious objects like the body etc. Besides, it cannot be that pleasure is for pleasure's sake, or that sorrow is for sorrow's sake.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यह बात हम पहले सिद्ध कर आये हैं और भगवान्ने भी कहा है कि जिसमें सब प्राणी जागते हैं; ज्ञानी मुनिकी वही रात्रि है इत्यादि। सुतरां आत्मस्वरूपके अवलम्बनमें; बाह्य नानाकार भेदबुद्धिकी निवृत्ति ही कारण है क्योंकि आत्मा कभी किसीके भी लिये अप्रसिद्ध; प्राप्तव्य; त्याज्य या उपादेय नहीं हो सकता।
+इसके सिवा न तो यह कल्पना की जा सकती है कि अचेतन शरीरादिके लिये ( सब कर्म किये जाते हैं ) और न यही कि सुखके लिये सुख है या दुःखके लिये दुःख है क्योंकि सारे व्यवहारका प्रयोजन अन्तमें आत्माके ज्ञानका विषय बन जाना है।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-किञ्च सर्वापेक्षा-न्यायाद् आत्मावगत्य्-अवसानः सर्वो व्यवहारः; नचात्मन्य-प्रसिद्धे यज्ञादि-व्यवहारस्य तज्-ज्ञानार्थत्वं  
-तेनात्म-प्रसिद्धिर् एष्टव्येत्याह -- **आत्मेति।**
+आत्मा पिरसित्तमऱ्ऱ पॊरुळायिऩ् (तॆरियाद पॊरुळा यिऩ्) तऩक्कागच् चॆय्यप्पडुम् ऎल्ला पिरविरुत्तिगळुम् पिरयो जऩमऱ्ऱदाय् विडुम्। एऩॆऩिल् तेहादिगळागिय असेदऩत् तिऱ्कु पुरुषार्त्तत्तैक् (पलऩै) कल्बिक्कमुडियादु। ऎल्ला विय वहारङ्गळुम्, सुगत्तिऱ्काग सुगमुम्, तुक्कत्तिऱ्काग तुक्कमुम् कल् पिक्कप्पडविल्लै। आऩाल् ऎल्ला वियवहारङ्गळुम् आत् मावै अऱिवदिल् (आत्मक्ञाऩत्तिल्) मुडिवडैगिऱदु।
 
 </details>
 
@@ -613,13 +733,13 @@ Hence it is established that steadfastness in the knowledge of the Self is a fac
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Even to those who hold that knowledge is formless and not cognized by direct perception, cognition of an object is dependent on knowledge. Hence it has to be admitted that knowledge is as immediate as pleasure etc. And this follows also from the impossibility of a desire to know (knowledge).
+Moreover, all empirical dealings are meant for culminating in the realization of the Self. \[According to B.S. 3.4.26, 'On the strength of the Upanisadic sanction of sacrifices etc. all religious activities as well are necessary…', sacrifices etc. are meant for leading to the realization of the Self, without which they would become meaningless.\] Therefore, just as for knowing one's own body there is no need of any other (external) means of knowledge so also there is no need of any other means of knowledge, for the realization of the Self which is innermost (in relation to the body etc.). Hence it is established that steadfastness in the knowledge of the Self is a fact very well known to the discriminating people.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-आत्माको अप्रसिद्ध मान लेनेपर तो सभी प्रवृत्तियोंको निरर्थक मानना सिद्ध होगा।
+इसलिये; जैसे अपने शरीरको जाननेके लिये अन्य प्रमाणकी अपेक्षा नहीं है; वैसे ही आत्मा उससे भी अधिक अन्तरतम होनेके कारण आत्माको जाननेके लिये प्रमाणान्तरकी आवश्यकता नहीं है अतः यह सिद्ध हुआ कि विवेकियोंके लिये आत्मज्ञाननिष्ठा सुप्रसिद्ध है।
 
 </details>
 
@@ -627,6 +747,12 @@ Even to those who hold that knowledge is formless and not cognized by direct per
 
 नन्व् आत्मा प्रसिद्धो ऽपि प्रमाण-द्वारा प्रसिध्यति यत् सिध्यति तत्-प्रमाणाद् एवेति न्यायात्तत्राह -- **तस्माद् इति।** मान-मेयादि-सर्व-व्यवहारस्यात्मावगत्यन्तत्वोपगमात् प्राग् एव प्रमाण-प्रवृत्तेर् आत्म-प्रसिद्धेर् एष्टव्यत्वादित्यर्थः। आत्मावगतेर् एवं स्वाभाविकत्वे विवेकवतामारोपनिवृत्त्या  
 ज्ञान-निष्ठा सुप्रसिद्धेत्युपसंहरति -- **इत्य् आत्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् तऩ्ऩुडैय तेहत्तै अऱिवदऱ्कु वेऱु पिर माणम् वेण्डियदिल्लैयो, अदैक् काट्टिलुम् तऩक्कु मिग वुम् समीबत्तिल् इरुक्किऱदाल् आत्मावै (तऩ्ऩै) अऱिवदऱ्कु वेऱु पिरमाणत्तै अबेक्षिक्कविल्लै। आगैयाल् विवेगि कळुक्कु आत्मा मिगवुम् पिरसित्तमाऩदु ऎऩ्बदु सित्तिक्किऱदु। (नि रूबिक्कप्पट्टदु)
 
 </details>
 
@@ -640,19 +766,25 @@ Even to those who hold that knowledge is formless and not cognized by direct per
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Had knowledge been not self-evident, it could have been sought for like any object of knowledge.
+Even to those who hold that knowledge is formless and not cognized by direct perception, cognition of an object is dependent on knowledge. Hence it has to be admitted that knowledge is as immediate as pleasure etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसके सिवा न तो यह कल्पना की जा सकती है कि अचेतन शरीरादिके लिये ( सब कर्म किये जाते हैं ) और न यही कि सुखके लिये सुख है या दुःखके लिये दुःख है क्योंकि सारे व्यवहारका प्रयोजन अन्तमें आत्माके ज्ञानका विषय बन जाना है। इसलिये; जैसे अपने शरीरको जाननेके लिये अन्य प्रमाणकी अपेक्षा नहीं है; वैसे ही आत्मा उससे भी अधिक अन्तरतम होनेके कारण आत्माको जाननेके लिये प्रमाणान्तरकी आवश्यकता नहीं है अतः यह सिद्ध हुआ कि विवेकियोंके लिये आत्मज्ञाननिष्ठा सुप्रसिद्ध है। जिनके मतमें ज्ञान निराकार और अप्रत्यक्ष है उनको भी; ज्ञेयका बोध ( अनुभव ) ज्ञानके ही अधीन होनेके कारण; सुखादिकी तरह ही ज्ञान अत्यन्त प्रसिद्ध है; यह मान लेना चाहिये।
+जिनके मतमें ज्ञान निराकार और अप्रत्यक्ष है उनको भी; ज्ञेयका बोध ( अनुभव ) ज्ञानके ही अधीन होनेके कारण; सुखादिकी तरह ही ज्ञान अत्यन्त प्रसिद्ध है; यह मान लेना चाहिये।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-नन्व् अनाकारामेवानुमिमी-महे बुद्धिम् इति वदताम् अनाकारमप्रत्यक्षमिच्छतां प्राग्-अर्थावगतेरप्रसिद्धम् एव ज्ञानं नेत्य् आह -- **येषाम् इति।** सुखादिवन्नित्यानुभव-गम्यं ज्ञानं नानुमेयं विषयावगत्या तद् अनुमितावितरे तराश्रयाद् इति भावः। इतश् च ज्ञानं प्रसिद्धम् अन्यथा तत्र जिज्ञासा-प्रसङ्गान्नच ज्ञाने जिज्ञासा प्रसिद्धा प्रसिद्धे च तद् अयोगाद् इत्याह -- **जिज्ञासेति।** तद् एव प्रपञ्चयति -- **अप्रसिद्धं चेद् इति।** दृष्टान्तम् एव व्याचष्टे -- **यथेति।** दार्ष्टान्तिकं विवृणोति -- **तथेति।** इष्टापत्तिं निराचष्टे -- **न चेति।**
+नन्व् अनाकारामेवानुमिमी-महे बुद्धिम् इति वदताम् अनाकारमप्रत्यक्षमिच्छतां प्राग्-अर्थावगतेरप्रसिद्धम् एव ज्ञानं नेत्य् आह -- **येषाम् इति।** सुखादिवन्नित्यानुभव-गम्यं ज्ञानं नानुमेयं विषयावगत्या तद् अनुमितावितरे तराश्रयाद् इति भावः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवर्गळुडैय मदत्तिल् ञाऩमाऩदु ऒत्तुक्कॊळ्ळप्पडा तदायुम्, पिरत्यक्षम् अऱ्ऱदायुम् इरुक्किऱदो अवर्गळुम् ञाऩत्तिऩालेये ञेयवस्तुवै अऱिन्दु कॊळ्ळ मुडियुम्। आगैयाल् ञाऩम् सुगम् मुदलियवैगळैप् पोल् मिगवुम् पिर सित्तमाऩदु ऎऩ्ऱु एऱ्ऱुक्कॊळ्ळवेण्डुम्।
 
 </details>
 
@@ -667,7 +799,7 @@ Had knowledge been not self-evident, it could have been sought for like any obje
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And in that case, as \[This is Ast.'s reading; others read tatha.-Tr.\] a knower seeks to perceive through knowledge such objects of knowledge as pot etc., similarly the knower would have sought to perceive knowledge through another knowledge! But this is not the case.
+And this follows also from the impossibility of a desire to know (knowledge). Had knowledge been not self-evident, it could have been sought for like any object of knowledge. And in that case, as \[This is Ast.'s reading; others read tatha.-Tr.\] a knower seeks to perceive through knowledge such objects of knowledge as pot etc., similarly the knower would have sought to perceive knowledge through another knowledge!
 
 </details>
 
@@ -679,7 +811,13 @@ And in that case, as \[This is Ast.'s reading; others read tatha.-Tr.\] a knower
 
 <details><summary>आनन्दगिरिः</summary>
 
-ज्ञानस्य ज्ञानान्तरेण ज्ञेयत्वमेतच्छब्दार्थः। अनवस्थापत्तेरित्यर्थः।
+इतश् च ज्ञानं प्रसिद्धम् अन्यथा तत्र जिज्ञासा-प्रसङ्गान्नच ज्ञाने जिज्ञासा प्रसिद्धा प्रसिद्धे च तद् अयोगाद् इत्याह -- **जिज्ञासेति।** तद् एव प्रपञ्चयति -- **अप्रसिद्धं चेद् इति।** दृष्टान्तम् एव व्याचष्टे -- **यथेति।** दार्ष्टान्तिकं विवृणोति -- **तथेति।** इष्टापत्तिं निराचष्टे -- **न चेति।** ज्ञानस्य ज्ञानान्तरेण ज्ञेयत्वमेतच्छब्दार्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩत्तै अऱिवदऱ्कु इच्चै एऱ्पडुवदिल्लै। ञाऩम् पिर सित्तमऱ्ऱदाय् इरुन्दाल् अल्लवा अदै अऱिय इच्चै कॊळ् ळवेण्डुम्। ऎव्वाऱु ञेय वस्तुक्कळागिय कडम् मुदलिय ञेय पदार्त्तङ्गळै ञादावाऩवऩ् (अऱिबवऩ्) ञाऩत्तिऩाल् अऱिय इच्चिक्किऱाऩ्। अव्वाऱे ञाऩत्तैयुम् वेऱु ञाऩत्तिऩाल् ञादावाऩवऩ् अऱिय विरुम्बलाम्। आऩाल् अव्वाऱु इयलादु।
 
 </details>
 
@@ -694,7 +832,7 @@ And in that case, as \[This is Ast.'s reading; others read tatha.-Tr.\] a knower
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore knowledge is ite self-revealing, and for the very same reason the knower also is self-revealed. Hence, effort is not needed for knowledge, but only for the removal of the notion of what is not-Self. \[In place of anatma-buddhi-nivrttau, Ast. has 'anatmani atma-buddhi-nivrttau, for the termination of thinking what is not the Self as the Self'.-Tr.\] Conseently, steadfastness in Knowledge is easy of accomplishment.
+But this is not the case. Therefore knowledge is ite self-revealing, and for the very same reason the knower also is self-revealed. Hence, effort is not needed for knowledge, but only for the removal of the notion of what is not-Self.
 
 </details>
 
@@ -706,7 +844,13 @@ Therefore knowledge is ite self-revealing, and for the very same reason the know
 
 <details><summary>आनन्दगिरिः</summary>
 
-ज्ञाने जिज्ञासानुपपत्तौ फलितम् आह -- **अत इति।** प्रसिद्धे ऽपि ज्ञाने ज्ञातर्यात्मनि किमायातं तद् आह -- **ज्ञातापीति।**
+अनवस्थापत्तेरित्यर्थः। ज्ञाने जिज्ञासानुपपत्तौ फलितम् आह -- **अत इति।** प्रसिद्धे ऽपि ज्ञाने ज्ञातर्यात्मनि किमायातं तद् आह -- **ज्ञातापीति।** ज्ञानस्य विना ज्ञातारमपर्यवसानादित्यर्थः। ज्ञानस्य प्रसिद्धत्वे तत्र भावनापर्यायो विधिर् नास्तीत्याह -- **तस्माद् इति।** कुत्र तर्हि प्रयत्नाख्या भावनेत्याशङ्क्याह -- **किंत्व् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयाल् ञाऩम् मिगवुम् पिरसित्तमाय् इरुक्किऱदु। आगैयाल् ञादावुम् पिरसित्तमागवे इरुक्किऱदु। आगैयाल् ञाऩत्तै अडैवदऱ्कु सॆय्यवेण्डियदु (कर्त्तव्यम्) ऒऩ्ऱु मिल्लै। आऩाल् अनात्मावै निवर्त्तिये सॆय्यत्तक्कदु। (कर्त्तव्यम्) आगैयाल् ञाऩनिष्टै अवसियम् सम्बादिक्कत् तक्कदु।
 
 </details>
 
@@ -720,13 +864,19 @@ Therefore knowledge is ite self-revealing, and for the very same reason the know
 
 <details><summary>गम्भीरानन्दः</summary>
 
-It is being stated how this supreme consummation of Knowledge is to be attained:
+\[In place of anatma-buddhi-nivrttau, Ast. has 'anatmani atma-buddhi-nivrttau, for the termination of thinking what is not the Self as the Self'.-Tr.\] Conseently, steadfastness in Knowledge is easy of accomplishment. It is being stated how this supreme consummation of Knowledge is to be attained:
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-ज्ञानस्य विना ज्ञातारमपर्यवसानादित्यर्थः। ज्ञानस्य प्रसिद्धत्वे तत्र भावनापर्यायो विधिर् नास्तीत्याह -- **तस्माद् इति।** कुत्र तर्हि प्रयत्नाख्या भावनेत्याशङ्क्याह -- **किंत्व् इति।** अविषये निराकारे चात्मनि ज्ञान-निष्ठाया दुःसंपाद्यत्वाभावे फलितं निगमयति -- **तस्माद् इति।**
+अविषये निराकारे चात्मनि ज्ञान-निष्ठाया दुःसंपाद्यत्वाभावे फलितं निगमयति -- **तस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द ञाऩत्तिऩुडैय मेलाऩ निष्ट्टैयै ऎव्वाऱु सॆय्यवेण्डुम् ऎऩ्ऱु कूऱुगिऱार्-
 
 </details>
 

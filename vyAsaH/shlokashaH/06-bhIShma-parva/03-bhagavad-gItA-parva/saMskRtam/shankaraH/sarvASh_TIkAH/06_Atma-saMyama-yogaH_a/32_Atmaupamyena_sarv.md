@@ -13,7 +13,7 @@ title = "32 आत्मौपम्येन सर्वत्र"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.32 Atma-aupamyena: Atma means the self, i.e. oneself. That by which a comparison is made is an upama. The abstract from of that is aupamya. Atma-aupamya means a standard as would be applicable to oneself. O Arjuna, yah, he who; pasyati, judges; sarvatra, in all beings; samam, by the same standard, in the same manner; atma-aupamyena, as he would apply to himself-.
+6.32 Atma-aupamyena: Atma means the self, i.e. oneself. That by which a comparison is made is an upama. The abstract from of that is aupamya. Atma-aupamya means a standard as would be applicable to oneself. O Arjuna, yah, he who; pasyati, judges; sarvatra, in all beings; samam, by the same standard, in the same manner; atma-aupamyena, as he would apply to himself-. And what does he view with sameness; That is being stated: As sukham, happiness, is dear to me, so also is happiness agreeable to all creatures.
 
 </details>
 
@@ -26,7 +26,17 @@ title = "32 आत्मौपम्येन सर्वत्र"
 <details><summary>आनन्दगिरिः</summary>
 
 ॥6.32॥ स्वैराचरणस्याप्रतिबन्धकत्व-कथनात्  
-पर-पीडनस्य योगिनः सम्यग्-दर्शनं प्रत्यप्रतिबन्धकत्व-प्रसक्ताव् उक्तं **किञ्चेति।** अन्यद् अपि किञ्चिदुच्यते परम-योगिनो निर्देश-द्वारा योग-माहात्म्यमित्य् अर्थः। उपमैवोपम्यमात्मा च तद् औपम्यं च तेन सर्व-भूतेषु यः समं पश्यतीत्युक्ते तद् एव सम-दर्शनं प्रश्न-पूर्वकं विवृणोति **किमित्यादिना।**
+पर-पीडनस्य योगिनः सम्यग्-दर्शनं प्रत्यप्रतिबन्धकत्व-प्रसक्ताव् उक्तं **किञ्चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तऩक्कुत्ताऩे उबमाऩमाय् इरुक्किऱार्। उबमाऩत्तिऩुडैय पावम् औबम्यम्।
+
+हे! अर्जुऩा! तऩक्कुत्ताऩे ऒप्पाय् इरुप्पदाल् ऎङ्गुम् ऎल्ला पूदङ्गळिडत्तुम् ऎवऩ् सममागप् पार्क्किऱाऩो
+
+अवऩ् ऎव्वाऱु सममाग पार्क्किऱाऩ् ऎऩ्ऱु कूऱुगिऱार्-
 
 </details>
 
@@ -41,13 +51,25 @@ title = "32 आत्मौपम्येन सर्वत्र"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And what does he view with sameness; That is being stated: As sukham, happiness, is dear to me, so also is happiness agreeable to all creatures. Va, and-the word va is (used) in the sense of and; just as yadi, whatever; duhkham, sorrow is unfavourable, unwelcome to me, so also is sorrow unwelcome and unfavourable to all creatures.
+Va, and-the word va is (used) in the sense of and; just as yadi, whatever; duhkham, sorrow is unfavourable, unwelcome to me, so also is sorrow unwelcome and unfavourable to all creatures. In this way, he looks upon happiness and sorrow as pleasant and unpleasant to all bengs, by the same standard as he would apply to himself.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-वह तुल्य क्या देखता है सो कहते हैं जैसे मुझे सुख प्रिय है वैसे ही सभी प्राणियोंको सुख अनुकूल है और जैसे दुःख मुझे अप्रिय प्रतिकूल है वैसे ही वह सब प्राणियोंको अप्रिय प्रतिकूल है। इस प्रकार जो सब प्राणियोंमें अपने समान ही सुख और दुःखको तुल्यभावसे अनुकूल और प्रतिकूल देखता है किसीके भी प्रतिकूल आचरण नहीं करता यानी अहिंसक है। यहाँ वा शब्दका प्रयोग च के अर्थमें हुआ है।
+वह तुल्य क्या देखता है सो कहते हैं जैसे मुझे सुख प्रिय है वैसे ही सभी प्राणियोंको सुख अनुकूल है और जैसे दुःख मुझे अप्रिय प्रतिकूल है वैसे ही वह सब प्राणियोंको अप्रिय प्रतिकूल है। इस प्रकार जो सब प्राणियोंमें अपने समान ही सुख और दुःखको तुल्यभावसे अनुकूल और प्रतिकूल देखता है किसीके भी प्रतिकूल आचरण नहीं करता यानी अहिंसक है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अन्यद् अपि किञ्चिदुच्यते परम-योगिनो निर्देश-द्वारा योग-माहात्म्यमित्य् अर्थः। उपमैवोपम्यमात्मा च तद् औपम्यं च तेन सर्व-भूतेषु यः समं पश्यतीत्युक्ते तद् एव सम-दर्शनं प्रश्न-पूर्वकं विवृणोति **किमित्यादिना।** विकल्पार्थत्वं वारयति **वाशब्द इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तऩक्कु सुगम् इष्ट्टमो अव्वाऱु मऱ्ऱऎल्ला पिराणिगळुक् कुम् सुगत्तिल् अनुगूलमायिरुत्तल्। तुक्कमाऩदु तऩक्कु इष्ट्ट मिल्लैयो अव्वाऱेमऱ्ऱबिराणिगळुक्कुम् इष्टमिल्लै पिरदि कूलमाय् इरुक्किऱदु ऎऩ्ऱु इव्वाऱु तऩक्कु ऒप्पाग सुग तुक्कङ्गळिल् उळ्ळ अऩुगूल पिरदिगूलङ्गळै ऎल्ला पिराणिगळिडत्तुम् सममागप् पार्क्किऱाऩ्। ऒरुवरुक्कुम् पिरदिगूलत्तैच् चॆय्व तिल्लै। अदऩाल् अहिंसैयुडऩ् कूडियवऩ् ऎऩ्बदु पॊरुळ्।
 
 </details>
 
@@ -60,19 +82,25 @@ And what does he view with sameness; That is being stated: As sukham, happiness,
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In this way, he looks upon happiness and sorrow as pleasant and unpleasant to all bengs, by the same standard as he would apply to himself. He does not act against anyone. That is , he is non-injurious. He who is thus non-injurious and steadfast in full Illumination, sah, that yogi; paramah matah, is considered as the best among all the yogis.
+He does not act against anyone. That is , he is non-injurious. He who is thus non-injurious and steadfast in full Illumination, sah, that yogi; paramah matah, is considered as the best among all the yogis.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-जो इस प्रकारका अहिंसक पुरुष पूर्ण ज्ञानमें स्थित है वह योगी अन्य सब योगियोंमें परम उत्कृष्ट माना जाता है।
+यहाँ वा शब्दका प्रयोग च के अर्थमें हुआ है। जो इस प्रकारका अहिंसक पुरुष पूर्ण ज्ञानमें स्थित है वह योगी अन्य सब योगियोंमें परम उत्कृष्ट माना जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-विकल्पार्थत्वं वारयति **वाशब्द इति।** उपदर्शित-सम-दर्शन-फलम् अभिलषति **न कस्यचिद् इति।**
+उपदर्शित-सम-दर्शन-फलम् अभिलषति **न कस्यचिद् इति।** किम् अपेक्षया तस्य परमत्वं तत्राह **सर्वेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩ् इव्वाऱु अहिंसैयुडऩ् कूडिऩवऩायुम्, सम्यक् तर्सऩ निष्ट्टऩागवुम् इरुक्किऱाऩो अन्द योगि ऎल्ला योगिगळिऩ् मत्तियिल् मिगवुम् मेलाऩवऩाग करुदप्पडुगिऱाऩ्।
 
 </details>
 
@@ -90,9 +118,11 @@ Noticing that his Yoga-as spoken of and consisting in full Illumination- is hard
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-किम् अपेक्षया तस्य परमत्वं तत्राह **सर्वेति।**
+इव्वाऱु कूऱप्पट्ट सम्यक् तर्सऩ लक्षणमाऩ योगत्तै अडैवदु मिगक्कडिऩमाऩदु ऎऩ्ऱु अऱिन्दु, अन्द योगत्तै निच्चयमाग अडैयवेण्डिय उबायत्तै केट्क विरुम्बिय-
+
+अर्जुऩऩ् केट्टाऩ्।
 
 </details>
 

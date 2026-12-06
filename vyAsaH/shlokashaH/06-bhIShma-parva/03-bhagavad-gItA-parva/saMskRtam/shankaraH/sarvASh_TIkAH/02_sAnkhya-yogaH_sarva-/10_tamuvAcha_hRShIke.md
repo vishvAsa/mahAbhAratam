@@ -26,7 +26,17 @@ title = "10 तमुवाच हृषीकेशः"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥2.10॥
+॥2.10॥ तम् अर्जुनं सेनयोर् वाहिन्योर् उभयोर् मध्ये विषीद्-अन्तं विषादं कुर्व्-अन्त-मति-दुःखितं शोक-मोहाभ्यामभिभूतं स्व-धर्मात् प्रच्युत-प्रायं प्रतीत्य प्रहसन्निवोपहासं कुर्वन्निव तदा श्वासार्थं हे भारत भरतान्वय इत्य्-एवं संबोध्य भगवान् इदं प्रश्नोत्तरं निःश्रेयसाधिगम-साधनं वचनम् ऊचिवान् इत्याह **तमुवाचेति।  
+**
+
+॥2.11॥ तद् एव वचनमुदाहरति **श्री-भगवान् इति।** अतीत-संदर्भस्येत्थमक्षरोत्थमर्थं विवक्षित्वा  
+तस्मिन्नेव वाक्य-विभागमवगमयति **दृष्ट्वा त्विति।**धर्म-क्षेत्रे कुरुक्षेत्रे इत्यादिराद्यश्लोकस् तावद् एकं वाक्यम्। शास्त्रस्य कथा-संबन्ध-परत्वेन पर्यवसानात्। दृष्ट्वेत्य् आरभ्य यावत्तूष्णीं बभूव हेति तावच्चैकं वाक्यम्। इत आरभ्य इदं वचः इत्य् एतद् अन्तो ग्रन्थो भवत्य् अपरं वाक्यम् इति विभागः। नन्वाद्यश्लोकस्य युक्तम् एक-वाक्यत्वं प्रकृत-शास्त्रस्य महा-भारते ऽवतारावद्योतित्वाद् अन्तिमस्यापि संभवत्य् एक-वाक्यत्वमर्जुनाश्वासार्थतया प्रवृत्तत्वात् तन्-मध्यम् अस्य तु कथम् एक-वाक्यत्वमित्याशङ्क्यार्थैकत्वाद् इत्याह **प्राणिनाम् इति।** शोको मानस-संतापः मोहो विवेकाभावः। आदि-शब्दस् तद् अवान्तर-भेदार्थः स एव संसारस्य दुःखात्मनो बीज-भूतो दोषस् तस्योद्भवे कारणम् अहंकारो मम-कारस् तद्धेतुरविद्या च तत्-प्रदर्शनार्थत्वेनेति योजना।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इङ्गु मेलुम् - ‘दृष्ट्वा तु पाण्डवानीकम्’ (त्रुष्ट्वादु पाण्डवाऩीगम्) ऎऩ्ऱु आरम्बित्तु ‘न योत्स्य इति गोविन्दमुक्त्वा तूष्णीं बभुव ह’ (नयोत्स्य इदि कोविन्दमुक्त्वा तूष्णीम् पबुव ह) ऎऩ्बदु मुडिय जीवर्गळुक्कु संसारम् उण्डावदऱ्क्काऩ कारणम् सोगम्, मोहम् मुदलियवैगळ्। अवैगळ् ऎन्द कारणत्तिऩाल् उण्डा किऱदु ऎऩ्बदैक् काट्टुवदऱ्काग इन्द किरन्दम् आरम्बिक्कप्पडुगिऱदु।
 
 </details>
 
@@ -39,13 +49,27 @@ title = "10 तमुवाच हृषीकेशः"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thus indeed, Ajuna's own sorrow and delusion, cuased by the ideas of affection, parting, etc., originating from the erroneous belief, 'I belong to these; they belong to me', with regard to kingdom \[See note under verse 8.-Tr.\], elders, sons, comrades, well-wishers (1.26), kinsmen (1.37), relatives (1.34) and friends, have been shown by him with the words, 'How can I (fight)…in battle (against) Bhisma' (4), etc. It is verily because his discriminating insight was overwhelmed by sorrow and delusion that, even though he had become engaged in battle out of his own accord as a duty of the Ksatriyas, he desisted from that war and chose to undertake other's duties like living on alms etc. It is thus that in the case of all creatures whose minds come under the sway of the defects of sorrow, delusion, etc. there verily follows, as a matter of course, abandoning their own duties and resorting to prohibited ones.
+Thus indeed, Ajuna's own sorrow and delusion, cuased by the ideas of affection, parting, etc., originating from the erroneous belief, 'I belong to these; they belong to me', with regard to kingdom \[See note under verse 8.-Tr.\], elders, sons, comrades, well-wishers (1.26), kinsmen (1.37), relatives (1.34) and friends, have been shown by him with the words, 'How can I (fight)…in battle (against) Bhisma' (4), etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 क्योंकि कथं भीष्ममहं संख्ये इत्यादि श्लोकोंद्वारा अर्जुनने इसी तरह राज्य गुरु पुत्र मित्र सुहृद स्वजन सम्बन्धी और बान्धवोंके विषयमें यह मेरे हैं मैं इनका हूँ इस प्रकार अज्ञानजनित स्नेहविच्छेद आदि कारणोंसे होनेवाले अपने शोक और मोह दिखाये हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संगृहीतम् अर्थं विवृणोति **तथाहीति।** राज्यं राज्ञः कर्म परिपालनादि। पूजार्हा गुरवो भीष्मद्रोणादयः। पुत्राः स्वयम् उत्पादिताः सौभद्रादयः संबन्धान्तरम् अन्तरेण स्नेह-गोचरा गुरु-पुत्र-प्रभृतयो मित्र-शब्देनोच्यन्ते  
+उपकार-निरपेक्षतया स्वयम्-उपकारिणो हृदयानुराग-भाजो भगवत्-प्रमुखाः सुहृदः स्व-जना ज्ञातयो दुर्योधनादयः संबन्धिनः श्वशुरश्याल-प्रभृतयो द्रुपद-धृष्ट-द्युम्नादयः परंपरया पितृ-पितामहादिष्वनुराग-भाजो राजानो बान्धवास्तेषु यथोक्तं प्रत्ययं निमित्तीकृत्य यः स्नेहो यश् च तैः सह विच्छेदो  
+यच्चैतेषामुपघाते पातकं या च लोकगर्हा सर्वं तन्-निमित्तं ययोर् आत्मनः शोक-मोहयोस् तावेतौ संसार-बीज-भूतौ कथम् इत्य्-आदिना दर्शितावित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे अल्लवा, अर्जुऩऩाल् राज्यम् कुरु पुत्तिरऩ्, मित्तिरऩ् सुह्रुत् मुदलिय तऩक्कु सॊन्दमाऩ पन्दुक्कळिडत्तिल् ‘अहम् एषां मम एते’ (अहम् ए षाम् मम एदे नाऩ् अवर्गळुडैयवऩ् अवर्गळ् ऎऩ्ऩुडैयवर्गळ्।) ऎऩ्ऱु इव्वाऱु (पिरान्दि) तवऱाऩ ञाऩत्तिऩाल् स्नेगत्तिऩ् नासम् मुदलियवैगळिऩ् निमित्तमाग तऩ्ऩुडैय सोगमोगमाऩदु ‘कथं भीष्ममहं संख्य’ (कदम् पीष्ममहम् सङ्ग्ये नाऩ् ऎव्वाऱु पीष्मरै युत्तत्तिल्) ऎऩ्बऩ मुदलियवैगळाल् काट्टप्पट्टदु।
 
 </details>
 
@@ -59,13 +83,28 @@ Thus indeed, Ajuna's own sorrow and delusion, cuased by the ideas of affection, 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Even when they engage in their own duties their actions with speech, mind, body, etc., are certainly motivated by hankering for rewards, and are accompanied by egoism. \[Egoism consists in thinking that one is the agent of some work and the enjoyer of its reward.\] Such being the case, the cycle of births and deaths characterized by passing through desireable and undesirable births, and meeting with happiness, sorrow, etc. \[From virtuous deeds follow attainment of heaven and happiness. From unvirtuous, sinful deeds follow births as beasts and other lowly beings, and sorrow. From the performance of both virtuous and sinful deeds follows birth as a human being, with a mixture of happiness and sorrow.\] from the accumulation of virtue and vice, continues unendingly. Thus, sorrow and delusion are therefore the sources of the cycles of births and deaths.
+It is verily because his discriminating insight was overwhelmed by sorrow and delusion that, even though he had become engaged in battle out of his own accord as a duty of the Ksatriyas, he desisted from that war and chose to undertake other's duties like living on alms etc. It is thus that in the case of all creatures whose minds come under the sway of the defects of sorrow, delusion, etc. there verily follows, as a matter of course, abandoning their own duties and resorting to prohibited ones.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 यद्यपि ( वह अर्जुन ) स्वयं ही पहले क्षात्रधर्मरूप युद्धमें प्रवृत्त हुआ था तो भी शोकमोहके द्वारा विवेकविज्ञानके दब जानेपर ( वह ) उस युद्धसे रुक गया और भिक्षाद्वारा जीवननिर्वाह करना आदि दूसरोंके धर्मका आचरण करनेके लिये प्रवृत्त हो गया।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कथं पुनर् अनयोः संसार-बीजयोर् अर्जुने संभावनोपपद्यते नहि प्रथित-महाम-हिम्नो  
+विवेक-विज्ञानवतः स्व-धर्मे प्रवृत्तस्य तस्य शोक-मोहावनर्थहेतू संभावितावित्याशङ्क्य विवेक-तिरस्कारेण  
+  
+तयोर् विहिताकरण–प्रतिषिद्धाचरण-कारणत्वाद् अनर्थाधायकयोर् अस्ति तस्मिन् संभावनेत्याह **शोक-मोहाभ्याम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ताऩागवे क्षत्तिरिय तर्म युत्तत्तिल् ईडुबट्टालुम्गूड सोगमोगत्ताल् नलिवुऱ्ऱविवेग विक्ञाऩत्ताल् अन्द युत्तत्तै तविर्त्ताऩ्। परदर्ममाऩ पिक्षै ऎडुत्तल् मुदलाऩ जीवऩत्तै सॆय्वदिल् पिरवर्त्तित्ताऩ् (ईडुबट्टाऩ्)
 
 </details>
 
@@ -76,15 +115,21 @@ Even when they engage in their own duties their actions with speech, mind, body,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-And their cessation comes from nothing other than the knowledge of the Self which is preceded by the renunciation of all duties.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 इसी तरह शोकमोह आदि दोषोंसे जिनका चित्त घिरा हुआ हो ऐसे सभी प्राणियोंसे स्वधर्मका त्याग और निषिद्ध धर्मका सेवन स्वाभाविक ही होता है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+भिक्षया जीवनं प्राण-धारणम् आदि-शब्दादशेष-कर्म-न्यास-लक्षणं पारिव्राज्यमात्माभिध्यानम् इत्यादि गृह्यते। किंचार्जुने दृश्यमानौ शोकमोहौ संसार-बीजं शोक-मोहत्वाद् अस्मद्-आदि-निष्ठ-शोकमोहवद् इत्य् उपलब्धौ शोकमोहौ प्रत्येकं पक्षी-कृत्यानुमातव्यमित्याह **तथाचेति।** शोक-मोहादीत्यादि-शब्देन मिथ्याभिमान-स्नेह-गर्हादयो गृह्यन्ते स्वभावतश्-चित्त–दोष-सामर्थ्यादित्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे ऎल्ला जीवर्गळुम् सोगमोगम् मुदलिय तोषत् तिऩाल् कलङ्गमडैन्द मऩम् उडैयवर्गळागि स्वबावमागवे स्वदर्मत्तै विट्टु निषित्त तर्मत्तै (तळ्ळप्पट्ट तर्मत्तै) कडैबिडिक्किऱार्गळ्।
 
 </details>
 
@@ -98,13 +143,25 @@ And their cessation comes from nothing other than the knowledge of the Self whic
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Hence, wishing to impart that (knowledge of the Self) for favouring the whole world, Lord Vasudeva, making Arjuna the medium, said, 'You grieve for those who are not to be grieved for,' etc. As to that some (opponents) \[According to A.G. the opponent is the Vrttikara who, in the opinion of A. Mahadeva Sastri, is none other than Bodhayana referred to in Sankaracarya's commentary on B.S. 1.1.11-19.-Tr.\] say: Certainly, Liberation cannot be attained merely from continuance in the knowledge of the Self which is preceded by renunciation of all duties and is independent of any other factor.
+Even when they engage in their own duties their actions with speech, mind, body, etc., are certainly motivated by hankering for rewards, and are accompanied by egoism.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 यदि वे स्वधर्मपालनमें लगे हुए हों तो भी उनके मन वाणी और शरीरादिकी प्रवृत्ति फलाकांक्षापूर्वक और अहंकारसहित ही होती है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+अस्मद्-आदीनाम् अपि स्व-धर्मे प्रवृत्तानां विहिताकरणत्वाद्य्–अभावान्न शोकादेः संसार-बीजतेति दृष्टान्तस्य साध्य-विकलतेति चेत्तत्राह **स्वधर्म इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+स्वदर्मत्तिल् प्रव्रुत्तित्तालुम् (ईडुबट्टालुम्) अवरुडैय मऩो वाक्कु कायङ्गळुडैय प्रव्रुत्तियाऩदु पलत्तिल् इच्चैयु टऩ् कूडियदायुम् अहङ्गारत्तुडऩ् कूडियदायुम् इरुक्किऱदु।
 
 </details>
 
@@ -118,13 +175,27 @@ Hence, wishing to impart that (knowledge of the Self) for favouring the whole wo
 
 <details><summary>गम्भीरानन्दः</summary>
 
-What then; The well-ascertained conclusion of the whole of the Gita is that Liberation is attained through Knowledge associated with rites and duties like Agnihotra etc. prescribed in the Vedas and the Smrtis. And as an indication of this point of view they ote (the verses): 'On the other hand, if you will not fight this righteous (battle)' (33); 'Your right is for action (rites and duties) alone' (47); 'Therefore you undertake action (rites and duties) itself' (4.15), etc. Even this objection should not be raised that Vedic rites and duties lead to sin since they involve injury etc.'.
+\[Egoism consists in thinking that one is the agent of some work and the enjoyer of its reward.\] Such being the case, the cycle of births and deaths characterized by passing through desireable and undesirable births, and meeting with happiness, sorrow, etc. \[From virtuous deeds follow attainment of heaven and happiness. From unvirtuous, sinful deeds follow births as beasts and other lowly beings, and sorrow. From the performance of both virtuous and sinful deeds follows birth as a human being, with a mixture of happiness and sorrow.\] from the accumulation of virtue and vice, continues unendingly. Thus, sorrow and delusion are therefore the sources of the cycles of births and deaths.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-ऐसा होनेसे पुण्यपाप दोनों बढ़ते रहनेके कारण अच्छेबुरे जन्म और सुखदुःखोंकी प्राप्तिरूप संसार निवृत्त नहीं हो पाता अतः शोक और मोह यह दोनों संसारके बीजरूप हैं। इन दोनोंकी निवृत्ति सर्वकर्मसंन्यासपूर्वक आत्मज्ञानके अतिरिक्त अन्य उपायसे नहीं हो सकती।
+ऐसा होनेसे पुण्यपाप दोनों बढ़ते रहनेके कारण अच्छेबुरे जन्म और सुखदुःखोंकी प्राप्तिरूप संसार निवृत्त नहीं हो पाता अतः शोक और मोह यह दोनों संसारके बीजरूप हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कायादीनामित्यादि-शब्दाद् अवशिष्टानीन्द्रियाण्यादीयन्ते। फलाभिसन्धिस् तद् विषये ऽभिलाषः  
+  
+कर्तृत्व-भोक्तृत्वाभिमानो ऽहंकारः। प्राग्-उक्त-प्रकारेण वागादि-व्यापारे सति किं सिध्यति तत्राह **तत्रेति।** शुभ-कर्मानुष्ठानेन धर्मोपचयादिष्टं देवादि-जन्म ततः सुख-प्राप्तिः अशुभ-कर्मानुष्ठानेनाधर्मोपचयाद् अनिष्टं तिर्यगादि-जन्म ततो दुःख-प्राप्तिः व्यामिश्र-कर्मानुष्ठानाद् उभाभ्यां धर्माधर्माभ्यां मनुष्य-जन्म ततः सुख-दुःखे भवतः एवम् आत्मकः संसारः संततो वर्तत इत्य् अर्थः। अर्जुनस्यान्येषां च शोक-मोहयोः संसार-बीजत्वमुपपादितमुपसंहरति **इत्यत इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अङ्गु इव्वाऱु इरुक्कुम् पॊऴुदु तर्मादर्मङ्गळुडैय (पुण्यबावङ्गळुडैय) आदिक्यत्तिऩाल् इष्टानिष्ट जऩ्म, सुग तुक्कम् इवैगळ् निच्चयमाग अडैविप् पदाऩ संसा रमाऩदु विडामल् तॊडर्गिऱदु। आगैयाल्, सोगमोगमाऩदु संसारत्तिऱ्कु पीजम् (कारणम्) आगिऱदु।
 
 </details>
 
@@ -138,13 +209,25 @@ What then; The well-ascertained conclusion of the whole of the Gita is that Libe
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Objection: How; Opponent: The duties of the Ksatriyas, charaterized by war, do not lead to sin when undertaken as one's duty, even though they are extremely cruel since they involve violence against elders, brothers, sons and others.
+And their cessation comes from nothing other than the knowledge of the Self which is preceded by the renunciation of all duties. Hence, wishing to impart that (knowledge of the Self) for favouring the whole world, Lord Vasudeva, making Arjuna the medium, said, 'You grieve for those who are not to be grieved for,' etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अतः उसका ( आत्मज्ञानका ) उपदेश करने की इच्छावाले भगवान् वासुदेव सब लोगोंपर अनुग्रह करने के लिये अर्जुनको निमित्त बनाकर कहने लगे अशोच्यान् इत्यादि।
+इन दोनोंकी निवृत्ति सर्वकर्मसंन्यासपूर्वक आत्मज्ञानके अतिरिक्त अन्य उपायसे नहीं हो सकती। अतः उसका ( आत्मज्ञानका ) उपदेश करने की इच्छावाले भगवान् वासुदेव सब लोगोंपर अनुग्रह करने के लिये अर्जुनको निमित्त बनाकर कहने लगे अशोच्यान् इत्यादि।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तद् एवं प्रथमाध्यायस्य द्वितीयाध्यायैक-देश-सहितस्यात्माज्ञानोत्थ-निवर्तनीय-शोक-मोहाख्य-संसार-बीज-प्रदर्शन-परत्वं दर्शयित्वा वक्ष्यमाण-संदर्भस्य सहेतुक-संसार-निवर्तक-सम्यग्नोपदेशे तात्पर्यं दर्शयति  **तयोश् चेति।** तद् यथोक्तं ज्ञानम्उपदिदिक्षुरुपदेष्टुमिच्छन् भगवान् आहेति संबन्धः। सर्व-लोकानुग्रहार्थं यथोक्तं ज्ञानं भगवानुपदि-दिक्षतीत्य-युक्तम् अर्जुनं प्रत्येवोपदेशादित्याशङ्क्याह **अर्जुनम् इति।** नहि तस्याम् अवस्थायाम् अर्जुनस्य भगवता यथोक्त-ज्ञानम् उपदेष्टुमिष्टं किंतु स्व-धर्मानुष्ठानाद् बुद्धि-शुद्ध्य्-उत्तर-कालमित्य् अभिप्रेत्योक्तं-निमित्तीकृत्येति।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अवैगळुक्कु (सोगमोगङ्गळुक्कु) सर्वगर्म सन्यास पूर्वमाऩ आत्मक्ञाऩत्तिऩाल् निविर्त्ति एऱ्पडुमेयऩ्ऱि मऱ्ऱ वैगळाल् अल्ल ऎऩ्ऱु उबदेसिक्कुम् इच्चै उडैयवरागि ऎल्ला लोगङ्गळैयुम् अऩुक्रहम् सॆय्युम् पॊरुट्टु अर्जुऩऩै व्याजमागक् कॊण्डु पगवाऩ् वासुदेवराऩवर् कूऱिऩार्। ‘अशोच्यान्’ असोच्याऩ् - ऎऩ्बदु मुदलियवैगळाल्
 
 </details>
 
@@ -157,13 +240,19 @@ Objection: How; Opponent: The duties of the Ksatriyas, charaterized by war, do n
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And from the Lord's declaration that when they are not performed, 'then, forsaking your own duty and fame, you will incur sin' (33), it stands out as (His) clearly stated foregone conclusion that one's own duties prescribed in such texts as, '(One shall perform Agnihotra) as long as one lives' etc., and actions which involve crutely to animals etc. are not sinful.
+As to that some (opponents) \[According to A.G. the opponent is the Vrttikara who, in the opinion of A. Mahadeva Sastri, is none other than Bodhayana referred to in Sankaracarya's commentary on B.S. 1.1.11-19.-Tr.\] say: Certainly, Liberation cannot be attained merely from continuance in the knowledge of the Self which is preceded by renunciation of all duties and is independent of any other factor.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-इसपर कितने ही टीकाकार कहते हैं कि केवल सर्वकर्मसंन्यासपूर्वक आत्मज्ञाननिष्ठामात्रसे ही कैवल्यकी ( मोक्षकी ) प्राप्ति नहीं हो सकती किंतु अग्निहोत्रादि श्रौतस्मार्तकर्मोंसहित ज्ञानसे मोक्षकी प्राप्ति होती है यही सारी गीताका निश्चित अभिप्राय है।
+सर्व-कर्म-संन्यास-पूर्वकाद् आत्म-ज्ञानाद् एव केवलात् कैवल्य-प्राप्तिर् इति गीता-शास्त्रार्थः स्वाभिप्रेतो व्याख्यातः। संप्रति वृत्ति-कृतामभिप्रेतं निरसितुमनुवदति **तत्रेति।** निर्धारितः शास्त्रार्थः सति सप्तम्या परामृश्यते। तेषामुक्तिम् एव विवृण्वन्नादौ सैद्धान्तिकमभ्युपगमं प्रत्यादिशति **सर्व-कर्मेति।** वैदिकेन कर्मणा समुच्चयं व्युदसितुं मात्र-पदम्। स्मार्तेन कर्मणा समुच्चयं निरसितुम् अवधारणम्। अभ्यास-संबन्धं धुनीते **केवलाद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अङ्गु सर्वगर्म सन्यास पूर्वगमाग आत्मञाऩ निष्टैयिऩाल् मात्तिरम् मुक्ति अडैयवे मुडियादु, वेऱु ऎव्वाऱु ऎऩिल् अक्ऩिहोत्रादि च्रौत्त स्मार्त्त कर्मङ्गळुडऩ् कूडिय ञाऩत्तिऩाल् ताऩ् मुक्ति ऎऩ्बदु कीदैगळिऩ् मुऴुवदिलुम् तीर्माऩिक् कप्पट्ट अर्त्तम् ऎऩ्ऱु सिलर् इव्वाऱु कूऱुगिऩ्ऱऩर्।
 
 </details>
 
@@ -176,7 +265,19 @@ And from the Lord's declaration that when they are not performed, 'then, forsaki
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Vedantin: That is wrong because of the assertion of the distinction between firm adherence (nistha) to Knowledge and to action, which are based on two (different) convictions (buddhi). The nature of the Self, the supreme Reality, determined by the Lord in the text beginning with 'Those who are not to be grieved for' (11) and running to the end of the verse, 'Even considering your own duty' (31), is called Sankhya.
+What then; The well-ascertained conclusion of the whole of the Gita is that Liberation is attained through Knowledge associated with rites and duties like Agnihotra etc. prescribed in the Vedas and the Smrtis.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+इसपर कितने ही टीकाकार कहते हैं कि केवल सर्वकर्मसंन्यासपूर्वक आत्मज्ञाननिष्ठामात्रसे ही कैवल्यकी ( मोक्षकी ) प्राप्ति नहीं हो सकती किंतु अग्निहोत्रादि श्रौतस्मार्तकर्मोंसहित ज्ञानसे मोक्षकी प्राप्ति होती है यही सारी गीताका निश्चित अभिप्राय है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+नैवेत्येवकारः संबध्यते। केन तर्हि प्रकारेण ज्ञानं कैवल्य-प्राप्ति-कारणम् इत्याशङ्क्याह **किं तर्हीति।** किं तत्र प्रमापकमित्याशङ्क्येदमेव शास्त्रम् इत्याह **इति सर्वास्व् इति।** यथा प्रयाजानुयाजाद्य्-उपकृतम् एव दर्श-पौर्णमासादि स्वर्ग-साधनं तथा श्रौतस्मार्त-कर्मोपकृतम् एव ब्रह्म-ज्ञानं कैवल्यं साधयति।
 
 </details>
 
@@ -190,13 +291,25 @@ Vedantin: That is wrong because of the assertion of the distinction between firm
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Sankhya-buddhi \[Sankhya is that correct (samyak) knowledge of the Vedas which reveals (khyayate) the reality of the Self, the supreme Goal. The Reality under discussion, which is related to this sankhya by way of having been revealed by it, is Sankhya.\] (Conviction about the Reality) is the conviction with regard to That (supreme Reality) arising from the ascertainment of the meaning of the context \[Ascertainment…of the context, i.e., of the meaning of the verses starting from, 'Never is this One born, and never does It die,' etc. (20).\] that the Self is not an agent because of the absence in It of the six kinds of changes, viz birth etc. \[Birth, continuance, growth, transformation, decay and death.\] Sankhyas are those men of Knowledge to whom that (conviction) becomes natural.
+And as an indication of this point of view they ote (the verses): 'On the other hand, if you will not fight this righteous (battle)' (33); 'Your right is for action (rites and duties) alone' (47); 'Therefore you undertake action (rites and duties) itself' (4.15), etc. Even this objection should not be raised that Vedic rites and duties lead to sin since they involve injury etc.'.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 इस अर्थमें वे प्रमाण भी बतलाते हैं जैसे अथ चेत्त्वमिमं धम्यं सङ्ग्रामं न करिष्यसि कर्मण्येवाधिकारस्ते कुरु कर्मैव तस्मात्त्वम् इत्यादि।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विमतं सेतिकर्तव्यताकम् एव स्व-फल-साधकं करणत्वाद् दर्शपौर्णमासादिवत्। तद् एवं ज्ञान-कर्म-समुच्चयपरं शास्त्रम् इत्यर्थः। इति पदमाहुर् इत्य्-अनेन पूर्वेण संबध्यते। पौर्वापर्य-पर्यालोचनायां शास्त्रस्य समुच्चय-परत्वं न निर्धारितम् इत्य् आशङ्क्याह **ज्ञापकं चेति।** न केवलं ज्ञानं मुक्ति-हेतुर् अपि तु समुच्चितमित्य् अस्यार्थस्य स्वधर्माननुष्ठाने पाप-प्राप्ति-वचन-सामर्थ्य-लक्षणं लिङ्गं गमकमित्यर्थः। शास्त्रस्य समुच्चय-परत्वे लिङ्गवद् वाक्यम् अपि प्रमाणमित्याह **कर्मण्य् एवेति।** तत्रैव वाक्यान्तरमुदाहरति  **कुरु** **कर्मेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द अर्त्तत्तिऱ्कु अवर्गळ् अथ चेत्त्वमिमं धर्म्यं सङग्रामं न करिष्यसि (अद सेत्वमिमम् तर्म्यम् सङ्ग्रामम् नगरिष्यसि - इऩि इन्द न्यायमाऩ युत्तत्तै सॆय्याविडिल्) कर्मण्येवाधिकारस्ते (कर्मण्येवादिगारस्ते - उऩक्कु कर्मत्तिल् ताऩ् अदिगारम्।) कुरु कर्मैव तस्मात्त्वम् (कुरु कर्मैव तस्मात्वम् - आगैयाल् नी कर्मत्तैये सॆय्यवेण्डुम्) ऎऩ्बऩ मुदलिय प्रमाणङ्गळै प्रमाणमागक् कूऱुगिऩ्ऱऩर्।
 
 </details>
 
@@ -212,13 +325,25 @@ Sankhya-buddhi \[Sankhya is that correct (samyak) knowledge of the Vedas which r
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Prior to the rise of this Conviction (Sankhya-buddhi), the ascertained \[Ast. and A.G. omit this word 'ascertainment, nirupana'-Tr.\] of the performance of the disciplines leading to Liberation which is based on a discrimination between virtue and vice, \[And adoration of God\]. and which presupposes the Self's difference from the body etc. and Its agentship and enjoyership is called Yoga.
+Objection: How; Opponent: The duties of the Ksatriyas, charaterized by war, do not lead to sin when undertaken as one's duty, even though they are extremely cruel since they involve violence against elders, brothers, sons and others.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-( वे यह भी कहते हैं कि ) हिंसा आदिसे युक्त होनेके कारण वैदिक कर्म अधर्मका कारण है ऐसी शंका भी नहीं करनी चाहिये क्योंकि गुरु भ्राता और पुत्रादिकी हिंसा ही जिसका स्वरूप है ऐसा अत्यन्त क्रूर युद्धरूप क्षात्रकर्म भी स्वधर्म माना जानेके कारण अधर्मका हेतु नहीं है ऐसा कहनेवाले तथा उसके न करनेमें ततः स्वधर्म कीर्तिं च हित्वा पापमवाप्स्यसि इस प्रकार दोष बतलानेवाले भगवान्का यह कथन तो पहले ही सुनिश्चित हो जाता है कि जीवनपर्यन्त कर्म करें इत्यादि श्रुतिवाक्योंद्वारा वर्णित पशु आदिकी हिंसारूप कर्मोंको करना अधर्म नहीं है। परंतु वह ( उन लोगोंका कहना ) ठीक नहीं है क्योंकि भिन्नभिन्न दो बुद्धियोंके आश्रित रहनेवाली ज्ञाननिष्ठा और कर्मनिष्ठाका अलगअलग वर्णन है।
+( वे यह भी कहते हैं कि ) हिंसा आदिसे युक्त होनेके कारण वैदिक कर्म अधर्मका कारण है ऐसी शंका भी नहीं करनी चाहिये क्योंकि गुरु भ्राता और पुत्रादिकी हिंसा ही जिसका स्वरूप है ऐसा अत्यन्त क्रूर युद्धरूप क्षात्रकर्म भी स्वधर्म माना जानेके कारण अधर्मका हेतु नहीं है ऐसा कहनेवाले तथा उसके न करनेमें ततः स्वधर्म कीर्तिं च हित्वा पापमवाप्स्यसि इस प्रकार दोष बतलानेवाले भगवान्का यह कथन तो पहले ही सुनिश्चित हो जाता है कि जीवनपर्यन्त कर्म करें इत्यादि श्रुतिवाक्योंद्वारा वर्णित पशु आदिकी हिंसारूप कर्मोंको करना अधर्म नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु न हिंस्यात् सर्वा भूतानि इत्य्-आदिना प्रतिषिद्धत्वेन हिंसादेर् अनर्थ-हेतुत्वावगमात् तद् उपेतं वैदिकं कर्माधर्मायेति नानुष्ठातुं शक्यते तथाच तस्य मोक्षे ज्ञानेन समुच्चयो न सिध्यतीति साङ्ख्य-मतम् आशङ्क्य परिहरति **हिंसादीति।** आदि-शब्दाद् उच्छिष्ट-भक्षणं गृह्यते। यथोक्त-शङ्का न कर्तव्येत्यत्राकाङ्क्षापूर्वकं हेतुम् आह **कथम् इत्य्-आदिना।** स्व-शब्देन क्षत्रियो विवक्ष्यते। युद्धाकरणे क्षत्रियस्य प्रत्यवाय-श्रवणात् तस्य तं प्रति नित्यत्वेनावश्य-कर्तव्यत्व-प्रतीतेर् गुर्वादि-हिंसा-युक्तम् अतिक्रूरम् अपि कर्म नाधर्मायेति हेत्वन्तरम् आह **तद् अकरणे चेति।** आचार्यादि-हिंसा-युक्तम् अतिक्रूरम् अपि युद्धं नाधर्मायेति ब्रुवता भगवता श्रौतानां हिंसादि-युक्तानाम् अपि कर्मणां दूरतो नाधर्मत्वम् इति स्पष्टम् उपदिष्टं भवति सामान्य-शास्त्रस्य व्यर्थ-हिंसा-निषेधार्थत्वात् क्रतु-विषये चोदित-हिंसायास् तदविषयत्वात् कुतो वैदिक-कर्मानुष्ठानानुपपत्तिर् इत्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+हिंसादिगळुडऩ् कूडि इरुप्पदिऩाल् वैदिग कर्ममाऩदु अदर्मत्तिऩ् पॊरुट्टु ऎऩ्ऱु सन्देहम् सॆय्दल् कूडादु, एऩॆऩिल् क्षत्तिरिय तर्ममाऩ कुरु सगोदार पुत्तिरऩ् मुदलऩावर् कळिऩ् हिंसैयुडऩ् कूडिय युत्त लक्षणमाऩदु मिग कुरूरमाय् इरुन्दालुम् स्वदर्ममाग इरुप्पदाल् अदु अदर्मम् अल्ल, मेलुम् अदै सॆय्याविडिल् ‘ततः स्वधर्मं कीर्तिं च हित्वा पापमवाप्स्यसि’ (तदस्वदर्मम् कीर्दिम् स हित्वा पाबमवाप्स्यसि स्वदर्मत्तैयुम् कीर्त्तियैयुम् इऴन्दु पाबत्तै अडैवाय्) ऎऩ्ऱु कूऱियदु, (ऎव्वळवु कालम् जीवित्तिरुक्किऩ्ऱायो अदुवरै कर्मम् सॆय्य वेण्डुम् ऎऩ्बऩ पोऩ्ऱ स्रुदिगळाल् पसुवादि हिंसा लक्षणङ्गळोडु कूडिय वैदिग कर्मङ्गळुक्कु अदर्मत्वम् किडैयादु ऎऩ्ऱु निच्चयमागक् कूऱप्पट्टदागुम्
 
 </details>
 
@@ -233,13 +358,27 @@ Prior to the rise of this Conviction (Sankhya-buddhi), the ascertained \[Ast. an
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The conviction with regard to that (Yoga) is Yoga-buddhi.
+And from the Lord's declaration that when they are not performed, 'then, forsaking your own duty and fame, you will incur sin' (33), it stands out as (His) clearly stated foregone conclusion that one's own duties prescribed in such texts as, '(One shall perform Agnihotra) as long as one lives' etc., and actions which involve crutely to animals etc. are not sinful. Vedantin: That is wrong because of the assertion of the distinction between firm adherence (nistha) to Knowledge and to action, which are based on two (different) convictions (buddhi).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-अशोच्यान् इस श्लोकसे लेकर स्वधर्ममपि चावेक्ष्य इस श्लोकके पहलेके प्रकरणसे भगवान्ने जिस परमार्थआत्मतत्त्वका निरूपण किया है वह साङ्ख्य है तद्विषयक जो बुद्धि है अर्थात् आत्मामें जन्मादि छहों विकारोंका अभाव होनेके कारण आत्मा अकर्ता है इस प्रकारका जो निश्चय उक्त प्रकरणके अर्थका विवेचन करनेसे उत्पन्न होता है वह साङ्ख्यबुद्धि है वह जिन ज्ञानियोंके लिये उचित होती है ( जो उसके अधिकारी हैं ) वे साङ्ख्ययोगी हैं। इस ( उपर्युक्त ) बुद्धिके उत्पन्न होनेसे पहलेपहले आत्माका देहादिसे पृथक्पन कर्तापन और भोक्तापन माननेकी अपेक्षा रखनेवाला जो धर्मअधर्मके विवेकसे युक्त मार्ग है मोक्षसाधनोंका अनुष्ठान करनेके लिये चेष्टा करना ही जिसका स्वरूप है उसका नाम योग है और तद्विषयक जो बुद्धि है वह योगबुद्धि है वह जिन कर्मियोंके लिये उचित होती है ( जो उसके अधिकारी हैं ) वे योगी हैं।
+परंतु वह ( उन लोगोंका कहना ) ठीक नहीं है क्योंकि भिन्नभिन्न दो बुद्धियोंके आश्रित रहनेवाली ज्ञाननिष्ठा और कर्मनिष्ठाका अलगअलग वर्णन है। अशोच्यान् इस श्लोकसे लेकर स्वधर्ममपि चावेक्ष्य इस श्लोकके पहलेके प्रकरणसे भगवान्ने जिस परमार्थआत्मतत्त्वका निरूपण किया है वह साङ्ख्य है तद्विषयक जो बुद्धि है अर्थात् आत्मामें जन्मादि छहों विकारोंका अभाव होनेके कारण आत्मा अकर्ता है इस प्रकारका जो निश्चय उक्त प्रकरणके अर्थका विवेचन करनेसे उत्पन्न होता है वह साङ्ख्यबुद्धि है वह जिन ज्ञानियोंके लिये उचित होती है ( जो उसके अधिकारी हैं ) वे साङ्ख्ययोगी हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञान-कर्म-समुच्चयात् कैवल्य-सिद्धिरित्युपसंहर्तुम् इति-शब्दः। यत्तावद् ब्रह्म-ज्ञानं सेतिकर्तव्यताकं स्व-फल-साधकं कारणत्वाद् इत्य् अनुमानं तद् दूषयति **तद् असद् इति।** नहि शुक्तिकादि-ज्ञानम् अज्ञान-निवृत्तौ स्व-फले सहकारि किंचिद् अपेक्षते तथाच व्यभिचाराद् असाधकं करणत्वमित्य् अर्थः। यत् तु गीताशास्त्रे समुच्चयस्यैव प्रतिपाद्यतेति प्रतिज्ञानं तद् अपि विभाग-वचनविरुद्धमित्याह **ज्ञानेति।** साङ्ख्य-बुद्धिर् योग-बुद्धिश् चेति बुद्धि-द्वयं तत्र साङ्ख्य-बुद्ध्याश्रयां ज्ञान-निष्ठां व्याख्यातुं साङ्ख्य-शब्दार्थम् आह **अशोच्यानित्यादिनेति।**अशोच्यानित्यादि स्व-धर्मम् अपि चावेक्ष्य इत्य् एतद् अन्तं वाक्यं यावद् भविष्यति तावता ग्रन्थेन यत् परमार्थ-भूतम् आत्म-तत्त्वं भगवता निरूपितं तद् यथा सम्यक् ख्यायते प्रकाश्यते सा वैदिकी सम्यग्-बुद्धिः संख्या तया प्रकाश्यत्वेन संबन्धि प्रकृतं तत्त्वं साङ्ख्यमित्य् अर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदु उण्मैयल्ल, इरुविद पुत्तिगळै आच्रयित्तुळ्ळ ञाऩ, कर्मनिष्टैगळै पिरित्तुगूऱिय पगवत् वाक्कियङ्गळिऩाल्।
+
+अशोच्यान् (असोच्याऩ्) ऎऩ्ऱ सुलोगम् मुदल् स्वधर्ममपि चावेक्ष्य (स्वदर्मबि सावेष्य) स्लोगम् मुडिय पगवाऩाल् ऎन्द परमार्त्त आत्मदत्तुवम् निरूबणम् सॆय्यप्पट्टदो अदु साङ्गि यम्। अन्द साङ्गिय विषयमाऩ पुत्ति (जऩ्मादि षट्पाव विगारम् अऱ्ऱदिऩाल् आत्मा अगर्त्ता ऎऩ्ऱु पिरगरणार्त्त निरूबणत्तिऩाल् ऎन्द पुत्ति) उण्डागिऱदो अदु साङ्गिय पुत्ति। अन्द पुत्तियाऩदु ऎन्द ञाऩिगळुक्कु उरित्तायुळ्ळदो अवर्गळ् साङ्गियर्गळ्।
 
 </details>
 
@@ -252,7 +391,17 @@ The conviction with regard to that (Yoga) is Yoga-buddhi.
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The performers of rites and duties, for whom this (conviction) is appropriate, are called yogis.
+The nature of the Self, the supreme Reality, determined by the Lord in the text beginning with 'Those who are not to be grieved for' (11) and running to the end of the verse, 'Even considering your own duty' (31), is called Sankhya. Sankhya-buddhi \[Sankhya is that correct (samyak) knowledge of the Vedas which reveals (khyayate) the reality of the Self, the supreme Goal. The Reality under discussion, which is related to this sankhya by way of having been revealed by it, is Sankhya.\] (Conviction about the Reality) is the conviction with regard to That (supreme Reality) arising from the ascertainment of the meaning of the context \[Ascertainment…of the context, i.e., of the meaning of the verses starting from, 'Never is this One born, and never does It die,' etc. (20).\] that the Self is not an agent because of the absence in It of the six kinds of changes, viz birth etc. \[Birth, continuance, growth, transformation, decay and death.\] Sankhyas are those men of Knowledge to whom that (conviction) becomes natural.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+साङ्ख्य-शब्दार्थम् उक्त्वा तत् प्रकाशिकां बुद्धिं तद्वतश् च साङ्ख्यान् व्याकरोति **तद् विषयेति।** तद् विषया बुद्धिः  
+  
+साङ्ख्य-बुद्धिर् इति संबन्धः। तामेव प्रकटयति **आत्मन इति।**न जायते म्रियते वा  
+  
+इत्यादि-प्रकरणार्थ-निरूपण-द्वारेणात्मनः षड्भाव-विक्रिया-संभवात् कूटस्थोऽसाविति या बुद्धिर् उत्पद्यते सा साङ्ख्य-बुद्धिः तत्पराः संन्यासिनः साङ्ख्या इत्य्-अर्थः।
 
 </details>
 
@@ -272,13 +421,29 @@ The performers of rites and duties, for whom this (conviction) is appropriate, a
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Accordingly, the two distinct Convictions have been pointed out by the Lord in the verse, 'This wisdom (buddhi) has been imparted to you from the standpoint of Self-realization (Sankhya). But listen to this (wisdom) from the standpoint of (Karma-) yoga' (39). And of these two, the Lord will separately speak, with reference to the Sankhyas, of the firm adherence to the Yoga of Knowledge. \[Here Yoga and Knowledge are identical. Yoga is that through which one gets connected, identified. with Brahman.\] which is based on Sankya-buddhi, in, 'Two kinds of adherences were spoken of by Me in the form of the Vedas, in the days of yore.' \[This portion is ascending to G1.Pr. and A.A.; Ast. omits this and otes exactly the first line of 3.3. By saying, 'in the form of the Vedas', the Lord indicates that the Vedas, which are really the knowledge inherent in God and issue out of Him, are identical with Himself.-Tr.\] similarly, in, 'through the Yoga of Action for the yogis' (3.3), He will separately speak of the firm adherence to the Yoga \[Here also Karma and Yoga are identical, and lead to Liberation by bringing about purity of heart which is followed by steadfastness in Knowledge.\] of Karma which is based on Yoga-buddhi (Conviction about Yoga). Thus, the two kinds of steadfastness that based on the conviction about the nature of the Self, and that based on the conviction about rites and duties have been distinctly spoken of by the Lord Himself, who saw that the coexistence of Knowledge and rites and duties is not possible in the same person, they being based on the convictions of non-agentship and agentship, unity and diversity (respectively).
+Prior to the rise of this Conviction (Sankhya-buddhi), the ascertained \[Ast. and A.G. omit this word 'ascertainment, nirupana'-Tr.\] of the performance of the disciplines leading to Liberation which is based on a discrimination between virtue and vice, \[And adoration of God\]. and which presupposes the Self's difference from the body etc. and Its agentship and enjoyership is called Yoga. The conviction with regard to that (Yoga) is Yoga-buddhi. The performers of rites and duties, for whom this (conviction) is appropriate, are called yogis. Accordingly, the two distinct Convictions have been pointed out by the Lord in the verse, 'This wisdom (buddhi) has been imparted to you from the standpoint of Self-realization (Sankhya). But listen to this (wisdom) from the standpoint of (Karma-) yoga' (39).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसी प्रकार भगवान्ने एषा तेऽभिहिता साङ्ख्ये बुद्धिर्योगे त्विमां श्रृणु इस श्लोकसे अलगअलग दो बुद्धियाँ दिखलायी हैं।
+इस ( उपर्युक्त ) बुद्धिके उत्पन्न होनेसे पहलेपहले आत्माका देहादिसे पृथक्पन कर्तापन और भोक्तापन माननेकी अपेक्षा रखनेवाला जो धर्मअधर्मके विवेकसे युक्त मार्ग है मोक्षसाधनोंका अनुष्ठान करनेके लिये चेष्टा करना ही जिसका स्वरूप है उसका नाम योग है और तद्विषयक जो बुद्धि है वह योगबुद्धि है वह जिन कर्मियोंके लिये उचित होती है ( जो उसके अधिकारी हैं ) वे योगी हैं। इसी प्रकार भगवान्ने एषा तेऽभिहिता साङ्ख्ये बुद्धिर्योगे त्विमां श्रृणु इस श्लोकसे अलगअलग दो बुद्धियाँ दिखलायी हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+संप्रति योग-बुद्ध्याश्रयां कर्म-निष्ठां व्याख्यातुकामो योग-शब्दार्थम् आह **एतस्या इति।** यथोक्त-बुद्ध्य्-उत्पत्तौ विरोधादेवानुष्ठानायोगात्तस्यास् तन्-निवर्तकत्वात् पूर्वम् एव तद् उत्पत्तेर् आत्मनो देहादि-व्यतिरिक्तत्वाद्य्-अपेक्षया धर्माधर्मं निष्कृष्य तेनेश्वराराधन-रूपेण कर्मणा पुरुषो मोक्षाय युज्यते योग्यः संपद्यते तेन मोक्ष-सिद्धये परं-परया साधनी-भूत-प्राग्-उक्त-धर्मानुष्ठानात् मको योग इत्य् अर्थः। अथ योगबुद्धिं विभजन्-योगिनो  
+  
+विभजते **तद् विषयेति।** उक्ते बुद्धि-द्वये भगवतोऽभिमतिं दर्शयति **तथा चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इन्द (साङ्ग्किय) पुत्ति उण्डावदऱ्कु मुऩ् आत्माविऱ्कु तेहत्तैक्काट्टिलुम् वेऱाऩ तऩ्मै, कर्त्तिरुत्व, पोक्त्ति रुत्व मुदलियवैगळै अबेक्षित्तु तर्मादर्म विवेगत्तुडऩ् कूडि मोक्ष सादऩ अऩुष्टाऩ निरूबणमाऩदु योगमागुम्। अदै अऱियुम् पुत्ति योगबुत्तियागुम्। अन्द योगबुत्तियाऩदु ऎन्द कर्मनिष्ट्टर्गळुक्कु उरित्तागिऱदो अवर्गळ् योगिगळ्।
+
+इव्वाऱु पगवाऩाल् इरुविद पुत्तियाऩादु पिरित्तुक्काण्बिक् कप्पट्टदु। ‘एषा तेऽभिहिता सांख्ये बुद्धिर्योगे त्विमां शृणु’ (एषा तेअबि हिदा साङ्ग्ये पुत्तिर्योगे त्विमाम् च्रुणु साङ्गिय विषयत् तिले उऩक्कु इन्द पुत्तियाऩदु सॊल्लप्पट्टदु। इऩि नी योग विषयत्तिल् इन्द पुत्तियैक् केळ्।)
 
 </details>
 
@@ -291,13 +456,25 @@ Accordingly, the two distinct Convictions have been pointed out by the Lord in t
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As is this teaching about the distinction (of the two adherences), just so has it been revealed in the Satapatha Brahmana: 'Desiring this world (the Self) alone monks and Brahmanas renounce their homes' (cf. Br. 4.4.22). After thus enjoining renunciation of all rites and duties, it is said in continuation, 'What shall we acheive through childeren, we who have attained this Self, this world (result).' \[The earlier otation implies an injuction (vidhi) for renunciation, and the second is an arthavada, or an emphasis on that injunction. Arthavada: A sentence which usually recommends a vidhi, or precept, by stating the good arising from its proper observance, and the evils arising from its omission; and also by adducing historical instances in its support.-V.S.A\] Again, there itself it is said that, before accepting a wife a man is in his natural state \[The state of ignorance owing to non-realization of Reality. Such a person is a Brahmacarin, who goes to a teacher for studying the Vedas\].
+And of these two, the Lord will separately speak, with reference to the Sankhyas, of the firm adherence to the Yoga of Knowledge. \[Here Yoga and Knowledge are identical. Yoga is that through which one gets connected, identified. with Brahman.\] which is based on Sankya-buddhi, in, 'Two kinds of adherences were spoken of by Me in the form of the Vedas, in the days of yore.' \[This portion is ascending to G1.Pr. and A.A.; Ast. omits this and otes exactly the first line of 3.3. By saying, 'in the form of the Vedas', the Lord indicates that the Vedas, which are really the knowledge inherent in God and issue out of Him, are identical with Himself.-Tr.\] similarly, in, 'through the Yoga of Action for the yogis' (3.3), He will separately speak of the firm adherence to the Yoga \[Here also Karma and Yoga are identical, and lead to Liberation by bringing about purity of heart which is followed by steadfastness in Knowledge.\] of Karma which is based on Yoga-buddhi (Conviction about Yoga).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-उन दोनों बुद्धियोंमेंसे साङ्ख्यबुद्धिके आश्रित रहनेवाली साङ्ख्ययोगियोंकी ज्ञानयोगसे ( होनेवाली ) निष्ठाको पुरा वेदात्मना मया प्रोक्ता इत्यादि वचनोंसे अलग कहेंगे। तथा योगबुद्धिके आश्रित रहनेवाली कर्मयोगसे ( होनेवाली ) निष्ठाको कर्मयोगेन योगिनाम् इत्यादि वचनोंसे अलग कहेंगे। कर्तापनअकर्तापन और एकताअनेकताजैसी भिन्नभिन्न बुद्धिके आश्रित रहनेवाले जो ज्ञान और कर्म हैं उन दोनोंका एक पुरुषमें होना असम्भव माननेवाले भगवान्ने ही स्वयं उपर्युक्त प्रकारसे साङ्ख्यबुद्धि और योगबुद्धिका आश्रय लेकर अलगअलग दो निष्टाएँ कही हैं। जिस प्रकार ( गीताशास्त्रमें ) इन दोनों निष्ठाओंका अलगअलग वर्णन है वैसे ही शतपथ ब्राह्मणमें भी दिखलाया गया है। ( वहाँ ) इस आत्मलोकको ही चाहनेवाले वैराग्यशील ब्राह्मण संन्यास लेते हैं इस प्रकार सर्वकर्मसंन्यासका विधान करके उसी वाक्यके शेष वाक्यसे कहा है कि जिन हमलोगोंका यह आत्मा ही लोक है ( वे हम ) सन्ततिसे क्या ( सिद्ध ) करेंगे।
+उन दोनों बुद्धियोंमेंसे साङ्ख्यबुद्धिके आश्रित रहनेवाली साङ्ख्ययोगियोंकी ज्ञानयोगसे ( होनेवाली ) निष्ठाको पुरा वेदात्मना मया प्रोक्ता इत्यादि वचनोंसे अलग कहेंगे।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+साङ्ख्य-बुद्ध्याश्रया ज्ञान-निष्ठेत्येतद् अपि भगवतोऽभिमतमित्याह **तयोश् चेति।** ज्ञानम् एव योगो ज्ञान-योगस् तेन हि ब्रह्मणा युज्यते तादात्म्यम् आपद्यते तेन संन्यासिनां निष्ठा निश्चयेन स्थितिस्तात्पर्येण परिसमाप्तिस्तां कर्मनिष्ठातो व्यतिरिक्तां निष्ठयोर् मध्ये निष्कृष्य भगवान् वक्ष्यतीति योजना। लोके ऽस्मिन्द्विविधा निष्ठा पुरा प्रोक्ता मयानघ। ज्ञान-योगेन साङ्ख्यानाम् इत्य् एतद् वाक्यम् उक्तार्थ-विषयमर्थतो ऽनुवदति **पुरेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्विरु पुत्तिगळुळ् साङ्ग्य पुत्तियै आच्रयित्त साङ्गियर्गळुक्कु ञाऩ योगत्तिऩाले उण्डागुम् निष्टैयाऩदु ‘पुरा वेदात्मना मया प्रोक्ता’ (पुरावेदात्मऩा मयाप्रोक्ता वेदात्मावाऩ ऎऩ्ऩाल् मुऩ्बु कूऱप्पट्टदु) ऎऩ्बऩमुदलिय वसऩङ्गळिऩाले पिरित्तुक् कूऱप्पोगिऱार्।
 
 </details>
 
@@ -309,15 +486,21 @@ As is this teaching about the distinction (of the two adherences), just so has i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
+<details><summary>हरिकृष्णदासः</summary>
 
-And (then) after his eniries into rites and duties, \[The Brahmacarin first studies the Vedas and then enires into their meaning. Leaving his teacher's house after completing his course, he becomes a house holder.\] 'he' for the attainment of the three worlds \[This world, the world of manes and heaven.-Tr.\] 'desired' (see Br. 1.4.17) as their means a son and the two kinds of wealth consists of rites and duties that lead to the world of manes, and the divine wealth of acisition of vidya (meditation) which leads to heaven.
+तथा योगबुद्धिके आश्रित रहनेवाली कर्मयोगसे ( होनेवाली ) निष्ठाको कर्मयोगेन योगिनाम् इत्यादि वचनोंसे अलग कहेंगे।
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-वहीं यह भी कहा है कि प्राकृत आत्मा अर्थात् अज्ञानी मनुष्य धर्मजिज्ञासाके बाद और विवाहसे पहले तीनों लोकोंकी प्राप्तिके साधनरूप पुत्रकी तथा दैव और मानुष ऐसे दो प्रकारके धनकी इच्छा करने लगा।
+योग-बुद्ध्याश्रया कर्म-निष्ठेत्य्-अत्रापि भगवद्-अनुमतिमादर्शयति **तथा चेति।** कर्मैव योगः कर्मयोगस् तेन हि बुद्धि-शुद्धि-द्वारा मोक्ष-हेतु-ज्ञानाय पुमान्युज्यते तेन निष्ठां कर्मिणां ज्ञाननिष्ठातो विलक्षणां कर्मयोगेनेत्यादिना वक्ष्यति भगवान् इति योजना।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱे योग पुत्तियै आच्रयित्तवर्गळुक्कु कर्मयोगत् तिऩाल् उण्डागुम् निष्टैयै पिरित्तुक्कूऱप्पोगिऱार्। ‘कर्मयोगेन योगिनाम्’ (कर्मयोगेऩ योगिऩाम् ऎऩ्ऱ वसऩङ्गळिऩाल्)
 
 </details>
 
@@ -332,13 +515,25 @@ And (then) after his eniries into rites and duties, \[The Brahmacarin first stud
 
 <details><summary>गम्भीरानन्दः</summary>
 
-In this way it is shown that rites and duties enjoined by the Vedas etc. are meant only for one who is unenlightened and is passessed of desire.
+Thus, the two kinds of steadfastness that based on the conviction about the nature of the Self, and that based on the conviction about rites and duties have been distinctly spoken of by the Lord Himself, who saw that the coexistence of Knowledge and rites and duties is not possible in the same person, they being based on the convictions of non-agentship and agentship, unity and diversity (respectively).
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इनमें पितृलोककी प्राप्तिका साधनरूप कर्म तो मानुष धन है और देवलोककी प्राप्तिका साधनरूप विद्या देवधन है।
+कर्तापनअकर्तापन और एकताअनेकताजैसी भिन्नभिन्न बुद्धिके आश्रित रहनेवाले जो ज्ञान और कर्म हैं उन दोनोंका एक पुरुषमें होना असम्भव माननेवाले भगवान्ने ही स्वयं उपर्युक्त प्रकारसे साङ्ख्यबुद्धि और योगबुद्धिका आश्रय लेकर अलगअलग दो निष्टाएँ कही हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+निष्ठाद्वयं बुद्धि-द्वयाश्रयं भगवता विभज्योक्तमुपसंहरति **एवम् इति।** कया पुनर् अनुपपत्त्या भगवता निष्ठाद्वयं विभज्योक्तमित्याशङ्क्याह **ज्ञान-कर्मणोर् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इव्वाऱु साङ्ग्य पुत्तियैयुम्, योग पुत्तियैयुम् आच्रयित्तु इरण्डु निष्टैगळ् पगवाऩालेये वेऱु वेऱाग पिरित्तुक्कूऱप् पट्टदु। कर्त्रुत्व अगर्त्रुत्व, एगत्तुव, अनेगत्व मुदलियवैगळै आच्रयित्त पुत्तिगळै उडैय ञाऩगर्म निष्टैगळुक्कु ऒरे पुरुषऩाल् अऩुष्टिक्क मुडियाद तऩ्मैयै उणर्न्दवराल्
 
 </details>
 
@@ -352,13 +547,20 @@ In this way it is shown that rites and duties enjoined by the Vedas etc. are mea
 
 <details><summary>गम्भीरानन्दः</summary>
 
-And in the text, 'After renouncing they take to mendicancy' (see Br. 4.4.22), the injunction to renounce is only for one who desires the world that is the Self, and who is devoid of hankering (for anything else).
+As is this teaching about the distinction (of the two adherences), just so has it been revealed in the Satapatha Brahmana: 'Desiring this world (the Self) alone monks and Brahmanas renounce their homes' (cf. Br. 4.4.22). After thus enjoining renunciation of all rites and duties, it is said in continuation, 'What shall we acheive through childeren, we who have attained this Self, this world (result).' \[The earlier otation implies an injuction (vidhi) for renunciation, and the second is an arthavada, or an emphasis on that injunction. Arthavada: A sentence which usually recommends a vidhi, or precept, by stating the good arising from its proper observance, and the evils arising from its omission; and also by adducing historical instances in its support.-V.S.A\] Again, there itself it is said that, before accepting a wife a man is in his natural state \[The state of ignorance owing to non-realization of Reality. Such a person is a Brahmacarin, who goes to a teacher for studying the Vedas\].
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-इस तरह ( उपर्युक्त श्रुतिमें ) अविद्या और कामनावाले पुरुषके लिये ही श्रौतादि सम्पूर्ण कर्म बताये गये हैं। उन सब ( कर्मों ) से निवृत्त होकर संन्यास ग्रहण करते हैं इस कथनसे केवल आत्मलोकको चाहनेवाले निष्कामी पुरुषके लिये संन्यासका ही विधान किया है।
+कर्म हि कर्तृत्वाद्य्–अनेकत्व-बुद्ध्य्-आश्रयं ज्ञानं पुनर् अकर्तृत्वैकत्व-बुद्ध्य्-आश्रयं तद् उभयम् इत्थं विरुद्ध-साधन-साध्यत्वान्नैकावस्थस्यैव पुरुषस्य संभवति अतो युक्तम् एव तयोर् विभाग-वचनम् इत्यर्थः। भगवद्-उक्त-विभाग-वचनस्य मूलत्वेन श्रुति-मुदाहरति **यथेति।** तत्र ज्ञान-निष्ठाविषयं वाक्यं पठति **एतम् एवेति।** प्रकृतमात्मानं नित्य-विज्ञप्ति-स्वभावं वेदितुमिच्छन्तस् त्रि-विधे ऽपि कर्म-फले वैतृष्ण्य-भाजः सर्वाणि कर्माणि परित्यज्य ज्ञान-निष्ठा भवन्तीति पञ्च-मल-कार-स्वीकारेण संन्यासविधिं विवक्षित्वा  
+तस्यैव विधेः शेषेणार्थ-वादेन किं प्रजयेत्यादिना मोक्ष-फलं ज्ञानम् उक्तम् इत्यर्थः। ननु फल-भावात् प्रजाक्षेपो नोपपद्यते पुत्रेणैतल्-लोक-जयस्य वाक्यान्तर-सिद्धत्वाद् इत्याशङ्क्य विदुषां प्रजासाध्यमनुष्य-लोकस्यात्म-व्यतिरेकेणाभावाद् आत्मनश्चासाध्यत्वाद् आक्षेपो युक्तिमान् इति विवक्षित्वाह **येषाम् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎव्वाऱु इन्द विबाग वसऩम् उळ्ळदो अव्वाऱे साद पदीय प्राह्मणत्तिलुम् इन्द इरु निष्टैगळुम् अव्वाऱे तऩित्तऩि याग पिरित्तुक्कूऱप्पट्टुळ्ळदु ‘एतमेव प्रव्राजिनः लोकमिच्छन्तो ब्राह्मणाः प्रव्रजन्ति’ (बृ ४/४/२२) (एदमेव प्रव्राजिऩो लोगमिच्चन्दो प्राह्मणा प्रव्रजन्दि - इन्द आत्मलोगत्तै इच्चिप्पवर्गळ् वैराक्यमडैन्दु सन्नियासत्तै कैगॊळ्गिऱार्गळ्) ऎऩ्ऱु सर्वगर् मसन्नियासत्तै कूऱि मीदमुळ्ळ वाक्कियत्तिऩाल् ‘किं प्रजया करिष्यामः येषां नोऽयंमात्मायं लोकः’ (बृ ४/४/२२) (किम् प्रजया करिष्यामो येषाम् नोअयमात्मा अयम् लोग - इन्द आत्मावे उलगमाग उळ्ळ ऎङ्गळुक्कु मक्कळाल् आवदु ऎऩ्ऩ) ऎऩ्ऱु काट्टप्पट्टुळ्ळदु।
 
 </details>
 
@@ -373,13 +575,28 @@ And in the text, 'After renouncing they take to mendicancy' (see Br. 4.4.22), th
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Now, if the intention of the Lord were the combination of Knowledge with Vedic rites and duties, then this utterance (of the Lord) (3.3) about the distinction would have been illogical. Nor would Arjuna's estion, 'If it be Your opinion that wisdom (Knowledge) is superior to action (rites and duties)…,' etc. (3.1) be proper.
+And (then) after his eniries into rites and duties, \[The Brahmacarin first studies the Vedas and then enires into their meaning. Leaving his teacher's house after completing his course, he becomes a house holder.\] 'he' for the attainment of the three worlds \[This world, the world of manes and heaven.-Tr.\] 'desired' (see Br. 1.4.17) as their means a son and the two kinds of wealth consists of rites and duties that lead to the world of manes, and the divine wealth of acisition of vidya (meditation) which leads to heaven. In this way it is shown that rites and duties enjoined by the Vedas etc. are meant only for one who is unenlightened and is passessed of desire.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-यदि ( इसपर भी यह बात मानी जायगी कि ) भगवान्को श्रौतकर्म और ज्ञानका समुच्चय इष्ट है तो यह उपर्युक्त विभक्त विवेचन अयोग्य ठहरेगा।
+जिस प्रकार ( गीताशास्त्रमें ) इन दोनों निष्ठाओंका अलगअलग वर्णन है वैसे ही शतपथ ब्राह्मणमें भी दिखलाया गया है। ( वहाँ ) इस आत्मलोकको ही चाहनेवाले वैराग्यशील ब्राह्मण संन्यास लेते हैं इस प्रकार सर्वकर्मसंन्यासका विधान करके उसी वाक्यके शेष वाक्यसे कहा है कि जिन हमलोगोंका यह आत्मा ही लोक है ( वे हम ) सन्ततिसे क्या ( सिद्ध ) करेंगे। वहीं यह भी कहा है कि प्राकृत आत्मा अर्थात् अज्ञानी मनुष्य धर्मजिज्ञासाके बाद और विवाहसे पहले तीनों लोकोंकी प्राप्तिके साधनरूप पुत्रकी तथा दैव और मानुष ऐसे दो प्रकारके धनकी इच्छा करने लगा। इनमें पितृलोककी प्राप्तिका साधनरूप कर्म तो मानुष धन है और देवलोककी प्राप्तिका साधनरूप विद्या देवधन है। इस तरह ( उपर्युक्त श्रुतिमें ) अविद्या और कामनावाले पुरुषके लिये ही श्रौतादि सम्पूर्ण कर्म बताये गये हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इति ज्ञानं दर्शितम् इति शेषः। तस्मिन्नेव ब्राह्मणे कर्म-निष्ठाविषयं वाक्यं दर्शयति **तत्रैवेति।** प्राकृतत्वम् अतत्त्व-दर्शित्वेन  
+अज्ञत्वं स च ब्रह्म-चारी सन्गुरु-समीपे यथाविधि वेदम् अधीत्यार्थ-ज्ञानार्थं धर्म-जिज्ञासां कृत्वा तद् उत्तर-कालं लोक-त्रय-प्राप्ति-साधनं पुत्रादि-त्रयंसो ऽकामयत जाया मे स्यात् इत्य्-आदिना कामित-वानिति श्रुतम् इत्यर्थः। वित्तं विभजते **द्वि-प्रकारम् इति।** तद् एव प्रकार-द्वैरूप्यम् आह  **मानुषम् इति।** मानुषं वित्तं व्याचष्टे **कर्म-रूपम् इति।** तस्य फल-पर्यवसायित्वम् आह  **पितृ-लोकेति।** दैवं वित्तं विभजते **विद्यां चेति।** तस्यापि फल-निष्ठत्वम् आह **देवेति।** कर्म-निष्ठा-विषयत्वेनोदाहृत-श्रुतेस् तात्पर्यम् आह अविद्येति। अज्ञस्य कामना-विशिष्टस्यैव कर्माणि सो ऽकामयत इत्य्-आदिना दर्शिता-नीत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+प्राक्रुद आत्मा ऎऩ्ऱाल् अक्ञाऩियाऩ मऩिदऩ्। अन्द अक्ञाऩि विवाहम् सॆय्वदऱ्कु मुऩ् तर्म जिक्ञासैयिऩ् पिऩ् मूवुलगङ्गळैयुम् अडैवदऱ्कु सादऩमाऩ पुत्तिरऩैयुम् एऩ् अव्वाऱे माऩुष वित्तम्, तैववित्तम् ऎऩ्ऩुम् इरुवगै तऩत् तै युम् विरुम्बुगिऩ्ऱाऩ्। इवैगळिल् माऩुष वित्तमाऩदु कर्मरू पमाऩदु (मेलुम् पित्रुलोगत्तिऱ्कु सादऩमागिऱदु। अव् वाऱेदैववित्तमाऩदु उबासऩै (वित्या) रूबमाऩदु, अदु तेव लोग सादऩमागिऱदु ऎऩ्ऱु प्रुहदारणियत्तिल् कूऱप्पट्टुळ्ळदु।
+
+अवित्यैयुम्, काममुम् उडैयवऩुक्के च्रौद मुदलिय ऎल्ला कर्मङ्गळुम् ऎऩ्ऱु काण्बिक्कप्पट्टदु।
 
 </details>
 
@@ -393,7 +610,19 @@ Now, if the intention of the Lord were the combination of Knowledge with Vedic r
 
 <details><summary>गम्भीरानन्दः</summary>
 
-If the Lord had not spoken earlier of the impossibility of the pursuit of Knowledge and rites and duties by the same person (at the same time), then how could Arjuna falsely impute to the Lord by saying, 'If it be your opinion that wisdom is superior to action৷৷৷৷' (of having spoken) what was not heard by him, viz the higher status of Knolwedge over rites and duties; Morevoer, if it be that the combination of Knowledge with rites and duties was spoken of for all, then it stands enjoined, ipso facto, on Arjuna as well.
+And in the text, 'After renouncing they take to mendicancy' (see Br. 4.4.22), the injunction to renounce is only for one who desires the world that is the Self, and who is devoid of hankering (for anything else).
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञान-निष्ठाविषयत्वेन दर्शित-श्रुतेर् अपि तात्पर्यं दर्शयति **तेभ्य इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎल्लावऱ्ऱिलिरुन्दुम् (ऎल्ला कर्मङ्गळिलिरुन्दुम्) निवर्त्ति अडैन्दु सन्नियासत्तैक् कैगॊळ्गिऱार्गळ् ऎऩ्ऱु कूऱुवदिऩाल् कामऩैयऱ्ऱगेवलम् आत्मलोगत्तै इच्चिप्पवर्गळुक्के (सन्नियासम्) विदिक्कप्पट्टुळ्ळदु।
 
 </details>
 
@@ -407,13 +636,27 @@ If the Lord had not spoken earlier of the impossibility of the pursuit of Knowle
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Therefore, if instruction had been given for practising both, then how could the estion about 'either of the two' arise as in, 'Tell me for certain one of these (action and renunciation) by which I may attain the highest Good' (3.2); Indeed, when a physician tells a patient who has come for a cure of his biliousness that he should take things which are sweet and soothing, there can arise no such reest as, 'Tell me which one of these two is to be taken as a means to cure biliousness'!
+Now, if the intention of the Lord were the combination of Knowledge with Vedic rites and duties, then this utterance (of the Lord) (3.3) about the distinction would have been illogical.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा ( ऐसा मान लेनेसे ) ज्यायसी चेत्कर्मणस्ते इत्यादि जो अर्जुन का प्रश्न है वह भी नहीं बन सकता।
+उन सब ( कर्मों ) से निवृत्त होकर संन्यास ग्रहण करते हैं इस कथनसे केवल आत्मलोकको चाहनेवाले निष्कामी पुरुषके लिये संन्यासका ही विधान किया है। यदि ( इसपर भी यह बात मानी जायगी कि ) भगवान्को श्रौतकर्म और ज्ञानका समुच्चय इष्ट है तो यह उपर्युक्त विभक्त विवेचन अयोग्य ठहरेगा। तथा ( ऐसा मान लेनेसे ) ज्यायसी चेत्कर्मणस्ते इत्यादि जो अर्जुन का प्रश्न है वह भी नहीं बन सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+कर्मसु विरक्तस्यैव संन्यास-पूर्विका ज्ञान-निष्ठा प्राग् उदाहृत-श्रुत्या दर्शितेत्यर्थः। अवस्थाभेदेन ज्ञान-कर्मणोर्भिन्नाधिकारत्वस्य श्रुतत्वात् तन्-मूलेन भगवतो विभाग-वचनेन शास्त्रस्य समुच्चय-परत्वं प्रतिज्ञातम् अपबाधितम् इति साधितम् किञ्च समुच्चयो ज्ञानस्य श्रौतेन स्मार्तेन वा कर्मणा विवक्ष्यते यदि प्रथमस्तत्राह **तद् एतद् इति।** समुच्चये ऽभिप्रेते प्रश्नानुपपत्तिं दोषान्तरम् आह **न चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+च्रौद कर्मञाऩ समुच्चयमे पगवाऩुडैय अबिप्पिराय माग इरुन्दाल् मेऱ्कूऱिय इन्द विबाग (ञाऩगर्मत्तै पिरित्तुक् कूऱ) पगवत् वसऩम् पॊरुत्तमिल्लाददाग आगुम्।
+
+मेलुम् अर्च्चुऩऩुडैय विऩावाऩदु पॊरुत्तमिल्लाददा कुम् ‘ज्यायसी चेत्कर्मणस्ते’ (ज्यायसी सेत् कर्मणस् से ञाऩमाऩदु कर् मत्तैक्काट्टिलुम् मेलाऩदाल्) ऎऩ्बदु अर्च्चुऩऩदु विऩा
 
 </details>
 
@@ -428,13 +671,25 @@ Therefore, if instruction had been given for practising both, then how could the
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Again, if it be imagined that Arjuna put the estion because of his noncomprehension of the distinct meaning of what the Lord had said, even then the Lord ought to have answered in accordance with the estion: 'The combination of Knowledge with rites and duties was spoken of by Me. Why are you confused thus;' On the other hand, it was not proper to have answered, 'Two kinds of steadfastness were spoken of by Me it the days of yore,' in a way that was inconsistent and at variance with the estion. Nor even do all the statements about distinction etc. become logical if it were intended that Knowledge was to be combined with rites and duties enjoined by the Smrtis only.
+Nor would Arjuna's estion, 'If it be Your opinion that wisdom (Knowledge) is superior to action (rites and duties)…,' etc. (3.1) be proper. If the Lord had not spoken earlier of the impossibility of the pursuit of Knowledge and rites and duties by the same person (at the same time), then how could Arjuna falsely impute to the Lord by saying, 'If it be your opinion that wisdom is superior to action৷৷৷৷' (of having spoken) what was not heard by him, viz the higher status of Knolwedge over rites and duties; Morevoer, if it be that the combination of Knowledge with rites and duties was spoken of for all, then it stands enjoined, ipso facto, on Arjuna as well. Therefore, if instruction had been given for practising both, then how could the estion about 'either of the two' arise as in, 'Tell me for certain one of these (action and renunciation) by which I may attain the highest Good' (3.2); Indeed, when a physician tells a patient who has come for a cure of his biliousness that he should take things which are sweet and soothing, there can arise no such reest as, 'Tell me which one of these two is to be taken as a means to cure biliousness'! Again, if it be imagined that Arjuna put the estion because of his noncomprehension of the distinct meaning of what the Lord had said, even then the Lord ought to have answered in accordance with the estion: 'The combination of Knowledge with rites and duties was spoken of by Me. Why are you confused thus;' On the other hand, it was not proper to have answered, 'Two kinds of steadfastness were spoken of by Me it the days of yore,' in a way that was inconsistent and at variance with the estion.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 यदि ज्ञान और कर्मका एक पुरुषद्वारा एक साथ किया जाना असम्भव और कर्मकी अपेक्षा ज्ञानका श्रेष्ठत्व भगवान्ने पहले न कहा होता तो इस तरह अर्जुन बिना सुनी हुई बातका झूठे ही भगवान्में अध्यारोप कैसे करता कि ज्यायसी चेत्कर्मणस्ते मता बुद्धिः।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तामेवानुपपत्तिं प्रकटयति **एकपुरुषेति।** यदि समुच्चयः शास्त्रार्थो भगवता विवक्षितस् तदा ज्ञान-कर्मणोर् एकेन पुरुषेणानुष्ठेयत्वम् एव तेनोक्तमर्जुनेन च श्रुतं तत् कथं तदसंभवमनुक्तमश्रुतं च मिथ्यैव श्रोता भगवत्यारोपयेत्। न च तदारोपादृते किम् इति मां कर्मण्य् एवातिक्रूरे युद्ध-लक्षणे नियोजयसीति प्रश्नो ऽवकल्पते। तथाच प्रश्नालोचनया प्रष्टृ-प्रवक्त्रोः शास्त्रार्थतया समुच्चयो ऽभिप्रेतो न भवतीति प्रतिभातीत्यर्थः। किञ्च समुच्चय-पक्षे कर्मापेक्षया बुद्धेर् ज्यायस्त्वं भगवता पूर्वम् अनुक्तमर्जुनेन चाश्रुतं कथम् असौ तस्मिन्नारोपयितुम् अर्हति ततश् चानुवाद-वचनं श्रोतुरनुचितमित्याह **बुद्धेश् चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ञाऩत्तैयुम्, कर्मत्तैयुम् ऒरे पुरुषऩाल् अऩुष् टाऩम् सॆय्य मुडियादु ऎऩ्बदुम् कर्मत्तै अबेक्षित्तु ञाऩम् ताऩ् मेलाऩदु ऎऩ्बदुम् पगवाऩाल् मुऩ्बे कूऱप्पडविल्लै ऎऩिल् इव्वाऱु अर्च्चुऩऩ् केट्कप्पडाद विषयत्तै पॊय्याग ऎव्वाऱु पगवाऩिडत्तिल् आरोबम् सॆय्वाऩ् ज्यायसी चेत्कर्मणस्ते मता बुद्धिः (ज्यायसी सेत्कर्मणस्ते) कर्मत्तैक्काट्टिलुम् ञाऩम् मेलाऩदु ऎऩ्ऱु उमदु ऎण्णमाऩाल् ऎऩ्ऱु
 
 </details>
 
@@ -448,17 +703,25 @@ Again, if it be imagined that Arjuna put the estion because of his noncomprehens
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-Besides, the accusation in the sentence, 'Why then do you urge me to horrible action' (3.1) becomes illogical on the part of Arjuna who knew that fighting was a Ksatriya's natural duty enjoined by the Smrtis. Therefore, it is not possible for anyone to show that in the scripture called the Gita there is any combination, even in the least, of Knowledge of the Self with rites and duties enjoined by the Srutis or the Smrtis.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 यदि सभीके लिये ज्ञान और कर्मका समुच्चय कहा होता तो अर्जुनके लिये भी वह कहा ही गया था फिर दोनोंका समुचित उपदेश होते हुए यच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्चितम् इस प्रकार दोनोंमेंसे एकके ही सम्बन्धमें प्रश्न कैसे होता  
 क्योंकि पित्तकी शान्ति चाहनेवालेको वैद्यके द्वारा यह उपदेश दिया जानेपर कि मधुर और शीत पदार्थ सेवन करना चाहिये रोगोका यह प्रश्न नहीं बन सकता कि उन दोनोंमेंसे किसी एकको ही पित्तकी शान्तिका उपाय बतलाइये। यदि ऐसी कल्पना की जाय कि भगवान्द्वारा कहे हुए वचन न समझनेके कारण अर्जुनने प्रश्न किया है तो फिर भगवान्को प्रश्नके अनुरूप ही यह उत्तर देना चाहिये था कि मैंने तो ज्ञान और कर्मका समुच्चय बतलाया है तू ऐसा भ्रान्त क्यों हो रहा है  
-परंतु प्रश्नसे विपरीत दूसरा ही उत्तर देना कि मैंने दो निष्ठाएँ पहले कही हैं ( उपर्युक्त कल्पनाके ) उपयुक्त नहीं है। इसके सिवा यदि केवल स्मार्तकर्मके साथ ही ज्ञानका समुच्चय माना जाय तो भी विभक्त वर्णन आदि सब उपयुक्त नहीं ठहरते।
+परंतु प्रश्नसे विपरीत दूसरा ही उत्तर देना कि मैंने दो निष्ठाएँ पहले कही हैं ( उपर्युक्त कल्पनाके ) उपयुक्त नहीं है।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+इतश् च समुच्चयः शास्त्रार्थो न संभवत्य् अन्यथा पञ्चमादावर्जुनस्य प्रश्नानुपपत्तेरित्याह **किञ्चेति।** ननु सर्वान् प्रत्युक्ते ऽपि समुच्चयेनार्जुनं प्रत्युक्तोऽसाविति तदीय-प्रश्नोपपत्तिर् इत्य् आशङ्क्याह **यदीति।**एतयोः कर्म तत्-त्यागयोर् इति यावत्। ननु कर्मापेक्षया कर्म-त्याग-पूर्वकस्य ज्ञानस्य प्राधान्यात् तस्य श्रेयस्त्वात् तद् विषय-प्रश्नोपपत्तिर् इति चेन्नेत्याह **नहीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् ञाऩ कर्म समुच्चयत्तै ऎल्लोरुक्कुम् कूऱियिरुन् दाल् अर्च्चुऩऩ् पॊरुट्टुम् कूऱियदागुम्। (इव्वाऱु इरुक्कुम् पॊऴुदु) इरण्डैयुम् उबदेसम् सॆय्दिरुन्दाल् ऎव्वाऱु ऒऩ्ऱिऩ् विषयमाग यच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्चितम् (यच्च्रेय एदयो रेगम् तऩ्मे पुरूहि सुनिच्चिदम्) कर्मम्, ञाऩम् इव्विरण्डिलुम् ऎदु मेलाऩदो अन्द ऒऩ्ऱैनिच्चयमाग कूऱुवीर् ऎऩ्ऱु ऎव्वाऱु विऩा ऎऴुम्।
+
+पित्तत्तै तणिक्क इच्चै उळ्ळवऩुक्कु वैत्तियराल् इऩिप् पायुम्, कुळिर्च्चियायुम् उळ्ळ पदार्त्तत्तैये पुसिक्क वेण्डुम् ऎऩ्ऱु कूऱि इरुन्दाल् अव्विरण्डिऩुळ् ऎन्द ऒऩ्ऱु पित्तत्तैत् तणिप्पदऱ्काऩ कारणमाऩ ऒऩ्ऱैक् कूऱुम् ऎऩ्ऱगेळ्विये ऎऴादु।
 
 </details>
 
@@ -477,7 +740,22 @@ Besides, the accusation in the sentence, 'Why then do you urge me to horrible ac
 
 <details><summary>गम्भीरानन्दः</summary>
 
-But in the case of a man who had engaged himself in rites and duties because of ignorance and defects like the attachment, and then got his mind purified through sacrifices, charities or austerities (see Br. 4.4.22), there arises the knowledge about the supreme Reality that all this is but One, and Brahman is not an agent (of any action). With regard to him, although there is a cessation of rites and duties as also of the need for them, yet, what may, appear as his diligent continuance, just as before, in those rites and duties for setting an example before people that is no action in which case it could have stood combined with Knowledge.
+Nor even do all the statements about distinction etc. become logical if it were intended that Knowledge was to be combined with rites and duties enjoined by the Smrtis only.
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+तथैव समुच्चये पुरुषार्थ-साधने भगवता दर्शिते सत्य्  
+अन्यतर-गोचरो न प्रश्नो भवतीति शेषः। समुच्चये भगवतोक्तेऽपि तद् अज्ञानाद् अर्जुनस्य प्रश्नोपपत्तिर् इति शङ्कते **अथेति।** अज्ञान-निमित्तं प्रश्नमङ्गीकृत्यापि प्रत्याचष्टे **तथापीति।** भगवतो भ्रान्त्य्-अभावेन पूर्वापरानुसन्धान-संभवादित्यर्थः। प्रश्नानुरूपत्वम् एव प्रतिवचनस्य प्रकटयति **मयेति।** व्यावर्त्यम् अंशम् आदर्शयति **नत्विति।** प्रतिवचनस्य प्रश्नान् अनुरूपत्वम् एव स्पष्टयति **पृष्टाद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् अर्जुऩऩुक्कु पगवाऩाल् कूऱप्पट्ट वसऩत्तिऩ् अर्त्तविवेगत्तै पुरिन्दु कॊळ्ळाददिऩ् कारणमाग इन्द विऩा वाऩदु (कर्मम्,ञाऩम् इरण्डिल् ऎदु मेलाऩदु) कल्बिक्कप्पट्टिरुक् कलाम्। अव्वाऱु इरुन्दालुम् पगवाऩाल् विऩाविऱ्कुत् तगुन्द पदिल् अळित्तिरुक्क वेण्डुम्। ऎऩ्ऩाल् ञाऩगर्म समुच्चयम् कूऱप्पट्टदु ऎदऱ्काग नी इव्वाऱु पिरान्दि अडैगिऱाय् ऎऩ्ऱु।
+
+मेलुम् विऩाविऱ्कुप् पॊरुन्दाद पदिलैये द्वे निष्ठे मया पुरा प्रोक्ते (त्वे निष्ट्टे मया पुरा प्रोक्ते) इरण्डु विदमाऩ निष्ट्टैगळ् ऎऩ्ऩाल् मुऩ्ऩाल् कूऱप्पट्टदु ऎऩ्ऱु कूऱियदु पॊरुन्दाददागुम्।
 
 </details>
 
@@ -493,13 +771,28 @@ But in the case of a man who had engaged himself in rites and duties because of 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Just as the actions of Lord Vasudeva, in the form of performance of the duty of a Ksatriya, do not get combined with Knowledge for the sake of achieving the human goal (Liberation), similar is the case with the man of Knowledge because of the absence of hankering for results and agentship.
+Besides, the accusation in the sentence, 'Why then do you urge me to horrible action' (3.1) becomes illogical on the part of Arjuna who knew that fighting was a Ksatriya's natural duty enjoined by the Smrtis.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा ऐसा माननेसे युद्धरूप स्मार्तकर्म क्षत्रियका स्वधर्म है यह जाननेवाले अर्जुनका इस प्रकार उलाहना देना भी नहीं बन सकता कि तत् किं कर्मणि घोरे मां नियोजयसि। सुतरां यह सिद्ध हुआ कि गीताशास्त्रमें किञ्चिन्मात्र भी श्रौत या स्मार्त किसी भी कर्मके साथ आत्मज्ञानका समुच्चय कोई भी नहीं दिखा सकता। अज्ञानसे या आसक्ति आदि दोषोंसे कर्ममें लगे हुए जिस पुरुषको यज्ञसे दानसे या तपसे अन्तःकरण शुद्ध होकर परमार्थतत्त्वविषयक ऐसा ज्ञान प्राप्त हो जाता है कि यह सब एक ब्रह्म ही है और वह अकर्ता है। उसके कर्ममें कर्म और फल दोनों ही यद्यपि निवृत्त हो चुकते हैं तो भी लोकसंग्रहके लिये पहलेकी भाँति यत्नपूर्वक कर्मोंमें लगे रहनेवाले पुरुषका जो प्रवृत्तिरूप कर्म दिखलायी देता है वह वास्तवमें कर्म नहीं है जिससे कि ज्ञानके साथ उसका समुच्चय हो सके। जैसे भगवान् वासुदेवद्वारा किये हुए क्षात्रकर्मोंका मोक्षकी सिद्धिके लिये ज्ञानके साथ समुच्चय नहीं होता वैसे ही फलेच्छा और अहंकारके अभावकी समानता होनेके कारण ज्ञानीके कर्मोंका भी ( ज्ञानके साथ समुच्चय नहीं होता )।
+इसके सिवा यदि केवल स्मार्तकर्मके साथ ही ज्ञानका समुच्चय माना जाय तो भी विभक्त वर्णन आदि सब उपयुक्त नहीं ठहरते। तथा ऐसा माननेसे युद्धरूप स्मार्तकर्म क्षत्रियका स्वधर्म है यह जाननेवाले अर्जुनका इस प्रकार उलाहना देना भी नहीं बन सकता कि तत् किं कर्मणि घोरे मां नियोजयसि। सुतरां यह सिद्ध हुआ कि गीताशास्त्रमें किञ्चिन्मात्र भी श्रौत या स्मार्त किसी भी कर्मके साथ आत्मज्ञानका समुच्चय कोई भी नहीं दिखा सकता।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+श्रौतेन कर्मणा समुच्चयो ज्ञानस्येति पक्षं प्रतिक्षिप्य पक्षान्तरं प्रतिक्षिपति **नापीति।** श्रुति-स्मृत्योर् ज्ञान-कर्मणोर् विभाग-वचनम् आदि-शब्द-गृहीतं बुद्धेर् ज्यायस्त्वं पञ्चम् आदौ प्रश्नो भगवत्-प्रतिवचनं  
+सर्वम् इदं श्रौतेनेव स्मार्तेनापि कर्मणा बुद्धेः समुच्चये विरुद्धं स्याद् इत्य् अर्थः। द्वितीय-पक्षा-संभवे हेत्वन्तरम् आह **किञ्चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+मेलुम् स्मार्त्त कर्मत्तुडऩ् ताऩ् ञाऩ समुच्चयम् ऎऩ्ऱ अबिप्पिरायत्तिलुम् विबाग वसऩङ्गळ् ऎल्लाम् पॊरुन्दादागुम्।
+
+मेलुम् क्षत्तिरियऩुक्कु युत्तरूबमाऩ स्मार्त्त कर्मादाऩ् स्वदर्मम् ऎऩ्नु तत्किं कर्मणि घोरे मां नियोजयसि (तत्किम् कर्मणि कोरे माम् नियोजयसि) ऎऩ्ऩै इन्द कोरमाऩ कर्मत्तिल् एऩ् ईडुबडुत्तुगिऱाय्) ऎऩ्ऱ निन्दैयाऩदु पॊरुन्दादु।
 
 </details>
 
@@ -512,13 +805,21 @@ Just as the actions of Lord Vasudeva, in the form of performance of the duty of 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Indeed, a man who has realized the Truth does not think 'I am doing (this)' nor does he hanker after its result.
+Therefore, it is not possible for anyone to show that in the scripture called the Gita there is any combination, even in the least, of Knowledge of the Self with rites and duties enjoined by the Srutis or the Smrtis.
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>आनन्दगिरिः</summary>
 
-क्योंकि आत्मज्ञानी न तो ऐसा ही मानता है कि मैं करता हूँ और न उन कर्मोंका फल ही चाहता है।
+समुच्चय-पक्षे प्रश्न-प्रतिवचनयोर् असंभवान् नेदं गीताशास्त्रं  
+  
+तत्परमित्युपसंहरति **तस्माद् इति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+आगैयिऩाल् कीदासास्त्तिरत्तिल् सिऱिदु मात्तिरमुम् स्रौद, स्मार्त्त कर्माक्कळुक्कु आत्म ञाऩत्तुडऩ् समुच्चयम् ऎऩ्बदु ऎवरालुम् ऎडुत्तुक्काट्ट मुडियादु।
 
 </details>
 
@@ -534,7 +835,30 @@ Indeed, a man who has realized the Truth does not think 'I am doing (this)' nor 
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Again, as for instance, person hankering after such desirable things as heaven etc. may light up a fire for performing such rites as Agnihotra etc. which are the mans to attain desirable things; \[The Ast. reading is: Agnihotradi-karma-laksana-dharma-anusthanaya, for the performance of duties in the form of acts like Agnihotra etc.-Tr.\] then, while he is still engaged in the performance of Agnihotra etc. as the means for the desirable things, the desire may get destroyed when the rite is half-done.
+But in the case of a man who had engaged himself in rites and duties because of ignorance and defects like the attachment, and then got his mind purified through sacrifices, charities or austerities (see Br. 4.4.22), there arises the knowledge about the supreme Reality that all this is but One, and Brahman is not an agent (of any action). With regard to him, although there is a cessation of rites and duties as also of the need for them, yet, what may, appear as his diligent continuance, just as before, in those rites and duties for setting an example before people that is no action in which case it could have stood combined with Knowledge. Just as the actions of Lord Vasudeva, in the form of performance of the duty of a Ksatriya, do not get combined with Knowledge for the sake of achieving the human goal (Liberation), similar is the case with the man of Knowledge because of the absence of hankering for results and agentship.
+
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+अज्ञानसे या आसक्ति आदि दोषोंसे कर्ममें लगे हुए जिस पुरुषको यज्ञसे दानसे या तपसे अन्तःकरण शुद्ध होकर परमार्थतत्त्वविषयक ऐसा ज्ञान प्राप्त हो जाता है कि यह सब एक ब्रह्म ही है और वह अकर्ता है। उसके कर्ममें कर्म और फल दोनों ही यद्यपि निवृत्त हो चुकते हैं तो भी लोकसंग्रहके लिये पहलेकी भाँति यत्नपूर्वक कर्मोंमें लगे रहनेवाले पुरुषका जो प्रवृत्तिरूप कर्म दिखलायी देता है वह वास्तवमें कर्म नहीं है जिससे कि ज्ञानके साथ उसका समुच्चय हो सके। जैसे भगवान् वासुदेवद्वारा किये हुए क्षात्रकर्मोंका मोक्षकी सिद्धिके लिये ज्ञानके साथ समुच्चय नहीं होता वैसे ही फलेच्छा और अहंकारके अभावकी समानता होनेके कारण ज्ञानीके कर्मोंका भी ( ज्ञानके साथ समुच्चय नहीं होता )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विशुद्ध-ब्रह्मात्म-ज्ञानं स्व-फल-सिद्धौ न सहकारि-सापेक्षमज्ञान-निवृत्ति-फलत्वाद् रज्ज्वादि-तत्त्व-ज्ञानवत् अथवा बन्धः सहायानपेक्षेण ज्ञानेन निवर्त्यते  
+अज्ञानात्मकत्वाद् रज्जुसर्पादिवदिति भावः। ननु कुर्याद् विद्वांस् तथा-सक्तश् चिकीर्षुर् लोक-संग्रहम् इति वक्ष्यमाणत्वात् कथं गीताशास्त्रे समुच्चयो नास्ति तत्राह **यस्य त्विति।** चोदना-सूत्रानुसारेण विधितो ऽनुष्ठेयस्य कर्मणो धर्मत्वाद् व्यापार-मात्रस्य तथात्वाभावात् तत्त्व-विदश् च वर्णाश्रमाभिमान-शून्यस्याधिकारप्रतिप्रत्त्य्-अभावाद् यागादि-प्रवृत्तीनामविद्यालेशतो जायमानानां कर्माभासत्वात् कुर्याद् विद्वानित्यादि वाक्यं न समुच्चय-प्रापकम् इति भावः। वा शब्दश् चार्थे द्वितीयस् तु विविदिषावाक्य-स्थसाधनान्तर-संग्रहार्थः। सांसारिकं ज्ञानं व्यावर्तयति **परमार्थेति।** तदेवाभिनयति **एकम् इति।** प्रवृत्ति-रूपम् इति रूप-ग्रहणम् आभासत्व-प्रदर्शनार्थं कर्माभास-समुच्चयस् तु यादृच्छिकत्वान्न मोक्षं फलयतीति शेषः। किञ्च ज्ञानिनो यागादि-प्रवृत्तिर् न ज्ञानेन तत्-फलेन समुच्चीयते फलाभिसन्धि-विकल-प्रवृत्तित्वाद् अहंकार-विधुर-प्रवृत्तित्वाद् वा भगवत्प्रवृत्तिवदित्याह **यथेति।** हेतु-द्वयस्यासिद्धिम् आशङ्क्य परिहरति **तत्त्वविदिति।** कूटस्थं ब्रह्मैवाहम् इति मन्वानो विद्वान् प्रवृत्तिं तत् फलं वा नैव स्व-गतत्वेन पश्यति रूपादिवद् दृश्यस्य द्रष्टृ-धर्मत्वायोगात् किंतु कार्य-करण-संघात-गतत्वेनैव प्रवृत्त्यादि प्रतिपद्यते ततस् तत्त्व-विदो व्याख्यानभिक्षाटनादावहं-कारस्य तृप्त्यादि-फलाभिसन्धेश्चाभासत्वान्नासिद्धं हेतु-द्वयम् इत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎवऩुक्कु रागत्वेषत्तुडऩ् कूडिऩ अक्ञाऩत्तिऩाल् कर्मत्तिल् पिरविरुत्ति एऱ्पडुगिऱदो अवऩुक्कु यक्ञम्, ताऩम्, तबस् इवैगळै सॆय्वदिऩाल् सित्तसुत्ति एऱ्पट्टु इवै ऎल्लाम् ऒऩ्ऱे पिरह्मम् अगर्त्ता ऎऩ्ऱबरमार्त्त तत्तुव विषय ञाऩम् उण्डागिऱदो।
+
+अवऩुक्कु कर्मत्तिल् कर्मबल इच्चै इल्लामल् इरुन्दालुम्, लोग सङ्गिरहत्तिऩ् पॊरुट्टु मुयऱ्सियुडऩ् पिरविर्त्तित्तालुम् अव्वाऱु कर्मत्तिल् पिरविर्त्तित्तवऩुक्कु काणप्पडुम् पिरविर्त्ति याऩदु कर्मम् अल्ल, कर्मावाऩाल्दाऩे समुच्चयम् वरुम्।
+
+ऎव्वाऱु पगवाऩ् वासुदेवऩ् क्षत्तिरिय तर्ममाऩ कर्मत्तै अऩुष्ट्टित्तल् पुरुषार्त्तत्तिऩ् पॊरुट्टु ञाऩत्तुडऩ् सेर्क्कप्पडुवदु इल्लै। अव्वाऱे पयऩिल् इच्चै अऱ्ऱदालुम् अगङ्गारम् अऱ्ऱदालुम् समाऩत्तऩ्मै उळ्ळ ञाऩिक्कु (ञाऩत्तुडऩ् कर्म समुच्चयम् सॆय्यप्पड मुडियादु)
 
 </details>
 
@@ -550,13 +874,27 @@ Again, as for instance, person hankering after such desirable things as heaven e
 
 <details><summary>गम्भीरानन्दः</summary>
 
-He may nevertheless continue the performance of those very Agnihotra etc.; but those performance of those very Agnihotra etc.; but those Agnihotra etc. cannot be held to be for this personal gain. Accordingly does the Lord also show in various places that, 'even while perfroming actions,' he does not act, 'he does not become tainted' (5.7).
+Indeed, a man who has realized the Truth does not think 'I am doing (this)' nor does he hanker after its result. Again, as for instance, person hankering after such desirable things as heaven etc. may light up a fire for performing such rites as Agnihotra etc. which are the mans to attain desirable things; \[The Ast. reading is: Agnihotradi-karma-laksana-dharma-anusthanaya, for the performance of duties in the form of acts like Agnihotra etc.-Tr.\] then, while he is still engaged in the performance of Agnihotra etc. as the means for the desirable things, the desire may get destroyed when the rite is half-done. He may nevertheless continue the performance of those very Agnihotra etc.; but those performance of those very Agnihotra etc.; but those Agnihotra etc. cannot be held to be for this personal gain.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-इसके सिवा जैसे कामसाधनरूप अग्निहोत्रादि कर्मोंका अनुष्ठान करने के लिये सकाम अग्निहोत्रादिमें लगे हुए स्वर्गादिकी कामनावाले अग्निहोत्रीकी कामना यदि आधा कर्म कर चुकनेपर नष्ट हो जाय और फिर भी उसके द्वारा वही अग्निहोत्रादि कर्म होता रहे तो भी वह काम्यकर्म नहीं होता ( वैसे ही ज्ञानीके कर्म भी कर्म नहीं हैं )।
+क्योंकि आत्मज्ञानी न तो ऐसा ही मानता है कि मैं करता हूँ और न उन कर्मोंका फल ही चाहता है। इसके सिवा जैसे कामसाधनरूप अग्निहोत्रादि कर्मोंका अनुष्ठान करने के लिये सकाम अग्निहोत्रादिमें लगे हुए स्वर्गादिकी कामनावाले अग्निहोत्रीकी कामना यदि आधा कर्म कर चुकनेपर नष्ट हो जाय और फिर भी उसके द्वारा वही अग्निहोत्रादि कर्म होता रहे तो भी वह काम्यकर्म नहीं होता ( वैसे ही ज्ञानीके कर्म भी कर्म नहीं हैं )।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु ज्ञानोदयात् प्राग्-अवस्थायामिवोत्तर-काले ऽपि प्रतिनियत-प्रवृत्त्यादि-दर्शनान्न तत्त्वदर्शिनिष्ठ-प्रवृत्त्यादेर् आभासत्वम् इति तत्राह **यथाचेति।** स्वर्गादिर् एव काम्यमानत्वात् कामस् तद् अर्थिनः स्वर्गादिकामस्याग्निहोत्रादेर् अपेक्षित-स्वर्गादि-साधनस्यानुष्ठानार्थमग्निमाधाय व्यवस्थितस्य तस्मिन्नेव काम्ये कर्मणि प्रवृत्तस्यार्ध-कृते केनापि हेतुना कामे विनष्टे तदेवाग्निहोत्रादि निर्वर्तयतो न तत् काम्यं भवति नित्य-काम्य-विभागस्य स्वाभाविकत्वाभावात् कामोपबन्धानुपबन्ध-कृतत्वात् तथा विदुषो ऽपि विध्य्-अधिकाराभावाद् यागादि-प्रवृत्तीनां कर्माभासतेत्यर्थः।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+तत्तुवत्तै अऱिन्दवऩ् नाऩ् कर्मम् सॆय्गिऩ्ऱेऩ् ऎऩ्ऱु ऎण्णुवदिल्लै, कर्म पलत्तैयुम् ऎदिर्बार्प्पदिल्लै।
+
+ऎव्वाऱु स्वर्गादिगळिल् कामऩै उळ्ळवऩ् अक्ऩिहोत्ति रादिगळै मेऱ्कॊण्डु अक्ऩिहोत्तिरादिगळिल् पिरविर्त्तित्त वऩ् पादियिल् नष्टमागि मऱुबडियुम् अदे कामऩै अक्किऩिहोत् तिरादिगळै अऩुष्ट्टित्तालुम् अन्द अक्ऩि होत्तिरादिगळ् कामिय कर्ममागादु (अदु पोल् ञाऩियिऩुडैय कर्ममुम् कामियगर् ममागादु)
 
 </details>
 
@@ -567,9 +905,28 @@ He may nevertheless continue the performance of those very Agnihotra etc.; but t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Accordingly does the Lord also show in various places that, 'even while perfroming actions,' he does not act, 'he does not become tainted' (5.7).
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 कुर्वन्नपि न लिप्यते न करोति न लिप्यते इत्यादि वचनोंसे भगवान् भी जगहजगह यही बात दिखलाते हैं।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+विद्वत् प्रवृत्तीनां कर्माभासत्वमित्यत्र  
+भगवदनुमतिमुपन्यस्यति **तथाचेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अव्वाऱेबगवाऩुम् कुर्वन्नपि (कुर्वऩ्ऩबि) (कर्मम्) सॆय्दु (कॊण्डिरुन्दालुम्) न करोति न लिप्यते (न करोदि, न लिप्यदे) सॆय्वदिल्लै, ऒट्टुवदिल्लै) ऎऩ्ऱु आङ्गाङ्गु काण्बिक्किऱार्।
 
 </details>
 
@@ -582,13 +939,25 @@ He may nevertheless continue the performance of those very Agnihotra etc.; but t
 
 <details><summary>गम्भीरानन्दः</summary>
 
-As for the texts, '…as was performed earlier by the ancient ones' (4.15), 'For Janaka and others strove to attain Liberation through action itself' (3.20), they are to be understood analytically. Objection: How so; Vedantin: As to that, if Janaka and others of old remained engaged in activity even though they were knowers of Reality, they did so for preventing people from going astray, while remaining established in realization verily through the knowledge that 'the organs rest (act) on the objects of the organs' (3.28).
+As for the texts, '…as was performed earlier by the ancient ones' (4.15), 'For Janaka and others strove to attain Liberation through action itself' (3.20), they are to be understood analytically.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 इसके सिवा जो पूर्वैः पूर्वतरं कृतम् कर्मणैव हि संसिद्धिमास्थिता जनकादयः इत्यादि वचन हैं उनको विभागपूर्वक समझना चाहिये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ननु विद्वद् व्यापारे ऽपि कर्म-शब्द-प्रयोग-दर्शनात् तद् व्यापारस्य कर्माभासत्वानुपपत्तेः समुच्चय-सिद्धिर् इति तत्राह **यच् चेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+इदैत्तविर पूर्वे: पूर्वतरं कृतम् कर्मणैव हि संसिद्धिमास्थिता जनकादय: (पूर्वैहि पूर्वदरम्ग्रुदम्, कर्मणैव हि संसित्तिमास्तिदा जऩ कादय) मुऩ्ऩोर्गळाल् (कर्मङ्गळ्) अदऱ्कु मुऩ् कालत्तिल् सॆय् यप्पट्टदु पोल् सॆय्यप्पट्टदु ऎऩ्ऱुम्, जऩगादिगळ् कर्मङ्गळिऩालेये च्रेयसै अडैन्दार्गळ्) ऎऩ्ऱुम् कूऱप्पट्टदै पगुत्तु अऱिन्दु कॊळ्ळ वेण्डुम्।
 
 </details>
 
@@ -605,14 +974,27 @@ As for the texts, '…as was performed earlier by the ancient ones' (4.15), 'For
 
 <details><summary>गम्भीरानन्दः</summary>
 
-The idea is this that, though the occasion for renunciation of activity did arise, they remained established in realization along with actions; they did not give up their rites and duties. On the other hand, if they were not knowers of Reality, then the explanation should be this; Through the discipline of dedicating rites and duties to God, Janaka and others remained established in perfection (samsiddhi) either in the form of purification of mind or rise of Knowledge.
+Objection: How so; Vedantin: As to that, if Janaka and others of old remained engaged in activity even though they were knowers of Reality, they did so for preventing people from going astray, while remaining established in realization verily through the knowledge that 'the organs rest (act) on the objects of the organs' (3.28). The idea is this that, though the occasion for renunciation of activity did arise, they remained established in realization along with actions; they did not give up their rites and duties. On the other hand, if they were not knowers of Reality, then the explanation should be this; Through the discipline of dedicating rites and duties to God, Janaka and others remained established in perfection (samsiddhi) either in the form of purification of mind or rise of Knowledge.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
 पू₀ वह किस प्रकार समझें  
-उ₀ यदि वे पूर्वमें होनेवाले जनकादि तत्त्ववेत्ता होकर भी लोकसंग्रहके लिये कर्मोंमें प्रवृत्त थे तब तो यह अर्थ समझना चाहिये कि गुण ही गुणोंमें बरत रहे हैं इस ज्ञानसे ही वे परम सिद्धिको प्राप्त हुए अर्थात् कर्मसंन्यासकी योग्यता प्राप्त होनेपर भी कर्मोंका त्याग नहीं किया कर्म करतेकरते ही परम सिद्धिको प्राप्त हो गये। यदि वे जनकादि तत्त्वज्ञानी नहीं थे तो ऐसी व्याख्या करनी चाहिये कि वे ईश्वरके समर्पण किये हुए साधनरूप कर्मोंद्वारा चित्तशुद्धिरूप सिद्धिको अथवा ज्ञानोत्पत्तिरूप सिद्धिको प्राप्त हुए। यही बात भगवान् कहेंगे कि ( योगी ) अन्तःकरणकी शुद्धिके लिये कर्म करते हैं।
+उ₀ यदि वे पूर्वमें होनेवाले जनकादि तत्त्ववेत्ता होकर भी लोकसंग्रहके लिये कर्मोंमें प्रवृत्त थे तब तो यह अर्थ समझना चाहिये कि गुण ही गुणोंमें बरत रहे हैं इस ज्ञानसे ही वे परम सिद्धिको प्राप्त हुए अर्थात् कर्मसंन्यासकी योग्यता प्राप्त होनेपर भी कर्मोंका त्याग नहीं किया कर्म करतेकरते ही परम सिद्धिको प्राप्त हो गये।
+
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+ज्ञान-कर्मणोः समुच्चित्यैव  
+संसिद्धि-हेतुत्वे प्रतिपन्ने कुतो विभज्यार्थ-ज्ञानम् इति पृच्छति **तत् कथम् इति।** तत्र किं जनकादयो ऽपि तत्त्व-विदः प्रवृत्त-कर्माणः स्युर् आहोस्विदतत्त्व-विद इति विकल्प्य प्रथमं प्रत्याह **यद् इति।** तत्त्ववित्त्वे कथं न प्रवृत्त-कर्मत्वं कर्मणामकिंचित्करत्वाद् इत्याशङ्क्याह  **ते लोकेति।** तेषामुक्त-प्रयोजनार्थम् अपि न प्रवृत्तिर् युक्ता सर्वत्राप्य् उदासीनत्वाद् इत्याशङ्क्याह **गुणा इति।** इन्द्रियाणां विषयेषु प्रवृत्तिद्वारा तत्त्व-विदां प्रवृत्त-कर्मत्वे ऽपि ज्ञानेनैव तेषां मुक्तिर् इत्याह **ज्ञानेनेति।** उक्तम् एवार्थं संक्षिप्य दर्शयति **कर्मेति।** कर्मणेत्यादौ बाधितानुवृत्त्या प्रवृत्त्य्-आभासो गृह्यते। द्वितीयम् अनुवदति **अथेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+अदु ऎव्वाऱु (पुरिन्दुगॊळ्वदु) मुऩ्बु जऩगादिगळ् तत्तुवम् अऱिन्दवर्गळायिरुन्दालुम् अवर्गळ् लोग सङ्ग्रहार्त्तम् कर्मत्तिल् पिरव्रुत्तित्तु इरन्दालुम् ‘गुणा गुणेषु वर्तन्ते’ कुणा कुणेसु वर्त्तन्दे इन्दिरियङ्गळ् विषयङ्गळिल् ईडुबडुगिऩ्ऱऩ (नाऩल्ल) ऎऩ्ऱञाऩत्तिऩाले संसित्ति अडैन्दवर्गळागिऱार् कळ्। कर्म सन्नियासम् अडैन्दिरुन्दालुम् कर्मत्तुडऩेये सम् सित्ति अडैन्दार्गळे तविर कर्मसन्नियासम् सॆय्दवर्गळ् अल्ल ऎऩ्बदु इदऩ् पॊरुळ्।
 
 </details>
 
@@ -642,14 +1024,34 @@ This very idea \[The idea that rites and duties become the cause of Knowledge th
 
 <details><summary>हरिकृष्णदासः</summary>
 
-तथा स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ऐसा कहकर फिर उस सिद्धिप्राप्त पुरुषके लिये सिद्धिं प्राप्तो यथा ब्रह्म इत्यादि वचनोंसे ज्ञाननिष्ठा कहेंगे। सुतरां गीताशास्त्रमें निश्चय किया हुआ अर्थ यही है कि केवल तत्त्वज्ञानसे ही मुक्ति होती है कर्मसहित ज्ञानसे नहीं। जैसा यह भगवान्का अभिप्राय है वैसा ही प्रकरणके अनुसार विभागपूर्वक उनउन स्थानोंपर हम आगे दिखलायेंगे।
+यदि वे जनकादि तत्त्वज्ञानी नहीं थे तो ऐसी व्याख्या करनी चाहिये कि वे ईश्वरके समर्पण किये हुए साधनरूप कर्मोंद्वारा चित्तशुद्धिरूप सिद्धिको अथवा ज्ञानोत्पत्तिरूप सिद्धिको प्राप्त हुए। यही बात भगवान् कहेंगे कि ( योगी ) अन्तःकरणकी शुद्धिके लिये कर्म करते हैं। तथा स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ऐसा कहकर फिर उस सिद्धिप्राप्त पुरुषके लिये सिद्धिं प्राप्तो यथा ब्रह्म इत्यादि वचनोंसे ज्ञाननिष्ठा कहेंगे। सुतरां गीताशास्त्रमें निश्चय किया हुआ अर्थ यही है कि केवल तत्त्वज्ञानसे ही मुक्ति होती है कर्मसहित ज्ञानसे नहीं। जैसा यह भगवान्का अभिप्राय है वैसा ही प्रकरणके अनुसार विभागपूर्वक उनउन स्थानोंपर हम आगे दिखलायेंगे।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-तम् अर्जुनं सेनयोर् वाहिन्योर् उभयोर् मध्ये विषीद्-अन्तं विषादं कुर्व्-अन्त-मति-दुःखितं शोक-मोहाभ्यामभिभूतं स्व-धर्मात् प्रच्युत-प्रायं प्रतीत्य प्रहसन्निवोपहासं कुर्वन्निव तदा श्वासार्थं हे भारत भरतान्वय इत्य्-एवं संबोध्य भगवान् इदं प्रश्नोत्तरं निःश्रेयसाधिगम-साधनं वचनम् ऊचिवान् इत्याह **तमुवाचेति।  
-**
+तत्र वाक्यार्थं कथयति **ईश्वरेति।** विभज्य विज्ञेयत्वं वाक्यार्थस्योक्तमुपसंहरति **इति व्याख्येयम् इति।** कर्मणां चित्त-शुद्धि-द्वारा ज्ञान-हेतुत्वमित्य् उक्ते ऽर्थे वाक्य-शेषं प्रमाणयति **एतम् एवेति।**योगिनः कर्म कुर्वन्ति इत्यादि-वाक्यम् अर्थतो ऽनुवदति **सत्त्वेति।** स्व-कर्मणेत्यादौ साक्षाद् एव मोक्ष-हेतुत्वं कर्मणां वक्ष्य्-अतीत्याशङ्क्याह  **स्व-कर्मणेति।** स्व-कर्मानुष्ठानाद् ईश्वर-प्रसाद-द्वारा ज्ञान-निष्ठायोग्यता लभ्यते ततो ज्ञान-निष्ठया मुक्तिस् तेन न साक्षात् कर्मणां मुक्ति-हेतुतेत्यग्रे स्फुटी-भविष्यतीत्यर्थः। तत्त्व-ज्ञानोत्तर-कालं कर्मासंभवे फलितमुपसंहरति **तस्माद् इति।** ननु यद्यपि गीताशास्त्रं तत्त्व-ज्ञान-प्रधानमेकं वाक्यं तथापि तन्-मध्ये श्रूयमाणं कर्म तद् अङ्गम् अङ्गीकर्तव्यं प्रकरण-प्रामाण्याद् इति समुच्चय-सिद्धिस्तत्राह **यथाचेति।** अर्थ-शब्देनात्म-ज्ञानम् एव केवलं कैवल्य-हेतुर् इति गृह्यते। वृत्तिकृतामभिप्रायं प्रत्याख्याय स्वाभिप्रेतः शास्त्रार्थः समर्थितः। संप्रत्यशोच्यानित्यस्मात् प्राक्तन-ग्रन्थ-संदर्भस्य प्राग्-उक्तं तात्पर्यमनूद्याशोच्यानित्यादेः स्व-धर्मम् अपि चावेक्ष्येत्येतद्-अन्तस्य समुदायस्य तात्पर्यम् आह **तत्रेति।** अत्र हि शास्त्रे त्रीणि काण्डानि अष्टादश-संख्याकानाम् अध्यायानां षट्कत्रितयम् उपादाय त्रैविध्यात् तत्र पूर्व-षट्कात्मकं पूर्व-काण्डं त्वं-पदार्थं विषयी-करोति मध्यमषट्क-रूपं मध्यम-काण्डं तत्-पदार्थं गोचरयति अन्तिम-षट्क-लक्षणम् अन्तिमं काण्डं  
+  
+पदार्थयोर् ऐक्यं वाक्यार्थमधिकरोति  
+तज्-ज्ञान-साधनानि तत्र तत्र प्रसङ्गाद् उपन्यस्यन्ते तज्-ज्ञानस्य तद् अधीनत्वात् तत्त्व-ज्ञानम् एव केवलं कैवल्य-साधनम् इति च सर्वत्र विगीतम्। एवं पूर्वोक्त-रीत्या गीताशास्त्रार्थे परिनिश्चिते सतीति यावत्। धर्मे संमूढं कर्तव्याकर्तव्य-विवेक-विकलं चेतो यस्य तस्य मिथ्या-ज्ञानवतो ऽहंकारममकारवतः शोकाख्य-सागरे दुरुत्तारे प्रविश्य क्लिश्यतो ब्रह्मात्मैक्य-लक्षण-वाक्यार्थ-ज्ञानम् आत्म-ज्ञानं  
+  
+तद् अतिरेकेणोद्धरणा-सिद्धेस् तमतिभक्तमतिस्निग्धं शोकादुद्धर्तुमिच्छन्भगवान् यथोक्त-ज्ञानार्थं तम् अर्जुनम् अवतारयन् पदार्थ-परिशोधने प्रवर्तयन्नादौ त्वं-पदार्थं शोधयितुमशोच्यान् इत्यादि-वाक्यमाहेति योजना।
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+जऩगादिगळ् तत्तुवम् अऱिन्दवर्गळाग इल्लाविडिऩ् ईच्वरार्प्पणमाग सॆय्यप्पट्ट कर्मसादऩत्तिऩाल् सित्त सुत्ति अडैन्दु अल्लदु ञाऩ उत्पत्ति आगिय सित्तियै अडैन्दार्गळ् ऎऩ्ऱु वियाक्कियाऩम् सॆय्यप्पड वेण्डुम्।
+
+इदे अर्त्तत्तैये पगवाऩ् ‘सत्त्वशुद्धये कर्म कुर्वन्ति’ सत्य सुत्तये कर्मम् कुर्वन्दि सित्त सुत्तियिऩ् पॊरुट्टु कर्मम् सॆय्गिऩ् ऱार्गळ् ऎऩ्ऱु मेले कूऱप्पोगिऱार्।
+
+स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानव (स्वगर्मणा तमप्यर्च्चय सित्तिम् विन्दन्दि माऩव:) मऩिदऩ् स्वगर्मत्तिऩाल् अवऩै (ईस्वरऩ्) पूजित्तु सित्तियै अडैगिऱाऩ् ऎऩ्ऱु कूऱि सित् तियै अडैन्दवऩुक्कु मऱुबडियुम् ञाऩनिष्टैयैक् कूऱप्पोगिऱार्। (सिद्धिं प्राप्तो यथा ब्रह्म सित्तिम् प्राप्तोयदा पिरह्म) सित्ति पॆऱ् ऱवऩ् ऎव्वाऱु पिरह्मत्तै (अडैगिऱाऩ् ऎऩ्बदै ऎऩ्ऩिडम् तॆरिन्दुगॊळ्) ऎऩ्बऩ मुदलिय वसऩङ्गळाल्
+
+आगैयाल् कीदैयिल् तत्व ञाऩत्तिऩाल् मात्तिरमे मोक्ष प्राप्ति, कर्म समुच्चयित्ताऩाल् अल्ल ऎऩ्बदु निच्चयमाऩ करुत्तागुम्।
+
+ऎव्वाऱु इन्दक् करुत्तो अव्वाऱु पिरगरणत्तै अऩुसरित्तु पिरित्तु अङ्गङ्गे काण्बिक्कप्पोगिऱोम्।
+
+इन्द तर्मविषयत्तिल् इव्वाऱु मोगमडैन्दु अदिगमाऩ सोग कडलिल् मूऴ्गिऩवऩाऩ अर्च्चुऩऩ् उत्तारणम् सॆय्वदऱ्कु ञाऩत्तैत् तविर मऱ्ऱदै (मार्क्कत्तैक् काणामल्) पगवाऩ् वासुदेवऩाऩवर् अदिलिरुन्दु उत्तारणम् सॆय्वदिल् (काप्पाऱ् ऱुवदिल्) इच्चै उडैयवराय् आत्मञाऩत्तैप् पोदिप्पदिऩ् पॊरुट्टु कूऱुगिऱार्।
 
 </details>
 

@@ -9,12 +9,6 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>गम्भीरानन्दः</summary>
-
-15.5 Amudhah, the wise ones, who are devoid of delusion; who are nirmana-mohah, free from (nir) pride (mana) and non-discrimination (moha); jita-sanga-dosah, who have conered (jita) the evil (dosa) of association (sanga)-association itself being the evil; those who have conered that; adhyatma-nityah, who are ever devoted to spirituality, ever engaged in reflecting on the nature of the supreme Self; engrossed in that; \[Engrossed in hearing, reflecting and meditating on the Self.\] vinivrtta-kamah, who are completely (vi) free from (nivrtta) desires (kamah), whose desires have completely gone away without trace (ni), the men of self-control, the monks; vimuktah, who are free from, have got rid of; dvandvaih, the dualities-likes, dislikes, etc.; sukha-duhkha-sanjnaih, called happiness and sorrow; gacchanti, reach; tat, that; avyayam, undecaying; padam, State, as has been described above.
-
-</details>
-
 <details><summary>हरिकृष्णदासः</summary>
 
 ॥15.5॥
@@ -23,7 +17,13 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.5॥
+॥15.5॥ परिमार्गण-पूर्वकं वैष्णवं पदं गच्छताम् अङ्गान्तराण्याकाङ्क्षा-पूर्वकं कथयति -- **कथम् इत्य्-आदिना।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+माऩम्, मोहत्तिलिरुन्दु विडुबट्टवर्गळ् ऎऩ्ऱाल् अबिमाऩमुम् अक्ञाऩमुम् ऎवर्गळुक्कु नष्टमागिविट्टदो अवर्गळ्। = निर्माऩमोहा: ऎवर्गळ् पऱ्ऱु अऱ्ऱु इरुक्किऱार् कळो अवर्गळ् पऱ्ऱैजॆयित्तवर्गळ् = जिदसङ्गदोषा:, पर मात्म स्वरूबत्तैप् पऱ्ऱिये ऎप्पॊऴुदुम् अन्द परमागवे इरुप्पवर्गळ् अत्यात्मनित्या:, ऎवर्गळुक्कु ऎल्लाक्कामऩैगळुम् मूलत्तुडऩ् निविर्त्ति आगिविट्टदो अवर्गळ् निविर्त्त कामा:, सन्नियासिगळ् पिरियम्, अप्रियम् इवैगळिलिरुन्दु विडु पट्टवर्गळ्। सुगदुक्कम् ऎऩ्बवैगळिलिरुन्दुम् विडुबट्टु मोह मऱ्ऱवर्गळागि नासमऱ्ऱबदत्तै मुऩ्बु कूऱियवाऱु अडैगिऱार्गळ्।
 
 </details>
 
@@ -35,9 +35,15 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>हरिकृष्णदासः</summary>
+
+उस परमपदको कैसे पुरुष प्राप्त करते हैं सो कहते हैं --, जो मानमोहसे मुक्त हैं -- जिनका अभिमान और अज्ञान नष्ट हो गया है; ऐसे जो मानमोह से रहित हैं; जो,जितसङ्गदोष हैं -- जिन्होंने आसक्तिरूप दोषको जीत लिया है; जो नित्य अध्यात्मविचारमें लगे हुए हैं -- सदा परमात्माके स्वरूपकी आलोचना करनेमें तत्पर हैं; जो कामनासे रहित हैं -- जिनकी समस्त कामनाएँ निर्लेपभावसे ( मूलसहित ) निवृत्त हो गयी हैं; ऐसे यति -- संन्यासी जो कि सुखदुःख नामक प्रिय और अप्रिय आदि द्वन्द्वोंसे छूटे हुए हैं; वे मोहरहित ज्ञानी; उस उपर्युक्त अविनाशी पदको पाते हैं।
+
+</details>
+
 <details><summary>आनन्दगिरिः</summary>
 
-परिमार्गण-पूर्वकं वैष्णवं पदं गच्छताम् अङ्गान्तराण्याकाङ्क्षा-पूर्वकं कथयति -- **कथम् इत्य्-आदिना।** मानो ऽहंकारः;  
+मानो ऽहंकारः;  
 मोहस्त्वविवेकः; जित-सङ्ग-दोषाः शत्रु-मित्र-संनिधाव् अपि द्वेष-प्रीति-वर्जिता इत्य् अर्थः।
 
 </details>
@@ -49,6 +55,12 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 मोह-वर्जिताः **पदम् अव्ययं तत्** यथोक्तम्॥
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+15.5 Amudhah, the wise ones, who are devoid of delusion; who are nirmana-mohah, free from (nir) pride (mana) and non-discrimination (moha); jita-sanga-dosah, who have conered (jita) the evil (dosa) of association (sanga)-association itself being the evil; those who have conered that; adhyatma-nityah, who are ever devoted to spirituality, ever engaged in reflecting on the nature of the supreme Self; engrossed in that; \[Engrossed in hearing, reflecting and meditating on the Self.\] vinivrtta-kamah, who are completely (vi) free from (nivrtta) desires (kamah), whose desires have completely gone away without trace (ni), the men of self-control, the monks; vimuktah, who are free from, have got rid of; dvandvaih, the dualities-likes, dislikes, etc.; sukha-duhkha-sanjnaih, called happiness and sorrow; gacchanti, reach; tat, that; avyayam, undecaying; padam, State, as has been described above.
+
+</details>
 
 <details><summary>आनन्दगिरिः</summary>
 
@@ -69,9 +81,9 @@ The very State is being elaborated again:
 
 </details>
 
-<details><summary>हरिकृष्णदासः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-उस परमपदको कैसे पुरुष प्राप्त करते हैं सो कहते हैं --, जो मानमोहसे मुक्त हैं -- जिनका अभिमान और अज्ञान नष्ट हो गया है; ऐसे जो मानमोह से रहित हैं; जो,जितसङ्गदोष हैं -- जिन्होंने आसक्तिरूप दोषको जीत लिया है; जो नित्य अध्यात्मविचारमें लगे हुए हैं -- सदा परमात्माके स्वरूपकी आलोचना करनेमें तत्पर हैं; जो कामनासे रहित हैं -- जिनकी समस्त कामनाएँ निर्लेपभावसे ( मूलसहित ) निवृत्त हो गयी हैं; ऐसे यति -- संन्यासी जो कि सुखदुःख नामक प्रिय और अप्रिय आदि द्वन्द्वोंसे छूटे हुए हैं; वे मोहरहित ज्ञानी; उस उपर्युक्त अविनाशी पदको पाते हैं।
+मऱुबडियुम् अन्दप् पदत्तैच् चिऱप्पित्तुक् कूऱुगिऱार्।
 
 </details>
 

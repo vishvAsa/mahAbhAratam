@@ -12,7 +12,7 @@ title = "08 शरीरं यदवाप्नोति"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-15.8 Yat, when; isvarah, the master of the aggregate of the body etc., the individual soul; utkramati, leaves the body, then he draws.
+15.8 Yat, when; isvarah, the master of the aggregate of the body etc., the individual soul; utkramati, leaves the body, then he draws. Thus, the second arter of the verse is treated first for the sake of consistency.
 
 </details>
 
@@ -20,13 +20,19 @@ title = "08 शरीरं यदवाप्नोति"
 
 ॥15.8॥ किस कालमें ( आकर्षित करता है )  
   
-जब यह देहादिसंघातका स्वामी जीवात्मा शरीरको छोड़कर जाता है तब ( इनको ) आकर्षित करता है।
+जब यह देहादिसंघातका स्वामी जीवात्मा शरीरको छोड़कर जाता है तब ( इनको ) आकर्षित करता है। ,पहले और इस श्लोकके अर्थकी संगतिके वशसे श्लोकके दूसरे पादकी व्याख्या पहले की गयी है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-॥15.8॥ स्वस्थाने स्थितानामिन्द्रियाणां जीवेनाकर्षणस्य कालं पृच्छति -- **कस्मिन्निति।**
+॥15.8॥ स्वस्थाने स्थितानामिन्द्रियाणां जीवेनाकर्षणस्य कालं पृच्छति -- **कस्मिन्निति।** जीवस्योत्क्रान्तिर्नेश्वरस्येत्याशङ्क्येश्वरशब्दार्थमाह -- **देहादीति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पॊऴुदु तेहादिगळुडऩ् कूडिय सुवामियागिय जीवऩ् ऎप्पॊऴुदु सरीरत्तै विट्टु किळम्बुगिऱाऩो अप्पॊऴुदु कवर्न्दु इऴुत्तुच् चॆल्गिऱाऩ् ऎऩ्बदै स्लोगत्तिऩ् इरण्डाम् पादत्तिऩ् अर्त्तत्तिऩ् वसत्ताल् मुदलिल् सेर्क्कप् पडुगिऱदु।
 
 </details>
 
@@ -40,19 +46,25 @@ title = "08 शरीरं यदवाप्नोति"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Thus, the second arter of the verse is treated first for the sake of consistency. \[When the soul leaves the body, then it draws the organs (see previous verses) from that body. In this way, the second arter of the present verse is treated first, because going to another body follows the leaving of the earlier one.-M.S.\] Ca api, and even; yat, when; it avapnoti, assumes a body other than the earlier one; then, grahitva, taking; etani, these, the organs with the mind as their sixth; samyati, he leaves, goes away totally \[Samyak, totally-without returning in any way to the earlier body.-M.S.\] Like what; In reply the Lord says: iva, as; vayuh, the wind (carries away); gandhan, odours; asayat, from their receptacles-flowers etc. Which, again, are those (organs);
+\[When the soul leaves the body, then it draws the organs (see previous verses) from that body. In this way, the second arter of the present verse is treated first, because going to another body follows the leaving of the earlier one.-M.S.\] Ca api, and even; yat, when; it avapnoti, assumes a body other than the earlier one; then, grahitva, taking; etani, these, the organs with the mind as their sixth; samyati, he leaves, goes away totally \[Samyak, totally-without returning in any way to the earlier body.-M.S.\] Like what; In reply the Lord says: iva, as; vayuh, the wind (carries away); gandhan, odours; asayat, from their receptacles-flowers etc.
 
 </details>
 
 <details><summary>हरिकृष्णदासः</summary>
 
-,पहले और इस श्लोकके अर्थकी संगतिके वशसे श्लोकके दूसरे पादकी व्याख्या पहले की गयी है। तथा जब यह जीवात्मा; पहले शरीरसे ( निकलकर ) दूसरे शरीरको पाता है; तब मनसहित इन छः इन्द्रियोंको साथ लेकर जाता है।
+तथा जब यह जीवात्मा; पहले शरीरसे ( निकलकर ) दूसरे शरीरको पाता है; तब मनसहित इन छः इन्द्रियोंको साथ लेकर जाता है।
 
 </details>
 
 <details><summary>आनन्दगिरिः</summary>
 
-जीवस्योत्क्रान्तिर्नेश्वरस्येत्याशङ्क्येश्वरशब्दार्थमाह -- **देहादीति।** उत्क्रान्त्यनन्तरभाविनी गतिरित्येतदर्थवशादित्युक्तम्।
+उत्क्रान्त्यनन्तरभाविनी गतिरित्येतदर्थवशादित्युक्तम्। अवशिष्टानि श्लोकाक्षराण्याचष्टे -- **यदाचेति।**
+
+</details>
+
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
+
+ऎप्पॊऴुदु जीवात्मा मुदल् सरीरत्तिलिरुन्दु मऱ्ऱॊरु सरीरत्तै अडैगिऱदो अप्पॊऴुदु मऩदुडऩ् कूडिय आऱु इन्दिरियङ्गळैयुम् उडऩ् ऎडुत्तु सॆल्गिऱदु।
 
 </details>
 
@@ -64,15 +76,23 @@ Thus, the second arter of the verse is treated first for the sake of consistency
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>गम्भीरानन्दः</summary>
+
+Which, again, are those (organs);
+
+</details>
+
 <details><summary>हरिकृष्णदासः</summary>
 
 कैसे लेकर जाता है सो बतलाते हैं -- जैसे वायु गन्धके स्थानोंसे यानी पुष्पादिसे गन्धको लेकर जाता है; वैसे ही।
 
 </details>
 
-<details><summary>आनन्दगिरिः</summary>
+<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
 
-अवशिष्टानि श्लोकाक्षराण्याचष्टे -- **यदाचेति।**
+ऎव्वाऱु ऎडुत्तुच् चॆल्गिऱदु ऎऩिल् कूऱुगिऱार्। ऎव्वाऱु काऱ्ऱाऩदु वासऩैयुळ्ळ पूक्कळिलिरुन्दु वासऩैयै ऎडुत्तुच् चॆल्गिऱदो अव्वाऱु ऎडुत्तुच् चॆल्गिऱदु।
+
+मेलुम् अवैगळ् ऎवै?
 
 </details>
 
