@@ -48,6 +48,20 @@ title = "16 चतुर्विधा भजन्ते"
 
 भाष्यार्थवु:-हिंदॆ शरणागतियन्नु माडदवरु दुष्कृतिगळॆंदु हेळि, ईग सुकृतगळ विषयवन्नु हेळुवदरिंद, इल्लि भजंते ऎंदु हेळिद्दरू, शरणा गतियन्नु माडि भजंते-उपासिसुत्तारॆंदु व्याख्यान माडतक्कद्दे न्यायवॆंदु भाष्यवन्नु बरॆयुत्तारॆ. १८ नॆय अध्यायद ६२ मत्तु चरम श्लोकदल्लि ई अभिप्रायवु व्यक्तवु. सुकृतिनः ऎंदरॆ पुण्यकराण-पुण्यकर्मवन्नु माडिद वरु, मां-नन्नन्नु, शरण मुपगम्य-शरणवन्नु हॊंदि, मामेव भजंते नन्नन्ने उपासिसुत्तारॆ, तेच अवरुगळादरो, सुकृत तारतम्यदिंद चतु र्निधा-नाल्कु तरगतियवरु ऎंदरॆ, सुकृतगरीयन सुकृतद अधिक्यदिं दुंटाद, प्रतिपत्ति वैशेष्यात् - मनोरथविषयज्ञान विशेषदिंद, फलाका॰क्षॆ य तारतम्यवे प्रतिपत्ति विशेषक्कॆ कारणवु, उत्तरोत्तरात्-उत्तरोत्तर हेळल्पट्टवरिगिंत, अधिकतमा भवंति श्रेष्ठरॆनिसुत्तारॆ. नाल्कु जनरू शरणा गतरागि श्रद्धॆयिंद उपासनॆ माडुववरे सरि' पूर्वजन्मार्जित सुकृत तार तम्य भेददिंद फलेच्छादल्लि भेदवु. अदर तारतम्यदिंदले वैशेष्यवू, उत्त रोत्तराधितवरू, ऎंदु हेळिदरु. आ नाल्कु जनरल्लि आर्तरू, अर्थार्थिगळू काम्य फलार्थिगळु, ई आर्तनू, अर्थार्थियू, सहप्रवृत्ति धर्मवन्नु सृष्ठिसुव सुकृतिगळाद परमा पासकरु. जिज्ञासुवू, ज्ञानियू सह निवृत्ति धर्मव न्ननुष्टिसुव सुकृतिगळाद परमातोपासकरु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+16 Four kinds of men of good karma become devoted to Me, O Arjuna-the man in affliction, the man who wishes to procure knowledge, the man who is desirous of acquiring wealth and the man of wisdom, 0 Arjuna (Bharatarsabha)'
+
+Men of good harma, that is, men who have a store of meritorious karma, after taking refuge in Me (to overcome the prakrts), worship Me alone They too are of four kinds in accordance with differences in their good deeds They are higher and higher in an ascending order by reason of the (relative) greatness of their good deeds and the differences in their knowledge ( e, in the desires prompting them)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** best of Bharatas four kinds of of noble render worship to Me - They are those in distress (aartha), the seeker of knowledge ( jijnaasu the secker of wealth (arthaarthi and the man of knowledge (jnaani)
+
+[[१८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 **आर्त्तः** प्रतिष्ठा-हीनो भ्रष्टैश्वर्यः पुनस् तत्-प्राप्ति-कामः।
@@ -216,6 +230,17 @@ means शुद्धात्मानुभवरूप – experiencing the p
 ई नाल्कु विध सुकृतिगळू परमात्मनल्लि शरणागतियन्नु माडि परमात्म नन्ने उपासिसुवदरिंद इवरॆल्लरू भक्तियोगनिष्ठरु. ई नाल्कु भक्तियोगनिष्ठ रल्लि ज्ञानियॊब्बने मोक्षबेकॆंबुवनु. इतर मूरु तरगतियवरू मोक्षेतर फलगळन्न पेक्षिसुवरॆंदु तिळियतक्कद्दु. अर्त, अर्थार्थि, जिज्ञासुगळु याव फलगळन्नु कोरुववरु ऎंदरॆ? फलेच्छॆयल्लि व्यत्यासवॆंबुदन्नु व्यक्तवागि भाष्य दल्लि तोरिसिरुत्तारॆ. आदरॆ जिज्ञासुवु आत्मप्राप्तियन्न पेक्षिसिदरू, आतनिगॆ पुन रावृत्ति इल्लवॆंदु मुंदॆ हेळल्पडुत्तदॆ. आत्मप्राप्तियन्नु हॊंदिदनंतर मोक्ष प्राप्तियन्नु हॊंदुववनु, आदुदरिंद विळंबवन्नु सहिसुववनु. ज्ञानिया दरो हागॆ विळंबवन्नु सहिसदवनादुदरिंद आतनिगॆ परब्रह्मप्राप्तियु साक्षा त्तागि लभिसुत्तदॆ. इदन्नु अर्जुननु ग्रहिसिद्दरू १२ नॆय अध्यायदल्लि ज्ञानि यागि मुक्ति हॊंदुवदक्कॆ मनस्सिन ऐक्यांत्यवु आवश्यकवागि अदन्नु हॊंदुवदु कष्टवागि तोरि, जिज्ञासुवागि निन्नन्नु बंदुसेरुवदु अनुकूलवे ऎंदु प्रश्नि सुवनु. इदु अष्टु अनुकूलवादुदल्लवॆंदु अल्लि हेळुत्तारॆ. मिक्क इब्बरिगू पुनरावृत्तियुंटु. मोक्षापेक्षॆयिंद भगवंतनन्नु आश्रयिसुव ज्ञानिय विष यदल्लि भगवंतनु प्रीतनागुवदरिंद आतनु तानागिये प्रार्थनॆ इल्लदेने ऐहिक सुखवन्नू कॊडबहुदु. “र्त प्रसन्ने किमहास्यलभ्यं” चतुर्विध पुरुषार्थगळू आतन अनुग्रहदिंद उंटागबहुदु. इदक्कॆ कुचेल वृत्तांतवु निदर्शनवु.
 
 सप्त ध्यायवु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The afflicted man is one who has no honourable position dis- possessed of wealth, he desires to attam it again He who is desirous of acquiring wealth is one who longs for wealth, not having attamed it before Between these two (the afflicted man and the seeker for Wealth) the difference is only nommal the differentiating qualification (which ranks both of them in a single class) is one only (in regard to them both) as it relates to the wealth (they seek)51 The man who Wishes to procure knowledge is one who desires to realise the real nature of the self, in a state of separation from the prakrti He is described as one who wishes to procure knowledge, because knowledge alone is his essential nature 352 And the man of wisdom is he who knows that it is the essential nature of the self to find joy solely in dependence on the Lord, as taught in the passage beginning with "But know that which is other than this (lower one) to be the higher prakti belonging to Me" (VII 5) Without concluding (his quest) at the self by itself in a state of separation from the prakrts and desiring to attain the Lord, he deems the Lord alone as the highest object of attainment
+
+aut arreft fragen: gearfenfarfare
+
+**Notes:**  
+351 The four classes of devotees are reduced to three, presumably because there can only be three supreme goals, corresponding to the three ultimate principles of the universe-achit (matter), chit (the individual soul) and vara (the Lord).  
+352. The knowledge sought by the 3 deu may be taken to be the self which 18 a mass of knowledge, or, as the TC puts it, the experience of the self in its pure state
 </details>
 </details>
 </details>

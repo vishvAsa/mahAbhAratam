@@ -70,6 +70,20 @@ reasonable.
 
 भाष्यार्थवु. हिंदिन श्लोकदल्लि श्री कृष्णभगर्वारवरु, निश्चितं मत मुत्तमम् ऎंदु हेळिरुवदरिंद, ई श्लोकदल्लि इतराभिप्रायगळु उत्तम वादुवल्लवु, तावु उपदेशिसिदे उत्तम मतवु, ऎंदू हेळि, अ॰तह अ प्रा यानुगुणवागि विहितकरगळाद नित्यनै मित्तिकगळन्नु माडदिरुवदु अनिष्ट फल प्राप्तिगॆ कारणवागुत्तदॆंदु हेळुत्तारॆ. नियतस्य-वर्णाश्रमगळिगॆ शास्त्रदल्लि विधिसल्पट्टिरुव ऎंदरॆ नित्य नैमित्तिकस्य-नित्य नैमित्तिक करवाद महा यज्ञा देः वैश्वदेववे मॊदलाद पंचमहा यज्ञगळाद, इल्लि आदि शब्ददिंद संध्यावंदनादि करगळू हेळल्पट्टवु, करणः-करद सन्ना सः ऎंदरॆ त्याग- माडदॆ बिट्टु बिडोणवु, इल्लि सास मत्तु त्याग शब्दगळु एकार्थवुळ वॆंबुदु श्री कृष्ण भगर्वारवर अभिप्रायवादुदरिंद सन्यास ऎंदरॆ त्याग वॆंदु भाष्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+7 But the renunciation (sannyāsa) of sinks which are invariably concomitant (with one's caste and stage in life) 18 not proper Their abandonment through deluson is declared to be of the quality of tamas
+
+8.0
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** sa
+
+Abandonment of daily and occasional ceremonies comprising five great sacrifices is not proper as without them even the body cannot be sustained.
+</details>
 </details>
 
 > शरीर-यात्रापि च ते न प्रसिद्ध्येद् अकर्मणः॥ (गीता 3।8)
@@ -117,6 +131,13 @@ for without actions even the sustenance of the body would be impossible, as alre
 [age. 2
 
 शुद्ध सत्व शुद्धि सृत्वशुद्ध ध्रुवास्कृति, स्मृतिल सत्व ग्रंथीनां विप्रमोक्ष, ” इति ब्रह्मसाक्षात्काररूपज्ञानंमाहार शुद्धायं शूयते, तस्मान्महायज्ञादि नित्य नैमित्तिकं करॆ आ प्रयाणात् ब्रह्मज्ञानाय्कवो पादेयमिति, तस्य त्यागो प्रवृत्तिगळुळ्ळद्दागुत्तदॆ. * मनोहि हेतु सद्वेषां इंद्रियाणां प्रव रने ” (रामा, सुंदर ) ऎंब श्लोकवु अनुसंधेयवु. मनस्सु परिशुद्धान्नदिंद सयन्नु हॊंदिद्दरेने, निषयवागि परमात्म साक्षा ताररूप ज्ञानवु लभिसुत्तदे विना, अपरिशुद्दान्नदिंद वृद्धियन्नु हॊंदि द्दरॆ बंधाय विषयासंगी ऎंदु हेळिरुव हागॆ, विपरीत ज्ञानक्कॆ हेतु वागि बंधकवागुत्तदॆंदु हेळिदुदन्ने बेरॆ श्रुतिवाक्यदिंदलू समर्थिसुत्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Text 3.8 says: without work, even the body cannot be sustained.
+
+Eating remnants from sacrifices produces 'perfect knowledge'; 'sinful ones eat sin' (3.13) - food which is not a remnant from sacrifices gives rise to erroneous knowledge in mind.
 </details>
 </details>
 
@@ -180,6 +201,18 @@ If we say we will eat anything – it will lead to vipareeta jnaana – ayajnash
 
 नोपपद्यते ; पद्यते ; एवं ज्ञानोत्पादिनः करणो बंधकत्व मोहात्परित्याग सामसः परिकीर्तितः ; तमो मूलस्सागस्ता मसः, तमः काव्याज्ञान मूलन त्यागस्य तमो मूल गळाद नित्य नैमित्तिक करवु, आप्रयाणात्.देह त्याग माडुववरॆगू, ब्रह्मज्ञानाय्कन-परमात्म साक्षात्कारक्कागिये, उपादेयमिति-अ करिसतक्कद्दु ऎंदरॆ अनुष्ठिसतक्कद्दॆंदादनंतर, तस्य त्यागः-अंतह करगळन्नु त्यजिसोणव, नोपपद्यते-साध्यविल्लव, नियतकरगळन्नु बिडोणवु साध्य ऎल्लवु ऎंदु मूलदल्लिरुवदन्नु श्रुति प्रमाणगळ मूलक समर्थनॆयन्नु माडि हेळिरुत्तारॆ. आहारवु सात्विकवागि यज्ञशिष्टाशनवागि परिशुद्धवा गिद्दरॆ मनस्सु निम्मलवागि परमापासनक्कॆ योग्यवाद ज्ञानक्कॆ हेतु वागुत्तदॆ, कॊनॆगॆ मोक्ष प्राप्तियू लभिसुत्तदॆ. हागिल्लदॆ राजस तामस गळागिद्दरॆ मनो नैल्य उंटागदॆ अज्ञान, अन्यथाज्ञान विपरीतज्ञानगळिगॆ हेतुवागुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The renunciation (sannyāsa) of works which are variably con comitant (with one's caste and stage in life) and which consist of the daily and occasional rites like the (five)grent sacrifices is not proper For (otherwise) oven the subsistence of the body would not be possible. as stated already "Even the subsistence of the body would become unsuccessful, with you remaining without doing any work" (III 8) And the subsistence of the body, when carried out by oating the remains of sacrificos, gives rise to correct knowledge Otherwise, as already pointed out in the statement, "But the wicked wat sin' (III 13), the satisfaction of the appotite by eating food which is not of the remains of the sacrifice and (hence) consists of sin, tends only to produce per verse knowledge in the mind For, as taught in the Sruts text, "The mind, indeed, my dear child consists of food" (Ch I'p VI 5 4), the mind is nourished by (subtle modifications of) food Also, in the passage. "When the food is pure, the nund is pure when the nund is pure, then remembrance (, loving meditation) firm and when (such) memory is obtained, there is the complete loosening of all knots" (Ibid Vil 26 2), it is revogled by the Sruts that knowledge which is of the form of the direct vision of the Brahman, is dependent on purity of food Therefore, as the (five) great sacrifices and such other daily and occasional rites are required to be performed till one's death solely
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Chandogya ;'pure food' leads to 'pure mind' which fixes rememberance firmly Up. states.
+
+"Somya, mind becomes 'annamaya'- comprises food (6.5.4) leading to 'release from knots of the heart' (7.26.2)". perception of Brahman' and hence it is not proper to renounce great Sciptures therefore declare that purity of food leads 'to direct sacrifices, obligatory and occasional rites until one's death as they 'help in the knolwedge of Brahman'- Relinquishing such acts 'bind the self' being rooted in Tamas. is the root of ignorance.
+</details>
 </details>
 
 तस्मान् महा-यज्ञादि-नित्य-नैमित्तिकं कर्म आप्रयाणाद् ब्रह्म-ज्ञानायैवोपादेयम् इति तस्य त्यागो नोपपद्यते।
@@ -210,6 +243,11 @@ roper.
 (1) * शरीर यात्रापि च ते सप्रसिद्धद करणः ” करयोगवन्नु त्याग माडिदुदादरॆ निनगॆ शरीरयात्रॆयू कूड सिद्धिसुवदिल्लवु, इति ऎंदु हेळिरुव हागॆ, शरीर यात्राया एन असिद्ध-शरीरयात्रॆये सिद्धिसुवदिल्लवादुद रिंद ; शरीर यात्राहि-शरीरयात्रॆयादरो, यज्ञ शिष्टाशनेन-नित्य नैमित्तिकगळाद पंचमहा यज्ञादिगळन्नु (वैश्वदेव) अनुष्टिसि, अंतह यज्ञशेषवाद अन्नवन्नु सेविसुवदरिंद, निर्वत्य माना प्राप्तवादुदादरॆ, सत्यानाय प्रभवति-सत्वरूपवाद ऒळ्ळे ज्ञानवन्नुंटुमाडलु समर्थ वादुदागुत्तदॆ; इल्लि ऒळ्ळे ज्ञानवु यावुदु ऎंदरॆ ऐहिकगळॆल्ला अल्पास्टिर गळॆंदु अवुगळल्लि वैराग्यवन्नु हॊंदि, आत्म याथात्मज्ञान, मत्तु परमात्म याथात्मज्ञानवे ; अथवा इंतह ज्ञानगळ मूलक परमात्म ज्ञा परमात्मज्ञानवे, सम्यक् ज्ञानाय ऎंबल्लि हेळिरुव ज्ञानवु ऎंताद्दॆंदु श्री पराशररु हेळिरुत्तारॆ.
 
 नित्य नैमित्तिकरूप पंचमहायज्ञगळु मोक्षार्थिगळिगॆ पावनानि ऎंदरॆ अनादिकालदिंदलू अनुसरिसि बंद पुण्यपापगळन्नु लाडिसि, उपासनक्कॆ प्रतिबंधकगळागिद्दवुगळन्नॆल्ला नाशमाडुवुवु. आवश्यकवागि यावजीववू अनुष्टेयगळॆंदु स्थापिसुत्तारॆ तस्मात्-आ कारणदिंद, पंचमहायज्ञादि नित्य नैमित्तिक करवु, आप्रयाणात्- देहावसानदवरॆगू, ब्रह्मज्ञानाय-परमात्म साक्षात्काररूप उपासनॆ गागि, उपादेयमिति-अकरिसतक्कद्दु ऎंदरॆ अनुष्ठिसतक्कद्दॆंदादुदरिंद, तस्य त्यागो नोपपद्य -अंतह नित्य नैमित्तिकगळन्नु बिडोणवु साध्यविल्लवु. शास्त्रविरुद्दवू मत्तु मोक्ष फलव लभिसदॆयू आगुवदरिंद, साध्यविल्लवु ऎंब तात्पर्यवु: मुंदॆ उत्तरार्धक्कॆ व्याख्यानवन्नु दयपालिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+for the sake of the knowledge of the Brahman, the renunciation of those Is not proper Thus, the giving up of the works, which canse the rise of knowledge, under the delusion that they tend to bondage is declared to be characterised by the quality of tamas
 </details>
 </details>
 
@@ -270,6 +308,11 @@ Tamasika renunciation has its roots in Tamas. Since such renunciation has its ro
 ऎंब भाववु. ऎंब भाववु. तमो मूलस्यागः तामसः बिडोणवु तामसवॆंदरेनु ? ऎंदु केळबहुदाद प्रयुक्त, अज्ञान मूलवागि बिडोणवु यावुदो अदु तामसत्यागवॆनिसुत्तदॆ ऎंब भाववु. इल्लि तमसि भवः-तामसः ऎंब व्युत्पत्तियन्नु मनस्सिनल्लिट्टु, तामस ऎंदरॆ तमो मूलः ऎंदु इल्लि व्याख्यानवु. अदन्ने विशदीकरिसि हेळुत्तारॆ. तमःकारा ज्ञानमूलन त्यागस्य तमो मलत्वं-बिडोणवु तमो मूलवागि तामसवॆंदु हेळुवुदु एतक्कॆंदरॆ तमस्सिन कारवु यावुदु ऎंदरॆ अज्ञानवु, अंतह अज्ञानमूलकवागि ई करगळ त्यागवादुदरिंद तामसत्यागवॆंदु हेळल्पडुवदु ऎंब तात्परवु, तमोगुणदिंदले प्रवृत्ति युंटागुवदल्लवु ; प्रवृत्तियु ज्ञानमूलक मनस्सिन द्वारायादुदरिंद,
 
 [age. 2
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Renunciation which 18 of the quality of tamas has its roots in the tamas, Such renunciation has its roots in the tamas, because it has its roots in the ignorance which is the affect of the tamax For the tamas is at the root of ignorance It has indeed been stated hero
 </details>
 </details>
 
@@ -347,6 +390,15 @@ Its nature will be told later, ‘that buddhi which being covered by tamas leads
 
 कत्व, ममताफलत्यागमूलक भगवदाराधन रूपदल्लि नित्य नैमित्तिकगळु माडल्पट्टरॆ हेगॆ बंधकवल्लवो, हागॆये काव्यगळन्नू अदे रीतियल्ले अनुष्ठिसिदरू दोषविल्लवादुदरिंद, अंतह करगळ त्यागवू सह, मोहज्ञान मूलकवादुदे ऎंब भाववु. वरलक्ष्मि व्रतदल्लि लक्ष्मिय आराधनॆयन्नु ऐहिकादि फलगळिगागि मुमुक्षवु आराधिसुवदु निंद्यव. आदरॆ संप्रदाय रीत्या हिरियरु आचरिसिद व्रतवॆंदु लक्ष्मीनारायण प्रीत्यर्थवागि आराधिसि, अदरल्लि कत्व, ममता, फलत्यागवन्नु माडिदरॆ, मुमुक्षुविगॆ ऎंदिगू विरुद्द वल्लवु. मोहदिंद हिरियरनुष्ठिसिदुदन्नु काव्यवॆंदु त्यागमाडु वदू विपरीतज्ञानद विजृंभणॆये ऎंब तात्सरवु. श्रीमद्रामायण पारा यणवन्नू हिरियरु अनुष्ठिसि संप्रदाय रीत्या ऒंदुदॆंदु अनुष्ठिसि, सात्विक त्यागदॊंदिगॆ भगवंतनल्लि समर्पिसुवदु मोक्षार्थिगू एहितवे ; काव्य वॆंदु अदर परित्यागवु विपरीतज्ञानमूलकवादुदु ऎंबुदु आदिशबाभि प्रायवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Hoodlessness and delusion spring from the tamas, as also ignorance" (XIV 17) But ignorance is preverse knowledge, which is opposed to (correct) know lodge 851 Accordingly it will be stated "That Judgement Arjuna (Partha), which, enveloped in the tamas, regards what is contrary to dharma us dharma and all things as the opposite of what they are, that is of the quality of tamas (XVIII 32) The meaning therefore is that the remuneration of daily ard occasional rites and other works has, indeed its roots in perverse knowledge
+
+**Notes:**  
+851. In the commentary on XIV 17, Sri Ramanuja explained moka as parita-jana and ajana as the absence of Jana Here, after citing that verse, ajnana' is glossed as viparita jina TC would reconcile this by suggesting that in the absence of jana, wrong action can only be the outcome of perverse knowledge  
+852. Absence of depression of mind is one of the ses en qualities helpful in producing devotion to God Ser SB (1, pp 20-21)
+</details>
 </details>
 
 अतो नित्य-नैमित्तिकादेः कर्मणस् त्यागो विपरीत-ज्ञान-मूल एवेत्य् अर्थः।
@@ -383,6 +435,11 @@ Sloka
 हागॆये पुत्रन मत्तु पुत्रिय मॊदलादवरुगळ विषयदल्ल, तनगॆ संबंधपट्ट जनर विषयदल्लू, देशीय जनर विषयदल्ल, अनुकूल्य गळन्नु कल्पिसुव सत्व प्रयत्नगळन्नू परम पुरुषाराधन रूपदल्लि मोक्षार्थियु नडॆसुवदू निंद्यवल्लवु ; अवुगळ त्यागवू सह विपरीतज्ञान विजृंभणॆयु, हागॆये मोक्षार्थियु भगवद्भागवतर आराधनक्कागि माडुव प्रयत्नगळ त्यागवू मोहज्ञानमूलकवादुदु. हिंदॆयॆ मुक्त सण्ण स्स माचरवॆंदु अनुज्ञॆयु दयपालिसल्पट्टिरुत्तदॆ. इल्लि मोहात् तस्य परित्यागः ऎंदु इल्लि हेळिरुवदु मुंदिन ऎरडु श्लोकदिंद हेळल्पडुव राजसत्यागक्किंत इदु तुंबा दोषावहवॆंदु हेळिदंतायितु. राजसदल्लि माडुवदु दुःख ऎंदु इव्रु त्यागमाडल्पडुवदरिंद इदरष्टु दोषावहवल्लवॆंबुदू सूचितवु ; एकॆंदरॆ कॆलवु दिनगळादरू नडॆसि मध्यॆ मध्यॆ दुःखकरवागि बिडुवदरिंद अष्टुदोषावहवल्लवु. अदू अल्लदॆ माडतक्कद्दॆंदु नियतवॆंदु ऒप्पिकॊंडु,
 
 दुःखकरवु कायकेशवु ऎंदु त्यागमाडुतदॆयादुदरिंद तामसवल्लदॆ राजसवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The text 14.17 says " From Tamas arise Taamasika 'Thyaaga' i.e. renunciation has roots in Tamas, which and renunciation of obligatory / occasional actions 'are said to have roots in erroneous knowledge' (7).
 </details>
 </details>
 </details>

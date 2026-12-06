@@ -47,6 +47,11 @@ Know this Prakrti and Purusa (self) are uncreated and are beginningless.
 
 पुरुषण - ई जीवात्मनॊंदिगॆ संसृष्णा - सेरिकॊंडिरुव अनादिकाल प्रवृत्त - अनादिकालदिंद अनुसरिसि कॊंडु बंदिरुव, क्षेत्राकार परिणता - करण कळेबर रूपदल्लि परिणाम वन्नु हॊंदिरुव, इयं प्रकृतिः - ई प्रकृतियु, स्वविकारति - ई क्षेत्रक्कॆ संबंधिसिद मनोविकारगळि॰द, इच्छाद्यषादिभिः - इच्छा द्वेष सुख दुःखवे मॊदलाद भावगळिंद, पुरुषस्य बंधहेतु र्भवति - ई चेतननिगॆ पुनस्संसारक्कॆ कारणवागुत्तदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** [Ch.13: Text 19-21a] Know that both Prakriti (material nature )and Purusha (the self living entities) are without beginning; know that their transformations and the attributes gunas / modes of nature) are born of Prakriti is said to be the cause of ageney kaarya ) to the body and sense organs (kaarana). The self is said to be the cause of experiencing pleasure and pain
+</details>
 </details>
 
 बन्ध-हेतु-भूतान् **विकारान्** इच्छा-द्वेषादीन्,  
@@ -75,6 +80,11 @@ Know that the modifications, desire, hatred etc., which cause bondage, and the a
 सैव - अदे क्षेत्ररूपप्रकृतिये, अमा नित्यादिभिः - अमानित्ववे मॊदलाद सुगुणगळिंद, स्वविकारै - तन्न क्षेत्रक्कॆ संबंधिसिद मनोविकारगळिंद, इल्लि सुगुणगळाद अपवर्ग हेतुगळू
 
 हागॆये इच्छा द्वेषादिगळि॰द बंध हेतुगळू, इवॆरडू मनोविकारगळॆंदु हेळल्पट्टवु, इंतह गुणगळिंद, अपवर्ग हेतुर्भवतीत्यर्थ8 - मोक्षक्कॆ कारणभूतवागुत्तदॆंबुदु तात्पर्यवु. ऎरडू मनोविकारगळे, प्रकृति स॰ब॰धदि॰दु॰टादवु इचा द्वेषादि मनोविकारगळु दुर्गुणगळु आदुदरिंद बंधकगळु ; मानित्यादि मनोविकारगळु सुगुणगळु, आदुद रिंद मोक्ष हेतुवादवुगळु, ई संदर्भदल्लि श्री पराशरवाक्यवु अनुस॰ धेयवु. “मन एव मनुष्याणां कारणं बंध मोक्षयोः 1 बंधाय विषया सण्ण मुक्त निषयं मनः” हीगॆ क्षेत्रवु बंधक्कू हेतुवागुत्तदॆ, मोक्षक्कू हेतुवागुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 Know that the prakrts and the self are both without beginning and know that the modifications (such as desire and aversson) and the qualtres (such as freedom from arrogance) are born of the prakrts
 </details>
 </details>
 
@@ -108,6 +118,16 @@ The Prakrti, having no beginning, develops into the form of the body, and conjoi
 वु. तुंबा पुण्यपरिपाकदिंद ई मानुष शरीरवॆंब हडगन्नु कॊंडिरुत्तीये वयोजनवन्नुंटुमाडुव ई नावॆयु ऒडॆदु कॆळगॆ बीळुवदक्कॆ मुं डॆये, ई संसारवॆंब दुःख सागरवन्नु दाटलु त्वरॆमाडु ऎंदु हेळल्पट्टरु इदॆ, मद्यपि - ई देहवु प्रारबानुगुणवागि फल भोक्तत्यादिगळिगॆंदु
 - उद्देशिसल्पट्टिद्दरू, करुणासागरन उद्देश्यवु इन्नॊ॰दु उंटु ; आमानित्वादि 73गळन्नु हॊंदि शास्त्रज्ञानवन्नु गुरुमुखेन हॊंदिदवनागि, ई क्षेत्रवन्नु मोक्षसाधनक्कागियू माडिकॊळ्ळतक्कद्दु युक्तवॆंबुदु सारभूतार्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Know that both the prakrts and the self are in constant asso- ciation with each other and are beginninglow 7 Know that desire,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Know that (i) Prakriti and Purusha (self), beginningless and uncreated (ii) the causes of bondage like desire, hatred etc originate from Prakriti (iii) Prakriti develops into body and united with self causes bondage (iv) the same Prakriti 'through transformations like modesty' etc gives rise to release.
+</details>
 </details>
 
 संसृष्टयोः प्रकृति-पुरुषयोः कार्य-भेदम् आह --
@@ -126,6 +146,13 @@ The difference in the functions of Prakrti and Purusa in combination is stated -
 हीगॆ ऎल्ला प्रवृत्तिगळू बंधहेतुवे आगलि, मोक्ष हेतुवे आगलि, ऎल्लवू ईतनिगॆ प ति संभर्वा विदि ंभर्वा विद्यॆ श्री ऎंदु परम हितवन्नु श्री कृष्ण भगर्वारॆवरु
 
 उपदेशिसिदरु 1 ९॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Next state states the functional differences of Prakriti and Purusha when united.
+
+(19)
 </details>
 </details>
 </details>

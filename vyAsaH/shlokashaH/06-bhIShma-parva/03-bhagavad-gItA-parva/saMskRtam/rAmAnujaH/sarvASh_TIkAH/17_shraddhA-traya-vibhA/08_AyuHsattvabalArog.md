@@ -47,6 +47,16 @@ Sloka 17.8 17.8
 
 भाष्यार्थवु-सात्विकरिगॆ इष्टवाद आहारगळु सात्विकवादुवु अवुगळु ऎंतवॆंबुदन्नु उपदेशिसुत्तारॆ. पुनरपि- पुनः ई जन्मदलू कूड, सत्वस्य विवर्धनाः, सत्याभिवृद्धियन्नुंटुमाडुवंतवु ; इदरिंद मनसू सह सत्ववि वृद्धियळ्ळदु आगुत्तदॆंदु तोरडिसुत्तारॆ ; सत्व मनःकरणं-सत्यवॆंदरॆ मनस्सु, अन्तःकरणकारं ज्ञानं मनस्सिन कारवाद ज्ञानवु, इह-ई संदर्भदल्लि, ऎंदरॆ आहार शुद्ध भाववन्नु बोधिसुव श्रुत्युप ब्रह्मणवे मॊदलाद इंतह संदर्भदल्लि, सत्व रद्देनोच्यते-सत्वशब्ददिंद हेळल्पडु तदॆ. इल्लि सत्वशब्दक्कॆ औपचारिकवागि ज्ञानवॆंदु अर्थ हेळलु एनादरू साधनवुंटॆ ऎंदरॆ हिंदिन भगवदु प्रमाणवन्नु उदाहरिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8 The foods that promote longevity, mental vigour, energy, health, pleasure and happiness and that are full of (moeet) junces, are rich in fats, have enduring effects and are agreeable, are dear to men characterised by the sattva guna
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** distinction among them
+</details>
 </details>
 
 सत्त्वम् अन्तःकरणम्; अन्तःकरण-कार्यं ज्ञानम् इह सत्त्व-शब्देनोच्यते।  
@@ -112,6 +122,18 @@ Sloka 17.8 17.8
 
 रस्याः-मधुररसोपेताः धिक्यवुळ्ळदादरॆ, ज्ञानविवृद्धि हेतुः-ज्ञानाभिवृद्धिगॆ कारणवागुत्तदॆ. हीगॆ व्याख्यानवन्नु माडिदुदु मुंदिन छांद्योग श्रुतिय उपब्रह्मणवॆंदु भाविसत क्कद्दु. * आहार शुद्ध सत्व शुद्धिः सत्व शुद्ध धृवास्कृतिः (DO 2. २६. २) ऎंब श्रुतिबलदिंद हागॆ व्याख्यानवु ; इल्लि आहारद शुदि यावुदु ऎंदरॆ सात्विकाहारवागि मेलॆ हेळिद आरु दोषगळू इल्लदॆ, भगवन्निवेदित वागि संस्कारवन्नु हॊंदिरुवदे सत्वशब्दक्कॆ व्यवसायवॆंब अर्थवू उंटॆंदु नानार्थवर्गदल्लि हेळल्पट्टिरुत्तदॆ. इंतह आहारदिंद ज्ञानाभि वृद्धि युंटॆंबुदु इल्लि हेळल्पट्टितु. आ ज्ञानवु यावुदु ऎंब अपेक्षॆयल्लि मोक्ष प्राप्तिगॆ बेकाद जीवात्म साक्षात्कार ज्ञानवू, परमात्म साक्षात्कार ज्ञानवू, इवॆरडे ज्ञानगळल्लि मुख्यवादुवु. हीगॆ आयुस्सन्नू, ज्ञान वन्नू वृद्धि हॊंदिसुव सात्विकाहारगळु सात्विकनिगॆ प्रियवादुवॆंदु हेळल्पट्टितु. मुंदॆ बलारोग्य सुखप्रीति विवर्धना ऎंबुदक्कॆ व्याख्यानवन्नु बरॆयुत्तारॆ. बल मत्तू आरोग्यगळिगॆ हागॆये सुखप्रीति गळिगू अविना भावविरुददरिंद, मूलदल्लि ऎल्ला ऒट्टिगॆ समास पदवागि हेळल्प ट्टिरुवदरिंद इवुगळन्नु विंगडिसि बेरॆ बेरॆ द्वंद्व पदगळागि तॆगॆदुकॊंडु भाष्य वन्नु बरॆदिरुत्तारॆ. तथा हागॆये आ आहारगळु बलारोग्ययोरसि विव र्धना-बलवन्नू आरोग्यवन्नु अभिवृद्धिगॊळिसुवंतवुगळु ; बलवॆंदरॆ साम र्थ्यवु, आरोग्यवॆंदरॆ रोगगळिल्लदिरुव दॆशॆयु ; वात पित्त श्रेष्ठ गळाद धातु गळु समवागिरुव दॆशॆयॆंदु आयुर्वेददल्लि हेळल्पडुत्तदॆ. करदोषगळिगनु गुणवागि धातु वैषम्यगळुंटागि रोग प्राप्तवागुत्तवॆ ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+To one associated with the sattva guna, foods full of the quality of the satta become dear And foods full of the quality of the sattva promote mental vigour 'Sattva' (after 'ayus') is the internal organ of sense Knowledge, which is a product of the internal organ of sense, is here (indirectly) referred to by the word, sattva' For the sattva (guna) is the cause of the growth of knowledge, as stated in "From the sattva, knowledge is born "(XIV 17) Even the food which 18 full of the quality of the sattva, is the cause of the growth of knowledge Similarly, they (e, foods full of the quality of the sativa) promote energy and health they also promote pleasure and happiness During the time of digestion, thev, by themselves, promote happiness through the performance of actions productive of happiness They are full of juices, that is, full of sweet juices They are rich in fats, full of oil They are enduring, that is, they give rise to enduring effects They
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The one who is saathvic, foods predominantly saathvic appeal to him ; they promote longevity and satthva Guna 'satthvam' means anthahkarana', the internal organ viz., the knowledge flowing from that organ termed 'satthva' here.
+
+Text 14.17 says 'From Satthva arises knowledge.
+</details>
 </details>
 
 तथा **बलारोग्य**योर् अपि विवर्धनाः; **सुख**-प्रीत्योर् अपि **विवर्धनाः।**  
@@ -158,6 +180,11 @@ they engage in acts which cause stress to others and thus they aid in increasing
 
 वृद्धियन्नुंटुमाडुव आहारगळु ; ई आहारगळु सत्वगुणाभिवृद्धियन्नु हॊंदिसुवदरिंद, लोकद जनर क्षेमार्थवागिरुव करगळन्नु नडॆसुवदरिंद परस्पर प्रीतिजनकगळॆंब भाववु ; हीगॆ परस्पर प्रीतिवर्धकगळु यावाग आदवो, आग परमात्मनल्ल ईतनिगॆ प्रीतियुंटागि, परमात्मन प्रीतियू तनगॆ दॊरॆयुत्तदॆंदू हीगॆ मोक्ष साधनक्कॆ हेतुवागुत्तदॆंदू हेळिदंतायितु. मोक्ष वॆंबुदु परमात्मनिगू जीवात्मनिगू इरुव निरतिशय प्रीतिरूपवादु दल्लवे ?
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Besides knowledge - growth, they promote strength, health, pleasure and happiness (through happiness-orineted actions).
+</details>
 </details>
 
 **रस्याः** मधुर-रसोपेताः; **स्निग्धाः** स्नेह-युक्ताः; **स्थिराः** स्थिर-परिणामाः; **हृद्याः** रमणीय-वेषाः;  
@@ -185,6 +212,23 @@ Sloka
 अनंतर मोक्षार्थिगॆ बेकाद सत्ववृद्धियुंटागुव ज्ञानाभिवृद्धि यु हेळल्पडुत्तदॆ.
 
 रष्या-ऎंदरॆ मधुररसोपेताः-मधुर रसदिंद कूडिदवु ; षड्रस गळल्लि मधुररसवे सात्विकवादुदु. मुंदिन श्लोकदल्लि कट्टाम्लवणगळु राजसगळागि हेळिरुवुदरिंदलू, मधुर रसवे अवुगळल्लि प्रथमदल्लि प्रधान वागि हेळिरुवुदरिंदलू, रस्यशब्दक्कॆ मधुर रसोपेतवॆंब व्याख्यानवु. पंचपगळल्लि भगवन्निवेदनक्कॆ पायिसान्नवु उत्कृष्टवॆंदु हेळिरुवदु अदर सात्विकभावदिंदलॆंदे भाविसतक्कद्दु. आदुदरिंद मधुररसवु सात्विकाहारक्कॆ सेरिदुदु ; स्निग्धाः ऎंदरॆ स्नेहयुक्ता-जिड्डिरुव हालु मॊदलाद पदार्थ गळु, इवू सात्विकगळॆंब भाववु ; स्थिराति ऎंदरॆ स्थिरपरिणामा-देहदल्लिरुव रसरुधिर मांस मेधस्सु, अस्थि, मच्चा, शुक्लगळॆंब एळु धातुगळिगॆ पुष्टिकर वागि अवुगळल्लि स्थिरवागि निल्लुव परिणामगळन्नु ळ्ळवु. मत्तु अवुगळ स्थितिगळन्नु कॆडसदे इरतक्कवुगळागियू इरबेकॆंबुदु सूचितवु ; मद्यवु स्वल्प काल विद्दु ई धातुगळिगॆ तॊंदरॆयन्नुंटुमाडि स्थिरवागि निल्लदॆ हॊरटु होगुत्तदॆ. लवणवु याव परिणामवन्नू देहदल्लि हॊंददे इरुवदरिंद हॆच्चु लवणवु त्याज्यवु, हागॆये हॆच्चु आम्ल वु कॆट्टद्दु, ई सप्तधातुगळ स्थितियन्नु कॆडि सुत्तवॆ, आदुदरिंद इंतवुगळॆल्ला कूडदॆंदु स्थिर परिणामा ऎंब व्याख्या नवु ; हृद्या ऎंदरॆ रमणीय विशेषाः-मनोहरवाद गुणवुळ्ळ पदार्थ गळु ; कण्णिनिंद नोडुवाग जुगुप्पितवागिरकूडदु, कॆट्ट पदार्थगळ स्मर णॆयु बरकूडदु ; रक्तवागि तोरुव कल्लंगडि हण्णु, बेयिसिदरॆ मांसद हागॆ काणबरुव शाखगळु इवुगळॆल्ला हृद्यगळल्लवु ; वासनॆयू जुगुप्पॆय नुंटुमाडकूडदु ; ईरुळ्ळि, बॆळ्ळुळ्ळि, हिंगु, मूलंगि, कोसु मॊदलादवु, इदरिंद कूडदॆंदु हेळिदंतायितु ; एवंविधा स्वत्वमया-ई परियाद सत्वाधिक्यवन्नुंटुमाडुव, आहाराः आहारगळु, सात्विकस्य पुरुषस्य-सात्विका भिवृद्धि हॊंदि जनिसिद पुरुषनिगॆ, प्रिया इष्टवागुवुवु ; इदरिंद इतर आहारगळु आतनिगॆ इष्टवागुवदिल्लवु ऎंबुदू बोधितवु. हीगॆ धरशास्त्रग इल्ल आयुद्वेददलू सात्विकाहारवॆंदु विधिसिरुव आहारगळल्लि सात्विकनिगॆ इष्टवॆंदु हेळल्पट्टितु. ॥ ८ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+are aggreable: they consitute particular instances of what is delight ful. Foods of this kind, which are full of the quality of saltra, are dear to the person characterised by the sattva guna
+
+**Notes:**  
+823. There is another reading 'ramaniya-readh (of beautiful forms) for 'ramaniya-r caha' adopted for the translation  
+824. Sri Sankara would apply the adverb very to all the qualities enumerated.  
+825. Talayaman' is rendered by Sri Sankara as half cooked' to avoid indicating the same lack of flavour which is expressed by galaramark' T. C explains that yama' means also the best element in a thing and that' ydfa- ydmash' may mean something which has lost its vital qualities Verse 12]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+These foods are rich in sweet juices, wholly fatty, substantial, with 'substantial effects.
+
+'Appearing beautiful to the eye, being agreeable, they are rich in satthva guna and appeal to 'saathvic persons (8).
 </details>
 </details>
 </details>

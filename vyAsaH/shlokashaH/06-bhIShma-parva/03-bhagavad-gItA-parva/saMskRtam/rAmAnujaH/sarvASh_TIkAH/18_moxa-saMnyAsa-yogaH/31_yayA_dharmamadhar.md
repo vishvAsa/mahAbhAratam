@@ -41,6 +41,26 @@ Sloka
 
 भाष्यार्थवु-यया - याव बुद्दियंद, पूरैक्कं - हिंदिन श्लोक दल्लि हेळल्पट्ट, द्विविधं धं - प्रवृत्ति निवृत्ति रूपदल्लि ऎरडु विधवाद धरवन्नु तद्विपरीतंच - इदु मूलद अधरंच ऎंबुदर अर्थवु, धरक्कॆ व्यत्यस्तवादु दन्नू देश कालावस्थादिगळल्लि कारंच - आवश्यकवागि माडतक्क काव्यवन्नू, आकारंच - माडबारदुदन्नू, यथावत् - हेगिदॆयो हागॆ नजानाति तिळियु वदिल्लवो, सा राजसीबुद्धि-अदु राजसबुद्धियु, सात्विक बुद्धिय ई प्रवृत्ति निवृत्ति रूप धरगळल्लि काराकारगळन्नू ई धरगळ लक्षणवन्नू, अधरगळ लक्षण गळन्नू विमर्शिसि, यथावत्तागि तिळियुत्तदॆ. हागल्लदॆ भिन्नवागि तिळियुवदु राजसबुद्दि ऎंदु हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+31 That judgement by which one understands otherwise than accurately duty and that which is the antithesis of duty, and also what ought to be done and what ought not to be done, is characterised by the majas, 0 Arjuna (Partha)
+
+That judgement by which one does not understand accurately the two kinds of duties previously mentioned and what is contrary
+
+thereto, as also what ought to be done and what ought not to be done by those devoted to them in different places, times and circumstances that (judgement) is characterised by the rajas
+
+**Notes:**  
+990 While the rajasa judgement appshonda "attributes, the timasa Judgement mistakes the very ground which the attributes inhere An example of rajasa judgement 18 to regard a white conoly a w When the mother-of pearl is mistaken as silver, we have a dase of tomass judgement (PC)  
+891 The will is defined by T C. as a partionlifestation of the buddh, as revealed in firmness of resolution Set Sakare considers it to be a particular function of buddis Research
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The which does not perceive truly what is Dharma and what is Adharma, what ought to be done and what ought not to be done , O that Buddhi is Raajasika.
+
+That Buddhi through which one cannot discriminate exactly the two-fold Dharma already stated and its opposite, what ought to be done and what ought not to be done according to place/time / conditions, that Buddhi is Raajasika (31).
+</details>
 </details>
 </details>
 

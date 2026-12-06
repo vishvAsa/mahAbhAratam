@@ -49,6 +49,18 @@ It was told that no one among people existing at all three times did know HIM an
 
 कॆलवरु द्वंद्ववेनु मोहवेनु इवुगळ समाहारदिंद ऎंदु द्वंद्व समास माडि अर्थ माडिरुत्तारॆ, मोहवे द्वंद्वरूपवादुदरिंद, शीतोष्ण द्वंद्ववॆनिसुव, मोहवन्नुंटुमाडुव वस्तुविनिंद, सत्वभूतानि - समस्त प्राणिगळू, सर्गॆ - ऎंदरॆ जन्मकाल एव - हुट्टुवागले, संमोहवन्नु, यांति - हॊंदुत्तारॆ. अभिप्रायवु चन्नागि व्यक्तवागुवदिल्लवॆंदु भाविसि, श्लोकतात्पर्यवन्नु एतदुक्तंभवति ऎंदारंभिसि हेळुत्तारॆ-इच्छाद्वेष गळे द्वंद्ववागिरुवाग इच्छाद्वेषगळिंद द्वंद्व उंटायितु ऎंदरेनु ? इन्नू जन्मवॆत्तुवदक्कॆ मॊदले इच्चाद्वेषगळॆंदरेनु ? मोहदिंद संमोह उंटागुत्तदॆ ऎंदरेनु ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+27 O foe-fatiguing Arjuna (Parantapa Bharata), through the delusion of the pairs (of opposites) arising from desire and aversion, all beings get into delusion (even) at birth
+
+All beings at birth, even at the very moment they are brought into existence, get into delusion through the delusion (ie, the agency causing delusion) which is decribed as heat and cold and other similar pairs of opposites, and which arises from desire and aversion 366
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O scion of Bharata, through delusion in the form of the pairs of opposites arising from desire and hatred, all living entities are subject to delusion as soon as they are born.
+</details>
 </details>
 
 एतद् उक्तं भवति --  
@@ -102,6 +114,20 @@ The likes or dislikes by themselves are not the dualities. The dualities are hea
 
 । इल्लि अनुसंधेयवु ; इंतह स्वभाववु साधारणवागि ऎल्लरल्लू इरुवदिल्लवु. न तत्त्वभावं किमपि भूतं जायते - मेलॆ हेळिद स्वभाववुळ्ळ प्राणि वर्गवावुदु हुट्टुवदिल्लवु, इति - ऎंबुदीग ई श्लोक तात्पर्यवु. ई संमोहक्कॆ कारणवेनॆ॰दरॆ जन्मा॰तरगळ कर्मवासनॆयु ऎ॰दीग हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This is what is said Among the pairs of opposites like pleasure and pain, in regard to whatever thing made of the gunas, desire and aversion were practised in a series of previous births, that same thing described as the pairs of opposites, on account of its subtle impres- sions, comes into existence as being the object of desire and aversion, and causes delusion to all beings again at the very moment of their birth By that delusion, (e., delusive force) they get into delusion. They come to be such as have by nature desire and
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+So also -
+
+All beings are subject to delusion as soon as they are born due to the sense experiences from pairs of opposites like heat and cold arising out of desire and hatred, which are formed of Gunas described previously.
+
+The Gunas can be related to past experiences of jivas (vaasanaas) manifest again as desire and hatred towards similar objects in every birth of the jiva to follow and it becomes their nature to show love or hatred for such objects instead of experiencing happiness or misery depending on union or separation from Me - unlike a Jnaanin who alone has the nature of feeling happy at union with Me and distress when separated from Me (27).
+</details>
 </details>
 
 तद्-विषयेच्छा-द्वेष-स्वभावानि भवन्ति, न मत्-संश्लेष-वियोग--सुख-दुःख-स्वभावानि।
@@ -133,6 +159,18 @@ Because they come under the sway of such delusion, they reject what is directly 
 आदुदरिंद ऐहिकगळल्ले इच्छॆयु, निरतिशय सुखवन्नुंटुमाडुवुगळल्लि द्वेषवु ऎंदु हेळुत्तारॆ.
 
 ई कर्म वासनॆयिंदले प्राणिवर्गवॆल्ला जन्मवॆत्तुवदरिंद, यावुदरल्लि भोग्यता बुद्धि इरबेको अदरल्लि हागिल्लदॆ, यावुदरल्लि भोग्यता बुद्दि कूडदो अल्लि भोग्यता बुद्दियन्नु माडि, संमोहवन्नु हीगॆ ऎल्ला प्राणिवर्गवू हॊंदुत्तदॆ ; आ कर्मवासनॆयु यद्रूपवॆंदरॆ व्यक्तपडिसिदरु. पूर्वपूर्व जन्मगळल्लि यावुदरल्लि प्रीतियु यावुदरल्लि अप्रीतियु अभ्यसिसल्प ट्टवो तदनुगुणवागि इच्छाद्वेषगळुंटागुत्तवॆ, अंतह कर्मवासनॆयिंदले सम्मोहवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+aversion in regard to these.37 Their nature is not such as to feel happiness and misery (respectively) at union with or separation from Me. The man of wisdom, however, 18 one whose nature is to feel happiness and misery solely on account of union with or separation from Me No being whatever is (ie, few beings are) born with such
+
+a nature
+
+**Notes:**  
+307 The delusion is regarding as enjoyable that which is not worthy of enjoyment and as hateful that which does not deserve to be hated (T C)  
+368 See the conimentary on VII 16.  
+389 The primary meaning of vrata 18 concerned with the determination of the mind (TC.).
 </details>
 </details>
 

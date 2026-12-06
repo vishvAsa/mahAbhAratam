@@ -118,6 +118,28 @@ A doubt arises here – though with desire for fruits, when one is performing ka
 
 प्रकृत ऎंदु एतक्कॆ हेळल्पट्टितॆंदरॆ, ब्रह्म शब्दक्कॆ मूलप्रकृति ऎंदु अदक्कॆ बृहत्व गुणविरुव मूलक अनेक कडॆ प्रयोगविद्दरू अदे इंद्रिय रूप विकारवन्नू परिणामवन्नू हॊंदलारदु ; त्रिवृत्करणादिगळिंद विकृति यागि कॊनॆगॆ इंद्रियगळागि परिणमिसबेकु. इदन्नु तिळिसुवदक्कागि हागॆ व्याख्यानवु ; फल सण्णं त्या - फलदल्लि संबंधवन्नु त्यजिसि, नैवकिंचित् रोमाति - नानु एनॊंदु कार्यवन्नू माडुवदिल्लवॆंदु, यः काणि करोति - याव कर्मयोगियु कर्मगळन्नु माडुत्तानो, इल्लि कर्माणि करोति ऎंदु हेळिदुदरिंद, “ का शास्त्रार्थवात” ऎंब शारीरक सूत्र दल्लि हेळिरुव अर्थद प्रकार ई आत्मनिगॆ कत्रत्ववेनू तप्पिद्दल्लवु; आदरू अनुसं धान मात्र इंद्रियगळु तम्म तम्म विषयगळल्लि तन्न कर्मानुसार प्रवर्तिसु इवॆ ; इदु तन्न स्वरूपतः नडॆदुदल्लवॆंब भावनॆ मात्रविरबेकॆंब तात्पर्यवु. मूलदल्लि क करोति ऎंदु एकवचनवु, हिंदिन श्लोकगळल्लि हेळिद पश्यन्, शृण्वन्, स्मृशन्, जिघ्रन् इत्यादि समस्त व्यापारगळन्नू ऒट्टु कूडिसि हेळिद जात्येक वचनवॆंदु तोरिसुवदक्कागि व्याख्यानदल्लि यः काणि करोति ऎंदु बहुवचन प्रयोगवु, नैव किंचित्त रोमिति यः कराणि करोति ऎंबल्लि नैव किंचिरोमि ऎंदु हिंदॆ हेळिदुदन्नु इल्लि तरलु कारणवेनु ऎंदरॆ, ब्रह्मण्याधायकराणि ऎंबुदरिंदले आर्थवागि तोरुवदॆंदू, प्रकरणवॆल्ला अंतह अनुसंधान विषयवॆंदू, प्रदर्शिसुवदक्कागि हागॆ अनुवादवु. हीगॆ र्य कराणि करोति, सः - अवनु, प्रकृति संस्कृष्टतया वर मानोपि - शरीरेंद्रियादिगळ रूप प्रकृतियिंद संबंधिसिकॊंडु इरुवादरू, प्रकृत्या त्माभिमानरूपेण - प्रकृतिये आत्माऎंब अभिमानरूपवाद, बद्ध हेतुना पापेन - संसारबंधक्कॆ कारणभूतवाद पापदिंद, न लिप्यते - लेपिसल्पडुव दिल्लवु. हेगॆंदरॆ. पद्म पत्र निवांभ सा ऎंदरॆ यथा - हेगॆ, पद्म पत्र कमलद ऎलॆयु अंभसा संस्पष्टमपि - नीरिनॊंदिगॆ संबंधिसिकॊंडे इद्दरू न लिप्यते - नीरिनिंद लेपिसल्पडुवदिल्लवो, तथा - हागॆये ई आत्मनू कूड, न लिप्यते - अंतह देहात्माभिमानदिंद बंधकरूपवागिरुव कर्मगळिंद लेपि सल्पडुवदिल्लवॆंबर्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+10 Whoever, having made over (all) works unto the brahman (or the prakrts) and having given up (all) attachment, performs work, he is not stained by sin, (even) as the lotus leaf is not (wetted) by water
+
+Here by the word, 'brahman', the prakṛts is mentioned.229 For later on He (Sri Krona) will say "The womb (from which the uni- verse 18 born) 18 that great brahman of Mine" (XIV 3) While the prakrts remains in the form of the senses, since the senses are particular modifications of the prakrts, whoever, as taught in the passage beginn. ing with "Even though he is seeing, hearing (V 8), makes over (all) work to the brahman (or the prakrtı), gives up attachment and engaged himself in (varied) activities, thinking, "I do nothing at all" -such a person, even though he remains in contact with the prakṛts, is not stained by the sin which is the cause of bondage and which is of the form of considering the prakṛts (or the body) as the self "As
+
+lotus leaf by water" the meaning is that he is not stained(by karma) even as the lotus leaf, though in contact with water, is not stained (or wetted by water).280
+
+**Notes:**  
+230 This verse is intended to answer the following doubts (1) whether there is no sin in doing actions with desire for fruits and with the feeling that one is not doing anything, (11) whether there is any use, if one is really the agent, in ascribing the agency to limiting conditions; and (iii) whether contact with the prakris will not lead one to mistake the body for the soul, even when meditating thus (T C.).  
+231 Sri Sankara understands bynashiki ants' the peace of moka, which arises out of devoted discipline progressing through the stages of purity of mind, attainment of knowledge, renunciation of all works and devotion to knowledge.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** One who performs acts attachment, surrendering all actions to denotes Prakriti here) is untouched by sin, as a lotus leaf by water kevalir indriyair api
+
+Here the term Brahman stands for Prakriti as will be seen in 14.3 later: 'My womb is the great Brahman (Prakriti)'.
+
+As stated in 5.8, the one while seeing, hearing, etc. thinks that all actions originate from Brahunan (Prakriti); thinks that 'I am doing nothing'.
+</details>
 </details>
 
 **स** प्रकृति-संसृष्टतया वर्तमानो ऽपि प्रकृत्यात्माभिमान-रूपेण बन्ध-हेतुना **पापेन न लिप्यते**।
@@ -197,6 +219,13 @@ Just as a lotus leaf is not wetted by water, actions do not affect or defile a p
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि प्रकृति संसर्गवे निंदिसल्पडलिल्लवु. करुणासागरनु बहु कृपॆयिंद नमगॆ करण कळेबरयोगवन्नु दयपालिसिरुत्तानॆ. तन्मूलकवागि प्रारब्ध कर्मवन्नु कळॆदुकॊंडु उपायानुष्ठान माडि, तन्नन्नु हॊंदलि ऎंब प्रेमातिशयदिंद दयपालिसिरुत्तानॆ. संसारसागरवन्नु दाटुवदक्कागि बहु प्रीतियिंद दयपालिसिदुदु, काय नौ शरीरवॆंब नावॆयु ; ई बंधदिंद तप्पिसिकॊळ्ळुवदक्कागि अदन्नु कॊट्टिरुवदरिंद, ननगॆ देहवु निंदवल्लवु. हीगॆ प्रकृतिय संबंधवु ननगॆ आवश्यकवागिद्दरू, अदु नम्मन्नु लेपिसद हागॆ नावु वर्तिसतक्कद्दागिरुत्तदॆ. पद्मपत्रक्कॆ स्वाभाविकवागि नीरु आंटुवदे इल्लवु. नमगादरो हागल्लवु. प्रकृतियु नम्मन्नु बहु सुलभवागि लेपिसि बिडुत्तदॆ. आदुदरिंद जागरूकरागि अदर प्रवृत्तिगळु नमगॆ अंटदहागॆ नोडि कॊळ्ळबेकु. इदक्कॆ अत्मन यथार्थ स्वरूपानुसंधानवू, नावु माडुव कर्मगळल्लि फलाभिसंधिराहित्यवू, इवॆल्ला प्रकृति कृत कर्मवु लेपिसदिरुवदक्कॆ परमौषधवॆंदु हेळुव प्रकरणनागिर तर ई अभिप्रायवे मुंदिन श्लोक दिंदलू व्यक्तवु १oll
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Such an one despite being in contact with Prakriti remains untainted by it just like a lotus leaf is not drenched by water.
+
+He does not identify himself with the body (10).
 </details>
 </details>
 </details>

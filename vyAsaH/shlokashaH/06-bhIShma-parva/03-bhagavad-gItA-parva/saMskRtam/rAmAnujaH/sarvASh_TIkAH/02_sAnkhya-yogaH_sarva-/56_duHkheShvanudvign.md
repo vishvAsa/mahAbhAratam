@@ -58,6 +58,11 @@ He has no longing to enjoy pleasures, i.e., even though the things which he like
 
 दुःख-शब्दवद् एवात्र सुख-शब्दस्यापि हेतु-परतां तत्रापि पृथङ्-निर्दिष्ट-राग-विषयाद् विलक्षणतां चाह -- **प्रियेषु सन्निहितेष्व् अपीति**।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+56 He whose mind is not distressed amidst painful experiences, who is free of the desire to enjoy pleasures and who is devoid of longing, fear and anger-he is called a sage of steady understanding
+</details>
 </details>
 
 **वीतराग-भय-क्रोधः** --  
@@ -126,6 +131,30 @@ Also चेतनान्तर says क्रोध will not happen for ones o
 
 विशेषवाद आशॆयु, प्रियविश्लेषा प्रियाग मन हेतु दर्शन निमित्त दुःख, भयं - प्रियवादवर अगलिकॆ मत्तु अप्रियवादुदर संभव, इवुगळ कारण ज्ञानदिंदुंटाद दुःखक्कॆ भयवॆंदु हॆसरु, इदरिंद शरीर कंपनादिगळु उंटा गबहुदु, तहितः - इदल्लदिरुववनु, प्रिय विश्लेषा........ क्रोधः - प्रियवादु दर अगलिकॆ, अप्रियवादुदर प्राप्ति इवुगळिगॆ कारण भूतनाद बेरॆ चेतननन्नु हॊंदिद दुःखक्कॆ कारणवाद तन्न मनोविकारक्कॆ क्रोधवॆंदु हॆसरु ; ऎंदरॆ ऒब्बनु तनगॆ प्रिय विश्लेषक्कागलि अप्रिय प्राप्तिगागलि कारणभूतनागिद्दनॆ, अद क्कागि आतनिगॆ दुःखवन्नुंटुमाडबेकॆंब तन्न चित्र विकारक्कॆ क्रोधः शिट्टॆंब हॆसरु तन्न हितः अदिल्लदवनु, इल्लि प्रियविश्लेषा प्रियाग मनक्कॆ हेतुभूतवाद चेत नाय्तरगत ऎंदु, कारणवाद बेरॆ चेतनन विषयदल्लि उंटागुव मनोविकार वॆंदु एकॆ व्याख्यानवु ऎंदरॆ, मुळ्ळु कालिगॆ तगलुवदु, कंभवु तलॆगॆ तगलुवदु, इत्यादि अचेतनगळ मूलकवू दुःखप्राप्तियुंटादरू अंतह अचेतनगळ विषय दल्लियारू कोपिसुवदिल्लवु; आदुदरिंदले चेतनांतरगत ऎंदु अचेतनवन्नु व्यावरिसुवदक्कागियू, चेतनन विषयदल्ले क्रोधवॆंदु तिळिसुवदक्कागियू, हागॆ व्याख्यानवु, अचेतन विषयदल्लि कोपिसुववनु ज्ञान शून्यनाद हुच्चनॆंदु हेळ ल्पडुवनु, चेतनास्तरवॆंदु हेळिरुवदरिंद बेरॆ चेतननिंद तनगॆ पीड प्राप्तवा गलि, अथवा इतर दुरारिय विषयदल्लागलि क्रोधवुंटागबहुदॆंदु सूचितवु. आदरॆ तन्न विषयदल्ले तनगॆ क्रोधविरुवदिल्लवो? ऎंदरॆ अदू क्रोधवागुवदिल्लवु, तन्न कॆट्ट प्रवृत्तिगागि तन्नन्ने निंदिसिकॊळ्ळबहुदु. आत्महत्यॆ माडिकॊळ्ळुववनु तन्न विषयद क्रोधदिंदल्लवो ऎंदरॆ अदू क्रोधवल्लवु, लोकापवाद, विशेष दुःख, अवमानादिगळन्नु सहिसदे इरोणदरिंद; आदुदरिंदले चेतनांतर वॆंब व्याख्यानवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Even when there are causes for grief like separation from beloved persons, his mind is not distressed he is not afflicted by misery He is free of the desire to enjoy pleasures that is, even though the objects of his desire are near at hand, he has no desne (for them) He 18 devoid of longing, fear and anger Longing is the desire for thungs not yet attained he 18 devoid of this Fear is the misery ansing from
+
+the perception of causes which will bring about separation from what 18 beloved or meeting with what is undesirable: he is free of this Anger 18 an agitated state of one's mind which is productive of misery, and which is directed against another sentient being who has been instru- mental in bringing about separation from what is beloved or meeting with what is undesirable he (se, the sage of steady understanding) is free from this 82
+
+A sage of this description, who is given to constant meditation on the self, is said to be of steady understanding
+
+Then the next stage below (this) is mentioned
+
+**Notes:**  
+82 This state is known as ekendriya, concerned with (the disciplining of) a single organ of sense, namely, the internal sense or the faculty of attention Other senses having been subdued, the internal impression left by previous experiences is still able to produce in the mind faint longing or regret Thus, says TC, desire and aversion still remain like fire hidden by ashes Some writers on the practice of yoga view this state as concerned with the efforts to control desire for honour, aversion towards dishonour and such other mental passions  
+83. What is described here corresponds to the vyalsreka stage, where un destroyed desiros are differentiated from destroyed desires The former are discerned when one rejoices in their accidental fulfilment or gets vexed at any hindrances thereto This leads to efforts towards their eradication Verse 60]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He whose mind is not disturbed by sorrows, who has no longing for pleasures and who is free from passion, fear and anger, he is called a sage of 'firm wisdom'
+
+'Anudvigna manaah' means with grief arising out of separation he is not disturbed; he has no longing for pleasures even though things he likes are in close proximity; he is free from longing for objects he is yet to get, and anger which is a disturbed state of one's mind aimed at another sentient being who is the cause of separation from the beloved; free from fear which is knowledge of factors like separation
+
+from the beloved or encountering that which is not desirable.
+</details>
 </details>
 
 एवम्भूतो **मुनिः** आत्म-मनन-शीलः **स्थितधीः** इत्य् **उच्यते**।  
@@ -150,6 +179,13 @@ A sage of this sort, who constantly meditates on the self, is said to be of firm
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 एवं भूतः - इंतह, मुनिः ऎंदरॆ आत्म मननशीलः - तन्न आत्मवन्नु कुरितु मनन माडुत्तिरुववनु, स्थितधीरितुच्यते - स्थितप्रज्ञनॆंदु हेळिसिकॊळ्ळुवनु. हिंदिन श्लोकदल्लि हेळिद वशीकार संज्ञा अवस्थॆयल्लि संपूर् वाद वैराग्यवु; इदु दुःख इदु सुखवॆंब ज्ञानवॆ इल्लद अवस्थॆयु; आत्म साक्षा ताररूपवाद आनंददल्लि मग्ननागि, सर्व कामगळन्नू सवासनवागि त्यजिसुव अव यु. ई श्लोकदल्लि हेळिरुव अदर हिंदिन अवस्थॆयाद ई एकेंद्रियावस्थॆ यल्लादरो वासना स्वल्प मट्टिगॆ अनुसरिसि बरुत्तदॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He is free from all these.
+
+Such a sage who constantly meditates is said to be of firm wisdom (56).
 </details>
 </details>
 

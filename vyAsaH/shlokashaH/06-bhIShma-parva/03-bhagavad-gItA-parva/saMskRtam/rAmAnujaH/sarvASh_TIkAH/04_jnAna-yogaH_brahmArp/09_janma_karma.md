@@ -90,6 +90,22 @@ This is a very important aspect in our siddhanta. How the teaching of avatara ra
 
 भाविसिदवनागि, इदरिंद भक्तिरूपापनदॆरॆयाद परभक्तियुंटागिरुव अव यु हेळल्पट्टितु; मदेकचित्त - नन्नॊब्बनन्ने चित्रदल्लि उळ्ळवनागि, इद रिंद परज्ञानदॆ यु हेळल्पट्टितु कमेव प्राति नन्नन्ने हॊंदुवनु, हीगॆ हेळिदुदु गीताशास्त्रद सारभूतार्थवाद “मन्मनाभव मद्दक्कॆ मद्या जीमां नमस्करु । मावैइसि कौनय”(१.९-३४ १८६५) ऎंदु पदेपदे हेळल्पट्ट उपदेशवन्नु मनस्सिनल्लिट्टु ऎंदु भाविसतक्कद्दु. बहुस्यां प्रजा येय (तै. आ. ६, २) ऎंब शुनुसार स्वरूपतः सर्ववन्नू व्यापिसिरुव सृष्टि यु इल्लि हेळल्पडलिल्लवॆंदू, रूपतः - सृष्टिये इल्लि हेळल्पट्टितॆंदू तिळिसु वदक्कागि भाष्यदल्लि, मदसाधारणं मम जन्म वॆंदु व्याख्यानमाडिरुत्तारॆ. मूलद कर शब्दवु पुण्य पापरूप कर्मवन्नु बोधिसुवदिल्लवॆंदू तिळिसुवद क्कागि चेष्टितवॆंदु वाख्यानवु. तत्त्वतः ऎंदु हेळिरुवदरिंद संशय विपर्य यगळु यावुदू इल्लदॆयू मिथ्यात्व मॊदलादवुगळन्नु आरोपणॆ माडदॆयू हेगिदॆयो हागॆ यथार्थवागि ऎंब भाववु. त्या देहं ऎंदु मूलदल्लि रुवदक्कॆ प्रारब्ध कर्मांत्यदल्लि उंटागुव देहवन्नु बिट्टु ऎंदरॆ मुंदिन जन्म गळल्लि प्रारब्ध कर्मवु संबंधवन्नुंटुमाडुवदरिंद वरमान देहं परि त्यज्य ऎंदु व्याख्यानमाडिरुत्तारॆ. मूलदल्लि पुनर्जन्म नैति ऎंबुदरिंद अनिष्ट निवृत्तियू, मामेति ऎंबुदरिंद इष्ट प्राप्तियू हेळल्पट्टवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+9 He who really knows thus My divine birth and work does not obtain rebirth after giving up the body He reaches Me, O Arjuna!
+
+He who knows really the life and work of Myself to be intended solely for protecting the good and making them take refuge in Me, and to be divme, e, supernatural, and peculiarly Mine, (of Myself) who am free from the birth which is due to karma and is characterised by contact with the prakrts made of the undesirable three gunas, and who am endowed with all auspicious qualities such as lordship over all, omniscience, capacity to will the truth etc --such a person (who knows really My life and work), after giving up the present body, does not get rebirth, but obtams Me only Through knowledge of the truth about My divine birth and work, all the sins that stand in the way of his resorting to Me are destroyed In this birth alone, he takes refuge in Me in the manner already stated, and having Me only as the object of affection and thinking only of Me, obtains Me alone 177
+
+He (Sri Krsna) says (again) the same thing
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, He who knows thus My divine birth and activities, is not reborn after leaving the body, but he comes to Mc.
+
+Thus he who understands Me thus: as not given to births caused by tri-guna Prakriti which produces evil bondage; characterised by Sarveshvarathva, sarvjnathva and sathya sankalpathva (of true resolve), and other auspicious qualities; protecting virtuous and destroying the evil ones - that is, he who knows truly My actions, supernatural as also special to Me, he after relinquishing his body will never be born, but will attain Me only.
+</details>
 </details>
 
 मदीय-दिव्य-जन्म-चेष्टित-याथात्म्य-विज्ञानेन  
@@ -151,6 +167,19 @@ These are all answered in this part of the Bhashya here. मदीयदिव�
 हीगॆ वरमान देहं ऎंदु व्याख्यान माडदिद्दरॆ, प्रारब्द करवु पूरैसलु मुंदॆ इन्नू जन्मगळ मूलक बंद देह ऎंबर्थवु उंटागुत्तित्तु. आ अर्थवल्लवॆंदु तिळसुवदक्कागि वत्र मानंदेहं ऎंदु व्याख्यानमाडुत्तारॆ. ई अवतार रह स्यद यथार्थ ज्ञानदिंद उपासनक्कॆ प्रति बंधकगळाद समस्त अनिष्ट निवृत्ति युंटागुवदरिंद, उपासनवु संपूर्णतॆयन्नु हॊंदि, परब्रह्म साक्षात्कार उंटागुवदरिंद ई जन्मावसानदल्ले मोक्ष प्राप्तियुंटागुत्तदॆंब भाववु. आदरॆ प्रारब्ध कर्मवु भोगादेव क्षयः ऎंदिरुवाग, ई जन्मांत्यदल्ले मोक्ष हेगॆ? ऎंदरॆ मदीय ऎंदारंभिसि उत्तरवन्नु हेळुत्तारॆ. तन्न जन्म मत्तु चेष्टितगळ विज्ञानदिंद उपासनवु कैगूडि ई जन्मदल्ले मोक्षप्राप्ति युंटागबहुदु ऎंब तात्पर्यवु प्रारब्धानुगुणवागि मुंदिन जन्मपा सिगॆ कारणविद्दरू, उपासन पौल्यदिंद ई जन्मद अवसानदल्ले मोक्ष उंटागुत्तदॆंबुदक्कॆ प्रमाण उंटो ऎंदरॆ विष्णु पुराणदल्लि (६, ७. ३४, ३५) उपासकरु ऎरडु विधवॆंदु विभागिसि, योग युक्तिगॆ ई ऒन्मवाद ऒडनॆये जन्मांतरॆ रसतो मुक्ति पूत्वस्य जायते” ऎंदु उत्तर जन्मगळाद
 
 नंतरवॆंदु हेळि, विनिन्न समाधि ऎंदु साक्षात्करिसिद परमात्मस्वरूपवुळ्ळ योगिगादरो,, “विनिष्टन समाधिस्तु मुक्तिं तव जन्मनि । प्राति योगि योगाग्नि दग्ध कर्मचयोजचिरात् ॥ आ जन्मावसानदल्ले मोक्ष वॆंदु हेळल्पट्टिरुत्तदॆ. आदुदरिंद अवतार रहस्य ज्ञानद माहात्रॆयु आ देहावसानदल्ले उपासन प्रतिबंधकगळ नाश मूलक योग विनिष्पत्तियन्नुंटु माडि मोक्षवन्नु कॊडुत्तदॆंब तात्पर्यवु. इदरिंद उपासनोपायवन्नु विधिसुव शास्त्रक्केनू वैयर्थविल्लवु. हीगॆ वैयर्थविल्लवॆंदु तिळिसुवदक्कागि भाष्यदल्लि यथोदित प्रकारेण मामात्य ऎंदु प्रयोगिसिरुत्तारॆ. योगद पराकाष्मा दॆसॆयन्नु ई जन्मदल्ले हॊंदुवनॆंबभिप्रायवन्नु मदेक प्रियः मदेकचित्र ऎंदु विवरिसिरुत्तारॆ. मदेक प्रियः ऎंबुदरर्थवे मुंदॆ गी. ७. १७ नॆय श्लोकदल्लि “प्रियोहि ज्ञानिनोज तरं आहं” हेळल्पडुत्तदॆ. मदेकचित्र ऎंब अभिप्रायवु "मव मन आध (गी. १२-७) ऎ॰बल्लि हेळल्पट्टितु. वदेक प्रियः मदेकचित्त ऎंदु हेळिरुवद रिंद मुमुक्षुविगॆ अन्य देवता भजनवु सर्वात्मना कूडदॆंबुदू वदेकचित्त वाद समाध्यवस्थॆये योगद परमावस्थॆ ऎंबुदू एर्पट्टितु. ॥९॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+177 The knowledge relating to divine incarnation, when combined with loving meditation on God, helps in winning salvation quickly One who practises meditation without such knowledge will have to wait till all the births required by his prarabdha-karma are undergone  
+178 This verse has to be understood in the light of the commentary on the previous verse. Hence man mayah' has to be taken as those who think pri marily of the Lord TC points out that the mayat affix here signifies abundance (Sri Sankara interprets the word as referring to the knowers of the Brahman who realise the identity between themselves and the Lord) Madbhava' has to be understood as the enfranchised condition of the soul, in which many characteristics of the Lord such as freedom from sin are obtained Compare XIV 2  
+179 TC notices a reading,' dhimatam agresară eva' (instead of evark") It would mean that none but the foremost among the wise could understand the mystery of the divine incarnation.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Knowing 'My divine births and acts' all his sins which obstruct his taking refuge present in Me are destroyed' - he reaches Me in this birth itself (9).
 </details>
 </details>
 

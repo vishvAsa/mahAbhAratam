@@ -112,6 +112,26 @@ Here though the षष्ठीविभक्ति as मे, it culminates in
 
 जडपदार्थदॊंदिगॆ सेरिसुवदु न्यायवे ? जडप्रकृतिय ऎंटु स्वरूप विका रगळुळ्ळ विकृतिगळल्लि स्वरूपविकारविल्लद जीवतत्ववन्नु सेरिसि हेळबहुदे ? आदुद रिंद प्राणिवर्गवे जीवभूतां ऎंबुदरिंद हेळल्पट्टितॆंदु भाविसुवुदे युक्तवागि तोरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+4 Earth, water, fire, ether, manas, buddhi (or the principle called mahat) and also abankara (or the principle of egoity)-this prakru, thus divided into eight (principles), 18 Mine
+
+Know that the prakrt (or material cause) of this universe which exists in the form of varied and hmitless objects of enjoyment, means of enjoyment and places of enjoyment, and which is divided eightfold in the forms of earth, water, fire, air, ether and such other things834 having smell and other characteristic attributes, in the forms of manas and such other organs of sense, and in the forms of the principles, mahat and ahankara 335(know that this prakrti) belongs to Mo
+
+**Notes:**  
+333 Prakris here may mean the material cause of the things in the world, or the primordial prakrts whose evolutes are the eight things mentioned (T C)  
+334. The mention of and such other things' after ether' is a reference to the tan matras (TC) Sri Sankara understands the eight forms of the prakrts to be the five tan matras, ahankara which is the cause of manas and 18 referred to as manas, mahat which is the cause of ahankara and is referred to as buddhs and avyakta which 18 the primal cause and referred to as ahankara  
+335 In this Sankhyan chain of the evolution of the universe, mahat is that evolved condition of matter in which it is first made manifest and able to produce the material things making up the universe Ahankara in which the tendency for individualisation in matter appears for the first time, evolves from mahat  
+336. Sri Madhva takes the higher prakris to be Śri who is of the form of -consciousness.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Earth, water, fire , air, ) and ego- these constitute My fold sense
+
+22071 Know that Prakriti which is the material cause of this Universe comprising countless and wonderful objects and places of enjoyment is divided into the eight-fold constituents which are earth, water, fire, air, ether, and Manas/ sense organs / Mahat / ego sense having attributes like smell, taste, etc., All these belong to Me (4).
+</details>
 </details>
 </details>
 

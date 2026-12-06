@@ -54,6 +54,16 @@ But some, namely, those who are not alified for Karma Yoga etc., for realising t
 
 हॊंदि परमात्मनन्नु उपासिसुत्तारो, तेपि - अवरुगळू कूड, आत्मदर्श नेन - आत्मसाक्षात्कारदिंद, मृत्युमतितर, संसार बंधवन्नु दाटुवरु. मूलदल्लि तु शब्दवू, अजानन: ऎंब प्रयोगवू इरुवदरिंद, करॆयो गादिष्टु वलोकन साधनेषु अनधिकृत ऎंब व्याख्यानवु. हिंदॆ * उपदेश निते ज्ञानं ज्ञानिन सत्यदर्शिनः”(१,४.३४)ऎंदु इरुवदन्नु मनस्सिनल्लिट्ट, आन्नेभ्यः श्रुत्वा ऎंबुदक्कॆ तत्त्वदर्शि भोज्ञानिभ्यः ऎंब व्याख्यानवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+25 But some others, not knowing thus, hear from others and meditate They also cross beyond death So too, those who are devoted to hearing (the true teaching)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Some perceive the Supersoul within the self (body) by meditation by the self (mind), others through saankhiya Yoga, and still others by Karma Yoga.
+</details>
 </details>
 
 ये **श्रुति-परायणाः** श्रवण-मात्र-निष्ठाः, ते **च** श्रवण-निष्ठाः पूत-पापाः क्रमेण कर्म-योगादिकम् आरभ्य **अतितरन्त्य् एव मृत्युम्।**
@@ -79,6 +89,16 @@ It means that those who are devoted to what they hear only, even they, intent on
 इंतह ज्ञान शून्यरिगू सह ज्ञानिगळाद तत्वदर्शिगळिंद आत्म ज्ञानोत्पत्तियुंटागि, कर्मयोगादिगळल्लि प्रवृत्तियुंटागि मृत्युसागरवन्नु दाटुत्तारॆंब तात्पर्यवु, ये श्रुति परायणः - यारू हीगॆ तत्त्वदर्शि गळ मूलक उपदेशवन्नु हॊंदुवदरल्लि मात्रनिरतरो, एतेच श्रवण निष्ठाः - ई उपदेशवन्नु केळुवदरल्ले निष्ठॆयुळ्ळ इवरू सह, पूतपा पाः - भक्ति योगारंभक्कॆ प्रतिबंधकगळाद पापगळॆल्ला तोलुगुवदरिंद परिशुद्धराद वरागि, क्रमेण - उत्तरोत्तर, करयोगादिकं - करयोगवे मॊदलादवु गळन्नु, आरभ.आर॰भिसि अतितर नॆव मृत्युं भक्तियोग निष्ठरागि संसार वन्नु दाटुवरु ऎंबुदु सिद्धवु, अपिसबाच्च. मूलदल्लि तेपि ऎंबल्लि आपि शब्द विरु वरिंदलू, पत्वभेदो मेलिनिंद कॆळक्क मॆट्टलु मॆट्टलागि मॊदलु भक्तियोग निष्ठनन्नू, अनंतर ज्ञानयोग निष्ठनन्नू, अनंतर करयोग निष्ठनन्नू ईग अदक्कू अशक्तनागिरुववनन्नू, कुरितु क्रमवागि हेळिरुव भेदवु, हीगॆ नाल्कु विध अधिकारिगळल्लिरुव व्यत्यासवु, अवगवते - तोरिबरुत्तदॆ. श्री यतिवारु ऎरडु वाक्यवागि अन्वयिसिरुत्तारॆ. श्री देशिकरवरु ऒंदे वाक्यवागियू अन्व यिस बहुदॆंदु हेळुत्तारॆ. अदन्ननुसरिसि दासनु प्रति पथार्थ बरॆयुवाग अन्वयिसिरुत्तेनॆ. श्री यतिवररु ई अनैतु ऎंदु हेळल्पट्ट अधिकारिगळन्नु ऎरडु विधवागि विभागिसिरुत्तारॆ. पूरार्धदल्लि हेळल्पट्टवरु श्रुत्वाउपासते ऎंदु हेळिरुवदरिंद आचारोप देशवन्नू हॊंदि करयोगवन्नु आरं भिसि, आत्मज्ञानवन्नु हॊंदुववरु ; उत्तरार्धदल्लि अंतह उपासनॆयन्नु इन्नू आरंभिसदॆ इन्नू श्रवण मात्र निष्ठरु, श्रुतिपरायणा ऎंबुदरिंद हेळ
 
 ल्पट्टरॆंब भावव, ऒ॰दे विध अधिकारिगळॆंदु अर्थमाडिदरू प्रत्यवायवु तोरि बरुवदिल्लवु ; इब्बरू श्रुतिपरायणरे श्रुतिपरायणरॆंदरॆ; श्रुति ऎंदरॆ उपदेश श्रवणवन्ने, पर - श्रेष्ठवाद, अयन वॆंदरॆ गतियागि उळ्ळवरॆंब र्थवु. अंतह तत्वज्ञराद आचाररिंद उपदेशद महिमॆयन्नु, पूत पापा” ऎंदरॆ उपायार॰भक्कॆ प्रतिबंधकवाद, पाप निवृत्ति मूलक पारिशुद्ध वन्नुंटुमाडुवदॆंबुदर मूलक प्रदर्शिसिरुत्तारॆ; पूतपापरागदॆ भक्ति योग निष्ठॆयू, मृत्युसागरतरण इल्लवॆंब भाववू, इल्लवॆंब भाववू, सूचितवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But others, that is, those who are not qualified for karma-yoga and other means for seeing the self, hear from others who are possessed of knowledge and seers of truth, and meditate (on the self) with the help of karma-yoga and similar means They too cross beyond death Those who are devoted to hearing are those who are devoted only to hearing Even they, devoted to hearing and (thereby) freed of sins, duly begin the practice of harma-yoga and other such means and (n due course) certainly cross beyond death By the word, 'too' (ap) difference in stages 18 to be understood (among the various types of persons striving to see the self )886
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those who are still unable to follow Karma Yoga listen to Jnaanis meditate on the self either through Karma Yoga / Jnaana Yoga / Bhakti Yoga - They too cross the path of birth and death, that is, those who are devoted to listening to 'upadesha' devoid of evils, begin Karma Yoga etc in due course and pass beyond death, (25).
 </details>
 </details>
 
@@ -110,6 +130,11 @@ Now, in order to teach the contemplation on the distinctness of the self conjoin
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ पूत पापरिगेनॆ प्रकृति संबंध क्रमेण तॊलगुवदु ; अदु उपायानु ज्ञानदिंदले ऎंब भाववन्नु सूचिसुवदक्कागि “क्रमेण करयो गादिक मा रभ” ऎंब प्रयोगवु. हीगॆ अधिकारगळन्नु हिंदिन श्लोकदल्लू ई श्लोकदल्लू पृथक्करिसि हेळिदुदु, उपाय भेद बोधकवॆंदू, कर्मयोगवू साक्षादुप यवु ऎंदू ऎल्लि तिळियुवरो ऎंब शज दिंद, परभेदोऽवगम्य ते ऎंदु हेळल्पट्टितु. पक्षभेद ऎ॰बुदरिंद ई उपायक्कॆ कर्म योगवु अंग वागि कॆळगिन मॆट्टिलॆंदू मत्तु भक्तियोगवु - वैकुंठवन्नु कुरितु हत्तुव मेलनॆय मॆट्टिलु ऎंबुदू सूचितवु, कषाये करभिः प ततो ज्ञानं प्रवत्रते ऎंब प्रमाणार्थवु बोधिसल्पट्टितु. इल्लि ज्ञानं ऎंदरॆ परमात्म साक्षात्कारवन्नु कॊडुव उवासनॆयु. “प्रायण भक्तियोगेन सत्संगेन विनोद्धव । नोपाय विद्यते सम्यक्षायणं हि सतामहम् ॥ ५ ऎंब भागवत श्लोकवु अनुसंधॆ यवु. ॥२५॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Then, in order to explain how to meditate on the discrimination of the self associated with the prakrts (from that prakrts), He (Sri Krana) says that all beings, moving and unmoving, are sprung from the association between the intelligent (self) and non-intelligent (matter)
 </details>
 </details>
 </details>

@@ -96,6 +96,39 @@ Kathopanishat and taittiriya also. Some say this is to generate वैराग�
 
 स्वल्पवू इल्लदॆ, कल्याणगुणगळिगॆ मुख्याश्रयनागिरुवदरिंद, आत्यस्तोत्र र्पॆण विसजातीयस्य भगवतः - निरतिशयवाद उत्कर्षविरुवदरिंद अवुगळ गिंत विलक्षणनागिरुव भगवंतन, पुरुषोत्तमंच- पुरुषश्रेष्ठतमत्ववन्नू वु मारभते - हेळल, प्रारंभिसल्पडुत्तदॆ. श्रीयामुन मुनिगळ सह श्लोकदल्लि ऒंदे विषयवु हेळिरुवाग श्री भाष्यकाररु ऎरडॆंदु हेळिदुदु हेगॆ ऎंदरॆ, इवुगळिगिरुव भगवंतन व्याप्ति यू स्वामित्ववू श्री यामुनमुनि गळिंद हेळल्पट्टिरुवदरिंद इवॆरडू अवरिंदलू हेळल्पट्टवॆंदु भाविसतक्कद्दा गिरुत्तदॆ. विभूति भूतात् ऎंदु श्री भाष्यकारर दिव्य सूक्तियल्ले श्री यामुन मुनिगळु कॊट्ट व्यापनादि मूरु हेतुगळू अंतर्गतगळु ; स्वामिगॆ वैलक्षण्य वन्नु हेळुव संदर्भदल्लि निखिलहेय प्रत्यनीक कल्या कतानतया ऎंदु हेळल्पट्टिरुत्तदॆ. भगवंतनु क्षरनिगिंत विलक्षणनेनो सरिये, आदरॆ मुक्तनु परिशुद्धनागिरुवाग अवनिगिंत हेगॆ ई विषयदल्लि विलक्षणनॆंदरॆ, मुक्तनिगॆ बहु कालदवरॆगू हेय संबंधवित्तु; ईतनिगादरो हेयगंधवे इल्लवु. मुक्त नु अणुवु, पुरुषोत्तमनु विभुवु. ई आध्यायदल्लि ईश्वरतत्व वैलक्षण्यवु विशोधि सल्पडुत्तदॆ; ऎंदरॆ ऊर्ध्वमूल मधश्या खं ऎंदेनो प्रारंभिसि, ऒंदु अश्वत्थ वृक्ष कल्पनॆयु, हेळल्पट्टिदॆयल्ला इदु एनु ऎंदु केळिदरॆ अदक्कू उत्तर वन्नु सण्ण तिरूपवागिये तिळिसुत्तारॆ तत्र तावत्-आ संदर्भदल्लि ऎंदरॆ ईश्वर तत्व विशोधनॆ माडुव विषयदल्लि, मॊदलु असण्ण रूप शस्त्रचिन्न बां- ऐहिक विषयवाद संसारदल्लि सङ्ग राहित्य रूपवाद शस्त्रदिंद कत्तरिसिल्पट्ट बंधवुळ्ळ, अक्षरा ख्यविभूतिं - मुक्तात्मनॆंब विभूतियन्नु, वस्तुम् - हेळुवदक्कागि, छेद्यरूपबना कारेण विततं - भेदिसलु योग्यवाद ब॰धरूपदिंद व्याप्तवागि तोरिबरुव, अचित्परिणामविशेषं - अचित्परिणामविशेषं - अचित्तिन परिणामवन्नुळ्ळ प्राणिगळ देहविशेषवन्नु, अश्वत्थ वृक्षाकारं - अश्वत्थ वृक्षद आकारवुळ्ळद्द नागि, कल्पर्य - श्रुतियल्लि समानवृक्षं” ऎंबल्लि हेळिरुव अंशवन्न रूपक माडि हेळुववरागि, श्री भगर्वा उवाच - श्री कृष्ण भगवानरु हेळुत्तारॆ. ई नम्म देहवु बंधरूपवागिरुवदरिंद वृश्चिते ऎंदरॆ छिद्यते ऎंब व्युत्पत्तियिंद छेदनार्हवादुदरिंद वृक्षवागि भाविसल्पट्टिरुवदु; वृक्ष गळल्लि शाखोपशाखॆगळागि बॆळॆयुव शक्तियिरुवदरिंद अश्वत्थ वृक्षरूपदल्लि रूपक माडल्पट्टिरुत्तदॆ. चतुरुखने बुडवागि मॊदलु माडिकॊंडु दक्ष प्रजापति, अनंतर दांपत्यभावदिंद इतररु, हेगॆ अगाधवागि बॆळॆदुबंदिरुवद रिंद अश्वत्थ वृक्ष साम्यवु. इदन्नु छेदिसलु शस्त्रवु यावुदु ऎंदरॆ संसार दल्लि सण्णवन्नु तॊरॆदु परमात्मनन्नु ऐकांत्यदिंद भजिसुव भक्तियोगवे; आदुद
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the chapter relating to the ketra (e, the XIII chapter), it has been stated, after a thorough examination of the nature of the prakrts and of the self, that the association of the self which is exceed. ingly pure and constituted solely of unlimited knowledge, with the prakrts, which has evolved into the forms of goods etc, causes the flow of attachment to the gunas of the prakrts and is without beguining In the next chapter, it was stated that the association of the self with the prakrit in its two states as effect and cause has for its roots attach- ment to the gunas and is brought about by the Lord Himself Then the ways of attachment to the gunas were described in detail Finally it was taught that the realisation of the true nature of the self preceded by the removal of attachment to the gunas, has its roots in devotion to the Lord.
+
+Now (in the present chapter) He (Sri Krspa) proceeds to speak about the adorable Lord exercising sovereign control over the destruc- tible and the indestructible entities consisting of the bound and the free (souls) and to teach that the Lord is the Supreme Person, as, by reason of supreme greatness because of His being the opposite of all that is evil and His remaining as the sole seat of auspicious qualities He is of a different kind from both the destructible and indestructible kinds of souls which form the subjects of His sovereign control 731
+
+There, in order to speak of that object of (His) sovereign rule which is known as the indestructible (aksara), and the bondage of which has been cut off by the weapon in the form of non-attachment, the Lord describes the image of an afvattha tree to represent the parti- cular modification of non-intelligent matter which has spread itself in the form of the bondage to be cut off.
+
+**Notes:**  
+781. Vide G. 8. 19.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It was shown after due examination in chapter 13 of Kshetra (Field) and Kshetrajna (Field knower), termed respectively as Prakriti and Purusha, that the Purusha, who is of the nature of pure knowledge, takes the form of deva, man etc. due to union with Prakriti and it was related to the 'attachment to the Gunas of the Prakriti'. In the following chapter, that is chapter 14, the following
+
+aspects were dealt with:
+
+(i) The combination of the self and Prakriti in Kaaryavasthe (effect) and Kaaranaavasthe(cause) relates itself to Gunas for its source and it is the Lord who
+
+decides it,
+
+(ii) The circumstances of attachment to Gunas and annihilation of the same through devotion to the Lord after which the true nature of the self is achieved.
+
+In the present chapter, the ever adorable Lord is stated as having Kshara and Akshara selves (or bound selves and imperishable selves) constituting the Universe over which the Lord has absolute control. It is stated that the Lord is the Supreme Person, having kalyaana gunas (auspicious qualities) and being free from anything evil or antagonistic and as such they are separate or different from Kshara and Akshara selves, and that they constitute
+
+His glory.
+
+The Lord clarifies further the Akshara's (or liberated selves') manifestation, whose bondage has been severed through the sword of non-attachment; He also describes as to how the Kshara (non intelligent Prakriti) has to be modified for severing the bondage the Lord brings in the comparison of 'Prakriti leading to banyan tree (Ashvattha vriksha).
+
+bondage' with
+</details>
 </details>
 </details>
 

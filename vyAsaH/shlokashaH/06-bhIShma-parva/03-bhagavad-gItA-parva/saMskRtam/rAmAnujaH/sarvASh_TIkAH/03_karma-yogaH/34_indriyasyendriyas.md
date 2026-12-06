@@ -58,6 +58,30 @@ Such a doubt is cleared by Bhashya तदनुभवे प्रतिहत�
 
 कारणवेनॆंदरॆ, व्यवस्थितः ऎंब पददल्लि तोरुव उपसर्गदिंद व्यक्तवु. राग द्वेषगळु निष्कर्षिसल्पट्टवुगळु ऎंदरॆ अवुगळु तप्पिद्दल्लवॆंब भाववु, तौ - आ प्रबलवाद रागद्वेषगळु, ज्ञानयोगाय यतमानं - ज्ञानयोगव नारंभिसबेकॆंदु प्रयत्निसिरुववनन्नु, आ कारणदिंद, नियमित सर्वेंद्रि यं - समस्त इंद्रियगळन्नु नियमिसुववनादरू, अल्प काल इंद्रिय गळ निग्रहवन्नु माडिदवनादरू ऎंबर्थवु, एवं - हीगॆ कर्मवासनॆगॆ अनु सारवागि प्रवृत्ति हॊंदिदवनागि, स्ववशेकृत्वा - तम्म ऎंदरॆ रागद्वेषगळ वशवन्नु माडि, प्रसह्य बलात्करिसि, स्वकार्येषु तम्म ऎंदरॆ आ रागद्वेषगळ कार्यगळाद विषयानुभवगळल्लि मत्तु वचन आदानवॆंदरॆ स्वीकरिसोण इवे मॊदलाद कर्मगळल्लि, संयोजयतः - संबंध वुंटागुवहागॆ माडुत्तवॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+34 For every sense, attachment and aversion towards the object of Let not anyone come under the power of those
+
+the sense are well fixed
+
+two, for they are his foes
+
+An unavoidable attachment has been established for the organs of sense like the ear towards their objects like sound, and for organs
+
+of action like that of speech towards their objects like speech (This liking 18) in the form of a desire to enjoy these objects--(a desne) which is produced by ancient subtle impressions And when then enjoyment is obstructed, an unavoidable aversion is established
+
+Thus these two bring under their control the man who strives towards jana-yoga and who has subdued all his senses (forcibly and for the time being) and violently direct him towards their own (se., of the sense organs) activities. And then this person, losing interest in the exper- ence of the self, becomes completely lost. Let not one, by undertaking ñana-yoga, come under the power of attachment and aversion, and perish These two-attachment and aversion--are, indeed, his invin- cible enemies and prevent the practice of jñāna 151
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (3.34):** Each sense has fixed attachment to, and aversion for, its corresponding object. One should not come under their senses' sway; for they are his enemies.
+
+Until the end of this chapter, the Lord explains how hard Jnaana Yoga is and it is liable to lapses.
+
+Even a person who knows that shaastras declare contemplation of self which is different from Prakriti, acts according to his nature which is led by the vaasanas (suble impressions).
+</details>
 </details>
 
 तद्-अनुभवे प्रतिहते चावर्जनीयो द्वेषो व्यवस्थितः।
@@ -74,6 +98,11 @@ When their experience is thwarted, an unavoidable aversion is experienced.
 "**इन्द्रियस्येन्द्रियस्यार्थे राग-द्वेषौ व्यवस्थितौ**" इत्य् उक्ते  
 "शब्दादि-विषयेषु रागवद् द्वेषो ऽपि किं स्वरस-वाही?" इति शङ्का स्यात्;  
 तद्-व्युदासायाह -- **तद्-अनुभव** इति।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+This is so because, being united with non-sentient matter, all respond to dictates of Vaasanas flowing from beginningless time.
 </details>
 </details>
 
@@ -92,6 +121,13 @@ Thus, these two, attachment and aversion, bring under their control one who aspi
 एवम् उक्त-वासनानुयायित्व-प्रकारेणेत्य् अर्थः।  
 **नियमित-सर्वेन्द्रियम्** इत्य् अनेन बलात् क्षण-मात्र-निमीलनादि-नियमनम् उच्यते।  
 **स्व-कार्येष्व्** इति विषयानुभवेषु वचनादानादिषु कर्मसु चेत्य् अर्थः।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Of what avail are the shastraic controls to such beings who are dictated by Vaasanas?
+
+The Lord explains as to how beings are forced to follow their natures - inevitable attraction for sense organs-sound for the ear, food for the tongue has been fixed.
 </details>
 </details>
 
@@ -125,6 +161,24 @@ Jnanayoga and coming under the sway of desire and hatred is the bhashya. That me
 
 शिसि आ रागद्वेषगळिगॆ तुत्तागबेडवॆंदे अर्थहेळतक्कद्दु युक्तवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+151 Sri Sankara picturesquely compares attachment and aversion to highway robbers on one's path to salvation  
+152 That 18, performed defectively All the essential features of karma-yoga may not have been gone through fully (TC)  
+153 Since Arjuna thinks of giving up war as his own duty, it is enough to point out to him that war is duty Well performed para-dharma and ill-performed sta-dharma can mean only juna-yoga and karma-yoga in the context. (T C)  
+154 In karma-yoga the senses are presented with experiences of the type they are accustomed to Therefore there cannot be a complete break See also II. 40 and VI 40 about the successful completion of karma yoga in future births. (T. C)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Such desire stems from 'vaasanas' and 'when the experience is impeded, an inevitable aversion arises.
+
+The said attraction and consequent aversion wrest the aspirant of Jnaana Yoga under control
+
+and subject him to actions 'appropriate to them' despite his exercising some control over the senses - he will not get to experience the self and is totally lost.
+</details>
 </details>
 
 **तयोर् न वशम् आगच्छेत्** - ज्ञान-योगारम्भेण राग-द्वेष-वशम् आगम्य न विनश्येत्।
@@ -150,6 +204,11 @@ So no one practising Jnana Yoga should come under the sway of attachment and ave
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ ज्ञानयोगवन्नु मात्रवे आरंभिसुवनिगॆ रागद्वेषगळु प्राप्तवागुत्तवॆ ऎंदु हेळिदुदरिंद ज्ञानयोगप्रवेशदल्लि ई रागद्वेषगळ कैगॆ सिक्कुव अपाय उंटॆंदू भाविसतक्कदल्लवु. ज्ञानयोगवु तुंबा पवित्र करना दुदु. आ कारणदिंद ज्ञानयोगवु अनुपादेयवू ऎंदू, आदरॆ कर्म योगवन्नु अनुष्ठिसदे इरुवनादुदरिंद अनादियागि बंद पापसंचयगळु नष्ट वागदिरुवदरिंद प्रबल कर्मवासना इरुवदरिंद इंतह प्रबल परिपंथिगळु हतवागदिरुव प्रयुक्त ज्ञानयोगदल्लि अंतह शत्रुगळ कैयिगॆ सिक्कि नाशवा गुव संदर्भ उंटॆंब भाववु. आदरॆ ज्ञानयोगवु शक्तियिरुववनिगॆ ऒ ऒळ्ळॆय साधनवे ऎंबुदन्नु ज्ञापिसुवदक्कागिये “नियमित सत्येंद्रियं” ऎंब प्रयोगवु. इन्नू अर्जुननु आवश्यकवाद कर्मयोगवन्ने सरियागि अनुष्ठिस लिल्लवु. इंतह आवश्यकवाद कर्मयोगवन्नु चन्नागि अनुष्ठिसुवदक्कॆ मुंचॆ ये अदन्नु त्यजिसि अभ्यासविल्लद, कष्टवाद, आवश्यकवल्लद, सामर्थ्यविरुववनिगॆ मात्र उपादेयवाद, ज्ञानयोगवन्नारंभिसि, रागद्वेषगळिगॆ वशनागि कॆट्टु होगबेडवॆंब तात्पर्यवु. करयोगवन्नु त्यजिसि ज्ञानयोगदल्लि प्रवर्तिसुवनिगॆ इब्बरु प्रबल शत्रुगळु कादिरुत्तारॆ. मोक्षमार्गदल्लि होगुववनन्नु कादु कॊंडिद्दु आतन तलॆ ऒडॆयुव दरोडॆ कोररु ऎंदुपदेशिसिरुत्तारॆ. इल्लि ऒंदु शा उत्पन्नवागबहुदु ; ई भयवु कर्मयोगिगिल्लवो ऎंदरॆ, चिरकाल प्रवृत्ति रूपवाद अभ्यासविरुवदरिंद ई कर्मयोगवु प्रवृत्ति रूपवादुदरिंद अ॰तह प्रमाद भयगळिरुवदिल्लवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore no one practising Inaana Yoga' should be subject to attachment and aversion which are ruinous and his invincible enemies stopping him from the practice of Jnaana Yoga (34).
 </details>
 </details>
 

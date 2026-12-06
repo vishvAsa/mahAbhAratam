@@ -31,6 +31,11 @@ www.sadgopan.org
 
 भाष्यार्थवु- हिंदिन श्लोकगळल्लि सर्व विसजातीयत्ववन्नु पदेशिसि पुरु षोत्तमवन्नु श्रीकृष्ण भगर्वारवरु उपदेशिसिदुदर अभिप्रायवेनॆंदरॆ, भक्तियोगनिष्ठनिगॆ तन्न विषयदल्लि इंतह अनुचिस्तनविरबेकॆंब अभिप्रायवन्नु ई श्लोकदल्लि उपदेशिसुवदर मूलक, इदे सत्व शास्त्रार्थ सारवॆंदु हेळुवद क्कागि ऎंदु तिळियतक्कद्दु, यः - याव भक्तियोगनिष्ठनु, एवं ऎंदरॆ उक्रेनप्रकारेण - हिंदॆ हेळिद रीतियल्लि, पुरुषोत्तमं मां - नन्न न्नु पुरुषोत्तमनॆंदु प्रसिद्ध नादवनन्नागि, असमढः जानाति - मिथ्याज्ञान भ्रमज्ञानगळिगॆ अवकाशविल्लदॆ ऎल्ला शास्त्र पजगळन्नू परस्पर विरोधविल्लदॆ ऐक कंठदिंद सत्ववू समंजसवॆंदु हेळि यथार्थज्ञानदिंद तिळियुवनो, अंतह यथार्थ ज्ञानवु हिंदॆ हेळिदुदु यावुदु ऎंबुदन्नु व्यक्तपडिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 Whoever, being free from delusion, understands Me thus to be the Highest Person, he knows all and (thereby) worships Me, O Arjuna (Bharata), in every way
+</details>
 </details>
 
 **य एवम्** उक्तेन प्रकारेण **पुरुषोत्तमं माम् असम्मूढो जानाति;**  
@@ -75,6 +80,20 @@ Here though what is taught is – तत्त्वहितवेदन and �
 र्मद्वि ष र्वद र्मवु या प्रीति र्याच मत्तु सर्मद्विषय्कॆ र्भजन्य उभयविधा सा प्रीति रनेन वेद नेन मम जायते ॥१९॥
 
 वागि, यद्वेदितव्यं - यावुदन्नु तिळियतक्कद्दू, तत्सत्वं - अवॆल्लवन्नू, वेद - तिळियुत्तानॆंब भाववु. तानु उत्कृष्टनु ऎंबुदन्नु निरूपणॆ माडु वाग ऎल्ला आत्मा ऒंदे, आदरॆ अविद्यागृहीतत्वादिगळिल्लदुदरिंद पुरुषोत्तम त्ववु परमात्मनिगॆ सल्लुत्तदॆ, इत्यादि अभिप्रायगळन्नु व्यावरिसि हेळुवदक्कागि असवढ पदवु ; पुरुषोत्तमत्ववन्नु निस्समाभ्यधिक श्रुतिगॆ अनुसारवागि अन्न यिसि, श्वेतर समस्त विलक्षणनॆंदे यथार्थवाद अर्थवन्नु हेळबेकॆंदु अस मूढ शब्दवु बोधिसुत्तदॆ. आदुदरिंद विसजातीयं ऎंब पदवु. उत्तम पुरुषनु बद्दमु नित्यरुगळिगिंत विलक्षण स्वरूपनु. ईश्वर तत्व द्रव्यवे बेरॆ ऎंदु इदरिंद हेळिदंतायितु. आदुदरिंद निर्धारण षप्पि यन्नु उपयोगिसदॆ कराक्षर पुरुषाभ्यां विसजातीयनॆंदु पंचमी तत्पुरुषवु. व्यापनभरश्वरादियोगेनच विसजातीयं ऎंब प्रयोगवु, श्रीयामुन मुनिगळ सह श्लोकदल्लिरुव व्यापनाद्धरणात् स्वाम्यादन ऎंबुदन्नु मनस्सिनल्लिट्टु हेळिदुदागिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Whoever, being free from delusion, understands the Highest Person as Myself thus, in the manner already stated, that 18, under-
+
+stands Me to be of a different kind from the destructible and the indes- tructible purupas, on account of My being immutable in My essential nature and on account of My being endowed with the power to pervade, support and rule and such other faculties-he knows all. That is, he knows all that has to be known as the means for attaining Me He worships Me in every way. That is, whatever ways of worshipping Me have been indicated as the means for attaining Me, he worships Me by all these measures of worship. Whatever love
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** world of matter of Kshetra and superior even to the imperishable Person (soul), I am referred as Purushotthama in the world of smrithis and in Vedas.
+
+The devotee who knows Me, the Supreme Person, as being different from kshara and akshara, as being 'immutable' since I 'pervade, support and rule', he knows all, and all that is to be known for attaining Me.
 </details>
 </details>
 
@@ -178,6 +197,27 @@ Shloka says जानाति पुरुषोत्तमम् – if this 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मम - नन्न, सत्व विषय्कॆर्भजनैः - सत्वविषयकवाद भजनगळिंदलू ऎंदरॆ नन्न गुण कथन, श्रवण अर्चन, नाम पठन, ननगॆ आलय निरा ण माला समर्पणा दि सत्वविध कैंकय्यगळ मूलकवाद भजनगळि॰दलू, याप्रीतिः याव प्रीतियो, हीगॆ उभयविधा - ऎरडु विधवाद, साप्रीतिः - आ प्रीतियु, अनेन मम वेदनेन - हीगॆ न माहात्रॆयन्नु तिळिदिरुव ध्यानदिंद, जायते - उंटागुत्तदॆ. यावाग इंतह ध्यान मूलक भगवत्पतियु उंटायितो अदरॊंदिगॆ मोक्षानुग्रहवु उंटायितॆंबुदु सिद्धवु. आदुदरिंद ई पुरु षोत्त मत्व ज्ञानवु इंतह मोक्ष प्राप्तिगॆ भगवंतन प्रीति जनकद्वारा साधन वादुदरिंद मुंदॆ “इतिगुह्यतमं शास्त्रं” ऎंदु प्रशंसिसल्पडुत्तदॆ. सत्व भावेन भजति ऎंदु हेळिरुवदरिंद भजनदिंदुंटागुव सत्वभावगळु यावुवु ऎंदरॆ हि॰दॆ ९-१३.१४नॆय श्लोकगळल्लि हेळल्पट्ट कीर्तन, यतन, नमस्कारगळू अवुगळिंद आर्थवागि तोरुव नानाविध भगवरगळू, ऎंदु भाविसबहुदु. इष्टु मात्रवे अल्लदॆ, इंतह यथार्थज्ञानदिंद तत्व, हित मत्तु पुरुषार्थ गळ ज्ञान उंटागि तन्मूलक हिताचरणॆगळाद, प्रपदन उपासनगळागलि, अदक्कॆ अशक्ततॆयादरॆ बरी प्रवदनवागलि लभिसुत्तदॆंदू तोरिबरुत्तदॆ. ई श्लोक दल्लि भगवंतनु ई पुरुषोत्तमनॆंब तत्वज्ञानदिंदलू, अदरिंद प्राप्तवागुव नानाविध भजन प्रकारदिंदलू भगवंतन प्रीति दॊरॆयुत्तदॆंदू हेळल्पट्टितु, पू स्वार्धदल्लि ज्ञानदिंद प्रीतनागुवनॆंदू, बरी ज्ञान मात्र उ॰टागि ईतनु तटस्थनागिद्दु बिट्टरॆ अष्टु मात्रदिंदले कृतकृत्यनागलारनॆंदू अंतह ज्ञानवु नानाप्रकारवागि भगवंतन भजनॆयॊंदिगॆ आतनन्नु उपासिसिदरीग कृत कृत्यना गुवनॆंदू हेळल्पट्टितु. ई अभिप्रायवे मुंदिन निगमन श्लोकदल्लू सम र्थिसल्पडुत्तदॆ. आदरॆ ई व्याख्यान विषयदल्लि मूलदल्लि एनू हेळल्पडदिद्दरू, व्याख्यान वन्नु हागॆ हेगॆ माडिदरु ? ऎंदरॆ, मुंदिन अध्यायांत्य श्लोकदल्लि अ॰तवनु कृतकृत्यनॆंदु भगवंतने हेळुवदरिंद तनगॆ आतनु प्रीतिपात्रनागदिद्दरॆ ऎंदिगू कृत कृत्यनागलारनादुदरिंद हागॆ व्याख्यानवॆंदु भाविसतक्कद्दु. हिंदॆ ११नॆय अध्यायांत्यदल्लि “ नाहंवेदै र्नत प्रसा” “भक्ता त्वनन्यया? इत्यादि श्लोकगळल्लि भगवंतनु उपदेशिसिद हागॆ “मत्तर कृन्मत्परमो मध्य क* ईतनु प्रपदनोपासनगळिंद आतनप्रीतियन्नु संपादिसिकॊंडरेने कृतकृत्य नागुवन इल्लदिद्दरॆ इल्लवॆंब सिद्धानवन्नु ज्ञापिसुवदक्कागियू हागॆ व्याख्यानवु,
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Is evoked in Me by all kinds of acts of knowing having Me for their object, and whatever love 18 evcked by all modes of worship having Me for their object, both these kinds of love arise in Me by this act of knowing (Me as the Highest Person)
+
+In conclusion, He (Sri Krena) praises this knowledge of the nature of the Highest Person :
+
+**Notes:**  
+773. The word, bliva', denoting here action or things (needed for action) extends its meaning so far as to indicate a particular mode (of worship) (T O).  
+774. Sri Sankara takes the view that the teaching of the Gild is given in brief in this chapter, where indeed the teaching of all the Vedas is concluded  
+775. The followers of Sri Ramanuja rank Purusottama-vidyd among the various ways of attaining salvation.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He worships in all ways that 'have been prescribed' as means and modes of worship. Two-fold love is evoked in Me, i) by those who worship with all forms of knowledge with Me as the goal and ii) the other
+
+generated towards Me by those who practise following various channels of worship, again with Me as their goal.
+
+(19)
 </details>
 </details>
 </details>

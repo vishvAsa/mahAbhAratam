@@ -48,6 +48,22 @@ The first half of sloka shows that the vishvarupa of Bhagavan created love along
 
 रूपवन्नवलंबिसु ऎंदु उत्तरार्धद प्रार्थनॆगॆ पूार्धवु कारणवॆंदु तिळि सुवदक्कागि अतः ऎंदारंभिसि व्याख्यान माडुत्तारॆ. आतः-आ कारणदिंद, तदेव-ऎंदरॆ तव सुप्रसन्न रूपं-अनुग्रह सूचकवागि सौम्यवागि रुव निन्न रूपवन्नु ऎंदरॆ नित्यविभूतिय पररूपवन्नु, मेदर्शय- ननगॆ दयमाडि तोरिसु ; हे देवेश ! “तं देवतानां परमंच दैवतं” (श्वेत ६ ७) ऎंदु श्रुतियल्लि हेळिरुवहागॆ सर्वदेवतॆगळिगिंतलू सर्वोत्कृष्ट दैवतवॆंदरॆ परतत्ववादवने, इल्लियू तं ऎंबुदु प्रसिद्धार्थवन्नु बोधि सुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+45 I am delighted, having seen what was unseen before at the same time my mind 18 greatly troubled with fear Show me O Lord, only that (pleasing) form of Yours Be kind, O Lord of the gods.
+
+O You in whom the universe resides!
+
+Having seen Your form, unseen before, extremely wederful and extremely fierce, I am delighted, that is pleased At the same time my mind is greatly troubled with foar Hence show only that very gracious form of Yours Be pleased O Lord of the gods, 0 You in whom the universe resides Show favour to me (You who are the Lord even of the gods headed by Brahma and wi •лго the support of the entire universe! 575
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** After seeing Your Universal form , which have , I feel , but at the same time my mind is tormented with fear. Pray show me Your other form. O Lord of Lords, O abode of the Universe, be gracious
+
+W Seeing your hither-to-never-seen, marvellous and the most terrifying form, I am filled with joy but my mind is tormented all the same.
+</details>
 </details>
 
 अतस् **तद् एव** तव सुप्रसन्नं **रूपं मे दर्शय।**
@@ -113,6 +129,11 @@ Be gracious, O Lord of all gods! O Abode of the universe! Show me that form, O g
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अदन्ने उपपादिसुत्तारॆ-देवानां - ब्रह्मादीनामपि ईश - सर्व नियामकनाद परब्रह्मने मॊदलाद सर्वदेवतॆगळिगू नियामकनादवने, स्वामियादवने, जगन्निवास ऎंदरॆ निखिलजगदाश्रयभूत-समस्त जगत्तिगू आश्रयभूतनादवने, प्रसीद ऎंदरॆ मयि प्रसादं कुरु नन्नल्लि अनुग्रह वन्नु माडु. जगन्निवास ऎंबुदक्कॆ सर्वजगत्तन्नू आश्रयवागि उळ्ळवनॆंदु बहुवीहि अर्थवन्नू हेळबहुदु ; इदरिंद समस्त जगत्तन्नू व्यापिसि अदक्कॆ आत्मावागिरुववनु ऎंबर्थवागुत्तदॆ. आदरॆ हिंदॆ १३ नॆय श्लोकवाद “त कस्लं जगत् प्रविभक्तमनेकधा” ऎंबुदन्नु मनस्सिनल्लिट्टु तत्पुरु षार्थवन्नु बोधिसुत्तारॆंदु तिळियतक्कद्दु. ई श्लोकदल्लि कृषितं प्रव्यथितं ऎंदु हर्षशोकगळुळ्ळद्दायितु. तन्न मनस्सु ऎंदु परस्पर विरुद्ध भाववु मनस्सिगॆ हेगॆ ऎंदाक्षेपिसबहुदु. अर्जुनज्ञानद अवस्थॆयु नित्यवल्लवु ; अदु अत्युग्रवे ऎंदु तोरिदाग केशवू अत्याश्चर्यवादुदे ऎंदु तोरि दाग हर्षवू उ॰टागुवदरल्लि एनॊंदु विरुद्धवादुदु इल्लवु. आदरॆ मुक्त नित्यरुगळ मत्तु ईश्वरज्ञानवादरो नित्यवादवु. इल्लि श्री यतिवररु तदेव ऎंबुदक्कॆ तव सुप्रसन्नरूपं ऎंदु हेळिरुवदरिंद हिंदिन मानुष रूप वॆंदे हेळिदरॆंदु साधिसुवदु साध्यविल्लवु, श्री निगमान्य देशिकरवरु, पूर प्रसिद्धाकार परामर्शित्ववु तच्छब्दार्थवॆंदु तिळिसुत्तारॆ, आदुदरिंद पर रूपवु. तदेव ऎंबुदक्कॆ पूर्वप्रसिद्धवाद आकारवन्नु सूचिसुत्तदॆंदु हेळिरुत्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore show me Your gracious form, You the Lord of devas from Brahma downards, and the very base of the Universe (45).
 </details>
 </details>
 </details>

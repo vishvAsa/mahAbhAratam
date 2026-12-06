@@ -44,3 +44,15 @@ So chants the Śruti:
 
 [[५३-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[५३-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Through single-minded devotion, O Arjuna, it is possible to know, behold and even enter into Me of this form
+
+[[५३-तमस्य व्याख्या दृश्या।]]
+</details>

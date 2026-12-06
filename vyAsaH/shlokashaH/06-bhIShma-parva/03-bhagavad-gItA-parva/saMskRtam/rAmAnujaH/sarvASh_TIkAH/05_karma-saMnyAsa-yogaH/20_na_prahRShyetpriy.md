@@ -46,6 +46,18 @@ ible? ब्रह्मवित्ब्र ह्मवित् ब्रह
 
 भाष्यार्थवु:- यादृश देहस्थस्य, ऎंतह देहदल्लिरुव मत्तु यदव सस्य - याव अवस्यॆयन्नु हॊंदिरुववनिगॆ, प्राचीन कर्म वासना मूलक वागि यतियं भवति - यावुदु प्रियवागि तोरुत्तदॆ, यज्ञापियं मत्तु यावुदु अप्रियवागि तोरुत्तदो, तदुभयं प्राप् - अवॆरडन्नू हॊंदिदवनागि, हगौ न कुरात् - हर्षशोकगळन्नु माडबारदु श्लोकदल्लि हेळिरुव प्रियाप्रियगळु, आया चेतनन देह, अवस्थॆगळ मूलक वागि उपाधिमूलक उंटागुत्तवॆंबुदन्नु व्यक्तपडिसुवदक्कागि, याक देह सस्य यदवस्त्रस्य ऎंब प्रयोगवु. अवुगळु प्राचीन मूलकवागि सुखदुःख गळागि परिणमिसुत्मवॆंदु तोरिसुवदक्कागि, प्राचीन करवासनॆ या ऎंब प्रयोगवु. ऒंटॆय शरीरक्कॆ बेवु हितव; आकळिगॆ हुल्लु हितवु. इवॆरडू मनु प्यनिगॆ अहितवु. ऒब्बनिगॆ कारवु हितवु, इन्नॊब्बनिगॆ अदु केशप्रदवु. देहवे यौव्वनावस्थॆयल्लि विषयोपभोगक्कनुकूलवागि सुखवागि तोरबहुदु. अदे वृद्धाप्यदल्लि परिणामशूलॆ मॊदलाद रोगगळिगॆ कारण नागि रुकरवागु हुदु. हागॆये प्राचीन कर्मानुसार ऒब्बनिगॆ कुमारनु तन्न सस्पत्रॆयिंद संतोषक्कॆ हेतुवु, इन्नॊब्बनिगॆ मस्सुतनागि तन्न मॆश्चत्रियिंद न्नु कुरूप
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20 He who, having learnt about the brahman (or the individual self), is seeking to abule (lat is abiding) in the brahman, whose mind 18 on that (self) which is enduring and who 18 free from the delusion of identity (with the body)-he should not feel elated on obtaining what 18 pleasant, nor feel distressed on obtaining what is unpleasant
+
+Whatever becomes pleasant to one remaining in whatever body and staying in any condition on account of the subtle impressions of previous karmas, and whatever becomes unpleasant-after obtaining these two, one should not feel elated and distressed (respectively) How (18 this to be achieved)? One must have the mind on that which 18 enduring. H, whose mind is on the enduring self is one whose
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** That one who knows Brahman (self and is established in it, whose mind is constantly on the self and not deluded by the body consciousness , neither he (20) rejoices on getting what is pleasant nor is perturbed by meeting with the unpleasant.
+</details>
 </details>
 
 कथम्? **स्थिर-बुद्धिः** -- स्थिरे आत्मनि बुद्धिर् यस्य स स्थिर-बुद्धिः।
@@ -77,6 +89,11 @@ This is the summary of what is taught here – Having acquired the real knowledg
 । एतदुक्कॆ
 
 नागि अनेक मटुगळिगॆ कारणवु. हीगॆ देहव्यत्यासदिंदलू, अवस्थाव्यत्यासदिं दलू अथवा अदरिदंगाद ज्ञान स॰चद व्यत्यासदिंदलू, कर्मानुगुण वागि प्रियाप्रियगळु प्राप्तवागुत्तवॆ. ई प्रियाप्रियगळगागि हर्ष शोकगळु कूडदॆ॰ब तात्पर्यवु करम् - हीगॆ हर्जॆगगळिगॆ वशनागदिरुवदु हेगॆ ? ऎंदरॆ, इदु साध्यवे ? ऎंब भाववु. इदक्कॆ उत्तरवादरो स्थिर बुद्धि रसमढनादरॆ साध्यवॆंदु हेळुत्तारॆ, स्थिरबुद्धि ऎंदरॆ, रे आत्मनि बुद्दि : सिरे र्यस्य सः - यावनिगॆ स्थिरनाद ऎंदरॆ नित्यनाद आत्मनल्लि बुद्दियो आतनु स्थिर बुद्धि ऎनिसुवनु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord talks on Karma Yogin's type of life leading to maturity of knowledge as 'sameness of vision'.
 </details>
 </details>
 
@@ -120,6 +137,11 @@ And how can this be; He who knows Brahman and abides in Brahman, i.e., by becomi
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 स्थिर बुद्धि ऎंबल्लि स्थिरवाद बुद्धियळ्ळवनॆंब अर्थवुळ्ळ समानाधिकरण समासवन्नु बिट्टु व्यधिकरण समासवाद स्थिरवाद आत्मनल्ले बुद्दि युळ्ळवनु ऎंबर्थवु हेगॆ ऎंदरॆ, हॆच्चाद स्वारस्य उंटागुवदरिंद व्यधिकरण समासवु अन्यायवल्लवु. असमूढ ऎंबुदक्कॆ अनित्यवाद देहदॊंदिगॆ आत्मवन्नु एकीभविसदॆ इरुविकॆ ऎंदु हेगॆ अर्थवु ऎंदु आक्षेपिसिदरॆ, समिति एकीकारे ऎंदिरुवदरिंद उपसर्गदिंद आ अर्थवु ज्योतितु. देहात्म भ्रमवू इल्लदॆ आत्मन निजस्थितिय ज्ञानविरुववरू कूड रर्थोद्योगगळिगॆ वशरागिरुवदन्नु कंडिरुवॆवु. अंतवरिगॆ ताने हेगॆ साध्यवॆंदु शंकिसि, अदक्कॆ उत्तरवु हेळ ल्पडुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+mind is on that which is enduring.346 One must (also) be free from the delusion of identity The delusion of identity is the delusion of identifying the enduring self with the impermanent body One free from it (18 here spoken of) And how can (all) this be? He, having learnt about the brahman (or the individual self) 18 abiding in the brahman. That 18, having become a knower of the brahman through instruction (from wise seers), he remains constantly engaged in practices directed towards (attaining) the brahman
 </details>
 </details>
 
@@ -167,6 +189,30 @@ So what was told ealier विद्याविनयसंपन्ने etc 
 स ब्रह्मयोगयुक्ताता सुख मत्तय मत्तुते ।
 
 त्यज्य - देहवे आता ऎंब भ्रमॆयन्नु बिट, स्थिररू सात्मागलोकन प्रियानुभवे स्थिरवाद ऎंदरॆ नित्यवाद आत्मावलोकनवॆंबन इष्टप अनुभवदल्लि, व्यवस्थितः - विशेषवागि इरुववनागि ऎंदरॆ, मनस्सन्नु ऒलगद हागॆ इरुववनागि, अरे प्राकृत प्रियाप्रिये ग्रूप्य - बिसि काद देह संबंधवाद इष्टानिष्टगळन्नु हॊंदिदवनागि हर्षद्वेगौ- हर्ष कोकगळन्नु, न कुरात् इति - माडतक्कदल्लवॆंबुदु काभिप्रायवु. प्रिया प्रियगळु प्रारब्ध कर्मानुगुणवागि प्राप्तवागुत्तवॆ. आ विषयदल्लि यावाग कर्म योगिगॆ हर्ष शोकगळिल्लवो आग आतनिगॆ आत्मयाथात्म स्वरूपवु ऎल्ला आत्मरू ऒ॰दे ऎंब समदर्शित्व विपाकदॆ युंटायितॆंदु हेळबहुदु ऎंबभिप्रायवु ई श्लोकदल्लिरुव ब्रह्मशब्दवु ई ग्रंथदल्लि अनेक कडॆगळल्लि प्रयोगविरुवहागॆ प्रकृति नियुक्त जीवात्म स्वरूपवन्ने बोधिसुत्तदॆ. ब्रह्मत् ब्रह्मणित ऎंबल्लि ब्रह्म शब्दक्कॆ परब्रह्मवॆंबर्थवन्नु हेळिदरॆ प्रकरणवु बिट्टु होगुत्तदॆ. प्रक रणवु, जीवात्मन स्वरूपवू मत्तु गुणवू ज्ञानरूपवादवू ऎंब ज्ञानदिंद ब्रह्मवित्तॆंदू आ कारणदिंद सर्वात समदर्शि रपणिय पपियिंद प्राप्तियिंद ब्रह्मणिस्थितः ऎंदु हेळुवदादुदरिंद, बह्म शब्ब इल्लि परब्रह्मन बत्तव कूडुवदिल्लवु. मुंदिन श्लोकदल्लि ब्रह्म योग युक्तारा ऎंब प्रयोग दल्लू ब्रह्मयोग शब्दवु जीवात्मन यथार्थस्वरूप नवन्नु बोधिसुत्त दये एना परमात्म यथार्थ स्वरूप ज्ञानवन्नु बोधिसुवदिल्लवु. आ ज्ञानद प्रसक्तिये इन्नू इल्लवु. एळनॆय अध्यायदल्लिग अदर विवेचनॆयु ॥: c!!
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+What is said 18 this, One should learn the truth about the self from the teaching of those who know the truth Striving for realising the same, he gives up esteeming the body as the self and becomes established in the agreeable experience of the vision of the enduring self Let him not feel elation and distress on meeting with the pleasant and the unpleasant which ariso (from the prakrts and are impermanent
+
+angeqdbemenn facteunenfa zegem |
+
+**Notes:**  
+246. Sri Sankara glosses sthura-buddhu' as one whose mind is free from doubt  
+247. The sulla of the first line has to be distinguished from that of the second line The former refers to the happiness arising from knowledge derived from instruction. It constitutes the beginning of an unending bliss which 18 mentioned later on and which arises after the experience of the direct vision of the self (T C.).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+One should not experience joy while in the body due to past karmas' subtle impressions or grieve at unpleasant experience, This is done by not getting deluded by identifying the 'constant' self with the 'impermanent' body.
+
+How is it possible?
+
+Knowing Brahman (self) through teachers, he establishes himself in Brahman with practices for 'winning Brahman'.
+
+In the process,
+
+one does not regard the body as the self and experiences joy in the vision of 'constant self' (20).
 </details>
 </details>
 </details>

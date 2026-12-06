@@ -46,6 +46,18 @@ Arjuna saw because he is describing in the same order. That is indicated by Swam
 
 भाषार्थवु :- तेजोरातिं स्वरूपवे तेजस्सादुदरिंद तेजोमय वाद, आ कारणदिंद स्वभाववू कूड, सत्वतोदीप्तिमंतं-ऎल्ला कडॆयल्लू तेजोरूपकिरणगळिंद कूडिरुव, इवॆरडरिंद स्वरूपवू गुणवू सह तेजसु ऎंदु हेळल्पट्टितु ; ज्ञानरूपनादवनु ज्ञानगुणकनु हेगो हागॆ ऎंब भाववु. इदु व्यक्तवागुवदक्कागि इल्लिन स्वामिदत्तवाद स्वरूप स्वभावगळिंद तेजोमयगळाद उपमगळिंद निर्दॆशिसि, आ उपमॆगळू कूड परमात्मनागि ई विश्वरूपनागिरुव विषयदल्लि कूडुवदिल्लवॆंदु अप्रमेय-ऎंदु हेळि मुगिसुत्तारॆ. ऒंदु व्यक्तियन्नु नोडिदाग तेजस्से मॊदलु कंडु बंदु अनंतर क्रमेण किरीटियु, गदियु इत्यादि व्यक्ति लक्षणॆयु तोरिबरुवदरिंद अर्थक्रमवन्ननुसरिसि मॊदलु तेजोराशिं ऎंदारंभिसि, व्याख्यानवु. ई संदर्भदल्लि “चय षामित्यवधारितं पुरा ततक्क रीरीति विभाविताकृतिं । विभुर्विभक्तावयव पुमानिति क्रमादमुं नारद इत्यबोधि सः” ऎंब श्लोकवु अनुसंधेयवु. आदुदरि॰द समंताद्दुर्निरीक्षं-ऎल्लॆल्लि सुत्ति नोडिदरू आ अद्भुत तेजस्सिनिंद नोडलसाध्यनाद, दीस्तानलार्कद्दु ति॰ महा ज्योतिस्से स्वरूपवागियू किरणगळागियू प्रकाशिसुत्तिरुव अग्नि सूररु गळ का॰तियहागॆ का॰तियुळ्ळ, अप्रमेयं परिच्छत्रियिल्लद, त्वां निन्नन्नु, किरीट, गदॆ, चक्रगळे मॊदलाद भूषणायुधगळन्नु ळ्ळवनागि, पश्यामि काण तेनॆ ; निनगेने असाधारणगळाद किरीट दिव्यायुधगळिल्लदिद्दरॆ ई निन्न अत्युग्र तेजस्सरू पगुणगळिंद दुरि रीक्षनागि निन्न दिव्यमच्चळ विग्रहवन्नु नोडुवुदे असाध्यवागुत्तित्तु ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17 I see You with a crown, a mace, and a discus, a mass of light, resplendent everywhere, difficult to look at anywhere, effulgent like the brightness of the blazing fire and the sun, and indefinable and immeasurable
+
+I see You who are a mass of light, resplendent everywhere, difficult to look at anywhere, effulgent like the brightness of the blazing fire and the sun, (You) who are indefinable and immessurable, wearing a crown, carrying a mace and holding a discus 546
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Lord of the Universe , I You having numerous arms, stomachs, mouths and eyes and these infinite forms extended on all sides . I see no end, middle or beginning, in You of Universal form Your form is difficult to gaze as mass of aprameyam
+</details>
 </details>
 
 
@@ -83,6 +95,11 @@ This is like how Magha kavi describes the descending of Narada. He says first wh
 इल्लि सत्वतोदीप्तिमंतं ऎंदु हेळिदुद रिंद तस्यभासा सत्व मिदं विभाति ऎंब श्रुत्यर्थवु, उपदिष्टवु. चंद्र सूरा ग्नि मॊदलाद दीप्तियुळ्ळ वस्तुगळू कूड आतन तेजस्सिनमूलक तेजोवंतरागि सत्तॆयन्नु हॊंदिद्दारॆंबुदू सूचितवु. समंताद्दु र्निरीक्षं ऎंदु हेळिरुव दरिंद हिरण्मयवपुः दृश्यते हिरण्यरु, हिरण्यकेशः आप्रणखात्स
 
 एव सुवल्ल :” इत्यादि श्रुत्यर्थगळु ज्ञापिसल्पट्टवु. हागॆये “एषषां समस्तानां तेजोबल पराक्रमैः । मध्यॆतवन्नि वाभाति ज्योतिषामिव भास्करः, ऎंब भीष्मक्तियु अनुसंधेयवु (भार सभा, ३९-४६) ॥ १७ ॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I am seeing You as a mass of light flamig all round like burning fire and the sun; identifiable with Your crown, mace, discuss- You indeed are indefinable and immeasurable (17).
 </details>
 </details>
 </details>

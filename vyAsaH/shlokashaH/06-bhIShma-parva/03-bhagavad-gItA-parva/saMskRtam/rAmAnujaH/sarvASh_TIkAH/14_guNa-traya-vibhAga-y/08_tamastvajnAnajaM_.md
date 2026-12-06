@@ -49,6 +49,22 @@ title = "08 तमस्त्वज्ञानजं विद्धि"
 
 भाषार्थवु-तमोगुणवु बंधकवागुव रीतियन्नु उपदेशिसुत्तारॆ; पुनःपुनः पापकर्मगळिगॆ हेतुवागुवदरिंद अधोगतियन्नु जीवात्मनु हॊंदु वनु ऎंब भाववू ई श्लोकदल्लि तोरिबरुत्तदॆ. ज्ञानादनत् . ज्ञानक्कि॰त बेरॆयादुदु, इह - ई संदर्भदल्लि, अज्ञान मित्यभितं - अज्ञानशब्द ऎंद हेळल्पट्टितु. हागादरॆ ज्ञान वॆंदरेनॆंदु केळबहुदॆंदु भाविसि, अदर अर्थवु हिंदॆ आरनॆय श्लोकदल्लि हेळल्पट्टिद्दरू, वैशद्यक्कागि पुनः तिळिसुत्तारॆ. ज्ञानं ऎंदरॆ वस्तु याथात्मावबोधः-वस्तुविन याथात्मद तिळुवळिकॆयु; मुंदॆ तम ज्ञानजं विद्धि ऎंबुदक्कॆ तात्सरवन्नु बरॆयुत्तारॆ तमस्तु- तमोगुणवादरो, ई “तु” शब्दवु, मिक्क ऎरडु गुणगळिगिंत विशेषवागि परिहरि सलु कष्टवाद गुणवॆंब भाववन्नु सूचिसुत्तदॆ ; वस्तु याथात्म विपरीत विषयज्ञानजम् - वस्तुविन याथात्मक्कॆ व्यत्यस्त विषयवाद ज्ञानवन्नु टुमाडुवंताद्दु; हीगॆ अज्ञानजं ऎंदु अर्थमाडिदुदरिंद श्रीमच्छंकरा चाररवरु माडिरुव अज्ञानजं - अज्ञानाज्ञातव ऎंब अर्थवु तमगॆ ग्राह्यवल्लवॆंदु हेळिदंतायितु. हिंदिन श्लोकगळल्लॆल्ला सत्वरजस्सुगळु यावु यावुगळिगॆ हेतुवॆंदु हेळुवदे उचितवॆंदु भाविसि, अज्ञानजं ऎ॰दरॆ अज्ञानोत्पत्तिगॆ हेतुवॆंदु तिळिसुवदक्कागि अज्ञानजनकवॆंबर्थवन्नु हेळिरुत्तारॆ; सत्ववु हेगॆ प्रकाशक्कू अनामयक्कू हेतुवागि तारा सुखसण्ण ज्ञान सज्जिगळिगॆ हेतुवो, रजोगुणवु राग तृष्णा सण्णगळिगॆ हेगॆ हेतुवो, हागॆये तमोगुणवू, अज्ञान मोहज्ञानगळिगॆ हेतुवागि, तारा प्रमादालस्य निद्रॆगळिगॆ कारणभूतवॆंदु अर्थ माडुवदे समंजसवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8 But know the tamas to be caused by ignorance and to cause delusion to all embodied selves It binds, O Arjuna (Bharata), by heedlessness,
+
+sloth and sleep.
+
+By ignorance' (ajñāna) is here indicated what is other than knwooldge (jana). Knowledge 18 understanding the truth about
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O Arjuna, know that Tamas is born of ignorance (false knowledge) and deludes all the embodied selves. It binds one with error, indolence and sleep.
+
+Right perception of things is knowledge.
+</details>
 </details>
 
 **मोहनं सर्व-देहिनाम्।**  
@@ -78,6 +94,11 @@ Moha is wrong knowledge. Like perceiving dharma as adharma, nyaaya and anyaaya, 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अदू अल्लदॆ प्रकरणवे नॆंदरॆ देहद गुणगळाद सत्वरजस्तमस्सुगळु हेगॆ क्षेत्रज्ञनिगॆ बंधकगळु ऎंबु दागिरुवाग, अज्ञानदिंद तमोगुणवुंटागुत्तदॆंबुदु प्रकरणवन्नु बिट्टि मातागुत्तदॆ. मोहनं सर्वदेहिनं ऎंबल्लि मोह वॆ॰दरॆ विपर्यय ज्ञानं - भ्रम ज्ञानवु; अ॰तह विपर्यय ज्ञानक्कॆ हेतुवाददु तमोगुणवु ऎंबर्थवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Knowledge contrary to this, termed false knowledge, is Tamas.
 </details>
 </details>
 
@@ -128,6 +149,16 @@ itself. स्तब्धता means not moving or just lying down without eng
 
 न्यत्र प्रवृत्ति हेतुभूत मनवधानम् माडबेकाद कॆलसवन्नु बिट्टु बेरॆकडॆ प्रवृत्तिगॆ कारणभूतवागिरुव अजागरूकतॆयु; इदरिंद प्रमाद शब्दक्कॆ अजाग रूकतॆ ऎंबिष्टु मात्रवे अर्थवु, अदु ऎंताद्दु ऎंब उपपादनॆगागि हॆच्चु व्याख्यानवु, ई अजागरूकता रूप प्रमादवु एनन्नु माडुत्तदॆ ऎंदरॆ गमनिसि यावुदन्नु माडबेको हागॆ माडिसदॆ बेरॆकडॆ गमनवन्नुंटुमाडुव हागॆ माडुत्तदॆंब भाववु, आलस्यं ऎंदरॆ कर स्वनारंभ स्वभावः-माडतक्क करॆ गळन्नु प्रारंभिसदे इरुव स्वभाववु ; ऒडनॆ माडतक्क करवन्नु सावकाशवागि माडोणवॆंदु प्रारंभिसदे इद्दु बिडोणवु, आदुदरिंद इदर तात्सरवे नॆंदरॆ स्ततेति यावत् - कॆलस माडदॆ तटस्थनागिरुवदु यावुदो अदु आलस्यवॆनिसुत्तदॆ, इदक्कॆ निदर्शनवु तन्न गद्दॆ हॊल तोटगळ व्यवसायक्कॆ सकालदल्लि एर्पाडुमाडदॆ निधानवागि माडोणवॆंदु इद्दु बिट्टु, कालमारि होगि, नष्टक्कॆ गुरिमाडुवंताद्दु ई आलस्यवु ; मुंदॆ निद्राशब्दक्कॆ अर्थ बरॆयुत्तारॆ- पुरुषस्यॆय प्रवरन शाना, सद्वेंद्रिय प्रवर नो परतिर्निद्रा - पुरुषनिगॆ इंद्रिय प्रवत्रनॆगळ विश्रांतियिंद समस्त इंद्रिय गळ व्यापार शून्यतॆयु निद्रॆ ऎनिसुत्तदॆ; निद्रॆयु ऎरडु विधवु, स्वप्नावस्थॆ ऎंदू सुषुप्तवस्थॆ ऎंदू ; तत्र - आ विषयदल्लि बांद्रिय प्रवत्रनो परमः - बाहै॰द्रियगळ प्रवत्रनॆयिल्लदिरुवदु स्वप्नवॆनिसुत्तदॆ; इदरिंद अंत रिंद्रिय वाद मनस्सिन व्यापारवु स्वप्नावस्थॆयल्लि उंटॆंब भाववु; मनस्सिन व्यापारवू इल्लवादरॆ सुषुप्ति ऎनिसुत्तदॆ ऎंदु हेळुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+a thing What is other than this is knowledge contrary thereto. And the tamas is born from knowledge relating to what is the opposite of the truth about a thing 71 It causes delusion to all embodied selves Delusion 18 perverse knowledge. The meaning is that it (se, the tamas) 18 the cause of perverse knowledge It, that is, the tamas, because of its being the cause of heedlessness, sloth and sleep, by means of them, binds the embodied self 713
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Embodied selves are led by erroneous knowledge or delusion.
+</details>
 </details>
 
 पुरुषस्येन्द्रिय-प्रवर्तन-श्रान्त्या सर्वेन्द्रिय-प्रवर्तनोपरतिर् निद्रा;  
@@ -160,6 +191,23 @@ itself. स्तब्धता means not moving or just lying down without eng
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मनसो पु परति8-बाहैंद्रियगळु शांतवागिरुवदल्लदॆ मनसू कूड निव्यापार वुळ्ळदादरॆ, सुषुप्तिः - गाढनिद्रॆ ऎंदु हेळिसिकॊळ्ळुत्तदॆ. निद्रॆयु ऎल्लरिगू उंटल्ला, सत्तोद्रेकवुळ्ळवरिगू कूड उंटल्ला ? तमस्सु निद्रॆयन्नु उंटु माडुत्तदॆंदरेनु ? अदु हेगॆ बंधकवु ? ऎंदु प्रश्निसिदरॆ, इंद्रियगळ उपरति रूपवाद निद्रॆयु ऎल्लरिगू आवश्यकवु ; क्षिप्तकालदल्लि निद्रॆ माड तक्कद्दु. आदरॆ तमोद्रेकवुळ्ळवनु हॆच्चु काल निद्रॆ माडुवनु. मध्याह्न दल्लि निद्रॆ माडतक्कद्दे अल्लवु. तामसियु ऊटमाडिबिट्टु. आ तमोगुणद प्रभावदिंद ऊटमाडि नाल्कु तासु निद्रिसुवनु ; इदरिंद माडतक्क कॆलस गळु नडॆयदॆ अनर्थगळिगॆ गुरियागुवनॆंब भाववु. ई अभिप्रायवु हिंदॆये हेळल्पट्टिरुत्तदॆ ; हॆच्चु निद्रॆयु योगक्कॆ प्रतिबंधकवॆंदु “नात्य शृतस्तुयोगोस्ति नच्छकान मनतः । नचाति स्वप्न शीलस्य जाग्रतो नैवचार्जुन ॥” (१ ६, १६) ऎंबल्लि हेळल्पट्टिरुत्तदॆ. हीगॆ माडतक
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Heedlessness is the lack of attention which gives rise to doing what 18 other than the work that should be done 714 Sloth is the tendency not to engage in actions, it is even stupor. Sleep is the cessation of the activity of all the senses of a person by reason of exhaustion from the outgoing activity of the senses In regard to this (sleep), the dream state is the cessation of the outgoing activity of the external sense organs, while deep, dreamless sleep is the cessation of the activity of even the internal organ of sense
+
+He (Sri Krsna) de ribes the most important among those which constitute the means of bondage by the sattva and other gunas
+
+**Notes:**  
+712. Delusion (or moka) is to be understood as erroneous knowledge relating to the essential nature of a thing. Under XVIII. 32, T. C explains the difference between the kinds of erroneous knowledge brought about by the rayas and the tamas  
+713. In the Sankhyakärika (18) it is declared that the tamas is heavy and screening  
+714 Sri Sankara takes' pramida' to mean failure to perform duties
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The result is error/negligence in attentiveness, indolence (that is laziness) that could lead to inaction and sleep or dream state when the mind ceases to function (8).
 </details>
 </details>
 

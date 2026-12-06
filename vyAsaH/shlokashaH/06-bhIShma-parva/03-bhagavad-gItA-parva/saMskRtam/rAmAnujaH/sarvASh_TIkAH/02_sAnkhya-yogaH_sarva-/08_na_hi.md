@@ -63,6 +63,32 @@ Here एवमुक्त्वा हृषीकेशं, indicates that one
 
 भाष्यार्थवु ई मेलिन ऎरडु श्लोकगळभिप्रायवन्नु तिळिसुत्तारॆ. इल्लिगॆ उपोद्घातवु पूरैसुवदरिंद, अनुवाद रीत्या अदन्ने सहिसुववरागि, हागॆ सहिसुवाग, श्री यामुनेयरवर गीतार्थ सङ्गहद प्रथम श्लोकवन्नु स्मरिसिदवरागि अदर तात्पवन्नु तिळिसि, आ श्लोकवन्नू उदाहरिसुत्तारॆ. एवं ई परियागि, अस्थान समुपस्थित - व्यत्यस्तवाद कालदल्लि, अकालदल्लि प्राप्तवाद, स्नेहकारुण्याभ्यां - स्नेहकारुण्यगळिंद (इदु विषमे समुपस्थितं ऎंदिरुव मूलदभिप्रायवु.) अप्रकृतिं गतं - तन्न नैज स्वभाववाद धैर्यवन्नु कळॆदुकॊंड, (इदु उपहत स्वभावः ऎंबुवदरर्थवु), इदु पार्थनिगॆ विशेष णवु, मत्तु क्षत्रियाणां - क्षत्रियरिगॆ, युद्ध - धरवाद युद्धवु, परम धरं-स्ववरोचितवागि शास्त्रदल्लि विहितवादुदरिंद सरोत्कृष्ट धवन्नु, अधरं मानं - अधरवॆंदु तिळिदुकॊंडंथा, आदुदरिंदले, धर बुभुत्स याच - धरवन्नु तिळियबेकॆंबपेक्षॆयिंदले, शरणागतं - शरणागतियन्नु माडिद, पार्थनन्नु कुरितु, आत्मयाथात्मज्ञानेन विना - तन्न आत्मन यथा र्थवाद स्वरूपज्ञानविल्लदॆयू, ऎंदरॆ आत्मनु नित्यनु, भगवंतनिगॆ दासभूतनु इत्यादि स्वरूपज्ञानविल्लदॆ, मत्तु युद्धस्य फलाभि सरहितस्य - फलदल्लि ममतॆ इल्लदॆ भगवतिगागि युद्ध माडुवदक्कॆ, आत्मप्रापु, पायताज्ञानेन च विना- भगवत्पाप्तिगॆ उपायभूतवाद ज्ञानविल्लदॆयू, हीगॆ ई ऎरडु विध ज्ञानविल्ल दॆयू, अस्य मोहः - ई अर्जुनन भ्रमॆयु, नशाम्यतीति मत्ता - शमनवन्नु हॊंदुवदिल्लवॆंदु तिळिदवनागि, परमपुरुषनाद भगवंतनिंद, अध्यात्मशास्त्राव तरणं - मोक्षशास्त्रारंभवु, कृतं - माडल्पट्टितु. तदुक्रं-हागॆये श्री यामुनॆयरवर गीतार्थ सङ्गहदल्लि, “अस्थानस्नेहकारुण्य” वॆंब श्लोकदल्लि हेळल्पट्टितु. ई श्लोकार्थवु हिंदॆये उपपादितवागिरुत्तदॆ. ५७नॆय पुटवन्नु परांबरिसि. इल्लि श्री यामुनेयरु सुम्मनॆ शास्त्रावतरणं ऎंदु हेळिद्दरू, श्री भाष्यकाररु अध्यात्म शास्त्रावतरणं ऎंदु व्याख्यान माडिदरु. एकॆंदरॆ श्रीमता सूपनिषत्तु ऎंदु प्रतियॊंदध्यायद कॊनॆयल्लि हेळिरु
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+6 We do not know which is better for us, in case we win or in case they conquer us
+
+Those very sons of Dhrtarustra after killing whom we shall not wish to live, stand firm before us
+
+7 With (my) courageas fatally hurt by the fault of weakness of spirit, and bewildered (as to my duty), I ask you Tell me conclusively that which will be good (for me to do) I am your disciple teach me who have taken refuge with you
+
+8 Indeed, I do not see what (Joy) can remore this sorrow which ss drying up (my) senses, even after I get on the earth a prosperous kingdom free from enemies and also sovereignty over the gods
+
+If (I am told), The sons of Dhitarastra will forcibly kill you all who, after starting the war, have given up its active pursuit," be it 80 It seems to me that even to be killed by these, who do not know what is righteous and what is unrighteous, is better for us than an unrighteous victory obtained by killing them 24
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (2.8):** With my very being stricken by the fault
+
+Arjuna Said of faint-heartedness and having lost all composure, I am asking You to tell me for certain, what is best for me. Pray instruct me, now I am your disciple who have surrendered unto You.
+
+For, even on obtaining undisputed soverignity and a prosperous kingdom on this earth and even the lordship over the Devas, I do not see any means that could eliminate the grief which is drying up my senses.
+
+Not perceiving the good in the words of the Lord, yet again overcome with affection, compassion and the fear arising out of mistaking non- righteousness for righteousness (dharma), Arjuna says thus Those whom I should rever, namely, Bhishma and Drona, how can I kill them? Allowing that I kill them, however much they are attached to enjoyments, how can I enjoy those very pleasures which they are enjoying now sitting in their places, since such enjoyments will be drenched in their blood.
+
+If it be said that 'having commenced the war, we draw back from the battle, Dhritharaashtra's sons will forcibly kill us; let it be so. Compared to securing unrighteous victory over them, who cannot distinguish between what is righteous and non- righteous, getting killed by them is better. Having said thus and overcome by dejection Arjuna surrendered at the feet of the Lord and said 'Whatever is considered best for me, please teach me who have surrendered to You' (4-8).
+</details>
 </details>
 
 इत्य् उक्त्वा  
@@ -115,6 +141,15 @@ The answer to this is as follows: 1. In Arjuna’s request, यत् श्र�
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 वदरिंद, श्री भगवद्गीतॆयु परमकृपॆयिंद, परमपुरुषनिंदले उपदेशि सल्पट्ट मोक्षपाय शास्त्रवॆंदु तिळिसुवदक्कागि ऎंदु भाविसतक्कद्दु. “नवेदांता चां” ऎंदु हेळिरुव हागॆ वेदांतशास्त्रक्केने शास्त्रवॆंदु हेळिसि कॊळ्ळलु अक्षतॆयादुदरिंद श्री यामुनॆयरू सुम्मनॆ शास्त्राव तरणं ऎंदु हेळिरुवदु अध्यात्मशास्त्रवॆंबभिप्रायदिंदले ऎंदु तिळिसुवदक्कागियू हागॆ प्रयोगवु. आदरॆ अर्जुननु अध्यात्मशास्त्रवन्नुपदेशिसबेकॆंदु शोकिसलिल्लवु तानु सत्पात्रनो अल्लवो ऎंदु आलोचिसदे परमगुह्यवाद अध्यात्मशास्त्रव न्नुपदेशिसबेकॆंदु शोकिसलिल्लवु, आदुदरिंद अंतवनिगॆ परमगुह्यवाद अध्यात्मशास्त्रवन्नु पदेशिसबहुदे ऎंबाक्षेपवु युक्तवादुदु. इंतह आक्षेपक्कॆ समाधानवागि आत्मयामात्म ज्ञानेन विना मत्तु युद्धस्य फलाभि संधिरहितस्य आत्मप्रापु पाय ताज्ञानेन च विना मोहो नशाम्यतीति मत्ता ऎंदु हेळि रुत्तारॆ. अर्जुननू तानू नरनारायणावतारिगळागि-अर्जुननल्लि विष्णंशविरुवद रिंद अंतह उपदेशक्कॆ सत्पात्रनॆंबुदन्नु तिळिसुवदक्कागि धर बुभुत्सया शरणा गत ऎंदु प्रयोगवु, आत्मप्राप्ति उपायताज्ञानविद्दरेने तानु माडुवदॆल्ला भगवणनार्थवागि ऎंदरितु फलाभि संधिरहितनागि युद्धादि स्वधरगळाद कारगळन्नु माडुवनु. हागॆ माडुवदक्कॆ आत्मयाथात्म ज्ञानवू बेकु, हीगॆ ऎरडु विध ज्ञानवू आवश्यकवॆंदु तिळिदु, अध्यात्मशास्त्रावतरणवन्नु श्री कृष्णनु माडिदनॆंदु हेळिरुत्तारॆ. अवतार माडिदुदर उद्देशवाद धरसंस्थापनॆयु हेगादरू नडॆयबेकु, अदक्कॊंदु व्याजवु आवश्यकवागि, पा‌नन्नु व्याजीकरिसि अध्यात्मविद्यावतरणवन्नु माडिदनु. ई अध्यात्म शास्त्रवन्नु पदेशिसिदवनु लोक गुरुवाद श्रीकृष्णनादुदरिंद ई शास्त्रदल्लि परमविश्वासवू परिग्रहिसुवदरल्लि त्वरॆयू इरबेकॆंदु सूचिसुवदक्कागि भगवता परमपुरुषण ऎंब प्रयोगवु. शास्त्रावतरणक्कॆ इदीग कारणवॆंदु सूचिसिरुवदु तम्म अभिप्राय मात्रवे अल्लवु. तमगॆ गुरुगळागि महत्ताद वैराग्य ज्ञाननिधिगळाद यामुनेयर अभिप्रायवू हागॆये ऎंदु समरनॆ माडुवदक्कागि अवर गीतार् संग्रहद प्रथम श्लोकवन्नु उदाहरिसिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+After saying so, he (Arjuna) approached the feet of the Lord very much dejected in spirit and with the request, "Tell me, Your disciple who has sought refuge with You, what is ascertained (by You) to be good for me
+
+**Notes:**  
+23 Svabhava (lit character or one's nature) is rendered here as courage' in accordance with the context  
+24 Arjuna indicates his preference, but seeks confirmation of his choice
 </details>
 </details>
 </details>

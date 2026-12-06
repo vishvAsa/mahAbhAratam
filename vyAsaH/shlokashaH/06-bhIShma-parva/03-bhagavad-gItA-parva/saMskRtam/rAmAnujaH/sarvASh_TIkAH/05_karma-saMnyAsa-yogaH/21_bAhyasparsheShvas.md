@@ -62,6 +62,18 @@ The fact that the unmatched joy of Self experience due to समदर्शि�
 - What is found in mula सुखम् आत्मनि विन्दति is different from सुखमक्षयमश्नुते and that is indicated as लभते. That means it is the start of experience of unparalleled joy. स प्रकृत्यभ्यासं विहाय – Thinking about the experience of material objects again and again. Leaving that, ब्र ह्मयोगयुक्तात्मा – ब्रह्माभ्यासयुक्तमनाः ब्रह्मानुभवरूपम् अक्षयं सुखं प्राप्नोति – The happiness told in विन्दत्यात्मनि यस्सुखम् is due to the knowledge acquired through instruction from a preceptor. While सुखमक्षयमश्नुते is the unmatched joy obtained after Self realization. That is indicated in Bhashya as ब्र ह्मानुभवरूपं सुखम्.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+21 He whose mind is not bound by affection to external contacts and finds happiness in the self-(he) has his mind devoted to the attainment of the brahman and enjoys undecaying bliss.
+
+He who finds, that 18, obtains happiness247 only in the self within, his mind not being bound by affection in the manner already stated to external contacts, that is, to experiences of objects other than the self-such a person gives up repeated contemplation of the prakti (e, of the agreeableness of sense-objects); has his mind devoted to the attainment of the brahman, that is, has his mind constantly engaged in (contemplation of) the brahman, and attains the undecaying bliss which 18 of the form of the experience of the brahman
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He whose mind is unattached to sense and finds happiness in the self he has mind engaged in the meditation sukham akshayam ashnuthe (21) of Brahman and enjoys eternal bliss.
+</details>
 </details>
 
 **स** प्रकृत्यभ्यासं विहाय **ब्रह्म-योग-युक्तात्मा** ब्रह्माभ्यास-युक्त-मना ब्रह्मानुभव-रूपम् **अक्षयं सुखं** प्राप्नोति।
@@ -79,6 +91,13 @@ such a person abandoning the contemplation on Prakrti or bodily experiences, has
 "विन्दत्य् आत्मनि यत् सुखम्" इत्य् उपदेशादि-जन्य-ज्ञान-मूलं सुखम् उक्तम्।  
 **सुखम् अक्षयम् अश्नुते** इति तु साक्षात्कारानन्तर-भावि नित्यं सुखम् उच्यत इति विशेषं दर्शयितुं **ब्रह्मानुभव-रूपम्** इत्य् उक्तम्।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Such an one finding happiness' in the self within himself' and renouncing thinking about Prakriti or bodily experiences, contemplates on Brahman (the Aathman).
+
+In this way he attains permanent bliss in the form of 'experiencing Brahman' (the self) (21).
+</details>
 </details>
 
 प्राकृतस्य भोगस्य सुत्यजताम् आह --
@@ -88,6 +107,11 @@ such a person abandoning the contemplation on Prakrti or bodily experiences, has
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna speaks of the abandonment of material pleasure as easy:
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krona) proceeds to speak of the pleasure arising from the prakrti as well worthy of rejection.
 </details>
 </details>
 </details>

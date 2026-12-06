@@ -130,6 +130,20 @@ Sloka 11.38 (second half)
 
 श्रुति प्रमाणदिंद स्थापिसल्पट्ट, जीवात्माहि नक्षरति-जीवात्मनु ताने विनाश विल्लदवनु ? जीव तत्वक्कॆ स्वरूपविकारविल्लवॆंदु, तोरिसुवदक्कागि कठ श्रुति यन्नु उदाहरिसिदरु. ई पूरा श्रुतिवाक्यक्कॆ ११२ नॆय पुटवन्नु नोडि, हीगॆ अर्थमाडलु कारणवेनु ? सुलभवागि अक्षर शब्ददिंद परमात्मनॆंदे अर्थमाडबहुदल्ला ? ऎंदरॆ, मुंदॆ सदसत्तू नीने ऎंदू प्रकृतिगॆ आत्मावू नीने ऎंदु हेळि, मुंदॆ ई ऎरडु अवर तत्वगळिगिंतलू “ तत्परं यत् ” ऎंदु श्रेष्ठतॆयन्नु हेळिरुवदरिंदलू हागॆ व्याख्यानवु. अदू अल्लदॆ हिंदॆ १८ नॆय श्लोकदल्लू * त्वमक्षरं परमं वेदितव्यं ” ऎंबल्लि अक्षर शब्दक्कॆ मुंडकोपनिषत्कार परमात्म वशवागि अर्थमाडिदुदरिंद पुनरुक्ति निवा रणक्कागि जीवात्मवशवागि अर्थवु हेळल्पट्टिरुत्तदॆ. सदसच्च त्वमेव कार कारणरूपदल्लि स्कूलसूक्ष्मरूपदल्लिरुव प्रकृतियू नीने ऎंदरॆ प्रकृत्यात्म कनू नीने ऎंब भाववु. अदन्ने मुंदॆ उपपादिसुत्तारॆ. सदसच्छब्दगळिंद निर्दॆशिसल्पट्टिदुदु, कार कारण भावेन जगत्तिन कार्यरूपदिंदलू कारण रूपदिंदलू, अवस्थितं इरुव, प्रकृतितत्ववु, अदन्ने व्यक्तपडिसि हेळुत्तारॆ. नामरूप विभागवया-व्यवहारक्कॆ योग्यवागुवहागॆ नामरूपविभाग गळन्नु हॊंदुवदर मूलक काल्यावस्थं कार्यावस्थॆयन्नु हॊंदिद प्रकृ तियु, सच्चब्द निर्दिष्टं सत् ” ऎंब शब्ददिंद निर्दॆशिसल्पट्टिदुदु, तदनर तया हागॆ नामरूपगळन्नु हॊंदलु योग्यतॆयिल्लदुदरिंद, कारणावस्थं जगत्तिगॆ कारणभूतवागिरुव अवस्थॆयन्नु हॊंदिद प्रकृतियु, असच्छ निर्दि इंच. असत् “ ऎंब शब्ददिंद निर्देशिसल्पट्टिरुवदु, हीगॆ ई ऎरडु अवस्थॆ यल्लिरुव प्रकृतियाद सदसत्तू सह, त्वमेव- नीने, ऎंदरॆ तदात्मकनू नीने ; इवॆल्ला निनगॆ स्फूलरूपदल्लो, सूक्ष्मरूपदल्लो यावागलू शरीरवु, नीनु यावागलू आत्मा ऎंब भाववु. हीगॆ व्याख्यानक्कॆ श्रुति प्र माणवुंटो ऎंदरॆ “ असद्दा इदमग्र आसीत्, ततो सदजायत तदा त्मानं स्वयमकुरत ” ऎंब तैत्तरीय (आनंद ७१) श्रुतियु हेळुत्तदॆ. इदं-सूलचेतनाचेतन शरीरकनाद परब्रह्मवु, असत्-नाम रूपगळिंद व्यक्तवागद ब्रह्मवागि, अग्र सृष्टिगॆ पूर्वकालदल्लि, आसीत् इत्तु, ततः आ असत्तिन दशॆयिंद, सत् अजायत ई जगत्तु नामरूपगळिगॆ अर्हदादुदागि
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+38 You are the knower, the object of knowledge and the supreme goal O Lord of infinite forms, this universe 18 pervaded by You
+
+All the knowers and all the objects of knowledge in the universe are You alone The meaning is You alone, who thus remain the
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** You are the primal Deity, the oldest ultimate sanctuary of this cosmic world (38a)-
+
+The knowers, and what has to be known in the world, it's You alone.
+</details>
 </details>
 
 जगति सर्वो वेदिता **वेद्यं च** सर्वं त्वम् एव;  
@@ -184,6 +198,22 @@ Moksha is देशविशेषप्राप्तिपुर्वक-भ
 
 गळिवॆ ऎंदू अदु दिव्य तेजस्सुळ्ळ मूरनॆय लोकवॆंदू, मलोक अंत रिक्षलोकगळु कळॆदु मूरनॆय लोकवॆंब भाववु ; अल्लि ऐरं मदीयवॆंब दिव्य सर, सोम सवनवॆंब अश्वत्थ वृक्षवू, ब्रह्मवित्तुगळिंदले हॊंदलु साध्यवाद परब्रह्म पट्टणवू ऎल्ला उंटॆंदु हेळल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Self of all, are the supreme dhaman or goal, that is, the place of attain- ment. By You, O being of infinite forms, the universe 18 pervaded. By You the universe, the world consisting of intelligent souls and non-intelligent matter, is tatam pervaded
+
+He (Arjuna) say Therefore, You alone are denoted by words like Vayu"
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+You abiding as the self of all is the ultimate goal.
+
+Infinite form that You are, You pervade the Universe with sentient and non-sentient matter.
+
+You are the Oldest person, the Primal God and the Supreme foundation of the Universe, Your body and You are its self. [The interpretation of Akshara by Ramanuja as 'individual self' will be helpful for explaining kootastho' okshara uchayate' later : 15.16].
+</details>
 </details>
 
 **त्वया ततं विश्वम् अनन्त-रूप**  
@@ -205,6 +235,13 @@ By You, O infinite of form, is the universe pervaded. By You the universe, compo
 
 अल्लि सहस्र स्तंभगळिंद विराजिसुव हिरण्यमंटप उ॰टॆ॰दू अल्लि शेष परंकदल्लि लक्ष्मि यॊंदिगॆ कोटिसूर्य प्रकाशनागि नित्य मुक्तरुगळिंद सेवितनागि श्री वासु देवनिद्दानॆंदू हीगॆ छांदोग्यदल्लू मत्तु कौषीतकीयल्लू हेळिरुत्तदॆ. इदन्ने श्री वैकुंठगद्यदल्लि श्री यतिवररु वर्णिसिरुत्तारॆ. अदु अप्राकृत वादुदरिंद नकाल, वै प्रभुः-कालतत्वदिंद अदक्कॆ विकार ऎंदरॆ च्युति इल्लवॆंदु हेळल्पट्टिरुत्तदॆ. आदुदरिंदले वैकुंठेतु परे लोके श्रिया सार्ध॰ जगत्पतिः । आ विष्णु रॆचिंत्यात्मा भक्तिर्भागवतै स्नह ऎंदु हेळिरुवहागॆ परंचधामवू नीने ऎंब प्रयोगवु. श्रीमच्छंकराचाररू इदक्कॆ परमं पदं ऐश्वरं ऎंदे भाष्यवन्नु बरॆदिरुत्तारॆ. हीगॆ ऎल्लवन्नू व्यापिसिरुवि ऎंदु हेळुत्तानॆ. त्वया तं विश्व मनंतरूपम् ऎंदरॆ तयात्मन निन्निंद आत्मावागि, विश्वंचिदचित्रं-मूरु विध चित् मूरु विध अचित्तुगळ मिश्रवाद समस्त विश्ववू ततं ऎंदरॆ व्याप्तम्-व्यापि सल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+589 The identification of the Lord with Vayu, Yama, et, recalls R. V (I 164 46), M Nar. (I. 7) and such scriptural texts (TC)  
+570 The umversal form of the Lord indicates both His transcendence and easy accessibility The former frightens while the latter gladdens Arjuna (T. C.)
+</details>
 </details>
 
 अतस् त्वम् एव वाय्वादि-शब्द-वाच्य इत्य् आह --
@@ -219,6 +256,11 @@ Arjuna says: 'Therefore You alone are expressed by the terms Vayu etc.'
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆल्ला हेळिरुवदरिंद अर्जुननु महा प्राज्ञनॆंदु भाविस तक्कद्दु. निपुणतरवागि गीतोपदेशवन्नु ग्रहिसिदनॆंबुदु व्यक्तवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Arjuna butts in: So You alone are termed Vaayu etc. (38a, 38b).
 </details>
 </details>
 </details>

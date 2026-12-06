@@ -45,6 +45,24 @@ Everywhere are Its hands and feet i.e., the self in Its pure form is able to per
 
 पश्यः - ई परमात्मनन्नु साक्षात्करिसिद उपासकनु, ऎष्टरॊळगॆ “आदित्यवर्ण॰ ऎंदू “हिरण्यकेश” नॆंदू “रुक्काभं” ऎंदू हीगॆल्ला हेळिरुवहागॆ देदी प्यमानवाद दिव्यमण्णळविग्रहयुक्तनाद जगदीशनाद जगत्कर्तृवाद ब्रह्म योनि ऎंदॆनिसिरुव ऎंदरॆ “ममयोनि र्मह र्त गर्भ ददा मैहं” ऎंदु हेळिरुव चिदचिद्रूप ब्रह्मरूपवाद योनियुळ्ळ सरेश्वरनन्नु, * पश्यति” साक्षात्करिसुवनो, तदा - आग, विर्द्या - इ॰तह उपासकनु, पुण्य पापे विधेय-पुण्यवू पापवू बंधकगळागि पुनस्संसार हेतुवागुवदरि॰द अवॆरडन्नू होगलाडिसिकॊंडवनागि, निरंजनः - हीगॆ हेयवाद प्रकृति संबंधदिंद बिडुगडॆयन्नु हॊंदि परिशुद्धनागि, परमं साम्यं उपैति-गुणा ष्टकगळ आविर्भावद मूलक, समानवाद ज्ञानदीप्तियिंद साक्षात्करिसि, समान वाद आनंदादि भोगगळन्नु हॊंदुवदरिंद समान धरवन्नु हॊंदु वनु.” इति हि शूयते - ऎंदल्लवे श्रतियल्लि हेळिरुत्तदॆ. इल्लि साम्यवु एतरल्लि ऎंदरॆ समानधरदल्लि ऎंदु श्री व्यासरु भोगमात्र साम्य लिजा च” ऎंबल्लि परमात्मनिगॆ हेगॆ “रसघन एव” ऎंबल्लि हेळिरुव निरतिशय निरुपाधिक आनंदवॆंदु हेळिरुत्तारो, अंतह आनंदवे जीवात्मनिगू ऎंदु तैत्तरीय आनंदवल्लियल्लि उपपादितवादुदन्ने इल्लि उपपादिसिरुत्तारॆ. साम्य शब्द वुयावाग प्रयोगिसल्पट्टितो जीवात्म परमात्मर भेदवु व्यक्तवु. ऎरडु भिन्न पदार्थक्कॆ साम्यवन्नु हेळबहुदु. आग कॆलवु धरगळल्लि साम्यवू कॆलवु धरगळल्लि व्यत्या सवू एर्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13. This (brahman) is possessed everywhere of hands and feet, has everywhere, eyes, heads and mouths, and is possessed everywhere of ears It stands enveloping everything in the world
+
+This (brahman) 18 possessed everywhere of hands and feet, that is, it is in the essential nature of the self in its purity to be capable of performing every where the work of hands and feet Thus, too, it has everywhere eyes, heads and mouths and is every where possessed of ears that is, it performs everywhere the work of eyes and such other organs The scripture declares "He is without hands and feet, but He moves quickly and seizes (things) without eyes He sees, without ears He hears" (Svet Up III 19) thus, the Supreme Brahman, even though He is without hands and feet, is said to do everywhere the work of hands, feet and such other organs With reference to the individual self also, in its state of purity, it is indeed determined in the scriptures that it has the capacity of performing the work of hands, feet and such other organs everywhere, because of its attaining equality with Him (1 e, the Supreme Brahman) The scripture, indeed, states "Thus, the wise seer, shaking of merit and demerit, and being untainted, attains the highest degree of equality (with the Brahman)" (Mund Up III 1 3) He (Sri Krsna) will also teach later on 'Those
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (13.13):** It has Its hands and feet on all sides; eyes and mouth in all directions and ears all round, and it exists pervading every- thing.
+
+Here Brahman stands for individual self. I shall proclaim the nature of the object to be known viz, individual self which is to be obtained through virtues like modesty etc., and by knowing which one attains the immortal and birthless self free from old age etc. It is endless because it has no beginning - that is, it is 'anaadhi' and has Me as
+
+the Highest (math - param). Shruthi declares: He who dwelling in self ... whom the self does not know.... whose body the self is........". Being the body of the Lord, the self finds joy in being subservient to Him. Svetaasvatara Up. (6.9) says 'He is the Lord of the individual
+
+selves'.
+</details>
 </details>
 
 प्रत्यग्-आत्मनो ऽपि परिशुद्धस्य तत्-साम्यापत्त्या सर्वतः-पाणि-पादादि-कार्य-कर्तृत्वं श्रुति-सिद्धम् एव।
@@ -68,6 +86,11 @@ If 'Brahman' is taken to mean the self, it can be asked how this power of the Su
 कैकालुगळिंद आगतक्कॆ काव्यवुळ्ळवनॆंबुदु श्रुतियल्लि हेळ ट्टिरुत्तदॆ. हागॆये प्रत्यगात्मनोपि - हागॆये परिशुद्ध स्वरूपवुळ्ळ जीवात्मनिगू कूड, परि शुद्धस्य तत्सा म्यापा - परिशुद्धनागिरुवदरि॰द सक्षेश्वरनॊंदिगॆ साम्यवन्नु हॊंदुवदरिंद, सत्वतः पाणिपादादि कारकत्व श्रुतिसिद्ध मेव – सत कै कालुगळिंदागतक्क काव्यवन्नु णवू श्रुतियिंदले सिद्धवादुदु. परिशद नागि मुक्तियन्नु हॊंदिदवनिगॆ प्रकृति संबंधवू, आ कारणदिंद नम्म करण कळेबरादिगळु यावुवू इल्लवॆंबुदु सिद्दवु.
 
 गुणाष्ट कप्राप्तियिंद समनु, धरभूतज्ञानद विभुत्व दिंद समनु, भोगदल्लि समरु, असमत्ववॆल्ल ऎंदरॆ, जगद्वा पार वर्ज॰ ऎंब सूत्रदल्लि हेळल्पट्टितु. मुंदॆ स्मृतियिंद इदे ग्रनदल्ले ई साम्याभिप्रायवन्ने हेळिरुव प्रमाणवन्नु उदाहरिसिरुत्तारॆ-इदं ज्ञान मुपाश्रित्य मम साधर मागताः”इदंज्ञानम् मुंदॆ हेळुव उत्कृष्ट ज्ञानवन्नु अदु यावुदु ऎंदरॆ उपासनद मूलकवागि परमात्मनन्नु साक्षा त्करिसुव प्रयत्नवु, उपाश्रित्य - आश्रयिसि, ममसाधर मागताः . नन्नॊं दिगॆ समानधरवन्नु हॊंदुवरागुत्तारॆ. हीगॆ हेय प्रकृतियिंद बिडुगडॆ यन्नु हॊंदि परिशुद्ध स्वरूपद आविद्याववुळ्ळवरागि नित्य विभूतियन्नु सेरुवद रिंद आगुव प्रयोजनवेनॆंदरॆ, ईगिरुव दुरवस्थॆयु तप्पुत्तदॆंदु हेळु तारॆ, अवरु सरेपि नोपजायन्ने प्रळये नव्य थन्ति च - ईगिनहागॆ इन्नु मुंदॆ सृष्टि लयादिगळिगॆ सिक्कुवुदिल्लवॆंदु हेळल्पट्टिदॆ.” आदुदरिंद स्वस्वरू पाविर्भावदिंद गुणात्मकगळिंद ऒप्पुवनादुदरिंद इच्छाग इच्छागृहीत शरीरगळ मूलकवागिये, स्व सल्प मूलक याव लोकगळन्नु कुरितु होगबेकॆंदरू होगबहुदु, याव याव अनुभवगळु बेकादरू अनुभविसबहुदु, परमात्म
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+That which has 'brihatva' or extensiveness is 'Brahman'. It is different from the body and is not restricted by it - it is limited only by its karma and assumes Its infinite nature once it is 'freed from the bonds of Karma'. The individual self is designated by Brahman as in "I am the ground of the Brahman, who is imperishable and eternal (text 14.27)". Once he attains the 'aatma swaroopa', the state of Brahman, he becomes peaceful with no desires or grief; he attains, says the Lord, 'Supreme devotion to Me' in the text 18.54. The Brahman talked about is neither 'sath' nor 'asath', that is, 'neither being' or 'not being'. These cannot describe the nature of the self; the reason being that it is neither the effect or cause. It is "being' (sath) if, it is in effect state when it has the form of gods, men etc. It is 'non - being' (asath) when it has no names or forms in the cause state. The shruthis proclaiming "To start with this (brahman)was non-existent; from it the being was bom".... it is the Supreme Brahman in the state of cause that is described here. As regards individual self, the terms being (sath)and non-being (asath) are 'applicable to the self only in the state of bondage. Its
 </details>
 </details>
 
@@ -93,6 +116,18 @@ Sruti also declares: 'Then, the wise seer, shaking off good and evil, stainless,
 आदरॆ मुक्तदशॆयल्लि आतनिगॆ अप कृत शरीरवादरू उंटो इल्लवो ऎंब चर्चॆयु शारीरक चतुर्थाध्यायद चतुर्थपादद अभावाधिकरणदल्लि उपपादितवु. स्वसङ्कल्पदिंदलू शरीरवन्नु परिग्रहिसबहुदु, अथवा परमात्म सल्पदिंद उपपन्नवाद शरीरवन्नु हॊंदबहुदु ऎंदु सिद्दनिसल्पट्टिरुत्तदॆ. ताने तन्न स्वसल्पदिंदागलि पित्रा दिकवन्नु सृष्टिसि भोगवन्न नुभविसबहुदु, अथवा परमात्मनु ईतन इष्टा नुसार वागि पित्रादिकवन्नु सृष्टिसि, तन्न प्रियनादमुक्तनिगॆ भोगवन्नुंटुमाडबहुदु.
 
 निगॆ समानवाद धरगळुळ्ळवनागि अवन हागॆ निरतिशयानंदवन्नु हॊंदि परि पूर्ण ब्रह्मानुभवदॊंदिगॆ अवनिगॆ कैरवन्नु माडुत्तिरुव पदवियु प्राप्त वागुवदरिंद पुनरावृत्ति शज्ञाविल्लदॆ इरुवनु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+who have resorted to this knowledge and attained the same qualities which characterise Me" (XIV 2)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It is said to be the light of all lights, is beyond darkness of matter. It is Known to be object of knowledge and to be attained by knowledge. It is situated in the heart of all.
+
+pure form cannot be described by the terms 'being' and 'non - being'. The self in its pure form, which is spoken here, is able to carry out the works of hands, feet, eyes etc since it has all these organs everywhere. The shruthi vaakya (Sve. Up. 3.19) 'He moves swiftly and holds without feet or hands, sees and hears without eyes and ears' in fact refers to the Supreme self'. But shruthi (Mundaka Up- 3.1.3) also proclaims that (the pure individual self) the seer shaking off good and evil. .... attains supreme equality with Him. The Lord Himself (text 14.2) will teach Resorting to this knowledge, It partakes of My nature - in its pure state, the individual self is all- pervasive, and is not restricted by space etc. (13).
 </details>
 </details>
 
@@ -124,6 +159,17 @@ It exists encompassing all things, whatever aggregate of things that exist in th
 (२) मुं. ३.१.३ (३) गी, १४, २
 
 अंतह स्थितियल्लि ईतन धम्म भूतज्ञानवु सचविल्लदॆ विभुवागिरुवदरिंद, लोके समामृत्य तिष्ठति ऎंदु हेळुत्तारॆ; इदरर्थवेनॆंदरॆ लोके यस्तु जातं - ई लोकदल्लि याव वस्तु समूह उंटु, इल्लि लोकशब्दवु उपलक्षणवु, ऎल्ला लोकगळिगू अन्वयिसुत्तदॆ ; तत्सत्वं . अवॆल्लवन्नू, व्याप्य - व्यापिसि ऎंदरॆ साक्षात्करिसि, तिष्ठति - अल्लिंद च्यवन भयविल्लदॆ ताश्वतवागि नित्य विभूतियल्लिरु इदॆ; इदन्ने विशदीकरिसुत्तारॆ-परिशुद्ध स्वरूपं - प्रकृति संबंधविल्लद परि शुद्धवाद आत्मस्वरूपवु, देशादि परिदरहिततया - ई देशदल्लि उंटु अल्लि इल्लवॆंबुदु इल्लदॆ, सत्व देश, आदिपददिंद कालवू हेळल्पट्टितु, सत्व देश सत्व कालगळल्लि सत्वगत मत्यर्थः - तन्न धर भूतज्ञान मूलकवागि व्यापिसु वंताद्दॆंब भाववु. ई धरभूतज्ञानमूलक व्याप्तियन्ने श्रुतियु “सचान न्यायकल्पते” ऎंदु हेळितु. (श्री, ६, ९.) ई श्रुतियन्ने मनस्सिनल्लिट्ट “सत्वमावृत्त तिष्ठति” ऎंदु मूलद प्रयोगवू मत्तु सगतं ऎ॰ब भाष्य प्रयोगवू. हीगॆ धम्मभूत ज्ञानद मूलक व्याप्तियु हेगॆ परिशुद्धात्म स्वरूपक्कॆ साध्यवॆंब विवक्षॆयल्लि, “पदीपवावेशस्तथा हि दर्शय” (शा, ४.४.१५) ऎंब सूत्रदल्लि, ऒंदु स्थळदल्ले इरुव दीपक्कॆ तन्न प्रभॆय मूलक बहु प्रदेश व्याप्ति हेगॆ उंटो, हागॆये ई ज्योतिषां ज्योतिस्साद अणुरूपनाद आत्मनिगॆ प्रभारूप धरभूत ज्ञानद बलदिंद सत्वगतत्व उंटु,
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It stands enveloping everything in this world that is, whatever totality of things there may be in the world, it (se, the self) remains pervading all this The meaning 18 that its essential nature in its purity, being free of the limitation of space and other such limitations, reaches everywhere
+
+**Notes:**  
+664 Though the individual self is atomic, it pervades the universe through its dharmabhailajñāna See 8 B (IV. 4 15)  
+665 T C contrasts this with Sri Sankara s view that the Jeyam or the Supreme Brakman is to be regarded as if busy with the functions of the senses, and with the view of another commentator that the nature of the jñeyam becomes manifest through the activities of the senses  
+666 The self, in its pure state, is omniscient, even in the absence of the senses But it has then the potential capacity to cognise with the help of the senses also (TC)  
+667 The individual self becomes threefold, etc, only with the help of the bodies it assumes This is implied by way of reply to the view that the supporter of all is the substratum on which all erroneous notions are superimposed (TC)
 </details>
 </details>
 </details>

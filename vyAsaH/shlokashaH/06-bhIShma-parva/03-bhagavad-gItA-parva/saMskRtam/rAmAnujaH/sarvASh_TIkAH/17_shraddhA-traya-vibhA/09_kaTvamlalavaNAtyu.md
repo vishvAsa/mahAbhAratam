@@ -58,6 +58,7 @@ Sloka 17.9 17.9
 
 भाष्यार्थवु-प्रारब्ब करासुगुण राजस स्वभावनिगॆ इष्टवाद आहार गळु राजस गुणवुळ्ळवु.
 </details>
+
 </details>
 
 कटु-रसा अम्ल-रसा लवणोत्कटा अत्युष्णा अति-तीक्ष्णा रूक्षा विदाहिनश् चेति कट्वम्ल-लवणात्युष्ण-तीक्ष्ण-रूक्ष-विदाहिनः।
@@ -99,6 +100,18 @@ Just like salt, pepper is also allowed for taste and hence only excess of that i
 
 बिसियुळवु ; अति तीक्षा तुंबा तीक्ष्यवादवु, रक्षा-इदरर्थवन्नु मुंदॆ तिळिसुत्तारॆ, विदाहिनश्च. इदक्कू अर्थवु मुंदॆ हेळल्पडुवदु ; अति शैत्यातितैष्णा दिना दुरुपयोगाक्षा-तुंबा शीतळवागियू तुंबा बिसियागियू इरुवदरिंद उपयोगक्कॆ अनर्हगळादवुगळु तीक्षा-तीक्ष गळॆंदु हेळिसिकॊळ्ळुत्तवॆ. रूक्षा-ऎंदरॆ शोषकरा-देहवन्नु शोषिसु वंतवु ; तापकरा-तापवन्नुंटुमाडुव आहारगळु, विदाहिनः ऎंदु हेळ ल्पडुवुवु ; एवंविधा आहारा-ई मेलॆ हेळिद स्वभावगळुळ्ळ आहारगळु, राजसष्टा-राजसगुण वृद्धियुळ्ळवरिगॆ इष्टवादवु ; तेच-अवुगळादरो, रजोमय तात्-रजोगुण प्राचुरवुळ्ळवादुदरिंद दुःखशोकामय वर्धना-मनस्सिगॆ केशवन्नू, अवुगळिंदुंटाद बाधॆयिंद नरळुवदन्नू, रोगवन्नू वृद्धि हॊंदिसुवुगळु मत्तु रजोवर्धनात्म-मॊदले रजोगुण विरुववनिगॆ इन्निष्टु रजोगुणाभिवृद्धियन्नुंटुमाडुवुवु. इल्लि कटु, अम्म शब्दगळु बरी मॆणसिनकायि, मॆणसु, हुणसेहण्णु, इवुगळन्नु मात्रवे बोधि सदॆ, ऎल्ला खाररसविरुव पदार्थगळू हुळियिरुव पदार्थगळू ऎंब भावनॆ यिंद कटुरसाः अम्म रसाति ऎंदु अर्थ माडिरुत्तारॆ. स्वल्प लवणवु सात्वि काहारगळल्लि उपादेयवादुदरिंद हॆच्चाद लवणवु कूडदॆंदु लवणो त्कटा ऎंब व्याख्यानवु, सात्विकाहारदल्लि यथोचित लवणवु उपादेयवु; लवणवु सालदॆंदु प्रत्यक्ष लवणस्वीकारवु गोमांसक्कॆ समानवागि दोषा वहवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The foods which are bitter, sour, (very) salty, very hot, (very) pungent, astringent and inflaming, are dear to one characterised by the rajoguna they produce pain, grief and disease
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Foods which promote longevity, intellectual alertness, vigour, health, happiness, cheerfulness, and those which are sweet, fatty, substantial, agreeable, are dear to saathvika men.
+
+'Raajasic' foods relished by men of Raajasic nature, have the following characteristics; bitter, sour, very salty, over-hot, very
+</details>
 </details>
 
 अतिशैत्यातितैक्ष्ण्यादिना दुरुपयोगास् तीक्ष्णाः;
@@ -129,6 +142,16 @@ ning due to pungent spices.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 सुखोष्णगळाद आहारवु निषिद्धवल्लदुदरिंद, अवुगळन्नु बिट्टु ईगिन अति शैत्यगळाद घनीभूतवाद हालु मुंतादवू मत्तु तुंबा बिसियागिरुव हालू नीरू मुंतादवू कूडदॆंदु, तीक्ष्य शब्दक्कॆ अति शैत्याति तीक्ष्यदुरुप योगा ऎंब व्याख्यानवु, आयुर्वेददल्लि मॆणसु मुंतादवुगळु तीक्ष शब्ददिंदले व्यवहरिसल्पट्टिवॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those (foods) which are bitter, sour, salty, very hot, (very) pungent, astringent and inflaming, are those which have the taste of bitterness and the taste of sourness, which are excessively salty very hot and very pungent, and which are astringent and inflanung Very pungent things are those which are difficult to use on account of being very cold, very hot ete Those which are astringent cause drying up and emaciation Those which are inflaming cause burning Foods of this land are dear to one characterised by the rayoguna Because they are of the nature of rajas, they promote pain, grief and disease, and also promote (a further increase of) rajas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+pungent, burning and dry - pungent foods are 'very cool' and very hot!
 </details>
 </details>
 
@@ -174,6 +197,11 @@ Burning foods are those which cause burning sensation.
 
 अत्र विदाहि-शब्दे प्रकृति-प्रत्यययोर् विवक्षितं व्यनक्ति -- **तापकरा** इति।  
 पित्त-कोपना इत्य् अर्थः।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Dry and burning foods produce dryness and burning sensation- 'Rookshaah' and 'Vidhaahinah' - in / with the eater.
 </details>
 </details>
 
@@ -231,6 +259,11 @@ They promote pain, sorrow and disease.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 रूक्ष शब्ददिंद देहवन्नु शोषिसुव आहारगळाद मद्यपानादिगळु हेळल्पट्टवॆंदु भाविसबहुदु ; विदाहिनः ऎंबुवदरिंद तापवन्नुंटुमाडुव हशिशुंठि, कस्तूरि मॊदलाद पदार्थगळु सूचिसल्पट्टवु. अथवा पित्तोद्रेकवन्नुंटुमाडुव आहारगळॆंदागलि भाविसबहुदु ; इवु दुःखशोकगळन्नुंटुमाडुवुवु ऎंदु हेळल्पट्टितु ; दुःखवु धातु वैषम्य दिंद मनस्सिन हर्षतॆयु तॊलगि केशरूपवागि तोरोणवु. इदे स्वल्प हॆच्चागि परिणमिसि मनुष्यनन्नु नरळुव हागॆ माडुव स्थितियु शोकवॆनिसुत्त दॆंदु भाविसबहुदु. दुःखशोकामयवर्धनगळु ई ई राजसाहारगळॆंदु यावाग हेळल्पट्टवो, अवु मोक्षार्थियागि सात्विकनागिरुववनिगॆ दोषा वहवागि ताज्यवॆंदु हेळिदंतॆ आयितु. इवे हीगादनंतर मुंदिन शोक दल्लि हेळुव तामसिगॆ इष्टवादवु कैमुतितन्यायदिंद त्याज्यवॆंदु हेळ तक्कद्देनिरुत्तदॆ ॥ ९ ॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+They give rise to suffering, sorrow and disease (9).
 </details>
 </details>
 </details>

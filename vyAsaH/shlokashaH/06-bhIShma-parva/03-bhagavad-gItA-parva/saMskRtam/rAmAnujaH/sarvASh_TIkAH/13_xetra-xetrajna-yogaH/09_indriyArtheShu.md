@@ -30,6 +30,16 @@ title = "09 इन्द्रियार्थेषु"
 
 हेळुत्तारॆ “यावजीवति तावच्च दुःखैर्नाना विध्यः पुतः । तंतु कारण पक्ष रास्तॆ कारा सबीजव हत्तिय बीजवन्नु तंतुगळु हेगॆ बंधिसिरुत्तवॆयो, हागॆये नानाविध दुःखगळु, तायिय हॊट्टॆयन्नु प्रवेशि सिद मॊदलु सायुववरॆगू क्षेशगळु ईतनन्नु बंधिसिरुत्तवॆ ऎंदु हेळि “यद त्रितिकरं पुंसां वस्तु मैत्रेय जायते । तदेव दुःख वृक्षस्य बीजत्व मुसगच्छति” “याव यावुवु मनुष्यनिगॆ सुखवागि, इष्टवागि तोरुत्तवो अवॆल्ला दुःखवॆंब दॊड्ड वृक्षवागि बॆळॆयलु बीजवन्नु नॆट्ट हागॆ परिणमिसु तदॆ, इदक्कॆल्ला भेषज यावुदु ऎंदरॆ “इति संसार दुःखार तापतापित चेतसां । विमुक्ति पादपच्छाया मते कुत्र सुखं नृणां” “हीगॆ संसार दुःख वॆंब बिसलुतापदिंद बॆंद चेतननिगॆ सत्वश्वरनन्नु उपासिसि मुक्ति ऎंब कल्पवृक्षद नॆरळन्नाश्रसुवदल्लदॆ बेरॆ सुखवॆल्लियदु? ऎंदु निगमन माडि हेळिरुत्तारॆ. । ८ ।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8. Absence of desire in relation to the objects of the senses, and also freedom from egotism, the repeated perception of evil in birth, death, old age, illness and suffering
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Dispassion towards sense-objects, absence of egotism, pondering over again and again on the evil in birth, death, old age, desease and sorrow.
+</details>
 </details>
 
 **अनहङ्कारः** अनात्मनि देहे आत्माभिमान-रहितत्वम्;  
@@ -47,6 +57,16 @@ title = "09 इन्द्रियार्थेषु"
 
 गर्व-रूपस्याहङ्कारस्य पूर्वं निषेधाद् अत्राहङ्कार-शब्देन देहात्म-भ्रमो निवार्यत इत्याह -- **अनात्मनी**ति।  
 अहङ्कारस्य निषेधस् तन्-मूलस्य सर्वत्र तत्-सह-पठितस्य ममकारस्यापि निषेधं प्रदर्शयितुम् इत्याह -- **प्रदर्शनार्थम्** इति।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Absence of desire in relation to the objects of the senses is fear of all objects other than the self by continuously bearing in mind that they are associated with evil. Freedom from egotism is being free of the mistaken regard as the self for the body which is other than the self This is intended to be illustrative Freedom from such feelung of ownership as its proper in regard to things belonging to oneself, in respect of things which do not belong to one, is also intended to be indicated The repeated perception of evil in birth, death, old age, llness and suffering is continuous reflection on the impossibility of avoiding the evil of birth, death, old age, illness and suffering, while possessing a body
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Absence of desire - constant awareness of evil in and dispassion towards all objects contrary to spiritual self; Anahankaram- free from delusion that self is the body, and other such misconceptions - it indicates 'absence of feeling' towards that which does not belong to
 </details>
 </details>
 
@@ -75,6 +95,17 @@ title = "09 इन्द्रियार्थेषु"
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु-इन्नियार्थेषु वैराग्यं ऎंदरॆ आत्मवतिरिष विषयेषु सदोषतानु संधानेन उद्वेजनव-निर्दोष स्वरूपवुळ्ळ तन्न आत्मक्किंत बेरॆयादवुगळॆल्ला, दोषदिंद कूडिरुवदु ऎंबज्ञानदिंद, अवुगळन्नु कंडरॆ भयवु, अवुगळल्लॆल्ला तिरस्कार भाववु, ऎंबर्थवु ; दुःख साध्यतॆ दुःख मिश त्व, अथवा तात्कालिक सुखरूपवागिद्दरू, सुखस्यानंतरं दुःखं ऎंदु हेळिरुव हागॆ इरुवदरिंद सदोषतानुसंधानवु, इदु आत याथात ज्ञानदिंद कूडिद भक्तियोग प्रकरणवादुदरिंद “आत्मव्यतिरिक्केषु” ऎंब प्रयोगवु ; अनहंकारः ऎंदरॆ, अनात्मनिदेह - आत्मावल्लदिरुव देहदल्लि, आत्माभिमानरहितं - आत्मा ऎंब अभिमानविल्लदिरोणवू, प्रदर्शनार्थ मिदं - हीगॆ हेळिदुदु उपलक्षण रूपदल्लि, हागादरॆ इन्नू याव अभिप्रायवु इदरल्लि सेरिदुदु ऎंदरॆ अनात्मीयेसु - तनगॆ संबंधपडदे इरुवदरल्लि आत्मीयाभिमान रहितत्वंच विवक्षितं-तन्नदु ऎंब अभिमानविल्लदिरोणवू सह इल्लि हेळतक्कद्दागिरुत्तदॆ ; अहंकारविल्लदिरतक्कद्दु ऎंदु हेळिरुवदु, अद रॊंदिगॆ सेरिद ममकारविल्लदिरोणवू सह अभिप्रेतवु ; जन्ममृत्तु जा व्याधि दुःखदोषानु दर्शन - ऎंदरॆ सशरीर - शरीरदॊंदिगिरोण विरलागि, जन्ममृत्युजराव्याधि गळिंदुंटागुव, दुःखरूपस्य - दुःखरूप वाद, दोषस्य - दोषद, अवर्ज नीयतानु संधानं, संबंध तप्पिद्दल्ल वॆंब तिळुवळिकॆयू, प्राकृत शरीर यावाग उंटायितो आग जन्म जरामर
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+656 Or the evil of the suffering arising from birth, death, old age and disease
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+one; constant pondering over births, deaths, old age, disease etc.- that is thinking about the inevitability of the evils of birth, death, old age etc. (8).
 </details>
 </details>
 </details>

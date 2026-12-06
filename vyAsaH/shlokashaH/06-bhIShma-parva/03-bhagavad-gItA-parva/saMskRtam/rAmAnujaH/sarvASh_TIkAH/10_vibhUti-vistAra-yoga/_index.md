@@ -45,6 +45,18 @@ In the previous chapters, the divine auspisioucs qualities of Bhagavan were told
 
 मुंदॆ ई १०नॆय अध्यायदल्लि एनु हेळल्पडुत्तदॆंबुदन्नु श्री यामु नेयर ई अध्यायद सहश्लोकवन्ननुसरिसि हेळुत्तारॆ. इदानीं - ई १० नॆय अध्यायदल्लादरो, (१) भक्तु तत्तये तद्विवृद्धयेच भक्तियुंटागु वदक्कू मत्तु अदु विशेषवागि वृद्धि हॊंदुवदक्कू सह, भगवंतनु निरंकुशै श्वद्यादिकल्याण गुणगणानन - अप्रतिहतवाद ऐश्वर्य मत्तु आदि शब्ददिंद विभूतिय मत्तु कल्याण गुण समूहद आनन्यवू, (२) कृत स्य जगतः-समस्त जगत्तु, तच्छरीरतया-आ भगवंतनिगॆ शरीरवागिरुवदरिंद तदात्मकतेन- ऎल्लवू आतनन्ने आत्मावागि हॊंदिरोणदरिंद, तत्वरत्वंच-अवनिंदले प्रवृत्तियन्नु हॊंदिरुविकॆयू ऎंदरॆ आतनिंद नियमनवू, प्रपंच्यते- विस्तरिसि हेळल्पडुत्तदॆ. विस्तरिसि हेळल्पट्टिदॆ ऎंबुदरिंदले हिंदॆ सण्ण हवागि हेळिदुदन्ने इल्लि विस्तरिसि हेळुत्तारॆंब भाववु. हागॆ विस्तरिसि
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The discipline of devotion with its accessories has been taught Now, in order to generate devotion and to develop it, the view 18 explained at length that the multitudes of the auspicious qualities of the Lord, such as unobstructed sovereignty, are infinite, and that the entire universe works under His prompting, on account of its being His body and having Him for its self 470
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+What has been taught about Bhakti Yoga is its preparatory elements.
+
+For instilling bhakti and nourishing it, the Lord's auspicious attributes, His unrivalled overlodship of the Universe which constitute His body are now being taught.
+</details>
 </details>
 </details>
 

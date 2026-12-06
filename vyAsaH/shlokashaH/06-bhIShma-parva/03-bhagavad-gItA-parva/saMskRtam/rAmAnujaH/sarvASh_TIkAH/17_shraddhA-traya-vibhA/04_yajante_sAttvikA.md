@@ -65,6 +65,18 @@ After telling that Shraddhaa is of three types, saatvika, raajasa and taamasa an
 
 भाष्यार्थवु-श्रद्दॆयु करवासना रुचिगळिगनुसारवागि त्रिविधवॆंदु *२* मत्तु ३ नॆय श्लोकगळल्लि हेळि, अंतह श्रद्धॆगळिंद प्रवृत्ति भेदगळन्नू फलगळन्नू, प्रकटिसुत्तारॆ. तदनुगुणवागिये फलगळू ऎंदू तिळिसुत्तारॆ. सात्विका ऎंबदक्कॆ व्याख्यानवागि सत्वगुण प्रचुराः-सत्वगुणद प्राचुर वुळ्ळवरॆंदु हेळल्पट्टितु, एकॆंदरॆ देहवु त्रिगुणात्मकवादुदिंद सात्विकरु ऎंदरॆ सत्व प्राचरवुळ्ळवरॆंदु अर्थमाडल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+4. Those who are characterised by the sattva guna worship the gods Those who are characterised by the rajo-guna worship the Yasas and the Räkfasas And other men who are characterised by the lamo-guna worship the dead and the hosts of spirits
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** chanye
+
+Those rich in saathvic quality worship gods with saathvic faith.
+</details>
 </details>
 
 दुःखासम्भिन्नोत्कृष्ट-सुख-हेतु-भूत-देव-याग-विषया श्रद्धा सात्त्विकीत्य् उक्तं भवति।
@@ -96,6 +108,16 @@ Slokas 17.5, 17.6
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अधिकारियन्नु सात्विक अथवा राजस अथवा तामसनॆंदु हेळुवदु आया गुणाधिक्यदिंद, सात्विकप्रचुरादि प्रयोगगळॆंदु भाविसतक्कद्दु. सात्विक्या श्रद्धया युक्ता-सात्विकश्रद्धॆयिंद कूडिदवरागि, देर्वायजने देवतॆगळन्नु यज्ञ यागादिगळिंद आराधिसुवरु, इदर - तात्पर वेनॆंबुदन्नु तिळिसुत्तारॆ दुःखासंभिन्नोष्ट सुखहेतुभूत देवगण विषया श्रद्धा-दुःख मिश्रवल्लद उत्कृष्टवाद सुखक्कॆ कारणवाद देवगणवन्नु आराधिसुव रूप वाद श्रद्धॆयु, सात्वकीत्यं-सात्विकवाददॆंदु हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those who are full of the sattva guna and are associated with the faith characterised by the sattva guna, worship the gods (without desire for fruits and with the conviction that the Lord is the Internal Controller of the gods) What is said is that the faith in the worship of the gods. which is productive of pre-eminent joy unmixed with pain, is what is derived from the sattva-guna Those characterised by the rajo- guna worship the Yaksas and the Rakṣasus And other mon charac terised by the tamo-guna worship the dead and the hosts of spirits The meaning is that the faith derived from the rajo-guna gives rise only to slight happiness mingled with pain, while the faith derived from tamas is productive of very slight happiness and is almo-t pain 17
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Faith in such sacrifice which gives rise to supreme joy 'unmixed with sorrow' is of saathvic nature.
 </details>
 </details>
 
@@ -152,6 +174,11 @@ xed with sorrow.
 
 श्रद्धा-दुःखमिश्रवागि अल्पसुखवन्नुंटुमाडुवदु राजसश्रद्धॆयु ; दुःख ; प्रायात्यल्प सुख जननी-दुःखरूपवे आगि अत्यल्प सुखवन्नुंटुमाडुवदु तामसश्रद्धॆयु, राजस श्रद्धॆयिंद दुःखदिंद सेरिद स्वल्प सुखवादरू उंटु ; तामस शद्दॆयिंदलादरो सुखवु अत्यल्पवागि सुखवॆंदु हेळिसिकॊळ्ळले अर्हतॆ यिल्लव, एकॆंदरॆ अदू दुःखप्रायवे ऎंब भावव हीगॆ सात्विक राजस तामस श्रद बेधदिंद आराध्य गणगळे बेरॆयागि फलगळू बेरॆ बेरॆ ऎंदु हेळल्पट्टितु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Raajasika ones worship Yakshas Raakshasaas and the Taamasika ones the dead ancestors and groups of Bhoothas - the faith arising out of Rajas brings in limited joy coupled with pain and that of Tamas 'extremely limited joy' almost edging on pain (4).
+</details>
 </details>
 
 एवं शास्त्रीयेष्व् एव यागादिषु श्रद्धायुक्तेषु गुणतः फल-विशेषः।  
@@ -168,6 +195,20 @@ Therefore, there is difference in fruits according to the Gunas regarding sacrif
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 श्लोकदल्लि आराध्य गणगळु मात्रवे हेळल्पट्टिरुवाग फलभेद हेळिदुदु हेगॆ ? ऎंदरॆ आराध्य गणगळु तमगॆ स्वामियिंदुंटाद शक्तिगॆ अनुगुणवागि फलवन्नु कॊडलु शक्तियुळ्ळवरॆंबुदु स्वतः सिद्दवादुदरिंद, देवगणगळू, यक्षराक्षसरू, प्रेतभूतगळू, सात्विक राजस तामस फलगळन्ने कॊडुवरॆंबुदु व्यक्तवु ॥ ४ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, there is distinction among the results, as arising from the gunas, only in the case of sacrifices and other rites which are prescribed in the fastras and performed with faith There is not even the slightest jot of happiness in penances,818 sacrifices and such other works which are not prescribed in the sastras, as being opposed to My command-
+
+ments
+
+On the other hand, there can only be disaster from them Making clear this, felt in His heart, He (Sri Krṣṇa) says
+
+**Notes:**  
+816 The bhula-ganas, according to Sri Sankara, are the seven mothors' and others according to TC, the rotinuo of Rudra  
+817. The results of worship consist of intimate union with or residence in the worlds of the objects of worship (T. C.)  
+818. Another reading, dänatapoyogaprabhrtig, requires the addition of 'gifts' before' penances'
 </details>
 </details>
 </details>

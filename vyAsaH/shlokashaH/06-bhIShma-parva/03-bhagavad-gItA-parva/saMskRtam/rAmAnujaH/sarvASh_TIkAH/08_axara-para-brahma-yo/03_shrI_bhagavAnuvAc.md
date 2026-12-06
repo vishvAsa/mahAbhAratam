@@ -61,6 +61,24 @@ Individual Self is addressed as Brahma here. The shruti pramana is shown for est
 
 - ऎंदरॆ, नक्षरतीतक्षरं - स्वरूप विकारविल्ल दुदु अदु यावुदॆंदरॆ, क्षेत्रज्ञ समष्टिरूपम् - जीवात्मन कार्या वस्थॆयन्नु हॊंदुवदक्कॆ पूर्वभावियाद आकारवु आदुदरिंद प्रकृति संबंध विल्लद आत्म स्वरूपवु. तथाच श्रुतिः - हागॆये श्रुतियु हेळुत्तदॆ. अव्यक्तं - इन्नू नामरूपार्हतॆयन्नु हॊंदुवदक्कॆ पूर्वभावियागिरुव अचिनिश्रवाद चित्तु, अक्षरे लीयते - अक्षरशब्दवाच्यवाद अचित्तिनिंद मिश्रवाद चित्तागि अक्षरवॆंदु हेळिसिकॊळ्ळुवदरॊंदिगॆ एकीभविसुत्तदॆ, तमस्सु परमात्मनॊंदिगॆ सेरिकॊळ्ळुत्तदॆंदु इरुत्तदॆ, इरुत्तदॆ, इदु प्रळय दशॆयल्लि आगतक्कद्दु. सृष्टि कालदल्लि तमस्सु अक्षरवागि परिणमिसुत्तदॆ, अक्षरवु अव्यक्त वागि परिणमिसुत्तदॆंब भाववु. आदुदरिंद अक्षर शब्ददिंद जीव तत्ववु हेळल्पट्टितॆंदु तिळियतक्कद्दु, इत्यादिका - इवे मॊदलाद प्रमाणगळिवॆ ऎंब भाववु. आदुदरिंद परम मक्षरं ऎंदु हेळिदुदरभिप्रायवॆंबुदन्नु तिळिसु तारॆ.- प्रकृति विनिर्मुक्तात्म स्वरूपम् - प्रकृतियिंद बिडल्पट्ट आत्म स्वरूपवु ; अक्षरवेनो प्रकृतियॊंदिगॆ ऎंदरॆ भूतसूक्ष्मदॊंदिगॆ सेरिद समष्टि जीव तत्ववु, इल्लि जीवतत्वद प्राधान्यदिंद अक्षरशब्द वाच्यत्ववु. परमं ऎंब विशेषणदिंद कूडिद, अक्षर शब्ददिंद तोरिबरुव तात्पर्यवु ; प्रकृतियिंद बिडल्पट्ट आत्म स्वरूपवु. इदु आत्म तत्वद सरोत्कृष्ट दशॆया दुदरिंद परमं ऎंदु हेळल्पट्टितॆंदु प्रकृति विनिरुक्तात्म स्वरूपवॆंब भाष्यवु. ई आत्म स्वरूपवु महत्तादुदॆंबुदु हिंदॆ ऎरडनॆय अध्यायदल्ले हेळल्पट्टिरुत्तदॆ. इंतह महत्ताद स्वरूपक्कॆ दुर्दशॆयुंटागिरुवदु प्रकृति संबंधदिंदॆंबुदू एळनॆय अध्यायदल्लि हेळल्पट्टिरुत्तदॆ. हागादरॆ इल्लि तिळियतक्कद्देनॆंदरॆ ई लीला विभूतियल्लिरुववरॆगू ई संबंधवु तप्पदु. प्रकृति विनिर्मुक्त दशॆयन्नु हॊंदि, परमं अक्षरं ऎंदु हेळिसिकॊळ्ळलु एनन्नु माडतक्कद्दॆंबुदु ज्ञातव्यांशवु ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID.
+
+3 The brahman is the supreme, indestructible (self) One's own (material) nature is spoken of as that which dwells with the self The out- going creative force which causes the rise of material entities is known as karma,378
+
+That which is supreme and indestructible has been designated as "that brahman." The aksara is that which does not get destroyed and is of the form of the aggregate of all the individual souls To this effect are the following and similar áruti texts, "The avyakta is absorbed (back) into the aksara, the aksara is absorbed (back) into the tamas" (Sub Up II), The supreme aksara is the essential nature of the self, free from association with the prakti
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Supreme Lord said that the imperishable, Brahman, is the Supreme imperishable self akshara) The eternal nature is spoken as that which dwells with the self (adhyaatma ). Action relating to development of material beings is called Karma. Arjuna inquires from the Lord thus:
+
+The Lord answers Akshara is the Supreme Imperishable which is Brahman and the indestructible Akshara comprises integrally all individual selves.
+
+The Supreme Akshara which is the essential form of self, is separated from Prakriti.
+</details>
 </details>
 
 **स्वभावो ऽध्यात्मम् उच्यते** --  
@@ -115,6 +133,20 @@ A doubt may arise here – How can knowing the nature of the Self dissociated fr
 
 पंचाग्नि विद्यॆयल्लि, ज्ञातव्यतया - तिळियतक्क अंशवॆंबदागि, उदितं - हेळल्पट्टिरुवदु. आदुदरिंद अध्यात्मवॆंदरॆ शरीरदल्लिरुवदु ऎंबुदु इदर तात्पर्यवु, आतनॊंदिगेने यावागलू सेरिरुवदु ऎंबुदु, अदु प्रकृतियु, जिज्ञासुविगॆ इदु एकॆ ज्ञाता॰शवॆंदरॆ विशदीकरिसुत्तारॆ :- तदुभयं-ई ऎरडू, ऎंदरॆ ई आत्मनू, अदरॊंदिगॆ संबद्धवाद प्रकृतियू, मॊदलनॆयदु, प्राव्यतया- प्रकृति नियुक्तदॆशॆये प्राप्यवादुदागियू, ऎरडनॆयदु प्रकृतियादरो त्याज्यतया - बिडतक्कद्दागियू, मुमुक्षुभिः- मोक्षार्थिगळिंद, जिज्ञासु ज्ञानिगळिंद, ज्ञातव्यं - तिळियबेकाद विषयवु. इल्लि जिज्ञासुवन्नु मुख्यवागि कुरितु हेळुव संदर्भदल्लि मुमुक्षुभिः ऎंदु एकॆ हेळल्पट्टितॆंदरॆ, पंचाग्नि विद्यानिष्कनु कैवल्यदल्लि कॆलवु काल निंतरू पुनरावर्तियिल्लदॆ, मोक्षार्थियागिरुवदरिंद अल्लिंद मुंदक्कॆ होगि परम पदवन्नु सेरुवनादुदरिंद ऎंदु भाविसबहुदु. अथवा जिज्ञासुविगेनॆ इदु ज्ञातव्यवादरॆ, कैमुतिकन्यायदिंद ज्ञानिगू आवश्यकवु, हीगॆ जिज्ञासुवू ज्ञानियू इब्बरू मोक्षार्थिगळेयादुदरिंद हागॆ प्रयोगवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+One's own (material) nature is that which 18 spoken of as (adhyātma) dwelling with the self One's own (material) nature is the prakrts It is that which does not constitute the self, but which is attached to the self, and which consists of the subtle elements, the subtle impres- 1ons etc It has been taught as essential to be known in the vidya of the five fires.376 Both these (the aksara and the adhyatma) are to be known by the aspirants after mokea76-(the one) as what ought to be attained and (the other) as what ought to be given up
+
+The outgoing creative force which causes the rise of material entities is known as karma By material entity 18 meant the human or any similar entity That outgoing creative force which causes their rise and which has been described in the scriptural text, "The waters
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+That which dwells with the self, or one's own material nature which is the body, is known as Adhyaatma.
+
+The material nature (svabhaava) spoken of is Prakriti- 'Panchaagni Vidya' teaches this: Chandogya Upanishad (5).
+</details>
 </details>
 
 तद् उभयं प्राप्यतया त्याज्यतया च मुमुक्षुभिर् ज्ञातव्यम्।
@@ -136,6 +168,11 @@ Both these (the Aksara and the Adhyatma) should be known by the aspirants for li
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 पंचाग्नि विद्यानिष्ठनाद जिज्ञासुविगू परमात्म पासकनाद ज्ञानिगू स्वल्पवे व्यत्यासवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Aspirants for Kaivalya should know Adhyaatma as also Akshara.
 </details>
 </details>
 
@@ -178,6 +215,25 @@ Karma is that force which produces the origination of mundane beings. 'Beings' h
 
 विल्लदॆ स्वल्प गंभीरवागि करवॆंब शब्ददिंद अदु हेळल्पट्टितु. इल्लि कर्मवु नित्य नैमित्तिक कर्मवू अल्लवु. यज्ञयागादि कर्मवू अल्लवु. मोक्षार्थि गळिगॆ त्याज्यवाद कर्मवु. तन्न आत्मवु मुंदॆ पुनः पुरुष रेतस्सिगॆ सेरि, इंतह हेय कर्मक्कॆ सिलुकि, पुनः जन्म जरा मरणक्कॆ सिक्कद हागॆ हेगॆ प्रवर्तिसतक्कद्दॆंबुदु ई मुमुक्षुगळिगॆ ज्ञातवांशवॆंब भाववु. हिंदिन अध्यायद २९नॆय श्लोकदल्लि, ज्ञातांशवागि, “ कर चाकिलं” ऎंदु हेळल्पट्टित्तु. अदन्नु मनस्सिनल्लिट्टवरागि अल्लि हेळिद अखिल शब्दक्कू इल्लि तात्पर्यवन्नु अनुग्रहिसुत्तारॆ. ताखिलं सानुबंधं-आ रेतस्सिन विसर्ज नक्कॆ संबंधपट्ट समस्तवू, अदरिंदागुव गर्भोत्पत्ति एनु, अदु बॆळॆयुव देनु, आग शिशुवागि अनुभविसुव केशगळेनु, शिशुवागि जनिसुवाग उंटागुव दुःखगळेनु इवॆल्लवू ऎंब भाववु, इदन्ने मुंदॆ व्यक्तपडिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+sacrificed in the fifth oblation become those who are called purupas " (Chand. Up. V. 9.1),377 as acting through contact with women-that (oreative force)is here called karma. And all this (karma) with things connected therewith (as causes and effects) should be regarded by the aspirants after mokea as terrifying and deserving to be avoided. The necessity for avoiding (it) will also be taught immediately hereafter in the statement, "Those who wish for it lead a celibate life" (VIII. 11)
+
+**Notes:**  
+374 T C explains in two ways how the Subala text quoted in an authority for describing the individual self as the aksara The aryakta may be regarded as getting into contact with the aggregate of individual selves This in the tigurative laya of the aryakia into the alpara Alternatively, the akpara may he regarded as a state--as explained in Note 337 under VII. 6-where primordial matter is mixed up promiscuously with the solves In either case, this state gets its name, aksara', by reason of the association with the individual solves  
+375 The science of the five mystic fires, taught in Chand Up, explains how the self acquires a new body Pravahana traces the course of the soul from the time it ascends to the heavenly world after death in a mortal body It takes with it the sense organs and the material elements in a subtle state In the heavenly world, it gets from them a suitable body to enjoy the experiences there On its good karma getting exhausted, the heavenly body dissolves The soul then enters a raincloud, comes down to the earth during rains, gets united with foodplants, enters a man's body through food, gets united with his semen, enters a womans womb and there gets another human body The cycle may then repeat itself At every stage, the subtle elements, here called the waters', undergo accordant transformations" (8 B III, Note 1050, p. 192.) These stages in the progress of the soul are metaphorically described as oblations in the five fires of the heavenly world, raincloud, earth, man and woman The practice of this vidya is held to load to kawalya  
+376 The seekers of karalya are here referred to as aspirants after moka.  
+377. The waters in the fifth oblation stand for all the subtle elements which accompany the soul from body. Ser Note 375.  
+378. The outgoing creative force called karma is here deemed to be the seminal discharge in sexual intercourse.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Karma, the 'creative force' which is responsible for development/ origination of human beings (mundane) as a result of contact with
+
+woman, is talked about in Chandogya Upanishad (5.3.3).
+</details>
 </details>
 
 तच् चाखिलं सानुबन्धम् उद्वेजनीयतया परिहरणीयतया च मुमुक्षुभिर् ज्ञातव्यम्।  
@@ -212,6 +268,11 @@ All the acts associated with that should be considered by aspirants after releas
 उद्वे जनीयतया - बहु कोशकरवागिरुवदरिंदलू, परिहरणीयतयाच - इवु इवुगळिंद हेगादरू माडि परिहरिसिकॊळ्ळतक्कद्दादुदरिंदलू, मुमुक्षुभिः- मोक्षार्थिगळिंद इल्लि मुख्यवागि जिज्ञासुवू, ज्ञानियू सह हेळल्पट्टरु, ज्ञातव्यं-तिळियतक्कद्दागिरुत्तदॆ. तनगॆ पुनर्जन्मविल्लद उपायवन्नवलंबिसलु ई पंचाग्नि विद्यॆयल्लि हेळिदुदॆल्लवू तिळियतक्क अंशवागिरुत्तदॆंब भाववु. हिंदॆ पुरुष रेतस्से ऐदनॆय अप्पु रूपवाद आहुतियु, इदु योनि ऎंब
 
 अग्नियल्लि इडल्पडुत्तदॆंदु श्रुतियु हेळितु. इन्नु नाल्कु आहुतिगळु यावुवु ऎंबुदक्कॆ ९०८नॆय पुटवन्न परांबरिसि. - इंतह कर्मवु परिहरणीयवॆंदु ऎल्लि हेळिदॆ ऎंदरॆ मुंदॆ ११नॆय श्लोकदल्ले हेळल्पट्टिदॆ ऎंदु तिळिसुत्तारॆ. परिहरणीयताच-इदु परिहरणीयवॆंबुदादरो, अनन्तरमेव वक्ष्यते, “यदिच्छंतो ब्रह्मचरं चरंति” ऎंदु मुंदॆये हेळल्पट्टिरुत्तदॆ; यारु अक्षर प्राप्तियन्नु हॊंदबेकॆंदिद्दारो अवरु ब्रह्मचर्यवन्नु आचरिसुत्ता रॆंदु अल्लि हेळल्पट्टिरुत्तदॆ ऎंब भाववु. आ कर्मवु इल्लि परिहरणीयवादु दॆंदु एकॆ हेळल्पट्टितु? ऎंदरॆ, अदु उद्वे जनीयवु, तुंबा केशगळिगॆ आकरवादुदॆंबुदू स्पष्टवु. ई भाष्यदल्लि जिज्ञासुगळन्नु हेळुव संदर्भदल्लि मुमुक्षुभिः ऎंदु श्री भाष्यकाररु प्रयोगिसिरुवदरिंद, कैवल्य प्राप्ति युंटाद जिज्ञासुविगू पुनरावृत्ति इल्लवॆंबुदे श्री यतिवर्यर अभिप्राय वॆंबुदु व्यक्तवु. अदे मुंदॆयू १३ नॆय श्लोकदल्लियू २० नॆय श्लोकदल्लू हेळल्पडुत्तदॆ. *
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Aspirants should consider abstinence and the sloka inculcating continence will follow shortly (8.11): (3).
 </details>
 </details>
 </details>

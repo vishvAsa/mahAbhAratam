@@ -117,6 +117,20 @@ The bhashya मय्येवावस्थिताः - indicates that the c
 
 भाष्यार्थवु:-ई नाल्कु श्लोकगळ अर्थवॆल्ला सर्वरिगू वेद्यवागुवद रिंद आ श्लोकगळिंद तोरिबरुव मुख्याभिप्रायवेनॆंबुदन्नु मात्र व्यक्त पडि सुत्तारॆ: रसोहं-इत्यादि सामानाधिकरण्यवु मुख्य वृत्तियागिये हेगॆ कूडुत्तदॆंबुदन्नु मात्र इल्लि उपपादिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8 I am the savour in the waters, O Arjuna (Kaunteya) I am the luminosity in the sun and the moon, the pranava (or the syllable Om) in all the Vedas, sound in the ether of space and manliness in men
+
+9 I am the fragrant smell in the (element) earth and the heat in the fire I am the life-giving principle in all beings and the austerity in those who practise austerities
+
+10 Know Me, O Arjuna (Pärtha), as the everlasting seed of all beings I am the intelligence of the intelligent and the heroism of the
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (7.8):** son of Kunti, am the taste of water, the light in Sun and the and the holy syllable om in Vedic mantras ;
+</details>
 </details>
 
 एते सर्वे विलक्षणा भावा मत्त एवोत्पन्ना,
@@ -143,6 +157,18 @@ All these entities with their peculiar characteristic are born from Me alone.
 
 राजने राष्ट्रवु ऎंदु हेळिदहागॆ आरोपरूपवाद हेळिकॆयल्लवु ऎंब भाववु. एते सर्वॆ-अप्पु गळल्लि रसवू, चंद्र सूर्यरल्लि प्रभॆ, इवे मॊदलाद समस्तगळाद, विलक्षणा भावा-सत्ता ऎंदरॆ स्वरूप, प्राधान्य, मॊदलाद चिदचित्तुगळल्लिरुव विलक्षण भावगळु, मत्त एवोत्पना नन्निंदले उत्पन्नवादवुगळु, इतररुयारिंदलू उंटागलशक्यवंब भाववु, मच्छेषभूताः-अवु ननगेने अधीनवादवुगळु, निगॆ अपृथक्षिद्धवादवुगळाद शरीरगळाद चेतनाचेतन द्रव्यगळिगॆ संबंधिसिद वादुदरिंद अधीनवादवुगळु, मच्छरीरतॆया मय्यवावस्थिताः-अवु नन्न शरीर संबंधिगळाद प्रयुक्त अवु नन्नल्ले अपृथक्षिद्धगळागि इरुवंतवुगळु, अतः-आ कारणदिंद, तत्वकारः-आ विशेषणगळुळ्ळवनागिये, अहमेवावस्थितः- नाने इरुववनु, अवुगळिगॆल्ला सारभूतवागिरुव विलक्षणभावगळन्नुंटुमाडिद वनु नाने, आ वस्तुगळिगॆल्ला आधारकनु नाने ; आदुदरिंद “ अधेयत्व प्रकृति नियमै आदिकुक्करीरं” अधेयत्वादिगळिंद अवॆल्ला ननगॆ शरीरवु ; अवु यावाग शरीरवायितो अवुगळ विशेषणगळागि वैलक्षण्यवन्नुंटुमाडुववु गळू कूड ननगॆ शरीरगळे ; शरीरवाचकगळाद शब्दगळू शरीरियाद आत्मा वन्नू बोधिसुवदरिंद रसोहमप्पु इत्यादि सामानाधिकरण्य निर्देशगळू कूडुत्तवॆ ऎंब भाववु ई अभिप्रायवन्ने, मच्छरीरतया मना नस्थिताः ऎंदु हेळि सामानाधिकरण्यक्कॆ इदीग हेतुवॆंदु तोरिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+heroic
+
+11 In relation to those who are possessed of strength, I (am) (their) strength as dissociated from desire and attachment. And in all beings I am, O Arjuna (Bharatargabha), that kind of desire which is not opposed to righteousness
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+All these entities with qualities of Satthva, Rajas and Tamas in the form of bodies, senses etc., have emanated from Me.
+</details>
 </details>
 
 मच्-छेष-भूता मच्-छरीरतया मय्य् एवावस्थिता,
@@ -159,6 +185,22 @@ They depend on Me; inasmuch as they constitute My body, they exist in Me alone.
 **मत्त एवोत्पन्ना** इत्यादि तत्-तद्-वस्त्व्-अनुरूपं यथा-सम्भवं सामानाधिकरण्य-हेतुः।  
 गुण-जाति-शरीरेष्व् अनुगतः सामानाधिकरण्य-हेतुर् अपृथक्-सिद्धिर् इति प्रदर्शनायोक्तं -- **मय्य् एवावस्थिता** इति।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+All these distinctive things are born from Me alone 40 They are dependent on Me and as being My body, they are existent in Me alone Therefore, I alone exist having them for My modes
+
+**Notes:**  
+340 The grammatical equations' given in these verses are explained on the basis that the denotation of words denoting modes extends to the possessors of the modes For instance, savour is a distinguishing attribute and mode of water Therefore, it denotes water Again, water is a part of material Nature which forms the body, and hence is a mode, of God Therefore, the denotation of savour extends further to God Himself The significance of these equations 18 that God is believed to operate in relation to these various qualities and things and persons in a way in which none else can operate Sri Sankara explains all the equations on the analogy of the statement that the universe is strung on the Lord like gems on a string On the Lord as savour water is strung Sri Madhva explains that the Lord determines the essence and nature of the savour in the water In a general sense, the statements of identity seem to indicate that the value, worth and distinctive existence of everything are due to the Lord  
+341. The locative (in They are in Me') indicates that He, besides being the cause of all, has them dependent on Him as constituting His body This includes His control over all things due to the relationship established by His being equated to them (T C)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+They are subservient to Me.
+
+They constitute My body (sharira).
+</details>
 </details>
 
 अतस् तत्-प्रकारो ऽहम् एवावस्थितः।
@@ -173,6 +215,11 @@ Thus I alone exist while all of them are only My modes.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 नाने परमात्मनिगॆ शरीरवादरॆ, ननगॆ शरीरगळाद सर्वायवगळू कूड पर मात्मनिगॆ शरीरवॆंदु इल्लि हेळल्पट्टितु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+They are all my prakaaras (modes) and I alone exist (8, 9, 10, 11).
 </details>
 </details>
 </details>

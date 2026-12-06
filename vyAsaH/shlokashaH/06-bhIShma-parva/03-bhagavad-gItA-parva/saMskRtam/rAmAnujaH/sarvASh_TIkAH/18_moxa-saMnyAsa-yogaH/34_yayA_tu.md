@@ -41,6 +41,20 @@ Sloka 18.34 18.34
 
 भाषार्थवु-फलाकांक्षी पुरुषः-धरार्थ कामगळागि मोक्षेतर गळागिरुव फलाकांक्षॆयुळ्ळ पुरुषनु, प्रकृष्ट सजन-विशेषवाद सण्ण दिंद, इल्लि प्रासजकवागि ऎंब अर्थवु कूडुवदिल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+34 But that will, O Arjuna (Pärtha), with which one who longs for frusts through intense attachment adheres to righteousness, the satis- faction of desires and the pursuit of wealth-that will is of the quality of
+
+rajas
+
+That will by which a person who longs for fruits through intense attachment adheres to righteousness, the satisfaction of desires and the pursuit of wealth is of the quality of rajas By the expression, 'dharmarthakāma' (righteousness, objects of desire and wealth), the work of the mind, the physiological work of life and the work of the senses which constitute the means therefor, are indicated Even in regard to (the expression), 'one who longs for fruits', by the word, 'fruits' (therein), nothing other than righteousness, objects of desire and wealth are meant to be spoken about, as he is of the quality of rajas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** But that Dhrithi, O Arjuna, by which one seeking a reward, longs for them with intense attachment holds fast to duty, desire and wealth that Dhrithi is Raajasika.
+</details>
 </details>
 
 धर्म-कामार्थ-शब्देन तत्-साधन-भूता मनः-प्राणेन्द्रिय-क्रिया लक्ष्यन्ते।
@@ -94,6 +108,11 @@ Even in the expression, 'One desirous of fruits,' that term indicates duty, desi
 
 फलाकांक्षि इत्य त्रापि- फलाकांक्षि ऎंबल्लियू कूड, फलशन-फल शब्ददिंद, राजसत्पात्-राजस गुणद दॆशॆयिंद, धरकामार्था एव-धर कामार्थगळे, विवक्षिता हेळबेकादवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Dhrithi of that person longing for fruits, through intense attachment, holds fast to Dharma, artha, kaama, that Dhrithi is of Raajasik nature - the triple term meaning duty / wealth / pleasure is contained in the usage 'one desirous of fruits' and the aspirant wanting to achieve these has Dhrithi of Raajasik nature (34).
+</details>
 </details>
 
 अतो धर्म-कामार्थापेक्षया मनः-प्रभृतीनां क्रिया यया धृत्या धारयते, सा राजसीत्य् उक्तं भवति।
@@ -130,6 +149,11 @@ Sloka
 धम्मार्थकार्मा ऎंबल्लि तत्साधन भूत मनःप्राणेयक्रियाति ऎंदु णिकार्थवन्नु हेळिदुदरिंद तोरिबरुव तात्परार्थवन्नु तिळिसुवदु अवश्यकवादुदरिंद अतः ऎंदारंभिसि अदन्नु तिळिसुत्तारॆ अतःआ कारणदिंद, धर कामार्थापेक्षया-धर कामार्थगळ अपेक्षॆयिंद, माडल्पडुव, मनः प्रकृतीनांक्रिया-मनस्से मॊदलादवुगळ व्यापारगळु, प्रकृतीनां ऎंबुदरिंद प्राणियगळ व्यापारगळू हेळल्पट्टवु. ययाधृत्या-याव धृतियिंद धारयते-धरि सल्पडुत्तदॆ, सा-अंतहधृतियु, राजसीत्युक्त॰भवति-राजसी हेळल्पडुत्तदॆ. ॥ ३४ ॥
 
 ऎंदु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Hence what 18 said amounts to this The will by which one sustains the activities of the mind and other such things, with a view to pursue righteousess, the satisfaction of desires and wealth, 18 of the quality of rajas
 </details>
 </details>
 </details>

@@ -59,3 +59,15 @@ Peace=The serenity of bliss accruing from ātma-enjoyment; when a person so char
 
 [[५१-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[५१-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** giving up egotism, power, pride, desire, anger and luxuries, devoid of the feeling of 'mine' and tranquil of heart he becomes worthy for the state of Brahman.
+
+Giving up egotism, the tendency to believe 'what is other than the self is self' and annulling the power of the irrepressible vaasanas the feeling of 'mine' (ownership of a thing that does not belong); which aggravate egoism and the resultant pride, desire, anger and one who finds 'sole happiness in experiencing self' - such an one performing Yoga of meditation is deserving of Brahman, thus freed from all bonds 'experiences the self as It is' (53).
+</details>

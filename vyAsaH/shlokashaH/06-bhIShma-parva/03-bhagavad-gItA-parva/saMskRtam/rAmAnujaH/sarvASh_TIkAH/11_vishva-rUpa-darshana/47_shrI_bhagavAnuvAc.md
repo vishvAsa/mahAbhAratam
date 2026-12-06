@@ -50,6 +50,18 @@ sentient cannot be the self.
 
 भाष्यार्थवु :-यत् -याव महा प्रसिद्धवाद माहात्मयुळ्ळ मे सर्वॆश्वरनाद नन्न, तेजोमयं-इल्लि मयट् प्रत्ययवु प्राचुर्यवन्नु बोधिसुत्तदॆंदु तेजसां राशिं ऎंदु व्याख्यानवन्नु माडिरुत्तारॆ, तेजस्सिन राशियागिरुव, विश्वं ऎंदरॆ विश्वात्मभूतं-विश्वक्कॆल्ला आत्मावागिरुव, अन ऎंदरॆ अंतरहितं अंतविल्लदिरुव, इल्लि अंतवॆंदु हेळिरुवदरिंद, पदर्शना र्थविद-उ पलक्षणवागि हेळिरुत्तदॆ, आदुदरिंद अंतरहितं ऎंदु हेळिरुव दरि॰द, आदिमध्यांतरहित वाद ऎंबर्थवु, आद्यं ऎंदरॆ मद्व तिरिक्तस्य कृष्ण स्याधिभूतं ननगिंत बेरॆयाद समस्तक्कू मूलभूतवागिरुव ; इदु मिथ्यावादक्कॆ अनुकूलविल्लवॆंदु हेळुव प्रयोगवु, आतनिगॆ व्यतिरिक्तवादुवु इद्दरल्लवे आद्यं ऎंब प्रयोगवु कूडुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+47 By Me pleased (with You), this supreme form of Mine, made of dazzling light, universal, infinite, primal, and not seen before by anyone other than you, has been shown to you through My associated qualities 0 Arjuna'
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord said: O Arjuna, pleased with you, happily I have shown you through My power/free- will this supreme, effulgent, Universal, unlimited, primal form never seen by anyone else than you before.
+</details>
 </details>
 
 **विश्वं** सर्वात्म-भूतम्
@@ -93,6 +105,13 @@ This तेजोमयम् means my form which is like a heap of radiance, �
 अनन्तम् – अन्तरहितम्; प्रदर्शनार्थम् इदम्, आदिमध्यान्तरहितम्; - अनन्तम् means having no end. This is indicative. So it means which has no beginning, middle or end.
 
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+("Tejomayam' meaning) effulgence-mass of Mine pervades the Universe and is infinite.
+
+This is metaphorically described as that without beginning, middle or end.
+</details>
 </details>
 
 **आद्यं** मद्-व्यतिरिक्तस्य कृत्स्नस्यादि-भूतं
@@ -113,6 +132,11 @@ It is 'primeval,' namely, it constitutes the foundation of all beings other than
 
 आद्यं - मद्व्यतिरिक्तस्य कृत्स्नस्य आदिभूतं, - आद्यम् means which is the primordial cause of everything other than ME.
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Being 'aadhyam' (Primeval) it is at the base of everything other than Myself.
 </details>
 </details>
 
@@ -158,6 +182,18 @@ this form which is not seen by anyone other than you before, such form of MINE w
 
 तक्कद्दॆंदू, इंतह सङ्कल्पक्कॆ अधिकारियल्लि निरतिशय प्रीतियू, अदरिंद तन्न प्रसन्नतॆयू, इवॆरडे बेकादवागि, यावाग इवॆरडू इत्तो, आग तन्न सच्चि ल्पवु, अप्रतिहतवागि, सत्यसङ्कल्पवॆंदॆनिसुत्तदॆंदू हेळिदंतायितु हिंदॆ अर्जु ननु चतुर्भुजेन सहस्र बाहोभव, साहस्रबाहुविन रूपवन्नु तोरिसिद वनिगॆ चतुर्भुजन आविष्कारवु ऒंदु कष्टवे ऎंब अभिप्रायवु सूचितवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+TI. form of Mane, which is made of dazzling light, that is, le a mass of dazzling light which is universal, that is, which forms the Self of the universe which is infinite, that is, has no end this 18 illustrative and means having no beginning, nuddle, and end which 18 primal, that is, which forms the origm of all beings other than Myself and which has not been seen before by anyone other than you this same (form) is now shown to you who are My devotee, by Me who am pleased, through My associated qualities, that is, through the quality of willing the truth which is associated with Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+No one, other than you, has seen it before.
+
+This form has been shown to you, My devotee, by My own grace and yoga (Aatma yogaath) by My 'sathya sankalpa (My power of willing the truth).
+</details>
 </details>
 
 अनन्य-भक्ति-व्यतिरिक्तैः सर्वैर् अप्य् उपायैर् यथावद् अवस्थितो ऽहं द्रष्टुं न शक्य इत्याह --
@@ -178,6 +214,16 @@ Sri Krsna proceeds to say, 'It is not possible that I can be realised as I am, t
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अदन्ने ईग सत्येश्वरनू तन्न सल्प मात्रदिंदले अघटित घटना रूपशक्ति माहात्मयुळ्ळ परम पुरुषनिगॆ इंतह पररूपवन्नु तोरिसुवदु ऒंदु कष्टवे ; ऎंब भाववु तोरिबरुत्तदॆ. अधिकारियु भक्तियन्नु माडबेकु, सत्येश्वरनु सुप्रीतनागबेकु. आगीग सश्वरन प्रसन्नतॆयु, फलप्रदवागुव अनुग्रहवु, ऎंबुदु सारांशवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Kisna) then states It is impossible that seen as I am by all means other than exclusive devotion
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord proceeds to express: I cannot be realised "as I am" through any means excepting 'ananya' (exclusive) bhakti (47).
 </details>
 </details>
 </details>

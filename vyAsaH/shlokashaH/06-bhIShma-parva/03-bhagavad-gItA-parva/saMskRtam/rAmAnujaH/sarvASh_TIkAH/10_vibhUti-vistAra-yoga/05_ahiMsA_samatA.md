@@ -76,3 +76,15 @@ These and such like mental dispositions are the causes, prompting creatures to e
 
 [[४-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** violence, equanimity contentment, austerity charity, fame and infamy - these diverse traits of beings arise from Me alone The seven great seers, their four elders (sanaka and others) and the fourteen manus (progenitors of mankind were born of My will; all the creatures have descended from them.
+
+[[४-तमस्य व्याख्या दृश्या।]]
+</details>

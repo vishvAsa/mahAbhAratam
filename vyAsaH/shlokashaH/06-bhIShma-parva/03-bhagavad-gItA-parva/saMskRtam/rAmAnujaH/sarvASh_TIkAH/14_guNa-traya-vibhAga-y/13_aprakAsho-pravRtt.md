@@ -38,6 +38,11 @@ title = "13 अप्रकाशोऽप्रवृत्तिश्च"
 
 भाष्यार्थवु-अपकाश वॆंदरॆ ज्ञानानुदयः - वस्तु याथात ज्ञानवु उ॰टागदिरोणवु, अप्रवृत्तिश्च ऎंदरॆ स्वल्प ता - यथार्थजन विल्लदुदरिंद यावुदन्नु माडबेकॆंबुदरॆ ज्ञानविल्लदॆ सुम्मनिरोणव, प्रमा दः ' ऎंदरॆ अकार प्रवृत्ति फलमनवधानं - माडकूडदुदरल्लि प्रवृत्ति युंटागुवदरिंद अनिष्ट फलवुंटागुत्तदॆंब 1- तिळुवळिकॆयिल्लदिरोणवु मोहः ऎ॰दरॆ विसरीतज्ञानम् - व्यत्यस्त ज्ञानवु, इदु अन्यथा ज्ञानक्कू
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13 Want of illumination, inactivity, heedlessness, and even delusion also these arise, O Arjuna (Kurunandana), when the tamas has abun dantly increased
+</details>
 </details>
 
 **अप्रवृत्तिश्** च स्तब्धता।
@@ -94,6 +99,20 @@ as is very high.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 उपलक्षणवु, एतानि - इवुगळु, तमसि प्रवृद्ध जाय - तमोगुणवु अभिवृद्धियागलागि उंटागुत्तवॆ. इदरिंदुंटागुव तात्पर्यवन्नु हिंदिन ऎरडु गुणगळ विवृद्धिय विषयदल्लि हेळिद अन्वयवन्नु मनस्सिनल्लिट्टु सूचिसु तारॆ एतै ः - ई अप्रकाश, अप्रवृत्ति प्रमाद मोहगळिंद तमः प्रवृद्ध मिति, तमोगुणवु अभिवृद्धियन्नु हॊंदिदॆ ऎंदु, विद्यात् - तिळियतक्कद्दु. इल्लि प्रमादवॆंदरॆ अनिष्ट फल उंटादीतॆंदु तोरिबंदरू अदक्कॆ मनगॊड दिरुविकॆ ऎंदु तिळियतक्कद्दु. हागादरॆ अप्रकातक्कू प्रमादक्कू एनु व्यता सवॆंदु केळबहुदु ; मॊदलनॆयदरल्लि अनिष्ट फल जनकवॆंबुदर ज्ञानवे इल्लवु, प्रमादक्कादरो ज्ञानविद्दरू अनिष्ट फल उंटागुव विषयदल्लि अज गरकतॆयु ; अप्रवृत्तियादरो आलस्यवॆंदु हिंदॆ ८नॆय श्लोकदल्ले हेळ ल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Want of illumination is the absence of the rise of knowledge Inactivity is stupor.
+
+Heedlessness 18 the carelessness which results in doing what should not be done "17 Delusion is perverse knowledge These arise when the tamas has well increased One should know with the help of these that the tamas has well increased
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O son of Kuru, with the increase in the growth of Tamas obstuseness of mind and senses, darkness, inactivity, negligence frivolity and delusion are manifested . even
+
+'aprakaashah' means not giving rise to knowledge; 'apravrithischa' means keep doing nothing; 'pramaadha' means trifling acts not realising the bad results; 'mohaha' means wrong knowledge - all these arise with ascending Tamas (13).
 </details>
 </details>
 </details>

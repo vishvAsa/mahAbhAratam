@@ -107,6 +107,26 @@ After acquiring such knowledge, one has to contemplate on it every day and such 
 
 इदं बहुत्व॰ - ई आत्मरुगळ बहुत्ववु, नोपाधिकृतं - उपाधिकृतवादुदॆंदु हेळलु साध्यविल्लवु. भास्कररु हेळुवहागॆ सत्यवाद उपाधियिंदलागलि, अष्टॆ तिगळु हेळुव हागॆ मिथ्याद उपाधियिंदलागलि ई बहुत्व उंटादुदु ऎंदु ई श्लोकदल्लि वादिसलु साध्यविल्लवॆंदु हेळुत्तारॆ. अदु एकॆंदरॆ,- निनष्टाजनानां - तेषां ऎंब शब्ददल्लि तोरुव, अज्ञानवॆल्ला नष्टवाद आत्म रुगळिगॆ, उपाधि गनाभावात् - सत्यवाद अथवा मिथ्याद उपाधिय अल्प संबंधवागलि इल्लवादुदुरिंद, उपाधि इल्लदॆ अज्ञानद गंधवे इल्लदे इरुव आत्मरुगळे इल्लि तेषां ऎंब पददिंद हेळिरुवदु ऎंब भाववु. अवैतसिद्धा नक्कॆ इन्नॊंदु विरोधवू तोरिबरुत्तदॆंदु हेळुत्तारॆ. तेषामादित्य वत नं इति - ऎंदु मूलदल्लि, व्यतिरेक निर्दॆशात् - आत्मरुगळिगॆ संबंधिसिद ज्ञानवॆंदु, आत्मरे ज्ञातावागि बेरॆ, अवर ज्ञानवु अवरिगॆ अपृथक्षिद्ध विशेषण वागि बेरॆ ऎंदु हीगॆ प्रत्येकिसि मूलदल्लि हेळिरुवदरिंद, ज्ञानस्य - ई श्लोक दल्लि हेळिरुव ज्ञानशब्दक्कॆ, स्वरूपानुबंधि धरत मुक्तम् - आत्म स्वरूप वन्नु बिडदॆ संबंधिसिकॊंडे इरुव धर्मवाद ज्ञानवॆंदु अर्थमाडल्पट्टितु. धर्मियाद आत्मस्वरूपवूज्ञानवु, अदर धर्मवू ज्ञानवे ऎंब भाववु ज्ञाताविगॆ ज्ञानसंबंध यावागलू इद्दे इरुत्तदॆ ऎंदू हेळल्पट्टितु. आदुद
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+16. In respect of those in whom this enemy of knowledge has been destroyed by the knowledge of the self, that knowledge, in their case, 18 supreme and illuminates like the sun
+
+While all the selves are thus situated, in the case of those selves by whose knowledge, which has the characteristics already mentioned, which arises from the teaching about the real nature of the self, which has the self for its object, which is capable of becoming better and
+
+better by daily practice and whose purity cannot be excelled, this enemy of knowledge which conceals this knowledge and which is in the form of the accumulation of countless karmas flowing from time im- memorial, is destroyed-in the case of these (souls), this knowledge which belongs to their essential nature, which is unlimited and un- contracted, illuminates everything as it is in itself
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** When, however, one's ignorance is destroyed by the knowledge of the self, that knowledge reveals everything, as the sun lights up everything in the daytime.
+
+The Lord puts the previous teachings in sequential perspective - texts 4.36 - 'with the boat of knowledge, you cross the sea of sins'; 4.37- the fire of knowledge reduces all the past karma to ashes'; and 4.38 - 'no purifier equal to knowledge exists'.
+
+The knowledge of deluded selves is enveloped by 'delusive ignorance'. i.e, Karma coming from beginningless time, while in the case of enlightened ones, this ignorance is destroyed by knowledge.
+
+Which is 'unlimited and uncontracted' and 'illumining everything like the sun'.
+</details>
 </details>
 
 तेषाम् इति विनष्टाज्ञानानां बहुत्वाभिधानाद्  
@@ -129,6 +149,15 @@ Plurality of the selves in Their essence is expressly mentioned in the case of t
 भेद-व्यपदेश-बलाद् अद्वैत-मतस्योपक्रम-विरोधः प्राग् उक्तः,  
 मध्ये ऽपि स एव तात्त्विको भेदः स्पष्टम् उपदिश्यत इति तस्य तात्पर्य-विषयत्वं दर्शयति -- **तेषाम्** इति।  
 **विनष्टाज्ञानानाम्** इति -- न हीदं बहुत्वं भ्रान्ति-सिद्धम् उपाधि-सिद्धं वा वक्तुं शक्यम् इति भावः।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Those' (teshaam) signifies plurality of selves whose ignorance has been overcome.
+
+This means plurality, not subject to limiting adjunct (upaadhi), since those who have overcome ignorance have no trace of limiting adjunct.
+
+This is expressed by the text 2.12 there never was a time when I did not exist'.
 </details>
 </details>
 
@@ -200,6 +229,24 @@ Pramanas such as यथा न क्रियते ज्योत्स्न
 
 रिंद तेषामादित्यवनं ऎंब प्रयोगवु, मुक्कदॆरॆयल्लि आत्मनिगॆ ज्ञान विकास उंटाद दॆशॆयल्लि ज्ञातृविगॆ संबंधिसिद ज्ञानवॆंदु हेळिरुवदु, निर्वि शेष आरात्रनॆंदु हेळुवदक्कॆ विरोध, आतनु - पल्लवु, बरी ज्ञानस्वर पवु ऎंब हेळिकॆगॆ विरोधवू ई श्लोकदल्लि व्यक्तवु; एतक्कॆंदरॆ व्यतिरेक निर्दॆश विरुवदरिंद ; आदित्य दृष्टांतेन च - सूर्यन दृष्टांतदिंदलादरो, ज्ञातृज्ञानयोः - ज्ञाता मत्तु आतन धर्मवाद ज्ञानक्कू सह, प्रभा प्रभवतोरिन - प्रभॆ मत्तु आ प्रभॆयन्नु हॊंदिरुव सूर्य, इवुगळ हागॆ, अवस्थानं च उक्तम् इरुविकॆयू कूड हेळल्पट्टितु. इल्लि ज्ञानवु ज्ञाता विनॊंदिगॆ सेरिये इरुत्तदॆंदु हेळिदुदरिंद, चार्वाकन हॊसदागि चैतन्य प्राप्तियुंटागुत्तदॆंदु हेळुव वादवु निरसन माडल्पट्टितु. मत्तु आदित्य प्रभॆयू आदित्यनॊंदिगॆ यावागलू इद्दुकॊंडु ऎरडू हेगॆ द्रव्यवो, हागॆये इल्लियू ज्ञातावाद आत्मा आत्मनॊंदिगे इरुव धर्मवाद ज्ञानवू ऎरडू द्रव्यवे ऎंब भाववन्नू ऊहिसबहुदु. आगलि, ईग मुख्यवागि हेळ बेकाद विषयवु यावुदॆंदरॆ, मुंदिनवाक्यदिंद तिळिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The plurality of the self on its essential nature is made out from the description of those whose ignorance is lost, as many, in the ex- pression, in respect of those " What has been understood from the statement, "It is not at all that once I did not exist" (II. 12), at the commencement (of the teaching of Sri Krepa), is stated here with greater clarity. This plurality, moreover, is not due to limiting conditions (imposed on a single universal Self) For there cannot be the slightest trace of limitation in respect of those whose ignorance has been destroyed Knowledge is taught to be an attribute insepar- able from the essential nature of the self, because of the difference (between the self and knowledge) pointed out in the statement, "Knowledge, in their case, (illuminates) like the sun." Moreover, by the example of the sun, the position of the knower and knowledge as similar to that of light and the luminous object is indicated.40 Therefore, indeed, the contraction of knowledge by karma in the state of samsara and (its) expansion in the state of moksa is proper and appropriate
+
+**Notes:**  
+238 The reference is to the systems of Sri Sankara and Sri Bhaskara  
+239. This is to stress the point that the self even in the pure state is a knower and not mere knowledge (T. C).  
+240 Sri Ramanuja bolds that the self, while being knowledge as substance, has also attributive knowledge. Hence the analogy with the sun which is light as substance and also has light as its attribute. See 8 B I, pp 65-77, and 8 B. III. pp 116-129.  
+241. The various stages in the progress of the experience of the true nature of the self are here indicated (T. C.)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Plurality (those) presupposes annihilation of ignorance.
+
+Knowledge here is expounded as an 'attribute inseparable from the essential nature of the self', similar to the case of luminous object and its luminosity.
+</details>
 </details>
 
 तत एव संसार-दशायां  
@@ -234,6 +281,11 @@ Therefore, it is appropriate to understand that knowledge contracts by Karma in 
 आदरॆ बहुत्ववु उपाधि मूलकवागि प्रकृति संबंधदिंदुंटादुदु, अदु निवृत्तियाद ऒड नॆये एकत्ववु ऎंब वादक्कू अनुकूलविल्लवॆंदु मुंदॆ तिळिसुत्तारॆ.
 
 तत एव - आ कारणदिंदले, संसार दशायां - संसारावस्थॆयल्लि, ज्ञानस्य - ज्ञानक्कॆ, करणा सचः- माडिद कर्मगळिंद सचवू, मोक्षदॆशॆयल्लि ज्ञानद विकासवू ऎंदरॆ, प्रकाशवू सह, उपपन्न - समंजसवादुदे, सूर्यन तेजस्सिगॆ अड्डलागि यावुदादरू बंदरॆ हेगॆ तेजस्सिगॆ संकोचवो, अदु निवृत्तियादरॆ हेगॆ तेजस्सिगॆ विकासवो, हागॆये ई आत्मन धर्मभूत ज्ञानक्कॆ कर्मदिंद संकोचवू, तन्न वृत्तियिंद विकासवू सह उपपन्नवे ऎंब तात्पर्यवु ॥१६॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+So it is to be understood that knowledge (luminosity) contracts by karma (when in Samsaara) and expands during moksha (release) (16).
 </details>
 </details>
 </details>

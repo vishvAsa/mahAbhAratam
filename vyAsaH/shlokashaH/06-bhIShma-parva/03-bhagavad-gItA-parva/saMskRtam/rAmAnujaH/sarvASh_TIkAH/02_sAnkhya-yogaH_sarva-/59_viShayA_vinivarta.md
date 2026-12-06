@@ -97,6 +97,24 @@ The sense objects are the food of the senses. From the abstinent embodied being,
 
 ऎंदरॆ सुखतरं अत्यंत सुखकरवादुदॆंदु, दृष्टा - कंडु, ऎंदरॆ आत्माव लोकनवु विषयसुखक्किंत हॆच्चाद सुखवुळ्ळद्दॆंदु तिळिदवनागि, निवर्तते - निवर्तिसि होगुत्तदॆ. इल्लि दृष्टा आदनंतर, स्थितस्य ऎंदु अध्याहारमाडि कॊंडु, अस्य ऎंब पदक्कॆ विशेषणवागि इट्टु कॊंडरॆ सरिहोगुत्तदॆ ऎंदु मेलॆये हेळल्पट्टिरुत्तदॆ. इदरिंद आत्मदर्शनविल्लदॆ विषयरागवु होगुव दिल्लवॆंदू हेळल्पट्टितु. विषयोपभोगदिंद तप्पिसिकॊंडु वैराग्यवु अच्चु रिसि सुप्रतिष्ठितवागबेकादरॆ परम भेषजवु दिव्यात्मस्वरूपद चित्तनॆयु ऎंदु हेळल्पट्टितु. विषयरागवेनो कूडदु. आत्मचिंतन रागवु आवश्यकवु. ई रागवु तुच्छगळाद विषयरागवन्नु होगलाडिसुत्तदॆ. मृष्टान्नवु ऒदगिदाग हळसिद अन्नदल्लि रुचियु हेगॆ निवर्तिसुत्तदो, हागॆ ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+59 The objects of the senses, save only for the relish, turn away from an embodied being who has no food (for the senses) But even the relsh goes away on percewing what is supreme (beyond them)
+
+From an
+
+The souse-objects constitute the food of the senses embodied being who has no food, that is, from one who has withdrawn his senses from sense-objects, (those) sense-objects, being turned away from him, go away, save for the relish (for them) Relish' (rasa) means longing The meaning is that longing for sense-object- does not go away
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The sense-objects, excepting relish for the objects, turn away from the abstinent embodied self. Even that relish ceases when what is supreme over the senses viz the self, is seen.
+
+Now the Lord talks on i) difficulties in attaining firm devotion to knowledge ii) means of such attainment.
+
+Food for the senses are the sense objects - 'niraahaarasya' meaning abstinent embodied being rejecting sense objects but not the 'vishaya raagaha - i.e. the relish for them (hankering).
+</details>
 </details>
 
 **रसो** रागः; विषय-रागो न निवर्तत इत्यर्थः।  
@@ -168,6 +186,18 @@ upasaka may do an angaopasana for other fruits but it will be used for the purpo
 मोक्षप्राप्तिगॆ मिता हारवु उचितवॆंदु हेळल्पट्टिते विना, निराहारवु आवश्यकवॆंदु हेळलिल्लवु.
 
 आदुदरिंद परं ऎंदरॆ परमात्मनन्नु ऎंदु अर्थमाडलु साध्यविल्लवु. मुंदिन श्लोकदल्ले इंद्रियगळन्नु जयिसि वैराग्य हुट्टदॆ ज्ञान निष्ठॆये उंटागुव दिल्लवॆंदू यावनु इंद्रियगळन्नु स्वाधीनदल्लिडुवनो अवनिगीग ज्ञाननिष्ठॆयु उंटागत्तदॆंदु “वशेहि यंद्रियाणि तस्य प्रज्ञा प्रतिष्ठिता" (६१) ऎंदु हेळल्पट्टिरुत्तदॆ. इन्नू मॊदलु मॆट्टिलुनल्ले इरुववनिगॆ तन्न क्षेत्र क्किंत तानु परनॆंब ज्ञान उंटागबेकु. प्रकरणवु देहात्म विवेकोप देशवादुदु. आदुदरिंद देहक्किंत परवादुदु तन्न आत्मस्वरूपवु. आदुद रिंदले परंदृष्टा ऎंबुदक्कॆ आत्म स्वरूपं सुखतरं दृष्टा ऎंब व्याख्या नवु. विषयोप भोगवन्ने मनुष्यनु सुखवॆंदु भाविसबहुदु. आत्माव लोकनवन्नादरो सुखतर ऎंदु भाविसुवनु. विषयोपभोगगळु मोक्षक्कॆ दारियन्नु तोरिसलारवु; आत्मावलोकनवादरो सत्यवागियू भक्तियोगमूलक मोक्षवन्नु साधिसिकॊडबल्लदु. आदुदरिंद सुखतर वॆंब व्याख्यानवु. ॥५॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But even this longing goes away, on perceiving the essential nature of the self, which is supreme beyond the object of the senses, being productive of greater happiness.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Hankering for sense objects does not vanish by 'abstinence alone', but, yes it does, when one perceives 'the essential nature of the self' as superior to sense - objects and such realisation brings in greater happiness than giving
+
+in to sense - objects for enjoyment (59).
 </details>
 </details>
 </details>

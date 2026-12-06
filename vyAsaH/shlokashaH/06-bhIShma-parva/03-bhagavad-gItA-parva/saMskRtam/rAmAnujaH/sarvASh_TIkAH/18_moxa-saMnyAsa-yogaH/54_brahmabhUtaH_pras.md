@@ -46,6 +46,11 @@ title = "54 ब्रह्मभूतः प्रसन्नात्मा"
 
 हीगॆ आत्मावलोकनवु, परमात्म उपासनॆगिंत व्यतिरिक्तवादवुगळल्लि वैराग्यवन्नु हुट्टिसि, भगवंतनन्नु विशेषभक्तियिंद चिन्नन माडुव भक्तियोगदल्लि निल्लिसुत्तदॆ ऎंब मुख्य भाववन्नु तिळिसुवदक्कागि मद्वतिरिक्तं न कंचन भूतविशेषं प्रति शोचति कांक्षति ऎंदु हेळल्पट्टितु. आ संदर्भदल्लि तन्न आत्मस्वरूपानुसंधानक्किंत परमात्मध्यान सुखवु उत्कृष्टवादुदॆंदु मोक्षार्थिगॆ तोरिबरुत्तदॆंबुदु सूचितवु. ई अभि प्रायवू सह हिंदॆये “श्रद्दार्वा भजतॆयोमा॰ समेयुक्त तमो मतः” (गी ६, ४२) ऎंबल्लि उपपादितवु. हीगागुवदरिंद उंटागुव फल वन्नु मुंदॆ तिळिसुत्तारॆ असितु - मत्तेनॆंदरॆ, मद्वतिरिक्केषु .
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Established in Brahman, tranquil, he
+</details>
 </details>
 
 > इतस् त्व् अन्यां प्रकृतिं विद्धि मे पराम्। (गीता 7।5)  
@@ -72,6 +77,22 @@ title = "54 ब्रह्मभूतः प्रसन्नात्मा"
 - बेरॆयाद, सद्वेषु भूतेषु समस्त ऐहिकवस्तुगळल्लि अनादरणीयतायां- आनादरणॆयिंद नोडुवदरल्लि, समः - समनागि, इदर तात्परवन्नु तिळिसुत्तारॆ - निखिलं वस्तु जातं तृणवन्मन्यमानः - समस्त ऐहिक वस्तु समूहवन्नु तृणद हागॆ काणुववनागि,हि गॆ ऐहिकादिगळन्नॆल्ला तृणदहागॆ भावनॆय: परावर
 
 तत्वगळ विवेकदिंद उत्पन्नवागुत्तदॆंब भाववु. श्री निग मान्त देशिकरवरु वैराग्य शिखामणियादुदरिंद पुरुषार्थ काष्ठाधिकारदल्लि नाथेनण मनदन्यदपिवा” ऎंदु प्रयोगिसिद्दारॆ. तृणवु यावुदॆंदरॆ ऐहिकादि ऐश्वरगळॆंदु, ऐश्वरशब्दवन्नु बायल्लि उच्चरिसलू कूड इष्टविल्लदॆ अन्यत ऎंदु हेळिरुत्तारॆ, हागॆये स्वर्गभोगगळु तृणक्कॆ समानवागि, अवुगळन्नु ऐश्वरवॆंदु उच्चरिसलु कूड इष्टविल्लदॆ अन्यत् ऎंदु प्रयोगिसिरुत्तारॆ. मद्भक्तं लभतेपरां ऎंदरॆ नन्नल्लि तैलधारॆय हागॆ अविच्छिन्नस्मृतिसंतति रूपचिन्न नमाडुव निरतिशय प्रीतियन्नु हॊंदुवनु, ऎंदरॆ नन्न उपासनदल्लि विशेष प्रीतियुंटागुत्तदॆंब भाववु. इंतह प भक्ति ऎंदु विश्लेषिसि हेळिरुव प्रीतियु करयोगारंभदल्लिल्लदॆ, अनंतर वृद्धि हॊंदुत्ता आत्माव लोकन प्राप्तवाद दॆशॆयल्लि इदु उंटागि उपासनवु कैगूडुवदरिंद उपा सनक्कॆ परभक्ति ऎंब हॆसरु. “इप्पडि मोक्षपायवाग विधित्त भक्ति योगव परभक्ति ऎन्नुपेश पट्टि दु” ऎंदु श्री निग मान्त देशिकरवरु श्री मद्र हस्यत्रय सारद उपायविभागाधिकारदल्लि आप्पणॆ कॊडिसिर त्तारॆ. (८८४ नॆय पुट नोडि.) इल्लि सम शब्दक्कॆ अनादरणीयदल्लि समवॆंदु अर्थ माडिरुवदु सरियो?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+54 He who has realised the state of the brahman and who se tranquil in spirit, nesther grieves nor desires The same to all beings, he attains
+
+eminent devotion for Me
+
+He who has realised the state of the brahman, that is, he to whom the essential nature of the self has become manifest as consisting of infinite-knowledge and as having the sole character of being absolutely dependent on and subservient to Me-for has not absolute dependence on and subservience to Myself been declared in "But know that which Is other than this (lower prakṛtt)to be the higher prakrts belonging to Me,' (VII 5)--who is tranquil in spirit, that is, whose essential nature is not soiled by various sufferings, the effect of karma and such other things,14 (such a person) does not grieve about any parti- cular beings other than Myself, nor desires anything whatever On the contrary, however, in indifference her the same to all beings other than Myself, and looking upon all the multitudes of things (in the universe) us (worthless) like straw, he attains eminent devotion for Me That 18, he attains ominent devotion 917 which is of the form of an experience dear beyond description, towards Myself who am the Lord of all, to whom the creation, protection and dissolution of the entire universe is sport, who am free of the shghtest trace of all that is evil, who am the sole ground of innumerable hosts of auspicious qualities the excellence of which is unbounded, who am the sea of nectar of beauty, who am always in association with Laksmi, whose eyes are lotus-hke and who am his (te, the aspirant) own Lord,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Taking refuge in Me and performing all actions constantly, by My grace, attains the eternal and imperishable state.
+
+'Brahma-bhootah' meaning having had the understanding of the nature of self as being of unlimited knowledge (the state of Brahman), being subservient to Me (sesha) as posited in text 7.5- 'there is other than this (lower Prakriti) the higher Prakriti of Mine'.
 </details>
 </details>
 
@@ -133,6 +154,11 @@ One who is 'tranil' means one who is not contaminated by various forms of grief 
 समष्टाकांचनः ऎंबुदर अभिप्रायवु. आतनिगॆ मेरुवू सासिवॆकाळू ऎरडू ऒंदे, अंतवनिगॆ नन्नल्लि विशेष प्रीतियंटागि नन्न उपासनक्कॆ अधिकारियागुवनु. अदेनु अष्टु नन्नल्लि प्रीतियु ? नानु ऎंतवनु ? ऎंदरॆ ऎंदरॆ मद्भक्तिं ऎंबल्लि अस्वच्छब्ददिंद तोरुव अर्थवन्नु विशदीकरिसुत्तारॆ. तन्नल्लि मुमुक्षुवु ई विशेष प्रीतियन्नु तोरिसि उपासिसलु योग्यवाद धरगळुळ्ळ वनु तानु ऎंबुदन्नु सूचिसुत्तारॆ. मयिसल्वेश्वरे नानु ऎंतवनॆंदरॆ - समस्त चेतना चेतनरिगॆल्ला नियामकनागिरुव, इदरिंद तानल्लदॆ मिक्क यारन्नु आश्रयिसुवदु व्यर्थवु., एकॆंदरॆ तनगिंतलू इतररु स्वल्प सुकृतदिंद हॆच्चु आधिपत्यगळन्नु हॊंदिद्दरू मोक्षार्थिगॆ अवरुगळ आश्रयणवु कारकारियु ऎंदिगू आगलारदॆ॰ब भववु सूचितवु; निखिलजग दुद्भव लयलीले - समस्त जगत्तिन सृष्टि स्थिति प्रळयगळन्ने लीलॆयागिरुव, इदरि॰द मोकोपायक्कागि आश्रयिसल्पडतक्कवनु, कारण॰तुध्यॆयः ऎंदु हेळिरुवदक्कनुसारवागि जगत्कारणनागिरबेकागिरुवदरि॰द हागॆ प्रयोगवु अथवा सृष्टि कालदल्लि नमगॆ करण कळेबरगळन्नू, शास्त्रादिगळन्नू कॊट्टु, आतनन्नु
 
 आश्रयिसुव उपायवन्नू,तिळिसिरुवदरिंद कृतज्ञतासूचकवागि आतनन्ने आश्रयिसि दरॆ मुंदक्कॆ मोक्षवन्नु कॊडुवने अवनु ऎंब भावदिंदागलि हागॆ प्रयोगवु. नम्माळ्वारवरु “आरॆनक्कुनवादमे शरणाग तंदॊळिंदार्य उनक्कॊ‌ कैमारु मॊलेन् ऎनादावियु मुनदे' ऎंदु हेळिरुत्तारॆ.निगमात्र देशिकरवरु आचिदविशिर्ष्टा प्रळय जननवलोक्यजात निल्विदा । करण कळेबरयोगं वितरिसि वृषशैलनाथ करुणेत्वम् ॥”दयाशतक १७रल्लि हेळि रुवदु अनुसंधेयवु, सत्येश्वरनु परिपूर्णकामनादुदरिंद जगत्तिन सृष्टि स्थितिलयादिगळु आतनिगॆ लीलॆ ऎंदु हेळल्पट्टितु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+One not affected by various forms of grief (five kleshas of Yoga - sutras), but grieves or desires not anything other than Myself.
 </details>
 </details>
 
@@ -246,6 +272,22 @@ He attains 'supreme devotion' to Me, which is of the form of an experience which
 यु अष्टु अत्यतवादुदु.(भार. वन १९२.५१ ५६) यंपश्यन्मधुसूदनः” “यंच रामो न पश्यति इत्यादि प्रयोगगळू कण्णिन माहात्मयन्नु बोधि सुवुगळागिवॆ; स्वस्वामिनि, तनगॆ शेषियागि तन्न सत्व विधश्रेयस्सिगू साधन भूत नाद सिद्धोपाय नल्लि अत्यर्थप्रियानुभवरूपां परांध॰ लभते - साधोपायवाद निरतिशय सुखानुभवरूपवागिरु - निरंतर उपासिसलु बेकाद, अतिशत भक्तियन्नु हॊंदुवनु; अ॰तह कृपाम होदधिय कटाक्षमूलक आत नन्नु तैलधारॆय हागॆ अविच्छिन्न स्मृति संतति रूप ज्ञानदिंद उपासनॆयन्नु कैकॊळ्ळलु अधिकारवन्नु हॊंदुवनु ऎंब भाववु ब्रह्मभूतनागि प्रसन्नात नादवनु नन्नन्नु ऐकाव्यदिंद उपासिसुव स्थितियन्नु हॊंदुवनॆंब तात्परवु.
 
 मद्भक्तिं ” ऎंबल्लिरुव मयि ऎंबुदक्कॆ अष्टु विस्तरिसि, आश्रितनिगॆ हितवन्नुंटु माडि परमपुरुषार्थवन्नु दयपालिसुव मस गुणगळु तन्न तुंटु ऎंबुदागि भाष्यवन्नु बरॆयलु कारणवेनु? ऎंदापेक्षिसिदरॆ, श्री कृष्ण भगवा९रवरिगॆ तन्नल्लि अंतह परभक्तियन्नु माडलु आर्हवाद स्वरूपरूप गुण विभूतिगळुळ्ळवनॆंदु हेळुव अभिप्रायदिंदले मद्भक्तिं ऎंदु प्रयोगि सिरुत्तारॆ. मुंदिन श्लोकदल्लि भक्तामा मभिजानाति यावा न्यश्चास्मितत्वतः” ऎंदु हेळल्पट्टिरुवदरिंद सश्वेश्वरन स्वरूप स्वभावादिगळ अनुसंधानवॆंदे आयितु. अंतह निरतिशय प्रभाववुळ्ळ स्वरूपरूप गुणविभवादिगळिल्लदे होदरॆ अ॰तह ऐकाव्य भक्तिय उत्पत्तिगॆ कारणवे इल्लवागुत्तदॆंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krapa) states the results of this (devotion)
+
+**Notes:**  
+914 Sri Ramanuja appears to have here in ruind yogasutras (124), where Alemas, karma, pakas and à ayas are mentioned These denote respectively the five causes of misery (1e, ignorance, egotism, desire, aversion and strong passion), the effects of previous deeds in the form of spiritual menit and sin, the ripened results of previous actions like longevity and enjoyments, and impressions carried down from previous births  
+915 Sri Sankara notices a reading, Arayats, for kinkat  
+916 He will look upon their joys and sufferings as his own, according to Sri Sankara  
+917 Sri Sankara explains para bhakti as devotion having the characteristic of knowledge 1. Sri Ramanuja, it is the first rung of a ladder, as shown under the next verve Verse 55]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the process he becomes indifferent to others and regards them 'as worthless straw' achieving the highest Bhakthi to Me - which makes Me extremely dear beyond description', Me, the Lord of all to whom creation, sustentation and dissolution are mere sports, the evil - free ocean of inmumerable attributes; nectary ocean of beauty, the Lord of Sri, Lotus - eyed and the self's own Lord (54).
 </details>
 </details>
 

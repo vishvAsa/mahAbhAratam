@@ -54,6 +54,16 @@ Those who do sankalpa that they are worshipping Indra and other deities with the
 
 विनष्टाभवंति पितृगळन्नु आराधिसुवॆवु, इति पितृय जनसङ्का - ऎंदु पितृगळन्नाराधिसुव सल्पवुळ्ळ वरो, ते पिर्तृ यांति - अवरु पितृगळन्नु हॊंदुवरु; येच – यारादरॆ, राजसतामसराद यक्षरु, राक्षसरु, पिशाचरे मॊदलाद भूतग ळन्नु, यजामहे - आराधिसुवॆवु, इति भूत यजन सङ्का - ऎंबुदागि भूतगळन्नु आराधिसुव सल्पवन्नुळ्ळवरो, ते भूतानि यांति - अवरु भूत गळन्नु सेरुवरु. मुंदॆ, यज्ञक्रियानुसार फलवल्लवु, अदे यज्ञवे सल्प भेददिंद भिन्नफलगळन्नीयुवुवॆंदु तिळिसुत्तारॆ.-ये तु-यारादरो, तैरेव यज्ञॆ - अदे देवयज्ञ पितृयज्ञ भूतयज्ञगळिंद, “देव पितृ भूत शरी रकनाद परमात्मनाद भगवंतनाद वासुदेवनन्नु यजामहे - आराधि सुवॆवु, इति - ऎंदु मां यजन - नन्नन्नु आराधिसुत्तारो, ते अवरु, मद्याजिनः ऎंदरॆ नन्नन्नुद्देशिसि यज्ञ माडिदवरागुत्तारॆ, आदुदरिंद अवरु मां या - नन्नन्ने हॊंदुत्तारॆ ; हीगॆ हेळिदुदर अभिप्रायवेनॆंबु दन्नु मुंदॆ व्यक्तपडिसुत्तारॆ.-देवादिव्रताः-देवादिगळन्नु आराधिसुव सन्नि ल्पदिंद यज्ञादिगळन्ननुष्ठिसिदवरु, देवादिगळन्नु, प्राप्य - हॊंदि, तैगृह अवरुगळॊंदिगॆ, परिमितवाद भोगवन्नु, भुक्ला अनुभविसि, तेषां विनाश काले - अवरुगळिगॆ विनाश उंटागुव कालदल्लि ऎंदरॆ प्रळयदल्लि, तैसह विन स्वाभवंति - अवरॊंदिगॆ इवरू नाशवागुत्तारॆ ऎंदरॆ प्रळयक्कॆ सिक्कि पुनः सृष्टि क्रमवागुवाग पुनर्जन्मवन्नु ऎत्तुत्तारॆ ऎंब भाववु; आत्मनु नष्टवागुवदु ऎंदरॆ पुनर्जन्म अथवा नरकवु. इल्लि पुनर्जन्मवे. इल्लि ऒंदु प्रश्नॆगॆ अवकाशविरु इदॆ; हेगॆंदरॆ, हीगॆ देवपितृभूत यज्ञानुष्ठानमाडिदवरिगॆल्ला अवरुगळॊंदिगॆ सायुज्यवु उंटागि अवरु लय हॊंदुवाग लयवे? भिन्नभिन्नाभिलाषॆयुळ्ळव रिगू ऒंदे फलवे? ऎंदरॆ, अवरुगळु कॊडुव हॆच्चाद फलवु, अवरुगळु इरुव वरिगू अवर लोकदल्लि इद्दु, भोगगळन्ननुभविसि, अवरुगळु लयहॊंदुवाग, लयवॆंदु हेळल्पट्टितु. अवरु देवादिगळ सायुज्यवन्न पेक्षिसिद पक्षदल्लि अदन्नु हॊंदि प्रळयवादनंतर आ देवतॆगळॊंदिगॆ स्थानभ्रष्टतॆयॆंदू, इतरफलगळन्नु कोरिदवरिगॆ आफलगळ भोगउंटागि अल्लिंद पुनः जन्मवन्नु ऎत्तुवरॆंदू, भाविस तक्कद्दु. प्रळयदवरॆगू निरीक्षणॆ इल्लदॆ अल्प कालिकवागि फलवु प्राप्तवागि, आया लोकगळिंदले ईमलोकक्कॆ आवृत्तियु इदरिंद निषेधिसल्पडलिल्लवॆंदू भावि सतक्कद्दु. इदरिंद आ देवतॆगळु पितृगळु मुंतादवरिगॆल्ला पुनरावृत्तियु लय कालदल्लि मात्रवे ऎंदू, भाविसतक्कद्दल्लवु, इन्नू एनॆंदरॆ ऎल्लरिगू पुनरावृत्ति
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+25 Those making vows in honour of the gods go to the gods Those making vows in honour of the manes, go to the manes The worshippers of evil spirits go to the evil spirits And My worshippers also come to Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** For, I am the only enjoyer and also the Lord of all sacrifices; they know Me not in reality, hence they fall.
+</details>
 </details>
 
 ॥9.25॥ व्रत-शब्दः सङ्कल्प-वाची;
@@ -85,6 +95,11 @@ The term 'Vrata' in the text denotes will, intention or motive.
 
 Those who intend to worship gods, like Indra and others with the resolution, 'Let us worship Indra and other gods by ceremonies like the new moon and full moon sacrifices' - such worshippers go to Indra and other gods.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The word, 'vrata', (meaning the taking of vows) signifies will or intention (sankalpa) Those making vows in honour of the gods, that 18, those who have taken the resolve to worship India and other gods to the effect, "Let us worship Indra and other gods through rites like the new moon and full moon sacrifios"-- they go to Indra and other gods Those who have taken the resolve to worship the manos to the effect, "Let us worship the manos by sacrifices in honour of the manes and in other ways"-they go to the manes Those who have taken the resolve to worship evil spirits448 to the effect, "Let us worship the
+</details>
 </details>
 
 ये च पितृ-यज्ञादिभिः पितॄन् यजामहे इति पितृ-यजन-सङ्कल्पास् ते **पितॄन् यान्ति।**  
@@ -114,6 +129,18 @@ Those who intend worshipping manes, resolving 'Let us worship the manes through 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎंदू, भाविसतक्कद्दल्लवु. इवरुगळिगू कूड उपासननादि उपायानुष्ठान वुंटु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+RAMANUJA-BĦASHYA
+
+Yaksas, Raksasa, Pisacas and similar evil spirits"-they go to the evil spirite.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Here the word 'vratha' connotes 'sankalpa' or will or motive. Those with the resolve to worship Indra etc. go to Indra and the like; similarly those worshipping manes go to them; those intending to please yakshas, Raakshasas, Pishachas or evil spirits reach them. My worshippers are those who worship Me expressly as Lord Vaasudeva, the Supreme self, they reach Me - these devotees do not
 </details>
 </details>
 
@@ -147,6 +174,20 @@ But those who, with the same rites of worship, worship Me with the intention, 'L
 
 इदु ब्रह्मसूत्रदल्लि उपपादितवु. (शा. १. ३. २५) मद्याजिनस्तु - फलाभिसंधियिल्लदॆ ई देवपितृभूतेजैगळल्लि तच्छरीरक परमात्मने आराधिसल्पडु वनॆंब अभिसंधियिंद विद्यांगवागि अवुगळन्नु अनुष्ठिसुव मद्भक्तनादरो, अनादि निधनं-उत्पत्ति नाशगळिल्लदॆ शाश्वतनाद, सत्वज्ञं - आराधिसुववन मनो भिप्रायवन्नू सङ्कल्पवन्नू तिळियुव सर्वज्ञतॆयुळ्ळ सत्य सल्प - भक्तानु ग्रहदल्लि माडिद सङ्कल्पवन्नू नॆरवेरिसिकॊडुव शक्तियुळ्ळ, माडिद सल्पवु यावागलू सत्यवु यारिगो, आतनु सत्य सङ्कल्पनु, अवधियिल्लद अतिशयवुळ्ळ लॆविल्लद हागॆ अनेकगळाद कल्याणगुणगळ समूहक्कॆ रत्नाकरनोपादि यागि इरुव, अवधियिल्लद अतिशयवुळ्ळ आनंदस्वरूपनन्नु, प्राप्य - हॊंदि, नपुनर्निवरंते इत्यर्थ - पुनः निवरिसुवदिल्लवॆंब भाववु. कल्याणगुण महोदधियागि सत्य सङ्कल्पनादुदरिंद परब्रह्मप्राप्तियुंटाद नंतर इंतह कृपामहोदधियु अत्यर्थ प्रियनाद ज्ञानियन्नु हॊंदि, ऎंदिगू पुनरावरि सुवहागॆ माडुवदिल्लवॆंबुदू हेळल्पट्टितु. होगलि, ताने एनादरू इष्ट पट्टु अल्लिंद हॊरटुहोदानो ऎंदरॆ निरवधिकातिशयानंदनागिरुव इंतह निरतिशय परमपुरषनन्नु त्यजिसि दुःखभाक्कागिरलु इल्लिगॆ बरलु सम्म तिसि, आवरियन्नु ऎंदिगू अपेक्षिसुवदिल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But those who, with these same rituals of wor-Jap, worship Mo, resolving, "Let us worship the Lord Vasudeva, who is the Supreme Self and who has for His body the gods, the manes and the evil spirits
+
+they are My worshippers and they go to Me only 449
+
+""
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+With your mind thus fixed in the Yoga of renunciation (offering of all actions to Me) you will free yourself from the bond of Karma confirming good and evil consequences; thus freed from them you will come to Mc.
+</details>
 </details>
 
 देवादि-व्रता देवादीन् प्राप्य तैः सह परिमितं भोगं भुक्त्वा तेषां विनाश-काले तैः सह विनष्टा भवन्ति;
@@ -167,6 +208,11 @@ Those who intend worshipping gods etc., attain gods etc. After sharing limited e
 
 देवादिव्रता देवादीन् प्राप्य तैः सह परिमितं भोगं भुक्त्वा तेषां विनाशकाले तैः सह विनष्टा भवन्ति – Those who worship Devas with the sankalpa they are worshipping those respective Devas only, attain their lokas and having attained them they enjoy limited pleasures along with them and when the devas etc perish, along with them their worshippers who have attained them also perish.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those who worship the gods and such others, attain the gods and such others, and after experiencing finite enjoyment along with them get destroyed with them at the time of their destruction
 </details>
 </details>
 
@@ -209,6 +255,24 @@ MINE to go back to Samsara’ is true as HE is सत्यसङ्कल्प
 ई भाववन्नु तोरिसुवदक्कागिये - कल्याणगुणगण महोदधिं अनवधिकातिशयानंदं ऎंब ऎरडु विशेषण गळॆंदु ऊहिसतक्कद्दु, अनाधि निधनं ऎंब विशेषणवु, शाश्वतनादवन प्राप्ति यन्नु हॊंदिदरॆ, ऎंदिगू शाश्वतपदविये ऎंबुदन्नु तिळिसुवदक्कागि ऎंदु भाविसतक्कद्दु. आ शाश्वत पदविय प्राप्तियल्लि शजाविगॆ अवकाशवे इल्लवॆंबुदु सर्वज्ञतॆ सत्य सङ्कल्पतॆगळिंद सिद्धवु. सत्य सङ्कल्पक्कॆ विरोधि निरसन रूप सर्व शक्तित्ववू आवश्यकवादुदरिंद अदू द्योतितवु. ई श्लोकाभिप्रायवु हिंदॆयू उपपादिसल्पट्टिरुत्तदॆ. *अंतवत्तु फलं तेषां तद्भवत्यल्प मेधसां देर्वा देवयजोयान्ति मद्दक्तायांति मावपि” (७-२३) आदरॆ आ प्रकरणक्कू ई प्रकरणक्कू अधिकारिभेदवुंटु. अदु अन्यदेवतॆय भक्तनन्नु कुरितु हेळिदुदु. इदु परमात्मभक्तनागि फलकामनॆयुळ्ळ मत्तु सत्वयज्ञ गळिंदलू परमात्मने आराध्यनॆंब ज्ञानविल्लद अधिकारियन्नु कुरितद्दु. इष्टु मात्रवे व्यत्यासवु, इवरुगळु सुकृतिगळेयादुदरिंद स्वामिय अनुग्रहवु यावत्तादरू उंटॆंबुदु “स्वल्प मष्यस्य धन्म ताय तेमहतोभयात् ऎंबुदरिंद ऊहिसबहुदु. इल्लि मद्याजिनः मा मसि यान्ति ऎंबल्लि यज धातुवन्नु उपयोगिसिरुवदु उपासनांगकरयोगविषयवे इल्लवे अंगि
 
 याद भक्तियोग विषयवे ऎंब संदेहवु उंटागबहुदु. हिंदॆ *२२*नॆय श्लोकदल्लि ये जनाः परुपासते ऎंदु हेळि, २३नॆय श्लोकदल्लि अवरन्नु तु शब्ददिंद व्यावरिसि “येत्वन्यदेवता भक्ता यजने” ऎंदु हेळल्पट्टिरुवद रिंद प्रकरणवु परमापासनवु. दिव्य मज्जळ विग्रहयुक्तन उपासनवागि अप्रतीकालंबनवागुवदरिंद मोक्षवु. (शा. ४. ७ १४) अन्यदेवतोपासनवु दिव्य मच्चळ विग्रहद उपासनॆयागदॆ प्रति कालंबनवागुवदरिंद मोक्षविल्लवु, पुनरावरियुंटु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But My worshippers attam Me, whom m without beginning and destruction, who am omniscient and whose will is unfaillingly true, who am the great ocem of multitudes of numerable uspicious qualities of unbounded excellence and whose bliss is of unbounded excellence, and (they) do not retu (to samsāja) Such is the meaning
+
+He (Sri Kina now) proceeds to say, "There is also this distinc- tive excellence in regard to My worshippers
+
+**Notes:**  
+449 Vrata or resolve' is mentioned in the first line and givȧ' and ' yazana', both meaning worship' in the second The bhanya here brings the ideas together throughout the verse  
+450 Prayata', though often meaning self-controlled' has also the sense of purity Here purity signifies single mindedness
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I am present equally in all beings. I envy none or am partial to anyone. But those who devoutly worship Me abide in Me and I too abide in them.
+
+return to samsara unlike the aforesaid worshippers who keep returning after enjoying for limited periods (25).
 </details>
 </details>
 

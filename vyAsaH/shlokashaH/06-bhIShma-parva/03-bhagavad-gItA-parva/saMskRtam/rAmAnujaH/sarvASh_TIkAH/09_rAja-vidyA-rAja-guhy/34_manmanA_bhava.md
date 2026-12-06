@@ -255,6 +255,32 @@ The Bhashya पुनरपि for all these aspects indicates that everything t
 
 सायवू तन्न नैज दास्य वृत्तिगॆ योग्यवादुवु. हीगिरुवदरिंदले नम ऎंबुदु शरणागति रूपवाद उपायवन्ने बोधिसुत्तदॆंब भाववु, मन्मना भव ऎंदु यावाग मनस्सन्नु सर्वॆश्वरनल्लिट्टनो, आग अदर परीवाहवागि कैंकरवू, आतन प्रीतियन्नु संपादिसुवदक्कागि नमस्कारवू माडतक्कद्दॆंदु विधिसिदरु. अनेक कैंकय्यगळु इरुवाग ई नमस्कारवु मुख्यवागि हेळल्पडलु कारणवेनॆंदरॆ-शरणान्वेषियागि आतन कालल्लि बिद्दरॆ आतनु वश्यनागुवहागॆ इतर कै॰कय्यगळिंदल्लवादुदरिंद, नमस्तुरु ऎंदु मुख्यवागि हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+32 For, finding refuge in Me, O Arjuna, even those who may be of sinful birth, women, Vaisyas and similarly Sudras, even they reach the supreme goal
+
+33 How much more (easily) then the Brahmins and the royal sages who are of meritorious birth and who are My devotees! Having come into this world, which is transient and unhappy, do you worship Me
+
+Women, Vayas and Sūdras, even those who are of sinful birth, reach the supreme goal, finding refuge in Me 64 How much more (easily) the Brahmins and the royal sages who are of mentorious birth (2e free from obstructing sins) and who practise well devotion to Me Hence do you, who are a royal sage and who, having come into this world which is transient and unhappy on account of its being smitten by the threefold miseries 65 of life, continue to live (there)- (do you) worship Me
+
+He (Sri Krsna) describes the nature of devotion to God (bhakti)
+
+34 Be one whose mind is placed on Me Be My devotee Be My worshipper Prostrate before Me Having engaged your mind in this manner and holding Me as the supreme goal, it is to Me only you will come
+
+Be one whose mind is placed on Me That is, have your mind fixed well on Me without any interruption like a stream of oil-on Me, who am the Ruler of all rulers, the opposite of everything that
+
+18 evil and the sole seat of auspiciousness, who am omniscient, whose will is unfailingly true, who am the only cause of the entire universe, who am the Supreme Brahman, who am the Supreme Person,- (on Mo) who have long, shining eyes like a lotus petal, who am like a transparent blue cloud, whose dazzling lustre is like that of a thousand suis risen at the same time, who em the great ocean of the nectar of beauty, who have four noble and strong arms, who am dressed in brilliant yellow (silk), who am adorned with a bright crown, ear- rings designed in the forms of sea-monsters, necklaces, bracelets on the arms and bangles at the wrist, who am the ocoen of boundless mercy, affability, beauty, sweetness, majesty, magnanimity and maternal solicitude, who am the refuge of all without exception and without regard to then particular qualities, and who am the master of all
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Fix your mind on Me, be devoted to Me, worship Me and prostrate to Me ; engaging your mind in this manner and entirely depending on Me, you will come to Me.
+
+(In the next sloka two aspects stand out: (1) The Lord's description for all of us to understand Him and 2) details of upaasana, both unique, and deserve to be re-read: author). Fix your mind like the thailadhaara i.e., constant flow of oil in a wick (manmanaabhava), on Me who: Is Isvara to all Rulers; blemishless; the sole treasure-house of all auspicious qualities; sarvajna (omniscient), with true resolves (satya sankalpa); the cause of the entire Universe; the Supreme Brahman, the Supreme Person; having large eyes resembling lotus-petals; having the complexion of a clear blue cloud; is having brilliance equal to thousand suns just risen simultaneously; is a big ocean filled with nectar; is having long and sturdy four arms; is dressed in
+
+brilliant yellow silk (pitaambara); has spotlessly pure crown, fish -shaped ear-rings, garlands, bracelets, wrist-bangles all adorning Me; is having qualities like (kaarunya / mercy, sausheelya/ affability, beauty, maadhurya/sweetness, Gaambhirya / (majesty), Audaarya (magnanimity), vaatsalya (motherly affection). Focus
+</details>
 </details>
 
 तद् एव विशिनष्टि -- **मद्-भक्तः** अत्यर्थ-मत्-प्रियत्वेन युक्तो मन्-मनो भव इत्य् अर्थः।  
@@ -331,6 +357,16 @@ What is called worship is the conduct of one who realises that he is absolutely 
 
 (हिंदॆ ७. १४ रल्लि) मुख्यवागि ई नमस्कारवु अण्ण रूपवागि प्रपदन शब्ददिंद, “मामेव ये प्रवद्यंते माया मेतां तरंतिते” ऎंबुदरिंद हेळ ल्पट्टितादुदरिंद शेषवृत्ति रूपकैर्यदल्लि अपरवर्स्य - निंतु बिडबेड - वॆंदु हेळि, ई नमस्काररूप अनुसंधानवु अभ्यासरूपदल्लि माडतक्कद्दॆंदु बोधिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This same (devotion to God), He (Sri Krsna) ugam makes clear (thus) (Be) My devotee The meaning is, "Be ene whose mind is placod on Mo by meditating on Me as exceedingly dear Age, He makos (this) cloar Be My worshipper That is, become engaged in My worship, which is brought about by your experience of Me which is deer and excellent beyond limits Worship, indeed, means the course of conduct of one who is completely subservient Worship is well known to consist of present mg all objects of enjoyment such us those off ned in ceremonial acts of homage (aupacarka) (like lights and incense), those which come into close contact with the body (sumsparsika) (such as sandal paste and garlands of flowers), and those meant to be eaten (abhyavahārika) 488 What is said amounts to this Become one whose mind is placed on Me in such way that you will get engaged in My worship, brought about by love whose excellence is unbounded and which springs from an experience of Myself
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+your mind on Me who is the refuge of all. on Me Amplifying it further the Lord clarifies thus: contemplate as extremely dear. Be engaged in such worship which is inspired by the limitless experience of Me. Here the worship presupposes complete subservience (seshavrutthi). Worship also comprises 'elements' of yaaga like offering argya, paadya and aachamaniya; abhisekha and archana to the idols (aaupchaarika); sandal paste, these, your mind will be fixed on Me leading to unsurpassed love garlands, nivedhana, taambhula (saamsparshika). Through
+</details>
 </details>
 
 यथा मद्-अनुभव-जनित-निरवधिकातिशय-प्रीति-कारित-मद्-यजन-परो भवसि,  
@@ -390,6 +426,11 @@ Krishna naturally. The result of it is taking refuge in HIM as otherwise it is n
 ई नमस्कारवु सहज शेषभावद पराकाष्टादशियॆंदु भाविस तक्क द्दु. अदरिंदुंटागुव आनंदवु निरतिशयवादुदॆंदु तिळिसुवदक्कागि अति मात्र प्रभाववॆंब प्रयोगवु.
 
 मत्परायण ऎंबुदक्कॆ व्युत्पत्तियु हेगॆंदरॆ, अहमेव परमयनं यस्यास्, - नाने यावचेतननिगॆ अत्यंत श्रेष्ठनाद प्रापकनू, प्राप्यनू, आधारनो, अंतह चेतननु मत्परायणनु, इदर तात्पर्यवेनॆंबुदन्नु तिळिसुत्तारॆ; मयाविना- नन्नि॰दल्लदॆ, आत्मधारणा संभावनया - आत्म धारणवु साध्यविल्लदुदरिंद, मदाश्रय इत्यर्थः - नन्नन्ने आश्रयवागि उळ्ळव नॆंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krsna) explains the same once agam Prostrate before Me Do not be content merely with all the services of one who is completely subservient (to Me)--services which are indescribably dear and inspired by an experience of Myself which is beloved and of which the excellence is unbounded be resolved (further) to bow down in exceeding humility towards Me who am the Internal Self
 </details>
 </details>
 
@@ -457,6 +498,13 @@ Having disciplined the mind in this way and considering Me as the supreme goal, 
 एवं रूपेण मनसा - इंतह मनस्सिनिंद ऎंदरॆ तैलधारावदवच्छिन्नवाद मनस्सिनिंद, मांध्या त्या
 
 नन्ननुभविसि ऎंदरॆ अदरिंद आनंदवन्नु पडॆदु (इदु मध्यक्क ऎंबुदरर्थवु;) मामिष्टा - नन्नन्ने आराधिसि (इदु मद्याजी ऎंबुदरर्थवु;) मांनमस्कृत्य - नन्ने नमस्करिसि, मत्परायणः - हीगॆ सदा नन्नन्नाश्रयिसिदवनागि, मामेव प्राप्य सीत्यर्थः - नन्नन्नु हॊंदुवि ऎंबर्थवु. तत् तुन्यायवू सह इल्लि उपपादितवु. मुंदॆ ई अध्यायदिंद तोरिबरुव सारांशवु उपदेशिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+"Holding Me as the supreme goal", one to whom I alone am the supreme destination holds Me as the supreme goal The morning is that he is absolutely dependent on Me, as it is impossible for him to get sustenance for himself without Me 47 Having trained the mind in this manner and holding Me as the supreme goel, you will thus, through love, of which the excellence is unbounded, attam a mind which is well adapted to experiencing Me, and then come to Me alone The word, 'atman', here indeed refers to the mind
+
+The meaning is that, holding Me as the supreme goal you will come to Me alone, after having, through a mind of this kind (which 1s filled with unsurpassed love), meditated on Me, experienced Me, worshipped Me, and bowed down to Me in reverence
 </details>
 </details>
 
@@ -540,6 +588,23 @@ The main teaching of this chapter which is भक्तिस्वरूप is 
 ई अध्यायवु हिततमवाद भक्तियोगोपायवन्नु उपपादिसुवद रिंदलू अदन्नु श्रीकृष्ण भगर्वारवरु राजविद्या राजगुह्य वॆंदु श्लाघिसिरुवद रिंद राजविद्या राजगुह्य योगवॆंब हॆसरन्नु हॊंदिरुत्तदॆ. इतर नामगळि गिंत इदे युक्तवादुदागि तोरुत्तदॆ.
 
 ऎंब अर्थ तात्परगळू सह संपूर्णवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore, in this way you will engage yourself, for the sake of pleasing Me, in secular activities like those needed as the moans for bodily sustenance, and religiou activities like the obligatory and occasional rites, con idering them to have been prompted by Me and finding sole delight . complete subservience to and absolute dependence on Me You will always be lovingly engrossed in uttering My names, making efforts to serve Me, prostrating to Me and similar activities You will meditate on the whole universe as being under My gover- nance and having subservience to Me as its sole delight Meditating on the multitudes of My qualities which are exceedingly dear (to you). and offering (Me) every day this worship, as defined, 48 you will attam Me alone
+
+**Notes:**  
+404 The bhakti taught here is open to all without distinction of caste or sex 465 The three kinds of miseries are adhyatmika (those due to one's self like fever, anger, etc), adhidasvika (those which are due to the gods like lightning, etc) and adhibhautika (those due to elemental spirits)  
+466 The reference here 18 to rituals described in the Pañcarátra texts (T C)  
+467 This is the state immediately preceding the salvation of soul emancipa tion and God attainment (T C)  
+468 The meditation, worship and prostration mentioned in this verse are carried out with the love and devotion brought out by mad bhakta T C explains that the experience of God here implies that meditation, ete, are enjoyable because of their being carried out with love  
+469 The worship 16 of the nature of unsurpassed love, leading up to the state where the worshippor is solely dependent on the Lord for sustenance and support, which in turn prompts such activities as prostration as ends in themselves and without any ulterior purpose (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+emanating from the experience of Myself. Expanding further, the Lord says: prostrate to Me, do not restrict your service to Me as a sesha (subsidiary) only and be satisfied. Regarding Me as the supreme goal and resorting to unlimited service enlivened by an experience of Myself, bow down to Me in utter humility - it will be 'impossible for you to live without Me' and you will get a mind fit for experiencing Me. In short, with Me as sole support, bowing down to Me, experiencing Me, carrying out obligatory and occasional rites, finding joy in subservience to Me, singing my praises, contemplating i) on the entire universe as being ruled by Me and on being Sesha (subservient) to Me and (ii) on My auspicious attributes which are dear to you, and practising daily the afore - described worship, you will reach Me (34).
 </details>
 </details>
 </details>

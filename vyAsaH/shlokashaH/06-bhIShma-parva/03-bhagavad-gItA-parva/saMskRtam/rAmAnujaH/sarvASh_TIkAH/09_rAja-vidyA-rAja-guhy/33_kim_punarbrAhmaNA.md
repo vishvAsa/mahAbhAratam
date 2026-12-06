@@ -45,6 +45,18 @@ How much more then the well-born Brahmanas and royal sages who are devoted to me
 
 अधिकारविल्लदिरुवदरिंद हागॆ कॆलवु वैश्यर गणनॆयु. इन्नु पुण्ययोनयः- पुण्यजन्मगळन्नु हॊंदिद ब्राह्मणरू मत्तु राजर्षियल्लि - राजरुगळागिद्दरू ऋषिगळ हागॆ आचारनिष्ठरागिरुव क्षत्रियरू सह, मद्भक्ति मास्थिताः - नन्नल्लि स्थिरवाद भक्तियन्नु हॊंदिदवरागि, योगदल्लि प्रतिष्ठितरागि अंतह परा॰गति यन्नु हॊंदुवरॆंबुदन्नु किंपुनः - हेळतक्कद्देनिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[३४-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (9.33):** How much more this is , the righteous brahmanas and royal sages who are pure and My devotees, having come to this transient world, worship Me
+
+Women, vaishyas, Shudras and even those of vile birth, can by taking refuge in Me, attain the supreme state.
+</details>
 </details>
 
 अतस् त्वं राज-र्षिर्  
@@ -108,6 +120,11 @@ Therefore, roayl sage that you are, do worship Me, as you have come to this tran
 इति श्री भगवद्गीता सूपनिषत्तु परब्रह्मविद्यायां योगशास्त्र श्री कृष्णार्जुन संवादे राजविद्या राजगुह्य योगोनाम नव मोध्यायः श्री कृष्णाय परब्रह्मणेनमः,
 
 पाद्म पुराणदल्ल, उपपादितवागिरुव द्वय मंत्रदल्लू, “वसुरण्य विभू रसि” ऎंब मंत्रदल्लि उपपादितवु. श्रीमद्रामायणदल्लि ई अंगियाद शरणागतिय उपपादनॆये नानाविध फलगळिगागि प्रदर्शिल्पट्टिरुत्तदॆ. अदरल्लि विभीषण, लक्षण, इवरे मॊदलादवरुगळिंद माडल्पट्ट शरणागतिये मोक्षार्थ शरणागतिगळु. आदुदरिंद उपायानुष्ठानगळु ऎरडु विधवु शक्तरिगॆ भक्ति मार्गवू, अशक्तरिगॆ प्रपत्ति ऎंदू तिळियुवदु. हीगॆ ई स्त्री वैश्य शूद्रादिगळिगॆ भक्ति मार्गदल्लि अधिकारविल्लदुदरिंद ऒब्ब परम गुरुवन्नु आश्र यिसि, आतनु अनुष्ठिसुव प्रपदनद मूलक मुक्तियन्नु अवरु हॊंदुवरु ऎंबुदु शास्त्रार्थवु,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+If this be so, how much more then, the righteous braahmanas and royal sages who are devoted to Me, (should one say anything on their attainment?) You being a royal sage yourself having come to this transitory and unhappy world afflicted three-fold, worship Me (32 & 33).
 </details>
 </details>
 </details>

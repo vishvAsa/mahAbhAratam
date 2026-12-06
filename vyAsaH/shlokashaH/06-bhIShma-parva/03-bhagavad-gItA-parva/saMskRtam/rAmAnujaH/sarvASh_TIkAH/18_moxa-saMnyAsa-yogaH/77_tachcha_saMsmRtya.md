@@ -43,6 +43,22 @@ Great amazement is caused in me, stirred by joy born of the repeated remembrance
 
 अवुगळिगॆल्ला आत्मावागि, अवुगळॆल्ला तनगॆ शरीरवागिरुवद रिंद उभय विभूति नायकत्ववन्नु प्रदर्शिसुव, हरेः - श्रीहरिय, अत्यद्भुतंरूपं- अत्यद्भुत वाद दिव्य मण्णळविग्रहवु, मया-नन्निंद, साक्षातं-साक्षात्तागि नोड ल्पट्टितु ; संस्कृत्य संस्कृत्य-अदन्नु स्मरिसि स्मरिसि, हृष्यतोमे-संतोषि सुत्तिरुव ननगॆ, मर्हाविस्मयोजायते-महत्ताद आश्चरवु उंटागिरुत्तदॆ, अदरिंद पुनःपुनश्च-बारिबारिगू, दृष्यामि-आनंदिसुत्तिद्देनॆ. अर्जुनाय प्रकाशितं ऎंबुदरिंद साधारणवागि वसुदेव पुत्रनाद श्रीकृष्ण रूपदल्लि ऎल्लरिगू हीगॆ काणिसिकॊळ्ळुवनल्लवॆंदु तिळिसुवदक्कागि ऎंदु ग्रहिसतक्कद्दु. आदरॆ संजयरिगू अदन्नु तोरिदुदु हेगॆ ? ऎंदरॆ हागॆये व्यासर अनुग्रहक्कॆ पात्ररादुदरिंद संजयरू आ अद्भुत रूपवन्नु नोडिदरु ; मत्तु मर्हागळिगू सह विश्वरूपवन्नु अनुग्रहमयनु दयॆयिंद तोरिरुत्तानॆंबुदु व्यक्तवु. सश्वेश्वरन अवतारकालदल्लि जन्मवन्नु ऎत्तिद सुकृतिगळिगॆ इंतह निरतिशय प्रयोजनद लाभवुंटु. कृत्यतोमे-ऎंब व्याख्यानद स्वारस्यवेनॆंदरॆ, आनंददिंद आश्चरवू, आश्चरदिंद आनंदवू, हीगॆ पुनः पुनः उंटागुत्तदॆंदु तिळिसुवदक्कागि मे-ऎंबुदक्कॆ कृष्यतः मे-ऎंब भाष्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+77 And remembering again and again that most marvellous (univer sal) form of Sri Krona (Hari), great 18 my amazement 0 King and I rejoice and agan
+
+Great amazement arises in me, who am in joy, remembering over and over again the most marvellous sovereign form (se, valvaripu) of the Lord (ILin) which was shown to Arjuna and which was directly seen by me And I rejoice again and again
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Remembering also again and again, that most wonderful form of Hari, great is my amazement O king, and I rejoice again and again.
+
+'vismayah' - great amazement springs in me owing to repeated recalling of that most wondrous and most Supreme (soverign) form - vishwa roopa - of the Lord, which was revealed to Arjuna and witnessed by me as it happened.
+
+I rejoice again and again (77).
+</details>
 </details>
 
 
@@ -53,6 +69,11 @@ Great amazement is caused in me, stirred by joy born of the repeated remembrance
 <details><summary>आदिदेवानन्दः</summary>
 
 Why say more;
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Of what use is much talk about this?
 </details>
 </details>
 </details>

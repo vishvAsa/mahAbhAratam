@@ -92,6 +92,20 @@ The word तु in this sloka ‘भक्त्या लभ्यः तु �
 The word पुरुष denotes Paramatman here. Because it is qualified by परः. It is as told in Purusha Sukta – सहस्र शीर्षा पुरुषः and such usages. The meaning of पुरुष as परमात्मन् is established by means of various aspects such as पुरिशयत्व, पूर्णत्व, पूर्वसद्भाव, पुरुदान and so on. यस्यान्तःस्थानि भूतानि – Though everything inside the sky, it does not have परत्व. Since the word यस्य is used here, it reminds of the supremacy told in previous slokas. So the sloka मत्तः परतरं नान्यत् is refered to in Bhashya. So there is unity in the meanings propounded in earlier and later slokas is the bhava.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+22. But that Supreme Person, O Arjuna (Pārtha) in whom exist all beings and by whom the whole of this universe is pervaded, 18 to be attained by loving devotion exclusively directed (to Him).
+
+That Supreme Person who has been described in such passages as, "(Thus), other than Myself, there is nothing whatever which 18 higher, O Arjuna (Dhananjaya). The whole of this (universe) 18 strung on Me like collections of gems on a string" (VII. 7). and "Me as the Unchangeable (Being) who is above them" (VII 13), in whom exist all beings and by whom the whole of this universe 19 pervaded, is to be attained by loving devotion exclusively directed (to Him) as stated in "(I am easy of attainment, O Partha, to that yogin) whose mind at all times is not in anything else" (VIII. 14).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, that eternal unmanifest supreme person in whom all beings reside and by whom all this is pervaded is attainable only through unalloyed devotion.
+
+The Lord now moves on to Jnaani's attainment which is 'totally different' (As declared earlier 7.7, 7.13 and 8.14) I am that Supreme Person, immutable in whom all beings abide and the one to be attained by unalloyed devotion.
+</details>
 </details>
 
 अथात्म-याथात्म्य-विदः, परम-पुरुष-निष्ठस्य च साधारणीम् अर्चिर्-आदि-गतिम् आह --  
@@ -122,6 +136,20 @@ Now, Sri Krsna teaches the 'path of light,' described in the Srutis which is com
 
 In the case of a person journeying through the 'path of light,' as described in the text of the worship of Five Fires is as follows: 'So those who know It (i.e., the eternal nature of the individual self) thus, as taught in the Vidya of the Five Fires, and those too who worhip in the forest with faith and Tapas go to the deity ruling over the rays of light, and from there to the deity of the day' (Cha. U., 5.10.1). The attainment of the Supreme Brahman and the non-return to birth are declared with reference to those who go by the path of light, etc., by the teaching that 'He the Supreme Being leads them to Brahman … Those who reach by this path do not return to the (wordly) life of man' (Cha. U., 4.15.5).
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Then He (Bri Krana) teaches the path which is described by epithets beginning with light and which is common to the knower of the true nature of the self and to him who is devoted to the Supreme Person. In the scriptures, the path described by epithets beginning with light 0 18 mentioned as common to both these. It 18 characterised by non-return to birth Accordingly, in regard to one travelling through the path described by the epithets beginning with light, as set out in passages in the science of the five fires like the following "Those who know it (ie, the essential nature of the individual self) thus (1.e., as set out in the vidya of the five fires) and those who in the forest worship with faith Tapas (or the Brahman) go to (the deity ruling over) rays of light, and from (the deity ruling over the) rays of light to (the deity of) the day" (Ch Up V 101)-(in regard to such a self), attainment of the Supreme Brahman and non-return (to samsāra) are declared in the scripture thus "He (the supernatural person of the lightning) leads them to the Brahman Those who are led by this path do not get into this human whirlpool" (Ibid IV 156)
+
+"Those who know it thus " 18 a scriptural text defining the goal this is not indeed with reference to the attainment of the self as part of the science of the Brahman, which is taught in the teaching of Praja- pati and other such contexts For there will then be no significance to the separate text referring to the science of the Supreme Brahman, "Those who in the forest worship with faith Tapas (or the Brahman)" (Ibid V 101) 403
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Now the Lord talks about the path of light referred to in Vedas (Panchaagni Vidya).
+
+Those worshipping with Panchaagni Vidya in the forest go to the deity of the rays of light and thereon to the deity of the day.
+</details>
 </details>
 
 न च प्रजापति-वाक्यादौ श्रुति-पर-विद्याङ्ग-भूतात्म-प्राप्ति-विषयेयं "**तद् य इत्थं विदुर्**" इति गति-श्रुतिः;  
@@ -147,6 +175,26 @@ This declaration of the goal in the text, 'Those who know it thus etc.,' is not 
 
 It is taught in the Vidya (meditation) of Five Fires: 'Thus, indeed, in the fifth oblation the waters become Purusa' (Cha. U., 5.9.1) and 'Those with a balance of good Karmas … and those with a balance of bad Karmas' (Ibid., 5.10.7). What is to be understood here is that the state of existence as men and other beings, which has its origin in good and evil Karmas, refer to the 'waters' which alone are mixed with other elements (i.e., to the body-mind); as for the self, there is only contact with them and not identification. Thus, is declared the difference between intelligent self and inanimate matter. Then, by the texts, 'Those who know this' (Ibid., 5.10.1), 'Those who go to the rays of light' (Ibid.), and 'They who proceed by it return not to the human condition here,' it is instructed that those who know this concerning the sentient and inanimate entities - the one to be attained and the other to be rejected , they jourey along the path described by the terms 'beginning with light and do not return to Samsara'.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+And in the science of five fires it 18 declared "In this manner, indeed, the waters sacrificed in the fifth oblation become those who are called purusas" (Ch Up V 9.1), and "Those with (a balance of) good karmas those with (a balance of) bad karmas" (Ibid. V. 107) 404
+
+It is to be understood that it is taught here that the state of existence as men and other beings which has its roots in good and evil deeds refers only to the waters alone which are mixed with other elements and that to the self there is only contact with them. Thus the distinction between the intelligent soul and non-intelligent matter is set out Then through the statements, "Those who know it thus" (Ibid. V 10.1) "They reach the light" (Ibid), and "They do not return again to this human cycle" (Ibid IV 15.6), it is taught that those who know thus about the distinct intelligent and non-intelligent things-(the one) as deserving rejection and (the other) as being a goal to be realised -(they) travel along the path described by epithets beginning with light and do not return (to samsāra) Because there is the text, "He (the supernatural person of the lightning) leads them to the Brahman" (Ibad which declares that the Brahman is attained by both the knower of the real nature of the self and the devotees of the Supreme Person, and because of the principle that what is attained (through worship) should be in accordance with the worship 406 (because of these reasons) the entity, self, in a state of separation from Inanimate mattor, should be continuously meditated upon as having its sole delight in complete subservience to the Brahman through its having the Brahman as its self. And the (self's) quality of finding sole delight in complete subservience to the Supreme Being 18 established from Śrut texts like "He who dwelling within the self, body is the self" (Madh Brh Up III 7 22) 407
+
+whose
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+As declared by Chandogya Upanishad (4.15.5) only those who go by the path of light (archiraadhi maarga - non-return to samsaara) fully understanding that 'He is the Supreme Being who leads them to Brahman- and those who reach this path 'will never return to life of man.' Chandogya Upanishad (5.9.1 and 5.10.7 and 5.10.1) talks about Karmas as also 'path of light'.
+
+The origin for existence as men and other beings' is to be traced to good and evil karmas.
+
+Those, thus knowing the difference between intelligent self and inanimate matter and 'the one to be attained and the other to be rejected', they go by the
+
+archiraadhi maarga(the path of light) and do not return to samsaara.
+</details>
 </details>
 
 आत्म-याथात्म्य-विदः परम-पुरुष-निष्ठस्य च "**स एनान् ब्रह्म गमयति**" (छा॰ उ॰ 4।15।5) इति ब्रह्म-प्राप्ति-वचनाद् अचिद्-वियुक्तम् आत्म-वस्तु ब्रह्मात्मकतया ब्रह्म-शेषतैकरसम् इत्य् अनुसन्धेयम्।  
@@ -167,6 +215,24 @@ On account of the passage, 'He leads them to the Brahman' (Ibid., 4.15.5), which
 
 येन च परेण पुरुषेण सर्वमिदं ततम् – This is as per Shruti pramanas – यस्मात् परं नापरमस्ति किञ्चित् (श्वे. 3-9, महा) and तेनेदं पूर्णं पुरुषेण सर्वम् (श्वे. 3-9).
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+402. See note under verse 20 This is a path leading the self to a state of final release  
+403 For the teaching of Prajapati, see the introduction to Chapter III, and Note 96. The point here is, as T. C puts it, that in Chand Up (V 10 1) and similar texts, meditation on the self and meditation on the Brahman are mentioned as separate and equal If the former were merely an element of the latter, this would be inappropriate So the meditation on the self mentioned here is different from that taught in Prajapata's discourse and similar contexts.  
+404 Only part of the text is quoted. It declares that those returning to the world with a balance of good karmas attain births in noble human families, while those who return with a balance of bad karmas attain births as degraded A beings or as animals.  
+405 Doc Notes 375 and 377  
+406 This is the fat-kratu nyayu, which may be roughly rendered as the principle of (rosults) according to worship Sri Ramanuja explains it thus in 8 B (IV i 14) "Just as one worships, so will one attain  
+407 The sooker of karalya moditates on his self as having the Brahman for its soul, while the man of wisdom, truly devoted to God, meditates on the Brahman as having his solf for Its attributo Accordingly, in kawalya there is realisation of the solf as having the Brahman for its soul, while moka consists in the realisation of the Brahman, characterised by his soul as attribute In the former case, the Brahman as an attribute 18 of secondary importance, while in the lattor case the Brahman is primary in the roalisation Opinion is sharply at variance between the two schools into which the followers of Sri Ramanuja are divided about katalya The southern school, led by Sri Lokakarya and Sri Varavara Muni, takes the view that kaivalya is overlasting, being a kind of inferior molea The northern school, under the leadership of Sri Vedante Dosha, maintains that kairalya is impermanent and leads to mokea after a The T. Chas a long, polemical passage upholding this latter view Itine
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Upanishad clearly declares very significantly that both the knowers of the self as also the devotees of the Supreme Person, the Brahman is attained (Ch.Up.4.15.6).
+
+This is also supported by the "Tat-Kratu-nyaaya' meaning 'results according to efforts - Sathapatha Brahmana avers: the self (separated from the inanimate matter) should be constantly meditated upon in absolute subservience to the Lord - its sole joy consists in subservience (22).
 </details>
 </details>
 </details>

@@ -36,6 +36,20 @@ So, one should not relinish one's works, understanding that they are natural, ar
 
 भाष्यार्थवु- हिंदिन शोकद भाष्यांत्यदल्लिरुव “ आतः करनिव ज्यायसीति तृतीयाध्यायोक्तं स्मारयति” ऎंब वाक्यवन्नु, कॆलवु कोश गळल्लि ई “सहजं कर” ऎंब श्लोकक्कॆ अवतारिकॆयागि मुद्रिसिरुत्तारॆ. आदरॆ हिंदिन वाक्यवु असि ऎंब पददिंद मुगियुवदरिंद, वाक्य पूरणवागलिल्लवॆ॰दु कॆलवरु भाविसुवरु. आ वाक्यवु इदक्कॆ अवतारिकॆया एनॊंदू अभ्यंतर ऎल्लवु, अतः - आ कारणदिंद ऎंदरॆ स्वभाव नियतवाद द अनुष्ठानवु संसार बंधवन्नु हॊ॰दिसुवदिल्लवादुदरिंद, सहजन - शरी द्रियगळन्नु हॊंदिरुव क्षेत्रज्ञनिगॆ सहजवागिरुवदरिंद, सुकरवागियू, अप्रमादंच - * प्रमाद रहितवागि इरुव, कर- करयोगवन्नॆ, सदोषं - ऎंदरॆ स दुःखमपि - कायकोशादि दुःखयुक्तवागिद्दरू कूड, नत्यचेत् - बिडतक्क द्दल्लवु, करयोगवु ऎंदिगू बिडतक्कद्दल्लवु ऎंदु हेळिदरॆ ज्ञानयोगद विषय हेगॆ ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+47. The discipline (namely, karma-yoga) which is proper to one (in the embodied state), (even) when defective (in performance), is better (for one) than the discipline (namely, jñāna-yoga) which belongs to another, (even) performed well (occasionally)
+
+The discipline which is proper to one, that is, the discipline which is suitable for adoption by oneself with one's own effort only, consists in worshipping Myself, having given up agency and such other things as taught For the discipline known as karma-yoga,
+
+which consists in the activities of the sense-organs, 18 easy to carry out by a person who is in association with the prakrts Therefore the discipline known as karma-yoga, though defective in performance. Is better (for one) than the discipline which is suitable to another. that 1M, than the pñana-yoga which is the discipline proper for a person who is adept in conquering the sense-organs, which is liable to mischance because of its consisting of control over all the sense-organs and which is well performed (only) occasionally
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, one should not abandon one's innate duty even it may be imperfect, for, all undertakings are enveloped by imperfections as fire by smoke That who is free from desires he attains by by practice of renunciation, the supreme perfection going beyond all activity
+</details>
 </details>
 
 ज्ञान-योग-योग्यो ऽपि कर्म-योगम् एव कुर्वीतेत्य् अर्थः।
@@ -60,6 +74,13 @@ The meaning is that though one is fit for Jnana Yoga, one should perform Karma Y
 
 ऎंबुदु न्यायवाद प्रश्नॆ यागुत्तदॆ. अंतह प्रश्नॆगॆ समाधान वागि उत्तरार्धवु हेळल्पडुवदरिंद अदन्नु मनस्सिनल्लिट्टु हेळुत्तारॆ-एनॆंदरॆ ज्ञानयोगयोगोपि - ज्ञानयोगक्कॆ सवर्थनाद अधिकारियागिद्दरू कूड, करयोगवेव कुद्वीत्यर्थ- करयोगवन्ने माडतक्कद्दु ऎंब भाववु, ई भाष्य वाक्याभिप्रायवु हि॰दॆये ३नॆय अध्यायदल्लि “ करव हि संसिद्धि मास्थिता जनकादयः” ऎंबल्ल उपपादितवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krepa) explains the same
+
+One who carries out the drapline which is determined by his own nature does not our eml
+</details>
 </details>
 
 **सर्वारम्भाः** कर्मारम्भा ज्ञानारम्भाश् च **हि दोषेण** दुःखेन **धूमेनाग्निर् इवावृताः।**
@@ -82,6 +103,26 @@ All enterprises, be they of Karma or Jnana, are indeed enveloped by imperfection
 अदक्कॆ कारणवन्नु तिळिसुत्तारादुदरिंद हि शब्दवु. सारंभा8 - ऎंदरॆ करारंभा ज्ञाना रंभाश्च-करयोगद प्रवृत्तिगळू, ज्ञानयोगद प्रवृत्तिगळू सह, दॊषण ऎंदरॆ दुःखेन - कायकेश रूप दुःखदिरिद, धूमेनाग्नि रिवावृता अग्नियु हेगॆ हॊगॆयिंद आवरिसल्पट्टिरुत्तदो, हागॆ इवुगळू आवरिसल्पट्टिवॆ; हागादरॆ करयोगदल्लू देहायासरूप केश उंटु ; हागॆये ज्ञानयोग दल्लू अदे केशवे उंटु ; हीगिरुवाग ज्ञानयोग समर्थनिगू करयोग वन्ने विधिसिदुदु हेगॆ ? ऎंदरॆ करयोगक्किरुव वैलक्षण्यवन्नु तिळिसुत्तारॆ. इयांस्तु विशेषः - ऎरडक्कू इरुव व्यत्यासवु इष्टे; एनॆंदरॆ-कयोगवु सुकरवु, अप्रमाद - प्रमादविल्लदुदु, ज्ञानयोगवादरॆ, तद्विपरीतः अदक्कॆ व्यत्यस्तवादुदु ऎंदरॆ दुष्करवादुदू मत्तु सप्रमादवादुदू, इति ऎंबुदे व्यत्यासवु. ई श्लोकदल्लि सदोषवपि ऎंबल्लिरुव दोष शब्दवु पापवॆंब अर्थदल्लि उपयोगिसिल्लवु; विहितवाद करयोगवु पापरूपवादुदु हेगादीतु ? हागॆ पापरूपवागिद्दरॆ नत्यजेत् ऎंब उपदेशवु हेगॆ कूडु इदॆ ? आदुदरिंद दोषवॆंदरॆ दुःखवॆंदु व्याख्यानमाडल्पट्टितु ; दुःखवु
 
 यावुदॆंदरॆ कायकेशर वागि दुःखवु ऎंब तात्सरवु. आदुदरि॰दलॆ उत्तरार्धदल्लि अ॰तह देहायासवु याव आरंभगळल्लिल्लवु ? ऎल्ला करज्ञाना रंभगळल्लि उंटु ऎंदु हेळि, अग्निगॆ हेगॆ धूमवु तप्पिद्दल्लवो हागॆये ऎल्ला आरंभगळल्लू देहायासवु, इद्दे इरुत्तदॆ ऎंदु हेळल्पट्टितु. हीगॆ समा धानवन्नु हेळिदरॆ, कायक्कॆ शादिगळु, करयोगवु ज्ञानयोगक्कू बेकागि ऎरडरल्लू इद्दरॆ, करॆयोगवन्ने अनुष्ठिसु ऎ॰दु एकॆ चोदनवु?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Because (the discipline of) karma, on account of its consisting of the activities of the sense-organs is for one who is associated with the prakrt, determined by his nature, he carrying it out does not incur evil, that is, (does not get involved in) samsura This is because (the discipline of) karma is not able to my chance But, Lecause jñāna-yoga is liable to mischance on account of its requiring the control of all sense-organs for being carried out, one devoted to it may certamly meur evil from a mishap Therefore He (Sri Krsna) brings back to mind what has been taught in the third chapter that karma-yoga Is superior (to jana-yoga)
+
+48 0 Arjuna (Kaunieya), (the diaphne of) works, being in con sonance with nature, should not be given up, even if attended with im perfections (in the form of requiring great efforts) For all undertakings (whether they relate to karma-yoga or plāna-yoga) are enveloped by sm- perfections (in the form of requaring painful effort) as fire bry smoke.
+
+Therefore, one should not give up works, which, because of their being in consonance with nature are easy to perform and not hable to mischance, even though they may be attended with imperfections,
+
+Verte 48]
+
+RAMANUJA-BHARHYA
+
+that is, with painful effort 07 The meanmg is that even one who is fit for jana-yoga should perform only karma-yoga All undertakings that is, the undertakings of works and the undertakings of (the discipline of) jäm, are indeed enveloped by imperfections, by painful effort, as fire by smoke But there is this difference that while karma-yoga 18 easy to do and free from the hability to mischance, jñāna-yoga is the opposite of this
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Understanding that one's works are easy to perform, not susceptible to negligence and there may be imperfections in them, one should not give up his works.
 </details>
 </details>
 
@@ -106,6 +147,17 @@ But still there is this difference: Karma Yoga is easy and does not involve negl
 ऎंदरॆ इयां स्तुविशेषः ऎंदु करयोगक्किरुव वैलक्षण्यवन्नू तिळिसुत्तारॆ. ज्ञानयोगियु, इंद्रियगळिगॆ विषयोपभोगगळल्लिरुव प्रावण्यदिंद प्रमादावस्थॆयल्लिरुवनु; कयोगवु आदुदरिंद अप्रमादवादुदु. ज्ञानयोगवु सप्रमादवादुदु. ज्ञानयोगवु सरो योपरति बेकागि दुष्करवु, करयोगवु सुकरवु ऎंदु वैलक्षणवु उपदिष्टवु. मुमुक्षुवादवनु इंतहदे हायासक्कॆ अ॰डितक्कद्द ल्लवु ; आदुदरिंद कल्मयोगवे अर्जुननाद निनगू इतररिगू ज्ञानयोगक्कॆ अधिकारिगळागिद्दरू श्रेयस्करवादुदु ऎंब भाववु. शास्त्र रीत्या क योगवु ब्रह्मविद्यॆगॆ अण्णवादुदरिंद अदन्नु बिडलेकूडदॆंब भाववन्नु सूचिसुवदक्कागि करनत्यजेत् ऎंब विधि वाक्यवु. हागॆये भाष्यदल्ल
 
 नयोगयोगोपि कयोगमेळ कुत” ऎंदु हेळिरुवदू विधिवाक्यवे, शास्त्र विधिगळॆल्ला ननगॆ अनुकूलवागिये हेळुत्तवॆयादुदरि॰द हागॆ शास्त्रवु बोधिसितु. एतक्कॆंदरॆ कयोगवु सुकरवागियू प्रमादरहित वागियू, फलकरत्व ममताशून्यवागि आचरिसुवदरिंद भगवदाराधन रूपवागि, तत्पतिजनकवागियू, ईतन देहयात्रादि करगळिगॆ अनुकूलवागियू इरुवदरिंद करयोगवे हितकरवादुदु. ; आदुदरि॰द ज्ञानयोगद आव श्यकतॆयिल्लदॆ भक्तियोगारंभवू तन्निष्पत्तियू सिद्धिसुत्तवॆ ऎंबुदु तात्परवु. ज्ञानयोगदल्लादरो ई अनुकूलगळॆल्लवु ; अदु दुष्करवु, अदु प्रमाद दिंद सेरिदुदु ; देहयात्रादि प्रव्यत्तिगळिगॆ अनुकूलविल्लवॆंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+907 Sri Sankara, while reaffirming the munist position that works are impossible to renounce only by the person who lacks right knowledge, also points out that the followers of Kapada cannot find support in this verse Sri Madhva, according to S Subba Rao, takes the view that another's duty, though it may seem to lead more certainly to the highest good, should not be preferred, and one's own duty given up because it cannot be performed well T (refers to an attempt to regard this verse as supporting the Sinkhva view about works 90% This is success in yoga, according to Sri Madhva Sri Sankara explain. it as a state resulting from the knowledge of the Self as actionless and it immedi ately precies emancipation
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Even if one is fit for Jnaana Yoga, one should do Karma Yoga only - both Yogas are subject to imperfections like pain, just as fire with smoke; but still Karma Yoga is easier and is not, unlike Jnaana Yoga, accompanied by negligence (48).
 </details>
 </details>
 </details>

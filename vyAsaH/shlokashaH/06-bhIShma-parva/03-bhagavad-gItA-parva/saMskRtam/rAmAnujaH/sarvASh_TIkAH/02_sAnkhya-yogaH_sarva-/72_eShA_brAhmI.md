@@ -60,6 +60,11 @@ This state of performing disinterested work which is preceded by the knowledge o
 
 भाष्यार्थवु :- ई ऎरडनॆय अध्यायदल्लि उपदेशिसल्पट्टिदुदन्नु निगमन दल्लि सहिसि ई श्लोकमूलक तिळिसुत्तारॆ:- एष्या - ऎंदरॆ ई आध्याय दल्लि हेळल्पट्ट, नित्यात्म ज्ञानपूर्विका असकरणि स्थितिः - आत्मनु नित्यनु
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The man who has given up all desires moves free from attachment, egoism and thirst (for enjoyment) attains peace.
+</details>
 </details>
 
 ईदृशीं कर्म-स्थितिं **प्राप्य न विमुह्यति** -- न पुनः संसारम् आप्नोति।
@@ -106,6 +111,13 @@ Reaching this state even during the last years of life, he wins the blissful Bra
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अस्कां स्थित्यां- इंतह कर्मयोगनिष्ठॆयल्लि, अनिमेपि वयसि ऎंबुदु अन्य कालेपि ऎंबु दर व्याख्यानवु, अपरवयस्सिनल्लि यादरू, स्थिता - इरुववनागि, ब्रह्मनिण मृच्छति ऎंदरॆ निल्दाणमयं ब्रह्म गच्छति - आनंदस्वरूपनाद तन्न आत्मवन्नु हॊंदुवनु, ऎंदरॆ साक्षात्करिसुवनॆंब भाववु. अन्न कालेपि ऎंबुदक्कॆ देहावसान कालदल्लि ऎंदु कॆलवरु अर्थमाडिरुवदु सरियादुदल्लवॆंदु तिळिसुवदक्कागि अन्नि नॆपि वयसि ऎंदु अर्थ माडिदरु. एतक्कॆंदरॆयावजीवंतु तत्तुल्यात् येन प्रेत्य सुखंड सेत्' ऎंब श्री विदुरोक्तियिंदलू मत्तु ई ग्रंथदिंदलू व्यक्तवादुदरिंद हागॆ व्याख्यानवु. पूर्व वयस्सिनल्लि साध्यवल्लदिद्दरू अपर वयस्सिनल्लादरू क्रमेण उंटागबहुदॆंब अभिप्रायदिंद हागॆ हेळिदरु. इदर सरियाद अभिप्रायवेनॆंबुदन्नु तिळिसुत्तारॆ:- सुखै कतान मात्मान मनातीत्यर्थ8 - आनंदक्कॆ मुख्याश्रयभूतवाद आत्मावन्नु हॊंदु वनु ऎंबर्थवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+72 This is the (brahmi) state, O Arjuna (Partha), leading to the attaining of the self After attaining this, one does not fall into delusion By remaining in this state even at the closing time of life, one gains the bliss- ful self
+
+This state of performing work unattached, which is based on the knowledge of the eternal self and which aims at the (state of) steady understanding, is the brahmi state which brings about the attainment of the brahman (e., the self) After attaining such a state of performing work, one does not fall into delusion, that is, loes not again enter the cycle of births and deaths. Reaching this state even during the last years of life, one gains the blissful brahman, that is, attains the brahman who is full of bliss The meaning is that he attains the self who 18 the seat solely of bliss 94
 </details>
 </details>
 
@@ -177,6 +189,24 @@ sloka is talking mainly about only कर्मनिष्ठा? How can it be
 
 पूर्विकवाद, असण्ण कर्मानुष्ठान रूप कर्मयोग विषया या बुद्धि- कर्म फलगळल्लि संबंधविल्लद कर्मानुष्ठानरूपवाद कर्मयोगविषयवाद याव बुद्दि युंटो, (इदु “कर्मपाधिकारस्ते मा फलेषु कदाचन ऎंब ४७ नॆय श्लोकदल्लि हेळल्पट्टिरुत्तदॆ.इवॆरडू सह स्थितप्रज्ञता योगसा धन भूता - स्थिति प्रज्ञतॆयिंद कूडिद ज्ञानयोगक्कॆ साधनभूतवॆंदू, अथवा स्थितप्रज्ञतॆ मत्तु जीवात्म समाधिरूपयोग, इवॆरडू द्वितीयाध्याये प्रोक्ता ई ऎरडनॆय अध्यायदल्लि हेळल्पट्टिरुत्तदॆ. तदुक्रं, आ अभिप्रायवे हागॆये श्री यामुनेयरवर द्वितीयाध्राय" हॆहश्लोकवाद नित्या ता सण्ण कहा' ऎंबुदरल्लि विशदवागि हेळल्पट्टिरुत्तदॆ. ई श्लोकार्थवन्नु मुंदॆ काणबहुदु. तदुक्रं ऎंबुदर तन्न आचार प्राचाररुगळ मूलक बंद संपु दायार्थवन्नु मनस्सिनल्लिट्टु हेळुत्तेनॆंब भाववु. स्थितप्रज्ञता शब्ददिंद हेळल्पडुव ज्ञाननिष्ठारूपवाद जीवात्मदर्शनक्कॆ ऎरडु विधवाद बुद्धियू आवश्यकवॆंदु हेळल्पडुत्तदॆ. अवु यावुवॆंदरॆ :-(१) जीवात्मस्वरूपवु नित्य वादुदॆंबुदू (२) ई स्वरूपज्ञानदिंद कूडिद कर्मफलगळल्लि सण्ण विल्लदिरुव कर्मयोगवू इवॆरडरिंदलू आत्मदर्शनवु सिद्धिसुत्त दॆंदु ५३ नॆय श्लोक दल्लि हेळल्पट्टिरुत्तदॆ. हीगॆ हेळि आ स्थितप्रज्ञतॆय स्वरूपवू मत्तु अवस्था भेद मॊदलादवुगळु अनंतर हेळल्पट्टवु. कर्मयोगवु आत्मयाथात्म ज्ञानदिंद फलाभिसंधियिल्लद कर्मानुष्ठानवादुदरिंद उपायाङ्गवे विना साक्षात्तागि उपायवल्लवु. इदु ज्ञानयोगक्कागलि, साक्षात्तागिये भक्तियोग कागलि साधकवॆंदु तिळियतक्कद्दु. ऎंबल्लिगॆ
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, in the second chapter (of the Gitä), are taught that attitude of mind in regard to (the attamment of) the sankhya (or the soul), having the eternal self for its subject, and based on it, the disposition of mind which forms the means for achieving the yoga of steady understanding and which has for its subject karma-yoga consisting of doing work without attachment-(taught) in order to remove the delusion of one (ie, Arjuna) who did not know the real nature of the self and the fact that the work known as war is a means for the attainment of that (self), who was deluded by regarding the body to be the self, and who, on account of this delusion, retired from fighting
+
+This has been taught (in the following verse by S11 Yamuna- charya) "The dispositions of mind in regard to the sankhya (or the self) and yoga (or practical work), which comprehend within their scope (respectively) (knowledge of) the eternal self and the perfor- mance of work without attachment, and which have for their objective (the state of) steady understanding, were taught in the second (chapter) for the purpose of removing his (1 e, Arjuna's) delusion" (GS 6) 95
+
+**Notes:**  
+94 The word, brahman', is used in the Gita in the three senses of the Supreme Self, the individual self and the world of matter Here' brahmi' 18 taken to relate to the individual self What is specifically taught is the ahievement of self-realisation through jana yoga, which self realisation will lead in due course to God-realisation  
+95 Sri Yamuna's analysis of the second chapter is that Arjuna's delusion is here sought to be removed by teaching the way to self realisation through ñana-yoga The practice of piana-yoga requires the earlier practice of karma yoga based on an appreciation of the teachings of the scriptures on the nature of the self Sri Ramanuja's interpretation of the chapter follows closely this scheme
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The aforesaid state comprising disinterested work (nishkaama karma) preceded by knowledge of the eternal self' characterised as 'sthitha prajnathaa' or firm wisdom is the 'Braahmi state' by which Brahman is secured. Reaching this state even during the evening of life which ensures freedom from delusion and non-return to this world, gets one the blissful Brahman; or one is said to attain self. Summing up the second chapter: the Lord intended to free
+
+Arjuna of delusion, who was unaware i) of the real nature of self and ii) that war is a means for attaining self (Saankhya). He had withdrawn from the battle since he thought 'body is itself the self. The Lord imparted him knowledge known as Saankhya or the 'understanding of the self' besides the path of practical work without attachment which together are aimed at steady wisdom or 'sthitha prajnathaa' stated earlier.
+</details>
 </details>
 
 तद् उक्तम् --
@@ -203,6 +233,13 @@ This has been explained in the following verse by Sri Yamunacarya: Sankhya and Y
 श्री तिरुनारायणपुरं विजयराघवशर्मनिंद रचिसल्पट्ट आचार हृदयान्वेषिये
 
 ऎंब श्रीमद्भगवद्गीता मत्तु गीता भाष्यगळिगॆ अर्थ तात्पगळल्लि ऎरडनॆय अध्यायवु संपूर्णवादुदु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Sri Yaamanaachaarya in his Gitaartha Sangraha (6) echoes the same opinion: Saankhya and Yoga, which comprise 'the understaning of the eternal self and the practical way of disinterested action respectively', were taught to free Arjuna of delusion". Through them the aforesaid 'firm wisdom' can be
+
+attained.
 </details>
 </details>
 </details>

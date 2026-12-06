@@ -29,6 +29,29 @@ title = "63 क्रोधाद्भवति सम्मोहः"
 
 गळु हेळल्पट्टवु, कामे वर्तमाने - काम उंटागिरबेकु ; विषये च असन्नि हिते-विषयवन्नु हॊंदलु प्रतिबंधकदिंद हत्तिरविल्लदिरबेकु ; आग कोपो दैववु. इदरिंद कामाधोभिजायते ऎंबुदू उपन्यस्तवु ; अदू अल्लदॆ आ विषयोपभोगक्कॆ अड्डियिल्लदिद्दरॆ क्रोधविल्लवु. आदुदरिंद कामविद्दरॆ अदरॊंदिगॆ क्रोधवू इदॆ ऎंदु भाविसतक्कद्दल्लवु, विषयोपभोगक्कॆ तडॆयुं टादरॆ कोपवुंटागुत्तदे विना इल्लदिद्दरॆयिल्लवु. इंतह कोपवु दोषाव हवु; इन्नॊंदु विधवाद, स्वामियादवनु नृत्यनु माडिद अविवेक संदर्भदल्लि अभिनयिसुव कोपवु, दोषयुक्तवादुदल्लवु ; अदु कामदिंद उत्पन्नवादु दल्लवागि इल्लि हेळल्पडलिल्लवु. आदुदरिंद कोपवु ऎरडु विधवु ऒंदु दोषा वहवु, इन्नॊंदु उपयुक्तवादुदु. ततत्त्व-आ कारणदिंदले, प्रारब्ध प्रारं प्रारब्ध-प्रारं भिसल्पट्ट, प्रयत्न - इंद्रिय जयादिगळ प्रयत्नदल्लि, स्मृतिभ्रंशो भवति, ज्ञापकविल्लदॆ होगुत्तदॆ, स्मृतिभ्रंशाद्भुद्धि नाशः ऎंदरॆ आत्मज्ञाने यो व्यव साय ः – आत्मस्वरूप ज्ञानदल्लि याव निश्चय बुद्धियु, कृतः - माडल्पट्टि तो तस्य नाशात् - अदक्कॆ नाश उंटागुत्तदॆ; बुद्धिनाशात्र णश्यति ऎंदरॆ बुद्दि नाशात् इत्यादि - बुद्दि नाशदिंद पुनः पुनः संसारदल्लि मुळुगुवदरिंद आत्मनु नष्टवादवनहागॆ आगुवनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+knowedge of the self From the destruction of (the night disposition of) the mind, he becomes immersed again in samsara and 18 lost 98
+
+**Notes:**  
+65 On the rise of tranquillity, the loss comes to him of all miseries For in these case of the person with the tranquil mind, the right disposition soon gets well established When the mind of this man becomes tranquil, the loss comes (to him) of all miseries arising from contact with prakrits (or matter) For in the case of the man whose mind is tranquil, that is, is free from the blemishes which are opposed to the vision of the self, the right dis- position of mind, which has the pure self for its subject, gets established even at that very moment Therefore, when the mind is tranquil. the loss of all miseries certainly takes place 89  
+88 (1) We have here, as Professor Rangacharya puts it, d consecutive and consistent psychological chain, in which every link is complete and in perfect position" (LG I, p 156) (11) Pranasyalı' (he perishes) in verae 63 has been rendered as he is lost'.
+
+As T C. points out, this means, when applied to the immortal soul, failure to realise its essential nature on account of its being confounded with the body Hence further sojourn in sameȧra is meant  
+89 The attainment of tranquility by the mind leads to the vision of the solf In this way the final result is the loss of all miseries
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (2.63):** Complete delusion follows anger, from delusion confusion of memory, and from this loss of reason; From loss of reason (discrimination) one goes to complete ruin.
+
+Without giving up attachment to sense objects and not fixing his mind on Me, although he may be endeavouring to control the senses, thinking about sense-objects is unavoidable, due to paapa - vaasana 'or impressions of sins from' times immemorial'. The attachment grows in such a man and from attachment springs desire, which is a higher stage of attachment wherein he finds it not possible to stay without indulging in the sense - objects. From such desire, anger arises; anger arising out of desire with its object
+
+being not near, is shown on persons nearly believing that these have thwarted one's desire.
+
+Next in the chain is delusion which is loss of reason as to what should and what should not be done. This is followed by confusion of memory resulting in erasing impressions of earlier efforts to control senses, when renewed efforts are made for sense control. The result is that the loss of memory leads 'to destruction of earlier efforts to attain the knowledge of self. Losing the sense of discrimination, one becomes lost and sinks to samsaara' (62 and 63).
+</details>
 </details>
 
 **बुद्धि-नाशात्** पुनर् अपि संसारे निमग्नो नष्टो भवति।

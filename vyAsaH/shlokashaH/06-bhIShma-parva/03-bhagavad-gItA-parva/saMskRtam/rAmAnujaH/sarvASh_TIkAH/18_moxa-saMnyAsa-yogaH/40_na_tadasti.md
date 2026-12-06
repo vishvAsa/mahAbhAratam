@@ -44,6 +44,20 @@ There is no Sattva or creature born either among men etc., on the earth or among
 
 भाष्यार्थवु-प्राकृतगुणातीतदिंदल्लवे शुद्ध सत्वमयवाद वैकुंठदल्लि भगत्पाप्ति लक्षणरूप मोक्षवु ; हीगिरुवाग सत्व प्राणिगळिगू इल्लिय स्वर्गादि लोकगळल्लियू ई मूरु गुणगळ तारतम्य भावदिंद उत्कृष्टा पकृष्ट जन्म, गुण, व्यापार तारतम्यगळू यावुवु तप्पिद्दल्लवॆंदु हेळुत्तारॆ. दिविदेवेषुवा स्वर्गदल्लि देवतॆगळल्ल, पृथिव्यां मनुष्यादि हुवा मूलदल्लि देवेषुवा ऎंदिरुवदरिंद पृथिव्यां ऎंबुदरिंद मनुष्य दिषुवा ऎंदु सेरिसि व्याख्यानमाडिरुत्तारॆ, भूमियल्लि मनुष्यरे मॊदलाद प्राणिगळल्ल, इल्लि ना ऎंबुदु समुच्चयार्थदल्लि प्रयोगिसल्पट्टिरुत्तदॆ, विक लार्थवल्लवु, हीगॆ प्रकृति संसृष्टेषु प्रकृतियिंद सेरिरुव ऎंदरॆ देह गळन्नु हॊंदिरुव, ब्रह्मादिस्थावरानेषु चतुरुख मॊदलुगॊंडु, स्थावर गळन्ने अंतवागिरुव नाल्कु विधगळाद देव, मनुष्य, तिरक्‌ स्थावरगळाद प्राणिगळल्लि, पकृतिजै रेभि भिर्गुणैः- प्रकृतियिंदुंटाद ई मूरुगुण गळाद सात्विक राजस तामस गणगळिंद मुक्तं-बिडल्पट्ट, यत्त्वं- ऎंदरॆ प्राणिजातं-प्राणिसमूहवुंटो, नतदस्ति-अंतह प्राणिवर्गवु इल्लवे इल्लवु. इल्लि दिवि शब्ददिंद, भूमि व्यतिरिक्तवाद भुवःसुवः मॊदलाद मत्तु अग्नि वरुण कुबेरादि लोकगळू उपलक्षण रूपदल्लि हेळल्पट्टवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+40 There is no oreature born on the earth nor among the gods in heaven which is free from these three gunas born of the prakti
+
+There is no sattva, that is, no creature born, which 18 free of these three gunas of the prakrts, either among men and others on the earth or among the gods in heaven, that is, among all that are in association with the prakrts from Brahms (the creator) down to immovable things
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** There is no creature, either here or among the gods or anywhere else, which is free from these Gunas born of Prakrithi.
+
+Among men on this earth or gods in devaloka, there is no one from Chaturmukha Brahma downwards to immobile things, free from the three Gunas of the Prakrithi.
+</details>
 </details>
 
 > "त्यागेनैके अमृतत्वम् आनशुः" (महाना॰ 8।14)
@@ -62,6 +76,18 @@ There is no Sattva or creature born either among men etc., on the earth or among
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎल्ला चेतनरिगू देह मूलक प्रकृति संसर्गवु इद्दे इरुत्तदॆ. तन्मूलक सत्व रजोस्तमोगुणगळु प्रतियॊब्ब प्राणियल्लि उंटे उंटु. आदरॆ महर्षि गळु ज्ञाननिष्ठरे मॊदलादवरुगळल्लि सात्विक गुणवु तुंबा हॆच्चु, राजस तामस गुणगळु कम्मि, हीगॆ गुणगळ तारतम्यदिंद प्राणिगळल्लॆल्ला तारतम्य उंटु. महाप्राज्ञरल्लि रजस्तमोगुणगळ कारवू उंटॆंबुदन्नु, वसिष्ठ विश्वामित्ररुगळिगिद्द परस्पर क्रोधकलहगळिंदलू, व्यापारगळिंदलू तिळिय बहुदु. हागॆये पराशररु तम्म तंदॆयन्नु राक्षसनु वधिसिदुदरिंद सर राक्षस नाशक्कागि कोपदिंद यज्ञवन्नारंभिसिदरु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It has been taught that the tyaga which has been described as constituting the means for the attainment of final release in passages (of the Sruts) like "Solely through tyaga do some of them attain immortality" (M När X 21), 18 not other than what is meant by the word, 'sannyasa' and that it has its roots in the giving up of agency in works actually being performed, and that the giving up of the fruits and of (the sense of possessiveness in) works and the giving up of agency are to be practised through attributing the agency (of all actiona) to the Supreme Person As all these are the effects of the increase of the sattva-guna, the differences of the effects of the sattva, the rajas and the tamas have been described at length in order to teach that the sattva is worthy of being acquired
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Subjugation (control) of the mind and senses, austerity, external and internal purity, forbearance, uprightness, special knowledge and faith - all these constitute the natural duty of Braahmana class.
+
+Mahanaaraayanopanishad says that 'by Thyaaga alone do some attain immortality'. Thyaaga meaning Sannyaasa itself, connotes giving up sense of agency in actions that are being performed the agency should be ascribed to the Supreme Person and such disposition results from increase in Satthva-guna, which is to be cultivated.
 </details>
 </details>
 
@@ -94,6 +120,16 @@ Now Sri Krsna, with a view to inculcate that actions done including their fruits
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ अनेक निदर्शन गळुंटु, ई श्लोकदल्लि चतुर, खने मॊदलाद समस्त देवतॆगळू कूड नम्म हागॆ ऒद्द चेतनरॆंबुदक्कॆ “ब्रह्माद्या कलादेवा मनुष्याः पशव स्तथा । विष्णु माया महावमोहाव्य तमसावृताः” (वि. पु. ५ ३०.१७) मत्तु * अशुद्धास्त समस्तास्तु देवाद्याः कयोनयः” (वि. पु. ६७७७) प्रकृति संबंधयुक्तरादुदरिंद देवतॆगळे मॊदलादवरॆल्लरू अशु द्दरु, करॆ मूलक जनिसिदवरु ऎंब श्री पराशरोक्तियू, “चिन्नय न हि यं नित्यं ब्रह्मशानादयः प्रभुम् । निश्चयं नाधिगच्छ त म शरणंगतः ” (रा. उत्तर १०४.७) चत र्मुख रुद्ररू मॊदलाद देवतॆगळु सश्वरनन्नु ध्यानिसि निश्चयवन्नु तिळियदे होदरु ऎंदु हेळिरुवदरिंद कर वश्यर ज्ञासतिरोहितत्व उळ्ळवरॆंब श्री वाल्मीकि महर्षि वाक्यवु. हीगॆये * मनु, व्यास मॊदलाद प्राज्ञर उक्तिगळिवॆ “ आ ब्रह्मस्तंब परत्ता जग दन र्व्यवस्थिताः । प्राणिनः कजनित संसारवश वरिनः ” ऎंब प्रमाणवू इरुत्तदॆ; आदुदरिंदले मूलदल्लि पृथिव्यांवा दिविदेवेषुवा ऎंदु इरुव दक्कॆ ऒट्टु सेरिसि ब्रह्मादि स्थावरानेषु ऎंब व्याख्यानवु मूलदल्लिरुव सत्वं ऎंबुवुदक्कॆ, प्रकरणवु गुणत्रय प्रशंसॆयादुदरिंद, सात्विकगुणवॆंब र्थवॆंब भ्रमॆयु बारदिरुवुदक्कागि, सत्वं ऎंबुदक्कॆ प्राणिजात' ऎंदु अर्थमाडिरुत्तारॆ; सत्वं ऎंबुवदरिंद प्राणिवर्गवॆल्ला हेळल्पडुवुदरिंद प्राणिजात' ऎंब प्रयोगवु, गुणत्रयदिंद वैविध्यवन्नु हेळुव प्रकरणवु इल्लिगॆ मुगियितु ऎंदु भाविसतक्कद्दल्लवु; एकॆंदरॆ मुंदॆ स्वभाव प्रभ र्गुणैः ऎंदु मुंदिन श्लोकदल्ले हेळल्पडुवुदरिंद,
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Now He (Sri Krapa) proceeds to speak about the nature of the works that ought to be done, along with the avocations, a4 differentiated by the differences due to the sattva and other gunas arising from the previous karmas of the Brahmins and others qualified for their performance, in order to show that such works (when characterised by the threefold renunciation and) when performed as the means for the attainment of final release, are of the form of worship of the Supreme Person and that the fruit of the works thus carried out is known as attaining Him
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord now refers to actions including their fruits, aimed at release, should be of the nature of worship of the Supreme Person - the obligatory actions for the 'qualified class' viz Braahmanas distinguished by natural qualities emanating from Satthva-guna including the details of occupations prescribed to that class (40).
 </details>
 </details>
 </details>

@@ -34,6 +34,20 @@ Sarvendriya-gunabhasam i.e., shining by the functions of the senses - means that
 
 भाष्यार्थवु:- क्षेत्रज्ञन परिशुद्ध स्वरूपवन्नु बोधिसुव प्रकरणदल्लि श्री कृष्णनु तन्न स्वरूप महिमॆयन्नु एतक्कॆ हेळलुपक्रमिसिदनु ऎंबुदक्कॆ समंजसवाद कारणवन्नु कॊडदॆ इतररु १३नॆय श्लोकारंभदिंद परमात्म स्वरूप शोधिसल्पट्टितॆंदु अभिप्रायपडुवरु, प्रकरणवन्नु बिट्टु माताडुव संदर्भदल्लि नावु एनन्नु हेळलू साध्यविल्लवु. सरोय गुणाभासं ऎंदरॆ सरेयगु राभासोय स्यतत् - समस्त इ॰द्रिय स्वभावगळिंदलू प्रकाशतॆयु यावुदक्को अदु, सन्निय गुणाभास वॆंदॆनिसुत्तदॆ ; इदर तात्सरवन्नु विशदीकरिसुत्तारॆ :-सरॆ'य गुणाः ऎंदरॆ सन्निय प्रवृत्तिगळु ; इंतह समस्यॆगळाद इंद्रियगळ प्रवृत्तिगळ विकास वुळ्ळद्दु ऎंदरॆ अभिप्रायवेनॆंबुदन्नु तिळिसुत्तारॆ इल्लिय वृत्ति भिरसि विषर्या ज्ञातुं समर्थनित्यर्थ8 - इल्लिय प्रवृत्तिगळिंद विषयगळन्नु तिळियोण हेगोहागॆ सत्व विषयगळन्नु विषयाकरिसुव सामर्थ्यवुळ्ळदुदु ई परिशुद्धात्म तत्ववु ऎंब तात्परवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+14 Shining with the functions of all the senses, but devoid of all the senses, unattached and yet supporting all, devoid of the gunas (of the prakrts) and yet the enjoyer of the gunas
+
+Sbining with the functions of all the senses that is, that of which the shining is through the functions of all the senses is that which is shining with the functions of all the senses. The gunas of the senses are the functions of the senses The meaning is that it (te, the self) 18 capable of cognising objects even through the functions of the senses Yet it is by nature devoid of all the senses The meaning is that, without the functions of the senses at all, of its own accord, cognises everything It 18 unattached, that is, by nature free from attach- ment to the bodies of gods and of others (with which it mey get asso- ciated) yet supporting all, that is, capable of mamtaming all bodies, such as those of the gods For there are such scriptural texts as "He is one, is threefold." (Ch Up VII 26 2)887 It is devoid of the gunas, that is, by nature free from sattra and other gunas, and
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Though it is the original source of all senses, yet it is devoid of all senses, though unattached it is the supporter of all, devoid of gunas and yet experiencing them.
+
+Whatever the light shed on it by functioning of the senses, that is 'sarvendriya gunaabhaasa'.
+</details>
 </details>
 
 स्वभावतः **सर्वेन्द्रिय-विवर्जितं** विनैवेन्द्रिय-वृत्तिभिः  
@@ -96,6 +110,22 @@ It is 'detached', namely, It is free, by nature, from attachment to the bodies o
 
 हॊंदि मांधातॆ राजन अति सुंदरराद ऐवत्तु कन्निकॆगळन्नु विवाहमाडि कॊंडरॆंब सण्णतियु अनेकरिगॆ विदितवाद विषयवे.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+yet (it 18) the enjoyer of the gunas, that is, it has the potential capacity to enjoy sattia and other gunas
+
+**Notes:**  
+668 This refers to the released self who is described thus "He moves about (in the Highest Heaven), eating, playing, and enjoying in the company of women or with vehicles or in the company of relatives" For such purposes, the released self assumes bodies  
+669 Even to the yogins the realisation of the self is not as clear and fall as to the muktas (T.C)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Although it means that It, that is the self, can know things through functioning of senses, it is in fact devoid of senses.
+
+The meaning is despite being bodyless can assume or support any body shape like devas.
+</details>
 </details>
 
 **निर्गुणं** तथा स्व-भावतः सत्त्वादि-गुण-रहितं,  
@@ -126,6 +156,13 @@ It is devoid of Gunas, i.e., by nature It is devoid of Sattva etc., and yet It i
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ ई लोकदल्ले शरीरगळन्नु हॊंदुव शक्ति इद्दरू, अवुगळल्लि अवुगळिंदुंटागुव भोग गळल्ल, सण्ण वुळ्ळदागि सत्वरजस्त्रवॆ.गुणगळ संबंधपुदो ऎंदरॆ निर्गुणं ऎंदु हेळल्पट्टितु, निर्गुणं ऎंदरॆ सादिगुणरहितं - प्रकृति संबंधवे इल्लदुदरिंद प्राकृतवागि हेयवाद सत्वरजस्तमोगुणगळिल्लदुदु, सल्पिसि गुणानुभवबेकॆंदरॆ सामर्थ्यविल्लवो ऎंदरॆ सामर्थ्यवेनो उंटु ऎंदु गुणभो” ऎंदु हेळल्पट्टितु; गुण भोच ऎंदरॆ सत्ता दीनां गुणानां भोग समर्थ॰श, सत्य सङ्खलनादुदरिंदलू, इवु यावुवू तनगॆ प्रतिकूलवल्लदुदरिंदलू सत्यादि गुणगळन्ननुभविसुव शक्ति येनो उंटु ऎंदु हेळल्पट्टितु. हीगॆ हेळिदुदरिंद इदरल्लि अभिरुचियेनू इल्लदिद्दरू सामर्थ्यवेनो उंटु ऎंब भाववु, निरतिशय भोगानुभवविरु नवनिगॆ इंतह भोगदल्लि अभिरुचि उंटागलु कारणविल्लवॆंबुदू सूचि तवु श्रुतियल्लि अपाणिपादो जवनोग्रहितापश्य त्यचक्षुः” ऎंदु हीगॆल्ला ई श्लोकदहागॆ हेळिरुवदरिंद ई श्लोकदल्लि हेळिरुव क्षेयवु परमात्मनॆंदु कॆलवरु भाविसिदरु. इदु प्रकरण विरोधवु. ॥ १४ ॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Again despite being devoid of
+
+etc. (14).
 </details>
 </details>
 </details>

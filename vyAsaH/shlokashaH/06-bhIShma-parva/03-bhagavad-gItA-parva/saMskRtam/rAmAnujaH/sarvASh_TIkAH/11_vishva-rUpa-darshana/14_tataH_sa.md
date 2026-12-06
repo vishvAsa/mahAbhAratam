@@ -34,6 +34,20 @@ Then Arjuna became overcome with amazement on seeing the Lord, at a point of who
 
 कारणवेनॆंबुदन्नु उपदेशिसुत्तारॆ. महाश्च कृत्स्य जगतः-सर्वजग इन्नू परिशीलिसि नोडिदरॆ, अदे विपुलवागि, अद्भुतवागि आश्चर्ययुक्तवागिरु इदॆ, अ॰तह जगत्तिगॆल्ला, स्वदेहैक देशेन तन्न दिव्य मच्चळविग्रहद अल्पभाग दिंदले तानु आश्रयभूतं - आश्रयभूतनागि, ताने आधारनु, अवॆल्लवू आधेयवागियू उळ्ळ, मत्तु ऎल्लक्कू आत्मावागिरुवदरिंद, कृत्स्य प्रवर यितारं - “भोक्ता भोग्यं प्रेरितारं च मत्वा” (शे. ११२) ऎंदु श्रुतियल्लि हेळिरुव हागॆ, सर्वक्कू नियामकनागियू इरुव, इष्टु मात्रवे आश्चर्यवादुदल्लवु, इन्नू आश्चरक्कॆ कारण उंटॆंदु तोरिसुत्तारॆ; मत्तु इदु चकारदिंदुंटागुव अर्थवु, आश्चर तम- अत्यंत आश्चर्यकरवाद, अनंत गळाद ज्ञानवे मॊदलाद, इदरिंद प्रधानगळाद षाडुण्यगळु हेळल्पट्टवु, कल्याणगुणगळ समूहदिंद कूडिरुव, देवं-लीलाविभूतियल्लि अत्यादर वुळ्ळ सर्वॆश्वरनन्नु, दृष्टा- कंडु, हीगॆ आश्चर्यक्कॆ ऎरडु कारणवु (१) अति शयवाद विभूतिगॆल्ला श्रीकृष्णनु आत्मावागि अवुगळॊंदिगॆ अविनाभूतवागि, अद्भुतमाहात्मगळन्नु अवनिंदले हॊंदिद अचिदंशवेनु चिदंशवेनु इवुग ळिंद कूडिरुवदेनु, (२) ई जगत्तिनल्लिरुव भूतगळॆल्ला तन्नन्नाश्रयिसि सर्वो तृष्ट स्थितियन्नु हॊंदलि ऎंब कृपौदार्यवात्सल्य सौलभ्य सौशील्यादि आश्र योचितगुणगळिंद कंगॊळिसुत्तिरुवदेनु, इवुगळन्नॆल्ला, दृष्टा- कंडु, निम्म याविष्टः-विस्मयदिंद आवरिसल्पट्ट मनस्सुळ्ळवनागि, कृष्णरोमा- अदरिंद परम हर्षवन्नु हॊंदि तचितवाद रोमांचवुळ्ळवनागि, शिरसा प्रण ऎंदरॆ दंडवत्प नामगळन्नॆसगिदवनागि, ई प्रणामगळन्नु तनगिरुव अवकाश नन्ननुसरिसि तन्न मनस्संप्री नार्थवागि, प्रदक्षिण नमस्कार्रा युनैव कुरात् ऎंब शास्त्रमर्यादानुसार माडिदनॆंदु भाविसतक्कद्दु, कृतांजलि अंजलिबद्दनागि, अभाषत मुंदॆ हेळिरुव हागॆ मातनाडिदनु. ई नमस्का रांजलिगळु इहलोकदल्ले वश्यनादवनु प्रभुवादवनिगॆ माडिदरॆ आतन महापराधगळॆल्ला क्षमिसल्पडुत्तवॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+14. Then he, Arjuna (Dhananjaya), overcome by wonder, and with hair standing on end, bowed his head (lt with his head) before the Lord, and with folded hands, thus spoke
+
+Then Arjuna (Dhanafijaya), having seen the Lord, who constitutes the support of the highly wonderful universe in its entirety with but a part of His own body, who causes all things to act and who has a host of auspicious qualities like the most wonderful and infinite knowledge, became overcome by wonder With hair standing on end, he bowed down his head, (falling down on the ground) like a stick, and with folded hands, thus spoke
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Bewildered and astonished, Arjuna, with his hair standing on end bowed reverentially his head to the Lord and with folded hands addressed Him thus:
+
+Arjuna, bewildered and amazed at seeing the entire Universe at a point in the Lord, who enables all things to act and is home to a multitude of auspicious attributes, had his hair end-on and bowing down reverentially with folded hands to the Lord, said: (14).
+</details>
 </details>
 
 **हृष्ट-रोमा शिरसा** दण्डवत् **प्रणम्य कृताञ्जलिर् अभाषत।**
@@ -58,6 +72,13 @@ The Advaita bhashya by Sri Brahmanandagiri also known as Venkatanatha is like th
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 सुग्रीवनु बहुकालदिंदलू दारा राज्य गळ विश्लेषॆयन्नु हॊंदिदवनागि, आरनागि, सत्येश्वरनाद श्रीरामन अनुग्रह दिंद पडॆदु अदक्कॆ कृतज्ञताभावदिंद सीतान्वेषण विषयदल्लि सहायमाड तेनॆंदु प्रतिज्ञॆयन्नु माडिदनंतरवू राजभोगगळल्लि अप्तनागि, कृतघ्नन प्रवृत्तियुळ्ळवनागि महापराधियागिद्दरू, श्रीराम भक्तनाद लक्ष्मणनिगॆ माडिद अंजलि प्रभावदिंद आ महापराधवु क्षमिसल्पडुत्तदॆंदु तन्न सचिव नाद आ॰जनेयन हितोपदेशवाद “ कृतापराधस्य हि ते नान्यत श्याम्य हं हि नान्यतश्याम्यहं क्षमम् । अंतरेणांजलिं बद्धा लक्ष्मणस्य प्रसादनात् ” ऎंबुदन्नु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+543 The last word in the stanza is read by Sri Sankara as 'diyan' and by Sri Rämänuja as ' dēptān '  
+844. Kamaldeanastham is explained by Sri Sankara as Brahma, seated on Mt. Meru, which forms as it were the seed-vessel for the lotus of the earth. [bam' is taken as descriptive of Brahma who is the ruler of the creatures created by him.
 </details>
 </details>
 </details>

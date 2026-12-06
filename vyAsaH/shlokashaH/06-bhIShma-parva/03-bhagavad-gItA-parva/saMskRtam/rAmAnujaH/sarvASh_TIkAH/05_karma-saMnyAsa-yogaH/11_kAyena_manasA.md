@@ -83,6 +83,24 @@ For karmayoga also there is a phala – it is not निष्फल because one
 दृढसङ्कल्पवॆंदु अर्थमाडिरुत्तारॆ ; स्वरादि फलसंस्थॆ त्या - स्वर्गवे मॊदलाद फलगळ संबंधवन्नु त्यजिसि, योगिनः - कर्म योगिगळु, आ शुद्धये कुश्व ऎंदरॆ, आत्मगत प्राचीन करबंध विनाशाय कुर तः - आत्मवन्नु हॊंदिद हिंदिनिंद अनुसरिसिबंद कर्मबंधद नाशक्कॊ स्वरवागि माडुत्तारॆ ऎंबर्थवु. इल्लि कर्मयोगियु मोक्षार्थियागिरुवद रिंदलू, मोक्षेतर फलगळॆल्ला बंधकगळादुदरिंदलू कर्मयोगद कर्मा नुष्ठानगळन्नु माडुवाग ऎंदिगू स्वर्गादि फलगळन्नु अपेक्षिसुवदिल्लवु. आदु दरिंद स्वरादि फलसंत्यका ऎंदु व्याख्यानमाडिरुत्तारॆ. “न नाक पृष्ठं न च सारभौमं न पारमेष्म नरसाधिपत्यं । नयोगसिद्धि रपुन
 * र्भवंवा वांछन्ति यत्पादरुः प्रपन्ना”(भा. १०. १६. ३७) प्रपन्नरादवरु स्वर्गवन्नागलि, ई लोकदल्लि राज्य पदवियन्नागलि, ब्रह्मलोकाधिपत्यवन्नागलि, पाताळ लोकाधिपत्यवन्नागलि, कुबेरन अष्टॆश्वर्यवन्नागलि, अपुनरनंवा कैवल्यवन्नागलि, अपेक्षिसुवदिल्लवु ऎंदु हेळल्पट्टिरुत्तदॆ. प्रपन्ननादवनु उपायानुष्ठानवन्नु माडि कृतकृत्यनादवनु, कर्मयोगियादरू उपाया नुष्ठानवन्नारंभिसिदवनु ; आतनू स्वर्गफलवन्नु अपेक्षिसुवदिल्लवादुदरिंद स्वर्गादिफल सप्टॆं त्या ऎंब प्रयोगवु. हीगॆ कर्मयोगक्कॆ आत्मशुद्धि यन्नु माडुव माहात्मियुंटो ऎंदरॆ, “धरः शुतोवा दृष्टिना कथितोवा कृतोपिवा । अनुमोदितोवा राजेंद्र पुनाति पुरुषं सदा (भारत, अश्वमेधिक) भगवदाराधनरूपवाद कर्मानुष्ठानवन्नु केळिदरागलि, नोडिदरागलि, कॊंडाडिदरागलि, माडिदरागलि, अनुमोदिसिदरागलि, पुरुष नन्नु परिशुद्धनन्नागि माडुत्तदॆ ऎंदु भारतदल्लि हेळल्पट्टिरुत्तदॆ. आदुद रिंद कर्मयोगदिंद ईग माडुव लौकिक कर्मगळू वैदिक धर्मगळू अवुगळ फलगळू लेपिसुवदिल्लवु. प्राचीन कर्मगळू तॊलगुवदरिंद परिशुद्धनागुवनु ऎंब भाववु. इल्लि योगिगळु कर्म माडुवदरिंद प्रयोजनवु, अवर आत्म शुद्धियु, ऎंदु हेळिरुवदरिंद, हिंदॆ तानु मुमुक्षुवागदॆ कर्मयोगानु स्थानवन्नु माडदॆ इद्दुदरिंद अनादिकालदिंदलू प्राचीनकर्मगळ दोषदिंद दूषितनागिद्दनॆंदु तोरिबरुत्तदॆ. आदरॆ प्राचीन कर्मानुगुणवागि ई आत्म निगॆ देव मनुष्य शरीर उंटागि तन्मूलकवागि प्रवृत्तिगळुंटादरॆ, अवुगळु आत्म गतवागुवदु हेगॆ ? शरीरमाडिद कर्मगळिगॆ आत्मनु हेगॆ गुरियु ऎंदाक्षॆ पिसबहुदु ; इल्लि आत्मगत प्राचीनकरवॆंब प्रयोगवु हेगॆ कूडुत्तदॆ ऎंदरॆ, आत्माविगॆ सर्वॆश्वरनु आतन कर्मानुगुणवागि देहवन्नु कल्पिसि प्रारब्ध कर्म फलानुभवक्कागियू तन्नन्नु हॊंदुव साधनानुष्ठानमाडुवदक्कागियू अदन्नु एर्पडिसिरुत्तानॆ. हीगॆ ऎरडु विधवागियू कत विरुवदरिंद, इल्लि आत्मगत प्राचीनकर वॆंब प्रयोगवु,
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11 To attam the purification of the self, the yogins, giving up attach- ment, perform work by means of the body, by means of the mind, by means of the intellect, as also by means of the senses merely
+
+Giving up attachment to Svarga and such other fruits, the yogane perform such work as can be carried out by the body, the mind, the intellect and the senses, to attain the purification of the self, that 18, for destroying the bondage of harma which has been acquired of old and which has affected the self (1 e, stood in the way of the realisation of its true nature) Such is the meaning
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Only with the body , mind, intellect and senses, (Karma Yogins perform actions relinguishing attachment, simply for the
+
+In order to cut off bonds of previous Karma entangling the self in samsaara, the (Karma) Yogins perform actions that can be done
+
+A Karma Yogin, giving up the fruits of actions, attains everlasting peace. But the unsteady man who is attached to fruits of actions through desire, gets tied down.
+
+through body/mind/intellect for self-purification 'renouncing attachment to heaven' (11).
+</details>
 </details>
 
 आत्म-गत-प्राचीन-कर्म-बन्धन-विनाशाय कुर्वन्तीत्य् अर्थः।

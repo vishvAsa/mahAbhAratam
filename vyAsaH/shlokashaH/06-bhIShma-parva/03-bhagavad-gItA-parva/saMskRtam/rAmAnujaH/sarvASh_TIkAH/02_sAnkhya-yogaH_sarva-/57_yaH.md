@@ -64,6 +64,20 @@ He does not involve in things which are स्वयंप्रिय – dear 
 
 प्रयत्न पडुवदिल्लवु. अप्रियप्राप्तियिंद, खेदबंदरू एनो प्रारब्ध मूलक उंटायितॆंदिरुवने विना, अदरिंद बिडुगडॆयन्नु हॊंदलू कूड प्रयत्निसुव दिल्लवु. हीगॆ अजगरद हागॆ उदासीननागिरुवनु ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+57 He who has no affection (for what is pleasing) everywhere, and who, whatever he may come by, good or evil, feels neither delight nor aversion his understanding is well established
+
+He who everywhere has no affection for what is pleasing, that is, who is indifferent (towards them), and who, coming by good and evil in the form of union with and separation from pleasing objects (respectively) is devoid of delight (at the former) and aversion (from the latter)- he also is of steady understanding
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He who has no attachment to any side on meeting with good or evil, neither rejoices nor recoils, his wisdom is firmly set.
+
+The one who is 'anabhisnehaha' meaning indifferent to all objects of pleasure and has no feeling of attraction or repulsion when he finds himself with or separated from them; neither rejoices at the former nor hates the latter, he is also of firm wisdom.
+</details>
 </details>
 
 ततो ऽर्वाचीन-दशा प्रोच्यते --  
@@ -74,6 +88,16 @@ He does not involve in things which are स्वयंप्रिय – dear 
 
 Sri Krsna now mentions the next lower state.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Kisna now) mentions the next lower state
+
+I
+</details>
+
+
+
 </details>
 </details>
 

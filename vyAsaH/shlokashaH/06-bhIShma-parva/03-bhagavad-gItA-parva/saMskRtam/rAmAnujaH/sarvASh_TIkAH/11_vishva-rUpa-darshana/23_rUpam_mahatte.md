@@ -59,6 +59,34 @@ In the previous sloka the fact of being wonderstruck was told. Now the aspect of
 
 भाष्यार्थवु :- भीतिगॆ कारणभूतवु यावुदो अदन्नु मात्र प्रदर्शि सुत्तारॆ. बभि र्दंष्टाभिः- अनेक कोरॆदाडॆगळिंद, अति भीषणाकारं- अतिभयंकरवाद आकारवुळ्ळदादुदरिंदले, लोकाः ऎंदरॆ पूरोक्ताः प्रति कूलानुकूल मध्य स्थाविधाः -हिंदॆ २० नॆय श्लोकदल्लि लोकत्रय शब्द दिंद पूक्तराद प्रति कूलराद, अनुकूलराद, ऎरडू अल्लद मध्यस्थराद, मूरु विधराद, सत्व-समस्तरू, अल्लि बंदु अंतरिक्षदल्लि नॆरॆदिरुववरू, अहं च-नानू सह, तवेद मादृशं रूपं निन्न इंतह ई रूपवन्नु, दृष्टा कंडु, अतीववृथिता भवाम-हॆच्चागि व्यथॆयुळ्ळवरागिद्देवॆ. आदरॆ २० नॆय श्लोकदल्लि प्रत्यथितं ऎंबुदक्कॆ भीतं ऎंब भाष्यवू, इल्लि व्यथिताः- द ःख पट्टवरागिद्देवॆ ऎंब भाष्यवू हेगॆ ऎंदरॆ भयवु पूर्वभावियागि उंटागि अनंतर केश उंटागुवदरिंद हागॆ व्याख्यानवु. आदुदरिंद इल्लि प्रव्यथित शब्दक्कॆ भयदिंद उंटागुव मनश्चलनॆये तात्पर्यवॆंदु भाविसतक्कद्दु. व्यथभय संचलनयो ऎंब धात्वर्थगळ प्रकार ऎरडर्थगळू उंटॆंबुदु स्पष्टवु. ॥ २३ ॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+22 The Rudras and the Adityas, the Vasus, and those who are Sadhyas, the Visvas, the Asvins, the Maruts and the manes, and hosts of Gandharvas, Yaksas, Asuras and Siddhas are all looking at You amazed
+
+Usmapas are the manes, for the Srut declares
+
+"The manes are indeed the receivers of the hot portions of the offerings " (Trautt Br. I 3 10) All these, overwhelmed by wonder, see You
+
+23 Seeing Your mighty form with many mouths and eyes, with many arms, thighs and feet, with many stomachs and fierce with many large teeth, (the denizens of) all the worlds, O mighty-armed, are extremely agitated, so am I
+
+Seeing this form of Yours, which is such as described and which is a highly terrifying figure on account of (its) many large teeth, (all the denizens of) all the worlds without exception, who have been described above and are of three kinds, as consisting of those who are favourable, those who are unfavourable and those who are neutral, and I also have become extremely agitated
+
+84 For seeing You, O Visnu, touching the Highest Heaven, shining, of many colours, with gaping mouths and with large blazing eyes, I am extremely agitated in my inmost soul and do not find support, nor peace.
+
+The word,abhas' ('heaven' or 'sky '), denotes the Highest Heaven (Parama-ryoman), which is beyond the prokrt of the three gunas, as established by Śrut texts like the following "That (Brah man) is in the imperishable Highest Heaven" (M Nar 1 2) Him who is of sunlike lustre and is beyond tamas" (Tall Ar 11 12 9), "Him who dwells beyond this world (rajas)" (Tartt Sam II 2 12 5) and He who presides over this in the Highest Heaven "(RIX 129 7) This is because the statement, that the form touches Heaven, indicates that it is the support of everything, of the principle of the prakrt with its modifications and of the individual self in all states, and also because it has already been stated
+
+For the inter- space between heaven and earth is pervaded You who are shung and of n any colours, whose mouths are gaping, whose large eves re blazing I am extremely agitated in my inmost soul, that is I have become extremely alarmed in mind I do not find support that is I do not get (e, foel) support for the body I do not find peace of the mind and the senses () Visnu, that is, O Pervader, seeing You pervading everything, infinite in magnitude, extremely wonderful and extremely terrible, I find my hmbs loose and weak and my senses ruffled Such is the meaning
+
+"(XI 20) Seeing
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O mighty-armed one, that great and dreadful form comprising many , eyes , arms, thighs, legs , many
+
+Seeing Your form, mighty and terrifying, with bared large teeth, all the afore-mentioned entities divided into three groups viz., friendly, antagonistic and neutral, and me too have become panic-stricken (23).
+</details>
 </details>
 </details>
 

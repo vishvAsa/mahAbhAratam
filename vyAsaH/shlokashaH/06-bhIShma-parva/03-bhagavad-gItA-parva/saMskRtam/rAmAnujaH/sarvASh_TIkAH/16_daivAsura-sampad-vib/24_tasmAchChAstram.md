@@ -73,6 +73,16 @@ Vedas – it is Narayana is paratatva. And the means to attain Parama Purusha, w
 
 भाष्यार्थवु-तस्मात् ऎंब शब्दक्कॆ भाष्यवु व्यक्तवादुदरिंद बरॆय लिल्लवु. श्री निगमारवरु हिंदॆ अध्यायदल्लॆल्ला उपपादिसिरुव हेतुविनिंद ऎंबर्थवन्नु सूचिसिरुत्तारॆ, काराकारववस्थित् ऎंदरॆ उपादेयान: पा देय व्यवस्थायां - ई कारवु उपादेयवु इदु अनुपादेयवु ऎंदु व्यवस्थॆयन्नु माडुवदरल्लि, शास्त्र मेव तव प्रमाणम् - शास्त्रवॆंदरॆ वेदवे निनगॆ प्रमाणवु ; शास्त्रवॆंदरॆ वेदवॆंदिष्टु मात्रवे अर्थवल्लवु, वेदोप बृंहणगळू शास्त्रगळे ऎंदु तिळिसुवदक्कागि व्याख्यानवेनॆंदरॆ धम्म सैतिह स पुराणारु पबृंहिताः वेदाः- मनुस्मृति याज्ञवल्कति व्याससूत्र इवे मॊदलाद धरशास्त्रगळेनु, श्रीमद्रामायण भारत भागवत इतिहासगळेनु, श्री विष्णु, पाद्म मॊद लाद सात्विक पुराणगळेनु इवुगळिंद उपबृंहितगळाद वेद गळु, इवॆल्ला शास्त्रगळु ऎंब भाववु ; इल्लि पुराणादि ऎंबल्लिरुव आदिशब्ददिंद श्रुतिस्सतिस्सदाचार ऎंब याज्ञवल्क स्मृत्यनुसार, श्रुति स्मृतिगळन्ननुसरि सुव सत्संप्रदायवू सह प्रमाणवे ऎंब भाववु. हागॆये श्री पराशररु शृतितु विप्राणं चक्षुषी डै विनिते ! काणस्तकया हीनो व्याभ्या, नन्नः प्रकीत्रने श्रुति स्मृतिगळु ऎरडू विप्ररिगॆ ऎरडु कण्णुगळु ऎंदु हेळल्पट्टिरुवदरिंदलू इल्लि स्मृतियू शास्त्रदल्लि अडगिदॆ ऎंदु हेळल्पट्टिरुत्तदॆ. इवॆरडरल्लि ऒंदु इल्लदिद्दरू ऒक्कण्णनॆंदु हेळल्पडुवनु ; ऎरडन्नू तिळियदवनु संपूर्ण कुरुडनॆंदु हेळल्पट्टिरुत्तदॆ. शास्त्रवॆंदु हेळिसिकॊळ्ळुवुवुगळु १४; अव यावुदॆंदरॆ “आज्ञानि वेदा * तारॆ” अवॆल्ला वेददल्ले सेरिदवु ; * मीमांसा न्यायविस्तरः ।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+24 Therefore, the scripture is your authority in determining what ought to be done and what ought not to be done. Knowing the work enjoin ed in the ordinances of the scriptures, it behoves you to do it here (in this state of bondage to karma).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Therefore let shaastra be your guide (authority) for determining what should and what should not be done. Knowing this one should perform only such actions ordained by the shaastras.
+</details>
 </details>
 
 धर्म-शास्त्रेतिहास-पुराणाद्य्-उपबृंहिता वेदा यद् एव पुरुषोत्तमाख्यं परं तत्त्वं तत्-प्रीणन-रूपं तत्-प्राप्त्य्-उपाय-भूतं च कर्मावबोधयन्ति तत् **शास्त्र-विधानोक्तं** तत्त्वं **कर्म** च **ज्ञात्वा** यथावद् अन्यूनातिरिक्तं विज्ञाय
@@ -130,6 +140,22 @@ Summary of this chapter: 1. Daivee, aasuree sampath – daivee sampath vimokshaa
 
 ईग अर्जुननिगॆ अन्वयिसतक्क उपदेशवेनॆंदरॆ दैवस्वभावनाद निनगॆ स्वधरवाद क्षत्रिय धम्मवन्नु अवलंबिसुवदे विधानवु; इदक्कॆ शास्त्रवे प्रमाणवु. अदन्नु त्यजिसि कामकारतः नीनु प्रवरिसि युद्ध माडुवदिल्लवॆंदिरुवदु निनगॆ उचितधर्मवल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore, the scripture is the only authority for you in determining what ought to be done and what ought not to be done, in establishing the distinction between what is to be adopted and what is to be given up You should know, that is, understand as it is without excess or diminution, the basic reality and the work enjoined in the ordinances of the sastras-the Supreme Reality known as the Highost Person taught by the Vedas, as supplemented by such authorities as the Dhar ma-sastras, the Itthāsas and the Puranas (including the accepted code of conduct), and the work taught by them as constituting the mouns for attaining Him and as being pleasing to Him It behoves you then to perform it that is, it behoves you (always) to follow it alone
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+in The Shaastra, therefore, is the only authority available to you deciding 'what ought' and 'what ought not to be done or' what to be accepted or rejected'.
+
+Understand, neither more nor less than what forms the truth, and the work as per the injunctions of the Shaastras, as revealed by the Highest Reality viz., the Supreme Person in the Vedas.
+
+Further the Vedic injunctions have supplementary texts in Dharma Shaastras, the Ithihaasas and Puraanas.
+
+'The acts enjoined in them - you should accept and perform (24).
+</details>
 </details>
 
 **कर्तुं** त्वम् **अर्हसि** -- तद् एवोपादातुम् अर्हसि।
@@ -162,6 +188,12 @@ You should perform them; you should accept them alone.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हागॆ माडिदुदादरॆ शास्त्रवन्नु त्यजिसि, अधरवन्नु वृद्धि गॊळिसुववनागि नीनु आसुरीप्रकृतियागि अनर्थगळिगॆ गुरियागुवि. आदुदरिंद स्वधत्र्यवन्नु शास्त्र रीत्या नडॆसुवदे योग्यवु, ऎंदु श्री कृष्ण भगर्वारवरु तन्न प्रिय शिष्यनाद अर्जुननिगॆ उपदेशिसिदरु ऎंबल्लिगॆ रिटैर्डु ऎड्युकेषनल् सरल् र्इस्पॆक्टरु तिरुनारायणपुरं विजयराघवशरनिंद बरॆयल्पट्टि आचार्य हृदयान्वेषिणी ऎंब अर्थ तात्पय्यगळु समाप्तवादवु श्रीमते निगमान्य महादेशिकायनम: श्रीमते श्रीनिवासमहादेशिकाय नमः
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+906 By adoption is meant acceptance by the mind as laid down in the Matros
 </details>
 </details>
 </details>

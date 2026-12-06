@@ -115,6 +115,22 @@ The two shruti vakyas selected indicated generally that samsara is compared to a
 
 भ. चास्य छत्सा॰सि पर्णन हः, छ तंसि-शतयः, (३) “वायव्यं श्वेतमालभेत भूति कामः” (४) “ऐनग्न मेकादश कपालं नि पेत्र जाकामः” इत्यादि श्रुति प्रति सादितै: काव्य कभि र्वध्र चैन ब्रह्मवृक्षस्य तस्यतत् । एतताच भिताळ ज्ञानेन परमा सिना । ततात्मरतिं प्राप यस्मान्ना वते पुनः”, इल्लि अश्वत्थ शब्दक्कॆ नाळॆ इरुवदल्लवु ऎंबर्थवागुवाग, अदरिंद हेळल्पट्टिदुदु यावुदु ऎंब चर्चॆयल्लि प्रतियॊब्बन शरीरवू अश्वत्थवॆंदु शिरस्सिगॆ ऊर्ध्वमूलत्ववन्नू, पाणि पादगळिगॆ अधश्याखत्ववन्नू हीगॆ रूपकमाडि, ई देहवे ज्ञानवॆंब ज्ञानवॆंब असियि॰द छेदिसलु योग्यवादुदॆंदु अर्थ माडि दरु ; इन्नु कॆलवरु इवॆल्ला ब्रह्मा॰डवू हिरण्यगर्भन शरीरवु, अदक्कॆ विराट् ऎंब हॆसरु, अदक्कॆ स्वर्गवे शिरस्सु कण्णु च दसूररू, दिक्कुगळु किवि, आकाश मध्यवु, पृथिवी शरीरवु, हीगॆल्ला इर वदे ऒंदु अश्वत्थ वृक्षवॆंदु भाविसु वरु; इन्नु कॆलवरु चतुरुखनन्ने मूलमाडिकॊंडु बॆळॆद प्राणि वंशवे ऒंदु अश्वत्थ वृक्षवन्नु वरु ; हीगॆ याव योजनॆयन्नु कल्पिसिदरू, छेद्य भावक्कागि हेय संसारवन्नुद्देशिसि हेळबेकागिरुव प्रयुक्त, मुंदिन श्लोक गळल्लि वृक्षसाम्यवे उपपादिसल्पडुवदरिंद, संसाराख्य अश्वत्थवृक्षवॆंदु अर्थमाडिदरॆ, उत्तर श्लोकगळल्लू सामंजस्यवु दॊरॆयुवदरिंदले श्री भाष्य काररु अश्वत्थ शब्दक्कॆ संसार वृक्षवॆंदे अर्थमाडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID:
+
+1 They (ie, the Vedas) speak of an indestructible asvatiha tree which has sis roots upwards and branches downwards and whose leaves are the Vedas. He who knows st knows the Vedas.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+.....
+
+The Lord said
+
+They speak of the imperishable banyan tree with upward roots and branches beneath. Its leaves are the Vedas. He who knows that, knows the Vedas.
+</details>
 </details>
 
 सप्त-लोकोपरि-निविष्ट-चतुर्मुखादित्वेन तस्योर्ध्व-मूलत्वम्;  
@@ -140,6 +156,18 @@ It has its roots above since it has its roots in Brahma (the Creator otherwise k
 
 www.sadgopan.org
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The abvattha tree which is called samedra, which has its roots upwards and branches downwards and which is indestructible-the Vedas speak of (it) in such passages as the following "This asvattha tree which has its roots upwards and branches downwards is eternal" (Kath. Up VI 1), and " He who knows now the tree which has its roots upwards and branches downwards" (Tartt. Ar I. 11. 5). It has its roots upwards because it has its source in the fourfaced (Brahma) who is placed above the seven worlds " It has branches downwards because it ends with those dwelling on the earth and consisting of all men, domestic animals, wild beasts, worms, insects, birds and immova- ble things.734 It is indestructible, because it cannot be cut, being of the nature of a flowing stream-prior to the rise of the correct knowledge which gives rise to non-attachment
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Nourished by the three Gunas, its branches extend upwards and beneath. Their twigs (shoots) are the sense objects. And their secondary roots go down resulting in actions which bind in the world of men.
+
+The Vedas speak of the imperishable 'Ashwattha Vriksha' likened to Samsaara, having roots upwards and branches beneath. Katopanishad (6.1) and Taitthiriya Aranyaka (1.11.5) say: The Ashvattha tree is eternal; he who knows the tree with roots upwards and branches below'. Its roots above is Brahma and their branches beneath as being men, animals, beasts, worms, insects, birds and immovables (trees etc). Due to continuous (cycle or) flow, it cannot be felled but only through perfect knowledge leading to detachment it can be cut.
 </details>
 </details>
 
@@ -196,6 +224,29 @@ Since later it is going to be said that this tree has to be cut off with अस�
 छन्सा॰सि - श्रुतिगळन्नागि, आह 8 - हेळुत्तवो, ऎरडु श्रुतिगळन्नु दाहरिसि ई वाक्य तात्पर्यवन्नु तिळिसुत्तारॆ. (३) “ भूति कामः - ऐश्वरापेक्षॆयुळ्ळवनु वायव्यं श्वेत मालभेत - वायु देवताक इष्टि संबंधवाद बिळि भाग पशुवन्नु कॊंदु यज्ञ माडतक्कद्दु.” (४) “प्रजाकामः - मक्कळागबेकॆंब पॆक्षॆ युळ्ळवनु, इन्नार मेकादशकपालं - इद्द मत्तु अग्नि देवतॆगळ निमित्तवागि एकादशकपालद पुरोडाशवन्नु, निरपेत् - आहुतियन्नागि कॊडतक्कद्दु.” वेदवाक्यगळु ऎलॆगळु ऎंदु हेळुवदरभिप्रायवेनॆ॰दरॆ
 
 तिळिसुत्तारॆ- श्रुति प्रतिपादितैः - हीगॆ श्रुतिगळल्लि प्रतिपादिसिरुव, काव्य करभिः - इंतह काव्य करगळि॰द, अयं संसार वृक्ष- ई संसारवृक्षवु, वर्धते - वृद्धियन्नु हॊंदुत्तदॆ, इति - आदुदरिंद, छंदांव अस्य पर्णानि - वेद गळॆ ई अश्वत्थ वृक्षद ऎलॆगळु, ऎलॆगळे वृक्षवन्नु रक्षिसुवंतवु ; अदु हागॆ आ वेद वाक्यगळे ई क्षेत्रज्ञनिगॆ ई लोकदल्लि ऐश्वर प्रजॆ मॊदलादवुगळन्नु कॊट्टु वृद्धि हॊंदिसुववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Of which advattha tree, they declare the Vedas to be the leaves The Vedas are the leaves because this tree of samsara grows with the help of rites for the fulfilment of desires such as are taught in passages of the Vedas785 like "He who desires wealth should scrifice a white (animal) to Vayu" (Tartt Sam. II 1 1) and "Let him who wants to have children offer a sacrifice with eleven cups (of rice-cakes) to Indra and Agni" (Ibid II 2. 1) The tree indeed grows with the help of the leaves
+
+He who knows the aévattha of such a description knows the Vedas The Veda indeed describes the means for cutting off this tree of samsara He (who knows this tree) is spoken of as the knower of the Vedas,
+
+because knowledge about the essential nature of the tree to be cut off is helpful to knowledge about the means of cutting (the tree).
+
+**Notes:**  
+732 The unquoted second line completes the sentence thus will never believe, I shall be killed by Death " "-that man  
+733. Sri Sankara takes rdhea to be the Brahman possessing the un- manifested power of may It means Vispu' to Sri Madhva  
+734. The mahat, the shankara and the tanmatras are like its branches below, says Sri Sankara  
+735. As in II 42, here too by the Vedas is meant the ritualistic portion dealing with rites for the fulfilment of desires  
+736 Sri Sankara cites a passage from the Närankapuräsa (16), describing a similar tree. Compare also M. B. (XIV. 35).  
+737 In the previous verse, namittika-ers has been described DOW miga-erg is dealt with in this stanza (T C)  
+738. These have been compared to "the dependent roots" of the banyan tree," growing from the branches and spreading down to the ground" (L. G III, p 107). See also T C
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+:. Leaves of the Ashvattha tree are likened to Vedas and the tree's size increases just like the desires in Samsaara. The shruthis refer to this thus The one desiring prosperity should sacrifice a white animal to Vaayu; the one desiring off-spring should offer eleven cups of rice cakes to Indra and Agni. The tree grows with the assistance of leaves. He who knows such a tree, knows Vedas which prescribe means of severing 'samsaara' - he who understands this is called a knower of Vedas as the knowledge about the tree to be cut off assists in knowing the means to fell it (1).
 </details>
 </details>
 

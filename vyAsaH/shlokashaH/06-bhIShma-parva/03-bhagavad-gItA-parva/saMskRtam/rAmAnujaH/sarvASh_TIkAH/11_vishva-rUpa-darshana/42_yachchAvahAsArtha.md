@@ -34,3 +34,15 @@ In regard to what,—knowing Thy great glory, Thy infinite Power, Thy measureles
 
 [[४१-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४१-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** he krishna he yaadava he sakhethi ajaanathaa mahimaanam tavedam mayaa pramaadhaat pranayena
+
+[[४१-तमस्य व्याख्या दृश्या।]]
+</details>

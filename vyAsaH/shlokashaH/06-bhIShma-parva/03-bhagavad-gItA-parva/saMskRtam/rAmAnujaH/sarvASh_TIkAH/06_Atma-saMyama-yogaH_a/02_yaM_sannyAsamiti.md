@@ -66,6 +66,18 @@ And, it is also not the meaning as per what is found in Manu Smruti – सङ�
 
 कागिदॆ, अदुदरिंद अंतह अर्थवन्नु विवरिसिदरु. तरुपपादयति अदन्ने “सह्य सन्यस्त स योगी भवति कन क न” वॆंबदागि उतवादिसुत्तारॆ-आत्म न याथात्मानुसंधानदिंद, अनात्मनि प्रकटौ,आत्मावल्लदिरुव प्रकृतियल्लि, आत्म सल्प प्रकृतिय आत्मा ऒंदे ऎंब अभिप्रायवु सन्यस्त ऎंदरॆ परित्यक्त :- बिड ल्पट्टु दुदु, येनस यावनिंदलो, अवनु सन्यस्त सङ्कल्पनॆनिसुवनु ; अनेवं भूतः - हीगिल्लदिरुवनु नसन्यस्त सङ्कल्पनॆनिसुवनु, इंतवनु कर्मयोगि ऎनिसलु अर्हनागुवदिल्लवॆंब तात्पर्यवु, इदन्नु मुंदिन वाक्यदिंद तिळिसुत्तारॆ, उद्वेष, कर्मयोगिष्टु - मेलॆ हेळल्पट विविध कयोगिगळल्लि, अनेवं भूतः - हीगॆ अल्लदिरुववनु ऎंदरॆ काम सङ्कल्पवन्नु परित्यागमाडदे इरुव वनु, कश्चन यावनॊब्बनू, नहि कर्मयोगीभवति-करयोगियागलु अनर्ह नु, “यस्य सत्व समारंभाः कामसंकल्प वर्जिताः”(गी.४.१९) इति ह्युक्तं ऎंबदागियल्लवे हिंदॆ हेळल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+2 That which they call sannyasa (o renunciation), O Arjuna (Pan- dava), understand that to be (karma-yoga) For (among those practising various forms of harma-yoga), no one whose delusive identification (of the body with the self) is not given up, becomes a yogin
+
+Understand that to be karma-yoga only which they describe sannyasa, that is, as jñana-yoga, as the knowledge of the true nature of the self He (Sri Krsna) explains this by the statement, "For no one whose delusive identification 18 not given up becomes a yogin One whose delusive identification29 18 given up is one by whom the identification of the self in the prakṛti, which is different from the self, is given up, is utterly rejected, by means of the investigation of the true nature of the self One who is not like this is one whose delusive identification is not given up. For one who is not of this kind cannot become a karma-yogin among the karma-yogins mentioned. For it has already bean stated "Ho all of whose undertakings are free from desire (for fruits) and a delusive identification (of the body with the self) "(IV. 19)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna , you must know that what is called sannyaasa Jnaana Yoga), is no other than Yoga (karma Yoga), and one becomes a Karma Yogin only when he does not identify the body with the self.
+</details>
 </details>
 
 तद् उपपादयति --
@@ -119,6 +131,11 @@ What was told as संन्यास or ज्ञानयोग which is the 
 
 इल्लिन हि शब्ददिंद हिंदॆ स्थापितवा दुदे पुनः अनुवादल्पडुत्तदॆंब भाववु सूचितवु. याव मोक्षार्थिगॆ समस्त कर्मयोगद प्रवृत्तिगळू, विषयगळॊंदिगॆ एकीभविसिद भावविल्लदॆ इरुत्तदो अंतह विलक्षण ज्ञानवुळ्ळ कर्मयोगियन्नु आत्म याथात्म ज्ञानदिंद सुट्टु होद कर्मयोगद प्रतिबंधक पापगळुळ्ळवनॆंदू, शास्त्रज्ञरु हेळुत्तारॆं बुदु ई श्लोकार्थवु. इल्लि सल्प शब्दक्कॆ कर्ममाडबेकॆंब मनोनिष्कर्षॆ यॆंबर्थवल्लवु, हागॆ अर्थमाडिदरॆ कर्मयोगिगॆ याव कर्मवू इल्लवागुत्तदॆ, फलाभिसंधि ऎंबर्थवन्नू सल्प शब्दक्कॆ हेळलागुवदिल्लवु; हागॆ अर्थ माडि दरॆ ईग उपपादिसबेकाद कर्मयोगांतर्गत ज्ञाननिष्ठॆयु कै बिट्टु होगुत्तदॆ. श्लोकद उत्तरार्धवु पूर्वार्धद उपपादनॆयु, हिंदॆ काम सङ्कल्पव ताळि ऎंबल्लि याव अर्थवो, आ अर्थवे इल्लियू ऎंदु तिळियतक्कद्दु. सल्पवॆंदरॆ सम्यक् कल्पवु, प्रकृतियॊंदिगॆ एकीभविसिद कल्पवु; प्रकृतियु आत्मा ऎंदु एकीभविसोणवु; “सल्प मूलः कामोहि ऎंदु मनुस्मृति यल्लि हेळिरुवहागॆ इंतह एकीभविसोणवे कामक्कू आ कामकार्यगळिगू कारणवादुदु. अदुदरिंदले भाष्यदल्लि, “अनातनि प्रकृत् आत्म सज्ज परित्यक्कू येनसः-सन्यस्त सङ्कल्पः” ऎंदु हेळिरुत्तारॆ, हीगॆ देहदॊंदिगॆ एकीभविसदे इरबेकादरॆ तत्वज्ञानबेकु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord expounds the knowledge element referred above in Karma Yoga: Stating that Karma Yoga is sannyaasa itself which is Jnaana Yoga - one does not become a true Karma Yogin if 'identification of the body (prakriti) with the self' is not renounced; one who has not abandoned such delusion of Prakriti being not distinct from the self, cannot become a Karma Yogin (2).
+</details>
 </details>
 
 न ह्य् उक्तेषु कर्म-योगिष्व् अनेवम्-भूतः कश्चन कर्म-योगी भवति --
@@ -162,6 +179,16 @@ Sri Krsna now teaches that by Karma Yoga alone one succeeds in Yoga without the 
 ष षोध्यायवु
 
 तोरुव अभिप्रायवन्नु, न हष आयोगिसु ऎंबुदरिंद तोरिसिरु त्तारॆ. क ऎंबुदु सारत्रिकवागि यारॆयागलि ऎंबर्थवल्लवु, प्रकरणानु गुणवागि मेलॆ हेळिद अष्टु विध कर्मयोगिगळल्लि याव कर्मयोगियागलि ऎंदे अर्थमाडतक, मूलदल्लि उत्तरार्धदल्लिरुव हि शब्दवु पूर्वा र्धदल्लि हेळिरुवदक्कॆ हेतुवागबहुदु; अथवा यस्य स समारंभा” ऎंदु हिंदॆये हेळल्पट्टिरुवदरिंदलागलि व्यक्तवॆंबर्थवागलि आगबहुदु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krona) (now) teaches that karma-yoga alone achieves yoga (or the vision of the self) without mischance
+
+**Notes:**  
+270. The interpretation that the sage here mentioned is the ascetic and the sama (or tranquillity) is asceticism is not accepted (T C).  
+271 The vision of the self, which is almost equal to moksa, is here called moken by courtesy (7" C)  
+272. Sri Sankara understands by barmas works ordained by the scripture as obligatory, optional, occasional and forbidden. Sri Ramanuja takes them to be activities meant for the realisation of the experiences of the sense-objects T. 0 points out that this would include all activities-those enjoined, those forbidden, and those belonging to neither of those categories
 </details>
 </details>
 </details>

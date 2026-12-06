@@ -82,6 +82,30 @@ fruits.
 
 इल्लि ई ऎरडु श्लोकगळिंद महनीयराद श्री वेदव्यासरु सत्वज्ञनाद लीला सारथिय दिव्यक्तिय मूलक मोक्ष साधनोपायगळु ऎरडॆंदू, (१)
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+By the preceding two chapters it has been pointed out that only the sacrifices, austerities, gifts and such other works enjoined in the Vedan serve as the means for attaining worldly prosperity and the highest good of fir al release, and nothing else that the common feature of all Vedic works is their connection with the syllable Om that among them the distinction between the means for salvation and the means for worldly prosperity is due to their being indicated res pectively by the words, 'tat' and 'sat' that the works which are the means for salvation are sacrifices and other such works done without hankering after results that taking up the performancer of these (in this manner) 14 prompted by the dominance of the sattva and that the dominance of the mattra is effected by using food characterised by the quality of sattva
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The last two chapters dealt with the following topics: Vedic actions: sacrifices, penance, gifts etc as forming the means for prosperity and final release; Mutual connection of Vedic acts with Om (pranava) Categorising Vedic acts as per those meant for final release and those for prosperity, respectively named Tath and Sath 15
+
+3.
+
+4. Means for liberation - get acts free from the desire
+
+for fruits
+
+5.
+
+Acts taking shape with the dominance of Sattva Guna, and
+
+6. Satthya Guna itself which increases by eating
+
+saathvic food.
+</details>
 </details>
 
 अनन्तरं मोक्ष-साधनतया निर्दिष्टयोस् त्याग-सन्न्यासयोर् ऐक्यं,  
@@ -134,6 +158,29 @@ The last chapter has great significance is observed by all commentators. Sri Sha
 
 Yajna, daana and others are same even for attaining svarga and other fruits. So Arjuna wanted to know what is it when related to them makes them moksha saadhana and hence is asking the question. The question arises as there were many different views in this aspect and so the nature of tyaaga and sanyaasa was not clear to Arjuna.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Then (in the 18th chapter) these are expounded the identity between tyaga and sannyasa, both of which have been pointed out as the means for final release the nature of tyaga ascribing the agency of all actions to the Lord, who is the ruler of all the acceptability of the saliva quna being indispensable, as made out through a description of the effects of the sattva, the rayas and the tamas the way in which the Supreme Person is attained through works proper to one's own caste and forming the worship of the Supreme Person and the discipline of devotion which is the essential purport of the entire sacred work, the Gita
+
+Out of all this, Arjuna first questions with a view to determine whether tyaga and sannayasa are distinct or identical and to determine what their nature is
+
+**Notes:**  
+842 Vide G S 22, whore, however, there is no reference to the first two topics rated here, which may be regarded as being included in the attribution of agency to the Lord Sri Sankara, in his introductory comments on this chapter, says that it summarises the teaching of the entire Gita-astra and declares the purport of the l'edas, and that all that has been taught in earlier chapters may be made out here According to Sri Madhva, this chapter summarises all the teaching about widhana (e, the means for the attainment of right knowledge)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the present i.e. the 18th chapter, the following aspects, are explained:
+
+1) The commonness between Thyaaga (abnegation) and sannyaasa (renunciation), both being described as the means for liberation;
+
+2) The nature of Thyaaga;
+
+3) All actions being attributed to the Lord; 4) The importance of Satthva Guna against the background of the effects of all the three Gunas; 5) The route to attain the Lord in terms of acts as per
+
+one's Varna and constituting the worship of the Lord; 6) Bhakti Yoga - the all important teaching of the Gita. Arjuna queries as to whether Thyaaga and Sannyaasa are the same or different, and about their nature.
 </details>
 </details>
 </details>

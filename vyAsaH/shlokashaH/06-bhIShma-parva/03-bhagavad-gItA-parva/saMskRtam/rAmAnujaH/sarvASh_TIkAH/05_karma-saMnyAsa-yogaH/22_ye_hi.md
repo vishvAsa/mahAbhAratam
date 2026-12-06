@@ -73,6 +73,20 @@ one will not indulge in it but slowly withdraw from it. The first defect is due 
 6-5-50). Even in heaven, one is scared of when he will fall back into this world. The next is
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12. For those pleasures which result from contacts (with external objects), they are certainly the sources of pain They have a beginning and an end, 0 Arjuna (Kaunteya)! The wise man does not find joy in them
+
+Those pleasures which result from the contacts of the sense-objects with the senses, they are sources of pain, that is, have pain as their result. They have a beginning and an end; that is, they are indeed perceived to remain only for a brief while One who knows their real nature 48 does not find joy in them
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The pleasures that are born of sense- contacts are a source of suffering. They have a beginning and an end, O Arjuna. For this reason the wise do not indulge in them.
+
+The Lord says it is easy to give up 'material pleasures'- The Lord as it were addresses to the doubt as to how it is easy to give up material pleasures, the result of sense-contacts from beginningless time.
+</details>
 </details>
 
 आद्यन्तवन्तो ऽल्प-काल-वर्तिनो ह्य् उपलभ्यन्ते।
@@ -129,6 +143,19 @@ He who knows what they themselves are, i.e., know themselves as Atman, will not 
 
 भोगदोष – as it is said, न जातु कामः कामानामुपभोगेन शाम्यति । हविषा कृष्णवर्त्मेव भूय एवाभिवर्धते (वि. 4-10- 22) – sensual enjoyments never get satisfied and the more one indulges in them the more the cravings for them just like a fire which only increases as more fuel is added to it. All these normally involve परहिसा or violence in some way and so all the grief coming from enjoyments here and in other worlds are all हिसादोषs. All these five types of defects can be known directly by everyone and even if they are continuing from beginningless time, ought to be given up by one. Abstinence from sense objects is possible when one understands the defects in them. This is also told in सांख्य कारिका -50 as बाह्या विषयोपरमात्पञ्च च नव तुष्टयो अभिमताः । They teach nine forms of contentments out of which five are due to abstinence from sense objects by seeing the defects in them.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+248. The wise man (budha) mentioned here is compared by T. C. with one possessed of the five forms of external contentment relating to abstinence from objects of sense, as described in the Sankhya Karskas, 50. He sees five kinds of evil in the enjoyments of sense-objects, connected with the way in which they are won, protected, and enjoyed, their tendency to waste and the injuries caused to others in all this.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Having a beginning and an end, such pleasures lead to wombs of pain.
+
+He who knows them as such, 'will not find pleasure in them' (22).
 </details>
 </details>
 </details>

@@ -54,6 +54,20 @@ Purusha.
 
 भाष्यार्थवु-हिंदॆ ऎल्ला चिदचिगू तानु आता वॆंदू, तन्नि॰दले ऎल्ला चेतनर सत्तास्थिति प्रवृत्तिगळू ऎंदू, हेळल्पट्टितु, आ कारणदिंद सर्व चेतनरगिंतलू तानु विलक्षणनॆंब परमार्थवन्नु मुंदॆ उपदेशिसुत्तारॆ. पर मात्म स्वरूपक्कॆ सर्वोत्कृष्टतॆयाद वैलक्षण्यवन्नु हेळबेकादरॆ, इतरगळाद क्षराक्षरगळ नित्यत्ववन्नु अंगीकरिसले बेकागिरुवदरिंद, मिथ्यावादक्कॆ अस्तिभा रवे सर्वात्मना इल्लवॆंदु ई श्लोकदिंद ऊहिसतक्कद्दागिरुत्तदॆ. “नतत्सम शाभ्यधिक दृश्यते” परम पुरषनिगिंत समवादुदू इल्लवु, अधिकवादुदू इल्लवु ऎंदु हेळिदरॆ, इरुवुवॆल्ला कीळादवु ऎंबर्थवु स्वतः सिद्धिसुवदिल्लवे ? हीगिरुवाग मायावादवु जीविसलु हेगॆ साध्यवु ? उत्तमपुरुषस्तु-सरो तृष्ट पुरुषनादरो, ताभ्यां - हिंदिन श्लोकदल्लि हेळल्पट्ट, आ क्षराक्षर शब्द निर्दिष्टाभ्यां - क्षराक्षर शब्दगळिंद हेळल्पट्ट, बद्ध मुक्त पुरुषरिगि॰ तलू, अन्यः - ऎंदरॆ अर्थांतर भूतः - द्रव्य मूलकवागि आकारणदिंद स्वरूपतः बेरॆयादवनु, परमात्मति - परमात्मनु ऎंबदागि, सासु श्रुतिषु उदाहृतः - समस्त श्रुतिगळल्लि ऎंदरॆ बहुकडॆ श्रुतिगळल्लि उदाहरि सल्पट्टिरुत्तदॆ, परमात्मति निर्देशादेव - परमात्मनॆंदु निर्देशिसल्पट्टि रुवदरिंदले, उत्तमः पुरुषोहि . सतृ पुरुषनॆंदु हेळिसिकॊळ्ळु वदु. इल्लि अन्यः ऎंदरॆ बेरॆयागि विलक्षणनु ऎंबर्थवु. यारिगिंत बेरॆ ? ऎंब प्रश्नॆयु ऒदगीतॆ॰दु भाविसि, क्षराक्षराभ्यां बद्ध मुक्ताभ्यां अन्य ऎंदु व्याख्यानवु परमात्मनॆंदु ऎल्लि हेळल्पट्टिरुत्तदॆ ऎंदरॆ, “तस्या खाया मध्यॆ परमात्माव्यवस्थितः” ऎ॰दू आत्मानारायणः परः” ऎंदू, पुरुषसूक्त दल्लि परमात्मावॆंब शब्दविरुत्तदॆ. हेगॆ विलक्षणनॆंबुदु मुंदॆ उपपादितवादु दरिंद कथम् ऎंब प्रश्नॆय मूलक वाख्यान माडुत्तारॆ. कथम् ? ई बद्ध मुक्तरुगळिगि॰त याव कारणदिंद विलक्षणनु ऎंबुदु हेळल्पडुत्तदॆंब भाववु, यः - याव निस्समाभ्यधिकनाद परमात्मन्नु लोकत्रय माविश्य बिभर्ति - ऎंबुदरिंद हीगॆ ऎल्लवन्नू व्यापिसि भरणमाडुव शक्तियु इन्नु यारिगू इल्ल
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17. The Highest Person is other than these He is described as the Supreme Self (in the Sorptures)-He who, having entered the three worlds, supports them as the Immutable One and the Lord
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** as the immutable one and the Lord, entering three worlds, maintains them
+
+'.
+
+Beyond the 'perishable' and 'imperishable' or 'bound' and 'liberated' selves seen as before, there is the Supreme Person belonging to an absolutely different (annayaha) category. How is He different from the two? He enters the three - fold world (lokatraya) and maintains
+</details>
 </details>
 
 सर्वासु श्रुतिषु **परमात्मे**ति निर्देशाद् एव ह्य् **उत्तमः पुरुषो** बद्ध-मुक्त-पुरुषाभ्याम् अर्थान्तर-भूत इत्य् अवगम्यते।
@@ -79,6 +93,11 @@ Here अन्यः means: means अर्थान्तरभूतः - is d
 
 परमात्मा इति निर्देशाद् एव हि उत्तमः पुरुषो बद्धमुक्तपुरुषाभ्याम् अर्थान्तरभूतः इति अवगम्यते – By the very designation of Paramatma itself it is known that The Uttama Purusha is a different entiry distinct from the two - bound and liberated Purushas.
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Arjuna, the wise man who realises Me as the Supreme Person, knows all and he worships Me constantly with his whole being.
 </details>
 </details>
 
@@ -137,6 +156,18 @@ Thus HE is different and distinct from everything else. So these aspects of Para
 
 त्रयवाद नियमिसलु योग्यवादुवुगळिगिंतलू, अर्थान्तर भूतः - परमा त्मनु विलक्षणवागि बेरॆयादवनु. हीगॆ भाष्यदल्लि अर्थान्तर भूतः ऎंदु पुनः पुनः हेळिदुदर अभिप्रायवु एनॆंदरॆ-अचित्तॆल्ला मिथैयल्लवु, सत्यवु, अदक्किंतलू अर्थार भूतनॆंदू, बद्धरू अविद्यागृहीतराद परमात्मने ऎंब वादद निराकरणॆगागि, मत्तु परमात्मनिगॆ ई चिदचित्तुगळ स॰ब॰ध विद्दरू चित्रतंतुगळ पट निदर्शनद हागॆ परमात्मनिगॆ याव विध विकारत्ववू इल्लवॆंदू, हीगॆ तम्म सिद्धान्हद वैलक्षण्यवन्नु तिळिसुवदक्कागि अर्थार भूतः ऎंदु असकृतयोगवु, इल्लि लोकत्रयं ऎंदरॆ भूर्भुवस्सुवराख्यवाद मूरु लोकगळॆंदा गलि, अथवा स्वर्ग मर्त्य पाताळ लोकगळॆंदागलि, अथवा कृतक अकृतक कृतिका कृतकवॆंदागलि, इतररु अर्थमाडिरुव रूढर्थवु तमगॆ सरिबीळदॆ लोक्यते इतिलोकः ऎंब व्युत्पत्ति मूलक अर्थमाडि, प्रमाणदिंद तिळिय तक्कवुगळाद अचित्र मत्तु बद्ध मुक्तरॆंदू अर्थमाडिरुत्तारॆ. इल्लि मुख्यवागि अचित्संबंधविरुव, मत्तु हिंदॆ इद्द, बद्ध मुक्तात्मरुगळिगॆ आत्मावागि ईश्वरत्ववन्नु स पादिसिरुवदरिंद अवुगळिगॆ अन्वयिसुव हागॆ व्याख्यान माडिरुत्तारॆ. लोकस्तु भुवनेजने ऎंब निघंटिन प्रकार लोकशब्दक्कॆ जनवॆंदु रूढियिरुवदरिंद चेतनरु बोधिसल्पट्टरॆंदू समर्थनॆयन्नु माडबहुदु. आदरॆ लोकशब्दक्कॆ भुवनवॆंदु अर्थ माडिदरू, लाक्षणिकवागि अल्लिरुव जनरे हेळल्पट्टरॆंदू भाविसबहुदु. अचित्तू बद्ध मुक्तरू प्रमाणावगम्यवु हेगॆ ? ऎंदरॆ अचित्तु प्रत्यक्षा वगम्यवु, बद्ध मुक्तरु शास्त्रप्रमाणावगम्यरु. आविश्य ऎंबुदरिंद सर्वक्कू आत्मावागिरुवदरिंद सर्वनिय त्वरूप ईश्वरत्ववु उंटॆंबुदु श्रुति सिद्धवु. “आप्तः प्रविष्ट शास्ता जनानां साता” (आरण क. ३. ११) ऎंबुदू ई भार्स ब्रियमाणोबिभर्ति” (आरण्यक. ३, ४) ऎंबुदू अनु संधेयगळु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But the Highest Person is other than the bound and freed selves denoted by the words, 'destructible' and 'indestructible' That is He constitutes an entirely different entity. He is described in all the Srus texts as the Supreme Self From the description as the Supreme Self alone, it may be made out that the Highest Person is indeed an entity different from the bound and freed souls How? He who, having entered the three worlds,77 supports (them) 18 what is perceived A triad of worlds refers to three perceivable things He who enters, as the Self, (this) triad, which can be made out from the authority of the scriptures to consist of non-intelligent matter, the intelligent soul in association with it and the free soul, and supports (them)-He constitutes an entity different from it (se, the group of three) which has to be pervaded and supported by Him
+
+Loka (the world)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+it. These worlds are (i) the world of non- sentient matter (ii) sentient selves united with matter (Prakriti) and (iii) the world of liberated selves (mukthaathmas); this has been declared by the shruthis- He enters the three categories as their Aatman and maintains them and therefore He is a totally different entity. He is imperishable and also the Lord and hence different.
+</details>
 </details>
 
 इतश् चोक्ताल् लोक-त्रयाद् अर्थान्तर-भूतः, यतः सः **अव्यय ईश्वरश् च**।  
@@ -182,6 +213,16 @@ iad, that HE is immutable and is the Lord of all.
 
 अदैतवादक्कॆ इदु अनुकूलविल्लवु. अष्टु मात्रवे अल्लदॆ प्रत्युतविरुद्धवादुदु, भेदवन्नु अंगीकरिसदिद्दरॆ उत्तमः पुरुष शब्दवू अन्य शब्दवू परमात्मशब्दवू, अर्थविल्लदवुगळागुत्तवॆ. इतर पुरुषरुगळिद्दरेने ईतनु अवरुगळिगिंत उत्तम नॆंदु हेळबहुदु. मत्तु इतर आत्मरुगळिद्दरेने ईतनन्नु परमात्मनॆंदू हेळबहुदु ; इतर आत्मरुगळिद्दरेने ईतनु अवरुगळिगिंत अन्यनु, अर्थांतर भूतनॆंदू हेळबहुदु. इरुव आता ऒंदे आदरॆ, ई शब्दगळु निरर्थकगळागु ववु, लोकत्रयवु कर्मवु ईश्वरनु कवु. लोकत्रयवन्नु आ विश्य ऎंबुद रिंद व्यापन रूपक्रियॆयू, बिभरि ऎंबुदरिंद भरिसोणरूप क्रियॆयू हेळ ल्पट्टिरुवाग, कर्मवू करवू हेगॆ ऒंदे आदीतु? व्या.सू. १.२.४ न्नु नोडि. ई व्यासन भरणगळिंद परमात्मनु विकारवन्नु हॊंदुवदिल्लवो? इल्लवॆंदु तिळिसु वदक्कागि अव्यय शब्दवु. हागॆ व्यापन भरणगळिंदले स्वामियु ईश्वरनागि ऎल्लवन्नू ईशते ऎ॰दु हेळल्पट्टितु. हीगॆ बद्धमुक्तात्मरुगळिगिंत वैलक्षण्यवु परम पुरुषनिगॆ हेगॆ ? ऎंदरॆ व्यापन, भरण, स्वाम्यगळिंद ; इदे मुंदॆ १९ नॆय श्लोकद भाष्यदल्लि श्री यतिवर्यरु, “ अव्यय स्वभावतया व्यापन भरश्वर योगेन च विसजातीयं" ऎंदु व्यक्तपडिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+For this reason also He is an entity different from the three worlds mentioned above-because He is the Immutable One and the Lord He whose nature is immutable, is certainly an entity different from non-intelligent matter whose essential nature is change, from the intelligent soul, which follows it (in being changeable) on account of association with it, and from the freed soul which formerly, on account of fitness for association with non-intelligent matter, was in association therewith. Likewise, the Lord of these 'three worlds' is an entity different from that which has to be ruled.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He is totally different from non-sentient matter which is subject to decay; from sentient 'bound' (in samsaara) selves who are united with Prakriti and; from released selves also in that they had been united with Prakriti before liberation. Thus the Lord of the three worlds belongs to a distinct category of His own (17).
+</details>
 </details>
 
 तथैतस्य लोक-त्रयस्येश्वर ईशितव्यात् तस्माद् अर्थान्तर-भूतः।
@@ -220,6 +261,13 @@ All these Bhagavan said in third person –as though HE is talking about some on
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 त्मनू परमात्मने आदरॆ, तन्न मेलॆ तनगेने ईश्वरत्ववे? विथ्याद अचित्र त्वक्कू तानु ईश्वरनु हेगॆ ? आदुदरिंद ई आक्षेपगळिगॆ अवकाशविल्लदिर बेकादरॆ, मूरु तत्त्वगळुंटॆंदु, “भोक्ताभोग्यं प्रेरितारंचवा” मत्तु करं प्रधानं अमृताक्षरं हरः करातानाधीशते देव एकः” (श्री. १.१०) मत्तु अस्मान्माया सृजते विश्वमेत तस्मिंश्चानॆ माययासन्निरुद्ध ” (२४.९) मत्तु “करणाधिपाधिपः” (ल्वे. ६. ५) “प्रधान क्षेत्रज्ञ पतिर्गुणेशः” (कै) प्रधानक्षेत्रज्ञ “ज्ञाज्ञ द्वावचौ ईशनीश” (शै) “नित्यनित्यानां चेतन तनानां एकोबहूनां विदधाति कार्मा” (कठ, ५, १३, ९) “ पृथगात्मानं प्रेरि रितारंचमा” (श्री, १. ६) “द्वा सुपर्णा स्वयुज”, “समाने व्य कॆ पुरुष निमगॆ अनीशया शोचति मुह्यमानः'' “ एकोहनप्रीति च मन्यसेत्वं न हृच्छयंवे कविंपुराणम्” (भार, आदि, ) * आत्मा सौ वत्रते भिन्नसतत्र समन्वितःपरमात्मातवेकोदे हेस्मिन्नि ति श्रुतिः” इंतह अनेक श्रुति स्मृति इतिहास पुराणवाक्यगळिगनुसारवागि परमात्म जीवात्मरु प्रात्य प्राप्तावागि भिन्नरॆंदू अवरुगळिगॆ स्वामिदास संबंधवॆंदू, भाविसुवदे शास्त्रानुमतियुळ्ळदु, इवुगळिगॆल्ला विरुद्धवागि एकात्मवाद निरूपणॆयु बलात्कार विषयवु. आदुदरिंद गीतॆयल्लॆल्ला भेद निर्दॆशवे विना, अवैतवु ऎल्लि यू हेळल्पडलिल्लवु. आ कारणदिंद उपनिषत्तुगळल्लि श्रुतियल्लि स्मृतिहास पुराणगळल्ल, इदु सारभूतवाद परमार्थवन्नु बोधिसुव श्लोकवु. ॥१७॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+767. The three worlds of biloba, bhuvarioba and warlobe, according to Sri Sankara. T. C. explains how the etymological meaning of lobs' is needed bere in view of the context requiring that the otherness of the Highest Person is to be made out from His entering the three worlds.  
+768. The livers here has also to be taken as the Sapin (T C.)
 </details>
 </details>
 </details>

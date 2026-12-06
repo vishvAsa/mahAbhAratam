@@ -48,6 +48,20 @@ Sloka
 
 अन्तःकरुणानुरूपा-मनस्सिगॆ अनुगुणवादुदु, भवति-आगुत्तदॆ ; अदन्ने व्यक्तपडिसि तिळिसुत्तारॆ. अनःकरणं-मनस्सु, यादृशगुणयुक्त - सत्वरजस्तमो गुणगळल्लि ऎंतह गुणाधिक्यदिंद कूडिदुदो, तद्विषया- अंताद्दे ऎंदरॆ अंतह गुणयुक्तवादुदागि, श्रद्धाचायत इत्यर्थ - श्रद्धॆयु उंटागुत्तदॆ ऎंब तात्परवु. इल्लि सत्वशब्दः-सत्ववॆंब शब्दवु, पूक्तानां हिंदॆ हेळिद देहेयादीनां-देह इंद्रियगळन्नू, प्रदर्शनार्थः-उपलक्षण रूपदल्लि, तिळिसुवंताद्दु ; मनस्सन्नु हेळिदुदु, देहेंद्रियगळॆल्लवन्नू कुरितु हेळिदुदु ऎंदु भाविसतक्कद्दॆंब तात्परवु. मुंदॆ श्रद्धा मयोयं पुरुषः ऎंबुदक्कॆ व्याख्यानवन्नु बरॆयुत्तारॆ- अयंपुरुषः ई क्षेत्रज्ञनु, श्रद्धामयः ऎंदरॆ श्रद्धा परिणामः- श्रद्दा रूप परिणामवन्नु हॊंदिरुवनु; योयच्छद्ध ऎंदरॆ यः पुरु यादृश्या श्रद्धयायुक्त याव पुरुषनु ऎंतह' ऎंदरॆ सात्विकवो, राजसपो, तामसवो ऎंतह श्रद्धॆयिंद कूडिदवनागिद्दानॆयो, सएवसः- ऎंदरॆ, स तादृशश्रद्धा परिणाम-अवनु अंतह श्रद्धा परिणतियुळ्ळवनागु त्तानॆ. इदर अभिप्रायवन्नु व्यक्तपडिसुत्तारॆ- पुण्यकरविषये श्रद्धा युक्तश्चित्-पुण्यकरगळ विषयदल्लि श्रद्धायुक्तनादरॆ, पुण्य फलसंयुक्त भवतीति-पुण्यफलदिंद कूडिदवनागुवनु, आदुदरिंद, श्रद्धा प्रधानः- श्रद्धॆये प्रधानवागिवुळ्ळुदुदु, फलसंयोगः-फलदप्राप्तियु, इत्युक्तं भवति ऎंदु हेळिदंतायितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+3. The fouth of everyone, O Arjuna (Bhārata)' is in consonance with he internal organ of perception. Every (lut this) person is made up of fasth Of whatever faith he 18, that indeed is he
+
+'Sattva' (here) means the internal organ of perception The faith of every person is in consonance with his internal organ of per- ception The meaning is that with whatever guna his internal organ of perception 18 associated, faith arises having that for its object.18 The word, sattra', is intended to suggest the body, the senses and other things already mentioned Every (hit this) person is made up of faith, that 18, 18 a modification of faith Of whatever faith a man 18, that is, with whatsoever faith a person is endowed, that indeed is be that 18, he is a modfication of faith of that kind What is said is that the attainment of the fruits is principally dependent on faith, because if one is associated with faith about a virtuous action, he becomes united with the fruits of (such) virtuous action
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O, son of Bharatha, the faith of all men conform to their 'anthahkarana' (internal organ). One evolves a particular faith; whatever his faith is, he is verily that.
+
+Listen about this faith. 'Satthvam' means Anthahkarana or manas (mind; representing body / senses); everyone's faith is as per his mind. This means that whatever Guna, one's satthvam or the internal organ is combined with, his faith goes with it. Man comprises faith and whatever faith a man is possessed,' he is that
+</details>
 </details>
 
 सत्त्व-शब्दः पूर्वोक्तानां देहेन्द्रियादीनां प्रदर्शनार्थः।
@@ -146,6 +160,11 @@ shraddha. This is explained further r -
 
 इरुवदक्कनुगुणवागि सत्वशब्दवु देहद सकलद्रवगळाद, देहेंद्रिय मनस्सु गळन्नू बोधिसुत्तदॆंदु व्याख्यानवन्नु अनुग्रहिसिरुत्तारॆ. श्रद्धा मयो यं पुरुषः ऎंबल्लिरुव मयट् प्रत्ययवु याव अर्थवन्नु सूचिसुत्तदॆ ऎंब विवेचनॆयल्लि, आभरणवु सुवर्णमयवॆंबल्लिरुव हागॆ स्वार्थवॆंब अर्थवे? अथवा ऊटवु लवणमयवॆंबल्लिरुव हागॆ प्राचुय्यार्थवे ? अथवा प्राणवु अन्नमयवादुदु ऎंबल्लिरुव हागॆ परिणामार्थवुळ्ळदे ? ऎंब विषयदल्लि श्रद्धामयः ऎंबल्लि श्रद्धा विकारनॆंबर्थवु सरिहोगुत्तदॆ ऎंब भावदिंद श्रद्धापरिणामः अयं पुरुषः ऎंबदागि व्याख्यानवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+these foolish people torturing the group of elements constituting their bodies as well as Me dwelling in their hearts, know them to be demoniacal in their resolves.
+</details>
 </details>
 
 पुण्य-कर्म-विषये श्रद्धायुक्तश् चेत् पुण्य-कर्म-फल-संयुक्तो भवतीति  
@@ -178,6 +197,11 @@ The purport is this: If the person is associated with faith in auspicious acts h
 
 प्रश्नॆये फलोद्देशदिंदवादुदरिंद, श्रद्दानुगणवागि फलवु ऎंदु उत्त नन्नित्तु, हीगॆ शास्त्रानुगुणवागि माडिद करॆगळु राजस तामस श्रद्धॆयिंद कूडिद्दरॆ, अवुगळिगॆ अशुभफलवागिरुवाग इन्नु शास्त्रविधियन्नु बिट्टु श्रद्धा युक्तरागि नडॆसिदरू अशुभफलवे ऎंदु हेळले कॆलसविल्लवॆंदु अर्जुन प्रश्नॆ साक्षादुत्तरवन्नु मुंदिन ऎरडु श्लोकगळ मूलक दयपालिसुत्तारॆ ॥ ३ ॥
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+verily- that is, if he is combined with good (punya) Karmas, he will be subject to their fruits. That means the the fruits are shraddha or faith-related. (3)
+</details>
 </details>
 
 तद् एव विवृणोति --
@@ -187,6 +211,11 @@ The purport is this: If the person is associated with faith in auspicious acts h
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna further explains the same subject:
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krana) further explains the same thing "15
 </details>
 </details>
 </details>

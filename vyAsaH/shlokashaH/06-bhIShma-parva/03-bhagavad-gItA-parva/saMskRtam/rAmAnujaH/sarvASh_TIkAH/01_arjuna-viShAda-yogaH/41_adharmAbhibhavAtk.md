@@ -36,3 +36,15 @@ When unrighteousness holds sway, Kṛishṇa!footnote{See note 2, p-18.} the fam
 
 [[३९-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** when vice prevails, , the women of the family become corrupt with the corruption of men there ensues inter-mixture of castes
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>

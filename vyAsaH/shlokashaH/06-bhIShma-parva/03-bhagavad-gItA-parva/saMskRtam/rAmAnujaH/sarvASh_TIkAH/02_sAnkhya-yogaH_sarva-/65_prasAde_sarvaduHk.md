@@ -37,6 +37,18 @@ For such a person, if the mind becomes pure, all the दुःखs which come du
 
 भाष्यार्थवु:-अस्य पुरुषस्य - सर्वॆश्वरनल्लि मनस्सन्निट्ट ई पुरुषनिगॆ, मनःप्रसादेसति-मनस्सु निर्मलवागलागि, प्रकृति संसर प्रयुक्त नाम् - प्रकृतिसंबंधमूलकवागि, प्राप्तवागुव समस्त दुःखगळ, यते - नाशवुंटागुत्तदॆ. प्रसन्न चेतसः ऎंदरॆ आत्मावलोकन विरोधि
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[६६-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** With the atainment of such serenity of mind, all his sorrows end; for one with such a tranquil mind, the Buddhi becomes well established.
+
+A person with a serene mind 'gets rid of all sorrows' emanating from contact with matter (prakriti sambhanda) - he is free from the dosha (evil) inimical to vision of the self, the Buddhi and has pure self for its object.
+</details>
 </details>
 
 
@@ -58,6 +70,15 @@ For, in respect of the peson whose mind is serene, i.e., is free from the evil w
 
 दोषरहित मनसः - आत्मावलोकनक्कॆ विरोधिगळाद दोषगळिल्लद मनस्सुळ्ळ ईतनिगॆ, तदानीमेव - इदु आशु ऎंबुदर व्याख्यानवु, आगलेनॆ ऎंदरॆ ऒड नॆये, विविक्तात्म विषया बुद्धिः - आत्मस्वरूप विवेचनॆयुळ्ळ ऎंदरॆ प्रकृतिगिंत विलक्षणवाद स्वरूप उळ्ळवनॆंब बुद्दियु, परवशिष्यते - सुत्तलू इरु
 - इदॆ ऎंदरॆ विकसितवागुत्तदॆ, अशः - आ कारणदिंद, मनः प्रसादे - मनस्सु निर्मलवागलागि, सत्व मःखानं हानिर्भवत्येव - समस्त दुःखगळ हानियु आगले बेकु, यावाग मनस्सु निर्मलवागुत्तदो आग प्रकृतिगिंत आत्मा विल क्षणकॆ॰ब बुद्दियुंटागुत्तदॆ ऎंदू, आ कारणदिंद समस्त दुःखनिवारणवु आगु इदॆंदू हेळल्पट्टितु. एकॆंदरॆ दुःख धर्मवु प्रकृतिगॆ संबंधपट्ट दुदे विना आत्मनिगॆ संबंधिसिदुदल्लवु. विष्णु पुराणदल्लि (६. ७. २२) दुःखज्ञान मला धा प्रकृते न चात्मनः ।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+With serene mind, sorrow vanishes.
+
+The one who does not fix his mind on Me, although he is striving to control the senses, in him right disposition or Buddhi related to pure self does not arise.
+
+Not able to think on pure self due to lack of meditation on It, sense objects are sought and hence there is no serenity, thereby depriving himself the eternal and unsurpassed bliss (65).
 </details>
 </details>
 

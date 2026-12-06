@@ -55,6 +55,22 @@ You should remove this doubt altogether from my mind;
 **एतं मे संशयम्** इति निर्दिश्यमानस्य संशयस्यार्थ-सिद्धं शिरोन्तरम् आह -- "**किम् अयं नश्यत्य् एवे**"ति।  
 **अर्हसि** -- सर्वज्ञत्व-कारुणिकत्व-प्रिय-सखत्वादि-युक्तस् त्वं योग्यो ऽसीत्य् अर्थः।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+37 0 Krsna, without attaining success in yoga what position does he reach he who is possessed of faith, (but) is devoid of diligent exertion and has (in consequence) his mind drifting from yoga?
+
+38 Without any firm stand (in worship and ritual for selfish ends), bewildered on the way leading to the brahman (or the self), and (thus) fallen from both (supports), does he not become annihilated, O mighty- armed, like a (piece of) broken cloud?
+
+39 It is proper that You should cut off this doubt of mine306 com- pletely Surely, other than You, there can in reason be no remover of this doubt
+
+What position does he reach, who has undertak in yoga with faith, but who through insufficiency in diligent exertion in the form of stead- fast practice, does not attain success in yoga and who has his mind drifting from yoga? Does he not get annihilated even as a small frag- ment of cloud broken off earlier from an extensive cloud, becomes annihilated in between without reaching another extensive cloud?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (6.39):** yethan me samshayam Krishna chetthum arhasy asheshathah tvadanyaḥ samshayashyaasya chetthaa na hy upapadyathe (39 ) behoves of You to dispel altogether this doubt of mine, for none other than You can destroy this doubt.
+</details>
 </details>
 
 स्वतः प्रत्यक्षेण युगपत् सर्वं सर्वदा स्वत एव पश्यतस् त्वत्तो **ऽन्यः संशयस्यास्य छेत्ता न ह्य् उपपद्यते।**
@@ -77,6 +93,28 @@ for there is no other remover of this doubt than You, who always perceive direct
 
 इति तु भगवन्-नाथमुनि-मिश्राणां वचनम् अनुसंहितम्।  
 **न ह्य् उपपद्यत** इति युक्ति-विरोधो ऽभिप्रेतः।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+How is there falling off from both (supports)? He has no firm stand (and) 18 bewildered on the way leading to the self He is without any firm stand on the sense that karma (or ritual and worship) which by itself constitutes the means for such things as Svarga, does not offer a firm basis to stand upon for a person who is free of attachment to fruits for it (ie, karma) is the means for bringing about its own fruts (which he does not want) 307 On the way to the self on which he has already started, he is bewildered, he has (through the rise in him of ignorance) strayed from that way Does he then really got anti- hilated by his falling off from both supports, or does he not get an 1- hilated? It is proper that You should cut it off completely, that is, (out off completely) this doubt Surely, there can in reason be no remover of this doubt, other than Yourself, who by Yourself always perceive directly all things simultaneously 308
+
+**Notes:**  
+307 Ritual and worship, carried on for selfish purposes, help one to achieve them But the yogis aiming at self realisation performs them, giving up their fruits, while expending the same effort on them as one who seeks their results If he fails in yoga, is he not worse off than the man who does not try yoga? This 18 Arjuna's doubt Sri Sankara thinks that the question here refers to one who has fallen from both karma yoga and the path of yoga The Doasta view appears to be that he is one who loses both Svarga and moksa  
+308 Phrases are here echoed from the opening vorse of Nathamuni's Nyaya-tativa 'Yo vetti vugapat sarvam pratyaksena sada svata'), Tan prapamya Harim sastram Nyayatattvam prachaksmahe This may be ren dered as "We shall expound the astra known as Nyay tallva, after bowing to the Lord (Hari), who knows by Himself at all times through direc' perception all things simultaneously" T C points out that the knowledge of the Lord is here differentiated from that of others in that it is not dependent on senses and such instruments, not dim and mediate like inference, not needing growth and development, not confined to a few things and not limited to certain times only.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Deprived of support from both sides, he is confused on the path leading to Brahman: firstly, he is not supported from Karma Yoga which entails rituals forming means pertaining to heaven, since one has to be devoid of attachment to fruits (38); and (secondly) he has lost his way, being confused in the path towards the Brahman which 'he has started to traverse'.
+
+Does this mean that he is lost on both the counts - failing to attain
+
+heaven, and liberation?
+
+Thus does he not perish?
+
+Since there is no other destroyer of doubt, you should dispel my doubt thoroughly (39).
 </details>
 </details>
 </details>

@@ -88,6 +88,22 @@ title = "64 सर्वगुह्यतमम् भूयः"
 
 धृवानुस्मृति ऎंदरॆ एनु ऎंब विमर्शॆयल्लि परमात्म साक्षात्कार रूपवाद धृवनुस्मृतिये भक्ति शब्ददिंद हेळल्पडुत्तदॆंदु ई मुंदिन वाक्यगळिंद तिळिसुत्तारॆ- आत्मसाक्षात्काररूपाकृरमाणात्यर्थप्रियन स्वय मसि अत्यर्थप्रिया यस्य स एव परेणात्मना वरणीयो भवतीति तेनैव लभ्यते पर आत्मत्तु कं भवति” हीगॆ हेळिरुवदरिंद इष्टनु प्रियनॆंदु सश्वेश्वरनु यावनन्नु वरिसुवनो अवनिगेने शाश्वत पदवॆंदु हेळिदंता यितु. मुंदक्कॆ हेळुत्तारेनॆंदरॆ-“ एवं रूपाध्यवानुस्मृतिरेव भक्ति शब्दनाभिधीयते” अदक्कॆ कारणवन्नु तिळिसुत्तारॆ. उपासन परायत्या दृक्ति शब्दस्य ऎंबुवदरिंद. आदुदरिंद भक्तियोगवाद उपासनवे श्रीकृष्ण भगवान्‌रवर उपदेशदल्लॆल्ला साक्षादुपायवादुदरिंद गुह्य तमत्ववु स्थापितवु. हागादरॆ गुह्यगळाद कर्मयोगादिगळ उपयोगवॆष्टरमट्टिगॆ ऎंब विचारदल्ले श्रीयतिवर्यरु अल्ले हेळिरुत्तारॆनॆंदरॆ-एवं रूपायाध्रवानुस्मृते साधनानि यज्ञादीनिकल्याणि इदरिंद कर्मयोगादिगळु उपासनक्कॆ साध नवॆ; विना अन्यथा अल्लवॆंदु हेळिरुवदरिंद कर्मयोग ज्ञानयोग भक्ति योगवाद गुह्याद्दु तरगळल्लि भक्तियोगवे साक्षादुपायवादुदरिंद अदक्कॆ गुह्यतमत्ववु सिद्धवु ऎंब भाववु. कर्मयोग ज्ञानयोग भक्तियोगगळू मूरू उपायगळु मूरू मोक्षवन्नु कॊडुत्तवॆ ऎंदु वादिसुववर कूगु ई मेलिन श्री देशिकयति वररुगळ दिव्य सूक्तिगळिगू विरोधवागुवदल्लदॆ, ई श्लोक दल्लि श्री कृष्ण भगवान्‌रवरु उपदेशिसिरुव गुह्यतमत्वक्कू विरोधवु. मूरू उपायवादरॆ तुल्यफल उंटागुवदरिंद गुह्यतमत्ववन्नु भक्तियोगक्कॆ साधि सलु साध्यविल्लवु; श्रीयतिवररु गुह्य तमत्ववु भक्तियोगक्कॆ हेगॆ ऎंदु उप पादिसुव संदर्भदल्लि, “भक्तियोगस्य श्रेष्ठाति” ऎंदु हेतुवन्नु कॊट्टिरु त्तारॆ. श्रेष्ठ हेगॆ ऎंब चर्चॆयल्लि हिंदॆ ९नॆय अध्यायद प्रथम श्लोकद इदंतु ते गुह्यतनं ऎंबुदर द्याख्यानदल्लि श्रीनिगमान्तदेशिकरवरु, तु *शब्द* ते गुह्य तम्म शब्दगळ अर्थगळन्नु व्यक्तपडिसुववरागि हेळुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+64 Lasten again to My supreme words, the most secret of all. As you are very dear to Me, I am speaking for your good
+
+It has indeed been stated earlier that because of the superiority of bhakts-yoga it is the most secret 3 among all mysteries, in such pas sages as "I shall teach you who are without envy this most secret knowledge (IX 1) Listen again to My suprome words relating to it (se, bhakts-yoga) "peak for your good
+
+Because you are very dear, therefore I shall
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Hear, again, My supremely secret word, the most esoteric (secret) of all truths; as you are extremely dear to Me, I am telling what is good for you.
+
+It has already been declared that most esoteric (secret) of all secrets is Bhakthi Yoga as in the text 9.1: I will declare to you the most mysterious knowledge'.
+</details>
 </details>
 
 **भूयो** ऽपि तद्-विषयं  
@@ -131,6 +147,20 @@ Hear again My supreme word concerning it (i.e., Bhakti Yoga).
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 “कण्मयोग ज्ञानयोगभ्यामत्याधिक्यं विवक्षित, तर्हि गुह्यत्वं गुह्यतरत्वं च; इदं तु गुह्य तम” ऎंदु श्रेष्ठवन्नु हेळि, पुनः इन्नू श्रेष्ट वन्नु उपपादिसुत्तारॆ. हेगॆंदरॆ करादिभिर्हि भुत्पत्यादि विरोधिपाप निर सन कर्मयोगादिगळिगॆ भक्तियोगक्कॆ प्रतिबंधक पापनिरसन मात्रवे, उपासनक्कादरो, “भक्तातु भगवत्पाप्ति विरोधिसमस्त पाप निरसनं हि प्रमाण सिद्दन” ऎंदु समस्तवाद पापनिवारण मूलक “मोक्ष्यसे अशु भात्” ऎ॰दु मूलदल्लिरुव हागॆ मोक्ष प्राप्तिगॆ उपायवागि श्रेष्टवु; आदुद रिंद कर्मयोग ज्ञानयोगगळु भक्तियोग साधनगळागि गुह्य गुह्यतरगळू, भक्तियोगवे साक्षादुपायवागि मोक्षक्कॆ अव्यवहित साधनवागि गुह्य तन्न वॆंबुदु स्थापितवु. कर्मयोगवु विकल्पवागि मोक्षक्कॆ उपायवॆंबुदु सर्व शास्त्रविरुद्धवागियू ई गीताशास्त्रक्कू विरुद्धवागियू, अळ्वाराचाद्यरुगळ दिव्य सूक्तिगू विरोधवागियू इरुव अभिप्रायवु. आदुदरि॰द हि॰दिन श्लोकदल्लि यथेच्छसि तथाकुरु ऎंबुदक्कॆ श्री यतिवररु “क योगं ज्ञानयोगं भक्तियोगं वा यथेष्ट मातिष्य ” ऎंबुदक्कॆ कर्म योगवन्नु ई जिसि निनगिष्टविद्दरॆ भक्ति योगवन्ने माडु ऎंदु विकल्पिसि हेळिदरॆंदु अर्थमाडुवदु तुंबा अन्यायवु. श्रीनिगमान्य देशिकरे ई संदर्भदल्ले “सहसैव पूर पूर परित्यागो नयुक्त इति भावः” ऎंदु तात्पर्यार्थवन्नु व्यक्तपडिसिरुत्तारॆ. अदुदरिंद गुह्यतम हेगॆ ऎंबुदन्नु श्रीकृष्ण भगवान् रवरे मुंदिन श्लोकदल्लि भक्तियोगद कर्तव्यांशगळु नाल्कु ऎंदु अवुगळन्नु पूर्वार्धदल्लि हिंदॆ हेळिदुदन्नॆ ज्ञापिसि, अदर फलवागि मान वैद्य सि” ऎंदु हेळिरुवदरिंद, साक्षान्नोक्ष फलप्रदत्व भक्तियोगक्कॆ मात्रवे विना बरी कर्म योग ज्ञानयोगगळिगिल्लवादुदरिंद भक्तियोगक्कॆ श्रेष्टवू गुह्यतमत्ववू ऎंबुदु स्थापितवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+932 Secular sciences are not mysteries the karma-banda is a mystery of the first order, more mysterious than this are the disciplines suitable to a seeker of salvation Even among, these, as the next stanza shows, bhakis yoga is the greatest mystery (TC)  
+933 Hstarts' is taken by Sri Sankars to mean the supreme means for the attainment of (monistic) knowledge  
+934 Another reading of the bhagya text is redanadhydropisanids ¡abda- vacyam' If redana' becomes part of the compound word, the substantive which the latter qualifies has to be understood, as smrts-sanidnash', being in neuter gender, has to be a bahuerile compound T C suggests that the word to be understood should mean something like cstlägrya'  
+935. For a detailed discussion of the nature of vedana, nee the Laghunddhinia section under 8. B (I 1 1)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Hear, again, 'My Supreme word' about it (Bhakthi Yoga); as you are extremely dear to Me, I am telling what is good for you (64).
 </details>
 </details>
 

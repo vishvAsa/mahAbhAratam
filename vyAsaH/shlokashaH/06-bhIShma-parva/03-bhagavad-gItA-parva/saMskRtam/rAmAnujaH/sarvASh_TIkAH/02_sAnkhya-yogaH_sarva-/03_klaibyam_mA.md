@@ -42,3 +42,15 @@ Arjuna not appreciating the wise counsellings of Bhagavān,—because he was sti
 
 [[१-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Yield not to unmanliness, Arjuna, it does not become of you Give up such paltry faint-heartedness and arise, chastiser of the enemies .
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>

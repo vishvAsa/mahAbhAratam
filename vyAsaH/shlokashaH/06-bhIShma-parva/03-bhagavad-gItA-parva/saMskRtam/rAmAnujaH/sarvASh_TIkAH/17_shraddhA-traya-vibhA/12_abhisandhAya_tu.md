@@ -45,6 +45,25 @@ Sloka
 
 भाष्यार्थवु- फलाभिसनियुक्त- फलद उद्देशदिंद कूडिद पुरुष रिंद, दंबगर्भ-दंभदिंद कूडिदुदागियू, यशः फलश्च-यशस्से फलवागि उळ्ळद्दागियूु, यो यज्ञ इज्यते याव यज्ञवु अनुष्ठिसल्पडुत्तदो तं यज्ञं आ युज्ञवन्नु, राजसं विद्धि राजसयज्ञवॆंदु तिळि, दंबगर्भ ऎंदु हेळिदुदरिंद दंभक्कागिये ऎंब अभिसंधियिल्लदॆ दंभयुक्तवागिरुवदु राजसवॆंदू, केवल दंभक्कागिये माडुवदु तामसवॆंदू हेळिदंता यितु. यशःफलस्थ ऎंब व्याख्यानदिंद ऐहिकामुष्टिक फलापेक्षॆयुळ्ळद्दु राजसवॆंदु तोरिबरुत्तदॆ. इदरिंद सात्विकयज्ञवु फलाभिसंधि, दंभगर्भ, ख्यातिलाभ इवु यावुवू इल्लदॆ अनुष्ठिसल्पडुवंताद्दॆंदु हेळिदंतायितु,
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 Know, O Arjuna (Bharatairesta), tha sacrifice to be characterised by rajas which is performed in expectation of frusts and for the sake of
+
+ostentation
+
+That sacrifice which 18 performed by those who entertain expec- tations of fruits, which is full of ostentation and which has fame for its objective-know that sacrifice to be characterised by the quality of rajas.
+
+**Notes:**  
+827 T C explains that the reference is to the performance of anorifices with the help of wealth from sources not authorised by the detres. That which has been created for the purposes of sacrifice is area what is not args is aeria. It may be added that aerpinna' literally means in which food is not distributed'. This is the meaning which Sel Sankara adopts.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** But the sacrifice which is offered for some material benefit or for the sake of mere show, know it, O Arjuna, to be Raajasika
+
+Whereas, the sacrifice marked by expectation of fruits, ostentation and fame as aims, know such sacrifice to be characterised by Rajas' (12).
+</details>
 </details>
 </details>
 

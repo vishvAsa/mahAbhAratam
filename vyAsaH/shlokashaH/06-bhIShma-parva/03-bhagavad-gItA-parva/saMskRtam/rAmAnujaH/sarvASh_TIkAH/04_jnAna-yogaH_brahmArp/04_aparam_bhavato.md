@@ -79,6 +79,26 @@ In this context, Arjuna wanted to know the real nature of the secret of Lord’s
 
 जालादिगळ हागॆ मिध्यॆयो अथवा सत्यवो ? सत्य च - सत्यवादुदा दरॆ, कथंजन्म प्रकारः – अवतार प्रकारवु हेगॆ ? इदरभिप्रायवन्नु तिळिसु तारॆ. किमात कॊयं देहः- प्राकृत शरीरदहागॆ इरुव ई अवतार ऎत्तुव देहद स्वरूपवॆंताद्दु ? कश्य जन्महेतुः - अवतारक्कॆ कारणवु यावुदु ? कदाच जन्म - अवतारक्कॆ कालवु यावुदु ? किमरं च जन्म - याव प्रयोजन क्कागि अवतारवु ? इति - ऎंबदागि, परिहार प्रकारेण - मेलिन शस्त्रागळिगॆ परि हार रूपदल्लि, प्रश्नार्थ 8 - अर्जुनन प्रश्नाभिप्रायवु, विज्ञायते - विशद वागि तोरिबरुत्तदॆ. अर्जुननु शास्त्रज्ञनल्लदे इल्लवु ; गुरुगळिंद उपदेश वन्नु हॊंददे इल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID
+
+4 Your birth was recent, the birth of Vivasvat ancient How then am I to understand that You taught this in the beginning'
+
+According to the reckoning of time, Your birth was indeed recent, contemporaneous with our buths And the birth of Vivasvat was, according to the reckoning of time, ancient, reckoned as (taking place) before twenty-eight cycles of four yugas each 168 How can I under- stand as true that You taught in the beginning, (a statement) which is inconceivable?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Arjuna uvaacha :
+
+Going by Time (kaala sankhya) Your birth was indeed later and during our times, while Vivasvaan's time much before, 28 cycles of 4 yugas each. How should I make out that You taught it in the beginning? A contradiction arises here. Although it is possible that Vivasvaan was taught in an earlier birth and memory of past events is natural to great men, 'it should not be taken to mean'
+
+Arjuna uvaacha
+
+You are Younger to Vivasvaan, the sun god. How then am I to understand that You taught this Yoga in the beginning.
+</details>
 </details>
 
 
@@ -119,6 +139,11 @@ Now, there is no contradiction here, for it was ite possible that He had taught 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ कालव्यत्यासदिंद तोरि बरुव विरोधवन्ने मनस्सि नल्लिट्टु प्रश्निसबेकादरॆ मनस्सिनल्लि आतनिगिरुव आशयवेनॆंबुदन्नु मुंदॆ तोर डिसुत्तारॆ:-आतनिगुंटाद शा ऎंताद्दु ऎंदु तिळिसुवदक्कागि ऒंदु पूर्व पक्षद मूलक चर्चिसुत्तारॆ. हिंदॆ विवस्वंतनिगॆ नाने हेळिदॆ ऎंदु हेळि, ईग बेरॆ अवतारमाडि, अदन्ने हेळुवदरल्लि एनू विरोधविल्लवु, मत्तु आग हेळि दुदु ई जन्मदल्लि हेगॆ तिळियितु ऎंदरॆ मर्हागळिगॆ पूर्व जन्म स्मृति यिरु वाग सर्वॆश्वरनाद श्री कृष्णनिगॆ आग उपदेशिसिदरॆ स्मृतियुंटागुवदरल्लेनू विरोधविल्लवु, हीगिरुवाग शाविगॆ कारणवॆल्लि ऎंदरॆ “ननु” ऎंदारंभिसि उप पादिसुत्तारॆ. “ननु जन्मांतरेणापि वक्तु शक्य - आगलि हिंदॆ हेळि दन्ने बेरॆ जन्मदिंदलू कूड हेळलु साध्यवु. एकॆंदरॆ जन्मांतर कृतस्य महतां स्मृतिश्च युज्यते - मर्हागळिगेने बेरॆ जन्मदल्लि माडिदुदर स्मृतियू कूड युक्तवादुदे, इतिनात्र कश्चिद्विरोधः - आदुदरिंद ई विष
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It may be argued that there is no inconsistency here because it was possible (for Sri Krsna) to have taught (Vivasvat) in a former birth, and also because to great men, memory of what was done in former births is quite proper
 </details>
 </details>
 
@@ -168,6 +193,22 @@ For this, Bhashyakarar quotes -
 धरिसिरुव मात्रदिंद श्रीकृष्णनन्नु सत्येश्वरनॆंदु तिळिदिरलिल्लवॆंबुदू सरियल्लवु. आतनु विवस्वंतनिगू कूड सर्वॆश्वरनॆंदु तिळियदॆ अर्जुननु हागॆ प्रश्निसिदनॆंदु भाविसलु साध्यविल्लवॆंबभिप्रायवु. एकॆंदरॆ असौ ऎंब प्रयोगदिंदले ई अर्जुननु ई वृद्योपसेवियागि बहु श्रुतनु ऎंब भाववु तोरिबरुत्तदॆ. अर्जुननु प्राज्ञनागि, इदन्नॆल्ला तिळिदिरुववनु ऎंबुदक्कॆ इन्नू कारण गळुंटु ; पूतना मॊदलाद कंसनिंद कळुहिसल्पट्टवरन्नॆल्ला संहरिसोणवेनु, गोवर्धनोद्दरणवेनु, इवे मॊदलाद अनेक अतिमानुष चरित्रॆगळिंदलू, हुट्टुवागले चतुर्भुजत्वादि आकारदिंद वसुदेव देवकियरिगॆ सेवॆयन्नित्तुद देनु, इवुगळिंद सर्वॆश्वरत्ववु अर्जुननिगॆ व्यक्तवागिरबहुदॆंदू ऊहिसबहुदु.
 
 यावाग सर्वॆश्वरनु ताने विवस्वंतनिगॆ हेळिदॆनु ऎंदु तिळिसिदनो, आग सत्येश्वरने आगलू ईगलू सह अवतार माडिरबेकॆंदु एर्प ट्टितु. यद्यपि शास्त्रज्ञनादुदरिंद आतनिगॆ ई अवतारगळ विषयवु श्रुतवादु दागित्तु; आदरू ईग उपदेशिकनु सर्वेश्वरनागिरुवदरिंद अवतारविषयदल्लिरुव रहस्यगळन्नॆल्ला चॆन्नागि तिळियबेकॆंब आशयदिंद तिळिदिद्दरू तिळियदवनहागॆ प्रश्नॆ माडिदनॆंदु भाविसबहुदु. ईगलू कूड बहळ तिळिदवरु उपदेशिकरादरॆ महाज्ञातावादवरू कूड होगि केळुवदन्नु कंडिरुवॆवष्टे, आ कारणदिंद ज्ञानियाद अर्जुननु प्रश्निसिरबहुदु. आथवा अवतार विषयदल्लि कॆलवु शस्त्रागळु कॆलवु समाजदवरिगिरुवहागॆ अर्जुननिगिद्दरू इरबहुदु. ई शस्त्रागळु “निखिल हेयप्रत्यनीक” ऎंदारंभिसिद नाल्कु षष्ठंत पदगळिंद तोरि बरुत्तवॆ. हेगॆंदरॆ:-(१) इतर चेतनर जन्मजरादिगळन्नु होगलाडिसुव शक्तियुळ्ळवनु ताने अंतह अवस्थॆगळन्ननुभविसुवने ? स्वरूपतः आनंदनादवनु ई हेय जन्मवन्नु हॊंदुवने ? हागॆ हेय जन्मवल्लदिद्दरॆ, अवतारवेनु सत्यवे मिध्यॆये ?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It is not that this person (e, Arjuna) does not know the son of Vasudeva who is the speaker (before him) as the Lord of all For he (te, Arjuna) says later on "You are the Supreme Brahman, the Supreme Light and the Supreme Purifier All the rais proclaim You as the eternal, divine Purusa, the Primal God, the unborn and the all-pervading So also declare the divine sage Narada, Asita, Devala and Vyasa You Yourself also tell me so "(X 12-13)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord said
+
+Many, many births of Mine have passed, O Arjuna, and so is it with you also. I know tham all, but you do not know them.
+
+Though I am birthless and of immutable nature and although I am the Lord of all living entities, yet through My own Nature (Prakriti) I manifest out of My own free will.
+
+that Arjuna is unaware that the son of Vasudeva is the Lord of all. In 10.12 - 13 Arjuna says: 'You are the Supreme Brahman/Light/ Purifier and proclaimed by seers as eternal Divine Purusha / Primal Lord/Unborn/all-pervading .. Naarada, Asita. also proclaim so. You Yourself.. saying this'.
 </details>
 </details>
 
@@ -252,6 +293,13 @@ Here a purvapaksha arises - having known all these, why should Arjuna to get suc
 (२) सर्वॆश्वरनागि सर्वनियंतावादवनिगॆ, इतररिंद नियमिसल्प डुव जन्मादिगळ घटनॆयु हेगॆ ? (३) ताने सर्वज्ञनागि तनगॆ हिता हितगळन्नु चन्नागि तिळदवनु ई दुःख भाक्काद संसारिगॆ समानवाद जन्मवन्नॆत्तुवने ? अग्नि समानवाद ई संसारवन्नु स्पर्शिसुवदक्कॆ सर्वज्ञनेनु बालने ? अथवा अविद्यागृहीतनागि भ्रांतनागि कॆसरुगुंडि ऎंदु तिळियदॆ अंतह मानुष जन्म वन्नु एनादरू अवलंबिसिदने ? (४) सर्वॆश्वरनु सत्यसङ्कल्पनागिरुवाग सङ्कल्ल मात्रदिंदले “अण्णु आ्यग्रॆणर्ता हन्या मिर्च्छ हरिगणेश्वर” “ओ सुग्री वने, सज्जल्पिसिदरॆ राक्षसरे मॊदलादवरन्नॆल्ला ऒंदु बॆरळु तुदियिंदले कॊंदु बिडलु शक्तियुंटॆंदु” श्रीरामनु हेळिदहागॆ, समस्तवन्नू नॆरवेरिसिकॊळ्ळुव शक्तियुळ्ळवनु अवतारगळन्नॆत्ति नडॆसिकॊळ्ळबेके? लोकरक्षणार्थवागि ई हेय जन्मवन्नु हॊंदबेकॆ ? हागॆ नडॆसलु शक्तियिरुववनिगॆ ई अवतारगळु अनाव श्यकवल्लवॆ ? (५) ऎनादरू साधिसिकॊळ्ळुव प्रयोजनविद्दुदादरॆ सर्वेश्वरन
 
 अवतारगळन्नॆत्रि साधिसिकॊळ्ळबेकु ; अवाप्त समस्त कामनिगॆ याव प्रयोज नवू बेडदिरुवाग अवतारगळुताने एकॆ ? इत्यादि शस्त्रागळु अर्जुननन्नु बाधि सुत्तिरबहुदु, आदुदरिंदले कथमेतद्विजानीयां, नीने आवतारवन्नॆत्ति उप देशिसिदुदन्नु नानु हेगॆ इंतह शस्त्रागळॊंदू इल्लदॆ चन्नागि तिळियुवॆनो हागॆ उपदेशिसबेकॆंदु प्रार्थिसिरुत्तानॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It (ie, the same truth about Sri Krsna) was also often heard (by Arjuna) from Bhisma and others during the rajasuya sacrifice of
+
+Yudhisthira 17 and on similar occasions in sentences like this: "Krana alone is (the cause of) the origin and dissolution of all beings (and worlds). For this universe, containing things both animate and inanimate, was brought into existence and exists for the sake of Krana" (MB II 41 23). "For the sake of Krana" means that the entire universe is subservient to and derives its sustenance from Krapa and exists for His glory
 </details>
 </details>
 
@@ -375,6 +423,20 @@ which is established in this part of the Bhashya.
 इदरिंद अर्जुननिगॆ श्री कृष्णने सर्वॆश्वरनॆंबुदु सूचितवादुदरिंद, सर्वॆश्वरने आगलू ईगलू सह अवतारगळन्नॆत्ति ई योगवन्नु उपदेशिसिरबहुदॆंबुदरल्लू एनॊंदू विरोध विल्लवु, मत्तु ताने आगलू उपदेशिसिदुदु ऎंब स्मृतियु सर्वॆश्वरनिगॆ उंटागुवदरल्लू एनू विरोधविल्लवु. हीगिद्दरू “कथमेतद्विजानीयां” ऎंब प्रश्नॆयल्लि अर्जुनन आशयवेनॆंबुदन्नु नावु चॆन्नागि तिळियतक्कद्दु आवश्य कवु. आदुदरिंद, अप्रोच्यते - ई विषयदल्लि समाधानवन्नु हेळुवॆवु ऎंदु उपक्रमिसि तिळिसुत्तारॆ. अयं सार ई बहु श्रुतनाद अर्जुननु, वसुदेव सूनुं वसुदेव कुमारनागि जनिसिद श्रीकृष्णनन्नु भगवंतनॆंदु, जानातेव तिळिदे इरुत्तानॆ. एव ऎंब अवधारणदिंद ई विषयदल्लि संदेहविल्लवॆंदु ऎल्ल रू ऒप्पतक्कद्दॆंब भाववु. मेलॆ उदाहरिसिरुव प्रमाणगळन्नु विमर्शिसि नोडि दरॆ विवादक्कॆ आस्पदवे इल्लवॆंब भाववु. त्वमादौ प्रोक्तर्वाऎंदिरुवदरिंद लू, ईगिन कृष्ण जन्मदहागॆ हिंदॆये ऒंदु जन्मवन्नॆत्तिरबेकॆंबुदु ऎंतवनि गादरू गॊत्तागुत्तदॆ. आदुदरिंद जानातेव ऎंब प्रयोगवु. इल्लि श्रीकृष्णनिगॆ भगवच्छब्दवु सरियागि सल्लुत्तदॆ ऎंब भावदिंद श्री पराशररु(वि. पु. ६. ५.७७,७८) श्लोकगळल्लि उपपादिसिरुवहागॆ “सर्वकारण कारणनागियू संभर्ता”वागियू भर्तावागियू, रक्षकनागियू संहरावागियू हाड्गुण्यादि कल्याण गुणाकर नॆंदू हेय प्रत्यनीकनॆंदू हेळुवदक्कागियू हागॆ प्रयोगिसल्पट्टिरुत्तदॆ.
 
 शज्ञागळु हेगॆ ऎंदरॆ ओ श्रीकृष्णने (१) नीनु सर्वज्ञनु सक्कु चित ज्ञानशून्यनु मनुष्य जन्मक्कादरो सज्जु चित ज्ञानउंटु. (२) नीनादरो अकर्मवश्यनु, मनुष्य जन्मक्कादरो कवश्यतॆ युंटु (३) नीनु सत्य सनु, मनुष्य जन्मक्कॆ प्रतिहत सङ्कल्पवुंटु. (४) नीनु परिपूर्ण कामनु, मनुष्य जन्मदल्लादरो अपूर्ण कामत्ववू भग्न मनो रथत्ववू उंटु. (५) नीनादरो सर्वनियन्ता, मनुष्य जन्मदल्लि नियाम्य त्ववू उंटु. इंतह शागळन्नू मनस्सिनल्लिट्टु प्रश्निसिरबहुदॆंदू भाविस बहुदु. सर्वज्ञनाद सर्वॆश्वरनु ईतन हृदयवन्नु चॆन्नागि अरितवनाद प्रयुक्त इंतह सर्व शस्त्रागळु तॊलगुवहागॆ उत्तरगळन्नु दयपालिसिरुत्तारॆ. मुंदिन नाल्कु श्लोकगळिंद अर्जुनन यावयाव शस्त्रागळु तॊलगुत्तवॆंबुदु मुंदिन भाष्यदल्लि उपपादितवागिदॆ. १. मॊदलनॆय श्लोकवाद “बहूनिमे” ऎंबुदरिंद, कर्म परवशराद देवतॆगळिगू मत्तु मनुष्यरिगू समवाद अव तारवेनु इंद्रजालदहागॆ मिध्यॆयो अथवा सत्यवो ? मिध्यॆयल्लवु सत्यवे ऎंदु निर्धरिसल्पडुत्तदॆ. २. जन्मप्रकारवॆंताद्दु ? आग देहवेनु कर्मकृत वागि हेयरूपवादुदे ? अप्राकृतवादुदे ? कर्मवश्यवल्लदिद्दरॆ जन्मक्कॆ हेतु वेनु? सल्प मात्रदिंदले इल्लवे स्वच्छॆयिंद पुण्य पापगळन्नु परिग्रहिसुव दरिंदले ? ३. अवतारक्कॆ कालवु यावुदु ? पुण्यपाप विनाश कालवे ? अथवा धर्मादिगळिगॆ हानियुंटागिरुवकालवे ? ४. यावुवन्नुद्देशिसि अवतारगळु ? सुख दुःखोपभोगक्कागिये? इल्लवॆ साधु परित्राण मॊदलादवुगळिगागिये?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It may be said here (by way of reply as follows) Partha (s e, Arjuna) certainly knows this son of Vasudeva as the Divine Lord. But this 18 his intention, when, even though knowing (Him), he ques- tions as if he did not know (Him) Is the birth of the Lord of all, who is the opposite of all that is evil and the sole seat of auspicious qualities, who is omniscient, whose will is unfailingly true and all of whose desires are fulfill d (18 the birth of such a being) so as to be (1 e, to seem) of the same kind as that of the gods, men and others who are subject to the influence of karma, false like the illusions of magic and such other phenomena, or is it real? In case of (His) birth being real, what is the manner of the birth? Of what is (His) body made? What is the cause of the birth? When is the birth? For what purpose is the birth The significance of Arjuna's question is to be understood (1 this way) from the way in which it is answered (by Sri Krona) 16
+
+**Notes:**  
+167 The rajasuya is a great sacrifice which can be performed only by an emperor Arjuna's eldest brother, Yudhishthira, performed it after the subjuga. tion of all other kings The quoted verse is taken from the speech of Bhisma recommending the first honours to Krsna  
+188 Sri Krepa's answers indicate, because of His omniscience, the true significance of Arjuna's question The assumptions behind the question are hinted at in the description of Sri Kreps here as the Lord of all, the opposite of all that is evil, etc These are set out in the form of some syllogisms by the TC The Lord cannot really have any birth or body, because He is not subject to karma, because there is no other Lord to command Him, because His know. ledge is not limited, because His will cannot be obstructed, and because He has no unsatisfied desires From these arise the doubt that the Lord's incarnate form may be illusory
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Arjuna had heard times over from Bhishma and others that 'Krishna alone is the cause of creation etc.... the universe comprising sentient and insentient entities were created for Krishna's sake' ... The entire Universe is subordinate to Him i.e. it's there for His sake. Despite knowing that Krishna is the Bhagavaan, he queries Him as if he did not know Him. This explains the contradiction and his intention. Can the Lord, (akhilaheya prathyaneeka) the very antithesis of evil and shining with kalyaana gunas, onmiscient, with desires fulfilled, can He have a birth similar to gods, man etc ruled by Karma? Could it be an illusion or a magical show? If His birth is real, what is the mode, nature of His body, manner or His birth, the cause of His birth and its goal? The Lord responds justifying the mode of questioning thus: (4)
 </details>
 </details>
 

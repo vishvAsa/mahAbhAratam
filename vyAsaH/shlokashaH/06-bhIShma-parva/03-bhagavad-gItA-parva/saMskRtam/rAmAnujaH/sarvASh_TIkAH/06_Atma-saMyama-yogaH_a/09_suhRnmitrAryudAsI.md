@@ -80,6 +80,24 @@ The gist is that since for a Yogi who is only interested in attaining vision of 
 
 वनादवनु, योगाभ्यासार - आत्मावलोकनद अभ्यासक्कॆ योगाधिकारि यागुवदरल्लि, विशिष्टतॆ अतिशयवन्नु हॊंदिदवनागुत्तानॆ. अचेतनवाद कांचन मण्णु हॆंटॆ, इवुगळन्नु समवागि नोडुववने दुर्लभव. हीगॆ शत्रु मित्र रल्ल, साधु पापिगळल्ल, सम बुद्धि इरुवदू इन्नू दुर्लभवु ऎंदु हेळुवद क्कागि विशिष्यते ऎंदु प्रयोगिसिरुत्तारॆ. हीगॆ ऎरडरल्ल, समुद्धियुळ्ळ कर योगियु आग आत्मावलोकनद अभ्यासक्कॆ अर्हनॆंदु, आधिकारिविशेषणवु हेळल्प ट्टितु. मित्रशत्रुगळल्ल, द्वेष, बंधुगळल्ल, साधुपापिगळल्ल, समवागि वर्तिसु पदु तुंबा कष्टवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+9 He who is equal-minded towards well-wishers, friends, fues, those who are indifferent, neutrals, hateworthy persons, and relatives, and even towards the good and the sinful -he excels (in fitness for the practice of yoga)
+
+Wellwi-hers
+
+18 are those who wish well to one, respective of differ- ences in age Friends are wellwishers of the same age (as one is) Foes are those who wish evil (to one) on account of some particular
+
+cause. Indifferent persons are free from the both the feelings (of friendship and hostility) on account of absence of causes for both. Those who are even congenitally free of both (these feelings) are neutrals. Hateworthy persons are those that wish evil (to one) even from birth Relatives are wellwishers even from birth. The good are men devoted to virtue. The sinful are devoted to sin. On account of the self being the sole objective (of yoga) and on account of there being no help and no opposition (therefor) from well wishers, friends, etc, he who 18 equal-minded towards them excels 80 in the matter of fitness for the practice of yoga
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Yogin whose mind is sated with jnaana of the self and also the mutual difference of the self from Prakriti, who is established in self / whose senses are controlled / to whom earth, stone, gold look alike is known as "integrated".
+
+And further - Those well-wishers with no consideration of age are 'suhruths' of the same age are friends; those wishing ill are foes; having neither friendship nor enmity - the indifferent; incapable of friendship or enmity -neutrals; wishing good from birth- relations; devoted to virtue, good; and to sin are sinful; The end of Yoga being self,
+</details>
 </details>
 
 **साधवो** धर्म-शीलाः,  
@@ -138,6 +156,21 @@ Because of the self being the only end of Yoga, and because of there being no ga
 ज्ञानवृद्धिगॆ अंतवर सण्णवू, अदरिंद प्रयोजनवू आवश्यकवल्लवो ऎंदरॆ, इल्लि प्रकृतवादुदु, तानु ज्ञानवन्नु संपा दिसतक्क गुरु मॊलादवुगळ विषयवल्लवु, सामान्यराद साधुगळ विषयवु, अदू अल्लदॆ ईग हेळल्पडुवदु, ज्ञानवन्नु हॊंदि कर्मयोगद पराकाष्ठा दॆशॆयन्नु हॊंदिद अधिकारियन्नु कुरितद्दादुदरिंद आ चोद्यक्कॆ अवकाशविल्लवु. इंतह निष्ठॆयुंटादरॆ आतनु अत्मसाक्षात्कारवन्नु हॊंदि, भक्तियोग निष्ठनागलु संदेहविल्लवॆंब भाववु. ई श्लोकदल्लि विशिष्यते ऎंबुदक्कॆ बदलागि, निमुच्यते ऎंब पाठांतरवन्नु अच्करिसिरुत्तारॆ. ई श्लोक मत्तु हिंदिन श्लोकगळॆंडरिं दलू, आत्रोपासनॆगॆ यारु अधिकारि ऎंबुदन्नु हेळि, आत्मचिस्तनक्रमवु मुंदिन श्लोकगळिंद हेळल्पडुवदरिंद, समबुद्दियु लोषा कांचनदल्लू
 
 हागॆये मित्र शत्रुगळु, द्वेष बंधुगळु, साधु पापिगळु इवरुगळल्लि सह, कर्मयोगिगॆ इद्दुवादरॆ, अवनीग आत्मावलोकनद अभ्यासक्कॆ अर्हनॆंदु हेळुव प्रकरणवु. आदुदरिंद विशिष्टतॆ ऎंब पाठवे साधुवागि तोरुत्तदॆ. हिंदिन मूरु श्लोकगळिंदलू आताविन याथात्मज्ञानवु स्थिरवागि उंटागिदॆ ऎंबु दक्कॆ लक्षणगळु यावुवु ऎंबुदु हेळल्पट पु. ७नॆय शो नल्लि मनस्सिन जयवू, ८नॆय श्लोकदल्लि इंद्रियजयदिंद आ स्वाकांचनदल्लि समत्ववू, ऐहिकगळाशॆय जयवू, 5नॆय श्लोकदल्लि ऎल्ला जनरल्ल समभावदिंद द्वेषा सूयॆगळ मत्तु ममतॆय जयवू हेळल्पट्टवु. ई कॊनॆय जयवु तुंबा दुरभवादुदु ऎंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+280. Sri Sankara mentions a reading vmuchyate' for visisyate' T C. rejects the alternative vorsion for the reason that the context can be only about in advanced stage in fitness for yoga, when the vision of the self is imminent and even instruction from the good is not needed  
+281. Sri Sankara points out that the epithets ekali' and' rahası sthitaḥ' indicate the renunciation of the ascetic.  
+282. In yatachtäima, diman' is the mind, and chitta' refers to its thinking activity or to the mind as the thinking principle of consciousness (T C.).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+meaning no gain and no opposition from well-wishers etc, that Yogin looking upon all with the same eye 'excels' w.r.t. practice of Yoga.
+
+(9)
 </details>
 </details>
 </details>

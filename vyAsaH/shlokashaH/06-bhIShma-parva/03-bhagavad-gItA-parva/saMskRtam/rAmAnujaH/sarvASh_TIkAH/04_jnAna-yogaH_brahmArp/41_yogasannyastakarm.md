@@ -81,6 +81,20 @@ The word योग here means बुद्धियोग which was taught as �
 
 संभिन्न संशयं ऎंदु हेळुवदक्कॆ बदलागि, ज्ञानसभिन्न संशयं ऎंदिरु वदरिंद योग शब्दक्कॆ आर्पयोगद ज्ञाना॰शने अर्थवॆंबुदु सुस्पष्टवु आदुदरिंद योग शब्दक्कॆ आत्मावलोकनदॆंबर्थवू अल्ल, उपासननॆर्थवू अल्लवु. आ कारणदिंदले योगसस्यस्त करं ऎंब कर्मद स्वर सत्यगॆ वॆंबर्थवु कूडुवुदे इल्लवु. इदन्नु व्यापर्तिसि हेळुवदक्कागि “ज्ञानकार शापन्न काणं” ऎंब भाष्यवु. इल्लि कर्मानुष्ठानवन्नु माडुववने हेळ ल्पट्टने विना कर्नतागियु हेळल्पदलिल्लवु ; आगलि, योग शब्दवु ज्ञानयोग वन्नु बोधिसुत्तदॆंदु एकॆ हेळकूडदॆंदु आक्षेपिसिदरॆ, ईग ज्ञानयोगद प्रशंसॆय प्रकरणवल्लवु. कर्मयोगद प्रशंसॆय प्रकरणवु; एकॆंदरॆ योग मातिज्योद्द ऎंदु निगमनदल्लि युद्धक्कॆ एळु सावकाश बेड, ऎंदु हेळु वदरिंद ज्ञानयोगार्थवन्नु निराकरिसि हेळुवदक्कागि “यथोपदिनचा ज्ञानेन” ऎंब भाष्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+1 Karmas do not bind, 0 Arjuna (Dhananjaya), one who has given up action through yoga, whose doubts are cut away by knowledge and who is of a firm mind
+
+Countless karmas of the past which form the cause of bondage, do not bind him, who has, through the yoga as taught above,214 given up work, 215 that 18, whose work has assumed the form of knowledge who has cut away all doubts in regard to the self by the knowledge of the self as taught above and who is of a firm mind, that is, is atten- tive, with the mind fixed firmly on the purport of what has been taught
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** world, nor that beyond, not even
+
+One who through the instruction as above has renounced actions through Karma Yoga and who has torn to shreds 'all doubts concerning the self by the knowledge of the self and is of stable mind (unshakeable), such an one will not be bound by innumerable past Karmas causing bondage (41).
+</details>
 </details>
 </details>
 

@@ -35,6 +35,18 @@ title = "12 अध्यात्मज्ञाननित्यत्वन�
 
 भाष्यार्थवु :- आत्मनि ज्ञानं - आता विन विषयदल्लि सरियाद ज्ञानवु अध्यात्मज्ञान वॆनिसुत्तदॆ ; तनिष्कृतम् , अंतह ज्ञाननिष्ठॆये अध्यात्मज्ञान नित्यत्वं वॆंबुदरिंद हेळल्पट्टितु; तत्वज्ञानार्थचिन नम् ऎंदरॆ तत्वज्ञा प्रयोजनं य ननं - तत्र ज्ञानवे प्रयोजनवागि वुळ्ळ याव चिन्न नवो अदरल्लि निरतनागिरोणवु ऎंब भाववु. ज्ञायते अनेन आत्मा इति
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11 Constant meditation on the knowledge relating to the self, refler tion in order to attain knowledge of truth,-all this is declared to be the means for knowledge What 18 otherwise than this is ignorance
+
+stoudy
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Constant contemplation оп self- philosophical search for the absolute truth all these declare to be 11) knowledge and whatever is contrary to it
+</details>
 </details>
 
 ज्ञायते ऽनेनात्मेति **ज्ञानम्**, आत्म-ज्ञान-साधनम् इत्य् अर्थः।
@@ -57,6 +69,11 @@ title = "12 अध्यात्मज्ञाननित्यत्वन�
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 नं - इदे ज्ञानवु ऎंदु एकॆ हेळल्पट्टितॆंदरॆ, आनॆन - अमानित्वं ऎंदा रंभिसि, “तत्वज्ञानार्थ चित्रनं” ऎंदु पूरैसि हेळिद उपदेशदिंद आता ज्ञायते - आत्मस्वरूपवु वेद्यवागुत्तदॆ, इतिज्ञानं - आदुदरि॰द ज्ञानवु ; इदर तात्पर वेनॆंदरॆ-आत्मज्ञान साधनमित्यर्थः - आत्मयाथात्म स्वपनक्कॆ साधनवॆंब प्रायवु क्षेत्र संबंधिनः-क्षेत्र संबंधवु इदॆ?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Adhyaatma jnaana means the right knowledge about self, constant reflection to attain knowledge about truth- the knowledge by which the self is realised.
 </details>
 </details>
 
@@ -88,6 +105,16 @@ The group of attributes mentioned before, beginning with modesty etc., are those
 
 रि॰द अज्ञानवॆनिसुत्तदॆ. ई आमानित्वादिगुणगळ ज्ञानवल्लदॆ इरुव कॆलवु ज्ञानगळु, परमात्मनन्नु हॊंदुव उपायगळु, अदरिंदुंटागुव फलवू इवे मॊदलादवॆल्ला आत्मज्ञानव्यतिरिक्तगळादरू अज्ञानवॆंदु हेळलागुवदिल्ल वादुदरि॰द, आत्मज्ञानविरोधीत्य ज्ञानं ऎंब भाष्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+'Adhyātmajñāna' is knowledge relating to the self adherence to this reflection in order to attain knowledge of the truth, that 18, to be always absorbed in that reflection which has for its object the knowledge of the truth 658 Knowledge is this by which the self 18 known (te, realised) the meaning is that it is the means for the knowledge of the self To the self in association with the kşetra (body), it is only the group of qualities mentioned above, beginning with freedom from arrogance, which is helpful for the roulisa- tion of the knowledge of the solf All the products of the hşetra, which are other than this, constitute ignorance, because they are against the knowledge of the self
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The set of attributes, starting with 'amaanitva' covered before are helpful for aatmajnaana (knowledge about self) and all else about Kshetra contrary to these, constitute ignorance, as they are opposed to aatmajnaana (11).
+</details>
 </details>
 
 अथ "एतद् यो वेत्ति" (गीता 13।1) इति वेदितृत्व-लक्षणेनोक्तस्य क्षेत्र-ज्ञस्य स्वरूपं विशोध्यते --
@@ -102,6 +129,13 @@ Now, the nature of Ksetrajna, characterised as the knower in the stanza, 'He who
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ई अमानित्यादि गळिल्लदॆ मिक्क ऎल्ला क्षेत्र मूलक प्राप्तवागुव काव्यगळॆल्ला आत्मज्ञानक्कॆ विरोधियागुवदरिंद अज्ञानवॆंदु हेळिसिकॊळ्ळुत्तदॆ ऎंब भाववु. ई आत्म याथात्म ज्ञानवे ज्ञानवॆंदु एकॆ हेळल्पट्टितु ? ऎंदरॆ इदिल्लदॆ परमात्म ज्ञानवू, तच्चिननवू उंटागुवदिल्लवादुदरिंद ऎंदु तिळियतक्कद्दु, इदन्ने मुंदॆ १२नॆय श्लोकदल्लि हेळुत्तारॆ. ॥ ११ ॥ आत्म.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Now, the essential nature of the ksetraña (the individual self), who has been referred to in his character as the knower in the state- "Him who knows it ( e, the body)" (XIII 2), 18 thoroughly examined
+
+ment,
 </details>
 </details>
 </details>

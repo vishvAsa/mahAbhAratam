@@ -33,6 +33,18 @@ One who is not get his deep desire in sense objects by not establishing the mind
 
 [[६३-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[६३-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** the anger.
+
+[[६३-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 

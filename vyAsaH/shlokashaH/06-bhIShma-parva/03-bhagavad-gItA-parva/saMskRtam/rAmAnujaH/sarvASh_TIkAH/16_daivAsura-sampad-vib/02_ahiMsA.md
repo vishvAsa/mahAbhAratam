@@ -32,6 +32,18 @@ Either in vak, manas or kaa Either in vak, manas or kaaya ya –Injury caused by
 
 [[१-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[३-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** non injury, truthfulness, freedom from anger, renunciation, tranquility , aversion to fault finding, compassion for all Itving entities, freedom from desire, gentleness the sense of steady determination;
+
+[[३-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 **सत्यं** यथा-दृष्टार्थ-गोचर--भूत-हित-वाक्यम्।

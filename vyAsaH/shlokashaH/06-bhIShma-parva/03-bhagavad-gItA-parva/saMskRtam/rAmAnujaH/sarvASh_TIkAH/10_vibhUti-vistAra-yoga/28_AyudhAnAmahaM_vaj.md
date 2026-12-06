@@ -31,6 +31,18 @@ title = "28 आयुधानामहं वज्रम्"
 
 भाष्यार्थवु:- कुदुरॆगळ मध्यदल्लि अमृतोद्भववाद उच्चश्रव स्टागि नन्नन्नु तिळि ऎंदु हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[२९-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Among weapons, I am the thunderbolt ; of cows I am the Kamadhuk; I am Kandarpa (Cupid) the cause of progeny ; of serpents, I am Vaasuki ;
+
+[[२९-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 **धेनूनां** हविर्-दुघानां मध्ये कामधुक्; दिव्या सुरभिः।

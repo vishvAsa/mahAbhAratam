@@ -68,6 +68,20 @@ So, it cannot be accepted that such Vedas would teach one means which would only
 
 [[४६-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+\~
+
+45 The Vedas have for their subject to the three gunas 0 Arjuna, be free from the three gunas, free from the pairs of opposites, steadily fixed always in (pure) sattva, indifferent alike to fresh acquisitions and the saje- guarding of what has been acquired, and marked by self-control
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Those who cling so to sense enjoyment and material opulence are attracted by that speech (offering heavenly rewards) and are unable to develop the resolute will of a concentrated mind.
+
+The Lord responds presently to the following aspects: i) The fruits following from the rites prescribed in the Vedas which are endeavouring to save jivas are immeasurably small and these produce only new births ii) Is it proper to give up what is given in the Vedas?
+</details>
 </details>
 
 ॥2.45॥ त्रयो गुणाः **त्रैगुण्यं** सत्त्व-रजस्-तमांसि;  
@@ -105,6 +119,11 @@ The word Traigunya means the three Gunas - Sattva, Rajas and Tamas. Here the ter
 सत्त्व-रजस्-तमसाम् अत्र व्युत्क्रम-पाठः।  
 ततश् च क्रमाद् ऐहिकामुष्मिकापवर्गाभिलाषिण उपलक्ष्यन्ते।  
 **सत्त्व-प्रचुराणाम्** इति दृष्टान्ताभिप्रायः।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The expression, trasgunyam' stands for the three
 </details>
 </details>
 
@@ -172,6 +191,24 @@ And, Vedas are teaching what is good for all the different types of adhikaris.
 सत्वप्रचुर because you have surrendered unto me asking for ‘यत् मे निि तं श्रेयं तत् ब्रूहि शिषस्तेऽहं शाधि मां त्वां प्रपन्नम्’ – which shows सत्वप्राचुर्य. That is why here Krishna says ‘निस्त्रैगुण्यो भाव अर्जुन’. The words अर्जुन and अवदात are पर्याय शब्दs. अवदात means white, blameless, cleansed, pure, clean, excellent etc. And, सत्व is also addressed as शुक्ल and so by addressing him as अर्जुन the अधिकारिवैषम्य is shown.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+gunas-sativa, rajas and tamas (taken collectively) Heie by the word, 'traigunyam', are indicated the persons in whom sattva, rajas and tamas are prepon- derant The Vedas are concerned with these (persons) On account of their exceeding affection, the Vedas teach what is good to those in whom tamas preponderates, to those in whom rajas preponderates and to those in whom sattva preponderates Had they (te, the Vedas) not taught those (in whom tamas or rajas preponderates) the attainment of Svarga and such other fruits suitably to the gunas (preponderant in them), then, those persons, being averse to salvation, the fruit of sattva, on account of the preponderance of rajas and tamas (in them), and not knowing the means for the accomplishment of the results desired by them, would be overcome by their attachment to worldly desires, and having become involved with what should not be resorted to under the delusion of such things being worthy of acceptance, they would get lost 70 Hence the Vedas have for their subject the three
+
+gunas.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those who have acquired the three Gunas Sattva, Rajas and Tamas are known with respective epithets.
+
+Because of their great love for such persons, the Vedas propound what is good to those
+
+having preponderance of any one Guna.
+
+Since there will be persons with respective Gunas interested in liberation, being concerned about them, the Vedas teach the path for attaining the results desired.
+</details>
 </details>
 
 त्वं तु **निस्त्रैगुण्यो** भव।  
@@ -224,6 +261,16 @@ So can there be a विधि like this – सत्वं वर्धय. �
 एवं – If you are like this, then रजस् and तमस् will subside and सत्व will increase. So Bhashyakarar makes clear the meaning of Krishna’s teaching – you should not do anything keeping the gunas themselves as the objects in focus but if you practice निर्योगक्षेम and become आत्मस्वरूपान्वेषणपर as told, then you will automatically leave असात्विक-आहार-सेवन etc. and they will increase satva and other guns would subside, is the bhaava.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But do you become free from the three gunas Now you have the sattva preponderant in you that alone do you develop The meaning 18 "Do not become subjected to the preponderance of the three gunas in their state of intermixture. do not foster such preponderance
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Vedas say - Try to be free from an admixture of three Gunas but acquire sattva Guna in abundance - increase that alone (nithyasatthvastthaha).
+</details>
 </details>
 
 **निर्-द्वन्द्वः** निर्गत-सकल-सांसारिक-स्वभावः।  
@@ -259,6 +306,11 @@ Now the अधिकारिभेद is being made clear with a निदर�
 
 सर्वतः संप्लुतोदके उदपाने – उदपान means कूप, तटाक etc. – well or pond etc. पिपासोः यावान् अर्थः यावद् एव प्रयोजनं पानीयम् तावद् एव तेन उपादीयते न सर्वम्; - One who is thirsty will drink as much water is needed to remove the thirst and not all the water in the pond.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(Be) free from the pairs of opposites-rid, that is, of all the charac- teristics pertaining to worldly life (samsara) (be) steadily fixed always IN sativa that 18, become established in sattva, developed in a state of purity and freed from the mixture of the (other) two gunas If it he asked how (this is to be done), be indifferent alike to fresh acquisitions and the safeguarding of what have been acquired That is, give up the acquisition of objects which are external to the means for the real- sation of the self in its true nature and the safeguarding of such objects already acquired And then be marked by self-control that is, become an ardent seeker after the essential nature of the self Yoga 18 the acquisition of what is not obtamed, and Khsema the safeguarding of what has already been acquired.
 </details>
 </details>
 
@@ -304,6 +356,25 @@ This is also told elsewhere as असारम् अल्पसारं च �
 The dharmas of one varna, one ashrama is not upadeya for another varna or ashrama. That does not mean that Vedas should not tell them. Vedas being मातापितृसहस्रेभ्यो वत्सलतरं शास्त्रम्, tell everything useful for everyone. So, even if many things are told in the Vedas, a person should select those for his needs only and reject the others (in this case those which are मोक्षसाधनव्य तिरिक्त for a मुमुक्षु), is the bhaava.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In regard to you conducting yourself in this manner, the prepon- derating influence of rajas and tamas will be destroyed, and sativa will
+
+increase
+
+**Notes:**  
+72 Sri Sankara understands the term, Brahmana to mean an ascetio, while Sri Madhva takes it to mean one who has direct vision of the Brahman. Both take the stanza to mean that the fruits of ritu ls are included in those of knowledge
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The way to become 'nitthya satthvasttha' is by giving up 'Yogakshema': Yoga means acquiring what one does not have and 'kshema' is preserving what you already possess.
+
+This presupposes abiding in pure 'satthva'; do not acquire things not required for self-realisation and give up what you already have (which is not directed towards this).
+
+'Abandoning these is a must for an aspirant after the nature of self'.
+</details>
 </details>
 
 एवं वर्तमानस्य ते रजस्-तमः-प्रचुरता नश्यति, सत्त्वं च वर्धते।  
@@ -323,6 +394,11 @@ If you conduct yourself in this way, the preponderance of Rajas and Tamas will b
 न साक्षाद् गुणान् विषयीकृत्य तव किञ्चित् कर्तव्यं,  
 तेषां तु निर्योगक्षेमत्वात्मवत्त्वाभ्याम् असात्त्विकाहारादि-त्याग-हेतुभ्यां  
 स्वयम् एव यथार्हं नाशोन्मेषौ स्याताम् इति भावः।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, Rajas and Tamas awill be destroyed and Satthva will flourish (45).
 </details>
 </details>
 </details>

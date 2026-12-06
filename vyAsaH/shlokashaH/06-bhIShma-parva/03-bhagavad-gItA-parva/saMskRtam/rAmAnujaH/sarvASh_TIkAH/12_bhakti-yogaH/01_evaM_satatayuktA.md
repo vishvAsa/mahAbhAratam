@@ -68,6 +68,20 @@ Arjuna said: These are two types of spiritual aspirants who are contrasted thus:
 
 हेळिसिकॊळ्ळुव जीवात्मस्वरूपवन्ने, अदु एतक्कॆ अव्यक्तवॆंदु हेळिसिकॊळ्ळुत्तदॆ ऎंदरॆ, चक्षुरादि करणानभिव्यक्तं - बाह्य चक्षुस्से मॊदलाद इंद्रियगळिगॆ गोचरवागदे इरुव जीवात्म स्वरूपवन्ने, इल्लि अव्यक्तं ऎंबुदु अक्षर शब्दक्कॆ विशेषणवु. हागॆ तिळियदॆ, अक्षरंच उपासते, अव्यक्तंच उपासते ऎंदु बेरॆ बेरॆ उपासकरॆंदु भाविसुवदु सरियल्लवॆंदु तिळिसुवदक्कागि, तदेवच ऎंब प्रयोगवु. हीगॆ तेषां उभयेषां - अवरल्लि ऎंदरॆ ई ऎरडु विध उपासकरल्लि, के योगस मा ऎंदरॆ के स्वसाध्यं प्रति शीघ्रगामिनः - यारु तन्निंद ईग साध्यवादुदन्नु कुरितु ऎंदरॆ प्राप्यवन्नु शीघ्रवागि होगि सेरुवरु ? इत्यर्थ - ऎंब तात्परवु ; साध्यवॆंदरॆ प्राप्यवु. ई इब्बरु उपासकरुगळिगू प्राप्यवु तत् तुन्यायद प्रकार स्वल्प कालमात्र बेरॆ बेरॆयादुदरिंद स्वसाध्यं प्रति ऎंब भाष्यवु. ज्ञानिगॆ परमपुरुषनु प्राप्यवु. जिज्ञासुविगॆ परिशुद्धात्मस्वरूपवु प्राप्यवु. आदरॆ कॊनॆगॆ इब्बरिगू मोक्षवे ऎंदु तिळियतक्कद्दु. हीगॆ ऎरडक्कू कॊनॆगॆ ऒंदे फलविल्लदिद्दरॆ प्रश्नॆगॆ कार णवे इल्लवु. इल्लि मूरु विध उपासनॆयु हेळल्पट्टवॆंदु अर्थ माडलु मूरु यच्छब्दविल्लवु. ऎरडे इरुत्तवॆ. अव्यक्त शब्दवु प्रत्यगात्मनन्नु बोधि सुव प्रमाण उंटो ? ऎंदरॆ यमस्कृतियल्लि, 'पंचविशंक मव्यक्तं पड्डि॰शः पुरुषोत्तमः । एतज्ञात्वा विमुच्यने यतय श्यान बुद्दय” ऎंदु हेळिदॆ ऎंबुदागि श्री देशिकरवरु उदाहरिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID
+
+1 Those devotees who (desirous of besny) ever united (with You), worship You in this manner, and those who meditate on the indestructible and unmanifested (self) of these, who are the best kamers of the way to realisation
+
+Those devotees who, in this manner, that is, in the manner taught in such passages as " He who does work for Me" (XI 55) and (desirous of being) ever united with (You), that is, holding none other than You, the Lord, as the supreme object of attainment, worship You fully-(You) who are an ocean of endless qualities like grace, affability, omniscience, the ability to will the truth and others, and who are endowed with all sovereign power and those who meditate on the indestructible,588 that is the essential nature of the individual self and what is the same, the unmanifested, that is that thing whose nature does not become clearly manifest to the eyes and such other organs of external perception of these two, who are the best knowers of the way to realisation? The meaning is.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna inquired: Of the two types viz those, with minds constantly integrated with You, on You, and those who on the supreme Reality (the unmanifest supreme Brahman) which one has the greater knowledge of Yoga?
+</details>
 </details>
 
 **ये चाप्य् अक्षरं** प्रत्यग्-आत्म-स्वरूपं  
@@ -132,6 +146,25 @@ Madhva – avyaktam etc is lakshmi upasane. Question here is whether bhagavadupa
 रादिगळिल्लवादुदरिंद अक्षरशब्द प्रयोगवु. इदन्ने मुंदॆ हेळुत्तारॆ. *क्षरस्साणि भूतानि कूटस्टोक्षर उच्यते” ऎंबल्लि इदु स्पष्टवु. (गी, १५-१६)
 
 योगसमाः - योगिगळल्लि प्राज्ञरु यारु ऎंबर्थ उंटागुवाग, शीघ्रगामिनः ऎंदु हेगॆ अर्थमाडिदिरि ?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Who roach sooper their own goal?" For He (Sri Krsna) makes clear later in the statement, "I become before long. O Partha " (XII 7), that knowing best the way to realisations with reference to the speed (of attam ment) 59H
+
+siranaigaia—
+
+**Notes:**  
+587 Vide G 8. (16). The criterion for the superionts of bhabh-yoga, as ught in VI 47, 18 different. Verse 2]  
+588 According to Sri Sankara, the two classes of devotees dealt with here are those who meditate on vir pa and those who seek to realise the Nirguna Brahman the Absolute without attributes Sri Madhva understands by the akṣara and the ayakta Sri the divine consort of the Lord and the deity presiding over matter  
+589 In Vi 47 the superiority of the worship of the Lord is demonstrated on the ground of the superiority of the object of worship Here the difference between the quest for God realisation and the quest for self realisation as regarris rapidity of attainment is raised THE BRAGAVAD-GITA
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+But those who meditate on the un- -manifested, imperishable, that beyond sense-perception, all-pervading un- changing, fixed and immovable and common to all beings-
+
+Arjuna describes the two types of spiritual aspirants thus: First, as said in text 11.55: 'evam' meaning the 'one who for Me alone does all the Karmas or whosoever works for Me' and is ever longing to be integrated with You as the supreme goal; such persons adore You with absolute devotion - 'tvaam' signifying You with attributes of unlimited grace, beauty, approachability, Omniscience etc and the second, those who meditate on Akshara, the Imperishable- the pratyagaatma or the individual self which is the same as 'avyaktha' or unmanifest defined as that form without organs like eyes etc. Arjuna inquires of these two categories which one has 'greater knowledge of Yoga ?'- who will reach their goal sooner ?: later on we shall see in text 12.7 that He becomes their redeemer from the vortex of recurring births before it is too late, referring to the speed for reaching Him by the second category (1).
 </details>
 </details>
 

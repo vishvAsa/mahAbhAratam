@@ -43,6 +43,30 @@ Remembering this auspicious and wondrous dialogue between Sri Krsna and Arjuna, 
 
 संजयरु परमब्रह्मवित्तादुदरि॰द “ मानसे रम” ऎंदु श्रुतियल्लि हेळिरुव हागॆ आनंदिसुवरादुदरिंद, तम्म अनुभववन्नु तावे कृष्यामि ऎंदु हेळिकॊंडिरुत्तारॆ. इंतह अमोघानुभववु ननगे वेद्यवे विना धृतराष्ट्रनाद निनगॆ उंटागलारदु ; ऎंब भाववु. एतक्कॆंदरॆ इन्नॊंदु संदर्भदल्लि इदे संजयरे धृतराष्ट्रनिगॆ आतनल्लिरुव न्यूनतॆयन्नु प्रदर्शि सुवदक्कागि “मायां न सेवे भद्रंते न वृथाधरमाचरे । शुद्धभावं गतोभक्का शास्त्रावै जनार्दनं ” ऎंदु हेळिद महनीयरादुदरिंद इंतह आनंदवु ब्रह्मवित्तुगळाद संजयादिगळिगॆ विना साधारणराद धृत राष्ट्रादिगळिगिल्लवॆंब भाववन्नु ग्रहिसबहुदु. आदरू संजयरिगॆ धृतराष्ट्र नल्लिद्द प्रीत्यतिशयदिंद तनगुंटागिरुव आनंदवु निरतिशयवादुदु ऎंदु हेळिरुत्तारॆ. इदरिंद आतनिगॆ श्रीकृष्ण भगर्वारवरल्लि भक्तियु वृद्धि हॊंदलि ऎंबुदु परमभागवतर आशयवु सत्पुरुषर उद्देशवॆल्ला ऎल्लरू श्रेयस्सन्नु हॊंदलि ऎंबुदे, इंतह विषयवन्नॆल्ला ग्रहिसि, श्रीकृष्ण भगर्वा रवरिगॆ अर्जुननल्लिरुव प्रीत्यतिशयवु अमोघवागिरुवाग, अर्जुनादिगळल्लि द्वेष बुद्धियन्नु बिट्टु बिट्टु अवर राज्यगळन्नु अवरिगॆ ऒप्पिसि बिट्टु “वसेम रार्ज इहवीतशोकाः” ऎंबल्लि हेळिरुव हागॆ तन्न मगनिगॆ हितोपदेशवन्नु माडलि ऎंब आशयदिंद संजयरु ई रीति धृतराष्ट्रनिगॆ हेळुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+75 By the favour of Vydea have I heard directly the supreme seoret known as yoga, from Sri Krina, the Lord in association (with ausprorous qualities) teaching (14) in person
+
+By the favour of Vyasa, by the grace of Vyasa through getting supernatural eyes and ears, have I heard this supreme secret called yoga,47 from (Sri Krepa) the Lord in association (with auspicious quahties), that is, the Lord who is the treasure-house of knowedge. strength, overgnty, valour, power and glory, Himself teaching in person
+
+76 0 King, remembering over and over again this wonderful and holy dialogue between Sri Krana (Kesava) and Arjuna, I rejonce again. and again
+
+Remembering this holy 949 and wonderful dialogue between Sri Krona (Kesava) and Arjuna which was directly heard (by me) 1 rejoice again and again
+
+**Notes:**  
+946 The reference here is to the gift of supranormal vision conferred on Sanjaya by Vyles in order that he might be able to describe accurately the progress of war to the blind Dhrtaristra (M. B. VI. 2)  
+947 Because it leads to yoga, says Sri Sankara.  
+948. For yoga' in the sense of association with auspicious qualities, noe X. 7 above.  
+949. As it destroys ain even when merely heard (Sri Sankara)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O king remembering over and over again the wondrous and holy dialogue between Sri Krishna and Arjuna, rejoice again and yet again.
+
+Recalling the holy and wondrous dialogue, over and over again, between Sri Krishna and Arjuna, directly heard by me, I rejoice again and yet again (76).
+</details>
 </details>
 </details>
 

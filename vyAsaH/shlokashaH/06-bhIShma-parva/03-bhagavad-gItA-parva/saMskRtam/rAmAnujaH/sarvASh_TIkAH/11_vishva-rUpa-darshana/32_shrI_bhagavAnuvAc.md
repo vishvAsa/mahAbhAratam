@@ -94,6 +94,26 @@ This अवतारिका gives the summary of three slokas starting with �
 
 प्रवर्तिसिरुवॆनु, अतः-आ कारणदिंद, मत्सङ्कलादेव नन्न सङ्कल्प मात्र दिंदले त्यामृतेपि-नीनु इल्लदिद्दरू, ऎंदरॆ त्वदुद्योगादृतेपि- निन्न मूलक युद्धारंभादिगळिल्लदिद्दरू, आदरॆ पुरुष प्रयत्नगळु बेकागि कंडिरु वुदल्ला ऎंदरॆ अवुगळॆल्ला निमित्त मात्रवे ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+32 I am the reckoner. Time, causing the destruction of the world Fully developed, I am here engaged in directly destroying men Even without you, all these the warriors who remain in the enemy forces, shall cease to be
+
+Kala (time) is the reckoner, that which reckons (halayatı) 380 Reckoning the end of life of all those under the leadership of the
+
+sons of Dhitarastra, I am bringing about then destruction Filly developed with a terrible form, I am here engaged in directly destroying (samahartum) the bands of kings Hence, by means solely of My will and even without you that is even without any effort of yours. (all) these, the warriors who remain under the leadership of the sons of Dhrt.rastra in the enemy forces opposed to you they shall cease to be, that is, shall perish
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** sarve
+
+He, the Lord, is Kaala as He calculates the end of Dhritharaashtra's Son's lives (Kalayathi) and those that are led by them. By My will
+
+Therefore get up, fight and win glory. Conquering your enemies, enjoy a flourishing kingdom. They have already been put to death by My arrangement, and you, Arjuna, dexterous bowman, be merely an instrument.
+</details>
 </details>
 
 अतो मत्-सङ्कल्पाद् एव **त्वाम् ऋते ऽपि** त्वद्-उद्योगम् ऋते ऽप्य् एते धार्तराष्ट्र-प्रमुखास् तव **प्रत्यनीकेषु ये ऽवस्थिता योधाः,** ते **सर्वे न भविष्यन्ति** विनङ्क्ष्यन्ति।
@@ -136,6 +156,19 @@ In the next mantra it says – अयमस्मि जरितः पश्�
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ नीनु युद्ध वन्नु मुंदॆ नडॆसलि नडॆसदे इरलि, तानु अवरुगळन्नु कॊल्लिसुवदु सिद्धवॆंदाद नंतर, निन्न कैयिंदले हेगादरू माडि कॊल्लिसुव शक्तियु ननगुंटु ; नीनु ऒल्लॆ यादरॆ, इन्नु यार कैयल्लादरू नडॆसिबिडुवॆनॆंब भाववु. आदु दरिंदले मुंदॆ “निमित्त मात्रं भव सव्यसार्चि” ऎंदु उपदेशवु. धार्त राष्ट्रप्रमुखाः-धृतराष्ट्रन पुत्ररू संबंधिगळू इन्नू मुख्यरादवरॆल्ला, अर्जुननाद निन्न, प्रत्यनीकेषु ऎदुरिगॆ प्रतियागि निंतु युद्ध माडुवरल्लि, ऎंदरॆ, शत्रु पक्षदवरल्लि, ये अवस्थिताः योधा-याव युद्ध माडुववरु इरुत्तारो, ते सरो अवरॆल्लरू, न भविष्यंति इरुवदिल्लवु ऎंदरॆ विन नाशवागुत्तारॆ. काल शब्दवु अनेक धातुगळिंद व्युत्पत्तियन्नु हॊंदिद पदवु, अवुगळल्लि कॆलवन्नु ई पाद्मपुराण श्लोकवु उपपादिसिरुत्तदॆ. कालः कलित संपूर्णस्तद्दु णत्याज्जनार्दनः । संहारातृ वित्ताद्दा सत्वविद्रावणे नवा” इवुगळल्लि आयुः परिमितियिंद कलयति गणयतीति कालः-ऎंब व्युत्पत्तियु इल्लिगॆ समंजसवादुदागिरुत्तदॆ इवरॆल्लरू नियतवाद आयु सुळ्ळवरु, आयुस्सिन परिमितियु मुगिदुदरिंद ईग युद्धदल्लि अवरु मडियले बेकॆंब भाववु कालोस्मि ऎंबुदरिंद तोरिबरुत्तदॆ. ऋते पित्वा ऎंबुदन्नु नभविष्य ऎंबुदरॊंदिगॆ अन्वयिसि, नीनु एना इतररॆल्लरू नभविष्य-जीविसिरुवदिल्ल सायुवरु ऎंदु अर्थ माडुवदु समंजसवागुव दिल्लवु, नीनु ऎंबुदु इतर पांडवरिगू उपलक्षणवॆंदु भाविसिदरू, शत्रु पक्षदल्लि कृपादिगळु हतरागलिल्लवु ऎल्लरू हतरागलिल्लवादुदरिंद आ अर्थवु सरियल्लवु. नानु सल्पिसिरुवदरिंद, नीनु युद्ध माडलि माडदिरलि, अदु नडॆयले नडॆयुत्तॆयादुदरिंदलू, मुंदिन श्लोकद तस्मात्-ऎंब प्रयो गक्कू निमित्त मात्रं भव सव्यसार्चि-ऎंब उपदेशक्कू समंजसवाद हेतु वागुवदरिंदलू, श्री यतिवर्यर भाष्यवे समंजसवागिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+581 This means that the Lord has resolved upon their destruction (T C).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Do kill Drona, Bhishma, Jayadratha and Karna as also other brave warriors, who already stand destroyed by Me; do not be distressed; simply fight and you will surely conquer the enemies in the battle.
+
+and even without You I have started to destroy the groups of kings, assuming this form. All these hostile warriors will be destroyed (32).
 </details>
 </details>
 </details>

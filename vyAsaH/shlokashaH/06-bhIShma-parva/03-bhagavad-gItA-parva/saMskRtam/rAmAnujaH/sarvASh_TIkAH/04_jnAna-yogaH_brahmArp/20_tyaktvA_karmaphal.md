@@ -69,6 +69,20 @@ or support/shelter/base etc because such things cannot be given up. So whatever 
 
 भाष्यार्थवु :- करफलसं - इदु कर्मफलासवॆंबुदरर्थवु, कर्म योगदल्लि माडुव कर्मगळ फलदल्लि स्नेहवन्नु त्यक्ता 3 - बिट्टु, नित्यतृप्तः - ऎंदरॆ नित्य स्नात्मव - नित्यनाद तन्न आत्मनल्ले, तृप्तः - अदर स्वरूपज्ञान दिंद तृप्तनागि, इल्लि नित्यं तृप्तः सदा तृप्तनागि ऎंबर्थवल्लवु; हागॆ अर्थ माडलु याव हेतुवू इल्लवु, आत्म यापात्म ज्ञानवु कर्मयोगक्कॆ अत्या वश्यकवॆंदु स्थापिसुवुदु अपेक्षितवागिरुवाग, नित्य तृप्तः ऎंदर्थ माडुवदे समंजसवु. निराश्रयः ऎंदरॆ अस्थिर प्रकृता वाश्रय बुद्धिरहितः - अस्थिर वाद देहदल्लि आश्रयबुद्धियिल्लदवनागि, देहवरवॆंदू, आत्मनु नित्यवॆंदू, हीगॆ देहक्किंत आत्मा विलक्षणनॆंब ज्ञानवुळ्ळवनागि ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20. Even though intently engaged in action, he does nothing at all, who, renouncing attachment to the fruits of action, is contented with the eternal (self) and is without a sense of dependence (on anything else)
+
+Whoever carries out actions, renouncing attachment to the fruits of actions and contented with the eternal, that is, contented with his own self, and without a sense of dependence, that 18, free from the sense of dependence on the impermanent prakrts such a person, even though engaged whole-heartedly in work, does no work at all The meaning is that he is engaged in the practice of knowledge under the pretext of work,192
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He who, having totally given up attachment to the fruits of his actions, ever contented with the eternal self, and dependent on none , he does not act at all, though fully engaged in action from desire, having subdued his mind and intellect, giving up all objects of enjoyment, performing sheer bodily
+
+Elaborating this point the Lord says - Nithya trupthah' meaning the one who has relinquished attachment to the fruits i.e. devoid of dependence on Prakriti (body) and performs actions being satisfied with his own self, such a person though occupied in his actions, 'does not act at all'.
+</details>
 </details>
 
 **स कर्मण्य्** आभिमुख्येन **प्रवृत्तो ऽपि नैव किञ्चित्** कर्म **करोति**,
@@ -119,6 +133,11 @@ He is engaged in the practice of knowledge under the form of action.
 
 सेरिरुवदरिंद आगुव मुख प्रयोजनवेनु ऎंदरॆ इंद्रियगळिगॆ विपरीत प्रकृतिगळिल्लदॆ, अनुकूलप्रवृतिगळुंटागुवदरिंद ईतनु मा डुव याव करगळू मुंदक्कॆ पापपुण्यरूपदल्लि बंधिसुवदिल्लवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He is only busy in the 'practice of knowledge' as action (20).
+</details>
 </details>
 
 पुनर् अपि कर्मणो ज्ञानाकारतैव विशोध्यते --
@@ -133,6 +152,11 @@ Again, Karma, having the form of knowledge, is examined:
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आदुदरिंद मोक्षार्थिगॆ ई अकरदिंद कूडिद ऎंदरॆ आत्मयाथात्मज्ञानदिंद कूडिद आयोगवु उपायावागि विधिसल्पट्टिरुत्तदॆ ऎंबुदु तात्पर्यवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Again, the character of karma as having the form of knowledge 18 examined
 </details>
 </details>
 </details>

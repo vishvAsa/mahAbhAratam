@@ -60,6 +60,16 @@ Starting with सदृशं चेष्टते (33rd sloka), it was taught 
 
 योगदल्ले मनस्सन्नु दृढवागि इडबेकॆंदु हेळि, कर्मयोग प्रशंसॆ यन्नु मुगिसुत्तारॆ. एवं ईग उपदेशिसिद प्रकार, बुद्धरसि - बुद्दि गिंतलू, परं- प्रबलवादुदन्नु ऎंदरॆ कामवन्नु ज्ञानयोगक्कॆ विरोधि याद वैरियॆंदु, बद्धा - तिळिदु, इदु बुद्वा ऎंब प्रयोगदिंद सूचि तवादर्थवु, आत्मानं ऎंदरॆ मन - मनस्सन्नु, आत्मना ऎंदरॆ बुद्धियिंद करयोगेवस्थाप - इदु संस्तभ्य ऎंदु मूलदल्लिरुवदर र्थवु, दृढवागि निल्लिसि ऎंबर्थवु, ऎल्लि ऎंदरॆ प्रकरणात् कर्मयोगदल्लि इंतह प्रमादविल्लदुदरिंद कर्मयोगदल्लि निल्लिसि, एनं - ई मेलॆ हेळिद, कामरूप वाद, दुरासदं - निग्रहिसलु असाध्यवाद, शत्रुवन्नु, जहि - ऎंदरॆ नाशय नाशमाडु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+43 Thus, knowing that which is greater than the intellect and establi shing the manas with the help of the intellect (in karma-yoga), O mighty armed (Arjuna), kill this enemy which is in the form of desire and s difficult to be reached
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Thus Arjuna, knowing that which is higher than the intellect and fixing the mind with the help of intellect in Karma Yoga , kill this enemy in the form of kaama-roopam dhuraasadham (43) desire, which is difficult to overcome
+</details>
 </details>
 
 **एवं बुद्धेर्** अपि **परं** कामं ज्ञान-विरोधिनं वैरिणं **बुद्ध्वा**
@@ -106,6 +116,11 @@ and establishing the mind by means of the intellect in Karma Yoga,
 
 ई अध्यायक्कॆ कर्मयोगवॆंदु हॆसरु कॊडल्पट्टिरुत्तदॆ; हागॆये ई गीता शास्त्रवू, योगशास्त्रवॆंदू हेळल्पट्टिरुत्तदॆ. इदू अल्लदॆ प्रतियॊंदु अध्यायां त्वदल्लि याव सतियु विचारिसल्पट्टितॆंदु तिळिसुवदक्कागि अर्जुनविषाद यो गोनाम क्षेत्रक्षेत्रज्ञ विभागयोगोनाम” मत्तु “दैवासुर विभागयो गोनाम” इत्यादिगळन्नु काणबहुदु. इल्लॆल्ला योग शब्दक्कॆ याव अर्थवन्नु हेळबहुदु ऎंब संदर्भदल्लि योग शब्दद नानार्थवन्नु परिशीलिसि “योगस्सन्न हनो पायध्यानसङ्गति युक्तिषु ”ऎंब निघंटुवन्ननुसरिसि यावयाव संद र्भदल्लि याव अर्थवु सरिहोगुत्तदो अवुगळन्नु इट्टु कॊळ्ळबहुदु. योग शास्त्र शब्दक्कॆ ध्यानशास्त्र वॆंदु अर्थ हेळबहुदु. अध्यायगळल्लि प्रतियॊं दक्कू योगवॆंबर्थदल्लि संहननवॆंदादरू अर्थमाडबहुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, knowing desire, which is greater than the intellect, to be the enemy opposed to juana-yoga and fixing the manas (or ātman) in karma-yoga with the help of the intellect (or ätman), kill, that is, des- troy this enemy which is in the form of desire and is difficult to be reached 162
+</details>
 </details>
 
 एनं **काम-रूपं दुरासदं शत्रुं** **जहि** नाशयेति।
@@ -149,6 +164,17 @@ The sum and substance of third chapter is summarized using Bhashyakarar’s very
 पप्प तिरुनारायणपुरं विजयराघवशरनिंद रचिसल्पट्ट श्रीमदाचार हृदयान्वेषिणी
 
 ऎंब अर्थ तात्पर्यगळु समाप्तवादवु. श्रीमते निगमांत महादेशिकायनमः
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+162 Sri Madhva also takes the same view as Sri Ramanuja in regard to the two senses in which the word, atman', 18 used in verse 43. Sri Sankara interpreta the verse as teaching that the self is to be fixed in the self
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+With the understanding that the desire is even higher than intellect and it to be the enemy of Jnaana Yoga and setting the mind through intellect in Karma Yoga, kill this enemy viz desire, which is difficult to overcome (43).
 </details>
 </details>
 </details>

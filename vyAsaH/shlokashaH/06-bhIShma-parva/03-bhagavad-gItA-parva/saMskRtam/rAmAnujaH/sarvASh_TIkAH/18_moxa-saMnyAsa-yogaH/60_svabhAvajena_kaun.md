@@ -59,6 +59,24 @@ For, heroism is the duty of a Ksatriya born of his nature. Impelled by your own 
 
 नीनु नडॆसदिद्दरू प्रकारांतरदिंदागलि युद्ध माडुवि ऎंबुदु अपि शब्दा र्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+60 Bound by the duty arising from your innate disposition and having indeed no self-control, you will, O Arjuna (Kaunteya), do that which, out of ignorance, you demre not to do.
+
+The duty, indeed, of the Ksatriya, arising from his innate dis- position, is heroism Bound by your own duty namely, heroism, arising from your innate disposition and on account of it alone losing self-control, you yourself, stung by the taunts of enemies, will carry on the fight--which (fighting), now, out of moha that is, ignorance,2 von do not desire (to carry on)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O son of Kunthi, that action too which you are not willing to undertake through ignorance-bound by your own duty born of your nature, you will be compelled to act all the same.
+
+resolve
+
+A kshathriya's natural duty is to be heroic.
+
+You will lose self- control foced by taunts of your enemies; when impelled by your own duty born of your nature, you will be compelled to fight them, although right now out of ignorance you don't wish to do (60).
+</details>
 </details>
 
 सर्वं हि भूत-जातं सर्वेश्वरेण मया पूर्व-कर्मानुगुण्येन प्रकृत्य्-अनुवर्तने नियमितं, तच् छृणु --
@@ -73,6 +91,11 @@ All beings have been ordained by Me to follow their Prakrti acired by their prev
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आ प्रकारांतर यावुदु ऎंबुदन्नु परै र्धष्रणम सहमानः ऎंदु व्यक्तपडिसिदरु; नीनु वीरक्षत्रियनु; युद्ध माडदिरुवदरिंद निन्नन्नु हेडि ऎंदु प्रबलवागि निंदिसुवरु, अदन्नु नीनु सहिसुवदिल्लवु, युद्धवेनो नडॆयुवदु सत्यवु; नानु हेळिदागले युद्ध माडिद्दरॆ नन्न अनुग्रहवु इरुत्तित्तु; अदन्नु कळॆदुकॊंडु अनंतर युद्ध माडुवदु हेगायितु ऎंदरॆ नीरॆल्ला प्रवहिसि होदनंतर आड्डलागि कट्टॆयन्नु कट्टिद हागायितु, नीनु युद्ध माडियू नन्न प्रसन्नतॆयन्नु कळॆदुकॊळ्ळुत्तीये, अंतू नीनु ईग युद्धवन्नु माडुव देनॆ १ सत्यवु. अदु हेगॆ ऎन्नुत्तीयो ? नन्न प्रेरणॆये, क्षत्रियनाद निनगॆ हागॆये, ऎंदु मुंदिन श्लोकदल्लि व्यक्तपडिसुत्तारॆ. ॥ ६० ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+All the hosts of embodied beings have indeed been ordained by Me to follow (the promptings of) the prakrts in accordance with their previous karmas Hoar about it
 </details>
 </details>
 </details>

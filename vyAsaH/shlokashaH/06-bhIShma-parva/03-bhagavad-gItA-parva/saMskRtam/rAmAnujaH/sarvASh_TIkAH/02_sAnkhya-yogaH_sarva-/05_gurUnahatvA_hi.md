@@ -30,3 +30,15 @@ Than killing these noble-souled teachers, it is in this world by far nobler to s
 
 [[४-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** It is better to live by begging in this world than to kill these noble elders . If I were to kill my teachers, however degraded they may be for desiring worldly gain, would be enjoying only the blood - stained pleasures .
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>

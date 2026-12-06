@@ -34,3 +34,15 @@ Things are now viewed in another way :—
 
 [[८-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** I am the pure odour in the earth, I am the brilliance in the fire. I am the life in all things and I am penance in all ascetics.
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>

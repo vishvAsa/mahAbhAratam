@@ -48,6 +48,20 @@ Among those who cheat, of those which are prone to cheating, I am the gamble of 
 
 भाष्यार्थवु:- छलं कुश्वतां – मोसवन्नु माडबेकॆंदिरुववर इदु छलयतां-ऎंबुदरअर्थवु, छलास्पदेषु शत्रुविगॆ पराजयवन्नु माडुवदक्कॆ अवकाशविरुव अक्षादि लक्षणं पगडे आटादि शब्ददिंद इस्पीटाट कुदुरॆ जूजु क्षेत्र धन मॊदलाद रूपदल्लिरुव तमहम् जूजाटवू नाने, इल्लि जूजा टक्कॆ प्राशस्त्रवु एतरिंदॆंदरॆ, आ आटदल्लि मग्ननादवनिगॆ अनेक संदर्भगळल्लि तन्न सर्वस्ववू स्वल्पवू प्रयासविल्लदॆ अर्जुनादिगळिंदुंटादहागॆ नाशवागुवदरिंद ऎंदु ग्रहिसतक्कद्दु जेत्यां जयो जयापेक्षॆयिंद प्रयत्न माडुव वर, जयो जयवूनाने; व्यवसायिनां - व्यवसायात्मक बुद्धि युळ्ळवर व्यवसायो - व्यवसायवू नाने.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+36 In relation to (the transactions of) the deceitful, I am gambling. I am the splendour of the splendid I am (the) victory (of the victorious). I am (the) industry (of the industrious) I am the mental vigour of those possessed of mental vigour.
+
+In relation to those that practise fraud, among all (their) transac- tions which are the grounds of fraud, I am gambling,525 such as 18 characterised by dice-play, etc I am the victory of the victorious I am the industry of the industrious The mental vigour of those possessed of mental vigour is high-mindedness
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Among the deceitful (cheats), I am gambling; I am the splendorous glory among the brilliant. I am the victory, I am adventure; I am the goodness of the magnanimous.
+
+Among those who are deceitful, the cheats who want to defeat, I am gambling.
+</details>
 </details>
 
 जेतॄणां **जयो** ऽस्मि; व्यवसायिनां **व्यवसायो** ऽस्मि;
@@ -62,6 +76,11 @@ I am the victory of those who achieve victory. I am the effort of those who make
 <details><summary>वेङ्कटनाथः</summary>
 
 तेजस्वि-सत्त्ववच्-छब्दयोः पूर्वोत्तरयोस् तेजस्-सत्त्वाभ्याम् अवरुद्धत्वात् तत्र जय-व्यवसाय-शब्दयोर् अन्वयानौचित्यात् तद्-उचितौ जेतृ-व्यवसायि-शब्दौ पूर्वापर-च्छाययार्थाक्षिप्ताव् इत्य् अभिप्रायेण **जेतॄणां व्यवसायिनाम्** इति चोक्तम्।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I am victory of those who have achieved victory.
 </details>
 </details>
 
@@ -89,6 +108,20 @@ I am the magnanimity of those who possess magnanimity of mind.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि मूलदल्लिरुव जेत्यणारि व्यवसायिनां ऎंब पदगळॊंदिगॆ अन्वयिसिरुवुदक्कॆ कारणवु मेलॆये सूचिसल्पट्टिरुत्तदॆ. सवशां - सत्ववुळ्ळवरल्लिरुव सत्ववू नाने सरि; सत्य ऎंदरॆ महामनं • परम सात्विक भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+525 The importance of gambling is due to its capacity to seize the entire wealth of a person easily and without transgressing dharma (T C)  
+526. The jedna mentioned here relates to the supreme end of life, as in V. P. (VL. 5. 87) (TO).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I am the endeavour of those who endeavour.
+
+I am the goodness of those with magnanimous bent of mind (36).
 </details>
 </details>
 </details>

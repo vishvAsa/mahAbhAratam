@@ -40,6 +40,18 @@ Whatever body It acires, and from whatever body It departs, the lord of the sens
 
 याणीत्यत्राह
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8 Whatever body the ruler (or the self) acquires and from whatever body st departs, it goes on its way, taking these (senses) (with it), as the wind (moves along, taking away) perfumes from their place
+
+Whatever body it acquires and from whatever body it departs, in respect of these (bolies), this ruler of the senses goes on its way, taking (with it) these senses along with the subtle elements,75%
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The jivaatma, which is the controller of the body, carries Its different conceptions of life ( mind and senses) vaayur gandhaan ivaashayaath (8) from one body (and again
+</details>
 </details>
 
 **वायुर् गन्धान् इवाशयात्** --  
@@ -62,6 +74,23 @@ Just as the wind takes away scents with subtle parts from flower-garlands, sanda
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अन्यत्र संयाति - बेरॆ कडॆगॆ संचरिसुत्तदो, तत्वदित्यर्थ8 - अदर हागॆये निर्याण कालदल्लि ई जीवात्मनु, तन्न नियाम्य वर्गक्कॆ सेरिद इंद्रियगळन्नु भूतसूक्ष्म दॊंदिगॆ बहु सूक्ष्मरूपदल्लि धरिसि दवनागि, धमादि मार्गदल्लि हॊरटु होगुवनु ऎंबुदु तात्परवु, वायुवु हेगॆ कण्णिगॆ काणदे इरुव अति सूक्ष्म परिमळ द्रव्यगळन्नु ग्रहिसि ऒंदु कडॆ यिंद इन्नॊ॰दु कडॆगॆ संचरिसुवनो, हागॆये कण्णिगॆ काणदिरुव स्थि यल्लि ई जीवात्मनू इंद्रियगळन्नू भूत सूक्ष्मवन्नू अति सूक्ष्मस्थिति यल्लि ग्रहिसिये प्रयाण माडुवनॆंब भाववु. इल्लि यच्छरीर माड्कॊति ऎंबुदरिंद, शरीरवन्नु स्कूलरूपदल्लि हॊंदुवदक्कॆ आरंभक रूपवाद स्थितियु हेळल्पट्ट स्त्रीगर्भकोशदल्लिरुव सूक्ष्म दशॆयल्लि ई अणुवाद आत्मनु सूक्ष्मगळाद इंद्रियगळन्नु भूत सूक्ष्मदॊंदिगॆ हॊंदिये इरुव नॆंबुदू हेळल्पट्टितु. हीगॆ इंद्रियादिगळिगॆ नियामकनागि ईश्वरनागिरु वदरिंद विषयोपभोगगळिगागि ई इंद्रियगळन्ने अनुकूलपडिसिकॊळ्ळुव नॆंदु हेळल्पट्टितु इल्लि कवियु ईश्वर शब्दवन्नु स्वारस्यदिंद इंद्रियगळन्नु सन्मार्गदल्लि दुर्मार्गदल्लो प्रवर्तिसुवहागॆ माडलु चेतननिगॆ निय मिसुव शक्तियुंटॆंदु हेळिदुदॆंदु भाविसदॆ, ईश्वरशब्दक्कॆ परमात्मनॆंदु अर्थवन्नु माडिबिट्टरुत्तारॆ. हागॆ अर्थ माडिरुवदरिंद ९ नॆय श्लोकदल्लि विषयानु पदेवते ऎंबुदक्कॆ परमात्मने विषयोपभोगगळन्नु माडु त्तानॆंदू १० नॆय श्लोकदल्लि परमात्मनिगॆ उत्त मणवन्नू हेळबेका गुत्तदॆ. “तयोरन्यः पिप्पलं स्वद्वत्ति अनश्न न्न न्यू अभिचाशीति” ऎ: ब श्रुत्यर्थवन्नु मरॆतु हागॆ अर्थ माडिरुव हागॆ तोरुत्तदॆ. इदु देहात्माभि मानवुळ्ळ दुस्थितियन्नु हेळुव प्रकरणवु ; अदन्ने मुंदॆ १० नॆय श्लोकदल्लि विवढा नानुपश्यनि ऎंदु परितापदिंद निंदिसुत्तारॆ,
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+as the wind (moves along, taking) the perfumes from their place The meaning is that in the manner in which the wind takes perfumes along with subtle parts from flower-garlands, sandal, musk and other sweet-smelling substances from their place, that is, from their abodes, and moves on elsewhere-in that way.
+
+says
+
+In regard to what indeed these organs of sense are, Ho (Sri Krya)
+
+**Notes:**  
+753. Sri Sankara says that these words indicate the Lord's pity for the miserable state of the deluded.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Just as the wind carries with it scents from flower-garlands, sandal, musk etc so also the self on its way to the next body takes with It from the departed body the senses and subtle elements (different conceptions of life) (8).
 </details>
 </details>
 </details>

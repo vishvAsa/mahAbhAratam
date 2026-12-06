@@ -34,6 +34,20 @@ He whose understanding is, on all sides, without attachments, concerning fruits 
 
 कर्क - करयोगवन्नु आनुष्ठि सुववनु, नैष्कर सिद्धिं अधिगच्छति ऎंदरॆ परमां ध्याननिष्ठां ज्ञानयोगस्यापि फलभूतामधिगच्छति - सरो ष्टवाद भक्तियोगदल्लि ऎंदरॆ उपासनदल्लि निष्ठॆयन्नु अधिगच्छति - हॊंदुवनु. आ उपासनॆ निष्ठॆयु ऎंताद्दॆंदरॆ ज्ञानयोगस्यापि फलभूतां-ज्ञानयोग दिंदलू कूड फलरूपदल्लि उंटागुवंताद्दु ; अंतह भक्तियोग निष्ठॆयन्ने हॊ॰दुवनु ऎंब भाववु. सन्ना सेनाधिगच्छति ऎंदरॆ कॆलवरु ज्ञानयोग दिंद हॊंदुत्तानॆंदु अर्थमाडिरुत्तारॆ. हि॰दॆय कूड कुरुकव तस्मा न तं ऎंदू “ करज्यायोह्य करण” ऎंदू “कवहि संसिद्धि मास्थिता जनकादयः” “श्रेर्या स्वधरू निगुणः परधरा नु ता” ऎंदू हेळिरुवदक्कॆल्ला विरुद्धवाद अभिप्रायवागुत्तदॆ. सन्ना स त्यागशब्दगळिगॆ हिंदॆ विमर्शिसि हेळिद शास्त्रार्थक्कू विरुद्धवागुत्तदॆ. कल्मयोगक्कागलि, ज्ञान योगक्कागलि फलवेनो ऒंदे. ऒंदे, भक्तियोगनिष्ठा प्राप्तिये फलवु ऎंब भववु. हागॆ उंटागुव फलवु यावुदु ऎंबुदन्नु व्यक्तपडिसुत्तारॆ. - नक्ष माणध्यानयोगावां - मुंदॆ हेळल्पडुव भक्तियोगप्राप्तियन्नु, अधि गच्छति - करयोगनिष्ठनू ज्ञानयोगनिष्ठनहागॆये हॊंदुत्तानॆ. आ उपा सनक्कॆ अर्हतॆयु एतरिंद उंटागुत्तदॆ ऎंदरॆ हेळुत्तारॆ. सय करोप रति रूपां सवस्त्रगळाद इंद्रियगळ उपरतिरूपवाद भक्तियोगनिष्ठॆ यन्नु हॊंदुत्तानॆंब तात्सरवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+49 One whose mind is without attachment everywhere, who has conquered his mind and who is free from longing (after a sense of agency and such other things), attains through (the threefold) renunciation, success in (realising) the state of being free from all activity (of the sense-organs) (during meditation on the self)
+
+Or whose mind is without attachment everywhere, that is, in regard to fruits and such other things, who is self-controlled, that Is, has conquered his mind who, by thinking over the agency of the Supreme Person, is free from longing in regard to the sense of agency of the self, and who is thus associated with the sannyasa which has been conclusively shown to be identical with tyaga-uch a person, performing works, attams success in (realising) the state of being free from all activity 908 The meaning is that he attains supreme steadtaste sin meditation which is the fruit of even jñana-yoga; he gains the attainment of the yoga of meditation (dhyana-yoga) which consists of the cessation of the activity of the sense-organs and which 18 to be described hereafter
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** son of Kunthi, learn from Me only briefly as to how one has attained perfection ; attains the self (brahman
+
+'Sarvathra' meaning disinterested in fruits; 'jithaathma' meaning having conquered the mind; that one who is free from attributing agency to the self but contemplating on the Supreme Person's agency, is 'equipped with Sannyaasa which is declared to be same as Thyaaga; such an one, 'performing action' attains Supreme perfection crossing all activity he attains Dhyaana Yoga (Yoga of meditation) comprising stoppage of sensory activity, which will be described now: (49).
+</details>
 </details>
 
 परमां ध्यान-निष्ठां ज्ञान-योगस्यापि फल-भूताम् अधिगच्छतीत्य् अर्थः।

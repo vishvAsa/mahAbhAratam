@@ -91,6 +91,20 @@ Whatever acts such as the study of the Vedas, sacrifices, austerities and gifts 
 
 आदुदरिंद तत्
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+25. Acts of sacrifice and austerity as well as various acts of gifting are done without desiring frunts by the seekers of final release, after uttering 'tal'
+
+Those acts of the study of the Vedas, sacrifices, austerities and giving away gifts, which are done without desire for fri its by those of the first three castes who seek final release are denotable by the word, 'tat', which refers to the Brahman, on account of their being the means for the attainment of the Brahman For it 18 well known that the word, 'tat', is one that refers to the Brahman, as may be. indeed, made out from the following "(He 18) sah, vah, kah, kım. yat, tat, padam anuttamam" (M B XIII 254 93) 837 Thus, the connection of 'tat' has been stated to be based on the fact that the study of the Vedas, sacrifices and similar works are to be indicated by the word, 'tat', when they become the means of attaining final release The connection with the word, 'tat' of the three (higher) castes also arises olely because of their following the study of the Vedas and other works in the manner described
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Without desiring rewards, those who perform sacrifices, austerity and make gifts, with the appellation of 'Tath', seek release.
+
+Without expecting any returns whatever sacrifice, austerities, giving gifts are performed by people belonging to the first three varnas seeking release, all these are named 'tath' with reference to Brahman.
+</details>
 </details>
 
 > स वः कः किं यत् तत् पदम् अनुत्तमम् (वि॰ सह॰ ना॰ 91)
@@ -158,6 +172,19 @@ A question arises that even then the anvaya of TAT for all three varnas indicate
 
 न्यायवॆंब भाववु. मूलदल्लि यज्ञतपःक्रियाः ऎंदु इष्टु मात्रवे हेळिद्दरू, वर्णिकरिगू, वेदाध्ययन दानादिगळिगू उपलक्षणवॆंदु अभिप्रायवन्नु तिळिसिसुदन्ने मुंदिन एवं ऎंब वाक्यदिंद समर्थनॆ माडि हेळुत्तारॆ. एवं ई परियल्लि, मोक्षसाधन भूतानां-मोक्षक्कॆ साधन गळाद, वेदाध्ययन यज्ञादीनां वेदाध्ययन यज्ञवे मॊदलाद इल्लि आदिपददिंद दान तपस्से मॊदलादवुगळु हेळल्पट्टवु ; इवुगळिगॆ तच्छब्द निर्देशतया-तच्छब्दवन्नु हेळुव संप्रदायविरुवदरिंद, तच्छब्दान्वय उक्त तच्चब्बद संबंधवु हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Then, in order to teach the manner in which the word 18 linked with these, He (Sri Krana) describes the way in which the word, 'sat', 18 derived in the world
+
+**Notes:**  
+837 These are names of the Lord given in the Prayer of a thousand names, occurring in the Mahabharata Paridara Bhatta, a beloved disciple of Sri Ramanuja, thus explains them in his commentary on it "Sah, He, who gives to these (devoted) from their childhood knowledge about Himself through the fame acquired by such knowledge amongst all val, He in whom all things dwell and who dwells in all things, bak, He who shines even when dwelling amid dirty things; ku He, who is sought after by all unconditionally in order to attain their desires; yat, He who strives for their protection; tat, He who in- creases knowledge and devotion to Himself, and padah anultamah, He who is their supreme object of attainment"
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The term 'sath' connotes Brahman as in the passage 'He is Sah, vah, kaḥ, kim, yath, Tath, Padam, Anutthamam.
+</details>
 </details>
 
 त्रैवर्णिकानाम् अपि तथा-विध-वेदाध्ययनाद्य्-अनुष्ठानाद् एव  
@@ -180,6 +207,11 @@ The connection of the term Tat with the three stations is shown because of their
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इदु मोक्षार्थिगळाद ब्राह्मण रिगू अवरु माडुव फलाभिसंधिरहित करगळिगू, अवरुगळ वेदाध्ययनगळिगू, मात्रवे संबंधिसिदुदल्लवु ; ऎल्ला मोक्षार्थिगळाद वर्णिकरिगू संबंधि सिदुदु ऎंदु व्याख्यान बरॆयुत्तारॆ. वर्णिकानामपि ब्राह्मण क्षत्रिय वैश्यरिगू कूड, तथाविध वेदाध्ययनाद्य नुष्ठानादेव अंतह वेदाध्य यन यज्ञ दान तपस्सुगळ रूपवाद अनुष्ठानदिंदले, तच्छा स्वयः तत ऎंब शब्दद संबंधवु, उपपन्न-समंजसवादुदे मोक्षकांक्षिभिः क्रिय ऎंब प्रयोगवु मूलदल्लिरुवदरिंदलू, अदक्कॆ भाष्यवागि मोक्षसाधन भूतानां ऎंब श्री यतिवरर सूक्तियिरुवदरिंद, ई यज्ञ दान तपस्सुगळे साक्षात्तागि मोक्षसाधकगळॆंदु भाविसतक्कद्दल्लवु ; परंपरया इवुगळु साधनवॆंदु श्री देशिकरवरु हेळिरुत्तारॆ. अदु बेगॆंदरॆ हिंदॆ ११नॆय अध्यायदल्लि श्री कृष्ण भगर्वारवरु “ नाहं वेदै र्नतपसा नदानेन नचेज्यया । शक्य एवं विध द्रष्टु, दृष्टवानसि मां यथा ” ऎंब श्लोकदल्लि बरी कर योगमात्रदिंदले मोक्ष प्राप्तियिल्लव; हागॆये श्री निगमान्य देशिकरवरु, अवर न्यायसिद्दांजनदल्लि “ कापि न केवलं ज्ञान समुच्चितं वा मुक्ति हेतुः ” करॆ योगवु तानेयागली ज्ञान योगदिंद सेरिद्दरेयागली उपायसाधनगळे विना बरी अवे मोक्षक्कॆ हेतुवल्लवॆंदु अप्पणॆ कॊडिसिरुत्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Since the term 'sath' also connotes the study of Vedas, its association with the three varnas practising Vedas is apparent (25).
 </details>
 </details>
 

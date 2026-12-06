@@ -22,6 +22,7 @@ Duryodhana went to his acharya – what he did – he did not do namaskara, abhi
 Pandavas had 7 akshouhini and kauravas 11 akshauhini sainya, he says so. It is formed by drupada’s son, your shishya and a very intelligent dhrushtadyumna –. (He knows that Bhishma and Drona were kind of biased towards Pandavas)
 
 </details>
+
 </details>
 
 दुर्योधनः स्वयम् एव भीमाभिरक्षितं पाण्डवानां बलम्, आत्मीयं च भीष्माभिरक्षितं बलम् अवलोक्य,  
@@ -107,6 +108,20 @@ All the sounds (Sa ghoshah) sounded one after another, pierced through (vyadaara
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु-“दृष्टातु पांडवानीकं ऎंदु आरंभिसि, “भवन्न सत्व एवहि” ऎंब ११नॆय श्लोकांत्यदवरॆगू मुख्याभिप्रायवन्नु व्यक्तपडिसुत्तारॆ: “दुय्योधननु स्वयमेव ताने प्रत्यक्षदल्लि, भीमाभिरक्षितवाद पांडवर बलवन्नू मत्तु आत्मीयं च - तन्नदाद, भीष्मरिंद रक्षितवाद बलवन्नू, अवलोक्य नोडि, तस्य बलस्य - आ भीमनिंद रक्षितवाद बलक्कॆ, आत्म विजये - आत्मकरक विजये - तन्नन्नु जयिसुव विषयदल्लि, पराप्ततां - ऎंदरॆ साकागिरुव संपू र्णतॆयन्नू, आत्मीयस्य बलस्य - तन्न स्वंतवाद (दुरोधनन) बलक्कॆ तद्वि जये-आ पांडव बलवन्नु जयिसुव विषयदल्लि, अपराप्त तां - न्यूनतॆयन्नु आचाराय निवेद्य . तन्न आचारराद द्रोणरल्लि ऒदगिरुव कष्टवन्नु विज्ञापिसि कॊंडु, अन्न षणोभवत्, अंतः विषादयुक्तनादनु.” आदरॆ, उद्योग परदल्लि ५५नॆय अध्यायदल्लि दुद्योधनने अधैर्यदिंदिरुव तन्न तंदॆयन्नु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+2 Moved by the sight of the army of the Pandavas in battle-arrayle, King Duryodhana approached his preceptor (Drona) and sard (these) words
+
+“ Duryodhana, after personally surveying the army of the Panda vas, protected (1 e, led) by Bhima, and his own army, protected te. led) by Bhisma, informed his preceptor (Drona ) of the adequacy of his (Bhima's) army for conquering his (te Duryodhana 's) and the inade- quacy of his own army for victory against them, and became despon- dent within himself Seeing his grief, and in order to bring about joy in him,18 Bhisma engaged himself in making the lion's roar and the blowing of (his) conch And by means of (other) conchs and kettle- drums, (he) raised an uproar which challenged victory Then, hearing that uproar, both (Sri Krsna) the Lord of all the gods, who was (then acting as) the charioteer of Arjuna, and (Arjuna) the son of Pandu, who was the knight within the chariot, blew, from within the mighty chariot which could be a fit instrument for the conquest of the three worlds, their divine conchs, the illustrious Pañcajanya and Devadatta making the three worlds tremble Then Yudhisthira, Bhima and others blew their own conch-shells severally Thet ( terrific) uproar tore asunder the hearts of your sons headed by Duryodhana The sons of Dhitarastra thought, 'The army of the Kurus is even now lost "14
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (1.19):** The uproarious sound resounding
+
+Seeing Duryodhana rather despondent, Bhishma in an effort to cheer him up, roaring like a lion, blew his conch and got his men to blow their conchshells and kettle drums - the combined sound appeared like a tumultous uproar of victory. Hearing this and seated in the superb chariot capable of winning the three worlds,
 </details>
 </details>
 
@@ -257,6 +272,32 @@ Or since he said सेनयोरुभयोर्मध्ये, this can a
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु ततः ऎंदारंभिसि, देवदः ऎंबुववरॆगू भाष्यवन्नु बरॆ युत्तारॆ: ततः - अनंतरदल्लि, तं घोषवाकर - आ धार्तराष्ट्रर सेनॆय घोषवन्नु केळि, सश्वरेश्वरः- इदु माधव शब्दक्कॆ व्याख्यानवु, ब्रह्मरुद्रादि समस्तराद ईश्वररिगू स्वामियाद, पुरुषसूक्तदल्लि परतत्ववु नारायणनॆंदु हेळि,आतनु यारॆंब व्यवस्थॆयल्लि “श्चते लक्ष्मीश्च प” ऎंदु हेळि शिय पतित्ववु स्वरूप निरूपक धरवादुदरिंद, आ माधवनु सत्येश्वरेश्वरनॆंदु व्याख्यानमाडिदरु. आतनीग पार्थसारथिः - अर्जुननिगॆ लीलासारथियागिरुव श्रीकृष्णनु; आतनू मत्तु रथीच रथदल्लि कूतिरुव, पांडुतनयः - पांडुविन मगनाद अरु ननू, तैलोक्य विजयोपकरणभूते- इदु महति ऎंबुदर व्याख्यानवु, बरी गात्रदल्लि दॊड्डदॆंब अप्प मात्रवल्लवु, महिमॆयल्लि दॊड्डदॆंदु हेळुवदक्कागि मूरु लोकद विजयक्कू कूड कारणभूतवाद, महतिष्यंदने महत्ताद रथदल्लि, स्थित् - इरुवरागि, त्रैलोक्यंकंपय- मूरु लोक वन्नू शंखध्वनियिंद नडुगिसुववरागि, इदरिंद शत्रु पक्षदवरू नडुगिदरॆंदु हेळ बेकादुदिल्लवॆंब भाववु श्रीमत्पांचजन्यवॆंब मत्तु देवदत्तवॆंब, दिव्यगळाद तम्मतम्म शंखगळन्नु, प्रदद्मतुः-ऊदिदरु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus spoke Sanjaya to Dhrtarastra who longed for their
+
+Victory
+
+**Notes:**  
+3 "See, O master, this great army of the Pandavas, arranged for battle by your intelligent disciple, the son of Drupada Here are men af valour, skilful in welding the bow and equal to Bhima and Arjuna in battle--Yuyudhana, Varāta and Drupada the master of the great chariot 11 5 Dhristaketu, Cekitana and the valorous King of Kasi, Purugit, Kuntrbhoja and Sarbya the best of men 6 And the mighty Yudhamany, the manly Uttamaujas, (Abhi- manyu) the son of Subhadra, and the sons of Draupadi-all of them masters of the great chariot 70 best among Brahmins, learn also of those who are distinguished among us and are the commanders of my army I shall mention them to you by name by way of enumeration  
+8 Yourself, Bhisma, Karna, the war-winning Krpa Asvatthāman, Vakarna, as also the son of Somadatta  
+9 And many other heroes who have offered their lives for my sake, who have various kinds of arms for close fighting and missiles, and who are all competent in the art of war  
+9 Dhrtarastra blindly hoped for his son's victory Sanjaya direct reply to his hopes is given in XVIII 78  
+10 The tu in I 2 implies a change of mood on the part of Duryodhans after seeing the opposite army in battle array (T C)  
+11 The master of the great chariot' or the maharatha is one defined as knight who from a great chariot in the battle field can successfully attack 10,000 archers on foot Verse 19]  
+13 Salyanayan' in 12 is taken as to bring about ', not as bringing about'. Vide Páyans (111 2123)  
+14 The rendig of the heart of Durvedhana is seen in the collapse of hia confidence (T ( ' )
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+and keep it there till I have had a close look at those who are standing and eager to fight, and know with whom I must engage in this great trial of arms.
+
+Let me see those who have gathered here to fight in this battle in order to please the evil-minded son of Dhritaraashtra.
+
+Arjuna and the Lord of all lords, Sri Krishna, blew their divine conchshells Paanchajanya and 'Devadhattha' respectively, which shattered, as it were, the three worlds.
 </details>
 </details>
 
@@ -426,6 +467,11 @@ Also, Brahmopadesha is normally done in एकान्त – though there were
 इल्लि दिव्यवाद अग्नि दत्तवाद रथवू, अदरल्लि अग्रस्थानदल्लि सरेश्वरनु कुळितु दिव्य शंखवन्नु ऊदोणवू, अरुनादि गळू दिव्य शंखगळन्नु ऊदोणवू, अद्दु ननिगॆ कपिरूप ध्वजवू, हीगॆ ऎल्लवू दिव्यवादुदागि शत्रु पक्षक्किंत वैलक्षण्य हेळिदुदरिंद, संजयनु हेळुव उत्तर वाद “ यत्रयोगेश्वरःकृष्ण यत्र पार्थो धनुद्धरः ” ऎंदु जयसूच कद अभिप्रायवु इल्लियू तोरिबरुत्तदॆ.
 
 भाष्यक्कॆ अर्थवु-ततः - अनंतरदल्लि, युधिष्ठिर भीमसेनादिगळु, स्वकी र्या - तम्म तम्म शंखगळन्नु, पृथक् पृथक् प्रदद्दु- बेरॆबेरॆयागि ऊदि दरु. धार्तराष्ट्ररादरो भीष्मरु ऊदिद ऒडनॆये ऎल्लरू ऒट्टिगॆ सहसैवाभ्य हन्नन वॆंदु हेळिरुवदरिंद शत्रु हृदयक्कॆ अष्टु भयोत्पादनवागलिल्लवु. पांडवर सैन्यदल्लियादरो शंखगळू बहु प्रख्यातियुळ्ळवुगळागिरुवदरिंद अवुगळिगॆल्ला हॆसरुगळिद्दुदरिंदलू, बेरॆ बेरॆयागि तुंबा कालवु घोषविद्दुद रिंदलू भवत्पु त्राणां हृदयानि बिभेद - ओ धृतराष्ट्रने निन्न मक्कळाद दधनादिगळ हृदयगळन्नु आ घोषवु बेधिसितु ; “कुरूणां बलं - कौर
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Then Yudhishtira, Bhima and others blew their respective conches. The combined sound produced by them sent the hearts of your sons, Duryodhana and others, who thought 'our power is almost nullified'- thus spoke Sanjaya to Dhritharaashtra who had enquired from him about the victory news of Kauravas (12 - 19).
 </details>
 </details>
 </details>

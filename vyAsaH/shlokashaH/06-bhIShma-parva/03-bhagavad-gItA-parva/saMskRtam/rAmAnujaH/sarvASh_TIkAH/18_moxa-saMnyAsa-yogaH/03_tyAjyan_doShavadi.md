@@ -33,6 +33,13 @@ llall
 
 भाष्यार्थवु. हिंदिन श्लोकदल्लि कॆलवरु स्वरूप त्यागवॆंदू, इन्नु कॆलवरु स्वरूपत्याग कूडदु ; शास्त्रदल्लि हेळिरुवदु फलत्यागवॆंदू विवा दवु; ई श्लोकदल्लि करगळु प्रवृत्ति धर्मगळागि दोषयुक्तवॆंदू इन्नु कॆलवरु दोषयुक्तवल्लवॆंदू, विवाद तोर्पडिसुत्तारॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Sages contend that all actions must be renounced as evil; others declare that works like sacrifices, penance and gifts should not be given up
+
+[[५-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 एके मनीषिणः कापिला वैदिकाश् च तन्-मतानुसारिणो रागादि-**दोषवद्** बन्धकत्वात् सर्वं यज्ञादिकं कर्म मुमुक्षुणा **त्याज्यम्** इत्य् आहुः।
@@ -98,6 +105,19 @@ Sloka
 बहुदॆंदु व्याख्यान माडल्पट्टिदॆ. बंधकत्वात्-पुनः पुनः बंधक लक्षण वुळ्ळवुगळादुदरिंद सत्वं यज्ञादिकं कर-समस्तवाद यज्ञवे मॊद लाद करवु, मुमुक्षुणा-मोक्षार्थियिंद, त्याज्यमिति-बिडलु योग्य वॆंदु, प्राहुः हेळुत्तारॆ.
 
 कापिल सिद्धान प्रकार यज्ञद पशुहिंसॆयु निषिद्दवु ; आदुदरिंद अंतह सिद्दानानुसार यज्ञादिगळु बंधकगळु. इन्नु कॆलवरु वाक्यजन्य ज्ञान उं टागि उपासनदल्लि प्रवरिसिरुवनिगॆ करगळु बंधकगळागुवदरिंद यज्ञादिगळु कूडदॆंदु हेळुवरु. इन्नू कॆलवरु प्रपन्ननिगॆ संध्यावंदनादिगळू संच महा यज्ञगळू, यावुवू आवश्यकविल्लवॆंदू अभिप्राय पडुवरु. मनी षिणः ऎंदु श्लाघिसिरुवाग वेदबाह्यरॆंदु अर्थमाडबहुदो ऎंदरॆ वेद प्रामाण्यवन्नु ऒप्पिकॊंड ईशावास्यादि उपनिषत्तुगळू, श्री विष्णु पुरा णादि स्मृतिगळू, ब्रह्मसूत्रवू ऎल्लवू, हागॆये ई ग्रंथदल्लि मुंदिन ४नॆय श्लोकवन्नारंभिसि हेळुव भगवद्वाक्यगळू हीगॆ ऎल्लक्कू विरोधवाद कर स्वरूप सन्ना सवन्नु हेळुत्तिरुवाग कापीरन्नु एकॆ अदे गुंपिनल्ले सेरिस कूडदु ऎंदु भाविसि हेळिद मातागिरुत्तदॆ. आदुदरिंद मॊदलु वेदबाह्य राद कापिलरन्नू, अनंतर वैदिकाश, वेदप्रमाणवन्नू ऒप्पिकॊंडू वेद विधिगळिगॆ विरोधवागि अर्थमाडुव वैदिकरॆंदू प्रयोगवु. आदरॆ अवरु गळु पंडितरु हेगॆ ऎंदरॆ रागादि दोषद हागॆ बंधकगळु ऎंदु हेळिदुद रिंद. आदरॆ शास्त्रगळल्लि कण्मस्वरूप त्यागवु कूडदु ऎंदु विधिसिरुत्तदल्ला, बंधकगळल्लद हागॆ हेगॆ अनुष्ठिसतक्कद्दु ?, अवुगळ अनुष्ठान विधियु मोक्षा र्थिगॆ हेगॆ ऎंदु परिगणिसिद सिद्धानवादुदरिंद अपसिद्दावॆंब भाववु. अथवा करव प्रकृतिय विजृंभणॆयु ; प्रकृतिय संबंधविरुवदरिंदले बंधकवॆंब भाववादरू आगबहुदु. आदरॆ बुबुक्षुविन करवू परम भाग वतनागि सिरक्ति भावदल्लिरुव मुमुक्षुविन करवू ऎरडू ऎंदिगादरू ऒंदे आदीते ?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+3. Some sages declare that (all) works are to be given up as being full of evil, and others that the works of sacrifices, giving of gifts and austerities should not be given up
+
+Some wise men, that is, the followers of Kapila and those follow- ers of the Vedas who accept his opinions, declare that all works, includ- ing sacrifices and similar rites, should be given up by one aspiring after salvation, as they (te, the rites), being full of desire and similar evils, tend to bind Other learned men declare that works like
+
+Rcrifices etc should not be given up
+
+**Notes:**  
+846 Kapila in the founder of the Sankhya system of philosophy in which it is held that hurting and killing animals in sacrifices make sacrifices evil Sankara also thinks that there is a reference here to the Sankhya system He goes on, however, to insist that the discussion here relates only to those to whom the performance of karmas is obligatory and not to the nannyians According to Sri Madhva, the reference here is to the giving up of the fruits of works and not to the giving up of works themselves Hence these wise men do not essentially differ from the Lords teachings  
+847 Sri Sankara takes this to refer to the threefold division according to the gupes.
 </details>
 </details>
 

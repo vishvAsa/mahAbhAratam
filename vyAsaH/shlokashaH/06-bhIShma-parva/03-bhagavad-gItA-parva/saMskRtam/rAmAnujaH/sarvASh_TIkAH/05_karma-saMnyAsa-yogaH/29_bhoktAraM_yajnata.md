@@ -77,6 +77,22 @@ The word सर्वे also indicates that not just those who are devoted to �
 
 सुवदरिंदलू, आतनु परम सुहृत्तु. ई लोकद सुहृत्तु इष्टॆल्ला ऎंदिगू माडनु, परम सुहृतादुदरिंदले नीररन्ना यदिंद तनगॆ समानवाद आनंद वन्नु कॊडुवनॆंब भाववु. अ॰तह सुहृत्तिन आराधनॆयु ई कर्मयोगवु ऎंब तात्पर्यवु. इन्नू ऒंदु विधवागियू श्रियःपतियु परम सुहृत्तु, हेगॆंदरॆ भक्तियि॰द ऐहिक सुखवन्नु बेडिदरू अदन्नू परमोदार भावदिंद कॊट्टु बिडुवनु; अदरल्लि सुखदॊंदिगॆ द.ःखवु मिश्रवागिरुत्तदॆ.आदुदरिंद नमगॆ हितवु यावुदु अहितवु यावुदु ऎंबुदु तिळियदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+29 Knowing Me as the enjoyer of all sacrifices and austerities, as the Great Lord of all the worlds, and the friend of all beings, he attains peace
+
+Knowing Me as the enjoyer of all sacrifices and austerities, as the Great Lord of all the worlds and as the friend of all beings, he attains peace, that is, attains happiness even while performing karma-yoga 'Him who is the Great Lord of all the worlds' means Him who is the Lord of all the lords of the worlds'. For it 18 said in the Śruti: "Him who is the Highest Lord, being the greatest of all the lords" (Svet Up VI 7) Knowing Me as the Great Lord of all the worlds and as the friend of all and regarding karma-yoga as of the nature of My worship, he becomes engaged in it happily Such 18 the meaning All (creatures), indeed, strive to please a friend
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Having known Me in reality as the enjoyer of all sacrifices and austerities the Supreme Lord of all the worlds, and the benefactor (friend) of all beings, My devotec attains peace.
+
+The Lord states in the next text that the Karma Yoga thus described supplemented by performing both the obligatory and occasional rites, which results in meditation (yoga), 'is easy to practice'.
+
+He attains happiness during the performance of Karma Yoga knowing Me as the enjoyer (bhoktr) of all sacrifices / austerities, sarva loka Maheshvara, and as a friend of all creatures.
+</details>
 </details>
 
 **सर्व-लोक-महेश्वरं** सर्वेषां लोकेश्वराणाम् अपि ईश्वरम्;  
@@ -105,6 +121,11 @@ The word सर्वे also indicates that not just those who are devoted to �
 स्वामियन्नाश्रयिसि समस्त भरवन्नू आतनल्लिट्टु बिट्टरॆ, “यद्धितं मनु देवेश सदाज्ञापय माधव ऎंदु प्रार्थिसिदरॆ, ताने नमगॆ सर्व हितवन्नू ताने एनॊंदू प्रति प्रयो जनापेक्षॆयिल्लदेने माडुवनु. हागॆयू परम सुहृत्तॆंब भाववु. हीगॆ माडदॆ ऐहिकवन्नु कोरिदरू, आ भगवंतनन्नु आश्रयिसिद सुकृतवु उत्त रोत्तर परमनिश्यस्सिगेने कारणवागुत्तदॆ; आदुदरिंदलू परम सुहृत्तु.
 
 ई अध्यायवु कर संन्यास विषयवादुदॆंदु हेळल्पट्टिरुत्तदॆ. करसंन्या वॆंदरॆ, विहितवागि इतिकर्तव्यतारूपगळाद कर्मगळ संन्यासवु ऎंबर्थवु ऎंदिगू अल्लवु. अ॰तह कृत्याकरण दोषवु भगवन्नि ग्रहक्कॆ गुरिमाडुत्तदॆ. आदुदरिंदले माडलेबेकॆंदु मुंदॆ १८नॆय अध्यायदल्लि “यजो दान तपन न त्या जं कार्यमेव तत्” ऎंदू “न हि देह कृतां शक्यं त्य कं कर्माण्य शेषतः” ऎंदू हेळिरुवदरिंदलू कर्मसंन्यास शब्दक्कॆ कर्मगळ स्वरूप परित्यागवॆंबर्थवु ऎंदिगू अल्लवु. एकॆंदरॆ श्री याज्ञवल्करु “विहितस्याननु आना न्नितस्य निषेषणात् । अनिग्रहचैयाणां नरः पतन मृच्छति” ऎंदु हेळिरुत्तारॆ. हागॆये इन्नू अनेक प्रमाणगळुंटु; अवुगळल्लि कॆलवन्नु उदाहरिसुवॆवु :- वेदोदितं स्वकं कर्म नित्यं कुराद तन्सितः । तब्बि कुर्श्व यथा शक्ति प्रति परमां गति” (मनु); वेदोदितानि काणि न करोति दिने दिने ।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Svestaasvatara Up. says 'Him (6.7)...... the Lord of all the worlds'.
 </details>
 </details>
 
@@ -155,6 +176,20 @@ Shankaracharya says Narayana is Sarveshvara
 नावु प्रत्यक्षदल्लि कंडिरुवॆवु ; हीगिद्दरू अदैत सिद्धानिगळु ऒंदानॊंदु अवस्थॆयल्लि एहित कर्मगळ परित्यागवन्नू माडबहुदॆंब अनुमतियन्नित्तिरु त्तारॆ; आचारदल्लि अनेकरिगॆ मॊदले ममतॆये इल्लवु; हीगिरुवाग ई अभिप्रायवु कुणियुव कालिगॆ गॆज्जॆयन्नु कट्टिद हागागुवदिल्लवे ? इष्टु दूर इल्लि बरॆयलु कारणवेनु ऎंदु केळबहुदु. मुंदॆ १८नॆय अध्यायदल्लि कर्म संन्यास शब्दक्कॆ हीगॆ अर्थवन्नु कॆलवरु माडिरुत्तारॆ. अदु सर्वात्मना शास्त्र सन्नुत वाद अर्थवल्लवु. अदन्ने इल्लि स्वल्प मट्टिगॆ उपादिसि हेळित.वॆवु. हागादरॆ ई अध्यायक्कॆ करसंन्यासवॆंब हॆसरु एतक्कॆ? ऎंदरॆ कर्मयोगक्कॆ प्रतिद्वंद्वि यागि “संन्यासं कणां कृष्ण पुनर्योगं च शंससि”. ऎंब अर्जुनन प्रश्नॆ यिंदलू “तयोस्तु कर संन्यासात् कर्मयोगॆ विशिष्यते” ऎंब भग वदुत्तरदिंदलू हीगॆ प्रयोगगळिरुवदरिंद ज्ञानयोगवॆंबुदे अर्थवु ; इद रल्लि अनुमानविल्लवु. ई ज्ञान योगवु आत्मानुभव फलवन्नु क्षिप्रदल्लि कॊडुवदिल्ल वॆंदु इदरल्लि निराकरिसिरुवदरिंद कर्मसंन्यासवॆंब हॆसरन्नु ई अध्यायक्कॆ कॊ ट्टिरुत्तारॆंदु हेळबेकागुत्तदॆ. आदरॆ ई अध्यायवु ज्ञानयोगवन्नु निराकरिसि करयोगद प्रशंसॆयागिरुवाग कर्मयोग प्रशंसा योगवॆंब हॆसरन्नु कॊड तक्कद्दे अथवा निराकरिसिद कर्म संन्यासवाद ज्ञानयोगवॆंब हॆसरन्नु कॊड तक्कद्दे ऎंब आक्षेपवु निरुत्तरवागुत्तदॆ. हागादरॆ ई अध्यायगळिगॆ नामकरण ई वन्नु माडिदवरु श्री व्यासरे ईचिनवरे ऎंब संदेहवू उंटागुत्तदॆ. आदरॆ अनेक विशिष्टा दैत सिद्धानिगळु अच्चु हाकिरुव ग्रंथगळल्लि “कर्मसंन्यास योगोनाम” ऎ॰दे इरुवदरिंद ई नामकरणवन्ने अक्ष्मीकरिसि अर्थवन्नु हेळबेकागिरुवदरिंद करसन्यासवॆंबुदरिंद प्राज्ञ प्राज्ञनाद कर्मयोगिय अनुसंधानप्रकारवन्नु हेळुव अध्यायवॆंदु अर्थमाडि, प्रकृतियाद देहवु माडुत्तदेविना तानु माडुवदिल्लवॆंब ज्ञानवु कर्मयोगिगॆ मुख्यवागि इरबे कॆंब अल्पवु ई अध्यायदल्लि “नैवकिंचित्करोमि” ऎंदु ८नॆय श्लोकदिंदारं बिसि “योगिनः करकुल्वनि संता” ऎंदु ११नॆय श्लोकदल्लू, “युक्त कफलं त्य का” ऎंदु १२नॆय श्लोकदल्लि “सत्व कराणि मनसा सन्यस्या से सुखं वशी” ऎंदु १३नॆय श्लोकदल्लू, न कॆ फलसंयोगं स्वभा वस्तु प्रवत्रते ऎंदु १४नॆय श्लोकदल्लू, हीगॆल्ला हेळि, कत्वफल ममता त्याग माडि विहित कर्मगळन्नु विधिवत् नडॆसोणवे कर्म संन्यासवू ऎंदु हेळल्पडुवदरिंद ई अध्यायक्कॆ कर्म सन्यासयोगवॆंब नामधेयवु. इद रिंद ज्ञानियु विहित कर्मवन्नू परित्यागमाडबहुदॆंब अर्थवन्नु कर्म संन्यास शब्दक्कॆ हेळुवदु सरियल्लवॆंदू हेळिदंतायितु. इति पंचमाध्यायद गीताभाष्यक्कॆ चुं, मे. विजयराघवशरनिंद रचिसल्पट्ट आचार्य हृदयान्वेषिणी
 
 ऎंब आर्थ तात्पर्यादिगळु समाप्तवादुवु. श्रीमते निगमान्य महादेशिकायनमः श्रीमते श्रीनिवास महादेशिकायनमः
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+203. Sri Sankara here takes santi' as referring to the peace of moka which comes from the oeesation of sarhedra.
+
+264. All' here means not merely those following the bästras, but also the mass of men and even animals (T. 0).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Knowing Me thus and as the friend of all beings, and regarding Karma Yoga as My worship, he willingly gets engaged in it.
+
+All beings strive to please a 'suhruth' (friend) (29).
 </details>
 </details>
 </details>

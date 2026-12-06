@@ -55,6 +55,16 @@ Thus the realization of the Individual Self which is also told through the teach
 
 यः - याव मोक्षार्थियु, श्रद्धा र्वा-आ निरतिशय श्रेयस्सन्नु हॊंदबेकॆंब श्रद्धा ऎंदरॆ त्वरॆयुळ्ळवनागि, मां - उपायानुष्ठानमाडि आश्चयिसिदरॆ साकु अंतवरिगॆ मोक्षवन्नु कॊट्टॆनॆंदु अवसर प्रतीक्षॆयन्नु माडुत्तिरुव नन्नन्नु, भजते - उपासनादिगळ मूलक सेविसुत्तानो, सः - अंतह उपा सकनु, युक्त तमः योगिगळल्लॆल्ला सर्वाधिकनु ऎंबुदु मेवतः - नन्न अभिप्रायवु. ओ आर्जुनने ईग नानु इष्टु दूर निनगॆ उपदेशिसिदुदु मुंदॆ हेळुव ब्रह्म विद्यारूपवाद परमात्मपासनॆगॆ अङ्ग भूतवादुदु ; इदु तुंबा महिमॆयुळ्ळदॆंदु हेळिदॆनु ; इदु श्रुतियल्लि प्रजापतिवाक्यदिंद हेळल्पट्ट जीवात्म साक्षात्कारवु, इदरिंद साध्यवागि इदक्कू तुंब मेलागि सर्वोत्कृष्ट वॆंदॆनिसिरुव उपासनॆयु ब्रह्मविद्यॆ ऎंदॆनिसिरुव नन्न उपासनॆयु. इदु मुंदिन षट्टदल्लि उपदेशिसल्पडुत्तदॆ. इदक्कॆ अण्ण वाद प्रत्यगात्म पासनॆयु निवृत्ति धर्मवादुदरिंद प्रवृत्ति धर्मरूपवाद तपस्सु, ज्ञान कर्म गळिगिंत श्रेष्ठवादुदॆंदु हिंदिन श्लोकदल्लि हेळि, ई अज्जियाद परमात्म वासनॆयु सर्वश्रेष्ठवॆंदु मुंदिनश्लोकदल्लि हेळल्पडुत्तदॆ. मुंदिन षट्टदल्लि उपपादिसुव भक्तियोगोपासनॆयु इल्लि सूक्ष्मवागि सूचिसल्पट्टितॆंब भाववु. इतरर अभिप्रायानुगुणवागि इवॆल्ला परमातोपासनॆये ऎंदू, मत्तु योगी ऎंब शब्द दिंद परमातोपासकने बोधितनु ऎंदू अभिप्रायपट्टरॆ, तरतम भावगळिंद तपस्विधिको योगि ऎंदु हेळि योगीभव ऎंदु इष्टु मात्र हेळिबिट्टु, अनंतर इदरिंद ई योगिगॆ आधिक्यवन्नु सूचिसि, तन्नन्नु कुरितु योग माडुववनु युक्त तननु, सर्वाधिकरु ऎंदु हेळुवदक्कॆ स्वारस्यवे दूरीकृतवागुत्तदॆ. ईग श्रीकृष्ण भगर्वारवरु माडुव साक्षादुपाय वाद ब्रह्मविद्यॆय उपदेशक्कॆ ऎरडुविध योगवुंटु-ऒंदनॆयदु कर्मयोग दल्लिरुव प्रत्यगात्मचिनवु. इदु अण्णरूपवाद योगवु, इदू आवश्यकवु; इदु मिक्क ऎल्ला प्रवृत्ति निवृत्ति रूप कर्मानुष्ठानगळिगिंत मेलादुदु. ऎरडनॆ यदु भक्तियोगरूपवाद परमापासनॆयु; इदू आवश्यकवु, इदु सर्व श्रेष्ठवु. इदन्नु मुंदिन पट्टदल्लि निनगॆ उपदेशिसुवॆनु ऎंदु श्री कृष्णनु हेळिदनॆंदु अर्थमाडुवदु सर्व समंजसवादुदागि पूर्वापर विरोध विल्लदिरुवदु आगुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+47 He who, with his inner self directed to Me, has ardour and worships Me-he is deemed by Me the most accomplished, as compared with the yogins and also with all (others)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** yoginaam api, sarveshaam Of all Yogins he who devoutly worships - aathmanaai Me , whose innermost self is fixed on 'Me, I consider him as the highest of all Yogins
+</details>
 </details>
 
 **योगिनाम्** इति पञ्चम्यर्थे षष्ठी।  
@@ -120,6 +130,11 @@ Thus the realization of the Individual Self which is also told through the teach
 ष षोध्यायवु
 
 परिपाक दशॆयन्नु हॊंदिद जीवाम्मोपासकरु प्रतिपादिता - प्रतिपादिसल्प ट्टरु ; तेषु - अवरुगळल्लि, वक्ष माणस्ययोगिनः - ई मुंदॆ हेळुव, ईग सण्णहवागि सूचिसल्पट्ट योगियु, (भक्ति योगियु) अनन्तर तत्वात् - अव रल्लि सेरलिल्लवादुदरिंद, हिंदॆ हेळिदुदॆल्ला जीवात्मस्वरूपचिकर विषयवु, ई श्लोकदल्लू मुंदिन षट्टदल्लि हेळुवदु परमात्मपासकन विषयवु, आदुद रिंद ईतनु हिंदॆ हेळिद योगिगळल्लि सेरदे इरुवदरिंद, न निर्धारणॆ षष्ठि संभवति . अवरुगळल्लि ईतनु श्रेष्ठनु ऎंदु हेळुव निर्धारण षष्ठि ऎंदु हेळुवदु असंगतवु. आदुदरिंद सषां योगिनांमध्यॆ - ऎंदु अर्थ माडलु साध्यविल्लवॆंब भाववु. इन्नु कॆलवरु ब्रह्मरुद्रेंद्रादि अन्य देवता योगगळु व्यवच्छेद माडल्पट्टवॆंदु अभिप्रायपडुवरु, अदक्कॆ प्रकरणविल्लवु. आगलू निर्धारण षष्टि आगुवदिल्लवु. संबंध सामान्य षष्ठिये सरि ऎंबभि प्रायदिंद पंचम्य‌ षष्टि ऎंदु हेळि, योगिभोपि सभ्यः - ऎंदु व्याख्यान माडिरुत्तारॆ. ई योगियु अवरल्ले अंतर्गतरागिद्दरॆ ऎंदरॆ सेरिद्दरॆ आग निर्धारण षष्टर्थवन्नु हेळबहुदागित्तु ऎंब भाववु. आदरॆ हिंदिन श्लोकदल्लि हेळिद नाल्कु विध आत्मयोगिगळ व्यवच्छेदवु इल्लि हेळल्पट्टितॆंदु भावि सलु, हिंदिन श्लोकदल्लि एकवचनविदॆयल्ला ऎंदरॆ अदु जात्रॆक वचनवु. हिंदॆ योगिगळ विषयविरुवदरिंद, योगिनामपि सषां ऎंबल्लि हिंदॆ हेळिद योगिगळॆंदु अर्थमाडुवदे समंजसवु. अवरॆल्ला जीवात्मयोगिगळे, परमात्मपासनवु हिंदॆ हेळल्पडलिल्लवु. आगलि, “ सभूततो यो मां” (गी, ६, ३१) ऎंब श्लोकदल्लि हेळल्पट्टिदॆयल्ला ऎंदरॆ अदु परमात्म पासन विषयवल्लवु. तानू ऎल्ला जीवात्मरू परमात्म साम्यरॆंब बुद्धियिंद जीवात्मचिन्मनॆयन्नु माडुव योगियविषयवॆंदु हिंदॆये सूचिसल्पट्टरु तदॆ. अदु परमातोपासनॆय विषयवॆंदरॆ मुंदिन श्लोकदल्लि अदक्कू उत्तम योगियन्नु हेळि, आतनु योगी परमोदतः ऎंदु तिळिसिरुवदु, विरुद्धवागुत्तदॆ. सर्वोत्कृष्ट योगिगू इन्नॊब्ब श्रेष्ठनादयोगियुंटॆंदु हेळिदंतागुत्तदॆ. आदरॆ सत्व शब्दविरुवदरिंद हिंदॆ हेळल्पट्ट योगिगळु ऎल्ल रन्नू सेरिसिकॊंडु एकॆ निर्धारणषष्टर्थवन्नु हेळकूडदु ? ऎंदरॆ, मुंदॆ याव योगिगळ विषयवु हेळल्पडुत्तदॆ ऎंबुवदे तिळियदे इरुव संदर्भदल्लि श्रीकृष्ण भगर्वारवरु अव्यवस्थतॆयिंद हिंदॆ हेळिदुदु मुंदॆ हेळुवदु ऎल्ल वन्नू सेरिसि, अवरुगळल्लॆल्ला परमापासकनु सर्वश्रेष्ठनॆंदु हेळुवरो? निर्धारणॆगॆ हिंदॆ हेळिदुदरल्ले ताने निर्धरिसबेकादुदु?ई अभिप्रायवन्ने नक्ष माणस्य योगिनः न निर्धारणॆ षष्टि संभवति ऎंबुदरिंद व्यक्तपडिसिरु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Yoginam' in the genitive case has to be taken with the sense of the ablative In the verses starting with "His self as existing in all beings" (VI 29), four kinds of yogins have been described In
 </details>
 </details>
 
@@ -188,6 +203,16 @@ Bhashya. The commentary starting with विचित्रानन्त and u
 
 इवॆल्ला इरुवंतवनु तानु ऎंबुदन्नु मां - अंतह तन्नन्नु ऎंदु श्री कृष्ण भगर्वारवरु ऎदॆ मुट्टि हेळिरुवदरिंद द्योतितवु ऎंबभिप्रायदिंद व्यक्त पडिसुत्तारॆ. तानु श्रीकृष्णनागि वसुदेव गृहदल्लि अवतीर्णनागिद्दरू हिंदॆ हेळिद हागॆ अजह स्वरूप स्वभावयुक्तनागियू जगत्कारणनागियू इरुवनॆंबुदु, ज्योतितवॆंदु विचित्रानवॆंदु अरंभिसि आप्याययन्नं ऎंबुववरॆगू हेळु तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+the case of the yogin who is intended to be referred to later, the use of the genitive for particularising one out of many is not applicable, on account of his not being included among them. In 'api sarvesām, the performers of austere penances and others (enumerated in the previous stanza) are denoted by the word, sarvs' (all) There, too, in accordance with the principle set forth, the sense of the ablative (ase is to be understood The yogin who is intended to be spoken of Is the most accomplished as compared with the yogins and also with (others) 316 The meaning is that, in point of inferiority, as compared to him, there are no differences (of grade or quality) among the per- formers of austere penances and others (mentioned in the previous stanza) and among the yogins just as there are no differences (worth noting) among (individual) mustard seeds when compared with Mount Meru Even though among the mustard seeds there exists the condition of being smaller or bigger m relation to one another, still, when compared with Meru, the description as being small and in- significant applies to all of them
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Whatever has been taught hitherto forms a part of the Supreme Vidya taught by Prajapathi, the Lord praises that Supreme Vidya : Taught so far were four types of Yogins, of four degrees of attainment. The Yogin who is being talked about does not fall into those four categories, because the difference between the four Yogins and the present one being referred to is as four mustard seeds opposite the Mount Meru. Among the four of them, there is smallness and bigness (as in the seeds) but in comparison to Meru (the present Yogin), such differences are of no significance. I consider this Yogin to be the most integrated - i) his mind fixed on Me, ii) Me being the sole object of his 'over flowing love' iii) his nature being such that it can be supported only by Myself (dhaaraka) iv) endeavouring to attain Me soonest being unable to tolerate a moment's separation from Me-Me being very dear to him v) worshipping Me/serving Me with devotion/meditating on Me; Me means-
+</details>
 </details>
 
 यद्यपि सर्षपेष्व् अन्योन्य-न्यूनाधिक-भावो विद्यते,  
@@ -236,6 +261,11 @@ I consider him the most integrated who, with his innermost self, has his mind fi
 
 मत्प्रियत्वातिरेकेण अनन्यसाधारणस्वभावतया मद्गतेन अन्तरात्मना - मनसा (बाह्याभ्यन्तर-सकलवृत्तिविशेषाश्रयभूतं मनो हि अन्तरात्मा, अत्यर्थमत्प्रियत्वेन मया विना स्वधारणालाभात्मद्गतेन मनसा) – With a mind which is totally imme immersed in me, he who excels in his love for me and by nature knows that there is no other rsed in me, he who excels in his love for me and by nature knows that there is no other support for him than ME, and with that being
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He is considered by Me to be the most accomplished who, with his inner self, that is, his mind, directed to Me, on account of his having, through My being exceedingly dear, a nature which cannot be sustained by anything else, who has ardour, that is, makes haste in applying himself to attaming Me on account of his being unable to endure being apart from Me oven for a moment, because of My being very dear to him and who worships Me--worships, that is to say, serves with devotion, meditates on Me 317
 </details>
 </details>
 
@@ -353,6 +383,16 @@ Paramatman’s कारणत्व shows HE is the Lord of लीलावि�
 
 सर्वॆश्वरनु बहूनि मे व्यतीतानि जन्मानि ” ऎंदु हेळिकॊंडिरुव हागॆ अनेकावतारगळन्नॆत्तिद्दरू, मनुष्यावतारगळाद रामकृष्णावतारगळल्लि मनुष्यराद नमगॆ, नम्मॊंदिगेने इद्दु कॊंडु, तन्न दिव्य चेष्टितगळ मूलक सद्धर्मोपदेशगळन्नु माडुत्ता, ऎष्टु नीचनाद मनुष्यने आगलि, आतनिगू कूड दृग्गोचरनागि तन्न सौलभ्य सौशील्य गुणगळन्नु प्रदर्शिसिरुव माहात्म यन्नु मुंदिन विशेषणदिंद कॊंडाडुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(Me) whose sport it is to create, sustain and dissolve the whole universe, which is completely filled with diverse and countless objects of enjoyment, orders of beings that enjoy, means of enjoyment and places of enjoyment who, untouched by all blemishes without excep- tion, am the treasurehouse of countless multitudes of auspicious quali- ties, each unbounded and unsurpassed, such as knowledge, strength,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Me i) whose leelas comprise origination/sustentation/dissolution of the entire Universe comprising innumerable objects and places of enjoyment, enjoyers; ii) Who is untouched by 'dosha' (evil); iii) Who is a treasure house of infinite kalyana gunas-attributes such as knowledge, power (Bala), lordship, energy (veerya), potency (shakthi), splendour (tejas); also having attributes of radiance/ beauty/fragrance/sweetness /youthfulness all of which are divine, uniform, inconceivable; I whose nature/qualities surpass all
+</details>
 </details>
 
 अपार-कारुण्य-सौशील्य-वात्सल्यौदार्यैश्वर्य-महोदधिम्,  
@@ -452,6 +492,25 @@ HIM, अखिलमनुजनयनविषयतां गतम् – Who
 
 अयोध्यॆगॆ बंदाग नित्य पुष्पा नित्य फलाः स्वरव सृंभविस्त्रताः। काले वच पर्जन्य सुखस्पर मारुतः” ऎंदु हेळल्पट्टिरुत्तदॆ. इवॆल्ला “आत्मकान्ता विश्वमान्याययं ऎंबुदर निदर्शनवागिरुत्तदॆ. इल्लि मुख्यवागि श्रीकृष्णन दिव्य मच्चळविग्रहद माहात्मियन्नु तिळिसिदुदु, मुंदॆ हेळुव भक्तियोगद उपा सना प्रवृत्तियल्लि अदक्किरुव उपासकन मनस्सन्नु आकर्षिसुवशक्तियुंटॆंदु भाव दिंद ऎंब तात्पर्यवु. इंतह, मांनन्नन्नु, यारु, भजते ऎंदरॆ धात्वर्थद प्रकार सेवते-सेविसुत्तानो ऎंदरॆ प्रकरणानुगुणवागि, उपासॆ इत्यर्थ:- उपासनॆमाडुत्तानो ऎंबभिप्रायवु, सः - अंतह योगियु, सत्वभक्ति योगिनामपि सषां ऎंदु हेळिरुवदरिंद नाल्कु विध योगिगळु तपस्वि मॊदलादवरु इवरॆल्लरिगिंतलू, श्रेष्ठ तमः इति - अपासकनिगिंत अण्ण याद उपासनॆयन्नु माडुवनु अत्यंत श्रेष्टनॆंदु, अहं मनॆ - श्रीकृष्ण नाद नानु तिळियुत्तॆनॆ ; ई निन्न अभिप्रायवु ; हेगॆ विश्वासक्कॆ योग्यवॆंदु केळुत्तीयो ? ऎंदरॆ, सत्वं - समस्तवन्नु, सत्वदा - यावागलू, यथा वस्थितं हेगिदॆयो हागॆये, यथार्थवागि, स्वतएव - तानागिये] इन्नु यावु दरपेक्षॆयू बेकागदॆ, साक्षातुर्व-साक्षात्करिसुव, अहं, इंतह शक्तियुळ्ळ नानु, मनॆ - तिळियत्तेनॆ. मूलदल्लिरुव मे मतः ऎंबल्लिरुव अस्मच्छ दिंद बोधितवाद सत्वज्ञनागिरुव नन्न अभिप्रायवु ऎंदु व्याख्यानमाडिरु त्तारॆ. आदुदरिंद नीन निस्संशयवागि नंबबहुदॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Bovereignty, valour, power and glory a18 whose divine form is the treasure-house of infinite qualities agreeable to and worthy of Me and each unsurpassed, such as brilliancy, grace, fragrance, tender softness and youthfullness which are unchangeable (lit. of one form), unthink- able, supernatural, miraculous, everlasting and faultless whose essential nature and characteristics cannot be measured by speech and mind who am the great shoreless ocean of each of mercy, condescension, motherly solicitude and magnanimity who am the refuge of all beings without exception, the distinctions among them remaining unconsidered who am the remover of the afflictions of those who bow down (to Me) who am the great ocean solely of motherly affection for all who take refuge with Me 319 who have made Myself capable of being seen by the eyes of all men who (still) have not given up My essential nature who have descended in the house of Vasudeva who (even in the state of incarnation) have made the entire world shine with (My) unbounded and unsurpassed glory and who have gratified and satisfied the entire universe with My own loveliness 230
+
+The meaning is that I, who by Myself alone perceive directly everything at all times as it is, consider him to be better than all (others mentioned earlier)
+
+**Notes:**  
+316 Sri Sankara explains that the Lord esteems the yogin devoted to Vasudeva more highly than those devoted to Rudra, the sun god and other such divinities Sri Madhva quotes a Garuda Purana verse almost to this effect Jayatirtha suggests two classes of superior yogins-those who meditate on the Lord and those who meditate on Him with their minds exclusively directed to Him.  
+317 TC quotes the Nighantu "Seva bhaktsrupñstih"  
+318 See Note 3  
+319. Vatsalya is mentioned again separately on account of its importance among the Lord's qualities.  
+320 Sattvata-sarkhita (II. 70), where the Lord's loveliness, resembling that of countless full moons, is described as gratifying the universe, is echoed here
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+(ContdÄND thoughts/words; also an ocean of compassion / paternal love / beauty; Who is the 'impartial refuge' for all beings without any difference; reliever of distress / ocean of affection; Who easily seen by all men, keeping His 'essential nature' intact, has incarnated in Vasudeva's house; Who has illumined the world with His glory/ brought satisfaction to the world with His beauty. Me who sees 'things as they are' look upon this Yogin as superior to other types (47).
+</details>
 </details>
 
 **स मे युक्ततमो मतः** --  
@@ -496,6 +555,7 @@ So it is not proper to identify a परमात्मोपासक with the 
 
 ऎंब कड अर्थ तात्पर्यादिगळु समाप्तवादुवु. प्रथमषट्टवु संपूर्णवु.
 </details>
+
 </details>
 </details>
 

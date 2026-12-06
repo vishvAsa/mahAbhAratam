@@ -47,6 +47,11 @@ erything as opposed to their real nature.
 
 तामसी तु बुद्धिः - तामसबुद्धियादरो, तु शब्दवु हिंदिन ऎरडु विध बुद्धिगळन्नु व्यावरिसि हेळुत्तदॆ. तमसावृतासति - तमोगुणाधिक्यदिंद आवरिस ल्पट्टिदुदागि, सरर्रा- ऎल्ला अभिप्रायगळन्नू, अथवा वस्तुगळन्नू, विपरीर्ता स्वरूपस्वभावगळिंद संपूर्ण व्यत्यस्तवादवुगळन्नागि, मन्यते - तिळियुत्तदॆ ; हेगॆंदरॆ अधं धरं अधरवन्नु धवन्नागियू, धरंचा धरं - हागॆये धन्मवन्नु अदरवन्नागियू, असं च र्थ॰ सं - इल्लदिरुव वस्तुवन्नु इरुवदन्नागियू, हेगॆंदरॆ हेयगुणरहितनागि विकारशून्यनागिरुव परमात्मनु अविद्यागृहीतनॆंबदागि, सं चार्थ वसं.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+32 That judgement, O Arjuna (Pärtha), which, enveloped in the tamas, regards what is contrary to duty as duty and all things as the opposite of what they are, that 18 of the quality of tamas
+</details>
 </details>
 
 **अधर्मं धर्मं**, धर्मं चाधर्मम्;  
@@ -123,6 +128,18 @@ Sloka
 दल्लि भ्रमवु. तामसदल्लि धरियल्ले भ्रमवागि ऒंदन्नु इन्नॊंदु वस्तुवागि भ्रमवु.
 
 कल्याण गुणमहोदधियु निर्गुणनॆंब भ्रमबुद्धियु राजसबुद्धियु, हेयनागियू परमात्मनिगॆ दासनागियू इरुववनिगॆ ताने परमात्मनॆंब भम बुद्धियु तामसबुद्दियॆंदु तिळियतक्कद्दु. ॥ ३२ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But the judgement which is of the quality of tamas, being enveloped in the tamas, regards all things as the opposite of what they are The meaning is that it regards what 18 contrary to duty as duty and duty as the opposite of duty, the thing which 18 existing As non-existent and the non-existing thing as existent, the higher principle as the lower and the lower principle as the higher, and thus everything as the opposite of what it is
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** That Buddhi which, wrapped in ignorance, regards Adharma to be Dharma and which sees all other things upside down, is Thaamasika That unwavering firmness, Dhrithi, by which one controls the activities of the mind and vital force and these sense organs through that ,
+
+The Thaamasika Buddhi is wrapped in Thamas and views all values upside down. i.e. Adharma as Dharma, and Dharma as Adharma; existent as non-existent and, non-existent as existent; higher truth as lower truth and vice versa ; thus it reverses all values (32).
 </details>
 </details>
 </details>

@@ -46,6 +46,22 @@ Another commentator of this sloka says - इदं परमपदप्रा�
 
 दॆंबुदु वादप्रक्रियॆयल्लुंटु. इरुव विषयवॆल्ला चर्चिसल्पट्टिरुत्तदॆ. हेगॆ सूक्तवो हागॆ ग्रहिसबहुदु. निर्बंध विल्लवु. ॥५१॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID
+
+51 Seeing this human and benign form of Yours, 0) Krona (Janardana), I have (as it were) got back my consciousness now and have come to my normal state
+
+Seeing this form of Yours, which is very benign, which is human in configuration, which is exclusively Yours and which is endowed with grace, tender softness, beauty and such other qualities, the excellence of each of which is unbounded, I have now (as it were) got back my consciousness, and I have come to my natural state
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Sanjaya said to Dhritarashtra : Having spoken thus to Arjuna, Vaasudeva (Krishna) displayed again His four - armed form; and then assuming a benign form the Mahaathma consoled the awe- struck Arjuna. Arjuna Said: Seeing You in the human and pleasing form of Yours, O Janaaradhana, have now regained composure of mind and I ) am restored to my original nature.
+
+Having seen Your human form with infinitely exquisite beauty, tenderness, grace, and so extraordinary and peaceful, I have regained my mental composure and my normal nature is restored (51).
+</details>
 </details>
 </details>
 

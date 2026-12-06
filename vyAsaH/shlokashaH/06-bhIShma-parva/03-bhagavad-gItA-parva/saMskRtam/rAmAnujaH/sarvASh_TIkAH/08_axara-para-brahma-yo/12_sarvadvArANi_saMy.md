@@ -55,6 +55,20 @@ Swamy Deshika quotes abundant references from shrutis and smrutis to show that �
 
 भाष्यार्थवु:-मॊदलु सत्वद्वाराणिसंयम ऎंबुदक्कॆ व्याख्यान बरॆयुत्तारॆ-सराणि प्रोत्रादीनींद्रियाणि - समस्तगळाद इंद्रियगळन्नु, ऎंतह इंद्रियगळु ऎंदरॆ, ज्ञानद्वाराणि - ज्ञानगळिगॆल्ला कारणभूतगळागि रुव इंद्रियगळन्नु, संयय्य - जयिसि ऎंदरॆ स्वव्यापारेभो विनिवर- तम्म तम्म व्यापारगळिंद हिंतिरुगिसि, इल्लि द्वार वॆंदरॆ नवद्वारे पुरे देहे ऎंदु हेळिरुवदरिंद देहद ऒंभत्तु द्वारगळु ऎंदु इल्लि अर्थ माडुत्तारो ऎंब संदेहदिंद ज्ञानद्वारभूतानि ऎंदु द्वारशब्दक्कॆ अर्थ माडिदरु, नव द्वारवॆंदु अर्थमाडिदरॆ संयम्य ऎंबुदक्कॆ आग अर्थहेळलु साध्यविल्लवागु इदॆ. इंद्रियगळ शिक्षॆ अथवा जयपु यावुदु ऎंदरॆ स्वव्यापारेभो विनि वर ऎंदु व्याख्यान माडिदरु, अवुगळ तम्म तम्म व्यापारगळाद अस तादुदन्नु केळुवदु, नोडुवदु, स्पर्शिसुवदु इवुगळल्लि प वर्तिसद हागॆ माडुवदॆंबर्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12 Whoever, controlling all (his) doorways (of knowledge), confining the mind in the heart, fixing his vital principle of life in the head, engages himself in yogic concentration
+
+13. (And) uttering (to himself) the monosyllable 'Om', which is (denotatwe of) the Brahman, and (thus), remembering Me continuously whoever gives up the body and departs (from life) in this manner, he reaches the supreme goal
+
+Restraming all the senses like the ear etc. which form the doorways of knowledge, that is, turning them away from their activities confining the mind in Me who am indestructible and seated in the lotus of the
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (8.12):** Having closed all the doors of the senses fixing the mind in the cavity of the fixing the the head,
+</details>
 </details>
 
 
@@ -86,6 +100,11 @@ holding the mind in Me, the imperishable 'seated within the lotus of the heart';
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इदु योगशास्त्रदल्लि प्रत्याहारवॆंदु हेळल्पडुत्तदॆ. हृदय कमलनिविष्टे मय्यक्षरे मनो निरुद्ध - इदु मनोहृदि निरुद्ध ऎंबुदर व्याख्यानवु, मनस्सन्नु हृदयदल्लिरुवहागॆ निरोधिसि ऎंदरॆ स्पष्टवागुपदिल्लवादुदरिंद, हृदयकमलदल्लिरुव अक्षरशब्द वाच्यनाद नन्नल्लि मनस्सन्नु तडॆदु ऎंदरॆ मिक्कॆल्लदरल्लू अभिलाषॆयन्नु तॊरॆदु, हीगॆ विरक्तिभा ववन्नु हॊंदिदवनागि ऎंबर्थवु. कठवल्लियल्लि (२. ६. १७) हेळिरुव आ ह मात्रः पुरुषोन्तरात्मा सदा जनानां हृदये सन्नि विष्य....तं विद्या क्षुक्रममृतं” “परमापापनार्थ मुपासक हृदये वरमान त्वात्” उपासक हृदयस्यांष्टु ष्ट प्रमाण तात्तदपेक्षयेदं अण्णु ष्ठ प्रमितत्वमुपपद्यते” श्री भाष्य (१. ३. १४) ऎंदु हेळिरुव हागॆ उपास कन अनुग्रहार्थवागि परमात्मनु आतन अच्चुष्ट प्रमितियल्लि दिव्य मक्कळ विग्र हयुक्तनागि हारावतारियागिरुत्तानॆंबुदु इल्लि स्मारितवु. आदुदरिंदले हृदयकमल निविष्टे ऎंब प्रयोगवु. हृदयवन्नु ऒंदु कमलवागि भाविसोणवु हिंदॆ उदाहरिसिरुव भागवत श्लोकगळिंद व्यक्तवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+which is
 </details>
 </details>
 
@@ -128,6 +147,16 @@ practising 'steady abstraction of mind (Dharana) which is called concentration o
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 योगा खार् धारणामास्थितः - योगवॆंब धारणवन्नु हॊंदिदवनागि ऎंदरॆ मय्यव निश्चला स्थितिं आस्थितः - नन्नल्ले निश्चलवाद स्थितियन्नु हॊंदिदव नागि, इल्लि योगधारणा ऎंदरॆ योगद अङ्गरूपवाद धारणॆयल्लवु, निषाद पति न्यायदिंद करधारय समासवॆंदु तोरिसुवदक्कागि योगाख्या धारणां ऎंब भाष्यवु. हिंदॆये मनः हृदि निरुद्ध ऎंबुदरिंदले धार णवु हेळल्पट्टितु. ओ मित्येकाक्षरं ब्रह्म मद्वाचॆकं व्याहर्र - “ॐ” ऎंब परब्रह्मवाद नन्नन्नु बोधिसुव ऒंदक्षरवन्नु ऒत्तॆळॆत्तु”) उच्चरिसु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+heart: engaging in the concentration of the mind (dharaṇā) known as yoga, that is, remaining fixed (in yogic concentration) Me alone.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+the
 </details>
 </details>
 
@@ -419,6 +448,20 @@ paramagati’.
 Sloka
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Uttering the monosyllable, 'Om,' which is the Brahman, which 18 denotative of Me: 5 remembering Me continuously who am (thus) denoted (by 'Om') and fixing his vital principle of life in the head- whoever gives up the body and departs (from life), he reaches the supreme goal. The meaning is that he attains the self which 1. separat- ed from the prakrts, which is of similar form to Myself, and from which there is no return Later on, He (Sri Krona) will teach "They call that the supreme goal, which is not destroyed wher all material things perish, which is unmanifest and indestructible" (VIII 20-21)
+
+Thus the method of meditation on the Lord by the aspirant after prosperity and power and by the aspirant after katvalya has been taught to be in accordance with their several goals. Now He (Sri Krepa) spak of the method of the meditation of the Lord by the man of wisdom and the manner of attainment
+
+394 Here dharana means yoga and not the particular stage of meditation described in Patanjali's Joga sutras
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+By holding back the functions of doorways to Jnaana, viz. the sense organs like ear etc. and concentrating on Akshara (the imperishable) seated in the lotus of the heart, that is, 'abiding in Me in a steady manner' and uttering "Om" that is Brahman standing for Me' fixing the 'praana', the life-breath in the head, if one quits the body he attains 'paraangathi', the highest state-pure self freed from Prakriti (12, 13).
+</details>
 </details>
 
 
@@ -463,6 +506,11 @@ Later on Sri Krsna will elucidate: 'They describe that as the highest goal of th
 
 मूलदल्लिन ऎरडु श्लोकगळू ई याज्ञवल्क स्मृतियल्लियू इरुवदरि॰द ऎरडु समानार्थगळॆंदे भाविसतक्कद्दे युक्तवादरू प्रकरणानुगुणवागि अन्व यिसतक्कद्दागिरुत्तदॆ. याज्ञवल्क स्मृतिय विषयवु परब्रपासन तत्पाप्ति विषयवॆंबुदु व्यक्तवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+395 The mystic significance of the sacred syllable, OM', is explained in several Upanishads, particularly Taittiriyopanishad (1. 8) and Mandakyopanishad, (IV. 25-29) Prof M Rangacharya observes "From Upanishadic sources it is possible to gather that the syllable, OM,originally conveyed in all probability the same meaning as the English word' yes', that it was used later on as a solemn sacrificial formula importing permission to do the various sots to be done in the sacrifice, and that still later on it was largely utilised as an aid to yogre medi- tation leading to self-realisation and God-realisation Thus there came into existonoo a sacred halo of tradition round the onkara, and in the literature of the Vedanta it is made to signify the highest harmonisation and unity which are predicable about God, and in this way the pranava came to denote God Himself It is further an interesting feature about the syllable, Om, that, according to the rules of Sanskrit grammar, it may be seen to be the result of the fusion of the three primary phonetic elements, a, u and m, and this fact has been taken advantage of to make the pranava symbolic of all varieties of unity in trinity. Moreover, a, u, and m, of which Om is made up, are taken to denote the beginning, middle and end of all speech, as they happen to be the typical vowels that are produced at the beginning, middle and end of the mouth, looked on as the organ which is responsible for the articulation of all sounds. In consequence of this way of looking at the onbars, it has come to signify all the Vedas and the whole of the revealed scripture of the Hindus" (L. G. II, p 31.)
+</details>
 </details>
 
 
@@ -490,6 +538,15 @@ Thus, the modes of contemplation on the Lord by the aspirants after prosperity a
 
 परिशुद्धात्म प्राप्तिगागि तन्न आत्रोपासनॆयू अप्रतीकालंबवरूपोपासन वागुवदरि॰द, अंतवनिगू कूड अपुनरावृत्ति फलवॆंदु शारीरक सूत्र (४. ३. १४) रल्लि हेळल्पट्टिरुत्तदॆ. इदे १२नॆय अध्यायद “ प्रथमश्लोकदल्लिरुव
 - अरुन प्रश्नॆगॆ कारणवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+396 Described in VII 17-18
+
+Verso 15]
+
+RAMANUJA-BĦASHYA
 </details>
 </details>
 </details>

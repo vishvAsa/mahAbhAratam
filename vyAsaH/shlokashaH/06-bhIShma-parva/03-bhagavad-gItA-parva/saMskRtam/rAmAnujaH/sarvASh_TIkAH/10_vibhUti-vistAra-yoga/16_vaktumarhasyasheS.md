@@ -49,6 +49,20 @@ Sloka 10.16 10.16
 
 भाष्यार्थवु:-मुंदिन गीतोपदेशगळिगॆ कारणभूतवाद प्रार्थनॆयन्नु अर्जुननु माडुत्तानॆ. दिव्या बहु प्रकाशवागि अतिमनोहरगळाद, त्वद साधारण्य निभूतयः- निनगेनॆ असाधारणगळाद नियाम्य वर्गगळु, इदु आत्मविभूतयः-ऎंबुदर विवरणवु याः- याववो, ताः-अवुगळन्नु, त्वमे व-नीने, अशेषेण - निशेषवागि ऎंदरॆ संपूर्णवागि, वक्तु मर्हसि - ऎंदरॆ त्वमेवव्य॰जय.दिव्यगळागिरुवदरिंद नीने प्रकाशपडिसतक्कद्दु, इत्यर्थ8 - ऎंब तात्पर्यवु; वक्तु मर्हसि ऎंब वाक्यवु अर्जुननिगिरुव विभूति विस्तर वन्नु केळबेकॆंब कुतूहलवन्नु प्रदर्शिसुत्तदॆ. आत्मविभूतयः ऎंबुदक्कॆ असाधारणो विभूतयः ऎंब व्याख्यानदिंद, नावु ग्रहिसतक्क मुख्यांशवे नॆंदरॆ “कृष्ण स्य हि कृते भूतमिदं विश्वं चराचरं ऎंबल्लि हेळिरुव हागॆ, ऎल्ला लोकदल्लिन ऎल्ला विभूतिगळू आतनदे: इन्नु यारिगू अदक्कॆ अधिकारवि ल्लवु ऎंबुदन्नु तिळिसुवदक्कागिये असाधारण्य ऎंब प्रयोगवु. इदन्ने श्री यामुनॆयरु “मम नाथ यद योग्यहं सकलं तद्दि तव मा धव” ऎंब श्लोकदल्लि उपपादिसिरुत्तारॆ. आदुदरिंद नन्न मनॆ, नन्न वरु, नन्न क्षेत्र, इत्यादि प्रयोगगळु हास्यास्पदगळागि अहंकार गर्भितवु. देवरिगॆ तॆंगिनकायन्नु ऒडॆदरॆ अदु ईतन स्वंतवादुदल्लवु. देवर स्वत्तन्नु देवरिगॆ समर्पिसिद भावनॆयु इरतक्कद्दु. मूलदल्लि आत्मविभूतयः ऎंदु प्रथमां तवन्नु, वस्तु मर्हसि ऎंबुदरॊंदिगॆ अन्वयिसुवदक्कागि, याः विभूत यो ताळि ऎंदु अन्वयवन्नु दयपालिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+16 The manifestations of Your will to rule which are indeed divine- be pleased to speak (about these) by which manifestations of the will to rule You stand pervading these worlds
+
+Whatever manifestations of the will to rule are divine, unique to Yourself-about all of them without exception it is right that You Yourself should speak The meaning 18, "Do You Yourself make
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** You tell me in full without reserve your divine glories whereby You pervade all these worlds Supreme Lord , how shall know and how can I constantly think of You . And in what particular forms are You to be meditated upon by me.
+
+You alone can describe without any trace Your extraordinarily divine manifestations - You can alone throw light on them.
+</details>
 </details>
 
 
@@ -104,6 +118,21 @@ Sloka
 श्रीमच्चंकराचार्यरू हागॆये अन्वयिसिरुत्तारॆ. हिंदॆ १४नॆय श्लोकदल्लि “नहिते भगर्व व्यक्तिं विदुर्दॆवा न दानवा” ऎंदु हेळल्पट्टिरुवदरिंद, अशेषेण हेळलु सर्वॆश्वरनिगॆ अर्ह तॆयु इद्दरू अर्जुननिगॆ ताने तिळियलु योग्यतॆ ऎल्लियदु ऎंबाक्षेप निवृत्ति गागि, वस्तु मर्हसि ऎंबुदक्कॆ त्वमेवव्यंजय ऎंदु व्याख्यान माडिरुत्तारॆ. इदरिंद नीनु निशेषवागि तिळियुव योग्यतॆयन्नुंटु माडुवदक्कागि बुद्धि योगवन्नु नीने उंटुमाडबेकॆंब आशयवु द्योतितवु. “ददामि बुद्दि योगंतं येन मा मुपया॰ति ते” (गी, १०-१०) तिळियलु बेकाद
 
 बुद्धियोगवन्नू श्री कृष्णने दयपालिसतक्कद्दागिरुत्तदॆ. दिव्याः विभूतयः ऎंब बहुवचन प्रयोगदिंद विभूतिगळ वैविध्यवू वैचित्रवू आनंत्यवू सूचिसल्पट्टवु. मुंदिन वाक्यदल्लि ई अभिप्रायवन्ने सूचिसुत्तारॆ. मत्तु अवु हेगॆ निनगॆ विभूतिगळु ऎंदरॆ तिळिसुत्तारॆ. याभिरनन्न विभूतिभिः ऎंदरॆ लैर्नियमन विशेपै याव निन्न नियमनक्कॆ ऒळपट्ट विलक्षणगळाद विशेष वस्तुगळिंद (युक्तः-कूडिदवनागि,) याभिर्विभूतिभिः ऎंबुदक्कॆ तिम्मसि ऎंबु दरॊंदिगॆ अन्वयवन्नु सूचिसुवदक्कागि, अल्लि युक्त ऎंब मूलदल्लिल्लद पद वन्नु प्रयोगिसिरुत्तारॆ. याभिर्विभूतिभिःतिष्ठसि ऎंब प्रयोगदिंद विशिष्टा दैतसिद्धांतार्थवे उपदेशिसल्पट्टिरुत्तदॆ. इदु निर्विशेषब्रह्माभिप्रायक्कॆ विरुद्धवाद प्रयोगवु. विभूति ऎंब वस्त्रंतरविल्लदिद्दरॆ, व्याप्य व्यापक भाववू सह हेगॆ कॊडुत्तदॆंदु केळबेकागुत्तदॆ. यथार्थवाद शरीरात्मभाववन्नु सूक्ष्मदशॆयल्लि स्कूलदशॆयल्लि सह ऒप्पिकॊंडरल्लवे अंतह व्याप्य व्यापक भाववन्नु ग्रहिसबहुदु. विभूतिभिःतिष्कसि ऎंबुदरिंद विशिष्टतॆये बोधि सल्पट्टिरुवदरिंद अदन्नु व्यक्तपडिसुवदक्कागिये, युक्तः ऎंब पदवु भाष्यदल्लि सेरिसल्पट्टिरुत्तदॆ. नियन व्याज्य ऎंब भाष्यवन्नु बरॆदिरुवदु, “तत्त्वष्टा तदेवानु प्राविशत्” ऎंब “अ॰तरो यमयति” ऎंब (बृ, ५ ७) “अ॰तः प्रविष्ट शास्ता जनानां सत्वात्मा” (यजु आरण्य ३. १०) ऎंब “अ॰तराम्य मृतः” (सु. ७) ऎंब श्रुत्यर्थगळन्नु मनस्सिनल्लिट्टु सर्व लोकवू आतनिगॆ विभूतियॆंदु इल्लि हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(them) clearly understood" Associated with these countless vibhutis, these instances of manifestation of the will to rule, You stand per- vading all these worlds as (their) controller
+
+**Notes:**  
+502. Sri Sankara renders vibhutibhah' as mahatmya-vistarash', 'by means of multitudinous glories' Sri Madhva understands by vibhutayah varied kinds of glory  
+503. Sri Sankara reads Yogin' for Sri Ramanuja's Yog' The former being in the vocative case will apply to Sri Krepa, while the latter in the nominative case is descriptive of Arjuns.  
+504. Bhāveru is taken by Sri Sankara to mean' in things', vastushu'
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Whatever Viboothis (Supernal manifestation) there are, showing Your will to rule and the worlds You abide and pervade as Controller, please reveal them Yourself (16).
 </details>
 </details>
 

@@ -58,6 +58,16 @@ Therefore, bowing down and prostrating, I implore You, O adorable Lord, for Your
 
 गळु हेळल्पट्टवु, इंतह कल्याण गुणगळिंद कूडिरुवदरिंद समस्तरिगिंतलू अधिकनागिद्दीयो, तस्मात्-आ कारणदिंद, हिंदिन श्लोकदल्लि हेळल्पट्टिदुदॆल्ला तस्मात् ऎंब शब्ददिंद गृहीतवॆंदु तोरिसुवदक्कागि “ यस्मात् ” ऎंदारं भिसि अनुवादमाडिरुत्तारॆ, त्वां ईशं ईं-सर्व नियामकनागि महोप कारकनागिरुवदरिंद कृतज्ञतापूर्वकवागि स्तुतिसलु अर्हनागिरुव निन्नन्नु, प्रणम्म- अंजलि बद्ध पूर्वकवागि प्रपदनवन्ननुष्ठिसि, कृतज्ञता पूर्वकवागि प्रणिधाय कायं-दंडवत्पणामवन्नु साष्टांगपूर्वकवागि समर्पिसि, प्रसादये प्रसन्ननागु, ऎंदु बेडुवॆनु ; अनुग्रहिसु ऎंदु बेडुत्तेनॆंब तात्पर्यवु. इल्लि तानु महापराधियु, भगवंतनन्नु प्रार्थिसिदरॆ महा क्षमा गुणनिधियादुदरिंद तन्नन्नु क्षमिसुवॆनॆंदु मनस्सिनल्लि भाविसिदनो, अदन्ने बायिंदलू हेळि, कर्मदिंदलू बेडुत्तानॆ ; आदुदरिंद प्रसादये सोधुमर्हसि ऎंदु बायल्लू हेळि, प्रणिधाय कायं ऎंबुदरिंद कर दिंदलू तोरिसिरुत्तारॆ इदन्ने श्रुतियु बोधिसुत्तदॆ-“ यद्धि मनसा चेतयते तद्वाचावदति मनसीत्याह, यद्धि मनसाभिगच्छति तत्करोति धीरसीत्याह, यद्धिमनसा ध्यायति ताचा वदति ” (यजुषि, ६९.७) ऎंब दागि, “यन्मनसा ध्यायति तद्वाचा वदति तत्करणा करोति” ऎंबुदू ऐकार्थ्य उळ्ळदुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+44 Therefore, bowing down, prostrating the body, I beg pardon of You, the praiseworthy Lord It is proper, O Lord, that You, who are dear to me, should bear with me who am dear (to You),674 as a father with (his) son and as a friend with (his) friend
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Therefore, I bow to offer My respect and seck Your mercy. Just as a father tolerates the impudence of his son a friend the impertinence of a friend, a wife the familiarity of her partner, similarly tolerate the wrongs I have done.
+</details>
 </details>
 
 यथा कृतापराधस्यापि **पुत्रस्य**, यथा च **सख्युः**, प्रणाम-पूर्वकं प्रार्थितः **पिता सखा** वा प्रसीदति;  
@@ -92,6 +102,19 @@ Just as, when entreated with salutation, a father will show mercy to his son, or
 इदरिंद अर्जुननु ऋजुवाद प्रवृत्तियुळ्ळवनॆंदु तोरिसिकॊंडिरुत्तानॆ. याव अनुग्रहवन्नु माडबेकॆंदरॆ तिळिसुत्तानॆ. यथा हेगॆ, कृतापराधस्यापि पुत्रस्य अपराधमाडिद पुत्रन विषयदल्लू, यथाच सख्यः इल्लि यथाच कृतापराधस्य सख्युः ऎंदु इट्टु कॊळ्ळबेकु, हेगॆ अपराध माडिद मित्रन विषयदल्लू, प्रणामपूर्वकवागि प्रार्थितः प्रार्थिसल्पट्ट पितावा-तंदॆयागली वा ऎंबुदरिंद सखावु हेळल्पट्टनु. प्रसीदति- प्रसन्ननागि अपराधवन्नु क्षमिसुवनो, तथा हागॆ, त्वं-नीनु, परम कारुणिकनागि, प्रियः-प्रियनादवनागि, प्रियाय मे ननगॆ प्रिय उंटागुवदक्कोस्कर सर्व॰ सोढुमर्हसि-ई समस्तापराधवन्नु क्षमिसलु योग्यनागिरुवॆ ऎंदु प्रार्थनॆयु, नीनु हिंदॆये प्रियोहि ज्ञानिनो त्यर्थमहं, स च ममप्रियः, हीगॆ परस्पर प्रियभाववन्नु नीनु उपदे शिसिरुवदरिंद ननगॆ प्रियनागिरुव नीनु निन्न कारुण्यातिशयदिंद ननगॆ प्रिय वन्नुंटुमाडुवदक्कागि सर्वापराधगळन्नू क्षमिसु ऎंदु बेडुत्तानॆ. लोक दल्लि पुत्रनु तप्पायितु ऎंदरॆ पितावे सापराधियाद पुत्रनन्नु मन्निसि कापाडुवदन्नु कंडिरुवॆवु. हागॆये मित्रनू तप्पायितु कापाडु ऎंदरॆ
 
 पापंचेद पराध मेव भवतस्तत्र संरक्षणॆ शांतिस्त निरुपाधिका निरुपमा लक्ष्मीश तम्ममृतां” (क्षमा.) ऎंदु क्षमा षोडशियल्लि हेळिरुवदु अनुसंधेयवु. इदरर्थवेनॆंदरॆ, “ पूर्वजन्म सुकृतादिगळिंद निन्नन्नु पूजिसि प्रार्थिसिदरॆ, हीगॆ पूजिसिदनल्ला ऎंदु भाविसि आतन कोरिकॆयन्नु नीनु सल्लिसुत्तीये; इदु हेगायितॆंदरॆ, आतन सुकृतक्कॆ प्रतियागि नीनु उपकरिसिदॆ, इदु कृत प्रति कृतवायितु. इदन्नु लोकदल्लि ऎल्लरू माडुत्तारॆ, निन्नल्लि माहात्मियु एनायितु ? माहात्मियु यावाग ऎंदरॆ, यावागलू अपराधगळन्ने माडु तिरुव नन्नन्नु कृपया नोडि अपराधगळन्नॆल्ला मन्निसि रक्षिसिदुदादरॆ आगीग निन्न क्षमागुणवु, निरुपाधिकवादुदु, निरतिशयवादुदु ऎंदु हेळिसिकॊंडु, आ क्षमागुणक्कॆ योग्यवाद लक्षवु दॊरॆयुवदु, आदुदरिंद ओ रंगनाथने क्षमिसु” ऎंदु दैन्यदिंद बेडुत्तारॆ. श्री यतिवररु उत्तरार्धदल्लि ऎरडे दृष्टांतवन्नु भाविसिरुत्तारॆ, ऎरडे सल इव ऎंदिरुवदरिंद, त्वं प्रियः प्रियाय मे ऎंदु सामंजस्य उंटागुवहागॆ व्याख्यानमाडिरुत्तारॆ. इद रिंद सत्येश्वरन परम कारुण्यवु उपपादिसल्पट्टिदुदरिंद परमकारुणिक त्वं ऎंदु व्याख्यानवु,
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Because You are the father of all, the most worthy of espect. the preceptor and greater than all (others) by virtue of qualities like compassion, therefore, bowing down and prostrating the body, I beg pardon of You, who are the praiseworthy Lord As a father and a friend show grace respectively to a son even though he has committed an offence, and to a friend, when entreated with prostra- tion, even so it is proper that You, who are supremely compassionate and dear to me, Jould bear with me, who am dear to You in respect of everything
+
+**Notes:**  
+675 The vocatives in the verse recall verse 13 above and Svet Up (VI 7) (T. C.)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore I prostrate and seek Your mercy, O adorable Lord - just as a father shows mercy to his son, a friend to another friend similarly the most compassionate that You are and dear to me, You should bear with me (44).
 </details>
 </details>
 </details>

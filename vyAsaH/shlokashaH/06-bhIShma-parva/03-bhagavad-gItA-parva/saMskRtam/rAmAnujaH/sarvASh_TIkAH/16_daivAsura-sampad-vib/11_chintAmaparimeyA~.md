@@ -31,6 +31,11 @@ Sloka 16.11 16.11
 
 भाष्यार्थवु-इंतह आसुर प्रवृत्तिगळिगॆ मेलॆ मेलॆ प्राप्तवागुव मनो विकारगळन्नु तिळिसुत्तारॆ. अद शोपा मुमूर्षवः - ईगलेयो अथवा
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11. Indulging in immeasurable worries extending to the dissolution of the world, holding the satisfaction of sensual desires as the highest (ideal) and assured that this 18 all-
+</details>
 </details>
 
 अद्य श्वो वा मुमूर्षवश् **चिन्ताम् अपरिमेयां च** अपरिच्छेद्यां **प्रलयान्तां** प्राकृत-प्रलयावधि-काल-साध्य-विषयाम् **उपाश्रिताः**।  
@@ -77,6 +82,11 @@ Those who are sure to die today or tomorrow 'obsess themselves with cares' in re
 
 नाळॆयो, सायुवंतवरु, अपरिमेयां ऎंदरॆ अपरिच्छेद्यां - इष्टॊंदु हेळलु साध्यविल्लद, मत्तु प्रलयांतां ऎंदरॆ प्राकृत प्रलयावधि काल साध्यविषयां - प्राकृतप्रलयदवरॆगू साधिसुवदर विषयवाद, चिंता॰ . चिंतॆयन्नु, उपाश्रिताः - हॊंदिदवरागिरुत्तारॆ ; ऎंदरॆ अवरुगळिगिरुव आशॆ यु पूर्णवागबेकादरॆ चतुर्मुखब्रह्मन प्रळयांतदवरॆगू कष्ट पट्टरू साध्य वागुवहागिल्लवु. आदरॆ ईगलो नाळॆयो मरणवु कादुकॊंडिदॆ. अंतह अपार वाद चिंतॆयन्नु हॊंदिरुत्तारॆ ऎंब तात्परवु. इदू, कामवु दुष्परवॆंदु हेळिदुदर अभिप्रायवे, कामपूरणवु असाध्यवॆंब भाववु इदरिंद ज्योति तवु ; इदु धनार्जनॆयन्नु माडुव अधिकारियल्लि व्यक्तवु ; धनवन्नु कूडिहाकिद हागॆल्ला इन्नू बेकु ऎंब आशॆयु तप्पिद्दल्लवु. कॆलवरु प्रलयांतां ऎंदरॆ देहावसानदवरॆगू ऎंदु अर्थमाडिरुवदु, ई मेलिन व्याख्यानदष्टु स्वारस्य वन्नु तोर्पडिसुवदिल्लवु. जन्मजन्मक्कू अंतह आशॆयु इरुवदागि प्रलयांतद वरॆगू अदन्नु साधिसलु साध्यवल्लदुदन्नु, ई आसुराधिकारि ईवत्तो नाळॆयो सायुवदु गॊत्तिल्लदॆ साधिसबेकॆंब प्रयत्न माडुवनॆंबुदरिंद आतन अविज्ञ तॆयु हेळल्पट्टितु. नन्न काल साधिसिदरू आतन कामवु सिद्धिसदॆंबुदु मुख्य तात्पर्यवु, अतनिगॆ चिन्नॆयु ऒम्मुखवादुदल्लवु. बहुशाखाह्यननाश्च ऎंदु हेळिरुवहागॆ नाना विषय कामनॆगळिंद नानाविध चिन्नॆयु, ऒंदॊंदन्नु कूड साधिसुवदु असाध्यवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Caught up in innumerable cares which end with dissolution, with gratification of senses as their prime aim and firmly believing that this is all;
+</details>
 </details>
 
 तथा **कामोपभोग-परमाः** कामोपभोग एव परम-पुरुषार्थ इति मन्वानाः।  
@@ -105,6 +115,11 @@ Likewise, they look upon 'enjoyment of desires' as their highest aim, viz., they
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 एकॆंदरॆ फलसिद्धियागबेकादरॆ भगवदनुग्रहवु आवश्यकवु. इदन्नु संपादिसिकॊळ्ळुवुदक्कॆ बदलागि निग्रहवन्नु संपादिसिकॊंड वनिगॆ तन्न कामनासिद्दियु अति दुर्लभवु. आदुदरिंद ईतनिगॆ बरी चिन्नॆये विना अन्यथा इल्लवु. कामोपभोगगळु अनेकवॆंबुदु मुंदिन कामोप भोगपरमा ऎंबुदरिंद व्यक्तवु ; मत्तु मुंदिन श्लोकद आशापाश श र्बद्दा ऎंबुदरिंदलू व्यक्तवु. तथा - हागॆये, कामोपभोगपरमा - ऎंदरॆ कामोपभोग एव परम पुरुषार्थ इति माना - नानाविधगळाद कामद उपभोगगळे परमवुरुषार्थवॆंदु तिळिदिरुववरु, एतावदिति निश्चिता ऎंदरॆ इरोधि पुरुषार्थ नवित इति संजात निश्चया - इदक्किंत लू, उत्तमवाद पुरुषार्थविल्लवॆंदु उत्पन्नवाद निश्चय ज्ञानवुळ्ळवरागिरु ववरु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those who are about to die now or tomorrow indulge in worries which are unlimited, that is, indefinable, and which extend to the dissolution of the world, that 16, which relate to objects (the means for the realisation thereof) requiring to be striven for till the time of the total dissolution of the material universe Similarly, they hold the satisfaction of sensual desires as the highest (ideal), that is, they regard nothing else that sensual enjoyments as the highest object of human pursuit They feel as ured that this is all that is, they have
 </details>
 </details>
 
@@ -138,6 +153,19 @@ The kind of continuous perturbation in the mental state which those of asura sva
 इल्लि एतावदि निश्चिता8 ऎंब प्रयोगदिंद प्रत्यक्षदल्लि तमगॆ तोरुव सुखगळॆष्टो अवुगळे विना, पारलौकिकगळाद स्वर्गादि लोकोपभोगगळू मोक्षवू शास्त्रमूलक मात्र तिळियतक्कवुगळागि अवुगळल्लि अवरिगॆ सात्मना नंबिकॆयिल्लवॆंबुदु हेळल्पट्टितु. इदु यावुदर विजृंभणॆ ऎंदरॆ शास्त्रज्ञानद
 
 अभाव मत्तु अदरल्लि अभिमान शून्यतॆयु. आदुदरिंद अध्यायांत्यद श्लो कदल्लि शास्त्रज्ञानद प्रामाण्यवन्नु स्थापिसि तदनुसार प्रवृत्तियन्नु अर्जुननिगॆ बोधिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+gained the conviction that there is no object of human pursuit greater than this
+
+**Notes:**  
+793. Manorathan is rendered by Sri Sankara as 4 Manastupkaram'. that which causes joy to the mind. Lakewise, too:
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Despite being convinced that they would die today or tomorrow, they get caught up in concerns w.r.t objects they cannot acquire even by the time they die; similarly they regard the gratification of senses as their prime aim of life, believing that there is nothing greater than this in life (11).
 </details>
 </details>
 </details>

@@ -50,6 +50,20 @@ The first sloka is not commented upon separately as the aspects of Atman being u
 
 सत्वगतत्ववु कूडुत्तदॆ? कौषीतकी श्रुतियल्लि दिव्यवैकुंठादिगळु वर्णिसल्पट्टिवॆ ; इवुगळिगॆ सत्वगतत्ववु हेगॆ ? स्थाणु स्थिरस्वभाववुळ्ळवनु ऎंदरॆ नाशक्कॆ अयोग्यनॆंदागलि अथवा नाशक पदार्थक्कॆ अविषयनॆंदागलि अर्थवु, अचलः - अल्लाडिसलु साध्यविल्लदवनु, सनातनः - पूर्वदिंदलू इरुववनु, अनादियु
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+23 Weapons do not cut this (self). fire does not burn it and water does not wet it, nor does the wind dry (st).
+
+24 Its incapable of being cut, it is incapable of being burnt, incapable of being wetted and indeed incapable of being dried. It is eternal present everywhere, fixed, free from movement, and perennal
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (2.23):** Weapons cannot cut It (the self) into pieces, nor can fire burn It; waters do not wet It, nor can wind dry It.
+
+Sri Krishna, the Lord, reiterates for better understanding the indestructibility of self as in 2.17 'know that alone to be imperishable by which all this is pervaded'
+</details>
 </details>
 
 शस्त्राग्न्य्-अम्बु-वायवश् छेदन-दहन-क्लेदन-शोषणान्य् आत्मानं प्रति कर्तुं न शक्नुवन्ति।  
@@ -118,6 +132,24 @@ for, the nature of the self is to pervade all elements; It is present everywhere
 “देहेन्द्रिय मनः प्राणधि: 'नन्य साधनः । नित्यो व्यापि प्रतिक्षेत्रं आत्म भिन्नः स्वतस्सुखी ॥” (आत्मसिद्धियु) ऎंबल्लि “व्यापि” ऎंदु हेळिरुवदु इल्लि हेळिरुव “सत्वगत' प्रयोगदल्लि प्रायवु. इदक्कॆ श्री भाष्यकाररु श्री भाष्यदल्लि प्रथमसूत्रदल्लि व्याख्यान माडिरुत्तारेनॆंदरॆ : “ अनन्य साधनः, स्वप्रकाशः, व्यापी - अति सूक्ष्मतया साचेतनान8 प्रवेशन स्वभावः” “व्याप्ति ऎंदरॆ अणुरूपदल्लि अति सूक्ष्म वागिरुवदरिंद समस्तगळाद अचेतन वस्तुगळ अंतः प्रवेश माडुव स्वभाव वुळ्ळवनु” महानुभावराद ज्ञानिगळाद यामुनेयरु, “आत्माभिन्न प्रति क्षेत्रं' ऎंदु बरॆदिरुवदरिंद जीवात्मनु अविद्यागृहीत परमात्मनॆंब वादवु सरियल्लवॆंदु तोरिसिरुत्तारॆ. आ छेदनदहनादिगळन्नादरो, व्याप्य कर त्याच्च आ तत्वगळु व्यापिसि माडबेकादुदरिंद, शस्त्रदिंद छेदनक्कू, अग्नियिंद दहन क्कू, उदकदिंद तॊयिसल्पडुवदक्कू, वायुविनिंद शोषणक्कू, (इवुगळु इन्नू इतर साधनगळिंद विनाशवन्नु हॊंदिसुवदक्कू सह उपलक्षणगळु) साध्य विल्लवॆंबुदक्कॆ इल्लि मूरु हेतुगळन्नु कॊट्टिरुत्तारॆ. (१) अणुवागि सूक्ष्मवागि रुवदरिंद, (२) आ कारणदिंद सर अचितुगळन्नू व्यापिसुव शक्तियिरुवदरिंदलू, (२) याव अचिद्वस्तुगळू इदन्नु व्यापिसि नाशपडिसलारवादुदरिंद ऎंबदागि, अतः - आ कारणदिंद, आत्मानित्यः - आत्मनु नित्यनु ; अदन्ने उपपादिसुत्तारॆ.
 </details>
 
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Weapons, fire, water and air are not able to effect cutting, burning, wetting and drying as against the self Because, the nature of the self being to pervade all elements (te, the material constituents of the universe), it is present everywhere because of its being subtler than all the elements, it is incapable of being pervaded by them, and because also cutting, burning, wetting and drying are all operations which can be carried out (only) by that which 18 pervaded (and 18 bence subtler than the pervader) 52 Therefore, the 'self' is eternal "It is fixed, free from motion, and perennial That is, by nature it is uncl auging, unshakable and unborn (lit ancient).
+
+""
+
+**Notes:**  
+52 What is stated under II 18 18 recalled here The subtler alone can destroy the grosser  
+53 The immortality of the self is indicated by the self being unlike any mortal thing Though it is known through perception in the mird, it is unlik all other perceived objects This unlikeness, T points out, is dissimilar from the unlikeness which certain logical reasonors find between the seeds in the granary and the seeds sown in the field Hence, inferences put forward by Buddhists to the effect that the self is momentary bocause whatever 18 existent 18 momentary are rejected The self is eternal and unchangeable, (1) because there is nothing to contradict what has been taught so far, or (11) because there is nothing to prove that it 18 changeable, as in the case of the nature of God and unlike in the case of the pot, or (111) because nothing can be taken to be of that kind for which there is no proof, even as what is blue cannot be taken to be yellow The immodifiability of the self 19 absolute and valid at all times
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Weapons, fire, water, wind all these are incapable of effecting cleaving (chedhana), burning (dahana), wetting (kledhana), drying (shoshana) respectively, since it is 'nature of the self to pervade all elements'.
+
+Being subtler than all the elements, it is omnipresent and the effects of cleaving, burning etc can take place by pervading a substance.
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > “अनेन जीवेनात्मना ऽनुप्रविश्य  
@@ -155,6 +187,11 @@ Therefore the self is eternal. It is stable, immovable and primeval. The meaning
 पुरातन ॥ २३, २४ ॥
 
 “स्थाणु” ऎंदरॆ स्थिर स्वभावः - यावुदरिंदलू नाशहॊंददॆ स्थिरवागिरुववनु. अचलः ऎंदरॆ अप्रकंप्यः - कदलिसलसाध्यनु; सनातनः ऎंदरॆ पुरातन हिंदिनिंदलू इरुववनु. इल्लि नित्र शब्ददिंदले अ॰तविल्लदवनॆंबर्थ उंटागु वदरिंद अनादि ऎंब अर्थवन्नु मात्रवे सनातन शब्दक्कॆ हेळबेकागुत्तदॆ. इल्लि कॆलवरु सनातनु ऎंबुदु छांदस प्रयोगवु, सनादन ऎंदिरबेकॆंदु हेळि महर्षि प्रयोगक्कॆ दोष कल्पिसुवदक्कॆ, अंतह प्रबलकारणवेनू तोरि बरुवदिल्लवु. ॥ २४ ॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Hence self is everlasting, unchangeable, immovable and eternally the same (primeval / ancient) (23-24).
 </details>
 </details>
 </details>

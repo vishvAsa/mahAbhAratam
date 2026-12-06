@@ -57,6 +57,23 @@ Sloka 17.
 
 भाष्यार्थवु-मोक्षदायक सात्विकतपस्सु ऎंताद्दॆंदरॆ हेळुत्तारॆ. अफलाकांक्षिभिः ऎ॰ द रॆ फलाकांक्षा रहितै-फलदल्लि ममतॆयिल्लदिरुव, युक्त ऎंदरॆ परमपुरुषाराधनमिद मितिचिनायु,-इदु ऎंदरॆ ई तपस्सु, परम पुरुषन आराधनॆरूपवॆंब मनोभावदिंद सेरिरुव, इद रिंद आत्म स्वरूपचिस्तनवु हेळल्पट्टितु. नरै-हीगॆ करॆयोगवन्न नुष्ठिसुत्ता उपायानुष्ठानमाडुव प्रपन्नरिंद, परया श्रद्धया-श्रेष्ठवाद श्रद्धॆ यिंद ऎंदरॆ सात्विकश्रद्दॆयिंद, यत्त्रिविधं तपः याव मेलॆ हेळिद मूरु विधवाद तपस्सु ऎंदरॆ, 'कायवात्मनोभिस्तं-शरीर वाक्कु मनस्सिनिंदलू अनुष्ठिसल्पट्टितो, यत् ऎंबुदु मूलदल्लिल्लव, तत् ऎंबुदिरुवदरिंद, यत् ऎंबुदन्नु इट्टु कॊळ्ळतक्कद्दॆंब तात्पर्यवु, तत् अंतह तपस्सु सात्विक कं परिचक्षते-सात्विकतपस्सॆंदु हेळल्पडुत्तदॆ. तपस्सु कर्मयोगक्कॆ सेरिदुदु, आदुदरिंद माडतक्क कर्मगळल्लि फलापेक्षॆयिल्लदॆ परम पुरुषा राधनवॆंदु भाविसि परम पुरुषप्रीत्यर्थवागि, सात्विकश्रद्धॆयिंद कूडिदुदागि शरीर वाक्कु मनस्सु ऒंदॊंदरल्लि मात्र तपोनियमविद्दरॆ सालदॆ, मूर रल्लू ऒंदे विधवागि तपस्सु अनुष्ठिसल्पट्टरॆ अदु सात्विकतपस्सु ऎंदु हेळिसि कॊळ्ळुत्तदॆ. इदक्कॆ फलवु इल्लि हेळल्पडदिद्दरू सात्विकवॆल्ला मोक्ष मार्गक्कॆ अनुकूलिसुत्तदॆंदु हिंदॆ हेळिरुवदर प्रकार ऊहिसतक्कद्दागिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17 That threefold austerity performed with perfect fasth by men who do not desire any frusts and who are devoted, is said to be characterised by the quality of sattva.
+
+That threefold austerity which is performed with perfect faith by means of the body, speech and mind by men who do not desire any fruits and who are devoted, that is are constantly engaged in thinking that this is worship of the Supreme Person-this is said to be characterised by the quality of sattva.
+
+**Notes:**  
+831. T. C. refers to and refuses the interpretation of 'calam' as transient and 'adkruvath' as unsteady and interrupted by impediments' The correct distinction is that while the latter shows the fruits to be transient, the former indicates that even while they last, they are uncertain
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The three-fold austerity, performed with supreme faith by those desiring no return, but engaged only for the sake of the supreme they call it 'austerity of satthya'.
+
+The three-fold 'tapas' peformed with faith through body / speech / mind by men expecting no return and inspired by the thought of worshipping the Supreme person, they call as 'Saathvic penance' (17).
+</details>
 </details>
 </details>
 

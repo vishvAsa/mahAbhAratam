@@ -82,6 +82,20 @@ The way in which अन्योन्याश्रय will not happen if one 
 
 संसर्ग प्रयुक्त सत्वदुःखानां हानि रुपजायते, प्रसन्न चेतसः आत्मावलोकन विरोधि दोष रहित ईतनिद्दरू, नीरिन मध्यॆयिरुव पद्म पत्रदहागॆ ईतनु इरतक्कद्दॆंदु सूचिसुव दक्कागि विषयानिंद्रिरैश्चर्र ऎंब प्रयोगक्कॆ इंद्रिय्यः विषर्या तिर सत्य वर्तमानः ऎंब भाष्यवु ; भोग्य वस्तुगळ मध्यॆ ई भोक्ता इद्दरू निर्लिप्तनागिरबेकु ऎंबुदु बोधिसल्पट्टितु. मनस्सन्नु तन्न वशमाडिकॊळ्ळबेकु ऎंबुदु विधेयात्मा ऎंबुदरिंद हेळल्पट्टितु. शास्त्र जन्य ज्ञान विवेकोत्थज्ञान गळ मूलक आत्मनु मनस्सन्नु वशमाडिकॊळ्ळबेकॆंब तात्सरवु. मनस्सु अन्यथा प्रवर्तिसिदरॆ, तन्न धम्म भूतज्ञान द्वारा अदन्नु निग्रहिसुव शक्ति इरबेकॆंब भाववु. हीगॆ विवेकद बलदिंद मनस्सन्नु स्वाधीन पडिसिकॊंडरॆ मनश्यांतियु दॊरॆयुत्तदॆ ऎंदु प्रसाद मधिगच्छति ऎंदु हेळल्पट्टितु. आग मनस्सिन ऎंटु मलगळू कळॆदु होगुवदरिंद निर्मलांतःकरणो भवति ऎंब भाष्यवु. चर्र ऎंबुदक्कॆ तिरस्कृत्य वर्तमानः ऎंबर्थवु हेगॆ ? ऎंदरॆ धातुवु गत्यर्थकवादुदरिंद बरी आक्रमणरूपगत्यर्थदिंदलागलि भक्षणार्थदिंद लागलि तिरस्कारार्थवु विवक्षितवु. प्रसाद शब्दक्कॆ मनो नैर्मल्यवॆंबर्थवु हेगॆ ऎंदरॆ, विधेयात्मा आदुदरिंद मनस्सु प्रसन्नतॆयन्नु हॊंदुत्तदॆ ऎंब भावदिंद हागॆ व्याख्यानवु, मुंदिन श्लोकदल्लि, प्रसादवागलिक्कागि सर्वदुःखगळ हानियु उंटागुत्तदॆ ऎंदु हेळिरुवदरिंद प्रसादवु मनस्सिन संबंधवादु दॆंबुदु व्यक्तवु, अदू अल्लदॆ प्रसन्न चेतसः ऎंब प्रयोगवु मूलदल्ले इरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+64 But he who experiences (with indifference) the sense-objects with the help of senses which are free from desire and aversion and are under his own control, has an obedient self, and attains tranquillity.
+
+Having fixed, in the manner already described, the mind in Me, who am holy and auspicious and the only object fit for meditation, and am the Lord of all, be who experiences, that is, views with in- difference, the sense-objects with the help of senses which are free from desire and aversion on account of all his impurities having been completely burnt out, and which are under his control-(such a person) has an obedient self, that is, a disciplined mind He attains trans- quillity The meaning is that his mind (antahkarana) will be freed from impurities
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** But the one who goes through the sense objects with the senses free from love and hate, disciplined and restrained attains serenity.
+
+Focussing the mind on Me as stated earlier, he looks with contempt at the sense objects and having senses under control; free from hate and love arising out of the 'impurities of mind having been burnt out', he achieves a disciplined self and serenity (64).
+</details>
 </details>
 
 

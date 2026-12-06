@@ -85,6 +85,20 @@ Shruti says, येन द्यौरुग्रा पृथिवी च द
 
 भाष्यार्थवु.-अहं निरतिशय धारणशक्तियुळ्ळ नानु, पृथिवीं- भूमि यन्नु, आविश्य - व्यापिसि, साणि भूतानि , आ प्रथवियल्लिरुव चराचर सर्व भूतगळन्नु, ओजसा ऎंदरॆ मना प्रतिहत सामर्थ्यन - नन्न तडॆ यिल्लद सामर्थ्यदिंद, धारयामि - धरिसिरुवॆनु पृथिविय अनेक वस्तुगळन्नु गुरु लघुवादवुगळन्नु धरिसिरुत्तदॆ. अवुगळिगॆ अधिष्टानवागि पृथिविगॆ अवुगळन्नु धरिसि रुव शक्तियुंटु, अदु नन्निंदले कॊडल्पट्टि दुदु, इदरिंद भूमिगू अदरल्लि रुव समस्त भूतगळिगू ताने धारकनु ऎ॰दु हेळिदंतायितु. हीगॆ तानु धारकनागिरुवदु भूमिगू भूमियल्लिरुव भूतगळिगू मात्रवे अल्लदॆ विश्वक धारकनॆंदु हेळिदंतायितु, ऎंदरॆ पृथिवियन्नु कुरितु हेळिदुदु, सर्व लोक गळन्नू कुरितु हेळुवदक्कॆ उपलक्षणवागि हेळल्पट्टितॆंदु भाविसतक्कद्दु, तथा - हागॆये अमृत रसमयः - आतन किरणगळॆल्ला अमृत सदृशवागि रसवर्धकग ४गिरुवदरिंद अमृत रसमयनाद, सोमो भूत्वा - चंद्रनागि, स षधीः - इतर प्राणिगळिगॆ भोग्यगळाद समस्त गिडमूलिकॆगळन्नॆल्ला, पुष्णामि- पोषिसि वृद्धि हॊंदुवहागॆ माडुत्तेनॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13 Entering the earth, I support all embodied beings by My power I nourish all plants, having become the moon, full of nectar
+
+Entering the earth I support all embodied beings by My power, that is, by My energy which cannot be obstructed Similarly, having become the moon, full of the essence of nectar, I nourish all plants
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** I enter the earth (each planet) and by My energy it (they) stays in the orbit. Becoming the juicy Soma, I nourish all plants.
+
+Entering the prithvi (the earth) I support all beings by My strength
+</details>
 </details>
 
 तथाहम् अमृतरसमयः **सोमो भूत्वा सर्वौषधीः पुष्णामि।**
@@ -106,6 +120,13 @@ Likewise, becoming the Soma consisting of the juice of the nectar, I nourish all
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इदरिंद चंद्रनमूलक नाना विध रसगळन्नु सस्य वर्गक्कॆ उंटुमाडुवहागॆ माडि, पोषिसुवहागॆ माडुवॆनु ऎंब तात्पर्यवु. आ रसगळु यावुवॆंदरॆ कटम्म लवण मधु मॊदलाद रसगळु. इल्लि सोमो भूतत्व ऎंदरॆ नाने चंद्रनागि ऎंबर्थवल्लवु. हिंदॆये गमानिश्य ऎंदु हेळिरुवदक्कॆ समवागि सोनो भूत्वा ऎंब प्रयोग वादुदरिंद सोममा विश्य ऎंबर्थवागि भाविसतक्कद्दु. आदुदरिंद चंद सोममाविश्य शरीरकनागि चंद्रनिगॆ अदरिंद धारकनागि सस्य वर्धकनागिरुववनु नाने ऎ॰ब च॰द्र भाववु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+(Ojhasaa).
+
+Similarly becoming the nectary Soma, I nourish all the plants and herbs (13)
 </details>
 </details>
 </details>

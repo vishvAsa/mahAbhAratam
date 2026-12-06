@@ -126,6 +126,30 @@ Though here the word शाश्वतधर्म indicates the means, even th
 
 हेळिदंतायितु ; नमगॆ मोक्षवु निरतिशयानंदवन्नु अनुभविसुव अवस्थॆयु, सुखवु देहधर मात्रवे ऎंदु भ्रमिसतक्कद्दल्लवु, अदु आत्मगुणवे आदरॆ हि॰दॆ १३ नॆय अध्याय ६ नॆय श्लोकदल्लि “इच्चाद्वेष सुखं दुःखं” इत्यादिगळु क्षेत्रविकारगळॆंदु हेळल्पट्टिवॆयल्ला, ऎ॰दरॆ क्षेत्र संबंधदिंदुंटादवु ; आदुदरिंद हागॆ हेळल्पट्टवु. क्षेत्र स॰ब॰धविल्लदिरु वाग निरतिशयवाद आनंदवु आत्मद गुणवु ; श्रुतिय * अनंदीभवति” ऎंदे हेळिरुत्तदॆ; आदुदरिंद मोक्षप्राप्तियल्लि निरतिशयानंद प्राप्ति ऎंबुदु नम्म मतवु, इदु ईषदपि दुःखसंबंधवुळ्ळदल्लवॆंदु तिळिसुवदक्कागि "अशरी रं वा वसनं न प्रियाप्रिये स्प शतः” (छा, ८,१२.१) ऎंब स्मृतिप्रमाण विरुत्तदॆ, आदुदरिंदले सुख कांतिकस्य च ऎंब प्रयोगवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+27 For I am the basic support of the individual self which (in its pure state) is immortal and immutable, as also of everlasting power and glory (or dharma), and of perfect bliss
+
+Be-
+
+The word, 'k' (rendered as 'for '), is indicative of cause cause I, when served by the discipline of devotion which is unswerving, am the basic support 728 of the individual self?" which is immortal and immutable, as also everlasting dharma, that is, of superb power and glory, and also of perfect bliss, that is to say, of the bliss which can be attained by the man of wisdom described in such passages as "Hold-
+
+ing that Vasudeva is everything" (VII 19)-(because of all this one who serves Me with the discipline of devotion transcends the gunas)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** For, I am the ground of the imperishable and immortal Brahman, of eternal Dharma and unending bliss.
+
+impossible to vanquish.
+
+Becoming qualified for the state of Brahman, The word 'hi' here is used in the 'cause' sense.
+
+I am being the ground of individual self (imperishable, immortal and of 'eternal Dharma', that is, excelling eternal prosperity and felicity attained by Jnaanin).
+
+Text 7.19 states 'Vaasudeva is all' and I being of the nature stated here DEVOTION TO ME helps the jivaatma to cross beyond the Gunas.
+</details>
 </details>
 
 यद्यपि शाश्वत-धर्म-शब्दः प्रापक-वचनः,  
@@ -172,6 +196,11 @@ Bhaktiyoga here observes Swamy Deshikan.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मुंदॆ शाश्व तस्यच धरस्य ऎंबुदक्कॆ भाष्यवन्नु बरॆयुत्तारॆ-साद्योपायक्कॆ कारणनू नाने ऎंदु, “कृष्णं धर सनातनं” ऎंबल्ल मत्तु “नारायणः शाश्वत धर गोस्ता” ऎंबल्ल (भार, शान्वि, २४३-५) तोरिबरुव सिद्धपायनॆंब अर्थवु तोरिदरू, प्राप्य विषयवन्नु हिंदॆ इरुव अमृतस्याव्ययस्य च ऎंब पदगळू, मुंदॆ इरुव सुख कान्ति कस्य च ऎंब पदगळू, प्राप्यवन्ने हेळु वदरिंद मध्य इरुव इवॆरडु पदगळू प्राप्यवन्ने लक्षिसुत्तदॆंदु हेळुत्तारॆ यद्यसि शाश्वत धरशब्दवु प्रापक वचनः, सिद्धोपायत्ववन्नु सूचिसुवंति द्दागलि अथवा अंतह कृतयुग धरप्रतिष्ठॆयन्नागलि, सूचिसुत्तदॆ. तथापि-हागा दरू, पॊत्तरयोः - हिंदॆ मत्तु मुंदॆ इरुव शब्दगळु, प्राप्य रूपन- प्राप्यवन्नु बोधिसुवदरिंद, तत्साह चात्- अवुगळ जॊतॆयल्लि ई पदगळू मध्य दल्लिरुवदरिंद, अयमपि- इदू कूड, प्राप्यलक्षक - प्रा प्यवन्ने बोधिसु वंताद्दु ; सश्वेश्वरनिगॆ नित्य कैरगळन्नॆसगुव प्राप्यदॆशॆयन्नु बोधिसु तदॆंदु भाविसबहुदु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Though the phrase, 'everlasting dharma', is denotative of that (conduct or activity) which leads to attainment, yet because what follows and what precedes (it) are indicative of goals of attainment, this (phrase), too, being placed among them, denotes an attainable goal.
 </details>
 </details>
 
@@ -239,6 +268,20 @@ the pleasures of Indra and others last for a long time. But compared to the Sukh
 तय ज्ञानवु ; गुणत्रयगळु हेगॆ बंधकगळु, अवुगळ बंधदिंद बिडुगडॆ यन्नु हॊंदुव प्रकारगळू, इवन्नॆल्ला तिळिसि, हीगॆ अनुष्ठिसिदरॆ अ॰तह त्रिगुणातीत्ववु लभिसुत्तदॆ ऎंदु ब्रह्मभूयाय कल्पते ऎंदु निगमन माडि हेळि, अ॰तह प्राप्तिगॆल्ला, साज्यगळाद भक्तियोग निष्ठॆ मॊदलादवु गळिगू मोक्ष प्राप्तिगू ताने कारणवॆंदु ब्रह्मणोहि प्रतिष्ठाहं ऎंदु हिंदॆ हेळिदुदन्नु स्मरणॆगॆ तंदिरुत्तारॆ,
 
 ऎंब अर्थ तात्पय्यगळु समाप्तवादवु. श्रीमते निगमान्य महादेशिकायनमः श्रीमतॆ श्रीनिवासमहादेशिकाय नमः
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+What is said amounts to th's Earlier, in the passage beginning with, "For this mayä of Mine made of the three gunas for purposes of play, is difficult to transcend. Those who seek refuge with Me entirely (they cross beyond this maya)" (VII 14) it has been taught that seeking refuge with the Lord is the only means for the transcen- dance over the gunas and the attainment therefrom of kasvalya, supra- mundane glory and union with the Lord Therefore, the sole means for transcendence over the gunas and for the condition of the brahman (attainable) therefrom is seeking refuge with the Lord with singleness of purpose 730
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In other words earlier statement vide 7.14 that 'for this wonderful Maaya of Mine comprising three Gunas is extremely difficult to break through, except for those taking refuge in Me'.
+
+Thus surrendering to the Lord is the only method for crossing beyond the Gunas and for achieving the state of Brahman [Surrender to the Lord, which as Prapatthi, mentioned as an 'anga' (organ)of unswerving Bhakti Yoga.
+
+As Prapatthi itself is an independent path, this may be debatable] (27).
 </details>
 </details>
 </details>

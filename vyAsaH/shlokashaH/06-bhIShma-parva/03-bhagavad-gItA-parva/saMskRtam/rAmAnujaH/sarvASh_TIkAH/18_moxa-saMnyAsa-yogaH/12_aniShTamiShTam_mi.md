@@ -71,6 +71,7 @@ Even nitya and naimittika karmas are enjoined as being associated with attainmen
 
 भाष्यार्थवु-ऒंदेविध लौकिक करगळिगॆ हेगॆ नियत फलगळु भिन्नवो, हागॆये वैदिक करगळिगू इरबेकल्लवे? लौकिक करगळल्लि फलेच्छा इरलि, इल्लदे इरलि, हेगॆ ऒंदे विधवाद फलगळो, हागल्लवे वैदिककरगळल्लू इर तक्कद्दु ऎंदु शम्मिसि, आ शजाविगॆ ई संदर्भदल्लि हागल्लवॆंदु समाधानवु हेळल्पडुत्तदॆ.
 </details>
+
 </details>
 
 **अनिष्टं** नरकादि-फलम्; **इष्टं** स्वर्गादि;  
@@ -133,6 +134,22 @@ me after completion of the karmas.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अनिष्टं इष्टवल्लदुदु, अदु दुःखरूपवागिरुवदु, आदुद रिंद नरकादिफलं-ऎंदु व्याख्यानवु. इष्टं-हितवादुदु सुखवु, आदुद रिंद स्वर्गादि ऎंब व्याख्यानवु, आदिशब्ददिंद अंतह इतर सत्यादि लोक गळु हेळल्पट्टवु, मिश्रं- इवॆरडू सेरिदुदु, आदुदरिंद अनिष्ट संभिन्न ऎंब व्याख्यानवु, अनिष्ट रूपवाद दुःखदिंद सेरिरुव, पुत्र पशु अन्नवे मॊदलादुवु, इवुगळिंद कूडिदुदु, एतत्तिनिधं करणः फलं-ई मूरु विधवागिरुव करगळ फलवु, अत्यागिनां ऎंदरॆ कत्व ममता फल त्याग गळन्नु माडदिरुववरिगॆ, प्रेत्यभवति-आदुदरिंद मोक्षार्थिगळल्लदवरिगॆ देहाव सानानंतर उंटागुत्तदॆ. इल्लि प्रेत्य ऎंबुदरिंद कानुष्ठानोत्तर काल मित्यर्थः-करवन्न नुष्ठिसिद मुंदिनकालदल्लि ऎंब तात्परवु. करद फलवु भगवदनुग्रह निग्रहरूपदल्लि प्राप्तवागुवदरिंद कानुष्ठानोत्तर कालवॆंब व्याख्यानवु, प्रेत्य ऎंदरॆ देहावसानानंतर ऎंदर्थवागुवाग, उत्तरकालिकवॆंदु लाक्षणिकार्थवु हेगॆ ? ऎंदरॆ कॆलवु अत्युत्कट पुण्यपापगळिगॆ ई जन्मदल्ले देहावसान पूत्वभावियागिये लभिसुवदरिंद हागॆ व्याख्यान वॆंदू भाविसतक्कद्दु. नतु सन्मासिनां क्वचित् ऎंदरॆ नतु कत्यादि परित्यागिनां क्वचिदपि मोक्ष विरोधिफलं भवति-कर त्यादिगळन्नु बिट्टु इल्लि आदिपददिंद ममताफलगळू हेळल्पट्टवु, हीगॆ मूरन्नु बिट्टवनिगॆ यादरो ऎल्लियू मोक्षविरोधिय फलगळु प्राप्तवागुवदिल्लवु ; अत्यागिगॆ प्राप्तवागुव मोक्ष विरोधियागिरुव अनिष्टं इष्टं मिश्र' ऎंदु मेलॆ हेळिद मूरु विध फलगळू उंटागुवदिल्लवॆंब भाववु एतदुक्तं भवति- ई श्लोक तात्सरवु इष्टे यपि, यज्ञाद्यग्नि होत्र महा यज्ञा दीनि नित्या नेवयज्ञवे मॊदलाद अग्नि होत्र वैश्वदेवादिगळु नित्यगळाद कर गळे, प्रतिदिनदल्लि माडतक्क आज्ञा कैगळे ऎंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12 In regard to those who have not renounced (or alyāgins), the frusts of works, after their performance (lut after death), are threefold undesirable, desirable and mixed but never (are there any much fruit) to those who have renounced
+
+What is unde arable is hell and such other fruits What is desir able is Svarga and such other fruits 860 When combined with what is undesirable, sous, cows, food and such other fruits (which may by themselves seem de irable) are mixed
+
+To those who have not renounced that is, to those who are without the renunciation of the agency, sense of possession and fruits, threefold are these fruits of work after death The meaning of "after death (pretya) my le taken to be in the time which is posterior to the performance of works' But never to those who have renounced that, is, to those who have renounced the sense of agency etc, never are there any fruits opposed to final release
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** It is impossible for any one possessing a body to renounce all actions in their entirety. But the one who gives up the fruits of actions, is called a man of renunciation.
+
+of The results are: Undesirable-Naraka etc; desirable- heaven etc. and the mixed - sons, cows etc which are combined with 'some undesir- able results': These three Karma effects happen after death to those who have not renounced fruits/agency/attachment to works i actions but to those have renounced no such results that are, 'antagonistic to release' occur.
 </details>
 </details>
 
@@ -203,6 +220,22 @@ Sloka
 
 पृथन परियते, मोक्षविनियोग (१) ( तमेतं वेदानुवचनेन ब्राह्मणा विविदिष यज्ञन दानेन तपसा आ नित्य नैमित्तिक करगळन्नु पयोगिसुव रीतिय व्यत्यासदिंद, अवुगळिंदुंटा गुव फलदल्लू व्यत्यासवॆंबदागि, परिक्रियते-ऒंदेविध करानुष्ठानवु भिन्न फलगळन्नु हेगॆ कॊट्टितॆंब शबा, परिहरिसल्पडुत्तदॆ. ऒंदे करवु ऐहिक जीवनोद्देशदिंद माडिदरॆ आ फलवन्नू, अथवा अन्यकामनाभिलाषॆयिंद माडिदरॆ अंतह फलवन्नू, हेगॆ बेरॆ बेरॆयागि कॊडुत्तदो, हागॆये मोक्षाधिकारिगू कूड त्यागसंस्कार मूलकवागि मोक्षक्कॆ हेतुवागि व्यत्यस्तफलवन्नु कॊडुवदरल्लेनू संदेहविल्लवु. विनियोगव्यत्यासदिंद फल दल्लि व्यत्यासवुंटागुवदरल्लेनू संदेहविल्लवॆंब भाववु. कत्यादि त्याग गळिल्लदे इरुव असंस्कारदिंद अनिष्ट मिष्टं मिश्रं हीगॆ मूरु विध फल गळू, कत्यादि त्यागपूरक पृथग्विनियोग रूप संस्कारदिंद मोक्ष फलक्कॆ साधनवागुवदू, समंजसवादुदे ऎंब भाववु ; हागॆ नित्यादि .कानुष्ठा नवु मोक्षरूप विनियोगक्कॆ साधनवॆंदु हेगॆ हेळुत्तीरि ? ऎंदरॆ अदक्कागि श्रुति प्रमाणवन्नु दयपालिसुत्तारॆ. मोक्षविनियोग-मोक्षक्कॆ, उपका रकवॆंबुदादरो, “ तमेतं वेदानुवचनेन ” इत्यादिभिः ऎंब बृहदा रण्यकवे मॊदलाद वाक्यगळिंद व्यक्तपडुत्तवॆ. इति-इदीग श्लोकाभिप्रायवु. ई श्रुतिवाक्याभिप्रायक्कॆ हिंदॆ १८-७नॆय श्लोकवन्नु परांबरिसि, नित्यनैमि तिकगळु उपासनॆगॆ अङ्गवागि, उपासनॆगॆ प्रतिबंधक पापगळन्नु होगलाडिसि आत्मावलोकनवन्नुंटुमाडि, मोक्षक्कॆ साधनवॆंदु हेळल्पट्टिरुत्तदॆ. अवु गळन्नादरॆ फल सङ्खादि रहितवागि अनुष्ठिसिदरॆ मोक्षक्कॆ सहकारियु ऎंब तात्परवु. आदरॆ आ तमेवं विद्वानमृत इह भवति, नान्यपना विद्यते अयनाय” ऎंदु (पुरुषसूक्त) नियमनवु इरुवदरिंद उपासनवु मोक्ष साधनवु, उपायवु ; अदल्लदॆ इन्नु याव उपायवू इल्लवु, ऎंदु व्यक्त वागि हेळिरुवदरिंद, करवु व्यावरिसल्पट्टिरुवाग, अदर अवश्यकतॆ एनु ? अदु बंधकवल्लवु, विनियोग भेददिंद मोक्षक्कॆ सहकारियु ऎंदु हेळुवदु हेगॆ न्यायवु ? ऎंबाक्षेपद निरसनक्कागिये “ तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति ” ऎंब श्रुतिवाक्यवन्नु इल्लि उदाहरिसिरुवदॆंदु भाविसतक्कद्दु. आदुदरिंद नान्यः सन्हा ऎंदु हेळिरुवदरभिप्रायवेनॆं दरॆ ई यज्ञदानतपस्सुगळ सरियाद अनुष्ठानद “ द्वारेण परंपरया साधनानक विनियोगः ऎंदु श्री देशिकरवरु अप्पणॆ कॊडिसिरु त्तारॆ. हागादरॆ “ न्यान्यः सन्याः” ऎंदु श्रुतिप्रयोगद अर्थवेनु ऎंदरॆ -अव्यवहितसाधनवन्नु तिळिसुव भावनॆयिंद, हागॆ हेळल्पट्टितॆंदु उपदेशि सिरुत्तारॆ. अर्जुननु अध्यायादियल्लि सन्या सत्याग शब्दगळु भिन्नार्थगळे अथवा एकार्थवुळ्ळ पठ्यायपदगळे ऎंब प्रश्नॆगॆ, हिंदॆ ऎरडू ऒंदे ऎंदु हेळिदंशवु पुनःइल्लि अनुवदिसल्पडुत्तदॆंब भाववु, ई श्लोकदल्लि व्यक्त पडुत्त दॆंदु ई श्लोकभाष्यवन्नु निगमनमाडि हेळुत्तारॆ. तत्-आ कारणदिंद,
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+What is said amounts to this Though the agnihotra, the (five) great sacrifices and similarities are indeed obligatory, still as in the case of the difference in their applications in regard to their suitability (for performance) throughout life and their suitability (for performance) for winning the objects of desire, there is also difference in application in regard to their suitability (for performance) for final release Thus (the objection) is overcome And their application for fuel release may be seen in passages like "The Brahmanas deure to know Hum
+
+who has been mentioned above, by sacrifices, by giving gifts and by austerities associated with fasting" (Brh Up IV. 4. 22).91
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+All the great sacrifices, beginning with Agnihotra mentioned above, are to be done for achieving 'objects of desire' but their application is different for the purpose
+
+of release.
+
+Their application for release is apparent from Vedic texts like Brih Up (4.4.22) "The Braahmanas know Him by Vedic studies, sacrifices, gifts, austerities combined with fasting'.
+</details>
 </details>
 
 तद् एवं क्रियमाणेष्व् एव कर्मसु कर्तृत्वादि-परित्यागः शास्त्र-सिद्धः सन्न्यासः स एव च त्याग इत्य् उक्तः।  
@@ -240,6 +273,11 @@ Such giving up agency etc., are relevant only with regard to acts that are actua
 
 याव कारणदिंद ऎंदरॆ, करगळन्नु संपूर्णवागि स्वरू पत्याग माडुवु विरुद्धवादुदरिंदलू, अनुष्ठिसुव प्रक्रियॆय प्रकार फलभेदविरुवदरिंदलू, कर ममताफल त्यागगळ पूक आ मैसदिद्दरॆ तावसानुष्ठानवागि बंधकगळागुवदरिंदलू, एवं क्रियमाणेन करसु-हीगॆ नित्यादि कर गळन्नु अनुष्ठिसलेबेकॆंबुदु स्थापितवागि अनुष्ठिसल्पडुव करॆगळल्लि, कत्तादि परित्यागः-कर आदिशब्ददिंद सण्ण फलगळु ई मूरर परित्यागवु, शास्त्रसिद्द सन्यासः-शास्त्रदल्लि विहितवाद सासवु ; स एव त्याग इत्युक्त-अदे त्यागवॆंदू हेळल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, sannydea is the renunciation of such things as agency, as shown in the bastras, in respect of works that are being performed This alone has been spoken of as tyaga
+</details>
 </details>
 
 इदानीं भगवति पुरुषोत्तमे अन्तर्यामिणि कर्तृत्वानुसन्धानेनात्मन्य् अकर्तृत्वानुसन्धान-प्रकारम् आह।  
@@ -263,6 +301,26 @@ Sri Krsna now explains the manner of realising that one is non-agent, by attribu
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इदरिंद विहितकरगळ स्वरूपतः परित्यागव अवैदिकवॆंदु, ऎंदरॆ शास्त्रसम्मतवल्लद विषयवॆंदु हेळिदंतायितु. भवत्य त्यागिनां प्रेत्य ऎंदु मूलदल्लि हेळि, मुंदॆ त्यागिगळ विषयवन्नु हेळु वदक्कॆ हॊरटु, त्यागिनां ऎंदु हेळदॆ, नतु सन्यासिनां क्वचित् ऎंदु त्यागिनां ऎंबुदक्कॆ बदलागि सन्ना सिनां ऎंब प्रयोगविरुवदरिंद ऎरडू समानार्थकगळु ऎंबुदु सिद्दवॆंब भाववु ; आददरिंद स एवत्यागः-सन्मानि सवे त्यागवॆंदु मुगिसिरुत्तारॆ. ई श्लोकदिंद ऒंदु पूरैपक्षवु उंटा गुत्तदेनॆंदरॆ अमुमुक्षुविगॆ करगळु अनिष्ट, इष्ट, मिश्रफलगळन्नु कॊडुत्त वॆंदू, मुमुक्षुवु त्यागियादुदरिंद अंतह फलवु उंटागुवदिल्लवॆंदू, हेळिदरॆ, मुमुक्षुवु संगदिंद अनिष्ठ फलवन्नु कॊडुव करवन्नु माड बहुदे ? हागॆ अनिष्ठ फलवन्नु कॊडुव कल्मवन्नु फल ममतादिगळन्नु तॊरॆदु माडबहुदे ऎंब संदेहवु उंटागबहुदु. इदक्कॆ समाधान हेगॆंदरॆ पूरार्धदल्लि अमुमुक्षुविन विषय हेळबेकागि बंदुदरिंद मूरन्नू हेळिदरु. उत्तरार्धदल्लि मुमुक्षुवादवनिगॆ अनिष्टदल्लि प्रवृत्तिये इल्लवु. ऐहिकगळाद इष्टमिश्रगळल्लि वैराग्यविरुवदरिंद, ई मूरर विभागवे आतनल्लिल्ल वॆंब भाववन्नु मुख्यवागि ग्रहिसतक्कद्दागिरुत्तदॆ. हागल्लदॆ मोक्षार्थि याद प्रपन्ननू अनिष्टादिगळन्नु कॊडुव करगळन्नु माडिदरू, त्यागदिंद अवु लेपिसुवदिल्लवॆंब अशास्त्रीयवाद अभिप्रायक्कॆ हेतुवागुत्तदॆ. रिंद मोक्षार्थियु विहितकरगळन्नु मात्रवे अनुष्ठिसुव त्यागियॆंदु तिळिय तक्कद्दु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krapa) now teaches the method of realising that one is not an agent, by ascribing all agency to the Lord, who is the Supreme Person and the Internal Ruler. It is only from this that there arises the giving up of the sense of possession even in regard to results and works For the Supreme Person, it is well known, takes up all activities having His sport as the only purpose, through the individual self which belongs to Him and with the help of organs, bodies, and life sustaining forces which also belong to Him 8 Accordingly, even the satisfaction of hunger and such other results belonging to the indi- vidual self and the actions which form the means therefor, are the Supreme Person's only
+
+**Notes:**  
+861 It is nocepted that rituals like the agnihotra mas be performed with a double purpowe They are daily duties and also the means for winning rarga Similarly these can be performed by those seeking final releast as both the duties of their stages of life and as auxiliary means for final release See 8 B (111.483-35).  
+862 T C. refers to another reading, likids prayanaya for the purpose of sport, etc'  
+863. Just as a bird in a cage is fed and kept happy for the satisfaction of the king whose pet it is, men satisfy their hunger only for the pleasure of the Lord for whose benefit alone they live and labour (T C)  
+884. Texplains that the phrase ultimately means that portion of the Iedas embodying such conclusions Sankhye krtante' is interpreted by Sri Sankara' as in the l'edanta in which all things to be known are enumerated (aankhydyante) and all actions (korma) find their cessation (anda) Sri Madhva taken it to mean in the 3dna-siddhinta, in the data which is intended for giving rise to true knowledge
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Giving up sense of agency (karthruthva)etc., in the acts actually performed is sannyaasa as established in shaastras That itself is Thyaaga; giving up. Explaining the manner of realising oneself as non-agent, the Lord says that an aspirant should cultivate this attitude through renunciation of 'owning' of actions for it is the Supreme Person who performs all actions through individual selves.
+
+The bodies and Praanas of embodied beings, which are His, exist for His sport - fulfilling hunger and such acts 'constitute means' of accomplishing His sport.
+
+While it may appear that mumukshus are fruit - seekers externally, in effect their actions fulfil the sport of the Supreme Being (12).
 </details>
 </details>
 </details>

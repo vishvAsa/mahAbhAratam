@@ -32,6 +32,11 @@ h distinctive attributes completely.
 
 भाष्यार्थवु:- तावु ईग मुंदॆ हेळुव उपदेशवु तन्न स्वरूपज्ञान वेनु, मत्तु तानु व्यापिसिरुववुगळिगिंत हेगॆ विलक्षणनु ऎंब ज्ञानवेनु, इवु गळिंद युक्तवादुदॆंदू, अवु तिळिद नंतर साधनानुष्ठानक्कॆ बेकादुदु इन्नु याव ज्ञानवू इरुवदिल्लवॆंदू उपदेशिसुत्तारॆ-अहं-नानु, ते-निनगॆ, मद्विषयं ज्ञानं-नन्न स्वरूपादिगळ विषयवाद ज्ञानवन्नु, विज्ञानेन सह- विज्ञानदॊंदिगॆ, अशेषतः-निशेषवागि, वक्षामि-हेळुवॆनु, विज्ञान वॆंदरॆ
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+21 will speak to you fully of this knowledge along with information which makes it distinctive-(knowledge) knowing which, there remains no other thing here (in regard to Myself) that deserves to be known
+</details>
 </details>
 
 **अहं ते** मद्-विषयम् **इदं ज्ञानं** विज्ञानेन सह **अशेषतो वक्ष्यामि।**
@@ -41,6 +46,11 @@ h distinctive attributes completely.
 <details><summary>आदिदेवानन्दः</summary>
 
 I will declare to you in full this knowledge having Me for its object, along with Vijnana or distinguishing knowledge.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** I shall now unfold to you in full this knowledge about God along with the knowledge that makes it vijnaanam (qualified jnaana) knowing which nothing else remains yet to be known in this world.
 </details>
 </details>
 
@@ -119,6 +129,22 @@ you. किं बहुना; यद् ज्ञानं ज्ञात्�
 
 वागि सर्वशेषियागि अवरिगू नियामकनागिरुवुदरिंद अवरिगिंतलू विलक्षण नु. हीगॆ सर्ववन्नु जातगळिगिंतलू विलक्षणनु. इवे मॊदलाद ज्ञा न वी ग विज्ञान शब्ददिंद उपदेशिसल्पट्टितॆंब भाववु. मुंदॆ सदै क रूपा रूपाय विष्णवे सत्वजिष्णवे ऎंबुदरिंद हीगॆ सर्वव्यापियागिद्दरू स्वरूप स्वभाव विकारगळिल्लदॆ हेय प्रत्यनीकत्व कल्याणगुणाकरत्वगळिंद एकरूपनागिद्दानॆंदू, हेळल्पडुत्तदॆ. तेन विविक्त विषयज्ञानेन सह-अंतह सर्ववैलक्षण्यवन्नु बोधिसुव ज्ञानदॊंदिगॆ सेरिद, म रूपविषयज्ञानं-नन्न स्वरूपवन्नु तिळिसुव ज्ञानवन्नु, ऎक्षामि-हेळुवॆनु, उपदेशिसुवॆनु. इल्लि ज्ञानवन्नु हेळु वनु ऎंदरॆ इंतह ज्ञानवन्नुंटुमाडुव शास्त्र विषयवाद उपदेशवन्नु हेळु वॆ' केळु ऎंब भाववु ; आदुदरिंद लाक्षणिक प्रयोगवु. इल्लि विज्ञानशब्दवु इतररु हेळुवहागॆ उपासन परवल्लवु. एकॆंदरॆ उपासनक्कॆ ई ज्ञानविज्ञान गळु हेतुगळागि हेळल्पट्टिवॆ. उपासनवु ज्ञानरूपवादरू, मनस्सिन व्यापा रवाद निरतिशयप्रीतियिंद कूडिद भजनवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I will speak to you fully of this knowledge having Me for its object, along with information which makes it distinctive. The in- formation which makes (this knowledge) distinctive (or vyñāna) is knowledge having for its object (My) distinctive form 330 How I am different from the collection of all things, animate as well as inanimate, other than Myself on account of My being opposed to all that is evil and endowed with the infinitely great glory of countless
+
+179-
+
+multitudes of unbounded, unsurpassed, auspicious qualities of all kinds, along with the knowledge about this differentiation, I will speak about the knowledge having My essential nature as its object Why say much? (I will teach you) that knowledge after knowing which no other thing remains to be known again in regard to Myself
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I shall unfold about Me as object combined with vijnaana, the qualified or distinguished knowledge about Me.
+
+I am distinct from all animate (chith) and inanimate (achith) entities and Me alone, the only Being is 'opposed to all that is evil', I am full of auspicious attributes, unexcelled and innumerable.
+</details>
 </details>
 
 किं बहुना यज् ज्ञानं ज्ञात्वा मयि पुनर् अन्यज् ज्ञातव्यं नावशिष्यते।
@@ -143,6 +169,11 @@ Why say much; I shall declare to you that knowledge knowing which nothing else r
 
 ज्ञातव्यांशवू उपायानुष्ठानक्कॆ इरुवुदिल्लवॆंदु हेळिरुवुदरिंद, लोक गुरुविन उपदेशद महात्मियू, कृपा प्रभाववू ऎरडू इल्लि व्यक्तवु. याव ज्ञानवु ज्ञानवॆनिसलु अर्हवॆंब विषयदल्लि श्री पराशररु हेळुत्तारॆ. “सज्ञा यते येन तदस्त दोषं शुद्धं परं निम्मल मेकरूपं संदृश्यतेवा प्रवगम्यतेवा तज्ञान मज्ञान मतोन्यु दुक्तं” याव ज्ञानवु, पर मात्म स्वरूपादिगळ वैलक्षण्यवन्नु तिळिदु भक्ति रूपापन्न ज्ञानदिंद परमात्म नन्नु साक्षात्करिसि, आतन प्राप्तियन्नु हॊंदिसुत्तदो अदे विज्ञान सहित ज्ञानवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I declare that 'knowing Me nothing remains yet to be known in this world' (2).
+</details>
 </details>
 
 वक्ष्यमाणस्य ज्ञानस्य दुष्प्रापताम् आह --
@@ -157,6 +188,17 @@ Sri Krsna declares that this knowledge, which will now be taught, is difficult t
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मिक्किदुदॆल्ला अज्ञानदल्ले सेरिदुदु.”
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krana now) says that this knowedge which is to be taught,
+
+18 such as 14 difficult to be obtained
+
+**Notes:**  
+331 Sri Sankara understands all who strive for mokea to be siddhas, those who have attained perfection.  
+332. The purport is that only a very few know Him thus.
 </details>
 </details>
 </details>

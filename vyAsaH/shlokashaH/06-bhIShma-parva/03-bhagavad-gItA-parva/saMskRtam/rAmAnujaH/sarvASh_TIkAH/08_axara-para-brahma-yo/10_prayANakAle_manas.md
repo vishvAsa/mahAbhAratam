@@ -36,3 +36,15 @@ Next is described the mode of meditation, to be adopted by the ātma-seeker (Kai
 
 [[९-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[९-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** samyak With the power of Yoga one who fixes his life-breath between the eyebrows at the time of his death, contemplating on Me with devotion, attains the Supreme Divine Person.
+
+[[९-तमस्य व्याख्या दृश्या।]]
+</details>

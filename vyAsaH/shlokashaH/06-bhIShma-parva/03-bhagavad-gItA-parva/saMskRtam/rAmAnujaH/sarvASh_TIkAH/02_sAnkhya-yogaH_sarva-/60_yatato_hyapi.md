@@ -66,6 +66,22 @@ Except by the experience of the self, the hankering for objects will not go away
 
 भाष्यार्थवु :- आत्मदर्शनेन विना - आत्मदर्शनदिंदल्लदे, विषयराग - आ विषयासक्तियु, न निवर्तते - होगुवदिल्लवु, अनिवृत्ते विषयागे - विष यासक्तियु होगदे इरलागि, विपश्चित - शास्त्र जन्य ज्ञानदिंदुंटाद विवेक वुळ्ळवनागि, यततः ऎंदरॆ यत मानापि - इंद्रियगळन्नु जयिसबेकॆंदु प्रयत्निसुत्तलिद्दरू कूड, पुरुषस्य - अंतह पुरुषन इंद्रियगळु, प मा धीनि ऎंदरॆ बलवस्ति - तुंब बलवादवुगळु, मनु - आतन मनस्स प्रसभं ऎंदरॆ प्रसह्य - बलात्करिसि, हरस्ति - अपहरिसुत्तवॆ, मनुवू (२. २१५) .हागॆये हेळिरुत्तानॆ:-“मातास्व सा दुहिताना न विविक्तासनोभवेत् । बलर्वा इंद्रियग्रामो विद्वांसनपि कर्ष” “तायि सॊसॆ मगळु इवरुगळु यारॊं दिगू निर्जन प्रदेशदल्लिर कूडदु, एकॆंदरॆ इंद्रिय समूहवु महाबलिष्ठवा दुदु ; ऎष्टु शास्त्र जन्य ज्ञानविरुव विद्वांसनन्नू दुर्मार्गक्कॆ सॆळॆयुत्तवॆ.” ऎंदिरुवदरिंद शास्त्र जन्य ज्ञानविद्दरू कूड, इंद्रियगळ हावळियुंटु ऎंदु हेळिरुवदरिंद, यतु विपत्ति) ऎंब प्रयोगवु ; इदुवरॆगू हेळिद अभि प्रायगळन्नु सहिसि हेळुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+60 Even in the case of the wise man who strives (to control them), the senses prove rebellious, and carry away the mind forcibly
+
+beholding the self, the longing for sense-cbjects does not go away
+
+When the longing for sense-objects does not go away (and continues to remain), the senses even of the wise man who strives (to control them), prove rebellious, that is, (too) violent (to be controlled), and carry away the mind after overcoming it by force
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The senses , which are so agitating forcibly carry away the mind of even a man of discrimination who is endeavouring to control them Having restrained his senses , let him remain in meditation, regarding Me as the Supreme; for, his knowledge is firmly set whose senses are restrained
+
+Experience of the self alone results in keeping away from sense - objects; and if the hankering for them is still present, even a wise man despite his efforts to restrain them becomes violent.
+</details>
 </details>
 
 
@@ -98,6 +114,22 @@ It is shown thus that there is अन्योन्याश्रय between �
 एवं - ई प्रकारवागि, इंद्रियजय आत्मदर्शनाधीन) इत्यादि - इंद्रिय जयवु आत्मदर्शनक्कॆ अधीनवादद
 
 हागॆये आत्मदर्शनवू इंद्रियगळ जयक्कॆ अधीनवादुदु, इति - हीगॆ, ज्ञान निष्ठॆ ऎंबुदु, दुष्कृपा - हॊंदलसाध्यवु. हीगॆ परस्पराधीनवागिरुवदरिंद हॊंदलसाध्यवॆंब भाववु. हीगॆ हेळिदरॆ अनोन्याश्रय दोषयुक्तवाद उक्ति आगलिल्लवे ? ऎंदरॆ अदरिंदले इदु उंटागुत्तदॆ, इदरिंदले अदु उंटा गुत्तदॆ ऎंब हेळिकॆयल्लि अनोन्याश्रयदोषवन्नु हेळबहुदु. परस्पर सहा यकगळागि परस्पराभिवृद्धिगॆ अधीनगळागिरुववरल्लि अनोन्याश्रयदोषविल्लवु. अदु हेगॆ ऎंबुदु मुंदिन श्लोकदल्लि व्यक्त पडुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, the conquest of the senses 18 dependent on the seeing of the self, and the seeing of the self is dependent on the conquest of the senses. Hence firm devotion to knowledge is difficult to obtam
+
+**Notes:**  
+86 The torm, ubhi raya, here applied to the Lord is taken to qualif His divine form as seen by Arjuna before him The ideas connoted are suc') auspiciousness as destroys sins and fitness for being an object of meditation compare also the conimentary under X 10  
+87 The vicious circle of sonse control loading to vision of the self and such Vision being needed for sense-control is broken by the teaching that meditation on God destroys sins and promotes sense control
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus restraining the senses is dependent on vision of the self which itself depends on the former.
+
+Because of this mutual dependence 'the Jnaananishte' or firm devotion to knowledge is hard to acheive (60).
 </details>
 </details>
 </details>

@@ -76,6 +76,20 @@ How desire is the enemy is explained here. In the previous sloka it was told tha
 
 इदरर्थवु :- ई जगत्तॆल्ला परमात्मन शक्तिगळिंद व्यापिसल्पट्टिवॆ ऎंदु हेळुत्तारॆ, इल्लि शक्ति ऎंदरॆ शक्तनल्लिरुव कार्योपयोगियाद अपृथक्किद्द विशे षणवु. शक्तिगळु मूरु :-(१) सर्वोत्कृष्टवागि बलिष्ठवादुदु विष्णु शक्तियु (२) अष्टु बलिष्टवल्लदॆ ऎरडनॆयदादुदु जीवात्मशक्तियु (३) मूरनॆय शक्तियु, पुण्य पापात्मक कर्मरूपवाद अविद्यॆयु. ई मूरनॆयदरिंद ऎरड नॆय शक्तियु आवरिसल्पट्टिरुत्तदॆ. इदरिंद क्षेत्रज्ञनु प्रवाहदहागॆ मेलॆ मेलॆ बरुत्तिरुव सकल संसार तापगळन्नू हॊंदुवनु. ई आविद्यॆयिंद आव रणदल्लि तारतम्यविरुवदरिंद, चेतनरल्लू ज्ञानतारतम्य उंटु. इदरिंद सम सर ज्ञानक्कू तारतम्यदिंद ज्ञान संकोच विकासगळिरुवदरिंद ज्ञानिगळॆनि सिरुववर उपदेशवु हेगॆ ग्राह्यवॆंदु आक्षेपिसबहुदु. अंतह ज्ञानिगळिगॆ ज्ञान सचवु अत्यल्पवागिरुवदरिंद ग्राह्यवु. इदू अल्लदॆ पराशर, व्यास, शुकादिगळू हागॆये नम्म आळ्वाराचाररुगळॆल्ला नित्यसूरिगळ अंशभूतरागि ज्ञानसचवे इल्लदुदरिंद अंतवरुगळुपदेशवु परमग्राह्यवु. इन्नु कॆल वरु सत्येश्वर नियमनानुसार “ददामि बुद्दि योगं” ऎंदु इदे गीतॆयल्ले मुंदॆ हेळिरुव मेरिगॆ, ऒळ्ळे ज्ञानवन्नु हॊंदि उपदेशिसुवदरिंदलू ग्राह्यवु. आदरॆ इदन्नु विमर्शिसि तिळियुव शक्तियु ईतनल्लिरतक्कद्दु. हागल्लदॆ सुलभवागि लॆक्चरुगळ मूलक (उपन्यास) बीदियल्लि हेळुवदॆल्ला ग्राह्यवॆंदु भाविसतक्क दल्लवु. ज्ञान निधियन्नाश्रयिसि प्रदक्षिण नमस्कारगळन्नु माडि प्रार्थिसि बंद ज्ञानवीग संस्कारदिंदुंटाद ज्ञानवागुवदरिंद परमग्राह्यवु मत्तु सर्वो तष्टवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+38 As a flame is covered over by smoke, and a mirror by dirt, as a foetus (in the womb) is enveloped by a bag, so by this (desire) this world (of embodied beings) is enveloped
+
+As a fire is covered by smoke, as a mirror by dirt, and as a foetus is enveloped by a bag, so by this desire tlus collection of beings is enveloped 158
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** As a fire is covered by smoke, a mirror is covered by dust, and as the embroyo by the membrane (amonion), so is this (world) covered by it (desire).
+
+Just as fire is covered by smoke, a mirror by dust and an embroyo by the membrane (amonion), so also the embodied beings are covered by desire.
+</details>
 </details>
 
 **आवरण-प्रकारम् आह**
@@ -92,6 +106,16 @@ Sri Krsna teaches the mode of this envelopement:
 श्री राघवेंद्र स्वामिगळवरु ई मूरु दृष्टांतगळू उत्तम
 
 मध्यम अधम जीवरुगळिगॆ प्राप्तवागुव ज्ञानावरणद स्थितियन्नु बोधि सुत्तदॆंदु व्याख्यानमाडिरुत्तारॆ. धूमवु अग्नियन्नु सूक्ष्मवागियू, कॊ ळॆयु आदर्शवन्नु स्वल्प हॆच्चागियू, गर्भचीलवु गर्भवन्नु बहु कठिणवा गियू आवरिसुवहागॆ उत्तम मध्यम अधम जीवरुगळ ज्ञानवु अदेरीति यल्ले आवरिसल्पट्टिरुत्तदॆंदु अभिप्रायपट्टिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(Sri Krsna then) teaches the manner of the envelopment
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord describes the way this envelopment occurs (38).
 </details>
 </details>
 </details>

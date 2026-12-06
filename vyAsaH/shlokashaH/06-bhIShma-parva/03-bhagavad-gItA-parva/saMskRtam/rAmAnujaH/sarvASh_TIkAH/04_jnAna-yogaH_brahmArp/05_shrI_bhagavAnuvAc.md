@@ -66,6 +66,22 @@ Krishna telling that several births have gone by and HE has the knowledge of all
 
 ऎंदु मिथ्या रूप शरीरवु यावाग कळॆदुहोयितो आग मोक्षवन्नु हॊंदिद हागायितु. आग पुनः शरीर प्राप्तियु हेगॆ ? बहूनि ऎंदु बहुवचनविरु तदॆ. आदुदरिंद मिथ्यात्ववु कूडुवदिल्लवु. व्यतीतानि ऎंदु कालसंबंधविरु वदरिंदलू सत्यवु. (६) “तव च” ऎंबुदन्नु दृष्टांतवागि अकरिसिरुवद रिंद, तन्न अवतारगळॆल्ला हेगॆ सत्यवो, हागॆ अर्जुनन जन्मगळॆल्लवू सत्यवे एना मिथैयल्लवॆंदेल्पडुत्तदॆ. अर्जुनन जन्मगळेनो, न त्वं नेतृ ऎंबुद रिंद अविद्यागृहीतत्वदिंद ज्ञानतिरोधानविरुवदरिंद मिथॆ ऎंदे हेळतक्क ऎंदरॆ तन्न सत्यवाद अवतारगळिगॆ अर्जुनन मिथ्यारूप जन्मगळन्नु दृष्टांत वागि हेळबहुदे ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+5. Many births of Mine have passed away, Arjuna, as well as (many of) yours I know them all, but you know them not, O slayer of foes
+
+By this, the reality of the (Lord's) birth is taught, through the statement, "Many births of Mine have passed away", and because also of the mention by way of illustration of "as well as (many of) yours)"
+
+The manner of the (divine) mcarnation, the reality of (His) body and the cause of (His) birth are (then) spoken of
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The reality of Lord's birth (janmanahsathyathvam) is declared thus: Many births of Mine have passed; so is it with you' (for illustration, the latter sentence) (5).
+</details>
 </details>
 
 
@@ -83,6 +99,13 @@ The mode of incarnation, the reality of His body and the cause of His birth are 
 पिता पुत्र, भक्तिभारा, संबंधगळ रीत्या चेतनरॊंदिगॆ अवुगळ हितक्कागि दिव्यगळाद अतिमानुषचेष्टॆगळन्नॆसगुत्ता अत्यर्थप्रियराद भक्तरिगॆ दर्शन, आलिंगन, आलापादिगळन्नु अवर इष्ट प्रकार सल्लिसुवदक्कागियू, अवतार गळन्नॆसगबेकॆंदु सल्पिसि एकॆ अवतारगळन्नॆत्त कूडदु ? हागॆ आक्षेपिसुवरू कूड ऋग्वनादिगळन्नु प्रमाणवागि नंबुवदादरॆ, अंतह प्रमाणगळल्लि भगवंतन अवतारगळू महिमॆगळू कॊंडाडल्पट्टिवॆ. स्वामिगॆ स्वरूप उंटॆंदु हेळि सत्व नियत्ववन्नु स्थापिसुववरु, स्वामिगॆ रूपगुणगळू उटॆंदु अड्स्करिसलु अभ्यंतरवेनु ? इन्नु कॆलवरु सर्वॆश्वरनु विभवावतारगळन्नु ऎत्तुवनु ऎंदु मात्र हॆळि, आतन अवतारगळॆल्ला मिल्फ् ऎंदु हेळुवरु. इदू सरियल्लवु. अवता रवु मि यादरॆ, (१) भ्रांति ज्ञानदिंद केशपडुव अर्जुननिगॆ सर्वॆश्वरनु शुक्ति रजतरूप भ्रमॆयन्नुंटुमाडुव मिथ्याद अवतारगळन्नु तिळियपडि सुवने ?
 
 हीगॆ अनेक दोषगळु प्राप्तवागुवदरिंद, सर्वॆश्वरन अव तारगळू सत्यवू, अर्जुनन जन्मगळू सत्यवू ऎंदे अब्बकरिसतक्कद्दु युक्तवु. इन्नू कॆलवरु ई श्लोकवु परमात्मनिगू जीवात्मनिगू, इरुव वैलक्षण्यवन्नु तिळिसुवंताद्दॆंदु हेळुवरु. अर्जुननु अवतार महिमॆयन्नु तिळियबेकॆंब संदर्भदल्लि भगवंतनु तनगू जीवात्मनिगू इरुव तारतम्यवन्नु तिळिसिदरॆ प्रश्नॆगू उत्तरक्कू सामंजस्य हेगॆ ऎंदु केळबेकागुत्तदॆ. इदु अप्रस्तुत विषयवागुवदरिंद अदर विचार बेकिल्लवु. ई द
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+169 Sri Sankara rendors prakrts' as "the Maya of Visnu, made up of the three energies, wattra, rajas and tamas, to which this whole universe 18 subject and by which deluded the whole world knows not Vasudeva, its own Self He further explains "I am born through my own maya, I have a body, and a birth, but not in reality unlike other people (A Mahadeva Sastri's translation) Anandagiri appears to explain "My birth is not real as it may appear to the ignorant world" T C sums up Sri Sankara as taking prakrts' to mean that which is made up of the three guxas and maya 'to indicate unreality  
+170 Prakrts is glossed as svabhara' which is explained by TC 85 form or body
 </details>
 </details>
 </details>

@@ -52,6 +52,18 @@ o practicing for a long time.
 
 दिंद मुंदक्कॆ सांसारिक केशगळु यावुवू इल्लदॆ, मोक्षवन्नु हॊंदुव नॆंब तात्परवु. इल्लि क्रमेण ऎंब प्रयोगक्कॆ कारणवेनॆंदरॆ, अभ्यासात् ऎंब पददिंदले तोरिबरुत्तदॆ ; मत्तु ई जन्मदल्ले आगलि, अथवा मुंदिन पाप्तवागुव सुकृत जन्मदल्लागलि आ निरतिशय रतियु उंटागबहुदॆंब भाववन्नु सूचिसुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+36 Now hear from Me, O Arjuna (Bharatareabha), about the imple (classification of) pleasure
+
+Now (when the time has come for enquiry about differences in the objectives to be attached), hear about the pleasure in relation to which the knowledge, action, agent etc already mentioned are all subservient, and which is of three kinds according to the gunas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O best of Bharathas, now hear from Mc three-fold categorisation of pleasure, wherein a man rejoices after long practice and reaches the end of sorrow.
+</details>
 </details>
 
 यस्मिन् सुखे चिर-कालाभ्यासात् क्रमेण निरतिशयां रतिं प्राप्नोति, **दुःखान्तं च निगच्छति** --  
@@ -92,6 +104,20 @@ incomparable joy which is most liked.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ई अभिप्रायवु हिंदॆ १४नॆय अध्यायदल्ले “ सुख सज्जन बद्धाति ज्ञानसङ्खन चानघ ” इंतह सात्विकाधिक्यदिंदुंटाद बंधवू कूड उत्तरोत्तर श्रेयस्करवे आदुदरिंदले शुचीनां श्रीमांतांगेहे योगभभिजायते ” ऎंदु हिंदॆये हेळल्पट्टिरु इदॆ. हागॆये ई पशु र्मनुष्यः पक्षवा येच वैष्णव संश्रयाः ! तेनैव ते प्रयास्य॰ति तद्विष्टो परमंसदम् ” ऎंदू “ तव दास्य ते ) सुखैकसनां भव नेष्टपि कीटजन्ममे (स्तोत्र रत्न, ५५ श्लो श्लोक) ऎंदू, हेळिरुव प्रमाणगळु क्रमेण ऎंब शब्दार्थवन्नु उपपादिसुत्तवॆ. हीगॆ योगयुक्तनु क्रमेण आनंदिसुवदु इल्लियू कूड लभिसबहुदु ऎंबुदु “ तमेव विर्द्या अमृत इह भवति '' ऎंबल्लि प्रोक्तवु, इदे ग्रंथ दल्ले तुष्य निच रवच ” (गी, १०, ९) ऎंदु हेळल्पट्टिरुत्तदॆ. इदुवरॆगू उपदेशिसिद तात्परवेनायितु ऎरिदरॆ साहार सज्जादिगळाद सत्ववन्नु वृद्धिगॊळिसिकॊळ्ळुवनिगॆ, ज्ञानवू सात्विकवागि, प्रवृत्तिगळू सात्विक गळागि, तानू आ कारणगळिंद सात्विकनॆनिसि, सात्विक बुद्धि धृतिगळुळ्ळवनादरॆ सत्येश्वरनन्नु अनन्य भक्तियिंद ध्यानिसुववनागि, आतन आराधनारूप पलाभिसंधि रहित करगळन्नॆसगुववनागि, आतन प्रीतियन्नु संपादिसुवनागि बंधवन्नु नीगिकॊंडु आतनन्ने सेरुवनु ऎंदु हेळिदंतायितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+That (pleasure) in which one comes to enjoy through practice and in which one reaches the end of pain.
+
+That pleasure (is of the quality of sativa) in which one, through practice extending over a long period, gradully comes to attain a joy to which there is no superior and reaches the end of pain, that is, reaches the end of all misery born of samadra.
+
+He (Sri Kripa further) describes the same (well-known pleasure):
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Earlier texts talked about the knowledge, action, agent etc and these are subservient to pleasure which is three-fold based on Gunas......that pleasure through long practice gives rise to 'incomparable joy' in the person whom the pain of Samsaara will never touch again (36).
 </details>
 </details>
 

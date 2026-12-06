@@ -32,6 +32,18 @@ What I told you earlier was not understood by you properly. It was told by me ea
 
 तिळियल्पडलिल्लवु, स्वल्पवू तिळियले इल्लवॆंदल्लवु, निस्संशयवागि नीनु तिळिय लिल्लवॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+In this world two forms of discipline have been mentioned by Me (to exist for men)-by juana-yoga for the Sankhyas and by hanma-yoga for the Yogins, O sinless one!
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord said: O sinless Arjuna, in this world two courses of saadhana have been enun- ciated by Me in the past for saankhyayogi, the path of knowledge and for Karma Yogin, the path of Action.
+</details>
 </details>
 
 
@@ -49,6 +61,16 @@ What I told you earlier was not understood by you properly. It was told by me ea
 
 "मया प्रोक्ता" इति निर्देशात्  
 काक्वा च फलितम् आह — पूर्वोक्तम् इति।  
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+What has been previously said (by Me) is not rightly understood by you
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord said: It is apparent that you have not properly understood
 </details>
 </details>
 
@@ -111,6 +133,11 @@ In this world, full of people with varying degrees of alifications, I have taugh
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 पुराहि - हिंदॆयेने, विचित्राधिकारिगळिंद पूर्णवागि रुव, अर्स्ति लोके - ई लोकदल्लि, ज्ञानकर्मगळ विषयवाद, द्विविधा निष्ठा - ऎरडु विधगळुळ्ळ निष्ठॆयु, यथाधिकारं - अहरसरुगळ अधिकारानुगुण वागि, अर्सव - परस्पर विरुद्धार्थगळिंद सेरपेने, मयोक्ता - नन्निंद हेळल्पट्टितु. इल्लि उक्ता अथवा प्रोक्ता ऎंदिष्टे हेळिद्दरे साकागित्तु; मया प्रोक्ता ऎंदु हेळिरुवदरिंद, सर्वज्ञनाद तनगॆ भ्रमॆ, विप्रलंभ, प्रमाद, अश ये मॊदलादवू इल्लदॆ स्पष्टवागि अवरवरुगळ अधिकारानुगुणवागि हितमाड बेकॆंब कुतूहलविरुव मया-नन्निंद, प्रॊका - स्पष्टवागिये हेळल्प ट्टितु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+what I taught earlier. As the world comprises people of different qualifications, I have taught in the past to the aspirants two paths - jnaana Yoga (knowledge) and Karma Yoga (action); there is no contradiction whatever in this. It is just not on' that all peoples of the world would get interested and become capable' to follow Jnaana Yoga. However, he who worships Supreme Brahman expecting no fruits thereof, thoroughly washes off the inner impurities and has his senses restrained, that one is fit for the path of knowledge.
 </details>
 </details>
 
@@ -220,6 +247,11 @@ For anyone, if a desire to attain liberation has come, then immediately they wil
 
 द्रियत्ववु ; इदु मनस्सिन मुलगळ मूलक उंटागतक्कद्दु ; ई मनस्सिन मलग ळादरो अनादियागि बंद इन्म परंपरॆगळल्लिन दुष्कर्म मूलक प्राप्तवाद रज मोगुणगळाधिक्यदिंद उंटादवु. इंतह दुष्कर्मदिंदुंटाद रजस्तमोगु णाधिक्य कळॆयबेकादरॆ “कषाये कर्मभिः प ततोज्ञानं प्रवर्तते” ऎंदु हेळिरुवहागॆ कर्मयोगानुष्ठानवन्नु कैकॊंडु परम पुरुषाराधन रूपदल्लि फलाभिसंधियिल्लदॆ कर्मानुष्ठानमाडिदरॆ, आग ज्ञानयोगक्कॆ अधिकारि यागुवनु. हागॆये “धर्मेणपाप मपनुदति” (तै. नारा, ६. ५०) ऎंब श्रुतियु अनभिसंहित फलदिंद अनुषिसल्पट्ट शास्त्रविहित कर्मयोगदिंद परब्रह्म प्राप्तिगॆ आवश्यकवागिरुव उपायानुष्ठानक्कॆ आज्ञवागिरुव अत्मा वलोकनक्कॆ विरोधियाद पापवु तॊलगि ज्ञानउंटागुत्तदॆंदु हेळिरुत्तदॆ. कर्मयोगदल्लि अडगिरुव “यदान, तपव पावनानि मनीषिणां” ऎंदु हेळिरुवहागॆ, ई यज्ञदान तपस्सुगळु ज्ञानोत्पत्तिगॆ प्रतिबंधक पापगळन्नु होगलाडिसुत्तवॆंदु आमूलक पावनानि ऎंदु हेळल्पट्टिवॆ. इद रिंद ज्ञानयोगक्कॆ कर्मयोगद सापेक्षत्ववु स्थापितवु. हीगॆ ज्ञानयोगा धिकारियागि मोक्षवन्नु हॊंदबेकॆंबभिलाषॆयुळ्ळवनिगॆ परम पुरुषाराधन रूप कर्मयोगवू आवश्यकवॆंदु हेळिदुदक्कॆ गीतावाक्य प्रमाणवन्ने मुंदॆ उदाहरिसुत्तारॆ :-भूतानां प्रवृत्ति - चेतनर प्रवृत्तिगळॆल्ला, यतः - याव परमात्मन दॆशॆयिंदलो, सर्वमिदं - ई चिदचित्तुगळिंद कूडिद जगत्तॆल्ला, येन - याव परमात्मनिंद, ततं - व्यापिसल्पट्टिरुत्तदो, तं .
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In thus world which is full of persons with varying qualifications, two forms of discipline relating to knowledge (on medi- tation) and action have indeed, been taught by Me eather in accor- dance with the qualifications (of these persons) and without at all giving rise to any confusion It is not that all men m the world in whom the desire for salvation has sprung up, become competent at once to practise jana-yoga But one who, by means of work without desire for fruits and performed under the form of worshipping the Highest Person (Parama purusha), becomes completely rid of his internal impurities and keeps lus senses unagitated (he alone) becomes qualified for the disciple of knowledge
+</details>
 </details>
 
 > यतः प्रवृत्तिर् भूतानां  
@@ -264,6 +296,28 @@ By mere not starting of the ordained duties, one will not be able to achieve ज
 अंतह सर्वॆश्वरनन्नु, करणा-नित्य नैमित्ति कादि कर्मगळिंद कूडिद कर्मयोगानुष्ठानदिंद, अभ्यर्च्य - आराधिसि, मानवः - मनुष्यनु, परम श्रेयस्सन्नु हॊंदुवनु”, इति - ऎंबदागि, कर्मणां - कर्मगळिगॆ, परम पुरुषाराधक वेषता - परम पुरुषन आराधनॆये मुख्यवाद भाववु, नक्षते - हेळल्पडुत्तदॆ, इहासि - ई संदर्भदल्लियू कूड, “कर्म हैवाधिकारस्तॆ” इत्यादिना - ऎंबिवे मॊदलादवुगळिंद, अनभि संहित फलं कर्म फलापेक्षॆयिल्लद कर्मवु अनुयं - अनुष्ठि सतक्कद्दॆंबुदन्नु, विधाय - विधिसि, तेन - अंतह कर्मानुष्ठानदिंद, विषय व्याकुलता रूपमोहात् - शब्दादि विषयगळिंद व्याकुलता रूप मोहदिंद, उत्तीर्ण
 
 (१) गी, १८, ४६. (२) गी, २. ४७.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+That all works are of the form of worshipping the Supreme Person will be taught (later in the Gita) as "He from whom anise the activities. of all beings and by whom all thus is pervaded--by worshipping Him by his own duty, man attains to perfection" (XVIII 46) Here also the performance of work without attachment to the fruits (thereof) is enjomed by the verses beginning with " To work alone is your right (II 47) And then, for one whose intellect is redeemed by this from the delusion which is of the form of the active agitation of the senses, jñāna-yoga is spoken of (as suitable) by the teaching "When one completely gives up all the desires (II 55) etc
+
+Therefore, to the Sankhy as alone is taught the steadfast discipline by means of pina-yoga, but to the Yogins (that) by means of harma- yoga Sankhya' means (a disposition of) the mind and those who are associated with it are the Sankhyas Those who are united with an intellect having only the self for its subject (of thought) are the Sankhyas The Yogins are those who are not fit for this, but are qual fied only for harma-yoga And therefore nothing whatever contra- dictory and confused, is taught when it is said that for those who are posse sd of intellets which agitated by the objects of the scuses there is right to Farner-yoga whul to those who e mands te not (0) agitated there is a night to pina-yoga
+
+It is taught (m the onsung stanza) that (ven) when the desire for salvation anes in any wordly-nuded person, jana-yoga is not easy to practise imediately
+
+A man does not attain to (ht experience) a state transcending karma-yoga by not undertaking (the performance of) works
+
+nor does he allain success merely by (the) ging up (of works already begun)
+
+Not by merely not undert sking (the performance of) the works prescribed in the sastras, does a man attam the state transcending karma-yoga, that is, the discipline of knowledge nor by the giving up of works 105 prescribed by the sustras and (already) begun by him
+
+For success 18 assured (only) to work (performed) without attachment to fruits and in the form of worshipping the Supreme Person (Parama- purusha) Hence without it (te, such performance which is in the position of the cause) one does not attam that (success which is the effect). By those who have not worshipped God (Govinda)108 by works (performed) without attachment to fruits and whose endless accumulations of sins proceeding from time without beginning have not been destroyed-(by such persons) the discipline of (meditation on) the self, which has to be preceded by the attainment of a state in which the senses are free from agitation, is difficult to acquire 107
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Later on the text 18.46 it will be taught: 'From whom the tide of creation has streamed forth, by worshipping Him through his own duties man attains the highest perfection'. In 2.47 it was said 'you have the right only to work...' without attachment to fruits. Further in 2.55: 'when a man thoroughly renounces all the desires of the mind...... he is said to be enjoined in Jnaana Yoga.
 </details>
 </details>
 
@@ -397,6 +451,22 @@ those who are trying to give up such कर्मयोग and are trying to sta
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 उक्ता - हेळल्पट्टितु ; इति - ऎंदु, विरुद्धं व्यामिश्र॰ - विरुद्धवादुदागि नीनु हेळिद हागॆ व्यामिश्रवागिरुवु, न किंच दभिहितव स्वल्पवू कूड हेळ ल्पडलिल्लवु, ऎंब तात्पर्यवु. ई अर्थवॆल्ला मूलदल्लि ऎल्लिदॆ ऎंदरॆ प्रॊका ऎंबल्लिरुव “प्र” ऎंब उपसर्गदिंद चॆन्नागि हेळल्पट्टितु ऎंदरॆ निनगॆ तोरिद व्यामिश्र मुंताद्दु यावुदू इल्लदॆ हेळल्पट्टितु ऎंब भाववु तोरिबरुत्तदॆ. मया प्रोक्ता ऎंदु हेळिरुवदरिंद, याव याव अधिकारिगॆ याव याव अनु ज्ञानवु युक्तवॆंदु तिळिद मत्तु आ अधिकारिगळिगॆ हेगॆ हितवन्नुंटु माडबेकॆं दिरुव सर्वज्ञनाद नन्निंद ऎंबर्थवु; मत्तु अविद्यागृहीतत्ववेनू तनगिल्लदि रुवदरिंद भ्रम विप्रलंभ प्रमाद आलस्य मॊदलाद दोषगळिल्लदिरुव मया नन्नि॰द हेळल्पट्टितु ऎंदिरुवदरिंद व्याविश्रादिदोषवु तन्न वाक्यक्किल्लदॆ प्रोक्ता ऎंब भाववु. ज्ञानयोगवु श्रेष्ठवादुदागिरुवाग कर्मयोगॊ पदेशवे समंजसवल्लवॆंब पूर्वपक्षक्कॆ समाधानवन्नु हेळुत्तारॆ. मो क्षाभिलाषॆयुं टाद ऒडनॆये ज्ञानयोगवलंबिसलु साध्यवल्लवु. सुकृत परिपाकवु विशेषवागिद्दु पापगळ बहुळ्यविल्लदिरुवदरिगीग बेग ज्ञानयोगदल्लि अधिकार उंटादीतु. आदरॆ साधारणवागि मोक्षॆ कैयुंटादमेलॆ तुंबा कष्टदिंद वैराग्यउंटागि, इंद्रियगळन्नु जयिसि, ज्ञानयोगदल्लि अधिकारवु प्राप्तवागु तदॆ. विषयगळिंद व्याकुलितगळागद अधिकारिगळिगेने ज्ञानयोगदल्लि अधिकार वॆंब तात्पर्यवु. हागॆ विषय व्याकुलतॆयु तॊलगुवदक्कागि, फलाभिसंधिरहित वागि परमात्म प्रीणनक्कागि परमात्माराधन रूपवागि कर्मयोगानुष्ठानवन्नु माडबेकॆंदु हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This alone He (the Lord) establishes (in the next stanza)
+
+**Notes:**  
+105 The purport of the teaching here is that success in jana yoga can come only by practising it properly It cannot be attained either by not under taking karma-yoga at all or by giving it up after it is begun Note that naish karmya' is not taken to mean a state of inaction  
+106 TC notices here an echo from the line, Anärädhstagovinda ve nara duhkhabhaginah,' which may be translated as Those men who have not wor- shipped Govinda and who are destined to misery' This quotation does not appear to have been traced  
+107 The purport of the teaching here is that the performance of work without attachment to fruits is the first step in a series whose end-result is the practice of jana-yoga The other intervening steps in order are the Lord getting pleased, the destruction of sins, the purification of the mind, the cessation of desire and hatred, the senses being at peace and their turning inward (TC)  
+108 The suitability or fitness is with regard to the gunas of praktis dominating an individual and the work he is impelled to do That the persons in the world are of varied qualifications has been made clear under III 3
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those who are competent to acquire knowledge of the self, the saankhyaas, Jnaana Yoga is taught to them and those who are fit for work (Yogins) are taught Karma Yoga. Endowed with Buddhi and having the self only for its object are saankhyans and since their Buddhi is not agitated, they become competent for Jnaana Yoga. Those who are not fit for this and have their Buddhi agitated are qualified for Karma Yoga. There is no contradiction or anything confusing in this teaching. In the next verse it will be taught that Jnaana Yoga is rather difficult to practise even when there is desire in the person for liberation (3).
 </details>
 </details>
 </details>

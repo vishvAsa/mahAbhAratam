@@ -86,6 +86,11 @@ Thus, when they have taken refute in Me, become free from 'perverse notions cone
 
 दिंदुंटागुव सुकृतगळन्नु तिळिसुत्तारॆ. निरानमोहः ऎंदरॆ निर्गता नात्मात्माभिमानरूपमोहाः - कळॆदु होदंता देहात्माभिमानरूप वाद भ्रमॆयुळ्ळ, कॆलवरु मान मोहगळिल्लदवरागि ऎंदर्थमाडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+5 Those who are free from the delusion of wrong notions (about the self), by whom the evil of attachment has been subdued, who are con- stant in (the contemplation of) the self, who have turned away from (worldly) desires, and who are free of (the influence of) the pairs of oppostes known as pleasures and pains, and who are not beguiled into error (regarding the essential nature of the self), go to that immutable destination
+</details>
 </details>
 
 **जितसङ्गदोषाः** -- जित-गुण-मय-भोग-सङ्गाख्य-दोषाः;
@@ -113,6 +118,16 @@ Thus, when they have taken refute in Me, become free from 'perverse notions cone
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 जित सण्ण दोषाः - यावाग देहात्मभ्रमॆयु तॊलगितो आग, जयिसल्पट्ट सण्ण दोषगळुळ्ळ ऎंदरॆ जितगुणमयभोगसङ्खाख्यदोषाः - जयिसल्पट्ट त्रिगुणमयवाद भोगगळल्लि सण्णवॆंब दोषवुळ्ळवरु, ऐहिक भोगासक्तियिल्लद वैराग्यदल्लिरुव ऎंबर्थवु, यावाग जितसण्ण दोष उंटायितो, आग अध्यात्मनित्या- आत्मनि यत् ज्ञानं-तदध्यात्मं आत्मनल्लिरुव यथार ज्ञानवु यावुदो आदु अध्यात्मवॆनिसुत्तदॆ, आदुदरिंद आत्मज्ञाननिरताः . आत्मज्ञान दल्ले ऎंदरॆ आत्मस्वरूप चिंतनदल्ले सदा इरुवंतह, इदरिंद योग'कालवल्लद इतर कालदल्लि तत्र रणॆय आवश्यकवादुदरिंद अध्यात्मनित्या ऎंदु हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those who, after having sought refuge with Me in this manner, are free from the delusion of wrong notions about the self,747 that 18, are free from the delusion in the form of misesteeming what is not the self as the self by whom the evil of attachment has been sub- dued, that is, by whom the evil known as attachment to the enjoyable things made of the gunas, has been subdued who are constant in the self, that 18, wholly engaged in the knowledge of the self, that knowledge being adhyatma which 18in regard to the self who have turned away from (all) desires other than this (desire for knowledge of the self) who are free of (the influence of) the pairs of opposites known as pleasures and pains748 and who are not beguiled into error, that 18, who know the natures of the self and the not-self-go to that
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Those who are free from the delusion of false notion (concerning the self) and are done with the material attachment, ever devoted to the self, in whom desires have ceased and freed from pairs of opposites like pleasure and pain, the undeluded go to immortal state.
 </details>
 </details>
 
@@ -200,6 +215,11 @@ knowing the nature of what is atman and what is not atman thus eliminating all k
 
 सुखदुःखसंजॆ  र्द्व॰दैश्च विमुक्ता- अनुकूलानुभववु सुखवॆंदू प्रतिकूलानुभववु दुःख वॆंदू हेळिसिकॊळ्ळुत्तवॆ ; इ॰तह सुख दुःखगळॆंदु हेळिसिकॊळ्ळुव द्व॰द्व भावगळिंद बिडल्पट्ट, अमूढः - प्रज्ञाशालिगळु, ई संदर्भदल्लि मुख्यवागि तॊलगतक्क मौड्यवु देहदल्लि आत्मा वॆंब भ्रमॆयादुदरिंद आत्मानात्मस्व भा वज्ञा... ऎंब व्याख्यानवु, ऎंदरॆ आत्मा मत्तु आत्मावल्लद देहगळ स्वभाववन्नु तिळिदवरु; मुख्यवागि मोहबुद्धि इल्लदवरॆंबर्थवु; आ मोहज्ञानवु हेगॆ ऎंबुदु हिंदॆ “त्रिभिर्गुणमय्य र्भावै रेभिस्सत्व मिदं जगत् मोहितव” (गी, ७-१३) ऎंबल्लि हेळल्पट्टिरुत्तदॆ ; इंतह मोहरूप भ्रमॆयन्नु होग
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus taking refuge in Me they will overcome the delusion that non - self (body) itself is self.
+</details>
 </details>
 
 **अमूढा** आत्मानात्म-स्वभाव-ज्ञास्
@@ -270,6 +290,18 @@ attain to that 'imperishable status'. They attain the self as It is, in the form
 
 वां शः” ऎंब श्लोकदल्लिरुव उपदेशक्कॆ सण्णतिये इल्लवागुत्तदॆ. ई अध्या यदल्लि बद्धात्म, मुक्तात्म, परमात्म इवर.गळिगॆ परस्पर वैलक्षण्यवे हेळ ल्पडुवदरिंद, मुक्तनागुवंतवनु तन्न आत्मयाथात्म तिळियबेकादुदे प्रकरणवागिरुवदरिंद मॊदलु पुनरावृत्तियिल्लद स्वरूप स्वरूपवन्नु वन्नु तिळिसि, बद्धात्मनु करशब्द वाच्यनागिरुव स्थितियन्नु ममैवा॰शो जीव लोके” ऎंदु आरंभिसि हेळुत्तारॆंबुदु सण्णतियागुत्तदॆ ; पद मत्तु धाम शब्दगळिगॆ वैकुंठवॆंदु अर्थ माडिदरॆ सण्णतियु बिट्टु होगुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+immutable destination
+
+They attain, as it really exists, the self which is essentially of the form of unlimited knowledge. The mean- ing 18 For those who seek refuge with Me, all activities (mentioned above) become easy to do and culminate in success exclusively through My grace
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Achieving triumph over the evil of attachment to sense-objects comprising Gunas and fully absorbed in Adhyaatma or knowledge about the self, and freed 'from the pairs of opposites like pleasure and pain, such undeluded souls' perceiving the nature of self and non-self (body) achieve the immortal state-attaining the self as 'It is the form of infinite knowledge'.
+</details>
 </details>
 
 **मां शरणम्** उपागतानां मत्-प्रसादाद् एव ताः सर्वाः प्रवृत्तयः सुशक्याः सिद्धि-पर्यन्ता भवन्तीत्य् अर्थः।
@@ -297,6 +329,17 @@ Conseently for those who seek refuge in Me, all actions become easy of performan
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हॊसदाद प्रकरणवन्नु अवलंबिसि हेळुत्तारॆंदु अर्थमाडबेकागुत्तदॆ. हागॆ हेळल अर्जुनन प्रश्नॆयू इल्लवु. श्री व्यास महर्षिय *दिव्य* सूक्तियु गूढवे विना स्पटवागि तोरुव हागॆ इल्लवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+749. The self and the Lord are fundamentally distinct from one another But, as the thing owned and the owner, they become a composite and qualified unity. In this unity, the self which is the qualifying attribute is separately designated as a part with reference to the principal object qualified (or the Lord) (T. 0.). Compare 8. B (II. 3. 45), where it is shown that the self is an amia (or part) of the Lord in the sense of its being a mode which cannot exist apart from the possessor of the mode.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+For those surrendering to Me all actions to attain perfection become easy through My grace (5).
 </details>
 </details>
 </details>

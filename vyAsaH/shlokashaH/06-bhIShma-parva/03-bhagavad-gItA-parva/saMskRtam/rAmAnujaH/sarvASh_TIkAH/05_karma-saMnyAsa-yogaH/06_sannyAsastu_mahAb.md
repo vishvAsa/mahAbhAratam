@@ -57,6 +57,11 @@ The fact of Karmayoga being superior was told as कर्मयोगो वि
 
 भाष्यार्थवु :- सन्यासस्तु ऎंदरॆ, ज्ञानयोगवादरो, सन्यासक्कॆ कर्म सन्यासवॆंबर्थवन्नु ऎरडनॆय श्लोकदल्लि हेळिरुवदरिंद ज्ञानयोगवॆंदु व्याख्यान माडिरुत्तारॆ, आयोगतः ऎंदरॆ कर योगादृते - कर्मयोग विल्लदे, प्रपमशक्यः - हॊंदलसाध्यवु. हीगॆ हेळिरुवदरिंद ज्ञानयोगा धिकारियागुवदक्कू कूड कर्मयोगवु आवश्यकवु; आदरॆ हिंदॆ परस्पर निरपेक्षग ळॆंदु हेळल्पट्टि तल्ला अदु हेगॆ ऎंदु केळबहुदु. ज्ञानयोगाधिकारियाद नंतर कर्मयोगद आवश्यकविल्लवॆंदू, आग परस्पर निरपेक्षवादवुगळॆंदू हेळ ल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+angeì gfada afatonfasefar 11 & 11
+</details>
 </details>
 
 **योग-युक्तः** कर्म-योग-युक्तः स्वयम् एव **मुनिः** आत्म-मनन-शीलः सुखेन कर्म-योगं साधयित्वा **न चिरेणै**वाल्प-कालेनैव **ब्रह्माधिगच्छति** आत्मानं प्राप्नोति।
@@ -99,6 +104,22 @@ After starting Jnanayoga, there will be no need to continue Karmayoga. So ज्
 
 इवुगळिंद साक्षात्तागि उंटागुव फलवु आत्म साक्षात्कारवु. आदुदरिंद ब्रह्म शब्दक्कॆ जीवात्मनॆंदे अर्थ हेळतक्कद्दु. परमात्म साक्षात्कारवॆंदु अर्थमाडि, ब्रह्म शब्दक्कॆ परमात्मनॆंदु एकॆ अर्थमाडि कूडदु ऎंदरॆ अदु साक्षात्तागि अचिरेण उंटागुवदिल्लवु; भक्तियोगप्पाप्ति युंटादनंतर अदु लभ्यवु. इल्लि ब्रह्म शब्दवु सन्यासवन्नु बोधिसुत्तदॆंब श्री शांकराभिप्रायक्कॆ प्रकरणवे इल्लवु. इल्लि प्रकरणवु ज्ञानयोगक्कॆ दुःख साध्यत्ववन्नू विळंबित फलत्ववन्नू हेळतक्कद्दागियू, कर्मयोगक्कादरो सुख साध्यत्ववन्नू शीघ्र फलत्ववन्नू हेळतक्कद्दागियू, इरुत्तदॆ. हीगॆ हेळुवदरिंद अर्जुननिगॆ दुःखसाध्यवागियू विळंबित फलदायकवागियू इरुव ज्ञानयोगवन्नु बिट्टु सुखसाध्यवागियू शीघ्र फलदायकवागियू इरुव कर्म योगवन्ने अवलंबिसि युद्ध सन्नद्ध नागु ऎंदु उपदेशिसिरुत्तारॆ. मुनि शब्दद प्रकृति प्रत्ययार्थगळन्नु मनद बिट्टु मननशीलः ऎंदु व्याख्यानमाडिरुत्तारॆ; सुखेन करयोगं साधयित्वा- ऎंबुदु मूलदल्लिल्लवु; नचिरेण ब्रह्माधिगच्छति ऎंबुदरल्लि तोरिबरुव तात्परा र्थवन्नु बरॆदिरुत्तारॆ ; शिघ्रदल्लि तन्न आत्मसाक्षात्कारवु सुखदिंद लभिसबेका दरॆ कर्मयोगवन्नु साधिसिरबेकॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+6 Renunciation, however, O mighty-armed (Arjuna), is hard224 to attain without (the adoption of) Yoga The meditating sage who has adopted Yoga attains the brahman without delay
+
+Renunciation, that is, jana-yoga, cannot however, be attained without yoga, that is, without karma-yoga, He who has adopted yoga, that is, one who has taken to karma-yoga and who is by himself a sage, that is, given to meditation on the self after going through harma- yoga with ease, attains the brahman, 225 that is, realises the self, without delay, that is, in a very short time. But one adopting jñāna-yoga goes through juana-yoga with great difficulty The meaning is that, because it (1.0, jñāna-yoga) is difficult to do, he attains the self after a longtime
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Renunciation (Jnaana Yoga) O mighty - armed, is hard to attain without follow- ing Yoga. The contemplating sage who follows Yoga reaches the Brahman (Aathma or self) in no time.
+
+The Lord talks about, despite both being identical, the area of difference; Inaana Yoga is not possible without Karma Yoga.
+
+A muni following Karma Yoga attains Brahuman early in a short span of time, whereas a Jnaana Yogin does not easily complete Jnaana Yoga.
+</details>
 </details>
 
 ज्ञान-योग-युक्तस् तु महता दुःखेन ज्ञान-योगं साधयति, दुःख-साध्यत्वाद् दुःख-प्राप्यत्वाद् आत्मानं चिरेण प्राप्नोतीत्य् अर्थः।
@@ -125,6 +146,11 @@ But one following Jnana Yoga by itself, completes Jnana Yoga with great difficul
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मत्तु ज्ञानयोगवु, दुःख मापुरि ऎंदु हेळिरुवदरिंद, अदक्कॆ प्रतिद्वंद्वियागि कर्मयोगवन्नु सुख दिंद साधिसबहुदॆंबुदू तोरिबरुत्तदॆ. ज्ञानयोग युक्तस्तु - ज्ञान योगदिंद कूडिदवनादरो, महता दुःखेन - तुंबा दुःखदिंद, ऎंदरॆ कष्टदिंद, ज्ञानयोगं साधयति - ज्ञानयोगवन्नु साधिसुत्तानॆ; दुःख साध्यत्वात् - बहु कष्ट साध्यवादुदरिंद, आत्मानं - तन्न आत्म साक्षात्कारवन्नु चिरेण - विळंबवागि बहुकालक्कॆ, प्रातीत्यः - हॊंदुवनॆंब तात्परवु. ज्ञानयोगक्कॆ प्रथमतः कर्मयोगदपेक्षॆयुंटु मत्तु अत्म साक्षात्कारवन्नु हॊंदुवदु दुष्करवागि विळंबवु, कर्मयोगक्काद रो, “ज्ञानयोगदावश्यकतॆ यू इल्लवु, सुलभवागि आत्मसाक्षात्कारवू लभिसुवदरिंद विळंबविल्लवु; ऎंबुदु ई श्लोकद तात्पर्यवु. हीगाद पक्षदल्लि यारादरू ज्ञानयोगवन्नु अवलंबि सुवरो ? सुलभवागि शीघ्रवागि फलप्रदवाद कर्मयोगवन्ने ऎल्लरू अवलं बिसुवरु, आग ज्ञानयोगवु निरर्थकवाद साधनवल्लवो ? ऎंदरॆ, ज्ञान यो गवु कष्टतरवादरू ध्यानदल्लिरुव आनंदवु महत्तादुदरिंद शक्तनु अवलंबिसु वनु. साधन नैरर्थक्यविल्लवु ऎंदु हिंदॆये ऎरडनॆय अध्यायदल्ले हेळल्पट्टितु. ॥६॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Because of this difficulty, 'attainment of self' comes after a long delay (6).
 </details>
 </details>
 </details>

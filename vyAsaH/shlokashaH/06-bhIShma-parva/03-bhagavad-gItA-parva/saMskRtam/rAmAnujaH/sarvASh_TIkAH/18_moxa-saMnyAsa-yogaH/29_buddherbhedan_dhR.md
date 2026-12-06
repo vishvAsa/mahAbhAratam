@@ -41,6 +41,16 @@ The three kinds of knowledge were told. Now the three-fold nature of buddhi is g
 
 शृणु - यथावत्तागि केळु, इदु अविशे षेण श्रण ऎंबुदर अर्थवु, साव धानवागि संशय विपर्यगळिल्लदहागॆ शृणु ऎंब तात्सरवु. मूलदल्लि धनंजय ऎंब संबोधनॆयिंद तोरिबरुव अर्थवेनॆंदरॆ-अर्जुनने, नीनु दिग्विजय कालदल्लि देवतॆगळ मनुष्यर संपत्तन्नेनो जयिसि धनंजयनॆंबुदु सरिये हागॆये आंतरिंद्रिय बाहेंद्रियगळन्नु जयिसि अवुगळ धनवाद शमदमा दिगळन्नु संपादिसिकॊंडरॆ आग नीनु निश्चयवागियू धनंजयनु ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+29 Lasten (now), O Arjuna (Dhananjaya), to the threefold dasss- fication, according to the gunas, of the judgement and the will, which is being described completely and distinctly
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Now hear Arjuna, the three-fold division of Buddhi (reason) and Dhrithi, based on the predominance of the gunas, which is being told by Me in full as well as one by one.
+</details>
 </details>
 
 **बुद्धिः** विवेक-पूर्वकं निश्चय-रूपं ज्ञानम्;
@@ -118,6 +128,20 @@ Of these two, hear now the threefold division according to Sattva and other Guna
 
 तयोः सत्त्वादिगुणतः त्रिविधं भेदं पृथक्त्वेन प्रोच्यमानं यथावत् शृणु – The three varieties in both these, namely, namely buddhi and dhruti, which happens due to the three gunas such as satva and others, being told separately, hear from ME as they exist.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Judgement is knowledge which 18 in the form of settled con- clusions, based on discrimination The will is the determination to adhere to a work undertaken, even if obstacles arise Lasten (now) to the threefold classification, based on the sattva and other gunas, of these two, which is being desribed distinctly and truly
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Having explained the three-fold division based on Gunas regarding knowledge about the work that ought to be done, agent of work, the Lord now turns to the three-fold division of Buddhi and Dhrithi (fortitude) based on Gunas.
+
+'These faculties inform in definite terms 1) Realities in existence (tattvas) and 2) Ends of human existence (Purushaarthaas).
+
+Knowledge of the discerning form of determination and resoluteness to persevere to hold on against all odds - hear now about the two based on threefold division as per Satthva and other Gunas (29).
 </details>
 </details>
 </details>

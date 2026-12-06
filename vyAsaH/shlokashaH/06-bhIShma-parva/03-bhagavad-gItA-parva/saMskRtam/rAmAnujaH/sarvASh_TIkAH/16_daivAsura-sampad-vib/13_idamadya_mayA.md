@@ -67,6 +67,16 @@ This land, sons etc., have I gained solely by my ability and not by the help of 
 
 पत्ररू मॊदलादवॆल्लवू, मय - नन्निंद, ममर्थ्य नैव - नन्न सामर्थ्यदिंदलेने, ल४०- उंटादुदु ; न अदृष्ट ादिना - पू जन्मसुकृतवे मॊदलादवुगळिंदल्लवु. ननगॆ ईग प्राप्तवागिरुव समस्तवन्नू नाने नन्न सामर्थ्यदिंदले संपादिसिकॊंडिरुत्तेनॆ ऎंदु आ स. र प्रकृतियु हेळिकॊळ्ळुवनु ऎंब तात्पर्यवु; उत्तरार्धदल्लि धनविषयवागि हेळु इदरिंद ई पूर्वार्धदल्लिरुव इदं शब्दक्कॆ धनवन्नु व्यावरिसि, क्षेत्र पुत्र) दिकं ऎंब व्याख्यानवु. इल्लि मत्सावर्थव ऎंबल्लि एनकारवु पूर्वा र्जितकर्म परिपाकक्कनुगुणवाद दैवसल्पदिंदॊदगितु ऎंब ज्ञानशून्यतॆयन्नु प्रकटिसुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13" This has now been gained by me, that wish I will (hereafter) fulfil This wealth is mine, and that also shall again become (mine)"
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** They say: This much wealth has been secured by me to-day and this desire I shall attain; so much wealth is mine now, and yet again this shall be mine hereafter.
+</details>
 </details>
 
 **इमं च मनोरथम्** अहम् एव **प्राप्स्ये**, नादृष्टादि-सहितः।  
@@ -93,6 +103,11 @@ I shall attain this desire also myself and not by good fortune or any other mean
 
 इमंच मनोरथं - ई मनोरथवन्नू कूड, अहमेव प्रा-नाने कष्ट पट्टु हॊंदुवनु, इल्लियू अह मेव ऎन्नुवदरिंद अवरिगॆ दैवसल्पवॆंबुवदिल्लवु ; प्रयत्न मूलकवे फलदप्राप्तियु ; प्रयत्निसुवनू नाने, फलवू नन्न मूलकवे ऎंब भाववु, नादृष्टागि सहित अदृष्टवे मॊद लाद सहाय मूलकवागि ननगॆ लभिसलिल्लवु. इल्लि सुकृतकर्म परिपाकवु अदृष्ट शब्ददिंद हेळल्पट्टितु. कॆलवरु अपूरवॆंबुदॊंदु करमूलक उंटागुत्तदॆ. आदु फलवन्नु ईयुत्तदॆंदु हेळुवरु; जडवाद करवु फलवन्नु हेगॆ कॊट्टितु? अंतह अपूर्ववन्नू कूड ई आसुर प्रकृतिगळु अकरिसुवदिल्लवॆंदु हेळि दंतायितु. पूत्वजन्म सुकृत परिपाकवाद अदृष्टवन्नु अकरिसदवनु अ पूरै ऎंबुदन्नु अष्टे करिसुवनो ? अदृष्टादि ऎंबल्लि आदिपददिंद अंतह अदृष्ट दिंदुंटागुव भगवदनुग्रहवु हेळल्पट्टितु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+All this land, sons etc owe to my ability and no one else's help. This desire also I only acquire, not due 'to good fortune or some other means'.
+</details>
 </details>
 
 **इदं धनं** मत्-सामर्थ्येन लब्धं मे **अस्ति**;  
@@ -117,6 +132,16 @@ It was told in previous sloka that they have firm resolve that the ultimate is o
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 दैवी स्वभावदवनु, “ममनाथ यद यो : हं सकलं तिदैवमाधन” ऎंदु श्री यामुनेयर दिव्यसूनुसारवागि अभिप्रायपडुवनु. तनगॆ ईग प्राप्तवागिरुवदू, मुंदॆ प्राप्तवागुवदू, ऎल्ला निन्नदागि निन्न दासन्न उपयोगक्कागि नीने अनुग्रहिसि कॊट्टिदुदॆंदु भाविसुवनु. इदं धनं मत्ताव र्फन लब्ध॰ मे अस्ति- ईग ननगॆ प्राप्तवागिरुव धनवु नन्न सामर्थ्यदिंदले उंटादुदागि ननगॆ इरु तदॆ. इदम पि-नन्न मनोरथानुगुणवागि उंटागुव ई धनवू कूड, इल्लि इद मसि ऎंदु पुनः अपि शब्द दॊंदिगॆ हेळिरुवदु विषयभयवन्नु सूचिसु इदॆ. पुनः मे – ननगॆ, मत्सामर्थ्य नैव – नन्न सामर्थ्यदिंदलेने, भ प्रति – उंटागुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This that is, wife sons and every other thing-has been gained by nie solely through my skill, and not through destiny and such other (unperceivable) causes This wish 783 I will myself fulfil and not with the help of destiny and such things This wealth, gained through my skill, is with me And this also shall again become mine solely through my skill
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The wealth thus gained is with me and furthermore through my ability only (13).
 </details>
 </details>
 

@@ -58,6 +58,20 @@ Therefore, devotion of persons of the first three stations who follow the Vedas 
 
 इदरिंद वॆंदू अदु अकल्याणवॆंदू आ कारणदिंद अदु असत्तॆंदु हेळिसिकॊळ्ळुत्तॆंब मुंदिन श्लोकाभिप्रायवू सह इदरिंद सूचितवु. सच्चब्बक्कॆ अर्हतॆ एत रिंद ऎंदरॆ सत्पुरुषरु साधुवॆंदु हेळुवरु ऎंब भावदिंद कल्याणतया ऎंब प्रयोगवु. मूलदल्लि स्थितिः ऎंदिरुवदरिंद ई यज्ञादिगळल्लि इरुविकॆ ऎंदरॆ इवरुगळिंद अनुष्ठानवादुदरिंद, वैदिकानां वर्णिकानां ऎंदु मूलदल्लिल्लदिद्दरू हागॆ व्याख्यानवु. अंतह अनुष्ठानक्कॆ वेदविधि गळू आवश्यकवागि अवुगळिल्लदॆ आगुवदिल्लवादुदरिंद अवुगळू सह ई स्थिति शब्द दल्ले अंतर्गतवॆंदू भाविसबहुदु. इदु भाष्यद वैदिकानां ऎंब प्रयो गदिंद सूचितवु. अध्यायांत्यगळल्लि ओ तत्सदिति ऎंब पाठविरुवदरिंद स्थिति शब्दवु अंत्यवन्नु सूचिसुत्तदॆंब कॆलवर व्याख्यानव समंजसवागि तोरलिल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+27 Steadfastness (of the three higher castes) in sacrifices, austersises and the giving of gifts 18 also spoken of as sat' and even rituals for their purposes 18 called only nat
+
+There fore, steadfastness of the three (bigher) castes who follow the Vedas un sacrifices, austerities and the giving of gifts is called sat, it being auspicious Even rituals for their purposes, 39 that is, the sacrifices, gifts and simular works performed for the sake of the three (higher) rastos are also called sat only
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Devotion (steadfastness) to sacrifice, austerities and making gifts is similarly spoken of as 'sath'; and so any act for such purposes is named 'sath'.
+
+Hence, the devotion of those belonging to three varnas following the Vedas for performing sacrifices / austerities and making gifts is termed 'sath' since it is auspicious.
+</details>
 </details>
 
 **कर्म च तदर्थीयं** त्रैवर्णिकार्थीयं यज्ञ-दानादिकं **सद् इत्य् एवाभिधीयते।**
@@ -136,6 +150,16 @@ So the Vedas, Vedic acts and the three stations, expressed by the term 'brahmana
 ॐ तत्सत् दिति श्रीमद्भगवद्गीता सूपनिषत्तु परब्रह्म विद्यायां योगशास्त्र श्री कृष्णार्जुन संवादे श्रद्धात्रय विभाग योगोनाम सप्तदशो ध्यां श्री कृष्णाय परब्रह्मणे नमः
 
 वेदाध्ययनगळल्लि वैदिक कम्मगळल्लू वर्णिकरिंद हेळल्पडतक्कदॆंबुदु मुख्य तात्सरवु. इदरिंद मुमुक्षुविन करयोगानुष्ठानदल्लि फलाभि संधि रहितवागिरुव करवादुदरिंद ओ तत् ऎंदु ऎरडु पदगळे हेळतक्कद्दे युक्तवादुदु ऎंब वादक्कॆ अवकाशविल्लवॆंबुदु तोरिबरुत्तदॆ. तात्पर चंद्रिकॆयल्लि श्री निगमान्य देशकरवरु ई संदर्भदल्लि अप्पणॆ कॊडिसिरुवदे नॆंदरॆ कॆलवरु इल्लि ॐ तत्सत् ऎंब पदगळिगॆ लक्षणवन्नु हेळिरुवदरिंद य व कर्मवु फलाभिसंधिरहितवागि अनुष्ठिसल्पडुत्तदो अदे शोभनवाद कवॆन्नलु ; लु योग्यवु ; आ कारणदिंद मुमुक्षुविन करगळु मात्र ॐ तत् ऎंदे हेळल्प डतक्कवु ' ऎंदु हेळुत्तारॆ. हीगॆ अवर उक्तिगॆ यावु प्रमा णद हेतुवू इल्लवु ; अदरिंद उपयोगवू इल्लवु ; मपदगळिगॆ लक्षणवु मुमुक्षु बुबुक्षुगळिगू अन्वयिसुत्तदॆ ऎंदु त्रिवर्णदवर अनुष्ठानप्रका रवु हेळल्पट्टितॆंदु” तिळिसिरुत्तारॆ. ॐ तत्सत् ऎंदागिये वेद मन्मद व्यवहारवु. आ मनॆवन्नु ऎरडागि विभागिसलु यारिगू अधिकारविल्लवु, आदु दरिंद मोक्षार्थिय करयोगानुष्ठानदल्लि ॐ तत् सत् ऎंब मूरु पदगळन्नू हेळतक्कद्दॆंदु एर्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore the Vedas, the rituals prescribed in the Vedas and the three castes denoted by the word, Brahmana on account of their having been defined through their being connected with the expression, Om tat sat, are to the known as distinct and different from what are not the Fedas and what are not prescribed in the Vedas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore, the Vedas / Vedic acts as also the three varnas termed as 'braahmana' pointed out by the three-fold expression 'Om Tath Sath', are to be distinguished from those which are 'not the Vedas' or 'a-vedic' (27).
 </details>
 </details>
 </details>

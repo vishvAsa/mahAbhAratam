@@ -76,3 +76,15 @@ The purport (of the whole) is this: Paramātma grants the body and its organs, a
 
 [[१४-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१४-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** For whichever a man undertakes by his body speech / mind, whether right or wrong that is, as per or against shaastras, these are the contributory causes.
+
+[[१४-तमस्य व्याख्या दृश्या।]]
+</details>

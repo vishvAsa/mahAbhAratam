@@ -41,6 +41,22 @@ his one small part only.
 
 भाष्यार्थवु तानु तोरिसुव ऒंदु देहदल्ले समस्त जगत्तन्नू इन्नू यावुदन्नू अर्जुननाद नीनु नोडबेकॆंदिद्दीयो, अवॆल्लवन्नू नीनु नोडु तिये ऎंदु हेळुत्तारॆ. मम-नन्न, इह ऎंदरॆ एक-नानीग तोरिसुव ऒंदाद, देह - देहदल्ले, तत्रापि-आ ऒंदु देहदल्लू, एकस्थ' ऎंदरॆ एकदेशस्थं - अत्यल्पभागदल्लिरुव, सचराचरं - जंगम स्थावरगळिंद कूडिद कृष्ण जगत् , समस्त जगत्तन्नू, पश्य . नोडु ऎंदरॆ नीनु नोडुवि ऎंब भाववु ; मत्तु यज्ञानवन्नु मिच्छसि - बेरॆ इन्नु यावदन्नू नीनु नोडलु अपेक्षिसुत्तीयो, तदपि - अदन्नू कूड, एक देहै कदेश – ई विश्वरूपद ऒंदु अल्पभागदल्ले पठ्य -नॊडु ऎंदरॆ नोडहोगुत्ती, इल्लि मूलदल्लि व्यक्तवागि हेळदे इरुव एकर्स्मिदेहे ऎंब व्याख्यानवु हेगॆंदरॆ इहदेहे . ई नानु तोरिसुव देहदल्लि ऎंदु एकवचनविरुवदरिंदलू, मुंदिन संजय वाक्यदल्लू (९ नॆय श्लोकवु) दर्शयामास रूप मैश्वरं ऎंदु एकवचनविरुवदरिंदलू, एर्क देह ऎंब व्याख्यानवु, एकस्थं एकदेशदल्लिरुवदु ऎंदु इष्टु मात्र अर्थवागुवदरिंदलू, देहवु अप्राकृत वादुदरिंदलू, ऒंदु अवयवदल्लिरुवदन्नागि ऎंदु अर्थमाडुव आवश्य कतॆयु तोरलिल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+7 See now, O Arjuna (Gudakesa), the whole universe with all that lives and moves and the things that do not live and move brought together here in one place in My body, and (see also) whatever else you wish to see
+
+Here, in this one body of Mine, and even there, remaining in one place, that 18, brought together in one part (thereof), see the
+
+whole universe with all that lives and moves and the things that do not live and move. Whatever else you wish to see,539 that too see in one part of one body alone
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna behold in one place in this body of Mine the whole Universe comprising living and non -living entities and whatever else you wish to see
+
+In My 'iha'-meaning in one part of My body-you behold the Universe with all living and non-living things centred in one spot.
+</details>
 </details>
 
 **यच् चान्यद् द्रष्टुम् इच्छसि**, तद् अप्य् एक-देहैक-देश एव पश्य।
@@ -69,6 +85,18 @@ Whatever else you desire to see (i.e., Arjuna's chances of victory), behold that
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 यज्ञानवन्नु मिच्छसि ऎंबुदरल्ले पांडव धार्त राष्ट्रादिगळिगॆ जयापजय मॊदलादुवू कूड अ॰तर्गतवु ; इवुगळन्नू कूड देहद एकदेशदल्ले काणुवि ऎंब अभिप्रायवादुदरिंद इदक्कू कूड अन्वयिसि, तदकदेहै कदेश ऎंदु हेळिरुत्तारॆ
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+589. Such as whether Arjuna's side will win or lose (Sri Sankara)  
+540 Form' has to be taken to mean (1) the Self of the Lord with associated things like individual selves, matter, His own body and His qualities, or (11) a form which manifests all these, or (111) all the attributes of the Lord collectively (T.C)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Also behold whatever else you wish to see (7).
 </details>
 </details>
 </details>

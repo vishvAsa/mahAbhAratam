@@ -131,6 +131,26 @@ Slokas 35, 36
 
 हीगॆ नाल्कु विध साम्यगळु हेळल्पट्टवु. अवुगळल्लि उत्तरोत्तरवादुवु अतिशयवादुवॆंदु हेळि पराकाष्टादशियल्लि सुखद ःखगळ गंधवे इल्लद निराकार दशॆयु उपदेशिसल्पट्टितु. इंतह साम्यानु संधानवु जीवभेदवन्नू जीवे श्वरभेदवन्नू हेळुव विशिष्टाद्वतिगळिगॆ सल्लुत्तदे विना अद्वितिगळिगॆ सल्लुव दिल्लवु, भिन्नवागिरुववरुगळिगेने समंजसवादुदु. ऎल्ला ऒंदेयागिद्द पक्ष दल्लि समतोपदेशवु असमंजसवु, आग एकत्रोपदेशवे साधुवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+32 He who, on account of the similarly everywhere of the selves, sees the happiness, or, it may be, the misery, as the same everywhere--that yogin, O Arjuna, is regarded as the highest
+
+He who on account of the similarity between his own self and other selves, arising from their being solely of the form of uncontracted knowledge-sees the happiness in the form of the sons etc, which exists everywhere in his own case and in that of others, and the misery in the form of the death of those (sons) and similar things (existing everywhere in his own case and in that of others), as being the same on account of equality in lack of relationship that is, he who sees such things as the birth and death of his own sons as being equal to such
+
+things as the birth and death of the sons of others that yoginis regard- ed as the highest He is regarded as having reached the utmost linnt of (the) yoga (which has for its object the realisation of the individual self) 302
+
+**Notes:**  
+302 T C suggests that the highest stage of yoga is marked by the absence of grief even when the cause for it exists in an intensive form This equanimity as brought about by pondering over the fact that variations in grief and joy in the world are due to variations in karma TC also refers to a school of thought which regards verses 29 and 30 as enjoining meditation and 31 and 32 as describing two stages in the result attained thereby  
+303 T C notices a reading which adds a cha' after i vara samyena ' This would mean that similarity to the Lord arises also on account of being solely of the form of knowledge
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, he who sees the pleasure or pain as the same everywhere because of the similarity of selves, that Yogin is deemed the highest of all.
+
+The Lord now speaks about the maturest stage: 'Asambandha saamya'-the one viewing similarity between his and other selves who are all of similar 'uncontracted knowledge in their essential being' looks equally at the pleasures (birth of a son) and sorrows (death of a son) for reasons of unrelatedness to pleasures and pains - such a Yogin is regarded as the highest /
+</details>
 </details>
 
 पर-पुत्र-जन्म-मरणादि-समं स्व-पुत्र-जन्म-मरणादिकं यः पश्यतीत्य् अर्थः।
@@ -201,6 +221,13 @@ Krishna addressing Arjuna as महाबाहो shows that Arjuna is valiant 
 योगिय प्रो एतस्याथं नमामि चंचलात् चंचल॰ ओ मनः कृष्ण प्रमाथि तस्सादं निग्रह: मन सारिन साम्यन मधुसूधन स्थिति: रावर् । बलवध्रनम् । सुडुष्टरन ।
 
 यल्ले सेरितु ऎंब भाववु उंटागबेकादरॆ, ई असंबंधसानरूपवाद सुख दुःखगळल्लि निर्विकारत्व दशियु आवश्यवु, आग अष्टु तीव्र क्षत्रिय धमरु मडिदरॆ ऎंब दुःखक्कॆ अवकाशविल्ल, ई जर्स देववरू अधर्मगळन्नु नडॆसि दुःख विल्लदॆ निर्विकारत्ववन्नु हॊंदिल्लवो ऎंदरॆ इदु राजसतनद निर्विकारत्वव इल्लि हेळिरुवदादरो, सात्विकाद राष्ट्र धर्मदरनादवन निर्विकारत्ववु. सुखदुःख निश्चिकारत्वरूपयोग सरा काष्ठ यन्नु हेळ यावाग श्री कृष्ण भगर्वारवरु सुम्मनादरो, आग अदन्नु हॊंदबेकादरॆ मनस्सु प्रबल विरोधि यायितल्ला, बाह्य एषयानुभवगळु मस्सिगॆ द्वार उंटागि, अ॰तह निश्विकार दशॆय प्राप्तिगॆ मनस्सु विरोधियागि परिणमिसुत्तदल्ला ऎंदु योचिसि, अंतह मनस्सिन जयक्कॆ सरियाद उपायवॆंदु तिळियबेकॆंब आशियि॰द अर्जु ननु पुनः मुंदिन ऎरडु श्लोकगळ मूलक प्रश्निसुत्तानॆ
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The mind is restless and difficult to curb no doubt, O mighty- armed son of Kunthi, but by practice and by the exercise of dispassion, it can be brought under control.
+
+has attained the acme of Yoga [The right interpretation of the verse is that the highest of Yogins perceive the self to be 'unrelated' to pleasures and pains of their own body-mind/also perceive that to be the same with other selves] (32).
 </details>
 </details>
 </details>

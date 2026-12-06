@@ -37,6 +37,16 @@ l death.
 
 भाष्यार्थवु :-यस्मात्-यावकारणदिंद, पूर कालाभ्यस्थ विषये एन-मॊदलिनिंदलू अभ्यासरीतियल्लि स्मरिसुत्तिद्द विषयदल्ले, अने प्रत्य यवू, जायते-उंटागुत्तदो, तस्मात्-आकारणदिंद, सद्वेषु कालेजु- सदा, आप्रयाणात् -देहवियोग उंटागुववरॆगू, अहरहः- प्रति दिनदल्ल, अदक्कागि क्लिप्तकालवन्नु प्रतिदिनदल्लि एर्पडिसिकॊंडु ऎंब भाववु तिंगळ लॊंदु दिन, प्रति एकादशियल्ल, ऒ॰दु पक्षदल्लि ऒंदु दिन, शनिवार ऒंदु दिन, हीगॆ उपासन माडिदरॆ उप्पनवागुवदिल्लवॆंदु सूचिसुवदक्कागियू
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+7 Therefore, remember Me continuously at all times and fight (in the war) With (your) attention and intellect dedicated to Me, you will come to (attan) Me surely (There 18) no doubt (about this)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Therefore, Arjuna, thinking of Me at all times you fight; with mind and reason thus set on Me, You will attain Me without doubt.
+</details>
 </details>
 
 **तस्मात् सर्वेषु कालेषु** आप्रयाणाद् अहरहर् **माम् अनुस्मर**;
@@ -97,6 +107,13 @@ Engage yourself in actions appropriate to your station and stage in life, which 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अह रहः ऎंब प्रयोगवु. मामनुस्मर-नन्नन्नु कुरितु उपासनॆयन्नु माडु, मत्तु अहरहरनुस्मृतिकरं-अंतह प्रतिदिनवू अभ्यासरीतियल्लि माडुव उपासनॆगॆ अनुग्राहकवाद, वराश्रमानुबंधि-वर्णाश्रमगळिगॆ संबंधपट्ट, श्रुतिस्मृति चोदितं-श्रुति स्मृतिगळल्लि आज्ञा कैर्यगळागि विधिसल्पट्ट क्षत्रिय नाद निनगॆ नित्य नैमित्तिकरूपवाद, युद्धादिकं-युद्धवे मॊदलादवुगळन्नुळ
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Till the end keep on remembering Me day in and day out.
+
+Depending on your 'varna-aashrama-dharma' 'battle out' whatever has been enjoined on you by Shruthis (Vedas) and Smrithis (epics etc) comprising timely and occasional rites.
 </details>
 </details>
 
@@ -168,6 +185,18 @@ Sloka
 
 ई कृति कराधिकरणदल्लि उपपादिसिरुत्तारॆ. ॐकारोच्छारणॆयिंद हीगॆ उंटागुव परमांगतियु मुंदॆ ११नॆय श्लोकदल्लि उपपादितवागिरुवद रिंद, आप्रयाणात् ऎंबुदर व्याख्यानदल्लि प्रासण्णकवागि इल्लि हेळल्पट्टिरु इदॆ. ऎल्ला उपासनवू आप्रयाणात्तागिये कर्तव्यवॆंदु “ आप्रयाण तत्रापि हि दृष्टम् ” ऎंब (४. १, १२) ब्रह्म सूत्रदल्लू उपपादितवु. लैवं वार्य यावदायुषं” ऎंदु श्रुतियल्लि आयस्सु इरुववरॆगू उपासनॆयन्नु माडतक्कद्दॆंदु हेळल्पट्टिरुत्तदॆ. हीगॆये महा भागवतराद विदुररू “यावजीवंतु तत्तुल्यात् येन प्रेत्य सुखं वसेत् ” ऎंदू उपदेशिसिरुत्तारॆ. इल्लि मूलदल्लि उपासन प्रकरणवागिरुवदरिंद, अनुस्मर ऎंदु श्रीभगर्वारवरु विधिसुवदेनो न्यायवु. अप्रस्तुतवाद युध्यच ऎंब विधियु हेगॆ ऎंदु प्रश्निसबहुदु. उपासनॆयु निर्विघ्नवागि निष्पत्तियागुव दक्कू प्रतिबंधक पापगळु तॊलगुवदक्कू विहित वर्णाश्रम धर्मगळाद फलाभि संधि रहितगळाद नित्य नैमित्तिकगळू, इतिकव्यगळू, अनुग्राहकगळु; परब्रह्म पासनॆयल्लि निरतनागि कृतकृत्यनागुववनिगॆ नित्य नैमित्तिकगळु बिडतक्कवल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Because the last thought a11ses only about a matter previously experienced, therefore at all times, till your departure (from lifo), day after day, remember Me continuously And perform war and such other duties which would give rise to (My) remembrance day after day, which are linked with (one's) caste and stage of life, which are enjoined by the Srutis and the Smytis, and which consist of obligatory and occasional rites Thus, by this means382, having dedicated your manas and intellect to Me,383 and remembering Me exclusively at the time of death, you will attam Me, as qualified by the attributes desired by you (There is) no doubt about this 384
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, by means of adept thinking centred around Me, you will remember Me at the time of death and reach Me as you desire.
+
+Have no doubt about this.
+</details>
 </details>
 
 एवं सामान्येन स्व-प्राप्यावाप्तिर् अन्त्य-प्रत्ययाधीना इत्य् उक्त्वा,  
@@ -186,6 +215,23 @@ Thus, having laid down the common principle that the attainment of one's end is 
 आवश्यकवागि कत्रव्यवॆंदे ब्रह्मसूत्रदल्लि उपपादितवु. अदैतिगळु अभिप्राय पडुवहागॆ बिडतक्कवुगळल्लवॆंदु तिळिसुवदक्कागिये युध्यच ऎंदु चकारदॊं दिगॆ प्रयोगवु ; इदू अत्यावश्यकवॆंब भाववु. आदरॆ नित्य नैमित्तिकगळेनू मोक्षफलवन्नु कॊडुवदिल्लवष्टे ऎंदरॆ फलदॊंदिगॆ अफलवू शास्त्र विहितवादु दादरॆ, अफलवु फलक्कॆ अण्णवॆंदु भाविसतक्कद्दु. बरी कर्मयोगवु साक्षा तागि मोक्षदायकवल्लवु, भक्तियोगवे साक्षात्तागि मोक्षदायकवु. अफल वाद करयोगवू भक्तियोगरूप फलदॊंदिगॆ हेळल्पट्टिरुवदरिंद कर्मयो गवु भक्तियोगक्कॆ अण्णवु, साधनानुष्ठान मात्रदिंदले सर्वॆश्वरनु वश्य नल्लवु. आतनु अदरिंद प्रीतनादरॆ वश्यनागुवनु ; श्रुतियु हागॆये हेळुत्तदॆ. यावाग आज्ञा कैंकर्यगळन्नु बिट्ट नो आग आज्ञा छेदी ममद्रोहि ऎंदु हेळिरुव हागॆ भगवदनुग्रहक्कॆ बदलागि भगवन्निग्रहवु प्राप्तवादीतॆंब प्रायदिंदलू “युद्ध च” ऎंब प्रयोगवु, मय्यतमनोबुद्धियागि उपासनवु साद्योपायवागि, “एवं उपायन” ऎंब प्रयोगदिंद विधि सल्पट्टितो, अंतह उपायानुष्ठानदल्लि महा विश्वासवू आवश्यकवॆंदु तोरि सुवदक्कागि, नात्र संशयः ऎंदु व्याख्यानवॆंदू भाविसबहुदु. “निस्संश येषु सद्वेषु नित्यंवसति वैहरिः । ससंशर्या हेतु बर्लानाध्यावसति माधवः” ऎंब (मोक्ष. ३६९.७१) भारत वचनवु इल्लि अनुसंधेयवु, मुंदिन श्लोकद अवतारिकॆयल्लि ऎल्ला प्राप्तियु अस्तिम प्रत्ययाधीनवॆंदु हेळिरुवद रिंद, यथाभिलषित प्रकारं ऎंबुदु ऎल्ला भक्तरिगू अन्वयिसुत्तदॆंदु अभि प्रायपट्टिरुत्तारॆ. श्री भाष्यकारर एवं ऎंब मुंदिन श्लोकावतारिकॆयु ई हिंदिन मूरु श्लोकगळन्नू मनस्सिनल्लिट्टु हेळिदुदु ऎंदू भाविसबहुदु. ई यथाभिलषित प्रकारं ऎंब क्रियाविशेषणवु, प्राफ्ट्सि ऎंदु मध्यम
 
 भा, आ. एवं सामानेन स्वप्राप्यावाप्ति र प्रत्ययाधीनेत्युक्का, तद र्थ॰ त्रयाणा मुपासन प्रकारभेदं वस्तु मुपक्रम; तश्व‌ा र्थिना मुनासन प्रकारं यथोपासन मन प्रत्ययप्रकारं चाह पुरुष क्रियापदक्कॆ सेरिदुदादुदरिंद अर्जुननन्नु कुरितु हेळिदुदॆंदे भाविसि, आतनु मोक्षार्थियाद ज्ञानियागि आगबेकॆंबुदे श्रीकृष्णन अभिप्रायवागिरु वदरिंद, आतनन्नु कुरितु हागॆये हेळिदुदु ऎंदु भाविसुवदू युक्तवे. मूलदल्लि, असंशयः ऎंदु हेळिरुवदु छांदोग्यदल्लि (३. १४, ४) हेळिरुव “ एत मितः प्रेत्या संभविताति यस्यस्यादद्दा न विचिकित्सा” इंतह गुणगळुळ्ळ इंतह देश विशिष्टनाद उपास्यनाद परमात्मनन्नु नानु हॊंदु वदु निश्चयवॆंब अनुसंधानवु याव उपासकनिगॆ इरुत्तदो, अवनु अ॰तह प्राप्यवन्ने हॊंदुवनु. इदरल्लि विचिकित्सा ऎंदरॆ संशयवु नास्ति-इल्लवु ऎंदु हेळिरुव श्रुतियन्ने अनुसरिसुत्तदॆंदु भाविसबहुदु. ॥ ७ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+After having taught thus in general torms that the attamment of one's goal is dependent on (one's) last thought, He (Sri Krsna) begins to teach the different kinds of meditation to be followed by the three classes (of devoters) for the sake of securing it (e the appropriate
+
+last thought). Among these, He (first) speaks about the manner of meditation of the seekers after enjoyment and power and the nature of their last thought in accordance with their meditation
+
+**Notes:**  
+385 In verses 9 and 10 7 C points out that Sri Ramanuja, for this reason differs from Sri Sankara's interpretation of deryam' as existent in the orb of the sun
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Emphasizing that one's attainment of one's goal depends on the last thought, the Lord sets out to teach various methods of upaasana (contemplation) to be practised by the three groups of 'adhikaaris' (devotees) for achieving their goals.
+
+First he addresses the seekers of enjoyment to undertake such upaasana which corresponds with their last thought (7).
 </details>
 </details>
 </details>

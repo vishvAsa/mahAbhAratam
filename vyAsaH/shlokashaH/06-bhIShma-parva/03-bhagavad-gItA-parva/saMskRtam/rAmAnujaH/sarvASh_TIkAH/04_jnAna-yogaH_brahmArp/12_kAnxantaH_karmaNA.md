@@ -83,6 +83,16 @@ All men, desirous of the fruits of their actions, 'sacrifice', i.e., worship or 
 
 मुंदॆ मिक्क ऐदु अंशगळू हेळल्पडु ववु. सत्व एव पुरुषाः - समस्तराद पुरुषरू, कांक्षप्तः - ऎंदु सामान्य वागि हेळिदुदरिंद, यारन्नू विश्लेषिसियू हेळदे इरुवदरिंद, सामान्यवागि समस्त पुरुषरू, करणां फलं - इल्लि सिद्दि ऎंबुदक्कॆ कर्मानुष्ठानद पूरि ऎंबर्थवल्लवादुदरिंद, कर्मगळ फलवन्नु ऎंदु अर्थमाडल्पट्टितु, कांक्ष माणाः - अपेक्षिसुववरु, इदरिंद ऎल्लरू प्रथमतः मोक्षार्थिगळु आगुवदिल्ल वादुदरिंद, काम्य कर्मदहागॆ अनुष्ठिसुव समस्तरु ऎंबर्थवु, इंद्रने मॊदलाद देवतॆगळन्नु मात्रवे, यजने ऎंदरॆ यज-देव पूजाया॰ ऎंदिरुवदरिंद आराधय - आराधिसुवरु; आराधिसुवदु तम्म फलक्कागिये यादुदरिंद आराधय ऎंदु व्याख्यानमाडिरुत्तारॆ. हेगॆ आराधिसुवरॆंदरॆ यज्ञदान होमादिगळ मूलकवॆंब भाववु. इन्नु हेगॆ आराधिसबेकागित्तु.हागॆ आराधिसुवदिल्लवॆंदरॆ हेळुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12 They sacrifice here to the gods, wishing to get the fruits of their religious rites For in this world of men, success soon ensues from religious rites
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Those who seek the fruits of their ritualistic acts, do sacrifice to the gods here; quickly, of course, success results for such acts in the world of men.
+</details>
 </details>
 
 न तु कश्चिद् अनभिसंहित-फल इन्द्रादि-देवतात्म-भूतं सर्व-यज्ञानां भोक्तारं मां यजते।
@@ -116,6 +126,15 @@ But nobody worships Me abandoning attachment to fruits - Me, who am the Self of 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 कश्चित् - यावनॊब्बनू, अनभिसंहित फलः - फलापेक्षॆयिल्लदवनागि, इंद्रादि देवतात्म भूत-इंद्रादि देवतॆगळिगू आत्मा वागिरुव, सत्व यज्ञा नां भोक्तारं- “ अहं हि सयज्ञानां भोक्ताच प्रभुरेव च” ऎंदू, (गी, ९२४) मत्तु भोक्तारं यज्ञ तपसां(गी, ५.२९.) ऎंदू हेळिरुवहागॆ समस्त यज्ञगळिगू भोक्तावाद, मा - नन्नन्नु, न यजने ऎंदरॆ न आराधय-आराधिसुवदिल्लवु. ऎल्लरू इह - ई लोकदल्लि यज्ञदेवतॆगळाद इंद्रादिगळन्ने ऐहिक फलक्कागि आराधिसुवरे विना अवरुगळिगॆ आत्मावागि सत्व, यज्ञ भोक्तावाद नन्नन्नु फलापेक्षॆयिल्लदॆ नन्न प्रीत्यर्थवागि यज्ञगळन्नु माडुवदिल्लवु. इदरिंद कर्मयोगाधिकारिय दौर्लभवु हेळल्प ट्टितु. कुतः एतत् - एनु कारणविदु ? ऎंदरॆ महत्ताद फलगळॆल्ला नन्न मूलक उंटागुवदागि द्दरू, ई कुद्रवन्नु एक्कॆ अवर मूलकवागि (आद नन्नि॰दले) पडॆयुवरु ऎंदरॆ कारणवन्नु हेळुत्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+After covering 'the incidental topic' of manifestations, the Lord, in order to teach the subject of Karma Yoga assuming the form of Jnaana, refers to the difficulty in identifying persons qualified for Karma Yoga of this type.
+
+All men, expecting fruits of their actions, 'yajanthe' - worship Indra and other gods only, with sacrifice.
+
+None worships Me giving up fruits of actions - I am the self of Indra and other divinities and 'the real enjoyer of sacrifices'.
 </details>
 </details>
 
@@ -161,6 +180,16 @@ Why is this so; Because in this world of men, fruits in the form of sons, cattle
 इत्य ः ॥ १२ ॥
 
 पशुगळु, अन्न पानादिगळे मॊलादवुगळ सिद्धियु, भवति - उंटागुत्तदो, आ कारणदिंद ई फलगळु नश्वरगळादाग्यू क्षिप्रदल्लि ई लोकदल्लि प्राप्तवागुवद रिंद अंतह फलगळन्ने बयिसि कर्मगळन्नु माडुत्तारॆंब भाववु. इल्लि ई देवतॆगळु फलवन्नु क्षिप्रदल्ले कॊडुत्तारॆ ऎंब संदर्भदल्लि “वायुर्वैक्षेपिष्ठा देवता, वायुमेव सेन भागधेयेनोपधावति, स एनं भूतिं गमयति, वायु देवतॆयु क्षिप्र फलप्रदनु, आतनन्नु कुरितु यज्ञवन्नु माडु ववनिगॆ बेगने कोरिद ऐश्वरवन्नु कॊडुवदरल्लि संदेहविल्लवॆंबभिप्रायवुळ्ळ याजुषि वाक्यवु अनुसंधेयवु (२. १. १.) इन्नू कॆलवरु स्वर्गलोक सुख क्कागियू यज्ञदान तपस्सुगळन्नाचरिसबहुदु. मानुषे लोके ऎंबुदरिंद उपलक्षणवागि स्वर्गभोगसिद्धियू सहिसल्पट्टितु, ऎंदु मुंदिन वाक्य दिंद तिळिसुत्तारॆ. मनुष्यलोक शब्दः मनुष्य लोकशब्दवु, स्वर्गा दीना मसि प्रदर्शनार्थ-स्वर्गवे मॊदलाद भोगगळन्नू सहिसि हेळुव अर्थ वुळ्ळद्दु, मुंदिन सत्व एव ऎंदारंभिसिद वाक्यदिंद ई श्लोकद तात्पर्या र्थवन्नु दयपालिसुत्तारॆ. परमात्मनन्नु कुरितु यज्ञ दान तपस्सुगळ मूल कवागि फलाभिसंधिरहितवागि आराधिसिदरॆ, शाश्वत निरतिशय फलवे दॊरकुवाग इंतह कुद्रगळाद अल्पास्टिरफलगळन्नु बहु जनरु बयिसि काव्य कर्मगळन्नु एकॆ बयिसुवरु ? ऎंबुदक्कॆ उत्तरवागि तिळिसुत्तारॆ-सल्वे एव लौकिका पुरुषा समस्तराद लौकिक पुरुषरू, लौकिकवॆंदु हेळिदुदरिंद शास्त्र जन्य ज्ञानविल्लदॆ ऐहिकदल्ले मग्नरादवरु ऎंब भाववु. इवरु धर्मार्थ काम मूरु पुरुषा र्थगळन्नु मात्र बयिसतक्कवरादुदरिंद वर्गिकरॆंदु हेळल्पडुवरु, अक्षीण नादि कालप्रवृत्तानंत पापसंचयतया - आनादिकालदिंदलू माडिद पाप समूहवु क्षीणवागदे इरुवदरिंद, अविवेकिनः - कर्म प्राचुर्यदिंद ज्ञान सचवुंटागि विवेकशून्यरादवरु. आकारणदिंदले, क्षिप्रफलाकांक्षिण - बेगनॆ उंटागुव फलगळन्न पेक्षिसुववरागि ऎंदरॆ, क्षुद्रवागि नश्वरवागि दुःखमिश्र वागिद्दरू “वरमद काक मयूरात् ” “नाळॆय नविलिगिंत ईगिन कागॆये लेसु” ऎंब गादॆगॆ सरियागि क्षुद्रवाद सद्यः फलवन्नु बयिसुववरागि ऎंबर्थवु, पुत्र पन्नादि - मक्कळु पशुगळु अन्नपानादिगळेनु, स्वर्गाद्यर्थ तया स्वर्ग भोगादिगळेनु इवुगळिगागि, साणिकराणि - अवरुगळु माडुव याग दान होमादि समस्त कर्मगळन्नू इंद्रादि देवतॆगळ आराधनरूपवागि कुरुते - माडुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+All men indeed, desiring the fruition of their religious rites, sacrifice, to, that is, worship Indra and other gods only But no one, giving up attachment to fruits worships Me, who am the soul of Indra and of other gods, and the enjoyer of all sacrifies Why is this so? Because in this world of men there arise very soon from the performance of religious rites such fruits as sons cattle, food etc The phrase, "the world of men", is intended to be indicative of Svarqa and other such worlds also All wordly men lack discrimination, because their endless accumulations of sins, accruing from beginningless time, are not exhausted They expect quick results and perform only those rituals which consist of the worship of Indra and other gods for the sake of sons, cattle, food and such things and for the sake of Svarga and such (worlds of enjoyment) But none with his heart distressed with the
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+This is so because, fruits like sons, cattle, food etc are received soon after performing the sacrificial rites.
 </details>
 </details>
 
@@ -208,6 +237,23 @@ Because the unending accumulation of evil heaped up from beginningless time has 
 तर्स्म प्रपन्नेकि महास्त्र लभ्यं धार काय्दॆ रलम का । समाश्रिता तरो रनंतात् निस्संशयो मुक्ति फलप्र पातः ॥
 
 आ महानुभावनु प्रसन्ननादरॆ नाल्कु पुरुषार्थगळल्लि यावुदु ताने हॊंदलसाध्यवु. ऎल्लवू साध्यवे ऎंब भाववु. आदरॆ धर्म अर्थकामग ळाद ऐहिकगळु साकु एकॆंदरॆ अवु क्षुद्रवादवुगळु क्षिप्रवागि सिक्कुवंतवु. पर ब्रह्मवॆंब कल्पवृक्षवन्नु चन्नागि उपायानुष्ठानगळ मूलक आश्रयिसिदरॆ, आ वृक्षदिंद मुक्ति ऎंब फलवु करगतवागुवदु निस्संशयवु ऎंबुदु ई श्लोका र्थवु. आदुदरिंद कश्चित् - यावनॊब्बनू, संसारोद्विग्न हृदयः संसारदल्लि जहासॆयुळ्ळवनागिरुव, मुमुक्षुः - मोक्षार्थियु, उक्त लक्षणं - हिंदॆ विवरिसिद लक्षणवुळ्ळ, मदाराधन भूतं - नन्न आराधनारूपवाद. कर्म योगवन्नु, न त्वारभते - आरंभिसुवदिल्लवष्टॆ ? हागादरॆ यारॊब्बरू कर्म योगदल्लि प्रवर्तिसुवदिल्लवॊ ? अंतह कर्मयोगवन्नु पदेशिसि फलवेनु ? ऎंदरॆ कर्मयोगदल्लि प्रवर्तिसुवरु अति विरळरॆंब भाववु. हागादरॆ प्रवन्निसुवरु यारु ऎंबुदन्नु ३- १४ नॆय श्लोकगळिंद तिळिसुत्तारॆ. कर्म फल संगवन्नु बिट्टु विहित कर्मगळन्नु माडबेकादुदु कर्मयोगक्कॆ अवश्य कवु, कर्मयोगारंभक्कॆ विघ्न रूपवागि पापगळिवॆ; अवुगळु निवर्तिसुव बगॆ हेगॆ ऎंबुदु मुंदॆ ऎरडु श्लोकगळिंद हेळल्पडुत्तदॆ. आदुदरिंद ई मुंदिन अवतारिकॆयु ऎरडु श्लोकगळिगू ऎंदु भाविसतक्कद्दु. ई श्लोकदिंद ग्रहिस तक्कद्देनॆंदरॆ काम्य कर्मगळिंद इंद्रादि देवतॆगळन्नु आराधिसिदरॆ अल्पास्थिर फलगळु क्षिप्रदल्लि प्राप्तवागुत्तवॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+cut of births and de ths and aspiring for final release undertakes harma-yoga of the kind already described which constitutes worship offered to Me
+
+He (Sri Krsna then) mentions the cause182 which leads to the destruction of the sins hindering the undertaking of karma-yoga in the manner described
+
+**Notes:**  
+182 If most men hanker after trivial objectives to be obtained from tho worship of minor divinities, that is because of their temperament and work, as determined by their previous karma One gets qualified for karma yoga on understanding this, and also that evon the fruit of the worship of minor divinities 18 given by God Himself through them (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'World of men' also represents heaven and due to evils, accumulated from beginningless time, not having been quashed, they lack insight ; therefore they resort to rituals comprising worship to Indra and other gods, expecting quick results like sons, cattle, food etc., meant for the sake of heaven.
+
+None, however, anguished by bondage (samsaara) and aspiring liberation practises Karma Yoga of the type described above, which is 'My worship' (12).
 </details>
 </details>
 

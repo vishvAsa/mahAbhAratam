@@ -46,3 +46,15 @@ Bhagavaan Sri-Krishna (HRushiikeSa, the inner controller of all senses) blew His
 
 [[१९-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Lord Krishna blew his conch called Paanchajanya, Arjuna the Devadhattha, and Bhima the performer of herculean tasks blew his great conch Paundra.
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>

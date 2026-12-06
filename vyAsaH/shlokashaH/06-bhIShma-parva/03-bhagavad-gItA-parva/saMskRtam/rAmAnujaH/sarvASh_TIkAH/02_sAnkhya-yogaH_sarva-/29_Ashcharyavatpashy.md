@@ -86,6 +86,20 @@ Deshika says that this sloka where Atman is qualified by several adjectives is a
 
 यावनो ऒब्बनु, परस्थॆ वदति - इन्नॊब्बनिगॆ आत्मनु आश्चर्य वस्तुवॆंदु हेळुत्तानॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+29 A certain person sees this (soul) as full of wonder In the same manner another also speaks of it as full of wonder Again, another hears of it as full of wonder And even after hearing of it, none indeed knows it
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** , all created beings have an unknown beginning (unmanifest), a known middle (manifest) and an un- known end (unmanifest). What is there for lamentation in all this?
+
+Sri Krishna goes on to say it is difficult to find one who has perceived Aathman, spoken or heard about It or has a conception after hearing about It - Aathman, different from the body, has a wonderful nature.
+
+The self of aforesaid nature might have been realised by someone after great tapas (austerity) eliminating the sins and leading to greater merits ;It is wonderful and differs from all the things, of which one 'tapasvi' speaks to another; someone hears of it thus.
+</details>
 </details>
 
 तथा-विधः कश्चित् परस्मै **वदति**, एवं कश्चिद् एव **शृणोति**,
@@ -145,6 +159,11 @@ And even after hearing of It, no one knows It exactly that It really exists.
 
 श्रुतानं हीगॆ केळिदरू, ई आत्मनन्नु, यथावदवस्थितं - वास्तववागि हेगॆ इद्दानो, अवनन्नु, तत्त्वतः यथार्थवागि, नकश्चद्वेद - यावनॊब्बनू तिळियलिल्लवु, चकारात् - मूल दल्लि चकारविरुवदरिंद द्रष्ट न शोतृष्णपि .
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Even then no one knows It exactly, even that It really exists.
+</details>
 </details>
 
 चकाराद् द्रष्टृ-वक्तृ-श्रोतृष्व् अपि तत्त्वतो दर्शनं, तत्त्वतो वचनं, तत्त्वतः श्रवणं दुर्लभम् इत्य् उक्तं भवति।
@@ -187,6 +206,16 @@ Here if one gets a doubt that if Atman is different and distinct from the body w
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हागॆ नोडुववरल्ल हेळुववरल्ल केळुववरल्ल कूड, तत्त्वतः इत्यादि - यथार्थवागि नोडो णवू, यथार्थवागि हेळोणवू, केळोणवू दुर्लभमित्युक्तं भवति - दुर्लभवॆंदु हेळल्पट्टितु. इदरिंद चकारक्कॆ समुच्चयार्थवु हेळल्पट्टितु. आत्मज्ञानवुंटागि आत्मनु आश्चर्यवस्तुवॆंदु तिळियदवनु “ज्ञानेन हीनः पशुभिस्समानः” ऎन्नुवहागॆ पशुविगॆ समाननॆंदु तिळिसुवदक्कागि भाष्यदल्लि *आनषु जन्नुमु” ऎंब प्रयोगवु. देहातिरिक्तनागि आत्मनु देहदल्लिद्दा नॆंदु काणुववनु दुर्लभवु, आ आत्मनन्नु यथावत्ताद स्वरूपवुळ्ळवनॆंदु काणुववनु इन्नू दुर्लभवु. हागॆ कॆलवरिद्दरू, तानु कंडिदुदन्नु उपदेशि सुवनु इन्नू दुर्लभवु, हागॆये आत्मन स्वरूपद सकल रहस्यवन्नू बोधि सुववनु दुर्लभवॆंदु हेळतक्कद्देनिरुत्तदॆ ? हागॆ बोधिसिदरू अदन्नु केळि तिळियुववनू दुर्लभवु ; उपदेशिसिदरू यथावत्तागि केळि तिळियुववनु इन्नू दुर्लभवॆंदु हेळतक्कद्देनिदॆ ऎंबुदु तात्पर्यवु. इंतह अज्ञानविरुवुदु साधारणवे, ज्ञानविरुवदु परम दुर्लभवु. आदुदरिंद निन्नॊब्बन विषयदल्ले निंदिसि हेळुवदिल्लवु. इंतह अज्ञानवु साधारणवॆंदु हेळिदंतायितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Among the countless creatures (of the universe), someone, through great penance, gets rid of sins and augments his store of religious merit and then he sees this (self), which is endowed with the characteristics mentioned before and which remains seeming marvellous by being different in kind from all things other than itself Someone of the above kind speaks (of it) to another In this manner, indeed, some- one hears of it And even after hearing of it, none knows it in truth as it really exists The word, 'and' (cha), implies that even in respect of the seer, the speaker and the hearer, it is difficult to find vision according to truth, speech according to truth and hearing according to truth 56
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'cha' connotes that one with first- hand perception amongst seers/speakers/hearers is a rarity (29).
 </details>
 </details>
 </details>

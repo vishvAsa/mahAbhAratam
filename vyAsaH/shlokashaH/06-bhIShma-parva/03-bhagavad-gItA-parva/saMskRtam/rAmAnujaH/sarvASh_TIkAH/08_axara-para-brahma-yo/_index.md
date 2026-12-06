@@ -134,6 +134,38 @@ They are going to be explained in detail now
 
 इदानीं-ईगलादरो, अष्टमेई ८नॆय अध्यायदल्लि प्रस्तुर्ता-ई हेळबेकागि आरंभिसिद, ज्ञातव्यगळेनु उपादेयगळेनु इवुगळ भेदगळन्नु, विविनक्ति-विवेचनॆ माडि हेळुत्तारॆ, ऎंदरॆ ई उपासकरु एनन्नु तिळिदु हेगॆ उपासनॆयन्नु माडतक्कद्दॆंबुदू, अवुगळिरुव व्यत्यासगळू हेळल्पडुवुवु ऎंब तात्पर्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the seventh chapter, He (Sri Krepa) taught how that Supreme Brahman who 18 Vasudeva, 18 the object of worship, how He is the ruler and the proprietor of all things, animate and inanimate, how He is the cause (of all things), how He is the support (of all things), how He is denotable by all words on account of His having all things for Hus body and of His having all things as His modes, how He is the con- troller of all and how He alone is supreme (over all) by reason of His multitudes of auspicious qualities (He also taught) how He is hidden and obscured by the things constituted of sattva, rajas and tamas, which exist as bodies and senses and as objects of enjoyment and which owe their existence to the stream of sinful actions flowing from time without beginning (He also showed) how this (obscuration) can be removed by taking refuge with the Lord, which is brought about by the results of very pre-eminent good deeds. Then, after teaching the differences among the worshippers due to differences in the results desired by them caused by gradations in their good deeds and having reference to wealth, knowledge of the true nature of the self and the attainment of the Lord (as objectives); the superiority of one who seeks to attain the Lord by reason of his being inexpressibly dear to the Supreme Pers
+
+account of his being always attached (to the Lord) and being single- minded in (hi) devotion; and the difficulty of finding such a devotee- (after teaching all these), He (Sri Krapa) touched upon the differences among the things that ought to be known and the things that ought to be followed by these three classes (of devotees) #72
+
+Now in the eighth chapter, He (Sri Krapa) describes in detail the different things to be known and followed already referred to
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the seventh chapter, we saw the Lord teaching the following main aspects:
+
+(i)
+
+Vaasudeva, the Supreme Brahman is the object of worship; He is the cause for the entire Universe; He is the Seshi for all the 'Chetana'/ 'achetana' entities, which form His Sharira, modes; He is the Super Controller of all and has innumerable attributes/ auspicious qualities.
+
+(ii) Sattva, Rajas and Tamas 'Gunas' in the form of bodies and senses conceal Him, and the objects of experience from the evil Karma accumulated from beginningless time resulting in obscuration can be removed through good deeds.
+
+(iii) He taught about the 'gradation' of devotees worshipping Him and their intended goals comprising wealth, knowledge of the individual
+
+self and attainment of the Lord.
+
+(iv) He pointed out somewhat repeatedly that an aspirant who, ever attached to Him, desired to attain Him, was dear to Him and such a devotee was rare to come by.
+
+(v) He also taught as to what the three kinds of devotees should know and practise; their
+
+differences also were clarified.
+
+In this chapter the Lord continues His teachings about 'certain principles and practices' which have been dealt with in the last chapter.
+</details>
 </details>
 </details>
 

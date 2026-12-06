@@ -38,6 +38,13 @@ title = "17 तेषाञ् ज्ञानी"
 
 भाष्यार्थवु:-हिंदिन श्लोकदल्लि भक्तरुगळु नाल्कु विधवॆंदु हेळिदरु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Of these the one who is in full knowledge and is always engaged in devotional service to Me is the best; for I am very dear to him and he too is dear to Me.
+
+[[१८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 **तेषां ज्ञानी विशिष्यते**
@@ -82,6 +89,11 @@ Why; Because of being ever with Me in Yoga and devoted to the One only.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि अवरुगळल्लि ज्ञानियु महाप्राज्ञनागि सर्वश्रेष्टनॆंदु हेळि अदक्कॆ मूरु कारणगळन्नु तिळिसुत्तारॆ. हागॆ सर्वश्रेष्ठनादुदरिंद आ नाल्वरल्लि ज्ञानियल्लि तमगॆ प्रीतियु अभ्यधिकाभवेत् ऎंबल्लि हेळिरुवहागॆ तुंबा निरतिशयवादु दॆंदु हेळुत्तारॆ, तेषां ज्ञानी विशिष्यते-आ नाल्वर मध्यदल्लि विलक्षणनाद वनु ज्ञानिये ऎंदरॆ अवरुगळल्लि श्रेष्ठतमनु ऎंबर्थवु. तेषां ऎंबुदु निर्धारण षष्ठियु, कुतः-एकॆंदरॆ, आतनु नित्ययुक्तनागियू एकभक्तियुळ्ळव नागियू, इतिच-इरुवदरिंद ; अदु हेगॆ नित्ययुक्तनु एकभक्तियु ऎंदरॆ उप पादिसुत्तारॆ. ज्ञानिनो हि-ज्ञानिगादरो, मदेक प्राप्य स्य-नाने मुख्य प्राच्यनादुदरिंद मया योग-नन्नॊंदिगॆ आतनिगॆ ध्यानरूपसंबंधवु, नित्य-नित्यवादुदु. प्रापकने प्राप्यनू आगुवदरिंद फलदशॆयल्लू सह नित्य युक्ततॆयु अनुसरिसि बरुत्तदॆंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17 Among them, the man of wisdom, being always attached (to Me) and also single-minded in (his) devotion, is the best. For I am anexpressibly dear to the man of wisdom and he too 18 dear to Me
 </details>
 </details>
 
@@ -139,6 +151,11 @@ But to the man of knowledge, there is single-minded devotion to Me only. Unlike 
 
 सह हीगॆ इतररिगॆ ऎरडरल्लू प्रीतियु ; ज्ञानिगादरो अभिलषितवाद प्राप्य दू नाने, मत्तु अदन्नु साधिसि कॊडुववनु नाने, हीगॆ प्राप्य प्रापक नानेयादुदरिंद नन्नॊब्बनल्ले भक्तियुळ्ळवनु (व्यधिकरण बहुवीहियु). अतस्स एव विशिष्यते-आदुदरिंद अवने ऎंदरॆ ज्ञानिये सर्वश्रेष्ठनु. मुंदॆ मूरनॆय कारणवन्नु हेळुत्ता रॆंब भावदि॰द कि॰च ऎंब प्रयोगवु, मत्तेनॆंदरॆ, प्रियोहि ज्ञानि नोड त्यर्थमहंअत्यर्थं ऎंब शब्दक्कॆ व्याख्यान बरॆयुत्तारॆ. अत्र-ई अत्यर्थ वंबुदरल्लिरुव, आर्थ शब्दवु, अभिधेय वचनः हेळुवदु ऎंब अर्थवुळ्ळदु ऎंदरॆ हागॆ प्रयोगिसल्पट्टिरुत्तदॆ, आदुदरिंद अत्यर्थ ऎंबुदरिंद हेळलु असाध्यवॆंबर्थवु तोरिबरुत्तदॆ. मुंदॆ प्रियोहि ऎंदारंभिसिद वाक्यक्कॆ व्याख्यान बरॆयुत्तारॆ, ज्ञानिनो हं यथा प्रियः-ज्ञानिगॆ नानु ऎष्टर मट्टिगॆ प्रियनो, तथा-हागॆ, मया-निन्निंद, सर्वज्ञन सर्वशक्तिनाष्यभि धातुं न शकृत इत्यर्थ8-सर्वज्ञनागियू सर्वशक्तनागियू इद्दरू, इष्टॆंदु हेळलु साध्यविल्लवॆंबभिप्रायवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Among them, the man of wisdom is the best Why? (Because) he is always attached (to Me) and is single-minded in (his) devotion For to the man of wisdom, to whom I am the sole object of attainment, connection with (1 e., meditation on) Me is eternal But to others, meditation on Me is only until the attainment of their desires So also, for the man of wisdom, there is devotion to Me only But in the case of others, there is devotion to the subject of their desire and to Me as the means of attainment therefor Therefore, he alone (1 e, the man of wisdom) is the best
+</details>
 </details>
 
 किं च **प्रियो हि ज्ञानिनोऽत्यर्थम् अहम्**।  
@@ -176,6 +193,11 @@ Here the word अर्थ has a meaning ‘possible to express’. अत्य
 ज्ञानिगॆ तानु ऎष्टु प्रियरु ऎंदु हेळलु सर्वज्ञनागि सर्वशक्तनारिरुव तनगू कूड साध्यविल्लवु, अदु निरवधिकातिशय वुळ्ळदॆंब भाववु. इदु अत्यर्थ ऎंब पददिंदुंटाद अर्थवु. आदरॆ सर्वज्ञ निगॆ हेळलु तिळियदु ऎंदरॆ आतनिगॆ अविज्ञतॆ हेळिदहागागलिल्लवे? सर्वशक्तनिगू साध्यविल्लवॆंदरॆ आतनिगॆ अशक्ततॆयन्नारोपिसिदहागागुवदिल्लवॆ ? ऎंबा क्षेपगळु बंदीतॆंदु समाधानरूपदल्लि कारणवन्नु हेळुत्तारॆ. प्रियत्व यत्ता रहितत्वात्-आ ज्ञानियाद भक्तरु माडुव प्रीतिगॆ ऎल्लॆये इल्लद दरिंद ; इल्ल दिरुवदर विषयवु तिळियलिल्लवॆंबुदु सर्वज्ञतॆगागलि सर्वशक्ततॆगागलि कुंदुक वल्लवॆंब भाववु. गगन कुसुमवु इल्लदिरुवदु, अदु तिळियदु ऎंदरॆ सर्वज्ञ तॆगॆ हेगॆ कुंदुकवु ? अदू कूड तिळियुवदु ऎंदरेने सर्वज्ञतॆगॆ कुंदुकवा गुत्तदॆ. हागॆ तिळियुवदॆंदु हेळुवनु उन्मत्तनागुत्तानॆ, प्रीतिय ऎल्लॆयु इल्लदिरुवुदु. अदु तिळियदॆंबुदेनू दोषवागुवदिल्लवॆंब भाववु. “ यन्ना
 
 व तदज्ञता मनुगुणां सर्वज्ञ ताया विदु ! रॊमांभोज मिदंत या किल विर्द भ्रांतोय मित्युच्यते” (श्री करेशर श्रीस्तव) ऎंबुदु ई अभिप्रायवन्नु समर्थिसुत्तदॆ. ज्ञानिगॆ तन्नल्लिरुव प्रीतियु ऎल्लॆ यिल्लद्दु ऎंब प्रसिद्दि द्योतकवागि हि शब्दवु मूलदल्लिरुवदरिंद आ प्रसिद्दि निद र्शनक्कागि प्रह्लाद चरित्रॆयल्लि॰द उदाहरिसुत्तारॆ. यथा ज्ञानिना मंग्रेस
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Further, I am indeed inexpressibly dear to the man of wisdom Here (in 'atyartha') the word, artha', denotes what can be expressed The meaning is that even I, who am omniscient and omnipotent, cannot express how I am dear to the sage, because there is no measure of' thus much 'to being dear. As has been said in the case of Prahlada, the most pre-eminent among the men of wisdom, "But he with his mind absorbed in Krapa,853 while being bitten by great serpents, did not know his body, feeling only the rapture of remembering Him " (VP I 17 39)-in the same way he too is dear to Me 354
 </details>
 </details>
 
@@ -228,6 +250,13 @@ is the bhaava.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 रस्य प्रह्लादस्य-हेगॆ ज्ञानिगळल्लि अग्रेसरनाद प्रह्लादनिगॆ श्रीमहाविष्णुविनल्लिद्द प्रीतियो, हागॆये अवनू ननगॆ अत्यर्थ प्रियवु ऎंदु मुंदॆ इदॆ. “सतु आ प्रह्लादनावरो, कृष्ण असक्तमतिः-कृष्णनल्ले सक्तवाद मनस्सुळ्ळव नादुदरिंद, महोरगै - महाघटसर्पगळिंद, दस्य मान-कच्चल्पट्टवना दरू, तत्त्याह्लाद संस्कृतः-श्रीकृष्णन स्मरणॆयिंदुंटाद आनंददल्ले इरु ववनागि, आत्मनोगात्रं-तन्न शरीरवन्नु ऎंदरॆ तन्न शरीरक्कॆ बाधॆयुंटादु दन्नु, नविवेद-तिळियदे होदनु, इति-ऎंबुदु इल्लि प्रह्लादनिगॆ श्रीकृष्णनल्लिद्द प्रीतियु ऎल्लॆ इल्लदुदु निरवधिकातिशयवुळ्ळदु ऎंबभाववु. प्रह्लाद चरित्रॆ गिंत ईचिन अवतारवु कृष्णावतारवु. हीगिरुवाग कृष्ण आसक्तमतिः ऎंब महर्षि प्रयोगवु हेगॆ ऎंदरॆ कृष्ण शब्ददिंद निर्वृति ऎंदरॆ सुखसूचकदिंदा गलि, अथवा हिंदिन कल्पगळल्लि नडॆसिद कृष्णावतारदिंदागलि काळीय मर्दननागि भक्तनिगॆ सर्पगळ भयविल्लवॆंदु द्योतनक्कागलि, अथवा भक्तर दुःखगळन्नॆल्ला आकर्षण माडुवदरिंदागलि, अथवा कृष्णावतारिय नृसिंहावतारियू विष्णु वाद ऒब्बने ऎंब भावनॆयिंदागलि कृष्ण ऎंब प्रयोगवु हागॆ आनंदानु भवस्थितियल्लि, तानु परमात्मनिगिंत बेरॆ ऎंब ज्ञानवे शून्यवादाग इन्नु तन्न शरीरद मेलॆ ज्ञानवुंटे ? आदुदरिंद नविवेदात्मनोगात्र' ऎंदु हेळल्पट्टितु.” यावाग ज्ञानिगॆ तन्नल्लिरुव प्रीतिगॆ ऎल्लॆ इल्लवो, आग तगॆ भक्तनल्लिरुव प्रीतियू तादृश्यवे ऎंदु मुंदॆ हेळुत्तारॆ. तथैव अदे मेरॆगॆ सोपि-आ भक्तनू कूड, ममप्रियः ननगॆ अत्यर्थ प्रियनु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+353. Prahlada was sought to be killed by his father with the help of poisonous snakes. As Sri Krana belongs to a much later period than Prahlada, the Krupa' in whom his mind is absorbed must be God in a general sense A suggested etymological meaning for Krena in the MB (V 69 5) 18 he who brings joy to dwellers on earth'  
+354. It has been suggested here that the Lord's love for the man of wisdom 18 inexpressible, even as his love for the Lord 18 But why does the Lord fail to mention this explicitly? One view referred to by T C is that the Lord feels that He is after all only reaprocating the love of the devotee Some teachers have put forward the view that the Lord's love, with His infinite capacity for loving, must be far greater than that of the man of wisdom.
 </details>
 </details>
 

@@ -42,6 +42,16 @@ means it will make him deeply immersed in the sense objects. This is similar to 
 
 इल्लि प्रज्ञॆगू नावॆगू सादृश्यवु, मनस्सु इंद्रियगळिगू गाळिगू सादृश्यवु. नाविकनु हेगॆ नावॆयन्नु गाळिगॆ वशमाडि बिडदॆ कापाडिकॊळ्ळुवनो हागॆये आत्मनु तन्न विवेकवुळ्ळ धभूतज्ञान मूलक प्रज्ञॆयन्नु कापाडि कॊळ्ळबेकॆंब भाववु. परमात्मनल्ले इट्ट बुद्दि ऎंब नावॆयादरो इंद्रिय गळु मनस्सु ऎंब सुंटरगाळिगॆ सिक्कदॆ क्षेमवागि संसारांबुधिय आचॆ दडवन्नु होगि सेरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+67 For that mand, which is made to follow the experiencing senses carries away his understanding as the wind (carries away) a ship in
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (2.67):** For one whose mind follows the senses indulging in their objects, just as a strong wind sweeps a boat on water, so also his senses on which the mind focusses carry away his understanding.
+</details>
 </details>
 
 
@@ -92,6 +102,20 @@ That mind, which is allowed by a person to be submissive to, i.e., allowed to go
 
 भाष्यार्थवु :- इंद्रियाणां - इंद्रियगळु, विषयेषु चरतां वर्त मानानां-विषयगळल्लि प्रवर्तिसुत्ता इरुवुवुगळागि, अवुगळ, वर्तनमनु-प्रवृत्ति यन्ननुसरिसि, यन्मनः - याव मनस्सु, विधीयते - ऎंदरॆ, पुरुषणानुव र्तते - पुरुषनिंद अधीनवागि माडल्पडुत्तदो, तन्मनः - आ मनस्सु, अस्य- ईतन, विविक्तात्म प्रवणां - प्रकृतिगिंत विलक्षणवाद आत्मनल्लि सक्तवाद, प्रज्ञां- बुद्धियन्नु, हरति ऎंदरॆ, विषय प्रवणां करोतीत्यर्थ8 - विषयगळल्लि आसक्तियुळ्ळद्दागि माडुत्तदॆ ऎंबर्थवु. हेगॆंदरॆ, यथा - हेगॆ, अंभसि - समुद्रदल्लि, नीयमानां नानं ऒय्यल्पट्ट नावॆयन्नु, प्रतिकूलो वायुः- प्रतिकूलवाद वायुवु, प्रसह्य - बलात्करिसि, हरति - हॊडकॊंडु होगु इदो, हागॆ ऎंब भाववु. ई श्लोकदल्लि इंद्रियाणांहि चरतां ऎंबु दरिंद इंद्रियगळे होगि विषयगळल्लि प्रवर्तिसबेकॆंबर्थवल्लवु : एकॆंदरॆ कॆलवु संदर्भगळल्लि निषयगळे ऒंदु इंद्रियगळॊंदिगॆ सेरुवदरिंद, इंद्रिय विषयगळ सन्नि कर्षरूपसंबंधवु इल्लि हेळल्पट्टि दुदरिंद चरतां ऎंबुदक्कॆ हेळल्पट्टिदुदरिंद विषयेषु वर्तमानानां ऎंदु व्याख्यान माडिरुत्तारॆ. अंतह व्याख्यानक्कॆ बलवु हिंदॆ (गी, ५. ४९) “इंद्रियाणि इंद्रियार्थषु वर्तंते?” ऎंदिरु वदरिंद ऎंदु तिळियतक्कद्दु; हरति प्रज्ञां - प्रज्ञॆयन्नु अपहरिसुत्तदॆ ऎंदरॆ प्रज्ञॆयु संपूर्णवागि नाशवागुवदिल्लवॆंबभिप्रायदिंद आ प्रज्ञाहरणदिंदुं टागुव दुरवस्थॆयाद विषयप्रवणतॆ यन्नुंटुमाडुत्तदॆ ऎंदु हेळल्पट्टितु. प्रज्ञा हरणॆयल्लि मनस्सिगॆ प्राधान्यतॆयादुदरिंद ई श्लोकद “यत् तर् ऎंब पदगळु मनस्सिगॆ संबंधिसिदुवु. मनुवू (२. ९९) कूड “इंद्रिया णांतु सर्वॆषां यकं करतींद्रियम् । तेनास्य करति प्रज्ञा दृते पादादि मोदकम् ऎंबल्लि हागॆये हेळिरुत्तारॆ. मनस्सु प्रज्ञॆयन्नु आकर्षि सुवदक्कॆ ऒंदु दृष्टांतदिंद बोधिसिदरु. प्रतिकूल वायुवु नावॆयन्नु हेगॆ रुजुवाद मार्गदिंद शॆळदु बिडुत्तदो हागॆ ऎंब भाववु : इल्लि चंचल वाद मनस्सिगू चंचलवाद प्रतिकूलवायुविगू होलिकॆयु; हागॆये प्रज्ञॆ
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+water
+
+That mind, which is made by a man to obey, that is, to go after the senses which keep on experiencing, that is, tend to remain in contact with sense-objects-uch a mind carries away the understanding devoted to the pure self The meaning is that it makes it (the under- standing) devoted to sense-objects (The understanding is carried away) in the manner in which a contrary wind forcibly carries away a ship which is being driven in water
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+[This is to suggest that, without the help of devotion to God, practice of control of the senses through will power will not succeed]
+
+Now the Lord reiterates the havoc that results from non - practice of the control of the senses as prescribed above: A person with a weak mind allows his mind to hanker after the senses and indulging in sense-objects loses inclination for pure self.
+</details>
 </details>
 
 
@@ -119,6 +143,11 @@ Just as a contrary wind forcibly carries away a ship moving on the waters, in th
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 गू नावॆगू होलिकॆयु ; नावॆयु तन्न स्वंत स्थळक्कॆ होगलु अनुकूलवाद वायुवे सहकारियागिरुत्तदॆ. प्रतिकूलवायुवु इदक्कॆ प्रतिबंधकवु. हागॆये अनुकूलवाद मनस्सु शांततॆयन्नु हॊंदि आत्मप्राप्तिगॆ सहकारियु, प्रतिकूल वाद मनस्सु शांततॆयिल्लदॆ विषयप्रावणवन्नुंटुमाडुत्तदॆ. “मन एव मनुष्याणां कारणं बंध मोक्षयोः । बंधाय विषयास मुक्त निर्विषयं मनः” ऎंब श्लोकवु इल्लि अनुसंधेयवु. बंधक्कू मोक्षक्कू मनस्से कारणवु ; मनस्सु विषयगळल्लि प्रवर्तिसिदरॆ बंधवु. हागल्लदॆ विषय जिहासॆ यिद्दरॆ मोक्षवु ऎंब भाववु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Just as the wind in a contrary direction misleads a boat so also 'wisdom is carried away from such a mind' (67).
 </details>
 </details>
 </details>

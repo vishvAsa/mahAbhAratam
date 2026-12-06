@@ -90,6 +90,20 @@ The सङ्गति or connection for the next part of the sloka is summarize
 
 मूलदल्लि जनकादयः ऎंदु इष्टु मात्रविद्दरॆ राजर्षिगळॆंदू ज्ञानिनां अग्रेसरा ऎंदु हेगॆ वाख्यानमाडिदरु ऎंदरॆ, अवरुगळ चरित्रॆयिंदले सिद्धवादुदू अल्लदॆ, ईग उपपादिसि हेळुव अभि प्रायदिंदलू द्योतितवॆंदु तिळिसुवुदक्कागि हागॆ अर्थमाडिरुत्तारॆ. कर्म हैव हि ऎंब मूलद प्रयोगदिंदले अष्टु अभिप्रायवू सूचितवु. हेगॆ दरॆ :-हिंदॆ हेळिदुदु, ज्ञानयोगिगू कर्मयोगवू आवश्यकवॆंदु हेळि, जन कादिगळन्नु निर्दॆशिसि अवरु कर्मयोगदिंदलेने आत्मसाक्षात्कारवन्नु हॊंदिद रॆंदु हेळिदरॆ, अवरु ज्ञानयोगाधिकारिगळागिद्दरू कर्मयोगवन्ने अवलंबि सिदरॆंब भाववु सुव्यक्तवु. एव मात्रवे अल्लदॆ हि शब्दवू इरुवदरिंद ई अभि प्रायवु चन्नागि तोरिबरुत्तदॆंब भाववु. हीगॆ कर्मयोगदिंदले ई राजर्षि गळु सिद्दियन्नु हॊंदिदरॆंदु हेळिरुवदरिंद बरि कर्मयोगवे भक्ति यॆ: गक्कॆ साधकवॆंबंशवन्नू ज्ञानयोगद नैरपेक्षवन्नू उपदेशिसिदंतायितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20. Solely by means of karma-yoga, indeed, Janaka and such others attained to perfection
+
+Because karma-yoga is preferable in securing the vision of the self even in the case of one who is fit for yñana-yoga, therefore indeed did royal sages like Janaka and others, who were foremost among the wise, attained to perfection solely by means of karma-yoga that 18, they (thus) realised the self
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Indeed by Karma Yoga alone, kings like Janaka and others attained perfection. Even recongnising its necessity for maintaining the world order, you must perform action.
+
+Foremost among Jnaanins like Janaka, a 'raajarishi', preferred Karma Yoga as a means for achieving perfection - thus Karma Yoga is preferred for the vision of self even for one who is qualified for Jnaana Yoga. Thus, firstly Karma Yoga should be practised by one unfit for Jnaana Yoga and secondly also by the other even though he is qualified for Jnaana Yoga as it is better than Jnaana Yoga alone. In texts to follow 20- 26, it will be declared that Karma Yoga is a must for the 'virtuous'. At least for maintaing the world order, you must do work 'even
+</details>
 </details>
 
 
@@ -128,6 +142,11 @@ The word अर्हसि in mula sloka indicates that the reason for performi
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि यतः आतः ऎंब व्याख्यानदिंद हिंदिन श्लोकगळिगू ई श्लोकक्कू सण्णति यन्नु उपपादिसिरुत्तारॆ. कॆलवरु ई श्लोकदल्लि संसिद्धि ऎंदिरुवदरिंद कर्म योगवे साक्षात् मोक्षक्कॆ उपायवॆंदु हेळल्पट्टितॆंदु भाविसुवरु. इदु सरियाद अर्थवल्लवॆंदु विस्तरवागि हिंदॆये ऎरडनॆय अध्यायांतदल्लि अनेक कारणगळिंद श्रुति स्मृति पुराणेतिहासोक्तिगळिगू श्री यतिराजर मत्तु श्री देशिक रवर दिव्य सूक्तिगळिगू विरोधवॆंदु सुस्पष्टवागि स्थापिसल्पट्टितु. इल्लियू श्री यतिवर्यरु सिद्धिं आस्थिताः ऎंबुदक्कॆ आत्मानं प्रापुवंतः ऎंदु इष्टु मा त्रवे अर्थवन्नु बरॆदरु; हीगॆ वाख्यानमाडलु कारणवेनु ऎंदु केळिदरॆ, हिंदॆ १९नॆय श्लोकदल्लू परमाप्पोति पूरुषः ऎंबल्लि याव अर्थवो, अदे अर्थवे इल्लियू ई निदर्शनदल्लू हेळबेकष्टॆ, आदुदरिंद हागॆ व्याख्या नवु, कर्मयोगदिंद याव फलवु उंटागुत्तदो, अदे अदरिंदुंटागुव संसिद्धियु, कर्मयोगदिंदुंटागुवुदु ऎरडु फलवॆंदु हिंदॆये अनेक सल हेळिरुवॆवु. पुनः इन्नॊंदावर्ति हेळुवॆवु, (१) उपायानुष्ठानवाद उपासनॆगॆ प्रतिबंधकगळाद पापगळ निवृत्तियु, (२) आत्मावलोकनवु, इवॆ रडे फलगळु. आदुदरिंद इवे संसिद्धिगळु, अर्जुननु माडिद प्रश्नॆयु ज्ञान योगवन्नु मात्र अवलंबिसबहुदे ऎंबुदु, ईग उपदेशद सारभूतां शयवु, ज्ञानयोगवन्ने बेकादरॆ त्यजिसबहुदु, कर्मयोगवन्नु त्यजिसलु साध्यविल्लवॆंबुदु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, after having first stated that for an aspirant for moksa who is qualified for karma-yoga, karma-yoga alone is what should be followed, on account of (his) unfitness for pñana-yoga, it was (then) pointed out with reasons that even to one qualified for jñāna-yoga, karma-yoga indeed is better than jñāna-yoga Now (in verses 20-26) it
 </details>
 </details>
 
@@ -175,6 +194,11 @@ Now it is going to be declared (in verses 20-26) that Karma Yoga must be perform
 लोक-रक्षार्थं,  
 लोकोपप्लव-जनित--स्व-पापेन ज्ञानयोगाद् अपि प्रच्यावकेन  
 उभय-भ्रष्टत्व-परिहारार्थं चेत्य् अर्थः।  
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 said that karma-yoga 18 in every way what ought to be performed by one who is distinguished for wisdom. 181
 </details>
 </details>
 
@@ -236,6 +260,13 @@ etc. So what was told as यद्यदाचरति indicated the main or �
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मोक्षप्राप्तियु कानुष्ठानमात्रदिंदले ऎंदिगू साध्य वल्लवु. एतक्कॆंदरॆ भक्तियोगदल्लि हेळिरुव परमात्म साक्षात्कारवु परज्ञान उंटादवनिगॆ यादुदरिंद, ज्ञानान्नोकु ऎंब उक्तिगॆ अनुगुणवागि मनो वृत्ति रूपपाद तैलधारावदविच्छिन्न ज्ञान संतति रूप उपासनदिंदले यादुद रिंदलू कर्मयोगवु साक्षात्तागि मोक्षदायकवॆंब उक्तियु ई श्लोकदिंद निरसवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+If I do not work, these men would be lost, and I will be causing great harm to the world and ruining these people.
+
+if there be no need of it for yourself' (20).
 </details>
 </details>
 </details>

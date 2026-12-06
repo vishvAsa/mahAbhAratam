@@ -36,3 +36,15 @@ Address Hrishīkeṣafootnote{Kṛishṇa's name, see note 2, p. 13.} this-wise:
 
 [[२०-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Then Arjuna, son of Paandu, who had his flag marked with Hanumaan, on seeing the sons of Dhritharaashtra drawn in military army took up his bow while missiles were beginnig to fly.
+
+[[२३-तमस्य व्याख्या दृश्या।]]
+</details>

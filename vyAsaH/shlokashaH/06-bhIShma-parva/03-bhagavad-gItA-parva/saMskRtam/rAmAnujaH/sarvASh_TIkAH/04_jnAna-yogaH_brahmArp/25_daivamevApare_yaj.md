@@ -80,6 +80,22 @@ Thus establishing that karma is of the form of knowledge (Jnaanaakaara), the var
 
 भाषार्थवु:-दैवं - देवसंबंधवाद ऎंदरॆ देवतार्चनरूपं - भगवंतन अर्चनॆ रूपवाद, यज्ञवन्नु, आपरे कर्म योगिनः - कॆलवु कर्मयोगिगळु,इल्लि कर्मयोगिगळ प्रभेदगळन्नु हेळुव प्रकरणवागिरुवदरिंद, योगि शब्दक्कॆ कर्मयोगि ऎंदे अर्थवु. हिंदॆ कर्म योगेन योगिनां ऎंब प्रयोगविरुवदरिंद मूलद योगि शब्दक्कॆ यति ऎंदु आर्थमाडुवदु सरि यागि तोरुवदिल्लवु. परु पासते ऎंदरॆ, इल्लि उपासनॆ यावुदू इल्लवादुदरिंद, सेवंते सेविसुत्तारॆ; “सेवाभक्तिरुपास्ति” ऎंब वाक्यवन्ननुसरिसि उपासते ऎंबुदक्कॆ सेवने ऎंब भाष्यवु; हीगॆ हेळिदुदरिंद देवतार्चनॆयल्लि करणत्र यद अनुकूलवृत्तियु निरंतरविरबेकॆंदु हेळिदंतायितु. भगवतार्चनॆयन्नु श्रद्धॆयिंदलू इदु ऒंदु यज्ञवॆंदु भाविसि निष्ठॆयिंदलू प्रतिदिनवू तप्पदॆ मा डुत्तारॆंब भाववु ; अदन्ने तिळिसुत्तारॆ:- तव आ भगवतार्चनारूप यज्ञ दल्ले, निष्ठां कुंतीत्यः - निष्ठॆयन्नुळ्ळवरागुत्तारॆंब भाववु. देवतार्च नॆयन्नु ऎल्लरू माडतक्कद्दागिरुत्तदॆ हागिरुवाग ई कर्मयोगिगळ विषय दल्लि देवतार्चनॆयु ऒंदु यज्ञवॆंदु हेळुवदरल्लेनु अतिशयवु ऎंदरॆ तुंबा निष्ठॆयिंद शास्त्रक्करीत्या नडॆसुवरॆंदु वैलक्षण्यवन्नु हेळुवदक्कागि, तव निष्ठकुल्वंति ऎंदु हेळिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+25 Some yogins resort only to the sacrifice relating to the gods Others offer sacrifice into the fire of the Brahman by means only of (the usual paraphernalia of) the sacrifice
+
+Some karma-yogins resort to the sacrifice relating to the gods, that is, the sacrifice which is of the form of worshipping the gods. The meaning is that they may show firm devotion there alone Others offer sacrifice into the fire of the Brahman by means only of the sacrifice.
+
+Here the word, sacrifice', is used in the senses of the oblation (which in the accusative case) and of the ladle and other means required for performing a sacrifice (when in the instrumental case) In accordance with the maxim, 66 The oblation of the Brahman has the Brahman for its instrument " (IV 24), these are devoted to the sacrifice and to the offering of oblations into the sacred fire 199
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Some Yogins duly offer sacrifice relating to gods. Others offer sacrifice into the fire of Brahman solely by means of sacrifice.
+
+'Daivam' meaning that some Karma Yogins conduct the sacrifice of 'devataarchane', worshipping gods.
+</details>
 </details>
 
 **अपरे ब्रह्माग्नौ यज्ञं यज्ञेनैवोपजुह्वति।**  
@@ -147,6 +163,20 @@ Here the word in dvitiya vibhakti - यज्ञं means Havis and in trutiya v
 - हिंदिन श्लोकदल्लि हेळिदहागॆ परब्रह्म कार्यरूपवाद अग्नियल्लि, यज्ञं- शास्त्रकवाद यज्ञ हविस्सन्नु, यजेनैव - यज्ञसाधनगळिंदले, उप जह्वति - होम माडुत्तारॆ; आत ई स्थळदल्लि, यज्ञ शब्दवु हवि *गादि यज्ञ साधनवॆंबर्थदल्लि, वर्तते - इरुत्तदॆ ऎ॰दरॆ उपयोगिस ल्पट्टिरुत्तदॆ ; मॊदलिन यज्ञशब्बवु हविंबर्थदल्ल, ऎरडनॆय यज शब्दवु सुगादि ऎंबर्थदल्लि प्रयोगिसल्पट्टिरुत्तदॆंब तात्पर्यवु. इदरिंद मॊदलिन यज्ञशब्दवु जीवात्मरन्नू, ऎरडनॆय यज्ञ शब्दवु परमात्मनन्नु बोधिसुत्तवॆ ऎंबभिप्रायगळु सरिहोगुवदिल्लवु ब्रह्मार्पणं ब्रह्महविः ऎंदु हिंदिन श्लोकदल्लि हेळिद न्यायदिंद, यागहोमगळल्लि निष्ठांकुंति- निष्ठॆयुळ्ळवरागुत्तारॆ. अग्नियल्लि यज्ञवन्ने होममाडुत्तारॆंदु हेळलु साध्य विल्लदुदरिंद, यज्ञ ऎंदरॆ यज्ञदल्लि होममाडुव हविस्सॆंदे
 
 माडबेकागिरुत्तदॆ, यज्ञव ऎंदु करणविभक्ति इरुवदरिंद इल्लि यज्ञ शब्दक्कॆ सुगादिगळु हेळल्पट्टवॆंदु भाविसितक्कद्दु. आगलि हिंदिन श्लोकदल्लि “ब्रह्मागौ ब्रह्मणाहुत” ऎंदु हेळल्पट्टितु; ई श्लोकदल्लादरो ब्रह्माग्नावपरे यज्ञं यज्ञनैवोप जुह्य” ऎंदु इरुत्तदॆ; ऎरडू समानार्थकगळादरॆ पुनरुक्ति दोष उंटागुत्तदॆ ; आदुदरिंद यं यज्ञ नै वोप जुद्वति ऎंबुदक्कॆ बेरॆ विधवागि अर्थमाडुवदु युक्तवागि इल्लि ब्रह्म कार्यवाद यज्ञदल्लि शास्त्रदल्लि हेळिरुव याग होमगळल्लि निष्ठॆयन्नु माडु त्तारॆंब व्याख्यानवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+199. Sri Sankara interprets the first line of the verse se referring to those who follow the prav tis-dharma and the second line as referring to those who follow the nserts-märga In the latter case the sacrifice is metaphorical, and refers really to the realisation of the identity of the individual self, here referred to as yajid, with the Supreme Itman  
+200. The restraint of the senses, T C explains, is keeping them away from their objects The offering of the objects of the senses as oblations into the fires of the senses 18 to make them disregard their objects as of little importanos even when they are near This amounts practically to making the senses abstain completely from contact with forbidden objects and free from undue attachment to those not opposed to the practice of righteousness Compare Prof M Ranga- .charya "To make the sensations become extinct in the senses themselves, so as not to allow the mind to be touched and tempted by them into the longing love of pleasure and the hateful abhorrence of pain is the main aim of this discipline of self-control" (LG I, p 411).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Some others offer sacrifice into the fire of 'Brahman' i.e. oblations, the ladle needed to conduct a sacrifice, and hence 'constitutes sacrificing'.
+
+All these are 'of the nature of Brahman' (25).
 </details>
 </details>
 </details>

@@ -35,6 +35,20 @@ Though the entity called the self is present everywhere in the bodies of divinit
 
 भाषार्थवु :- देव मनुष्यरे मॊदलाद, भूतेषु - प्राणिगळल्लि सत्र - ऎल्ला कडॆयल्ल, स्थितं - इरुव आत्मवस्तुवु, वेदि, काकार तया-ज्ञानमूलक तिळियुव ऒंदे रूपवाद स्वभावदिंद, अविभक्तम्-बेरॆ बेरॆयल्लदॆ ऒ॰दे विधवाद स्वरूप स्वभाववुळ्ळदु; आत्मागळॆल्ला भिन्न भिन्न वादरू ज्ञानै काकारतया, तन्मूलकवागि ज्ञातागळागि ऎल्ला समवॆंदू हिंदॆये “विद्या विनयसंपन्नॆ' ऎंब (४, ३ १८) श्लोकदल्लि “पंडितास्समदर्शिनः” ऎंबल्ल, इन्नू इतर कडॆगळल्लि हेळल्पट्ट अर्थवे इल्लियू बोधिसल्पट्टितु ; अविदुषां - ई शास्त्रज्ञानविल्लद अरिगादरो, देवादा कारदिंद, अयं, देवो मनुष्यः इति - ईतनु देवनु मनुष्यनु ऎंबदागि, विभक्त मिव च स्थितम् - स्वरूप व्यत्यासदिंद बेरॆ बेरॆयो ऎन्नुव हागॆ, इरुवंताद्दु ; इल्लि इव ऎंब पदवु भाज्ञानदिंदुंटागुव अभिप्रायवन्नु सूचिसुत्तदॆ. स्वरूप व्यत्यासवुंटु ऎंब भ्रमॆयिंद तानु देवनु, मनुष्यनु हीगॆल्ला तिळियु वनॆंब भाववु; आदुदरिंद परिशुद्धात्मरुगळ स्वरूपवॆल्ला ज्ञानस्वरूपवागि नगुणवुळ्ळद्दागिरुवदरिंद ऎल्ला ऒंदे विधवॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+16 Moreover, undivided and yet remaining as though it were divided among beings, this (self) 18 to be known as the supporter of elements, that which consumes (them) and that which causes (the) production (of young ones)
+
+The substance known as the self is found everywhere in the bodies of gods, men and others: it is undivided, because, in being the knower. it has the same form (everywhere) 70 Yet, so far as the ignorant are concerned, it remains as though it were divided by such forms as thos of the gods thus This 18 a god, (this 18) a man
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** near to all.
+
+'Avibhaktam' - undivided because, though present in devas, men, animals, Its form is one of 'Knower', and divided it appears as devas, men etc to those who are ignorant.
+</details>
 </details>
 
 > "देवो ऽहम्, मनुष्यो ऽहम्"  
@@ -75,6 +89,16 @@ ne. 02.0.
 
 हागादरॆ  हेळुवदर अभिप्रायवेनॆंबुदन्नु मुंदिन वाक्यदिंद तिळिसुत्तारॆ- इद नीं - ईगलादरॊ, प्रकारारै - बेरॆ विधवागियू, जातुं शक मिति - आता देहक्किंत बेरॆयादुदॆंदु तिळियलु साध नॆंदु, भूतभर्तृचेति - भूतभर्तृच ऎ॰ब प्रयोगदिंद, आह - हेळु त्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It has indeed been stated at the beginning (of this chapter) in the verse, "him who knows this" (XIII. 1), that, though the self is thought of by means of a grammatical equation with the body in such expressions as "I am a god, I am a man ", yet, because of its being the knower, it can be known as an entity distinct from the body Now He (Sri Krona) says that it can be known (as distinct from the body) in other ways also-as the supporter of the elements and so on
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+As stated in text 13.1, 'It being a Knower, it can be known as different from the body'.
+</details>
 </details>
 
 भूतानां पृथिव्य्-आदीनां देह-रूपेण संहतानां  
@@ -106,6 +130,11 @@ Because It supports the earth and other elements combined in the shape of the bo
 
 मुंदॆ भूतभर्तृ ऎंब पदक्कॆ व्याख्यानमाडुत्तारॆ-देहरूपेण संहतानां - देह रूपदल्लि ऒट्टिगॆ सेरिरुव, भूतानां ऎंदरॆ पृथवा दीनां - पृथिविये मॊदलाद पंच भूतगळन्नु, यदर्तृ - यावुदु भरण माडुत्तदो, तत्, अदु, भर्त वैभो भूतेभ्यः अर्थानरंज्ञॆयम्- ई देहदल्लिन पंचभूतगळिगिंतलू बेरॆयाद आत्मवस्तुवॆंदु तिळियतक्कद्दु, अदुद रिंद अदे जेयवु. इदर तात्परवेनॆंदरॆ, आ श्रेयवाद आत्मतत्ववु देहक्किंत अर्थास्तर मितितुं शक्यमित्यर्थ8- बेरॆयादुदॆंदु तिळियलु योग्यवादु दॆंबर्थवु. हिंदॆ हेळिदुदु क्षेत्रज्ञनिगॆ अहंत, अनहंत्व क्षेत्रक्कॆ, ज्ञातृत्व क्षेत्र ज्ञनिगॆ क्षेत्रक्कॆ अज्ञत्ववे मॊदलाद, भेदगळु हिंदॆ हेळल्पट्टवु; ईग हेळल्पडु वुदेनु?ऎंदरॆ,भरत्व भरव्यत्व, आधाराधेयत्व भोक्तित्व भोग्य, अवि कारत्व विकारत्व हीगॆ व्यत्यासगळु आत्माविगू देहक्कू इरुव वैलक्षण्यगळु हेळल्पडुत्तवॆ ऎंबभाववु. भूतशब्दवु साधारणवागि देहयुक्तवाद आत्मावन्ने बोधिसिदरू भूतभर्तृ ऎंबल्लि भूत शब्दवु पंचभूतगळन्नु मात्रवे बोधि सुत्तदॆंदु तिळियतक्कद्दु, ई भरणमाडुव शक्तियुळ्ळ आत्मा ई पंचभूतगळ संहतियिंदुंटाद देहदल्लि इल्लदिद्दरॆ, आ देहद व्यापारगळु यावुवू नडॆयुव दिल्लवु ; अदन्नु ई आत्माधरिसिरुवदरिंद अदर ऎल्ला व्यापारवू नडॆयुत्तवॆ; इदु हेगॆ गॊत्तु ऎंदरॆ, ई आत्मा देहवन्नु बिट्ट होगि देहवु प्रेतवादाग,याव व्यापारगळू नडॆयदे इरुवरे. इदक्कॆ निदर्शनवु. हिंदॆ वेदितृत्व, भूत भर्तृत्वगळिरुवदरिंद आत्मा जडप्रकृतिगिंत भिन्न वॆंदु हेळिदरु ; मुंदॆ भोक्ता वादुदरिंद भोग्यवाद जडप्रकृतिगि॰त भिन्नवॆंदु हेळुत्तारॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord says, in elaboration, 'It can be known as a separate entity - as 'supporter of elements' as, in the shape of the body, it supports earth and other elements.
+</details>
 </details>
 
 तथा **ग्रसिष्णु** अन्नादीनां भौतिकानां ग्रसिष्णु;  
@@ -124,6 +153,11 @@ Likewise, It is that which 'devours', namely, the consumer of physical food etc.
 कथा - हागॆये ई आत्मतत्ववु प्रतिष्टु ऎंदरॆ अन्नाहीनां भौतिकानां ग्रसिष्टु - जडवाद पंचभूतगळ रूपवाद अन्नवे मॊदलादवुगळन्नु स्वीकरिसुवंताद्दु ; इद रिंदलू आत्म देहगळु बेरॆ बेरॆ ऎंदु ग्रहिसबहुदु ऎंदु हेळुत्तारॆ-ग्रस्य मानेभो भूतेभो- स्वीकरिसल्पडलु योग्यगळाद जडवाद भोग्यवाद ई अन्नादिगळिगि॰तलू, प्रसितृन स्वीकरिसुव स्वभावविरुवदरिंद, आत्म तत्ववु अन्नरूपवाद देहक्कि॰तलू बेरॆ ऎ॰दु ज्ञा तुंशम् - तिळियलु साध्यवु, आत्मा देहगळ विवेक ज्ञानवु ई विधवादुदु ऎंब भाववु. हीगॆ भोग्यवस्तु
 
 गळाद अन्नादिगळे देहरूपवॆंदु हेळ ट्टितु. देहवु अन्नरूपदल्ले इल्लदॆ अदु नाना विधवाद परिणामगळन्नु हॊंदि देहदल्लि रक्त, मांस, मेधस्सु, रेतस्सु रूपवन्नु हॊंदि हीगॆ प्रभवक्कॆ हेतुवागुत्तदॆंदु हेळुत्तारॆ. ई आत्मादेहदल्लिरुवतनक इंतह अत्यद्भुत परिणामवन्नुंटुमाडुव शक्तियु आत्माविगॆ इदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+That which is the supporter of the earth and other elements com- bined in the form of the body, that (self) 18 to be known as an entity distinct from the elements to be supported by it. The meaning is that it can be (thus) known as a distinct entity Similarly, it is that which consumes, that is, the consumer of such products of the physical elements as food it can be known as an entity distinct from the elements consumed by it, because of its being the consumer
 </details>
 </details>
 
@@ -150,6 +184,11 @@ It causes 'generation' - It is the cause of transformation of consumed food etc.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ परिणामवन्नुंटुमाडुव आत्म तत्ववु, परिणतॆयन्नु हॊंदुव जडवस्तुविगिंत बेरॆ ऎंदु उपदेशिसुत्तारॆ- प्रभविष्णु च ऎंदरॆ प्रभव हेतुश्च-परिणाम रूप उत्पत्तिगॆ कारणभूतवादुदु ई आत्मतत्ववु ऎंब भाववु. ई अभिप्रायवन्ने व्यक्तपडिसुत्तारॆ, ग्रस्तानां अन्नादीनां - स्वीकरिसल्पट्ट अन्नवे मॊदलाद भूतसंघातगळिगॆ आकारारेण-स्वरूप भेद वन्नुंटुमाडि बेरॆ वस्तु रूपदल्लि, परिणताना॰ - परिणाम हॊंदिदवुगळिगॆ, प्रभव हेतुः - अंतह परिणामरूप उत्पत्तिगॆ ई आत्मनु कारणवु, आदुदरिंद तेभ्यः - हीगॆ देहदल्लि परिणाम हॊंदिदवुगळिगिंत, अर्थांतरं - बेरॆयाद वनु, इति - ऎंदु, ज्ञातुं शक्य मित्यर्थ तिळियलु साध्यवादुदु ऎंबर्थवु. परिणामक्कॆ कारणवाद आत्मा, परिणामवन्नु हॊंदिद जडपदार्थक्किंत, विलक्षण वॆंदु तिळियबहुदु ऎंबुदु तात्पर्यवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It is also that which produces, that is, the cause of production It is the cause of the production (into semen and embryo) of the food and other things consumed and changed into other forms (like blood and such things) The meaning is that it can be known as an entity distinct from these
 </details>
 </details>
 
@@ -183,6 +222,22 @@ As eating, generating etc., are not seen in a corpse, it is settled that the bod
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इदन्नु हेगॆ निस्संशयवागि निर्धरि सत्ति ऎंदरॆ हेळुत्तारॆ. मृत शरीरे प्रेतदल्लि, ग्रसन प्रभवादिगळ, अदर्श नात्-काणदे इरुवदरिंद भूतसंघातरूपं-पंचभूतगळ संमेळनदिंदुं वाद, क्षेत्र- जडवाद देहवु, जडपदार्थद ग्रसन, प्रभव,भरणगळिगॆ हेतुरिति नियते - कारणवॆंदु निश्चयिसल्पट्टिरुत्तदॆ. ई संदर्भदल्लि ऒंदु पूर्व पक्षवन्नु तरबहुदु एनॆंदरॆ. ई आत्मनु अणुरूपनागि याव कार्यगळिगू असमर्थनागिरुवाग, भूत भर्तृत्ववू, अन्नादि ग्रसनवू, अवुगळ परिणामगळू हेगॆ ई आत्मनिंद उंटागुत्तदॆ? ऎंब शाविगॆ, समाधानार्थवागि देहद संबंध विरुवाग देहक्कॆ ई प्रवृत्तिगळुंटागुव हागॆ माडुव शक्तियुंटॆंदू, हागॆ आत्म संबंध विल्लदिद्दरॆ जडप्रकृतिगॆ ई व्यापारगळु यावुदू इरुवदिल्लवॆंदू, प्रेतनिदर्शनवन्नु कॊट्टिरुत्तारॆ; आदुदरिंद आदुदरिंद मृत शरीरे ऎंदारंभिसिद वाक्यवु, इदक्किंत व्यक्तवाद निदर्शन बेकिल्लवॆंब तात्परवु. मुंदॆ “अधिष्ठानं तथाक रा” (गी, १८) ऎंबल्लिय ई अभिप्रायवु व्यक्तवु. ई संदर्भदल्लि आत्मन भूतभरण, अन्ना दिग्रसन, परिणाम हेतु इवुगळॆल्ला रज्जु विनल्लि सरभानियहागॆ कल्पितवॆंदरॆ गीतॆयु भ्रमवन्ने उपदेशिसितु ऎंदु हेळिदंता यितु. ई मेलिन वाक्यदिंद उत्तरार्धद तात्परवन्नु व्यक्तपडिसिदरॆंदु तिळियु वदु. हीगॆ ११नॆय श्लोकदल्लि क्षेत्र क्षेत्रज्ञर वैलक्षण्यवन्नु तिळियुव ज्ञानवे ज्ञानवु, अंत हज्ञानविल्लदुदु अज्ञानवु ऎंदु तिळिसि, १२नॆय श्लोकारभ्य इदु वरॆगू क्षेत्रक्षेत्रज्ञर वैलक्षण्य पिंथाद्दॆंदु उपदेशिसुत्ता बंदिरुत्तारॆंदु तिळि
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+As eating, producing and such activities are not seen in a dead body, it is a settled conclusion that the body which is a combination of elements cannot be the cause of consuming (food), producing (young ones) and supporting (the elements) 671
+
+**Notes:**  
+670 The one Brahman, like the ether of space, is undivided in various bodies (Sri Sankara)  
+671 Sri Sankara takes this verse to refer to the creation -which is a falan appearance like the illusion of a snake in a rope muntenance and dissolution of the universe
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Since it 'devours' food and transforms into blood etc. 'it is an entity different from elements' - eating, generation of blood etc are not seen in the corpse, the body comprising many elements cannot be the 'cause of eating food, generating of species and supporting them'.
+
+(16)
 </details>
 </details>
 </details>

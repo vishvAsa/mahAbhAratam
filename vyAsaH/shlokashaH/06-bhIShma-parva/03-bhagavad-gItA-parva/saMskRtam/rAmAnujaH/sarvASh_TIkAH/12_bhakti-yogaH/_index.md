@@ -49,6 +49,18 @@ The Supreme Lordship was revealed as it is by Bhagavan who is of True Will and a
 
 कॊनॆय श्लोकदल्लि हेळल्पट्टितु ; अदन्नु मुंदॆ उदाहरिसुत्तारॆ. भक्तियोग निष्कनागि युक्ततमनादरू विनिष्टन्न समाधियादरेने अदे जन्मदल्ले विळं बविल्लद मुक्तियॆंदु हेळल्पडुत्तदॆ. उपासनॆगळल्लॆल्ला याव उपासनवु सर्व श्रेष्ठवॆंदरॆ ज्ञानियाद भक्तियोगनिष्ठन उपासनॆये, आतनु विनिष्पन्न समाधि 'यागि परमात्म साक्षात्कारवु आतनिगॆ उंटादरॆ विळंबविल्लदॆ मुक्तियू लभिसु इदॆ ऎंदु तिळियतक्कद्दु. ई भगवदुपासनॆय श्रेष्टवे ई १२नॆय अध्या यद कॊनॆय श्लोकदल्लि निगमनरूपदल्लि हेळल्पट्टिरुत्तदॆ. “योगिनाम” ऎंब श्लोकार्थक्कॆ गीता ६नॆय अध्याय कॊनॆय श्लोकवन्नु परांबरिसि. हिंदॆये श्रेष्ठवु हेळल्पट्टिद्दरॆ वुनः इल्लि हेळिरुवदु पुनरुक्तियॆंदु भाविस तक्कद्दल्लवु. ईग प्रकरणवेनॆंदरॆ, ७नॆय अध्यायदल्लि (१६नॆय श्लोक) भक्ति योगिगळु नाल्कु जनवॆंदु हेळि, ८नॆय अध्यायदल्लि आर्तनू अर्थार्थियू अल्पास्थिरफलकांक्षिगळादुदरिंद अवरिगॆ मोक्षविल्लवॆंदू (८-६नॆय श्लोक) जिज्ञासु मत्तु ज्ञानिगळिगॆ मात्र अपुनरावृत्ति मूलक मोक्षवॆंदू, ८-१४. १९.२१नॆय श्लोकगळल्लि हेळल्पट्टवु. हीगॆ इवरिब्बरिगू मोक्षवॆंदु हेळिदु दन्नु अर्जुननु मनस्सिनल्लिट्टिद्दनु. आदरॆ ९नॆ अध्यायांत्यदल्लि मत्तु ११नॆय अध्यायांत्यदल्लि ज्ञानियागि तन्नन्नु “भक्तानन्यया उपासिसतक्कद्दॆंदु यावाग उपदेशिसिदरो, आग अर्जुननु ऐकांत्य भक्तियिंद उपासिसलु मनस्सु चंचलवे ऎंदु भाविसि, ज्ञानियागि निन्नन्नु उपासिसि मोक्ष हॊंदु वदु सुलभवे अथवा जिज्ञासुवागि निन्न शरीरवाद आत्मावन्नु उपासनॆयन्नु माडि मोक्षवन्नु हॊंदुवदु सुलभवे ऎंदु केळुवदु प्रकरणवादुदरिंद पुनरुक्तियल्लवु. आदरॆ ८नॆय अध्यायद १४नॆय श्लोकदल्ले ज्ञानियागि तन्नन्नु उपासिसुवदु सुलभवॆंदु हेळिद्दरू, अदन्ने विशदवागि तिळियुवद क्कागि अर्जुननु प्रश्निसुत्तानॆंदु भाविसतक्कद्दु. इवॆरडु उपासनॆगळल्लि यावु दर मूलक शीघ्र फलप्राप्तियॆंदु प्राज्ञनु भाविसुवनु ? ऎंदु अर्जुननु प्रश्निसुवदरिंदले, इवॆरडु उपासनॆगळु हिंदॆ हेळल्पट्टिरबेकॆंबुदु सिद्दवु. लक्ष्मिय उपासनॆ ऎंदागलि, निर्गुणब्रहोपासनॆयॆंदागलि, अर्थमाडिदरॆ हि॰दॆ हेळदिरुवदरिंद, अप्रस्तुत प्रशंसॆयागुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+To Arjuna, who wished to see duectly the unobstructed sovereign glory of the Lord, Narayana, who is the Supreme Brahman and who constitutes the final goal to those who practise the discipline of devo- tion, His own sovereign glory, as it is 11 reality, was shown by the Lord, who wills the truth, and who is an ocean of qualities like com- passion, generosity, affability and others each of them being un- bounded in excellence It has also been taught that real knowledge, Vision, and attainment of the Lord can be obtained only by one-pointed and uninterrupted devotion
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The unlimited glory of the Sriman Narayana, the Supreme Brahman and the ultimate goal of all Bhakti Yogins was revealed to Arjuna by the Lord, the Ocean of auspicious attributes like Kaarunya, Audaarya, Sausheelya etc; He showed it to Arjuna as it is. Further it was shown that knowledge about Him, vision and His attainment could be achieved by single minded and complete devotion
+
+to Him.
+</details>
 </details>
 
 अनन्तरम्, आत्म-प्राप्ति-साधन-भूताद् आत्मोपासनाद्  
@@ -77,6 +89,18 @@ The Supreme Lordship was revealed as it is by Bhagavan who is of True Will and a
 
 भगवदुपासनोपायः च, तदशक्तस्य अक्षरनिष्ठता तदपेक्षिताः च उच्यन्ते – And the means to meditate on Bhagavan and for one who is incapable of that, steadfastness on the Individual Self as the means and its requisites are all going to be told.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+After thus are explained how the worship of the Lord in the form of devotion on account of the speed with which its own objective 18 accomplished and from the extreme facility with which it can be followed is superior to meditation on the self which constitutes the means for the attamment of the self the means of worshopping the Lord the practice of meditation on the self for one who is not capable of thus (worship of the Lord) and the requirements therefore (se. for meditation on the self) 87
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Chapter 12 will highlight comparative benefits of meditation (upaasana) on the Lord and meditation on the self the former is spoken of as superior, being
+
+easy and fast to achieve the end-result.
 </details>
 </details>
 
@@ -112,6 +136,18 @@ The aspect of superiority of Bhakti is told in this chapter. The reason why Bhag
 
 The superiority of Bhakti and for those incapable of that, contemplation on Individual Self and the प्रकाराs for karmayoga and others told as अद्वेष्टा सर्वभूतानाम् etc and supreme loving devotion needed for Bhakti are told in this chapter.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The superiority of the worship of the Lord on account of the superiority of the object of worship who constitutes the goal of realisa- tion, has indeed been taught in He who with lus inner self directed to Me, hus ardour and worships Me- he is deemed by Me the most accomplished as compared with the youns and also with all others! (VI 47)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Meditation on the self, known as Akshara path, is meant to be for one who is not capable of undertaking meditation on the Lord, and the requirements thereof. The latter holds superiority arising out of 'the object of meditation'. The Lord has already spoken of such superiority in the text 6. 4: "Of all Yogins, the one who devoutly worships with his mind focussed on Me is
+
+considered by Me to be the best Yogi".
 </details>
 </details>
 </details>

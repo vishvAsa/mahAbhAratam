@@ -99,6 +99,15 @@ For all actions, performed through body, words or mind, whether they be authoriz
 
 शारीरेवाचिके मानसेच पणतैते हेतवः; अधिष्टानं-शरीरवन्, अधिष्ट्रीयते जीवात्मनेति महा भूत संघातरूपं शरीर मधि स्नानव‌; तथाका-जीवात्मा; अस्यजीवात्मनो ज्ञातृत्वं कर्तृ त्वंच (१) * ज्योत एव ” (२) “ का शास्त्रार्थवत्ता ” इति यागलि, सत्वर् करणि-हीगॆ समस्तकरगळल्ल, अवु शारीरे-शरीरमूलकवे यागलि, वाचिक-वाक्किन मूलकवेयागलि, मानसेच मनस्सिन मूलकवे यागलि, हीगॆ नडॆयुव समस्त करगळल्लि, पतेहेतवः-ई ऐदू कारण गळु, अवु यावुवॆंदरॆ -(१) अधिष्ठानं-आत्माविगॆ इरलु स ळवागिरुव शरीरवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+14 The seat of action as also the agent and organs of many kinds, the manifold and distinctively functioning intal airs (ht distinctive activities) and also Providence forming the fifth of these
+
+15 Whatever, work a man starts to do with body, speech, and mind, whether it is right or wrong, these five are its causes
+
+These five are the causes in respect of every work done by the body, speech or mind, whether it is right, that is, in accordance with the bästras, or wrong, that is, forbidden 45 The seat of action
+</details>
 </details>
 
 **अधिष्ठानं** शरीरम्;  
@@ -149,6 +158,11 @@ because Jivatman is also mentioned separately like indriyas etc. sharira is expl
 अधिष्टानशब्ददिंद शरीरवु हेगॆ हेळल्पट्टितु? ऎंदरॆ व्युत्पत्ति मूलक अधिष्ट्रीयते जीवात्मनेति-जीवात्मनिंद अधीनदल्लिडल्पडुत्तदॆयादुद रिंद, महाभूत संघातरूपं शरीर मधिष्टानं-पंचमहाभूतगळ संघातरूपवाद शरीरवु जीवात्मनिगॆ अधिष्ठानवॆंदु हेळिसिकॊळ्ळुत्तदॆ ; अधि स्नान शब्दवु आत्मन क्षेत्र, शरीरवॆंदु हेळलु प्रमाणगळुंटो ऎंदरॆ भारतदल्लि हागॆ प्रयोगवुंटु:- हेगॆंदरॆ ( अधिष्ठानंक्षेत्र माडु रेत तंचविंशकं ' मुंदक्कॆ ' तच्च क्षेत्र महनात्मा पंचविंशोधिति • प्रति ” ऎंदु वसिष्ठरु कराळराजनिगॆ हेळुव संदर्भवु. २४ जडतत्वगळिंद कूडिद ई शरीरवु (भारत, शास्त्रि. ३१२, १४) २५नॆय तत्त्ववाद जीवात्म निगॆ इरलु आश्रयवाद क्षेत्रवॆंदु हेळल्पट्टिरुत्तदॆ. हागॆये श्रुतियल्ल * मघवन्मरंवा इदं शरीरमातंमृत्युना तदेतदमृतस्या शरीर स्यात्मनो धिष्टानवर् ” (छां. ८. १२. १) अधिष्ठानवु आत्मन शरीरवॆंदु हेळल्पट्टिरुत्तदॆ इदरर्थवेनॆंदरॆ, इदं शरीरंवा मंई शरीरवे मरणधर उळ्ळदुदु ; केवल मरणधरवुळ्ळदु मात्रवे अल्लवु ; मत्तेनॆंदरॆ, मृत्युना आतं-मृत्युविंद व्यापिसल्पट्टिदुदू हौदु, ऎंदरॆ सतत विनाश वन्नु हॊंदुव स्वभाववुळ्ळदु ; तदेतत्-इंतह हेयवाद शरीरवु, अम्म तस्य-नाशरहितनागि नित्यनागि परिशुद्धनागि, अशरीरस्य-अणुवागि शरीरविल्लद, आत्मनो धिष्ठानव-आत्मनिगॆ करदिंद प्राप्तवागि कभोगक्कागि आतनिगॆ ऒळपट्ट आश्रयवु. मुंदॆ हीगॆ शरीरदिंद इरुव आत्मनिगेने प्रियाप्रियगळ हॊडत उंटॆंदु, हागॆ कर कृत शरीरविल्लदे इरुव मुक्तदॆशॆयल्लि अंतह प्रियाप्रियगळ बाधॆ इल्लवॆंदु हेळल्पडुत्तदॆ. अधिष्टियते जीवात्मना ऎंदु एकॆ भाष्यवॆंदरॆ परमात्मनू इद्दरू परमात्मनन्नु व्यवच्छेदिसि जीवा त्मन व्यापारगळिगॆ कारणगळन्नु हेळुवदु विवक्षितवादुदरिंदलू, मत्तु परमा तनु ई यावकारणगळू बेकागिल्लदॆ सङ्कल्पमात्रदिंदले सृष्णादि व्यापार गळन्नु नडॆसुवनादुदरिंदलू हागॆ प्रयोगवु, (२) तथा-हागॆये, करा ऎंदरॆ जीवात्मनु ; जीवात्मन मूलकवागि ई कॆलसगळॆल्ला नडॆयुवदरिंद आतनु करा ऎंदु हेळल्पट्टनु. आदुदरिंद जगद्वापारादिगळु लक्ष्मीनारा यणर सानुसार मात्रवे नडॆयुवदरिंद अंतह जगद्दापारगळु इद
 
 (१) शारी, २, ३, १९. (२) शारी, २. ३, ३३
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(adhisthanam) is the body. The body, which is made of a combination of the 'great elements', is called the seat, because it is presided over by the individual self
 </details>
 </details>
 
@@ -206,6 +220,20 @@ Paramatman here. Just as HE is the Atman to all, HE does not have another as Atm
 
 पारम् ; विविधाच पृथा चेष्टारन पणाता वायु उपपादिसि, अनर करत्ववु स्थापिसल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+And the agent is the individual self That this individual self Is the knower and the agent is taught in the Vedanta-Sutras, in the following aphorisms "It (.e, the individual self) is the knower itself, because of them (se, because of there being scriptural statements to that effect)" (II 3 19) and "The agent of actions is (the individual self), because the scriptural injunctions have to be purposive" (11 333)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (18.14):** (They are) the seat of action and the agent, the various kinds of organs, the different and distinctive functions of vital air and also the fifth viz., Daiva or divinity.
+
+The Lord puts forward the five causes - The five causes for all actions whether enjoined by shaastras or not, through body / mind / or speech are: 1) Body governed by the individual self, comprising 'great elements' is known as the seat, 2) The agent is the individual, which is established in Vedanta
+
+Sutras 'For this reason (the individual self) is the knower (2.3.18); 'The agent because of scripture having a purport (2.3.33),
+</details>
 </details>
 
 **करणं च पृथग्-विधं** --  
@@ -255,6 +283,11 @@ Paramatman here. Just as HE is the Atman to all, HE does not have another as Atm
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मुंदॆ मूरनॆय कार णवु हेळल्पडुत्तदॆ. (३) करणंच पृथग्विधं ऎंदरॆ वाक्साणिपादादिपंचकं समनस्कं कंद्रियं-वाक्कु कैकालु मॊदलाद ऐदागि मनस्सिनिंद सेरि रुव कंद्रिय समूहवु, अदु पृथगैदु ऎंदु हेळल्पट्टितु, ऎंदरॆ कर निष्पत् पृथग्वा पारं-करवु उंटागुवदक्कॆ नानाविध व्यापारवुळ्ळवु ऎंदु हेळल्पट्टितु ; इल्लि व्याख्यानदल्लि करणंच ऎंबुदक्कॆ वाक्साणिपादादि पंचकं समनस्कं कंद्रियं ऎंदु कंद्रियवन्नु मात्र सूचिसिरु वदु न्यायवे ? ज्ञानेंद्रियगळाद चक्षुरादिगळु करेंद्रिय व्यापार गळिगू बेडवो ऎंदु आक्षेपिसिदरॆ, यद्यपि देहप्रवृत्तिगळिगॆ कण्णींद्रियगळे बेकागिद्दरू, समनस्कं ऎंब प्रयोगदिंद ज्ञानेंद्रियगळ सहायवुळ्ळ मनस्सिल्लदॆ याव व्यापारवू नडॆयदे इरुवदरिंद भाष्यवु उपपन्नवे विना आक्षेपणॆगॆ कारणविल्लवु. मनस्सु ज्ञानकरणवु, एकॆंदरॆ विषयगळ ज्ञान वन्नु ज्ञानेंद्रियगळ मूलक धरभूतज्ञानद्वारा आतानिगॆ उंटुमाडु इदॆयादुदरिंद ऎंब भाववु. हीगॆ मनस्सिन मूलक ज्ञान उंटागि, आतनु सङ्कल्पिसि व्यापारगळन्नु ऒडनॆ नडॆसुवनादुदरिंद समनस्सु ऎंब व्याख्या नवु, ज्ञानेंद्रियगळिंद उंटाद मनोवृत्तिये सकल कंद्रियगळ प्रव तिगू कारणवु. ई संदर्भदल्लि “ मनसा हैवपश्यति, मनसातृणोति (बृ, ३, ५. ३) ऎंब श्रुतिवाक्यवू मत्तु “ मनोहि हेतुस्सद्वेषां इंद्रियाणां प्रवरने ” (रा. सुं. ११. ४१) ऎंब आंजनेयोक्तिय अनुसंधेयगळु. मनस्सु आत्मनिगॆ धम्मभूतद मूलक ज्ञान उंटुमाडुव दक्कूद्वारवू, मत्तू आत्मन सत्पादिगळिगॆ अनुगुणवागि कठेंद्रियगळ प्रव तिगू सह मनस्से द्वारवू ; आदुदरिंदले समनस्कं ऎंब प्रयोगवु ; इदरिंद ज्ञानेंद्रियगळू विवक्षितव, करणगळु पृथग्विदं ऎंदु हेळिरु वदर अभिप्रायवेनॆंदरॆ, करणगळाद कंद्रियगळु ऐदे आगिरुवदरिंद, पृथग्विधं ऎंबुदरिंद अवुगळ व्यापारगळु संदर्भानुसारवागि नानाविधगळु ऎंबुदन्नु सूचिसुत्तदॆ ऎंब भावदिंद, कल्मनिष्पत् पृथापारवकर वन्नुंटुमाडुवदरल्लि बेरॆ बेरॆ व्यापारगळन्नुळ्ळवु ऎंदु व्याख्यान माडिरु तारॆ. ई संदर्भदल्लि सांख्यर उक्तियु एनॆंदरॆ बुद्धियाणि चक्षु शूत्र भ्रूण रसनगाख्यानि, वाक्साणिपाद पायपस्थानरेया न्याहुः । उभयात्मकमत्रमन स्पंकल्प कमियंच साधरात् ” इदरिंद मनस्सु ऎरडु विधवागि ज्ञानेंद्रियवागि ज्ञानक्कू हेळुवु, कं द्रियवागि करक्कू हेळुवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+(3) the five motor organs like speech, hands, feet etc besides mind, as they possess different functions for completing an action, 4) 'cheshta' indicating several functions of vital air-like Praana, Apaana etc.
 </details>
 </details>
 
@@ -332,6 +365,11 @@ Distinctive are the functions of this fivefold vital air which sustains the body
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 रभिधीयते तम्म वाचिना ; शरीरेयधारणस्य प्राणा पा नादि भेद भिन्नस्य वायोः पंचात्मनो, विविधाचचेष्टा विविधा वृत्तिः ; दैवंचैवात्मपंचम-अत्र करहेतुकलापे दैवं शरीरेयधारणस्य-शरीरेंद्रियगळिगॆ धारकगळाद, प्राणापानादि भेद भिन्न स्यवायो-प्राण, अपान, आदिशब्ददिंद व्यान, उदान, समानगळु हेळ ल्पट्टवु. हीगॆ ऐदु विधवाद भेददिंद भिन्नवाद वायुविन, पंचात्मनो विविधाचचेष्टा-ऐदु विधवागि बेरॆ बेरॆ रूपवाद चेष्टॆयू ; चेष्टा ऎंदरॆ सल्प प्रयतनादिगळ मूलक वाक्कु, शरीर इवुगळ प्रवृत्ति ऎंदु हेळुवदु न्यायवु. हागल्लदॆ चेष्टा शब्दक्कॆ पंचवायुगळ मूलक नडॆ युव व्यापारवॆंब भाष्यवु हेगॆ ; ऎंदरॆ शरीरादिगळ व्यापारगळॆल्ला शास गळल्लि प्राणायत्तवॆंदु हेळिरुवदन्नु अनुसरिसि हागॆ व्याख्यानवु ; जीवात्म सत्पादिगळु सरियागि नडॆयबेकादरॆ पंच प्राणवायुगळ सहायवु आव श्यकवादुदरिंद हागॆ व्याख्यानवॆंदु भाविसतक्कद्दु. अदू अल्लदॆ शरीरेंद्रिय गळिगू प्राणक्कू सह शरीर धारण विषयदल्लि प्राधान्यद विषयदल्लि विवाद उंटादाग प्राणक्कॆ प्राधान्यवन्नु श्रुतियु उपपादिसिरुवदन्नु मनस्सिन इट्ट शरीरेयधारकस्यवायो ऎंब व्याख्यानवु, वायो ऎंब एकवचनदिंद प्राणापानादिगळु भिन्नरूपवाद ऐदु बेरॆ बेरॆ रूपगळल्लवु ; ऎंबुदु सूचितवु. ई प्राणापानादि ऐदु वायुगळन्नु हेळिदुदु, “ नागर कर कृकरो देवदत् धनंजयः । वाग्दारे नाग आख्यातः कूर उलनेस्मृतः । कृकराष्ट्र कुतंज्ञॆय देवदत्ता द्विजृंभणम् । नजहाति मृतंवासि सत्वव्यापि धनंजयः” ऎंबल्लि हेळल्पट्ट पृथग्वा पारगळुळ्ळ ऐदु वाद्यंतरगळ व्यापारक्कू उपलक्षणवु. व्यापारगळादरो भिन्नवु ; इदु 1 पंचवृत्तिरनोवद्यु पदिशते ” (शारी २. ४. ११) ऎंब सूत्रदल्लि उपपादितवु. हेगॆ मनस्सु ऒंदेयागि प्रवृत्तिगळाद कामवॆं दरॆ विषयाभिलाषॆयू, सल्प व्यवसायवू, विचिकित्सा संदेहवू, श्रद्धा- करदल्लि आस्ति क्य बुद्दियू अश्रद्धा-अदक्कॆ व्यत्यस्तवाद बुद्दियू, धृतिः- प्रीति य, अधृतिः-अप्रीतिय लज्जॆयु, धीः-प्रमाणडिन्य ज्ञानवु, भीति- मुंदॆ बरुव दुःखद शब्दा, इवॆल्लवू हेगॆ मनस्से ऎंदरॆ, इवुगळिगॆल्ला हेगॆ मनस्से प्रधानसाधनवो, हागॆये प्राण, अपान, व्यान उदान, समान व्यापारगळिगॆ प्राणापानादि वायुवे साधनवॆंबुदु सूत्राभिप्रायवु. आदुदरिंद आत्मनिंद नडॆयुव व्यापारगळिगॆ वागादि कंद्रियगळू मनसॊंदिगॆ ज्ञानेंद्रियगळू, पंचवृत्ति प्राणवू आवश्यकवॆंदु बृह दारण्यक ३-५-३ने वाक्यवाद “ श्रीण्यात्मने कुरुतेति मनोवाचं प्राणं'' ऎंदारंभिसि, “मनसावपश्यति, मनसाकृणोति ऎंदु हेळि कामस्सज्ञ लो विचिकित्सा श्रद्धा श्रद्धा धृतिरधृति र्प्रि र्ध र्भि रि तत्वंमन एव,मनस्से प्रधानसाधनवु जीवात्मन करत्वदल्लि ऎंब भाववु. हागॆये, प्राणनादि व्यापारगळिगू प्राणापानादि पंचवृत्ति
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The organs of many kinds are the five organs of action like that of speech, bands, feet etc, along with the mind 866 They are of many kinds, that is, they have different functions in the carrying out of work And as regards the manifold and distinctive activities, it may be noted that the five fold vital air is meant by the expression, 'activity (chey fa), which directly denotes its functions Distinctive are the activitios, various are the functions of this vital air, which support the body and the senses, which is divided into different things like the prana, the apana and others and which is fivefold 867
 </details>
 </details>
 
@@ -450,6 +488,16 @@ Bhagavan tells that decision in accordance with the shrutis. The next two slokas
 
 आदरॆ जीवात्मनन्नु कावागि हेळिदुदेनु ? इल्लि परमात्मनन्नु प्रधान हेतुवॆंदु हेळिदुदेनु ? इब्बरु चेतनरु हेतुवु हेगॆ ? इत्यादि शा गळिगॆ समाधानवागि मुंदॆ हेळुत्तारॆ. परमात्मायत्तंच जीवात्मनः करम्-जीवात्मन कत्ववादरो परमात्मनिगॆ अधीनवादुदु. रिंद परमात्मनु प्रधानकारणवॆंदु हेळल्पट्टितु. हीगॆ हेळलु प्रमाण उंटो ऎंदरॆ, परात्तु तच्छुतेः इत्तु पपादितंआ जीवात्म कत्ववु परमपुरुष अधीनवादुदॆंदु “ अस्त्रः प्रविष्ट श्यास्ता जनानां साता” (88) * य आत्मान मारो यमयति ” इत्यादि श्रुतिगळल्लि हेळल्पट्टिरु इदॆ ऎंबुदु सूत्रार्थवु. इदरिंद जीवात्मनिगॆ स्वतंत्रवाद कत्रत्वविल्ल वॆंदू परमात्मनिगॆ अधीनवाद कत्रत्व उंटॆंदू हेळदंतायितु. पक्षदल्लि शास्त्रद विधि निषेद वाक्यगळु निरर्थकगळागलिल्लवो ? तानल्लदॆ बेरॆ याद समर्थनाद सत्येश्वरन आज्ञानुवरियागि कॆलस माडिदरॆ, अदक्कॆ फल वागि परमात्मनु अनुग्रहिसुवदू शिक्षिसुवदू सह न्यायवो ऎंब पूरै पक्षगळु उंटागुत्तवॆ. आदुदरिंद मुंदिन वाक्यगळिंद आ पूरै पक्षगळन्नु प पादिसि अदक्कॆ समाधानवन्नु हेळुत्तारॆ मॊदलु पूरै पक्षवन्नु उपपादि सुत्तारॆ-ननु-आगलि, इल्लि इदु पूरैपक्षारंभवन्नु सूचिसुव पदव, जीवात्म क. जीवात्मन करत्ववु, एवं-हीगॆ ऎंदरॆ परात्तु तळ्ळुतेः ऎंब शारीरक सूत्रदल्लि हेळिरुव हागॆ, परमात्माय- सरमात्मनिगॆ अधीन नागलागि ऎंदरॆ अधीनवादरॆ करणि-करदल्लि, 'अनियोज्य-स्वातंत्रविल्ल दुदरिंद नियमिसल्पडदवनागि, भवतीति आगुवनादुदरिंद, विधि निषेध शास्त्राणि-हीगॆ माडु, हीगॆ माडबेडवॆंदु श्रतियल्लि हेळिरुवुवु. अनर्थ कानिस्सु-निष्ट्रयोजनवुळ्ळवुगळागुवुवु; आग शास्त्रवैर्थवू, गुरूप देश वैयर्थ्यवू उंटागुवुवॆंब भाववु. जीवात्मन करगळन्नॆल्ला मात्मने तन्न सब्बानुसारवागि नडॆसिबिट्टरॆ, जीवात्मने करा हेगॆ ? आग शास्त्रगळल्लि हेळिरुव मामुपास्व, सत्यंवद, इत्यादि आज्ञॆगळॆल्ला निरर्थक ऎल्लवो ? हागॆ परमात्मनिगॆ अधीनवागिये दुष्कृतगळन्नु माडिदरॆ, परमा त्मनु अदक्कागि शिक्षिसुवदु याव न्यायवु ? अंतवनु कृपानिधियु हेगॆ ? इत्यादि शबिक्कागळु उंटागबहुदु, इदक्कॆ समाधानवन्नु सूत्रकाररे, अदर मुंदिन सूत्रदल्लि अंतह शस्त्रागळॆल्लवन्नू परिहरिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Providence forms the fifth of these The meaning is this Of these, which form the collection of causes for work, Providence is the fifth That is, the Supreme Self, who is the internal ruler, is the prin cipal cause in the carrying out of work
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+5) Amongst the full block of five causes, Divinity is the fifth - Supreme self, the Inner Ruler - the main cause.
+</details>
 </details>
 
 उक्तं हि --
@@ -491,6 +539,11 @@ And also, it is going to be told as, ‘Hey Arjuna, Ishvara is present in the he
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अदन्ने मुंदॆ श्री यतिवररु उपपादिसुत्तारॆ इदमपिचोद्यं-इंतह कुतक वन्नु, शबिावन्नु, सूत्रकारेणैव परिहृतव-सूत्रकारराद श्री व्यास
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It has been declared alrody "And I am well established in the hearts of all From Me (come) memory, knowledge, and their loss also", (XV 15) And He (Sri Krsna) will say later cu "The Lord dwells ( Arjuna, in the region of heart of all beings, causing all beings who are mounted on the machine (of the body) to revolve (e, to work) by means of the prakrts (or maya) (which is under His control ard In accordance with its gunas)" (XVIII. 61) That the agency of the individual self is dependent on the Supreme Self is also taught in the
 </details>
 </details>
 
@@ -539,6 +592,11 @@ The agency of the individual self is dependent on the Supreme Self as establishe
 (३) शारी, २.३, ४०, (४) तै. ३. ११. २०. (५) बृ. ५. ७.२२. (६) २. ३. ४१०
 
 महर्षियिंदले परिहरिसल्पट्टिरुत्तदॆ. आ सूत्रवन्नु उदाहरिसुत्तारॆ. आ कृत प्रयत्नापेक्षस्तु " ऎंबल्लिरुव तु ऎंब शब्दवु, मेलॆ हेळिद शबिट्कागळ व्यावृत्तिगागि प्रयोगिसल्पट्टिरुत्तदॆ. शा यावुदॆंदरॆ, हिंदिन सूत्र वाद “ परात्तु तट्टुतेः ” ऎंबुदरिंद जीवन करत्ववु परम पुरुषाधीन वादरॆ जीवात्मनिगॆ शास्त्रविधिनिषेधवाक्यगळिगॆ अधीनवॆल्लियदु ? आग गुरूप देश मत्तू शास्त्रवु निरर्थकगळल्लवो ? आग जीवन करि मूलकवागि निग हानुग्रहगळु न्यायवो ? इत्यादि शबिा निवारणॆगागि तु शब्दवु, कृत प्रयत्ना पेक्षस्तु-जीवात्मनु माडुव समस्त करदल्लि परमात्मनु प्रथमतः उदासीननागिद्दु आतन सल्प प्रयत्नगळन्नु अपेक्षिसुवनु ; अनंतर आ आकर गळिगॆ परमात्मनु अनुमनावागि अनुमतियन्नु कॊट्टु नडॆसुवनु. जीवात्मनिगॆ शारीरक सूत्रवाद “ कर्ता शास्त्रार्थवात् ” ऎंबुदु कत्व उंटॆंदु शास्त्रदल्लि हेळल्पट्टिदॆ ऎंदु श्रुति प्रमाणगळु उदाहरिस ल्पट्टितु. अनंतर “ सरात्तु तट्टुतेः ” ऎंब सूत्रवु जीवात्म करत्ववु परमपुरुषन सल्वाधीनवॆंदू शास्त्रवु बोधिसुत्तदॆंदू हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+following aphorism (of the Vedanta Sutras) "That (.e, the power of being the agent possessed by the individual self) is, however, from the Supreme Being because the scripture says so" (II 3 40).
 </details>
 </details>
 
@@ -594,6 +652,16 @@ vidhi and nishedha have purpose. Paramatman expects Jivatman to do prayatna for 
 इवॆ रडु शास्रोपदेशगळू परस्पर विरुद्धवादुवल्लवो ऎंदरॆ, एनॊंदू विरोध ऎल्लवु ऎंदु ई ई कृतप्रयत्नापेक्षस्तु ” ऎंब सूत्रवु सत्व सामंजस्यवन्नु तोर्पडिसुवदक्कागि उदाहरिसलट्टितु. प्रथमतः जीवात्मनन्नु स्वतंत्रनागि बिट्टु, शास्त्रगळ विधिनिषेधवाक्यगळिगनुगुणवागि नडॆयुत्तानॆये इल्लवे ऎंदु साक्षियागि इद्दु कॊंडु, आतन प्रयत्नवन्नु हीगॆ अपेक्षिसि, अनुमस्तावागि आतन कैयल्लि माडिसुवनु. इदु ऎतक्कॆ ? ऎंदरॆ विहित प्रशिसिद्दा वैयर्था दिभ्यःशास्त्रदल्लि हेळिरुव विधिनिषेधवाक्यगळे मॊदलादवुगळु निरर्थकगळागदे इरुवदक्कागि हागॆ परमात्मन सङ्कल्पवु. इल्लि आदिशब्ददिंद, परमपुरुषनिगॆ वैषम्य सैर्धृग्यादिगळु उंटागदे इरुवदक्कागि हागॆ परमात्मन सङ्क ल्पवु, इल्लि आदि पददिंद परमपुरुषनिगॆ वैषम्य नैर्तृग्यादिगळु उंटागदॆ इरुवदु मत्तु जीवात्मन दुष्कृत सकृतगळिगनुगुणवागि निग्रहानुग्रह गळिंद दोष उंटागदिरुवदू, हेळल्पट्टवु. हीगॆ ई मूरु सूत्रार्थ गळ ऒट्टु तात्सरवन्नु मुंदॆ “ एतदु भवति ” इदीग त्यारवॆंदा रंभिसि हेळुत्तारॆ. परमात्मनाद परमात्मनिंद कॊडल्पट्ट, तदा धारैश्च-आतनन्ने आधारवागियुळ्ळ करण कळेबरादिभिः-शरीरेयगळे मॊदलादवुगळिंद, आदि शब्ददिंद प्राण, मनस्सु हेळल्पट्टवु. तदाहित शक्तिभिः-आ परमपुरुषनिंद ई जीवात्मनल्लि इडल्पट्ट शक्तिगळिंद, स्वयं जीवात्मा-जीवात्मनाद तानू सह, तानू सह, तदाधारः-आतनन्ने आधारवागिवुळ्ळ वनागि ऎंदरॆ आतन शरीरवागि आतनिंदले आधेयनागि, आदुदरिंद आतनन्ने आधारवागि वुळ्ळवनागि, तदाहित शक्तिर्तृ-आतनिंदले इडल्पट्ट ऎंदरॆ दय
 
 पालिसल्पट्ट सत्तायुक्तनागि, कनिष्पत्तये-करारंभक्कागि, स्वच्छया- जीवात्मनाद तन्न सङ्कल्पदिंद, करणाद्यधिष्ठानाकारं,इंद्रियगळु शरीरगळ मूलक, प्रयत्नंचारभते-प्रयत्निसलु प्रारंभिसुत्तानॆ. ई जीवात्मन प्रथम सल्पदॆशॆयल्लि परमात्मनु स्वातंत्र्यवन्नु कॊट्टु तानु उदासीननागि, तानु जीवात्मनिगॆ दयपालिसिरुव करण कळेबरगळ मूलकवागियू, शास्त्र ज्ञान विवेकादिगळ मूलकवागियू स्वतः प्रयत्निसुव हागॆ माडुत्तानॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The question may be raised that, if the agency of the individual self is dependent on the Supreme Self, then the Sastras, relating to mandates and prohibitions become purposeless, as the individual self becomes incapable of being made subject to mandates in regard to any work This question is satisfactorily answered by the author of the Vedanta Sutras himself (in the aphorism), "But He requires the, efforts made (by the individual self) for the reason among others that the mandates and prohibitions (in the sastras) should not become pur poseless" (II 3 41) 58
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+of every being. In 15.15 the Lord avered: Seated in the hearts of men, from Me memory, knowledge and their removal; in 18.61 later 'The Lord lives in the heart g... spinning them round, by His power, like a wheel'. An objection will be raised here: If the agency is dependent on Supreme self, the individual self cannot be held morally responsible, when the scriptures become useless. This objection is 'disposed off' by the Soothrakaara of Vedanta Sutras: 'The Supreme Person expects efforts by the individual self; because of the validity of 'injunctions and prohibitions' (2.3.42).
 </details>
 </details>
 
@@ -804,6 +872,26 @@ H. पूरै करानुगुणवागि करण कळेबर�
 पश्यत्य कृतबुद्धित्वा स्नेस पश्यति दुम्मतिः यन्नुंटुमाडि, तनगॆ समानवाद निरतिशयवाद आनंदवन्नु दयपालिसि, तानू आनंदपडुवनादुदरिंद आतने प्रधानफलिय मत्तु भोक्ता हीगॆल्ला नडॆसुव परम पुरुषन स्वातंत्रक्कॆ भंगवॆल्लियदु ? ई अभिप्राय वन्नॆ मुंदॆ “ तमेव शरणंगच्छ” (गी. १८. ६१) ऎंबल्लि अनभिमत प्रारब्ध निवृत्तियन्नू, “ सत्वधर्रा परित्यज्य 2 (गी, १८, ६६) ऎंबल्लि मोक्ष प्राप्ति यन्नू व्यक्तपडिसिरुत्तारॆ.
 
 आदुदरिंद ई गीतोपनिषत्तु दशोपनिषत्तुगळ सारभूतांशवादुद रिंद, इदरल्लिन ज्ञानदीप्ति ऎदुरिगॆ याव अंधकार चोद्यवू निल्ललारदु इदरल्लिरुव शास्त्र सामंजस्यवन्नू ऐक कंठ्यवन्नू, विचारमाडि ग्रहिसलु शक्ति यिल्लद अल्पबुद्दिगळिगॆ नानाविध संशयगळ बाधॆयु इरबहुदु. इदे मुंदिन श्लोकदल्लि उपपादितवु. शास्त्रदल्लि विश्वासविल्लद अकृत बुद्धियुळ्ळवनादरो, यथावस्थित ज्ञानविल्लदॆ, ताने करा ऎंदु भाविसुवनॆंदु मुंदॆ हेळल्पडु इदॆ.-हीगॆ, जीवात्मनिगॆ प्रथम सल्पदल्लि स्वामिदत्त ज्ञान विवेक शक्तादि मूलक स्वातंत्र्यविरुवदरिंद आतनु का ऎंदू, इदरिंद विधिनिषेध वाक्य गळिगू शास्त्रक्कू गुरूपदेशादिगळिगू वैयर्थ्यविल्लवॆंदू, सत्येश्वरनु करण कळेबर प्रदातावागि, शास्त्रवन्नू तदुपदेशकरन्नू ऒदगिसिकॊट्टु, अवुगळन्नु ग्रहिसि विवेकिसुव शक्तियन्नू कॊट्टु प्रवृत्तियल्लि अनुमनानागि कारणनॆंदू हिंदॆ ऒंदु प्रवृत्तिगॆ हीगॆ ऐदु हेतुवॆंदु उपदेशिसल्पट्टितु. इंतह उप देश मूलकवाद यथावस्थित ज्ञानविल्लद अज्ञनादरो परमात्मनिंद महोप कारगळन्नु हॊंदिरुवदर मूलकवल्लवे तनगॆ करवॆंदू, मत्तु आ क त्ववू शास्त्रगळ विधिनिषेध वाक्यगळिगनुसारवागिरतक्कद्दॆंदू, भाविसदे, ताने स्वतंत्र कावॆंदु भाविसुवनॆंदु इल्लि हेळुत्तारॆ. आदुदरिंद मेलॆ विशद वागि हेळिद प्रकार तन्न कत्वक्कॆ इतर सहकारि विशेषगळॆल्ला बेकागिरुवद रिंद, करगळल्लि तनगॆ करत्वविल्लवु ऎंब अनुसंधानवे युक्तवादुदु ऎंब भावदिंद उपदेशिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+What is said amounts to this By means of the senses, the body and such other things given by the Supreme Self, having Him for their support and deriving their power from Hum, the individual self, who finds his support in Him and derives his power from Hum, undertakes. of his own free will, the effort, which is of the form of directing the senses and other things, for the purpose of performung work The individual self himself of his own free will is indeed the cause of work, because the Supreme Self, remaining within him, causes him (who has made the effort) to act by granting His permission As in the case of the activities which have for their object such things as the shifting of very heavy stones, trees and similar things that can be brought about (only) by many persons, the condition of being the cause may belong to many, as also that of being subject to positive and negative Commandments
+
+**Notes:**  
+866 T C explains that the self has to be the knower-and not mere know. ledge-if he is to be the agent. Since this context deals with action, only the organs of action are mentioned here as the self's instruments The mind is also inoluded, as its willing is needed for action to take place.  
+867 As activity cannot be the cause of activity, chest has to be under stood in a secondary sonse as the vital aura which impel movements of various kinds in the body. The different functions of the five vital airs are listed in Note 758 under AV. 14.  
+868 The other reasons art that there may be scope for the Lord to show His grace and scope also to indicate His disapproval  
+869 The reality of moral choice is affirmed on the basis of the initial effort of the individual self being entirely free, the Lord remaining neutral Later efforts are assented to by Him, so that they may be carried into effect In details regarding this, differences of opinion have arisen between the southern and northern schools among the followers of Sri Ramanuja. The latter does not accept the Lord's neutrality during the initial effort, He being the common cause of all actions and the selves the partionlar causes. See 8. P on 8. B (II 3. 41), Vitays Varada's Tattvasara (46), and Vedanta Deka's Adhikaranasărival. (236-243), an also the T C. bere
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The apparent meaning is: 'With the body/senses etc granted by Supreme self, having Him as support and drawing power the
+
+from Him, the individual self directs the senses of Its own free will, for performing actions with organs - It is responsible for the activities and the Supreme self abiding within causes It to act only and accords
+
+permission. 'Each individual is answerable to Nature's law w.r.t positive/negative commandments (14-15).
 </details>
 </details>
 </details>

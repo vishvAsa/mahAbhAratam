@@ -41,6 +41,11 @@ title = "27 यत्करोषि यदश्नासि"
 
 भाष्यार्थवु:-ज्ञानिगळाद महात्मरुगळ वैलक्षण्यवन्नु श्लाघिसि तिळिसिदव रागि अवरुगळु अवलंबिसिद भक्तियोगद विषयवन्नु तिळिसुवदक्कागि अदक्कॆ अण्ण भूतवाद बुद्दि विशेषवन्नु ई श्लोकदल्लि तिळिसुत्तारॆ; आदुदरिंदले अवतारिकॆ यल्लि इत्तं कुरु ऎंदू, मूलदल्लि कुरुष्ट मदर्पण ऎंदू प्रयोग गळन्नु काणबहुदु. करगळन्नॆल्ला भगवंतनल्लि समर्पिसलु योग्यवागि साधु वागि शास्त्र सम्मतवागिरबेकॆंदू, अवुगळन्नॆल्ला भगवंतनल्ले समर्पिसिबिडबेके विना, तन्नदॆंब बुद्धियू, भोग्यताबुद्धियू फलाकांक्षा बुद्धियू सा त्मना ज्ञानियागबेकॆंदिरुव निनगॆ कूडदॆंदु उपदेशिसुत्तारॆ.-यत् - याव ऎंदरॆ देहयात्रॆगॆ, शेषभूतं – बेकाद, अधीनवाद, लौकिक कल्मवन्नु, करोषि - माडुत्तीयो, इदरल्ले इतिकर व्यतारूपगळाद तन्न पत्नि पुत्रर भरणवू, वृद्ध मातापितृगळ संरक्षणॆयू, लोकहितार्थक्कागि तन्निंद शक्यवाद प्रवृत्तिगळू, ऎल्लवू अंतर्गतगळु, यच्च- मत्तु याव देहधारणॆगागि अश्चासि-
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+27 Whatever you do, whatever you cat, whatever fire-offering you offer, whatever you give (in charity), whatever austere penance you practise make over (all) that 0 Arjuna (Kaunteya), as an offering to Me 458
+</details>
 </details>
 
 **यद्** देह-यात्रादि-शेष-भूतं लौकिकं कर्म **करोषि;**  
@@ -69,6 +74,16 @@ Whatsoever worldly work you do for the sustenance of the body, whatsoever you se
 
 etc., all that you surrender unto ME. अर्प्यते इति अर्पणम् – whatever is offered is अर्पण. सर्वस्य लौकिकस्य वैदिकस्य च कर्मणः कर्तृत्वं भोक्तृत्वं आराध्यत्वं च यथा मयि समर्पितं भवति तथा कुरु – That means perform all acts in such a way that the doership, enjoyership and being object of worship of all ip, enjoyership and being object of worship of all wordly and Vedic karmas become surrendered unto ME.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Whatever secular work promoting the maintenance of the body you do, whatever you eat in order to support the body, whatever reli- gious rites, obligatory and occasional, like fire-offerings, the giving of gifts in charity and austere penances you perform, make over all this as an offering to Me That which is offered is arpana Do all actions,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, whatever you do, eat, you offer as oblation to the sacred fire, give away whichever austerity you practise, do it
 </details>
 </details>
 
@@ -108,6 +123,18 @@ By the sloka यत्करोषि.. the मन्त्रविशेष fo
 तपस्से मॊदलाद नित्य नैमित्तिक करगळन्नू सह माडुत्तीयो, तत्सं - अवॆल्लवन्नू मदर्पणं - ननगॆ यावुदु समर्षिसल्पडुत्तदो अदु अर्पणवॆंदु हेळिसि कॊळ्ळुत्तदो; ऒंदु कडॆयल्लिद्दुदन्नु इन्नॊंदु कडॆगॆ सेरिसुवदे समर्पणवु. ऒब्बन पदार्थवन्नु इन्नॊब्बनिगॆ कॊडुवदु ऎंबर्थवल्लवु. एकॆंदरॆ सर्ववू सर्वॆश्वरनदे ऎल्लो इद्दुदन्नु स्वामिय पादारविंददल्लिडुवदे समर्पणवु. अंगडियल्लिद्द तॆंगिनकायि बाळॆ हण्णन्नू तंदु स्वामिय पाददल्लि समर्पिसिद हागॆ ऎंदु भाविसतक्कद्दु. ई महात्मनाद स्थानियु समस्त लौकिक प्रवृत्ति गळल्लि वैराग्य हॊंदिदवनाद प्रयुक्त देहयात्रॆगू देहधारणॆगू बेकाद कगळु मात्र तप्पिद्दल्लवादुदरिंद यत्नरोषि यदासि ऎंबुदक्कॆ हागॆ व्याख्यान माडिरुत्तारॆ. देह यात्रॆगागि ऎष्टु माडबेको अदु तप्पिद्दल्लवु; ईतनु ऊट माडुवदु रुचि मॊदलाद उपभोगक्कागि अल्लवु, देहधारणॆया गबेकल्ला ऎंबुदागि ऊटवु, ऎंदु भाविसतक्कद्दु. यज्जु घोषि इत्यादि गळु मात्र हेळल्पट्टरू, नित्यनैमित्तिकगळाद अज्ञा कैंकय्यगळु ऎंदिगू बिडत कद्दल्लवॆंदू, कॆलवरु वाक्य जन्यज्ञान प्राप्तवाद नंतर ई नित्य नैमित्तिक कर गळु अनावश्यकवॆंदु अभिप्रायपडुवदु शास्त्र सम्मतवल्लवॆंदू तिळिसुवदक्कू ई होमदान तपस्सुगळॊंदिगॆ नित्य नैमित्तिकगळन्नू सेरिसि व्याख्यान माडिरु तारॆ. ई होम, दान, तपस्सुगळु ई नित्य नैमित्तिकगळिगू उपलक्षणवॆंदु भाविसतक्कद्दॆंबुदु उपदेशवु.
 
 मुंदॆ इदर तात्परवेनॆंबुदन्नु तिळिसुत्तारॆ. समस्त लौकिक वैदिक करगळ, करवू, भोक्तवॊ, आराध्यत्व वू सह, यथामयिसमर्पि तं भवति - नन्नल्लि हेगॆ समर्पिसल्पट्टवु अगुत्तवो, तथाकुरु - हागॆ माडु, ऎंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+secular as well as religious, in such a way that the roles of being the door enjoyer (of fruits) and object of worship (therein) are made over to Me
+
+This is what is said Gods and similar bemgs who are known as objects of worship m acrifices, gifts and similar observances, and you, the performer and enjoyer (of the fruits) of ritual, belong to Me and have (your and then) essential nature, continued existence and activity dependent on Me Only to Me, therefore who am the supreme owner and the supreme agent." 45 offeverything yourself as the agent, enjoyer (of fruits) and worshipper all the host of the gods who are the object of worship and the entne ot of rites which are worship Moved by indest il able devotion, moditate on finding your sole delight m subservience to and dependenco on Me, on account of your being subject to My control and of the same (subservience and dependence) being umpled in the nature of those who are the objects of worslup etc
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Yath' meaning that which you do for the sustenance of the body or whatever you set aside for it, whatever dharmic acts or sacrifices you undertake do them knowing that they are all offerings to Me.
 </details>
 </details>
 
@@ -151,6 +178,22 @@ worship is also told in shastra. How can the कर्तृत्व be thought
 रागुवरु. फलकामनॆयिल्लद मोक्षार्थिगळिगॆ आ उपासनादिगळे निवृत्ति धर गळादुदरिंद अवरिगॆ पुनरावृत्ति इल्लवु.
 
 ई त्यागदल्लि अनुसंधानवु याव रीतियल्लिरतक्कद्दॆंबुदु दयाळुगळाद महादेशिकरुगळुपदेशदिंद लभिसतक्कद्दादुदरिंद परमकृपया आ अनुसंधा नद रीतियन्नु व्यक्तपडिसुत्तारॆ इदीग “ मदक्षण” शब्दार्थ निरूपणॆयॆंदु धाविसतक्कद्दु. एतदुक्तं भवति – ई समर्पणॆय तात्सरवु हीगॆंदु अनुसं धानमाडतक्कद्दु-यागदानादिगळल्लि आराध्यतया प्रतीयमानानां देवादीनां - आराधिसल्पडतक्कवरॆंदु तोरिबरुव देवतॆगळे मॊदलादवरू इल्लि आदि शब्ददिंद गंधत्व यक्षरे मॊदलादवरु हेळल्पट्टरु. करकरु र्भोकु : तवच - आ कगळ कर्ता भोक्तवाद नीनू सह, मदीयतया नन्न शरीरवागि, नन्न स्वत्तागि ननगॆ शेषभूतरागिरुवदरिंद, मव परम शेषिणि परमकर्तरि - सरोत्कृष्ट शीषियागि प्रधान कावागिरुव नन्नल्ले सत्वं समर्पय - ऎल्लवन्नू समर्पिसिबिडु ऎंदु हेळुत्तारॆ. याव ऎल्लवन्नू ऎंदरॆ मूरन्नू समर्पिसु ऎंदु आ मूरन्नू तिळिसुत्तारॆ. (१) ता॰च कर्तारं भोक्तारं आराधकं - करावागियू भोक्तावागियू आराधकना गियू इरुव निन्नन्नू (२) आराध्य देवता समूहवॆल्लवन्नू, (३) आराधन रूपवाद क्रिया समूहवन्नू, सत्वं समर्पय - इवॆल्लवन्नू समर्पिसु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+455 The Lord is the supreme agent because the power of the individual self to be the agent is derived from Him, and because also no activity of the individual self can proceed without His consent See SB (11 3 40-41)  
+456 'Sannyasa here does not moan jana yoga and yoga does not me in karma-yoga
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Both the demigods who are objects of sacrificial worship and you, agent, belong to Me and 'your existence and actions are on Me'.
+
+To Me the Sheshi, the Supreme principal and the
+
+dependent agent alone, you offer everything - you being only 'agent, experiencer and worshipper' (27).
 </details>
 </details>
 

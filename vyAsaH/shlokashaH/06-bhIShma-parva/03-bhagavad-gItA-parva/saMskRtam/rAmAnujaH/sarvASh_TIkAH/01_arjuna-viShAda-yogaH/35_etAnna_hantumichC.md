@@ -31,3 +31,15 @@ Madhusūdana!footnote{The 74th name of God. one etymology is "Madhur-indriya nā
 
 [[३३-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** much less then for this earthly
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>

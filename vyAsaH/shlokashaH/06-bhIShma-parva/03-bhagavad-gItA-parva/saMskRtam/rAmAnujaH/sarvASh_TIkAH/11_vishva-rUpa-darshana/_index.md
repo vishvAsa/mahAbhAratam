@@ -44,6 +44,20 @@ Bhagavan’s presence as the inner Self of all and due to that only the entire g
 
 सलु अनुकूलवु दॊरॆयितु ऎंबुदू सूचितवु आदुदरिंद एवमेवैति निश्चित्य- उपदेशवॆल्ला परमार्थवॆंदे निश्चयिसिदवनागि (इदु ३नॆय श्लोकद अभिप्रायवु.) तथाभूतं भगवंतं-इंतह निरतिशय कल्याणगुणगळिंदलू, महत्ताद विभूतिय ऐश्वरदिंदलू विशिष्ट साद भगवंतनन्नु, इल्लि भगवंतं ऎंब शब्दवे सत्येश्वरन हेय प्रत्यनीकतॆयन्नू कल्याणगुणाकरत्ववन्नू बोधिसुत्तदॆ; अंतह भगवंतनन्नु, साक्षात्करु कामः - साक्षात्तागि नोड बेकॆंब अपेक्षॆयुळ्ळवनागि, ईग श्री कृष्णनन्नु प्रत्यक्षदल्लि नोडुत्ता इल्लवे ऎंदरॆ मनुष्यावतारियागि इद्दानादुदरिंद, साधारण मनुष्यन हागॆ तोरु तानॆ; इंतह विभवैश्वरगळिंद युक्तवाद अत्यद्भुत रूपवन्नु नोडबेकॆंब प्रार्थनॆयु ; हीगॆ नोडबेकॆंब कुतूहलयुक्तनागि, अर्जुन उवाच-अरु नन्नु हेळुत्तानॆ. तवायत्त स्वरूपस्थिति प्रवृत्तियुळ्ळदु ई कृष्ण जगत्तु ऎंदु ऎल्लि हेळल्पट्टिदॆ ? ऎंदरॆ, “भवन्नि भावा भूतानां मत्तॆ एव पृथ द्विधाः” (१०-५) ऎंबल्ल, “मस्सत्वं प्रवर्तते” (१०-८) ऎंबल्ल, विष्ट ब्याहमिदं कृष्णं एकांशेन स्थितो जगत् (१०-४) ऎंबल्लि हेळल्पट्टिदॆ. अर्जुन उवाच-अर्जुननु मुंदिन मूरु श्लोकगळिंद प्रार्थिसुत्तानॆ. प्रथम श्लोकदल्लि इष्टु दूर उपदेशिसिरुवदरिंद तन्न मोहवॆल्ला गतिसि होदुदरिंद, अदक्कागि तन्न कृतज्ञताभाववन्नु प्रदर्शिसि, ऎरडनॆय श्लोकदल्लि तन्न आस्ति क बुद्धियिंद माहात्मियन्नू तिळिदॆनु ऎंदु हेळि, मूरनॆय श्लोक दल्लि तनगॆ आतनल्लि विशेष भक्तियुंटागिरुवदरिंद अंतह परमॆश्वररूपवन्नु तोरिसु ऎंदु प्रार्थिसुत्तानॆ. हत्तनॆय अध्यायदल्लि “अहं सस्य प्रभवः” (गी. १०-८.) ऎंदारंभिसि, आ अध्यायांत्यदल्लि “एकांशेन स्थितो जगत् ऎंदु मुगिसि हेळिद माहात्मियन्नु प्रदर्शिसुव रूपवन्नु नोडलु अपेक्षॆ सुत्तानॆ ऎंब भाववु. स्वामिय उद्देशवु, ईतनिगॆ भक्तियोगदल्लि अभिरुचि युंटागुवदक्कागि तन्न विभूतिय माहात्मियन्नु स्वल्प मट्टिगॆ विस्तरिसि हेळिदरु. भगवंतने ऒंदु उद्देशवन्नु मनस्सिनल्लिट्टरॆ, अदु फलकारियागदे होदीते ? ऒडने आतन माहात्मियु अत्यद्भुतवॆंदु तिळिदवनागि अदन्नु प्रत्यक्षवागि साक्षात्करिसबेकॆंब अभिलाषॆयिंद अंतह विश्वरूपवन्नु तोरि सॆंदु प्रार्थिसुत्तानॆ. तथैव हागॆये ऎंदरॆ आ पार्थन प्रार्थनॆगॆ अनुसार वागिये, अथवा हिंदिन उपदेशक्कनुसारवागिये भगवसादात् - भग वंतनु प्रसन्ननागि दयपालिसिदुदरिंद, अनन्तरंऒडनॆये, प्रकृति विश्व रूपवन्नु नोडुवनु. अदू ई ११नॆय अध्यायदल्लि हेळल्पडुत्तदॆंब तात्परवु. हिंदिन उपदेशक्कनुगुणवागिये विश्वरूप प्रदर्शनवु ऎंबुदन्नु व्यक्त पडिसुवदक्कागि ई अध्यायद ११ नॆय मत्तु १३ नॆय श्लोकगळ उत्तरार्ध. पूर्वार्धगळन्नु उदाहरिसुत्तारॆ -(१) “साश्चरमयं समस्त अक्षरदिंद
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, for the sake of bringing about the birth of the discipline of devotion and its development, the Lord's being the Self of all beings, as well as the host of His auspicious qualities which make (Him) distinct from all others, which are of His own nature and which are unique to the Lord, has been taught and thence, indeed, the entire aggregate of things (in the universe), corsisting of intelligent souls and non-intelligent matter, which are distinct from Him, have their nature, continued existence and activities dependent on Him because of being His body.539
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus for the onset and growth of Bhaktiyoga, the Lord was said to be the Self of all things.
+
+Going with this was a description of his Kalyaana gunas, unique and natural to Him, but different from others.
+
+The living and inanimate entities, constituting His body, depend on Him for their activities.
+</details>
 </details>
 
 तम् एतं भगवद्-असाधारणं स्वभावं कृत्स्नस्य तद्-आयत्त-स्वरूप-स्थिति-प्रवृत्तितां च भगवत्-सकाशाद् उपश्रुत्य,  
@@ -80,6 +94,18 @@ In order to begin the विश्वरूपाध्याय the meanings of
 
 Bhagavan’s कल्याणगुणयोग is स्वाभाविक. Even Jivatmas hava अष्टगुणs but it is given by Bhagavan and not स्वाभाविक. But Bhagavan’s is स्वाभाविक.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Having heard from the Lord of this (wonderful) nature which had been described and which is unique to the Lord, and of the whole universe as having its nature, existence and activity dependent on Him, and concluding that they are certainly so, Arjuna became desirous of seeing with his eyes the Lord as being thus, and spoke (to Him) Later, through the grace of the Lord, he will see (Him) exactly as described For it will be said later "(Arjuna saw the supreme sovereign form of the Lord) which was full of all wonders, with faces in all directions and there remaining in a particular place, the whole universe divided in various ways" (XI 11, 13)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Arjuna having heard from the Lord and having been convinced of what has been said, desires to see the Lord in this manner.
+
+It will not be long that by the Lord's grace Arjuna will be witness to those wonders, infinite and all-sided Lord (Vishwathomukha) ground to a single shot, the Universe unfolding its several divisions (11.11-13).
 </details>
 </details>
 

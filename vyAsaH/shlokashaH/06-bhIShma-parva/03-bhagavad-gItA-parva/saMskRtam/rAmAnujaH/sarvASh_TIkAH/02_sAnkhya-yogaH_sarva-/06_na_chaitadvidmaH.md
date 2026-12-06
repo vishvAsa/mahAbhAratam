@@ -54,3 +54,15 @@ reality principle as opposed to pleasure principle. Like shruti ‘यद्भ�
 
 [[७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** gariyo jayeyuh We do not even know which is preferable for us- whether conquering them or being conquered by them. Those very sons of Dhritharaashtra, after slaying whom we
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>

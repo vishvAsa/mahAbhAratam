@@ -83,6 +83,11 @@ The process of step-by-step attainment of the mantle of Self-realisation is show
 
 समृद्ध - 2 तनि, आद स्वरूपवागलि, अथवा हिंदिन लोकदल्लि बेल्पट्ट आत्म यारन ज्ञान नागलि हेळल्पट्टितॆंदु भाविसबहुदु, तप्पु ऎंदरॆ, काविधात्म पर्त साध्यवसाय-हिंदॆ उपादिसल्पट्ट आत्मदर्शनदल्लि निश्चयुदियुळ्ळवरु, अनंतर तदात्मानः ऎंदरॆ, कप्पि सयपुसळ - आत्म दर्शन विषयवाद मनस्सु * दरु, इदरिंद आत्म 55 1 र य ग व हॆल्पट्टितु. तरंतर, तन्न प्रा ऎंदरॆ, इतर वि. पैरि दिन आ आत ननगॆ अभ्यासदल्लि निरतरादवरु, तदनंतर तत्पराय णा - ऎंदु, तदेव आत्म दर्शनवे, हरन प्रयोजन मिति मान8 - परम प्रयोजनवॆंदु तिळिदवरु ऎंदरॆ, प्राप्तवाद आत्म
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17 Those whose intellects seek st, whose minds think about it, who undergo discipline for sts sake and who hold it as their supreme objective, have their sins completely washed away by knowledge and attain that state (of the self) wherefrom there is no coming back again
+</details>
 </details>
 
 **तन्-निष्ठास्** तद्-अभ्यास-निरताः,  
@@ -99,6 +104,16 @@ those who undergo discipline for It, i.e., those who are devoted to the practice
 
 **तन्-निष्ठत्वं** विषयान्तर-वैमुख्यात् **तत्-परायणत्वे** हेतुः।  
 अयन-शब्दो ऽत्र कर्मणि ल्युडन्तः प्राप्य-परः।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those whose intellects seek it are those who are resolved on securing a vision of the self in that way Those whose minds think about it are those whose minds have the self for their objects Those who undergo the discipline for it are those who are devoted to practices for its attainment Those who hold it as their supreme objective are those who regard it alone as their highest goal (Such persons), having their previous sins completely washed away by knowledge practised in this way, attain the self as described and as in the state wherefrom there is no coming back again
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Those whose mind and intellect are wholly merged in It (the self), who undergo discipline for It, and who hold It as their highest object, their sins being wiped out by knowledge, reach a state whence there is no return.
 </details>
 </details>
 
@@ -129,6 +144,11 @@ such persons, having their previous impurities cleansed by the knowledge which i
 तथा निनासं - अ पुनरावृत्ति गज . यववस्सादात्मनः पुनरा वृत्ति सस्य, स अत्म अपनाद ; सरपणावत मत नं गच्छन्ति त्यर्थः ॥nall
 
 दर्शनवे परम प्रयोजनवॆंदु तिळिदवरु, इंतह कर्मयोगिगळु, एन मध्यस्य मातेन सेन - हीगॆ प्रतिदिनवू अभ्यासमाडुवदरिंदुंटाद ज्ञान दिंद, इदरिंद बरी, वाक्य - चन, सालदॆंदु हेळिदंतायित, निरूत प्राचीन कल्मष - कॊडल्पट्ट हिंदिन पापगळळ्ळवरागि, इदु ज्ञाननिरत कॆल पाः ऎंबुदर व्याख्यानवु अ पुनरावृत्ति ऎंदरॆ, तथाविध यात्मानं अंतह ऎंदरॆ पुनरावृत्ति तन्न आत्मस्वरूपवन्ने, गच्छन्ति-हॊंदुत्तारॆ. इल्लि अपुन रावृत्तिं गच्छंति ऎंबुदक्कॆ इतररु माडिद हागॆ मोक्षप्राप्ति ऎंदु व्याख्यान माडदॆ पाप नानॆ आत्मनन्नु हॊंदुवरॆंदु अर्थ माडिरुवक्कॆ कारणवन्नु हेळु तारॆ:-यव वाष् - याव अवस्थॆयिंद, ऎंदरॆ याव अवस्थॆयन्नु हॊंदिद नंतर, आ रसः पुनरावृत्ति न विद्यते - आत्मनिगॆ पुनरावृत्तियु ऎंदरॆ, पुन संसारवु इल्लवो, सः शा - अंतह आत्मनु, आ पुसा वृत्ति - पुरा वृत्ति इल्ल दवनॆंदु हेळिसिकॊळ्ळुवनु ; सनी तापस्थित - तन्न नैजवाद ज्ञानदिंद ज ज्वल मानवागिरुव, आतनु - आत्मवन्नु गच्छंतीत्य – हॊंदुवनॆंब तात्पर्यवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'tadh buddhayah' meaning those whose intellects are keen to pursue the vision of the self (It) and tadhaathmaanaḥ- are always thinking about It.
 </details>
 </details>
 
@@ -168,6 +188,20 @@ It is not a place attained from where there is no return for the Self etc. but t
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ तम्म वयस्सदात्मानः - ऎंदु हेळिरुवहागॆ आत्मयाघात स्वरूपवन्नु गुरुमुखेन तिळिदु अदरल्ले नित्ययबदियन्नु हॊंदि अदन्ने मन स्सिनल्लि, इतर विषयगळल्लि मनस्सनिरदॆ, अदन्ने साक्षात्करिसुवदन्नु अभ्यास A माडुववनागि, अत) आत्म साक्षात्कारवे परम प्रयोजनवॆंदु भाविसवव नागि, अंतह आत्मज्ञानदिंद प्राचीन कर्मगळिंद बिडल्पट्ट वनागि, तन्न नैज स्वरूपवन्ने साक्षात्करिसुवनामवरिंद पुनः संसारद भयविल्लदिरुव तन्न नैज स्वरूपवन्ने दो दन ) ऎंर्थपु, इल्लि अपुसला वृत्ति शब्बक्कॆ आदश्रीय अर्थ माडि प्राप्यवाद आत्मनु निर्देशिसल्पट्ट नॆंदु हेळिदरॆ, रूढियाद मोक्षवॆं बर्थपरित्यागवु युक्तवॆ ऎंदु अक्षेपिसबहुदु, आदरॆ प्रकणानुगुणर यॆ अर्थ माडुवदु मुक्तवादुदरिंदल, प्रकृत विषयवु आत्म साक्षातारवादुद रिंदलू, ई आत्मस्वरूप भानदल्लि प्रावु आत्मनेयादुदरिंदलू, आपुनरा वृत्ति कट्टक्कॆ गॆ भाष्यवु बरॆयल्पट्टितु, अपुन अवृत्ति हब्बक्कॆ रूढियाद मोक्षवॆंबर्थवन्ने हेळतक्कद्दॆंदु निर्बंधिसिदरॆ, अदू कूड तनगेनू विरोध वल्लवु. क्रमेण भक्तियोगद्वारा 'परभक्तियिंद समस्त पापगळनू कळॆदु कॊंदवरागि मोक्षपदवियन्नु कुरितु होगुवरॆदु मलगॆ र्फदल्लि तोरि सिरुवहागॆ अर्थमाडिदरू बाधकविल्लवु ॥७॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The self which is in a state from which no return is possible, that self is said to be one wherefrom there is no coming back again 242 The meaning is that they attain the self which abides in its own nature
+
+**Notes:**  
+242 Si Rāmānuja takes ' apunarūv,lli' as descriptive of the self as realised, while Sri Sankara understands thereby cessation of further contact with bodies as what is attained by the ascetics described in this verse  
+243. Sri Sankara takes' vidya vinaya-sampanna' as an adjective qualifying Brahmana' But here it is takon as an independent nominal phrase by itself T. C. points out that the others referred to have no qualifying adjectives, and as the cow and the elephant and the dog and the dog-eater seem to constitute two pairs, the man of learning and humility and the Brahmana must form another
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those who practice discipline for It for Its attainment/ having It as the supreme object, such ones will be cleansed by the knowledge thus practised - from this state 'there is no return'; they attain the self resting in Its own nature (17).
 </details>
 </details>
 </details>

@@ -25,6 +25,11 @@ In the previous sloka, it was taught that Paramatman is different and distinct f
 sentients. Here Paramatman is different and distinct from even the sentient Jiva who is different from the non-sentient is being taught.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+5 This 18 (My) lower (prakrti) But know, O mighty-armed (Arjuna), that which is other than this (lower one), which is life-constitu- ting, and by which this universe 18 sustained, to be the higher prakyti belonging to Me.
+</details>
 </details>
 
 **इयं** ममापरा प्रकृतिः।
@@ -93,6 +98,22 @@ It is possible to perceive matter and also infer the presence of Jivatma but Par
 वदे प्रकरणवॆंदु हेळल्पट्टितु. अदक्कागिये “जीव भूतां” ऎंब प्रयोग विरुवदरिंद अदक्कॆ जीव रूपां ऎंदे अर्थ हेळतक्कद्दु. आदरॆ अदक्कॆ प्रकृति ऎंब प्रयोगवू, स्त्रीलिंगवू सरिये ऎंदाक्षेपणॆ तंदरॆ, अल्लि प्रकृति शब्ददिंद इवॆरडु समष्टि तत्ववन्नु हेळिदुदक्कॆ कारणवु, व्यष्टिक्रमदल्लि इवॆरडू सेरि प्रकरोतिति प्रकृतिः ऎंब वुत्पनुसारवागि जगत्तिन प्रवृत्तिगळुंटागुवहागॆ सर्वॆश्वरन सङ्कल्पवु ' आदुदरिंद प्रकृति ऎंब प्रयोगवु. इवॆरडक्कू प्रकृति ऎंब प्रयोगद अर्थद विवरणॆये “ययेदं धार्यते जगत् ” ऎंदु भाविसतक्कद्दु. आदरॆ लक्ष्मी ऎंदु अर्थ हेळुववरु, चित् तत्त्ववन्नु हेळ बेडवे ऎंदाक्षेपबंदीतॆंदु भाविसि, उपलक्षणवागि अचित्रत्वदल्ले हेळल्पट्टि तॆंदु भाविसतक्कद्दॆंदु अभिप्रायपडुवरु. इष्टु केशगळू इल्लद हागॆ जीव भूतां ऎंबुदक्कॆ जीवरूप तत्ववे हेळल्पट्टितॆंदु भाविसुवदु सर्वसमं जसवु. हीगॆ लक्ष्मी ऎंदु अर्थ माडिदरॆ मुंदिन श्लोकदल्लि सर्वाणि भूतानि एतद्योनीनि ऎंब वाक्यवु समंजसवागुवदिल्लवु. सर्वभूतगळल्लि लक्ष्मि इद्दाळॆंदु हेळिदंतायितु. अंतरात्मावागि इद्दाळॆ. अदक्केनु ऎंदरॆ, सर्वॆ श्वरनन्नु हेळदॆ लक्ष्मियन्नु मात्र हेळबहुदो ? ऎंब आक्षेपवुंटागुत्तदॆ. आदुदरिंद ई श्लोकदल्लि जीवतत्ववॆ हेळल्पट्टितॆंबुदु सिद्धवु. इतिहासपुरा णादि ऎल्ला शास्त्रगळल्लि तत्वनिरूपण माडुवाग अचित्तु, चित्तु, ईश्वर, हीगॆये “ भोक्ता भोग्यं प्रेरितारंच” ऎंबल्लि हेळिरुवहागॆ, मूरन्नु हेळुव पद्धतिये उंटु. अष्टु दूर एतक्कॆ ? मुंदॆये “प्रकृतिं पुरुषं चैव विद्धनादी उभावपी” ऎंदु हेळल्पट्टिरुत्तदॆयष्टे. ययेदं धान्यते जगत्-ऎंबल्लि चित्तु अचित्तन्नु धरिसिरुवदु हेगॆ ऎंदु केळबहुदु. इदक्कॆ निदर्शनवागि ऒब्बन शरीरदल्लि आत्मनु इरुववरॆगू शरीरधारणॆयुंटु.
 
 विध कॆलसगळु देहदल्लू नडॆयुवुवु. अत्यद्भुत विचित्र कॆलसगळन्नु आतनु माडुवनु ; आ आत्मवु हॊरटुहोदरॆ ऎल्ला कॆलसगळू निंतुहोगुत्तवॆ; शरीरवु आग प्रेतवॆनिसुवदु. आगलि, ई प्रवृत्तिगळेनो जागरावस्थॆयल्लि चेतन सल्प पूर्वकवागि उंटागतक्कद्दु, स्वप्नावस्थॆयल्लि हेगॆ ? ऎंदरॆ, जीवात्मन स्वरूपदिंदले सिद्दवु. हागॆये माविन मरदल्लि प्रवृत्तिगळाद ऒ॰दु काल दल्लि चिगरुवदु, मत्तॊंदुकालदल्लि कायियू, हागॆये हण्ण उंटागुवदॆ ल्लवू, अदरल्लिरुव जीवस्वरूपमूलकवॆंदु भाविसतक्कद्दु. हीगॆ जीवात्मनु अचित्तिनमूलक प्रवर्तिसुवदू सह परमात्मन दॆसॆयिंदले ऎंदु मुंदॆ मयिसर्वमिदं प्रोतं ऎंबल्लि हेळल्पडुत्तदॆ. हागॆये मुंदॆ १८ नॆय अध्यायदल्ल “ भ्रामर्य सर्षिभूतानि यारूढानि मायया” (गी. १८.६१.) ऎ॰बल्ल व्यववु. आ श्लोकवन्नु परांबरिसि.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This is My lower prahrt But know the prakti of Mine which 18 different from this, that is, whose nature makes it of a different kind altogether from this manmate (lower) prakṛti, forming the object of enjoyment to animate beings which endowed with life,336 which is higher, that is, is pre-eminent (relatively to the lower prakrti) as its (ie, the lower prakrti's) enjoyer which is of the form of the individual self (know this as the higher prakrt of Mine) by which the whole of this non-intelligent (material) universe 15 sustained
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** mighty armed Arjuna, this is My lower Prakriti Know that there is another superior nature of Mine It comprises living entities (life principle :jiva- which sustains the Universe.
+
+This is my aparaa - Prakriti (the lower One).
+
+Know that I have a higher Prakriti, whose nature is different from this lower Prakriti constituting (achith) inanimate objects.
+
+My higher Prakriti which is the individual self, through which the whole inanimate Universe in sustained (5).
 </details>
 </details>
 </details>

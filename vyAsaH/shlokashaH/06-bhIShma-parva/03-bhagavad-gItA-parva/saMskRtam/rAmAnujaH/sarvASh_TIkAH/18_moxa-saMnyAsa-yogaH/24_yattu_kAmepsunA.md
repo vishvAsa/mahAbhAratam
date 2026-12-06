@@ -49,6 +49,24 @@ Sloka18.24 18.24
 
 तिळिसुत्तारॆ.-यत्तु पुनः - याव कवादरो, इल्लि तु पुनः ऎंबुदरिंद सात्विक करवन्नु व्यावरिसि हेळल्पट्टितु ; कामेप्पना - फलापेक्षॆयुळ्ळ अधि कारियिंदागलि, मत्तु, साह॰कारेण वा - अहंबुद्धियुळ्ळ ऎंदरॆ नानु माडिदॆ ऎंब बुद्धियुळ्ळवनिंदागलि, बहुलायासं : तुंबा आयास उंटागुव हागॆ, कियते - माडल्पडुत्तदो तत् - अंतह करवु, राजसवॆंदु, उदा हृतव - हेळल्पडुत्तदॆ. अ॰तह करवु राजस करक्कॆ उदाहरणॆयु ऎंब भाववु. कत्व ममतॆ फलगळन्नु त्यागमाडदॆ, तानु माडिदॆनॆंब ख्याति गागि तुंबा आयासदिंद माडिद करवु राजसवॆंदु हेळल्पट्टितु. ॥२४॥ भावाथवु-फलाकांक्षॆयिंदलू कत्याभिमानदिंदलू माडल्पडुव करवु राज सवॆंदु हेळुत्तारॆ. यत्त पुनः - याव कल्मवादरो, क मे पुना ऎंदरॆ फलेपना - फलाकांक्षॆयुळ्ळ अधिकारियिंद, इल्लि वा शब्द श्चाधॆ' - इल्लि वा ऎंब पदवु चकारार्थदल्लि ऎंदरॆ विकल्पवल्लदॆ समुच्चया र्थदल्लि उपयोगिसल्पट्टिदॆ, साहंकारेणवा ऎंदरॆ कत्याभिमानुक्त न च - तानु माडिदॆ ऎंब कत्वाभिमानवन्नू हॊंदिरुवनिंदलू, बहुला यास॰ . तुंबा आयासदिंद, यत्कर्म क्रियते - याव करवु माडल्पडु तदो, तत् - अंतह करवु, राजसमुच्यते - राजसवॆंदु हेळल्पडुत्तदॆ. रजोगुणद माहात्रॆयु, विपरीत प्रवृत्ता धिक्यविरुव हागॆ तुंबा अनुप युक्तवागि विजृंभणॆ इरुव हागॆ माडुत्तदॆयादुदरिंद बहुलायसं ऎंब प्रयोगवु. हीगॆ तुंबा प्रयासपूरकवागि सत्ववन्नु ताने माडिदॆनॆंब अहंकारयुक्त करवॆंदु तिळिसुवदक्कागि साहंकारेण ऎंब प्रयोगवु. म वक्रियते ऎंबल्लि मदैव ऎंदु मूलदल्लि इल्लदिरुवदन्नु हेळिदुदु हेगॆ ? ऎंदरॆ, इदु साहंकारॆण ऎंब पददिंद तोरुव अर्थवु. सात्विक करवु फलादित्याग पूरकवागि ईश्वर प्रीतिगागि माडल्पडुत्तदॆ. राजसवादरो फलक्कागि तानु माडिदॆनॆंब ख्यातिगागि माडल्पडुत्तदॆ. इदक्कॆ उदाहरणॆयु अर्जुनन ब्राह्मण मृत पुत्ररन्नु तंदुकॊडुवॆनॆंब सङ्कल्पवु. ॥२४॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+34. That work is said to be characterised by the ragas which is done with a great deal of exertion by one who longs for a desired object and has
+
+Agoram
+
+But whatever, that is, whatever work is done by one longing for a desired object, that is, by one who longs for the fruits of his work, and who bas egoism, that is, has the mistaken idea of being the agent-'va' is used here in the sense of 'and' (cha)-and with a great deal of exertion, that is characterised by the rayas The mean-
+
+ing 18 that whatever work is done by one who is actuated by the mix- taken idea, 'This work which requires a great deal of exertion, 1 being done by me only."-that is characterised by the rajas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** ) (without attachment), without desire or
+
+But acts performed by one 1. seeking to gratify one's desires with the feeling of egoism because of mistaking himself to be the agent 2. consuming great effort, such an act is Raajasika - believing that the enormous effort is put entirely by me to perform this act', that is Raajasika (24).
+</details>
 </details>
 
 बहुलायासम् इदं कर्म मयैव क्रियते इत्य् एवं-रूपाभिमान-युक्तेन यत् कर्म क्रियते, तद् राजसम् इत्य् अर्थः।
@@ -71,6 +89,12 @@ Whatever action is performed by one who possesses the misconceived notion, 'This
 
 Sloka
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+882. Sri Sankara reads anapeknya, while Sri Ramanuja has 'anavekya 883. Because he is prompted to act only through the authority of the idstras (Sri Sankara).
 </details>
 </details>
 </details>

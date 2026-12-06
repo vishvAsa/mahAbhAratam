@@ -53,6 +53,28 @@ The body which is cognised in identity with the experiencing self by co-ordinate
 
 भवाब्॰ नतरेत् आत्महा' (भाग ११. २०. १७) मत्तु “शरीर माद्यं खलुधर साधनं” इत्यादि प्रमाणगळु अनुसंधेयवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+1 This body, O Arjuna (Kaunteya) 28 called the ksetra (1", the field)
+
+Those who know this (self) speak of him who knows it as the ksatrajña (the knower of the field)
+
+of the ex- Those who
+
+This body, which is cogised along with the experiencing self by means of grammatical equations like 'I am a god', 'I am a man 'I am fat', and I am lean, is described by those who know the true nature of the body as the field for the experience periencing self who is a different thing (from the body) know this, that is, there who know the true nature of the self, designate as the ketraña (or the knower of the field) hun who knows it (se, body), both organ by organ and as an aggregate, in such a way as to enable him to claim, "I know this, and who, because of his being the knower, is an entity different from this (body) which is the object to be known
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** This body, O son of Kunthi, is called the Field (Kshetra) and one who knows this body is termed the Field-knower (Kshethrajna) by those discerning the self.
+
+The self (bhoktra) experiences or enjoys the body.
+
+Those who know the real nature of the body know that self is different or distinct from the body which is a 'field' for experience as per one's Karma phala.
+</details>
 </details>
 
 एतद् अवयवशः सङ्घात-रूपेण च  
@@ -86,6 +108,11 @@ Those who know this, namely, those who know the exact nature of the self, call I
 मुंदॆ उत्तरार्धद व्याख्यानदल्लि आत्मा देहक्किंत विलक्षण द हेगॆ ऎंबुदन्नु उपपादिसुत्तारॆ एतत्.हीगॆ तन्न शरीरवु तन्न अनुभवक्कागि इरुव ऒंदु क्षेत्रवॆंदरॆ प्रदेशवु ऎंबदागि, इल्लि एतत् ऎंदरॆ अवयवशः कण्णु, कालु, तलॆ,कैगळु इत्यादि अवयवगळुळ्ळवुगळागि मत्तु संघात रूपेण क - ऎल्ला ऒट्टिगॆ सेरि देहरूपदि॰दलेयागलि “इदमहं वे” - ई कण्णु, तलॆ, कै मॊदलादुवुगळन्नु नानु तिळियुत्तेनॆ अथवा ई देहवन्नु नानु तिळियुत्तेनॆ” ऎंदागलि, योवॆत्ति - यावुनु तिळि युत्तानॆ, तं - अंतह प्राज्ञनन्नु, हेगॆ तिळियुत्तानॆंदरॆ वेद्यभूतात् तिळियलु योग्यवाद, ई संदर्भदल्लि जडवागि ज्ञानशून्यवाद ई शिरस्सु, कण्णु कै, देहवाद, अस्मात् - इदक्किंत, वेदिन - ज्ञानयुक्तनागि ज्ञातावॆंदरॆ तिळियुव आत्मनु, अर्थांतर तं-बेरेयवनन्नागि विलक्षणननागिरुव धम्मि ऎंदु यावुनु तिळियुवनो अ॰तवनन्नु, क्षेत्रज्ञ इति - क्षेत्रज्ञनंबदागि, तन्न शरीरद याथात्म स्वरूपवन्नु तिळिदवनॆंदु, तद्विदः ऎंदरॆ आत्मयाथात्म विर्द - जीवात्मन यथार्थ स्वरूप स्वभावादिगळन्नरितवरु, प्रायः - हेळु तारॆ, सामानाधिकरणोयिंदले मनुष्यनु नानु ऎंबुदरिंदले, सामा नादिकरण्य शास्त्र तिळिदवनिगॆ मनुष्य भाववे बेरे ताने बेरॆ ऎंबुदु व्यक्तवु. ऎरडू स्वरूपतः ऒ॰दे ऎंदु हेळि सामानाधिकरण्यवन्नु साधिसुववादवु, “ भिन्न प्रवृत्ति निमित्तानां शब्दा ना मेकस्मिन्नवृत्ति सामानाधिकरण्यं” ऎंदु हेळुव सामानाधिकरण्यद लक्षणवन्नु मरॆतु हेळुवंताद्दागिरुत्तदॆ. इल्लि इद महं वे” ऎंबल्लि इदं ऎंब जेयवन्नु, अहं ऎंब ज्ञाताविगिंत भिन्न वादुदु ऎंदु तिळिसुवदक्कागि हागॆ प्रयोगवु. ऎल्लरिगू तिळिद विषयद ई उपपादनॆयन्नु श्री यतिवर्यरु एतक्कॆ माडिदरु ऎंदु प्रश्निसिदरॆ, कॆलवरु अहं ऎंबुदु संवि, अदु ज्ञप्ति ऎंदरॆ ज्ञानमात्रवे, ज्ञातावल्लवॆंदु हेळु वरु, आत्मा, ज्ञप्ति मात्रवे ऎंब वादवु सुतरां सरियल्लवॆंदु तिळिसुवदक्कागि, “इदमहंवे” इदं ऎंबुदरिंद स्टेयवस्तु, इदु इल्लि शरीरवु, अहं ऎंबुद रिंद तप्पिन्नवाद ज्ञातावाद आत्मनाद नानु वेदि ऎंबुदरिंद उंटाद ज्ञान पू ऎल्ला बेरॆ ऎंदु तिळिसुवदक्कागि ऎंदु तिळियतक्कद्दु, ज्ञानक्कॆ स्व भास मानत्ववु ऎंदरॆ तनगेने प्रकाशवागुव शक्तियिल्लवु. इदु आत्माविगॆ उंटु, नानु सुखि' ऎंब अवभासवु आतानिगॆ उंटु ज्ञानवु सुखानुभव माडुव शक्ति यन्नु हॊंदिरुवदिल्लवु. ज्ञानक्कॆ प्रत्यक्ष्यविल्लवु, आत्माविगादरो उंटु, इदु नन्न कै, शिरस्सु, इदु नन्न देहवॆंब ज्ञानवु, प्रत्यकविरुव अहमर्थक्कॆ
 
 उंटु. ई प्रत्यकु, परा मात्रविरुव कै, शिरस्सु देहगळिगिंत, भिन्नवु; ऎंब भाववॆल्ला “इदमहंवे” “घटमहं जानामि” इत्यादि वाक्यग ळिंद सिद्धवु. प्रत्यवॆंदरॆ तनगेने प्रकाशिसोणवु; इदन्नु स्वभासवा नवॆंदू हेळुवरु, परावॆंदरॆ इतररिगॆ मात्रवे प्रकाशत्ववु. तनगल्ल वॆंब भाववु. आत्मा दीपदहागॆ, दीपक्कॆ तन्नन्नु प्रकाशिसिकॊळ्ळुवदक्कॆ बेरॆ दीप बेकिल्लवु. इतर वस्तुगळन्नु प्रकाशगॊळिसुत्तदॆ. हागॆये आत्मनू ऎंदु *इदमहंवे” ऎंब उदाहरणॆयिंद व्यक्तपडुवदरिंद, आत्मा ज्ञाताव इवु, ज्ञप्ति मात्रवे ऎंब वादवु निरस्तवु, ऎंदु हेळुवदक्कागि हागॆ प्रयोगवु. ई संदर्भदल्लि “ अथयो वेदे दं जिघ्रणीति स आत्मा (छा॰. ८. १२. ४) ऎंब श्रुतिवाक्यवु, अनुसंधेयवु. ई प्रमाणवु आत्मा ज्ञप्ति मात्रवे ऎंदु हेळुव वादक्कॆ विरुद्धवादुदु. “ज्योति एव” ऎंब ब्रह्म सूत्रवू सह ई अभि प्रायवन्नु निरसन माडुत्तदॆ. प्रश्निस निषत्तु ई आत्मनन्नु “द्रष्टा प्रोता घता रसयिता” ऎंदु हीगॆल्ला हेळिरुवदरिंद ज्ञातावे विना बरी ज्ञान स्वरूपवल्लवु. आदरॆ, विज्ञानं यज्ञं तनुते” इत्याडि श्रुति प्रयोग विदॆयल्ला ऎंदरॆ ज्ञानवु प्रधान स्वरूप गुणवादुदरिंद विज्ञान शब्ददिंद ज्ञान स्वरूपनागि ज्ञान गुणकनाद आत्मवे हेळल्पट्टनु. इदन्ने श्री यामु नेयरु “ अहं बुद्धा परागर्थात् प्रत्यगर्थोहि भद्यते” ऎंदु हेळिरु त्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those who know the real nature of the self, call it the Kshetrajna, that is the person with perceiving ability, who must be different from the field (body) itself 'which is the object of this knowledge'.
 </details>
 </details>
 
@@ -132,6 +159,20 @@ It is true that at the time of perceiving an object like a pot which is differen
 
 धर्मिग्राहक प्रमाणवु यावागलू सत्यवॆंदे हेळलु आगुवदिल्लवु; अदु भ्रम रूपवागियू इरबहुदु; हेगॆंदरॆ इदन्ने मुंदिन वाक्यदिंद व्यक्तपडिसुत्तारॆ; यथा घटा देरिन घटादिगळु वेद्यवादवुगळागि, हेगॆ वेदितावाद मनुष्य हं - ऎंदु व्यवहरिसिकॊळ्ळुव आत्माविगिंतबेरॆयो, तथा - हागॆये, वेद्य भूता चरीरात् - तिळियतक्क शरीरक्किंतलू, वेदिता क्षेत्रज्ञः - तिळियुव नागि ऎंदरॆ ज्ञातवागि क्षेत्रज्ञनॆंदु हेळिसिकॊळ्ळुवनु, अर्थांतर भूतः बेरॆ यादवनु. आदरॆ घटप्रतीतियल्लि, मनुष्यहं ऎंब प्रतीतियिंद तोरुववनु, घटक्किंत बेरॆ ऎंबुदन्नेनो ऒप्पिकॊंडॆवु. आदरॆ ई संदर्भदल्लादरो मनुष्य शरीरक्किंत, आत्मा बेरॆ ऎंदु ऒप्पिकॊळ्ळि ऎंदु बलात्करिसुवहागॆ इदॆ यल्ला ऎंदरॆ घटादिगळन्नु तिळियुव वेदिता, देहवन्नु तिळियुव वेदिता ऎरडू ऒब्बनेयादुदरिंद शरीरक्किंत बेरॆयादवने ज्ञातुवाद आत्मनु, आ आत्मनिगॆ ई देहवु सुखादि अनुभवगळिगागि क्षेत्रवॆनिसुत्तदॆ. ई मरवन्नु तिळिद देहात्म विवेकज्ञानवुळ्ळवनन्नु क्षेत्रज्ञनॆंदु करॆयुत्तारॆंदु मेलिन चााकन आक्षेपक्कॆ समाधानवन्नु हेळि, मूढरिगीग देहात्ममज्ञानवु ऎंदु इदे गीतॆयल्ले मुंदॆ (१५-१०) नॆय श्लोकदल्लि हेळल्पट्टिरुत्तदॆंदु आ श्लोकवन्नु उदाहरि सुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It is true that at the time of apprehending objects hike the pot which are different from the body, the cogniser apprehends the knowing self through a grammatical equation with the body to the effect, "I who am a god, or I who am a man know such things as the pot But, because at the time of experiencing the body he experiences even the body as an object of knowledge, like the pot and other things, thus, "I know this (body) "--the body also, on account of its being the object of knowledge, is a different thing from the knowing self Hence, the ketrajña who is the knower is other than the boy which is an object of knowledge, hke such objects as the pot
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the case of say, a pot, which is different from one's body, if he expresses thus !
+
+'I am a man who sees it' is simulating himself with the body, just the same way he experiences his body as an object of knowledge'.
+
+Thus the object of knowledge is different from the perceiving self- therefore the Field-knower (Kshetrajna)is different from the body or a jar, which is an object of knowledge.
+</details>
 </details>
 
 सामानाधिकरण्येन प्रतीतिस् तु  
@@ -162,6 +203,16 @@ But this knowledge which arises by way of co-ordinate predication is justified o
 चााकनु हेळुवदेनॆंदरॆ-अत्मन भिन्नवाद ऎरडु वस्तु गळिगॆ, घटपटगळिगॆ इरुव हागॆ, सामानाधिकरणवु कूडुवदिल्लवु ऎंदू अभिन्नवादुदक्केनॆ मृतघटः, कुंडलंहिरण्य, ऎंबंतॆ सामानाधिकर इवन्नु कंडिरुवॆवु ; प्रकृतदल्लि देहक्कू आत्मक्कू अत्यंत भिन्नवागिरुवुगळिगॆ हेगॆ सामानाधिकरणवु कॊडुत्तदॆंदु चााकनु आक्षेपिसबहुदॆंदु अदक्कॆ समाधानवन्नु मुंदिन वाक्यदिंद हेळुत्तारॆ. ामानाधिकरन प्रति तिस्तु-नानु मनुष्यनु ऎंब सामानाधिकरण्यदिंद ंटागुव ज्ञानवादरो, वस्तुतः, शरीरस्य - शरीरक्कॆ, गॊत्पादिवत् - गोवु प्रतियॊंदु आकळल्ल अनुसरिसि हेगॆ बरुत्तदॆयो हागॆ, आत्मविशेषण स्वभाव या आताविगॆ यावागलू विशेषणवागिरुवदे मुख्य स्वभाववागिरुवदरिंद, तद पृथक्किद्दे हीगॆ आत्माविगॆ अप्प थक्किद्ध विशेषणवागिरुवदरिंद पपन्ना - सरियादुदॆ; मनुष्यनाद नानु घटवन्नु तिळियुत्तेनॆ ऎंबल्लि मनुष्यनाद नानु ऎंब प्रती तियु न्यायवे. एकॆंदरॆ, ई शरीरवु यावागलू तनगॆ अप्पद्द विशेष वा गिरुवदरिंद मनुष्यहं घटं जानामि ऎंब व्यवहारवु सरियादुदे; मनुष्य शरीरकनाद नानु घटवन्नु तिळियुत्तेनॆंब भाववु. आदुदरिंद उपपन्न वॆंब भाववु. ई समानाधिकरण्य प्रयोगवु तुरु" अश्व मॊदलाद समा सार्थवुळ्ळवुगळल्लि कूडुवदिल्लवु. हागादरॆ ऎल्लि कूरुत्तदॆ ऎंदरॆ जाति व्यक्ति गळल्लू, धरधरगळल्लि कूडुत्तदॆ. आदुदरिंद सा मानाधिकरण्यक्कॆ अबेधवे मुख्यवागिरबेकॆंदु इष्टु मात्रवन्ने तिळियतक्कल्लवु. ऎरडक्कू विशेषण
 
 विशेष्य संबंधविद्दु, विशेषणवु अपृथद्द विशेषणवागि, विशेषणवू विशे व्यवू हीगॆ भिन्नार्थगळुळ्ळद्दागिद्दरॆ, आग सामानाधिकरण्यवु उपपन्नवे ऎंब तात्परवु. हागादरॆ मृतघटः मत्तु कुंडलं हिरण्यं, ई संदर्भदल्लि सामा नाधिकरण्य हेगॆंदरॆ नैयायिकनु अवयवावय विभावदिंद ऎंदु हेळु वनु ; नावुगळादरो कार कारणभावदिंद सामानाधिकरण्यवु ऎंदु हेळु वॆवु. अदु हेगॆ उपपन्ना ऎंबुदन्नु व्यक्तपडिसुत्तारॆ ; हागॆये इंतह ज्ञानशून्यतॆयु, मूढरिगॆ तानु मनुष्यने ऎंब देहात्मभ्रम उंटागलू कारणवागुत्तदॆंदु हेळुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But the cognition by a grammatical equation is explained by the body being really incapable of existing separate from him (the knower of the body), for the reason that the body has the primary character of being an attribute of the self like ox-ness' and other (generic) attributes Therein, because the distinctive form of the knower (or the individual self)20 18 not within the scope of the eyes
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The body forms an attribute (Visheshanam) of the self like 'cowness'of the cow, and the self is characterised by 'a subtle form of knowledge'.
 </details>
 </details>
 
@@ -208,6 +259,24 @@ The knowing self is however unie in being an eternal and subtle form of knowledg
 
 आदुदरिंद प्रत्यक्काद अहमर्थवे आत्मतत्ववु. इदन्ने ई श्लोकवु उपपा दिसितु. इदंशरीरं ई शरीरक्कॆ क्षेत्रवॆंदु हॆसरु ऎंबदागि हेळि, अदरल्लि येवे ऎंबदागि ज्ञानक्कॆ आश्रयनागिरुव ज्ञातावन्नु क्षेत्रज्ञनॆंदु हेळि, योने ऎंबुदरिंदले विषय ग्रहणशक्तिय आत्माविगॆ उंटॆंदू हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+and such other organs of sense and because he can be the object of perception (only) to the mmd refined by yoga, fools see the knower only as of the form of the prakrts on account of the mere presence of the prakrts (in union with him) Hence He (Sri Krsna) will teach later on in the Gita The deluded do not see that (self) which 18 associated with the gunas, whether it is going out or staying or experiencing But those who have the eye of wisdom, see " (XV 10)
+
+**Notes:**  
+619 Sri Sankara says that the body is called the ketra, because (1) it is protected from injury, (11) it is destructible, (111) it is liable to decay and (iv) the fruits of karma are reaped in it as in a field The Doutons derive the meaning of kretra' from the Lord dwelling in it  
+620 This uncommonness of form consists of the soul having such attributes as being eternal, subtle and of the nature of knowledge (T C)  
+621 This is in reply to a possible objection, which may be set out thus When a white ox is cognised, there is cognition of something qualified by whitenoss and oxness. But when one cognises oneself as a man, the cognition is not of the form that he is something qualified by the attribute of the human body On the other hand, the cognition, I am a man', has reference only to a mass of matter qualified by the attribute of hunan-ness The human body, so cognised, is not poroenved to be the attribute of anything else (T C).  
+622 Sri Sankara writes "He who is the Lahetrajha in all the Letras and who is differentiated by the many limiting conditions in the form of Lartran from Brahma down to a clump of grass-know Hum to be (really) free of the differentiation caused by all the limiting conditions and beyond the range of the ideas conveyed by such words as existent and non existent' the purport."
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+This knowledge, however, is not perceptible to the eyes etc., it is within reach of the mind punctuated by Yoga.
+
+Due to the 'prakriti saannidhya' (nearness) the one without knowledge of Prakriti/self, mistakes the body for self.
+</details>
 </details>
 
 तथा च वक्ष्यति --
@@ -250,6 +319,11 @@ Sri Krsna thus declares later on: 'When in identiciation with the Gunas he depar
 (४) मुक्त ब्रह्म मुमुक्षु वेदवचसा - मुक्तात्मर, परब्रह्मन मत्तु, मोक्षार्थिगळ विषयदल्ल, अहं ऎंबदागि वेदोक्तिगळिरुवदरिंदलू, हेगॆंदरॆ मुक्तन विषयदल्लि “ अहमन्नं” “अहमन्नाद ऎंब वेदवाक्कुगळिरुवुदरिंद, परब्रह्मन विषयदल्लि “हन्ताहमिमां तिस्रो देवता अनेन” इत्यादि वाक्यदल्लि “अहं” ऎंब प्रयोगविरुवुदरिंद, मुमुक्षुविन विषयदल्लू “ अहं ब्रह्मास्मि” “मुमुकु प्रव” ऎंबल्ल अहं ऎंब प्रयोगविरुवदरिंदलू, (५) सुत्तोहं नित्यु क्तितः - एतावंतं कालं सुप्लोहं इष्टु कालवु नानु सुखवागि निद्रॆ माडिदॆनॆंब व्यवहार उंटागुवुदरिंदलू, (६) मां नाज्ञाष मित्यपि स्ववपुराद्यज्ञान मात्राश्रयात् - मल गिद्द कालदल्लि नन्नन्नु नानु तिळियदे इद्दॆनु ऎंदरॆ मलगिद्द कालदल्लि नानु ऎंतवनॆंब ज्ञानमात्र विल्लदे इत्ते विना नानु इद्दे इद्दनॆंब स्वरू नानुभववित्तॆंबुदु तोरिबरुवुदरिंदलू
 
 (२) स्वाप प्राप्य निजक्रिया स्मरणतोषि - मलगुवुदक्कॆ मुंदॆ माडिद तन्न क्रियॆय स्मरणॆ इद्दु अदन्नु पुनः हिडिदु पूर्ति माडुवदरिंद सुषुप्ति यल्लि अहमर्थवु नष्टवागदे इरुवदरिंदलू कूड, अहमर्थः-आत्मनु इवॆल्लक्किंत बेरॆयागि विलक्षणनागिद्दानॆंबुदु, स्थिरः - स्थापितवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Later on in the text 15.10, the Lord declares "The ignorant do not perceive the soul departing from or dwelling in the body, due to it being connected with the three Gunas; those who have the eyes of wisdom (jnaana chakshu) see it as different (1).
 </details>
 </details>
 </details>

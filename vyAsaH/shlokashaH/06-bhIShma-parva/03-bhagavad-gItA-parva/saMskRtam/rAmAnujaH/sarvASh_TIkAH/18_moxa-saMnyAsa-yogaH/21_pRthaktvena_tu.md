@@ -62,6 +62,28 @@ explained as differences in jaati, visheshya or the qualified object and guna or
 
 ऎंदु बहुवचनविरुवद रिंदलू जीवबहुत्ववे गीतॆयल्लि उपदिष्टवु. हागॆये श्रुतियल्लि मुक्तदॆशॆ यल्लू जीवबहुत्ववु हेळल्पट्टिरुत्तदॆ. पुरुषोमानस एत्य ब्रह्मलोर्का गमयति, तेषु ब्रह्मलोकॆ सु पराः परवंतोवसन्ति तेषां नपुनरा वृत्ति” (बृ. ८. २. १५) अमानव पुरुष संबंध यावाग उंटायितो, आग प्राकृत शरीर तॊलगि स्वस्वरूपाविर्भावदॊंदिगॆ अप्राकृत शरीर प्राप्तियू अंतवरु दिव्य वैकुंठवन्नु होगि सेरुत्तारॆंदु स्थानविशेषवन्नू हेळि, पराः - निरतिशयानंदशालिगळागि, परावन्नः - श्रेष्ठनाद स्वामियॊंदिगॆ सेरि दवरागि ऎंदरॆ नाथवरागि, वसन्ति - वसिसुवरु, अवरिगॆ नपुनरावृत्ति - पुनरावृत्तियिल्लवॆंदु, इल्लियू बहुवचनविरुत्तदॆ. अंतह बहुवचनवन्नु, “तद्विष्णः परमंपदं सदापश्यनि सूरयः दिवीव चक्षुरा ततं” ऎंबल्ल काणबहुदु. हीगॆ अनेक श्रुतिगळन्नु उदाहरिसबहुदु. आत्मरुगळॆल्ला भिन्न स्वरूपरॆंब दैताभिप्रायवू सरियल्लवॆंदू ई श्लोकदिंद हेळिदंतायितु. ई श्लोकदल्लि ज्ञानं नेत्ति ऎंदु ज्ञानमात्र हेळिरुवदरिंद आत्मा, ज्ञान मात्रवे ऎंदु भाविसुवरु. आदरॆ आ संदर्भदल्लि वेत्ति ऎंब क्रियापदवन्नु मरॆतु हेळुवदागुत्तदॆ. वेत्ति ऎंबुदरिंद ज्ञातृत्ववु बोधितव. आदुदरिंद ज्ञानं वेत्ति ऎंबल्लि परिज्ञा ता वन्नु हेळुवदक्कॆ बदलागि आतन ज्ञानवु नेत्र ऎंदु औपचारिकवागि हेळल्पट्टितॆंदु भाविसतक्कद्दु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+81 But that knowledge which knows through differentiation in all embodied beings various entities of different kinds, know that knowledge to be characterised by the quality of rajas
+
+That knowledge which knows at the time of being qualified for works even the entities known as the solves in all embodied beings, (in Brahmanas and others, as varied through differentiation in the forms of Brahmanas and others, and as being of different kinds, on account of the distinctions of being white, long and so on,77 and as fit to be associated with the fruits and other things related to work- know that knowledge to be characterised by the quality of rajas
+
+**Notes:**  
+877. There are three expressions indicating plurality in this verso-- 'prihakiva', 'nana and prthakvidha TC explains that they refer res pectively to distinctions of class, those of the substantive which here is the self and those of attributes The solves are many the bodies in which they dwell are divisible according to castes or orders of life, and can also be differentiated according as they are fair or dark, tall or short, and so on  
+878 Sri Sankars thinks that dualistic systems are condemned in this verwo and the next  
+879 Sri Sankara takes karya in the verse to stand for a body or an idol He soos hore a reference to the creeds of Jains and others who look upon the soul as of the size of the body, and of gross idolaters and fetish worshippers to whom God is no more than a stone or a piece of wood.  
+880 T. C. refers to a reading' ahaitukar for ahetubah in the verse.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** But that knowledge by which one sees naanaa-bhaavaan prithag-vidhaan all beings / many existences by reason of their individuality, as different types of
+
+Perceiving, as for example, Braahmana in the type of work performed by a Braahmana, and Aathman to be of diverse kinds in different beings, tall, fair etc know that kind of knowledge to be Raajasika.
+
+It does not follow from this that the view of plurality of aathman is being condemned but the 'lack of understanding' is faulted as Raajasa (21).
+</details>
 </details>
 </details>
 

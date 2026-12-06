@@ -41,6 +41,11 @@ This अवतारिके that is the preamble is for slokas starting from �
 
 भु स्वार्थवु :- प्रजापति शब्ददिंद यारु हेळल्पट्टरॆंबुवदन्नु प्रक मतः निर्धरिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+10 In the beginning the Lord of all created beings, having created the creatures along with the sacrifices, said. "By this (sacrifice), may you prosper be this your cow of plenty for (your) desires "118
+</details>
 </details>
 
 ॥3.10॥ "पतिं विश्वस्यात्मेश्वरम्" (तै॰ ना॰ 11।3) इत्य् आदि-श्रुतेर्  
@@ -163,6 +168,32 @@ secondary.Sameway even in future wherever such addressing is seen.
 मूलदल्लिरुव प्रजापति शब्दवु कॆलवरु चतुर्मुखनन्नु बोधिसुत्तदॆंदु अभिप्रायपडुवरु. हागॆ हेळलु कारणवेनॆंदरॆ (१) अंडसृष्टियादनंतर पर मात्मनु मुंदॆ ऎल्ला सृष्टियन्नु चतुर्मुखन मूलक नडॆसुवदरिंदलू, (२) प्रजापति शब्दवु चतुर्मुखनन्नू बोधिसुवदरिंदलू, हागॆ अभिप्रायपडुवरु. आदरॆ चतुर्मुखनू “प्रजाः” ऎंब शब्ददल्ले अंतर्भूतनादुदरिंदलू, आत निगॆ मोक्ष प्रदत्वविल्लदुदरिंदलू, चतुर्मुखनु इल्लि हेळल्पडलिल्लवु. आदरॆ प्रजापति शब्ददिंद एकॆ हेळल्पट्टनु? इन्नु यावुदादरू इतर नामगळि॰द हेळ ल्पडकूडदॆ? ऎंदरॆ, हिंदॆ “प्रजाः सृष्णा” ऎंदिरुवदरिंद अंतह प्रजॆगळिगॆ पति ऎंदरॆ शेषियु ऎंदु तिळिसुवदक्कागि प्रजापति शब्दवे इल्लि समंजसवा दुदु. कृष्णनु ताने परतत्ववादुदरिंद आ भावनॆयिंद अहं ऎंदु एकॆ हेळ बारदित्तु ऎंदाक्षेपिसिदरॆ, ईग आतनु मानुष वेषधारियागि लीलासारथियागिरु वदरिंदलू, इल्लि प्रजाः सृष्टा ऎंदु हेळिरुवदरिंद आ प्रजॆगळिगॆ नियामक नाद स्वामियॆंदु हेळुवदक्कागियू प्रजापतिर बवे इल्लि सर्वसमंजसवादुदु.
 
 प्रजापति शब्दवे श्रुतियल्लि अनेक कडॆगळल्लि निरुपाधिकवागि परमात्मनन्ने बोधि सुत्तदॆ ; चतुर्मुखनल्लि आ शब्दवु औपचारिकवु. (१) “प्रजापतिश्चरति गर्भॆ अंतः”, प्रजापतिः - प्रजॆगळिगॆ शेषियाद श्रीमन्नारायणनु, समस्तर गर्भ - हृदयदल्लि, अंतश्चरति - ऒळगॆ प्रवेशिसिरुत्तानॆंब भाववु (२) “पतिं विश्व स्या तेश्वरं' इल्लियू विश्वस्यपति ऎंबुदरिंद परमात्मने हेळल्पट्टनु. मुंदॆ श्रुति यल्लि 'नारायणं महाजेयं विश्वात्मानं परायणं' ऎंदिरुव भागवन्नु मनस्सिनल्लिट्टु विश्वात्मानं परायणं नारायणमाह ऎंदु प्रयोगिसिरुत्तारॆ. इल्लि नारायणशब्दवन्नु प्रजापति शब्द व्याख्यानदल्लि हेळिरुव अभिप्रायवेनॆंदरॆ, परब्रह्मवन्नु बोधिसुव ऎल्ला शब्दगळिगिंतलू तत्पुरुष बहुवीहि अर्थगळिंद आतन परत्व मॊदलाद सर्व विशेषणगळन्नू बोधिसुव शक्यार्थवु पुरुषसूक्त नारायण सूक्तगळल्लि वेद्यवु. श्री पराशररु सर्वस्वष्टा यारॆंदरॆ हेळुत्तारॆ. जगत्पतिं विष्णुं सर्व स्पष्टार फश्वरम् ऎंदु हेळिरुवदरिंद पुराष्ट्रष्टा प्रजापतिः ऎंबल्लि प्रजापति शब्ददिंद हेळल्पट्टवनु श्रीमहाविष्णुविन अवतारि याद श्री कृष्णने ऎंदु भाविसतक्कद्दु. श्री युधिष्ठिरनु श्री भीष्मरन्नु केळुत्तानॆ एनॆंदरॆ, (१) “कुतस्सष्टमिदं सर्वं जगत्सावर जङ्ग मं। प्रलयेच किव ज्योति तन्मब्रूहि पितामह” सृष्टि प्रळय कर्ता यारॆंबुदक्कॆ उत्तरवु. “नारा यणो जगन्मूर्तिः अरात्मा सनातनः” ऎंबदागि, आदुदरिंदले भीष्मरु युधिष्टिररिगॆ “नमो नारायणेति मन्मर्वार्थ साधकः” ऎंदु अमे पदेशवन्नु माडिदरु. इदन्नॆल्ला मनस्सिनल्लिये प्रजापतिशब्दवु विश्वात्मानं नारायणवाद ऎंब सारवत्ताद व्याख्यानवु, “सर्वभूतांतरात्मा” ऎंदु इन्नॊंदु कडॆयल्ल (सुबाल, ७) हेळिरुवदरिंदलू विश्वात्मनु सह यज्ञॆ सृष्णा ऎंदु हेळिरुवदरिंद यज्ञगळन्नु सृष्टिसिदनु ऎंब हेळिकॆयु यज्ञ विधि गळ, अंतर्गतवाद वेदगळिगू आतनु कारणनॆंब भाववन्नु सूचिसुत्तदॆ. “तस्मा द्यज्ञात्सर्वहुतः ऋचस्सा मानि जज्जिरे” ऎंब श्रुतिवाक्यदिंदद्योतितवु. (३) प्रजापते सभांतेश प्रपद्यॆ इल्लियू प्रजापति शब्दवु चतुर्मुखनन्नु बोधि सुवदिल्लवॆंदू, परमात्मनन्ने बोधिसुत्तदॆ ऎंदू “परमेव नयति न च कार् प्रत्यभिसंधि” ऎंब ब्रह्मसूत्रदल्लि (४, ३. १३) तोरिबरुत्तदॆ. प्रजापति शब्दवु सर्वॆश्वरनन्नु बोधिसुवदरिंद पुरा ऎंदरॆ सर्गकाले ऎंदु व्याख्यान माडिरुत्तारॆ. “सोभिध्याय शरीरात्सा ऎ सकुर्विविधाः प्रजः । अप एव ससर्जादौ तासुवीर्य महासृजत् । तदंड मभवमं सहस्रांशु सम प्रभम् । र्त जज्ञॆ स्वयं ब्रह्मा सत्वलोकपितामहः” ऎंब मनुविन उक्तियु (१. ८.) प्रजॆगळन्नु सृष्टिसबेकॆंदु परब्रह्मवु सज्जल्पिसि, आनंतर अंडोत्पत्तियुंटागि चतुर्मुखनु स्वयं जनिसिदनु ऎंदु हेळिरुवदरिंद प्रजापतियु नारायणने ऎंबुदु व्यक्तवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+As there is the scriptural text beginning with "The Lord of the whole creation "117 (M När XI. 3), the word, ' Prajapats', freed from all limitations, (a e, in its widest connotation) denotes Narayana who 18 the lord of all beings, the creator of all, the soul of all and the supreme, abode In the beginning, at the time of creation, He, the Lord, the Lord of all created beings, beheld all beings, helpless on account of contact proceeding from time immemorial with non-intelligent matter excluded from the distinctions of name and form, dissolved within Himself, unfit to realise the objects of human pursuit and almost inanimate He, the supremely merciful, through a desire to redeem them, placed them in the state of creation (lit created them) along with the sacrifices,118 with a view to the performance (by them) of the sacrifices in the form of His worship (And He) said thus 'By this sacrifice, may you multiply that 18, effect your increase and pros- perity Let this sacrifice yield you the desire called moksha which 18 the highest end of life as also other desires which are in conformity with it "119
+
+How is this 2120
+
+**Notes:**  
+117 Patim vivasya' is here equated to Prajapati In M Nar (I 1) and Chand Up (VIII 14 1), Prajapats', is regarded as meaning the Supreme Self All the four epithets that follow are taken from Upanishadic texts Sar. vegvara' occurs in Brh Up (IV. 4.22) and Mand Up (6). Vsivasya artāram ' may be found in Svet Up (IV 14) M Nar (XI 3) has vivātmānām parāyaṇarh  
+118 T C cites texts from the Purusa-sukla (RV X 90) to show that the creatures are created along with the sacrifices This may be taken to indicate the idea that religion is as old as man  
+119 In the metaphor, the sacrifice is the cow of plenty, the desires fulfilled thereby are her milk From God, the giver of all fruits, those required are taken by the sacrifice and conveyed to the sacrificer In other words, the Lord, when worshipped through sacrifices, gives the desired fruits to the sacrificers (TC)  
+120 This question is really four-in-one (1) How can there be increase for the (immutable) self? (11) How can a sacrifice, done at a particular time bring about a result at a later date? (111) How can sacrifices, described in the scriptures as the means for the attainment of Svarga, etc, become the means for moksa, which can be attained only by true knowledge? (iv) How can ritual which makes for bondage, lead to mokea? Or how can the satisfaction of various worldly desires be in harmony with the quest for mokea? (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** In the beginning of creation, the Lord of all creatures, creating mankind along with the spirit of sacrifice said: 'By this shall you prosper; may this be the cow
+
+The Lord approves nourishment of the body with remnants from sacrifices and not with those which are not remnants.
+
+As per Tait.
+
+Naaraayanuvaaka (11.3), the term Prajaapathi stands for Sriman Naaraayana, the Supreme Lord of all beings, Creator and self of the Universe.
+
+Prajapathi, who was known as 'Puraa' at the time of creation, seeing all beings combined with insentient matter (Prakriti) and having no 'name and form' and merged in him were found unable to attain meaningful ends of human existence.
 </details>
 </details>
 
@@ -330,6 +361,11 @@ Bhashyakarar raises a series of possible objections. If one has to achieve progr
 आगलि अनादियागि कर्मवु अनुसरिसि बंदुदक्कनुगुणवागि करण कळेबर योगवॆंदु अकरिसोण, हागॆ कर्मगळन्नु माडिसिदवनु परमात्मनु; ताने कर्मगळन्नु माडिसि, हीगॆ विषमगळाद सृष्टियन्नुंटुमाडिदरॆ आतनिगॆ दोषवु तप्पिदल्लवल्ला ऎंदरॆ, कर्मानुगुणवागि नडॆयुव व्यापारगळॆल्ला यद्यपि तनगॆ अधीनवागि नडॆदरू, प्रतियॊंदु कर्मवु नडॆयुवाग प्रथम सल्पदल्लि मात्र सर्वॆश्वरनु ई बद्ध जीवनिगॆ स्वातंत्र्यवन्नु कॊट्टिरुवनादुदरिंद, ई पूर्वपक्षवू कूडुवदिल्लवु. शास्त्र वैयर्थ्यवू इल्लवु. इदु कृतप्रयत्ना पेक्षस्तु विहित प्रतिषिद्दा7वैयर्थादि” (२. ३. ४९) ऎंब शारीरक सूत्र दल्लि उपपादितवु. आगलि, प्रळयदल्लि परमात्मनॊंदिगॆ ई चिदचित्तुगळु सूक्ष्म दॆरॆयल्लि इवॆ ऎंबुदु सिद्धानवादरॆ, इदे मोक्षवायितु, इन्नु बेरे पुरुषार वेकॆ ऎंदाक्षेपवन्नु तरबहुदु. सृष्टियाद नंतरवू. परमात्मनु नम्मॊड नॆये इरुत्तानॆ, हागादरॆ इदू मोक्षवागुत्तदो ? मोक्षवॆंदरेनु ? नम्मन्नु बिडदिरुवदु प्रकृतिसंबंधवु ; अदु प्रळयदल्लू उंटु ; सृष्टियल्लि उंटु. आदुदरिंद प्रकृति संबंधवॆंब बेडियु तॊलगि परमात्मनॊंदिगॆ सायुज्यवु मोक्षवु, प्रळयदल्लि उपायानुष्ठानवन्नु माडि, प्रकृतियिंद बिडुगडॆयन्नु हॊंदलु साध्यविल्लवु. ई देवमनुष्य जन्मगळल्लाददरो उंटु. इदन्नु तिळिसुवदक्कागिये प्रळयदल्लि हेगिद्दरॆंदरॆ सकलपुरुषार्थानरा चेतन का याव पुरुषार्थवन्नु साधिसलु अनर्हरागि अचेतन प्रायरागिद्दरॆंदु व्याख्या नवु. ऐहिकवन्नु साधिसिकॊळ्ळ लशक्तरादवरु, इन्नु मोक्षवन्नु साधिसिकॊळ्ळुवरे? इदक्कॆ कारणवेनॆंदु प्रश्निसबहुदु. ई प्रकृतिसंबंधदिंद ईगलू ज्ञा सचवु, आग इन्नू हॆच्चु ज्ञान सचवु ; इंतह ज्ञान संकोच दॆशॆयु हेगॆ मोक्षवादीतु? हीगॆ ज्ञान संकोचविरुव दॆशॆयन्नु नोडि परम कारुणिकनु सुम्मनिरुवने ? आदुदरिंद इंतह स्थितियल्लिरुववरन्नु तन्न
 
 दिव्य दृष्टियिंद कटक्षिसुवनॆंदु तिळिसुवदक्कागि “प्रजास फाक्ष” ऎंब प्रयोगवु, कटाक्षिसि माडिदुदेनु ऎंदरॆ, परम कारुणिक दुज्जि जीवयिषया स्वराधनभूत यज्ञनिर्वृत्तये यज्ञॆ हतास्सष्टा उवाच” अवरु गळु साधनानुष्ठानमाडलु योग्यवाद तन्न आराधनरूप यज्ञगळन्नु नडॆसलॆंदु यज्ञगळॊंदिगॆ अवरन्नू सृष्टिसिदनॆंदु भाष्यवु. प्रजापतिय हीगॆ सृष्टिसिदुदू अल्लदॆ, मॊदलु सृष्टिसिद चतुर्मुखादि प्रजॆगळन्नु कुरितु उपदेशिसुत्तारॆ. आ उपदेशवु यावुदॆंबुदन्नु उत्तरार्धद मूलक व्यक्त पडिसुत्तारेनॆंदरॆ :-आनेन यज्ञन - पूर्वार्धदल्लि बहुवचनविद्दरू जात्येकवचनाभिप्रायदिंद एकवचनवु, ई यज्ञदिंद, प्रसविष्यं ऎंदरॆ
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Supremely compassionate that He is, wanting to revive them created them together with sacrifices which could be performed as part of His worship. He said: 'By this sacrifice you shall prosper, multiply and prosper and let it fulfil your supreme want viz. Moksha and all other wants related to it (10).
 </details>
 </details>
 

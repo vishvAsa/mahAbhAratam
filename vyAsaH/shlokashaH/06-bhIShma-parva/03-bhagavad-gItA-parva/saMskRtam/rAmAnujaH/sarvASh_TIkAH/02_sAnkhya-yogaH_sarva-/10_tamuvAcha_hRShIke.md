@@ -31,6 +31,22 @@ Sanjaya said Thus, the Lord, the Supreme Person, introduced the Sastra regarding
 
 मोक्षयिस्वामि ऎंदु पूर्ण माडल्पट्टिरुत्तदॆंदु इदरिंद हेळिदंतायितु. हिंदॆ अस्य मोहो न शाम्यति ऎंदु हेळिदरु. आ मोहवॆंथाद्दॆंदु तिळिसु त्तारॆ. मोह हेगॆंदरॆ, ऒंदुसल बेर आत्मा ऎंब फ्रानिरुव हागॆ प्रकटिसुत्तानॆ; नन्न गुरुगळाद आचार्यरादवरन्नु नानु कॊल्ललारॆनॆन्नुवद रिंद, अवरल्लिरुव आत्मरुगळु यावागलू गुरुगळे आचार्यरे, संबंधिकरे ऎंदु हेळुवदरिंद देहात्मभ्रांतियन्नु प्रकटिसिदनु; नानु राज्यवन्ननुभवि सिदरेनु, अवरु अनुभविसिदरेनु ऎंदू, मत्तु अवरु नन्नन्नु कॊल्लुवदक्किंत नावु सायुवदे परम श्रेयस्सु ऎंदू हेळुवाग देहातिंक्‌ आत्मज्ञान उंटॆंदु तोग्रडिसिरुत्तानॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(GS 5)25
+
+10 Then O Dhrtarastra (descendant of Bharata), Si Krsna (Hrsikesa) said these words, as if malingly to him (Arjuna), who was desponding between the two armes
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (2.10):** fight" and fell silent
+
+descendant of Bharatha, Dhritharaashtra, following words were spoken by Sri Krishna to Arjuna who was thus grieved between the two armies, as if smiling.
+
+To Arjuna, who had surrendered to the Lord having lost his courage due to love and pity in a wrong scenario, who, despite war being the highest duty for warriors, thought it to be unrighteous, Bhagawaan, the Supreme Lord introduced the subject of Vedaantha shaastra eoncerning self to him - sensing that his delusion would not vanish unless the 'knowledge of the real nature of the self' was imparted to him; thus to Arjuna with the misplaced love and compassion leading to seeing unrighteouness in the righteousness, grief-stricken and to the one who had surrendered to the Lord, this shaastra was propounded.
+</details>
 </details>
 
 तद् उक्तम् --
@@ -109,6 +125,11 @@ When one does Sharanagati, HE does not see दोष or गुण. So HE is not 
 
 अर्जुननु सोदरत्तॆय मगनागि इब्बरू स्नेहितरादुदरिंद परिहासादिगळु युक्तवादुदरिंद श्रीकृष्णनु प्रहर्स - नक्कु माताडुत्तानॆंदागलि समाधान हेळबहुदु. अथवा नयो ऎंदल्लवे निन्न सङ्कल्पवु, आ सल्पवु सुतरां नडॆसुवदिल्लवु ; निन्न कैयल्ले युद्धवन्नु माडिसुत्तेनॆंदागलि नक्किरबहुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The Supreme Person addressed the following words, as it were smilingly, looking at Partha (Arjuna), who was thus overpowered by sorrow arising from ignorance about the real nature of the body and the soul, who was (nevertheless) speaking about duty which is based on knowledge of the soul as distinct from the body, who (in this manner) was possessed of contradictory qualities, and who suddenly became mactive between the two armies that were preparing to fight The meaning is that He (Sri Krsna), as if He spoke in jest, addressed
+</details>
 </details>
 
 परिहास-वाक्यं वदन्न् इव आत्म-परमात्म-याथात्म्य--तत्-प्राप्त्य्-उपाय-भूत-  
@@ -146,6 +167,19 @@ Sri Krsna said, as if in ridicule, to Arjuna the words beginning with, 'There ne
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 शास्त्र बोधवु ऎल्लिंद ऎल्लियवरॆगॆ ऎंदरॆ ऎरडनॆय अध्यायद १२नॆय श्लोकवाद नवाहं ऎंबुदर मॊदलु “माशुचः” ऎंब हदिनॆंटनॆय आध्यायद ६६ नॆय श्लोकांत्यदवरॆगू ऎंदु हेळिदरु. अल्लि एनु हेळल्पट्टितु ऎंदरॆ कर्म योग ज्ञान योग भक्तियोगगळ विषयवॆंदु हेळिरुत्तारॆ. इल्लि भरन्यासवु हेळल्पडलिल्लवो ऎंदरॆ “सत्वर्धा” ऎंब ६६नॆय श्लोकवु प्रकृत इल्लि हेळ ल्पडुव भक्तियोगाज्यकवाद शरणागतियन्नु उपपादिसिदरू, मिक्क श्रुति, स्मृतिगळिंदलू, रामायणादि इतिहासगळिंदलू, भगवच्छास, पाद्मपुरा णादि अनेक शास्त्रप्रमाणगळिंदलू मंत्र रत्नगळिंदलू, संध्यावंदनादि मंत्रगळि॰दलू उपपादितवाद भरन्यासवन्नू प्रकाशपडिसुत्तदॆ. ई विषयवु विस्तरवागि “सत्वर्धा” ऎंब श्लोक व्याख्यानदल्लि उपपादिसल्पडुवदु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(to Arjuna) the words beginning with,27 "It is not at all that I once did not exist" (11 12), and ending with "I shall free you from all sins, do not grieve" (XVIII 66)-(words) which included in their scope the essential nature of the self and the Supreme Self, as also the way (yogas) of works (karma), knowledge (jana) and devotion (bhakti) which constitute the means for their realisation
+
+**Notes:**  
+27 Sri Sankara regards II 11 as starting the sastrac teaching S11 Ramanuja's view is that II II is intended to arrest attention by sarcasm, so as to prepare the way for the teaching to be begun in II 12
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, to Arjuna who was not having the knowledge of the real nature of the self and was grief-stricken due to ignorance concerning the real nature of the body and self despite which he was speaking about duty as if he had the knowledge that self is distinct from the body and suddenly appearing to be inactive and standing between the two armies, the Supreme Lord spoke, as if smiling, the following words: in text 2.12 (to follow) 'there never was a time I was not right upto text 18.66 declaring' I shall free you from all the sins; grieve not' - the texts appearing in the middle of these propound the nature of self (jivaathma) and the Supreme Self (paramaathma) and the paths viz karma (work), knowledge (jnaana) and Bhakti (worshipful devotion), which comprise the means for achieving the highest spiritual goal'. [Sri Yaamunaachaarya : has said 'For the sake of Arjuna whose mind was perplexed by 'misplaced love and compassion' besides the delusion that dharma (righteousness) was adharma (non-righteousness) and who surrendered to Sri Krishna, the shaastra was introduced] (9-10).
 </details>
 </details>
 </details>

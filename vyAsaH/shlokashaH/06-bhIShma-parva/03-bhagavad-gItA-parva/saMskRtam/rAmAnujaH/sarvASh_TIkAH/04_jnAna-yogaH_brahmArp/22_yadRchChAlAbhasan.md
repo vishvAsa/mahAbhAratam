@@ -87,6 +87,18 @@ Content with whatever chance may bring for the maintenance of the body;
 
 द्वंद्वातीक ऎंदरॆ याव त्साधन समाप्ति अवर नीय शीघ्र. ( इदि सहः - कर्मसाधनॆयु समाप्तियन्नु हॊंदुववरॆगू तप्पिदल्लवाद शीतोष्ण मॊदलाद सुखदुःखगळन्नु सहिसुववनागि, हिंदॆ गीता २.१४ रल्लि “माता स्पर्शास्तु” ऎंबल्लि हेळिदभिप्रायवे इल्लि सूचिसल्पट्टितु. विमत्सर' ऎंदरॆ आनिपनिपात हेतु भूतकर्म निरूपणीन परेषु निगतमत्सर, अनिष्टवादुदु उंटागु पुडक्कॆ कारणभूतवादुदु तन्न प्रारब्ध कर्मवु ऎंदु हेळुवदरिंद आ अनिष्टक्कॆ कारण रागि तोरुव इतररल्लि होगल्पट्ट मात्सर्यववनु, समस्सिद्दाव सिद्ध च ऎंदरॆ युद्धादि करसु जयादि सिद्धसिद्ध समचित्त8 - युद्धवे मॊद लाद कर्मगळल्लि जयवे मॊदलाद सिद्धियागलि असिद्धियागलि उंटादरू मनस्सु परितापादिगळन्नु हॊंददॆ समवागिरुव मनस्सुळ्ळवनु, ई अभिप्रा यवु हिंदॆयू “ सुखदुःखे सवेकृता” ऎंब (२. ३८.) शोकदल्ल, “सिद्ध, ऎंब (२. ४८) कद उपप दितवु, सिद्धान सिद्दच ऎंदु सामान्यवागि हेळल्पट्टिद्दरू, क्षत्रियनाद अर्जुननिगॆ उपदेशि सुव प्रकरणवादुदरिंद युध्यादि कसु जयादि सिद्ध सिद्यो ऎंदु भाष्यवु. आदरॆ ब्राह्मणादि इतररिगू अन्वयिसुवदक्कागि, आदिशब्द प्रयोगवु. करॆवकृत्यापि - कृत्यापि ऎंबुदु कर्मवन्न पेक्षिसुत्तदॆ. आदुदरिंद कव कृषि ऎ॰दु व्याख्यान माडिरुत्तारॆ, कर्मयोग॰तर्गत उरीरादि कर्मग ळन्नु माडिदरू कूड, ज्ञाननिष्ठांविनापि - ज्ञानयोगद निष्ठॆयिल्लदिद्दरू कूड, ननिबध्यते ऎंदरॆ न संसारं प्रतिपद्यते - पुनः संसारवन्नु हॊंदु वदिल्लवु. आत्मयापात्मस्वरूप ज्ञानद महिमॆयिंद, ई कर्मयोगारंभ कनु शरीरधारणॆगॆ बेकाद वस्तुगळन्नु देवरु कॊट्टिद्दरल्ले तृप्तनागि, इन्नू बेकु, इन्नू बेकु ऎंब दुराशॆ क्षेशगळिगॆ ऒळगागुवदिल्लवु. इदन प्रवृत्तिगळल्लि कॆलवु अनकूलवागियू कॆलवु प्रतिकूलवागियू परिणमिसुवुवु. इवुगळु हेगॆ परिणमिसिदरू सहिसिकॊळ्ळुवरु यार मूलक रागियागलि प्रतिकूलवाद अनिष्टवु प्रप्तवादरू तन्न प्रारानुगुणवागि उ ायनु तिळिदवनागि आ अनिष्टक्कॆ हेतुभूतरादवरल्लि मात्सर्यविल्लदे इरुवनु, मत्तु अदरिंद तप्पिसिकॊळ्ळलु याव प्रयत्नवो अदन्नु माडुवनु सूर्यन तापवु हॆच्चा दाग सूर्यन मेलॆ कोपिसि फलवेनु ? अदर निगागि चित्रवन्नु हिडिदु कॊळ्ळुवदु हेगॆ युक्तवो, हागॆये इतररिंद ननगॆ तॊंयादरॆ, अदक्कॆ कारणवु नम्म प्रारब्ध कर्मनादुदरिंद अवरन्नु द्वेषिसदॆ, अवनिगॆ प्रतीकारवन्नु माडदे, अदरि॰द तप्पिसिकॊळ लु यत्निसुवनु, कार्यसिद्धि युगलि उंटागदॆ इरलि समचित्तनागिरुवनु. हीगॆ कर्मयोगदल्लि प्रवर्तिसिदवनिगॆ कर्मयोगा
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+22 Being satisfied with whatever is obtained by chance rising above the pairs of opposites free from hostile feelings towards others, remaining the same in success and failure, he is not bound even after having done (work)
+
+Being satisfied with whatever is obtained by chance (ie, without deliberate effort) for sustaining the body; rising above the pairs of opposites, that is, bearing with the unavoidable cold and heat and similar things (e, similar pairs of opposites) until the means (of karma-yoga) is gone through completely, free from hostile feelings, that is, being devoid of hostile feelings towards others by looking at his own karma as the cause of the occurrence of what is disliked, remaining the same in success and failure, that is remaining in the same state of mind with reference to success like triumph in war and such
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Content with gain which comes of its own accord, rising above the pairs of opposites, free from ill will balanced in success and failure, though he acts, he is not bound.
+</details>
 </details>
 
 **विमत्सरो** ऽनिष्टोपनिपात-हेतु-भूत--स्व-कर्म-निरूपणेन परेषु विगत-मत्सरः,
@@ -156,6 +168,21 @@ such a person 'is not bound,' i.e., he does not fall into Samsara, though devote
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ २१, २२, २३ ई मूरु श्लोकगळ मूलक आत्मयाथात्म ज्ञानद महिमॆयू अदरि॰द तात्कालिक मत्तु उत्तरोत्तर उंटागुव प्रयोजनगळॆल्ला उपपादिस ल्पट्टवु. स्यमंत - तीर्थदल्लि वसुदेवनु अल्लि नॆरदिरुव ऋषिगळन्नु कुरितु प्रश्नॆ सुत्तानॆ एनॆंदरॆ... "कणाकर निरारो यथास्वान्नस्त्र दुच्च तां" कर्मदिंद ऎंदरॆ कर्मयोगदिंद कर्मनाशवु, भक्तियोगवाद उपायानुष्ठानक्कॆ प्रति बंधकगळाद प्राचीन कर्मगळ नाशवु हेगॆ उंटागुत्तदो अदन्नु नमगॆ दय माडिउपदेशिसतक्कद्दु, ऎन्नलु, अदक्कॆ खुषिगळु “अयं स्वस्थयनःपना' इदीग श्रेयः प्रापक मार्गपु, अदु यावुदॆंदरॆ,-“यच्छद्ध यात्तवित्तेन शुक्लने जैत पूरुषः” शुद्धवागि आर्जिसिद धनदिंद ऎंदरॆ परपीडादिगळिल्लदॆ धर्मदिंद संपादिसल्पट्ट धनदिंद परम पुरुषनन्नु श्रद्धॆयिंद आराधिसोणवु यावुदो अदु ऎंदु उपदेशिसिदरु. भागवत दशमस्कंध ८४नॆय अध्यायवन्नु नोडि; आदुदरिंद आत्म याथात्म ज्ञानदिंद परम पुरुषाराधन रूपवाद यज्ञगळुळ्ळ कर्मयोगवन्नु फलाभिसंधिरहितनागि अनुष्ठिसिदरॆ उपायानुष्ठा नक्कॆ प्रतिबंधकगळाद पापगळॆल्ला तॊलगि उपायनिष्पत्तियुंटागि अनिष्ट निवृत्ति यॊंदिगॆ इष्ट प्राप्तियुंटागुत्तदॆंदु ई मूरु श्लोकगळिंदलू हेळल्पट्टवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+things and failures (therein), one is not bound, that is, does not get into samsara, even after having done work (s e, karma-yoga) only and even without the discipline of knowledge 104
+
+**Notes:**  
+194. The discipline of knowledge is that described in Chapter II which is independent and has to be preceded by karma-yoga (TO)  
+195 Sri Sankara understands by mukta' one who is freed from the dualism of dharma and adharma  
+196 Sri Sankara interprets to mean fruits or results'. "perishes with its fruits " Agra' is taken
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Happy and content with the gain that comes of its accord for sustaining the body, rising above the pairs of opposites like heat / cold, etc till the end of the practice of Karma Yoga; 'vimathsaraha' meaning free from ill-will towards others and thinking that any adversity results from his own Karma, balanced in success and failure, in war etc- such an one is not bound (meaning, will not fall back into samsaara) though devoted to only Karma Yoga without any special practice of Jnaana Yoga (22).
 </details>
 </details>
 </details>

@@ -77,6 +77,24 @@ The term Guna figuratively represents effects. The self (in Its pristine nature)
 
 आदरॆ ई महर्षिये श्रीमद्भागवतदल्लि (३.२७,१) “प्रकृतिस्को पि पुरुषो नाज्यते प्राकृतै र्गुणैः” ऎंदु हेळिरुवदू इल्लि प्रकृतिसो हि पुरुषो भु प्रकृतिर्जा गुर्णा” ऎंदु हेळिरुवदू, परस्पर विरुद्ध वागि तोरबहुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+21. Indeed, the self, seated in the prahrt, experiences (the effects of) the qualities born of the prakti
+
+The word, 'quna' (quality), stands figuratively for its effects The self, whose experience of itself, by itself, consists solely of happiness, enjoys, that 18, experiencos, when seated in the prakrt, that is, when in association with the prakṛts, the qualities born of the prakrts, that Is, the pleasure and pain and other things, which are the effects of saliva and other gunas and which have for their special cause association with the prakti
+
+He (Sri Krsna) then speaks of the cause of (the self's) association with the prakti
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Figuratively 'guna' stands for 'effects'.
+
+In the unspoiled, pure state the self experiences, Itself by Itself, which is nothing but joy.
+
+However when united with Prakriti, It experiences qualities emanating from Prakriti, viz pleasure and pain etc, the effects gunas like Sattva, Rajas and Tamas (21a).
+</details>
 </details>
 
 प्रकृति-संसर्ग-हेतुम् आह --
@@ -92,6 +110,11 @@ He explains the cause of conjunction with the Prakrti:
 
 स्वानुभवैक-तानस्य वैषयि-सुख-दुःखोपभोगे प्रकृति-संसर्गो हेतुर् उक्तः;  
 परिशुद्धस्यात्मनः सो ऽपि प्रकृति-संसर्गः कथम् इति शङ्काम् अनन्तरं परिहरतीत्य् अभिप्रायेणाह -- **प्रकृति-संसर्ग-हेतुम् आहे**ति।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+21 The cause for us births in good and enl bodies is its attach- ment to the gunas (of the prahrt)
 </details>
 </details>
 
@@ -139,6 +162,20 @@ The self, settled in a series of bodies of divinities, men etc., which are modif
 भाष्यार्थवु:-श्लोकार्धवु चन्नागि व्यक्तवागुवदक्कागि तात्पर्यवन्नु प्रथमतः तिळिसुत्तारॆ. पूपूर प्रकृति परिणामरूप देवमनुषा दि योनि विशेष स्थितः अयं पुरुषः - मॊदलु मॊदलु प्रकृति परिणाम रूपगळाद देव मनुष्यादि जन्मगळन्नु हॊंदिद ई जीवात्मनु, तत्तनि प्रयुक्त सत्यादि गुणमयेषु - आया योनिगळल्लि जनिसिद मूलकवागि उंटागुव सत्व, रजस्तमोगुणमयगळाद, सुखादिष - सुख दुःखगळल्लि, सः- सण्णवुळ्ळवनागि, तत्साधन भूतेषु-आ स खदुःखादिगळिगॆ साधनरूपगळाद, पुण्य पानकरसु प्रवरते- पुण्यपापकर्मगळल्लि प्रवर्तिसुत्तानॆ; ततः- अनंतर दल्लि तप्पुण्यपाप फलगळ अनुभवक्कागि, सदसदॆनिसु - ऎंदरॆ साध्य साधु योनिषु - ब्राह्मणादि उचितगळाद, श्वानसूकरागि नीच जन्मगळल्लि, जाय
 
 ते - हुट्टुत्तानॆ ; ततश्च . अनंतरदल्लि, करारभते - कर्मगळन्नु आरंभिसि नडॆसुत्तानॆ ; ततत्त्व - अनंतर अदर फलवागि, जायते - हुट्टुत्तानॆ. करानु गुणवागि जन्मप्राप्तियु, पुनः सुखदुःखानुभवगळिगागि कर्मगळल्लि प्रवृत्तियु, अनंतर मरणवादनंतर तानु माडिद सुकृत दुष्कृत कर्मगळिगनुसारवागि पुनः देह प्राप्तियू, सुखदुःखगळन्नु अनुभविसुवदक्कनुगुणवागि प्रवृत्तियल्लि सण्ण वू, विधि विहितं बुद्दि रनुसरति ऎंदु हेळिरुवहागॆ प्रवृत्तियू सुख दुःखरूप फलानुभववू, हीगॆ चक्राकारवागि नडॆयुत्तदॆ ऎंब तात्परदिंद “पूरै पू” वॆंदारंभिसिद वाक्यगळु. उत्कृष्ट निकृष्ण जन्मगळ प्राप्तिय विषयदल्लि श्रुतियु हेळुत्तदेनॆंदरॆ, “तद्य इह रमणीय चरणा अभ्या शो ह यत्ते रमणीयां योनि मापर, ब्राह्मणनिं ना क्षत्रिय योनिं वा वै योनिं ना.... अथय इह कपूय चरणा अभ्या शोह यत्ते कपूय योनि मापर्र श्वयोनिं वा सूकर योनिं ना चंडाल योनिं ना ऎंबदागि (छां. ५. १०, ७) निराणानंतर धूमादि मार्गदल्लि भूत सूक्षादिगळॊंदिगॆ होद आत्मवु, मेघदल्लि सेरि कॊंडु अनंतर मळॆयल्ल, अनंतर ब्रह्मादि सस्यदल्लि प्राणिय आहारदल्लि सेरि रेतस्सु नॊंदिगॆ स्त्रीप्रजॆ रु गर्भवन्नु सेरि जन्मवन्नॆत्तुत्तारॆंदु हेळि, ईग रमणीय चरणरु, ऎंदरॆ सुकृतकर माडिदवरु यारो अवरु उत्स स्वगळाद, ब्राह्मण क्षत्रिय वैश्य जन्मवन्नॆ तुतारॆंदू, हागल्लदॆ दुष्कृति गळादवरु, नायि, हंदि चंडाल मुंताद निकृष्ट जन्मवन्नु हॊंदुवरॆंदु हेळल्पट्टिरुत्तदॆ. इदु हिंदॆये हेळल्पट्टिरुत्तदॆ. ई संदर्भगळल्लि कॆलवु शस्त्रागळु तप्पिद्दल्लवु. हेगॆंदरॆ-करगळिगॆ अनुसारवागि सुखदुःखानुभवगळिगागि देह प्राप्तियॆंदू उपपादिसल्पट्टिदुदरिंद अन्नोन्या श्रय दोषवू देहक्कॆ कारण कर, करक्कॆ कारण देह, हीगॆ हेळुत्ता होदरॆ अन * स्थादोषवू उंटागुत्तदल्ला ? इदक्कॆ समाधान हेगॆ? ऎंदरॆ बीजाणु न्यायद हागॆ बीजदिंद वृक्षवे,? वृक्षदिंद बीजवे? ऎंब तर्कदल्लि, हेगो हागॆ, कर संबंध प्रकृति संबंधगळु, जीवनिगॆ अनादियागि उंटागिवॆ ऎंदू संसारित्वक्कॆ चक्रभ्रमण रूपदल्लि पुनः पुईः प्राप्तवागुत्तवॆंदु तिळिसुवद क्कागि पूरपूर प्रकृति परिणामेत्यादि प्रयोगवु; ऎरडनॆय शब्दवे नॆ॰दरॆ? करॆगळिगनुगुणवागि शरीर प्राप्तियु, शरीर प्राप्तिगॆ अनुगुणवागि करप्रवृत्तियु; हीगिरुवाग जन्मसन्मतिगळु उंटागलेनो कारणवन्नु ग्रहिस बहुदु. उच्च नीच जन्म प्राप्तिगळिगू, इंतह संसारित्व दशॆयन्नु कळॆदुकॊळ्ळु वदक्कू, मार्गगळु हेगॆ? अथवा संसार दशॆयु ऎंदिगू तप्पिद्दल्लवे ? ऎंदरॆ सुकृत परिपाकद मूलक देव मनुष्य शरीरगळु प्राप्तवादाग ईतनिगॆ सत्व श्वरनु दयपालिसिरुव शास्त्र मत्तु विवेकजन्य ज्ञानगळ मूलक, सल्पिसि प्रवृ तिगळन्नु हॊंदबहुदु; इंतह सल्प प्रयतनगळल्लि ईतनन्नु स्वतंत्रनागि
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This self, placed successively in the bodies of different boings like the gods, men etc, which are in the form of modifications of the prakrts, becomes attached to such things as pleasures and pains,679 arising from
+
+• But
+
+the sattva and other qualities associated with each one of these bodies, and hence engages its. If in works of virtue (punya) and an (papa) which constitute the means for thesc (pleam res etc.). Then, for the purpose of experiencing the results of virtue and sun ansing from these (acts), it is born again in good (sat) or evil (asat) bodies. Then it begins activities and thereby is born again As long as it does not develop freedom from arrogance and such other qualties which are the means of realising the self, so long it remains in samsara There- fore, this has been said that its attachment to the gunas (of the prakrts) Is the cause of its birthe in good and evil bodies
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+of Explaining the cause of union with Prakriti- Arising out of transformation of Prakriti resulting in the bodies of devas, man etc and having been connected to respective gunas the wombs It (self)becomes associated with pleasure, pain etc and thereon conducts good and sinful deeds which cause happiness, misery etc. It keeps on taking birth until It can develop qualities like modesty etc, which are the 'means' for self-realisation - till then samsaaric entanglement continues (21b).
 </details>
 </details>
 
@@ -195,6 +232,13 @@ Thus, it has been declared here that attachment causes births in good and evil w
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 करुणा सागरनिगॆ “नम द्वेषोस्ति” ऎंदु हेळिरुव हागॆ, यारल्ल द्वेषविल्लवु; ऎल्लरू तन्नन्नु बंदु सेरलि ऎंब उदार स्वभावनु. “तदिदमुक्तम् - “ कारणं गुणस इत्यादि-ई अभिप्रायगळन्न ल्या तिळिसुवदक्कागिये कारणं गुणसंगोस्य ऎंब उत्तरार्धवु प्रस्तुतवॆंदु भाविसतक्कद्दु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+680 Bee Ch. Up (V 10 7) (T C)  
+681. Upadracht 18 one who observes (and impels) some one else to work, himself unengaged in work Anemastr is one who permits activity after it has begun (T C)
 </details>
 </details>
 </details>

@@ -55,6 +55,11 @@ This enemy has been slain by me, powerful as I am.
 owerful.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+14 "This enemy has been killed by me
+</details>
 </details>
 
 **अपरान् अपि** शत्रून् अहं शूरो धीरश् **च हनिष्ये**।  
@@ -83,6 +88,11 @@ I shall slay other enemies also - I who am heoric and valiant.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु- ईश्वरोहं ऎंदरॆ स्वाधीनोहम् - तनगॆ ऎल्लवन्नू अधीनवागिवुळ्ळवनु ; इदर तात्परवन्नु व्यक्तपडिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Others too I shall kill
 </details>
 </details>
 
@@ -131,6 +141,22 @@ After telling that the asuras (means those who do not follow shastra) say इष
 अहं भोगी - स्वत एव अहं भोगी, न अदृष्टादिभिः – Bhogee means भोगसामर्थ्य - capability to experience. अहं भोगी means by myself and not due to the nature of dharma. सिद्धः अहम् - स्वतः सिद्धः अहम्, न कस्माच्चिद् अदृष्टादेः – सिद्धः means ज्ञानाद्यतिशयसंपन्नः - I have great knowledge etc. is the meaning. Or it may mean that I have attained all my desires.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This enemy has been killed by me who am endowed with strength Other enemies, also, I who am heroic and of unfailing valour, shall kall of what use here is the help of destiny, which has been invented by those of dull minds and the weak?
+
+14 I am the lord, I am the enjoyer, I am endowed with extra- ordinary powers, I have strength, I have happiness"
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** That enemy has been killed by me; and I shall kill others also. I am the Lord of all, the enjoyer of all power; I am successful, powerful and happy.
+
+Powerful that I am, I killed this and shall kill others too.
+
+Weak people imagine destiny and I have no use for it.
+</details>
 </details>
 
 तथा च -- **ईश्वरो ऽहं** स्वाधीनो ऽहम्, अन्येषां चाहम् एव नियन्ता।  
@@ -163,6 +189,16 @@ Similarly: I am 'the lord,' viz., I am independent, and I am also the ruler of o
 
 अन्य (पा॰चा हमेव निया- इतररिगू कूड नाने नियमिसुववनु ; समस्त नियत्ववू तन गेने उंटॆंदु भाविसुववनॆंब भाववु. अहंभोगी ऎंदरॆ स्वत एव अहं भोगी ना दृष्टादिभिः - नाने सत्व विध भोगगळन्नू संपादिसिकॊंडु भोगि सुव सामर्थ्यवन्नुळ्ळवनु. अदृष्टवे मुंतादवु कानुगुणवागि प्राप्तवागुवद रिंद भोगियल्लवु ; इल्लि आदिपददिंद दैवानुग्रहवु बोधितवु ; कल्मफल दैव सङ्कल्पगळु कारणवल्लवु, स्वप्रयत्नदिंदले भोगियु ऎंब भाववु ; सिद्रोह ऎंदरॆ स्वतस्सिद्रोहम् - ज्ञानादि सातिशयगळ संपन्नॆतॆगॆ नाने कारणनु, अथवा समस्त मनोरथ सिद्धियुळ्ळवनु; न कसाचि ददृष्या देः - मत्याव अदृष्ट मॊदलादवुगळिंद संपन्ननेनू अल्लवु ; तथा - हागॆये, स्वत एव बलर्वा - तानागिये बलिष्ठनागिद्देनॆ ; आदुदरिंद स्वत एव सुखी - स्वप्रयत्न दिंद स्वतः - इन्नु याव कारणदि॰दू अल्लदॆ सुखियागिरुवॆनु. भोगी एनु : सुखी एनु ; पुनरुक्तियागुवदिल्लवे ऎंदरॆ मनोरथवन्नु हॊंदुवदु भोगवु ; आ भोगदिंदुंटाद फलवु सुखवु, आदुदरिंद अन्वयवु हेगॆ? ऎंदरॆ सत्ववू तनगॆ अधीनवागि ईश्वरनादुदरिंद, भोगपदार्थगळन्नॆल्ला हॊंदिदव नागि, ऎंदरॆ भोगियागिरुवदरिंदलू, तानु बलिष्ठनागि ऎल्लवन्नू साधिसिकॊंडि रुव संपन्नतॆ इरुवदरिंदलू, नाने सुखियु ऎंब भाववु; हेतुफलरूपदल्लि अन्वयिसुवदरल्लि स्वारस्यवु उ॰टॆ॰बुदु तोरिबरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I am the lord that is, I am absolutely independent, and I am also the controller of others I am the enjoyer that is, I am the enjoyer of my own accord, and not with the help of destiny or any such thing I am endowed with extraordinary powers that 18, I am of my own accord endowed with extraordinary powers, and not on account of a certain destiny or such other cause Similarly, I have strength by myself, and have happiness by myself
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Likewise 'eeshwaroham' meaning that I am the lord, and ruler of others.
+</details>
 </details>
 
 **अहं भोगी** स्वत एवाहं भोगी; नादृष्टादिभिः।  
@@ -185,6 +221,11 @@ I am the 'enjoyer,' viz., I am the enjoyer through my own powers, and not throug
 अहं भोगी - स्वत एव अहं भोगी, न अदृष्टादिभिः – I am an enjoyer purely by my own efforts and not by n efforts and not by any adrushta and other things.
 
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Ahambhogi' and siddoham' meaning I am the enjoyer and am self-made.
+</details>
 </details>
 
 **सिद्धो ऽहम्** -- स्वतः सिद्धो ऽहं न कस्माच्चिद् अदृष्टादेः।  
@@ -205,6 +246,18 @@ I am 'successful,' viz., I am successful by myself and not through any destiny e
 
 सिद्धः अहम् - स्वतः सिद्धः अहम्, न कस्माच्चिद् अदृष्टादेः – I am a a success ss because of myself and not because of adrushta and others.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+794. Like unusual wisdom, etc Or' nddka' may mean one who has attained his desires (TC)  
+795. Their interest in religious works such as sacrifices is due to the desire to show themselves off as pious and to win honour (7 0.).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+My success does not owe to any destiny and by myself I am strong and happy (14).
 </details>
 </details>
 

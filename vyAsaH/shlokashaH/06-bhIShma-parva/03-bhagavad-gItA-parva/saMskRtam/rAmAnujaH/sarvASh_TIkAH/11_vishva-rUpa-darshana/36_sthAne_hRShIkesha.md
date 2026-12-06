@@ -47,6 +47,7 @@ Arjuna said: 'Sthane' means rightly or it is but proper.
 
 भाष्यार्थवु :- मुंदॆ तानु नोडिद विषयवु युक्तवादुदॆंदु मॊदलु प्रतिज्ञा वाक्यरूपदल्लि अर्जुननु ई “ स्थानेहृषीकेश ” वॆंबश्लोक दमूलकवागि, तिळिसुत्तानॆ.
 </details>
+
 </details>
 
 यद् एतद् युद्ध-दिदृक्षयागतम् अशेषं देव-गन्धर्व-सिद्ध-यक्ष-विद्याधर-किन्नर-किम्पुरुषादिकं **जगत्**  
@@ -79,6 +80,20 @@ It is but proper that the whole world of gods, Gandharvas, Siddhas, Yaksas, Kinn
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 स्थाने-ऎंदरॆ युक्तवु. स्थळवन्नु निर्देशिसि हेळुव सप्तम्यंतपदवल्लवॆंदू हेळुवदक्कागि युक्तं-ऎंब व्याख्यानवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+36 0 Krsna (Hrsikesa) very properly does the world rejoice at and fall into love with the praise of Yourself (very properly too) terrified Raksasas flee in all directions and all the hosts of Siddhas bow down (to You) 585
+
+Very properly (sthāne), that is, it is but right that the world, consisting of all the gods, Gandharvas, Siddhas, Yaksas, Kinnaras, Kimpurusas and others who had come (to the battlefield) with the desire to see the fight, after seeing You as the Lord of all through Your grace, should I rejoice at the praise of Yourself and fall in love with it 566 (it is but night) that, after seeing You, the Raksasas should get frightened and flee in all directions and that all the hosts of Siddhas, that 18, hosts of friendly being like the Siddhas, should bow down (to You) The relationship with what has been stated earlier is that all this is proper
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna said: Chanting Your names the world exults with joy; hosts of siddhas prostrate to
+
+Proper (sthaane) it is that the hosts of gods, gandharvas, siddhas, yakshas, kinnaras, kimpurushas have collected to see the battle and should be extremely happy with You; and seeing You with Your grace, they love You with their Bhakti.
 </details>
 </details>
 
@@ -120,6 +135,22 @@ Rightly after beholding You, the Raksasas flee in fear on all sides, and rightly
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 युक्तवादुदु यावुदॆंदु तिळिसुत्तानॆ. युद्धदि क्षया युद्धवन्नु नोड बेकॆंब अपेक्षॆयिंद, आगतं-बंद अशेष किंपुरुषादिकं-समस्तराद देवतॆ गळू, गंधत्वरू, सिद्धरू, यक्षरू, विद्याधररू, किन्नररू, किंपुरुषरे मॊद लादव रुगळन्नुळ्ळ, जगत्-नॆरॆदिरुव समस्त जनवू, त्वत सादात् -निन्न अनुग्र हद दॆशॆयिंद, त्वां सरेश्वर मवलोक्य-सश्वेश्वरनाद निन्नन्नु कंडु, तव प्रकीरा निन्नन्नु स्तोत्र माडुवदर मूलक, सत्वं प्रकृष्यति- ई समस्त समूहवू संतोषगॊंडिदॆ, मत्तु अनुरज्यतेच-निन्नल्लि अनुरागपूत्विकवाद भक्तियन्नु प्रदर्शिसिरुत्तदॆ, यदेतत् ऎंबुदु यावुदुंटो, मत्तु स्वाम लोक्य-निन्नन्नु नोडि, रक्षांसि-राक्षसरॆल्ला, भीतानि-भय पट्टवरागि, सा
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Ho (Sri Krona) further explains how all thus is, indeed, proper
+
+**Notes:**  
+565 T. C points out that this verse is used as a mantra in Vippu-panjara and other slotras  
+586 Prahrayals' refers to the gladness arising from such things as the arrival of a beloved guest, while' anurajyate' suggests love as of children towards their parents (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The group of raakshaas is fleeing with fear, while the host of siddhas are paying homage to You, being favourable to You.
+
+This connects aptly with 'sthaane' referred before (36).
 </details>
 </details>
 </details>

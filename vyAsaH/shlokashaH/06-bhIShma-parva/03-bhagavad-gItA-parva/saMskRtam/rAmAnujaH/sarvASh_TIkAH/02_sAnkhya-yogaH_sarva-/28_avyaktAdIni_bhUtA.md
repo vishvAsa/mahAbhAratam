@@ -138,6 +138,22 @@ This shoka is not something which you cannot avoid just like शीत-उष्
 भाष्यार्थवु :- हिंदॆ अपरिहार्यत्वमूलकवागि शोकक्कॆ कारणविल्लवॆंदु हेळल्पट्टितु. इल्लि आया वस्तुगळिगॆ प्रतिनियतवाद स्वभावगळिरुवदरिंद पू तरावस्थॆगळल्लि सुख दःखगळॊ॰दूतोरद अवस्थॆगळन्नु हॊंदुवदागि ईतनिगॆ स्वल्पवू तिळियदॆ प्राप्तवागुवदरिंदलू शोकक्कॆ कारणविल्लवॆंदु हेळुत्तारॆ. मनुष्यादि भूतानि सव द्रव्याणि - मनुष्य मॊदलाद शरीरगळु नित्यवागि इरुव द्रव्यगळे, अवुगळु, पुरुषन रेतस्सिनल्लिरुव स्थितियल्लि, स्त्री योनियन्नु
 * सेरिदागलू सह देहवु अतिसूक्ष्मवागिरुवदरिंद “अनुपलब्ध पूर्वावस्थान ऎंदु हेळल्पट्टवु. अवुगळे पुनः उपलब्ध मनुष्यत्वादि मध्यमावस्थानि- कण्णिगॆ काणुव मनुष्य मॊदलाद मध्य मावसॆयन्नुळ्ळवुगळागुववु. अवुगळे पुनः, अनुपलबोतरावस्थानि - कण्णिगॆ काणदिरुव उत्तरावस्थॆगळन्नुळ्ळवुगळा गुववु. हेगॆंदरॆ, नित्राण कालदल्लि सूक्ष्मंद्रियगळू भूतसूक्ष्मगळॊंदिगेनॆ आत्मनु कण्णिगॆ काणदे होगुवदरिंद अनुपलब्ध उत्तरावस्थॆयुळ्ळवुगळु ई देहगळू ऎंदु हेळल्पट्टवु. देहावसान कालदल्लि आत्मनु स्कूलदेहवन्नु बिट्टु होगुवदन्नु निराणवॆंदु हेळुवरु. पुनः बंधक्कॆ ऒळगागुव अप्रसन्ननु होगुव मार्गवु सूक्ष्मवागि ८-२५ नॆय श्लोकवाद “मोरात्रि” श्लोकद व्याख्यानदल्लि उपपादितु. अदन्नु परांबरिसबहुदु. निल्दाणकालदल्लि हृद यद १०० नाडिगळल्लि ऒंदर मूलक भूतसूक्ष्म सूक्ष्म ंद्रियगळिंद युक्त नागि हॊरटु कडॆगॆ मेघादिगळ मूलक सस्यादिगळन्नु सेरि पुरुष रेतस्स योनियन्नू सेरुवदरिंद अनुपलब्बवाद उत्तरावस्थॆयन्नुळ्ळवु ई देहग इंदु इल्लि हेळल्पट्टितु. हीगॆ, षु स्वभावेषु - तम्म तम्म परिणाम हॊंदुव स्वभावगळल्लि, वत्रनॆ इति - इरुत्तवॆयादुदरिंद, तत्र - आ संदर्भ
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+28. (AU) berngs (in the universe), 0 Arjuna (Bharata) have an unknown beginning, a known middle and certainly an unknown end Why should there be any sorrow in relation to them?
+
+Men and such other beings (1 e, human and other bodies) exist as substances that are of unknown previous states, of known middle states in the form of men and such other beings, and of unknown future states: (and as such) they always obey their own nature" There 18 therefore no cause for sorrow in relation to them
+
+He
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** ascharya - vac chainam anyah
+
+These 'shareeras' (bodies) exist as 'dravyas' (entities) with nothing known about their previous stage, their middle stage alone, as man, is known; neither is anything known about its final stage.
+</details>
 </details>
 
 एवं शरीरात्म-वादे ऽपि नास्ति शोक-निमित्तम् इत्य् उक्त्वा  
@@ -157,6 +173,19 @@ After thus saying that there is no cause for grief even according to the view wh
 दल्लि, परिदेवना निमित्रं - शोकक्कॆ कारणवु, नास्ति - इल्लवु, हिंदॆ काणिसद अवस्थॆयल्लि इद्दुदु ईग मनुष्य मॊदलाद आकारदिंद कण्णिगॆ काणिसुत्त पुनः कण्णिगॆ काणिसदे होगुत्तदॆ. इदु शरीरद नैजस्वभाववु. इदक्कागि एकॆ चिंतॆयु ? ऎंबभिप्रायवु. ई संदर्भदल्लि महाभारतद स्त्रीपर्व (२. १२) श्लोकवु अनुसंधेयवु.
 
 “ अदर्शनादिकायातः पुनश्चादर्शनं गतः । नास् तव नतस्यत्वं वृथा किमनु शोचसि।” हिंदॆ कण्णिगॆ काणिसदे इद्दु ऎंदरॆ देहवु अव्यक्तवादुदागि इल्लिगॆ बंदि रुत्तानॆ. पुनः कण्णिगॆ काणिसदॆ ऎंदरॆ देहवु अव्यक्तवादुदागि हॊरटुहोगि रुत्तानॆ. ईतनु निन्नवनल्लवु, नीनू आतनवनल्लवु, हीगिरुवाग वृथा नीनु शोकिसुत्तीये ऎंदु हेळल्पट्टिरुत्तदॆ. ॥ २८ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+After thus pointing out that even according to the view which identifies the body with the soul, there is no cause for sorrow, (Sri Krsna) declares that with reference to the self, which is distinct from the body and 18 of a wonderful nature, one who has seen or one who has heard or one who has described (it) or one with determinate knowledge (about it) based even on the testimony of hearsay is hardly to be found
+
+**Notes:**  
+56 This verse recalls Kath Up (II 7) "He (the Supreme Self) who is not heard of even by many and whom those who have heard (about Him) do not know--wonderful is one who speaks (about Him), skilful 18 he who attains (Ifim), wonderful is he who knows Him, having been taught by a skilful pre ceptor." But the differentiation of the self from others being the topic in the context, Sri Ramanuja interprets in this way Sri Sankara has an alternative interpretation also he who sees, hears about or speaks about the self 18 wonderful
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+These being their natural stages, there is no cause for lamentation (28).
 </details>
 </details>
 </details>

@@ -56,3 +56,15 @@ Manas and buddhi offered to Me=Head and heart concurring that by works performed
 
 [[१३-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१३-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Who is tolerant, ever-contented, self- controlled, has a firm resolve, and has dedicated to Me his mind reason, that devotee is dear to Me.
+
+[[१३-तमस्य व्याख्या दृश्या।]]
+</details>

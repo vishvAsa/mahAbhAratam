@@ -35,6 +35,11 @@ At any point of time, it is not that I was not there. It is not that you were no
 
 यावाग नित्यनागिद्दु ऎंब भाववु, नं जातु नासीः इति न ऎंदु इट्टु कॊळ्ळ बेकागुत्तदॆ, नीनू यावागलू इरलिल्लवॆंबुदिल्लवु ऎंदरॆ नीनू अनादि यागि नित्तनागि इदि, नेमे जनाधिनाः नार्स इति न ई राजरुगळू इल्लवॆंबु दिल्लवु, सवयं - ई नावुगळॆल्लरू, आतःपुरं - मु॰दॆ, नभविष्यामः - इरुवदिल्लवु इति न ऎंबुदु इल्लवु, ऎंदरॆ ऎल्लरू, नावॆल्लरू नित्यवागि भूत वर्तमान भविष्य तालदल्लि सह यावागलू इरुवॆवु ऎंब भाववु, आत्मरुगळॆल्ला नितरे विना अवरुगळिगॆ उत्पत्ति नाशगळिल्लवॆंदु अर्जुननिगॆ उपदेशिसिदरु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12 It is not at all that once I did not exist, nor (that) you, nor (that) all these kings (did not exist at any time) And surely it is not that all of us shall not be existing hereafter
+</details>
 </details>
 
 
@@ -205,6 +210,13 @@ Now the inconsistencies and defects in other interpretations are highlighted aft
 
 कल्पि तपि - इब्बरू अवर ज्ञानवू स्वप्न कल्पितवादरू, पूत्व विरोधितेन - पूर्वद भेदज्ञानक्कॆ विरोधियागुवदरिंद, निवर कमिति चेत् - भेदज्ञानक्कॆ निवर्तकवॆंदु हेळिदरॆ, तत् - अदु ऎंदरॆ भेदज्ञानक्कॆ निवर्तकवागुवदु, आचार ज्ञानेपि - गुरुविन ज्ञानदल्लू सह, समानमिति - समानवादुदरिंद, तदेव निम्मकं भवतीति - आ आचार भेदज्ञानवू सह, निवर्तिसतक्कद्दागुत्तदॆयादुदरिंद, उपदेशानर कमेव शिष्यनिगुपदेशद निरर्थकत्ववे उंटागुत्तदॆ ; ऎंदरॆ गुरुशिष्यर ज्ञानवॆरडू स्वप्न कल्पितवु, आदरॆ पूर्वद अज्ञानक्कॆ विरोधियागि शिष्यपदेशवु सप्रयोजनवे ऎंदरॆ, आचार ज्ञवू समानवागि, पूर्व विरोधिन निवर्तकवागिरुवाग इन्नु बेरॆ शिष्यनिगॆ एकॆ उपदेशवु ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I, who am, as you know, the Lord of all, in beginningless time phor to this present, did not cease to exist, that 18, did certainly exist It is not that these souls (lit knowers in the bodies) like you, who are all subject to (My) control, did not exist, that is, (they) did certainly exist It is not that "all of us", that is, I and you,30 'hereafter', that is, after the present time, shall not be existing we shall (all) be certainly existing Even as there is no doubt in regard to the fact that I, the Supreme Self and the Lord of all, am eternal, in the same manner, you (e, you, Arjuna and these) who are (all) embodied individual souls, are also to be deemed eternal
+
+Thus it is seen that the Lord Himself declares that the distinction of the souls from the Lord as well as from one another, is the highest
+</details>
 </details>
 
 
@@ -283,6 +295,15 @@ For, different terms like 'I', 'you', 'these', 'all' and 'we' have been used by 
 पारमार्थिकनित्यत्वोपदेशसमये – The word पारमार्थिक in Bhashya indicates that it is not as interpreted in advaita system that the बहुवचन is due to देहभेद and not due to आत्मभेद. In the advaita system, there is only One Atman. The multiplicity that we see here is due to देह भेद only. To reject this view, Bhashyakarar says the Bheda is पारमार्थिक. It is not just व्यावहारिक but पारमार्थिक. They say that in व्यवहार, all these differences (bheda) is seen but the परमार्थ is that these are all आविद्यक and मिथ्या and the truth is Atman alone is paramartha. We do not accept that. This sloka न त्वेवाहं is not just मन्त्रपाठ for removing भ्रान्ति in which case one can give different interpretation for the भेदनिर्देश. This तत्त्वोपदेशरूप and so there is no scope for giving any other interpretation here. 'अहम्' 'त्वम्' 'इमे' 'सर्वे' 'वयम्' - Here, the प्रत्यक्त्व (self) is addressed as अहम्, the चेतन who is different and is facing Him is addressed as त्वम्, and other चेतनs who are not facing Him (स्वपराङ्मुख) and are many. The word सर्वे includes all are different, वयम् indicates the innumerable people and परमात्म are all grouped together as आत्मन्s. इति व्य पदेशात्व्य पदेशात् – This phrase indicates that it is taught like this. It does not indicate that Krishna taught ‘I am not true, you are not true, other are not true’.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+RAMANUJA-BASHYA
+
+12608 truth. For, at the time of teaching to one fiets bewildered by igno rance-with a view to remove that bewilderment-(when toong that the fundamental reality is eternal, there is the distinct hennon of "1", "you", "these", all" and
+
+THANA AS
+</details>
 </details>
 
 
@@ -346,6 +367,16 @@ BHEDA in atmans and Atmans are many which is indicated by अहम्, त्�
 
 गुरुवु उपदेशक्कॆ अर्ह नागबेकादरॆ अदैत सिद्धांत प्रकार आत्मनॊब्बने सत्यवु, मिक्किद्दॆल्लवू मिथ्या ऎंब निश्चयज्ञानवु आतनिगॆ उंटागिरबेकु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+As regards the doctrine (of Bhaskara) that the distinctions are due to limiting conditions, specific reference to distinctions is indeed improper at the time of teaching the truth, for (according to this doct- ime) distinctions among the selves are unreal 32
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** future. We shall always exist. Just as Me, the Supreme self and the Lord eternal, so also kshetrajnas or jivas or embodied selves should From the foregoing it is clear that the differences between the Lord and the individual selves and that among the selves themselves are real this has been stated by the Lord Himself. In order to clear the misunderstanding and delusion through ignorance in which Arjuna found himself, and in an effort to explain the 'truth of eternality', the Lord has employed terms like I, You, there, all and we. The difference which has been talked about in the foregoing, the advaithins believe is due to ignorance and is not real. Supreme Being's vision is true, being of eternal consciouness and 'always free from all ignorance and its effects'- therefore the difference cannot be seen as emanating from ignorance. Nor can the Lord be imagined to be previously ignorant and became knowledgable through sciptures - then it would contradict the shruthi as well as smrithi Mundaka Up. says 'He who is all comprehender'; Svetaasvatara Up. says 'all knower and supreme (having)varied
+</details>
 </details>
 
 
@@ -400,6 +431,11 @@ But that the differences mentioned by the Lord are natural, is taught by the Sru
 इदुव रॆगू होगद भेदज्ञानवु इन्नू यावाग होगबहुदॆंदु हेळलु साध्यवु? आग ईश्वरनु नित्य संसारियागि यावागलू भेदज्ञानवुळ्ळवने आगिरु त्तानॆंदु हेळबेकागुत्तदॆ.
 
 नाचेत् - हागॆ तत्वज्ञानविल्लवु ऎंदरॆ, अज्ञानस्य तद्देतोः स्थिरन - अज्ञानवू अदर कारणवू सह नि रिसि होगदॆ निंतिरुवदरिंद, अज्जि त्वा देव इवरुगळल्लॆल्ला अविज्ञतॆ यिरुवद रिंदले, सुतरां, उपदेशवु, नसंभवति - उंटागलारदु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the text, "The eternal among those who are eternal, the Intelligent among those who are intelligent, He who, though One, fulfils the desires of the many" (Svet Up VI 13), the scripture also declares that the distinctions taught by the Lord are natural The meaning (of the text quoted above) is that He who is the one (supremely) eternal, intelligent being among many eternal, intelligent beings, fulfils their desires
 </details>
 </details>
 
@@ -463,6 +499,11 @@ So, if it is accepted that Krishna is paramaartha drushti, आत्मभेद
 
 हागिरुवाग शिष्यनू कूड मिथ्या ऎंदु तिळिद नंतर उपदेशवु निष्ट्रयोजनवु ऎंब भाववु. प्रतिबिंब वाददल्ले ई दूषणवन्नू हेळबहुदागित्तु ; आदरॆ आ संदर्भदल्लि उपदेशवे कूडुवदिल्ल वॆंदु मात्र उपपादिसल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But, as regards the doctrme (of the Advartins) that the appearance of distinction arises from ignorance, (it may be pointed out that) it is not proper for the Supreme Person whose vision is of the highest reality and in regard to whom ig orance with its effects has vanished by reason of the apprehension of the essential nature of the Self as undifferentiated, unchangeable, e.ernal and of the nature of consciousness - (it is not proper for Him) to see distinctions based on ignorance and to carry on such activities as instruction based thereon
+</details>
 </details>
 
 
@@ -505,6 +546,11 @@ The argument that the Supreme Being, though possessed of the understanding of no
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अथ - अनंतरदल्लि, अधिगतातज्ञानस्य - हॊंदिद अदैत ज्ञानवुळ्ळ वनाद, परम पुरुषस्य, परम पुरुषनिगॆ, बाधितानुवृत्ति रूपमिदं भेद ज्ञानं - अज्ञानवु बाधिसल्पट्टिद्दरू, अनुवर्तिसिकॊंडु बरुव ई भेदज्ञानवु, दग्ध पटादिवत् - सुट्ट बट्टॆ य हागॆ, न बंधकंबंधकरूपवादुदल्लवु, इत्तु च्यते - ऎंदेनादरू हेळुत्तीरो, नैतदुपपद्यते - अदू कूड साध्यवल्लवु, हेगॆंदरॆ ऒंदु दृष्टांतदिंद व्यक्तपडिसुत्तारॆ. मरीचिका जलज्ञानादिकं - बिसलु कुदुरॆये नीरु ऎंब मिथ्याज्ञानवे मॊदलादवुगळुळ्ळवु, बाधितं - बाधिसल्पट्टु अदु जलवल्लवु बिसलु कुदुरॆये ऎंब ज्ञानदिंद बाधिसल्पट्ट द्दरू, अनुवरमानं - अनुवर्तिसि बंदरू कूड, नजलाहरणादि प्रवृत्ति हेतुः - नीरु तरुवदे, आदिपददिंद नीरडिकॆयन्नु होगलाडिसुवदे मॊद लाद व्यापारगळिगॆ कारणवागलारदु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+If it is argued that this perception of distinctions on the part of the Supreme Person, who has attained the knowledge of non-dualism, is of the nature of the continued appearance of what has been destroyed, like the configuration of a burnt piece of cloth and such other things,
 </details>
 </details>
 
@@ -551,6 +597,13 @@ In the same way even if the impression of difference negated by the non-dualisti
 अदैतिगळु इन्नू हेळुवदेनॆंदरॆ:- परमात्मनॊब्बने इरुववनु, अविद्या गृहीतनागिरुवाग जीवनॆंब व्यवहारवु.
 
 आगलू निरर्थकवॆंब भाववु. इल्लि मुख्यवागि नावु ग्रहिसतक्कद्देनॆंदरॆ, जीवात्मनू अविद्यागृहीतनाद परमात्मनादरॆ, गुरुवू कूड अविद्यागृहीतनागिरुवाग, आतन उपदेशवु ताने हेगॆ परमा र्थवु ?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+and that it cannot produce bondage, the reply is that it does not hold good The perception of water in a mirage and such other perceptions are undoubtedly a persistent continuance of what has been sublated but they cannot be the cause of activities like fetching water (from the mirage) etc So also here the knowledge of distinctions, which has been sublated by the knowledge of ron-dualism, cannot be the cause of instruction and such other activities, though it may continue to persist. For there is the conviction that it is a subject of an unreal
+
+nature
 </details>
 </details>
 
@@ -625,6 +678,11 @@ I know everything which existed earlier, exist now and are going to exist in fut
 
 आग शास्त्रगळू उपयोगविल्लवु. सर्वज्ञनाद सत्येश्वरनिगॆ अज्ञानरूप वाद अविद्याश्रयत्ववु कूडुवदिल्लवॆंदु एळु विध अनुपपत्तिगळन्नु श्रीभाष्यद प्रथमसूत्र भाष्यदल्लि बहु विस्तरवागि तोरिसिरुत्तारॆ. इति - ऎंबल्लिगॆ, निरकि - चन्नागि श्री भाष्यदल्लि खंडिसल्पट्ट, असमीचीन वाद्य – इंतह असमंजसवाद वादगळिंदलू, कृतं - साकु ; अवुगळिंद साधिसतक्कद्दु एनू इल्लवु ऎंदरॆ अवुगळिल्लिगॆ साकु ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Moreover, it is not possible to say of the Lord (Isvara) that He was ignorant in the past and that there is a persistent flow of that (ignorance) which has been sublated by means of His becoming the possessor of the knowledge of truth obtamed from the sastras For this is opposed to (the teachings of both) the Srutis and the Smrtis, which are to the following effect -." He who knows all and understands all" (Mund Up I 29), "His supreme power is indeed revealed as vaned and natural and as consisting of knowledge, strength and activity" (Svet Up VI 7), and " O Arjuna, I know all beings, those that passed away, those that live and those that will come to live but no one knows Me (VII 26) 34
+</details>
 </details>
 
 
@@ -684,6 +742,13 @@ So Bhashyakarar is asking the advaitin ‘What is the तत्त्वनि�
 - परमात्मनॊब्बनिल्लदॆ बेरॆ इन्नु यारू इल्लवॆंब निश्चयज्ञान उंटादनंतर सर्वेश्वरनु यारिगॆ उपदेशिसुत्तानॆंबुदन्नु नीवे हेळतक्कद्दु.
 
 ई अभिप्रायवन्नु खंडिसुवदक्कागि केळुत्तारॆ, एनॆंदरॆ, गुरुवु सत्येश्वरनो अथवा स्वप्नदल्लि कल्पितवाद गुरुवो, हागॆये शिष्यनु अवने यो, अथवा स्वप्नदल्लि कल्पितनो ऎंदु विकल्पिसि, खंडिसुत्तारॆ. गुरुवु आतने ऎंब विकल्पक्कॆ हिंदिन वाक्यदल्लि, शिष्यं प्रत्युपदेशो निरर्थकः - उपदेशवु निर र्थकवॆंदु हेळिदरु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Moreover, if the percep.ion of distinctions continues, while there Is the conviction that the essential nature of the Self is to be (one and one only) without a second-to whom then, it should be asked, do the Supreme Person and the line of successive teachers to the present day teach thus knowledge of the (one and only) Self without a second, which 18 in accordance with their conviction?
+
+33 1 piece of bunt cloth may preserve the illusion of continuing to exist undam ged but it cannot function really as a piece of cloth This example it is lined he not been applied to the case in hand, namely, the continued effects of non dualistic belief on one who has achieved the vision of non-dualism The example of minge however shows that the continued perception of a sublated Illusion cannot lead to action in conformity with the illusion So, too, one who has achieved the vision of non dualism cannot engage in the activity of teaching, which requires wholehearted belief in dualism
 </details>
 </details>
 
@@ -778,6 +843,18 @@ Here let us say someone is seeing two moons. So he has the ज्ञान that 
 
 शिष्यनिगॆ गुरुवु स्वप्न कल्पितनॆंब पक्षदल्लि तोरुव दूषण वन्नु मुंदॆ हेळुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+If it be urged that (the teaching 18) for Arjuna and others who are perceived like reflections, it is not appropriate No man who is not insane, knowing, while the reflections of himself in genis, swords, mirrors etc are seen, that they are not different from himself, teaches them anything It is not possible for these even to speak of a persistent flow of that (illusion) which has been sublated For by the opposing knowledge of the (one and only) Self without a second, the beginningless (entity),35 which is the cause of the knowledge of things other than the Self, is destroyed
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Listen first, about 'the nature of self'.
+
+Sarveshvara, that I am, was never non-existent and am eternal. It is not to be understood that kshetrajnas (embodied selves) like you who are subservient to Me did not exist - you did exist. There is no such thing that you, Me meaning all of us cease to exist in
+</details>
 </details>
 
 
@@ -847,6 +924,13 @@ Sangati:
 वाग उपदेश ऎल्लियदु ? अवरुगळिगॆ तत्वज्ञानविल्लवॆंदरॆ अवरुगळु अज्ञरागुव दरिंद आ संदर्भदल्लि अंतवरुगळ उपदेशवु सुतरां कॊडुवदिल्लवॆंब भाववु.
 
 प्राज्ञरु कटक्षिसबहुदु. ई अविद्यॆयु ऎंताद्दु, इरुवदे इल्लद्दे ऎंदु एकल्पिसिदरॆ, इरुवदु ऎंदरॆ अवैताभिप्रायक्कॆ विरोधवू, इल्लद्दॆंदरॆ शास्त्रगळ मत्तु गुरूपदेश वैय र्थ्यवू उंटागुवदरिंद, सदसदनिरचनीय ऎंदु अदैतिगळ उक्तिगॆ याव प्रमाणाधारवू इल्लवॆंदु अल्लि प्रदर्शिसिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But, in the case of the cognution of two moons (as a result of some eye diseases), the persistent flow of what is sublated is proper, as the disease like tamara or any such thing is real and is not destroyed by the knowledge that there is only one moon But though persistently continuing, it is not productive of any thing (by way of result or activity) on account of its being set aside by very strong authority 38
+
+But, here (in the case of Sri Krsna teaching Arjuna), because, the knowledge of distinction with its object as well as its cause not being real, the knowledge of things as real is destroyed, by no means can there arise the persistent flow of that (knowledge of distinctions which has been sublated
 </details>
 </details>
 
@@ -928,6 +1012,11 @@ If, on the other hand, the perception of difference persists because of the cont
 
 अथवा असुरमोहनार्थवागि सर्वॆश्वरनु वंचिसिरुवदू उंटॆंदरॆ, गीताशास्त्रक्कॆ माहात्म होगुवदू अल्लदॆ, धर्मदेवतॆयाद अर्जुननन्नु असुर पंगडक्कॆ सेरिसिदंतागुत्तदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus if it is said that the perception of difference persists because of ignorance, then the teachers themselves are ignorant and incapable of teaching the truth.
+</details>
 </details>
 
 
@@ -1007,6 +1096,30 @@ Thus, when doing UPADESHA is itself unreasonable, the moksha of the ONE JIVA who
 इदुवरॆगू अदैत सिद्धान प्रकार, उपदेशवे कूडुवदिल्लवॆंदु हेळिदरु, मुंदॆ उपदेशवु निरर्थकवादुदागुत्तदॆंदु हेळुत्तारॆ.
 
 स्वामियाद परमात्मनु तन्न दासनाद अर्जुननिगॆ शास्रोपदेशवन्नु माडिदनॆंदरॆ सर्वसमंजसवागुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore, if there is the knowledge of ultimate truth in the case of the Lord of all and the line of successive teachers to the present day, then there cannot be the perception of distinctions and the corsequent teaching and such other activities (by them) If there is no (such knowledge of ultimate truth), ignorance which is the cause of this (absence of knowledge) prevails, and hence teaching is still more impossible on account of (then being in) the state of ignorant persons
+
+Moreover, as the Brahman's ignorance with its effects is altogether destroyed by means solely of the preceptor's knowledge of the (one and only) Self without a second, the teaching to a disciple is useless If
+
+the preceptor as well as his knowledge is said to be imagined, then the disciple and his knowledge are also imagined therefore this (knowledge of the disciple) cannot be the remover (of ignorance) 37 If the argu- ment is put forward that this (knowledge of the disciple), even though imagined, 18 a remover (of ignorance), because it is opposed to the earlier (false knowledge), this (argument) is equally applicable to the knowledge of the preceptor Hence it itself (a e, the knowledge of the disciple) can be a remover (of ignorance) 38 Thus there arises, indeed, a want of significance to the teaching
+
+Suffice it with so much refutation of incorrect doctimes
+
+**Notes:**  
+31 Ct Sri Sankara "The plural is used with reference to the distinction among bodies, not because of the opinion that the Self is more than one  
+32 In Bhaskara's view, the limiting conditions which account for the Brahman becoming the world are real Nevertheless, the distinctions created by these limiting conditions are unreal For example, a single face or a single moon, when reflected in gems, swords, rivers etc, appears to be many, but is not so Similarly, in regard to the ether of space, though differentiated by pots, water- jars, etc, which are real, there is no division or differentiation except that due to mere contact with the pots, etc Hence the differentiation of the all pervading and indivisible Brahman into individual selves by real internal organs of sense, etc, is unreal (T.C)  
+34 (1) It cannot be that the Lord's knowledge of non dualism 18 not immediate and direct He cannot be regarded as having derived this knowledge from texts like, That thou art (Chand Up VI 8, 7) (11) The Mundaka text quoted in the context is not tautological, if we understand it to state that the Lord knows all things in all their modes and in the full depth and range of their denotation and connotation Verso 12]  
+35 TC notices a variant reading for anids' translated as the lx ginningless (entity) This 18 ajñanads', or ignorance and such other things (as the illusion of difference)'  
+36 The point here is that the cause of the knowledge of the two moons namely, timira, 18 not affected by the knowledge which sublates it- the knowledge that there is only one moon The case is different with the knowledge of non dualism, which destroys not merely the knowledge of dualism but also its begin- ningless cause  
+38 There seems to be hore a reference to the apacchedanyaya of P M (VI 5 49-55) The injunction imposing a penance for an earlier disconnection between the officiating priests connected together in a chain in the Pratassavana sacrifice 18 stultified by that in regard to a later disconnection In the same way, the scriptural texts denying attributes to the Brahman are of greater authority than those affirming attributes It may be said that Arjuna's later knowledge, derived from the teaching of Sri Krsna, can remove his earlier ignorance The answer is that Arjuna's ignorance, being later than the teacher's knowledge, may as well controvert that knowledge (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Similar arguments follow and the bhashya rounds it off saying "enough of these unsound doctrines which have all been refuted" (12).
 </details>
 </details>
 

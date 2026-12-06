@@ -51,6 +51,18 @@ He, who is established in evenness of mind in the performance of actions, relini
 
 नांदि कसां । एतेवैनिरया स्तात स्थानस्य परमात्मनः॥ (शास्त्रि. १९६.६) ऎंदु हेळिरुव हागॆ इंतवर स्थानगळन्नु हॊंदिदरू परमात्मन दिव्य वैकुं ठक्कॆ होलिसिदरॆ इवॆल्ला नरकगळे ऎंदु श्री भीष्मरु युधिष्ठिरनिगॆ उपदेशिसि रुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+50 He who has (this) disposition of mind gives up here (while prac- fising what has been taught) the results of both good and evil deeds Hence link yourself up with the (required) disposition (yoga) This disposition (yoga) means skill in (performing) works
+
+He who, united with the appropriate mental disposition, per- forms works, gives up (in due course) the results of both good and bad deeds, which have accumulated from time without beginning, are endless and form the cause of bondage Therefore, link yourself up with the aforesaid disposition of mind
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+[[५१-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 तस्माद् उक्ताय बुद्धि-योगाय युज्यस्व।
@@ -108,6 +120,11 @@ Yoga is skill in action. That is, this evenness of mind when one is engaged in a
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि योगवॆंदरॆ प्रकरणानुगुणवागि बुद्दि योग वॆंबरवे विना मिक्क अर्थगळल्लवु. बुद्धियोगवन्ने कुरितु ईग हेळुत्ता अदर प्रशंसॆयल्लि योगवॆंदु प्रयोग माडिदरॆ बुद्धियोगवॆंबर्थवे विना अन्यथा अर्थ माडुवदु प्रकरणवन्नु दूरीकरिसि हेळिदंतागुवदु. आदुदरिंद योग वॆंदरॆ अयं बुद्धि योगः ऎंब भाष्यवु. ई श्लोकदल्लि मुख्यवागि हेळल्पट्टिदुदु एनॆंदरॆ- बुद्धि युक्तकानुष्ठानदिंद अनिष्टगळागि प्रति बंधकग ळाद सुकृत दुष्कृतगळु तॊलगुवुवु ऎंबुदु. कॆलवरु योगशब्ददिंद ज्ञानवु हेळल्पट्टितॆंदु भाविसुवरु. इदु प्रकरणक्कॆ अनुकूलिसुवदिल्लवु. हिंदॆ ४८ नॆय श्लोकदल्लि “समत्वं योग उच्यते” ऎंदिरुवदरिंद, इल्लियू योग शब्दारवु अदे ऎंदु अभिप्रायपडुवरु, बुद्धि योग, योग इत्यादि शब गळॆल्ला एकाभिप्रायवुळ्ळवुगळे, प्रधान फलदल्लि अभिसंधि इल्लदिरोणवु मत्तु अवांतर फलगळल्लि समत्व बुद्धियिंद चित्र समाधानवु हेळल्पट्टि तॆंबुदु सरियाद तात्पर्यवु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The (above said) disposition (of mind) is skill in (performing) works (which produce bondage) (in such a way as to win salvation) While works are being done, this disposition of mind indicates skill, great ability The meaning is that it can be attained only through great ability
 </details>
 </details>
 </details>

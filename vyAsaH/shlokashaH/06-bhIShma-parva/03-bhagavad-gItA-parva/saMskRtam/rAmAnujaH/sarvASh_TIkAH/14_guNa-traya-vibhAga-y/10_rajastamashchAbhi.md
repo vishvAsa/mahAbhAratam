@@ -72,6 +72,18 @@ This is a very interesting अवतारिका by Bhashyakarar. If all thre
 
 इवनिगॆ उंटागुव साध्यसाधु समागमवू इदरल्लि अंतर्गतवॆंदु भाविस बहुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+10 Subduing the rayas and the tamas, the sattva becomes prepon- derant, O Arjuna (Partha)! And (subdung) the rayas and the sattva, the tamas becomes preponderant And likewise, (subduing) the tamas and the sattva, the rajas becomes preponderant
+
+Even though the three (gunas) consisting of the sativa and the others, arise from the essential nature of the self when in association with the prakrts, yet, on account of the power of old karma and on account of the differences in the food constituting nourishment to the body, the sattva and the other gunas remain in states of mutual dominance and subservience Sometimes the sattva remains preponderant, subduing the mas and the tamas Similarly, the rayas sometimes (remains predominant), subduing the tamas and the sauva And sometimes the tamas (remains predominant), subduing the rayas and the sattva
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, sometimes Sattva overpowers Rajas and Tamas; sometimes prevailing over Tamas and Sattva, Rajas pre- dominates; at other times Tamas defeats Sattva and Rajas.
+</details>
 </details>
 
 रजस्-तमसी कदाचिद् **अभिभूय सत्त्वम्** उद्रिक्तं वर्तते।  
@@ -115,6 +127,11 @@ Deshikan.
 
 रजस्तमसी , रजोगुण तमोगुणगळॆरडू, कदाचिदभिभूय - यावागलो ऒंदु कालदल्लि तिरस्करिसल्पट्टु ऎंदरॆ क्षीणतॆयन्नु हॊंदि, सत्व मुद्रिक्तं वर्तते - सत्ववु प्रकाशतॆयन्नु हॊंदिरुत्तदॆ; तथा हागॆये तमस्सत्व अभिभूय-तमगू सत्वगळू ऎरडू तिरस्करिसल्पट्टु रजति कदाचित्- ऒंदानॊंदु कालदल्लि रजस्सु तलॆ ऎत्तुत्तदॆ ; कदाचिच्च रजस्सत्व अभिभूय तमः - ऒंदानॊंदु कालदल्लि रजोगुण सत्वगुणगळु क्षीणतॆयन्नु हॊंदि तमोगुणाधिक्य उंटागुत्तवॆ. हीगॆ यावुदक्कॆ आधिक्यवो, अदक्कॆ संबंधसिद प्रवृत्तिगळे मुख्यवागि तलॆदोरुत्तवॆ ऎंब भाववु. ई श्लोकदिंद मुख्य वागि ग्रहिसतक्क विषयवेनॆंदरॆ, ई क्षेत्रप्राप्तिगॆ हेतुवेनॆंदरॆ ईतन प्रारब्ध कर्मरूप सुकृत दुष्कृतगळु. इवुगळु भगवदनुग्रह निग्रहरूपगफलगळ न्नुंटुमाडुवदरिंद, आ सुकृतदिंद सत्व वृद्धिय दुष्कृतदिंद रजोगुण तमोगुण विवृद्धिय पाप्तवागुत्तदॆ. इवुगळिगॆ सहकारिगळाद आहारवू सण्णवू सह उंटागुत्तदॆ ऎंबुदु. इदरिंद अर्जुननु ग्रहिसतक्क विषयवे नॆंदरॆ रजस्सु तमस्सुगळन्नु अडगिसिकॊंडु, सत्व वृद्धियन्नु उंटुमाडि कूळ्ळुवदे ई क्षेत्रज्ञनिगॆ स्वरूपवु ऎंबुदु. ॥ १० ॥
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Although the three gunas arise when the self is united with the Prakriti (body), the previous karmas coupled with the type of food consumed by the body, the appropriate guna predominates or 'are subdued by turn' that is, sometimes Sattva prevails over Rajas and Tamas, sometimes Rajas over Tamas and Sattva, and sometimes Tamas dominates over Rajas and Sattva (10).
+</details>
 </details>
 
 तच् च कार्योपलब्ध्यैवावगच्छेद् इत्य् आह --
@@ -124,6 +141,11 @@ Deshikan.
 <details><summary>आदिदेवानन्दः</summary>
 
 He teaches that this changing preponderance of the Gunas can be inferred from the knowledge of the effects produced by them.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+And He (Sri Krapa) teaches that this (1.e, the predominance of one or other guna) 18 to be made out from the perception of the effects (of such predominance)
 </details>
 </details>
 </details>

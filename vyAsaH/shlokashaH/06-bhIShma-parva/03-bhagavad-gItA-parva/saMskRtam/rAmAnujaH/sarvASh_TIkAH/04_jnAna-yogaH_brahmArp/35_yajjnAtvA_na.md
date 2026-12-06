@@ -56,6 +56,16 @@ The form of the knowledge about the real nature of the Individual Self in the st
 
 यत् - ऎंदरॆ, ज्ञानं - याव आत्म याथात्म जानवन्नु, ज्ञात्वा- तिळिदु, पुनः एवं ऎंदरॆ, देहार्दता मनरूपं . ईग नीनु युद्ध
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+35 Knowing which, O son of Pandu (Arjuna), you will not fall again into delusion in this way and by which you will see all beings with- out exception in your self and then in Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Knowing this, you will not be deluded by ignorance in this way, O Arjuna, by that knowledge you will see all living beings without exception in yourself and then in Me.
+</details>
 </details>
 
 
@@ -108,6 +118,11 @@ When the karmas get destroyed completely and a bound Self becomes a liberated on
 
 यावाग ऎल्ला जीवात्मरुगळू प्रकृति नियुक्तदॆशॆयल्लि समरागि स्वयं प्रकाशरागि ज्ञानैकाकारतॆयिंद परस्पर समरॆंब ज्ञान तनगॆ उंटायितो, अनंतर तानू, इतर जीवात्मरू सह परमात्मनिगॆ ई ज्ञानैकाकारतॆयिंद सम रॆंब ज्ञान उंटागुत्तदॆंदु तिळिसुवदक्कागि भाष्यदल्लि, “अथोमयि सत्वभूता न्य शेषेण द्रक्षसि” ऎंदु हेळल्पट्टिरुत्तदॆ; ई समस्त जीवात्मरुगळन्नॆल्ला ननगॆ समरॆंदु नोडुवि. एकॆंदरॆ हेळुत्तारॆ, मत रूप साम्यात् परिशुद्धस्य सस्यात्मवस्तु नः प्रकृतियिंद बिडल्पडुवदर मूलक परिशुद्धवाद समस्त आत्म वस्तुवू नन्न स्वरूपक्कू समवागिरुवदरिंद. हागॆ ऎल्लि हेळिदॆ ? प्रमाणग ळुंटॆ ? ऎंदरॆ मुंदॆ हेळल्पडुत्तदॆंदु तिळिसुत्तारॆ:-(१) “इदं ज्ञानं - ई मुंदॆ हेळुव ज्ञानवन्नु, ऎंदरॆ भक्तियोगवन्नु उपाश्रित्य-आश्रयसि, मन साधर॰गुणाष्टकगळॊंदिगॆ सेरिद ज्ञानस्वरूपदिंद ननगॆ समानवाद धर्म वन्नु, आगता-हॊंदुवरु' ऎं, इति हि नक्षते - ऎंदल्लवे मुंदॆ हेळ ल्पडुत्तदॆ. मुंदॆ श्रुति प्रमाणवन्नु उदाहरिसुत्तारॆ “तदा - यावाग उपा सकनिगॆ देदीप्यमाननाद परम पुरुषनन्नु साक्षात्करिसुव योगनिष्पत्तियुंटा यितो आग, निर्द्वा - उपासकनु, पुण्य पापे विधेय - पुण्यपापगळॆरडन्नू कॊडविकॊंडवनागि, ऎंदरॆ कळॆदुकॊंडवनागि, निरंजनः – प्रकृति संबंधरूप दोषरहितनागि, परमं साम्यं उपैति हॆच्चाद समभाववन्नु ऎंदरॆ हॆच्चाद सादृश्यवन्नु, हॊंदुवनु; इदरिंद स्वरूपैक्यवॆंब भाववु व्यावर्तिसि हेळल्प ट्टितु. यावाग ऎरडु वस्तुगळु समवॆंदु हेळल्पट्टितो, आग अवु ऎरडू कॆलवु धर्मगळल्लि मात्र समवॆंदू, मिक्क धर्मगळल्लि समवल्लवॆंदू हेळिदंता यितु. जीवात्मनिगू परमात्मनिगू साम्यवु ज्ञानैकाकारतॆयल्लियादुदरिंद, परमं साम्यं - ऎंदु हेळल्पट्टितु ; सूत्रकाररु याव संदर्भदल्लि साम्य विल्लवॆंबुदन्नु, जगद्वा पारवरम् इत्यादि सूत्रगळि॰द व्यक्तपडिसिरुत्तारॆ. आदुदरिंद इंतह स्थळगळल्लि अद्विताभिप्रायवु समंजसवागलु कष्टवु; मम साधरम् ऎंबुदरिंद ननगॆ समानवाद धर्मवुळ्ळवरागुत्तारॆंदु हेळल्प
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Now the Lord expounds the aspect of direct perception concerning the nature of the self.
+</details>
 </details>
 
 
@@ -148,6 +163,18 @@ This will be taught in next chapter as 'निर्दोषं हि’….
 (१) गी, १४, २, (२) वि. पु. २. १२. ४,
 
 द्विते विना स्वरकवॆंदुर्  केळलु साध्यवे इल्लवु. इदू अल्लदॆ परमा तन धर्मकनॆंदु हेळिद वदरि॰द सरब्रह्मवु निर्मिसनॆंब वादक्कॆ इल्लि अनुकूलविल्लवु. इंतह परनु सदृश्यवन्नु, उपैति - हॊर मन' इत्तेन मादिष्टु - ऎंबिवे मॊदलाद प्रमाणगळल्लि, नामरूप निनिरुक्तस्य - प्रकृति स॰ब॰धविल्लदिरुवदरिंद नामषगळिल्लदिरुव आत्मवस्तु नः - जीवात्मनिगॆ, पर वस्तुनः स्वरूप साम्यं - परमात्मन स्वरूपद सादृश्यवु आनग ते - तोरिबरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Knowing which knowledge, you will not in this manner agam fall into the delusion which consists in mustaking the body and such other objects for the self and which is the basis of selfish attachment etc created thereby By means of it, you will see in your self alone all embodied selves (bhūtāni) who are connected with such forms as those of gods, men etc, because between you and other beings there is equality when dissociated from the prakṛt, on account of (your self and all other selves) being solely of the form of knowledge He (Sri Krana) will later on teach that the essential nature of the self, free from the evil of the contact with the prakrt, is everywhere similar, thus For the brahman (or the individual self), when un- sullied (or free of contact with the prakṛti), is the same everywhere
+
+Therefore, they abide in the brahman (s e., realise its sameness every- where)" (V 19) And then you will see all beings without exception in Me, because of the similarity of the thing, the self, everywhere in its pure state, with My nature For He (Sri Krana) will say later on Those who have resorted to this knowledge and attained the same qualities which characterise Me" (XIV 2) Accordingly, the similarity of the self as a thing, when divested of name and form, with the nature of the Supreme may be made out from śruta texts like
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+With this knowledge you will i) not be deluded to mistaking the body as self and ii) see in yourself and all beings like gods, men etc - that is observe equality of nature when freed from the hold of Prakriti' since your self and all other selves are of the form of knowledge in essence. Later in text 5.19 the Lord will declare'the faultless Brahman (individual self) is alike everywhere; therefore abide in Brahman' - the nature of self dissociated from the evil of contact with Prakriti is the same with all beings. The Lord says further all beings without exception can be seen in Me: since pure selves have similarity with one another and with My nature. Mundaka Upanishad declares : "The wise devoid of good and evil - stainless - attain supreme equality (3.1.3). Thus all selves are equal amongst themselves and to the Lord of all in their nature - blissfulness being the same amongst selves and the
 </details>
 </details>
 
@@ -268,6 +295,16 @@ The word भूतानि here means क्षेत्रज्ञs who are a
 
 बिट्ट हागॆ एनादरू निल्लिसि बिट्टितो ऎंब संदेहक्कॆ कारणवे इल्लवॆंदु संतरि इसि ऎंबल्लिन उपसर्गदिंद व्यक्तपडुत्तदॆ. इल्लिन सम्यक् ऎंब उपसर्गवु हिंदॆ ३४ नॆय श्लोकदल्लि “ तद्वि प्रणपातेन' ऎंबल्लि हेळिद श्लोकार्थ वन्नु सूचिसि गुरूपसदन गुरूपदेशगळन्नु हॊंदिद सुकृतिगॆ, संतरिष्य ऎंदु हेळिरुवदु न्यायवादुदॆंबुदू स्थापितवु. ई श्लोकदल्लिरुव पापकृत्‌ ऎंब शब्दवु पुण्य कृत ऎंबुदक्कू उपलक्षणवु. पुण्यवु हेगॆ बंधकवो पापवू बंधकवु. पुण्यवु स्वर्गादि भोगवन्नुंटुमाडि क्षीणेपुण्य मर, लोकं निशक्ति ऎंदु हेळिरुव हागॆ पुनः ई लोकक्कॆ बरुवहागॆ माडुत्तदॆ. पुनःपुनः जन्मगळन्नॆत्तुवदक्कागलि नरक प्राप्तिगागलि कारणवागुत्तदॆ. आदुद रिंद “पुण्यपापे विधेय निरंजनः परमं साम्यमुति” ऎंदु श्रुतियु पुण्य पापगळॆरडन्नू कळॆदुकॊंडवनिगे मोक्षवॆंदु हेळिरुत्तदॆ. ॥३६॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Then the man of wisdom, shaking off merit (punya) and demerit (papa), and being untainted (by contact with the prakrti), attains the highest degree of equality (a e, similarity with the Brahman)" (Mund Up III I 3) Hence, all selves, when free of association with the prakrts, are simular to one another and similar to the Lord of all 210
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He who has mastered his senses, has faith and is intent on it attains knowledge; having attained it, he attains supreme peace.
+</details>
 </details>
 
 
@@ -312,6 +349,17 @@ The other aspects of Paramatman’s nature are well established in shruti, smrut
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मयि सत्व भूता न्यशेषेण द्रक्षसि, मरूप साम्यात् परिशुद्ध स्य समरॆंबुदक्कॆ प्रमाणवागि, मुंदिन अध्यायदल्ले उपदेशिसल्पडुत्तदॆंदु तिळिसु तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+210 This is in reply to n Sankara's comment that Arjuns is taught in this verse to see the identity between the kaetray, à (the individual self) and Ivara (the Lord), as established in the Upanisada
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Lord, the equality with Lord is upto this only, since the power of creation etc. belongs to Isvara only (35).
 </details>
 </details>
 </details>

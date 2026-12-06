@@ -71,6 +71,20 @@ title = "15 कर्म ब्रह्मोद्भवम्"
 
 [[१४-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१६-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** , he who does not follow the creation thus set in motion here, lives in sin, satisfying the senses He lives
+
+Mark that the term 'Brahman here stands for 'physical body (Prakriti) as stated in scriptures: Mundaka up. (1.1.9) says.... this Brahman becomes name, form and food'; the Lord Himself in text 14.3 : '...··· this great Brahman is my womb'.
+
+Activity springing from Brahman therefore means that the activity is produced by the physical body, modified Prakriti.
+</details>
 </details>
 
 **ब्रह्माक्षर-समुद्भवम्** इत्य् अत्र अक्षर-शब्द-निर्दिष्टो जीवात्मा।
@@ -120,6 +134,13 @@ The 'Brahman' arises from the imperishable self. Here the term, 'imperishable', 
 अतो ऽत्र चक्रत्वम् उपपन्नम् इति।  
 इमं च प्रकारम् अनन्तरं च वक्ष्यति।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The physical body has self 'who is satisfied by the food and drink' to be fit for action, therefore the physical body, the instrument of activity, 'is said to be from
+
+the imperishable'.
+</details>
 </details>
 
 **तस्मात् सर्व-गतं ब्रह्म** सर्वाधिकारि-गतं शरीरं  
@@ -138,6 +159,11 @@ Therefore the 'all-pervading Brahman' means here the bodies of all persons of di
 सङ्कुचितस्य शरीरस्य सर्व-व्याप्तत्वायोगाद् अक्षरस्य तद्-आधारस्य च निर्दिष्टत्वात् तद्-अवान्तर-भेद-सङ्ग्रह-परः सर्व-शब्द इत्य् अभिप्रायेणोक्तं -- **सर्वाधिकारि-गतम्** इति।  
 न केवलं कर्म-योगाधिकारिणः शरीरं यज्ञ-सापेक्षं, किन्तु ज्ञान-योगाधिकारिणो ऽपीत्य् अर्थः।  
 **यज्ञे प्रतिष्ठितम्** इत्य् अत्राधिकरणत्वाद्य्-अयोगाद् आह -- **यज्ञ-मूलम् इत्य् अर्थ** इति।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Hence the 'all - pervading Brahman 'comprises bodies of various kinds, being the products of Prakriti'; the bodies are established in sacrifice, or the bodies have their roots in sacrifice (15).
 </details>
 </details>
 </details>

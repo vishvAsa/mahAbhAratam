@@ -86,6 +86,28 @@ Arjuna.
 
 हागॆये परमात्मनु सर्व भूतगळिगू अंतरात्मावागि अनेक रूपगळन्नु हॊंदुत्तानॆंदु हेळिरुव हागॆ नानाविध रूपगळॆंदु कॆलवरु अश्च माडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+RAMANU A-BHASR No 12608 79
+
+THE LORD SA
+
+5. See My forms, O Arjuna (Partkay and
+
+DEV
+
+(their) thousands, various, divine and of different colours and shapes
+
+See My forms which form the support for all things Hence, in (their) thousands and in (their) hundreds they are various, that is, possessed of varied attributes They are divine, that is, supernatural. They are of different shapes and colours They are of various colours like white, black, etc and they are of various configurations. See (them all)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord said: Arjuna, behold presently My forms in hundreds and thousands, varied, divine and multi coloured.
+
+Noticing that Arjuna's voice was choked with earnestness, the Lord said: Look at my forms which form the base of everything.
+</details>
 </details>
 
 **दिव्यानि** अप्राकृतानि,
@@ -136,6 +158,17 @@ They are multi-formed and multi-coloured like white, black etc. And they are of 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अथवा प्रत्येकगळाद विधविधगळाद भूषणायुधगळिंदलू भुजगळ संख्या भेद मॊदलादवुगळिंदलू नाना प्रकारवादवॆंदागली अर्थमाडबहुदु आ रूपगळु इन्नू ऎंतवॆंदरॆ, दिव्यानि ऎंदरॆ अप्राकृतगळादवन्नु, इल्लि दिव्य शब्ददिंद शुद्ध सत्वमयवादुदु ऎंबुदु विवक्षितवादुदरिंद दिव्यानि ऎंब प्रयोगवु, ई प्रकृतिमंडलक्कॆ संबंध पट्टद्दल्लवु, विलक्षणवादुदु ऎंब अभि प्रायदिंद हागॆ प्रयोगवु, मत्तु नानावर्णातीनि ऎंदरॆ शुक्ल कृष्णादि नानावादि नानाकाराणिच - नाना विधवाद बिळुपु कप्पाद देहवर्णगळिंद कूडिदुदन्नू मत्तु सुर नर तिरक् मॊदलाद अवयव संस्थानगळुळ्ळ रूप गळन्नू, पठ्य-तोरिसुवॆनु नोडु ऎंब तात्सरवु. ॥ ५ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+537. Though hundreds and thousands of forms have been mentioned in the previous stanza, only one is to be specially shown to Arjuna and this is referred to (TC) 538"There are many particulars capable of direct realisation in the reality beyond the senses which is learnt about in a general way from the astras" (T. C.).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+And hundreds and thousands of varied forms having various prakaaras (modes) - divine, variously-formed, multi-coloured of varied combinations, Arjuna behold (5).
 </details>
 </details>
 </details>

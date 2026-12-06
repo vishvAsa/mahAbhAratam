@@ -91,3 +91,15 @@ Then, Arjuna saw them all, just in front of him, all related very closely to him
 
 मूलक्कॆ अर्थवु-पार्-अक्षुवनु, तत्र - आ युद्धरंगदल्लि, सेनयोरुभ योरसि - ऎरडु सैन्यगळल्लू कूड, स्थिर्ता - इरुव, पितृगळन्नू, पितामहरुग इन्नू, आचाररन्नू, सोदरमावंदिरन्नू, भ्रार्तृ - अण्णतम्मंदिरन्नू, मक्क ळन्नू, मॊम्मक्कळन्नू हागॆये मित्ररन्नू, श्वशुर्रा - मावंदिरन्नू, सुहृद
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** fathers-in- law and dear friends as well. And when Arjuna saw all those relatives arranged there,
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>

@@ -30,3 +30,15 @@ For those, from whom their clan-laws have departed, O Janārdana!footnote{See no
 
 [[४३-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Krishna , we have heard that men who have lost their family traditions dwell in hell for an indefinite period of time.
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>

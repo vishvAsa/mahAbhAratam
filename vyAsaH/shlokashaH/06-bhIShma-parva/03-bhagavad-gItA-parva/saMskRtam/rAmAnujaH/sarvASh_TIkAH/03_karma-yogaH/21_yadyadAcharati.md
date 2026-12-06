@@ -41,6 +41,11 @@ title = "21 यद्यदाचरति"
 
 भाष्यार्थवु :-लोकसङ्गहमेनापि ऎंबल्लि एन अपि ऎंब पदग ळिवॆ; इवुगळन्नु हेगॆ अन्वयिसतक्कद्दॆंदु प्रथमतः हेळुत्तारॆ: लोकसङ्गहं पश्यन्नपि कव करु मर्हसि ऎंबदागि; लोक सहदल्लि दृष्टियन्निट्टा दरू कर्मवन्ने माडलु योग्यनागु. इदू निनगॆ तुंबा आवश्यकवागि इति कर्तव्यतॆयल्लिये सेरिदुदु. इदन्नु गमनिसदॆ भीष्म द्रोणरु कॆट्टु होगुव हागॆ, नीनू कॆट्टु होगबेडवॆंब भाववू सूचितवु. इल्लि कर्मव्यावुदु ऎंदरॆ हिंदॆये कार्यं कर्म ऎंदु हेळल्पट्टिरुत्तदॆ: शास्त्रदल्लि हेळल्पट्टिरुव इति कर्तव्यता रूपवाद वर्णाश्रमोचित कर्मवन्नु माडलेबेकॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20 It becomes you to work having regard at least to the guidance and protection of the world
+</details>
 </details>
 
 
@@ -78,6 +83,20 @@ Whatever 'an eminent man,' i.e., he, who is famous for his knowledge of all the 
 इल्लि यतिवर्यरु अवधारणवन्नु करुं ऎंबुदक्कॆ सेरिसिरुत्तारॆ. आदरॆ लोकस
 
 ह मेव ऎंदिरुवहागॆ लोक सज्जिहक्कॆ अवधारणवन्नु सेरिसिदरॆ अन्यव्यव च्छेददिंद, लोक सहक्कागिये कर्मवन्नाचरिसुवदु, इन्नु यावदृष्टि यिंदलू बेकादुदल्लवॆंब अपार्थवागुत्तदॆ. ईग प्रकरणवेनॆंदरॆ ज्ञानयोग क्किंत कर्मयोग श्रेष्ठवॆंदु हेळ बेकागिरुवदरिंद कारंकत्तु मेव अर्हसि ऎंब योजनॆये समंजसवादुदु. इन्नु अपि ऎंबुदन्नु संपर्श्य ऎंबु दक्कॆ अन्वयिसिदरेविना, लोकसङ्गहक्कॆ अन्वयिसलिल्लवु. हागॆ लोकसङ्ग ह दॊंदिगेने सेरिसिदरॆ, लोकरक्षणवु अप्रधानवादुदॆंदू तोरिबरुत्तदॆ. लोक सहवु तुंबा प्रधानवागि पुरुषनिगॆ इति कर्तव्यतारूपवादुदरिंद पश्य इपि ऎंदु अन्वयिसुत्तारॆ, श्रेष्ठः - ऎंदरॆ, कृशास्त्रज्ञतया अनु प्रातृतया च प्रथितः - समस्त शास्त्रज्ञनागिरुवदरिंदलू हागॆ शास्त्रदल्लि हेळि रुवदन्नु अनुष्टिसुवनागिरुवदरिंदलू प्रख्यातियन्नु हॊंदिरुववनु, प्रशस्य तमनु, यद्यदाचरति - एनेनन्नु अनुषिसुवनो, तत्तदेव - आ आ कर्म नन्ने, अकृत विज्जनोप्याचरति - ऎल्ला शास्त्रवन्नू तिळियद जनवू अनुषि सुत्तदॆ, इल्लि कृष्णवित्, अकृतृवित् शब्दगळ प्रयोगवु हेगॆंदरॆ :- मुंदॆ “तानकृतृविदो मंर्दा कृतृ निन्न विचालयेत्‌” (२९नॆय श्लोक) ऎंदु इरुवदरिंद अदन्नु मनस्सिनल्लिट्टु, श्रेष्ठनु कृतवित्तॆंदू, इतर जनवु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+21 Whatever a distinguished man does, that alone other men (also do). To whatever extent he does (that), the world follows it
+
+At least having regard to the guidance and protection of the world, it becomes you to perform work alone. Whatever 'a distin- guished man', that is, one who is well known for his knowledge of all the sastras and for his (strict) observance (of all their injunctions), does -that alone others who do not know the entire truth do In respect of any rite which is being done, to whatever extent, that is, with what- ever of its details and auxiliaries a distinguished man does (it), with the same details and auxiliaries alone the people who do not know the truth in its entirety, do it 182 Hence, for the protection of the world, all the work that is suitable to one's caste and order of life should be always performed by a distinguished man who is well known for his Wisdom Otherwise, the sin produced from ruining the world will bring him down even from jñāna-yoga
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** For whatever a great man does, the very thing other men follow. Whatever standard he sets up, the world pursues it.
+
+For whatever a great man, who is well-versed in scriptures and observes scriptural dictates, performs, others having imcomplete knowledge follow his example - this applies to any duty with all its ancillaries performed by the eminent and others follow that strictly.
 </details>
 </details>
 
@@ -163,6 +182,11 @@ Therefore for the protection of the world, all acts that are appropriate to one'
 
 इल्लि सकलं ऎंदु हेळिदुदरिंद तनगॆ ऐच्छिकभागवू सह इदरल्ले सेरितु. ई भागवन्नु यावदात्म साक्षात्कारं नडॆसतक्कद्दु ऎंबुदू सर्वदा ऎंबुदरिंद सूचितवु. सयमाणं कुरुते ऎंबुदरिंद आ श्रेष्ठनादवनु तन्निष्टानु सार नडॆसिदुदे प्रमाणवॆंबर्थवल्लवु. आतनू कूड शास्त्रवन्ननुसरिसिये नडॆयतक्कद्दु, हागॆ नडॆयुवाग कर्मगळन्नु याव अण्णगळुळ्ळद्दागि अनुषि सुवनो, इतररू सह आतनन्ननुसरिसि अदे अण्णगळिंद युक्तवादुदागि आचरिसुवरु ऎंबर्थवु. उपायानुष्ठान माडुववरु अदक्कॆ कर्मयो गवु मुख्याज्ञवॆंदु तिळिदु अनुष्टिसिदरॆ, ऎल्ला मोक्षार्थिगळू सहा हागॆये अनुषिसुवरॆंब भाववु. संर्प कत्तु मर्हसि ऎंदु अर्हसि ऎंब प्रयो गविद्दरू, अदू विधिवाक्यवे ऎंब भाववु. हीगॆ विधिवाक्यवन्नु कैगॊंडु नडॆ सदिद्दरॆ प्रत्यवाय उंटो ऎंदरॆ, प्रत्यवाय उंटॆंदु मुंदॆ हेळल्पडुव अभिप्रायवन्ने सूचिसुत्तारॆ :-आदरॆ जाननिष्ठनिगॆ लोक सहदिंद आग तक्कद्देनु, आत्मदर्शनवुंटागि ब्रह्मप्राप्तियादरॆ सरि, ऎंदरॆ लोक सण्ण ह कार्यवन्नु त्यजिसिदरॆ बाधक उंटॆंदु तिळिसुत्तारॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Hence keeping the protection of the world order in general, an eminent man reputed for his wisdom should perform all acts appropriate to his 'station and stage' in life.
+</details>
 </details>
 
 अन्यथा लोक-नाश-जनितं पापं  
@@ -191,6 +215,17 @@ Otherwise, the evil generated from the ruin of the large masses of the world (wh
 अन्यथा - हागॆ, अनु षिसदॆ होदरॆ लोकनाश जनितं पापं - लोकद जनरु कॆट्टु होगुवद रिंद प्राप्तवागुव पापवु, जिनयोगादपि - ज्ञानयोगदिंदलू कूड, एनं - ईतनन्नु, प्रच्यावयेत् - जारि बीळुवहागॆ माडुत्तदॆ, पापक्कॆ गुरि यागि अधोगतियन्नु हॊंदुत्तानॆंब तात्पर्यवु. ज्ञानयोगक्कागि आरं भिसि, कर्मभ्रष्टनागिरुवदरिंद ज्ञानयोगवू सिद्धिसदॆ भ्रष्टनू आगुवदरिंद उभय भ्रष्टत्ववू प्राप्तवागुत्तदॆंब भाववु. आदुदरिंद ज्ञाननिष्ठॆयिरुव
 
 वनिगू कर्मनिष्ठॆयू आवश्यकवॆंदु हेळल्पट्टितु. इदरिंद कर्मनिष्ठॆयु सत्व रिगू ज्ञान तारतम्य संबंध निरपेक्षवागि आवश्यकवॆंदु उपदेशिसल्पट्टितु; मनुष्यनु जन्मवन्नॆत्तिरुवदु तन्न उजीवनार्थक्कागि मात्रवे अल्लदॆ, इतररि गागियू जन्मवॆत्तिरुवुदु ऎंदु भाविसतक्कद्दु. आदुदरिंद इतररिगू ऐहिका मुष्टिक सुखगळन्नुंटुमाडुवदु मनुष्यन इतिकर्त व्यतॆयु ; तन्न प्रयोज न नगळन्नू परिगणिसदॆ इतरर प्रयोजनवन्ने मुख्यवागि ऎणिसुवुदु उत्तम पुरुषलक्षणवु. ई भावनॆयु गृहस्थाश्रमियल्लि मुख्यवागिरुवदरिंद श्री भीष्मरु “गार्हस्थं च महाश्रम” ऎंदु शास्त्रिपत्वदल्लि कॊंडाडिरुत्तारॆ. आदुद रिंद लोकसङ्गहक्कागि वर्णाश्रमोचित कर्मगळन्नु यावजीववू माडतक द्दॆंदु हेळल्पट्टितु. कर्मयोगद ऐच्छिकवाद अंशवन्नु मात्र आत्मप्राप्तिवरॆगू माडतक्कद्दॆंदू विधिसल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+132 (1) Pramana' in verse 21 18 taken in the sense of extent', and hence we get the idea of details and auxiliaries in regard to rituals and religious duties. Sri Sankara and Sri Madhva take' yat-pramanamh kurute' to mean whatever he holds as authoritative' T C notes that Yadavaprakaáa's gloss for ' yat- pramanam' as yathabhutarh' (1 e, in accordance with fact or with authoritative prescription) has the same force as Sri Ramanuja's. (11) for the division of the éstas into those who know the whole truth and those who do not know it, see verse 29 below
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+If not, the evil flowing from neglect of duties by large masses of the world, should they follow the eminent man's example of neglect, will bring down the world order (21).
 </details>
 </details>
 </details>

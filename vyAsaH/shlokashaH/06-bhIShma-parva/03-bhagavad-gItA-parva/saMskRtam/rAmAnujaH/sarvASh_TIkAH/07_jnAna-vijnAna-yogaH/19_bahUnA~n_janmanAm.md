@@ -74,6 +74,18 @@ Having acquired the knowledge that वासुदेवशेषतैकरस
 
 इति - हीगॆ, प्रकृतियस्य - चिद चिद्रूपवाद ऎरडु विध तत्वक्कू, कार कारणो भयावस्थस्य - कार्यावस्थॆयल्ल, कारणावस्थॆ यल्लू इरुवदक्कॆ, परम पुरुषायत्त स्वरूपस्थिति प्रवृत्ति त्वं - परम पुरुष निगॆ अधीनवाद स्वरूपस्थिति प्रवृत्तिगळन्नु हॊंदिरोणवु, परम पुरुषस्यच परम पुरुषनिगादरो ऎंदरॆ परम पुरुषन स्वरूपस्थिति प्रवृत्तिगळादरो, सत्वति प्रकारैति - सर्व प्रकारदिंदलू, सरस्मात्परतरत्व मुक्तम् - यावु दक्कू अधीनवागदॆ ऎल्लादक्किंत उत्कृष्टवादुदॆंबुदु, सर्ववू तनगॆ अधीन वॆंदू तानु यारिगू अधीनवल्लवॆंबुदु, उक्तम् - हेळल्पट्टितु. ऎल्लि ऎंदरॆ 4 मुयिसमिदं प्रोतम् ” ऎंबल्ल “ रसोहमप्पु” (गी. ७.७.) ऎंबल्ल हेळल्पट्टि तॆंब भाववु. अतः - आ कारणदिंद सएव - अंतह तत्वत्रय ज्ञानवुळ्ळवनागि तानु वासुदेवशेषकरसनागिरुवनॆंबवने, ज्ञानीत्युक्तं - ज्ञानी ऎंबदागि हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 At the conclusion of many births the man of wisdom resorts to Me, holding that Vasudeva is everything This high-souled man is very hard to find
+
+This is the fruit of auspicious births reckoned by no small number-namely, taking refuge with Me, after acquiring knowledge of the real nature of the self as finding its sole joy in dependence on Me, Moreover, at the conclusion of, that is, after the completion of many births, that is, auspicious births, one becomes possessed of the knowledge, "I have my sole joy in being dependent on Vasudeva I am such that my essential nature, continuance and activities are under His control. He 18 superior (to all others) by reason of His countless multitudes of auspicious qualities" Then, he takes refuge with Mer that 18, he meditates on Me, holding, "Vasudeva alone is my highest
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** After many births the man of knowledge surrenders unto Me, knowing that 'Vaasudea' is the cause of all causes. It is very rare to find such a great soul.
+</details>
 </details>
 
 > **वासुदेव** एव मम परम-प्राप्यं, प्रापकं च,  
@@ -112,6 +124,11 @@ Conseent to this knowledge he resorts to Me, i.e., meditates on Me, realising, '
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मांप्रपद्यते ऎंदरॆ बहुवाद पुण्य जन्मगळ अने - ऎंदरॆ, अवसाने - कळॆदनंतर, वासु देव शेषक रसोहं - श्रीवासुदेवनिगॆ, शेषभूतनागिरुव निरतिशयानंद वुळ्ळव नानु, मत्तु तदाय स्वरूप स्थिति प्रवृत्ति - आ वासुदेवनिगॆ अधीनवाद स्वरूप स्थिति प्रवृत्तिगळन्नुळ्ळवनु नानु, सच – आ वासुदेवनादरो, असंख्यॆयगळाद कल्याण गुणगळिंद युक्तनागिरुवदरिंदले, प र त र 8 - ऎल्लरिगिंत श्रेष्ठ, इति ऎंबदागि, ज्ञानर्वा भूत्वा - ज्ञानवन्नु हॊंदि दवनागि, वासुदेव एव - श्री वासुदेवने, मन - ननगॆ प्रापकनू मत्तु परम प्राप्य न सह, मत्तु अन्यदपि - इष्टे अल्लदे बेरॆयाद, यन्मनो रथवर्ति - यावुवु नन्न मनस्सिनल्लि पुरुषार्थवागि इवॆयो अवॆल्लवू, स एव- अ॰तह मेलॆ हेळिद स्वरूप रूप गुणादिगळुळ्ळ, भगवंतने, मन तत्सत्वम् ननगॆ अवॆल्लवू अवने इति ऎंबदागि, मां प्रपद्यते ऎंदरॆ नल्लि अण्ण शरणा गतियन्नु माडि, मां उपास्ते - नन्नन्नु उपासनॆ माडुत्तानॆ. ये जन्म कोटिभिस्सिद्दास्तेषामनेत्र संस्कृतिः - “ यारु अनेक जन्मगळिंदुंटाद सुकृत परिपाकदिंद सिद्धरागिद्दारो अवरिगीग कॊनॆयल्लि ई मोक्षपायदल्लि निष्ठॆयुंटागुत्तदॆ ”; (पौ. सं.) (२) जन्मांतर सहस्रेषु तपोध्यान समाधिभिः । नराणां क्षीणपापानां कृष्ण भक्तिः प्रजायते (पा॰चरात्र) “ अनेक जन्मगळल्लि माडिद तपस्सेनु ध्यानवेनु समाधि ए इवुगळिंद क्षीणवाद पापगळुळ्ळ मनुष्यरिगॆ ऎंदरॆ सुकृतशालिगळिगॆ, कॊनॆयल्लि श्रीकृष्णनल्लि भक्तियु हुट्टुत्तदॆ", 'इत्यादि प्रमाणगळू, बहूनां जन्मनां ऎंबुदर अभिप्रायवन्ने सूचिसुत्तवॆ. ई मेलिस “ जन्मांतर सहस्रेषु ” ऎंब श्लोकदल्लि कॆलवरु विशेषार्थवन्नु हेळुवरु, इदु सरिये ऎंदु प्रासज्ञकवागॆ केळुवॆवु. हिंदिन अनेक जन्मगळल्लि अनुष्ठिसिद तपस्सु, ध्यान समाधिगळि॰द पापगळन्नु कळॆदुकॊंडु ईग जन्मवॆत्तिरुववरिगॆ हिंदिन जन्मगळल्लि अंतह कर्मयोगानुष्ठानवन्नु माडिदुदरिंद ईग कर्मयोगद अवश्यकतॆ इल्लदॆये उपासनक्कॆ अर्हतॆयुंटागुत्तदॆंब वादवु शास्त्र सम्मतवादुदे ऎंबुदु. फलक्कॆ अज्जा जगळ साहचरियु बेकागिरुवदरिंद अण्ण अथवा अज्जियिंदले फलसिद्धि युंटॆंब वादवु शास्त्र सम्मतवल्लवु. हेगॆंदरॆ : ऒंदु यज्ञद कॆलवु अंगगळु नडॆदु विघ्न प्राप्तवादरॆ पुनः आ यज्ञवन्ने कालानंतर प्रारंभिसिदरॆ, हिंदॆ मादिद अ॰गगळ त्यागवु शास्त्र सम्मतवल्लवॆंदु तोरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+goal and also the means (for its attainment), And whatever else remains as (mere) desire in the mind, He alone is all that to me" This high- souled man, that 18, high-minded man, is hard to find It is very hard, indeed, to discover him in this world.
 </details>
 </details>
 
@@ -182,6 +199,16 @@ This is the only meaning of the statement that 'Vasudeva is all,' because of the
 “प्रियोहि ज्ञानिनोत्यर्थमहं” - ज्ञानिगॆ नानु इष्टॆंदु हेळलु साध्यविल्लदष्टु प्रियनॆंदू, * आस्थित स्नेहि युक्तु ता मामेवानु, मांगतिं ” नन्नन्न सर्वश्रेष्ठवाद प्रात्यवॆंदु नन्नल्ले यावागलू सक्तवाद मनस्सन्नुळ्ळवनागि नन्नन्ने सर्वश्रेष्ठवाद प्राप्यनॆंदु आश्रयिसिरुवनॆंदू, प्रक्रमात् - उप क्रमिसि हेळिरुवदरिंद ; इदरिंद प्रापकनू अवने, प्राप्यनू अवने, ऎंदु हेळिदंतायितु. इल्लि ज्ञानवांश्चायं ई ज्ञानर्वा ऎंबधिकारियू कूड, उक्त लक्षण एव - ईग हेळल्पट्ट लक्षणवुळ्ळवने ऎंदरॆ मेलॆ हेळिद हागॆ * वासुदेव शेषकर सोहं ” ऎंब ज्ञानवुळ्ळवनॆंब भाववु.
 
 ऒंदु स्वरूप विकारवुळ्ळ अचित्रकृति, इदु अपरा प्रकृतियु ; इन्नॊंदु स्वरूप विकारविल्लदॆ ज्ञान स्वभावद विकारमात्रवुळ्ळदुदागिरुवदु, आ कारणदिंद पराप्रकृतियु ; इवॆरडू ऒट्टिगॆ सेरिरुवदरिंद समस्त जगत्तिन व्यापारगळॆल्ला नडॆयुत्तवॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Only this is the meaning of the declaration that Vasudeva 18 all,367 on account of this topic having been begun with the statements. "For I am inexpressibly dear to the man of wisdom" (VII 17), and For with dedicated self, he is devoted exclusively to Me as the highest goal" (VII 18) And the man (referred to here as) possessed of knowledge is indeed of the characteristics given here, because of his having the qualities of the man of wisdom described earlier
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+be the loftiest goal and he desires Him only (such a person is hard to come by) - this is what is meant by the statement 'Vaasudeva is all'.
 </details>
 </details>
 
@@ -290,6 +317,24 @@ Again, the excellence of a Jnani is told here. Krishna says that one gets such k
 
 ई मूरु तत्वगळाद चिदचिदीश्वरर स्वरूप स्थिति प्रवृत्तिगळ ज्ञानवुळ्ळवनन्ने ज्ञानर्वा ऎंदु उपदेशिसिते विना, वासुदेवस्सत्वं ऎंबुदरिंद ई विश्वदल्लि रुवदॆल्ला वासुदेवनॊब्बने विना, ई परिदृश्यवाद जगत्तु ऎल्लवू मिथ्यॆंदु ऎंदिगू बोधिसलिल्लवु ; मत्तु वासुदेवनॆनिसुव निर्गुण परमात्म ऒब्बने इरुव, जीवनू अविद्या गृहीतनाद परमात्मने, अचित्तॆल्ला मिथ्य ऎंदू बोधिसलिल्लवु. आदुदरिंद इंतह ज्ञानवुळ्ळवनादरो, समहात्मा सुदु र्लभः ऎंबुदरिंद अंतह ज्ञानियु अति विरळवु. अवनु महात्मा एकॆंदरॆ आतने जीवदरॆयल्ले मुक्तनागुवदरिंद जीवन्मुक्तनॆंदु कॊंडाडलिल्लवु ; जीवन्मुक्तिभाववु शास्त्र सम्मतवल्लवॆंबुदु भाष्यादिगळल्लि सुप्रसिद्धवु. पावनत्यादि महा भागवतरूप महात्मयु इद्दरू इरबहुदु ; आदरॆ इल्लि अनावश्यकवागि अदू इल्लि हेळलिल्लवु. इल्लि मुख्यवागि हेळबेकाद महात्मियु यावुदॆंदरॆ ज्ञानर्वा आदुदरिंदले, माहात्मयु. परमात्मन स्वरूप ज्ञानवू तन्न स्वरूप ज्ञानवू चन्नागि उंटागिरुवदर मूलक तानु परमात्मनिगॆ शेषभूतनागि आतनिगॆ अधीननु ऎंब सुज्ञानवुळ्ळवनादुदरिंद महात्मा ऎंबुदक्कॆ महामना ऎंदु अर्थ माडिरुत्तारॆ. सुदुर्लभः ऎंबुदक्कॆ दुर्लभतरः ऎंब व्याख्यानदिंद मोक्षार्थियल्लदॆ इतर पुरुषार्थि गळागियादरू, तन्नन्नु उपासन माडुवदू दुर्लभवे ऎंब सूचनॆगागि ; मोक्षार्थियागि उपासिसुवनादरो दुर्लभतरनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+For it has been taught that the two prakrtes, the animate and the inanimate, have their sole delight in depedence on the Supreme Person in the verses beginning with Earth, water," (VII 4) and ending with Ahankara this prakrti, thus divided into eight (principles), is Mine Thus is (My) lower (prakrt) But know that which is other than this (lower one), and which is life-constituting, to be the higher prakrti belonging to Me" (VII 4-5) In the passage beginning from "I am the (place of) origin as well as the (place of) dissolution of the whole universe (Thus), other than Myself, there is nothing whatever which is higher, O Arjuna (Dhananjaya)" (VII 6-7), and ending with "Those things which are sätterka, those which are rajasa and those which are tamasa, understand them to have pro- ceeded from Ma But I am not in them they are in Me" (VII 12), it has been taught that the two prakrtes both in their causal state and in the state as effect are such that their essential nature, continued existence and activities are under the control of the Supreme Person and that the Supreme Person is superior to everything because of all His modes Hence he alone (who holds Vasudeva to be very- thing) is here mentioned as the man of wisdom
+
+t
+
+He (Sri Krapa) proceeds to explain the difficulty of finding this man of wisdom
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Slokas to follow viz 7.17, 7.18 are relevant here. 7.4, 7.5 relate to two Prakritis, animate and inanimate, which are subservient to him.
+
+Also of relevance are 7.6 7.7 and 7.12.
+
+The Supreme Person is superior to everything and in all respects (19).
+</details>
 </details>
 
 अतः स एवात्र **ज्ञानी**त्य् उच्यते।
@@ -324,6 +369,14 @@ Jnani all that is Vasudeva only’. This is also as per pramanas – त्व�
 “तात्वं मातात्वं दयित तनयस्वं प्रियसुहृत्तमेवत्वं मित्रं गुरुरसि गतिश्चासि जगतां” (स्तोत्ररत्न ६०) ऎंब श्लोकदल्लू त्वमेव माता च पितात्वमेव त्वमेव बंधुश्च गुरुमेव । त्वमेव विद्याद्रनिणं त्वमेव त्वमेव सत्वं ममदेव देव ॥ ऎंब गांधारि वाक्यक्कनुगुणवागि “ वासुदेव एव मम प्रात्यं प्रापकं च, अन्यदपि यन्मनोरथवर्तितत्समिति” ऎंदु व्याख्यान माडिरुत्तारॆ. वासुदेवस्सत्वं ऎंदु यावाग सामानाधिकरण्यदिंद हेळल्पट्टितो आग ऎरडू भिन्नार्थवुळ्ळवुगळॆंबुदु सिद्धवु. ऎरडू परब्रह्मवे आदरेनु ? ऎंदरॆ, तुरग अश्व शब्दगळिगॆ हेगॆ सामानाधिकरण्यवु सिद्धिसुवदिल्लवो, हागॆये इल्लियू कूडुवुदिल्लवॆंदु हेळुवॆवु. आदुदरिंद तावु माडिरुव व्याख्यानवे समंजसवादुदॆंदु मुंदॆ उपवादिसुत्तारॆ.
 
 वासुदेव स्पर मित्र स्वायमेवार्थ8 - वासुदेवस्सर्व॰ ऎ॰बुदक्कॆ नावु हेळिद ई अर्थवे सरियादभिप्रायवु, एकॆंदरॆ हेळुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+387 Sri Sankara explains that Vasudeva is the Self of all The Drastina interpret the statement of identity to mean that" Vasudeva is the cause of the existence, etc, of everything" or, taking sarea to mean 'perfect'," Vasudeva is the absolutely Perfect Being" (See Subba Rau's English rendering of the Gita according to Sri Madhva) 7 ( points out that the equation of all things with Vasudeva cannot rest on sublation (as when a pillar mistaken in the dark for a thief is later discovered to be only a pillar), superimposition or absolute identity Moreover, the context suggests something other than the view that Vasudeva is all things because He has all things for His body  
+358. This refutes the view that the desires mentioned here refer to those of the first three classes of devotees (T. C.).  
+350. T. C. says that this is different from the view that there is only one Self and that gods like the sun have no separate individual selves, but are like the incarnations of the one Lord.
 </details>
 </details>
 </details>

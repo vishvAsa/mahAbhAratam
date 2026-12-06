@@ -45,6 +45,20 @@ told as प्राण here. स एष प्राण एव प्रज्�
 
 भाष्यार्थवु :- त्वमक्षरं परमं ऎंदु हेळल्पट्टिरुवदरिंद इल्लि पर ब्रह्मनु अक्षर शब्ददिंद वाच्यनु ऎंबुदक्कॆ मुंडकोपनिषत्तिनल्लि हेळल्पट्टिद्दा नॆंदु प्रमाणवन्नु मॊदलु तोरिसुवदक्कागि उपनिषत्तु-ऎंदारंभिसिरुत्तारॆ. उपनिषत्तुगळल्लि “द्वे विद्यॆ वेदित” ऎंदरॆ अपरा परा ऎंब ऎरडु विद्यॆ गळु तिळियतक्कवु ऎंबिवे मॊदलादवुगळल्लि वेदितव्यतया निर्दिष्टं-तिळिय तक्कवु ऎंबिवे मॊदलादवुगळल्लि, वेदितव्यतया निर्दिष्ट ०-तिळियतक्कवॆंबु दरिंद हेळल्पट्टिरुव, परमं अक्षरं श्रेष्ठवाद अक्षरशब्द वाच्यनु, निकार नादुदरिंद अक्षरशब्ददिंद हेळिसिकॊळ्ळुवनु, त्वमेव नीने, अल्लि हेळल्पट्टि रुव वाक्यवु यावुदॆंदरॆ “अथपरा यया तदक्षरमधिगम्यते” ऎंबुदु. “मुंदॆ परविद्यॆयु हेळल्पडुवदु ; याव परविद्यॆयिंद आ अक्षरशब्द वाच्य वाद परब्रह्मवु अधिगम्यते आधिक्केन गम्यते ऎंदरॆ दर्शनसमानकार ज्ञानदिंद साक्षात्करिसल्पडुत्तदो अदे परविद्यॆय विषयवाक्यवु. उपनिषत्तु ऎंदु बहुवचनदिंदलू, आदिष्टु ऎंब प्रयोगदिंदलू, इतर उपनिषत्तुगळ कॆलवल्लि हागॆ प्रयोग उ॰टॆ॰बुदु सूचितवु. “यस्सेतुरीजानानां अक्षरं ब्रह्मयतरं” ऎंदु कठोपनिषत्तिनल्लि (३-६) अकारनाद परब्रह्मवु
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 You are the Indestructible, the Supreme One, He who is to be known You are the supreme abode of this universe You are inexhaus- table, the protector of perpetual dharma My conviction is that You are the External Purusa
+
+The Supreme Indestructible Entity pointed out as that which ought to be known in such Upanisadic texts, as "Two sciences are to be known" (Mund Up I 1 4)547 18 You alone The supreme abode of this universe, that is, what constitutes the supreme support
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** tavedam
+
+Upanishads (Mundaka 1.1.4) declare that two lessons (Vidyas) are to be learnt; You alone are the Supreme support to the Universe; You are unchangeable (immutable) despite Your attributes and manifestations.
+</details>
 </details>
 
 
@@ -143,6 +157,16 @@ the form that Arjuna saw with his normal eyes before he saw the विश्व�
 
 अहंकारदिंद इदीग नन्न अभिप्रायवॆंदु अर्जुननु हेळलिल्लवु. नानु तिळि दिरुवदु हीगॆ ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+of this uriverse is You alone You are inexhaustible, that is, not hable to decline. Of whatever nature, quality or dominion You are, You remain always with that same form The protector of perpetual dharma, that is, he who protects the eternal dharma of the (eternal) Veda with the help of incarnations like this, 18 You alone My con- Viction is that You are the Eternal Puruşa You have been re- garded,548 that 18, known by me as the Eternal Puruşa described in such texts as "I know this great Purusa" (Taut Ar III 12 7) and "(That Divine) Person who is the highest" (Mund Up III 2 8) The meaning 18
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+You are protector of Dharma and Vedas through incarnations such as this.
+</details>
 </details>
 
 
@@ -170,6 +194,11 @@ I know you are the everlasting Person. I know You are the eternal Person, descri
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 रामनु तन्न बालनॆंदु भ्रमिसिद दशरथनिगॆ “अहं वेद्रि महात्मानं“ श्रीरामनु यारॆंबुदन्नू नानु नन्न तपोब लादिगळिंद तिळिदिरुवॆनु, इवुगळु निन्नल्लिल्लदिरुवुदरिंद नीनु तिळियलारॆ ऎंबुदे हेगॆ अर्थवो हागॆ ऎंब भाववु. अहंकार सूचकवाक्यवल्लवु. “एतंपुरुषं महाम् ” विश्वामित्ररु हेगॆ दशरथनिगॆ नंबिकॆ हुट्टिसलु हेळिदरो, हागॆये वेद पुरुषनागि उपासकनागि नंबिकॆयन्नु हुट्टिसलु हेळुत्तानॆ एनॆंदरॆ-अहं-स्वामि कृपॆयिंद सत्वज्ञनागिरुव वेदपुरुषनाद नानु, एतं जगत्कारणनागि, जगदंतरामियागि कल्याणगुणयोगवुळ्ळव नागि, सत्व विभूति नायकनागिरुव मत्तु चेतननिगॆ प्रापक प्राप्यनागिरुव, पुरुष॰- परम पुरुषनन्नु महांतं-अपरिच्छिन्न स्वरूपगुण विभूतिगळन्नुळ्ळ वनागि वेद-तिळिदिरुवॆनु.” मत्तु (२) परात् -श्रेष्ठराद ब्रह्मरुद्रादि वर क्किंत, दिव्यं-तेजोमयनाद, परंपुरुषं श्रेष्ठ नाद परम पुरुषनन्नु, उपैति-हॊंदुवनु इत्यादिसु-इवे मॊदलादवुगळल्लि, उदितः- हेळल्पट्ट, सनातनः पुरुषः-अनादिपुरुषनु, त्वमेवेति- नीने ऎंदु, मे मतः- ज्ञातः- नन्न अभिप्रायवागि तिळिदु बंदिरुत्तदॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+As stated in Taittriya Aranyaka (3.12.7) You are the eternal, great Purusha; one who is higher than the highest (Mundaka Up 3.2.8).
 </details>
 </details>
 
@@ -201,6 +230,21 @@ You, who were till now known to me as the most distinguished of the race of Yadu
 यदुकुल तिलक-यदुवं शक्कॆ तिलकप्रायनागि जनिसिरुव, त्वं-नीनु, ऎंदरॆ बाह्य चक्षुस्सिगॆ यदुकुल तिलकनागि तोरुव नीनु, एवं भूतः- ई विश्वक्कू कारणनागि ई विश्वक्कॆल्ला आधारभूतनॆंदु प्रदर्शिसुव ई विश्वरूपनागि, इदानीं-निन्न निर्हेतुक कृपॆ यिंद ईग, मया साक्षात्कृतः- नन्निंद नीनु दयपालिसिद दिव्य चक्षुस्सिनिंद साक्षात्करिसल्पट्टिरुत्तीये, इत्यर्थ8-ऎंब अभिप्रायवु. वेदवॆल्ला अनादि यागि अदरल्लि बोधितवागिरुव धरगळू अनादियादवादुदरिंद वैदिक धर्म गळॆल्ला शाश्वत धर्मगळु, अंतह धरगळिगॆ श्री कृष्णनु गोप्ता ; अंतह धर गळ संस्थापनॆयू सह अवतारक्कॆ उद्देशवु आदुदरिंदले “एव मादिभि रवतारैस्तमेव गोप्ता" इंतह धम्म संस्थापनॆयु अनेकवाद मत्स हंस रामाद्यवतारगळल्लियू कूड नडॆदिदॆ ऎंदु तोरिसुवदक्कागि “ एव मादिभिः” ऎंब प्रयोगवु, इल्लिरुव पुरुष शब्दवु ऎरडु विध धातु व्यत्पत्ति यिंदलू परम पुरुषनन्ने बोधिसुत्तदॆंदु हिंदॆये उपपादिसल्पट्टिरुत्तदॆ. अदक्कागि ऎरडु उपनिषद्वाक्यगळन्नु प्रमाणवागि इल्लि उदाहरिसिरुत्तारॆ. मूलदल्लिरुव मतोमे ऎंबुदक्कॆ मतोमे ज्ञातु- ऎंब व्याख्यानदिंद अर्जुननॊब्बन अभिप्राय मात्रवे अल्लवु, ऎल्ला ज्ञानिगळ अभिप्रायवू हागॆ ये ऎंदु तिळिसिदंतायितु. इल्लियू साक्षात्कृतः ऎंबुदरर्थवु भक्तियोग दिंदुंटागुव साक्षात्कारवल्लवु. हिंदॆ पश्यामि ऎंबल्लि ऎष्टर्थवो अष्टु मात्रवे इल्लियू ऎंदु तिळियतक्कद्दु.
 
 (१) पुरुषसूक्तवु, (२) मंडक ३२.८.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+"You, who are the ornament (lit tilaka) of Yadu's race, have been cognised through direct perception by me now as of this nature "549
+
+**Notes:**  
+548 Matah' in the verse does not express mere opinion or belief in this context it is ascertained knowledge  
+549 In this verse, You' refers to the form of Krapa seen in the past by Arjuns with his physical eyes the description applies to the form now being seen with divine eyes (T, C)  
+550. Set-Sapkare renders "with the sun and the moon as eyes".
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+You, the most distinguished of the Yadu clan, till now unknown to me, have now been realised through direct perception of a nature hither to unknown to me (18).
 </details>
 </details>
 </details>

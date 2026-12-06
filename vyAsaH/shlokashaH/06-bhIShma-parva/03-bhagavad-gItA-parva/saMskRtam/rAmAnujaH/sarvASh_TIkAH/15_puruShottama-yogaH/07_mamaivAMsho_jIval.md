@@ -68,6 +68,22 @@ Their forms are – देवमनुष्यादि, जीवभूतः 
 
 ननगॆ अ पृथक्सिद्ध विशेषणवागि नन्नॊ॰दिगे इरुववनागि, कश्चित्-बद्धनागिरुव ऒब्बा नॊब्ब जीवात्मनु, अनादिकरू पविद्यावेष्टितः - अनादियागि बंदिरुव कल्म रूपवाद अज्ञानदिंद आवरिसल्पट्ट वनागि, इदरि॰द अ॰तह परमधामवु ऎ॰दरॆ स्वस्वरूपवु ईग प्रकाशिसदे इरुवदक्कॆ “मायया सन्निरुद्धः” ऎंदू, *अन* तेन हि प्रत्यढाः” ऎंदू श्रुतियल्लि हेळिरुव हागॆ, कारणवु हेळल्पट्टित. जीव भूतः- बद्ध जीवनु, जाकवच नवु, जीवलोके वर मानः- बद्ध जीवात्मरलोक दल्लि ऎंदरॆ ई लीलाविभूतियल्लि इरुववनागि, देवमनुष्यादि प्रकृति परिणाम विशेष शरीरस्थानि- देवतॆ मनुष्य आदि पद दिंद सिद्ध साध्यरे मॊदलादवर तिर गंतुगळे मॊदलाद प्राणिगळू सह हेळल्पट्टरु, इंतह प्राणिगळ परिणाम विशेषगळागि शरीरदल्ले इरुव, मनषष्ठानीयाणि - मनस्सु सेरि आरतद ज्ञानेंद्रियगळन्नु, कर्षति-आकर्षिसुवनु, इल्लि कश्चित् ऎंदु हेळिरुवदु अज्ञनागि शास्त्रज्ञानवे इल्लदॆ मोक्षार्थियल्लद बुबुकु जीवनन्नु कुरितु हेळिदुदॆंदु भाविसतक्कद्दु. हीगॆ कल्मरूपा विद्यावेष्टि तः ऎंदु हेळिदुदरिंद ई अविद्या वेष्टि तत्वदिंद जीवात्मनिगॆ मात्र हेयत्ववन्नु हेळिद हागॆ आयिते विना आतनॊंदिगे यावागलू सेरि इरुव परमात्मनिगॆ हेयत्वविल्लवु. हागॆये मुक्तनिगू ईग हेयत्वविल्लवु. बद्धनिगॆ मात्र हेयत्ववु. ममांशवॆंदरॆ एक द्रव्यवाद नन्न एकदेशवॆंदु हेळुववरिगादरो, परमात्मनिगॆ अविद्या गृहि तत्वरूप हेयत्ववन्नु हेळिदंतागुत्तदॆब भाववू सूचितवु. इल्लि जीन पर माक्यवन्नु साधिसुवदक्कागि जलारवु आदित्यांशवॆंदू, घटाकाशवु नभा काशद अंशवॆंदू, उपवादिसि ऎरडक्कू ऐक्यवन्नु हेळिरुत्तारॆ. एकद्रव्यद एकदेशवरित्ववु ऎंदिगू अ॰शवागुवदिल्लवॆ॰दु हिंदिन श्लो कव्याख्यानदल्ले हेळल्पट्टिरुत्तदॆ. नीरन्नु प्रवेशिसुवदु सूरनल्लवु, अदक्कॆ एशेषणवागि अ॰श वागिरुव सूर किरणगळु. इवॆरडू भिन्नवे विना ऒ॰देयल्लवु. आदरॆ एका हेगॆ ? ऎंदरॆ ऎरडू विशेष विशे: हणवागि एकत्ववु, ऎड तॆरूपवागि समवु. हागॆये घटाकाशवु नभस्साद आकाश अंशवॆंबुदेनो नावू ऒप्पु वॆवु; भिन्ननवे विना एकत्वनवल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+7. Even while being an eternal part of Myself, it becomes the bound self in the world of (cycle) life and draws to self the senses of which the mind 18 the sixth and which are seated in the prakti
+
+That (entity) whose essential nature has been described thus (se, the individual self), even while being a certain eternal part of Myself,750 becomes the bound individual self and remains in the world of (cyclic) life, having been encompassed by ignorance in the form of karma whose beginning 18 unknown it draws to itself the senses, of which the mind is the sixth, and which are seated in the bodies that are of gods, men and other such beings, and are particular modifications of the prakti Something else (e, another part of Myself) abides in its own essential nature, freed of this ignorance, by the way already taught But that which has become the bound individual self has its power and knowledge extremely diminished Being the ruler over the senses of which the mind is the sixth and which are in bodies that are particular modifications of the prakṛti and are acquired through karma, it (te, the self) draws them hither and thither according to its karma
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The eternal jivaatma or the embodied self is fragment of My own being; and it is that alone which draws round itself the mind and the five senses, which rest in the Prakriti.
+
+The self thus described, forming an eternal part of Myself, becomes the 'bound individual self' due to ignorance in the form of Karma.
+
+It draws to Itself the five senses and the mind, as in men, devas etc, that are modifications of the Prakriti.
+</details>
 </details>
 
 कश्चिच् च पूर्वोक्त-मार्गेणास्या अविद्याया मुक्तः स्वेन रूपेणावतिष्ठते।
@@ -125,6 +141,19 @@ To the doubt that if the Jivatma is the अंश of Paramatman being HIS vibhut
 - लब्द प्रकृति परिणामविशेष रूप शरीरस्थानां - तानु हिंदिन जन्मगळल्लि माडिद कर्मगळिंदुंटाद, प्रकृतिय परिणाम रूपवागि शरीरदल्लिरुव, मन षष्ठानां - मनस्सिनॊंदिगॆ, आरु आद, इंद्रियाणां - ज्ञाने॰द्रियगळिगॆ, पंचद शोध्यायः
 
 ईश्वरः-नियामकनागि, तानि-आ इंद्रियगळन्नु कानुगुणवागि, इतस्ततः- इल्लिंद, कर्षति - आकर्षिसुत्तानॆ. इंद्रियगळ मूलक विषयोपभोगग ळन्नु सेविसुत्तानॆंब भाववु. ई अभिप्रायवु मुंदिन ९नॆय श्लोकदल्लि “विषयानुपसेवते” ऎंबल्लि व्यक्तवु. ॥७॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+750, Sri Sankara says that the individual self is a fraction or part of the Supreme Self in the manner in which the reflected image of the sun in water is a part of the sun or the space within a jar is part of the universal ether of space. That is, the individual self is only imagined to be part of the Supreme Solf The dvaitat view is that the souls are calloed amias because of their bearing some reduced similitude to the Lord ".  
+751. Térara' is taken by Sri Madhva to mean the Lord  
+752. Vide SB (III 1 1-3), whore it is taught that the self, when leaving a body, takes with it the elements in a subtle state and the senses resting in them, and that these produce its next body Under the last of these aphorisms, Brk Up (IV. 4 2) and this verse from the Gita are quoted
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The individual self, the Lord of these five senses and mind, and contracted w.r.t. power and knowledge 'forms a bound individual' through modification of Prakriti through Karma which draws the selves 'hither and thither' (7).
 </details>
 </details>
 </details>

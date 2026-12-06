@@ -42,6 +42,21 @@ What the 'Field is' namely, what its substance is;
 
 भाष्यार्थवु- तत् क्षेत्रं आ क्षेत्रवु, यावुदॆंदरॆ नानु याव क्षेत्र क्षेत्रज्ञद ज्ञानवे ज्ञानवु ऎंदु प्रशंसिसि हिंदॆ हेळिदॆनो आ क्षेत्रवु, निनगॆ ईग शरीरवागि संबंधिसिकॊंडिरुवदागि निनगॆ बंधकवागिरुव क्षेत्रवु, यच्च - ऎंदरॆ यल्ल व्यं-ऎंतह द्रव्यवो, यादृ-ऎंदरॆ,येषामाश्रय भूतं यावुगळिंद आश्रयवादुदो, याव इंद्रियादिगळिगॆ आश्रयवागिदॆयो ऎंब प्रायवन्नु ई भाष्यवु सूचिसुत्तदॆ ; यद्वि कारि ऎंदरॆ, येचास्यविकार यावुवु इदक्कॆ विकारगळू, यतक्क - ऎंदरॆ यतो हेतोरिद मुत्त ३० - याव कारणदिंद ई क्षेत्रवु उत्पन्नवायितो, इदरिंद पूरैकानु सारवागि तप्पलानु भवक्कागि उंटादुदॆंबुदु सूचितवु, इदर प्राय वन्नु सूचिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+3 What this setra 18, what it is like, what modifications it 18
+
+liable to, from what cause and (of) what (nature) it 18 hear this briefly from Me
+
+(1e, for what purpose) (it has sprung up) who he (the self) 18, and of what powers-
+
+What this kşetra 18, that 18, of what substance, what it is like, that is, of what it is the substratum, what modifications it 18 liable to, that is, what its modifications are; from what cause (it has sprung up), the meaning being for what purpose it has been produced, 43 and what that 18, of what nature it is. who he 18, that is, who the ketraja is, of what nature he is, of what powers, that is, what his powers are all this, briefly, that is, in a concise form, hear from Me
+
+fafadgan mici uzaifafafad qua, i
+
+awgaudsia ¿gufafafafart: 11 × 11
+</details>
 </details>
 
 **यादृक् च** येषाम् आश्रय-भूतम्;  
@@ -56,6 +71,13 @@ what it is 'like', namely, what things depend on it;
 <details><summary>वेङ्कटनाथः</summary>
 
 वक्ष्यमाणेन्द्रियाद्याश्रयत्वानुसारेण यादृक्-शब्दार्थम् आह -- **येषाम् आश्रय-भूतम्** इति।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+1 Which has been declared (lt sung) variously by the sages, by the Vedas, varied (in modes of teaching) and differentiating (among the things taught), and likewise (dealt with) in the reasoned and conclusive words wchuh constitute the Brahma-sutras
+
+It is this truth about the Apetra and the Asetrajia that has been declared (ht sung) variously, that is, in manifold ways by Pari- sara and other sages For instance "I, you and so also others, O King, are borne (as by a flood) by material elements(taking the form of bodies) Fallen into the flowing stream of the gunas, even the collection of material elements (e, the body) moves (and acts in various ways) These qunes, the saltia and others, O ruler of the earth, are under the influence harma Karma is accumulated by nescience (which mistakes what is not the self for the self), and this (harma) is in all creatures without exception The self is pure, indestructible, immutably calm, devoid of the gunas and is lugher than the pakiti" (VP II 13 69-71) 644
 </details>
 </details>
 
@@ -99,6 +121,20 @@ what the 'purpose' is for which it has been originated;
 
 य प्रयोजनायोत्पन्न मित्यर्थ-याव प्रयो जनक्कागि उंटादुदो ऎंब भाववु, यत् - ऎंदरॆ, हिंदिन यत्- शब्ददॊंदिगॆ पुनरावरिदोष निवारणक्कागि, यरूपं चेदन - ऎंब भाष्यवु, इदु याव स्वरूपपुळ्ळदो ऎंदरॆ विविध जड द्रव्यद संघातवो इल्लवे ऒंदे द्रव्यवो, इवॆल्लवन्नू मत्तु, सच यः-ऎंदरॆ, स च क्षेत्रज्ञ : यरूपः ई क्षेत्रदॊंदिगेने इरुवनॆंदु हेळिद अवनादरो ऎंदरॆ क्षेत्रज्ञनादरो, याव स्वरूपपुळ्ळवनो, यत्पभावश्च ऎंदरॆ येचास्य प्रभावा यावुवु आ
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Similarly "Because the body which is characterised by the head, the hands, and such other organs, is distinct from the purusa (or the individual self), which of these, O King, am I to designate by this name of 'I'" (Ibnd 11 13 89) And also "Are you this head, or (are you) indeed the chest, or similarly your stomach? Or are you indeed the feet and other limbs, or 18 (all) this yours, O King? You remain distinct from the parts of your body, King Become intelligent, O King, and consider, Who am I?" (Ibid, 11 13 102-3)64
+
+They declare that the two entities (the individual self and the prakrti), which are thus distinct, have Vasudeva for their Self "The senses, the faculty of attention, the faculty of intellection,
+
+vigour, splendour, strength, courage,-these, as well as the keetra and the ketrajña, they (s e., the sustras) say, have Vasudeva for their Self" (M.B XIII 149 113)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Now listen to Me in brief what the Field of activity is and how it is constituted its changes , the purpose it serves and what it is finally who is that Field- knower (self) and what his influences are.
+</details>
 </details>
 
 **यद्** यत्-स्वरूपं चेदम्;  
@@ -140,6 +176,31 @@ what the 'purpose' is for which it has been originated;
 
 क्षेत्रज्ञन प्रभावगळो, तत्सत्वं - हीगॆ इवॆल्लवन्नू, ऎंदरॆ ई अचित्ताद बड प्रकृतियेनु, चित्ताद चेतन प्रकृतियेनु इवुगळ स्वरूप स्वभावगळ परस्पर यथार्थ वैलक्षण्यवन्नु, समासेन ऎंदरॆ सण - सहवा, मत्त नन्न मूलकवागि, इदु मूलद मे ऎंबुदर अर्थवु, क्षण - साव धानदिंद केळु, इल्लि यादृक्कॆ ऎंबुदरिंद ई शरीरवु इंद्रियगळिगॆ आश्रयवागि चेतनन करानुगुणवागि आतनन्नु बुभुक्षुवन्नागलि मुमुक्षुवन्ना गलि माडबहुदॆंब तात्सरवु सूचितवु. यतप्प ऎंदरॆ ऎल्लिंद उत्पन्न वायितॆंदर्थमाडिदरॆ, हिंदॆ हेळिद उपादान कारणत्ववे बोधितवागुवदरि॰द अदन्नु व्यावरिसि हेळुवदक्कागि यतो हेतोरिद मुत्पन्नं ऎंब व्याख्यानवु; याव कारणदि॰द इदु उंटायितु ऎंबर्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+By the Vedas, varied and differentiating, that is, by the Vedas known as the Rk, Yajus, Saman and Atharvan, varied in their modes (of teaching), the nature of the body and that of the self have been declared so as to differentiate (them from one another) In the follow- ing passage, the nature of the body is thus set out "From that same Self, indeed, the ether of space was produced, from the ether, air, from air, fire, from fire, water, from water, the earth, and from the earth, plants; from plants, food, (and) from food, the purusa This same purupa, indeed, is made up of the essence of food" (Tartt Up II 1 2). Afterwards that which is inner than this (body) and which 18 made up of the prana (or the vital breath which maintains life), and that which is inner even than this and which is made up of the mind are spoken of And then the nature of the ketrajña is set out in the passage "Different from and inner than this which has been mentioned before and which is made up of the mind is that (individual self) which is made up of understanding, (it too 18) the Self" (Ibid II 4 2) Finally, in the passage, "Different from and inner than this which is made up of the understanding is that which has an abundance of bliss, the (Supreme) Self" (Ibid II 5 2), Is described the Highest Self having an abundance of bliss, as cons- tituting the Inner Self even of the keetrayña (or the individual self) 47 Similarly, in the Rg, Sama, and Atharvana Vedas also here and there the separate and independent existence of the ketra and the kşetraña and their having the Brahman for their Self are clearly declared 648
+
+Likewise in the words which constitute the Brahma-sutras, in the words which are known as aphorisms treating of the Brahman, that 18, in the Sariraka-sutras for The Aphorisms on the Embodied),
+
+which are marked by reasoning and which are decisive, which are associated with logo and which end in settled conclusions. In the sutras beginning with, "The spatial ether is not (created), because there are no scriptural declarations to that effect" (Ved Sut II. 3. 1), 50 the determination of the attribute (of being impermanent) which belongs to the ketra 18 stated In the sutras beginning with. "The individual self has no origination because there are scriptural state- ments to that effect and because also that it 18 eternal is made out from them (e, the scriptures)" (Ibid., II. 3. 18), the determination 18 made of the true nature of the ketraja That it has the Lord for its Self because of its being under the control of the Lord is taught in the sutra That (ie, the power being the agent possessed by the individual self) 18, however, from the Supreme Being, because the scripture saye so" (Ibad II. 3 40)
+
+The purport (of this stanza) is Hear about the real nature of the Apetra and the Asetrayña, which, has been declared in manifold ways and which is being stated by Me concisely and very clearly
+
+**Notes:**  
+644 The sage, Bharata, known as Jada (the dull or the inert), is once forced to carry with others the palanquin of a king He walks too slowly for others The king asks him whether, in spite of his sturdy appearance, he is tired The sage replios that he is not sturdy and that there is no reason for getting tired, as he is not really carrying the palanquin How this can be is explained in the passage quoted above  
+645 The FP text generally reads' grivi' (or neck) in the place of uras' (er chest) in verso 102  
+646. The word, purupa', usually standing for the self', here means the body of the embodied person  
+647 This Upanisadic context is discussed at length in SB (I 1 13-18) The Self from which the other of space is produced is declared successively to be the Internal Ruler of the body, of the vital breath maintaining life, of the mind and of the individual self, and is finally identified as the Brahman having an abundance of bliss  
+648. T C. cites as examples Kaveh Up (III. 9), Ch Up (III. 14 4), Mund Up (II. 1. 2) and Svet. Up (I 9 and VI. 9).  
+649 Sri Sankara renders Brahma sutras' as sentences indicative of the Brahman' and catee Brh Up (I. 4. 7) in illustration  
+650 This aphorism sets out a view which is to be refuted The accepted conclusion is that the ether of space is created. The other aphorisms referred to here are II 3 2-8, 10-12.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Learn from Me briefly about that Field- what is its 'dravya' (substance) to what things it is home, what its modifications/ transformations (vikaara) are, why it has originated, its nature; who is the field - knower / his nature, powers?
+</details>
 </details>
 
 **यत्प्रभावश् च** ये चास्य प्रभावाः;  
@@ -171,6 +232,7 @@ what Its 'powers', are, namely, what powers It possesses.
 
 All this, briefly learn from Me.
 </details>
+
 </details>
 </details>
 

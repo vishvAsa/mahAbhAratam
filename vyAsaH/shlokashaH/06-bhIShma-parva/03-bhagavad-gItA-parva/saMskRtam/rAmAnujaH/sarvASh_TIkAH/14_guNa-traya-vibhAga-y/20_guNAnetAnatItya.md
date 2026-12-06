@@ -79,6 +79,26 @@ The embodied self - 'crossing beyond these three Gunas,' the Sattva and the rest
 
 जीवन्मुक्तियुंटॆंब वादवु प्रामाणिकवल्लवु. एकॆंदरॆ उपासनव्यतिरिक्त कालदल्लि दुःखानुभववु उंटागबहुदु, ई वादवु असत्यवॆंदु आपस्त॰बरि॰द निराकरिसल्पट्टिदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+30. Transcending these three gunas which are manifest in the body, the embodied self, freed from birth, death, senility and sorrow, enjoys that which 18 immortal.
+
+This embodied soul, transcending these three gunas, the sattva and others, which are manifest in the body,720 that is, manifest in the prakrt that has evolved into the form of the body, sees the self as different from them and as of the form solely of knowledge Freed
+
+from birth, death, senility and sorrow," 71 it enjoys that which is immor- tal, namely, the self This is My state Such is the meaning
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna said: What are the marks of one who has risen above these Gunas? What is his conduct? And how does he rise above the
+
+The Lord now elaborates as to what is the meaning of state of likeness to the Lord:
+
+After transcending the three Gunas which arise in the body from Prakriti (which itself becomes body), the embodied self perceives the self as 'different from Gunas and of the form of knowledge only'.
+
+Thus liberated from birth/death/old age/ sorrow It experiences the immortal self resembling My likeness (20).
+</details>
 </details>
 
 अथ गुणातीतस्य स्वरूप-सूचनाचार-प्रकारं गुणात्यय-हेतुं च पृच्छन्न् अर्जुन उवाच --
@@ -102,6 +122,15 @@ Arjuna now wants to know about the characteristics of one who has transcended th
 
 । सशरीरनिगॆ इष्टानिष्ट प्राप्तिगळुंटॆंदु ई श्रुतियु तिळिसुत्तदॆ. “अथ म मृतोभवत्यत्र ब्रह्मसमन्नु ते” (कठ, २.६.१४) ऎंदु श्रुति इदॆयल्ला ? आत्र ऎंबुदरिंद ई लोकदल्ले “ब्रह्मसमश्नुते” ऎंदु हेळिदॆयल्ला ? ऎंदरॆ, इल्लियू उपासन कालदल्लि मात्र परब्रह्मानुभव उंटॆंब भाववु. एकॆंदरॆ इल्ले जीवन्मुक्ति ऎंदरॆ तस्य तावदेव चिरं यावनविमो अथ संपत्सॆ” (छा॰. ५.२४.३) ऎंब श्रुतिगॆ विरोधवु. देहावसानवन्नु हॊंदि, अड्डिरादि मार्गद मूलक विरजावगाहनवू अमानवकरस्पर्शवू उंटागुव तनक प्राकृत शरीरवु होगुवदिल्लवु ; अनिष्ट निवृत्तियिल्लवु ; इदाद नंतर परम पद प्रवेशान॰तरवे इष्ट प्राप्तियु, हीगॆल्ला हेळुव श्रुतिगळिगॆ गति एनु ? आदुदरिंद “अमृत इहभवति” ऎंबल्ल, “अत्र ब्रह्म समुळ्ळु ते” ऎंबल्ल, उपासन कालदल्लि मात्र उंटागुव परमानंददिंद मुक्त तुल्य
 नागुवनॆंबुदे अर्थवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Arjuna now spoke, asking about the manner of conduct indicative of the essential nature of one who has transcended the gunas and about the way (lit cause) leading to such transcendence
+
+**Notes:**  
+721 That is, the sorrow caused by birth, death and old age, or birth, death, lod age and the sorrow that they cause (T C).  
+729 Langa here is to be understood as internal qualities, and not external marks like dress, ote Cf. Mann (VI. 66) (T. C.)
 </details>
 </details>
 </details>

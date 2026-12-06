@@ -52,6 +52,15 @@ Sloka 18.28 18.28
 
 वॆंदु हेळिरुत्तारॆ. आदुदरिंद ऎरडू भिन्नार्थवुळ्ळवुगळु ऎंदु भाविसतक्कद्दु. बुद्धिशब्दक्कॆ यतिवररु मुंदॆ विवेक पूरैकवाद निश्चयरूपज्ञानवॆंदु व्याख्यान बरॆदिरुत्तारॆ. इल्लि विवेक पूरकं ऎंदु हेळिरुवदरिंद इतराभिप्रायगळु सरि होगुवदिल्लवॆंदु सकारणवागि, सप्रमाणवागि, निषेधिसि यथार्थाभिप्राय वन्नु स्थापिसतक्कद्दॆ विवेकवॆंब भाववु. इदीग सात्विक धृतियिंद तोरुव भाववु. आदरॆ धृतियु सात्विक राजस तामसरूपदल्लि मूरु विधवादुदरिंद मूरक्कू सरिहोगुव हागॆ आरस्थायाः कियायाः ऎंदारंभिसि सामान्य वागि व्याख्यानमाडिरुत्तारॆ. ई धृतियू कूड सल्प दार्ड्यरूपवाद बुद्दि विशेषवे.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+38 The agent woho 18 unfit (for religious works), unrefined, in- different, depraved, dishonest, indisposed to exertion, dejected, and given over to long meditation (of evil deeds), ss said to be characterised by the
+
+tamas
+
+The agent who is unfit, that 18, who is unfit for works enjoined by the astras, and 18 engaged in perverse works, who 18 unrefined, that is, is not educated in the sastras, who is indifferent, that is, not inclined to take up the performance of works, who is depraved, that 18, whose taste is for black magic and such unholy rites; who is dis- honest, that is, is full of treachery, who is indisposed to exertion, that 18, 18 tardy in carrying out even works already undertaken, who
+</details>
 </details>
 
 **प्राकृतः** अनधिगत-विद्यः;
@@ -150,6 +159,11 @@ who is 'indolent' is one who is not inclined to carry out actions undertaken;
 अलसः - आरब्धेषु अपि कर्मसु मन्दप्रवृत्तिः, - lazy – slows down even karmas which he has begun to perform,
 
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** That doer is called Taamasika who is unqualified, uncultured, obstinate, depraved, dishonest, indolent (slothful), down-hearted and procrastinating.
+</details>
 </details>
 
 **विषादी** अतिमात्रावसाद-शीलः;
@@ -208,6 +222,16 @@ and one who is 'dilatory', is a person who, while engaged in black magic, etc., 
 Indrajaala. Some are for getting rid of gandharvas, spirits which seize people and so on.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 dejected, that 18, is of a tendency to be very depressed, and who 18 given over to long meditation, that 18, who, while engaged in black magic and such other acts, is given over to long continued thought of bringing about harm to others the agent who 18 of this kind is characterised by the tamas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The doer who is Ayukhtha - unqualified as per shaastras and doing acts against shaastras, unrefined-uninstructed, obstinate-not disposed to act, depraved-given to black magic, dishonest- treacherous, indolent- unwilling to undertake actions, down-hearted - being despondent, procrastinating - through black magic desiring long-standing evil to others, - such an one is said to be a Taamasika (28).
+</details>
 </details>
 
 एवं कर्तव्य-कर्म-विषय-ज्ञाने कर्तव्ये च कर्मण्य् अनुष्ठातरि च गुणतस् त्रैविध्यम् उक्तम्;  
@@ -226,6 +250,16 @@ Thus, has been told the threefold division in terms of the Gunas of the knowledg
 
 Sloka
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, the threefold division, based on the gunas, has been described in respect of the knowledge relating to the work that ought to be performed, of the work that ought to be performed and of the agent Now He (Sri Krsna) proceeds to speak about the threefold division, based on the gunas, of the judgement, which is of the fortu of settled conclusions with regard to all the ultimate principles and all the ends of human life, and that of the will
+
+**Notes:**  
+885 Depression is here expressed by Sri Ramanuja, using the term, ' avasida' This recalls the definition of avaadda' by the Väkyakira, quoted in the Laghuddhanta section of 8 B (111), in the context where steady meditation is shown to be the outcome of discrimination and six other qualities, one of which is anavasida The Väkyakara says "Avasada in the lustrelessness of the mind, due to the melancholy which is born out of the untowardness of tame and place, and the recollection of sorrowful things, eto "  
+886 Dirgha-altres is generally understood as one who takes a long time to do a work Probably, the word literally means one who has, or rather spins a long yam' T C justifies Sri Ramanuja's interpretation by deriving the word from the root, satra', in the sense of to think or meditate Sri Madhva gives as explanation which comes very near to this He says that a dirgha aldrin is one who goes on indicating for a long time and unnecessarily the faulte of others The usual meaning of a procrastinator is given by Sri Sankara.  
+887 This is how buddh is distinguished from jians as knowledge of a determinative kind which arises from the study of the astras prior to the time of performance of works and which forms the ease for the knowledge (and mental attitude) at the time of performance Sri Sankars, however, takes jñāns an a function (Fri) of buddh
 </details>
 </details>
 </details>

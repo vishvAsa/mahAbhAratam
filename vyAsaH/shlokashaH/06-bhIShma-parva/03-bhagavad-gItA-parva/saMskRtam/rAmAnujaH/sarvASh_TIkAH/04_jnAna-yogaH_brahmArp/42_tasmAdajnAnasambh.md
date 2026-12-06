@@ -78,6 +78,20 @@ Karmayoga was expounded. Then on the importance given to the aspect of knowledge
 
 भाष्यार्थवु :- तस्मात् - आ कारणद नॆरॆयिंद ऎंदरॆ कर्मयोगवे सत्व श्रेष्टवागि, अंतर्गत आत्मज्ञानवुळ्ळवागि, गुरूपदेशदिंद परिपाकावस्थॆयन्नु हॊंदि आत्मसाक्षात्कारक्कॆ हेतुवागिरुवदरिंद, अनाद्यज्ञान संभूतं - अनादि याद कर्मवासनॆयिंदुंटाद अज्ञानदिंद हुट्टिद, हूं. हृदयक्कॆ आंट न, आत्मविषयं संशयं - आत्म संबंधवाद संशयवन्नु, मयोप दिनात्मज्ञानासिना - नन्निंद उपदेशिसल्पट्ट आत्मज्ञानवॆंब कत्तियि॰द, इल्लि सत्येश्वरनागि सज्ञनागि परम कारुणिकनागिरुवदरिंद परम हितवादुदॆंबभि प्रायदिंद मयोपदिष्टेन आत्मज्ञानासिना ऎंदु हेळल्पट्टितु. आत्मनः ज्ञानासिना आत्मनः संशयं त्वा ऎंदू आत्मनः ऎंबुदन्नु काकाक्षिन्याय दिंद अन्वयिसबहुदु; आत्माविन धर्मभूतज्ञानविकासरूप कत्तियिंद आत्म विषयवाद संशयवॆंब वृक्षवन्नु छेदिसि ऎंदू अर्थमाडबहुदु, कत्तरिसि, मयोपदिष्टं करयोगं - नन्निंद उपदेशिसल्पट्ट कर्मयोग वन्नु, उभयविध ज्ञानाकारतॆयुळ्ळद्दु ऎंबदागि उपदेशिसल्पट्टद्दन्नु, आतिष्य अनुष्ठिसु, हेगॆ अनुष्ठिसतक्कद्दॆंदरॆ कर त्व फलसङ्गगळन्नु बिट्टु अनुषिसु ऎंब भाववु. इल्लि योग शब्दक्कॆ प्रकरणात् कर्मयोग निगमनवन्नु माडि हेळुवदरिंद कर्मयोगवॆंदु अर्थमाडिरुत्तारॆ. श्रीमच्छंकराचार्यरू कर्मयोगवॆंदे अर्थमाडिरुत्तारॆ. तदर्थ॰ - अदक्कागि, उत्तिष्ठ भारत - ओ भरतनाद योगिय वंशदल्लि हुट्टिरुवदरिंद मोक्षार्हनाद अर्जुन ने, उत्तिष्ठ - युद्धक्कागि एळु; इति - ऎंदु अध्याय समाप्तियु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+42 Therefore, cutting off with the sword of the knowledge relating to the self, this doubt, which is caused by ignorance and is established in the heart, practise (harma-yoga), O Arjuna (Bharata), and rise up
+
+Therefore, after cutting off, by the sword of the knowledge of the self as taught by Me, the doubt about the self which is born of beginn- ingless ignorance and is established in the heart, practise the karma-yoga taught by Me For that purpose, rise up, O Bharata Such is the
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** happiness .
+
+Hence, after slashing into pieces the doubts concerning the self by the sword of knowledge of self, which emanated from ignorance built up over beginningless past and lodged in the heart, practise Karma as instructed by Me.
+</details>
 </details>
 
 तद्-अर्थम् **उत्तिष्ठ भारते**ति।
@@ -100,6 +114,18 @@ For that, rise up, O Arjuna.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ नानु हेळिद रीतियल्लि भगवतिगोस्करवागि निन्न वर्णक्कॆ उचितवाद धर्मवन्नु भगवतिगागि आचरिसु ऎंब भावदिंद युद्ध माडु ऎंबुदु बोधिसल्पट्टितु. इंतु ज्ञानयोगवॆ॰ब श्रीमद्भगवद्गीतॆय नाल्कनॆय अध्यायक्कॆ चुं, मे, विजयराघवनिंद रचिसल्पट्ट आचार्यहृदयान्वेषिणी ऎंब अर्थ तात्पर्यादिगळु समाप्तवादवु. श्रीमते निगमान्य महादेशिकायनमः श्रीमते श्रीनिवास महादेशिकाय नमः
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+meaning
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+O Arjuna, rise up to fight.
+
+ง
 </details>
 </details>
 </details>

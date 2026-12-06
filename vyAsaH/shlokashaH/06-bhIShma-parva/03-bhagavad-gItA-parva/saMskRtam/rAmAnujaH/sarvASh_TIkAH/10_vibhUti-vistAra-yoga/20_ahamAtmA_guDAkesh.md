@@ -190,6 +190,22 @@ Sri Rangaramanuja Bhashya.
 
 भूतेभोजरो यं साणि भूतानि नविदुः, यस्य सत्वाणि भूतानि शरीरं, यस्सराणि भूतान्यरो यमयति, एष त आत्मारामृमृतः इति, (४) “य आत्मनि तिष्टन्नात्मनोजन्नरो,यमात्मानवेद, यस्मात्माकरीरं, “करस्साणि भूतानि” (गि, १२. १६) ऎंदिरुवदक्कॆ अनुगुणवागि सर्व भूत शब्दवु बद्ध जीवात्मनन्नु बोधिसुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20 I am the Self, O Arjuna (Gudakesa), seated in the hearts of all embodied beings And, I indeed, am the beginning, the middle and the end of embodied beings
+
+I remain as the Self in the asaya, the heart, of all beings who constitute My body The Self, indeed, is in every way the supporter and controller of and the recipient of service from the body To this effect, He (Sri Kisna) will teach "And I am seated in the hearts of all From Me come memory, knowledge, and the faculty of reason" (XV 15) and "The Lord dwells, O Arjuna in region of the heart of all beings, causing all beings that are mounted on the machine (of the body) to revolve (ie, to work) by means of the prakrts (or maya) (which 18 under His control and in accordance with its gunas) (XVIII 61)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** am Vishnu among the twelve sons of Adithi, among the luminaries I am the radiant sun. Of the Maruths am the
+
+I am the ‘aashaye' - the self in the hearts of the creatures which constitute My body.
+
+Self also connotes supporter and controller and 'Seshi'.
+</details>
 </details>
 
 
@@ -240,6 +256,16 @@ Now let us look at some explanations from Tatparyachandrika.
 
 इति ऎंदु मुंदॆ हेळल्पडुत्तदॆ. ई उपदेशवु श्रुत्यनुसारवादुदे ऎंदु तोरिसुत्तारॆ. शूयते च - श्रुति च यल्लू कूडा ई अभिप्रायवे हेळल्पट्टिरुत्तदॆ. (३) यः - याव प्रसिद्धनाद परमात्मनु, सद्वेषु भूतेषु तिष्य-समस्त प्राणिगळल्लू इरुववनागि (आधा रत्ववु हेळल्पट्टितु, सत्वभो भूते अन्नरः - हागिद्दरू समस्त प्राणि गळिगिंतलू बेरॆयवनागि, इदरिंद निर्विकारत्ववू तन्मूलक हेय प्रत्यनी कत्ववू बोधितवु. इदरिंद अदैत सिद्धांतक्कू विरोधवु. सराणि भूतानि- हीगिद्दरू, समस्त प्राणिगळू याव भगवंतनन्नु नविदुः- तिळियलाररो ऎंदु. हेळिरुवदरिंद अचित्संबंधदिंद ज्ञानतिरोहितत्ववु सूचिसल्पट्टितु. यस्य साणि भूतानि शरीरं - याव परमात्मनिगॆ ई समस्त चेतनरू अपृथक्षिद्ध विशेषणवागि शरीरवो, (इदरिंद विशिष्टाद्वतवु बोधिसल्पट्टितु.) यु-याव परमात्मनु, साणि भूतान्यरो यमयति - समस्त प्राणिगळ ऒळगॆ इरुवनागि अवरन्नु नियमिसुवनो, इदरिंद सर्वात्मकत्व, नियम्मत्वगळु बोधिसल्पट्टवु. एषः अंतह माहात्मयुळ्ळ ई परमात्मनु, तेआ कारण दिंद निनगू सह, आत्मा अंतरात्मावागि, अहमात्मा गुडाकेश ऎंबल्लि रुव अर्थवु बोधितवु. अंतर्यामियागिरुव अमृतः- आनंद स्वरूपनु.” इति ऎंदु हेळल्पट्टिरुत्तदॆ. मत्तु (४) “य-याव मत्तु (४) “य:-याव प्रसिद्धनाद पर मात्मनु, आत्मनि तिर्ष्क - ई प्रत्यगात्मनल्लू इरुववनागि, आत्मनो अन्तरः - ई प्रत्यगात्मनिगिंत बेरॆयागुववनो, जीवात्म परमात्म बेधवु उपदेशि सल्पट्टितु; हीगॆ परमात्म संबंधविद्दरू, यमाता नवेद - आ परम पुरुषनन्नु ई प्रत्यगात्मनु तिळियलारनो; यस्याता शरीरं - याव परमात्मनिगॆ ई जीवात्मनु शरीरवो, य आत्मानमंतरो यमयति - याव परमात्मनु हीगॆ जीवशरीरकनागि, जीवनिगॆ आत्मावागिद्दु कॊंडु आ आत्मावन्नु नियमिसुवनो, सः- अंतह माहात्मयुळ्ळ परम पुरुषनु ते निनगू सह, आत्मावागिद्दानॆ; निनगॆ अंतर्यामियागि, ते अंतर्यामियागि, अमृतः - आनंदस्वरूपनागि निनगॆ प्राप्तवागि आनंददायिकनु” इति ऎंबुदागि मेलिन श्रुत्यर्थवे उपपादिसल्पट्टिरुत्तदॆ. हिंदिन श्रुतियल्लि अचिद्विशिष्ट आत्मा वन्नू, ई श्रुतियल्लि सुम्मनॆ आत्मावन्नु कुरितु हेळल्पट्टितु. ऎरडू ब ऎरडू बद्धात्म नन्ने कुरितु हेळल्पट्टितॆंबुदु सिद्धवु; एकॆंदरॆ यमात्मानवेद ऎंदू, यं
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The Vedas also declare "He who, dwelling in all embodied beings, is within all beings, whom all beings do not know, whose body all beings are, who controls all beings from within, is your Internal Ruler and Immortal Self" (Brh Up III 7 21) and "He who, dwelling in the self, is within the self, whom the self does not know whose body the self 18, and who controls the self from within, He 18 your Internal Ruler and Immortal Self" (Madh Brh Up III 7. 22) 507 Thus I remain as the Self of all beings and am their beginning,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The shruthis declare "He who seated in all beings, being separate from them, who the beings do not know, for whom all the beings constitute the body, that who controls them from within, who is also your Inner controller, He is eternal".
+</details>
 </details>
 
 
@@ -258,6 +284,11 @@ Thus, I am the Self of all beings and I am their beginning, the middle and also 
 आत्मत्वेनावस्थानस्योपादानत्व-निमित्तत्वोपयोगात् पूर्वार्धेन सङ्गमयन्न् उत्तरार्धं व्याख्याति -- **एवम्** इति।  
 **एवम् आत्मतयावस्थितो ऽहम्** इत्य् अनेन निर्विकारस्य स्वस्यैवोपादानत्व-स्थापनम्।  
 देशतः कालतो वा, आदि-मध्यान्तत्व-मात्रम् अनुचितम् इति तद्-उपचरितम् आह -- **तेषाम् उत्पत्ती**ति।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+middle and end That is, I am the cause of their origin, maintenance and dissolution 508
 </details>
 </details>
 
@@ -298,6 +329,20 @@ included. Swamy Deshika gives an alternate definition giving the same meaning �
 
 साणि भूतानि न विदु! ऎंदू हेळल्पट्टिरुवदरिंद अचित्संयोगविरुवदरिंद ज्ञानतिरोहितत्ववु हेळल्पट्टिरुत्तदॆ; मुक्तात्मनन्नु कुरितु नवेद ऎंदु हेळलु साध्यविल्लवु, एकॆंदरॆ आतनु ज्ञान मॊदलाद गुणाष्टकगळिंद शोभिसुवंतवनु. हागादरॆ ऒ॰दे अर्थवुळ्ळ ऎरडु श्रुतिगळन्नु उदाहरिसिदुदु एतक्कॆंदरॆ, आत्मनु अचिद्विशिष्टनागिये इरलि, विशिष्टनल्लदे इरलि, आतनु यावागलू परमात्मनिगॆ अपृथक्सिद्ध विशेषणवागि शरीरवॆंदू, परमात्मनु आत्मावॆंदू तोरिसुवदक्कागि ऎंदु भाविसतक्कद्दु. मुंदॆ पूर्वार्धदिंद हीगॆ उंटाद अभिप्रायक्कू उत्तरार्धक्कू इरुव संबंधवन्नु एवं ऎंदारंभिसिद मुंदिन वाक्यदिंद सूचिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krana) shows that the Lord remaining the Self in all things which form the objects over which His will to rule is exercised is the reason for indicating Him by grammatical equations with the several words about them Then He points out particular objects subject to His will to rule, on the basis of the grammatical equation 500 For, the Lord being the Self, all words find their final meaning in Him alone In the same way in which words like 'god', 'man', 'bird', 'tree', etc, referring to bodies, find their final meaning in the respective selves of these, similarly the Lord being the Self of each one of them is itself the basis for grammatical equations with the words about them At the end of the discussion on the vibhutis, He (Sri Krsna), by means of a statement about all things being incapable of existing without Him, will teach this "There is nothing whatever, movable or immovable, which can exist without Me "(X 39) That the impossibility of independent existence arise from being subject to control, has been taught in the beginning in "Everything proceeds from Me" (X 8)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+All the manifestations are having Him as their self (also known as His immanence in all beings) and this is the basis of what is known as Samaanaadhi Karanya (The Lord is going to use this method of 'co-ordinate predication with Him' to present some 'Vibhoothi
+
+Vishesas).
+
+To amplify, god, man, bird, tree etc while connoting physical forms end up in 'selves present in them' as the final import.
+</details>
 </details>
 
 
@@ -328,6 +373,18 @@ The shruti vakya, य आत्मनि तिष्ठन् shows that Parama
 तावे मुंदॆ श्रुति प्रमा णगळन्नू उदाहरिसुत्तारॆ. इल्लि आत्मा ऎंबशब्दक्कॆ प्रत्यगात्मा इत्यादि बेरॆ अर्थ वल्लवॆंबुदन्नु तिळिसुवदक्कागि, इल्लि आत्मा ऎंदरेनॆंबुदन्नु मुंदिन वाक्यदिंद तिळिसुत्तारॆ.
 
 हीगॆ सर्व अचिद्विशिष्टवाद आत्माविगॆ ऎल्ला अवस्थॆयल्लू नानु आत्मावागिरुवदरिंद सृष्टि, स्थिति, लयगळिगू नाने कारण भूतनॆंदु हेळि कॊळ्ळुत्तारॆ. एवं सत्वभूतानामात्मतया अवस्थित - ई प्रकारवागि सर्व भूतगळू ननगॆ शरीरवागि नानु ऎल्लादक्कू आत्मावागिरुववनागिरुवदरिंदले, शेषां - अवुगळिगॆल्ला, अहं - नाने, आदियू, मध्यवू, अ॰तवू सह, ऎंदरॆ तेषां-अवुगळ उत्पत्तिगू, स्थितिगू, प्रलयक्कू सह, हेतुरित्यर्थ! नाने कारणभूतनॆंब तात्पर्यवु ताने कारणनु ऎंदु हेळिदुदर अभि प्रायवेनॆंदरॆ-“तदनन्यत्वं आरंभण कट्टादिभ्य?” ऎंदु (२. १. १५) सूत्र दल्लि उपपादिसिरुव हागॆ, यावाग कारणनादनो, कार्यवू ताने ऎंदु हेळिदंतायितु; मेलिन सूत्रवु कार्यकारणगळिगॆ अनन्यत्ववन्नु बोधिसुत्तदॆ. आदुदरि॰द प्रलयवाद नंतर सूक्ष्म चिदचिद्विशिष्टनाद परमात्मने सृष्ट नंतर “लचिदचिद्वि शिष्ट परमात्मनागुत्तानॆ हीगॆ कारणक्कू कार्यक्कू अनन्यत्ववु इदे विशिष्टाद्वतसिद्धांतवु. आदरॆ हीगॆ कारणकार्यगळू ऒंदे, परमात्म नॊब्बने इद्दानॆ, इन्नॆल्ला मिथ्यवु ऎंदु हेळि अनन्यत्ववन्नु अदैत सिद्धांतिगळु साधिसुवरु. हीगॆ साधिसुवदु मेलॆ हेळिद श्रुतिगळिगू इन्नू इतर श्रुतिगळिगू विरुद्धवु. दैतसिद्धांतिगळिगॆ इदु विरोधवादुदरिंद, अवरु ई सूत्रार्थ वन्ने बेरॆ विधवागि अन्वयिसिरुत्तारॆ. सर्व श्रुति सम्मतवाद अनन्यत्ववु विशिष्टाद्वत सिद्धांतक्कॆ मात्रवे सल्लुत्तदॆ. हीगॆ हेळिदरेने शरीर बोधक शब्दगळिगू परमात्मनिगू सामानाधिकरण्यवू, परमात्मनिगॆ सर्वशब्द वाच्य त्ववू कूडुत्तवॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+508 The first line briefly declares the Lord's vibhuts, while the second line refers to His yoga (TC)  
+509 The Sanskrit expression, admānādhskaranya', has been rendered as 'grammatical equation' It is a kind of statement of identity in a sentence between the objects denoted by words in the same grammatical case. Kaiyata, in his commentary on Patanjali's Mahabharya, under Pasins (I 2. 42), defines it thus When many words having a variety of significations are used so as to import only one thing, there is a grammatical equation In the verses that follow we have Sri Krupa identifying Himself with a number of persons and things. there is thus a series of grammatical equations The basis for these equations, it is pointed out here, is that the Brahman is the Self of all things. T. C explains that in verse 20 we have an indication that all grammatical equa tions between the Brahman and anything else, both those already stated and those to be given presently, rest on the nexus of cause and effect or the relationship of soul and body Verse 23]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Similarly Lord's immanence (being present) in them as their self amounts to describing them in the style of Samaanaadhikaaranya (20).
 </details>
 </details>
 </details>

@@ -30,3 +30,15 @@ The heroic Uttamaujas, the dauntless Saubhadrafootnote{The son of Subhadra and A
 
 [[४-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** For your information, O best of Braahmanaas let me tell you about the captains who are of my army. I shall name
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>

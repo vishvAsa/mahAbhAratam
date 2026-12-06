@@ -69,6 +69,11 @@ After teaching the mode of practice to achive समदर्शित्व, in
 
 त्मनां - आ कारणदिंद आरिसल्पट्ट मनस्सुळ्ळवरिगॆ, ब्रह्मनिर्वाणं - आत्मानु भवरूप निरुपम सुखवु, अदो नरते - ऎदुरिगेने इरुत्तदॆ ऎंदरॆ, एवं भूतानां - इंतह कर्मयोगिगळिगॆ, ब्रह्मनिर्वाणवु, हस्तस्थं - कै यल्ले इरुवंथाद्दु, करगतवादवॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+26 To those who are free from desire and anger, who are striving (for self-realisation), who are regulated in thought and who have attained self-conquest,256 the bliss of the brahman is close at hand on all sudes
+</details>
 </details>
 
 **यतीनां** यतन-शीलानां
@@ -117,6 +122,11 @@ The teaching of sloka शक्नोतीहैव यः सोढुं is r
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 विजितात्मनां ऎंदिद्दरॆ यतचेतसां ऎ॰बुदर मौन रुक्कियु प्राप्तवागुत्तदॆंदु भाविसि, विवितात्मनां ऎंब पाठवन्नु कॆलवरु अज्ञकरिसिरुत्तारॆ. इल्लि पौरदोषवेनू इल्लवु. विजितात्मनां ऎंबुदरिंद “ये हि संस्पर्शज” ऎंब २२नॆय श्लोकवु अनुवाद माडल्पट्टितु ; यत चेतसां ऎंबुदरल्लि तोरुव मनो निरमनदिंद सर्ववू तनगॆ आत्मवे ऎंब योग्य सुखोय्ता रामः” ऎ॰ब २४नॆय श्लोकार्धानुवादवु माडल्पट्टितु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** To those wise men who are free from lust and anger, who are in the habit of exerting themselves, whose thought is subdued and who have conquered it, the eternal peace of Brahman is close at hand.
 </details>
 </details>
 
@@ -171,6 +181,18 @@ The fact that the fruits are available here itself and soon is told to make one 
 
 पक्के ततोज्ञानं प्रवर्तते”, “अविद्यॆय मृत्युं तीर्त्वा” इत्यादि श्रुत्य र्थगळिगू विरुद्धवागुत्तदॆ. सरियाद तिळुवळिकॆ युंटागुवदक्कागि इन्नॊंदु सल हेळुवॆवु-कर्मयोगदिंदुंटागुव अनिष्ट निवृत्तियु यावुदु ऎंदरॆ भक्तियोगारंभक्कॆ प्रतिबंधकगळाद पादगळ निवृत्तियु, इष्ट प्राप्तियु यावु दॆंदरॆ आत्मपरूपद यथार्थजानवु. अदरिंद भक्तियोगदल्लि अनुप्रवेशवु ऎंबुद आदुदरिंद ब्रह्मनिर्मा णु ऎंदरॆ आत्मावलोकनदिंद उंटागुव आनंदवॆंब अर्थवु. ॥ २६ ॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+To those who are free from desire and anger, who are striving, that is, given over to the practice of self-restraint, who are regulated in thought, that is, whose minds are under control, and who have attamed self-conquest, that is, whose minds are completely con- quered 257 to such the bliss of the brahman is close at hand on all sides 258 The meaning is that to persons of this kind, the bliss of the brahman is already in hand
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord teaches those having similar characteristics as to how easy it is to attain Brahman.
+
+The ones who are free from lust and anger / habituated to exert themselves / whose minds have been controlled and conquered, to such there is close proximity of the heavenly bliss (26).
+</details>
 </details>
 
 उक्तं कर्म-योगं स्व-लक्ष्य-भूत-योग-शिरस्कम् उपसंहरति --
@@ -185,6 +207,11 @@ Sri Krsna concludes the examination of Karma Yoga already stated, as reaching th
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाषावतारिकॆय अर्थवु :- कर्मयोगदिंदुंटागुव फलसिद्धियु आत्मावलोकनवॆंदु हेळि, कर्मयोगद विषयद उपन्यासवन्नु ई अध्यायदल्लि मुगिसुत्तारॆंदु अवतारिकॆयन्नु दयपालिसुत्तारॆ. उक्तं हिंदॆ उपदेशिसल्पट्ट लक्षणवू ज्ञानवू इरबेकॆंदु हेळिद, कर्मयोगवन्नु, अदु ऎंताद्दॆंदरॆ, स्वलक्ष भूतयोग शिरस्कं आ कर्मयोगक्कॆ उद्दिश्यवाद आत्मावलोकन रूप योगवे प्राधान्यवागि उळ्ळदुदु; ऎंदरॆ आत्मावलोकनवन्ने प्रधानवागि उळ्ळ दुदु ई कर्मयोगवॆंब तात्पर्यव ; अंतह आत्मावलोकनक्कॆ बेकाद आत्म ध्यानवन्नु माडुव क्रमवन्नु सण्ण हवागि ई ऎरडु श्लोकगळिंद उपदेशिसु तारॆ भक्तियोगदल्लादरो परम पुरुषन दिव्यमच्चळविग्रहवन्नु कुरित उपा सनवु उपदेशिसल्पट्टिरुत्तदॆ. इल्लि हेळिरुवदेनॆंदरॆ- जीवात्म स्वरूप चिंत नवु. परमातोपासनॆगू इदक्कू व्यत्यासवुंटु. परमापासनॆयल्लादरो, तैलधारॆयहागॆ स्मृति संततिरूपवागि, धृवासंस्कृति ऎंदु हेळिसिकॊळ्ळुव परमात्मसाक्षात्कारवु. जीवात्मनिगेने असाधारणवाद दिव्यमच्चळ विग्रहविल्लवु, आदरॆ तन्न आत्मवु ज्ञानाकारवागि अमोघ स्वरूपवुळ्ळदॆंदु तिळिदु अंतह आत्म प्राप्तिगागि चिंतनवीग इल्लि हेळल्पट्टितु. हीगॆ ऎडक्कू भेद उंटु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krsna) concludes the discus on of the karma-yoga, already described, as culminating in the practice of mental concentra- tion which has for its object (the realisation of) the self
 </details>
 </details>
 </details>

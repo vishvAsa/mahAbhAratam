@@ -97,6 +97,22 @@ practice they adopt with prescribed disciplines (नियमs) can be said to b
 
 दरिंद उपदेशिसल्पट्टितॆंदु भाविसतक्कद्दु. वीतरागरादुदरिंदले ब्रह्म चर्याचरणॆयु उंटागुत्तदॆ ऎंब भाववु. ब्रह्मप्राप्तिगॆ ब्रह्मचर्यवु आवश्यकवॆंदु (छा॰, ८. ५) “अथ यज्ञ इत्याचक्षते ब्रह्मचय्य मेव तत् ऎंदारंभिसि, अथ यदरण्यायन मित्याक्षते ब्रह्मचय्य मेवतत्” ऎंदु छांदोग्यदल्लि हेळल्पट्टिरुत्तदॆ. अल्लि हेळिरुवदु एनॆंदरॆ, यज्ञदर्श पूर्ण मासादि इष्टि, मौनव्रत, अनाशकायन, अरण्यायन, इत्यादिगळु, ब्रह्मविद्यॆ यन्नु साधिसिकॊट्टु ब्रह्मलोकवन्नु हॊंदिसुव कर्मगळु, ब्रह्मचर्यदिं दले सिद्धिसुवॆंदु हेळि, ब्रह्मचरक्कॆ प्राशस्त्रवन्नु श्रुतियु साधिसिरुत्तदॆ. आदुदरिंद ब्रह्मचर्य शब्ददिंद ब्रह्म चर्याश्रमदनागलि सन्यासाश्रमवन्ना गलि हेळलिल्लवु. मैथुन निवृत्ति रूपवाद ऊर्ध्वरेतस्त्रवु हेळल्पट्टितु; अथवा, ब्रह्मप्राप्तिगागि नियमदिंद माडुव कर्मवन्नागलि ब्रह्मचर्यवॆंदु हेळबहुदु. ई अर्थवु इष्टवादुदादरॆ, भरन्यास निष्ठ प्रपन्नन चर्यॆयू ब्रह्मचर्यवॆंदे भाविसबहुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11. I shall briefly declare to you that goal (of thought), which the knowers of the Vedas speak of as Indestructible, which self-controlled sages devoid of passion enter and wishing to know which they lead the life of schbacy, 201
+
+I shall briefly declare to you that goal (of thought) which the knowers of the Vedas describe as indestructible, that is, possessed of qualities like not being gross that indestructible (goal of thought) which the self-controlled sages devoid of passion enter that indes- tructible (goal of thought) wishing to attain which men live the life of celibacy
+
+'Pada' (here) means that which is attained by the mund (or the goal of thought) The meaning is I shall briefly speak of the way in which that nature of Mine which is indestructible and which is to be known in the whole of the Vedanta is to be meditated on,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** I shall tell in short about that Supreme goal which the knowers of Veda call the , which the passion - enter and to achieve it they practise continence (celibacy)
+
+The Lord then goes on to teach the method of meditation to be adopted by the seeker of Kaivalya(one desiring to know his own self or Aatman which is in contrast to one desiring God-realisation) That which those knowing Veda call 'Akshara'(imperishable) and characterize it as non-gross (asthoola), the passion- free ascetics enter; desiring that imperishable men resort to celibacy.
+</details>
 </details>
 
 **पद्यते** गम्यते ऽनेनेति **पदं**;
@@ -147,6 +163,19 @@ Slokas 8.12
 एकॆंदरॆ आतनु विभीषणनहागॆ “परित्यक्ता मयालंका मित्राणि च धनानिवै” (युद्ध. १९. ५.) ऎंदू “त्य का पुत्रांश्च दारांश्च राघवं शरणं गतः ऎंदू (युद्ध. १७. १४) हेळिरुव हागॆ, वैराग्यशिखामणियादुदरिंद अंतवन प्रवृत्तियू ब्रह्मचर्य रूपवा मदे. तत्पदं - अंतह प्राप्यवन्नु, सहवागि, ते - निनगागि, प्रव कै - हेळुत्तेनॆ. पद शब्दक्कॆ प्राप्यवॆंबर्थ हेगॆंदरॆ हेळुत्तारॆ. पद्यते ऎंदरॆ गम्यते चेतसेति पदम - मनस्सिनिंद हॊंदल्पडुत्तदॆया दुदरिंद पद ऎंदु हेळिसिकॊळ्ळुत्तदॆ, तत् - अंतह, निखिल वेदांतवेद्य॰ समस्त वेदांतगळिंदलू तिळियल्पडतक्कवनागिरुव, मत्सरूप मरम् अक्षरशब्द वाच्यवाद नन्न स्वरूपवन्नु सत्वव्याप्यत्व अथवा विकार शून्यत्व वॆंब अर्थगळु अक्षर शब्ददिंद बोधितवागुवदरिंद, मत्सरूप मक्षरम् ऎंदु व्याख्यान माडिरुत्तारॆ. अक्षरवॆंदरॆ प्रकृति वियुक्तवाद परिशुद्धात्म प्राप्तिगागि अक्षरनाद परमात्मन उपासनवु ऎंब भाववु प्रदर्शिसल्पट्टितु. आदु दरिंद जिज्ञासुविन उपासन क्रमवन्नु सण्णहवागि मुंदॆ तिळिसुवॆनॆंदु हेळ ल्पट्टितु. यथोपास्यं - हेगॆ उपास्यनो, तथा - हागॆये, सह वागि, प्रवक्षामात्यर्थ8 - संक्षेपवागि हेळुवॆनॆंब तात्पन्यवु. ई श्लोक दल्लि, यतयः वीतरागाति ऎंबुदरिंद वैराग्य शिखामणिगळाद सन्यासाश्रमि गळु मात्रवे हेळल्पट्टरॆंदु भाविसतक्कद्दल्लवु, उपासन प्रकरणवादुदरिंद उपासनक्कॆ सर्वाश्रमिगळाद वर्णदवरू अधिकारिगळादुदरिंद, यतयः ऎंदरॆ यतन शीला ऎंदु इष्टु मात्रवे अर्थमाडतक्कद्दु युक्तवागिरु तदॆ. मेलॆ वेदविदो वदंति ऎंबल्लि सूचिसल्पट्ट अर्थवन्ने, श्लोकाभिप्रा यवन्नु निगमन माडि हेळुव संदर्भदल्ल, निखिल वेदांत वेद्य ऎंबुद
 
 ओ मित्येकाक्षरं ब्रह्म व्याहरन्मा मनुस्मर्र । यः प्रयाति त्यर्ज देहं स याति परमां गतिम् ॥ १३ रिंद उपपादिसिदवरागि, शास्त्रकगम्यनॆंब विषयवन्नु “शास्त्रयोनित्वात् ऎंब सूत्रदल्लि हेळिरुवहागॆ, स्थापिसिरुत्तारॆ. पद्यते गम्यते चेतसा ऎंदु व्युत्पत्तियन्नु प्रदर्शिसिदुदरिंद प्राप्य मात्रवे अल्लदॆ ज्ञानदिंद प्राप्य वादुदरिंद, उपास्यवू उपासनक्रमवू सह सूचिसल्पट्ट वॆंदु तिळियत कद्दु ॥११॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+391 This verse resembles Kath Up II, 14 about the pranava  
+392. T. C explains brahmacarya as continence, while Sri Sankara renders it as studying under a guru. For the qualities of not being gross, etc, see Brh. Up (III. 8. 8).  
+393 The Lord as aksara is worshipped in order that the self as akear may be attained (T 0.) THE BEAGAVAD-GITA
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+(Padyate-'attained' by the mind) - 'pada' is the goal attained by the mind- I shall briefly describe My nature which is described by all Vedas/Vedanta, 'akshara', which is to be meditated upon (11).
 </details>
 </details>
 </details>

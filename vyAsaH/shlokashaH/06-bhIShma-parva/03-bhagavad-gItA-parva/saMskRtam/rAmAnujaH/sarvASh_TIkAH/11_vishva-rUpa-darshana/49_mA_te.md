@@ -45,6 +45,18 @@ Whatever fear and whatever perlexity have been caused to you by seeing My terrib
 
 तात्सरवु. घोररूपद उपसंहारविल्लदॆ सुम्मनॆ माभूत् ऎंदु हेळिद मात्रदल्लि अवुगळु तॊलगलारवु. माभूंदु ऎष्टु उपदेशिसिदरू, सिद्धिस लारदु. तिमिरदोषविरुववरॆगू द्विचंद्रज्ञानवु हेगॆ तप्पिद्दल्लवो हागॆ ऎंदु तिळियतक्कद्दु. आदुदरिंद आ घोररूपवन्नु उपसंहारमाडि हेळुव मातॆंदु भाविसतक्कद्दु. तैयाभ्यस्त पूत्वमेव सौम्य रूपं - निन्निंद अभ्यसिसल्पट्ट पूरैद सौम्यरूपवन्ने, दर्शनयामि - तोरिसुवॆनु, त्वया ऎंदु हिडिदु, दर्शनयामि ऎंबुववरॆगू तात्सरवन्नु तिळिसिरुत्तारॆ. तदेव ऎंबुदरिंद तोरिबरुव अर्थवागि त्वयाभ्यस्त पूत्वमेव सौम्यरूपं ऎंब दागि भाष्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+49 For you, let there be no fear nor the state of stupefaction on seeing this form of Mine, terrible like this Rid of fear and pleased in mind, see again here that very same form of Mine
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** mamedam
+
+Beholding My terrible form, whatever fear and bewilderement have arisen in you, may it end now.
+</details>
 </details>
 
 त्वयाऽभ्यस्त-पूर्वम् एव सौम्य-रूपं दर्शयामि; **तद् एवेदं** मम **रूपं प्रपश्य।**
@@ -78,6 +90,18 @@ the form that is going to be revealed.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मुंदिन श्लोकदल्लि, सौम्यवपुः - ऎंबुदन्ननुसरिसि इल्लि सौम्य रूपं ऎंब प्रयोगवु. दर्शयामि ऎंबुदु प्रपश्य ऎंबुदर व्याख्यानवु एकॆंदरॆ तोरिसिदरॆ ताने प्रपश्य ऎंदु हेळबहुदु. तदेवेदं ममरूपं अ॰तह ईग नानु तोरिसुत्तिरुव नन्न रूपवन्नु, प्रपश्य - नोडु. इल्लि श्री यतिवरर भाष्यदल्लि ईग तोरिसिद रूपवेनु चर्तुर्भुज उळ्ळद्दो इल्लवो ऎंबुदु व्यक्तपडुवदिल्लवु. ई संदेहवन्नु स्वामियवरु मुंदिन श्लोक भाष्यदल्लि व्यक्तपडिसुत्तारॆ, अल्लि वासुदेवदेवकियरिगॆ चतुर्भुजगळिंद सेवॆ यन्नित्तवरॆंदू, अवरुगळू कंसभयदिंद उपसंहर ऎंदु प्रार्थिसिद नंतर द्विभुजाकृतियन्नु परिग्रहिसिदरॆंदू, कंस भयनिवृत्तियाद नंतर चतुर्भुजत्ववे सामन्यरूपवॆंदु अभिप्राय पट्टिरुत्तारॆ. आदरॆ आग अति मानुषवॆंदागुवदिल्लवे ऎंब पूरैपक्षवन्नु यारादरू तरबहुदु. अदक्कॆ समाधानवागि यावागलू चतुर्भजदिंदिद्दरू, साधारणरादवरिगॆल्ला द्विभुज दिंदले तोरुत्तिद्दरॆंदु हेळबेकागुत्तदॆ. आदरॆ समयांतरगळल्लि मात्र चतुर्भुज दर्शनवॆंदू सामन्य पामररिगॆल्ला द्विभुजत्व दर्शनवॆंदू भाविसु वुदू युक्तवागिये तोरुत्तदॆ. श्री शंकराचार्यरू इल्लि तोरिसल्पट्ट रूपवु चतुर्भुज युक्तरूपवॆंदे अर्थमाडिरुत्तारॆ
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Whatever fear and whatever state of stupefaction have arise in you, on account of seeing such a fierce form as this let both of these cease to be I shall show you that same benign form with which you have been familiar in the past See then here this form of Mine, which is that alone
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I shall show the peaceful form you are familiar with.
+
+See My benign form (49).
 </details>
 </details>
 </details>

@@ -72,6 +72,20 @@ Application of external aids is being told here.
 अशुचिभिः पुरुषैः - People who are told as अशुचिः are those with bad conduct etc. अनधिष्ठिते अपरिगृहीते च अशुचिभिः वस्तुभिः अस्पृष्टे च पवित्रभूते देशे – Should not be associated with things such as being owned by unknown people etc. परिग्रह is स्वकीयत्वाभिमान – selfish feeling of ownership – it belongs to be or it is mine etc. A place which is not associated with such feelings is told as अपरिगृहीते देशे. दार्वादिनिर्मितं – Since it is told as स्थिरमासनम् it is commented as made of wood etc which is stable. नात्युच्छ्रितं नातिनीचं चैलाजिनकुशोत्तरम् आसनं प्रतिष्ठाप्य – Since the आसन or seat is stable and firm, it may be hard and so cloth is used. Deer skin is for purposes of शुद्धि and kusha is for शुद्धि and सत्वोन्मेष – to bring about purity of mind. There is also a पाठभेद as कुशाजिनचेलोत्तरम् – some say there is no rule in the order of placing these things.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11 Having established for himself, in a place which is pure, a firm seat, neither too high nor too low and well spread over with cloth, deer-skin and kusa grass
+
+12 There, he should sit on the seat, making his faculty of attention one-pointed and keeping under control the activities of the mind and the senses, and carry on (the practice of) yoga for the purification of the self
+
+In a place which is pure in a place which has never been mipure, which is not managed nor owned by impure persons and which has no contact with impure things-having established a seat which is of wood or similar material, which is neither too high nor too low, and which is, well spread over by cloth, deer-skin and kusa grass,188 and seated in it which is conducive to calmness of mind and which is provided with a back-rest, keeping the faculty of attention one-pointed on yoga (or the Vision of the self), 284 and keeping under control in all ways the activities of the mind and the senses 85--he should practise yoga, that is, strive for the vision of the self for the purification of the self, that is, for eliminating its bondage
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (6.11):** Having established himself in a clean spot firmly placed his seat neither high nor low, and covering it with cloth, deer skin and kusha grass in the reverse order; And occupying that seat with mind concentrated and holding it (mind) and senses in check he practise Yoga
+</details>
 </details>
 
 दार्वादि-निर्मितं **नात्युच्छ्रितं नातिनीचं चैलाजिन-कुशोत्तरम् आसनं प्रतिष्ठाप्य**,
@@ -126,6 +140,11 @@ Yogashastra as मनसो निश्शेषवृत्तिवोलय�
 
 आत्मविशुद्धये - बन्धनिवृत्तये – The विशुद्धि or purification attainable through pure mind is explained as बन्धनिवृत्ति – the purity of the nature of getting rid of bondage of karma. It is said in Vishnu Purana as अशुद्धास्ते समस्तास्तु देवाद्याः कर्मयोनयः (वि.पु. 6-7-77) – all devas and others who are born with difference bodies due to karma are all impure. So कर्मबन्ध or bondage of karma is told to be the impurity of bound selves.
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Suchau deshe' meaning spot free from impure contact and not owned by impure persons; established in a firm seat of wooden or similar material, neither too high nor too low; covered by cloth / deer skin / kusha grass in the reverse order; thus seated serenely with mind intent on Yoga and controlling the mind and senses, Yoga should be practised, i.e. practising the vision of the self for its purification to end one's bondage (11, 12).
 </details>
 </details>
 
@@ -190,6 +209,13 @@ When one sits straight without shaking for a long time, a back support is needed
 
 प्रशान्तात्मा – अत्यन्तनिर्वृतमनाः, विगतभीः, ब्र ह्मचर्ययुक्तो मनः – ब्रह्मचारिव्रते स्थितः in mula means ब्रह्मचर्ययुक्तो मनः - not thinking that company of women is pleasurable.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+283 Another reading of the commentary mentions these in the reverse order-spread over by kula grass, deer-skin and cloth'. TC refers to a view that the order is indeterminate Sri Sankara says that the proper order is the reverse of what is given in the stanza  
+284. For' yogaskigram', there is another reading, aryakulamekagram' (TC) 285. The view that yoga is the complete cessation of all the activities of the mind without exception is here refuted (T. C.).
 </details>
 </details>
 

@@ -32,6 +32,11 @@ That which at the 'beginning,' i.e., at the time of experience looks like elixir
 
 तस्य च सुखस्य निरयादि निमित्तत्वात्-आ सुखवे कडॆगॆ नरकवे मॊदलादवु गळिगॆ कारणभूतगळाग. वदरि॰द विषमिव पीतं भवति विषवन्नेनादरू कुडिदरॆ हेगो हागागुत्तदॆ. तत्सुखं.अंतह सुखवु, राजसंस्कृतं-राजसवॆंदु हेळल्पट्टिरुत्तदॆ. तत्सुख, राजसं ऎंदु हेळिरुवदरिंद, इल्लि सुत्त शब्दवु विषवागि परिणमिसिद दॆशॆयल्लि अनुभववु हेळल्प डलिल्लव; प्राथमिक अनुभव वेळॆयल्लिन अनुभववे तत्सुखं ऎंदु हेळल्पट्टितॆंदु भाविसतक्कद्दु. इदक्कॆ निदर्शनवागि ऒब्बनु ऒब्ब सुंदरळाद स्त्रीयन्नु नोडि मदुवॆयन्नु माडि कॊळ्ळबेकॆंब आशॆय ऎंटागि अदक्कागि तुंबा श्रम पट्टु मदुवॆ माडिक्कॊंडु सुखानुभववन्नु हॊंदिदॆनॆंदु भाविसुवन्नु आग सुखवु अमृतोपमवागिर बदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+38. That which at the beginning is like nectar on account of the unson of the sense-objects with the senses and which at the culmination 1.5 like posson, that pleasure is said to be of the quality of rajas
+</details>
 </details>
 
 **परिणामे** विपाके विषयाणां सुखता-निमित्त-क्षुधादौ निवृत्ते, तस्य च सुखस्य निरयादि-निमित्तत्वाद् **विषम्** इव पीतं भवति; **तत् सुखं राजसं स्मृतम्**।
@@ -89,6 +94,25 @@ but 'at the end,' i.e., when satiation or further incapacity to enjoy due to ove
 हसिविद्दरॆ अन्न सेवनॆय सुखवॆंदू, हागॆये शिखॆयिद्दरॆ शैत्योपन शमनवु सुखवॆंदू बाल बुद्धियिंद तिळियुवरु. क्षुत्तिल्लदिद्दरॆ आहार सेवनॆय शिखॆयिल्लदॆ छळियिद्दरॆ शैतोपशमनवू दुःखवागिये तोरुत्तवॆ. हागॆये श्री पराशररू हेळिरुत्तारॆ अग्नश्मीतेन तोयस्यतृ षा भक्तस्य च कुदा । क्रियते सुखकरत्वं तद्विलोमस्य चॆ तरैः ” (वि, पु. १. १७, ६४) इदु दैत्य सुतरन्नु कुरित प्रह्लादोपदेशवु, इदर तात्पर वेनॆंदरॆ-अग्निय मूलकवागि अदर प्रतियोगियाद शीतदिंद सुखकरत्वं क्रियते ऎंदरॆ सुखवन्नुंटुमाडोणवु नडॆसल्पडुत्तदॆ. हागॆये बाया रिकॆय मूलक नीरिगू, हसिविन मूलक अन्नक्कू सुखदायिकत्व उंटु, हागल्लदॆ विपरीतावस्थॆगळल्लि ई सुखदायिगळे दुःखप्रदगळागुवुवु, आदुदरिंद “ तस्मादुःखात्मकं नास्ति न किंच‌ सुखात्मकवर् ” वस्तुगळे सुख मत्तु दुःखरूपगळॆल्लवु, मनस्सु बुद्धि मूलकवागि आत्माविन भावनॆयु, नमगॆ बेविन सॊप्पु कहियागि प्रतिकूलवु, अदे ऒंटॆगॆ रुचियागि सुखवु.
 
 तामस सुखक्कॆ मनकॊट्टवरल्लि जन्मनि देशद हिट्लरनू, इटलि देशद मसालनियू जर्पा देशद हिरो हिटनू निदर्शनरु. इतिहासगळल्लि दु धनन दशासननू निदर्शनरु. इवरुगळ गति एनायितु ऎंबुदु ऎल्लरिगू वेद्यवाद विषयवे. ॥३९॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+That which at the beginning, that 18, at the time of experience, becomes like nectar on account of the union of the sense-objects with the senses, and at the culmination, at the time of yielding results when the causes such as hunger which make the sense-objects yiekl pleasure, are no longer present, becomes like poison that has been
+
+drunk for the reason that this pleasure leads to hell and such other iniseries-that pleasure is said to be characterised by the rajas
+
+**Notes:**  
+897 Faintness or damness of knowledge leads ultimately to absolute ignorance (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** That pleasure which is derived from the contact of the senses with their objects, which appears like nectar in the beginning but eventually becomes poison at the end, is said to be Raajasika.
+
+On the otherhand that which looks like nectar at the beginning while experiencing of senses with their objects being agreeable to them, arising out of incapacity or over-indulgence in them, appears like poison at the end.
+
+Such enjoyments, said to be Raajasika, gives rise to misery of Naraka (38).
 </details>
 </details>
 </details>

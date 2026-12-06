@@ -87,6 +87,20 @@ Thus he who knows the truth concerning the self should reflect in mind that the 
 
 कॆलसमाडुत्तानॆंदादनंतर, नैवकिंचित्र रोमि ऎंब अनुसंधान तानॆ हेगॆ? * कत्तु शास्तार वात” ऎंब ब्रह्मसूत्रदल्लू जीवात्मनिगॆ कत्ववु हेळ ल्पट्टिरुत्तदॆ. देहेंद्रियगळु तावे कॆलसमाडलु सामर्थ्यविल्लवु. हागॆये देहवियुक्त आत्मनू कॆलसमाडलारनु. यथार्थवागियू देहविरुव आत्मने कॆलसमाडुववनु. आदरू अनुसंधान मात्र हेगिरबेकॆंदरॆ, प्रारब्ध कर्मानु गुणवागि बंद देह मूलकवागि ई कॆलसगळु सर्वॆश्वरन सानुसार नडॆदु होगुत्तवॆ. आदुदरिंद अवुगळल्लि तनगॆ स्वातंत्रविल्लवॆंबनुसंधानविरबेकॆंब तात्पर्यवु. कॆलवरु तानु माडुवदॆल्ल मिथ्या ऎंबनुसंधानविरबेकॆंदुव्याख्यान माडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8 The knower of (the) truth (about the self) who is devoted to yoga should think, "I do not know anything at all," even though he 18 seeing, hearing, touching, smelling, eating, moving, smelling, breathing
+
+9. Talking, discharging, receiving, opening the eyes, or closing the eyes-bearing in mind that the senses operate of themselves in relation to the objects of the senses.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (5.8):** The Karma Yogin who is pure in self (mind) and has controlled his self and conquered his senses and who has indentified his self with the selves of all beings, even though is performing action, remains untainted.
+
+Since Karma Yoga is more easily pursued and more efficacious than Jnaana Yoga, listen as to what it calls for: The knower of truth w.r.t. self should think that he does not do anything at all but it is jnaanendriyas (ear etc) and Karmendriyas (organs of action) and the Praana (vital currents), which undertake their objects, and nothing emanates from 'my essential nature' (8,9).
+</details>
 </details>
 
 ज्ञानैक-स्वभावस्य मम कर्म-मूलेन्द्रिय-प्राण-सम्बन्ध-कृतम् ईदृशं कर्तृत्वं न स्वरूप-प्रयुक्तम् इति मन्येतेत्य् अर्थः।
@@ -120,6 +134,16 @@ He should reflect, 'My intrinsic nature is one of knowledge. The sense of agency
 तनगॆ संबंधविल्लदॆ तनगॆ कर्मानुगुणवागि प्राप्त पाद देहें द्रिय प्राणगळ मूलक स्वामि सानुसारवागि नडॆदु होगुव कॆलसगळल्लि मिथ्यात्वारोपणॆगॆ आवश्यकवेनिदॆ ? हागॆ मिथॆयादरॆ, इवनिगॆ उंटागुव सुख दुःखगळू मिध्यॆये ? इंद्रियगळु इंद्रियार्थषु वर्तंते ऎंब अनुसं धानविट्टु को ऎंदु मात्र हेळल्पट्टिरुत्तदॆ. विध्यॆयादरॆ, आ अनुसंधानवु हेगॆ ? सूत्रवु “ करा शास्त्रार्थवात्” ऎंदु कत्रत्ववन्नु जीवात्मनिगॆ स्थापिसुव शास्त्रार्थवू मिध्यॆये ? आदुदरिंद मिथ्यात्व प्रसङ्गवु सर्वथा अयु कवु. देह वियोगवादनंतर मुक्तदॆशॆयल्लि ई आत्मनिंद एनादरू कॆलस नडॆ युत्तदॆ ऎंब प्रश्नॆ यु प्रासज्ञकवागि उंटागुत्तदॆ. आग करविल्लदॆ इरुवदरिंद तनगॆ प्राप्तवाद दिव्य मङ्गळ विग्रहमूलक तन्न स्वामियाद श्री परवासुदेवनिगॆ सर्वविध कैर्यगळू नडॆयुत्तवॆ ऎंब भावनॆ इरतक्कद्दु. ई अभिप्रायवन्नु मनस्सिनल्लिये “कर मूलेंद्रिय प्राण संबंधकृत मादृशं कत्रत्वं” ऎंदु बरॆदिरुत्तारॆ; ईदृशं ऎंबुदरिंद ई पुण्य पाप रूप कर्मवु निर्देशिसल्पट्टितु. इवॆरडू बंधकगळु, बंधकगळागदे इरुवद क्कागिये, नैव किंचित्करोमि ऎंब अनुसंधानविरबेकॆंब भाववु. यावाग नानेनन्नू माडलिल्लवॆंब अनुसंधान उंटायितो, आग फलक्कू तानु भागि यल्लवॆंबनु संधानविरबेकॆंदु एर्पट्टितु. इदन्ने मुंदिन श्लोकदल्लि सण्ण ताकरोति ऎंदु हेळिरुत्तारॆ. आदुदरिंद तानु माडुवदॆल्ला कर्म मूलकवागिये ऎंब, तानादरो स्वरूपतः महापरिशुद्धनॆंब, अनुसंधान विरबेकॆंदु तोरिसुवदक्कागि ज्ञानै कस्वभावस्य मम ऎंदु व्याख्यानमाडिरु त्तारॆ. इन्नॊंदु शा उत्पन्नवागबहुदु-नैव किंचत्करोमि ऎंब अनु संधानविरबेकॆंदु हेळिद नंतर, दुष्टुतवन्नू माडिबिट्टु हागॆ अनुसंधान ताने एकॆ कूडदु ? ऎंदरॆ, युक्तनागियू तत्ववित्तागियू इरुवदरिंद शास्त्रनिषिद्ध कर्माचरणॆगॆ अवकाशविल्लवु. यज्ञशिष्टशननागि निरलांतःकरणनागिरुववनिगॆ शास्त्र निषिद्ध करदल्लि प्रवृत्ति ऎंदिगू उंटागदॆंदु भाविसतक्कद्दु. शास्त्रविहितवाद मत्तु शास्त्र निषिद्धवल्लद काव्य करगळॆल्लवू बंधकगळे, हागॆ बंधकगळागदिरु वदक्कागि तन्न आत्मद यथार्थस्वरूपज्ञानवन्नु हॊंदिदवनागि, ईग तानु माडुव विहितकरगळॆल्ला तन्न प्रारब्धकरानुगुणवागि उंटाद देहेंद्रिय
 
 प्राणगळ करगळे विना, तन्न स्वरूप प्रयुक्तवादवल्लवॆंब अनुसंधानविर बेकॆंदु हेळल्पट्टितु. ॥ ९ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, he who knows the truth about the self should bear in mind, that is, constantly remember that the ear and other organs of sense, the organ of speech and other organs of action and the vital breaths operate of themselves in relation to their own objects He should think, "I do nothing". The meaning is that he should think, "To me who am solely of the nature of knowledge, this kind of agency which bas been brought about by association with the senses and the vital breaths as a result of karma, has not arisen on account of my essential nature "as
+
+**Notes:**  
+227. Seing, hearing, touching, smelling and eating are activities of the organ of sense Moving, talking, discharging and receiving are the activities of the organs of action. Sleeping, breathing, opening the eyes and closing them are activities of the vital broaths (TC)  
+228 This has to be distinguished from Sri Sankara's view that true knowledge as in the case of the man who seeks for water in a mirage, leads to cessation from action.  
+229 Sri Sankara glosses Brahman' as the Lord.
 </details>
 </details>
 </details>

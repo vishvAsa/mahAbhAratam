@@ -40,6 +40,16 @@ Krishna first told him that killing enemies in this dharmayuddha is not to be gr
 
 मूलक्कॆ अर्थवु :- नरः - मनुष्यनु, जीरानि - शिथिलगळाद, नासांसि - बट्टॆगळन्नु, यथा - हेगॆ, विहाय - बिट्टु बिट्टु, नवानि . अदक्किंतलू हॊसदागि उत्तमवाद, अपराणि - बेरे बट्टॆगळन्नु, गज्ञाति - प्ररिग्रहिसुवनो, तथा - हागॆये, देही - देहवन्नु हॊंदिरुव आत्मनु, जीरानि - गळितवाद, शरीराणि- शरीरगळन्नु, विहाय - त्यजिसि, अन्यानि - बेरॆयाद, नवानि - अदक्कू उत्तम वागि मण्णळकरवाद देहगळन्नु, संयाति - हॊंदुत्तानॆ. धर्मयुद्धदल्लि मडिदवनिगॆ वीरस्वर्ग प्राप्तवागुवदरिंद ईगिरुवदक्किंत उत्तमवाद स्वर्गदल्लि देवता शरीरवु उंटागुत्तदॆंब भाववु. इल्लि “देही” ऎंदरॆ “देहोलस्याप्ति ऎंब व्युत्पत्तियिंद देहवुळ्ळवनु आत्मावागि देहक्किंतलू बेरॆयादवनॆंब अर्थवू तोरिबरुवदक्कागि हागॆ प्रयोगवु. रिज् क्षये ऎंब धातुविनिंद उत्प नवाद नर शब्दवु नाशविल्लदॆ नित्यनाद आत्मनन्ने बोधिसुत्तदॆंदू भाविसबहुदु; हीगॆ नरः देही ऎंबॆरडु प्रयोगदिंदलू आत्म नित्यत्ववू देहानित्यत्ववू सह बोधितवु. इल्लि वासांसि ऎंदु उपमॆयन्नु कॊट्टिरुवदरिंद बट्टॆगळु देह क्किंतलू हेगॆ पृथक्कागि इरुत्तवो, हागॆये ईग अपृथक्तिद्द विशेषणवादरू आत्माविगिंत बेरॆयागि पृथक्करिसलू साध्यवॆंबर्थवू सूचितवु. ई देहद बंध दिंद बिडुगडॆयन्नु हॊंदुवदक्कागिये ई गीताशास्त्रवु ईग उपदिष्टवागिरुत्तदॆ. आदरॆ ई देहदिंद आत्मनु बिडुगडॆयन्नु, बट्टॆयन्नु देहदिंद तॆगदष्टु सुलभ वागि, हॊंदलु साध्यविल्लवु. एकॆंदरॆ, अनादि कालदिंदलू अनुसरिसिबंदुदु. आदुदरिंद ई लीलाविभूतियल्लि आत्मनिगॆ देह अप्प धक्किद्द विशेषणवॆंदु हेळल्प ट्टिरुत्तदॆ. हळे बट्टॆगळन्नु तॆगॆदुहाकि अनंतर स्वल्प व्यवधानदिंद हॊस बट्टॆ यन्नु हाकिकॊळ्ळुवदागुत्तदॆ. इल्लि हागल्लवु. स्कूलदेहवु आत्मनिगॆ होदरू पुनः सूक्ष्म देहवु इद्दे इरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+22 As a man discards worn-out clothes and puts on others that are new, similarly the self (lit the owner of the body), discarding worn-out bodres, gets into others that are new.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Just as a man casts off old garments and puts on other new ones, so also does the embodied self casting off its worn-out bodies enters into others which are new.
+</details>
 </details>
 
 धर्म-युद्धे शरीरं त्यजतां त्यक्त-शरीराद् अधिकतर-कल्याण-शरीर-ग्रहणं शास्त्राद् अवगम्यत इति।
@@ -60,6 +70,14 @@ That those who give up their bodies in a righteous war get more beauteous bodies
 
 भाष्यार्थवु :- धरयुद्धदल्लि शरीरवन्नु त्यजिसुववरिगॆ, त्यक्त शरीरात् - बिट्ट शरीरक्किंत, अधिकतर कल्याण शरीरग्रहणं - अदक्किंतलू हॆच्चागि शुभतर वाद शरीरवन्नु स्वीकरिसोणवु, (इदु “नवानि” ऎंबुदरर्थवु), कात् - शास्त्र दिंद, अवगम्य ते-तोरिबरुत्तदॆ. हॊस शरीर बंदवरिगॆल्ला हिंदिन शरीरक्किंत हॊसदागि कल्याणतरवाद शरीरवु बरुवदिल्लवु. हळॆय पितांबरवु होगि हॊस गोणिरॊट्टु बंदरॆ हर्षक्कॆ कारणवागुवदिल्लवु. हागॆये राजनागिरुव हळॆय शरीरवु होगि, हॊसदाद नायिय शरीरवु प्राप्तवादरू हर्षविल्लवु. आदरॆ ई संदर्भदल्लादरो हागल्लवु, धरयुद्धदल्लि मरण हॊंदिदवरिगॆ मात्र कल्याणतर शरीर उ॰टागुवदरिंद, “धरयुद्ध शरीरं त्यजतां' ऎंदु प्रयोगवु. ई अभिप्रायवु शास्त्रदल्लि हेळल्पट्टिदॆ ऎंदु तिळिसुत्तारॆ. शास्त्रदल्लि हेळल्पट्टिदॆ ऎंबुदु मुंदॆ इदे अध्यायद ३७ नॆय श्लोकदल्लि “हतोवा प्रान्स्से स्वरम्" ऎंदु हेळल्पट्टिरुत्तदॆ. हागॆ स्वर प्राप्तियु युद्धवु धरयुद्धवागिद्दरेने लभिसुत्तदॆ, इल्लदिद्दरॆ इल्लवु. पांडवर युद्धवु धर्म युद्धवादुदरिंद “हतोना प्राप्ससे स्वरम्" ऎंदु अर्जुननिगॆ हेळिदरु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The taking up of a body more auspicious than the one given up in respect of those who give up their bodies in a righteous war is evident from the śāstras Hence there is to be seen here only a cause for joy, as in the case of those who discard worn-out clothes and put on others which are new and auspicious
+</details>
+
+
+
 </details>
 
 **जीर्णानि वासांसि विहाय नवानि** कल्याणानि वासांसि गृह्णताम् इव हर्ष-निमित्तम् एवात्रोपलभ्यते।
@@ -82,6 +100,18 @@ Casting off worn-out garments and taking new and beautiful ones, can be only a c
 कौरवरु अधर्मिगळागि युद्धवु अधर्म युद्धवादुदरिंद दुद्योधनादिगळु सत्तरू स्वर्गविल्लवु. भीष्मादिगळु मोक्षवन्नु हॊंदिदरल्ला ऎंदरॆ अवरु मोक्षक्कागि योगरूप उपायानुष्ठानवन्नु माडि सद्धतियन्नु हॊंदिदरु. आदुदरिंद युद्धदल्लि मडिदु बरुव शरीरवु इदक्किंत उत्कृष्टवादुवॆंदू, इदीग “नवानि' पदद अभिप्रायवॆंदू तिळिसुवदक्कागि “अधिकतर कल्याण शरीर ग्रहणं" ऎंदु व्याख्यान माडिरुत्तारॆ. आदुदरिंद रमणीय भोगसाधनभूत शरीरवु होयितॆंब दुखक्कॆ अवकाशवे इल्लवु. इदक्किंतलू कल्याणतरवाद भोगसाधनभूतवाद देवतॆय शरीर प्राप्तियुंटागुवदरिंद हर्षक्कॆ कारण वुंटे विना शोकक्कॆ कारणवे इल्लवॆंब भाववु.
 
 भाष्या तारिकॆय अर्थवु :-पुनरपि - पुनः “अविनाशितु” ऎंब श्लोकदल्लि, पूरैक्तमविनाशित्व॰ हिंदॆ हेळिद अविनाशित्ववन्नु, सुखग्रहणाय-सुलभवागि, चन्नागि तिळिसुवदक्कागि, व्यंजर्य - अदन्ने व्यक्तपडिसुवरागि (मुंदिन ऎरडु श्लोकगळ मूलक), दृढयति - समर्थनॆ माडुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Once again He (Śri Krsna) points out for the sake of easy com- prehension the indestructibility of the self, which has been taught earlier in the statement, "Know however that to be imperishable by which all this (material universe) is pervaded" (II 17), and confirms (it)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The one who knows the self thus, that is, eternal, indestructible, unborn and everlasting, how can he cause death of the self in gods or animals or immovables? Whom can he kill? How can he be the means to destroy or kill? The purport is that the statement 'I kill these' is solely born of ignorance in regard 'to nature of self' and grief cannot be attached to it (21).
+
+"Those who sacrifice their bodies in 'dharma yuddha' (righteous war), they get 'kalyaana shareera', more beautiful bodies than the previous ones", so say the scriptures. Casting off old garments and getting into new and beautiful (mangalakara)ones, can only bring joy as witnessed in the world (22).
 </details>
 </details>
 </details>

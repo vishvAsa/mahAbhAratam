@@ -80,6 +80,27 @@ It could also be that Self is distinct from the body is his nature and Self is c
 
 कामरूपश्यतु ऎंब उपपादनवु. इल्लि भाष्यदल्लि ज्ञान योगक्कॆ सर्वेंद्रियव्यापारोपरतियु आवश्यकवॆंदु एकॆ हेळल्पट्टि तॆंदरॆ, ऎरडनॆय अध्यायदल्लि “प्रजहाति यदा कार्मा” (५५) ऎंदारंभिसि नाल्कु श्लोकगळिंद ज्ञाननिष्ठॆय नाल्कु विधावस्थॆयन्नु ज्ञापिसुवदक्कागि ऎंदु भाविसतक्कद्दु. कर्मयोगवन्नवलंबिसदॆ ज्ञानयोगारंभवु आत्म वै मुख्य वन्नू विषय प्रवणतॆयन्नू उंटुमाडुत्तदॆंबंशवन्नु पुनः इल्लि ज्ञापक कॊडुव उद्दिश्यवागि विषयाभिमुख्य करणेना तनि वै मुख्यं करोति ऎंदु हेळिरुत्तारॆ. इल्लि इंद्रियाणि नियम्यवॆंदिरुवदरिंद अर्जुननु प्रवर्तिस बेकाद इंद्रिय व्यापारवुळ्ळ कर्मयोगदल्ले इंद्रिय नियमनवू दॊरॆयुत्त दॆंदरॆ आ इंद्रिय नियमनवु ऎंताद्दु ? सर्वॆंद्रियोपरतिरूपवादुदु ऎंदरॆ आग इदक्कू ज्ञानयोगक्कू व्यत्यासवेनु ? ऎंब शच्चागळल्लि, इल्लि इंद्रियाणि नियम ऎंबुदरिंद सत्वंद्रियोपरतियु अशक्यवादुदरिंद अदु हेळल्पड लिल्लवु, अधर्मप्रवर्तनॆगॆ होगदहागॆ नियमनवु इल्लि विवक्षितवु. एकॆंदरॆ कर्म योगदल्लि इंद्रिय प्रवर्तनरूपगळाद कर्मगळु इद्दे इरुत्तवॆ. धर्मयुक्त वाद धनार्जनादि व्यापारगळु तप्पिद्दल्लवु. ३-६ नॆय श्लोकदल्लू हेळिरुव “यंद्रियाणि मनसानियम्म” ऎंबल्लियू कूड इदे तात्पर्यवु; आद दरिंदले इंद्रिय व्यापारानुरूपे करॆयोगे” ऎंदु हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+41 Therefore, O best of the Bharatas, (Arjuna), kill this sinful thing that destroys (both) the knowledge (of the self) and the discrimination (relating thereto), after restraining the senses at the (very) beginning
+
+For whatever reason,180 in the case of a person who is engaged in jñāna-yoga, which is of the form of giving up the activities of all the senses, this enemy in the form of desire brings about aversion to the self by creating liking for the objects of the senses--for that same reason, you, who are devoted to the activities of the senses, on account of being in contact with the prakrts, should, at the beginning', that 18, at the very beginning of the practice of the means for the attainment of moksa, restrain the senses in karma-yoga, which is adapted to the activities of the senses And then you should kill, that is, destroy this sinful enemy, which is in the form of desire and which is the destroyer of knowledge and discrimination, that is, of knowledge relating to the real nature of the self and of the discrimination relating thereto
+
+He (Sri Krsna then) speaks of that which is the most important among the enemies of knowledge
+
+**Notes:**  
+161 (1) Sri Sankara takes the self to be that which is above the intellect Sri Madhva says definitely that the Supreme Self is meant and draws attention to the parallel with Kath Up (I. 10-11) "The objects of the senses are, indeed, superior to the senses, and the manas is superior to the objects of the senses, and the faculty of intellection (buddhi) is superior to the manas, the great self 18 superior to the faculty of intellection, the body (avyakta) is superior to the great thing (self), the (Supreme) Person (purusa) 18 superior to the body, there is nothing superior to the Supreme Person, that is the highest limit, that 18 the highest goal" (This passage is critically explained in 8 B 1 4 1-6). TC points out that the two passages are not on all fours The context here envisages the enemies of the self in ascending order of importance, and the self itself cannot be its most formidable enemy Indeed, immediately preceding this passage, desire (kama) has been designated as such enemy Jayatirtha's gloss on Madhva's commentary refers to Bhaskara also having taken desire as that which is superior to the intellect In another view referred to by T C it 18 identified with the ahankara (11) TC explains how the buddhs can influence an indifferent manas and turn it to sense experience Sleep, indolence, etc, can make the mind take less than an active interest in the experience of the senses The buddhi can turn this interest active, when prompted by visanǎ and helped by rajas The desire for the vision of the self comes more rarely and is weaker than the desire for the experience of the senses
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** , you must control your senses from the very beginning and kill this evil thing that knowledge and discrimination
+
+For whichever reason a person following Jnaana Yoga which calls for doing away with all the sense-activities, should control desire, the enemy, which repels him from the self through the lure of sense - objects - by the same token, you, who due to contact with Prakriti, are bonded to sense
+
+-activities, should right in the beginning of your quest for release (adhau), restrain the senses through Karma Yoga which regulates sense activities.
+</details>
 </details>
 
 **एनं ज्ञान-विज्ञान-नाशनम्** --  
@@ -126,6 +147,11 @@ Sri Krsna speaks of that which is most important among the adversaries:
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 कामवु ज्ञान विज्ञान नाशी ऎंदु हेळल्पट्टिरुत्तदॆ, ज्ञानशब्दक्कॆ आत्म स्वरूप ज्ञानवॆंदू, विज्ञानक्कॆ आत्म विवेक विषयज्ञानवॆंदू भाष्य बरॆ दिरुत्तारॆ. मॊदलिन ज्ञानिगिंतलू, विज्ञानवन्नु हॊंदिरुववनु, “ब्रह्मणे षु च विद्वांसो, विद्वत्तु कृतबुद्धयः । कृत बुद्धि षुकारः कर्तृषु ब्रह्म वेदिनः” (मनु. १. १८ ) ऎंब वाक्यगळल्लि परस्पर वैलक्षण्य हेळिरुवहागॆ, श्रेष्ठनु; प्रतक ज्ञान आनंदत्यादिगळुंटॆंबुदु स्वरूपज्ञानवु; अणुत्व, नित्यत्व, ज्ञातृत्व, भोकत्व, कर्तृत्वादि वैलक्षण्य बोधिसुव धर्मवर्गवॆल्ला विज्ञानवु; इवॆरडक्कू नाशकवु कामवु ऎंबर्थवु. अथवा आत्मनु देहाति रिक्तनॆंबुदु ज्ञानशब्ददिंदलू, प्रत्यकादि सकल इतर धर्मगळू विज्ञान शब्ददिंदलू हेळल्पट्ट वॆंदू भाविसबहुदु. अथवा ज्ञान विज्ञान शब्दगळिंद प्रमेय प्रमाणगळु हेळल्पट्टवॆंदू ऊहिसबहुदु. एनं ऎंब शब्ददिंद इल्लि कामवु ऎंबुदर अनादेशविरुवदरिंद हिंदॆ हेळिद कामवे पात्मानं महा पापियॆंदू ज्ञाननाशकवॆंदू इल्लि हेळल्पट्टिरुत्तदॆ. प्रजहि ऎंबुदु हन हिंसाग ऎंब धातु व्युत्पत्तियिंद संपूर्णवागि हिंसिसु ऎंबर्थवुंटागु वदरिंद नाशय नाशमाडु ऎंदु भाष्यवन्नु बरॆदिरुत्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Then kill this enemy of desire which destroys both knowledge and the analytical power to acquire this knowledge (41).
 </details>
 </details>
 </details>

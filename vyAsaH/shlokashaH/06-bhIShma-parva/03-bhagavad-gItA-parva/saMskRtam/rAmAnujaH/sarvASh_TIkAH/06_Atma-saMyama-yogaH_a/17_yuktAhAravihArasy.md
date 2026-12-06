@@ -59,6 +59,18 @@ title = "17 युक्ताहारविहारस्य"
 
 भाष्यार्थवु :- आ क्यशनानशने - हॊट्टॆगॆ हॆच्चागि ऊटमाडुवरु, उप वासविरुवदु अथवा तुंबा कम्मियागि ऊटमाडुवदु इवॆरडू, योगविरो धिनी - आत्म चिंतनक्कॆ विरोधवादुवु,हागॆये अति विहार विहारौ च - तुंबा व्यायामवन्नु तॆगॆदुकॊळ्ळुवदू व्यायामवन्नु तॆगॆदुकॊळ्ळदे इरुवदू ऎरडू योगविरोधि ऎंदु इट्टु कॊळ्ळतक्कद्दु, योगाभ्यासक्कॆ प्रतिब॰धकॆगळू; युक्तविहारवु योगधकवॆंदु हेळिरुवदरिंद अतिविहारा विहारगळु यो ग प्रतिबंधकगळॆंबुदु अर्थातृद्दवु. तथाति मात्र स्वप्न जाग योग विरो धिनी - गॆये तुंबा निद्रॆयू, तुंबा निद्रॆ इल्लदिरोणवू, सह योगक्कॆ विरोधवादवुगळु, तथा च आतयासानायास् योगविरोधिनौ हागॆये देहक्कॆ तुंबा आयास अनायासगळ सह योगक्कॆ विरोधिगळु, मुंदॆ ऎरड नॆय श्लोळक्कॆ भाष्य बरॆयुत्तारॆ, निताहारस्य - इल्लि युक्तवाद ऎंबुदक्कॆ मितवॆंदु अर्थमाडिरुत्तारॆ, इल्लि उचितवादुवु मिताहारादिगळु, मितवाद आहारवुळ्ळवनिगू, मितायासस्य - मितवाद देहायासवुळ्ळवनिगू, मितत्व सा वबोधस्य - मितवाद निद्रॆ जागरवळ्ळवनिगू, सकलदुःखहा ऎंदरॆ बंधना शनः - संसारवन्नु ना माडुवंतह अथवा अदक्कॆ हेतुभूतवागुव, योग- योगवु, संजनॆ भवति- पूर्णवादुदागुत्तदॆ. मिताहारविषयदल्लि श्रुतियु हेळुत्तदॆ, “यदु हना आत्म सम्मितं अन्न॰ तदवति, तन्न हिनसि, यदू यो हिन, तत् कनीयोन्नं न तदवति” देहपरिमाणक्कनुगुणवागि मितवागि अन्नवन्नु उंडरॆ अदु रक्षिसुत्तदॆ. हिंसिसुवदिल्लवु, हॆच्चागि उंडरॆ हिंसॆ माडुत्तदॆ, कम्मियागि उंडरॆ रक्षिसुवदिल्लवु ऎंबदागि” हागॆये स्मृति प्रमाणवू उंटु- उदरस्यार्ध मन्नस्य तृतीय मुदकस्य तु:नास्सं चरणार्थंतु चतुथ मवशेषयेत् तन्न उदरद अवकाशद नाल्कु भाग गळल्लि ऎरडु भागगळु *अ* क्कू मूरनॆय भागवन्नू उदक्कू कॊट्टु, नाल्क नॆय भागवन्नु वायु संचारक्कागि बिट्टिरतक्कद्दॆंबुदु ई श्लोकतात्पर्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+16 Yoga is not (possible) to the person, O Arjuna, who eats too much nor to him who does not eat at all and (it is) not (possible) to him who sleeps too much, nor surely to him who is (ever) wakeful
+
+17 Yoga becomes the destroyer of misery to him who has proper food and recreation, who is properly active in his actions, and who has prope (penods of) sleep and wakefulness
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Yoga, which becomes destroyer of sorrows, is accomplished only by him who is temperate in food and recreation, who is regulated in actions, and who is regulated in sleep and wakefulness.
+</details>
 </details>
 
 सकल-**दुःखहा** बन्ध-नाशनो **योगः** सम्पन्नो **भवति।**
@@ -82,6 +94,16 @@ The 'yoga which destroys all sorrows,' i.e., unties bondages, is successfully pr
 मूलदल्लि युक्तशवन सयोगिसिरुवुदू भाष्यदल्लि मितवॆंदु हेरुवदू देहक्कॆ बेकादुदक्कॆ : नाधिकगळु युक्तवल्लवॆंब तात्पर्यदल्लि ऎंदु भावि सतक्कद्दु. योगिगॆ योग्यवाद विहारवु देहक्कनुगुणवाद संचारवॆंदु ऊहिसबहुदु. युक्ताहार विहार निद्रादिगळॆल्लवू मनुष्यनु आरोग्यदल्लिरुव
 
 दक्कॆ अत्यावश्यकगळादवु. अंतवनीग देहारोग्यवन्नु कापाडिकॊंडु आत्माव लोकन सिद्धियन्नु साधिसिकॊळ्ळबहुदु. हागिल्लदिद्दरॆ आरोग्यवू कॆडुत्तदॆ, योगसिद्धियू इल्लवॆंबुदु तात्पर्यवु. युक्ताहार शब्दवु मितवाद आहार वन्नु मुख्यवागि हिंदिन श्लोकद अति शब्दक्कॆ प्रतिद्वंद्वियागि तोरिबरुव देनो न्यायवादुदे; इदू अल्लदॆ, युक्त शब्ददिंद आहारवु दोषदुष्टवागदॆ, राजस तामसगळल्लदॆ सात्विकवागिरबेकॆंब भाववन्नू सह ग्रहिसबहुदु.१६, १७॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Etting too much and not at all eating are both opposed to yoga So also, too much recreation and no recreation at all, and too much of sleep and (too much of) wakefulness. So, too, are too much exertion and no exertion at all Yoga, which destroys all misery, that is, removes bondage, becomes a success to him who is nioderate in eating and recreation, moderate in exertion, and moderate in sleep and waking
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Yoga, the destroyer of all woes (i.e. that which unties bondages) is practised by him effectively, who is temperate in eating and recreation, in exertion and also in sleep and wakefulness (17).
 </details>
 </details>
 </details>

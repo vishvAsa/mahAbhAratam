@@ -60,6 +60,18 @@ Thus giving acquired the knowledge from the teachings, being sincerely inte Thus
 
 भाष्यार्थवु:-एवं नानु ईग निनगॆ उपदेशिसिद रीतियल्लि, उपदे शात् - सद्गुरुविन उपदेशदिंद, ज्ञानं लण्णा - आत्म याथात्मज्ञानवन्नु हॊंदिदवनागि, उपदिष्ट ज्ञानवृद् - उपदेशिसिद ज्ञानाभिवृद्धियल्लि, श्रद्धा र्वा - त्वरॆयुळ्ळवनागि, तत्परः - ऎंदरॆ तव नियत मना - आ ज्ञानाभि वृद्धियल्ले नियमिसल्पट्ट मनस्सुळ्ळवनागि, तदितर विषयायतेयः- आ ज्ञानक्किंत बेरॆयाद विषयगळ दॆशॆयिंद निग्रहिसल्पट्ट इंद्रियगळुळ्ळवनु, अचिरेण कालेन - विळंबविल्लदॆ क्षिप्रदल्लिये ऎंदरॆ ई जन्मदल्ले, उक्तलक्षण विपाक दशापन्न॰ज्ञानं - हिंदॆ ३५नॆय श्लोकदल्लि हेळिद लक्षणवुळ्ळ परिपक्व दॆशॆयन्नु हॊंदिद ज्ञानवन्नु ऎंदरॆ आत्म साक्षात्कार ज्ञानवन्नु, लभते - हॊंदुत्तानॆ. तथाविधं ज्ञानं अ॰तह ऎंदरॆ आत्म साक्षात्काररूपवागि ई आत्मयाथात्मय विपाकदॆशॆय ज्ञानवन्नु, लज्ञा हॊंदिदवनागि, अचिरे णाधिगच्छति ऎंदरॆ परा॰ निर्माण माड्कॊति - क्षिप्रदल्ले श्रेष्ठवाद मोक्षवन्नु हॊंदुवनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+39 He who has ardour, who is devoted to it and who has subdued his senses, obtains knowledge Not long after getting this knowledge, he attains supreme peace
+
+In this way, after getting knowledge from instruction, he becomes full of ardour in increasing the knowledge taught He becomes de- voted to it, that is, his mind it fixed there alone His senses are so con- trolled as to be kept away from anything other than it in a short time, he obtains the knowledge which has reached the state of matunty described above Not long after getting such a kind of knowledge, he attains supreme peace That is, he obtains supreme bliss 213
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** (39). In this world there is no purifier equal to knowledge; he who has perfected himself in Karma Yoga, finds this knowledge of his own accord in himself in due course of time.
+</details>
 </details>
 
 
@@ -170,6 +182,22 @@ Bhashyakarar says shraddhe, a sense of urgency, tatparatA and samyatendriyatva a
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हिंदॆ ऎरडनॆय अध्यायद ७०, ७१, ७२ नॆय श्लोशगळल्लि “सशास्त्रि माति न काम कामा” ऎंदू, “सशास्त्रि मधिगच्छति” ऎंदू, “ब्रह्मनिराणमृच्छति ऎंदू हेळिरुवदकनु सारवागि, परांशानि मचिरेणाधिगच्छति ऎंदरॆ परं निल्दाण माति ऎंदु व्याख्यानमाडिरुत्तारॆ. आदुदरिंद शास्त्रि शब्दवु मनश्यांतियन्नु बोधि सुवदिल्लवु. इल्लि शास्त्रि शब्दवु उपायद संपूर्ण निष्पत्तियन्ने बोधिसुत्तदॆ. अदे अभिप्रायवॆंदु सूचिसुवदक्कागि ऒंदु श्लोकद निराण पदवन्नू इन्नॊंदु श्लोकद आति पदवन्नू सेरिसि परं निल्दाण माड्कॊति ऎंदु व्याख्यानमाडिरुत्तारॆ; ई ज्ञानदिंदले साक्षात्तागिये मोक्षवॆंदु कॆलवरु अभि प्रायपडुवरु, हागल्लवु. इंतह ज्ञानवु मोक्षक्कॆ सहकारियु, हेगॆंदरॆ भक्तियोगक्कू परमात्मसाक्षात्कारक्कू सहकारिय, तन्मूलक मोक्षवॆंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+CELIKELIGET FRIgreat fancyfa |
+
+**Notes:**  
+214. There reference is to the teaching in IV 18 (T C)  
+215 Giving up action bere means giving up agency, etc, and not complete renunciation of action (T. C) The latter meaning is given by Sri Sankara
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Having had the teaching on the knowledge of self and having determination in developing it further into 'ripe knowledge' and controlling his senses and ensuring them to be away from objects, he will attain the state of maturity and achieve knowledge.
+
+Through such knowledge he will get' 'supreme peace, attains Supreme Nirvaana (self- realisation)' (39).
 </details>
 </details>
 </details>

@@ -29,6 +29,16 @@ title = "18 उदाराः सर्व"
 
 तम्यानुगुणवागि तानू अवरल्लि प्रीतियन्नू करुणॆयन्नू तोरि, अवरिष्टा सार फलप्रदनॆंदु हेळिकॊळ्ळुत्तारॆ. ई श्लोकदल्लादरो नाल्वरू उदाररे, तन्न महिमॆयन्नु कॊंडाडुवरे. आदरॆ ज्ञानियादरो तनगॆ आत्मभूतनु ऎंदु हेळुत्तारॆ. आतनिल्लदॆ तमगॆ स्वरूपवे इल्लवॆंदु हेळुत्तारॆ. एते सर्व-ई नाल्कु विध भक्तरॆल्लरू, उदाराएव-उदाररे सरि, नन्निंद तम्म मनोरथगळन्नु पडॆदु नन्न महिमॆयन्नु कॊंडाडुवरे सरि. ज्ञानीतु- ज्ञानियादरो उदारनु मात्रवे अल्लदॆ, आत्मव-ननगॆ स्वरूप अथवा सत्ता दायकने ऎंबुदु, मे मतं- श्रीकृष्णनाद नन्न मतवु उपनिषत्तुगळल्लू इतर श्रुतिगळल्लादरो नानु सर्व चिदचित्तुगळिगू आत्मा ऎंदु, “स त आत्मा” इत्यादि वाक्यगळिंद हेळल्पट्टिरुत्तदॆ. ईग श्रीकृष्णनागि नानु हेळुवदेनॆंदरॆ, कुचेल, अक्रूर, उद्दवादिगळिंदले तनगॆ विशेष महिमॆयादुदरिंद इवरुगळे तनगॆ आत्मस्वरूपदायकरॆंब भाववु. अर्जुनादिगळ विषयदल्ले मन प्राणाहि पांडवा-ऎंदु हेळिदरु ; इल्लि ज्ञानिगळे तनगॆ “आत्मवमे मत” ऎंदु हेळिदरु. हागॆ अवरु ननगॆ आत्मा ऎंदु भाविसलु कारणवे नॆंदु केळुवियो ? हेळुत्तेनॆ केळु, हि-याव कारणदिंद, सः-आ ज्ञानियु, युकात्मा नन्नन्नॆ यावागलू ध्यानिसुत्ता नन्नन्ने हॊंदबेकॆंदु निन्नल्ले यावागलू मनस्सन्निट्टवनागि, मामेव-इन्नु ऎल्लरन्नू बिट्टु नन्नॊब्बनन्नु मात्रवे, अनुत्तमांगतिं-सर्वोत्कृष्टवाद प्राप्यरूपगतियन्नागि, अस्थितः- आश्रयिसिरुत्तानो, आ कारणदिंद आतने ननगॆ आत्मनु. तानल्लदॆ तनगॆ बेरॆ गतिये इल्लवॆंदु आतनु स्थिरवागि नंबिरुवंरिंद आतनिल्लदॆ तनिगू स्वरूप उंटा गुवदिल्लवॆंबभिप्रायवु. सर्वविध महिमॆयन्नु तनगॆ उंटुमाडिदवरे ज्ञानि गळु ऎंबुडु तात्पर्यवु. इन्नॊंदु स्थळदल्लि ई ज्ञानिगळु नन्न पादगळिगॆ नमस्क रिसि नमस्करिसि अदक्कॆ विशेष माहवन्नुंटु माडिद्दारॆंदु हेळिरुत्तारॆ. ॥१८॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18. All these are indeed noble, but My conviction is that the man of wedom 18 (My) Self For with dedicated self, he is devoted exclusively to Me as the highest goal.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (7.18):** Indeed all are magnanimous, but he who is the man of knowledge, I consider him to be My very self. Such a jnaami who has his mind and intellect merged in Me, he is sure to attain Me as the highest goal.
+</details>
 </details>
 
 
@@ -63,6 +73,11 @@ The common aspect in all these devotees is that they all have only Bhagavan as t
 भाष्यार्थवु:- हिंदिन श्लोकदल्लि नाल्कु जन भक्तरू ऎल्लरू प्रियरू ऎंदु हेळि अवरल्लि ज्ञानियु निरतिशय प्रियनु ऎंदु हेळिदहागॆ, इल्लियू नाल्वरू उदाररे ऎंदु तिळिसि ज्ञानियादरो तनगॆ स्वरूपदायकनागि आत्मा ऎंदु ज्ञानिय सर्ववन्ने समर्थनॆ माडुत्तारॆ-ज्ञानियु आ नाल्कु भक्तरुगळल्लि सर्वश्रेष्ठनॆंदु हेळिदुदरिंद मिक्कवरू सह उत्तमरे, अवरल्लि ईतनु सर्वोत्तम' ऎंदु हेळिदंतायितु. आ भाववन्ने पुनः समर्थनॆ माडि हेळुत्तारॆ. इदरिंद अप्रपन्नरु अष्टु प्रियरल्लवॆंदु हेळिदंतायितु. “रक्षिता जीवलोकस्य स्वजनस्य च रक्षिता” ऎंबुदु अनुसंधेयवु. स्वजनरु
 
 यारु ऎंदरॆ तन्नन्नु आश्रयिसिद प्रपन्नरु, सर्व एवैते-ई नाल्वरु सर्वरू मामेव-इतर देवतॆगळन्नॆल्ला त्यजिसि नन्नन्ने, उपासते इति-उपासनॆ माडुत्तारॆ, आदुदरिंद, अवरॆल्लरू, उदाराळि ऎंदरॆ वदान्या-ननगे प्राशस्त्र वन्नु दानमाडुव दानशीलरु अथवा तमगॆ बेकादुदन्नॆल्ला कॊडुव दातृवु नानॆंदु हॊगळुवरु. उत्कर्षवन्नु हेळुवदक्कागि उदाररॆंबवु अष्टु स्वारस्य वल्लवु. अवरे भगवंतनन्नु कुरितु प्रार्थिसुवावस्थॆयल्लिरुवाग अवरन्नु उदाररु वदान्यरु ऎंदु हेळिद अभिप्रायवेनॆंबुदन्नु व्यक्तपडिसुत्तारॆ. हेगॆंदरॆ, ये-यारु, मत्तॆ-नन्न मूलकवागि, यंचिदपि कृष्णन्ति-याव अल्प स्वल्प वन्नादरू स्वीकरिसलु योग्यरागि माडिगॊंडु स्वीकरिसुत्तारो, ते अवरु, मम सर्वस्य दायिन-नानु परिपूर्णकामनादरू, ननगॆ सर्वस्व वन्नू कॊडुववरन्नागि भाविसुवॆनु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Clarifying further: 'My Maaya comprising the aforesaid nodes / Gunas, were created by Me for My sport (leela) and has got the power of 'generating wonderful effects' and should not be taken to connote 'falseness'. In its primary sense it stands for real impressions in the mind and in the secondary sense the illusory things. Svetaasvatara Upanishad (4-10) says "know the Maaya to be Prakriti and the possessor of the Maaya to be the great Lord'. The whole world "deluded" by the Lord's Maaya does not know the Lord but can feel the objects created by Maaya as enjoyable. Who can pass beyond the Maaya? - Those who have surrendered to Me, the refuge of all beings without exception/distinction/ consideration
 </details>
 </details>
 
@@ -148,6 +163,20 @@ But I deem the man of knowledge to be My very self. I consider Myself as dependi
 
 क्कागि आतनल्ले अवधारणपूर्वकवाद आत्मतारोपवु आत्मव ऎंबुदागि इदन्ने उत्तरार्धदिंद व्यक्तपडिसुत्तारॆ. इन्नु मूरुजन भक्तरु तन्नन्नु आश्र यिसुवदक्कू ज्ञानियु आश्रयिसुवदक्कू व्यत्यास उंटॆंदु हेळुत्तारॆ. इवरु गळॆल्ला आश्रयिसुवदु तम्म तम्म मनोरथावाप्तिगागि, ज्ञानियु आश्रयिसुवदु, नन्नन्नु पडॆयुवदक्कागि, आदुदरिंद ज्ञानिय प्रीत्यतिशयवु निरतिशयवादुदु, महाविलक्षणवादुदु : आमदरिंदले आतनु ननगॆ आत्मा ऎंदु हेळिदॆवॆंदु उप देशिसुत्तारॆ:- यस्मादेवं ?यानकारणदिंद आ ज्ञानियु ननगॆ आत्मा ऎंदु केळुत्तीयो हेळुवॆनु केळु ऎंबभिप्रायवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In that they worship Me alone, all these indeed are noble, that 18, magnanimous For those who receive from Me anything however trifling, to Me, they are the donors of everything that they possess. But My conviction 55 18 that the man of wisdom is (My) very self. I regard Myself as depending on him for My support and sustenance. Why is it so? Because this man holds Me to be the highest goal, finding it impossible to support himself without Me, therefore it is not possible for Me also to maintain Myself without him Thus he is indeed Myself 384
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+of their status, can go beyond Maaya: in other words, they worship Me setting aside the Maaya.
+
+The question arises, why not all resort to refuge in the Lord which helps in worshipping Him? This is cleared in the next text.
+
+The miscreants are of four types: (i) the ignorant, (ii) those knowing Me superficially but not interested in Me, iii) those deprived of knowledge by Maaya and iv) those given to 'asura bhaava'. The ignorant are so foolish that they think they are independent of the Lord and take for granted that the objects of enjoyment in the world are their own. The second category despite knowing My essential nature are quite 'incapable' of moving towards Me. The third type knowing about Me and My manifestations think that such knowledge about Me lacks consistency and therefore improbable. The last type hates Me despite having 'positive knowledge' about Me. The degree of sinfullness accentuates in the four types in the order they are categorised. Even those who are characterised by noble deeds and good Karmas and worship Me alone fall into four categories; again according to the degree of goodness and their knowledge: i) those in distress (artha) having lost his wealth and position, desire to regain them ii) those having no wealth yet (arthaathi), want to acquire it - there is hardly any difference between the two as both hanker after wealth, iii) this type (jignaasu) seeks to gain knowledge about the real nature of the self as different from Prakriti and lastly iv) the type which, without stopping with 'knowledge of the self as different from Prakriti longs
+</details>
 </details>
 
 
@@ -221,6 +250,17 @@ Because this person considers Me to be the highest and finds it impossible to su
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इदु मूलदल्लिल्लवल्ला हीगॆ व्याख्यानक्कॆ बीजवेनु ? ऎंदरॆ, इदु मूलद हि शब्ददिंद तोरुव अर्थवु, हि-याव कारणदिंद, ऎंबुदरिंद हागॆ आत्मव ऎंदु हेळिदुदक्कॆ कारणवन्नु तिळिसुत्तारॆ- यस्मादयं - याव कारणदिंद ई ज्ञानियु, मयाविना- नन्नि॰दवल्लदॆ, आत्मधारणा संभावनयातनगॆ आत्मधारणॆये इल्लवॆंदु भावि सुवदरिंद, मामेन, नन्नॊब्बनन्नॆ (इन्नॆल्लरन्नू बिट्टु), अनुत्तमं प्राप्य मास्थितः सर्वश्रेष्ठवाद प्राप्यवन्नागि, आश्रयिसिदनो, अतः-आ कारण दिंदले, तेन विना इतह ज्ञानियु इल्लदिद्दरॆ, ममापि-ननगू कूड, आत्म धारणं न संभवति-स्वरूपधारणॆयु उंटागुवदिल्लवु. ततः-आ कारणदिं दले, ममात्माहि सः- ज्ञानियु ननगू आत्मा ऎंबुदु सिद्धवु. ज्ञानिगॆ नाने प्रापकनु, नाने प्राप्यनू सह. नानिल्लदॆ तनगॆ बेरॆगति गंतव्यविल्लवॆंदु भावसुवनु. आदुदरिंद इवनल्लदॆ सर्वमहिमॆयन्नु कॊडुवदाता इन्नु यारू ननगिल्लवु ऎंबुदु मुख्य तात्पर्यवु. नानिल्लदॆ अवनिल्लवु. अवनिल्लदॆ नानिल्लवु. इल्लि ज्ञानियु मयाविना आत्मधारणासंभावनया, नानिल्लदॆ आत्मनिगॆ आत्मधारणॆये इल्लवॆंदु हेळि व्याख्यानमाडिरुवदु, युक्तात्मा ऎंबु दर उपपादनवु. निरंतर परमात्मध्यानवे तनगॆ सत्तादायकवॆंदु परमा त्मनल्ले यावागलू सक्तवाद मनस्सादुदरिंद परमात्मन ध्यानविल्लदॆ तनगॆ आत्मधारणवे इल्लवॆंदु ज्ञानियु भाविसुवनॆंदु अर्थमाडिदरु. यावाग आतनु नन्नन्नु ध्यानिसदे बिट्ट नो आग तानु इल्लदहागॆये भाविसिकॊळ्ळुवनु; तन्न जन्म निरर्थकवॆंदु तिळिदुकॊळ्ळुवनु. इल्लि गति शब्दवु गंतव्य परवादुद रिंद प्राप्य वॆंदर्थ माडिदरु. परमात्मनिल्लदॆ ज्ञानिगॆ आत्मधारणविल्लवॆंबु दक्कॆ शास्त्र प्रमाणविरुवदरिंद ऒप्पतक्कद्देनो सरि. अदरिंद सर्वॆश्वरनाद तनिगॆ, ज्ञानियिल्लदॆ आत्मधारणॆयिल्लवॆंब मातन्नु हेगॆ ऒप्पतक्कद्दु ऎंदु केळ तक्कद्दु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+355 TC notices a reading, maiah' for malam, in the first line of VII 18 356 T. C points out that as there cannot possibly be identity between the Lord and the man of wisdom the statement of identity has to be construed as an expression of the intense love felt by the Lord for this devotee The Lord is deemed as saying "Whatever the Vedania may hold, it is My settled convic. tion that the man of wisdom is My very self" Only persons whose hearts beat in unison can understand the Lord's conviction Thus, while all the other classes of devotees merely contribute to the glory of the Lord, the man of wisdom sustains Him in His essential nature.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+to attain the Lord - he is happy to be subservient to the Lord (Sesha). Of these the last type, the Jnaani is the noblest since he is always with Me and devoted to Me. As different from others who contemplate on Me upto the point of fulfilling their needs; to the Jnaani reaching Me is the sole end and 'he is ever with Me'. Since for the others I am only a means to an end, the Jnaami stands foremost, and I am very dear to him and despite My being omniscient and omnipresent, I am unable to express as to how much I am dear to the Jnaani. Such a Jnaani, like Prahlada, has his thoughts firmly fixed on Krishna, despite being bitten by snakes in rapturous recollections of Him (Vishnu Puraana 1.17.39). He is dearest to Me. The afore-said four categories are all generous and I consider them as contributing to Me, but I consider the Man of knowledge to be My own self. 'I consider Myself as depending on him for My support and he finds it impossible to support himself without Me'. He indeed
 </details>
 </details>
 
@@ -301,6 +341,11 @@ The attainment of this state of mind reires innumerable auspicious births. It is
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भगवंतनु ज्ञानिगॆ आत्मा ऎंदू भगवंतनिल्लदॆ आत्मधारणविल्लवॆंदरॆ, स्वरूप सत्तादायकने भगवंतनादुदरिंद हेळिकॆयु समंजसवु, भगवंतनिगॆ ज्ञानिये आत्मा ऎंदू ज्ञानियिल्लदॆ तनगॆ आत्म धारणॆये इल्लवॆंदरॆ ज्ञानिये तनगॆ स्वरूपदायकनु, तन्नन्ने प्राप्यवन्नागि तिळिदु तन्नल्ले यावागलू ऐकांत्यदिंद सक्तवाद मनस्सुळ्ळवनु. इतर मूव रादरो तनगॆ अतिशयवन्नु मात्र उंटुमाडतक्कवरु. हीगॆ वैलक्षण्य वॆंब भाववु. ई श्लोकदल्लि मे मतं ऎंबुदु नपुंसकवादुदरिंद ज्ञानी ऎंबु दरॊंदिगॆ अन्वयिसलु साध्यविल्लदॆ मेमतः ऎंदु पाठांतर माडिकॊंडिरु तारॆ. ज्ञानीत्वा तैव इति मेमतं ऎंदु इति ऎंब पदव अध्याहार माडिकॊंडु सुलभवागि अन्वयिसबहुदु. ॥१८॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+requisite knowledge about the real nature of the self, the individual self feels its happiness lies in becoming Sesha to Myself (18).
 </details>
 </details>
 </details>

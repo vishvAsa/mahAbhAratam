@@ -50,3 +50,15 @@ Thus, in every way, diverting or abstracting the group of senses from their corr
 
 आत्मानं आत्म ना यच्छन भूयः कल्पने ॥ (भाग ११ १५. ४२) ऎंबुदु अनुसंधेयवु. अत्मानं आत्मना यच्छ - तन्नन्नु ताने निग्रहिसिकॊळ्ळबेकु ऎंदरॆ सल्प प्रभवगळाद काम गळन्नु तन्न विवेकजन्य ज्ञानदिंद निग्रहिसि उपासनॆ माडिदरॆ पुनस्संसारविल्ल वॆंबुदु श्लोकाभिप्रायवु
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[२४-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He should gradually, step by step, withdraw from the objects other than the self with the help of the intellect controlled by firm resolution he should not think of anything else, having fixed the mind upon the self.
+
+[[२४-तमस्य व्याख्या दृश्या।]]
+</details>

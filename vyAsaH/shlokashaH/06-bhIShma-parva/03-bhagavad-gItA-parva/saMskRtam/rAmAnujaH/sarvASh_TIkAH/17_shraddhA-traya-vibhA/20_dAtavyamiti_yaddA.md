@@ -56,6 +56,20 @@ Without expecting any benefits, the daana which is given in the right place at t
 
 आदरॆ आचारनु सच्छिष्यनिगॆ माडुव ब्रह्मविद्या प्रदानवु दानवॆनिसुत्तदॆ, आचारनु हेगॆ उपदेशिसतक्कद्दु ऎंदरॆ परम करुणॆयिंद “निस्पृह वदेत् ” (4) दानपरिग्रह माडुवननिंद एनॊंदू उपकारवन्नु हॊंदिर कूडदु. उपकार हॊंदिद्दरॆ आग दानवागदु ; प्रत्युपकारवादुदु आगु तदॆ. गुरु पिता मॊदलाद उपकार पडॆदवरिगॆ कॊट्टिदुदु दानवागुव दिल्लवु. अवरुगळु बहुमानार्हरु. अवरुगळिगॆ माडिरुव उपकारक्कॆ ऎष्टु माडिदरू आ ऋणवु तीरदु. आदरॆ अवरिगॆ कॊट्टिदुदू कूड दानवागुव दिल्लवु. आदुदरिंद अनुपकारिणे ऎंब प्रयोगवु. आतनिंद हिंदॆयू उप कारवन्नु हॊंदिरकूडदु, ई दानक्कॆ प्रत्युपकारवन्नु अपेक्षिसकूडदु. इंतह लक्षणगळन्नु इदु मोक्षार्थियाद करयोगिय सात्विकदानवु ऎंबुदु पिंडितार्थवु. उपकारिगू अथवा फलप्रत्याशॆयिट्टुकॊंडु माडुव दानवु राजसवागि बंधकवॆंदु मुंदिन श्लोकदल्ले हेळल्पडुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20 That gift is said to be sättvika which 18 given to one who has not helped, in the faith that it is one's duty to give, and which is given at a proper place and a proper time and to a worthy person
+
+That gift which is given without expectation of fruits and in the faith that it is one's duty to give at the proper time and place to a fit person, and to one who has not helped-that gift is said to b characterised by the quality of sattva
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Gifts made with a sense of duty to one who does not return, at the proper place and time to the deserving person - that has been pronounced as Saathvika.
+
+Giving gifts without expecting any return one who does with that feeling to a person deserving of it and who does not return it- such gifts are saathvic (20).
+</details>
 </details>
 </details>
 

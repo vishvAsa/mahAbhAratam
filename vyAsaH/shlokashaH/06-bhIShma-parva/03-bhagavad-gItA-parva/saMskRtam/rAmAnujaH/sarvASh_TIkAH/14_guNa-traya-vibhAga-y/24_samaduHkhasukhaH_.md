@@ -47,6 +47,18 @@ He who is 'alike in pleasure and pain,' namely, whose mind is eal in pleasure an
 
 दल्लि हागिल्लदॆ अंतह अभिमानदिंदुंटागुव इतरर मानावमानगळल्लू, तक्ष युक्त मित्रारि पक्षयोः - हागॆये लोकरि त्या सन्मानिसिदवनु मित्रनागियू, अवमानमाडिदवनु शत्रु पक्षक्कॆ सेरिदवनागियू आगुवदरि॰द अ॰तवरल्ल सह तुल्यचित्र - समवाद मनस्सुळ्ळवनु ऎंदरॆ सन्मासिसिदवनन्नु श्लाघिसदॆ, अवमानि सिदवनन्नू बय्यदॆ, ऎरडर विषयदल्लि उदासीननागिरुववनु ऎंब भाववु ; विदुर नीतियल्लि विदुररु धृतराष्ट्रनन्नु कुरितु हेळुत्तारॆ द्वाविम् पुरुष व्याघ्र परप्रत्ययकारि ।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+gun ada reda disafaosfa àgà 11:23 11
+
+23 He (18 said to have transcended the gunas) who remains like one who is indifferent and 18 not moved by the gunas, who, thinking that the gunas indeed function (in producing their effects), stands firm and does not act (according to their promptings)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Samadukkhah sukhaha' meaning that one whose mind is same in pleasure and pain and due to his love for the self maintains equanimity of the mind irrespective of pleasure and pain caused by birth, death etc. of sons, other relatives and friends.
+</details>
 </details>
 
 तत एव **समलोष्टाश्मकाञ्चनः**;  
@@ -71,6 +83,11 @@ and who, because of this, 'looks upon a clod, a stone and a piece of gold as of 
 
 तत एव च तुल्यप्रियाप्रियः - तुल्यप्रियाप्रियविषयः – And for that reason only he treats likes and dislikes equally. That means he treats objects dear to him and those which are not liked equally.
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He looks upon a lump of earth and a piece of gold to be of equal value.
 </details>
 </details>
 
@@ -165,6 +182,22 @@ crossover gunas – all these three are thus answered. And ofcourse the main mea
 प्रियः कामित कामि न्यू मूर्खः पूजित पूजका ॥ (भारत उद्योग ३३, ६२) ओ पुरुषश्रेष्ठने लोकदल्लि इब्बरु इतरर अभिप्रायक्कनुसारवागि वरिसुववरु, अवरु यारॆंदरॆ स्त्रीयरु तम्मन्न प्रीतिसुववरन्नु प्रीतिसुववरु, मूर्खरु तम्मन्नु पूजिसुववरन्नु पूजिसु ववरु ; हीगॆ स्त्रीगळु मत्तु मूर्खर हागॆ नडॆयदॆ उदासीन भावदि॰दिर बेकॆंब तात्परवु ; हिंदॆ तुल्यनिंदात्म संस्तुतिः ऎंबुदरिंद वाचिक रूप गुणदोषगळि॰द चित्तविकारवन्नु हॊंदकूडदॆंदु हेळल्पट्टितु; तुल्यः मानान मान8 ऎंबुदरिंद मानस वार्चि कायिकरूपवागि उंटागुव गुणदोष गळल्लि चित्तविकारवु निषेधिसल्पट्टितॆंदु भाविसतक्कद्दु, तथा-हागॆये, अ॰तह उदा सीन भावदिंदलॆ, देह प्रयुक्त सारंभ परित्यागी - देहवन्नु हॊंदि रुवदरि॰द तन्मूलकवागि समस्यॆ करारंभवन्नू त्यजिसिदवनागिरुववनु ;कृतक्कॆ प्रतिक्रियॆय रूपदल्लि एनन्नू माडकूडदॆंब भाववु. आदरॆ कृतॆच प्र कत्रव्यं एषधस्सनातनः (रामा. सुं. ) ऎंदु महर्षिवाक्यविदॆयल्ला? ऎ॰दरॆ, इदु कृतज्ञता प्रदर्शन विधियु, देहि प्रयुक्त ऎंदु हेळिरु वदु अपवर्गसाधन रूप आरंभवन्नु व्यवच्छेद माडि हेळुवदक्कागि हागॆ प्रयोगवु. आदरॆ देहित्व प्रयुक्त ऎंदु हेळिदुदरिरद देहयात्रॆगागि व्यापारगळू त्यजिसतक्कद्दू ऎंदरॆ आ आरंभगळु बिट्टिद्दल्लवु. इदन्नु हि॰दॆये बिडतक्कद्दल्लवॆंदु “शरीरयात्रासि च ते न प्रसिद्धि द करण”ऎंदु हेळि * मुक्त संग माचर” ऎंदु उपदेशिसल्पट्टितु. य एवं भूतः यावनु हीगॆल्ला इरुवनो, सः - अवनु, गुणातीत उच्यते - गुणातीत नॆ॰दु हेळल्पडुवनु, हीगॆ ई नाल हीगॆ ई नाल्कु श्लोकगळि॰द गुणातीतन अक्षण आचारगळु हेळल्पट्टवु. भष्यावतारिकॆय अर्थवु हिंदॆ कॆलवु त्रिगुणातीत्वक्कॆ प्रधान नल्लद कॆलवु हेतुगळु हेळल्पट्टिवॆंदू, अवुगळिगिंत प्रधानवाद हेतु यावुदॆंदु ईग हेळुत्तारॆंदु अवतारिकॆयन्नु दयपालिसुत्तारॆ. आथ अथ . अनंतरदल्लि
 
 ऎंदरॆ गुणातीतन लक्षणाचारगळन्नु तिळिसिद नंतर, ई मुंदिन श्लोकदल्लि, एवंरूप गुणात्मये – ई विधवागि ऎंदरॆ हिंदिन नाल्कु श्लोकगळल्लू हेळिद हागॆ त्रिगुणातीत्वदल्लि, प्रधान हेतुमाह - मुख्य कारणवु यावुदु ऎंबुदन्नु तिळिसुत्तारॆ. अदु करयोगाङ्गकवाद भक्तियोगवे ऎंदु तिळिसु त्तारॆ. कयोगिगेने ई गुणातीत्ववु आवश्यकवॆंदु इल्लि ज्ञापकक्कॆ कॊट्टु, अदु भक्तियोगदल्लि इळिदाग गुणातीत्ववु पूर्णतॆयन्नु हॊंदुत्तदॆंदु तिळि सुत्तारॆ. करयोगवन्नु उपदेशिसुव संदरदल्ले “गुणागुणेषु वत्रनॆ इतिमत्था न सज्जत” ऎंदु हेळि, कयोग निष्ठनिगू कूड ई आचारवे उपदिष्टवागिरुवदरिंद करयोगानुष्ठानगळू ई त्रिगुणातीत्वक्कॆ साधनगळु, भक्तियोगनिष्ठॆयादरो प्रधान हेतुवॆंब भावदिंद प्रधान हेतु ऎंब प्रयोगवु. इदरिंद भक्तियोगनिष्ठनिगॆ गुणातीत्ववु आवश्यकवु ऎ॰दू अदु भक्तियोगदिंद परमात्मनन्नु सेविसुवाग लभिसुत्तदॆंदू, हेळिद॰ता यितु. ऐहिकारंभगळल्लि वैराग्यवु भक्तियोग निष्ठनिगेने लभिसुत्तदॆंबुदु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who remains like one indifferent, that is, through satisfaction in the vision of the self as distinct from the qunas, remains like one indifferent in regard to other things and is not moved by the gunas mediately through hatred and longing who, realising that the gunas are active in producing their own effects like illumination etc, remains734 still and who does not act, that 14, does not exert himself in accordance with the effects of the
+
+gunas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He treats equally objects
+
+desired or unpleasant.
+
+Proficient in discrimination (dheeraha) between Prakriti and self, treats praise and blame equally (24).
 </details>
 </details>
 </details>

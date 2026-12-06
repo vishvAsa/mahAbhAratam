@@ -60,6 +60,36 @@ undesirable effects and are themselves effects of the gunas. He does not seek ag
 
 इल्ल द्वेषवन्नू, इष्ट वादवुगळल्लि अवुगळन्नु साधिसिकॊडुवुवुगळल्लि का॰क्षॆ यू लोकसिद्धवादवु. इदरिंद प्राप्तवागुवुदु निवृत्ति प्रवृत्ति रूप कर्मगळु. प्रवृत्ति रूप कर्मगळन्नु द्वेषिसुवदिल्लवु, निवृत्ति रूपकर्मगळन्नू इच्छिसुवदि इवु. हीगॆ उदासीनरागि इरुवरु यारो अवरु त्रिगुणातीतरु ऎंबभिप्रा यवु. कॆलवरु इल्लि हेळिरुव लक्षणगळु आत्मार्थवागि हेळिदवुगळे विना इतर रिगॆ वेद्यवागुव लक्षणगळल्लवॆंदु अर्थ माडिरुत्तारॆ, कैर्लि ऒत ऎंबुद रिंद, बाह्य प्रवरनॆगळ मूलक हेगॆ इतररु तिळियबहुदु ऎंब प्रश्नॆ या दुदरि॰द, अ॰तह अभिप्रायवु सरिहोगुवदिल्लवु. इन्नु कॆलवरु इन्नू विचित्र र्धवन्नु माडिरुत्तारॆ, सरियाद तात्पर्यवेनॆंदरॆ इवुगळल्लि कॆलवु तनगॆ इष्ट विल्लवॆंदु द्वेषिसुवदिल्लवु, इन्नु कॆलवु तनगॆ इष्टवादुवॆंदु बयसुवदू इल्लवु ; वैराग्यदिंद उदासीन नदासीनः ऎंदु मुंदिन श्लोकदल्लि ई श्लोक तात्पर्यवन्नु अनुवाद माडि उदासीन भावदिंद इरुववनु यावनो अवने गुणातीतनु ऎंबुदु अभिप्रायवु. आदुदरिंद ई श्लोकवन्नू मुंदिन श्लोक गळन्नू ऒट्टु कूडिसि अर्थमाडबेकागिरुत्तदॆ. आगलि सत्वगुणदिंदुंटागुव प्रकाशवन्नु द्वेषिसकूडदॆंदु हेळिद्देनो सरिहोयितु. प्रवृत्ति मोहरूप वादुदन्नु द्वेषिसुवदु न्यायवल्लवो ? मत्तु आत्म व्यतिरिक्तवादरू इष्टवाद वस्तुगळल्लि प्रियत्नवु न्यायवल्लवो? ऎंदरॆ द्वेष बुद्धि ये. सर्वात्मना कूडदु इष्टु वस्तुगळल्लि प्रियवू कूडदु ; ऎरडू बंधकवादुदरिंद ऎरडू कूडदॆंदु हेळिदरु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+23. He (who has transcended the gunas) does not O Arjuna (Pändava) hate illumination, activity and even delusion when they are present, nor longs for (them) when they are absent
+
+He who does not hate the effects of the sattva, the rajas and the tamas, known as illumination, activity and delusion, when function-
+
+ing in regard to things other than the self which are undesirable, nor desires the same things when they have stopped functioning in regard to things other than the self which are desirable 72
+
+**Notes:**  
+723. Things other than the self may be desirable or undesirable. Now, there is hatred in regard to what is undesirable and the means therefor, while there is longing for what is desirable and the means therefor The reference here is to one who does not hate the effects of the gunas when they serve as the means for undesirable experiences, nor long for them when, after serving as the means for desirable experiences, they cease to be present (TC)  
+724. Avansthat is in parasmaspada, though it should be in åtmanepada Sri Sankara thinks that the lapse from grammar has been caused by metrics! necessities. He also gives an alternative reading, anutssthati', which s grammatically correct. THE BHAGAVAD-OTTA
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+(24)
+
+The Lord said
+
+He who hates not light (born of Sattva), and activity (born of Rajas) and even delusion (born of Tamas) when pre- valent, nor longs for them when they have disappeared;
+
+He who sitting like a witness is un- concerned, or undisturbed by the Gunas, knowing that Gunas only among Gunas, remain established in God and is unshaken.
+
+He who, established in self, takes woe and joy alike, regards a clod of earth, a stone, a piece of gold as equal in value, is equally disposed to dear and hateful things and views both blame and praise of himself as equal.
+
+The Lord said that 'the one who does not hate the effects of Sattva (illumination), Rajas (activity) and Tamas (delusion) when they are prevalent w.r.t. undesired things other than the self nor longs them when they have disappeared, that is, desired things other than the self are unavailable. Neither hating such things not helpful to self- realisation, nor desiring those helpful for that, do not fall under this 'law stated in the text' (22).
+</details>
 </details>
 </details>
 

@@ -47,6 +47,24 @@ title = "+रामानुजः"
 
 गुणगळु हेगॆ बंधकगळु, याव गुणगळु याव रीतियल्लि बंधिसुत्तवॆ, ई गुणगळ बंधनदिंद तप्पिसिकॊळ्ळुवदु हेगॆ ऎंबी मॊदलाद विषयवॆल्ला १३, १४ने अध्यायगळल्लि हेळल्पट्टवु. अनंतर १५नॆय अध्यायदल्लि तन्न विभूतिवर्गक्कॆ सेरिद अचित्तु चित्तुगळिगिंत तानु हेगॆ निश्विकारनागि विलक्षणनॆंदू, इतर चित्तुगळिगिंतलू व्यापन भरण स्वामित्वगळिंद बद्ध मुक्त नित्यरुगळिगिंतलू तानु सत्कृष्टनॆंदू हेळल्पट्टितु. इन्नु मुंदॆ १६नॆय अध्यायदल्लि एनु हेळल्पडुत्तदॆंबुदन्नु सङ्गहवागि अवतारिकॆयरूपदल्लि तिळिसुत्तारॆ. अनंतरं - इदाद ऒडनॆये, उक्तस्य - हिंदॆ उपदेशिसल्पट्ट, कृष्णस्यार्थस्य - समस्त अभिप्रायगळ, स्टे - सत्तॆयन्नु हॊंदि स्थिरपडुवदरल्लि ऎंदरॆ अवुगळन्नु सोम्मॆ स्थापिसुवदक्कागि, शास्त्रवश्य तां वस्तु - प्रतियॊब्ब अधिकारियू शासनात् शास्त्रं ऎंब हेळिकॆगॆ अनुसारवागि, इवॆल्ला तन्न आज्ञारूप हेळिकॆगळादुद रिंद अंतह शास्त्रक्कॆ अधीननागिरुविकॆयन्नु उपदेशिसलु हॊरटु, अदक्कागि शास्त्रवश्य तद्वि परिययोः-शास्त्रक्कॆ अधीनवागिरोणवेनु मत्तु अदक्कॆ व्यत्यस्त वागि शास्रोल्लंघनॆ माडोणवेनु, इवॆरडरन्नुळ्ळ, देवासुरसर्गयो8 - क्रमवागि शास्त्रवश्यतॆयुळ्ळ सृष्टियाद देवसर्गवेनु, शास्रोल्लंघनॆयुळ्ळ सृष्टि याद ऎंदरॆ इवॆरडु विध अधिकारगळ उत्पत्तिय ऎंब तात्पर्यवु ; विभाग - ई देवासुर विभागवन्नु, श्रीभगर्वा उवाच - लक्ष्मीपतियागियू, हेय प्रत्यनीकवागि कल्याणगुणाकरनागियू इरुव श्रीकृष्ण भगर्वारवरु उपदेशि सुत्तारॆ. हिंदिन अध्यायगळिगू ई १६नॆय अध्यायक्कू इरुव सण्णतियन्नु अनंतरं ऎंदारंभिसिद वाक्यदिंद तिळिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the last three chapters were described the roal nature of the prakrts and the self, when separated from each other and when in association with each other attachment to the gunas and what is contrary thereto (s.e, transcendence of the gunas), which are the causes (in the reverse order) of their separation and association, the prakrts and the self in all their modes of existence being under the control of the Lord, and the real nature, as the Highest Person, of the Lord, who has objects to control by reason of His being an entity diffe- rent from the non-intelligent thing (ie., the prakrts) and the intelligent thing (te, the soul) in both the conditions of bondage and freedom, all of which are under His control, on account of His being immutable and His pervading, supporting and ruling all things
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The last three chapters described the following aspects. Nature of Prakriti, the physical reality: individual self as such and that in conjunction with Prakriti - conjunction as being due to Gunas and their getting separated owing to non-attachment to Gunas.
+
+ii) Both Prakriti and individual self, whatever be the
+
+state, form the glory of the Lord.
+
+iii) The Lord as the Supreme Person is totally distinct from a) non sentient matter b) and sentient entities in both the states viz 'baddha' (bondage) as also 'muktha'
+
+(liberated freed selves).
+</details>
 </details>
 
 अनन्तरम्, उक्तस्य कृत्स्नस्यार्थस्य स्थेम्ने शास्त्र-वश्यतां वक्तुं शास्त्र-वश्य--तद्-विपरीतयोर् देवासुर-सर्गयोर् विभागम् --
@@ -115,6 +133,18 @@ Bhagavn’s grace and hence one should be like them is the teaching. Similarly t
 हिंदिन अध्यायांत्यदल्लि “इति गुह्यतमं शास्त्रं” (गी. १५, २०) सष्टवागि तनगॆ तुंबा प्रियतमनागिरुववनिगॆ मात्रवे गोप्यवागि उपदेशिसलु योग्यवाद ई शास्त्र रहस्यार्थवु उपदेशिसल्पट्टितु. आदुदरिंद शास्त्रमय्यादॆगॆ कट्टु बिद्दु नन्न आज्ञारूपवागिरुव शास्त्रक्कॆ यावनु अधीननो अवने इंतह उपदेशक्कॆ योग्यने विना, शास्रोपदेशदल्लि नंबिकॆयिल्लदॆ शास्रोल्लंघनॆ माडुववनु,
 
 हीगॆ आज्ञ च्छेदीननद्रोही ऎंदु हेळिरुव हागॆ ननगॆ प्रियनागुवदिल्लवु. अ॰तवनिगॆ इंतह गुह्यतम शास्त्रवु उपदेशिसुवदु अनुचितवु. - नुचितवु. ई लोकदल्लि जन्मवॆत्तुववरन्नु ऎरडु विधवागि विभागिसबहुदु. शास्त्रवश्यतॆगॆ ऒळ पट्टु शास्त्रदल्लि हेळिरुवदन्नु अनुवरिसि नडॆयुवदर मूलक नन्न अनुग्रहक्कॆ पात्ररादवरु दैवप्रकृतियुळ्ळवरु ; शास्रोल्लंघनॆ माडि नानु शास्त्रगळल्लि हेळिरुव हागॆ नडॆयदॆ कृत्याकरण अकृत्य करण दोषगळिगॊळगागि नन्न निग हक्कॆ ऒळपट्टिरुववरु, आसुरप्रकृतिगळु ; हीगॆ इवरुगळ तारतम्यवन्नु निनगॆ तिळिसुवनॆंदु श्रीकृष्ण भगर्वारवरु हेळुत्तारॆ. ई उपदेशवु इल्लि एतक्कॆ ऎंब शब्दा निवारणार्थवागि श्री यामुन मुनिगळ सङ्ग ह श्लोक नन्ननुसरिसि “दैवासुर विभागोक्ति पूरिका शास्त्रवश्यता । उक्त स्य कृष्ण स्य अर्थस्य स्थॆम्मॆ - शास्त्रवश्यतॆयन्नु शास्त्रानुगुणवागि माडिरुव उपदेश वॆल्ला मनस्सिनल्लि स्थिरपडुवदक्कागि ऎंदु कारणवन्नु तिळिसिरुत्तारॆ. कृतृ स्य अर्थस्य ऎंदु हेळिरुवदरल्लि, आ उपदेश मूलकवागि माडबेकाद उपायानु ज्ञानवू अंतर्गतवु. हीगॆ दैवासुर विभागद वैलक्षण्यदिंद एर्पडुवदु यावुदु ऎंदरॆ शास्त्रवश्यतॆ ऎंदु शास्त्रवश्यतां वक्कुं ऎंब प्रयोगदिंद व्यक्तपडिसिरुत्तारॆ. इदे मुख्यवागि उपदेशांशवु ई अध्यायदल्लि ऎंब भाववु. ई अध्यायद निगमन श्लोकदिंद “ तस्माचां प्रमाणंते कारा कारव्यवस्थित”, विधि निषेध वाक्यगळ मूलक यावुदन्नु अनुष्ठिसतक्कद्दु, यावु दन्नु अनुषिसकूडदु ऎंबुदन्नु शास्त्रवु विधिसुवदरिंद अदन्नु तिळियुवद क्कागि निनगॆ शास्त्रवे प्रमाणवु ऎंदु हेळिरुवदरिंद, ई दैवासुर प्रकृतिगळ विषयवाद उपदेशवु, उक्तस्य कृष्ण स्यार्थ सृस्थॆ हिंदिन ऎल्ला उपदेश गळ स्थमवु अर्जुननल्लि उंटागुवदक्कागि ऎंदु हेळल्पट्टितु. दैवप्रकृतियाद अर्जुननिगॆ श्रीकृष्ण भगर्वारवरु ई गुह्यतमवाद गीतोपदेशवन्नु माडिरुवुदु, सद्गुरुवादवनु शिष्यनॆंतवनॆंबुदन्नु चॆन्नागि विमर्शिसि दैवप्रकृतियाद अधिकारिगॆ उपदेशिसबेके विना आ सुरप्रकृतिगॆ सरात्मना कूडदॆंबुदन्नु प्रकटिसुत्तदॆ. इदन्ने १८-६७नॆय श्लोकदल्लि उपदेशांत्यदल्लि स्पुटवागि हेळॆरुत्तारॆ. इल्लि देव प्रकृति शब्ददिंद देवतॆय स्वभाववॆंबर्थवल्लवु. एकॆंदरॆ कॆलवु देवतॆगळू भगवदाज्ञॆगॆ विरोधवागियू नडॆदिरुत्तारॆ. आदुदरिंद देव प्रकृति ऎंदरॆ भगवदाज्ञॆगॆ अनुकूलवागि नडॆयुव स्वभाववॆंदु भाविसतक्कद्दु. तद्विपरीत वादुदु आसुरप्रकृतियु,
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Afterwards, the Lord spoke about the division into the divine creation and the demoniacal creation, as relating respectively to those obedient to the sastras and those of an opposite disposition, with the purpose of teaching obedience to the fastras for firmly establishing all the teachings previously given.77
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Right after this, the Lord, with a view to elucidate the aspects covered hitherto, goes on to talk about those who follow shaastras (the divine ones) and those who this teaching is to highlight and impress the need for transgress or violate the same (demoniacal). The aim of following the shaastras implicitly in order to get established' in the teachings imparted so far including
+
+one's own conduct.
 </details>
 </details>
 </details>

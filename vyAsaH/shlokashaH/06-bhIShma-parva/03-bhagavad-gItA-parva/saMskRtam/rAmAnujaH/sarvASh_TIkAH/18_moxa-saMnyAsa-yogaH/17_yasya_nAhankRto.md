@@ -27,6 +27,11 @@ Sloka 18.17 18.17
 
 हनन हिंसादिगळादरॆ निंद्यवे सरि. अवुगळु बंधकगळे ; संदेहविल्लवॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17 He who has no feeling of egoism and whose understanding is not tainted (by attachment)-even though he kills all these men, he kills not, nor is bound (by the consequences of the action).
+</details>
 </details>
 
 परम-पुरुष-कर्तृत्वानुसन्धानेन  
@@ -74,6 +79,16 @@ He who, through the contemplation of the agency of the Supreme Being, is free fr
 
 युद्ध दल्लि कॊंदरू सह, ता स्नेह-अवरुगळन्नु आतनु कॊल्लुवदिल्लवु ; नकेवलं भीष्मादी नित्यर्थः-केवल भीष्म द्रोणादिगळन्नु मात्रवे कॊल्लदॆ लोकद ऎल्ला जनरन्नु कॊल्लबेकागि युद्धदल्लि प्राप्तवादरू, आतनिगॆ कॊंद पापवु उंटागुवदिल्लवॆंब भावव. इदे मुंदॆ हेळल्पडुत्तदॆ ततः आ कारणदिंद, युद्धाख्यनकरणायुद्धवॆंब करदिंद, ननिबध्यते ऎंदरॆ तत्सलं नानु भवतीर्थ-अदर फलवन्नु अनुभविसुवदिल्लवॆंबुदु प्रायवु. इल्लि नाहं कृतो भावः ऎंबल्लि भावशब्दक्कॆ अभिप्राय ऎंबर्थवु ; अदु मनस्सिन मूलकवागिये उंटागतक्क ज्ञानवॆंदु तिळिसुवदक्कागि मनोवृत्ति विशेषः, इदरिंद मनस्सिन मूलकवे नमगॆ ज्ञान उंटागु वुदू, मत्तु मनस्सिन मूलकवागिये प्रवृत्तिगळू सह ऎंबुदु बोधितवु. नाहंकृतः ऎंबल्लि अहंकरोमि ऎंब ज्ञानविल्लदवनु ऎंदर्थमाडल्पट्टि तल्ला, आत्मावन्नु तिळियुवदे अहंवॆंदागिरुवाग नाहंकृतभावः ऎंबु दक्कॆ मेलिन अर्थवु हेगॆ साधुवु ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who has no feelings of egoism, that is, the attitude of whose mind about agency, as a result of meditation of the agency of the Supreme Person, does not proceed from self-esteem, the meaning being that the idea, "I alone do ", does not exist for him and whose under- standing is not tainted, that is, whose understanding has arrived at the conclusion, 'As there is no agency for me in respect of this work. its fruit is not connected with me, nor does the work belong to me such a man, even though he kills in battle all these men, that is, not merely Bhisma and other such (venerated elders) (but all others also). does not kill them.871 Hence he is not bound by this work known as fighting in war The meaning is that he does not experience the conse- quences of this work
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He whose mind is free from the sense of doership, and whose understanding is not tainted does not slay, though he kills all these men, nor is he bound.
+</details>
 </details>
 
 **बुद्धिर् यस्य न लिप्यते;** अस्मिन् कर्मणि मम कर्तृत्वाभावाद् एतत् फलं न मया सम्बध्यते;  
@@ -103,6 +118,11 @@ This karma is also not mine’ arises,
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎंदरॆ, हिंदिन श्लोकदल्लि हेळिद हागॆ नाने माडुत्तेनॆ ऎंब ज्ञानविल्लदवनु ऎंदु इट्टु कॊंडरॆ आक्षेपक्कॆ समा धानवु दॊरॆयुत्तदॆ ; अथवा नाने माडिदॆनॆंब अभिमानविल्लदवनु ऎंदागलि हेळबहुदु. यावाग नाने माडिदॆनॆंब अभिमानविल्लवो आग फलवू तन्नदल्ल वॆंब भावनॆयु सिद्दव; अदन्ने मुंदॆ बुद्धिर्यस्य नलिप्यते ऎंबल्लि हेळ ल्पट्टिरुत्तदॆंदु व्याख्यानमाडिरुत्तारॆ. ऎल्ला लोकवन्नु कॊंदरू न निब धृते ऎंदु हेळल्पट्टितल्ला, इदु सरियाद उषदेशवु हेगॆ ?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He, who understanding the agency of Supreme Being is free from the notion 'I alone am the doer', whose understanding, not being tainted', and is such as to think' since I am not the agent, neither the fruit relates to me nor the work belongs to me'-such an one, even if he kills all the men not just Bhishma, does not kill them at all; the fruits of such actions do not belong to him (17).
 </details>
 </details>
 
@@ -219,6 +239,15 @@ Sri Krsna now teaches how action is induced. For this he differentiates actions 
 doc. no]
 
 इल्लवॆंदू हेळल्पट्टितु. विहित करवन्नु माडुवागलू अहंभाववु कूडदु. माडिदनंतरवू फल बेकॆंब लेपवू इरकूडदु ऎंदु इदरिंद हेळिदंतायितु. ॥ १७ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krupa) proceeds to describe the manner in which work is impelled, elaborating the differences created in work by the sattva and other gunas with a view to teach the desirability of the sativa, because all this meditation on one's self not being the agent and such other things leads only to the increase of the sativa guna,873
+
+**Notes:**  
+872. The analysis of action described hereunder is only for the purpose of elaborating the divisions of things relating thereto, according to the gunas (T C.)  
+873. Sri Sankara distinctly says that the Saakhys system of Kapils is meant here, and that it is acceptable with reference to the subject under dis- omasion. Brf Madhva glosses, in the context of describing the gusas': but according to the explanation given by Jayatirtha, this has to be understood as a reference to Kapila's Sänkhya system
 </details>
 </details>
 </details>

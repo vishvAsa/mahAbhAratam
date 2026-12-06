@@ -89,6 +89,18 @@ And for throwing them in such lowly cruel births, the karmas of those only are r
 
 वाद प्रवृत्तिगॆ कारणभूतवागि क्रूरवाद बुद्धिगळल्लि, संयोजयामि - सं बंधवुंटागुवहागॆ माडुवॆनु, इत्यर्थ8 - ऎंब अभिप्रायवु, ई श्लोकवु तानहं ऎंदु प्रारंभिसिरुवदरिंद, र्ता ऎंबुदु पूर्वनिर्देशवन्न पेक्षिसुव दरिंद, हिंदिन श्लोकदल्लि स्वामियल्लिन द्वेषबुद्धियिंद यागादिगळन्नु अशास्त्री यवागि नडॆसि नाने यागमाडिदॆनॆंब ममकारविरुव आसुर प्रकृतिगळन्नु र्ता ऎंदु निर्देशिसि अदरिंदुंटागुव अनिष्ट फलवन्नीयुववनू नानेऎंदु हेळल्पडु तदॆंदु श्री देशिकरवरु अवतारिकॆयन्नु दयपालिसिरुत्तारॆ. इल्लि र्ता ऎंबुदक्कॆ नाल्कु विशेषणगळन्नु द्विषतः, कर्रा, नराधर्मा, अशुर्भा ऎंदु कॊट्टिरुवदरिंद हिंदॆ ७-१५नॆय श्लोकवाद “नमांदुवतिनो मूढ: ” ऎंबल्लि हेळिरुव नाल्कु विधराद परमात्मनल्लि शरणागति माडद आसुर प्रकृतिगळे इल्लियू हेळल्पट्टरॆंबुदु श्रीनिगमारवर अभिप्रायवु. इल्लि इरुवहागॆ नराध माऎंब शब्दवु अल्लियू इदॆ; अल्लिरुव आसुर॰भाव माश्रिताः ऎंबदूद्वि षंतः ऎंबदू समानाभिप्रायगळुळ्ळवॆंदु भाविसबहुदु. हागॆये इल्लिन क्रूर्रा मत्तु अशुर्भ ऎंब प्रयोगगळन्नु मूर्ढा मत्तु माययापहत ज्ञा ना ऎंबदक्कू आर्थवागि अन्वयिसबहुदॆंब तात्पर्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 These haters, cruel, the worst of men and unholy I throw continually into the cycles of birth and death, into none other than demoniacal wombs
+
+Those who hate Me in this way, I throw them, the cruel of es who are the worst of men and unholy, into the cycles of birth and death, that is, old age, death etc, coming one after another and occurr ing again and again, and even there into none other than demoniacal wombs 801 That is, I throw them into those embodiments only which
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Those haters, sinful, cruel, the vilest among men, I cast again and again into demonaical wombs in this world.
+</details>
 </details>
 
 तत्राप्य् **आसुरीष्व् एव योनिषु क्षिपामि** -- मद्-आनुकूल्य-प्रत्यनीकेष्व् एव जन्मसु क्षिपामि।
@@ -122,6 +134,16 @@ and even there into demoniac wombs. I hurl them into births, antagonistic to any
 
 अल्लि सुम्मनॆ नन्नन्नु शरणहॊंदुवदिल्लवॆंदु इष्टे हेळिदरु. इल्लि अंतवरिगुंटागुव दुर्गति यन्नु उपपादिसि हेळिदरु ऎंदु भाविसबहुदु. अल्लि हेळिरुव नाल्कु मंदियू इल्लि हेळिरुव नाल्कु मंदियू ऎल्ला आसुर प्रकृतिगळागि ऒंदे राशिगॆ सेरिदवरे. पुनः पुनः अंतह आसुर प्रकृतिगळु संसारवन्नु हॊंदुवरु. संसरंति अस्मि ऎंब व्युत्पत्तियिंद संसारेषु ऎंब प्रयोगवु, जन्म जरामरणादिगळु चक्र रूपदल्लि सुत्तुत्तिरुवदरिंद संसरणद आनंत्यवन्नु तिळिसुवदक्कागि, संतान वॆंब प्रयोगवु, संसारवु सुकृतिगळिगू उंटागबहुदु, अवरुगळु परमात्मनिगॆ अनु कूलरागि साधुकारी साधुर्भवति ऎंदु हेळिरुवहागॆ सुकृतिगळ योनिगळल्लि हुट्टुवरु; हिंदॆये अंतह स कृतिय दुर्लभत्ववु कॊंडाडल्पट्टिरुत्तदॆ, “एतद्धि दुर्लभतरं लोके जन्म यदीद्र शम्” ऎंबदागि, इंतवनु अनुकूलवागि दैवीसंपत्तन्नु हॊंदिदवनागि क्रमेण सद्धतियन्नु हॊंदुवनु. इवरु हागल्लवु ऎंदु हेळुवदक्कागि मदानुकूल्य प्रत्यनीकेष्टॆव जन्मसु ऎंब प्रयोगवु. हीगॆ व्याख्यानमाडुवदरल्लि श्री यतिवर्यरु कौषीतकी (३-९) प्रमाणवन्नु मनस्सिनल्लिट्टु माडिरुत्तारॆंबुदु श्री देशिकरवर अभिप्रायवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+are opposed to being friendly towards Me. The meaning is that I alone link them to cruel minds which are the cause of their activities leading to the attainment by each of them of his particular embodiment
+
+**Notes:**  
+802 As there can be no possibility of the demoniacal persons attaining the Lord, what is here denied is their knowledge of even the elementary fact of the Lord's existence, as taught in the scriptures (T C).  
+803 This consists in utter failure to realise the true nature of the soul as it is (TC)  
+804. This hell is made up of misery and delusion (Sri Sankara) T. points out that the demoniacal nature is a hell more terrible than the hells where throngh suffering sins are expiated for this hell causes the accumulation of sins
+</details>
 </details>
 
 तत्-तज्-जन्म-प्राप्त्य्-अनुगुण-प्रवृत्ति-हेतु-भूत-बुद्धिषु क्रूरास्व् अहम् एव संयोजयामीत्य् अर्थः।
@@ -154,6 +176,11 @@ Bhagavan is making it clear that even for Yagas performed by those filled with h
 अदु यावुदॆं दरॆ.-“एष एव साधुकर कारयति तं यमेभू लोकेभ्य उषति एष एवा साधु कर कारयति तं यमधोनिनीषति” ऎंबुदु; यावनिंद साधु कर्मवन्नु, परमात्मनु प्रथम सल्प प्रवृत्तियल्लि उदासीननागि जीवनिगॆ "बन्नु कट्टु अनंतर अ॰तह साधुकर्मवन्नु माडलु सङ्कल्पिसि यत्निसि दरॆ तन्न अनुमतियन्नु कॊट्टु, माडिसुवनो, अंतवनन्नु ई लोकगळिंद मेलक्कॆ ऎत्तुवनु; हागल्लदॆ यावनु दुष्कर्मगळन्नु माडबेकॆंदु सज्जल्पिसि प्रय त्रिसुवनो, अवनिगू सर्वॆश्वरनु अनुमतियन्नु कॊट्टु अवुगळन्नु अवन कै यिंद माडिसि अवनु अधोगतियन्नु हॊंदुवहागॆ माडुवनु ऎंबुदु सिद्धा स्वार्थवु. हीगॆ अर्थमाडिदुदादरॆ याव पूर्व पक्षगळू उदिसुवदिल्लवॆंदु
 
 मेलॆये हेळल्पट्टितु. इल्लि हेळिद सिद्दानाभिप्रायवन्ने “ तज्ञन्म” ऎंदा रंभिसिद वाक्यदिंद तिळिसुत्तारॆ. तत्तज्जन्म प्राप्तिगॆ कारणवु परमात्मनल्लवु. सर्वॆश्वरनु दयपालिसिरुव प्रथम सल्प प्रवृत्तिगळ मूलक माडल्पट्ट प्रारब कर्मवीग कारणवु. आ कर्मफलानुभवक्कॆ अनुगुणवाद जन्मप्राप्तियु ऎंब भाववु. आदुदरिंद परमात्मनिगॆ वैषम्य नैर्त्यण्यादिगळू इल्लवु, निष्करुण त्ववू इल्लवु. जीवनु अविद्या गृहीत परमात्मनॆंदे हेळुववरिगादरो ऎल्लरू सर्वज्ञरेयागि, तनगिंतलू बेरॆयिल्लवॆंदु तिळिदिरुव ईश्वरनिगॆ आ जीवरुगळ सत्व प्रवृत्तियल्लि अनुमना ऎंदु हेळिदरॆ, ऒंदु संदर्भदल्लि हितकरणवू इन्नॊंदु संदर्भदल्लि हिताकरणवू, हीगॆ वैषम्यादि दोषक्कॆ कारणवागुत्तदॆ. आगलि, आत्मरु शरीर, परमात्मशरीरि, ऎंदु नीवु हेळुवदरिंद हिताकरणदो षवू निमगू तप्पिद्दल्लवु ऎंदरॆ, शरीर गतदोषवू शरीरिगॆ अंटुवदिल्लवादुद रिंद जीवगत दुःखगळु परमात्मनिगॆ संबंधिसुवदिल्लवॆंब समाधानवन्नु हेळु वॆवु. आदुदरिंद जीवनु अविद्यागृहीत परमात्मनॆंब वादक्कॆ ई श्लोकवु अनु कूलिसुवदिल्लवु. शिक्षक शिक्ष भावगळु आत्मवादक्कॆ सरिहोगुवदे इल्लवु. स्वामि नृत्यवादक्कॆ मात्र चॆन्नागि अनुकूलिसुत्तदॆ. शिक्षिसुवनू ताने, शिक्षिसल्पडु ववनू ताने, ऎंब वादवु नम्म बुद्दिगॆ ग्राह्यवल्लवु. गजवु तन्न तलॆय मेलॆ ताने मण्णु सुरिदुकॊंड न्यायवन्नु इदु अनुकरिसुवदिल्लवे ?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those who hate Me thus, I cast them - the cruel/inauspicious/vilest, into the eternal cycle of old age, births, deaths and that too in the demoniac wombs; such births which will remain inimical to My friendliness and deliberately impel them to such actions meting out 'cursed births' (19).
 </details>
 </details>
 </details>

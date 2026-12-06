@@ -38,6 +38,22 @@ The Lord said This form of Mine which you have seen, and which has the whole uni
 
 भाष्यार्थवु:-मम - नन्न, इदं - ऎंदरॆ सत्व प्रशासने - सत्व रन्नु नियमिसोणदरल्लि, अवस्थितं - इरुव, सत्याश्रयं - समस्त चिदचिगू आश्रयवाद, सत्व कारण भूतं – समस्त विश्वक्कू कारणवागिरुव रूपवन्नू इल्लि रूपवे सत्व नियमनत्व सत्याश्रयत्व सत्व कारणत्वगळन्नु हॊंदिरुत्तदॆंदु हेळबेकागि बरुवदरिंद, रूपवन्नु हॊंदिरुववनागि ऎंदर्थ माडबहुदु. यत् रूपं - याव रूपवन्नु, दृष्टवानसि - नोडिदवनादॆये, तत् - “कारणंतु धैयः” ऎंबल्लि हेळल्पट्टिरुव हागॆ आ उपास्य रूपवू, इदरिंद श्री यतिवररू प्राप्य रूपवॆंदे व्याख्यानवन्नु माडिरुत्तारॆ ; प्राप्य रूपवु सुदुर्दश्र॰ ऎ॰दरॆ, न केनापि द्रष्टुंशक्यं - ई मलोकदल्ले याव मनुष्यरिंदलू साक्षात्तागि नोडलशक्यवु. हीगॆ हेळिदुदरिंद प्राप्य रूपवू अर्जुननिंद नोडल्पट्टितॆंबुदु श्री भाष्यकारर अभिप्रायवु ; एकॆंदरॆ उपास नदिंद परमपुरुष साक्षात्कारवु ई लोकदल्ले शक्यवादुदरिंद, अस्यरूपस्य- ई पवन्नु, देवा अपि - देवतॆगळू कूड, नित्यं - सदा, दर्शन कांक्षिण- साक्षात्तागि नोडबेकॆंब कुतूहलवुळ्ळवरागिद्दारॆ, अवरिरुव स्थळदल्ले उपा
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+52 This form of Min, which you have seen, is very difficult to get a sight of Even the gods are ever cager to see this form
+
+This form of Mine which you have seen, and which has been engaged in ruling everything, which has been the support of all and which constitutes the origin of all, it is very difficult to catch sight of: that is, it cannot be seen by anyone at all Even the gods are ever eager to see this form but they have not seen it 579 He (Sri Krona) explains why this is so
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord said: My dear Arjuna, this form of Mine which you have just seen is exceedingly hard to perceive. Even the gods are ever cager to behold this form.
+
+The Lord said
+</details>
 </details>
 
 **अस्य रूपस्य देवा अपि नित्यं दर्शन-काङ्क्षिणः;** न तु दृष्टवन्तः।
@@ -71,6 +87,20 @@ Bhagavan’s form is very very difficult and Arjuna had the bhagya of perceiving
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 सन कालदल्लि साक्षात्कारवू, अनंतर अर्चिरादिमार्ग प्राप्य प्राप्तिगळादनंतर नित्यविभूतियल्लू सह तमगॆ यावागलू दर्शनवू आगुत्तले इरबेकॆंब आशॆ युळ्ळवरागिरुत्तारॆ; ऎंदु हेळिरुवदरिंद, दर्शनप्राप्ति इन्नू लभिसलिल्ल वॆंबुदु व्यक्तपडुवदरिंद तात्सरवन्नु सूचिसुत्तारॆ-नतु दृष्ट॰वतः - नोडबेकॆंब इन्नू आशॆयुळ्ळवरागिरुत्तारॆये विना इन्नू साक्षात्तागि नोड लिल्लवॆंबर्थवु ; एकॆंदरॆ सरियाद साक्षात्तागि दर्शनवु मुक्तदॆशॆयल्लि मात्रवे आदुदरिंद मुक्तदॆशॆयल्लीग परिपूर्णब्रह्मवन्नु साक्षात्तागि नोडलु साध्य वॆंब भाववु. “न चक्षुषा पश्यति कश्चनैनं” (कठ. ६. ९ ऎंब श्रुत्यर्थवु उपपादितवु. नित्यवागि यावागलू साक्षात्कारवु मुक्तदॆशॆयल्लादरू, प्रति नित्यवू उपासना वेळॆयल्लि परमपुरुष साक्षात्कार उंटॆंबुदु “अमृत इह भवति” (पु. सू.) “आत्रब्रह्म समश्नुते” (कठ, ६. १४) ऎंब श्रुतिगळिंदलू, उपासकर अनुभवदिंदलू व्यक्तवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+579 Nor will they see it, adds Sri Sankara  
+180 Learning the Vedas, reflection on their purport and steady meditation on the Lord as taught therein cannot by themselves enable one to gain the Lord, if one is without loving devotion Sacrifices, gifts and penance are helpful in taking one to the path of loving devotion and making him progress there  
+581 Eramudha is thus rendered by Sri Ramanuja Sri Sankara glosses it as rivaru paprakira as characterised by the universal form  
+582 Exolusive devotion that 18, devotion having no other object in view, 18 here declared to be the means for knowing, seeing and entering into the Lord Tpoints out that the devotion needed at each of the three stages is different At first there 18 a devotion which arises from the effects of virtuous actions in earlier births and from conversation with the devout this is helpful in bringing about knowledge as taught in the stras Direct V18ion of the Lord is brought about by devotion marked by an intense desire to see the Lord The highest devotion, arising after such a vision and full of ardour for a complete experience of the Lord, leads to entering into the Lord, the perfect experience of final release.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Even the gods fervently desire to see this form of Mine seen by you and which has the entire Universe under its control, forming the base and origin of all entites; the gods have not seen it (52).
 </details>
 </details>
 

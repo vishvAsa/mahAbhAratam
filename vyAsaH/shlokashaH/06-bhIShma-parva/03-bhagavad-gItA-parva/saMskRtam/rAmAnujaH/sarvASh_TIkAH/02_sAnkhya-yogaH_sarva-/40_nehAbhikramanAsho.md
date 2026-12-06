@@ -67,6 +67,22 @@ Here, in Karma Yoga, there is no loss of 'Abhikrama' or of effort that has been 
 
 कर्मवु, असमाप्तस्य - समाप्तियन्नु हॊंददिद्दरू, अथवा ऒंदुवेळॆ समाप्ति हॊंदिदरू मध्यॆ, विच्छिन्न स्यापि - स्वल्प काल बिट्टु होगिद्दरू कूड, ननिष्पलम् फलवन्नु कॊडदॆ होगुवदिल्लवु. ई माहात्मियु कर्म योगक्कॆ मात्रवे विना काव्य कर्मानुष्ठानगळिगिल्लवॆंब भाववु, आर स्य विच्छेदे - ई कर्मयोगवन्नु आरंभिसि मध्यदल्लि बिट्टु होदरॆ, प्रत्यवायो पि नविद्यते-याव विधवाद अनिष्ट प्राप्तियू, इरुवदिल्लवु. इतर कानुष्ठानगळ विच्छेददल्लि प्रत्यवायवू उंटॆंदु मुंदॆ हेळल्पडुत्तदॆ. हीगॆ फलविल्लदॆयू होगुवदिल्लवु मत्तु प्रत्यवायवू इल्लवॆंदु हेळि, करयोगद माहात्म, यन्नु उत्तरार्धदिंद चन्नागि विवरिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+10 Here there is no loss of the initial effort, nor is there any sin (even if there be a break or cessation in the undertaking) Even a little of this moral discipline affords protection against (the) great terror (of samsāra)
+
+Here, in karma-yoga (the discipline of works), there is no loss of the initial effort Abhakrama' means initial effort. "Loss" means loss of capacity to accomplish the results (sought) Even if it is begun and remains uncompleted, being interrupted in the middle, it does not remain without fruits There does not arise any sin even if what 18 begun (by way of karma-yoga) is interrupted (in the middle)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** In this path there is no loss of effort, not any accrual of evil. Even a little practice of this dharma called as Karma Yoga saves one from the terrible fear of birth and death.
+
+'Iha' means having commenced Karma Yoga, there is no loss of commencement or 'Abhikrama', loss connoting a loss of efficacy'.
+
+In Karma Yoga when once the work has begun, even if it gets stalled in the middle, it is not fruitless unlike work begun solely for getting fruits.
+</details>
 </details>
 
 आरब्धस्य विच्छेदे **प्रत्यवायो** ऽपि **न विद्यते।**  
@@ -109,6 +125,11 @@ Even a little of this Dharma known as Karma Yoga or Niskama Karma (unselfish act
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मूलद अस्य ऎंदरॆ करॆयो गाख्य सधरस्य करयोगवॆंदु हॆसरुळ्ळ अनुष्ठानद, स्वल्पांशोषि - अनु ष्ठिसल्पट्ट स्वल्पभागवू कूड, महतो भयात् ऎंदरॆ, संसारभयात्- संसारभयदिंद, तायतेरक्षिसुत्तदॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Discontinuity is not accompanied by evil and even a fraction of this dharma called Karma Yoga confers protection from fear of birth and death.
 </details>
 </details>
 
@@ -161,6 +182,18 @@ So the greatness of Karmayoga was told. Karmayoga and jn~Anayoga are angas (acce
 
 तॊंदरॆयू उंटागुत्तदॆ. लौकिक करगळल्लि करवन्नु पूरैसदिद्दरॆ आ करद फलविल्लवॆंबुदु स्वतस्सिद्दवु. आ लौकिककरवु तन्न यजमाननिंद नियमिसल्प ट्टिद्दुदादरॆ आ कॆलसवन्नु पूरैसदे इरुवदरिंद प्रत्यवायवुंटु. हागॆये वैदिक करगळल्ल ऎंदु ऊहिसतक्कद्दु. नित्य नैमित्तिक करगळल्लि विच्छेद उंटादरॆ, “आज्ञा ममद्रोही” ऎंदु सर्वॆश्वरने हेळिरुवदरिंद साक्षात्तागि प्रत्यवायवे विना फलविल्लवु. काव्य करगळल्लि स्वल्प अण्ण न्यूनतॆ यिद्दरू अवु निष्पलगळागुववु, यज्ञयागादिगळ न्यूनतॆयल्लि स्वर्गलोक प्राप्ति मॊदलादवुगळिल्लवॆंबुदु मात्रवे अल्लवु, ब्रह्मरक्षस्से मॊदलाद जन्म प्राप्ति रूप प्रत्यवायवू उंटु. दशरथनु पुत्रकामेष्टियन्नु फलाकांक्षॆ यिंद माडलु यत्निसिदाग, छिद्रंहि मृगयंतेश विद्वांसो ब्रह्मराक्षसा।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Even a small part of this moral discipline known as karma-yoga affords protection against great terror, the terror namely of samsara
+
+The same meaning is fully explained later thus "Neither here nor there, O Arjuna (Partha) is there destruction for him" (VI 40) But the other Vedic and secular (works which are the) means (for attaining fruits), when interrupted (in the middle), not only fail to give results, but also lead to evil effects 65
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The above opinion as given in the text 6.40 to follow (O, Partha, neither here nor hereafter there is no fall for him) will be explained later.
+</details>
 </details>
 
 अन्यानि हि लौकिकानि वैदिकानि च साधनानि विच्छिन्नानि न हि फल-प्रसवाय भवन्ति, प्रत्यवायाय च भवन्ति।  
@@ -188,6 +221,11 @@ But in works, Vedic and secular, when there is interruption in the middle, not o
 
 निहतस्य च यज्ञ स्य सद्बका विनश्यति' ब्रह्मरक्षस्सु गळु एनादरू अपराध नडॆदीतो ऎंदु हुडुकुत्तिवॆ ; यज्ञ विच्छेददिंद का शीघ्रदल्लि नाशहॊंदु वनु, आदुदरिंद “तथा विधिपूर्वं मे क्रतुरेष समान्यते । तथा मे विधानं क्रियतां”. ई यज्ञवु यथा शास्त्रवागि अनुष्ठिसल्पट्टु समाप्ति यन्नु हॊंदलि ऎंदु प्रार्थिसुत्तानॆ. हीगॆ यज्ञ विच्छत्तियिंद प्रत्यवाय उंटॆंदु शास्त्र वित्ताद दशरथनु हेळुवहागॆ महर्षियु बरॆदिरुत्तारॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+But in day- to-day Vedic rituals, if there is a break in the middle, besides being not fruitful, it will lead to sin (40).
+</details>
 </details>
 
 काम्य-कर्म-विषयाया बुद्धेर् मोक्ष-साधन-भूत-कर्म-विषयां बुद्धिं विशिनष्टि --  
@@ -202,6 +240,11 @@ Now, Sri Krsna distinguishes the Buddhi or mental disposition concerned with tho
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आदुद रिंद न्यूनातिरिक्त दोषगळिगू विच्छेदगळिगू प्रायश्चित्तगळु विधिसल्पट्टरु इवॆ. ई करयोगानुष्ठानदल्लि अभिक्रमनाश, प्रत्यवायवॆरडू इल्लवु. इतर काव्य कर्मानुष्ठानदल्लादरो ऎरडू उंटॆंब भाववु. हीगॆ करयोगद माहात्मयन्नु पदेशिसि मुंदिन श्लोकदिंदुपक्रमिसि मोक्षसाधनभूतवाद कर्मयोगवन्नु पदेशिसुत्तारॆ. ऎल्ला विधदल्लू निनगॆ उत्कारकवादुदु कर योगवु ; अदन्ने निनगॆ उपदेशिसुत्तेनॆंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krsna now) distinguishes the attitude of mind relating to work which has become the means for the accomplishment of sal- vation from the disposition of mind relating to (religious) works intended to gain desired objects
 </details>
 </details>
 </details>

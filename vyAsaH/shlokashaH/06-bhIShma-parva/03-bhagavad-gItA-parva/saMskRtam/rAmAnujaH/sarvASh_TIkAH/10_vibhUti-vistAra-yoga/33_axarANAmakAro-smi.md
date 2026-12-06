@@ -43,6 +43,18 @@ Among letters I am अकार whi which is well known from shrutis as the sour
 
 नन्नु वाक्किनमूलक स्त्रीयॆंदागलि, पुरुषनॆंदागलि, नपुंसकनॆंदागलि हेळलु साध्यविल्लवॆंदु “यतोवाच्यनिवर॰ते” ऎंब श्रुत्यर्थवन्नु उपपादिसि, अ॰तह अकारवाच्यने परब्रह्मनॆंदु ई श्रुतियु हेळुत्तदॆ. आदुदरिंद अकारक्कॆ माहात्मियु ऎंब भाववु. अकारविल्लदॆ इतर वर्णगळू वाक्कुगळू इल्लवॆंदु भाविसि, सवर्णानां प्रकृतिः ऎंदु प्रयोगिसुत्तारॆ. समस्त वर्णगळू अकारविल्लदॆ इल्लवु, अवुगळिगॆ मूलकारणवु. सामासिक ऎंदरॆ समास समू हवु; तस्य मध्यॆ-आ समूहद मध्यदल्लि, द्वंद्व समासोहम् -द्वंद्व समा सवे नानु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+33 I am the letter a among the letters of the alphabet and the dvandva compound in relation to compound words collectively I am Myself endless time I am the oreator with faces in all directions
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Of letters, I am the alphabet 'a'; among the compound words, I am the copulative compound (dual : dvandva); I am verily the endless Time; of creators I am Brahma, facing all sides.
+
+'a' "ithi brahma" says Upaanisad - I am the alphabet 'a', the base letter; Aitr.
+</details>
 </details>
 
 सामासिकः समास-समूहस् तस्य मध्ये द्वन्द्व-समासो ऽहम्; स ह्य् उभय-पदार्थ-प्रधानत्वेनोत्कृष्टः।
@@ -69,6 +81,18 @@ Samasika means collection of compound words. In it, I am the Dvandva compound; i
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इदक्कॆ प्रकृष्टतॆ हेगॆ ऎंदरॆ हेळुत्तारॆ. सह्युभयपदार्ध प्रधानन उत्कृष्टः, सहि-आ द्वंद्व समासवादरो, उभय पदार्थ प्रधानन-समासद ऎरडु पदगळ अर्थगळू मुख्यवादवुगळागिरुवदरिंद उत्कृष्टः-उत्कृष्टवादुदु, अव्यया भाव, तत्पुरुष, कर्मधारय, बहुहि समासगळल्लादरो, पूर्वपदद अर्थवो, उत्तर पदद अर्थवो, अथवा बेरॆ इन्नॊंदर अर्थवो प्रधानवागबहुदु. द्वंद्वदल्लादरो ऎरडु पदगळ अर्थक्कू प्रामुख्यतॆयु ऎंब भाववु. मुंदॆ अहमेनाक्षयः कालः ऎंब वाक्यद अक्षय शब्दार्थवन्नु विवरिसुत्तारॆ. कला-ऎंदरॆ १८ सल रॆप्पॆयाडिसुव कालवाद काष्ठा ऎंबुदु मूवत्तादरॆ ऒंदु कला ऎनिसुत्तदॆ. इंतह कलॆगळु ३० आदरॆ क्षणवॆंदु हॆसरु. हागॆ १२ क्षणगळादरॆ ऒंदु मुहूर्तवॆनिसुत्तदॆ. अष्टादश सिमेषास्तु काष्ठात्रिंशत्तु ताःकलाः । तास्तु त्रिंशत्त्वणसेतु मु हूर्तो द्वादशास्त्रियां” ऎंदु अमर निघंटु इरुत्तदॆ. इल्लि आदि पददिंद हगलु रात्रि, मास, संवत्सरादि कालभेदगळु हेळल्पट्टवु, हीगॆ कलामुहू र्तादि रूपवाद अक्षयकाल-नाशरहितवागि कालक्कू आत्मावागिरुवनु, अह मेव-नानेने, हीगॆ काल विभागगळु श्रुतिस्मृति सिद्धगळु. तै. नारा. १.८ रल्लि “ कलामुहूर्ताः काष्टाश्चाहोरात्राश्च सत्वशः । अर्ध मासा मासा ऋतव स्पंवत्सरक्कॆ कल्पतां” ऎंदु हेळल्पट्टिरुत्तदॆ. विष्णु पुराणदल्लू “काष्ठात्रिंशत्कलात्रिंशत्कला मौपूर्तिका विधिः । तावत्संख्यॆर होरात्रं मुहूर्तैमर्ानुषं स्मृतं। अहोरात्राणि ताव मासः पक्षद्वया त्मकः! ” (वि. पु) ऎंब विभागगळिरुत्तवॆ. ई लीला विभूतियु ई कालक्कॆ वशवागि जन्मस्थितिलयगळन्नु हॊंदुत्तवॆ. आदरॆ नित्यविभूतियल्लादरो “न काल स्तत्र वैप्रभु” कालक्कॆ इंतह शक्तियिल्लवॆंदु विष्णु पुराणदल्लि हेळ ल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Among letters, I am the letter a, which is the basis of all letters as established in the Vedic text, "The letter a, indeed, 18 all speech" (Ast Ar III 2 3) 519 Sāmāsika' is the entire collection of com- pound words In it, I am the duandva compound, for it is pre-eminent (among various types of compound words), on account of the meanings of both (its component) words being important
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Up (3-2-3) says letter 'a' alone is all speech.
+
+'Saamaasika' stands for group of words and among them I am dvandva (dual), being exquisite.
 </details>
 </details>
 
@@ -108,6 +132,21 @@ constituent or meaning of some other word gains importance while in द्वन
 “कलामुहूरादिमय कालं नयद्विभूतेः परिणाम हेतुः । आजन्मनाशस्य समस्त मू अनामरूपस्य सनातनस्य मूरे (वि. पु. ४. १. ८४.) ऎंब श्लोकवु अनुसंधेयवु. हागॆये “ आनादिर्भगर्वा
 
 कालोनाय्तस्य द्विजविद्यते (वि. प्र. १. २. २६) “कालो इवृत्तो ना नचादिर्न च मे मध्यम्” ऎंब प्रमाणगळु अनु संधेयगळु. ई प्रमाणगळ “अहमेनाक्षयःकालः” ऎंबल्लि हेळिरुव अर्थवन्ने उपपादिसुत्तवॆ. कालक्कॆ परिणामहेतुवागि ई लीला विभूतियल्ले हॆच्चु महिमॆयुंटु. नित्यविभूतियल्लादरो कालवु परिणामवन्नुंटु माडुव शक्तियिल्लवु. मुंदॆ नाल्कनॆय पादक्कॆ भाष्यवन्ननुग्रहिसुत्तारॆ. सत्वस्य सष्टा-अ॰डांतर्वत्रियागि समस्त व्यष्टि सृष्टि कर्तावागि, हिरण्य गर्भ नॆनिसि, चतुर्मुखोहम् . नाल्कु मुखगळिंदलू नाल्कु वेदगळन्नु, परमात्म निंद उच्चारणानूच्चारणॆय मूलक ग्रहिसिदुदन्नु बिडुव चतुर्मुखनू हीगॆ व्यष्टि सृष्टिगॆ ऎंदरॆ अंड सृष्टिगॆ अधिकारियागि माडल्पट्टु, परमात्मनिंद उपदिष्टवाद वेदगळन्नु उच्चरिसि तन्न मक्कळिगॆ उपदेशिसिदुद रिंदलू माहात्मियन्नु हॊंदिरुववनु चतुर्मुखनु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I am Myself inexhaustible time, which is made up of (temporal units like) kalā, muhurta, etc I am the fourfaced Hiranyagarbha, who is the creator of everything 533
+
+**Notes:**  
+521. An echo from V P (IV. 1. 84).  
+522. Sri Sankara renders' dhar' as the distributor of the fruits of karma. 528 A minion of Yama, charged with the task of taking away the lives of all, is referred to as Mrtya (T C.).  
+524. These are regarded as the powers of the Lord, the goddesses presiding over prosperity, fame, eloquence, memory, intelligence, endurance and forgiveness (T.0.).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the eternal time comprising kalaa, muhoortha etc. I am Time Myself; I am Chaturmukha Brahma (Hiranyagarbha), the creator of all (33).
 </details>
 </details>
 

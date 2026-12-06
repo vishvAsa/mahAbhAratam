@@ -70,6 +70,24 @@ The importance of the teachings in previous sloka is again highlighted by ridicu
 
 वरंते - आ शास्त्रार्थदल्लि दोषवॆणिस ववरागि नडॆयुत्तारो, र्ता - अवरु गळॆल्लरन्नू, सद्वेषु ज्ञानेषु विशेषेणर्मा- इदु निमढा९ ऎंबुदरभि प्रायवु, समस्त ज्ञानगळल्लू विशेष मूढरन्नागि, तत येव - आकारणदिं दले, नर्षा - नष्टरन्नागियू, अचेतसरन्नागियू, निद्दि - तिळि. नष्टरु ऎंदु हेळिरुवदु, परमात्मन अनुग्रहक्कॆ पात्ररागदॆ यावविधवाद पुरुषार्थवन्नु हॊंदलु अनर्हरु ऎंब भाववन्नु सूचिसुत्तदॆ. मूलदल्लि अभ्यसूयन्नः ऎंदिष्टु मात्रवे इद्दरू, ३१नॆय श्लोकार्थवन्नु मनस्सिनल्लिट्टु अदक्कॆ व्यति रेकवागि इल्लि हेळल्पडुवदरिंद नश्रद्धदते ऎंब प्रयोगवु, श्रद्धार हितन विषयदल्लि श्री कृष्णभगवाळरवरिगॆ तुंबा कोपदिंद नष्टनागुवनॆंदु निंदि सिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+31 Those men who always practise this teaching of Mine, (even) those who possess farth (in it) and those who do not cavil (at st)--even they are set free from the bondage of karma (lit from karma) 148
+
+Those men, who, being qualified to follow the sastras, convince themselves in regard to this teaching of Mine, "Such 18 alone the meaning of sastras", and act accordingly, those who become endowed with faith in this meaning of the sastras even though they do not follow it in practice, and those who, even though lacking faith, do not cavil (at it), saying that the meaning of the sastras cannot arise in this way which means that they do not find fault with this interpretation of the sastras which possesses very great merit-all these men are set free from all the karmas which have come from beginningless time and are the causes of bondage
+
+On account of the word, 'ap' ('even '), in 'te' pr karmabhiḥ" (even they from harmas '), these men (described above) are divided (into three classe6) 147 The meaning is that those who, even though not practising (the teaching) now, have faith in this meaning of sastras and (those who similarly) do not cavil at it, will be rid of (their) sins by their faith and freedom from ill-will (respectively) Soon, they will practise this very meaning of the sastras and be liberated
+
+He (Sri Krsna here) speaks of the evil befalling those who do not practise this teaching of the Upanisads which is approved of by the Lord, those who do not place faith (in it), and those who cavil (at it).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** But those who with envy find fault with this teaching of Mine - take them to be absolutely senseless and bereft of all knowledge, and lost.
+
+The Lord now goes on to warn as to what will befall those who will not practise upanishadhic teachings but just cavil at it. Those who disregard and do not follow My views viz. jivaathmas (selves) who have Me as support, are subservient to Me, are actuated by
+</details>
 </details>
 
 चेतः-कार्यं हि वस्तु-याथात्म्य-निश्चयस्,  
@@ -107,6 +125,22 @@ attaining what is to be desired by people. They are without a mind – does it m
 
 इदे आर्जुननु ई गीतोपदेशवन्नॆल्ला मरॆतु पुनः उपदेशिसु ऎंदु, केळिदुदक्कॆ “नून मश्रद्द धानोसि दु‌धाक्लासिपांडव” ऎंदु कोपदिंद निंदिसिरुत्तारॆ. मुंदॆ अचेतसरु ऎंबुदक्कॆ व्याख्यान बरॆयुत्तारॆ. चेतः कारं हि - मनस्सिन कार्यवादरू, वस्तुविन यथार्थ प्रीतिय निश्चयवु : तदभावात् - अदु इवरुगळिगिल्लदिरुवदरिंद, इवरु आ चेतसरु ऎंदरॆ विपरीत ज्ञानवुळ्ळवरु, सत्र निमूढांश्च - हीगॆ ऎल्ला विष यदल्लि विशेष मूढरु. मुख्यवागि मनुष्यनु मूढनल्लवु, ज्ञानियु ऎंदु हेळिसिकॊळ्ळबेकादरॆ, तन्न याथात्म स्वरूपद ज्ञानवू परमात्मन स्वरूप ा थत्म ज्ञावू बेकु ; इवुगळु यावाग इल्लवो आग अवनु पशु विगॆ समाननागि मूढनु ऎंब भाववु ; हागॆ ज्ञानविदु दादरॆ अदर कार्य वागि शास्त्रज्ञान विषयदल्लि श्रद्धाळुवागियू असूयारहितनागि अनुष्टानपर नागियू इरुत्तिद्दनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+32 But those who do not practise this teaching of Mine (and) those who carp at it-know them to be seriously deluded in relation to all kinds of know ledge, destitute of reason and lost
+
+But those who do not follow thus teaching of Mme to the effect that the substance known as the self in its entirety has Me for its support, 18 completely subservient to Me and is to be set in activity solely by Me, & e, those who do not perform all actions meditating in this manner those who do not have faith (in this teaching) 148 and those who keep on carping-know them to be highly deluded in all kinds of knowledge and in consequence wholly lost and destitute of reason
+
+For the
+
+function of reason 14 the determination of the real nature of thing- Because of its absence, they (ie, the people mentioned above) are destitute of reason, (and hence) perverted in knowledge and highly deluded in all ways
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Me only, that is, those who do not have faith in shaastras and accuse shaastras falsely, you take it they are devoid of reasoning and knowledge and are deluded, they are totally lost - one's mind's function determines the real nature of things and so their minds are deluded in all ways.
+</details>
 </details>
 
 एवं प्रकृति-संसर्गिणस् तद्-गुणोद्रेक-कृतं कर्तृत्वं,  
@@ -128,6 +162,18 @@ For one united with the Prakrti (body), the sense of agency results from the pre
 यावाग ई मूरु इल्लवो आग ज्ञानविल्लवु मूढनु, अज्ञानियु ऎंबुदु व्यक्तवॆंब भाववु. इष्टु भाववु अचेतसः ऎंब प्रयो गदिंद तोरिबरुत्तदॆ. इल्लि उपनिषत्सारभूतार्थवु यावुदॆंदु उपपागिसि हेळिरुत्तारॆ. ई अभिप्रायवु नम्म सिद्धानक्कॆ अस्तिभारवादुदरिंद, ई उप निषदर्थवन्नु प्रधान प्रतितंत्रवागि भाविसि हेळुत्तारॆ. बृहदारण्यकदल्लि (५, ७) समस्त चेतनाचेतनगळू परमात्मनिगॆ शरीरवॆंदू हागॆये छांदोग्यदल्लि (६-८, ७) ऎल्लक्कू परमात्मने आत्मा शरीरि ऎंदू “ऐतदात्म मिदं सत्वं” ऎंबल्लि हेळल्पट्टिरुत्तदॆ. ईश्वरनिगॆ शरीरित्व अथवा आत्मत्व हेगॆ ऎंदरॆ, समस्त चेतनाचेतनगळिगू भगवंतनु नियमेन धारकनु, नियवेन शेषियु, निय मेन नियन्ता ऎंब भाववु ; आदुदरिंदले भाष्यदल्लि मदाधारं मष भूतं, मदेकप्रवर ' ऎंदु प्रयोगिसिरुत्तारॆ. नावॆल्ला आतनिगॆ शरीरवु; शरीरभावक्कॆ नियमेन धार्यवागि, नियमेन शेषवागि, नियमेन नियाम्य
 
 वागिरबेकु. नावुगळु नित्यवागि शरीरवागिरुवदरिंद नावु सदा आधेयरागियू, शे षरागियू नियाम्यरागियू इरुत्तेवॆ. सुम्मनॆ धारक, शेषि, नियावादरॆ शरीरात्मभाववु कूडुवदिल्लवु. हेगॆंदरॆ ऒंदु हॊरॆयन्नु नावु हॊत्तरॆ आग अद क्कू नमगू शरीरात्म भाववु कूडुवदिल्लवु. हॊरॆयु धारवु, नावु धरिसिरु ववरु. आदरॆ अदु नियमेन धारवल्लदॆ इरुवुदरिंद शरीरात्मभावविल्लवु. ऒब्ब जवाननु नमगॆ शेषनु नियाम्यनु, नावु शेषियु, नियंता आदरू, नियमेन ई संबंधविल्लदॆ जवाननु नाळॆये नम्मन्नु बिट्टु होगबहुदादुदरिंद, जवाननु नमगॆ शरीरवल्लवु. ई शरीरात्मभाववु नम्म सिद्धानक्कॆ मुख्य तळहदियादुद रिंद सर्वश्रुति वाक्यगळू नमगॆ समंजसवे, समस्तक्कू मुख्यार्थवन्ने नावु हेळबहुदु. इतर सिद्धानिगळिगादरो कॆलवु श्रुतिवाक्यगळु सरि होगुत्तवॆ. इतरवु सरिहोगुवदिल्लवु. बाध बाधक भावगळन्नु इवुगळिगॆ हेळबेकागु इदॆ. इदु सर्वात्मना सरियल्लवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+To one having contact
+
+Thus it has been taugat to this effet with the prakrt agency accrues from the preponderance of (one or oth 1) of its qunas And thus (agency) is dependent on the Supreme Person Thinking thus, kama-yoqa alone should be practised both by the person who is fit for harma-yoga and by him who is fit for jana-yoga (This has to be done) because karma-yoga is easy to practise, free from the liability to interuption, and not dependent on anything else on account of its including the knowledge of the self within itself and because the other (ie, jana-yoga) is difficult to do, beset with possibilities of mistakes and is dependent on action for the sake of sustamng the body and such other (necessary) purposes. And for a person who is distinguished, thus (karma-yoga) especially 19 what ought to be practised
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Understanding that one combined with Prakriti, the dominant Gunas of Prakriti lead to sense of agency which 'really rests with the Supreme Person', Karma Yoga alone should be followed by both. For those who are fit to practise Karma Yoga and those who are competent for Jnaana Yoga, Karma Yoga's superiority comprises: easy to perform, no liability from lapse, autonomous, has the knowledge of self falling within its ambit; compared to it Jnaana Yoga - is difficult to practise, not free from liability of lapse, dependent on actions (Karma Yoga) to get sustenance for the body. Therefore a virtuous person should especially practise Karma Yoga (32).
 </details>
 </details>
 
@@ -158,6 +204,14 @@ Next, till the end of this chapter, it is explained how Jnana Yoga, being diffic
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अदैत मॊदलाद सिद्दानिगळिगॆ इवुगळु साध्यवल्लवु. हीगॆ परम पुरुषनिगॆ नावु शरीरवागि, दासभूतरागि, आतनिगॆ परतंत्ररागिरुवद रिंद ३०नॆय श्लोकदल्लि हेळिरुव हागॆ सर्वॆश्वरनल्लि अध्यात्म मनस्सुळ्ळवरागि करत्व फलाभिसंधियिल्लदॆ परम पुरुषनाद आतनु आराधिसल्पडुवनॆंब भावनॆ यिंद सूचित कर्मगळन्नॆसगि, अवुगळन्नॆल्ला आतनल्लि समर्पिसुवॆवॆंबर्थवु, नमगॆ सर्वसमंजसवादुदागुत्तदॆंब भाववु ॥३२॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Hereafter, in the remuning portion of this chapter, the hability jñāna-yoga to mistakes, on account of its difficulty of performance, is taught
+
+**Notes:**  
+148 This verse is taken to describe those who are the opposites of the persons described in verse 31 Hence those lacking faith are also mentioned in the commentary.
 </details>
 </details>
 </details>

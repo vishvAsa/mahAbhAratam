@@ -76,6 +76,16 @@ And others indicate this meaning.
 
 ळन्नु परांबरिसबहुदु. जीवाष्ठाह्य जीवानां ततःप्राणकृतशुभे । ततस्स चित्ता प्रवरास्ततश्चयवृत्तयः । तत्रापिस्सरवेदिभ्यः प्रवरारस वेदिनः । तेभो गंधविदष्णा स्ततश्यब्द विदॆ वराः । रूपभेदविद स्तत्र ततभयवेदिनः 1 तेषां बहुपदाष्णा कृतुष्पादास्ततोद्वि पात् । ततोवराश्च चत्वारस्तेषां ब्राह्मण उत्तम: । ब्राह्मणेष्टपि वेदज्योह्य‌ ज्योऽधिकस्ततः । अर्थज्ञात्संशयचेत्ता ततः श्रेर्या स्वककृत् । मुक्त सङ्ग स्ततो भूयान् अदॊग्ला धर्ममात्मनः । तस्मान्मय्य ताशेषक्रियाराता निरंतरः । मय्यितात्मनः पु॰सो मयि संन्यस्त करणः ।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+9 But these actions (of Mine), O Arjuna (Dhananjaya), do not bind Me, who am unattached to those actions, being seated still like one who is indifferent
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Dhananjaya, all this work does not bind Me, for unattached as I am to such actions and standing apart as it were.
+</details>
 </details>
 
 यतः क्षेत्रज्ञानां पूर्व-कृतान्य् एव कर्माणि देवादि-विषम-भाव-हेतवः;
@@ -124,6 +134,11 @@ because the previous actions (Karmas) of individual selves are the causes for th
 
 गळ अपेक्षॆयु ई सृष्टिगॆ इरुवदरिंद ऎंदरॆ आ कर्मगळिगनुसारवागिये सृष्टि क्रमवु नडॆयुवदरिंद ; तताहि दर यति हागॆये प्रमाणगळुंटु. “साधु कारी साधुर्भवति, पापकारी पापो भवति” “ पुण्यः पुण्यन करणा भवति, पापः पापेन करणा” (बृ. ६. ४. ५) “निमित्त मात्रं मुक्तवं नान्य॰चिदपेक्षते । नीरते तपतां श्रेष्ठ स्वशक्ावस्तु वस्तु तां” (वि. पु. १. ४. ५२) सत्येश्वरनु सुम्मनॆ व्याजरूप मात्रवे विना बेरॆयल्लवु, वस्तु वस्तु तां - देव मनुष्यादि रूपदल्लि तोरुव वस्तुवॆल्ला आयाया रूपगळन्नु हॊंदुव अवस्थॆयन्नु, स्वशानीयते - पूर्वार्जित कर्म शक्तियिंदले हॊंदुत्तदॆ, आदुदरिंद परमात्मनु प्रधान कर्ता ऎंदु हेळु वदु ई संदर्भदल्लि स्वल्प मट्टिगॆ औपचारिकवॆंब भाववु. हागॆये अविद्या करसंज्ञानातृतीया शक्तिरिष्यते । यया क्षेत्रज्ञशक्ति स्टानेष्टि ता नृपसत्वगा । संसार तापा नखिलान वात्य तिसंततान् । तया तिरो हितत्वाच्च शक्तिः क्षेत्रज्ञ संज्ञता ।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But actions like that of unequal creation do not bind Me. Ir Me they do not lead to pitilessness and similar qualities, because the impress of the previous acts of the knowers of the bodies (e, the souls) are the exclusive causes for their existence in unequal states like those of gods and other beings. I am, however, unattached to the inequality therein I am seated still, like one indifferent thereto.
+</details>
 </details>
 
 अहं तु तत्र वैषम्ये **असक्तः** तत्र **उदासीनवद् आसीनः।**
@@ -168,6 +183,13 @@ Sloka
 
 सत्वभूतेषु भूपाल तार तम्मेन वरते (ए. पु. ६. ७. ६२, ६३) ऎंबुदू अनुसंधेयवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Referring to the possible allegation of partiality, and cruelty during the creation, the Lord hastens to add that the action of unequal creation as amounting to cruelty etc cannot be attributed to Me, nor does it bind Me since the Karmas (previous actions) of individual selves are the causes for inequality.
+
+I am untouched by it.
+</details>
 </details>
 
 यथाह सूत्रकारः --
@@ -202,6 +224,24 @@ Accordingly, the author of the Vedanta-sutras says: 'Not ineality and cruelty, o
 जगत्तिन सत्व प्राणिगळू करदिंदुंटाद देहक्कॆ वशवागिरुववरे. इवरुगळिगॆ शुभाश्रयरूप दिव्य मज्जळ विग्रहविल्लवॆंदु मुंदॆ हेळल्पडुत्तदॆ. नित्यत्ववेनो क्षेत्रज्ञरिगॆ ऒप्पिकॊळ्ळुत्तेवॆ, आदरॆ सृष्टियल्ले अवरुंटागुत्तारॆ ऎंदु हेळुवॆवु ऎंब वादवन्नु तंदरॆ, असत्याति हेळलु साध्यविल्लदुदरिंद मुक्तरिगॆ पुनरा वृत्तियुंटागि सृष्टियु ऎंदु ऒप्पिकॊळ्ळबेकागुत्तदॆयादुदरिंद बद्ध जीवरे अनादियागिद्दरु, अवरिगॆ पूरार्जित करप्रवाहवू अनादियागित्तु, ऎंदु ऒप्प तक्कद्दागिरुत्तदॆ. इदरिंद प्रळयदॆशॆयल्ल, पुनः सृष्टि कालदल्लू सह कर प्रवाहवु अनादियागिट्टुकॊंडु विषमसृष्टिगॆ हेतुवागुत्तदॆंदु ऒप्पलेबेकु.
 
 पूरार्जित करप्रवाहवु अनादियागि इत्तु ऎंबुदर अभिप्रायवन्नु यागि तिळियतक्कद्दागिरुत्तदॆ. करमाडिदरॆ, करवु गतिसिहोगुत्तदॆ. अदेनू ऒंदु हॊरॆयल्लवु. अदर फलवन्नु मात्र अनुभविसतक्कद्दागिरुत्तदॆ. आ फलवु यद्रूपवॆंदरॆ पुण्यवागिद्दरॆ भगवदनुग्रहरूपवु, पापवागिद्दरॆ निग्रहरूपवु ऎंदु तिळियतक्कद्दु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Accordingly, the author of the (Vedanta-) Sutras says "There 18 no partiality or mercilessness (in Him), because it (ie., creation) is dependent (on karma) The scripture says accordingly "(V 8 II 1.34), and "If it be said that there is no karma (or results of works before
+
+creation), because (of the declaration in the scriptures) of the non- distinction (between the individual selves and the Brahman prior to creation), it is replied that it is not right to say so, because they (se both the selves and karma) are beginningless
+
+'(Ibid II 1 35) 424
+
+**Notes:**  
+424 The Lord is not the instigator of the actions whose results lead to inequality in creation, nor a beneficiary therefrom The karmas persist even during pralaya and lead to the inequalities in the next creation See also Note 186  
+425 Of Sri Sankara who renders adhyaksena as by the Immutable Self whose essential nature is mere seeing "
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+As Veda Vyaasa says 'Not inequality and cruelty, on account of creation being dependent, for so scripture declares (Creation, beginning-less and cyclic, the aspect of differentiation in Karma, jiva and Isvara even before creation has to be accepted) (9).
 </details>
 </details>
 </details>

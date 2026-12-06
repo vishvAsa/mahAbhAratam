@@ -33,6 +33,18 @@ title = "26 न बुद्धिभेदम्"
 
 तारो, तथा - हागॆये, आत्मनि वृत निया - आत्मस्वरूप विषयदल्लि संपूर्ण ज्ञानविरुवदरिंद, करसक्तः - कर्मानुष्ठानदल्लि संबंधवन्नु तोर्पडिसिकॊळ्ळदॆ, ज्ञानयोगाधिकारयोगोपि - ज्ञान योगाधिकारक्कॆ समर्थनागिद्दरू कूड, व्यपदेशशिष्टः - प्रसिद्धनागि हेळल्पट्ट शिष्टनु, इदु मूलद विर्द्वा ऎंबुदरर्थवु, लोकरक्षार्थं - लोकवन्नु संरक्षिसुवद क्कागि, लोकोपकारक्कागि ऎंब भाववु, स्वाचारेण - तन्न स्वंत कर्मनिष्ठॆ यिंद, शिलोकानां - दॊड्डवर शास्तानुगुणवाद आचारवन्नु अनुवरिसि नडॆयुव साधारण जनरिगॆ, धर्म निश्चयवन्नु, (लोक रक्षार्थं ऎंदारं भिसि धर्मनिश्चयं ऎंबुदरवरॆगू लोक सण्ण )हं ऎंबुदर विवरणवु.) चिकीर्ष - माडलिच्चिसिदवनागि, करयोगमेव कुरात् - कर्मयोगवन्ने माडतक्कद्दु. इल्लि करणि सक्ताः ऎंदरॆ ऐहिक सांसारिक कर्मगळल्लि संगवुळ्ळ वरागि ऎंदु कॆलवरु अर्थमाडिद्दारॆ; आग ज्ञानिय संसारियहागॆ अंतह कर्ममाडतक्कद्दु ऎंबुपदेशवु उचितोपदेशवागुवदिल्लवु ; आग वैराग्यवु ज्ञानिगॆ बेडवॆंदु हेळिदंतागुवदु. इल्लि यथा अकृत विदः कुंति तथा कृत विदपि कुरात् ऎंदरॆ दृष्टांतभावदिंद हेळिदुदल्लवु; याव प्रकार दिंद, अविद्वांसनु शास्त्रवन्ननुसरिसि कल्मानुष्ठानमाडुत्तानो आप्रकार वागिये विद्वांसनू माडतक्कद्दु ऎंबदागि उपदेशवु. तिळिद ज्ञानिगॆ ऒंदु विधवाद मोक्षेपायानुष्ठानवु ; तिळियद साधारण मनुष्यनिगॆ इन्नॊ॰दु विधवाद मोकोपायानुष्ठानवॆंदु शास्त्रदल्लि प्रत्येकिसि हेळलिल्लवु. आदुदरिंदले अकृतोविद, कृतविदः ऎंब प्रयोगगळु उपासनक्कॆ शक्तरागिरुववरु अविद्वांसरे आगलि विद्वांसरे आगलि इब्बरिगू शास्त्र पजयू ऒंदे, अनुष्ठानवू ऒंदे ; आदरॆ विद्वांसनिंद आगुव इन्नॊंदु हॆच्चाद प्रयोजन उंटु. आ प्रयोजनवु लोक सङ्गहवॆंदु मुंदॆ तिळि सुत्तारॆ. आदरॆ ई साधारणनागि तुंबा प्राज्ञनल्लदवन कनिष्टॆगू ई प्राज्ञन करयोग निष्ठॆगू एनु व्यत्यासवॆंदरॆ-अविद्वांसः सक्ताः कत्व-इन्नू ज्ञानवु परिपक्ववागदिरुवदरिंद, सक्ता - कर्मगळल्लि संबंधवन्नु हॊंदिद वरु ; विद्वांसनादवनु हेगॆ माडुवनु ऎंदरॆ असक्त - कर्मगळल्लि संबंध विल्लदवनागुवनॆंदु हेळल्पट्टितु. अविद्वांसः ऎंबल्लि बहुवचन प्रयोगदिंद अंतवर बाहुळ्यवन्नू विर्द्वा ऎंबल्लि एकवचन प्रयोगदिंद अंतवर विरळतॆ यन्नू सूचिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+25 In the manner in whuh unlearned men do work with attachment to work, O Bharata (Arjuna), in the same manner should be learned man who is desirous of promoting the welfare of the world, do work without attachment
+
+36 He (ie, the learned man) should not cause distraction of mind to the ignorant who are attached to work, but, performing (work) with devotion, should inspire love (in them) for all kinds of work
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** A wise man should not disrupt (unsettle) the minds of the ignorant who are attached to work; rather himself performing work with devotion, he should cause others to do so.
+</details>
 </details>
 
 
@@ -57,6 +69,22 @@ Do not bewilder the minds of ignorant aspirants by saying that there is, besides
 आदुदरिंद आत्मस्वरूपवन्नु तिळिद श्रेष्ठनॆनिसुवन कूड स्ववर्णोचित कर्मगळिंद सेरिद कर्मयोगवन्नु ऎरडु कारणगळिंद माडतक्कद्दॆंबुदु एर्पट्टितु -ऒंदनॆयदु, विधिविहितवाद कर्मगळन्नु बिट्टरॆ
 
 तनगॆ प्रत्यवाय उंटागुवदरिंदलू फलकरत्व ममता त्यागवूर्वकवागि माड दिद्दरॆ मोक्षप्राप्ति इल्लदुदरिंदलू माडतक्कद्दु. ऎरडनॆयदु इतररिगागियू सह माडतक्कद्दु ; तन्ननुवरिसि नडॆयुववरिगॆ धर्मनिश्चयवन्नुंटुमाडुवद कागियू माडतक्कद्दु. साधारण कर्मयोगिगॆ ऒंदु विधवाद इतिकर व्यतॆ यिद्दरॆ ज्ञानयोगिगॆ हीगॆ ऎरडु तॆरनागि इतिकर व्यतॆयुंटॆंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The unlearned are those who do not know the entire truth about the self (They) have attachment to work that is, they are un- avoidably connected with work On account of their not completely knowing the self, they are not qualified for pñana-yoga which is of the form of its practice (ae, putting into practice complete knowledge about the self) They are (however) qualified for karma-yoga 138 In the manner in which they practise karma-yoga for the sake of seeing the self, in the same way one who is renowned as wise, who is unattached
+
+to work on account of fully knowing the self, and who for the protection of the people wishes by his own behaviour to determine the virtuous code of conduct for the wise-(such a person) should practise only kar- mayoga, even though qualified for jñana-yoga.
+
+Do not cause distraction of mind to ignorant aspirants after mokea to the effect (se, by making them believe) that there is a means for securing the vision of the self other than karma-yoga. They are unable to practise jñāna-yoga because of (their) incomplete know- ledge about the self They are attached to action And they are qualified for karma-yoga on account of their being settled only in work by the subtle impressions of beginningless karma
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Do not confuse the mind of the ignorant by saying that there is an alternative path besides Karma Yoga for getting vision of the self.
+
+They are fit for activity / Karma Yoga because of vaasanas (subtle impressious) of their beginningless Karma.
 </details>
 </details>
 
@@ -93,6 +121,16 @@ What then follows from this; It is this: Even though one is alified for Jnana Yo
 
 ऎंदरॆ आत्मनि कृतवित्तया ज्ञानयोग शक्रोपि - इदु मूलद विर्द्वा ऎंबुदरर्थवु, आत्मस्वरूपदल्लि पूर्णज्ञानविरुवदरिंद ज्ञानयोगक्कॆ शक्त नागिद्दरू कूड, पूक्त रीत्या - मेलॆ हेळिद प्रकार, मुंदॆ युक्त ऎंब पदद तात्पर्यवन्नु हेळुत्तारॆ-करयोग एव - कर्मयोगवे, ज्ञानयोग निरपेक्षः - ज्ञानयोगदपेक्षॆयिल्लदेनॆ, आत्मावलोकनक्कॆ साधन वॆंदु, बुद्धायुक्तः - बुद्धियिंद कूडिदवनागि, कवाचर्र - कर्मयोग निरतनागि, सर्वकर्मसु - समस्त विधिविहित कर्मगळल्लि, अकृत् निदां - आत्म विषयक ज्ञान तुंबा इल्लदवरिगॆ, प्रीतिं - विश्वासवन्नु, जनयेत् - उंटु माडतक्कद्दु. “जु प्रीतिसेवनयो” ऎंब धाश्वर्थानुसारवागि, इदु जोषयेत् ऎंबुदरर्थवु ; ज्ञानयोग निरपेक्षवागिये कर्मयोगवे आत्मावलोकनक्कॆ साधनवॆंब बुद्धियिंद कूडिदवनागि विधिविहित कर्मगळन्नु विध्यनुसारवागि अनुष्ठिसुवदरिंद इतर अल्पज्ञरू अदन्नु नोडि, अंतह कर्म गळन्नु तत्पकारवागिये अनुष्ठिसलु प्रीतियन्नु हॊंदुवहागॆ माडतक्क द्दॆंब भाववु. इदरिंद ज्ञानयोगार्हनिगू कूड कर्मयोगवावश्यकवॆंदू, आदुदरिंद ऎल्लरू करयोगवन्ने अवलंबिसतक्कद्दॆंदू स्थापितवायितु. कर योगवु मोक्षार्थिगॆ उपायानुष्ठानदल्लि प्रथम पर्ववादुदरिंद त्यजिसलु साध्यविल्लवॆंब भाववु. ई ऎरडु श्लोकगळिगू कॆलवरु बेरॆविधवागि अर्थमाडि रुत्तारॆ, हेगॆंदरॆ विद्वांसनु ज्ञानयुक्तनादुदरिंद आतनु तन्न प्रयोजन क्कागि कर्ममाडुव आवश्यकविल्लवु ; इतररिगॆ मेलुपणयागि कर्मयोगवन्नु अनुष्ठिसतक्कद्दॆंदु अर्थमाडिरुत्तारॆ. हागादरॆ इतररिल्लदॆ वानप्रस्थनागि विजन प्रदेशदल्लिरुववरिगॆ नियत कर्मगळु बेकागिल्लवॆंदु हेळिदंतागुवदिल्लवे ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+What then (follows from all this)? Even though one is qualified for jääna-yoga by reason of full knowledge about the self, one should do work, holding the view that, as stated previously, karma-yoga alone, independently of jñana-yoga, 18 the means for seeing the self, and should stimulate love for all kinds of work among these who do not know the entire truth about the self 187
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Even though one is qualified for Jnaana Yoga, it follows from this, that he should do work perceiving that Karma Yoga by itself i. e. without Jnaana
+</details>
 </details>
 
 कर्मैव **आचरन्**  
@@ -125,6 +163,19 @@ Sri Krsna declares (in the verses 27 to 30) the way in which the self is to be c
 देशवन्नु माडिरुत्तारॆ. हागॆये, निगमनदल्लू “स्व
 
 कर्मण्यभिरत संसिद्धिं लभते नरः”(१८. ४५) “स्वकर्मणा तमभ्रर्च्य सिद्धिं विंदति मानवः (१८, ४६) ऎंदु हीगॆल्ला हेळिरुवाग बुद्दि भेदवन्नुंटुमाडुव इंतह अर्थ वन्नु हेळबहुदे ? श्री व्यासमहर्षिय वाक्यवु तुंबा गूढवादुदु. मेलु मेलॆ तोरुव अर्थगळन्नु हेळिबिट्टरॆ पूर्पापर विरोधगळुंटागुत्तवॆ. आदुद रिंद तुंबा योचिसि व्याख्यान माडतक्कद्दागिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krona) teaches (in verse 27-30) the manner in which the self 18 to be thought of as not being an agent, as a required element of karma-yoga, after pointing out the distinction between the wise and the unwise among those practising karma-yoga:
+
+**Notes:**  
+137 Loka-sangraha'is uniting the world into a single group bent on following one's conduct, such uniting being intended for the welfare of the world The subtle impressions of beginningless karma' may be explained as the particular impressions left by virtuous and sinful actions leading on to the performance of further virtuous and sinful actions in later births. Or they are the impres sions left from experiences in earlier bodies and capable of causing the recollection that stars later bodies to action 'Buddhi-bheda' 18 radically changing the attitude of mind (T. C) Verse 29]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Yoga, is an independent means for the vision of the self', thereby generating love among the people, 'who do not know the complete truth' for all types of activity (26).
 </details>
 </details>
 </details>

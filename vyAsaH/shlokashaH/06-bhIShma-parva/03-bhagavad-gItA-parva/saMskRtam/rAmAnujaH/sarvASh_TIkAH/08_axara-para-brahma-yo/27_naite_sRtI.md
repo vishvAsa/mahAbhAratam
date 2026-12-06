@@ -39,6 +39,11 @@ Though the contemplation on the path (मार्गचिन्तन) is for 
 
 भाष्यार्थवु:- मार्ग चिंतनवू कूड उपासनद हागॆ परम पुरुष प्रापु पायरूपवादुदो ? ऎंदरॆ, मार्गज्ञानवु इद्दरॆ देहावसानानं तर परम पदवन्नु कुरितुहोगुववनिगॆ मोहवू, व्याकुलवू, इरुवदिल्लवु; अष्टु मात्रवे विना उपायवल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+27 On knowing these two paths, O Arjuna (Partha), no yogin becomes deluded by doubt Therefore, O Arjuna, all times, be engaged in (yoga or) meditation (on the path)
+</details>
 </details>
 
 एतौ मार्गौ **जानन् योगी** प्रयाण-काले **कश्चन न मुह्यति**,  
@@ -74,6 +79,18 @@ Sloka
 
 मुंदक्कॆ तनगॆ गतियावुदो ऎंब चिंतॆ इरुवदिल्लवु. आदुदरिंद उपासनदॊंदिगॆ गतिचि॰तनवू आवश्यकवॆंदु ई श्लो कवु हेळुत्तदॆ. एत् मार्गौ - ई ऎरडु अर्चरादि धूमादि मार्गगळल्लिरुव व्यत्यासगळन्नु, जानन् - चन्नागि परिशीलिसि तारतम्यवन्नरित, योगी - ज्ञानियाद भक्तियोगनिष्ठनाद, कश्चन - यावनॊब्बनू, नमुह्यति - मोह बुद्दियन्नु हॊंदुवदिल्लवु ऎंदरॆ उत्कृष्टवाद अर्चिरादि मार्गवन्नु त्यजिसि हेयवाद धूमादि मार्गवन्नवलंभिसुवदिल्लवु ऎंब तात्सरवु. इन्नु याव मार्गदल्लि होगुवदन्नवलंभिसुवनु ऎंदरॆ हेळुत्तारॆ. अपितु . मत्तॆ याव मार्गदिंद ऎंदरॆ, सैनैव देवयानेन पथा - ज्ञानियाद तनगॆ हेळल्पट्टि रुव अर्चिरादि मार्गदिंदले, याति - होगुत्तानॆ, तस्मात् - आ कारणदिं दले, अहरहः - इदु सत्येषु कालेषु - ऎंबुदर व्याख्यानवु, प्रतिदिन दल्ल, अर्चिरादि गति चिन्न ना योगयुक्तभव - इदु योगयुक्त भव ऎंदु मूलदल्लिरुवदर विवरणवु, अर्चिरादि गति चिंतनवॆंब योगदिंद कूडिदवनागु; इल्लि योगशब्दक्कॆ ध्यानमात्रवे अर्थवु, प्रकरणानुगुणवागि अदु गतिचिंतनरूपवादुदरिंद गतिचिंतनाख्य योगयुक्त ऎंब यतिवर भाष्यवु, तात्पर्यवेनॆंदरॆ उपासनवन्नु माडुवदल्लदॆ प्रति दिनवू अर्चि रादिगति चि॰तनवू अवश्यकवादुदरिंद अदन्नू माडु ऎंबुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+On knowing these paths, no yogin (or man of wisdom) whatever becomes deluded by doubt at the time of departure from life But on the other hand, he goes by his own path, the path of the gods Therefore, become engaged every day in the yoga called thinking over the path described by epithets beginning with light 410
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Knowing these two paths, son of Kunthi, no Yogin is deluded. O Arjuna, therefore be steadfast in Yoga always.
+
+The Yogin who knows both the paths, archiraadhi (light) and dhumaadhi (smoke) is not deluded.
+</details>
 </details>
 
 **तस्माद्** अहर्-अहो ऽर्चिर्-आदि-गति-चिन्तनाख्य-**योग-युक्तो** भव।
@@ -91,6 +108,13 @@ Therefore, be integrated every day with Yoga called meditation on the path descr
 योग-शब्दो ऽत्र ध्यान-मात्र-विषयः;  
 तच् च ध्यानं प्रस्तुत-गति-चिन्तन-रूपम् एव भवितुम् अर्हतीत्य् अभिप्रायेणाऽऽह -- **तस्माद्** इति।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He goes by the former path.
+
+Therefore associate yourself for daily meditation, that is Yoga, on the path relating to light (27).
+</details>
 </details>
 
 अथाध्याय-द्वयोदित-शास्त्रार्थ-वेदन-फलम् आह --
@@ -107,6 +131,11 @@ Next Sri Krsna speaks of the fruit of knowing the import of the Sastras, as taug
 इंतह गतिचिंत नक्क सहायवागुवहागॆ श्री देशिकवररू, श्री वात्सवरदरू, श्री वरदमि श्ररू श्लोकगळन्नु श्रुत्यर्थगळन्नॆल्ला ऒट्टु कूडिसि दयपालिसिरुत्तारॆ. यावुदा दरू ऒंदन्नु ज्ञापकदल्लिट्टु प्रति दिनवू अनुसंधान माडतक्कद्दागिरुत्तदॆ.
 
 भक्तियोगनिष्ठनिगेनो आवश्यकवॆंदु इल्लि हेळल्पट्टितु. प्रासण्णकवागि भरन्यास निष्कनिगू आहरह आर्चिरादिगति चिंतनवु आवश्यकवे ? ऎंदरॆ अवश्यकवॆंदु श्री निगमांत देशिकरवरु श्रीमद्रहस्यतयसारद गति चित्रनाधिकारदल्लि व्यक्तपडि सिरुत्तारॆ. ॥ २७ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Then He (Sri Krsna) speaks about the result of knowing the purpose of the sustras, as taught in the two chapters(e, this and the preceding chapters)
 </details>
 </details>
 </details>

@@ -36,6 +36,16 @@ For the eternal, indestructible aatman, which cannot be grasped by the senses, t
 
 प्रदेश भेदे - प्रदेश भेदविरुवदरिंद, देहादे शिव-देहादिगळिगॆ आकारभेदविरुवहागॆ, प्रमातुः प्रमातावाद आत्माविगॆ, आकार भेदवु, नोपलभ्यते - तोरिबरुवदिल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 These bodies of the possessor of the body (ie, the soul), who is eternal, indestructible and incapable of being the object of knowledge, are said to have an end Therefore, fight, O Arjuna (Bharata)!
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** These material bodies of the jiva (the embodied self) have an end while the jiva itself is eternal indestructible and indefinable ; therefore fight descendant of Bharatha.
+</details>
 </details>
 
 "दिह उपचये" इत्य् उपचय-रूपा **इमे देहा अन्तवन्तः** विनाश-स्वभावाः;  
@@ -72,6 +82,11 @@ The root 'dih' means 'to grow.' Hence these bodies (Dehas) are characterised by 
 भाष्यार्थवु :- दिह उपचये – दिह ऎंब धातुवु वृद्धि हॊंदुव अर्थ वुळ्ळद्दु, आदुदरिंद उपचयरूपा इमे देहाः - भूतसंघातरूपवागि ऒट्टिगॆ सेरि वृद्धि हॊंदुवदरिंद देहगळॆनिसुव ई कण्णिगॆ काणिसुव शरीरगळु, अन्नवन्न8 - ऎंदरॆ विनाश हॊंदुव स्वभाववुळ्ळवुगळु. घटादयः - मडिकॆ मॊदलादवुगळु, उपचयात्मकाहि - वृद्धियन्नु हॊंदुववुगळागि, अन्नवन्नो दृष्टाः - नाशहॊंदुववुगळागि कंडिरुवॆवु. यावुदक्कॆ वृद्धियुंटो अदक्कॆ लोकदल्लि नाशवन्नु कंडिरुवॆवु ऎंब भाववु. वृद्धियन्नु हेळिदुदु, उत्पत्ति यागि अनंतर वृद्धियागुवदरिंद उत्प उळ्ळद्दु, नाशवुळ्ळद्दु ऎंदू हेळिदं तायितु. इमेदेहाः अवनगळागलु हेतुवेनु ऎंदरॆ उपचय स्वभावाः ऎंदु हेळिदरु.
 
 देहादिगळल्लादरो भूतसंघात भेददिंद, च, रक्त, मांसादि रूपभेददिंद आया प्रदेशगळल्लि आ आकार भेदवु तोरिबरुत्तदॆ. ई आत्मनादरो हागल्लदॆ अहं ऎंबदागि धरभूत ज्ञानद आवश्यकतॆयिल्लदॆ एकरूपवागि ज्ञानरूपनागि तोरुत्तानॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Diha upachaye' meaning that the dehas' (bodies) grow and their nature is said to be 'anthavanthaha', meaning perishable.
 </details>
 </details>
 
@@ -123,6 +138,18 @@ Here by the word इमे in इमे देहाः – all things seen in f
 
 दादरॆ यावुदादरू ऒंदु समयदल्लि आत्मनु हागॆ तोरबहदागित्तु; अदू अल्लदॆ अंतह अवयवक्कू चैतन्य उंटॆंदु अंगीकरिसबेकागुत्तदॆ. हिंदॆ ऎरडु श्लोकगळल्लि हेळिदुदन्नु संग्रहिसुवरागि आत्मन नित्यत्ववू देहद विनाशित्ववू नाल्कु नाल्कु हेतुगळिंद साधिसल्पट्टवॆंदु तिळिसुत्तारॆ :- आत्मनु नित्यनु, एकॆंदरॆ (१) एकरूपन – ऒंदे विधवागि विज्ञानस्वरूपना गिरुवदरिंद, (२) अनुपचयात्मकात निरवयवागिरुवदरिंदलू, (३) प्रमातृत्वात् - विषयगळन्नु तिळियुवनादुदरि॰दलू, (४) व्यापकात् - ऎल्ला भोग्यवस्तुवन्नू व्यापिसिरुवदरिंदलू,
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+'Deh' means to grow' Hence these dehus (bodies)47 are things which are marked by growth They have an end thet 15. they have the attribute of perishability For pots and such other things which have the characteristic of growth are seen to have an end The bodies of the embodied soul are made of the combinations of elements of matter for the purpose of experiencing the effects of karma, as stated in scriptural texts like "Auspiciousness (in embodi- ment) (is to be attamed) through the auspicious (actions)" (Brh UP IV 45), and (these bodies) are perishable at the termination of karma
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The bodies comprising conglomerated elements (of pancha bhoothas) undergo the effects of Karma.
+
+Brihadaaranyaka Upanishad says 'with good deeds one becomes an auspicious embodiment'.. bodies perish as the Karmas end, ........ self is imperishable since it is not 'measurable' (aprameya).
+</details>
 </details>
 
 आत्मा त्व् अविनाशी कुतो ऽप्रमेयत्वात्।  
@@ -159,6 +186,16 @@ Further the self is imperishable. Why; Because it is not measurable. Neither can
 - भोगवु, इदन्ने इल्लि हेळिरुत्तारॆ. (२) ई देहवन्नु कळॆदुकॊळ्ळुव प्रयत्न माडुवदक्कू ऎंदरॆ उपायानुष्ठान मूलक मोक्षप्राप्तिगू सह उपयोग वादुदु. इदन्नु मुंदॆ हेळुत्तारॆ, हिंदॆ सूक्ष्मवागि अमृतत्वाय कल्पते ऎंदु हेळिरुत्तारॆ.
 
 देहवादरो विनाश हॊंदुवंथाद्दु, एकॆंदरॆ, (१) उपचयात्मकात्- भूतसंघातवन्नु हॊंदि अवयवगळन्नुळ्ळद्दादुदरि॰द, (२) करीरिणः - शरीरवन्नु हॊंदिद आत्मरुगळिगॆ, कल्मफल भोगार त त - कफलवन्नु अनु भविसुवदक्कागियादुदरिंदलू, (३) अनेक रूपत्वात् - परिणाम हॊंदुव नानारूपगळन्नु हॊंदिरुवदरिंदलू, (४) व्याप्य त्याच्च-वेगवुळ्ळ सूक्ष्म द्रव्य दिंद व्यापिसल्पडुवदरिंदलू,
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But the self is indestructible Why? Because it is incapable of being the object of knowledge Surely, the self is not to be seen as the object of knowledge, but only as the knower It will be taught so (later in the Gitā) "Those who know it (a e, the self) speak of him who knows this (body) as the kshetrazña (the knower of the field)" (XIII 1)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It is not an 'object of knowledge' but a subject (knower) as will be taught in text 13.1 later: "the body is the Field and him, who knows It the sages refer to as the knower of the Field (self).
 </details>
 </details>
 
@@ -226,6 +263,16 @@ Besides, the self is not seen to be made up of many (elements). Because in the p
 तेनॆ, इदु नन्न मनॆ, इदु नन्न देह, इत्यादि. आदरॆ तन्नन्ने तानु तिळियु तानल्ला ऎंदरॆ आग तन्न आत्मा ऎंब व्यवहारानुगुणवागि प्रमेयवागलिल्लवो ऎंदरॆ आगलू तिळियुववनु ताने आदुदरिंद, प्रमातृत्ववू उंटु. आदुदरिं दले यावागलू प्रमातृ तया एकरूपेणोपलब्द ऎंदु हेळिरुत्तारॆ.
 
 ई हेतुगळिगॆल्ला पूर्व पक्ष रूपदल्लि अनेक व्यभिचारादि दोषगळन्नु तर बहुदु. अवुगळिगॆल्ला श्री निगमांतदेशिकरवरु तात्पर्य चंद्रिकॆयल्लि समाधान वन्नु हेळिरुत्तारॆ. ता क शिरोमणिगळु अवुगळन्नवलोकिसि संतोषपडबहुदु. तस्मात् - आ कारणदिंद, देहस्य विना शस्वभावात् - देहक्कॆ नाश हॊंदुवदे स्वभाववादुदरिंदलू, इल्लि नाशवॆंदरॆ इल्लि नाशवॆंदरॆ पूरैावस्थॆयन्नु बिट्टु नामांतर वन्नु हॊंदुव अवस्थॆयन्नु हॊंदोणवु ऎंदु तिळियतक्कद्दु. आत्मनः नित्य स्वभावाच्च आत्मनिगॆ नित्यवागिरोणवे स्वभाववादुदरिंद, उभावसि - ऎरडू कूड, न शोकस्थानमिति - शोकिसतक्क विषयगळल्लवॆंदु, स्वगर्ता - तन्नन्नु हॊंदिद, मत्तु, अन्यगतांश - इतररन्नु हॊंदिद, शस्त्र पातादि परुष र्सा - शस्त्र बीळोणवे मॊदलाद कठिणवादवु बंदु देहवन्नु स्पर्शि सोणवु, अवर्जनीर्या - धरयुद्ध दल्लि तप्पिदल्लवॆंदु, अवुगळन्नु धैरैण सोड्ता - धैय्यदिंद सहिसिकॊंडवनागि, अमृतत्व प्राप्तये - मोक्षप्राप्ति गागि, अनभिसंहितफलं - फलापेक्षॆयिल्लदिरुव, युद्धाख्यं कर् - युद्धवॆंब कवन्नु, आरभस्व - प्रारंभिसु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+And the self is not discerned as (made up of) many (parts) or as subject to growth Because in the experience, "I am the knower", throughout the body, only some one other than the body is understood as possessing one invariable form as the knower Moreover, differance in the configuration of the knower is not en in different places as in the case of the body and such objects
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Self which is not made of many elements (while body is) when referred to as the 'knower' means that which is other than the body possessing an 'unchangeable form as the knower'.
 </details>
 </details>
 
@@ -367,6 +414,22 @@ Deha is कर्मावसानविनाशि – an Atman gets a body t
 
 इवॆयल्ला ऎंदरॆ अवुगळन्नॆल्ला दि॰द ससतक्कदु क्षत्रियन दरवॆंदु हेळि, एतक्कॆ युद्ध माडबेकॆंदरॆ अम्म तत्त्वप्राप्तिये ऎंदू, हेळि, हागॆ अमृतत्व प्राप्तियागबेकादरॆ, युद्धकवन्नु फलापेक्षॆयिल्लदॆ मारतक्कद्दॆंदू, हागॆ फला पेक्षॆयिद्दरॆ स्वर्गादिफलगळे विना मोक्षप्राप्तियिल्लवॆंदु सूचित रागुवहागॆ वा ब्यानमाडिरुत्तारॆ. आदरॆ हेळदिरुव विषयवन्नॆल्ला हेळिदरॆंदु अमृतत्वाय ऎंदु हेगॆ व्याख्यान माडिदरु ऎंदु क्षेपिसिदरॆ, हिंदॆ १२नॆय श्लोकदल्लि अमृत ताय कल्पते ऎंदु हेळिरुव प्रायवन्ने इल्लि अनुवाद माडि हेळिरुत्तारॆ. राज का गियू यु बेडवॆंदू, भिक्षवन्नादरू बेडबहुदॆंदू अर्जुननु हेळि दुदरिंद, निरतिशय वुषारक्कागि युध स्वभारत ऎंदु सशिसुवुदु न्यायवु आदरॆ आतु कण्णिगॆ काणदिरुवदु; अदर नित्यत्ववन्नेनो नाल्कु हेतुगळिंद साधिस बहुदु. शरीरवु अस्तित्ववॆंबुदु लोकसिद्दवागिरुवाग अदन्नु नाल्कु हेतुगळिंद समर्थिसि हेळबेके ऎंबाक्षेपवन्नु तरबहुद. इदक्कॆ समाधान हेगॆंदरॆ, (१) आत्मनित्यत्ववन्नु स्थापिसुवाग, यावुदु कस्यादिगळिंद विनाशवो अदु सावयवु, शरीरद हागल्लदॆ, आत्मवाद निरव वु ऎंब, (२) आत्मा शरीर ऎरडू विरुद्ध दर्मगळुळ्ळवॆंदु व्यक्तवागि ति सुवदक्कागियू शरीरानित्यत्व प्रसण्ण वावश्यकवॆंब, (२) शस्त्रादि पातगळॊंदू इल्लद पक्षदल्लि देहवु नित्यवॆंब भ्रमनिवारणक्कागि ऎंब, (४) हीगॆ अनित्यत्व प्रतिपादनदिंद अर्जुननिगॆ स्वदेह विषयदल्लि वैरागोत्पादनॆगागि ऎंब, (५) अन्नवन्न इमे देहाः ऎंदु हेळिरुवदरि॰द ऎल्ला शरीरगळ नाशवु हेगा दरू आगुत्तवॆयादुदरिंद अर्जुननिगॆ स्वतंत्र कर्तृ भ्रमनिवारणॆगागियू ऎंब, (६) हीगॆ देहदल्लि नाश हेतुग ळिरुवदरिंद आवर कवागि नारहॊंदुवदरिंद फलाधिसंधिरहितवाद कानुष्ठान दिंद देहसारकवन्नु हॊंदबेकॆंब, (२) नश्वर स्वभावविरुवदरिंद अदर विषयदल्लि शोकक्कॆ कारणविल्लवॆंब, (८) आदुदरिंद निरतिशय सुखप्रदवाद मोक्षसाधनॆ माडिकॊळ्ळतक्कद्दॆंब, ई अभिप्रायगळॆल्ला "तस्मात्” ऎंब शब्ददल्लि अडगिवॆ ऎंदु भाविसि, हागॆ व्याख्यान माडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore the self is eternal, because it is not subject to growth on account of having a single (invariable) form (not made up of the ele- ments), because it is of the nature of the knower, and because it has the character of being the pervader The body, on the contrary, 18 perishable because it is subject to growth, because it is intended for the experience of the fruits of kama by the embodied soul, because it is multiform, and because it is of the character of being the pervaded 48
+
+over
+
+Honce', for the reason that the body is by nature perishable and the soul is by nature eternal, both are not objects fit to be sorrowed
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+One cannot separate it from the body.
+
+Thus self is imperishable since It is of a single form, the knowing subject and is all - pervasive, while the body is perishable, enables experiencing the fruits of Karma by the embodied self, has several parts and allows itself to be pervaded.
+</details>
 </details>
 
 **तस्माद्** देहस्य विनाश-स्वभावत्वाद् आत्मनो नित्य-स्वभावत्वाच् चोभाव् अपि न शोक-स्थानम् इति  
@@ -405,6 +468,19 @@ Therefore, as the body is by nature perishable and the self by nature is eternal
 मुंदॆ आत्मा अवयवियल्लवॆंदु हेळुत्तारॆ. सायवयवागिद्द पक्षदल्लि नाश उंटु. इदु अणुवाद प्रयुक्त निरवयवु, आदुदरिंद नित्यवादुदॆंदु हेळु त्तारॆ.
 
 ज्ञानविरुववनिगॆ देहवु अपृथक्सिद्ध विशे षणवादुदरिंद विशेष्यवन्नु कुरितु हेळिदुदु विशेषणवन्नु मनस्सिनल्लिट्टु हागॆ व्यवहारवॆंदु तिळियुवनु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore, bearing with fortitude the unavoidable descent of weapons and such other harsh contacts, received by you as well as by others begm for the sake of attaming immortality the action known as war without being attached to fruits
+
+**Notes:**  
+48 There are here four syllogisms about the self, and four about the body The self is eternal, (1) because it is not compounded of material elements, (11) because it has no parts, (111) because it is the know er and enjoyer of the fruits of harma, and (11) because it is the pervader The body is mortal, (v) because at is compounded of material elements, (vi) because it has many parts, (vi) because It is intended for the enjoyment of the fruits of karma (by the self), and (vi) be cause it is subject to pervasion Possible objections to these syllogisms are examined and refuted at some length by T (
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus the body is 'perishable' and self 'eternal' and therefore with 'courage and weapons' going to be received by you, start action viz war with detachment to its fruits but with the purpose of achieving Immortality (18).
 </details>
 </details>
 </details>

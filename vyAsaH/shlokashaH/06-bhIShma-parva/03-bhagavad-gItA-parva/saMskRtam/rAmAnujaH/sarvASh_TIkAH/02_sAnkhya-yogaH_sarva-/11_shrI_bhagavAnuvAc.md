@@ -59,6 +59,24 @@ So all these are possible for one who has this knowledge of deha and atma bheda.
 
 भाष्यार्थवु:- अशोर्च्या प्रति-यावुगळन्नु कुरितु लोकिसलु कारणविल्लवो अवुगळन्नु कुरितु नीनु शोकिसुत्तीये, “पतन्ति पितरो हेषां” ऎंदु “इवरु गळु पितृगळु पिंडोदक क्रियॆगळिल्लदॆ नष्टरागुवरु” ऎंबिवे मॊदलाद देहद मत्तु आत्माविन स्वभावगळ सरियाद ज्ञान मूलकवाद वादगळन्नु हेळुत्तीये (इदु प्रज्ञा वादांश्च भाषसॆ ऎंबुदरर्थवु हागादरॆ देहात्मस्वभावगळ सरि याद ज्ञानवुळ्ळवरिगॆ (पंडित शब्द विवरणव) अत्र-ई संदर्भदल्लि किंचि चोक निमित्तं - स्वल्प वागलि शोकक्कॆ कारणवु, नास्ति - इरुवदिल्लवु ; गतार्सू - ऎंदरॆ देहगळन्नू कुरितु मत्तु आर्गा प्रति ऎंदरॆ आत्मरुगळन्नु कुरितु, तत्त्वभावयाथात्म विदः - अवुगळ स्वभावगळ निजस्थितियन्नु तिळिद पंडितर, नशोचनि - शोकिसुवदिल्लवु, अतः - आ कारणदिंद, एर्ता - ई धार्तराष्ट्रादि गळन्नु, हनिष्यामि - कॊल्लुत्तेनॆंब, यत् अनुशोचनु - याव शोकिसुवदु ऎंबुदुंटो, मत्तु दे परिक्रज्ञनकृतं - देहक्किंत आत्मनु बेरॆ ऎंब नदिंदुंटाद, धर्माधर्मगळ भाषणवू, इवॆरडू, त्वयि - निल्लि, प्रति सिद्दम् - विशेष परस्पर विरुद्ध वादॆवु, आत. आ कारणदिंद, देहभाववन्नू, नजानासि - नीनु तिळदिल्लवु, अदरि॰ - आ देहक्किंत बेरॆयाद, अत्मानंच नित्यं - आत्मवु नित्यवॆंबुदन्नू, तावु साय भूतं - आ आत्म साक्षात्कारक्कॆ साधनभूतवाद, युद्ध माडुवदे मॊदलादवु धर्मवॆंबुदन्नू सह, नजा नासि - नीनु तिळिदिल्लवु, ई युद वु फलाभिसंधि इल्लदॆ नडिसिदुदादरॆ, आत्मयाथात्मा पापु सायभूतं - निन्न आत्माविन निजवाद स्वरूपवन्नु तिळियुवदक्कॆ साधनभूतनादुवागुत्तदॆ, आत्माहि - जीवात्मनादरो, जन्मा
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+11 You grieve for those who do not deserve to be sorrowed for, and also speak arguments apparently wise. The wise do not feel sorry for the inanimate (bodies) or for those from whom the principle of life cannot depart (e, the souls)
+
+You are sorrowing for those who do not deserve to be sorrowed for And you also speak arguments based on wisdom about the nature of body and of the self, such as the following The manes of the ancestors of these will indeed fall, deprived of the ceremonial offerings of food and water "(I 42) For those who possess the know- ledge of the nature of the body and of the self, there is here no cause for grief
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord said: Arjuna, while speaking learned words, you are grieving for those who should not be grieved for. Wise men do not lament either for the living or for the dead.
+
+"Those who do not deserve to be grieved for, you are grieving for them.
+
+And you also speak words of wisdom (as in 1.42) viz "The manes (ancestors) fall degraded deprived of shraaddha and tharpana".
+</details>
 </details>
 
 देहात्म-स्वभाव-ज्ञानवतां नात्र किञ्चिच् छोक-निमित्तम् अस्ति।  
@@ -137,6 +155,20 @@ From karma yoga, one will get jnaana yoga and after that आत्मावल�
 For those who are not capable of doing all this, sharanagati is also taught here. The main aspect of Gita Shastra is,
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+With regard to the inammate (lit those whose lives are gone) and those from whom the principle of life cannot depart, that is, (with regard to both) bodies and souls, those who know the truth concerning their natures, do not feel sorry
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those having knowledge of nature of the body and self need not grieve for the bodies from which the 'life has left' and also those who are alive.
+
+Neither for bodies nor for souls, do they grieve.
+
+'Gathaasoon' meaning bodies and 'agathaasoon' meaning souls - whoever knows their real nature do not grieve.
+</details>
 </details>
 
 अतस् त्वयि विप्रतिषिद्धम् इदम् उपलभ्यते --  
@@ -148,6 +180,16 @@ For those who are not capable of doing all this, sharanagati is also taught here
 <details><summary>आदिदेवानन्दः</summary>
 
 Hence, in you this contradiction is visible - your grief at the thought 'I shall slay them;' and at the same time your talk about righteousness and unrighteousness, as if it were the result of knowledge of the self as distinct from the body.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Hence there is observable in you this contradiction -the feeling of sorrow at the thought, "I shall kill these," and the talk about what is righteous and what is unrighteous, which is the result of a knowledge of the self as distinct from the body You do not, therefore, know the nature of the body, nor the self which is distinct from it and eternal, nor the duties like war etc, which form the (natural) means for its
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+There is a contradiction in your understanding: Your grief arising from the thought that you are 'killing them' and your thoughts on matters of righteousness and non righteousness giving the impression of knowledge of self as different from the body.
 </details>
 </details>
 
@@ -199,6 +241,16 @@ The first shatka teaches the प्रत्यगात्मसाक्षा
 This sloka has been commented upon by Bhashyakarar at the beginning of 7th chapter.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(the self's) realisation And this war, when (waged) without any selfish desire for fruits, forms a means for the realisation of the true nature of the self
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Hence you neither know that difference, nor that unlike body, self is eternal, nor the duties as in war which lead to the attainment of self- nor the fact, that war fought without selfish motive is a means for obtaining knowledge of the 'true nature of the self.
+</details>
 </details>
 
 आत्मा हि न जन्माधीन-सद्-भावो न मरणाधीन-विनाशश् च, तस्य जन्म-मरणयोर् अभावात्; अतः स न शोक-स्थानम्।  
@@ -243,6 +295,24 @@ One who believes in the above and gets deep anxiety out of this are eligible for
 धीन सद्भावः - जन्मक्कॆ अधीनवाद स्थितियन्नुळ्ळद्रू, न - अल्लवु, मरणाधीन विनाशश्च - मरणक्कॆ अधीनवाद नाशवुळ्ळद्रू, न - अल्लवु, अतः - आ कारणद दॆशॆ यिंद, सः - आ आत्मनु, नशोकस्थानं - शोकिसतक्कदुदल्लवु, देहस्तु - देहवा दरो अचेतनवु, परिणाम हॊंदुव स्वभाववुळ्ळद्दु, तस्य - आ देहक्कॆ उत्पत्ति विनाशगळुंटागुवदु स्वाभाविकवादुदु, इति-ऎंदु, सोपि - आ देहवू कूड, नशोकस्थानं - शोकिसतकदल्लवु, इत्यभिप्रायः - ऎंबभिप्रायवु, पंडिताः - ऊहापोहगळिगॆ होग्यवाद बुद्धि विशेषवुळ्ळवरु, इंतवरु आत्मवन्नु कुरितु दुःखिसलू कारणविल्लवु. एकंदरॆ आत्मा नित्यनु, आतनिगॆ जनन मरणादिगळिल्लवु. देहनादरो अचेतनवु, विकारहॊंदुव स्वभाववुळ्ळद्दु, जन्मवृद्धि जरामरणग ळॆंब परिणामगळुळ्ळद्दागि नश्वरवु, अदर विषयदल्लू शोकिसलु कारणविल्लवु. अवनु हुट्टिदनु, सत्तनु ऎंब प्रयोगगळुंटल्ला ऎंदरॆ आत्मनिगॆ स्कूलदेह प्राप्ति, स्कूलदेहवियोग उंटायितॆंब भाववे विना, आत्मनिगॆ उत्पत्ति विनाश गळिल्लवॆंब तात्परवु. हीगिद्दरू, कारण रहितवाद शोकवु नॆलगॊंडिरुत्तदॆ. आदरॆ नीनु माताडुवदु नोडिदरॆ, देहात्म विवेकरूप प्रज्ञॆ इरुववरहागॆ तोरिसिकॊळ्ळुत्तीये, मूरु विषयदल्लि निनगॆ सरियाद ज्ञानविल्लवॆंदु श्री कृष्णनु हेळुत्तानॆ: देहस्वभाववू तिळियदु, अदक्किंतलू विलक्षणवागि बेरॆ यागि नित्यवादुदु आत्मा ऎंबुदू तिळियदु, मत्तु युद्धवु निनगॆ धर्मवु अदु फलाभिसंधिरहितवागि माडिदरॆ आत्मसाक्षात्कारक्कॆ साधनवागुत्तदॆंबुदू तिळियदु ऎंदु हेळल्पट्टितु.
 
 भा. अव. अर्थवु-प्रथमं तावत् - मॊदलादरो, आत्मरुगळ स्वभाव वन्नु, तृण - केळु, परम पुरुषार्थवु यावुदु ?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The purport (of the teaching) 18 this The self, indeed, is not dependent on birth for its existence, nor on death for its destruction, as there is neither birth nor death in its case It is not therefore an object to be sorrowed for But the body is insentient, and by nature subject to change, its association with birth and destruction is natural, hence it is, too, not an object to be sorrowed for 28
+
+Hear then first about the character of the souls
+
+**Notes:**  
+28 Gatasun and agatasun are usually rendered as those who are dead' and those who are alive. The souls being immortal, there is no need for grief in regard to either Sri Ramanuja's interpretation links up this verse closely with the forthcoming teaching, differentiating the body from the soul As you know' is the force of' that' in the bhagya (TC)  
+30 Vayam (all of us) is taken to be 'I and you', in accordance with Panini (1 272) etc
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The self is not subject to cycle of birth and deaths and therefore it is not a matter for grieving, while the body is non-sentient and is subject to change; its origin and destruction are natural.
+
+Therefore that too is not a subject for grieving (11).
 </details>
 </details>
 

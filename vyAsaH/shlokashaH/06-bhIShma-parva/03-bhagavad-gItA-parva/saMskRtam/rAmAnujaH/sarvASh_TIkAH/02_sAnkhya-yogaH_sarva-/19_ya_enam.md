@@ -77,6 +77,20 @@ With regard to "This" viz., the self, whose nature has been described above, he 
 
 आत्मकक - आत्मनन्ने करवागि उळ्ळदुदरिंद शरीरवियोगवन्नुंटुमाडुव अरवुळ्ळद्दु. कॊल्लुवदु ऎंदरॆ मृतशरीरवन्नु हॊडॆयुव अल्पवु ऎंदिगू अल्लवु, आत्मनन्नु हॊडॆयुवदु ऎंबरवू अल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 He who in regard to this (soul), looks upon (something or other) as the cause of slaying, and he who believes this (soul) to be slain (by some cause or other) both these do not know (the truth) Neither does such (cause) slay (the soul), nor is such (soul) slain
+
+In regard to 'this' self whose nature has been described above, he who looks upon something or other as the 'slayer', that is, as the cause of slaving, and he who believes 'this' (self) to be the slain
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** They both are ignorant - one who thinks Itself to be a killer, and the one thinks of It as killed For the self neither kills nor is killed.
+
+With regard to the 'self' described above, he who thinks It a killer or the cause of killing, or the one who thinks as It to have been killed in some way, both of them do not know.
+</details>
 </details>
 
 उक्तैर् हेतुभिर् अस्य नित्यत्वाद् एव **अयं** हनन-हेतुर् न भवत्य्,  
@@ -102,6 +116,16 @@ As this self is eternal for the reasons mentioned above, no possible cause of de
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आत्माविगॆ शरीरवियोग उंटागुव हागॆ माडुवदॆंबुदीग हन्नि धातुविनर वॆंब भाववु. आदरॆ भूत गळन्नु हिंसिसबेड, ब्राह्मणनु कॊल्लल्पडतक्कवनल्लवु, इत्यादि विधिवाक्यगळिदॆयल्ला अवुगळिगॆ सरियाद अभिप्रायवेनॆंबुदन्नु तिळिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+through some reason or other-both these do not know (the truth) As it ( e., the self) is eternal for the reasons mentioned, this (e, the self or any weapon) cannot be the cause of killing For the same reason 'this' (self) cannot be slam 49
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Since the self is eternal as mentioned before, for the same reason neither can It be caused to be destroyed nor can It be slain.
 </details>
 </details>
 
@@ -164,6 +188,19 @@ Deshika explains the objection here shown by the word आत्मकर्म�
 
 मूलक्कॆ : अर्थवु :- अयं - ई जीवात्मनु, कदाचित् - यावागलू, नजायते - हुट्टुवदिल्लवु, प्रियतेवा . सायुवदू इल्लवु. अयं - ई आत्मनु, भूत्वा - हिंदॆ उंटागि, भूयः - पुनः, कदाचित् . यावागलू, नभविता - इल्लदॆ होगुत्तानॆंबुदू, न - इल्लवु. आ कारणदिंद ई आत्मनु, अजः - उत्पत्तियिल्लदवनु, नित्यः - आदुदरिंदले नाशरहितनु, शाश्वतः . अवस्थॆ गळन्नु हॊंदिदरू कूड ज्ञानस्वरूपनागि एकरूपवागिये इरुववनु, पुराण- अनादियागिद्दरू हॊसदागिये तोरुत्तिरुववनु. आदुदरिंद,शरीरे हन्य माने सति, शरीरवु हॊडॆयल्पट्ट रू कूड, नहन्यते - जीवात्मनु कॊल्लल्पडुवदिल्लवु. ई श्लोकवू सह कठवल्लियन्ननुसरिसि हेळल्पट्टिरुत्तदॆ. (कठ. २. १८) अदु यावु दॆंदरॆ, “नजायते प्रियतेवा विपश्चि नायं कुतस्सिन बभूव कश्चित् । अजो नित्यश्याश्वतोयं पुराणो नहन्यते हन्यमाने शरीरे ॥” आदरॆ अल्लिरुव विपश्चित्तॆंब पदक्कॆ कदाचित्तॆंब प्रयोगदिंद हॆच्चु अभिप्रायवु सूचितवागिरु तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The verbal root, 'han' (to slay), though it has the self for its object, (in this verse) indicates causing the separation of the body (from the self) Scriptural injunctions like "You shall not cause injury to beings "(2) and "The Brahmin shall not be killed" (2) relate to unauthorised acts causing the separation of a body (from a soul)
+
+**Notes:**  
+49 This diffets only slightly from Kath Up (11 19) which may be rendered thus "If one thinks to kill, considering one to be the killer, and if one, being killed, thinks that one is killed, both these do not know (the truth) He (ie, Individual self) is not the killer, nor is he killed" Sri Ramanuja does not regard BG (II 18) as exactly identical in purport The context here demands that the teaching is about a self being slain by weapons and such can08 Among 'such causes', another self has also to be included Sri Sankara takes hantaram' as him who is the agent of the act of killing 7 (explains at length the reasons behind Sri Ramanuja's view Compare also SB (II 3 33)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The term 'hanthi' signifies' separation of the body from the self and not the self getting destroyed.
+</details>
 </details>
 
 "न हिंस्यात् सर्वा भूतानि", "ब्राह्मणो न हन्तव्यः" (क॰ स्मृ॰ 8।2) इत्यादीन्य् अपि शास्त्राण्य् अविहित-शरीर-वियोग-करण-विषयाणि।
@@ -191,6 +228,11 @@ Scriptural texts like 'You shall not cause injury to beings' and 'The Brahmana s
 ई श्लोकदिंद आत्माविगॆ अवस्था बेधगळु इद्दरू देहगत परिणामादि गळाद जनन मरणादिगळु आतनिगॆ इल्लवु, देहादि प्रकृति वर्गवु सतत परणा मियु, विकारगळि॰द स्वरूपभेदविरुवंथाद्दु. आत्मनिगादरो विविध शरीर ग्रहणदिंद ज्ञानसच विकासगळु उंटागुत्तवॆये विना स्वरूपविकारविल्लवु. परमात्मनिगादरो अवतारादि कालगळल्लि देहप्राप्तियुंटादरू, मत्तु सत्व चिदचित्तुगळु शरीरवागिद्दरू स्वरूपस्वभावगळ याव विधवाद विकारवू इल्लदॆ अजह स्वभाववाद दिव्य मुच्चळविग्रहयुक्तनॆंदु (गी, ४, ९) नॆय श्लोकदल्लि
 
 हेळल्पट्टिरुत्तदॆ. जड प्रकृतिगॆ स्वरूप स्वभावगळॆरडरल्लू विकार उंटॆंदू, जीवात्मनिगॆ शरीर संबंधदिंद स्वरूपदल्लि विकारविल्लवु, स्वभावदल्लि मात्र विकार वॆंदू, परमात्मनिगादरो शरीर शरीरि भावदिंद स्वरूप स्वभाववॆरडरल्ल विकारविल्लवॆंदू, हीगॆ वैलक्षण्यवन्नु ग्रहिसतक्कद्दु. ई अभिप्रायगळु “परिणा मात्‌” ऎंब (१. ४. २७) शारीरक सूत्रभाष्यदल्लि व्यक्तवु,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+When it is mentioned 'a Brahmin shall not be killed' or 'animals should not be killed', it only means separation of the body from the self (19).
 </details>
 </details>
 </details>

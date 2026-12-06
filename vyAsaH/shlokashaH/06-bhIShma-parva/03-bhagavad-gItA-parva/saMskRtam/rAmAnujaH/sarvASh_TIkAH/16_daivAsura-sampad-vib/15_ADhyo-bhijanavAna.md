@@ -38,6 +38,18 @@ title = "15 आढ्योऽभिजनवानस्मि"
 
 भाष्यार्थवु - हिंदॆ १३नॆय श्लोकदल्लि आरंभिसि आसुरनु हेळिकॊळ्ळुव स्वप्रतापवन्नु, ई श्लोकदल्लि इति ऎंबल्लि मुगिसि, इंतह आसुर प्रकृतिगळिगॆ शास्त्र ज्ञानविल्लदुदरिंद, अज्ञानविजृंभणॆयन्नु प्रकटिसुववरागि, मूरु विध भ्रम ज्ञानगळिगू वशरागुत्तारॆंदु हेळुत्तारॆ. आहं स्वतश्च अभिऽ - नान स्वप्रयत्नदिंदले धनिकनागिरुवॆनु, ननगॆ धनद प्रबलबल वुंटॆंब तात्सरवु इदु धनमदवन्नु सूचिसुत्तदॆ. अभिजनवा न ऎंबुदु स्पष्टवादुदरिंद श्री यतिवररु ई अभिजात्यमदवन्नु कुरितु हेळलिल्लवु ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15 "I am rich and nobly born Who else is there equal to me?
+
+I will perform sacrifices, I will make gifts, I will be happy"-thus (they think) deluded by ignorance
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** 'I am the richest and among the aristocratic gentry; who else could be equal to me; I propitiate gods, give alms and rejoice'. Thinking so, they are deluded by ignorance.
+</details>
 </details>
 
 अस्मिन् लोके **मया सदृशः को ऽन्यः** स्व-सामर्थ्य-लब्ध-सर्व-विभवो विद्यते?  
@@ -72,6 +84,11 @@ Who else is there in this world like me gaining all glory with his own ability;
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मुंदॆ कोनो सदृशो मया ऎंबुदक्कॆ व्याख्यानवन्नु बरॆयुत्तारॆ. आर्ल्ड् लोके लोकदल्ले, मया सदृशः . नन्नॊंदिगॆ समाननागि, स्व सामर्थ्य लभ्य सर विभवः - तन्न स्वसामर्थ्यदिंदले हॊंदिद सर्व महिमॆयुळ्ळवनु, कॊनॆ विद्यते - बेरॆ यावनु इद्दानॆ ? ऎंदरॆ यारू इल्लवॆंब भाववु. ई लोक वल्लदॆ बेरे लोकवे इल्लवॆंबुदु आसुराभिप्रायवॆंदु तोरिसुवदक्कागि, मूल दल्लिल्लदिद्दरू र्अ लोके ऎंब प्रयोगवु. स्वसामथ्य९ लब्ब विभव ऎंब व्याख्यानदिंदलू तानु अंतह वैभव वुळ्ळवनॆंदु, मया सदृशः ऎंब हेळिकॆयिंद आर्थवागि तोरुत्तदॆंदु सूचिसिरुत्तारॆ. लोकदल्लि ऎल्लॆल्लि हुड दरू तन्न वैभवक्कॆ समानवाद वैभववुळ्ळवनु बेरे यारू दॊरॆयलारर ऎंबुदु आतन अभिप्रायवॆंदु हेळिदंतायितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+"And I am by myself rich And in this world who else is there equal to me, winning every kind of glory with his own skill?
 </details>
 </details>
 
@@ -119,6 +136,20 @@ Sloka
 अहं स्वयमेव य गळिसिद स्वशक्तियिंद दासानि मोदिगॆ - नाने सामग्रिगळिंद यागमाडुत्तेनॆ, दान कॊडुत्तेनॆ, नाने नन्न प्रीतिगागि माडुवदरिंद नान आनंदिसुवॆनु. ईतनिगॆ बेरे लोकदल्लिन आनंदविल्लदुदरिंद इल्लिन आनंदवे आनंदवॆंब भाववु, ईतनिगॆ यज्ञ दानादिगळिंद सुकृतिगळ अनुष्ठानगळु ताने एकॆ? ऎंदरॆ सात्विकनहागॆ विडंबनदिंदुंटागुव दंभाचारदल्लि आसॆ इरुवदरि॰द निजवागि सात्विकधर्मगळल्लवॆंदु तिळिसुवदक्कागि ऎंदु भाविसतक्कद्दु ; इदे मुंदॆ दंभेना विधिपूरैकं ऎंदु १७नॆय श्लोकदल्लि अनुवादमाडि हेळल्पडुत्तदॆ इंतवनु यागगळन्नु माडिदनु, दानमाडिदनु, ऎंब महत्व प्राप्तियल्लि मात्रवे आतनिगॆ अभिप्रायवु. इन्नु यावुदू इल्लवॆंबभाववु. ई मेलॆ हेळिदुदर अभिप्रायवेनायितु ऎंबुदन्नु तिळिसुत्तारॆ. ईश्वरानुग्रह निरपेक्षेण -
 
 सर्वॆश्वरन अनुग्रहद अपेक्षॆ इल्लदेने, सैनैव - तन्निंदले, याग दाना दिकं - यागदानवे मॊदलादवुगळन्नु, करुं माडुवदक्कॆ, शक साध्यवु ऎंबुदु, इति - हीगॆल्ला, अज्ञान विमोहित 8 - शास्त्रज्ञान शून्यतॆ यिंद विशेषभ्रमज्ञानयुक्तरागि, मनॆ - भाविसुवरु, ई मननॆ ई ऎंबुदु मूलदल्लिल्लवल्ला ऎंदरॆ यावाग विमोहितरादरो आग भ्रमज्ञानवु पाप्तवागुत्तदॆंबुदन्नु व्यक्तपडिसुवदक्कागि ई मनॆ ऎंब पदवन्नु इट्टुकॊळ्ळबहुदॆंब व्याख्यानवु ॥ १२ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I myself will perform sacrifices, I will make gifts, and I will be happy" Thus they think, deluded by ignorance, that is, deluded by the ignorant belief that they can by themselves offer sacrifices, gifts and such other things, without needing the grace of the Lord
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+By my own ability I am rich and am of aristocratic gentry.
+
+Who can equal me in my glory?
+
+I conduct sacrifies, give alms and rejoice - so deluded by ignorance, they think that unaided by God's grace they conduct all these (15).
 </details>
 </details>
 </details>

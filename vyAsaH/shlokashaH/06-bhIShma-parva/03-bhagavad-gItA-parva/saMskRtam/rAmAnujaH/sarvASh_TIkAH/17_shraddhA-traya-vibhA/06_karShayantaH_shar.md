@@ -66,6 +66,11 @@ title = "06 कर्षयन्तः शरीरस्थम्"
 
 हिंदॆ अर्थवागि उत्तरवु तोरबहुदु ; इल्लियादरो साक्षात्तागिये हेळल्पडुत्तदॆंब भाववु. ऎरडु श्लोकगळिंदलू एकान्वयवादुदरिंद ऒट्टिगॆ भाष्यवन्नु अनु ग्रहिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+5. Those men who perform terrible penances not ordained by the tastras, who are full of vanity and pride and are impelled by desire, attach- ment, and vigour (associated with these)
+</details>
 </details>
 
 अशास्त्र-विहितं बह्व्-आयासं यागादिकं ये कुर्वते;  
@@ -114,6 +119,12 @@ those who are possessed of 'ostentation and conceit and are goaded by sensual de
 इति हि प्राग् उक्तम्।
 </details>
 
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (17.6):** Men who practise dire austerity not conforming to shaastras, full of hypo- crisy and ostentation, and obsessed with the force of sensual desires and passion,
+
+M
+</details>
 </details>
 
 **शरीरस्थं** पृथिव्यादि-भूत-समूहं **कर्शयन्तो**  
@@ -129,6 +140,11 @@ they torture the group of elements such as earth etc., in their bodies.
 
 न केवलं परत्र नरकम्,  
 अपि त्व् इहापि काय-कर्शनम् इत्य् अभिप्रायेण **शरीरस्थ-भूत-समूह-कर्शनोक्तिः**।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+6. Who lack the power of thinking and who starve the collection of elements in their bodies and Me also dwelling within the body-know these to have a firm farth which is demoniacal
 </details>
 </details>
 
@@ -168,6 +184,18 @@ They also torture the individual self which is a part of Myself and is within th
 
 गळन्नू, कर्शयन-केशपडिसुववरागि, वदंशभूतं-“ममै नां शो जीवलोके जीवभूत सृनातनः २' (१, १५.७) रल्लि हेळिरुवदन्नु मनस्सिनल्लिट्ट व्याख्यानवु, मां वास्तशरीरस्थं ऎंबुदक्कॆ इदु भाष्यवु, ननगॆ शरीरवागिरुव, जीवंचाशरीरस्थं.शरीरदॊळगॆ एकदेशदल्लि वरिसुव जीवात्मनन्नू सह, कर्शयः-मनस्सिन मूलक केशपडिसुववरागियू, येतने-यारु तपस्सन्नाचरिसुवरो, मत्तु यागादिकंच कुश्वते- यारु यागादिगळन्नू अनुष्ठिसुवरो, र्ता आसुर निश्चर्या विद्धि-अवरन्नु आसुरप्रकृतिगळिगिरुव तिगळिगिरुव अभिप्रायवुळ्ळवरन्नागि तिळि, इदर तात्परवेनॆंबुदन्नु उपदेशिसुत्तारॆ असुराणां निश्चयः-असुरर निश्चयवु, आसुरोनिश्चयः ऎंदु हेळिसिकॊळ्ळुत्तदॆ. असुराहि-असुररादरो, मदाज्ञाविपरीतकारिण- नन्न आज्ञॆगॆ व्यत्यस्तवागि नडॆयुववरु, शास्त्रगळु नन्न आज्ञॆगळु, अवुगळिगॆ विप रीतवागि नडॆयुववरु ऎंब तात्परवु ; मदाज्ञानिपरीतकारित्वात् -नन्न आज्ञॆगळिगॆ व्यत्यस्तवागि माडुववरादुदरिंद, तेषां अंतवरिगॆ सुखलवसं बंधू नविद्यते-सुखलेशद संबंधवू कूड इरुवदिल्लवु ; अपितु-मत्ति नैनु ऎंदरॆ, अनर्थप्राते-अनर्थगळ समूहदल्लि, पतति-बीळुत्तारॆंदु, पूरै मेवोक्कम् हिंदॆये हेळल्पट्टितु ; ऎल्लि ऎंदरॆ पतनि नरके शुच् 22 अवरु अशुचिगळाद नरकगळल्लि बीळुवरॆंदु हिंदॆये गीता श्लोकदल्लि हेळल्पट्टि तॆंब भाववु. यारु तन्न आज्ञारूपगळाद शास्त्रगळन्नु त्यजिसुवरो अवरु असुररु ; अंतवर हागॆ अभिप्रायवुळ्ळवरिगॆल्ला नरकप्राप्तिये ऎंदु हिंदिन अध्यायदल्लि निनगॆ तिळिसिरुत्तेनॆंब भावव. अर्जुनप्रश्नॆगॆ इदु उत्तरवा दरॆ, अर्जुनप्रश्नॆयल्लि शास्त्रविधियन्न तिक्रमिसि, श्रद्धयान्वितरागि, ये यजने, अवरिगॆ एनु फल, ऎंदु केळिदुदक्कॆ, ये तष्यने ऎंदु हेळिरुवदु हेगॆ उत्तरवादीतु ? ऎंदरॆ, यज्ञदान तपस्सुगळॆल्ला ऒंदे गुंपिगॆ सेरिदवुवादुद रिंद, हिंदॆ ये यज ने ऎंबुदक्कॆ उपलक्षणवागि ये तष्यने ऎंब प्रयो गवु ऎंदु भाविसि, प्रदर्शनार्थमिदं ऎंदु भाष्यवन्नु बरॆदु अदरर्थवन्नु मुंदॆ बायासं यागादि कंच कुश्वते ऎंदु विवरिसिरुत्तारॆ. प्रश्नॆय ल्लियू यजने ऎंदु इरुवदरिंद यज्ञयागादिकं ऎंदु इट्टु कॊळ्ळबे कागुत्तदॆ. अध्यायद अवतारिकॆयल्लि यागाद् ऎंबुदरिंद व्यक्तगॊळिसुत्तारॆ ; आदुदरिंद अर्जुन प्रश्नॆय यजने ऎंबुदरिंद यज्ञ दान तपस्सु मॊद लादवुगळ अनुष्ठानवे हेळल्पट्टितॆंबुदु व्यक्तवु ; एकॆंदरॆ आतनु यज ने ऎंदु प्रश्निसिदरॆ उत्तरदल्लि तप्पने ऎंब प्रयोगविरुवदरिंदले व्यक्तपु श्रीव्यासोक्तिगळु बहळ गूढवादवु; आदुदरिंद भिन्नार्थगळिगॆ अवकाशवागिरु तदॆ. सरियाद अर्थवन्नु ग्रहिसबेकादरॆ तुंबा पालोचनॆय पूराप
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those men who perform penances not ordained by the sastras, even though these (penances) are very terrible-This is illustrative and intended to indicate other practices of a similar kind Those who perform sacrifices and other rituals, not ordained by the sastras and requiring much effort, are full of vanity and pride and are impelled by desire, attachment and vigour (associated therewith)-they starve the collection of elements including the earth in their bodies They also starve the individual soul which forms apart of Myself and dwells within the body
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus sacrifices done as per shaastras bring varying fruits depending on Gunas of the sacrifices, but those not as per shaastras result in no happiness, and so are against My commandments; in fact, from them results calamity.
+
+The Lord goes on to elaborate this : Those engaged in terrible austerities and sacrifices demanding heavy exertion, which are not as per shaastras, and those who are driven by sensual desire, attachment and passion and possessed of hypocrisy and ostentation, they torture the elements, such as earth in their bodies; 'they also torture the individual self which is a part of Myself present in their bodies.
+</details>
 </details>
 
 ये तप्यन्ते यागादिकं च कुर्वते;  
@@ -185,6 +213,11 @@ Those who perform such sacrifices etc., know them to be demoniacal in their reso
 यज्ञस्य स्वतो याज्य-भावनत्वाच् छास्त्रीय-प्रकार-विरहे ऽपि नात्यन्त-विकलता,  
 तपसस् तु स्वतः सर्व-कर्शनतया शास्त्रीय-प्रकाराभावे भावनत्वं न स्याद्  
 इति हैतुक-प्रायाणां विभागं प्रतिक्षेप्तुम् आह -- **यागादिकं चे**ति।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those who perform penances and carry out sacrifices and other rites in this way-know them to have a faith which is demoniacal The faith of the demons is demoniacal faith And the demons are indeed those who work against My commands In the passage, "They fall down into impure hell" (XVI 16), it has already been stated that because of their working against Mv commands, there is not for them Association even with the slightest amount of joy, but that they fall into a multitude of evils
 </details>
 </details>
 
@@ -217,6 +250,11 @@ The resolve of demons is demoniac resolve. The demons are those who act contrary
 
 प्रश्नॆयल्लि रोक्तिगळिगॆ विरोधविल्लद हागॆ नयनवू आवश्यकवु. अर्जुन प्रश्नॆ यल्लि श्रद्ध यान्विताः ऎंब प्रयोगवन्नु इल्लि सूचिसुव पदगळु याववु ऎंदरॆ, घोरं ऎंब पदक्कॆ बह्वायासं ऎंदु व्याख्यान बरॆदु इदरिंद श्रद्धॆयु अर्थ वागि तोरुत्तॆंदु तिळियपडिसिरुत्तारॆ, इल्लि अशास्त्रविहितं ऎंब प्रयोग दिंद हेळल्पट्टदु यावदु ऎंब अपेक्षॆयल्लि, श्री देशिकरवरु, वेदबाह्यरु गळ आगमदल्लि हेळिरुवदू वैदिकवागिद्दरू अनधिकारिगळिंद अनुष्ठिसल्पट्टिदुदू, देशकाल द्रव्यक्रियॆगळन्नु अनादरिसि यथावत्तागि अल्लदॆ माडल्पट्टिदुदू, इवॆ ल्लवू, अशास्त्र विहितगळे ऎंदु तिळिसिरुत्तारॆ. मांचॆ वास्तशरीरस्थं ऎंदि रुवदक्कॆ इतररु मां ऎंबुदक्कॆ परमात्मनॆंदु अर्थमाडिरुवदक्कॆ बदलागि, मदंशभूतंजीनं ऎंब व्याख्यानवु हेगॆ समंजसवु ? ऎंदु पूरै पक्ष वन्नु तरबहुदु. इदक्कॆ समाधानवु हेगॆंदरॆ मांचैव कर्शयः ऎंदे श्लोकदल्लि अन्वयिसतक्कद्दागिरुत्तदॆ. कर्शयः ऎंदरॆ केशपडिसुत्ता रॆंबर्थवागुवदरिंद, परमात्मनिगॆ केशवन्नुंटुमाडुवदु ऎंबुदु, निरर्थक वागुत्तदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Such sacrifices are performed by demoniacal ones with demoniac resolves; they violate My commandments and therefore receive not a bit of joy but 'fall into a foul Naraka' (text. 16. 16) facing many calamities (5, 6).
+</details>
 </details>
 
 अथ प्रकृतम् एव शास्त्रीयेषु यज्ञादिषु गुणतो विशेषं प्रपञ्चयति;  
@@ -241,6 +279,15 @@ Now, Sri Krsna, resuming the subject, details the differences according to the G
 (1) 32. 2. 3.00. (2) D.J. L. x. SV-K, 3DC. 99-6]
 
 माडिदुदरिंद आ शुभफलगळू इल्लवु ; शास्रोल्लंघनमाडि आज्ञाछेदीया दुदरिंद नरकादि अशुभफलगळ प्राप्तियू उंटॆंबुदु सूचितवु. मूलदल्लि रुव र्ताविद्धि आसुर निश्चर्या ऎंब प्रयोगद आशयवेनॆंबुदन्नु '' आसु राहि ” ऎंदारंभिसि हेळिरुव उपपादनदिंद हिंदॆ आसुर स्वभावरिगॆ “पत नरकेशुच् ” ऎंब याव पाप फलवु हेळल्पट्टितो आ फलवे इवरिगू, सह ऎंदु सूचिसुवुदक्कागि ऎंदु भाविसतक्कद्दु, ॥ ५, ६ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krepa) then elaborates the distinctions arising from the gunas in the case of sacrifices and other rituals prescribed in the sastras-which indeed is the matter under discussion now And there the three kinds of food are first described, becaue the increase of the Batten or of other gunas has its roots in food The Śrutis, indeed. declare thus "The mind, my dear child, consists of food" (Ch Up VI. 5 4) 80 and "When the food is pure, the mind becomes pure' (Ibid VII 26 2)
+
+**Notes:**  
+819 According to Sri Sankara, starving the Lord is failure to carry out His commands Belittling the Lord 18 starving Him, says Sri Madhva. TC explains that the delimiting attribute, anta sarirastham, when considered along with such passages as VIII. 2 and XV 7, indicates that only the individua! self is referred to as Myself  
+820 Food (anna) has the sense of the element of earth A subtle modifi cation of this element in the food eaten is believed to nourish or strengthen the mind Verre 8]
 </details>
 </details>
 </details>

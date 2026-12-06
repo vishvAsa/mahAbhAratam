@@ -68,6 +68,18 @@ Sloka
 
 (गी.१५.१७) ऎंबल्लि विस्तरिसल्पट्ट अभिप्रायवे इल्लि सूचिसल्पट्टिरुत्तदॆंब अभि प्रायवन्नू सह ग्रहिसबहुदु. हे पुरुषोत्तम हे पुरुषश्रेष्ठने, आत्मना तम्मिंदले, आत्मानं - तम्मन्नु ऎंदरॆ निन्नन्नु, स्वयमेव ऎंदरॆ सैनैव ज्ञानेन निम्म ज्ञानदिंदमात्रवे, अथवा स्वयमेव नीवे, आत्मना - निम्म ज्ञानदिंदले, वेत्थ-तिळियुत्तीरि. इल्लि “त्वमेव त्वां नेत्थ योसि सोसि” ऎंब श्रुतिय अर्थवु उपपादितवु. अर्जुननाद तानु पुरुषोत्तमनॆंबुदन्नु हेगॆ ग्रहिसिदनॆंबुदन्नु मुंदॆ हेळुत्तानॆ. अनेक श्रुतिगळु श्री कृष्णनन्नु पुरुषोत्तमनॆंदु तिळिसुत्तवॆ ऎंदु श्री देशिकरवरु अवुगळन्नु उदाहरि सुत्तारॆ (१) “सकारणं करणाधिपाधिपः” (शे. ६, ८) सः - आ, करणाधिप नाद ऎंदरॆ इंद्रियगळिगॆ यजमाननाद जीवात्मवर्गक्कू कूड स्वामियादव नागि, कारण॰ - सर्व जगत्तिगू कारणनु; ई अर्थवु भूतभावन ऎंब संबोधन गर्भितार्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15 0 Supreme Person, O Creator of beings, O Lord of beings, O God of gods, O Ruler of the universe You Yourself know Yourself through Yourself
+
+O Supreme Person, through Yourself (without the help of any one else) You Yourself know Yourself that is, through Your own knowledge O Creator of beings, that 18, O Begetter of all beings O Lord of beings, that 18, O Governor of all beings!
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** You greatest of all persons, creator , vettha tvam purushotthama of beings, Lord of beings, God of Gods, O Lord of the Universe, You alone know what you are by Yourself.
+</details>
 </details>
 
 **भूत-भावन** सर्वेषां भूतानाम् उत्पादयितः;
@@ -145,6 +157,18 @@ O God of gods, namely, O the Supreme Deity even of all divinities! Just as the g
 
 सरीसृपार्दी-हावे मॊदलादवुगळन्नू, सौंदर्य, सौशील्यवे मॊदलाद, कल्याणगुणगळ समूहदिंद, दैवतानि - देवतॆगळु, अतीत्यवंते - मारि, उत्कृष्टतॆयिंद मेलागि इरुत्तारो, तथा हागॆये, तानि साणि दैवतान्य पि आ समस्त देवतॆगळन्नू कूड, तैर्गुणॆ:- मेलॆ हेळिद आत्मगुण दिव्य मङ्गळ विग्रहगुणगळिंद, अतीत्यवर मान- वैलक्षण्यवन्नु हॊंदि अवुगळिगिंत उत्कृष्ट नागिरुववने, देवादिगळिगू कीटक्कू ऎष्टु अंतरवो हागॆये परमेश्वरनाद श्रीकृष्णनिगू देवतॆगळिगू अ॰तरवु ऎंब भाववु; इंतह उत्कृष्ट निकृष्ट भाव गळु रामनाद परमात्मनिगू रावणनाद जीवात्मनिगू उंटॆंबुदु, “यदं तरं सिंहगालयोः” ऎंदारंभिसि हेळुव वाक्यगळिंद अनुसंधेयगळु, (रामा, अरण्य, ४७नॆय अध्याय) हे जगत्पते ऎंदरॆ जगत्पार्मि - जगत्तिगॆ स्वामिये; ई प्रयोगवु पतिं विश्वस्य ऎंब पुरुष सूक्त वाक्यवन्नु सूचिसुव दागि श्री यामुनॆयरु “मम नाथ यद” ऎंब दिव्यश्लोकदल्लि उपपादि सिरुव हागॆ, सत्येश्वरनिगिरुव सर्वशेषित्ववन्नु बोधिसुवंताद्दागिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+O God of gods, that 16, O Supreme God even of the gods 1501 Just as the gods remain surpassing men, animals, birds, reptiles and such other beings in beauty, gracious condescension and other similar multitudes of. auspi- cious qualities, O You who ir the same way surpass all these gods in all these qualities!
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+O Purushotthama, You alone know what You are by Yourself.
+
+You, originator of all creatures (bootha bhaavana), You the controller (niyanthra) of all beings, god of all devatas, You surpass all devatas in beauty and auspicious attributes just as devatas do in the case of men and other creatures (15).
+</details>
 </details>
 
 **जगत्पते** जगत्-स्वामिन्।
@@ -167,6 +191,11 @@ In the previous sloka it was told that न देवा विदुः न द�
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मुंदॆ लोकगळल्लिन विभूति विस्तरवन्नु अपेक्षिसुववनागिरुवदरिंद जगत्पते ऎंदु इल्लि निगमनवु. स्वं-इद्दरल्लवे स्वामित्ववु स्वामिगॆ सल्लुत्तदॆ. स्लं - इल्लद स्वामियु ऎंदु हेळुव सिद्धांतवु ग्राह्यवल्लवु. मिथ्यावादुदर विस्तारवागि विभूति विस्तरवु व्यर्थवागुवदिल्लवे ? मनॆ इद्दरल्लवे मनॆगॆ यजमाननु ऎंब व्यव हारवु युक्तवु. आदुदरिंद इल्लि जगत्पते ऎंदु संबोधिसि मुंदिन श्लोक दिंद विभूतियन्नॆल्ला अशेषेण विस्तरिसि हेळु ऎंदु अर्जुननु प्रार्थिसुत्तानॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+O Ruler of the universe, O Master and Owner of the universe!
 </details>
 </details>
 </details>

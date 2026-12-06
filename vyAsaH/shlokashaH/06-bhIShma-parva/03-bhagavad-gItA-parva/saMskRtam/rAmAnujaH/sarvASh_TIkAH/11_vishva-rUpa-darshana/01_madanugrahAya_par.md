@@ -99,6 +99,34 @@ Self.
 
 हिंदॆ राजविद्या राजगुह्यं ऎंदु ई भक्तियोगवु कॊंडाडल्पट्टिरुवदरिंद परमं निरुपमवादुदु ई भक्तियोगवॆंदु अर्थमाडबहुदागित्तु. ब्रह्म विद्यॆयु ऎल्लरिगू उपदेशिसतक्कद्दल्लवॆंब भाववु मुख्यवादुदु ; सरो वाद विद्यॆ ऎंबुदु सर्वरिगू वेद्यवे : सिक्किदवरिगॆल्ला उपदेशिसतक्कद्दल्लवॆंदु श्री कृष्णने गीतोपदेशांत्यदल्ले हेळुवदरिंद, अत्यंत रहस्यवादुदन्नु, तन्नन्नु ऒंदु वस्तुवॆंदु भाविसि तनगॆ उपदेशिसिदने ऎंब कृतज्ञतॆयन्नू, तनगिरुव आस्ति क्य बुद्धि यन्नू, तनगिरुव भक्ति विश्वासगळन्नू, ई समास पदवु व्यक्त पडिसुत्तदॆंदु भाविसि, परमंगुं ऎंबुदक्कॆ परमगुह्यं ऎंब भाष्यवु मौनं चै वागुह्याना॰ ऎंदु हिंदॆ १०-३८ रल्लि हेळिद गुह्य शब्दार्थक्किंत बेरॆ अर्थ उळ्ळद्दॆंदु अल्लि गोपन वॆंब व्याख्यानवू, इल्लि रहस्य वॆंब व्याख्यानवु, ब्रह्मविद्यॆगॆ आध्यात्मविद्यॆ ऎंब संज्ञा एतक्कॆ ऎंबुदन्नु आत्मनि वक्तव्यं ऎंब व्याख्यानदिंद तिळिसुत्तारॆ. शरीरदल्लिरुव आत्म विषयवावुदु, आत्म संबंधियाद विद्यॆयु ; आत्मस्वरूपादिगळन्नु बोधिसुव विद्यॆयु ; ऎल्लवू परमात्मनिगॆ शरीरवॆंदु बोधिसुव विद्यॆयु, तानु हेगॆ प्राप्ता, परब्रह्मनु हेगॆ प्राप्यनॆंदु बोधिसुव विद्यॆयॆंब भाववु. मॊदलु आत्मविषयवाद स्वरूप स्वभावादिगळु उपदेशिसल्पट्टिदुदरिंदले ईग ब्रह्मविद्यॆयाद भक्ति योग निष्पत्ति विवृद्धिगळल्लि विश्वासवु उंटागिदॆ ऎंब भाववू सूचितवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID
+
+1 That speech which is (ie, teaches) the greatest secret, which is known to be concerned with the individual self and which has been spoken by you out of favour to me by that, this delusion of mine has been removed completely
+
+For the sake only of showing favour to me,580 who have been deluded by the delusion of misunderstanding the body to be the self,
+
+whatever speech which is the greatest secret, the highest mystery, which is known to be concerned with the self, that 18, which is fit or proper to be said about the self, and which, commencing from "It 18 not at all that once I did not exist " (II 12) and ending with "There- fore, O Arjuna, do you become a yogin" (VI 46), has been spoken by You-by that (speech) this delusion of mine about the self 18 completely removed, that is, cast out far away
+
+And likewise
+
+**Notes:**  
+529 Vide G 8 (14).  
+530 The teaching of the Gita should not be understood to be merely for the sake of prodding Arjuna into taking part in the war (T C). Verse 3]  
+531 In Chapter IX, bhakts-yoga has been called a royal mystery The knowledge relating to the self is an essential element in the discipline of devotion. So what applies to the latter is here attributed to the former also (T C).  
+532. Sri Sankara construes ivattah brutam," heard from You"
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna Said: You have spoken to Me about the most profound mystery about the self; with that, the delusion of mine has been dispelled.
+
+Stricken as I was with the belief that the physical body was the self, You with the express purpose of blessing me with the most supreme mystery, have given me the proper description of self: starting with 'Never there was a time when I did ot exist '(2-12) and finishing with 'Arjuna, become a Yogin'(6-46).
+
+My delusion is fully overcome (1).
+</details>
 </details>
 </details>
 

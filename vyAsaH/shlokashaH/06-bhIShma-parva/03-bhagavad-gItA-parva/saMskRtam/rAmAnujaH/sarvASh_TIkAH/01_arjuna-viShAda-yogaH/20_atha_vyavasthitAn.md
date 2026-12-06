@@ -81,3 +81,15 @@ Then, Arjuna, with Hanumaan on his flag (banner on Arjuna’s chariot), looking 
 
 अरु ननु हेळुत्तानेनॆंदरॆ:-
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** through heaven and earth, rent the hearts of the sons of Dhritharaashtra.
+
+[[२३-तमस्य व्याख्या दृश्या।]]
+</details>

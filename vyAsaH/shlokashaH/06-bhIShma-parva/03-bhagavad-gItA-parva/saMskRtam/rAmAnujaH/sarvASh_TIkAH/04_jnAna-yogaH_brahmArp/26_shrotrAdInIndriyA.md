@@ -51,6 +51,16 @@ The meaning of होम in इन्द्रियाग्निs of शब�
 
 भाष्यार्थवु :- आ न्य - इतर कर्मयोगिगळु, प्रोतादीनां इंद्रि याणां - किविये मॊदलाद इंद्रियगळ, संयमने निग्रहदल्लि, प्रयतंते प्रयत्निसुत्तारॆ. अन्ने योगिनः - इन्नू इतर कर्मयोगिगळु, इंद्रियाणां इंद्रियगळ, शब्दादि विषयप्रवणता निवारणॆ - शब्दादिविषयगळल्लिरुव आस कैयन्नु निवारणॆ माडुवदरल्लि, प्रयत-प्रयत्निसुत्तारॆ. इंद्रिय निग्रहवु सर्व कर्मयोग साधारणवागिरुवाग, इल्लि मुख्यवागि हेळिरुवदेनु ऎंदरॆ, साधारण निग्रहवु ऎल्ला कर्मयोगिगळिगू अवश्यकवॆंदु हिंदॆ हेळल्पट्टितु. इल्लियादरो इंद्रियगळिगॆ निषय संबंधवे इल्लद हागॆ प्रयतंते - प्रय त्निसुत्तारॆ. प्रतींद्रियक्कू संयमवु भिन्नवादुदरिंद, संयमागिसु ऎ॰दु बहुवचरवु. इंद्रियेभ्यः पाह्यर्थ अर्थध्यक्ष परंमनः ऎंदु श्रुतियल्लि हेळिरुव हागॆ पूर्वार्धदिंद इंद्रियगळ नियमनवू, उत्तरार्ध दिंद विषयगळ नियमनवू हेळल्पट्ट मुंदिन श्लोकदिंद मनस्सिन नियम नवू हेळल्पडुवुदु. इल्लि अन्न जुह्वति ऎंब प्रयोगगळिंद, अग्नियल्लि हवि *ु होममाडुवहागॆ इवुगळू कूड ऒंदु यागवॆंदु रूपकमाडि हेळ ल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+26 Others offer as oblatsons the ear and other senses in the fire of self-restraint Yet others offer as oblations the objects of the senses like sound etc into the fires of the senses
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Others offer as sacrifice hearing and other senses into the fire of self- discipline. Some others, again, offer the objects of the senses, such as sound and the rest, into the fires of the senses.
+</details>
 </details>
 
 **शब्दादीन् विषयान् अन्ये** योगिन इन्द्रियाणां शब्दादि-विषय-प्रवणता-निवारणे प्रयतन्ते।
@@ -96,6 +106,18 @@ Other Yogins endeavour to prevent the attachment of the senses to sound and othe
 - मूलक्कॆ अर्थवु. अवरे इन्नू कॆलवु कर्म योगिगळु, साणींद्रिय कर्माणि - समस्त इंद्रियगळ व्यापारगळन्नू, हिंदॆ ज्ञानेंद्रियगळु हेळल्प
 
 मृदुदरिंद गोबलीवर्दन्यायदप्रकार इल्लि कंद्रियगळ व्यापारगळन्नू ऎंदु अर्थमाडबहुदु; अथवा ऎल्ला इंद्रिय व्यापारगळन्नू, प्राण कराणि- प्राणसंबंधवाद व्यापारगळन्नू, ज्ञानदीपिते - मेलॆ हेळिद ऎरडु विधवाद ज्ञानाकारतॆयिंद प्रज्वलिसुव, अथवा इदु उपादेयवादुदु इदु उपा देयवल्लवॆंदु विवेचन माडुव विवेकरूप ज्ञानदिंद प्रकाशिसुव, आत्मसं यम योगागि - मनस्सन्नु नियमिसुवदे ऒंदु योग, तद्रूपवाद अग्नि यल्लि, अथवा मनस्सन्नु नियमिसुवदर प्राप्तिरूपवाद अग्नि यल्लि, जुग्धति - होम माडुत्तारॆ, विवेकरूपज्ञानवुळ्ळवरादुदरिंदागलि, अथवा तानु देह क्किंत विलक्षणनु तानु माडुव कार्यवॆल्ला ब्रह्मात्मकवॆंब ज्ञानवुळ्ळवरादुद रिंदलागलि, इंद्रियव्यापारगळन्नू प्राण कर्मगळन्नू विवेच न माडि दुष्ट व्यापारगळन्नु आत्मसंयमवॆंब अग्नि यल्लि होममाडुवंतवरु ऎंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Others strive towards the restraint of the senses like the ear etc Other yogins strive to prevent the addiction of the senses to sound and such other objects of the senses 200
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Other Karma Yogins strive through restraint of the senses like ear and the like.
+
+Yet others strive to present the attachment of the senses to sound, other sense objects by abstanining from them (through belittling them) (26).
 </details>
 </details>
 </details>

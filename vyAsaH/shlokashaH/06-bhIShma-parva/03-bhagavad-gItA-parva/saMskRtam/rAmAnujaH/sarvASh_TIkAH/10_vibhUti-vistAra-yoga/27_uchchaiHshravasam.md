@@ -18,6 +18,18 @@ title = "27 उच्चैःश्रवसमश्वानां"
 
 [[२८-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[२९-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Know Me among horses as Ucchaishravas, produced during churning of Ocean; of lordly elephants, I am Airaavatha; amongst men I am the monarch;
+
+[[२९-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 **गजेन्द्राणां** सर्वेषां मध्ये ऽमृत-मथनोद्भवम् **ऐरावतं** मां विद्धि। अमृतोद्भवम् इत्य् ऐरावतस्यापि विशेषणम्।

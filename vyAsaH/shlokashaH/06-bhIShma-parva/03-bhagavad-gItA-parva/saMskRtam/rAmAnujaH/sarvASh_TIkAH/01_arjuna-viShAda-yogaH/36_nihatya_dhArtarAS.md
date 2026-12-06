@@ -32,3 +32,15 @@ Janārdana!footnote{The 128th name of God. One etymology is 'Dasyu-trāṇāj-Ja
 
 [[३७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Krishna, how can we hope to be happy killing the sons of Dhritharaashtra ? Sin alone will take hold of us if we kill desperadoes
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>

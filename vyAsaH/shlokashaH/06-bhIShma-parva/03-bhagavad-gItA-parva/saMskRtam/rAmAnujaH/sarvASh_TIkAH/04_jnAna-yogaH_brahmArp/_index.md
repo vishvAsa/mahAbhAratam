@@ -103,6 +103,26 @@ Now what was told earlier is going to be established more firmly by highlighting
 
 दि: चतुर्थेन-ई नाल्कनॆय अध्यायदिंद इदानीं - ईग, अवकर्म योग ई कयोगक्कॆ, निखिलजगदुद्धरणाय - समस्त जगत्तन्नू उद्धा माड वदक्कागि, मन्वंतरादावेव - मन्वंतरादियल्ले, उपदिष्टतया - उप देशिसल्पट्टिदुदरि॰द, कर्तव्यतां - माडिये तीरबेकॆंब इतिकर्तव्यताभाववन्नु दृढयित्वा - सम‌नॆ माडि, अनर्गत ज्ञानतया - आत्मज्ञानवन्नु ऒळकॊं डिरुवदरिंद, अव - ई करयोगक्केने ज्ञानयोगाकारतां - ज्ञानयोग साम्यवन्ने प्रदर्श - चॆन्नागि तोरिसि, हेगॆंदरॆ ज्ञानयोगदल्लि उंटागुव आत्मयाथात्म ज्ञानवु ई करयोगदल्ले उंटागि आत्मावलोकनवु भक्ति योगानुष्ठान समयदल्ले दॊरॆयबहुदॆंब भाववु सूचितवु. करयोगद स्वरूपवू तदा 8-अदर भेदगळू मत्तु, करयोगदल्लि, ज्ञाना॰शव च प्राधान्यं - ज्ञानभागक्केने प्राधान्यवू सह, उच्यते - हेळल्पडुत्तदॆ. ई नाल्कनॆय अध्यायदल्लि हेळल्पडुव, अंशगळु आरु. अवु यावुवॆंदरॆ :
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the third chapter, it has been shown with reasons that for an aspirant after mokga who is in contact with the prakrt, karma-yoga alone is what ought to be practised by him, on account of his having no qualification for Juana-yoga all at once and even in the case of one who is qualified for jñana-yoga, the practice of harma-yoga alone, pre- ceded by meditation on (the self) not being the agent (of any action) 15 better It has also been taught that especially in the case of a per on who 18 distinguished for his wisdom, karma-yoga, indeed, is what ought to be practised by him
+
+Now in the fourth (chapter) the necessity for the practice of this very karma-yoga is further confirmed on account of its having been taught at the very commencement of the age of (the present) Manu (ie, Manvantara) 163 for the uplift of the whole world And then in consequence of knowledge (of the self) being cluded under it, its having the form of juana-yoga is demonstrated Thereafter, the nature of karma-yoga, its varieties, and the importance of the element of knowledge in it are taught Also the truth about the incarnations of the Lord is incidentally stated 164
+
+**Notes:**  
+163 A day of Brahma the creator is called a kalpa and is equal to 4,320 million years This is divided into 14 equal periods, each presided over by a Manu The present Manu is the seventh in the kalpa and is known as Vaivasvata, He is a son of the sun god  
+164. It may be seen that Sri Ramanuja makes it deal with six topics instead of four, as in GS (8) "Incidentally, there is mention of His own nature (then) in regard to Larma (ie, karma yoga) (its) being other than karma (c, of the nature of jina), its varieties and the importance of (the element of) Jnana (in karma yoga) are taught in the fourth chapter" The additional two topics mentioned by Sri Ramanuja are confirming that karma yoga ought to be done and the nature of karma yoga The former merely clarifies the context in which the teaching about the nature of the Lord is given The varieties of karma-yoga cannot be taught without its essential nature being described
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the third chapter it was said that the aspirant who practise was subject to contact with Prakriti should not Jnaana Yoga as he is not qualified for it; also, even if he is qualified for Jnaana Yoga, Karma Yoga preceded by akarthratthvaanusandhaana 'contemplation on the self as not an agent of any action', is more effective. The one considered 'eminent as an example' should specially follow Karma Yoga.
+
+In the fourth chapter, for the deliverance of all beings, right in the beginning of Manu cra, the Karma Yoga was taught and therefore the need for it is confirmed. Since 'aathma Jnaana', the knowledge of the self is included in Karma Yoga, it (Karma Yoga) has Jnaana Yoga within its ambit. The nature of Karma Yoga with divisions and, Jnaanaamsha, the knowledge portion having prime importance, are also covered. The truth in respect of Lord's incarnations is also, by the way, spoken of by
+
+the Lord.
+</details>
 </details>
 </details>
 

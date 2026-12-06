@@ -56,6 +56,16 @@ Sloka 18.30 18.30
 
 ल्पट्ट काराकारगळ ज्ञानवु यावाग उंटायितो, आग भयाभ गळ ज्ञानवू, बंधमोक्षगळ नैजस्थितिय ज्ञानवू, उंटागुत्तदॆंब भाववु. ई सात्विक बुद्धिगॆ इवॆल्ला ज्ञानवू समुच्चय रूपदल्लि आवश्यकवु. प्रवृत्ति निवृत्ति धरगळ ज्ञान दिंद काराकारगळ ज्ञानवू, ई काराकारगळ ज्ञानदिंद भया भयज्ञानवू, ई भयाभयज्ञानदिंद बंधमोक्षगळ ज्ञानवू उंटागुत्तदॆंबुदु तात्परवु. हीगॆ विवेकिसि तिळियुव बुद्धिये सात्विक बुद्धियु, भयवु यावुदॆंदरॆ यावुद रिंद नावु भयपडतक्कद्दू अदु ; आदुदरिंद शास्त्रति वृत्तियु ऎंदु व्याख्यान माडल्पट्टितु ; सश्वेश्वरने इष्टानिष्ट फलदायकनादुदरिंद आतन निग्रहवे भय स्थानवु, अनुग्रहवे अभयस्थानवु ; निरतिशयवाद अनुग्रहवु मोक्षवे ; आदुद रिंद अभय शब्दवु ऎंदिगू भयविल्लदे इरुव अमृतत्ववन्नु सूचिसुत्तदॆ. ई श्लोकदल्लि बंधंमोक्षंच यावे ऎंदु हेळिरुवदरिंद बंधमोक्षगळ सद्भाववु हेळल्पट्टंतॆ तोरिबरुवदरिंद, बंधक्कॆ मिथ्यात वादवु कूडुव दिल्लवु. हागॆये मोक्ष शब्दवु बंधक्कॆ प्रतिद्वंद्वियागि उपयोगिसिरुवदरिंद श्री यति वररु सरि गम ऎंदरॆ बंधविम ऎंदे भाष्यवन्नु बरॆदिरुत्तारॆ. आदुदरिंद मोक्षवॆंदरॆ जीवात्मनिगॆ प्राकृत शरीर निगमवू अप्राकृत शरीर प्राप्तियू, मत्तु ज्ञान तिरोहितत्व निगमवू गुणाष्टक प्राप्तियू ऎंब भाव गळू तोरिबरुत्तवॆ. इदे परमात्म सायुज्यवू, परिपूर्ण परब्रह्मानुभव स्थितियु ; इदु हिंदॆये “व मसाधर मागत: ः” (गी, १४-२) ऎंबल्लिये उपदिष्टवु. आगुदरिंद इरु हेळुव स्वरूपैक्य, पाषाण समानावस्थॆ नित्य विभूतिय अभाव इवे मॊदलाद नानाविधगळाद अभिप्रायगळॆल्लवू समंजसवल्लवु. योवेत्ति ऎंदु हेळिरुवदरिंद मनुष्यवर्गक्कॆ इवुगळन्नॆल्ला विवर्शिसि तिळियुव विवेकज्ञानवु स्वामिदत्तवागि इवनिगॆ उंटॆंबुदू सूचितवु. इंतह कृपानिधिय अनुग्रहवु ई मनुष्यनिगॆ इल्लदिद्दरॆ इवनु तिळियुवदॆंबुदु असाध्यवु. इंतह तिळियुव शक्तियन्नू कॊट्टु सात्विक बुद्धि वृदियिंद तिळि यदे होदरॆ अंतवने दुरदृष्ट नॆंबुदू सूचितवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+30 That judgement, O Arjuna (Pärtha) which discerns (the works prescribed for) the active life and (for) the life of renunciation, what ought to be done (in connection therewith) and what ought not to be done, what causes fear and what assures freedom from fear, and what is bondage (in sameära) and what is deliverance (therefrom)-that (judgement) s characterised by the sattva
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** [Ch.18: Text 30-331 That intellect ( Buddhi which correctly determines activity and renunciation as to what ought to be done and what ought not to be done , what is fear and fear- lessness, bondage and release that Buddhi is Saatthvika.
+</details>
 </details>
 
 **कार्याकार्ये** -- सर्व-वर्णानां प्रवृत्ति-निवृत्ति-धर्मयोर् अन्यतर-निष्ठानां देश-कालावस्था-विशेषेषु "इदं कार्यम्, इदम् अकार्यम्" इति च या वेत्ति;
@@ -86,6 +96,18 @@ Further, such a Buddhi is capable of distinguishing between what ought to be don
 
 तौ उभौ यथावस्थितौ या बुद्धिः वेत्ति, - In the next sloka raajasa is told as अयथावत् प्रजानाति. So here it is specifically told as यथावस्थितौ वेत्ति in order to rule out raajasa and taamasa. कार्याकार्ये – These terms denote the drushta and adrushta vyaapaara useful for the primary karma. They also denote what is possible and what is not possible as told, शरीरे बलमायुश्च वयः कालं च कर्म च । समीक्ष्य धर्मवित् बुद्ध्या प्रायश्चि त्तानि निर्दिशेत्’ (बो.सू. 1-1-16), ‘देशं कालं तथात्मानम्’ etc. भयाभये – For those who have the wisdom of realities, bhaya and abhaya are caused by the all controlling Ishvara only. Following his orders which is shastra leads to abhaya and transgressing it leads to bhaya. Bhagavan said earlier निग्रहः किं करिष्यति – शास्त्रस्य निग्रहः किं करिष्यति – purvajanma vaasanas are so strong that they pull one in all directions. One should focus on increasing satva guna so that the buddhi needed for following shastra can be developed. That will lead to abhaya.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+By the active life is meant the ritual and conduct which con- stitute the means for worldly prosperity By the life of renunciation 18 meant that which constitutes the means for final release That judgement which discerns both these as they are which knows what ought to be done and what ought not to be done, that is, (knows) in respect of persons of all castes, who are devoted to one or other of the duties of active life and of the life of renunciation, having regard to particular places, times and circumstances, "This is what ought to be done and this 18 what ought not to be done", (which knows) fear, that is, the transgression of the fastras as the cause of fear, and obedience to them as the cause of freedom from fear 888 and which knows bondage and deliverance, that is, the true nature of samsăra and the true nature of getting out therefrom --that judge- ment (which comprehends all these) is characterised by the sattva
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Dharma which is means for worldly prosperity and that which is means for release; Saatthviki - buddhi, which knows both these, is capable of discriminating what ought to be and what
+
+not ought to be done by persons of different varnas. Such a Buddhi cognises what is violating the shaastras as being the cause of fear and observing the shaastras as the cause of fearlessness.
 </details>
 </details>
 
@@ -137,6 +159,17 @@ It enables one to distinguish between bondage and release, the true nature of Sa
 
 Sloka
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+888 Bhaya' is here understood as that which causes fear and ' abhaya' as that which assures freedom from fear To the knowers of truth only the Lord can be the source of both fear and freedom from fear Hence the explana- tion that fear is caused by violation of His commandments and freedom from fear assured by obeying them (T C). Dharma' is here taken as the means for securing steady adherence to the active life or the life of renunciation (T C)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It helps distinguish bondage and release, nature of samsaara and 'deliverance from it'. Such Buddhi is Saatthvika (30).
 </details>
 </details>
 </details>

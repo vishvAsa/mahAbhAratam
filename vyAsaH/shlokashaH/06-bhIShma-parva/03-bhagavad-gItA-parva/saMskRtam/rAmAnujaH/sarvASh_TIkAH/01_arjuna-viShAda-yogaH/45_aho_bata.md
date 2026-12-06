@@ -40,3 +40,15 @@ Alas! Coveting possessions and enjoyments, 'tis strange that we thought of commi
 
 ऎंब श्री भगवद्गीतॆ, गीताभाष्यगळ अर्थ तात्पर्यगळल्लि प्रथमाध्यायवु समाप्तवादुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Pity, though possessed of intelligence we have set our mind on committing a great sin in that due to lust for throne and enjoyment, we are ready to kill our own kith and kin.
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>

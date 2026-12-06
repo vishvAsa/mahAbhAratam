@@ -71,6 +71,18 @@ By those whose minds rest in ealness with regard to all selves in the aforesaid 
 
 संसार दॆशॆयल्ले उपाय साधनानुष्ठान दॊरॆयल्ले इरुवदरिंद, संसार संबंध केशगळाद सुखदुःखानुभवगळु जयिसल्पट्ट वॆंब तात्पर्यवु प्रकृति संबंधविन्नू तप्पदे इद्दरू विषयानुभव केशगळॆल्ला तप्पिद वॆंब भाववु ; तै४ - आ र्कयोगिगळिंद संसारवु जितवायितॆंदु हेळिदरु, ऎंतह कर्मयोगिगळि॰द जितः ऎंदरॆ हेळुत्तारॆ. योपां - याव कर्म योगिगळिगॆ उत्तरीत्या हिंदिन श्लोकदल्लि हेळिद नीत्या ऎंदरॆ देहयुक्तवाद बद्ददॆरॆयल्लि ऎल्लरू समवॆंदल्लदॆ देहवि युक्तदॆरॆयल्लि आत्मरुगळु स्वरूपतः स्व वतः समरॆंदु हेळिदमेरिगॆ, मनः मनस्सु, सषु आत्मसु - समस्त आत्मरुग इल्ल, साम्य - स्वरूपतः जि -काकाररया समवॆंबुव बुद्धियल्लि, स्थितं अभ्यासमूलक माडुव अनुसंधानदिंद स्थिरवागि निंतितो, अ॰तवरिंद स॰स रवु जयिसल्पट्टितॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 Even now creation is conquered by those whose mind is established in equality For the brahman (or the individual self), when unsullied (or free of contact with the prakrts), as the same everywhere. Therefore, they abide in the brahman (ie, realise its sameness everywhere)
+
+By those whose mind is established in equality in respect of all selves in the manner described--by them, even now, even at the stage of practising the means, creation is conquered, that is, samsara 18 overcome For, when unsullied, the brahman is the same every- where For, indeed, the thing, self, when in a state of freedom from the impurities arising from contact with the prakrts, is the same everywhere as the brahman 25 If they are established in the equality of all selves, they indeed abide in the brahman. And abidance in the brahman is certainly the conquest of samsara The morning is that those who meditate on the equality of all selves, on account of their having the sole form of knowledge, are, indeed, emancipated (from samsāra)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Even here the samsaara is conquered by those whose minds are established in sameness; for the Brahman (the individual self when untouched by Prakriti is the same everywhere So they are already established in Brahman
+</details>
 </details>
 
 **निर्दोषं हि समं ब्रह्म** -- प्रकृति-संसर्ग-दोष-वियुक्ततया समम् आत्म-वस्तु हि ब्रह्म।
@@ -91,6 +103,11 @@ For the Brahman is of the same nature everywhere when uncontaminated. The meanin
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि उक्करीत्या ऎंदु हेळरुवदरभिप्रायवेनॆं दरॆ, कॆलवरु हेळुवहागॆ विद्या विनय संपन्ननू कृपाकन शरीरदिंदिरुवा गले समवॆंबर्थवु सरियल्लवॆंबुदन्नु तिळिसुवदक्कागि हागॆ प्रयोगवु. प्रकृति वियुक्तदॆशॆयल्लि स्वरूपतः मात्र समरेविना देहगळॆंदिरुवाग ज्ञानसच तारतम्यदिंद समरल्लवॆंब भाववु. आदरॆ अत्मस्वरूपानुसंधानवीग कयोगिगॆ विहितवादुदु ; इदरिंदले संसारवु जयिसल्पडुत्तदॆ. हीगिरुवाग आत्म समत्व ज्ञानवु हेगॆ उपकारकवु ? ऎंदरॆ उत्तरार्धदिंद उत्तरवन्नु हेळुत्तारॆ. निरो षं हि समंब्रह्म ऎंदरॆ प्रकृति संसर दोष वियुक्ततया समप्रकृतिय संबंधरू पदोषवु कळॆदु होगुवदरिंद समवाद, आत्मवन्नु हि ब्रह्म आत्म वस्तुवल्लवे, ब्रह्मशब्द वाच्यनाद जीवात्मनु ?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those considering all selves to be equal - 'ihaiva'-conquer samsaara while practising the 'means' for it; 'Nirdosham hi samam brahma'- the 'substance of self' free from impurities of Prakriti is alike everywhere (that being Aathman or Brahman).
 </details>
 </details>
 
@@ -149,6 +166,11 @@ Those who contemplate on the sameness of all selves, because of their having the
 
 5 . कर्कवन्नू मुंदिन वाक्य दिंद निगमन माडि हेळुत्तारॆ * त्मसु - 8'न तरुगळल्लि, ज्ञानैकाकार तया - ऎल्ला आत्मर स्वरूपवू ऒंदॆ रूपवागिरुवदरि॰द, साध्य मेवानुसंधधानाः - आत साव ऎ. गुस धान माडुववरु, मुत्ता एनेत्यर्थ8 - मुक्तरिगॆ समानरे सरि विजय तायप्प, प्रकृतिवियुक्तनाद आत्मनु नस्वरूपन ; ज्ञानगुण कनु; हागॆये ऎल्लर आत्म स्वरूपवु स्वभाववॆंदु हीगॆ आत्म समतवु तोरिबंदरॆ आस्ट्रे तर विषयगळल्लि ममतॆ इल्लदॆ, आत्म स्वरूपवन्ने अनुसंधान माडुत्ता, आद आदरॆ आडिसुत्ता इरुवनादुदरिंद मुक्ततुल्यनागुवनॆंब तात्पर्यवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Establishing oneself in Brahman means conquering Samsaara - such an one meditates on equalness of all selves and is liberated (19).
+</details>
 </details>
 
 येन प्रकारेणावस्थितस्य कर्म-योगिनः समदर्शन-रूपो ज्ञान-विपाको भवति, तं प्रकारम् उपदिशति --
@@ -163,6 +185,15 @@ Sri Krsna now teaches that mode of life by following which the maturity of knowl
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 जीव व्यक्तिय उसिगळ वॆंब तात्पर्यवल्लवु. इदे जीवन्मुक्तियादरॆ, अ॰तवनिगॆ सरसवु हेगॆ ? बेरॆ भगवल्लि इकवु एतक्कॆ? आदुदरिंद अमृत इह भवति ऎंब पुत्रि मैमुच्चि नगुत्तानॆ बर्थवे उचितवु, अदे ई श्लोकदल्लि हेळल्पट्टितु. भाषावतारिकॆय अर्थवु :- हिंदिन लोकदल्लि कर्मयोगिगुंटागुव चिक्क काद ह सनात स्वरूप सावज्ञानवु आवश्यकवॆंदु हेळल्प तं. आतपनु सूक्त तुल्यनागिरुवनॆंदू हेळल्पट्टितु. हीगॆ समदर्शित्व बुद्धियु रागबेकाद कर्मयोगियु हेगॆ इरतक्कदॆ बुदु मुंदिन श्लोकदल्लि उडबेति समय अवतारिकॆयन्नु दयवालिसिरुत्तारॆ. हागॆ इरुववनीग मुनिगॆ नमाननॆंबदु भववु. येन प्रकारेणावतस्य करयोगिनः- याव पददिदिरुव कर्मयोगिगॆ, समदर्शनरूपवाद जनविषाकः - जन सरिप, भ व ति - उ॰टागुत्तदो, त, प्रकारम पदिशति - आपकार वन्नु श्रीकृष्ण भगर्वारवरु उपदेशिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The manner of life by observing winch the ripening of knowledge in the form of equality of vision comes to one practising karma-yoga- that manner of life Ho (Sri Krsna) teaches here
+
+**Notes:**  
+244 They have almost attained salvation, and the vision of equality gives them a bliss only a little less than the supreme beatitude  
+245 The individual self is called the brahman hore, as in its pure state it 18 similar to the Supreme Brahman
 </details>
 </details>
 </details>

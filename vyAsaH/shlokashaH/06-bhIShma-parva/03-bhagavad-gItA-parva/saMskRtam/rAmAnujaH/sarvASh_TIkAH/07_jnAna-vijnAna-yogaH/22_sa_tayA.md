@@ -79,6 +79,18 @@ Thence, i.e., from the worship of Indra and other divinities, who constitute My 
 
 युक्तवु. कॆलवरु ततः ऎंबुदक्कॆ आ देवतॆगळिंदले ऎंदु अर्थ माडिरुत्तारॆ, मुंदॆ मदैव विहिर्ता ऎंबुदरल्लि तोरिबरुव स्वारस्यक्कॆ कुंदकवु, आदुदरिंद मत्तनुभूतेनादि देवताराधनात् ऎंदु व्याख्यान माडिरु त्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+22. In association with that farth, he attempts the worship of that (manifestation) and thenoe obtains the objects of (has) desire, they are in fact bestowed by Me alone
+
+He, in association with that uninterrupted faith, attempts (1 e, performs) the worship of Indra and other gods Thence, that is, from the worship of Indra and other gods who are My manifestations, he obtains indeed the objects of desire covered by him, which are bostowed by Me alone Even though he does not know at the time of worship that gods like Indra, who are objects of worship, are only
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Endowed with such a faith, he endeavours to worship a demigod and through it has his desires fulfilled, which in reality are granted by Me.
+</details>
 </details>
 
 यद्यप्य् आराधन-काले इन्द्रादयो मदीयास् तनवः, तत एव तद्-अर्चनं च मद्-आराधनम् इति न जानाति,  
@@ -117,6 +129,16 @@ them who do not have the knowledge that the gods are all your body etc. the frui
 ततः ऎंदरॆ आ निमित्तवागि ऎंबर्थवे इल्लि उचितवु, ननगॆ शरीरवाद इंद्रादि देवतॆगळ आराधन निमित्तवागि तानेव हि स्वाभिलषिर्ता कार्मा अवरिगॆ बेकाद आ इष्टार्थगळन्ने, मदैव विहिर्ता नन्निंदले कॊडल्पट्टवु गळन्नागि, लभते - हॊंदुवनु, आराधन काले - पूजिसुव कालदल्लि, आराध्यॆन्नादयो मदीयानवः - आराधिसल्पट्ट इंद्रादिगळू नन्न शरीरवॆंदू, तत एव - आ कारणदिंद, तदनं - अवरुगळन्नु अग्निसोण वादरो, मदाराधनमिति - नन्न आराधनारूपवादुदॆंदू, यद्यपि नजा नाति-यद्यपि तिळिदवनल्लवु, तथापि - हागादरू, वस्तुतः - वास्तववागियू, तस्य मदाराधनत्वात् अदु नन्न आराधनरूपवादुदरिंद, आराधकाभिलषितं आराधिसिदवन इष्टार्थवन्नु, अहमेव विदधामि - नाने उंटु माडुवॆनु, कॊडुवॆनु. मूलदल्लिरुव “ हि ” बेरे पदवागियू र्ता ” ऎंबुदन्न बेरे पदवागियू माडिदरेनॆ सरसवु ; ऒंदे पदवागि हिर्ता ऎंदु माडु वदु अष्टु स्वारस्यवल्लवु; भक्तनु अन्यदेवतॆयन्नु कर्मवासना मूलक कोरुवदॆल्ला हित हेगागुत्तदॆ ? प्रत्युत अहितवागिये परिणमिसबहुदु. आदुदरिंद प्रकरणविरुद्दवु. मुंदॆये “ अन्नवत्तु फलंतेषां ” ऎंदु निंदितवादुदु, हित वादुदु हेगॆ? आदरॆ अवनु ऎनन्नु कोरुत्तानो अदन्ने ताने कॊडतक्कद्दु. आदुदरिंद र्ता ऎंब तच्छब्दवे न्यायवु. आ कारणदिंद व्याख्यानवु तानेव हि स्वाभिलषितं ऎंदु माडल्पट्टितु. आदरॆ आ उपासकनिगॆ इंद्रादिगळु भगवंतन शरीरवॆंदु तिळियदु, आदरू अवरुगळन्नु आराधिसिदरॆ नानु अवुगळन्नु कॊडुवदक्कॆ कारणवेनॆंदरॆ, अवरुगळिगॆ ज्ञानविल्लदिद्दरू आ इंद्रादिगळु नन्न शरीरवॆंबुदु ननगॆ तिळियुवदादुदरिंद नाने कॊडुत्तेनॆ. नानु करुणार्द हृदयनादुदरिंद आ आराधकन इष्टार्थवन्नु सल्लिसदे होदरॆ तनगॆ इष्टवादुदर प्राप्तिगागि अधर्मगळल्लि प्रवर्तिसबहुदु. अदक्कागि अवुग ळन्ने नाने कॊडुत्तेनॆंब भाववु. आगलि हीगॆ अन्यदेवताभजनदिंदले भक्तन कोरिकॆगळन्नु नीने कॊडुवदरिंद ऎल्लरू अन्यदेवतॆयन्ने भजिसलि, निन्नन्नु आराधिसबेकॆंब आवश्यकतॆ एनु ? मोक्षार्थिय कूड अन्यदेवतॆयन्ने प्रार्थि सलि, आगलू नीने कॊडुववनागु, ऎंबाक्षेपवु बंदीतॆंदु भाविसि, तन्निवार णार्थवागि श्री कृष्ण भगर्वारवरु मुंदिन श्लोकद मूलक अ॰तह शस्त्रागळन्नु निवारिसुत्तारॆ. मेलिन ऎरडु श्लोकगळल्लि हेळल्पट्टिदुदु तनगॆ शरीरगळाद इंद्रा दिगळ उपासनॆयु ; आ उपासनॆयल्लि इंद्रादिगळु शरीरवॆंदु तिळिदु नन्नन्ने उपासिसिदरॆ आग पुनरावृत्तियिल्लद मोक्षवु लभिसुत्तदॆंदु मुंदॆ हेळुत्तारॆ. २१.
 
 सप्त ध्यायवु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+My manifestations and that worshipping them is My worship-still, because this worship is in truth My worship, I alone bestow what 18 desired for by the worshiper 30
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Obstacle-free he worships these demigods and they have their desires fulfilled but he does not know the fruits are granted by Me ; neither does he know deities like Indra form My body and worship to them is worship to Me (22).
 </details>
 </details>
 </details>

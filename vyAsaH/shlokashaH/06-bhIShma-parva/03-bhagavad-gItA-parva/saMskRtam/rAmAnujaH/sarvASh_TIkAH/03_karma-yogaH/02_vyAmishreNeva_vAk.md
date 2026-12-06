@@ -42,6 +42,16 @@ title = "02 व्यामिश्रेणेव वाक्येन"
 एतेन कारुणिकत्वात् त्वं तावन् न मोहयसि,  
 अहं तु मन्दो मुह्यामीत्य् उक्तं भवति।  
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+2 It seems as if, by deliberately confused language, You bewildered my intellect Tell me the one (course of action) by which I may make certain (what is to be done) and attain bliss
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** You are confusing my mind with seemingly involved expressions which contradict one another; tell me decisively the one discipline by which I may obtain the highest good.
+</details>
 </details>
 
 
@@ -61,6 +71,18 @@ For, firm devotion to knowledge which forms the means for the vision of the self
 व्यामिश्र-शब्दाभिप्रेतं व्याघातं तत्-प्रकारं चोपपादयति तथा हीति। तद्-विपर्यय-रूपं कर्म तस्याः कथं साधनं,  
 तद्-विरुद्धं च कथं तद्-अर्थिना कर्तव्यम्  
 इति व्याहति-द्वयम् इहाभिप्रेतम्।  
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+"Therefore it appears (to me) as if You bewildered me by means of confused language 103 For in regard to steadfast practice of medi- tation which constitutes the means for seeing the self and is of the nature of cessation from the activities of all the senses, the sentence
+
+Work which is of a contrary nature to it (18) the means (thereto) do that alone, is contrary and confused 104 Therefore tell me a sentence enjoining one thing only which is unconfused by nature and by which sentence I may become certam of the course to follow and attam bliss
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+You seem then to confuse me with contradictory statements - first, 'jnaananishte' is the means for the vision of self, which calls for cessation of sense activities, while on the other hand You prescribe action which runs counter to it.
 </details>
 </details>
 
@@ -104,6 +126,18 @@ Therefore tell me clearly the path following which I can take a determined cours
 अतो ऽर्जुनस्यैव निश्चयाकाङ्क्षा,  
 ततश् च निश्चित्य श्रेयः प्राप्नुयाम् इत्येवान्वयः।  
 निश्चय-सापेक्षं सन्दिग्ध-विषयम् आह — अनुष्ठेय-रूपम् इति।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+103 Sri Ramanuj wishes to make it clear that Arjun is not so much charging Sri Krsna with confusing him, as blaming his own folly for getting confused  
+104 The confusion and contrariety may be made clear by two questions which Arjuna may be supposed to have in his mind (1) How can work which 1s the opposite of meditation be helpful to it (11) How can it be obligatory on the part of one desirous of meditation to do something opposed to it dri Sankara traces Arjuna's perplexity to his inability to choose between jana and harma in this view, Arjuna asks Sri Krsna to tell him which he has to follow
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Hence tell me definitely which path I should take to win the Supreme Being' (2).
 </details>
 </details>
 </details>

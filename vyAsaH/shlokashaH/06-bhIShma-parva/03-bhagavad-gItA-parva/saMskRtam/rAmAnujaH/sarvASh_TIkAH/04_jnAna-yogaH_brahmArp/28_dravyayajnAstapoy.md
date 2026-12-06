@@ -78,6 +78,20 @@ Gods by earning the material needed in the righteous manner. Some engage in dona
 
 उत्सवादिगळन्नु नडॆसुवदु मॊदलादवु द्रव्य मूलक नडॆयुव अर्चनॆगळु, इंतवुगळु मात्र इल्लि हेळल्पट्टवॆंबुदरिंद पौनरुक्तियिल्लवु, केचिच्च - इन्नु कॆलवरादरो, तपो यज्ञा ऎंदरॆ कृष्ण चांद्रायण उपवासमॊदला दवुगळल्लि निष्ठॆयन्नु माडुववरु, योगयज्ञाश्चापरे ऎंदरॆ कॆलवरु पुण्य तीर्थ पुण्यस्थळगळ प्राप्तिगळल्लि निष्ठॆयन्नु माडुववरु; हीगॆ अर्थमाडलु कारणवेनु ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+28 Self-controlled and of accomplished vows, there are those who perform the sacrifice of material objects, those who perform the sacrifice of austerity, similarly others who perform the sacrifice of union (with sacred places and shrines), those who perform the sacrifice of studying the scriptures and those who perform the sacrifice of knowledge (of the meaning of the scriptures)
+
+Some karma-yogins are performers of the sacrifice of material objects Some engage themselves in worshipping the gods after earning material objects justly Some engage themselves in making gifts, some in sacrifices, some in making oblations into the sacred fire All these are performers of the sacrifice of material objects Some perform the sacrifice of austerity. They devote themselves to krochra, candrayana, 202 fast and simular things
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Having accepted strict vows and of firm resolve, others perform sacrifice with material possessions; others through austerities or Yoga; Yet others in the form of scriptural study and knowledge.
+
+Some Karma Yogins conduct 'dravya yajna' meaning, perform worship with the honestly - earned money, others do charity, yet others in oblations in sacred fire-all these have material objects as their outcome.
+</details>
 </details>
 
 केचित् **तपो-यज्ञाः** कृच्छ्र-चान्द्रायणोपवासादिषु निष्ठां कुर्वन्ति।
@@ -126,6 +140,11 @@ Others perform the sacrifice of Yoga. Some devote themselves to making pilgrimag
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 साधारणवागि योगवॆंदरॆ उपासनॆ ऎंदर्थवागुत्तदॆ, आ अर्थ वन्नु हेळबेडवो? ऎंदरॆ कारणवन्नु तिळिसुत्तारॆ, इह - ई श्लोकदल्लि, योगशब्दवु कर्मयोगगळ निष्ठाभेदप्रकरणात् - निष्ठाभेदगळन्नु हेळुव प्रकरणवादुदरिंद, तद्विषयः - पुण्यस्थळादि प्राप्तियन्नु बोधिसुवंताद्दु, इल्लि योग शब्दवु प्राप्ति ऎंबर्थदल्लि प्रयोगिसल्पट्टिरुत्तदॆयादुदरिंद भगव ताप्तियु, पुण्य स्थळगळल्लि उंटागुवरु बोधिसल्पट्टितॆंदु व्याख्यानमाडिरु त्तारॆ. हीगॆ व्याख्यानमाडलु इन्नॊंदु कारणवू उंटु. श्री यामुने यरु गीता सण्ण ह २३नॆय श्लोकदल्लि कर्मयोगवु यावुदॆंदु निरूपि सुव संदर्भदल्लि, “करयोग पर्थदान यज्ञादिसेवनम्” ऎंदु हेळि रुवदक्कनुसारवागि दान यज्ञवन्नु द्रव्य यज्ञदल्ल, तीर्थसेवनवन्नु ई योग यज्ञदल्लि सेरिसि व्याख्यानमाडिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Others per-
 </details>
 </details>
 
@@ -176,6 +195,18 @@ Karmayoga.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 केचित् . इन्नु कॆलवरु स्वाध्यायाभ्यास पराः - वेदाध्ययनद अभ्यासदल्ले आसक्तरागिरुववरु केचित् - इन्नु कॆलवरु, तदर ज्ञानाभ्यासपराः - वेदार्थज्ञानद अभ्यासदल्लॆ निरतरागिरुववरु, स्वाध्यायज्ञानयज्ञाश ऎंबल्लि स्वाध्याय यज्ञवॆंदू, आ स्वाध्यायद ज्ञानयज्ञवॆंदू, द्वंद्व माडि अर्थवन्नु बरॆदिरुत्तारॆ, स्वाध्या यदज्ञानवॆंदु अर्थमाडिदरॆ स्वाध्यायाध्ययनवन्नु व्यवच्छेदिसि अर्थ हेळिद हागागुत्तदादुदरिंद सरियल्लवॆंब भाववु. ई मेलॆ हेळिद कर्मयोगिग ळॆल्ला, यतयः - ऎंदरॆ यतन शीलरु मत्तु संकितव्रताः ऎंदरॆ दृढ स बृरू आगिरुत्तारॆ ; यति शब्दक्कॆ यत्याश्रवि ऎंबर्थवु साधारणवागिद्दरू, इल्लि अप्पस्तुतवागि, ऎल्ला कर्मयोगिगळिगू अन्वयिसुवदु युक्तवादुद रिंदलू हागॆ अर्थमाडिरुत्तारॆंदु श्री निगमांत देशिकरवरु अभिप्राय पट्टिरुत्तारॆ. ॥२८॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+form the sacrifice of umon They devote themselves to reaching sacred waters and sacred places Here the word yoga', as the context is about the divisions of the discipline of karma, relates to it 203 Some others are devoted to the repeated study of the scriptures Some others are devoted to learning their meaning They are (all) yatayah, devoted to the practice of self-restraint, and of accomplished vows, that is, men of firm resolve
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Others do 'tapoyajnaah', meaning, devote themselves to Kracchra, Chaandraayana, fast etc; some others go on pilgrimages and yet others engage themselves in 'Vedaabhyaasa', - recitation and learning the meaning of Vedic texts.
+
+Devoted to the 'practice of self-control and strict vows', they are known as 'men of steady resolution' (28).
 </details>
 </details>
 </details>

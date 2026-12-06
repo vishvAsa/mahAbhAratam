@@ -68,6 +68,20 @@ o grief. आत्मैव हि – meaning the mind only is a dear friend or
 
 आत्मना ऎंदरॆ मनसा, ऎंतह मनस्सिनिंद ऎंदरॆ, विषयाननु षन मनसा - विषयगळल्लि संबंधिसद मनस्सिनिंद, आत्मान मुद्धरेत् - आत्मावन्नु संसारसागरदिंद ऎत्ततक्कद्दु. तद्विपरीतेन मनसा -अदक्कॆ विरुद्ध वाद ऎंदरॆ, विषयगळल्लि सक्तवाद मनस्सिनिंद, आत्मानं नावसादयेत् - आत्मा वन्नु केश पडुवहागॆ माडतक्कद्दल्लवु. इल्लि आत्मना ऎंबुव तृतीयॆयिंद करणवु बोधितवागुवदरिंद अंतरिंद्रियवाद मनस्सिनिंद ऎंदु अर्थमाडिरु त्तारॆ. अदेनु मनस्सिन विषयदल्लि उपदेशवु ऎंदरॆ हेळुत्तारॆ. आत्मव ऎंदरॆ, मन एव - मनस्से, ह्यात्मनो बंधुः - आत्माविगॆ बंधुवष्टे; अदु परिशुद्धवागि तन्न स्वाधीनदल्लिद्दरॆ बंधुवागुत्तदॆ. ईतनिगॆ मनस्से परम हितवन्नुंटुमाडुव बंधुवागियादरू आगबहुदु. तुंबा प्रबल वाद शत्रुवादरू आगबहुदु आदुदरिंद एव कारवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+5 One should uplift the self by means of the mind and should not cause the self to sink down.
+
+For the mind alone 18 the friend of the self and the mind alone is the enemy of the self
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** One should lift the self by his own mind and not degrade oneself; the mind alone is one's friend and his enemy as well
+
+The Lord elucidates this further - 'Aathmanaa' - one should raise or lift the self through one's mind unattached to sense - objects; one should not allow the self to sink through a mind which is 'contrary' to it.
+</details>
 </details>
 
 **आत्मैव** मन एव **ह्य् आत्मनो बन्धुस्**, तद् एव **आत्मनो रिपुः।**
@@ -97,6 +111,20 @@ The sense organs and mind which are inert have so much power that they can drag 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हॊरगिन बंधुगळु. यारू मनस्सु माडुव परम हितवन्नु माडलाररु. मनस्सिगॆ निरतिशय मोक्षसुखवन्नु कॊडिसुव शक्तियुंटु. इतररु यारू इंतह पुरुषार्थ गळन्नु कॊडिसुव शक्तियळ्ळवरल्लवु. गुरुगळल्लवो? ऎंदरॆ गुरुगळू कूड. मनस्सिन मूलकवे कॊडिसबल्लरु. हागॆये मनस्सु कर्मपरिपाकदिंद परिशुद्ध वल्लदे होदरॆ अदु माडुवष्टु अनर्थवन्नु इन्नु यारू माडलाररॆंबु भाववु अदरिंदले, आत्मव ऎंब अवधारणवु. तदेव - आ मनस्से, आत्माविगॆ रिपुः- विषयासक्ततॆयिंद चंचलवागि अपरिशुद्धवागि दुष्टवादुदागि शत्रुवागुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+By means of the atman, that is, by means of the mind-a mind which has no lingering attachment for sense-objects-one should uplift the self One should not cause the self to sink down by means of a mind which is of the opposite kind (1 e., a mind which has lingering attachment)274 For the atman alone, that is, the mind alone, is the friend of the self, and it alone is the enemy of the self
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Aathmaiva - isn't mind itself the friend of the self?, but it can also be its foe. [Figuratively, in the ocean of samsaara, self is like an object susceptible to sink- "attachments of the mind to some objects' causes the sinking.
+
+In Jnaana Yoga it is possible to keep away from them.
+
+With attachments a mind is the foe and 'without them' it's a friend] (5).
 </details>
 </details>
 </details>

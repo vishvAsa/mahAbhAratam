@@ -49,6 +49,18 @@ When he perceives that 'all acts are performed by the Prakrti' in the manner pre
 
 याद देहदिंद माडल्पट्टवु ऎंदु, यः पश्यतियावनु विवेक बुद्दियि॰द अरियुव, तथा-हागॆये, आत्मानं आत्मवन्नु, ज्ञानाकार मकारंच- ज्ञानस्वरूपनॆंदू, स्वतः तनगॆ कत्वविल्लदुदरिंद तानु कण्णा ऎंब भावनॆ यिल्लदवनागियू, आदरॆ तानु सल्पिसि, प्रयत्निसि नडॆयुत्तदल्ला ऎंदरॆ, प्रार कानुगुणवागि प्रकृतिये ऎल्ला प्रवृत्तिगू कारणवॆंदू, तानु ज्ञानाकार नादुदरिंद तानु अवुगळिगॆ कारणवागलारनॆंदू सह, यः पश्यति - यावनु विवेक बुद्दियि॰द तिळियुवनो, इदर तात्पर्यवन्नु मुंदॆ व्यक्तवडिसुत्तारॆ, तस्य - अंतवनिगॆ, प्रकृति संयोगः - प्रकृतियॊंदिगॆ संबंधवु ऎ॰दरॆ ई : क्षेत्र प्राप्तियू तदधिष्ठानं - आ क्षेत्रवु तनगॆ इरलु आश्रय वागिरोणवू, तज्ञन सुखदुःखानुभव - अदरिंद उंटागुव सुखदुःखानुभवगळू सह, कररू पाज्ञान कृ तानीति च - प्रारब्ध कर्मरूपवाद अज्ञानदि॰द माडल्पट्ट वॆंदू सह, यःपश्यति यावनु हीगॆ विवेकिसि तिळियुत्तानॆ, सः - अंतवनु, आत्मानं - आत्मावाद तन्नन्नु, यथावदवतं - यथावत्तागिरुव स्वरूपवन्नु पति - तिळियुवनु, ईतनु प्रकृतियि॰गबिडल्पट्टाग परिशुद्ध नागि ज्ञानस्वरूपनॆंदू, ईग पूल्वकर्मानुसारवागि तनगॆ क्षेत्र प्राप्तिय अदु तनगॆ अधिष्टानवू आयितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+29 He who sees actions universally as being done by the prakrts alone and the self similarly as not the agent, sees (the self as st 18)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** And he sees indeed, who sees all actions being performed in every way by Prakriti alone and that the self is not the doer The moment the man perceives the diversified existence of all beings as in the supreme being, and
+
+exactly opposite view, viz self seen as dissimilar by identifying it In 13. 20 it was stated that Prakriti is the 'agency' to the body and sense organs and all acts are undertaken by the Prakriti.
+</details>
 </details>
 
 **तथा आत्मानम् अकर्तारं** ज्ञानाकारं च यः पश्यति;
@@ -93,6 +105,20 @@ and that the self's conjunction with the Prakrti, Its direction of the body and 
 इल्लि जैनाकारं ऎंबुदक्कॆ ज्ञा ताकारं ऎंब पाठांतरवू उंटु, इ तह ज्ञानाकारनाद आत्माविगॆ इंतह हेय प्रवृत्तिगळेतक्कॆ ? ऎंब शा निवारण क्कागि, तस्य प्रकृति संयोगः इत्यादि भाष्यवु ; ईतन प्रारब्ध क नुगुणवागि सुखदुःखानुभवगळिगागि अ॰तह प्रवृत्तिगळु. इवु प्रकृतिय मूलक नडॆयुत्तवॆ. तानु अणुवागि ज्ञानाकारनादुदरिंद आ क॰चन प्रसार णादिगळिगू कूड असमर्थन.. आदरॆ संकल्प, प्रयतनादिगळिगॆ मात्रवे हेळु भूतनु, प्रवृत्तिगळॆल्ला क्षेत्रसंबंधवादुवे ऎंब भाववु. आतानिगॆ ई प्रकृति संबंधदिंदले, कर्म प्राप्तियु, अदरिंद ज्ञानतिरोधानवु, तन्मूलक क वासना, अदरिंद पुनर्जन्म, पुनर्दॆह प्राप्ति हीगॆ चक्राकारवागि परिभ्रमणवु ऎंब भाववू, हीगॆ आनादि विचित्र प्रवादवू सृष्टि मॊदलुगॊंडु इदु वरॆगू प्रवहिसुत्तले इदॆ ऎंबुदू, सूचितवु. हीगॆ आत्म याथात्म स्वरूप
 
 न उंटादरॆ, अ॰तह हेयसंबंधदिंद तप्पिसिकॊळ्ळलु यत्निसुवनादुद रिंद, यः पश्यति स पश्यति ऎंदु हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who sees all actions as done by the prakrts, in the manner explained in the statement, "The prakṛts is said to be responsible for agency in relation to the body and the sense-organs" (XIII-20) who sees accordingly that the self, being of the form of knowledge, is not the agent and who sees that its association with the prakrts, its ruling over the same and its experience of the pleasure and pain resulting from this are all brought about by ignorance in the form of karma-he sees indeed the self as it really 18.
+
+He
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+When one
+
+perceives that (i) since self is of the nature of knowledge, it is not the doer (ii) self, when united with Prakriti, Its directions to the body /experiences of pleasure and pain are due to ignorance of the nature of Karma, then alone he perceives self of pristine purity (29).
 </details>
 </details>
 </details>

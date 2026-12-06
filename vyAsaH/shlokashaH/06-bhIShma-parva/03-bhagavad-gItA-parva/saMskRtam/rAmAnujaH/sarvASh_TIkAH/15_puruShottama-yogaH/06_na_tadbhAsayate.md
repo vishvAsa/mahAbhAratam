@@ -56,6 +56,16 @@ www.sadgopan.org
 
 भाषार्थवु:-मुंदॆ ताम परमं मम वॆंदु हेळुवदरिंद त ऎंदरॆ आत्मज्योतिः ऎंब अर्थवु. मूलदल्लि हेळिरुव तत् ऎंब शब्दाभि प्रायवु ई ज्ञानदीप्तियिंद भासिसुत्तिरुव आत्याविगॆ इन्नु याव नमगॆ गोचरवाद ज्योति स प्रकाशकवल्लवॆंबुदन्नु सूचिसुवदक्कागियू, तत् ऎंदरॆ अत्यद्भुतवागि विलक्षणवागि प्रसिद्धवादुदॆंबदन्नु सूचिसुवदक्कागियू, त ऎंब शब्दक्कॆ आत्मज्योति ऎ॰दु व्याख्यान माडिदरु. आदुदरिंद जीवात्मपर वाद श्लोकव; परमात्मनॆंदु अर्थमाडलु साध्यविल्लवु, एकॆंदरॆ मुंदॆ मनु धाम ऎंदु षष्टि कारुवदरिंद ऎरडु पदगळु भिन्नार्थवुळ्ळवुगळॆंबुदु सिद्धवु. तत् ऎंदरॆ आत्मज्योतिः – आत्मरूपज्योतिस्सन्नु, न स भासयते - सूर्यनू प्रकाशिसलारनु, नशशाति - चंद्रन प्रकाशिसलारनु, न पाव कण्ण - अग्नियू प्रकाशिसलारन्नु सूरने प्रकाशिसलारनु ऎंदु हेळिद नंतर तन्मूलक ज्योतिस्सुळ्ळ चंद्राग्निगळु प्रकाशिसुवरे ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+6 That, after attaining which they do not return (to the world of samsara), 18 the supreme light(or the individual self in its pristine purity, and glory), belonging to (and ruled by) Me the sun does not sllumine s nor the moon, nor fire
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Neither the sun, nor the nor even fire can illumine that Supreme light ( the individual self) reaching which they return to this world; that is My Supreme Abode :
+</details>
 </details>
 
 ज्ञानम् एव हि सर्वस्य प्रकाशकम्।
@@ -120,6 +130,13 @@ External lights, however, are helpful only in removing the darkness which hinder
 
 ? हीगॆ ई ज्योतिस्सुगळु ई आत्मनन्नु प्रकाशगॊळिसलु शक्ति इल्लवादरॆ अदन्नु तिळियुव बगॆ हेगॆ ? ऎंदरॆ अदु स्वयं वेद्यवु, घटव हं जानामि ऎंबल्लि अस्मच्छबदिंद वेद्यनु आतनु. आदुदरिंद स्वयं प्रकाशनु, इदन्नु हेगॆ तिळियबहुदु ऎंदरॆ हेळुत्तारॆ, अदु स्वयं वेद्यवु, अह॰ अहं ऎंदु तोर.वंताद्दु. हीगिरुवाग एतक्कॆ अदु प्रकाश्यवल्लवु ? अदु नमगॆ प्रका शिसुव हागॆ माडिकॊळ्ळुव उपायवु यावुदु ?
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It is while dwelling in the senses of hearing sight, touch, taste and smell, as well as in the mind, that the self (jivaatma) enjoys the objects of senses.
+
+External lights can only eliminate the darkness between senses and objects - The sun cannot illumine the self, nor can moon and fire.
+</details>
 </details>
 
 अस्य च प्रकाशको योगस्  
@@ -166,6 +183,20 @@ ing unto Bhagavan.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎंब शस्त्रागळिगॆ उत्तरगळन्नु मुंदॆ तिळिसुत्तारॆ, अस्य च प्रकाशकॊयोगः- इंतह माहात्मियुळ्ळ जीवा त्मनन्नु प्रकाशिसिकॊडुवदादरो, यावुदु ऎंदरॆ, योग,जीवात्म याथात्म स्वरूपचित्रनदॊंदिगॆ भक्ति योगवु सूय्यादिगळल्लवु ऎंदु अवुगळन्नु व्यावरिसि हेळुवदक्कागियू शंका निवृत्तिगागियू, च शब्दवु. सूरादिगळु विषयगळन्नु प्रकाशगॊळिसुवदक्कॆ विरोधियु कत्तलॆयॆंदु हेळल्पट्टितु ; इदर प्रकाशक्कॆ विरो धियावुदॆंदरॆ हेळुत्तारॆ -तद्विरोधि चानादिकर - ई योगवु आत्मावन्नु नमगॆ प्रकाशिसुव हागॆ माडुवदक्कॆ विरोधियु अनादियागि बंद सांसारिक करवु पुण्य पाप रूप कविशेषवु ; इदु निवरिसि होदरेने आ योगवु प्रकाशकवागुत्तदॆ. अंतह अनादि करवु निवरिसि होगुव हागॆ माडुव उपा यवु यावुदॆंदरॆ हेळुत्तारॆ. तन्नि वरनं च . आ अनादि करवु निवरिसि होगुव उपायवादरो, भगवत् पत्ति मूल वसादि भगवंतनल्लि माडुव शरणागतिद्दारा उंटागुव गुण भोगगळल्लि संबंधविल्लदिरुव वैरा ग्यवे मॊदलादवॆंदु, उं - हिंदॆ हेळल्पट्टितु. इदरिंद आत्मा स्वयं प्रकाशवागि स्वयंवेद्यवादरू, प्रकृति संबंध प्रयुक्तवाद अनादिकरदिंद ज्ञानवु तिरोहित वागि, आत्मस्वरूपवु वेद्यवल्लवॆंदु हेळल्पट्टितु. शरणा गतिय माहातॆयिंद कण्मगळॆल्ला नाशवागुवदरिंद अदर दिव्य तेजोरूप स्वरूपवु वेद्यवागुत्तदॆंब तात्परवु. आदुदरिंद अदर निवत्रनवु ऎल्लरिगू एकॆ साध्यविल्लवु ऎंबुदक्कॆ समाधानवु हेळल्पट्टितु. इल्लि योग शब्ददिंद भक्तियोगवे हेळल्पट्टितु ; एकॆंदरॆ प्रकरणवु भक्तियोगवादुदरिंद ; इदू अल्लदॆ आत्मयाथात्म ज्ञानविल्लदॆ भक्तियोगवु अंकुरिसलारदुदरि॰दलू, योग वॆंदरॆ भक्तियोगवे हेळल्पट्टितु. ई प्रपत्तियु भक्तियोगार॰भ दॆशॆयल्लि अनादिकरगळॆल्ला निवृत्ति हॊंदुवदक्कागि माडल्पडबेकॆंदू, तन्मूलक वागि वैराग्यवु लभिसुत्तदॆंदू इदरिंद हिंदॆ हेळिदुदे अनुवाद माडि हेळ ल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The sun does not cause that light which is the self to shine, nor the moon, nor fire For knowledge is alone what causes everything to shine (and become revealed) External lights, however, are help- ful through destroying the darkness which prevents the contact between the sense (of vision) and the sense-objects But, of this (s.e the internal light which is the self), yoga (or concentrated meditation) Is the revealer Beginningless karma is the hindrance thereto It has been taught that its end is through non-attachment and other qualities which have their roots in self-surrender to the Lord That after attaining which they do not return, is the supreme dhaman, that is, the supreme light It 18 Mine it belongs to Me The mean- ing is that it forms a part (as an inseparable attribute) of Myself, being what is owned by Me Its supremacy 18 by reason of its being the illuminator of even the sun and such other luminous bodies.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Knowledge alone can illumine everything.
+
+Yoga or meditation can reveal the self, and Karma accumulated from beginningless time serves as the hindrance.
+
+Self-surrender or Prapatthi to the Lord through detachment can eliminate Karma.
 </details>
 </details>
 
@@ -237,6 +268,11 @@ The अंशत्व is not being a part of the essential nature of a partless
 
 इंद्रियगळू समस्त अचिद्विशिष्ट चेतनरू हॊरगॆ हॊरटु बरुत्तारॆ, तस्कोप निषत् सत्यस्य सत्यं आ परमात्मनिगॆ सत्यस्य सत्यं ऎंदु उपनिषत्तिन रह स्याथ: व, हेगॆंदरॆ जीवात्मनिगॆ स्वभाव विकारविद्दरू स्वरूप विकारविल्लदुदरिंद सत्यवु अदक्किंतलू स्वरूप स्वभाववॆरडरल्लू विकारविल्लदवनु सत्यस्य सत्यं ऎंदु हेळिसिकॊळ्ळुवनु” हीगॆ ई प्रमाणगळल्लॆल्ला अंश वॆंदु हेळिरुवदु विशे ष्यक्कॆ विशेषण भावदल्लि ऎंदु ग्रहिसतक्कद्दु, परमात्मनु विशेष्यवागि अ॰शियु, जीवात्मरुगळु अपृथक्षिद्ध विशेषणवागि अ॰शगळु, आदुदरिंद मुंदिन श्लोक रंभदल्लि ममैवांशः ऎंब प्रयोगविरुत्तदॆ. इदन्नु मनस्सिनल्लिट्टु ई भाष्यदल्लि “मद्विभूति भूतो ममा॰शः” ऎंब व्याख्यानवु. ई अभिप्रा यवे शारीरक सूत्रवाद “ अ॰शो नानाव्यपदेशात्” ऎंबधिकरणदल्लि, प्रकाशादिवत्तु नैवंपरः ऎंब सूत्रदल्लि (२. ३, ४५) स्थापितवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The self which is of the form of supreme light of knowledge reaching which, no one returns to this world, is a part of My Vibhoothi (glory).
+</details>
 </details>
 
 आदित्यादीनाम् अपि प्रकाशकत्वेन तस्य परमत्वम्।  
@@ -272,6 +308,16 @@ nnot illumine radiant sources of the form of knowledge.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 जीवात्मनु परमात्मन अ॰शवॆंदे एकद्रव्यद एकदेशदल्लिरुवदरिद अंशत्ववल्लवु, हागॆ अंशत्ववुंटॆंदरॆ परमात्मनल्लि जीव स्वभाव गत दोषगळु आरोपितवु. इन्नु हेगॆ ऎंदरॆ विशेष्यक्कॆ विशेषणदहागॆ अंशत्ववु. “एकॆ देश स्मित स्याग्न र्जॊता विस्तारिणी यथा ऎंदु हेळिरुव हागॆ अंशत्ववु. आदुदरिंद शरीर शरीरि भावदिंद अंशांति संबंधवु. “य आत्मनि तीर्थ.... यस्मात्मा ता शरीरं ऎंदल्लवे श्रुतियु हेळुत्तदॆ. परमंधाम ऎंबुदरिंद निरतिशय ज्योति सु ळ्ळद्दॆंदु हेळिदरु. अदर परमत्ववु हेगॆ ऎंबुदन्नु उपपादिसुत्तारॆ. त्यादिनामपि - सूरने मॊदलादवुगळिगू कूड, प्रकाशकन - प्रकाशक नागिरुवदरिंद तस्य - आ जीवात्मनिगॆ परमत्ववु ; अदु हेगॆंदरॆ उपपादिसु तारॆ.-आदित्यादीनि हि ज्योतिंषि-सूर्यने मॊदलाद ज्योतिस्सुगळादरो नज्ञान ज्योतिषः प्रकाशकानि - ज्ञान रूप तेजस्सुगळिगॆ प्रकाशकगळल्लवु. ज्ञान मेव - ज्ञानरूप तेजस्से, सत्व प्रकाशकम् - समस्तक्कू प्रकाश कवु. इल्लि तेजस्सिन परमत्ववु हेळिरुवदु आदित्य शशाङ्काग प्रेक्षयापरम हेळिदुदरिंद परमात्मरूप अप्रतिम परमतविरुव धामवन्नू व्यावर्तिसि हेळिदुदु ऎंदु भाविसतक्कद्दु. ॥६॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The sun and such other luminous bodies, indeed, are not illuminators of the light which is knowledge (ie, the self) Knowledge alone is the illuminator of all things
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+This light is such it can even illumine the sun, while sun's light is physical light - the sun cannot illumine 'the light of knowledge' (6).
 </details>
 </details>
 </details>

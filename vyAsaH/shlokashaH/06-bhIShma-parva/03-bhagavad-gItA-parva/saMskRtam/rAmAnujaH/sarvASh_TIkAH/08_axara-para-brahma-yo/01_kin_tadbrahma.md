@@ -26,6 +26,22 @@ title = "01 किन् तद्ब्रह्म"
 
 भाष्यार्थवु:- अर्जुननु याव अभिप्रायगळन्नु मनस्सिनल्लिट्टु प्रश्निसु तानॆंबुदन्नु व्यक्तपडिसुत्तारॆ:- जरामरण मोक्षाय-वृद्धाप मरण मॊदलादवुगळिंद तप्पिसिकॊळ्ळुवदक्कागि, यतमानानां - प्रयत्न पडुव जिज्ञासुगळिगॆ, ज्ञातव्यतया-तिळियतक्कद्दॆंबदागि, उक्त-हिंदॆ ७ने अध्याय २९नॆय श्लोकदल्लि हेळल्पट्ट, तप्पह्म ऎंबुदू, आध्यात्मवॆंबुदू सह मत्तु करच - अदक्कॆ संबंधिसिद कर्मवू सह, किमिति वक्तव्यं - यावुदॆंदु हेळतक्कद्दु ? अर्जुननिगॆ कै वल्यार्थियाद जिज्ञासुविगॆ आत्मसाक्षात्कारक्कॆ अनुकूलवागुव हागॆ पुनः देहोत्पत्तियल्लि जहासॆ हुट्टि अदु लभिसद हागॆ प्रयत्न पडलु ज्ञातवांशवागि कर्मशब्द वाच्यवादुदु यावुदु ऎंबर्थवु. ऐश्वय्यार्थिगळिगॆ ज्ञातव्यवाद, अधिभूतवॆंदरेनु ? मत्तु अधिदैववॆंदरेनु?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID.
+
+10 Krona (Purusottama), what is the brahman? What is it that dwells with the self? What is karma? What have been described as the superior material things? Who is said to be superior to the gods?
+
+20 Krina (Madhusudana), how and who is the essence of the sacrifice here in this body? And how are You to be known by men of meditating minds at the time of death?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (8.1):** Arjuna inquired: O Supreme Person, what is Brahman? What is Adhyaatma? What is Karma? What is called Abhi- bhoota? And what is termed as Adhidaiva?
+
+Those who aspire for release from the cycle of births and deaths are expected to know about Brahman, Adhyaatma and Karma and what are these?
+</details>
 </details>
 
 ऐश्वर्यार्थिनां ज्ञातव्यम् **अधिभूतम् अधिदैवं च किम्**?
@@ -67,6 +83,22 @@ What is told as नियतात्मभिः is also applicable to all thre
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ई अधिभूत विषय ज्ञातवांशवू अधिदैव विषय ज्ञातवांशवू, आतनु मत्तु अर्थार्थि इब्बरिगू बेकाद विषयवॆंदु सूचिसुवदक्कागि ऐश्वय्यार्थिनां ऎंब प्रयोगवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+How are that brahman, that which dwells with the self, and karma to be spoken of-(these) which have been mentioned as what ought to be known by those who, taking refuge with the Lord, endeavour for liberation from old age and death? What are the (superior) materia) objects and the person superior to tl.e gods who should be known by the seek rs of wal.h? Who is to be known by all the three classer (of devotees) and denoted by the word 'adhyayña' ('that which 18 con- nected with the sacrifice')? And how does the state of being adhiyaña come to him? At the time of death, how are You to be known by these three classes (of devotees) who are self-controlled?
+
+**Notes:**  
+372. Vide GS (12).  
+373. This and the next stanza are interpreted in fundamentally different ways by Sri Sankara and Sri Madhva The former takes the Brahman to be the Supreme Self, the adhyatma to be the empirical individual self karma as the sacrificial act, the adhibhita as all perishable things, the adhidawa as Hiranya garbha, the Universal Spirit and the adhyayña as the Lord Sri Madhva takes them in order to be the Lord's all-pervading form, the body, etc., given to the self, the grand work of creation, the decaying things like the body, etc., Brahma the creator who is the foremost among the selves and the Lord Himself.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those aspiring for wealth are expected to know about Adhibhuta and Adhidaiva and what are these?
+
+The three 'adhikaaris' (talked about towards the end of the last chapter) are expected to know about Adhiyajna and who is this?
 </details>
 </details>
 
@@ -119,6 +151,11 @@ In what manner are You to be known by these three groups who are self-controlled
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎंदु भाष्य बरॆदिरुत्तारॆ, प्रयाण कालेच - देहवियोग कालदल्लू कूड, एभिभिः – ई मूरु पंगडद भक्तरुगळिंद ऎंदरॆ ऎल्ला नाल्कु विध भक्तरु गळिंदलू, इवरु ऎंतवरॆंदरॆ, नियतात्मभिः - नियमिसल्पट्ट मनस्सुळ्ळ ई भक्तरुगळिंदलू, कथंयाव प्रकारवागि, जेयोसि-नीनु तिळियल्पडुवि ? कॆलवरु ई नियतात्मत्ववु ज्ञानिगॆ मात्रवे आवश्यकवॆंदु अभिप्राय पट्टरु त्तारॆ. नियतवाद मनस्सु इल्लदिद्दरॆ भक्तने आगुवदिल्लवु, आतनिगॆ कल्म योगवु सिद्धिसिरबेकु. नियतात्म विल्लदिद्दरॆ कल्मयोगवाद अज्ञवे इल्लवु, भक्तियोगक्कॆ अधिकारिये आगुवदिल्लवु. हिंदिन अध्यायद ३०नॆय श्लोकदल्लि श्री कृष्ण भगर्वा रवरु उपयोगिसिद, युक्त चेतसः-ऎरबुदक्कॆ एनु अल्लवो, ई नियतात्मभिः ऎंबुदक्कू अदे तात्पर्यवॆंदु भाविसबहुदु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+And how should these three 'adhikaaris' know You at the time of death, self-controlled as they are (1,2).
 </details>
 </details>
 </details>

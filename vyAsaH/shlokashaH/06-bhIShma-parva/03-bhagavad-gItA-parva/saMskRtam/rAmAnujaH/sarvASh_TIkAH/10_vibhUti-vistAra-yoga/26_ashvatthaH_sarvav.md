@@ -38,6 +38,16 @@ Among Siddhas I am Kapila muni.
 
 भाष्यार्थवु:- सत्ववृक्षाणां - समस्त मरगळल्लू, पूज्यतॆ अश्व हम् - पूजिसलु योग्यवाद अश्वत्थवृक्षवु नाने ; पूजार्हवादुदरिंद अश्वत्थ वृक्षक्कॆ माहात्रॆयु, सोमवारदिंद सेरिद अमावास्यॆयल्लि मत्तु क्रमवागि क्लि प्रकालदल्लि अश्वत्थ पूजॆ, प्रदक्षिणॆ मॊदलादवुगळिंद स्त्री पुरुषरु तम्म अभीष्टगळन्नु हॊंदिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+26 Among trees of all kinds I am the aśvattha (tree) I am Nārada among the divine sages Among Gandharvas, I am Chitraratha, and among the Siddhas, I am the sage Kapıla
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Among all trees, I am Ashwattha ; of celestial sages I am Naarada; among Gandharvas, I am Chitraratha ; among the siddhas (perfect beings), I am Kapila;
+</details>
 </details>
 
 **देवर्षीणां** मध्ये परम-वैष्णवो **नारदो** ऽहम् अस्मि।
@@ -93,6 +103,20 @@ Among trees, I am the Ashvatha which is worthy of worship. Among Devarshis I am 
 
 श्रीमद्रामायण रचनॆगॆ अनुग्राहकरु, उत्तरार्धार्थवु व्यक्त वॆंब भावदिंद अदक्कॆ भाष्यवन्नु बरॆयलिल्लवु. गंधर्वरिगॆ पतियागि निनगू तिळिदिरुव चित्ररथनू नाने, ऎंदु हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Among trees, I am the aśvattha, which is worthy of worship Among the divine sages,515 I am Narada
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Of the trees I am the Holy Ashwattha.
+
+I am Naarada among devarashis (celestial sages).
+
+Among cows I am Kaamadhuk or Kaamadhenu.
+</details>
 </details>
 
 **सिद्धानां** योग-निष्ठानां परमोपास्यः **कपिलो** ऽहम्॥
@@ -123,6 +147,11 @@ Among trees, I am the Ashvatha which is worthy of worship. Among Devarshis I am 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 सिद्धरॆंदु एकॆ अवरिगॆ हॆसरु ऎंदरॆ, पूर्वार्जित विशेष सुकृतद्वारा जन्म प्रकृतिसिद्धवाद अणिमाद्यश्वर वुळ्ळवरु ऎंब भाववु. कपिलमहर्षियु “आदिविर्द्वा सिद्ध!” ऎंदु प्रशंसि सल्पट्टिरुत्तारॆ. “ऋषिं प्रसूतं कपिलं महांतं” (श्वेता. ५. २) ऎंदू श्रुतियू स्तुतिसिरुत्तदॆ. श्री रामायणदल्लू “तेपि सत्व महात्मानो भीमवेगा महाबलाः । ददृशुः कपिलं तत्र वासुदेवं सनातनं” (रा. बा, ४०. २४) वासुदेवने कपिलावतारियादनॆंदु हेळल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I am kandarpa (Cupid), the cause of progeny (26).
 </details>
 </details>
 </details>

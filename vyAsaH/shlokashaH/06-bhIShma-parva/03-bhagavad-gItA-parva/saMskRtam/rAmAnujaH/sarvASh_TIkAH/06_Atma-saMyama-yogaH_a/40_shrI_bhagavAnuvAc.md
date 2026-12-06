@@ -33,6 +33,13 @@ Krishna says that one who has started Yoga and fallen away will attain both type
 
 भाष्यार्थवु :- उभयविध पुरुषार्थदल्लि अंतवनिगू कूड अन्वय उंटॆंदु हेळुवदर मूलक उभय भ्रष्टत्व शब्दवन्नु परिहरिसुत्तारॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord said: Dear Arjuna, there is no fall for him this world) nor hereafter (in the next who strives for self-realization. For no one who does , ever meets with evil destiny He who has falleen from Yoga attains the higher worlds of doers of good and dwelling there many years is born again in the house of pious and wealthy
+
+[[४१-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 श्रीभगवान् उवाच --  
@@ -68,6 +75,17 @@ The Lord said Neither here nor there is destruction for him who has begun Yoga w
 
 लभिसद दुर्गतियन्नु हॊंदुवदिल्लवु. मूलदल्लि कालत्रय रूपद भाववु इल्लदिद्दरू गच्चति ऎंबुदु अनवच्छिन्न वर्तमान निद्देशवादुदरिंद, अदन्नु तिळिसुवदक्कागि कालत्रयेपि ऎंब व्याख्यानवु, अंतवनिगॆ ऎंदिगू विनाशविल्लवॆंदु हेळुवदक्कागि कालत्रयेपि ऎंदुप योगिसिरुत्तारॆ. हिंदिन कालदल्लि सुकृतियु; आदुदरिंदले कर्मयोगदल्लि आत निगॆ अभिनिवेश उंटायितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+40 Run will not befall him either here (in this world) or there (in the next), O Partha (Arjuna)! For no one who does what is good, dear boy, will (ever) come to a sad fate
+
+Either here or there rum will not befall one who had begun yoga with faith and has then fallen away from it. The meaning is
+
+that there is no run either in the form of failure to attain what is desired or in the form of pratyavaya which is the attamment of what 18 undesired-in the experience of enjoyments in the material world of Svarga and the hike, and in the experience of the self Hence none who performs yoga which has the character of being surpassingly good, can meet with a sad fate in the threefold division of time (ie., the past, the present or the future)
+</details>
 </details>
 
 **न हि** निरतिशय-**कल्याण**-रूप-योग-**कृत् कश्चित्** कालत्रये ऽपि **दुर्गतिं गच्छति।**
@@ -99,6 +117,14 @@ The word दुर्गति indicates नरक or hell or just undesirable t
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 वर्तमानदल्लि कर्मयोग प्रवृत्ति इरुवदरिंद सुकृतियु, मुंदक्कू कूड सुकृतियॆ, हेगॆ ऎंबुदन्नु मुंदिन श्लोकदिंद उपपादिसुत्तारॆ; आदुदरिंदले कालत्रयेपि ऎंब प्रयोगवु, मूरु कालदल्ल दुर्गतिय, संभवविल्लवॆंब भाववु. आदुदरिंदले निरतिशय कल्याणरूप योग कृतॆंब प्रयोगवु. मंगोदरियु हेळिरुवहागॆ “शुभकृच्छुभमाड्कॊति ऎंब वाक्यवू अदक्कॆ निदर्शनवागि, विभीषणस्सु खंप्राप्त ऎंब वाक्यवू इल्लि अनुसंधॆय गळु. ई श्लोकद हि शब्दवु कारणवन्नागलि, अथवा प्रसिद्धि यन्नागलि सूचिसुत्तदॆंदु भाविसबहुदु. कश्चित् ऎंदु हेळिरुवदु साल्वत्रिक वागि यारे आगलि योगमाडबहुदॆंब अपरूद्राधिकरणवन्नु निराकरिसि हेळिद अभिप्रायवल्लवु. योगाधिकारिगळल्लि यारे आगलि ऎंदु करि त् ऎंब शबकॆ अर्थ हेळतक्कद्दु. ई संदर्भदल्लि वाचकरु ऒंदु पूर्व पक्षवन्नु तरबहुदु ; एनॆंदरॆ-गीता शास्त्रवेनु त्रिवर्णदवरिगॆ मात्र उपयुक्तवाद शास्त्रवे ? इल्लवे, ऎल्लरिगू उपयुक्तवादुदे ? ऎंदु केळबहुदु. मॊदलु अपशूद्राधि करणवन्ननुसरिसि, मूरु वर्णदवरिगॆ कर्मयोगादिगळिंद अनुगृहीतवाद भगवदुपासनॆये ऎंदु हेळि, अनंतर अदक्कॆ असमर्थराद शूद्रादि समस्त वर्णदवरिगू योग्यवाद भरन्यासवन्नु मुंदॆ १८नॆय अध्यायदल्लि इतर कडॆ यल्ल व्यक्तपडिसुवदरिंद समर्थनिगॆ उपासनवू, असमर्थनिगॆ शरणागतिय हीगॆ ऎरडु विध उपायगळू उपदेशिसल्पट्टिवॆ ऎंदु समाधानवन्नु हेळु वॆवु. अदन्नु प्राप्त स्थळगळल्लि सूचिसुवॆवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krspa) explains (here) how this will happen
+
+**Notes:**  
+300 Life for these in worlds of enjoyment will come to an end, not through exhaustion of punya, but though the extinction of desire The purity of the families in which they are reborn helps them spiritually in the practice of yoga, while prosperity helps them materially.
 </details>
 </details>
 

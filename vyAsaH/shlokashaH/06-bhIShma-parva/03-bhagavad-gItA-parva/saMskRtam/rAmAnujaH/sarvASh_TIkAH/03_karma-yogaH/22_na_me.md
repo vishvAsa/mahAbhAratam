@@ -137,6 +137,16 @@ For such a doubt, the answer is here as तत्कुलोचिते कर
 
 इदरर्थवु समस्त शक्तिगळुळ्ळ आ परब्रह्मनु ओ राजनाद खांडिक्यने (ऎंदु संबोधिसि केशिध्वजरु हेळुव प्रकरणवु) तन्न लीलॆयिंदले, प्रति कल्पदल्लि हदिनाल्कु देवावतारगळन्नू, मत्तॆ कूर्म वराहादि तिर्यगवतारगळन्नू, रामकृष्णादि मानुषावतारगळन्नू माडि दिव्य चेष्टॆगळन्नॆसगुत्तानॆ. ई अवतारगळु एकॆंदरॆ जगतामुपकाराय - लोकगळ रक्षणार्थवागि; हागॆ अवतारगळन्नॆत्तुवदरल्लि स्वामिगॆ प्रयोजनवेनादरू उंटो ऎंदरॆ, एनू इल्लवु, स्वलीलया - लीलामात्रवे प्रयोजनवु. परिपूर्ण कामनाव राजनिगॆ केवल लीलॆये हेगॆ प्रयोजनवो हागॆये ऎंदु लोकवत्तु लीलाकैवल्यं ऎंब ब्रह्मसूत्रदल्लि हेळल्पट्टिरुत्तदॆ. न साक निमित्तज - आचेष्टॆयु नम्मगळ चेष्टॆयहागॆ सर्वॆश्वरनिगॆ कर्ममूलवादुदल्लवु, मत्तु आ अप्रमेयन चेष्टॆयु, व्यापिनी - आनेक जातिगळल्लि जन्मवन्नू मत्तु कर्म गळन्नू व्यापिसिरुवंथाद्दु ; अजायमानो बहुधा विजायते ऎंदु श्रुति यल्लि हेळिरुव हागॆ बहुजाति व्यासिनि, अयोध्या, चित्र कूट, दंडकारण्य, दक्षिण समुद्र, लंका मॊदलादवुगळेनु, द्वारक बृंदावन यमुना तटादिगळेनु, हीगॆ अनेक प्रदेशगळल्लि कर्मगळिंदलू व्यापिनी मत्तु अव्याहतात्मिकारावण, कुंभकर्ण, शिशुपाल, दंत वक्त, कंस, बाणादिगळिंदलू अप्रतिहतवादुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+22 For me, O son of Prtha (Arjuna), there is nothing whatever in the three worlds that ought to be done, there is nothing unobtained that ought to be obtained Yet I remain engaged in work
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** uthseedeyur ime lokaa he kuryaam karma ched aham sankarasya cha karthaa syaam upahanyaam imaah prajaah (24)
+</details>
 </details>
 
 
@@ -224,6 +234,16 @@ Gist is: One who is aware of the clear distinction between the qualities such as
 
 इल्लि वरएव च करणि ऎंदिद्दरू दिव्यगळाद स्वचित कर्मगळन्नॆसगुवनु ऎंदु इष्टु मात्रवे मूलदल्लि इरुवाग, लोक रक्षा ऎंदु हेगॆ इल्लदिरुवदन्नु सेरिसि हेळिदरु ऎंदरॆ, हिंदॆयू लोक सङ्गह विषयवु हेळल्पट्ट, मुंदिन ऎरडु श्लोकगळल्लू लोकरक्षणार्थवागि तानु कर्मवन्नु ऎसगदिद्दरॆ उंटागुव प्रत्यवायवन्नु तिळिसुवदरिंद, इल्लि लोकरक्षा ऎंदु हेळ इट्टु सर्वॆश्वरन निर्हेतुक कृपॆयु प्रकाशगॊळिसल्पट्टितु. इल्लि एव ऎंब अव धारणवु व ऎंबुदरॊंदिगॆ सेरिसिदरॆ कर्मवन्ने माडुत्तलिरुवॆनॆंबर्थवु बोधितवागुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+For Me, who am the Lord of all, who have (all) desires accom- plished, who am omniscient, whose will 18 (unfailingly) true and who, at My own pleasure, choose to remain in the three worlds in the forms of gods, men and such other beings, there is nothing whatever that ought to be done Whence (it follows that) there is (for Me) nothing
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord of all that I am, who am omniscient with all desires fullfilled and whose 'will is always true' (sathyasankalpa) and of My own accord am in the three worlds in the form of gods, men and other things, for Me there is nothing to achieve - even then I go on working for 'lokasamrakshana' (protection of the world) (22).
+</details>
 </details>
 
 
@@ -285,6 +305,11 @@ Therefore though there is for Me nothing 'unacired', i.e., nothing yet to be aci
 लोकरक्षण व्यापारवु सतत सर्वॆश्वरनिगॆ हितवाद कार्य नादरू प्रळयादिगळल्लि विरामवन्नु हॊंदुवदरिंद करव ऎंदु अवधा रण प्रयोगवे समंजसवॆंदु हागॆ भाष्यदल्लि बरॆदिरुत्तारॆ. प्रकरणवु श्री कृष्णावतार विषयवॆंदु भाविसिद पक्षदल्लि वरुव ऎंबदागियू अन्वयिस बहुदु. कर्मयोगद जायसवन्नु स्थापिसुव प्रकरणवादुदरिद कर्म जीव वर्तॆ ऎंब व्याख्यानवे सरसवु. परमात्मनॊब्बने इरुवनु, इन्नॆल्ला ई नवॆंब वादक्कॆ परमात्मनिगॆ रक्ष वाद आश्रित वर्गवे इल्लवु. आदुदरिंद ई श्लोकवु अवरिगॆ अनुकूलिसदु. नानवाप्तमवास्तव्यं” ऎंब प्रयो
 
 गवू, आ सिद्धांतक्कॆ विरुद्दवु; ऎल्लवन्नू हॊंदिरुव अवाप्त समस्त कामनु ऎंबर्थवु उंटागुवदरिंद, निर्विशेषनु, विभूति रहितनु ऎंब वादवू निरसवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+'unobtained', that is, to be obtained by means of work protection of the world, I remain engaged in work alone 193
 </details>
 </details>
 </details>

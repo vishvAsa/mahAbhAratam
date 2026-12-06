@@ -67,6 +67,16 @@ Jnanayoga are told in Gitarthasangraha. But here Bhashyakarar mentions शैᯚ
 
 तात्मज्ञानत्वात् - कर्मयोगदल्ले आत्मज्ञानवू अडगिरुवदरिंद, मत्तु अप्र मादात् - प्रमादविल्लदिरुवदरिंदलू, मत्तु सुकरतात् - कर्ममाडु वदे नैज स्वभाववागि सुकरवागिरुवदरिंदलू, निरपेक्षत्वात् - अदक्कॆ यावु दर अपेक्षॆयू इल्लदुदरिंदलू, कर्मयोगद न्यायवु तिळिसल्पट्टितु. आदुदरिंद मूरु नाल्कनॆय अध्यायगळल्लि कर्मयोगदल्लि अंतर्गत ज्ञानांश विरुवदरिंद कर्मयोगवे श्रेष्ठवॆंदु हेळल्पट्टितु. ई ज्यायवु याव कारणदि॰दॆ॰दरॆ नाल्कु हेतुगळिंद तिळिसुत्तारॆ, (२) अदरल्लडगिरुव आत्मज्ञान दिंदलू (२) प्रमादविल्लदुदरिंदलू (३) सुकरवागिरुवदरिंदलू (४) ज्ञान योगवे मॊदलाद इतर यावुदर सहायवु बेडदिरुवदरिंदलू ऎंदु हेळि रुत्तारॆ. आदरॆ नाल्कनॆय अध्यायदल्लि मुख्यवागि हेळिदुदेनु ऎंदरॆ कर्म योगदल्लिरुव ज्ञानांशक्केन प्राशस्त्रवन्नु हेळि, आ ज्ञानभागद पदेपदे अनु संधानवे आत्मावलोकनवन्नुंटुमाडुत्तदॆ ऎंबुदु. मुंदॆ ई ऐदनॆय अध्या यदल्लि उसदेशिसल्पडुवदु एनु ऎंदरॆ तिळिसुत्तारॆ. इदानीं - ई ऐदनॆय अध्या यदल्लादरो, आत्मप्राप्ति साधनई आत्म साक्षात्कारवन्नु साधिसि कॊडुवद रल्लि, ज्ञाननिष्ठाया - ज्ञानयोगक्किंतलू, करयोगस्य - कर्मयो गक्कॆ, शैफ् - शैफवन्नू, करयोगार्गता कत्वानुसंधान प्रका रंच मत्तु कर्मयोगदल्ले अडगिरुव, तनगॆ कत्वविल्लवॆंब अनुसंधान माडुव प्रकारवन्नू सह प्रतिपादिसि, तन्मूलं ज्ञानंच - अंतह अनुसं धानमूलकवागि उंटागुव ज्ञानवू सह, विपाकदॆशॆयन्नु हॊंदिद ज्ञानवु इल्लि हेळल्पट्टितु, विशोध्यतॆ - शोधिसल्पडुत्तदॆ, ऎंदरॆ विमर्शिसल्पडुत्तदॆ. आदुदरिंद ई ऐदनॆय अध्यायवू कर्मयोगद विषयवादुदॆंदे भाविस तक्कद्दु. श्री यामुनॆयर सह श्लोकदल्लि “करयोगस्य सौकय्यं शैफ काशन तद्विधाः” ऎंदु हागॆये हेळिरुत्तारॆ. ज्ञाननिष्ठायाः शैत् ऎंदु हेळिरुवदरिंद कर्मयोगवन्नु माडि ज्ञानयोगवन्नवलंबिसुवदक्किंत, बरी कर्मयोगदल्लंतर्गतवाद ज्ञानांशमूलकवागिये अत्म साक्षात्कारवु शीघ्रवागि लभिसुत्तदॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the fourth chapter, the various kinds of karma-yoga as arising from its baving the form of knowledge and the primacy of the element of knowledge (therein) have been taught In the third (chapter) itself it has been taught that even for one who is qualified for jñāna-yoga karma-yoga is more valuable, as it has within itself knowledge of the self, is free from the liability to interruption, is easy to do and is ind pondent (of other things) Now (in the present chapter), it is shown 216 that karma-yoga is quicker (in securing results) than the discipline of juan as a means for the realisation of the self Then is taught the manner of meditating (on the self) as not being an agent, which is includ- ed in harma-yoga This knowledge217 which has its roots (eauses from or is used by) that harma-yoga is then investigated
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the last chapter the Lord taught the knowledge aspect in Karma Yoga and now He stresses that Karma Yoga is better even when one is qualified for Jnaana Yoga as it includes within itself the knowledge of the self - Karma Yoga is characterised by shorter duration to reach the goal compared to Jnaana Yoga.
+</details>
 </details>
 </details>
 

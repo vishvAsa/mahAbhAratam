@@ -47,6 +47,20 @@ Sloka 10.14 10.14
 
 ऎंब शब्ददल्लि गर्भितवाद अर्थ निरूपणवन्नु माडुत्तारेनॆंदरॆ-यत्- याव, अनन्य साधारणं इतररिगॆ साधारणवल्लद, अनवधिकातिशयं-अवधियिल्लद अति शयवन्नु हॊंदिरुव, स्वाभाविकं-स्वाभाविकवाद, इतररिगॆ अधीनवागि बंदु दल्लवॆंब भाववु, इदरिंद समवू, अधिकवू इल्लदिरुव भाववु सूचितवु, त श्वरं- निन्न ऐश्वर्यवन्नू, कल्याण गुणानन्य॰ च कल्याणगुणगळिगॆ अंतविल्ल दिरोणवन्नू सह, वदसि-उपदेशिसिरुत्तीयो, आ कारणदिंद ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+14 I consider all this to be true, O Krana (Kesava), which You tell Me Indeed, neither the gods nor the demons understand, O Lord, (the manner of) Your manifestation
+
+All this I consider, therefore, to be a statement of things as they actually are, and not having for its purpose anything like a panegyric- all this which you tell Me about Your sovereign power and infinity of auspicious qualities, which are unique, of which the excellence 18 unbounded and which arise from Your essential nature Hence,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O Krishna, I believe totally as truth all that You have told me. Neither gods or demons are aware of Your manifestations through sport.
+
+Hence whatever You have told me is indeed factual and not exaggerated - Your royal splendour and innumerable auspicious attributes (Kalyaana gunas) have been spelt out to me just as they are.
+</details>
 </details>
 
 अतो भगवन् निरतिशय-ज्ञान-शक्ति-बलैश्वर्य-वीर्य-तेजसां निधे,  
@@ -98,6 +112,23 @@ Sloka
 अतः-आ कारणदिंद, भगर्व-भगवंतनाद श्री कृष्णने, भगवच्छब्ददिंद बोधि तार्थवन्नु तिळिसुत्तारॆ. निरतिशय ज्ञानशक्ति बश्वर वीर तेजसां निधे- ई षाडुण्यगळिगॆ निधियादवने, ई ज्ञानशक्ति मॊदलाद गुणगळ अर्थगळिगॆ हिंदॆ ४नॆय पुटवन्नु नोडि. श्री पराशररु भगवत् शब्ददिंद बोधितार्थवन्नु *ज्ञानशक्ति बलॆश्वर वीर तेजांस्यशेषतः । भगवच्छब्द वाच्यानि विना हेय्कॆ र्गुणादिभिः (वि. पु.६.५.७.९) ऎंब श्लोकदमूलक हेळि भगवच्छ ब्ददिंद बोधि तगळादवु यावुदॆंदरॆ हेयगुणगळ स्पक्के इल्लद षाडुण्यपरिपूर्णतॆयु ऎंदू, इवुगळिंद युक्तनु भगवंतनॆंदू, उपदेशिसिरुत्तारॆ. इदक्कनुगुण वागि श्रीयतिवरर भाष्यवु. ते-अंतह निन्न, व्यक्तिं ऎंदरॆ व्यंजन प्रकारं निन्न कल्याण गुणगळेनु ऐश्वर्यवेनु इवुगळ विस्तारवाद प्रदर्शनद प्रकार वन्नु, श्रीमच्छंकराचाररू व्यक्तिं ऎंदरॆ प्रभव वॆंदु अर्थमाडि ई अभि प्रायवन्ने तोरिसिरुत्तारॆ, इदन्ने हिंदॆ “न मे विदुस्सुरगणाः प्रभवं न महर यः” (गी.१०.२) ऎंदु श्री कृष्णने हेळिरुवदरिंद अदर अनुवादविदॆंदु भाविसतक्कद्दु. इल्लि व्यक्ति शब्दक्कॆ दिव्य मङ्गळ विग्रहवॆंब अर्थवल्लवु. एकॆंदरॆ अदु अप्रस्तुतवु. सरिमितवाद ज्ञानवुळ्ळ, देवा दानवाश्च-देवतॆगळू दान वरू सह, नहिविदुः तिळियलाररष्टे, ओ शब्ददिंद निस्संशयवु द्योतितवु. अद रिंदले मनुष्यरिगॆ सात्मना असाध्यवॆंबुदु कैमुतिक न्यायसिद्धवॆंदू हेळि दंतायितु. इल्लि ऋतंम ऎंदु हेळिरुवदरिंद पारमार्थिकोपदेशवे विना व्यावहारिक रीत्या अल्लवॆंदु हेळिदंतायितु. श्रीमच्छंकराचारैरवरू “सत्यमेव मनॆ” ऎंब भाष्यवन्ने अनुग्रहिसिरुत्तारॆयादुदरिंद व्यावहारिक सत्यवॆंदु अर्थमाडलु साध्यविल्लवु. आगलि, देवदानवरे तिळियलसाध्यवाद विषयवन्नु, मनुष्यनागि अर्जुननॆंदॆनिसिरुव नीनु, हेगॆ ऋतमने यथा रवागि तिळिदि ? ऎंदाक्षेपतंदरॆ, अरु ननु सामान्यनल्लवु, अनेक ऋषिगळन्नू आ तन अण्णनागि धन्मदेवतॆयाद धरराजनन्नू बिट्टु अन्नुननिगॆ ई महत्ताद उप देशवु हेगॆ? ऎंबुदन्नु विवेकिसि तिळिदरॆ, ऋतंमनॆ ऎंदु अर्जुननु हेळलु सामर्थ्यवुंटॆंबुदु व्यक्तपडुत्तदॆ. अरुननु नरावतारियागि नारायणनॊं दिगॆ धरसंस्थापनॆगागि अवतरिसिरुववनु; आदुदरिंद आतनीग ऋतंमस्यॆ ऎंदु
 
 हेळबहुदु. “ददामि बुद्धियोगं तं” ऎंदु हेळिरुव मेरॆगॆ नित्यवागि तिळि यलु बेकाद बुद्दियोगवु अर्जुननिगॆ उंटॆंदू भाविसतक्कद्दु. कॆलवु संद र्भगळल्लि अज्ञनाद मनुष्यन हागॆ प्रवर्तिसिरुत्तानल्ला ऎंदरॆ सीतारामर मत्तु श्री कृष्णन प्रवृत्तिगळ हागॆ अदॆल्ला विडंबनवॆंदु तिळियतक्कद्दु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+O Lord, O treasury of unsurpassed knowledge, power, strength, sove- reignty, valour and glory neither the gods nor the demons, who are (both) possessed (only) of limited knowledge, understand Your manifestation, the manner in which You manifest Yourself
+
+**Notes:**  
+501. Devadeva' is explained with a phrase from Svet. Up. (VI. 7)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+O Lord, therefore, You are a mine of unique knowledge, power, strength, regality, valour and radiance (tejas) which together mark 1 as a treasure of shad-gunas.
+
+You are unfathomable to both gods
+
+and demons who have limited knowledge (14).
 </details>
 </details>
 </details>

@@ -33,6 +33,11 @@ How can the same mind be a relative as well as an enemy is explained here.
 
 चेतननिंद, आत्मव - तन्न मनस्से, जितः - जयिसल्पट्टितो ऎंदरॆ, विषयो पभोगगळल्लि प्रवर्तिसदहागॆ माडल्पट्टितो, तस्य आत्मनः - अंतह चेतननिगॆ आत्मा - मनस्सु, बंधुः - बंधुवागुत्तदॆ. हागल्लदॆ, आसात्मनसु - मनस्सु हीगॆ जयिसल्पवे इरुव चेतननिगादरो, आव - तन्न मनस्से, शत्रुवन् शत्रुविनहागॆ, शत्रुत्व वत - शत्रभावदल्ले इरुत्तदॆ. आत्मा ज्ञानस्वरू पनु, ज्ञान गुणकनु, आदुदरिंद शास्त्र जन्यज्ञानदिंदलू विवेक जन्य ज्ञान जन्यजि दिंदलू, मनस्सन्नु निग्रहिसि तन्न वशदल्लिट्टु कॊळ्ळबेकु, मनस्सु वशवादरॆ बाहेंद्रियगळू वशवागुवदरिंद, इल्लि मनस्सु ऒंदे हेळल्पट्टितु ; हिंदॆ नाल्क नॆय श्लोकदल्लि ऎल्ला इंद्रियगळू हेळल्पट्टवु. यावनिगॆ मनस्सु वशवागि द पै॰ द्रियगळ प्रवर्तनॆयिल्लवो, आतनिगॆ मनस्सु परमोपकारियाद बंधुवु. हाग ल्लदॆ विपरीतवागि मनस्सु अधीनदल्लिल्लदे होदरॆ क्रूर शत्रुवागि परिणमिसुत्तदॆ ऎंब तात्पर्यवु, श्रुतियु, इंद्रियगळॆंब कुदुरॆगळिगॆ मनस्सु लगामु ऎंदु हेळुत्तदॆ. आत्माविगॆ सारथियाद बुद्दियु ई लगामन्नु बिगिदु हिडिदिरबेकु, सडलिबिट्टरॆ रथदल्लि कूतिरुव आत्मावन्नु हळ्ळक्कॆ तळ्ळि बिडुत्तदॆंब तात्पर्यवु. ई अभिप्रायवुळ्ळ श्रुतियु यावुदॆंदरॆ, “आत्मानं रनं विद्दि शरीरं रथ मेवु । बुद्दिं तु सारथिं विद्दि मनः प्रग्रह एव च. इन्द्रियाणि हया नाहुः” (कश. ३. ३, ४) ॥६॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+6 The mind is the friend of him by whom by himself the mind itself has been conquered. But for him whose mind is not (under) his (control), the mind, like an enemy, remains in a state of enmity
+</details>
 </details>
 
 **येन** पुरुषेण स्वेनैव स्व-मनो विषयेभ्यो जितं, तन् मनस् **तस्य बन्धुः।**
@@ -54,6 +59,11 @@ How can the same mind be a relative as well as an enemy is explained here.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु :- ई मनस्से ऒब्बनिगॆ बंधुवागियू इन्नॊब्बनिगॆ शत्रुवा गियू परिणमिसबहुदु, ऒब्बनिगेने ऒंदु कालदल्लि शत्रुवागबहुदु, इन्नॊंदु कालदल्लि हितैषियाद बंधुवागबहुदॆंदु हिंदिन श्लोकदल्लि हेळिदरु. हीगॆ ऒंदेयाद मनस्से बंधुवागियागलि शत्रुवागियागलि हेगॆ परिणमिसबहुदु?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+By whichever man, by himself, his mind 18 conquered 276 from sense-objects, that mind is his friend In relation to one whose mind is not his, that is, in relation to one whose mind is unconquered, his own mind, indeed, like an enemy, remains in a state of enmity. The
 </details>
 </details>
 
@@ -91,6 +101,18 @@ The words शत्रुत्वे शत्रुवत् are commented as 
 
 हागॆ मनस्सन्नु स्वाधीनदल्लि इट्टु कॊळ्ळुवदु. आदुदरिंद विषयेभोजितं ऎंदु प्रयोगवु. इल्लि अंतरिंद्रियवाद मनस्सु मात्रवे हेळल्पट्टितु, बहिरिंद्रियगळु हेळल्पडलिल्लवु ; एकॆंदरॆ अ॰तरिंद्रिय ऒ॰दन्नु निग्रहिसि स्वाधीनदल्लिट्टरॆ, सत्येंद्रियगळू मनस्सिगॆ अधीनवादुदरिंद, अवुगळॆल्लवू जितवे ऎंब अभिप्रायवु. मूलदल्लि आत्मव ऎंब एवकारद अभिप्रायवु, स्वकीयमेवमनः ऎंदु व्याख्यानमाडल्पट्टितु. तनगॆ शे षभूतवाद मनस्से तनगॆ हेगॆ विरोधवागु इदॆ ऎंब शब निवृत्तिगागि स्वनियल्लि विपरीते पत ऎंदु व्याख्यान माडल्पट्टितु. विभीषणन मनस्सु शजन्य विवेक जन्य ज्ञानदिंद सुकृत परि पाक मूलकवागि बंधुवागि परिणमिसितु. रावणन मनस्सु तद्विपरीतन आतनिगॆ शत्रुवागि परिणमिसितु. प्रकृतदल्लि अर्जुननन्नु कुरितु निन्न मनस्सु निनगॆ बंदुवु. दुर्योधनन मनस्सादरो आतनिगॆ शत्रुवु ऎंब भाववू ई श्लोकदिंद ज्योतितवागुवहागॆ इदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+meaning is that it works agamst (the attainment of) supreme bliss for himself It has been so stated by the venerable Parasara also. "The mind alone is the cruse of bondage and emancipation. The mind which is attached to sense-objects makes for bondage, and the mind devoid of (attachment to) sense-objects, makes for emancipation" (VP VI 728)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** remains hostile to him like a foc. The mind is the friend of him by whom it has been conquered; but for the one who has not conquered his mind, it
+
+To the one who has conquered the mind w.r.t. sense-objects, it becomes his friend; contrarily it will be his enemy, remaining hostile;
+</details>
 </details>
 
 यथोक्तं भगवता पराशरेणापि --
@@ -125,6 +147,22 @@ It has been stated by Bhagavan Parasara also: 'The mind of man is the cause both
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ई श्लोकदल्लि कॆलवरु, आत्मा ऎंब शब्दवु कार कारण संघातवन्नु बोधिसुत्तदॆ ऎंदु हेळि, आत्मवॆंब शब्दवॆल्ला ऒंदे अर्थवुळ्ळदॆंदु एकॆ भाविसकूडदु ऎंदाक्षेपिसिदरॆ, आग करकरभेद व्यपदेश विल्लवागुत्तदॆ. ऒंदे अर्थ हेळिदरॆ, कण्म कल्पगळिगॆ ऐक्य हेळिदंतागुत्तदॆ. इदु विरुद्धवु. जयिसुव अधिकारियू जयिसल्पडुव वस्तुवू बेरॆ बेरॆयागि कर कर्मगळादुदरिंद करवु आतावाद चेतननॆंदू, कर्मवु आतावाद मन सै॰दु अर्थमाडुवदे सरसवु. करकगळु इल्लि बेरॆ बेरॆयॆंदू, मनस्सु आत्मनिंद जितवादरॆ बंधुवागुत्तदॆ, जितवागदॆ होदरॆ शत्रुवाग इदॆंदु अर्थ हेळुवदे समंजसवॆंदु तोरिसुवदक्कॆ श्री पराशरवाक्यवन्नु उदाहरिसुत्तारॆ. (१) वनुष्याणां - मनुष्यरिगॆ, मनस्से, बंधमोक्षयो-बंधक्कू ऎंदरॆ पुनः पुनः जन्म मूलक संसार प्राप्तिगू वॆक्षक्कू सह, कारणवु. यावाग बंधक्कू यावाग मुक्तिगू कारणवागुत्तदॆ ऎंदरॆ हेळुत्तारॆ. मनस्सु यावाग विषयास - विषयगळल्लि ऎंदरॆ विषयान भवगळल्लि सण्णवुळ्ळदु आगुत्तदॆ आग, बंधाय भवति - बंधक्कॆ कारणवागुत्तदॆ, अदे मनस्सि, निषयं - विष यानुभवरति इल्लदुदु यावाग आयितो, आग, मुक्तिभवति - मुक्तिगॆ कारण वागुत्तदॆ'' इति - ऎंदु श्री व्यासमहर्षिय तंदॆगळाद श्रीपराशर मुनिवररु हेळिरुत्तारॆ. सर्वॆश्वरनु ई चेतनन कर्वानुगुण दयपालिसिद ई मनुष्य देहद मनस्सन्ने विषयोपभोगगळल्लि प्रवरि सुवहागॆ माडिदरॆ बंधक्कॆ कारणवु, आ मनस्सन्ने विषयोप भोगगळल्लि होगद हागॆ वशदल्लिट्टु कॊंडरॆ,
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The state suitable for commencing (the) yoga (of meditation and mental concentration for attaming the vision of the self) is (now) mentioned
+
+**Notes:**  
+276. Sri Sankara takes the second line of the verse to be a separate sentence and supplies samal to complete the sense.  
+277. (i) The second alternative, suggesting that the self becomes the subject of clear meditation, 18 preferred by T. C. (11) Jayatirtha who has written oxplanatory notes on Sri Madhva's commentary, notices a reading of Bhaskara in the first line Parilmasu samā matib
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He who looks upon well-wishers/ neutrals / mediators, friends / foes, relatives/objects of hatred, and the virtuous and sinful with the same eye - he excels.
+
+it works against achieving supreme bliss. Vishnu Puraana (6.7.18) states 'mind............ is the cause for a man's bondage as well as liberation; attachment to sense - objects leads to bondage and its distancing from them, to one's release (6).
 </details>
 </details>
 

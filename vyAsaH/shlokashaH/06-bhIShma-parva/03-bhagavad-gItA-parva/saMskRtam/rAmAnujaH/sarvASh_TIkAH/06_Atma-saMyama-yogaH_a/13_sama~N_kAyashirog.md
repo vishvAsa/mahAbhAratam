@@ -38,6 +38,22 @@ Keeping the trunk, head and neck erect and motionless; well seated in order to b
 अचल-शब्देन निष्कम्पत्वेऽभिहितेऽपि, **स्थिरम्** इत्य् एतद् अङ्ग-कम्पकर-श्रम-हेतु-भूत-पश्चाद्-धारण-प्रयत्न-निवृत्ति-हेत्त्व्-अभिप्रायम् इति दर्शयितुं **सापाश्रयतया स्थिरम्** इत्य् उक्तम्।  
 अनेनाचलत्वस्य चिरानुवर्तन-योग्यत्वम् उक्तं भवति।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13 Keeping the body, head and neck erect,286 unshakable and firm, steadily looking at the tip of the nose, without casting glances in all direc-
+
+trons:
+
+14. Exceedingly calm and happy in mind, rid of fear, observing the vow of celibacy, keeping his mind well under control, meditating on Me- he must be attentive in yoga, holding Me to be supreme
+
+Keeping, the body, head and neck erect and unshakablo, and (keeping them), on account of having a back-rest, firm, without casting glances in all directions but steadily looking at the tip of the nose,287 exceedingly calm in mind, that is, with the mind extremely happy, d of fear, observing the vow of celibacy,288 keeping the mind well under control, making the mind dwell on Me; he must be a yukta, that is, attentive (in yoga), holding Me to he supreme, that 14, he should remain thinking about Me only
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (6.13):** Holding the trunk, head and neck straight and steady, remaining firm and gazing at the tip of the nose, without looking in other directions;
+</details>
 </details>
 
 **दिशश् चानवलोकयन्** **स्वं नासिकाग्रं सम्प्रेक्ष्य**
@@ -118,6 +134,20 @@ holding the mind in check; and fixing his thoughts on Me - he should sit in Yoga
 **मच्चित्त**-शब्दो भगवति चित्तस्यानुप्रवेश-परः।  
 **मत्पर**-शब्दस्तु तद्-एक-चित्तत्व-परः, तद्-अनुवृत्ति-परो वेत्य् अपौनरुक्त्यम् आह -- **माम् एवे**ति।  
 यद्वा स्त्र्यादौ भोग्य-चिन्ता राजादौ च महति पर-धीर् लोके विभक्ता, मयि तु तद्-उभयम् इत्य् अपुनरुक्तिः।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+286 Sri Sankara roads' sthira'' for athiram'  
+287 TC quote with approval Sri Sankara's suggestion that as it were' should be understood after looking steadily at' What is meant is that the oyos should be merely focussed on the tip of the nose while the mind is concon trated on the self The tip of the nose' here contrasts with the midpoint of the eyebrows' in V 27 TC is of the view that in both the places only the tip of the nose is meant  
+288 Sri Sankara interprets brahmacari-vrata as the dedicated life of the student in the first stage of life-doing service to his preceptor, eating food obtained by begging, ote  
+289 The two expressions, maccilla' and' mal-para' may be distinguished as respectively beginning the meditation on the Lord and thinking of none else but Him Alternatively, the former may refer to the Lord being enjoyable to the mind, and the latter to His being regarded as high and holy Verse 18]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Holding the trunk, head and neck erect and steady, firmly seated and not looking in any direction but gazing at the tip of the nose with a peaceful mind; fearless and firm in the vow of celibacy with the mind held under control - thus fixing his thoughts on Me - he should, in Yogic stance, remain concentrated and intent on Me only (13,14).
 </details>
 </details>
 </details>

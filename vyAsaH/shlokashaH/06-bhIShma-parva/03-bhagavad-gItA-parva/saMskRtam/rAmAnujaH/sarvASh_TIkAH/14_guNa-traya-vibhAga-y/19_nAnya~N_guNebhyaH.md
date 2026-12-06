@@ -93,6 +93,20 @@ That is, the doership of Atman is not natural in respect of wordly and पुण
 
 इल्लि दिम्मात्र सूचिसिरुत्तारॆ. आतन आहारवु सात्विकरूपवागिरबेकु, इदु सात्विक संसर्गरूपवाद सात्विक संभाषणॆ गुरूपसदनक्कू उपलक्षणवु, मत्तु अ॰त वनु माडुव सर्व कर्मगळन्नू भगवदर्पण रूपदल्लि नडॆसुवनु, आदुदरि॰द दष्टा ऎंदु अष्टु दूर व्याख्यानवन्नु बरॆदिरुत्तारॆ. इंतह द्रष्टाविगॆ अनु संधान हेगिरबेकॆंदरॆ, इंतह सत्कर्मगळु नडॆयुवदु सकवुळ्ळ देहवे कर्ता, तानु कर्ता वल्लवॆंब अभिसंधि इरबेकु. तन्न स्वरूपवादरू ज्ञानरूपवागि विलक्षणवादुदु ; हिंदिन पूर्व जन्म सुकृत परिपाक रूपवागि देहवु नडॆसुत्तदॆंब तिळुवळिकॆ इरबेकॆंब भाववु. आगलि व्याख्यानदल्लि गुणा एव कार इति पश्यति ऎंदु हेळिरुवदु हेगॆ? सत्तादिगळु गुणगळु इवु करगळु ऎंब हेळिकॆयु हेगॆ? ऎंदरॆ देहद सत्वगुणवे ई प्रवृत्तिगळिगॆ हेतुभूतवादुदरिंद हागॆ प्रयोगवु. सत्व वृद्धियुळ्ळ देहवे का ऎंबुदे तात्पर्यवु. हागॆये लोकवाडिकॆयल्लू आतन दुर्गुणवे ई दॆशॆयन्नुंटु माडितु ऎंदु हेळुवदुंटु. रजस्तमसी सात्मना अभिभूय उत्कृष्ट सत्वनिष्टः ऎंब वाख्यानवु, “रजस्तमश्चाभिभूयसं भवति भारत” ऎंब १०नॆय श्लोकद अनुवादवु. मद्यावमधिगच्छति ऎंबुदक्कॆ वासुदेव संपर्शस््र अधिगच्छति ऎंदु इतररु माडिरुव व्याख्यानवु, पदगळिंद तोरिबरुव अर्थगळन्नु त्यजिसिरुवदरिंद उपादेयवागुवदिल्लवु. नन्न भाव वन्नु हॊंदुवनु ऎंदु इष्टु मात्रवे सरियाद अर्थवु. अदर अभिप्राय वन्नु हिंदॆये ऎरडनॆय श्लोकदल्ले तिळिसिबिट्टिरुत्तारॆ. “मम साधर मागता...” ऎंदु हेळिरुवुदक्कू, मत्तु “निरंजन परमं साम्यमुति” ऎंबुदक्कू अनुगुणवागि अर्थ माडुवदीग न्यायवु. अल्लि साधर, शब्द क्कू शक्यार्थवन्ने हेळुवदु उचितवॆंदु हिंदॆये हेळल्पट्टिरुत्तदॆ. “यथा नद स्पंदनाना समुद्रॆ अस्तंगच्छन्ति नामरूपे विहाय । तथा विर्द्वा नामरूपा मुक्तः परात्परं पुरुष मुति दिव्यम्” (मुंडक्कॆ २, ८) मत्तु “यधोदकं शुद्धशुद्ध मासिक्कंता जीव भवति” ऎंब कठवल्लिय उक्तियू सह, “निरंजनः परमं साम्य मुपै ति”ऎंबुदू, समानार्थकगळु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19. When the man of true vision perceives no agent of action other than the gunas and also knows what is other than the gunas, then he attains to My state
+
+When this man of true vision, after completely subduing the rajas and the tamas and abiding in the increased sativa through the use of sättvika food and the performance of actions which do not aim at fruits and are of the form of worship of the Lord, sees no other agent of action than the gupas, that is, perceives that the gunas alone are the agents in all activities natural to them when he also knows what 18 other than the gunas, knows what is other than the gunas who are agents, namely, the self which is other and not an agent-then he attams to My state, that is, attains to that state (of being sinless, all-knowing and so on) which is Mine
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** When the seer perceives no agent than the Gunas and realises what lies beyond the gunas he achieves My state When the embodied self is able to transcend these three Gunas associated with the material body, he can free from , old age and its distresses and attains immortality
+
+Thus if a seer through nourishment from Sattvic food undertakes actions 'disinterested in fruits' in worshipping the Lord and subdues his Rajas and Tamas; and perceives that Gunas alone are the agents and not the self, such a seer attains to 'My state', that is, likeness with Me in trascending the three Gunas.
+</details>
 </details>
 
 **गुणेभ्यश् च परं वेत्ति;**  
@@ -202,6 +216,18 @@ Earlier what was told as यज्ञशिष्टाशिनः सन्त
 
 तात्सरवन्नु अनुग्रहिसुवुदरल्लि प्राप्तवागुव पूर पक्षवन्नू खंडिसुत्तारॆ. गुणगळिगॆ करवु हेगॆ ? ज्ञान चि कीर्षॆगळिद्दरल्लवे गुणगळु करगळॆंदु हेळबहुदु. ईग गडियारवु कॆलस माडुवुदन्नु कंडिरुवॆवल्लवे?ऎंदरॆ गडियार वन्नु नडॆयुव हागॆ माडुवदू क्षेत्रज्ञने, इदू अल्लदॆ आत्माविगॆ अकत्ववु हेगॆ ? “करा शास्त्रार्थवात्” (शा, २. ३. ३३) ऎंब सूत्रार्थक्कॆ विरोध वागलिल्लवे ? ऎंदरॆ ई आक्षेपगळेनो न्यायवादवे, गुणगळिगॆ करवू ? आत्मनिगॆ आकरतवू हेगॆ कूडुत्तदॆंदु हेळुवदक्कागि, आत्मनु देह संबंध विल्लिदिरुव स्थितियुंटादरॆ, स्वतः महापरिशुद्धनॆंदू, कॆलसगळु नडॆदिरुव दॆल्ला देहमूलकवॆंदू, देहविल्लदिद्दरॆ ईतनु इंतह करगळन्नु माडुवु दिल्लवॆंदू, आत्मन स्वरूपवु ज्ञानाकारवागि महा विलक्षणवादुदु ऎंदू हेळि, स्वतः परिशुद्धनु, स्वतः अकल्ला ऎंदु स्वत शब्दवन्नु ऎरडु सल प्रयोगिसिरु तारॆ ; प्रकृति नियुक्तदणॆयल्लि वास्तववागियू अकरावादवने; आग प्रकृति मूलक नडॆयुव व्यापारगळु याववू इल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+What is said amounts to this The self which is by itself pure in nature, acquires agency in respect of various actions through associa tion with the gunas, arising from the continued flow of previous karmas When one sees the self thus, that the self by itself is no agent and is made up only of unlimited knowledge, then he attains to My
+
+state
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In short, if one perceives contact with the three Gunas arising out of past karmas as the agent and not the self for various actions, that is, the self by Itself is no agent of actions, then It achieves My likeness (19).
+</details>
 </details>
 
 कर्तृभ्यो गुणेभ्यो ऽन्यम् अकर्तारम् आत्मानं पश्यन् भगवद्-भावम् अधिगच्छतीत्य् उक्तम्;  
@@ -223,6 +249,14 @@ It is stated that one attains to the likeness of the Lord after perceiving the s
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अप्राकृत देह उंटागि बेरॆ विधगळाद व्यापारगळु भगवर रूपादिगळु उंटे उंटु. आग प्राकृत संबंध व्यापारगळु इल्लवु. आदुदरिंद आकरवु. देह संबंधवू ई सात्विकादिगुणगळू तन्न स्वरूपक्कॆ सेरिदवल्लवु. सात्विकनिगॆ ऎंदिगिद्दरू बिट्टु होगतक्कवुगळे. हीगिरुवल्लि हिंदिन जन्मगळल्लि माडिद कर्मगळिगनुसार वागि आगुणगळे ईगिन प्रवृत्तिगळिगॆल्ला हेतुवु ; इवु तन्न स्वरूपक्कॆ अ॰टिदवल्लवु ऎंबनु संधानविरबेकॆंदु तोरिसुवदक्कागिये, अवुगळिगेनॆ कत्ववू; ऎंब, आत्मा अकावॆंब, ज्ञानविरबेकॆंदु हेळल्पट्टितु. अंतह तिळुवळिकॆयुळ्ळवने प्राज्ञनॆंदु हेळुवदक्कागिये “द्रप्पा” ऎंब प्रयोगवु. ई अभिप्रायवु हि॰दॆ १३ने अध्यायद २९नॆय श्लोकदल्ल उपपादितवु. हीगॆ हेळिदुदरिंद आत्माविगॆ कत्रत्व भोक्तत्वगळन्नु हेळुव ब्रह्मसूत्रगळिगॆ विरुद्धवाद उप देशवॆंदु भाविसतक्कद्दल्लवु. एकॆंदरॆ ई ग्रंथदल्ले १३नॆय अधायदल्लि २०, २२नॆय श्लोकगळल्लि आत्मनिगॆ कत्रत्वभोक्त त्वगळुंटॆंदु हेळल्पट्टिरुत्तदॆ. अकरा ऎंदु हेळुवाग बंधकगळाद कर्मगळन्नु माडुवदिल्लवु. कर्मग ळन्नु माडुवदे इल्ल ऎंब अर्थवल्लवु ; एकॆंदरॆ मुक्त दशॆयल्लि परमात्मनिगॆ नित्य कैवन्नु माडुवनु. अदू अल्लदॆ श्रुतियु जक्ष र्ड रममाण” ऎंदु हेळुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It has beon stated that one attains to the state of the Lord by seeing the self as a non-doer and as other than the gunas which are the agents Now He (Sri Krana) describes of what kind this state of the Lord is
+
+**Notes:**  
+720. Sri Sankars interprets, which form the seed for the production of the body'
 </details>
 </details>
 </details>

@@ -72,6 +72,22 @@ The knowledge of action which ought to be done, the act to be performed, and the
 
 भाष्यार्थवु हिंदिन श्लोकदल्लि हेळल्पट्ट, कल्मविषयवाद ज्ञानवू, य कल्मशब्दगळिगॆ हेळल्पट्ट करवू, मत्तु परिज्ञातावागि अनंतर कावागि हेळल्पट्ट अधिकारियू, अवे ई श्लोकदल्लि ज्ञानं करच काच ऎंदु हेळल्पट्टु, ई मूरू गुणभेददिंद सात्विक राजस तामसगळागि मूरु मूरु विधगळॆंदु विवेकिसि हेळि, अदन्नु सावधानदिंद केळु ऎन्नु तारॆ. ई श्लोकवु प्रतिज्ञावाक्यवागि, अवुगळ गुणभेदगळन्नु मुंदॆ ऒंभत्तु श्लोकगळ मूलक २८नॆय श्लोकांत्यदवरॆगू उपपादिसि हेळु तारॆ. हिंदिन श्लोकदल्लि करणं ऎंदु कार सामग्रियु हेळल्पट्टितल्ला अदर विषयवु हेगॆ ऎंदरॆ अदु करदल्ले अडगिदुदु ऎंदु भाविसतक्कद्दागिरुत्तदॆ. मूलद ज्ञानशब्दार्थवेनॆंदरॆ कर व्यविषयज्ञानं माडबेकागिरुव यज्ञादि कल्मद विषयवाद ज्ञानवू, करवॆंदरॆ अनुष्ठियमानंचकर अनुष्ठिसबेकागिरुव करवू, करा ऎंदरॆ तस्यानुष्ठाताच- करानुष्ठान माडुव अधिकारिय सह, सत्वादिगुणभेदतः-सत्वरजस्तमो गुणगळ भेद मूलकवागि, व-मूरु मूरु विधगळे ऎंदु, प्रोच्यते-हेळल्पट्टिरु इदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 Knowledge, action and the agent in the context which enumerates the (effects of the) gunas, each of these is said to be of threr kinds according to the differences of the gunas Hear about them also an they are
+
+In the context which enumerates the gunas,873 that is, in recount- ing the effects of the gunas, knowledge about the work that ought
+
+to be done, the work that is being done, and the performer of that work are stated to be of three kinds, according to the differences based on the sativa and other gunas Hear about these also as they are That is, hear about these, knowledge and the other things, which are differentiated according to the gunas
+
+arfararen farting arvari fafa enfer
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** There are three kinds of knowledge , act and agent doer which have been declared in the science of gunas, according to the difference in the science of gunas. Listen about from Me.
+</details>
 </details>
 
 **यथावत् शृणु तान्य् अपि** -- तानि गुणतो भिन्नानि ज्ञानादीनि यथावत् शृणु।
@@ -106,6 +122,19 @@ Sloka
 गुणसंख्याने ऎंदरॆ गुणकारगणने-सात्विक राजस तामस गुण गळिंदुंटागुव काव्यद परिगणनॆयल्लि, यथावच्छणुतान्यपि ऎंदरॆ तानि गुणतोभिन्नानि ज्ञानादीनि यथावच्छणु-सात्विक राजस तामस गुणगळ मूलक बेरॆबेरॆयागि तोरुव आ ज्ञानकरकर गळन्नु आ गुण भेदगळिंद अवु हेगॆ इवॆयो हागॆये तिळिसुवॆनु. सावधानदिंद केळु. इलि गुणसंख्याने ऎंबुदक्कॆ सांख्य सिद्दा प्रक्रियॆयु संख्यानशब्ददिंद हेळल्पट्टितॆंदु भाविसुवरु; इदक्कॆ प्रमाणवू इल्लदॆ, आकापिल सिद्धान्हवु ब्रह्मसूत्रगळल्लि खंडिसल्पट्टु, आ सिद्धानवु अप्रस्तुतवागियू अनुपयोग वागियू इरुवदरिंद आ अर्थवु इल्लि अनुपादेयवु ; आदुदरिंद गुण
 
 संख्याने ऎंबुदक्कॆ गुणकार गणने ऎंदु अर्थ माडिरुत्तारॆ. इल्लि यथा वत् ऎंब शब्दवु सात्विकादि गुणगळिंद हेगॆ भिन्नवागिरुत्तदो हागॆ ऎंब अभिप्रायवन्नु सूचिसुवदक्कागि गुणतोभिन्नानि ऎंदु व्याख्यान माडिरु त्तारॆ. मुंदॆ ऒंभत्तु श्लोकगळिंद हेळल्पडुवदक्कॆ इदु प्रतिज्ञारूप श्लोकवु, शृणु ऎंदु केळुत्ता इरुववनन्ने कुरितु हेळिदरॆ सावधानदिंद चन्नागि केळु ऎंब अभिप्रायवु सूचितवु. ॥१९॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+874. Sri Sankara says that this is the one and only Self of nondualise (od (Vienu) is the one thing to be known mentioned in this verse, according to Sri Madhva  
+875. The point here is that all individual selves, being of the form of know ledge, are similar to one another. The single entity refers to the class of selves  
+876 That is, at the time of taking up the performance of works
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The knowledge of Karma (action) to be performed, the act itself and the one performing it are of three types each, each of them being divided based on Satthva etc. Listen about them, 'differentiated' as per Gunas' (19).
 </details>
 </details>
 </details>

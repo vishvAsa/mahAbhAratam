@@ -50,6 +50,20 @@ The demoniac men do not know the 'path of action and renunciation,' viz., the Ve
 
 निवृत्ति लक्षणं धर मृषि र्नारायणो ब्रवीत्” ऎंबल्लि निवृत्तियु धर्म वॆंदु हेळल्पट्टु इंतह मोक्षधर्मवन्नु नारायण ऋषियु उपदेशिसिद नॆंदू, इतर श्रेयस्सन्नु कॊडुव धर्मवन्नु चतुर्मुखनु हेळिदनॆंदू हेळ ल्पट्टिरुत्तदॆ. इल्लि न विदुः ऎंदु हेळिरुवदरिंद आसुरी सर्गक्कॆ तमस्सिन प्राचु र्यदिंद ४नॆय श्लोकदल्लि हेळिद अज्ञानवु इल्लि विवरिसल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+7. Demomacal men understand nesther the path of activity in religion, nor that of renunciation Nor 18 cleanliness found in them, nor even regulated observance, nor truthfulness
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** They say the Universe is unreal with no foundation, no God in control of it. It is conceived in lust by union of male and
+
+:
+
+The demoniac men know not the Vaidhik Dharma whose path is one of action, prosperity and final release.
+</details>
 </details>
 
 **न** च **शौचं** वैदिक-कर्म-योग्यत्वं शास्त्र-सिद्धं, तद् बाह्यम् आभ्यन्तरं चासुरेषु न विद्यते।  
@@ -104,6 +118,26 @@ means they do not have the conduct – that means karmas such as sandhyavandana 
 
 अशुचियादवनॆंदू अवनु सकल कर्मक्कू अनर्हनॆंदू “सन्हा हीनो शुचि र्नित्यमनर्हस्सत्व कसु ऎंबल्लि हेळल्पट्टिरुत्तदॆ. संध्यावंदनादिगळिंद इंतह शौचवू अल्लदॆ अचारा लभते चायुः आचारा लभते श्रीयं । आचा रा मापोति पुरुषः प्रेत्य हच” (भारत, अनु) आचारदिंद आयुस्सन्नू, ऐश्वरवन्नू, कीर्तियन्नू, इहपरगळल्लि हॊंदुवरॆंदु हेळल्पट्टि रुत्तदॆ. हीगॆ नित्य नैमित्तिक कर्मनिष्ठरु देहारोग्य संपत्तन्नु हॊंदिदव रागि बहुकाल बदुकिरुवदु नमगॆ प्रत्यक्ष सिद्धवाद विषयवु. हीगॆ ऐहिक फलदा यकगळाद कर्मगळन्नु वैराग्यदिंदिरुव प्रपन्ननु अनुष्ठिसबहदो ? ऎंबाक्षेप दल्लि, अंतह फलत्याग बुद्धियिंद भगवत्यर्थवागि माडतक्कद्देविना, बिट्टरॆ प्रत्यवायवु. ई वर्णाश्रम धर्मगळु जीवात्मस्वरूपक्कॆ अंटिदवल्लवु ; अदु बहु पवित्रवागि नम्मन्नु भगवंतन स्वरूपक्कॆ तुल्यवागि माडुवंताद्दु. मेलिन श्री पराशरवाक्यानुसार जीवन जन्मदिंटाद देहक्कॆ संबंधिसिदुदागि देहविरुव वरॆगू अप्रपन्नने आगलि, प्रपन्नने आगलि, माडबेकाद आज्ञा कैर्यवु. आदुद रिंद प्रपन्ननिगागलि भक्ति योगनिनिगागलि आवश्यकविल्लवॆंब कॆलवर वादवु सरि यल्लवॆंबुदु ई श्लोकदिंद व्यक्तवु ; एकॆंदरॆ आचार त्यागवु आसुररल्लि उंटॆंदु हेळिरुवदरिंद आजीवनापेक्षॆ इरुव मनुष्यनु विहित वर्णा श्रमाचारवन्नु अनुष्ठिसले बेकु. ई वादवु ईगिनकालद महनीयरिगॆ इष्ट ऎल्लवु, श्री भगवद्गीतॆयन्नु कैयल्लि हिडिदु अत्यादरदिंद पठिसुत्ता, “चातु र्वण्य्रं मया सृष्टं गुण कर्म विभागशः” ऎंदु पदेपदे श्लोकवन्नु हेळुत्ता, आ चातुर्वण्य्रकर्मगळल्लि इतिकर्तव्य तारूप श्रद्धॆ इल्लदिरुवदु नोडि दरॆ परमाश्चर्यविषयवागिरुत्तदॆ. भगवद्गीतॆयन्नु हॊगळदवने इल्लवु; अदरॆ अदरंतॆ अनुष्ठानपररु अति विरळरे ऎंदु शोकिसतक्कद्दागिरुत्तदॆ. श्री यतिव ररु इंतह संध्यावंदनादि कर्मगळन्नु ऎसगुवदर आवश्यकतॆयन्नु तोरिसुव दक्कागि यथोक्तम् ऎंदारंभिसि धक्ष स्मृतिय प्रमाणवन्नु उदाहरिसुत्तारॆ. (१) संध्याहीनः - संध्यावंदनॆयन्नु त्रिकालदल्लू माडदिरुववनु, नित्य यावागलू, अशुचिः - अशुचियादवनु, सत्व करसु - समस्त वैदिक कर्मग ळिगू, अनर्हः - अयोग्यनु; इति यथोक्तम् - ऎंदल्लवे हेळिरुवदु. इदरिंद प्रातस्संध्यावंदनॆयन्नु माडदिद्दरॆ इतर याव कर्मानुष्ठानक्कू योग्यनल्लवु. ई मेलिन प्रमाणद उत्तरार्धवु, यदतुरुते कर न तस्य फलभाग्यवे?” ऎंदिरुत्तदॆ. संध्यावंदनॆयन्नु माडदे अनुष्टिसुव बेरे कर्मवु अवनिगॆ फलवन्नु कॊडुवंताद्दु आगुवदिल्लवॆंबर्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The demoniacal men do not understand, do not know at all, the path of activity in religion and that of renunciation, 785 that 18, the religious observance prescribed in the Vedas as the means for worldly prosperity and that as the means for salvation Cleanliness is the fitness, as enjoined in the sastras, for performing the rites pre- scribed in the Vedas. That cleanliness, whether external or internal, 18 not found among the demoniacal Nor even regulated observance Even that regulated observance, consisting of twilight prayers and such other rites, by means of which this internal and external cleanliness 18 produced, even that regulated observance is not found among them
+
+For it has been declared "He who does not perform the twilight prayers, is always unclean and is unfit for doing all religious rites" (Manu, II. 103) Similarly, truthfullness is also not found among them That is, speaking what is beneficial to beings and is in accor dance with knowledge is not found among them
+
+Moreover
+
+**Notes:**  
+795 Sri Sankara explains provrits as what ought to be done to achieve the desirable ends of human life and mert as abstinence from activity leading to evil rosulte  
+786 According to Sri Sankara, the domoniacal men say that the world is unreal even as they themselves are almost unreal Sri Ramanuja thinks that there is hore a reference to philosophical schools which do not accept the Brahman as the basis of the world-schools like those of Kapila, Prabhakara, Kumarila, the Jainas, the Bauddhas and the Carväkas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Cleanliness as also right conduct as established in shaastras is alien to these men.
+
+Sandhya Vandana (twilight prayers) which is a means for both internal and external cleanliness and renders one suitable for any rites, is not familiar to them.
+</details>
 </details>
 
 तथा **सत्यं** च **तेषु न विद्यते** सत्यं यथार्थ-ज्ञानं भूत-हित-रूप-भाषणं तेषु न विद्यते।
@@ -134,6 +168,11 @@ Likewise, 'truth' is not found among them, viz., that truthful speech, which is 
 श्रीमद्भगव्यां
 
 निग्रहक्कू ऒळगागुवनॆंब भाववु. आदुदरिंद ईतनु माडुव भगवदाराधनॆ मॊदलाद समस्त कर्मगळिगॆ मुंचॆ प्रातस्संद्योपासनॆयन्नु माडिरबेकॆंदु विधिसल्पट्टितु. आदरॆ प्रातस्संध्यावंदन कालक्कॆ मुंचॆ माडुव करवाद धनु प्रासाराधनॆयल्लादरो आराधनात्परवे संध्यावंदनॆयन्नु माडबहुदॆंदु हेळिदंतायितु. तथा - हागॆये इन्नु यावुदु अवरल्लिरुवदिल्लवॆंदरॆ? सत्यं ई तेषु न द्यते - ऎंदरॆ यथाज्ञानं, भूतहित रूप भाषणं तेषु न विद्यते- यथार्थज्ञानजन्यवागि प्राणि हितरूपवाद भाषणवु आ आसुरप्रकृति गळल्लि इरुवदिल्लवु. इन्नु यावुदु इरुत्तदॆ ऎंदरॆ असत्यवू, ४नॆय श्लोकदल्लि हेळिद पारुष्यवू इरुत्तवॆ ऎंब भाववु. सत्यं बूया त्रियं यार् ऎंबल्लि हेळिरुवहागॆ सत्यवॆंदु हेळिसिकॊळ्ळुवदक्कॆ आ भाषणवु यथार्थवागियू इरबेकु, भूत हितरूपवागियू इरबेकु ; इंतह सत्यवु दैवी प्रकृतिय गुणवॆंदु प्रथम श्लोकदल्लि हेळल्पट्टिरुवदरिंद, अंतह गुणवु आसुर प्रकृतियल्लिरुवदिल्लवॆंदु इल्लि हेळल्पट्टितु. आचारदिंद शौच वुंटागुवुदादरॆ मॊदलु कारणवन्नु हेळि अनंतर काव्यवन्नु हेळबेकादुदु क्रमवल्लवो ? ऎंदरॆ मॊदलु कारविल्लवॆंदु हेळिबिट्टु, अदेकॆ ऎंब प्रश्नॆयल्लि कारणवे इल्लवॆंदु हेळुवदू कूड न्यायवे, ऎंदु तिळिसुवदक्कागि, “तद्भाह्या स्वरशौचं” ऎंदारंभिसिद वाख्यानवु. ॥७॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Further, truthful speech which contributes to one's welfare, is not in their nature (7).
 </details>
 </details>
 

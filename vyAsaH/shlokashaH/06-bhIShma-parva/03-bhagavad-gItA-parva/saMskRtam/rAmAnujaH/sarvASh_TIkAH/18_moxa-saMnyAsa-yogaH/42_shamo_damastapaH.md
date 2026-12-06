@@ -51,6 +51,26 @@ title = "42 शमो दमस्तपः"
 
 अदन्नु हेळि तन्मूलक अयथार्थ ज्ञान निरासक्कागि विस्तरवागि व्याख्यान माडिरुत्तारॆ. कुदृष्टिगळ अपार्थवन्नु निर करिसुवदक्कागि वैदिकार्थ कृष्ण स्य ऎंब भाष्यवु. वेदगळ यथार्थ ज्ञानदिंद तत्व निर्देशवु विज्ञान शब्ददल्लिन उपसर्गदिंद बोधिसल्पट्टिदन्नु अवतारिकॆये मॊदलाद स्थळगळल्लि हेळिद्दरू इन्नू लु सल इल्लि मुंदॆ ज्ञापककॊडुत्तारॆ तम्म सिद्दाद मुख्य प्रति यॆयु संग्रहवागि हेळल्पडुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+42 Control of the senses, control of the mind, austerities, purity. forbearance as also rectitude, knowledge (of what is higher and lower), comprehension of particulars (about the extraordinary qualities of the Lord), faith (in God and religion)-all this is the duty of the Brahmin derived from his innate disposition
+
+Doma 18
+
+Sama is controlling the external organs of sense controlling the mind (antakkarana) Tapas (austerities) is disciplining the body by way of restricting enjoyments as taught in the idetras Purity is fitness for carrying out the rituals enjoined by the sdstras Forbearance is the freedom of the mind from agitation of one who is being injured by others Rectitude is the manifestation towards others
+
+of such external behaviour as is in oonsonance with one's own mind Knowledge is the knowledge about the real nature of the superior prinople and the inferior principles Viñana is knowledge relating to the distinctive attributes which belong uniquely to the Supreme Reality Faith (astikya) 18 the firm conviction in the truth of all thing taught in the Vedas. The meaning is that it cannot be shaken by any reason whatever.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** the Gunas, born of their nature
+
+the other classes, born of their nature.
+
+Keenly devoted to his own natural duty, man attains the highest perfection. Now hear from Me as to how one devoted to his own duty attains perfection.
+</details>
 </details>
 
 **आस्तिक्यं** वैदिकार्थस्य कृत्स्नस्य सत्यता-निश्चयः प्रकृष्टः;  
@@ -121,6 +141,22 @@ title = "42 शमो दमस्तपः"
 
 (४) भोक्तारं यज्ञतपसां....ज्ञाता मां शान्ति मृच्छति इदर र्थवु हिंदॆये उपपादितवु ; इदु भाष्यद “ तदाराधन भूतं चं वैदिकं कर” ऎंबुदक्कू तैराराधितो धरार्थ काममोक्षां फलं प्रयच्छति ऎंबुदक्कू प्रमाणवु. इल्लि ज्ञात्वानां शान्ति मृच्छति- तानु सत्व सुहृत्तादुदरिंद तन्नन्नु करगळिंद आराधिसि आश्रयिसुवनु सत्वविध पुरुषार्थगळन्नु हॊंदुवदर मूलक सविध सुखवन्नू हॊंदुवनॆंबर्थवा दुदरिंद धरार्थ मोक्षाख्यं फलं प्रयच्छति ऎंबुदक्कॆ प्रमाणवागि भाविसबहुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+of auspicious qualities, such as excellence of which is limitless He's that which is to be known He alone is the only cause of
+
+Astskya is firm conviction in this truth which is to the following effect. The Lord Vasudeva who is the Highest Person 18 denoted by the expression, Supreme Brahman He is free of the slightest trace of all defects He has innumerable hosts knowledge, strength and others, the and which arise from His own nature from the entire Vedas and the Vedanta the universe He constitutes the support to the entire universe alone causes the activity of all things in the Vedas constitute His worship different works (that are appropriate and suitable) He bestows the results known as righteousness, wealth, fulfilment of desires and final release
+
+He
+
+And all the works enjoined When worshipped through
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Aasthikya' further is firm conviction in the following aspects The Lord, Vaasudeva is Supreme Brahman Himself; He is devoid of the slightest trace of evil; He has innumerable auspicious qualities like knowledge, strength etc which are unlimited; Vedas' sole purpose is to reveal His nature, and He can be known only through Vedas; He is the sole cause of the Universe and actuator of all; when worshipped as taught in Vedas He grants Dharma, Artha, Kaama and Moksha.
+</details>
 </details>
 
 > वेदैश् च सर्वैर् अहम् एव वेद्यः। (गीता 15।15)  
@@ -162,6 +198,26 @@ That such is the meaning has been declared in the following text: 'Indeed I am t
 
 गळाद अपार्थगळन्नु ऎल्लि हेळुवरो ऎंदु “ भिभेत्यल्प शतद्वेदो मामयं प्रतरिष्यति वेदवु नडगुत्तदॆंदु हेळल्पट्टिरुत्तदॆ. आदुदरिंद महर्षिगळु तुंबा श्रमपट्टु वेदवाक्यगळिगॆ सर्वसमंजसार्थगळन्नु प्रदर्शि सुवदक्कागि “इतिहास पुराणा ब्यां वेदं समुप ब्रह्मत्” ऎंबल्लि हेळिरुवहागॆ इतिहासादिगळल्लि उपब्रह्मण माडिरुत्तारॆ, अदर सारतमा र्थगळन्नॆल्ला ई गीतॆयल्ले संग्रहिसबहुदॆंदू ई इष्टु मात्र प्रमाणगळे सरियाद ज्ञान विज्ञानगळन्नु कॊडुत्तवॆ ऎंब भावनॆयिंद श्री यतिवय्यरु उदाहरिसुत्तारॆ. इदक्कॆ व्यत्यस्त भाववु आस्तिक्यवागुवदिल्लवॆंबुदु सूचितवु. इतिहि उच्छते - हीगल्लवे श्री कृष्ण भगर्वारवरिंदले ई गीतोपनिषत्तिनल्ले हेळिरुवदु ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This has been, indeed, declared in the following passages "I alone am to be known from all the Vedas" (XV 15), "I am the source of everything, everything proceeds from Me" (X 8), "Knowing Meas the enjoyer of all sacrifices and austerities,
+
+he attains peace
+
+(V 29), "(Thus) other than Myself, there is nothing else whatever which is higher, O Arjuna (Dhananjaya)" (VII 7), "Man attains perfection by worshiping by his own duty Him from whom is the activity of all beings and by whom all things are pervaded (XVIII 46), and "He who knows Me to be birthless, without beginning and the great lord of the world
+
+"(X3)
+
+All this is the duty of the Brahmin arising from his innate dis-
+
+position pol
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In earlier texts, it has been declared: 'I am to be known from the Vedas; I am the origin of all; Knowing Me as the enjoyer of all sacrifices etc ..he achieves peace; He from whom proceeds all activities etc..by worshipping Him.... will a man reach perfection ; He who knows Me as unborn, without a beginning...' Such are Braahmana's duties flowing from his inherent nature (42).
+</details>
 </details>
 
 तद् एतद् ब्राह्मणस्य **स्वभावजं कर्म**।
@@ -185,6 +241,12 @@ Such are the duties of the Brahmana arising from his inherent nature.
 तदे तत् - हागॆ दमवॆंदारंभिसि आस्तिकदवरॆगू हेळिरुवदॆल्ला, ब्राह्मणस्य स्वभाव जंकर, सुकृतियाद ब्राह्मणनिंदुंटागुव कर्मवु; अथवा ब्राह्मणनिगॆ सुकृत परिपाकदिंदुंटागुव कर्मवु. हीगॆ हेळिदुदरिंद सुकृत परिपाकवु ऎरडन्नु उंटुमाडबेकु; ब्राह्मणयोनियल्लि जन्मक्कू कारणवागबेकु ; सत्वविवृद्धि यन्नुंटुमाडि इंतह गुणकर्मगळिगू हेतुवाग बेकु; कॆलवर सुकृतवु ब्राह्मणयोनियल्लि जन्मक्कॆ मात्रवे हेतुवागि ई गुण कर्मगळिल्लदिरबहुदु; इन्नू कॆलवरिगॆ ब्राह्मणयोनियल्लि हुट्टुव सुकृतविल्लदॆ, इतर वर्णदल्लि जन्मविद्दरू सत्ववृद्धि इरबहुदु, आदुदरिंद ब्राह्मं कर स्वभावजं ऎंदु हेळिरुवदर अभिप्रायवेनॆंदरॆ साधारणवागि सुकृत परि पाकदिंद ब्राह्मणयोनियल्लि हुट्टिदवरल्लि ई गुणकर्मगळु इरुवदु हॆच्चु ऎंबभाववे विना ऎल्ला ब्राह्मणरल्लू उंटॆंदु इल्लि हेळल्पडलिल्लवु.
 
 शमोदु स्व पचं इत्यादिगळेनो करस्वभावजं ऎंबल्लि सहजकर गळॆंदेनो ऒप्पबहुदु. आदरॆ ज्ञानं विज्ञानं इवुगळु कर्म हेगॆ ऎंदाक्षे पिसबहुदु. तिळियुवदू कूड मनो प्रवृत्तिद्वारा आदुरिंदलागलि, अथवा ज्ञानवु मनस्सिन धर्मवागि प्रवृत्तिगॆ हेतुवागुवदरिंदागलि, हागॆ प्रयोगवॆंदु भाविसबहुदु. ज्ञानवु यावुदॆंबुदन्नु १३नॆय अभ्यायदल्लि ७ - ११ श्लोकगळल्लि विशदवागि तिळिसि, कॊनॆयल्लि “ एतज्ञानमिति प्रोक्तं अज्ञानं यदतोन्यथा ऎंदु उपसंहारमाडिरुत्तारॆ. हागॆये शमदमादिगळू प्रोक्तवु. हीगिरुवल्लि पुनः इल्लि हेळोणवेतक्कॆ ? ऎंदरॆ कर्मदल्लू इवुगळु सेरिदवॆंदु तोग्रडि सुवदक्कागियू, भगवंतन नियमनानुसारेण सात्विक पूर्वकर्मफलवागि पुरुषनु अनुष्ठिसुवनॆंदु तोरुवदक्कागियू, मत्तु ई अध्यायवु हिंदॆ हेळिदुवर अनुवादवॆंदु तोरिसुवदक्कागियू इल्लि उपात्तवॆंदु भाविस तक्कद्दु. आदुदरिंद ब्राह्मं कर्म ई तॆरनादुदॆंदु उपदेशवु. ॥ ४२ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+901 There appears to be a reading, brahma-karma', but it is adopted noither by Sri Sankarn nor by Sri Ramanuja both of whom read' bråkman barma'
 </details>
 </details>
 </details>

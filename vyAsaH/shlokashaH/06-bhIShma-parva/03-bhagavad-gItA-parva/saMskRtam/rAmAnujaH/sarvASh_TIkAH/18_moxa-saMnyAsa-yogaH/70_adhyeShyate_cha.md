@@ -63,6 +63,20 @@ He who will study the dialogue between us, which is consistent with the path to 
 
 हीगॆ यावनु अधिकरिसुवनो, सः- अंतवनु, तेन ज्ञानयज्ञन अ॰तह ज्ञानरूपवाद यज्ञदिंद, भक्तियोगवाद उपासनवु ऒंदु ज्ञानरूपवाद उपायानुष्ठानवागि ऐकांतननः प्रवृत्तियिंद साध्यवादुदरिंद, ज्ञान यज्ञवॆंदु हेळल्पट्टितु ; इंतह प्रवृत्तियुंटागुव हागॆ माडि, इष्ट स्प्याम्-आतनिगॆ तुंबा इष्टवुळ्ळवनागुवॆनु, इति-ऎंबुदु, मेमतु-नन्न दृढसङ्कल्पवु ; ई श्लोकद सङ्गहाभिप्रायवेनॆंदरॆ तिळिसुत्तारॆ :- अर्स्मि- ई संवादरूपगीताशास्त्रदल्लि यः ज्ञानयज्योऽभिधीयते - याव ज्ञान यज्ञवु, * ज्ञानयज्ञन चान्ने यजने मामुपासते ” ऎंदु (९-१५) ऎंबदागि हेळल्पट्टिरुत्तदो तेन अंतह उपदेशवन्नु हॊंदुवदे ऒंदु ज्ञानयज्ञवु, अदरिंद अहं - नानु, एतदध्ययन मात्रेण - ई ग्रंथद गुरुमुखेन पठणमाडुवदरिंदले, इष्ट स्था मित्य र्थः-हागॆ अधिकरि सुववनिगॆ प्रियनादवनागुवॆनु, ऎंदरॆ सिद्धोपायनागि निंतु, आतनिगॆ श्रेय सॊल्ला क्रमेण उंटागुव हागॆ माडुवॆनु, ऎंदरॆ करयोगादि परंपरॆगळ अनुष्ठानदल्लि प्रवृत्तियुंटागुव हागॆ माडुवॆनॆंबुदु सूचितवु. आदरॆ हिंदॆ गीता ४.३३रल्लि “श्रेर्या द्रव्यमयाद्य ज्ञात् ज्ञानयज्ञः परंतप” ऎंबल्लि हेळल्पट्ट ज्ञानयज्ञवादरो इल्लि विवक्षितवल्लवु ; अदु करयोगदल्लि सेरिद यज्ञगळन्नु कुरित विषयवु. ई ज्ञानयज्ञवादरो उपासनवे परवसानवागियुळ्ळदादुदरिंद भिन्नवु * कषाये करभिः पक्के ततो ज्ञानं प्रवरते” ऎंदु श्रुतियु हेळिरुव ज्ञानवे ई ज्ञान यज्ञ शब्ददल्लि हेळल्पट्टितॆंदु भाविसतक्कद्दु. “ सज्जायते ” ऎंब महर्षिय उक्कि यल्लि (वि, पु. ६.५.८७) हेळल्पट्ट ज्ञानवे इल्लि विवक्षितवॆंदु भाविसतक्कद्दु, इंतह ज्ञानवे ग्रंथदल्लि हेळल्पट्टु, अंतह ग्रंथद अध्ययनवन्नु ऒंदु ज्ञानयज्ञवन्नागिये भाविसि, अदरिंद अंतह गीतापठनवन्नु माडिदवनन्नु अनुग्रहिसुववनागि आतनिगॆ श्रेयस्सन्नुंटुमाडुवनॆंबुदु तात्सरवु सद्दु रुविन मूलक गीतोपदेशवन्नु हॊंदि पठिसुत्तिरुववनु, तन्न अनुग्रहक्कॆ पात्रनागि श्रेयस्सन्नु हॊंदुवनॆंबुदु ई श्लोकद सङ्ग हतात्सरवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+70 It se My conviction that I shall have been worshipped through the sacrifice of knowledge by him who will study this dialogue between us which is in harmony with righteousness
+
+He who will study this dialogue between us which is in harmony with righteousness, by him I shall have been worshipped through the sacrifice of knowledge Such 1 My conviction. The meaning 18 that sacrifice of knowledge which is mentioned in this (work). have been worshipped through it
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** And I declare that he who will study this dialogue of ours which is consistent with Dharma, by him shall I be worshipped through the sacrifice of knowledge; such is My opinion.
+
+Whoever will study this dharma-imprinted dialogue, I shall be worshipped through, jnaana yajna, sacrifice of knowledge.
+</details>
 </details>
 
 
@@ -108,6 +122,18 @@ The meaning is that whateve sacrifice of knowledge is taught herein, by that I s
 संवादं ऎंबुदरिंद उपनिषत्तुगळल्लि इतिहास पुराणगळल्लू ऎल्ला शास्रो पदेशवु शिष्य प्रश्नॆयन्नुद्देशिसिगुरुविन सदुपदेशवागिये इरुत्तदॆ. भारत, भागवत रामायणादिगळल्लि विष्णु पुराणादिगळल्लू ई गुरुशिष्य संवाद रूप कथनवन्नु काणबहुदु. ई श्रीमद्भगवद्गीतॆयल्लादरो, गुरुवु लोकगुरुवे आगि, शिष्यनू तदंशनेयादुदरिंद विशेषवाहात्मयुळ्ळद्दागि उपनिषत्कार भूतारवागिरुवदरिंद निरतिशयमाहात्मियु, उपनिषत्तुगळु हेगॆ उच्चारणा नूच्चारणियरूपवागि अध्ययनमाडल्पडतक्कद्दू, हागॆये अवुगळ सारभूत वाद ई ग्रंथवू ऎंबुदन्नु सूचिसुवदक्कागि अधैष्यते ऎंब प्रयोगवु, आदुदरिंदले ई गीताशास्त्रदल्लि आदरविल्लद महनीयरे इल्लवु. ऎल्ला देशद प्राज्ञरू ई ग्रंथदल्लि स्वारस्यवन्नु आस्वादनमाडि मैमरॆतिरुत्तारॆ. हागॆये
 
 परमभागवतोत्तमराद संजयरु कॊनॆयल्लि धृतराष्ट्रनन्नु कुरितु विस्मितरागि हेळुत्तारॆ :-* रार्ज संस्कृत्य संस्कृत्य संवाद मिम मद्भुतम् । केशवार्जुनयोः पुण्यं दृष्यामिच मुहुरुहुः ” ऎंदु हेळि, ऒंदु सल हेळिदुदु सालदॆ, “ विस्मयोमे महारार्ज दृष्यामिच पुनः पुनः ऎंदु इन्नॊंदु सल हेळि, विस्मयवन्नू आनंदवन्नू प्रदर्शिसिरुत्तारॆ. इंतह विस्मयवू आनंदवू साधारणवागि ऎल्लरिगू उंटागलारदु ; सार ग्राहिगळाद मर्हागळे अनुभविसबल्लरु. * कल्लुसक्करॆसवि बल्लवरे बल्लरु ” ऎंब देवर पदवु ज्ञापकक्कॆ बरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+942. The reference here, says TC, is to the sacrifice of knowledge mentioned in IX 15, and not to that in IV 33. This is evidently because the latter refers only to the element of knowledge in karma-yoga Sri Sankara explains that jdma-yaja is the best, being mental worship, among red (ceremonial worship), ape, updhi (muttering prayers inaudibly) and manosa (mental worship) This is also accepted by TC  
+943 Listening implies listening to a preceptor and thus precludes unsyste matic study by one's own unaided efforts The fruits of such listening are not the celestial worlds like Suorgs, which too are almost like Hell in keeping one away from final release, but contact with a group of devotees who will inculcate devotion and lead one to salvation (7 C.). Sri Sankara thinks that lobos' bere refer to the worlds won by those performing agnihotrs and such other rituals
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+That is, I shall be worshipped merely by study of the sacrifice of knowledge taught herein (70).
 </details>
 </details>
 </details>

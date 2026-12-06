@@ -35,3 +35,12 @@ Karma-yoga with all its constituents has so far been expounded. The rules for th
 
 प्रथम पट्टवु संपूर्णवादुदु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः) - अवतारिका</summary>
+
+Having taught the various aspects of Karma Yoga, the Lord now explains the requirements for its practice concentration comprising "The vision of the self', attainable by both Jnaana Yoga and Karma Yoga, having already shown that 'Karma Yoga by itself forms a means for realisation of the self'. The Lord reconfirms the status of Karma Yoga as an independent means, together with jnaana playing its part, for 'the vision of
+
+the self.
+
+but
+</details>

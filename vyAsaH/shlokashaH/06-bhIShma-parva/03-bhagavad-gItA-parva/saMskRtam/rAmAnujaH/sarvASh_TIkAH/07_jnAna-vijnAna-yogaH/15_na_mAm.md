@@ -27,6 +27,13 @@ title = "15 न माम्"
 
 हॆच्चितु. इंतवरु परमनीचरु, हीगॆ दुष्कृतिगळागियू दुष्कृत तारतम्यवुळ्ळवरा गियू इरुवदरिंद, अवरु तन्नन्नु शरणुहॊंदुवदिल्लवॆंदु हेळिदरु ऎंब तात्पर्यवु. इंतवरन्नु मुंदॆ ९-१२ नॆय “मोघाशाः” ऎंब श्लोकदल्लि नि॰दिसिरुत्तारॆ. इंतवरिगॆ फलवू १६-१९ “क्षिपाम्य जसमशुर्भा” ऎंब श्लोकदल्लि हेळल्पट्टिरुत्तदॆ. अनेक व्याख्यातृगळु ई नाल्कु विशेषणगळू ऎल्ला मुस्कृतिगळिगू अन्वयिसुत्तदॆंदु बरॆदिरुत्तारॆ. शरणागतियन्ननुष्टिसदे इरुव रॆल्लरिगू इंतह नाल्कु गुणगळू समुच्चयवागि इरुवदन्नु लोकदल्लि कंडिरुव दिल्लवु. ज्ञानशून्यनु शरणागतियन्नु अनुष्ठिसुवदिल्लवु ; आदुदरिंद आतनु नराधमनु हेगॆ ? हागॆ शरणागतियन्ननुष्ठिसदवरॆल्लरू असुरभाववन्ने हॊंदिरबेकॆंब नियमवेनु ? असुरभाववन्नु हॊंदिदवनु तुंबा निकृष्टनु; मूढनु अष्टु निकृष्टनागुवने ? आदुदरिंद निकृष्टतॆयल्लू तरतम भाववु ई श्लोकदल्लि हेळल्पट्टिदॆ ऎंदु भाविसुवदे समंजसवु. ई श्लोकदल्लि दुष्कृतिगळ विषयवन्नु हेळि, मुंदिन श्लोकदल्लि सुकृतिगळ विषयवन्नु हेळुवदरिंद, ई ऎरडु श्लोकळु ऒट्टिगॆ पठनीयगळु. दुष्कृतिगळिगॆ ई श्लोकदल्लि नाल्कु विशेष गळिंद नाल्कु विध दुष्कृतिगळॆंदू उत्तर श्लोकदहागॆये सुकृतिगळु नाल्कु विशेषणगळिंद नाल्कु विधवॆंदू, ऎरडक्कू मध्यॆ, चतुर्विधाति ऎंदु हेळिदरॆ, हिंदक्कॆ दुष्कृतिगळ विषयदल्लि चतुर्विधा न भजंतेमां ऎंब अर्थवु सूचि तवागुवदरिंद, नमा॰दुष्कृतिनो प्रपद्यंते ऎंबल्लि चतुर्विधाः न प्रप द्यंते ऎंदु इट्टुकॊळ्ळुवदु समंजसवागि तोरुत्तदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Those evil - doers who are grossly foolish who are the lowest among mankind whose knowledge has been carried away by delusion (maaya) and who are party to the atheistic nature of the demons , such people do not surrender unto Me.
+
+[[१८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 **मां दुष्कृतिनः** पाप-कर्माणो दुष्कृत-तारतम्याच् चतुर्विधा **न प्रपद्यन्ते -- मूढा नराधमा माययापहृत-ज्ञाना आसुरं भावम् आश्रिताः** इति।
@@ -63,6 +70,11 @@ The answer to the question - why all are not inclined to surrender unto the LORD
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु:-यारु तन्नन्नु शरण हॊंदुवदिल्लवॆंब प्रश्नॆयु उंटाग बहुदॆंदु योचिसि, दुष्कृतिगळु प्रपदनवन्नु अनुष्टिसुवदिल्लवॆंदु हेळुत्तारॆ. हागॆये दुष्कृतिगळल्लि तारतम्यवन्नु उपदेशिसुत्तारॆ. नाल्कु विधवॆंदु कंठो क्तवागि हेळदिद्दरू उत्तरश्लोकदल्लि सुकृतिगळ विषयदल्लि नाल्कु विध तारतम्यग ळन्नु हेळुवदरिंद इल्लियू नाल्कु विध दुष्कृतिगळन्नु तरतमभेददिंद हेळिर बहुदु ऎंदु तिळिसुत्तारॆ. दुष्कृतिनः ऎंदरॆ पापकराण- पापकर्मगळन्नु माडिरुववरु, मां न प्रपद्यंते-नन्नन्नु शरण हॊंदुवदिल्लवु. दुष्कृत तारतम्यदिंद, ते-अवरु, चतुर्विधा-नाल्कु तरगतियवरु, भवंति-आगुत्तारॆ. (१) मूढाः, (२) नराधमा, (३) माययापहृतज्ञाना8, (९) असुरं भावनाश्रिताः, ऎंबुदागि मूढाळि यारॆंदरॆ, विपरीत ज्ञानवुळ्ळवरु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15 Fools, the worst of men, those persons whose knowledge is removed by maya and those who are subject to a deaunacal nature--all these evil-doers do not seek refuge in Me
 </details>
 </details>
 
@@ -155,6 +167,11 @@ The नराधमाs are those who though have basic knowledge of MY essentia
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎंबर्थवु ; मन्मुख्याना-ननगॆ अभिमुखवागि बरलु अनर्हरु. इवरिगॆ उपनिषत्तिन ज्ञानविल्लदिद्दरू पुराणेतिहासगळ ज्ञानविद्दु आश्रयिसदवरादुद रिंद नराधमरु-अधम मनुष्यरु, (३) माययापहृतज्ञानाः ऎंदरॆ, येषां-यारिगॆ, मद्विषयं मदैश्वर्य विषयंच-नन्न विषयवाद मत्तु नन्न विभूतिनियमनरूप ऐश्वर्य विषयवाद, ज्ञानं प्रस्तुतं-ईग हेळल्पट्ट ज्ञानवु, तदसंभावनापादिभिः कूटयुक्तः - हागॆल्लादरू उंटो ऎंदु हेळुव कुतर्कगळिंद, अपहृतं-अपहरिसल्पट्टितो, ते-अवरु, तथोक्ता-मायाययापहृत ज्ञानरॆंदु हेळल्पडुवरु, (४) आसुरं भाव माश्रिताः ऎंदरॆ मद्विषयं-नन्न विषयवाद मत्तु मदैश्वर्य विषयंच नन्न ऐश्वर्यविषयवाद, ज्ञानवु, सुदृढमुपपन्न- चन्नागि उंटागिद्दरू कूड, येषां द्वेषादैव भवति-यारिगॆ आ ज्ञानवु नन्नल्लि द्वेषक्कागिये परिणमिसुत्तदो ते अवरु, आसुरं भावमाश्रिता-ऎंदु हेळल्पडुवरु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Evil-doors, that is, men who commit sins, do not seek refuge in Me They are of four kinds,349 according to differences in their evil deeds-fools, the worst of men, those persons whose knowledge has been removed by maya and those who are subject to a demoniacal nature Fools are those who have perverted knowledge they consider the self which, in the manner stated earlier, finds its sole delight in dependence on the Lord, and (also similarly) the whole class of enjoy- able objects as their property The worst of men are those who are incapable of being devoted to Me, although My essential nature is known in general terms (to them) Those persons whose knowledge is removed by maya are those in whose case knowledge already existent about Me and about My glory is removed by deceitful arguments making it out to be inconsistent and possible they are so called (Then there are) those who are subject to a demoniacal nature They in whose case knowledge about My self and My glory, gamed thoroughly, gives rise only to hatred towards Me---they are subject to a demoniacal nature (Among these four classes) those who come (to be men- tioned) later and later are more and more sinful ( e., they are men- tioned in the ascending order of sinfulness) 350
 </details>
 </details>
 

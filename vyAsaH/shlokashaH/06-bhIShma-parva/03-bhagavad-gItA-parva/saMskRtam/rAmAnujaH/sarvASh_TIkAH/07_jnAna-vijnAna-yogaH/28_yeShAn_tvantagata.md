@@ -55,6 +55,18 @@ However, there are some whose sins, accruing from beginningless time, which caus
 
 मुंदॆ, भजंते-उपासनॆयन्नु माडुवरु ऎंदिरुत्तदॆ. गुणमया हात् विनिर्मुक्ताः ऎंबुदरिंद भगवत्संश्लेष विश्लेष सुखदुःखयुक्तरागुत्ता रॆंब भाववू सूचितवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+28. But the men of good deeds whose sins have come to an end-they, however, freed from the delusion of the pairs (of opposites), worship Me with enduring devotion
+
+But (there are a few) such men, whose sin-which forms the cause of desire and aversion towards the pairs of opposites made up of the gupas, which hinders the disposition directed towards Me and which has continued from beginningless time-has come to an end, that is, has become reduced through the accumulation of superior spiritual merit in a number of births Taking refuge in Me, and freed from the delusion made up of the gunas, they worship Me alone by force of the previously described gradations in good deeds,388 with enduring devotion, that is, with steady resolution, 369 for the sake of freedom from old age and death (se, the state of haivalya), for supreme enjoy ments and for attaining Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** But those men of virtuous deeds whose sins have come to an end are freed from the dualities of delusion (pairs of oppisites: hate / love etc) worship Me with a firm resolve in every way.
+</details>
 </details>
 
 **ते** पूर्वोक्तेन सुकृत-तारतम्येन मां शरणम् अनुप्रपद्य गुण-मयान् मोहाद् विनिर्मुक्ता जरा-मरण-मोक्षाय प्रकृति-वियुक्तात्म-स्वरूप-दर्शनाय महते चैश्वर्याय मत्-प्राप्तये च **दृढ-व्रताः** दृढ-सङ्कल्पा माम् एव भजन्ते।
@@ -105,6 +117,13 @@ Accordingly bhashya explains that the प्रतिबन्धक – obstruc
 
 कूड पाप शब्ददल्ले अंतर्गतवु. ऎरडू बेडिये, ऒंदु कब्बिणद्दु, इन्नॊंदु चिन्नद्दु. हिंदॆये “ चतुर्विधा भज मां” ऎंबल्ले इवरे हेळल्पट्ट रॆंदु तोरिसुवदक्कागि, मुंदिन ऎरडु श्लोकगळल्लू इवरुगळे हेळल्पडुव रॆंदू, इवरुगळु तिळियतक्कॆ कर्तव्य विषयगळु यावुवु ऎंबुदु मुंदॆ हेळल्पडुत्तदॆंदू, अष्ट माध्यायदल्लि इवु मुंदॆ हेळल्पडुत्तवॆंदू तिळिसुवदक्कागिये, मां भजने ऎंदु इष्टु मात्रवे मूलदल्लिद्दरू एतक्कागि उपासिसुवरॆंदु हेळुव उद्देशदिंद, जरामरण मोक्षाय ऎंबुदरिंद जिज्ञासुविगॆ उंटागुव फलवू, महते ऐश्वय्याय ऎंबुदरिंद आर्तनिगू अर्थार्थिगू उंटागुव फलवू, मत्सा प्तये ऎंबुदरिंद ज्ञानिगॆ उंटागुव फलवू तोरिबरुवदरिंद हीगॆ ई नाल्कु जन सुकृतिगळे हेळल्पट्ट रॆंदु सूचिसिरुत्तारॆ. इल्लि ऐश्वर्यवॆल्ला तुच्चवु, पुनस्संसार हेतुवु, इंतह नश्वरवाद ऐश्वरवन्नु यतिवररु “ महते ऐश्वय्याय ” ऎ॰दु कॊंडाडबहुदो ? ऎंदरॆ ई तुच्छवाद ऐश्वरक्कागियू अन्यदेवतॆगळन्नु बिट्टु परमात्मनन्नु उपासिसिदरॆ, कोरिदुदक्कू हॆच्चादुदन्नू कॊट्टु, करुणानिधियु तन्नन्नु उपासिसिद सुकृतक्कॆ कट्टु बिद्दु क्रमेण मोक्षवन्नू हॊंदिसुवनादुदरिंद “ महते ऐश्वराय ” ऎंब व्याख्यानवु. आदरॆ इल्लि ऒंदु शजा उंटागबहुदु ; आतनू अर्थार्थियू ऐश्वर्यार्थिगळागिरुवाग अवरु द्वंद्व मोहविनिरुक्तरु हेगॆ ऎंदु केळबहुदु ; आर्तनू अर्थार्थियू द्वंद्व मोहक्कॆ वशरागि अधर्म प्रवर्तनॆयिद्दुदादरॆ, मनोरथवु ऎंदिगू सिद्धिसदु. अंतह अधर्मगळिगॆ मनस्सु वशवागदिरबेकॆंबुदु द्वंद्वमोह विनिरुक्ता ऎंब प्रयोगदिंद बोधिसल्पट्टितु. मां भजनॆ-ऎंदु मूलदल्लिद्दरॆ व्याख्यानदल्लि मामेव भजनॆ ऎंदु अवधारण पूर्वक व्याख्यान हेगॆंदरॆ, हिंदॆ नमां दुष्कृतिनो मूढा ऎंबल्लि अन्यदेवता भजनवु भगवत्युत्पादनक्कॆ प्रतिबंधकवागि मनोरथ सिद्धिगॆ प्रबल प्रति बंधकवादुदरिंद, तन्न भजनदॊंदिगॆ अन्यदेवता भजनवन्नु माडुवदु सर्वथा सरियल्लवॆंदु तिळिसुवदक्कागि ऎंदु तिळियतक्कद्दु. इदरिंद अन्यदेवता भजनॆयॊंदिगॆ परदेवता भजनवन्नू माडतक्कद्दॆंदु हेळुव कॆलवर अभिप्रा यवु निरसन माडल्पट्टितु. भजनॆ मां ऎंबल्लि समस्त वाक्यवू सावधारण वादुदरिंद, इल्लि प्रसज्ञानुगुणवागि, मामेव ऎंदे अर्थवागुत्तदॆ. मां भजन्ते ऎंदु इष्टु मात्र मूलदल्लिरुवाग ई जरामरण मोक्षाय ” ऎंदारंभिसि हेळिद व्याख्यानक्कॆ अवकाशवॆल्लियदु ?
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Through accumulation of good actions, the effect of sins perpetrated over beginningless time, becomes weakened for some and these men serrender to Me bereft of delusion, and worship Me alone proportionate to their Karmas described before.
+
+They worship Me with a firm resolve to liberate themselves from births and deaths to attain Me or great wealth (28).
+</details>
 </details>
 
 तत्र तेषां त्रयाणां भगवन्तं भजमानानां ज्ञातव्य-विशेषान् उपादेयांश् च प्रस्तौति --
@@ -121,6 +140,11 @@ Sri Krsna enumerates what special things are to be known and what ought to be at
 ऎंदाक्षेप तंदरॆ, भजने ऎंबुदरिंद नाल्कु विध भक्तरू हेळल्पट्टरॆंदु तिळिसुवदक्कागि हागॆ व्याख्या नवु. इल्लि जिज्ञासुवु जरामरण मोक्षक्कागियू, आर्तनू अर्थार्थियू ऐश्वर्य प्राप्तिगागियू, ज्ञानियु मत्पाप्तये तन्न प्राप्तिगागियू भजन्ने ऎंदु व्याख्यान माडिदरु. आगलि, ऐश्वर्यार्थियु द्वंद्वमोह विनिर्मुक्तनू मत्तु दृढव्रतनू हेगॆ ऎंदरॆ ऐश्वर्यार्थियू कुद) द्वंद्व
 
 गळिंद बिडल्पट्टवने, एकॆंदरॆ सत्येश्वरनन्नाश्रयिसि, सर्वॆश्वरनिगॆ अभिमतवाद ऐश्वर्यवन्नु प्रार्थिसुवने विना दुराशॆयिंद इतरर स्वत्तु स्त्री क्षेत्रादिगळन्नु प्रार्थिसुवनल्लवु. अंतह प्रार्थनॆयिंद निग्रहवे विना अनुग्रहविल्लवु. आदरू सह दृढव्रतरे तावु अपेक्षिसिदुदन्नु भगवदुपासनदिंद साधिसबेकॆंब दृढसङ्कल्पवुळ्ळवरु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krona) here mentions what special things ought to be known and what ought to be acquired by those three types of worshippers of the Lord
 </details>
 </details>
 </details>

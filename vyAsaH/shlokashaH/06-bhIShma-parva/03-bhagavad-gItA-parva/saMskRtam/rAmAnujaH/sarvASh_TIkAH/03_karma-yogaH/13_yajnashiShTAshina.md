@@ -37,6 +37,16 @@ Gods also. द्रव्याणि उपादाय विपच्य –
 
 ऒदगिसिकॊळ्ळुव पापिष्ठरादरो, आत्मकारणात् - देहभरणक्कागि मात्र, पच आहारवन्नु सिद्ध माडिकॊळ्ळुवरो ऎंदरॆ परम पुरुषाराधन रूपगळाद यज्ञगळन्ननुषिसि शेषवाद अन्नवन्नु भुजिसिदॆ, तन्न उदर पोषणॆगॆंदे अडिगॆ माडिसि ऊटमाडुववरो, ते - अंतवरु, अघं भुंजते - ऊट माडुवदु पापरूपवादुदरिंद पापवन्ने भुजिसुवरु ; पुनः पापगळिगॆ हेतुगळागिरुव अन्नवन्नु तिन्नुवरु ऎंब भाववु. आदुदरिंदले संध्यावंदन मंत्रदल्लि, सत्याय हव्यं वद्विधेम ऎंदु यज्ञशिष्ट्याशनवागिये इरुवदक्कागि परम पुरुषनिगॆ समर्पिसतक्कद्दॆंदु हेळल्पट्टिदॆ. इदादनंतर “ पञ्चवा एते महायज्ञातति प्रतायनॆ देवयज्ञः पितृयज्यो भूतयज्ञ मनुष्य यज्ञ ब्रह्म यज्ञ” ऎंदु पंच महा यज्ञगळन्नु गृहस्थनु अनुष्ठिसि, अंतह यज्ञशिष्टान्नवन्नु प्रतिदिनदल्लू स्वीकरिसुव शीलविर बेकॆंदु इल्लि हेळल्पट्टितु (वैश्वदेव प्रक्रियॆयन्नु परांबरिसबहुदु). इदन्नु मनस्सिनल्लिये “देर्वा ऋर्षि पित्थंव भूतानि ब्राह्मणां कथा । तर्प यधना विप्रोब्रह्मभूयाय कल्पते” (हारीतः) ऎंब प्रमाणविरुत्तदॆ ; ई उत्तरार्धवु केवलाघो भवति केवलादी ऎंब श्रुतियन्ननुसरिसि प्रत्यवा यवन्नु बोधिसिरुत्तदॆ. केवल उदर पोषणॆगागिये आहारवन्नु तॆगॆदुकॊ ळ्ळुववनु स्वल्पवू सुकृतविल्लदॆ केवल पापिये आगुवनु ऎंबर्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13 The good, who eat the remains of sacrifices, are freed from all sins, but the wicked who cook only for their own sakes, eat sn.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The pious men who partake of what is left after the sacrifices are from all sins. But those sinful ones who cook only for nourishing their body carn sin
+</details>
 </details>
 
 इन्द्राद्यात्मनावस्थित-परम-पुरुषाराधनार्थतयैव  
@@ -168,6 +178,18 @@ The meanings given for Brahma as Veda and Akshara as Paramatman in Shankara Bhas
 
 विद्दरू सचार्थगळन्ने हेळतक्कद्दागिरुत्तवॆ. प्राप्त स्थळगळल्लि उपपादिसु वॆवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those who acquire (food) materials solely for the sake of worship- ping the Supreme Person (Paramapuruşa) abiding as the Self of Indra and others, and who, after cooking them and worshipping by means of them the Supreme Person, thus situated, effect their bodily sustenance by eating the remains thereof--they alone are freed from all sins which have been acquired from time without beginning and which are inimical to the beholding of the self 122 But those who receive for selfish use the things that are given to them by the Supreme Person abiding as the Self of Indra and others for the sake of worshipping Him, and cook and eat them, they are evil-minded, and eat only sin Sin is here men- tioned because sin is the accruing result (These latter), turning away from the realisation of the self, cook only for the attainment of hell
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those who, for propitiating the self of Indra and deities viz the Supreme Person, acquire food materials and sustain themselves from remnants after oblations (offerings) they will be rid of
+
+impurities gathered from beginningless evil proving inimical to the vision of the self.' Whereas others who acquire food materials etc for selfish use (feeding themselves) and do not propitiate the Supreme Being forming the self of Indra and other deities, they eat only sin - they look for getting into Naraka (13).
+</details>
 </details>
 
 **ये तु** परम-पुरुषेणेन्द्राद्यात्मना स्वाराधनाय दत्तानाम्  
@@ -248,6 +270,11 @@ word भवति three times is explained by Swamy Deshika. The meaning of word
 आत्मावलोकन विमुखा-आत्मावलोकनवन्नु संपादिसबेकॆंबुदरिंद विमुख रागिरुवदरिंदले, ऎंदरॆ अनादिकालसंचित अघगळु नाशवागदे इरुवदरिंदले नरकायव - नरकवन्नु हॊंदुवदक्कागिये, पचन्नि - अडिगॆमाडि ऊटमाडु तारो ऎंब हागॆ तोरुत्तदॆ. नरक प्राप्तियन्नु हॊंदबेकॆंब आशॆयिंदले नादरू, हागॆ अडिगॆ माडि ऊटमाडुत्तारो ऎंबहागॆ तोरुत्तदॆंब भाववु; इदरिंद अंतवरिगॆ पुनःपुनः संसारगळ मूलक अधोगतिये विना सद्धतियु अवरिगॆ दूरवॆंदु हेळिदंतायितु, इदरिंद इंतवरिगॆ ऎरडु विधगळाद अनिष्ट फलगळु हेळल्पट्टवु :- (१) ईतनिगॆ उत्तरकवाद आत्मावलोकनवु दूरीकृत
 
 वादुदु. (२) इदरिंद अनादिकालदिंद प्राप्तवाद पापगळु कळॆयदॆ पापगळु वृद्धियागुत्ता होगि अधोगतियु, हीगॆ केवलाघो भवति केवलादि ऎंब श्रुत्यर्थवु उपदेशिसल्पट्टितु. ॥१३॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Ho (Sri Krsna) agam pomts out that, according to the view of the world and the view of the sustras, everything has its source in the sacrifice, and speaks of the necessity for the performance of the sacrifice as well as of the evil in not performing the same
 </details>
 </details>
 </details>

@@ -136,6 +136,13 @@ title = "66 सर्वधर्मान्परित्यज्य"
 इदरि॰द
 ६. हीगॆ उपायान्तरगळल्लि स्वल्प भागवन्नादरू आश्रयिसिदरॆ, आ॰ज नेयनिगॆ इंद्रजितुविनिंद ब्रह्मास्त्र बंधनवु हेगॆ रज्जु बंधदिंद बिट्टु होयि तो, हागॆ प्रपदन सिद्धियु बिट्टु होगुत्तदॆ. आदुदरिंद आ स्वल्प भागवनू कूड यत्निसदॆ ऎंबुदु “सत्वधरागि परित्यज्य' ऎंबुदर अर्थवु. देवातांतर आश्रयण धरगळु आवश्यकवागि बिडतक्कवॆंदू इल्लि हेळल्पट्टितु. हागादरॆ गुरूपसदनवन्नू बिडबहुदो ऎंब संदेहदल्लि अदन्नु बिडतक्कद्दल्लवु; एकॆंदरॆ इदे गीतॆयल्ले “तद्वि प्रणिपातेन परिप्रश्नॆन सेवया । उप देक॰ति ते ज्ञानं ज्ञानिनस्तत्वदर्शिनः” ऒंदु वेळॆ स्वतः ज्ञान तिळुवळिकॆ यिद्दरू, गुरुवु पुरुषकार रूपदल्लि आवश्यकवादुदरिंद, “पापिष्ठः कृत बंधुश्च पुंडरीक पुण्यकृत् । आचार वया मुक्त तस्मादाचारर्वा भवेत् ऎंबल्लि हॊळिरुव हागॆ आचारनन्नाश्रयिसुवदु आवश्यकवु. इल्लि परित्यज्य वॆंबल्लि परि ऎंब उपसर्गदिंद तोरिबरुव अर्थवेनॆंदरॆ:- सत्व कालदल्लि सत्व प्रकारदिंद प्रपन्ननागुव तनगॆ योग्यतॆ इल्लवॆंब नैराश्याति शयवन्नु तोरडिसुत्तदॆ. इल्लि मुख्यवागि संग्रहिसतक्क विषयवेनॆंदरॆ स्वर्व चित नित्य नैमित्तिक धरगळन्नु स्वरूपतः बिडतक्कवॆंब अर्थवु ऎंदिगू आल्लवु. भरन्यास निष्ठन विषयदल्लि सात्विक त्यागवु इल्लि हेळल्पट्टितॆंदु भाविसुवदू युक्तवल्लवु. हागॆ भाविसिदरॆ भरन्यासक्कू नित्य नैमित्तिकगळु अंगगळॆंदु हेळिदंतागुत्तदॆ. विहितकरगळ स्वरूपत्यागवु इल्लि हेळल्पडले इल्लवु. हागॆ भाविसिदरॆ अनेक प्रमाणगळिगॆ विरुद्धवागुत्तदॆ. “मनी वैदिकाचारं मनसा पि नलयेत् ऎंदु हेळल्पट्टिरुत्तदॆ. इल्लि परित्यज्य ऎंबुदरिंद इन्नॊंदु भावनॆयू कूड कूडदॆंबुदु सूचितवु, एनॆंदरॆ - शरण्यनु हेगॆ ई आश्रितनन्नु रक्षिसुवदक्कू हेतुवागि प्रधान कावो, क्रियॆयू कूड हेगॆ प्राधान्यवो, हागॆये तानू तन्न क्रियॆ याद भरन्यासवू प्रधान हेतुवॆंदु कन्यत्वाभिमानवन्नू, तन्न प्रवृत्तियल्लि प्रधानोपायवन्नू त्यागमाडु ऎंदू हेळिदंतायितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+66 Completely renouncing all dharmas, seek Me alone as refuge I will release you from all sins
+
+Do not grieve
+</details>
 </details>
 
 
@@ -192,6 +199,20 @@ and the realising of Me as the agent, object of worship, the means and the end. 
 
 १. प्रापकनू, प्राप्यनू नानॊब्बने ऎंब अभेदार्थवन्नु बोधिस तदॆ. इंतह मां नन्नन्नु ऎंबर्थवु.
 २. स्वप्राधान्य निवारणं - स्वप्रयत्नवेनू इल्लि अष्टु मुख्यवल्लवु मुक्तिदायकनाद नानु प्रीतनादरेने निनगॆ सिद्धियादुदरिंद इन्नु याव प्रयत्नवू बेकिल्लदॆ नन्नॊब्बनन्ने शरणंव्रज ऎंबर्थवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Renouncing all dharmas which consist of karma-yoga, jñāna-yoga and bhakti-yoga, which constitute the means for the highest good (of salvation), and which are being performed with great love as My worship according to qualification-(renouncing them all) with the complete renunciation of the sense of agency, possessiveness in works, fruits and such other things, in the manner taught (having done so), continuously think of Me as the agent, the object of worship, the goal
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Resigning all your duties to Me, the all - powerful and all - supporting Lord, take refuge in Me alone. I shall absolve you of all sins; grieve not.
+
+Relinquishing all Dharmas does not mean relinquishing all devotional duties, but only the sense of agency and the fruits - this is the shaastric relinquishment of all Dharmas.
+
+Completely relinquish 1) sense of agency 2) possessiveness 3) fruits etc. in practising Karma/Jnaana/ Bhakthi Yogas as taught and realise Me as 1) agent 2) object of worship and 3) the means to an end.
 </details>
 </details>
 
@@ -301,6 +322,16 @@ It is firmly established in the beginning of this chapter commencing from, 'List
 
 पूार्धदिंद उपासनक्कॆ अशक्ततॆ मत्तु अनधिकारवन्नु हॊंदिदवनु माडतक्कद्दु भरन्यासवॆंदु हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+of attainment and the means " It is this that has been firmly estab- hahed as the renunciation, in accordance with the sdstras, of all dharman, in the passage at the beginning of this chapter which commences from "In regard to that (much-debated) tyaga, hear from Me the established conclusion, O Arjuna (Bharatarṇabha)! Tyaga, indeed, 0 Arjuna (Purusa-vyaghra), has been described to be of three kinds" (XVIII 4), and ends with "(When works are performed) giving up attach- ment and the fruits also, that renunciation is deemed to be characterised by the quality of sattva For it is not possible for one who is embodied to give up works altogether But he who has renounced the fruts of works, is said to have renounced " (XVIII 9, 11)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In 18.9-11 it was declared 'Renounce the attachments and also the fruits since such abandonment is Saathvika ...... he who gives up the fruits is the abandoner.
+</details>
 </details>
 
 
@@ -372,6 +403,16 @@ i.e., I will release you from all evil incompatible with the attainment of Mysel
 हागॆ धयज्ञवन्नु माडदे हे दरेने “प्रिं पि न प्रिऽव मदाज्ञा व्यतिवर नात " "आ छेडी 75 ऎंदु हेळिरुवरिगॆ शिक्षॆगॆ गुरियागुवनु. साधारणवागि तिळुवळिकॆ इद्दु साधारणवागि तिळुवळिकॆ इद्दु प्रर्प१ माडि, देवगंगॆयल्लि अवग: हनवन्नु माडिदव हागॆ परिशुद्ध नादवनु बुद्धि पूरैक अर्ध्रवॆंब कॆसरुगुंडियल्लि बिद्दु अवित इगुवदिल्लवु प्रसन्ननु अ तिळुवळिकॆयुळ्ळवनागि बुद्धि पूत्विकवागि अ॰तह कॆसरुगुंडियल्लि बिद्दरॆ पुनश्चरणागति रूप प्रायश्चित्तद मूलक कॆसरन्नु तॊळॆदुकॊळ्ळुवनु कठिन मनस्कनागि, अ॰त: स प्रायश्चित्तादिगळन्नव॰बिसिदवनु अल्प शिक्षॆयिंद शिक्षिसल्पट्टु, आनंतर उपाय महिमॆयि॰द कडॆगॆ क्षिसल्पडुवनु. इ॰तह प्रस न्ननु बुद्धि पूरैकवागि माडबहुदाद आपराधगळल्लि भागवताचारवु तुंबा गुरुतरवादुदु. आदुदरिंद अदु संभविसद हागॆ तुंबा जागरूकनागिरबेकु, माशु चः ऎंब पददि॰द अर्जुननु ई चमश्लोकोक्तिय कालदल्लि उपासनॆयु तुंबा कष्टवाद उपायवे, सत्व पापगळु कळॆयुव बगॆ हेगॆ ? अनिष्ट निवृत्ति इल्लदॆ दिव्य वैकुंठ प्राप्ति ऎल्लियदु ? ऎ॰दु शोकिसुत्तिरुवनन्नु कंडु “सर पापेभो मोक्ष ह्यावि, माशुचः” ऎंदु श्री कृष्ण भगर्वारवरु आतनन्नु समाधानपडिसिदरॆंबुदु व्यक्तवु. उपासनॆयल्लि हीगॆ अधिकारविद्दरू करॆयो गादिगळि॰द सहकृतवाद भक्तियोगवन्नु आनुष्ठिसुवदु दुष्करवादुदरिंदलू अधिकारविल्लदिरुव स्त्रीशूद्र चंडालादि सत्वरिगू अन्वयिसुवहागॆ लघपायवाद प्रपदनवन्नु ई ऎरडनॆय योजनॆयल्लि आथवा ऎंदारंभिसि तिळिसिरुत्तारॆ,
 
 इल्लि माशुचः ऎंबुदक्कॆ बरी शोकवन्नु त्यजिसु ऎंदु इष्टु मात्रवे अर्थवल्लवु. ऎल्ला पापगळू प्राप्ति विरोधिगळु. अवुगळिंद यावाग प्रपन्न नादुदरि॰द बडिसिदॆ, आग नीनु 'सैनं प्राप्स्सि शाश्वतं” यादुदरिंद नीनु संतोषचित्तनागिरतक्कद्दु. एकॆंदरॆ निनु शरणागतनादुदरिंद कृत कृत्यनादॆ. नीनु अनादरॆ ऒडनॆ वेह वसन उंटागि निन्नन्नु बंदु सेरुवि; हागल्लदॆ स्तनादरॆ देहावसान॰तर अर्चिरादि गतिय मूलक नन्नन्नु बंडु सेरि, कैंकय्य साम्राज्य पदविय न्नु हॊंदुवियादुदरिंद हर्षक्कॆ कारणवे विना शोकक्कॆ कारणविल्लवॆंबुदु ताक्षरवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I will release you from all sins That is, I will release you from all sins which stand in the way of the attainment of Myself, and which consist of countless acts of doing what ought not to be done and omis sions to do what ought to be done, piled up from time without begin ning Do not grieve That is, indulge not in grief
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'If you practise such relinquishment of agency and fruits, I will release you from all evil (sins) inconsistent with attaining Me; these comprise countless acts like-what ought not be done and not doing what ought to be done, piled up from beginningless time and standing as obstacles.
 </details>
 </details>
 
@@ -492,6 +533,13 @@ Another (alternative) explanation is this: Bhakti Yoga is possible only for thos
 
 यादवनु इतर आश्रमिगळाद वानप्रस्थ ब्रह्मचर गृहस्थाश्रमिगळिगिंत कर सन्यासियादुदरि॰द श्रेष्ठनॆंदु हेळिरुव अर्थवु प्रकरणक्कू विरोधवल्लदॆ, ऎल्ला आश्रमगळल्लि आश्रमक्कॆ अविरुद्धगळाद तपस्सु ज्ञानकरगळु इद्दे इवॆ. आदुदरिंद इल्लि समंजसार्थवु एनॆंदरॆ? केवल तपस्विगळिंद याव पुरुषार्थवु, आत्मज्ञानक्किंत व्यतिरिक्तज्ञानवुळ्ळवरिंद याव पुरुषार्थवु, केवल अश्व मेधादि करानु स्नान माडुवरिंद याव पुरुषार्थवु, लभिसुत्तदो, अंतह पुरुषार्थगळिगिंत हॆच्चागिरुव निरतिशय पुरुषार्थवन्नु ई परमातोपासक नाद योगियु साधिसुवदरिंद, इवॆल्लरिगिंतलू अधिकनु ऎंबुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+An alternative explanation is also possible The Lord spoke (this), driving away the grief of Arjuna who felt dejected, thinking that bhakti-yoga can be practised successfully only by a person to whom the Lord is inexpressibly dear and who is free from all sins, that the
+
+sins standing in its way were countless, that the works for expiating them, when carried out in limited time, could not help in crossing over them: and that hence he (Arjuna) was unfit for starting bhakts-yoga (So the Lord said). "Completely renouncing all dharmas, sook Me alone an refuge.
+</details>
 </details>
 
 
@@ -608,6 +656,11 @@ To remove the grief of Arjuna the Lord said:
 
 इन्नॆल्लि अदे अध्यायदल्लि व्यत्यासवॆंदरॆ २४-२५ नॆय श्लोकगळल्लि आग्नि र्ज्योतिः ऎंबल्ल धूमोरात्रि ऎंबल्लू मरण काल विशेषवाद अहस्य रात्रियू हेळल्पट्टितॆंबुदू समंजसवल्लवु. ई शब्दगळिंद श्रुति स्मृति गळिंद उपपादिसल्पट्ट जिज्ञासु मत्तु ज्ञानिगॆ देहावसानदल्लि उंटागुव पुनरावृत्तियिल्लद देवयान अथवा अर्चरादिगतियू, ऐश्वय्यार्थिगळाद आर अर्थार्थिगू पुनर्जन्मक्कॆ विहितवाद पितृयान अथवा धूमादिगतियू हीगॆ ऎरडु गतिगळु हेळल्पट्टवु. मुंदॆ २९नॆय श्लोकदल्लि नैतेति ऎंदु ऎरडु विधवाद मार्गगळन्नु हेळुव ई विषयवु निगमन माडि हेळिरुवदरिंद देह वियोग हॊंदिदवरिगॆ, ऒंदु मोक्षक्कॆ होगुव इन्नॊंदु पुनर्जन्मवॆत्तुव ऎरडु मार्गगळु हेळल्पट्टवु. आदुदरिंद यत्रकाले ऎंबल्लि काल शब्दवु कालाभिमान देवतॆयन्नू, हागॆये षण्मास, संवत्सर प्रयोगगळू तत्तदभि मान देवतॆगळन्नू बोधिसुत्तवॆ. हीगॆ हन्नॆरडु अतिवाहिकरु परमपदवन्नु कुरितु होगुवनन्नु सत्करिसि करॆदुकॊंडु होगुवरॆंदु हेळल्पट्टिरुत्तदॆ. हीगीग नम्म व्याख्यानवु. इतररु हेळिव हगलल्लि शुक्ल पक्षदल्लू उत्त रायणदल्लि मरण हॊंदिदवरिगॆ अपुनरावृत्तियू, रात्रियल्लि कृष्ण पक्षदल्लू दक्षिणायनदल्लि देहावसानवु उंटादवरिगॆ चंद्रनन्नु सेरि अल्लिंद पुनर्जन्मवॆंब अभिप्रायवु श्रुतिसम्मतविल्लदुदु. “निशि नेति चेन्न संबनस्य यावदेहभावित्वादर्शयतिच” (शा ४-२-१८) ऎंब सूत्रवु रात्रियल्लि मरण हॊंदिद ब्रह्मनिष्ठनिगू अपुनरावृत्ति ऎंदे शास्त्रदल्लि विहितवु. यावाग पूरो राघगळ विनाशवू अश्लेषवू हेळल्पट्टवो, कल्मशेषविल्लदुदरिंद आतनिगॆ मुक्तियुंटु. हागॆये आतश्चाय नेपिदक्षिणे ? (शा ४२-१९) सूत्रदल्लू दक्षिणायनदल्लि मृतनाद ब्रह्मवित्तिगू अपुनरा वृत्तिये विना आवृत्ति इल्लवॆंदु हेळल्पट्टिरुत्तदॆ. चंद्र सायुज्यवॆंदु हेळिरुवदु ई ब्रह्मनिष्ठन विश्राम्यस्थानवॆंब तात्पर्यवु. निशिमृतनाद ब्रह्म वित्तिगॆ मोक्ष उंटॆंदु याव कारणदिंद हेळल्पट्टितो, आ कारणवे ई दक्षि णायन मृतनिगू अन्वयिसुत्तदॆ. 'तवं विदुषो” ऎंब तैत्तरीयवु चंद्रसायुज्यविरुव विद्वाननिगू मोक्ष उंटॆंदु हेळिरुत्तदॆ. आदरॆ श्री भीष्मरु उत्तरायणवन्नु निरीक्षिसि प्राणत्यागमाडिदरॆंदु हेळल्पट्टिदॆयला ऎंदरॆ कालविभागदल्लि मरणक्कॆ हगलू उत्तरायणवू प्रशस्तवादुवु ऎंदु तोरिसुवदक्कागि परमब्रह्मवित्ताद श्री भीष्मरु तमगॆ मरण विषयवु स्वयत्ना यत्तवागिरुवदरिंद उत्तरायणवन्नु निरीक्षिसि प्राण त्याग माडिदरु ऎंब भाववु. इदरिंद दक्षणायन मृतियुळ्ळ ब्रह्मवित्तिगॆ मोक्षविल्लवॆंदु हेळिदंतायिते ? चंद्रमस सायुज्य उंटागि ब्रह्मवित्तिगॆ अपुनरावृत्तियुंटॆंदु हेळिद तैत्तरीय वाक्यवु इदरिंद निरस्तवॆंदु हेळबहुदे ? ऎंटनॆय अध्यायदल्लि - हेळिरुव ऎरडु मार्गगळु नाल्कु जन भक्तर विषयवागिये विना इतरर विषय ऎ॰ब वागि हेळलिल्लवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Grieve not, do not despair; for l shall clear all the obstacles and release you'.
+</details>
 </details>
 
 
@@ -643,6 +696,26 @@ Expiatory rites can be taken here as what is meant by Dharma, Completely forsake
 आदुदरिंद ऎरडनॆय मार्गवु मुमुक्षुवल्लदॆ इरुववर विषयदल्लि हेळल्पट्टितॆंदु भाविसबहुदु.
 
 ऒ॰बत्तनॆय अध्यायदल्लि, समाहित चित्तरल्लदवरिगू कूड सुकरवागि सुखवन्नुंटुमाडुवदागि क्षिप्रवागि फलवन्नुंटुमाडुवदन्नु कुरितु भगवंत नल्लि प्रपत्तियन्नु अनुष्ठिसुव प्रकारवन्नु हेळुवदक्कागि, श्री भगवानुवाच ऎंद अध्यायारंभदल्लि याव व्याख्यान माडल्पट्टितो अदू कूड, हिंदॆ हेळिद ज्ञानिगळिंद साध्यवाद अनन्य भजनवुळ्ळवरिगेने विस्तरिसि हेळिरुव संदर्भवादु दरिंद, सरियल्लवु. “ज्ञान यज्ञन चाप्य” (गी, ९-१५) ऎंब श्लोक दल्लि करयोगज्ञानयोगगळ समुच्चयदॊंदिगॆ कॆलवरु उपासनॆयन्नु माडु वदु एकत्वन वॆंदू मत्तु करयोग ऒंदरिंदलेयागलि, ज्ञानयोग ऒंद रिंदलेयागलि माडुव उपासनवु पृथन वॆंदू हीगॆ बह था उपा सते ऎंदु अर्थमाडिरुवदु सरियल्लवु. एकॆंदरॆ इल्लि करयोगवागलि ज्ञान योगवागलि हेळुवदक्कॆ प्रसक्ति एनू इल्लवु. अल्लि हेळिरुवदादरो कॆलवरु *ज्ञानयज्ञन च” ऎंदु ई श्लोकदल्लि हेळिरुवदरिंद, हिंदिन श्लोकदल्लि हेळिदुदॆल्ला कीरन, आराधनॆ नमस्कारादिगळु करयज्ञगळु, स्वामिय कैंकय्या दिगळु, इवुगळॊंदिगॆ उपासनॆयन्नू माडुवरॆंदू, इन्नु कॆलवरु ज्ञानवुळ्ळव रागि सत्व विश्ववू आतनिगॆ शरीरवु आतने सत्वक्कू आत्मा ऎंब यथार्थ ज्ञान वुळ्ळवरागि उपासिसुत्तारॆ; इदे ज्ञानयज्ञवॆंदु हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Completely renouncing all regligious works (dharmas), which are correlated to the innumerable sins of varied lands, gathered from time immemorial and opposed to the starting of bhakts-yoga, which are expiations for every one of them, which consist of the krookhra, can- drayana, küsmända, vasivānara, vratapats, pavirests, trwort, agns- toma and others, which are of varied kinds, and which are difficult to be carried out by you living in limited time in order to succeed in starting bhakts-yoga, surrender, finding refuge with Me alone, who am supremely merciful, who am the refuge of all persons without taking into consideration the differences among them (relating to such things as birth, education and so on), and who am the sea of parental solici- tude for those dependent on Me
+
+I shall release you from all sins the nature of which has been described and which are opposed to the commencement of (the disci- pline of) devotion Do not grieve
+
+**Notes:**  
+937 When carrying out a religious act, the ignorant person looks upon himself as the agent, a divine entity as the object of worship, Svarga or some other thing as the fruits and the ritual as the means But Arjuna is called upon to look upon God the Internal Ruler of the self as the agent, God the Internal Ruler of the gods as the object of worship, God as the immediate and ultimate object of attainment and (iod as the means, the giver of fruits (TC)  
+938. Dharma' here is taken to stand for the three disciplines of karma, Jnana and bhakts, as it can denote the means for steady adherence or dhytiddhana Of Note 889 Sri Sankara regards this stanza as teaching the right vision which is the culmination of the discipline of karma and which involves the giving up of all works Giving up dharmas includes the giving up of adharmas also The refuge-seeking that is taught should rest on the realisation that the self is the Brahman Sri Madhva says that the renunciation of dharmas is the renunciation of fruits Otherwise, he asks, how can there be any commandment to fight? He also quotes XVIII 11  
+939. T C explains that Arjuna's grief now cannot be that of the first hapter or of the sixteenth Nor can it arise out of ignorance or lack of clear knowledge of the Lord's teachings or doubts about the fruits or a feeling of unfitness to practise bhakts-yoga It may, however, arise out of contemplation of the prospect of expiating the sins opposed to the starting of bhakts-yoga or of the delay involved therein. In this view, it is possible to understand the stanza, giving its primary meaning to renunciation  
+940. Both the interpretations explain this famous stansa as concerned with bhabi-yoga. For the view regarding it as teaching propaths, see Introduction. Verne 70]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+An alternative explanation is also put forward here: the sins are so
+
+many that due to fear of limited time available in one's life span, Arjuna might have thought himself to be unfit to start Bhakthi Yoga.
 </details>
 </details>
 
@@ -908,6 +981,11 @@ I am supremely compassionate,
 मकनागियू अवरुगळ हागॆ ऒंदु कालदल्लि ज्ञानतिरोहितत्वरूप करणस्वभाव विल्लद पुरुषोत्तमनॆंदु हेळिकॊंडिरुत्तारॆ. विश्वदल्लॆल्ला तानु ऒब्बने पुरुष नादरॆ विकार हॊंदद तानु अधिकनॆंदु हेळबेकाद आवश्यकतॆ एनिरुत्तदॆ? आ॰तह उपदेशवु निरर्थकवु. आ उपदेशवु यारिगॆ ? तनगे तन्न उपदेशवे ? इत्यादि हास्यास्पदवाद अक्षेपगळिगॆ कारणवागुवदिल्लवे ? ऒंदु क्लासिनल्लि ऒब्बने विद्यार्थि इद्दु इवने सरोनु ऎंदु हेळिद हागॆ, ई पुरुषो तमत्ववन्नु सश्वरनिगॆ अन्वयिसबेकागुत्तदॆयल्लवे ? अन्यः ऎंबुदक्कॆ नीवे विलक्षणनॆंदु अर्थमाडिरुत्तीरि. इदरिंदले क्षराक्षर शब्द वाच्यगळु परमात्मनि गिंत बेरॆ ऎंदु अर्थवागुवदिल्लवे ?
 
 “कूटस्फोक्षर उच्यते” (गी, १५-१६) ऎंबल्लि कूटस्थ: ऎंदरॆ राशिय हागॆ इरुववनु ऎंबदागियू, मत्तु संसार बीजानन्यात् नक्षरतीति अक्षरः ऎंदू, अर्थ माडल्पट्टिरुत्तदॆ. क्षर शब्दक्कॆ समस्त विकार जातम ऎंदु अर्थ माडिद नंतर, अक्षर शब्दक्कॆ आ विकारत्ववन्नु कळॆदुकॊंड जातव ऎंदु अर्थ माडुवदु युक्तवल्लवॆ ? आग संसारित्ववु तॊलगिद मुक्त संघवॆंदु अर्थ माडुवदे उचितवल्लवे ?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore the Lord said 'completely abandoning all Dharmas, seek Me 'I am supremely compassionate and the refuge grieve not' (66).
 </details>
 </details>
 

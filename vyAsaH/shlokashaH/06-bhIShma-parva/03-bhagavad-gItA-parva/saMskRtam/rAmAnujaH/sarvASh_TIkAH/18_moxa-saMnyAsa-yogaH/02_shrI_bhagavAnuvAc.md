@@ -96,6 +96,20 @@ Sloka 18.2 18.2
 
 तत्र-आ संदर्भदल्लि, शास्त्रीय त्यागः-मोक्षशास्त्रदल्लि हेळिरुव त्यागवु काव्यकर स्वरूप विषयवादुदू, सकर फलत्याग विषयवादुदॆंदू, विवादं प्रदर्शय्र-विवादवन्नु प्रदर्शिसुवरागि, एकत्र ऒंदु संदर्भदल्लि ऎंदरॆ काम्यकरगळन्नु स्वरूपतः बिडतक्कवॆंबुव संदर्भदल्लि, सासशब्बं सा सशब्दवन्नू इतरत्र-इन्नॊंदाद सत्व करगळ फलत्यागद संदर्भदल्लि त्याग शब्दवन्नू, प्रयुक्तर्वा- प्रयोगिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+3 The enlightened understand sannyasa to be the giving up of works intended for the satisfaction of worldly desires The wise describe tyaga as the giving up of the frusts of all works
+
+Some scholars understand by sannyasa the complete giving up of the works intended for the satisfaction of desires. Some other wise men say that the meaning of the word, 'tyaga', in the scriptural pass- ages dealing with final emancipation, is nothing other than the giving up of the fruits of all works, whether
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord said: Sages contend that sannyaasa consists in giving up of all works that are motivated by desire The wise men opine that thyaaga is abandonment of fruits of all works.
+</details>
 </details>
 
 केचिच् च **विचक्षणाः** नित्यानां नैमित्तिकानां काम्यानां च सर्वेषां कर्मणां  
@@ -149,6 +163,13 @@ c. The second view is that a karma gives nityaphala or anityaphala is depending 
 
 (2) “ नियतुस्यतु सन्मासः वन्नु तोरिसिदुदरिंदागलि, उपासनरूप ब्रह्म विद्यॆयल्लि सक्तनागिरुववनिगॆ अदू नित्य नैमित्तिकगळ हागॆ विद्या वू अल्लवॆंदू तिळिसुवदर मूलकवागिया गलि, अवरु कवयः ऎंदु परदार भावदिंद श्री कृष्ण भगर्वारवरु प्रयोगिसिरुत्तारॆ. नित्य नैमित्तिकगळु विद्यागळॆंदु “ सापेक्षा यज्ञा दिश्रुते रश्वत् " (शारी, ३. ४. २६) ऎंब सूत्रदल्लि स्थापितवु. सकरसल त्यागवन्नु बोधिसुव विचक्षणर अभिप्रायवेनॆंदरॆ फलाभिसंधि इद्दरल्लवे काव्यकरवु दोषावहवु. आदुदरिंद फलवन्ने त्यागमाडिदुदादरॆ, दोष वेनु ? अंतह काम्य करानुष्ठानदिंदलू भगवंतनु प्रीतनागुवदिल्लवे ? बृहदारण्यकद “ योवा एतदक्षरं गार्ग्यविदित्वा र्स्म लोके जुहोति यजते तपस्तव्यते बहूनि वर्ष सहस्राण्य "वदेवास्य तद्भवति.... य एतदक्षरं गारि विदित्वा-स्माल्लॊकाति स ब्राह्मणः” (बृ, ५, ८. १०) ऎंब वाक्यानुसार परब्रह्मनन्नु तिळियदॆ ऎंदरॆ उपासिसदॆ, बहुकाल अग्नि होत्र यज्ञ तपस्सुगळन्नु अनुष्ठिसिदरू अल्पार फलवॆंदू, अदन्नॆ परब्र होपासनॆयॊंदिगॆ माडिदुदादरॆ आतनु ब्राह्मणनागुत्तानॆ ऎंदरॆ ब्रह्मवित्तादुदरिंद परब्रह्मनन्नु अनुभविसुव मुक्तनागुवनॆंदू हेळल्प ट्टिरुत्तदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+To
+
+Some scholars believe that the 'nyaasam' of kaamya - karmas (desire oriented acts) meaning complete relinquishment, as 'sannyaasa'. Other wise men contend that the term Thyaaga, as per shaastra on release, means giving up fruits of (daily duties) kaamy -karmas besides those of obligatory and occasional duties. The problem here is whether Thyaaga as per shaastras confines to kaamya-karmas or fruits of all acts. The Lord has employed Sannyaasa at one place and Thyaaga at another; it means the terms Thyaaga and Sannyaasa are used synonymously.
+</details>
 </details>
 
 तत्र शास्त्रीयस् त्यागः काम्य-कर्म-स्वरूप-विषयः, सर्व-कर्म-फल-विषय इति विवादं प्रदर्शयन्न्  
@@ -193,6 +214,11 @@ Here, the problem is, whether the Tyaga taught in the Sastras concern desiderati
 श्री कृष्ण भगर्वारवर अभिप्रायद प्रकार सन्मास मत्तु त्याग शब्द गळॆरडू एकार्थवुळ्ळवु ऎंदु मुंदॆ हेळल्पडुत्तदॆंदु सप्रमाणवागि तोरिसि उपपादिसुत्तारॆ. अतःआ कारणदिंद, त्याग सन्यास शब्दयोः-त्याग सन्यासवॆंब ऎरडु शब्दगळिगू, एकार्थत्वं ऒंदे अर्थविरुव भाववन्नु अजीकृतं.श्री कृष्ण भगर्वारवरिंद अकरिसल्पट्टितु, इति ज्ञायते- ऎंबदागि तोरिबरुत्तदॆ
 
 भाष्यार्थवु. तथा-हागॆये श्री कृष्णाभिप्रायवु ऎंदु मुंदिन कॆलवु श्लोकगळन्नु उदाहरिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+obligatory, occasional or intended for the satisfaction of desires 45 Here by referring to the controversy whether the tyaga taught in the bästras relates to the works themselves intended for the satisfaction of desires or to the fruits of all works He (Sri Krsna) has used in one place the word, sannyasa', and elsewhere the word, 'tyaga From this it is learnt that the synony- nuty of the words, tyaga and 'sannyasa', has been accepted (by Him)
 </details>
 </details>
 
@@ -272,6 +298,20 @@ Bhashyakarar shows various slokas here where sanyaasa and tyaaga are used togeth
 ऎंब भाववु ; सन्मा सद विषयवन्नू कुरितु हेळबेकागिरुवाग त्याग ऒंदन्ने हेळिरुवदरिंद, सन्मास शब्दक्कू इवु मूरर त्यागवे सन्ना सव ऎंदु हेळिदंतायितु ऎंब भाववु.” (२) “ नियतस्यतु करण” -वर्णाश्रम गळिगॆ विधि विहितगळागि नियतगळादकरगळ, सन्यासः-त्याग माडोणवु, नोपपद्यते-साध्यवे इल्लवु, मोहात्तस्य परित्यागः शास्त्र सण्य अभि प्रायवन्नु ग्रहिसदॆ बुद्धि भ्रामकदिंद अंतह करगळ त्यागवु तामस परिकीरितः-तामसवॆंदु हिंदॆये हेळल्पट्टिरुत्तदॆ. इल्लि सास त्याग शब्द गळु समानार्थकगळागि प्रयोगिसल्पट्टिवॆ.” (३) “ अनिष्ट मिष्टं मिश्र॰च- अनिष्टवु दुःखरूपवादुदु, इष्टं सुखरूपवादुदु, मिश्रं-सुखदुःख मिश्र वादुदु, हीगॆ करणः फलव-करगळिगॆ फलवु, त्रिविधं-मूरु विधवुळ्ळुदु ; हीगॆ ई मूरु फलगळू यारिगॆ ऎंदरॆ अत्यागिनां प्रेत्य भवति-त्याग माड दवरिगॆ देह वियोगवादनंतर उंटागुत्तदॆ, नरकवो, स्वर्गवो, इहलोक प्राप्तियो उंटागुत्तदॆ, अंतू संसारवु अवरिगॆ तप्पिद्दल्लवु ; अत्यागिगळु यारॆंदरॆ-कर फलवन्नू, करदल्लि ममतॆयन्नू, कर करत्ववन्नू बिडदवरु; इंतवरिगीग ई अन्यवत्ताद फलगळु; आदरॆ, सन्यासिनांतु-हीगॆ मूरन्नु बिट्टवरिगादरो, नक्क चित्इंतह अनिष्ट, इष्ट, मिश्र फलगळु स्वल्प वागलि इल्लवु ; अंतवरिगॆ मुक्तियु लभिसुत्तदॆ ऎंब तात्परवु. इल्लि अत्यागिनां- ऎंदु हेळि, अनंतर त्यागिनां ऎंदु हेळुव संदर्भदल्लि, सन्मासिनां-ऎंदु हेळिरुवदरिंद त्याग सन्यास शब्दगळु समानार्थकगळॆंबुदु व्यक्तवु ऎंब भाववु.” इति-ऎंबदागि, परस्पर पर्यायता दर्शनाच्च-परस्पर सम वाद पठ्याय पदगळागि तोरि बरुवदरिंद, तयोरेकार्थत्वं आ सन्यास त्यागवॆरडु शब्दगळु ऒंदे अर्थवुळ्ळवॆंबुवदु, प्रतीयतेति तोरिबरुत्त दॆंदु निश्चयते-निश्चयिसल्पट्टिरुत्तदॆ. यारिंद निश्चयिसल्पट्टिरुत्तदॆ ? ऎंदरॆ * भगवता श्री कृष्णन ” ऎंदु इट्टु कॊळ्ळतक्कद्दु. आदुदरिंद श्री कृष्ण भगर्वारवर सिद्दानाभिप्रायवु सन्मास त्याग शब्दगळु भिन्नार्थवुळ्ळवुगळ इवु, ऒंदे अर्थवुळ्ळवु ; इवुगळ अर्थवेनॆंदरॆ कानुष्ठानदल्लि, फलवन्नू, नानु माडिदॆनॆंब ममतॆयन्नू परम पुरुषनु ताने माडिदने विना तनगॆ कत्वविल्लवॆंदू भाविसि ई मूरन्नू त्यागमाडुवदु ऎंब तात्पर्यवु, आदुदरिंद काव्य करगळ स्वरूपतः सा सवू सन्ना सवल्लवु ; सकर फल त्याग मात्रवू त्याग शब्दार्थवल्लवु. इवरुगळु सन्यास, त्याग शब्दार्थ गळन्नु सरियागि ग्रहिसदिद्दरू अवरुगळ अभिप्रायगळु माननीयवादुदरिंद अवरुगळन्नु कविगळु, विचक्षणरु ऎंदु हेळिदरु. इदरिंद लोकगर्हितार्थ गळन्नु हेळुववरु निंद्यरे विना, सरियाद अभिप्रायवन्नु ग्रहिसदिद्दरू
 
 लोकगर्हितवल्लद अभिप्रायवन्नु हेळुववरु महनीयरागि मान्यरे ऎंदु हेळिरुवदरिंद सत्येश्वरनु तन्न उदार भाववन्नु तोरडिसिरुवदरिंद, हीगॆये भिन्नाभिप्रायवुळ्ळवरू उदारभावदिंद इरबेकॆंदू परस्पर द्वेषासूयॆगळु कूडदॆंदू लोकक्कॆ उपदेशिसिरुत्तारॆ. मुक्तदॆशॆयल्लि परमात्मनॊंदिगॆ साम्यवु दॊरॆयुत्तदॆंदु श्रुति हेळिदरॆ, ऒब्बरु आतनॊंदिगॆ सायुज्यवु, इन्नॊब्बरु स्वरूपैक्यवु, इन्नॊब्बरु आनंददल्लि तारतम्यवु, लभिसुत्तदॆंदु अर्थमाडिदरॆ, देह वियोगवादनंतर यावुदु सरि ऎंबुदु स्वतः वेद्य वागुवदरिंद ई अभिप्रायगळिगागि परस्पर द्वेषासूयॆगळु कूडदॆंबंशवु इल्लि शिक्षितवु. अंतवरन्नु परस्परविचक्षणरॆंदे भाविसतक्कद्दु. मुंदिन श्लोकदल्लि कर स्वरूप त्यागवन्नु बोधिसुवदु सरियल्लवॆंदु हेळुव प्रकरण दल्ल, अवरन्नू मनिषिणः ऎंदे श्री कृष्ण भगर्वारवरे हेळिरुवाग, अंतह अभिप्रायवुळ्ळवरन्नु नावु निंदिसबहुदो ? श्री कृष्ण भगर्वारवरु हेळिरुव हागॆ अभिप्रायवु सरियागुवदिल्लवॆंदु इष्टु मात्र हेळबहुदे विना, निंदिसलु स्वामिय अनुमतियिल्लवु, अंतवरू मान्यरे सरि. स्वामि देशिक रवर “ आपात शास्त्रि मधुर्रा पुनरह्मदीर्या अन्नोन्य वैर जननी विजहात्व सूया' ऎंदु परस्पर असूयॆयिंद, भिन्नार्थवादिगळन्नु निंदिस कूडदॆंदु उपदेशिसिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Similarly, the decisive statement is about the word, 'tyäga' alone in the declaration "In regard to that (much-lebated) tyäga hear from Me the established conclusion, O Arjuna (Bharatasattama)' (XVIII 4) It is also shown that they are synonymous with each other in the passages But the renunciation (sannyasa) of works which are invariably concomitant (with one's caste and stage in life) is not proper. Their bandonment (tyaga) through delusion is declared to be of the quality of tamas" (XVIII 7), and "In regard to those who have not rei ounced (or atyāgins), the fruit of works, after their performance (lit after death), is threefold- undesirable, desirable and mixed, but never is there (any such fruits) to those who have renounced (sannya- sins)" (XVIII 12) It is conclusively established (by the Lord) that the oneness of meaning of these two (words) necessarily follows from these
+
+**Notes:**  
+844 T. C sums up the arguments for giving up kamya-karmas thus. Failure to perform them does not give rise to sin, nor disqualify one from other rituals They do not lead to final release, nor do they form an element in bhakts-yoga (Sri Madhva thinks that the giving up of these karmas may mean giving them up altogether, or giving up their fruits)  
+845 Those who advocate the giving up of the fruits of all works, including kamya-karmas, believe that the only objection to their performance is that their fruits hinder salvation. But they should be performed with a view only to please the Lord In Brk Up (III 8 10), it is taught that all rituals give rise to evanescent or permanent results according as they are performed with or without meditation on the Lord (TC) Sri Sankara thinks that the reference is to the giving up of the fruits of other rituals than those intended for the satisfaction of desires, which are not to be done at all.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In 18.4 to follow, the Lord asks Arjuna to hear His decision about Thyaaga and the aspect of synonimity is apparent in text 18.7'..... renunication (Sannyaasa) of obligatory work is not proper Thyaaga of it................ is. Taamasika'; in 18.7' To those not renouncing the fruits, the effects after death are - undesirable, desirable, mixed ; to those who have renounced, none at all' (2).
 </details>
 </details>
 </details>

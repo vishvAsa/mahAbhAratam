@@ -72,6 +72,20 @@ If it is taken in the sense of sin, then it would mean that due to the sins you 
 
 भाष्यार्थवु :- यपि........ पापकृत्त मोसि - समस्तवाद पापगळ दॆशॆ यिंद (हेत्वर्थदल्लि पंचमि) तुंबा पापिष्ठनागिद्दरू इरबहुदु, अथवा समस्त पापिगळिगिंत हॆच्चु पापिष्ठनागिद्दरू कूड, सर्व॰ - समस्यवाद ऎंदरॆ, पूर्वार्जितं - हिंदॆ संपादिसिद, व्यजिन रूपं समुद्रं - पाप रूप समुद्रवन्नु, आत्मविषयवाद ज्ञानरूपवाद नावॆयिंद संतरिष्यसि - दाटुवि, मूलदल्लि “ज्ञानप्लवेन “संतरिष्यसि” ऎंदु प्रयोगगळिरुवदरिंद, पापवॆंबुदु अनादियागि पूर्वार्जितवागि बॆळदु अपारवाद समुद्रदहागॆ दाट लसाध्यवागिदॆ ऎंब भाववु तोरि बरुवदरिंद मूलदल्लिल्लदिद्दरू वृजिनरूपं समुद्र' ऎंदु व्याख्यानमाडल्पट्टितु. अंतह दुस्तरवाद समुद्रवन्नु दाटिसुव माहात्रॆयुळ्ळदु, ई कर्मयोगदल्लि अंतर्गतवागि आत्मस्वरूपद यथार्थज्ञानवॆंब दोणि यु ऎंदु भाविसतक्कद्दु. इदन्ने ज्ञाननिष्ठॆ आचार निष्ठॆगळिरुव सद, रुगळ मूलक पदे पदे उपदेशमुखेन तिळियबेकॆंदू हेळल्पट्टितु. ॥ ३६ ॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+36 Even if you are the greatest sinner among all those who are sinful, you will completely cross over all sin solely with the help of the boat of knowledge
+
+Even if you are the greatest sinner among all those who are sin- ful, you will completely cross over the sea which is in the form of all sins previously accumulated, solely with the help of the boat consisting the knowledge relating to the self
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Even if you are the foulest of all sinners, this raft of knowledge alone will cross over all sins.
+
+With the raft of knowledge concerning the self, even if you are the foulest of all sinners, you will completely cross over the ocean of sins accumulated in the past (36).
+</details>
 </details>
 </details>
 

@@ -36,6 +36,20 @@ Sloka 18.33 18.33
 
 नेस्तु भवत्तनूनां ” (भाग, १०-१०-३८) ऎंब इंद्रियगळिगॆल्ला सार्थक्य वन्नु हेळुव नळकूबर स्तुतियल्लिरुव महर्षिवाक्यवु अनुसंधेयवु. नळ कूबररु उलूखल बद्दनाद श्री कृष्णनन्नु कुरितु प्रार्थिसुत्तारॆ. नम्म वाक्कु निन्न कल्याण गुणगळ संकीर्तनॆयल्ल, नम्म किविगळु निन्न दिव्य चेष्टितगळन्नु केळुवदरल्ल, कैगळु निन्न आराधनारूप वृत्तियल्ल, मनस्सु निन्न पादस्मरण दल्ल, शिरस्सु निन्न पादकमलगळल्लि प्रणामवन्नु ऎसगुवदरल्लू, नम्म कण्णिन दृष्टियु निन्न दिव्यमच्चळ विग्रहगळल्ल, मत्तु निन्नवराद भागवतोत्तमरल्ल, इरुवहागॆ आनुग्रहिसु ऎंदु केळिकॊळ्ळुत्तारॆ. हागॆये प्रसिद्धवाद “जि. कीरय” ऎंब मुकुंदमाला स्तोत्रवू (१६) सह अनुसंधेयवु हीगॆ योगक्कॆ सहकारियागिरुवहागॆये उपासन कालदल्लू तदितरकालदल्लू मनः प्राणेंद्रिय प्रवृत्तिगळिद्दरॆ अंतह धृतियु सात्यकि ऎंदु उपदेशिसल्पट्टितु. इल्लि मनस्सिन क्रियॆ यावुदु ? ऎंदरॆ परमात्मनन्नु साक्षात्करिसोणवु. हीगिरुववनिगॆ प्राणवू, मनस्सन्नु अनुसरिसिदुदागुत्तदॆ. 'यत्र मनस्तत्र वायु यत्र वायुस्ततमनः” ऎंदू “पुनर्वायुपथं प्राप्य मनोभ्रवति वायुव” ऎंदू हेळल्पट्टिरुत्तदॆ. बाहेंद्रियक्रिया ऎंताद्दागिरबेकॆंदरॆ “स्वाध्याय संयमाभ्यांस दृश्यते पुरुषोत्तमः” “स्वाध्याया द्योग मासीत योगा ध्याय माननेत् । स्वाध्याय योगसंपत्ता 8 परमाता प्रकाशते” (वि. पु. ६.६.२.) संयम दिंद बाहेंद्रिय निरो धवु हेळल्पट्टितु. स्वाध्याय वादरो वेदवेदांतद्वादशाक्षर प्रणव मॊद लादवुगळागि तत्त्वपरगळाद वाक्यगळ पठनवु, ॥ ३३ ॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+33 That will by which one maintains unswerving (from ther objectives) the work of the mind, the physiological work of hfe and the work of the senses, that have been prompted by (s.e., so as to subserve) devotion (to the Lord)-that will, O Arjuna (Pärtha), ts of the quality of
+
+sattva
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, is Saatthvika.
+
+Dhrithi through which (along with unswerving Yoga) one controls the activities of the mind and the vital force and the sense organs is said to be of Saathvic nature.
+</details>
 </details>
 
 योगो मोक्ष-साधन-भूतं भगवद्-उपासनम्।
@@ -58,6 +72,11 @@ Sloka 18.33 18.33
 
 योगो - मोक्षसाधनभूतं भगवदुपासनम्, - yoga here means upasana of Bhagavan which is the means to attaining moksha,
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+That will by which, prompted by devotion, one maintains unswerving the work of the mind, the physiological work of life and the work of the senses (is said to be of the quality of sattva) Devo- tion (yoga) is the worship of the Lord which forms the means for the attainment of final release The meaning is that the will by which,
 </details>
 </details>
 
@@ -118,6 +137,23 @@ So the steadfastness which one has controlling the mind, senses etc to engage in
 
 Sloka
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+through devotion which has become an end, one maintains unswerv ing the activities of the mind and others that have been begun in order to attain devotion and that constitute the means therefor, 18 characterised by the sattva.
+
+**Notes:**  
+882 Aryabhacharinya' is taken by Sri Ramanuja as linked to manah. pranendrakriya Sri Sankara regards the word as being in instrumental singular and qualifying' dartyd '  
+893 Prasangena which is here understood as through intense attachment', is taken by Sri Sankara as meaning' as the occasion may indicate'  
+894. Righteousness, satisfaction of desires and wealth, together with salvation, constitute the four ends of human life
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Dhrithi or unswerving firmness through which
+
+one sustains the activities of the mind/organs etc "in the practice of Yoga (worship)" till one accomplishes his object, is of Saathvic nature (33).
 </details>
 </details>
 </details>

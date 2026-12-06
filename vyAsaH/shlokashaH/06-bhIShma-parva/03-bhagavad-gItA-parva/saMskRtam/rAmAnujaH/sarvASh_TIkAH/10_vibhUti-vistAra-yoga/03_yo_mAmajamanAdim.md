@@ -63,6 +63,20 @@ Such knowledge which is not possible for even Gods to acquire is possible for a 
 
 जीवनिगिंतलू सह ऎंदरॆ अचेतन बद्ध चेतन ऎरडक्किंतलू, विसजातीय त्वमुक्तम्- परमात्मनिगॆ वैलक्षण्यवु हेळल्पट्टितु, अज शब्ददिंदले अष्टु चॆ तना चेतनवैलक्षणवन्नॆल्ला हेगॆ हेळुत्तीरि? “अजोनित्य शाश्वतः” (ऎंदु गी. २.२०.) हिंदॆ जीवात्मन विषयदल्लू हेळिरुवाग जीवात्मनिगिंतलू परमात्मनु विलक्षणनॆंबर्थवु हेगॆ उंटायितु ? ऎंदरॆ चेतनरु त्रिविधवु. १) बद्ध (२) मुक्त (३) नित्यरॆंबुदागि, ई मूरुविध चेतनरिगिंतलू परमात्मनु विलक्षण नॆंदु उपदेशिसुत्तारॆ वैलक्षण्यक्कॆ हेतुवन्नु तिळिसुत्तारॆ. संसारि चेतनस्यहि बद्ध चेतननिगल्लवे, करकृताचित्स॰स जन्म-कर्मदिंदुंटाद, अचित्तिन "स॰ब॰धदिंद ऎंदरॆ प्राप्तवाद देह प्रयुक्तवागि बंदुदु जन्मवु; बद्ध चेतननु इदुवरॆगू कर्ममूलकवागि सुखदुःखानुभवगळिगागि देहवन्नु हॊंदुवदर मूलक असंख्यातवाद जन्मगळन्नु ऎत्तिरुत्तानॆ. “गण्य पांसवो भूम् गण्यने दिवितारकाः । गण्यने वर्षधारास्तु नव्यतीताः पितामहाः” ऎंदु विष्णु धर्मदल्लिन अतिशयोक्तियु ई चेतननिगॆ पिता, पितामहरू इष्टु ऎंदु ऎणिसलू कूड साध्यविल्लदष्टु जन्म संततियन्नु ऎत्तिद्दानॆंदु हेळल्पट्टिरुत्तदॆ. अचित्तिगॆ स्वरूपस्वभावविकाररूप उत्पत्तियू, चेतननिगॆ कर्म कृतस्वरूपदल्लि विकारविल्लदॆ स्वभावदल्लि विकारवुळ्ळ हॊस हॊस जन्मवू इरुवदरिंद अजत्वदल्लि व्यत्यास उंटॆंब भाववु. आदरॆ श्रुतियल्लि इन्नू इतर प्रमाणगळल्लि अज शब्द प्रयोगवु अचेतन चेतनगळिगॆ कंडिरुवॆयल्ला ऎंदरॆ द्रव्य नित्यत्ववन्नु बोधिसुवदक्कागि हागॆ प्रयोगवॆंदु तिळियतक्कद्दु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+3 He who among men is not deluded and who knows Me to be Inrthless, without beginning and the great lord of the world, he is released from all sins
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He who knows Me as unborn and beginningless and as the Supreme Lord of all the worlds he only, undeluded among mortals, is freed from all sins.
+
+Now the Lord explains His real nature which the gods cannot understand and which forms the means of release. The terms 'aja' (that without birth) and 'anaadhi' (that without beginning) describe the Lord - they also connote 'eternality' and 'without conjunction' (unlike liberated selves having had a beginning - a conjunction existing previously) respectively. "aja"
+
+connotes uniqueness as different from non-living matter which gets mutated or sentient being - 'the- self in its state of involvement in samsaara'.
+</details>
 </details>
 
 **अनादिम्** इत्य् अनेन पदेन आदिमतो ऽजान् मुक्तात्मनो विसजातीयत्वम् उक्तम्।  
@@ -102,6 +116,11 @@ The temr 'Anadi', or without beginning, is used to distinguish the state of the 
 अजत्ववु द्रव्य नित्यत्व वन्नु बोधिसुत्तदॆ ऎंदरॆ द्रव्यक्कॆ स्वरूप स्वभाव अवस्थांतराश्रयत्नगळु उंटागुवाग द्रव्यक्कॆ नाश इल्लवॆंब भाववु, चित्तिन अजत्वदल्लि स्वभाव विकारवे विना स्वरूपविकारविल्लवु, अचित्तिन अजत्वदल्लि स्वरूप स्वभावगळॆरडरल्लू विकार वुंटु. आदरॆ मुक्तात्मनु अजनल्लवो ? आतनिगॆ जन्मविल्लवल्ला, आतन हागो परमात्मनु ऎंदरॆ, आतनिगिंतलू विलक्षणनु ऎंदु मुंदॆ हागॆये अनादि शब्द प्रयोगदिंद मुक्तात्मनिगिंतलू वैलक्षण्यवु हेळल्पट्टितॆंदु भाष्यवन्नु बरॆयु अनादिं इत्यनेनपदेन-अनादिं ऎंबी पददिंद आदिमतः-आदियन्नु हॊंदिद, अजात्- इन्नु मुंदॆ जन्मविल्लदिरुव, मुक्तात्मनः-मुक्तात्मनि गिंतलू, विसजातीयत्वमुक्तम्- वैलक्षण्यवु हेळल्पट्टितु. मुक्तात्मरिगॆ अजत्ववु आदिमत्तादुदु ; अदन्ने विवरिसिरुत्तारॆ मुक्तात्मनोहि-मुक्तात्म निगादरो, अजत्ववु, आदिमत् आदियुळ्ळदुदु ; परमात्मन अजत्ववादरो आदि इल्लदुदु. अनादियु ऎंब भाववु हीगॆ व्यावरिसि श्री महल्विय प्रयोग गळन्नु अनेक कडॆ काणबहुदु. इदे गीतॆयल्ले हीगॆ विसजातीयत्ववु उप त्तारॆ.
 
 हिंदॆ हेळल्पट्टितु. श्री पराशररू अविकाराय शुद्धा य नित्याय परमात्मने ऎंबल्लि इंतह विसजातीयत्ववन्नु उपपादिसिरु त्तारॆ. हेगॆंदरॆ अविकाराय ऎंब विकारशून्यतॆयिंद प्रकृतिगिंतलू विसजाति यत्ववन्नु हेळिदरु. हीगॆ हेळिदरॆ स्वरूपविकारविल्लद बद्धात्मन हागो ऎंदरॆ आतनन्नू व्यावरिसुवदक्कागि शुद्धाय ऎंब प्रयोगवु. बद्धात्मनिगिरुव प्रकृतिसंबंधदिंदुंटाद स्वभावविकारविल्लवॆंदु हेळिदरु. हागादरॆ स्वरूप स्वभाव विकारविल्लद मुक्तात्मनहागॊ ऎंदरॆ, आतनिगॆ अशुद्धत्ववु ऒंदुकाल दल्लादरू इत्तु, ईतनिगादरो यावागलू इल्लवॆंदु हेय प्रत्यनीकत्ववु नित्यवॆंदु नित्याय ऎंदु हेळल्पट्टितु. हागॆ नित्यवादुदादरॆ नित्यरिगू सह नित्यवे, अवरहागो ऎंदरॆ, अवरिगिंतलू विलक्षणनागि अवरिगू आत्मावागि नियामकनागिरुवदरिंद, परमात्मने ऎंदु ऎल्लवन्नु व्यापिसुव नागि, ऎल्लक्कू आत्मावागिरुवदरिंद समस्तव्यावृत्तियु हेळल्पट्टितु. हागॆये इल्लियू अज शब्ददिंद अचिद्दा वृत्तियू, बद्धात्म व्यावृत्तियू, हागादरॆ अजत्वविरुवदरिंद मुक्तात्मरहागो ऎंदरॆ अनादि शब्ददिंद मुक्त व्या वृत्तियू, लोकमहेश्वरं ऎंबुदरिंद नित्य‌ मॊदलुगॊंडु सर्वव्या वृत्तियू, हेळल्पट्टि तॆंब भाववु. मुंदॆ मुक्तात्मन अजत्ववु आदिमुत्तादुदु हेगॆ ऎंबुदन्नु उपपादिसुत्तारॆ. तस्य-आ मुक्तात्मनिगॆ, हेय संबंधस्य पूरवृत्तत्यात् - अचित्स॰सर रूप हेयसंबंधवादरो मुक्तिगॆ मॊदलु इद्दुदरिंद, तदर्हतास्ति-अंतह संबंधक्कॆ अर्हतॆ इत्तु, ऎंदरॆ ऒंदु कालदल्लादरू हेयसंबंधक्कॆ सहकारिकारणगळु ई मुक्तात्मनल्लू इत्तु; ईग असहकारि कारणगळिल्लवु ; परमात्मनिगादरो हेयत्ववु यावागलू इल्ल वॆंब भाववु. इदन्ने मुंदॆ उपपादिसुत्तारॆ. अतः आ कारणदिंद, अनादि मित्यनेन अनादिं ऎंब प्रयोगदिंद, तदनरतया-कर्माविद्यादि सहकारि कारणगळिल्लदुदरिंद अंतह हेय संबंधक्कॆ अर्हतॆयिल्लदुदरिंद, तत्त्यनी कता उच्यते-अंतह हेयसंबंधविल्लवॆंदु हेय प्रत्यनीकत्ववु हेळल्पट्टितु, अदर समर्थनॆगागि श्रुति प्रमाणवन्नु उदाहरिसुत्तारॆ; निरवद्य॰इत्यादि श्रु त्याच- “निष्कलं निष्क्रियग्॰ शांतं निरवद्यं निरंजनम् ” ऎंबिवे मॊदलाद श्रुति प्रमाणदिंदलू हेय प्रत्यनीकत्ववु तोरिबरुत्तदॆ. याव गुणगळू इल्लवॆंब अभिप्रायवल्ल. इल्लि आदिपददिंद निष्कळॊ निरंजनो निरि कल्लो निराख्यातन्नु द्योदेव एकोनारायणः” इत्यादि श्रुतिगळू सूचिस ल्पट्टवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+One who is not born is birthless By this (word) is indicated the state of being different in kind both from inanimate matter, which Is a substance subject to modifications, and the self which is in samяāra and associated with it For to the self in samsara, birth is association with inanimate matter brought about by karma By this expression, "without beginning" (anādam),72 15 denoted the state of being different in kind from the emancipated soul, which is without birth and with a beginning For, in regard to the emancipated soul, the state of being without birth has a beginning In its case, an association (with matter) which is worthy of being given up, existed previously, therefore it has fitness for this (association) 73 So, by this (descrip- tion) as without beginning", the state of being wholly opposed to it (e, such association), on account of (His) unfitness therefore
 </details>
 </details>
 
@@ -157,6 +176,16 @@ The meaning of संमोह is kowing ME as being of the same class as others
 वेकॆ? ऎंदु तटस्थनागुवनु. “पतिंविश्व स्य” ऎंब श्रुतियल्लि आतने पतियु, स्वामियॆंदू, शेषियॆंदू हेळिरुवदरिंद विश्वद चित्तॆल्ला दासकोटिगॆ सेरि तॆंदू, आतनिगॆ शेषवॆंदू, व्यक्तवागि हेळिरुत्तदॆ. विदधाति कार्मा ऎंदु श्रुतियु हेळिदरॆ, पुरुषार्थवन्नु कॊडुवनॊब्बनु, अदन्नु पडॆयुवरु बेरॆ ऎंबुदु सुव्यक्तवु. हीगॆ परमेश्वरनु विश्वक्कॆल्ला पति ऎंब श्रुत्यर्थवन्ने लोकेश्वराणां ईश्वरं ऎंबल्लि स्पुटवागि हेळिदरु. वास्तववागियू इरु वदु आत्मा ऒंदे, इन्नु यावुदू इल्लवादरॆ ई श्लोकदल्लि हेळिरुव “लोक महेश्वरं” ऎंब प्रयोगक्कॆ अर्थवे इल्लवागुत्तदॆ. व्यावहारिक दशॆयल्लि कूडुत्तदॆ ऎंदरॆ गीताशास्त्रवु पारमार्थिकवल्लवॆंदु हेळिदंतागुत्तदॆ. गीता चरमश्लोकवु व्यावहारिकवन्ने बोधिसुवदागि पारमार्थिकोपदेशवु ऎल्लियू ग्रंथदल्ले इल्लवागुत्तदॆ. मत्तु तानु स्वतंत्रनु ऎंब मूरनॆय भ्रमवू कूडदु. तानु परमात्मनिगॆ अधीननु, परमात्मनिंदले तनगॆ सत्तास्थितिगळु, परमात्मने तनगॆ नियामकनॆंब ज्ञानवू अवश्यकवु. आदुद रिंद, लोकमहेश्वरनु परमात्मनु ऎंब अभिप्रायवु इद्दरॆ, ताने परमा त्मनॆंब मोहक्कॆ अवकाशवे इल्लवॆंब तात्पर्यवु. हीगॆ मोह ज्ञानगळु यावनिगॆ इल्लवो, सः- अवनु मद्दु त्पत्ति विरोधिभि सृत्व: पापैकि नन्नन्नु उपासिसुव भक्तु वृत्तिगॆ विरोधिगळाद समस्त पापगळिंदलू, प्रमुच्यते- बिडल्पडुवनु, मूलदल्लि सत्व पापैः प्रमुच्यते ऎंदिरुवाग सर्व शब्दक्कॆ मद्दु वृत्ति विरोधिभिः ऎंदु संकुचितार्थवुळ्ळ विशेषणवन्नु कॊट्टिरुवदु न्यायवॊ ? ऎंदरॆ ई ज्ञानमात्रदिंदले मोक्ष उंटॆंब भ्रमउंटागदे इरुवदक्कागि हागॆ व्याख्यानवु. उपासनारंभकन प्रकरणवादुदरिंद तद नुगुणवागि अर्थमाडुवदु न्यायवु. सर्व पापगळिंद बिडुगडॆयु, कॊनॆगॆ उपाय निष्पत्तियिंद साध्यवे विना परमात्मनु अजनु, लोक महेश्वरनॆंब ज्ञानमात्रदिंद ऎंदिगू इल्लवु. इल्लि मुख्यवागि ऒंदु पूर्व पक्षवु तोर बहुदेनॆंदरॆ,-सुरगणवू महर्षिगळू सरियाद ज्ञानविल्लदॆ, प्रभवं नविदुः ऎंदु हेळिद नंतर, केवल मररिगॆ असमूढत्व युक्तज्ञान उंटागुवदु साध्यवो ? मरनागि प्रकृतिसंबंध ज्ञान तिरोधानगळिरुवाग इंतह अस मूढत्ववु हेगॆ ? ऎंदरॆ समाधानवु हेळल्पडुत्तदॆ.-ओ अर्जुनने नीनु योचिसबेड, नानु निनगॆ दयपालिसुव उपदेश ज्ञानदिंदले इंतह मोहग ळन्नु दूरीकरिसुव सुज्ञानवु साध्यवॆंदु, मर्त्येषु असमढः योवे ऎंब प्रयोगवु. इंतह वैलक्षण ज्ञानवे योग निष्पत्तिगॆ साधकवॆंदु सद्य दल्ले ७ नॆय “एतां विभूतिं” ऎंब श्लोकदल्ले उपदेशिसिरुत्तारॆ. हीगॆ तन्न उपदेशमाहात्रॆयिंद साध्यवॆंबुदन्नु मुंदॆ (गी. १५. १९.)रल्लि योवला
 
 मेवासमूढ जानातिपुरुषोत्तमम् ” ऎंदु अनुवादमाडि हेळिरु त्तारॆ. इल्लि वृत्ति ऎंबुदक्कॆ बदलागि अल्लि जानाति ऎंदिरुत्तदॆ. ऎरडु क्रिया पदगळ अर्थवू ऒंदे. तिळियुवदु हेगॆंदरॆ उपासनरूप ज्ञानदिंद, आत नन्नु साक्षात्करिसोणदरिंद; आदुदरिंद ऎरडू समानार्थवुळ्ळवु भक्तियोगद मूलक परमात्म साक्षात्कारवे साद्योपायवु. इंतह ज्ञानवे ऎंदु मुंदॆ ७ नॆय श्लोकवाद एतां विभूतिं योगंच मम यो वे तत्त्वतः” ऎंबल्लू हेळल्पट्टिरुत्तदॆ. ऎल्लवू तन्न नियाम्य वर्गक्कॆ सेरिदुदागि तानु सर्वलोक महेश्वरनु, मत्तु तानु हेय प्रत्यनीकत्व कल्याणगुणा करत्व योगदिंद कूडिदवनॆंब ज्ञान उंटादरॆ भक्तियोगदल्लि अभिनिवेश उं टागुत्तदॆंदु हेळल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who is undeluded among men knows Me--who, on account of My nature being totally opposed to association with what is worthy of being given up (ie, matter), am 11 capable of such association--- to be the great lord of the world, that is, the lord even of the lords of the worlds Delusion is the erroneous knowledge of making Me one (with others) as boing of the same kind as others Being without this (delusion) is to remain undeluded He (who is free of this) is released from all sins, which obstruct the rise of devotion to Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+A person who does not think that I, the Lord of Lords, am one among the mortals (that is known as being undeluded) will be released form all sins that hold back the rise of Bhakti to Me.
 </details>
 </details>
 
@@ -245,6 +274,13 @@ All of th thisisisis can be summarized thus: In this world the king who rules ov
 
 भावनात्रयवु यावुदॆंदरॆ ब्रह्मभावना, कभावना, उभयभावना' ऎंबदागि मूरु; इवुगळुळ्ळवरु जीवात्मरु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In this world, the king of men He has attamed rulership over
+
+What is said amounts to this Is of the same species as other men them on account of some (good) karma Similar is the case with even the lord of the gods Even so the lord of the ogg-shaped universe (2, Brahma the creator) belongs to the same species as others who are in samsara, bocause he too is include l with the threefold classifi cation (of bougs) based on conceptual tendencies,475 and because of the Sruth toxt, "He who creates Brahma" (Svet Up VI 18) (which shows Brahma to bo a croated creature) The same is also the case with some others who have attained such superhuman powers as that of becoming at will small like an atom t
+</details>
 </details>
 
 अयं तु लोक-महेश्वरः -- कार्य-कारणावस्थाद् अचेतनाद् बद्धान् मुक्ताच् च चेतनाद् ईशितव्यात् सर्वस्मान्  
@@ -291,6 +327,24 @@ The साजात्य or being of same class – for अण्डाधि�
 नव मोध्यायः
 
 मिदंसत्वं” “तत्त्वमसि”( छा.६.८.७.) “य आत्मनि तिर्ष्क”(बृ.५.७.२२) सत्वभू ताप्तरात्मा” (स. बाल ७.७.) इत्यादि उपनिषद्वाक्यगळल्लि हेळिरुवागॆ इन्न शब्द दिंद इंद्र शरीरक परमात्मने हेळल्पट्टनु. ई शास्त्र दृष्टियिंदले इंद्रनु मां उपास्व ऎंब प्रयोगदिंद मच्छ रीरक परमात्मनन्ने उपासिसु ऎंदु उपदेशिसदनॆंब तात्पर्यवु. अयंतु ई परमात्मनादरो, हिंदॆ हेळिद क्षेत्र ज्ञरहागॆ अल्लदॆ, लोकमहेश्वरः ऎंदरॆ कार्यावस्थॆयल्लागलि कारणावस्थॆयल्ला गलि इरुव अचेतनात्-अचेतननिगिंतलू, हागॆये बात् मुक्ताच्च चेतनात् बद्धावस्थॆयल्लू, मुक्तावस्थॆयल्लू, कार्यकारणरूपदल्लिरुवचेतन वर्गक्किंतलू हीगॆ सस्मात् ईशितव्याच्य-समस्तगळाद नियाम्यवाद अचेतनवर्ग चेतनवर्ग क्किंतलू, निखिल हेयइत्यादि समस्त हेयवादुदक्कू प्रतिभटरूपवागि, अनवधि कासंख्यॆय कल्याण गुणगळिगॆ मुख्यवाद आकरनागिरवदरिंद, नियमनै कस्वभाव तया इवुगळन्नॆल्ला नियमिसुव मुख्य स्वभाववुळ्ळोणदरिंद, विसजातीय इति- अवुगळॆल्लक्किंतलू बेरॆयागि विलक्षणनु ऎंदु भाविसि, इतर सजातीयता मोह रहितः इतर वादवुगळिगू मत्तु इतररिगू, ईश्वरनाद नानु समनॆंब मोहविल्ल दवनागि, इदु असमथः ऎंबुदर उपपादनॆयु, यः-याव भक्तनु, मां वेत्ति. नन्नन्नु तिळियुवनो, सः-अंतह मुमुक्षुवु, सः पापैः प्रमुच्य ते उपासनारंभ मत्तु विवृद्धिगळिगॆ प्रतिबंधकगळाद सर्वपापगळिंदलू बिडु गडॆयन्नु हॊंदुत्तानॆ. लोकमहेश्वरनागि विसजातीयनॆंदु हेळुवदक्कॆ ऎरडु कारणगळन्नु तोरिसुरुत्तारॆ. (१) हेय प्रत्यनीकतॆयू, कल्याणगुणा करत्ववू, इवु लक्ष्मीविना इन्नु यारिगू इल्लदिरुवदरिंद सर्वलोक विसजाती यत्ववन्नु समर्थिसुत्तवॆ. अशुद्धास्ते समस्तास्तु देवाद्याः कयोनयः ऎंदल्लवे हेळल्पट्टिरुत्तदॆ. (२) नियमनैक स्वभाववु. लोकगळ समस्तराद ईश्वररिगू नियामकनादुदरिंद, परमात्मनु इतर सजातीयनॆंब मोहवु कूडदु. नम्म आत्मा मत्तु परमात्मागळिगॆ सजातीयत्ववन्नु हेळुवदे मोहवु, इदे जीवपरमात्म क्यभ्रमवु. इदु मुख्यवागि कूडदादुदरिंद असमढनादवनु इंतह भ्रमविल्लदवनु योगविरोधिगळाद समस्त पापगळिं दलू बिडुगडॆयन्नु हॊंदुवनु हीगॆ “एतदुक्कं भवति” ऎंदारंभिसि तात्प र्यवन्नु तिळिसलु कारणवेनॆंदरॆ ? मूलदल्लि लोकमहेश्वरम् ऎंब गूढ वाद प्रयोगदिंद परमात्मनु लीला विभूतियल्ल, नित्य विभूतियल्लि इरुव त्रिविध चेतनराद बद्ध मुक्त नित्यरिगिंतलू विसजातीयनु, अवरिगॆल्ला नियाम कनु ऎंबुदन्नु चॆन्नागि व्यक्तपडिसुवदक्कागि ऎंदु भाविसतक्कद्दु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He, who, devoid of the delusion of considering (Me) as of the same nature as others, knows Me as different in land from inanimate matter in its states as cause and as effect, from the self whether bound or free, and (in fact) from everything because of its being able to (My) control, on account of My being opposed to all that is evil and being the sole seat of countless auspicious qualitaes of limitless excel- lence, and on account also of My character of being exclusively con- cerned with controlling (all)," (he who knows Me thus) he is released from all sins (opposed to the rise of devotion)
+
+Ho (Sri Krsna), after thus expounding the destruction, through meditation on His nature, of all sins opposing the rise of devotion, and the rise of devotion, by implication, from the de truction of the opposing (sins), proceeds to speak about the way in which devotion increases through meditation on His sovereign power and on the elaboration in detail of the multitudes of His uspicious qualities
+
+**Notes:**  
+474 As this taintlessness is predicated at all times, it differentiates the Lord from the freed soul (7 (')  
+475 In VP (VI 7), three kinds of innate conceptual tendencies are mentioned Everything in the universe is affected by one or more of them, Karma bhavana, Brahma bhavani and Ubhaya bhavani are the three tendencies Vispucitta takes them to be the practice of karma-yoga, meditation on the self and both together According to Sridhara, the conceptions are (1) karma bhavana, the notion that one does the work, (11) Brahma bharani, the notion that one becomes the Brahman, and (111) ubhaya-bhavani, the double conception that one does the work and becomes the Brahman The creator, Brahma, suffers from abhaya bhavana Sananda and others like him are subject to Brahma bharana All the gods, men, animals, plants, etc, are under the influence of karma bhuvan  
+476 This is one among the eight supernatural powers att unable through the practice of yoga and other means Often, they are called the asta-siddhis They consist of (1) animan, becoming very minute at will, (11) maksman, bo coming very big at will, (111) laghiman, becoming very light at will, (iv) garıman becoming very heavy at will, (v) prapts, obtaining everything or reaching any desired place at will, (vi) präkamya, irresistible force of will, (vi) istva, exercising supremacy and command, and (vii) vasiva, attracting and subduing others  
+477 T C points out that the expression, lokamahe 1ara', 18 here explained -loka' by all things, animate and inanimate, mahal by His being opposed to evil and possessing auspicious qualities and isvara by His control over all
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Just as a king among men rules them having benefited from good karma, Chaturmukha Brahma belongs to the same class - he is subject to "Bhaavana - traya" viz. fitness to practice work alone, to practise meditation alone and the third, to practise both together: Brahma belongs to the third class. Svetaasvatara Upanishad says: 'He who creates Brahma' (6.18). Even those having acquired the eight superhuman powers of assuming atomic sizes, huge size etc are also the same. The one who is not deluded to think that I, the Lord of all worlds, am different from non-living matter subject to cause and effect/ a living being in 'bound' state or liberated state, and that all of them are subject to My control, he will be released from all sins. Having explained His 'ajatva, anaadhitva and sarvaloka maheshwaratva' and that whoever meditates on His nature finds all the obstacles to development of bhakti annihilitated, now the Lords goes on to explain the development of Bhakti through meditation on His Power / auspicious qualities (3).
 </details>
 </details>
 

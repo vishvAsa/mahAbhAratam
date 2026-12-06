@@ -89,6 +89,22 @@ Inasmuch as I transcend the perishable (i.e., bound) Person of the aforesaid nat
 
 उत्तमः ऎंदरॆ उत्कृष्टतमः ऎंब व्याख्यानद मूलक प्रक प्रत्ययगळ स्वारस्यवन्नु तोरिसिदुदू अल्लदॆ, श्री कृष्णनु ताने पुरुषरल्लॆल्ला उत्कृष्टतमनॆंदु हेळिकॆ ंडिरुवदरिंद कल्याण महोदधि याद श्री कृष्णने परतत्ववे विना, आतनिगिंत पारमार्थिकवागि ऒंदु परतत्ववु उंटॆंब वाद वन्नु निराकरिसुवदक्कागियू उत्कृष्टतमः ऎंब प्रयोगवु. सत्कष्ट ऎंब प्रयोगवे सर्व वैलक्षण्यवन्नु बोधिसलु साकागिद्दरू, ई मेलिन अभि प्रायवु आर्थवागि तोरुवदक्कागि उत्कृष्टतमः ऎंब प्रयोगवॆंदु भाविसतक्कद्दु. प्रथितः ऎंदु हेळिरुवदरिंद, शास्त्रगळु माता पितृ सहस्र गळल्लि ऎष्टु वात्सल्यवुंटो अवरिगिंत वात्सलतरवादवु ; आदुदरिंद अवुगळ उपदेशवु परम हितवादुदु ; अंतवुगळल्लॆल्ला नानु पुरुषोत्तमनॆंब प्रसिद्धि उंटॆंबुदु हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+BAMANUJA-REASHYA
+
+18. Because I transcend the destructible (purupa) and am also higher than the indestructible (purupa), therefore I am celebrated as the Highest Person both in the Smrts and in the Vedas.
+
+Because I transcend the destructible purupa (or the bound soul) by the aforesaid characteristics, and because I am higher, for reasons already stated, than the indestructible purupa or the freed soul, therefore I am celebrated as the Highest Person in both the Smrts and the Vedas The Smrts is here spoken of as 'loka', because it looks at the meaning of the Vedas The meaning 16 (that I am thus known) in the Sruts and in the Smrts
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Since I am wholly beyond the perishable
+
+For reasons stated before I am distinct and excel the Kshara (perishable) and Akshara (imperishable) Persons and hence smrithis and shruthis refer to Me as the Supreme Person.
+</details>
 </details>
 
 वेदार्थावलोकनाल् **लोक** इति स्मृतिर् इहोच्यते।  
@@ -241,6 +257,22 @@ The word क्षर in क्षरमतीतः is not about prakruti but a
 
 ई संदर्भदल्लि परमात्मन दिव्य मंगळविग्रहवन्नु हॊंदिरुवदरिंद पुरुषशब्दवाच्यनागिरुवदु पुरुषसूक्त प्रतिपाद्यवादुदरिंद पुरुषेष उत्तमःऎंदु सप्तमा तत्पुरुषवन्नु माडिदरू बाधकविल्लवु. पुरुषोत्तम नॆंदु श्रुति स्तुतिगळल्लि प्रतिपाद्यनॆंदु हेळल्पट्टितु. मॊदलु श्रुति प्रमाण वन्नु उदाहरिसुत्तारॆ-श्रुत् तावत् मॊदलु श्रुतियल्लादरो “परंज्योति रुपसंपद्य - परंज्योतिस्सागि देदीप्यमाननागि दिव्य वैकुंठदल्लिरुव श्रीवासु देवनॊ॰दिगॆ संपत्तियन्नु हॊंदि ऎंदरॆ सायुज्यवन्नु हॊंदि, सैनरूपे णाभिनिष्पद्यते-हेयवाद प्रकृतियिंद बिडल्पट्टवनागुवदरिंद तन्न नैजवाद ज्ञानैकाकारवाद स्वरूपदॊंदिगॆ कंगॊळिसुवनु; स उत्तमःपुरुषः अंतह दिव्य स्वरूपवन्नु हॊंदिद मुक्तनु उत्तमपुरुषनाद परमात्मनिगॆ तुल्यनागु वनु इत्यादौ-इवे मॊदलाद प्रमाणगळल्लि पुरुषोत्तमनॆंब प्रयोगवन्नु काणबहुदु, स्मृतावसि - हागॆये स्मृतियल्लि पुरुषोत्तम शब्द प्रयोगवुंटॆंदु उदाहरिसुत्तारॆ. इदर पूर्वार्धवु- तस्मादहं भक्ति विनम्रचेता प्रजामि सश्वेश्वर विश्वराणां सौम्यराद अक्रूररु श्रीकृष्णन बळिगॆ होगुवाग हेळिद वाक्यवु. अनादिमध्यान्ह • आदि मध्य अन्नगळिल्लद, पुरुषोत्तमस्य - ऎल्ला आत्मरुगळिगि॰तलू सर्वोत्कृष्टनागि पुरुषोत्तम
 - नॆंदु हेळिसिकॊळ्ळुव, आजस्य-उत्पत्तियिल्लदॆ शाश्वतनागि नित्यनागिरुव, विष्ण8- सर्वव्यापियाद श्रीमहाविष्णुविन, अंशावतारं अंशावतारियाद, समस्त राजरिगू ईश्वरनाद श्री कृष्णनन्नु कुरितु, वजामि-होगुवॆनु.” इत्याद् - इवे मॊदलादवुगळल्लि हेळल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the Śruts, we have passages like "Having reached the Supreme Light, it (the individual soul) becomes manifest in its own nature He (the Supreme Light who is attained) is the Highest Person" (Ch Up VIII 12 23) 770 In the Smrts, we have passages like the follow- ing (statement of Akrura) "(I go to) Him (Sri Krapa) who is indeed the incarnation of a portion of Vispu, the Highest Person who has no beginning, middle nor end, and who is without birth" (V P. V 17 33) 7:1
+
+**Notes:**  
+769. Loke is glossed by Sri Sankara as 'in the worlds' A doastal inter. pretation is in the works written by holy men in the world' TO points out that, in juxtaposition with the Veda, loka' indicates the Smrts.  
+770 Vide Bri-bhaya (IV 4 1-2) for an explanation of this passage  
+771 T C has a note on the word, 'Purupottama', being yogaridha: it stands for the Lord through the joint efforts of etymology and convention. The etymological derivation presents some grammatical dificulty, which is solved by holding' wisma' to be a relative term, which can be used in relation with the ablative, genitave or locative plural of' purupa'  
+772. The delusion here referred to is that of confounding as one entities which are separate (T. C.)., THE BEAGAVAD GITA
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Loka here refers to smrithis as they lead to the Vedas - I am famous in both Chandogya Up. states (shruthis); and Vishnu Puraana says 'I will approach Him (Sri He is the Supreme Person Krishna), the Supreme Person..... who is without beginning, middle or end' (18).
 </details>
 </details>
 </details>

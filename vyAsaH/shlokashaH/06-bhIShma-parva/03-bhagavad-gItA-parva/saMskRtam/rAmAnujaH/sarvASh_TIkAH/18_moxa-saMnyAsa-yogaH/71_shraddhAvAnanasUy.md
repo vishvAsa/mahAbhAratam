@@ -51,6 +51,20 @@ A man who, with faith and without cavilling, hears the Gita when faught by a ali
 
 गच्छेत्, समित्राणिप्रोत्रियं ब्रह्मनिष्ठम् ” ऎंदु विधिसिरुत्तदॆ (मुं. १२. १२) इन्नॊंदु कडॆयल्लू आचारादैव विद्या विदितासाधिष्ट प्रापत् (छा॰. ४. ९. ३) आचाररिंदु पदिष्टवाद विद्यॆयु साधुतमत्ववन्नु हॊंदुत्तदॆ. हागॆ संस्कारविल्लद विद्यॆयु काठ्यकारियागुवदिल्लवॆंबभाववु. हागॆये “पापिष्टः कत्र बंधुश्च पुंडरीक पुण्य कृत् । आचारव पुण्यकृत् तया मुक्त तस्मादाचारर्वा भवेत्” बहुपापियाद क्षत्रबंधु विगू, सुकृतियाद पुंडरीकनिगू, मुक्तियु नारदरन्नु इब्बरू आचा ररन्नागि वरिसिदुदरिंद उंटादुदरिंद आचार्युक्तनागु ऎंदु हेळल्प ट्टिरुत्तदॆ. ई अभिप्रायवु शृणुयात् ऎंब प्रयोगदिंद तोरिबरुत्तदॆ. शृणुयादपि ऎंबल्लिरुव असि शब्दवु प्रवचन पठनादिगळिगिंत श्रवणवु फलदल्लि स्वल्प न्यूनतॆयुळ्ळदॆंबुदन्नु सूचिसुत्तदॆ, सोपि ऎंबल्लिरुव अपि शब्दवादरो फलविळंबवन्नु फलविळंबवन्नु सूचिसुत्तदॆ; आदुदरिंदले मुक्त ऎंबुदक्कॆ भक्ति विरोधि पापेभो मुक्तः ऎ॰दु व्याख्यानमाड ल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I shall
+
+71 And the man who listens to it with farth and without envy, even he, released (from sins opposed to devotion), will reach the ausprorous hosts of those who have performed virtuous deeds
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** And the man who hears this with faith, reverence and without trifling objections, he too shall reach the happy worlds of those who have performed virtuous deeds.
+
+Whoever listens to the Geethaa with faith and without cavilling (making trifling objections) through a qualified teacher, he also will be rid of sins inconsistent with devotional life.
+</details>
 </details>
 
 
@@ -78,6 +92,20 @@ He shall reach the Lokas, i.e., the realms of the hosts of My devotees who have 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इन्नू उपायानुष्ठान दॆशॆय प्राप्तियू इल्लवॆंबुदु तोरि बरुत्तदॆ. हागॆये अभिप्रायवॆंदु ग्रहिसदिद्दरॆ भगवद्गीतॆयन्नु केळि दरे साकु ; मुक्तियुंटागुवदॆंदु अर्थमाडिदरॆ आग भक्तियोगवु निरर्थक वागुत्तदॆ. बरीग्रंथश्रवणक्के इंतह फलवु दैवानुग्रहदिंदुंटादरॆ, अर्थ ज्ञानदिंद केळुववरिगॆ ऎंदरॆ उपदेश हॊंदुववरिगॆ क्षिप्रदल्ले फलप्राप्ति ऎंबुदु कैमुतिकन्याय सिद्धवु ; इदु सोपि ऎंबल्लिरुव अपिशब्ददिंद तोरि बरुत्तदॆ. अवनिगू कूड उंटु ऎंदरॆ इवनिगादरो उंटे उंटॆंब भाववु स्वतस्सिद्दवु. अर्थानुसंधानदॊंदिगॆ केळुवदादरॆ परिकरगळॊंदिगॆ उपायानुष्ठानक्कॆ हेतुवागुवदरल्लि संदेहविल्लवु ऎंबुदु तात्परवु. इदक्कॆ अर्जुनने साक्षियु. लोकगुरुविनिंद अर्थसहितवाद उपदेशवन्नु केळिद्दानॆ ; हेगॆ केळबेको “प्रणिपत्याभिवाद्यच” ऎंदू (वि. पु. प्रथम श्लोकवु) हेळिरुव हागॆ केळिरुत्तानॆ. आदुदरिंदले मुंदॆये ७३ नॆय श्लोकदल्ले “ करिष्य वचनं तव” ऎंदु युद्धोन्मुखनागुत्तानॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The man who, with faith and without envy, merely listens (to the teaching of the Gita by a qualified preceptor), even he, merely through such listening, gets released from all sans opposed to devotion (to the Lord) he will reach the lokas, that is, the hosts of My devotees who have performed virtuous deeds 943
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He will attain the worlds of the hosts of My devotees who have performed virtuous deeds.
+
+With their help the
+
+new arrivals will be led to liberation (71).
 </details>
 </details>
 </details>

@@ -34,6 +34,16 @@ Sloka 18.8 18.8
 
 भाष्यार्थवु. हिंदिन श्लोकदल्लादरो, नित्य नैमित्तिक धरगळिगॆ विधि विहितत्व रूप स्वरूपवन्ने तॆगॆदुहाकि, अदक्कॆ इल्लदिरुव बंधकरूप दोष वन्नु आरोपिसि, त्यागमाडिदुदरिंद तामसत्यागवॆंदु हेळल्पट्टितु. ई श्लोकदल्लादरो आ शास्त्र विहितत्वस्वरूपवन्नु तॆगॆदुहाकदॆ, अदन्नु ऒप्पि कॊंडु अदर निरूपितस्वरूप विशेषणवाद पावन रूप धरवन्नु नित्य नैमित्तिकगळिगॆ अकरिसदॆ, अवुगळन्नु अनुष्ठिसुवदु तुंबा कष्टवॆंदु भाविसि अवुगळन्नु त्यागमाडुवदु गमाडुवदु राजसत्यागवॆंदॆनिसुत्तदॆंदु हेळल्पडुत्तदॆ.आ तामसत्यागक्किंत राजसत्यागक्कॆ इरुव वैलक्षण्यवन्नु मॊदलु यपि ऎंब वाक्यद मूलक प्रदर्शिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8 He who renounces works as troublesome out of fear of physical stram performs renunciation characterised by the raps and does not at all attain the fruit of renunciation
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** It is not proper to renounce prescribed (obligatory) duties. Their abandonment through delusion (ignorance) has been declared as Taamasika.
+</details>
 </details>
 
 यद्यपि परम्परया मोक्ष-साधन-भूतं **कर्म**,  
@@ -65,6 +75,18 @@ Sloka 18.8 18.8
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इदरिंद राजसत्यागवाडुवनु ऒप्पिकॊळ्ळुव विषयवन्नु हेळुत्तारॆ. यद्यपि कर-विहितगळाद नित्य नैमित्तिकगळाद कर वेनो, परंपरया-ज्ञानयोग भक्तियॆ इगगळ मूलकवागि, अथवा ज्ञानयोगक्कॆ शक्तियिल्लद पक्षदल्लि भक्तियोगद मूलकवागि, अंतू आत्म
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Even though works form the mediate means for final release, yet they cause depression of the mind, because they can be performed only by gathering materials which is troublesome and because they produce physical stram on account of their requiring much exertion Ho who, fearing this, comes to the conclusion that the discipline of knowledge alone should be attempted for success in yoga and gives up rites like the great sacrifices appropriate to his order in life he forms renunciation whose root is in the rayas And because this does not represent the purport of the sixties as it ought to be, he cannot
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Actions generally form 'means for release', but they also mean
+
+suffering due to effort involved in collecting necessary materials and physical strain therein.
 </details>
 </details>
 
@@ -108,6 +130,11 @@ If, on account of such fear, one decides that the practice of knowledge alone sh
 
 वन, २. ४९) * द्रव्यवन्नु संपादिसुवदरल्ल दुःखव, संपादिसिद द्रव्यवन्नु “ कापाडुवदरल्लियू दुःखवु, अदु नाशवादरॆ दुःखवु, खर्चादरॆ दुःखवु, हीगॆ नाना विधवागि दुःखवू अल्लदॆ आ द्रव्यमूलकवागि तानू नाशहॊंद बहुदु. हीगॆ * अनर्थमर्थाख्यं ” (भाग. ११. २३. १९) ऎंदु हेळि रुव हागॆ अर्थवु सरानर्थगळिगू हेतुवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Prompted by this fear if one tries to resort to practice of knowledge alone and gives up actions like sacrifices as per one's varna, he 'practicises renunciation rooted in Rajas'.
+</details>
 </details>
 
 तद् अयथावस्थित-शास्त्रार्थ-रूपम् इति ज्ञानोत्पत्ति-रूपं **त्याग-फलं न लभेत्।**
@@ -138,6 +165,16 @@ Since that is not the meaning of the Sastras, one cannot win the fruit of renunc
 
 मनस्सिगू अवसादवॆंदरॆ मनस्सिन नॆम्मदियन्नु हाळुमाडि दैन्यवन्नुंटु माडुवदायितु ; मोक्षप्राप्तिगॆ हेतुवाद उपासनवु साधन सप्तकगळिंद लभिसतक्कद्दॆंदु हेळल्पट्टिरुत्तदॆ ; आ सप्तकगळल्लि मनस्सिन अनवसादवू हेतु वॆंदु हेळल्पट्टिरुवदरिंद, अवसादवु ऎंदरॆ मनस्सिन केशवु उपासनक्कॆ प्रतिबंधकवु, आदुदरिंद नित्य नैमित्तिकगळन्नु त्यागमाडि आत्मज्ञान उपासन गळल्लि प्रवरिसुवदे सरि ऎंबुदु ई राजसत्यागिय अभिप्रायवु. अयथार्थवाद अभिप्रायक्कॆ कारणवेनॆंदरॆ अंतवरिगॆ प्राप्तवागिरुव राजस बुद्दि यु ; अदु ऎंताद्दॆंबुदु मुंदॆये ३१नॆय श्लोकदल्ले हेळल्पडुत्त दॆंदु अदर उत्तरार्धवन्नु मात्र उदाहरिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+obtain the fruit of renunciation in the form of the birth of knowledge (m him) For it will be said later on to this effect. "The judgement by which one understands otherwise than accurately, O Arjuna (Pārtha) Is characterised by the rajas" (XVIII 31) For works are not the cause of purity of mind in a concrete, visible way, but through the grace of God 3
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Since shaastras do not subscribe to this, the fruit of renunciation cannot be won through the rise of knowledge.
+</details>
 </details>
 
 > अयथावत् प्रजानाति बुद्धिः सा पार्थ राजसी॥ (गीता 18।31)
@@ -160,6 +197,13 @@ So it will be shown further one: 'That reason by which one erroneously knows, O 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आयथावत्सजा नाति, प्रवृत्ति निवृत्ति धरगळ स्वरूपवु हेगॆ यथार्थवागिवॆयो हागॆ तिळियदॆ विपरीतवागि तिळियुवदु यावदो, अंतह बुद्दि-ऒद्दियु, हे पार्थ-ओ अर्जुनने, राजसी-राजसी ऎंदु हेळिसिकॊळ्ळुत्तदॆ ” इतिहिनक्षते- हीगल्लवे मुंदॆ हेळल्पडुत्तदॆ. हीगॆ अयथावत्तागि तिळियुव राजसत्यागिय शब्दानिवारणार्थवागि निगमनवाक्यवन्नु दयपालिसुत्तारॆ. करानुष्ठान दिंद मनद नॆम्मदियु तॊलगि अवनाद उंटागुत्तदॆंब वादद असामंजस्य वन्नु बोधिसुत्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Later on (18.31), it will be seen '.......
+
+Arjuna ........ erroneous knowledge is Raajasika'.
 </details>
 </details>
 
@@ -206,6 +250,18 @@ Sloka
 र्जुन ।
 
 १८नॆय अध्यायवु हिंदिन उपदेशगळ अनुवादवादुदरिंद, ज्ञानयोग माडले करयोग माडले ऎंब प्रश्नॆगॆ करयोगवन्नु बिडलु साध्यविल्लव, ज्ञानयोगक्कू कूड अदु अण्ण वु ऎंदु हेळिद्दरु. (गी. ३.४) अदन्ने इल्लियू अनुवादवाडि करॆयोगव्र क्षेशकरवॆंदु बिडलु साध्यविल्ल वॆंदु हिंदिन श्लोकदल्लि हेळि, इल्लि हागॆ बिडुवदु राजसत्यागवॆंदु हॊस अभिप्रायवन्नु तिळिसिदरु. करयोगविल्लदॆ ज्ञानयोगवू लभिसुवदिल्लव भक्तियोगवू इल्लवु. इदॆल्ला हिंदॆये उपपादितवु ; इदर ज्ञानवॆल्ला इद्दरू, दुःख मत्तु देहायासवन्नुळ्ळदु. कर. ऎंबुदु राजसत्यागिय अभिप्रायवु. आदुदरिंदले ई यद्यपि परंपरया मोक्ष साधन भूतं कर” ऎंदु भाष्यवु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+853 T. C refers to the passage from Dramids quoted under 8 B (II 2 3) "The established law of the detras is that they (the people) desire to please the Self by means of works with the desire to be given the fruits thereof, and He, being pleased (with them), is (alone) capable of giving the fruits"  
+854 T C explains that the essential feature of sätteska tyage is the giving up of the sense of agenov Sri Sankara points out that here there is the giving up of the fruits of works, while the rajama and tamasa varieties of tyaga relate to the abandonment of works abandonment or renunciation is the common feature in all the three
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Purity of mind is not a direct result of actions but they lead to the grace of God' (8).
 </details>
 </details>
 </details>

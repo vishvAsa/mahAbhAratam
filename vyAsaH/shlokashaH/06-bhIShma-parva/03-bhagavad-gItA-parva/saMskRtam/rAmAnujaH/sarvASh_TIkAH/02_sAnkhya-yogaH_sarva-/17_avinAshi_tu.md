@@ -96,6 +96,20 @@ Know that aatma tattva, by which all of these are pervaded, as not to have any d
 भाष्यार्थवु :-तत् ऎंदरॆ आत्मतत्त्ववु, अविनाशीति विद्धि - नाशविल्लद्दॆंदु तिळि. येन आत्मतन - याव ई आत्मतत्त्ववाद, चेतनेन - चेतनदिंद, तम्म तिरिं - आ चेतन तत्वक्किंत बेरॆयाद, इदमचेतन तं सत्वं - ई अचेतनन तत्ववॆल्लवू, व्याप्तम् - व्यापिसल्पट्टिरुत्तदो, व्यापकत्वन - अचित्र न्नॆल्ला व्यापिसिरुवदरिंद, निरतिशय सूक्ष्मत्वात् - अणुवागि तुंबा सूक्ष्म भाववन्नु हॊंदिरुवदरिंद, विनाशानर स्य-विनाश हॊंदलु साध्यवल्लद, आत्मनः आत्मनिगॆ, तम्म तिरिक्त - अदक्किंत बेरॆयाद, कश्चित् - यावुदॊंदु पदार्थवू, विनाशं करुं नार्हति - नाशवन्नुंटुमाडलु योग्यवागलारदु, अदक्कॆ कारण वन्नु तिळिसुत्तारॆ. तद्वापतया - आ अति सूक्ष्मवागि अणुरूपवागिरुव आत्म निंद व्यापिसल्पट्टिरुवदरिंद, ई अचित्तॆल्ला, कस्मात् - आ अणुविगिंतलू, स्कूल त्वात् - स्कूलवागिरोणदरिंद, हागॆ आत्मवु अविनाशियागिरलु इदीग कारणवु ऎंब भाववु.
 </details>
 
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17 Know however that to be imperishable by which all this (material universe) is pervaded None can bring about the destruction of this, which 18 indestructible
+
+Know that the principle of the self-to be imperishable by which principle of the self which is sentient, the whole of this insentient principle (of matter) is pervaded, that 19, penetrated
+
+29.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Know that alone to be imperishable by which all this is pervaded. For no one has power to cause destruction of this immutable.
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > “अनेन जीवेनात्मना ऽनुप्रविश्य  
@@ -173,6 +187,16 @@ OR, the
 
 ई श्लोकदल्लि अनुमान प्रमाणद मूलक आत्मतत्त्ववु नाशरहितवागि नित्य वादुदॆंदु स्थापिसल्पडुत्तदॆ. जीवात्मरॆल्ला अणुरूपरु. हागॆ भाविसलु श्रुति प्रमाणगळुंटु. ई सूक्ष्मवाद जीवतत्त्ववु अचिव्वर्गवन्नॆल्ला व्यापिसुवद रिंदले अवु नामरूपवन्नु हॊंदलु योग्यवागि स्कूलवन्नु हॊंदुत्तवॆ. बहु सूक्ष्म वागि अणुरूपवागिरुवदु ऒंदु हेतुवु, ई परिदृश्यवाद कण्णिगॆ काणुवदन्नॆल्ला ई सूक्ष्मवाद आत्मतत्ववु अविनाशि ऎंदु साधिसल्पट्टिरुत्तदॆ. अनुमान प्रयोगगळु हेगॆ ऎंदरॆ, (२) आत्मनु शस्त्रादिगळिगॆ अधीनवाद विनाश वुळ्ळवनागुवदिल्लवु, एकॆंदरॆ अवुगळन्नु आत्मनु व्यापिसुवदरिंदलू, अवुगळिगिंत तुंबा सूक्ष्मवागिरुवदरिंदलू, आकाशद हागॆ, (२) यावुदु यावुदक्कॆ अधीनवाद विनाशवुळ्ळद्रू, अदु आ इन्नॊंदक्किंत सूक्ष्म वादुदल्लवु, हेगॆंदरॆ वायुविनिंद विनाश हॊंदुव दीपदहागॆ. इदु व्यतिरेक प्रयोगवु, मॊदल नॆय प्रयोगवु सूक्षार्धदिंदलू ऎरडनॆय प्रयोगवु उत्तरार्धदिंदलू व्यक्तवु. ई अभिप्रायगळन्ने श्री भाष्यकाररु “व्यापकत्वन निरतिशय सूक्ष तादात्मनु” ऎंबुदरिंद तिळिसुत्तारॆ. ई आत्मतत्ववु परिदृश्यवाद जगत्तन्नॆल्ला व्यापिसिरुत्तदॆ ऎंदु तिळिसुवदक्कागि “इदु सं” ऎंब प्रयोगवु कण्णिगॆ काणुवदॆल्ला अचिद्द व्यवे विना, आत्मतत्त्ववु कण्णिगॆ काणिसुवदिल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The self is surpassingly subtle on account of its pervasiveness, and 18 (hence) incapable of destruction Therefore, no substance other than itself can bring about destruction (to it), because such (other) substance is capable of being penetrated by it (the self) and hence is grosser than it For destroymg agents like weapons, water. air, fire etc penetrate the things to be destroyed (by them) and disin tegrate them Even hammers and similar instruments generate air currents by violent cont ict and through them cause destruction The principle of the self (which is impenetrable) is therefore indestructible
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Know the 'essential reality' of the self (chetana) is imperishable and that the achetana (insentient matter) is different and is pervaded by the self- the self is too subtle and pervasive, and hence cannot be destroyed.
+</details>
 </details>
 
 
@@ -189,6 +213,16 @@ Destructive agents like weapons, water, wind, fire etc., pervade the substances 
 <details><summary>वेङ्कटनाथः</summary>
 
 व्याप्ति-पूर्वं दृष्टान्तम् आह **नाशकम्** इति।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(Sri Krsna) now states that, on the other hand, destructibility is alone the characteristic of bodies
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Entities, other than self, being "grosser" can be destroyed and desintegrated by fire, wind, water, weapons etc - the self is of subtler (sookshma) nature and is Imperishable (17).
 </details>
 </details>
 
@@ -260,6 +294,13 @@ So, the essential nature of the self being subtler than anything else, It is imp
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अत - ई मेलॆ हेळिद ऎरडु कारणगळिंद शस्त्रादिगळिंद आत्माविगॆ नाशविल्लवु, ईश्वरनू ई जीवात्मरुगळिगॆ नाश उंटागलि ऎंदु ऎंदिगू संकल्पिसुवदिल्लवु, आदुदरिंद आत्मतत्त्ववु अविनाशि यु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+46 Cf Sri Sankara " Nothing, not even the Lord has the power to destrov the Self'  
+47 These bodies' refer to all bodies other than that of the speaker His body is divine and not subject to burma (TC)
 </details>
 </details>
 </details>

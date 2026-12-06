@@ -63,6 +63,18 @@ What is the nature of karma to be adopted by a person desiring to attain liberat
 
 भाष्यार्थवु :- मुमुक्षुणा - मोक्षार्थियिंद, अनुष्ठॆयं कर - अनुष्ठिसबेकाद कर्मयोगवु, किं रूपं - याव स्वरूपवन्नु वुळ्ळदु ? अक रच - अकर्मवु कूड याव स्वरूपवुळ्ळदु ? इल्लि आकति - अकर्मवॆंदु, कत्तु आत्मनः - कावाद जीवात्मन, याथात्मज्ञानं - यथार्थवाद ज्ञानवु उच्यते - हेळल्पडुत्तदॆ. अकर्मवॆंदरॆ, कतरत् - कर्मवल्लदुदु ज्ञानवॆंदु हिंदॆये हेळल्पट्टिरुत्तदॆ. अनुष्‌यं कर - अनुषिसबेकाद कर्मयोगरूपवादुदू, तदंतर्गतं - अदन्नु ऒळगॊंडिरुव, ज्ञानं च - ज्ञानवू सह, किं रूपं - ऎंताद्दु, इत्युभयत्र - ऎंब ऎरडु विषयदल्लू, कवयः ऎंदरॆ विद्वांसोपि - विद्वांसरू कूड, इल्लि कवय' ऎंब शब्दक्कॆ काव्यदर्शिगळु ऎंबर्थवल्लवु, मोहिताः ऎंदरॆ यथावन्न जानंति - यथाव ताद स्वरूपवन्नु तिळियलाररु ; ऎंदरॆ अज्ञान अयथा ज्ञानगळन्नु उळ्ळवरा गुत्तारॆंब भाववु. आदरॆ अकर शब्दक्कॆ अंतर्गत ज्ञानवॆंबर्थवन्नु हेळुव दक्कागि, कतरत् ज्ञानं ऎंब व्याख्यानवु साधुवे ? ऎंदरॆ श्रुतियल्ले अवि दयामृत्युं तीरा विद्यया मृतमश्नुते ऎंबल्लि विद्यॆ ऎंदरॆ ज्ञान, अदल्लदुदु अविद्या ऎंदरॆ कर्मवॆंदु अर्थ हेळबेकागिरुवाग, आकर - कर्मवल्ल दुदु ज्ञानवॆंदु एकॆ अर्थ हेळकूडदु? अदु समंजसवादरॆ इदू समंजसवे, इल्लि कर्मयोग प्रकरणदल्लि बेकाद ज्ञानवु यावुदॆंदरॆ आत्म यानात्म ज्ञानवॆंदु समंजसवागि व्याख्यानमाडिरुत्तारॆ. व्यासोक्तियॆल्ला तुंबागुह्य नादुदु; आदुदरिंद अकर्मवॆंब प्रयोगवु. हागॆये श्रेर्या स्वधर्मॊ निगुणः परदरानुष्टि तात् (गी, ३, ३५) ऎंबल्लि निगुण शब्दक्कू अर्थ हेळ बेकॆ॰दु हि॰दॆये सूचिसिरुवॆवु, इल्लि अकरवॆंबुदक्कॆ कर्माभाववन्नु हेळिदरॆ हेगॆ स्वारस्यभंगवो, हागॆये स्वधर्मवाद ऎंदरॆ सहजधरवाद कर योगवु निगुणः ऎंबल्लि गुणाभावार्थवन्नु हेळिदरॆ स्वारस्य भंगवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+16 Even the sages get bewildered in the matter of determining what action is and what non-action is I shall teach you that (kind of) action by knowing which you will be freed from evil
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** What is action ? and what is non-action? Even the intelligent are puzzled over this question. I shall expound to you that kind of action, knowing which you will be freed from evil.
+
+The Lord highlights 'the difficulty in undertaking' the type of Karma being taught now: Action which should be done by a 'mokshaarthee', aspirant seeking liberation- What is its form?
+</details>
 </details>
 
 अनुष्ठेयं कर्म तद्-अन्तर्गतं ज्ञानं च किं-स्वरूपम् इत्य् उभयत्र **कवयो** विद्वांसो **ऽपि मोहिता** यथार्थतया न जानन्ति।
@@ -86,6 +98,11 @@ The wise, even the learned scholars, are puzzled, i.e., do not truly know, both 
 अल्लिवरॆगॆ ज्ञानयोगक्किंत कर्मयोगवु सुमारु हत्तु हेतुगळि॰द विशेष गुण उळ्ळद्दु ऎंदु हेळिरुवदरिंदले पर धर्मवाद ज्ञानयोगक्किंत स्वधर्मवाद कर्म योगवे तुंबा हितवादुदागि श्रेष्ठवु, एतक्कॆ॰दरॆ मेलॆ उपपादिसिद रीतियल्लि विगुणः विशेष गुणवुळ्ळदु, आदुदरिंद, ऎंबर्थवे स्वारस्यवादुदु. इल्लि कॆलवरु अकर्मवॆंदरॆ कर्मद अभाववॆंदु अर्थमाडिरुत्तारॆ ; ई कर्माभावदल्लि पंडि तरू कूड तिळियलु असाध्यवाद विषयवेनिरुत्तदॆ? मुंदक्कॆ अंतह कर्मवन्नु प
 
 देशिसुवॆनु ऎंदु इष्टु मात्रवे हेळबहुदो ? अकर्मविषयवाद उपदेशवु बेडवो, आदुदरिंद अकर्मवू कर्मदल्लि अंतर्गवादुदरिंद अकर्मदिंद सेरिद कर्मस्वरूपवॆंदे अर्थ माडबेकागिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+What is the nature of the action which should be performed by the seeker after mokşa? And what is non-action (akarma)? Knowledge about the truth of the self of the agent of the action is spoken of as non-action The sages, that is, even the learned scholais, are bewilder- ed188 about, that is, do not truly know, both these-what is the nature of the work that is to be performed, and what is the nature of the knowledge in it Whatever action has in this manner knowledge included in it, I shall teach you that Knowing, that is, performing it,
 </details>
 </details>
 
@@ -123,6 +140,29 @@ and अकर्म is its attribute can be understood. So the meaning of तत
 इदन्ने मुंदॆ व्यक्तपडिसुत्तारॆ. एवं - ई प्रकारवागि, अंतर्गतं ज्ञानं ऒळगॊंडिरुव ज्ञानवुळ्ळदु, यत्कर्म- याव कर्मयोगवो, तत् , अ॰तह कर्मयोगवन्नॆ, प्रवक्षा मि- चन्नागि उपदेशिसुवॆनु; यत् - याव अंतह कर्मयोगवन्नु, ज्ञात्या - ऎंदरॆ अनुष्ठाय - अनुष्ठिसि, अशुभात् ऎंदरॆ संसारबंधदिंद मोक्षसे - बिड ल्पडुत्तीये, कत्रव्य करज्ञानं हि - अनुष्टिसबेकाद कर्मद ज्ञानवीग, अनु स्थानफलम् - अनुष्ठानवन्ने फलवागि उळ्ळदुदु. ई श्लोकदल्लि का कर्म गळॆरडर स्वरूपवन्नू तिळियदे कविगळू कूड मोहितरागिरुत्तारॆ ऎंबर्थवन्ने मुंदिनश्लोकदल्लू उपपादिसि, “गहनाकरगतिः” ऎंदु उपसंहार माडि हेळिरुवदरिंद, अकर्मवू कर्मदल्ले अडगिदुदॆंदू, कर्मवु विशेषण वॆंदू कर्मवु विशेष्यवॆंदू अर्थ माडुवदे समंजसवॆंदु तोरि, “अंत र्गतं ज्ञानम् यत्न र्म” ऎंब प्रयोगवु. इंतह अंतर्गत ज्ञानदिंद युक्तवाद कर्मयोग स्वरूपवन्नु निनगॆ उपदेशिसुवदरिंद निनगागुव प्रयोजनवेनु ऎंदु केळुत्तीयो, ज्ञात्वा मोक्ष सेलशुभात् - ई उप देशवु निनगॆ संसार बंधदिंद बिडल्पडलु कारणवागुत्तदॆ. तिळियोण मात्रदिंदले साक्षात्तागि ई प्रकृतिबंधवु बिट्टु होगुवदिल्लवु. तिळियोणद रिंद करानुष्ठान उंटागि, भक्ति योगदल्लिळिदु, उपासन निष्पत्तियॊंदिगॆ मोक्ष उंटागुत्तदॆंब तात्पर्यवु, आ कारणदिंदले ज्ञात्वा ऎंदरॆ अनुष्ठाय ऎंदु व्याख्यानमाडि आ अभिप्रायवन्ने मुंदिनवाक्यवाद “ कत्रव्य करज्ञा नं हि” ऎंबुदरिंद, व्यक्तपडिसिरुत्तारॆ. कर्म स्वरूपद ज्ञानवुंटागुवदर फलवेनु ऎंदरॆ आ कर्मवु याव फलवन्नुंटुमाडबेको हागॆ शास्पोदित रीत्या भगवणन उंटागुवहागॆ माडोणवे, ज्ञाता ऎंदु कर्मज्ञानवु यावाग हेळल्पट्टि तो आग अजहल्लक्षणॆय मूलक अदरनुष्ठानवू हेळल्पट्टि तॆंदु भाविसतक्कद्दु. ब्राह्मणर आराधनॆगागि विशेष अडिगॆ नडॆयितु ऎंदरॆ भोजनवू नडॆयितु ऎंबर्थवु हेगॆ उंटागुत्तदो हागॆ ऎंब भाववु. ज्ञान मात्रवे साकु ऎंदरॆ हिंदिन श्लोकदल्लि “ कुरुकव तस्मात्र” ऎंदु हिंदॆ हेळिद श्लोकक्कॆ विरुद्धवागुत्तदॆ. आदुदरिंद कर्मज्ञानवु कर्मानुष्ठानक्कॆ साधनवॆंदे अर्थमाडुवदु युक्तवु. कर्मानुषान विधिगॆ निष्ठ योजनव न्नुंटुमाडबहुदो ? ज्ञानक्कॆ पठ्यवसानवॆल्लि ? ऎंदरॆ, आ ज्ञानवु अनुष्ठानक्कॆ ? आ उपयुक्तवादरेनॆ आ ज्ञानक्कॆ सार्थक्यवु ; ज्ञानसंपादनॆये कष्टवादरॆ, इन्नु
 
 अनुष्ठानवु दुस्तरवॆंदु हेळतक्कद्देनिरुत्तदॆ. आदुदरिंदले मुंदिन श्लोकदल्लि गहना करणगति ऎंदु हेळुत्तारॆ. इदन्ननुसरिसिये कर्मद दुर्ज्ञान तॆयु मुंदॆ हेळुत्तदॆंब अवतारिकॆयू सह. ॥१६।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+you will be freed from evil, that is, from the bonds of samsara Know- ledge about the work to be done results in its performance
+
+He (Sri Krsna) here teaches whence the difficulty (arises) of understanding this (karma or action)
+
+**Notes:**  
+189 Sri Sankara and Sri Madhva interpret vikarma' as forbidden action andakarma' as inaction This interpretation is criticised by TC as being in conflict with the concluding statement in the verse that the way of karma is mysterious
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+What is the form of non-action?
+
+Non- action first - the knowledge about the true nature of self is termed non-action.
+
+Even the learned scholars, 'kavayaha', do not know both these-'I shall teach you that action which includes the knowledge within itself.
+
+Following that action you will be released from the bondage of samsaara.
+
+Getting to know about the work to be done itself results in its performance (16).
 </details>
 </details>
 

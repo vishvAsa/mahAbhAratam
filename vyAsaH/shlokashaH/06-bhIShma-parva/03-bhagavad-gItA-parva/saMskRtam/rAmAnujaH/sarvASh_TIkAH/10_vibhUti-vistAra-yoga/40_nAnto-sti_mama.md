@@ -38,6 +38,18 @@ My Divine – meaning auspicious manifestations, there is no end to them. The te
 
 भाष्यार्थवु:- मम-नन्न, दिव्यानां ऎंदरॆ कल्याणीनां-मक्कळ करगळाद, हिंदॆ शुभगळु ऎंदु हेळिदुदन्ननुसरिसि इल्लि दिव्यानां ऎंदु प्रयोगविरुवदरिंद कल्याणीनां ऎंब भाष्यवु; विभूतीनां-नियाम्य वर्ग गळिगॆ, अंतवु, नास्ति इल्लवु. हीगॆ अंतविल्लदुदन्नु विस्तरिसिहेळुवदु असाध्य नागिरुवाग ईग उपदेशिसिदुदु याव प्रयोजनक्कागि ऎंब शब्दावु दास क्कागि हेळुव उत्तरवादुदरिंद तु शब्दवु, मया नन्निंद एषः ईग उपदे शिसिद विभूते र्विस्तरन्नु विभूतिगळ विस्तरवादरो, कैदुपादिभिः संक्षे पतः - इदु उद्देशतः ऎंबुदर व्याख्यानवु, कॆलवु व्याजगळिंद संपूक्ष्मवागि हेळुवदु साध्यवल्लदुदरिंद संक्षेपवागियू मत्तु विभूति मत्तागिरुववने धैयवस्तुवागि आतनल्लि भक्ति नॆलगॊळ्ळुवुदक्कॆ अदर माहात्मिय प्रदर्शनक्का गियू संक्षेपवागि, प्रोक्तः - हेळल्पट्टितु दिव्यगळादवन्नु तिळिसिदरॆ माहा यु तोरिबरुत्तदॆंब उद्देशदिंद हागॆ उपदेशिसल्पट्टितॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+40 There is no end, 0 Arjuna (Parantapa), to the wonderful objects of My will to rule Here the extent of the manifestation of the will (of Myself) to rule has been declared only in part by Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, there is no limit to My divine manifestation; what I have spoken to you is a mere indication of My infinite manifestatious
+
+My (divyaanaam) auspicious manifestations of 'My will to rule' have no end.
+</details>
 </details>
 
 
@@ -59,6 +71,16 @@ But it has been described to some extent by Me in brief by means of a few illust
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 संक्षेपतः - ऎंदु व्याख्यान माडिरुवदु, उद्देशतः ऎंबुदरिंद हेळल्पट्टि रुवदु, ऎल्लो एकदेशवॆंब भाववन्नु सूचिसुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+There is no end to the wonderful, that is, auspicious objects of My will to rule But this extent of the manifestation of the will (of Myself) to rule has been stated by Me in brief by means of a few characteristic instances
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+By means of a few examples I have illustrated the same to some extent (40).
 </details>
 </details>
 </details>

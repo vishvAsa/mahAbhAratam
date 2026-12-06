@@ -34,3 +34,15 @@ VikarNa (DhuryoDhana’s brother) and Saumadhaththi (also called BhuuriSrava, so
 
 [[७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Yourself, Bhishma and Karṇa the victorious Kripa, Ashvatthaama, Vikarna and Jayadhratha, the son Somadatta ; of
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>

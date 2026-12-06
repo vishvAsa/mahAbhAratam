@@ -55,6 +55,22 @@ In the previous chapter, the nature of the Prakruti was examined. With that स�
 
 भाष्यावतारिकॆय अर्थवु – हिंदॆ १३नॆय अध्यायदल्लि हेळल्पट्टिदुदन्नु संग्रहवागि तिळिसि अदक्कू ई १४नॆय अध्यायदल्लिन उपदेशक्कू इरुव संगति यन्नु तिळिसुवदक्कागि मॊदलु अवतारिकॆयन्नु दयपालिसुत्तारॆ. हागॆ अवता रिकॆयन्नु दयपालिसुव संदर्भदल्लि श्री यामुन मुनिगळ १४नॆय अध्यायद सङ्गह श्लोकवन्नु मनस्सिनल्लिये हेळिरुत्तारॆ. त्रयोदशे - हदिमूरनॆय अध्यायदल्लि, आ न्यून्य संस्कृष्टयोः- सृष्टि मॊदलुगॊंडु इदुवरॆगू अनु सरिसिकॊंडु ऒट्टिगॆ सेरिरुव, हेगॆ सेरिरुवदु ? ऎंदरॆ तनगॆ अपृथक्सिद्ध विशेषण वागि, अधेयवागि, नियाम्यवागि, शेषभूतवागि, इल्लि अनुभवु अनंतर मुक्तिगू हेतुवागिरुव धर क्षेत्रवॆंदू, अनुभवक्कॆ उचितवाद भोगक्षेत्र वॆंदू, परमात्मनॊंदिगॆ हृदय गुहॆयल्लिद्दु निरतिशय पुरुषार्थ साधनॆगॆ सहेतुवागिरुव कुरुक्षेत्रवॆंदरॆ पवित्र क्षेत्रवॆंदू हेळिसिकॊळ्ळुव देहवू तानू अन्नोन्यवागि सेरिकॊंडिरुव, इंतह प्रकृति पुरुषर स्वरूप याथात्मवन्नु, विज्ञाय - तिळिदु, भगवदनुगृहितै - भगवंत नल्लि भक्तियोग माडुवदरिंद अनुग्रहिसल्पट्ट, अमानिादि गुणगळिंद, बंधानुच्यते संसारबंधदिंद बिडल्पड वनु, इत्युक्त ऎंदु हेळल्पट्टितु; तत्र - आ संदर्भदल्लि बंधहेतुः - बहु कालदिंद हीगॆ अनुसरिसिकॊंडुबंदि रुव बंधक्कॆ कारणवु. पूर पूर सत्यादि गुणमय सुखादि सण्ण इति च हिंदॆ पूरै पूरै जन्मगळल्लि उंटाद सत्वरजस्तमोगुणमयगळाद सुखदुःखादि गळ संबंधवु ऎंबदागियू कूड, अभिहितं हेळल्पट्टितु. ऎल्लि? ऎंदरॆ “कारणं गुणसजस्य” ऎंब १३नॆय आध्यायद २१नॆय श्लोकदल्लि हेळिरुत्तदॆ. ईग १४नॆय अध्यायदल्लि उपदेशिसल्पडुवदेनॆंबुदन्नु मुंदिनवाक्यदिंद तिळिसुत्तारॆ. अथेदानीं - अनंतर ई हदिनाल्कनॆय आध्यायदल्लि, गुणानां - ई सत्वरज समोगुणगळ, बंधहेळुता प्रकारः - पुनः पुनः जन्मवन्नु आटुमाडुव
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the thirteenth (chapter) it has been stated that one is released from bondage with the help of freedom from arrogance and other qualities helped by devotion to the Lord, after learning the truth about the nature of the prakṛts and the self which are associated with each other.
+
+There in the passage, "The cause of its birth in good and evil bodies is its attachment to the gunas" (XIII 21) it has been stated that the cause of bondage is attachment to happiness and such other things which are modifications (se results) of the sattva and other gunas (of the prakrts) continuing in succession from the past Now in this chapter is described the manner in which the gunas form the cause of bondage and the manner in which the gunas can be stopped (from influencing the self)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The true nature of Prakriti and self in combination was explained in Chapter 13 and it was also taught that with modesty resulting from doing bhakti to the Lord one can get over the bondage of samsaara.
+
+It was also explained that bondage itself is caused by attachment to pleasure, pain etc which result from prior 'linkage with Gunas' such as Sattva etc. on the authority of texts like 13.21: "It's the contact with these Gunas that is responsible for the birth of this soul in good and evil wombs.
+
+"The present chapter will examine as to how the Gunas become the cause of bondage and how 'their hold' can be eliminated.
+</details>
 </details>
 </details>
 

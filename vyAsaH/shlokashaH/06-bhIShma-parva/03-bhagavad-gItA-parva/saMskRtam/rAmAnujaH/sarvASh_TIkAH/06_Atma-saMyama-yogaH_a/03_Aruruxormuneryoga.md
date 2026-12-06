@@ -62,6 +62,20 @@ What is found in mula sloka as कर्म कारणमुच्यते or
 
 परमः क्रियाभ” ऎंब व्यासोक्तियिंद ग्रहिसबहुदु. “करण शब्दक्कॆ प्रतिद्वंद्वियागि “शनवन्नु प्रयोगिसिदरॆ कामसल्प प्रवृत्तिय उपरम वॆंदे अर्थमाडुवदु युक्तवल्लवे ? यावद कावलोकन मोक्षावाप्ति- ऎल्लिवरॆगॆ ई कर्मयोगिगॆ आत्मावलोकनरूपवाद आत्मानुभवानंदवु उ॰टा गुत्तदो, मत्तु समस्त काम सल्प प्रवृत्तिगळिंद बिडुगडॆयु उंटागुत्तदो, अल्लिवरॆगू, कर कार मित्यर8 कर्मयोगवन्ने अनुष्ठिसतक्कद्दॆंब तात्पर्यवु. इल्लि मुनि ऎंबुदरिंद परिव्राजकनु, संन्यासियु हेळल्पट्ट नॆंदु अर्थमाडु वदक्कॆ कारणवे इल्लवु. पूर्वापर सतियू इल्लवु. प्रकरणवू इल्लवु. इल्लि मोक्ष शब्दवु, औपचारिकवागि आत्मावलोकन सुखवु मोक्ष तुल्यवे ऎंदु अतिशयवन्नु सूचिसुवदक्कागि प्रयोगिसल्पट्टिरुत्तदॆ. निषिद्ध, विहित, अनु भयवॆंदु कर्मगळु मूरु विधवु ; श्रुतियल्लि धर्मशास्त्रगळल्लि विधिसिरुव कर्मगळु विहितगळु ; कूडदॆंदु निषेधिसिरुवुवु निषिद्ध कर्मगळु विहितगळन्नु सत्योध्यायवु
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+3. In the case of the sage who desires to ascend to yoga, work is said to be the means. In the case of the same person, tranquillity is said to be the means after he has ascended to yoga
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** To the one who desires to climb to the of Karma Yoga, action is said to be the means and to him who has climbed thus, absence of worldly thoughts forms the means.
+
+The Lord now talks about Karma Yoga succeeding without the risk of fall'.
+
+An aspirant, for whom Karma Yoga forms the means of liberation, seeks the vision of self- the heights of Yoga.
+</details>
 </details>
 
 **तस्य एव योगारूढस्य** प्रतिष्ठित-योगस्यैव **शमः** कर्म-निवृत्तिः **कारणम् उच्यते।**
@@ -83,6 +97,11 @@ For the same person, when he has climbed the 'heights of Yoga,' i.e., when he is
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 माडलेबेकु, निषिद्दगळन्नू माडले कूडदु ; अनुभयगळु यावुवु ऎंदरॆ विषयोप भोगक्कागि प्रवृत्तिय, परोपकार मॊदलादवुगळू ; परोपकार रूपवादुवन्नु कॆलवरु विहितवॆंदे हेळुवरु कर्मयोगवन्नवलंबिसबेकॆंब अपेक्षॆयुळ्ळवनु निषिद्ध कर्मगळन्नु परित्यागमाडुवनु. कर्मयोगद महिमॆ यिंद निषिद्ध कर्मगळू विषयोप भोगरूप कर्मगळू इवॆल्ला नाशवागि, आत्मानुसंधानदल्लि अभिरुचियुंटागुत्तदॆ. इंतह संस्कारदिंद मनोनिग्रह उंटागि बाह्य स्पर्शगळल्लि प्रवर्तिसदे यावाग इरुत्तानो, आग शमः उंटा यितॆंदरि यबेकु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+For one who has attained such heights of Yoga (tranquility), freedom from action form the means.
 </details>
 </details>
 
@@ -116,6 +135,16 @@ Yoga, there is no need for any cause and he is not expected to do anything else�
 
 आपासनॆयल्लि हीगॆ प्रवर्तिसुत्ता बंदवनिगॆ शमवु यावाग प्राप्तवायितो, आग योगारूढवॆनिसुवनु ऎंबुदु तात्पर्यवु इल्लि कर्मशब्दक्कॆ कर्मयोगवॆंदु अर्थवादनंतर, अदर प्रतिद्वंद्वियागि उप योगिसिद शम शब्दक्कॆ करयोगद उपरमवॆंदु अर्थमाडबेकल्लवे ? ऎंदरॆ, हागॆयू अर्थमाडबहुदु. कर्मयोगवु यज्ञदान तपस्सुगळल्लि ऒंदन्नु नित्य नैमित्तिकगळॊंदिगॆ अनुष्ठिसोणवे ऎंदु श्री निगमान्य देशिकरु उपदेशिसिरु त्तारॆ. आत्मावलोकन उंटादनंतर कर्मयोगद ऐच्छिकांशवु बेकागिल्लवु. इदर तात्परवेनॆंदरॆ,यज्ञदान तपस्सुगळल्लि ऐच्छिकवागि अनुष्ठिसल्पट्ट ऒंदन्नु मात्र त्यागमाडबहुदॆंब भाववु ; नित्य नैमित्तिकगळु भक्तियोगक्कू अण्णगळादुद रिंदलू विहितकर्मगळादुदरिंदलू बिडतक्कवुगळल्लवु. आदरॆ मुंदिन श्लोका र्थवन्नु मनस्सिनल्लिट्टरॆ ई शम शब्दक्कॆ ईग नावु उपपादिसिद अभिप्रायवु सरि यल्लवॆंदु तोरुत्तदॆ. एकॆंदरॆ, योगारूढनु सत्व सल्प सन्यासि ऎंदु हेळि, आतनु हेगॆ सर्वसल्प सन्यासि ऎंबुदन्नु पूर्वार्धदिंद इंद्रियार्थ गळल्लि तत्संबंध कर्मगळल्लि अन्वयविल्लदिरुवनॆंदु हेळिरुवदरिंद शम शब्दक्कॆ मॊदलिन अर्थवाद कामसल्प प्रवृत्तिय उपरमवॆंबुदे सरियाद अर्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the case of an aspirant after mokra who desires to attain yoga, that is, the vision of the self, only karma-yoga is declared to be the means. In the case of the same person when he has ascended to yoga, that is, when he is settled in yoga, tranquillity, that is, cessation from works, is said to be the means. The meaning is that works ought to be performed till the attainment of moksa71 in the form of the vision of the self.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+However a man should continue to perform his duties (actions) until he attains 'Moksha' which is also termed 'vision of self' here (3).
+</details>
 </details>
 
 कदा प्रतिष्ठित-योगो भवतीत्य् अत्राह --
@@ -134,6 +163,11 @@ When does not become established in Yoga; Sri Krsna replies:
 भाषावतारिकॆय अर्थवु :- हिंदिन श्लोकदल्लि योगारूढनागलु शमवु कारणवॆंदु हेळल्पट्टितु. अदन्ने उपपादिसुवरागि कर्मयोगियु यावाग योगारूढनादनु ऎंबुदन्नु तिळिसुत्तारॆंब अवतारिकॆयन्नु दयपालि सिरुत्तारॆ. आरुरुक्षुवाद ई कर्मयोगिय, कदा - यावाग, प्रतिष्ठित योगः - आत्मचिननदिंद कर्मयोगद परिपक्व दॆशॆयन्नु हॊंदिदवनु,
 
 भवति - आगुवनु, इत्य ताह - ऎंब संदर्भदल्लि हेळुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krona) now proceeds to say when he (te, such a sage) becomes settled in yoga
 </details>
 </details>
 </details>

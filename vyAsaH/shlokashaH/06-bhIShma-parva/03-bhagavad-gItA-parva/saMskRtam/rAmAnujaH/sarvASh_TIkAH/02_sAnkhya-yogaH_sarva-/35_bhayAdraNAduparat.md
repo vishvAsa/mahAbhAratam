@@ -91,6 +91,22 @@ You are a brave person – शूर and also had वैर towards them – enm
 
 भाष्यार्थवु:-येषां कर्ण दुर्योधनादीनां महारथानां येषां- ऎंदरॆ याव कर्ण दुर्योधनरे मॊदलाद महारथरुगळिगॆ, इतःपूरं - ई युद्धारंभक्कॆ मॊदलॆल्ला, त्वं शूरो वैरीति बहुमतोभूत्वा - नीनु शूरना गियू वैरियागियू इद्दुदरिंद बहुमतियन्नु हॊंदिदवनागि, इदरिंद क्षत्रिय श्रेष्ठनागिरुववनल्लि याव गुणगळिरबेको, अवॆल्लवू निन्नल्लिरुवदरिंद नीनु हॆच्चागि सन्मानिसल्पट्टु ऎंब भाववु, आदुदरिंदले “बहुमतोभूत्वा” ऎंब प्रयोगवु; निन्नल्लि बरी शूरत्वविद्दु नीनु वैरियागिल्लदिद्दरू खातियिल्लवु, बरी वैरियागिद्दु शौर्यविल्लदिद्दरू ख्यातियिल्लवु, शत्रु पक्षदवरु बहुमानिस बेकादरॆ नीनु शूरनागियू वैरियागियू इद्दुदरिंद “बहुमतोभूत्वा” बहुश्लाघिसल्पट्टु ऎंबर्थवु, इदानीं - ईगलादरो, युद्ध समुपस्थि युद्धवु प्राप्तवागिरलागि, निवृत्त व्यापारतया - हिंतिरिगिद व्यापारदिंद, लाघवं ऎंदरॆ सुग्रहतां - सुलभवागि अवरु निन्नन्नु हिडियोणरूप वाद अवस्थॆयन्नु, यास्यसि - हॊंदुवियो, ते महारथाः - आ महा रथरु, त्वां - निन्नन्नु, भयात् - भयदिंद, युद्धादुपरतं, युद्धदिंद निवृत्तनन्नागि, मंड्य - तिळियुवरु. नीनेनो बंधु स्नेहदिंदले युद्ध दिंद निवृत्तनागबहुदु. नीनु बहु शूरनाद वैरियु ऎंदु निन्नल्लि गौरव वन्नु इट्टिरुवरु; अंतवर ऎदुरिगॆ नीनु युद्धवन्नु प्रारंभिसि युद्धदिंद निवृत्तनादरॆ, नीनु भयदिंद विरामवन्नु हॊंदिदॆ ऎंदु भाविसुवरे विना
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+35 The warriors of the great chariot will think of you as having withdrawn through fear from the battle to whom you will (hereafter) appear unworthy, having been (hitherto) highly thought of
+
+To whom, that 18, to Karna, Duryodhana and such other (well known) warriors of the great chariot, having been hitherto highly thought of, to the effect that you were a heroic enemy-(to them) now, when the battle has actually begun, by refraining from engaging (in it), you will become contemptible and (in their opinion) easily capturable These warriors of the great chariot will think of you as baving kept back from the battle through fear For keeping back from battle does not happen in the case of brave enemies through affection and such other feelings towards kins-men, but only through fear of foes
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Should it be queried as to why dishonour would result to me when, I, a hero has withdrawn from war out of consideration of love for my relatives?
+
+The reply would be:
+
+To 'Mahaarathis' like Karna, Duryodhana, you, who were esteemed as a heroic enemy, will appear to reach a situation of easy defeat, that is despicable.
+</details>
 </details>
 
 ते **महारथास् त्वां भयाद्** युद्धाद् **उपरतं मंस्यन्ते।**
@@ -134,6 +150,11 @@ Further,
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 बंधु स्नेहदिंद युद्ध बिट्टनॆंदागलारदो ? ऎंदरॆ हागॆ ऎंदिगू प्रतीति उंटागलारदॆंदु हेळुत्तारॆ:-शूराणांहि वैरिणां - शूरराद वैरि गळिगादरो, शत्रुभयादृते - शत्रुविन भयविल्लदॆ, बंधुस्नेहादिना - बंधु स्नेह मॊदलादवुगळिंद युद्धादुपरति: - युद्ददिंद निवृत्तियु, नोप पद्यते - ऎंदिगू उंटागलारदु. शूरनाद शत्रुवु युद्धक्कागि बंदु निंतु अनंतर निवृत्तनादरॆ भयदिंद निंतु होदनॆंदु हेळुवरे विना, बंधु स्नेह दिंद निंतुहोदनॆंदु शत्रु पक्षदवरु ऎंदिगू हेळलाररॆंब भाववु, भीष्म द्रोणादि महनीयरादरू सरियागि तिळियुव ज्ञानिगळादुदरिंद बंधु स्नेह दिंद निवृत्तनादनॆंदु ऒप्पिदरू, निनगॆ अहितवन्ने माडबेकॆंदु कंकण बद्ध राद कर्ण दुर्योधनादिगळु ऎंदिगू हागॆ भाविसरु. आदुदरिंदले भाष्यदल्लि भीष्म द्रोणर हॆसरुगळन्नु बिट्टु, कर्ण दुर्योधनरु हेळल्पट्टरु. ॥ ३६ ॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Brave enemies do not withdraw from battle 'through affection for relatives' but due to fear only (35).
 </details>
 </details>
 

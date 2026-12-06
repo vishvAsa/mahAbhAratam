@@ -64,6 +64,20 @@ The answer to the doubt that why should परमात्मानुचिन�
 
 भावार्थवु :- जीवात्मयोग करणदल्लि “मुच्चित्तोमत्सरः” ऎंबदागि परमात्म चिंतनन एकॆ हेळल्पट्टितॆंदरॆ हेळुत्तारॆ. एवं ऎंबुदु हिंदॆ हेळिदुदर आवा न ) आ अनुवादवु हेगॆंदरॆ तिळिसुत्तारॆ, मयि परर्स्प ब्रह्मणि पुर षोनो मनसु भाश्रये परब्रह्मनागियू, शरीरहॊंदिद आत्मरुगळल्लॆल्ला विलक्षणनागि सर्वोत्कृष्टनागिरुव आकारणदिंदले मनस्सिगॆ शुभा श्रयरूप आलंब रवागिरुव नन्नल्लि शुभाश्रय शब्दार्थक्कॆ हिंदॆ ११-१२नॆय श्लोकगळ भाष्यवन्नु नोडि, पुरुषोत्तमनु श्री कृष्णनु हेगॆ ऎंबुदु मुंदॆ १५, १७, १८ नॆय श्लोकगळल्लि उपपादितवु, सदा यावागलू ऎंदरॆ प्रतिदिनवू पूर्वाह्नदल्लि माडुवयोगारंभक्कॆ मॊदलु, आत्मानं - मनस्सन, युंर्ज
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15 The yogun, by thus constantly applying his mind (to meditation on Me), with his mind well controlled, attains to the peace, which is the supreme height of bliss and is enduringly established in Me
+
+He (the yogin), by thus constantly applying his atman, that is, mind, on Me who am the Supreme Brahman, the Supreme Person (Purusottama) and the holy and auspicious object of meditation for
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Thus constantly applying his mind thus, the Yogin of the disciplined mind, attains the peace which is the acme of eternal bliss and which abides in Me.
+
+Ever ‘aathmaanam' meaning applying always his mind on Me,
+</details>
 </details>
 
 **नियत-मानसः** निश्चल-मानसः, मत्-स्पर्श-पवित्रीकृत-मानसतया निश्चल-मानसः,
@@ -79,6 +93,11 @@ The answer to the doubt that why should परमात्मानुचिन�
 
 **युञ्जन्** इत्य् अस्य प्रयोजनं **नियत-मानसत्वं**, तच् च **निश्चल-मानसत्वम्**।  
 तद्-उत्पत्तौ हेतोर् अवान्तर-व्यापारोऽयम् इत्य् अभिप्रायेणाह -- **मत्-स्पर्शे**ति।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+the mund,220 with his mind well controlled, that is, with his mind steady on account of his becoming purified in mind through contact with Me, attains to the peace which is enduringly established in Me and which 18 the supreme height of bliss That is, he attains to the peace which 18 the lughest limit of bliss 201 and which is mat-samsthu, 1 established enduringly in Me
 </details>
 </details>
 
@@ -130,6 +149,20 @@ For the person who commences Yoga of the self, Sri Krsna, after thus teaching ho
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अनंतर तन्मूलकनागि मॊकोपाय पूर्तियिंद ऊर्मिइट्टिगळिल्लद पराकाष्ठादॆरॆयू उंटागुत्तदॆंदु हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Si Kisna), after thus having taught that the mind should stay in the Lord, who is the holy and auspicious object of meditation, so as to bring about purification of the mind, proceeds to speak of other requisites of yoga for the person who undertakes the yoga of the solf,
+
+**Notes:**  
+200 Soo Note 86  
+291 Sri Sankara takes nirvana-parama as a bakurrihs compound meaning 'whose culmination is molaa', while Sri Madhva glosses it as belonging to a time posterior to death'
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+the Parabrahman, Purushotthaman (parasmin brahmani, the cause of everything and the soul of all souls), the auspicious object of meditation; niyathamaanasah - purified in mind owing to contact with Me; such an one will attain 'mathsamsthaam' - eternal peace of the form of bliss (beatitude) (15).
 </details>
 </details>
 </details>

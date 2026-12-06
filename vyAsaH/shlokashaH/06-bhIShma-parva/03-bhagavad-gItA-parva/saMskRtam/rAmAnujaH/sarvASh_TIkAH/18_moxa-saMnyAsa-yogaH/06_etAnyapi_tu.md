@@ -104,6 +104,25 @@ Sloka
 
 11ell
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+6 It 18 My decided and excellent opinion that even these works must be done, 0 Arjuna (Partha), giving up selfish attachment and the frustr thereof
+
+N48 The attitude of the aspirant for salvation should be that the Lord impels him to perform works as the means to please Him and for His sake only (T()
+
+Because sacrifices, giving of gifts, austerities and the like are the means for purification to the wise, therefore it is My decided and excellent opinion that even these works of sacrifice, giving of gifts, austerities and the like, which are of the form of My worship, should be carried out, like worship, day by day till one's death, giving up selfish attachment, that is, the sense of possession in the works, and the fruits thereof, for the purpose of consummating the worship by one who aspires after salvation
+
+**Notes:**  
+850. Sri Sankara explains that this verwe applies only to those aspirants for mok a who have not vet risen to wisdom
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** It is My considered and supreme verdict that even these as well as acts must be performed , Arjuna without attachment and hope of reward
+
+Since the acts referred above are meant to purify the wise, My decided view is that they should be performed as a part of My worship till one's death, without attachment or possessiveness towards them or their fruits (6).
+</details>
 </details>
 </details>
 

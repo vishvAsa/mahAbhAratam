@@ -33,6 +33,13 @@ the way you ruler over everything – please instruct me in detail again.
 
 भाष्यार्थवु:-ई श्लोकदल्लि भूयः कथय विस्तरण ऎंब प्रार्थनॆ इरुवदरिंद हिंदॆ उपदेशिसिदुदु सङ्गहवॆंबुदन्नु प्रदर्शिसुवदक्कागि हिंदॆ तिळिसिदुदन्नु ज्ञापिसुवदक्कागि “ अहं सस्य ” ऎंब श्लोकवन्नु उदाहरिसु त्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 Tell me again in detail, O Krona (Janardana), about Your association (with auspicious qualities) and sovereign power For there 18 no satiety for me, listening to this nectar
+
+Tell (me) again in detail about Your association with such auspicious qualities like being the creator, etc, and (Your) vibhuti, the will to rule, which have been briefly stated in "I am the source of everything everything proceeds from Me" (X 8) For there 18 no satiety to me, listening to the nectar of Your glory The purport
+</details>
 </details>
 
 
@@ -56,6 +63,13 @@ Speak to me again in full, your association with the alities of being the creato
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हिंदॆ “ अहं सस्य ” ऎंब श्लोकमूलकवागि नानु सत्वसृष्टिगू कार णनु, नन्निंदले ऎल्लक्कू प्रवृत्तियुंटागुत्तदॆ. इति-ऎंदु, संक्षेपेणोक्तं संक्षेपवागि हेळल्पट्ट, इदु मूलदल्लि इल्लवल्ला ऎंदरॆ, विस्तरवागि ईग हेळु ऎंदरॆ अर्थवागि हिंदॆ हेळिदुदु संक्षेपवॆंबुदु व्यक्तवादुदरिंद हागॆ व्याख्यानवु, हे जनार्दन - ओ जनार्दनने, तव-निन्न. इदु आत्मनः ऎंब शब्दद अर्थवु, सृष्णादि योगं ऎंदरॆ अवुगळॊंदिगॆ सेरिरोणवन्नू, विभूतिं ऎंदरॆ नियमनं- आ सर्व चिदचित्तुगळ नियमनवन्नू सह भूयः पुनः, विस्तरवागि कथय - हेळु; त्वया - भक्त पराधीननागि अवर प्रार्थनॆ यन्नु सल्लिसबेकॆंब व्रतवन्नु धरिसिरुव निन्निंद, उच्यमानं - मुंदॆ उपदेशिसल्पडुव, तन्महिमामृतं - निन्न महिमॆ ऎंब अमृतवन्नु, मधुरा नाथनिंद उपदेशिसल्पडुवदु ऎल्ला मधुरवादवुगळिगिंतलू मधुरवागि निरति शय भोग्य भूतवादुदॆंब अभिप्रायदल्लि इल्लि अमृत शब्दवु प्रयोगिसल्पट्टि रुत्तदॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** -like words
+
+You have briefly spoken: 'I am the origin of the entire Universe, everything issues out from Me 'conveying your Overlordship, Your
 </details>
 </details>
 
@@ -103,6 +117,20 @@ Listening to the nectar of your greatness which is being told by you, is it not 
 उंटॆंबुदु, तव सत्वज्ञनाद निन्निंदले ऎंदरॆ निनगेने,विदिता तिळियुवदु इत्यभिप्रायः-ऎंबुदुअभिप्रायवु; इदु हिशब्ददिंद तोरुव अर्थवु. इल्लि योग विभूतिगळ माहात्मिय श्रवणवु अमृतवॆंदु हेळिरुवदु, अदरिंद उपायानुष्ठानक्कू, शाश्वतवाद, जरामरण गंधविल्लद, मोक्षप्राप्तिगू हेतुवागुवदरिंद अमृतवॆंदु हेळल्पट्टितु. साक्षान्मन्मथ मन्मथन मुखदिंद बरुवाग अति मधुरवागि अधरामृत संबंध उंटागुवदरिंदागलि अमृतवॆंब प्रयोगवु. इल्लि जनार्दन ऎंब संबोधनॆयु साभिप्रायवुळ्ळदुदागिदॆ. हिंदॆ समुद्र मथनकालदल्लि प्रतिकूलराद राक्षसरन्नु निग्रहिसि, अनुकूलराद देवतॆगळिगॆ अनुग्रहमाडि अमृत पानवन्नु माडिसिदवने ऎंबर्थवु स्वारस्य वागि व्युत्पत्ति मूलक तोरिबरुत्तदॆ. अथवा विष्णु सहस्रनामदल्लिरुव मधु शब्दवन्नु ई अमृतशब्दवु स्मरिसुवहागॆ माडुत्तदॆ. ई योग विभूतिगळ विस्तर ज्ञानवु ब्रह्मविद्यानिष्ठनागलु हेतुवागि अंतवरिगॆ स्वामियु मधुवागि अमृतप्रायनॆंब भाववन्नू सूचिसुत्तदॆ
 
 श्री भगर्वा उवाच-लक्ष्मियुक्तनाद भगवंतनु हेळुत्तानॆ. भक्तानु ग्रहवे मुख्यवागि भाविसिरुव श्री कृष्णनु आतन प्रार्थनॆयन्नु नडॆसिकॊडुव दागि कथयिष्यामि ऎंदु प्रतिज्ञा मूलक तिळिसुत्तारॆ
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18, "My lack of contentment (1 e, ardour to know more of this delightful teaching) is certainly known to You"
+
+**Notes:**  
+505. T C points out that earlier (in X 16, 18)' vibhuts' has been understood asnyamana', the will to rule. Here it refers to objects over which rule is exercised The slight difference in the senses in which the word is taken in Arjuna's question and Sri Krapa's answer should not cause any difficulty  
+506. In the commentary on X 7, yoga has been defined as the quality" which is in the form of auspicious traits opposed to all that is evil." The commentary on the next verse illustrates this multitude of auspicious qualities as " condescen- sion, beauty, parental affection and the like". Being the protector, creator and destroyer is included in these auspicious qualities.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+my discontentment in this regard (18).
 </details>
 </details>
 </details>

@@ -47,6 +47,11 @@ Sloka 37
 
 मूलक्कॆ अर्थवु -नीनु, हतोवा – ई धर्मयद्धदल्लि कॊल्लल्पट्टरू, स्वरं - निरतिशय सुखदायकवाद मोक्षवन्नु, प्रान्स्से - परंपरया हॊंदुत्तीये (नानु मुंदॆ तिळिसुवहागॆ ऎंब भाववु), परंपरया मोक्ष वॆंदु हेळलु ऒप्पदिद्दरॆ स्वर्गवॆंदरॆ इंद्रन लोकवन्नू ऎंदु अर्थमाड बहुदु ; एकॆंदरॆ धर युद्धदल्लि सत्तवनिगॆ स्वर्गलोक प्राप्तियुंटॆंदु प्रमा णगळिरुत्तवॆ, “प्रान्सिसि” ऎंदु पाठांतर उंटु. “हतोवा प्रान्सिसे स्वं” ऎंदु हेळिरुवदरिंदलू, अंतह स्वर्गवु धर्म युद्धदल्लि प्रवर्तिसि रुववनिगॆ मात्रवे अल्लदॆ, अधर्मवागि युद्धक्कॆ बंदवनिगिल्लवादुदरिंदलू, अर्जु नन युद्धवु धर्मवॆंदू, दुर्योधनन युद्धवू अधर्म युद्धवॆंदू हेळि दंतायितु. जित्वाना - अथवा नीनु युद्धदल्लि जयिसिदरू, महीं - भू मंडलवन्नु, भोसॆ - अनुभविसुत्तीयॆ, तस्मात् - हीगॆ ऎरडु विध दल्लू निनगॆ श्रेयस्सुंटागुवदरिंद ऒंदु संदर्भदल्लि आमुक सुखवू, इन्नॊंदु संदर्भदल्लि ऐहिक भोगवू प्राप्तवागुत्तदॆंब भाववू, हागॆ नानु हेळुवहागॆ केळदे होदरॆ निनगॆ इहपरगळॆरडू इल्लवागुत्तदॆंबुदू, सूचि तवु. हे कौन्सॆय - ओ वीरमातॆयाद कुनिय कुमारनाद अर्जुनने, यु प्लाय - निन्न स्वधर्मवाद युद्धक्कागिये कृतनिश्चयः - दृढसल्पवुळ्ळवनागि, उष्ण - एळु, सिद्धनागु ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+37 If killed (in battle) you will attain Heaven or having won, you will rule over the earth Therefore, arise, O Arjuna (son of Kunti), making up your mind firmly for war
+</details>
 </details>
 
 धर्म-युद्धे परैर् हतश् चेत्, तत एव परम-निःश्रेयसं **प्राप्स्यसि**;  
@@ -104,6 +109,24 @@ Deshika gives an explanation that the meaning is that Bhishma, Drona and others 
 
 कर्ण, दुर्योधनादि महारथरु युद्धक्कॆ बंदु ऎंदिगू जीवदॊंदिगॆ परा जितरागि हिंतिरुगरु; प्राणबिडुवतनक युद्ध माडुववरादुदरिंद हागॆ व्याख्यान माडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In a just war, if (you are) killed by enemies, you will thereby surely attain supreme (heavenly) bliss. Or, killing the enemies, you will enjoy unobstructed sovereignty.
+
+As the duty known as war, when accomplished without attachment to the fruits, becomes the means for the attainment of supreme (heavenly) bliss, you will attain, indeed, this supreme (heavenly) bliss Therefore, arise, being convinced that engaging in war is the means for
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** If you die you will win heaven; or if you conquer you will enjoy soverignity of the earth ; therefore, get up with determination and fight.
+
+For a hero, the Lord explains, enemies being killed by him or he killing them are both helpful to 'shreyas' (blissful end):
+
+In a 'dharma yuddha' (righteous war) getting killed by enemies leads to supreme bliss or killing them will enable you to enjoy soverignity of earth.
+
+Thus fighting war, without expecting fruits, is a means for supreme 'shreyas' and you will attain it.
+</details>
 </details>
 
 **तस्माद् युद्धायो**द्योगः परम-पुरुषार्थ-लक्षण-मोक्ष-साधनम् इति निश्चित्य तदर्थम् **उत्तिष्ठ।**  
@@ -150,6 +173,23 @@ So, आत्मस्वरूपज्ञान - Atma is नित्य, अ
 अवरुगळु जीवदॊंदिगॆ इद्दरॆ ऎंदिगू सुखवागि राज्यानुभववु साध्यविल्लवु. आदुदरिंद हतरागुवदरिंद निष्कंटक राज्यानुभव उंटागुत्त दॆंब भाववु. आदरॆ अर्जुननु राज्यवन्नू निराकरिसिरुवाग, “जिल्वावा भोक्ष सेमहीं” ऎंदु हेळुवदु हेगॆ समंजसवु ? ऎंदरॆ, ई आक्षेप बंदीतॆंदे भाविसि अदक्कॆ समाधानवागि “अनभिसंहित फलस्य” ऎंदारंभिसि ऎरडु वाक्यग ळन्नु हेळिरुत्तारॆ. नीनु युद्ध माडि, शत्रुगळन्नु कॊंदु, राज्यानुभवगळन्नु माडुवदरल्लि फलापेक्षॆयिल्लदॆ क्षत्रियधर व्यापारगळन्नु भगवणनार्थवागि नडॆसिदॆयादरॆ “परम पुरुषार्थ लक्षणमोक्षसाधनक्कॆ हेतुवागुवदरल्लि संदेहविल्लवॆंब भाववु. ॥३७।
 
 भाष्यार्थवु :- हिंदॆ अयोग्य विषयदल्लि स्नेहकारुण्यवन्नु तोरिसिद्दी, आ कारणदिंद धम्मवन्नु अधर्मवॆंदु भाविसिरुवदरिंद धराधर विवेकवु निन्न इल्लवॆंदु हेळिदरु. ईग युद्ध माडुवदु तन्न धन्मवे ऎंबुदु स्थापितवाद नंतर मुमुक्षुवादवनू कूड तन्न कर्तव्यांशवन्नु माडिये तीरबेकॆंदु हेळुत्तारॆ. ई अल्पा रफलवाद राज्य प्राप्तियन्नुंटुमाडबहुदाद ई युद्ध दिंद ननगेनु ऎंदु क्षत्रियनाद नीनु तटस्थनागिरलु साध्यविल्लवु. अदु निन्न इति कर्तव्यता. आदुदरिंद युद्धवन्नु माडिये तीरबेकु ऎन्नुत्तारॆ :- मुमुको-परम नियसरूप मोक्षार्थियाद क्षत्रियन, युद्धानुष्ठान प्रकारवाह - युद्धवॆंब कर्मद अनुष्ठानक्रम हेगॆंबुदन्नु मुंदिन श्लोकदिंद उपदेशिसुत्तारॆ; इल्लि अर्जुननन्नु “मुमुक्षु”वॆंदु हेळलाधार वेनॆंदु आक्षेपिसबहुदु. अर्जुननु तनगॆ राज्यवू बेड, देवलोकाधिपत्यवू बेड ऎंदु हेळि“ययः स्यानिश्चितं ब्रहितन्ने” ऎंदु प्रार्थिसिद नंतर परम पुरुषार्थवन्नु हॊंदुव उपायवन्ने आतनु प्रार्थिसिदनु. आ प्रार्थ नॆगॆ अनुगुणवागिये परब्रह्म प्राप्तिगॆ उपायभूतवादुदन्ने मुंदॆ उप देशिसुत्तारॆ. आदुदरिंदले इल्लि मुमुक्षुवॆंदु प्रयोगवु, अल्लि श्रेयः ऎंदु हेळिरुवदु परम निश्रेयसवाद मोक्षवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+attaining the highest object of human pursuit This alone is proper for you, the son of Kunti
+
+known as salvation Such is the purport
+
+He (Sri Kisņa next) explains the course of conduct to be pursued in war by one who is desirous of attaining salvation
+
+**Notes:**  
+62. Papa' generally means sin In this verse, it is rendered as the misery which is samsara, beause (1) it cannot be the sin feared by Arjuna in killing teachers and others as that doubt has been cleared, (11) it cannot be sin committed in the past, as the future 18 referred to, and (111) it cannot be the later sin of a man practising bhakti-yoga, as that discipline is not now being taught to Arjuna It can only be the effects of punya and papa which obstruct the attainment of salvation (T. C) 63 The attainment of salvation takes place in due course Refraining from sinful deeds leads to distaste for samsara, this leads in turn to refraiming from activities which tend to continue the bondage, and so on
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore assuring yourself that the duty of fighting war leads to moksha, the supreme goal, get up with firm resolve to engage in war (37).
 </details>
 </details>
 

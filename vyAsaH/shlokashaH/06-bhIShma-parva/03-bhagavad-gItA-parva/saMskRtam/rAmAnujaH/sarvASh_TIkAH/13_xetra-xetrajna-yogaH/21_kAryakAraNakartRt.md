@@ -76,6 +76,26 @@ In their operations, the Prakrti, subservient to the self, is alone the causal f
 
 विगॆ करवु; आदरॆकरगळन्नु माडुवदु, आत्माविननिय नानुसारवागि देहे यादिगळे ऎंब भाववु. भोक्तत्वदशॆयन्नु हॊंदिद पुरुषनिगॆ अधिष्ठान रूपदल्लि ई करगळन्नॆसगुवदक्कॆ ई देहेंद्रियगळु बेकु ; अविल्लदॆ व्यापारगळु नडॆयुवदिल्लवु. आ कारणदिंदले मूलदल्लि सुम्मनॆ प्रकृतिः ऎंदिद्दरू, पुरुषाधि पिता ऎंदु विश्लेषिसि हेळिरुत्तारॆ. प्रकृतिरेव ऎंबल्लि अवधारणाभिप्रायवेनॆंदरॆ, ई देहविल्लदिद्दरॆ अणुवाद आत्मनु भोगसाधनवाद व्यापारगळन्ने यागलि, स्वर्गापवर्गसाधन भूत शास्त्रविहित व्यापारगळन्नेयागलि नडॆसलु साध्यविल्ल वॆंबुदु सूचितवु आदरॆ ई भोगसाधनवाद क्रियॆगळॆल्ला पुरुषाधित क्षेत्राकार परिणत प्रकृतियन्नु आश्रयसिदवु ऎंदु हेळिरुवदक्कॆ कारणवेनॆंदु प्रश्निसबहुदु. यावाग क्षेत्रक्कॆ अधिपतियादनो आग अदन्नु नियमिसबहुदु ; आदरॆ प्रळयकालदल्लि आगलू प्रकृति संबंधविद्दरू, कारवन्नु माडलु योग्य वागि करणकळेबरगळिल्लदॆ इरुवदरिंद कारविल्लदॆ, स्वामिसानुसारवागि अनंतर सृष्टि कालदल्लि प्रारब्ध करानुगुणवागि प्राप्तवाद करणकळेबरगळिंदलू ई व्यापारगळन्नु जीवात्मन भोगसाधन इष्टार्थसाधनगळिगागि ई देहेंद्रियगळु नडॆसुत्तवॆ ऎंबुदन्नु सूचिसुवदक्कागि हागॆ प्रयोगवु. आदुदरिंद पुरुषाधि ष्ठित क्षेत्राकार परिणत प्रकृति ऎंदु व्याख्यानवु. इंतह कत्वदल्लि ई क्षेत्रवु हेतुवु ऎंबुदरिंद भोग व्यापारगळिगू भोगसाधन व्यापारगळिगू, अप वर्गसाधन व्यापारगळिगू इदु आश्रयवु ऎंब अर्थदल्लि हेतु शब्दवु उप योगिसल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20 The prakrti 18 said to be responsible for agency in relation to the body (karya) and the sense-organs (karana) The self is said to be responsible for the experiencing of pleasure and pain
+
+The karya (or the effect) is the body The karanas are the sense organs of percoption and action, along with the internal organ of perception In their being performers of work, the praktis, ruled over by the self, 18 alone responsible.77 The meaning is that (their) activities, which are the means of experience, have their basis in the prakrti, which has evolved into the form of the body ruled over by the self. In regard to the self, there is only the state of being the ruler With reference to this, the aphorisms, "The agent of actions 18 (the individual self) because the scripture has to be purposive" (Ved Sut II 3. 33), and others have been taught The agency of the self 18 really its being responsible for the activity of the will in ruling over the body. The self, while in association with the prakrt, is responsible for
+
+the experience of pleasure and pain The meaning is that it is the seat of the experience of pleasure and pain
+
+Thus the distinction in the functions of tho prakrts and of the self, when in mutual association, has been stated78 Ho (Sri Krsna now) proceeds to state that the solf is the cause of the experience of pleasure and pain arising from sense-objects, even though, by itself, its experience of itself is nothing but joy
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Only the Purusha (self) seated in the experiences the gunas evolved from Prakriti.
+
+'kaarya'
+
+means body and 'kaaranas' sense perceptions and action besides Manas. Dictated by the self (Purusha) Prakriti causes their activity that is, the means of experience have their base in Prakriti, which is in the form of body subservient to self. The self (Purusha) in association with the body is the cause 'for pleasures and pain and is the seat of experiences'.
+</details>
 </details>
 
 **पुरुषस्य** त्व् अधिष्ठातृत्वम् एव;  
@@ -104,6 +124,15 @@ In regard to this, the authority is the aphorism, 'The self is an agent, on acco
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 “ कर्ताशास्त्रार्थवात्” ऎंब सूत्रदल्लि आत्मनिगे कत्ववन्नू, ई श्लोकदल्लि प्रकृतिगॆ कत्ववन्नू, हेळिरुवदु परस्पर विरु द्दाभिप्रायवो? ऎंदरॆ ई ऎरडन्नू हेळिदवरु ऒब्बरेयादुदरिंद ऎंदिगू विरोधविल्लवु. अर्थग्रहणदल्लि ज्ञानशून्यतॆयिंद विरुद्धवागि माडिकॊळ्ळबहुदे विना प्राज्ञरु सामंजस्यवन्ने ग्रहिसुवरॆंदु ई सूत्रार्थवन्नु तावे व्यक्तपडि सुत्तारॆ. पुरुषनिगॆ अधिष्टातावागि सङ्कल्पयतन मूलकवागि शरीरनिय मनरूप कत्ववु ; क्षेत्रक्कॆ कत्ववु क्रियाकारित्व रूपदल्लि ऎंदु व्यक्तपडिसि सावंजवन्नु उपपादिसिरुत्तारॆ ऎरडक्कू कत्रत्ववन्नु हेगॆ अन्वयिसुत्तीरि ऎंदरॆ हेळुत्तारेनॆंदरॆ शरीराधिष्ठान प्रयत्न हेतुत्व मेवपुरुषस्य च कत्वम्-शरीरदल्लि नॆलसिरुववनागि कारक्कॆ सल्प प्रयत्न गळ मूलवागि कारणवागिरुवदे पुरुषनिगॆ कत्ववॆंबुवदु ; आदुदरिंद आत्माविगॆ सूत्रप्पोक्त करत्ववु यदू सवॆंदरॆ स प्रयत्नरूपवादुदु, सज्ज क्रियाश्रयारू पकत्ववू सह इरबहुदु. इल्लि प्रकृतिगॆ हेळिरुव कत्ववु यद्रूपवॆंदरॆ देहेंद्रिय प्रवृत्ति रूपवु; आदुदरिंदले क्षेत्रवु क्रिया श्रय रूपकत्वक्कॆ हेतुवु ऎंदरॆ इंतह प्रवृत्तिगळिगॆ आश्रयवु ऎंब भाववु, क्षेत्रज्ञनादरॆ, प्रयत्ना श्रयरूप करत्वक्कू तन्मूलक भोक्त
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+[Ch.13: Text 21b-23]
+
+And it is the contact with these gunas that is responsible for the birth of this soul in good and evil wombs
+
+Yet there is another in the body, the self, called spectator, the true guide, sustainer, the experiencer, the Overlord and the Supreme self in the body.
 </details>
 </details>
 
@@ -155,6 +184,11 @@ The self (Purusa) associated with the body is the cause for experiencing pleasur
 
 हालागुवदिल्लवो ? हागॆये कार्यवर्गक्कॆल्ला केवल प्रधानवे एकॆ कारण वॆंदु हेळकूडदॆंबुदक्कॆ समाधानवु हेळल्पडुत्तदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+One who understands the Prakriti and self thus with the gunas, regardless of the present state, will not be born again.
+</details>
 </details>
 
 एवम् अन्योन्य-संसृष्टयोः प्रकृति-पुरुषयोः कार्य-भेद उक्तः;  
@@ -179,6 +213,19 @@ The term Guna figuratively represents effects. The self (in Its pristine nature)
 हेगॆंदरॆ मॊसरागुत्तदे विना, मॊसरु हालागुवदिल्लवु. हुल्लु हालागुवदु आकळिंदले आदुदरिंद सृष्टि स्थिति लयरूप व्यापारगळु परंपरया नडॆयबेकादरॆ चेतना
 
 धिष्ठितवादुदक्कॆ अंतह शक्तियॆंदु तोरिसि, प्रधानक्कॆ ज्ञातृत्व शक्ति यिल्लद दुदरिंद केवल अदे कत्व भोग्यगळिगॆ हेतुवागलारदॆंदु हेळल्प ट्टिरुत्तदॆ. आदरॆ सांख्यरु पुरुषन भोगक्कागि प्रधानक्कॆ करत्व उंटॆंदु हेळुत्तारादुदरिंद अवरसिद्दानॆ प्रकार, पुरुषनिगॆ अचेतनधर्मद भ्रमॆयिंद भोगवू, अदक्किंत विलक्षणवाद मोक्षवू हेगॆ संभविसितु ? आदुदरिंद परस्पर विरुद्ध विषयगळुळ्ळदादुदरिंद ई साज्यमतवु असमंजसवादुदु ऎंदु मुगिसल्पट्टिरुत्तदॆ. आदुदरिंद ई देहरूप प्रकृतियिंद नडॆयुव कार्यवु चेतनाधिष्टतॆयिल्लदॆ इल्लवु. पुरुषनिगॆ भोक्तित्वक्कू कूड प्रकृतिय प्रवृत्तियिल्लदे इल्लवु ऎंबुदे ई श्लोकद ई श्लोकद तात्पर्यवु. आदुदरिंद कार्यक्कॆ आश्रयवु प्रकृतियॆंदू, भोक्तित्वक्कॆ आश्रयवु पुरुषनॆंदू हेळल्पट्टितु. हीगॆ ऎरडर संसृष्टियिंदले ई कत्व भोक्तित्वगळु, अदरल्लि कार्य नडॆयुवदक्कॆ प्रकृतियु आश्रयवु, अनुभवक्कॆ पुरुषने आश्रयवु ऎंदु तिळियतक्कद्दु, ॥२०॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+677 Sri Sankara roads karya karana karirtve, though he also notice, kúrana as a variant reading. Aarya, in his view, is the body the Laranas are the ten senso-organs, manas, buddhs and ahankara The alternative reading also may support this interpretation Or it may mean that the kurya refers to the sixteen principles which are modifications, namely, the ten sense-organs, manas and the fivo objects of sonчes The kiranas would be the seven principles each of which is a modification of its predecessor and gets modified into its successor-makat, ahakkara and the five tanmatras. Those are called prakrts-eskrts T C. also notices another interpretation that the karya is the five elements and fanmātras, and the barana, the ton sensos, the manns, the buddhs and the ahanbira (Both tho words,' karana' and' Larana', may be taken to mean the senses)  
+678 Our actions are physical and determined by physiological needs that which experiences pleasure and pain cannot be the prakrt, which is jada or inert Experience has no meaning except in relation to one who is conscious of it Tho power to enjoy and experience belongs to the soul, while the raw matter of experience owes its origin to the association of the body with the soul' (LG III, p 39) The solf prompts and experiences, the body works  
+679 T C. explains attachment to pains as arising from the false notion that they are pleasures
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus the difference in activity of the Prakriti and Purusha (self) when united has been spelt out. The Lord proceeds now to speak on the self which experiences Itself through Its purity, and the self experiences both pleasure and pain when united with a body (20).
 </details>
 </details>
 </details>

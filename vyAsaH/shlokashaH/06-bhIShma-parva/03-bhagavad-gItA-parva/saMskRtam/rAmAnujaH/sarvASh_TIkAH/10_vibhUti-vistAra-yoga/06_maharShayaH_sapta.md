@@ -90,6 +90,20 @@ In this world, those who are responsible for creation and sustenance should not 
 
 नन्नदु याव सङ्कल्पवो, स एव - अदे, येषां - याव सप्तर्षि मनुगळ, भावः - सल्पवो, ते - अंतवरु, मद्दाना? - ऎंदॆनिसुववरु, तात्पर्यवे नॆंदरॆ, मन्मते स्थिताः - नन्न अभिप्रायक्कनुसारवागि वर्तिसुववरु, मत्स ल्पानुवरिन इत्यर्थः - नन्न सज्जल्पवन्नु अनुवर्तिसि नडॆयुववरु ऎंब अभि प्रायवु. येषां लोके इमाः प्रजाः ऎंबल्लि यच्छद्दवु, इवॆल्लवू पुराण गळल्लि प्रसिद्धवादुदॆंदू सूचिसुत्तदॆ. एकॆंदरॆ “इत्येते पुराणे निश्चयं गताः”ऎंब प्रमाणवाक्यविरुवदरिंद, हागॆ भाविसबहुदु. श्री यतिवर्यरु सप्त र्षयः ऎंबुदक्कॆ भग्यादि सप्तर्षिगळॆंदु व्याख्यान माडिरुवदु, मेलॆ उदा हरिसिरुव शांति पत्वद वाक्यद रीत्या अल्लवॆंदु तोरुत्तदॆ. एकॆंदरॆ अल्लि भू गुविन हॆसरे इल्लवु. श्री पराशरर“नवब्रह्माणः” ऎंब वाक्यदल्लि उंटु. आदरॆ ऒंबत्तु ऎंदु हेळिद्दरू आ प्रमाणवन्ननुसरिसि एळु महर्षिगळन्नु मात्रवन्ने अश्लोकरि सिरबहुदु, संध्यावंदनादिगळल्लि अङ्गन्यास करन्यास प्रकरणदल्लि “ब्रह्माऋषिः, अत्रिगु कुत्स वसिष्ठ गौतम काश्यपांगीरसऋषयः” ऎंदिरुवदरिंद इद स्नेनादरू मनस्सिनल्लिट्टु, ते भग्वादयः ऎंदु भाष्य बरॆदिरबहुदे ऎंदु योचिसबहुदु. अथवा हिंदॆ “महर्षिणांभ गुरहम् ” ऎंब वाक्यानु सार भैगुविगॆ प्राधान्यवु हेळल्पट्टिरुवदरिंद महर्षयः ऎंबुदक्कॆ भग्या दयः ऎंब यतिवर्यर व्याख्यानवॆंदू ऊहिसबहुदु. सुबालोपनिषत्ति नल्लियू “स मानर्सा सप्त पुत्रा नकृ जत” ऎंदु चतुर्मुखनिगॆ ७ मानस पुत्ररॆंदु हेळल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+6 The seven great reis of yore and similarly the four Manas, who were all caused to be born from the mind, whose descendants these people in the world are, have their mental states from Me
+
+The seven groat rs18 of yore, that is those seven great ris Bhrgu and others who were born from the mind of Brahma m the age of the past Manu, for carrying on perpetual creation and thore four Manua, the Savarnikas, 484 who were established for carrying on
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** One who is convinced of My supreme divine glory of manifestations and attributes gets established through unfaltering yoga of bhakti; of this, there
+
+The seven great rishis like Bhrigu, were born from Brahman's mind, in the past Manu's cycle (manvanthara) to carry forward the creation; and the four Sarvanik Manus carry out sustenance eternally.
+</details>
 </details>
 
 **येषां** सन्तान-मये **लोके जाता इमाः** सर्वाः **प्रजाः,**  
@@ -134,6 +148,16 @@ All creatures in the world are their progeny. So they are the generators of this
 उत्सज्ञान्यारदो जज्ञॆ दु स्टाक् स्वयंभुवः प्राणाद्वसिष्ठ संभूतो भूगुति करातुः ॥ पुलहो नाभितो जज्जॆ पुलस्य कर्णयोकृषि: । आजर मुखतोडपत्रि ररीचि र्मनसोभवत् । ऎंबुदागिरुत्तदॆ. हीगॆ मानस सृष्टियिंद जगतृष्टि तृप्तिकरवागदॆ, चतुर्मु खनु दांपत्य भावदिंद सृष्टियन्नुंटुमाडलु प्रयत्निसिदनॆंब इतिहासानु गुणवागि “संतानमये लोके” ऎंबुदागि श्री यतिवरर व्याख्यानवु. इवॆल्ला अनेक पुराणगळल्लि उपबृंहितवु. येषां लोके ऎंदु एकॆ हेळ ल्पट्टितॆंदरॆ ई सप्तर्षिगळन्नु मत्तु ई मनुगळन्नु मूलमाडिकॊंडु जगत्तिन प्रजासृष्टियॆल्ला तन्न सानुसार दांपत्यभावदिंद नडॆयितादुदरिंद हागॆ प्रयोगवु, मॊदलु मात्र उत्पत्तियु मानसवागि इवरुगळॆल्ला जनिसि
 
 दुदरिंद मानसाजाताः ऎंदु मूलदल्लि हेळल्पट्टितु. इदक्कॆ व्यतिरिक्तवाद दांपत्यदिंदुंटाद जन्मवन्नु, इमाः प्रजाः ऎंबुदरिंद हेळल्पट्टितु. प्रलयद वरॆगू जन्मवन्नॆत्तुव प्राणिगळ विषयदल्लि, इमाः ऎंब शब्द प्रयोग दिंद, ई लोकद जन्मक्कॆल्ला मिथुनरूप दांपत्यवे कारणवॆंबुदु स्पष्टवा दुदरिंद संतानमये लोके ऎंदु व्याख्यान माडिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+perpetual maintenance-in the world composed of whose descendarts all these people are born, and who become the begetters and protectors 485 of children every moment from the time of pralaya- these, Bhrgu and others and the Manus, have their mental dispositions from Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+They carry out generation and sustentation till pralaya.
 </details>
 </details>
 
@@ -190,6 +214,20 @@ Here the teaching is that all these Manus and those created by them are all havi
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 श्री पराशररु ई अभिप्रायवन्ने “ ततः प्रकृति मैत्रेय प्रजा मैथुन संभवा सज्जाद र्शनात्मर्शात् पूर्वेषा मभर्व प्रजाः ” (वि. पु. १ १५. ७९) ऎंबल्लि उपदेशिसिरुत्तारॆ. हीगॆ लोकदल्लॆल्ला मनुष्यन जन्म ऒंदरल्लि ऒंदु दिनदल्ले अनेकरु हुट्टुत्तारॆ, अनेक जनरु सायुत्तारॆ. इदू अल्लदॆ मनु प्यरल्लदॆ इन्नू अनेक विध देव, तिरज्, स्थावर सृष्टिगळिरुवदरिंद प्रति क्षणवू प्रलयद वरॆगू सृष्टि करवु नित्यवागि प्रति क्षणवू नडॆयुवदरिंद नित्य सृष्टि प्रवरन वॆंब मत्तु प्रति क्षण माप्रलयात् इत्यादि प्रयोगगळ सामंज स्यवु व्यक्त पडुत्तदॆ. मद्भावा ऎंदरॆ नन्न सानुसार सृष्टियन्नुंटु माडुववरु ऎंदु हेळिबिट्टरॆ, करुणासागरनादवनु हीगॆ प्रजॆगळल्लि कॆलवरन्नु राज्यादि आडळितदल्लि कॆलवरन्नु दास्य वृत्तियल्लि, कॆलवरन्नु सुखिगळन्ना गियू कॆलवरन्नु दुःखभाक्कुगळन्नागियू, कॆलवरन्नु ऐश्वरयुक्तरन्नागियू कॆलवरन्नु दरिद्ररन्नागियू, कॆलवरन्नु ब्रह्मवित्तुगळागि ज्ञाननिधिगळन्ना गियू कॆलवरन्नु हिंसादि क्रूर करगळल्लि अभिरुचि युळ्ळवरन्नागियू सल्पिसि सृष्टिसुव हागॆ माडबहुदो ऎंब शज्ञा उत्पन्नवागबहुदु. इंतह विषम सृष्टिगॆ ताने सत्व कारणनल्लवॆंदु ८ नॆय अध्याय ८-९ नॆय श्लोकदल्लि उपपा दितवु. इंतह विषमसृष्टि रूपवाद देव, मनुष्य तिरज् स्थावर सृष्टि रूपवाद भूत ग्रामवन्नु नाने नन्न सङ्कल्प मूलक “ विसृजामि पुनः पुनः ” हीगॆ माडुवदरिंद तनगॆ वैषम्य नैर्तृण्यादि दोषगळेनू इल्लवॆंदु अदर मुंदिन श्लोकदल्लि, तानु हागॆ सल्पिसि नडॆयुवदु स्वतंत्रिसि अल्लवु; क्षेत्रज्ञर कर्मा नुगुणवागि ससि नडॆसुवदरिंद, तनगॆ याव विधवाद आक्षेपणॆयू इल्ल वॆंदु व्यक्तवागि हेळुत्तारॆ. आदुदरिंद अवरॆल्ला मद्भावाः नडॆसुवरु ऎंदु हेळिरुवदरिंद यावविधवाद विरोधवू इल्लवु. मद्भावाः ऎंदरॆ मन्मते स्थिताः ऎंब व्याख्यानवु हेगॆ ? ऎंदरॆ दासभूतरु प्रभुविन आज्ञानुवरिगळा दुदरिंद परमात्मसानुसारवे अवर सल्पवूसह ऎंब भावनॆयिंद हागॆ व्याख्यानवु. इदरिंद श्री कृष्ण भगर्वारवर नियाम्य वर्गवू अद्भुतवादुदु. अवर नियमन शक्तियू अद्भुतवादुदु, ऎंदु तिळिसिदरु. हीगॆ परमाश्चयु क वादुदु तन्न लोक महेश्वरत्व वॆंदु उपदेशिसिदरु ॥ ६ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+They whose mental disposition is indeed My mental disposition-- they have their mental dispositions from Me The meaning is that they are of the same views as Myself, that is, they obey My will
+
+**Notes:**  
+485 There are alternative readings, utpädiki' and 'pilskih for utpadaka and palakah' The words are in feminine gender and refer to prajā These readings, as T C points out, will make the creatures the begetters and protectors of progeny, starting with the end of pralaya  
+486 Sri Ramanuja glosses a-vikampyena' as a prakampyena' T C explains that this means that the yoga is not merely free of trembling by itself, but incapable of being shaken by any external force Sri Sankara reads 'a-vikampyena'. Verse 9]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+All these rishis draw from My 'sankalpa' (will) only (6).
 </details>
 </details>
 </details>

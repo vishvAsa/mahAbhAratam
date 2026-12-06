@@ -50,6 +50,11 @@ similarity in quality with Sun and the moon. Then if a doubt is raised as how ca
 
 भाष्यार्थवु :- अनादि मध्यान्नं ऎंदरॆ आदिमध्यांतरहितम्-आदि, मध्य, अनगळिल्लदवनु, अनंतवीरं ऎंदरॆ अनवधि कातिशय वीरं अवधि यिल्लदॆ अतिशयवन्नु हॊंदिद वीरं जगतृष्टि पालन नियमनादिगळिद्दरू अवुगळिंद विकारविल्लदिरोणवु, इल्लि वीरशब्दः प्रदर नार्थ:- वीर शब्दवु मिक्कवुगळन्नू सह प्रदर्शिसुव अभिप्रायदल्लि उपयोगिसल्पट्टिरुत्तदॆ, अद रिंदुंटागुव तात्सरवेनॆंदरॆ, अनवधि कातिशयवुळ्ळ ज्ञानबल ऐश्वर वीर तेजस्सुगळिगॆ निधियु ऎंब तात्सरवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** You are the Supreme Imperishable worthy to be realised; You are the ultimate refuge of this Universe; You are the eternal imperishable being protector of ageless Dharma; the personality of the Godhead.
+</details>
 </details>
 
 
@@ -78,6 +83,15 @@ An abode of unsurpassable knowledge, strength, sovereignty, valour, power, brill
 
 meaning. अनन्तबाहुम् – असंख्येयबाहुम्; - Infinite arms – means one who has innumerable arms.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 I see You beginningless, middleless and endless, of infinite valour, having courtless arms, with eyes like the sun and the moon, with mouths like blazing fire, and oppressing this universe with Your glory
+
+""
+
+I see You beginningless, middleless, and endless, that 18, without beginning, middle or end of infinite valour, that 18, of valour the excellence of which cannot be surpassed Here the word, 'valour' (virya), 18 for the purpose of illustration The meaning is "(You) who are the treasurehouse of knowledge, strength, sovereignty, valour, power and glory the excellence of which car not be surpassed (I 800 You) bavirg countless arms, that is, baving arms too numerous to be counted This too is for the purpose of illustration (The meaning 18) (You) having ar infinite number of arms, stomachs, feet, mouths, etc (I see You) with eyes like the moon and the sun, 580 that is, with all eyes moonlike and sunlike, being associated with grace and punishing prowess The grace is towards these devoted to You, such as the gods, who perform obeisance and similar acts The punishing prowess is towards Asuras, Raksasas and others who are
 </details>
 </details>
 
@@ -133,6 +147,13 @@ The sun and moon are Your eyes; all Your eyes are like the moon and the sun, bea
 द्रवंति,
 
 दरिंद प्रसादवन्नू क्रोधवन्नू प्रदर्शिसुव अनेक कण्णुगळुळ्ळवनॆंदु अर्थमाडुवदु युक्तवु. अदू अल्लदॆ हिंदॆ बहुनेत्रगळु ई दिव्यमण्णळ विग्रहक्कॆ उंटॆंदु १६ नॆय श्लोकदल्लि अनेक बाहूदर वक्रनेत्रम् ऎंब प्रयोगक्कॆ विरोधवागुत्तदॆ आदुदरिंद चंद्रन हागॆ आह्लादवन्नू सूरनहागॆ कौरवन्नू प्रदर्शिसुव नेत्रगळॆंदे अर्थ हेळुवदु युक्त ऎंदु भाविसि अदन्ने विवरिसुत्तारॆ. देवादीननुकूर्ला शास्त्रगळ विधि निषेध वाक्यगळिगॆ अनुकूलवागि नडॆयुव देवतॆगळे मॊदलादवरन्नू, आदि शब्ददिंद मनुष्य वर्गादिगळू हेळल्पट्टवु अवरु ऎंतवरॆंदरॆ, नमस्का रादि कुल्दार्णाप्रति-नमस्कारवे मॊदलादवुगळ मूलक आश्रितरन्नु कुरितु, इल्लि आदि शब्ददिंद श्रवण, कीरन मॊदलाद नवविध भक्ति प्रवृत्तिगळू हेळल्प ट्टवु ; अथवा गीतॆयल्ले बोधयंतः परस्परं।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Although You are one, the space between heaven and all quarters are filled by You.
+
+Beholding this dreadful form, O Mahaatman, all the three worlds are greatly overwhelmed with fear.
 </details>
 </details>
 
@@ -225,6 +246,26 @@ many bodies, there is no need to even say many arms, many stomachs etc. as it wo
 
 (१) गी, ११-३६,
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+the opposite to these (1.e., the gods, etc) For it will be taught later as follows: "The demons flee in terror in all directions, and all the bosts of the Siddhas bow down (to You)" (XI. 36) (I see You) with mouths like blazing fire,551 that 18, with mouths suitable for destroying (all things) and looking like the terribly blazing fire at the time of the dissolution of the universe. (I see You) oppressing this universe with Your glory Glory (tejas) is the power to overcome enemies. (The meaning 18) I see You oppressing this universe by Your own glory
+
+The purport is "I see You with my eyes as in the teaching given as the creator of everything, as one who forms the support of everything, as the ruler of everything, as the destroyer of every- thing, as the ocean, of knowledge and similar infinite (auspicious) qualities, as without a beginning, a middle and an end, and as having a divine body of this kind "
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Anaadhimadhyaantham' - one without beginning, middle or end: 1) Your 'infinite might' stands for Your being the sole storehouse of knowledge, strength, valour, power, overlordship etc., all unsurpassed 2) You have innumerable arms, stomachs, feet, mouths etc. Both 1 and 2 are for illustrations only.
+
+Your eyes are like sun and moon, beamng with grace directed towards devotees like the gods who are saluting You and the power is directed towards raakshasas.
+
+It will be said that 'Raakshasas flee on all sides with fear ...!
+
+Your mouth emitting fire and radiance warming the Universe, that is, governing the Universe with Your radiance'.
+
+I realise You directly as mentioned before.
+</details>
 </details>
 
 
@@ -261,6 +302,11 @@ How, in one divine body, can there be many stomachs etc.; This is possible in th
 
 ई आकारगळॆल्ला ऒंदे विश्वरूपक्कॆ संबंधिसिदंते इट्टु कॊळ्ळतक्कद्दागिरुत्तदॆ ऎरडनॆय आक्षेपवेनॆंदरॆ श्रीयतिवर्यरे अदन्नु पपादिसि, समाधानवन्नु हेळुत्तारॆ. एकर्स्मि-ऒंदे आद, दिव्यदेह-अ प्राकृत दिव्यमङ्गळ विग्रहदल्लि, अनेकगळाद उदरवे मॊदलादवुगळन्नु उळ्ळोणवॆंबुदु, कथं हेगॆ ? ऎंबुदु पूर्वपक्षवु. ऒंदे देहवॆंदु हेळुवदेनु ? अनेक उदरगळु, मुखगळु, कण्णुगळु शिरस्सुगळु ऎंदु हेळुवदु हेगॆ सरिहोगुत्तदॆ ? ऎं बुदु पूर्व पक्षवु समाधान हेगॆंदरॆ. इत्त मुपद्यते ई मुंदॆ हेळु वहागॆ ग्रहिसिदरॆ सरिहोगुत्तदॆ ऒंदे विग्रहवॆंब भावनॆ इरुवदरिंद, एकस्मात्कट प्रदेशात्-ऒंदे कटिप्रदेशवुळ्ळ अनन्य परिमाणात्. अनंत वॆंदरॆ बहु परिमाण उळ्ळदुदर दॆशॆयिंद ऊमुद्र ताळि ऊर प्रदेश वन्नु हॊंदिरुव, यथोदितोदरादयः- ईग हेळल्पट्टिरुवहागॆ उदर मॊदलादवुगळु, अधश्च-हागेये आ कटिप्रदेशद कॆळगॆ, यथोदित दिव्य पादाः- ईग हेळल्पट्टिरुवहागॆ अप्राकृतगळाद पादगळु, हागेये तत्र- आ शरीरदल्ले, एर्क मुख्य-ऒंदॊंदु मुखदल्लि, नेत्रद्वयंच ऎरडु नेत्रगळु सह हीगॆ भावनॆ माडिदरॆ, न विरोधः- एनॊंदू विरोधविल्लवु मेलॆमाडिद पूर्व पक्षक्कॆ अवकाशविल्लवॆंबभाववु. इदीग अभिप्रायवु. “अनेक बाहूदर वनेत्रं-ऎंबुदरिंद अनेक अवयगळुंटॆंदु देह मात्र ऒंदे ऎंदु तोरिबरुत्तदॆ. पूरापर अर्जुन श्रीकृष्णर वाक्यगळिं दलू हागॆये ऊहिसबेकागिदॆ. आदरॆ भगवच्छास्त्रगळल्लि बोधितगळाद रूपगळल्लि ऒंदे रूपक्कॆ अनेक उदर मॊदलादवुगळिरुव हागॆ इल्लवल्ला ऎंदरॆ, इदु भगवच्छास्त्र प्रकरणवल्लवु. इदु नारदादिगळिगॆ तोरिद रूपवू अल्लवु. अवरिगॆ तोरिदरूपवु बेरे विधवादुदु. धृतराष्ट्रनिगॆ तोरिद रूपवू अदक्कू बेरॆयादुदु हागॆये वराह नारसिंहादि रूपगळल्लि वैचित्रवुंटु. अदे प्रकार इल्लिय विश्वरूपदल्लि मेलॆ हेळिदरीतियल्लि वैचित्रवन्नु अंगीकरिसतक्कद्दागिरुत्तदॆ. आदुदरिंद बेरुगळू मूलगळू बहुवागि मध्यॆ बुडमात्र ऒंदेयागिरुव वटवृक्षदंतॆ, इल्लियू कट देश मात्र ऒंदेयागि कॆळगिन भागगळु, तॊडॆगळु पादगळु अनेकवा गियू, हागॆये मेलिन भागगळु, बाहु, उदर, मुख, शिरस्सु, कण्णुगळू अनेकवागियू इत्तॆंदु भाविसतक्कद्दु ॥ १९ ॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In one divine body, how can there be many stomachs, etc? This 18 possible in the following manner From a single hip of infinite extent, stomachs and other organs described rise upwards The divine feet and similar organs as described (emerge) downwards Hence there is no contradiction in speaking of a pair of eyes in each face
+</details>
 </details>
 
 
@@ -271,6 +317,16 @@ How, in one divine body, can there be many stomachs etc.; This is possible in th
 <details><summary>आदिदेवानन्दः</summary>
 
 'On perceiving You to be thus, the gods etc., and myself, have become frightened - says Arjuna in the following words:
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Arjuna) says (here) "On seeing You to be thus, the gods, others like them and I myself have become greatly agitated (and alarmed) "
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+On seeing You thus, the gods etc. as also myself have become frightened, says Arjuna (19).
 </details>
 </details>
 </details>

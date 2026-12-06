@@ -80,6 +80,16 @@ Abandoning everything external, he gets joy only with the experience of what is 
 
 कष्टवल्लवु, सुकरव, अनेक आयोजन निरतरु ईतन जन दन्नु क रुतारॆ ऎंब भाववु. ॥२५॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+21 He whose happiness is solely within, who has his place of pleasure solely within, and who has similarly all his illumination within-he 18 the yogin, who, having become the brahman, attains the bliss of the brahman
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He who is happy within, pleasure is within, is illumined by the inner light, he is a Yogin, who having become the Brahman, attains the bliss of Brahman.
+</details>
 </details>
 
 **यो** बाह्य-विषयानुभवं सर्वं विहाय  
@@ -132,6 +142,13 @@ Abandoning everything external, he gets joy only with the experience of what is 
 
 व्याख्यानवु. हागॆ नियमितवाद मनस्सु उचितवाद आत्मस्वरूप विषयदल्लि स्थापिसल्पडुत्तदॆंब अभिप्रायदिंद, आत्मनेन नियमित मनसः ऎंब वाख्या नवु ऎंदु ग्रहिसतक्कद्दागिरुत्तदॆ. हीगिरुवाग इदन्नु बिट्टु आयतात्मान ऎंदु पदवन्नु माडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who, giving up all the experiences of the external objects, is happy within, that 14, has his sole happiness in the experience of the self, who has his place of pleasure (äräma) within, that is, whose sole pleasure-garden is the self;249 and in respect of whom the self by its own qualities develops and sustains happiness250 he who is of this description and who accordingly has his illumination within, that is, who lives, having his knowledge centred solely on the self he, the yogin, who has become the brahman, 251 attains the bliss of the brahman, that the bliss 262 of the experience of the self 263
+
+,אך
+</details>
 </details>
 
 **तथान्तर्-ज्योतिर्** आत्मैक-ज्ञानो यो वर्तते,
@@ -173,6 +190,23 @@ s explained in the 24th sloka.
 
 हागॆये ब्रह्म निल्दाणं ऎंदु ऒंदे पदवागि अनेक कडॆ उपयोगिसिद्दरू, निाणं ब्रह्म ऎंदु विडिसि, निल्दाण शब्दवन्नु ब्रह्मशब्दक्कॆ विशेषण माडिरुत्तारॆ. ई अभिप्रायवॆल्ला प्रकरणदिंद दूरवा दवु, सभूत हिते रताः ऎंबुदु १८-१९नॆय श्लोकगळ संग्रहवु. क्षीण कल्मषाः ऎंबुदु १७नॆय श्लोक सङ्गहवु. इंतवरु ऋषिगळॆंदु हेळिसि कॊळ्ळुववरु अनेकरुंटु, अवरॆल्लरू ब्रह्मनिाणवन्नु हॊंदुवरॆंदु हेळु ट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+249. Sri Sankara glosses' arama' as krida', sport  
+250. The essential qualities of the self like freedom from sin, knowledge and bliss stimulate discussions and writings which give happiness like sport (TC)  
+251 Becoming the brahman' here refers to freedom from the delusion of identifying the self with the body and the realisation of the true nature of the solf in the fullness of its knowledge and other qualities  
+252 TC contrasts another commentary which glosses' nirvana' as santi', or peace  
+253. To the yogin incntioned in this verse, the self is the object of enjoyment, the place of onjoyment and the auxiliary instruments of enjoyment (T()  
+254 Sri Sankara glosses draidha as doubt and Sri Madhya as doubt or misapprehension'  
+255. The details of the moral and spiritual exorcises for attaining success in the vision of equality have been unfolded in successive stages from V 20 onwards. In this verse, the heart of the matter-devotion to the welfare of all beings-is expounded (7' C)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The one who giving up external experiences 'finds and has joy within' i.e. has his self itself as a pleasure-garden - happiness increases by the bliss, knowledge etc of the self- such a person fits
+</details>
 </details>
 
 **स ब्रह्म-भूतो योगी ब्रह्म-निर्वाणम्** आत्मानुभव-सुखं प्राप्नोति।
@@ -198,6 +232,11 @@ a person of such a description is the Yogin, who 'having become the Brahman (the
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ई ऋषिगळु सभूत हिते रताः ऎंदु हेळल्पट्टरु. हीगॆ तन्न हागॆ इतररन्नू नोडतक्क परमधर्मरहस्यवॆंदु पंचमवेदवन्नु बरॆद परम महर्षियिंद हेळल्पट्टिरुत्तदॆ.-“श्रयतां धर सत्वं श्रुत्वा, च व्यवधा रतां। आत्मनः प्रतिकूलानि परेषां न समाचरेत्” इदीग धर्मद पराकाष्ठॆयागि समस्तवु, अदन्नु लालिसि केळॊय्या, केळिद नंतर मनस्सिनल्लि चॆन्नागि ज्ञापकदल्लिडु, एनॆंदरॆ निनगॆ यावुदु प्रतिकूलवादवो अदन्नु मात्र इतरर विषयदल्लू आचरिसबेड.” हीगॆ प्रतिकूलवल्लदे इरुवदु मात्रवे अल्लदॆ तनगॆ साध्यवादष्टु अवरिगॆ उपकारवन्नू माडोणवू कूड इद्दरॆ अदु सर्व भूत हितत्ववॆंदु हेळिसिकॊळ्ळुत्तदॆ. परोपकारवु सर्वॆश्वरनिगॆ परमहितवु. आदुदरिंद तानु तुंबा प्रीतनागुवनॆंदु “कथंचिदुपकारेण कृते केन तुष्यति” ऎंब महर्षिय वाक्यदल्लि परम पुरुषनिगॆ माडुव उपकारमात्रवे उपकारवल्लवु; तदीयरिगू मुख्यवागि माडुव उपकारवू परम पुरुषनु तनगागि माडल्पट्टि तॆंदे भाविसुवनॆंब भाववु, तनगॆ एनन्नु माडिदरॆ हितवा गुत्तदो, अंथाद्दन्ने इतर प्राणिगळिगू माडतक्कद्दु. इदरिंद सर्वॆश्वरनु प्रीतनागुवनु ऎंब भाववु. अंतवरिगॆ आतन अनुग्रहदिंद परिशुद्धात्म स्वरूप प्राप्तियुंटागुत्तदॆंब भाववु. ब्रह्म शब्दवु ई ग्रंथदल्लि इतर अर्थगळाद प्रकृति, वेद, परह्मवॆंब अर्थगळल्लि उपयोगिसल्पट्टिद्दरू, अनेक कडॆगळल्लि प्रकृति वियुक्तनाद जीवात्मनन्ने बोधिसुत्तदॆंब अंशवन्नु मनस्सिनल्लिड तक्कद्दागिरुत्तदॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+the description of a Yogin, who becoming Brahman (the self) achieves Its bliss (24).
 </details>
 </details>
 </details>

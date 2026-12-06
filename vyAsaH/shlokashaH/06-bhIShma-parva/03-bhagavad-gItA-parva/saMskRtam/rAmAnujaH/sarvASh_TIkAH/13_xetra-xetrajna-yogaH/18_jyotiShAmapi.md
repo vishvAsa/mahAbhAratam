@@ -45,6 +45,18 @@ This (self) alone is the 'light' which illuminates things like the sun, a lamp, 
 
 विरोधि संतमस निरसन मात्रं कुश्वते विषयक्कू चक्षुरियक्कू इरुव संबंधक्कॆ विरोधवाद गाडांधकार मात्रवन्ने निरसन माडुत्तदॆ. तावन्मात्रेण तेषां प्रकाशकत्व-अष्टु मात्रदिंदले अवुगळिगॆ प्रकाश पडिसुव शक्तियु ईधर भूतज्ञानवाद महत्ताद दीपद महिमॆयु हागल्लवु. इंद्रिय संयोगद आव श्यकतॆ इल्लदेने ऎल्लवू आत्माविगॆ प्रकाशकवागुवहागॆ माडिकॊळ्ळुत्तदॆ; मत्तु विष यक्कनमगू ईग गोडॆ मॊदलादवु इद्दु दादरॆ विषयवु प्रकाशवागुवदिल्लवु; आत्मन परिशुद्धदॆसॆयल्लि हागल्लवु; मध्यॆ याव तडॆयिद्दरू बेधिसिकॊंडुहोगि अदन्नु साक्षात्करिसुवशक्तियु, ई आत्माविन धरभूतज्ञानक्कॆ उंटु ऎंब भाववु; आदुदरिंद आत्माविनज्ञानधरवु समस्तवन्नू व्यापिसि आत्माविगॆ तिळिसुव शक्तियुं टॆंदु हेळिदंतायितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17. This (self), the light even of light-giving objects, ss said to be other than matter. It is to be known as knowledge. It is to be attained through (the means of) knowledge Its present with a special relationship in the hearts of all.
+
+This (self) alone is the light, the illuminer even of light-giving objects like the sun, the lamp, the gem, etc What causes the lamp, the sun, and such other things to shine is only knowledge which is the effulgent light of the self But the lamp and such other flight- giving) things merely bring about the destruction of the universal darkness" that stands in the way of the contact between the sense (of vision) and its objects. To this extent alone is their illuminating power
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Though undivided being integral like space, It appears divided among beings; this self is the supporter of beings; it devours and causes generation.
+</details>
 </details>
 
 **तमसः परम् उच्यते** -- तमः-शब्दः सूक्ष्मावस्थ-प्रकृति-वचनः;  
@@ -78,6 +90,16 @@ This is said to be beyond Tamas (darkness). The term Tamas denotes Prakrti in it
 
 आदरॆ इल्लि सत्व प्रकाशकवॆंदुहेळदॆ, ज्योतिषां ऎंदु मुख्यवागि तेजोरूपद्रव्यवन्नु हेळिदुदरभिप्रायवेनॆंदरॆ, अवुगळे प्रकाश वादवुगळादरॆ मिक्कॆल्लवू प्रकाशवे ऎंबुदु कैमुतिक न्यायसिद्धवॆंबुदुतोरिबरु इदॆ तमसः पर मुच्यते ऎंबल्लि तमश्यब्दवु, सूक्ष्मावस्थ प्रकृति वचनः- सूक्ष्मा वस्थॆयल्लिरुव प्रकृतियन्नु बोधिसुवंताद्दु, आदुदरिंद प्रकृतेः पर मुच्यते इत्यर्थः- प्रकृतियाद क्षेत्रक्किंतलू बेरॆयाद क्षेत्रज्ञनाद आता श्रेष्ठवादुदुऎंदु उपनिषत्तुगळल्लि हेळल्पट्टिरुत्तदॆ ऎंबर्थवु. हिंदॆ ज्योति शब्द साहचय्यदिंद तमस्सॆ॰दरॆ अंधकारवॆंदु अर्थ माडतक्कद्दल्लवु. एकॆंदरॆ अर्थवु आग निस्सारवामदागुवदरिंद; तमश्यब्दक्कॆ प्रकृति ऎंबर्थवु श्रुतिगळ ल्लुंटो ऎंदरॆ-यस्य तमशरीरम्” (बृ.५.७,१३) “तम आसीत् तमसा गूढ म प्रकेतव” (अष्ट, ३. पू ८. अनु ९, ८) यदात मस्त” (श्वेत ४-१८) “तमो देवे एकीभवति” (सुबा २३९) “आसीदिदं तमो भू तम् (मनु. १, ६) हीगॆ अनेक श्रुति स्मृति प्रमाणगळल्लि मूल प्रकृतियु बोधितवु. परत्ववु आत्मनिगॆ हेगॆ ऎंबुदु हिंदॆ अनेक श्लोकगळल्लि उपपादि तवु. ज्ञातृत्व, भोक्तित्व देहद सत्व प्रवृत्तिगू हेतुत्व, इवे मॊदलादवु गळि॰द श्रेष्टवु वेद्यवु. ई कारणगळिंदले इदु विद्दि मेपरां ऎंदु परा प्रकृतियॆंदु हेळल्पट्टितु. “निर्गुणः प्रकृतेः परः” ई जीवात्मनु प्रकृतिय हेयगुणरहितनागिरुवदरिंद प्रकृतिगिंतलू श्रेष्ठनादवनु ; अथवा बेरॆयाद वनु अथवा ज्ञातृत्व भोत्वगळिरुवदरिंद श्रेष्ठनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It is said to be other than matter (or tamas) The word, 'tamas', describes the prakṛts in its subtle state The meaning is that it (the self) is said to be other than (or superior to) the prakrts Hence it 18 to be known as knowledge. that is, to be known as being solely of the form of knowledge This (solf) is also to be attained through (the means of) knowledge. The meaning is that it 18 to be attained by the means of knowledge, such as freedom from arrogance already described. It is present with a special relationship in the hearts of all 673 that 18, it 18 particularly placed, present in the hearts of all beings like men and others
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The self alone is 'light' but unlike a lamp which eliminates the darkness between 'eyes' and its subject and hence limited, the effulgence of the self transcends beyond darkness, Tamas, which represents Prakriti in its subtle state - i.e. self transcends Prakriti.
+</details>
 </details>
 
 अतो **ज्ञानं ज्ञेयं** -- ज्ञानैकाकारम् इति ज्ञेयं;  
@@ -93,6 +115,11 @@ Therefore, It is to be comprehended as knowledge, i.e., to be understood as of t
 
 एतेन जड-वैलक्षण्यं विवक्षितम् इत्य् अभिप्रायेणाह -- **अत** इति।  
 पूर्ववद् वैधर्म्यानुसन्धान-शक्यतायां ज्ञेय-शब्दस्य तात्पर्यम्, अन्यथा पौनरुक्त्याद् इत्य् अभिप्रायेणाह -- **ज्ञानैकाकारम् इति ज्ञेयम्** इति।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It (self), which can be grasped by knowledge, is a form of Knowledge Itself.
 </details>
 </details>
 
@@ -116,6 +143,11 @@ It is attainable by means of knowledge - such as modesty etc., already described
 हीगॆ जडक्किंत वैलक्षण्यवु हेळल्पट्टितॆंब भावदिंद अतः ऎंदारंभिसि हेळुत्तारॆ-अतःज्ञानं यं आदुदरिंद आत्म तत्ववु ज्ञानस्वरूपवॆंदु तिळियल्पडतक्कद्दु ; ऎंदरॆ ज्ञानै का कारमित्यर्थ8 - ज्ञानवे मुख्यवाद आकारवुळ्ळद्दॆंदु भाविसतक्कद्दु. स्वरूपवू
 
 स्वभाववू ऎल्ला ज्ञानवॆंब भाववु. तच्च - आ आत्म तत्ववन्नादरो, ज्ञान गम्यं ऎंदरॆ अमानित्यादिभि र्ज्ञान साधनैरुति प्राप्य मित्यर्थः - मेलॆ आत्म यावात्म ज्ञानक्कॆ साधनगळाद अमानित्यादि गुणगळिंद प्राप्यनु ऎंब भाववु, शास्त्र जन्य ज्ञानद मूलक प्राप्यनु ऎंबुदु तात्पर्यवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It is achievable through Knowledge-like modesty etc. already spoken of.
 </details>
 </details>
 
@@ -141,6 +173,18 @@ It is present in the heart of all, i.e., It is specially settled, or present in 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ई अणु वागि ज्ञानस्वरूपनागि विभुवाद ज्ञानवुळ्ळ ई आत्मनु क्षेत्रद याव प्रदेशदल्लि द्दानॆ ऎंब विषयदल्लि हृदिसर्वस्य विष्ठितम् ऎंदरॆ सर्वस्य मनुष्या दे हृदि निश्लेषणा वतम् ऎंदरॆ सन्निहितव - समस्त मनुष्यरे मॊदलाद वरु, इदरिंद देव तिर्यगादिगळू सूचितवु, इवरुगळ हृदयदल्लि मुख्यवागि इरुवंताद्दु, तनगॆ भोक्तित्व रूपदल्ल, देहक्कॆ सत्ता स्थिति नियमनादिग ळिगू हेतुभूतवागिरुवदे विशेषेण आवस्थान ऎंदु तिळियतक्कद्दु, हृदय दल्लि आताविद्दरॆ, कालन्नु चेळु कच्चिदरॆ आत्मा दुःखानुभववन्नु माडुत्तदल्ला अदु हेगॆ ? ऎंदरॆ धर्म भूत ज्ञानद्वारा देहद ऎल्ला भागगळल्लू व्याप्ति युंटॆंदु तिळियतक्कद्दु. ई अभिप्रायवन्नू तिळिसुवदक्कागि विष्ठितम् ऎंब प्रयोगवू, विषावस्थिकं ऎंब भाग्यवू, कृतुंडरीकवन्नु ई अणु वाद आत्माविगॆ होलिसिदरॆ अदु बहुदॊड्डदु, ऎल्लि इदॆ?ऎंदरॆ इल्लि ऎंदु गुर्तिसि हेळुवदु साध्यविल्लदुदरिंद अव स्थितम् ऎंदरॆ सन्निहितम् ऎंदु भाष्यवु. अदर सान्निध्यवु हृदय प्रदेशद ऒंदु कडॆयल्लि ऎंदु उपदेशिसिरुत्तारॆ. धरि ज्ञानक्कू धर्मवाद ज्ञानक्कू एनु व्यत्यासवॆंदु केळबहुदु. ऎरडु द्रव्यगळू स्वयं प्रकाशवादरू, धरियु यावुदर सहायवू इल्लदॆ एकत्व, अनुकूलत्व प्रत्यक्ष्यवॆंदरॆ तनगॆ तानेभासमानवागिरुवदु इवुगळन्नु ग्रहिसुव शक्तियुंटु; इदन्नु प्रमातृत्ववॆंदु शास्त्रज्ञरु हेळुवरु. इदु धर्मभूत ज्ञानक्किल्लवु, ऎंदरॆ धर्मभूतज्ञानवु तनगॆ ताने प्रकाशिसुवदिल्लवु, आत्माविगॆ प्रकाशिसुत्तदॆंब भाववु, ॥१७॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+672 This is santan asa, the darkness which would proval universally in the absence of light Darkness is the absence of light The theory of visual perception here implied is this In the presence of light, a kind of aura called Alobs travels from the eye to the object seen. When the aloka meets the object, there in contact (eammikarpa) between the organ of sense and its object and perception results  
+673 The presence of the self in the heart as the experiencer is the special relationship: or it is present itself in the heart, while it pervades the rest of the body through its attribute of knowledge (T. 0.). Verne 19].
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It is situated in the heart of all - this aspect is specially established i. e. it is present in the hearts of beings like men (17).
 </details>
 </details>
 </details>

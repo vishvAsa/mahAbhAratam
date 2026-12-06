@@ -51,6 +51,22 @@ Those who 'do not know the whole truth' are those persons who are trying for the
 
 आत्मनः - तन्न आत्माविन, आकर्तृत्व मनुसंधानः - अकर्तृत्ववन्नु अनु स॰धानमाडि नवनागि, कर्मयोगवे आत्मवलोकनॆ - आत्मसाक्षात्कार विष यदल्लि, निरपेक्ष साधनमिति - इवु यावुदरपेक्षॆ इल्लदॆ साधनवॆंबदागि, दरयित्वा - तोरिसि, तान कृविद - आ आत्मजा नविल्लदवरन्नु, जोषये दित्यर्थ8 - कर्मयोगवन्ने प्रीतिसुवहागॆ माडतक्कद्दु ऎंब तात्पर्यवु. ई श्लोकदिंदलू हिंदिन श्लोकगळिंदलू तोरिबरुव ऒट्ट तात्पर्यवन्नु ई वाक्यदिंद व क्षगॊळिसिदरु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+29 Those who are led astray by the qunas of prakrts get attached to the actions done by the gunas He who knows the whole (truth) should not cause those dull persons who do not know the whole to move away (from karma-yoga)
+
+Those who do not know the whole truth are those who are striving to see the self and are led astray about the nature of the self as it is by the gunas of the prahrt on account of their contact with the prakrti, they become attached to the actions done by the gunas-that, 18, only to religious rites (constituting karma-yoga) and not to the real nature of the self which is different from it (e, the prakrt) Therefore, for the reason that they are not able to practice jñana-yoga, their quali- fication is only for karma-yoga One who knows the whole truth should not, by himself remaining engaged in jana-yoga, cause such men who are dull-witted and who do not know the whole to move away Those dull men who follow the practices of a great man, when they see him risen above karma-yoga, will have their minds led away from karma-yoga Therefore, the great man, while himself staying in karma-yoga, should, through his knowledge of the true nature of the self, meditate on the self not being the agent, and by showing that karma-yoga by itself is an independent means for seeing the self, satisfy those who do not know the whole (truth) This is the meaning
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (3.29):** Deluded by the Gunas of Prakriti, they are attached to those actions of the Gunas, but he who knows the whole truth should not unsettle the ignorant who do not know the whole truth.
+
+Gunakarma vibhaagayoḥ' meaning that the one who knows on the one hand the division of Gunas into satthva etc as also that of their respective functioning, realises that the Gunas like Satthva etc operate on their own products (Karmas), and is convinced that 'I (he is) am not the doer'.
+
+Those persons who not, knowing the whole truth, and 'deluded about the nature of the self' and being involved in Prakriti are not aware that actions proceed from its Gunas - that is, they are attached to actions of Karma Yoga and hence qualified for it. But a practitioner
+</details>
 </details>
 
 **गुण-कर्मसु** क्रियास्व् एव **सज्जन्ते**  
@@ -158,6 +174,11 @@ Thus, the great man, should himself remain established in Karma Yoga, while havi
 
 स्वरूप प्रयुक्त मिदं कर्तृत्व, अपितु गुण संपर्ककृति मिति प्राप्राप्राप्त विवेकन गुण कृतम् -- इत्यनुसंधानम्, ॥२९॥
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+the self, free from desire and selfishness, fight with the heat of excitement abated.
+</details>
 </details>
 
 > कर्म-योग एव आत्मावलोकने निरपेक्ष-साधनम्  
@@ -210,6 +231,11 @@ What is told as न विचालयेत् is included in ‘जोषय�
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 एवंभूर्ता-इंतह, र्ता मंर्दा-आ अल्पज राद, अकृत विदः - सरियाद आत्मज्ञानविल्लदवरु, स्वयं ज्ञानयोगाव नेन - तावे ज्ञानयोगदल्लिरुवदरिंद, न विचालयेत् कदलिसकूडदु ऎंदरॆ बुद्धिचांचल्यवन्नुंटुमाडकूडदु. अवरु मंदा अवरु मंदाळि - ऎंदु हेळल्पट्टितु, याव संदर्भदिंद मंदमतिगळॆंदरॆ हेळुत्तारॆ. तावे स्वतंत्रिसि तिळियुव सामर्थ्यवु अवरिगिल्लद द श्रेष्ठर आचारवन्नु अनुवर्तिसि नडॆयतक्कवरु ; एकॆंदरॆ अवरिगॆ आचारवन्नु तावे निर्णयिसिकॊळ्ळुव शक्तियू इल्लवु, इतररु नडॆ युवदन्नु सरियागि ग्रहिसुव शक्तियू यिल्लवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The superiority of this (karma-yoga,) indeed, over jñāna-yoga even for those who are qualified for pñana-yoga has already been stated Hence one who is renowned should follow this (karma-yoga) alone with a view to protect the people
 </details>
 </details>
 
@@ -277,6 +303,28 @@ The अकर्तृत्व told here is not अकरण itself because act
 बेकॆंब भाववु. ते किल - अवरादरो, मंदा8 - मंदमतिगळु अल्पज्ञरु, आकारणदिंदले, श्रेष्ठ जनाचारानुवरिनः - तावे स्वतंत्रिसि तिळिदुकॊळ्ळुवशक्ति यिल्लदुदरिंद श्रेष्ठराद जनगळ आचारानुगुणवागि नडॆयुववरु, करॆयो गादु तं-कर्मयोगवन्नु अनुष्ठिसदॆ बिट्टु बंद, एनं-ई ज्ञानयोगियन्नु, दृष्टा .
 
 गुणेषु - सत्यादिगुणगळि॰द कूडिद प्रकृतियल्लि, कर्तृत्वानुसंधानं चकर्तृ तवुंटॆंबुदर अनुसंधानवादरो, इदम् ई मुंदॆ हेळुव प्रकारवादुदु :- आत्मनः - आत्माविगॆ, इदं कर्तृत्वं - “का शास्त्रार्थवात्” ऎंबदागि शास्त्रदल्लि हेळिरुव कर्तृत्ववु, न स्वरूपप्रयुक्तं - स्वरूपमूलकवादुदल्लवु, ईतन स्वरूपवु अणुव, शरीरविल्लदॆ याव कार्यवन्नू माडलारनादुदरिंद, न स्वरूप प्रयुक्तं - ऎंदु हेळल्पट्टितु, इन्नु यावुदरमूलक उंटादु दॆंदरॆ हेळुत्तारॆ:- असि तु. इन्नु यावुदर मूलकवॆंदरॆ-गुणसंपर्क कृतम् - तनगॆ सत्व रजस्तमो गुणगळ संपर्कदिंद उंटादुदु, प्राचीन कर्ममूलक प्राप्तवागिरुव शरीरदिंद उंटादुदु इति ऎंदु प्राप्ता प्राप्त विवेकेन - अन्वय व्यतिरेक सानंजस्य मूलकवागि, हेगॆंदरॆ, शरीरविद्दरॆ कर्म नडॆयु इदॆ, इदु अन्वयक्रमवु; शरीरविल्लदिद्दरॆ कर्मवु नडॆयुवदिल्लवु; इदु व्यतिरेक क्रमवु, हीगॆ ऎंब भाववु ; अथवा युक्तायुक्त निश्चयमूलकवागि, गुण कृतम् - त्रिगुणवाद प्रकृतियिंदुंटादुदु इति ऎंबदागि, अनुसंधानम् - अनुसंधानवु. प्रकृतियु जडवल्लवे, प्रकृतियु जडवल्लवे, अदरल्लि कर्तृत्वानुसंधान हेगॆ ऎंब मुंदिन श्लोकक्कॆ सण्णतियु एनॆंबुदु ई वाक्यदिंद तोरिबरुत्तदॆ. ई ऎरडू श्लोकक्कू संबंधवन्नेर्पडिसुवदक्कागि ई वाक्यवु हेळल्पट्टितॆंदु ग्रहि सतक्कद्दु. ऒ॰दु कार्यवु नॆरवेरुवदक्कॆ बरी आत्मस्वरूपवु सालदु. अदु शरीरेंद्रिय संबंधगळिगॆ अधीनवु ऎंदु हिंदॆ हेळल्पट्टितु. मुंदॆ परमा त्मन नियमनक्कू अधीनवॆंदु “परात्तु तज्ञते” ऎंब ब्रह्मसूत्रदल्लि हेळुव अभि प्रायवु मुंदॆ उपपादिसल्पडुत्तदॆ. आदुदरिंद ई चेतनन कर मूलक प्राप्तवाद बरानुगुणवाद कर्तृत्ववु, सर्वॆश्वर नियमनानुसार नडॆयुत्तदॆंब अनुसंधानवू इरतक्कद्दु. ई सर्वॆश्वरायत्तवॆंब विषयवु मुंदिन श्लोकदल्लि उपपादिसल्पडुत्तदॆ. हीगॆ ई श्लोकगळिगॆ सज्जतियु बहु स्पुटवागिरुवाग, कॆलवरु ई श्लोकदल्लि ज्ञानिगळु मंदबुद्धिगळन्नु तिद्दलु यत्निस कूडदॆंबभिप्रायवन्न हेळुवरु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The method of performing duties and rituals after ascribing agency to the gunas by ascertaming the essential characteristics of the self as distinct from the prakrte is (thus) taught.141 Contemplation
+
+of agency in regard to the gunas is this fie, is to be understood thus) The agency of the self does not arise from the essential nature of the self, but 18 consequent upon its contact with the gunas
+
+constitutes the Soul of all, by showing that the character of the indi- vidual selves, on account of their constituting the body of the Supreme Person, is that of subservience to Him
+
+**Notes:**  
+142 Hence by discriminating between what is acquired (by means of this contact) and not acquired (m the absence of such contact), it has to be concluded that (this agency) is due to the gunas Now is taught the necessity for the performance of work, after ascribing the agency due to the gunas, to the Supreme Person who  
+141 Its value lies in helping one to distinguish the body from the soul But it is only a half way house to seeing God as the agent of all actions as taught in the next verse  
+142. The agency here discussed is that which lies behind the creation of påpa and punya in the state of samsara The inherent agency of the soul remains even in the state of mokea See S B (II 3 33)  
+143 The Lord, through the qunas, causes the activities of the self in the state of sameira Under SB (II 3 40-41), an attempt is made to reconcile the reality of moral choice with the Brahman being the cause of all things The analogy of a common fund belonging to two persons is used "it is not possible for one of them to make it the property of a stranger without the consent of other" Still," because the consent of the other is brought about by him alone, the fruit thereof accrues to him only" The commandments of the fastras are held to be meaningful because the Lord requires initiative on the part of the self On the question whether the Lord is neutral in regard to the initial effort of the self in regard to any action, there is controversy between the Southern and Northern Schools of Sri Ramanuja's followers
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+of Jnaana Yoga, knowing the complete truth, should not unsettle those practising Karma Yoga as described before. They tend to adopt the behaviour of a Jnaana Yogin transcending Karma Yoga and 'will have their minds shaken from Karma Yoga'. Therefore he should remain established in Karma Yoga knowing 'the true nature of self' and show that Karma Yoga as such is an independent means for 'the vision of the self' and create love amongst them for Karma Yoga. To those practising Jnaana Yoga it has already been shown how Karma Yoga excels Jnaana Yoga and a respected person should follow Karma Yoga as such for the 'good of the world'.
+
+Perceiving the nature of self as different from Prakriti, actions performed by attributing agency to the Gunas (of the Prakriti) and that such agency is not arising from the inherent nature of the self but only due to contact with the Gunas has been taught (29).
 </details>
 </details>
 

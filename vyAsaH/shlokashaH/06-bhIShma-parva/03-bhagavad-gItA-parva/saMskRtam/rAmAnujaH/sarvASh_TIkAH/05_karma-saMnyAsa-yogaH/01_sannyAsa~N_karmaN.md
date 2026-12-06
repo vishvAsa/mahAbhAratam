@@ -30,6 +30,13 @@ title = "01 सन्न्यासङ् कर्मणाम्"
 
 वन्नु मरॆतु प्रश्निसिदनॆंदु हेळबहुदु, उदारिगळादवरादरो, अदन्नॆल्ला ज्ञापकदल्ले इट्टु, ज्ञानयोगद्वार शीघ्रवागि आत्मसाक्षात्कारप्राप्तिये ? इल्लवे कर्मयोगवन्ने माडुत्ता बंदरॆ आत्मसाक्षात्कार प्राप्तियु शीघ्रदल्लि अभि सुत्तदॆये ? ऎंबुदु. आदुदरिंद अर्थवु हेगॆंदरॆ-हे कृष्ण - ई भूमि यल्लिरुव सर्व जेतररिगू सुखवुंट माडबेकॆंदिरुव श्रीकृष्णने, कणां सन्यासं-समंद्रियोपरतिरूपवागि इनिय प्रवृत्तिगळिल्लद आत्मसाक्षात्कार फलदायकवाद ज्ञानयोगवन्नू, ऎंदरॆ द्वितीयाध्यायदल्लि कर्मयोगद बलदिंद ज्ञानयोगाधिकारि यागुवनॆंदू, अदरिंद आत्मसाक्षात्कार उंटागुव दॆंदू, पुनः - ईग नाल्कनॆय अध्यायदल्लि, कणां ऎंबुदन्नु योगं ऎंबुदरॊंदिगू अन्वयिसि, कणां योगं ऎंदु अर्थमाडबहुदु, अथवा योगं - इंद्रिय प्रवृत्तिगळुळ्ळ कर्मयोगवन्ने ऎंदरॆ आ कर्मयोगदिं दले आत्म साक्षात्कार उंटागुवदॆंदू, शंससि - उपदेशिसिरुत्तीरि, एतयो...- ई ऎरडु एध उपायगळल्लि, यत् - यावुदु, एकं - ऒंदु, श्रेयः - आत्मसाक्षात्कार साधकवागि श्रेयस्करवादुदॆंदु, सुनिश्चितं - नीवु निष्करिसुवंथा तत् - आ ऒंदन्नु, मे - शाधिमां ऎंदु निम्मन्नाश्रयिसिद निम्म भक्तनाद ननगॆ, दयविट्टु, ब्रूहि - तिळिसि ऎंदु अर्जुननु प्रार्थिसिदनु. ई अध्या यद नाल्कनॆय श्लोकदल्लि, ई ज्ञानयोग कर्मयोगगळॆरडू ऒंदेयाद आत्मसाक्षात्कार रूपफलवन्नु साधिसिकॊडुत्तदॆ ऎंब भाववु व्यक्तवु, श्रेय ऎंबुदरिंद यावुदु शीघ्रवागियू सुकरवागियू साधिसि कॊडुत्तदो, अदन्नु नीवु निष्कर्षॆयिंद तिळिदिरुविरियादुदरिंद ननगॆ दयविट्टु हेळि ऎंब भाववु. श्रेयः ऎंबुदरिंद यावुदु निमगॆ सकरवागि शीघ्र फलदायकवागि हितवा दुदो अदन्नु तिळिसि ऎंब भाववु तोरिबरुत्तदॆ. हीगॆ प्रश्निसुवदरल्लि अर्जु ननिगॆ संदेहवागलि भ्रमॆयागलि उंटो ऎंदरॆ अवुगळल्लि ई विधवागि आतनिगॆ याव संदेहवागलि भ्रमॆयागलि इल्लवु. तिळियद विषयदल्लि प्रश्नॆयु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID
+
+1 You praise, O Kisna the giving up of works and again (the) yoga (of works) Of these, tell me which one is well ascertained to be preferable
+</details>
 </details>
 
 एतद् उक्तं भवति -- द्वितीये ऽध्याये मुमुक्षोः प्रथमं कर्म-योग एव कार्यः,  
@@ -82,6 +89,30 @@ There can be doubt here: It is not told anywhere that karmayoga is to be given u
 
 सुत्तारॆ : -द्वितीयाध्याये ऎरडनॆय अध्यायदल्लि, मुमुक्ष्म-मोक्षार्थिगॆ, प्रथमं मॊदलु, कर्मयोग एवकार्य-क र्पयोगवे मुख्यवागि अनुष्क यवु ऎंदू, कर्मयोगदिंद, मृदितांतःकरण कषायस्य-मनस्सिन मलगळन्नॆ ल्ला ऎंदरॆ पानगळन्नु कळॆदुकॊंडवनिगॆ,ज्ञानयोगेन आत्मदर्शनं-चि नियो गदिंद आत्मदर्शनवु, कारमिति - माडतक्कद्दॆंदू, प्रतिपाद्य-प्रतिपादिसि, प्रन मूरनॆय मत्तु नाल्कनॆय अध्यायगळल्लि, जानयोगाधिकारदापन्न स्यापि - ज्ञानयोगाधिकारियागलु अर्हनागिरुववनिगू कूड, कर्मनिन जाय सी- कनिष्ठॆये ऎंदरॆ कर्मयोगवे श्रेष्ठवु ऎंदू, सैव आ कनिष्ठॆये, ज्ञान निष्ठा निरपेक्षाज्ञानयोगद अवश्यकतॆ इल्लदेने, आत्म प्राप्तियल्लि, साध नमिति- साधनवॆंदू, कर्मनिष्ठां प्रशंससि - कर्म निष्ठॆयन्नु शाघिसिरुत्तिये इति - ऎंबदागि तात्सरवु. मॊदलु कर्मयोगवे प्रतियॊब्ब मॊक्लार्थिगू कर्तव्यवादुदु, अदरिंद प्रतिबंधक पापगळु कळॆदु होगुत्तवॆ, 'काये कर्मभिः प ततो ज्ञानं प्रवर्तते” ऎंदु हेळिरुव न्यायदल्लि, ज्ञान योगदल्लि पवृत्तियुंटागुत्तदॆ, आग सर्वॆंद्रियोपरतिरूप कर्म सन्यासवु उंटागुत्तदॆ ऎंदु मॊदलु उपदेशिसिदिरि; अनंतर ज्ञानयोगक्कॆ योग्यतॆ इरुव वनू कूड, कर्मयोगवन्ने प्रारंभिसबेकागिरुवदरिंद आ कर्मयोगद महिमॆयिंदलॆ आत्मसाक्षात्कार उंटागुवदरिंद अंतवनिगू कूड कर्मयो गवे श्रेष्ठवॆंदु हेळिदिरि ऎंब तात्पर्यवु हीगॆ श्रेष्ठवॆंदु हेळल्पट्टिदुद रिंदले, शंससि ऎंबुदक्कॆ प श॰ससि ऎ॰दु व्याख्यानमाडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+You praise the giving up of works, that is, jana-yoga, and again, harma-yoga. This 18 whet is said In the second chapter, You have shown that harma-yoga alone should be first practised by the aspirant after moksa and that the vision of the self should be effect- ed by means of jana-yoga by one whose mind has its impurities rubbed off by karma-yoga Agam, in the third and fourth (chapters), You praise the discipline of karma to the effect that the discipline of harma better (than jiana-yoga) even for one who has reached the stage of being qualified for jñāna-yoga, and that as a means for the attainment of the self, it is independent of the discipline of jñāna
+
+There, of those two, jana-yoga and karma-yoga, tell me which alone is well ascertained to be preferable, that is, pre-eminent118 by reason of ease (in practice) and quickness (in bringing about results in the matter of serving as the means for the realisation of the self)
+
+**Notes:**  
+216 This summary of Chapter V 18 based on 8 (9)  
+217 The knowledge referred to here is that arising in the matured state of karma-yoga  
+219. Sri Sankara understands the question here to be from one who regards it his duty to pursue either jana or karma, since both cannot be pursued together and there is no injunction to adopt them at different times.  
+220. The commentary makes it clear that the natya-sannyúsin of this verse should not be taken to be a jana-yog Sri Sankara's view is not different
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna said: you are extolling the renunciation of action the Yoga of knowledge) and then praising Karma Yoga also. Pray tell me for sure which of the two is decidely superior for the ultimate good
+
+Arjuna said: 'You are extolling the renunciation of actions as also the Jnaana Yoga the next moment'.
+
+Objecting to this, he recalls 'in the second chapter, you asked for Karma Yoga to be practised initailly by a mumukshu (aspirant for release) and by means of Jnaana Yoga 'the vision of the self' should be achieved.
+
+In the third and fourth chapters, you extolled that Karma Yoga to be superior to Jnaana Yoga and said that Karma Yoga is an independent means to 'attain self".
+</details>
 </details>
 
 तत्र **एतयोः** ज्ञान-योग--कर्म-योगयोर् आत्म-प्राप्ति-साधन-भावे **यद् एकं** सौकर्याच् छैघ्र्याच् च **श्रेयः** श्रेष्ठम् इति **सुनिश्चितं तन् मे ब्रूहि।**
@@ -120,6 +151,11 @@ Therefore, of these two, Jnana Yoga and Karma Yoga - tell me precisely which by 
 तयोस्सु कल्मसन्या सात् कयो विशिष्यते ॥ शीघ्रवे ऎंब भाववु. इल्लि मूलदल्लिरुवयोग शब्दक्कॆ कर्मयोगवॆंदे अर्थवादनंतर, कर्मणां सन्यासं ऎंबुदरिंद अदर प्रतिद्वंद्वियाद ज्ञान योगवॆंबुदु व्यक्तवादुदरिंद, करण४० सन्यासं ऎंबुदक्कॆ सर्वॆंद्रियोप रतियुळ्ळ, ज्ञान योगं ऎंदु न्यानमाडल्पट्टितु. सन्यासं कर्मणां ऎ॰बुदर अर्थवन्नु, “द्वितीये ध्याये मुम8 प्रथमं कर्मयोग एव कार्य, कर्मयोगेन मृदितास्त्रः करण कषायस्य ज्ञानयोगेना त्मद र्शनं कार्य मिति प्रतिपाद्य” ऎंबुववरॆगू उपपादिसिरुत्तारॆ. यचॆ यः एतयोरेकं बहि ऎंदु ऎरडु मार्गगळल्लि यावुदॊंदु ऒळ्ळेदु हेळु ऎंदु यावाग केळल्पट्टि तो, प्रश्निसुवनु प्राज्ञनादपक्षदल्लि ऎरडक्कू ऒ॰दे फलवाद पक्षदल्ले यचॆयः ऎंबुदु कूडुत्तदॆये विना अन्यथा इल्लवु. ईग कर्मसन्यासदिंद ऎंदरॆ ज्ञानयोगदिंद आगुव फलवू आत्म साक्षात्कारवु ; कर्मयोगवन्ने ज्ञानयोगनिरपेक्षवागि अनुष्ठिसुवदरिंदलू उंटागुव फलवु आत्म साक्षात्कारवु; आदुदरिंद प्राज्ञनाद अर्जुननिगॆ प्रश्नॆगॆ
 
 अवकाशवु दॊरॆयितु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Now You tell me with certainty which is superior and more effective for obtaining 'the vision of the self' (1).
 </details>
 </details>
 </details>

@@ -29,6 +29,11 @@ title = "11 ये यथा"
 
 भाष्यार्थवु :- देवमनुष्यादिरूपेण - देव मनुष्य मॊदलादरूप दिंद अवतीर - अवतारमाडि, मत्सम श्रयणापेक्षाणां - नन्नन्नु आश्र यिसबेकॆंब अपेक्षॆयिरुव मोक्षार्थिगळ, परित्राणं न केवलं करोमि - सं रक्षणॆयन्नु मात्रवे माडुत्तेनॆ ऎंबुदल्लवु ; अपितु - मत्तेनॆंदरॆ, म मा श्रयणापेक्षा - नन्नन्नु आश्रयिसबेकॆंबपेक्षॆ ु, यथा - ऎंदरॆ, येनप्रका रेण - याव प्रकारदिंद स्वापेक्षानुरूपं तम्म प्रार्थनॆगॆ अनुरूपवागि, मां - नन्न न, सल्प प्रपद्यने - सल्पिसिकॊंडु आश्रयिसुत्तारो ऎंदरॆ नन्नन्नु तम्म मनोरथक्कॆ विषयवागि माडिकॊ॰डु, उपायानुष्ठानवन्नु माडुत्तारो ऎंदरॆ भक्ति मूलकवो प्रपत्ति मूलकवो प्रपदनानुष्ठान माडु
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11 Whoever take refuge in Me howsoever, even so do I favour them 0 Arjuna (Partha) men experience My form in all ways
+</details>
 </details>
 
 **ये** मत्-समाश्रयणापेक्षा  
@@ -71,6 +76,13 @@ Whoever desirous of resorting to Me, in whatever manner they think of Me accordi
 वात्सल्यगळु उंटागि अवरिगॆ अस्वतंत्रनागि नटिसुवनु ऎंब भावदि॰द, भजामि ऎंदु हेळि कॊंडिरुत्तारॆ. इदन्नु तम्म स्नेहितनाद कुचेलनिगॆ माडिद सर्वविध उपचार गळिंद व्यक्तवु. हागॆये रामावतारदल्ल, “अहं ने महात्मानं रामं सत पराक्रमं” ऎंदु हेळिदुदरिंद ब्रह्मवित्ताद विश्वामित्ररन्नु कुरितु श्री रामनु हेळुत्तारॆ: इममुनि शाल किंकर् समुपस्थिति । आज्ञा पय यथेष्टं शासनं करवावकि ” (बालकांड.) यावाग किंकरनॆंदु भाविसि सर्वॆश्वरनन्नु आश्रयिसि परम भक्तनॆनिसिदनो, आग अहं भक्तपराधीन नॆंदु हेळिकॊळ्ळुवनु; अवनु तन्नन्नु यावाग हुडुकलु सिद्धनादनो, आग आ भक्तर ऎदुरिगेनॆ बंद, निल्लुवंतवनु; आदुदरिंद समुपस्थितॆ ऎंदु हेळल्पट्टितु. यावाग वेदशास्त्रद विधि निषेधवाक्यगळु सर्वॆश्वरन आज्ञॆगळागि भाविसि तन्न नाश्रयिसिदनो, आग अंतह भक्तन अपेक्षितगळॆल्ला तनगॆ आज्ञॆयागि भाविसि नडॆसि कॊडुवॆनु; यावाग सर्वॆश्वरन इष्टानुसार भक्तनु नडॆदनो, आग आतन इष्टानुसारवागि नडॆयुवॆनु, आदुदरिंद यथेष्टं ऎंदु हेळल
 
 महानुभावन सौलभ्यवु ईपरियादुदु; आदुदरिंद तां स्तव भजाम्यहं ऎंदु हेळल्पट्टितु. हीगॆ अवतारकालगळल्लि नानाविध मनोरथग ळन्नु मनस्सिनल्लिट्टु तन्नन्नु चेतनरु शरणागति मुखेन आश्रयिसुवरु; अंतवर कोरिकॆगळन्नॆल्ला पूर्तिमाडुत्तेनॆंदु हेळुवदरमूलक तन्न सौलभ्यवन्नु प्रक टिसिरुत्तारॆ. आदुदरिंद भजाम्यहं ऎंबुदक्कॆ सुलभवागि दृग्गोचरनागु वॆनु ऎंब अभिप्रायदिंद मां दर यामि ऎंदु व्याख्यान माडिरुत्तारॆ. गोपिकायरागि हुट्टि तन्ननुभववन्नु प्रार्थिसिदुदरिंद अवरिगॆ अंतह आनंदवन्नु तन्न दर्शनालापालिंगनादिगळ मूलक दयपालिसिरुत्तेनॆ. हागॆ ये मुचुकुंद जांबर्वारवरिगू अवरुगळ अभिलषितानुगुणवागि कोरिकॆग इन्नु नडॆसिकॊट्टिरुत्तेनॆ. इन्नू मालाकार, अक्रूर, उद्दव, कुचेल, भीष्म, विदुरादिगळ प्रार्थनॆयन्नू सल्लिसिरुत्तेनॆ. रामावतारदल्लि गुड, आंजनेय, शबरि, विभीषण, काकादिगळ मनोरथवन्नू पूर्णमाडिरुत्तेनॆंब भाववु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, howsoever they seek Me, even so do I favour them; men seek Me alone, in different ways.
+
+It is not just that I protect those who take recourse to Me, as incarnations gods, men etc. All those who take refuge in Me, however they want i.e. in line with their inclinations, I reveal myself to them as desired by them.
 </details>
 </details>
 
@@ -242,6 +254,23 @@ So the manifestations of Lord are all real. The sources which establish HIS divi
 गळिंदुंटागद (२) इल्लि साध्यद मूलकवू दोषगळुंटागुत्तवॆ; वस्तुतः जन्मगळिल्ल वॆंदरॆ (1) कर्मगळि॰दुंटाद जन्मादिगळिल्लवॆंबर्थवे अथवा (2) कर्म जन्मादिगळिल्लवॆंबर्थवो, अथवा (3) ऎरडु अल्लद जन्मादि गळिल्लवॆंबर्थ ऎंदु ऎंदु केळबेकागुत्तदॆ. मॊदलनॆय विकल्पदल्लि कर्म कृत जन्मविल्लवॆंबुदु सिद्धवादुदरिंद सिद्धसाधन दोषवुंटागुत्तदॆ. ऎरड नॆय विकल्पदल्लि अकर्मवश्यनादुदरिंद ऎंब हेतुवु अप्रयोजकवागुत्तदॆ; हेगॆंदरॆ अकर्मवश्यनागिद्दरू अप्राकृत जन्मएरबहुदष्टॆ, हीगॆ आगलू दोष तप्पिद्दल्लवु. मूरनॆय विकल्पदल्लि मुक्तनहागॆ ऎंब दृष्टांतदल्लि साध्यवाद जन्म रहितत्ववु इल्लवागुत्तदॆ. एकॆंदरॆ श्रुतियल्लि मुक्तनिगॆ अप्राकृत शरीर परि ग्रह उंटॆंबुदु “सतत्र परैति जक्षर्ड रममाण” (छां. ८. १२. ३) ऎंदरॆ सः - आ मुक्तनु, तत्र - आ उत्तम पुरुषनल्लि, पति - सुत्तलू संच रिसुत्तानॆ, अनुभविसुत्तानॆ हेगॆंदरॆ जक्षत् - समस्त भोगगळन्नु अनुभविसु तलू, क्रीडिसुत्तलू, रमिसुत्तलू संचरिसुवनॆंदुहेळिरुवदरिंद सिद्दवु. मत्तु “सएकधाभव इत्यादि छांदोग्यवु मुक्तनिगॆ शरीर उंटॆंदु साधिसुत्तदॆ. ई बाधक्कागि मुक्तनन्नू पक्षदल्ले सेरिसिदरॆ दृष्टांतवु यावुदु ऎंदु केळबेकागु तदॆ. घटादियु कर्म रहितवागियू जन्मादिगळिल्लदॆयू इरुवदरिंद घटा दिये दृष्टांतवॆंदरॆ, आग अकर्म वशृत्वरूप हेतुवु अचेनत्ववॆंब उपाधि यिंद कूडिदंतागुत्तदॆ. आदुदरिंद दृष्टांतवु अचेतनवागिरलु साध्यविल्लव हीगॆ अकर्मवश्यतवॆंब हेतुविनल्लि दोषविरुवदरिंद अदन्नु बिट्टु (२) मत्तॊब्ब ईश्वराज्ञॆगॆ विषयनल्लदुदरिंद ऎंदागलि (६) जन्मकारणगळिल्लदे इरु पदरिंद ऎंदागलि (४) संकुचितवाद जा (ळ) संकुचितवाद ज्ञानस नादुदरिंद ऎंदागलि
 
 (५) साधिसिकॊळ्ळतक्क प्रयोजनवेनू इल्लदुदरिंद ऎंदागलि हेतुगळन्निट्टु कॊंडरू दोषगळु तप्पिद्दल्लवादुदरिंद ई मेलिन अनुमानवु दुष्टवु. ई विष यद तर्कदल्लि विशेष अभिलाषॆयुळ्ळवरु ई श्लोकद तात्पर्य चंद्रिकॆयन्नु अवलोकिसबहुदु. आदरॆ “परित्राणायसाधनां” ऎंब श्लोकदल्लि अवतार प्रयोजनगळु मूरु उंटॆंदु हेळिदरॆ, सर्वॆश्वरनु अवाप्त समस्तकाम नागिरुवाग आतनिगॆ अवु हेगॆ प्रयोजनगळु ऎंदु आक्षेपिसिदरॆ अवु अवनिगेनू प्रयोजनगळल्लदॆ इतर चेतनरिगॆ प्रयोजनवागबहुदु ; हीगॆ अवरिगॆ हितव न्नुंटुमाडुवदे ई करुणासागरनिगॆ कत्रव्यवागि, अदन्नु तन्न प्रयोजनवागि भाविसुवनादुदरिंद, अवाप्त समस्त कामत्वक्कॆ एनॊंदू हानियिल्लवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Not merely do I bestow protection on those who wish to seek refuge in Me by incarnating in the forms of gods, men etc But also, whoever, desirous of taking refuge in Me, howsoever', in whatever manner, conceiving of Me in accordance with their own desires, take refuge in Me, that is, resort to Me I render them favour even so, that is, in the manner desired by them (The meaning is that) I show Myself (to them) Why say more here! All men are desirous of following Me They keep on experiencing, with their own eyes and other organs of sense in all ways, that is, in every manner desired by them, My form (wartman), that is, all My essential character, even though it is beyond the range of speech and thought of the yogins?
+
+Now, after finishing the topic (relating to divine incarnation), inci- dentally brought up (by Arjuna's question in IV 4)181 and in order to teach the manner in which there arises to harnus-yoga the form of jñāna. Ho (Sri Kisna) proceeds to speak of the difficulty of finding persons who are qualified for such a kind of karma-yoga
+
+**Notes:**  
+180 The second line of IV 11 is identical with the second line of III 23 There it has been rendered as men will follow My path, O son of Pitha (Arjuna), in every respect The context there makes clear that the reference 18 to the course of conduct of Sri Krsna as an example to others Here, however Sri Ramanuja feels the context to be different The bhajana of worshippers by the Lord mentioned in the first line can only be His graciously making it easy for them to see Him In the circumstances, therefore, wartman' in the second line cannot mean path or oven course of conduct Figuratively it has to refer to avabhara', which includes here the Lord's own distinctive form, His activities, His easy accessibility, etc The experiencing of the form of the Lord in various ways refers not merely to different types of relationship with His incarnation as Sri Krsna It comprehends also the worship of God in images His transcendent form becomes perceptible there for the benefit of His worshippers (7' (') Sri Sankara takes the stanza to teach that the Lord bestows His grace on men by granting them the things they desire, in accordance with the ways by which and the motives with which they seek Him Anandagiri explains that, whether it be for selfish ends or for emancipation, every one follows the path of the Lord- the path of Larma or that of 3 ana 181 7 (explains at length how the doubts behind Arjuna's question in IV 4 have been met The Lord takes up the body in incarnation, not out of compulsion, but because of His own desire and as sport It is supernatural and free from the blemishes of matter The purpose of incarnation 18 to protect the good and protection involves showing them His form All this On the basis of the fore going, the syllogisms given has scriptural sanotion in Note 168 can be shown to be fallacious
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Why talk more!
+
+All those having the express wish of following Me, do experience My form in whatever way they wished and with their own eyes and other sense organs (11).
 </details>
 </details>
 

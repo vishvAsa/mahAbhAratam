@@ -56,6 +56,11 @@ Now, if you are unable to focus your mind immediately on Me in deep meditation, 
 
 योगेन - क्लिप्तकालगळल्लि, पुनः पुनः प्रतिदिनवू माडुव अभ्यासरूप वाद योगदिंद, उपासनॆयिंद, अभ्यास माडुवदु हेगॆ ? ऎंदरॆ मन सृन्नु स्वल्प काल परम पुरुषन दिव्यमङ्गळ विग्रहद ध्यानदल्लिट्टरॆ अदु बेरॆ कडॆगॆ होगद हागॆ परमपुरुषन कल्याणगुणगळ स्मृतियिंद अल्ले स्वल्प काल स्थिरवागि निल्लुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+9 If now you are unable to fix your mind on Me in profound contemplation, then seek (lit unsh) to attain Me, O Arjuna (Dhananjaya), by the practice of repetition
+</details>
 </details>
 
 स्वाभाविकानवधिकातिशय-सौन्दर्य-सौशील्य-सौहार्द-वात्सल्य-कारुण्य-माधुर्य-गाम्भीर्यौदार्य-शौर्य-वीर्य-पराक्रम-सर्वज्ञत्व-सत्य-कामत्व-सत्य-सङ्कल्पत्व-सर्वेश्वरत्व-सकल-कारणत्वाद्य्-असङ्ख्येय-कल्याण-गुण-सागरे निखिल-हेय-प्रत्यनीके **मयि**  
@@ -126,6 +131,16 @@ Each and every quality of Bhagavan attracts the mind. The auspicious qualities o
 हिंदॆये हेळल्पट्टिरुत्तदॆ. गी. ६. ३५ रल्लि “ असंशयं महाबाहो मनो दुग्रहं चलम् । अभ्यासेनतु कौन्सॆय वैराग्यण च गृह्यते” ऎंदू मत्तु ८-८रल्लि “ अभ्यासयोगयुक्तन चेतसानान्य गामिना” ऎंदू हेळ ल्पट्टिरुत्तदॆ. इदरिंद चित्र समाधानक्कॆ अभ्यासयोगवू विषयगळल्लि प्रवर्ति सिदहागॆ वैराग्यवू ऎरडू आवश्यकवॆंदु हेळिदंतायितु. अभ्यासरूप योगवु कै गूडुवदक्कॆ ऐकांत्यवु मुख्यवु. “कीरिटनं गदिनं चक्रहस्तं” ऎंब श्लोकदल्लि हेळिरुव हागॆ ऒंदु दिव्य मङ्गळ विग्रहरूपद आलंबनवु प्रथमतः अत्यावश्यकवॆंब भाववु तोरिबरुत्तदॆ. शुभाश्रयवु आत्मगुणगळिंदलू देह गुणगळिंदलू युक्तवागि, आश्रि तोपयुक्तवागि ध्यानार्हवागिरबेकु. अदक्का गिये भांदोग्यद अष्टम प्रपाठकदल्लि “ अथ यदिदर्म ब्रह्मपुरे दहरं पुंडरीकं वेश दहरोस्मिन्ननराकाश सस्मिन्य दनस्तद नैष्टं तद्वान विजिज्ञासितव्यमिति” ब्रह्मपुरवाद उपासकन देहदल्लि हृदयद दहर पुंडरीक ऎंबुदे ऒंदु आयतनवु ; अदरल्लि आकाश शब्द वाच्यनागि तेजोमयनाद परमात्मनिद्दानॆ; आतनू आतनल्लिरुव कल्याणगुणगळू सह उपासिसतक्कवु ऎंदु हेळल्पट्टिरुत्तदॆ. हागॆये तैत्तरीयदल्लि “दहरं विषं परवेश भूतं यत्पुंडरीकं परमध्य संस्थं तत्रापि दहरं गगनं विशोकं तस्मिन्य दंत दुपासितव्यं” ऎंदु इदे अभिप्रायवे हेळल्पट्टिरुत्तदॆ. ई श्रुत्यर्थ गळन्नु मनस्सिनल्लिये अभ्यासयोगक्कॆ ऒंदु कमनीय विग्रहवू अदन्नु हॊंदि रुव परमात्मनु हेय प्रत्यनीकनागियू कल्याण गुणाकरनागियू इरबेकॆंदु तिळिसुवदक्कागियू, मत्तु मूलद मयि ऎंब पद व्याख्यानवागियू, आतन आत्मगुण मत्तु आश्रि तोपयुक्त गुण, इवुगळन्नॆल्ला विस्तरवागि तिळिसिरुत्तारॆ.
 
 इंतह मूर्तियल्लि मनस्सन्निट्टरॆ, ऐकांत्यवू दॊरॆतु, चित्र समाधानवु लभि सुत्तदॆ ऎंब भाववु ॥ ९ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+If now, at once you are unable to fix steadily your mind on Me in profound contemplation, then seek to ittam Me by the practice of repetition 59: That is, seek to attain Me, after getting, through the repeated practice of remembrance, full of exceeding love, concen- tration of mind steadily on Me, who am the ocean of innumerable qualities arising from My own nature, like beauty, affability, friendlı- ness, parental affection, compassion, sweetness, majesty, magnanimity, heroism, valour, overwhelming might, omniscience, the ability to satisfy all desires the capacity to will the truth, sovereignty over all, the quality of being the cause of all,598 etc, each of which is of unbounded excellence, and who am opposed to all that is evil
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In case you are right away unable to concentrate your mind on Me, then endeavour to reach Me by practising repitition of remembrance (Abhyaasa Yoga): fix your mind with immense love remembering My unlimited auspicious attributes like saundarya, sausheelya (approachability), sauhardha (friendliness), vaatsalya, kaarunya, maadhurya, gambheerya, Audaarya, shaurya (heroism), veerya (valour), paraakrama (might), omniscience, freedom from wants, sarveshvarathva, Primal cause etc and and evil-free (9).
 </details>
 </details>
 </details>

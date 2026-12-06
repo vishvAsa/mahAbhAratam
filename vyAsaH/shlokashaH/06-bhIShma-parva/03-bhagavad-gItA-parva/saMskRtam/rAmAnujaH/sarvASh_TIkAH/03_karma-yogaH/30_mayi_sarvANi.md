@@ -84,6 +84,18 @@ Gist: Offer all the actions, their fruits and ownership to the ME, the Lord who 
 
 याव कर्मगळे आगलि हेगॆ उंटागुवुवु ? ऎंदरॆ ई चेतनन सादिगळेनो आवश्यकवादरू, परम पुरुषन सल्पविल्लदॆ नडॆयुवदिल्लवादुदरिंद ई अर्थवु शारीरक सूत्रवाद “परात्तु तच्चुते”(शारी, २. ३. ४०)ऎंबल्लि उपपादितवागि आतनिगॆ अधीनवागि ऎल्लवू नडॆयुवदरिंद, अंतह तत्त्ववित्तादरो, सर्वॆश्वर नाद नन्न आराधनारूपवादुदु ई कर्मगळॆंदु भाविसि, नन्नल्ले समर्पिसु वनु ऎंदु उपदेशिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+30 Making over all actions to Me with a mind devoted to the self, free from desire and selfishness, fight without (the) fever (of desire and anxiety)
+
+Perform all prescribed duties such as war, free from desne and selfishness and without (the) fever (of desire and anxiety), making over, with a mind devoted to the self all actions to Me, who am the Lord of all and form the mner soul of all beings "Adhyatmachetas' is that mind which is (fixed m) the self The meaning (of by a mud devoted to the self') is by mms of the knowledge rel tmg to the essential nitur of the self A
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** to Me with your mind focussed on Therefore O Arjuna, dedicating all your
+</details>
 </details>
 
 ॥3.30॥ **मयि** सर्वेश्वरे सर्व-भूतान्तरात्म-भूते  
@@ -129,6 +141,11 @@ Do all prescribed acts such as war etc., (here a duty) free from desire or selfi
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मयि-नन्नल्लि, ऎंदरॆ सश्वरनागियू, सत्वभू ताय्तरात्मभूते- समस्त चिदचित्तुगळन्नू व्यापिसि अवुगळिगॆ अंतरात्मावागियू इरुव नन्नल्लि, इदरिंद सर्वनिय मनवु हेळल्पट्टितु, साणि कराणि-समस्त कर्मगळन्नु ऎंदरॆ चिकीर्षामॊदलाद स्वकीय कर्मगळन्नू मत्तु प्रवृत्ति रूप गुणकृत परायत्त कर्मगळन्नू, अध्यात्मचेतसा-परमात्मनाद नन्नल्लिट्ट मनस्सिनिंद, सन्नस्य - समर्पिसि, निराशीः - फलदल्लि आशॆयिल्लदॆ, निम्मम नानु इदन्नु निर्वहिसि माडिदॆनॆंब ममताशून्यनागि, विगतज्वरः - सुख दॊरॆ युत्तदो दुःख प्राप्तियागुत्तदो ऎंब शामूलक परितापविल्लदवनागि, युद्धादिकं- युद्धवे मॊदलादवुगळाद, अर्जुनन हागॆ क्षत्रियुनागिद्दरॆ धर्म युद्धवन्नू ब्राह्मण वैश्यादिगळागिद्दरॆ अवरिगॆ विधिविहित कर्मगळन्नू ऎंदु तिळिसुवदक्कागि आदि पदवु, सत्वं चोदितं कर समस्तवाद शास्त्रगळल्लि विधिसि रुव कर्मवन्नु, कुरुष्ट - माडु; फलकत्व सण्ण त्यागपूर्वकवागि स्वर्व चित कर्मगळन्नु वडतक्कद्दॆंब तात्पर्यवु ; मुंदॆ अध्यात्म चेतसा ऎंब पददल्लिन अर्थ तात्पर्यगळन्नु व्यक्तपडिसुत्तारॆ :-आत्मनि - परमात्मनल्लि, यचेतः - याव मनस्सु उंटो, तत् - अदु, अध्यात्म चेतस्सॆंदु हेळिसि कॊळ्ळुत्तदॆ; ऎंदरॆ आत्मस्वरूप विषयेण - परमात्मन स्वरूप प्रयुक्त वाद, श्रुतिशतसिद्धन - अनेक श्रुतिप्रमाणगळिंद निश्चयिसल्पट्ट, ज्ञानेने त्यर्थ, ज्ञानदिंद ऎंबर्थवु. श्रुति शत सिद्धवादरॆ, तावु कॆलवु प्रमाणगळ न्नादरू उदाहरिसबेडवे ?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+determined in handreds of Vedic texts'
 </details>
 </details>
 
@@ -188,6 +205,18 @@ Shruti says कर्तारम् – meaning जीवव्यापार�
 
 अणोरणीर्या ऎंदु श्रुतियल्लि हेळिरुवहागॆ अतिसूक्ष्म वस्तुगळन्नू कूड अनुप्रवेशमाडुव सूक्ष्मतरनाद, रुक्काभं -“हिर ण्मयः पुरुषः” ऎंदु श्रुतियल्लि हेळिरुवहागॆ सुवर्णकांतियुळ्ळ, इद रिंद दिव्य मण्णळविग्रहयुक्तनॆंदु हेळल्पट्टितु ; स्व धीगम्यं - स्वप्न स्वप्न ज्ञानक्कॆ समानवाद ज्ञानदिंद हॊंदल्पडुवनाद, तं - अंतह श्रुति प्रसिद्ध नाद, - परंपुरुषं - परमपुरुषनाद नारायणनन्नु, विद्यात् - उपासनॆ माडतक्कद्दु” इत्याद्याः- इवे मॊदलाद प्रमाणगळुंटु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+That this self is to be set into activity by the Supreme Person, 143 that it constitutes His body, and that the Supreme Person is the impel- ler are taught by rute texts like the following "He who has entered within, is the ruler of all things that are born and is the self of all" (Tantt Ar II 21), "Him who has entered inside and is the doer (Ibad III 23), and "He who, dwelling in the self, is within the self, whom the self does not know, whose body is the self and who controls the self from within, He is Your Internal Ruler and Immortal Self” (Madh Brh Up III 722)
+
+(To the same effect) there are also smrti texts like
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Further it will be taught that the said agency attributed to Gunas should ultimately be related to the Supreme Person, the self of all- the nature of individual selves, constituting His body, is one of subservience to that Supreme Person. 'Mayi' meaning, the Lord of all and the inner pervading self of all beings, that I am, do all acts such as war (duties) (free from desire, selfishnss, fear) and dedicate all acts to Me. The mind (manas) which is focussed on the individual self forming the body of the Supreme self is known as 'Aadhyaathma chethas'. The self is actuated by Him as declared by hundreds of Vedic texts: Taittriya Aranyaka - He........ is the ruler of all beings and is the self of all; He who has entered inside and is the doer: Brihadaaranyaka -He who dwelling in the self, is within the self........ controls the self from within..... the ruler and Immortal self. Gita texts 15.15-I am seated in the hearts of all ...18.61 - The Lord lives in the heart of everything. Thus, consider all actions as done by Me, contemplating on the self, constituting My body, as actuated by Me and dedicate them to Me;
+</details>
 </details>
 
 स्मृतयश् च "प्रशासितारं सर्वेषाम्" (मनु॰ 12।122) इत्याद्याः।
@@ -239,6 +268,11 @@ Sri Krsna will say later on: 'And I am seated in the hearts of all; from Me are 
 "मयि सर्वाणि" इत्य् अस्याभिप्राय-व्यञ्जनाय  
 पार्थसारथेर् ईश्वरस्य प्रत्यक्-पराङ्-निर्देशयोर्  
 ईश्वरैक-विषयत्वं दर्शयितुं वचन-द्वयोपादानम्।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+"Him who 18 the ruler of all" (Manu XII 122) (Here also in the Gita) He (Sri Krsna later on) will say And I am seated in the hearts of all,
 </details>
 </details>
 
@@ -295,6 +329,18 @@ And, if one is without desire for fruits, how will he start engaging in karma ev
 (2) LIJ. NI. Ngg. (v) ne. na. nas. (as) ne. nes. an.
 
 गळू, मयॆव क्रियमाणानीति - सर्वॆश्वरनाद नन्निंदले माडल्पडुवु दॆंदु, मयि परमपुरुष - परमपुरुषनाद नन्नल्लि, सन्नस्य - समर्पिसि इदरिंद कर त्वत्यागवु हेळल्पट्टितु, तानि च - आ करगळन्नू कूड, केवलं मदाराधनानीति - केवल ननगॆ आराधनारूपवॆंदु, कृत्वा - माडि, तले निराशीः-आ कर्म फलदल्लि आशारहितनागि, इदरिंद फलत्यागवु उपदेशिसल्पट्टितु, तत एव-आकारणदिंदले, तत्र करणि-आ कर्मदल्लि ममता रहितोभूत्वा इदु मूलद निर्ममो भूत्वा ऎंबुदर अर्थवु, इल्लि ममतात्यागवु बोधित वु यावाग फलदल्लि आशॆयिल्लवोआग ममता रहितनागि, निग तज्ञर संतापरहितनागि, युद्धादिकं कुरुष्ट स्ववर्णोचितवाद युद्धवे मॊदलाद आज्ञा कैर्यग ळन्नु माडु. परमपुरुषने सत्वर शरीरदल्लू इरुववनागि अवरुगळिगॆ आत्मावागि आ कारणदिंद नियावागि तन्न सङ्कल्पदिंद समस्त कर्मगळन्नू माडिसुवनू अल्लदॆ आतने अदरिंद प्रीतनागुवनॆंदु अनुसंधानमाडि, फलवन्नू कर कत्र वन्नू, करदल्लि ममतॆयन्नू, त्यागमाडि, सन्नस्य - निरातंकवागि सर्वॆश्वर नल्लि समर्पिसतक्कद्दॆंदु हेळिदरु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+from Me come memory, knowledge and the faculty of reason " (XV. 15); "The Lord dwells, O Arjuna, in the region of the heart of all beings, causing all the beings that are mounted on the machine (of the body) to revolve (ie., to work) by means of the prakrts (which is under His control and in accordance with its gunas)" (XVIII. 61) Therefore, make over to Me, who am the Supreme Person, all activities, regarding them as being done by Me, by meditating on the self as being of such a nature as to be set into activity by Me only, on account of its being My body And perform them, looking upon them merely as services to Me Becoming free from desire in regard to their fruits and hence free from selfish attachment to the activity therein, perform actions like fighting in the war without the fever (of anxiety)
+
+Constantly bear in mind that the Supreme Person who is the Lord of all and for whose gratification all things exist, gets His own actions done, of His own free will, for the sole purpose of pleasing Himself, by His own means and with the individual self owned by Him as the agent 144 Become free from selfish attachment to the
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+becoming free from desire for fruits / selfishness and devoid of fever from excitement arising from anger. You engage in duties like war.
 </details>
 </details>
 
@@ -387,6 +433,11 @@ Also be free from the feverish concern originating from such thoughts as 'What w
 
 प्राकरणिकं प्रतिषेध्य-ज्वर-विशेष-प्रसङ्गं दर्शयति -- **प्राचीनेत्यादिना**।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+actions Become free also from the mental fever arising from such thoughts as "How will it be with me with an ancient endless accumu- lation of sins, originating from time without beginning?" Follow karma-yoga comfortably, thinking that the Supreme Person Himself, propitiated by actions (performed in this manner) will release (you) from bondage 145
+</details>
 </details>
 
 > परम-पुरुष एव  
@@ -437,6 +488,26 @@ told is nothing but ईश्वरत्व and शेषित्व is पत
 ई श्लोकोपदेशदल्लि कॆलवु शस्त्रागळु तोरबहुदु. हेगॆंदरॆ :-(१) पर मात्मनल्ले करत्ववन्नु अर्पिसिदरॆ युद्धस्य ऎंबदागि जीवनाद अर्जुननल्लि हेगॆ कत्वव? इदर समाधानक्कागिये त्यागवन्नु हेळुवाग स्वशेष भूतेन मया ऎंब प्रयोगवु; सर्वशेषियु तन्न कॆलसदल्लि तन्न दासनन्नु नियमिसि, कॆलसवनु माडिसिकॊळ्ळबहुदष्टे ; राजनु तन्न दासनाद इंजनियर् मूलक तन्न प्रजॆ गळिगॆ बेकाद ऒंदु सेतुवॆयन्नु हेगॆ कट्टिसबहुदो हागॆ ऎंब भाववु. ऒंदु सेतुवॆयन्नु कट्टबेकॆंब सल्पवु राजनिगॆ सेरिदुदु ; अदर निर्माणवा दुदन्नु नोडि राजनु संतोषिसुवनु. इंजनियरु राजनिगॆ शेषभूतवागि आकॆलस वन्नॆल्ला राजन द्रव्यदिंदलू आतनु ऒदगिसिद सिब्बंदि परिगणदिंदलू निर्मिस वनु. जीवन कत्ववु इंजनियर कत्वदहागॆ परायत्तवादुदु, राजन कत्ववु, ईश्वर करत्वक्कॆ दृष्टांतवु. इंजनियरु अदन्नु कट्टिसि, राजन अध्यक्षतॆयल्लि आतनिगॆ समर्पिसुवनु ; अदर हागॆये नावू त्याग हेळि परमात्म नल्लि समर्पिसतक्कद्दु. (२) करद फलदल्लि आशॆयिल्लदिद्दरॆ, परम पुरुषाराधनरूप नादुदादरू, अदरल्लि प्रवृत्ति हेगॆ उंटादीतु ? ऎंबुदु ऎरडनॆय पूर पक्षवु. जीवनु परमात्मनिगॆ शेषभूतनादुदरिंद तन्न शेषिगॆ हेगॆ अभिमतवागबेको हागॆ ईतनिगॆ प्रवृत्तियुंटागलु एनॊंदू अड्डि इरुवदिल्लवु. (३) यावाग करदल्लि तनगॆ प्रयोजनविल्लवो, आतनु श्रद्धॆयिंद हेगॆ कॆलस माडियानु ? ऎंबुदु मूरनॆय पूरैपक्षवु. शेषनादवनु तन्न शेषिगॆ अतिशयवन्नुंटु माडुवदे परमप्रयोजनवादुदरिंद कर्मदल्लि ममतॆयिल्लदिद्दरू कॆलस माडलु आसक्तियुंटॆंदु हेळबहुदु, (४) सर्वॆश्वरनिगॆ ताने कॆलसमाडिकॊ ळ्ळलु शक्तियिरुवाग ई जीवाधिकारत्ववन्नु एकॆ निरीक्षिसुत्तानॆ? ऎंबुदु नाल्क नॆय पूर्व पक्षवु, लीलाविभूतियल्लि ममतॆयुळ्ळ सर्वॆश्वरनु जीवात्मरु गळिगॆ शास्त्रवश्यतॆयन्नुंटुमाडि, अवरुगळ प्रारब्ध कर्मगळ उपभोगगळ मूलक कॆलसवन्नु नडॆसिकॊंडु आनंदिसुवनु. आदुदरिंदले त्यागदल्लि कार
 
 यिता ऎंब प्रयोगवु. (५) हीगॆ तन्न शरीरक्कू सर्वॆश्वरनिगू अधीनवागि कॆलसवु नडॆयुवाग जीवात्मनिगॆ अंतर्जरवु एतक्कॆ ? हागॆ अंतर्ज्वरविद्दरू अंतह परायत्त कर्मगळन्नु माडुवदरल्लि विगतज्वरनु हेगॆ आदानु ? ऎंबुदु इन्नॊंदाक्षेपवु. अंतर्जर हेगॆंबुदन्नु हेळुवदक्कागि प्राचीनेना नादिकाल प्रवृत्तानंत पापसंचयेन कथमहं भविष्यामि” ऎंब प्रयोगवु. “परम पुरुषः बंधान्नॊचयिति” ऎंदु हेळिरुवदरिंद ईतनु विगतज्वरनागु तानॆंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+His lordship over all and proprietorship over all things are esta- blished by śrutt texts like "Him who is the supremely great lord of lords, Him who is the God of gods" (S'vet Up VI 2), "The owner of the universe" (Tartt När XI. 3), "The owner of owners" (Svet Up
+
+VI. 7) etc Lordship is the character of being the ruler. proprietorship is the character of being the owner
+
+He (Sri Krana) says (here) that this (teaching about the karma- yoga independent of pñana-yoga) indeed is the meaning which actually forms the essential element of the Upanisade:
+
+**Notes:**  
+144. The all-powerful Lord osn Himself do all things desired He makes the selves agents to make meaningful moral choice and enjoyment of fruits by them (TC)  
+145. In Visishtadvasta literature God in His relations with the world is described as sesin All things in the universe, animate as well as inanimate, are conceived as standing in the relation of resa to Him Sri Ramanuja says in his Vedarthasargraha "All eternal and non-eternal things which are made up of intelligent and non-intelligent things have an essential nature which consists always in being acceptable through the desire to uphold the excellence of the Lord, and so all things are subordinate (éssa) to the Lord, and the Lord of all is their principal (fesin)" (Translation by M B Varadaraja Iyengar, Brahma- eddin, XVII 156-7)  
+146 Sri Madhva understands karmabhsh as by karmas done without desire for fruits'.  
+147 Sri Sankara and Sri Madhva take the whole stanza to refer only to one class of persons
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Think that the Principal and the Lord of all, the Supreme Person gets His own works done, through individual selves which are His agents, for the purpose His own worship. Becoming free from selfish attachment perform Karma Yoga with ease - He, the Supreme Person, will free You from bondage setting at rest your thoughts regarding evils accumulated from beginningless time: The vedic texts hail Him as the Supreme divinity of divinities......... The Lord of the Universe...... Ruler of Rulers. He is Seshi (controller) which means the same, the Lord (30).
 </details>
 </details>
 

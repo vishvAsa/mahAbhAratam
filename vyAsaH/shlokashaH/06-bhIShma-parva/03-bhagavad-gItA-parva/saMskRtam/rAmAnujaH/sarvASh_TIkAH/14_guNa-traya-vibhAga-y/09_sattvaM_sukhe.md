@@ -63,6 +63,20 @@ One more thing explained by this is – even sushupti is an effect of tamas. Sin
 
 * ऊर्ध्वं गच्छन्ति सत्व स्थाः” (गी, १४, १८) ऎंदु मुंदॆ हेळल्पडुत्तदॆ ; रजति करस प्रधानव - रजोगुणवु कर सण्णवे ऎंदरॆ विषयोप भोगप्रवृत्तिये प्रधानवागि उळ्ळदु, तमस्तु - तमोगुणवादरो, वस्तुयाथात्म ज्ञानमानृत्य - वस्तुविन यथार्थ स्वरूपद ज्ञानवन्नु मरॆसि, विपरीत ज्ञान हेतुतया - व्यत्यस्तवाद भ्रम रूप ज्ञानक्कॆ कारणवागिरुवदरिंद, करव्य विपरीत प्रवृत्ति सङ्ग प्रधानम् - कर व्यक्किंत व्यत्यस्तवाद प्रवृत्तिगळ संबंधवन्ने प्रधानवागि उळ्ळदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+9 The sativa causes attachment to happiness, O Arjuna (Bhārata), (and) the rajas to action But the tamas, screening off knowledge, causes attachment, indeed, to heedlessness
+
+The sattva has attachment to happiness for its main effect, the rajas has for its main effect attachment to work But the tamas, screening off the knowledge of the truth about things, and being the cause of perverse knowledge, has for its main effect attachment to activities which are the very reverse of that which should be done
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Sattva conditions one to pleasure, Rajas to fruitive action, O Arjuna, but Tamas clouding knowledge incites one to error and negligence.
+
+Thus, O Arjuna, Sattva leads one to pleasure, Rajas to actions and Tamas, clouding knowledge of true things and leading to false knowledge attaches one to those actions which are quite contrary
+</details>
 </details>
 
 देहाकार-परिणतायाः प्रकृतेः स्वरूपानुबन्धिनः सत्त्वादयो गुणाः।  
@@ -78,6 +92,21 @@ The Sattva and other alities evolve from the nature of Prakrti, developed into t
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आदुद रिंद सत्संगदिंद, साधुसमागम सल्लापगळिंदलू, गुरुजनोपदेशदिंदलू दोषरहित आहारगळिंदलू आ सत्व विवृद्धियन्नुंटुमाडिकॊळ्ळुवदु उचितवॆंब भाववन्नू, रजोगुण तमोगुणगळिगॆ अवकाश कॊडदॆयू इरतक्कद्दु उचितवॆंब भाववन्नू इदरिंद ग्रहिसबहुदु. ई अभिप्रायवे मुंदॆयू हेळल्पडुत्तदॆ.॥९॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It may be asked thus. The sattva and the other gunas arise from the essential nature of the prakrti which has evolved into the form of the body. On account of their arising from the essential nature (of the prakrts), they are present at all times (in every embodiment) How then can they cause effects which are contrary to one another? To this, He (Sri Krapa) answers
+
+**Notes:**  
+715. The gunas, being qualities of the prakrti, are in apṛthak-siddha relation with it: the prairis in the form of the body is in turn in such relationship with the self In this way, the sation and other gunas may be linked up with the essential nature of the self Verse 13]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+to actions that must be executed.
+
+(9)
 </details>
 </details>
 </details>

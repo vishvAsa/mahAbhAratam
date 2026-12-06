@@ -37,6 +37,11 @@ I shall reveal to you the whole universe in one part of my body.
 
 भाष्यार्थवु :- मॊदलु हिंदिन श्लोकानुवादपूरकवागि ई श्लोकक्कॆ सतियन्नु प्रदर्शिसुवदक्कू, मूलदल्लिरुव तु शब्दाभिप्रायवन्नू व्यक्तपडि सुवदक्कू उचितवाद व्याख्यानवन्नु दयपालिसुत्तारॆ. ईग निनगिरुव प्राकृत चक्षुस्सिनिंद नीनु नन्न रूपवन्नु नोडलु साध्यविल्लवादुदरिंद अप्राकृत चक्षु स्सन्नु दयपालिसुवॆनु, तन्मूलक नोडु ऎन्नुत्तारॆ. अहं नानु, ममदेहैक देश - नन्न विश्वरूपद एकदेशदल्लि, सरंजगत् - समस्त जगत्तन्नू, दर्श फ्यामि- तोरिसलु सल्लिसिदवॆनु ; आदरॆ निनगादरो ईग हागॆये नोडलु
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** aneka-vaktra-nayanam
+</details>
 </details>
 
 त्वं **त्व् अनेन** नियमित-परिमित-वस्तु-ग्राहिणा प्राकृतेन **स्वचक्षुषा मां**  
@@ -70,6 +75,16 @@ ME who is different and distinct compared to every other object, who is limitles
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 योग्यतॆयिल्लवादुदरिंद एनुमाडबेकॆंदरॆ तिळिसुत्तारॆ ; इंतु - नीनादरू अनेन - ऎंदरॆ नियत परिमित वस्तु ग्राहिणा प्राकृतेन - नियतवागि परिमितगळाद वस्तुगळन्नु मात्र ग्रहिसुव शक्तियुळ्ळ ई प्राकृतवाद, चक्षुषा कण्णिनिंद मा॰ - ऎंदरॆ, तथाभूतं - निन्न अपेक्षॆगनुसारवागि अ॰तह रूप वन्नु धरिसुव नन्नन्नु, आ रूपवॆंताद्दॆंबुदन्नु विवरिसि अदन्नु साक्षात्करिसुव योग्यतॆयु ई प्राकृत कण्णुगळिगिल्लवॆंदु हेळुत्तारॆ - सकलेतर विसजा तीय - ईग नोडुव जातिगॆ सेरिद समस्त वस्तुगळिगिंतलू विलक्षणवाद मत्तु अपरिवॆय- इवुगळादरो परिमितगळादवु, नानु तोरिसुवदादरो, अपरि मेयं - प्रत्यक्षानुमानगळिंद तिळियलशक्यवादुदन्नु, द्रष्टु नोडलु, नशक्षसे - नीनु समर्थनागुवदिल्लवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8 But you will not be able to see Me (in this form) with only this eye of your own I (therefore) give you a divine eye See My sovereign endowments (with its help)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I on My part can show you the entire Universe in a part of My body. but you, used to seeing limited and conditioned things cannot behold Me, totally different and out of bounds.
 </details>
 </details>
 
@@ -143,6 +158,16 @@ also. And Arjuna says later अनन्तवीर्यम् (11-19) – tha
 नोडु, इदर तात्परवन्नु तिळिसुत्तारॆ. मम नन्न, अनन्तज्ञानादि कल्याणगुणगळ योगवन्नू, अनंतगळाद विभूति योगं च - विभूतियोगवन्नू सह पश्यत्यर्थ! - नोडु ऎंबतात्सरवु इल्लि योगं ऐश्वरं ऎरडु समास विल्लद प्रत्येक पदगळिरुवदरिंद, योगं ऎंबुदरिंद कल्याण गुणयोगवू, ऐश्वरं ऎंबुदरिंद विभूतियोगवू सह हेळल्पट्ट वॆंब भाववु. हिंदिन अध्या यद हदिनॆंटनॆय श्लोकदल्लि विस्तरेणात्मनो योगं विभूति॰च ऎंदु बेरॆ बेरॆ हेळिरुवदरिंद हागॆ अर्थमाडुवदे न्यायवॆंदु तोरि अल्प माडिरुत्तारॆ. कॆलवरु ऐश्वर ऎंबुदन्नु योग ऎंबुदक्कॆ विशेषणवागि अश्च माडिरुत्तारॆ; अर्जु ननु योगंविभूतिंच ऎंदु समुच्चयवागि ऎरडन्नू केळि तिळिदवनादुदरिंद ऎरडर प्रदर्शनवन्नू प्रार्थिसिदनॆंदू, अवॆरडन्नू आतन प्रानॆय मेरॆगॆ प्रद र्शिसुत्तारॆंदू अर्थमाडुवदे युक्तवु. आदरॆ कल्याणगुणगळ प्रदर्शनवु ई रूपदिंद हेगॆ ? ऎंदरॆ विश्वगोप्तावागि तोरिसोणवू, सिद्धरु महर्षिगळिगॆ अनुग्रहमाडुवहागू अवरु स्तोत्रमाडि नमस्कारादिगळन्नॆसगुवहागॆ दुष्ट राद धार्तराष्ट्रादिगळिगॆ नाशवुंटागुव हागॆ, पांडवादिगळिगॆ राज्य प्राप्ति युंटागुव हागू प्रदर्शनवु, इवॆल्लवू कल्याण महोदधिय आश्रित
 
 रक्षणोपयुक्त गुणगळ प्रदर्शनवल्लवे ? आदुदरिंद योगश्वरं ऎंबु दक्कॆ योगंत ऐरंच ऎंब समुच्चयार्थवे सरियादुदु ॥८॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I shall make you see the whole universe in one part of My body But, with this eye of yours, which can perceive (only) such finite objects as lie within its limited range, and is material, you will not be able to see Me who am of a nature distinct from all others and illimitable I five you a divine, that is, a supernatural eye, which 18 the means for seeing Me See the sovereign endowments of Mine see My unique endowment The meaning 18, "See My association with infinite knowledge and such other (auspicious) qualities and My association with infinite manifestations of sovereign power"
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I grant you 'divyam' meaning supernaural eyes capable of seeing My unique yoga comprising Knowledge and other attributes besides limitless manifestations of Lordly power (8).
 </details>
 </details>
 </details>

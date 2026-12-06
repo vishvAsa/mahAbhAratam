@@ -38,6 +38,16 @@ Sloka 16.17 16.17
 
 भाष्यार्थवु-कॆलवु आसुर प्रकृतिगळू कूड शास्त्रगळल्लि ममता इल्लदि द्दरू, यज्ञ यागादिगळन्नु माडुवरु. अदु एतक्कॆंदरॆ यज्ञानुष्ठाता ऎंब हॆसरु ख्यातिगळिगागि शास्त्रमर्यादॆगनुगुणवागि अल्लदॆ बरी डंभक्कागि माडुत्ता रॆंदु हेळुत्तारॆ. आत्म दैव संभाविताः ऎंदरॆ आत्मनैवात्मानं संभावय इत्यर्थ- तम्मिंद तावे स्तुतिसिकॊळ्ळुत्तारॆंब तात्पर्यवु, आत्म प्रशंसॆयन्नु माडिकॊळ्ळुवरॆंब भाववु. मूलदल्लि आत्मसंभाविताः ऎंदु इरुवदक्कॆ आत्मनैव आत्मानं संभाविताः ऎंदु अवधारणदॊंदिगॆ व्याख्यानवेकॆ? ऎंदरॆ, अवरन्नु स्तुतिसुववरु इन्नु यारू इल्लवु; तावे तम्मन्नु स्तोत्रमाडिकॊळ्ळबेकु, इतर रिंद स्तुतिसल्पडलु अनर्हरु ऎंब अभिप्रायदिंद ऎंदु भाविसतक्कद्दु. अब्बक्ष ऎंबल्लि हेगॆ अवधारणार्थवो हागॆये इल्लियू ; नीरन्नु मात्र कुडिदु जीविसुवनु ऎंदरॆ इन्नु याव आहारवन्नु तॆगॆदुकॊळ्ळदवनु ऎंब अर्थ हेगॆ उंटागुत्तदॆयो, हागॆये आत्मसंभाविता ऎंबल्लि तम्मिंद मात्रवे तम्मन्नु स्तुतिसिकॊळ्ळुववरे विना इन्नु यारू स्तुतिसुववरिल्ल ऎंबुदु व्यक्तपडुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17 Self-concerted, complacently inactive, full of the intoxication of wealth and pride, they worship ostentatiously by means of what have the name of sacrifices, in a way not in accord with the commands of the bästras
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Intoxicated by wealth and honour these self-conceited and haughty men perform sacrifices in the name only, with dambhenaavidhi- poorvakam (17) ostentation without following the injunctions of shaastras
+</details>
 </details>
 
 **स्तब्धाः** परिपूर्णं मन्यमाना न किञ्चित् कुर्वाणाः;
@@ -101,6 +111,16 @@ They are intoxicated by wealth, wealth, knowle knowledge and clan in which they 
 
 ऎंदरॆ धनमान मदान्विता ऎंदरॆ धनेन विद्याभिजना भिमानेन च जनितमदान्विता – धनदिंदलू, विद्यद अभिमानदिंदलू, अभि जनवॆंदरॆ तन्न वंशद अभिमानदिंदलू, हीगॆ मूररिंदलू उत्पन्नवाद मद दिंद कूडिदवरु, मूलदल्लि, धनमद मानमदवॆंदिरुवदन्नु धनमद, विद्या मद, आभिजात्यमदवॆंदु मूरन्नु हेळलु कारणवेनॆंदरॆ, मूलद मानमदवु विद्याभिमानदिंदलू अभिजनाभिमानदिंदलू उंटागबहुदादुदरिंद हागॆ व्याख्यानवु, भारतोद्योगपर्वदल्लि हागॆये हेळल्पट्टिरुत्तदॆ, “विद्या मदो धनमद सतीयो 2 भि ज नोमदः । एतेऽव अस्तानामेत एव सतां दमाः”-भागवतोत्तमराद श्री विदुररन्नु धृतराष्ट्रनु तन्न मक्कळिगॆ श्रेय साधनवाद मार्गवु यावुदु ऎंब प्रश्नॆगॆ युधिष्ठिरादिगळिगॆ अवर राज्यवन्नु कॊट्टु बिडुवदे ऒळ्ळेदॆंदु हेळुव प्रकरणवु, राजनादुदरिंद निन्न मक्कळिगॆ ई मूरु मदगळू उंटु ऎंदु साक्षात्तागि हेळुवदु अलौकिक मत्तु अगौरव वादुदरिंद, ई मूरु मदगळन्नू सत्पुरुषरादवरु निग्रहिसबेकॆंदु उत्तरवन्नु हेळुत्तारॆ. हीगॆ हेळिरुवदरिंद मानमददिंद ऎरडु मदगळू, धनमद ऒंदू ऒट्टु मूरु मदगळु हेळल्पट्टवॆंदु व्याख्यानमाडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+They are honoured only by themselves the meaning 18 that they honour themselves by themselves They are complacently inactive deeming themselves perfect, they do nothing whatsoever How (18 this 80) They are full of the intoxication of wealth and pride full, that is, of the intoxication caused by wealth and the pride from learning and noble birth They worship by means of what have the name of sacrifices.796 that 18, by means of sacrifices having as their objective the name (of sacrifices), having for their sole purpose getting known as performers of sacrifices
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Full of self-praise and self-esteem and regarding themselves 'as perfect'; and intoxicated by wealth and its pride, 'learning and descent', these haughty men conduct sacrifices 'in name only' or for fame, i.e., led by ostentation and the urge to become famous as 'performers of sacrifices' and not as per rules of the shaastras, disregarding the commandments (17).
+</details>
 </details>
 
 **नाम-यज्ञैर्** नाम-प्रयोजनैर् "यष्टा" इति नाम-मात्र-प्रयोजनैर् यज्ञैर् **यजन्ते;**
@@ -163,6 +183,11 @@ These are performed for ostentation acutated with the motive of becoming famous 
 
 भगवतियन्नु साधिसिकॊडुत्तदॆ. शास्त्रविरुद्धवागि नडॆसिदुदक्कॆ परस्परंभाव यस्तः श्रेयःपरमवाप्पथ ऎंदु हेळिदहागॆ नडॆसदवरिगॆ श्रेयस्सु ऎल्लिदॆ? आ यज्ञगळिंद देवतॆगळू प्रीतरल्लवु, परमात्मनू प्रीतनल्लवु. आदुदरिंद याव श्रेयस्पू इल्लवु. प्रयोजनवॆष्टरमट्टिगॆ ऎंदरॆ, इवरुगळु यज्ञानुष्टा तृगळु ऎंब हॆसरिन प्राप्ति ऎष्टो अष्टे ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+These, too, they perform for the purpose of ostentation, with a view to become famous as being performers of sacrifices and in a manner not in accord with the commands of the lastras that is, at variance with sacred commandments 797
+</details>
 </details>
 
 **अविधि-पूर्वकम्** अयथा-चोदनं यजन्ते।
@@ -204,6 +229,11 @@ Sri Krsna says that they perform sacrifices in the following manner:
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाषावतारिकॆय अर्थवु ते - अवरुगळादरो इन्नू ऎंतवरॆंदरॆ ई दृताश्च - ई मुंदिन श्लोकदल्लू हेळिरुव गुणगळन्नुळ्ळवरागि,यजने यज्ञगळन्नु माडुत्तारॆ, इत्याह ऎंदु हेळुत्तारॆ. हीगॆ अवतारिकॆयन्नु दय पालिसिरुवदु, बेरॆ प्रकरणवु मुंदिन श्लोकदिंद हेळल्पडुत्तदॆंब इतराभिप्रा यगळु सरियल्लवॆंदु हेळुवदक्कू, अहंकार बल दर्पादिगळन्नु आश्रयिसिरु त्तारॆंदु तिळिसुवदक्कू ऎंदु भाविसतक्कद्दु. ई आसुर प्रकृतिगळु ऎंदु हेळिदरॆ पुनरुक्ति दोषप्राप्तियागुत्तदॆंब आक्षेपद समाधानक्कागियू हागॆ अवतारि कॆयु. इवरुगळु माडुव यजनवु सात्विक यजनरूपवाद इतिकर्तव्यतॆगॆ विरुद्धवादुदॆंदु तिळिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krepa) proceeds to state that they offer sacrifices, having also become of the following description
 </details>
 </details>
 </details>

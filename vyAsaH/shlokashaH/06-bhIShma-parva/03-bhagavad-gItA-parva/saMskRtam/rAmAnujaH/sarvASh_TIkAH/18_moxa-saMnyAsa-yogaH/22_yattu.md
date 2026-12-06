@@ -83,6 +83,20 @@ Sloka
 
 अंतह करारंभक ज्ञानवु, तामसवॆंदु हेळल्पट्टिरुत्तदॆ. प्रेत भूतगणगळ आराधनॆये सत्व फलवन्नू साधिसिकॊडुत्तदॆ ऎंब अभिप्रायवे तामसिगॆ इरुवदरिंद, अंतह आराधनॆये तनगॆ निरतिशय फलवन्नू साधिसिकॊडुत्तदॆ ऎंदु नंबि, अंतह प्रवृत्तियल्ले सक्तवागिरुत्तदॆंदू, शाश्वत फलवन्नु साधिसि कॊडुवदु यावुदु ऎंदु तिळियदॆ अंतह साधनवन्नु अनुष्ठिसदे इरुत्तदॆंदू, आत्मस्वरूप विषयदल्लि सरियाद तिळुवळिकॆ इल्लदॆंदू, आंतह क्षुद्र फलगळ युव प्रेतभूतगणगळ आराधनारूपवादुदरिंद क्षुद्रफलदायकवॆंदू हेळि अंतह ज्ञानवु तामसवॆंदु हेळिसिकॊळ्ळुत्तदॆंदु उपदेशिसल्पट्टितु. हिंदॆ गीता १४-१७) रल्लि सात्संजायते ज्ञानं ऎंबल्लि सात्विक ज्ञान मात्रवे हेळल्पट्टितॆंदु भाविसतक्कद्दु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+22 But that (knowledge) is declared to be characterised by the tamas which is attached unreasonably to a single (finste) work as if it were all, which is concerned with what is not the true mgnificance of things and which 18 insignificant
+
+But that knowledge which is attached to a single work,879 as if it were a repository of all fruits, and unreasonably,80 that is, having as a matter of fact no cause for such attachment, in view of its not being a repository of all fruits (which is attached to) a single (finite) work which has to be done which 14 in the form of the worship of ghosts or evil spirits, which yields very insignificant fruits, which 18 concerned with what is not the true significance of things, that is, which is concerned with a wrong view about things, on account of associating the self with differentiation, as previously, which (not merely) yields poor results, (but) is (also) by itself insignificant on account of having ghosts, evil spirits and such others an objects of worship that knowledge is declared to be characterised by the tamas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** taj jnaanam living entities know that knowledge to
+
+But that knowledge yielding meagre fruits through worship (clinging to a single act) of evil spirits and ghosts; 'that act not founded on any reason for having attachment', based on false beliefs like viewing differences in Aathman and therefore untrue; of no relevance since it yields poor results - knowledge of this type, therefore, is called Taamasika (22).
+</details>
 </details>
 
 एवं कर्तव्य-कर्म-विषय-ज्ञानस्याधिकार-वेलायाम् अधिकार्यंशेन गुणतस् त्रैविध्यम् उक्त्वा  
@@ -98,6 +112,14 @@ After having thus classified the threefold division of knowledge relating to wor
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ज्ञानवॆंदु हेळिसिकॊळ्ळलु अंतह सात्विक ज्ञान मात्रवे योग्यवॆंदू, इदरिंद राजस तामस करारंभक ज्ञानगळु ज्ञान शब्ददिंद हेळल्पट्टरू अज्ञान तुल्यगळॆंब भाववु इदरिंद हेळल्पट्टितु. एत ज्ञानमितिप्रोक्त मज्ञान यदतोन्यथा” ऎंब मत्तु सज्जायते येनतदस्त दोषं शुद्धं परं निलमेक रूपम् । संदृश्य तेवाच्यव गम्य तेवा तान मज्ञान मतो नदु व ॥ ऎंबिवु संधेयवु ॥२२॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+After having, in this manner, spoken about the triple division, according to the gunas, of the knowledge about the work to be per- formed, viewed in relation to its aspects consisting of the person qualified for work at the time of having the qualification for the work, He (Sri Krena) proceeds to speak about the triple division, according to the gunas, of the work that has to be carried out
+
+**Notes:**  
+881. When work is looked upon as a substantive with attributes, the performer of the work becomes an attribute of the work The division of the work made in the three previous stansas refers to the ways in which the performers of work are regarded by various kinds of agents with varied kinds of knowledge. Verse 26]
 </details>
 </details>
 </details>

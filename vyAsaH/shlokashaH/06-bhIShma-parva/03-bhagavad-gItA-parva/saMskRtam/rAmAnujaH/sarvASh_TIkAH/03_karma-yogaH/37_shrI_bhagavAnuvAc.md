@@ -80,6 +80,32 @@ That for which eating huge qualities is most enjoyable is mahaashana. The mula s
 
 अदू अल्लदॆ अर्जुन प्रश्नॆयु केन प्रयुकॊयं ऎंदु एकवचनदल्लिरुव दरिंद काम एषः क्रोध एषः ऎंबदागि उत्तरवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+37 This (cause of sn)is the great devourer, desire, born from the guna called rajas
+
+Thes itself is anger, the great sinner Know this (desire)
+
+to be the enemy here
+
+The highly devouring desire has its origin in the guna (called) rajas, which is produced by ancient, subtle impressions, and which has for its objects sound and other such things (ie, objects of the senses) (It) is the enemy to him who 18 placed in contact with the prakrte, made up of the gunas functioning by way of rise and subsidence and who has undertaken to strive towards the attainment of jñāna (It) drags him into the objects of the senses. It is this (desire) alone which, when obstructed in its course, develops into anger towards those persons who form the cause of (such) obstruction It is a great sinner, and (it) prompts him into doing injury to others and such other acts
+
+Know this wlach is born of the guna (called) razas to be the natural foo of jñāna-yoga 157
+
+**Notes:**  
+157 (1) Watered with rajas, the seeds of subtle impressions left by the experience of the objects of the senses sprout into desire and anger (11) Though desire belongs to the self and rayas to the body, contact with the praktis domi- nated by rajas causes the rise of desire in the self,seven as contact with heat causes a boil to rise in the hand (TC)  
+158 The three similes are intended respectively to indicate that desire is horn along with every creature by the force of beginningless visund, that it returns Again and again even after being sont away, and that it cannot be got rid of by one's own effort (7) Verse 411
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord Said: It is desire, born of the guna of Rajas, which appears as wrath; nay, it is great devourer and grossly wicked. Know this to be the enemy in this case.
+
+The Vaasanas from the past are at the base of the Guna 'Rajas'.
+
+Having for its object sense contacts like sound, it is an enemy to one performing Inaana Yoga, since he is conjoined with Prakriti comprising the Gunas which exhibit a periodic rise and fall.
+</details>
 </details>
 
 **एष** एव प्रतिहत-गतिः प्रतिहनन-हेतु-भूत-चेतनान् प्रति **क्रोध**-रूपेण परिणतो **महापाप्मा** पर-हिंसादिषु प्रवर्तयति।
@@ -125,6 +151,15 @@ It is this desire alone which, when hampered, develops into anger towards those 
 
 अग्नियु, धूमेन - हॊगॆयिंद, आयते - मरॆसल्पडुत्तदॆ, यथा च मत्तु हेगादरॆ, आदर - स्वच्छवागिरुव कन्नडियु, मलेना नियते - कॊळॆयिंद मरॆसल्पडुत्तदो, मत्तु यथा च हेगादरॆ, उत्पन - गर्भचील दिंद, आवृतः-आवरिसल्पट्ट गर्भवु, मरॆसल्पट्टिरुत्तदो, तथा हागॆये, तेन - क्रोध जनकवाद कामदिंद, इदु - नॆरदिरुव सैन्यवन्नॆल्ला श्री कृष्णने तन्न कैयिंद प्रदर्शिसुत्ता हेळिद ई चेतन वर्गवॆल्ला, आवृतम् - आवरिसल्पट्टरु इदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Luring him towards sense objects, the attendant desire when impeded issues out as anger towards those
+
+causing hindrance.
+
+Being a powerful sin, the aspirant is led to 'harming' others.
+</details>
 </details>
 
 **एनं** रजो-गुण-समुद्भवं सहजं ज्ञान-योग-विरोधिनं **वैरिणं विद्धि।**
@@ -152,6 +187,11 @@ Know this, which is born of the Guna called Rajas, as the natural enemy of Jnana
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हेगॆ अग्नि यॊंदिगॆ धूमवु इरुत्तदो हागॆये कर्मवासनॆयू आत्म नॊंदिगेनॆ सेरिरुत्तदॆ ; आग्नियु उरिदरॆ धूमद निवृत्ति हेगो, हागॆये धर्म भूतज्ञानद विकासवु शास्त्रज्ञानदिंद उंटादरॆ, आग ई कामादिगळु नश्वर वादुवुगळन्नु अपेक्षिसुत्तदॆ ऎंब ज्ञान उंटागि अवु तॊलगुत्तवॆ. कन्न डियु हेगॆ मेलॆ मेलॆ कॊळॆयिंद मुच्चल्पडुत्तदो, हागॆये ई चेतनन धर्मभूत ज्ञानवू ऐहिक कामगळिंद मालिन्यवन्नु हॊंदुत्तदॆ. कन्नडि यन्नु पदे पदे ऒळ्ळॆ बट्टॆयिंद ऒरिसुवहागॆ, आ मालिन्यवन्नु शास्त्र ज्ञान दिंद तॊळॆयतक्कद्दु ऎंदरॆ शास्त्रज्ञानदिंद ऐहिक सुखगळल्लि कामनॆयन्नु बिडतक्कद्दु. हागॆये गर्भवु ९, १० तिंगळु तायिय हॊट्टॆयल्लि उल्बदिंद बंधिसल्पट्टिदुदु बिट्टु होगि, बंधनदिंद शिशुवु मुक्तवागुत्तदो, हागॆये परमात्मनल्लि सक्तनागुवदर मूलक ऐहिक कामवु तॊलगि, प्रकृति बंधवु निवरिसि धर्मभूत ज्ञानद प्रकाश उंटागुवदरल्लि संदेहविल्लवु. आदुद रिंद अग्निगॆ धूमरूपदल्लू, कन्नडिगॆ मालिन्यरूपदल्लू शिशुविगॆ गर्भचीलद रूपदल्लि इरुव ई ऐहिक विषयासक्तियु ई आत्मनिगॆ परम वैरियादुदरिंद सद्गुरुवन्नाश्रयिसि बंद शास्त्र जन्य ज्ञानासियिंद अदन्नु कत्तरिसतक्कद्दॆंब भाववु. ॥३८॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Know that this Rajas is the enemy of Jnaana Yogins (37).
 </details>
 </details>
 </details>

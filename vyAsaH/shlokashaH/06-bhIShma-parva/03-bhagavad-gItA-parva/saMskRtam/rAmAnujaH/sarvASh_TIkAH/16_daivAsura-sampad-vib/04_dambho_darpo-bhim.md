@@ -27,6 +27,16 @@ should not be च पार्थ Hey Arjuna, आसुरीं सम्पद
 
 वादुदु, अंतह अधिकारियन्नु हॊंदिदुदु ऎंदु इष्टु मात्र अर्थवे विना, संपत्तु ऎंदरॆ उत्कृष्टतॆयन्नु कॊडुव श्रेयस्सु, धन इत्यादि अर्थगळु इल्लि सरिहोगुवदिल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Pomp, (perverse) arrogance, self-concert and anger, similarly rudeness as well as ignorance (belong) to him 0 Arjuna (Partha), who s born for the demoniacal wealth
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The divine gift (destiny) is deemed conducive to lead to liberation, the demoniac qualities make for bondage; do not grieve, Arjuna, you are born with divine endowment.
+</details>
 </details>
 
 **दम्भः** धार्मिकत्व-ख्यापनाय धर्मानुष्ठानम्।
@@ -203,6 +213,16 @@ t to be done and what should not be done.
 
 कॆलवरु अज्ञानवन्नु कत्रव्यादि विषयदल्लि मिथ्या ज्ञानवॆंदू विपरीत ज्ञान वॆंदू अर्थमाडिरुत्तारॆ. ई शास्त्र जन्य ज्ञान शून्यतारूपवाद अज्ञानवन्नु हेळिदुदु इवुगळिगू उपलक्षणवागि भाविसबहुदु. आदरॆ राजस तामसिगळ गुणगळे आसुरी प्रकृतिगळ गुणगळु. हीगॆ राजस तामसिगळिगॆ शास्त्राभिमानवे इल्लवादुदरिंद शास्त्र पज्ञगळिगॆ विपरीतार्थवन्नु हेळि तन्न लक विपरीत ज्ञानवुंटागबहुदु ; अंतह विपरीतार्थगळन्नु बोधिसुव उपदेशदिंद अनर्थगळु उंटागुत्तदॆ. अविद्यॆय प्रभावदिंद (१) आज्ञ वॆंदरॆ शास्त्रज्ञान शून्यतॆयु उंटागबहुदु. इदरिंद (२) आनथा ज्ञान वुंटागबहुदु; इदु ऒंदु धर्मिय धर्मवन्नु बेरॆविधवागि तिळियोणवु, पित्तहतनु बिळी शंखवन्नु पीतवॆंदु तिळियोणवु; सर्वॆश्वरनिगॆ अधीननाद जीवात्मनन्नु स्वतंत्रनॆंदु भाविसोणवु, अणुवाद जीवनन्नु विभुवॆंदु भावि सुवदु; (३) विपरीत ज्ञानवू उंटागबहुदु; ऒंदु धर्मियन्नु बेरे धरि यागि तिळियोणवु; शुक्तियन्नू रजतवॆंदू, हग्गवन्नु सर्पवॆंदू, जीवात्म नन्नु परमात्मनॆंदू भाविसोणवु. हीगॆ ई अज्ञान शब्द प्रयोगवु ई अन्यथा ज्ञान, विपरीतज्ञानगळिगॆ उपलक्षणवागि प्रयोगिसल्पट्टिरुत्तदॆंदू भाविस बहुदु. ई आशयदिंदले यतिवर्यरु परावर तत्व विवेक ज्ञानविल्लदिरोण वॆंदु भाष्यवन्नु बरॆदिरुत्तारॆ. अवर तत्ववे इल्लवॆंबुव मिथ्यावादवु शास्त्र विरुद्दवॆंबुदु इदरिंद सूचितवु. आदरॆ श्री शंकराचाररवरु अवर तत्ववु इल्लवे इल्लवॆंदु ऎल्लियू हेळिल्लवु. हीगॆ हेळिरुत्तारॆंब दोषारोपणॆयु न्यायवल्लवु. व्यावहारिकवागि सत्यवॆंदे अवर उपनिषद्भाष्यगळि॰द तोरिबरु इदॆ. बृहदारण्यकादिगळल्लि हागॆये बरॆदिरुत्तारॆ. व्यावहारिक मत्तु मिथ्या शब्दगळिंद अवरु शून्यतॆयन्नु ऎंदिगू बोधिसलिल्लवु. अवर अभिप्रायवु एनॆं दरॆ स्वभावदल्लेयागलि, स्वरूप स्वभावदल्लेयागलि विकारवुळ्ळद्दु व्यावहारिक मत्तु मिथ्या शब्दगळिंद बोधितवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Pomp is the practice of righteousness for advertising783 the) родно- Bion of righteousness (by one's self) Perverse arrogance is the elation which arises from the enjoyment of senso-objects and which destroys the discrimination between what ought to be done and what ought not to be done Self-conceit is a high opinion of oneself not in accordance with one's education and birth Anger is the mental agitation which results in injury to others Rudeness is the disposition which causes grief to the good Ignorance 16 lack of discrimination between the higher and lower principles, and between what ought to be done and what ought not to be done
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Dambhaha - practising dharma to get a mere name as being righteous ; darpaha - the elation from sense-objects which deprives one the ability to discriminate between the right (to be done) and wrong (not to be done) deeds; athimaanaschha - over-estimation of oneself not in proportion to one's education and birth; krodaha - mental aberration caused by injury to others; paarushyam- conduct of causing grief to saadhus; ajnaanam - inability to differentiate 'high and low forms of conduct and principles', and 'to be done/not to be done' deeds.
+</details>
 </details>
 
 एते स्वभावा **आसुरीं सम्पदम् अभिजातस्य भवन्ति।**  
@@ -254,6 +274,18 @@ These are the alities that are found in one born for a demoniac destiny. Asuras 
 स्वभाव विकारवुळ्ळ चेतननू, स्वरूप स्वभाव विकारगळुळ्ळ अचित्तू मिथ्या ऎंदरॆ विकारवुळ्ळवु ऎंदु इष्टु मात्रवे अवर अर्थवु. अवु शून्यवॆंदु हेळिदरु ऎंदू, अवरु आ कारणदिंद प्रच्छन्न बौद्धमतावलंबिगळु ऎंदू, हीगॆल्ला अवरन्नु दूषिसुवदु सरियल्लवु. हागॆ हेळुववरु शांकर सिद्दांतवन्नु सरियागि ग्रहिसदवरु. एते स्वभावा - 8 ई मेलॆ हेळिद आरु निकृष्ट गुणगळू तत्संबंधिगळू सह, आसुरी॰ संपद- आसुर संपत्तन्नु कुरितु ऎंदरॆ भगवदाज्ञानुलंघन प्रवृत्तियन्नु कुरितु, अभि जातस - अभिमुखवागि जनिसिदवनिगॆ, भवनि - उंटागुत्तवॆ. ई पदवु मूरनॆय श्लोकदल्लिदॆ. आसुरीं ऎंदरॆ असुरर संबंधवादुदु ऎंबर्थवु. असुररु यारु ऎंदरॆ तिळिसुत्तारॆ. आसरिः भगवदाजाति वृत्ति शीला -
 
 असुररु भगवंतन आज्ञॆगळाद शास्त्रद विधि निषेध वाक्यगळन्नुल्लंघिसि नडॆयुव स्वभाववुळ्ळवरु, इंतह उल्लंघनॆयु शास्त्रज्ञानद परिचयतमगे इल्लदिरुवदरिंद आगबहुदु ; अथवा अशुतर अपार्थगळन्नु ग्रहिसियागलि उंटागबहुदु, ऎंबदू सूचितवु, इंतह आसुरी स्वभाववु ऎंतवरिगॆ उंटागुत्तदॆ ऎंब विष यदल्लि, राजस तामस प्राचुर्यदिंद दुष्कर्मगळन्नॆसगिदवरागि सर्वेश्वर निग्रहक्कॆ पात्ररादुदरिंद जननकालदल्लि आतनिंद कटक्षिसल्पडदॆ चतुर्मुख रुद रिंद वीक्षितरागि आसुरी स्वभाववुळ्ळवरागि जनिसुत्तारॆंदु हेळल्पट्टितु. मोक्ष धरदल्लि “ पश्यनं जायमानं ब्रह्मारुथवा पुनः । रजसातमसा चैव मानसं समभिप्पुतम् ” ॥ ऎंदु ई अभिप्रायवु उपपादिसल्पट्टिरुत्तदॆ. छांदोग्यद ८-८-४५ रल्लिरुव प्रजापति वाक्यवु इल्लि आसुर स्वभाववन्नु व्यक्ति गॊळिसुत्तदॆ ; देवतॆगळ राजनाद इंद्रनू, असुरर राजनाद विरोचननू इब्बरू श्रवणमननगळिंद सरियाद ज्ञानविल्लदॆ देहात्मभ्रमवुळ्ळवरागि हॊरटु होदरु. अंतवर उपदेशक्कॆ ऒळगादवरु भ्रांतियुळ्ळवरागि नित्य संसारि गळागुत्तारॆंदु “अनुपलभ्यात्मानमननु विद्यव्रजतोयतर एतदुपनिषदो भविष्य देवावा सुराना ते पराभविष्यनि”ऎंबल्लि हेळल्पट्टु, उत्तरवाक्यदल्लि, यज्ञ दान श्रद्धाशून्यरागि नास्तिकरागिरुव बुद्धियुळ्ळवरे आसुरस्वभावरॆंदु “ अश्रद्ध दानमयजमान माहुरासरोबत” ऎंबल्लि हेळल्पट्टिरुवुदु इल्लि आनुसंधेयवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+These qualities are his who is born for the demoniacal wealth The demons (asuras) are those intent on disobedience to the commands of the Lord.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The foregoing qualities characterise one born with a demoniac destiny.
+
+Those rebelling against Lord's commandments are asuras (4).
 </details>
 </details>
 </details>

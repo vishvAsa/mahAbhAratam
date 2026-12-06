@@ -90,6 +90,28 @@ A karmayogi after attaining the state of sthitaprajnata becomes eligible for Yog
 
 भाषावतारिकॆय अर्थवु :- मुंदिन नाल्कु श्लोकगळिंद योगसिद्धि युंटादवन अवस्थॆयु नाल्कु विधवादुदॆंदू, अवु ऒंदक्किंत ऒंदु उत्कृष्ट दतॆयॆंदू, हेळुवदक्कागि ई श्लोकक्कॆ अवतारिकॆयन्नु कॊट्टिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+28 Thus, applying himself to the yoga of the self and freed of sins, the yogin enjoys at all times easily the limitless bliss of contact with the brahman
+
+Thu, in the manner stated above, applying himself to the yoga of the self and solely by that means becoming freed of all previous sins, he enjoys at all times easily, that is, without effort, the limitless, that is, unmeasured bliss of contact with the brahman, having the form of the experience of the brahman (or the self).
+
+Then the developed state of yoga is taught to have four
+
+stages
+
+**Notes:**  
+297. Sri Sankara and Sri Madhva read the first two words of the stanyz in a different order  
+298 The four stages are steps in the realisation of the essential similarity or equality of all selves-(i) because they are all of the nature of knowledge, (11) because when freed from karma they have the highest similarity with the Lord, (ii) because in their essential nature their knowledge is unlimited like that of the Lord, and (iv) because they are all equally unconnected with the joys and sorrows arising from embodiments
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** For, to the Yogin whose mind is perfectly serene, who is free from evil in whom the Rajas has been subdued, and who
+
+Thus devoting himself to 'the Yoga of the self' and through that driving away all impurities (sins), 'brahma samsparsham'- attaining boundless felicity arising from contact with Brahman, meaning that he gets the joy of experience of Brahman (28).
+</details>
 </details>
 
 **अथ योग-विपाक-दशा चतुष्प्रकारोच्यते।**

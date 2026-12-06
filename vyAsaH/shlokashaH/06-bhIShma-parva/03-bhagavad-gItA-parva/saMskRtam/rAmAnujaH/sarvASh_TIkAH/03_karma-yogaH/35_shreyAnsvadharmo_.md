@@ -115,6 +115,20 @@ Either way, it is barred for one. A Gruhastha should not practice sanyasi dharma
 
 इंद्रिय प्रवर्तनॆयिंद कर्मयोगक्कॆ विजृत्तियुंटादरू सजातीयवागि फल सिद्धियु एळंबिसबहुदु. ज्ञानयोग विच्चॆत्तियल्लादरो अदर स्वरूपविच्छिति युंटागुवदरिंद फलसिद्धियुंटागुवदिल्लवॆंब तात्पर्यवु. ई कारणदिंदलू कर्मयोगवे श्रेर्या ऎंब तात्पर्यवु उत्तरार्धदल्लि स्वध निधनं श्रेयः ऎंदिरुवदरिंद, परधरो भया वह ऎंबुदर अभिप्रायवु, परधरे निधनं भयावहं ऎंदू भाविस बहुदु. कर्मयोगद मध्यदल्लि मरणवादरॆ उत्तर जन्मदल्लादरू फलसिद्धि युंटु, ओ अर्जुनने नीनु माडिरुवहागॆ स्वधर्मवन्नु त्यजिसि, अन्यधर्म वाद ज्ञानयोगवन्नारंभिसि अदरल्लि मरणहॊंदिदरॆ उत्तर जन्मदल्लि फलसिद्धि युंटॆंदु नंबलु साध्यवे यिल्लवु. आतनु नष्टनागुवनॆंदु ३२नॆय श्लोक दल्लि हेळल्पट्टिरुत्तदॆ. इदू अल्लदॆ कर्मयोगत्यागदल्लि आज्ञा रूपगळाद नित्य नैमित्तिक कर्मगळ त्यागवू उंटागुवदरिंद “आज्ञाच्छेदी मनद्रोही” ऎंदु हेळिरुव हागॆ भगवन्नि ग्रहक्कॆ पात्रनागुवदरिंद, अदु भयावहवॆंदू हेळबहुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+35 Beller 18 one's own duty (of karma-yoga), though defective (in performance), than another's duty (of jñāna-yoga) carried out in all its details Better is death in one's own duty Another's duty brings on fear
+
+Therefore, karma-yoga, which, on account of its being easy to do, constitutos one's own duty, and which, though defective,152 18 free from the liability to interruption, is better than jñana-yoga, which, though carried out in all its details, that is, practised for a short time, constitutes another's duty on account of its being difficult to do for one having contact with the prakrts and is liable to interruption 153 For a person who remains in karma-yoga, which has become his duty on account of its fitness to be practised by him, even death without success in one birth is to be preferred For there will come to him in the next birth at least the undisturbed (and complete) performance of karma-yoga on account of the destruction of interruptions 154 Jñana-yoga is fraught with fear on account of its liability to interruption to anyone in contact with the prakṛts, having become another's duty by reason of its being incapable of easy attainment by himself
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** One's own duty, even if ill-done, is better than the duty of another well - performed. Better is death in one's own duty; the duty of another is fraught with fear.
+
+Thus Karma Yoga is superior to Jnaana Yoga; 'forming one's own duty', natural and easy to conduct; despite being defective, it is free from 'liability' due to stoppage and fall.
+</details>
 </details>
 
 +++(कीदृशो ऽयम् प्रमाद इति चेत्-)+++  
@@ -194,6 +208,13 @@ Though this solution is generally applicable to all in all situations, in this p
 
 आदरॆ ई श्लोकदल्लि स्वधर परधर्म शब्दगळु वर्णाश्रमधर्मगळन्नु बो धिसुत्तवॆंदु कॆलवरु अभिप्रायपडुवरु. तम्म तम्म वर्णाश्रम धर्मगळु गुणहीनवादवादरू इतर वर्णाश्रम धर्मगळिगिंत प्रशस्तवॆंदु अर्थहेळलु कारणवे इल्लवु. अदु अप्रस्तुत प्रशंसॆयागुत्तदॆ. अर्जुननु तन्न धर्म वन्नु त्यजिसि तनगिंत उत्कृष्टवाद : ब्राह्मणधर्मवन्नु विश्वामित्ररहागॆ अपे क्षिसिद्दरॆ ई उपदेशवु आग सार्थकवु. इल्लि अदर प्रसक्तिये इल्लवु. हागॆ अर्थ हेळिदरॆ इन्नॊंदु दोषवू प्राप्तवागुत्तदॆ. स्वनुतवाद पर धर्मवू प्रशस्यवे ऎंब अपार्थ उंटागुत्तदॆ. परधर्मवु स्वनुष्ठित नागलि दुरनुष्टितवागलि निंद्यवे सरि. शंबूकनॆंब शूद्रनु परधर्मवाद तप सृन्नु माडिदुदरिंदले भगवन्निग्रहवुंटागि श्रीरामन आज्ञॆयिंद कॊल्लल्प ट्रनु. आगलि युद्धवन्नु परित्यागमाडिद अर्जुननिगॆ उपदेशरूपदल्लि स्वधर प्रशंसॆय जॊतॆयल्लि परधर्मनाद ब्राह्मणादि धर्मगळ अवलंबनॆय निंद्य वॆंदु हेळुवदु युक्तवे, आदुदरिंद हागॆ हेळलु प्रसक्तियुंटॆंदरॆ, आगलू मेलॆ हेळिद परधर्मवू प्रशस्यवॆंदुंटागुव दोषवु तप्पिद्दल्लवु. अर्जुननिगॆ स्वधर्मवाद युद्धद परित्याग बेकॆ विना ब्राह्मणनागबेकॆंब आशॆयु सुतरां इल्लवु, युद्ध परित्यागवू स्वधर्मवॆंदु भ्रमिसिरुव अर्जुननिगॆ अदु पर धर्मवागुत्तदॆ, आदुदरिंद भयावहवॆंदु श्रीकृष्णनु तोरिसि कॊडुत्तानॆ ऎंदरॆ स्वनुष्ठि तात् परधरात् ऎंबल्लि स्वनुष्टि तात् ऎंबुदक्कॆ अर्थवु कूडु वदिल्लवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Jnaana Yoga is difficult to practise due to contact with Prakriti and susceptible to stoppage.
+
+Significantly during practice of Karma Yoga with limited success, if death occurs, it does not matter and it continues in the next birth without obstacles.
+</details>
 </details>
 
 प्रकृति-संसृष्टस्य स्वेनैव उपादातुम् अशक्यतया **परधर्म**-भूतो ज्ञान-योगः प्रमाद-गर्भतया **भयावहः।**
@@ -221,6 +242,11 @@ Jnana Yoga is fraught with fear because of the possibility of errors for anyone 
 ज्ञानयोगवु स्वधर्मवल्लदॆ परधर्मवागिरुवदरिंद अनुपादेयवॆंदू हेळु वदु सरसवादुदरिंद स्वधर्म परधर्म शब्दगळु इल्लि कर्मयोग ज्ञान योगवॆंब अभिप्रायगळन्ने सूचिसुत्तवॆ. हीगॆ स्वधर्म परधर्म पदगळिगॆ अर्थ हेळिदरॆ ज्ञानयोगक्कॆ प्रशस्यत्व उंटादरू युक्तवे सु, अदक्किंत प्रशस्य तर कर्मयोगवॆंदागुत्तदॆ, वर्णाश्रम धर्म पदगळु ई शब्दगळॆंदरू हिंदिन ऎरडु श्लोकक्कू ई श्लोकक्कू मत्तु ई श्लोकक्कू मुंदिन श्लोकक्कू सण्णतिगळु एर्पडुवदिल्लवु. कर्मयोगवे श्रेयस्करवॆंदु अर्थ माडिदरॆ ज्ञान योगवु कष्ट साध्यवॆंदागुवदरिंद हिंदक्कु मुंदक्कु सण्णति कॊडुत्तदॆ. हिंदिन श्लोकगळल्लि उपपादिसल्पट्ट दुश्य कत्ववे इल्लियू समर्थिसल्पट्टितु. मुंदिन श्लोकदल्लिन अर्जुन प्रश्नॆगू सज्जतियु दॊरॆयुत्तदॆ. इच्छॆ यिल्लदिद्दरू पापा चरणॆगॆ कारणवेनॆंबुदु प्रश्नॆयु ; आ प्रश्नॆयु ज्ञानयोगवु दुष्करवादुद
 
 रिंद समंजसवादुदे. ॥३५॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+But Jnaana Yoga is susceptible to errors due to contact with Prakriti and not easily adaptable (35).
 </details>
 </details>
 </details>

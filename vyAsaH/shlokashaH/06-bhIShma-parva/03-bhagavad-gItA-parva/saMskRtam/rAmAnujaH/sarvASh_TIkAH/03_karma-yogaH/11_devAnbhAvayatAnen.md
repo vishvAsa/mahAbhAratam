@@ -96,6 +96,24 @@ Even if someone worships a देवता such as Agni, Indra, Varuna etc, thou
 
 इदक्कॆ प्रमाणवेनादरू उंटो ऎंदरॆ मुंदॆ गीता ९-२४नॆय श्लोकदल्ले श्रीकृष्ण भगर्वारवर उक्तिये इदॆ ऎंदु अदन्नु उदाहरिसुत्तारॆ: “अहं हि-नानेयल्लवे, सत्व, यज्ञानां-समस्त यज्ञगळन्नु भोक्ता - परिग्रहिसि आनंदिसुवनु मत्तु प्रभुः - अवुगळन्नॆल्ला नित्वहिसिकॊडुव सामर्थ्यवुळ्ळवनु”, इति हि नक्षते - ऎंदल्लवे मुंदॆ हेळल्पडुत्तदॆ. आदुद रिंदले श्री विष्णु सहस्रनामदल्लि यज्ञ पति, यज्ञवाहनः, यज्ञ कृत्, यज्ञ भुक् इत्यादि नामगळुंटु. दासनु बरॆदिरुव सहस्रनाम भाष्यदल्लि इवुगळ तात्प व्यवन्नु काणबहुदु. आ देवतॆगळु मच्छरीरकरागि मदात्मकरादुदरिंद अवर आरा धनॆयु तन्न आराधनॆये आगुवदरिंद नन्निंद सल्पिसिद फलवे अवर मूलक दॊरॆयुत्तदॆंब भाववु. यज्ञन आराधिताः - हीगॆ यज्ञदिंद आराधिसल्पट्ट मदात्मकाति - नन्नन्ने आत्मावागिवुळ्ळ, ते देवाः - आ देवतॆगळु, स्वाराधना पेक्षि तान्न पानादिकै - तम्म आराधनॆयिंद ई यज्ञ करगळाद निम्मिंद अपे क्षिसल्पट्ट अन्न पान मॊदलादवुगळिंद, युर्ष्मा - निम्मन्नु, पुष्पातु - वृद्धि हॊंदिसि रक्षिसलि; इदु भावयन्नुवः ऎंबुदर व्याख्यानवु; देवतॆगळ भाव नॆयु आ यज्ञानुष्ठानद प्रतिफलवागि एनॆंदरॆ अवरुगळु मदात्मकरादुदरिंद नन्न सानुसार निमगॆ अन्न पानादिगळन्नु ऒदगिसिकॊट्टु निम्मन्नु पोषिसि अभिवृद्धिगॆ तरुवदे, अवरु निमगॆ तोरिसुव भावनॆयु, ऎंदु तिळिसुववक्कागि,
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11 By this, propitiate the gods, and may those gods nourish you (in return) Thus, supporting each other, may you obtain the highest good.
+
+May these gods,
+
+'By this, by that (sacrifice) which constitutes worship of the gods, propitiate the gods who constitute My body and have Me as their Self For He (Sri Krsna) will say (later) "For I am the enjoyer as also the lord of sacrifices" (BG IX 24) propitiated by sacrifices and having Me as their Self, nourish you (in return) with food, drink and such other things which are needed for carrying out their worship Thus, supporting each other, may you obtain the hughest good called moksa
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** of plenty fulfilling all your wants'
+
+How should this be done, then?
+
+By sacrifice you propitiate or foster the gods who form 'My body and have Me as their self'.
+</details>
 </details>
 
 > अहं हि सर्व-यज्ञानां  
@@ -122,6 +140,11 @@ For Sri Krsna will say later on: 'For I am the only enjoyer and the only Lord of
 
 र्दता न प्रदायॊय्यो भावयन्नुवः ऎंबुदक्कॆ हागॆ व्याख्यानवु. “कृतेक प्रतिकर्तव्यं एषधर सनातनः” ऎंब सनातन धर्मविरुवदरिंद, नीवु यज्ञमूलक आराधिसिदुदा दरॆ, अवरु नन्न आज्ञानुसार प्रत्युपकाररूपदल्लि अन्नपानगळन्नु कॊट्टु सलहुत्तारॆंब भाववु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the text later 9.24, the Lord says I am the only enjoyer and the only Lord of the sacrifices'.
+</details>
 </details>
 
 यज्ञेनाराधिताः **ते देवा**  
@@ -145,6 +168,17 @@ Worshipped by sacrifices, may these gods, who have Me as their Self, nourish you
 
 चतुर्थ-शङ्का-परिहारम् अभिप्रेत्याह -- **स्वाराधनेति**।  
 देवैर् आराधकानां भावनं नामापेक्षितैः पोषणम् इत्य् अभिप्रायेणोक्तं -- **पुष्णन्त्व्** इति।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+121. Compare the famous verse in M B (V 42 35) "He who understands differently (e, as independent) the soul which exists in a different way (se, as utterly dependent on God)-what sin remains uncommitted by that thief who steals away the soul?" It is also pointed out that the verb 'dasynie', being in the arminepada form or that form which implies an action belonging or reverting to oneself, must here refer only to such giving as is intended for the giver's benefit Verse 15]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Let these gods, with Me as their Self, nourish you with food, drink etc. which incidentally are needed for their worship. Thus fostering each other, may you achieve the hightest good which is Moksha (liberation) (11).
 </details>
 </details>
 

@@ -30,6 +30,11 @@ Sloka 16.22 16.22
 
 हिताचरणॆय मूलक, परा॰गति॰ - श्रेष्ठवाद गतियन्नु, दिव्य वैकुंठप्राप्ति यन्नु, या-हॊंदुवनु. ई काम क्रोध लोभगळु तमोद्वारगळॆंदु हेळिदुदर अभिप्रायवु नरकक्कॆ द्वारगळॆंदे अर्थ माडिदरॆ पुनरुक्ति दोष उंटागुत्तदॆ. आदुदरिंद तमोगुणगळिंदुंटागुव दुःख, अज्ञान मॊदला दवुगळिगॆ हेतुभूतगळु ऎंदु अर्थमाडबहुदु, अवुगळु आत्मपरमात्म विषयक ज्ञानविल्लदिरुवदरि॰द, ज्ञानांधकारक्कॆ हेतुगळु ऎंब भाववु. री॰ग् क्षये ऎंब धात्वर्थदिंद ई चेतननिगॆ नाशविल्लवु ऎंब भाववन्नु तोरिसुव दक्कागि नर शब्दवु. आदुदरिंद हिंदिन श्लोकदल्लि नाशनमात्मनः ऎंबुदरिंद आजीवनक्कॆ विघातरूपवादुदु ऎंबर्थवन्नु इल्लिन नरशब्दवु सूचिसुत्तदॆ. हीगॆ तुंबा अनर्थगळिगॆ हेतुगळाद ई मूरन्नू त्यजिसिद नरनु, तन्न श्रेय स्सिन आचरणॆयन्नु माडिकॊंडु, मुक्तियन्नु हॊंदुवनु ऎंदु हेळिदनंतर, ओ कौन्सॆयने नरावतारियाद नीनू अवु मूरन्नू त्यजिसि, श्रेयश्चरणॆ यन्नु माडिकॊंडु दिव्यवैकुंठवन्नु हॊंदु ऎंदु हेळतक्कद्देनिदॆ ऎंब व्यज्ञार्थवु सूचितवु. महा कविगळु व्यज्ञार्थगळिल्लदॆ काव्यगळन्नु दयपालि सुवदिल्लवु. इल्लि हिताचरणॆयु यावुदॆंदरॆ परमात्म कटाक्ष, इंद्रियजय, सद्दु रु प्राप्ति, शास्त्र जन्य ज्ञान, करयोगानुष्ठान, आत्मावलोकन, परमात्म पासनवु, हीगॆ हिताचरणॆयन्नु कैकॊंडु, मोक्षवन्नु हॊंदुवनु. ऎंब तात्परवु. हीगॆ मोक्षसाधनवाद हिताचरणॆये इल्लि श्रेयः - ऎंब शब्ददिंद हेळल्पट्टु दुदु ऎंदु भाविसतक्कद्दागिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+22 One who has escaped from these three ways to darkness works, 0 Arjuna (Kaunteya)' for the good of the self and thence reaches the supreme goal
+</details>
 </details>
 
 **एतैः** काम-क्रोध-लोभैस् **तमो-द्वारैर्** मद्-विपरीत-ज्ञान-हेतुभिर् **विमुक्तो नर आत्मनः श्रेय आचरति** -- लब्ध-मद्-विषय-ज्ञानो मद्-आनुकूल्ये प्रवर्तते।
@@ -79,6 +84,20 @@ One who leaves kaama, krodha, lobha – attains shreyas and then attains paramat
 
 तमोगुणद फलवु मद्वि परीतज्ञानवु, अदक्कॆ हेतुगळादवु ऎंदु फलपरन्न वाद अर्थवु, इदरिंद विमुक्त ऎंदु हेळिदुदरि॰द तमोगुणदि॰दलू विमोचनॆयु उ॰टॆ॰दु हेळिद॰तायितु, श्रेयः आचरति - ऎंदरॆ मदानु कूल्य प्रवत्रते - ऎंबर्थ हेगॆ ऎंदरॆ प्रथमतः शास्त्रवु नन्न अज्जा वादुदॆंदू, अदक्कनुगुणवागि अनुकूलवागिये नडॆयबेकॆंब स सङ्कल्प उंटादरॆ ऎल्लवू सरिहोगुत्तदॆंब भावदिंद हागॆ अभिप्रायवु. शास्त्रदल्लि ममतॆ हुट्टिदरॆ श्रेयस्सिन परंपरॆगळॆल्ला उंटागुत्तवॆ. तानु देहक्कि॰त विलक्षणनॆंब भाववू, परमात्मनु सश्वरनु, तानु आतनिगॆ दासभूतनू ऎंबुदू, आतनन्नु हॊंदि आतनिगॆ कैय्य माडुवदे स्वरूपवॆंबुदू, हागॆ आतनन्नु हॊंदलु प्रतिबंधकवागिरुव प्रकृति संबंधवन्नु कळॆदुकॊळ्ळलु उपायवेनॆंबुदू, हीगॆ श्रेयः परंपरॆगळुंटागुत्तवॆ ऎंब भावदिंद मदानु कॊट्टे प्रवरते - ऎंदु व्याख्यानमाडिदरु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+One who has escaped from these, that 16, from desire, anger and greed, which are the ways to darkness and the causes of perverse knowledge about Myself, works for the good of the self Having gained knowledge about Myself, he strives to be friendly towards Me Thence (se., from striving for the good of the self), he reaches the supreme goal which is none other than Myself
+
+He (Sri Krapa) teaches us that the chief cause leading to this hell is the disregard of the bästras
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** One freed from these three-fold gates of darkness, O Arjuna, performs acts conducive to the self he attains the Supreme destination He who discards scriptural injunctions, acts under the influence of his whims , attains the
+
+Released from 'thamodvaarai'- gates of darkness - that is, desire anger and greed, which lead to erroneous knowledge of Myself - he indeed works for the good of the self.
+</details>
 </details>
 
 **ततो** माम् एव **परां गतिं याति**।
@@ -127,6 +146,17 @@ Sri Krsna now teaches that the main cause of this Kind of degeneration is lack o
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हागॆ मत्राप्तिगॆ तम्म तुन्यायद प्रकार मदुपासनॆये मुख्यवाद हिताचरणवॆंदु हेळिदंतायितु ; आदुद रिंदले मामेव परा॰गति' ऎंब व्याख्यानवु. ॥२२॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+805 Siddhi is glossed by Sri Sankara as for attaining any of the fundamental aims of life mean success in pursuing the means for paradiaal of such happiness along with the gods. purupartha yogyata', fitness T C explains that it may happiness or the enjoyment
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Directed towards Me with his knowledge of Myself, he reaches Me, the Supreme goal (22).
 </details>
 </details>
 </details>

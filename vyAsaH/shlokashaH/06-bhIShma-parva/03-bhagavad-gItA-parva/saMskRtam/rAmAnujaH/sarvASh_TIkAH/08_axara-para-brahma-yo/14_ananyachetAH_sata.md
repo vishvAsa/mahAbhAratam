@@ -146,6 +146,11 @@ It was told in Bhashya earlier that the यत् शब्द found in slokas �
 
 भाष्यार्थवु:-ज्ञानियादरो तन्नन्ने सुलभवागि हॊंदुवनॆंदु उप देशिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+14 I am easy of attainment O Arjuna (Partha), to that yogin who is ever united with Me, whose mind is not in anything else and who remem bers Me continuously at all times
+</details>
 </details>
 
 **नित्यशो माम्** उद्योग-प्रभृति **सततं** सर्व-कालम् **अनन्य-चेता यः स्मरति**  
@@ -198,6 +203,20 @@ It was told in Bhashya earlier that the यत् शब्द found in slokas �
 द्योतितवाद अभिप्रायगळन्नु व्यक्तपडिसुत्तारॆ
 
 नन्नन्नु नित्यशः - ऎंदरॆ उद्योग प्रकृति - उपासन मॊदलु गॊंडु मनस्सु बेरॆ विषयगळल्लागलि बेरे उपायगळल्लियागलि प्रवरिसदॆ प्रति नित्यदल्लि सायुवतनक, सततं ऎंदरॆ सर्वकालं - सर्वकालदल्लू, आनन्य चेता यः स्मरति ऎंदरॆ आत्मर्थ मयन - नन्नल्लि आतनिगिरुव प्रीतियु इष्टॆंदु हेळलु असाध्यवादुदरिंद, मत्त्याविना - नन्न स्मरणॆयि ल्लदॆ, आत्मधारण मलभमानः - आत्मधारणॆय हॊंददवनागि, नन्नल्लि निर तिशयप्रियवाद स्मृतियन्नु, यः करोति - यावनु माडुत्तानो, अनन्य चेता यः स्मरति ऎंबुदक्कॆ अष्टु तात्सरवॆंब भाववु, आतन स्मर णॆयिल्लदॆ तनगॆ आत्मदारणॆये साध्यविल्लवॆंदु अत्यंत प्रीतियिंद यावनु स्मरि सुत्तानॆ ऎंदरॆ उपासिसुत्तानो, इल्लि हेळिरुव स्मृतियु भक्तिरूपापन्नवागि तैलधारॆयहागॆ अविच्छिन्न स्मृतिसंतानवु, तस्य - अंतह नित्ययुक्तस्य ऎंदरॆ नित्य योगं कांक्षमाणस्य - यावागलू तन्नॊंदिगॆ वैकुंठदल्लि सदा सेरि रुवदन्नु अपेक्षिसुव, योगिनः - भक्तियोगनिष्ठनिगॆ, अहं सुलभः ऎंदरॆ आहमेवप्राप्यः - नाने प्राप्यनु, नमद्भाव ऐश्वरादिकः-नन्निंद भाविस ल्पट्ट ऎंदरॆ संकल्पिसल्पट्ट ऐश्वरवे मॊदलादवुगळु आतनिगॆ प्राप्य वल्लवु, मत्तु सुप्रापश्च - बहु सुलभवागि प्राप्यनॆंब भाववु. ऐश्वर्यार्थिगळ फल क्किंतलू तानु प्राप्यनागुव फलवु निरतिशयवादुदु, हागादरॆ पडॆयुवदु कष्टवो एंदरॆ सुलभवु ऎ॰दु हेळुवदक्कागि, सुप्रापक्ष ऎंब व्याख्यानवु. इल्लि अहमेव ऎंदु प्राप्यनु नाने ऎंदु अवधारणदॊंदिगॆ व्याख्यानवे तक्कॆ? ऎंदरॆ ज्ञानिय प्राप्यवु हिंदॆ हेळिद ऐश्वय्यार्थि जिज्ञासुगळिगिंत विलक्ष णवादुदॆंदु तिळिसुवदक्कागि ऎंदु भाविसतक्कद्दु. हिंदॆ, अवरु मद्यावं याति ऎंदु हेळल्पट्टितु. इल्लियादरो अहं सुलभः ऎंदिरुवदरिंद आह मेव प्राः ऎंबुदु आर्थवागि तोरिबरुत्तदॆंब भाववु. हीगॆ ऐश्वर्या र्थिगळ हागल्लदॆ ताने प्राप्यनागबेकादरॆ ई ज्ञानिगॆ एनादरू कष्टवो ऎंदरॆ कष्टवेनू इल्लवॆंदु सुलभ शब्दक्कॆ सुप्रापज्ञ ऎंब व्याख्यानवु. इदरिंद सर्वॆश्वरन आश्रित वात्सल्यवु प्रदर्शिसल्पट्टितु. वात्सल्यदिंद सुलभनु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I am easy to attam by that yogin who is over united with Me. that is, who desires eternal union with Me who remontbers Mo, having nothing else in mind, continuously, that is, (without interruption) from the time the work (of meditation) was started, and safatam, at all times who on account of My bong exceedingly dear to him, is unable to obtam support and sustenance for himself without remembering Me, and indulges in memories (of Myself) wluch are exceedingly dear I alone am the object of attainment (to such a yogin), not a state of Myself like that of sovereign power and enjoyment And I am very easily attamed (by him)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** For the one thinking of Me constantly without deviation, I am easily attainable.
+
+Having taught the type of contemplation to the aspirants of wealth and Kaivalya., now the Lord turns to meditation to be undertaken by Jnaani.
+
+The Yogin who is in constant contact with Me (nityashah), recollects Me with extreme devotion, is unable to sustain himself without cherishing My Memory; I am easily accessible to him.
 </details>
 </details>
 
@@ -269,6 +288,24 @@ I will most lovingly bestow that buddhi yoga by which they can attain ME. I will
 ॆ १५
 
 कादियल्लि ई श्लोकद सज्जतियन्नु सूचिसि मामुपेत्य ऎंदिरुवदरिंद इल्लि सुलभनागि प्रात्यनु ऎंबर्थवे समंजसवु. आदुदरिंद श्री यतिवररु अह मेव प्राप्यः ऎंदु भाष्य बरॆदिरुत्तारॆ. सुलभ शब्दक्कॆ सुखेनलभ्यतॆ ऎंब श्री शंकराचार्यर अभिप्रायवू, श्री यतिव‌र अभिप्रायवू ऒंदेयागिरु इदॆ. हीगॆ नित्ययुक्ततॆयु अनन्य चेतसवागिरुवदू ऎरडू इद्दु बिट्टरॆ नानु सुलभनॆंदू, योगनिष्पत्ति, निर्माणक्रम, अर्चिरादि मार्ग, नन्न प्राप्ति, इवॆल्लवू ननगे सेरिदवु, अवुगळ भारवॆल्ला नन्नदु, आदुदरिंद अनन्य चेत नागि नित्ययुक्तनागि यावजीववू उपासनॆ माडिकॊंडु सदा नन्नन्नु चिंति सुत्तिरु ऎंदु उपदेशिसि, इदेनू कष्टवादुदल्लवु, अ॰तवनिगॆ नानु सुलभनागि प्राप्यन ऎंदु हेळिदरु. हीगॆल्ला व्यक्तवागि तन्न परम सौलभ्यवू कृपॆयू, ज्ञानिय विषयदल्लुंटु ऎंदु हेळिद्दरू, अनन्य चेता कृततं यो मां स्मरति ऎंदु हेळिरुवदु कष्टवॆंदे भाविसि १२ नॆय अध्यायदल्लि इदन्नु जिज्ञा सुवागि उपासिसले ऎंदु केळुत्तानॆ. अदक्कॆ ज्ञानियागिये उपासिसु, अदे सुलभवॆ॰दू हि॰दिन श्लोकदल्लि हेळिदुदन्ने पुनः ज्ञापिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Unable to put up with his separation (from Myself), 1 Myself want him The moaning is that J Myself give him that progress in his worship which is required for attaining Me, the destruction of all obstacles thereto and the condition of My being extremely dear to him etc
+
+It is revealed in the srut "Ho whom this (self) chooses, by him He can be gamed" (Mund Up III 23 & Kath, Up II 22) And He (S1 Krona) will also teach "To them who wish to be constantly unted (to Me) and who worship Me, I give with love that particular mental condition by which they attain to Me Out of mercy to those very persons, I who am seated in their mental structure (as the object of thought), destroy the darkness born of ignorance by means of the shumg light of knowledge" (X 10-11)
+
+Hereafter, in the remaining portion of (this) chapter, He (Sr Krana) teaches that the men of wisdom and the aspirants after kaivalya do not return (to re-birth), while the seekers after sovereign power and enjoyment do so return
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The one and only object he covets is Myself.
+
+I help him in 'maturing' his upaasana, annulling obstacles thereto and ensure a state of mind by which I am extremely dear to him.
+
+Mundaka (3.2.3) and Katopanishad state: 'He whom this (self) chooses, by Him He can be realised' (14).
 </details>
 </details>
 </details>

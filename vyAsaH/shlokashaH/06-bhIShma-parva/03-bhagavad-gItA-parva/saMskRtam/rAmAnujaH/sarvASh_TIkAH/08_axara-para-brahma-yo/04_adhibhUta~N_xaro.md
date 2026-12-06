@@ -65,6 +65,22 @@ Gods but their enjoyments will also be superior.
 
 मुंदॆ अधियज्ञ शब्दक्कॆ भाष्यवन्नु बरॆयुवरागि अदु ऎल्ला भक्तरिगू ज्यातव्यवॆंदुपदेशिसुत्तारॆ.-अधियजोहमेव ऎंबुदर तात्परवेनॆंदरॆ, अधियज्ञ शब्दनिद्दिद्रोहमेव - अधियज्ञ शब्ददिंद बोधिसल्पट्टवनु नाने ऎंबुदु. अधियज्ञ शब्दद निर्वचनवु हेगॆ ऎंदरॆ मुंदिन वाक्यदिंद तिळिसु तारॆ-यज्ञराराध्यतया वरमानः - यज्ञगळिंद आराधिसल्पट्टवनागिरु ववनु; अधियज्ञनॆंदरॆ यज्ञदल्लि संबंधिसिदवनु ऎंबर्थवागुवदरिंद यज्ञॆ राराध्यतया वरमान' ऎंदु भाष्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+4 The superior material entities (adhibhuta) are perishable things And what is superior to the gods (adhadasvatam) is the purusa (the indi- vidual soul) O best of embodied beings, I am Myself here in this body the essence of the saorifice (adhyayña)
+
+The superior material entities which have been enjoined as neces- sary to be known by the seekers after power and prosperity are perisha- ble things They remain in the ether (of space) and other elements as their particular evolutes and have perishability for their nature They consist of sound, touch etc, with what supports them (namely, the elements), but are different (from the sound etc of ordinary experience) Sound, taste, touch, form and smell, which are different (in a superior way), along with what supports them, are to be attained by the seekers after power and prosperity and should be meditated on by them
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** best of embodied beings , the ever- changing physical existence is Adhi- -bhoota; Adhidaivata is the indvidual self, Purusha, present in demigods , sun etc. And I the Supreme Lord here, am Adhiyajna (the Lord of sacrifices) And he who departs from the body thinking of Me alone at the time of death attains My being ; of this there is no doubt.
+
+The seekers of wealth, power etc, require to understand the ever- changing existence known by the term Adhibhoota.
+
+They are superior material elements that remain in ether or space and are "the volutes of material elements "which are of perishable nature.
+</details>
 </details>
 
 विलक्षणाः साश्रयाः शब्द-स्पर्श-रूप-रस-गन्धा  
@@ -128,6 +144,16 @@ s.
 
 अत्र ऎंदरॆ ई इंद्रादिगळल्लि, अवरु यारॆंदरॆ, ममदेहभूते इदु मूलद देहे ऎंबुदर व्याख्यानवु, नन्न देहरूपराद ई देवतॆगळल्लि, आत्म तयास्थितोहमेव आत्मावागि इरुववनु नानॆये, अधियज्ञ ऎंबल्लि अधिशब्द 'दिंद बोधित संबंधवु हेगॆ ऎंदरॆ, आ इंद्रादिगळु ननगॆ शरीरवु, अवरुगळिगॆ नानु आत्मा हीगॆ संबंधवु. शरीरक्कॆ माडिद आराधनरूप उपचारगळॆल्ला शरीरदल्लिरुव आत्माविगॆ ऎंबुदु स्पष्टवॆंब भाववु. नम्म शरीरक्कॆ माडिद सकलोपचारगळिंद नम्मल्लिरुव आत्मनु हेगॆ आनंदिसुवनो हागॆ ऎंब भाववु. देहक्कॆ हाकिद हारवु ऒळगिरुव आत्मनन्नु हेगॆ प्रीतिगॊळिसुत्तदो, हागॆ शरीर गळाद ई इंद्राद्याराधनॆगळिंद आत्मावाद ताने प्रीतनागुवनॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The purusa is the one superior to the gods The puruza 18 indicated by the expression, 'adhidawata' The puruşa remains superior to the gods remains, that 18, superior to all the gods like Indra, Prajapati and others, and is the enjoyer of sound etc, which are different from (and superior to) the multitudes of enjoyments of Indra, Prajapati and such gods And that state of being the enjoyer is to be meditated upon by the seekers after prosperity and power as the goal to be reached.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+They are different, although of the nature of sound, touch etc, from their basic subtle elements, and one of many kinds and 'seekers of prosperity' should contemplate upon them, 'Purusha' standing for Adhidaivata is superior to demi-gods like Indra, Prajapati and others, and superior to the enjoyments of these demigods.
+</details>
 </details>
 
 सा च भोक्तृत्वावस्था ऐश्वर्यार्थिभिः प्राप्यतयानुसन्धेया।
@@ -164,6 +190,11 @@ Sloka
 ई अभिप्रायवे हिंदॆयू “यां यांतनुं” ऎंबल्लि (गी. ७. २१) उपपादित वागिरुत्तदॆ ; अदन्नु ज्ञापिसुवदक्कागिये, अव्र देहे ऎंदु मूलदल्लि हेळिदु दक्कॆ, मम देह भूते ऎंदु भाष्यवन्नु बरॆदिरुत्तारॆ. नमगॆ देह प्राप्ति यादरो प्रारब्धकर्मानुगुणवागि ; परमात्मनिगॆ ई चिदचित्तॆल्ला शरीरवागिरु वदु करमूलकवल्लवु, स्वसङ्कल्पानुगुणवागि ऎल्लक्कू आतनु आत्मवादुदरिंद देहवॆंब श्री कृष्णक्तिगॆ देहभूत, देहप्रायवादुदॆंब व्याख्यानवु.
 
 अवरुगळिगॆ कॊडुव हविन्नू कूड ननगेने ऎंबदागि चतुर्मुखनु देवतॆ गळन्नु समाधानमाडिद इतिहास मूलक प्रमाणसिद्दवु. आगलि, अत्रदेहे ऎंबुदक्कॆ इन्सादौ ममदेह भूते ऎंब व्याख्यानवु हेगॆ ऎंदरॆ, यज देव पूजायां ऎंब अधियज्ञ शब्दद व्युत्पत्ति मूलक देवतॆगळाद इंद्रादि गळ आराधनॆ ऎंबर्थवु तोरिबंदु अंतह आराधनॆयिंद आराध्यनु ताने ऎंदु अधियजेहमेव ऎंदु हेळिदरु. अवरुगळु आराधिसल्पट्टरू ताने आराधिसल्पट्टवनु ऎंबुदु अवधारणदिंद सूचितवु. आदुदरिंदलू अहमेन ऎंब अवधारणवु. हागॆये “विष्णुस्सा देवताः” ऎंब श्रुति प्रमाणवू इरुत्तदॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He, such an enjoer, should be contemplataed upon by the seekers of prosperity.
 </details>
 </details>
 
@@ -212,6 +243,22 @@ I alone am connoted by the term Adhiyajna (sacrifice). Adhiyajna denotes one who
 
 ई अवधारणक्कॆ इन्नॊंदु विधवागियू स्वारस्यवन्नु कल्पिसबहुदु, हेगॆंदरॆ हिंदॆ अर्जुननु प्रश्निसिद, ब्रह्म, अध्यात्म, कर, अधिभूत अधि दैवत शब्दगळिंद तानल्लदॆ इतर वादवुगळु हेळल्पट्टवु, ईग अधियज्ञ शब्द दिंद निर्दिष्टनादरो नाने ऎंदु अवधारण प्रयोगवॆंदादरू भाविस बहुदु. अर्जुन प्रश्नॆयाद, अधियज्ञः ; कथ॰कोत्र ऎंबल्लि ई कथं ऎंबंशगळल्लि इदरिंद उत्तरवु हेळल्पट्टितु, यज्ञः आराध्यतया, अधि यज्ञ आहमेव ऎंबुदु क ऎंबुदक्कॆ उत्तरवु कथम् ऎंबुदक्कॆ उत्तरवु यज्ञॆ राराध्यतया” ऎंबुदु; एकॆंदरॆ ई देवतॆयु, परमात्मनाद तनगॆ शरीरवागिरुवदरिंद ताने आराध्यनु ऎंब भाववु. ई अभिप्रायवन्ने “विष्णु. सादेवताः” ऎंब श्रुतियु बोधिसुत्तदॆ. ई अधियज्ञ विषय ज्ञानवु ज्ञानिगॆ मात्रवे अथवा अर्थार्थिगॆ मात्रवे आवश्यकवॆंदु भाविसतक्कद्दल्लवु, उपासन सामान्यक्कॆ आवश्यकवागि नाल्कु जन भक्तरिगू बेकादुदॆंदु मुंदिन वाक्यदिंद तिळिसुत्तारॆ. हीगॆ इंद्रादिगळागि नन्न शरीरप्रायरादवरल्लि इरुव नाने, यज्ञॆराराध्य इति - यज्ञगळिंद आराधिसल्पट्टवनु ऎंबदागि, महा यज्ञगळे मॊदलाद नित्य नैमित्तिकगळन्ननुषि सुव वेळॆयल्लि त्रयाणामधि कारिणां, आर्त मत्तु अर्थार्थियाद ऐश्वय्य कामि, जिज्ञासु, ज्ञानिगळाद मूरु अधिकारिगळिंदलू, अनुसंधेय मेतत्-इदु तिळियतक्क विषयवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I am Myself the essence of the sacrifice I alone am indicated by the expression, 'adhiyajña'. 'Adhyaña' means one who is the object of worship through sacrifices Here, in Indra and others who constitute My body, I remain as their Self, and I alone am the object of worship through sacrifices 7 In this way, this (adkiyaja) is to be meditated on by the three classes of qualified aspirants at the time of the performance of the daily and occasional rites like the (five) great sacrifices
+
+**Notes:**  
+379. Arjuna's question in VIII 2 is "How and who is the essence of the sacrifice here in this body?" T C suggests that here' may mean in respect of Indra or any such god known from the scriptures'. In this may refer to such a god who is visible to Arjuna Or' here' may refer to the sacrifice itself. The 'how' of Arjuna's question is answered by the Lord being the object of worship through sacrifices.  
+380. The story of this Bharata is told in the puranas See, eg, Bhagavata (V. 7-15). It is said that, though a sage, he became attached to a deer to such an extent that he died thinking of the animal. In his next birth, he was born a deer.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I alone stand for the term Adhiyajna - propitiated in sacrifices.
+
+Sacrifices to demigods like Indra form My body.
+</details>
 </details>
 
 ऽहम् एव यज्ञैर् आराध्य इति  
@@ -235,6 +282,13 @@ I dwell as their Self and I alone am the object of worship by sacrifice. In this
 मोक्षवे क्रमेण उंटागुव संदर्भदल्लि विलक्षण शब्दक्कॆ अर्थमाडुवदॊंदु कष्टवे ? इंतह पुरुषनिगिरुव ऐश्वर्यवीग ऐश्वय्यार्थिगॆ ज्ञातवांशवॆंदु भोधिसल्प ट्टितु.
 
 इदु मुख्यवागि ऎल्ला भक्तरुगळिंदलू तिळियतक्क अंशवु, एतक्कॆंदरॆ नित्य नैमित्तिकगळू महा यज्ञगळल्ले सेरिदवुगळागि, अवुगळल्लि देवतॆगळन्नु कुरित आराधनॆयागि तोरिबरुवदरिंद, अंतह आराधनॆगळल्लि श्रियःपतिये आराधि सल्पडुवनॆंब, अन्यदेवताराधनॆयु ऎंदिगू आगुवदिल्लवॆंब, विषयवु मुख्य वागि तिळियतक्कद्दॆंब भाववु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+"I dwell as their Self "and" I alone am the object of Worship by Sacrifice".
+
+This is common to all the three groups for contemplation during rituals (4).
 </details>
 </details>
 </details>
