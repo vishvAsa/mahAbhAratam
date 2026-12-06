@@ -209,6 +209,22 @@ Thus difference of function each appropriate to matter and soul—when in conjun
 पुरुषः प्रकृति-स्थो हि भुङ्क्ते प्रकृति-जान् गुणान् -  
 कारणं गुण-सङ्गो ऽस्य सद्-असद्-योनि-जन्मसु ॥१३-२१॥
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kArya kAraNa karthruthvE hEthu: prakruthir uchyathE \|  
+> purusha: sukha dhu:khAnAm bhOkthruthvE hEthur uchyathE \|\| 13.20
+
+**Word-by-word meanings:** kArya kAraNa karthruthvE – for the actions which are done by the body and eleven sense organs; prakruthi: – prakruthi (which is pervaded by the jIvAthmA); hEthu: – as the cause; uchyathE – is explained; purusha: – jIvAthmA; sukha dhu:khAnAm bhOkthruthvE – for experiencing joys and sorrows; hEthu: – as the cause (by being the abode of such experiences); uchyathE – is explained.
+
+**Translation:** prakruthi (which is pervaded by the jIvAthmA) is explained as the cause for the actions which are done by the body and eleven sense organs [five sense organs for knowledge, five sense organs for carrying out activities and mind]; jIvAthmA is explained as the cause (by being the abode of such experiences) for experiencing joys and sorrows.
+
+> purusha: prakruthisthO hi bhunkthE prakruthijAn guNAn 13.20
+
+**Word-by-word meanings:** prakrusthistha: – being connected to matter; purusha: – jIvAthmA; prakruthijAn – caused by such connection; guNAn – joy/sorrow which are derived through guNas (qualities such as sathva, rajas and thamas); bhunkthE hi – is he not enjoying?
+
+**Translation:** Isn’t jIvAthmA, being connected to matter, enjoying the joy/sorrow which are derived through guNas (qualities such as sathva, rajas and thamas) which are caused by such connection?
+</details>
 </details>
 
 </div>

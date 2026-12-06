@@ -132,6 +132,16 @@ These arise when Tamas is uppermost. That is when stupidity etc., are seen to be
 
 (Non-illumination means the absence of Knowledge of the Self and the Super-Self, due to a person’s spending most of the time in sleep. Inactivity is laziness. Negligence is not being attentive and thereby prohibited works are done. Delusion results from wrong kind of Knowledge, thinking wrong as right and right as wrong, as was the case with HiraNya-KaSipu and Raavana etc.., ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> aprakASO’pravruththiS cha pramAdhO mOha Eva cha \|  
+> thamasyEthAni jAyanthE vivrudhdhE kurunandhana \|\| 14.13
+
+**Word-by-word meanings:** kuru nandhana – Oh descendant of kuru dynasty! aprakASa: – absence of knowledge; apravruththi: cha – laziness; pramAdha – carelessness; mOha: Eva cha – contrary knowledge; EthAni – (all) these; thamasi vivrudhdhE – when thamO guNam rises; jAyanthi – occur.
+
+**Translation:** Oh descendant of kuru dynasty! When thamO guNam rises, absence of knowledge, laziness, carelessness, contrary knowledge occur.
+</details>
 </details>
 
 </div>

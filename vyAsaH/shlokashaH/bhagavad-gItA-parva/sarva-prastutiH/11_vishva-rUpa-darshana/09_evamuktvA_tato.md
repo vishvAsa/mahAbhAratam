@@ -149,6 +149,17 @@ That Form, was like this:—
 
 Sanjaya said: “O King! (Dhrutharaashtra) Having spoken thus, the Supreme Lord of all Yoga (Bhagavaan Sri-Krishna, with all the Supreme and wonderful KalyaaNa-Gunas, who is none other than the Aadhi-Purusha, Parama-Padha-NaaTha, the Supreme Lord Sriman-Narayana), revealed His majestic, Supreme Cosmic form to Arjuna.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sanjaya uvAcha  
+> Evam ukthvA thathO rAjan mahAyOgESvarO hari: \|  
+> dharSayAm Asa pArthAya paramam rUpam aiSvaram \|\| 11.9
+
+**Word-by-word meanings:** rAjan – Oh king dhrutharAshtra! mahA yOgESvara: hari: – krishNa, the lord, who is together with amazing aspects; Evam ukthvA – saying thus; thatha: – then; pArthAya – to the son of kunthI! paramam – incomparable; aiSvaram – exclusive to him; rUpam – viSvarUpam; dharSayAmAsa – manifested.
+
+**Translation:** sanjaya said – Oh king dhrutharAshtra! krishNa, the lord, who is together with amazing aspects, saying thus, then manifested to the son of kunthI, the incomparable viSvarUpam which is exclusive to him.
+</details>
 </details>
 
 </div>

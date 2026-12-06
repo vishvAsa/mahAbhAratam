@@ -207,6 +207,16 @@ The next lower stage is now described:—
 
 (Even when there is every reason to be sad - due to the death of a loved one, the Sage will not grieve. The Sage will not enjoy the material affluence, even if it is all there for enjoying. This is at a lower level, compared to the highest stage in verse-55 above).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhu:khEshvanudhvignamanA: sukhEshu vigathaspruha: \|  
+> vItharAgabhayakrOdha: sthithadhIr munir uchyathE \|\| 2.56
+
+**Word-by-word meanings:** dhu:khEshu – when afflicted by sorrowful aspects; anudhvignamanA: – not agitated; sukhEshu – when benefited by joyful aspects; vigathaspruha: – not elated; vItha rAga bhaya krOdha: – being free from attachment, fear and anger; muni: – meditating upon AthmA always; sthithadhI: uchyathE – is known to be sthitha pragya
+
+**Translation:** One who is not agitated when afflicted by sorrowful aspects, who is not elated when benefited by joyful aspects, who is free from attachment, fear and anger and is always meditating upon AthmA (self), is known to be sthitha pragya.
+</details>
 </details>
 
 </div>

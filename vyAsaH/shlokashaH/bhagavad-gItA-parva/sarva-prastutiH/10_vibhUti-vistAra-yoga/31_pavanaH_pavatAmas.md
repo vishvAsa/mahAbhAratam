@@ -135,6 +135,16 @@ Of those which are fluidic, I am Pāvana = wind. Of weapon-bearers (of warriors)
 
 (Ganga, the Divine River, originated from the feet of Lord Sriman-Narayana during His incarnation as Vaamana. After accepting the 3 feet of Land from King Bali, Sri-Vaamana transformed into Thrivikrama, occupying all the worlds. When Thrivikrama’s Holy Foot reached the Brahma-loka, the four-faced Creator - Brahma washed that Divine Foot of the Supreme Lord Sriman-Narayana with water from his Kamandalu (the holy pot) and that holy water became River Ganga, and flowed down from Brahma-Loka to Heavens, to Earth, to PaathaaLa and got the name ThripaTha-gaamini).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> pavana: pavathAm asmi rAma: SasthrabhruthAm aham \|  
+> jhashANAm makaraS chAsmi srothasAm asmi jAhnavI \|\| 10.31
+
+**Word-by-word meanings:** pavathAm – among the movable objects; pavana asmi – I am wind; Sasthra bhruthAm – among the weapon bearers; aham rAma – I am rAma (the son of dhaSaratha chakravarthi); jashANAm – among the big fishes living in water; makara cha asmi – I am makara fish; srOthasAm – among the rivers; jAhnavI aham – I am gangA (the daughter of jahnu rishi).
+
+**Translation:** I am wind among the movable objects; I am rAma (the son of dhaSaratha chakravarthi) among the weapon bearers; I am makara fish among the big fishes living in water; I am gangA (the daughter of jahnu rishi) among the rivers.
+</details>
 </details>
 
 </div>

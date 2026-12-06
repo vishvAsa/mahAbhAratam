@@ -169,6 +169,17 @@ Void of love for acquiring fame, and void of hate for infamy. Act not done with 
 
 (Obligatory acts are those actions to be done that are mandated by the Vedhic Scriptures, according to an individual’s VarNa-AaSrama-Dharma-s. Such Obligatory acts are to be done with Saathvika-thyaagam, involving KarthRuthva, Mamatha and Phala thyaagam-s. There is no room either for a liking or for dislike while doing the Ajnaa-Kaimkaryams, as they must be done. This leads a person to Saathvik nature).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> niyatham sangarahitham arAga dhvEshatha: krutham \|  
+> apala prEpsunA karma yath thath sAthvikam uchyathE \|\| 18.23
+
+**Word-by-word meanings:** yath karma – The karma (action); niyatham – which is apt (per the individual’s varNa and ASrama); sangarahitham – without attachment (such as “I am the doer”, “this is my karma”); arAga dhvEshatha: krutham – not done with desire for fame or hatred for condemnation; apala prEpsunA (krutham) – done by one who is not attached to the result; thath – that karma; sAthvikam uchyathE – is said to be sAthvika karma.
+
+
+**Translation:** The karma which is apt (per the individual’s varNa and ASrama), which is done without attachment (such as “I am the doer”, “this is my karma”), is not done with desire for fame or hatred for condemnation and not done by one who is attached to the result, is said to be sAthvika karma.
+</details>
 </details>
 
 </div>

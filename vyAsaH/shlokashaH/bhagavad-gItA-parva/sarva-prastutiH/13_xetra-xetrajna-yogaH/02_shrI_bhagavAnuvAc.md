@@ -241,6 +241,17 @@ Bhagavaan Sri-Krishna said: “O Kauntheya! (Kunthi’s son, Arjuna), the learne
 
 (The most important aspect to be understood in spiritual life is that the body is not the Self. When we say; I am a child, I am a grown-up, I am an old person, that I, the Self is not changing and it is the body which changes from a child to a grown-up to an old person).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> idham SarIram kaunthEya kshEthram ithyabhidhIyathE \|  
+> EthadhyO vEththi tham prAhu: kshEthragya ithi thadhvidha: \|\| 13.1
+
+**Word-by-word meanings:** SrI bhagavAn uvAcha – SrI bhagavAn spoke; kaunthEya – Oh arjuna! idham SarIram – this body; kshEthram ithi – as field (for AthmA’s enjoyment); abhidhIyathE – said; Ethathya vEththi – One who knows this body; tham – him; thadhvidha: – Athma gyAnis (those who are knowledgeable about the soul); kshEthragya: ithi prAhu: – call him kshEthragya: (knower of the field).
+
+**Translation:** SrI bhagavAn spoke – Oh arjuna! This body is said to be the field (for AthmA’s enjoyment). Athma gyAnis (those who are knowledgeable about the soul) call such a person, who knows this body, as kshEthragya: (knower of the field).
+</details>
 </details>
 
 </div>

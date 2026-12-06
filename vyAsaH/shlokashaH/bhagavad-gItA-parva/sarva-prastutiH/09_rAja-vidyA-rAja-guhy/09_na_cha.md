@@ -212,6 +212,16 @@ As for Myself, I am quite unconcerned as regard the differences, and I stand as 
 
 (It is the individual karmas of all these beings that is responsible for the differences in these beings getting different bodies like gods, humans, animals and plants. The Supreme Lord Sri-Krishna cannot be blamed as being either partial or cruel for some of the beings’ happiness and some others’ distress. The Scriptures declare the same in Brahma-Suuthraas– 2- 1-34 & 2-1-35 that: “वैषम्य-नैर्घृण्ये न सापेक्षत्वात् तथा हि दर्शयति ॥“ and “न कर्माविभागाद् इति चेन् नानादित्वात् ॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na cha mAm thAni karmANi nibadhnanthi dhananjaya \|  
+> udhAsInavadh AsInam asaktham thEshu karmasu \|\| 9.9
+
+**Word-by-word meanings:** dhananjaya – Oh arjuna! thAni karmANi – those activities (such as creation etc); udhAsInavath AsInam – being indifferent; thEshu karmasu asaktham – being detached from the inequality that occurs as part of such creation; mAm na cha nibadhnanthi – do not bind me (by causing defects such as vaishamya (being inequal), nairghruNya (being unkind) in me)
+
+**Translation:** Oh arjuna! As I am indifferent towards those activities (such as creation etc) and am detached from the inequality that occurs as part of such creation, they do not bind me (by causing defects such as vaishamya (being inequal), nairghruNya (being unkind) in me).
+</details>
 </details>
 
 </div>

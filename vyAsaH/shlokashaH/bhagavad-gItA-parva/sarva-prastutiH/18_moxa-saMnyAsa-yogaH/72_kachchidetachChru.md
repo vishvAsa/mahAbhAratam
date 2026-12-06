@@ -97,6 +97,17 @@ Has this Exposition (of Spiritual Doctrines) made by Me been heard by thee with 
 
 “O PaarTha! (Arjuna), did you hear this (what I spoke to you - Bhagavad-Gita) with a focused mind and with utmost concentration? Has your delusion due to ignorance (that I will not fight), disappeared (destroyed, wiped out), O Dhanamjaya! (Arjuna)?
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kachchidhEthachrutham pArtha thvayaikAgrENa chEthasA \|  
+> kachchidhagyAna sammOha: pranashtasthE dhananjaya \|\| 18.72
+
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! Ethath – this SAsthram (which was explained by me); thvayA – by you; EkAgrENa chEthasA – with single focussed mind; Kachchith Srutham – was it heard? dhananjaya – Oh dhananjaya! thE – your; agyAna sammOha: – the bewilderment rooted in ignorance; kachchith pranashta: – is it destroyed?
+
+**Translation:** Oh son of kunthI! Was this SAsthram (which was explained by me) heard by you with single focussed mind? Oh dhananjaya! Is your bewilderment, rooted in ignorance, destroyed?
+</details>
 </details>
 
 </div>

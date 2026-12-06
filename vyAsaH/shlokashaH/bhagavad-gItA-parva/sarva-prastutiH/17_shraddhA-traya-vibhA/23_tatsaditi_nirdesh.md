@@ -230,6 +230,16 @@ They and the Vedas and the Yajñas were, of old, created by Myself.
 
 (BrahmopadheSam to a newly initiated Vatu at the time of Upanayanam)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Om thath sadhithi nirdhESO brahmaNas thrividha: smrutha: \|  
+> brAhmaNAs thEna vEdhAS cha yagyAS cha vihithA: purA \|\| 17.23
+
+**Word-by-word meanings:** Om thath sath ithi – “Om thath sath”; thrividha: nirdhESa: – three words; brahmaNa: smrutha: – said to be with vaidhika karma [rituals]; thEna – United with those three words; brAhmaNA: – those [brAhmaNa, kshathriya and vaiSya] who are qualified to learn vEdha; vEdhA: cha – vEdhams (scriptures); yagyA: cha – yagyams (sacrifices); purA – during creation; vihithA: – were created by me.
+
+**Translation:** The three words “Om thath sath” are said to be with vaidhika karma [rituals]. Those [brAhmaNa, kshathriya and vaiSya] who are qualified to learn vEdha and who are united with those three words, the vEdhams (scriptures) and yagyams (sacrifices) were created by me during creation.
+</details>
 </details>
 
 </div>

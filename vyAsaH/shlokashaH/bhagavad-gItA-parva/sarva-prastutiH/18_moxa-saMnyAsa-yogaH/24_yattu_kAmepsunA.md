@@ -111,6 +111,16 @@ Desire-aim = aiming or desiring for fruit, and attended with egotism (ahaṅkār
 
 “Those acts are said to be Raajasik, which are performed only to gratify one’s desires (doing desire-motivated actions, expecting results as rewards for those actions), motivated by egoism and with enormous effort (more effort than actually needed, to create a show before all others that I alone could do such a herculean task).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yath thu kAmEpsunA karma sAhankArENa vA puna: \|  
+> kriyathE bahulAyAsam thadhrAjasam udhAhrutham \|\| 18.24
+
+**Word-by-word meanings:** yath karma thu – The karma; kAmEpsunA – with attachment to the results; puna: sAhankArENa vA – with the prideful thinking “I am the doer”; bahulAyAsam – with great efforts; kriyathE – performed; thath – that karma; rAjasam udhAhrutham – is said to be rAjasa karma.
+
+**Translation:** The karma which is performed with attachment to the results, with the prideful thinking “I am the doer” and with great efforts, is said to be rAjasa karma.
+</details>
 </details>
 
 </div>

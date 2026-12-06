@@ -142,6 +142,16 @@ Yashtavyam = 'Ought to be done' as a duty, as in itself an end, since it is wors
 
 (Upavaasam – fasting is a good example. EkaadhaSi fasting is prescribed in many Scriptures and great Devotees like Ambariisha, Rukmaangadha, and many others observed strict EkaadhaSi fasting. BUT, there are many devotees who observe fasting on various other days to please various gods, expecting some favours as returns-for-their-fasting on those days of their choice, not sanctioned by Scriptures. Even that fasting is not observed properly as given in Scriptures but according to individual preferences as to what to eat and what not to eat on all fasting days).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> apala kAnkshibhir yagyO vidhi dhrushtO ya ijyathE \|  
+> yashtavyam EvEthi mana: samAdhAya sa sAthvika: \|\| 17.11
+
+**Word-by-word meanings:** apala kAnkshibhi: – by those who have no expectation in the result; vidhi dhrushta: – as ordained by SAsthram; yashtavyamEva ithi – considering that the yagya must be done (since such yagya is part of worshipping bhagavAn); mana: samAdhAya – with resolute mind; ya: yagya: – that yagya; ijyathE – is performed; sa: – such yagya; sAthvika: – is a sAthvika yagya (yagya in the mode of goodness).
+
+**Translation:** yagya which is performed by those who have no expectation in the result, with resolute mind, considering that the yagya must be done (since such yagya is part of worshipping bhagavAn) as ordained by SAsthram, is a sAthvika yagya (yagya in the mode of goodness).
+</details>
 </details>
 
 </div>

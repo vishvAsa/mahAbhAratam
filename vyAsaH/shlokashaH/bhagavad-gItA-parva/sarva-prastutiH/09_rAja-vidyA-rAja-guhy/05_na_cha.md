@@ -237,6 +237,20 @@ An illustration is now given to show how all things depend on My will for their 
 
 (The Divine Yoga Power of the Supreme Lord Sri-Krishna is manifested as His Divine modes, very Unique to Him only, like His Power to uphold all beings and yet not being in them and His Will sustains all beings and Himself not getting anything from them).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na cha mathsthAni bhUthAni paSya mE yOgam aiSvaram \|  
+> bhUtabhrun na cha bhUthasthO mamAthmA bhUthabhAvana: \|\| 9.5
+
+**Word-by-word meanings:** mathsthAni na cha – they are not in me (like water is held by pot physically, but they are held [easily] through my will); aiSvaram – the opulence of ISvara, mine; mE yOgam – my sankalpa (divine will); paSya – behold! (What is that?); bhUtha bhruth – one who holds all creatures; bhUthastha na cha – not held by the creatures [like I hold them]; mama AthmA Eva – my sankalpam only; bhUtha bhAvana – is the reason for their existence, sustenance and control.
+
+**Translation:** They are not in me (like water is held by pot physically, but they are held [easily] through my will); behold my sankalpa (divine will), the opulence of ISvara, i.e. mine. I am the one who holds all creatures and yet not held by the creatures [like I hold them]; my sankalpam only is the reason for their existence, sustenance and control.
+
+**Additional notes:**
+
+When bhagavAn says “they are not in me”, it does not mean that the entities are not in him. Of course bhagavAn is the resting place for everyone. But he is saying “unlike I who am present in the entities as the one who sustains them, the entities do not sustain me while resting on me”.
+</details>
 </details>
 
 </div>

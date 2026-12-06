@@ -198,6 +198,17 @@ The practicers of these require regulated diet.[^gov_4_29_1]
 
 “Some Yogic practitioners sacrifice the incoming breath in the outgoing breath. Some others do the other way (sacrifice the outgoing breath in the incoming breath). Some others practice PraaNaayaama (breath-control in a religious way) - stop both incoming and outgoing-breath (Kumbhakam) and sacrifice both of them (to remain in SamaaDhi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> apAnE juhvathi prANam prANE’pAnam thathA’parE \|  
+> prANApAna gathI rudhvA prANAyAma parAyaNA: \|\| 4.29  
+> aparE niyathAhArA: prANAn prANEshu juhvathi \| 4.29
+
+**Word-by-word meanings:** prANAyAma parAyaNA: – Those who are focussed on prANAyAma; niyathAhArA: – with regulated food habits; aparE – some karma yOgis; apAnE prANAm juhvathi – are firmly established in pUraka (inhaling) which works on merging prANa vAyu into apAna vAyu (different types of vital-air); thathA aparE – other similar karma yOgis; prANE apAnam juhvathi – are firmly established in rEchaka (exhaling) which works on merging apAna vAyu into praNa vAyu; thathA aparE – other similar karma yOgis; prANApAna gathI – the upward flow of prANa and the downward flow of apAna; rudhvA – stopping it; prANEshu prANAn juhvathi – are firmly established in kumbhaka (holding the breath) which works on uniting all prANa within itself.
+
+**Translation:** karma yOgis who are focussed on prANAyAma with regulated food habits are firmly established in pUraka (inhaling) which works on merging prANa vAyu into apAna vAyu (different types of vital-air); other similar karma yOgis are firmly established in rEchaka (exhaling) which works on merging apAna vAyu into praNa vAyu; other similar karma yOgis are firmly established in kumbhaka (holding the breath – stopping the upward flow of prANa and the downward flow of apAna) which works on uniting all prANa within itself.
+</details>
 </details>
 
 </div>

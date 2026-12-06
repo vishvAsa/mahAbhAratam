@@ -145,6 +145,16 @@ The difficulty of following this wisdom-course and how to attain the same is now
 
 “When a person can withdraw all the senses (jnana-indhriyaas - Thvak, Chakshu, Srothra, Jihva and GhraaNa – skin, eyes, ears, tongue and nose) from the sense-objects (SparSa, Ruupa, Sabdha, Rasa and Gandha – touch, form, sound, taste and smell), similar to a turtle withdrawing its limbs into its shell, then that person’s wisdom is said to be well established. (This is the first stage of a sThitha-Prajna, lower than the stage given verse-57, beginners stage - withdraw the senses from the sense-objects).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhA samharathE chAyam kUrmO’ngAnIva sarvaSa: \|  
+> indhriyANIndhriyArthEbhyas thasya pragyA prathishtithA \|\| 2.58
+
+**Word-by-word meanings:** yadhA – when; ayam – this individual; indhriyANi – senses (which try to reach out to worldly pleasures); kUrma: angAni iva – Like a tortoise’s limbs (which are drawn inside); sarvaSa: – in all manners; indhriyArthEbhya: – from the aspects such as [worldly pleasures based on] Sabdham (sound); samharathE – draws himself inward; thasya – his; pragyA – knowledge; prathishtithA – firmly situated (He is also a sthitha pragya).
+
+**Translation:** When this individual draws himself inward from the aspects such as [worldly pleasures based on] Sabdham (sound) in all manners like a tortoise’s limbs (which are drawn inside), his knowledge is firmly situated (He is also a sthitha pragya).
+</details>
 </details>
 
 </div>

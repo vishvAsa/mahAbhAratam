@@ -272,6 +272,16 @@ But if it be objected, that transgression of customary laws (of caste), must imp
 
 (The highest resolve is to Surrender to Bhagavaan Sri-Krishna, who is none other than the Supreme Lord Sriman-Narayana. That firm resolve is that Lord Sri-Vaasudheva is everything. He is the sole cause of all the Universes. He is the Supreme Brahman. He is the Master of all Chethanas and Achethanas – the animate and inanimate beings. All devotees desiring to do eternal service to Bhagavaan Sri-Krishna will do SaraNaagathi at His Holy Feet, as He is our father, mother, grand-father, friend, Teacher, wealth and our everything. He will bless us with everything without our asking Him for anything, as He will provide us with what we need and protect what we have – Yoga-Kshema).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> api chEth sudhurAchArO bhajathE mAm ananyabhAk \|  
+> sAdhur Eva sa manthavya: samyag vyavasithO hi sa: \|\| 9.30
+
+**Word-by-word meanings:** su dhurAchAra api - even if he has very lowly characteristics/conduct; mAm - in me; ananyabhAk - without desire for any other benefit; bhajathE chEth - if he worships me; sa: - he; sAdhu Eva - as good as the best among gyAnis; manthavya: - he deserves to be praised. (This is because, ) sa: - He; samyak – very; vyavasitha hi - has firm faith and attachment (in me).
+
+**Translation:** Even if one has very lowly characteristics/conduct, if he worships me without desire for any other benefit, he is as good as the best among gyAnis; he deserves to be praised. This is because, he has very firm faith and attachment (in me).
+</details>
 </details>
 
 </div>

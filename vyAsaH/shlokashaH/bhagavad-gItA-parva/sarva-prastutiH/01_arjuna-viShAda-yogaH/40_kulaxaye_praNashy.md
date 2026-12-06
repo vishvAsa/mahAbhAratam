@@ -47,6 +47,16 @@ When race declines, its eternal canons of righteousness (dharma) also do decline
 
 “If an entire dynasty is wiped out, (with no learned elders to instruct on Dharma - things to do and not to do) the eternal family traditions, religious-rites and duties are lost and the remaining few in the family will become irreligious and indulge in more sinful acts.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kula kshayE praNaSyanthi kula dharmA: sanAthanA: \|  
+> dharmE nashtE kulam kruthsnam adharmO’bhibhavathyutha \|\| 1.40
+
+**Word-by-word meanings:** kula kshayE – when the race is destroyed; sanAthanA: – ancient; kula dharmA: – practices/virtues; praNaSyanthi – are destroyed; dharmE nashtE – when the practices/virtues are destroyed; kruthsnam kulam – the whole race; adharma: utha – vice too; abhibhavathi – takes over and prevails.
+
+**Translation:** When the race is destroyed, the ancient practices/virtues are destroyed. When the practices/virtues are destroyed, vice takes over the whole race and prevails.
+</details>
 </details>
 
 </div>

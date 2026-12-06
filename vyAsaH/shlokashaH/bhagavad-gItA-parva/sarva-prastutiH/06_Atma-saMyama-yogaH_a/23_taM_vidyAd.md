@@ -170,6 +170,17 @@ Knowing the nature of meditation to be such, one should enter its portals with t
 
 (Our Misery can be of three types – thaapa-thraya - AaDhya-aathmika, AaDhi-bhauthika and AaDhi-dhaivika. AaDhya-aathmika is pertaining to the Aathma, our Soul being embodied in this body and going through some physical and mental diseases like cancer, leprosy, attachments, separations, anxiety etc…, . AaDhi-bhauthika is pertaining to the other bhuutha-s, like tigers, snakes and enemy human beings. AaDhi-dhaivika is pertaining to the gods, like floods, fires, Earthquakes, lightning etc..,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> tham vidhyAdh dhu:khasamyOga viyOgam yOgasamjitham \|  
+> sa niSchayEna yOkthavyO yOgO’nirviNNa chEthasA \|\| 6.23
+
+
+**Word-by-word meanings:** tham – that state; dhu:kha samyOga; viyOgam – being the opposite of any trace of sorrow; yOgasamjitham – known as yOga; vidhyAth – be known; sa: yOga – such yOga; niSchayEna – positively; anirviNNa chEthasA – by the yOgi who has a pleasant mind; yOkthavya: – must be performed.
+
+**Translation:** Let it be known that such state of being the opposite of any trace of sorrow is known as yOga. Such yOga must be positively performed by the yOgi who has a pleasant mind.
+</details>
 </details>
 
 </div>

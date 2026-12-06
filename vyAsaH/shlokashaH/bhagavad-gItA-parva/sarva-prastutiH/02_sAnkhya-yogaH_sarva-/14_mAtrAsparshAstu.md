@@ -208,6 +208,16 @@ Is this passive or dull disposition to 'cold-heats' any use? The following verse
 
 (Pancha-Than-Maathra-s are – Sabdha, SparSa, Ruupa, Rasa and GanDha - sound, touch, form, taste and smell, corresponding to the 5 gross Elements, also called Maathra-s / Pancha-Bhuutha-s – AakaaSa, Vaayu, Theja, Aapa and Pruthivi – Sky, Air, Fire, Water and Earth. These 5 Than-Maathra-s are experienced as heat, cold, pain, pleasure etc.., by the 5 Jnaana-Indhriya-s - sense organs – Srothra, Thvak, Chakshu, Jihva, GhraaNa – ears, skin, eyes, tongue and nose, respectively).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mAthrAsparSAs thu kaunthEya SIthOshNa sukha dhu:kkadhA: \|  
+> AgamApAyinO’nithyAs thAms thithikshasva bhAratha \|\| 2.14
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! mAthrAsparSA: – when sense organs (ear, skin, eyes, tongue and nose) contact with thanmAthrAs (the subtle elements) Sabdha (sound), sparSa (touch), rUpa (vision), rasa (taste) and gandha (smell); SIthOshNa sukha dhu:kkadhA: – they provide pleasure, pain which are caused by coolness, heat etc. AgamApAyina: – by nature, they come and go; anithyA: – (during liberation) they (worldly pleasures/pains) are completely destroyed; bhAratha – Oh descendant of bharatha clan! thAn – such contact of sense organs that give pleasure, pain; thithikshasva – you tolerate
+
+**Translation:** Oh son of kunthI! when sense organs (ear, skin, eyes, tongue and nose) contact with thanmAthrAs (the subtle elements) Sabdha (sound), sparSa (touch), rUpa (vision), rasa (taste) and gandha (smell), they provide pleasure, pain which are caused by coolness, heat etc. By nature, they come and go and (during liberation) they (worldly pleasures/pains) are completely destroyed (i.e. they are impermanent). Oh descendant of bharatha clan! you tolerate such contact of sense organs that give pleasure, pain.
+</details>
 </details>
 
 </div>

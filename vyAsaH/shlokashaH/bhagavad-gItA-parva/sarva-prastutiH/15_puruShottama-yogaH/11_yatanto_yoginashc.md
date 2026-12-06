@@ -157,6 +157,17 @@ After affirming that both the state of liberated souls— described as the light
 
 (All of us should be aware of the fact that this Self, bound to the physical body, meant to go through the Karma-Phalam, is but a small speck of Bhagavaan Sri-Krishna, as mentioned in Bhagavad-Gita 15-7. The process of SaraNaagathi guarantees the realization of the Supreme Lord Sriman-Narayana, at the end of this life itself, to anyone and everyone, irrespective of our family of birth, or gender or our past sins).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathanthO yOginaS chainam paSyanthyAthmanyavasthitham \|  
+> yatanthO’pyakruthAthmAnO nainam paSyanthyachEthasa: \|\| 15.11
+
+**Word-by-word meanings:** yathantha: yOgina: cha – the yOgis who engage in efforts (such as karma yOga, to surrender unto me); Athmani avasthitham – present in their body; Enam – this jIvAthmA; paSyanthi – see (with the eyes of yOga); yathantha: api – though they attempt (without surrendering unto me); akruthAthmana: – not having purity in their mind (and due to that); achEthasa: – not having the heart (to see the AthmA); Enam na paSyanthi – do not see the AthmA truly.
+
+
+**Translation:** The yOgis who engage in efforts (such as karma yOga, to surrender unto me) see (with the eyes of yOga) this jIvAthmA who is present in their body; though they attempt (without surrendering unto me), not having purity in their mind (and due to that) not having the heart (to see the AthmA), do not see the AthmA truly.
+</details>
 </details>
 
 </div>

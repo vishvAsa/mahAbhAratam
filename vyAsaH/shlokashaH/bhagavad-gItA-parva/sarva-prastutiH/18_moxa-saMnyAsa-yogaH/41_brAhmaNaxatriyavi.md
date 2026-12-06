@@ -162,6 +162,16 @@ Duties, varying according to the qualities born of the natures of Brāhmaṇas e
 
 (All the individual Souls have to experience the previous Janmas’ Karma-Phalam and the appropriate births can be as Sura, Nara, Thiryak and SThaavara – gods, humans, animals and plants. Among the Humans, their birth in different families as BraahmaNa, Kshathriya, VaiSya and Suudhra is to discharge their respective duties, based on their inherent nature and the three GuNas – Saththva, Rajas and Thamas. Based on our Puurva-Aachaarya’s teachings, only that person is a BraahmaNa in whom Saththva Guna is dominant by suppressing Rajas and Thamas. In Kshathriya, Rajas is dominant, suppressing Saththva and Thamas. In VaiSya, Thamas is dominant suppressing Saththva and Rajas and rendering service is the duty of a Suudhra, who works for an earning, as wages. But, when it comes to attaining Salvation, everyone has an equal opportunity to do SaraNaagathi and attain Sri-VaikunTam after this life).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> brAhmaNa kshathriya viSAm SUdhrANAm cha paranthapa \|  
+> karmANi pravibhakthAni svabhAva prabhavair guNai: \|\| 18.41
+
+**Word-by-word meanings:** paranthapa – Oh tormenter of enemies! brAhmaNa kshathriya viSAm – of brAhmaNas, kshathriyas and vaiSyas; SUdhrANAm cha – and of SUdhras; svabhAva prabhavai: guNai: – the qualities for each of them acquired based on(previous) karma; karmANi – activities; pravibhakthAni – are highlighted individually (in SASthram).
+
+**Translation:** Oh tormenter of enemies! The qualities of brAhmaNas, kshathriyas, vaiSyas and SUdhras which were acquired based on (previous) karma, and their activities, are highlighted individually (in SASthram).
+</details>
 </details>
 
 </div>

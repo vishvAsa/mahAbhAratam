@@ -157,6 +157,16 @@ What is to be known as regards karma and a-karma,—is now stated:—
 
 (Our Scriptures always declared that we all should try to achieve only one thing – Liberation from the repeated cycles of Births-&-Deaths. The same was mentioned in Bhagavad-Gita 2-41 that “the Firm mind is one-pointed“. There is nothing superior to Sri-VaikunTa-Praapthi. Reaching that Sri-VaikunTam, also called Parama-Padham, the Soul will never return to this material world, which is temporary and full of misery. If the Soul attains any world other than Sri-VaikunTam, be it Swarga-Loka, or even Brahma-Loka – the highest place in this Material world - PrakRuthi, the Soul will certainly return to this world of mortals, and accepts a body again and again, and goes through the same unending cycles of Births-&-Deaths, as said in Bhagavad-Gita, 8-16).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> karmaNO hyapi bOdhdhavyam bOdhdhavyam cha vikarmaNa: \|  
+> akarmaNaS cha bOdhdhavyam gahanA karmaNO gathi: \|\| 4.17
+
+**Word-by-word meanings:** hi – Because; karmaNa: api – in the nature of karma; bOdhdhavyam – there are aspects to be known; vikarmaNa: – in different types of karma; bOdhdhavyam – there are aspects to be known. akarmaNa: cha – in gyAna (which is part of karma yOga); bOdhdhavyam – there are aspects to be known.(Thus)karmaNa: gathi: – that which is to be understood in karma; gahanA – difficult to comprehend.
+
+**Translation:** Because there are aspects to be known in the nature of karma, in different types of karma and in gyAna (which is part of karma yOga), that which is to be understood in karma is difficult to comprehend.
+</details>
 </details>
 
 </div>

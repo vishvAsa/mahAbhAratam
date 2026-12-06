@@ -195,6 +195,16 @@ Hence by provoking an itching for works, Rajas confines a man. Hence Rajas is sa
 
 (Passion – raaga or anuraaga, also means excessive attachment to the spouse, or the opposite sex, with an insatiable desire for sense-gratification. This insatiable desire – thRushNa, can also be excessive longing for all kinds of sense-objects, which lead to sense-gratification - audio, visual, touch, aroma and taste. This Rajas of the nature of attachment leads to sexuality, sensuality, pleasure-seeking with an endless and unimaginable attachment to family, friends and possessions, that certainly leads the embodied Soul to innumerable and endless cycles of Births-&-Deaths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> rajO rAgAthmakam vidhdhi thrushNA sanga samudhbhavam \|  
+> than nibadhnAthi kaunthEya karma sangEna dhEhinam \|\| 14.7
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! raja: – rajO guNam; rAgAthmakam – cause of desire (between male and female); thrushNA sanga samudhbhavam – cause of desire towards worldly pleasures based on Sabdha (sound) etc and attachment towards children/friends; vidhdhi – know; thath – that rajO guNam; dhEhinam – the AthmA who is in the body; karma sangEna – causing desire in worldly activities; badhnAthi – binds
+
+**Translation:** Oh son of kunthI! Know that rajO guNam is the cause of desire (between male and female) and the cause of desire towards worldly pleasures based on Sabdha (sound) etc and attachment towards children/friends; that rajO guNam binds the AthmA who is in the body causing desire in worldly activities.
+</details>
 </details>
 
 </div>

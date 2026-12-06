@@ -119,6 +119,16 @@ Whoso therefore discovers in the manifestations of the guṇas,[^gov_3_28_6] the
 
 “O mighty armed Arjuna! Those who know the true nature and divisions of the Guna-s and the works done, realize that the GuNa-s are operating on their products (actions done in those three Sathva, Rajas and Thamo GuNa-s) and will not get attached (to the Karma-Phalam and they get liberated from the repeated cycles of Births-&-Deaths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thathva vith thu mahAbhAhO guNa karma vibhAgayO: \|  
+> guNA guNEshu varthantha ithi mathvA na sajjathE \|\| 3.28
+
+**Word-by-word meanings:** mahAbhAhO – Oh mighty armed! guNa karma vibhAgayO: thathvavith thu – One who understands the classification of qualities and actions; guNA: – “qualities viz sathva, rajas, thamas; guNEshu – in their actions; varthanthE – are engaged in it”; ithi – as; mathvA – considering; na sajjathE – gives up attachments (does not think that he is the doer).
+
+**Translation:** Oh mighty armed! One who understands the classification of qualities and actions, considering “qualities viz sathva, rajas, thamas are engaged in their actions” gives up attachments (does not think that he is the doer).
+</details>
 </details>
 
 </div>

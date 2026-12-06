@@ -90,6 +90,16 @@ Of My glories, Divine or Auspicious, no end is there. As for the account of Glor
 
 (Vibhuuthi – Manifestations are unlimited and they are different from the Incarnations like Sri-Raama and Sri-Krishna. Let us assume that there is at least one Incarnation per Yuga and 4 Yugas will make 1 Maha-Yuga. So 4 Incarnations at least in 1 Maha-Yuga. 1000 such Maha-Yugas is 12 hours of the day-time of the Creator – the 4-faced-Brahma. So in just one day of Brahma, there are 4,000 Incarnations. In 1 year of Brahma there are (365 x 4,000) = 1,460,000 Incarnations. In the 100 years of the Life-time of 1 Brahma, there are 146,000,000 Incarnations. The present Brahma is the SEVENTH Brahma created by Lord Sriman-Narayana, who just completed 50 years of his 100 years life-time. So, there are at least (6 x 146,000,000) Incarnations in the past 6 Brahma-s life-time plus 73,000,000 in the Present 7th Brahma’s 50 years. So, there are at least a Total of 949,000,000 Incarnations of Lord Sriman-Narayana so far, and add a few more for the current 51st year of this Brahma and for some multiple Incarnations in some Yugas, like ParaSu-Raama and DhaSaraTha-Raama and Bala-Raama and Krishna in the Same Yuga etc.., and that will be more than a Billion Incarnations, so far).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nAnthO’sthi mama dhivyAnAm vibhUthInAm paranthapa \|  
+> Esha thUdhdhESatha: prOkthO vibhUthEr vistharO mayA \|\| 10.40
+
+**Word-by-word meanings:** paranthapa – Oh one who torments your enemies! mama – my; dhivyAnAm – auspicious; vibhUthInAm – wealth/glories; antha – end; na asthi – not present; Esha – Whatever I have explained so far; vibhUthE: visthara thu – the elaboration of these glories; mayA – by me; udhdhESatha prOktha: – have been summarized to reveal the greatness of the same.
+
+**Translation:** Oh one who torments your enemies! There is no end for my auspicious wealth/glories. Whatever I have explained so far about the elaboration of these glories, have only been summarized by me to reveal the greatness of the same.
+</details>
 </details>
 
 </div>

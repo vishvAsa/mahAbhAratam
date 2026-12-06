@@ -274,6 +274,17 @@ Hence, though bodies may perish, never can perish ātmā.
 
 (All these Souls come into existence – will acquire a body at the beginning of a Kalpa – at the start of the day of the creator - the 4-faced-Brahma and will not disappear at the end of the Kalpa, but will emerge again at the beginning of the next Kalpa. This process continues until the Soul attains Liberation – Salvation and reaches the Lotus-Feet of the Supreme Lord Sriman-Narayana in Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na jAyathE mriyathE vA kadhAchin nAyam bhUthvA bhavithA vA na bhUya: \|  
+> ajO nithya: SASvathO’yam purANO na hanyathE hanyamAnE SarIrE \|\| 2.20
+
+**Word-by-word meanings:** ayam – AthmA (Self); kadhAchith api – never; na jAyathE – created; na mriyathE vA – destroyed; ayam – this AthmA; bhUthvA – created (during the beginning of kalpa – brahmA’s day); bhUya: – again (at the end of the kalpa); na bhavithA (ithi) na – not that he will be destroyed; ayam – this AthmA; aja: – unborn; nithya: – eternal; SASvatha: – unchangeable; purANa: – both ancient and ever-fresh; atha: – thus; SarIrE hanyamAnE (ithi) – when the body is destroyed; ayam – this AthmA; na hanyathE – not destroyed
+
+
+**Translation:** The AthmA (soul) is never created nor destroyed; this AthmA is not created (during the beginning of kalpa – brahmA’s day) and again (at the end of the kalpa) not that he will be destroyed; he is unborn, eternal, unchangeable, both ancient and ever-fresh; thus when the body is destroyed this AthmA is not destroyed.
+</details>
 </details>
 
 </div>

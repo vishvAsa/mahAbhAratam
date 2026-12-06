@@ -278,6 +278,18 @@ Some learned men understand that Sannyāsa is the abandonment of—or abstention
 
 Bhagavaan Sri-Krishna said: “The learned Sages are of the opinion that Samnyaasa is the giving-up of all Desire-Motivated-Works, in total. The discriminating people (with deep understanding) declare that Thyaaga is the relinquishing (abandonment) of the fruits of all actions. (more details on Thyaaga are in Bhagavad-Gita 18-4, 18-7 & 18-12).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> kAmyAnAm karmaNAm nyAsam sanyAsam kavayO vidhu: \|  
+> sarva karma pala thyAgam prAhus thyAgam vichakshaNA: \|\| 18.2
+
+**Word-by-word meanings:** kavaya: – (Some) learned persons; kAmyAnAm karmaNAm – of kAmya karmas which are done expecting certain results; nyAsam – total abandonment; sanyAsam vidhu: – say it to be known as sanyAsam; vichakshaNA: – Some other learned persons; sarva karma pala thyAgam – abandonment of results of all karmas; thyAgam prAhu: - say it to be known as thyAgam.
+
+
+**Translation:** (Some) Learned persons say that the total abandonment of kAmya karmas which are done expecting certain results, is known as sanyAsam. Some other learned persons say that the abandonment of results of all karmas, is known as thyAgam.
+</details>
 </details>
 
 </div>

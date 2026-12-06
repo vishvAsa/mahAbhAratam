@@ -183,6 +183,16 @@ Paraḥ purushaḥ=excellent soul: so called from the natural potentialities of 
 
 “The Self in the body is designated by different denominations, as the one who wills (that a particular action be done), approver, supporter (sustainer), experiencer, the great Lord and also the Supreme Self (with respect to the body only) in the body.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> upadhrashtAnumanthA cha bharthA bhokthA mahESvara: \|  
+> paramAthmEthi chApyukthO dhEhE’smin purusha: para: \|\| 13.22
+
+**Word-by-word meanings:** asmin dhEhE – (present) in this body para: purusha: – this AthmA (which has infinite knowledge and power); upadhrashtA – acting (upon seeing the body); anumanthA – allowing/meditating (the actions of the body); bharthA – supporting it; bhOkthA – enjoying (the joy/sorrow resulting from the actions of the body); mahESvara: – being the great lord (for his own body, senses, mind etc); paramAthmA – being the great soul (which is greater than body, senses, mind etc); ithi chApi uktha: – he is explained in this manner.
+
+**Translation:** This AthmA (which has infinite knowledge and power) which is (present) in this body, is explained to be acting (upon seeing the body), allowing/meditating (the actions of the body), supporting it, enjoying (the joy/sorrow resulting from the actions of the body), the great lord (for his own body, senses, mind etc) and the great soul (which is greater than his own body, senses, mind etc).
+</details>
 </details>
 
 </div>

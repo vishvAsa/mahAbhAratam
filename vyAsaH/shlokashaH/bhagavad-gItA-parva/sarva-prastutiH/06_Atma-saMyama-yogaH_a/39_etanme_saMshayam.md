@@ -144,6 +144,17 @@ This doubt of mine, Kṛishṇa![^gov_6_39_2], Thou canst clear. 'Thou art Omnip
 
 “O Sri-Krishna! Please eradicate all my doubts altogether, as there is none other than You who can clear all my doubts (about the fate of a person who started Yoga with great enthusiasm and later on, drifts away from Yoga due to diminished interest).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Ethan mE samSayam krishNa chEththum arhasyaSeshatha: \|  
+> thvadhanya: samSayasyAsya chEththA na hyupapadhyathE \|\| 6.39
+
+**Word-by-word meanings:** krishNa – Oh krishNa! mE – my; Ethan samSayam – this doubt; aSEshatha: – fully; chEththum arhasi – please clear; asya samSayasya chEththA – one who can clear this doubt; thavadhanya: – none other than you; na hi upapadhyathE – is qualified.
+
+
+**Translation:** Oh krishNa! Please clear this doubt of mine fully; none other than you are qualified to clear this doubt.
+</details>
 </details>
 
 </div>

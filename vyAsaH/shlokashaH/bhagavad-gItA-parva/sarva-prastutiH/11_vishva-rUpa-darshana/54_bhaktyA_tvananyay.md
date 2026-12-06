@@ -76,6 +76,16 @@ So chants the Śruti:
 
 (All the SRuthi texts are unequivocally saying that the Supreme Lord Sriman-Narayana cannot be obtained either by study of the Scriptures, or by one’s intellect or by listening. Whom-so-ever the Supreme Lord Sriman-Narayana chooses, that person alone can see Him and He reveals Himself to such devotees, as given in Mundaka-Upanishat 3-2-3: “नायम् आत्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन । यम् एवैष वृणुते तेन लभ्यस् तस्यैष आत्मा विवृणुते तनूं स्वाम् ॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> bhakthyA thvananyayA Sakya aham Evam vidhO’rjuna \|  
+> gyAthum dhrashtum cha thathvEna pravEshtum cha paranthapa \|\| 11.54
+
+**Word-by-word meanings:** paranthapa! arjuna! – Oh arjuna who torments the enemies! aham – I; ananyayA bhakthyA thu – only by svayam prayOjana bhakthi (selfless exclusive bhakthi); Evam vidha: – in this manner; thathvEna – truly; gyAthum – to know (through SAsthram); dhrashtum cha – to see; pravEshtum cha – to attain; Sakya: – possible.
+
+**Translation:** Oh arjuna who torments the enemies! It is possible to truly (through SAsthram) know me, see me and attain me in this manner only by svayam prayOjana bhakthi (selfless exclusive bhakthi).
+</details>
 </details>
 
 </div>

@@ -236,6 +236,17 @@ That this (higher) reflection of one's not being (independently) actor, arises f
 
 (Bhagavaan Sri-Krishna said King Janaka is the perfect Karma-Yogi)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yasya nAhankruthO bhAvO budhdhir yasya na lipyathE \|  
+> hathvA’pi sa imAn lokAn nahanthi na nibadhyathE \|\| 18.17
+
+
+**Word-by-word meanings:** yasya bhAva: – The thoughts of the one (on the doership); na ahankrutha: – are not arising from the pride of “I am the doer”; yasya budhdhi: – the intellect of the one; na lipyathE – is free from the thoughts such as “the results of this action are mine”, “this action is mine”; sa: – he; imAn lOkAn hathvA api – even if he kills all the beings in this world (in a battle) na hanthi – will not be considered as the killer; na nibadhyathE – will not be bound in this samsAram (material realm) as a result of such killing.
+
+**Translation:** The one whose thoughts are not arising from the pride of “I am the doer”, whose intellect is free from the thoughts such as “the results of this action are mine”, “this action is mine”, even if he kills all the beings in this world (in a battle), he will not be considered as the killer; he will not be bound in this samsAram (material realm) as a result of such killing.
+</details>
 </details>
 
 </div>

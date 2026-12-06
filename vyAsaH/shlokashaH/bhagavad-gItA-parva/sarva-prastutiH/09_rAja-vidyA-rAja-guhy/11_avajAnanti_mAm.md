@@ -139,6 +139,16 @@ Ignoring this My superior and singular hypostatic nature, disguised in human for
 
 “Because I (Bhagavaan Sri-Krishna) accepted a body similar to that of a human being, foolish people cannot understand Me. Such foolish people cannot realize My superior status (of being Omniscient and Omnipotent), that I am the one who is never born (Aja), never have an end (Anantha) and that I am the Supreme Lord of all beings (MaheSvara – the Supreme Lord of all Souls – like gods, humans, animals and plants).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> avajAnanthi mAm mUdA mAnushIm thanum ASritham \|  
+> param bhAvam ajAnanthO mama bhUthamahESvaram \|\| 9.11
+
+**Word-by-word meanings:** mUdA – fools; mama – my; param bhAvam – supreme state; ajAnantha – being ignorant; bhUtha mahESvaram – being the supreme lord of all entities; mAnushIm thanum ASritham – assumed a human form; mAm – me; avajAnanthi – insult [me].
+
+**Translation:** Fools who are being ignorant about my supreme state insult me who assumed a human form in spite of being the supreme lord of all entities.
+</details>
 </details>
 
 </div>

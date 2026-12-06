@@ -169,6 +169,16 @@ Unwavering or firm faith=unhindered or undisturbed faith.
 
 (All the Souls of all beings - gods, humans, animals and plants, are constituting the Divine Body of the Supreme Lord Sriman-Narayana. The ignorant human beings and sometimes gods also, over-powered by Maaya and not endowed with real spiritual knowledge, think that all the 330 Million gods are either equal to or superior to the Supreme Lord Sri-Krishna / Sriman-Narayana. This is a wrong notion which is not supported by the Vedha-s. It is very clearly mentioned in the BRuhadhaaraNyaka-Upanishat 3-7-9 that “the Supreme Lord Sriman-Narayana is the one who dwells in the Sun, whose body is the Sun and whom even the Sun does not know fully…, “ य आदित्ये तिष्ठन्न् आदित्याद् अन्तरो यम् आदित्यो न वेद यस्याऽऽदित्यः शरीरम् ……..,“)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yO yO yAm yAm thanum bhaktha: SradhdhayArchithum ichchathi \|  
+> thasya thasyAchalAm SradhdhAm thAm Eva vidhadhAmyaham \|\| 7.21
+
+**Word-by-word meanings:** ya: ya: bhaktha: – whichever devotee of the dhEvathAntharams (other dhEvathAs); yAm yAm thanum – whichever dhEvathA who is [my] SarIra (body); SradhdhayA – faithfully; archithum – to worship; ichchathi – desires; thasya thasya – to such devotee; thAm Eva SradhdhAm – faith towards that dhEvathA only; achalAm – unshakeable (by hurdles); aham – I; vidhadhAmi – bestow.
+
+**Translation:** Whichever devotee of the dhEvathAntharams (other dhEvathAs) who desires to worship faithfully whichever dhEvathA who is [my] SarIra (body), I bestow unshakeable faith to such devotee towards that dhEvathA only.
+</details>
 </details>
 
 </div>

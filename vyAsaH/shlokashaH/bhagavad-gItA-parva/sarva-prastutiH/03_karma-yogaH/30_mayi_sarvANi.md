@@ -508,6 +508,16 @@ That such is the actual quintessence of all Upanishad teachings is now shown:—
 
 (BRuhadhaaraNayaka Upanishat 3-7-22 states that the Supreme Lord Sriman-Narayana is the internal ruler and the Immortal Self of all: “यो विज्ञाने तिष्ठन् विज्ञानाद् अन्तरो यꣳ विज्ञानं न वेद यस्य विज्ञानं शरीरं यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥“ . Also, that the Supreme Lord Sriman-Narayana is the Lord of all rulers, the Supreme God of all gods, is very clearly stated in SwethaaSwathaara-Upanishat, 6-7 as: “तम् ईश्वराणां परमं महेश्वरं तं देवतानां परमं च दैवतम् । पतिं पतीनां परमं परस्ताद् विदाम देवं भुवनेशम् ईड्यम्” ॥७॥).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mayi sarvANi karmANi sanyasyAdhyAthmachEthasA \|  
+> nirASIr nirmamO bhUthvA yudhyasva vigathajvara: \|\| 3.30
+
+**Word-by-word meanings:** adhyAthma chEthasA – with full knowledge about AthmA; sarvANi karmANi – all karmas (actions); mayi – unto me who is the antharyAmi of all; sanyasya – offering them well; nirASI: – without attachment to the results of the actions; nirmama: – without thinking “this is my action”; bhUthvA – becoming; vigathajvara: – being carefree about the sins which have been accrued since time immemorial; yudhyasva – you fight.
+
+**Translation:** With full knowledge about AthmA, offering all karmas (actions) well unto me who is the antharyAmi of all, becoming free from attachment to the results of the actions and the thinking of “this is my action”, being carefree about the sins which have been accrued since time immemorial, you fight.
+</details>
 </details>
 
 </div>

@@ -199,6 +199,16 @@ That the worshippers of the Lord are the better equipped (to reach their Goal = 
 
 “Sarvathragam-achinthyam” - the Soul can take any of the different kinds of bodies, such as Sura, Nara, Thiryak and SThaavara – gods, humans, animals and trees. There is a lot of difference between Self-Realization and Bhagavaan-realization, where the former leads to Kaivalya – Aathma-anubhavam and the later leads to the Supreme-Lord-Realization – Bhagavath-anubhavam. But, those who meditate on the Imperishable, Unmanifest, Nirguna-Brahma, will also get released from Samsaara, attaining Kaivalya, as given in the SRuthi texts – Mundaka-Upanishat – 3-1-3 that without any blemish, they attain the Supreme in equality – “यदा पश्यः पश्यते रुक्म-वर्णं कर्तारम् ईशं पुरुषं ब्रह्म-योनिम् । तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति ॥“. As mentioned in Bhagavad-Gita 15-16,17 and 18; the Supreme Lord is Superior to the Perishable – Kshara - all beings and also Superior to the Imperishable – Akshara – the KuutasTha, Self. Hence the Supreme Lord is known as Purushoththama. SRuthi Texts teach this Superior Saasthra by which Akshara can be realized through Akshara-Vidhya in Mundaka-Upanishat 1-1-5 as: “तत्रापरा ऋग्-वेदो यजुर्-वेदः साम-वेदो ऽथर्व-वेदः शिक्षा कल्पो व्याकरणं निरुक्तं छन्दो ज्योतिषम् इति । अथ परा यया तद् अक्षरम् अधिगम्यते ॥५॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> klESO’dhikatharas thEshAm avyakthAsakthachEthasAm \|  
+> avyakthA hi gathirdhu:kham dhEhavadhbhir avApyathE \|\| 12.5
+
+**Word-by-word meanings:** avyaktha asaktha chEthasAm thEshAm – those kaivalyanishtas who are engaged in [pursuing] jIvAthma svarUpam (the true self); klESa: – difficulties; adhikathara: – more than those of gyAnis; avyakthAgathi: – the state of mind to engage in AthmA; dhEhavadhbhi: – those who are attached to their bodies; dhu:khamavApyathE hi – isn’t it attained through great struggles?
+
+**Translation:** The difficulties of those kaivalyanishtas who are engaged in [pursuing] jIvAthma svarUpam (the true self) are more than those of gyAnis; by those who are attached to their bodies, ins’t the state of mind to engage in AthmA attained through great struggles?
+</details>
 </details>
 
 </div>

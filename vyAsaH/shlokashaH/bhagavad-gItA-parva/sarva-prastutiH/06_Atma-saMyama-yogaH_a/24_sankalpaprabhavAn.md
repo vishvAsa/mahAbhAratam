@@ -168,6 +168,16 @@ involvement of mind while relinquishing desires is contemplating that they are n
 
 “A Yogi should mentally renounce all desires arising out of possessiveness, completely (as though such desires do not belong to him). Such Yogi should also restrain the mind, so that all the senses (all the 5 Jnaana-Indhriyas – Skin, Eyes, Ears, Tongue and Nose, and all the 5 Karma-Indhriyas – Mouth, Hands, Feet, Excretory and Reproductive) will not be coming in contact with their corresponding sense-objects, to indulge in.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Sankalpa prabhavAn kAmAms thyakthvA sarvAn aSEshatha: \|  
+> manasaivEndhriyagrAmam viniyamya samanthatha: \|\| 6.24
+
+**Word-by-word meanings:** sankalpa prabhavAn – those which occur as a result of one’s mamakAram (ownership, considering oneself to be independent); sarvAn kAmAn – all desirable objects; aSEshatha: (cha) manasA Eva thyakthvA – completely giving them up in the mind; samanthatha: – from all such desires; indhriya grAmam – collection of senses; viniyamya – turning them away clearly.
+
+**Translation:** Completely giving up all desirable objects in the mind which occur as a result of one’s mamakAram, turning the senses away clearly from all such desires …
+</details>
 </details>
 
 </div>

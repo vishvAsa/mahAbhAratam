@@ -189,6 +189,16 @@ Of the (terrestrial) mountains, I am Himavān (or the Himālayas).
 
 (Japa is repeated chanting of sacred Manthra-s or Bhagavaan Sri-Krishna’s names – Hari-naama-smaraNa, and Japa involves no animal-sacrifices. Japa is the best way to practice Ahimsa, as “Ahimsaa paramo Dharma: – nonviolence is the greatest Dharma)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> maharshINAm bhrugur aham girAm asmyEkam aksharam \|  
+> yagyAnAm japayagyO’smi sthAvarANAm himAlaya: \| 10.25
+
+**Word-by-word meanings:** maharshINAm – among the great sages like marichi; aham – I am; bhrugu – bhrugu rishi (who is the best); girAm – among the words with meanings; Ekam aksharam asmi – I am the single lettered praNavam (Om); yagyAnAm – among the yagyas (sacrifices); japa yagya asmi – I am the japa yagya (sacrifice of chanting); sthAvarANAm – among the immovable objects; himAlaya: – I am the himAlaya mountain.
+
+**Translation:** I am bhrugu rishi among the great sages like marIchi. I am the single lettered praNavam (Om) among the words with meanings. I am the japa yagya (sacrifice of chanting) among the yagyas. I am the himAlaya mountain among the immovable objects.
+</details>
 </details>
 
 </div>

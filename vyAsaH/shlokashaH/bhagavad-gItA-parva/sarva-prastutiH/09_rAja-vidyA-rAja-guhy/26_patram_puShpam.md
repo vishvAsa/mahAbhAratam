@@ -296,6 +296,16 @@ Inasmuch as such is the special character of the noblesouled jñānīs (God-sain
 
 (the great devotees who pleased Bhagavaan Sri-Krishna with their pure loving devotional offerings of pathram, pushpam, phalam and thoyam are: Sri Rukmini-dhevi, who offered Thulasi-pathram and could get back Bhagavaan Sri-Krishna; Gajendhra – the King-Elephant who offered a flower at the Lotus-Feet of the Supreme Lord Sriman-Narayana; Vidhura to Sri-Krishna and Sabari to Lord Sri-Rama, who offered fruits; and the great devotee Ranthi-dheva, who could offer only water to Lord Sri Mahaa-Vishnu who came in the disguise of a beggar, with pure loving devotion and attained Salvation by His grace – (Vedha-Vyaasa’s Srimath-Bhaagavatham – 9th Canto – Chapter – 21). May we all strive hard to attain that kind of pure loving devotion, comparable to that of Sri RukmiNi-dhevi, Gajendhra, Vidhura, Sabari and King Ranthi-dheva. At that level of pure loving devotional service, a Pathram, Pushpam, Phalam or Water we offer, Bhagavaan Sri-Krishna will accept them all and will enjoy our loving offerings, as though they are all very dear to Him, like Kuchela’s offering a handful of puffed-rice).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> pathram pushpam palam thOyam yO mE bhakthyA prayachchathi \|  
+> thadhaham bhakthyupahrutham aSnAmi prayathAthmana: \|\| 9.26
+
+**Word-by-word meanings:** ya: – he who; pathram – leaf; pushpam – flower; palam – fruit; thOyam – water; mE – to me bhakthyA – with love; prayachchathi – submits; prayathAthmana – who has pure heart; bhakthi upahrutham thatha – such material which is dedicated with love; aham – I; aSnAmi – accept/eat/enjoy.
+
+**Translation:** He who submits a leaf, flower, fruit or water to me with love, I accept/eat/enjoy such material which is dedicated with love by that pure hearted person.
+</details>
 </details>
 
 </div>

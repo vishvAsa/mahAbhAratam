@@ -127,6 +127,17 @@ Now the fruit of knowing the Śāstra-import of the Two Lectures (the Seventh an
 
 “That Yogi who clearly understands these two paths (the bright and the dark paths) will never be deluded. Therefore, O Arjuna! Meditate on this Yoga at all times. (be an ardent practitioner of this Archiraadhi maarga, the path of light, which is very distinct from the path of the darkness – Dhumaadhi-maarga and try to attain Salvation).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> naithE sruthI pArtha jAnan yOgI muhyathi kaSchana \|  
+> thasmAth sarvEshu kAlEshu yOgayukthO bhavArjuna \|\| 8.27
+
+
+**Word-by-word meanings:** pArtha arjuna – Oh arjuna, son of kunthI! EthE sruthI – These two paths, archirAdhi and dhUmAdhi; jAnan – knows; kaSchana yOgI – any gyAni; na muhyathi – will never be deluded; thasmAth – Thus; sarvEshu kAlEshu – always; yOga yuktha: bhava – be united with yOga (of meditating upon archirAdhi gathi).
+
+**Translation:** Oh arjuna, son of kunthI! No gyAni who knows these two paths, archirAdhi and dhUmAdhi, will be deluded. Thus always be united with yOga (of meditating upon archirAdhi gathi).
+</details>
 </details>
 
 </div>

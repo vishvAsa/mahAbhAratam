@@ -280,6 +280,17 @@ Rancorous (dīrgha-sūtrī)=The harbouring of deep and long vengeance against ot
 
 “That Karthaa (the doer) is called Thaamasik (in ignorant mode), who is unfit to do that job (as prescribed by Scriptures), not knowledgeable (unrefined), stubborn (improper behavior), depraved (have a liking for forbidden acts like black-magic), indolent (very lazy), despondent (in a very dejected mood) and dilatory (planning to hurt others).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ayuktha: prAkrutha: sthabdha: SatO naishkruthikO’lasa: \|  
+> vishAdhI dhIrghasUthrI cha karthA thAmasa uchyathE \|\| 18.28
+
+**Word-by-word meanings:** ayuktha: – being unqualified (to perform karma prescribed in SAsthram); prAkrutha: – being a layman (who is not learned in SAsthram); sthabdha: – being incapable of starting the karma (explained in SAsthram); Sata: – having attachment in inferior karmas like abichAra (exorcising); naishkruthika: – deceitful alasa: – lethargic in the karma which he started; vishAdhI – naturally sorrowful; dhIrga sUthrI cha – naturally having evil intent towards others; karthA – the performer of karma; thAmasa:uchyathE – is said to be thAmasa karthA.
+
+
+**Translation:** The performer of karma who is unqualified (to perform karma prescribed in SAsthram), a layman (who is not learned in SAsthram), incapable of starting the karma (explained in SAsthram), having attachment in inferior karmas like abichAra (exorcising), deceitful, lethargic in the karma which he started, naturally sorrowful and naturally having evil intent towards others, is said to be thAmasa karthA.
+</details>
 </details>
 
 </div>

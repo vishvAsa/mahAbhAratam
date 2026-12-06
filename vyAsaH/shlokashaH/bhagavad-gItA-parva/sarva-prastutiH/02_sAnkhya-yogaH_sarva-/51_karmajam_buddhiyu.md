@@ -94,6 +94,17 @@ Those who are so wise do work, unmindful of the fruit it produces. These, delive
 
 (That place is Sri-VaikunTam, the Supreme abode of Bhagavaan Sri-Krishna, attaining which, a Soul will never come back to this material world which is temporary and filled with misery. That Sri-VaikunTam is beyond this material world – PrakRuthi, and is even beyond the Brahma-Loka which is the highest world in this PrakRuthi mandalam. That Sri-VaikunTam can only be attained either through the practice of SaraNaagathi or Bhakthi-Yoga. Those Souls attaining Sri-VaikunTam are called Muktha-s – the Liberated Souls, and they join the Ever-Liberated-Souls – Nithya-Muktha-s in enjoying the Divine Brahma-anubhavam, rendering eternal service to the Dhivya-Dhampathi-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> karmajam budhdhiyukthA hi palam thyakthvA manIshiNa: \|  
+> janmabandhavinirmukthA: padham gachchanthi anAmayam \|\| 2.51
+
+**Word-by-word meanings:** manIshiNa: – wise persons; budhdhi yukthA: – with the intelligence (previously explained); karmajam – caused by karma; palam – results (such as svarga etc); thyakthvA – giving up; janma bandha vinir mukthA: – relieved from birth completely; anAmayam – free of sorrow; padham – paramapadham; gachchanthi hi – are they not reaching?
+
+
+**Translation:** Those wise persons with the intelligence (previously explained), giving up results (such as svarga etc) caused by karma – are they not reaching paramapadham which is free from sorrow, after being relieved from birth completely?
+</details>
 </details>
 
 </div>

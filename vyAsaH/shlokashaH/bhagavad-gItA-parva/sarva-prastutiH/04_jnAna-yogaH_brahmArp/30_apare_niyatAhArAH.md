@@ -76,6 +76,21 @@ The mula sloka यान्ति ब्रह्म सनातनम् – a
 
 (Pancha-Mahaa-Yajnas are recommended for all religious people – Dheva-Yajna - propiating the gods with fire-ceremonies; PithRu-Yajna – pleasing the departed ancestors by doing TharpaNa-s, pinda-pradhaana etc..,; Manushya-Yajna – serving the fellow human beings by feeding the guests, the poor and the destitute; Bhuutha-Yajna - feeding other living entities like cows and birds etc..,; and Brahma-Yajna – pleasing the Supreme Lord Sriman-Narayana by chanting the Vedha-manthra-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarvE’pyEthE yagyavidhO yagyakshapitha kalmashA: \|\| 4.30
+
+**Word-by-word meanings:** EthE sarvE api – All these karma yOgis who are engaged in aforementioned activities starting from dhaiva yagya until prANAyAma; yagya vidha: – are those who know and practice nithya naimiththika karma (activities pertaining to daily and specific occasions) which include pancha mahA yagya. yagya kshapitha kalmashA: – their sins are eradicated by practicing such yagyas.
+
+**Translation:** All these karma yOgis who are engaged in aforementioned activities starting from dhaiva yagya until prANAyAma, are those who know and practice nithya naimiththika karma (activities pertaining to daily and specific occasions) which include pancha mahA yagya. Their sins are eradicated by practicing such yagyas.
+
+> yagyaSishtAmruthabhujO yAnthi brahma sanAthanam \| 4.30
+
+**Word-by-word meanings:** yagya SishtAmrutha bhuja: – those who only eat the remnants of yagya; sanAthanam – ancient; brahma – true nature of AthmA (self) which has brahma as the AthmA; yAnthi – attain/realise.
+
+**Translation:** Those who only eat the remnants of yagya attain/realise the true nature of AthmA (self) which has brahma, which is eternal as the AthmA.
+</details>
 </details>
 
 </div>

@@ -208,6 +208,17 @@ If Karma-Yoga be performed this-wise, that alone is sufficient to lead to ātma-
 
 “That person alone will not incur any sin, who is free from any and all desires, whose intellect and mind are always under control, who had given up the ownership of all material posessions (both Chethana and achethana-s - be it the family members like the spouse, children etc…, or cars, money, house, farm-land, gold, jewelry, etc…,) and who does only those absolutely needed actions, to keep the body alive (until death – till the call comes from Bhagavaan Sri-Krishna, to go to Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nirASIr yathachiththAthmA thyakthasarvaparigraha: \|  
+> SArIram kEvalam karma kurvan nApnOthi kilbisham \|\| 4.21
+
+**Word-by-word meanings:** nirASI: – being free from desire for results; yathachiththAthmA – having mind that is controlled (in relation to worldly aspects); thyaktha sarva parigraha: – being free from ownership in all material things; SArIram – that which cannot be given up by the one who is having a body; karma kEvalam – karma (actions) only; kurvan – by performing; kilbisham – samsAram (material realm); na ApnOthi – will not attain
+
+
+**Translation:** By only performing karma which cannot be given up due to having a body, being free from desire for results, having mind that is controlled (in relation to worldly aspects) and being free from ownership in all material things, one will not attain samsAram.
+</details>
 </details>
 
 </div>

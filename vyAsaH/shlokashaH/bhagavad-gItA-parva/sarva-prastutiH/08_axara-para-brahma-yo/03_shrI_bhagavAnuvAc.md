@@ -236,6 +236,17 @@ Bhagavaan Sri-Krishna said: “The Brahman is the Akshara (the essential nature 
 
 (The Supreme Lord Sriman-Narayana is the Akshara, never-born, never-destroyed and the cumulative-sum-total of all the Chethanas. Vedha-s say that Avyaktha dissolves into Akshara, as in Subaala-Upanishath - 2 as “…. महान् अव्यक्ते विलीयते ऽव्यक्तम् अक्षरे विलीयते अक्षरं तमसि विलीयते तमः परे देव एकीभवति …”. The Material Nature, Svabhaava, will not form the Self, but attaches itself to the Self, as explained in the panchagni Vidhya of Chaandhogya-Upanishat. That Creative force leads to the birth of all beings as in Chandhogya-Upanishat – 5-3-3: “वेत्थ यथासौ लोको न सम्पूर्यत३ इति न भगव इति वेत्थ यथा पञ्चम्याम् आहुताव् आपः पुरुष-वचसो भवन्तीति नैव भगव इति ॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> aksharam brahma paramam svabhAvO’dhyAthmam uchyathE \|  
+> bhUthabhAvOdhbhavakarO visarga: karmasamgyitha: \|\| 8.3
+
+**Word-by-word meanings:** brahma – “brahma” is; paramam aksharam – the AthmA which is relieved from any connection to matter; adhyAthmam – “adhyAthmam” is; svabhAva: uchyathE – nothing but matter; bhUthabhAva udhbhavakara: visarga: – the act of emission (of male sperm into female ovary) for procreation; karma samgyitha: – is called “karma”.
+
+**Translation:** “brahma” is the AthmA which is relieved from any connection to matter; “adhyAthmam” is nothing but matter; the act of emission (of male sperm into female ovary) for procreation is called “karma”.
+</details>
 </details>
 
 </div>

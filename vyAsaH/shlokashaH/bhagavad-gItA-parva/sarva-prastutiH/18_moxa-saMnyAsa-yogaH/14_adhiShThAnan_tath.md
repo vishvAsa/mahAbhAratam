@@ -738,6 +738,17 @@ Sloka
 
 “The place of action (body, where the Self is residing), the agent (Self) for all actions, the various sense-organs (the five organs of action and the mind), the different and distinct movements of the PraaNa (vital-airs), and also the fifth, the Supreme-Self (Bhagavaan Sri-Krishna, as Antharyaami in gods, humans, animals & plants).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> adhishtAnam thathA karthA karaNam cha pruthagvidham \|  
+> vividhAS cha pruthak chEshtA dhaivam chaivAthra panchamam \|\| 18.14
+
+**Word-by-word meanings:** adhishtAnam – the body; thathA karthA – the soul; pruthak vidham karaNam cha – the karmEndhriyams (five faculties along with the mind); vividhA pruthak chEshtA cha – similarly, the prANa (vital air) which has five different functions; athra – among the causes for the karmas; panchamam dhaivam cha Eva – fifth and the most important cause, paramAthmA.
+
+
+**Translation:** The body, the soul, the karmEndhriyams (five faculties along with the mind), similarly, the prANa (vital air) which has five different functions and fifth and the most important cause among the causes for the karmas, the paramAthmA.
+</details>
 </details>
 
 </div>

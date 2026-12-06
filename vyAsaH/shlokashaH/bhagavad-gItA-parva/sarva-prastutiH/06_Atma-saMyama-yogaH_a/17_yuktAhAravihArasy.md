@@ -102,6 +102,16 @@ To him, who is discreet in food and exercise, who does not fatigue himself (in l
 
 (Karma-Yoga is to UN-TIE all our Samsaara-banDhana-s and help us make progress in spiritual life, to attain Salvation. That Karma-Yoga is possible when everything is done in an appropriate way, be it eating or recreation, or all actions done, or sleeping or keeping awake. Material world is only filled with sorrows – someone losing their father, mother, husband, wife, children, property etc.., and the only way to come out of the sorrows of the material world is by attaining that Sri-VaikunTam, the abode of the Supreme Lord Sriman-Narayana. The easiest and guaranteed way to attain Salvation is through Total Surrender – SaraNaagathi as given Bhagavaan Sri-Krishna in B.G-18-66, through an Aachaarya who offers our Soul at the Holy Feet of Bhagavaan Sri-Krishna.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yukthAhAravihArasya yukthachEstasya karmasu \|  
+> yukthasvapnAvabOdhasya yOgO bhavathi dhu:khahA \|\| 6.17
+
+**Word-by-word meanings:** yukthAhAra vihArasya – consuming adequate quantity of food and having adequate physical movements; karmasu – in his activities; yuktha chEshtasya – having adequate engagements; yuktha svapna avabOdhasya – having adequate sleep and awakening; dhu:kha hA – all his woes will be eliminated; yOga: – practice of yOga; bhavathi – occurs in him.
+
+**Translation:** For the one who is consuming adequate quantity of food and having adequate physical movements, having adequate engagements in his activities, having adequate sleep and awakening, all his woes will be eliminated and the practice of yOga occurs in him.
+</details>
 </details>
 
 </div>

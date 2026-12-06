@@ -140,6 +140,17 @@ Hereafter, the nature of kshetrajña will be inquired into, alluded to in: 'He w
 
 (Jnaanam = jnaayathe anena ithi jnaanam – helps in acquiring the Knowledge – Jnaanam, which helps in the realization of Bhagavaan Sri-Krishna, who said in Bhagavad-Gita 11-32 “..aDhyaathma vidhyaa vidhyaanaam..”. Other forms of knowledge that do not help in realizing Bhagavaan Sri-Krishna is ignorance - Ajnaana).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> adhyAthma gyAna nithyathvam thathva gyAnArtha dharSanam \|  
+> Ethath gyAnam ithi prOktham agyAnam yadh athO’nyathA \|\| 13.11
+
+**Word-by-word meanings:** adhyAthma gyAna nithyathvam – always engaging in the pursuit of knowledge about AthmA; thathva gyAnArtha (dharSanam) chinthanam – meditation to acquire true knowledge; Ethath – these twenty qualities (seen from 7th SlOkam up to here); gyAnam ithi prOktham – are said to be the means to attain Athma gyAnam; yath atha: anyathA – everything other than these; agyAnam – is a hurdle in acquiring knowledge about self.
+
+
+**Translation:** … always engaging in the pursuit of knowledge about AthmA, meditation to acquire true knowledge – these twenty qualities (seen from 7th SlOkam up to here) are said to be the means to attain Athma gyAnam and everything other than these is a hurdle in acquiring knowledge about self.
+</details>
 </details>
 
 </div>

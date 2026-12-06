@@ -139,6 +139,16 @@ Whoso acts under the protection afforded by wisdom-yoga (or wise or right perfor
 
 “An enlightened person renounces both good and evil here itself, in this life. Therefore, strive to practice Karma-Yoga, as Yoga is the skillful way of doing ordained karma-s (Aajnaa-Kainkaryam-s as a means of attaining Salvation after this life itself).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> budhdhiyukthO jahAthIha ubhE sukruthadhushkruthE \|  
+> thasmAdh yOgAya yujyasva yOga: karmasu kauSalam \|\| 2.50
+
+**Word-by-word meanings:** iha – while performing karma; budhdhiyuktha: – one with intelligence (that was explained previously); ubhE sukrutha dhushkruthE – both puNya (virtues) and; pApa (vices); jahAthi – gives up; thasmAth – thus; yOgAya – for the budhdhi yOga (explained before); yujyasva – attempt; karmasu – while performing karmas yOga: – this intelligence; kauSalam – is due to cleverness
+
+**Translation:** While performing karma, one with intelligence (that was explained previously) gives up both puNya (virtues) and pApa (vices); thus, attempt for the budhdhi yOga (explained before); this intelligence while performing karmas is due to cleverness.
+</details>
 </details>
 
 </div>

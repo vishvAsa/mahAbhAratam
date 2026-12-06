@@ -220,6 +220,17 @@ The same subject is further elaborated;
 
 (Whenever a person misidentifies the Soul with the Material Nature – PrakRuthi and its GuNa-s, it is Sankalpa. That is why Sankalpa-thyaagam is a must for all spiritual aspirants, and all Nithya, Naimiththika and Kaamya-Karma-s, are done as an offering to the Supreme Lord Sriman-Narayana / Bhagavaan Sri-Krishna, for His own Pleasure).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yasya sarvE samArambhA: kAmasankalpavarjithA: \|  
+> gyAnAgnidhagdhakarmANam tham Ahu: paNditham budhA: \|\| 4.19
+
+
+**Word-by-word meanings:** yasya – for the one (who is mumukshu (liberation seeker)); sarvE samArambhA: – the efforts in nithya (daily), naimiththika (occasion based) and kAmya (desirous of particular goal) karma; kAma sankalpa varjithA: – devoid of kAma (attachment) in the results and sankalpa (will/desire due to confusing body with soul); tham paNditham – such enlightened person; gyAnAgni dhagdha karmANam – one who is having karma (puNya (virtues) and pApa (vices)) that is burnt up in the fire of gyAna (knowledge which is part of karma); budhA: – the wise Ahu: – say
+
+**Translation:** The wise say that the efforts of an enlightened person (who is mumukshu) in carrying out nithya (daily), naimiththika (occasion based) and kAmya (desirous of particular goal) karma, devoid of kAma (attachment) in the results and sankalpa (will/desire due to confusing body with soul) will lead to his karma (puNya (virtues) and pApa (vices)) being burnt up in the fire of gyAna (knowledge which is part of karma).
+</details>
 </details>
 
 </div>

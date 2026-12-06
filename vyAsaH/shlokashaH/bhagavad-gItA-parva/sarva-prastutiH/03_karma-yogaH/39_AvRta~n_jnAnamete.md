@@ -173,6 +173,16 @@ What are the instruments by which lust takes possession of ātmā? It is said:�
 
 “O Kauntheya! (Kunthi’s son Arjuna) Jnaana of the intelligent Soul is completely enveloped by desire for sense-gratification. Desire is an eternal enemy of the Soul. It is very difficult to satisfy this eternal enemy, desire, as it is insatiable and is always burning like a blazing fire (desires fulfilled is like adding more fuel to the raging fire).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Avrutham gyAnam EthEna gyAninO nithyavairiNA \|  
+> kAmarUpENa kaunthEya dhushpUrENAnalEna cha \|\| 3.39
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! dhushpUrENa – desiring for aspects which are impossible to attain and not being content (analEna – even in the aspects which can be attained); nithya vairiNA – which is being the enemy (of true knowledge) always; EthEna kAma rUpENa – by this lust; gyAnina: gyAnam – the knowledge of AthmA which has knowledge as a natural attribute; Avrutham – covered.
+
+**Translation:** Oh son of kunthI! The knowledge of AthmA which has knowledge as a natural attribute is covered by this lust which is desiring for aspects which are impossible to attain and not being content (analEna – even in the aspects which can be attained), lust is the enemy (of true knowledge) always.
+</details>
 </details>
 
 </div>

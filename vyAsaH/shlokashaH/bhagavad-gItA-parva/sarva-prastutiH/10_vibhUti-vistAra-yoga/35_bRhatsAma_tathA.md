@@ -130,6 +130,16 @@ Kusumākara, or the Season of flowers = Vasanta.[^gov_10_35_1]
 
 (Mahaa-Bhaaratha declares that all of us must always keep the 4-G-s in our minds to avoid rebirth – Ganga, Gaayathri, Giitha - Bhagavath-Giitha & Govindha. Ganga to wash off some of our sins, Gaayathri for attaining Tranquility before we Chant the greatest Ashtaakshara-Manthra, Gita to understand the concept of SaraNaagathi as given in Bhagavad-Gita by Bhagavaan Sri-Krishna and Govindha at whose Divine-Feet, we all should do SaraNaagathi to attain Parama-Padham – Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> bruhathsAma thathA sAmnAm gAyathrI chandhasAm aham \|  
+> mAsAnAm mArgaSIrshO’ham ruthUnAm kusumAkara: \|\| 10.35
+
+**Word-by-word meanings:** thathA – in the same manner; sAmnAm – among sAma vEdham chants; bruhathsAma – (I am) bruhath sAma; chandhasAm – among chandhas (meters); gAyathrI aham – I am gAyathri; mAsanAm – among months; mArgaSIrsha aham – I am mArgazhi month; ruthUnAm – among seasons; kusumAkara: – I am spring season.
+
+**Translation:** In the same manner, among sAma vEdham chants, I am bruhath sAma; among chandhas (meters), I am gAyathri; among months, I am mArgazhi month; among seasons, I am spring season.
+</details>
 </details>
 
 </div>

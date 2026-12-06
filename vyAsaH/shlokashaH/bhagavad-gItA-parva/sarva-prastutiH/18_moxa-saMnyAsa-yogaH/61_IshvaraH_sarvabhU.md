@@ -206,6 +206,16 @@ The Lord has taken up His abode here. To do what? He Himself makes the machine, 
 
 (Bhagavad-Gita declares in 15-15 that the Supreme Lord Sri-Krishna is in the hearts of all beings, and from Him only are the memory, Jnaana and forgetfulness arise – “सर्वस्य चाहं हृदि सन्निविष्टो - मत्तः स्मृतिर् ज्ञानम् अपोहनं च । …”. Also, in Bhagavad-Gita 10-8, it is said that from Him only everything proceeds – “… मत्तः सर्वं प्रवर्तते । …”. BRuhadhaaraNyaka-Upanishat 3-7-22 also declares that the Supreme Lord Sriman-Narayana is dwelling in the Self – “यो विज्ञाने तिष्ठन् विज्ञानाद् अन्तरो यꣳ विज्ञानं न वेद यस्य विज्ञानꣳ शरीरं यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥”).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ISvara: sarvabhUthAnAm hrudhdhESE’rjuna thishtathi \|  
+> bhrAmayan sarva bhUthAni yanthrArUdAni mAyayA \|\| 18.61
+
+**Word-by-word meanings:** arjuna – Oh arjuna! ISvara: – vAsudhEva who controls everyone; sarva bhUthAnAm hrudhdhESE – in the heart (which is the origin for knowledge), of all beings; yanthra ArUdAni – in the body which is the machine, an effect of matter; bsarva bhUthAni – all beings; mAyayA – in this mAyA (samsAram – material realm) which is filled with sathva, rajO, thamO guNam; bhrAmayan – makes them act according to those qualities; thistathi – remains.
+
+**Translation:** Oh arjuna! vAsudhEva who controls everyone, remains in the heart (which is the origin for knowledge) of all beings which are in the body which is the machine (an effect of matter), makes those beings act according to the qualities viz sathvam, rajas, thamas, in this mAya (samsAram – material realm) which are filled with those qualities.
+</details>
 </details>
 
 </div>

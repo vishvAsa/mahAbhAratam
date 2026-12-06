@@ -205,6 +205,16 @@ Thus ends the Thirteenth Chapter named Kshethra-Kshethrajna-vibhaagaYoga, in the
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kshEthra kshEthragyayOr Evam antharam gyAna chakshushA \|  
+> bhUtha prakruthi mOksham cha yE vidhur yAnthi thE param \|\| 13.34
+
+**Word-by-word meanings:** Evam – as explained in this chapter; kshEthra kshEthragyayO: antharam – the difference between kshEthra (body) and kshEthragya (soul); bhUtha prakruthi mOksham cha – the qualities such as amAnithvam etc which are means to free oneself from the primordial matter which is in the form of various creatures; gyAna chakshushA – the vision of knowledge (which discriminates between body and soul); yE vidhu: – those who know; thE – they; param yAnthi – attain the superior AthmA (which is free from worldly bondage).
+
+**Translation:** Those who know the difference between kshEthra (body) and kshEthragya (soul) and the qualities such as amAnithvam etc which are means to free oneself from the primordial matter which is in the form of various creatures through the vision of knowledge (which discriminates between body and soul) as explained in this chapter, they attain the transcendental AthmA (which is free from worldly bondage).
+</details>
 </details>
 
 </div>

@@ -163,6 +163,16 @@ Arjuna continues:—
 
 (The Supreme Lord Sriman-Narayana is glorified as the Lord of all gods - dheveSa, in all the SRuthi-s, like Manthra-Raaja-padha-sthothram composed by Lord Sankara in AhirbuDhnya-Samhitha as: “dhaasa bhuuthaa: swatha: sarve hy-aathmaana: Paramaathmana: - athoham-api the dhaasa: ithi mathvaa namaamy-aham“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhamshtrA karALAni cha thE mukhAni dhrushtvaiva kAlAnalasannibhAni \|  
+> dhiSO na jAnE na labhE cha Sarma prasIdha dhEvESa jagannivAsa \|\| 11.25
+
+**Word-by-word meanings:** dhEVESa – Oh lord of dhEvas! jagannivAsa – Oh the abode of all worlds! dhamshtra karALAni – looking frightening due to the teeth; kAlAnala sannibhAni cha – resembling the fire of deluge; thE – your; mukhAni – faces/mouths; dhrushtvA Eva – just on seeing; dhiSa: – directions; na jAnE – I do not know; na cha Sarma labhE – not attaining joy; prasIdha – become merciful [towards me]
+
+**Translation:** Oh lord of dhEvas! Oh the abode of all worlds! On seeing your faces/mouths which are looking frightening due to the teeth [which are present] and are resembling the fire of deluge, I do not know the directions and I do not attain joy. Become merciful [towards me].
+</details>
 </details>
 
 </div>

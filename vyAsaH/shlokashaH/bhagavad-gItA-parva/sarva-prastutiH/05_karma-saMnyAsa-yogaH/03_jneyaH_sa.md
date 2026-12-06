@@ -148,6 +148,16 @@ That, independently, both Karma-Yoga and Jñāna-Yoga, are each capable of condu
 
 “O mighty armed Arjuna! That Karma-Yogi, who neither hates nor desires and who is beyond the dualities (pairs of opposites – pleasure-pain, happiness-distress, hot-cold, praise-censure etc..,), is said to be recognized as ever-renounced (devoted to Jnaana-Yoga). That person is easily set to be freed from all bondages (Samsaara-bandhana-s, that lead to transmigration of the Soul through repeated cycles of Births-&-Deaths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> gyEya: sa nithyasanyAsI yO na dhvEshti na kAnkshathi \|  
+> nirdhvandhvO hi mahAbhAhO sukham bandhAth pramuchyathE \|\| 5.3
+
+**Word-by-word meanings:** mahAbhAhO – Oh mighty armed! ya: – one who performs karma yOga; na kAnkshathi – does not have desire (for sensual pleasures); na dhvEshti – not having hatred (towards those who stop such pleasures for him) (and due to that); nirdhvandhva: – tolerating the pairs (of joy-sorrow, heat-cold etc); sa: – he; nithya sanyAsI – always fixated on knowledge. (sa:) hi – he only; bandhAth – from bondage in samsAram (material realm); sukham – easily; pramuchyathE – is well relieved.
+
+**Translation:** Oh mighty armed! One who performs karma yOga not having desire (for sensual pleasures) and not having hatred (towards those who stop such pleasures for him) and due to that, tolerating the pairs (of joy-sorrow, heat-cold etc), he is always fixated on knowledge. He only is easily well relieved from the bondage in samsAram.
+</details>
 </details>
 
 </div>

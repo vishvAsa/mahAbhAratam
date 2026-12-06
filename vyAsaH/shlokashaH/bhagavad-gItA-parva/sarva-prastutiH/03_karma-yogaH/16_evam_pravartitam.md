@@ -213,6 +213,16 @@ It is now shown that necessity for works such as the mahā-yajñas[^gov_3_16_4],
 
 (The body should be maintained by eating the remnants from Sacrifices – Prasadham only. On the contrary, if this body is nourished with food that is not offered in proper sacrifices, it is only fed with sin and the consequences are: Rajo-GuNa and Thamo-GuNa will certainly possess this body. All such lives are lived in-vain, not attaining the goal of human life – Salvation - reaching Sri-VaikunTam at the end of this life).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Evam pravarthitham chakram nAnuvarthayathIha ya: \|  
+> aghAyur indhriyArAmO mOgham pArtha sa jIvathi \|\| 3.16
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! Evam – in this manner; pravarthitham – aspects that depend on each other (arranged by bhagavAn); chakram – wheel like cause-effect setup; iha – who is in the stage of performing the means; ya: – one; na anuvarthayathi – does not follow it (by not engaging in yagya); sa: – he; agAyu: – having sinful life span; indhriyArAma: – engaged in garden of senses; mOgham – uselessly; jIvathi – lives
+
+**Translation:** Oh son of kunthI! in this manner [there is the] wheel like cause-effect setup of aspects which depend on each other (arranged by bhagavAn); if one, who is in the stage of performing the means, does not follow it (by not engaging in yagya), he has a sinful life span, being engaged in garden of senses and lives uselessly.
+</details>
 </details>
 
 </div>

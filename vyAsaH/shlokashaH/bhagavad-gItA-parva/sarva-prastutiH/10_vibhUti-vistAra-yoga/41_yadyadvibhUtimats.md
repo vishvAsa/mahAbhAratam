@@ -135,6 +135,16 @@ Know them all as arising from but a fraction of My glory. Glory or tejas is irre
 
 “What-so-ever being is possessed with majesty (power / capacity to rule) or splendor (prosperity, wealth etc…,) or energy (to engage in auspicious undertakings) or any other form of greatness, know that as coming from just one fragment of my (Bhagavaan Sri-Krishna’s) inconceivable Power (ability to rule over all the Universes in all the innumerable Brahmaanda-s and overcome any and all obstacles – such as HiraNyaaksha, HiraNyakaSipu, RaavaNa, SiSupaala, BaaNaasura, Bhasmaasura etc…, ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadh yadh vibhUthimath sathvam SrImadh Urjitham Eva vA \|  
+> tath tadhEvAvagachcha thvam mama thEjO’mSa sambhavam \|\| 10.41
+
+**Word-by-word meanings:** yadh yadh sathvam – whichever creature; vibhUthimath – having glories which are controlled by it; SrImath – having radiance; Urjitham Eva vA – fixed on starting auspicious activities; thath thath – those creatures; thvam – you; mama – my (me, who has unlimited abilities); thEjO amSa sambhavam Eva avagachcha – know that it is a fraction of my controlling ability.
+
+**Translation:** Whichever creature is having glories which are controlled by it, having radiance and is fixed on starting auspicious activities, you know that those creatures acquired that from a fraction of my controlling ability.
+</details>
 </details>
 
 </div>

@@ -103,6 +103,17 @@ And this is Knowledge of the Rājasa-kind, which also includes those engaged in 
 
 (due to the differences in the four VarNa-AaSrama-s, and also in different bodies of gods, humans, animals and plants, and with different physical features - tall, short, hefty, lean, fair, dark etc…, the Soul is seen as different due to these body attributes) .
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> pruthakthvEna thu yath gyAnam nAnAbhAvAn pruthagvidhAn \|  
+> vEththi sarvEshu bhUthEshu thath gyAnam vidhdhi rAjasam \|\| 18.21
+
+**Word-by-word meanings:** sarvEshu bhUthEshu – In all creatures having different bodies such as brAhmaNa etc; pruthakthvEna – considering their distinguished nature (of being brAhmaNa etc); pruthagvidhAn – being distinct by characteristics (such as fair, dark, tall, short); nAnAbhAvAn – many different groups of AthmAs; yath gyAnam vEththi – the knowledge which helps one know; thath gyAnam – that knowledge; rAjasam vidhdhi – know to be rAjasa gyAnam (knowledge born of rajO guNam).
+
+
+**Translation:** That knowledge which helps one know the many different groups of AthmAs which are in all creatures having different bodies such as brAhmaNa etc, through their distinguished nature (of being brAhmaNa etc) and to be distinct by characteristics (such as fair, dark, tall, short), know that to be rAjasa gyAnam (knowledge born of rajO guNam).
+</details>
 </details>
 
 </div>

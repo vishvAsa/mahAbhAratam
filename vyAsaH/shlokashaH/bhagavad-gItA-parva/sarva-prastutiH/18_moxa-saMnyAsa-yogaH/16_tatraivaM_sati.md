@@ -173,6 +173,16 @@ In verity, the agentship of Jīvātma is subject to the sanction of Paramātma; 
 
 “If this were to be the situation (that the five are the causes of all actions), anyone who observes that the Self alone as the agent, is doing so due to an uncultivated (improper) knowledge, and such persons are not really seeing at all, due to their perverted intellect (crooked mind).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thathraivam sathi karthAram AthmAnam kEvalam thu ya: \|  
+> paSyathyakrutha budhdhithvAn na sa paSyathi dhurmathi: \|\| 18.16
+
+**Word-by-word meanings:** Evam sathi – while it is in this manner (that is, jIvAthmA’s actions are depending on the permission of paramAthmA); thathra – in one’s actions; kEvalam AthmAnam thu – self alone; karthAram – as the doer; ya: paSyathi – one who sees; sa: dhurmathi: – he sees it wrong; akrutha budhdhithvAth – not having the knowledge dawned on him (through SAsthram which teaches about self); na paSyathi – does not truly understand (the actual doer).
+
+**Translation:** While the truth is in this manner (that is, jIvAthmA’s actions are depending on the permission of paramAthmA), one who sees self alone as the doer in one’s actions, does not truly understand (the actual doer) as he sees it wrong, not having the knowledge dawned on him (through SAsthram which teaches about self).
+</details>
 </details>
 
 </div>

@@ -123,6 +123,16 @@ As explained briefly in :
 
 “O Janaardhana! (Lord Sri-Krishna, who dispels the difficulties of all people) Tell me again very elaborately, about Your manifestations and glories (mystic powers and Lordship over all beings). I am not content yet by listening to Your nectar-like words.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vistharENAthmanO yOgam vibhUthim cha janArdhana \|  
+> bhUya: kathaya thrupthir hi SruNvathO nAsthi mE’mrutham \|\| 10.18
+
+**Word-by-word meanings:** janArdhana – Oh janArdhana (destroyer of enemies)! Athmana: – your; yOgam – being together with auspicious qualities; vibhUthim cha – control as well; bhUya: – again; vistharENa kathaya – explain elaborately; amrutham SruNvatha: – hearing your nectarean glories; mE – for me; thrupthi: – satisfaction; nAsthi hi – is not there.
+
+**Translation:** Oh janArdhana (destroyer of enemies)! Explain elaborately again your being together with auspicious qualities and your control as well. For me, there is no satisfaction, even after hearing your nectarean glories [again and again].
+</details>
 </details>
 
 </div>

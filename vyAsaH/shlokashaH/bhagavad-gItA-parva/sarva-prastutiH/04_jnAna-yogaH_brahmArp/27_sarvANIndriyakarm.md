@@ -111,6 +111,16 @@ Others offer up (or burn up) all the functions of the senses, and all the functi
 
 “Some Karma-Yogi-s offer all the functions of the senses and the activities of the PraaNa breath, as aahuthi (oblations) into the yogic fire of mind-control as ignited by the Knowledge of the Self (will not allow the mind to be carried away by the senses).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarvANIndhriya karmANi prANa karmANi chAparE \|  
+> Athma samyama yOgAgnau juhvathi gyAna dhIpithE \|\| 4.27
+
+**Word-by-word meanings:** aparE – Some other karma yOgis; gyAna dhIpithE – in the lamp lit by knowledge; Athma samyama yOgAgnau – in the fire of mind control which is a yOga sAdhanam (part of yOga); sarvANi indhrirya karmANi – all activities of the senses; sarvANi prANa karmANi cha – and all activities of the praNas (vital-airs); juhvathi – engage in sacrifice.
+
+**Translation:** Some other karma yOgis engage all activities of the senses and prANas in the sacrificial fire of mind control which is a yOga sAdhanam (part of yOga) which is lit by the lamp of knowledge.
+</details>
 </details>
 
 </div>

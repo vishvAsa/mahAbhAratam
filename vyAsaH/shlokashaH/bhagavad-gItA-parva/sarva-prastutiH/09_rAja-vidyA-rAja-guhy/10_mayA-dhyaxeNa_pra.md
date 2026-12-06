@@ -199,6 +199,16 @@ Behold thus (Arjuna!), My Lordly power, (aiśvaram yogam, see verse 5), or the w
 
 (Bhagavaan Sri-Krishna, also known as Vaasudheva, Sriman-Narayana, Para-Vaasudheva, has absolute Sovereignty over PrakRuthi, and His will always prevails, as described in the SRuthi-s like SwethaaSwathaara-Upanishat 4-9 & 4-10 that the Supreme Lord is the controller and possessor of Maaya - PrakRuthi, which brings out all these Universes, along with all the individual Selves, who are under the influence of Maaya: “… अस्मान् मायी सृजते विश्वम् एतत् तस्मिंश् चान्यो मायया सन्निरुद्धः ॥4-9॥ and मायां तु प्रकृतिं विद्यान् मायिनं च महेश्वरम् । तस्यावयव-भूतैस् तु व्याप्तं सर्वम् इदं जगत् ॥4-10॥).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mayAdhyakshENa prakruthi: sUyathE sacharAcharam \|  
+> hEthunAnEna kaunthEya jagadhadhi parivarthathE \| 9.10
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! prakruthi – (my) mUla prakruthi (primordial matter); adhyakshENa mayA – (instigated) by me (who is the lord); sa charAcharam jagath – the world which has movable and immovable objects; sUyathE – creates (for the use of jIvAthmAs); anEna hEthunA – due to this reason (of my sankalpa (will) which is guided by the karmas of jIvAthmAs); jagath – the world; parivarthathE hi – gets created, grows and gets destroyed
+
+**Translation:** Oh son of kunthI! Being (instigated) by me (who is the lord), primordial matter creates the world which has movable and immovable objects; due to this reason (of my sankalpa) the world gets created, grows and gets destroyed.
+</details>
 </details>
 
 </div>

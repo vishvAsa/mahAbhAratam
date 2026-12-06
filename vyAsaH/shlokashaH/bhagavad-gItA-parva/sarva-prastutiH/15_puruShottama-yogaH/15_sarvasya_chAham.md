@@ -478,6 +478,16 @@ I am also the Veda-knower: for I know the Veda that teaches about Myself, in tha
 
 (The Supreme Lord Sri-Krishna is Bhagavaan, with all the six GuNa-s in Pari-puurNathvam, who fulfills all the desires of all beings in response to all their prayers either addressed to Him directly or addressed to other gods, is already mentioned in Bhagavad-Gita 7-21 and 7-22. Bhagavaan Sri-Krishna is the enjoyer of all sacrifices is said in Bhagavad-Gita 9-24. Chaandhogya-Upanishat-8-1-1 declares that He is the Supreme Lord in the city of Brahma, as stated in Dhara-Vidhya - one of the 32 Brahma-Vidhya-s as: अथ यद् इदम् अस्मिन् ब्रह्म-पुरे दहरं पुण्डरीकं वेश्म दहरो ऽस्मिन्न् अन्तराकाशस् तस्मिन् यद् अन्तस् तद् अन्वेष्टव्यं तद् वाव विजिज्ञासितव्यम् इति ॥ Taiththiriiya-AaraNyaka-3-11 states that the Supreme Lord Sriman-Narayana is the ruler of all beings, entering from within and the Super-Self in all beings – “ antha: pravishta: Saasthaajanaanaam sarvaathmaa “; BRuhadhaaraNyaka-Upanishath says in a similar way in 3-7-3 and 3-7-22 that the Supreme Lord Sriman-Narayana, who is dwelling in the Earth, … who is dwelling in the Self, who controls the Earth, .. who controls the Self … “यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरो यं पृथिवी न वेद यस्य पृथिवी शरीरं यः पृथिवीम् अन्तरो यमयत्य् … “ and “ …. यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarvasya chAham hrudhi sannivishtO maththa: smruthir gyAnam apOhanam cha \|  
+> vEdhaiS cha sarvairaham Eva vEdhyO vEdhAnthakruth vEdhavidhEva chAham \|\| 15.15
+
+**Word-by-word meanings:** aham – I; sarvasya cha – all creatures; hrudhi – in the heart; sannivishta: – entered as the AthmA and residing there(everyone’s); smruthi: – memory; gyAnam – knowledge to identify any entity; apOhanam cha – forgetfulness; maththa: Eva – originate from me; sarvai: vEdhai: cha – all vEdhams; aham Eva – I am only; vEdhya: – known; vEdhAntha kruth – benefactor of the fruits of the ordainments of vEdham; vEdha vith cha – knower of vEdham; aham Eva – I am only.
+
+**Translation:** I have entered the heart of all creatures as the AthmA and am residing there; memory, knowledge to identify any entity and forgetfulness originate from me; I am only known from all vEdhams; I am only the benefactor of the fruits of the ordainments of vEdham and the knower of vEdham.
+</details>
 </details>
 
 </div>

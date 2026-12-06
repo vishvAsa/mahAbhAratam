@@ -132,6 +132,16 @@ Is fitted for My state: My state is My nature, different from saṁsāra (materi
 
 “This is how Kshethra (the field, the body, the means of enjoyment of karma-phalam), Knowledge and the object of Knowledge (the Self) have been briefly told. By knowing these, My devotee becomes eligible to attain My own nature (My state of being, Svabhaava - to become like Me, Bhagavaan Sri-Krishna – the state of freedom from the vicious, repeated and innumerable cycles of Births-&-Deaths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ithi kshEthram thathA gyAnam gyEyam chOktham samAsatha: \|  
+> madhbhaktha EthadhvigyAya madhbhAvAyOpapadhyathE \|\| 13.18
+
+**Word-by-word meanings:** ithi – in this manner; kshEthram – body which is known as kshEthram; thathA gyAnam – means to acquire knowledge about AthmA; gyEyam – the true nature of AthmA which is to be known; samAsatha: uktham – briefly explained; madhbhaktha: – my devotee; Ethath – these three vigyAya – knowing truly; madhbhAvAya upapadhyathE – will become qualified to remain detached from samsAram (materialistic aspects).
+
+**Translation:** In this manner, the body which is known as kshEthram, the means to acquire knowledge about AthmA, the true nature of AthmA which is to be known are all briefly explained. Knowing these three truly, my devotee will become qualified to remain detached from samsAram (materialistic aspects).
+</details>
 </details>
 
 </div>

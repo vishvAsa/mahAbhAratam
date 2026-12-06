@@ -105,6 +105,17 @@ The manner the Avatāras take place, the essential nature of the bodies assumed,
 
 Bhagavaan Sri-Krishna said: “O Arjuna! Many of My past births have passed away and you also have taken many births. O Paranthapa! (a scorcher of his enemies, Arjuna) I know all those previous births (because Lord Sri-Krishna is the Supreme Lord, Vibhu). But you (being an individual Soul, aNu) do not know any of them (previous births).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> bahUni mE vyathIthAni janmAni thava chArjuna \|  
+> thAnyaham vEdha sarvANi na thvam vEththa paranthapa \|\| 4.5
+
+**Word-by-word meanings:** hE arjuna – Oh arjuna! thava cha – like you: mE – for me too; bahUni – countless; janmAni – births; vyathIthAni – have passed; hE paranthapa – Oh tormentor of enemies! thAni sarvANi – all of them (your births and my births); aham – I: vEdha – know:thvam – you; na vEththa – don’t know (them).
+
+**Translation:** Oh arjuna! Countless births have passed for me too like you. Oh tormentor of enemies! I know all of those births (of both mine and yours) and you don’t know them.
+</details>
 </details>
 
 </div>

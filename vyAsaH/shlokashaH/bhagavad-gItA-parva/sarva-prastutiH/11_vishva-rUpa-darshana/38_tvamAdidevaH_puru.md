@@ -261,6 +261,21 @@ What in the Universe are the sum of Knowers and the Knowable, Thou art that. Abi
 
 (puraaNa means puraa-api nava: - though He is the Most Ancient Person, still He is Incarnating as New again and again, in every Yuga. This Universe is composed of Chit and Achit – the Sentient and the Nonsentient and Lord Sriman-NaaraayaNa is the Supreme-Lord, iiSwara of both Chith and Achith and He is the substratum for them all to rest before and after each day of Brahma, when there is no creation during the night of Brahma).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vEththA’si vEdhyam cha param cha dhAma thvayA thatham viSvam anantharUpa \|\| 11.38
+
+**Word-by-word meanings:** anantha rUpa – Oh one with limitless forms! vEththA asi – you are the knower (in all of the world); vEdhyam cha asi – you are the knowable [that which is to be known]; param cha dhAma asi – you are the great; paramapadham (spiritual realm); viSvam – all this world; thvayA thatham – pervaded by you.
+
+**Translation:** Oh one with limitless forms! You are the knower (in all of the world) and are the knowable [that which is to be known]; you are the great paramapadham (spiritual realm); all this world is pervaded by you.
+
+> vAyur yamO’gnir varuNa: SaSAnka: prajApathis thvam prapithAmahaS cha \| 11.38
+
+**Word-by-word meanings:** prapithAmaha: thvam – you are the father of brahmA, the grandsire; vAyu: – as vAyu (deity for air); yama: – as yama (deity for dharma); agni: – as agni (deity for fire); varuNa: – as varuNa (deity for water); SaSAnka: – as chandhra (the deity for moon); prajApathi: cha – as prajApathis (progenitors) and their father brahmA.
+
+**Translation:** You are the father of brahmA, the grandsire; you appear as vAyu, yama, agni, varuNa, chandhra and prajApathis and their father brahmA.
+</details>
 </details>
 
 </div>

@@ -162,6 +162,16 @@ Hear the threefold distinctions of these rendered so by the Guṇas:—
 
 “O Dhanamjaya! (Arjuna, who conquered all the Wealth) Listen now completely and individually, about the three types of buDhdhi (intellect, proper reasoning, discriminative determination of right and wrong) and DhRuthi (fortitude, firmness, with a resolute mind), according to the three GuNa-s.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> budhdhEr bhedham dhruthES chaiva guNathas thrividham SruNu \|  
+> prOchyamAnam aSEshENa pruthakthvEna dhananjaya \|\| 18.29
+
+**Word-by-word meanings:** dhananjaya – Oh arjuna! budhdhE: – Intellect (of analysing and firmly determining); dhruthE: cha Eva – firm stand (even if there are hurdles in the karma which is started); guNatha: – by the three-fold qualities; thrividham bhEdham – the three variations; pruthakthvEna prOchyamAnam – my individual explanation; aSEshENa SruNu – listen (as it is).
+
+**Translation:** Oh arjuna! Listen (as it is) to my individual explanation on the three variations of intellect (of analysing and firmly determining) and firm stand (even if there are hurdles in the karma which is started), based on the three-fold qualities.
+</details>
 </details>
 
 </div>

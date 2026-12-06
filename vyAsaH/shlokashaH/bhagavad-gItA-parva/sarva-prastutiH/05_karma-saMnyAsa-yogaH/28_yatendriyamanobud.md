@@ -64,6 +64,16 @@ The easy mode of accomplishing Karma-yoga with its auxiliaries made up of the de
 
 (Such great Sages interested in Liberation, are controlling their senses from any contact with the sense-objects, will control all their desires to enjoy any material pleasures, and will never be afraid of anyone and have no fear of even death. For such sages, death is actually a gateway to enter the Parama-padham – Sri VaikunTam, to enjoy the Brahma-anubhavam – the eternal Bliss, where they want to continue doing their Eternal Service - Nithya-Kaimkaryam, to the Divine-Couple - Dhivya-Dhampathi-s, Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana / Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathEndhriya manObudhdhir munir mOksha parAyaNa: \|  
+> vigathEchchAbhayakrOdhO ya: sadhA muktha Eva sa: \|\| 5.28
+
+**Word-by-word meanings:** yathEndhriya manObudhdhi: – having controlled senses, mind and intelligence (to stay away from anything other than AthmA related); vigathEchchAbhayakrOdha: – free from desire (on those other matters), from fear (of not being fulfilled of such desire) and from anger (on those who stop such desires from being fulfilled); mOksha parAyaNa: – having liberation i.e. self-realisation as the ultimate goal; muni: – one who is naturally having the vision of AthmA; ya: – one who lives in this manner; sa: – he; sadhA muktha Eva: – always remains liberated.
+
+**Translation:** One who lives having controlled senses, mind and intelligence (to stay away from anything other than AthmA related), being free from desire (on those other matters), from fear (of not being fulfilled of such desire) and from anger (on those who stop such desires from being fulfilled), having liberation i.e. self-realisation as the ultimate goal, naturally having the vision of AthmA, always remains liberated.
+</details>
 </details>
 
 </div>

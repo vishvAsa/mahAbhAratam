@@ -249,6 +249,16 @@ The fruit of this Love is declared:—
 
 (A person can be in a Tranquil state when that person could overcome the five forms of grief – Pancha-KleSa-s, as given in the Patanjali Yoga-Suuthra-s – 1: Avidhya – ignorance, 2: Asmitha - egoism, 3: Raaga - attachments / cravings, 4: Dhwesha – hatred / aversion and 5: AbhiniveSa - clinging to life. Bhagavaan Sri-Krishna is the Master of all Chethanas and Achethanas – the conscious Souls and the inert matter – PrakRuthi – as given in Bhagavad-Gita 7-5: “… अपरेयम् इतस् त्व् अन्यां प्रकृतिं विद्धि मे पराम् । ...”).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> brahma bhUtha: prasannAthmA na SOchathi na kAnkshathi \|  
+> sama: sarvEshu bhUthEshu madhbhakthim labhathE parAm \|\| 18.54
+
+**Word-by-word meanings:** brahma bhUtha: – Having realised the true nature of the self; prasannAthmA – having unperturbed mind; na SOchathi – neither laments (for anything other than me); na kAnkshathi – nor desires (for anything other than me); sarvEshu bhUthEshu – towards all material objects (other than me); sama: – being equal (in detachment); parAm – supreme; madhbhakthim – devotion towards me; labhathE – attains.
+
+**Translation:** One who has realised the true nature of the self, who is having unperturbed mind, neither laments (for anything other than me) nor desires (for anything other than me); being equal (in detachment) towards all material objects (other than me), attains devotion towards me who is supreme.
+</details>
 </details>
 
 </div>

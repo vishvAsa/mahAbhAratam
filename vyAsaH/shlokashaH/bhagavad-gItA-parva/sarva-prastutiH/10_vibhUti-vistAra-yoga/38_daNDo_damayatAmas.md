@@ -152,6 +152,16 @@ Of matters connected with secrecy, I am Silence; and also I am the Wisdom of the
 
 (The wise are those who seek liberation by knowing the reality of the three thathva-s – Thaththva-thrayam - Sentient, Non-sentient and the Supreme-Lord – Chith, Achith and IiSwara. That IiSwara – Master, is the Supreme Lord Sriman-NaaraayaNa, also known as Para-Brahma, Para-Vaasudheva and Antharyaami and His Pari-Puurna-Avathaara is Bhagavaan Sri-Krishna, who is glorified in Srimath-Bhaagavatham 1-3-28 as “.. Krishnasthu Bhagavaan svayam ..” that Lord Sriman-NarayaNa Himself is Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhaNdO dhamayathAm asmi nIthir asmi jigIshathAm \|  
+> maunam chaivAsmi guhyAnAm gyAnam gyAnavathAm aham \|\| 10.38
+
+**Word-by-word meanings:** dhamayathAm – of those who punish (those who cross the limits); dhaNda: asmi – I am the punishment; jigIshathAm – those who desire to be victorious; nIthi asmi – I am the polity (which helps their victory); guhyAnAm cha – among secrets; maunam Eva asmi – I am silence; gyAnavathAm – of the wise; gyAnam – wisdom; aham – I am.
+
+**Translation:** I am the punishment of those who punish (those who cross the limits); I am the polity (which helps their victory) of those who desire to be victorious; I am silence among secrets; I am the wisdom of the wise.
+</details>
 </details>
 
 </div>

@@ -514,6 +514,17 @@ Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of 
 
 “Intelligence (to discern between Dharma and aDharma ), knowledge (regarding the Chethana, Achethana and IiSwara – sentient Soul, non-sentient matter and the Supreme Lord Sriman-Narayana), non-delusion (not mistaking the Soul as the Super-Soul), forbearance (tranquil - undisturbed state of mind), speaking the truth, restraint of external organs, control of the mind, pleasure and suffering (treating them equally), elevation of the mind and mental depression, fear and fear-less-ness (all these qualities arise from Bhagavaan Sri-Krishna only).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> budhdhir gyAnam asammOha: kshamA sathyam dhama: Sama: \|  
+> sukham dhu:kham bhavO’bhAvO bhayam chAbhayam Eva cha \|\| 10.4
+
+**Word-by-word meanings:** budhdhi: – the analytical ability of mind; gyAnam – firm knowledge (about the differences between chith and achith); asammOha – elimination of bewilderment (of confusing one entity for another); kshamA – forgiving (even when there is reason to be angry); sathyam – speaking the truth; dhama: – controlling the external senses (from seeking out lowly enjoyment); Sama: – controlling the mind (from seeking out lowly enjoyment); sukham – favourable experience for the AthmA; dhu:kham – unfavourable experience for the AthmA; bhava – joyful state (of the mind due to such favourable experience); abhAva – sorrowful state (of the mind due to such unfavourable experience); bhayam – [fearfulness] sorrow (occurring due to foreseeing the upcoming sorrow); abhayam – [fearlessness] elimination of such sorrow; Eva cha – these aspects.
+
+
+**Translation:** These aspects such as the analytical ability of mind, firm knowledge (about the differences between chith and achith), elimination of bewilderment (of confusing one entity for another), forgiving (even when there is reason to be angry), speaking the truth, controlling the external senses (from seeking out lowly enjoyment), controlling the mind (from seeking out lowly enjoyment), favourable experience for the AthmA, unfavourable experience for the AthmA, joyful state (of the mind due to such favourable experience), sorrowful state (of the mind due to such unfavourable experience), [fearfulness] sorrow (occurring due to foreseeing the upcoming sorrow), [fearlessness] elimination of such sorrow …
+</details>
 </details>
 
 </div>

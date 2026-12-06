@@ -152,6 +152,17 @@ Having heard thus, the character of Bhagavān (1) as in his vibhūti, or splendo
 
 “Out of deep compassion for such devotees, I will (Bhagavaan Sri-Krishna) always shower My grace on them, by living in their minds as their sole object of love and will drive away the darkness born of ignorance (due to their previous Karma-s) from their minds, by the brilliant lamp of Knowledge (and make them continue their Bhakthi-Yoga filled with unconditional love for Me, the Parama-Purusha – Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thEshAm EvAnukampArtham aham agyAnajam thama: \|  
+> nASayAmyAthmabhAvasthO gyAnadhIpEna bhAsvathA \|\| 10.11
+
+**Word-by-word meanings:** thEshAm – In those selfless bhakthi yOga nishtars (those who are engaged in bhakthi yOgam); anukampArtham Eva – due to my mercy only; Athma bhAvastha – being the target of their heart (by revealing my auspicious qualities); bhAsvathA gyAna dhIpEna – with the shining lamp of knowledge about me; agyAnajam thama: – ignorance of darkness (of attachment to worldly pleasures) which is a hurdle for knowledge, caused by sins coming from time immemorial; aham nASayAmi – I destroy
+
+
+**Translation:** In those selfless bhakthi yOga nishtars (those who are engaged in bhakthi yOgam), due to my mercy only, being the target of their heart, I destroy the ignorance of darkness (of attachment to worldly pleasures) which is a hurdle for knowledge, caused by sins coming from time immemorial, with the shining lamp of knowledge about me.
+</details>
 </details>
 
 </div>

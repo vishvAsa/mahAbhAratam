@@ -42,6 +42,16 @@ For those, from whom their clan-laws have departed, O Janārdana!footnote{See no
 
 “O Janaardhana! (one who always protects His surrendered devotees) We heard from our elders that for those who destroy the Dharma-s of the dynasty (family traditions), dwelling forever in the hell is ordained.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> uthsannakuladharmANAm manushyANAm janArdhana \|  
+> narakE niyatham vAsO bhavathIthyanuSuSruma \|\| 1.44
+
+**Word-by-word meanings:** janArdhana – Oh janArdhana! uthsannakuladharmANAm – those having lost their clan’s practices/traditions; manushyANAm – for the men; narakE – in hellish planets; niyatham vAsa: bhavathi – permanent residence is ordained; ithi – thus; anuSuSruma – we hear.
+
+**Translation:** Oh janArdhana! we hear that for those men who have lost their clan’s practices/traditions, permanent residence in hellish planets is ordained.
+</details>
 </details>
 
 </div>

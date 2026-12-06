@@ -147,6 +147,15 @@ Moksha is the Noblest Ambition for man. As all the discourse (of Gītā) is abou
 
 “O Kuru-saththama! (the best among the Kurus, Arjuna) Those Karma-Yogi-s, who do the Pancha-Mahaa-Yajna-s and eat the remnants of Yajna-s only (prasaadham which is like amrutham, the celestial nectar) as their daily food, will attain that eternal Para-Brahman (Bhagavaan Sri-Krishna). This world is not for them who do not perform their ordained karmas (Nithya and Naimiththika Karma-s - ordained duties like SanDhya-vandhana, Pancha-Yajnas and occasional duties like tharpaNam etc..,) and why talk about the benefits in the other worlds (i.e., they will not even be eligible for Swargam or Brahma-lokam etc.., so why talk about VaikunTam - certainly not eligible for Salvation).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nAyam lOkO’sthyayagyasya kuthO’nya: kuru-saththama \|\| 4.31
+
+**Word-by-word meanings:** kuru saththama – oh best among the descendants of kuru clan! ayagyasya – one who is devoid of nithya/naimiththika karma (daily/specific vaidhika activities); ayam lOka: na – even the worldly goals are not attained. anya: kutha: – how will he attain mOksham which is attained in the spiritual realm?
+
+**Translation:** Oh best among the descendants of kuru clan! For the one who is devoid of nithya/naimiththika karma (daily/specific vaidhika activities), even the worldly goals are not attained. How will he attain mOksham which is attained in the spiritual realm?
+</details>
 </details>
 
 </div>

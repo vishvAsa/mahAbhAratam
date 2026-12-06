@@ -184,6 +184,18 @@ Kāla is derived from the root Kalayati=gaṇayati=to count or calculate. I am t
 
 (here, Kaala: - Time, means the Supreme Lord Sri-Krishna, who calculates the end of life of all created beings. This most famous verse was quoted by Robert Oppenheimer, often called as the father of the Atomic Weapon. He was the wartime Head of the Los-Alamos Laboratory, and also one of the Principal Scientists of the Manhattan project, to develop a Nuclear-weapon, to put an end to World-War II. It was on July 16, 1945, the first Nuclear weapon was detonated at Trinity test-site in New-Mexico, USA, and Dr.Oppenheimer quoted this most famous verse from Bhagavad-Gita, after the successful first Test-Explosion of a Nuclear Weapon).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> kAlO’smi lOkakshayakruth pravrudhdhO lOkAn samAharthum iha pravruththa: \|  
+> ruthE’pi thvAm na bhavishyanthi sarvE yE’vasthithA: prathyanīkEshu yOdhA: \|\| 11.32
+
+**Word-by-word meanings:** SrI bhagavAn says, lOkakshaya krutha – to destroy (the demoniac) lands of this world; pravrudhdha – I who have appeared with this terrible form; kAla: asmi – I am death personified (who calculates the life span of these warriors); lOkAn – [the warriors of] this kingly land; samAharthum – to destroy personally; iha – in this battle field; pravruththa: – I am set out; prathyanIkEshu – in (your) opposite side; yE yOdhA: avasthithA: – those few warriors who are waiting (to fight); sarvE – all of them; thvA ruthE api – even if you are not there; na bhavishyathi – (by my will) are going to be destroyed.
+
+
+**Translation:** SrI bhagavAn says – I am death personified (who calculates the life span of these warriors) who have appeared with this terrible form to destroy (the demoniac) lands of this world. I am personally set out to destroy [the warriors of] this kingly land in this battle field. Even if you are not there, all of those warriors who are waiting to fight in (your) opposite side, are going to be destroyed (by my will).
+</details>
 </details>
 
 </div>

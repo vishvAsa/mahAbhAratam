@@ -58,6 +58,16 @@ Arjuna continued: “I want to see all those gathered there, who came to please 
 
 (actually, DhRutharaashtra is more evil-minded than DhuryoDhana, and is the root cause of all the destruction in the Kurukshethra war of Mahaa-Bhaaratha. DhRutharaashtra had all the power - to stop setting fire to that house of wax, to stop that unfortunate and deceitful gambling, to stop the disrobing of Dhraupadhi, to stop the Paandava-s from going to the forest, to give half the Kingdom to the Paandava-s which is their birth-right, to stop this unfortunate and unwanted Kurukshethra war and to stop all the unnecessary killing in the war – and yet he did not do any of these things, all because he wanted to please his personified evil son - DhuryoDhana).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yOthsyamAnAn avEkshE’ham ya EthE’thra samAgathA: \|  
+> dhArtharAshtrasya dhurbudhdhEr yudhdhE priyachikIrshava: \|\| 1.23
+
+**Word-by-word meanings:** dhurbudhdhE: – evil-minded; dhArtharAshtrasya – for dhuryOdhana (son of dhritharAshtra); yudhdhE – in the battle; priya chikIrshava: – wanting to please him; athra – in this battle-field; yE EthE – those bhIshma, dhrONa et al; samAgathA: – assembled; yOthsyamAnAn – those who are desirous to fight us; aham avEkshE – let me see; (ithi) arjuna uvAcha – thus said arjuna.
+
+**Translation:** (arjuna said thus) Let me see bhIshma, dhrONa et al who are assembled in the battle field and are desirous to fight us to please the evil-minded dhuryOdhana.
+</details>
 </details>
 
 </div>

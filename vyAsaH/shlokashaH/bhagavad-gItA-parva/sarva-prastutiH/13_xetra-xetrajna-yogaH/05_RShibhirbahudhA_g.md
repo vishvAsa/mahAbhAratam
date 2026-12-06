@@ -371,6 +371,17 @@ In this manner the truths regarding Kshetra and Kshetrajña have been expounded 
 
 (Great Sages like ParaaSara in Vishnu-PuraaNa and Vedha-Vyaasa in Maha-Bhaaratha, have established the glory of the Supreme Lord Sriman-Narayana as the Kshethrajna. Thaiththiriiya Upanishath 2-1-2 establishes that:- तस्माद् वा एतस्माद् आत्मन आकाशः सम्भूतः । आकाशाद् वायुः । वायोर् अग्निः । अग्नेर् आपः । अद्भ्यः पृथिवी । पृथिव्या ओषधयः । ओषधीभ्यो ऽन्नम् । अन्नात् पुरुषः । स वा एष पुरुषो ऽन्न-रस-मयः । Also, Thaiththiriiya Upanishat 2-4-2 states that: - तस्माद् वा एतस्मान् मनो-मयात् । अन्यो ऽन्तर आत्मा विज्ञान-मयः ।. Brahma-Suthras also say the same: न वियद् अश्रुतेः - 2.3.1 & ज्ञो ऽत एव - 2.3.18 & यथा च तक्षोभयथा - 2.3.40 ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> rishibhir bahudhA gItham chandhObhir vividhai: pruthak \|  
+> brahma sUthra padhaiS chaiva hEthumadhbhir viniSchithai: \|\| 13.4
+
+**Word-by-word meanings:** (This knowledge about kshEthra (field) and kshEthragya (knower of the field) which I am going to explain to you); rishibi: – by sages (such as parASara et al); bahudhA – in many ways; gItham – sung; vividhai: chandhObhi: – in many vEdhams [portions of sacred texts]; pruthak (gItham) – (this true nature of body and soul) individually sung; hEthu madhbhi: – with reasoning; viniSchithai: – fully firm; brahmasUthra padhai: cha Eva – through the sUthrams (aphorisms) in brahma sUthram too (which was mercifully authored by sage bAdharAyaNa); (pruthak gItham – (this matter) individually sung)
+
+
+**Translation:** This knowledge about kshEthra (field) and kshEthragya (knower of the field) which I am going to explain to you, is sung in many ways by sages (such as parASara et al). They are also individually sung in many vEdhams [portions of sacred texts]. They are also individually sung with reasoning and full firmness through the sUthrams (aphorisms) in brahma sUthram too (which was mercifully authored by sage bAdharAyaNa).
+</details>
 </details>
 
 </div>

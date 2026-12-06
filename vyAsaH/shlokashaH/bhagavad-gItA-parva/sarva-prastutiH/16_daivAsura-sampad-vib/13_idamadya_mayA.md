@@ -163,6 +163,17 @@ This = Land, sons etc. They have all been acquired by me, i. e., by my own exert
 
 (Such demoniac people cannot realize that death can put a stop to all their thinking, planning, acting etc.., and that they will have to go through unimaginable hells - like Thaamisra, AnDha-Thaamisra, Raurava, Asipathra, Saalmali, Thaapana, Kumbhii-Paaka etc.., as punishment for doing all those prohibited and sinful acts in this life).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> idham adhya mayA labdham imam prApsyE manOratham \|  
+> idham asthIdham api mE bhavishyathi punar dhanam \|\| 16.13
+
+**Word-by-word meanings:** idham – all these (lands, children etc); adhya – now; mayA – by my ability; labdham – attained; imam manOratham – this object which is desired; prApsyE – will attain (with my own ability); idham (dhanam) asthi – I have this wealth due to my ability; (idham) dhanam – This wealth (which I desire to attain); mE puna: bhavishyathi – I will attain again (due to my ability).
+
+
+**Translation:** All these (lands, children etc) have been attained now by my ability; I will attain this object which is desired (with my own ability); I have this wealth due to my ability. I will attain again (due to my ability) this wealth (which I desire to attain).
+</details>
 </details>
 
 </div>

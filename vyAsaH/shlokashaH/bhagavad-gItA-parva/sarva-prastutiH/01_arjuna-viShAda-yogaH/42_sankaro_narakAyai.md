@@ -46,6 +46,16 @@ The intermingling is verily damnation to both the caste-demolishers and the cast
 
 (If the mandatory tharpaNa-s – offering of water & Sesame seeds, and pinda-pradhaana – offering rice-balls and SraaDhdha-s are not done properly for the departed souls by such unwanted progeny from VarNa-sankara-families, the pithRu-s suffer in hell).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sankarO narakAyaiva kulagnAnAm kulasya cha \|  
+> pathanthi pitharO hyEshAm lupthapiNdOdhakakriyA: \|\| 1.42
+
+**Word-by-word meanings:** sankara: – intermingling of varNas; kulagnAnAm – for those who destroyed the clan; kulasya cha – for the clan itself; narakAya Eva – leads to living in hell only; EshAm – for those who spoiled the clan; pithara: – ancestors; lupthapiNdOdhakakriyA: – becoming deprived of offerings of food, water etc [which are offered during pithru kAryams such as SrAdhdham etc]; pathanthi – fall (into lower planets).
+
+**Translation:** Intermingling of varNas leads to living in hell only for those who destroyed the clan and for the clan itself. For those who spoiled the clan, their ancestors become deprived of offerings of food, water etc [which are offered during pithru kAryams such as SrAdhdham etc] and fall (into lower planets).
+</details>
 </details>
 
 </div>

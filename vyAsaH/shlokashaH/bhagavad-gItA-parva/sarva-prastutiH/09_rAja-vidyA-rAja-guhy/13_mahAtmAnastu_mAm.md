@@ -149,6 +149,16 @@ They worship Me, then, in such singleness of mind, as if worship alone constitut
 
 “O PaarTha! (PruTha is Kunthi - her son PaarTha - Arjuna) Mahaathma-s (great-souled ones, due to their puNya-karma acquired in many past births), taking shelter of My Divine nature (of Pure-Saththva-guNa), worship Me with an unwavering mind (focused on Me only, and unable to survive without Me). They realize that I am the original source of all Beings (in all the Universes) and Immutable (Avyaya - without an end).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mahAthmAnas thu mAm pArtha dhaivIm prakruthim ASrithA: \|  
+> bhajanthyananyamanasO gyAthvA bhUthAdhim avyayam \|\| 9.13
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! dhaivIm prakruthim ASrithA: – those who acquired divine nature; mahAthmAna: thu – but gyAnis, the great souls; mAm – me; bhUthAdhim – as the origin of all creatures; avyayam – as imperishable; gyAthvA – knowing; ananya manasa: – without focussing their mind on anything else; bhajanthi – engaged in devotion (towards me).
+
+**Translation:** Oh son of kunthI! But gyAnis, the great souls, who acquired divine nature, knowing me as the origin of all creatures, and as imperishable, are engaged in devotion (towards me) without focussing their mind on anything else.
+</details>
 </details>
 
 </div>

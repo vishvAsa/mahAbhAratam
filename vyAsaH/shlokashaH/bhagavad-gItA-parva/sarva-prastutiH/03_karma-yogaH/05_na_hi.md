@@ -229,6 +229,16 @@ Otherwise, the attempt to pursue Jñāna-Yoga alone becomes a pretence, says the
 
 “Not even a second passes for anyone without doing any work. Because, everyone is forced to do some kind of action (work), inspite of one’s intentions, by the three GuNa-s (Sathva, Rajas and Thamo guNa-s) born of Prakruthi (due to a person’s inherent Nature - vaasana-s, a result of one’s Karma-s from Millions of previous births).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na hi kaSchith kshaNam api jAthu thishtathi akarmakruth \|  
+> kAryathE hi avaSa: karma sarva: prakruthijair guNai: \|\| 3.5
+
+**Word-by-word meanings:** hi – because; kaSchith – no one; jAthu – ever; kshaNam api – even for a moment; akarmakruth – without performing actions; na thishtathi – cannot remain; sarva: – everyone (even those who vowed to remain actionless); prakruthijai: – that which grows due to the connection with matter; guNai – qualities such as sathvam, rajas and thamas; karma – with respect to their respective actions; avaSa: – unconsciously; kAryathE hi – are they not engaged?.
+
+**Translation:** Since no one can ever remain without performing actions even for a moment, isn’t everyone (even those who vowed to remain actionless) not engaged in actions based on qualities such as sathvam, rajas and thamas which grow due to the connection with matter? (Thus, it is implied that, unless one engages in karma yOga, reducing rajas and thamas and increasing sathva guNa, gyAna yOga will not be accomplished.)
+</details>
 </details>
 
 </div>

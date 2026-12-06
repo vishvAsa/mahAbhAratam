@@ -144,6 +144,16 @@ That Knowledge is said to be Thaamasik, which sticks to one single action as if 
 
 (Thaamasik acts like the worship of ghosts and evil spirits, will only yield very insignificant results; never permanent; will lead to inferior births in the future and can never be helpful in attaining Salvation, even after a long time, undergoing many births).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yath thu kruthsnavadh Ekasmin kAryE saktham ahaithukam \|  
+> athathvArthavadh alpam cha thath thAmasam udAhrutham \|\| 18.22
+
+**Word-by-word meanings:** yath thu – the knowledge; Ekasmin kAryE – in an act (of worshipping dead people and ghosts which leads to lowest results); kruthsnavath – like engaging in acts which give fulfilling results; saktham – to engage; ahEthukam – without any reason (to engage in this manner); athathvArthavath – being situated in the false concept (of seeing AthmAs as being distinct from each other); alpam cha – being very lowly; thath – that knowledge; thAmasam udhAhrutham – is said to be thAmasa gyAnam (which is acquired from thamO guNam);
+
+**Translation:** That knowledge which makes one engage in an act (of worshipping dead people and ghosts which leads to lowest results) like engaging in acts which give fulfilling results, without any reason (to engage in this manner), being situated in the false concept (of seeing AthmAs as being distinct from each other) and being very lowly, know that to be thAmasa gyAnam (which is acquired from thamO guNam).
+</details>
 </details>
 
 </div>

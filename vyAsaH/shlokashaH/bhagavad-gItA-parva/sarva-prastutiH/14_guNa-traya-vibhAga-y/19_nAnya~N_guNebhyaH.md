@@ -231,6 +231,16 @@ It is stated that after cognizing the actionless nature of ātma, which is beyon
 
 (Such people will ever remain in Pure-Saththva state – SuDhdha-Saththva, which is way beyond the three GuNa-s, and will totally conquer the Rajasic and Thamasic states. To accomplish that state, they ONLY accept Saththvic Food, and, that too offered to Bhagavaan Sri-Krishna and His other forms like Sri-Raama, Sri-Nara-Simha etc.., and only as His blessing – Prasaadh. Just as a good person does prohibited actions due to association with bad people, the Soul which is Pure, engages in evil actions due to the association with PrakRuthi, consisting of the three GuNa-s. They realize that the Guna-s are the agents of all actions and that the Self is pure, of infinite Knowledge, and they attain Bhagavaan Sri-Krishna’s state i.e., the Liberated state. The Liberated-Self – Muktha-Aathma, has a lot of similarities with Bhagavaan Sri-Krishna, in some specific aspects like Jnaanam, Aanandham etc.., ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nAnyam guNEbhya: karthAram yadhA dhrashtAnupaSyathi \|  
+> guNEbhyaS cha param vEththi madhbhAvam sO’dhigachchathi \|\| 14.19
+
+**Word-by-word meanings:** dhrashtA – one who is established in sathva guNam and has self-realisation; guNEbhya: anyam – the AthmA which is different from the qualities such as sathvam etc; karthAram na anupaSyathi – when he does not consider as the doer; guNEbhya: param cha (yadhA) vEththi – when he considers the qualities (the doer) to be different from AthmA (the non-doer); sa: – he; madhbhAvam – my state; adhigachchathi – reaches.
+
+**Translation:** When one who is established in sathva guNam and has self-realisation, does not consider the AthmA which is different from the qualities such as sathvam etc, as the doer, and when he considers the qualities (the doer) to be different from AthmA (the non-doer), he reaches my state.
+</details>
 </details>
 
 </div>

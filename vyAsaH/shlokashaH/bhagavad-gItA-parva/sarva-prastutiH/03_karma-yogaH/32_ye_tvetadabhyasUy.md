@@ -181,6 +181,16 @@ What the difficulties and the dangers are in respect of Jñāna-Yoga, are now ex
 
 “But those who are jealous and do not practice My teachings (of Bhagavaan Sri-Krishna’s teachings on Karma-Yoga), are completely ignorant and are totally indiscriminate and fail to get the results of Karma-Yoga (transmigrating in this material world, taking birth-after-birth, will not get Salvation and cannot reach Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yE thvEthadhabhyasUyanthO nAnuthishtanthi mE matham \|  
+> sarvagyAna vimUdAms thAn vidhdhi nashtAn achEthasa: \|\| 3.32
+
+**Word-by-word meanings:** yE thu – those; Ethath – this; mE matham – my philosophy; na anushtithanthi – not practicing (and those who are not faithful in this philosophy); yE abhyasUyantha: – those who are jealous [of this philosophy]; thAn – those three types of people; sarvagyAna vimUdAn – those who are bewildered in all knowledge; nashtAn – (as a result of that) are as good as asath (matter); achEthasa: – (since they lack true knowledge) those who have not realised the purpose of having heart/mind; vidhdhi – know.
+
+**Translation:** Know that those three types of people – those who are not practicing my philosophy, those who are not faithful in this philosophy and those who are jealous, as the ones who are bewildered in all knowledge; (as a result of that) are as good as asath (matter) and (since they lack true knowledge) they have not realised the purpose of having heart/mind.
+</details>
 </details>
 
 </div>

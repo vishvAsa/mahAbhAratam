@@ -161,6 +161,16 @@ Whoso is never agitated by desires and aversions which the qualities beget; and 
 
 (Such persons are always immersed in the task of Self-realization and / or Bhagavaan-realization and their only satisfaction is the Knowledge that the Self is different from the body and its GuNa-s. They do not act according to the effects of the three GuNa-s that are appearing as illumination, activity and delusion, but will only think of Mukthi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> udhAsInavadhAsInO guNair yO na vichAlyathE \|  
+> guNA varthantha ithyEvam yO’vathishtathi nEngathE \|\| 14.23
+
+**Word-by-word meanings:** ya: – whosoever; udhAsInavath AsIna: – remaining unconcerned (on matters other than AthmA as explained previously); guNai – by the three qualities; na vichAlyathE – not changed (due to like and dislike); “guNA: varthanthE” – “the three qualities are the cause (for the effect such as knowledge etc)”; ithi – considering that; ya: – whosoever; avathishtathi Eva – remain silent; na ingathE – does not act (based on those qualities); (he is the one who has transcended the three qualities).
+
+**Translation:** Whosoever is not changed by the three qualities, remaining unconcerned (on matters other than AthmA as explained previously), whosoever remains silent considering “the three qualities are the cause (for the effect such as knowledge etc)” and does not act (based on those qualities), is the one who has transcended the three qualities.
+</details>
 </details>
 
 </div>

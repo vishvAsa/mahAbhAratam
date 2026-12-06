@@ -162,6 +162,17 @@ This subject will now be expanded :—
 
 “O Chief among all men! (Arjuna) That great person, whom these things (hot, cold, pain and pleasure etc..,) do not affect, and to whom happiness and distress are the same, that steadfast person alone is worthy of immortality (to attain Salvation - Liberation from the endless and repeated cycles of Births-&-Deaths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yam hi na vyathayanthi EthE purusham purusharishabha \|  
+> samadhu:kha sukham dhIram sO’mruthathvAya kalpathE \|\| 2.15
+
+**Word-by-word meanings:** purusharishabha – Oh leader among men! EthE – these contacts with worldly pleasures/pains; samadhu:kha sukham – being neutral towards such pleasures/pains; dhIram – being bold; yam purusham – that man; na vyathayanthi – does not disturb mental strength; sa: – that man only; amruthathvAya kalpathE – will be qualified to be liberated
+
+
+**Translation:** Oh leader among men! for that man who is neutral towards contacts with such pleasures/pains and being bold and whose mental strength is not disturbed, that man only will be qualified to be liberated.
+</details>
 </details>
 
 </div>

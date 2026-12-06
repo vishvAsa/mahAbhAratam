@@ -221,6 +221,16 @@ All (sarvam) act, with its complete (akhilam) accessories, ends in wisdom (i. e.
 
 “The knowledge portion of these Karma-Yoga practices is much superior to the sacrifices with material component of the Yajna-s, O Paranthapa! (one who is a terror to his enemies, Arjuna). All forms of Karma-Yoga and everything else, only culminates in the Knowledge (of Bhagavaan Sri-Krishna), O PaarTha! (Arjuna, Prutha’s son).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrEyAn dhravyamayAth yagyAth gyAnayagyA: paranthapa \|  
+> sarvam karmAkhilam pArtha gyAnE parisamApyathE \|\| 4.33
+
+**Word-by-word meanings:** paranthapa – Oh destroyer of enemies! dhravya mayAth – having more importance for kriyA (actions) which are based on materials; yagyAth – over the aspect of karma yOga; gyAna yagya: – the knowledge aspect of karma yOga; SrEyAn – is better; pArtha – Oh son of kunthI! sarvam – with all forms; akhilam – with all its parts; karma – the aspect of actions; gyAnE – in the true knowledge about the self; parisamApyathE – doesn’t it culminate?
+
+**Translation:** Oh destroyer of enemies! The knowledge aspect of karma yOga is better than the aspect of karma yOga where there is more importance for kriyA (actions) which are based on materials; oh son of kunthI! doesn’t the aspect of actions which is together with all its forms and parts, culminate into the true knowledge about the self?
+</details>
 </details>
 
 </div>

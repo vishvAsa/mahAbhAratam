@@ -219,6 +219,15 @@ Hence, it is declared:
 
 “It is the Self seated in PrakRuthi, that enjoys the GuNa-s born of PrakRuthi and it is the attachment to these GuNa-s that is the real cause of birth in good and evil wombs.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kAraNam guNa sangO’sya sadhasadhyOni janmasu 13.21
+
+**Word-by-word meanings:** asya – for this purusha (AthmA); sath asath yOni janmasu – for being born in higher births (such as dhEva (celestial)) and lower births (such as animal, plant); kAraNam – cause; guNa sanga: – the attachment towards joy and sorrow which are caused by sathva, rajas and thamas qualities.
+
+**Translation:** For this purusha, the cause for being born in higher births (such as dhEva (celestial)) and lower births (such as animal, plant) is the attachment towards joy and sorrow which are caused by sathva, rajas and thamas qualities.
+</details>
 </details>
 
 </div>

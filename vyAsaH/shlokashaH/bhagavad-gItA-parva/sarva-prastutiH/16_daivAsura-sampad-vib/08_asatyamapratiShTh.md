@@ -272,6 +272,17 @@ They also prate thus: "Do we find it (Universe) anything more then the product o
 
 (Demoniac people do not understand that the Supreme Lord Sriman-Narayana is the Truth and that He is the Foundation for all the Universes. Also, they do not realize the Vishnu-Puraana saying – theneyam Naaga-varyeNa, SirasaaviDhruthaa Mahii …. - that this earth is supported on the Thousand-Hoods of that great Anantha, and supports all the worlds, with all the beings – men, gods etc..,. Also, Bhagavadh-Gita clearly says in 10-8 that Lord Sri-Krishna is the origin of all the Universes and everything comes from Him only. Many Scriptures like Chaandhogya-Upanishat-3-14-1 says that: “ सर्वं खल्व् इदं ब्रह्म तज्जलान् इति शान्त उपासीत ।… “. Also Taiththiriiya-Upanishat declares in 2-1-1: “… सत्यं ज्ञानम् अनन्तं ब्रह्म । यो वेद निहितं गुहायां परमे व्योमन् । … “).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> asathyam aprathishtam thE jagadhAhur anISvaram \|  
+> aparasparasambhUtham kim anyath kAmahaithukam \|\| 16.8
+
+
+**Word-by-word meanings:** thE – Those demoniac persons; jagath – the world; asathyam aprathishtam anISvaram Ahu: – not saying that “is pervaded by brahmam (lord), supported by brahmam and controlled by brahmam”; aparaspara sambhUtham – “that which is not created by mutual union (of male and female); kim anyan (ithi Ahu:) – which entity exists?” – they say; (jagath) kAma hEthukam (Ahu:) – (hence) the world exists based on lust – they say.
+
+**Translation:** Those demoniac persons are not saying “this world is pervaded by brahmam (lord), supported by brahmam and controlled by brahmam”; they say “Is there an entity which is not created by mutual union (of male and female)? (hence) the world exists based on lust”.
+</details>
 </details>
 
 </div>

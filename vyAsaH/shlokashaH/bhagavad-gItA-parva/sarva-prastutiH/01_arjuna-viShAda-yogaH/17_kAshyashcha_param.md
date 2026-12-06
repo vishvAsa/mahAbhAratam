@@ -42,6 +42,16 @@ Kāsya and Parameshvāsa, Shikhaṇḍī the great-carred, Dhṛishtadyumna and 
 
 The great Bowman - King of KaaSi, Sikhandi (who was Amba in the previous life and came back as Sikhandi in this life to kill Bhiishma) the Maha-Ratha, DhRushtadhyumna (brother of Dhraupadhi and son of Dhrupadha, born to kill DhroNaachaarya), Viraata (Abhimanyu’s father-in-law), Saathyaki the invincible (all blew their Sankha-s)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kASyaScha paramEshvAsa: SikaNdI cha mahAratha: \|  
+> dhrushtadhyumnO virAtaScha sAthyakiSchAparAjitha: \|\| 1.17
+
+**Word-by-word meanings:** paramEshvAsa: – great archer; kASya: – king of kASI; mahAratha: – great charioteer; SikaNdIS cha – and SikaNdI; dhrushtadhyumna: – and dhrushtadhyumna; virAtaScha – and the king of virAta; aparAjitha – invincible; sAthyaki: cha – and sAthyaki.
+
+**Translation:** King of kASI, a great archer, and SikaNdI who is a great charioteer, and dhrushtadhyumna, and the king of virAta, and the invincible sAthyaki (blew their conches).
+</details>
 </details>
 
 </div>

@@ -158,6 +158,16 @@ Poised in Yoga (steady-minded), and renouncing attachment for realm, relations &
 
 “O Dhanamjaya! (Arjuna, who conquered a lot of wealth) Abandoning all attachment and well established in Yoga (Karma-Yoga), perform all prescribed duties, accepting success and failure with an equipoised mind. Evenness of mind in case of success and failure, is called Yoga (the Karma-Yoga proper).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yOgastha: kuru karmANi sangam thyakthvA dhananjaya \|  
+> sidhdhi asidhdhyO: samO bhUthvA samathvam yOga uchyathE \|\| 2.48
+
+**Word-by-word meanings:** dhananjaya – Oh arjuna! sangam – attachment (towards kingdom, relatives etc); thyakthvA – giving up; sidhdhi asidhdhiyO: – attaining and not attaining (victory etc); sama: bhUthvA – being equal minded; yOgastha: – being situated in yOga; karmANi kuru – perform your actions; samathvam – being equal minded (while attaining and not attaining victory etc); yOga: – as yOga; uchyathE – it is said
+
+**Translation:** Oh arjuna! You perform your actions giving up attachment (towards kingdom, relatives etc), being equal minded on attaining and not attaining (victory etc) and being situated in yOga. Being equal minded (while attaining and not attaining victory etc) is said as yOga.
+</details>
 </details>
 
 </div>

@@ -378,6 +378,17 @@ How (does this happen)? (It is explained):—
 
 (When sacrifices are performed as His worship, these sacrifices can fulfill all our desires, including Liberation and any and all other desires that are in conformity with Dharma. Mahaa-NaaraayaNa-Upanishat very clearly declares in 1-11-3 that the Supreme Lord Sriman-Narayana created everything “… विश्वतश् चक्षुर् उत विश्वतो-मुखो विश्वतो हस्त उत विश्वतस् पात् । सं बाहुभ्यां नमति सं पतत्रैर् द्यावा-पृथिवी जनयन् देव एकः ॥ ......“)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sahayagyai: prajA: srushtvA purOvAcha prajApathi: \|  
+> anEna prasavishyadhvam Esha vO’sthvishta kAmadhuk \|\| 3.10
+
+**Word-by-word meanings:** prajApathi – paramAthmA who is sarvESvara; purA – in the beginning of creation; yagyai: saha – with yagyas (sacrifices) (which are meant for his worship)); prajA: – creatures; srushtvA – created; uvAcha – said (as follows); “anEna – by these sacrifices; prasavishyadhvam – multiply (become abundant); Esha: – This sacrifice; va: – on you; ishta kAma dhuk – bestow mOksha and that which is prerequisite for mOksha; asthu – let it”.
+
+
+**Translation:** In the beginning of creation, paramAthmA who is sarvESvara created all creatures with the yagyas (sacrifices) (which are meant for his worship)) and said (as follows) “multiply (become abundant) by these sacrifices; let this sacrifice bestow mOksha and that which is prerequisite for mOksha, on you”.
+</details>
 </details>
 
 </div>

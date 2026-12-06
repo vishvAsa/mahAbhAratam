@@ -222,6 +222,16 @@ Do thou Kaunteya! give Me assurance as to the certitude of this opinion of Mine 
 
 (This is an unimaginable, but a truly great declaration by Bhagavaan Sri-Krishna that His devotee who is rightly resolved, will NEVER perish. The Unalloyed devotion to Bhagavaan Sri-Krishna, which will lead to SaraNaagathi, will wipe out all previous omissions and commissions of such pure devotees and will also wipe out all sins that are there as obstacles in the path of attaining Mukthi. This is what Bhagavaan Sri-Krishna said in Bhagavad-Gita 18-66 that all sins of such surrendered souls are wiped out, by Him at the time of their SaraNaagathi and all such devotees will get Liberation).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kshipram bhavathi dharmAthmA SaSvachchAnthim nigachchathi \|  
+> kaunthEya prathijAnIhi na mE bhaktha: praNaSyathi \|\| 9.31
+
+**Word-by-word meanings:** (Though one who is engaged in devotion towards me, has bad conduct) kshipram – soon; dharmAthmA bhavathi – he becomes fully engaged in bhakthi yOgam (having his hurdles removed); SaSvachchAnthim – permanent elimination of bad conduct; nigachchathi – attains well; kaunthEya! – Oh son of kunthI! “mE bhaktha – the devotee of me (who is sarvESvara); na praNaSyathi – never perishes”(this principle); prathijAnIhi – (you yourself) declare
+
+**Translation:** (Though one who is engaged in devotion towards me, has bad conduct) soon he becomes fully engaged in bhakthi yOgam (having his hurdles removed). He well attains the permanent elimination of bad conduct. Oh son of kunthI! you yourself declare “the devotee of me (who is sarvESvara) never perishes”.
+</details>
 </details>
 
 </div>

@@ -192,6 +192,17 @@ Of countless mouths and eyes, the cynosure of marvels, of countless divine adorn
 
 (as given in the Purusha-Suuktha – “sahasra Siirshaa purusha: sahasra-aksha sahasra paath….“,- with Thousands of Heads, Thousands of Eyes and Feet … the Divine weapons - Paanchajanya-Sankha, SudharSana-Chakra, Kaumodhaki-Gadha, Saarnga-Dhanu:, Nandhaka-Sword, etc.., the 16 weapons that are well-known and also many more Thousands of weapons in the Thousands of Hands of that Cosmic-Form, with every god and goddess present in that form. Very similar to yogurt from milk, butter from yogurt, ghee from butter and so on, all the gods, starting with Brahma, came from the Supreme Lord Sriman-Narayana - Brahma from His navel, Sankara from the centre of the eye-brows of Brahma and so on…).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anEka vakthra nayanam anEkAdhbhutha dharSanam \|  
+> anEka dhivyAbharaNam dhivyAnEkOdhyathAyudham \|\| 11.10
+
+**Word-by-word meanings:** anEka vakthra nayanam – having countless mouths and eyes; anEka adhubhutha dharSanam – having amazing view of unlimited glories; anEka dhivya AbharaNam – having many divine ornaments; dhivya anEka udhyatha Ayudham – having many divine weapons.
+
+
+**Translation:** Having countless mouths and eyes, having amazing view of unlimited glories, having many divine ornaments, having many divine weapons …
+</details>
 </details>
 
 </div>

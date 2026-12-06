@@ -58,6 +58,16 @@ And that which has its appropriate Divine garments, unguents, garlands, ornament
 
 (The Flower-garlands and the Piithaambaram are Divine – nowhere seen before, even by the gods, as these are all from Sri-VaikunTam. Anantham – No end at all for that Cosmic-Form, extending beyond the limits of Space and Time – with absolutely no Space-Time-Constraints. Facing all directions – Arjuna could see that Cosmic-Form of Bhagavaan Sri-Krishna in any every direction he turned to, 360 degrees, with no end).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhivya mAlyAmbaradharam dhivya gandhAnulEpanam \|  
+> sarvAScharyamayam dhEvam anantham viSvathOmukham \|\| 11.11
+
+**Word-by-word meanings:** dhivya mAlya ambaradharam – being decorated with divine garlands and garments; dhivya gandha anulEpanam – anointed with divine sandalwood paste etc; sarva AScharyamayam – being the abode of all amazing entities/aspects; dhEvam – radiant; anantham – unbound by place and time; viSvathO mukham – having faces in all directions
+
+**Translation:** … being decorated with divine garlands and garments, anointed with divine sandalwood paste etc, being the abode of all amazing entities/aspects, unbound by place and time and having faces in all directions – emperumAn manifested such divine form.
+</details>
 </details>
 
 </div>

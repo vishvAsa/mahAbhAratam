@@ -205,6 +205,16 @@ Of whatever faith he is united to, into that faith he becomes transformed. The s
 
 (The mind is conjoined with the GuNa-s, which are like objects. Saaththvic body, senses etc…, means any being with a particular faith corresponding to those GuNa-s. Vaasana-s influence Ruchi which influences SraDhdha).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sathvAnurUpA sarvasya SradhdhA bhavathi bhAratha \|  
+> SradhdhAmayO’yam purushO yO yachchradhdha: sa Eva sa: \|\| 17.3
+
+**Word-by-word meanings:** bhAratha – Oh descendant of bharatha clan! sarvasya – for everyone; sathvAnurUpA – as per their desire; SradhdhA bhavathi – faith occurs; ayam purusha: – this person; SradhdhA maya: – is a transformation of such faith; ya: – who; yachchradhdha: – whatever faith he is with; sa Eva sa: – he is a result of that faith only.
+
+**Translation:** Oh descendant of bharatha clan! For all individuals, their faith occurs as per their desire; this person is a transformation of such faith; whatever faith a person is with, he is a result of such faith only.
+</details>
 </details>
 
 </div>

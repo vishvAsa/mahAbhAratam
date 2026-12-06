@@ -417,6 +417,16 @@ Bhojana = Food, because it is that which is eaten (bhujyate). Tamas-food eaten b
 
 “Those food items that are stale (cooked before a yaamam – more than three hours), tasteless, putrid (with a foul smell), stale and with changed taste (due to slow decay over a period of time), left-overs (half-eaten and left-out in the plate by others) and unhygienic (prepared by people in unclean conditions and food items unfit to be offered to Bhagavaan Sri-Krishna),are liked by those with Thaamasik nature.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yAtha yAmam gatha rasam pUthi paryushitham cha yath \|  
+> uchchishtam api chAmEdhyam bhOjanam thAmasapriyam \|\| 17.10
+
+**Word-by-word meanings:** yAtha yAmam – stale; gatha rasam – lost the natural taste; pUthi – stinking; paryushitham cha – having the taste changed due to having been held for a long time; uchchishtam – food remnants from the same container a person (other than AchAryas and learned elders) ate; amEdhyam – food which is not offered in yAgam [thiruvArAdhanam]; yath bhOjanam – those food items (such food items); thAmasa priyam – dear to those who are having abundance of thamO guNam (ignorance).
+
+**Translation:** Those food items which are stale, have lost the natural taste, are stinking, having the taste changed due to having been held for a long time, which are remnants from the same container a person (other than AchAryas and learned elders) ate and which had not offered in yAgam [thiruvArAdhanam], are dear to those who are having abundance of thamO guNam (ignorance).
+</details>
 </details>
 
 </div>

@@ -122,6 +122,16 @@ Satvam=goodness=magnanimity of mind.
 
 (Gambling is one of the Seven prohibited sins to be avoided by everyone, as declared in the Vedic Scriptures: - “dhyuutha, maamsa, suraa, veSyaa, khetha, chaurya, paraanganaa:, mahaa-paapaani sapthaiva, vyasanaani thyajeth buDha:” - The seven great sins to be renounced by those who want to practice a good religious life are: dhyuutha = gambling, maamsa = eating non-vegetarian food, suraa = taking alcoholic drinks, veSyaa = prostitution, khetha = hunting for pleasure, chaurya = stealing and paraanganaa = having their heart on others’ spouse).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhyUtham chalayathAm asmi thEjas thEjasvinAm aham \|  
+> jayO’smi vyavasAyo’smi sathvam sathvavathAm aham \|\| 10.36
+
+**Word-by-word meanings:** chalayathAm – among the abodes of the cheating attitude of those who cheat; dhyUtham asmi – I am gambling; thEjasvinAm – of the lustruous people; thEja aham – I am the lustre; jaya asmi – I am the victory of the victorious; vyavasAya asmi – I am the faith of the faithful; sathvavathAm – Of the magnanimous people; sathvam aham – I am the magnanimous heart.
+
+**Translation:** I am gambling among the abodes of the cheating attitude of those who cheat; I am the lustre of the lustruous people; I am the victory of the victorious; I am the faith of the faithful; I am the magnanimous heart of the magnanimous people.
+</details>
 </details>
 
 </div>

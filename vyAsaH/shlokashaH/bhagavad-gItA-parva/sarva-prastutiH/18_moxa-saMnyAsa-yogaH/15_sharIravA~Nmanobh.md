@@ -94,6 +94,16 @@ The purport (of the whole) is this: Paramātma grants the body and its organs, a
 
 (for a better understanding of Verses 18-14 and 18-15, we have to learn a lot from the following Brahma-Suuthra-s: 2-3-18: ज्ञो ऽत एव ॥ - Jna:-atha eva – for this reason that it is not created, the individual Self is the real Knower; 2-3-33: कर्ता शास्त्रार्थवत्त्वात् ॥ - Karthaa Saasthra-arThavaththvaath – The Self is the agent, because the Scriptures having a definite meaning about it; 2-3-41: परात् तु तच्-छ्रुतेः ॥ - paraath-thu thath-SRuthe: - But from the Supreme, because the Scripture says so - that the individual Self is dependent (like a servant – Sesha) on the Supreme-Self, the Supreme Lord Sriman-Narayana; and 2-3-42: कृत-प्रयत्नापेक्षस् तु विहित-प्रतिषिद्धावैयर्थ्यादिभ्यः ॥ kRutha prayathna-apekshasthu vihitha prathishiDhdhaavaiyarThy-aadhibhya: - with a view to the effects made, because of the purposelessness of the injunctions and prohibitions in the matter of the Self).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SarIra vAng manObhir yath karma prArabhathE nara: \|  
+> nyAyyam vA viparItham vA panchaithE thasya hEthava: \|\| 18.15
+
+**Word-by-word meanings:** nyAyyam vA – as established in SAsthram; viparItham vA – as forbidden in SAsthram; yath karma – any act; SarIra vAng manObhi: – through body, speech and mind; nara: – a man; prArabhathE – engage in; thasya – for such act; EthE pancha – these five [explained in previous SlOkam]; hEthava: – are the causes.
+
+**Translation:** For a man to engage in any act through his body, speech and mind, which is either established in SAsthram or forbidden in SAsthram, these five [explained in previous SlOkam] are the causes.
+</details>
 </details>
 
 </div>

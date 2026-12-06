@@ -84,6 +84,16 @@ A doube may arise here – it is said that ‘नाभुक्तं क्ष
 
 “O Arjuna! Just as a raging fire can reduce all the firewood into ashes, Jnaana - the fire of Knowledge, can wipe out all our Karma (all Karma-Phalam we accumulated over the past Billions of lives and the Sanchitha-Karma we have to go through in the next Millions of lives, will be reduced to ashes by Jnaana of the Supreme-Self, the Supreme Lord, Bhagavaan Sri-Krishna, when we do SaraNaagathi through an Aachaarya).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathaidhAmsi samidhdhO’gnir bhasmasAth kuruthE’rjuna \|  
+> gyAnAgni: sarvakarmANi bhasmasAth kuruthE thathA \|\| 4.37
+
+**Word-by-word meanings:** arjuna – Oh arjuna! samidhdha: agni – fierce fire; EdhAmasi – firewood; yathA basmasAth kuruthE – as reduces to ashes; thathA – similarly; gyAnAgni: – fire of knowledge sarva karmANi – firewood of all karma (actions); basmasAth kuruthE – reduces to ashes.
+
+**Translation:** Oh arjuna! As fierce fire reduces firewood to ashes, the fire of knowledge reduces firewood of all karma (actions) to ashes.
+</details>
 </details>
 
 </div>

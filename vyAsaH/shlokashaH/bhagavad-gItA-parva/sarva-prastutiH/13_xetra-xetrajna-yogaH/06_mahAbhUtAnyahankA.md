@@ -186,6 +186,16 @@ The Senses Ten and One, and the Five Sensibles, are the (material) principles wh
 
 (The 5 great Elements - Insentient– Achethana, are the 5 Pancha-Bhuuthaas – Earth, Water, Fire, Air and Ether . Ahamkaara is the Primeval Element called Bhuutha-aadhi, and is of three types – Saathvika, Raajasika and Thaamasika-Ahankaara-s. BuDhdhi is the Mahath. Avyaktha is the Muula-PrakRuthi. The Ten senses are – 5 Jnaana-indhriyaas – skin, eyes, ears, tongue and nose; and the 5 Karma-indhriyaas - motor-senses are – mouth (that can talk), hands, feet, excretory and reproductive organs; the Mind (Manas) is the additional Eleventh One and these Eleven senses – indhriyas, originate from the Saathvic-Ahamkaara. The 5 objects, Than-Maathraas, of the 5 senses (Jnaana-Indhriyaas) are – touch, form, sound, taste and smell and they originate from the Thaamasa-Ahamkaara and Rajasa-ahamkaara has no off-spring).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mahA bhUthAnyahankArO budhdhir avyaktham Eva cha \|  
+> indhriyANi dhaSaikam cha pancha chEndhriyagOcharA: \|\| 13.5
+
+**Word-by-word meanings:** mahA bhUthAni – the five great elements; ahankAra: – bhUthAdhi (which is the cause for those elements); budhdhi: – mahAn (which is the cause for such ahankAra); avyaktham Eva cha – mUla prakruthi (primordial matter, which is the cause for mahAn); dhaSa Ekam cha indhriyANi cha – the five gyAna indhriyams (sense organs of knowledge), the five karma indhriyams (sense organs of action) and the mind which controls these sense organs – all put together 11 sense organs; pancha indhriya gOcharA: cha – the five senses, viz, Sabdha (sound), sparSa (touch), rUpa (form), rasa (taste) and gandha (smell).
+
+**Translation:** The five great elements, bhUthAdhi (which is the cause for those elements), mahAn (which is the cause for such ahankAra), mUla prakruthi (primordial matter, which is the cause for mahAn), the five gyAna indhriyams (sense organs of knowledge), the five karma indhriyams (sense organs of action) and the mind which controls these sense organs – all put together 11 sense organs, and the five senses, viz, Sabdha (sound), sparSa (touch), rUpa (form), rasa (taste) and gandha (smell) …
+</details>
 </details>
 
 </div>

@@ -189,6 +189,16 @@ In order to bring into stronger relief the character of the noble-souled God-wis
 
 “O Arjuna! (who does the Saathvic karma-s) I am (Bhagavaan Sri-Krishna) the one giving the heat (from the Sun). I am the one holding back and sending forth all the rains. I am the cause of life (Immortality) as well as the cause of death. I am everything that is existing at present (being) and all that existed in the past and that will exist (non-being) in the future also.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thapAmyaham aham varsham nigruhNAmyuthsrujAmi cha \|  
+> amrutham chaiva mruthyuS cha sadh asach chAham arjuna \|\| 9.19
+
+**Word-by-word meanings:** arjuna – Oh arjuna! aham – I; thapAmi – give warmth (having agni (fire), sUrya (sun) as my body); aham – I; varsham nigruhNAmi – absorb the rain water (through the rays etc in summer); (varsham) uthsrujAmi cha – (in rainy season, having cloud etc as my body) give the rain too; aham – I; amrutham cha Eva – am the entities which sustain people of the world; mruthyu cha – am the entities which destroy people of the world; sath – am all the entities of the present; asath cha – am all the entities of the past and future.
+
+**Translation:** Oh arjuna! I give warmth, I absorb the rain water and give the rain water too; I am the entities which sustain and destroy people of the world, I am all the entities of the present, past and future.
+</details>
 </details>
 
 </div>

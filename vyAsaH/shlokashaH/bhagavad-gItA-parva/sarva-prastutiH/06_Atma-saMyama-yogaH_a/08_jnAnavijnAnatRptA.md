@@ -183,6 +183,16 @@ Also:—
 
 (PRAKRUTHI - consists of Chit and Achit – Sentient and Nonsentient. The Soul, which is Chit, is eternal, is of the nature of Knowledge and Bliss and is always subservient to the Supreme-Lord Sriman-Narayana. This Soul is always of the nature of Knowledge, whether the Soul is in the body of a god or a human being or an animal or a plant. He alone can be the right Yogi who can treat a lump of dirt, a stone or gold as the same. JNAANA: Knowledge about the essential and determining attributes that must be known to realize Bhagavan Sri-Krishna - the Svaruupa-Niruupaka-Dharma-s – the Five determining characteristics: - 1:Sathyathva: no Change in His natural & essential Svaruupa & Svabhaava; 2:Jnaanathva: Self-Effulgence (knows past, present and future of all Souls); 3:Ananthathva - free from the three limitations of space, time and form; 4:Aanandhathva - an abode of unlimited bliss and 5:Amalathva - the only one without any imperfections: & VIJNAANA: Knowledge of the Supreme-Lord that distinguishes Him from all other animate and inanimate objects - Chith and Achith – Soul and PrakRuthi. After knowing the essential nature of Bhagavan Sriman-Narayana, based on Svaruupa-Niruupaka-Dharma-s like Sathyathva, Jnanathva, Ananthathva, Aanandhathva and Amalathva, the Niruupitha-Svaruupa-ViSeshaNa-s - Dhaya, Vaatsalya, KaaruNya, Audhaarya, Maardhava, SauSiilya, Gaambhiirya, MaaDhurya, Chaathurya, etc…, are to be understood by all aspiring Mumukshu-s – seekers of Salvation).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> gyAnavigyAnathrupthAthmA kUtasthO vijithEndhriya: \|  
+> yuktha ithyuchyathE yOgI samaloshtrASmakAnchana: \|\| 6.8
+
+**Word-by-word meanings:** gyAna vigyAna thrupthAthmA – having a mind which is content with knowledge and greater knowledge; kUtastha: – being firmly placed on the pure AthmA; vijithEndhriya: – having conquered his sensory organs; sama lOshtASma kAnchana: – being equally disposed towards a block of soil, stone and gold; yOgI – karma yOgi; yuktha: ithi uchyathE – is said to be qualified for this practice [of yOga] in the form of Self-realization.
+
+**Translation:** karma yOgi who is having a mind which is content with knowledge and greater knowledge, who is being firmly placed on the pure AthmA, who has conquered his sensory organs, who is equally disposed towards a block of soil, stone and gold, is said to be qualified for this practice [of yOga] in the form of Self-realization.
+</details>
 </details>
 
 </div>

@@ -218,6 +218,15 @@ No one after embarking on the course of Jñāna-Yoga, shall get again under the 
 
 (Attachment and aversion will control any devotee practicing Jnaana-Yoga, and force that devotee to indulge in sense-gratification, in-spite of that person trying to control all the senses. So, the practitioner of Jnaana-Yoga fails to achieve Self-Realization and god realization. Our great Puurva-Aachaaryas mention Sage Saubhari in this regard).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thayOr na vaSamAgachchEth thau hyasya paripanthinau 3.34
+
+**Word-by-word meanings:** thayO: – those lust and anger; vaSam na AgachchEth – shall not be addicted to; thau – those lust and anger; asya – for the mumukshu who is a gyAna yOga nishta (follower of gyAna yOga); paripanthinau hi – undefeatable enemies.
+
+**Translation:** None shall become addicted to those lust and anger; those are undefeatable enemies for the mumukshu who is a gyAna yOga nishta (follower of gyAna yOga).
+</details>
 </details>
 
 </div>

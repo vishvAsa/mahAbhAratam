@@ -173,6 +173,23 @@ The sustenance of the powers of the mind, life etc., which occupy themselves alo
 
 (Arrogance is arising out of excessive indulgence in sense-gratification, through mind, speech and the body, by any and all artificial and unholy means, which may even be forbidden by scriptures. Thaamasik people lead a life full of fear – fear of losing their wealth, their power and ultimately death, whereas a Surrendered-Soul lives a life filled with peace and tranquility, and will welcome death, which brings a closure to this material life and opens up the doors to an eternal life filled with unending bliss in Sri-VaikunTam, and blesses us with an opportunity to do eternal service to our Divine Parents – Sri Maha-Lakshmi and the Supreme Lord Sriman-Narayana in Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yayA svapnam bhayam SOkam vishAdham madham Eva cha \|  
+> na vimunchathi dhurmEdhA dhruthi: sA pArtha thAmasI \|\| 18.35
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! dhurmEdhA: – one with evil intellect; svapnam madham – the acts of mind, vital air etc which cause dream, (sleepiness), jaggedness etc; bhayam SOkam vishAdham Eva cha – the acts of mind, vital air etc which cause fear, sorrow, grief etc; yayA na vimunchathi – sustains with the dhruthi (steadiness); sA dhruthi: – that steadiness; thAmasI – caused by thamO guNam.
+
+**Translation:** Oh son of kunthI! That dhruthi with which one with an evil intellect sustains the acts of mind, vital air etc which cause dream, (sleepiness), jaggedness etc and the acts of mind, vital air etc which cause fear, sorrow, grief etc, is caused by thamO guNam.
+
+> sukham thu idhAnIm thrividham SruNu mE bharatharishabha \| 18.35
+
+
+**Word-by-word meanings:** bharatharishabha – Oh leader of bharatha clan! idhAnIm – now; sukham thu – happiness; thrividham – three kinds; mE SruNu – listen from me.
+
+**Translation:** Oh leader of bharatha clan! Now listen from me, the three kinds of happiness.
+</details>
 </details>
 
 </div>

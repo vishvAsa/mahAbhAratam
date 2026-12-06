@@ -277,6 +277,23 @@ Bhagavaan Sri-Krishna said: “They talk about an imperishable ASvaThtha tree (p
 
 (This ASvaThtha tree is the Samsaara. With roots above means in 4-faced Brahma, the Creator, also known as HiraNya-Garbha. We all come from Brahma, at the start of his day. Its branches below means - what all we see in Brahma’s creation as gods, humans, animals, birds, worms, insects, trees etc…, . This ASvaThtha tree is imperishable – immutable – Avyaya, because it cannot be eliminated or uprooted, unless a person is equipped with perfect knowledge that helps us acquire the sharp axe called detachment. The leaves of this tree are the Vedha-s, with all the Karma-Kaanda, motivating us to do all the desire-motivated Yajna-s etc.., . Similar description about this Samsara - ASvaThtha tree is in the Thaiththiriiya-AaraNyaka 1-11-5 as: “ UurDhva muulam-avaak Saakham vRuksham yo vedha-samprathi “ and in KaTa-Upanishat 2-3-1 as: “ऊर्ध्व-मूलो ऽवाक्-शाख एषो ऽश्वत्थः सनातनः ।….“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> UrdhvamUlam adha:SAkham aSvaththam prAhur avyayam \|  
+> chandhAmsi yasya parNAni yas tham vEdha sa vEdhavith \|\| 15.1
+
+**Word-by-word meanings:** (yam) aSvaththam – that samsAram which is [like] a peepal tree; Urdhva mUlam – having the root at the top; adhaS SAkham – having the well spread out branches at the bottom; avyayam – imperishable (due to continuous existence); yasya chandhAmsi parNAni – having vEdha vAkyams (sayings from sacred texts) as the leaves; prAhu: – is said (by vEdham); tham – that tree; ya: vEdha – one who knows; sa: vEdhavith – he is the knower of vEdham.
+
+**Translation:** bhagavAn spoke – One who knows that samsAram, which is [like] a peepal tree having its root at the top and the well spread out branches at the bottom, which is imperishable (due to continuous existence), which is having vEdha vAkyams (sayings from sacred texts) as the leaves. as said (by vEdham), is the knower of vEdham.
+
+> adhaS chOrdhvam prasruthAs thasya SAkhA guNa pravrudhdhA vishaya pravALA: \| 15.1
+
+**Word-by-word meanings:** thasya – that tree’s; SAKhA: – (some more) branches; guNa pravrudhdhA: – nourished by the qualities such as sathva, rajas and thamas; vishaya pravALA: – having sprouts, i.e. the sense objects such as Sabdham (sound); adhaS cha Urdhvam prasruthA: – spreading below as well as above
+
+**Translation:** That tree’s (some more) branches are having sprouts, i.e. the sense objects such as Sabdham (sound), nourished by the qualities such as sathva, rajas and thamas, spreading below as well as above.
+</details>
 </details>
 
 </div>

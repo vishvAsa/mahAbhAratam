@@ -102,6 +102,17 @@ Pārthafootnote{Arjuna, see note 1, p. 15.} saw there his sires and grandsires, 
 
 Then, Arjuna saw them all, just in front of him, all related very closely to him, like fathers, grand-fathers, teachers, maternal-uncles, brothers, sons, grand-sons and friends etc.., .
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thathrApaSyath sthithAn pArtha: pithrunatha pithAmahAn \|  
+> AchAryAn mAthulAn bhrAthrUn puthrAn pauthrAn sakImsthathA \|\| 1.26
+
+**Word-by-word meanings:** atha – subsequently; thathra – there; pArtha: – arjuna; pithrUn – fathers (paternal uncles); pithAmahAn – grandfathers [such as bhIshma]; AchAryAn – teachers [such as dhrONa]; mAthulAn – maternal uncles; bhrAthrUn – brothers; puthrAn – sons (his own and his brothers’ sons); pauthrAn – grandsons; sakIn – friends; apaSyath – saw.
+
+
+**Translation:** Subsequently, there (in the battle field), arjuna saw his fathers (paternal uncles), grand fathers, teachers, maternal uncles, brothers, sons, grandsons, friends…
+</details>
 </details>
 
 </div>

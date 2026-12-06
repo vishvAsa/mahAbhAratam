@@ -253,6 +253,16 @@ The self-same creatures do I bring forth again at the dawning of a Kalpa. Says M
 
 (This 12 hour period of day-time or night-time of Brahma is called a Kalpa and each Kalpa is equal to 4,320,000,000 = 4.32 Billion years on our planet Earth, and Brahma’s one day of 24 hours will be our 8,640,000,000 = 8.64 Billion years. There is a deluge – Naimiththika-PraLaya, at the end of every 12 hours of the daytime of Brahma. There is also a Mahaa-PraLaya – Nithya-PraLaya, at the end of the lifetime of one Brahma, who lives for 100 years, and each year consisting of 360 days, which will be (8,640,000,000 x360x100= 311,040,000,000,000 = 311.04 Trillion Years on Earth. That all beings are sent forth by the Supreme Lord Sri-Krishna is from the SRuthi texts - from Subaala-Upanishat 2 and 7: “…. महान् अव्यक्ते विलीयते ऽव्यक्तम् अक्षरे विलीयते अक्षरं तमसि विलीयते तमः परे देव एकीभवति ….” and “यस्याव्यक्तं शरीरं यो ऽव्यक्तम् अन्तरे सञ्चरन् यम् अव्यक्तं न वेद ॥“)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarvabhUthAni kaunthEya prakruthim yAnthi mAmikAm \|  
+> kalpakshayE punas thAni kalpAdhau visrujAmyaham \|\| 9.7
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! kalpakshayE – at the end of the life span of brahmA; sarva bhUthAni – all entities; mAmikAm – my body; prakruthim – in mUla prakruthi (primordial matter); yAnthi – enter; thAni – them; aham – I; kalpa Adhau – at the beginning of creation; puna visrujAmi – again create.
+
+**Translation:** Oh son of kunthI! At the end of the life span of brahmA, all entities enter into mUla prakruthi (primordial matter) which is my body; at the beginning of creation, I create them again [as they were before].
+</details>
 </details>
 
 </div>

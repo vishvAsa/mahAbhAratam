@@ -257,6 +257,17 @@ Restraining well the group of senses, equal-minded everywhere, and well-disposed
 
 “Those who have subdued all their senses, always even-minded towards all beings (Sentient and Non-sentient) and working for the well-being of all beings, all the time, will also come to Me (to Sri-VaikunTam, the Supreme Abode of Bhagavaan Sri-Krishna and reaching where, they will never take birth again due to Karma and will eternally enjoy the Supreme-Bliss – Brahma-anubhavam serving the Dhivya-Dhampathi-s – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sanniyamyEndhriyagrAmam sarvathra samabudhdhaya: \|  
+> thE prApnuvanthi mAm Eva sarva bhUtha hithErathA: \|\| 12.4
+
+**Word-by-word meanings:** indhriya grAmam sanniyamya – restraining the sensory organs such as eyes, from engaging in their activities; sarvathra samabudhdhaya: – having equal mind considering the AthmAs in all bodies are similar (by their gyAnam); sarva bhUtha hithErathA: – not thinking ill of any being; [yEthu paryupAsathE – those who worship as the goal]; thE – they too; mAm prApnuvanthi Eva – attain the state of mukthAthmA (liberated soul) which has the same knowledgeable nature as I.
+
+
+**Translation:** Those who are restraining the sensory organs such as eyes from engaging in their activities, having equal mind considering AthmAs in all bodies are similar (by their gyAnam), not thinking ill of any being, attain the state of liberates soul which has the same knowledgeable nature as I.
+</details>
 </details>
 
 </div>

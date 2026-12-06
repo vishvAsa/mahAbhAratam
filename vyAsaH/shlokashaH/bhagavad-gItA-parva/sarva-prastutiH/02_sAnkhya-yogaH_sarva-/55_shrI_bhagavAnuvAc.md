@@ -149,6 +149,17 @@ After this, the next lower stage—or intermediate stage—of the wisdom-culture
 
 Bhagavaan Sri-Krishna said: “O PaarTha! (Arjuna, PruTha’s son) When a person renounces all desires originating in the mind, when he is satisfied in his own Self, he is said to be a person of firm wisdom, well established in a transcendental state“ (this is the highest stage of attaining spiritual perfection).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> prajahAthi yadhA kAmAn sarvAn pArtha manOgathAn \|  
+> Athmani EvAthmanA thushta: sthithapragyas thadhOchyathE \|\| 2.55
+
+**Word-by-word meanings:** pArtha – Oh son of pruthA! AthmanA – with the mind (that is focussed on AthmA); Athmani Eva – in the AthmA (which is blissful); thushta: – being affectionate; manO gathAn – in the mind; sarvAn kAmAn – all desires (on other matters); yadhA – when; prajahAthi – gives up totally; thadhA – at that time; sthitha pragya: uchyathE – he is known to be a sthitha pragya
+
+**Translation:** Oh son of pruthA! When one is being affectionate towards one’s AthmA (which is blissful) with the mind (that is focussed on AthmA) and gives up all desires (on other matters) totally, at that time, he is known to be a sthitha pragya.
+</details>
 </details>
 
 </div>

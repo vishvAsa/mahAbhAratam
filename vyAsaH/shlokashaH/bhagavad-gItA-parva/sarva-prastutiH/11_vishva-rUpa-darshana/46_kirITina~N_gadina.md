@@ -121,6 +121,16 @@ That same old Form do I wish to see,—the Form with diadem, mace and wheel born
 
 (Long before, Arjuna has already seen this Four-Handed form of Bhagavaan Sri-Krishna, with SudharSana-Chakra in His hands, during the Raajasuuya-yaaga of YuDhishtira, when the Supreme Lord Sri-Krishna did SudharSana-Chakra-Prayogam to kill SiSupaala and Dhanthavakra).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kirItinam gadhinam chakrahastham ichchAmi thvAm dhrashtum aham thathaiva \|  
+> thEnaiva rUpENa chathurbhujEna sahasrabAhO bhava viSvamUrthE \|\| 11.46
+
+**Word-by-word meanings:** sahasrabAhO! – Oh one with unlimited arms! viSvamUrthE! – Oh one who has the whole universe as your body! thathA Eva – as before; kirItinam – wearing one crown; gadhinam – holding a mace; chakrahastham – as holding the chakra (disc) in your hand; thvAm – you; aham – I; dhrashtum ichchAmi – desire to see; thEna Eva – as before; chathurbhujEna rUpENa – having a divine form with four divine hands; bhava – please assume
+
+**Translation:** Oh one with unlimited arms! Oh one who has the whole universe as your body! I desire to see you as before, wearing only one crown, holding a mace and holding the chakra (disc) in your hand; please assume the divine form with four divine hands, as before.
+</details>
 </details>
 
 </div>

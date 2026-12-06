@@ -138,6 +138,16 @@ In order to show how matter's qualities come to be the cause of bondage, it is f
 
 (Attain My Nature means become like Me, and this is to state that we can clearly see the distinction between the Self and Bhagavaan, and also among the Souls, Nithya-s, Muktha-s and BaDhdha-s – Ever-liberated, Liberated and still-bound-by-Karma).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> idham gyAnam upASrithya mama sAdharmyam AgathA: \|  
+> sargE’pi nOpajAyanthE praLayE na vyathanthi cha \|\| 14.2
+
+**Word-by-word meanings:** idham gyAnam – this knowledge (which is to be explained); upASrithya – attaining; mama sAdharmyam – equality with me; AgathA: – having attained; sargE api na upajAyanthE – (they) are neither created here; praLayE na vyathanthi cha – nor destroyed.
+
+**Translation:** Those who attain this knowledge (which is to be explained), will have attained equality with me, and are neither created here nor destroyed.
+</details>
 </details>
 
 </div>

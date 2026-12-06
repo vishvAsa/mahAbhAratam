@@ -137,6 +137,16 @@ How it envelopes is explained :—
 
 (If the smoke is blown away, fire is seen; if the dirt is removed, the mirror shines; and once the membrane is broken, the child will come out. So too, if the desire to indulge in sense-gratification is curbed, and the anger is subdued, the Soul exhibits its true nature of Jnaana / Pure Knowledge).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhUmEnAvriyathE vahnir yathAdharSo malEna cha \|  
+> yathOlbEnAvruthO garbhas thathA thEnEdham Avrutham \|\| 3.38
+
+**Word-by-word meanings:** vahni: – fire; yathA dhUmEna AvriyathE – as covered by smoke; AdharSa: – mirror; (yathA) cha malEna (AvriyathE) – as covered by dust; garbha: – embryo; yathA (cha) ulbEna – as amnion; Avrutha: – covered by; thathA – in the same way; thEna – by lust; idham – this collection of chEthanas (souls); Avrutham – covered.
+
+**Translation:** As fire is covered by smoke, mirror is covered by dust, embryo is covered by amnion, in the same way this collection of chEthanas (souls) is covered by lust.
+</details>
 </details>
 
 </div>

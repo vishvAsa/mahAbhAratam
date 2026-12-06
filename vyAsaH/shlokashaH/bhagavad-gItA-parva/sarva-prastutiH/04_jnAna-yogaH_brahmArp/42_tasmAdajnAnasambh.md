@@ -148,6 +148,16 @@ Thus ends the Fourth Chapter named Jnaana-Karma-Samnyaasa-Yoga, in the Upanishat
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thasmAth agyAnasambhUtham hruthstham gyAnAsinAthmana: \|  
+> chithvainam samSayam yOgam AthishtOththishta bhAratha \|\| 4.42
+
+**Word-by-word meanings:** bhAratha – Oh descendant of bharatha clan! thasmAth – since one cannot attain mOksham by previously explained karma yOga [engaging merely in karma without knowledge]; agyAna sambhUtham – ignorance (on lack of knowledge about the distinction between body and soul) which lead to; hruthstham Enam Athmana: samSayam – doubts in heart on this AthmA related matters; gyAnAsinA – sword of knowledge (explained by me); chithvA – cut; yOgam Athishta: – engage in karma yOga; uththishta – arise (for that)
+
+**Translation:** Oh descendant of bharatha clan! Since one cannot attain mOksham by previously explained karma yOga [engaging merely in karma without knowledge], cutting the doubts in heart on this AthmA related matters with the sword of knowledge, arise and engage in karma yOga.
+</details>
 </details>
 
 </div>

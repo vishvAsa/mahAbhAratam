@@ -287,6 +287,16 @@ What is this Yoga? ‘भूतभृन्न च भूतस्थो मम�
 
 (As Soul pervades a whole body, Bhagavaan Sri-Krishna pervades all the Universes. All beings rest on Him, depend on Him for their existence and He is the Supreme Inner-controller of all beings – Seshi – the Master, and He does not depend on them for His existence or for His Divine Liila-s. This is based on BRuhadhaaraNayaka-Upanishath passages 3-7-3 and 3-7-22, where it is stated that “… He, who pervades the Earth and the Earth does not know Him …“ and “.. He who resides in the Self and whom the Self does not know Him …“ etc.., and the same passages also say that it is HE who controls the Earth and the Self from within. “यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरो यं पृथिवी न वेद यस्य पृथिवी शरीरं यः पृथिवीम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥“ 3-7-3 & “यो विज्ञाने तिष्ठन् विज्ञानाद् अन्तरो यꣳ विज्ञानं न वेद यस्य विज्ञानꣳ शरीरं यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य्-अमृतः ॥“ 3-7-22).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mayA thatham idham sarvam jagadhavyakthamUrthinA \|  
+> mathsthAni sarvabhUthAni na chAham thEshvavasthitha: \|\| 9.4
+
+**Word-by-word meanings:** idham sarvam jagath – all these worlds (which are made of chEthanas (sentient entities) and achEthana (insentient entities)); avyaktha mUrthinA mayA – by my antharyAmi (in-dwelling super-soul) form which is subtle; thatham – pervaded; sarvabhUthAni – all creatures; math sthAni – are (resting) in me (who is the antharyAmi); aham thEshu na cha avasthitha – I am not (resting) in them.
+
+**Translation:** All these worlds (which are made of chEthanas (sentient entities) and achEthana (insentient entities)) are pervaded by my antharyAmi (in-dwelling super-soul) form which is subtle; all creatures are (resting) in me (who is the antharyAmi) but I am not (resting) in them [like they rest in me as a dependent].
+</details>
 </details>
 
 </div>

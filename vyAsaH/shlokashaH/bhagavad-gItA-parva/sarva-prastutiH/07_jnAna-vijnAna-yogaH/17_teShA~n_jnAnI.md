@@ -276,6 +276,17 @@ He also[^gov_7_17_3] is similarly loved by Me.
 
 (In this verse, the word “athyarTham” means “ that which cannot be expressed adequately by any number of words”, meaning – that even the Supreme Lord Sri-Krishna cannot adequately express how much He loves such devotees who have the correct Jnaana that the Supreme Lord Sri-Krishna is everything – the-All and end-All - the means, the goal and the end result are all Bhagavaan Sri-Krishna for them).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thEshAm gyAni nithyayuktha Ekabhakthir viSishyathE \|  
+> priyO hi gyAninO’thyartham aham sa cha mama priya: \|\| 7.17
+
+**Word-by-word meanings:** thEshAm – among these four; nithya yuktha: – one who is always united with me; Ekabhakthi: – exclusively devoted to me; gyAnI – the gyAni; viSishyathE – is best; aham – I; gyAnina: – for such gyAni; athyartham priya: – very dear; sa: cha – he too; mama – for me; priya: – dear.
+
+
+**Translation:** Among these four, the gyAni who is always united with me and is exclusively devoted to me is the best. For such gyAni, I am very dear and he too is dear to me.
+</details>
 </details>
 
 </div>

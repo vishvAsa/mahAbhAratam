@@ -50,6 +50,16 @@ And heroes, many, ready to lay down their lives for me, armed with bows and othe
 
 (DhuryoDhana’s mentioning the name of Dhronaachaarya first and then Bhiishma, is not correct according to military protocol. Bhiishma’s name should have been mentioned First, as he is the Commander-in-Chief, and then DhroNaachaarya’s. But, DhuryoDhana never followed the right protocol and is now trying to please his Achaarya - DhroNa, whom he offended just now, by questioning why did he train Dhrupadha’s son, DhRushtadhyumna, knowing very well that he is born only to kill DhroNaachaarya in this battle of Kurukshethra).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anyE cha bhahava: sUrA madharthE thyaktha jIvithA: \|  
+> nAnA SasthrapraharaNA: sarvE yudhdhaviSAradhA: \|\| 1.9
+
+**Word-by-word meanings:** anyE – remaining; bahava: sUrA: cha – and many brave men; madharthE – for me; thyaktha jIvithA: – sacrificed their lives; nAnA SasthrapraharaNA: – having many warheads and weapons; sarvE yudhdhaviSAradhA: – greatly capable in all types of warfare.
+
+**Translation:** … and many other brave men who have sacrificed their lives for me, who are having many warheads and weapons, who are greatly capable in all types of warfare (are here).
+</details>
 </details>
 
 </div>

@@ -192,6 +192,17 @@ Thus, fruits differ according to the qualities with which Sacrifices etc., are p
 
 (Worship of gods leads a person with Saathvik nature, to happiness, without any pain, in the world of gods. People with Raajasik nature worship Yaksha-s and Raakshasa-s, aspiring for physical comforts to enjoy life here, which is always mixed with some pain also. People with Thaamasik nature worship Bhuutha-Pretha GaNa-s, with very little happiness, and always very close to pain, here and hereafter).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yajanthE sAthvikA dhEvAn yaksha rakshAmsi rAjasA: \|  
+> prEthAn bhUthagaNAmS chAnyE yajanthE thAmasA janA: \|\| 17.4
+
+**Word-by-word meanings:** sAthvikA: – Those who are having abundance of sathva guNam (goodness), and faith in such mode; dhEvAn – dhEvas (celestial beings); yajanthE – worship; rAjasA: – those who are having abundance of rajO guNam (passion), and faith in such mode; yaksha rakshAmsi (yajanthE) – worship yakshas (ghosts) and rAkshasas (demons); anyE – others who are different from the aforementioned two categories of people; thAmasA: – those who are having abundance of; thamO guNam (ignorance), and faith in such mode; prEthAn – dead people; bhUthagaNAn cha – devils; yajanthE – worship.
+
+
+**Translation:** Those who are having abundance of sathva guNam (goodness), and faith in such mode, worship dhEvas (celestial beings); those who are having abundance of rajO guNam (passion) and faith in such mode, worship yakshas (ghosts) and rAkshasas (demons); those others who are different from the aforementioned two categories of people and who are having abundance of thamO guNam (ignorance) and faith in such mode, worship dead people and devils.
+</details>
 </details>
 
 </div>

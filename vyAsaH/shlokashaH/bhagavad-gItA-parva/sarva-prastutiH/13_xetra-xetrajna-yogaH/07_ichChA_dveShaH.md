@@ -241,6 +241,17 @@ This Kshetra has thus now briefly—with its variations and its moods (or affect
 
 “Desire, Hatred, Pleasure, Pain, and their combinations add up to form the foundation of the Consciousness (Self). Thus the Kshethra is given briefly along with its modifications, which forms the AadhRuthi – substratum – support, for the Self to experience the world and also to seek Liberation.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ichchA dhvEsha: sukham dhu:kham sanghAthaS chEthanA dhruthi: \|  
+> Ethath kshEthram samAsEna savikAram udhAhrutham \|\| 13.6
+
+
+**Word-by-word meanings:** ichchA – desire; dhvEsha: – hatred; sukham – joy; dhu:kham – sorrow; chEthanA dhruthi: sangAtha: – the collection of creatures which sustain AthmA (to experience joy/sorrow and to attain pleasure and liberation); Ethath – all these; savikAram – with mutations; kshEthram – field; samAsEna – briefly; udhAhrutham – explained.
+
+**Translation:** … desire, hatred, joy, sorrow, the collection of creatures which sustain AthmA (to experience joy/sorrow and to attain pleasure and liberation) are all explained briefly as kshEthram (field) along with its mutations.
+</details>
 </details>
 
 </div>

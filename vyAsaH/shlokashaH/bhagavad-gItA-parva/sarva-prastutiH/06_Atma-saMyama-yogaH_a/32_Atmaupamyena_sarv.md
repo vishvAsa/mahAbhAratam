@@ -224,6 +224,16 @@ Queries Arjuna:—
 
 (The essential Nature of the Soul is that of Knowledge, whether that Soul is in the body of a god or a human or an animal or a plant. A Yogi treats a happy event like the birth of a child or an unhappy event like the death of a child as two routine events. They are just two events for a realized Yogi – the birth of a person is simply a Soul accepting a body and the death of a person is simply a Soul leaving a body. So, a realized Yogi does not feel elated at the birth of a child or feel depressed at the death of a relative).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> AthmaupamyEna sarvathra samam paSyathi yO’rjuna \|  
+> sukham vA yadhi vA dhu:kham sa yOgI paramO matha: \|\| 6.32
+
+**Word-by-word meanings:** arjuna – Oh arjuna! sarvathra – everywhere; AthmaupamyEna – as the AthmAs have equality (as explained previously); sarvathra – in self and others; sukham vA – joy (of giving birth to a child etc); yadhi vA dhu:kham – sorrow (of losing a child to death etc); ya: – whosoever; samam – equally paSyathi – sees; sa: yOgI – that yOgi; parama: matha: – considered to be superior
+
+**Translation:** Oh arjuna! Everywhere, as the AthmAs have equality (as explained previously), whosoever sees equally the joy (of giving birth to a child etc) and sorrow (of losing a child to death etc) in self and others, that yOgi is considered to be superior.
+</details>
 </details>
 
 </div>

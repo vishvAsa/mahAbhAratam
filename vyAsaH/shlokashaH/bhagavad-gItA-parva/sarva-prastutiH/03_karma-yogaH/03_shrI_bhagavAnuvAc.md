@@ -420,6 +420,17 @@ It is now shown that, even though a wish for moksha arise in the man of the worl
 
 Bhagavaan Sri-Krishna said: “O sinless Arjuna! Long time back, I told about two paths to be followed in this world - Jnaana-Yoga for the Saankhya-s (who acquired the Jnaana of the Soul) and Karma-Yoga for the Yogi-s (who are fit to follow Karma-Yoga).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> lOkE’smin dhvividhA nishtA purA prOkthA mayAnagha \|  
+> gyAna yOgEna sAnkhyAnAm karma yOgEna yOginAm \|\| 3.3
+
+**Word-by-word meanings:** anagha! – Oh sinless! asmin lOkEna – in this world which is filled with different personalities; mayA – by me (who is most merciful, who explains the principles as it is); dhvi vidhA – two types of; nishtA – states; purA – in previous chapter; prOkthA – explained elegantly; (they are)sAnkhyAnAm – for the ones with intelligence (which is focussed on the self and is not attracted by worldly pleasures); gyAna yOgEna (nishtA) – the state of gyAna yOga; yOginAm – for the ones who are eligible for karma yOga (due to their having intelligence that is interested in worldly pleasures); karma yOgEna (nishtA) – the state of karma yOga.
+
+**Translation:** Oh sinless! In this world which is filled with different personalities, [the presence of] two types of states have been explained elegantly by me (who is most merciful, who explains the principles as it is) in previous chapter; (They are) the state of gyAna yOga for the ones with intelligence (which is focussed on the self and is not attracted by worldly pleasures) and the state of karma yOga for the ones who are eligible for karma yOga (due to their having intelligence that is interested in worldly pleasures). (It is implied that krishNa is saying “Since I have categorized the two states based on the eligibility of the individuals, there is no contradiction in my words”.)
+</details>
 </details>
 
 </div>

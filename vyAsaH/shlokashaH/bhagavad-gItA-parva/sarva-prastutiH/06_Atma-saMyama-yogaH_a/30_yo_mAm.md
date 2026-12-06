@@ -226,6 +226,16 @@ The still more mature stage of meditation is (now) described:—
 
 karma is taking us to Naraka, puNya karma is taking us to Heaven and both Heaven and Hell are not Sri-VaikunTam. For a Yogi desiring Liberation from the repeated cycles of Births-&-Deaths, Heaven is as useless as Hell and a Yogi has to become free from both PuNya and Paapa for Sri-VaikunTa-praapthi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yO mAm paSyathi sarvathra sarvam cha mayi paSyathi \|  
+> thasyAham na praNaSyAmi sa cha mE na praNaSyathi \|\| 6.30
+
+**Word-by-word meanings:** ya: – whosoever; mAm – me; sarvathra paSyathi – sees (my qualities) in all AthmAs; sarvam cha – all AthmAs; mayi – in me; paSyathi – seeing (their qualities); thasya – for him; aham – I; na praNaSyAmi – will not hide my presence; sa: cha – he too; mE – for me; na praNaSyathi – will not hide his presence.
+
+**Translation:** Whosoever sees me in all AthmAs and all AthmAs in me, I will not hide my presence to him (I am not lost for him) and he too will not hide his presence for me (he is not lost for me).
+</details>
 </details>
 
 </div>

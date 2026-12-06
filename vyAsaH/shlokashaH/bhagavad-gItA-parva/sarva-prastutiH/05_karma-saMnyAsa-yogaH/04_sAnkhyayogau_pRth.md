@@ -160,6 +160,17 @@ The same (view) is further expanded :—
 
 (Karma and Jnaana Yoga expert, Janaka did Kanya-dhaanam to Sri-Raama)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sAnkhya yOgau pruthakbAlA: pravadhanthi na paNdithA: \|  
+> Ekam apyAsthitha: samyagubhayOr vindhathE palam \|\| 5.4
+
+**Word-by-word meanings:** sAnkhya yOgau – gyAna yOga and karma yOga; pruthak – different (in the results); bAlA: – unwise; na paNdithA: – those without complete knowledge; pravadhanthi – explain; ubhayO: – among both of them; Ekam api – only one; samyak Asthitha: – holding on firmly; (ubhayO:) palam – result of both [which are the same – Self realisation]; labhathE – attains.
+
+
+**Translation:** Those who are unwise, without complete knowledge explain that gyAna yOga and karma yOga lead to different results; if one holds on firmly to either one of them, he attains the result of both [which is the same – Self realisation].
+</details>
 </details>
 
 </div>

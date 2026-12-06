@@ -440,6 +440,18 @@ Arjuna certainly knew that the son of Vasudeva (Kṛishṇa) was no other than t
 
 Arjuna asked: “Your (Lord Sri-Krishna’s) birth is much later (almost at the same time as my birth) and quite earlier is the birth of Sun God, Vivasvaan and Ikshvaaku. How am I to understand it as true that You taught this Yoga in the beginning to Sun God?”
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> aparam bhavathO janma param janma vivasvatha: \|  
+> katham EthadhvijAnIyAm thvam Adhau prOkthavAn ithi \|\| 4.4
+
+**Word-by-word meanings:** bhavatha: janma – your birth; avaram (aparam) – is later (in time); vivasvatha: janma – sUrya’s birth; param – is earlier (in time); (In such a case); thvam – you; Adhau – in the beginning of the manvanthra; prOkthavAn – taught (sUrya); ithi Ethath – this (contradictory) principle; katham vijAnIyAm – how will I know (as truth)?
+
+
+**Translation:** arjuna asked to krishNa – Your birth is later in time and sUrya’s birth is earlier in time; in such a case, how will I know (as truth) that you taught sUrya in the beginning of the manvathra since this principle [of your teaching someone who is born much earlier than you] is contradictory?
+</details>
 </details>
 
 </div>

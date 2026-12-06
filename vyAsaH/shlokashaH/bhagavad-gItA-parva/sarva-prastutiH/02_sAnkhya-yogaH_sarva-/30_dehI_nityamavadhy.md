@@ -200,6 +200,17 @@ The embodied (or the dweller in the body—ātmā)—whichever be the bodies ten
 
 (Even in the religious sacrifices – Yajna-s, like the Agnisomiiya and other yaaga-s, the sacrificial animal – a he-goat, is not injured at all, as said in the Yajur-Vedha 4-6-9-46 that: “during this sacrifice you will leave this body of a goat, and will get a divine body after reaching the realm of gods, where the virtuous people alone can enter and not the sinners and may the god SavithRu provide you with an appropriate place“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhEhI nithyam avadhyO’yam dhEhE sarvasya bhAratha \|  
+> thasmAth sarvANi bhUthAni na thvam SOchithum arhasi \|\| 2.30
+
+**Word-by-word meanings:** sarvasya – in all forms such as dhEva (celestial), manushya (human) etc; dhEhE – bodies; (vadhyamAnE sathyapi – even when killed); ayam dhEhI – this AthmA who is dwelling in the body; nithya – always; avadhya: – cannot be killed; bhAratha – oh descendant of bharatha clan! thasmAth – for the aforementioned reasons; sarvANi bhUthAni (prathi) – for all entities; thvam – you; SOchithum – to grieve; na arhasi – have no reason
+
+
+**Translation:** Oh descendant of bharatha clan! Even when the bodies in all forms such as dhEva (celestial), manushya (human) etc are killed, this AthmA who is dwelling in the body can never be killed. For the aforementioned reasons, you have no reason to grieve for any entity.
+</details>
 </details>
 
 </div>

@@ -109,6 +109,16 @@ Supposing that thou wert a sinner greater than the greatest sinners, thou woulds
 
 (Everyone can cross this Samsaara-Saagara with the help of a boat called Knowledge of the Soul and the Supreme-Soul (Bhagavaan Sri-Krishna). Jnaana is the boat to cross the Ocean of all sins. One of the most sinful persons – SiSupaala. got Salvation after realizing in his last moments that Bhagavaan Sri-Krishna is the same Supreme Lord Sriman-Narayana – “ ..kshaNam adhbhutha Krishna ruupa dharSii….”).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> api chEdhasi pApEbhya: sarvEbhya: pApakruththama: \|  
+> sarvam gyAnaplavEnaiva vrujinam santharishyasi \|\| 4.36
+
+**Word-by-word meanings:** sarvEbhya: pApEbhya: – than all sinners; pApakruththama: api chEth asi – even if you are a greater sinner; sarvam vrujinam – all those ocean of sins; gyAnaplavEna Eva – with the boat of knowledge about self; santharishyasi – will cross-over.
+
+**Translation:** Even if you are a greater sinner than all sinners, you will cross-over all those ocean of sins with the boat of knowledge about self.
+</details>
 </details>
 
 </div>

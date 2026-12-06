@@ -255,6 +255,16 @@ Hence they are entitled to limited recompense, and possess the character to fall
 
 (worshippers of Brahma, Indhra, Chandhra etc.., and any and all the other 330 Million gods and goddesses are worshipping Bhagavaan Sri-Krishna only, but in the improper way - not authorized by the Vedhic scriptures, because they have not studied or understood the prescribed Vedhic Rules. Bhagavaan Sri-Krishna is the Antharyaami (Super-Soul) within the Souls of Brahma, Indhra etc.., and all other gods. Also, the Souls of Brahma and all other gods, constitute the Body of the Supreme-Lord Sriman-Narayana, at the time of Nithya or Mahaa-Pralaya - the final deluge, at the end of the 100 years of Brahma, and that time, there is no Brahma nor any other gods).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yE thvanyadhEvathA bhakthA yajanthE SradhdhayAnvithA: \|  
+> thE’pi mAm Eva kaunthEya yajanthyavidhipUrvakam \|\| 9.23
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! yE thu – those; anya dhEvathA bhakthA – having devotion towards other dhEvathAs (such as indhra, rudhra, brahmA et al); SradhdhayA anvithA: – faithfully; yajanthE – worship them in yagya etc (considering them to be worshippable); thE api – they too; mAm Eva – me only (who is the antharyAmi (indwelling super soul) of those dhEvathAs); avidhi pUrvakam – as not ordained in vEdham (that one should engage in yAgam etc with the understanding that emperumAn is the antharyAmi of all dhEvathAs); yajanthi – performing yAgam etc.
+
+**Translation:** Oh son of kunthI! Those who are having devotion towards other dhEvathAs (such as indhra, rudhra, brahmA et al) and faithfully worship them in yagya etc (considering them to be worshippable), they too are performing yAgam etc to worship me only but [are doing so] as not ordained in vEdham (that one should engage in yAgam etc with the understanding that emperumAn is the antharyAmi of all dhEvathAs).
+</details>
 </details>
 
 </div>

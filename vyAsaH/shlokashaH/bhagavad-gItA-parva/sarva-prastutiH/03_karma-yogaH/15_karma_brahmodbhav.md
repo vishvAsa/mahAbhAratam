@@ -174,6 +174,17 @@ Therefore the 'all-pervading Brahman' means here the bodies of all persons of di
 
 (Brahman in this context is more appropriately interpreted as Physical Body. The Individual Self is the Imperishable Soul. The all-pervading Brahman in this context mean the Physical bodies of all beings of different kinds. Mundaka-Upanishat 1-1-9-declares that Brahman is the root-cause of all creation in this Universe and this Brahman becomes and manifests with different names, forms, food etc..,: “यः सर्व-ज्ञः सर्व-विद् यस्य ज्ञान-मयं तपः । तस्माद् एतद् ब्रह्म नाम-रूपम् अन्नं च जायते ॥९॥“)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> karma brahmOdhbhavam vidhdhi brahmAkshara samudhbhavam \|  
+> thasmAth sarvagatham brahma nithyam yagyE prathishtitham \|\| 3.15
+
+**Word-by-word meanings:** karma – karma (righteous action); brahmOdhbhavam – born from body; vidhdhi – know that; brahma – body; akshara samudhbhavam – born from jIvAthmA; thasmAth – thus; sarvagatham – that which is present for everyone; brahma – body; nithyam – always; yagyE prathistitham – is based on [sustained by] yagya.
+
+
+**Translation:** Know that karma (righteous action) is born from body; body is born from jIvAthmA; thus that body which is always present for everyone is based on [sustained by] yagya (sacrifice).
+</details>
 </details>
 
 </div>

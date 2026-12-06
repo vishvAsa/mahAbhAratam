@@ -87,6 +87,16 @@ Gifts proferred with an eye for, or expection of, a return; or proferred with an
 
 “dhaanam given on a reciprocity basis for something already received, or expecting a future reciprocity, or giving unwillingly (grudging / giving useless items / on compulsion and forced to give), is of Raajasik nature.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yath thu prathyupakArArtham palam udhdhiSya vA puna: \|  
+> dhIyathE cha pariklishtam thadhdhAnam rAjasam smrutham \|\| 17.21
+
+**Word-by-word meanings:** prathyupakArArtham – expecting a favour in return; palam udhdhiSya vA puna: – or expecting a reward (in the after life); pariklishtam – with an anguished mind; yaththu dhIyathE – the charity which is given; thath – that charity; rAjasam udhAhrutham – is said to rAjasa dhAnam (charity in the mode of passion).
+
+**Translation:** The charity which is given with an anguished mind, expecting a favour in return or a reward (in the after life), is said to rAjasa dhAnam (charity in the mode of passion).
+</details>
 </details>
 
 </div>

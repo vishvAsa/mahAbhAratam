@@ -367,6 +367,16 @@ Abhijātaḥ = He who is born conformable to this Divine character, or in harmon
 
 (These qualities mentioned above are there only in Parama-Aikaanthika-Bhaagavatha-Uththamas – greatest of the great devotees - like the Gopikaas, Prahlaadha, Naaradha, Ambariisha, Suka, DhRuva, Hanumaan etc.., as all of them followed the ordained Dharma even during the most testing times, sometimes even unimaginable torture).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thEja: kshamA dhruthi: Saucham adhrOhO nAthimAnithA \|  
+> bhavanthi sampadham dhaivIm abhijAthasya bhAratha \|\| 16.3
+
+**Word-by-word meanings:** thEja: – being undefeated (by evil people); kshamA – patience (even towards those who harm); dhruthi: – being firm (even in dire situations); Saucham – having cleanliness (in mind, speech and body) to engage in activities (which are highlighted in SAsthram); adhrOha: – not interfering in the noble actions of others; nAthimAnithA – absence of pride (such qualities); dhaivIm sampadham abhijAthasya – for those who are having divine birth (to follow the ordainment of bhagavAn); bhavanthi – are present; bhAratha – Oh descendant of bharatha!
+
+**Translation:** … being undefeated (by evil people), patience (even towards those who harm), being firm (even in dire situations), having cleanliness (in mind, speech and body) to engage in activities (which are highlighted in SAsthram), not interfering in the noble actions of others, absence of pride (such qualities) are present for those who are having divine birth (to follow the ordainment of bhagavAn), oh descendant of bharatha!
+</details>
 </details>
 
 </div>

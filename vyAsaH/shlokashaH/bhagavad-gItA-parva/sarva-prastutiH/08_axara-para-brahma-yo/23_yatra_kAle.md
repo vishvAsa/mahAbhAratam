@@ -443,6 +443,16 @@ Sloka
 
 ”O Arjuna! (the best in the Bharatha vamSa, Bharatharshabha) I will tell you that particular time, in which the departing Yogi-s will go to a state of NO-RETURN (no more rebirths) and also the other time of departure when they (people with meritorious deeds – PuNya-karma-s) will be subject to return (sure to take rebirths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathra kAlE thvanAvruththim Avruththim chaiva yOgina: \|  
+> prayAthA yAnthi tham kAlam vakshyAmi bharatharishabha \|\| 8.23
+
+**Word-by-word meanings:** bharatharishabha! – Oh scion of bharatha clan! yathra kAlE prayAthA: yOgina:thu – the yOgis who take up different means; Avruththim anAvruththim cha – returning to samsAra maNdala [material realm] and attaining brahma without returning; yAnthi – attain; tham kAlam – those ways; vakshyAmi – I will tell.
+
+**Translation:** Oh scion of bharatha clan! I will tell you those ways by which the yOgis who take up different means to attain returning to samsAra maNdala [material realm] and attaining brahma without returning.
+</details>
 </details>
 
 </div>

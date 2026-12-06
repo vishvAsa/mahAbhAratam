@@ -175,6 +175,16 @@ As they should practise Karma Yoga for the vision of the self in the same manner
 
 (This is Bhagavaan Sri-Krishna’s instruction to all of us that even those people who are qualified to practice Jnaana-Yoga, should adopt only Karma-Yoga, for the welfare of the general public, to show them the right path, that leads them to Salvation through SaraNaagathi, without any limitations of family-of-birth, gender or our past mistakes).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sakthA: karmaNyavidhvAmsO yathA kurvanthi bhAratha \|  
+> kuryAdh vidhvAms thathAsakthaS chikIrshur lOkasangraham \|\| 3.25
+
+**Word-by-word meanings:** bhAratha – Oh descendant of bharatha! karmaNi sakthA: – being the ones who are inevitably connected to karma; avidhvAmsa: – those who do not know about the nature of AthmA in full; yathA kurvanthi – how they will engage in karma yOga (for self-realisation); thathA – in the same manner; asaktha: – being detached from karma; vidhvAn – one who is well aware of the nature of AthmA in full; lOka sangraham chikIrshu: – desiring for the welfare of the world; kuryAth – will engage in karma yoga.
+
+**Translation:** Oh descendant of bharatha! Just as those who are inevitably connected to karma and who do not know about the nature of AthmA in full, will engage in karma yOga (for self-realisation), in the same manner, those who are well aware of the nature of AthmA in full, will engage in karma yOga, desiring for the welfare of the world, though they themselves will be detached from karma.
+</details>
 </details>
 
 </div>

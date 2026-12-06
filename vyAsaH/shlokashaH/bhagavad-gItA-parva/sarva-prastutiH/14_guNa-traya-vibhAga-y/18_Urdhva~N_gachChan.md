@@ -154,6 +154,16 @@ How the upward ascent takes place is now explained,—by those who, by adopting 
 
 People with Saaththvic nature go upwards, to the worlds of gods, like Indhra-Loka, Brahma-Loka etc.., and finally move towards Liberation from the Samsara-Saagara in a phased manner. Those with Rajo-Guna remain in the middle – they keep taking birth-after-birth repeatedly and engage in kaamya-karma-s – will keep on doing desire-motivated works, that makes them eligible for heavenly pleasures and again rebirths, as mentioned in Bhagavad-Gita 9-21. Those who are in Thamo-GuNa go downwards – degrade to the lowest level among humans – with NO human values, then as animals, as worms, as insects etc…, and then as trees, plants etc…,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Urdhvam gachchanthi sathvasthA: madhyE thishtanthi rAjasA: \|  
+> jaghanya guNa vruththisthA: adhO gachchanthi thAmasA: \|\| 14.18
+
+**Word-by-word meanings:** sathvasthA: – those who have abundance of sathva guNam; Urdhvam gachchanthi – (eventually) reach the higher position of mOksham (liberation); rAjasA: – those who have abundance of rajO guNam; madhyE thishtanthi – suffer in middle level births (which mostly give sorrow only); thAmasA: – those who have abundance of thamO guNam; jaghanya guNa vruththisthA: – being further engaged in inferior thamO guNam activities; adhO gachchanthi – attain very lowly births (due to increased ignorance).
+
+**Translation:** Those who have abundance of sathva guNam, (eventually) reach the higher position of mOksham (liberation); those who have abundance of rajO guNam, suffer in middle level births (which mostly give sorrow only); those who have abundance of thamO guNam, being further engaged in inferior thamO guNam activities, attain very lowly births (due to increased ignorance).
+</details>
 </details>
 
 </div>

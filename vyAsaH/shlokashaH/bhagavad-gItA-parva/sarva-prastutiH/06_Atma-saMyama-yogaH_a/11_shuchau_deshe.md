@@ -247,6 +247,16 @@ In our siddhanta a significant aspect is that whether one does karmayoga or jnan
 
 “A Yogi should stay (establish) in a sacred place (like AyoDhya, Brundaavan, Kanchi, NaimiSa-araNya, Sri-Rangam, Thirumala etc.., far away from any and all impure persons - athiests and polluting materials), and sit on a firm seat, that is not too high, nor too low, and arrange a place to sit for meditation (an aasana) with KuSa-grass mat at the bottom, with a deer-skin over it and a cloth on top, for practicing Yoga.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Suchau dhESE prathishtApya sthiram Asanam Athmana: \|  
+> nAthyuchchritham nAthinIcham chElAjinakuSOththaram \|\| 6.11
+
+**Word-by-word meanings:** Suchau dhESE – in a pure place; Athmana: – for self; sthiram – firm (made out of wood etc); nAthyuchritham – not very high; nAthi nIcham – not very low chElAjitha kuSOththaram – silk cloth, deer skin and kuSa (dharba) grass placed on top of each other [in reverse order]; Asanam – seat; prathishtApya – establishing firmly.
+
+**Translation:** One should firmly establish a seat which is firm (made out of wood etc), placed neither too high nor too low, with silk cloth, deer skin and kuSa (dharba) grass placed on top of each other [in reverse order – i.e. first grass on the seat, deer skin on top of that and silk cloth on top of the deer skin] in a pure place for oneself.
+</details>
 </details>
 
 </div>

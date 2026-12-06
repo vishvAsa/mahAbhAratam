@@ -156,6 +156,16 @@ Hence the relation to (1) Vedas, (2) Vaidika works and (3) The Three Castes impl
 
 “The firm belief (Complete adherence to Scriptures) in the Vedha-s, the Sacrifices –Yajna-s, austerities - thapasya and gifts of charity – dhaana, are also called SATH and all acts undertaken for such purposes to yield the desired results are also called SATH.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yagyE thapasi dhAnE cha sthithi: sadhithi chOchyathE \|  
+> karma chaiva thadarthIyam sadhithyEvAbhidhIyathE \|\| 17.27
+
+**Word-by-word meanings:** yagyE – In yagya (sacrifice); thapasi – in thapas (penance); dhAnE cha – in dhAnam (charity); sthithi: cha – [those thraivarNikas – brAhmaNas, kshathriyas and vaiSyas] to remain firm; sath ithi uchyathE – is said to be “sath”; thadharthIyam Eva karma cha – the rituals/actions which are meant for those thraivarNikas; sath ithi Eva – as “sath” only; abhidhIyathE – said.
+
+**Translation:** It is said to be “sath” [those thraivarNikas – brAhmaNas, kshathriyas and vaiSyas] to remain firm in yagya (sacrifice), thapas (penance) and dhAnam (charity). The rituals/actions which are meant for those thraivarNikas are also said as “sath” only.
+</details>
 </details>
 
 </div>

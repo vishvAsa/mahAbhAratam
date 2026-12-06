@@ -83,6 +83,16 @@ From loss of will, he perishes; i.e., he is drowned again in samsāra[^gov_2_63_
 
 (anger leads to delusion, which leads to loss of discrimination. Lack of discrimination will force us to do certain things that we should never do and will also force us not to do certain things that we are supposed to do - akRuthyaanam cha karaNam, kRuthyaanaam varjanam - and that makes us not eligible to attain Salvation. Without attaining Parama-Padham, how can we enjoy doing eternal Kaimkaryam to the Dhivya-Dampathi-s – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana in Sri-VaikunTam? So, the very purpose of our taking this human birth became a total waste).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> krodhAdhbhavathi sammOha: sammOhAth smruthivibhrama: \|  
+> smruthi vibhramaSAdh budhdhinASO budhdhinASAth praNaSyathi \|\| 2.63
+
+**Word-by-word meanings:** krOdhAth – due to that anger; sammOha: – dementation; bhavathi – occurs; sammOhAth – due to dementation; smruthivibhrama: (bhavathi) – loss of memory occurs; smruthivibhramaSAth – from loss of memory; budhdhinASa: (bhavathi) – destruction of intelligence; budhdhinASAth – due to destruction of intelligence; praNaSyathi – he himself perishes (by drowning in this samsAram (material realm))
+
+**Translation:** Due to that anger, dementation occurs; due to dementation, loss of memory occurs; due to loss of memory, destruction of intelligence occurs; due to destruction of intelligence, he himself perishes (by drowning in this samsAram (material realm)).
+</details>
 </details>
 
 </div>

@@ -139,6 +139,23 @@ Asaktaḥ=without attachment; kāryam=a duty, bounden to be discharged. How work
 
 How the individual Soul reaches Bhagavaan Sri-Krishna by the knowledge of the Self is given in KaTa-Upanishat 1-2-12 as: “तं दुर्दर्शं गूढम् अनुप्रविष्टं गुहा-हितं गह्वरेष्ठं पुराणम् । अध्यात्म-योगाधिगमेन देवं मत्वा धीरो हर्ष-शोकौ जहाति ॥)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thasmAdhasaktha: sathatham kAryam karma samAchara \|  
+> asakthO hyAcharan karma param Apnothi pUrusha: \|\| 3.19
+
+**Word-by-word meanings:** thasmAth – Thus, due to all these reasons (which have been explained previously); asaktha: – with detachment; sathatham – without break (until one sees the AthmA (self)); kAryam (ithyEva) – as to be done essentially; karma – karma yOga; samAchara – you perform; asaktha: – with detachment; karma – karma yoga; Acharan – performing; purusha: – man; param – AthmA (which is higher than prakruthi); ApnOthi – attains (realizes).
+
+**Translation:** Thus, due to all these reasons (which have been explained previously), you perform karma yOga with detachment which is to be done essentially without break (until one sees the AthmA (self)). Man who is performing karma yOga with detachment, attains (realises) AthmA (which is higher than prakruthi).
+
+> karmaNaiva hi samsidhdhim AsthithA janakAdhaya: 3.19
+
+**Word-by-word meanings:** janakAdhaya: – janaka et al; karmaNA Eva – only through karma yOga (and not gyAna yOga); samsidhdhim – the result of self-realisation; AsthithA: hi – have they not attained?.
+
+
+**Translation:** Have janaka et al not attained the result of self-realisation through karma yOga (and not gyAna yOga) only?
+</details>
 </details>
 
 </div>

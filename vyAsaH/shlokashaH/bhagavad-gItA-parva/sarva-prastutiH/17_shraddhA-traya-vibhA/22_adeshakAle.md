@@ -97,6 +97,16 @@ Gifts rendered in wrong (or unholy) places, (or wrong countries), wrong times (s
 
 “That charity, given at the wrong place, at a wrong time and to an unworthy recipient (a cruel person, a thief, a cheat etc…,), without due respect for the recipient (without washing the feet of the recipient etc..,), and with contempt (without any courtesy, followed by a threat or abuse after giving that gift), is certainly Thaamasik in nature.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> adhESakAlE yadh dhAnam apAthrEbhyaS cha dhIyathE \|  
+> asathkrutham avagyAtham thath thAmasam udhAhrutham \|\| 17.22
+
+**Word-by-word meanings:** adhESa kAlE – wrong place and time; apAthrEbhya: cha – wrong recipient; asath krutham – disrespecting the recipient; avagyAthAm – insulting the recipient; yadhdhAnam dhIyathE – that charity which is performed; thath – that; thAmasam udhAhrutham – is said to thAmasa dhAnam (charity done in the mode of ignorance)
+
+**Translation:** The charity which is performed at wrong place and time, to the wrong recipient, with disrespect and insult to the recipient, is said to thAmasa dhAnam (charity done in the mode of ignorance).
+</details>
 </details>
 
 </div>

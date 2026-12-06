@@ -122,6 +122,16 @@ Whatever Tapas is practised, actuated with motives for fruit, for securing regar
 
 “That Austerity, practiced for gaining some respect from others, to attain some special social status, for recognition and salutation by others and for self-glorification (to create a show as a pious person), is Raajasik and such Austerity is unsteady and very very temporary (because the rewards themselves are very temporary, like becoming rich, Swarga-loka-nivaasam, etc…,which lasts for less than one day of Brahma).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sathkAra mAna pUjArtham thapO dhambhEna chaiva yath \|  
+> kriyathE thadhiha prOktham rAjasam chalam adhruvam \|\| 17.18
+
+**Word-by-word meanings:** sathkAra mAna pUjArtham – to gain respect, praise and worship; dhambEna cha Eva – and for show; yath thapa: kriyathE – the penance which is practiced; thath – that penance; iha – in this world; rAjasam prOktham – is said to be caused by rajO guNam (passion) (such penance is); chalam – unstable; adhruvam – impermanent.
+
+**Translation:** The penance which is practiced to gain respect, praise and worship and is done for show, is said to be caused by rajO guNam (passion) in this world; (such penance is) unstable and impermanent.
+</details>
 </details>
 
 </div>

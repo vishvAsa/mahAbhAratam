@@ -104,6 +104,16 @@ Kāla = Time = Mṛityu = Death, one of those agencies that keep reckoning at ti
 
 (Great devotee Prahlaadha and Vinatha-sutha – Garuda are Sri-Krishna’s AmSa-s)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> prahlAdhaS chAsmi dhaithyAnAm kAla: kalayathAm aham \|  
+> mrugANAm cha mrugEndhrO’ham vainathEyaS cha pakshiNAm \|\| 10.30
+
+**Word-by-word meanings:** dhaithyAnAm – among asuras (descendants of dhithi); prahlAdha cha asmi – I am prahlAdha; kalayathAm – among those who think (about causing sorrow); kAla aham – I am kAla (the agent of death who causes the sorrow of death); mrugANAm – among animals; mrugEndhra cha aham – I am the lion, which is the king of animals; pakshiNAm – among birds; vainathEya cha – I am garuda.
+
+**Translation:** Among asuras (descendants of dhithi), I am prahlAdha; I am kAla (the agent of death who causes the sorrow of death) among those who think (about causing sorrow); among animals, I am the lion, which is the king of animals; among birds, I am garuda.
+</details>
 </details>
 
 </div>

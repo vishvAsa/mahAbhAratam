@@ -167,6 +167,16 @@ The Senses (5 Jnaana-indhriyas - skin, eyes, ears, tongue and the nose), Mind an
 
 (Desires can and will delude the intelligent Soul, the Soul that is embodied, and which is caught in the Material nature – PrakRuthi, by completely enveloping the Knowledge of the Soul. Desires can enslave the Soul to sense-gratification, with all the sense-objects available at its disposal, as can be seen in the case of the great Sages – ViSvaamithra in Valmiki Raamaayana and Saubhari in Srimath-Bhaagavatham, etc..,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> indhriyANi manO budhdhir asyAdhishtAnam uchyathE \|  
+> Ethair vimOhayathyEsha gyAnam Avruthya dhEhinam \|\| 3.40
+
+**Word-by-word meanings:** asya – for this kAma; indhriyANi – sense organs; mana: – mind; budhdhi – firm intellect (in sense gratification); adhishtAnam – being the tools to hold on (to AthmA); uchyathE – is said; Esha: – This lust; Ethai: – through these tools of sense organs, mind and firm intellect; gyAnam – true knowledge (about the true nature of AthmA); Avruthya – covers; dhEhinam – jIvAthmA which is together with the body; vimOhayathi – bewilders in many ways.
+
+**Translation:** It is said that the sense organs, the mind and the firm intellect (in sense gratification) are being the tools to hold on (to AthmA). This lust through these tools of sense organs, mind and firm intellect covers the true knowledge (about the true nature of AthmA) of jIvAthmA which is together with the body and bewilders it in many ways.
+</details>
 </details>
 
 </div>

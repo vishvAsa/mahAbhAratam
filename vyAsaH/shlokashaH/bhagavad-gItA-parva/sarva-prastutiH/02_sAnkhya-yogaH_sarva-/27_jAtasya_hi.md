@@ -519,6 +519,16 @@ Even that slight grief which may be excited by the new state into which, from a 
 
 (Birth and Death are just two simple states of an entity, the body. The Eternal Soul accepting a body that is compatible with the Karma-Phalam that it has to go through with that body is called Birth. The Soul leaving a particular body after it has gone through all the Karma-Phalam that it has to go through with that body is called Death. The repeated cycles of Birth-&-Death and rebirth and death again, will go on and on – until the Soul attains Salvation – until it attains the Lotus Feet of the Supreme Lord Sriman-Narayana in Sri-VaikunTam. All the liberated Souls – Muktha-Jiivaathma-s, along with the Eternally-Liberated-Souls – Nithya-s, will be enjoying Brahmaanandham by doing eternal Kaimkaryam to the Dhivya-Dhampathi-s, Sri-Mahaa-Lakshmi and Lord Sriman-Narayana, in that Sri-VaikunTam, going where, a Soul will never return to this material world – PrakRuthi, which is very temporary and full of misery)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> jAthasya hi dhruvo mruthyur dhruvam janma mruthasya cha \|  
+> thasmAdh aparihAryE’rthE na thvam Sochithum arhasi \|\| 2.27
+
+**Word-by-word meanings:** jAthasyam – for that which is born; mruthyu: – death; dhruva: – is unavoidable; mruthasya – for that which is dead; janma cha – rebirth; dhruvam – is unavoidable; thasmAth – thus; aparihArE arthE – in this unavoidable matter; thvam – you; SOchithum – to grieve; na arhasi – have no reason
+
+**Translation:** For that which is born, death is unavoidable; and for that which is dead, rebirth is unavoidable. Thus, you have no reason to grieve for this unavoidable matter.
+</details>
 </details>
 
 </div>

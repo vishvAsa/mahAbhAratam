@@ -171,6 +171,16 @@ Thence, i.e., after the heart and intellect are so directed and disciplined, tho
 
 ”Focus your mind on Me (Bhagavaan Sri-Krishna) only and let your intellect enter into Me (with the firm conviction that Bhagavaan Sri-Krishna, is the only Supreme Goal to be attained). Then you will live with Me only and let there be no doubt about this eternal Truth, given in the Vedha-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mayyEva mana Adhathsva mayi budhdhim nivESaya \|  
+> nivasishyasi mayyEva atha Urdhvam na samSaya: \|\| 12.8
+
+**Word-by-word meanings:** (Due to this reason, which was explained previously); mayi Eva – in me only; mana Adhathsva – place your heart/mind; mayi – in me; budhdhim nivESaya – have firm faith (as the ultimate goal); atha Urdhvam Eva – on accepting/following this principle; mayi Eva nivasishyasi – you will live in me; na samSaya: – there is no doubt.
+
+**Translation:** Place your heart/mind in me only, have firm faith in me (as the ultimate goal); on accepting/following this principle, there is no doubt that you will live in me.
+</details>
 </details>
 
 </div>

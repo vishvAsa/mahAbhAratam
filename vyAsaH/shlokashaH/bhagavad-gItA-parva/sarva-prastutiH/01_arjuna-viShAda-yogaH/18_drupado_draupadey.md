@@ -53,6 +53,17 @@ Drupada and the Draupadeyāḥ, Saubhadra the mighty-armed, all, O Lord of Earth
 
 “O King DhRutharaashtra ! Dhrupadha, the five sons of Dhraupadhi (upa-Paandava-s, the five sons of Dhraupadhi through the five Paandava-s) and Subhadhra’s son (Abhimanyu) with mighty arms - all blew their Sankha-s.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhrupadhO dhraupdhESyAScha sarvaSa: pruthivIpathE \|  
+> saubhadhraScha mahAbAhu: SankAn dhadhmu: pruthak pruthak \|\| 1.18
+
+**Word-by-word meanings:** pruthivI pathE – Oh Lord of earth [king dhrutharAshtra]! dhrupadhO – dhrupada [king of pAnchAli]; dhraupadhEyA: cha – and the sons of dhraupadhi; mahAbAhu: – one with long hands; saubhadhra: – son of subhadhrA [abhimanyu]; sarvaSa: – in all directions; pruthak pruthak – individually; SankAn – their respective conches; dhadhmu: – blew them.
+
+
+**Translation:** Oh king dhrutharAshtra! the king of pAnchAla (dhrupadha), the sons of dhraupadhi and the son of subhadhrA [abhimanyu] who has long (powerful) hands, individually blew their respective conches.
+</details>
 </details>
 
 </div>

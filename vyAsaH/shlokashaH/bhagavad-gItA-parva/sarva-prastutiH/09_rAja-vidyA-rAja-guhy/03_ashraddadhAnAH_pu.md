@@ -163,6 +163,16 @@ Listen then to the Ineffable Glory of Me,—the Goal.
 
 (Most of us say we have faith in the Scriptures, but we do not do anything to get out of this Samsaara and subject ourselves to repeated cycles of Births-&-Deaths. It is a great wonder that we allow ourselves to go from one body to another, in an endless way in this world, by not doing SaraNaagathi as advised by Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> aSradhdhadhAnA: purushA dharmasyAsya paranthapa \|  
+> aprApya mAm nivarthanthE mruthyu samsAravarthmani \|\| 9.3
+
+**Word-by-word meanings:** paranthapa – Oh tormentor of enemies! asya dharmasya aSradhdhadhAnA: purushA – those who are faithless in this process of bhakthi yOga; mAm – me aprApya – without attaining; mruthyu samsAra varthmani – in the samsAra (material realm, bondage) which causes disaster for the AthmA (self); nivarthanthE – suffer greatly.
+
+**Translation:** Oh tormentor of enemies! Those who are faithless in this process of bhakthi yOga, without attaining me, suffer greatly in the samsAra (material realm, bondage) which causes disaster for the AthmA (self).
+</details>
 </details>
 
 </div>

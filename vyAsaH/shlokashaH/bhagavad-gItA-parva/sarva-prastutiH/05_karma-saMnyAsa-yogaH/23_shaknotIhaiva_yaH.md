@@ -143,6 +143,16 @@ That man is fit (yuktaḥ), and is happy, who, even here, before deliverance fro
 
 (A devotee will enjoy the unlimited Brahma-anubhavam, after the present karma-anubhava-body falls down, at the expiration of all PraarabDha-Karma. Bhagavaan Sri-Krishna is saying that the term Jiivan-mukthi is not tenable. A saaDhaka can only aspire for the sThitha-Prajna state of steady wisdom while the Soul is still with the body and some philosophers may like to call that state of sThitha-Prajnathvam as jiivan-mukthi. The real Brahma-anubhavam – Divine-Bliss, is possible only in Sri-VaikunTam, after the Soul leaves this body at the expiration of all PraarabDha-Karma).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SaknOthIhaiva ya: sOdum prAk SarIravimOkshaNAth \|  
+> kAma krOdhOdhbhavam vEgam sa yuktha: sa sukhI nara: \|\| 5.23
+
+**Word-by-word meanings:** SarIra vimOkshaNAth prAk – before shedding the body; iha Eva – at this present time itself (i.e. in the stage of practising the means); kAma krOdha udhbhavam vEgam – the passion which arises out of lust and anger (in the mind, body and speech); ya: – that karma yOgi; sOdum SaknOthi – who is able to tolerate; sa: nara: – that man only; yuktha: – qualified to attain self-enjoyment; sa: sukhI – he only attains self-enjoyment (after shedding the body).
+
+**Translation:** That karma yOgi who is able to tolerate the passion which arises out of lust and anger (in the mind, body and speech) at this present time itself (i.e. in the stage of practising the means) before shedding the body, only he is qualified to attain self-enjoyment; he only attains self-enjoyment (after shedding the body).
+</details>
 </details>
 
 </div>

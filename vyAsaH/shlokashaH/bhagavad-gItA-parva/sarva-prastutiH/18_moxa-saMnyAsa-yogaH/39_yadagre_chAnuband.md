@@ -163,6 +163,16 @@ Thus it has been shown that both Rajas and Tamas are fit to be suppressed by the
 
 “That pleasure (sukham) is declared Thaamasik, which deludes a person at both the beginning and at the end (due to the absence of Jnaana about the true nature of Chith, Achith and IiSwara – Soul, Matter and Bhagavaan Sri- Krishna), through sleep (not as directed in Scriptures), laziness (sloth, indolence), and blunders (due to negligence and ignorance - not knowing what ought to be done and should not be done).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhagrE chAnubandhE cha sukham mOhanam Athmana: \|  
+> nidhrAlasya pramAdhOththam thath thAmasam udhAhrutham \|\| 18.39
+
+**Word-by-word meanings:** yath – The happiness which; agrE cha – in the beginning; anubandhE cha – and subsequently; Athmana: – for the AthmA; mOhanam – causes bewilderment; nidhrA Alasya pramAdhOththam – caused by sleep, lethargy and carelessness; thath sukham – that happiness; thAmasam udhAhrutham – is said to be thAmasa happiness.
+
+**Translation:** The happiness which causes bewilderment for the AthmA both in the beginning and subsequently too, and which is caused by sleep, lethargy and carelessness, is said to be thAmasa happiness.
+</details>
 </details>
 
 </div>

@@ -163,6 +163,18 @@ Madhusūdana!footnote{See note 4, p. 18.} How can I, with darts, fight against B
 
 Arjuna Said: “O MaDhu-suudhana! How can I attack and shoot arrows at Bhishma and DhroNa, who are all worthy of our worship?”(Bhagavaan Sri-Krishna, addressed as MaDhu-suudhana, one who killed the demon MaDhu and one who kills the enemies. But, O Lord Sri-Krishna, Bhishma and DhroNa are my grand-father and teacher and not my enemies to be killed, is the argument of Arjuna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> katham bhIshmamaham sankyE dhrONam cha madhusUdhana \|  
+> ishubhi: prathiyOthsyAmi pUjArhAvarisUdhana \|\| 2.4
+
+**Word-by-word meanings:** arisUdhana – Oh destroyer of enemies! madhusUdhana – killer of asura named madhu! aham – I; sankyE – in the battle; pUjArhau – worthy of worship; bhIshmam – bhIshma (the grand-sire); dhrONam cha prathi – towards dhrONa (the teacher); katham – how; yOthsyAmi – will I fight?
+
+
+**Translation:** Oh destroyer of enemies! Oh killer of asura named madhu! How will I fight in the battle against bhIshma (the grand-sire), dhrONa (the teacher) who are worthy of worship?
+</details>
 </details>
 
 </div>

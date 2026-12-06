@@ -166,6 +166,17 @@ Again, as stated aforesaid, the disastrous consequences that would flow from not
 
 (Real Happiness is achieved only when we get liberated from the repeated cycles of Births-&-Deaths, by reaching Sri-VaikunTam, either by practicing pure Bhakthi-Yoga or by resorting to SaraNaagathi. Without reaching Sri-VaikunTam, even if we reach the highest world in the Material World, Brahma-Loka, we still have to return to Earth and take birth again. But, only by attaining Parama-padham, we will not return to this material world, which is full of misery and temporary – dhu:khaalayam, aSaaSvatham).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nAsthi budhdhir ayukthasya na chAyukthasya bhAvanA \|  
+> na chAbhAvayatha: SAnthir aSAnthasya kutha: sukham \|\| 2.66
+
+**Word-by-word meanings:** ayukthasya – for the one whose mind/heart is not fixed on me; budhdhi: – knowledge about the self; na asthi – does not occur; ayukthasya – for one who does not have that knowledge (about self); bhAvanA – meditation on the self; na cha (asthi) – does not materialize; abhAvayatha: – for one who does not meditate on self; SAnthi: – detachment in worldly pleasures; na cha (asthi) – does not occur; aSAnthasya – for the one who does not have detachment in worldly pleasures; kutha: sukham – how will he get the ultimate bliss?
+
+
+**Translation:** For the one whose mind/heart is not fixed on me, knowledge about the self does not occur; for one who does not have that knowledge (about self) meditation on the self does not materialize; for one who does not meditate on self, detachment in worldly pleasures does not occur; for the one who does not have detachment in worldly pleasures, how will he get the ultimate bliss?
+</details>
 </details>
 
 </div>

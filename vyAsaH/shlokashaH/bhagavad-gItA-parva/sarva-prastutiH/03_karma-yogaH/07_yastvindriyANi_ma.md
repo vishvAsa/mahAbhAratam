@@ -171,6 +171,16 @@ Inhibiting the senses by mental effort, whoso constrains them to co-operate with
 
 (Since there is no desire for the results of those actions, a Karma-Yogi excels a Jnaana-Yogi. There is always a probability for a Jnaana-Yogi to fall down but there is no fear that a Karma-Yogi will ever fall down. There are no failures in Karma-Yoga).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yas thvindriyANi manasA niyamyArabhathE’rjuna \|  
+> karmEndhriyai: karmayOgam asaktha: sa viSishyathE \|\| 3.7
+
+**Word-by-word meanings:** arjuna – Oh arjuna! ya: thu – that person; manasA – with the mind (that is focussed on AthmA); indhriyANi – senses; niyamya – engaging them in activities ordained by SAsthram (which is natural for them); asaktha: – without being attached to results; karmEndhriyai: – through the karmEndhriyams (sense organs of action) which lean towards actions; karmayOgam ArabhathE – begins karma yOga; sa: – he; viSishyathE – is greater (than one who is engaging in gyAna yOga).
+
+**Translation:** Oh arjuna! that person who is engaging the senses in activities ordained by SAsthram (which is natural for them) with the mind (that is focussed on AthmA) through the karmEndhriyams (sense organs of action) which lean towards actions, without being attached to results and begins karma yOga, is greater (than one who is engaging in gyAna yOga).
+</details>
 </details>
 
 </div>

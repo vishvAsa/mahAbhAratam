@@ -193,6 +193,16 @@ The same (the superb godly character of these sādhus etc.,) is described :—
 
 (The Divine Birth of Bhagavaan Sri-Krishna is never due to any Karma, where as the birth of gods, humans, animals and plants is to go through their Karma-Phalam. All the individual Souls have to go through their Karma-Phalam for all their previous actions through their bodies, whereas Bhagavaan Sri-Krishna is not subjected to any Karma-Phalam. Bhagavaan chooses who His parents should be, where He will be incarnating and at what time, whereas the individual Souls have no such choice and are forced to take birth at a place and time as dictated by their Karma-Phalam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> janma karma cha mE dhivyam Evam yO vEththi thathvatha: \|  
+> thyakthvA dhEham punar janma naithi mAm Ethi sO’rjuna \|\| 4.9
+
+**Word-by-word meanings:** arjuna – Oh arjuna! mE – my; dhivyam – spiritual (divine); janma – incarnation; karma – activities; ya: – whosoever; Evam – as explained previously; thathvatha: – as it is vEththi – meditates upon; sa: – he; dhEham – the current body thyakthvA – giving up; puna: – again; janma – birth (which accepts another material body); na Ethi – does not attain(but); mAm Ethi – attains me.
+
+**Translation:** Oh arjuna! Whosoever meditates upon my spiritual/divine incarnations and activities as it is (truly) as explained previously, after giving up the current body, he does not take birth again (accepting another material body), but he attains me.
+</details>
 </details>
 
 </div>

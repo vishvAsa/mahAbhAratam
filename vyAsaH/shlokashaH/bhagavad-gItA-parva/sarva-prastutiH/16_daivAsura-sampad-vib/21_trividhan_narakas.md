@@ -173,6 +173,16 @@ Hence, fling to a distance, or completely eschew these three (enemies), called l
 
 “Desires (that are forbidden by the Scriptures), Anger (due to those prohibited desires not being fulfilled) and Greed (not giving to any deserving people for charitable work and thinking that this hoarded wealth will fulfill their desires in the future), are the three gateways to Naraka (demoniac nature itself is a Hell), that will destroy the Self. Therefore, one should totally renounce those three (desires, anger and greed).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thrividham narakasyaithadh dhvAram nASanam Athmana: \|  
+> kAma: krOdhas thathA lObhas thasmadhEthath thrayam thyajEth \|\| 16.21
+
+**Word-by-word meanings:** kAma: – lust; krOdha: – anger; thathA lObha: – greed; Ethath – these; narakasya – the hell of demoniac nature; Athmana: nASanam – to destroy the AthmA; thrividham dhvAram – three types of causes; thasmAth – thus; Ethath thrayam – these three; thyajEth – should be shunned.
+
+**Translation:** These three aspects – lust, anger and greed are the three types of causes to destroy the AthmA leading it to the hell of demoniac nature; thus, these three should be shunned.
+</details>
 </details>
 
 </div>

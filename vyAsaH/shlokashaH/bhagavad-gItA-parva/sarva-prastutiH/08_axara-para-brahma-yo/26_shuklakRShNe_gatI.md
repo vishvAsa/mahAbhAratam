@@ -148,6 +148,16 @@ The Dark path or Krishna-maarga or Pithru-yaana, is certain to bring a person ba
 
 “… रमणीय-चरणा अभ्याशो ह यत् ते रमणीयां योनिम्.. कपूय-चरणा अभ्याशो ह यत् ते कपूयां योनिम्… ॥५.१०.७॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SuklakrishNE gathI hyEthE jagatha: SASvathE mathE \|  
+> EkayA yAthyanAvruththim anyayAvarthathE puna: \|\| 8.26
+
+**Word-by-word meanings:** EthE Sukla krishNE gathI – these two paths namely archirAdhi gathi and dhUmAdhi gathi; jagatha: – (respectively) for gyAnis and pious persons; SASvathE mathE – permanently ordained (in Sruthi); EkayA – In archirAdhi gathi, which is one among these two; anAvruththim yAthi – one attains the goal of no-return (i.e. permanent bliss with brahmam); anyayA – for the one who pursued the other; dhUmAdhi gathi puna: AvarthathE – returns again (to karma bhUmi).
+
+**Translation:** These two paths namely archirAdhi gathi and dhUmAdhi gathi are permanently ordained (in Sruthi/vEdham) for gyAnis and pious persons respectively. In archirAdhi gathi, which is one among these two, one attains the goal of no-return (i.e. permanent bliss with brahmam). The one who pursued the other, dhUmAdhi gathi, returns again (to karma bhUmi).
+</details>
 </details>
 
 </div>

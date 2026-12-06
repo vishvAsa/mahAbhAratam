@@ -569,6 +569,16 @@ The times of the Avatāras are now indicated:—
 
 (There are many Upanishath references to establish the Supremacy of Bhagavaan Sri-Krishna, that He is Aja – one who does not take a birth due to Karma, like all other Souls. ShwethaSwathaara-Upanishat in 3-8 says that He is of Sun-like colour, and who is beyond the darkness – “वेदाहम् एतं पुरुषं महान्तम् आदित्य-वर्णं तमसः परस्तात् । ..“. Also Chandhogya-Upanishat in 1-6-6 says that the Supreme Lord Sriman-Narayana is the Golden person within the Sun “… य एषो ऽन्तर् आदित्ये हिरण्मयः पुरुषो दृश्यते …“. Also, Chandhogya-Upanishat in 3-14-2 says that the Supreme Lord’s form is light, His form is Truth.., “मनो-मयः प्राण-शरीरो भा-रूपः सत्य-सङ्कल्प आकाशात्मा सर्व-कर्मा सर्व-कामः सर्व-गन्धः सर्व-रसः सर्वम् इदम् अभ्यात्तो ऽवाक्य् अनादरः ॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ajO’pi san avyayAthmA bhUthAnAm ISvarO’pi san \|  
+> prakruthim svAm adhishtAya sambhavAmi AthmamAyayA \|\| 4.6
+
+**Word-by-word meanings:** aja: api san – being birthless (not being subject to birth influenced by karma); avyayAthmA (api san) – being imperishable (not being subject to death/destruction influenced by karma); bhUthAnAm – for all beings; ISvara: api san – being the lord; svAm prakruthim – distinguished forms (made of spiritual matter); adhishtAya – accepting; Athma mAyayA – by my will; sambhavAmi – descend in many births.
+
+**Translation:** Being birthless and imperishable, being the lord of all beings, I descend in many births by my will accepting distinguished forms (made of spiritual matter).
+</details>
 </details>
 
 </div>

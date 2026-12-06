@@ -112,6 +112,16 @@ This indicates the Path of smoke etc., on which lies the Pitṛi-loka etc., (or 
 
 “.. धूमम् अभिसम्भवन्ति धूमाद् रात्रिꣳ रात्रेर् अपर-पक्षम् अपर-पक्षाद् यान् षड् दक्षिणैति मासाꣳस् तान् नैते संवत्सरम् अभिप्राप्नुवन्ति ॥“ ५.१०.३॥).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhUmO rAthris thathA krishNa: shaNmAsA dhakshiNAyanam \|  
+> thathra chAndhramasam jyOthir yOgI prApya nivarthathE \|\| 8.25
+
+**Word-by-word meanings:** dhUma: – smoke; rAthri – night; thathA krishNa: – in the same manner, krishNa paksha (dark fortnight beginning after full moon day); dhakshiNAyanam shaNmAsA: – six months of dhakshiNAyanam (Middle of july to middle of january); thathra chAndhramasam jyOthi: – and then chandhra (moon), the light (these personalities, i.e. presiding deities); yOgI – yOgi, the one who has performed puNya karma (virtuous actions); prApya – reaches; nivarthathE – and returns (to karma bhUmi – earth)
+
+**Translation:** yOgi, the one who has performed puNya karma (virtuous actions) reaches (the personalities, i.e. presiding deities) of smoke, night, dark fortnight, six months of dhakshiNAyanam and then chandhra (moon), the light, and returns (to karma bhUmi – earth).
+</details>
 </details>
 
 </div>

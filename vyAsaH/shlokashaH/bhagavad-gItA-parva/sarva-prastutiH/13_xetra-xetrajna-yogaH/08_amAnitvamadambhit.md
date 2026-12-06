@@ -255,6 +255,16 @@ Sthairyam = Faith = unshakable confidence in the spiritual teachings of Śāstra
 
 “Modesty, absence of ostentation (unpretentiousness - bragging), non-injury (ahimsa paramo-Dharma: - the greatest Dharma which all of us can follow is Ahimsa – Non-Violence), patience (forbearance), sincerity (straightforwardness), service to the Aachaarya, purity (cleanliness in mind, speech and bodily actions), firmness and self-restraint (these are some of the qualities of a person with Jnaana - Knowledge).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> amAnithvam adhambhithvam ahimsA kshAnthir Arjavam \|  
+> AchAryOpAsanam Saucham sthairyam Athmavinigraha: \|\| 13.7
+
+**Word-by-word meanings:** amAnithvam – not disrespecting elders; adhambhithvam – not engaging in charity for fame; ahimsA – not harming anyone with the three faculties (mind, speech and actions); kshAnthi: – not being mentally affected even when others cause hurt; Arjavam – having all three faculties (mind, speech and actions) in harmony towards others; AchArya upAsanam – serving the AchArya (teacher, who teaches about AthmA); Saucham – purity of the three faculties (which are helpful in knowing about self and pursuing it); sthairyam – being firm (in the principles explained by SAsthram); Athma vinigraha: – controlling the mind (in not engaging in matters other than AthmA).
+
+**Translation:** Not disrespecting elders, not engaging in charity for fame, not harming anyone with the three faculties (mind, speech and actions), not being mentally affected even when others cause hurt, having all three faculties (mind, speech and actions) in harmony towards others, serving the AchArya (teacher, who teaches about AthmA), having purity of the three faculties (which are helpful in knowing about self and pursuing it), being firm (in the principles explained by SAsthram), controlling the mind (in not engaging in matters other than AthmA) …
+</details>
 </details>
 
 </div>

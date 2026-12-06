@@ -207,6 +207,16 @@ The analogy to this idea is that of the lotus-leaf and water. Though they are in
 
 (in this context, Brahman is to be understood as PrakRuthi, as explained in 14-3 as “mama yoni:-mahath Brahma ….“. A Realized Soul is aware that he / she will not be contaminated with any sin, since he / she is not identifying the Soul with the body. It is always the body that is made up of the 5 elements of PrakRuthi and the Soul is independent of PrakRuthi, similar to a lotus-leaf that is always in water, but any amount of water poured on it, will only roll down, but never sticks to that lotus-leaf).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> brahmaNyAdhAya karmANi sangam thyakthvA karOthi ya: \|  
+> lipyathE na sa pApEna padhmapathram ivAmbhasA \|\| 5.10
+
+**Word-by-word meanings:** ya: – the one; brahmaNi – the senses which are an effect of the great prakruthi (matter); karmANi – actions such as seeing (which are done by oneself); AdhAya – (as explained previously) ascribing to them (i.e. considering the senses to be the doer); sangam – attachment to the results [of such actions]; thyakthvA – giving up; karOthi – performs the actions (with the thought that oneself is not doing anything independently); sa: – he; ambhasA – by water; padhmapathram iva – like lotus leaf; pApEna – by sins (such as considering dhEha (body), indhriya (senses) etc as AthmA (self)); na lipyathE – remains untouched.
+
+**Translation:** The one who performs the actions, ascribing such actions to the senses which are an effect of the great prakruthi, giving up attachment to the results, will remain untouched by sins like lotus leaf remaining unwetted by water.
+</details>
 </details>
 
 </div>

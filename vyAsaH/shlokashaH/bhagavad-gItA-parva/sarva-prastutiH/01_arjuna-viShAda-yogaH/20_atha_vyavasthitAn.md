@@ -89,6 +89,16 @@ title = "20 अथ व्यवस्थितान्"
 
 Then, Arjuna, with Hanumaan on his flag (banner on Arjuna’s chariot), looking at the hundred sons of DhRutharaashtra who are ready to fight, took up his bow, as the arrows are ready to fly in all directions and at everyone on the battle-field.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> atha vyavasthithAn dhrushtvA dhArtharAsthrAn kapidhvaja: \|  
+> pravruththE Sasthra sampAthE dhanurudhyamya pANdava: \|\| 1.20
+
+**Word-by-word meanings:** atha – after the roaring of both armies; kapidhvaja: – arjuna who has hanuman in his flag; Sasthra sampAthE pravruththE sathi – when the battle began; vyavasthithAn dhArtharAshtrAn dhrushtvA – towards the sons of dhritharAshtra who are standing in the front row; dhanu: – his bow gANdIva; udhyamya – Lifting up.
+
+**Translation:** After the roaring of both armies, when the battle began, arjun lifted up his bow gANdIva towards the sons of dhritharAsthra who are standing in the front row … (Continued in next SlOkam).
+</details>
 </details>
 
 </div>

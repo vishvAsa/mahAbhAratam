@@ -298,6 +298,17 @@ I reckon, that, when to a loving devotee of this kind I deliver My Own Self enti
 
 (The Supreme Lord Sri-Krishna will certainly bless us all with Salvation if we adopt this great Science – SaraNaagathi, as elaborated in 7-14, 7-19, 9-34, 18-65, 18-66 etc..,. All Prapanna-s - those who did SaraNaagathi, will go to Sri-VaikunTam, at the end of this life itself, with no more Sanchitha-Karma to go through. Other than SaraNaagathi, no other Yoga can guarantee Salvation at the end of this life. Bhakthi-Yoga will also guarantee Salvation, but it can be at the end of this life or after a few more lives. Salvation through Bhakthi-Yoga is when we become 100% perfect through Upaasana of one of the 32 Brahma-Vidhya-s, after proper upadheSam from an Aachaarya).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> rAjavidhyA rAjaguhyam pavithram idham uththamam \|  
+> prathyakshAvagamam dharmyam susukham karthum avyayam \|\| 9.2
+
+**Word-by-word meanings:** idham – this bhakthi yOga; rAja vidhyA – best among vidhyA (knowledge/path); rAja guhyam – best among secrets; uththamam pavithram – best among those which remove sins; prathyakshAvagamam – one that helps in realisation (of me, krishNa); dharmyam – being the means to attain me; susukham karthum – easy to perform; avyayam – imperishable (even after bestowing the results).
+
+
+**Translation:** This bhakthi yOga is the best among vidhyA (knowledge/path), the best among secrets, the best among those which remove sins, the one that helps in realisation (of me, krishNa), the means to attain me, easy to perform and imperishable (even after bestowing the results).
+</details>
 </details>
 
 </div>

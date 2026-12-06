@@ -64,6 +64,16 @@ Keeping the mind thus closely attentive (or harmonized), let one turn the mind o
 
 “A Yogi should be peaceful, fearless and maintain strict celibacy, while experiencing the Supreme-Self. A Yogi should have a strict control over his mind, and focus all thoughts on Me (Bhagavaan Sri-Krishna). While in Yoga, a Yogi should only be focused on the majesty of the Supreme Lord (Sriman-Narayana, who incarnated on the Planet Earth as Bhagavaan Sri-Krishna in Dhvaapara-Yuga, about 5000 years ago).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> praSAnthAthmA vigathabhIr brahmachArivrathE sthitha: \|  
+> mana: samyamya machchiththO yuktha AsItha mathpara: \|\| 6.14
+
+**Word-by-word meanings:** praSAnthAthmA – having a tranquil mind; vigathabhI: – being fearless; brahmachAri vrathE sthitha: – observing celibacy; mana: sAmya – controlling the mind; machchiththa: – placing the thoughts on me; yuktha: – being alert mathpara: AsItha – let him be fully engaged in me.
+
+**Translation:** [continued from previous SlOkam] having a tranquil mind, being fearless and celibate, controlling the mind, placing the thoughts on me, being alert, let him be fully engaged in me.
+</details>
 </details>
 
 </div>

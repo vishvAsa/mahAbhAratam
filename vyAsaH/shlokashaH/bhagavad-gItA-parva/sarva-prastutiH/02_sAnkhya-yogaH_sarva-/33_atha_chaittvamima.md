@@ -97,6 +97,16 @@ If through blind sentiment or ignorance, thou shouldst fail to perform duties in
 
 “But, if you decide not to fight in this justified war, you will be failing in your prescribed duty, lose your honor as a hero and you will incur only sin (for having abandoned your ordained duty (in the Varna-AaSrama-Dharma as a Kshathriya, and also you are well-trained, and obtained the great PaaSupatha-Asthra from Umaa-pathi – Sankara and for what purpose, Bhagavaan Sri-Krishna is questioning Arjuna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> atha chEth thvam imam dharmyam sangrAmam na karishyasi \|  
+> thatha: svadharmam kIrthim cha hithvA pApam avApsyasi \|\| 2.33
+
+**Word-by-word meanings:** atha – unlike that; thvam – you; imam dharmyam sangrAmam – this righteous war; na karishyasi chEth – if (you) don’t do; thatha: – due to that reason only; svadharmam – the result of your varNa dharmam (duty according to your kshathriya class); kIrthim cha – and glories; hithvA – giving up; pApam – sins; avApsyasi – will incur
+
+**Translation:** If you don’t do this righteous war unlike explained before, due to that reason only, you would be giving up the result of your varNa dharmam (duty according to your kshathriya class) and the glories and will be incurring sins.
+</details>
 </details>
 
 </div>

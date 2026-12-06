@@ -120,6 +120,16 @@ If by assuming this independence, thou shouldst determine to thyself: 'I will no
 
 (If Arjuna does not have the simple common sense to listen to Bhagavaan Sri-Krishna, then, a non-sentient PrakRuthi – his own Kshathriya nature, will force him to do what he did not want to do, very much against his own will and there is no way out).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhyahankAram ASrithya na yOthsya ithi manyasE \|  
+> mithyaisha vyavasAyas thE prakruthis thvAm niyOkshyathi \|\| 18.59
+
+**Word-by-word meanings:** ahankAram ASrithya – Considering “I can myself determine good and bad” (foregoing my ordainment); na yOthsyE ithi – saying “I won’t fight”; yadhi manyasE – if you think; Esha: thE vyavasAya: – this resolve in you; mithyA – will alsobecome false; (because) prakruthi: – your body which is an effect of primordial matter; thvAm – you; niyOshyathi – will lead you to fight.
+
+**Translation:** If you think “I won’t fight”, considering “I can myself determine good and bad” (foregoing my ordainment), this resolve in you will also become false; your body which is an effect of primordial matter will lead you to fight [anyway].
+</details>
 </details>
 
 </div>

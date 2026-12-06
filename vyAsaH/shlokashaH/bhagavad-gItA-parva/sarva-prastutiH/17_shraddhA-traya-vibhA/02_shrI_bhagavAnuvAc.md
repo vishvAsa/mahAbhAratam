@@ -304,6 +304,18 @@ Bhagavaan Sri-Krishna Said: “The faith, that is born of their own nature (inhe
 
 Saathvik Raajasik Thaamasik
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> thrividhA bhavathi SradhdhA dhEhinAm sA svabhAvajA \|  
+> sAthvikI rAjasI chaiva thAmasI chEthi thAm SruNu \|\| 17.2
+
+
+**Word-by-word meanings:** SrI bhagavAn spoke; dhEhinAm – for those who have (materialistic) body; svabhAvajA sA SrAdhdhA – the faith they acquire due to their taste in various matters; sAthvikI rAjasI chaiva thAmasI chEthi – as sAthvika (in goodness), rAjasa (passionate) and thAmasa (ignorant); thrividhA bhavathi – of three categories; thAm – that nature of such faith; SruNu – you hear.
+
+**Translation:** SrI bhagavAn spoke – For those who have (materialistic) body, the faith they acquire due to their taste in various matters, is of three categories namely sAthvika (in goodness), rAjasa (passionate) and thAmasa (ignorant). You hear the nature of such faith.
+</details>
 </details>
 
 </div>

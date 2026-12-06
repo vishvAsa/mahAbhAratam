@@ -211,6 +211,16 @@ In the following verse, the Lord says: there are people who disregard even My Av
 
 (Those who resort to worshipping the other gods and goddesses, to fulfill their desires, will only get limited and perishable boons, and can reach the perishable worlds of those gods only. At the time of deluge, all the worlds of these intermediary gods are also dissolved, and these devotees, along with those other gods must take birth again. Even Brahma-Loka will be dissolved at the end of the 100 years of Brahma and why talk about the intermediary worlds of Indhra etc.., gods. The Eternal world, VaikunTam, is the place of Bhagavaan Sri-Krishna and only those devotees who reach the Sri-VaikunTam, will Never return to take birth again, as they have no more karma to go through. Because the worshippers of the Supreme Lord Sri-Krishna always renounce the fruits of all their actions, they are not bound to Samsaara. Only by Knowing Him, one can overcome death, as given in the SvethaaSvathaara-Upanishat 3-8 as: “… तम् एव विदित्वातिमृत्युम् एति ….”).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anthavath thu palam thEshAm thadhbhavathyalpamEdhasAm \|  
+> dhEvAn dhEvayajO yAnthi madhbhakthA yAnthi mAm api \|\| 7.23
+
+**Word-by-word meanings:** alpamEdhasAm thEshAm – for those less intelligent people; thath palam – the result of their worship; anthavath thu – (insignificant) and has an ending (this is because); dhEvayaja: – those who worship other dhEvathAs; dhEvAn – those dhEvathAs; yAnthi – attain; madh bhakthA: api – and my devotees; mAm – me; yAnthi – attain.
+
+**Translation:** The result of the worship of those less intelligent people is insignificant and has an ending; this is because those who worship other dhEvathAs attain those dhEvathAs; and my devotees attain me.
+</details>
 </details>
 
 </div>

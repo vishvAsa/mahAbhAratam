@@ -152,6 +152,16 @@ Similarly, it is used in relation to any auspicious worldly event undertaken by 
 
 (Here sadhbhaava is existence and saadhu-bhaava is goodness – auspiciousness. All auspicious actions undertaken, which are in conformity with the Vedha-s, are called SATH, will lead to the never-to-return SaaSvatha-Moksha-padham, Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sadhbhAvE sAdhubhAvE cha sadhithyEthath prayujyathE \|  
+> praSasthE karmaNi thathA sachchabdha: pArtha yujyathE \|\| 17.26
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! sath ithi Ethath – the word sath; sadhbhAvE – indicating “an entity which exists”; sAdhu bhAvE cha – and indicating “a good entity”; prayujyathE – is said (both in common terms and in vEdham); thathA – In the same manner; praSasthE karmaNi – even in worldly actions which are auspicious; sachchabdha: – the word “sath”; yujyathE – is used.
+
+**Translation:** Oh son of kunthI! The word sath is said to be indicating “an entity which exists” and “a good entity”. In the same manner, the word “sath” is even used to indicate worldly actions which are auspicious.
+</details>
 </details>
 
 </div>

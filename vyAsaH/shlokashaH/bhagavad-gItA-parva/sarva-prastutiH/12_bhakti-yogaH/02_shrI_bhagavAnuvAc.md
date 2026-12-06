@@ -104,6 +104,17 @@ These are My best-devoted (yukta-tamāḥ)=those who would expeditiously and hap
 
 Bhagavaan Sri-Krishna said: “Those who are desiring to be united with Me forever and endowed with supreme faith, worship Me, focusing their minds exclusively on Me only, are considered by Me as the highest (best) among the Yogis (those striving sincerely for God-realization and to attain Sri-VaikunTam at the end of this life itself).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> mayyAveSya manOyEmAm nithya yukthA upAsathE \|  
+> SradhdhayA parayOpEthAsthE mE yuktha thamA mathA: \|\| 12.2
+
+**Word-by-word meanings:** SrI bhagavAn uvAcha – bhagavAn spoke; mana: – their heart; mayi – in me; AvESya – placing; parayA SradhdhayA upEthA: – with great faith; nithyayukthA: – desiring to be with me always; yEmAm upAsathE – who worship me (as the goal); thE – they; mE yuktha thamA mathA: – are considered by me as the best yOgis.
+
+**Translation:** bhagavAn spoke – Those who worship me (as the goal) placing their heart in me with great faith and desiring to be with me always, are considered by me as the best yOgis.
+</details>
 </details>
 
 </div>

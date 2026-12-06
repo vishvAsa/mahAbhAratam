@@ -128,6 +128,17 @@ Remembrance of the evils of birth etc = the constant dondering over the fact tha
 
 (absence of ego – ahankaara, means realization of the fact that the Self is not the body and that person who has this ahankaara is sure to have mama-kaara – feeling all the possessiveness for things that do not belong to him. Taking birth is also painful due to the garbha-naraka that we all have to go through, when we are forced to take birth again due to our Karma, from the womb of a human mother or an animal mother).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> indhriyArthEshu vairAgyam anahankAra Eva cha \|  
+> janma mruthyu jarA vyAdhi dhu:kha dhOshAnudharSanam \|\| 13.8
+
+**Word-by-word meanings:** indhriyArthEshu vairAgyam – detachment towards sense objects such as Sabdham (sound) etc which are perceived through sense-organs; anahankAra: Eva cha – not considering dhEham (body) as AthmA (soul); janma mruthyu jarA vyAdhi dhu:kha dhOsha anudharSanam – meditating upon the inferior nature of birth, death, old age, disease, suffering.
+
+
+**Translation:** … detachment towards sense objects such as Sabdham (sound) etc which are perceived through sense-organs, not considering dhEham (body) as AthmA (soul), meditating upon the inferior nature of birth, death, old age, disease, suffering …
+</details>
 </details>
 
 </div>

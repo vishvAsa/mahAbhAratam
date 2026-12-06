@@ -155,6 +155,16 @@ Men are capable of acting in accordance with the behests of Sāstra. Thousands m
 
 (gods and humans are the only two who are endowed with discrimination to follow the scriptures. Among these humans and gods, only one-in-a-thousand will strive for perfection and among those who are striving for perfection, only-one-in-a-thousand will really know Bhagavaan Sri-Krishna. This literally translates to One-in-a-Million only, who will actually realize the Supreme Lord Sriman-Narayana. And, it is our choice whether we want to be that special One-in-a-Million and attain Sri-VaikunTam or we want to be one-among-the-Million who are just born and dead, life-after-life, with no end in sight, birth-after-death followed by death-after-birth and on and on).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> manushyANAm sahasrEshu kaScidhyathathi sidhdhayE \|  
+> yathathAm api sidhdhAnAm kaSchin mAm vEththi thathvatha: \|\| 7.3
+
+**Word-by-word meanings:** manushyANAm – among those who are qualified to learn SAsthram; sahasrEshu – among thousands; kaSchith – only one; sidhdhayE yathathi – tries continuously until attaining liberation; yathathAm sidhdhAnAm api – among those; (sahasrEshu) kaSchith – one (among thousands); mAm – me; thathvatha: – truly; vEththi – knows
+
+**Translation:** Only one among thousands of those who are qualified to learn SAsthram, tries continuously until attaining liberation. Only one among those thousands (who continuously pursue the path of perfection) truly knows me.
+</details>
 </details>
 
 </div>

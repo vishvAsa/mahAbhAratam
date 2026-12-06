@@ -245,6 +245,16 @@ The bitter, the acid; the most saltish,—very hot, very biting, dry (or hard) a
 
 “Those food items that are bitter (some varieties of alcoholic drinks), sour, very salty (some pickles), extremely hot, very pungent (hot-peppers), dry and produce a burning sensation (too many Chillies, and black-pepper), are all very dear to all those people with Raajasik nature (who are in the mode of passion) and such foods only produce pain, sorrow (grief) and diseases.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> katvamla lavaNAthyushNa thIkshNa rUkshavidhAhina: \|  
+> AhArA rAjasasyEshtA dhu:kha SOkAmaya pradhA: \|\| 17.9
+
+**Word-by-word meanings:** katvamla lavaNa athi ushNa thIkshNa rUkshavidhAhina: – bitter, sour, salty, over-hot, pungent, dry and burning; AhArA: – food items; rAjasasya ishtA: – dear to those who are having abundance of rajO guNam (passion); dhu:kha SOkAmaya pradhA: – lead to sorrow, grief and illness.
+
+**Translation:** Food items which are bitter, sour, salty, over-hot, pungent, dry and burning, are dear to those who are having abundance of rajO guNam (passion) and lead to sorrow, grief and illness.
+</details>
 </details>
 
 </div>

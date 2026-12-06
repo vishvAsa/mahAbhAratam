@@ -197,6 +197,16 @@ The purport is, that in whatever guṇa-sated objects,—viz., the pairs of oppo
 
 (Arjuna is also called Bhaaratha, one who is great in the Bharatha-vamSa and Paramthapa, one who is a chastiser of his enemies. It is only that Jnaani, the truly learned person, who feels very happy when one is in union with the Supreme Lord Sri-Krishna, and feels miserable when separated from the Supreme Lord Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ichchA dhvEsha samuththEna dhvandhva mOhEna bhAratha \|  
+> sarvabhUthAni sammOham sargE yAnthi paranthapa \|\| 7.27
+
+**Word-by-word meanings:** bhAratha – Oh descendant of bharatha! paranthapa – Oh torturer of enemies! ichchAdhvEsha samuththEna – caused by liking towards some aspects and hatred towards some aspects (in worldly matters); dhvandhva mOhEna – bewildering, selfish experiences such as happiness and sorrow; sarva bhUthAni – all bound souls; sargE – even while taking birth; sammOham yAnthi – attain great bewilderment
+
+**Translation:** Oh descendant of bharatha! Oh torturer of enemies! Due to bewildering, selfish experiences such as happiness and sorrow which are caused by liking towards some aspects and hatred towards some aspects (in worldly matters), all bound souls attain great bewilderment even while taking birth.
+</details>
 </details>
 
 </div>

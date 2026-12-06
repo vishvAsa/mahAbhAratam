@@ -317,6 +317,16 @@ Thus, after showing how by meditation of the true nature of the Lord, barriers i
 
 (Bhagavaan’s Incarnations as Sri-Raama and Sri-Krishna, are not due to any Karma-Phalam that He has to go through, but according to His own free-will, as given in Bhagavad-Gita 4-7 and 4-8. Bhagavaan is Anaadhi – without a beginning, as in SwethaaSwathaara-Upanishath 6-19: “निष्कलं निष्क्रियं शान्तं निरवद्यं निरञ्जनम् । अमृतस्य परं सेतुं दग्धेन्धनम् इवानलम् ॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yo mAm ajam anAdhim cha vEththi lOkamahESvaram \|  
+> asammUda: sa marthyEshu sarvapApai: pramuchyathE \|\| 10.3
+
+**Word-by-word meanings:** marthyEshu asammUda: ya: – One among the mortals who is not bewildered to consider me as being equal to other men; mAm – me; ajam – as not having a birth (that too); anAdhim – as the one who does not have a birth since time immemorial; lOka mahESvaram cha – Lord of those who are considered as the lords of this world; vEththi – knows; sa: – he; sarva pApai: – all sins (which are obstacles to develop devotion); pramyuchyathE – becomes relieved.
+
+**Translation:** One among the mortals who is not bewildered to consider me as equal to other men and knows me as not having a birth and that too as the one who does not have a birth since time immemorial and the lord of those who are considered as the lords of this world, becomes relieved from all sins (which are obstacles to develop devotion).
+</details>
 </details>
 
 </div>

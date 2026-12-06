@@ -144,6 +144,17 @@ Māhātmyam=Majesty or Greatness consisting in being the Unrelate to all the rel
 
 (Bhagavaan Sri-Krishna’s greatness is that He is the Supreme Lord / Master / Seshi, of all Chethana-s and Achethana – Sentient and non-Sentient – all Souls and PrakRuthi. The Supreme Lord Sriman-Narayana is the principal driving force behind all our daily activities - thinking, eating, sleeping etc…, and He is the Master of Chith and Achith).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> bhavApyayau hi bhUthAnAm Sruthau vistharaSO mayA \|  
+> thvaththa: kamalapathrAksha mAhAthmyam api chAvyayam \|\| 11.2
+
+
+**Word-by-word meanings:** kamala pathrAksha – Oh lord who is having lotus-leaf like eyes! thvaththa – from you (who is paramAthmA) (springing); bhUthAnAm – all entities; bhavApyayau – creation and deluge; vistharaSa: – elaborately; mayA – by me; Sruthau hi – haven’t been heard? avyayam – unlimited; mAhAthmyam api cha – have heard all your multifaceted greatness.
+
+**Translation:** Oh lord who is having lotus-leaf like eyes! Haven’t creation and deluge, and all your multifaceted greatness been directly and elaborately heard from you by me?
+</details>
 </details>
 
 </div>

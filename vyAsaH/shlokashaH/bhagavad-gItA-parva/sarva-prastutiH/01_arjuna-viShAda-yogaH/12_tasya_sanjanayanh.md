@@ -107,6 +107,16 @@ Then, the most valiant Bhiishma, the eldest in the Kuru dynasty, the Pithaamaha 
 
 (By blowing the conch shell first in the Kurukshethra war, it is well established that the Kaurava-s are the aggressors who started the war, but not the five Paandava-s or Bhagavaan Sri-Krishna, who are forced to fight in this war that was imposed on them).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thasya sanjanayan harsham kuruvrudhdha: pithAmaha: \|  
+> simhanAdham vinadhyOchchai: Sankam dhadhmau prathApavAn \|\| 1.12
+
+**Word-by-word meanings:** prathApavAn – one who is greatly valiant; kuruvrudhdha: – best among the descendants of kuru dynasty; pithAmaha: – grandfather bhIshma; thasya – for dhuryOdhana; harsham – joy; sanjanayan – to bring about; uchchai: – in high pitch; simhanAdhm vinadhya – roaring like a lion; Sankam – conch; dhadhmau – blew.
+
+**Translation:** The greatly valiant, best among the descendants of kuru dynasty, grandfather bhIshma roaring like a lion in high pitch blew his conch to bring about joy in dhuryOdhana.
+</details>
 </details>
 
 </div>

@@ -216,6 +216,17 @@ Avyakta=indiscrete or indiscernible, because ātmā is such an entity as cannot 
 
 “This immortal Soul is said to be unmanifest, inconceivable and unchanging (The Self is vilakshana: - is of a very different kind of a nature). So, knowing the true nature of the Soul, it does not go well with you (a great hero who obtained PaaSupatha-Asthra from Lord Sankara, have great titles like – Paranthapa etc..,) to grieve for the Soul.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> avyakthO’yam achinthyO’yam avikAryO’yam uchyathE \|  
+> thasmAdh Evam vidhithvainam nAnuSochithum arhasi \|\| 2.25
+
+**Word-by-word meanings:** ayam – This AthmA; avyaktha: – invisible (as [against] some one who is mortal[/visible]); ayam – he is; achinthya: – inconceivable (as having the qualities of mortal entities); ayam – he is; avikArya: – incorruptible; uchyathE – said to be. thasmAth – Thus; Enam – him; Evam – in this manner; vidhithvA – knowing him; anuSOchithum na arhasi – you should not grieve;
+
+
+**Translation:** This AthmA is said to be invisible (as [against] someone who is mortal[/visible]), inconceivable (as having the qualities of mortal entities) and incorruptible. Thus, knowing him in this manner, you should not grieve.
+</details>
 </details>
 
 </div>

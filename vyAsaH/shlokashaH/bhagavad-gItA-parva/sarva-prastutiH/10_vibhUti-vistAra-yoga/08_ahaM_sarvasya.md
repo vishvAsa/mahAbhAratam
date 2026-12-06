@@ -173,6 +173,16 @@ How?
 
 “I am (Bhagavaan Sri-Krishna) the origin of all beings and because of Me, everything is functioning. The wise devotees, realizing as above, worship Me (will totally Surrender to Me with absolute dedication) with all their Heart-and-Soul (Bhakthi-Bhaava, filled with devotion).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> aham sarvasya prabhavO maththa: sarvam pravarthathE \|  
+> ithi mathvA bhajanthE mAm budhA bhAvasamanvithA: \|\| 10.8
+
+**Word-by-word meanings:** aham – I am; sarvasya – for the whole world; prabhava: – origin; maththa – from me only; sarvam – all entities; pravarthathE – operate; ithi – this natural unencumbered wealth and auspicious qualities of mine; mathvA – meditate upon; budhA – wise persons; bhAva samanvithA: – with great love; mAm – me (who is with all auspicious qualities); bhajanthE – worship
+
+**Translation:** I am the origin for the whole world and all entities operate from me only. Meditating upon this natural unencumbered wealth and auspicious qualities of mine, wise persons worship me with great love.
+</details>
 </details>
 
 </div>

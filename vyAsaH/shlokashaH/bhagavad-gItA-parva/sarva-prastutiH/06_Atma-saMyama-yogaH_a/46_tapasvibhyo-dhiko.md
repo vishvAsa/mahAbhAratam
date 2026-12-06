@@ -134,6 +134,16 @@ So far, thus, the subject relating to (or how to acquire) ātma-intuition (or ā
 
 “A Yogi (engaged in Self-Realization and God-Realization) is superior to those who practice austerities, superior to those who possess scriptural knowledge (Jnaana) and also superior to those who follow the Karma-Kaanda (rituals to fulfill various desires - ASvameDha-Yajna, Puthra-KaameshTi, etc…,). Therefore, O Arjuna! Become a Yogi.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thapasvibhyO’dhikO yOgI gyAnibhyO’pi mathOdhika: \|  
+> karmibhyASchAdhikO yOgI thasmAth yOgI bhavArjuna \|\| 6.46
+
+**Word-by-word meanings:** yOgI – yOga practitioner; thapasvibhya: adhika: (matha:) – is thought to be greater than those who merely engage in penance; (yOgI – yOga practitioner); gyAnibhya: api – those who are knowledgeable in worldly matters; adhika: matha: – is thought to be greater than; yOgI – yOga practitioner; karmibhya: cha – those who are engaged in merely performing karma (actions); adhika: (matha:) – is thought to be greater than; arjuna – Oh arjuna! thasmAth – Thus; (thvam – you); yOgI bhava – become a yOgi.
+
+**Translation:** yOgi is thought to be greater than those who merely engage in penance; yOgi is thought to be greater than those who are knowledgeable in worldly matters; yOgi is thought to be greater than those who are engaged in merely performing karma (actions). Oh arjuna! Thus you shall become a yOgi.
+</details>
 </details>
 
 </div>

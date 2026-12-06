@@ -207,6 +207,16 @@ The consequence to himself will further be that he will slip from the Path of hi
 
 (Even Bhu-Dhevi, remanifested as Aandaal and followed the practices of the Parama-Aikaanthika Bhaagavatha-s, the Gopika-s, and did the Special Puuja to Bhagavaan Sri-Krishna in the Dhanur-maasa. In Mahaa-Bhaaratha, YuDhishTira said, while replying to Yaksha’s questions, that the best way to practice Dharma is to follow the foot-steps of Mahaathma-s and to adopt their laid down path at each and every moment of our lives).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadh yadh Acharathi SrEshtas thath thadhEvEtharO jana: \|  
+> sa yath pramANam kuruthE lOkas thadhanuvarthathE \|\| 3.21
+
+**Word-by-word meanings:** SrEshta: – the wise person (in gyAnam (knowledge) and anushtAnam (application of knowledge)); yadh yadh – whichever actions; Acharathi – he performs; thath thath Eva – the same actions; ithara: jana: – common people; Acharathi – perform; sa: – that wise person; yath pramANam – in whichever manner (those actions); kuruthE – performs; lOka: – common people of the world; thath (Eva) – only that much; anuvarthathE – follow.
+
+**Translation:** Whichever actions the wise person (in gyAnam (knowledge) and anushtAnam (application of knowledge)) performs, common people perform the same actions. In whichever manner that wise person performs those actions, common people of the world also follow only that much.
+</details>
 </details>
 
 </div>

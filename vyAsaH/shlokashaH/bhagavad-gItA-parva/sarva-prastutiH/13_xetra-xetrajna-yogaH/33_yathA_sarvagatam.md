@@ -111,6 +111,16 @@ Granting that ātma, being quality-less, acts not, how it in its constant associ
 
 (Ether is in contact with all substances that are under the Sky, but it is NOT tainted, and so also the Soul is not tainted while in association with any body, be it that of a god, human, animal or plant, because of its extremely subtle nature. The Soul is extremely subtle and finer than the Ether. Likewise, Bhagavaan Sri-Krishna is not tainted even though He is in every being as Antharaathma).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathA sarvagatham saukshmyAdh AkASam nOpalipyathE \|  
+> sarvathrAvasthithO dhEhE thathAthmA nOpalipyathE \|\| 13.32
+
+**Word-by-word meanings:** AkASam – ether; sarvagatham – while prevailing with everything; saukshmyAth – being subtle; yathA na upalipyathE – not affected by the properties of those entities; thathA – similarly; AthmA – jIvAthmA; sarvathra dhEhE avasthitha: – while being present in different bodies such as dhEva (celestial), manushya (human), thiryak (animal) and sthAvara (plant); saukshmyAth – being subtle; na upalipyathE – does not become affected by the properties of the bodies.
+
+**Translation:** Just as ether which prevails with everything yet does not get affected by the properties of the entities it pervades due to being subtle, jIvAthmA[s] too being subtle while being present in different bodies such as dhEva (celestial), manushya (human), thiryak (animal) and sthAvara (plant) does not get affected by the properties of those bodies.
+</details>
 </details>
 
 </div>

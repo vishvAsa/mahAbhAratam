@@ -273,6 +273,17 @@ Now, the manner how one may disown for himself authorship of his acts by assigni
 
 (the teachings from BRuhadhaaraNyaka-Upanishat are useful to understand the nishkaama-karma, as stated in 4-4-22 that the learned desire to know that Supreme Lord Sriman-Narayana, through the study of the Vedha-s, by sacrifices, by giving to charity and by austerities along with fastings: “ … तम् एतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसा … “).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anishtam ishtam miSram cha thrividham karmaNa: palam \|  
+> bhavathyathyAginAm prEthya na thu sanyAsinAm kvachith \|\| 18.12
+
+**Word-by-word meanings:** anishtam – naraka etc which give sorrow (to the one who performs the karma); ishtam – svarga etc which give joy (to the one who performs the karma); miSram cha – children, wealth, food etc which give a mixture of joy and sorrow (to the one who performs the karma); thrividham karmaNa: palam – three types of results of karmas; athyAginAm – for those who did not give up the three aspects (doership, ownership and results of karma); prEthya – after performing the karma; bhavathi – occurs; sanyAsinAm thu – for those who have renounced the aforementioned three aspects; kvachith – ever; na bhavathi – (such results) does not occur.
+
+
+**Translation:** After performing the karma, for those who did not give up the three aspects (doership, ownership and results of karma), three types of results of karmas viz naraka etc which give sorrow (to the one who performs the karma), svarga etc which give joy (to the one who performs the karma) and children, wealth, food etc which give a mixture of joy and sorrow (to the one who performs the karma) occur; for those who have renounced the aforementioned three aspects (such results) never occur.
+</details>
 </details>
 
 </div>

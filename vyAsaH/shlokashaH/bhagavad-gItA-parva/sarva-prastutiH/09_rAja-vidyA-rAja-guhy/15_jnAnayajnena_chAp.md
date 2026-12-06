@@ -182,6 +182,17 @@ And therefore do I declare that I am the Kosmic-constitutioned:—
 
 (These multiple forms can be seen in the Cosmic Form – ViSwa-Ruupa of Bhagavaan Sri-Krishna, with Primal-Matter known as PrakRuthi or Mahath, Ahamkaara and the other 24 thaththva-s making up to become the Cosmic Shell – Brahmaanda. There are 14 worlds in our Brahmaanda, and there are Millions of such Brahmaanda-s, each presided by a Brahma. Each Brahmaanda is filled with Trillions of Souls, in different bodies of gods, humans, animals and plants. All the Millions of Brahmaanda-s are pervaded by Bhagavaan Sri-Krishna and function under His control).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> gyAnayagyEna chApyanyE yajanthO mAm upAsathE \|  
+> EkathvEna pruthakthvEna bahudhA viSvathOmukham \|\| 9.15
+
+**Word-by-word meanings:** anyE api – Some other mahAthmAs (great souls); gyAna yagyEna cha – (along with previously explained kIrthanam etc) yagya (sacrifice) of knowledge; yajantha – worship; bahudhA pruthakthvEna – as having many [all] different objects of this world as my forms; viSvathOmukham mAm – who have all objects as my prakAra (attributes); EkathvEna – being singular (during the causal stage); upAsathE – meditate.
+
+
+**Translation:** Some other mahAthmAs being engaged in yagya (sacrifice) of knowledge, worship me as having many [all] different objects of this world as my rUpa (forms) and having all objects as my prakAra (attributes), and meditate upon me.
+</details>
 </details>
 
 </div>

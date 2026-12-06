@@ -256,6 +256,17 @@ Thus ends the 11th Chapter named ViSva-Ruupa-dharSana Yoga, in the Upanishath Bh
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mathkarmakrun mathparamO madhbhaktha: sangavarjitha: \|  
+> nirvaira: sarvabhUthEshu ya: sa mAmEthi pANdava \| 11.55
+
+
+**Word-by-word meanings:** pANdava! – Oh son of pANdu! math karma kruth – engaging in karma as part of worshipping me; math parama: – having me as the ultimate goal for his actions; math bhaktha: – due to having exclusive devotion towards me without which he cannot sustain and hence engaging in actions having me as the goal; sanga varjitha: – having given up other results/benefits; sarva bhUthEshu nirvaira: ya: – one who is not inimical towards any creature; sa: – he; mAmEthi – attains me truly.
+
+**Translation:** Oh son of pANdu! One who is engaging in karma as part of worshipping me, having me as the ultimate goal for his actions, due to having exclusive devotion towards me without which he cannot sustain and hence engaging in actions having me as the goal, having given up other results/benefits and who is not inimical towards any creature, attains me truly.
+</details>
 </details>
 
 </div>

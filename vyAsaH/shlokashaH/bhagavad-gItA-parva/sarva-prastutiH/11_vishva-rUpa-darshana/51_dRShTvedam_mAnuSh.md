@@ -82,6 +82,17 @@ Arjuna said: “O Janaardhana! (one to whom all devotees offer their prayers), h
 
 (The human form assumed by Bhagavaan Sri-Krishna is not of material nature – praakRutha, but of SuDhdha-Saththva. Bhagavaan’s body only resembles the human body and that is it. All the gods, humans, animals and trees get their bodies as dictated by their Karma and this rule of Karma will NOT apply to Bhagvaan Sri-Krishna, as He is the Lord of Maaya and He Himself said that in Bhagavad-Gita 13-31).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> dhrushtvEdham mAnusham rUpam thava saumyam janArdhana \|  
+> idhAnIm asmi samvruththa: sachEthA: prakruthim gatha: \|\| 11.51
+
+**Word-by-word meanings:** arjuna uvAcha – arjuna said; janArdhana – Oh janArdhana! idham thava saumyam; mAnusham rUpam – your this beautiful human form; dhrusthvA – having seen; idhAnIm – now; sachEthA: – having my heart regain its composure; samvruththa: asmi – have become satisfied; prakruthim gatha: asmi – I have also regained my composure.
+
+**Translation:** arjuna said – Oh janArdhana! Now, having seen your this beautiful human form, I am having my heart regain its composure and have become satisfied. I have also regained my composure.
+</details>
 </details>
 
 </div>

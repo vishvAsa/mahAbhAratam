@@ -180,6 +180,17 @@ Bhagavaan Sri-Krishna said: “I will declare to you (Arjuna), who is without an
 
 (it is our sins which are blocking our way to attain Bhagavaan Sri-Krishna in Sri-VaikunTam. That is why, in the 18th Chapter, Bhagavaan Sri-Krishna said that He will wipe out all our sins when we surrender to Him, in SaraNaagathi. When all our sins are wiped out through our SaraNaagathi, then we will attain Sri-VaikunTam. Without Surrendering to the Supreme Lord Sriman-Narayana, we will not be able to attain Him by our own efforts, even if we try for Trillions of Years, as mentioned in Sri-VaikunTa-Gadhyam – “… thath praapthayecha thvath paadhaambuja dhvaya Prapaththe: anyath-na me Kalpa Koti SahasreNaapi saaDhanmasthi-ithi manvaana: …“. We were doing our best to attain Sri-VaikunTam for the past Trillions of years and we are not successful yet, since we did everything except SaraNaagathi that guarantees Salvation to Everyone, irrespective of birth, gender or past sins).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> idham thu thE guhyathamam pravakshyAmyanasUyavE \|  
+> gyAnam vigyAnasahitham yath gyAthvA mOkshyasE’SubhAth \|\| 9.1
+
+**Word-by-word meanings:** yath gyAthvA – knowing which; aSubhAth mOkshyasE – relieved from all puNya/pApa (virtues/vices) (which stop you from attaining me); idham guhya thamam gyAnam – this most secretive knowledge about upAsana (practicing bhakthi yOga); vigyAna sahitham – with detailed knowledge about the various types of such upAsana; anasUyavE thE – to you who are not jealous of me; pravakshyAmi – I shall explain
+
+**Translation:** SrIbhagavAn said: I shall explain to you, who are not jealous of me, this most secretive knowledge about upAsana (practicing bhakthi yOga) with detailed knowledge about the various types of such upAsana, knowing which you will be relieved from all puNya/pApa.
+</details>
 </details>
 
 </div>

@@ -179,6 +179,17 @@ So Arjuna is making sure there will be no problems if he starts practicing yoga 
 
 Arjuna said:”O Sri-Krishna! What will be the fate of a person who is endowed with faith and is eager to do his best, but puts in insufficient effort, and with a mind drifting away from Yoga, fails to attain perfection in Yoga (in this present life-time of that Yogi)?
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> ayathi: SradhdhayOpEthO yogAch chalithamAnasa: \|  
+> aprApya yOgasamsidhdhim kAm gathim krishNa gachchathi \|\| 6.37
+
+**Word-by-word meanings:** krishNa – Oh krishNa! SradhdhayA – faithfully; upEtha: – who began the yOga practice; ayathi: – lacking efforts (in firm yOga practice) (as a result of that); yOgasamsidhdhim aprApya – while his yOga is not fulfilled; yOgAth chalitha mAnasa: – having a heart which slipped in the yOga practice; kAm gathim – which goal (among enjoyment, liberation or hell); gachchathi – will reach?
+
+**Translation:** Oh krishNa! If one faithfully begins the yOga practice but lacks efforts (in firm yOga practice), as a result of that, is having a heart which slipped in the yOga practice even while his yOga is not fulfilled, which goal will such person reach?
+</details>
 </details>
 
 </div>

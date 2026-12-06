@@ -119,6 +119,16 @@ Arjuna queries as to what sort of conduct distinguishes the person who has trans
 
 (PrakRuthi – Nature, comprising of the five elements, transforms into a body and the three GuNa-s arise in the body. The wise will realize that the Self is totally different from the Body and its GuNa-s, and that the Soul is of the nature of Pure and Infinite Knowledge and will attain immortality and attains Sri-VaikunTam to eternally serve the Dhivya-Dhampathi-s – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> guNAn EthAn athIthya thrIn dhEhI dhEhasamudhbhavAn \|  
+> janma mruthyu jarA dhu:khair vimukthO’mrutham aSnuthE \|\| 14.20
+
+**Word-by-word meanings:** dhEhI – This AthmA who has the body; dhEha samudhbhavAn – in the body which is a transformation of prakruthi (matter); EthAn – these; thrIn guNAn – three qualities; athIthya – transcending (and seeing self which is different from matter and is an embodiment of knowledge); janma mruthyu jarA dhu:khai: vimuktha: – being freed from birth, death, old age and sorrow; amrutham aSnuthE – enjoys the immortal self.
+
+**Translation:** When this AthmA who has the body which is a transformation of prakruthi (matter), transcends these three qualities which are in such body (and sees self which is different from matter and is an embodiment of knowledge), he enjoys the immortal self, being freed from birth, death, old age and sorrow.
+</details>
 </details>
 
 </div>

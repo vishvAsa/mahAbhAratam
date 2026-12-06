@@ -187,6 +187,16 @@ These creatures are pests who undermine the Universe
 
 (atrocities are committed on the innocent public by some selfish people)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> EthAm dhrushtim avashtabhya nashtAthmAnO’lpabudhdhaya: \|  
+> prabhavanthyugrakarmANa: kshayAya jagathO’hithA: \|\| 16.9
+
+**Word-by-word meanings:** (The demoniac people) EthAm dhrushtim – this crooked view; avashtabhya – holding on to; nashtAthmAna: – not seeing the AthmA (which is different from the body); alpa budhdhaya: – being small-minded (not being able to differentiate between the body which is known and the soul which is the knower); ugra karmANa: – being engaged in evil activities (which harm everyone); aSubhA: – being inauspicious; kshayAya prabhavanthi – become the cause for the ruin of the universe.
+
+**Translation:** Holding on to this crooked view, not seeing the AthmA (which is different from the body), being small-minded (not being able to differentiate between the body which is known and the soul which is the knower), being engaged in evil activities (which harm everyone) and being inauspicious, the demoniac people become the cause for the ruin of the universe.
+</details>
 </details>
 
 </div>

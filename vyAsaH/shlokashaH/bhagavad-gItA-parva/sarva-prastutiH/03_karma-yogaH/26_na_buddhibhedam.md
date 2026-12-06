@@ -146,6 +146,16 @@ The difference between how the wise man practices Karma-Yoga,—and how the unwi
 
 “The realized person should not distract the minds of the ignorant people, who are attached to practicing Karma-Yoga (as some ignorant people are not knowledgeable about Jnaana-Yoga). It is better for those wise persons (even though they are knowledgeable about and are capable of practicing the Jnaana-Yoga), to practice Karma-Yoga, with all sincerity and make others also practice the same Karma-Yoga.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na budhdhi bhEdham janayEdh agyAnAm karmasanginAm \|  
+> jOshayEth sarvakarmANi vidhvAn yuktha: samAcharan \|\| 3.26
+
+**Word-by-word meanings:** agyAnAm – not aware of the nature of AthmA in full; karmasanginAm – for the mumukshus who are connected to karma; budhdhi bhEdham – change in intelligence (that there is another means to self-realisation apart from karma yOga); na janayEth – should not create; vidhvAn – Being well aware of the nature of AthmA in full; yuktha: – with intelligence (that karma yOga itself can be means for self-realisation without the assistance of gyAna yOga); samAcharan – practicing karma yOga properly; sarva karmANi jOshayEth – should bring happiness in all activities (to those who practice karma yOga).
+
+**Translation:** For the mumukshus who are connected to karma and are not aware of the nature of AthmA in full, one should not create change in intelligence (that there is another means to self-realisation apart from karma yOga); one should be well aware of the nature of AthmA in full with intelligence (that karma yOga itself can be means for self-realisation without the assistance of gyAna yOga), should bring happiness in all activities by practicing karma yOga properly.
+</details>
 </details>
 
 </div>

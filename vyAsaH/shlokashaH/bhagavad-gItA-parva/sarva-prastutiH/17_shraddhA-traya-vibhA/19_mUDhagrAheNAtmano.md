@@ -114,6 +114,16 @@ Mūḍhāḥ = the witless or stupid. Mūḍha-grāheṇa = By the will or resol
 
 “Austerities performed with deluded notions (by the superstitious and the ignorant), and employing prohibited methods (self-mortification and self-torture) and to ruin others (Kshudhra-Puuja-s), are of Thaamasik nature.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mUdagrAhENAthmanO yath pIdayA kriyathE thapa: \|  
+> parasyothsAdhanArtham vA thath thAmasam udhAhrutham \|\| 17.19
+
+**Word-by-word meanings:** mUdagrAhENa – due to the staunch desire of foolish persons; pIdayA – to torture the self; parasya uthsAdhanArtham vA – to torture others; yath thapa: kriyathE – the penance which is practiced; thath – that penance; thAmasam udhAhrutham – is said to be caused by thamO guNam (ignorance).
+
+**Translation:** The penance which is practiced by foolish persons due to their staunch desire, to torture the self and others, is said to be caused by thamO guNam (ignorance).
+</details>
 </details>
 
 </div>

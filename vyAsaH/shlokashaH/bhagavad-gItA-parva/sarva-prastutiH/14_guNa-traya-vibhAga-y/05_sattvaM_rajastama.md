@@ -233,6 +233,16 @@ The properties severally of Satvam, Rajas and Tamas, and the mode of their bindi
 
 (Self is Avyaya – never-perishing, never-disappearing. The three GuNa-s can only be known through their effects - goodness, passion and ignorance. The GuNa-s are not clearly manifest in the unevolved PrakRuthi, but can be clearly noticed in the transformed state of PrakRuthi as Mahath. The GuNa-s keep the Soul confined to the Body, making the Soul go through the Karma-Phalam, which is both good and bad).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sathvam rajas thama ithi guNA: prakruthi sambhavA: \|  
+> nibadhnanthi mahAbAhO dhEhE dhEhinam avyayam \|\| 14.5
+
+**Word-by-word meanings:** mahAbAhO – Oh mighty armed arjuna! sathvam raja: thama: ithi guNA: – these three qualities namely sathvam (goodness), rajas (passion) and thamas (ignorance); prakruthi sambhavA: – always united with matter; avyayam – one who (naturally) does not have the inferiority of being together with the qualities; dhEhinam – jIvAthmA who is dwelling in the body; dhEhE – in his body; nibadhnanthi – binding him.
+
+**Translation:** Oh mighty armed arjuna! These three qualities namely sathvam (goodness), rajas (passion) and thamas (ignorance) which are always united with matter are binding the jIvAthmA in his body, who (naturally) does not have the inferiority of being together with the qualities and is dwelling in the body.
+</details>
 </details>
 
 </div>

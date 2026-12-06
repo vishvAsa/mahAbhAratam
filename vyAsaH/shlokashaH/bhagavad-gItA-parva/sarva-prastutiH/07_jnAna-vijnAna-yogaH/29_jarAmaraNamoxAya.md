@@ -94,6 +94,16 @@ Those who seek and worship Me with this object have to know what Tad-brahma[^gov
 
 (As the SRuthi-s declare in KaTa-Upanishat 1-2-23 and Mundaka-Upanishat 3-2-3 that the Self can not be understood by instruction, or by intelligence or by hearing. Only that person can understand the Self and the Supreme-Self, whom Bhagavaan favors when a devotee is craving to be subservient to Bhagavaan Sri-Krishna - “नायम् आत्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन । यम् एवैष वृणुते तेन लभ्यस् तस्यैष आत्मा विवृणुते तनूं स्वाम् ॥“)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> jarAmaraNamOkshAya mAm ASrithya yathanthi yE \|  
+> thE brahma thadhvidhu: kruthsnam adhyAthmam karma chAkhilam \|\| 7.29
+
+**Word-by-word meanings:** jarA maraNa mOkshAya – to attain AthmAnubhava rUpa mOksha (liberation of self-enjoyment) after being relieved from six aspects of existence such as old age, death etc and eliminating the trace of connection to prakruthi (materialistic nature); mAm ASrithya – approaching me; yE yathanthi – those who try; thE – them; thath brahma – that which is known as brahma; kruthsnam adhyAthmam – and completely that which is known as adhyAthma; akilam karma cha – and all those which are known as karma; vidhu: – have to know
+
+**Translation:** Those who approach me to attain AthmAnubhava rUpa mOksha (liberation of self-enjoyment) after being relieved from six aspects of existence such as old age, death etc and eliminating the trace of connection to prakruthi (materialistic nature), have to know that which is known as brahma and completely that which is known as adhyAthma, and all those which are known as karma.
+</details>
 </details>
 
 </div>

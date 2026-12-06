@@ -50,6 +50,16 @@ Weapons have no power to cut (or inflict wounds on), nor fire power to consume, 
 
 “The Soul cannot be cut (cannot be killed by any weapon), cannot be burnt (by any kind of fire – Agni), cannot be wet (drowned by any amount of water) or cannot be dried (dehydrated to death). The Soul is Eternal (Nithya: - it will not perish, as the Soul is everlasting), all-pervading (sarva-gatha: - will permeate any and all bodies and is there in all bodies), immovable (achala) and primeval (sanaathana - has no beginning).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> achchEdhyO’yam adhAhyO’yam aklEdhyO’Soshya Eva cha \|  
+> nithya: sarva-gatha: sthANur achalO’yam sanAthana: \|\| 2.24
+
+**Word-by-word meanings:** ayam – this AthmA; achchEdhya: – cannot be cut; ayam – he; adhAhya: (cha) – also cannot be burnt; aklEdhya: (cha) – also cannot be dissolved; aSOshya: Eva cha – also cannot be withered; ayam – this AthmA; sarvagatha: – pervaded in all achEthana (insentient entities); nithya: – eternal (due to that reason); sthANu: – firmly fixed; achala: – cannot be moved; sanAthana: – ancient
+
+**Translation:** This AthmA cannot be cut, burnt, dissolved and withered; he has pervaded in all insentient entities, eternal, firmly fixed, cannot be moved and ancient.
+</details>
 </details>
 
 </div>

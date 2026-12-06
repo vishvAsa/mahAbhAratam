@@ -112,6 +112,16 @@ Balance of mind etc: Good and evil, are the outcome of man's motives in the mind
 
 (Non-attachment to anything and everything is what helps us in our pursuit of realizing Bhagavaan Sri-Krishna. Excessive attachment beyond what the scriptures permit towards children, spouse, home and all such things, will lead us to re-birth-&-death).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> asakthir anabhishvanga: puthra dhAra gruhAdhishu \|  
+> nithyam cha sama chiththathvam ishtAnishtOpapaththishu \|\| 13.9
+
+**Word-by-word meanings:** asakthi: – not having attachment (in matters other than the soul); puthra dhAra gruhAdhishu – towards wife, children, house etc; anabhishvanga: – being free from attachment; ishta anishta upapaththishu – when attaining desirable or undesirable objects; nithyam – always; samachiththathvam cha – being free from elation or dejection
+
+**Translation:** … not having attachment (in matters other than the soul), being free from attachment towards wife, children, house etc, always being free from elation or dejection when attaining desirable or undesirable objects …
+</details>
 </details>
 
 </div>

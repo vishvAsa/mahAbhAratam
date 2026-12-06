@@ -105,6 +105,16 @@ State=That which is reached (padam)=Goal=Myself. By doing all works (in the mann
 
 (Absolute Surrender to Bhagavaan Sri-Krishna includes the three Thyaaga-s – KarthRuthva-thyaaga, Svaruupa-thyaaga and Phala-thyaaga. Padham is that which has to be attained – the Parama-Padham – the Supreme place to be attained, Sri-VaikunTam. The greatest blessing for all of us, is that our Supreme Lord Sriman-Narayana is very magnanimous to accept even the Kaamya-Karma-s, if only we can do them as an offering to Him, saying Karma-phalam sarvam Sri Krishna-arpaNam-asthu).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarva karmANyapi sadhA kurvANO madhvyapASraya: \|  
+> math prasAdhAdh avApnOthi SASvatham padham avyayam \|\| 18.56
+
+**Word-by-word meanings:** sarva karmANi api – all kAmya karma (actions with expectation for results); madhvyapASraya: – submitting the doership etc towards me; sadhA kurvANa: – one who always performs; math prasAdhAth – by my grace; SASvatham – eternally present; avyayam – imperishable; padham – me, the goal; avApnOthi – will attain.
+
+**Translation:** One who always performs all kAmya karma (actions with expectation for results), submitting the doership etc towards me, will attain me, the eternally present, imperishable goal, by my grace.
+</details>
 </details>
 
 </div>

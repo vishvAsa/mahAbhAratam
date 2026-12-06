@@ -147,6 +147,16 @@ The sloka युक्ताहारविहारस्य is teaching about 
 
 (Karma-Yoga is not for that person who over-does everything, be it eating, or not eating, be it sleeping, or keeping awake, be it recreation or no-recreation, be it work or no-work at all. Everything should be appropriate, in moderation and in accordance with Varna-aaSrama Dharma-s. This is the best advice from Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nAthyaSnathas thu yOgO’sthi na chaikAntham anaSnatha: \|  
+> na chAthisvapnaSeelasya jAgrathO naiva chArjuna \|\| 6.16
+
+**Word-by-word meanings:** arjuna – Oh arjuna! athyaSnatha: thu – one who eats too much; yOga: – practice of yOga; na asthi – does not occur; EkAntham – too; anaSnatha: cha – one who eats little; na – practice of yOga does not occur; athi svapna seelasya cha – for one who sleeps too much; na – practice of yOga does not occur; jAgratha cha – for one who is always awake; na Eva – practice of yOga does not occur.
+
+**Translation:** Oh arjuna! The practice of yOga does not occur in one who eats too much or one who eats too little; it does not occur in one who sleeps too much or one who is always awake as well.
+</details>
 </details>
 
 </div>

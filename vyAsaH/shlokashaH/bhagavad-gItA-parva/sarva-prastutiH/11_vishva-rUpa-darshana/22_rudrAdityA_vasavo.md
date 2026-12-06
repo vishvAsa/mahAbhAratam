@@ -86,6 +86,17 @@ The Ushmapas belong to the Piṭris, as the Śruti says: ‘Verily are the Ushma
 
 (the 11 Rudhra-s are: Hara, Bahuruupa, Thrayambaka, Aparaajitha, VRushaakapi, Sambhu, Kapardhi, Raivatha, MRuga-vyaaDha, Sarva and Kapaali – there may be some variations in these names in some PuraaNas; & the 12 Aadhithya-s -Adhithi’s Children through KaSyapa-Prajaapathi are: Dhaatha, Mithra, Aaryamaa, Indhra, VaruNa, AmSa, Bhaga, Vivasvaan, Puusha, Savitha, Thavshta and VishNu; & the 8 Vasu-s are: Dhara, DhRuva, Soma, Ahaha, Anila, Anala (Agni), Prathyuusha and Prabhaasa; & the 12 SaaDhya-s, born of Dhaksha’s daughter SaaDhya are: Mana, Anumanthaa, PraaNa, Nara, NaaraayaNa, VRuDhdhi, Thapa, Haya, Hamsa, Dharma, Vibhu and Prabhu; & the 10 ViSve-dhevatha-s, born of Daksha’s daughter ViSva and Yama-Dharma-Raaja are: Krathu, Dhaksha, Vasu, Sathya, Kaala, Kaama, Dhurii, Lochana, Aarthrava, Puruurava; & the 2 ASwini dhevathas born of horse-like Usha (Dhvaasthrii) and Sun-god Savith, are Naasathyan and Thasran; & Maruth-s got the name from Don’t Cry – maa-rudh – Indhra shouted at them not to cry, as he was cutting the fetus of Dhithi in her womb into 49 pieces; & Some GanDharva-s are Haahaa, Huuhuu etc.., Kubera is the king of Yaksha-s; Prahlaadha’s son Virochana etc.., are Asura-s and Sage Kapila etc…, are known as SiDhdha-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> rudhrAdhithyA vasavO yE cha sAdhyA viSvE’Svinau maruthaS chOshmapAS cha \|  
+> gandharva yakshAsura sidhdhasanghA: vIkshanthE thvAm vismithAS chaiva sarvE \|\| 11.22
+
+**Word-by-word meanings:** rudhrAdhithyA: – (eleven) rudhras, (twelve) Adhithyas; vasava – (eight) vasus; yE cha viSvE sAdhyA: – all those sAdhya dhEvas; aSvinau – (two) aSvinI dhEvas; marutha: cha – (forty nine) maruthas; UshmapA: cha – pithrus (ancestors); gandharva yaksha asura sidhdha sanghA: – groups of gandharvas, yakshas, asuras and sidhdhas; sarvE chaiva – all of them; vismithA: – being astonished; thvAm – you; vIkshanthE – are seeing.
+
+
+**Translation:** All of them such as (eleven) rudhras, (twelve) Adhithyas, (eight) vasus, all those sAdhya dhEvas, (two) aSvinI dhEvas, (forty nine) maruthas, pithrus (ancestors), groups of gandharvas, yakshas, asuras and sidhdhas are seeing you with astonishment.
+</details>
 </details>
 
 </div>

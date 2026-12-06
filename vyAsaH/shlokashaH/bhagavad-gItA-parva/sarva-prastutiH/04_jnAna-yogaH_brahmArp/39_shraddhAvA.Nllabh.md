@@ -199,6 +199,16 @@ Receiving knowledge by instruction, (see verse 34 ante), growing more and more d
 
 “That person who is endowed with faith and who is intent on the Jnaana (with a focused mind on Karma-Yoga) and who maintains a strict sense-control, will obtain that mature Knowledge called Jnaana. Having obtained that Jnaana, that person attains the supreme peace, in no time (will reach Parama-Padham – Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SradhdhAvAn labhathE gyAnam thathpara: samyathEndhriya: \|  
+> gyAnam labdhvA parAm SAnthim achirENAdhigachchathi \|\| 4.39
+
+**Word-by-word meanings:** SradhdhAvAn – one who is faithful (in nurturing Athma gyAnam (knowledge about self)); thathpara: – being fully focussed in that; samyathEndhriya: – controlling his senses (from other aspects); gyAnam labhathE – will soon acquire (as previously mentioned, fully ripened) knowledge about self. gyAnam – that Athma gyAnam; labhdhvA – having acquired achirENa – soon; parAm SAnthim – supreme peace (which is focussed on enjoying self, being freed from worldly enjoyment); adhigachchathi – attains.
+
+**Translation:** One who is faithful (in nurturing Athma gyAnam (knowledge about self)), being fully focussed in that, controlling his senses (from other aspects) will soon acquire (as previously mentioned, fully ripened) knowledge about self. Having acquired that Athma gyAnam, soon he attains supreme peace (which is focussed on enjoying self, being freed from worldly enjoyment).
+</details>
 </details>
 
 </div>

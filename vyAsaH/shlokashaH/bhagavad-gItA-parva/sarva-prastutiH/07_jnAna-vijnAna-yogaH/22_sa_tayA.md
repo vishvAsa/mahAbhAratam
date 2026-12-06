@@ -141,6 +141,17 @@ When the votary is engaged in his worship of Indra etc., he is, indeed, ignorant
 
 (Even if those devotees are praying to other gods expecting some material benefits, it is only the Supreme Lord Sri-Krishna, who fulfills all those desires of all those devotees of all the other gods. The Supreme Lord Sri-Krishna sanctions and the 330 Million gods will only pass on those sanctioned benefits to their devotees. If the Supreme Lord Sri-Krishna does not grant those benefits, no god or goddess have the power to grant those desires of their devotees).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sa thayA SradhdhayA yukthas thasyArAdhanam IhathE \|  
+> labhathE cha thatha: kAmAn mayaiva vihithAn hi thAn \|\| 7.22
+
+**Word-by-word meanings:** sa: – that devotee of dhEvathAnthara (other dhEvathA); thayA SradhdhayA yuktha: – with that faith; thasya – for that dhEvathA; ArAdhanam IhathE – tries to worship; mayA Eva hi vihithAn – only by my sanction; thAn kAmAn – those materials which he desires; labhathE cha – also attains.
+
+
+**Translation:** With that faith, that devotee of dhEvathAnthara (other dhEvathA) tries to worship that dhEvathA; he also attains those materials which he desires only by my sanction.
+</details>
 </details>
 
 </div>

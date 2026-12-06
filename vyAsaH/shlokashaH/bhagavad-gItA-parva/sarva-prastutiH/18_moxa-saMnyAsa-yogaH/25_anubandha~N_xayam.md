@@ -174,6 +174,16 @@ A work done in such a heedless manner, from delusion (moha) or ignorance of the 
 
 (Injury is pain caused to other living entities – humans and / or animals, while doing that kind of work. Capacity is individual limitations to do and complete that job as it was expected to be done. Delusion is to forget the Agency of the Supreme Lord Sriman-Narayana while doing that act, and also thinking that the body is the Soul).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anubandham kshayam himsAm anavEkshya cha paurusham \|  
+> mOhAdhArabhyathE karma yath thath thAmasam ucyhathE \|\| 18.25
+
+**Word-by-word meanings:** yath karmam – The karma; anubandham – the sorrow which follows; kshayam – loss of wealth; himsAm – suffering [it causes] to creatures; paurusham cha – (self’s) ability to accomplish the task; anavEkshya – without analyzing; mOhAth – without knowing (that bhagavAn is the controller); ArabhyathE – commenced; thath – that karma; thAmasam uchyathE – is said to be thAmasa karma.
+
+**Translation:** The karma which is commenced without analysing the sorrow which follows, the loss of wealth, suffering [it causes] to creatures and (self’s) ability to accomplish the task, and without knowing (that bhagavAn is the controller), is said to be thAmasa karma.
+</details>
 </details>
 
 </div>

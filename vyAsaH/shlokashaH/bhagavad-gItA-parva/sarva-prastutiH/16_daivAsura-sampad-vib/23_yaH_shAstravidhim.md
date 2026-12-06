@@ -237,6 +237,16 @@ Vedas are My Mandates. Whoso abandons them and drifts in the way his unlicensed 
 
 (such demoniac people cannot attain the Supreme Abode, Sri-VaikunTam, to serve Bhagavaan Sri-Krishna nor enjoy the Brahma-anubhavam, but will be born again and again. The only way to get out of these repeated Births-&-Deaths is to practice one of the 32-Brahma-Vidhya-s after proper UpadheSam from an Aachaarya or to undergo and adopt SaraNaagathi as a guaranteed path to Salvation, after this life. Some Vedha-Saakha-s are: Rig-Vedha has Saakala and Saankhyaayana Saakha-s; Aithareya and KauSiithaki AaraNyaka-s and Aithareya and KauSiithaki BraahmaNa-s. Yajur-Vedha has Thaiththiriiya, MaithraayaNiiya, KaNva and MaaDhyandhina Saakha-s; Thaiththiriiya, BRuhadhaaraNyaka and MythraayaNiiya AaraNyaka-s and Thaiththiriiya, KaNva-SathapaTha and MaDhyandhina-SathapaTha BraahmaNa-s. Saama-Vedha has RaaNaayaNiiya, Jaiminiiya and Gauthama Saakha-s and Thaalavakra, PanchavimSa, VamSa, AarSeya, SadhvimSa, Chaandhogya, Manthra, Dhaivatha, Jaiminiiya, Samvidhana and Sahithopanishat BraahmaNa-s. ATharva-Vedha has Saunaka and Pippalaadha Saakha-s and GopaTha Braahmana).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ya: SAsthravidhim uthsrujya varthathE kAmakAratha: \|  
+> na sa sidhdhim avApnOthi na sukham na parAm gathim \|\| 16.23
+
+**Word-by-word meanings:** ya: – One who; SAsthra vidhim – my orders of vEdham; uthsrujya – discarding; kAma kAratha: varthathE – acting on his own desire; sa: – he; sidhdhim – any goal such as birth in heaven etc in his next birth; na avApnOthi – does not attain; sukham na (avApnOthi) – he does not attain happiness in this birth as well; parAm gathim na (avApnOthi) – he does not attain the ultimate goal (of attaining me) as well.
+
+**Translation:** One who is acting on his own desire, discarding my orders of vEdham, does not attain any goal such as birth in heaven etc in his next birth. He does not attain happiness in this birth as well. He does not attain the ultimate goal (of attaining me) as well.
+</details>
 </details>
 
 </div>

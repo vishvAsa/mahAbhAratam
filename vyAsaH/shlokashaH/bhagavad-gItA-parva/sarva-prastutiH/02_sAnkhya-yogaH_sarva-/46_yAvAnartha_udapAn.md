@@ -155,6 +155,16 @@ What is wanted then for the satva-abiding moksha-aspirant is this :—
 
 (Just as a person can drink only a little water to quench the thirst, even though there is a reservoir of water that is getting flooded on all sides, so too, a person interested in Salvation, should only go to those sections of the Vedha-s that are needed for Salvation, like the Uththara-miimaamsa - the Jnaana-kaanda - the Upanishath-s, and not what all is there in the Vedha-s, like the Karma-kaanda etc.., that leads to rebirth ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yAvAn artha udhapAnE sarvatha: sampluthOdhakE \|  
+> thAvAn sarvEshu vEdhEshu brAhmaNasya vijAnatha: \|\| 2.46
+
+**Word-by-word meanings:** sarvatha: sampluthOdhakE udhapAnE – in reservoir which is filled with water on all sides (For the one who desires to use the water); yAvAn artha: – whatever amount of water that is required for him; thAvAn (yathA upAdhIyathE) – like how only that much is accepted; (thathA – similarly); sarvEshu vEdhEshu – in all of vEdhams; brAhmaNasya – being a vaidhika [follower of vEdhas]; vijAnatha: – for the wise mumukshu (one who is desirous of mOksham); yAvAn (Eva upAdhEya:) – that which is required (as means for mOksham) is accepted [Implies that all aspects of vEdhas need not be accepted and pursued by mumukshus].
+
+**Translation:** For the one who desires to use some water, only that much is accepted from a reservoir which is filled with water on all sides. Similarly, for a wise mumukshu (one who is desirous of mOksham), though being a vaidhika [follower of vEdhas], in all of vEdhams, only that which is required (as means for mOksham) is accepted [Implies that all aspects of vEdhas need not be accepted and pursued by mumukshus].
+</details>
 </details>
 
 </div>

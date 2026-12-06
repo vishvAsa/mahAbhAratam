@@ -240,6 +240,17 @@ That, this Thou art, I understand; i. e., Thou, the Ornament of the Yadu-race, h
 
 (Mundaka-Upanishat 1-1-4 says that the Supreme Imperishable Person Sriman-Naaraayana is the only one to be realized: “द्वे विद्ये वेदितव्ये इति ह स्म यद् ब्रह्म-विदो वदन्ति परा चैवापरा च“. The Thaiththiriiya-AaraNyaka 3-12-7 says that the Supreme Lord Sriman-Naaraayana alone is the Purusha to be realized, who is blazing like a Sun, who is beyond all the dark matter - Thamas - “वेदाहम् एतं पुरुषं महान्तम् आदित्य-वर्णं तमसः परस्तात्”; and the Mundaka-Upanishat 3-2-8 glorifies the same Supreme Lord Sriman-Naaraayana as “…. परात् परं पुरुषम् उपैति दिव्यम्“. That Parama-Purusha is Immutable, without any change in His Swaruupa, GuNa, Vibhava, AiSwarya etc.., ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thvam aksharam paramam vEdhithavyam thvam asya viSvasya param nidhAnam \|  
+> thvam avyaya: SASvatha dharmagopthA sanAthanas thvam purushO mathO mE \|\| 11.18
+
+**Word-by-word meanings:** vEdhithavyam paramam aksharam – You are to be known as the supreme aksharam (imperishable) as pronounced in upanishaths; asya viSvasya – for this world; param nidhAnam – you are the shelter; thvam – you; avyaya: – indestructible (in all manners); thvam – you; SASvatha dharma gOpthA – protector of the eternal vaidhika dharmam; thvam – you; sanAthana purusha – the primordial lord (who is pronounced in upanishaths); thvam – you; mE matha: – are understood by me (in this way).
+
+
+**Translation:** You are to be known as the supreme aksharam (imperishable) as pronounced in upanishaths; you are the shelter for this world; you are indestructible; you are the protector of the eternal vaidhika dharmam; you are the primordial lord (who is pronounced in upanishaths); you are understood by me (in this way).
+</details>
 </details>
 
 </div>

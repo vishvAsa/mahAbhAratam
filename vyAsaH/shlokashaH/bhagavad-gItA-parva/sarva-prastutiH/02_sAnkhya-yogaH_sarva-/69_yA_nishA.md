@@ -153,6 +153,16 @@ What understanding—which occupies itself with sensuous delights, sound etc.,�
 
 “When all human beings are asleep (in Thamo-GuNa – being in the dark with respect to the Soul, like in the night), the Yogi (samyami, with senses completely under his control) is awake. When all others are awake (engaged in mundane material activities - eating, sleeping, defending and mating), that will be a night for a realized-Soul (Muni) who is able to see (the uselessness of material possessions and associated misery).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yA niSA sarvabhUthAnAm thasyAm jAgarthi samyamI \|  
+> yasyAm jAgrathi bhUthAni sA niSA paSyathO munE: \|\| 2.69
+
+**Word-by-word meanings:** yA – that knowledge about self; sarvabhUthAnAm – for all creatures; niSA – dark like in the night; thasyAm – in context of such knowledge; samyamI – gyAna yOgi who controlled his sensory organs; jAgarthi – staying awake (experiencing the self); yasyAm – in the knowledge relating to worldly pleasures; bhUthAni – creatures; jAgrathi – staying awake (enjoying those worldly pleasures) and shining; sA – that knowledge; paSyatha: – seeing the self; munE: – for the gyAna yOgi who meditates upon it; niSA – dark like night
+
+**Translation:** That knowledge about self which is dark like in the night for all creatures, in such knowledge, the gyAna yOgi who controlled his sensory organs is staying awake (experiencing the self) [like in the day]; that knowledge relating to worldly pleasures in which all creatures are staying awake (enjoying those worldly pleasures) and shining [like in the day], for the gyAna yOgi who meditates seeing the self, it is dark like in the night.
+</details>
 </details>
 
 </div>

@@ -141,6 +141,16 @@ Matter in union with Soul, perpetuating from item immemorial,—evolved as body 
 
 “Know that both PrakRuthi (the Muula-PrakRuthi with 5 elements – Earth, Water, Fire, Wind and Ether) and the Purusha (the Self) have No beginning. Also know that all modifications (like desires, hatred, jealousy etc.., that lead to bondage and repeated births in samsaara) and all the different attributes (GuNa-s, like modesty, absence of ego, ahimsa etc…, lead a person to Salvation - liberation from the repeated cycles of births-&-deaths) are born of PrakRuthi.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> prakruthim purusham chaiva vidhdhyanAdhI ubhAvapi \|  
+> vikArAmS cha guNAmS chaiva vidhdhi prakruthisambhavAn \|\| 13.19
+
+**Word-by-word meanings:** prakruthim cha – mUla prakruthi (primordial matter); purusham api ubhau Eva – and the jIvAthmA (soul), both; anAdhI vidhdhi – know them to be together since time immemorial; vikArAn cha – changes (such as liking, hatred etc which are the cause for bondage in this samsAram); guNAn cha Eva – and the qualities (such as amAnithvam etc which are the cause for liberation), both; prakruthi sambhavAn vidhdhi – know them to be born in this material realm.
+
+**Translation:** Know that both the mUla prakruthi (primordial matter) and the jIvAthmA (soul), have been together since time immemorial; know that both the changes (such as liking, hatred etc which are the cause for bondage in this samsAram) and the qualities (such as amAnithvam etc which are the cause for liberation), are born in this material realm.
+</details>
 </details>
 
 </div>

@@ -150,6 +150,18 @@ Arjuna asked: “O Prabhu! (Bhagavaan Sri-Krishna) What are the characteristics 
 
 (What are the distinguishing features of a person who went beyond the three GuNa-s and how did that person attain that state? How to identify such persons? What will they speak, eat, sleep, pray, do, don’t do and how did they cross the three GuNas?).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> kair lingais thri guNAn EthAn athIthO bhavathi prabhO \|  
+> kimAchAra: katham chaithAms thrIn guNAn athivarthathE \|\| 14.21
+
+**Word-by-word meanings:** arjuna uvAcha – arjuna spoke; prabhO! – My lord! EthAn thri guNAn athItha: – one who has transcended these three qualities; kai: lingai: bhavathi – what internal identity does he have? kim AchAra: (bhavathi) – what external conduct does he have? EthAn thrIn guNAn cha – these three qualities; katham athivarthathE – how does he transcend?
+
+
+**Translation:** arjuna spoke – My lord! What are the internal identity and external conduct of the one who has transcended these three qualities? How does he transcend these three qualities?
+</details>
 </details>
 
 </div>

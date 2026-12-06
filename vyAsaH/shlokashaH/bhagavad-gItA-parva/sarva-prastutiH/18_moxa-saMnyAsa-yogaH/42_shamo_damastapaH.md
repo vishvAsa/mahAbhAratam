@@ -224,6 +224,16 @@ Such are the duties proper to a Brāhmaṇa.
 
 (It is very difficult to come across a True BraahmaNa with the qualifications Bhagavaan Sri-Krishna has mentioned in this verse. Other Vedhic Scriptures mention of 6 other qualities that makes one a true BraahmaNa – aDhyayanam, aDhyaapakam, yajanam, yaajanam, dhaanam and prathigRuhiithvam. Aasthikyam is the most important virtue of a BraahmaNa, and that is to maintain Absolute Faith in the teachings of Vedha-s and Vedhic Scriptures that taught the following Eight principles: 1: The Supreme Lord Sriman-Narayana is Para-Brahma, Para-Vaasudheva, Sri-Krishna; 2: He is the embodiment of Infinite number of KalyaaNa-GuNa-s and that He alone is Shaad-GuNya-Pari-puurNa – Jnaana, Bala, AiSwarya, Viirya, Sakthi, Theja, etc…,; 3: He does not have even a trace of any Evil – dhosha; 4: Vedhas’ and Vedhaantha’s only purpose is to know That Supreme-Lord Sriman-Narayana and that He can be understood only through Vedha-s and Vedhaantha; 5: He alone is the sole cause and foundation of the countless number of Universes; 6: that He alone is the actuator – Pravarthaka of all; 7: All Vedhic actions are different forms of His worship and 8: He alone can confer all the 4 PurushaarThas – Dharma, ArTha, Kaama and Moksha, when devotees worship Him through the Vedhic-Karmas. All these 8 statements are very clearly explained in Bhagavad-Gita:15-15 – “वेदैश् च सर्वैर् अहम् एव वेद्यो - वेदान्त-कृद् वेद-विद् एव चाहम् ॥; 10-8 “अहं सर्वस्य प्रभवो - मत्तः सर्वं प्रवर्तते । “; 7-7 “ मत्तः परतरं नान्यत् किञ्चिद् अस्ति धनञ्जय । मयि सर्वम् इदं प्रोतं - सूत्रे मणि-गणा इव ॥“; 5-29 “ भोक्तारं यज्ञ-तपसां - सर्व-लोक-महेश्वरम् ।“; 18-46 “यतः प्रवृत्तिर् भूतानां - येन सर्वम् इदं ततम् । स्व-कर्मणा तम् अभ्यर्च्य - सिद्धिं विन्दति मानवः ॥“ and 10-3 “ यो माम् अजम् अनादिं च - वेत्ति लोक-महेश्वरम् .. ।“ etc.., ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SamO dhamas thapa: Saucham kshAnthir Arjavam Eva cha \|  
+> gyAnam vigyAnam Asthikyam brahmakarma svabhAvajam \|\| 18.42
+
+**Word-by-word meanings:** Sama: – controlling the external senses; dhama: – controlling the mind; thapa: – applying austerity for the body as ordained in SAsthram; Saucham – acquiring the ability to engage in activities ordained in SAsthram; kshAnthi: – being undisturbed when troubled by others; Arjavam – being harmonious towards others in one’s mind, body and speech; gyAnam – knowing truly about the supreme lord and other principles; vigyAnam – knowing the distinguished features of supreme lord; Asthikyam – having total faith in whatever is explained by vEdham to be truth; svabhAvajam – acquired by [birth based on] previous karma; brahmam karma – are the activities for brAhmaNa.
+
+**Translation:** Controlling the external senses, controlling the mind, applying austerity for the body as ordained in SAsthram, acquiring the ability to engage in activities ordained in SAsthram, being undisturbed when troubled by others, being harmonious towards others in one’s mind, body and speech, knowing truly about the supreme lord and other principles, knowing the distinguished features of supreme lord, having total faith in whatever is explained by vEdham to be truth, are the activities for brAhmaNa which are acquired by [birth based on] previous karma.
+</details>
 </details>
 
 </div>

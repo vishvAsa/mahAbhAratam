@@ -240,6 +240,16 @@ There is, further, another distinguishing characteristic of My worshippers :—
 
 (Those who undergo SaraNaagathi at the Holy Feet of Bhagavaan Sri-Krishna, will reach the Supreme world, Sri-VaikunTam, the only one world, going where the Souls will never return to these worlds of mortals. All other Souls who go to the worlds of Gods, Mane-s and Bhuutha-s, must return to the mortal world after enjoying there for a very limited time, however long or short that may be. Animals and plants cannot get Salvation in those births (exceptions can be Gajendhra etc.., ) and when the Souls get the bodies of gods and humans, they have to go through endless cycles of Births-&-Deaths, until they attain Salvation either through pure Bhakthi-Yoga or SaraNaagathi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yAnthi dhEvavrathA dhEvAn pithrUn yAnthi pithruvrathA: \|  
+> bhUthAni yAnthi bhUthEjyA yAnthi madhyAjinO’pi mAm \|\| 9.25
+
+**Word-by-word meanings:** dhEvavrathA – those who have vowed “we will perform yagya towards dhEvas (celestial beings such as indhra et al)”; dhEvAn – dhEvas; yAnthi – attain; pithruvrathA – those who have vowed “we will perform yagya towards pithrus (ancestors)”; pithrUn – pithrus; yAnthi – attain; bhUthEjyA – those who have vowed “we will perform yagya towards bhUthams (spirits)”; bhUthAni – those bhUthams; yAnthi – attain; madhyAjina api – those who worship me (through those yagyas); mAm yAnthi – attain me.
+
+**Translation:** Those who have vowed “we will perform yagya towards dhEvas (celestial beings such as indhra et al)” attain dhEvas; those who have vowed “we will perform yagya towards pithrus (ancestors)” attain pithrus; those who have vowed “we will perform yagya towards bhUthams (spirits)” attain those bhUthams; those who worship me (through those yagyas) attain me.
+</details>
 </details>
 
 </div>

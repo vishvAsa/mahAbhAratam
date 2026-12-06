@@ -115,6 +115,16 @@ Kandarpa = (Manmatha) = the cause of, or motive for, progeny.[^gov_10_28_1] Sarp
 
 “Among all the weapons, I am the Vajra (Thunderbolt, specially made to kill the Asura - VRuthra, from the bones of a Great Maharshi - DhaDhiichi). Among the cows, I am KaamaDhuk (the celestial cow that can fulfill any and all desires of one and all). I am Kandharpa, the cause of all progeny (Cupid, ManmaTha, son of Lord Sriman-Narayana, reborn as Sri-Krishna’s son Pradhyumna and husband of Rathii-dhevi) and among the serpents, I am Vaasuki (used as a churning rope during Kshiira-Saagara-MaDhanam. Sarpa-s are single-headed whereas Naaga-s are multiple-headed snakes).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> AyudhAnAm aham vajram dhEnUnAm asmi kAmadhuk \|  
+> prajanaS chAsmi kandharpa: sarpANAm asmi vAsuki: \|\| 10.28
+
+**Word-by-word meanings:** AyudhAnAm – among the weapons; aham vajram asmi – I am vajra; dhEnUnAm – among cows kAmadhuk asmi – I am kAmadhEnu; prajana – procreator kandharpa cha asmi – I am the manmatha (cupid); sarpANAm – among one-headed snakes; vAsuki asmi – I am vAsuki.
+
+**Translation:** Among the weapons, I am vajra; among cows, I am kAmadhEnu. I am manmatha, the cause for procreation and I am vAsuki among one-headed snakes.
+</details>
 </details>
 
 </div>

@@ -98,6 +98,17 @@ Brahm (or soul) is described as that which is the High Goal or Aim of knowledge,
 
 (Perfection can only be attained in meditation through the diligent practice of Karma-Yoga, every day and every minute, until the last breath. This way, all Souls attain the Super-Soul - Para-Brahma, Bhagavaan Sri-Krishna, Para-Vaasudheva – the Supreme Lord Sriman-Narayana, in Sri-VaikunTam, as soon as all sins are wiped out by Him).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sidhdhim prApthO yathA brahma thathApnOthi nibOdha mE \|  
+> samAsEnaiva kaunthEya nishtA gyAnasya yA parA \|\| 18.50
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! sidhdhim prAptha: – one who attained the firm state of dhyAna; yathA brahma ApnOthi – with the means with which one attainsself-realisation which is known as brahma; thathA – that means; samAsEna – briefly; mE nibOdha – listen from me; (the nature of such brahma is) yA gyAnasya parA nishtA: – that brahma is the ultimate goal of gyAna (knowledge) which is in the form of dhyAna (meditation).
+
+
+**Translation:** Oh son of kunthI! Briefly listen from me the means with which one who attains the firm state of dhyAna, attains self-realisation which is known as brahma; that brahma is the ultimate goal of gyAna (knowledge) which is in the form of dhyAna (meditation).
+</details>
 </details>
 
 </div>

@@ -93,6 +93,16 @@ Why expatiate on this topic?
 
 (Bhagavaan Sri-Krishna’s Cosmic-Form / ViSva-Ruupam never seen before)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thachcha samsmruthya samsmruthya rUpam adhyadhbhutham harE: \|  
+> vismayO mE mahAn rAjan hrushyAmi cha puna: puna: \|\| 18.77
+
+**Word-by-word meanings:** rAjan – Oh king dhritharAshtra! harE: thath adhbhutham rUpam – krishNa’s amazing universal form; samsruthya samsruthya cha – thinking about it everytime; mE – for me; mahAn vismaya: – great amazement (occurs); puna: puna: hrushyAmi cha – I become very blissful again and again.
+
+**Translation:** Oh king dhritharAshtra! Everytime I think about krishNa’s amazing universal form, great amazement occurs for me; I become very blissful again and again.
+</details>
 </details>
 
 </div>

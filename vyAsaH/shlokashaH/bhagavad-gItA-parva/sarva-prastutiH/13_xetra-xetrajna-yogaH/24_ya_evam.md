@@ -139,6 +139,16 @@ Never born again=will never get into the company of matter ; meaning that at the
 
 The Pancha-Bhuutha-s in PrakRuthi are: PRuthivi (earth), Aapa: (water), Theja: (fire), Vaayu: (air) and AakaaSa (ether) and their corresponding 5 Thanmaathra-s are: GanDha (smell), Rasa (taste), Ruupa (form), SparSa (touch), Sabdha (sound) and these Thanmaathra-s are experienced by the 5 Jnaana-indhriya-s - sense-organs: GhraaNa (nose), Jihva (tongue), Chakshu: (eyes), Thvak (skin) and Srothra (ears).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ya Enam vEththi purusham prakruthim cha guNai: saha \|  
+> sarvathA varthamAnO’pi na sa bhUyO’bhijAyathE \|\| 13.23
+
+**Word-by-word meanings:** Enam purusham – this jIvAthmA (soul) who was explained previously; prakruthim cha – and the prakruthi (matter); guNai: saha – with the qualities such as sathvam, rajas and thamas; ya vEththi – one who knows truly sa: – he; sarvathA varthamAna: api – though bound in any body such as dhEva (celestial), manushya (human), thiryak (animal) or sthAvara (plant); bhUya: na abhijAyathE – will not be born again.
+
+**Translation:** One who knows truly this jIvAthmA (soul) who was explained previously and the prakruthi (matter) with the qualities such as sathvam, rajas and thamas, though bound in any body such as dhEva (celestial), manushya (human), thiryak (animal) or sthAvara (plant), will not be born again.
+</details>
 </details>
 
 </div>

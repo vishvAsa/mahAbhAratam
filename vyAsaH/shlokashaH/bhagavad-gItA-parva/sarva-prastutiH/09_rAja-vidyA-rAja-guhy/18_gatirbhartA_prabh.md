@@ -263,6 +263,16 @@ Avyayam bījam = The Imperishable Seed, the Exhaustless Cause, wherever found.
 
 (The Supreme Lord Sriman-Narayana is the SRushti, SThithi and Laya KaaraNa – He becomes Brahma, He becomes Vishnu and He becomes Rudhra, and the multitudes of gods headed by Indhra, as the Narayana-Upanishat says: “aTha Purusho ha vai NaaraayaNo'-kaamayatha prajaa: sRujeyethi – NaaraayaNaath praaNo jaayathe - mana: sarvendhriyaaNi cha – kham-vaayur-jyothiraapa: pRuThivi viSvasya DhaariNii - NaaraayaNaath Brahmaa jaayathe – NaaraayaNaath Rudhro jaayathe – NaaraayaNaath Indhro jaayathe - NaaraayaNaath Prajaapathaya: prajaayanthe – NaaraayaNaath dhvaadhaSa-Aadhithyaa Rudhraa Vasava: sarvaaNi cha Chandhaamsi – NaaraayaNaath-eva samuthpadhyanthe – NaaraayaNaath pravarthanthe - NaaraayaNe praliiyanthe - ya evam vedha - ithy-Upanisath)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> gathir bharthA prabhu: sAkshI nivAsa: SaraNam suhruth \|  
+> prabhava: praLaya: sthAnam nidhAnam bhIjam avyayam \|\| 9.18
+
+**Word-by-word meanings:** (asya jagatha – for the residents of this world); gathi – the goal; bharthA – the chEthana (sentient being) who is the substratum; prabhu – the chEthana who controls; sAkshi – the chEthana who witnesses; nivAsa – residence etc where everyone resides; SaraNam – the chEthana who provides the necessities and removes the unwanted aspects; suhruth – the chEthana who desires for the well-being; prabhava praLaya sthAnam – the abode of creation and dissolution; nidhAnam – appearing from this world and submerging into it; avyayam bhIjam – the imperishable seed (for this world)(aham Eva – I am only).
+
+**Translation:** (I am only the) goal, chEthana (sentient being) who is the substratum, chEthana who controls, chEthana who witnesses, residence etc where everyone resides, chEthana who provides the necessities and removes the unwanted aspects, chEthana who desires for the well-being, abode of creation and dissolution, appearing from this world and submerging into it and imperishable seed for the residents of this world.
+</details>
 </details>
 
 </div>

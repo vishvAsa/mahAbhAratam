@@ -444,6 +444,16 @@ The din rent the hearts of Dhṛitarāshtra's men, filled the earth below and th
 
 That blaring sound of the Sankha-s reverberating through the earth and the sky, tore apart the hearts of all the hundred sons of DhRutharaashtra (all the hundred sons of DhRutharaashtra and GaanDhaari – the Kaurava-s are destined to die in the hands of Bhiima in this Kurukshethra war).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sa gOshO dhArtharAshtrANAm hrudhayAni vyadhArayatha \|  
+> nabhaScha pruthivIm chaiva thumulO vyanunAdhayan \|\| 1.19
+
+**Word-by-word meanings:** nabha: cha – the sky; pruthivIm cha Eva – and the whole earth; vyanunAdhyan – that which made them filled; thumula: sagOsha: – the sound of the conches which were blown together; dhArtharAshtrANAm – the sons of dhrutharAshtra; hrudhayAni – (their) hearts; vyadhArayath – broke them.
+
+**Translation:** The sound of the conches blown together that filled the sky and the entire earth, broke the hearts of the sons of dhrutharAshtra.
+</details>
 </details>
 
 </div>

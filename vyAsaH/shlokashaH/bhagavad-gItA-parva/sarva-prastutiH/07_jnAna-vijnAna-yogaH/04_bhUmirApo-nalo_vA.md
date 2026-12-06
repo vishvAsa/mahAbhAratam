@@ -130,6 +130,16 @@ Know that this primeval matter-stuff (mūla-prakṛiti—) is the basis (or matr
 
 (PrakRuthi is the Upaadhaana-KaaraNa - Material Cause of the Universe. The 5 gross elements, the 5 Thanmaathra-s, the 5 Jnaana-Indhriya-s, the 5 Karma-Indhriya-s, Mind, Intellect – also known as BuDhdhi or Mahath and the Ego-Sense, are the evolutes of this PrakRuthi. The Pancha-Bhuutha-s are the 5 Gross Elements – AakaaSa, Vaayu, Fire, Water and Earth and corresponding to these 5 Elements, there are 5 Thanmaathra-s – Sabdha, SparSa, Ruupa, Rasa and GanDha – sound, touch, form, taste and smell. The Thanmathra is a stage where a transition takes place – somewhat similar and very close to milk transforming into yogurt. All these constitute the Muula-PrakRuthi, a non-sentient, primordial matter. This Muula-PrakRuthi is of a Lower nature – Aparaa-PrakRuthi, compared to a Higher and a superior one called Paraa-PrakRuthi – the aggregate of all the sentient beings – the Souls. Bhagavaan Sri-Krishna is the IiSwara, the Supreme Lord of both Chethana-s and Achethana – Sentient and the non-sentient – Purusha and PrakRuthi. Hence all those striving to understand Bhagavaan Sri-Krishna should know the three things – Thathva-thraya – PrakRuthi, Purusha and IiSwara – non-sentient material nature, sentient Soul and The Supreme Lord Sriman-Naaraayana, the Master of the other two – Achethana and Chethana).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> bhUmir ApO’nalO vAyu: kham manO budhdhir Eva cha \|  
+> ahankAra ithIyam mE bhinnA prakruthir ashtadhA \|\| 7.4
+
+**Word-by-word meanings:** (these five great elements) bhUmi: – earth; Apa: – water; anala: – fire; vAyu: – air; kham – ether; mana: – mind (and other senses); budhdhi: – mahAn (mahath thathvam – the great element); ahankAra: cha – and ahankAram (ego indicating mUla prakruthi (primordial matter)); ithi – these; ashtadhA bhinnA – in eight categories; iyam prakruthi: – this material nature; mE Eva – is mine (vidhdhi – know that).
+
+**Translation:** Know that this material nature which constitutes the following eight categories of elements viz the five great elements earth, water, fire, air and ether, mind (and other senses), mahAn (mahath thathvam – the great element) and ahankAram (ego indicating mUla prakruthi (primordial matter)), is mine.
+</details>
 </details>
 
 </div>

@@ -368,6 +368,17 @@ Hence, the surceasal to perform nitya, naimittika etc., duties arises from perve
 
 (Thaamasik people can not understand the necessary and must-know conditions that determine the real attributes to define an object - Svaruupa-Niruupaka-Dharma, whereas the Raajasik people always misunderstand the qualities of an already well-established and determined object - Niruupita-Svaruupa-ViSeshaNa-s. Both Raajasik and Thaamasik people indulge in sinful activities, even in such daily activities of taking the appropriate food, as given in Bhagavad-Gita 3-13 that the sinful ones eat only sin, by cooking the food for themselves and not offering to Bhagavaan Sri-Krishna. For a proper mind-set to discharge the obligatory duties, proper food habits are very important, as stated in Chaandhogya-Upanishat 6-5-4 - that the mind consists of food …, stated as: “.. अन्न-मयꣳ हि सोम्य मनः आपो-मयः प्राणस् तेजो-मयी वाग् इति भूय एव मा भगवान् विज्ञापयत्व् इति तथा सोम्येति होवाच ॥ Also, Chaandhogya-Upanishat 7-26-2 says that when the food that we eat is pure, then ONLY our mind becomes pure, and when the mind is pure, we are released from all the knots of the heart – Samsara-banDhanas, stated as:“… आहार-शुद्धौ सत्त्व-शुद्धौ ध्रुवा स्मृतिः स्मृति-लम्भे सर्व-ग्रन्थीनां विप्रमोक्षः …“. If not, from Thaamasik nature, negligence, ignorance and delusion will arise, as said in Bhagavad-Gita 14-17).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> niyathasya thu sanyAsa: karmaNO nOpapadhyathE \|  
+> mOhAth thasya parithyAgas thAmasa: parikIrthitha: \|\| 18.7
+
+**Word-by-word meanings:** niyathasya karmaNa: – of the karmas such as nithya (daily), naimiththika (periodical) etc; sanyAsa: thu – abandonment; na upapadhyathE – does not fit; mOhAth – due to bewilderment (thinking karma is defective); thasya – such karma parithyAga: – abandonment; thAmasa parikIrthitha: – said to be caused due to thAmasa guNam (the mode of ignorance).
+
+
+**Translation:** Abandonment of the karmas such as nithya (daily), naimiththika (periodical) etc does not fit; abandonment of such karma due to bewilderment (thinking karma is defective) is said to be caused due to thAmasa guNam (the mode of ignorance).
+</details>
 </details>
 
 </div>

@@ -211,6 +211,17 @@ Bhagavaan Sri-Krishna said: “O Arjuna! It is only because of My grace, this Su
 
 (Bhagavaan Sri-Krishna is Sarva-Swathanthra and there is nothing to stop Him from exercising His Free-Will. Even though the Supreme Lord Sri-Krishna did show His Universal Form, a couple of times before, once before to YaSodha, and another time to DhRutharaashtra, those forms are very different compared to this Most astonishing form, now shown to Arjuna. That is why, Bhagavaan Sri-Krishna says – adhRushta puurvam thvath-anyena – never-seen-before by anyone other than you, Arjuna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> mayA prasannEna thavArjunEdham rUpam param dharSitham AthmayOgAth \|  
+> thEjOmayam viSvam anantham Adhyam yan mE thvadhanyEna na drushtapUrvam \|\| 11.47
+
+**Word-by-word meanings:** SrI bhagavAn uvAcha – bhagavAn said; arjuna – Oh arjuna! thEjOmayam – being a bundle of radiance; viSvam – pervading the whole world; anantham – endless; Adhyam – being the origin of everything (other than me); thvadhanyEna – anyone other than you; na dhrustha pUrvam – not seen by; yath idham mE param rUpam (thatha) – this superior universal form of mine; Athma yOgAth – by my sathyasankalpa (ability to fulfil all vows); prasannEna mayA – by me who is pleased; thava – to you who is my dear devotee; dharSitham – was revealed.
+
+**Translation:** bhagavAn said – Oh arjuna! This superior universal form of mine, which is a bundle of radiance, pervading the whole world, endless, the origin of everything (other than me) and which was never seen by anyone other than you, was revealed by me, who is with sathyasankalpa (ability to fulfil all vows), being very pleased, to you who is my dear devotee.
+</details>
 </details>
 
 </div>

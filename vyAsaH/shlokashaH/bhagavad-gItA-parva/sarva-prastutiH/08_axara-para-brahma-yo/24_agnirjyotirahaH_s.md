@@ -266,6 +266,17 @@ This is precisely the reason why Bhiishma-pithamaha in Mahaa-Bhaaratha, who had 
 “ये चेमे ऽरण्ये श्रद्धा तप इत्य् उपासते ते ऽर्चिषम् अभिसम्भवन्त्य् अर्चिषो ऽहर् अह्न आपूर्यमाण-पक्षम् आपूर्यमाण-पक्षाद् यान् षड् उदङ्ङ् एति मासाꣳस् तान् ॥“ ५.१०.१॥  
 “..च् चन्द्रमसं चन्द्रमसो विद्युतं तत् पुरुषो ऽमानवः स एनान् ब्रह्म गमयत्य् एष देव-पथो ब्रह्म-पथ एतेन प्रतिपद्यमाना इमं मानवम् आवर्तं नावर्तन्ते नावर्तन्ते ॥“ ४.१५.५॥)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> agnir jyOthir aha: Sukla: shaNmAsA uththarAyaNam \|  
+> thathra prayAthA gachchanthi brahma brahmavidhO janA: \|\| 8.24
+
+**Word-by-word meanings:** agnirjyOthi: – archis (ray of light) aha: – ahas (day); Sukla: – Sukla paksha (bright fortnight which starts after new moon day); uththarAyaNam shaNmAsA: – six months of uththarAyaNam (Middle of January to Middle of July); thathra prayAthA: – those who pursue these paths; brahmavidha: janA: – those who worship with brahmam as goal; brahma gachchanthi – attain brahmam.
+
+
+**Translation:** Those who worship with brahmam as goal and pursue these path of archis, ahas, Sukla paksha and uththarAyaNam, attain brahmam.
+</details>
 </details>
 
 </div>

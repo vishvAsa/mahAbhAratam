@@ -123,6 +123,17 @@ The best Bhagavān responded thus:—
 
 “O Madhu-suudhana! (Lord Sriman-Narayana, who killed the demon MaDhu) Who is ADhi-yajna in this body and how is it so? How can You, the Supreme Lord Sri-Krishna, be realized at the time of death by the devotees, who practiced strict Self-control.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> adhiyagya: katham kO’thra dhEhE’smin madhusUdhana \|  
+> prayANakAlE cha katham gyEyO’si niyathAthmabhi: \|\| 8.2
+
+**Word-by-word meanings:** madhusUdhana – Oh one who killed the demon madhu! athra asmin dhEhE – In indhra et al who are well known as your body in SAsthram (to be known by all three types of qualified aspirants [viz those seeking worldly wealth, those seeking self-enjoyment and those seeking service to bhagavAn]); adhiyagya: ka: – What is adhiyagyam? katham – How did it acquire the quality of adhiyagyam? niyathAthmabhi: – by these three types of people who have control over their mind; prayANa kAlE cha – while shedding their bodies (to attain their desired goals); katham gyEya: asi – How do you remain the one to be known?
+
+
+**Translation:** What is adhiyagyam (which is to be known by all three types of qualified aspirants [viz those seeking worldly wealth, those seeking self-enjoyment and those seeking service to bhagavAn]) in indhra et al who are well known as your body in SAsthram? How did it acquire the quality of adhiyagyam? How do you remain the one to be known by those three types of people who have control over their mind while shedding their bodies (to attain their desired goals)?
+</details>
 </details>
 
 </div>

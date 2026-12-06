@@ -164,6 +164,17 @@ Why is it so difficult to understand? It is explained.
 
 “Even the very intelligent people are confused about what is action (Karma-Yoga, to be practiced for Liberation) and what is inaction (the not-doing of action – Knowledge about the true nature of the Self – Jnaana-Yoga). I (Bhagavaan Sri-Krishna), will declare to you (Arjuna) that specific Karma-Yoga (actions conducive for Liberation), knowing which you will be liberated from all inauspiciousness (the bondage of transmigration from one body to another, Billions of times).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kim karma kim akarmEthi kavayO’pyathra mOhithA: \|  
+> thath thE karma pravakshyAmi yath gyAthvA mokshyasE’SubhAth \|\| 4.16
+
+**Word-by-word meanings:** kavaya: api – even the wise; kim karma – what is karma (actions which are to be performed by mumukshus); akarma kim – what is gyAna (which is part of such karma yOga); ithi athra – in these two matters; mOhithA: – bewildered (due to lack of true knowledge); yath – that; gyAthvA – know (and practice); aSubhAth – from the inauspicious binding in this material realm; mOkshyasE – will be freed; thath – that; karma – karma (supported by gyAna); thE – for you; pravakshyAmi – I will explain you well.
+
+
+**Translation:** Even the wise are bewildered in these two matters of what is karma and gyAna; I will explain you well about that karma (supported by gyAna) which is to be known (and practiced), by knowing which you will be freed from the inauspicious binding in this material realm.
+</details>
 </details>
 
 </div>

@@ -140,6 +140,16 @@ In the case of the shalabha insect or firefly (which gets attracted to fire and 
 
 “As all the rivers that are in a spate, with their many currents of waters, are rushing straight towards the Ocean (only to lose their individual identities), so too, these great heroes, are rushing to enter Your flaming mouths (to end all their physical existence).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathA nadhInAm bahavO’mbuvEgA: samudhram EvAbhimukhA dhravanthi \|  
+> thathA thavAmI naralOkavIrA viSanti vakthrANyabhivijvalanthi \|\|
+
+**Word-by-word meanings:** bahava – many; nadhInAmambuvEgA: – waters of rivers flowing; samudhram Eva abhimukhA: – towards the sea; yathA dhravanthi – how they flow; thathA – similarly; amI naralOkha vIrA – the warriors of this world; thava abhi vijvalanthi vakthrANi – in your blazing mouths; viSanthi – entering.
+
+**Translation:** Just as the waters of many rivers flowing toward the sea, the warriors of this world are entering into your blazing mouths.
+</details>
 </details>
 
 </div>

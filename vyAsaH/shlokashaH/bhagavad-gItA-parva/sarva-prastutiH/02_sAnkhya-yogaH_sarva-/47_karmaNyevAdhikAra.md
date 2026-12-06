@@ -348,6 +348,16 @@ The same is further elucidated:—
 
 (Since we are not supposed to expect any results as a benefit for doing those prescribed Karma-s, then why do anything at all - this kind of attitude is also not recommended. Expecting results, like wages for doing our ordained duty is not Karma-Yoga. A person interested in Salvation alone, will not go for desire-motivated works, as they are not conducive for Moksha-praapthi. If Arjuna does not want to fight, that is inaction and he is not supposed to resort to inaction, which is not Karma-Yoga. As a Kshathriya, it is Arjuna’s ordained duty – Aajnaa-kainkaryam, to protect Dharma at any cost, even if it necessitates a war and irrespective of his own personal likings and dislikes and even at the cost of his own life).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> karmaNi EvAdhikAras thE mA palEshu kadhAchana \|  
+> mA karmapalahEthur bhUr mA the sangO’sthvakarmaNi \|\| 2.47
+
+**Word-by-word meanings:** thE – for you who is a mumukshu; karmaNi Eva – only for the true nithya (daily) naimiththika (periodic) karmas; adhikAra: – you can desire; palEshu – the inferior results such as svargam etc (which are highlighted as the result of such karmas); kadhAchith – sometimes; (adhikAra:) mA (bhUth) – not to be desired. karmapala hEthu: – cause for the activity and the result; mAbhU: – you never be; akarmaNi – being inactive in such karmas which lead to mOksham; thE – for you; sanga: – attachment; mAsthu – should not occur
+
+**Translation:** Being a mumukshu, you can desire only for the true nithya (daily) naimiththika (perioidic) karmas; the inferior results such as svargam etc (which are highlighted as the result of such karmas) are never to be desired by you; you can also not have attachment in being inactive in such karmas which lead to mOksham.
+</details>
 </details>
 
 </div>

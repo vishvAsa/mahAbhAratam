@@ -163,6 +163,17 @@ Enumeration is now (briefly) made of the qualifications which the above-said thr
 
 (Sins are accruing to all of us from the beginningless time – from time immemorial, from the past Millions of births and will only come to an end through the Upaasana-s of Bhakthi-Yoga or SaraNaagathi. Such devotees will totally Surrender to Bhagavaan Sri-Krishna to attain Liberation from the repeated and endless cycles of Births-&-Deaths).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yEshAm thvanthagatham pApam janAnAm puNyakarmaNAm \|  
+> thE dhvandhvamOhanirmukthA: bhajanthE mAm dhrudavruthA: \|\| 7.28
+
+
+**Word-by-word meanings:** puNya karmANAm yEshAm thu janAnAm – those souls who have performed abundance of virtuous acts; pApam antha gatham – when [their] sins (explained in previous SlOkam) come to an end; thE – they dhvandhva mOha nirmukthA: – being slowly relieved from the bewilderment of twin effects such as happiness and sorrow (according to their virtues); dhrudavruthA: – with firm vow (to attain worldly wealth, self enjoyment or service to bhagavAn according to their virtues); mAm bhajanthE – start worshipping me (to attain those results).
+
+**Translation:** Those souls who have performed abundance of virtuous acts, when [their] sins (explained in previous SlOkam) come to an end, being slowly relieved from the bewilderment of twin effects such as happiness and sorrow (according to their virtues), with firm vow (to attain worldly wealth, self enjoyment or service to bhagavAn according to their virtues), [they] start worshipping me (to attain those results).
+</details>
 </details>
 
 </div>

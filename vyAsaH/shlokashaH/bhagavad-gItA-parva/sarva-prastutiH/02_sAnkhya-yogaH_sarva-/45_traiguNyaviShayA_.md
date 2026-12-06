@@ -360,6 +360,16 @@ The Vedas relate to (all) the three qualitiesfootnote{See Lect: XIV for an exhau
 
 (The first half of the Vedha-s – Puurva-miimaamsa or Karma-Kaanda, deals with only desire-motivated ritualistic Yajna-s, that only lead to rebirths. The second-half of the Vedha-s – Uththara-miimaamsa or Jnaana-kaanda or Upanishath-s, deal with the only subject of attaining Salvation. Yoga is obtaining what has not been obtained so far, like Moksha and Kshema is protecting / preserving the things that are already acquired. Once Moksha is attained, Kshema is not returning to this material world, that is full of misery and temporary – dhu:kha-aalayam, aSaasvatham).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thraiguNya vishayA vedhA: nisthraiguNyO bhavArjuna \|  
+> nirdhvandhvO nithyasathvasthO niryOgakshEma AthmavAn \|\| 2.45
+
+**Word-by-word meanings:** vEdhA: – vEdhams; thraiguNya vishayA – are focussed on the well-being of the ones having the three qualities (sathva, rajas, thamas). arjuna – Oh arjuna! (thvam thu – but you); nisthraiguNya bhava – become free from having those three qualities; nirdhvandhva: (bhava) – become free from duality (like pleasure/pain etc); nithya sathvastha: (bhava) – being with goodness that expands everyday; niryOgakshEma: (bhava) – being unconcerned with the ability to acquire things (yOga) and to protect those that are acquired (kshEma); AthmavAn – become one who is fully focussed on the true nature of the self
+
+**Translation:** Oh arjuna! vEdhams are focussed on the well-being of the ones having the three qualities (sathva, rajas, thamas). But you become free from having those three qualities. And become free from duality (like pleasure/pain etc), being with goodness that expands everyday, being unconcerned with the ability to acquire things (yOga) and to protect those that are acquired (kshEma), become one who is fully focussed on the true nature of the self.
+</details>
 </details>
 
 </div>

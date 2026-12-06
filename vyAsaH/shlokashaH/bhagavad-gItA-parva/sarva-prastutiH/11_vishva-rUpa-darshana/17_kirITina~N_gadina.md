@@ -118,6 +118,16 @@ A huge mass of glory; resplendent everywhere, blinding the sight on all sides; h
 
 “I see You, O Supreme Lord Sri-Krishna, as a huge mass of Infinite Light illuminating the whole Universe, with Your Kiriitam (crown / diadem), Your Mace (Kaumodhaki, the gadha – club) and Your Chakra (SudharSana). It is very difficult to see You in this form like a blazing Fire and a dazzling Sun and of immeasurable luster on all sides.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kirItinam gadhinam chakrinam cha thEjOrASim sarvathO dhIpthimantham \|  
+> paSyAmi thvAm dhurnirIksham samanthadh dhIpthAnalArkadhyuthim apramEyam \|\| 11.17
+
+**Word-by-word meanings:** thEjOrASim – being a bundle of great resplendence; sarvatha dhIpthimantham – having radiance on all sides; samanthadh dhurnirIksham – every limb being difficult to behold; dhIpthAnalArkadhyuthim – having rays similar to those of blazing fire and sun; apramEyam – immeasurable; thvA – you; kirItinam – having crown; chakriNam cha – having chakra (disc); gadhinam – having gadha (mace); paSyAmi – I am seeing.
+
+**Translation:** I am seeing you as a bundle of great resplendence, having radiance on all sides, every limb being difficult to behold, having rays similar to those of blazing fire and sun, being immeasurable and having crown, disc and mace.
+</details>
 </details>
 
 </div>

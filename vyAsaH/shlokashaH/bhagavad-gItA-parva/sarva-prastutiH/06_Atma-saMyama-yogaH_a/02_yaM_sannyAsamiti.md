@@ -179,6 +179,16 @@ That Karma-yoga alone leads, without danger, to yoga (contemplation or meditatio
 
 (Samkalpa is the deluded misidentification of the body as the Soul and that Samkalpa is to be abandoned to become a true Karma-Yogi. The Soul should not be identified with the body. This body is made up of the five elements – Earth, Water, Fire, Wind and Ether – belonging to the PrakRuthi. Every undertaking of a true Karma-Yogi is based on Karma-Phala-thyaagam – renouncing the fruits of all actions).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yam sanyAsam ithi prAhur yOgam tham vidhdhi pANdava \|  
+> na hyasanyasthasankalpO yOgI bhavathi kaSchana \|\| 6.2
+
+**Word-by-word meanings:** pANdava – Oh son of pANdu! yam – what; sanyAsa: ithi – as gyAna (knowledge); prAhu: – (the wise) say; tham – that; yOgam vidhdhi – know as karma yOga [know that it is part of karma yOga]; asanyastha sankalpa: kaSchana – one who has not given up the attachment (for the concept of considering “prakruthi (matter/body) which is not the AthmA (soul), as the AthmA”); yOgI – one who is engaged in karma yOga; na bhavathi hi – will not be considered.
+
+**Translation:** Oh son of pANdu! What the wise say as “gyAna” (knowledge), know that as karma yOga [know that it is part of karma yOga]; one who has not given up the attachment (for the concept of considering “prakruthi (matter/body) which is not the AthmA (soul), as the AthmA”) will not be considered to be engaged in karma yOga.
+</details>
 </details>
 
 </div>

@@ -140,6 +140,16 @@ Beholding Thy Most Marvellous and Awful Form, I am satisfied, but my mind is fil
 
 “O Bhagavaan Sri-Krishna! Having seen this Never-Before-Seen Cosmic form of Yours, (never seen by anyone else, as the Lord Himself says at a later stage), I am delighted. But my mind is also afflicted with a lot of fear (trembling with fear to see this dreadful form of the Lord). O Lord of all the Gods! O Supreme Abode of all the Universes! Please be kind to me and show me Your other form (the pleasant form, with four hands, with Sankham, Chakram, Gadha etc..,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> adhrushtapUrvam hrushithO’smi dhrushtvA bhayEna cha pravyathitham manO mE \|  
+> thadhEva mE dharSaya dhEva rUpam prasIdha dEvESa jagannivAsa \|\| 11.45
+
+**Word-by-word meanings:** dhEva! – Oh most merciful! dhEvESa – Oh lord of dhEvas (such as brahmA et al)! jagan nivAsa – Oh the refuge for the whole world! adhrushta pUrvam – the amazing form which has never been seen before; dhrushtvA – having seen; hrushitha asmi – I have become blissful; bhayEna – is frightened (as a result of seeing such fierce form); mE mana: – my heart; pravyathitham cha – has become troubled too (thus); thath rUpam Eva – your merciful form (which was seen before your assuming the universal form); mE dharSaya – please show to me; prasIdha – bless me
+
+**Translation:** Oh most merciful! Oh lord of dhEvas (such as brahmA et al)! Oh the refuge for the whole world! I have become blissful having seen the amazing form which has never been seen before; also my heart has become troubled and is frightened (as a result of seeing such fierce form); thus, please show your merciful form (which was seen before your assuming the universal form) to me and bless me.
+</details>
 </details>
 
 </div>

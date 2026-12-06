@@ -146,6 +146,16 @@ These constitute the Mental Tapas or Austerity of the mind.
 
 “Tranquility - placidity, serenity (benevolence, no anger and hatred) ,silence (controlling what we speak and observing silence at least on some important days and at specific times, like Pradhosham etc..,), Self-Control (keeping the Self focused on Bhagavaan Sri-Krishna), purity of thought (not diverting the thoughts onto sinful and lustful subjects leading to sense gratification in privacy), is Austerity of the Mind.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mana:prasAdha: saumyathvam maunam Athma vinigraha: \|  
+> bhAva samSudhdhir ithyEthath thapO mAnasam uchyathE \|\| 17.16
+
+**Word-by-word meanings:** mana: prasAdha: – Keeping the mind clear and free from anger etc; saumyathvam – thinking about the well-being of others; maunam – controlling the speech through mind; Athma vinigraha: – restraining the mind from worldly matters and engaging it in the meditation of apt aspects; bhAva samSudhdhi: – being without any thought other than AthmA; ithi Ethath – all these; mAnasam thapa: – penance of the mind; uchyathE – said.
+
+**Translation:** Keeping the mind clear and free from anger etc, thinking about the well-being of others, controlling the speech through mind, restraining the mind from worldly matters and engaging it in the meditation of apt aspects, being without any thought other than AthmA are all said to be the penance of the mind.
+</details>
 </details>
 
 </div>

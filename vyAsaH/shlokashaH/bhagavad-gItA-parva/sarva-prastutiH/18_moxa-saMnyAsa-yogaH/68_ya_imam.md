@@ -121,6 +121,16 @@ He who will make an exposition of this High Mystery among My lovers, will have h
 
 “Anyone who proclaims this supreme mystery (Absolute Surrender to Bhagavaan Sri-Krishna – the true essence of Bhagavad-Gita) to My devotees, will certainly come to Me, acquiring Supreme devotion to Me. Let there be no doubt about this, absolutely.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ya idha paramam guhyam madhbhakthEshvabhidhAsyathi \|  
+> bhakthim mayi parAm kruthvA mAm EvaishyathyasamSaya: \|\| 18.68
+
+**Word-by-word meanings:** ya: – one who; paramam guhyam idham – this SAsthram which is most confidential; madhbhakthEshu – to my devotees; abhidhAsyathi – explains (he); mayi – towards me; parAm bhakthim kruthvA – will engage in ultimate devotion; mAm Eva Eshyathi – will reach me; asamSaya: – this is doubtless.
+
+**Translation:** One who explains this SAsthram, which is most confidential, to my devotees, will engage in ultimate devotion towards me and will reach me; this is doubtless.
+</details>
 </details>
 
 </div>

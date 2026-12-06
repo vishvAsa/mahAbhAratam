@@ -203,6 +203,16 @@ But, one may argue thus:—Are not all acts such as Agnihotra, Darṣa-pūrṇam
 
 (the quotation from Mahaa-NaaraayaNa-Upanishat is significant here, as stated in 8-14 that only through relinquishment, a person attains immortality:“ … न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वम् आनशुः …“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na hi dhEhabhruthA Sakyam thyakthum karmANyaSEshatha: \|  
+> yas thu karma pala thyAgI sa thyAgIthyabhidhIyathE \|\| 18.11
+
+**Word-by-word meanings:** dhEha bhruthA – By the AthmA who sustains the body; karmANi – actions; aSEshatha: thyakthum – to abandon fully; na hi Sakyam – is it possible? ya: – one; karma pala thyAgI – who gives up the results of the actions; sa: thu – he only; thyAgI ithi – as renouncer; abhidhIyathE – said as.
+
+**Translation:** Is it possible to fully abandon actions by the AthmA who sustains the body? No. Only the one who gives up the results of the actions is said to be a renouncer.
+</details>
 </details>
 
 </div>

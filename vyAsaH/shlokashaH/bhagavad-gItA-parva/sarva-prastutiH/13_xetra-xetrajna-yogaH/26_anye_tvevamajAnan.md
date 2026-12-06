@@ -128,6 +128,16 @@ Now, in order to discriminatingly understand the matter-bound soul, it is pointe
 
 (worship is another form of meditation on the Self, through the practice of nishkaama-Karma - do all the actions, but with no desire for the fruits of all those actions done).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anyE thvEvam ajAnantha: SruthvA’nyEbhya upAsathE \|  
+> thE’pi chAthitharanthyEva mruthyum SruthiparAyaNA: \|\| 13.25
+
+**Word-by-word meanings:** Evam ajAnantha: – those who don’t know the previously explained means to see AthmA; anyE thu – some others; anyEbhya: – from gyAnis (the wise ones); SruthvA – by hearing about karma yOga etc through instructions; upAsathE – (through those) they meditate upon AthmA; Sruthi parAyaNA: thE api cha – those who are engaged in hearing those instructions too; mruthyum – samsAra (material realm); athitharanthi Eva – are sure to cross.
+
+**Translation:** Some others who don’t know the previously explained means to see AthmA, meditate upon AthmA by hearing about karma yOga etc through instructions from gyAnis (the wise ones). Those who are engaged in hearing those instructions too are sure to cross the samsAra (material realm).
+</details>
 </details>
 
 </div>

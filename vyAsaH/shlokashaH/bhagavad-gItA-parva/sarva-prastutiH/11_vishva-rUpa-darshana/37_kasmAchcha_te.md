@@ -191,6 +191,17 @@ How should they refuse obeisance to Thee?—they, viz: Hiraṇyagarbha etc—to 
 
 (Bhagavaan Sri-Krishna is the aadhi-karthre, the Primal and also the Creator – the Material cause and also the Efficient cause. Sath is the manifested gross PrakRuthi, with names and forms. Asath is the subtle Prakruthi, the muula-PrakRuthi, with no diversity - Mahath, Ahankaara etc..,. Bhagavaan Sri-Krishna is Akshara – the One that never perishes, as said in the SRuthi-s – KaTa-Upanishat 1-2-18 that the Soul, unlike the body, is never born and never dead: – “…. न जायते म्रियते वा विपश्चिन् नायं कुतश्चिन् न बभूव कश्चित् । अजो नित्यः शाश्वतो ऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥“).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anantha dhEvESa jagannivAsa thvam aksharam sadhasath thath param yath \|\| 11.37  
+> thvam AdhidhEva: purusha: purANas thvam asya viSvasya param nidhAnam \| 11.37
+
+**Word-by-word meanings:** anantha – Oh one who is not bound by three aspects (place, time and entity)! dhEvESa – Oh lord of dhEvas! jagan nivAsa! – Oh omnipresent lord! asath – primordial matter which is in unmanifested state, without name and form; sath – primordial matter which is in manifested state, with name and form; aksharam – the bound souls (who are attached to this primordial matter); yath thath param – the liberated souls (who are greater than all these); thvam – you alone (thus); thvam – you; Adhi dhEva – being the original lord; purANa purusha – the ancient lord; asya viSvasya – for this world; param nidhAnam – the great resting place; thvam – you alone.
+
+
+**Translation:** Oh one who is not bound by three aspects (place, time and entity)! Oh lord of dhEvas! Oh omnipresent lord! You are the primordial matter which is in unmanifested state, without name and form; which is in manifested state with name and form; you are the bound souls (who are attached to this primordial matter); and you are the liberated souls (who are greater than all these); thus, you, being the original lord, are the ancient lord and the only great resting place for this world.
+</details>
 </details>
 
 </div>

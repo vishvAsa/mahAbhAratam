@@ -169,6 +169,17 @@ The Yuktaḥ is the man, who has ceased from all relationship with the world, i.
 
 (SuhRuth is well-wisher, Mithra is friend, Ari is enemy, Udhaasiina is indifferent, MaDhyasTha is neutral, Dhveshi is one who hates, BanDhu is a relative, SaaDhu is virtuous who follows the Scriptures and Paapi is a sinful person and all these persons are to be treated the same, by a true practioner of Karma-Yoga).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> suhrun mithrAryudhAsIna madhyastha dhvEshya bandhushu \|  
+> sAdhushvapi cha pApEshu samabudhdhir viSishyathE \|\| 6.9
+
+**Word-by-word meanings:** suhrun mithra ari udhAsIna madhyastha dhvEshya bandhushu – towards well wishers, friends, enemies, unrelated ones, neutral persons, those who have natural hatred, those who have natural affection; sAdhushu api – towards good people; pApEshu cha – towards sinners; sama budhdhi: – one who is equally disposed; viSishyathE – best (among those who practice yOga)
+
+
+**Translation:** One who is equally disposed towards well wishers, friends, enemies, unrelated ones, neutral persons, those who have natural hatred, those who have natural affection, good people and sinners, is the best (among those who practice yOga).
+</details>
 </details>
 
 </div>

@@ -130,6 +130,17 @@ And therefore acts not and is tainted not i. e., is not affected by the properti
 
 (Bhagavaan Sri-Krishna, being Supreme, the ruler, is Immutable - means not liable to any kind of decay or death. Devoid of GuNa-s means, is of the form of Pure Knowledge and Bliss – Jnaana-Aanandha-maya-dheva. Not having any of the Sathva, Rajas and Thamo GuNa-s because the GuNa-s belong to PrakRuthi. Anaadhithvaath means never created at any point of time, without a beginning and it also means without an end).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> anAdhithvAn nirguNathvAth paramAthmAyam avyaya: \|  
+> SarIrasthO’pi kaunthEya na karOthi na lipyathE \|\| 13.31
+
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! ayam paramAthmA – this AthmA (which is greater than the body); SarIrastha: – while residing in the body; anAdhithvAth – since he is beginningless and not created (at a point in time); avyaya: – imperishable; nirguNathvAth – since he does not have qualities such as sathvam, rajas and thamas; na karOthi – (unlike the body) he is not the abode of kriyA (actions); na lipyathE – does not get affected by the qualities of body (and become tainted).
+
+**Translation:** Oh son of kunthI! While residing in the body, this AthmA (who is greater than the body) is imperishable since he is beginningless and not created (at a point in time); since he does not have qualities such as sathvam, rajas and thamas, (unlike the body) he is not the abode of kriyA (actions) and does not get affected by the qualities of body (and become tainted).
+</details>
 </details>
 
 </div>

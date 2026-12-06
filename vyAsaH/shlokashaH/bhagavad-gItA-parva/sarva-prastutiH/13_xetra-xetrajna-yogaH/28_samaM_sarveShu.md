@@ -124,6 +124,16 @@ For him who distinguishes ātma thus, it is well enough; but he who takes it as 
 
 (embodied beings are a compound of the Soul and body – the Purusha and the PrakRuthi – the Sentient and the non-Sentient, the Sath and Asath. Just by residing in a body, the Soul does Not become the body and will Not have death and rebirth like the body, when the body is born and when the body is dead. Whether the Soul is in the body of a god or a human or an animal or a plant / tree, the Soul is always immortal).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> samam sarvEshu bhUthEshu thishtantham paramESvaram \|  
+> vinaSyathsvavinaSyantham ya: paSyathi sa paSyathi \|\| 13.27
+
+**Word-by-word meanings:** sarvEshu bhUthEshu – in all creatures (such as dhEva (celestials), manushya (humans), thiryak (animals), sthAvara (plants)); samam – being equal; paramESvaram thishtantham – being the lord (of such body, mind and senses); vinaSyathsu – while that body perishes; avinaSyantham – AthmA who remains imperishable; ya: paSyathi – one who sees it; sa: paSyathi – knows it truly
+
+**Translation:** One who sees the AthmAs equally in all creatures (such as dhEva (celestials), manushya (humans), thiryak (animals), sthAvara (plants)) as the lord (of such body, mind and senses) and as the one who remains imperishable while the body perishes, knows the AthmA truly.
+</details>
 </details>
 
 </div>

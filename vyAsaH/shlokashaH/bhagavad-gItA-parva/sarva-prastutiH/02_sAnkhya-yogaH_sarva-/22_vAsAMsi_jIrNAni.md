@@ -109,6 +109,17 @@ Again, now, the subject of the indestructibility (of ātmā) enounced in verse: 
 
 (That new body will be compatible with the Karma-Phalam that the Soul has to go through, and that new body can be that of a celestial - god, a human, an animal (and a bird or a reptile), a plant or a tree – Sura-Nara-Thiryak-SThaavara. If the Soul leaves one body, it certainly enters another body that is appropriate to go through the Karma-Phalam that the Soul has to go through – Sanchitha Karma. Each time we get a new body of a celestial or a human, we can either add more Karma to the already existing Sanchitha-Karma or reduce that Sanchitha-Karma, and the process goes on and on, millions of times, taking birth-after-birth. As animals – reptiles and birds included, and as plants / trees, the Soul just goes through whatever Karma-Phalam it has to go through and will not acquire new Karma during those births. This process goes on and on until we attain Salvation - reach Sri-VaikunTam to serve the Dhivya-Dhampathis – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana in Parama-Padham).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vAsAmsi jIrNAni yathA vihAya navAni gruhNAthi narO’parANi \|  
+> thathA SarIrANi vihAya jIrNAni anyAni samyAthi navAni dhEhI \|\| 2.22
+
+**Word-by-word meanings:** nara: – man; yathA – how; jIrNAni vAsAmsi – worn out clothes; vihAya – give up; aparANi navAni; (vAsAmsi) – other new clothes; gruhNAthi – will accept; thathA – like that; dhEhI – AthmA (who dwells in the body); jIrNAni SarIrANi – worn out bodies; vihAya – give up; anyAni navAni (SarIrANi) – other new bodies; samyAthi – nicely acquires
+
+
+**Translation:** Like how a man gives up worn out clothes and accepts new clothes, the AthmA (who dwells in the body) gives up worn out bodies and nicely acquires other new bodies.
+</details>
 </details>
 
 </div>

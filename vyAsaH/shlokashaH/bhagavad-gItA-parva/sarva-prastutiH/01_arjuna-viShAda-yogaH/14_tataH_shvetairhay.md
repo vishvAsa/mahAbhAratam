@@ -69,6 +69,16 @@ Thereon Mādhavafootnote{The 169th and 741st name of Vishṇu—the husband of �
 
 Then, Bhagavaan Sri-Krishna (MaaDhava – Sri-Mahaa-Lakshmi’s Husband, where all opulences are bound to be) and Arjuna, sitting in a Great Chariot (presented to Arjuna by the Fire-God, Agni, during the Khaandava-vana-dhahanam), yoked with white horses, blew their Divine Sankha-s.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thatha: SvEthair hayairyukthE mahathi syandhanE sthithau \|  
+> mAdhava: pANdavaSchaiva dhivyau Sankau pradhadhmathu: \|\| 1.14
+
+**Word-by-word meanings:** thatha: – thereafter; mAdhava: – krishNa who is the divine consort of SrI mahAlakshmi; pANdava: cha Eva – and only arjuna who is the son of pANdu; SvEthai: hayai yukthE – pulled by white horses; mahathi syandhanE – in the big chariot; sthithau – being seated; dhivyau Sankau – divine conches; pradhadhmathu: – blew.
+
+**Translation:** Thereafter, mAdhava (the divine consort of SrI mahAlakshmi) and arjuna (the son of pANdu), who were seated in the big chariot that is pulled by white horses, blew their divine conches.
+</details>
 </details>
 
 </div>

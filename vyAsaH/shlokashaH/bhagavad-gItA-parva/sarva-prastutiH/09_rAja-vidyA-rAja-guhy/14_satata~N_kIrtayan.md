@@ -251,6 +251,16 @@ Ever and incessantly praying (in accents of love) to be eternally united to Me, 
 
 (saashtaanga-dhanda-praNaama – with all the eight parts of the devotees – 2 legs, 2 hands, head, Mind, BuDhdhi and Ahamkaara. Great Bhaagavatha-s like Naaradha, Prahlaadha, Ambariisha, etc.., and recently Annamayya, Miiraa-Bai, Raamadhaas, Purandhara-dhaasa etc.., have totally dedicated themselves to serve the Supreme Lord Sriman-Narayana, in sarva-kaala-sarva-avasTha-s, every second of their lives. At present also, there are many devotees, who have totally surrendered to Bhagavaan Sri-Krishna and sacrificed their lives to propagate SaraNaagathi as a sure means of attaining His Lotus-Feet in Sri-VaikunTam, at the end of this life itself. SaraNaagathi is open to all devotees, irrespective of the family in which we are born, does not matter man or woman or whatever be the past sins committed knowingly or unknowingly and guarantees Salvation to all who accept SaraNagathi, at the end of this life itself, as long as we don’t commit Bhaagavatha-apachaaram and maintain Pathivratha-Bhakthi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sathatham kIrthayanthO mAm yathanthaS cha drudavrathA: \|  
+> namasyanthaS cha mAm bhakthyA nithyayukthA upAsathE \|\| 9.14
+
+**Word-by-word meanings:** mAm – me; bhakthyA – with devotion; sathatham – always; kIrthayantha: – being engaged in singing; dhruda vratha: – having firm will; yathantha cha – taking efforts (in worshipping me); mAm namasyanthaS cha – bowing down to me; nithya yukthA – desiring to be with me always; upAsathE – meditate upon me.
+
+**Translation:** [Those gyAnis] always being engaged with devotion in singing about me, having firm will, taking efforts (in worshipping me), bowing down to me, desiring to be with me always, meditate upon me.
+</details>
 </details>
 
 </div>

@@ -128,6 +128,16 @@ Similarly, I become the moon full of the essence (rasa) of ambrosia, and nourish
 
 “I (Bhagavaan Sri-Krishna) enter the Earth and uphold all beings (chara-and-achara - moving and non-moving beings – humans, animals, plants and trees) by My Divine Power. In the form of Moon, I am the one who will nourish all herbs and plants making them juicy (with their respective nourishing qualities, in the form of food).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> gAm AviSya cha bhUthAni dhArayAmyaham OjasA \|  
+> pushNAmi chaushadhI: sarvA: sOmO bhUthvA rasAthmaka: \|\| 15.13
+
+**Word-by-word meanings:** aham – I; gAm AviSya – permeating the earth; bhUthAni – all entities; OjasA – with my unstoppable vigour; dhArayAmi – support; rasAthmaka: sOma: bhUthvA – becoming the nectarean moon; sarvA: OshadhI: – all plants; pushNAmi – nourish.
+
+**Translation:** Permeating the earth, I support all entities with my unstoppable vigour; becoming the nectarean moon, I nourish all plants.
+</details>
 </details>
 
 </div>

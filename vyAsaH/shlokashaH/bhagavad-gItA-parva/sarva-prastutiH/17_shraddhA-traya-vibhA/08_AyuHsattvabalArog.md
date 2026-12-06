@@ -195,6 +195,16 @@ These are called Satva-foods which Satva-men like.
 
 “Only those food items that increase the longevity, intellectual alertness, strength, health, happiness and pleasure, and which are sweet and juicy, oily (like cashews, almonds, etc..,), substantial and pleasant (pleasing to the eyes and the mind at the very first look), are liked by those with Saathvik nature (those in the mode of goodness).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Ayu:sathva balArOgya sukha prIthi vivardhanA: \|  
+> rasyA: snigdhA: sthirA hrudhyA AhArA: sAthvika priyA: \|\| 17.8
+
+**Word-by-word meanings:** Ayu:sathva balArOgya sukhaprIthivivardhanA: – nurturing life, knowledge, strength, health, comfort and happiness; rasyA: – filled with sweetness; snigdhA: – having softness; sthirA: – leading to eternal goodness; hrudhyA: – pleasing to the eyes; AhArA: – food items; sAthvika priyA: – dear to sAthvikas (people who are in the mode of goodness).
+
+**Translation:** Food items which are nurturing life, knowledge, strength, health, comfort and happiness, filled with sweetness, having softness, leading to eternal goodness and pleasing to the eyes, are dear to sAthvikas (people who are in the mode of goodness).
+</details>
 </details>
 
 </div>

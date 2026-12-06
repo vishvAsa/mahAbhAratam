@@ -186,6 +186,16 @@ It stands far and yet near = It stands far to those men who are not possessed of
 
 (This verse, explaining the nature of the Supreme Lord Sriman-Narayana is also in Chaandhyogya-Upanishat-8-12-3 that the Supreme Lord can be everywhere, while eating, playing or enjoying ….: …. एवम् एवैष सम्प्रसादो ऽस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसम्पद्य स्वेन रूपेणाभिनिष्पद्यते स उत्तम-पुरुषः स तत्र पर्येति जक्षत् क्रीडन् रममाणः स्त्रीभिर् वा यानैर् वा ज्ञातिभिर् वा नोपजनꣳ स्मरन्न् इदꣳ शरीरꣳ स यथा प्रयोग्य आचरणे युक्त एवम् एवायम् अस्मिञ् छरीरे प्राणो युक्तः ॥..... ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> bahir anthaS cha bhUthAnAm acharam charam Eva cha \|  
+> sUkshmathvAth thadhavigyEyam dhUrastham chAnthikE cha thath \|\| 13.15
+
+**Word-by-word meanings:** bhUthAnAm bahi: antha: cha – [AthmA] is present both inside and outside the five great elements starting with bhUmi (earth); acharam charam Eva cha – (naturally) unmoving, yet moving (due to being connected with a body); sUkshmathvAth – due to being very subtle; thath – that AthmA; avigyEyam – is not known (as something different from the body though it resides in the same body); thath – that AthmA; dhUrastham cha – though present inside one’s own body, it stands very far (for those who lack the qualities such as amAnithvam etc and who have qualities contradictory to these); thath – that AthmA; anthikE cha – it stands very near (for those who have qualities such as amAnithvam etc).
+
+**Translation:** AthmA is present both inside and outside the five great elements starting with bhUmi (earth); it is (naturally) unmoving, yet moving (due to being connected with a body); that AthmA, due to being very subtle, is not known (as something different from the body though it resides in the same body); that AthmA, though present inside one’s own body, stands very far (for those who lack the qualities such as amAnithvam etc and who have qualities contradictory to these) and it stands very near (for those who have qualities such as amAnithvam etc).
+</details>
 </details>
 
 </div>

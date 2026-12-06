@@ -59,6 +59,16 @@ Preceptors and sires, sires' sons and sires' sires, maternal uncles and fathers-
 
 “These people, ready to sacrifice their lives are so closely related to me (Arjuna) as teachers, fathers, sons, grandfathers, maternal uncles, fathers-in-law, grand-sons, brothers-in-law and as some other very close relatives.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> AchAryA: pithara: puthrAs thathaiva cha pithAmahA: \|  
+> mAthulA: SvaSurA: pauthrA: syAlA: sambandhinasthathA \|\| 1.34
+
+**Word-by-word meanings:** AchAryA: – teachers; pithara: – fathers (paternal uncles); puthrA: – sons; thathA – likewise; pithAmahA: – grand fathers; SvaSurA: – fathers-in-law; pauthrA: – grand sons; syAlA: – brothers-in-law; thathA sambandhina: – likewise relatives.
+
+**Translation:** Teachers, fathers (paternal uncles), sons (of brothers et al), likewise grand fathers, fathers-in-law, grand sons, brothers-in-law, likewise relatives (are present here).
+</details>
 </details>
 
 </div>

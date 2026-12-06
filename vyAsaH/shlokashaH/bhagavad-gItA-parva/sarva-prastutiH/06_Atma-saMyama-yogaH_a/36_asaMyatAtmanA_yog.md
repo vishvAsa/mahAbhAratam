@@ -131,6 +131,16 @@ The greatness of Karma-yoga there described is certainly that which embodies āt
 
 (Karma-Yoga is of the nature of worship of Bhagavaan Sri-Krishna and this Karma-Yoga includes Jnaana also within itself. Karma-Yoga is not exclusive of Jnaana-Yoga, but true Karma-Yoga is inclusive of Jnaana-Yoga. That is why Karma-Yoga is said to be much Superior to Jnaana-Yoga by Bhagavaan Sri-Krishna in Bhagavad-Gita 5-2).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> asamyathAthmanA yOgO dhushprApa ithi mE mathi: \|  
+> vaSyAthmanA thu yathathA SakyO’vApthum upAyatha: \|\| 6.36
+
+**Word-by-word meanings:** asamyathAthmanA – one who cannot control his mind; yOga: – yOga (of having equal vision); dhushprApa: – difficult to attain; ithi – is; mE mathi: – my conclusion; thu – but; upAyatha: – by the means of karma yOga (which was explained previously); vaSyAthmanA – having controlled his mind; yathathA – one who performs yOga practice (of SamadharSana (equal vision)); avApthum SakyathE – becomes easy to attain.
+
+**Translation:** My conclusion is “This yOga (of having equal vision) is difficult to attain for the one who cannot control his mind”. But, for the one who performs yOga practice (of SamadharSana (equal vision)), after having controlled his mind by the means of karma yOga (which was explained previously), it (equal vision) becomes easy to attain.
+</details>
 </details>
 
 </div>

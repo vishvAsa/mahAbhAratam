@@ -138,6 +138,16 @@ As for the Tāmasa-Reason, enveloped as it is in Tamas, it perceives all things 
 
 “O PaarTha! (PRuTha’s son - Arjuna) That intellect, enveloped in darkness (ajnaana - ignorance), is Thaamasik in nature, which presents wrong as right (aDharma as Dharma) and which gives a perverse interpretation of every virtue (gives a diabolically opposite view – like aDharma as Dharma, asath as sath, false as truth etc…,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> adharmam dharmam ithi yA manyathE thamasAvruthA \|  
+> sarvArthAn viparIthAmS cha budhdhi: sA pArtha thAmasI \|\| 18.32
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! yA – that knowledge; thamasA AvruthA – covered with thamO guNam; adharmam dharmam ithi manyathE – confusing adharmam to be dharmam; sarvArthAn – all things (which are already present and to be acquired); viparIthAn cha (manyathE) – understanding contrarily; sA budhdhi: – that knowledge; thAmasI – is caused by thamO guNam.
+
+**Translation:** Oh son of kunthI! That knowledge which is covered with thamO guNam, which confuses adharmam to be dharmam and which understands all things (which are already present and to be acquired) contrarily, is caused by thamO guNam.
+</details>
 </details>
 
 </div>

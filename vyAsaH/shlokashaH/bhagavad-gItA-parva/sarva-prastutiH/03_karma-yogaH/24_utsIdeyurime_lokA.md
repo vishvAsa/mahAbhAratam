@@ -210,6 +210,16 @@ Hence, even for the specially distinguished men (who do not need any action) the
 
 (people will be ruined means - without proper Karma-Yoga, they will not be able to attain Salvation. It is only through the practice of Karma-Yoga, a person will realize his / her inability to practice proper Karma-Yoga. Then that person will certainly resort to SaraNaagathi and that SaraNaagathi, also known as Prapaththi or Bharanyaasam or Bhara-SamarpaNam, is sure to lead that person to Sri-VaikunTam, 400% guaranteed by Sri Varaaha-Swaamy, Sri Siitha-dhevi, Lord Sri-Raama and Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> uthsIdhEyur imE lokA na kuryAm karma chEdh aham \|  
+> sankarasya cha karthA syAm upahanyAm imA: prajA: \|\| 3.24
+
+**Word-by-word meanings:** aham – I; karma – actions (pertaining to the heritage of the family I am born in); na kuryAm chEth – did not perform; imE lOkA: – the residents of this world (who follow my discipline); uthsIdhEyu: – will be ruined; sankarasya – mixture (in the families of dedicated followers); karthA cha syAm – [I] would be the one who caused; thus, imA: prajA: – these people; upahanyAm – will be the cause for their downfall (in the future too).
+
+**Translation:** If I did not perform the actions, the residents of this world (who follow my discipline) will be ruined; I would be the one who caused mixture (impurity in the families of dedicated followers); thus, I would be the cause for the downfall (in the future too) of these people.
+</details>
 </details>
 
 </div>

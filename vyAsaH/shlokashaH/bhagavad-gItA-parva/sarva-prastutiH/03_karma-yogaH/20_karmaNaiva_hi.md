@@ -255,6 +255,15 @@ It will now be shown that karma-yoga has another aspect: that of becoming an ine
 
 (Royal Sages like Janaka Mahaa-Raaja and others, even though they are all well-qualified to practice Jnaana-Yoga, they still preferred to practice Karma-Yoga only. Other Mahathma-s also practiced Karma-Yoga to show the way to the public at large and not because they are incapable of practicing Jnaana-Yoga, the path of Knowledge).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> lOkasangraham EvApi sampaSyan karthum arhasi 3.20
+
+**Word-by-word meanings:** lOka sangraham Eva – To inspire [less-intelligent worldly] people only [to help them]; sampaSyan api – keeping that in mind; karthum arhasi – it is apt for you to engage in karma yoga.
+
+**Translation:** It is apt for you to engage in karma yOga keeping in mind to inspire [less-intelligent worldly] people only [to help them].
+</details>
 </details>
 
 </div>

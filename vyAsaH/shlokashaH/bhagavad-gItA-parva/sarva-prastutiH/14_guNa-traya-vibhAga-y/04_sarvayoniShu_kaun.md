@@ -153,6 +153,17 @@ Whatever forms are seen to proceed from the wombs of Devas, Gandharvas, Yakshas,
 
 (All beings taking birth in different wombs include Yaksha, Kinnara, GanDharva, Kimpurusha, Naaga, Sura, Nara, thiryak – animals, birds, snakes, plants and trees etc…, and for all of them Brahman – PrakRuthi is the womb, the mother. It is Bhagavaan Sri-Krishna who is the Father, implanting the seed, imbedding the germ-seed – the Sentient Souls into that Womb of PrakRuthi, according to the individual Karma-Phalam that all these Souls have to go through, with an appropriate body. In the Vedhic way of Creation, there are 26 Thathva-s – 1: PrakRuthi – the non-sentient, Achethana, matter; 2: Mahat – sometimes referred to as BuDhdhi – discriminative intellect; 3: Ahamkaara – the ego – the I-ness; 4: Manas – the mind; 5 to 9: The 5 Senses of Knowledge – Jnaana-Indhriyas – Thvak-Chakshu-Srothra-Jihva-GhraaNa – Skin, Eyes, Ears, Tongue and Nose; 10 to 14: The 5 Senses of Action – Karma-Indhriyas – Vaak-PaaNi-Paadha-Paayu-UpasTha – Mouth to talk, Hands to do things, Feet to walk, Excretory organ for eliminating and Genitals for procreation; 15 to 19: The 5 Subtle-Elements – Thanmaathra-s – Sabdha, SparSa, Ruupa, Rasa and GanDha – Sound as heard, Touching as sensation, Form as seen, Taste as experienced, Fragrance as smelled; and 20 to 24: The 5 Gross Elements – Pancha-Maha-Bhuutha-s – PruThvi-Aapa:-Thejo-Vaayu-AakaaSa: - Earth, Water, Fire, Wind and Ether – AkaaSa; 25: Purusha – the Sentient, Chethana, the Self; and 26: The Parama-Purusha – the Supreme Lord, Bhagavaan Sriman-Narayana / Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarva yOnishu kaunthEya mUrthaya: sambhavanthi yA: \|  
+> thAsAm brahma mahadhyOnir aham bIja pradha: pithA \|\| 14.4
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! sarva yOnishu – in all births such as dhEva (celestial), manushya (human), thiryak (animal) and sthAvara (plants); yA: mUrthaya: – those forms/bodies; sambavanthi – are appearing; thAsAm – for those bodies; mahath brahma – primordial matter (which is in effect state along with the chEthanas (souls)); yOni: – cause; aham – I am; bIjapradha: – unites the chEthanas (souls) with the matter (based on their individual karma); pithA – father.
+
+
+**Translation:** Oh son of kunthI! The primordial matter (which is in effect state along with the chEthanas (souls)) is the cause in all births such as dhEva (celestial), manushya (human), thiryak (animal) and sthAvara (plants) for those different forms/bodies which are appearing. I am the father who unites the chEthanas (souls) with the matter (based on their individual karma) [to create the variegated forms].
+</details>
 </details>
 
 </div>

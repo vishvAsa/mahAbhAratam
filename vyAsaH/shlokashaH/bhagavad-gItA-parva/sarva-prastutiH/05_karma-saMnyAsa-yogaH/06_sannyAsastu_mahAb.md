@@ -148,6 +148,16 @@ But he who has united himself to the method of Jñāna-yoga has to walk that Pat
 
 (God-Realization is easy for a Karma-Yogi. But that sage who follows only Jnaana-Yoga, will complete the Jnaana-Yoga with very great difficulty and that is why, God-Realization takes a very long time, may even take many births, through Jnaana-Yoga).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sanyAsas thu mahAbhAhO dhu:kham Apthum ayOgatha: \|  
+> yOgayukthO munir brahma na chirENAdhigachchathi \|\| 5.6
+
+**Word-by-word meanings:** mahAbhAhO – Oh mighty armed! sanyAsa: thu – gyAna yOga; ayOgatha: – without performing karma yOga first; Apthum dhu:kham – difficult to attain; yOga yuktha: – practitioner of karma yOga; muni: – meditating upon the AthmA (self); nachirENa – in a short span of time; brahma – AthmA which is great; adhi gachchathi – easily attains.
+
+**Translation:** Oh mighty armed! It is difficult to attain gyAna yOga without performing karma yOga first; but the practitioner of karma yOga, meditating upon the AthmA (self) easily attains AthmA, which is great, in a short span of time.
+</details>
 </details>
 
 </div>

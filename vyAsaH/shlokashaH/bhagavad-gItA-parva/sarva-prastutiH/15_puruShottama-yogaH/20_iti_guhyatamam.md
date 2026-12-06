@@ -225,6 +225,16 @@ Thus ends the Fifteenth Chapter named Purushoththama Yoga, in the Upanishath Bha
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ithi guhyathamam SAsthram idham uktham mayAnagha \|  
+> EthadhbudhvA budhdhimAn syAth kruthakruthyaS cha bhAratha \|\| 15.20
+
+**Word-by-word meanings:** anagha – Oh sinless! bhAratha – Oh descendant of bharatha! ithi – in this manner; idham – this purushOththama vidhyA; guhya thamam SAsthram – most secretive scripture; mayA – by me; uktham – instructed (to you); Ethath budhdhvA – knowing this; budhdhimAn syAth – one shall become wise to attain me; krutha kruthya: cha – shall have accomplished all the necessary tasks for such attainment.
+
+**Translation:** Oh sinless! Oh descendant of bharatha! In this manner, this most secretive scripture, purushOththama vidhyA, was instructed by me to you. Knowing this, one shall become wise to attain me and shall have accomplished all the necessary tasks for such attainment.
+</details>
 </details>
 
 </div>

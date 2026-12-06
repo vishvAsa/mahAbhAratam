@@ -100,6 +100,17 @@ Bhagavaan Sri-Krishna said: “O Paandava! (King Paandu’s son, Arjuna) That pe
 
 (illumination is knowledge due to Saththva-Guna, activity is due to Rajo-GuNa, and delusion is due to Thamo-GuNa. Both hatred and longing for anything, be it the three-GuNa-s or their effects, is not conducive for Self-realization or for God-Realization. So, a Realized person does not hate any of the three GuNa-s or their manifestations, nor crave for them if they are not manifested, but will only focus on how to get Liberation).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> prakASam cha pravruththim cha mOham Eva cha pANdava \|  
+> na dhvEshti sampravruththAni na nivruththAni kAnkshathi \|\| 14.22
+
+**Word-by-word meanings:** SrI bhagavAn uvAcha – SrI bhagavAn spoke; pANdava – Oh son of pANdu! (In matters other than AthmA); prakASam cha – clear knowledge (which is an effect of sathva guNam); pravruththim cha – efforts (which is an effect of rajO guNam); mOham Eva cha – bewilderment (which is an effect of thamO guNam); sampravruththAni – which obtains (unintentionally, or as a means); na dhvEShti – (one who has crossed the three qualities) does not hate. nivruththAni – that which separates from him (intentionally or as a means); na kAnkshathi – [he] does not desire.
+
+**Translation:** Oh son of pANdu! (In matters other than AthmA) One who has crossed the three qualities, does not hate clear knowledge (which is an effect of sathva guNam), efforts (which is an effect of rajO guNam) and bewilderment (which is an effect of thamO guNam) which he obtains (unintentionally, or as a means). He does not desire for that which separates from him (intentionally or as a means).
+</details>
 </details>
 
 </div>

@@ -118,6 +118,17 @@ There has not been in the past one man in all mankind, who has done to Me dearer
 
 “Among all the human beings, there is none who serves Me better than the one who preaches this Bhagavad-Gita to My devotees. There will be none more dearer to Me, on this Earth, than he who propagates this Bhagavad-Gita, relentlessly.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na cha thasmAn manushyEshu kaSchin mE priyakruththama: \|  
+> bhavithA na cha mE thasmAdhanya: priyatharO bhuvi \|\| 18.69
+
+**Word-by-word meanings:** bhuvi – in this world; manushyEshu – among men; thasmAth anya: kaSchith – other than the one who explains this SAsthram; mE – for me; priyakruththama: na cha – none who has performed a dearer service; hasmAth anya: – other than him; mE – for me; priyathara: bhavithA na cha – there will be none dearer in the future as well.
+
+
+**Translation:** In this world, among men, there is none who has performed a dearer service for me, other than the one who explains this SAsthram, and there will be none dearer in the future as well.
+</details>
 </details>
 
 </div>

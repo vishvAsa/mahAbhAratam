@@ -66,6 +66,16 @@ In regard to what,—knowing Thy great glory, Thy infinite Power, Thy measureles
 
 ”O Achyutha! (One who never lets down His devotees) For what-so-ever disrespect shown to You, for fun, or in a playful mood, while relaxing, or eating or sitting, when alone or in the company of others, I (Arjuna) beg Your (Bhagavaan Sri-Krishna’s) forgiveness, O Supreme Lord of Infinite Greatness! (Bhagavaan Sri-Krishna, the incomprehensible Lord of all the Millions of Universes in all the Millions of Brahmanda-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yachchAvahAsArtham asathkruthO’si vihAraSayyAsana bhOjanEshu \|  
+> EkO’tha vApyachyutha thathsamaksham thath kshAmayE thvAm aham apramEyam \|\| 11.42
+
+**Word-by-word meanings:** achyutha! – Oh one who does not abandon the devotees! apahAsArtham – as teasing; yath cha asathkruthO’si – whatever way you have been insulted by me; vihAra SayyAsana bhOjanEshu – while playing, reclining, sitting, eating and being together with you; athavA EkOpi – or while I was being alone; thath samaksham – or in front of others; yath asathkruthO’si – whatever way you have been insulted by me; thath – all of those; aham – I; apramEyam thvAm – immeasurable you; kshAmayE – request to pardon me.
+
+**Translation:** Oh one who does not abandon the devotees! I request you, the immeasurable, to pardon me for all of those ways you have been insulted by me while playing, reclining, sitting, eating and being together with you or while I was being alone or in front of others.
+</details>
 </details>
 
 </div>

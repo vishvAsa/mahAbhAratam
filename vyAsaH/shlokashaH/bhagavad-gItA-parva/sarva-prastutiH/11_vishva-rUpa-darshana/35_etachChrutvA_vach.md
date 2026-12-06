@@ -116,6 +116,17 @@ Sanjaya said: “Arjuna (Kiriiti, wearing a celestial crown) heard what the Supr
 
 (here, Krishnam means the Supreme Lord Sri-Krishna, who destroys all the shackles that bind all the devotees to this Samsaara – PrakRuthi, when they Surrender to Him).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sanjaya uvAcha  
+> EthachchruthvA vachanam kESavasya kruthAnjalir vEpamAna: kirItI \|  
+> namaskruthvA bhUya EvAha krishNam sagadhgadham bhIthabhItha: praNamya \|\| 11.35
+
+**Word-by-word meanings:** sanjaya uvAcha – sanjaya speaks; kESavasya – krishNa’s; Ethath vachanam – this speech SruthvA – hearing; kirItI – arjuna; namaskruthvA – bowing reverently (to krishNa); bhItha bhItha – being very frightened; bhUya Eva krishNa praNamya – bowing again to krishNa; kruthAnjali – performing anjali (joined palms); vEpamAna: – shivering; sagadhgadham Aha – spoke with a broken voice.
+
+**Translation:** sanjaya speaks – Hearing krishNa’s speech, arjuna bowing reverently (to krishNa), being very frightened, bowing again to krishNa, performing anjali (joined palms), shivering, spoke with a broken voice.
+</details>
 </details>
 
 </div>

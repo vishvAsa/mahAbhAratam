@@ -161,6 +161,16 @@ Does he then get lost by falling down from both sides, these being attainment of
 
 (Such a Yogic-dropout – or a Yoga-bhrashta, is not able to enjoy the pleasures in heaven and also unable to attain Liberation, and is called a ubhaya-bhrashta, who lost both worlds – Heaven and Sri-VaikunTam and what happens to that kind of a Yogi?).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kachchin nObhaya vibhrashtaSchinnAbhramiva naSyathi \|  
+> aprathishtO mahAbAhO vimUdO brahmaNa: pathi \|\| 6.38
+
+**Word-by-word meanings:** mahAbAhO – Oh mighty armed! brahmaNa: pathi vimUda: – being cut off from the yOga (path of karma yOga) of attaining brahmam; aprathishta: – not fixed (in goals such as reaching heaven etc) (in this manner); ubhaya vibhrashta: – missing out on both bhOgam (worldly enjoyment) and mOksham (liberation); chinnAbhram iva – like a divided cloud; kachchin na naSyathi – will he not be destroyed?
+
+**Translation:** Oh mighty armed [krishNa]! Will such person not be destroyed like a divided cloud, for being cut off from the yOga (path of karma yOga) of attaining brahmam and not fixed (in goals such as reaching heaven etc) in this manner, missing out on both bhOgam (worldly enjoyment) and mOksham (liberation)?
+</details>
 </details>
 
 </div>

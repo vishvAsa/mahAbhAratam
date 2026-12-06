@@ -196,6 +196,16 @@ Such a Bhakta is dear to Me.
 
 (If evil actions are like steel shackles, good actions are like gold shackles. Both good and bad Karma-s are keeping a person as a bonded slave to this Samsaara. If evil actions lead a person to hell for punishment, good actions lead to heaven for enjoyment and both will result in rebirth, and both are obstacles for attaining Salvation – Sri-VaikunTa-praapthi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yO na hrushyathi na dhvEshti na SOchathi na kAnkshathi \|  
+> SubhASubha parithyAgI bhakthimAn ya: sa mE priya: \|\| 12.17
+
+**Word-by-word meanings:** ya: na hrushyathi – that karma yOga nishta (karma yOga practitioner) who does not become joyful (on seeing pleasant aspects); na dhvEshti – who does not hate (unpleasant aspects); na SOchathi – does not worry (when losing pleasant aspects); na kAnkshathi – does not desire (to acquire new pleasant aspects); ya: – who; SubhASubha: parithyAgi – giving up puNya (virtuous) and pApa (sinful) karmas (actions); bhakthimAn – being devoted to me; sa: – he; mE priya: – is dear to me.
+
+**Translation:** That karma yOga nishta (karma yOga practitioner) who does not become joyful (on seeing pleasant aspects), who does not hate (unpleasant aspects), who does not worry (when losing pleasant aspects), who does not desire (to acquire new pleasant aspects), who is being devoted to me giving up puNya (virtuous) and pApa (sinful) karmas (actions), is dear to me.
+</details>
 </details>
 
 </div>

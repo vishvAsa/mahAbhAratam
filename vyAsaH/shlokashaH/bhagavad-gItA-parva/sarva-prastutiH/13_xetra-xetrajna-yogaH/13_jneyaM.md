@@ -306,6 +306,16 @@ It may be said that the Śruti: ‘Asat was in the beginning, etc’ refers to t
 
 (Ignorance: a tiny ant thinks it is equal to or greater than a mighty elephant – Soul, of the size of a small atom thinks it is equal to or greater than Bhagavaan Sri-Krishna. KaTa-Upanishat declares the same, in 1-2-18, the Soul, the one with Knowledge is neither born nor dies – न जायते म्रियते वा विपश्चिन् नायं कुतश्चिन् न बभूव कश्चित् । अजो नित्यः शाश्वतो ऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥. Similar passages are also seen in SwethaaSwathaara-Upanishat - 6-9 & 6-16: the Supreme Lord of all the gods and of all senses has no master nor denominations – न तस्य कश्चित् पतिरस्ति लोके न चेशिता नैव च तस्य लिङ्गम् । स कारणं करणाधिपाधिपो न चास्य कश्चिज् जनिता न चाधिपः ॥ स विश्व-कृद् विश्व-विद् आत्म-योनिर् ज्ञः काल-कालो गुणी सर्व-विद् यः । प्रधान-क्षेत्र-ज्ञ-पतिर् गुणेशः संसार-मोक्ष-स्थिति-बन्ध-हेतुः ॥ The Nature of Soul, which is extremely small, is also detailed in SwethaaSwathaara-Upanishat - 5-9 as: “ बालाग्र-शत-भागस्य शतधा कल्पितस्य च । भागो जीवः स विज्ञेयः स चानन्त्याय कल्पते ॥”. Brahman being Sath and Asath is from the Thaiththiriiya-Upanishat 2-7-1: असद् वा इदम् अग्र आसीत् । ततो वै सद् अजायत । तद् आत्मानं स्वयम् अकुरुत ।. That the Brahman which was undifferentiated, became differentiated with names and forms is given in BRuhadhaaraNyaka-Upanishat –1-4-7: तद् धेदं तर्ह्य् अव्याकृतम् आसीत् तन् नाम-रूपाभ्याम् एव व्याक्रियतासौ नामायम् इदꣳ रूप इति ।. That Paramaathma is within the Self, whose body is the Self and whom the Self does not know is given in the same BRuhadhaaraNyaka-Upanishat ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> gyEyam yath thath pravakshyAmi yath gyAthvAmrutham aSnuthE \|  
+> anAdhi math param brahma na sath than nAsadhuchyathE \|\| 13.12
+
+**Word-by-word meanings:** yath gyAthvA – knowing which; amrutham aSnuthE – attaining the imperishable state [of AthmA]; yath thath gyEyam – about such AthmA which is to be known; pravakshyAmi – I will explain you well; anAdhi – beginningless (and endless); math param – my subordinate/servitor; brahma – great; thath – that; na sath na asath uchyathE – it is not known by the word sath (AthmA in an effect state) or asath (AthmA in causal state).
+
+**Translation:** I will explain to you well about AthmA which is to be known, knowing which one attains the imperishable state [of AthmA]; it is beginningless (and endless), my subordinate/servitor, great and is not known by the word sath (AthmA in an effect state) or asath (AthmA in causal state).
+</details>
 </details>
 
 </div>

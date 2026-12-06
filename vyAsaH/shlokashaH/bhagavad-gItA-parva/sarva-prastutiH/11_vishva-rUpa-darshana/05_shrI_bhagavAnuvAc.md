@@ -158,6 +158,18 @@ Bhagavaan Sri-Krishna said: “O PaarTha! (Arjuna, PruTha’s son - PruTha is or
 
 (the Millions of forms of the Supreme Lord Sriman-Narayana could be in any of the five modes – Para, Vyuuha, Vibhava, Archa and Antharyaami and can also be in any number of all these Brahmaanda-s, with all Their sub- divisions in PrakRuthi, and beyond PrakRuthi in Sri-VaikunTam also, and in all the Millions of past Yuga-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> paSya mE pArtha rUpANi SathaSO’tha sahasraSa: \|  
+> nAnAvidhAni dhivyAni nAnAvarNAkruthIni cha \|\| 11.5
+
+
+**Word-by-word meanings:** SrI bhagavAn uvAchA – krishNa, the lord, explained; pArtha – Oh son of kunthI! mE – my; rUpANi – forms (which are present everywhere); paSya – see; atha – further; SathaSa sahasraSa cha – hundreds and thousands of; nAnA vidhAni – and many varieties; dhivyAni – amazing; nAnA varNa AkruthIni – see the forms which have many colours and states.
+
+**Translation:** krishNa, the lord, explained – Oh son of kunthI! see my forms (which are present everywhere); further, see the amazing forms which have many colours and states and which are in hundreds and thousands and in many varieties.
+</details>
 </details>
 
 </div>

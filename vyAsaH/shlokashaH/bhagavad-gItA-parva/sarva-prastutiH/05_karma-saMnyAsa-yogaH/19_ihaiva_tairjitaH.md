@@ -189,6 +189,16 @@ The sense is that those who could reflect on the equalness of all ātmas are, in
 
 (Those who can see the oneness of all Souls, have conquered this mortal world, while still living on this Earth itself. They know the Self, as servant of Brahman, Bhagavaan Sri-Krishna, is the same in all beings, whether that Soul is in the body of a god, or a human or an animal or a plant. As long as the Self is not contaminated with the PrakRuthi – the material nature, such great people can abide in the pure Self, and living in constant thoughts of Bhagavaan Sri-Krishna is Mukthi – winning over samsaara).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ihaiva thair jitha: sargO yeshAm sAmyE sthitham mana: \|  
+> nirdhOsham hi samam brahma thasmAth brahmaNi thE sthithA: \|\| 5.19
+
+**Word-by-word meanings:** yEshAm mana: – the minds of those; sAmyE – equality of AthmAs (explained in previous SlOkam); sthitham – firmly focused; thai: – by them; iha Eva: – in this current state of practice; sarga: – samsAram (bondage); jitha: – is overcome; nirdhOsham – free from defect (of being related to worldly matters); samam hi – (due to that) AthmA which is equal brahma – is known as brahma (AthmA); thasmAth – Thus thE – they; brahmaNi – in brahma; sthithA: – are well situated.
+
+**Translation:** Those whose minds are firmly focussed on equality of AthmAs (explained in previous SlOkam), overcome samsAram (bondage) in this current state of practice itself. brahma is that which is free from defect (of being related to worldly matters) and (due to that) AthmA which is equal. Thus, they [mentioned in the beginning] are well situated in brahma.
+</details>
 </details>
 
 </div>

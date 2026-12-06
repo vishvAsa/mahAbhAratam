@@ -156,6 +156,17 @@ Bhagavaan Sri-Krishna said: “I will declare another knowledge, which is the be
 
 (Great Sages attained Sri-VaikunTam – the eternal world of Bhagavaan Sri-Krishna. Once a Soul reaches Sri-VaikunTam, it will never take birth again due to Karma, since a bound-Soul – baDhdha becomes liberated – Muktha, only after exhausting all Karma – PraarabDha and Sanchitha-Karma-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> param bhUya: pravakshyAmi gyAnAnAm gyAnam uththamam \|  
+> yath gyAthvA munaya: sarvE parAm sidhdhim ithO gathA: \|\| 14.1
+
+**Word-by-word meanings:** param – different (from previously explained); bhUya: pravakshyAmi – I shall explain again (as explanation for previously explained); yath gyAthvA – attaining which knowledge; sarvE munaya: – all those who meditate upon which; itha: – from this samsAram (material realm); parAm sidhdhim gathA: – attaining the great realisation of their pure self; gyAnAnAm uththamam gyAnam – best among the knowledge (to know about prakruthi (matter) and purusha (soul))
+
+**Translation:** I shall explain again (as explanation for previously explained) the best among the knowledge (to know about prakruthi (matter) and purusha (soul)), which is different (from previously explained); attaining such knowledge, all those who meditate upon such knowledge, will be attaining the great realisation of their pure self, from this samsAram (material realm).
+</details>
 </details>
 
 </div>

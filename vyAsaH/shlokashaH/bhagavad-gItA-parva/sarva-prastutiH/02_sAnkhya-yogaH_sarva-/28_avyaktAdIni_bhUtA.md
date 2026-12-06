@@ -181,6 +181,17 @@ Having thus shown that even if it were true that body itself was ātmā, even th
 
 (It is beyond the control of any human being or even any god or animal or plant to choose the next body. The Only one who can bless us with Salvation is the Supreme Lord Sriman-Narayana or His other forms like Bhagavaan Sri-Lakshmi-NRusimha, Sri-Raama, Sri-Krishna etc.., )
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> avyakthAdhIni bhUthAni vyakthamadhyAni bhAratha \|  
+> avyakthanidhanAni Eva thathra kA paridhEvanA \|\| 2.28
+
+**Word-by-word meanings:** bhAratha – arjuna! bhUthAni – forms such as dhEva (celestial), manushya (human) etc; avyakthAdhIni – having an unmanifest primary state; vyakthamadhyAni – having a manifest intermediary state; avyakthanidhanAni Eva – having an unmanifest final state; thathra – in this matter; paridhEvanA – grieving; kA – why
+
+
+**Translation:** arjuna! All forms such as dhEva (celestial), manushya (human) etc are having an unmanifest primary state, a manifest intermediary state and an unmanifest final state. Why grieve in this matter?
+</details>
 </details>
 
 </div>

@@ -162,6 +162,16 @@ Questioned as to why the Blessed Lord, the Charioteer of Arjuna, while, out of l
 
 (Bhagavaan Sri-Krishna is addressed as dheva-vara, meaning, He is the Lord of Brahma and all other 330 Million gods. Ahir BuDhdhniya Samhitha states that – Only the Supreme Lord Sriman–NaaraayaNa deserves to be worshipped by all – gods, humans etc.., . All other gods are only called the worshippers of that Supreme Lord Sriman-Narayana. No one can ever understand the birth and activities of Bhagavaan Sri-Krishna, as mentioned in Bhagavad-Gita 4-9. Can anyone even imagine this Never-Before-Seen Visva-Ruupam of Bhagavaan Sri-Krishna or His proposed actions ? Arjuna is no exception, as all the gods themselves are perplexed looking at this Cosmic form, seen-never-before by Brahma, Rudhra, Indhra etc…, gods).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> AkhyAhi mE kO bhavAn ugrarUpO namO’sthu thE dhEvavara prasIdha \|  
+> vigyAthum ichchAmi bhavantham Adhyam na hi prajAnAmi thava pravruththim \|\| 11.31
+
+**Word-by-word meanings:** dhEvavara – Oh best among dhEvathAs! ugra rUpa bhavAn – you who are having very fierce form; ka – what do you desire to do? Adhyam bhavantham – about you who are the original cause; vigyAthum – to know; ichchAmi – I like; thava pravruththim – your desired activities nahi prajAnAmi – I don’t know; mE – for me; AgyAhi – please tell me; thE nama: asthu – let my salutations belong to you; prasIdha – be merciful.
+
+**Translation:** Oh best among dhEvathAs, who are having very fierce form! What do you desire to do? I would like to know about you who are the original cause. I don’t understood your desired activities. Please tell me those. Let my salutations belong to you. Be Merciful.
+</details>
 </details>
 
 </div>

@@ -48,6 +48,16 @@ title = "09 पुण्यो गन्धः"
 
 “I am (Bhagavaan Sri-Krishna) the sacred fragrance in Earth, the radiance in Fire (Agni), the life-principle in all beings (gods, humans, animals, birds, trees and plants) and the austerity (thapasya, meditation) of all the ascetics (aspiring for Salvation).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> puNyO gandha: pruthivyAm cha thEjaS chAsmi vibhAvasau \|  
+> jIvanam sarvabhUthEshu thapaS chAsmi thapasvishu \|\| 7.9
+
+**Word-by-word meanings:** pruthivyAm cha – in the earth; puNya: gandha: (asmi) – I am the fragrance; vibhAvasau – in fire; thEja: asmi – I am the light; sarva bhUthEshu – in all creatures; jIvanam (asmi) – I am the life; thapasvishu – in those thapasvi (those who carry out penance); thapa: cha asmi – I am the thapas (penance).
+
+**Translation:** I am the fragrance in the earth, the light in the fire, the life in all creatures and the penance in those persons who carry out penance.
+</details>
 </details>
 
 </div>

@@ -267,6 +267,16 @@ Again it is shown that everything is traceable to Yajña whether it be viewed fr
 
 (If we are cooking only to eat, without performing the sacrifices and without offering the prepared food items to gods, and in turn to the Supreme Lord Sriman-Narayana, who is the Antharyaami of all those gods, it is turning us into Sinners, and leads us to punishment in Naraka-loka, for the expiation of all those sins, and to future births. That is why, all religious people will only use those items that are fit to be offered and will eat only the Prasaadh – the mercy of the Lord, after offering all those prepared food items to the Supreme Lord Sriman-Narayana, everyday and every food item).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yagya SishtASina: santhO muchyanthE sarvakilbishai: \|  
+> bhunjathE thE thvagham pApA yE pachanthyAthma kAraNAth \|\| 3.13
+
+**Word-by-word meanings:** yagya SishtASina: – those who partake the remnants of sacrifice (which is part of worshipping bhagavAn); santha: – good people; sarvakibishai: – all sins (which are hurdles for self realisation); muchyanthE – are liberated; yE – those; AthmakAraNAth – only to satisfy their own hunger; pachanthi – cook and eat; thE thu – they; pApA: – being sinners; agham bhunjathE – verily eating sin.
+
+**Translation:** Those good people who partake the remnants of sacrifice (which is part of worshipping bhagavAn) are liberated from all sins (which are hurdles for self realisation); those sinners who cook and eat only to satisfy their own hunger are verily eating sin.
+</details>
 </details>
 
 </div>

@@ -132,6 +132,22 @@ Like one awakened from sleep, he strives again from where he had left before att
 
 “O Kuru-Nandhana! (Arjuna, born in the Kuru-VamSa) Having taken birth in that kind of a family of the pious and the prosperous or in a family of great Yogi-s, an unsuccessful Yogi regains that mental disposition, that Yogi had in the earlier births. From that level of spiritual disposition, a Yogi strives for full perfection in Yoga and attains Liberation.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thathra tham budhdhi samyOgam labhathE paurvadhaihikam \|  
+> yathathE thathO bhUya: samsidhdhau kurunandhana \|\| 6.43
+
+**Word-by-word meanings:** thathra – in those births; paurvadhaihikam – from previous birth; tham budhdhi samyOgam – the intelligence (relating to yOga); labhathE – attains. kuru nandhana – Oh descendant of kuru! thatha: – subsequently bhUya: – again; samsidhdhau – to fulfil the yOga nicely; yathathE – attempts.
+
+**Translation:** In those births, he attains the intelligence (relating to yOga) from previous birth. Oh descendant of kuru! Subsequently, he again attempts to fulfil the yOga nicely.
+
+> pUrvAbhyAsEna thEnaiva hriyathE hyavaSO’pi sa: \| 6.43
+
+**Word-by-word meanings:** thEna pUrvAbhyAsEna Eva – As a result of the yOga practice which was performed in previous birth; sa: – he; avaSa: api – involuntarily; hriyathE – is attracted (towards yOga).
+
+**Translation:** As a result of the yOga practice which was performed in previous birth, involuntarily he is attracted (towards yOga).
+</details>
 </details>
 
 </div>

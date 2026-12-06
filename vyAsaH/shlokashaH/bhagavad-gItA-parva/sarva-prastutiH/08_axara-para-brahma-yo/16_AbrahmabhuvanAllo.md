@@ -145,6 +145,17 @@ A dissertation is now entered into as regards the time-periods, appointed by Wil
 
 (There are Fourteen worlds in this PrakRuthi - the seven lower worlds – Athala, Vithala, Suthala, Thalaathala, Rasaathala, Mahaathala, Paathaala loka-s; and the seven upper worlds – Bhuu, Bhuvar, Swarga, Mahar, Thapo, Jana and Brahma-Loka-s. Even if a Soul reaches any of the 14 worlds all the way upto the Brahma-loka - the Highest loka in this material world, that Soul can stay there in that world for a long long time – enjoying all the pleasures as long as the puNya-Karma lasts. Once the PuNya-Karma is exhausted, that Soul must return to Earth and will get a rebirth, and this process is repeated. Only when a Soul attains Salvation and reaches Parama-Padham - Sri-VaikunTam – the eternal world beyond PrakRuthi, then only there is no rebirth).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Abrahma bhuvanAllOkA: punar AvarthinO’rjuna \|  
+> mAm upEthya thu kaunthEya punar janma na vidhyathE \|\| 8.16
+
+**Word-by-word meanings:** arjuna – Oh arjuna! Abrahma bhuvanAn lOkA: – all worlds upto brahma lOkam (which are inside the brahmANdam [an oval shaped universe of 14 layers, having brahma lOkam at the top]); punar Avarthina: – are subject to destruction; kaunthEya – Oh son of kunthI! mAm upEthya thu – but after attaining me; punar janma – rebirth; na vidhyathE – is not there.
+
+
+**Translation:** Oh arjuna! all worlds upto brahma lOkam (which are inside the brahmANdam [an oval shaped universe of 14 layers, having brahma lOkam at the top]) are subject to destruction; Oh son of kunthI! But after attaining me, there is no rebirth.
+</details>
 </details>
 
 </div>

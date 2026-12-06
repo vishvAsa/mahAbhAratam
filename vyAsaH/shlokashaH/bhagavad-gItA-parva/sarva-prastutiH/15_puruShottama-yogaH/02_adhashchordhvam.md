@@ -223,6 +223,21 @@ This Tree having the root in Brahma-loka, and the (branch-) ends in (the world o
 
 (The main roots of this tree are above, in Brahma-Loka and the secondary roots are in this mortal world, binding all humans with the Karma-Phalam of our actions. It is the Karma-Phalam that results in transmigration, with repeated cycles of Births-&-Deaths, as gods, humans, animals, plants etc…,. Its branches extending above and below refers to the celestials – Yakshas, Kinnaras, GanDharvas, and other gods and below - referring to the animals, birds, worms etc..,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> adhaS cha mUlAnyanusanthathAni karmAnubandhIni manushya lOkE \| 15.2
+
+**Word-by-word meanings:** (for this material realm which is a tree) adha: manushya lOkE cha – in the manushya lOka (earth), which is below; karmAnubandhIni – bondage of karma (deeds); mUlAni – roots; anusanthathAni – spread.
+
+**Translation:** (For this material realm which is a tree) In the manushya lOka (earth), which is below, the roots, i.e. the bondage of karma (deeds) are spread.
+
+> na rUpam asyEha thathOpalabhyathE nAnthO na chAdhir na cha samprathishtA \|\| 15.2
+
+**Word-by-word meanings:** asya – of this tree; rUpam – the aforementioned form; iha – by the samsAris (materialistic people) in this earthly abode; thathA na upalabhyathE – is not understood, as explained in previous SlOkams; antha: cha – the end (of this tree); na – not understood (as explained previously that it occurs on going beyond the qualities); Adhi: cha – the beginning (of this tree); na – not understood (as attachment to the qualities); samprathishtA cha – the source on which it stands; na – not understood (as ignorance).
+
+**Translation:** The aforementioned form of this tree, as explained in previous SlOkams, is not understood by the samsAris (materialistic people) in this earthly abode. The beginning (of this tree) is not understood (as attachment to the qualities) by them. The end (of this tree) is not understood (as explained previously that it occurs on going beyond the qualities). The source (of this tree) on which it stands is not understood (as ignorance).
+</details>
 </details>
 
 </div>

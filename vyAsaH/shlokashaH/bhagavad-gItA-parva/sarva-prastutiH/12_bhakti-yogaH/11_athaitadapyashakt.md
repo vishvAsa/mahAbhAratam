@@ -429,6 +429,16 @@ It will be shown further on that 'By worshipping Him by his acts, man wins the G
 
 (Karma-Yoga, actions done for the pleasure of Bhagavaan Sri-Krishna, will form the sprouts of Self-realization and God-realization through Bhakthi, as will be seen in the next few verses and also from the 32 Vidhya-s of Bhakti-Yoga, gleaned from various SRuthi texts – Upanishath-s, as explained a little later in this Chapter on Bhakthi-Yoga).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> atha ithadhapyaSakthO’si karthum madhyOgam ASritha: \|  
+> sarva karma pala thyAgam thatha: kuru yath AthmavAn \|\| 12.11
+
+**Word-by-word meanings:** atha – now; math yOgamASritha: – pursuing bhakthiyOgam towards me; Ethath api karthum aSaktha: asi – if unable to perform this activity (which is the beginning stage of bhakthiyOgam); thatha: – then; yath AthmavAn – having controlled the mind (through karma yOgam); sarva karma pala thyAgam kuru – give up the fruits of all activities (as part of being engaged in gyAnayOgam which will instill parabhakthi (full attachment to bhagavAn)).
+
+**Translation:** Now, if you are unable to perform this activity (which is the beginning stage of bhakthiyOgam) of pursuing bhakthiyOgam towards me, then, having a controlled mind, give up the fruits of all activities (as part of being engaged in gyAnayOgam which will instill parabhakthi (full attachment to bhagavAn)).
+</details>
 </details>
 
 </div>

@@ -218,6 +218,16 @@ Inasmuch as no such properties are discovered in a dead body, it is concluded th
 
 (there is no difference in the essential nature of individual Selves in different bodies of gods, humans, animals and plants. It is the Supreme Lord Sriman-Narayana who supports the different Elements – Earth, Water, Fire, Air and Ether, which evolve into physical bodies of gods, humans, animals, plants etc….,. Bhagavaan Sri-Krishna digests all the food that all the beings are eating and produces their off-springs also).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> avibhaktham cha bhUthEshu vibhaktham iva cha sthitham \|  
+> bhUthabharthru cha thath gyEyam grasishNu prabhavishNu cha \|\| 13.16
+
+**Word-by-word meanings:** thath – that AthmA; bhUthEshu cha – (though present) in all bodies (such as dhEva (celestial), manushya (human), thiryak (animal), sthAvara (plant)); avibhaktham – remains undivided; (still) vibhaktham iva cha sthitham – (for the ignorant) appears to be divided (as dhEva etc); bhUtha bharthru cha – as the supporter of creatures (such as dhEva etc); grasishNu (cha) – as the devourer (of food prepared using creatures); prabhavishNu cha – as the cause (in the form of semen, foetus etc) for changes; gyEyam – is to be known (as different from the creatures)
+
+**Translation:** That AthmA, (though present) in all bodies (such as dhEva (celestial), manushya (human), thiryak (animal), sthAvara (plant)) remains undivided; still, (for the ignorant) appears to be in divided (as dhEva etc); due to the AthmA being the supporter of creatures (such as dhEva etc), the devourer (of food prepared using creatures) and the cause (in the form of semen, foetus etc) for changes, it is to be known (as different from the creatures).
+</details>
 </details>
 
 </div>

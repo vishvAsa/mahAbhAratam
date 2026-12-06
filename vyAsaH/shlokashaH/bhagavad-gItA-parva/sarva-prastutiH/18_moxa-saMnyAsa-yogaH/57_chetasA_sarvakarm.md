@@ -135,6 +135,23 @@ With heart (chitta or thoughts) placed on Me, (or thy heart given to Me), thou s
 
 (Similar statements are in Bhagavad-Gita 3-30: “मयि सर्वाणि कर्माणि – संन्यस्याध्यात्म-चेतसा ।”. Another beautiful aspect is that Our Supreme Lord Sriman-Narayana is both the Means and the Goal also. Here BuDhdhi-Yoga is that special state of mind of a pure devotee seeking Salvation, without any feeling of the doership or a desire for the fruits of all actions that one may enjoy – a pure devotee is neither the doer nor the enjoyer)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> chEthasA sarvakarmANi mayi sannyasya mathpara: \|  
+> budhdhiyOgam upASrithya machchiththa: sathatham bhava \|\| 18.57
+
+**Word-by-word meanings:** chEthasA – with the thought (that the AthmA is mine, and it’s controlled by me); sarva karmANi – all actions; mayi sannyasya – as offerings to me; mathpara: – considering me as the result; budhdhi yOgam upASrithya – with the previously explained total sacrifices; sathatham – always; machchiththa: bhava – have your heart focussed on me.
+
+**Translation:** With the thought (that the AthmA is mine, and it’s controlled by me), performing all actions as offerings to me, considering me as the result, with the previously explained complete sacrifices, have your heart always focussed on me.
+
+> machchiththa: sarva dhurgANi math prasAdhAth tharishyasi \| 18.57
+
+**Word-by-word meanings:** machchiththa: – Placing your heart in me (if you performed all actions as explained previously); sarva dhurgANi – all hurdles which bind [you] in this samsAram (material realm); math prasAdhAth – with my grace; tharishyasi – will cross over.
+
+
+**Translation:** Placing your heart in me (if you performed all actions as explained previously), with my grace you will cross over all hurdles which bind [you] in this samsAram (material realm).
+</details>
 </details>
 
 </div>

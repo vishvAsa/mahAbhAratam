@@ -89,6 +89,16 @@ After making a survey of the party of Dhṛitarāshtra ranged in battle-order, (
 
 As all the great heroes Bhishma, DhroNa and other important kings are watching, Bhagavaan Sri-Krishna told Arjuna: “O PaarTha! (PruTha’s son, Kunthi’s original name PruTha, sister of Bhagavaan Sri-Krishna’s father, Vasudheva) Look at all the great heroes assembled here for the battle.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> bhIshma dhrONa pramukatha: sarvEshAm cha mahIshidhAm \|  
+> uvAcha pArtha paSyaithAn samavEthAn kurUnithi \| 1.25
+
+**Word-by-word meanings:** bhIshma dhrONa pramukatha: – in front of bhIshma and dhrONa; sarvEshAm mahIkshithAm cha (pramUkatha:) – in front of all the kings; pArtha – Oh son of prthA (kunthI)! samavEthAn – (those who assembled) to fight; EthAn kurUn – these dhuryOdhana et al who are descendants of kuru vamSam; paSya – see; ithi – thus; uvAcha – spoke.
+
+**Translation:** (Continued from previous SlOkam – positioning the chariot in-front of bhIshma dhrONa and others, krishNa tells arjuna) “Oh pArtha! See these dhuryOdhana et al who are descendants of kuru vamSam who are assembled to fight here”.
+</details>
 </details>
 
 </div>

@@ -138,6 +138,16 @@ Such a person is said to be the surmounter of the qualities.
 
 (All GuNa-athiitha-s accept both pleasure and pain the same. They realize that pleasure and pain are experiences of the body. As they are already realized that they are the Soul and not the body, they have nothing to do about bodily considerations of pain and pleasure. Pleasure and pain, due to birth or death, are to the body, as the effects of the three GuNa-s. Whereas, the Soul which is of the form of pure Knowledge - Jnaana, has nothing to do with these effects of the GuNa-s. Be it gold, stone or dirt, they are of no value to Realized Souls. Intelligence is to know that the Soul is not the body, and the bodily pleasures and pains have no bearing on the Soul. Friends and enemies are again bodily denominations and the Soul has nothing to do with either the friend or an enemy. They do not treat anyone as enemy, but it is the others who think of them as their enemies. All initiatives for any enterprise are only sources of misery and the realized Souls abandon all such initiatives for any and all such enterprises).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mAnAvamAnayOs thulyas thulyO mithrAripakshayO: \|  
+> sarvArambha parithyAgI guNAthItha: sa uchyathE \|\| 14.25
+
+**Word-by-word meanings:** mAna avamAnayO: thulya: – treating equally when others honour and insult; mithra ari pakshayO: thulya: – treating equally friends and foes; sarva Aramba parithyAgI – giving up all activities which lead to bodily bondage; sa: – he; guNAthItha: – beyond the (three) qualities; uchyathE – is said to be.
+
+**Translation:** … one who treats equally when others honour and insult, treats equally friends and foes and has given up all activities which lead to bodily bondage, is said to be beyond the (three) qualities.
+</details>
 </details>
 
 </div>

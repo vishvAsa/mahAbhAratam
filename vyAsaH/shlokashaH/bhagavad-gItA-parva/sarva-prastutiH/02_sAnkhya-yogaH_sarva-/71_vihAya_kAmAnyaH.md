@@ -111,6 +111,16 @@ Kāmas=desires, or those things that are wished to be enjoyed, sound etc. Whichs
 
 (The mistaken notion that the body is the Soul, is the root cause of all misery. The body which has birth, growth and death, can never be identified as Soul, which has no birth, no growth and no death. The body is perishable, whereas the Soul is Eternal. The body can be that of a god, a human being, an animal or a tree, whereas the Soul has NO such distinctions in what-so-ever body the Soul is).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vihAya kAmAn ya: sarvAn pumAmScharathi ni:spruha: \|  
+> nirmamo nirahankAra: sa SAnthim adhigachchathi \|\| 2.71
+
+**Word-by-word meanings:** ya: pumAn – that man; sarvAn kAmAn – all worldly pleasures; vihAya – giving up; ni:spruha: – being detached (in them); nirmama: – being devoid of mamakAra (ownership); nirahankAra: – being devoid of ahankAra (confusing AthmA with body); charathi – one who lives; sa: – he; SAnthim adhigachchathi – attains the peace of being relieved from worldly pleasures
+
+**Translation:** That man who lives giving up all worldly pleasures, being devoid of mamakAra (ownership) and ahankAra (confusing AthmA with body), attains the peace of being relieved from worldly pleasures.
+</details>
 </details>
 
 </div>

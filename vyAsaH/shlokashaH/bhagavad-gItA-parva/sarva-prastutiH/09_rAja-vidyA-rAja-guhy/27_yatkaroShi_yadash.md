@@ -185,6 +185,16 @@ The import is this: ‘In all acts constituting yāgas (sacrifices) and dānas (
 
 (Let us dedicate all acts we do, materialistic or religious, to Bhagavaan Sri-Krishna, as He is the Supreme-Purusha and the Master – Seshi, of all Chethanas and Achethanas. The individual Soul is a servant – Sesha of Bhagavaan Sri-Krishna, and we can at the most be an agent, the worshipper and the experiencer. When everything we do is offered with utmost love to Bhagavaan Sri-Krishna, it translates to pure Bhakthi, which leads us all to SaraNaagathi that guarantees us Salvation at the end of this life itself).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yath karOshi yadhaSnAsi yajjuhOshi dhadhAsi yath \|  
+> yath thapasyasi kaunthEya thath kurushva madharpaNam \|\| 9.27
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! yath karOshi – whatever worldly activities you engage in (for your livelihood); yath aSnAsi – whatever you eat (to sustain yourself in this world); (as ordained in vEdham); yath juhOshi – whatever hOmam (fire rituals) you do; yath dhadhAsi – whatever charity you do; yath thapasyasi – whatever penance you do; thath – all of those; math arpaNam kurushva – dedicate to me
+
+**Translation:** Oh son of kunthI! Whatever worldly activities you engage in (for your livelihood), whatever you eat (to sustain yourself in this world), (as ordained in vEdham) whatever hOmam (fire rituals) you do, whatever charity you do, whatever penance you do, dedicate all of those to me.
+</details>
 </details>
 
 </div>

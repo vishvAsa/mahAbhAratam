@@ -109,6 +109,17 @@ Others, who are unfit for Jñāna-yoga, as well as those who are fit but who pre
 
 (In this verse, the word Aathma is used three times with three different meanings – Aathmani = in the body; Aathmaanam = the Self - Soul; and Aathmanaa = with the help of a pure mind. Maharaaja Janaka is the most famous practitioner of Karma-Yoga, which includes within itself the Jnaana (knowledge) also.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhyAnEnAthmani paSyanthi kEchidhAthmAnam AthmanA \|  
+> anyE sAnkhyEna yOgEna karmayOgEna chAparE \|\| 13.24
+
+
+**Word-by-word meanings:** kEchith – some (who are experts in yOga); Athmani – (dwelling) in body; AthmAnam – their AthmA; AthmanA – with their mind; dhyAnEna – through [dhyAna] yOga; paSyanthi – are seeing; anyE – some others (who are not experts in yOga); sAnkhyEna yOgEna – through gyAna yOga (making their mind qualified for dhyAna yOga and seeing the AthmA as explained previously); aparE cha – yet others; karma yOgEna – through karma yOga (which includes gyAna yOga, making their mind qualified for dhyAna yOga and seeing the AthmA as explained previously).
+
+**Translation:** Some (who are experts in yOga) are seeing their AthmA which is (dwelling) in body, with their mind through [dhyAna] yOga. Some others (who are not experts in yOga) are making their mind qualified for dhyAna yOga through gyAna yOga and seeing the AthmA as explained previously. Yet others are making their mind qualified for dhyAna yOga through karma yOga (which includes gyAna yOga) and seeing the AthmA as explained previously.
+</details>
 </details>
 
 </div>

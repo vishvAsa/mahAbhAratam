@@ -3,4 +3,4 @@ title = "+पुत्तूर् कृष्णस्वामी (tr. Sarath
 author = "Puttūr Krishnaswami Iyengar (tr. Sarathy Thothathri)"
 +++
 
-Source: [http://githa.koyil.org](http://githa.koyil.org)
+All 700 ślokas (Chapters 1–18) have been interleaved into `../../sarva-prastutiH/` under `रामानुजः` → `पुत्तूर् कृष्णस्वामी (En)`. Frontmatter and pronunciation guide are retained in `00_frontmatter.md`.

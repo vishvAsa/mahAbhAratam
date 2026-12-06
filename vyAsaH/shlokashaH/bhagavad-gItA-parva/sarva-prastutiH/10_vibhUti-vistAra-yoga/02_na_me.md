@@ -177,6 +177,17 @@ That knowledge concerning Me is now stated, which Devas etc., cannot conceive,�
 
 (It is the Jnaana given to them, by Bhagavaan Sri-Krishna, according to their puurva-Janma-Karma-phalam, that gave these beings their birth as gods, great Sages etc.., . Still their Jnaana is very limited compared to the Unlimited Jnaana of Bhagavaan Sri-Krishna and so all of them cannot comprehend His greatness and all His KalyaaNa-GuNa-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na mE vidhu: suragaNA: prabhavam na maharshaya: \|  
+> aham Adhir hi dhEvAnAm maharshINAm cha sarvaSa: \|\| 10.2
+
+
+**Word-by-word meanings:** suragaNA: – Groups of dhEvas (celestial beings); mE prabhavam – my greatness; na vidhu – do not know; maharshaya – great sages; na vidhu: – also do not know (that); hi – This is because; dhEvAnAm – for the dhEvas; maharshINAm cha – and for the great sages; aham – I; sarvaSa – in all aspects; Adhi: – not the origin?
+
+**Translation:** Groups of dhEvas (celestial beings) do not know my greatness. Great sages also do not know that. This is because, am I not the origin for these dhEvas and the great sages?
+</details>
 </details>
 
 </div>

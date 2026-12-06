@@ -138,6 +138,16 @@ Reason is next assigned, why the attainers of fortune return, and why the attain
 
 (Only those devotees who are initiated into SaraNaagathi or who became perfect in the Bhakthi-Yoga, will attain Sri-VaikunTam. Such devotees are well aware of the true nature of the Supreme Lord Sri-Krishna. They know that Lord Sriman-Narayana and His Incarnations like Sri-Lakshmi-Narasimha or Sri Rama or Sri-Krishna only can bless them with Salvation. They crave each and every moment for Lord Sri-Krishna because they are unable to live without Him and He is their only possession. Their minds are ever-attached to Lord Sri-Krishna, and they feel like a fish out of water without their Lord Sri-Krishna. Devotees feel that they own Him, as their own personal property).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mAm upEthya punar janma dhu:khAlayam aSASvatham \|  
+> nApnuvanthi mahAthmAna: samsidhdhim paramAm gathA: \|\| 8.15
+
+**Word-by-word meanings:** paramAm samsidhdhim gathA: – those who attained me, the ultimate goal; mahAthmAna: – gyAnis, who are great souls; mAm – me; upEthya – after attaining; dhu:khAlayam – abode of all sufferings; aSASvatham – temporary; janma – [material] body; puna: – again; na Apnuvanthi – do not attain.
+
+**Translation:** Those gyAnis, the great souls, who attained me, the ultimate goal, after attaining me, do not again acquire a [material] body which is the abode of all sufferings and is temporary.
+</details>
 </details>
 
 </div>

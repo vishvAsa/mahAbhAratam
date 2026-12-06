@@ -119,6 +119,16 @@ Hence as act comes natural, easy of execution, and is beset with no dangers, let
 
 (Karma-Yoga is still advisable for everyone to practice, even if some people are capable of practicing Jnaana-Yoga, because imperfections like pain and negligence are normal to everyone, be it in Karma-Yoga or Jnaana-Yoga. Mahaathma-s like King Janaka practiced Karma-Yoga, even though they were well qualified to practice Jnaana-Yoga).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sahajam karma kaunthEya sadhOsham api na thyajEth \|  
+> sarvArambhA hi dhOshENa dhUmEnAgnir ivAvruthA: \|\| 18.48
+
+**Word-by-word meanings:** kaunthEya – Oh son of kunthI! sahajam karma – karma yOga which is naturally fitting [for the nature of individuals]; sa dhOsham api – even with blemishes; na thyajEth – cannot be given up; hi – because; dhUmEna – by smoke; agni: iva – like fire (which is surrounded); sarvArambhA: – all actions such as karma yOga, gyAna yOga etc; dhOshENa AvruthA: – surrounded by blemishes.
+
+**Translation:** Oh son of kunthI! karma yOga which is naturally fitting [for the nature of individuals], even with blemishes, cannot be given up; because, all actions such as karma yOga, gyAna yOga etc are surrounded by blemishes just like fire is surrounded by smoke.
+</details>
 </details>
 
 </div>

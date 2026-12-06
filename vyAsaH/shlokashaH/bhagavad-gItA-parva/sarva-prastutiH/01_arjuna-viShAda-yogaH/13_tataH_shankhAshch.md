@@ -54,6 +54,17 @@ title = "13 ततः शङ्खाश्च"
 
 Then, many Sankha-s, trumpets, kettle-drums, tabors and blow-horns were sounded, and that noise created a terrific atmosphere (creating an unimaginable terror in the hearts of Kaurava-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thatha: SankAScha bhEryaScha paNavAnaka gOmukA: \|  
+> sahasaivAbhyahanyantha sa SabdhasthumulObhavath \|\| 1.13
+
+
+**Word-by-word meanings:** thatha: – subsequently; SankA: cha bhErya: cha paNava Anaka gOmukA: – various musical instruments like Sanka (conch), bhEri (kettle-drum), paNava (small-drum), Anaka (double-drum), gOmuka (cow-horn); sahasA Eva – immediately; abhyahanyantha – made noise; sa: Sabdha: – that noise; thumula abhavath – became very loud.
+
+**Translation:** Subsequently, various musical instruments like Sanka (conch), bhEri (kettle-drum), paNava (small-drum), Anaka (double-drum), gOmuka (cow-horn) were played immediately to make noise which became very loud.
+</details>
 </details>
 
 </div>

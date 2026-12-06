@@ -280,6 +280,16 @@ The supremacy (=paramatvam) of this light consists in its efficiency to light up
 
 ”That Supreme state (reaching Parama-Padham - Sri-VaikunTam), attaining which an individual Soul will NEVER return (to this mortal world of repeated cycles of Births-&-Deaths), is Mine (Bhagavaan Sri-Krishna’s). The Sun does not illuminate (that Sri-VaikunTam), nor Moon nor Agni (Jnaana alone illuminates the Sun, Moon and Agni).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na thadhbhAsayathE sUryO na SaSAnkO na pAvaka: \|  
+> yadh gathvA na nivarthanthE thadhdhAma paramam mama \|\| 15.6
+
+**Word-by-word meanings:** yadh gathvA – after reaching where; na nivarthanthE – there is no return (to samsAram for those who reached there); thath – that light of jIvAthmA; sUrya: na bhAsayathE – not illuminated by sun; SaSAnka: na (bhAsayathE) – not illuminated by moon; pAvaka: na (bhAsayathE) – not illuminated by fire; thath – That; paramam dhAma – supreme light; mama – is mine.
+
+**Translation:** That light of jIvAthmA, after reaching where, there is no return (to samsAram for those who reached there), is not illuminated by the sun, moon and fire. That supreme light is mine.
+</details>
 </details>
 
 </div>

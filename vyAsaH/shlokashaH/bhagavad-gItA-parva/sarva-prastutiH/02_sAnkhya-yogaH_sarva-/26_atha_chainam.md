@@ -171,6 +171,16 @@ If thou wouldst still consider this ātmā to be the body itself subject to cons
 
 “Arjuna! (what is the use of your being called mahaa-baahu, one with great arms, if you do not want to take part in this most important war that is going to decide what Dharma and ADharma are) Even if you consider that this Self as constantly born and dying (like this body), still you should not grieve for it (as it will be born again after death, just like a body comes into existence, disappears and reappears as another body).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> atha chainam nithyajAtham nithyam vA manyasE mrutham \|  
+> thathApi thvam mahAbhAhO nainam Sochithum arhasi \|\| 2.26
+
+**Word-by-word meanings:** mahAbhAhO – Oh mighty armed! atha: – unlike previously explained; Enam – this AthmA; nithyajAtham – taking birth repeatedly; nithyam mrutham vA cha – the body which is dying repeatedly; manyasE (chEth) – if you consider; thathA api – even in that case; thvam – you; Evam – in this manner; SOchitham – to grieve; na arhasi – have no reason
+
+**Translation:** Oh mighty armed! Unlike previously explained, if you consider this AthmA to be taking births and dying repeatedly, even in that case, you have no reason to grieve in this manner.
+</details>
 </details>
 
 </div>

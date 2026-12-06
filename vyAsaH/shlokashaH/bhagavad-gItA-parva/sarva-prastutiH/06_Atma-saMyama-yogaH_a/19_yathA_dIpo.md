@@ -192,6 +192,16 @@ The purport is, that ātma shines steady and radiant in its light of intelligenc
 
 (The Self must always be focused on illuminating the light of Jnaana – Knowledge. That is possible when the mind stops going after the sense-objects. But the senses are always going after the sense-objects. So the senses must be kept under strict control by the mind and then only the mind can be engaged in meditation on the Self and the Super-Self. That focused mind leads us to Salvation through Total-Surrender).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathA dhIpO nivAthasthO nEngathE sOpamA smruthA \|  
+> yOginO yathachiththasya yunjathO yOgam Athmana: \|\| 6.19
+
+**Word-by-word meanings:** yatha chiththasya – having a mind which is restrained (from worldly pleasures); yOgam yunjatha: – being the one who engages in practice of yOga in AthmA related matters; yOgina: – yOgi’s; Athmana: – for the Athma svarUpam (true nature of the self); nivAthastha: – in a windless place; dhIpa: – lamp; yathA na ingathE – how it stays without flickering; sA – that state; upamA – example; smruthA – said.
+
+**Translation:** The lamp which stays without flickering in a windless place is said as an example for the true nature of a yOgi who is having a restrained mind and is engaged in the practice of yOga in AthmA related matters.
+</details>
 </details>
 
 </div>

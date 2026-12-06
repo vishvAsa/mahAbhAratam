@@ -135,6 +135,16 @@ I take, that all that Thou sayest is but fact, not a mere (poetic) description;�
 
 (Even though the word Bhagavaan is sometimes used for Vedha-Vyaasa and others out of respect – as given in Vishnu-Sahasra-naama as “Vedha-Vyaaso Bhagavaan Rushi:” - Bhagavaan means One who has all the six Opulences – Jnaana, Bala, AiSwarya, Viirya, Sakthi and Theja, in Unsurpassed Pari-Puurna form and that Bhagavaan Sabdham is applicable only to Sriman-Narayana and to His Puurna-Avathaaraas like Sri Lakshmi-Nrusimha, Sri-Raama, Sri-Krishna etc.., )
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarvamEthadhrutham manyE yan mAm vadhasi kESava \|  
+> na hi thE bhagavan vyakthim vidhur dhEvA na dhAnavA: \|\| 10.14
+
+**Word-by-word meanings:** kESava – Oh kESava! mAm – to me; yath vadhasi – explaining about your wealth and auspicious qualities; sarvam Ethath – all of these; rutham manyE – I believe to be true.(Thus) bhagavan – Oh one who is complete in gyAnam (knowledge), Sakthi (ability) etc! thE vyakthim – to even speak about you; dhEvA – dhEvas (celestial beings); na hi vidhu – will not know! dhAnavA – asuras and rAkshasas (demoniac); na hi vidhu – will not know!
+
+**Translation:** Oh kESava! I believe all of these wealth and auspicious qualities of yours which you are explaining to me, to be true. Oh one who is complete in gyAnam (knowledge), Sakthi (ability) etc! Neither the dhEvas (celestial beings) nor the asuras and rAkshasas (demoniac) will know to even speak about you.
+</details>
 </details>
 
 </div>

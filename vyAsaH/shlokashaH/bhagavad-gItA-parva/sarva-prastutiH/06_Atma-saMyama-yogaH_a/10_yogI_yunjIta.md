@@ -202,6 +202,16 @@ Aparigrahaḥ = to be quit of every possession or property save ātma.
 
 (A Yogi should always remain alone, in a solitary place, devoid of noise and crowd and control the mind and thoughts and focus them only on Bhagavaan Sri-Krishna. That Yogi must not crave for any material possessions and must depend on the Supreme Lord Sriman-Narayana, only for the bare minimum basic day-to-day needs, just to live).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yOgI yunjItha sathatham AthmAnam rahasi sthitha: \|  
+> EkAkI yathachiththAthmA nirASIr aparigraha: \|\| 6.10
+
+**Word-by-word meanings:** yOgI – (previously mentioned) karma yOgi; sathatham – every day, at specific times set aside for yOga; rahasi sthitha: – being in a secluded place; EkAkI – that too, being alone; yatha chiththAthmA – having control over the wandering mind; nirASI: – being desireless (on aspects other than AthmA); aparigraha: – without the thought of belongingness (in such aspects); AthmAnam – self; yunjItha – will engage in meditating and seeing.
+
+**Translation:** Such karma yOgi, every day, at specific times setaside for yOga, being alone in a secluded place, having control over the wandering mind, being desireless, without the thought of belongingness (in such aspects), will engage in meditating and seeing the self.
+</details>
 </details>
 
 </div>

@@ -220,6 +220,27 @@ Though I am Such, the ignorant world, consisting of devas, man, animals, trees (
 
 (All the different Universes – Brahmaanda-s, consisting of the Chethana-s and Achethana-s, have evolved from the Supreme Lord Sriman-Narayana, are withdrawn again into Him and are abiding in Him only. The Chethana-s and the Achethana-s make up the Divine body of Lord Sriman-Narayana and He is the inner Soul for that Body. It is evident that all the gods, humans etc.., are completely deluded by the three GuNa-s of PrakRuthi, as explained in Srimath-Bhaagavatham – Brahma stealing all the calves and cowherd boys of Lord Sri-Krishna, Rudhra fighting on behalf of BaaNa-asura with Lord Sri-Krishna, Indhra ordering terrible rains during GovarDhanoDharaNam etc…,)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thribhir guNamayair bhAvair Ebhi: sarvam idham jagath \|  
+> mOhitham nAbhijAnAthi mAm Ebhya: param avyayam \|\| 7.13
+
+
+**Word-by-word meanings:** sarvam idham jagath – all jIvAthmAs in this world; Ebhi: thribhi: guNamayai: bhAvai: – by the objects which are of these three qualities (sathva, rajas, thamas); mOhitham – confused; Ebhya: param – superior to these; avyayam – always unchanging; mAm – me; na abhijAnAthi – does not know.
+
+**Translation:** All jIvAthmAs in this world being confused by the objects which are of these three qualities (sathva, rajas, thamas), do not know me who is superior to these and always unchanging.
+
+> dhaivI hyEshA guNamayI mama mAyA dhurathyayA \| 7.13
+
+**Word-by-word meanings:** mama – mine; EshA – this; guNamayI – filled with three qualities; mAyA – material nature/realm; dhaivI – since created by me who is the dhEva (God); dhurathyayA – is difficult to cross over (by any individual’s efforts).
+
+**Translation:** This material nature/realm which is mine and filled with three qualities (sathva, rajas, thamas) is difficult to cross over (by any individual’s efforts) since it is created by me who is the dhEva (God).
+
+**Additional notes:**
+
+mAyA has several meanings. While some may consider mAyA as illusion, it is not always correct to explain in that sense. The term mAyA has been used in many places to explain “marvellous, amazing aspects/things”. bhagavAn’s creation of this material realm is so variegated that it is marvellous and amazing. Yet, there are many pitfals here due to its temporary and ever-changing nature. This is why this material realm is considered as a sorrow-filled abode. So, krishNa is highlighting the great difficulty in overcoming it with one’s own effort.
+</details>
 </details>
 
 </div>

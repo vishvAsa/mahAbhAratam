@@ -213,6 +213,16 @@ So describes a Sruti passage: 'This Self cannot be obtained by instruction, nor 
 
 “I (the Supreme Lord Sri-Krishna, in the Cosmic form ) can not be seen like this as you have seen now, either by the study and teaching of the Vedha-s, or by practicing austerities, or by giving gifts of charity, or by performing any number of the prescribed Vedhic Sacrifices (Yaaga-s etc..,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> nAham vEdhair na thapasA na dhAnEna na chejyayA \|  
+> Sakya EvamvidhO dhrashtum drushtavAn asi mAm yathA \|\| 11.53
+
+**Word-by-word meanings:** mAm yathA dhrushtavAn asi – How you have seen me; Evam vidha – in that manner; aham – I vEdhai: dhrashtum na Sakya: – cannot be seen through vEdham; thapasA dhrashtum na Sakya: – cannot be seen through penance; dhAnam dhrashtum na Sakya: – cannot be seen through charity; ijyayA dhrashtum na Sakya: – cannot be seen through fire sacrifices
+
+**Translation:** I cannot be seen through vEdham, penances, charities and sacrifices the way you have seen me in this manner.
+</details>
 </details>
 
 </div>

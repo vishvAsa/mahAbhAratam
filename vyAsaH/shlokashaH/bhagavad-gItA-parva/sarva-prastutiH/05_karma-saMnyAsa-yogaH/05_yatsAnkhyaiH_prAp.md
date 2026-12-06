@@ -140,6 +140,16 @@ The difference is this-much :—
 
 “That particular state of Realization (of the Supreme Lord Sriman-Narayana) reached by those practicing Jnaana-Yoga (Saankhya-Yoga), the same state is also attained by the Yogi-s (practicing Karma-Yoga). That person alone is a learned one who can see that Jnaana-Yoga (Saankhya) and Karma-Yoga (Yoga) are one and the same (the paths are different, but the end result – Realization of Bhagavaan Sri-Krishna, is the same whichever path a saaDhaka – the ardent devotee chooses to practice).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yath sAnkhyai: prApyathE sthAnam thadhyOgair api gamyathE \|  
+> Ekam sAnkhyam cha yOgam cha ya: paSyathi sa paSyathi \|\| 5.5
+
+**Word-by-word meanings:** yath sthAnam – that result of self realization; sAnkhyai: – by the followers of gyAna yOga; prApyathE – attained; thath – that same result; yOgai: api – by the followers of karma yOga too; gamyathE – attained; sAnkhyam yOgam cha – gyAna yOga and karma yOga (since they lead to same result); Ekam – as one; ya: paSyathi – one who sees; sa: paSyathi – he is the wise one.
+
+**Translation:** The result of self realisation attained by the followers of gyAna yOga is the same result which is attained by the followers of karma yOga too; whosoever sees gyAna yOga and karma yOga (since they lead to same result) as one, is the wise one.
+</details>
 </details>
 
 </div>

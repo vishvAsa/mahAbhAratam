@@ -136,6 +136,17 @@ Their true nature = The nature of Knowledge etc., as differenced (or affected) b
 
 “Taking into consideration the effect of the three GuNa-s, the Knowledge, the actions done and the agent (one who does, the doer) are declared to be of three types, due to the differences in their GuNa-s - Saththva, Rajas and Thamas and listen about them also, as they truly are (in the right perspective from Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> gyAnam karma cha karthA cha thridhaiva guNa bhEdhatha: \|  
+> prOchyathE guNa sankhyAnE yathAvach chruNu thAnyapi \|\| 18.19
+
+**Word-by-word meanings:** guNa sankhyAnE – while counting the effect of qualities (such as sathvam, rajas and thamas); guNa bhEdhatha: – per the nature of those qualities; gyAnam – knowledge (about the karma to be performed); karma – the action/ritual (which is performed); karthA cha – the doer (who performs the karma); thridhA Eva prOchyathE – are all explained in three different ways individually; thAni api – those too; yathAvath SruNu – hear their true nature.
+
+
+**Translation:** While counting the effect of qualities (such as sathvam, rajas and thamas) per the nature of those qualities, the three aspects – knowledge (about the karma to be performed), the action/ritual (which is performed) and the doer (who performs the karma), are all explained in three different ways individually. Hear their true nature too from me.
+</details>
 </details>
 
 </div>

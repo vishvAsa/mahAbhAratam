@@ -234,6 +234,16 @@ The animal sacrifice is thus a beneficent measure, similar to that of a physicia
 
 (Dharma can be very subtle. One example is: ParaSu-Raama insisted that His student Bhiishma have to fight with Him if he is not willing to marry the helpless girl Amba, rejected by her man - Saalva. But Bhiishma felt that after taking a terrible oath that he will never marry, it is improper for him to marry Amba. He preferred to fight with his own teacher ParaSu-Raama, as ordered by his own teacher and as he had no other option. During that fight, Bhishma will hurt ParaSu-Raama with his sharp arrows during the day. But as a sishya, he will nurse the teacher’s wounds in the night, and the next morning, he will continue the fight with his teacher. Such is the nature of Dharma, as ordained in our scriptures, and very difficult for the ordinary people to comprehend and adopt, especially in the present Kali-Yuga, the most sinful age).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> svadharmam api chAvEkshya na vikampithum arhasi \|  
+> dharmyAdh dhi yudhdhAch chrEyo’nyath kshathriyasya na vidhyathE \|\| 2.31
+
+**Word-by-word meanings:** api cha – further; svadharmam; avEkshya – even if you look at your dharmam (duty of fighting); vikampithum – to evade (your duty); na arhasi – you should not do; kshathriyasya – for a king; dharmyAth yudhdhAth – better than fighting for righteousness; anyath – something else; SrEya: – that will bring glories; na vidhyathE hi – isnt it absent?
+
+**Translation:** Further, even if you look at your dharmam (duty of fighting), you should not evade from doing your duty; For a king, is there something else present that is better than fighting for righteousness?
+</details>
 </details>
 
 </div>

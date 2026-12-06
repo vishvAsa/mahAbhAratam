@@ -148,6 +148,18 @@ Thus, he who is edified concerning ātma-nature, shall reflect thus:—'Though t
 
 (A God-realized person knows that it is only the senses, both Jnaana-Indhriyas – skin, eyes, ears, tongue and nose, and Karma-Indhriyas – mouth, hands, feet, excretory and reproductive organs, that are doing their job, while seeing, eating, etc…, and the Soul will not be bound by these actions, as that Yogi is not interested in the Karma-Phalam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> naiva kinchith karOmIthi yukthO manyEtha thathvavith \|  
+> paSyan SruNvan spruSan jigrannaSnan gachchan svapan Svasan \|\| 5.8  
+> pralapan visrujan gruNhannunmishan nimishannapi \|  
+> indhriyANIndhriyArthEshu varthantha ithi dhArayan \|\| 5.9
+
+**Word-by-word meanings:** thathvavith – One who knows AthmA truly; yuktha: – karma yOgi; paSyan – while seeing the form with eyes; SruNvan – While hearing the sound with ears; spruSan – while feeling the touch with skin; jigran – while smelling the fragrance with nose; aSnan – while tasting the flavour with tongue; gachchan – while walking with the feet; svapan – while sleeping; Svasan – while breathing; pralapan – while speaking with the mouth; visrujan – while discharging stool, urine using excretory organs; gruNhan – while taking with hands; unmishan – while opening the eyes; nimishan api – while closing the eyes; indhriyArthEshu – for Sabdham (sound) etc which are objects for the senses; indhriyANi – those senses; varthanthE – are engaged; ithi – knowing that; dhArayan – firmly; aham – I; kinchith – any (of these activities of the senses); naiva karOmi – not performing ithi–saying; manyEtha – contemplates.
+
+**Translation:** The karma yOgi who truly knows AthmA (self) knowing firmly that while seeing the form with eyes, hearing the sound with ears, feeling the touch with skin, smelling the fragrance with nose, tasting the flavour with tongue, walking with the feet, while sleeping, while breathing, speaking with the mouth, discharging stool, urine using excretory organs, taking with hands, while opening the eyes and while closing the eyes, for Sabdham (sound) etc which are objects for the senses, only those senses are engaged and contemplates saying “I (the self) am not performing any (of these activities of the senses)”.
+</details>
 </details>
 
 </div>

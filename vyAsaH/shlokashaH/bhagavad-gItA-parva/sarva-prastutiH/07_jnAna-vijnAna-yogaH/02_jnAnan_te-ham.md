@@ -184,6 +184,17 @@ How difficult it is to arrive at the wisdom—which is going to be explained—i
 
 VIJNAANA: Knowledge of Bhagavaan Sri-Krishna, that distinguishes Him from all other animate and inanimate objects - Chith and Achith – Souls and PrakRuthi – be they gods, humans, animals or trees or the elements. After knowing the essential nature of the Supreme Lord Sriman-Narayana, based on Swaruupa-Niruupaka-Dharmas like Sathyathva, Jnanathva, Ananthathva, Aanandhathva and Amalathva, the Niruupitha-Swaruupa- ViSeshaNas – the post determination attributes - like Dhaya, Vaatsalya, KaaruNya, SauSiilya, Audhaarya, MaaDhurya, Gaambhiirya, chaathurya, Saurya, Dhairya, Paraakrama, etc…, )
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> gyAnam thE’ham savigyAnam idham vakshyAmyaSEshatha: \|  
+> yath gyAthvA nEha bhUyO’nyath gyAthavyam avaSishyathE \|\| 7.2
+
+
+**Word-by-word meanings:** aham – I; thE – to you; idham gyAnam – this knowledge (about me); savigyAnam – along with greater/special knowledge; aSEshatha: – fully; vakshyAmi – explaining; yath – that knowledge; bhUya: – again; gyAthavyam – to be known; anyath – anything else; na avaSishyathE – not remains.
+
+**Translation:** I am explaining to you fully this knowledge (about me) along with the greater knowledge; again, that knowledge to be known and nothing else remains [to be known after knowing that].
+</details>
 </details>
 
 </div>

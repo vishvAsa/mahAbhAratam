@@ -182,6 +182,17 @@ Sanjaya said: “Having said that to Arjuna, Vaasudheva (Vasudheva’s son is Va
 
 (according to Vishnu-PuraaNa, 4-15-10 & 13, SiSupaala constantly thought of this four-handed form of Bhagavaan Sri-Krishna - “udhaarapiivara chathur-baahum Sankha-Chakra-Gadhaa-Dharam …“, even though he had so much of hatred for Sri-Krishna, all the time. Also Sri Vasudheva, Lord Sri-Krishna’s father, out of fear that a terrible harm from Kamsa is imminent, begged Bhagavaan Sri-Krishna to withdraw His four-handed form, at the time of His very Incarnation itself: “jaathosi dheva dheveSa Sankha-Chakra-Gadhaa-Dhara, dhivya ruupam-idham dheva prasaadhena upasamhara“, and Bhagavaan Sri-Krishna withdrew His four-handed form).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sanjaya uvAcha  
+> ithyarjunam vAsudhEvas thathOkthvA svakam rUpam dharSayAm Asa bhUya: \|  
+> ASvAsayAm Asa cha bhItham Enam bhUthvA puna: saumyavapur mahAthmA \|\| 11.50
+
+**Word-by-word meanings:** sanjaya uvAcha – sanjaya said; ithi – in this manner; arjunam – towards arjuna; vAsudhEva: – krishNa; thathA ukthvA – as explained previously; svakam rUpam – his nectar like four-shouldered divine form; bhUya: dharSayAm Asa – manifested again; bhItham Enam – arjuna, the frightened one (having seen the viSvarUpam); mahAthmA – krishNa who is sathya sankalpa (one who fulfills all his vows); puna: saumya vapu bhUthvA – again appeared with beautiful divine form; ASvAsayam Asa cha – also consoled him.
+
+**Translation:** sanjaya said – In this manner, as explained previously krishNa manifested again his nectar like four-shouldered divine form towards arjuna. krishNa who is sathya sankalpa (one who fulfills all his vows) again appeared with beautiful divine form to the frightened arjuna (having seen the viSvarUpam) and also consoled him.
+</details>
 </details>
 
 </div>

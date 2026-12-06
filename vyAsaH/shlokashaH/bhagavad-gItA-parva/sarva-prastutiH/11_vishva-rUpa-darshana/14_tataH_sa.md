@@ -83,6 +83,16 @@ The Advaita bhashya by Sri Brahmanandagiri also known as Venkatanatha is like th
 
 (bringing the two palms of our hands together in supplication is the Anjali mudhra, and that alone can appeal to the mercy of the Supreme Lord Sri-Krishna – “Anjali – am jalayathi - Anjali:“ - that which can melt the Heart of the Supreme Lord Sriman-Narayana and make His Mercy flow towards the Prapanna-s – those who Surrendered to Him, is Anjali. PraNamya Sirasaa – Arjuna prostrated before that Cosmic form – Saashtaanga-dhanda-PraNaama – falling down like a stick, with joined palms, and with all the eight parts of the body touching the ground).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thatha: sa vismayAvishtO hrushtarOmA dhananjaya: \|  
+> praNamya SirasA dhEvam kruthAnjalir abhAshatha \|\| 11.14
+
+**Word-by-word meanings:** thatha: – subsequently; sa dhanajaya: – that arjuna; vismayAvishta – being filled with amazement (having seen everything in krishNa’s divine form as mentioned in previous verses); hrushtarOmA: – with goosebumps; dhEvam – krishNa (who manifested viSvarUpam); SirasA praNamya – bowing his head; kruthAnjali – saluting with joined palms; abhAshatha – spoke as follows.
+
+**Translation:** Subsequently, that arjuna, being filled with amazement (having seen everything in krishNa’s divine form as mentioned in previous verses), with goosebumps, bowing his head and saluting krishNa with joined palms, spoke as follows.
+</details>
 </details>
 
 </div>

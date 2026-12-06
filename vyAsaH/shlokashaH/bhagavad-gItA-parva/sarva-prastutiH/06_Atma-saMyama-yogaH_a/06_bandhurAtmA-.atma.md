@@ -164,6 +164,17 @@ The preliminary competency to be acquired before commencing yoga (meditation) is
 
 “One’s own mind is one’s best friend if that mind is under one’s own control. For a person whose mind is not under control, one’s own mind becomes one’s enemy (like all other external enemies) and remains very hostile (will make us do hostile acts, which will take us all away from our efforts to attain Salvation, at the end of this life).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> bandhur AthmAthmanas thasya yEnAthmaivAthmanA jitha: \|  
+> anAthmanas thu SathruthvE varthEthAthmaiva Sathruvath \|\| 6.6
+
+**Word-by-word meanings:** yEna – By whom; AthmA – his mind; Athmana Eva – by himself; jitha: – conquered (without getting attached to worldly pleasures); thasya Athmana – for such person; AthmA – such mind; bandhu: – friend; anAthmana: thu – for the person who has not conquered his mind; AthmA Eva – his mind itself; Sathruvath – like an enemy; SathruthvE – being a hurdle for the well-being; varthEtha – will engage.
+
+
+**Translation:** For such person whose mind is conquered (without getting attached to worldly pleasures) by himself, such mind is his friend; for the person who has not conquered his mind, his mind itself, like an enemy, will engage in being a hurdle for the well-being.
+</details>
 </details>
 
 </div>

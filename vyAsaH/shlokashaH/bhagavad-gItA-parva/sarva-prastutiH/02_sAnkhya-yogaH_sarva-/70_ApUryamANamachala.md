@@ -148,6 +148,16 @@ The sea is full in itself, and always preserves one form. The waters of rivers e
 
 “Only that sThitha-prajna (one with a well-established intellect) will remain in tranquility, even if all the sense-objects enter him, similar to all the waters, entering the ever-full and calm ocean, can not cause any undue perturbations in the Ocean. But not that person (who cannot attain that tranquil state) who is longing for the sense-objects.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ApUryamANam achalaprathishtam samudhram Apa: praviSanthi yadhvath \|  
+> thadhvath kAmA yam praviSanthi sarvE sa SAnthim ApnOthi na kAmakAmI \|\| 2.70
+
+**Word-by-word meanings:** yadhvath – like; ApUryamANam – naturally full; achalaprathishtam – motionless; samudhram – ocean; Apa: – river waters; praviSanthi – how they enter; thadhvath – similarly; sarvE kAmA: – all worldly pleasures such as Sabdham (sound) etc; yam – who (controlled his sensory organs); praviSanthi – enter; sa: – he alone; SAnthim – the peace of being relieved from worldly pleasures; ApnOthi – attains; kAma kAmI – one who becomes disturbed by desiring for worldly pleasures; na – does not attain peace
+
+**Translation:** Like the river waters enter into the ocean which is naturally full and motionless, similarly all worldly pleasures such as Sabdham (sound) etc enter the one who (controlled his sensory organs); he alone attains the peace of being relieved from worldly pleasures; one who becomes disturbed by desiring for worldly pleasures does not attain peace.
+</details>
 </details>
 
 </div>

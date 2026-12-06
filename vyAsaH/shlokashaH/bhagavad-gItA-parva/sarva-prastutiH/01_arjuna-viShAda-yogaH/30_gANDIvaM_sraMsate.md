@@ -53,6 +53,16 @@ The Gāṇḍīvafootnote{The name of Arjuna's bow.} slips from my hand, my skin
 
 “Gandiiva (Arjuna’s famous bow, made by Brahma and gifted by fire-god, Agni to Arjuna during Khandava-vana-dhahanam) is slipping from my hands. My skin is burning all over my body. I am unable even to stand and my mind is reeling.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> gANdIvam sramsathE hasthAth thvak chaiva paridhahyathE \|  
+> na cha SaknOmyavathAthum bhramadhIva cha mE mana: \|\| 1.30
+
+**Word-by-word meanings:** hasthAth – from my hands; gANdivam – my bow gANdIva; sramsathE – slipping; thvak cha Eva – (my) skin too; paridhahyathE – fully burning; avasthAthum cha – to stand steadily; na SaknOmi – being without strength; mE mana cha – my mind too; bhramathi iva – seems to be spinning.
+
+**Translation:** My bow gANdiva is slipping from my hands; my skin is fully burning; I am having no strength to stand steadily; and my mind too seems to be spinning.
+</details>
 </details>
 
 </div>

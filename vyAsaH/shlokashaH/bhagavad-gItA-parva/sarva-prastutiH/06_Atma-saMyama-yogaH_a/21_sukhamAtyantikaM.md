@@ -150,6 +150,16 @@ where, remaining in that Yoga, one does not 'swerve from that state,' because of
 
 “A Yogi knows that the unlimited happiness (Brahma-anubhavam) can only be experienced through intuition, by the intellect and not by the senses. A Yogi once established in the path of Yoga, will never swerve (deviate / detour) from that path (of realizing the Supreme Lord Sriman-NarayaNa / Bhagavaan Sri-Krishna, either by practicing one of the 32-Upaasana-s of Pure Bhakthi-Yoga or through SaraNaagathi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sukham Athyanthikam yath thath budhdhigrAhyam athIndhriyam \|  
+> vEththi yathra na chaivAyam sthithaS chalathi thathvatha: \|\| 6.21
+
+**Word-by-word meanings:** athIndhriyam – beyond the grasp of sensory organs; budhdhi grAhyam – grasped only by the intellect of the AthmA; yath thath – the well-known; Athyanthikam sukham – the pure bliss of self realisation (vision of self); yathra vEththi – enjoys in such practice of yOga; yathra sthitha: ayam – the yOgi who is in such state of yOga; thathvatha: – from that state; naiva chalathi – will not be inclined to retire from that.
+
+**Translation:** The state of yOga, wherein one enjoys the well-known pure bliss of self realisation which is beyond the grasp of sensory organs and is grasped only by the intellect of the AthmA, wherein, the yOgi who is in such state of yOga that he will not be inclined to retire from that state…
+</details>
 </details>
 
 </div>

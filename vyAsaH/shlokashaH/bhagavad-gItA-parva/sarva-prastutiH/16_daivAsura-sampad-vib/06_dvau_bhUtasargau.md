@@ -191,6 +191,16 @@ Of these two kinds of creation, the Divine has been described at length, viz: th
 
 (It is all due to our Millions of previous births’ karma-phalam that we are born either with Divine or demoniac qualities. Following Dharma - the commands of the Supreme Lord Sriman-Narayana, as given in the Vedhic Scriptures, results in our birth with Divine qualities. Transgressing Dharma, ordained by the Supreme Lord Sriman-Narayana, as given in the Vedhic Scriptures, results in a deplorable and shameful birth with demoniac qualities, as seen in the case of Vaali, Raavana, SiSupaala, etc.., ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> dhvau bhUtha sargau lOkE’smin dhaiva Asura Eva cha \|  
+> dhaivO vistharaSa: prOktha Asuram pArtha mE SruNu \|\| 16.6
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! asmin lOkE – in this world of [materialistic] actions; bhUtha sargau – the creation of beings; dhaiva: – belongs to dhEvas; Asura Eva cha – and belongs to asuras; dhvau – two categories; dhaiva: – the conduct of dhEvas; vistharaSa: prOktha: – was elaborately explained; Asuram – the conduct of asuras; mE – from me; SruNu – hear!
+
+**Translation:** Oh son of kunthI! The creation of beings in this world of [materialistic] actions, exists in two categories, that is, belonging to dhEvas and asuras. The conduct of dhEvas was elaborately explained [by me]. Now hear the conduct of asuras from me!
+</details>
 </details>
 
 </div>

@@ -204,6 +204,22 @@ Having now demonstrated how work (karma) may be viewed in the aspect of wisdom (
 
 (The agent who is offering the oblation is the Para-Brahman, with the instrument which is Para-Brahman, the oblation itself is Para-Brahman, into the fire of Para-Brahman, to reach that Para-Brahman, by one who meditates on the Para-Brahman. That Supreme Lord Sri-Krishna is the Para-Brahman Himself, to be realized through all the actions).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> brahmArpaNam brahma havir brahmAgnau brahmaNA hutham \|  
+> brahmaiva thEna ganthavyam brahmakarmasamAdhinA \|\| 4.24
+
+**Word-by-word meanings:** brahmArpaNam – offered with materials related to hOma/yagya which are forms of brahma (supreme lord); brahma havi: – the offering which is a form of brahma; brahmaNA – the performer of the hOma who is a form of brahma; brahmAgnau – fire which is a form of brahma; hutham – the hOma was performed. brahma karma samAdhinA – (in this manner) for the one who considers karma as brahma; thEna Eva – only by him (jIvAthmA) brahma ganthavyam – jIvAthmA who is pervaded by brahma, is realized.
+
+**Translation:** The hOma/yagya was performed with the offering which is a form of brahma (supreme lord) made of materials related to hOma/yagya which are forms of brahma by the performer of the hOma who is a form of brahma in the fire which is a form of brahma. Only by the AthmA who is pervaded by brahma, who considers karma as brahma, the self is realised [i.e. self-realisation which is a stepping stone for kaivalya mOksham].
+
+> dhaivam EvAparE yagyam yOgina: paryupAsathE \| 4.24
+
+**Word-by-word meanings:** aparE yOgina: – Some other karma yOgis; dhaivam – worshipping dhEvathAs; yagyam Eva – yagya (sacrifice) only; paryupAsathE – are specifically engaged.
+
+**Translation:** Some other karma yOgis are specifically engaged in worshipping dhEvathAs only through yagya.
+</details>
 </details>
 
 </div>

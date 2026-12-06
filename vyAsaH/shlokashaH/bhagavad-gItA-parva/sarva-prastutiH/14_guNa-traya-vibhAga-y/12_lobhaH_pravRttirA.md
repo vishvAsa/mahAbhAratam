@@ -165,6 +165,16 @@ These spring up when Rajas is in the ascendancy; i.e., to say, when parsimony et
 
 (Greediness is that trait of not spending one’s own wealth and resources. Enhanced activity is that activity which is not associated with a proper purpose. Undertaking of new-works is the engaging in works with expectations of results. Unrest is when the senses are not at rest and over-active. Craving is for insatiable sense-gratification).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> lObha: pravruththir Arambha: karmaNAm aSama: spruhA \|  
+> rajasyEthAni jAyanthE vivrudhdhE bharatharshabha \|\| 14.12
+
+**Word-by-word meanings:** bharatha rshabha – Oh best among the descendants of bharatha! lObha: – stinginess; pravruththi: – useless activities; karmaNAm Arambha: – starting a task specifically focussed on the goal; aSama: – not controlling the senses; spruhA – desire for worldly pleasures; EthAni – all these; rajasi vivrudhdhE – when rajO guNam rises; jAyanthE – occur.
+
+**Translation:** Oh best among the descendants of bharatha! When rajO guNam rises – stinginess, useless activities, starting a task specifically focussed on the goal, not controlling the senses and desire for worldly pleasures occur.
+</details>
 </details>
 
 </div>

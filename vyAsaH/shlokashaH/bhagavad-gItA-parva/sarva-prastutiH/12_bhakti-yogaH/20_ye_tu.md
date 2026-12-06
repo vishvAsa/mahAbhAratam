@@ -173,6 +173,16 @@ Thus ends the Twelfth Chapter named Bhakthi-Yoga, in the Upanishath Bhagavath-Gi
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yEthu dharmyAmrutham idham yathOktham paryupAsathE \|  
+> Sradhdha dhAnA math paramA bhakthAsthE’thIvamE priyA: \|\| 12.20
+
+**Word-by-word meanings:** yE thu – those who; dharmyAmrutham idham – this bhakthiyOgam which is the prApakam (means) and prApyam (goal); yathOktham – as explained in the second SlOkam of this chapter; paryupAsathE – practice well; Sradhdha dhAnA – being faithful; math paramA – desiring to be united with me always; thE bhakthA: – those devotees; mE – to me; athIva priyA – very dear.
+
+**Translation:** Those who practice well this bhakthiyOgam which is the prApakam (means) and prApyam (goal) as explained in the second SlOkam of this chapter, being faithful, desiring to be united with me always, are very dear to me.
+</details>
 </details>
 
 </div>

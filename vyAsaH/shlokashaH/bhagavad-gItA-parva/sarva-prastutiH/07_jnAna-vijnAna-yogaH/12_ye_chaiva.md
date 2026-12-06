@@ -176,6 +176,16 @@ Whatever things are in the Universe, severally of satva[^gov_7_12_1],-rajas,[^go
 
 (All the entities, with Saththva, Rajas and Thamo guNa-s, have their origin in Bhagavaan Sri-Krishna and they abide in Him, as they form the Body of the Supreme Lord Sriman-Narayana. He is not in them means that He is not depending on them for His existence at any point of time, in the past, at present or in the future. The Creation, Maintenance and Destruction etc…, are a Divine-Play – sport – liila for Bhagavaan Sri-Krishna, who is the Supreme Lord Sriman-Narayana. It is only to give the baDhdha-Jiivaathma-s – the Souls that are bound by their Karma-s, an opportunity to attain Salvation, Bhagavaan Sri-Krishna is indulging in His sport of creating these Universes. Unfortunately, the bound Souls are failing repeatedly to attain Salvation everytime we take birth and are forced to go on taking birth-after-birth in an endless manner).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yE chaiva sAthvikA bhAvA rAjasAs thAmasAS cha yE \|  
+> maththa EvEthi thAn vidhdhi na thvaham thEshu thE mayi \|\| 7.12
+
+**Word-by-word meanings:** yE cha Eva sAthvikA: bhAvA: – Those entities in this world which have abundance of sathva guNa (goodness); yE cha (Eva) rAjasA: thAmasA: – those entities which have abundance of rajO guNa (passion) and thamO guNa (ignorance); thAn maththa Eva ithi – that they are born from me only; thE mayi ithi – that they are in me; vidhdhi – know; aham thu – But I am; thEshu na – not dependent on them
+
+**Translation:** Those entities in this world which have abundance of sathva guNa (goodness), rajO guNa (passion) or thamO guNa (ignorance), know that they are born from me only and that they are in me; but I am not dependent on them.
+</details>
 </details>
 
 </div>

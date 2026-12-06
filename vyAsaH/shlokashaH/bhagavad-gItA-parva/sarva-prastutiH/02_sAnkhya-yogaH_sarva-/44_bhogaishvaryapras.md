@@ -112,6 +112,16 @@ Why do the Vedas, then, which, more than a thousand mothers and fathers, are sup
 
 “For all those whose minds are too attached to material prosperity and sense-gratification and who are mesmerized by such flowery words (of the academic Vedhic scholars), the determination to have a properly cultivated intellect, will not happen (to attain Liberation from the repeated cycles of Birth-&-Death and attain Sri-VaikunTam).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> bhogaiSvarya prasakthAnAm thayApahrutha chEthasAm \|  
+> vyavasAyAthmikA budhdhi: samAdhau na vidhIyathE \|\| 2.44
+
+**Word-by-word meanings:** bhogaiSvarya prasakthAnAm – for those ignorant who are focussed on enjoying svargam etc; thayA – due to those words/discussions; apahrutha chEthasAm – having a destroyed intelligence; vyavasAyAthmikA – firm faith that is focussed on the true nature of self; budhdhi: – knowledge in karma yOga (as explained before); samAdhau – in their mind; na vidhIyathE – does not arise
+
+**Translation:** Due to those discussions, for those ignorant who are focussed on enjoying svargam etc, in their mind, knowledge in karma yOga (as explained before) towards firm faith that is focussed on the true nature of self, does not arise.
+</details>
 </details>
 
 </div>

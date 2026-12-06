@@ -134,6 +134,16 @@ Without ātmā-cognition, the cravings for sensuous experiences never entirely s
 
 (Strict sense-control is a pre-requisite for Self-realization and Bhagavaan-realization. Why talk about the way most people are living these days, where sense-gratification alone, is the one and only one primary goal of their lives. All people, over-powered by the senses, will transgress every Dharma for their sense-gratification and end up doing the most sinful, unimaginable, unrighteous and unforgivable acts, even though they know very well that they are forbidden acts, which they always preach to others not to indulge).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathathO hyapi kaunthEya purushasya vipaSchitha: \|  
+> indhriyANi pramAthIni haranthi prasabham mana: \|\| 2.60
+
+**Word-by-word meanings:** hE kaunthEya – Oh son of kunthI! vipaSchitha: – having ability to differentiate; yathatha: api – though pursuing (for self realisation); purushasya – the man’s; pramAthIni – having strength; indhriyANi – senses; mana: – mind; prasabham – forcefully; haranthi – pull
+
+**Translation:** Oh son of kunthI! Though a man is having ability to differentiate and is pursuing (self realisation), his strong senses pull his mind forcefully [towards them].
+</details>
 </details>
 
 </div>

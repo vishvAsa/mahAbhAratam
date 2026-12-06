@@ -179,6 +179,17 @@ Queries Arjuna:—
 
 Arjuna asked: “O Purushoththama! (the Supreme Lord Sri-Krishna, the Lord of Chith and Achith– sentient Souls and the non-sentient matter - PrakRuthi) Who is that Brahman and what are ADhyaathma, Karma, ADhibhuutha and ADhidhaiva?
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> kim thadhbrahma kim adhyAthmam kim karma purushOththama \|  
+> adhibhUtham cha kim prOktham adhidhaivam kim uchyathE \|\| 8.1
+
+**Word-by-word meanings:** purushOththama – Oh purushOththama! thath brahma kim – What is known as brahmam? adhyAthma kim – What is known as adhyAthmam? karma kim – What is known as karma? adhibhUtham kim prOktham – What is that which is called as adhibhUtham? adhidhaivam cha kim uchyathE – And, what is known as adhidhaivam?
+
+**Translation:** Oh purushOththama! What is known as brahmam? What is known as adhyAthmam? What is known as karma? What is that which is called as adhibhUtham? And, what is known as adhidhaivam?
+</details>
 </details>
 
 </div>

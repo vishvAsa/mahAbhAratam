@@ -124,6 +124,16 @@ Further:—
 
 (All such devotees, whose devotional life culminated in immense love for the Supreme Lord Sri-Krishna, will reach Him in His Supreme Abode – Sri-VaikunTam. And, all those who reach Him in Sri-VaikunTam, will never be born again, in the Material world – PrakRuthi, due to Karma-Phalam, as they have exhausted all their papa-Karma-s, as promised by the Supreme Lord Sri-Krishna Himself in Bhagavad-Gita 18-65 and 18-66).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thEshAm sathathayukthAnAm bhajathAm prIthipUrvakam \|  
+> dhadhAmi budhdhiyOgam tham yEna mAm upayAnthi thE \|\| 10.10
+
+**Word-by-word meanings:** sathatha yukthAnAm – desiring to be together always (with me); bhajathAm – those who are engaged in (selfless) bhakthi towards me; thEshAm – for those; yEna thE mAm upayAnthi tham budhdhi yOgam – the intelligence (known as paragyAnam) which is an aspect to reach me; prIthipUrvakam dhadhAmi – (I) joyfully bestow them.
+
+**Translation:** For those who are desiring to be together always (with me) and are engaged in (selfless) bhakthi towards me, I joyfully bestow them the intelligence (known as paragyAnam) which is an aspect to reach me.
+</details>
 </details>
 
 </div>

@@ -116,6 +116,22 @@ Man attains perfection, i.e., attains Myself by My grace granted, when he worshi
 
 (This verse can be better understood, if we contemplate on a few of the other teachings of Bhagavaan Sri-Krishna, in Bhagavad-Gita: In 7-6, Bhagavaan Sri-Krishna said that He is the Creator and Annihilator of all Universes: “अहं कृत्स्नस्य जगतः प्रभवः प्रलयस् तथा ॥“, and in 7-7, Bhagavaan Sri Krishna Said that there is none superior to Himself: “मत्तः परतरं नान्यत् किञ्चिद् अस्ति धनञ्जय ।“; and in 9-4 Bhagavaan Sri Krishna Said that this entire Universe is pervaded by Him in an unmanifest form: “मया ततम् इदं सर्वं जगद् अव्यक्त-मूर्तिना ।“; and in 9-10 Bhagavaan Sri-Krishna Said that under His Authority, this PrakRuthi gives birth to all moving and non-moving entities: “मयाध्यक्षेण प्रकृतिः सूयते स-चराचरम् ।“; and also in 10-8, Bhagavaan Sri Krishna said that He is the Origin of all Beings and everything proceeds from Him only: “अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते ।“. Many SRuthi-s and SmRuthi-s also talk of the same – in Subaala-Upanishat text – 2 and 7 as: “… भूतादिर् महति विलीयते महान् अव्यक्ते विलीयते ऽव्यक्तम् अक्षरे विलीयते अक्षरं तमसि विलीयते तमः परे देव एकी-भवति …“ and “.. स एष सर्व-भूतान्तरात्मापहत-पाप्मा दिव्यो देव एको नारायणः ॥.. “)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yatha: pravruththir bhUthAnAm yEna sarvam idham thatham \|  
+> svakarmaNA tham abhyarchya sidhdhim vindhathi mAnava: \|\| 18.46
+
+**Word-by-word meanings:** yatha: – from that paramapurusha (supreme lord); bhUthAnAm pravruththi: – all aspects such as creation etc for every entity; yEna – by that supreme lord; idham sarvam – all these entities; thatham – pervaded; tham – thatsupreme lord; sva karmaNA – according to his own varNa and ASrama; abhyarchya – worship; mAnava: – man; sidhdhim vindhathi – attains me who is the supreme goal
+
+**Translation:** A man who worships according to his own varNa and ASrama, the paramapurusha (supreme lord) from whom all aspects such as creation etc for every entity happen, by whom all these entities are pervaded, attains me who is the supreme goal.
+
+> SrEyAn svadharmO viguNa: paradharmAth svanushtithAth \| 18.46
+
+**Word-by-word meanings:** svadharma: – karma yOga which is naturally pursuable (for a man who is with a body); viguNa: (api) – even with shortcomings; svanushtithAth – (sometimes) well practiced; paradharmAn – gyAna yOga which is to be pursued by someone else; SrEyAn – best.
+
+**Translation:** It is best to practice karma yOga which is naturally pursuable (for a man who is with a body) even with shortcomings, rather than (sometimes) well practiced gyAna yOga which is to be pursued by someone else.
+</details>
 </details>
 
 </div>

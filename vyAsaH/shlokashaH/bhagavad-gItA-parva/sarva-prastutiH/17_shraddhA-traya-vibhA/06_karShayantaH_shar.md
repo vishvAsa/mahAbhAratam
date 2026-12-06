@@ -265,6 +265,16 @@ Resuming the subject of Śāstra-bid Yajñas etc., the subject that their nature
 
 (such demoniac people will often resort to violence in the name of Thaamasik rituals – involving animal and human sacrifices, which are not in accordance with Vedhic Scriptures. Such sacrifices are only done by demoniac persons, who expect some results for their personal sense-gratification. Ultimately, they all have to end up in Naraka only, the hellish planets, as given in Bhagavad-Gita 16-16)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> karSayantha: SarIrastham bhUtha grAmam achEthasa: \|  
+> mAm chaivAntha: SarIrastham thAn vidhdhyAsura niSchayAn \|\| 17.6
+
+**Word-by-word meanings:** achEthasa: – being ignorant; SarIrastham bhUthagrAmam – the five great elements in their body; karSayantha: – troubling; antha: SarIrastham mAm cha Eva – the AthmA which resides in that body and is my amSam [a body/form]; karSayantha: – troubling (those who engage in penance and sacrifice); thAn – them; Asura niSchayAn vidhdhi: – know to be having demoniac nature (of opposing my orders).
+
+**Translation:** … being ignorant, they trouble the five great elements in their body and the AthmA which resides in that body and is my amSam [a body/form]; know them to be having demoniac nature (of opposing my orders).
+</details>
 </details>
 
 </div>

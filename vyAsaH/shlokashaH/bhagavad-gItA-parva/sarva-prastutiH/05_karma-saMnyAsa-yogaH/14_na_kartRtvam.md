@@ -174,6 +174,17 @@ Hence actorship (or authorship) of acts etc.,—which is the product of union wi
 
 “Such a Soul, the Lord of the body (in a liberated state of mind, while still in the body), will not be the Kartha, Karma or Kriya (does not create or be an agency – Kartha, or the actions done - Karma or doing the actions – Kriya). So, there is no attachment to the Karma-Phalam, in relation to the world of the Souls. Ultimately, it is only the inherent tendencies (swabhaava - very very subtle impressions called Vaasana-s, from the past Millions of lives and from time immemorial) that do all these actions.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na karthruthvam na karmANi lOkasya srujathi prabhu: \|  
+> na karma pala samyOgam svabhAvas thu pravarthathE \|\| 5.14
+
+
+**Word-by-word meanings:** prabhu: – the true nature of jIvAthmA which is not bound by karma; lOkasya – for the variegated collection of people [in this world]; karthruthvam na srujyathi – does not create the aspect of being the doer; karmaNi na srujyathi – does not cause actions; karma pala samyOgam na srujyathi – does not cause the result of the actions (for dhEvas et al); svabhAva: thu pravarthathE – the connection with prakuthi (nature) is that which causes all of these.
+
+**Translation:** The true nature of jIvAthmA which is not bound by karma does not create the aspect of being the doer, does not cause actions and does not cause the result of the actions (for dhEvas et al) for the variegated collection of people [in this world]; the connection [of such AthmA] with prakuthi (nature) is that which causes all of these.
+</details>
 </details>
 
 </div>

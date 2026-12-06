@@ -215,6 +215,16 @@ Shutting out all outward (sense-) contacts ; fixing the eyes between the brows ;
 
 “Such Sages will shut off all external contacts (all the senses kept away from their respective sense-objects) and have their eyes fixed between the eye-brows. They practice PraaNaayaama (breath-control), by equalizing the inhaling and exhaling breaths, passing through their nostrils.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sparSAn kruthvA bahir bAhyAmS chakshuS chaivAntharE bhruvO: \|  
+> prANApAnau samau kruthvAAsAbhyantharachAriNau \|\| 5.27
+
+**Word-by-word meanings:** bAhyAn sparSAn – external contacts of sense objects; bahi: kruthvA – shutting out; chakshu: cha – both the eyes; bhruvO: antharE Eva (kruthvA) – fixing between the brows; nAsAbhyanthara chAriNau – which circulate inside nostrils; prANa apAnau – the vital airs such prANa, apAna samau kruthvA – equalizing.
+
+**Translation:** Shutting out external contacts of sense objects, fixing both the eyes between the brows and equalizing the vital airs such as prANa and apAna which circulate inside nostrils … (See next SlOkam)
+</details>
 </details>
 
 </div>

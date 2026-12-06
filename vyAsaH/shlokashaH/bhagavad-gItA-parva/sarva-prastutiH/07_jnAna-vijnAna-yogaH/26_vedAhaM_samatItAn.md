@@ -118,6 +118,16 @@ Because:—
 
 “O Arjuna! (one who does only Pure, saathvic deeds) I am the Lord of all beings (Bhagavaan Sri-Krishna) and know all these beings, in their past present and future lives (or those who are yet to be born). But no one knows Me, (Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vEdhAham samathIthAni varthamAnAni chArjuna \|  
+> bhavishyANi cha bhUthAni mAm thu vEdha na kaSchana \|\| 7.26
+
+**Word-by-word meanings:** arjuna – Oh arjuna! samathIthAni – of the past; varthamAni – of the present; bhavishyAni cha – of the future; bhUthAni – all bound souls; aham – I; vEdha – know; mAm thu – but me; kaSchana – not even one (among them); na vEdha – knows truly.
+
+**Translation:** Oh arjuna! I know all the bound souls of the past, present and future; but not even one (among them) knows me truly.
+</details>
 </details>
 
 </div>

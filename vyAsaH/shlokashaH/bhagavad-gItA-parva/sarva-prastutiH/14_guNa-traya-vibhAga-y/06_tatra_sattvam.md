@@ -221,6 +221,16 @@ This Satva-quality produces in the embodied creature a predisposition for happin
 
 (Purity means 100 % pure and must be with NO contamination of any kind of impurity from Rajas and Thamas. Illuminating means enlightening about things as they are. Morbidity means any kind of unhealthiness – ill-health, does not exist. Attachment to Happiness and Knowledge means, attachment to such Vedhic Knowledge of Karma-Kaanda, that leads a person to more and more material Happiness and sense-gratification, which certainly leads to repeated cycles of Births-&-Deaths. One such example of attachment to Knowledge is - Sage Bharadhwaaja, who prayed repeatedly, for multiple extensions of life, so that he can learn all the Vedha-s completely).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thathra sathvam nirmalathvAth prakASakam anAmayam \|  
+> sukha sangEna badhnAthi gyAna sangEna chAnagha \| 14.6
+
+**Word-by-word meanings:** anagha – Oh faultless [arjuna]! thathra – among the three qualities namely sathvam, rajas and thamas; sathvam – sathvam (goodness); nirmalathvAth – since it is naturally revealing without concealing (the AthmA’s knowledge and bliss); prakASakam – causes true knowledge (to AthmA); anAmayam – bestows healthy life; (That) sukha sangEna – causing attachment to bliss; gyAna sangEna – causing attachment to knowledge; badhnAthi – further binds (the AthmA which is in a body).
+
+**Translation:** Oh faultless [arjuna]! Among the three qualities namely sathvam, rajas and thamas, since sathvam (goodness) is naturally revealing without concealing (the AthmA’s knowledge and bliss), it causes true knowledge (to AthmA) and bestows healthy life. It further binds (the AthmA which is in a body) by causing attachment to bliss and knowledge.
+</details>
 </details>
 
 </div>

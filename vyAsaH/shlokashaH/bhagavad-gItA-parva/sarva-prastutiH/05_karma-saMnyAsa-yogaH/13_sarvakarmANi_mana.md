@@ -144,6 +144,16 @@ What is really the true nature of (this independent) ātma? It is stated:—
 
 (To go through the Karma-Phalam, this Soul is in the body - a city with 9 entrances or gates – 2 eyes, 2 nostrils, 2 ears, 1 mouth, 1 genitals and 1 excretory openings. All our bodies with these nine gates, are filled with some air, blood, bones, flesh, urine and feces, and is nicely zipped-up in a smooth leather bag - skin. This body is not at all a perfect place to be for the Pure Soul, whose essential nature is Jnaana - Knowledge).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarvakarmANi manasA sanyasyAsthE sukham vaSI \|  
+> navadhvArE purE dhEhI naiva kurvan na kArayan \|\| 5.13
+
+**Word-by-word meanings:** dhEhI – embodied; vaSI – AthmA who is (naturally) under his own control; nava dhvArE – in the nine-gated town of the body; sarva karmANi – all actions; manasA – mentally; sanyasya – completely giving up; naiva kurvan – neither doing himself; na kArayan – nor doing through the body; sukham AsthE – lives happily.
+
+**Translation:** AthmA who is (naturally) under his own control, [but] embodied in the nine-gated town of the body, mentally giving up all actions completely, by neither doing himself nor doing through the body, lives happily.
+</details>
 </details>
 
 </div>

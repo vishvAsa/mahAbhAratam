@@ -128,6 +128,16 @@ Inasmuch as Yajña, Dāna, Tapas etc., are lustrational to the upāsakas, and pa
 
 (All of us are expected to do these three acts – Yajna, dhaanam and thapasya, with absolute abandonment of three things - KarthRuthva-thyaaga, Mamathaa-thyaaga and Phala-thyaaga. Bhagavaan Sri-Raama performed Yajna-s, King Bali gave dhaanam to Lord Sri Vaamana and the 4-faced Brahma did Thapasya for Thousands of years).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> EthAnyapi thu karmANi sangam thyakthvA palAni cha \|  
+> karthavyAnIthi mE pArtha niSchitham matham uththamam \|\| 18.6
+
+**Word-by-word meanings:** pArtha – Oh son of kunthI! EthAni karmANi apithu – these karmas (like the upAsana (the means)); sangam – the thought of “mine”; palAni cha – the desire for the result; thyakthvA – giving up; karthavyAni – must be performed (by mumukshus); ithi – this is; mE – my; niSchitham uththamam matham – firm and top-most principle.
+
+**Translation:** Oh son of kunthI! These karmas (like the upAsana (the means)) must be performed (by mumukshus) giving up the thought of “mine” and the desire for the result; this is my firm and top-most principle.
+</details>
 </details>
 
 </div>

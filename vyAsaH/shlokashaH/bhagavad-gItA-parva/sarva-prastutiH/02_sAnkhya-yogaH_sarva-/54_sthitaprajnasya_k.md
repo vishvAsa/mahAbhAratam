@@ -167,6 +167,18 @@ What is the name of, or what defines, the sthita-prajñaḥ (or Adept in Spiritu
 
 Arjuna said: “O KeSava! (Bhagavaan Sri-Krishna, one who Himself manifests as the three – ka: is Brahma, a: is Vishnu and iiSa is Sankara) How does a person with a firm wisdom and who has his mind completely under control speak ? How will that person of firm intellect sit and how will that person move about?
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> arjuna uvAcha  
+> sthithapragyasya kA bhAshA samAdhisthasya kESava \|  
+> sthithadhI: kim prabhAshEtha kim AsItha vrajEtha kim \|\| 2.54
+
+
+**Word-by-word meanings:** kESava – Oh kEsava! samAdhisthasya – being in samAdhi (trance); sthitha pragyasya – one who is situated in gyAna yOga; bhAshA – word that identify him; kA – which? sthithadhI: – such person; kim prabhAshEtha – what will he speak? kim AsItha – what activities will he do in his mind? kim vrajEtha – what physical activities will he do?
+
+**Translation:** Oh kESava! One who is situated in gyAna yOga, being in samAdhi (trance), which words identify him? What will he speak? What activities will he do in his mind? What physical activities will he do?
+</details>
 </details>
 
 </div>

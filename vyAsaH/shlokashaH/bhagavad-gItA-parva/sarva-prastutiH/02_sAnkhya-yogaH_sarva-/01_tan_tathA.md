@@ -246,6 +246,17 @@ Sañjaya Continued :—
 
 Sanjaya said: “MaDhu-sudhana (Bhagavaan Sri-Krishna, who killed the demon Madhu, and brought happiness to the world, so it is not difficult for Him to bring happiness to Arjuna), spoke as follows, to Arjuna, who was overwhelmed with pity, whose eyes were filled with tears, and who was feeling very sorrowful”.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sanjaya uvAcha  
+> tham thathA krupayAvishtamaSru pUrNAkulEkshaNam \|  
+> vishIdhantham idham vAkyam uvAcha madhusUdhana: \|\| 2.1
+
+**Word-by-word meanings:** sanjaya uvAcha – sanjaya said; thathA – in that manner; krupayA Avishtam – one who is being filled with compassion; aSru pUrNAkulEkshaNam – and one who is having eyes that are filled with tears; vishIdhantham – one who is broken-hearted; tham – towards such arjuna; madhusUdhana: – madhusUdhana (krishNa); idham vAkyam uvAcha – instructed the following words
+
+**Translation:** sanjaya said – madhusUdhana instructed the following words towards the heart-broken arjuna who is being filled with compassion and one who is having eyes that are filled with tears in that manner (as explained previously).
+</details>
 </details>
 
 </div>

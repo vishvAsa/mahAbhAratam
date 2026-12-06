@@ -173,6 +173,16 @@ All kinds of activities are born of the guṇāsfootnote{Guṇās=qualities of m
 
 (Kartha is the person who does all the Karma-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> prakruthE: kriyamANAni guNai: karmANi sarvaSa: \|  
+> ahankAra vimUdAthmA karthAham ithi manyathE \|\| 3.27
+
+**Word-by-word meanings:** ahankAra vimUdAthmA – one whose AthmA is covered by ahankAram (considering one’s body as the soul); prakruthE: guNai: – by the three qualities (sathva, rajas, thamas) of matter; sarvaSa: kriyamANAni – performed in many ways (per those qualities); karmANi (prathi) – towards karmas (actions); “aham karthA” ithi – considering “I am the doer”; manyathE – becomes bewildered.
+
+**Translation:** One whose AthmA is covered by ahankAram (considering one’s body as the soul) by the three qualities (sathva, rajas, thamas) of matter, becomes bewildered considering “I am the doer” towards karmas (actions) performed in many ways (per those qualities).
+</details>
 </details>
 
 </div>

@@ -200,6 +200,17 @@ Hence the connection of the symbol TAT, has been shown by showing that it signif
 
 (THATH Sabdham denotes the Supreme Lord Sriman-Narayana – the Para-Brahma, given in Mahaa-Bhaaratha-13-254-91, in the Vishnu-Sahasra-naama-sthothram: sa: va: ka: kim yath THATH padham-anuththamam …).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thadhithi anabhisandhAya palam yagyathapa:kriyA: \|  
+> dhAnakriyAS cha vividhA: kriyanthE mOkshakAnkshibhi: \|\| 17.25
+
+**Word-by-word meanings:** mOksha kAnkshibhi: – by those [brAhmaNas, kshathriyas, vaiSyas] who desire mOksham; vividhA: – many ways; yagya thapa: kriyA: – yagyas and penances; dhAna kriyA: cha – and charities; thath ithi – with the recital of “thath” (which is the name of brahmam); palam anabhisandhAya – without expecting result [other than mOksham]; kriyanthE – performed.
+
+
+**Translation:** With the recital of “thath” (which is the name of brahmam), yagyas, penances and charities are performed in many ways without expecting result [other than mOksham] by those [brAhmaNas, kshathriyas, vaiSyas] who desire mOksham.
+</details>
 </details>
 
 </div>

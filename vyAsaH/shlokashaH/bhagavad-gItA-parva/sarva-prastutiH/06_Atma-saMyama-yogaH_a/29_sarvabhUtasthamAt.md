@@ -240,6 +240,16 @@ This sameness was what was again alluded to in:—nirdoṣhaṁ &c):—'Verily i
 
 (For all practical purposes, the Yogi will see no difference in any and all Selves. A Yogi will see no difference from one Self to another Self, whether that Self is in the body of a god or a human being, or an animal or a tree or a blade of grass. Whatever difference that is seen, is only in the bodies made up of the five elements of PrakRuthi and the Soul is not PrakRuthi, but Jnaana and an eternal servant of Bhagavaan Sri-Krishna).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarvabhUthastham AthmAnam sarvabhUthAni chAthmani \|  
+> IkshathE yOgayukthAthmA sarvathra samadharSana: \|\| 6.29
+
+**Word-by-word meanings:** yOga yukthAthmA – one whose heart is engaged in yOga practice; sarvathra – in all AthmAs (AthmA which is not related to matter); sama dharSana: – seeing the state of sameness (of having gyAnam (knowledge), Anandham (bliss) etc as identity); sarva bhUthastham AthmAnam – self as having same nature as all AthmAs; Athmani cha sarva bhUthAni – all AthmAs as having same nature as self; IkshathE – sees.
+
+**Translation:** One whose heart is engaged in yOga practice, seeing the state of sameness (of having gyAnam (knowledge), Anandham (bliss) etc as identity) in all AthmAs (AthmA which is not related to matter), sees self as having same nature as all AthmAs and all AthmAs as having same nature as self.
+</details>
 </details>
 
 </div>

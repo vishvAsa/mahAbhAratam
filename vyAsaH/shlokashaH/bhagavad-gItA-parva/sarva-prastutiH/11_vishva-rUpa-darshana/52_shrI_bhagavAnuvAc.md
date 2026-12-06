@@ -115,6 +115,18 @@ Bhagavaan Sri-Krishna said: “It is very hard to see this form of Mine, which y
 
 (This Cosmic form of Lord Sri-Krishna is the source of all the Millions of Universes, their creation, sustenance and dissolution. That is why no other god can ever be on par with Bhagavaan Sri-Krishna - Sriman-Narayana Himself, the Parama-Purusha).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> sudhurdharSam idham rUpam dhrushtavAn asi yan mama \|  
+> dhevA’pyasya rUpasya nithyam dharSana kAnkshiNa: \|\| 11.52
+
+
+**Word-by-word meanings:** SrI bhagavAn uvAcha – SrI bhagavAn said; mama idham yath rUpam – this form of mine which; dhrushtvAn asi – you have seen; (thath) sudhurdharSam – very difficult to see for anyone; asya rUpasya – this form; dhEvA api – even dhEvas (celestial beings); nithyam – always; dharSana kAnkshiNa: – are desiring to see.
+
+**Translation:** SrI bhagavAn said – This form of mine which you have seen is very difficult to see for anyone. Even dhEvas (celestial beings) are always desiring to see this form.
+</details>
 </details>
 
 </div>

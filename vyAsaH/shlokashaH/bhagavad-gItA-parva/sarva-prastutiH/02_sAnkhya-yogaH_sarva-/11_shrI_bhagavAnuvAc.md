@@ -325,6 +325,17 @@ Bhagavaan Sri-Krishna said: “You are grieving for those who should not be grie
 
 (Those who are living means, they are not yet dead, but they are sure to die in the future. Arjuna’s thinking that he will kill them is not a correct statement, as he has to understand the difference between the body and the Soul, and he cannot kill the Souls and the bodies are anyway going to die one day or other. The Self is not dependent on the body for its existence, but the body is depending on the Soul. This body is only called alive, as long as the Soul is within this body. The minute the Soul leaves this body, this body, called dheha or Sariira, is dead and is not useful at all and is fit only to be either cremated or buried ).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SrI bhagavAn uvAcha  
+> aSOchayAn anvaSOchas thvam pragyA vAdhAmS cha bhAshasE \|  
+> gathAsUn agathAsUmS cha nAnuSochanthi paNdithA: \|\| 2.11
+
+**Word-by-word meanings:** SrI bhagavAn uvAcha – bhagavAn said; thvam – you (arjuna); aSOchayAn – those who are not qualified to be worried for; anvaSOcha: – worried; pragyA vAdhAn cha – speech arising out of intelligence also; bhAshasE – speaking; paNdithA: – intelligent persons; gathAsUn – on bodies that have no life; agathAsUn – souls that have life; na anuSOchanthi – will not worry
+
+**Translation:** krishNa spoke – You (arjuna) worried for those who are not qualified to be worried for; you are also speaking that which arises out of intelligence; intelligent persons will neither worry for bodies that have no life nor for the souls that have life.
+</details>
 </details>
 
 </div>

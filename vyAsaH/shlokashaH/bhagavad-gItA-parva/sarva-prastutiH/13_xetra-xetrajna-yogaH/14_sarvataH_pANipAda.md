@@ -183,6 +183,16 @@ And that (or this kshetrajña), abides in the world encompassing all: means that
 
 (This concept of the Supreme Brahman is from SwethaaSwathaara-Upanishat 3-19: … अपाणि-पादो जवनो ग्रहीता पश्यत्य् अचक्षुः स शृणोत्य् अकर्णः । स वेत्ति वेद्यं न च तस्यास्ति वेत्ता तम् आहुर् अग्र्यं पुरुषं महान्तम् ॥१९॥.. And the Mundaka-Upanishat 3-1-3 also tells us the nature of the Self and the Para-Brahman as: … यदा पश्यः पश्यते रुक्म-वर्णं कर्तारम् ईशं पुरुषं ब्रह्म-योनिम् । तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति ॥....)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sarvatha: pANipAdham thath sarvathO’kshi SirO mukham \|  
+> sarvatha: Sruthimal lOkE sarvam Avruthya thishtathi \|\| 13.13
+
+**Word-by-word meanings:** thath – that pure AthmA; sarvatha: pANi pAdham – can perform all activities of hands and feet; sarvathOkshi SirO mukham – can perform all activities of eyes, head and face; sarvathaS Sruthi math – can perform all activities of ears everywhere; lOkE – in the world; sarvam – all entities; Avruthya thishtathi – pervading.
+
+**Translation:** That pure AthmA can perform all activities of hands and feet, eyes, head and face and ears everywhere; it is pervading all entities in the world.
+</details>
 </details>
 
 </div>

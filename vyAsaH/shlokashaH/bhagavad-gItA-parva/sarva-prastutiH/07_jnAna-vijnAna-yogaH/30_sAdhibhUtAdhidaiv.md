@@ -221,6 +221,17 @@ Thus ends the Seventh Chapter named Jnaana-Vijnaana Yoga, in the Upanishath Bhag
 
 ***
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sAdhibhUthAdhidhaivam mAm sAdhiyagyam cha yE vidhu: \|  
+> prayANakAlE’pi cha mAm thE vidhur yukthachEthasa: \|\| 7.30
+
+
+**Word-by-word meanings:** yE – aiSvaryArthis (those who desire worldly wealth); sa adhibhUtha adhidhaivam – with the qualities of adhi bhUtha and adhi dhaiva [these are explained in 8th chapter]; mAm – me; vidhu: – should know; (mAm) sa adhi yagyam cha vidhu: – (like the two others [kaivalyArthis (those who desire self-enjoyment) and bhagavath kainkaryArthis (those who desire kainkaryam to bhagavAn)]), should know (me) as the one with the quality of adhi yagya; thE cha – these three types of people (who are engaged in me to fulfil their desire); prayANa kAlE api – while shedding their bodies (to attain their desired goal) [at the time of death]; yuktha chEthasa: – remembering me (according to their desired goal); mAm vidhu: – should know
+
+**Translation:** aiSvaryArthis (those who desire worldly wealth) should know me as the one with the qualities of adhi bhUtha and adhi dhaiva [these are explained in 8th chapter]; (like the two others [kaivalyArthis (those who desire self-enjoyment) and bhagavath kainkaryArthis (those who desire kainkaryam to bhagavAn)]), they should know (me) as the one with the quality of adhi yagya; these three types of people (who are engaged in me to fulfil their desire) should know me as the one to be remembered while shedding their bodies (to attain their desired goal) [at the time of death].
+</details>
 </details>
 
 </div>

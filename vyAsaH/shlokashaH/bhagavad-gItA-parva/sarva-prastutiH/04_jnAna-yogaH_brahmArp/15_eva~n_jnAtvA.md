@@ -142,6 +142,16 @@ The difficulty of understanding the kind of Karma-(yoga)—which is going to be 
 
 “Everyone has to know this (as mentioned earlier) that even in ancient times, all the devotees aspiring for Liberation (from the repeated cycles of Births-&-Deaths) practiced Karma-Yoga. Therefore, you too (Arjuna), do your duty (practice Karma-Yoga) as all your fore-fathers did in the past.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> Evam gyAthvA krutham karma pUrvair api mumukshubhi: \|  
+> kuru karmaiva thasmAth thvam pUrvai: pUrvatharam krutham \|\| 4.15
+
+**Word-by-word meanings:** Evam gyAthvA – knowing (me) in this manner (and having their sins eliminated); pUrvai: mumukshubhi: api – ancestors who were mumukshus (liberation seekers); karma – karma yOga which was explained previously; krutham – performed. thasmAth – thus; thvam – you too (becoming free from such sins by knowing me); pUrvai: – ancestors such as sUrya, manu et al; krutham – performed; pUrvatharam – ancient; karma Eva – karma yOga only; kuru – perform.
+
+**Translation:** Knowing (me) in this manner (and having their sins eliminated), ancestors who were mumukshus (liberation seekers) performed karma yOga which was explained previously. You too (becoming free from such sins by knowing me) perform the same ancient karma yOga only which was performed by ancestors such as sUrya, manu et al.
+</details>
 </details>
 
 </div>

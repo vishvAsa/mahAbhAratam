@@ -201,6 +201,17 @@ Whereas, the Mahātmas (God-wise Saints) give themselves up to ardent loving ref
 
 (all devotees aspiring for heavens will only have a very limited and temporary stay there, proportionate to the amount of meritorious deeds they did. All such persons must return to the world of mortals after their allowed duration of stay in heavens has expired. Everyone who enters the heavens will be identified with a tag, clearly marked with the expiration date for their stay in heavens and also the limited access to the celestial pleasures they are entitled to, before all their puNya-phalam expires. Then they must leave heavens and return to this mortal world to take birth again and again).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thE tham bhukthvA svargalOkam viSAlam kshINE puNyE marthyalOkam viSanthi \|  
+> Evam thrayIdharmam anuprapannA gathAgatham kAmakAmA labhanthE \|\| 9.21
+
+**Word-by-word meanings:** thE – they; viSAlam – expansive; tham svarga lOkam – the pleasures in the svarga lOkam; bhukthvA – enjoy; puNyE kshINE – exhausting the puNyam which was accumulated (due to such enjoyment); marthya lOkam viSanthi – (again) they arrive in human (earthly) world; Evam – in this manner; thrayI dhAmam anu prapanna – (without knowledge in vEdhAntha) practicing the pUrvabhAgam (first part of rituals) of vEdham only; kAmakAmA – having desires in the desirable svargam etc (which are mentioned in them); gathAgatham labhanthE – they attain (the insignificant, temporary) svargam etc and again and again return [to the material world].
+
+
+**Translation:** They enjoy the expansive pleasures in the svarga lOkam and after exhausting the puNyam which was accumulated (due to such enjoyment), (again) they arrive in human (earthly) world. In this manner, (without knowledge in vEdhAntha) practicing the pUrvabhAgam (first part of rituals) of vEdham only, having desires in the desirable svargam etc (which are mentioned in them), they attain (the insignificant, temporary) svargam etc and again and again return [to the material world].
+</details>
 </details>
 
 </div>

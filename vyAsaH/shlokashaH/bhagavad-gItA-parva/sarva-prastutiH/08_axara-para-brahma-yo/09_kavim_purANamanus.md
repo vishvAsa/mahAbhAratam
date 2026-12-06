@@ -207,6 +207,17 @@ Then He describes the mode of meditation to be adopted by the seeker of Kaivalya
 
 ”That Supreme Lord is Omniscient, Primeval, Lord of all entities, Smaller than the smallest (who exists as the Super-Soul inside all the Souls, including the smallest unicellular creatures), Creator of all, Inconceivable (either with our mind or speech or by actions), with the brilliance of Millions of Suns, and He (the Supreme Lord Sriman-Narayana) is beyond all darkness (ignorance, avidhya, material nature, Prakruthi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> kavim purANam anuSAsithAram aNOr aNIyAmsam anusmarEdhya: \|  
+> sarvasya dhAthAram achinthyarUpam AdhithyavarNam thamasa: parasthAth \|\| 8.9
+
+
+**Word-by-word meanings:** kavim – omniscient; purANam – ancient; anuSAsithAram – controls (all worlds); anO: aNIyAmsam – smaller than the minute jIvAthmA; sarvasya dhAthAram – creator of all; achinthya rUpam – having inconceivable distinguished form; Adhithya varNam – shining brightly like the sun; thamasa: parasthAth – parama purusha, who is beyond the “mUla prakruthi” (primordial matter); anusmarEth – one who meditates upon
+
+**Translation:** One who meditates upon the parama purusha who is omniscient, ancient, the controller (of all worlds), smaller than the minute jIvAthmA, the creator of all, having inconceivable distinguished form, shining brightly like the sun and beyond the “mUla prakruthi” (primordial matter) ….
+</details>
 </details>
 
 </div>

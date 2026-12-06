@@ -116,6 +116,16 @@ Whatever fear and whatever perplexity, might have been caused thee by witnessing
 
 “You need not be afraid any more, nor perplexed by looking at this fearful (terrifying) form of Mine. Be free from fear and with a contented heart, see this pleasant form of Mine (that you are already familiar with – with Piithaambaram, Vaijayanthi-maala, Srivathsam, four hands with Sankha, Chakra, Gadha, Padhma etc..,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mA thE vyathA mA cha vimUdabhAvOdrushtvA rUpam ghOram IdhruN mamEdham \|  
+> vyapEthabhI: prIthamanA: punas thvam thadhEva mE rUpam idham prapaSya \|\| 11.49
+
+**Word-by-word meanings:** mama – my; Idhruk – such; idham ghOram rUpam – this terrible form; dhrushtvA – having seen; thE – for you; vyathA – anguish; mA (bhUtha) – be rid; vimUda bhAva: cha – perplexity; mA (bhUtha) – be rid; vyapEthabhI: – being relieved of fear; prItha manA: – with pleased heart; thvam – you; thath Eva mE idham rUpam – this form which you are used to; puna: prapaSya – again see.
+
+**Translation:** Be rid of anguish and perplexity which you have acquired on seeing my this such terrible form; being relieved of fear, with pleased heart, you shall again see this form which you are used to.
+</details>
 </details>
 
 </div>

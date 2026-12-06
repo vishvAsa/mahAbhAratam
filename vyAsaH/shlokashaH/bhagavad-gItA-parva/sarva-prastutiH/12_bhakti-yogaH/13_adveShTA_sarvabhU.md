@@ -348,6 +348,16 @@ The qualifications required for such a disinterested worker are now enumerated:
 
 ”That devotee who never hates any being, who is friendly with everyone, who has compassion for all, who is free from the egoistic feelings of I and MINE (not identifying the body as the Self), who treats pain and pleasure as the same and who is forgiving and enduring (is a true devotee, who is very dear to Bhagavaan Sri-Krishna. Some such exemplary devotees are Prahlaadha, Ambariisha, Annamaacharya, Meera-Bai etc..,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> adhvEshtA sarva bhUthAnAm maithra: karuNa Eva cha \|  
+> nirmamO nirahankAra: sama dhu:kha sukha: kshamI \|\| 12.13
+
+**Word-by-word meanings:** sarva bhUthAnAm adhvEshtA – not hating any creature; maithra – being friendly towards all creatures; karuNa Eva cha – showing mercy towards them (when they suffer); nirmama – being free from possessiveness; nirahankAra: – being free from ego; sama dhu:kha sukha – seeing joy and sorrow equally; kshamI – patient.
+
+**Translation:** One who is not hating any creature, is friendly towards all creatures, shows mercy towards them (when they suffer), is free from possessiveness, is free from ego, sees joy and sorrow equally and is patient …
+</details>
 </details>
 
 </div>

@@ -48,6 +48,16 @@ Like unto the rapid currents of river-waters speeding into the ocean, and like u
 
 (in this great fire of the Kurukshethra-war, all these kings on both sides - Kaurava-s and Paandava-s, are sure to get destroyed like moths, rushing into a blazing fire, only to get burnt to ashes and get wiped out completely, without even a trace, in no time – just 18 more days for all of them to disappear from this planet earth).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yathA pradhIptha jvalana pathangA viSanthi nASAya samrudhdhavEgA: \|  
+> thathaiva nASAya viSanthi lOkAs thavApi vakthrANi samrudhdhavEgA: \|\| 11.29
+
+**Word-by-word meanings:** samrudhdhavEgA: – having great speed; pathangA: – moths; pradhIptha jvalanam – in flaming fire yathA nASaya viSanthi – how they enter to die; thathaiva – similarly; samrudhdha vEgA lOkA: api – the warriors with great speed; thava – your; abhijvalanthi vakthrANi – blazing mouths; nASAya viSanthi – enter to die.
+
+**Translation:** Just as the moths enter flaming fire with great speed to die, the warriors enter your blazing mouths with great speed to die.
+</details>
 </details>
 
 </div>

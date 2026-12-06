@@ -133,6 +133,16 @@ Sloka
 
 “I am the wealthiest person and the high-born. Is there anyone who can equal me? I will do all the sacrifices (even if some of them are prohibited by Scriptures) and I will give to charity. I will give alms to the poor and let me enjoy”, thus will be the thinking of these demons, who are completely deluded by their own ignorance - ajnaanam.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> AdyO’bhijanavAn asmi kO’nyO’sthi sadhruSO mayA \|  
+> yakshyE dhAsyAmi mOdhishya ithyajgyAna vimOhithA: \|\| 16.15
+
+**Word-by-word meanings:** (aham) Adya: asmi – (I am) naturally wealthy; (aham) abhijanavAn asmi – (I am) naturally having high family heritage; mayA sadhruSa: ka: anya asthi – (in this world) is there any one like me (who has acquired all these fame and wealth with self-effort)? (aham) yakshyE – (With my own ability, I am) performing yagya; (aham) dhAsyAmi – (With my own ability, I am) giving charitable donations; (aham) mOdhishyE – (With my own ability, I am) being joyful (through these fame etc); ithi – saying these; agyAna vimOhithA: – these (demoniac) people become bewildered due to ignorance (of thinking that they are performing yagya etc on their own without the mercy of the lord).
+
+**Translation:** … (I am) naturally wealthy; (I am) naturally having high family heritage; (in this world) is there any one like me (who has acquired all these fame and wealth with self-effort)? (With my own ability, I am) performing yagya, giving charitable donations and being joyful ((through these fame etc) – saying these, these (demoniac) people become bewildered due to ignorance (of thinking that they are performing yagya etc on their own without the mercy of the lord).
+</details>
 </details>
 
 </div>

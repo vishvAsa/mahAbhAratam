@@ -56,6 +56,16 @@ Next is described the mode of meditation, to be adopted by the ātma-seeker (Kai
 
 “At the last moments of our lives (at the time of death), all of us should remember the Supreme Lord Sri-Krishna, with an unwavering mind through the power of Yoga, and fix the PraaNa (the life-breath) between the eye-brows and meditate on the Supreme Lord (with all His Divine attributes as explained earlier – Omniscient, Primeval, Lord of all etc..,) and all such devotees will certainly attain the Divine Purusha, Bhagavaan Sri-Krishna.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> prayANakAlE manasA’chalEna bhakthyA yukthO yOgabalEna chaiva \|  
+> bhruvOr madhyE prANam AveSya samyak sa tham param purusham upaithi dhivyam \|\| 8.10
+
+**Word-by-word meanings:** bhaktyA yuktha: – with bhakthi yOga; balEna – with the strength of such [bhakthi] yOga; achalEna manasA – with the heart that is not chasing lowly pleasures; prayANa kAlE – during the last moments, at the time of death; bhruvO: madhyE prANam AvESya – holding the vital life air in between the eye-brows; ya: – whosoever; dhivyam param purusham – that divine parama purusha (supreme lord); samyak anusmarEth – meditates upon well; sa: – he; tham Eva – that supreme purusha only; upaithi – attains (implies that he attains the wealth that is similar to that of such parama purusha).
+
+**Translation:** … whosoever with bhakthi, with the strength of such [bhakthi] yOga and with the heart that is not chasing lowly pleasures, during the last moments, at the time of death, holding the vital life air in between the eye-brows, meditates well upon that divine supreme purusha (supreme lord) only, he attains that supreme purusha only (implies that he attains the wealth that is similar to that of such parama purusha).
+</details>
 </details>
 
 </div>

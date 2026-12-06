@@ -148,6 +148,17 @@ The Lord said :—
 
 (Arjuna’s concern is that if the Supreme Lord Sri-Krishna had really meant that Jnaana-Yoga is superior to Karma-Yoga, then why is He forcing him to indulge in this war, which is under the inferior Karma-Yoga, that too with 11 AkshauhiNi’s to be killed?)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vyAmiSrENaiva vAkyEna budhdhim mOhayasIva mE \|  
+> thadhEkam vadha niSchithya yEna SrEyO’ham ApnuyAm \|\| 3.2
+
+
+**Word-by-word meanings:** vyAmisrENa – contradictory; vAkyEna Eva – statements; mE – my; budhdhim – intelligence; mOhayasi iva – it appears that you are confusing me; thath – hence; yEna – which statement; aham niSchithya – determine the principle guiding my future activity; SrEya: – that ultimate goal; ApnuyAm – will attain; Etham vadha – give such (non-contradictory) statement.
+
+**Translation:** It appears that you are confusing my intelligence with your contradictory statements; hence determine the statement which will determine the principle guiding my future activity that helps me attain that ultimate goal and give such (non-contradictory) statement.
+</details>
 </details>
 
 </div>

@@ -191,6 +191,16 @@ Whoso doubts therefore the very existence of ātma cannot share in the smallest 
 
 “The ignorant (without Knowledge) and the faithless (possessing Knowledge but not practicing Dharma), who is always doubting (full of doubts on the Knowledge obtained), will perish. For the one who is always doubting the Vedic scriptures, there is neither worldly pleasure (first 3 PurushaarTha-s - Dharma, ArTha and Kaama) nor Salvation (4th PurushaarTha – Moksha - Sri-VaikunTha-praapthi) nor any happiness.
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> agyaS chASradhdhadhAnaS cha samSayAthmA vinaSyathi \|  
+> nAyam lOkO’sthi na parO na sukham samSayAthmana: \|\| 4.40
+
+**Word-by-word meanings:** agya: cha – one who is devoid of knowledge about self (which is acquired by instructions from the learned); aSradhdhadhAna: – one who is not interested (in the means that improves such knowledge); samSayAthmA cha – one who is doubtful (even after hearing the instructions); vinaSyathi – will be finished; samSayAthmana: – for the doubtful person; ayam lOka: nAsthi – there is no benefit in this world; na para: (asthi) – there is no benefit of mOksham (liberation) in the other higher world also; na sukham (asthi) – there is no happiness in the matters of AthmA
+
+**Translation:** One who is devoid of knowledge about self (which is acquired by instructions from the learned), one who is not interested (in the means that improves such knowledge) and one who is doubtful (even after hearing the instructions) will be finished; for the doubtful person there is no benefit in this world; there is no benefit of mOksham (liberation) in the other higher world also and no happiness in the matters of AthmA.
+</details>
 </details>
 
 </div>

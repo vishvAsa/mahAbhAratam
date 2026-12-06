@@ -195,6 +195,17 @@ The import is this: 'I give thee a short description of the method by which, the
 
 (That which is attained by the mind as the goal is known as Padha, and since Sri-VaikunTam is the Highest Goal that can be attained, it is called Parama-Padham. All the Vedhaanthic Texts in the Upanishaths talk about that Supreme goal to be attained. SaraNaagathi guarantees that Parama-Padham at the end of this life itself, to one and all, irrespective of in which family a person is born, for all men and women and no questions asked about our past actions – both positive and negative – puNya-paapa-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhaksharam vEdhavidhO vadhanthi viSanthi yadh yathayO vItharAgA: \|  
+> yadhichchanthO brahmacharyam charanthi thath thE padham sangrahENa pravakshyE \|\| 8.11
+
+
+**Word-by-word meanings:** yath – that; aksharam – as aksharam (imperishable); vEdha vidha: – knowers of vEdham; vadhanthi – say; yath – that; ichchantha: – desiring; vItharAgA: yathaya: – without desires [for anything else], controlling their senses; brahmacharyam charanthi – practicing brahmacharya (celibacy, detachment); yath viSanthi – attaining which (as a result of their practice); thath padham – that true nature of mine (which is to be worshipped); thE – for you; sangrahENa pravakshyE – will tell you briefly.
+
+**Translation:** I will tell you briefly about that true nature of mine (which is to be worshipped) which is said by the knowers of vEdham as aksharam (imperishable), desiring which they practice brahmacharya (celibacy, detachment) without desires [for anything else], controlling their senses and which they attain (as a result of their practice).
+</details>
 </details>
 
 </div>

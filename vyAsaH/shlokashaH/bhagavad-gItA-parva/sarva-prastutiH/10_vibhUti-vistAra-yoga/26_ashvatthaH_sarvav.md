@@ -144,6 +144,16 @@ Of trees, I am the worshippable Aṣvattha; of Devarshis, I am Nārada; (rest as
 
 (Skaandha-Puraana glorifies Holy-Fig tree, ASvaThtha as: Where Brahma resides in the roots, Vishnu in the trunk and Sankara at the tips – “muulatho Brahma-ruupaaya, maDhyatho Vishnu-ruupiNe, agratha: Siva-ruupaaya, vRuksha raajaaya the nama:”. Perfectionists attain the Ashta-SiDhdhis – ANima, Mahima, Garima, Laghima, Praapthi, Praakaamya, IiSithva and VaSithva. Kapila also means the Supreme Lord Sriman-Narayana - sRushti, sThithi, laya karaka: - KA = personified happiness - sRushti, PI = protector of all the worlds and LA: = laya-kaaraka - the destroyer of all the worlds)
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> aSvaththa: sarvavrukshANAm dhEvarshINAm cha nAradha: \|  
+> gandharvANAm cithraratha: sidhdhdhAnAm kapilO muni: \|\| 10.26
+
+**Word-by-word meanings:** sarva vrukshANAm – among all trees; aSvaththa: – I am the Indian fig; dhEvarshINAm – among dhEva rishis (celestial sages); nAradha – I am nAradha; gandharvANAm – among gandharvas; chithraratha: – I am chithraratha; sidhdhAnAm – among those who have mastered sidhdhis like aNimA; kapilO muni – I am kapila muni.
+
+**Translation:** I am the Indian fig among all trees, nAradha among dhEva rishis (celestial sages), chithraratha among gandharvas and kapila muni among those who have mastered sidhdhis like aNimA.
+</details>
 </details>
 
 </div>

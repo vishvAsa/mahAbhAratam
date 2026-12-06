@@ -226,6 +226,17 @@ Brahma-bhūyāya = Brahma-bhāvāya = Eligibility to partake of the nature of Br
 
 ब्रह्मणो हि प्रतिष्ठाहम् अमृतस्याव्ययस्य च - शाश्वतस्य च धर्मस्य सुखस्यैकान्तिकस्य च ॥१४-२७॥
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> mAm cha yO’vyabhichArENa bhakthiyOgEna sEvathE \|  
+> sa guNAn samathIthyaithAn brahmabhUyAya kalpathE \|\| 14.26
+
+**Word-by-word meanings:** ya: – one; mAm – me; avyabhichArENa bhakthi yOgEna cha – with bhakthi yOga; (along with its limbs) which does not focus on other dhEvathAs and benefits; sEvathE – worships; sa: – he; EthAn guNAn – these three qualities (sathvam, rajas, thamas); samathIthya – going beyond; brahma bhUyAya kalpathE – becomes qualified to be at par with brahmam.
+
+
+**Translation:** One who worships me with bhakthi yOga (along with its limbs) which does not focus on other dhEvathAs and benefits, becomes qualified to be at par with brahmam, going beyond these three qualities (sathvam, rajas, thamas).
+</details>
 </details>
 
 </div>

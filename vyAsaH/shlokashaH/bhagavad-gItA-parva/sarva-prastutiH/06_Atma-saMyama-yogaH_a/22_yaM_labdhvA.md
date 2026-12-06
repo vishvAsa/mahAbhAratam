@@ -149,6 +149,16 @@ where one is not moved even by 'the heaviest sorrow' caused by any berevaement l
 
 (A Yogi is one who is immune to all dualities, like – happiness-distress, pain-pleasure, hot-cold, honor-dishonor etc…, and accepts them as fleeting experiences that one has to live with. In fact, many Mahaathma-s like Kunthi-dhevi, Vidhura etc..,, welcomed the difficulties, as they feel that through these difficulties, they got closer and closer to Bhagavaan Sri-Krishna, remembering Him more and more as the sorrows escalate).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yam labdhvA chAparam lAbham manyathE nAdhikam thatha: \|  
+> yasmin sthithO na dhu:khEna guruNApi vichAlyathE \|\| 6.22
+
+**Word-by-word meanings:** yam labdhvA – having attained such yOga; aparam lAbham – any other benefit; thatha: adhikam– greater than that; na manyathE – will not consider (even when away from the state of yOga); yasmin sthitha: – one who is in the state of such yOga; guruNA api dhu:kEna – even when afflicted with great sorrow; navichAlyathE – not agitated in his mind.
+
+**Translation:** Having attained that state of yOga, one will not consider any other benefit greater than that and will not be agitated in his mind even when afflicted with great sorrow…
+</details>
 </details>
 
 </div>

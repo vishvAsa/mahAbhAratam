@@ -50,6 +50,17 @@ Madhusūdana!footnote{The 74th name of God. one etymology is "Madhur-indriya nā
 
 “Even if they want to kill me, O Krishna! (MaDhu-suudhana - one who killed the demon MaDhu) I will not kill these relatives. I will not kill them for gaining the lordship over the three worlds. Then why do I kill them just for the sake of this kingdom (a small patch of land on this small planet Earth).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> EthAnna hanthumichchAmi gnathOpi madhusUdhana \|  
+> api thrailOkyarAjyasya hEthO: kinnu mahIkruthE \|\| 1.35
+
+**Word-by-word meanings:** madhusUdhana – Oh madhusUdhana (killer of demon madhu)! gnatha: api – even if they set out to kill (us); EthAn – them; hanthum na ichchAmi – I don’t desire to kill them; thrai lOkyarAjyasya api hEthO: – even to rule the three worlds; kim nu mahIkruthE – why killing them for the earth alone.
+
+
+**Translation:** Oh madhusUdhana! even if they set out to kill us, I will not kill them. When I don’t desire to kill them even to rule over the three worlds, what to speak of killing them for the earth alone?
+</details>
 </details>
 
 </div>

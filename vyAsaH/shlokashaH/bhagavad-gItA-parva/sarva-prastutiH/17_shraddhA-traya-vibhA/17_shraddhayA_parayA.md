@@ -101,6 +101,17 @@ Not longing for fruit; and devout, (yuktaiḥ)—i. e., imbued with the thought 
 
 “Of the threefold Austerity, the Saathvik Austerity is the one practiced with Absolute faith in Bhagavaan Sri-Krishna, by those who do not crave for any results (no expectation of any returns or rewards in maintaining that faith), and are totally convinced and devoted to the worship of Bhagavaan Sri-Krishna (who is exactly the same as the Supreme Lord Sriman-Narayana – Krishnasthu Bhagavaan svayam… as given in Srimadh-Bhaagavath-1-3-28).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> SradhdhayA parayA thaptham thapas thath thrividham narai: \|  
+> apalAkAnkshibhir yukthai: sAthvikam parichakshathE \|\| 17.17
+
+**Word-by-word meanings:** apalAkAkshibhi: – being detached from the results; yukthai: – with (the thought that this is part of worshipping paramAthmA); narai: – by men; parayA SradhdhayA – with great faith; thath thrividham thapa: thaptham – the three-fold penance (explained previously) which are performed; thath – that; sAthvikam parichakshathE – is said (by scholars) to be sAthvika thapas (penance in the mode of goodness).
+
+
+**Translation:** The three-fold penance (explained previously) which are performed with great faith by men who are detached from the results and are with the thought that this is part of worshipping paramAthmA, is said (by scholars) to be sAthvika thapas (penance in the mode of goodness).
+</details>
 </details>
 
 </div>

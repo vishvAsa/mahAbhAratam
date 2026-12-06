@@ -174,6 +174,17 @@ The purpose of the Avatāras is now stated :—
 
 (The Supreme Lord, Bhagavaan Sriman-Narayana will Incarnate whenever the Vedic Dharma-s are on the decline, anywhere, anytime, on His own will, with a Divine Body of His Choice, as an animal like Sri-Varaaha, as a Human being like Sri-Raama, half-animal-half-human like Sri Lakshmi-NRusimha, or completely Divine Like Bhagavaan Sri-Krishna, at any place of His choice like AyoDhya, MaThura, Ahobilam etc…,).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> yadhA yadhA hi dharmasya glAnir bhavathi bhAratha \|  
+> abhyuththAnam adharmasya thadhAthmAnam srujAmyaham \|\| 4.7
+
+**Word-by-word meanings:** bhAratha – Oh descendant of bharatha clan! yadhA yadhA hi – whenever; dharmasya – for dharma (virtue); glAni: bhavathi – decline occurs; adharmasya – for adharma (vice); abhyuththAnam (bhavathi) – is on the rise; thadha – at those times; aham – I; AthmAnam – myself; srujAmi – create.
+
+
+**Translation:** Oh descendant of bharatha clan! Whenever dharma declines and adharma is on the rise, at those times I create myself [manifest myself in various incarnations].
+</details>
 </details>
 
 </div>

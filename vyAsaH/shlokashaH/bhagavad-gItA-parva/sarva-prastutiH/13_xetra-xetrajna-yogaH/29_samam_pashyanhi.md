@@ -160,6 +160,16 @@ And then, by such knowledge,—viz : by comprehending ātma as the 'knower' and 
 
 (the Self, who is the Master of the Body, abiding in all bodies alike means, the Self is the same in all the bodies of gods, humans, animals and plants, the same form of Knowledge - Jnaana, and attains the supreme goal. If the person sees the Self as different in respect to the bodies as gods, humans etc.., that person will fall back again and again into this Samsaara and keeps transmigrating from one body to another).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> samam paSyan hi sarvathra samavasthitham ISvaram \|  
+> na hinasthyAthmanAthmAnam thathO yAthi parAm gathim \|\| 13.28
+
+**Word-by-word meanings:** sarvathra – in all bodies (such as dhEva (celestials), manushya (humans), thiryak (animals) and sthAvara (plants)); samavasthitham ISvaram – the AthmA who is the svAmi (lord), AdhAra (support) and niyanthA (controller) (in each of those bodies); samam paSyan – one sees them equally (as explained previously); AthmanA – through his own heart; AthmAnam – himself; na hinasthi hi – isn’t he protecting and not destroying it? thatha: – through this equal vision; parAm gathim – higher goal of self realization; yAthi hi – isn’t he attaining?
+
+**Translation:** Isn’t one who sees equally in all bodies (such as dhEva (celestials), manushya (humans), thiryak (animals) and sthAvara (plants)), the AthmA who is the svAmi (lord), AdhAra (support) and niyanthA (controller) (in each of those bodies), protecting and not destroying himself through his heart? isn’t he attaining the higher goal of self realisation through this equal vision?
+</details>
 </details>
 
 </div>

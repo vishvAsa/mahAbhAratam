@@ -155,6 +155,16 @@ It is admitted that all the three, Satvam etc., are qualities attaching to matte
 
 (The three GuNa-s – Saththva, Rajas and Thamas are inherent in PrakRuthi – Nature. From PrakRuthi, the body is manifested. The Self, compounded with the PrakRuthi, in the form of a body of a god or a human or an animal, or a plant, exhibits the three GuNa-s as and when they are in ascendance, due to aneka-koti-puurva-janma-karma-vaasana-s. One of the three GuNa-s will dominate over the other two GuNa-s in the respective Saaththvic, Raajasic and Thaamasik modes. It is also the type of food that we eat, that makes one of the three GuNa-s to overpower the other two GuNa-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> rajas thamaS chAbhibhUya sathvam bhavathi bhAratha \|  
+> raja: sathvam thamaS chaiva thama: sathvam rajas thathA \|\| 14.10
+
+**Word-by-word meanings:** bhAratha – Oh descendant of bharatha! (among the three qualities in the body) raja: thama: cha abhibhUya – overpowering rajO guNam and thamO guNam; sathvam bhavathi – sathvam is predominant (at times); sathvam thama: cha (abhibhUya) – overpowering sathva guNam and rajO guNam; raja: Eva (bhavathi) – rajas is predominant (at times); raja: sathvam thathA (abhibhUya) – overpowering rajO guNam and sathva guNam in the same manner; thama: Eva (bhavathi) – thamas is predominant (at times).
+
+**Translation:** Oh descendant of bharatha! (Among the three qualities in the body) Overpowering rajO guNam and thamO guNam, sathvam is predominant (at times); overpowering sathva guNam and rajO guNam, rajas is predominant (at times); overpowering rajO guNam and sathva guNam thamas is predominant (at times) in the same manner.
+</details>
 </details>
 
 </div>

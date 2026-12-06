@@ -176,6 +176,16 @@ Sañjaya said (to Dhṛitarāshtra):—
 
 “You (Arjuna) will not be able to see Me (the Supreme Lord Sri-Krishna, as the Viraat-Purusha) with your own mortal eyes (of flesh and blood). I will bless you with Divine Eyes to see My Supreme glory of Yogic Powers (the Divine, Cosmic Body of Infinite Jnaana, Strength, Sovereignty, Splendour, etc…, with Millions of KalyaaNa-GuNa-s).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> na thu mAm SakyasE dhrashtum anEnaiva svachakshushA \|  
+> dhivyam dhadhAmi thE chakshu: paSya mE yOgam aiSvaram \|\| 11.8
+
+**Word-by-word meanings:** anEna Eva sva chakshushA – with these eyes of yours; mAm dhrashtum thu na SakshyasE – you cannot see me; dhivyam chakshu: – divine eyes which are different from these material eyes; thE dhadhAmi – I am giving you (With those eyes); mE aiSvaram yOgam paSya – You see the auspicious qualities and wealth which are present with me, the ISvara, exclusively.
+
+**Translation:** I am giving you divine eyes which are different from these material eyes, since you cannot see with these eyes of yours. With those eyes, you can see the auspicious qualities and wealth which are present with me, the ISvara, exclusively.
+</details>
 </details>
 
 </div>

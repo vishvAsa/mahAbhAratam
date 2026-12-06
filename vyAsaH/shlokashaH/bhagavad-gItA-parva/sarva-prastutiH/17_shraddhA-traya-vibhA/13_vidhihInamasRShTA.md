@@ -150,6 +150,16 @@ Those Sacrifices (Yajnaas / Puuja-s) which are not conforming to Vedhic-authorit
 
 (asRushta-annam – some puujas, where some materials are used which are not permitted or even prohibited by Scriptures – Our Great Puurva-Aachaaryas gave some examples – not doing Anna-dhaanam after Bhagavaan’s KalyaaNa-Utsavam, specifically Sri Srinivasa-KalyaNam; distributing some food items that are NOT offered to the Supreme Lord Sriman-Narayana after the puuja-s; distributing non-vegetarian items and food items with onions and garlic that cannot be offered to Bhagvaan Sri-Krishna after religious events etc., are considered Thaamasik in nature).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vidhi hInam asrushtAnnam manthra hInam adhakshiNam \|  
+> SradhdhA virahitham yagyam thAmasam parichakshathE \|\| 17.13
+
+**Word-by-word meanings:** vidhi hInam – devoid of permission (of brAhmaNas); asrushtAnnam – having materials which are earned by unrighteous means; manthra hInam – devoid of proper manthras; adhakshiNam – devoid of offerings [to the brAhamaNas et al]; SradhdhA virahitham – done without faith; yagyam – yagya; thAmasam parichakshathE – is declared (by the knowers of SAsthram) as thAmasa yagyam (yagya in the mode of ignorance).
+
+**Translation:** The yagya which is devoid of permission (of brAhmaNas), having materials which are earned by unrighteous means, devoid of proper manthras, devoid of offerings [to the brAhamaNas et al] and done without faith, is declared (by the knowers of SAsthram) as thAmasa yagyam (yagya in the mode of ignorance).
+</details>
 </details>
 
 </div>

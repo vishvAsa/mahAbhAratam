@@ -60,6 +60,16 @@ Let ātma be thus seen (i. e., realized).
 
 Brahma-anubhavam of doing eternal service to our Divine Parents – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> thathraikAgram mana: kruthvA yathachiththEndhriyakriya: \|  
+> upaviSyAsanE yunjyAth yOgam AthmaviSudhdhayE \|\| 6.12
+
+**Word-by-word meanings:** thathra AsanE – on that seat; upaviSya – being seated; mana: – mind; EkAgram kruthvA – making it single-focussed; yatha chiththEndhriya kriya: – controlling actions of mind and senses; Athma viSudhdhayE – to be freed from bondage [in this material realm]; yOgam yunjyAth – should engage in having the vision of self.
+
+**Translation:** Being seated on that seat [explained in previous SlOkam], one should have his/her mind single-focussed, controlling actions of mind and senses, and should engage in having the vision of self, to be freed from bondage [in this material realm].
+</details>
 </details>
 
 </div>

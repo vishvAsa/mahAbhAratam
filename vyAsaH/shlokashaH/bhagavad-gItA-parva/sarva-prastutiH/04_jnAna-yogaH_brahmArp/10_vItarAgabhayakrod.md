@@ -184,6 +184,17 @@ Legion are the souls, who have become purified by contemplation on the wisdom (o
 
 (Many Mahaathma-s like Prahlaadha, Ambariisha, Pundariika, Annamayya, Raama-dhaasa, Miiraa-Bai, Purandhara-dhaasa, etc.., attained Sri-VaikunTam by absolutely Surrendering at the Holy-Feet of the Supreme Lord Sriman-Narayana. The Process of SaraNaagathi involves Parama-Aikaanthika-Bhakthi, like the devotion of a Pathi-Vratha to her husband, who is her only Lord and her everything, physical and Spiritual).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vItharAgabhayakrOdhA manmayA mAm upASrithA: \|  
+> bahavO gyAnathapasA pUthA madhbhAvam AgathA: \|\| 4.10
+
+**Word-by-word meanings:** gyAna thapasA pUthA: – having eliminated the hurdles for the means by the penance of avathAra; rahasya gyAna (knowing the truth about bhagavAn’s incarnations); bahava: – many; mAm upASrithA: – meditating upon me; vItha rAga bhaya krOdhA: – being free from attachment (in worldly matters), fear (in not attaining those matters), anger (on those who block such attainment of worldly matters); man mayA: – having their heart fully engaged with me; madhbhAvam AgathA: – attained the state of mOksha (liberation) which resembles my state
+
+
+**Translation:** Having eliminated the hurdles for the means by the penance of avathAra rahasya gyAna, many, meditating upon me, being free from attachment (in worldly matters), fear (in not attaining those matters, anger (on those who block such attainment of worldly matters), having their heart fully engaged with me, attained the state of mOksha (liberation) which resembles my state.
+</details>
 </details>
 
 </div>

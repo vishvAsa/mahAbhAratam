@@ -170,6 +170,17 @@ Kavayaḥ are sages or savants.
 
 (VRushNi-s, AnDhaka-s, Kukuru-s and Bhoja-s, all belong to the Yadhu-VamSa, the descendents of King Yadhu, who was one of the sons of King Yayaathi, and who was cursed by Yayaathi not to become the rulers of any land. Saathvatha’s son is VRushNi and his son is DhevamiiDusha, and his son is Shuurasena, and his son is Vasudheva and his son is Bhagavaan Sri-Krishna in the VRushNi-vamSa. Veda-Vyaasa is also known as BaadharaayaNi because of his living in Badhari, Krishna-Dhavipaayana due to his dark complexion and due to his living on an Island, and PaaraaSara being the son of Sage Paraasara, Saathyavatheya - son of Sathyavathi).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> vrushNInAm vAsudhEvO’smi pANdavAnAm dhananjaya: \|  
+> munInAm apyaham vyAsa: kavInAm uSanA kavi: \|\| 10.37
+
+
+**Word-by-word meanings:** vrushNInAm – among the yAdhavas who are part of the vrushNi clan; vAsudhEva asmi – I am vAsudhEva; pANdavAnAm – among pANdavas; dhananjaya – I am arjuna; munInAm api – among the munis (those who meditate); aham vyAsa: – I am vyAsa; kavInAm – among the kavis (revolutionary thinkers/poets); uSanA kavi: – I am SukrAchArya.
+
+**Translation:** I am vAsudhEva among the yAdhavas who are part of the vrushNi clan; I am arjuna among pANdavas; I am vyAsa among the munis (those who meditate); I am SukrAchArya among the kavis (revolutionary thinkers/poets).
+</details>
 </details>
 
 </div>

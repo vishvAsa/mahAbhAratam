@@ -117,6 +117,16 @@ Similarly, Tamas increasing, produces inattention, meaning a proclivity for wick
 
 (Saththva-Guna leads to Knowledge in the form of Self-Realization and God-Realization. Rajo-GuNa leads to intense desire to do desire-motivated-works and to be in Heaven and enjoy the purely temporary Svarga-Bhoga-s. Ignorance - Ajnaana is the absence of any kind of Knowledge that certainly leads to birth as animals and plants).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> sathvAth sanjAyathE gyAnam rajasO lObha Eva cha \|  
+> pramAdhamOhau thamasO bhavathO’gyAnam Eva cha \|\| 14.17
+
+**Word-by-word meanings:** sathvAth – only by (abundant) sathva guNam; gyAnam – knowledge (including self-realisation); sanjAyathE – is created nicely; rajasa: – only by (abundant) rajO guNam; lObha: Eva cha – desire towards heaven etc is created; thamasa: – only by (abundant) thamO guNam; pramAdha mOhau – engagement in evil deeds due to carelessness, and (as a result of that) contrary knowledge; bhavatha: – is created; agyAnam Eva cha – (as a result of that) ignorance also is created;
+
+**Translation:** Only by (abundant) sathva guNam, knowledge (including self-realisation) is created nicely; only by (abundant) rajO guNam, desire towards heaven etc is created; only by (abundant) thamO guNam, engagement in evil deeds due to carelessness, and (as a result of that) contrary knowledge and ignorance are created.
+</details>
 </details>
 
 </div>

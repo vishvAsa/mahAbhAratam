@@ -108,6 +108,16 @@ The next lower stage still, is:—
 
 “He who has no attachment and liking for anything, remains indifferent to good and evil, neither rejoices nor hates anything. Such person’s wisdom is firmly established. (and this stage is still at a lower level than the one given in verse-56 above).
 </details>
+
+<details><summary>पुत्तूर् कृष्णस्वामी (En)</summary>
+
+> ya: sarvathrAnabhisnEhas thath thath prApya SubhASubham \|  
+> nAbhinandhathi na dhvEshti thasya pragyA prathishthithA \|\| 2.57
+
+**Word-by-word meanings:** ya: – one who is; sarvathra – all (likeable aspects); anabhisnEha: – being detached; thath thath SubhASubham – those auspicious and inauspicious aspects; prApya – even after achieving; na abhinandhathi – not glorifying (auspicious aspects); na dhvEshti – not abhorring (inauspicious aspects); thasya – his; pragyA – knowledge; prathishtithA – stays firm (He is also known as sthitha pragya)
+
+**Translation:** One who is detached from all (likeable aspects) and who is neither glorifying (auspicious aspects) nor abhorring (inauspicious aspects) even after achieving those auspicious and inauspicious aspects, his knowledge stays firm and he is also known as sthitha pragya.
+</details>
 </details>
 
 </div>
