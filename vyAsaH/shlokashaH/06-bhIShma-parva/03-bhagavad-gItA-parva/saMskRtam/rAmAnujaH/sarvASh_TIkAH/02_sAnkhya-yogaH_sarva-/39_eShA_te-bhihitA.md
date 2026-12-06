@@ -22,7 +22,7 @@ title = "39 एषा तेऽभिहिता"
 **वक्तुम्** इति -- प्रसक्तं प्राधान्येन प्रपञ्चयितुम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवम् आत्मयाथात्म्यज्ञानम् उपदिश्य तत्पूर्वकं मोक्षसाधनभूतं कर्मयोगं वक्तुम् आरभते
 
@@ -74,7 +74,7 @@ So, among the various reasons for removal of shoka, the main aspect is
 ततः परस्तात् तु "स्वधर्मम्" (2।39) इत्यादिना धर्माधर्म-भ्रमास्थान-स्नेहयोर् आक्षेपो हि क्रियत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्पूर्वकं – shows the order - आत्मज्ञान and कर्मयोग is mentioned. Here one doubt may arise – Should he not teach ज्ञानयोग which is the आत्मचिन्तनरूप after teaching आत्मयाथात्म्यज्ञान? The answer is that ज्ञानयोग can be started only through कर्मयोग and hence first karmayoga is taught. Later the fruits of karmayoga which is jn~Anayoga is taught in ‘प्रजहाति यदा कामान्’ (2-55) etc. वक्तुम् – Means whatever is applicable here is being explained as the prime aspect.
 
@@ -122,7 +122,7 @@ The disposition of mind (Buddhi) which is reired for the performance of works pr
 **बुद्ध्या यया** इत्य् अनयोर् वैयधिकरण्येन क्रिया-द्वयान्वय-भ्रमं निरस्यति -- **यया बुद्ध्या युक्त** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्र योगे या बुद्धिः वक्तव्या ताम् इमाम् अभिधीयमानां शृणु – Listen to that nature of बुद्धि which will generate the knowledge about how to do अनुष्ठान. By this it is clear that even कर्मयोगशब्द here is बुद्धिविशेषयोगमूल. यया बुद्ध्या युक्तः कर्मबन्धं प्रहास्यसि । कर्मणा बन्धः, संसारबन्ध इत्यर्थः ।- Here कर्मबन्ध is meaning कर्मणा बन्धः - the bondage which has come from karma. And, the word बन्ध means संसारबन्ध. So any karma will not cause बन्ध because he is going to teach him to do कर्म only. Hence संसारबन्ध is the meaning – that which binds one to संसार is to be got rid of. If a karma is done with a बुद्धि as will be taught, it will become कर्मयोग and does not bind one to संसार but becomes a means to get rid of संसार. If karma is done simply, it will become कर्म and bind one to संसार. So after ज्ञान, अनुष्ठानप्रकार was told. शास्त्रविषय has two विभागs – ज्ञान, अनुष्ठान. So anushhthana is to be done with specific jn~Ana.
 

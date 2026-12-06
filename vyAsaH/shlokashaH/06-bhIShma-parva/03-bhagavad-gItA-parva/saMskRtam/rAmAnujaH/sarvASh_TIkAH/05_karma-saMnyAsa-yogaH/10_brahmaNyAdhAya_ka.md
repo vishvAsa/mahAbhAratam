@@ -28,7 +28,7 @@ title = "10 ब्रह्मण्याधाय कर्माणि"
 इति। तद् एतद् अखिलम् अभिप्रेत्याह -- **ब्रह्म-शब्देने**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यः One who ब्रह्मणि कर्माणि आधाय attributing the karmas or actions to Prakruti or matter, सङ्गं त्यक्त्वा having renounced the desire in fruits of those actions करोति performs the actions सः such a one पद्मपत्रम् अम्भसा इव just as the lotus leaf in the water पापेन न लिप्यते does not get tainted by sins. ब्र ह्मशब्देनब्र ह्मशब्देन प्रकृतिः इह उच्यते, ', 'मम योनिर्महद्ब्रह्म' (गीता 14
 
@@ -78,7 +78,7 @@ Since Prakrti abides in the form of senses which are particular off-shoots of Pr
 **यः करोती**त्य् आत्मन्य् एव कर्तृत्व-निर्देशात् तद्-औपाधिकत्व-स्मारणाय पूर्वोक्तम् आकृष्टं -- **नैव किञ्चित् करोमी**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इन्द्रियाणां प्रकृतिपरिणामविशेषरूपत्वेन इन्द्रियाकारेण अवस्थितायां प्रकृतौ 'पश्यन् शृण्वन्' इत्यादिना उक्तप्रकारेण कर्म ब्र ह्मणिब्र ह्मणि आधाय – The senses are all modifications of matter and matter is only existing in all these forms and as told earlier पश्यन्, शृण्वन् etc, one should attribute the karma to matter addressed as brahma here.
 
@@ -122,7 +122,7 @@ Such a person, though existing in contact with Prakrti, is not contaminated by s
 यथा "न सुकृतं न दुष्कृतं, सर्वे पाप्मानो ऽतो निवर्तन्ते" \[छां.उ.8।4।1\] इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रकृत्यात्माभिमानरूपेण बन्धहेतुना पापेन न लिप्यते – The word पाप in लिप्यते न स पापेन – is about the wrong thinking of body itself as the Self – देहात्मभ्रमविषय – that is a big sin. Swamy Deshika quotes from
 
@@ -156,7 +156,7 @@ Just as a lotus leaf is not wetted by water, actions do not affect or defile a p
 तद्वत् प्रकृत्यधीन-भोग-स्थित्यादेर् अस्य तत्-कार्य-देहात्म-भ्रमादिर् न स्याद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पद्मपत्रमिवाम्भसा - यथा पद्मपत्रम् अम्भसा संसृष्टम् अपि न लिप्यते, तथा न लिप्यते इत्यर्थः – The example given of a Lotus leaf is not just for showing the aspect of mere association but a Lotus leaf is born in water, grows in water, lives in water etc. and so everything happens in water itself for it. Even then it does not get tainted by any effects of water. In the same way, the Jivatman who is having enjoyment, existence etc under the influence of Matter does not get tainted by its effects such as देहात्मभ्रमे and so on. That is the भाव.
 

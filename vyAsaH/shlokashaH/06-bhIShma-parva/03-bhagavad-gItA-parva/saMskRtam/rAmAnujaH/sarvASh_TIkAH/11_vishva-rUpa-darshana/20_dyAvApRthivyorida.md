@@ -13,7 +13,7 @@ title = "20 द्यावापृथिव्योरिदमन्तर�
 ॥11.20॥ **एवम्-भूतम्** इति अत्युग्र-रूपम् इत्य् अर्थः। प्रव्यथित-विशेषणानुसारेण लोक-शब्दो ऽत्र जन-विषय इत्याह -- **देवादय** इति। "दृष्ट्वा लोकाः प्रव्यथितास् तथा ऽहम्" \[11।23\] इति वक्ष्यमाणावेक्षणेन **अहं चेत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवंभूतं त्वां दृष्ट्वा देवादयः अहं च प्रव्य थिता प्रव्य थिता भवाम इति आह –
 
@@ -54,7 +54,7 @@ The 'Antara', or that between heaven and earth, denotes the space between them i
 शक्ति-विशेषादि-वशात् सप्रतिघत्व-विरोधाद्य्-अभावाभिप्रायेणावकाशं विवृण्वन् विपण्डितार्थम् आह -- **यस्मिन्न्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवंभूतम् त्वाम् – Means you who are having such frightful form. According to the usage प्रव्य थितम्, the word लोक has to be understood as people. So अवतारिका has देवादयः. And the bhashya अहं च is as per what is going to be told later दृष्ट्वा लोकाः प्रव्य थिताः तथाहम्. द्यावापृथिव्योरिदमन्तरंद्योरिदमन्तरं हि व्याप्तं त्वयैकेन दिशश्च सर्वाः ।
 
@@ -88,7 +88,7 @@ And अन्तरम् means space where all the worlds exist.
 **अनन्तायाम-विस्तारम्** इति पूर्वोक्तस्यानुकर्षणम्। अयम् अभिप्रायः -- पूर्वापर-वाक्ययोर् विग्रहैक-विषयतया मध्ये स्वरूप-व्याप्ति-कथन-प्रयोजनाभावाद् विग्रहस्य चाति-महत्त्वेन कण्ठोक्तत्वात् तद्-विषयो ऽयं व्याप्ति-व्यपदेश इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दृष्ट्वाद्भुतं रूपमुग्रं तवेदम् – This is explained as अनन्तायामविस्तारं रूपम्. So this व्याप्ति or pervasion is not स्वरूपव्याप्ति but रूपव्याप्ति - the pervasion of HIS form as told. लोकत्रयं प्रव्य थितम् – This is a significant explanation in our bhashya. Here लोकत्रय does not mean the three worlds. Because in that case, the aspect of प्रव्य थितम् cannot be explained. And instead of interpreting the world लोक as beings in a secondary sense, the meaning of जन is more appropriate in the primary sense itself. And people are of three categories – friends, those who are antagonistic and those who are unconcerned or disinterested. All there categories of people have assembled there in order to witness this great war. And since it is about people in all worlds, देवासुरs and others are also included in bhashya. In that मनुष्यs or humans are not mentioned as they did not get to see the विश्वरूप of Bhagavan.
 
@@ -117,7 +117,7 @@ Gods headed by Brahma, the Asuras, the manes, the Siddhas, the Gandharvas, the Y
 महात्म-शब्दस्य गम्भीर-बुद्धि-विशेषवत्सु प्रसिद्धत्वात्, विग्रहस्योग्रत्ववद् आशयापरिच्छेदस्यापि भय-हेतुत्वाद् अत्रायम् एवार्थ उचित इत्य् अभिप्रायेणाह -- **अपरिच्छेद्येति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दृष्ट्वा अद्भुतं रूपम् उग्रं तव इदम् – means अनन्तायामविस्तारम् अत्यद्भुतम् अति उग्रं च रूपं दृष्ट्वा – having seen this most marvelous and most frightening form of yours which is extends to infinite te proportions लोकत्रयं प्रव्य थितम् प्रव्य थितम् - means युद्धदिदृक्षया आगतेषु ब्रह्मादिब्र ह्मादि देवासुर पितृगणसिद्धगन्धर्व-यक्ष-राक्षसेषु प्रतिकूलानुकूलमध्यस्थरूपं लोकत्रयं सर्वं प्रव्य थितम् प्रव्य थितम् – अत्यन्तभीतम् – the three worlds are frightened that means among all the gods right from Brahma, the group of piturs, siddhas, gandharvas, yakshas, rakshasas who have come desiring to witness the war, and of three categories namely those who are opposed, those who are favourable and those who are neither interested nor opposed or neutral, all those belonging to these three categories are all extremely frightened.
 
@@ -144,7 +144,7 @@ It has to be understood that like Arjuna, other beings also were granted by the 
 तद् एवार्जुन-वाक्येन संवादयति -- **अत इदम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतेषाम् अपि अर्जुनस्य इव विश्वाश्रयरूप साक्षात्कारसाधनं दिव्यं चक्षुः भगवता दत्तम् – This also shows that Bhagavan granted the divine sight which is the means to perceive HIS form which is an abode to the entire world to all of them also.
 

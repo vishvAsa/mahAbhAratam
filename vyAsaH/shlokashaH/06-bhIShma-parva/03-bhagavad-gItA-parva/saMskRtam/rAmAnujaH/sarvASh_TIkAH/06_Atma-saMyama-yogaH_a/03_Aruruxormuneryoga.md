@@ -30,7 +30,7 @@ title = "03 आरुरुक्षोर्मुनेर्योगङ्"
 आत्मावलोकनस्यात्र मोक्ष-कल्पतया मोक्ष-शब्दोपचारः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्मयोग एव अप्रमादेन योगं साधयति इत्याह –
 
@@ -77,7 +77,7 @@ A man should perform actions until he has attained release (Moksa) in the form o
 इति शङ्कायां **योगारूढस्य** इत्यादिना कर्म-निवृत्ति-विधानं ततः पूर्वम् अनिवृत्त्य्-अभिप्रायम् इति दर्शयति -- **यावद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगम् - आत्मावलोकनं प्राप्तुम् इच्छोः मुमुक्षोः कर्मयोग एव कारणम् उच्यते - The Yoga which is possible of attainment through only Karmayoga is nothing but आत्मावलोकन and not परमात्मावलोकन. That is why the word yoga is taken to mean vision of the Self here. Since one has to be engaged in karmas till liberation, he is addressed as मुमुक्षोः. Since the vision of the Self is also similar to final liberation (मोक्षकल्प – kalpa means ईष᳗यून – bit less than that) the word मुमुक्षु is used as courtesy - औपचारिक. तस्य एव योगारूढस्य - प्रतिष्ठितयोगस्य एव शमः - कर्मनिवृत्तिः कारणम् उत्यते – The word योगारूढस्य does not indicate युक्तावस्था as he has not yet attained the vision of the Self. So bhashya is प्रतिष्ठितयोगस्य. What is told शमः indicates the state which is opposite of karmas told as कर्म कारणमुच्यते and so it is interpreted as कर्मनिवृत्ति – relief from karmas. Again, karma nivrutti is only about karmas taken up as a variety of karmayoga and not nitya naimittika karmas for which there is not relief till final liberation. By this, the meaning of मुनिः given by other commentators as परिव्राजक or ascetic is not accepted by us.
 

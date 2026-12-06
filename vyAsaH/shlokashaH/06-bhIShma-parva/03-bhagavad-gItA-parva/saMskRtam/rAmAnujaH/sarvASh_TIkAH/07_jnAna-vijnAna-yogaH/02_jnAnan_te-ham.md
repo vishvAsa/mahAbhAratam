@@ -15,7 +15,7 @@ title = "02 ज्ञानन् तेऽहम्"
 "**असंशयं समग्रं माम्**" \[7।1\] इत्य् उक्तम् अर्थं किञ्चिद् विशदयति -- **ज्ञानं ते ऽहम्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यत् ज्ञात्वा Having known which भूयः ज्ञातव्य म् अन्यत् anything else which is to be known again इह न अवशिष्यते does not remain here इदं ज्ञानं that knowledge of my essential nature सविज्ञानम् with the differentiating characteristics अशेषतः ते अहं वक्ष्यामि I will tell you completely. अहं ते मद्विषयम् इदं ज्ञानं विज्ञानेन सह अशेषतो वक्ष्यामि । विज्ञानं हि विविक्ताकारविषयं ज्ञानम्, यथा अहं मद्व्यतिरिक्तात् समस्तचिदचिद्वस्तुजातात् निखिलहेयप्रत्यनीकतया नानाविध अनवधिकातिशयासंख्येय-कल्याणगुणगणानन्त-महाविभूतितया च विविक्तः, तेन वि विविक्त-विषयज्ञानेन सह मत्स्वरूपविषयज्ञानं वक्ष्यामि । किं बहुना; यद् ज्ञानं ज्ञात्वा मयि पुनः अन्यद् ज्ञातव्यं न अवशिष्यते ।  
 अहं ते मद्विषयम् इदं ज्ञानं विज्ञानेन सह अशेषतो वक्ष्यामि – I will instruct you with this knowledge having ME as the object and with distinctive attributes completely.
@@ -56,7 +56,7 @@ Vijnana is that knowledge of God in which His nature is distinguished form all t
 अतः स्वरूप-निरूपक--निरूपित-स्वरूप-विशेषक-धर्म-विषयतया ज्ञान-विज्ञान-शब्दयोर् अपुनरुक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विज्ञानं हि विविक्ताकारविषयं ज्ञानम्, - विज्ञान means the knowledge about those aspects of ME which are distinct from everything else.
 
@@ -81,7 +81,7 @@ I am distinguished from all things, animate and inanimate, as the only Being opp
 "ज्ञानं तु विज्ञान-गुणोपपन्नं कर्माशुभं पश्यति वर्जनीयम्" इत्य् अत्रापि विज्ञान-शब्देनैतद् एव विवक्षितम् -- अतिशयित-विषय-ज्ञानस्यान्यानादर-हेतुत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथा अहं मद्व्यतिरिक्तात् समस्तचिदचिद्वस्तुजातात् निखिलहेयप्रत्यनीकतया नानाविध अनवधि अनवधिकातिशयासंख्येय-कल्याणगुणगणानन्त-महाविभूतितया च विविक्तः, - Like how I am distinct and different from everything other than ME that is the entire group of sentient and non-sentients by having a nature opposed to everything defiling and being an abode to infinite groups of innumerable auspicious inite groups of innumerable auspicious unsurpassed verieties of qualities of unlimited excellence and possessing infinite great glory
 

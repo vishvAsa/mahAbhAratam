@@ -14,7 +14,7 @@ title = "15 सर्वस्य चाहम्"
 सर्वस्य चाहम् इति श्लोकस्यासाङ्गत्य-शङ्का-परिहारायोक्त-सामानाधिकरण्य-हेतु-परत्वेन सङ्गतिम् आह -- **अत्र परम-पुरुष-विभूति-भूताव्** इत्यादिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत्र परमपुरुषविभूतिभूतौ सोमवैश्वानरौ ‘अहं सोमो भूत्वा’, ‘
 
@@ -63,7 +63,7 @@ www.sadgopan.org
 आत्मत्वोपपादनायोक्तं **सर्वं मत्-सङ्कल्पेन नियच्छन्न्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तयोः सोमवैश्वानरयोः सर्वस्य च भूतजातस्य सकलप्रवृत्तिनिवृत्तिमूल-ज्ञानोदयदेशे हृदि – In the heart which is the n the heart which is the place where knowledge arises, which knowledge is the source of all functioning and non arises, which knowledge is the source of all functioning and nonfunctioning of the host of beings and of moon and fire,
 
@@ -95,7 +95,7 @@ So the Srutis declare in the following texts: 'Entering within, He is the ruler 
 **तथाहुर्** इति। नियमनार्थम् अन्तः-प्रविष्टत्वेनात्मत्वेन चेमम् आहुर् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'यः पृथिव्यां तिष्ठन्' (बृ. उ. 3-7-3) – ‘One who residing in Prithivi’,
 
@@ -142,7 +142,7 @@ Therefore, the memory of all beings springs from Me alone. 'Memory' is knowledge
 प्रत्यभिज्ञान-प्रत्यक्ष-व्यावृत्त्यर्थं **मात्र**-पदम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतो मत्तः एव सर्वेषां स्मृतिः जायते, - The first paada सर्वस्य चाहं हृदि शन्निविष्टः is the cause of what is taught in the second paada – मत्तः स्मृतिः ज्ञानमपोहनं च. स्मृतिः - पूर्वानुभूतविषयम् अनुभव संस्कारमात्रजं ज्ञानम् – Here स्मृति is not used in the sense of श्रुत्युपबृह्मण and hence explained as ‘remembrance’ in bhashya. There are two things told here -
 
@@ -186,7 +186,7 @@ So does 'Apohana' too. 'Apohana' signifies the cessation of knowledge.
 "अपोढ-दोषः" इत्यादि-प्रयोगानुसारेणापोहन-शब्दस्य निवृत्ति-परत्वम्; निवृत्तेः प्रतियोगि-साकाङ्क्षत्वेन प्रकृत-ज्ञान-प्रतियोगिकत्वं चाभिप्रेत्याह -- **अपोहनं ज्ञान-निवृत्तिर्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सः अपि मत्तः । अपोहनं च, अपोहनं ज्ञाननिवृत्तिः – As per Panini sutra अपपरी वर्जने (अष्टा.1-4-88), the meaning of अपोहनम् is given in bhashya as ज्ञाननिवृत्तिः - cessation of knowledge. अपोहनम् - ऊहनं वा, ऊहनं ऊहः, ऊहो नाम - इदं प्रमाणम् इत्थं प्रवर्तितुम् अर्हति इति प्रमाण-प्रवृत्त्यर्हताविषयं सामᯙयादि निरूपणजन्यं प्रमाणानुग्राहकं ज्ञानम्; - Meaning of अपोहनम् can also be taken as ऊहनम्, ऊहः and ऊह is can be taken as told in नामलिङ्गानुशासन kosha अध्याहारस्तक ऊहः. Here what is supporting the प्रमाण ज्ञान mentioned as ज्ञानम् in sloka, is तर्क and that is how it is explained. वेदैः च सर्वैः अहम् एव वेद्यः । अतः अग्निसूर्य सूर्यवायुसोमेन्द्रादीनां मदन्तर्यामिकत्वेन मदात्मकत्वात् तत्प्रतिपादनपरैः अपि सर्वैः वेदैः अहम् एव वेद्यः, देवमनुष्यादिशब्दैः जीवात्मा इव ।  
 वेदैः च सर्वैः अहम् एव वेद्यः – I am only to be known from all the Vedas.
@@ -215,7 +215,7 @@ l the Vedas.
 **इत्थं प्रवर्तितुम् अर्हतीति** -- चाक्षुष-प्रमा रूपि-रूप-तद्-एकाश्रय-योग्य-चक्षुस्-सम्बन्ध-विषये प्रवर्तितुम् अर्हतीत्य् एवम्-आदि-रूप-प्रमाण-प्रवृत्त्य्-अर्हता-विषयम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सकलप्रवृत्तिनिवृत्तिमूल-ज्ञानोदयदेशे हृदि – The reason why हृदि सन्निविष्टः is told is explained thus. That is the place where knowledge which is the source of all functions originates. www.sadgopan.org
 
@@ -246,7 +246,7 @@ Indeed 'I am to be known from all the Vedas,' for I am the inner ruler of Agni, 
 इत्याद्य्-अनन्यथा-सिद्ध-वैदिक-लौकिक-प्रयोगान् मनुष्यादि-शब्दानाम् आत्म-पर्यन्तत्वं मुख्यम् एवेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वं मत्संकल्पेन नियच्छन् अहम् आत्मतया सन्निविष्टः - Sloka says सन्निविष्टः - residing. In order to show it is not like आकाश or ether, bhashya is आत्मतया सन्निविष्टः. Ether also resides but Paramatman is residing as the Self. That आत्मत्व is established as सर्वं मत्संकल्पेन नियच्छन्. तथा आहुः श्रुतयः – तथा आहुः means in order to control HE entered into all and stays as Self of all. 'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3-11) – This shruti indicates that he did अन्तःप्रवेश for the purpose of शासन of all – HE is self of all. 'यः पृथिव्यां तिष्ठन्' (बृ. उ. 3-7-3) 'य आत्मनि तिष्ठन्नात्मनोऽन्तरो… यमयति ।' (बृ. उ. 3-7-22) – Establishes that HE resides within everything, he controls and he is the Atman, अन्तर्यामी - controls all from within. 'पद्मकोश प्रतीकाशं हृदयं चाप्यधोमुखम् ।' (तै. ना. 11) 'अथ यदिदमस्मिन् ब्रह्मपुरे दहरं पुण्डरीकं वेश्म' (छा. उ. 8।1।1) इत्याद्याः – These are pramanas that HE resides in the heart. =========== स् मृतयःस्मृतयः च 'शास्ता विष्णुरशेषस्य जगतो यो जगन्मयः ।' (वि. पु. 1-17
 
@@ -310,7 +310,7 @@ I bring about the fruition of the Veda. 'Vedanta', here means the end, namely, t
 "वेदैश् च सर्वैर् अहम् एव वेद्य" इत्य् अनेन फलित-सर्व-कर्म-समाराध्यत्वानन्तरं तत्-फल-प्रदत्वोक्तिस् तैर् एव सङ्गतेति सूचयन् फलितम् अर्थं स-संवादम् आह -- **वेदोदित-फलस्ये**त्यादिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'प्रशासितारं सर्वेषामणीयांसमणीयसाम् ।' (मनु. 12-122) 'यमो वैवस्वतो राजा यस्तवैष हृदि स्थितः ।' (मनु. 8-92) इत्याद्याः – यमो वैवस्वतो रजा..तेन चेदविवादस्ते मा गङ्गां मा कुरून् गमः.
 
@@ -369,7 +369,7 @@ I am the knower of the Vedas; I know the Veda that speaks about Me. The sense is
 **अहम् एवे**ति कथम् इतर-योग-व्यवच्छेद इत्य् अतस् तद्-अभिप्रायम् आह -- **एवं मद्-अभिधायिनम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वेदविद् एव च अहम्, वेदवित् च अहम् एव । एवं मदभिधायिनं वेदम् अहम् एव वेद, इतः अन्यथा यो वेदार्थं ब्रूते, न स वेदवित् इति अभिप्रायः – I am only Vedavit – knower of the essence of Vedas. That means I only know the Vedas which teach about ME. If anyone says the essence of Vedas differently, they are not वेदवित्s s – they do not know the meaning of Vedas is the gist.
 

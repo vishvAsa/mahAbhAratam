@@ -53,7 +53,7 @@ Some Karma Yogins resort to the sacrifice relating to gods, i.e., the sacrifice 
 स कथं विकल्प्यत इत्य् अत्राह -- **तत्रैव निष्ठां कुर्वन्तीत्य् अर्थ** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Thus establishing that karma is of the form of knowledge (Jnaanaakaara), the varieties of karmayoga are going to be told in the next six slokas.
 
@@ -111,7 +111,7 @@ Thus establishing that karma is of the form of knowledge (Jnaanaakaara), the var
 कर्म-प्रकरणाच् चात्र सर्वत्र मानस-यज्ञत्व-कॢप्ति-पक्षो ऽप्य् अयुक्तः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अपरे ब्रह्माग्नौ यज्ञं यज्ञेन एव उपजुह्वति । अत्र यज्ञशब्दो हविःस्रुगादियज्ञसाधने वर्तते । ‘ब्रह्मार्पणं ब्रह्म हविः’ इति न्यायेन यागहोमयोर्निष्ठां कुर्वन्ति –A doubt arises here. In the sloka ब्रह्मार्पणं ब्रह्महविः - why can’t it be taken as telling a variety of karmayoga and here what is told as अपरे would refer to that only. The answer is that the sloka Brahmaarpanam does not talk of karmayoga bheda (or a type of karmayoga) but there it is taught that in all karmayogas one should do ब्रह्मात्मकत्वानुसन्धान – this quality should be present in all. It is generally told as ब्रह्मकर्मसमाधिना. So there is no variety of karmayoga told in that sloka.
 

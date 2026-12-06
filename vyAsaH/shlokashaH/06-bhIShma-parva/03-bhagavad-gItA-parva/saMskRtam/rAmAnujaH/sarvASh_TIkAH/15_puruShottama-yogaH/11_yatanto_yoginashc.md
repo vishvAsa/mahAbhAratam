@@ -13,7 +13,7 @@ title = "11 यतन्तो योगिनश्चैनम्"
 उक्त एवार्थः सहेतुकम् उपपाद्यते -- **यतन्त** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 www.sadgopan.org
 
@@ -40,7 +40,7 @@ The 'striving Yogins' i.e., those striving in the path of Karma Yoga etc., after
 तथा सत्य् अदर्शन-शङ्का-हेतुश् चानूदितो भवतीत्य् अभिप्रायेणाह -- **शरीरे ऽवस्थितम् अपीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मत्प्रपत्तिपूर्वकं कर्मयोगादिषु यतमानाः – Engaging in Karmayoga and others having taken refuge in ME,
 
@@ -71,7 +71,7 @@ But those of 'unrefined minds,' namely those who do not practise Prapatti to Me,
 विद्यमानस्यापि चेतसः प्रकृतोपयोगाभावाद् असत्-कल्पत्वम् अचेतश्-शब्देन विवक्षितम् इत्याह -- **आत्मावलोकन-समर्थ-चेतो-रहिता** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यतमाना अपि – Though engaging in karmayoga and others,
 
@@ -102,7 +102,7 @@ The meanings taught earlier are established with proper reasons here. Who are th
 Thus, it has been said that the self, whether released or not, is a manifestation of the glory (Vibhuti) of the Lord, Its light of knowledge illuminates even the luminaries such as the sun, moon and fire which help the senses to see by removing the darkness that prevents the contact of the senses with their objects as described (in the verses): 'That supreme light … is Mine' (15.6) and 'An everlasting part of Myself having become the (bound) self in the world of life' (15.7). Now, He declares that even the lights of the sun and other luminaries, which form particular developments of Prakrti, are Vibhutis of the Lord:
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यतन्तो योगिनः - What was told earlier is reminded here. Those told as यतन्तः here are कृतात्मानः.
 

@@ -56,7 +56,7 @@ These great souls, i.e., men of noble minds, worship and attains Me as the sorro
 समीचीना सिद्धिः संसिद्धिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Here onwards in the rest of this chapter it is told that there is अपुनरावृत्ति or no return for कैवल्यार्थि and ज्ञानि and that there is पुनरावृत्ति or return for an ऐश्वर्यार्थि.
 

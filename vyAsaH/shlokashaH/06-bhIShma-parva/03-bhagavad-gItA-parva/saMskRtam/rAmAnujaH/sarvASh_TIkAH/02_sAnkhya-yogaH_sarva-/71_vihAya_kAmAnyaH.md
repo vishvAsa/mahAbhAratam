@@ -15,7 +15,7 @@ title = "71 विहाय कामान्यः"
 विषय-सङ्ग्रहण--स्पृहा--ममकार--देहात्म-भ्रमाणां क्रमात् कार्य-कारण-भाव-निबन्धनानुलोम-प्रतिलोमान्वय-व्यतिरेक-द्वयानां निवृत्ति-रूपाम् अवस्थाम् आह -- **विहायेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यः पुमान् That person who सर्वान् कामान् विहाय having abandoned completely all the sense objects निस्पृहः having no desire in them निर्ममः having no selfish feeling निरहङ्कारः not having the idea of self in the body चरति does all acts सः शान्तिम् अधिगच्छति such a person gets peace.
 
@@ -62,7 +62,7 @@ The person, who wants peace must abandon all sense-objects such as sound, touch 
 आत्म-दर्शि-पुरुष-पर्व-भेद-विषयौ पूर्व-श्लोकौ, अयं त्व् आत्म-दर्शनार्थि-पुरुष-विषय इति विवेकं द्योतयति -- **आत्मानं दृष्ट्वेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ‘सा निशा पश्यतो मुनेः’. विहाय कामान् – here काम means the sense objects which are desired, काम्यन्ते इति कामाः शब्दादयो विषयाः Previous two slokas या निशा सर्वभूतानाम् and आपूर्यमाणम् अचलप्रतिष्ठं show the पर्वभेद – different states or levels of one who is having आत्मदर्शन. This sloka is about one who is interested in attaining such आत्मदर्शन – how such a one can attain it.
 

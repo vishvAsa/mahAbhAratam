@@ -16,7 +16,7 @@ title = "01 तन् तथा"
 "**तं तथा**" इत्यादि श्लोक-त्रयं व्याख्याति -- **एवम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Shloka 1: Sanjaya said (Sanjaya uvaacha): To him (tam), who was completely overwhelmed by compassion (krupayaa aavishtam) like this (tathaa), who had eyes filled with tears, (ashru poornaakulekshanam), with grief (visheedantam), Krishna, Madhusoodana, the slayer of demon Madhu (Madhusoodana), told (uvaacha) these words (idam vaakyam).
 
@@ -49,7 +49,7 @@ Sanjaya said - Lord said When Arjuna thus sat,
 **मधु-सूदन**-शब्देन शोक-मूल-रजस्-तमो-निबर्हणत्वं सूचितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवम् उपविष्टे पार्थे – Gives the meaning of तं तथा कृपयाविष्टम् अश्रुपूर्णाकुलेक्षणम् । विषीदन्तम् । - repeating the state of Arjuna as told in previous adhyaya.
 
@@ -80,7 +80,7 @@ the Lord, opposing his action, said: 'What is the reason for your misplaced grie
 परान् तापयतीति **परन्तपः**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कुतः अयम् अस्थाने समुत्थितः शोकः इत्याक्षिप्य – Meaning of तथा is अस्थाने, कृपा – means grief (आन्तरविषाद). That also pervaded external senses is said as – अश्रुपूर्णाकुलेक्षणम्. विषीदन्तम् – means sitting totally grief stricken. उवाच मधुसूदनः - One who destroyed मधु and कैटभ who stand for रजस् and तमस् which are the root cause of grief. विषमे – means अस्थाने, कश्मलम् – means शोक here as told earlier शोकसंविग्नमानसः.
 - Krishna is reminding Arjuna of his famous dynasty, valour etc. by the words अर्जुन (one who faught with Shiva himself and got पाशुपतास्त्र), कौन्तेय(पाठान्तर) or पार्थ, त्वा, त्वयि, परन्तप (परान् तापयति) and expressing his objection or complaint आक्षेप. कुतः - The cause of his grief is not a proper cause at all – it is हेत्वाभास – so Krishna is strongly objecting, why? why at all this grief without proper reason? This means Krishna is actually hinting that he never got such grief even during वस्त्रापहरण and other instances where he should have and having made him his सारथि if he is turning back like this it is against his स्वरूप (तात्पर्यचन्द्रिका version is मा क्लैब्यं गच्छ कौन्तेय for क्लैब्यं मा स्म गमः पार्थ)
@@ -121,7 +121,7 @@ Arise for battle, abandoning this grief, which has arisen in a critical situatio
 "**परन्तप**" इत्य् अनेन ज्ञापितं प्राकरणिकम् अर्थम् अध्याहृत्योक्तं -- **युद्धायोत्तिष्ठेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 क्लैब्य – कातर्यम् – anxiety – in mula क्षुद्रं हृदयदौर्बल्यं तम् इमं विषमस्थं शोकम् – All the things told in earlier sloka – अनार्यजुष्टम्, अस्वर्ग्यम्, अकीर्तिकरम् – are also reasons for getting rid of anxiety – that is summarized as तमिमं विषमस्थम् अविद्वत्सेवितं - अनार्यजुष्टम् – अतत्त्वेभ्यः कुतर्केभ्यः आरात् दूरात् याता बुद्धिः येषां ते आर्याः विद्वांसः; तदन्ये त्वनार्याः परलोकविरोधिनम् – In Mula it is अस्वर्ग्यम् – it is opposed to getting स्वर्ग – here due to absence of any विशेष it is upalakshaka for परलोक itself and not just स्वर्गहेतुविरोधि अतिक्षुद्रम् – Shows that Arjuna who is such a great person got into such a low state of mind हृदयदौर्बल्यकृतं – result of weak mind, mind which is not firm युद्धाय उत्तिष्ठ इति श्रीभगवान् उवाच – The gist of this प्रकरण or section is said here and it is known from the word त्यक्त्वोत्तिष्ठ परन्तप
 

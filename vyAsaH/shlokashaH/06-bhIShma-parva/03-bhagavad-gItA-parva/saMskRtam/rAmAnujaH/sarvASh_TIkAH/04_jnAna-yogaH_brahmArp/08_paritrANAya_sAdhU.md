@@ -80,7 +80,7 @@ While My name, acts and form are inaccessible to speech and thought, these devot
 अ-दर्शनं चानिष्पन्न-योगावस्थत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 साधूनां परित्राणाय To protect the wise, दुष्कृतां विनाशाय च and to destroy the wicked धर्मसंस्थापनार्थाय and for the purpose of establishing Dharma in proper form, युगे युगे सम्भवामि I incarnate myself every Yuga.
 
@@ -127,7 +127,7 @@ They regard even a moment's time without Me as a thousand Kalpas.
 "त्रुटिर् युगायते त्वाम् अ-पश्यताम्" \[भाग. 10।31।15\] इत्यादिकम् इह भाव्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 क्षणमात्रकालं कल्पसहस्रं मन्वानाः - Before my साक्षात्कार, if they can tolerate for a second by closing their eyes and meditating upon me then I will also be able to tolerate such gaps but they are not so. Even a क्षण for them is like a thousand कल्पs. It is like what Gopis said - त्रुटियुगायते त्वामपश्यताम् (भाग. 10-31-15). प्रशिथिलसर्वगात्रा भवेयुरिति – The ultimate state of grief on not able to get his Vision is this. Every single part of their body gets doomed in great grief.
 
@@ -172,7 +172,7 @@ So I am born from age to age in the forms of gods, men etc., for protecting them
 स्वरूपम् अत्र विग्रहः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मत्स्वरूप-चेष्टित-अवलोकन-आलापादिदानेन तेषां परित्राणाय – The order of enjoyment of HIS devotees who are desperate to have HIS Vision is this – HIS svarupa or nature, sight, conversation etc. He wants to show HIMSELF to his devotees and see how they enjoy HIM, experience HIM and wants to converse with them, wants to listen to HIS devotees praising HIM, praying HIM etc. This cannot be done without HIS manifestation just like liberation and other things which HE can bestow by HIS mere will. So HE has to appear HIMSELF here.
 
@@ -214,7 +214,7 @@ The उपसर्ग परि in परित्राणाय indicates –
 सो ऽपि धर्म-संस्थापन-पर्यवसितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद्विपरीतानां विनाशाय – This is told in अन्तराधिकरणभाष्य as ‘साधवो ह्युपासकाः, तत्परित्राणमेवोद्देश्यम्; आनुषङ्गिकस्तु दुष्कृतां विनाशः, सङ्कल्पमात्रेणापि तदुपपत्तेः’ (1-1-21). Bhagavan destroys those who are opposed to साधुs – that shows the ultimate of bad deed is भागवतापचार – doing dis-service to devotees of Lord. This दुष्कृत् विनाश also ultimately ends up in धर्मसंस्थापन only. Because destroying enemies of sadhus means not अत्यन्तविनाश – complete destruction but making them get rid of rakshasa body etc. and thus enabling them to take on better births and become
 
@@ -255,7 +255,7 @@ I am born also for the destruction of those who are opposed to such devotees and
 एतेन धर्मस्य सम्यक्-स्थापनं हि स्व-पर्यन्ततया स्थापनम् इत्य् उक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 देवमनुष्यादिरूपेण युगे युगे सम्भवामि; कृत-त्रेतादि युगविशेषनियमोऽपि नास्तीत्यर्थः - What is found in mula sloka as युगे युगे (repetition) is commented as कृत-त्रेतादि. It is not that HE manifests every Yuga or during a particular Yuga etc. Whenever there is a need for all these – साधुपरित्राण, धर्म संस्थापन, दुष्कृत् विनाश HE manifests which ever Yuga it is and again if needed.
 

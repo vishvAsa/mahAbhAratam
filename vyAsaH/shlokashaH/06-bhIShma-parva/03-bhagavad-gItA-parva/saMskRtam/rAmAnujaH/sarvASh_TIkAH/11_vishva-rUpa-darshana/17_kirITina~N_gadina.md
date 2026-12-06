@@ -26,7 +26,7 @@ I behold you a mass of light shining everywhere, hard to look at, blazing like a
 **दीप्तानलार्क-द्युतिम्** इति दुर्निरीक्षत्वे हेतुः। अत्र द्युति-शब्देन किरण-रूपं तेजो विवक्षितम्, अतो **दीप्तिमन्तम्** इत्य् अनेनापौनरुक्त्यम्। यद् वा पूर्वत्र सर्व-व्यापित्वे तात्पर्यम्, इह तु दुष्प्रेक्षत्व-हेतु-भूताति-तीव्रत्वे।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 किरीटिनं Adorning the crown, गदिनं adorning the mace, चक्रिणं च and the discus, तेजोराशि like of heap of blaze, सर्वतो दीप्तिमन्तं shining everywhere, समन्तात् दुर्निरीक्ष्यं one whose body is such that one cannot see all parts of the body दीप्तानलार्कद्यु तिम् who is blazing like the burning fire and sun, अप्रमेयं who is indefinable त्वां पश्यामि I behold such form of yours.
 
@@ -57,7 +57,7 @@ You, who are identifiable with Your divine diadem, mace and discus, are indefina
 **गदिनं चक्रिणम्** इत्यायुध-वर्गोपलक्षणम्। तत्रापि चक्रादेर् व्यपदेशो भगवद्-असाधारणत्वेन प्रसिद्धत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अप्रमेयम्. किरीटिनं गदिनं चक्रिणं च – Though I am seeing a form that was never seen earlier, I am able to identify you with your unique marks such as extraordinary ornaments and weapons such as
 

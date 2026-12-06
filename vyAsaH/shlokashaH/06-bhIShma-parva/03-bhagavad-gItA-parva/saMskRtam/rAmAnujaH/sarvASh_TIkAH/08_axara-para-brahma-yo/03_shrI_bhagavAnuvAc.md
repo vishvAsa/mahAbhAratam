@@ -34,7 +34,7 @@ title = "03 श्री भगवानुवाच"
 **परमम् अक्षरम्** इत्य् अत्र विशेषणाभिप्रेतम् आह -- **प्रकृति-विनिर्मुक्तम् आत्म-स्वरूपम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद् ब्रह्मब्र ह्म इति निर्दिष्टं परमम् अक्षरं न क्षरति इति अक्षरं, क्षेत्रज्ञ समष्टिरूपम् । तथा च श्रुतिः'अव्य क्तमक्षरे अव्य क्तमक्षरे लीयते अक्षरं तमसि लीयते' (सु.2) इत्यादिका - What was told as तत् ब्रह्मब्र ह्म – that Brahma is superior akshara. That which does not undergo any change, is imperishable is akshara. That is the collectivit is akshara. That is the collectivity of y of Individual selves. The pramana for that is in Subala Upanishat – avyakta unites with akshara, akshara, akshara unites with tamas and tamas stays united with Paramatman and so on.
 
@@ -83,7 +83,7 @@ One's own material nature (the body) is spoken of as Adhyatma or that which dwel
 इत्य् अप्छब्दोपलक्षित-पञ्च-भूत-सूक्ष्म-वेद्यत्वं ह्य् उक्तम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परमम् अक्षरं प्रकृति-विनिर्मुक्तात्मस्वरूपम् । स्वभावः अध्यात्मम् उच्यते स्वभावः प्रकृतिः । अनात्मभूतम् आत्मनि संबद्ध्यमानं भूतसूक्ष्मतद्वासनादिकं पञ्चाग्निविद्यायां ज्ञातव्य तया उदितम् । तदुभयं प्राप्यतया त्याज्यतया च मुमुक्षुभिः ज्ञातव्य म् - The word स्वभाव is given the meaning प्रकृति in the sense of being associated in a definite way – नियत सम्बन्ध. And that is being associated with the Self. By that only it is can be
 
@@ -136,7 +136,7 @@ Karma is that force which produces the origination of mundane beings. 'Beings' h
 तद् एव दर्शयति -- **योषित्-सम्बन्धज** इति। विसर्ग-विशेषण-सामर्थ्याद् एतत् सिद्धम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विसर्ग or release of रेतस् which causes creation of such beings and which is well established in shruti (Chandogya) as ‘ shruti (Chandogya) as ‘पञ्चम्यावाहुतावापः पुरुषवचसो भवन्ति’ ’ ’ ’ – in the fifth oblation, अप् gets to be called पुरुष. That happens through union of man with woman and it is called. That happens through union of man with woman and it is called कर्म. All these are to. All these are to be known along with everything associated with it by a मुमुक्षु as to be rejected because it causes
 
@@ -168,7 +168,7 @@ All the acts associated with that should be considered by aspirants after releas
 **परिहरणीयता** तु कुतः सिद्ध्येत्? इत्य् अत्राह -- **परिहरणीयता चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उद्वेग - anxiety or stress. This will be told later in this chapter as ‘seeking which they practice. This will be told later in this chapter as ‘seeking which they practice Brahmacharya’ (8-11). 11).
 

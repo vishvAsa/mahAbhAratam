@@ -17,7 +17,7 @@ title = "12 काङ्क्षन्तः कर्मणाम्"
 तद् इदम् अभिप्रयन् प्रथमं श्लोकम् अवतारयति -- **इदानीम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इदानीं प्रासङ्गिकं परिसमाप्य प्रकृतस्य कर्मयोगस्य ज्ञानाकारताप्राकारं वक्तुं तथाविधकर्मयोगाधिकारिणो दुर्लभत्वम् आह
 
@@ -54,7 +54,7 @@ All men, desirous of the fruits of their actions, 'sacrifice', i.e., worship or 
 **सर्वाणीन्द्रिय-कर्माणि** \[4।27\] इत्य् अनन्तरम् एतद् व्यञ्जयिष्यति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्व एव पुरुषाः कर्मणां फलं काड्क्षमाणा इन्द्रादिदेवतामात्रं यजन्ते आराधयन्ति – All persons worship only Gods such as Indra and others desiring the fruits of karmas.
 
@@ -87,7 +87,7 @@ But nobody worships Me abandoning attachment to fruits - Me, who am the Self of 
 इत्यादि वक्ष्यमाणं सूचितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न तु कश्चि द् कश्चि द् अनभिसंहितफल इन्द्रादिदेवतात्मभूतं सर्वयज्ञानां भोक्तारं मां यजते – Not having desire in the fruits of karmas thereof, no one worships ME who is the object of worship of all Yajnas and who is the InnerSelf of gods such as Indra and others.
 
@@ -121,7 +121,7 @@ Why is this so; Because in this world of men, fruits in the form of sons, cattle
 अपवर्ग-प्रकरण-फलितम् आह -- **मनुष्येति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कुत एतत्? यतः क्षिप्रम् अस्मिन् एव मानुषे लोके कर्मजा पुत्र-पशु-अन्नादि-सिद्धिः भवति – Why is it so? Because in this very world of men, very soon, the fruits of karmas which are of the form of having children, cattle, food and so on are obtained.
 
@@ -159,7 +159,7 @@ Because the unending accumulation of evil heaped up from beginningless time has 
 **सर्वाणि कर्माणि** याग-दान-होमादीनि।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्व एव हि लौकिकाः पुरुषा अक्षीणानादिकालप्रवृत्तानन्तपापसंचयतया अविवेकिनःक्षिप्रफलाकाङ्क्षिणः, पुत्रपश्वन्नाद्य-स्वर्गाद्यर्थतया सर्वाणि कर्माणि, इन्द्रादिदेवताराधनमात्राणिकुर्वते; - All persons in these worlds who are without any wisdom due to undiminished beginningless immeasurable collection of sins are desirous of quick fruits and so perform all karmas worshipping only gods such as Indra and others wanting to get children, cattle, food, enjoyments in heaven etc.
 

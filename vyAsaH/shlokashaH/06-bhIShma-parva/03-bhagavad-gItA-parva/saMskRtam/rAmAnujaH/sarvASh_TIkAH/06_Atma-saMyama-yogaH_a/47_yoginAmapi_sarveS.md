@@ -31,7 +31,7 @@ title = "47 योगिनामपि सर्वेषाम्"
 **प्रस्तौति** -- प्रस्ताव-मात्रम् इदं, प्रपञ्चो ह्य् अनन्तरं भविष्यतीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद् एवं परविद्याङ्गभूतं प्रजापतिवाक्योदितं प्रत्यगात्मदर्शनम् उक्तम् । अथ परविद्यां प्रस्तौति –
 
@@ -86,7 +86,7 @@ Thus the realization of the Individual Self which is also told through the teach
 अतः प्राग्-उक्तेभ्यो योगिभ्यो ऽधिकस्य वक्ष्यमाणस्य योगिनः प्रस्ताव एवायं भवितुम् अर्हति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ’ (
 
@@ -139,7 +139,7 @@ In 'api sarvesam,' those who practise austerities etc., are referred to by the w
 लौकिकोदाहरणेन द्रढयति -- **मेर्वपेक्षयेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ‘अपि सर्वेषाम्’ ’ ’ ’ इति सर्वशब्दनिर्दिष्टाः तपस्विप्रभृतयः, तत्र अपि उक्तेन न्यायेन पञ्चम्यर्थो ग्रहीतव्यः – Ascetics and others are addressed by सर्व शब्द here and अपि सर्वेषाम् – meaning also from everyone else and that is also to be taken in the sense of पञ्चमी विभक्ति. योगिभ्यः अपि सर्वेभ्यो वक्ष्यमाणो योगी युक्ततमः – But now the Yogi about whom is going to be told, is the most exalted compared to all other Yogis.
 
@@ -197,7 +197,7 @@ I consider him the most integrated who, with his innermost self, has his mind fi
 बाह्येन्द्रिय-शरीराद्य्-अपेक्षया ऽत्र मनसो ऽन्तरात्म-शब्द-वाच्यत्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मत्प्रियत्वातिरेकेण अनन्यसाधारणस्वभावतया मद्गतेन अन्तरात्मना - मनसा (बाह्याभ्यन्तर-सकलवृत्तिविशेषाश्रयभूतं मनो हि अन्तरात्मा, अत्यर्थमत्प्रियत्वेन मया विना स्वधारणालाभात्मद्गतेन मनसा) – With a mind which is totally imme immersed in me, he who excels in his love for me and by nature knows that there is no other rsed in me, he who excels in his love for me and by nature knows that there is no other support for him than ME, and with that being
 
@@ -221,7 +221,7 @@ who has 'faith,' i.e., who strives rapidly to attain Me because of his being una
 अत इच्छा-कार्य-त्वरा-विषयताम् इच्छायाश् च त्वरा-हेतुं तीव्र-दशापत्तिं दर्शयति -- **अत्यर्थेत्यादिना**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 श्रद्धावान् अत्यर्थमत्प्रियत्वेन क्षणमात्र-विश्लेष-असहतया मत्प्राप्तिप्रवृत्तौ त्वरावान् – Not being able to tolerate sep separation from ME even for a moment due to the abundant love he has in ME and for that aration from ME even for a moment due to the abundant love he has in ME and for that reason having great urgency in making every effort to attain ME, यो मां भजते; - one who worships ME with devotion,
 
@@ -272,7 +272,7 @@ and who 'worships Me,' i.e., serves Me with devotion and meditates on Me - Me wh
 उक्तं परत्वम् एव स्वरूपं, वक्ष्यमाणं सौलभ्यं तु स्वभाव इत्य् एके।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मां विचित्रानन्त भोग्यभोक्तृवर्ग भोगोपकरण भोगस्थान-परिपूर्ण-निखिलजगदुदय-विभवलयलीलम्, - ME, who sports the creation, sustenance and dissolution of this whole world complete with matter which is most enjoyable, innumerable and wonderful, and the groups of experiencers enjoying this matter, the means to enjoyment and places of enjoyment,
 
@@ -354,7 +354,7 @@ who is the great ocean of compassion, condescension, paternal love and beauty; w
 "सेवा भक्तिर् उपास्तिः" इति नैघण्टुक-प्रसिद्धिम् आश्रित्य विवक्षिते श्रुति-प्रसिद्धे स्थापयति -- **उपास्त इत्य् अर्थ** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अपार कारुण्य सौशील्य वात्सल्यौदार्य महोदधिम् – who is a great ocean of compassion, condescension (सौशील्य), being blind to other’s defects, benevolence,), being blind to other’s defects, benevolence,
 
@@ -397,7 +397,7 @@ The idea is that I, who by Myself alone see all things directly as they are, loo
 इति कवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु भगवद्-रामानुज-विरचित-श्रीमद्-गीता-भाष्य-टीकायां तात्पर्यचन्द्रिकायां षष्ठो ऽध्यायः॥6॥
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उपासक or meditator is superior to all others. This is the opinion of ME, who can perceive s. This is the opinion of ME, who can perceive everything directly always as they are by myself.
 

@@ -17,7 +17,7 @@ title = "27 नैते सृती"
 तत्-प्रसादाद् एव हि तत्-सिद्धिर् अपीत्य् अभिप्रायेणाऽऽह -- **एताव्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.27 8.27
 
@@ -47,7 +47,7 @@ Having known these two paths, no Yogin is deluded. On the contrary, he goes by t
 मार्ग-द्वय-ज्ञानं हेय-मार्ग-प्रहाणार्थम् इत्य् अभिप्रायेणाऽऽह -- **अपि त्व्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न मुह्य ति – Sloka says योगी न मुह्य ति – means he will not be confused. The path taken by all the
 

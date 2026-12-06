@@ -37,7 +37,7 @@ Therefore, after sundering this doubt concerning the self, born of beginningless
 कर्म-योगोपदेशोपसंहारतया योग-शब्दो ऽत्र नेतर-विषय इति ज्ञापनाय **मयोपदिष्टं कर्म-योगम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भारत Hey Arjuna, तस्मात् for that reason, अज्ञानसम्भूतं that which is born of ignorance हृत्स्थं and in present in the mind एनं संशयम् that this doubt आत्मनः ज्ञानासिना छित्वा having cut off with the sword of the form of the real knowledge of the Self योगमातिष्ठ perform Karmayoga. उत्तिष्ठ Get up. तस्माद् अज्ञानसंभूतं हृत्स्थम् आत्मविषयं संशयं मया उपादिष्टेन आत्मज्ञानासिना छित्त्वा मया उपदिष्टं कर्मयोगम् आतिष्ठ तदर्थम् उत्तिष्ठ भारत इति ।
 

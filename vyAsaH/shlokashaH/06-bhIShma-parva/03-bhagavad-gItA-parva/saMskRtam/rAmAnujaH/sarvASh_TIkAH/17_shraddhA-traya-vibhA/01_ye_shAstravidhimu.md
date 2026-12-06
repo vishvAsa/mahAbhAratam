@@ -31,7 +31,7 @@ title = "01 ये शास्त्रविधिमुत्सृज्य"
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.1 17.1
 
@@ -65,7 +65,7 @@ Arjuna said Those who, 'filled with faith but laying aside the injunctions of th
 विपरिणतस्य किं-शब्दस्य "अहो" इति पदस्य वा ऽत्रावृत्तिम् अभिप्रेत्याऽऽह -- **किं सत्त्वम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तेषां निष्ठा का? किं सत्वम्? आहो स्वित् रजः? अथ तमः? – what is their position of their action ction – is it satva or rajas or tamas?
 
@@ -90,7 +90,7 @@ Nistha means Sthiti. What is called Sthiti is that state in which one abides, ha
 "तेषां निष्ठा तु का" इति पृष्ट एवार्थः "सत्त्वम्" इत्यादिना विशेष्यत इत्य् अभिप्रायेण फलितम् आह -- **तेषाम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 निष्ठा - स्थितिः, स्थीयते अस्मिन् इति स्थितिः, सत्त्वादिः एव निष्ठा इति उच्यते – निष्ठा means state - they are established firmly in this state – satva and others are only meant by nishthaa here.
 

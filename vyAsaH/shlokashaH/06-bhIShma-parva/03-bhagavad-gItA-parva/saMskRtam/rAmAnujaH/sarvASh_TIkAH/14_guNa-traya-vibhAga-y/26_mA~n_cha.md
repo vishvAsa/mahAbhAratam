@@ -33,7 +33,7 @@ The state of transcendence of Gunas is not attained merely by reflecting on the 
 **नान्यम्** इत्यादि -- दृष्ट-द्वारोपकारकाणां प्रतिबन्धक-भूयस्तया केवलानां न कार्य-करत्वम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ एवं रूपगुणात्यये प्रधानहेतुम् आह –
 
@@ -83,7 +83,7 @@ He who, with unswerving Bhakti Yoga, namely, one-pointed Bhakti Yoga, serves Me 
 तैर् अपि परमात्मैव हि सेव्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मां - सत्यसंकल्पं परमकारुणिकम् आश्रितवात्सल्यजलधिम् – माम् means ME who is the Paramatman of true willing, endowed with Supreme compassion, and an ocean of love for those who have taken resort in ME,
 
@@ -113,7 +113,7 @@ such a man crosses over the Gunas of Sattva etc., which are otherwise invincible
 इत्यादि-श्लोकोक्तम् अपि स्मारितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स एतान् सत्त्वादीन् गुणान् दुरत्ययान् अतीत्य – such a one, having crossed over the three satva and other gunas that are impossible to cross-over, over, over, ब्र ह्मभूयायब्र ह्मभूयाय-ब्रह्मत्वायब्र ह्मत्वाय कल्पते - ब्रह्मभावयोग्योब्र ह्मभावयोग्यो भवति, - ब्रह्मभूयायब्र ह्मभूयाय कल्पते means ब्रह्मत्वायब्र ह्मत्वाय कल्पते, means, means becomes eligible to attain the Brahma Bhaava.
 
@@ -163,7 +163,7 @@ The meaning is that he attains the self as It really is, immortal and immutable.
 साङ्गेनैकान्तिक-भक्ति-योगेन सेवितो ऽहम् एव मुमुक्षोर् मोक्ष-प्रद इत्य् उक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथावस्थितम् आत्मा आत्मानम् अमृतम् अव्य यं अव्य यं प्राप्नोति इत्यर्थः – That means he realizes the Self who is of the nature of अमृत and अव्य य अव्य य – immutable and eternal nature as it exists.
 

@@ -18,7 +18,7 @@ title = "01 ज्यायसी चेत्कर्मणस्ते"
 प्रथम-श्लोकस्यान्वयं तावद् आह — यदीति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 जनार्दन Hey Krishna, कर्मणः compared to karmanishthaa, बुद्धिः the jnyaananishthaa is ज्यायसी ते मता चेत् in your opinion superior, तत् केशव in that case hey Keshava, मां घोरे कर्मणि किं नियोजयसि why do you make me engage in this dreadful karma? व्यामिश्रेणैव वाक्येन Using words which have opposite meanings मे बुद्धि मोहयसीव you seem to be confusing my mind तत् So, येन अहं निश्चित्य By knowing which definitively श्रेयः आप्नुयां I can uplift myself, एकं वद that one path you enlighten me about.
 
@@ -176,7 +176,7 @@ For what purpose, then, do you engage me in this terrible deed, which consists i
 तथापि कथं घोरत्वम् इत्यत्राह — आत्मावलोकन-विरोधिनीति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 किमर्थं मां नियोजयसि? – Why are you making me to engage in this karmayoga which involves all the sense organs and is opposed to आत्मावलोकन? It is as though Arjuna is thinking like this:
 

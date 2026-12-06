@@ -23,7 +23,7 @@ title = "37 अयतिः श्रद्धयोपेतो"
 योगाङ्कुर-भूतात्म-ज्ञान-गर्भतया पुष्कल-योग-स्वरूप-साधनतया च हि कर्म-योगस्य माहात्म्यं तत्रोदितं, ततश् च योगोपाधिके तद्-अङ्ग-भूत-कर्म-योग-माहात्म्ये ऽभिहिते ऽङ्गीभूत-योग-माहात्म्यम् एवोक्तं भवतीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ 'नेहाभिक्रमनाशोऽस्ति' (गीता 2।40) इत्यादौ एव श्रुतं योगमाहात्म्यं यथावत् श्रोतुम् अर्जुनः पृच्छति ।  
 अन्तर्गतात्माज्ञानतया योगशिरस्कतया च हि कर्मयोगस्य माहात्म्यं तत्रोदितं, तच्च योगमाहात्म्यम् एव –
@@ -81,7 +81,7 @@ Arjuna said What way does he go, who has embarked on Yoga endowed with faith, bu
 **कां गतिं गच्छति** इति सामान्य-निर्दिष्टम् एव **कच्चिद्** इत्यादिना विवृतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स्वतः प्रत्यक्षेण युगपत् सर्वं सदा पश्यतः त्वत्तः अन्यः संशयस्य अस्य छेत्ता न हि उपपद्यते – No one else can clear this doubt but for you who can perceive everything all the time directly by yourself at the same time.
 

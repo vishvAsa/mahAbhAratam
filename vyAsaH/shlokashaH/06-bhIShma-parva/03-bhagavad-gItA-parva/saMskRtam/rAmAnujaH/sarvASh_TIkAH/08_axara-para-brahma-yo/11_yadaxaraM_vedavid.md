@@ -14,7 +14,7 @@ title = "11 यदक्षरं वेदविदो"
 स्मरण-शब्दो ऽत्रोपासनस्यान्तिम-प्रत्ययस्य च सङ्ग्राहकः, उभयोरपि स्मृति-विशेषत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.11 8.11
 
@@ -50,7 +50,7 @@ I shall show you briefly that goal which the knowers of the Veda call 'the imper
 एतेन फलोपाययोः प्रदर्शनम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ कैवल्यार्थिनां स्मरणप्रकारम् आह –
 
@@ -114,7 +114,7 @@ I shall tell you briefly My essential nature which is beyond all description and
 अक्षर-रूप-परमात्मोपासनम् अत्राक्षर-स्वरूप-जीवात्म-प्राप्त्य्-अर्थम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत् पदं संग्रहेण ते प्रवक्ष्ये । पद्यते गम्यते चेतसा इति पदं; - The रूढ्यर्थ meaning in common use is not applicable for the word पद. So यौगिकार्थ is taken as पद्यते गम्यते चेतसा इति पदम्.` That means here प्राप्यम्. It also includes उपास्यत्व etc as it is an object of knowledge. तत् निखिलवेदान्तवेद्यं मत्स्वरूपम् अक्षरं यथा उपास्यं तथा संक्षेपेण प्रवक्ष्यामि इत्यर्थः – The words यत् and तत् in sloka found in – यदिच्छन्तो, तत्तेपदम् indicates निखिलवेदान्तवेद्य as it is abundantly addressed such in all upanishats. Yato vaa imaani, tat tvam asi and so on. The word अक्षर here is about विकारादिदोषरहितपरमात्मस्वरूप and so bhashya is मत्स्वरूपम् told by Bhagavan Krishna. That is the form unique to HIM alone.
 

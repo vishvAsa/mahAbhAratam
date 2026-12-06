@@ -31,7 +31,7 @@ title = "15 न माम्"
 मूढत्वादि-विशेषणानाम् एकस्मिन्न् एव समुच्चयः किं न स्याद् इति शङ्का-व्युदासाय पद-चतुष्टय-व्याख्या।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 किमिति भगवदुपासनापादिनीं भगवत्प्रपत्ति सर्वे न कुर्वत इत्यत्र आह –
 
@@ -56,7 +56,7 @@ The answer to the question - why all are not inclined to surrender unto the LORD
 'The foolish' are those who have misconceived knowledge. True knowledge consists in understanding that the self is dependent on the Lord and exists for Him. But 'the foolish' think they are independent and also that all enjoyable things of the world are their own and for their enjoyment.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मूढाः विपरीतज्ञानाः, पूर्वोक्तप्रकारेण भगच्छेषतैकरसम् आत्मानं भोग्यजातं च स्वशेषतया मन्यमानाः - The foolish ones मूढाः are those whose knowledg: are those whose knowledge is misconceived. They are the ones who think that the e is misconceived. They are the ones who think that the Jivatman or Self who in real nature finds joy in being subservient to the Lord and the group of objects of enjoyment which belong to the Lord as their own and meant for their own enjoyments.
 
@@ -79,7 +79,7 @@ The answer to the question - why all are not inclined to surrender unto the LORD
 सुमेरु-प्रभृतिष्व् इव सुलभत्वापरिज्ञानाद् औन्मुख्यानर्हत्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 The
 
@@ -104,7 +104,7 @@ The नराधमाs are those who though have basic knowledge of MY essentia
 स हि विचित्र-मोह-जनक-तया माया-शब्द-वाच्याभिः कुदृष्टि-बाह्य-प्रसूत-कूट-युक्तिभिर् एवेत्य् अभिप्रायेणाह -- **मद्विषयम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मायया अपहृतज्ञानाः - मद्विषयं मदैश्वर्यविषयं च ज्ञानं प्रस्तुतम् येषां तदसंभावनापादिनीभिः कूटयुक्तिभिः अपहृतं ते तथोक्ताः – The third category are those who right knowledge is stolen or distorted by illogical arguments trying to establish that it cannot be so.
 
@@ -138,7 +138,7 @@ The नराधमाs are those who though have basic knowledge of MY essentia
 इति न्यायाच् चायम् आसुरो भावो भगवति द्वेष एवेत्य् अभिप्रायेण **द्वेषायैव भवतीत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आसुरं भावम् आश्रिताः - मद्विषयं मदैश्वर्यविषयं च ज्ञानं सुदृढम् उपपन्नं येषां द्वेषाय एव भवति, ते आसुरं भावम् आश्रिताः । उत्तरोत्तराः पापिष्ठतमाः – Those who have resorted to demonic nature are the ones whose knowledge about MY nature and sovereignty etc being well established only leads to creating more and more hatred towards ME. Here the latter ones are comparatively more sinful to the ards ME. Here the latter ones are comparatively more sinful to the former.
 
@@ -163,7 +163,7 @@ The intensity of sinfulness in these types in the order in which they are succes
 ज्ञानातिशये ऽपि वैमुख्यं च प्राचीन-पापातिशयाद् एवेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उत्तरोत्तराः पापिष्ठतमाः – Because the knowledge of the latter categories of people is superior comparatively they become more sinful too as per the न्याय – ‘विदुषो अतिक्रमे दण्डभूयस्त्वम्’. The cause of such misconceptions is due to the abundance of sin only is to be understood here.
 

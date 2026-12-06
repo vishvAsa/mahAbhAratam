@@ -20,7 +20,7 @@ title = "08 प्रकृतिं स्वामवष्टभ्य"
 इत्यादि-श्रुत्य्-अनुसारेणास्य श्लोकस्यार्थम् आह -- **स्वकीयाम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.8 9.8
 
@@ -65,7 +65,7 @@ Operating My Prakrti, with its wonderfully variegated potency, I develop it eigh
 **विसृजामि** -- विविधं सृजामि; विचित्र-नाम-रूप-देश-काल-भोगादि-युक्तं करोमीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अवष्टभ्य अष्टधा परिणमय्य – The creator taking the material for creation as the locus is अधिष्ठान. That is making that material to attain a different state as per the wish of the creator. That is told as the meaning of अवष्टभ्य - अष्टधा परिणमय्य. That is told earlier ass भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च ।  
 अहङ्कार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥ (गी. 7-4). This is the mode of collective creation (समष्टि सृष्टि) which can be understood from the meaning.

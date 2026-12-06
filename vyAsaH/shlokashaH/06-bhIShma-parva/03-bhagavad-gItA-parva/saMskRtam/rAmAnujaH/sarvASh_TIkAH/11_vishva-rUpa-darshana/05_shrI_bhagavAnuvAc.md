@@ -13,7 +13,7 @@ title = "05 श्री भगवानुवाच"
 ॥11.5॥ अर्जुनस्य भगवत् आत्म-प्रदर्शने हेतुं प्रश्नादि-प्रकार-फलितम् अवस्था-विशेषं दर्शयन् **पश्य** इत्यादि-भगवद्-वाक्यस्य सङ्गतिम् आह -- **एवम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 11.5 (Bhaashyaavataarikaa)
 
@@ -44,7 +44,7 @@ The Lord said Behold My forms which are the foundation of all, hundreds upon tho
 **नाना-विधानि** इत्यनेन प्रत्येकं भूषणायुध-लाञ्छन-भुज-सङ्ख्यादि-प्रकार-विशेषानन्त्यम् अत्र विवक्षितम् इत्याह -- **नाना-प्रकाराणी**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं कौतूहलान्वितेन हर्षगद्गदकण्ठेन पार्थेन प्रार्थितो भगवान् उवाच –
 
@@ -86,7 +86,7 @@ They are divine, i.e., supernatural.
 द्रव्य-वैलक्षण्यं चावश्य-वक्तव्यम् इत्य् अभिप्रायः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दिव्यानि – They are all अप्राकृत - of non-material. It does not mean that which is present in the द्यु लोक. Because these forms are pervading all worlds such as पृथिवी and others, the distinction in respect of the substance is meant here.
 
@@ -108,7 +108,7 @@ They are multi-formed and multi-coloured like white, black etc. And they are of 
 आकृति-शब्देन सुर-नर-तिर्यगादि-समान-संस्थान-विशेषो विवक्षित इत्य् अभिप्रायेणाह -- **नानाकाराणी**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नानावर्णाकृतीनि च – It is well known that वासुदेव and such manifestations of Lord take on different colours based on the युगs such as white, red, yellow and black for the four yugas. Even in other manifestations those who desire different benefits can meditate upon the Lord having different colours and for that purpose also Bhagavan shows HIMSELF in such colours. The word आकृति indicates specific forms of Bhagavan similar to सुर, नर, तिर्यक् etc.
 

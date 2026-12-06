@@ -32,7 +32,7 @@ Becoming the 'digestive fire', or the fire of digestion, I function within the b
 इत्यादिष्व् आन्तर-पवन-वृत्ति-सन्धुक्षितो ह्य् अग्निः पचनाय प्रभवतीत्य् उच्यत इत्य् अभिप्रायेणाह -- **प्राणापान-वृत्ति-भेद-समायुक्त** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अहं वैश्वानरो भूत्वा I am being present as the fire in the stomach of beings प्राणिनां देहमाश्रितः having taken resort in the body of beings प्राणापान समायुक्तः being associated with the praana and apaana vayus चतुर्विधम् अन्नं पचामि digest four kinds of food. अहं वैश्वान वैश्वानरः - जाठरानलो भूत्वा सर्वेषां प्राणिनां देहम् आश्रितः तैः भुक्तं खाद्यचोष्यलेह्य पेयात्म खाद्यचोष्यलेह्य पेयात्मकं चतुर्विधम् अन्नं प्राणापानवृत्तिभेदसमायुक्तः पचामि ।  
 अहं वैश्वानरः - जाठरानलो भूत्वा – I being present as वैश्वानर means the fire in the stomach,

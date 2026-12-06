@@ -13,7 +13,7 @@ title = "62 ध्यायतो विषयान्पुंसः"
 ॥2.62-2.63॥ उक्तान्योन्याश्रयण-फल-भूताया इन्द्रिय-जयात्म-दर्शनयोर् असिद्धेः प्रकारः श्लोक-द्वयेन प्रपञ्च्यत इत्याह -- **एवम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं मयि अनिवेश्य मनः स्वयत्नगौरवेण इन्द्रियजये प्रवृत्तो विनष्टो भवति इत्याह
 
@@ -80,7 +80,7 @@ From attachment arises desire.' What is called 'desire' is the further stage of 
 विपाक-दशा-शब्देन सामान्यत उक्तेऽपि व्यावृत्ताकार-प्रतिपत्तिर् न स्याद् इति तल्-लक्षणम् आह -- **पुरुष** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सङ्गात् संजायते कामः । कामो नाम सङ्गस्य विपाकदशा । पुरुषो यां दशाम् आपन्नो विषयान् अभुक्त्वा स्थातुं न शक्नोति स कामः । - Then from that काम arises. काम is the saturation of desire. The state which one reaches where he cannot stay without experiencing the senseobjects is called as काम (this is उत्कटावस्था). The words सङ्ग and काम mean the same, so how can there be कार्यकारणभाव between them which is told as सङ्गात् सञ्जायते कामः - This is made clear in Bhashya as कामो नाम सङ्गस्य विपाकदशा and also explained further. The highest state of सङ्ग is called काम. कामात् क्रोधः अभिजायते । कामे वर्तमाने विषये च असन्निहिते सन्निहितान् पुरुषान् प्रति एभिः अस्मदिष्टं विहतम् इति क्रोधो भवति । - From this काम क्रोध arises. When such काम exists, and the enjoyments are not accessible, then one gets angry with whoever is nearby thinking ‘from this person only I am not able to get these enjoyments’.
 
@@ -146,7 +146,7 @@ Here सन्निहितान् पुरुषान् प्रति 
 स च देहात्म-भ्रमादि-कृतः, तत्रापि हेतुर् देह-सम्बन्ध इत्य् अभिप्रायेणोक्तं -- **संसारे निमग्न** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यया सर्वं करोति - it is said in Ramayana – ‘क्रुद्धः पापं न कुर्यात् कः क्रुद्धो हन्यात् गुरूनपि’ (रा.सु. 55-4).
 

@@ -13,7 +13,7 @@ title = "36 स्थाने हृषीकेश"
 ॥11.36॥ **स्थाने हृषीकेशे**ति श्लोकः श्री-विष्णु-पञ्जरादिषु विनियुक्तो मन्त्रः प्रसिद्धः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 हृषीकेश Hey Krishna स्थाने all these are very proper only. जगत् All the good natured ones assembled here तव प्रकीर्त्या प्रहृष्यति are overjoyed on praying to you. अनुरज्यते च They get devotion towards you. रक्षांसि भीतानि दिशो द्रवन्ति The demonic ones run helter skelter being terrified. सर्वे सिद्धसङ्घाः नमस्यन्ति All the groups of siddhas prostrate unto you. स् थानेस्थाने – युक्तम् । यद् एतद् युद्धदिदृक्षया आगतम् अशेष-देवगन्धर्वसिद्धयक्षविद्याधरकिन्नर-किंपुरुषादिकंिं कपुरुषादिकंिं कपुरुषादिकं जगत्, त्वत्प्रसादात् त्वां सर्वेश्वरम् अवलोक्य तव प्रकीर्त्या सर्वे प्रहृष्यति, अनुरज्यते च । यत् च त्वाम् अवलोक्य रक्षांसि भीतानि सर्वा दिशः प्रद्रवन्ति । सर्वे सिद्धसंघाः - सिद्धाद्यनुकूलसंघाः नमस्यन्ति च । तद् एतत् सर्वं युक्तम् इति पूर्वेण सम्बन्धः । स् थानेस्थाने – युक्तम् – स्थाने means it is very appropriate.
 
@@ -52,7 +52,7 @@ It is but proper that the whole world of gods, Gandharvas, Siddhas, Yaksas, Kinn
 **अनुरज्यत** इति तु पित्रादिषु पुत्रादेर् इव स्नेह इत्य् अपुनरुक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यद् एतद् युद्धदिदृक्षया आगतम् अशेष-देवगन्धर्वसिद्धयक्षविद्याधरकिन्नर-किंपुरुषादिकंिं कपुरुषादिकंिं कपुरुषादिकं जगत्, - This world – means all those assembled here such as the entirety of gods, gandharvas, siddhas, yaksha, kinnaras, kimpurushas etc who have come to witness the war, ave come to witness the war,
 
@@ -84,7 +84,7 @@ Rightly after beholding You, the Raksasas flee in fear on all sides, and rightly
 सिद्ध-शब्दो ऽत्रानुकूल-वर्ग-प्रदर्शनार्थ इत्य् अभिप्रायेण "**सिद्धाद्य्-अनुकूल-सङ्घा**" इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यत् च त्वाम् अवलोक्य रक्षांसि भीतानि सर्वा दिशः प्रद्रवन्ति – And all the demons run helter skelter in all directions being terrified on seeing you.
 

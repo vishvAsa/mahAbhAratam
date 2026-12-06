@@ -13,7 +13,7 @@ title = "28 युञ्जन्नेवं सदाऽऽत्मानम�
 ॥6.28॥ एवं योग-प्रभावाद् आविर्भवतः सुखस्यात्मानुभव-रूपत्वं साक्षात्कारात् पश्चान् निरतिशयत्वम् अनिवर्तनीयत्वम् अनायास-साध्यत्वं चोच्यते -- "**एवं युञ्जन्**" इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं In this way, योगी आत्मानं युञ्जन् a Karmayogi, contemplating on the Self विगतकल्मषः having got rid of the impurities सुखेन happily or peacefully without any stress or exersion ब्रह्मसंस्पर्शम् अत्यन्तं सुखं सदा अश्नुते experiences the supreme bliss of the experience of the pure nature of the Self all the time.
 
@@ -45,7 +45,7 @@ Thus, in the above - said manner, devoting himself to the Yoga of the self and b
 **सुखेन** सुखम् अश्नुत इति सुख-साधन-सुखान्तराभावात् **सुखेनेत्य्** अनायासत्वं विवक्षितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवम् उक्तप्रकारेण – The mode taught starting with योगी युञ्जीत सततम् (6-10) is meant here. आत्मानं युञ्जन् तेन एव विगतप्राचीनसमस्तकल्पषः ब्रह्मसंस्पर्शं - ब्रह्मानुभवरूपं – The word संस्पर्श indicates experience here. Or it can also mean association with intellect.
 

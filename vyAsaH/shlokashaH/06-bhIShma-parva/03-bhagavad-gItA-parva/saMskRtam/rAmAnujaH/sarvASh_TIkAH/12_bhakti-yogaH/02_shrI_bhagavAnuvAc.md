@@ -16,7 +16,7 @@ title = "02 श्री भगवानुवाच"
 The Lord said: I consider them to be the highest among the Yogins (i.e., among those striving for realisation) - them who worship Me focusing their minds upon Me as one exceedingly dear to them, who are endowed with supreme faith, and who are ever 'integrated' with Me, namely ever desirous of constant union with Me.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये Those who मयि मनः आवेश्य having fixed their mind on ME परया श्रद्धया उपेताः being with supreme faith नित्ययुक्ताः माम् उपासते meditate on ME being incessantly-associated ते युक्ततमाः they attain me soon. मे मताः They are dear to ME. अत्यर्थमत्प्रियत्वेन मनो मयि आवेश्य श्रद्धया परया उपेता नित्ययुक्ताः - नित्ययोगं काङ्क्षमाणाः ये माम् उपासते - प्राप्यविषयं मनो मयि आवेश्य ये माम् उपासते इत्यर्थः । ते युक्ततमा मे मताः - मां सुखेन अचिरात् प्राप्नुवन्ति इत्यर्थः ।
 
@@ -44,7 +44,7 @@ Those who thus worship Me, focusing their minds on Me as their supreme goal, att
 तद्-व्यवच्छेदार्थम् आह -- **प्राप्य-विषयम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये माम् उपासते - प्राप्यविषयं मनो मयि आवेश्य ये माम् उपासते इत्यर्थः – those who meditate on ME – meaning fixing their mind with the firm resolution to attain ME who is the object of attainment.
 

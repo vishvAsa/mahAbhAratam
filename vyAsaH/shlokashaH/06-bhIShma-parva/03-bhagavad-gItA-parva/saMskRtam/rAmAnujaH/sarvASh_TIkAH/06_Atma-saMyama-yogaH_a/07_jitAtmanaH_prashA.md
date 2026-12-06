@@ -36,7 +36,7 @@ title = "07 जितात्मनः प्रशान्तस्य"
 **सम्यग् आहित** इति विशदानुसन्धान-योग्यो जात इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगारम्भयोग्यावस्था उच्यते -
 
@@ -75,7 +75,7 @@ Here the individual self (Pratyagatman) is called 'the great self' (Paramatman),
 अपरस्य जीवस्य परमात्म-शब्द-विषयत्वं कथम् इत्य् अत्राह -- **तस्यापीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परमात्मा समाहितः सम्यगाहितः – The mind becomes capable of experiencing the vivid perception of the Self is the meaning of समाहितः. स् वरूपेण अवस्थितः प्रत्यगात्मा अत्र परमात्मा इत्युच्यते, तस्य एव प्रकृतत्वात्, तस्य अपि पूर्वपूर्वावस्थापेक्षया परमात्मत्वात् - In the context of Individual Self, the word परमात्मा is explained as स्वरूपेण अवस्थितः प्रत्यगात्मा अत्र परमात्मा इत्युच्यते. The word अत्र indicates the contextual significance. Even then if one gets a doubt how can Jivatma can be called Paramatma, it is clarified as पूर्वपूर्वावस्थापेक्षया – he keeps attaining improved states progressively and so he can be called so. Also, he has similarity to Paramatman in the aspects essential nature which is pure consciousness and also in the state of liberation when he gets rid of the bondage of karmas.
 
@@ -100,7 +100,7 @@ Or the word may be construed as follows: The self is secured greatly - Atma parm
 अत्र चाधिकं केवलम् इति वा पर-शब्दार्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मा परं समाहित इति वा अन्वयः - One more explanation for the word परमात्मा is also indicated in
 

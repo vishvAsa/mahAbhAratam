@@ -14,7 +14,7 @@ title = "05 अपरेयमितस्त्वन्याम्"
 अतथा-भूताज् जीवाद् अपि विलक्षणत्वं प्रतिपाद्यते -- "**अपरेयम्**" इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 महाबाहो Hey Arjuna of mighty arm power इयम् the prakruti which was told above अपरा is not the higher one but the lower one. इतः Compared to this अन्यां the other one परां which is higher मे and belongs to ME जीव भूतां प्रकृति विद्धि know the prakruti which exists in the form of Jivas or beings. यया Know that by which जगत् धार्यते this world is supported. इयं मम अपरा प्रकृतिः, इतः तु अन्याम् - इतः अचेतनायाः चेतनभोग्यभूतायाः प्रकृतेः विसजातीयाकारां जीवभूतां परां - तस्याः भोक्तृत्वेन प्रधानभूतां चेतनरूपां मदीयां प्रकृति विद्धि; यया इदम् अचेतनं कृत्स्नं जगत् धार्यते ।
 
@@ -64,7 +64,7 @@ But know My higher Prakrti which is different from this, i.e., whose nature is d
 इदं च धारणं जागरादिषु सङ्कल्पत इति प्रत्यक्षादि-सिद्धम्, अन्यदापि स्वरूपतो धारणम् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इयं मम अपरा प्रकृतिः, - The meaning of अपरा is lower or lesser importance. इतः तु अन्याम् - इतः अचेतनायाः चेतनभोग्यभूतायाः प्रकृतेः विसजातीयाकारां – The word तु indicates extreme difference. It would have been sufficient to say इतः पराम् to show the difference in essential nature. But the mula sloka has इतः अन्यां पराम्. So the word अन्याम् is said to confirm that it is of a
 

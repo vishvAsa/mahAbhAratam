@@ -16,7 +16,7 @@ title = "18 ज्ञानञ् ज्ञेयम्"
 कर्म-चोदना-प्रकारोक्तिस् तद्-अनुबन्धिषु ज्ञानादिषु गुणतस् त्रैविध्यं प्रपञ्चयितुम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18 18 Sloka 18.18.18
 
@@ -52,7 +52,7 @@ The nature of saatvika tyaaga was examined earlier and going to be in future als
 ज्ञानादीनां चोदनानुबन्धित्व-मात्रेण विधा-शब्दोक्तं प्रकारत्वम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नित्यसत्वस्थः - one who is always established in satva guna and so on. But here Bhagavan is teaching कर्मचोदनाप्रकार. How is it relevant is the question that is answered in this अवतारिका of this sloka by Bhashyakarar as कर्मणि सत्त्वादिगुणकृतं वैषम्यं प्रपञ्चयिष्यन् कर्मचोदनाप्रकारं तावद् आह. The three varieties in guna present in jnaana and others that are associated with karmas are to be understood. For that karmachodanaa is to be understood.
 
@@ -106,7 +106,7 @@ Among these, action itself, which is the object of knowledge, is briefly describ
 नियोज्यावस्थतया **परिज्ञाता** इति निर्दिष्ट एवानुष्ठात्र्-अवस्थतया पुनः कर्म-शेषतया तत्-प्रकारत्वेन **कर्ता** इति व्यपदिश्यत इत्याह -- **कर्ता अनुष्ठातेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्र बोद्धव्य रूपं बोद्धव्य रूपं कर्म त्रिविधं संगृह्य ते संगृह्य ते करणं कर्म कर्ता इति – Among them the karma which is ‘what is to be known’, is summarized as karaNa, karma and kartr.
 

@@ -13,7 +13,7 @@ title = "15 युञ्जन्नेवं सदाऽऽत्मानम�
 ॥6.15॥ जीवात्म-योग-प्रकरणे "**मच्चित्तो मत्परः**" \[6।14\] इति परमात्म-चिन्तनं किम्-अर्थं विधीयते इत्य् अत्रोच्यते -- **युञ्जन्न् एवम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगी A Karmayogi आत्मानं सदा एवं युञ्जन् enjoining his mind with Paramatman always thus नियतमानसः having steady mind मत्संस्थां निर्वाणपरमां शान्तिम् अधिगच्छति attains peace of the form of unsurpassable joy which is in ME.
 
@@ -41,7 +41,7 @@ title = "15 युञ्जन्नेवं सदाऽऽत्मानम�
 तत्रात्म-शब्दः प्रकृतानुवाद-परतया मनो-विषयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नियतमानसः – निश्च लमानसः निश्च लमानसः, मामेव चिन्तयन् मत्स्पर्शपवित्रीकृतमानसतया निश्च लमानसः निश्च लमानसः, having his mind steadfast on ME and thinking about ME only and having such an unshakable mind which becomes pure on coming into contact with ME
 
@@ -91,7 +91,7 @@ comes to the peace which abides in Me, which is of the highest degree of beatitu
 परमात्मनि संस्थिता च शान्तिर् अशनायादि-षडूर्मि-राहित्य-रूपा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मत्संस्थां निर्वाणपरमां शान्तिम्अधिगच्छति - निर्वाणकाष्ठारूपां मत्संस्थां मयि संस्थितां शान्तिम् अधिगच्छति – The word निर्वाणपरमाम् is explained as निर्वाणस्य परमाम्. The word परमा shows the ultimate state. The शान्ति or calm that is existing in Paramatman is being without अशनाया and other ऊर्मिषट्कs which are अशनाया, पिपासा, शोक, मोह, जरा, and मृत्यु.
 

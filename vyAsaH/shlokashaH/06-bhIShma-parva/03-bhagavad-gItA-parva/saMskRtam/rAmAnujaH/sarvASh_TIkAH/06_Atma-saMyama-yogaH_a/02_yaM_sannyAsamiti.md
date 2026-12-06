@@ -33,7 +33,7 @@ title = "02 यं सन्न्यासमिति"
 **तं कर्म-योगम् एव विद्धीति** कर्म-योगान्तर्गतम् एव विद्धीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उक्तलक्षणे कर्मयोगे ज्ञानम् अपि अस्ति, इत्याह –
 
@@ -91,7 +91,7 @@ Sri Krsna substantiates this by the words, 'For no one whose delusive identifica
 एवं सत्य् एव **न हि** इत्यादेर् उक्तोपपादकत्वम् उपपद्येतेति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 What was told as संन्यास or ज्ञानयोग which is the knowledge of the true nature of the Self, know that as Karmayoga only. That is reasoned out as – न ह्य संन्यस्तसङ्कल्पोह्य संन्यस्तसङ्कल्पो योगी भवति कश्च न कश्च न. संन्यस्तसङ्कल्प is one who has done संन्यास or given up the idea of Self in the body which is प्रकृति through the contemplation of the real nature of the Self. One who has not done this is
 
@@ -124,7 +124,7 @@ One who is not of this kind cannot become a Karma Yogin of the type described he
 Sri Krsna now teaches that by Karma Yoga alone one succeeds in Yoga without the risk of fall.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यस्य सर्वे समारम्भाः कामसङ्कल्पवर्जिताः (4: (4: (4-19). 19).
 

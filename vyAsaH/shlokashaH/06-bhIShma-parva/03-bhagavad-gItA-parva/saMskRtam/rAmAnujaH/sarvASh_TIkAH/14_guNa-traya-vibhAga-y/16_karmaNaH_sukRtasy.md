@@ -18,7 +18,7 @@ title = "16 कर्मणः सुकृतस्याहुः"
 Thus, the 'fruit of a good deed,' namely, disinterested work in the form of My worship, performed by one who dies when Sattva prevails - is birth in the family of those who know the self. There he acires more Sattva than before and the self becomes more pure, namely, devoid of the slightest vestige of suffering. So say those who know about the development of Sattva.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सुकृतस्य कर्मणः For good deeds सात्विकं निर्मलं फलम् the fruits are pure which increase the quality of satva आहुः that is what the knowledgeable ones say. रजसः फलं तु while the fruits of rajas दुःखम् are only grief they say. तमसः अज्ञानं फलम् the fruits of tamas are ignorance. एवं सत्त्ववृद्धौ मरणम् उपगम्य आत्मविदां कुले जातेन अनुष्ठितस्य सुकृतस्य - फलाभिसन्धि-रहितस्य मदाराधनरूपस्य कर्मणः फलं पुनः अपि ततः अधिकसत्त्वजनितं निर्मलं दुःखगन्धरहितं भवति, इति आहुः, सत्त्वगुणपरिणामविदः ।  
 अन्त्यकालप्रवृ अन्त्यकालप्रवृद्धस्य रजसः तु फलं फलसाधनकर्मसङ्गिकुले जन्म, फलाभिसन्धिपूर्वक-कर्मारम्भ-तत्फलानुभवपुनर्जन्म-रजोवृद्धि-फलाभिसन्धिपूर्वक कर्मारम्भपरम्परारूपं सांसारिक-दुःखप्रायम् एव इति आहुः तद्गुणयाथात्म्यविदः । अज्ञानं तमसः फलम् - एवम् अन्तकालप्रवृद्धस्य तमसः फलम् अज्ञानपरम्परारूपम् ।  
@@ -49,7 +49,7 @@ One who has excess of tamo guna cannot avoid births filled with ignorance and he
 But the 'fruit of Rajas,' dominating at the time of death, is 'suffering in Samsara.' In consists in successive births in families attached to actions for the sake of fruits. Rirth of this type increases Rajas further, resulting in actions for gaining their fruits. So say those who know about the developments of this Guna.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अन्त्यकालप्रवृद्धस्य रजसः तु फलं फलसाधनकर्मसङ्गिकुले जन्म, - While the fruits of increased quality of rajas at the time of death ath is birth in families who are involved in performance of karmas which yield various fruits,
 
@@ -70,7 +70,7 @@ But the 'fruit of Rajas,' dominating at the time of death, is 'suffering in Sams
 'Ignorance' is the result of Tamas. The fruit of Tamas dominating at the time of death, is successive conditions of ignorance. What are the results derived from Sattva etc.; To this, He answers:
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अज्ञानं तमसः फलम् - एवम् अन्तकालप्रवृद्धस्य तमसः फलम् अज्ञानपरम्परारूपम् – The fruits of tamas is ignorance. Thus the fruits of quality of tamas at the time of death is successive births of ignorance.
 

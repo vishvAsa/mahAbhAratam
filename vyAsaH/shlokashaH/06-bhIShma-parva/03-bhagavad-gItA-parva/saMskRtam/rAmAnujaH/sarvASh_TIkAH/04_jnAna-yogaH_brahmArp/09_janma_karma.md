@@ -49,7 +49,7 @@ title = "09 जन्म कर्म"
 अपि त्व् अवतार-रहस्य-ज्ञानवान् माम् एव प्राप्नोतीत्य् अवधारणार्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अर्जुन Hey Arjuna, मे जन्मकर्मच my birth and acts एवं दिव्यं are divine यः तत्त्वतः वेत्ति one who knows thus, सः देहं त्यक्त्वा पुनर्जन्म नैति He is not born again after leaving present body on death माम् एति he will attain me.
 
@@ -113,7 +113,7 @@ By true knowledge of My divine birth and acts, all his sins that stand in his wa
 **मद्-एक-चित्त** इति समाध्य्-अवस्था -- मय्य् एकस्मिन्न् एव चित्तं यस्य स मद्-एक-चित्तः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मदीयदिव्य जन्मचेष्टित – याथात्म्यविज्ञानेन विध्वस्तसमस्त – मत्समाश्रयणविरोधिपापः अस्मिन्नेव जन्मनि – Here several doubts are cleared with respect to a Bhaktiyogi with the real knowledge of Lord’s manifestations.
 

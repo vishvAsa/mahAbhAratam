@@ -74,7 +74,7 @@ In this world, no man can rest without doing work; for every person, even though
 अयं चार्थः - "कर्मेन्द्रियाणि संयम्य" इत्य् उत्तर-श्लोके व्यक्तो भविष्यति। 
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतद् एव उपपादयति –
 
@@ -132,7 +132,7 @@ is caused to act, i.e., is compelled to act according to the Gunas born of Prakr
 `प्रवर्त्यते` इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्म अकुर्वाणः तिष्ठति – The meaning of अकर्मकृत् is not one who does अकर्म but कर्मणः अकर्ता and so Bhashya is कर्म अकुर्वाणः. 'न किंचित्करोमििं कचित्करोमििं कचित्करोमि' इति व्यवसितः अपि सर्वः पुरुषः – The interpretation of the word सर्वः is explained here. This will become clear in the next sloka ‘कर्मेन्द्रियाणि संयम्य’… प्रकृतिसंभवै संभवैः सत्त्वरजस्तमोभिः प्राचीनक चीनकर्मानुगुणं प्रवृद्धैः गुणैः – Mula sloka has प्रकृतिजैः - when the qualities of satva etc are always present in prakruti, how can they be said to be born of prakruti? This is answered as प्राचीनकर्मानुगुणं प्रवृद्धैः - they have become abundant due to praacheena karma.
 

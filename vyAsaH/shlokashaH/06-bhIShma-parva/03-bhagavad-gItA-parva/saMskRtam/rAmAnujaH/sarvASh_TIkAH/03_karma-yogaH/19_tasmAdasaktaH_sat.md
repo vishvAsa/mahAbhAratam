@@ -18,7 +18,7 @@ title = "19 तस्मादसक्तः सततम्"
 ॥3.19॥ "तस्मात्" इत्य् एतत् कर्मणः कर्तव्यतायां पूर्वोक्त-समस्त-हेतु-परामर्शीत्य् अभिप्रायेणाह -- **यस्माद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्मात् For that reason असक्तः not having any attachment सततं always कार्यं कर्म समाचर perform the duties which are ordained to be done. कर्म असक्तो हि आचरन् Performing duties without attachment to the fruits and the duties पुरुषः a person परम् आप्नोति will attain the vision of the Individual Self.
 
@@ -70,7 +70,7 @@ Therefore, considering that work has to be performed with detachment, you perfor
 अत्र प्राप्यतया निर्दिष्टः परो देहातिरिक्तात्म-प्रकरणत्वात् प्रकृतेः परो जीव इत्य् अभिप्रायेणाह -- **आत्मानं प्राप्नोतीत्य् अर्थ** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्माद् असङ्गपूर्वकं कार्यम् इत्येव - The meanings of असक्तः and कार्यम् – are combined as असङ्गपूर्वकं कार्यम्. And, only thinking that it has to be done and not for the sake of स्वर्ग etc. is commented as कार्यम् इत्येव. सततं यावदात्मप्राप्ति कर्म एव समाचर – The meaning of सततं is given as यावदात्मप्राप्ति – Even if you have the अधिकार or eligibility to perform ज्ञानयोग, do only karmayoga. असक्तः, कार्यम् इति वक्ष्यमाणाकर्तृत्वानुसन्धानपूर्वकं च कर्म आचरन् पूरुषः कर्मयोगेन एव परम् आप्नोति आत्मानं प्राप्नोति इत्यर्थः – The vision of the Individual Self will be obtained directly from Karmayoga itself even without performing ज्ञानयोग. The mula sloka अस्क्तो हि आचरन् कर्म परमाप्नोति – the gist of this is that from कर्मयोग itself one can get आत्मसाक्षात्कार and that is indicated in Bhashya as कर्मयोगेनैव. The meaning of परः is जीवात्म as the context here is to know the Individual Self who is different from the body. So Bhashya is आत्मानं प्राप्नोति.
 

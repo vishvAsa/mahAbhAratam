@@ -41,7 +41,7 @@ The Lord said: The highly ravenous desire is born of the Guna Rajas originating 
 महाशनत्व-विवरणं -- **विषयेष्व् एनम् आकर्षती**ति; महद् अशनं भोग्यं यस्य स महाशनः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कामः एषः The cause of this is intense desire. एषः क्रोधः this cause is hatred. रजोगुणसमुद्भवः this is born of the quality of Rajas. महाशनः this demands great amount of food. महापाप्मा this is a great sinner. एनं इह वैरिणं विद्धि know this one as the enemy. अस्य उद्भवाभिभवरूपेण वर्तमानगुणमयप्रकृतिसंसृष्टस्य ज्ञानायारब्धस्य रजोगुणसमुद्भवः प्राचीनवासनाजनितः शब्दादिविषयः कामो महाशनः शत्रुः, विषयेषु एनम् आकर्षति । One who is associated with matter which is having the qualities such as satva etc which manifest and subside, one who has started adopting Jnanayoga, from such a person’s quality of Rajas is formed kaama, or intense desire, which is born of the reminiscent impressions which are very old, which is pertaining to shabda and other sense objects, that kaama being the enemy devouring great amount of food drags him to the experience of sense objects.
 
@@ -91,7 +91,7 @@ It is this desire alone which, when hampered, develops into anger towards those 
 इति हि प्रसिद्धम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एष एव प्रतिहतगतिः प्रतिहतिहेतुभूतचेतनान् प्रति क्रोधरूपेण परिणतो महापाप्मा परहिसादिषु प्रवर्तयति; – The Bhashya प्रतिहतगतिः shows the cause of क्रोध which is a modification of काम only. Though काम is towards the sense objects such as शब्द etc, krodha is with respect those who prevnt one from attaining that desire. It is said as महापाप्मा because it makes one engage in torturing others. महान् पाप्मा कार्यतया यस्य अस्तीति महापाप्मा – that which has great sins as the effect. Hanumar says in Srimadramayana – क्रुद्धो हन्याद्गुरूनपि (रा.सु. 55-5). एनम् रजोगुणसमुद्भवं सहजं – What is told here as रजोगुण and in earlier sloka as प्रकृति meaning वासना – these are the causes and that which is their effect is told here as रजोगुणसमुद्भवं सहजम्. ज्ञानयोगविरोधिनं वैरिणं – The mula sloka has विद्धि एनम् इह वैरिणम् – the word इह is addressing Jnanayoga which is filled with difficulties and so Bhashya is ज्ञानयोगविरोधिनं वैरिणम्.
 
@@ -114,7 +114,7 @@ Know this, which is born of the Guna called Rajas, as the natural enemy of Jnana
 "**इह वैरिणम्**" इत्य् अत्र इह-शब्दः प्रमादवत्तया बुभुत्सित-ज्ञान-योग-विषय इत्य् अभिप्रायेणोक्तं -- **ज्ञान-योग-विरोधिनम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एष एव प्रतिहतगतिः प्रति प्रतिहति हति हतिहेतुभूतचेतनान् प्रति क्रोधरूपेण परिणतो महापाप्मा परहिसादिषु प्रवर्तयति; एनम् रजोगुणसमुद्भवं सहजं ज्ञानयोगविरोधिनं वैरिणं विद्धि । - When this intense desire called kaama is obstructed from attaining the fruits, it gets modified into hatred towar obstructed from attaining the fruits, it gets modified into hatred towards the beings who are ds the beings who are responsible for causing the obstruction, it is great sin and makes a person engage in touturing others and such sinful deeds. Know this intense desire which is natural and formed of the quality of Rajas as the enemy which is opposed to Jnanayoga. o Jnanayoga.
 

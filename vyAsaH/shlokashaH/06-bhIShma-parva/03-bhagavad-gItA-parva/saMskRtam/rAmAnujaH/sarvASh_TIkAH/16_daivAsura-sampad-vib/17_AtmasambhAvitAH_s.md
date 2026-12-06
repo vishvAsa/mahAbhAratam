@@ -20,7 +20,7 @@ They are held in 'high esteem by themselves'; the meaning is they are full of th
 परैः सम्भाविता अपि हि सन्तो लज्जन्ते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 16.17 16.17
 
@@ -67,7 +67,7 @@ How; They are 'possessed of the intoxication of wealth and pride,' viz., they ar
 तत्-समभिव्याहृतो मद-हेतुर् मानो विद्याभिजन-निबन्धन इत्य् आह -- **विद्याभिजनाभिमानेन चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मना एव सम्भाविताः - आत्मना एव आत्मानं सम्भावयन्ति इत्यर्थः – They praise themselves is the meaning.
 
@@ -101,7 +101,7 @@ They perform sacrifices in name only,' viz., they perform sacrifices for the fam
 अविधि-पूर्वकत्वोक्त्यैव तद्-अर्थ-सिद्धेश् च।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नामयज्ञैः - नामप्रयोजनैः यष्टा इति नाममात्रप्रयोजनैः यज्ञैः यजन्ते – Yajnas which have just fame as the benefit, means sacrifices which will lead to the fame ‘he has performed such yajna’ – they perform such yajnas.
 
@@ -127,7 +127,7 @@ These are performed for ostentation acutated with the motive of becoming famous 
 **यष्टृत्व-ख्यापनायेति** तु विषयतः प्रयोजनतश् च तद्-विवरणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत् अपि दम्भेन हेतुना यष्टृत्वख्यापनाय, - That also they perform with dambha – for establishing the fame that they have performed such yajnas,
 
@@ -149,7 +149,7 @@ and not in accordance with the proper rulesof the Sastras, viz., without regard 
 तद्-उक्त-प्रकार-परित्यागो ऽत्राविधि-पूर्वकत्वम् इत्य् आह -- **अयथा-चोदनम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अविधिपूर्वकम् - अयथाचोदनं यजन्ते – perform in a way opposed to what is ordained in the shastra.
 

@@ -13,7 +13,7 @@ title = "07 यस्त्विन्द्रियाणि मनसा"
 प्रकृतेन सङ्गमयन् व्याख्याति "अत" इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अर्जुन Hey Arjuna, यस्तु one who इन्द्रियाणि मनसा नियम्य controlling the senses with the mind असक्तः being unattached कर्मेन्द्रियैः कर्मयोगम् आरभते starts karmayoga with the action-oriented senses सः विशिष्यते he excels.
 
@@ -42,7 +42,7 @@ For that reason only, one who starts karma yoga without attachment to the fruits
 इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः – In the beginning itself, a karmayogi is praised by rejecting one who wants to get into jnanayoga as a first step. This is also the sangati, continuing what is already being told and is indicated by the word अतः. पूर्वाभ्यस्तविषयसजातीये – What was told in the sloka न हि कश्चि त् क्षणमपि.. as the reason for jnanayoga being difficult to perform, the same reason is being told here as very useful and so easy to chose for karmayoga. Doing karma is natural for the senses and so it is more logical and easy for one to chose.
 
@@ -84,7 +84,7 @@ Conseently, he who, with aspiration to have the vision of the self, directs his 
 "स्वत एव कर्म-प्रवणैर् इन्द्रियैर्" इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तैः स्वत एव कर्मप्रवणैः इन्द्रियैः – The word कर्मेन्द्रियैः in mula shloka is explained as स्वत एव कर्मप्रवणैः इन्द्रियैः - by nature the karmendriyas are engaged in karmas. असङ्गपूर्वकं यः कर्मयोगम् आरभते – असङ्ग is pre-reuqisite to starting कर्मयोग is indicated as असङ्गपूर्वकं यः कर्मयोगमारभते. असक्तः सुखमन्वभूत् by Kalidasa, असक्त्या लोकरक्षायै by Yamunacharya. सः असंभाव्य मान असंभाव्य मान-प्रमादत्वेन ज्ञाननिष्ठाद् अपि पुरुषाद् विशिष्यते – Mula shloka has विशिष्यते – the वैशिष्ट्यप्रकार – in what way is it special and the limit of such specialty is told as असंभाव्य मान-प्रमादत्वेन – One who does karmayoga is having the specialty (विशेष) that there is no possibility of accidental mistakes (प्रमाद) happening in karmayoga. And, that he is superior to one who is ज्ञाननिष्ठ.
 

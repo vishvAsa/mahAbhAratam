@@ -14,7 +14,7 @@ title = "38 न हि"
 तद् आह -- **यस्माद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इह In this world, ज्ञानेन सदृशं पवित्रं न हि विद्यते Is it not true that there is no object which is similar to knowledge and which purifies. It purifies in two ways – दोष अपनयन, गुण आधान. तत् योगसंसिद्धः कालेन आत्मनि स्वयं विन्दति – that knowledge, one who has attained the ultimate benefit of karmayoga will get at the time of perfection when the obstructions are fully destroyed.
 
@@ -39,7 +39,7 @@ Nothing here in this world purifies like this knowledge; for the knowledge of th
 "क्षेत्रज्ञस्येश्वर-ज्ञानाद् विशुद्धिः" (या.स्मृ.3।34) इत्य् उक्ताद् ईश्वर-ज्ञानाद् अर्वाचीनेषु परिशुद्धात्म-ज्ञान-तुल्यं पावनं नास्तीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यस्माद् आत्मज्ञानेन सदृशं पवित्रं शुद्धिकरम् इह जगति वस्त्वन्तरं न विद्यते; - The meaning of वस्त्वन्तरम् according to context is Karma done without the aspect of knowledge of Self or a holy place –
 
@@ -74,7 +74,7 @@ He who has reached perfection by practising Karma Yoga in its form of knowledge 
 अत्र **आत्मनि** इति विषय-सप्तमी, "इदानीं तद्-रहिते ऽपि" इत्य् अभिप्रायेणाधिकरणार्थत्वं वा, स्वात्म-साक्षिकम् इति वा विवक्षितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मनि – The usage is विषयसप्तमी regarding the Atman or अधिकरणार्थ – because now it does not exit in Self but will arise during विपाकावस्था - the state of perfection or fruition.
 

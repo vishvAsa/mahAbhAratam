@@ -15,7 +15,7 @@ title = "49 दूरेण ह्यवरम्"
 तद् ध्य् अनन्तरं प्रशस्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 किमर्थम् इदम् असकृद् उच्यते? इत्यत आह But why is this told so many times again and again? It is not पुनरुक्तिदोष but it is one of the षड्विधतात्पर्यलिङ्ग – ‘उपक्रमोपसंहारौ अभ्यासो अपूर्वता फलम् ।  
 अर्थवादोपपत्ती च लिङ्गं तात्पर्यनिर्णये ॥‘ – There are six aspects which decide the gist or तात्पर्य of a प्रकरण and among them अभ्यास is one. Telling about the subject matter again and again is also an important aspect called
@@ -68,7 +68,7 @@ Between the two kinds of actions, the one with eanimity and the other with attac
 अपरिमित-शब्देन स्वभाव-सङ्ख्या-कालादि-प्रयुक्त-सम्भावित-समस्त-परिच्छेद-निरासः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 महद् एतद् द्वयोः उत्कर्षापकर्षरूपं वैरूप्यम् – The implied meaning of दूर and अवर is that there is great difference between these two as one being superior and the other lowly. What is the difference is told further.
 
@@ -93,7 +93,7 @@ Thus when an act is being done, take refuge in Buddhi (evenness of mind).
 **उक्तायाम् इति**। तात्पर्यातिशय-व्यक्त्यर्थं पूर्वोक्तम् अभ्यस्यत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उक्तायां बुद्धौ – Here also the तात्पर्यलिङ्ग अभ्यास is indicated by this repetition because of the outstanding nature of the meaning of बुद्धियोग. शरणम् अन्विच्छ । शरणं वासस्थानम्; - The meaning of word शरण is given as वासस्थान. The word शरण has many meanings such a उपाय, गृह, रक्षक as told in अहिर्बु᳕यसंहिता – उपाये गृहरक्षित्रोः शब्दः शरणमित्यपि’ (अहि.36-34) and here it means वासस्थान in the sense of गृह. तस्याम् एव बुद्धौ वर्तस्व इत्यर्थः – If an objection is raised how can बुद्धि mean वासस्थान as it does not have आश्रयत्व? Answer is here कर्मयोगनिष्ठा is being taught. निष्ठा means नितरां स्थितिः so it is told as वासस्थान. कृपणाः फलहेतवः फलसङ्गादिना कम कर्म कुर्वाणाः कृपणाः संसारिणो भवेयुः – कृपण is meaning पुरुषविशेष by रूढि. कृपणाः फलहेतवः - कृपणाः does not just mean फलहेतु but पुरुषs who do कर्म having interest in फल. In the same way बुद्धियुक्तः is used in the sense of फलाभिसन्धिरहितपुरुष and मा कर्मफलहेतुर्भूः is used to tell फलहेतुत्व in पुरुष. So कृपणाः means those who are फलाभिसन्धिपूर्वककर्मकुर्वाणः पुरुषाः. संसारिणो भवेयुः - Here कृपण shabda indicates absence of परमनिश्रेयस् and hence संसारिणः is bhashya. In बृहदारण्यक, याज्ञवल्क्य answers गार्गि as ‘यो वा एतदक्षरं गार्गि अविदित्वा अस्माल्लोकात् प्रैति स कृपणोऽथ य एतदक्षरं गार्गि विदित्वास्माल्लोकात् प्रैति स ब्राह्मणः’ – where the Rangaramanujabhashya says ‘तदज्ञानात् संसारी भवति’ for कृपणशब्द. महद् एतद् द्वयोः उत्कर्षापकर्षरूपं वैरूप्यम् -उक्तबुद्धियोगयुक्तं कम कर्म निखिलं सांसारिकं दुःखं विनिवर्त्य परमपुरुषार्थलक्षणं च मोक्षं प्रापयति; इतरत् अपरिमितदुःखस्वरूपं संसारम् इति अतः कर्मणि क्रियमाणे उक्तायां बुद्धौ शरणम् अन्विच्छ । शरणं वासस्थानम्; तस्याम् एव बुद्धौ वर्तस्व इत्यर्थः । कृपणाः फलहेतवः फलसङ्गादिना कम कर्म कुर्वाणाः कृपणाः संसारिणो भवेयुः ।  
 With respect to सिद्द्धि-असिद्धि समत्वरूपबुद्धि should be there was taught. कर्म which is done with desire in fruits is very lowly in comparison.

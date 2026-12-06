@@ -13,7 +13,7 @@ title = "17 तद्बुद्धयस्तदात्मानस्त�
 ॥5.17॥ आत्मानुभव-सौध-सोपानस्य ज्ञानस्यारोहण-क्रमं दर्शयति **तद्बुद्धयः** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद्बुद्धयः Those who have decided firmly to attain the vision of the Self तदात्मानः those who are only contemplating on the Self तन्निष्ठाः those who are steadfast in the contemplation of the Self तत्परायणाः those who think that attaining the Self is the ultimate goal ज्ञाननिर्धूत कल्मषाः having
 
@@ -57,7 +57,7 @@ The process of step-by-step attainment of the mantle of Self-realisation is show
 **तद्-आत्मान** इत्य् अनेन द्रष्टव्यत्वाध्यवसायाद् अनन्तरो दर्शनार्थ-प्रवृत्ति-योग उच्यत इत्य् अभिप्रायेण **तद्-विषय-मनस** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद्धुद्धयः - तथाविधात्मदर्शनाध्यवसायाः, - The word तत् stands for the natural state of the Self. Or it may also indicate the knowledge told in previous sloka. The word तद्बुद्धयः indicates the firm decision अध्यवसाय that Self is to be realized - आत्मा द्रष्टव्यः.
 
@@ -99,7 +99,7 @@ such persons, having their previous impurities cleansed by the knowledge which i
 अतो ऽन्तिमं प्राप्यम् अत्रापुनरावृत्ति-शब्देन विवक्षितं, स च यथावस्थित आत्मैवेत्य् अभिप्रायेण **तथा-विधम् आत्मानम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 निर्धूतप्राचीनकल्मषाः तथाविधम् आत्मानम् अपुनरावृत्ति गच्छन्ति – The state before realization is elimination of defects which are obstructions. That final state is told by the word अपुनरावृत्ति which is nothing but the state of realizing यथावस्थित आत्मस्वरूप.
 
@@ -127,7 +127,7 @@ such persons, having their previous impurities cleansed by the knowledge which i
 औपाधिक-समस्ताकार-निवृत्ति-रूपावस्था-विनाशकासम्भवात् पर-मते ऽपि प्रध्वंस-रूपत्वाद् अनिवर्त्येति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 There can be a doubt here – ‘What was told as ‘from which state there is no return for the Self’ is not correct because it is told ‘क्षीणे पुण्ये मर्त्यलोकं विशन्ति’ (गी. 9-21). If liberation – मोक्ष – is said to be a specific state, then it would not become eternal’.
 

@@ -25,7 +25,7 @@ Subduing all the senses like ear etc., which constitute the 'doorways' for sense
 **स्व-व्यापारेभ्यो विनिवर्त्ये**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 8.12 8.12, 8.13, 8.13
 
@@ -64,7 +64,7 @@ holding the mind in Me, the imperishable 'seated within the lotus of the heart';
 अन्यथा "**माम् अनुस्मरन्**" इत्य् अनन्तरोक्तिर् न घटेतेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 हृदयकमलनिविष्टे मयि अक्षरे मनो निरुध्य, - having arrested and fixed the mind on ME who is अक्षर residing in the lotus of the heart, heart,
 
@@ -101,7 +101,7 @@ practising 'steady abstraction of mind (Dharana) which is called concentration o
 **मय्य् एव निश्चलां स्थितिम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगाख्यां धारणाम् आस्थितः - मयि एव निश्च लां निश्च लां स्थितिम् आस्थितः, - having steadfastness or धारणा called Yoga – meaning having steadfast concentration on ME only,
 
@@ -296,7 +296,7 @@ uttering the sacred 'syllable Om,' the brahman which connotes Me; remembering Me
 अतः प्रणवस्य भगवद्-वाचकत्वं समाध्य्-उत्क्रमणाद्य्-अवस्थासु तेनैव भगवद्-अनुस्मरणं च सिद्धम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ओम् इति एकाक्षरं ब्रह्मब्र ह्म मद्वाचकं व्याहरन्, - uttering the single syllable ‘Om’ which is Brahman which connotes ME (or which is my NAME),
 
@@ -340,7 +340,7 @@ and fixing his 'life-breath within the head' - whosoever abandons the body and d
 "**त्यजन् यः प्रयाती**"ति त्यक्त्वा यः प्रयातीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मनः प्राणं मू᳕र्याधाय मू᳕र्याधाय मू᳕र्याधाय देहं त्यजन् यः प्रयाति; - placing the prana in the head one who departs leaving the body,
 

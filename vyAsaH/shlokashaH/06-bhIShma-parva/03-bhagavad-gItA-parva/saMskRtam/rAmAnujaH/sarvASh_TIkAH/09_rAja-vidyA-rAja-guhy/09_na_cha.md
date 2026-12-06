@@ -38,7 +38,7 @@ But actions like uneal creation do not bind Me. There can be no imputation of cr
 **चः** शङ्का-निवृत्त्य्-अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं तर्हि विषमसृष्ट्यादीनि कर्माणि नैर्घृण्याद्यापादनेन भगवन्तं ब᳔न्ति ब᳔न्ति ब᳔न्ति इति, अत्र आह -
 
@@ -87,7 +87,7 @@ because the previous actions (Karmas) of individual selves are the causes for th
 इत्यादिभिः सिद्धो ऽयम् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न च मां ता तानि नि कर्माणि निब᳔न्ति निब᳔न्ति निब᳔न्ति धनञ्जय ।  
 उदासीनवदासीनमसक्तं तेषु कर्मसु ॥ 9 ॥
@@ -117,7 +117,7 @@ I am untouched by the ineality. I sit, as it were, apart from it as one unconcer
 तेन कर्मानुष्ठान-दशायाम् ईश्वरस्य वैषम्याद् उदासीनत्वम् एवोच्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 These acts of creation with differences etc do not bind ME. Means, do not accuse me of being cruel etc. Because, the cause of differences such as deva, manushya and others is the prior deeds of the embodied souls while I am disinterested in the differences because I stay unconcerned with that.
 
@@ -155,7 +155,7 @@ Accordingly, the author of the Vedanta-sutras says: 'Not ineality and cruelty, o
 विषम-सृष्टेः कर्म-सापेक्षत्वे जीवानां तत्-कर्म-प्रवाहाणां च अनादितया प्रलय-काले ऽपि तत्-सद्-भावे सूत्र-द्वयं दर्शयति -- **वैषम्येति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथा आह सूत्रकारः - 'वैषम्यनैर्घृण्ये न सापेक्षत्वात्' (ब्र. सू. 2-1-34), ' 34), ' 34), 'न कर्माविभागादिति चेन्नानादित्वात्' (ब्र. सू. 2-1-35) इति - This is as told by Sutrakara – ‘Brahman does not have defects of partialty and cruelty because there is the expectation of Karma’, ‘If it is said that there was no karma as the division of name and form did not exist before creation, we say it is not so. Because Jiva is beginningless, karma is also beginningless’.
 

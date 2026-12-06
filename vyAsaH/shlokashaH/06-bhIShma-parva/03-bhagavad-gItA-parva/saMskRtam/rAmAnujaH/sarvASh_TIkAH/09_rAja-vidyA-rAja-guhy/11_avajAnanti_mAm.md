@@ -13,7 +13,7 @@ title = "11 अवजानन्ति माम्"
 ॥9.11॥ महात्मनां विशेषं वक्तुं मूढानां स्वभाव उच्यते -- **अवजानन्ति** इति श्लोक-द्वयेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.11 9.11
 
@@ -50,7 +50,7 @@ Because of their evil actions (Karmas), fools disregard Me - the great Lord of a
 अवज्ञा-कारणं दर्शयति -- **प्राकृतेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मनुष्यत्व समाश्रयणमात्रेण माम् इतरसजातीयं मत्वा तिरस्कुर्वन्ति इत्यर्थः – just because I have taken the form of a human thinking that I am of the same class as other humans found here and they reject ME he same class as other humans found here and they reject ME is the meaning.
 
@@ -80,7 +80,7 @@ The meaning is that they disregard Me, not knowing My higher nature which is an 
 **मनुष्यत्व-समाश्रयण-लक्षणम्** इति -- अजहत्-स्वस्वभावस्य अनितर-साधारणम् एवं-विध-मनुष्यत्वाश्रयणम् अपि वस्तुतः परत्वानुप्रविष्टम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वकृतैः पापकर्मभिः मूढा अवजानन्ति - प्राकृतमनुष्यसमं मन्यन्ते – If a question is raised is not Ishvara only the cause of ignorance? Answer is in Bhashya स्वकृतैः पापकर्मभिः it is due to ones’ own bad deeds. भूतमहेश्वरस्य मम अपार कारुण्यौदार्य-सौशील्यवात्सल्य निबन्धनं मनुष्यत्वसमाश्रयणलक्षणम् इमं परं भावम् अजानन्तो – परं भावम् अजानन्तः - The ignorant ones cannot know the difference between HIS Supremacy (परत्व) and ordinary human form (सामान्य मनुष्यरूप). So they get deluded when they see the same human form as found in all others here and that similarity in form makes them not perceive the Supreme nature of Bhagavan.
 

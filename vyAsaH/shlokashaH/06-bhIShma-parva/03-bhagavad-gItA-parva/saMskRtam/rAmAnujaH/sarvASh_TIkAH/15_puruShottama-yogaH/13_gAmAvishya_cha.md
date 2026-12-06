@@ -41,7 +41,7 @@ Entering the earth I uphold all beings by My strength, namely, by My irresistibl
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भाष्यावतारिका पृथिव्याःाः च भूतधारिण्या धारकत्वशक्तिः मदीया इत्याह –
 

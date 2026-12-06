@@ -23,7 +23,7 @@ title = "07 रजो रागात्मकम्"
 सह-प्रयुक्त-तृष्णादि-शब्द-पुनरुक्ति-परिहाराय राग-शब्दं प्रयोग-प्राचुर्यानुसारेण विषय-विशेषे नियच्छति -- **योषित्-पुरुषयोर् अन्योन्य-स्पृहेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कौन्तेय Hey Arjuna, रजो the quality of rajas, रागात्मकं विद्धि know that as the desire which is the cause of experience of sense objects. तृष्णासङ्ग समुद्भवं Know that as the origin of desire and attachment which never get satiated. तत् That कर्मसङ्गेन through attachment to action which is the means to desire देहिनं निब᳔ाति binds the Atman firmly. रजो रागात्मकं – रागहेतुभूतम् । रागो योषित्पुरुषयोः अन्योन्यस्पृहा । तृष्णासङ्गसमुद्भवं - तृष्णासङ्गयोः उद्भवस्थानं, तृष्णासङ्गहेतुभूतम् इत्यर्थः । तृष्णा – शब्दादिसर्वविषयस्पृहा; सङ्गः पुत्रमित्रादिषु संबन्धिषु संश्लेषस्पृहा । तथा देहिनं कर्मसु क्रियासु स्पृहाजननद्वारेण निब᳔ाति निब᳔ाति निब᳔ाति; क्रियासु हि स्पृहया याः क्रिया आरभते देही, ताः च पुण्यपापरूपा इति तत्फलानुभव-साधनभूतासु योनिषु जन्महेतवो भवन्ति । अतः कर्मसङ्गद्वारेण रजो देहिनं निबधनाति । तद् एवं रजो रागतृष्णासङ्गहेतुः कर्मसङ्गहेतुः च इति उक्तं भवति ।  
 रजो रागात्मकं – रागहेतुभूतम् – The quality of Rajas is of the nature of raga or desire means the cause of desire. The
@@ -58,7 +58,7 @@ condary sense.
 तृष्णा सांस्पर्शिक-समस्त-विषया; सङ्गस् तु परिशेषात् प्रयोगानुसाराच् च आभिमानिक-विषय इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तृष्णासङ्गसमुद्भवं - तृष्णासङ्गयोः उद्भवस्थानं, - It is the place where trushnaa or desire or deep craving we can say and attachment – both these originate in rajas. It makes one thirsty for more and more sensual experience.
 
@@ -104,7 +104,7 @@ By creating longing for actions, it binds the embodied self.
 राज-दाराभिलाष-दुष्पुत्रादि-संरक्षण-वृथा-चेष्टादिष्व् एतद् व्यक्तम् -- इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा देहिनं कर्मसु क्रियासु स्पृहाजननद्वारेण निब᳔ाति निब᳔ाति निब᳔ाति; - And in that at way, it binds this Self, embodied soul in action by generating desire. When one gets desire, one starts to engage in activities to a. When one gets desire, one starts to engage in activities to attain ttain the fruits – it could be punya or papa rupa – good or bad deeds.
 
@@ -132,7 +132,7 @@ Whatever actions have been begun by the self from longiing for sensual enjoyment
 एवं सत्त्व-तमो-व्यावृत्त-स्वभावेनोक्त-प्रकारेणेत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 क्रियासु हि स्पृहया याः क्रिया आरभते देही, - With desire in action whichever acts the Self starts to engage in,
 

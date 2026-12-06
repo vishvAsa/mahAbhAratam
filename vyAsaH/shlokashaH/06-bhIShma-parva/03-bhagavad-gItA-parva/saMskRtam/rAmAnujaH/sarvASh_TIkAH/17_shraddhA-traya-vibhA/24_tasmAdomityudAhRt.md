@@ -39,7 +39,7 @@ title = "24 तस्मादोमित्युदाहृत्य"
 अनुष्ठान-स्वरूपानुप्रवेशात् तत्रापि प्राथम्याच् चात्रापि **प्रथमम्** ओङ्कारस्योक्तिर् इत्य् अभिप्रायेणाऽऽह -- **प्रथमम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.24 17.24 17.24 त्र याणाम्त्र याणाम् 'ॐ तत् सत्' इति शब्दानाम् अन्वयप्रकारो वर्ण्यते । प्रथमम् 'ओम्' इति शब्दस्य अन्वयप्रकारम् आह –
 
@@ -88,7 +88,7 @@ Now the way in which the three words Om, Tat and Sat get associated with Veda No
 स्वर्ग-साधनत्वेनानुष्ठाने अपवर्ग-साधनत्वेनानुष्ठाने च प्रणवान्वयः साधारण इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विधानोक्ताः - vidhaana is the vaakya which is found in Veda and enjoins a karma. The fact that
 
@@ -135,7 +135,7 @@ After pronouncing Om, the Vedas are recited.
 इत्याद्य्-अनुसारेणाऽऽह -- **वेदाश् चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वेदाः च 'ओम्' इति ति उदाहृत्य आरभ्यन्ते – Even Vedas are recited with the pronunciation of Om first.
 
@@ -157,7 +157,7 @@ Thus the connection of the syllable Om with the Vedas and the rituals enjoined i
 वेदानाम् अप्य् अत्र श्लोके प्रणवान्वयः सूचित इत्य् अभिप्रायेणाऽऽह -- **एवम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं वेदानां वैदिकानां च यज्ञादीनां कर्मणाम् 'ॐ' इति शब्दान्वयो वर्णितः – Thus the relation of the shabda Om with Vedas and Yajna and other Vaidika karmas enjoined in the Vedas was explained.
 

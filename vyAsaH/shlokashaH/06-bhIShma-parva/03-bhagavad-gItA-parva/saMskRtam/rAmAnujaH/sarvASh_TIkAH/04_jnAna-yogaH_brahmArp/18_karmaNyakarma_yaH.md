@@ -33,7 +33,7 @@ Here by the term 'non-action', the knowledge of the self, which is distinct from
 **अत्र** कर्म-योगोपदेश-प्रकरण इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्माकर्मणोः बोद्धव्य म् बोद्धव्य म् आह – The aspect to be known about कर्म (कर्मयोग) and अकर्म (ज्ञान related to that) is taught in the following sloka.
 
@@ -64,7 +64,7 @@ The gist is that while doing karmayoga, one has to contemplate on the knowledge 
 अवधारणं शङ्का-हेतु-भूत-विरोध-द्योतनेन ज्ञान-कर्मणोर् अनन्वितत्व-परिहारार्थम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्मणि क्रियमाणे एव आत्मज्ञानं यः पश्येत् अकर्मणि च आत्मज्ञाने वर्तमान एव यः कर्म पश्येत् – So the meaning is one who sees knowledge of Self while performing karmayoga and one who sees karma while being steadfast in contemplation of Self.
 
@@ -100,7 +100,7 @@ What is the import of this saying; What is taught here is this: One can perceive
 न द्वितीयः, गमन-स्थानयोर् इव ज्ञान-कर्मणोर् विरोधाभावात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 किम् उक्तं भवति? क्रियमाणम् एव कर्म आत्मयाथात्म्यानुसन्धानेन ज्ञानाकारं यः पश्येत्, तत् च ज्ञानं कर्मणि अन्तर्गततया कर्माकारं यः पश्येद् इति उक्तं भवति; - what is meant by this? One who realizes the karma which is being performed as being of the form of knowledge due to the continuous contemplation of the knowledge of the Self. Similarly one who treats the kno knowledge of the Self. Similarly one who treats the knowledge of self as being of the form of wledge of self as being of the form of Karma as it has in it the contemplation of Self as a necessary part.
 
@@ -124,7 +124,7 @@ Both these (i.e., action in the form of knowledge and knowledge in the form of a
 **तद् उभयं** कर्मणो ज्ञान-विशिष्टत्वं ज्ञानस्य कर्म-विशिष्टत्वं च।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 क्रियमाणे हि कर्मणि कर्तृभूतात्मयाथात्म्यानुसन्धाने सति तद् उभयं सम्पन्नं भवति – So, while doing the karma if one contemplates on the real nature of the Self who is the doer, both these will get fulfilled.
 
@@ -158,7 +158,7 @@ Thus, he who can see actions as included in contemplation on the reality of the 
 योग्य-पर्यायेण युक्त-शब्देनात्राभिधेयम् इत्य् अभिप्रेत्य **मोक्षायार्ह** इत्य् उक्तं -- "**स बुद्धिमान् स युक्त**" इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवम् आत्मयाथात्म्यानुसन्धानगर्भं कर्म यः पश्येत् स बुद्धिमान् कृत्स्नशास्त्रार्थवित्, मनुष्येषु स युक्तः मोक्षायार्हः स एव कृत्स्नकर्मकृत् कृत्स्नशास्त्रार्थकृत् – In this way one who views karma which has in it the contemplation of the real nature of the Self is an intelligent one. He is the one who knows what is to be known from the entire shastras. He is a युक्त meaning one who deserves liberation. He is the one who performs all that is ordained in the shastras.
 

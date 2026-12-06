@@ -32,7 +32,7 @@ The Lord said He does not hate the effects of Sattva, Rajas and Tamas known as i
 द्वेष-काङ्क्षयोः प्रतिषेधार्थ-प्रसङ्ग-सिद्ध्य्-अर्थम् इष्टानिष्टोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पाण्डव Hey Arjuna, संप्रवृत्तानि प्रकाशं च the light of knowledge that is illumined in respect of objects other than the Self प्रवृत्ति च and the specific activities मोहमेव च and the effect of the form of delusion न द्वेष्टि does not hate. निवृत्तानि When they have retracted न काङ्क्षति he does not want them. This is the sign of Gunaateeta.
 

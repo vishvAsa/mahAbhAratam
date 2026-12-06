@@ -13,7 +13,7 @@ title = "26 शुक्लकृष्णे गती"
 ॥8.26॥ उक्त-मार्ग-द्वये श्रुति-प्रसिद्धिः प्रदर्श्यते -- **शुक्लकृष्णे** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.26 8.26
 
@@ -67,7 +67,7 @@ In the Sruti both the bright and dark paths are said to be eternal in relation t
 शाश्वतत्वं प्रवाह-रूपेणानाद्य्-अनन्तत्वं व्यवस्थितत्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एते शुक्लकृष्णे गती ज्ञानिनां विविधानां पुण्यकर्मणां च श्रुतौ शाश्वते मते । 'तद्य इत्थं विदुर्ये चेमेऽरण्ये श्रद्धा तप इत्युपासते तेऽर्चिषमभिसंभवन्ति ।' (छा. उ. 5-10
 

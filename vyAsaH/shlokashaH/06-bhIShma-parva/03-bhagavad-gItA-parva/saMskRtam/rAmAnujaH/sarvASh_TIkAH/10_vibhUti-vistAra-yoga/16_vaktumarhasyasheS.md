@@ -32,7 +32,7 @@ Whatever manifestations there be that are divine, unie to Yourself - You alone a
 इति हि पूर्वम् उक्तम् इत्य् अभिप्रायेणाह -- **त्वम् एव व्यञ्जयेत्य् अर्थ** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 10.16 10.16
 
@@ -72,7 +72,7 @@ With these innumerable Vibhutis, these instances of your manifestation indicatin
 **व्याप्य तिष्ठसी**त्य् अनेन "व्याप्य नारायणः स्थितः" \[म.ना.9।5\] इति श्रुतिः स्मारिता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 याभिः अनन्ताभिः विभूतिभिः - यैः नियमनविशेषैः युक्तः इमान् लोकान् त्वं नियन्तृत्वेन व्याप्य तिष्ठसि - Please
 

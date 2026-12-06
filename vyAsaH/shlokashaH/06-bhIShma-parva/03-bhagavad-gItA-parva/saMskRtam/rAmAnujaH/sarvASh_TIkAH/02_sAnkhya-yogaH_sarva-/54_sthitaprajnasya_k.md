@@ -37,7 +37,7 @@ Arjuna said What is the speech of a man of firm wisdom who is abiding with the m
 केनचिद् वाचकेन हि कस्यचित् प्रकार-भूत-प्रवृत्ति-निमित्त-विशिष्टं स्वरूपं निर्देष्टव्यम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवम् उक्तः पार्थो निसङ्गकर्मानुष्ठानरूपकर्मयोगसाध्यस्थितप्रज्ञताया योगसाधनभूतायाः स्वरूपं स्थितप्रज्ञस्यानुष्ठानप्रकारं च पृच्छति
 
@@ -74,7 +74,7 @@ This is the meaning of 'How does a man of firm wisdom speak etc.;'
 **किं प्रभाषेत** इति वाचिके **किं व्रजेत** इति कायिके च पृष्टे **किमासीत** इति मानस-परं, ध्यानार्थत्वाद् अत्रासनस्य।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स्थितप्रज्ञः किं च भाषणादिकं करोति
 - स्थितधीः and स्थितप्रज्ञ have the same meaning is shown in Bhashya by the use of the word स्थितप्रज्ञ for the second half of the sloka also.

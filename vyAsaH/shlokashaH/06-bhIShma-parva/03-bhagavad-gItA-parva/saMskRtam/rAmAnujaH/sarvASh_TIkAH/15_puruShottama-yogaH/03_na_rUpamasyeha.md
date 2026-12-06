@@ -13,7 +13,7 @@ title = "03 न रूपमस्येह"
 ॥15.3॥ ननु सर्व-प्रत्यक्ष-सम्मते ऽस्मिन् संसारे "**यस् तं वेद**" इति कस्यचित् तद्-वेदनेन प्रशंसनम् अयुक्तम् इत्य् अत्रोच्यते -- **न रूपम् अस्ये**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न रूपमस्येह तथोपलभ्यते नान्तो न चादिर्न च संप्रतिष्ठा । (first half of sloka 3)
 
@@ -44,7 +44,7 @@ The form of this tree, having its origin above, i.e., in the four-faced Brahma a
 संसारिष्व् एव यस् तथा वेद, स मुक्त-प्राय इति वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्संतानपरम्परया मनुष्याग्रत्वेन अधःशाखत्वं, - And it has its branches below having manushas at the tip with the continuing lineage, www.sadgopan.org
 
@@ -91,7 +91,7 @@ Only this much is perceived: 'I am a man, the son of Devadatta, the father of Ya
 तेषां हेयस्यापि संसारस्योपादानोपयुक्तं ज्ञानम् अस्ति, न तु हानार्थम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'मनुष्यः अहं देवदत्तस्य पुत्रो यज्ञदत्तस्य पिता तदनुरूप परिग्रहः च' इति एतावन्मात्रम् उपलभ्यते – They are only able to know ‘I am man, son of Devadatta, father of yajnadatta and possess things accordingly’ – this much alone.
 
@@ -118,7 +118,7 @@ Likewise, it is not understood that its destruction can be brought about by deta
 प्रमाण-सिद्धस्यान्तस्यादेः प्रतिष्ठायाश् च स्वरूप-निषेध-भ्रम-व्युदासाय **उपलभ्यते** इति पदम् अनुषञ्जितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा अस्य वृक्षस्य अन्तो - विनाशः अपि गुणमयभोगेषु असङ्गकृतः इति न उपलभ्यते – In the same way the end of this tree – destruction also is possible only by not having attachment to experience of objects of satva and other qualities – is also not known.
 
@@ -139,7 +139,7 @@ Similarly it is not perceived that attachment to the Gunas alone is the beginnin
 गर्भादि-रूपस्यावान्तरादेर् उपलम्भात् प्रधान-भूत आदिर् इह विवक्षित इत्याह -- **गुण-सङ्ग एवे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा अस्य गुणसङ्ग एव आदिः इति न उपलभ्यते – In the same way, it als In the same way, it also has its beginning in o has its beginning in attachment to qualities is also not known.
 
@@ -168,7 +168,7 @@ Again, it is not perceived that the basis of this tree is founded on ignorance w
 ममकारस्यापि कर्म-हेतोर् अहङ्कार एव कन्द इति स इह संसार-वृक्ष-प्रतिष्ठेति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्य प्रतिष्ठा च अनात्मनि आत्माभिमानरूपम् अज्ञानम् इति न उपलभ्यते – Also, it has its base in the ignorance of the form of the egoistic feeling of self in what is not the self.
 
@@ -237,7 +237,7 @@ This Asvattha, described above, firm-rooted, i.e., the roots of which are firm a
 छन्दोनुरोधाय च्छान्दसं **निवर्तन्ति** इति परस्मैपदम् इत्य् अभिप्रायेण स्वयम् आत्मनेपदं प्रायुङ्क्त।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न रूपमस्य – Here it is not said that there is no form. The gist is though everyone is able to perceive the samsara here, those who perceive the reality that it has chaturmukha as its beginning and through his continuing progeny has spread downward having branches and subbranches till humans – such ones are very rare.
 

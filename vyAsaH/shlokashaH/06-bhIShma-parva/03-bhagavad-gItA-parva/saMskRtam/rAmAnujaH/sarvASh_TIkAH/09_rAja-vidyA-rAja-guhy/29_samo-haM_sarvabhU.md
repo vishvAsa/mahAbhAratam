@@ -68,7 +68,7 @@ Being a refuge for all, I am the same to all creation, be they gods, animals, me
 ततश् च मनो-वृत्ति-रूपं समाश्रयणं तत्रापि सम्भवेद् एव।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मम इमं परमम् अतिलोकं स्वभावं शृणु –
 
@@ -101,7 +101,7 @@ With regard to those seeking refuge, none is hateful because of inferiority in s
 समाश्रयणाधीन-प्रियत्व-प्रतिषेध-भयात् **समाश्रितत्वातिरेकेणेत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अयं जात्याकारस्वभावज्ञानादिभिः निकृष्ट इति समाश्रयणे न मे द्वेष्यः अस्ति - उद्वेदनीयतया न त्याज्यः अस्ति – In the aspect of taking refuge in ME I do not have anyone to hate thinking that this person is lowly in terms of class, form, nature, knowledge etc – means no one to be discarded by ME for the reason of causing stress.
 
@@ -127,7 +127,7 @@ But those who worship Me as their sole objective I like, because I am exceedingl
 तुल्यानाम् इवान्योन्यम् ऐकरस्यम् इह "मयि" इत्यादिना विवक्षितम् इत्य् अभिप्रायेणोक्तं -- **मत्-समान-गुणवद् यथा-सुखम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अपि तु अत्यर्थमत्प्रियत्वेन मद्भजनेन विना आत्मधारणालाभात् मद्भजनैकप्रयोजना ये मां भजन्ते – Whatelse if you ask, those who love me so dearly that without wor ask, those who love me so dearly that without worshipping ME they cannot survive for a shipping ME they cannot survive for a moment and they think that worshipping ME is the ONLY benefit and worship ME thus,
 
@@ -160,7 +160,7 @@ I also abide in them, as if they are My superiors. Moreover:
 स्व-जाति-प्रतिनियत-धर्मैर् भजनान् नापकृष्ट-जाति-निर्देश-विरोधः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ते जात्यादिभिः उत्कृष्टाः अपकृष्टा वा मत्समानगुणवत् यथासुखं मयि एव वर्तन्ते; अहम् अपि तेषु मदुत्कृष्टेषु इव वर्ते –
 

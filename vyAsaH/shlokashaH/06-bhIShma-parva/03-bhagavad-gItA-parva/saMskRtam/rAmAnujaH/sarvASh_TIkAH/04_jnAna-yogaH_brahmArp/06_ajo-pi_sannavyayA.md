@@ -68,7 +68,7 @@ Without forsaking any of the My special alities, as supreme rulership, birthless
 इत्यादिभिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अवतार प्रकारम्, देहयाथात्म्यम्, जन्महेतुं च आह-
 
@@ -154,7 +154,7 @@ Prakrti means one's own nature. The meaning is that by employment of My own Natu
 अस्यां योजनायां प्रकृति-शब्दो ऽवतारोपादान-भूत-दिव्य-विग्रहम् एवाह।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स्वां प्रकृतिमधिष्ठाय आत्ममायया सम्भवामि – Here the word प्रकृति does not mean matter made of त्रिगुणs as it is also seen being used in Gita itself such as ‘प्रकृति स्वामवष्टभ्य विसृजामि पुनः पुनः’ (गी. 9-8). Because during his अवतारs or manifestations, matter is not the cause of HIS divya mangala vigraha. This is told clearly in several places such as, ‘न भूतसङ्घसंस्थानो देहोऽस्य परमात्मनः’ (भा.), ‘न तस्य प्राकृता मूर्तिः मांसमेदोऽस्थिसम्भवा’ (वराह. पु.34-40) and so on. प्रकृतिः स्वभावः, - So the meaning of work प्रकृति has to be taken as that which is applicable in the context of HIS manifestation and that is स्वभावः. It is said in निघण्टु as ‘प्रकृतिः पञ्चभूतेषु स्वभावे मूलकारणे’ – so all these are possible meanings. It is also found in एकायनश्रुति as ‘नित्यलिङ्गा स् वभावसंसिद्धिः’ (रहस्याम्नायब्राह्मण). So as it is the extraordinary unique characteristic of paramatman alone and is without any limiting adjuncts (it is निरुपाधिक) it is said using स्वभाव shabda. स् वमेव स्वभावमधिष्ठाय – Though the word प्रकृति is taken in the sense of स्वभाव, Bhashya says स्वमेव in order to differentiate Paramatman from Jivatmans who may get associated with
 
@@ -246,7 +246,7 @@ The character of My own Nature becomes evident from the following Srutis: 'Him w
 पूर्वोपात्त-पुरुष-सूक्त-वाक्यैकार्थत्वं सिद्धम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ‘य एषोऽन्तरादित्ये हिरण्मयः पुरुषः’ (:’ (:’ (छा.1.1.1-6-6), ‘the golden पुरुष who is seen in the आदित्य’,’,’,’, ‘तस्मिन्नयं पुरुषो मनोमयः अमृतो हिरण्मयः’ (:’ (:’ (तै. 1. 1. 1-6-1), ‘the Purusha who is in दहराकाश and who is अमृत and who is grasped by pure mind, is without blemish, golden in colour’,
 
@@ -315,7 +315,7 @@ We can find in all these shrutis paramatman’s having a unique special place, c
 **"आत्म-सङ्कल्पेनेत्य् अर्थ" इति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मसङ्कल्पेन – by HIS own WILLing.
 
@@ -362,7 +362,7 @@ Hence, without abandoning My essential attributes which belong to Me the Lord of
 इत्यादि भगवत्-पराशर-वचनं स्मारितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः अपहतपाप्मत्वादि समस्तकल्याणगुणात्मकत्वं सर्वम् ऐशं स्वभावम् अजहत् स्वमेव रूपं देवमनुष्यादि सजातीयसंस्थानं कुर्वन् आत्मसङ्कल्पेन देवादिरूपः सम्भवामि । - For that reason only Bhagavan is telling that HE will be born out of HIS own WILL as देव etc. taking the form of the same class as देव, मनुष्य etc. ( etc. ( etc. (सजातीयसंस्थान) and without leaving HIS nature of being the OverLord () and without leaving HIS nature of being the OverLord () and without leaving HIS nature of being the OverLord (सर्वम् ऐशं स्वभावम् अजहत्) having HIS essential) having HIS essential ) having HIS essential nature of समस्तकल्याणगुणाकरत्व with attributes such as अपहतपाप्मत्व and others.
 
@@ -430,7 +430,7 @@ Thus constured, there is no contradiction also between what was taught earlier a
 न च त्रिगुण-प्रसूतस्य दिव्यत्वम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तदिदमाह – ‘अजायमानो बहुधा विजायते’ (
 

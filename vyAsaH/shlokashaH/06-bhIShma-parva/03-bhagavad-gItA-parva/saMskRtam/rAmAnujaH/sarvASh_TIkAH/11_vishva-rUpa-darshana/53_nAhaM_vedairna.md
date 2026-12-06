@@ -35,7 +35,7 @@ Sri Krsna says By Vedas, i.e., by mere study, teaching etc., of these sacred tex
 एवं-विध-शब्दो मानुषत्वादि-भ्रमानर्हत्वाप्राकृतत्वादि-पर इत्याह -- **यथावद् अवस्थितो ऽहम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कुतः इत्यत्र आह –
 
@@ -123,7 +123,7 @@ But by single-minded devotion i.e., by devotion characterised by extreme ardour 
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनन्यया तु भक्त्या तत्त्वतः शास्त्रैः ज्ञातुं, तत्त्वतः साक्षात्कर्तुं, तत्त्वतः प्रवेष्टुं च शक्यः – While I am possible to be known as I am, be perceived directly as I am, to be entered into in reality through Shastras combined with single-minded undivided devotion.
 

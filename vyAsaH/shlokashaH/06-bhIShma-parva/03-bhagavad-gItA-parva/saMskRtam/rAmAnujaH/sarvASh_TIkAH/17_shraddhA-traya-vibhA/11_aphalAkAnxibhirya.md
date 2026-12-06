@@ -14,7 +14,7 @@ title = "11 अफलाकाङ्क्षिभिर्यज्ञो"
 परमात्म-प्रीत्य्-अतिरिक्त-निरपेक्षैर् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.11 17.11
 
@@ -39,7 +39,7 @@ Sloka 17.11 17.11
 शास्त्रैक-प्रमाणतया प्रसिद्धे शास्त्र-दृष्टत्वोक्तिर् अनपेक्षितेत्य् अत्र यथा-शास्त्र-करणाद् अवैकल्यं, तद्-विवक्षितम् आह -- **मन्त्रेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शास्त्रदृष्टः मन्त्र क्रियादिभिः युक्तः, - vidhidrushta means performed with mantra, dravya or substances and kriya or the processes to be performed – all these as enjoined in the shastra.
 
@@ -67,7 +67,7 @@ That sacrifice is marked by Sattva which is offered by those desiring no fruits,
 **यज्ञ इज्यते** यज्ञः क्रियत इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 य म् यष्टव्य म् एव इति - भगवदाराधनत्वेन स्वयंप्रयोजनतया यष्टव्य म् यष्टव्य म् इति - यष्टव्य म् यष्टव्य म् एव इति means this yaaga is a form of worship of Bhagavan, it has to be done only to please Bhagavan,
 

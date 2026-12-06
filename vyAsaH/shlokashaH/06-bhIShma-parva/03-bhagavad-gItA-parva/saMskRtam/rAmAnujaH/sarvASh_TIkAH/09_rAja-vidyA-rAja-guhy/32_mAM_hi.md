@@ -25,7 +25,7 @@ title = "32 मां हि"
 "मां हि" इत्यादि-श्लोक-द्वयेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पार्थ Hey Arjuna, स्त्रियो वैश्याः तथा शूद्राः women, vaishyas and shudras येऽपि whoever it may be पापयोनयः स्युः are having sinful birth मां व्य पाश्रित्य having taken refuge in ME तेऽपि even they परां गति यान्ति attain supreme goal.
 
@@ -67,7 +67,7 @@ Women, Vaisyas and Sudras, and even those who are of sinful birth, can attain th
 इति रहस्य-त्रय-सारे स्वतन्त्र-प्रपत्त्य्-अधिकार-प्रकरणे।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः त्वं राजर्षिः अस्थिरं तापत्रयाभिहततया असुखं च इमं लोकं प्राप्य वर्तमानो मां भजस्व – So, you, who is a Rajarshi and who have come to this world which is transcient and is without any sukha due to being hit by the three-fold afflictions, worship ME with love.
 

@@ -13,7 +13,7 @@ title = "18 यदा विनियतम्"
 ॥6.18॥ एवं परिकरोक्ति-समनन्तरं योग-दशां प्रदर्शयितुं ततः पूर्वा प्राग्-उक्तैव योग-योग्य-दशा परामृश्यते -- **यदा विनियतम्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यदा When चित्तम् the mind आत्मन्येव विनियतं तिष्ठते stays steady only in the Self तदा then सर्वकामेभ्यः निःस्पृहः being detached from everything desirable युक्तः इत्युच्यते he is said to be fit for attaining the vision of the Self.
 
@@ -40,7 +40,7 @@ When the mind which usually goes after sense enjoyments, abandons such desires a
 प्रयोजनान्तरेषु सत्सु क्वचिद् विशेषेण नियतत्वे को हेतुः इत्य् अत्राह -- **निरतिशये**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यदा प्रयोजनविषयं चित्तम् आत्मनि एव – The अवधारण एव indicates that such a Yogi is disinterested in other benefits which are meager compared to experience of the Self. So the mind is thinking of some benefit and that is indicated in bhashya as प्रयोजनविषयं चित्तम्. When so many benefits are available the reason for focusing on only one of them is shown as निरतिशय प्रयोजनतया – because it is unsurpassable benefit.
 

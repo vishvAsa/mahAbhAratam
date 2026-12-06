@@ -13,7 +13,7 @@ title = "02 न मे"
 ॥10.2॥ वक्ष्यमाणस्य ज्ञानस्याति-दुर्लभत्वम् आदरणीयतरत्वायोच्यते -- **न मे विदुः** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 महर्षयः Great sages, सुरगणाः groups of demi-gods, मे प्रभवं नविदुः do not know my greatness. देवानां महर्षीणां च For all great sages and demi-gods, सर्वशः in every way अहम् आदिः हि I am the primeval cause.
 
@@ -51,7 +51,7 @@ However supernatural the vision and however great the knowledge of the host of t
 प्रभावं विविच्याह -- **मम नामेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सुरगणाः महर्षयः च अतीन्द्रियार्थदर्शिनः अधिकतरज्ञाना अपि मे प्रभवं - प्रभावं न विदुः - मम नाम-कर्म-स्वरूपस्वभावादिकं न जानन्ति - Though the groups of gods and great sages who are capable of supersensory perception and thus have much greater knowledge compared to others, they do not comprehend my greatness. Means they do not comprehend my name, acts, nature and others.
 
@@ -78,7 +78,7 @@ for the reason that I am the source in every way of these gods and great seers. 
 अतस् तद्-अभिप्रेतं व्यञ्जयति -- **तेषां स्वरूपस्येत्यादिना**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Because of the reason that that that I am the cause of those gods and great sages in all aspects for the same reason I am only the cause of their very nature, knowledge, pow I am only the cause of their very nature, knowledge, power and others. er and others.
 
@@ -116,7 +116,7 @@ The knowledge given to them by Me according to their meritorious deeds constitut
 इत्यादि-स्मृतिश् च द्रष्टव्या।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तेषां देवत्व-देवऋषित्वादिहेतुभूत-पुण्यानुगुणं मया दत्तं ज्ञानं परिमितम्, अतः ते परिमितज्ञानाः मत्स्वरूपकादिकं यथावत् न जानन्ति - The knowledge which I have bestowed upon them as per their meritorious deeds according to whcih they have attained the position of god, maharshi etc., that knowledge is ned the position of god, maharshi etc., that knowledge is limited. So they are all of limited knowledge and they do not know my nature and others as it exists.
 

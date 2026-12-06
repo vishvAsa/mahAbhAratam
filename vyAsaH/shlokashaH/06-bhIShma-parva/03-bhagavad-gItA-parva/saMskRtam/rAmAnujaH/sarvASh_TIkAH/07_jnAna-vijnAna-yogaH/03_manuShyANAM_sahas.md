@@ -33,7 +33,7 @@ title = "03 मनुष्याणां सहस्रेषु"
 अतः "**सिद्धये**" इत्य् अस्य "**कश्चित्**" इत्य्-उक्त-विशेषान्वयाय **सिद्धि-पर्यन्तम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वक्ष्यमाणस्य ज्ञानस्य दुष्प्रापताम् आह –
 
@@ -65,7 +65,7 @@ Among thousands who strive till the attainment of perfection, some one only, und
 प्राप्यस्यैव प्रापकत्वादिकम् इह तत्त्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तेषां सहस्रेषु कश्चि द् एव सिद्धिपर्यन्तं यतते – It is quite common that anyone would endeavour to achieve end results. So the meaning of यतति सिद्धये is explained as सिद्धिपर्यन्तं यतते – it is about those who put efforts without break till the end results are achieved.
 

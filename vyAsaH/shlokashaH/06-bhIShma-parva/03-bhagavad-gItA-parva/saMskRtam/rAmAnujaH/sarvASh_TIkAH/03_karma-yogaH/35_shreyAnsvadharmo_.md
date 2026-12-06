@@ -40,7 +40,7 @@ title = "35 श्रेयान्स्वधर्मो विगुणः"
 अतः स्वधर्म-परधर्म-शब्दौ स्व-शक्य-पर-शक्य-धर्म-विषयौ।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् । स् वधर्मेस्वधर्मे निधनम् श्रेयः परधर्मो भयावहः ॥ 35 ॥ स् वधर्मः Karmayoga which is svadharma, विगुणः even if lacking in accessories स्वनुष्ठितात् परधर्मात् श्रेयान् is superior to Jnanayoga which is paradharma well performed. स्वधर्मे निधनं श्रेयः It is better to die while performing Karmayoga परधर्मो भयावहः Jnanayoga which is paradharma is filled with frightful as it is filled with calamities.
 
@@ -78,7 +78,7 @@ Therefore Karma Yoga is better than Jnana Yoga. For, it forms one's own duty, si
 एवं विच्छेदाविवक्षायां स्वनुष्ठिताज् ज्ञान-योगाद् विगुणः कर्म-योगः श्रेयान् इत्य् एतद् असङ्गतं स्यात्, सगुणस्याविच्छिन्नस्य फलाविनाभावाद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः सुशकतया स्वधर्मभूतः कर्मयोगो – Here the specialty of our Bhashya is explained by Swamy Deshika in detail. The meanings of स्वधर्म and परधर्म is very special in our Bhashya as कर्मयोग and
 
@@ -132,7 +132,7 @@ For a person who lives practising Karma Yoga - which is his duty because he is a
 अनन्तरे ततो ऽनन्तरे वा फलं तावत् सिद्धम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनन्तरायहततया अनन्तरजन्मनि अपि अव्याकुलकर्मयोगारम्भसंभवात् – अन्तराय means calamities. As it is without any calamities, even in another birth it can lead one to continue Karmayoga to completion. Because the experience of sense objects for the senses is happening for a long time. So making them experience similar objects (सजातीयविषय) would not lead to complete discontinuation of the very nature of Karmayoga at any time. The meaning of अव्याकुल here is अविकल – that is without any shortcoming. With continued practice, one would be able to take karmayoga to completion without any shortcoming is the gist. All these were told briefly earlier also in the sloka नेहाभिक्रमनाशोस्ति प्रत्यवायो न विद्यते । स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात्’ etc. This will also be explained further in ‘पार्थ नैवेह नामुत्र’ etc in sixth chapter. The word सम्भवात् means possible – as it cannot be said decidedly that in the very next birth itself karmayoga can be taken to completion. So it is said there is a possibility. The end fruits are definitely achieved – it can be in the next or some birth after that, is the meaning.
 

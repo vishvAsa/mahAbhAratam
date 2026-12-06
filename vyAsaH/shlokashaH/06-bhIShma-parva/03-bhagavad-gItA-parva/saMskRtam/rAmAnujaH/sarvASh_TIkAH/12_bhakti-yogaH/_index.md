@@ -24,7 +24,7 @@ title = "+रामानुजः"
 तदैव कार्य-सिद्ध्यर्थं सत्य-सङ्कल्पत्वोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 To Arjuna, who wanted to get a direct perception of the unchallenged Supreme Lordship of Parabrahman who is none other than Bhagavan Narayana, the one to be attained by those steadfast in Bhaktiyoga,
 
@@ -55,7 +55,7 @@ The Supreme Lordship was revealed as it is by Bhagavan who is of True Will and a
 उपक्रान्तोपसंहार-मात्र-रूपत्वात् तस्य पृथग् अनुक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनन्तरम् आत्मप्राप्तिसाधनभूतात् आत्मोपासनात् भक्तिरूपस्य भगवदुपासनस्य स्वसाध्यनिष्पादने शैᯚया शैᯚया शैᯚयात् सुसुखोपादानत्वात् च श्रैष्ठ्यम्; - And then here in this chapter, superiority of the loving meditation on Bhagavan over the meditation on Jivatman for attaining the nature of the Individual Self because of yielding the desired fruit sooner and also being adoptable without difficulty g adoptable without difficulty,
 
@@ -82,7 +82,7 @@ The Supreme Lordship was revealed as it is by Bhagavan who is of True Will and a
 सम्प्रतिपन्नांशे पुनः प्रश्नो न युक्त इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भगवदुपासनस्य प्राप्यभूतोपास्यश्रैष्ठ्यात्, - The superiority of meditation of Bhagavan – भगवदुपासना is due to that fact of the superiority of the object of attainment itself;
 

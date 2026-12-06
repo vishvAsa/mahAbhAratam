@@ -14,7 +14,7 @@ title = "20 सर्वभूतेषु येनैकम्"
 सर्व-भूत-शब्दाभिप्रेतम् अनात्मविद्भिर् अनुसंहितं बाह्य-वैचित्र्यम् आह -- **ब्राह्मणेत्यादिना**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.20 18.20
 
@@ -50,7 +50,7 @@ The self (Atman), which is of the form of knowledge, is alike and uniform, thoug
 केनाकारेणैकत्वम्? इत्य् अत्राऽऽह -- **ज्ञानाकार** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वेषु भूतेषु - कर्माधिकारिषु – in all beings – meaning in all those who are eligible for karmas,
 
@@ -107,7 +107,7 @@ The immutable selves in all these perishing forms or bodies are unaffected by th
 **येन ज्ञानेनेक्षते** -- विषयीकरोतीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानाकारे आत्मनि – In which form is एकत्व of Atmans means – in the form of being Jnaanaakaara. अव्य यम् – Atman is said to be अव्य य. What is the व्य य or विकार that is said to be absent in the
 

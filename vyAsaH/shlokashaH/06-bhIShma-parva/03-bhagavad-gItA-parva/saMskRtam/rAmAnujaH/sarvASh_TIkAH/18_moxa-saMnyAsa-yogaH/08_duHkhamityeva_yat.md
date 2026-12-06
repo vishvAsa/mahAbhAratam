@@ -15,7 +15,7 @@ title = "08 दुःखमित्येव यत्कर्म"
 "दुःखम् इत्य् एव" इत्य् अवधारणात् "काय-क्लेश-भयात्" इति चोक्तेर् अधर्मत्व-मोहोऽत्र नास्तीति फलितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.8 18.8
 
@@ -41,7 +41,7 @@ Sloka 18.8 18.8
 **मनसोऽवसादकरम्** इति -- अनवसादो हि विवेकादि-साधन-सप्तके गणित इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथापि दुःखात्मक-द्रव्यार्जन-साध्यत्वात् – because it is painful and can be done with lots of material,
 
@@ -72,7 +72,7 @@ If, on account of such fear, one decides that the practice of knowledge alone sh
 इत्य् अनुवाद-वाक्यान्य् अस्य मूलम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगनिष्पत्तये ज्ञानाभ्यास एव यतनीय इति – that for attaining perfection in yoga only practice of jnaana is to be attempted,
 
@@ -99,7 +99,7 @@ Since that is not the meaning of the Sastras, one cannot win the fruit of renunc
 मुमुक्षु-प्रकरणत्वात् कर्म-त्यागे तत्-साध्य-स्वर्गादि-फलस्य प्रसङ्गाभावाच् चेत्य् अभिप्रायेणाऽऽह -- **ज्ञानोत्पत्ति-रूपम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद् अयथावस्थित-शास्त्रार्थरूपम् इति ज्ञानोत्पत्तिरूपं त्यागफलं न लभेत् – he will not attain the fuits of such tyaaga of the form of rise of knowledge as such tyaaga is opposed to what is told in shastraas,
 
@@ -117,7 +117,7 @@ Since that is not the meaning of the Sastras, one cannot win the fruit of renunc
 So it will be shown further one: 'That reason by which one erroneously knows, O Arjuna, is Rajasika' (18.31).
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'अयथावत्प्रजानाति बुद्धिः सा पार्थ राजसी ॥' (18 ' (18-31) इति हि वक्ष्यते – It is going to be told, ‘Hey partha, that buddh buddhi w w which knows as opposed to what is true, that is raajasa buddhi’. hich knows as opposed to what is true, that is raajasa buddhi’.
 
@@ -140,7 +140,7 @@ In fact, actions do not directly cause purity of the mind but indirectly by winn
 "फल-सम्बिभत्सया हि" इत्याद्य्-उक्त-क्रमेण कर्मभिः प्रसादितो भगवान् मनसोऽनवसादम् एव करोतीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न हि कर्म दृष्टद्वारेण मनः प्रसादहेतुः – karma is not the cause of happiness directly as we see it,
 

@@ -48,7 +48,7 @@ title = "09 सुहृन्मित्रार्युदासीनम�
 जन्मतः सम्बन्धिनो बन्धव इत्य् एतावन्-मात्रस्य दुर्योधनादिष्व् अतिव्याप्तेर् **जन्मत एव हितैषिणो बन्धव** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सुहृत् A well wisher, मित्रं friend of same age अरिः enemy उदासीनः one who is indifferent मध्यस्थः one who is by birth indifferent द्वेष्यः one who by birth wishes bad things बन्धुषु and in relatives who are by birth well wishers साधुष्वपि the righteous पापेषु च and also in respect of sinners समबुद्धिः विशिष्यते one who has equal mental disposal is exceptionally suited for practicing Yoga. वयोविशेषानङ्गीकारेण स्वहितैषिणः सुहृदः, सवयसो हितैषिणो मित्राणि, अरयो निमित्ततःअनर्थेच्छवः, उभयहेत्वभावाद् उभयरहिता उदासीनाः, जन्मत एव उभयरहिता मध्यस्थाः, जन्मत एव अनिष्टेच्छवो द्वेष्याः, जन्मत एव हितैषिणो बान्धवाः,:,:, साधवो धर्मशीलाः, पापाः पापशीलाः, आत्मैकप्रयोजनतया सुहृन्मित्रादिभिः प्रयोजनाभावाद् विरोधाभावाच्च तेषु समबुद्धिः योगार्हत्वे विशिष्यते ।
 

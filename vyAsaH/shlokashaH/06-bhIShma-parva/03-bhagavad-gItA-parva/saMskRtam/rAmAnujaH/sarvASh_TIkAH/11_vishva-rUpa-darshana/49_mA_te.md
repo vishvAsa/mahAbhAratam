@@ -23,7 +23,7 @@ Whatever fear and whatever perlexity have been caused to you by seeing My terrib
 तद्-वारणाय व्याचष्टे -- **ईदृश-घोर-रूप-दर्शनेनेत्यादिना**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ईदृक् घोरं मम इदं रूपं दृष्ट्वा Having seen my Vishvarupa which is like this and terrifying मा ते व्य था do not be distressed. विमूढभावः मा Do not get perplexed. व्य पेत भीः having got rid of fear प्रीतमनाः and with a pleased mind त्वं पुनः मे तदेव इदं रूपं प्रपश्य you see well that same form again. ईदृशघोररूपदर्शनेन ते या व्य थाव्य था, यश्च विमूढभावो वर्तते, तद् उभयं मा भूत्; त्वया अभ्यस्तपूर्वम् एव सौम्यं रूपं दर्शयामि, तद् एव इदं मम रूपं प्रपश्य ।
 
@@ -50,7 +50,7 @@ I shall show you the benign form to which you were accustomed before. Behold now
 तथा चेदं-शब्दः प्रदर्श्यमान-पर इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्वया अभ्यस्तपूर्वम् एव सौम्यं रूपं दर्शयामि, तद् एव इदं मम रूपं प्रपश्य – The same pleasant form which you are used to, I will show you. See that same pleasant form of MINE.
 

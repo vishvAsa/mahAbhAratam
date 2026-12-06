@@ -19,7 +19,7 @@ They are 'bound by hundreds of fetters of hope,' viz., bound by hundreds of fett
 आशा-विषयाणाम् असङ्ख्यातत्वात् तद्-आशानाम् अपि शत-शाखत्वेन तथात्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 16.12
 
@@ -45,7 +45,7 @@ They are given over to 'desire and anger,' viz., they are intent solely on desir
 अयन-शब्दो ऽत्र आश्रय-परः; कामो हि विहन्यमानः क्रोधात्मना परिणमतीति प्राक्-प्रपञ्चित-स्मारणे \[3।37\] तात्पर्यान् न पुनरुक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कामक्रोधपरायणाः कामक्रोधैकनिष्ठाः – And they are single mindedly devoted to desire and anger alone.
 
@@ -75,7 +75,7 @@ To satisfy their sensual desires, they endeavour for wealth through immortal mea
 तत्र ईहया निष्पादयन्तीति विवक्षितत्वाद् **अर्थ-सञ्चयान्** इति द्वितीयान्वयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कामभोगार्थम् –when one should be intent on worship of Bhagavan for attaining moksha, they live to experience sensual pleasures only which are short lived, appear to be pleasurable, meager etc. that is the bhaava.
 

@@ -46,7 +46,7 @@ When a man is able to withstand, i.e., to control the impulses of emotions like 
 युक्त-शब्दो ऽत्र समाधि-लाभ-पर इत्याह -- **आत्मानुभवायार्ह** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शरीरविमोक्षणात् प्राक् Bofore leaving the current body इहैव यः one who during the state of practicing the means itself कामक्रोधोद्भवं वेगं सोढुं शक्नोति is able to control the force of desire and anger सः युक्तः he is a Yogi सः सुखी नरः and he is the person who is at peace. शरीरविमोक्षणात् प्राग् इह एव - साधनानुष्ठानदशायाम् एव आत्मानुभवप्रीत्या कामक्रोधोद्भवं वेगं सोढुं नि निरोद्धुं यः शक्नोति स युक्तः - आत्मानुभवाय अर्हः । स एव शरीरविमोक्षोत्तरकालम् आत्मानुभवैक सुखः संपत्स्यते ।
 
@@ -82,7 +82,7 @@ But he becomes blessed by the experience and gets immersed in the bliss of the s
 "सुखम् अक्षयम् अश्नुते" \[2।21\] इत्याद्य्-उक्त-फल-भूत-भविष्यत्-सुख-योगो ऽत्रापि **स सुखी** इति व्यपदिश्यत इत्य् अभिप्रायेणाह -- **आत्मानुभवैक-सुखः सम्पत्स्यत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स एव शरीरविमोक्षोत्तरकालम् आत्मानुभवैक सुखः संपत्स्यते – The implication of प्राक्शरीरविमोक्षणात् is that the fruits are obtained only after the fall of the body. What was told as सुखमक्षयमश्नुते in the 21st sloka is told here as सः सुखी नरः. Bhashya is आत्मानुभवैक सुखः संपत्स्यते.
 

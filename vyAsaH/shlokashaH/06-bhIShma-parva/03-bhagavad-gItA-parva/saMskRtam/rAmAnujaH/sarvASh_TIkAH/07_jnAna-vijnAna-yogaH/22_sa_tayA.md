@@ -23,7 +23,7 @@ He, endowed with that faith without obstacles, performs the worship of Indra and
 यद् वा फलितोक्तिर् इयं -- **राधनम्** इत्य् एव पदच्छेदः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तया श्रद्धया युक्तः Having such faith, सः तस्य आराधनम् ईहते he wishes to worship that other deity. ततः For that reason only मयैव विहितान् being given by ME only तान् कामान् लभते च he gets those desired benefits also.
 
@@ -58,7 +58,7 @@ Thence, i.e., from the worship of Indra and other divinities, who constitute My 
 इति तन्-निन्दा-प्रवृत्तत्वाद् इत्य् अभिप्रायेणोक्तं -- **तान् एव हि स्वाभिलषितान्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततः मत्तनुभूतेन्द्रादि-देवताराधनात् तान् एव हि स्वाभिलषितान् कामान् मया एव विहितान् लभते - ततः means by: means by that worship of deities such as Indra and others who are MY body, gets all those desires being bestowed by ME only.
 
@@ -86,7 +86,7 @@ Although he does not know at the time of worship that divinities like Indra, who
 इति च श्रुतिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यद्यपि आराधनकाले आराध्य इन्द्रादयो मदीयाः तनवः, तत एव तदर्चनं च मदाराधनम् इति न जानाति; तथापि तस्य वस्तुतो मदाराधनत्वाद् आराधकाभिलषितम् अहम् एव विदधामि – Even though at the time worshipping those deities, they do not have the knowledge that Indra and others are all MY (Bhagavan’s) body only and for that reason only worshipping them is MY worship only, because it is in reality MY worship only, I only bestow upon them their desired benefits. benefits.
 

@@ -35,7 +35,7 @@ title = "10 रजस्तमश्चाभिभूय सत्त्वम�
 तथाऽत्रापि वक्ष्यमाण-सात्त्विकाद्य्-आहार-भेदाद् इत्य् आह -- **देहाप्यायन-भूताहार-वैषम्याच्** चेति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 देहाकारपरिणतायाः प्रकृतेः स्वरूपानुबन्धिनः सत्त्वादयो गुणाः । ते च स्वरूपानुसंबन्धित्वेन सर्वदा सर्वे वर्तन्ते इति परस्परविरुद्धं कार्यं कथं जनयन्ति इत्यत्राह –
 
@@ -73,7 +73,7 @@ Sometimes Sattva preponderates prevailing over Rajas and Tamas; sometimes Rajas 
 रजस्-तमसोर् उद्भूतयोः परिहारार्थम् अयम् उद्भवाभिभवोपदेशः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 रजस्तमसी कदाचिद् अभिभूय सत्त्वम् उद्रिक्तं वर्तते – The quality of satva subdues the qualities of rajas and tamas and preponderates sometimes.
 

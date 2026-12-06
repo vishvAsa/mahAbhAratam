@@ -23,7 +23,7 @@ That sacrifice, performed to gain fruits, full of ostentation and with fame as i
 "भरत-श्रेष्ठ" इति त्वं तु सात्त्विक-यज्ञाद्य्-अधिकारीत्य् अभिप्रायः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.12 17.12
 

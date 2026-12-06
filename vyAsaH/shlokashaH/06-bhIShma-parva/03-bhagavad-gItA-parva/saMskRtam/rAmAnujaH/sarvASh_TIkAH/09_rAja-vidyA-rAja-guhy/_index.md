@@ -44,7 +44,7 @@ title = "+रामानुजः"
 तद्-अन्विततया ऽन्यद् अत्रोच्यत इत्य् अभिप्रायः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 The distinguishing characteristics which differentiate the four types of seekers w ishing characteristics which differentiate the four types of seekers were ere told. Now the greatness or eminence of Paramapurusha, the Supreme Person who is the object of meditation and the distinction of Jnanis will be researched and the nature of meditation which is earched and the nature of meditation which is of the form of Devotion or Bhakti is going to be told.
 

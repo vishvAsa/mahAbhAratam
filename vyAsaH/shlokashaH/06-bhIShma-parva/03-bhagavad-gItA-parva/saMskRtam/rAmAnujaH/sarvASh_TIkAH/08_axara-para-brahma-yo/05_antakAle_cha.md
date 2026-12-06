@@ -15,7 +15,7 @@ title = "05 अन्तकाले च"
 अधियज्ञ-पदार्थ-स्वाभाव्याद् वक्ष्यमाण-प्रकाराच् चेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.5 8.5
 
@@ -66,7 +66,7 @@ In whatever way he meditates on Me, he attains that very form,
 एवं प्रश्नाः प्रत्युक्ताः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अन्तकाले च माम् एव स्मरन् कलेवरं त्यक्त्वा यः प्रयाति स मद्भावं याति - मम यो भावः - स्वभावः तं याति, तदानीं यथा माम् अनुसन्धत्ते तथाविधाकारो भवति इत्यर्थः – The word मद्भावम् does not mean तादात्म्य which is opposed to several shruti pramanas. In order to make it clear Bhashya is मम यो भावः स्वभावः तम् for मद्भावम्. Some doubts may arise here: If such a seeker attains similar nature as ईश्वर, will there be several ईश्वरs? And if all three seekers attain the Paramatman of the nature of अष्टगुणs then there will be no difference in three categories of seekers. These are cleared in bhashya as तदानीं यथा माम् अनुसन्धत्ते तथाविधाकारो भवति. The attainment is similar to the form of contemplation.
 
@@ -92,7 +92,7 @@ in the same manner as the royal sage Bharata attained the form of the deer remem
 **तदानीं** देह-वियोग-काल इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथा आदिभरतादयः तदानीं स्मर्यमाण-मृग-सजातीयाकाराः संभूताः – The example of आदिभरत is given to eliminate any doubt about तादात्म्य. Aadibharata was thinking of the deer at the time of death and he did not attain तादात्म्य with the deer but was born again with a body similar to that of a deer (मृग-सजातीय-आकार).
 

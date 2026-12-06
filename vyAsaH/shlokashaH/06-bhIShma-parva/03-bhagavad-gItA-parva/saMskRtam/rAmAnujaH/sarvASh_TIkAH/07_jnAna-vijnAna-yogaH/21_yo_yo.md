@@ -23,7 +23,7 @@ title = "21 यो यो"
 परम-कारुणिको ऽहम् एव तत्तद्-आराधन-हेतु-श्रद्धा-विघ्न-शान्तिं तत्-फलं च प्रयच्छामीति श्लोक-द्वयेनाह -- **यो य** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यो यो भक्तः Whichever devotee यां यां तनुं श्रद्धया अर्चितुम् इच्छति likes to worship with faith whichever God who is the body of Paramatman तस्य for those devotees तामेव श्रद्धाम् that same faith अचलां विदधामि I will make firm.
 
@@ -72,7 +72,7 @@ These divinities too constitute My body as taught in the Sruti text like: 'He wh
 "न तु माम् अभिजानन्ति तत्त्वेन" (9।24) इति वक्ष्यमाणत्वाच् चेत्य् अभिप्रायेणाह -- **मदीयास् तनव** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इत्यादिश्रुतिभिः प्रतिपादिताः – Those Gods are also my body only. This is established in shruti as ‘He who is in आदित्य, whom आदित्य did not know, for WHOM आदित्य is body’ etc.
 
@@ -98,7 +98,7 @@ Whichever devotee seeks to worship with faith whatever form of Mine, such as the
 जातायाः श्रद्धाया अचलत्वं नाम प्रतिबन्धक-राहित्येनाफल-लाभाय निरन्तर-सन्तन्यमानत्वम् इत्य् अभिप्रायेणोक्तं -- **निर्विघ्नाम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मदीयाः तनवः इति अजानन् अपि यो यां मदीयाम् इन्द्रादिकां तनुं भक्तः श्रद्वया अर्चितुम् इच्छति, तस्य अजानतः अपि मत्तनुविषया एषा श्रद्धा इति अहम् अनुसन्धाय ताम् एव अचलां निर्विᲩां निर्विᲩां निर्विᲩां विदधामि अहम् – Though the devotees do not know that those Gods are the body of Paramatman and they worship with faith Gods such as Indra and others who are the body of Paramatman, inspite of they not knowing, I will think that ‘This faith is towards Gods who are my body only’ and I will grace them in such a way that their faith towards those Gods stays firm without any obstructions.
 

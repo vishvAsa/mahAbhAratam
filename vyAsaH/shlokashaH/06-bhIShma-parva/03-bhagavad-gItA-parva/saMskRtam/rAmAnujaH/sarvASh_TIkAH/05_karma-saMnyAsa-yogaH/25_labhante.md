@@ -20,7 +20,7 @@ title = "25 लभन्ते"
 **लभन्त** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 छिन्नद्वैधाः Having cutoff the effects of the dualities or pairs of opposites यतात्मानः and established the mind in the Self alone सर्वभूतहितेरताः being always interested in the welfare of everyone just like looking after oneself ऋषयः capable of attaining the vision of the Self क्षीणकल्मषाः having got rid of defects which are obstructing self realization ब्रह्मनिर्वाणं लभन्ते attain the bliss of the experience of the Self.
 
@@ -70,7 +70,7 @@ perceiving everyone as equal due to their essential nature of consciousness was 
 **नियमित-मनस** इत्युक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यतात्मानः - आत्मनि एव नियमितमनसः – Among those which need to be controlled, mind is primary one. That is indicated by the word आत्म here. Controlling the mind means making it to be established in the right object. So आत्मन्येव नियतमनसः is bhashya. सर्वभूतहिते रताः - आत्मवत् सर्वेषां भूतानां हितेषु एव निरताः – As told in Mahabharata, Deshika says by the परमर्षि, the seer of पन्ञ्चमवेद – ‘श्रूयतां धर्मसर्वस्वं श्रुत्वा चाप्यवधार्यताम् । आत्मनः प्रतिकूलानि परेषां न समाचरेत् ॥‘, Bhashya uses आत्मवत् and हितेष्वेव with अवधारण. The word सर्व in सर्वभूतहितेरताः includes oneself and other selves too. After listening to all instructions from a preceptor, one should make them firm in his mind and then should obstain from doing anything which is not desirable to one to others also.
 
@@ -112,7 +112,7 @@ The sages are seers who are devoted to the vision of the self.
 अपि शब्देन विवक्षितम् इति ज्ञापनायाह -- **द्रष्टार** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ऋषयः - द्रष्टारः, आत्मावलोकनपरा – Indicates perceiving directly the nature of the Self which is most pure and is similar in all.
 
@@ -137,7 +137,7 @@ Those persons who are like this have all their impurities, which are incompatibl
 इति ज्ञानस्य कल्मष-निवर्तकत्वं प्रागेवोक्तम् इह स्मारितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये एवंभूताः ते क्षीणाशेषात्मप्राप्तिविरोधिकल्मषाः ब्रह्मनिर्वाणं लभन्ते – As a result of attaining such vision of the Self, one would get rid of all obstacles is indicated by क्षीणकल्मषाः which is अनिष्टनिवृत्ति and the इष्टप्राप्ति is indicated as ब्रह्मनिर्वाणं लभन्ते – the bliss of the experience of Self. ब्रह्म here is Jivatman. It also reminds that knowledge is purifying in nature as told न हि ज्ञानेन सदृशम् पवित्रमिह विद्यते.
 

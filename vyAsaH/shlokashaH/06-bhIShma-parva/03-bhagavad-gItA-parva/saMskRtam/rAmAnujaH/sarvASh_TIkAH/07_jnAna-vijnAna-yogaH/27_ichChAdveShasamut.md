@@ -23,7 +23,7 @@ As soon as beings are born they are deluded. This delusion springs from sense ex
 इच्छा-द्वेषाभ्यां समुत्तिष्ठतीति **इच्छा-द्वेष-समुत्थः**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथाहि –
 
@@ -71,7 +71,7 @@ The purport is this: Desire and hatred for the pairs of opposites like pleasure 
 मोह-कारणस्य मोह-जनने च नात्माश्रयादिर् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतद् उक्तं भवति - गुणमयेषु सुखदुःखादि द्वन्द्वेषु पूर्वपूर्वजन्मनि यद्विषयौ इच्छाद्वेषौ अभ्यस्तौ, - In the experience of dualities such as happiness and sorrow and others which are made of the three qualities satva, rajas and tamas, in the previous births, with respect to whichever objects the likes and dislikes were experienced repeatedly,
 
@@ -100,7 +100,7 @@ It becomes their nature to have love or hatred for such objects, in place of hav
 एवं-विध-सम्मोह-वशाद् इच्छा-द्वेषयोः साक्षात्-प्राप्त-विषय-परित्यागं दर्शयति -- **न मत्-संश्लेषेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तेन मोहेन सर्वभूतानि संमोहं यान्ति, तद्विषयेच्छाद्वेषस्वभावानि भवन्ति, न मत्संश्लेषवियोग-सुखदुःखस्वभावानि – by that misconception all embodied souls become deluded means it becomes their nature to like or dislike those respective objects. They do not feel that enjoining with ME is happiness and e objects. They do not feel that enjoining with ME is happiness and separation from ME is grief.
 
@@ -128,7 +128,7 @@ The Jnanin, however, feels happiness when he is in union with Me and misery when
 इति सङ्ग्रहः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानी तु मत्संश्लेषवियोगैकसुखदुःखस्वभावः, न तत्स्वभावं किमपि भूतं जायते इति – While a Jnani is of the nature that he gets happiness only when he is in union with ME and feels misery only when separated ith ME and feels misery only when separated from ME. No being is born with such nature.
 

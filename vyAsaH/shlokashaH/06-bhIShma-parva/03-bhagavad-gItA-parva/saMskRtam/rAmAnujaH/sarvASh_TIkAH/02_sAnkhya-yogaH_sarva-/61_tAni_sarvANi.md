@@ -37,7 +37,7 @@ With a desire to overcome this mutual dependence between the subduing of the sen
 **युक्त**-शब्देनात्र विषय-स्वभावात् सुकरं चित्त-समाधानं विवक्षितम् इत्य् आह -- **समाहित** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तानि सर्वाणि संयम्य Having withdrawn all sense organs from respective sense objects मत्परः having established the mind in ME, युक्त आसीत one should stay with समाहितचित्त steady in that state. इन्द्रियाणि यस्य वशे One who has senses under control तस्य प्रज्ञा प्रतिष्ठिता हि his ज्ञान will be firm and steady only.
 
@@ -92,7 +92,7 @@ As said in Visnu Purana, 'As the leaping fire fanned by the wind burns away a fo
 शुभाश्रयानुसन्धानस्य कल्मष-विनाशकत्वे स्मृत्य्-अन्तर-संवादम् आह -- **यथेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 चेतसः शुभाश्रयभूते मयि मनः अवस्थाप्य – मत्परः - shows the वक्तृविग्रहवैशिष्ट्य – which is शुभाश्रयविग्रहविशेषवत्व. The word शुभ shows it is not like that of हिरण्यगर्भ and others who are also under the influence of karma. आश्रय shows it is different from परिशुद्ध-आत्मस्वरूप also. समाहितः आसीत – The nature of the object, विषयस्वभाव is such it is easy to get चित्तसमाधान and that is told by युक्त आसीत in mula sloka. मनसि मद्विषये सति निर्दग्धाशेष -कल्मषतया – Here the doubt that just by telling मत्परः how can अन्योन्याश्रयदोष be removed? is answered. When the mind is established in HIM, all the कर्मs which are opposed to the means उपायविरोधिसर्वकर्म is destroyed completely. निर्मलीकृत विषयानुरागरहितं मन इन्द्रियाणि स्ववशानि करोति – निर्मलीकृत means without रजस् and तमस्. Due to that only it will be without desire for objects of senses such as शब्द, स्पर्श etc. ततो वश्येन्द्रियं मन आत्मदर्शनाय प्रभवति – Here the words प्रज्ञा प्रतिष्ठिता shows that such प्रज्ञा will be present till the fruit of ज्ञाननिष्ठा is realized and that is indicated in Bhashya as आत्मदर्शनाय. By the continuous remembrance of शुभाश्रय all the कल्मषs – karmas obstructing the उपाय will get destroyed. So the इन्द्रियजय will be got even before आत्मदर्शन. So there is no अन्योन्याश्रयदोष. A pramana from another स्मृति, विष्णुपुराण is shown for this: यथोक्तं – ‘यथाग्निरुद्धतशिखः कक्षं दहति सानिलः । तथा चित्तस्थितो विष्णुर्योगिनां सर्वकिल्बिषम् ’ ॥ (वि पु॰ 6।7।74) इति ।
 
@@ -115,7 +115,7 @@ Sri Krsna teaches the same here: 'He whose senses are under control, his knowled
 अतः पूर्वोक्त-साध्य-साधन-भावोपपत्तिर् इत्य् उत्तरार्धेनोच्यत इत्य् आह -- **तदाहेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तदाह – वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठता इति
 - By this the साध्यसाधनभाव which was told as आत्मदर्शनम् इन्द्रियजयाधीनम् also becomes reasonable.

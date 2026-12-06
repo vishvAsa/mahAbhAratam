@@ -14,7 +14,7 @@ title = "67 इन्द्रियाणां हि"
 अथेन्द्रिय-निग्रहाभावे बुद्ध्य्-अभावस्य पूर्वोक्तस्य प्रकारः **इन्द्रियाणाम्** इत्य् अनन्तर-श्लोकेनोच्यत इत्य् अपुनरुक्तिः, आदरार्थं वा पुनरुक्तिर् इत्य् अभिप्रायेणाह -- **पुनरपीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पुनरपि उक्तेन प्रकारेण इन्द्रियनियमनम् अकुर्वतः अनर्थम् आह
 
@@ -69,7 +69,7 @@ That mind, which is allowed by a person to be submissive to, i.e., allowed to go
 अनभिसंहित-देश-प्रापणं हि दृष्टान्तेऽभिप्रेतम् इति प्रदर्शयन् **हरतेर्** विनाशनार्थता-भ्रम-व्युदासाय चाह -- **विषय-प्रवणाम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इन्द्रियाणां विषयेषु चरतां विषयेषु वर्तमानानां – It is not mere स्पन्द (just a reaction etc) but actively engaged in the sense objects. The word वर्तमानानां indicates the औन्मुख्य or being agreeable to the sense objects. This is because all sense will not have विषयसञ्चार. This is also told later as ‘इन्द्रियाणि इन्द्रियार्थेषु वर्तन्ते कामकारतः’ (5-6). The words यत्, तत् used in this sloka are addressing the mind. Because that is the main thing responsible for losing knowledge. If the external sense organs follow the mind, there will not be प्रज्ञाहरण. This can also be seen in manu smruti as ‘इन्द्रियाणां तु सर्वेषां यद्येकं क्षरतीन्द्रियम् । तेनास्य क्षरति प्रज्ञा दृतेः पादादिवोदकम् ॥ (मनु.2-99) – Among all these senses, if one becomes slave to any one sense organ also such a person’s knowledge will drip away just like water from a torn skin-sack.
 
@@ -96,7 +96,7 @@ Just as a contrary wind forcibly carries away a ship moving on the waters, in th
 अनिष्ट-विषय-प्रापण-निदर्शनत्वायोक्तं -- **प्रतिकूल** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथा अम्भसि नीयमानां नावं प्रतिकूलो वायुः प्रसह्य हरति – The word अम्भसि is not connected to हरति and that is indicated as अम्भसि नीयमानाम्. प्रतिकूलवायु means winds which are not favourable but blowing in some other direction.
 

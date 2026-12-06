@@ -31,7 +31,7 @@ title = "09 एतान् दृष्टिमवष्टभ्य"
 तीव्रौषध-कल्प-शास्त्र-प्रद्वेषाद् अपलपन्तीत्य् उक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 16.9 16.9
 
@@ -60,7 +60,7 @@ Holding this view, viz., supporting this view, these men of lost souls do not re
 स्वयञ्-ज्योतिषः प्रत्यग्-आत्म-स्वरूपस्य देहाध्यासाधिष्ठानतया नित्यम् उपलम्भाद् देहातिरिक्तत्वेन विशेषितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतां दृष्टि दृष्टिम् अवष्टभ्य - अवलम्ब्य, - Having resorted to such views, avashtabhya means avalambya,
 
@@ -91,7 +91,7 @@ They are of 'feeble understanding,' they lack the discernment that the self is t
 **अल्प-बुद्धय** इति तु तत्-परिहाराशक्तिर् उच्यत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 alpabuddhyaya: means not having the discriminatory knowledge that in the body which is an object of knowledge just like pot and others, there is t knowledge just like pot and others, there is the Self who is the knower and who is different and he Self who is the knower and who is different and distinct from the body – not having such discriminatory knowledge.
 
@@ -124,7 +124,7 @@ These are of 'cruel deeds' viz., they do much harm to everybody; they are born t
 सर्वस्य जगतस् त्रिवर्गापवर्ग-रूप-वृद्धि-विरहिणस् त्रिविध-तापाहति-रूपाय क्षयाय भवन्तीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उग्रकर्माणः - सर्वेषां हिसकाः, - ugrakarmaana: means terrorists – they torture everyone
 

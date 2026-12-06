@@ -14,7 +14,7 @@ title = "18 विस्तरेणात्मनो योगम्"
 अनुकूल-जनैः स्वाभिलषितं याच्यमानत्वाद् वा **जनार्दनः**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 10.18 10.18
 
@@ -66,7 +66,7 @@ For I am not satiated by hearing Your ambrosial words. The meaning is, 'My enthu
 **हि**-शब्दाभिप्रेतं विवृणोति -- **ममे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्वया उच्यमानं त्वन्माहात्म्यामृतं शृण्वतो मे तृप्तिः न अस्ति हि । मम अतृप्तिः त्वया एव विदिता इति अभिप्रायः -
 

@@ -27,7 +27,7 @@ Some again offer as oblations all the functions of the senses, the activities of
 तस्य **ज्ञान-दीपितत्वं** देहातिरिक्त-शुद्धात्म-स्वरूपानुसन्धान-मूलत्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अपरे Some other Karmayogis सर्वाणि इन्द्रिय कर्माणि entire activities or functions of the senses प्राण कर्माणि च and also the functions related to the Pranas ज्ञानदीपिते आत्मसंयमयोगाग्नौ जुह्वति offer as homa in the Yogagni of control of the mind which is shining forth with viveka jnana - the wisdom of discrimination or right judgment.
 
@@ -58,7 +58,7 @@ They endeavour to prevent the mind from getting attached to the functions of the
 श्रोत्रादीनां पूर्वम् उपादानात् कर्मेन्द्रिय-मात्र-नियमन-परो वायं श्लोकः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मनसः इन्द्रियप्राण कर्मप्रवणतानिवारणे प्रयतन्ते इत्यर्थः – The mula sloka says इन्द्रियकर्म and प्राणकर्मs are to be controlled. In order to show that there is no punarukti from previous sloka, it is commented as मनसः इन्द्रियप्राण कर्मप्रवणतानिवारणे प्रयतन्ते. The acts of senses are seeing, touching etc and those of prana are inhaling, exhaling and so on. Or this sloka can also be taken as talking about
 

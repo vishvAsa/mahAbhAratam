@@ -14,7 +14,7 @@ title = "07 सर्वभूतानि कौन्तेय"
 "प्रवृत्तिश् चे"त्य् अर्थ-सिद्धोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.7 9.7
 
@@ -52,7 +52,7 @@ All the mobile and immobile entities enter into My Prakrti at the end of a cycle
 तदाह -- **मत्-सङ्कल्पाद् यान्तीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सकलेतरनिरपेक्षस्य भगवतः संकल्पात् सर्वेषां स्थितिः प्रवृत्तिः च उक्ता । तथा तत्संकल्पाद्एव सर्वेषाम् उत्पत्तिप्रलयौ अपि, इति आह –
 
@@ -95,7 +95,7 @@ I again send forth the very same beings at the beginning of a cycle.
 यथा कुन्ती-शरीरात् तवोत्पत्तिस् त्वया ऽनुपलब्धाऽप्य् आप्त-वाक्याद् दृढ-प्रतिपन्ना; तथा मच्-छरीरात् प्रपञ्चस्योत्पत्तिं ममैव वाक्याद् अभ्युपगच्छेति **कौन्तेय** इत्य् अस्य भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तानि एव भूतानि कल्पादौ पुनः विसृजामि अहम् – The same beings I create again at the beginning of kalpa.
 
@@ -126,7 +126,7 @@ Manu declares accordingly: 'This universe became Tamas … by an act of will. He
 **आसीद् इदम्** इत्यादिकायां सप्त-श्लोक्यां नारायणस्यैव परम-कारणत्वं ब्रह्मादेर् अशेषस्य तद्-विसृष्टत्वं च सुव्यक्तम् उक्तम् अनुसन्धेयम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथा आह मनुः - 'आसीदिदं तमोभूतम्' (मनु. 1-5) 'सोऽभिध्याय शरीरात् स्वात्' (मनु. 1-8) इति – Manu hs told thus – ‘This world existed in the form of Tamas’, ‘he willied and from the mixture of sentient and non-sentients existing as HIS body in the state of unmanifest’.
 
@@ -166,7 +166,7 @@ The Srutis also declare thus: 'He whose body is Avyakta' (Su. U., 7); 'The Avyak
 कारणावस्थस्याप्य् अचिद्-द्रव्यस्य परमात्म-शरीरतया ऽत्यन्त-भिन्नत्वे तमश्-शब्द-वाच्यत्वादौ च मनोर् उपबृंहणीयां श्रुतिं दर्शयति -- **श्रुतिर् अपीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 श्रुतिरपि - 'यस्याव्य क्तं यस्याव्य क्तं शरीरम्' (सु. उ.7) इत्यादिका, ', 'अव्य क्तमक्षरे अव्य क्तमक्षरे लीयते अक्षरं तमसि लीयते, तमः परे देवे एकीभवति' (सु. उ.2) 'तम आसीत्तमसा गूढमग्रेऽप्रकेतम्' (ऋ. सं. 8-7-17
 

@@ -13,7 +13,7 @@ title = "05 यज्ञदानतपःकर्म न"
 ॥18.5॥ एवं त्रिविध-त्यागानुवादस्य स्वरूप-त्याग-व्यवच्छेदार्थतोच्यते -- **यज्ञ-दान** इत्यादिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वर्णाश्रमसम्बन्धीनि – This indicates that the view which says nitya naimittika karmas are also to be renounced is rejected.
 
@@ -46,7 +46,7 @@ title = "05 यज्ञदानतपःकर्म न"
 इति। **अहरहर्** इति चोदित-कालोपलक्षणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 18.5.5
 
@@ -108,7 +108,7 @@ Acts like sacrifices, gifts and austerities associated with the different statio
 "मनस ईषिणो मनीषिण" इति व्युत्पत्तौ फलितोक्तिर् इयम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मनीषिणां - मननशीलानां पावनानि – those karmas bring purity to the meditators.
 
@@ -131,7 +131,7 @@ Contemplation is worship.
 श्रवणानन्तर-भावि-यौक्तिक-मनन-व्यवच्छेदायाऽऽह -- **मननम् उपासनम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मननम् उपासनम् – Here maneeshinaam means mananasheelaanaam. Manana is upaasana and not mere thinking.
 
@@ -161,7 +161,7 @@ For the aspirants who perform such worship (Upasana) throughout their lives, the
 उपासनवद् उत्तराघ-निवर्तकत्वाभावात् **प्राचीन**-शब्दः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मुमुक्षूणां यावज्जी यावज्जीवम् उपासनं कुर्वताम् – Mumukshus who are performing upaasana as long as they live,
 

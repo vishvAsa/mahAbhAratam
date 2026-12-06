@@ -31,7 +31,7 @@ title = "11 देवान्भावयतानेन ते"
 इति शङ्का-स्तबकम् अभिप्रेत्याह -- **कथम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनेन By this sacrifice देवान् भावयत worship the gods who are also ensouled by ME. ते देवाः Let those gods वः भावयन्तु make you prosperous. परस्परं भावयन्तः Taking care of each other mutually परं श्रेयः अवाप्स्यथ you will attain the utmost good, which is liberation.
 
@@ -65,7 +65,7 @@ Through this Yajna, worship the Gods who are having me as their innerself and ar
 तद्-अभिप्रायेण च ब्राह्मणं -- "तस्माद् इतः प्रदानं देवा उपजीवन्ति" (यजुः 3।2।9) इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनेन देवताराधनभूतेन – The answer to the first question is indicated as ‘देवान् भावयतानेन’. The word यज्ञ has root in यज देवपूजायाम् and so worshipping Gods causes prosperity to the worshipper. देवान् मच्छरीरभूतान् मदात्मकान् – The doubt whether यज्ञ can be the means for liberation is set aside by understanding that the देवताs are all भगवदात्मकाs - मदात्मकान्. When a karma is performed as the worship of Paramatman, that itself will become an accessory to the मोक्षसाधनज्ञान – and helps one to attain liberation. The pramana for मदात्मकान् is shown as मच्छरीरभूतान् as established in अन्तर्यामिब्राह्मण of Bruhadaranyakaa. The Gods also have body and they are also like body to
 

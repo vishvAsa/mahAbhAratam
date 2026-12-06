@@ -21,7 +21,7 @@ title = "17 यस्त्वात्मरतिरेव"
 वर्णाश्रम-विशिष्टस्यैव हि वर्णाश्रम-धर्मारम्भः, न पुनर् वर्णाश्रमाधीन-नाम-रूप-विनिर्मुक्तस्येति **मुक्त-शब्दस्य** भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 असाधनायत्तात्मदर्शनस्य मुक्तस्य एव महायज्ञादिवर्णाश्रमोचितकर्मानारम्भ इत्याह – Thus it was told that even by a ज्ञानयोगि duties are to be necessarily done, as it would be told again by तस्मादसक्तः and others, the two slokas यस्तु आत्मरतिरेव स्यात् and नैव तस्य कितेनार्थो are not talking about one who is a ज्ञानयोगि etc but they are about the फलदशा - state of attainment of the fruits.
 
@@ -72,7 +72,7 @@ But for him, who is not in need of the means of Jnana Yoga and Karma Yoga, who f
 यस्य तु ज्ञान-योग-निष्ठस्यापि धारणादिकम् अन्न-पानादिभिर् एव, तस्य कर्तव्यं विद्यत एवेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यः तु ज्ञानयोगकर्मयोगसाधननिरपेक्षः – The Mula sloka has यस्तु and in that the word तु is for making it clear that now the person who is going to be talked about is one who is not performing any means (is not a साधननिष्ठ). That is made clear in Bhashya as ज्ञानयोगकर्मयोगसाधननिरपेक्षः. स् वत एव – Then a doubt may arise – if he is not performing any means, how can there be the fruits which are obtained after performing any means only (when साधन is absent, how can साध्य be present)? For that bhashya is स्वत एव – the means are needed for getting rid of any obstructions to attaining the fruits. But when the knowledge of the Self is obtained for one directly, then there is no need for any means to be adopted.
 
@@ -124,7 +124,7 @@ for him nothing remains to be performed for the vision of the self, because the 
 **स्वत एव सर्वदा** इत्य् उभाभ्याम् उत्पत्त्यर्थं विनाश-परिहारार्थं च साधनापेक्षा नास्तीति ज्ञापितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मदर्शनाय कर्तव्यं न विद्यते – this gives the link to the current context. स् वत एव सर्वदा दृष्टात्मस्वरूपत्वात् – The reason for duties not being present for a person who is आत्मरतिः, आत्मतृप्तः, आत्मन्येव च सन्तुष्टः - is he has by himself attained such a state – स्वत एव. The words स्वत एव सर्वदा indicate that either for attaining the vision or for eliminating the obstruction to
 

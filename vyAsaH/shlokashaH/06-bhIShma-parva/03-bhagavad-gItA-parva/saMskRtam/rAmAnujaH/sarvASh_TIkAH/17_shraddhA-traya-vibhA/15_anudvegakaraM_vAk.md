@@ -23,7 +23,7 @@ Verbal austerity consists in using words that do not hurt others, are true, are 
 तत्-परिहाराय **हितत्व**-वचनं पुरुषार्थ-पर्यवसायीत्य् अभिहितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.15 17.15
 

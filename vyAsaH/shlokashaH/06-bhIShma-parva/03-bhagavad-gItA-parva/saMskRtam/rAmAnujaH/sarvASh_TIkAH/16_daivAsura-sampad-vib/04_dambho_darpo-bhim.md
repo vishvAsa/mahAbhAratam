@@ -13,7 +13,7 @@ title = "04 दम्भो दर्पोऽभिमानश्च"
 ॥16.4॥ "**दम्भो दर्पः**" इत्यादौ **भवन्ती**त्य् अनुषज्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दम्भः Practising dharma just for the sake of showing off that one is a very righteous person दर्पः arrogance caused by experience of pleasures of sense objects, अतिमानश्च pride not befitting one’s education and birth क्रोधः wrath as a result of causing injury to others पारुष्यमेव being rude in speech च अज्ञानं absence of discriminatory knowledge of what ought to be done from what
 
@@ -36,7 +36,7 @@ should not be च पार्थ Hey Arjuna, आसुरीं सम्पद
 **धार्मिकत्व-ख्यापनाये**ति; न तु भगवद्-आज्ञानुवृत्ति-बुद्ध्येत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दम्भः - धार्मिकत्वख्यापनाय धर्मानुष्ठानम् – Practice of dharma for the sake of attaining fame as being a ma for the sake of attaining fame as being a very righteous person is dhambha.
 
@@ -61,7 +61,7 @@ should not be च पार्थ Hey Arjuna, आसुरीं सम्पद
 एतेनाचार्य-भगवत्-सन्दर्शनादि-निमित्त-हर्ष-व्यवच्छेदः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दर्पः - कृत्याविवेककरो विषयानुभवनिमित्तो हर्षः – Arrogance is the elation caused on account of experience of sense pleasures which results in inability to discriminate what ought to be done t ought to be done and what should not to be done.
 
@@ -90,7 +90,7 @@ should not be च पार्थ Hey Arjuna, आसुरीं सम्पद
 इत्य् अस्योल्लङ्घनम् इहाभिप्रेतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतिमानः च – स्वविद्याभिजन-अननुगुणोऽभिमानः – Pride not suitable to one’s birth and education.
 
@@ -111,7 +111,7 @@ Because one who is rejected by Sadhus will be doing things against shastra only.
 'Wrath' is the sense of antagonism causing injury to others.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 क्रोधः – परपीडाफल-चित्तविकारः – Antagonistic feeling which causes injury to others.
 
@@ -135,7 +135,7 @@ hich causes injury to others.
 अत एव साधु-बहिष्काराच् छास्त्र-बहिष्कारो ऽपि स्याद् एवेत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पारुष्यं - साधूनाम् उद्वेगकरः स्वभावः – Nature of causing stress to good natured people.
 
@@ -158,7 +158,7 @@ hich causes injury to others.
 ईदृशाज्ञान-मूलम् आगमान्तरेषु परावर-तत्त्व-व्यत्यय-कल्पनं; वेद-विरुद्धाचार-परिग्रहश् च।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अज्ञानं – परावरतत्त्व-कृत्याविवेकः – Not able to discriminate between the lower and higher realities as well as between what ough gh ght to be done and what should not be done.
 
@@ -203,7 +203,7 @@ These are the alities that are found in one born for a demoniac destiny. Asuras 
 अत्र सम्पच्-छब्दो भगवद्-आज्ञातिलङ्घन-रुचीनाम् अभिप्रायेणोपलम्भाभिप्रायेण वा सम्पद्यत इत्य् एतावन्-मात्र-विवक्षया वा ज्ञातव्यः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एते स्वभावाः आसुरीं संपदम् अभिजातस्य भवन्ति – These qualities are in the nature of those who are born with aasuri sampath.
 

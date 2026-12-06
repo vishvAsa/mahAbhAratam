@@ -23,7 +23,7 @@ title = "16 चतुर्विधा भजन्ते"
 विश्वासादेः साधारणत्वे ऽपि प्रपत्तेर् वैशिष्ट्यं फलेच्छा-भेदात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अर्जुन Hey Arjuna, भरतर्षभ respectable one of Bharata clan, आर्तः one who has lost wealth, जिज्ञासुः one who wants to attain the nature of the pure Individual Self, अर्थार्थी one who is desirous of wealth, ज्ञानीच and one who has the knowledge of the Self as subservient only to the Supreme Paramatman, चतुर्विधाः these four categories of सुकृतिनः जनाः people who have done virtuous deeds मां भजन्ते meditate upon ME. सुकृतिनः - पुण्यकर्माणो मां शरणम् उपगम्य माम् एव भजन्ते । ते च सुकृततारतम्येन चतुर्विधाः, सुकृतगरीयस्त्वेन प्रतिपत्तिवैशेष्याद् उत्तरोत्तराधिकतमाः भवन्ति ।आर्त्तः - प्रतिष्ठाहीनो भ्रष्टैश्वर्यः पुनस्तत्प्राप्तिकामः । अर्थार्थी अप्राप्तैश्वर्यतया ऐश्वर्यकामः । तयोः मुखभेदमात्रम्; ऐश्वर्यविषयतया ऐक्याद् एक एव अधिकारः । जिज्ञासुः – प्रकृतिवियुक्तात्मस्वरूपावाप्तीच्छुः; ज्ञानम् एव अस्य स्वरूपम् इति जिज्ञासुः इति उक्तम् । ज्ञानी च - 'इतस्त्वन्यां प्रकृति विद्धि मे पराम्' (7 ' (7-5) इत्यादिना अभिहित भगवच्छेषतैकरसात्म-स्वरूपवित्; प्रकृतिवियुक्त केवलात्मनि अपर्यवस्यन् भगवन्तं प्रेप्सुः भगवन्तमेव परमप्राप्यं मन्वानः ।  
 सुकृतिनः - पुण्यकर्माणो मां शरणम् उपगम्य माम् एव भजन्ते । ते च सुकृततारतम्येन चतुर्विधाः, सुकृतगरीयस्त्वेन प्रतिपत्तिवैशेष्याद् उत्तरोत्तराधिकतमाः भवन्ति - सुकृतिनः me: means those who have done meritorious deeds ans those who have done meritorious deeds they take refuge in ME and they meditate on ME. They are of four categories based on the degree of merit. The latter ones are superior to the former ones comparatively due to greater merit.
@@ -54,7 +54,7 @@ title = "16 चतुर्विधा भजन्ते"
 आर्तस्य हि पर-भजनम् आर्ति-निवृत्त्यर्थम् एवेत्य् अभिप्रायेणाह -- **भ्रष्टैश्वर्यः पुनस् तत्-प्राप्ति-काम** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आर्त्तः - प्रतिष्ठाहीनो भ्रष्टैश्वर्यः पुनस्तत्प्राप्तिकामः – The word आर्त indicates that the person had some distress earlier. So bhashya is प्रतिष्ठाहीनः and he worships Lord only to get rid of that distress which is told as पुनः तत्प्राप्तिकामः. अर्थार्थी अप्राप्तैश्वर्यतया ऐश्वर्यकामः । तयोः मुखभेदमात्रम्; ऐश्वर्यविषयतया ऐक्याद् एक एव अधिकारः – Though in mula जिज्ञासु is told after आर्त, according to the importance given to intention compared to textual order, अर्थार्थि is explained second. The word अर्थ indicates all kinds of wealth that are desired. The difference in अधिकारिs is through फल or desired benefit. Though both are desirous of wealth, there is difference in the sub-category of wealth. One is after wealth that is lost and the other is after wealth which is not obtained so far. This is also indicated in Gitartha Sangraha sloka
 
@@ -127,7 +127,7 @@ Between them the difference is very little, as both of them seek wealth.
 ज्ञानम् इह शुद्धात्मानुभव-रूपं विवक्षितम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 जिज्ञासुः – प्रकृतिवियुक्तात्मस्वरूपावाप्तीच्छुः; ज्ञानम् एव अस्य स्वरूपम् इति जिज्ञासुः इति उक्तम् – A A A जिज्ञासु is one who is desirous of attaining the pure nature of the Self dissociated with Prakruti. He is called such as the very nature of the Self is consciousness.
 
@@ -160,7 +160,7 @@ Between them the difference is very little, as both of them seek wealth.
 भगवन्तम् एवेत्य् आत्मानुभव-विलम्बाक्षमत्वम् अभिप्रेतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानी च - 'इतस्त्वन्यां प्रकृति विद्धि मे पराम्' (7 ' (7-5) इत्यादिना अभिहित भगवच्छेषतैकरसात्म-स्वरूपवित्; प्रकृतिवियुक्त केवलात्मनि अपर्यवस्यन् भगवन्तं प्रेप्सुः भगवन्तमेव परमप्राप्यं मन्वानः – A A A ज्ञानि is one has known the real nature of Self as blissful being subservient to only Paramatman as told in ‘This is my aramatman as told in ‘This is my अपराप्रकृति.
 

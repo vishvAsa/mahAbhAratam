@@ -17,7 +17,7 @@ title = "08 शरीरं यदवाप्नोति"
 Whatever body It acires, and from whatever body It departs, the lord of the senses, i.e., the self, goes on Its way taking with It the senses with the subtle elements, just like the wind carrying scents from place to place.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ईश्वरः This Jivatman who is the lord of body and senses यत् शरीरं which ever body यदा आप्नोति whenever he gets यत् च अपि having died from whichever state of body उत्क्रामति departs from it, that time एतानि गृहीत्वा carrying these senses वायुः आशयात् गन्धानि इव just as air carries scents from the flowers and others which house these scents, संयाति he departs. यत् शरीरम् अवाप्नोति, यस्मात् शरीरात् उत्क्रामति, तत्र अयम् इन्द्रियाणाम् ईश्वरः एतानि इन्द्रियाणि भूतसूक्ष्मैः सह गृहीत्वा संयाति । वायुः गन्धान् इव आशयात् - यथा वायुः स्रक्चन्दनकस्तूरिकाद्याशयात् - तत्स्थानात् सूक्ष्मावयवैः सह गन्धान् गृहीत्वा अन्यत्र संयाति तद्व तद्वदि दि दित्यर्थः ।  
 यत् शरीरम् अवाप्नोति, - whichever body this Jivatman has got,
@@ -42,7 +42,7 @@ Whatever body It acires, and from whatever body It departs, the lord of the sens
 Just as the wind takes away scents with subtle parts from flower-garlands, sandal, musk and the rest from their places and moves elsewhere - so does the self. What are these senses; Sri Krsna explains:
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वायुः गन्धान् इव आशयात् - यथा वायुः स्रक्चन्दनकस्तूरिकाद्याशयात् - तत्स्थानात् सूक्ष्मावयवैः सह गन्धान् गृहीत्वा अन्यत्र संयाति तद्वदित्यर्थः – It is just like air travels carrying with it scents with subtle parts from fragrant substances such as flower garlands, sandal, kasturi etc. www.sadgopan.org In this sloka, when Jivatman carries subtle elements and senses with him is told. He is the lord of the body and senses. He has acquired the body according to the karma done earlier. When the duration of that life ends, he departs from that body and would enter into another body. That time he carries with him the subtle elements and all six senses in subtle state is told here as per shrutis, sutras also. This association exists for the Jivatman till moksha. It is said in brahma sutra तदन्तर प्रतिपत्तौ रंहति संपरिष्वक्तः प्रश्न निरूपणाभ्याम् (वे.सू. 3-1-1). Though only sense organs of knowledge – ज्ञानेन्द्रियs are mentioned here, it includes कर्मेन्द्रियs also. The functioning of the karmendriyas are under the control of jnaanendriyas and so it is assumed that they are also included.
 

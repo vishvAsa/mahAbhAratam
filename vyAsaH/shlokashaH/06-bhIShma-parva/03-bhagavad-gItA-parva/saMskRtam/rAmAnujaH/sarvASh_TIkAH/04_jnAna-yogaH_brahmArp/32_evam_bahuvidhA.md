@@ -16,7 +16,7 @@ title = "32 एवम् बहुविधा"
 अस्यैवार्थस्योपसंहारः क्रियते -- **एवम्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं In this way, बहुविधाः यज्ञाः the several varieties of Karmayoga ब्रह्मणोमुखे वितताः are explained in detail as means to attaining the vision of the Self. तान् सर्वान् कर्मजान् विद्धि – Know all those karmayogas as being possible of performance only through the performance of nitya-naimittika karmas. एवं ज्ञात्वा विमोक्ष्यसे – thus knowing and putting to practice you will get liberated.
 
@@ -49,7 +49,7 @@ Thus the various types of Karmayogas are available as the means to attain the vi
 तद् आह -- **आत्म-याथात्म्येति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं हि बहुप्रकाराः कर्मयोगाः - The varieties of Karmayoga was explained so far and the fact of the nitya-naimittika karmas (ordained duties which are to be done daily and on specified occasions) being necessarily to be performed else there will be defects of the nature of Bhagavan-nigraha (pratyavaaya) would ensue was also taught. Now the same is being expounded here. ब्र ह्मणो मुखे वितताः आत्मयाथात्म्यावाप्तिसाधनतया स्थिताः – The word ब्रह्म here means यथावस्थित-जीवात्म-स्वरूप – the real nature of the individual Self. This word has different meanings according to context. In other commentaries the meaning given for this word is Veda and Vishnu etc. and they are not accepted in our Bhashya here though elsewhere similar meanings are taken. So Brahma is referring to self-realisation which is the fruit of karmayoga. For any sadhane, one's svarupa has to be known first - self realization is a necessary pre-requisite for God realization.
 
@@ -84,7 +84,7 @@ Know that all these are forms of Karma Yoga, which have been previoulsy defined 
 प्रति-दिवसं पाप-हरणेनोत्तरोत्तर-सत्त्वोन्मेष-हेतुत्वेनात्यन्तोपयुक्तत्वं च सूचितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तान् उक्तलक्षणान् उक्तभेदान् – The meaning of एवं बहुविधाः in mula sloka is explained thus. The meaning of उक्तलक्षण is as explained earlier – karmayoga has ज्ञानाकार as it has the knowledge of Self as an integral part. The word सर्वान् indicates all the varieties and sub-varieties everything
 

@@ -14,7 +14,7 @@ title = "10 न द्वेष्ट्यकुशलम्"
 तेनोक्त-लक्षण-त्यागस्य सत्त्व-मूलत्वम् अप्य् उपपादितं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.10 18.10
 
@@ -45,7 +45,7 @@ Sloka 18.10 18.10
 अत आचार्योपदिष्टेष्व् अर्थेष्व् अप्रच्युतेर् अन्यासङ्कराच् च फलितम् आह -- **यथावस्थित-तत्त्व-ज्ञान** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं सत्त्वसमाविष्टो मेधावी - यथावस्थित्त्वज्ञानः तत एव छिन्नसंशयः,- Thus one who is endowed with satva guna and is a medhaavee – means has knowledge of reality, and due to that reason only has all ity, and due to that reason only has all his doubts destroyed,
 
@@ -79,7 +79,7 @@ Disagreeable acts are fraught with undesirable fruits; and agreeable acts bring 
 अत्र शुभाशुभ-पर्याय-कुशलाकुशल-शब्दाभ्यां प्रतिषिद्ध्यमान-द्वेष-सङ्ग-हेत्व्-अनुवाद इत्य् अभिप्रायेणानिष्ट-फलत्वाद्युक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अकुशलं कर्म अनिष्टफलम्, - akushala karma means that which leads to undesirable fruits.
 
@@ -107,7 +107,7 @@ On account of his renouncing all results other than the Brahman and on account o
 अननुष्ठान-दशायां हि हर्ष-द्वेष-प्रसङ्गाभावात् **क्रियमाणयोर्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वस्मिन् कर्मणि ममतारहितत्वात्, - Because he does not have the sense of ownership in all karmas, (We normally like desirable fruits and do not want undesirable fruits but a tyaagi does not have either – na dveshti akushalam karma kushale na anushajjate) ma kushale na anushajjate) - why
 
@@ -146,7 +146,7 @@ Here 'sinful acts having undesirable fruits' are only such acts as are inadverte
 नन्व् अधिकारि-विशेषे बुद्धि-पूर्वैर् अपि पाप-कर्मभिर् अलेपः किं न स्यात् इत्य् अत्राऽऽह -- **नाविरत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनिष्टफलं पापं कर्म अत्र प्रामादिकम् अभिप्रेतम्, - By papa karma or sinful acts which give undesirable fruits, those that are performed inadvertently (praamaadika) are meant here.
 
@@ -174,7 +174,7 @@ Thus, 'the abandonment' according to the Sastras is renunciation of the sense of
 एतच्-छ्लोकार्थं प्रकृत-हेतुतया घटयन् परम-प्रकृतं निगमयति -- **अत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः कर्मणि कर्तृत्वसङ्गफलानां त्यागः शास्त्रीयः त्यागः न कर्मस्वरूपत्यागः गः – so giving up the idea of doership, possessiveness and fruits in karmas only is said to be shaastreeya tyaaga and not abandonment of karma itself.
 

@@ -15,7 +15,7 @@ title = "32 श्री भगवानुवाच"
 "एवं कर्तुम् अनेनाभिप्रायेण" इति निर्दिष्टयोर् निश्श्रेणिका-क्रमेणोत्तरं ददाति -- **पार्थोद्योगेने**त्यादिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भाष्यावतारिका - आश्रितवात्सल्यातिरेकेण विश्वैश्वर्यं दर्शयतो भवतो घोररूपाविष्कारे कः अभिप्रायः? इति पृष्टो भगवान् पार्थसारथिः स् वाभिप्रायम्स्वाभिप्रायम् आह - पार्थोद्योगेन विना अपि धार्तराष्ट्रप्रमुखम् अशेषं राजलोकं निहन्तुम् अहम् एव प्रवृत्तः इति ज्ञापनाय मम घोररूपाविष्कारः, तᲰज्ञापनं तᲰज्ञापनं तᲰज्ञापनं च पार्थम् उद्योजयितुम् इति ।
 
@@ -51,7 +51,7 @@ The Lord said Kala (Time) is the calculator which calculates (Kalayati). Calcula
 आभिमुख्य-मात्रम् एव वा संहार-हेतुर् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 घोररूपाविष्कारे कः अभिप्रायः? - and what is the intention behind revealing such fierce form?
 
@@ -95,7 +95,7 @@ Therefore, by My will, even without you, namely, even without your effort, all t
 **न भविष्यन्ती**त्य् उक्ते नोत्पत्स्यन्त इति प्रतीतिः स्याद् इति तद्-व्यवच्छेदायोत्तर-काल-सत्ता-निषेध-परताम् आह -- **विनङ्क्ष्यन्ती**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतो मत्संकल्पाद् एव त्वाम् ऋते अपि – So due to my willing only, even without you – means
 

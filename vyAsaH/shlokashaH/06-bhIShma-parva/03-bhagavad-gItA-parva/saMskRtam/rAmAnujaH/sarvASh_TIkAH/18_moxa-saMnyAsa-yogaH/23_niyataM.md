@@ -14,7 +14,7 @@ title = "23 नियतं"
 विशिष्टे कर्मणि विशेषणतयाऽधिकारिणोऽंशत्वोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.23 18.23
 
@@ -40,7 +40,7 @@ Sloka 18.23 18.23
 "मुक्तसङ्गोऽनहंवादी" \[18।26\] इत्यादि-कथितः कर्तृ-धर्म इह तद्-द्वारा कर्म-विशेषणत्वेन योजितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं कर्तव्य कर्मविषयज्ञानस्य कर्तव्य कर्मविषयज्ञानस्य अंधिकारवेलायाम् अधिकार्यंशेन गुणतः त्रैविध्यम्त्रै विध्यम् उक्त्वा अनुष्ठेयस्य कर्मणो गुणतः त्रैविध्यम्त्रै विध्यम् आह –
 
@@ -85,7 +85,7 @@ and 'without desire or aversion' means that it is not done through desire to win
 इत्याद्य्-उक्त-प्रतिषेधार्थम् इदम् इत्य् अभिप्रायेणाऽऽह -- **अदम्भेनेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अरागद्वेषतः कृतं - कीर्तिरागाद् अकीर्तिद्वेषात् च न कृतम्, - performed without desire or hatred – means not performed with desire for fame or hatred for infamy,
 
@@ -108,7 +108,7 @@ when obligatory works are performed in the above-mentioned way by one who is not
 **कार्यम् इत्य् एवेति** सात्त्विक-त्याग-स्मारणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अफलप्रेप्सुना – without desire for fruits,
 

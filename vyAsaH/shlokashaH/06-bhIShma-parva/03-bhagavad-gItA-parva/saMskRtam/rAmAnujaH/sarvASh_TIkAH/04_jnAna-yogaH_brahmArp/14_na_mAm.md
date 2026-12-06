@@ -39,7 +39,7 @@ title = "14 न माम्"
 एवं विशेष-प्रयोजकत्वाभावेनाकर्तृत्वम् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कथम् इति अत्र आह –
 
@@ -89,7 +89,7 @@ The created or embodied selves, who are endowed with bodies and organs at the ti
 "प्रवाहानादि-वासना-मूल-तत्-तद्-इच्छानुरूपं प्रवर्तयन्, तत्-तद्-इच्छा-हेतुक-तत्-तत्-पुण्य-पापानुगुणं फलं प्रयच्छामि; न तु स्वेच्छानुरूपं प्रयच्छामि, नापि स्वातन्त्र्य-मात्रेण विषमं फलं ददामि, न च स्व-प्रयोजनार्थं परान् पीडयामि" इत्य् एतद् अखिलम् अपि "**न मे स्पृहा**" इत्य् अन्तेनोक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यतश्च सृष्टाः क्षेत्रज्ञाः सृष्टिलब्ध-करणकलेवराः सृष्टिलब्धं भोग्यजातं फलसङ्गादिहेतुस्वकर्मानुगुणं भुञ्जते; - Also for the reason that the created embodied selves are having the body and sense organs due to creation and enjoy the entire gamut of the objects of enjoyment according to their respective karmas which are responsible for associating them with the fruits thereof.
 
@@ -196,7 +196,7 @@ The Sutrakara says to the same effect: 'No partiality or cruelty on account of t
 तच् चावस्थान्तरम् अस्मिन् प्रकरणे प्रलय-दशापन्नानां देवादि-भाव एवेत्य् अभिप्रायेण **देवादि-वस्तु-भावम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथाऽह सूत्रकारः - 'वैषम्यनैर्घृण्ये न सापेक्षत्वात्' (ब्र॰ सू॰ 2।1।34) इति – This is also told in the same way by
 
@@ -248,7 +248,7 @@ He who knows Me thus to be the agent of creation etc., and still a non-agent, i.
 **कर्मभिर्** इति सामान्यतो निर्देशे ऽपि प्रकृत-ज्ञान-मात्रात् सर्व-कर्म-विनाशायोगात् "**एवं ज्ञात्वा कृतं कर्म**"
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवम् उक्तेन प्रकारेण सृष्ट्यादेः कर्तारम् अपि अकर्ता अकर्तारं सृष्ट्यादिकर्मफलसङ्गरहितं च यो माम् अभिजानाति स कर्मयोगारम्भविरोधिभिः फलसङ्गादिहेतुभिः प्राचीनकर्मभिः न संबध्यते - मुच्यते इत्यर्थः – Thus in this way as told, though I am the doer of creation one who knows me as non-doer, meaning not associated with the fruits of karmas such as creation etc such a person does not get associated with ageold karmas which are the cause of associating with fruits and which are obstructing the start of karmayoga. The meaning of ‘does not get associated’ is ‘gets liberated from such karmas which are obstructing start of karmayoga’.
 

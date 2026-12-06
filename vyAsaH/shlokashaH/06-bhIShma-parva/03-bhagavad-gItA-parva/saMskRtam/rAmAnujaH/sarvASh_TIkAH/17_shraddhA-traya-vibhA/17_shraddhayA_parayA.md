@@ -13,7 +13,7 @@ title = "17 श्रद्धया परया"
 एवं शारीर-वाचिक-मानस-रूपेण त्रि-विधस्यापि तपसः सत्त्वादि-गुण-भेदेन त्रैविध्यम् उच्यते -- **श्रद्धया** इत्यादिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अफलाकाङ्क्षिभिः Those who have no desire in fruits युक्तैः who think all acts are forms of worship of Bhagavan नरैः by such persons परयाश्रद्धया endowed with supreme shraddhaa त्रिविधं तपः तप्तं the three types of tapas such as shaareera, vaak and maanasarupa which are perfomed तत् such tapas सात्विकं परिचक्ष्यते is said to be saatvika tapas. अफलाकाङ्क्षिभिः – फलाकाङ्क्षारहितैः, युक्तैः - परमपुरुषाराधनरूपम् इदम् इति चिन्तायुक्तैः नरैः परया श्रद्धया यत् त्रिविधं तपः कायवाङ्मनोभिः तप्तं, तत् सात्त्विकं परिचक्षते ।  
 अफलाकाङ्क्षिभिः - means not desiring any fruits, युक्तैः means thinking that it is only of the form of: means thinking that it is only of the form of worship of Paramapurusha, those who have such thoughts, by them, tapas of three types shaareera, vagroopa and manorupa that is performed with utmost shraddhaa, that is said to be saatvika.
@@ -40,7 +40,7 @@ The threefold austerity practised with supreme faith through the body, speech an
 पुनरुक्ति-शङ्का-परिहाराय सत्कार-मान-पूजा-शब्दानां क्रमान् मनो-वाक्-काय-निष्पाद्य-सम्भावना-परत्वोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 युक्तैः - Along with absence of desire for any fruits, one should have the thought that everything is the worship of Paramapurusha only as that makes Bhagavan be pleased and enables HIS grace to flow towards us.
 

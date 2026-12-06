@@ -43,7 +43,7 @@ title = "29 भोक्तारं यज्ञतपसाम्"
 अत्र शान्ति-शब्देन विवक्षितम् इत्य् अभिप्रायेणाह -- **कर्म-योग-करण-क्षण एव सुखम् ऋच्छती**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उक्तस्य नित्यनैमित्तिककर्मेतिकर्तव्य ताकस्य नित्यनैमित्तिककर्मेतिकर्तव्य ताकस्य कर्मयोगस्य योगशिरस्कस्य सुशकताम् आह –
 
@@ -116,7 +116,7 @@ The meaning is that knowing Me as the Supreme Lord of all the worlds and the 'fr
 पुरुषान्तरवद् ऐश्वर्य-मद-गर्व-मूल-दौर्मुख्यादि-वर्जनं चास्य सुहृत्त्वेन लभ्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 समाहित चित्तेन किं विज्ञेयम् – he says कर्तव्य s will come only if there is something ज्ञातव्य. Here for us
 

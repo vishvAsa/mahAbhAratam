@@ -18,7 +18,7 @@ The Lord said The 'luminous' form of Mine is a mass of luminosity.
 **तेजोमयम्** इत्य् अत्र मयटः प्राचुर्यार्थत्वम् अभिप्रेत्याह -- **तेजसां राशिम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अर्जुन Hey Arjuna, यत् which form त्वदन्येन न दृष्टपूर्वं was not seen before by anyone other than you तेजोमयं such radiant विश्वम् being the inner self of entire wold अनन्तम् infinite आद्यं primeval मे इदं परं रूपम् this form of mine which is superior to everything आत्मयोगात् प्रसन्नेन मया तव दर्शितम् was
 
@@ -61,7 +61,7 @@ It is 'infinite', endless. This is illustrated by describing it as having no beg
 "अनादि-मध्यान्तम्" \[11।19\] इति पूर्वम् उक्तत्वात् **अनन्तम्** इत्य् एतद् इतरोपलक्षणम् इत्याह -- **प्रदर्शनार्थम् इदम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यत् मे तेजोमयं – तेजसां राशि, विश्वं – विश्वात्मभूतम्, - This
 
@@ -88,7 +88,7 @@ It is 'primeval,' namely, it constitutes the foundation of all beings other than
 **आद्यम्** इत्य् अत्र प्रति-सम्बन्धि-विशेषानिर्देशात् **कृत्स्नस्यादि-भूतम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आद्यं - मद्व्यतिरिक्तस्य कृत्स्नस्य आदिभूतं, - आद्यम् means which is the primordial cause of everything other than ME.
 
@@ -125,7 +125,7 @@ Such a form is now revealed to you, who are My devotee, by Me who am gracious, b
 योग-शब्दस्य ध्यान-परत्व-भ्रम-व्युदासाय व्याचष्टे -- **आत्मनः सत्य-सङ्कल्पत्व-योगाद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 this form which is not seen by anyone other than you before, such form of MINE was revealed to you who is my devotee by ME who is pleased with you. How means, आत्मयोगात् – because of my being associated with the nature of true willing.
 
@@ -141,7 +141,7 @@ this form which is not seen by anyone other than you before, such form of MINE w
 Sri Krsna proceeds to say, 'It is not possible that I can be realised as I am, through any means except exclusive Bhakti.'
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनन्तम् – Because it was told earlier अनादिमध्यान्तम् (11-19), the word अनन्त includes आदि and मध्य which is explained in bhashya as प्रदर्शनार्थमिदम्. आद्यम् – It is not told for which is it the prime cause and so bhashya is कृत्स्नस्य for everything. तव – The reason why Krishna is pleased with Arjuna is explained as मद्भक्ताय. That indicates Bhagavan does have any defect of the nature of वैषम्य or partialty and नैर्घृण्य or cruelty. आत्मयोगात् – Here the word योग does not mean ध्यान etc and so आत्मसङ्कल्पयोगात् is the bahshya.
 

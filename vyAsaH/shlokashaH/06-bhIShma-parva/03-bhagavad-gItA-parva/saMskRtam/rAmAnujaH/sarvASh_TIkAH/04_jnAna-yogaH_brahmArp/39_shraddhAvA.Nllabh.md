@@ -31,7 +31,7 @@ After attaining knowledge through instruction in the manner described, he must h
 **श्रद्धावान्** -- त्वरमाणः; **अश्रद्दधानः** इत्य् अत्र **अत्वरमाणः** इति हि व्याख्यास्यति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तदेव विस्पष्टम् आह –
 
@@ -75,7 +75,7 @@ He must be intent on it, i.e., his mind must be focussed thereupon.
 He must control his senses and keep them away from all their objects.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तदितरविषयात् संयतेन्द्रियः अचिरेण कालेन उक्तलक्षणविपाकदशापन्नं ज्ञानं लभते । – The second half of this sloka and what was told as ‘तत्स्वयं योगसंसिद्धः कालेनात्मनि विन्दति’ – in both these the apparent delay has to be eliminated. So the aspect of no delay told as ‘अचिरेणाधिगच्छति’ is applied to the first part also – ‘श्रद्धावान् लभते ज्ञानम्’ and hence Bhashya is अचिरेण कालेन उक्तलक्षणविपाकदशापन्नं ज्ञानं लभते. In कालेनात्मनि विन्दति – it is said that such knowledge cannot be attained in a short time and it is acquired over a long period through continuous practice. So the meaning of अचिरेण here
 
@@ -123,7 +123,7 @@ Soon after attaining such kind of knowledge, he will reach supreme peace, i.e., 
 तत्-पूर्वोत्तर-श्लोक-स्मारणायात्राप्नोति-पदं निर्वाण-पदं चोक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथाविधं ज्ञानं लब्ध्वा परां शान्तिम् अचिरेण अधिगच्छति परं निर्वाणं प्राप्नोति – The word शान्ति here does not mean the control of mind but it indicates the fruition of the means adopted.
 

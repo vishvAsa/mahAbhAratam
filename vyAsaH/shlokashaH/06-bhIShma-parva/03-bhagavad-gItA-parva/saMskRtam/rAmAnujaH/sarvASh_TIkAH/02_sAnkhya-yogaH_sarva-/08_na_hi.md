@@ -33,7 +33,7 @@ If you say, 'After beginning the war, if we withdraw from the battle, the sons o
 "न जिजीविषामः" इत्य् अनेन सूचिताम् अनिर्णय-पर्यवसिताम् अत एव प्रश्न-हेतु-भूतां प्रतिभाम् आह -- **इति मे प्रतिभाती**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 I am not seeing any means (na hi prapashyaami) which will drive away (yat apanudyaat) my grief (mama shokam); this is drying up all my senses (indriyaanaam ucchoshanam). On this earth (bhoomou) even if I am a earth (bhoomou) even if I am able to enjoy (avaapya api) the kingdom (raajyam), without any ble to enjoy (avaapya api) the kingdom (raajyam), without any rivals (asapatnam), which is prosperous (ruddham), or also supremacy over the gods (suraanaam aadhipatyam), (these will not drive away my deep grief). Shloka 9:
 
@@ -75,7 +75,7 @@ After saying so, Arjuna surrendered himself at the feet of the Lord, overcome wi
 **भगवत्-पादाम्बुजम् उपससारे**ति शिष्यत्व-प्रपन्नत्वाद्य्-उक्ति-फलम् एव।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मप्राप्ति (आत्मप्राप्ति-उपायताज्ञान of फलाभिसन्धिरहित-युद्ध)
 

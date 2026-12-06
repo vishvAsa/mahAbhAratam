@@ -25,7 +25,7 @@ title = "03 मम योनिर्महद्ब्रह्म"
 In that great brahman forming my womb, I lay the germ. The non-conscient Prakrti is alluded to in the text 'Earth, water, fire, air, ether, Manas, Buddhi and Ahankara - thus My Prakrti is eightfold' (7.4-5). This Prakrti is designated here by the name 'the great brahman' by reason of its being the cause of modifications like the Mahat, the Ahankara etc. In the Srutis also, here and there, even the Prakrti is designated as brahman, as in: 'He who is all-knowing, all-wise, whose austerity consists of knowledge - from Him are produced this brahman as also food, i.e., the universe of name and form' (Mun. U., 1.1.9)
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ प्राकृतानां गुणानां बन्धहेतुताप्रकारं वक्तुं सर्वस्य भूतजातस्य प्रकृतिपुरुषसंसर्गजत्वम् 'यावत्संजायते किञ्चित्' (13
 
@@ -68,7 +68,7 @@ The higher Prakrti, which is the mass of conscient selves, alluded to in the pas
 **गर्भम्** इत्य् एक-वचनं समुदायैक्य-परम् इति ख्यापनाय **पुञ्ज**-शब्दः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वस्य भूतजातस्य प्रकृतिपुरुषसंसर्गजत्वम् 'यावत्संजायते किञ्चित्' (13 ' (13-26) इत्यनेन उक्तं - the creation of the entirety of beings through the association of prakruti and purusha which was told as, ‘ entirety of beings through the association of prakruti and purusha which was told as, ‘यावत् सञ्जायते किञ्चित् सत्त्वं स्थावरजङ्गमम्’ (13
 
@@ -114,7 +114,7 @@ I lay the germ, constituting the mass of conscious beings, in that great brahman
 तथा-विध-संयोग-करणस्य कर्म-वश्यानां पुंसां कर्मानुरूप-भोग-प्रदानं प्रयोजनम् इत्य् उक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कृत्स्नस्य जगतो योनिभूतं मम महद् ब्रह्मब्र ह्म यत् – The mahat prakruti which is of the form of the womb for the entire world and which is my sharira,
 
@@ -163,7 +163,7 @@ From that conjunction between the two Prakrtis, brought about by My will is brou
 इत्यादिषु चतुर्मुख-सङ्कल्पम् अन्तरेणैव स्थावरादि-सृष्टि-वचनाद् धिरण्यगर्भवत् तत्-सृष्टानाम् अपि स्तम्ब-पर्यन्तानां परमात्म-सृज्यत्वं स्पष्टम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च । अहंकार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥ अपरेयम्' (7 ' (7-4,5) इति निर्दिष्टा अचेतना प्रकृतिः – The inert prakruti which was addressed as ‘My prakruti is of eightfold as earth, waters, fire, air, ether, mind, intellect and ahankaara. That is my a waters, fire, air, ether, mind, intellect and ahankaara. That is my aparaaprakruti (lower prakruti)’ paraaprakruti (lower prakruti)’
 

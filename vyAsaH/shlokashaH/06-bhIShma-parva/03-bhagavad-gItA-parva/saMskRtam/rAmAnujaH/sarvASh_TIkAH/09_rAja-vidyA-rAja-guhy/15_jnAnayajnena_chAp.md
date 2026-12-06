@@ -13,7 +13,7 @@ title = "15 ज्ञानयज्ञेन चाप्यन्ये"
 ॥9.15॥ "भजन्त्य् अनन्यमनसः" इत्य् अनन्य-मनस्त्वेन प्रथमम् उपासनं विशेषितं, ततश् च कीर्तनादिभिर् अन्तरङ्गैः। अथ वेद्याकार-विशेष-प्रदर्शनेनापि तद् एव विशेष्यते -- **ज्ञान-यज्ञेन** इत्यादिना "सद्-असच् चाहम् अर्जुन" [9।19] इत्य् अन्तेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.15 9.15
 
@@ -40,7 +40,7 @@ Other high-minded persons worship Me by singing My names, etc., already describe
 **विश्वतोमुख**-शब्दस्यात्र समभिव्याहारानुगुणं विवक्षितम् आह -- **विश्व-प्रकारम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अन्ये अपि महात्मानः पूर्वोक्तैः कीर्तनादिभिः ज्ञानाख्येन यज्ञेन च यजन्तो माम् उपासते – Other noble ones meditate upon ME through chanting of my divine names as told earlier and also by means of sacrifice of the form of knowledge.
 
@@ -76,7 +76,7 @@ The purport is this: The Lord Vasudeva alone, having the body comprising animate
 पृथिव्यादि-बहुत्व-मात्रस्य प्रत्यक्षादि-सिद्धत्वाद् एकस्यैव सतो बहुत्वं हि शास्त्र-वेद्यं, ततश् च तथाभूतैकत्व एवात्र वाक्य-तात्पर्यं, तच् चैकस्य सर्व-शरीरकत्वेन निर्व्यूढम् इति न कश्चिद् दोषः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतदुक्तं भवति – The gist of this teaching is this.
 

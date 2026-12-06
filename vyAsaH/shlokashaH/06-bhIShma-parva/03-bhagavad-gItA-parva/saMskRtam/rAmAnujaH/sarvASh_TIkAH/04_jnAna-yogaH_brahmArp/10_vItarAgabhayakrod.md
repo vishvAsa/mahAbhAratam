@@ -14,7 +14,7 @@ title = "10 वीतरागभयक्रोधा मन्मया"
 अयम् एव **वीतराग** इति श्लोकेनोच्यत इत्याह -- **तद् आहे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वीतरागभयक्रोधाः Being devoid of desire, fear and anger, मन्मयाः having his mind steadfast in me मामुपाश्रिताः having taken refuge in ME बहवः ज्ञानतपसा पूताः many having become pure due to the meditation of the form of knowledge of my incarnations मद्भावमागताः have attained my nature.
 
@@ -66,7 +66,7 @@ Gist: Many persons being devoid of desire, fear or anger and having their mind f
 यद् वा -- "ब्रह्मैव भवति" \[मुं.उ. 3।2।9\] इत्यादाव् इवात्यन्त-साम्यात् तद्-व्यपदेशः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मदीय जन्म कर्म तत्त्वज्ञानाख्येन तपसा पूताः बहव एवं संवृत्ताः । तथा च श्रुतिः, ‘:, ‘:, ‘तस्य धीराः परिजानन्ति योनिम्’ (
 
@@ -119,7 +119,7 @@ The Sruti says to the same effect: 'The wise know well the manner in which He is
 **धीमताम् अग्रेसरा एव** इति पाठे तु विशेष-विधेः शेष-निषेधः फलित इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा च श्रुतिः, ‘तस्य धीराः परिजानन्ति योनिम्’ (पु.सू.) इति । धीराः - धीमताम् अग्रेसराः एवं तस्य जन्मप्रकारं जानन्तीत्यर्थः - This shows that there is also shruti pramana for acquiring avatara rahasya jnana. The word धीर means having constant steadfast knowledge till the attainment of Bhagavan. The उपसर्ग परि in परिजानन्ति means they know as it is यथावस्थित – and that is commented as तस्य जन्मप्रकारं जानन्ति. मन्मयाः - In Madhva bhashya this is very nicely said - मां विना न किञ्चित् पश्यन्ति. मामुपाश्रिताः - incidentally Brahmanandagiri, an advaitic commentator explains this as ‘अखिललोकानुग्रहार्थम् अवाप्तलीलामानुष्यम् आश्रितजनसुलब्भम् अतिलीलकारुण्यम् उपाश्रिताः एकान्तप्रेमलक्षणभक्त्याचरणमुपागताः ततो मन्मयाः मदेकतानाः मां विना क्षणमात्रमपि प्राणधारणमलभमानाः तत एव वीतरागभयक्रोधाः’.They are not interested in even the status of चतुर्मुखब्रह्म etc.
 

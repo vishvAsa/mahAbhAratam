@@ -13,7 +13,7 @@ title = "64 रागद्वेषवियुक्तैस्तु"
 अथ **तानि सर्वाणीत्य्** उक्तार्थ-करणेऽन्योन्याश्रय-परिहार-प्रकारः प्रयोजन-भूत-संसार-निवृत्तिश् च श्लोक-द्वयेन प्रपञ्च्यते -- **राग-द्वेषेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 रागद्वेषवियुक्तैः Having got detached from राग or desire and द्वेष or hatred, आत्मवश्यैः being under the control of the mind इन्द्रियैः by such sense organs विषयान् चरन् one who is present in the midst of such sense objects rejecting them विधेयात्मा and one who has brought his mind under control प्रसादम् अधिगच्छति such a person will attain purity or peace of mind. उक्तेन प्रकारेण मयि सर्वेश्वरे चेतसः शुभाश्रयभूते न्यस्तमना निर्दग्धाशेषकल्मषतया रागद्वेषवियुक्तैः आत्मवश्यैः इन्द्रियैः विषयान् चरन् विषया विषयान् तिरस्कृत्य वर्तमानो विधेयात्मा विधेयमनाः प्रसादम् अधिगच्छति । निर्मलान्तः करणो भवति इत्यर्थः ।
 
@@ -51,7 +51,7 @@ Having focussed, in the way already described, the mind on Me - the Lord of all 
 **विधेयात्मेति** मनसः प्रसक्तत्वात् **प्रसन्न-चेतसः** इति वक्ष्यमाणत्वाच् च।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 राग-द्वेष. With such sense organs, one who stays rejecting all sense
 

@@ -14,7 +14,7 @@ title = "14 देवद्विजगुरुप्राज्ञपूज�
 तपसः करण-भेदेन त्रैविध्योक्तिः किम्-अर्था इत्य् अत्राऽऽह -- **अथ** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.14 17.14
 
@@ -50,7 +50,7 @@ The worship of the gods, the twice-born, preceptors and enlightened ones;
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ तपसो गुणतः त्रैविध्यंत्रै विध्यं वक्तुं तस्य शरीरवाङ्मनो निष्पाद्यतया स्वरूपभेदं तावद् आह –
 
@@ -77,7 +77,7 @@ purity, viz., by ablutions in sacred water;
 शुद्धि-रूपस्य फल-भूतस्य शौचस्य तपस्त्वेन विभजनायोगात् तद्-हेतुम् आह -- **तीर्थ-स्नानादिकम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 – taking bath in sacred waters,
 
@@ -98,7 +98,7 @@ uprightness, viz., bodily action in accordance with the mind;
 आर्जवस्य शारीर-तपस्त्वेन व्यपदेशार्थं वाङ्-मनः-कायानाम् ऐकरूप्यं शरीर-प्रधानतया व्यपदिशति -- **यथा वाङ्-मनश्-शारीर-वृत्तम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आर्जवं – यथामनःशरीरवृत्तम्, - Bodily action inline with the mind, being straightforward, tion inline with the mind, being straightforward,
 
@@ -126,7 +126,7 @@ continence, viz., absence of looking at women etc., considering them as objcts o
 अत्रापीक्षणादि-रहितत्व-ग्रहणं ब्रह्मचर्यस्य शारीर-तपस्त्व-ज्ञापनाय।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ह्मचर्यंब्र ह्मचर्यं - योषित्सु भोग्यताबुद्धियुक्तेक्षणादिरहितत्वम्, - not seeing women as objects of pleasure,
 
@@ -154,7 +154,7 @@ The behavior in front of Gods, Gurus, Brahmins and jnaanis which is told in shas
 non-injury, viz., not hurting any being - these constitute the austerity of the body.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शौच – which is teertha snaana - sanctifies one and is said to be also tapas. आर्जव – In order to say this is a शारीरतपस् – the aspect of speech, mind and body being aligned fully is taught primarily with manas and sharira is the explanation – यथामनःशरीरवृत्तम्. In Mahabharata while telling lakshana of brahmana it is said – आर्जवं ब्राह्मणस्य. In Ramayana Valmiki says of Srirama – when shurpanakha comes and asks Srirama who is he etd. He tells everything as it is without hiding any thing though she is a stranger. Valmiki says ऋजुबुद्धितया सर्वमाख्यातुमुपचक्रमे । ब्र ह्मचर्य – Is also shaareera tapas.
 

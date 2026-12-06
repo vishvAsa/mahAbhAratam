@@ -24,7 +24,7 @@ If you act in this manner and get freed from impurities, your intellect will pas
 कलुष-शब्दो ऽत्र कालुष्य-परः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यदा ते बुद्धिः When your mind मोहकलिलं तितरिष्यति crosses over the कालुष्य (quagmire) of the form of मोह(confusion or अविवेक etc), तदा then श्रोतव्यस्य what is to be heard in future श्रुतस्य what is already heard – in the aspect of कर्मफलत्याग – the rejection of the fruits of karma निर्वेदं गन्तासि you will get dejected, repent yourself.
 
@@ -90,7 +90,7 @@ of which you have already heard much from us and will hear more later on. You wi
 Sri Krsna now teaches the goal called self-realisation (Yoga) which results from the performance of duty as taught in the passage beginning with 'Now, listen to this with regard to Karma Yoga' (2.39) which is based on the knowledge of the real nature of the self gained through the refinement of the mind.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स्वयमेव – अस्मद्वाक्यादिनिरपेक्षः - You will realize by yourself - then there will be no need for me to convince you with युक्ति (logic) or आगम (shruti pramana) etc about it.
 

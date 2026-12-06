@@ -39,7 +39,7 @@ The fire of knowledge concerning the real nature of the self reduces to ashes th
 **नाभुक्तम्** इत्यादि त्व् अन्य-परम्, अन्यथा प्रायश्चित्त-शास्त्राण्य् अपि कुप्येयुर् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अर्जुन Hey Arjuna, यथा समिद्धोग्निः just as fire which is burning brightly एधांसि भस्मसात्कुरुते burns away all the fuel sticks तथा ज्ञानाग्निः in the same way fire of the form of the knowledge of the Self सर्वकर्माणि भस्मसात्कुरुते burns all the karmas of yore of the form of vistues and sins. सम्यक् प्रवृद्धोऽग्निः इन्धनसञ्चयमिव आत्मयाथात्म्यज्ञानरूपः पः अग्निः जीवात्मगतम् अनादिकलप्रवृत्त-अनन्तकर्मसञ्चयं भस्मीकरोति – Just as fire that is burning bright and high burns a heap of fuel sticks in the same way, the fire of the form of knowledge of the real nature of the Self burns the heap of endless karmas of the Individual Self accumulated from time immemorial. f the Individual Self accumulated from time immemorial.
 

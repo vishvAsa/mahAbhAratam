@@ -11,7 +11,7 @@ title = "30 अपरे नियताहाराः"
 'All these are yajña-knowers, the yajña effacing their sins.'
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यज्ञशिष्टामृतभुजो यान्ति ब्रह्मब्र ह्म सनातनम् । first half of sloka 31 ॥  
 first half of sloka 31 ॥  

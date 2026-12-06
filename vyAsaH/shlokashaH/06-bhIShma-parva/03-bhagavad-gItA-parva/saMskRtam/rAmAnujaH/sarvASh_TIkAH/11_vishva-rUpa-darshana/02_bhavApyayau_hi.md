@@ -26,7 +26,7 @@ Likewise, beginning from the seventh, and ending with the tenth discourse, the o
 **विस्तरशः** विस्तरेणेत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 11.2 Arjuna tells what was the teaching -
 
@@ -63,7 +63,7 @@ Your unlimited greatness, immutable and eternal, Your principalship (Sesitva) ov
 "भूमिर् आपः" \[7।4\], "मत्तः परतरं नान्यत्" \[7।7\], "मयि सर्वम्" \[7।7\], "बुद्धिर् ज्ञानम्" \[10।4\] इत्यादिभिर् इदं शेषित्वादिकं प्राक् प्रपञ्चितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वाधारत्वं चिन्तितनिमिषितादिसर्व-प्रवृत्तिषु तव एव प्रवर्तयितृत्वम्, इत्यादि अपरिमितं माहात्म्यं च श्रुतम् - your सर्वाधारत्व - being the support of everything and you being the actuator of all activities such as those done voluntarily and those that are involuntary such as blinking etc. – such greatness of yours which has no end, I heard in detail.
 
@@ -87,7 +87,7 @@ Here the term, 'hi' (verily) expresses the desire to have the vision which is go
 हेतुत्व-प्रसिद्ध्याद्य्-आनुगुण्याभावात् प्रकृतानुगुणो ऽयम् अर्थ इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 हि शब्दो वक्ष्यमाण-दिदृक्षा द्योतनार्थः - The word हि indicates the desire to have the vision of Bhagavan which is going to be expressed in the next sloka.
 

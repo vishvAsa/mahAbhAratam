@@ -43,7 +43,7 @@ Arjuna said To show favour to me, who is deluded by the misconception that the b
 **दूरतो निरस्त** इति संस्कारस्यापि तिरस्काराद् अपुनर्-अङ्कुरं विनष्ट इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मदनुग्रहाय In order to grace me परमं गुह्यं the most secret teaching अध्यात्मसंज्ञितं known as aatma jnaana यत् वचः त्वया उक्तं that was taught by you, तेन मम अयं मोहः विगतः by that my delusion is destroyed.
 

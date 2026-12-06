@@ -19,7 +19,7 @@ title = "12 न त्वेवाहम्"
 अवधानापादनार्थत्वं व्यञ्जितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 I (aham), at any point of time (jaatu)
 
@@ -52,7 +52,7 @@ Indeed, I, the Lord of all, who is eternal, was never non-existent, but existed 
 अनभिमत-पक्ष-निषेधाय व्यतिरेक-रूपे ऽपि वाक्ये तु-शब्द-द्योतितम् अन्वयम् आह -- **अपि त्व् आसम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रथमं तावद् आत्मनां स्वभावं शृणु – In order to do Upasana for gaining the fruit of परलोकप्राप्ति first one should know that Atman is different from the body. For that one should know that getting
 
@@ -84,7 +84,7 @@ It is not that these selves like you, who are subject to My Lordship, did not ex
 "न त्वं नासीः, नेमे जनाधिपा नासन्" इत्य् अन्वयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्वन्मुखाः च एते ईशितव्याः क्षेत्रज्ञा न नासन् अपि त्वासन् । - The क्षेत्रज्ञाs that are addressed as ‘yourself’ त्वं, and you all यूयं, etc. differently are all belonging to the same group ईशितव्याः - all are being ruled over by ME.
 
@@ -167,7 +167,7 @@ Even as no doubt can be entertainted that I, the Supreme Self and Lord of all, a
 तथा क्षेत्राद् विलक्षणत्वेन वक्ष्यमाणेन क्षेत्रगतम् अनित्यत्वादिकं तन्-नियन्तरि जीवे न शङ्कनीयम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परमात्मा – देशकालस्वरूप-अनवच्छिन्न व्याप्तिरिति परमात्मपदनिरुक्तिः । तथा च व्याप्तत्वात् व्याप्यैः अस्य न नाशः ।  
 सर्वात्मत्वेन सर्वकालवर्तित्वं सिद्धम् इति भावः ।
@@ -215,7 +215,7 @@ The foregoing implies that the difference between the Lord, the sovereign over a
 इत्य् उक्तेर् भगवता स्वेनैव स्वस्य स्व-शरीर-भूत-जीवानां च तत्त्वम् उक्तम् इति प्रतीयत इत्य् अभिप्रायः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं भगवतः सर्वेश्वराद् आत्मनां परस्परं च भेदः पारमार्थिकः, इति भगवता एव उक्तम् इति प्रतीयते – This is told by sakshaat Bhagavan and not by some passerby (rathyaa purusha). Shows by Paramatman who has उभयलिङ्ग and is सर्वनियन्ता and is indicated by the word अहम् in mula. If the भेद of the Jivas with respect to ईश्वर is not पारमार्थिक (reality) then there will be mixing up of (साङ्कर्य) the स्वभावs such as उभयलिङ्गत्व and दुःखित्व. And, if the भेद among the Jivatmans is not सत्य there will be the अनुपपत्ति of बद्ध, मुक्त, शिष्य, आचार्य etc. This is all told by साक्षात् भगवान् and not some रथ्यापुरुष. Or, as told in shrutis, त्वमेव त्वां वेत्थ योऽसि सोऽसि (यजु.का.1.6), ‘सो अङ्ग वेद यदि वा न वेद’ (ऋ. 8-7-11-11), भगवान् is telling Himself the तत्त्वस्थिति of Himself and Jivatmans who are His शरीरs. अज्ञानमोहितं प्रति तन्निवृत्तये - An आप्त is one who sees the Truth and tells the Truth as Seen यथार्थदर्शी, यथादृष्टार्थवक्ता – So an आप्त will not lead others also to भ्रान्ति (or confusion, wrong knowledge) while he himself is under भ्रमा. But we see in पुराणs that Bhagavan Himself incarnates as बुद्ध and does upadesh to असुराs. Why can’t this also be one such instance if one asks, Bhashyakarar makes it very clear that अज्ञानमोहितं प्रति तन्निवृत्तये – here the Upadesha is to remove the भ्रमे that has happended due to अज्ञान. It is accepted by everyone that गीतोपनिषत् is to remove मोह and these are also seen in other commentaries.
 
@@ -254,7 +254,7 @@ For, different terms like 'I', 'you', 'these', 'all' and 'we' have been used by 
 **इति व्यपदेशाद्** इति -- न ह्य् अत्र "नाहम्" इति कश्चिद् अस्ति, न च "त्वम्" इति, नाप्य् "अन्य" इति प्रत्यादेशः कृत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पारमार्थिकनित्यत्वोपदेशसमये – The word पारमार्थिक in Bhashya indicates that it is not as interpreted in advaita system that the बहुवचन is due to देहभेद and not due to आत्मभेद. In the advaita system, there is only One Atman. The multiplicity that we see here is due to देह भेद only. To reject this view, Bhashyakarar says the Bheda is पारमार्थिक. It is not just व्यावहारिक but पारमार्थिक. They say that in व्यवहार, all these differences (bheda) is seen but the परमार्थ is that these are all आविद्यक and मिथ्या and the truth is Atman alone is paramartha. We do not accept that. This sloka न त्वेवाहं is not just मन्त्रपाठ for removing भ्रान्ति in which case one can give different interpretation for the भेदनिर्देश. This तत्त्वोपदेशरूप and so there is no scope for giving any other interpretation here. 'अहम्' 'त्वम्' 'इमे' 'सर्वे' 'वयम्' - Here, the प्रत्यक्त्व (self) is addressed as अहम्, the चेतन who is different and is facing Him is addressed as त्वम्, and other चेतनs who are not facing Him (स्वपराङ्मुख) and are many. The word सर्वे includes all are different, वयम् indicates the innumerable people and परमात्म are all grouped together as आत्मन्s. इति व्य पदेशात्व्य पदेशात् – This phrase indicates that it is taught like this. It does not indicate that Krishna taught ‘I am not true, you are not true, other are not true’.
 
@@ -285,7 +285,7 @@ For, different terms like 'I', 'you', 'these', 'all' and 'we' have been used by 
 ततश् च तत्त्वोपदेश-समये तद्-विपरीतोपदेशो हितोपदेशिनो न घटत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 औपाधिकभेदवादे हि आत्मभेदस्य अतात्त्विकत्वेन तत्त्वोपदेशसमये भेदनिर्देशो न संगच्छते – If it is argued that, in भास्करमत which is called औपाधिकभेदाब्भेदवाद, the भेद is due to a real उपाधि (सत्योपाधि) and so भेदनिर्देश is acceptable, the defects in that view is also refuted here. The word हि shows that the examples give by other systems about घटाकाश etc where the भेद between the आकाश inside and outside of the घट is due to the उपाधि of घट. It separates the आकाश into two. If the घट is destroyed, there will be no भेद. So there also the भेद is not तत्त्व and so it is अतात्त्विक only. Even if a उपाधि which is सत्य is accepted, just as in case of one’s face or Moon etc whose reflections are seen in a mirror or pond etc. which is due to सत्योपाधि (the mirror, pond etc are all सत्य and bheda is seen due to this सत्योपाधि), and also just as one आकाश seen as different due to घट, मणिक etc which are true upadhis, the भेद seen is only due to संयोग and not due to उपाधि itself, in the same way, in case of Paramatman who is निरवयव, अच्छेद्य etc and everywhere परिपूर्ण, the भेद seen due to अन्तःकरण and such सत्योपाधिs are also not परमार्थ. So the different Jivatmans are all True and not reflections of Paramatman in the अन्तःकरण as such विपरीतोपदेश would not be acceptable during तत्त्वोपदेश, that too by परमाप्त who is doing हितोपदेश. Both these पक्षs are against श्रुतिप्रमाण also.
 
@@ -395,7 +395,7 @@ As regards the theory of the Advaitins that the perception of difference is brou
 व्याघातापसिद्धान्त-शास्त्रानारम्भोपदेशाभाव-निष्फल-परिश्रमत्व-श्रुति-विरोधादि-दोष-शतम् उन्मिषेद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Now Bhashyakaarar states that all the acharyas accept that Krishna is Parama purusha and paramaartha drushti (one who knows reality). If Krishna is paramaartha drushti, he should teach paramaartha which He knows. And, what He has taught in this sloka is that the bheda is real. So, that should be paramaartha. There is nothing here which says everything is false or differences are all mithyaa etc. On the contrary, Krishna’s words here clearly state that Bheda is real.
 
@@ -435,7 +435,7 @@ The argument that the Supreme Being, though possessed of the understanding of no
 अनुपपत्तिं सोदाहरणाम् आह -- **मरीचिकेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ परमपुरुषस्य अधिगताद्वैतज्ञानस्य बाधितानुवृत्तिरूपम् इदं भेदज्ञानं दग्धपटादिवत् न बन्धकम् इति उच्येत, न एतत् उपपद्यते; - For this the purvapakshi says – though अज्ञान is eliminated (बाधित) by अद्वैतज्ञान, भेदभ्रम continues to exist (अनुवृत्ति) due to the influence of वासना etc. and it does not bind one as the root is cut off (छिन्नमूल). This is similar to दग्धपट. A cloth which is burnt continues to give the impression that it exists. Just as in case of burnt cloths, there is the impression of the original cloth existing, that burnt cloth is of no use (one cannot wear it etc), in the same way, though the
 
@@ -468,7 +468,7 @@ In the same way even if the impression of difference negated by the non-dualisti
 एवं च बाधितानुवृत्त-भेद-ज्ञानं दग्ध-पटादिवन् न स्व-कार्य-करम् इति बाधितानुवृत्ति-फलाभावात् स्वेष्ट-व्याघात इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवम् अत्र अपि अद्वैतज्ञानेन बाधितं भेदज्ञानम् अनुवर्तमानम् अपि मिथ्यार्थविषयत्वनिश्चयात् न उपदेशादिप्रवृत्तिहेतुः भवति । - In the same way, here also, the भेदज्ञान which is eliminated by अद्वैतज्ञान, though continues to exist, if it is decided that it is showing false things (मित्थ्यार्थविषय), it should not provoke one to put any efforts towards it (just like मरीचिकाजलज्ञान), such as doing उपदेश etc. So, the भेदज्ञान which is continuing to exist though its root is eliminated by अद्वैतज्ञान does not yield any fruits just as in the case of दग्धपट etc and so this leads to the defect of स्वेष्टव्याघात – contradiction to what you wanted to achieve.
 
@@ -516,7 +516,7 @@ Nor can the Lord be conceived as having been previously ignorant and as attainin
 सर्वं विन्दति प्राप्नोतीति वा **सर्ववित्**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Because He is ईश्वर, one cannot say that he was अज्ञ before, because then He becomes अनीश्वर. If even ईश्वर was अज्ञ earlier, his learning of the shastra itself cannot happen as there is no one who has more knowledge than ईश्वर who can teach Him. There does not exist the परंपरा of प्रवाहेश्वरs also as it is not accepted. ईश्वर does not get knowledge from the शास्त्र created by Himself, if so then वेद would become अनित्य and also the defect of अन्योन्याश्रय would ensue. He cannot remember the Vedas which are अनादि and master the knowledge. Even to remember, someone should have taught earlier and that also does not exist.
 
@@ -570,7 +570,7 @@ And again, if the perception of difference and distinction are said to persist e
 अतात्त्विकस्यैव परस्य तात्त्विकत्व-बोधे तु तत्त्व-वेदित्वम् एव न स्याद् इति न तत्त्वोपदेशित्व-सिद्धिर् इति स्थिते --
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Thus the अनुपपत्ति for doing उपदेश is established. Now the unreasonableness of the उपदेष्टृ – is going to be examined. किं च परमपुरुषश्च इदानीन्तनगुरुपरम्परा च अद्वितीयात्मस्वरूपनिश्चये सति अनुवर्तमाने अपि भेदज्ञाने स्वनिश्चयानुरूपम् अद्वितीयम् आत्मज्ञानं कस्मै उपदिशति इति वक्तव्य म् वक्तव्य म् - According to the Advaita Darshana, the first
 
@@ -609,7 +609,7 @@ If it be replied by Advaitins holding the Bimba-Pratibimba (the original and ref
 **कमपीति** -- लौकिकम् अलौकिकं वा, दृष्टार्थम् अदृष्टार्थं वा, किं पुनर् मोक्षार्थम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 If you say it is to Arjuna who is seen like his own mirror image, that becomes incompatible or unreasonable (anupapatti). No one in his right mind would teach to an image of himself in a precious stone or the blade of a sword or a mirror, knowing well that it is his own reflection and is not different from himself. So, what to say of sakshaat ishvara Himself (Krishna) who is sarvajna, sarvavit etc. Children who may not have such knowledge may be seen doing such things in mirror etc but not one who has tattva jnaana as he will then be called भ्रान्त (out of mind).
 
@@ -639,7 +639,7 @@ The theory of the persistence of the sublated is thus impossible to maintain, as
 अत्र **अज्ञानादेर्** इति कश्चित् पाठः; तत्रादि-शब्देन भेद-भ्रमस् तद्-विषयश् च गृह्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कमपि अर्थम् - Not teach anything – means including everything seen here or unseen (दृष्टार्थ or अदृष्टार्थ), or लौकिक or अलौकिक, what to say of मोक्षार्थ?
 
@@ -694,7 +694,7 @@ Here let us say someone is seeing two moons. So he has the ज्ञान that 
 अन्यथा "शून्यम् एव तत्त्वम्" इति माध्यमिक-वाक्येन दोष-मूलतया ज्ञातेनापि परत्व-मात्रेण संविन्-मात्रस्यापि बाधः स्यात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 युक्ता – if सामग्रि is continuing, then कार्यानुवृत्ति is also reasonable. Here सामग्रि is defective eye and कार्य is seeing two moons. So if the defect in the eye continues, the seeing of two moons also continues inspite of having the right knowledge that there is only one moon.
 
@@ -737,7 +737,7 @@ But in the present context (i.e. the Advaitic), the conception of difference, wh
 Thus, if the Supreme Lord and the present succession of preceptors have attained the understanding of (Non-dual) reality, their perception of difference and work such as teaching proceeding from that perception, are impossible.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः सर्वेश्वरस्य इदानीन्तनगुरुपरम्परायाः च तत्त्वज्ञानम् अस्ति चेद् भेददर्शनतत्कार्योप-देशाद्यसंभवः । So the उपदेश-अनुपपत्ति which was initiated by asking the question whether the acharya doing upadesha knows reality or not, is being concluded here.
 
@@ -798,7 +798,7 @@ Further, as the preceptor has attained the knowledge of the unitary self and the
 तेनोपदेष्ट्रभावः प्रष्ट्रभाव उपदेश-परिकराभावश् चोक्तो भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 The अनुपपत्ति for उपदेश was established. Now Bhashyakarar says it is also निष्प्रयोजक – there is no use in such upadesha.
 

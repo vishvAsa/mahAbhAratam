@@ -13,7 +13,7 @@ title = "22 एतैर्विमुक्तः कौन्तेय"
 ॥16.22॥ त्याज्यस्य दोषोक्त्या त्यागो विहितः; त्यागस्यैवेदानीं फल-प्रवाह उच्यत **एतैर्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 16.22 16.22
 
@@ -41,7 +41,7 @@ One who has been 'released from these three' - from desire, wrath and greed whic
 श्रेयः प्रशस्तं; तच् च सङ्ग्रहाद् भगवद्-आनुकूल्यं, तद्-अनुप्रवेशात् सर्वस्य शास्त्रीयस्येत्य् अभिप्रायेणाऽऽह -- **मद्-आनुकूल्य** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मद्विपरीतज्ञानहेतुभिः विमुक्तः नर – one who is fully liberated from these causes of wrong knowledge about ME,
 
@@ -82,7 +82,7 @@ From there, he attains the supreme goal, which is Myself.
 इत्यादि-परामर्शाद् इह पर-गति-शब्द-निर्दिष्टः प्राप्य-पर्यवसान-भूमिः परम-पुरुष इत्याह -- **माम् एव परां गतिम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परां गतिम् – The goal to be attained culminates in attainment of Bhagavan. Hence bhashya is मामेव परमां गतिम्. Shruti says – सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम् – it is the end of the road which
 

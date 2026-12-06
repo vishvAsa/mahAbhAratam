@@ -16,7 +16,7 @@ title = "28 यथा नदीनाम्"
 दृष्टान्त-द्वयं श्लोक-द्वयेनोच्यते -- **यथे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नदीनां बहवः अम्बुवेगाः Many floods of rivers समुद्रमेव अभिमुखाः यथा द्रवन्ति the way they flow always towards an ocean, तथा in the same way अमी नरलोकवीराः these warriors of this world अभिविज्वलन्ति तव वक्त्राणि विशन्ति are entering into your mouths which are ablaze. पतङ्गाः Insects which fall into fire समृद्धवेगाः with increased speed प्रदीप्तज्वलनं नाशाय यथाविशन्ति the way they enter into burning fire to get destroyed, तथैव in the same way समृद्धवेगाः लोका अपि people of this world also with increased speed तव वक्त्राणि नाशाय विशन्ति enter you mouths to get destroyed.
 
@@ -50,7 +50,7 @@ These innumerable kings rush to their destruction in Your flaming mouths, even a
 सहसा विध्वंसनाय तु ज्वलनोदाहरणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एते राजलोका बहवो नदीनाम् अम्बुप्रवाहाः समुद्रम् इव – This collection of kings, just as the floods of rivers enter the ocean, प्रदीप्तज्वलनम् इव च शलभाः just as fire-flies fall into blazing fire, तव वक्त्राणि अभिविज्वलन्ति – blazing mouths of yours स्वयम् एव त्वरमाणा - by themselves being in great hurry
 

@@ -15,7 +15,7 @@ title = "07 ममैवांशो जीवलोके"
 इत्य् अत्र बद्धस्यापि स्व-विभूतित्वम् अनूद्य बद्ध-मुक्तादि-व्यवस्थापनं "**ममैवांश**" इत्यादिनोच्यत इत्य् अभिप्रायेणाह -- **इत्थम् उक्त-स्वरूप** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 जीवलोके In the world of bound selves, मम अंश एव one who is present as an inseparable attribute of mine and a mode सनातनः who is beginningless and eternal जीवभूतः and present is Jivatman, प्रकृतिस्थानि मनःषष्ठानि इन्द्रियाणि कर्षति attracts the six senses including the mind which exist in the body which is a modified state of prakruti.
 
@@ -35,7 +35,7 @@ title = "07 ममैवांशो जीवलोके"
 That self, whose nature has been described thus, though constituting an everlasting part of Myself, becomes the bound individual self in the world of life. Covered by ignorance in the form of beginningless Karma, It attracts to Itself the five senses and the mind, which are located in the bodies of gods, men etc., and which are particular transformations of Prakrti.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इत्थम् उक्तस्वरूपः सनातनो मम अंश एव सन् – Thus being of the ng of the nature as told, the eternal who exists as an inseparable attribute to ME being my body,
 
@@ -63,7 +63,7 @@ Their forms are – देवमनुष्यादि, जीवभूतः 
 Some parts of Myself (i.e., the selves), becoming free from ignorance (Avidya) in the aforesaid manner, remain in their own intrinsic nature.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कश्चि त् च पूर्वोक्तेन मार्गेण अस्या अविद्याया मुक्तः स्वेन रूपेण अवतिष्ठते – while there is another one who having got released from the cluches of ignorance through the means told earlier, stays in the form of his own essential nature,
 
@@ -82,7 +82,7 @@ Some parts of Myself (i.e., the selves), becoming free from ignorance (Avidya) i
 But the bound individual self is very much contracted in power and knowledge. The individual self is the lord of the senses and the mind in bodies, and forms a bound individual in combination with a particular transformation of the Prakrti through Karma. Thus Karma attracts the selves hither and thither according to its nature.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 जीवभूतः तु अतिसंकुचितज्ञानैश्वर्यः – This Jivatman having the wealth of the form of Jnana which is extremely contracted,
 

@@ -16,7 +16,7 @@ title = "12 श्रेयो हि"
 उक्तम् उपपादयति -- **श्रेयो हि** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अभ्यासात् Compared to the practice of repeated remembrance of Bhagavan without love ज्ञानं श्रेयः हि is not the knowledge of the form of realization of Self better? ज्ञानात् Compared to the knowledge of the realization of Self that is not yet fructified ध्यानं विशिष्यते contemplation of the nature of the Individual Self is better. ध्यानात् Compared to such contemplation on the nature of the Self which is not perfected कर्मफलत्यागः karmas performed with the renouncing of fruits is better. त्यागात् अनन्तरं शान्तिः After performance of karmas done with fruits renounced only peace of mind is achieved.
 
@@ -54,7 +54,7 @@ More than the practice of remembrance (of the Lord), which is difficult in the a
 व्यवहितोपायस्यापि सौकर्यातिशय-लक्षणम् अत्र हितत्वं, न तु मुख्यत्वादि-रूपम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत्यर्थप्रीतिविरहितात् कर्कशरूपात् स्मृत्यभ्यासात् अक्षरयाथात्म्यानुसंधानपूर्वकं तदापरोक्ष्यज्ञानम् एव आत्महितत्वे विशिष्यते – Compared to the practice of repeated contemplation of Bhagavan which seems harsh without extreme devotional love towards Lord, the knowledge of the realization of the nature of the Individual Self which follows the contemplation on the real nature of the Self is better for the good of the Self.
 
@@ -187,7 +187,7 @@ When the mind is at peace, perfect meditation on the self is possible. From medi
 तत्-तद्-अशक्ताधिकारि-विशेष-विषयत्वं सिद्धम् -- इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 श्रेयो हि ज्ञानमभ्यासात् – The अभ्यास told here is not the proper practice of the repeated contemplation of Bhagavan. Because compared to that the realization of the knowledge of the Self cannot be superior. So what is told here is that practiced by one who is not capable of doing that because he has not yet become an adhikari. Bhashya explains this as
 
@@ -255,7 +255,7 @@ ahankara and mamakara and so explained as साङ्कल्पिकयो�
 And for one practising the discipline for attaining the self (Jnana Yoga) without acisition of perfect tranillity of mind, disinterested activity (Karma Yoga), including in it meditation on the self, is the better path for the knowledge of the self. \[Thus the steps are performance of works without desire for fruits, eanimity of mind, meditation on the self, self-realisation, and devotion to the Lord.\] Now Sri Krsna enumerates the attributes reired of one intent on performance of disinterested activity:
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 निरहंकारः - देहात्माभिमानरहितः, - does not have the wrong notion of self in the body,
 

@@ -36,7 +36,7 @@ This person, who had wandered away from Yoga because of desire for whatever kind
 विषम-विपाक-समय-कर्म-मूल-सत्त्वोन्मेष-कृत-विवेकोदय-वशात् निरन्तर-भोग-प्रकर्षादि-वशाच् च वैतृष्ण्य-सम्भवः सौभरि-प्रभृति-वृत्तान्तेषु भाव्यः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कथम् अयं भविष्यति? इत्यत्राह -
 
@@ -83,7 +83,7 @@ Then, devoid of desire for these enjoyment, this person who has swerved from Yog
 अथवा **योगिनाम् एव कुले** -- \[6.42\]
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शुचीनां श्रीमतां - योगोपक्रम-योग्यानां कुले योगोपक्रमे भ्रष्टो योगमाहात्म्याद् जायते – शुचित्व and श्रीमत्व are useful to Yoga indirectly and directly. He will be born in the family of people who have the स्वभाव or quality which is favourable to starting Yoga and so are competent to start Yoga. This by itself is a great thing to happen. One cannot choose where to be born. But for a Yogi, the greatness of Yoga itself makes him be born in such a family. In this world, involving in the contemplation on
 

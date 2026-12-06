@@ -26,7 +26,7 @@ title = "12 परम् ब्रह्म"
 10.12 - 10.13 Arjuna said You are He whom the Srutis proclaim as the Supreme Brahman, the Supreme Light, the Supreme Sanctifier. Thus the Srutis assert: 'From whom all these beings are born, by whom, when born, they live and unto whom they go when they perish - desire to know that well. This is Brahman' (Tai. U., 3.1.1); 'He who knows Brahman attains the Highest' (Ibid., 2.1.1); and 'He who knows the Supreme Brahman becomes the Brahman' (Mun. U., 3.2.9).
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 10.12 10.12 10.12, 13, 13
 
@@ -86,7 +86,7 @@ Likewise He is the Supreme Light. The term 'Dhaman' connotes light. He is the Su
 देवोपास्यत्व-मुखेन ज्योतिषां ज्योतिष्ट्वेन च परत्वम् अर्थ-लब्धम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा परं धाम, धामशब्दो ज्योतिर्वचनः, परं ज्योतिः 'अथ यदतः परो दिव्यो ज्योतिर्दीप्यते' (छा. उ. 3-13
 
@@ -149,7 +149,7 @@ So also He is the Supreme Sanctifier: He makes the meditator bereft of all the i
 मध्ये तत्तद्-अर्थ-वैशद्यायावान्तर-वाक्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा च परमं पवित्रं - परमं पावनं; स्मर्तुः अशेषकल्मषाश्लेषकरं विनाशकं च – In the same way परमं पवित्रम् is also about you only. That means that which is most p about you only. That means that which is most pure. Means one who makes sure that the evils ure. Means one who makes sure that the evils that may happen in future do not touch and the evils which exist already get destroyed for one who thinks of HIM.
 
@@ -246,7 +246,7 @@ Sages are those who know in reality the higher truth (the Supreme Brahman), and 
 इति श्रुतिः सूचिता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ऋषयः च सर्वे परावरतत्त्वयाथात्म्यविदः त्वाम् एव शाश्वतं दिव्यं पुरुषम् आदिदेवम् अजं विभुम् आहुः । तथा एव देवार्षिः नारदः असितो देवलो व्यासः च – सर्वे ऋषयः - All the Rushis – indicates that they all opine the same way – एकाभिप्राय is present among them.
 
@@ -366,7 +366,7 @@ So also divine sage Narada, Asita, Devala and Vyasa declare: 'This Narayana, Lor
 प्रकरण-विशेषेण तदाश्रित-स्थान-प्रशंसनं वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं सकलेतरविसजातीयं भगवदसाधारणं शृण्वतां निरतिशया निरतिशयानन्दजनकं कल्याणगुणगणयोगं तदैश्वर्यवितति च श्रुत्वा तद्विस्तारं श्रोतुकामः अर्जुन उवाच –
 
@@ -479,7 +479,7 @@ And you yourself say so in the passage beginning with 'Earth, water, fire, ether
 "भूमिर् आपः" \[7।4\] इत्यादिषु सर्व-शेषित्वं सर्व-कारणत्वं सर्व-शरीरित्वम् इत्यादिकम् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इत्यादिना, ', 'अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते' (10 ' (10-8) इत्यन्तेन ।  
 परं ब्रह्मब्र ह्म परं धाम परमं पवित्रम् इति यं श्रुतयो वदन्ति स हि भवान् – You are the one extolled as परंब्रह्म, परंधाम, परमंपवित्रम् etc by shrutis.

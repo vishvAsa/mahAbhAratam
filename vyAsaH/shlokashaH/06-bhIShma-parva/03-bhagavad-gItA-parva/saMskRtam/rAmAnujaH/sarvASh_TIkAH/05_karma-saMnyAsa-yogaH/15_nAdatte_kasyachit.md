@@ -47,7 +47,7 @@ Because, It, the Atman is 'all-pervading', i.e., is not limited to particular ar
 तद् एवं कार्याभावौपयिक-हेत्व्-अभाव-प्रतिपादन-परो विभु-शब्द इत्य् अभिप्रायेणाह -- **यतो ऽयम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विभुः This Jivatman who is present in several places and thus pervading कस्यचित्पापं नादत्ते does not receive anyone’s sin. सुकृतं न चैव Does not receive anyone’s virtues as well. ज्ञानम् The attributive consciousness of the Self अज्ञानेन आवृतम् is covered by ignorance. तेन जन्तवः मुह्य न्ति By that all beings are confused.
 
@@ -131,7 +131,7 @@ The Atman's knowledge is enveloped, i.e., contracted by preceding Karmas which a
 आत्मनि प्रतिषिद्धस्येष्टानिष्टाचरणस्यान्य-हेतुताम् आह -- **वासनात** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अविद्या कर्म संज्ञान्या तृतीया शक्तिरिष्यते । यया क्षेत्रज्ञशक्तिस्सा वेष्टिता नृप सर्वगा । संसारतापानखिलान् अवाप्नोत्यतिसंततान् । तया तिरोहितत्वाच्च शक्तिः क्षेत्रज्ञसंज्ञिता । सर्वभूतेषु भूपाल तारतम्येन वर्तते । (वि. 6-8-61-63). Three शक्तिs are told for Lord – मुक्तs who are in their स्वरूप, क्षेत्रज्ञs or बद्धs who are associated with प्रकृति and अविद्या. The bound selves are covered by avidyaa and suffer all the difficulties in their births. Because their धर्मभूतज्ञान is covered by avidya, they are performing karmas of varying degrees in all the beings.
 

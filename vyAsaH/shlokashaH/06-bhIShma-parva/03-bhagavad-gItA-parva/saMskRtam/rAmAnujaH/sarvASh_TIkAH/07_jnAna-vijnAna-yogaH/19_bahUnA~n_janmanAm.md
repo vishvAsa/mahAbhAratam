@@ -18,7 +18,7 @@ title = "19 बहूनाञ् जन्मनामन्ते"
 इति भगवच्-छास्त्रं, "जन्मान्तर-सहस्रेषु" (पां॰ गी॰ 4) इत्यादिकां स्मृतिं चानुसन्दधान आह -- **नाल्पे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ‘, ‘
 
@@ -49,7 +49,7 @@ Further after passing through innumerable auspicious births, one gets the knowle
 ईदृश-ज्ञानवत्त्वम् एवम्भूत-विशिष्ट-प्रपत्तौ हेतुर् इति दर्शयितुं, ज्ञानवतोऽनेक-जन्म-भ्रम-व्युदासाय च **ज्ञानवान् भूत्वे**त्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अपि तु बहूनां जन्मनां - पुण्यजन्मनाम् अन्ते – अवसाने, - But at the end of many many births, meaning virtuous births.
 
@@ -85,7 +85,7 @@ Conseent to this knowledge he resorts to Me, i.e., meditates on Me, realising, '
 प्रपत्तेर् अत्रोपासनाङ्गत्वाद् आह -- **माम् उपास्त** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वासुदेव एव मम परमप्राप्यं प्रा प्रापकं च, अन्यदपि यन्मनोरथवर्ति स एव मम तत् सर्वम् इति मां यः प्रपद्यते - माम् उपास्ते; - फ़्फ़्फ़्फ़्Vasudeva is only the ultimate means and goal too for me, such a Jnani thinks. Anyother desire which exists in my mind is also Vasudeva only. With this knowledge one who surrenders unto ME, meaning one who worships/meditates on ME,
 
@@ -109,7 +109,7 @@ Such a great-souled person, i.e., great-minded man is hard to find. It is very h
 फलान्तर-परस्यापि भगवद्-उपासकस्य दुर्लभत्वात् तद्-व्यवच्छेदाय सु-शब्द इति दर्शयितुं **दुर्लभतर** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स महात्मा - महामनाः सुदुर्लभः दुर्लभतरः लोके । '। '। '। 'वासुदेवः सर्वम्' इत्यस्य अयम् एव अर्थः ।– Such a Jnani is endowed with great mind and in this world it is very difficult to find such a one. This is the e. This is the meaning of वासुदेवः सर्वम्’. ’. ’.
 
@@ -141,7 +141,7 @@ This is the only meaning of the statement that 'Vasudeva is all,' because of the
 प्रकरण-विरुद्धः प्रकरणानुपयुक्तो वाऽर्थः प्रकरण-विशेष-सिद्धोपयुक्ततमार्थे जागरूकेऽनादरणीय इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'प्रियो हि ज्ञानिनोऽत्यर्थमहम्' (7 ' (7-17) 'आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम्' (7 ' (7-18) इति प्रक्रमात् ।ज्ञानवान् च अयम् उक्तलक्षण एव, अस्य एव पूर्वोक्तज्ञानित्वात्, - Because the teaching started as ‘I am most dear to a Jnani’ and ‘Such a Jnani is always associated with ME and thinks ME as the most coveted utmost goal to be attained’. So one who was told such is only a ज्ञानवान्. Because one told here. Because one told here is the same knowledgeable one told earlier.
 
@@ -171,7 +171,7 @@ It is so, also because that Jnanin whose traits are given here, possesses the sa
 यद् वा पूर्वोक्त-ज्ञानित्वाद् इत्य् एक-भक्तित्वादिकं विवक्षितं, **भूमिर् आप** इत्यादिना हेत्व्-अन्तरोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 And such a Jnanai is very rare. After many many meritorious births only one becomes a Jnani. are. After many many meritorious births only one becomes a Jnani. It is said ये जन्मकोटिभिः सिद्धाः तेषाम् अन्तेऽत्र संस्थितिः - those who have becomes siddhas after crores of births get to become Jnanis. Janma Kotibhi: - that is why it is said न अल्पसंख्या संख्यातानां पुण्यजन्मनां फलमिदं........ Incidentally this sloka is also quoted at the very end (can say last sentence before सर्वं समञ्जसम्) of SriBhashya by Bhashyakarar to end the commentary extolling a Jnani who attains Bhagavan. Now again the greatness of Jnani is going to be told by telling why such a one is rare.
 
@@ -210,7 +210,7 @@ For, it has been said that the two Prakrtis, the animate and the inanimate, have
 स्व-रूप-स्थित्यादि-तादधीन्यं "मयि सर्वम्" (7।7), "रसोऽहम्" (7।8) इत्यादिषु व्यक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'भूमिरापः' इति ति आरभ्य 'अहङ्कार इतीयं मे भिन्ना प्रकृतिरष्टधा । अपरेयमितस्त्वन्यां प्रकृति विद्धि मे पराम् ॥ जीवभूताम्' (7-4, 4, 4,5) इति हि चेतनाचेतनस्य प्रकृतिद्वयस्य परमपुरुष-शेषतैकरसता उक्ता; - The aspect of observing subservicence to the Paramapurusha is only joy to both the two oth the two प्रकृतिs which are चेतन or
 
@@ -250,7 +250,7 @@ Therefore the knower of this truth alone is here spoken of as a man of knowledge
 **स एवे**ति वासुदेव-शेषतैक-रसोऽहम् इत्यादिनोक्त-लक्षण एवेत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 This does not say mere births because no where it is said that such exquisite knowledge arises from mere births. If it was possible, everyone would have been
 

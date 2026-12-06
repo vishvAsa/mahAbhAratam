@@ -18,7 +18,7 @@ Deluded persons are those who lack correct understanding.
 अहित-प्रवृत्ति-हेतु-भूत-मूढत्वम् अहितेष्व् एव हितत्व-भ्रम इत्य् अभिप्रायेणाऽऽह -- **अविवेकिन** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.19 17.19
 
@@ -56,7 +56,7 @@ That austerity which is practised from deluded notion, viz., from the obstinate 
 > उपपत्तिम् अवस्थां च ज्ञात्वा शौचं समाचरेत् इत्यादि।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परस्य उत्सादनार्थं च यत् क्रियते, तत् तामसम् उदाहृतम् ।  
 मूढाः – अविवेकिनः, मूढग्राहेण - मूढैः कृतेन अभिनिवेशेन आत्मनः शक्त्यादिकम् अपरीक्ष्य आत्मपीडया यत् तपः क्रियते - मूढाः means those who lack viveka or discriminatory knowledge. मूढग्राहेण – means with the wrong notion of the deluded ones, performing tapas torturing oneself without understanding one’s own capabilities, whatever tapas is performed,

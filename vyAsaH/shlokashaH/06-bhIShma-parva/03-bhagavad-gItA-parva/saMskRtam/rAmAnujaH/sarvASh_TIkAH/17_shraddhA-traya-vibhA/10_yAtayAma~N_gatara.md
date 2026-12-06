@@ -13,7 +13,7 @@ title = "10 यातयामङ् गतरसम्"
 ॥17.10॥ सात्त्विक-राजसाहारयोर् गुण-कार्य-कथने ऽपि तामसे गुण-मात्र-कथनम् अदूर-विप्रकर्षेण राजस-समान-कार्यत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.10 17.10
 
@@ -39,7 +39,7 @@ Stale (Yatayamam) means that food which has lost its original state, being kept 
 तदपि **चिर-कालावस्थितम्** इत्य् अनेनार्थ-सिद्धम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यातयामं - चि चिरकालावस्थितम्, - Food that has been kept for many days and so has gone bad - stale food.
 
@@ -67,7 +67,7 @@ Tasteless (Gatarasam) means that which has lost its natural taste.
 एतेन **गतरस**-शब्देन निर्वीर्यस्योक्ततया "यातयामं मन्द-पक्वम्" इति व्याख्या निरस्ता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 गतरसं - त्यक्तस्वाभाविकरसम्, - Food which has lost its natural taste.
 
@@ -91,7 +91,7 @@ Putrid (Puti) means emitting a bad smell.
 तथाप्य् अत्र द्रव्य-विशेषोपादान-प्रकरणाभावाद् गुणादि-मुखेन सर्वाहारोपलक्षण-प्रकरणाच् चात्र पूति-शब्देन हेयतया लोक-शास्त्र-प्रसिद्ध-गुण-विवक्षामाह -- **दुर्गन्धोपेतम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पूति - दुर्गन्धोपेतम्, - Food which is smelling bad.
 
@@ -117,7 +117,7 @@ Decayed (Paryusitam) means aciring a rancidity by lapse of time.
 एतेन **यातयाम**-शब्दो ऽत्र रसान्तरापत्ति-रहित-कालातिक्रम-मात्र-दुष्ट-विषय इति दर्शितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पर्युषितं - कालातिपत्त्या रसान्तरापन्नम्, - Food which has been kept beyond allowed time limit and hence is tasting different.
 
@@ -235,7 +235,7 @@ Refuse (Ucchistam) means the food that has remained over after being partaken by
 तत्रोनत्वाद्य्-अवस्थायाम् आचार्योच्छिष्टस्यापवित्रत्वं प्रसक्तं; तत्र यद्य् अनन्यत्व-स्थैर्य-व्यञ्जन-सङ्कीर्तनं स्यात्, तदा तद्-उच्छिष्टम् अपवित्रं न भवतीति; अनन्यत्व-भङ्गे ह्य् आचार्यस्यापि सर्वथा वर्जनं तत्रैवाम्नातम् इत्य् अलम् अतिप्रसङ्गेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उच्छिष्टं - गुर्वादिभ्यः अन्येषां भुक्तशिष्टम्, - Food left over after being consumed by those other than Guru and such others.
 
@@ -283,7 +283,7 @@ Unclean (Amedhyam) is that which is not fit for offering in sacrifice or worship
 एतेन सात्त्वतादि-शास्त्रेषु "नानिवेद्य हरेः किञ्चित् समश्नीयात् तु पावनम्" इत्यादिकम् अप्य् अत्रानुसंहितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अमेध्यम् - अयज्ञार्हम्, अयज्ञशिष्टम् इत्यर्थः, - amedhya means that which is not fit for use in sacrifices.
 
@@ -303,7 +303,7 @@ That means that which is impure due to not being offered to Bhagavan.
 Foods of this kind which promote the growth of Tamas are dear to those who are characterised by Tamas.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवविधं तमोमयं भोजनं तामसप्रियं भवति – These kinds of food are liked by people of taamasa svabhaava.
 
@@ -345,7 +345,7 @@ Tamasik food promotes further increase of Tamas.
 **पुनश् च तमसो वर्धनम्** इति -- पूर्ववत्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पुन पुनश्च तमसो वर्धनम् – Again this increases the taamasa guna.
 

@@ -22,7 +22,7 @@ Of Saman hymns, I am the Brhatsaman.
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 10.35 0.35
 
@@ -69,7 +69,7 @@ Of seasons, I am the season of flowers (spring).
 "वसन्ते वसन्ते ज्योतिषा यजेत", "वसन्ते दीक्षयेद् विप्रं ग्रीष्मे राजन्यम् एव च" इत्यादिभिश्च।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 छन्दसां गायत्री अहम् – Gayatri is hailed as छन्दसां माता. That is the excellence of this meter. In बह्वृचोपनिषत् it is said अग्रं वै छन्दसां गायत्री. मार्गशीर्षः - This is the month during which the clouds are formed and that is its excellence. Also because Kashava who is the presiding deity - अधिदेवता of that month is the first among the अधिदेवताs of the twelve months. कुसुमाकरः वसन्तः – The वसन्तऋतु or spring season is well known for bringing happiness to all beings. It is also the season which is prescribed to be the best time for performing ज्योतिष्टोम याग as said वसन्ते ज्योतिषा यजेत.
 

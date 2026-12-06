@@ -20,7 +20,7 @@ title = "23 गतसङ्गस्य मुक्तस्य"
 **गतसङ्गस्येति** श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानावस्थितचेतसः One who has his mind steadfast in the Self गतसङ्गस्य and due to that not having any attachment to anything else मुक्तस्य one who has got rid of all ownership यज्ञाय आचरतः who is performing only for purposes of Yajna कर्म समग्रं प्रविलीयते karma of yore will get destroyed completely.
 
@@ -64,7 +64,7 @@ Of a person whose attachment to all objects is gone because of his mind being es
 धातोर् अश्लेषे कारणापत्तौ च प्रयोगात् तद्-व्युदासाय **क्षीयत** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मविषयज्ञानावस्थितमनस्त्वेन – Due to giving up attachment etc consciously, such a person’s mind will be firmly established in the contemplation of the knowledge of the Self. So now there will be no need to control it any more.
 

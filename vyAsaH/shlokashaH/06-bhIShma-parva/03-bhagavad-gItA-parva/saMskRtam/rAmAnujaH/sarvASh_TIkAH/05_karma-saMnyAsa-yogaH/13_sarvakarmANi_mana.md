@@ -46,7 +46,7 @@ The embodied self who is self-controlled, renounces all actions to the city of n
 देहात्मनो विवेकस्य प्रदर्शनार्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ देहाकारपरिणतायां प्रकृतौ कर्तृत्वसंन्यास उच्यते – From now on one should reflect having attributed the doership to प्रकृति or matter which has modified into the body.
 
@@ -87,7 +87,7 @@ The doership which is present with respect to karmas is due to the association w
 तन्-निवृत्तौ च देह एव पुर-स्थानीयो भवतीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सुखम् आस्ते – Means not having the grief which comes due to कर्तृत्वाभिमान - the selfish feeling of doership etc. Without the selfish feeling that ‘I am doing’ or ‘I am making it to act’ etc. The body is compared to a city; senses are the citizens; paramatma is the Supreme Ruler –
 

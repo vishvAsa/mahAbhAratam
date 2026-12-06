@@ -13,7 +13,7 @@ title = "24 तस्माच्छास्त्रम्"
 ॥16.24॥ अध्यायोक्तं सर्वम् एतद्-अर्थम् इत्य् अभिप्रायेणानुशिष्यते -- **तस्माच् छास्त्रम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 16.24 16.24
 
@@ -38,7 +38,7 @@ Hence, the Sastra is to be the only authority for you in determining what should
 उपादानम् अत्र यथा-शास्त्रं मनसा स्वीकरणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्मात् कार्यकार्यव्यवस्थितौ - उपादेयानुपादेयव्यवस्थायां – For that reason, while deciding what is to be accepted and what is not to be accepted,
 
@@ -82,7 +82,7 @@ You should know, i.e., understand, neither more nor less than what constitutes t
 अत्र **अवबोधयन्तीत्य्** अनेनाज्ञात-ज्ञापन-रूप-विधान-शब्दार्थो विवृतः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 धर्मशास्त्रेतिहासपुराणाद्युपबृंहिता वेदा – Vedas which are supplemented by dharmashastra, itihasa, purana and others,
 
@@ -128,7 +128,7 @@ You should perform them; you should accept them alone.
 इति कवितार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु भगवद्-रामानुज-विरचित-श्रीमद्-गीता-भाष्य-टीकायां तात्पर्य-चन्द्रिकायां षोडशोऽध्यायः॥16॥
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्तुं त्वम् अर्हसि तद् एव उपादातुम् अर्हसि – you should accept and perform them only.
 

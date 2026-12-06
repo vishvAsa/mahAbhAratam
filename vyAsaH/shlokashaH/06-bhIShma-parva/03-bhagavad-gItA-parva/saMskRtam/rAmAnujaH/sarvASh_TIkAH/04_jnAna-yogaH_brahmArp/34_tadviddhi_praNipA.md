@@ -13,7 +13,7 @@ title = "34 तद्विद्धि प्रणिपातेन"
 ॥4.34॥ उपदिष्टम् एव ज्ञानं तत्-तद्-विपाक-दशायां प्रति-क्षण-वैशद्याय पुनः पुनर् ज्ञानिभ्यः श्रोतव्यम् इत्य् उच्यते **तद् विद्धि** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत् That knowledge of the nature of the Atman or Self, प्रणिपातेन परिप्रश्नेन सेवया विद्धि know by prostrating to an Acharya, by asking relevant questions and serving the Guru. तत्त्वदर्शिनः ज्ञानिनः The knowledgeable masters who have realized the realities ते ज्ञानम् उपदेक्ष्यन्ति will teach you that knowledge.
 
@@ -77,7 +77,7 @@ So engaged in appropriate actions, you can learn, according to the maturity of y
 **ज्ञानिनः** -- अहं वा अन्यो वेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 काले प्रणिपात-परिप्रश्न-सेवादिभिः विशदाकारं ज्ञानिभ्यो विद्धि – All three aspects as told, prostrating at the feet of the Guru, enquiring with the right relevant questions and serving have to be done.
 
@@ -119,7 +119,7 @@ The wise are those who have immediate apprehension (or vision) of the true natur
 **सेवा** तु भक्तिश् चिरानुवर्तनं वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 साक्षात्कृतात्मस्वरूपाः तु ज्ञानिनः प्रणिपातादिभिः सेविताः ज्ञानबुभुत्सया परितः पृच्छतः तव आशयम् आलक्ष्य ज्ञानम् उपदेक्ष्यन्ति – Krishna says ज्ञानिनः - so either I or someone else. I will teach myself directly or some
 

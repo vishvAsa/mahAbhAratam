@@ -17,7 +17,7 @@ title = "18 उदाराः सर्व"
 तद्-एकोपायत्वस्य साधारण्यम् "माम् एवोपासत" इत्यनेन दर्शितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एते सर्वे All these four types of devotees of Lord उदारा एव are generous only. ज्ञानी तु But a ज्ञानि is आत्मैव my very Self मे मतम् that is my opinion or sidhanta. हि For the reason that सः he युक्तात्मा having fixed his mind on ME only मामेव अनुत्तमां गतिम् आस्थितः he has taken refuge in ME as the most coveted, utmost goal to be attained.
 
@@ -43,7 +43,7 @@ Because they worship Me alone, all these are generous i.e., benefactors.
 प्रसिद्ध्य्-अनुरोधेनाह **वदान्या** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वे एव एते माम् एव उपासते इति उदाराः - वदान्याः - The meanings of the previous sloka is again established firmly in this sloka as उदाराः सर्व एवैते. By telling that I am most dear to a ज्ञानि, it is also to be understood that HE is also little bit dear to others. That is explained as उदारा; सर्व एवैते.
 
@@ -111,7 +111,7 @@ But I deem the man of knowledge to be My very self. I consider Myself as dependi
 सावधारणो ऽयम् आत्मत्वारोपः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानी तु आत्मा एव मे मतं - तदायत्तात्मधारणः अहम् इति मन्ये - All these worship ME only. So they are
 
@@ -182,7 +182,7 @@ Because this person considers Me to be the highest and finds it impossible to su
 प्राप्यम् इति गति-शब्दोऽत्र गन्तव्य-परः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कस्माद् एवं? यस्माद् अयं मया विना आत्मधारणासंभावनया माम् एव अनुत्तमं प्राप्यम् आस्थितः । अतः तेन विना मम अपि आत्मधारणं न संभवति । ततो मम आत्मा हि सः - For what reason is he my Self? Because he has taken refuge in ME as the most coveted goal to be attained knowing well that he cannot even exist without ME. For that reason only without him I also cannot support myself. Then it is clear that he is my Self.
 

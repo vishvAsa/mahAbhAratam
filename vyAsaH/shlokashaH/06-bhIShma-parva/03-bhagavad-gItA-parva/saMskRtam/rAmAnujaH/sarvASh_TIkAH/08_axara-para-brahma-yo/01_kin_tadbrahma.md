@@ -35,7 +35,7 @@ What are Adhibuta and Adhidaiva, which should be known by the aspirants for weal
 "**अधियज्ञः**" इति श्लोकस् त्व् अर्थ-स्वभावात् त्रयाणां साधारण इति विविनक्ति -- **जरा-मरणेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अर्जुन उवाच
 

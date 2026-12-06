@@ -14,7 +14,7 @@ title = "23 तत्सदिति निर्देशो"
 उक्त-समस्त-लक्षण-परतयोत्तरम् अवतारयति -- **एवम्** इत्यादिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.23 17.23
 
@@ -81,7 +81,7 @@ Here Brahman means the Veda. It is the secondary meaning of the expression, espe
 एतद् एव विवृणोति -- **वैदिकम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं वैदिकानां यज्ञतपोदानानां सत्त्वादिगुणभेदेन भेद उक्तः । इदानीं तस्य एव वैदिकस्य यज्ञादेः प्रणवसंयोगेन तत्सच्छब्दव्य पदेश्यतया च लक्षणम् उच्यते –
 
@@ -121,7 +121,7 @@ The connection of Om is that it should be invariably used at the commencement of
 त्रयाणाम् अन्वय-प्रकारे ऽवान्तर-भेदं वक्ष्यमाणम् उपक्षिपति -- **ओम् इति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वैदिकं – यज्ञादिकम्; यज्ञादिकं कर्म 'ॐतत् सत्' इति शब्दान्वितं भवति – Vaidika karma – those enjoined by the Veda get associated with the words Om, Tat and Sat.
 
@@ -149,7 +149,7 @@ The Brahmanas are those who are to preserve Vedic study as also the Vedas and th
 "ब्रह्मवादिनाम्" +++(शेषो ऽग्रिम-श्लोके)+++
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तेन त्रिविधेन शब्देन अन्विता ब्राह्मणा वेदान्वयिनः त्रैवर्णिकाःत्रै वर्णिकाः वेदाः च यज्ञाः च – Associated with these words are Braahmanaas, Vedas and also Yajnas. Braahmanaas means those belonging to three classes of brahmana, kshatriya and vaishya who have vedaadhikaara.
 

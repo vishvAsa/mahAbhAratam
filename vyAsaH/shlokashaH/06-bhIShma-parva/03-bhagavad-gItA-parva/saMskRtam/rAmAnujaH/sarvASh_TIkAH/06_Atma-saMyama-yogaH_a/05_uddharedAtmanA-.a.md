@@ -31,7 +31,7 @@ title = "05 उद्धरेदात्मनाऽऽत्मानन्"
 **उद्धरेत्** योगारूढतापादनेन संसार-समुद्राद् उत्तारयेत्, न पुनर् अधो नयेद् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद् एव आह-
 
@@ -64,7 +64,7 @@ o grief. आत्मैव हि – meaning the mind only is a dear friend or
 अन्ये च रिपव आत्म-प्रवृत्ति-मूला इत्य् अवधारणाभिप्रायः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मा एव - मन एव हि आत्मनो बन्धुः, तद् एव आत्मनो रिपुः - The same mind is responsible for uplifting or sinking low is explained as आत्मैव बन्धुः, आत्मैव रिपुः. Other relatives are opposed to the path of liberation and so are not at all relatives. Mind only is the real relative and not anyone else. Other enemies also cause one’s mind to act. So mind only is the real enemy when it is going after sense experiences.
 

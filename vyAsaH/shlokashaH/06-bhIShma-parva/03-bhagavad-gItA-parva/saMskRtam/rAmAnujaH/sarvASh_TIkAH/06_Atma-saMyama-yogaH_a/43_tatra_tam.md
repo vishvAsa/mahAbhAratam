@@ -13,7 +13,7 @@ title = "43 तत्र तम्"
 ॥6.43॥ ततः किम् आयातम् अपवर्गस्य, पूर्व-देहारब्धस्य योगस्य शिथिलत्वाद् योगि-कुल-जन्म-मात्रस्य च मोक्ष-हेतुत्वाभावाद् इत्य् अत्रोत्तरं -- **तत्र तम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 43, Sloka 44 – first half
 
@@ -38,7 +38,7 @@ There, in that existence, he regains the mental disposition for Yoga that he had
 पूर्व-देहे संस्कार-हेतु-बुद्धेर् अपि सद्भावात् तद्-व्यवच्छेदाय **तम्** इत्य् उक्तम् इत्याह -- **योग-विषयम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततः सुप्तप्रबुद्धवद् भूयः संसिद्धौ यतते – Then he will wake up as though from sleep and will put great effort to attain perfection of Yoga.
 
@@ -75,7 +75,7 @@ Like one awakened from sleep, he strives again from where he had left before att
 **संसिद्धौ** इत्य् अत्रोपसर्गाभिप्रेतम् आह -- **यथे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततः सुप्तप्रबुद्धवद् भूयः संसिद्धौ यतते – ततः means due to that योगविषय बुद्धिसंयोग. The Bhashya सुप्तप्रबुद्धवत् is very significant. We normally do not perceive the संस्कार which has come from previous births and so if a doubt arises how it is possible to get the knowledge of Yoga from previous birth, it is answered as – just like one who has woken up from sleep. Before sleep whatever one was involved in, one would continue after waking up. There is no loss of memory or experience or knowledge there. In a similar way, because a Yogi who has involved in a virtuous act, would not lose the knowledge gained in previous birth.
 

@@ -14,7 +14,7 @@ title = "14 सततङ् कीर्तयन्तो"
 कीर्तनादीनां त्रयाणां वाङ्-मनः-काय-कर्म-रूपतां तेषाम् एव प्रकरणान्तरेषु सिद्धं प्रकारं **सततम्** इत्य् अस्य च कीर्तन-यतन-नमस्कार-नित्ययुक्तत्वोपासनेष्व् अविशेषेणान्वयम् आह -- **अत्यर्थेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.14 9.14
 
@@ -38,7 +38,7 @@ Because of My being very dear to them, they are unable to find support for their
 क्षणे महा-पृथिव्यादिवत् कल्पिते ऽप्य् अस्य चरमावयवतया कल्पितो ऽंशः **क्षणाणु-मात्रे ऽपीत्य्** उक्तः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत्यर्थ मत्प्रियत्वेन मत्कीर्तन-यतन-नमस्कारैः विना क्षणाणुमात्रे अपि आत्मधारणम् अलभमानाः मद्गुणविशेषवाचीनि मन्नामानि स्मृत्वा पुलकाञ्चित काञ्चितसर्वाङ्गाः, हर्षगद्गदकण्ठाः नारायण-कृष्ण-वासुदेव-इत्ये इत्येवमादीनि सततं कीर्तयन्तः तथा एव
 
@@ -81,7 +81,7 @@ Remembering My names connotative of My special attributes, they cry out My names
 रहसि जन-सन्निधौ +++(मूलपाठे 'जन्म-सन्निधौ')+++ च व्रीडादि-राहित्यम् अपि **सतत**-शब्देन व्यञ्जितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मद्गुणविशेषवाचीनि मन्नामानि स्मृत्वा पुलकाञ्चितसर्वाङ्गाः – remembering my names which ng my names which show my special attributes they get horripilations in every part of their body,
 
@@ -157,7 +157,7 @@ They prostrate themselves on the earth like a stick, indifferent to dust, mud an
 इत्य् उक्तो ऽष्टाङ्ग-प्रणामः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भक्तिभारावनमित-मनोबुद्ध्यभिमान-पदद्वय-करद्वय-शिरोभिः अष्टाङ्गैः अचिन्तित पांसुकर्दम-शर्करादिके धरातले दण्डवत् प्रणिपतन्तः, - The word भक्तिभारावनमित shows that the प्रणाम done is motivated by love. Head and body bows out of devotion. This is not because of any injunction but due to excessive love. While prostrating with such devotion or love, one should fall unmindful of what is on ground just as a staff falls flat.
 
@@ -180,7 +180,7 @@ Aspiring for eternal communion with Me, desiring eternal union with Me, they wor
 "दास-भूताः" [पं.रा.] इत्याद्य्-उक्त-स्वरूपानुरूपेण नित्य-योगं विशिनष्टि -- **आत्मवन्तो मद्-दास्य-व्यवसायिन** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सततं मां नित्ययुक्ताः नित्ययोगं काङ्क्षमाणा आत्मान्तं मद्दास्यव्यवसायिनः उपासते – Meaning of नित्य्युक्ताः is not that they are already established in eternal union but they desire to be in eternal communion with Lord. The pratyaya क्त is in आशंसार्थ – so bhashya is नित्ययोगं काङ्क्षमाणाः. Attaining the state of servitude to Bhagavan for ever यावदात्मभावि – that is the specialty of that नित्ययोग – and they have their mind firmly established in it is explained in bhashya. Sloka
 

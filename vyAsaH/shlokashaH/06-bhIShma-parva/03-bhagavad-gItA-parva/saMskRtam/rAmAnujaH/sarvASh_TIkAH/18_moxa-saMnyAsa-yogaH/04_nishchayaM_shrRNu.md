@@ -20,7 +20,7 @@ title = "04 निश्चयं शृणु"
 **मत्तः** भ्रमादि-दोष-रहिताद् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.4 18.4
 
@@ -60,7 +60,7 @@ Tyaga has been described by Me in respect of actions prescribed by the scripture
 अत्र निष्फलानुष्ठान--स्वरूप-त्यागं साङ्ख्य-मत-शङ्कां च प्रतिक्षेप्तुं त्रयाणां स्वरूपं विविनक्ति -- **कर्म-जन्यम्** इत्यादिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्यागः क्रियमाणेषु एव वैदिकेषु कर्मसु – tyaaga in respect of vaidika karmas which are performed,
 
@@ -92,7 +92,7 @@ Sloka
 The renunciation of fruits consists in the following manner. 'Heaven and such other results arising from acts do not belong to Me.'
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्मजन्यं स्वर्गादिकं फलं मम न स्याद् इति फलत्यागः – Renunciation of fruits is thinking that ‘Fruits such as svarga and others that arise from karmas are not mine’.
 
@@ -114,7 +114,7 @@ Renunciation of acts is complete abandonment of the sense of possession in regar
 स्वकीय-प्रीति-साधनतया स्वार्थम् एव भगवान् प्रवर्तयतीति हि मुमुक्षोर् अनुसन्धानम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Renunciation pertaining to ka karma is ‘giving up the idea of selfishness of the nature of thinking that this karma rma is ‘giving up the idea of selfishness of the nature of thinking that this karma is mine being the means to attain fruits that belong to me’.
 
@@ -136,7 +136,7 @@ Renunciation referring to agency is the renunciation of agency of oneself by asc
 कर्तृत्व-त्यागस् त्व् अनेक-कर्तृके पर-प्रयुक्त--स्वात्म-कर्तृकत्वानुसन्धानम् इत्य् उत्तरत्र विशोधयिष्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Renunciation pertaining to doership is giving up the idea of doership of Self by attributing the doership to Sarveshvara.
 

@@ -13,7 +13,7 @@ title = "26 यतो यतो"
 ॥6.26॥ पूर्वोक्तम् एव दुर्ग्रहत्व-द्योतनायावधान-विधानाय च प्रपञ्चयति -- **यतो यत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अस्थिरं Not focusing steady on the Self चञ्चलं मनः the mind which is by nature fickle or wavering यतः यतः निश्च रति in whichever way wanders out desiring contact with sense objects ततः ततः from those sense objects एतत् नियम्य controlling this mind आत्मन्येव वशं नयेत् one should make it stay focused on the Self only.
 
@@ -48,7 +48,7 @@ Wherever the mind, on account of its fickle and unsteady nature, wanders, becaus
 सम्भवन्ति ह्य् अतर्कितोपनता विषय-सन्निधान-तत्-कीर्तनादयो विषय-प्रावण्य-हेतवः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 चलस्वभावतया आत्मनि अस्थिरं मनः – There is no पुनरुक्ति or repetition in words अस्थिर and चञ्चल is shown in bhashya. चञ्चल is the nature of the mind and due to that it is अस्थिर. It is not able to stay fixed on one object as by nature it is wavering.
 
@@ -74,7 +74,7 @@ he should, subduing the mind everywhere with effort, bring it under control in o
 सुख-भावनया वशी-करणं शक्यम् इत्य् उच्यते -- **अतिशयित-सुख-भावनयेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 बहिः निश्च रति, ततः ततो यत्नेन मनो नियम्य – The word यत्नेन is very important. Bhashyakarar says one has to put effort to control the mind.
 

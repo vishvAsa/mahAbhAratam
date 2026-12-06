@@ -19,7 +19,7 @@ I am also death which snatches away the life of all.
 प्रलये सर्व-संहर्तेश्वर इह मृत्युर् इति कैश्चिद् उक्तं मन्दम्; "भूतानाम् अन्त एव च" \[10।20\] इत्य् उक्तत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वहरः मृत्युः अहं I am Mrutyu who snatches everyone’s life. भविष्यताम् उद्भवश्च
 
@@ -70,7 +70,7 @@ Of women (i.e., of goddesses who are the powers of the Lord) I am prosperity (Sr
 अन्यत्र तु तत्-तद्-अभिमान-विशेषात् तत्-तच्-छब्दः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वप्राणहरः मृत्युः च अहम् – Mrutyu is a specific purusha who is responsible to take away the life of beings as per the orders of Yama. About Yama who punishes according to Karmas it has
 

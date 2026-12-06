@@ -60,7 +60,7 @@ One whose mind is fixed in Yoga has the experience of the sameness of the nature
 स्व-पर्यायत्व-द्योतनाय **स्वात्म**-शब्दः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ योगविपाकदशा चतुष्प्रकारा उच्यते –
 
@@ -125,7 +125,7 @@ When one self is visualised, all selves become visulaised, because of the simila
 स्थाली-पुलाक-न्यायात् तज्-जातीयं सर्वम् अपि तथात्वेनानुसंहितं हि भवतीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वैषम्यस्य चप्रकृतिगतत्वाद् - the differences are due to matter or prakruti
 
@@ -167,7 +167,7 @@ This is supported by the statements: 'He sees sameness everywhere' (6.29). The s
 अतो ऽत्र जीवानां परस्पर-साम्यम् एव विवक्षितम् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एकस्मिन् आत्मनि दृष्टे सर्वस्य आत्मवस्तुनः तत्साम्यात् सर्वम् आत्मवस्तु दृष्टं भवति इत्यर्थः – That means when the nature of one Self is known, the nature of all Selves would be known due to the fact all being similar in nature.
 

@@ -13,7 +13,7 @@ title = "32 यदृच्छया चोपपन्नम्"
 ॥2.32॥ पुनरपि प्राणि-मारणस्यापि युद्धस्य प्रशंसा-मुखेनाधर्म-भ्रमम् उन्मूलयति -- **यदृच्छये**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पार्थ Hey Arjuna, यदृच्छया उपपन्नं that which has come by itself without any effort स्वर्गद्वारम् अपावृतम् and which has the doors of svarga opened for it
 
@@ -54,7 +54,7 @@ Only the fortunate Ksatriyas, i.e., the meritorious ones, gian such a war as thi
 तद्-योग्यत्वं च पुण्यवत्त्वम् एवेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अयत्नोपनतम् इदं निरतिशयसुखोपायभूतं निर्विᲩम् ईदृशं युद्धं सुखिनः पुण्यवन्तः क्षत्रिया लभन्ते ।  
 Again, Krishna is removing the अधर्मभ्रम of Arjuna in the war though it involves killing etc. by praising such a dharmayuddha.

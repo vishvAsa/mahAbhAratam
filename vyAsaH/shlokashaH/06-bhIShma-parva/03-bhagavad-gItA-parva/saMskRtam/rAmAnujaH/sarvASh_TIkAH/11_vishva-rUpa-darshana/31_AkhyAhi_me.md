@@ -14,7 +14,7 @@ title = "31 आख्याहि मे"
 भक्तस्य मे भयानक-रूप-प्रदर्शने को ऽभिप्राय इत्य् अज्ञानात् प्रश्न इत्याह -- **दर्शये**त्यादिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 उग्ररूपः भवान् कः Who are you having this most fierce form? मे आख्याहि Tell me. देववर O Lord, who is superior to all Goda, ते नमः अस्तु salutations to you. प्रसीद Be pleased. आद्यं भवन्तं विज्ञातुम् इच्छामि I would like to know you who is the aadipurusha. तव प्रवृत्ति न हि प्रजानामि I am unable to know this act of yours.
 
@@ -45,7 +45,7 @@ Who are You of this terrible form, what do You intend to do; I wish to know. For
 तदानीं परिदृश्यमान-विग्रहादि-प्रवृत्ति-मात्र-व्युदासाय **अभिप्रेताम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 निरङ्कुशम् ऐश्वर्यं दर्शयता अतिघोररूपम् इदम् आविष्कृतम् – you started revealing your supreme sovereignty and this most fierce form was manifested by you.
 
@@ -83,7 +83,7 @@ Salutations to You, O Supreme God! Salutations to You, Lord of everything! Say w
 एतद् एव हि पश्चात् "तद् एव मे दर्शय रूपम्" \[11।45\] इत्यादौ प्रपञ्चयिष्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं कर्तुम् अनेन अभिप्रायेण इदं संहर्तृरूपम् आविष्कृतम् इति उक्त्वा प्रसन्नरूपश्च भव – Telling me that - in order to carry out this action, with this intention, this form of destruction was man to carry out this action, with this intention, this form of destruction was manifested, please reveal ifested, please reveal youself in a pleasing form also.
 
@@ -109,7 +109,7 @@ So the question को भवान्? Who are you? – does not relate to Kris
 The Lord, the charioteer of Arjuna, being estioned, 'What is Your intention in assuming a terrible form when revealing Your cosmic sovereignty out of overflowing love for Your proteges;' - He spoke to the following effect: The manifestation of a terrible form by Me is to point out that I Myself am operative for the annihilation of the entire world of kings headed by the sons of Dhrtarastra, without any effort on your (Arjuna's) part. Reminding Arjuna of this, is to goad him to fight:
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 साक्षात्कार. न हि प्रजानामि तव प्रवृत्तिम् – This also indicates that Arjuna wants to know the intention of Bhagavan. That is indicated as किं कर्तुं प्रवृत्तः? In bhashya. देववर – This means Bhagavan is superior to Brahma, Rudra and all other gods also. So only thing we can do is prostrate to you. Salutation to you, be pleased.
 

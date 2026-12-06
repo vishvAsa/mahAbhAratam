@@ -42,7 +42,7 @@ The word Sat is applied in Vedic and common usage, in respect of all contexts to
 "**प्रयुज्यत**" इत्य् अविशेष-निर्देशात् प्रयोगस्य सार्वत्रिकत्वेन दार्ढ्यं सूच्यत इत्याह -- **लोक-वेदयोर** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ एषां 'सत्' शब्दान्वयप्रकारं वक्तुं लोके सच्छब्दस्य व्यु त्पत्तिव्यु त्पत्तिप्रकारम् आह -
 
@@ -82,7 +82,7 @@ Similarly, in relation to any praiseworthy worldly act, viz., auspicious underta
 अतो ऽत्र श्लोके **युज्यते** प्रयुज्यत इति पद-द्वयम् एकार्थम् इत्याह -- **प्रयुज्यत इत्य् अर्थ** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा केनचित् पुरुषे पुरुषेण अनुष्ठिते लौकिके प्रशस्ते
 - कल्याणे कर्मणि – In the same way, for auspicious deeds done by some person in this world,

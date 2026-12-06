@@ -29,7 +29,7 @@ He who finds happiness in the self within himself, his mind detached from extern
 अक्षय-सुख-प्रारम्भो ऽयम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 बा पर्शेषु Being disinterested in the experience of the external sense objects such as shabda, sparsha etc. असक्तात्मा आत्मनि यः सुखं विन्दति that Karmayogi who gets joy in the experience of the Self सः such a yogi ब्रह्मयोगयुक्तात्मा having a mind which is established in the contemplation of the true nature of the Self only अक्षयं सुखम् अश्नुते attains the unparalleled everlasting joy of the experience of the Self.
 

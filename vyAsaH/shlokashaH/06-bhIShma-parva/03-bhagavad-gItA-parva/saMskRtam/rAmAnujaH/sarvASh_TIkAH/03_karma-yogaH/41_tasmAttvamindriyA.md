@@ -39,7 +39,7 @@ For whatever reason a person engaged in Jnana Yoga, which is of the nature of ab
 अतोऽत्रापि तथैव वर्णनीयम् इत्य् अभिप्रायेणोक्तम् -- "**इन्द्रिय-व्यापारानुरूप**" इत्यादि।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भरतर्षभ Hey Arjuna, तस्मात् for that reason त्वम् आदौ when you start the means itself इन्द्रियाणि नियम्य having controlled the senses forcibly ज्ञानविज्ञाननाशनं पाप्मानम् एनं प्रजहि destroy this intense desire (kaama) which destroys the knowledge of the essential nature of the Self and the knowledge of the various differentiating aspects (vailakshanya jnaana) of the Self.
 
@@ -101,7 +101,7 @@ Sri Krsna speaks of that which is most important among the adversaries:
 "**काम-रूपं वैरिणम्**" इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पाप्मानं कामरूपं वैरिणं प्रजहि नाशय – Because काम is opposed to knowledge and gives undesired fruits, it is told as enemy and addressed as पाप्मा as it is something to be rejected.
 

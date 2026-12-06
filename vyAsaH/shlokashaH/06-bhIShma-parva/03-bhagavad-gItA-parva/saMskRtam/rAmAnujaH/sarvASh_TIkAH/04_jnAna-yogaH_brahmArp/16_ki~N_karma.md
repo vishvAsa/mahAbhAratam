@@ -15,7 +15,7 @@ title = "16 किङ् कर्म"
 अत्रापि श्लोके "**तत् ते कर्म प्रवक्ष्यामि**" इत्य् उच्यत इत्य् अभिप्रेत्य **वक्ष्यमाणस्य कर्मण** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वक्ष्यमाणस्य कर्मणो दुर्ज्ञानताम् आह –
 
@@ -41,7 +41,7 @@ The fact that the nature of karmayoga which is going to be taught further is mos
 अनुष्ठानोपयोगित्व-ज्ञापनाय **कर्तुर्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 किं कर्म किमकर्मेति कवयोऽप्यत्र मोहिताः ।  
 तत्ते कर्म प्रवक्ष्यामि यज्ज्ञात्वा मोक्ष्यसेऽशुभात् ॥ 16 ॥ िं क कर्म What is meant by Karmayoga, किम् अकर्म What is meant by akarma, अत्र about this कवयः अपि even the knowledgeable ones are मोहिताः perplexed. यत् ज्ञात्वा Knowing which अशुभात् मोक्ष्यसे you will be liberated from this samsara which is ashubha or inauspicious तत् कर्म that Karmayoga ते प्रवक्ष्यामि I will teach you well. मुमुक्षणा अनुष्ठेयं कर्म किं रूपम्? अकर्म च किम्? अकर्म इति कर्तुः आत्मनो याथात्म्यज्ञानम् उच्यते । अनुष्ठेयं कर्म तदन्तर्गतं ज्ञानं च किं रूपम् इति उभयत्र कवयः विद्वांसः अपि मोहिताः, यथावत् न जानन्ति । एवम् अन्तर्गतज्ञानं यत् कर्म तत् ते प्रवक्ष्यामि; यद् ज्ञात्वा अनुष्ठाय अशुभात् संसारबन्धात् मोक्ष्यसे । कर्तव्य कर्मज्ञानं कर्तव्य कर्मज्ञानं हि अनुष्ठानफलम् ।
@@ -89,7 +89,7 @@ I shall teach you that action which includes knowledge within itself. Knowing, i
 "**कुरु कर्मैव तस्मात् त्वम्**" (4।15) इति ह्य् अनन्तरम् एवोक्तम्; अन्यथा कर्मानुष्ठान-विधि-नैरर्थक्यं च स्याद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अकर्म च किम्? अकर्म इति कर्तुः आत्मनो याथात्म्यज्ञानम् उच्यते – The word अकर्म does not mean absence of कर्म, it is not कर्माभाव but आत्मनो याथात्म्यज्ञानम्. It is needed for the अनुष्ठान of the doer and so said as कर्तुः. अनुष्ठेयं कर्म तदन्तर्गतं ज्ञानं च किं रूपम् इति उभयत्र कवयः विद्वांसः अपि मोहिताः,– Meaning of कवयः is in this context विद्वांसः - the knowledgeable ones. यथावत् न जानन्ति – The word मोहिताः implies अज्ञान or not knowing and अयथाज्ञान - not knowing it as it is. Both are together told in Bhashya as यथावत् न जानन्ति. They are perplexed by the shastras. एवम् अन्तर्गतज्ञानं यत् कर्म तत् ते प्रवक्ष्यामि; - This is a very unique meaning according to our Bhashya and it is in line with the context here. Though the sloka starts with Krishna teaching two aspects
 

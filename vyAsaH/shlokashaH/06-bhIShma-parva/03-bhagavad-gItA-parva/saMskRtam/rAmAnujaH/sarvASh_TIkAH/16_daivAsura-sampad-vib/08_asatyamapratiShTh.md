@@ -13,7 +13,7 @@ title = "08 असत्यमप्रतिष्ठन् ते"
 ॥16.8॥ एवं न सत्यस्याभाषण-मात्रम्, अपितु तद्-विपरीत-भाषणम् अस्तीत्य् अनन्तरम् उच्यत इत्याह -- **किञ्चे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 16.8 किं च –
 
@@ -61,7 +61,7 @@ They maintain that the universe is 'without truth,' viz., they do not accept tha
 अतो ऽत्र कपिल--गुरु--कुमारिल--जिन--सुगत--चार्वाकादि-मतानुवर्तिन इवाब्रह्मात्मकं जगद् आहुर् इति विवक्षामाह -- **सत्य-शब्दे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 असत्यं - जगत् एतत् सत्यशब्दनिर्दिष्टब्र ह्मकार्यतया सत्यशब्दनिर्दिष्टब्र ह्मकार्यतया ब्रह्मात्मकम्ब्र ह्मात्मकम् इति न आहुः – This world is asatya – means they do not say that this world is brahmaatmaka as it is the effect of Brahman denoted by the word satya.
 
@@ -100,7 +100,7 @@ They contend that it is bereft of any 'foundation,' viz., they do not accept tha
 गुरुत्वान् नित्य-पतनं च जैनाः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अप्रतिष्ठं - तथा ब्रह्मणिब्र ह्मणि प्रतिष्ठितम् इति न वदन्ति – In the same way they do not say that this world is established in Brahman. ब्र ह्मणाब्र ह्मणा अनन्तेन धृता हि पृथिवी, सर्वान् लोकान् बिभर्ति – Is it not that this prithivi supports all the worlds being supported by Ananta – who is brahmaatmaka?
 
@@ -143,7 +143,7 @@ They say that it is 'without a Lord,' viz. they don't accept that this universe 
 तथा च सूत्रितम् -- "**कर्ता शास्त्रार्थवत्त्वात्**" \[ब्र.सू.2।4।1\] इत्य् उपक्रम्य "**परात् तु तच्-छ्रुतेः**" \[ब्र.सू.2।3।41\] इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनीश्वरं - सत्यसंकल्पेन परेण ब्रह्मणाब्र ह्मणा सर्वेश्वरेण मया एतत् नियमितम् इति च न वदन्ति – They do not say that this is ruled over by ME who is the Spreme Lord, Parabrahman and who has True Will.
 

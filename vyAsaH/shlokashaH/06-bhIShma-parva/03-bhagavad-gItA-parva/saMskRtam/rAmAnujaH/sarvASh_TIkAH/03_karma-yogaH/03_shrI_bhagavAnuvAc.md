@@ -14,7 +14,7 @@ title = "03 श्री भगवानुवाच"
 "लोके ऽस्मिन्" इति।  
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनघ Hey Arjuna, who is without defect, अस्मिन्लोके in this world द्विविधानिष्ठा two types of being steadfast पुरा मया उक्ता was told by me earlier. सांख्यानां Those of desirous of gaining the knowledge of the Individual Self ज्ञानयोगेन achieving steadfastness through meditation of the Individual Self योगिनां and for those who have disturbed mind कर्मयोगेन achieving such steadfastness through karmayoga.
 
@@ -91,7 +91,7 @@ In this world, full of people with varying degrees of alifications, I have taugh
 इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पूर्वोक्तं न सम्यग् अवधृतं त्वया; पुरा ह्य स्मिन् लोके विचित्राधिकारिपूर्णे – In this world some people are capable of doing karmayoga and some jnanayoga. This way there is possibility of difference. Even duties which are opposed to each other are meant for people belonging to specific varna, ashrama, desha, kaala, kaamane, nimitta etc. and there is no contradiction here. मया प्रोक्ता is commented as पूर्वोक्तम्. What was told earlier is itself clear and there is no mixup of ideas is the meaning.
 
@@ -134,7 +134,7 @@ It is not possible for all people of the world in whom the desire for release ha
 इत्य् अत्राह — अनभिसंहितेति।  
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 द्विविधा निष्ठा ज्ञानकर्मविषया यथाधिकारम् असंकीर्णा एव मया उक्ता - What was told as प्रोक्ता meaning प्रकर्षेण उक्ता – is explained further. The प्रकर्ष is अधिकार-अनतिलङ्घन – so it is commented as यथाधिकारम्. मया – by ME who knows the difference in capability of respective persons and who is always thinking about their utmost good, who is far from any defect of the nature of confusion or cheating or accidental mistakes or incapability etc. (तत्तद्धितकामेन अस्पृष्ट-भ्रम-विप्रलम्भ-प्रमाद-अशक्तिगन्धेन मया). न हि सर्वो लौकिकः पुरुषः संजातमोक्षाभिलाषः तदानीम् एव ज्ञानयोगाधिकारे प्रभवति, अपि तु अनभिसंहितफलेनकेवलपरमपुरुषाराधनवेषेण अनुष्ठितेन कर्मणा विध्वस्तस्वान्तमलः अव्याकुलेन्द्रियो ज्ञाननिष्ठायाम् अधिकरोति – Even if desire for liberation arises, only those who have got all their impurities of mind destroyed through all the good acts done during hundreds of births are only eligible for jnaanayoga immediately (जन्मान्तरशत-सुचरित-मृदितकल्मषाणाम्). So the applicability of ज्ञान and कर्म is well established for the capable and the incapable. But that does not mean that ज्ञान is never applicable to the incapable. Because if one does निष्कामकर्म with the idea that it is परमपुरुषाराधनरूप, then the all capable(सर्वशक्ति), all knowing(सर्वज्ञ) compassionate (कारुण्यविशिष्ट) Bhagavan will bestow upon such a person the ability to practice ज्ञानयोग (through HIS अनुग्रहरूप-अदृष्ट).
 - 'यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् । स्वकर्मणा तमभ्यर्च्य सिद्धि विन्दति मानवः ॥ (गीता 18।46) इति परमपुरुषाराधनैकवेषता कर्मणां वक्ष्यते ।इहापि 'कर्मण्येवाधिकारस्ते' (गीता 2।47) इत्यादिना अनभिसंहितफलं कर्म अनुष्ठेयं विधाय तेन विषयव्याकुलतारूपमोहाद् उत्तीर्णबुद्धेः 'प्रजहाति यदा कामान्' (गीता 2।55) इत्यादिना ज्ञानयोग उदितः – Having sense organs which easily get disturbed prevents one from getting steadfastness in knowledge of Atman. The sense organs get disturbed thus due to impurities of mind. The impurities themselves are the effects of रजस् and तमस् which are due to the bad deeds done from beginningless time. These impurities should be removed by performing निष्कामकर्म which causes increase in सत्व. And that will lead to शान्ति which further helps one to attain ज्ञाननिष्ठा. So कर्मयोग is that way helpful only as it leads to that kind of शान्ति. These are told in shrutis as धर्मेण पापमपनुदति (तै.महा) etc. Dharma here is वर्णाश्रमधर्म and निष्काम कर्म. विषयव्याकुलतारूपमोहाद् उत्तीर्णबुद्धेः – What was said earlier as ‘यदा ते मोहकलिलं बुद्धिव्य तितरिष्यति’, ‘श्रुतिविप्रतिपन्ना ते यदा स्थास्यति निश्च ला समाधौ अचला बुद्धिः’ etc. is reminded here.
@@ -187,7 +187,7 @@ But he who performs the worship of the Supreme Person without desire for fruits 
 वक्ष्यमाणं दर्शयति — "यतः" इति। 
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः सांख्यानाम् एव ज्ञानयोगेन स्थितिः उक्ता, योगिनां तु कर्मयोगेन ।संख्या बुद्धिः, तद्युक्ताः सांख्याः - आत्मैकविषयया बुद्ध्या सम्बन्धिनः सांख्याः – सांख्याः here means those who have firm knowledge of the real nature of the Atman. This does not here indicate the सांख्यदर्शन – a system of philosophy. अतदर्हाः कर्मयोगाधिकारिणो योगिनः – Those who associate themselves with योग are told as योगिs here. Here it specifically implies eligibility for karmayoga – योग्यतारूप. The meaning of अतदर्हाः is those who do not have the capability to do ज्ञानयोग straightaway. विषयव्याकुलबुद्धियुक्तानां कर्मयोगे अधिकारः, अव्याकुलबुद्धीनां तु ज्ञानयोगे अधिकार उक्तः, इति न किंचिद् इह विरुद्धम्, व्यामिश्रम् अभिहितम् – Bhashyakarar concludes the gist of this sloka making clear the meaning of अतदर्हत्व and तदर्हत्व and justifies that it is not व्यामिश्र.
 
@@ -221,7 +221,7 @@ That all activities are for performing the worship of the Supreme Person will be
 प्रोक्त-शब्द-निर्दिष्टम् अ-व्यामिश्राभिधानम्, अन्-अभिसंहित-फलत्वोक्तिं च व्यनक्ति — "इहापि" इति। 
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 लौकिकस्य – this word indicates that they are all part of this संसारलोक and hence will have uncontrolled senses or sense organs which easily get disturbed by the objects of the senses (विषयव्याकुलेन्द्रियत्व). The word सहसा in Bhashya says without performing karmayoga. न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते ।
 
@@ -276,7 +276,7 @@ Conseently, firm devotion to Jnana Yoga is taught only to the Sankhyas, i.e., th
 "अतः साङ्ख्यानाम् एव" इति। 
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न शास्त्रीयाणां कर्मणाम् अनारम्भाद् एव पुरुषः – The निषेध told in न कर्मणाम् अनारम्भात् – is not about karmas which are barred from doing but about शास्त्रीयकर्मs which are ordained to be done.
 
@@ -343,7 +343,7 @@ Those who are possessed of Buddhi which is agitated by objects of the senses, ar
 It is said in the next stanza that Jnana Yoga is difficult to practise all at once, even when the desire for release arises in any worldy person:
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यतः अनभिसंहितफलस्य परमपुरुषाराधनवेषस्य कर्मणः सिद्धिः सा – Though it may mean that न च स᳗यसनादेव नैष्कर्म्यं नेह विद्यते. But the mula shloka has the word सिद्धि again. So the meaning of that word is explained here in Bhashya as the result of acts done without desire for fruits and as worship of paramapurusha.
 

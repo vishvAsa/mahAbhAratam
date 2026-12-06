@@ -14,7 +14,7 @@ title = "03 त्याज्यन् दोषवदित्येके"
 अथ **त्याज्यं दोषवत्** इति श्लोकेन स्वरूपतो दोष-योग-तद्-अभावाभ्यां प्रत्यवायत्वादि-मुखेन विवादः प्रदर्श्यते --
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.3 18.3
 
@@ -58,7 +58,7 @@ Sloka 18.3 18.3
 सर्वैस् त्याज्यत्वे तद्-विधायकस्य शास्त्रस्याप्रामाण्य-प्रसङ्गात् **मुमुक्षुणेति** विशेषितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 रागादिदोषवत् बन्धकत्वात् – because of having defects such as desire and others, it binds one,
 

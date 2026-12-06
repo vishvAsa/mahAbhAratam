@@ -14,7 +14,7 @@ title = "02 इदञ् ज्ञानमुपाश्रित्य"
 इष्ट-प्राप्तिः पूर्वत्रोक्ता; अनिष्ट-निवृत्तिर् अत्रोच्यत इति न पौनरुक्त्यम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 14.2 loka 14.2
 
@@ -52,7 +52,7 @@ They, 'resorting to this knowledge' which will be expounded later, come to parta
 **व्यथन्ति** इत्य् अस्य दुःखार्थकत्वे ऽपि जनि-समभिव्याहारात् संहार-लक्षकत्वम् उचितम् इत्य् अभिप्रायेणाह -- **न च संहृति-कर्मतां भजन्त** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पुनः पुनः अपि तद् ज्ञानं फलेन विशिनष्टि –
 

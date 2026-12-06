@@ -33,7 +33,7 @@ The river waters enter into the sea which is full by itself and is thus the same
 दृष्टान्ते निर्मथितार्थम् आह -- **आसाम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यद्वत् Just as आपूर्यमाणम् being full by itself अचल प्रतिष्ठं and being unshakable or constant समुद्रम् such an ocean आपः प्रविशन्ति the waters of rivers enter तद्वत् in the same way सर्वे कामाः all the sense objects or विषयs such as शब्द and others यं प्रविशन्ति enter which संयमि, or one who has controlled his senses सः such a one शान्तिमाप्नोति gets peace. कामकामी न one who desires the sense objects such as शब्द and others will not get peace.
 
@@ -69,7 +69,7 @@ Even so do all objects of desire, i.e., objects of sense perception like sound e
 नित्य-निरवद्य-निरतिशय-स्वात्मानुभवानन्द-सन्दोह-मग्नो नश्वर-दुःख-मिश्र-सातिशय-विषयानुभवानन्द-बिन्दुषु न सज्जत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कामाः - Is commented as शब्दादयो विषयाः according to कर्मणिव्यु त्पत्ति. नादेय्या आपः - In Bhashya, shows that the river waters enter a sea by themselves without any effort from the sea.
 
@@ -101,7 +101,7 @@ This is not the case with one who runs after desires. Whoever is agitated by sou
 विषय-दर्शने विक्रियमाणो ऽन्यदापि स्पृहा-रहितो न स्याद् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कदाचिदपि – Never gets शान्ति means will he leaves all कामs completely. This also indicates that when there is विषयदर्शन he undergoes विकार – distraction and when there is no विषयदर्शन he will not be without desire.
 

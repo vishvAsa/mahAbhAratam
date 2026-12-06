@@ -14,7 +14,7 @@ title = "12 दिवि सूर्यसहस्रस्य"
 निर्दिष्टस्य भास्वरत्वस्य निरतिशयत्व-लक्षणो विशेष उच्यत इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 11.12 11.12
 
@@ -36,7 +36,7 @@ This is for illustrating that His splendour is infinite. The meaning is that it 
 सङ्ख्या-विशेषेण परिच्छिन्नत्व-शङ्का-व्युदासायाह -- **तेजस** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भाष्यावतारिका ताम् एव देवशब्दनिर्दिष्टां द्योतमानतां विशिनष्टि –
 

@@ -21,7 +21,7 @@ The Lord said I shall declare again another kind of knowledge which is distinct 
 सङ्ग्रहेण पूर्वाध्यायोक्तं गुणानां बन्ध-हेतुत्वम् एव विस्तरेणात्र **भूयः प्रवक्ष्यामी**त्य् अर्थ इति न विरोध इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भूयः Again, परं what is different from that which is already taught ज्ञानानां ज्ञानमुत्तमं the most celebrated knowledge among various types of knowledge प्रवक्ष्यामि I will teach you in detail. यत् ज्ञात्वा Having gained which knowledge, सर्वे मुनयः all those involved in meditation इतः having got released from this sphere of Samsara परां सिद्धि गताः attained the pure essential nature of the
 
@@ -52,7 +52,7 @@ This knowledge going to be revealed is the best of all forms of knowledge concer
 **सर्वेषां प्रकृति-पुरुष-विषय-ज्ञानानाम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत् च ज्ञानं सर्वेषां प्रकृतिपुरुष विषयज्ञानानाम् उत्तमम् – That knowledge is superior to all other types of knowledge having prakruti and purusha as t kruti and purusha as the objects.
 
@@ -80,7 +80,7 @@ Having gained this knowledge, all sages, namely, those given to meditation, have
 इयं परा सिद्धिः कीदृशी इत्य् अतः तत्-स्वरूपम् आह -- **परां परिशुद्धात्म-स्वरूप-प्राप्ति-रूपाम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यत् ज्ञानं ज्ञात्वा सर्वे मुनयः तन्मननशीलाः – Having acquired this knowledge, all munis – means those given to meditation,
 

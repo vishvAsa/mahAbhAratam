@@ -225,7 +225,7 @@ title = "23 यत्र काले"
 > अस्मद्-उक्तं श्रुति-स्मृत्योर् अनपायं रसायनम्॥
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भाष्यावतारिका अथ आत्मयाथात्म्यविदः परमपुरुषनिष्ठस्य च साधारणीम् अर्चिरादिकां गतिम् आह – From now on the Archiradi chiradi Gati which is normal as being equally applicable to both one who has realized the real nature of the Individual Self and one who is steadfast in Paramatman.
 
@@ -339,7 +339,7 @@ Here, the term 'time' denotes a path, having many deities beginning with day and
 "**नैते सृती पार्थ जानन्**" \[8।27\] इति च मार्ग-वाचिना शब्देनोपसंह्रियत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अत्र कालशब्दो मार्गस्य अहःप्रभृति संवत्सरान्त कालाभिमानिदेवताभूयस्तया मार्गोपलक्षणार्थः – Here the word काल indicates path as in the path starting with अहस् and ending with संवत्सर there are many presiding gods of time.
 
@@ -385,7 +385,7 @@ The meaning is - I declare to you the path departing in which Yogins do not retu
 अत एवाग्नि-ज्योतिषोर् भिन्न-देवतात्वं कालाभिमानि-देवतात्वं च वदन्तः प्रत्युक्ताः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यस्मिन् मार्गे प्रयाता योगिनो अनावृत्ति पुण्यकर्माणः च आवृत्ति यान्ति, तं मार्गं वक्ष्यामि इत्यर्थः – This means having departed in which path, the Yogis attain non-return and those who have done meritorious deeds attain retun, I will teach you about that path.
 

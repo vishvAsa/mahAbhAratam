@@ -17,7 +17,7 @@ title = "10 उत्क्रामन्तं स्थितम्"
 योग्यानुपलम्भं च परिहरति -- **उत्क्रामन्तम्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 गुणान्वितम् One who is bound being associated with satva and other gunas, उत्क्रामन्तं one who departs leaving the body, स्थितं one who stays in the body itself, भुञ्जानं वा or one who is enjoying the experiences of sense objects, such this Self, विमूढाः the ignorant ones नानु पश्यन्ति do not see. ज्ञानचक्षुषः Those who have the eyes of knowledge पश्यन्ति they see the Atman who is very different.
 
@@ -48,7 +48,7 @@ The deluded do not perceive the Atman (self) as a form of knowledge separate fro
 **विमूढा नानुपश्यन्तीति** भगवतः सानुक्रोशोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं गुणान्वितं सत्त्वादिगुणमय प्रकृतिपरि प्रकृतिपरिणामविशेष मनुष्यत्वादि संस्थानपिण्डसंसृष्टं, - In this way, the one who is so so tightly attached to the bodies of the form of humans and others which are modifications of prakruti having excess of satva and other qualities,
 
@@ -85,7 +85,7 @@ The deluded or those who misconceive the body as the self do not understand all 
 यथावस्थितात्म-दर्शन-मूलं विमूढत्वं तद्-विषयम् एवेत्याह -- **मनुष्यत्वादि-पिण्डात्माभिमानिन** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विमूढाः - This applies to the wrong knowledge about the nature of body and nature of Atman.
 
@@ -106,7 +106,7 @@ However, those who possess the eye of knowledge, i.e., have the knowledge concer
 नित्य-स्वप्रकाशत्वाद् व्यतिरेकाय विविक्ताकारत्वोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानचक्षुषः तु – But those who have the divine sight of the knowledge of shastras, e knowledge of shastras,
 

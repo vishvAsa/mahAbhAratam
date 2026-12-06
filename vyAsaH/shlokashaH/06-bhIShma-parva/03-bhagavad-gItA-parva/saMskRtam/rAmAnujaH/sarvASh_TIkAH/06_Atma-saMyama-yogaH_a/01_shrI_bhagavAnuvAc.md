@@ -29,7 +29,7 @@ title = "01 श्री भगवानुवाच"
 उत्तरार्धेन नैरपेक्ष्य-दृढीकरणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्मफलम् अनाश्रितः Not desiring the fruits of karma कार्यं only for the sake of performing यः कर्म करोति a Karmayogi who performs Karmayoga सः such a one सन्यासी च is also a Jnana Nishthaa who reflects on non-doership योगी च he is also a karmayoga nishthaa. न निरग्निः He is not one without agni or fire न च अक्रियः and he is also not one without kriyaa or action. उक्तः कर्मयोगः सपरिकरः, इदानीं ज्ञानयोग-कर्मयोगसाध्यात्मावलोकनरूप-योगाभ्यासविधिः उच्यते । तत्र कर्मयोगस्य निरपेक्षयोगसाधनत्वं द्रढयितुंद्र ढयितुं ज्ञानाकारः कर्मयोगो योगशिरस्कः अनूद्यते; कर्मफलं - स्वर्गादिकम् अनाश्रितः, कार्यं - कर्मानुष्ठानमेव कार्यं, सर्वात्मना अस्मत्सुहृद्भूत-परमपुरुषाराधनरूपतया कर्मैव मम प्रयोजनं न तत्साध्यं किंचिद्िं कचिद्िं कचिद् इति यः कर्म करोति, स संन्यासी च – ज्ञानयोगनिष्ठश्च; योगी च – कर्मयोगनिष्ठश्च; आत्मावलोकन-यो योगसाधनभूतोभयनिष्ठ इत्यर्थः ।
 
@@ -60,7 +60,7 @@ title = "01 श्री भगवानुवाच"
 कार्य-शब्दस्य चोदित-विषयत्वे मन्द-प्रयोजनत्वं स्याद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्मफलं - स्वर्गादिकम् अनाश्रितः, कार्यं - कर्मानुष्ठानमेव कार्यं, सर्वात्मना अस्मत्सुहृद्भूत-परमपुरुषाराधनरूपतया कर्मैव मम प्रयोजनं न तत्साध्यं किंचिद्िं कचिद्िं कचिद् इति यः कर्म करोति, स संन्यासी च – ज्ञानयोगनिष्ठश्च; योगी च – कर्मयोगनिष्ठश्च; - One who is not desiring for fruits such as attaining heaven etc. performs Karma only with a sense of duty and with the idea that it is in every aspect the worship of our dearest friend, Parama Purusha and so mere performance is the benefit and nothing else is to be achieved rusha and so mere performance is the benefit and nothing else is to be achieved – with such idea – is a ज्ञानयोगनिष्ठ and also a कर्मयोगनिष्ठ – is established in Jnanayoga as well as Karmayoga.
 
@@ -100,7 +100,7 @@ He is intent on both these, which is the means for attaining Yoga, which is of t
 यद् वा कर्म-योगांश-भूत-ज्ञान-क्रिया-भेदेन परिहार इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानाकारः कर्मयोगो योगशिरस्कः – This indicate that Karmayoga has in it Jnanayoga and so the end result of vision of Self is attained without the need for any other means inbetween.
 
@@ -137,7 +137,7 @@ Karmayoga as a means does not need the intervention of Jnanayoga to achive that 
 "अनग्निर् अनिकेतः स्यात्" [मनुः 6।25], "त्यक्त्वा द्रव्याग्नि-साध्यानि कर्माणि" [6।43] इत्यादि-प्रतिपादित-सन्न्यासाश्रम-व्यवच्छेद इहासङ्गत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न निरग्निर्न चाक्रियः - न चोदितयज्ञादिकर्मसु अप्रवृत्तः, न च केवलज्ञाननिष्ठः; तस्य हि ज्ञाननिष्ठा एव, कर्मयोगनिष्ठस्य तु उभयम् अस्ति इति अभिप्रायः ।  
 उक्तः कर्मयोगः सपरिकरः, इदानीं ज्ञानयोग-कर्मयोगसाध्यात्मावलोकनरूप-योगाभ्यासविधिः उच्यते । -Karmayoga

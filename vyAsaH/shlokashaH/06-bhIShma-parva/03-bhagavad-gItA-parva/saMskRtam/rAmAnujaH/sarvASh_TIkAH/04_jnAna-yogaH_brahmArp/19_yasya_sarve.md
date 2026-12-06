@@ -22,7 +22,7 @@ title = "19 यस्य सर्वे"
 नेदम् उपपत्ति-सहं, यदि परं दृष्टि-विधानादाव् इव भावनीयम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रत्यक्षेण क्रियमाणस्य कर्मणो ज्ञानाकारता कथम् उपपद्यते? इत्यत्र आह – How can the ज्ञानाकारत्व or being of the form of knowledge be told of the actions or कर्म which are seen being performed? Is the doubt which is answered here:
 
@@ -51,7 +51,7 @@ In the case of an aspirant for release, all undertakings of actions in the form 
 कर्म-प्रकरणे कामो हि फल-सङ्ग इत्य् अभिप्रायेणाह -- **फल-सङ्ग-रहिता** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यस्य मुमुक्षोः सर्वे द्रव्यार्जनादिलौकिककर्मपूर्वक- For one who is a mumukshu – desirous of getting liberated, all actions – starting with the wordly activities such as earning materialistic requirements etc.
 
@@ -94,7 +94,7 @@ If the mind identifies the self with Prakrti and its Gunas, it is Sankalpa, i.e.
 एवं-विध-काम-सङ्कल्प-राहित्ये पण्डित-शब्दाभिप्रेतं हेतुम् आह -- **प्रकृति-वियुक्तेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तम् - एवं कर्म कुर्वाणं पण्डितं कर्मान्तर्गतात्मयाथात्म्यज्ञानाग्निना दग्धप्राचीनकर्माणम् आहुः तत्त्वज्ञाः – फ़्फ़्फ़्फ़्Such a knowledgeable one is told to be having all his sins burnt by the fire of the form of the knowledge of the real nature of the Self – by those well versed in the shastras.
 
@@ -122,7 +122,7 @@ Those who know the truth call him a sage, who acts in this way and whose previou
 **तत्त्व-ज्ञा** इति प्राप्यस्य प्राप्तुश् चात्मनः प्रापकस्य च कर्म-योगस्यासन्दिग्धाविपरीत-स्वरूप-ज्ञा बुध-शब्देन विवक्षिता इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तम् - एवं कर्म कुर्वाणं पण्डितं – Such a person is a पण्डित – one who has the clear distinct knowledge of body which is to be rejected and Self which is to be accepted – हेय-उपादेय विवेक – discriminatory knowledge of what is good and what is not. पण्डा means ऊहापोहक्षमा बुद्धिः पण्डा - सास्य सञ्जाता इति पण्डितः. कर्मान्तर्गतात्मयाथात्म्यज्ञानाग्निना दग्धप्राचीनकर्माणम् आहुः तत्त्वज्ञाः – फ़्Such a knowledgeable one has all his sins of yore burnt by the fire of the form of knowledge of the real nature of the Self which is very much an essential and embedded part of karma. The word प्राचीनकर्म is also significant. It does not destroy the karma being done because then karmayoga itself will be futile. It is also not what is going to be done in future after starting karmayoga as that has to be destroyed by the power of upasane or bhaktiyoga. So it is pracheenakarma. So here ज्ञान is not some other independent knowledge but according to context where karmayoga is being taught and in that the importance of knowledge of Self as being part of karma is being taught, it has to be interpreted accordingly.
 
@@ -145,7 +145,7 @@ Thus that knowledge is involved in true Karma Yoga, is established.
 शङ्कोत्तरत्वं निगमयति -- **अत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः कर्मणो ज्ञानाकारत्वम् उपपद्यते – For that reason karma being of the form of knowledge is reasonable.
 

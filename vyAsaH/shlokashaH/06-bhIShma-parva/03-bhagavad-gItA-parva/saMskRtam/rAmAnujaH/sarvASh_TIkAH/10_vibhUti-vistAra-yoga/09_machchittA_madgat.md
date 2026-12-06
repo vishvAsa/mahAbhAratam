@@ -32,7 +32,7 @@ They live with their minds 'focussed' on Me, namely, with their minds fixed on M
 भक्त-गतस्य जीवितस्य कथं तद्-गतत्वम् इत्य् अत्राह -- **मया विनेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कथम् –
 
@@ -69,7 +69,7 @@ They 'inspire one another' by speaking about My attributes which have been exper
 **दिव्यानीत्य्** अतिमानुषत्व-प्रयुक्ताद्भुतत्वं विवक्षितम्। तस्यैव भोग्यत्वं **रमणीयानीत्य्** अनेनोक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 – Very nicely explained by Bhashyakarar. Those who tell delight in those talks which are not aimed at any other benefit and listeners find bliss on listening to the talks that are incomparably dear to them.
 

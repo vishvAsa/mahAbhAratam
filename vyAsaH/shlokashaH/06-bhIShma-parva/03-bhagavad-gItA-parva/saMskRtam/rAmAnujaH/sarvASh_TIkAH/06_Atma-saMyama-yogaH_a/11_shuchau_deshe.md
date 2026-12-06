@@ -13,7 +13,7 @@ title = "11 शुचौ देशे"
 ॥6.11॥ बाह्योपकरण-नियमम् आह -- **शुचौ देश** इत्यादिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मनः शुचौ देशे In a place which is clean for oneself स्थिरं being stable, not shaking नात्युच्छ्रितं नातिनीचं not being too high or too low चेलाजिनकुशोत्तरम् having placed cloth, deer skin and kusha grass in that order one above the other आसनं प्रतिष्ठाप्य making ready the seat तत्र उपविश्य having seated on that मनः ऐकाᯙयं कृत्वा making the mind focused यतचित्तेन्द्रियक्रियः having conquered the activities of buddhi and senses आत्मविशुद्धये for the purpose of getting rid of the bondage योगं युᲴयात् one should practice Yoga of the form of meditation on the Self.
 
@@ -38,7 +38,7 @@ title = "11 शुचौ देशे"
 च्वि-प्रत्यय-रहित-प्रयोगात् स्वतश् शुद्धिर् उक्ता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शुचौ देशे – In a place which is pure not being used by impure people, devoid of selfish feeling of being owned, untouched by impure objects, दार्वादिनिर्मितं नात्युच्छ्रितं ना नातिनीचं – a seat made of wood etc. and not too high or too low, चेलाजिनकुशोत्तरम् – placing cloth, deer skin and kusha grass one able the other, आसनं प्रतिष्ठाप्य - preparing such a seat तस्मिन् मनः प्रसादकरे सापाश्रये उपविश्य – being seated in such a seat which is pleasing to the mind and has a support for the t which is pleasing to the mind and has a support for the back, back, योगैकाग्रम् मनः कृत्वा – focusing the mind only on Yoga, यतचित्तेन्द्रियक्रियः – arresting all activities of chitta and senses, आत्मविशुद्धये – in order to get rid of bondage योगं युᲴयात् युᲴयात् युᲴयात् - should practice आत्मावलोकन ।
 
@@ -95,7 +95,7 @@ seated on it in a way which promotes the serenity of mind;
 स्थान-शयनयोश् चायास-निद्रादि-प्रसङ्गेन योगो न सम्भवेत्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तस्मिन् मनः प्रसादकरे सापाश्रये उपविश्य – सापाश्रय means support for back. That is essential for sitting confortably. Without back support, it might be uncomfortable to sit and can disturb meditation.
 
@@ -125,7 +125,7 @@ having the mind concentrated on Yoga;
 आत्मावलोकनोन्मुखं कृत्वेत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगं युᲴयात् - आत्मावलोकनं कुर्वीत – The mind should be made to concentrate on the nature of the
 
@@ -155,7 +155,7 @@ and holding the activities of the mind and senses in check in all ways -
 एतेन "**मनसो निश्शेष-वृत्ति-विलयो योगः**" इति वदन्तो निरस्ताः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Keeping the body, head and neck straight and making them stable without shaking and firm with a back support, not looking here and there, fixing the sight on the top edge of the nose, having a mind which is extremely calm and peaceful, being without any fear, practicing the vow of celibacy, cont celibacy, controlling the mind and thinking about ME only and rolling the mind and thinking about ME only and युक्तः - being alert and carefully concentrating, concentrating, मत्परः आसीत should think about ME only.
 
@@ -191,7 +191,7 @@ he should practise 'Yoga', i.e., practise the vision of the self for 'the purifi
 "**योगं युञ्जीत**" इत्य् एतद् "ओदन-पाकं पचति" इतिवद् इत्य् अभिप्रायेणाह -- **आत्मावलोकनं कुर्वीतेत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 संयम्य मच्चित्तो युक्तः- अवहितो – Though the meaning of युक्त in the context is told as आत्मावलोकन or vision of Self, it is interpreted here as अवहितः meaning अवधान or concentration which is an essential aspect for attaining आत्मावलोकन and so that is more appropriate here. मत्पर आसीत माम् एव चिन्तयन् आसीत – मच्चित्तः means focusing the mind on the Lord – भगवति चित्तस्य अनुप्रवेशपरः. मत्परः means concentrating on only the Lord - तदेकचित्तत्व. Or, they can be also told as thinking that Lord only has भोग्यत्व and परत्व.
 

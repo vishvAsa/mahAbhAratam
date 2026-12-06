@@ -14,7 +14,7 @@ title = "36 अपि चेदसि"
 अथ तस्य विरोधि-निवर्तकत्व-रूपं माहात्म्यम् उच्यते -- **अपि चेत्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वेभ्यः पापेभ्यः Compared to all the sinners पापकृत्तमः अपि असि चेत् even if you have accumulated much more sins even then सर्वं वृजिनं all those sins ज्ञानप्लवेनैव संतरिष्यसि you will cross over with the boat of the form of knowledge of the Self.
 
@@ -58,7 +58,7 @@ you will completely cross over the sea of sins previoulsy accumulated, with the 
 समुद्रत्वानुगुणं सर्व-शब्दोक्तम् आनन्त्यम् अनादि-काल-प्रवृत्ततयेत्याद्य् अभिप्रायेणाह -- **पूर्वार्जितम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पापेभ्यः - compared to people who have sinned. The mula sloka has पापेभ्यः and पापकृत्तमः as related words. So it is not just papa but people who have done पाप.
 

@@ -37,7 +37,7 @@ title = "38 त्वमादिदेवः पुरुषः"
 जगन्-निवास-शब्देन जगन्-निवासो यस्येति विग्रहः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 38 (first half)
 
@@ -89,7 +89,7 @@ You are the Primal God, the Ancient Person. You are the supreme resting place of
 एतेन निधान-शब्दस्यात्राव्यक्त-परत्वं कैश्चिद् उक्तं निरस्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः त्वम् आदिदेवः पुरुषः पुराणः, त्वम् अस्य विश्वस्य परं निधानम् - निधीयते त्वयि विश्वम् इति त्वम् अस्य विश्वस्य परं निधानम्; - For that reason you are the आदिदेव, पुरुष and पुराण. You are. You are परं निधानम् – means because the entire world is resting in you, you are the supreme support of this world.
 
@@ -141,7 +141,7 @@ You alone are all the knowers and all that must be known. You alone, abiding thu
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 जगति सर्वो वेदिता वेद्यं च सर्वं त्वम् एव; - In this world all the knowers and everything to be known is YOU only.
 

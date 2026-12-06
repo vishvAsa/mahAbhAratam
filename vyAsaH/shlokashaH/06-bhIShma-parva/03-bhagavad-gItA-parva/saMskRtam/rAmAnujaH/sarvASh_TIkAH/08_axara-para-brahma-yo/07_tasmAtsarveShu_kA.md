@@ -13,7 +13,7 @@ title = "07 तस्मात्सर्वेषु कालेषु"
 ॥8.7॥ एवम् अन्तिम-प्रत्ययाधीने फले, अन्तिम-प्रत्यये चानवरत-भावनाधीने, भवताऽपि तथाविध-भावना तद्-अनुग्राहकं कर्म च कर्तव्यम् इत्य् उच्यते -- **तस्मात्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.7 8.7
 
@@ -75,7 +75,7 @@ Engage yourself in actions appropriate to your station and stage in life, which 
 **नित्य-नैमित्तिक**-शब्देन फलाभिसन्धि-पूर्व-कर्म-व्युदासः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अहरहः अनुस्मृतिकरं युद्धादिकं वर्णाश्रमानुबन्धि श्रुतिस्मृतिचोदितं नित्यनैमित्तिकं च कर्म कुरु - Also perform the mandatory daily and ocaasional duties ordained by shruti and smruti in accordance to one’s station in life ( station in life (वर्णाश्रम) such as wagin) such as wagin ) such as waging war etc. which help one in thinking about ME again and g war etc. which help one in thinking about ME again and again ( again (अनुस्मृतिकर), every day.), every day.
 
@@ -112,7 +112,7 @@ Thus, by this means, with your mind and intellect set on Me, you will remember M
 इत्यादिकम् अत्रानुसन्धेयम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Thus by means of having fixed your mind and intellect in ME and thinking about ME only at the time nd thinking about ME only at the time of death also you will attain whatever you desire in the way desired. In this aspect, there is no doubt.
 

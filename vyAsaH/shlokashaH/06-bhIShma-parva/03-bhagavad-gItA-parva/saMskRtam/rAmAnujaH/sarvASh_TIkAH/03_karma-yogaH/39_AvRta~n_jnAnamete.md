@@ -47,7 +47,7 @@ The knowledge, having the self for its subject, of this embodied person (the Jiv
 नित्य-संसारि-सद्भाव-पक्षे चास्य केषुचिद् आत्मसु नित्य-वैरित्वं सिद्धम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आवरणप्रकारम् आह -
 

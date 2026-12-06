@@ -34,7 +34,7 @@ Svāmī Ādidevānanda omits Rāmānuja's introductory Maṅgala and Avatārikā
 
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 O Sanjaya (Sanjaya), in the place of dharma (dharma kshetre) called Kurukshetra (kurukshetre), those who have congregated (samavetaah) with the intention of waging a war (yuyutsavah), my people (maamakaah) and the Paandavaas (paandavaah) - what did they do (kim akurvata)?
 

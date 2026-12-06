@@ -12,7 +12,7 @@ title = "27 प्रशान्तमनसं ह्येनम्"
 अनन्तरं च तद् एवाह - **प्रशान्तमनसम्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 27
 
@@ -67,7 +67,7 @@ whose impurities are thery completely burnt away; whose Rajas is thery 'wholly a
 धर्मतो बृहत्त्वम् अस्त्य् एव।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत एव शान्तरजसं – विनष्टरजोगुणं, तत एव ब्रह्मभूतंब्र ह्मभूतं - स्वस्वरूपेणावस्थितम् - and for that reason only having the quality of Rajas reduced to nothing, and for this same reason ब्रह्मभूतम्ब्र ह्मभूतम् means being steadfast in his true essential nature.,
 
@@ -94,7 +94,7 @@ Supreme happiness, which is of the nature of experience of the self in its essen
 निरतिशय-सुखत्वाद् दुःख-सम्भेद-विरहाद् उत्तमत्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 हि इति हेतौ, उत्तमसुखरूपत्वादात्मस्वरूपस्य इत्यर्थः - The word हि is used in the sense of हेतु or cause or reason. For the reason that the essential nature of the Self is of the form of utmost bliss is the meaning.
 

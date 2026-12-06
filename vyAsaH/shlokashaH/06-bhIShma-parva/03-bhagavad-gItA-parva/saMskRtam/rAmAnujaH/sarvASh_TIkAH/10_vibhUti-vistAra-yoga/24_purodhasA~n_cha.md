@@ -18,7 +18,7 @@ title = "24 पुरोधसाञ् च"
 ॥10.24॥ बृहस्पति-सञ्ज्ञया बृहतां पतिर् इत्य् अतिशय-सिद्धिः; गिरां पतिर् ह्य् असौ।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पार्थ Hey Arjuna, पुरोधसां Among the Purohits of Kings मुख्यं बृहस्पति मां विद्धि know ME as Bruhaspati who is the foremost. सेनानीनाम् Among generals अहं स्कन्दः I am skanda. सरसां सागरः अस्मि Among reservoirs I am the ocean. पुरोधसाम् उत्कृ उत्कृष्टो बृहस्पतिः यः सः अहम् अस्मि । सेनानीनां सेनापतीनां स्कन्दः अहम् अस्मि । सरसां सागरः अहम् अस्मि ।
 
@@ -61,7 +61,7 @@ Of reservoirs of waters, O am the ocean.
 सरश्-शब्देन प्रवाह-व्यतिरिक्त-स्थास्नु-सलिलाशय-मात्रस्य विवक्षितत्वात् सागर-सङ्ग्रहः; "स्रोतसाम्" पृथग् वक्ष्यमाणत्वात् \[10।31\]।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सरसाम् – This indicates stagnant water bodies and not flowing rivers. That is going to be told later as स्रोतसामस्मि जान्हवी (10-31).
 

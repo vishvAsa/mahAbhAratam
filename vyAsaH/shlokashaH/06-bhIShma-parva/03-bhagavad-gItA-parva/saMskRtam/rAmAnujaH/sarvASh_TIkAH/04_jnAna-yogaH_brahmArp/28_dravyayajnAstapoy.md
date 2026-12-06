@@ -14,7 +14,7 @@ title = "28 द्रव्ययज्ञास्तपोयज्ञा"
 तत एवापर-शब्दो ऽपि प्रत्येकम् अन्वितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अपरे Some other Karmayogis द्रव्य यज्ञाः perform Yajna of the form of worshipping of Gods through material earned righteously. तपोयज्ञाः Some perform Yajnas of the nature of तपस् or austerity or vrata such as कृच्छ्र, चान्द्रायण etc. तथा योगयज्ञाः similarly some do Yajna of the form of living in Punyakshetras स्वाध्याय ज्ञानयज्ञाश्च Some perform Yajna of the form of वेदाध्ययन and some of the form of study of its अर्थज्ञान or understanding the meanings यतयः संशितव्रताः All these are aspirants and are having firm determination.
 
@@ -53,7 +53,7 @@ title = "28 द्रव्ययज्ञास्तपोयज्ञा"
 **न्यायत** इत्यादि **प्रयतन्त** इत्य् अन्तम् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 केचित् कर्मयोगिनो द्रव्य यज्ञाःव्य यज्ञाः; न्यायतो द्रव्याणि उपादाय देवतार्चने प्रयतन्ते, केचित् च दानेषु,केचित् च यागेषु, केचित् च होमेषु, एते सर्वे द्रव्य यज्ञाःद्रव्य यज्ञाः – Some karmayogis perform द्रव्य यज्ञs – means they engage in worship of
 
@@ -134,7 +134,7 @@ Some are devoted to recitation of Vedic texts and some to learning their meaning
 संशितत्वम् अत्राकुण्ठत्वम्; तच् च दृढत्वम् एव।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यतयः यतनशीलाः,संशितव्रताः दृढसंकल्पाः – All these karmayogis are aspirants and have firm determination.
 

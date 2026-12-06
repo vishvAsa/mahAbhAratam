@@ -13,7 +13,7 @@ title = "17 यो न"
 ॥12.17॥ अथ दैवादागतेष्व् अपि प्रियाप्रियेषु शोक-हर्षाद्य्-अभावो ऽनागतेषु निषिद्ध-व्यतिरिक्तेष्व् अपि वाञ्छा-रहितत्वं तत्-कारण-त्यागश् चोच्यते -- **यो न हृष्यति** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यः A karmanishtha who न हृष्यति does not feel joy on attaining something which brings joy to normal persons न द्वेष्टि does not feel hatred due to causes that are undesirable to normal people of the world न शोचति does not grieve on attaining things which cause grief to people न काङ्क्षति does not desire for such things शुभाशुभ परित्यागी renounces fruits of the nature of good and evil यः भक्तिमान् he who is such a devotee सः मे प्रियः he is dear to ME. यो न हृष्यति - यत् मनुष्याणां हर्षनिमित्तं प्रियजातं तत् प्राप्य यः कर्मयोगी न हृष्यति । यत् च अप्रियं, तत् प्राप्य न द्वेष्टि; यत् च मनुष्याणां शोकनिमित्तं भार्यापुत्रवित्तक्षयादिकं, तत् प्राप्य न शोचति । तथाविधम् अप्राप्तं च न कांक्षति ।  
 शुभाशुभपरित्यागी - पापवत् पुण्यस्य अपि बन्धहेतुत्वाविशेषात् उभयपरित्यागी । यः एवंभूतो भक्तिमान् स मे प्रियः ।  
@@ -53,7 +53,7 @@ who does not 'hate', does not hate on obtaining anything undesriable;
 "अद्वेष्टा सर्व-भूतानाम्" \[12।13\] इत्य् उक्ताद् विशेष-ज्ञापनायाह -- **यच् चाप्रियं तत् प्राप्ये**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यत् च अप्रियं, तत् प्राप्य न द्वेष्टि; - And having attained whatever is undesirable he does not feel hatred,
 
@@ -69,7 +69,7 @@ who does not 'hate', does not hate on obtaining anything undesriable;
 who is not 'grieved' by common sorrows which cause grief among men, as the loss of wife, son, fortune etc.;
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यत् च मनुष्याणां शोकनिमित्तं भार्यापुत्रवित्तक्षयादिकं, तत् प्राप्य न शोचति – does not grieve on attaining things which are causes of grief to men such as loss of wife, child, money etc.
 
@@ -93,7 +93,7 @@ who 'does not desire' anything like wife, son, fortune etc.; not already acired 
 > मिथिलायां प्रदीप्तायां न मे किञ्चन (ञ्चित् प्र)दह्यते \[म.भा. ...\]
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथाविधम् अप्रा अप्राप्तं च न कांक्षति – And does not desire for such things if not obtained.
 
@@ -115,7 +115,7 @@ who 'renounces good and evil,' i.e., who renounces both merit and demerit becaus
 श्रुतिश् च -- "न सुकृतं न दुष्कृतम्" इत्य् उक्त्वा "सर्वे पाप्मानो ऽतो निवर्तन्ते" \[छां.उ.8।4।1\] इति निगमनेन सुकृतस्यापि पाप्मताम् आह।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शुभाशुभपरित्यागी - पापवत् पुण्यस्य अपि बन्धहेतुत्वाविशेषात् उभयपरित्यागी – renounces both punya and paapa as punya is also equally responsible for bondage just as paapa.
 
@@ -131,7 +131,7 @@ who 'renounces good and evil,' i.e., who renounces both merit and demerit becaus
 he who is like this and devoted to Me is dear to Me.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यः एवंभूतो भक्तिमान् स मे प्रियः – one who is such a devotee is dear to ME.
 

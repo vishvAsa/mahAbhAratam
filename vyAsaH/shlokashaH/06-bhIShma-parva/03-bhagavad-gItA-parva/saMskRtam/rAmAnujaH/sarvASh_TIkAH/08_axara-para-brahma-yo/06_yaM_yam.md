@@ -13,7 +13,7 @@ title = "06 यं यम्"
 ॥8.6॥ न केवलम् ईश्वर-विषयान्तिम-प्रत्यय-स्वभावो ऽयम् इति मन्तव्यं, किन्तु सर्व-साधारणम् इदम् अत्राप्य् उक्तम् इति प्रयोजकाकारो "**यं यम्**" इति श्लोकेनोच्यत इत्याह -- **स्मर्तुर्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.6 8.6 8.6 स् मर्तुःस्मर्तुः स्वविषयसजातीयाकारतापादनम् अन्त्यप्रत्ययस्य स्वभाव इति सुस्पष्टम् आह –
 
@@ -50,7 +50,7 @@ It is not that the nature of final thought is such with respect to Bhagavan. It 
 न ह्य् आदि-भरत-मृगत्वे जन्मान्तर-व्यवधानम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वा अपि – This shows there is no definite rule that one will think about a particular aspect only.
 
@@ -77,7 +77,7 @@ The final thought arises only with reference to objects pervioulsy ruminated upo
 तस्मिन् भावो भावितो येनेति वा तद्-भाव-भावितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सदा तद्भावभावितः - This explains the cause of अन्तिमस्मृति. It means तद्भावना वासितः - तस्मिन् भावो भावितो येन इति वा तद्भावभावितः. This shows the importance of अन्तिमस्मृति and Bhashyakarar was very concerned about all chetanas how they will get the right kind of smruti in the end and how will they uplift themselves and then found varaha charama sloka where Bhagavan says अहं स्मरामि मद्भक्तम् – a prapanna need not worry as Bhagavan himself will remember such a one and take him to uttama gati. Sloka
 

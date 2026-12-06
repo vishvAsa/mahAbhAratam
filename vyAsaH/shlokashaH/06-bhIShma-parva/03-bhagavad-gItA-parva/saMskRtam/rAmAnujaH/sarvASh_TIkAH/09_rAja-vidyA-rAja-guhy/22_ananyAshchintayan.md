@@ -33,7 +33,7 @@ title = "22 अनन्याश्चिन्तयन्तो माम्"
 "**अनन्याश् चिन्तयन्तः**" इति समभिव्याहार-सामर्थ्याच् चिन्तनाद् अन्यस्य निषेध-सिद्धिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 महात्मानः तु निरतिशयप्रियरूपं मच्चिन्तनं कृत्वा माम् अनवधिकातिशयानन्दं प्राप्य न पुनरावर्तन्ते इति तेषां विशेषं दर्शयति -
 
@@ -67,7 +67,7 @@ bliss. This is their specialty. Such noble ones are praised here. This is as tol
 प्रतीकोपासन-व्यवच्छेदार्थम् इदम् उक्तम् इत्य् अभिप्रायेणाह -- **अन्यूनम्** इति। अखण्डित-गुण-विभूतिकम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनन्यप्रयोजनाः not desiring for any other benefit and not able to support their very existence: not desiring for any other benefit and not able to support their very existence without contemplating on ME, having my contemplation as their sole benefit,
 
@@ -103,7 +103,7 @@ In the case of such devotees aspiring after eternal union with Me, I Myself unde
 **वहामि** ददामीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तेषां नित्याभियुक्तानां - मयि नित्याभियोगं काङ्क्षमाणानाम्, अहं मत्प्राप्तिलक्षणं योगम्, अपुनरावृत्तिरूपं क्षेमं च वहामि – वहामि अहम् the word अहम् indicates Bhagavan’s परमोदारत्व and सौशील्य. His utmost generosity and quality of mingling with very ordinary beings as though there is no difference. The meaning of योगक्षेम is – अप्राप्तस्य प्राप्तिः योगः, प्राप्तस्य परिरक्षणम् क्षेमः. It is said that Bhagavan gives आनुषङ्गिकभोगs for those who desire moksha alone also by himself. But even then, HE does not give another body etc which are of no use for them. So he gives them HIMSELF and that is the Yoga for them and HE protects it for ever so that they never return back to samsara. This YogaKshema no one else can give other than Bhagavan because others including Chaturmukha Brahma cannot protect their own wealth etc as they are also part of srushtipralaya cycle. So Bhagavan says that for such Bhaktas HE HIMSELF gives them this Yoga Kshema.
 

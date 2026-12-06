@@ -14,7 +14,7 @@ title = "08 ज्ञानविज्ञानतृप्तात्मा"
 अथ तयोर् हेतुर् उच्यते -- **ज्ञान** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञान Endowed with the knowledge of the nature of the Self विज्ञान and with the specific knowledge that it is distinct from matter तृप्तात्मा one who is satisfied in his mind, कूटस्थः onw who is firmly established in the Self which is of the nature of pure consciousness and is continuing without undergoing any change विजितेन्द्रियः an aspirant who has won over the sense organs समलोष्टाश्मकाञ्चनः one who treats a lump of mud, stone, and gold all equally योगी such a karmayogi युक्तः इत्युच्यते is said to be eligible for practicing yoga.
 
@@ -40,7 +40,7 @@ That Karma Yogin whose mind is content with the knowledge of the self and the kn
 तत्-सामग्री-परत्वाद् वाक्यस्येति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानविज्ञानतृप्तात्मा – An aspirant who is fully satisfied in his mind with the knowledge of the real nature of the Self and with the specific knowledge that it is different and distinct from matter being of pure consciousness, कूटस्थः – means one who is established steadfast in the consciousness nature of the Self which is common to all individual selves and which keeps recurring in all the states such as deva, manushya etc., an recurring in all the states such as deva, manushya etc., and for that reason only having won d for that reason only having won over the sense organs, treating equally a lump of mud, stone and gold - meaning because he is established in the contemplation of the Self which is different and distinct from matter he does not find any joy in the experience of material objects such as mud or stone or gold and so has nce of material objects such as mud or stone or gold and so has equal use from all of them, such a Karmayogi is said to be युक्त – meaning is eligible for the practice of Yoga of the form of attaining the vision of the Self. In the previous sloka, the aspects of winning over the senses and tolerating the dualities of life was told. In this sloka, the causes of that are told.
 
@@ -77,7 +77,7 @@ That Karma Yogin whose mind is content with the knowledge of the self and the kn
 पूर्व-श्लोकोक्त-जितेन्द्रियत्वादाव् हेतुर् अयम् उक्त इत्याह -- **तत एवेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कूटस्थः - देवाद्यवस्थासु अनुवर्तमान-सर्वसाधारण-ज्ञानैकाकारात्मनि स्थितः, तत एव विजितेन्द्रियः,- The word कूट here means pure Self in औपचारिक sense. That is in a sense of courtesy. It indicates that inspite of coming into contact with a continuous flood of changes which come and go and are impermanent, the Self does not undergo any change or deterioration in the essential nature. Even tough a Self gets associated and dissociated with bodies such as deva, manushya etc and such states keep continuing in a flood of births and deaths, he is unchanged as taught in the sloka न जायते म्रियते वा विपश्चि त् (2-20) and so on and hence is addressed as कूट here. That is he is firm and unchanged. That is the cause for attaining जितेन्द्रियत्व told earlier and hence bhashya is तत एव जितेन्द्रियः. समलोष्टाश्मकाञ्चनः – प्रकृति-विविक्त-स्वरूपनिष्ठतया प्राकृतवस्तुविशेषेषु भोग्यत्वाभावात् लोष्टाश्मकाञ्चनेषु समप्रयोजनो यः कर्मयोगी – How can one see mud, stone and gold as equal is explained as समप्रयोजनः - since he does not find any joy in any of them, they are all of same use and treated just as grass is the bhava.
 
@@ -118,7 +118,7 @@ he, that Karma Yogin, is called integrated i.e., fit for the practice of Yoga wh
 यद् वा प्रकृति-प्रत्यययोर् अर्थ-भेद-विवक्षया **योगाभ्यासार्ह** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स युक्त इति उत्यते – आत्मावलोकनरूप-योगाभ्यासार्ह इति उच्यते – The word युक्तः has the meaning योग्यः here. One who is qualified for practicing Yoga or meditation.
 

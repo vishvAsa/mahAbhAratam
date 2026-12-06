@@ -68,7 +68,7 @@ title = "33 श्रेयान्द्रव्यमयाद्यज्�
 एतेन **येन भूतान्य् अशेषेण द्रक्ष्यसि** \[4।35\] इत्य् एतद् अपि निर्व्यूढम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अन्तर्गतज्ञानतया कर्मणो ज्ञानाकारत्वम् उक्तम्; तत्र अन्तर्गतज्ञाने कर्मणि ज्ञानांशस्य एव प्राधान्यम् आह –
 
@@ -133,7 +133,7 @@ This knowledge alone, which is to be obtained by all means, is practised as comp
 एतेन कर्मणः स्वान्तर्भूत-ज्ञाने परिसमाप्तिः साक्षात्कार-लक्षण--साध्य-दशा-विवक्षयेत्य् उक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 In karmayoga which has two facets the aspect of knowledge of Self is superior to the aspect of materials. Because all karmas and also anything other than that which is also accepted, for all those things the fruition is in the knowledge of the Self. Because of that only that knowledge of the Self only which is attainable by all these means, that only is being repeatedly practiced as an integral part of Karmayoga. When that is being contemplated upon regularly and continuously, it gradually attains the state of realization.
 

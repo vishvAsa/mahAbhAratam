@@ -13,7 +13,7 @@ title = "23 यः शास्त्रविधिमुत्सृज्य"
 ॥16.23॥ आसुर-स्वभावेषु मूलतया प्रधान-भूतास् त्रय उक्ताः; तेभ्यो ऽपि प्रधानतमः परिहार्यो हेतुर् अनन्तरम् उच्यत इत्याह -- **शास्त्रानादर** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 16.23 16.23
 
@@ -35,7 +35,7 @@ Here Sastra means Vedas. Vidhi stands for injunction.
 विधायक-वाक्यस्य शास्त्र-शब्देनोपात्तत्वात् तद्-व्यापारो ऽत्र विधि-शब्द-विवक्षित इत्याह -- **विधिर् अनुशासनम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शास्त्रं वेदाः - सर्वावस्थ-समस्तपुरुष-हितानुशासनात् शास्त्रशब्दो वेदेष्वेव प्रथमतः प्राप्तः - Because Vedas ordain what is good to all at all times, the word shaastra means Vedas in the first place. वेदशास्त्रात् परं नास्ति it is said – meaning वेदाख्यं शास्त्रम् – so shaastra means veda only. Bhashyakarar begins
 
@@ -71,7 +71,7 @@ He who abandons My injunction called Vedas and acts under the influence of desir
 "अथ केन प्रयुक्तो ऽयं" [3।36], "काम एष क्रोध एषः" [3।37] इत्याद्य्-उक्त-काम-प्रयुक्तेत्य् उक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शास्त्रानादरः अस्य नरकस्य प्रधानहेतुः इति आह –
 
@@ -119,7 +119,7 @@ does not attain perfection, He does not reach any Siddhi in the next world, nor 
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न स सिद्धिम् अवाप्नोति – he does not attain any siddhi,
 
@@ -148,7 +148,7 @@ let alone the attainment of the supreme state. It is not possible for him to do 
 कैमुत्य-प्रदर्शनायात्रान्य-सुख-समभिव्याहार इत्याह -- **कुतः परां गतिम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न परां गतिम् - कुतः परां गति प्राप्नोति इत्यर्थः – and does not attain ultimate goal – means where is the question of he attaining ing the ultimate goal.
 

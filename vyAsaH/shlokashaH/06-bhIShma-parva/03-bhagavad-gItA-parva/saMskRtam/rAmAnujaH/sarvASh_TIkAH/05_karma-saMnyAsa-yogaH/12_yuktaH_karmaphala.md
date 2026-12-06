@@ -13,7 +13,7 @@ title = "12 युक्तः कर्मफलम्"
 ॥5.12॥ एकस्यैव कर्मणो बन्ध-हेतुत्वं मोक्ष-हेतुत्वं च फल-सङ्ग-तद्-अभावादि-रूप-सहकारि-विशेषाद् युज्यत इतीमम् अर्थं विशदयति -- **युक्त** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 युक्तः A Karmayogi कर्मफलं त्यक्त्वा having given up desire in fruits of karma, नैष्ठिकᳵ शान्तिम् आप्नोति attains the bliss of the form of experience of the Self. अयुक्तः One who is not established in Karmayoga, कामकारेण फले सक्तः having desire in fruits due to the temptation of getting benefits निबध्यते is bound by samsara.
 
@@ -37,7 +37,7 @@ title = "12 युक्तः कर्मफलम्"
 तच् चात्र फलान्तर-विरक्ति-पूर्वकम् आत्म-प्रावण्यम् एवेति व्यञ्जनाय **आत्म-व्यतिरिक्ते**त्याद्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 युक्तः - आत्मव्य तिरिक्तफलेषु अचपलः आत्मैकप्रवणः – The meaning of युक्तः is equanimity of mind – समाहितचेतस्त्वम्. That is nothing but deep interest in the experience of the Self while renouncing every other fruit. So Bhashya is according to that.
 
@@ -62,7 +62,7 @@ If a man renounces the fruits of actions and performs actions merely for the pur
 निष्ठायां भवतीति नैष्ठिकी।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्मफलं त्यक्त्वा केवलम् आत्मशुद्धये कर्मानुष्ठाय – The अनुष्ठान of karmas was told earlier and that is here अर्थसिद्ध – कर्मफलं त्यक्त्वा means performing Karma for the sake of purifying the Self is understood. नैष्ठिकᳵ शान्तिम् आप्नोति; स्थिराम् आत्मानुभवरूपां निर्वृतिम् आप्नोति - नैष्ठिकीम् – निष्ठायां भवाम् – नितरां स्थितिः निष्ठा. – Being firmly established in a particular state – being steadfast we can say. The words नैष्ठिकᳵ शान्तिम् is not साक्षान्मोक्ष and that is indicated as स्थिराम् आत्मानुभवरूपाम् निर्वृतिम्. That is according to context here.
 
@@ -93,7 +93,7 @@ The unsteady person is one who is inclined towards fruits other than the self. H
 वर्तमान-व्यपदेशाद् वा तथा विवक्षा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 नित्यसंसारी – we do not accept in svarupa nityasamsara as it is possible for all Jivatmas to attain
 
@@ -134,7 +134,7 @@ sloka.
 What is said is this: Free of attachment for fruits and attributing one's actions to Prakrti which has developed into the form of senses, one should perform actions merely to free the self from bondage. Next, the shifting of agency to Prakrti, from which the body has come into existence, is described:
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ह्मण्याधायब्र ह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः ।  
 लिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥ 10 ॥

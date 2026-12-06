@@ -15,7 +15,7 @@ title = "+2"
 इति-कर्तव्यतात्वं प्रथयति तद् एवम् इति। 
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 The सङ्गति is being told here for the adhyaya. First there could be doubt that the second chapter is talking about the जीवात्म only. This shastra being मोक्षशास्त्र, it should talk about परमात्मन्. Why is the nature of Jivatman told and how is this relevant in मोक्षप्रधानशास्त्र? This doubt is cleared here by detailing that the knowledge of the Jivatman is accessory to upasana and the same is established with shruti pramanas.
 
@@ -51,7 +51,7 @@ Explanations from Tatparya Chandrika rika
 एवम् इति स्वोक्तौचित्यं निर्दिशति।  
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद् एवं – तत् means the way the teachings are depicted in second chapter as told and rejecting the way in which other darshanas interpret these meanings. एवम् – means the aptness of what is explained so far in our commentary – स्वोक्त-औचित्य. मुमुक्षुभिः प्राप्यतया वेदान्तोदित – What is established by hundreds of श्रुतिवाक्यसs such as ‘ब्रह्मविदाप्नोति परम्’ (तै), ‘परं ज्योतिरुपसंपद्य (छा.8-3-4), ‘परात्परं पुरुषमुपैति’ (मु.3-2-8), ‘रसं ह्ये वायं लब्ध्वा आनन्दी भवति’ (तै.), ‘परमं साम्यमुपैति’ (मु.3-1-3) and others and also by groups of sutras such as ‘कर्मकर्तृव्य पदेशाच्च’ (ब्र.1-2-
 4) (comes in सर्वत्रप्रसिद्ध्यधिकरण (1-2-1). The Bhashya for this sutra is ‘एवमितः प्रेत्य अभिसंभवितास्मि’ (छा.3-14-4) – departing from this body, I shall attain HIM’ Here the कर्ता (attainer) and कर्म (object of attainment) are told as different – प्राप्यतया उपास्यो निर्दिश्यते; प्राप्तृतया च जीवः । ततश्च जीवादन्यदेव इदं परं ब्रह्म’. Here the plural in मुमुक्षुभिः indicates that the object of attainment in all the brahmavidyas is one and the same.
@@ -76,7 +76,7 @@ Explanations from Tatparya Chandrika rika
 आत्म-दर्शनस्य पर-विद्याङ्गतायां प्रमाणं प्रपञ्चयति प्रजापतीति। 
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वेदान्तोदित – also indicates that this is उपबृम्हण and is explaining what is told in the वेदs.
 
@@ -140,7 +140,7 @@ Brahman common to all vidyas is told by these two attributes.
 इति परिशुद्धं स्वरूपम् उक्तवान्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कारण-शोधक-वाक्य-ऐकार्थ्यम् – The kaarana vakyas are those which tell about creation of this world. Shodhaka vakyas are thos which tell the essential nature of Brahman. These vakyas are to be interpreted without any contradiction. kaarana vakyas say that there is परिणाम during creation, सत्यं.. and such shodhaka vakyas say Brahman is unchanging in nature. So the contradiction is removed if we understand the relationship between the कारण and the कार्य, that thay are different states of the same object and the modifications are only in the अचेतन and जीव which are like body to paramatman and HE is always unchanging. So both are explained giving primary meaning to shruti vakyas.
 
@@ -178,7 +178,7 @@ Brahman common to all vidyas is told by these two attributes.
 पर-विद्याङ्गं प्रत्यग्-आत्म-दर्शनम् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सामान्यशब्दानां विशेषोपसंहारम् – The common words such as आकाश, ज्योति, सत्, ब्रह्म, आत्म are all cultimating in the विशेषशब्द पुरुषोत्तम or नारायण.
 
@@ -230,7 +230,7 @@ Brahma, Vishnu and Shiva and they are all set to naught. The various views are t
 जीवालम्बन-योग-परत्वं युक्तम्। 
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्राप्त्युपायभूत-वेदनोपासनध्यानादिशब्दवाच्यां – The means to attain such Brahman is told in the shruti using the words वेदन, ध्यान, उपासन etc. आत्मानमुपासीत, परमपुरुषमभिध्यायीत, यो वेद निहितं गुहायाम्, कारणं तु ध्येयः etc. are the examples. This shows that the means as told by other darshanas as only jnana, only karma or jnana-karma together etc are all rejected and also shruti says ‘नान्यः पन्था विद्यतेयनाय’ (पु.सू.), ‘नायमात्मा’ (कठ.1-2-23) that there is no other means than upasana. So the सामान्य शब्दs such as वेदन, ध्यान are all culminating in the भक्तिलक्षणविशेष which is भक्तियोग. That is told here in Bhashya.
 
@@ -278,7 +278,7 @@ Brahma, Vishnu and Shiva and they are all set to naught. The various views are t
 इति। 
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तदैकान्तिकात्यन्तिक- The word तत् here shows that the उपास्य and प्राप्य are same. The meaning of एकान्तिक is given as ‘एकान्तिकत्वं नाम देवतान्तर-फलान्तरपरित्यागेन प्राप्य-प्रापकभूत-एकनिष्ठत्वम्’. For this there are many pramanas – in मोक्षधर्म it is told ‘ब्रह्माणं शितिकण्ठं च याश्चान्या देवताः स्मृताः । प्रतिबुद्धा न सेवन्ते यस्मात् परिमितं फलम्’ (मो.342-36). Also in बार्हस्पत्य स्मृति it is told as ‘परमात्मनि यो रक्तः विरक्तः अपरमात्मनि’. In Gita also, ‘भक्त्या त्वनन्यया शक्यः अहमेवं विधोर्जुन’ (11-54), ‘मयि चानन्ययोगेन भक्तिरव्य भिचारिणी’ (13-10) etc. The word अत्यन्त shows that there is no end or destruction to it. So, even during the state of moksha (फलदशा), it is present is told as आत्यन्तिक. The bhakti becomes निरतिशय as it goes through बहुल, बहुलतर and बहुलतम states starting with उपायदशा and attaining its highest state in the फलदशा. भक्ति वक्तुं तदङ्गभूतम् – Here the commentary indicates that the अङ्ग is told first in order to tell about भक्ति. This is similar to the Brahma sutras where the इतिकर्तव्य ता (कर्मs as accessories) is depicted first and then the भक्तियोग.
 
@@ -310,7 +310,7 @@ Brahma, Vishnu and Shiva and they are all set to naught. The various views are t
 इति शारीरक-भाष्यादिषु विशदं व्याख्यातम्। 
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'य आत्मापहतपाप्मा' (छा छा॰ उ॰ 8।7।1) इत्यादि प्रजापति-वाक्योदितं प्राप्तुः आत्मनो याथात्म्यदर्शनं तन्नित्यताज्ञानपूर्वकासङ्गकर्मनिष्पाद्यज्ञानयोगसाध्यम् उक्तम् – प्राप्तुश्च प्रत्यगात्मनः - the nature of the Individual Self प्राप्तृ is being told is indicated. प्राप्तुः shows it is different from प्राप्य who is ब्रह्म. The pramanas for establishing आत्मदर्शन that is the vision of the Individual Self as an accessory to उपासना or भक्तियोग or परविद्या are shown. प्रजापतिवाक्ये हि दहरवाक्योदितपरविद्याशेषतया प्राप्तुः आत्मनः स्वरूपदर्शनं 'यस्तमात्मानमनुविद्य विजानाति' (छा छा॰
 
@@ -360,7 +360,7 @@ whatever one medidates on he attains that – shows paramatmopasana leads to par
 तथात्वम् अध्यवसातव्यम् इत्य् उक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इतिपरविद्याफलेनोपसंहृतम् – The fruit of प्रत्यगात्मज्ञान is the same as what is obtained from परविद्या which was told as मत्वा धीरो हर्षशोकौ जहाति and मत्वा धीरो न शोचति etc. Here it is told in a similar way as विज्ञनसारथिर्यस्तु etc. So separate fruit is not mentioned for pratyagatma sakshatkara and it is the same as paravidya and this means it is accessory to paravidya. विज्ञानसारथिः - समीचीनविज्ञानमननशाली – one who has sound intellect as charioteer and controlled mind as the bridle (the reins with which the horses are controlled).
 
@@ -390,7 +390,7 @@ So this way, by examining the उपक्रम and उपसंहार of th
 स-प्रयोजनत्वाय प्रपञ्चन-प्रकारम् आह स-साधनम् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः परम् अध्या अध्यायचतुष्टयेन इदम् एव प्राप्तुः प्रत्यगात्मनो दर्शनं ससाधनं प्रपᲲयति – Thus, ending the sangati with a brief conclusion, the subject matter of the remaining part of the first षट्क (six chapters) is told. Even though it is considered one unit as षट्क, there can be sub-chapters dealing with the subject matter sometimes briefly and sometimes in detail.
 

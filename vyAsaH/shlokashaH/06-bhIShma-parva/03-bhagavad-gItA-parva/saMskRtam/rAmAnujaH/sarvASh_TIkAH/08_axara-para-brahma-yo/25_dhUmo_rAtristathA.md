@@ -18,7 +18,7 @@ This denotes the world of the manes etc., described by the term 'starting with s
 **पितृ-लोकादेर्** इत्य् आदि-शब्देनाकाश-चन्द्र-ग्रहणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.25 8.25
 
@@ -51,7 +51,7 @@ Here the term Yogin connotes one associated with good actions.
 इत्यादिका श्रुतिर् अत्रोपबृंहिता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतत् च धूमादिमार्गस्थपितृलोकादेः प्रदर्शनम् । अत्र योगि शब्दः पुण्यकर्मसम्बन्धिविषयः – In the word पितृलोकादेः, आदि indicates आकाश, चन्द्र and others. The word योग here just means उपाय or mere association which is the general meaning of योग. Hence for such people धूमादिमार्ग and पुनरावृत्ति is told. And
 

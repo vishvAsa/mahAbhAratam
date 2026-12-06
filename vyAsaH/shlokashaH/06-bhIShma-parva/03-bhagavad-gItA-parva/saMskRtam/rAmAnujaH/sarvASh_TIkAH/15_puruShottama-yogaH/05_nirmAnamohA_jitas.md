@@ -30,7 +30,7 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 तद् एव विवृणोति -- **पुरातना ही**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अमूढाः Those who are knowledgeable, निर्मानमोहाः and do not have the delusion of the nature of perceiving what is not ehe Self as the Self, जितसङ्गदोषाः who have over come the defect of attachment to sense objects caused by triguna, अध्यात्मनित्याः always contemplating on the nature of the Self, विनिवृत्तकामाः not having desire in anything other than the Atman, सुखदुःखसंज्ञैः द्वन्द्वैः विमुक्ताः who are liberated from the dualities called sukha-dukha, तत् अव्य यं पदं गच्छन्ति they attain the atma svarupa which is of the nature of boundless consciousness.
 
@@ -62,7 +62,7 @@ Thus, when they have taken refute in Me, become free from 'perverse notions cone
 "**अमूढाः**" इति पृथग्-उक्तेर् अत्र मान-मोह-मेलन-व्याख्यानम् अयुक्तम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं मां शरणमुपगम्य निर्मानमोहाः - निर्गत अनात्मात्माभिमानरूपमोहाः - Having got rid of the delusion of the natu nature of thinking what is not atman as atman after having surrendered unto ME as told, re of thinking what is not atman as atman after having surrendered unto ME as told,
 
@@ -85,7 +85,7 @@ Thus, when they have taken refute in Me, become free from 'perverse notions cone
 आत्म-सङ्ग-व्यवच्छेदाय **गुणमये**ति विशेषणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 जितसङ्गदोषाः - जित गुणमयभोग सङ्गाख्यदोषाः,:,:, - Having won over the defect of the nature of attachment to sense experiences caused by satva and other gunas,
 
@@ -111,7 +111,7 @@ Thus, when they have taken refute in Me, become free from 'perverse notions cone
 योग-काले नैरन्तर्येणोत्थान-काले ऽपि प्राचुर्येणाध्यात्म-ज्ञान-निरतत्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अध्यात्मनित्याः - आत्मनि यत् ज्ञानं तत् अध्यात्मम्, आत्मज्ञाननिरताः,:,:, - Adhyatma means the true knowledge of the Atman, Adhyatma-nityah means those who are established incessantly in the contemplation of the nature of the Self,
 
@@ -135,7 +135,7 @@ when they have 'turned away from desires' other than this self-knowledge;
 सङ्ग-कामयोर् हेतु-हेतुमद्-भावस्य पूर्वोक्तत्वाच् चापुनरुक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विनिवृत्तकामाः - विनिवृत्त तदितरकामाः,:,:, - not having desire in anything other than the Atman, ving desire in anything other than the Atman, www.sadgopan.org
 
@@ -157,7 +157,7 @@ when they are liberated from 'dualities called pleasure and pain' -
 इदं चोपाय-दशा-विवक्षायां द्वन्द्व-तितिक्षा-परं, फल-दशा-परत्वे दुःखात्यन्त-निवृत्ति-परम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सुखदुःखसंज्ञै खसंज्ञैः द्वन्द्वैश्च विमुक्ताः,:,:, - having got rid of dualities known as sukha es known as sukha-dukha, ukha,
 
@@ -190,7 +190,7 @@ such 'undeluded souls', namely, those who are able to discern the natures of sel
 अन्योन्य-व्यावर्तकासाधारण-धर्म-प्रतीत्या ह्य् आत्मानात्मैक्य-मोहो निवर्तनीय इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अमूढाः - आत्मानात्म स्वभावज्ञाः,:,:, - having known the nature of self and what is not the self,
 
@@ -224,7 +224,7 @@ attain to that 'imperishable status'. They attain the self as It is, in the form
 अन्यथा पर-स्थान-प्रतिपादनानन्तरं "**ममैवांशः**" इति बद्धावस्थ-जीव-निर्देशो ऽपि नातीव सङ्गत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तदव्य यं पदं गच्छन्ति – अनवच्छिन्न ज्ञानाकारम् आत्मानं यथावस्थितं प्राप्नुवन्ति – they attain the Self of the nature of unlimited consciousness as it exists.
 
@@ -247,7 +247,7 @@ Conseently for those who seek refuge in Me, all actions become easy of performan
 उक्त-शङ्का-परिहारतया **तम् एव** \[15।4\] इत्यादेः पिण्डितं तात्पर्यम् आह -- **मां शरणम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मां शरणम् उपगतानां – To those who have surrendered unto ME,
 

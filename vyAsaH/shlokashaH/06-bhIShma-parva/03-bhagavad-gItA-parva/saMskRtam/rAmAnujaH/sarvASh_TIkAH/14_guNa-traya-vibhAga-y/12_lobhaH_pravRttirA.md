@@ -18,7 +18,7 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 **लोभः प्रवृत्तिः** इत्यादौ स्पृहा-शब्द-पौनरुक्त्य-परिहाराय रूढि-प्रकर्ष-सिद्धं लोभ-शब्दार्थम् आह -- **स्वकीय-द्रव्यस्यात्याग-शीलतेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भरतर्षभ Hey Arjuna, the distinguished of Bharata clan, लोभः miseriness of the nature of not parting with one’s possessions प्रवृत्तिः engaging in activities without any purpose कर्मणाम् आरम्भः starting to engage in karmas which yield various benefits अशमः wavering senses स्पृहा unsatiated desire in experience of sense objects एतानि रजसि विवृद्धे सति जायन्ते all these happen when the quality of rajas is pronounced.
 
@@ -36,7 +36,7 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 'Activity' is the disposition to be active devoid of any purpose.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रवृत्तिः - प्रयोजनम् अनुद्दिश्य अपि चलनस्वभावता – प्रवृत्तिः means the nature of doing some work or action: means the nature of doing some work or action without any purpose.
 
@@ -59,7 +59,7 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 अतश् च **प्रवृत्ति**-शब्दो ऽत्र ततो व्यावृत्त-तृण-च्छेदाङ्ग-कम्पादि-वृथा-चेष्टा-विषय इत्याह -- **प्रयोजनम् अनुद्दिश्यापि चलन-स्वभावतेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आरम्भः कर्मणां - फलसाधनभूतानां कर्मणाम् आरम्भः - आरम्भः कर्मणाम् means starting to engage in acts which are means to acquiring benefits.
 
@@ -85,7 +85,7 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 पूर्व-श्लोकवद् अत्रापि गुण-विवृद्धि-लिङ्गोपदेश-परताम् आह -- **यदेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अशमः - इन्द्रियानुपरतिः – अशमः means: means not controlling the senses and letting them to wander here and there in search of experience of sense objects. स् पृस्पृहा हा - विषयेच्छा – extreme longing to experience objects of senses.
 

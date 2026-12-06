@@ -65,7 +65,7 @@ title = "04 भूमिरापोऽनलो वायुः"
 अत्र सम्बन्ध-सामान्य-विहितापि षष्ठी स्व-स्वामि-लक्षण-सम्बन्ध-विशेष-पर्यवसिता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भूमिः The Earth आपः water अनलः fire वायुः air खं ether मनः the mind बुद्धिः the mahat tatva अहङ्कारः ahankaara tatva इति इयं मे प्रकृतिः like this prakruti of mine अष्टधाभिन्ना is divided into eight categories.
 

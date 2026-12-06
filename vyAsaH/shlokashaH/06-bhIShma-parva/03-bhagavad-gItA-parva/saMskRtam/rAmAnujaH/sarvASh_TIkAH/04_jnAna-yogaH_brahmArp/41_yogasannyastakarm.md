@@ -45,7 +45,7 @@ The countless ancient Karmas which constitute the cause of bondage, do not bind 
 परम-प्रयोजनोपसंहार-रूपत्व-व्यञ्जनाय **बन्ध-हेतु-भूते**त्यादिकम् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगस᳗यस्तकर्माणं योगस᳗यस्तकर्माणं ज्ञानसञ्छिन्नसंशयम् ।  
 आत्मवन्तं न कर्माणि निब᳔न्ति निब᳔न्ति निब᳔न्ति धनञ्जय ॥ 41 ॥

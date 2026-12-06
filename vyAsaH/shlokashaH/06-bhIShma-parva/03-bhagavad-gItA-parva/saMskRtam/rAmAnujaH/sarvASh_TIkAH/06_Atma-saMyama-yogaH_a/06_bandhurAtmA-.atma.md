@@ -13,7 +13,7 @@ title = "06 बन्धुरात्माऽऽत्मनस्तस्�
 एकस्यैवैकं प्रति बन्धुत्वं रिपुत्वं च व्याहतम् इति शङ्का परिह्रियते -- **बन्धुरात्मेति** श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 येन आत्मना By whom आत्मैव जितः his mind only is won over तस्य आत्मनः for such a person आत्मा बन्धुः the mind only becomes a relative. अनात्मनस्तु For one who has not controlled the mind आत्मैव his mind only शत्रुवत् शत्रुत्वे वर्तेत remains in enemity just as an enemy.
 
@@ -65,7 +65,7 @@ In the case of one whose mind is not conered in this way, his own mind, like an 
 शत्रु-कृत्यम् इह शत्रुत्वं विवक्षितम् इत्याह -- **स्व-निश्श्रेयस-विपरीत** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 येन पुरुषेण स्वेन एव स्वमनो विषयेभ्यो जितं तन्मनः तस्य बन्धुः – Winning over the mind means making it to turn away from sense experiences and that is indicated in Bhashya as विषयेभ्यो जितम्. अनात्मनः - अजितमनसःस्वकीयम् एव मनः स्वस्य शत्रुवत् शत्रुत्वे वर्तेत - स्वनिःश्रेयसविपरीते वर्तेत इत्यर्थः – The mula sloka has आत्मैव. The meaning of एव is that is explained as स्वकीयमेव मनः. स्वकीयम् means the mind which is subservient to oneself, that itself has become an enemy is the bhava. One has to win over one’s mind by oneself. What was told earlier - Nigraha: kim karishyati – shastra also can not restrain one but can only provide the knowledge. And effort has to be put by oneself to control it is the bhava.
 
@@ -97,7 +97,7 @@ It has been stated by Bhagavan Parasara also: 'The mind of man is the cause both
 इति शङ्कायां कर्म-कर्त्रादि-भेद-व्यपदेशौचित्यात् पूर्वोत्तरानुसन्धानाच् च सिद्धम् एवार्थं संवादेन द्रढयति -- **यथोक्तम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथोक्तं भगवता पराशरेण अपि - 'मन एव मनुष्याणां कारणां बन्धमोक्षयोः । बन्धाय विषयासङ्गि मुक्त्यै निर्विषयं मनः ॥' (वि॰ पु॰ 6।7।28) इति – To answer the doubt how can winning over the mind mean turning it away from sense experiences, the reference from Vishnu Purana is given.
 

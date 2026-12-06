@@ -59,7 +59,7 @@ title = "+रामानुजः"
 साक्षाद् अध्यायार्थानां सङ्गतिं प्रदर्श्य प्रासङ्गिकं पुनर् आह -- **प्रसङ्गाच् चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 In order to establish the sangati for the fourth chapter with previous chapter, the main teachings of the third chapter are summarized.
 

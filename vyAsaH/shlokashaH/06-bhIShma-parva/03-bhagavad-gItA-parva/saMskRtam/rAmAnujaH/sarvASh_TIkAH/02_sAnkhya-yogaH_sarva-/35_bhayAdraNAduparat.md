@@ -15,7 +15,7 @@ title = "35 भयाद्रणादुपरतम्"
 **बन्धु-स्नेहाद्** इत्यादि -- शूरस्य सतः स्नेह-कारुण्याभ्यां निवृत्तस्य मे कीर्तिर् एव स्याद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 बन्धुस्नेहात् कारुण्याच्च युद्धात् निवृत्तस्य शूरस्य मम अकीर्तिः कथम् आगमिष्यति इतिअत्राह
 
@@ -58,7 +58,7 @@ Great warriors like Karna, Duryodhana, etc., hitherto held you in high esteem as
 सुग्रहत्वं चात्र सुग्रहत्वाभिमान-विषयत्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 येषां कर्णदुर्योधनादीनां महारथानाम् – What is told in mula as येषां indicating ‘being well known’ is commented upon as karna, duryodhana and others. By this, the huge अपकारs which they did is being reminded. Even though
 
@@ -104,7 +104,7 @@ Because turning away from battle does not happen in the case of brave enemies th
 यदि शूरत्व-वैरित्वयोर् अन्यतरन् न स्यात्, तदा युज्येताप्य् अन्यथा-सिद्धिर् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 – For the Brave ones, turning away from a war does not befit them except due to fear of enemies. Brave ones never turn back due to बन्धुस्नेह etc and if at all they turn back it is only out of fear of the enemies.
 
@@ -122,7 +122,7 @@ Further,
 Moreover
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ककिं च –
 

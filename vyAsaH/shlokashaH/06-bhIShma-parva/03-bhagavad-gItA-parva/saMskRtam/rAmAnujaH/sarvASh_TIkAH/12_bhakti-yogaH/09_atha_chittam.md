@@ -74,7 +74,7 @@ By the repeated practice of remembrance full of immense love, concentrate your m
 **स्थिरं चित्त-समाधानं लब्ध्वेत्य्** उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ मयि चित्तं स्थिरं समाधातुं न शक्नोषि If you are not able to fix your mind firmly in ME ततः for that reason only, धनञ्जय Hey Arjuna, अभ्यासयोगेन by means of remembering ME again and again माम् आप्तुम् इच्छ desire to attain ME. अथ सहसा एव मयि स्थिरं चित्तं समाधातुं न शक्नोषि, ततः अभ्यासयोगेन माम् आप्तुम् इच्छ – स् वाभाविकानवधिकातिशयस्वाभाविकानवधिकातिशय-सौन्दर्य-सौशील्य-सौहार्द-वात्सल्य-कारुण्य-माधुर्य-गाम्भीर्यौदार्यशौर्य-वीर्य-पराक्रम-सा सार्वज्ञ-सत्यकामत्व-सत्यसंकल्पत्व-सर्वेश्वरत्व-सकलकारणत्वाद्यसंख्येयकल्याण-गुणसागरे निखिलहेयप्रत्यनीके मयि निरतिशयप्रेमगर्भ-स्मृत्यभ्यासयोगेन स्थिरं चित्तसमाधानं लब्ध्वा मां प्राप्तुम् इच्छ ।  
 अथ सहसा एव मयि स्थिरं चित्तं समाधातुं न शक्नोषि, - If you are not able to fix your mind firmly in ME at

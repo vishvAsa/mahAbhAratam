@@ -15,7 +15,7 @@ title = "13 इदमद्य मया"
 एतेन पूर्वोक्त-चिन्ता-विषयानन्त्यम् अप्य् उदाहृतं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 16.13
 
@@ -42,7 +42,7 @@ This land, sons etc., have I gained solely by my ability and not by the help of 
 एवकाराभिप्रेतं विवृणोति -- **नादृष्टादिनेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इदं क्षेत्रपुत्रादिकं सर्वं मया - मत्सामर्थ्येन एव लब्धम्, - All these land, children and others – all these were obtained only by my capability and cleverness.
 
@@ -67,7 +67,7 @@ I shall attain this desire also myself and not by good fortune or any other mean
 एवम् एवोत्तम-पुरुषाकृष्टाहं-शब्द-व्याख्यान-रूपे **अहम् एवेत्यादाव्** अप्य् अभिप्रायः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इमं च मनोरथम् अहम् एव प्राप्स्ये, न अदृष्टादिसहितः, - This desire of mine also I will only attain and not t being assisted by adrushtaa and others.
 
@@ -83,7 +83,7 @@ I shall attain this desire also myself and not by good fortune or any other mean
 This wealth, gained solely by my ability, is with me.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इदं धनं मत्सामर्थ्येन लब्धं मे अस्ति, इदम् अपि पुनः मे मत्सामर्थ्येन एव भविष्यति – This wealth also is mine being acquired solely by my own capability. This also again will be mine solely due to my own capability.
 

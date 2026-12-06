@@ -13,7 +13,7 @@ title = "14 असौ मया"
 ॥16.14॥ एवम् इष्ट-प्राप्ताव् अभिप्राय उक्तः; अथानिष्ट-निवृत्ताव् उच्यते -- **असौ मयेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 16.14
 
@@ -39,7 +39,7 @@ This enemy has been slain by me, powerful as I am.
 अत्र **मया** इत्यादेः शत्रु-हननोपयुक्त-गुणवत्ताभिमान-गर्भताम् आह -- **बलवतेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 असौ मया बलवता हतः शत्रुः – This enemy also was killed by me only who is powerful.
 
@@ -63,7 +63,7 @@ I shall slay other enemies also - I who am heoric and valiant.
 वीरो ऽत्र पराक्रमे ग्लान्यादि-विकार-रहितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अपरात् अपि शत्रून् अहं शूरो वीरश्च हनिष्ये – Being valiant and powerful I will only kill other enemies ant and powerful I will only kill other enemies also.
 
@@ -94,7 +94,7 @@ What is the use of the conception of destiny, which is only an imagination of we
 **परिकल्पितेनेति** -- न तु लोकायत-शब्द-विवक्षित-प्रत्यक्षान्वय-व्यतिरेक-रूप-प्रमाण-सिद्धेनेत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 किमत्र मन्दधीभिः दुर्बलैः परिकल्पितेन अदृष्टपरिकरेण? – Of what use is adrushta to me, which only the weak and dull minded ones resort to.
 
@@ -137,7 +137,7 @@ Similarly: I am 'the lord,' viz., I am independent, and I am also the ruler of o
 "तवांस-कूटे भू-मण्डलम्; त्वं हि सर्वेषां नियन्ता" इत्य् उक्ते तथा-विधत्वाभिधानाद् एव हि तथा-विधानां प्रीत्यादि-सम्भवः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ईश्वरः अहं - स्वाधीनः अहम्, अन्येषां च अहम् एव नियन्ता । अहं भोगी - स्वत एव अहं भोगी, न अदृष्टादिभिः । सिद्धः अहम् - स्वतः सिद्धः अहम्, न कस्माच्चिद् अदृष्टादेः । तथा स्वत एव बल बलवा वा वान्, स्वत एव सुखी ।
 
@@ -161,7 +161,7 @@ I am the 'enjoyer,' viz., I am the enjoyer through my own powers, and not throug
 तत्राहं चेत् -- न धर्म-स्वभावाद् एवम्-भूत इत्य् अहं-शब्दाभिप्रायम् आह -- **स्वत एवेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अहं भोगी - स्वत एव अहं भोगी, न अदृष्टादिभिः – I am an enjoyer purely by my own efforts and not by n efforts and not by any adrushta and other things.
 
@@ -182,7 +182,7 @@ I am 'successful,' viz., I am successful by myself and not through any destiny e
 **सिद्धः** ज्ञानाद्य्-अतिशय-सम्पन्न इत्य् अर्थः। सिद्ध-समीहित इति वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सिद्धः अहम् - स्वतः सिद्धः अहम्, न कस्माच्चिद् अदृष्टादेः – I am a a success ss because of myself and not because of adrushta and others.
 
@@ -205,7 +205,7 @@ Likewise, I am strong and happy by myself.
 एषाम् ईश्वरत्वादीनाम् अभिजनान्तानां भुक्त-शिष्ट-कर्म-मूलत्वं प्राग् एव श्रुति-स्मृतिभिर् उपपादितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तथा स्वत एव बलवान्, स्वत एव सुखी – In the same way, I am strong and all powerful by myself and am happy my myself.
 

@@ -13,7 +13,7 @@ title = "17 यस्य नाहङ्कृतो"
 ॥18.17॥ दुर्मति-प्रसङ्गे "कस् तर्हि सुमतिः" इति बुभुत्सायाम् एवं-विधाकर्तृत्वानुसन्धानस्य प्रयोजनम् उच्यते -- **यस्येति** श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.17 18.17
 
@@ -47,7 +47,7 @@ He who, through the contemplation of the agency of the Supreme Being, is free fr
 सावधारणम् इदं योज्यम्; अन्यथा साक्षात्-कर्तृत्व-विरोधात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 परमपुरुषकर्तृत्वानुसन्धानेन – Attributing the doership to Paramapurusha,
 
@@ -78,7 +78,7 @@ he whose understanding is not therefore tainted, and has come to be informed by 
 परिशेषात् तेनार्थ-सिद्धः फल-सङ्ग-त्यागो **बुद्धिर् यस्य न लिप्यते** इत्य् अनूद्यत इत्याह -- **अस्मिन्न्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 बुद्धिः यस्य न लिप्यते - अस्मिन् कर्मणि मम कर्तृत्वाभावाद् एतत् फलं न मया संबध्यते । न च मदीयम् इदं कर्म इति यस्य बुद्धिः जायते इत्यर्थः – buddhih yasya na lipyate – means for whom the understanding of the nature of ‘Th of ‘The fruits of th e fruits of this karma are not related to me as I am not the doer or agent of this karma.
 
@@ -114,7 +114,7 @@ This karma is also not mine’ arises,
 "कथं भीष्मम्" \[2।4\] इत्यादेः प्रश्नस्य कैमुत्येन प्रतिक्षेपार्थम् **इमाल्ँ लोकान्** इति सामान्येनोच्यत इत्य् अभिप्रायेणाऽऽह -- **न केवलम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स इमान् लोकान् युद्धे हत्वा अपि तान् न निहन्ति;- such a person, though having killed this entire world, does not kill them.
 
@@ -158,7 +158,7 @@ Therefore, he is not bound by the actions known as battle. The meaning is that t
 न हन्ति न निबध्यते इत्य् उभाभ्याम् ऐहिकामुष्मिक-प्रत्यवाय-प्रतिषेधः" इति योजनान्तरं निरस्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततः तेन युद्धाख्येन कर्मणा न निबध्यते - तत्फलं न अनुभवति इत्यर्थः – Because of that he does not get bound to such karma known as yuddha. That means he does not experience t to such karma known as yuddha. That means he does not experience the fruits of such karma. he fruits of such karma.
 

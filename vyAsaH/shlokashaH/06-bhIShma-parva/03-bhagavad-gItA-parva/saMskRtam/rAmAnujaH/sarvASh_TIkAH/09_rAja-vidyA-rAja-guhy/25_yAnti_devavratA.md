@@ -19,7 +19,7 @@ title = "25 यान्ति देवव्रता"
 सङ्कल्प-भेदाद् विचित्र-फल-साधनत्वं ज्योतिष्टोमादिष्व् अपि सिद्धम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 This great wonder is most surprising! That is performing the same karma, due to the difference in mere sankalpa, some become beneficiaries of very meager fruits and of the nature of falling down from their attainment while some get to attain the Supreme, Parama arama Purusha, which is of urusha, which is of the form of unsurpassed ultimate ltimate bliss and they attain the state of non-return to this world for ever.
 
@@ -49,7 +49,7 @@ The term 'Vrata' in the text denotes will, intention or motive.
 **व्रत-शब्दः सङ्कल्प-वाची** इति -- अत्र सङ्कल्प-विशेषाद् धि फल-भेद इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 व्रतशब्दः संकल्पवाची – The mula sloka says देवव्रताः, पितृव्रताः etc and so the word व्रत is about sankalpa due to which the fruits can vary.
 
@@ -82,7 +82,7 @@ Those who intend worshipping manes, resolving 'Let us worship the manes through 
 भूत-शब्दस्यात्र प्राणि-मात्रादि-परत्व-व्युदासेन राजस-तामस-याज्य-वर्ग-प्रदर्शनाय **यक्षेत्यादिकम्**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये च पितृयज्ञादिभिः पितॄन् यजामहे इति पितृयजनसंकल्पाः, ते पितॄन् यान्ति – Those who do sankalpa to worship Pitrus with pitruyajna and others, they attain Pitru saayujya.
 
@@ -109,7 +109,7 @@ But those who, with the same rites of worship, worship Me with the intention, 'L
 भूतान् उद्दिश्येज्या येषां ते **भूतेज्याः**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये तु तैः एव यज्ञैः देव पितृ भूत शरीरकं परमात्मानं भगवन्तं वासुदेवं यजामहे इति मां यजन्ते, ते मद्याजिनो माम् एव यान्ति – While those who do sankalpa that we are worshipping Bhagavan Vasudeva who is o sankalpa that we are worshipping Bhagavan Vasudeva who is Paramatman, who has Devas, Pitrus and Bhutas as HIS body and perform the very same Yajnas, the become my worshippers even though they are performing devayajna etc. and attain ME only.
 
@@ -132,7 +132,7 @@ Those who intend worshipping gods etc., attain gods etc. After sharing limited e
 तत्-तत्-प्राप्य-भेद-वचनं तत्-तत्-समान-देश-काल-समान-भोगत्वार्थम् इति दर्शयति -- **देवादिव्रता** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 देवादिव्रता देवादीन् प्राप्य तैः सह परिमितं भोगं भुक्त्वा तेषां विनाशकाले तैः सह विनष्टा भवन्ति – Those who worship Devas with the sankalpa they are worshipping those respective Devas only, attain their lokas and having attained them they enjoy limited pleasures along with them and when the devas etc perish, along with them their worshippers who have attained them also perish.
 
@@ -159,7 +159,7 @@ But My worshippers attain Me, who has no beginning or end, who is omniscient, wh
 एतेनान्य-वैतृष्ण्य-हेतुतया स्वेच्छोपाधिक-पुनरावृत्ति-व्युदासः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मद्याजिनः तु माम् अनादिनिधनं सर्वज्ञं सत्यसंकल्पं अनवधिकातिशयासंख्येयकल्याण-गुणगणमहोदधिम् अनवधिकातिशयानन्दं प्राप्य न पुनः निवर्तन्ते इत्यर्थः – While those who worship ME, they attain ME who is without beginning or end, omniscient, of True Willing, who is a great ocean of innumerable groups of unsurpassed auspicious qualities and having attained ME, they never return back to Samsara.
 

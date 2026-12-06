@@ -18,7 +18,7 @@ title = "23 येऽप्यन्यदेवता भक्ता"
 तु-शब्दः शङ्का-निवृत्त्य्-अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये अन्यदेवताभक्ताः Those who are devoted to other deities श्रद्धयान्विताः यजन्ते worship them with shraddhe or faith तेऽपि they also कौन्तेय Hey Arjuna, अविधिपूर्वकं without having the knowledge taught in the Vedas मामेव यजन्ति worship ME only.
 
@@ -38,7 +38,7 @@ They worship the deities without knowing what is prescribed in the Vedas that Bh
 **अन्य-देवता-भक्ता** इत्य् एतत्-समभिव्याहार-फलितम् **इन्द्रादीन्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये तु इन्द्रादिदेवताभक्ताः केवलत्रयीनिष्ठाः श्रद्धया अन्विताः इन्द्रादीन् यजन्ते; - But those who are devotees of Indra and other gods and are dedicated to mere karmas found in the Vedas but being endowed r gods and are dedicated to mere karmas found in the Vedas but being endowed with faith worship Indra and other Gods through sacrifices,
 
@@ -69,7 +69,7 @@ They worship the deities without knowing what is prescribed in the Vedas that Bh
 विधिः स्व-ज्ञान-द्वारा यस्य पूर्वं कारणं, तद् विधि-पूर्वं; तद्-अन्यद् अविधि-पूर्वकम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 they also as per what was told earlier worship ME only in reality. Because everything is having ME as its self being MY body and because all words such as Indra and others are having their connotation in ME,.
 
@@ -105,7 +105,7 @@ They do not worship Indra and other divinities with a proper understanding of th
 **तत्-पूर्वकम्** इति -- तथा-विध-विध्य्-अनुसन्धान-पूर्वकम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इन्द्रादीनां देवातानां कर्मसु आराध्यतया अन्वयं यथा वेदान्तवाक्यानि 'चतुर्होतारो यत्र संपदं गच्छन्ति देवैः' (तै.आ. 3. 3. 3-11 11 11-21) इत्यादीनि विदधति; न तत्पूर्वकं यजन्ते – Vedanta vakyas such as '
 
@@ -133,7 +133,7 @@ For all Vedanta texts lay down that the Supreme Person alone is to be worshipped
 हविर्-उद्देश्य-परम-पुरुष-विशेषणतयेन्द्रादीनाम् उद्देश्यानुप्रवेशः, यथा प्रतर्दन-विद्यादिषूपास्यानुप्रवेश इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वेदान्तवाक्यजातं हि परमपुरुषशरीरतया अवस्थितानाम् इन्द्रादीनाम् आराध्यत्वं विदधत् आत्मभूतस्य परमपुरुषस्य एव साक्षात् आराध्यत्वं विदधाति – The entire group of Vedanta Vakyas while establishing the aspect of Indra and other Gods, who are existing as the sharira (body) of Paramapurusha, being objects of worship in Karmas actually establish that Paramapurusha who is the inner stablish that Paramapurusha who is the inner-self of all is the one worshipped directly. When one performs those karmas with such knowledge that Bhagavan is the Atman and all karmas are for worshipping HIM only, it becomes विधिपूर्वक and when karmas are not done with such knowledge they becomes t done with such knowledge they becomes अविधिपूर्वक – अज्ञानपूर्वक without
 

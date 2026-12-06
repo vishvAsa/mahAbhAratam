@@ -35,7 +35,7 @@ The Lord said You are grieving for those who do not deserve to be grieved for. Y
 फलितम् आह -- **देहात्मे**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sri Bhagavaan told (Sri Bhagavaan uvaacha): Regarding those who are not worthy of lamentation (ashochyaan) you (tvam) are lamenting (anvashochah). The language of the highly learned (prajnyaavaadaam cha) - you are speaking (bhaashase). The highly learned (panditaah) - about the bodies (gataasoon), or about the aatmans (agataasoon) - do not lament (na anushocha do not lament (na anushochanti).
 
@@ -85,7 +85,7 @@ There is no reason for such grief for those who possess the knowledge of the nat
 इत्य् ऊहापोह-क्षम-बुद्धि-रूपा पण्डा येषां ते ऽत्र पण्डिताः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 The words गतासून्, अगतासून् though mean गतप्राणान्, अगतप्राणान् (निष्प्राण-सप्राणवाचकौ) – this is how all other commentaries treat these words – living and dead are not to be grieved. But our
 
@@ -177,7 +177,7 @@ nor of the fact that this war (which forms a duty in the present context), if fo
 **उपाय-भूतम्** इत्य् अत्र च्वि-प्रत्ययाप्रयोगाद् अयम् एवास्य स्वभावः, फलान्तराभिसन्धिना तु स प्रतिबद्ध्यत इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एकान्तात्यन्त-दास्यैकरतिः तत्पदमाप्नुयात् । तत्प्रधानमिदं शास्त्रम् इति गीतार्थसंग्रहः ॥
 
@@ -210,7 +210,7 @@ The implied meaning is this: This self, verily, is not dependent on the body for
 देहत्वेनोपचयात्मकत्वाद् अचेतनत्वाच् च घटादिवत् परिणाम-स्वभाव इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विप्रतिषेध – contradiction
 

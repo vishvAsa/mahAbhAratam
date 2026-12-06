@@ -19,7 +19,7 @@ The 'passionate' doer is one who aspires for fame; 'who seeks the fruits of his 
 ॥18.27॥ **कर्मफलप्रेप्सुः** इत्य् अनेनानुश्रविक-स्वर्गादि-फलार्थित्वस्याभिधानाद् **रागी** इत्य् आनुषङ्गिक-दृष्ट-फल-सङ्ग-विवक्षाम् आह -- **यशोऽर्थीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.27 18.27
 
@@ -48,7 +48,7 @@ the 'greedy' is he who does not spend the wealth reired for the act;
 अपात्र-व्ययादि-राहित्यस्य गुणत्वात् **कर्मापेक्षितेति** विशेषितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 लुब्धः - कर्मापेक्षितद्रव्यव्य यस्वभावरहितः कर्मापेक्षितद्रव्यव्य यस्वभावरहितः, - miserly – means not interested in spending on materials s needed for performance of karma,
 
@@ -72,7 +72,7 @@ the 'harmful' is one, who while acting, hurts others;
 कर्तृत्वोपयोगाय **तैः कर्म कुर्वाण** इति फलितोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 हिसात्मकः - परान् पीडयित्वा तैः कर्म कुर्वाणः, - performs the karma by causing suffering to others,
 
@@ -93,7 +93,7 @@ the 'impure', is one who lacks the purity reired for the act;
 एवं **कर्मापेक्षित-शुद्धिरहित** इत्य् अपि -- न हि दर्शन-स्पर्शनादि-योग्य-शुचित्व-मात्रेण कर्मण्यता-निष्पत्तिर् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अशुचिः - कर्मापेक्षितशुद्धिरहितः, - lacks purity needed for performance of such karmas,
 
@@ -109,7 +109,7 @@ the 'impure', is one who lacks the purity reired for the act;
 who is moved by 'delight and grief' in war etc., is one who is elated or depressed by success or failure in victory (or the opposite) - a doer who fulfils these conditions is declared to be Rajasika.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 हर्षशोकान्वितः - युद्धादौ कर्मणि जयादिसिद्ध्योः हर्षशोकान्वितः – experiences happiness and grief on attaining gain and pain while engaging in acts such as yuddha and others.
 

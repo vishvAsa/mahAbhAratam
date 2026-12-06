@@ -38,7 +38,7 @@ He who - because of the similarity between his own self and other selves, as the
 व्यतिरेक-साम्यानुसन्धानं दर्शयति -- **असम्बन्ध-साम्याद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततोऽपि काष्ठाम् आह –
 
@@ -143,7 +143,7 @@ tht Yogin is deemed the highest; he is judged as having reached the summit of Yo
 जीवात्म-योग-काष्ठेयम्, परमात्म-योगस्य परस्ताद् वक्ष्यमाणत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 There is no doubt that the mind, fickle as it is by very nature, is impossible to control. Even then it can be won over with difficulty. The आभिमुख्य or favourable disposition towards the Self arises able disposition towards the Self arises out of repeated reflection on the auspicious qualities of the Atman and at the same time due to the disinterest in all things other than the Atman when one knows that everything else is full of defects.
 

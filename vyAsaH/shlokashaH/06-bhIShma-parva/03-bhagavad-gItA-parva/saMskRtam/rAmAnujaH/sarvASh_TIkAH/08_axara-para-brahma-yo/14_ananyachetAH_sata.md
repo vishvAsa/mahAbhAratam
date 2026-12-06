@@ -100,7 +100,7 @@ title = "14 अनन्यचेताः सततम्"
 एतद् अखिलम् अभिप्रेत्योक्तम् -- **एवम् ऐश्वर्यार्थिन** इत्यादि।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.14 8.14
 
@@ -169,7 +169,7 @@ It was told in Bhashya earlier that the यत् शब्द found in slokas �
 "ईषद्-दुस्-सुषु कृच्छ्राकृच्छ्रार्थेषु खल्" \[अष्टा.3।3।126\] इत्य् अनुशिष्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ‘ (
 
@@ -216,7 +216,7 @@ I Myself grant him the capacity to attain full maturity in devotional practice n
 **तस्याहं सुलभः** इत्यादेर् उक्तार्थ-परत्व-स्थिरीकरणाय अस्यैवार्थस्य वक्ष्यमाणं विस्तरम् उदाहृत-श्रुत्य्-उपबृंहण-रूपं दर्शयति -- **वक्ष्यते चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तद्वियोगमसहमानो अहमेव तं वृणे । मत्प्राप्त्यनुगुण उपासविपाकं तद्विरोधिनिरसनम् अत्यर्थमत्प्रियत्वादिकं चाहमेव ददामि इत्यर्थः - Not able to tolerate separation from him, I will only take HIM to my fold. M Not able to tolerate separation from him, I will only take HIM to my fold. Means, the eans, the intensity of meditation needed to attain ME, destruction of any obstructions, the state of MY being most dear to HIM – all these I will grant HIM MYSELF.
 

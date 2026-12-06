@@ -22,7 +22,7 @@ When the mind of this person gets serene, he gets rid of all sorrows originating
 इत्याद्य्-अभिप्रेतौपाधिकत्वेन हानि-योग्यत्वार्थम् आह -- **प्रकृतीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अस्य प्रसादे When this persons mind is clear or pure or at peace सर्वदुःखानां हानिः उपजायते destruction of all grief happens. प्रसन्न चेतसः That such a person who has pure mind, बुद्धिः his knowledge of the Atman आशु पर्यवतिष्ठते shines forth soon. हि Is this not well known?
 

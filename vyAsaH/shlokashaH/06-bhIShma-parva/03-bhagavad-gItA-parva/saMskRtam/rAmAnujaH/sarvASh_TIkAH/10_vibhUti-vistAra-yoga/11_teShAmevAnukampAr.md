@@ -13,7 +13,7 @@ title = "11 तेषामेवानुकम्पार्थमहमज�
 ॥10.11॥ उक्त-बुद्धियोगोत्पत्ति-प्रतिबन्ध-निरसनं **तेषाम् एव** इति श्लोकेनोच्यत इत्य् अभिप्रायेणाह -- **किञ्चेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 10.11 10.11 10.11 किं च –
 
@@ -73,7 +73,7 @@ To show favour to them alone, abiding in their mental activity, i.e., establishe
 तथापि संस्कार-शेषाद् अनुवृत्तं सूक्ष्मं प्रावण्यम् इह भजन-विनाश्यतयोक्तम् इति नान्योन्याश्रयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनुकम्पार्थम् – This indicates the अनुग्रहविशेष – अनुकम्पा indicates अनिष्टनिवृत्तिपूर्वकैष्टप्राप्तिहेतु - the special grace of Lord which leads to attainment of the ultimate goal through elimination of all evils. This is also going to be told as मदनुग्रहायपरमम् (11-1). So it is not mere सहजकारुण्य as अर्थ also is very meaningful. Hence the word अनुकम्पार्थम् is commented as अनुग्रहार्थम्. अहम् – The स्वरूप of Bhagavan having ज्ञान, शक्ति, कारुण्य, दिव्य मङ्गलविग्रह which are useful for अनुग्रह is indicated by this word.
 

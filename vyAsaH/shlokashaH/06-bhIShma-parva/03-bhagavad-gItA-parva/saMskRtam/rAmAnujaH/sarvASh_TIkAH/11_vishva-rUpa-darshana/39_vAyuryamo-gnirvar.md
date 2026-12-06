@@ -21,7 +21,7 @@ title = "39 वायुर्यमोऽग्निर्वरुणः"
 इत्यादि-श्रुत्य्-उपबृंहणाभिप्रायेण "त्वया ततं विश्वम्" \[11।38\] इति निर्दिष्टं शरीरात्म-भावं "वायुर् यमो ऽग्निः" इत्यादि-सामानाधिकरण्य-हेतुत्वेनाह -- **अतस् त्वम् एवेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 11.39 (first half)
 
@@ -51,7 +51,7 @@ You alone are the great-grandsire of all and also grandfather etc. The Prajapati
 च-शब्द-समुच्चित-पितामहत्वं तु तच्-छरीरकतयेत्याह -- **पितामहादीनाम् आत्मतयेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतस्त्वम् एव वाय्वादिशब्दवाच्य इति आह –
 
@@ -122,7 +122,7 @@ Beholding the Lord in a most marvellous form, Arjuna, bent with great awe, salut
 सकल-वेद-वेदान्त-तद्-उपबृंहणेषु भगवद्-वाचि-शब्दानां सर्व-चिद्-अचिद्-वस्तु-वाचि-सामान्य-विशेष-सकल-शब्द-सामानाधिकरण्यस्यापि शरीरात्म-भाव एव निबन्धनम् इत्य् एतत् प्रघट्ट-फलितम् इत्य् अभिप्रायेणाह -- **त्वम् अक्षरं सदसद्** इत्यादि।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Beholding the most wonderful form of Bhagavan, his eyes wide open with joy, bowing down in reverence out of great fear, Arjuna prostrates to Lord from all sides – doing प्रदक्षिण. The reason for Arjuna to say नमः नमस्ते अस्तु and doing namaskar is due to fear and joy on experiencing सौलभ्य or accessibility and परत्व or supremacy of Bhagavan who revealed HIS marvellous विश्वरूप. That is explained in bhashya as अत्यद्भुताकारं दृष्ट्वा. Rgveda says
 

@@ -13,7 +13,7 @@ title = "11 कायेन मनसा"
 ॥5.11॥ एवम् उक्तार्थ-दृढीकरणाय शिष्टाचार-सिद्धतोच्यते -- **कायेने**ति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कायेन With the body, मनसा mind, बुद्ध्या buddhi, केवलैः इन्द्रियैरपि and with the sense organs of sensation, योगिनः Kaymayoganishthas, सङ्गं त्यक्त्वा giving up attachment – that is having given up the idea of doership and attachment to fruits आत्मशुद्धये कर्मकुर्वन्ति perform karmas for purifying the Self.
 
@@ -52,7 +52,7 @@ What was told earlier is again confirmed by citing aspects which are well known 
 आत्म-शुद्धेर् अत्रैव फलतया निर्देशान् निष्फल-प्रवृत्त्य्-अयोगाच् च **स्वर्गादि-फल-सङ्गम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 केवलैः - By this word ‘mere’, renouncing the selfish feeling of doer-ship is told. Or not having that ‘this belongs to me’. This word has to be taken for कायेन and others also. काय and others indicated कर्मेन्द्रियs and so केवलैः इन्द्रियैः can be taken to mean ज्ञानेन्द्रियs – organs of sensation. तेषां च केवलत्वं वचनादानादि कर्म रहितत्वम् – For Jnanendriyas केवल means hearing, seeing etc and not speaking, receiving etc which are acts of karmendriyas. Acts of mere
 

@@ -45,7 +45,7 @@ He whose inner and outer organs of senses are not conered because of his sins no
 मूढत्वम् आत्म-वैमुख्यम्।  
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 If one does not follow this path, even if such a person starts to practice jnanayoga he will become mithyacaara or a hypocrite.
 
@@ -75,7 +75,7 @@ and who conseently lets his minds dwell on them
 तान् एवेत्य् **एव**-कारार्थः।  
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विषयान् एव स्मरन् य आस्ते; - The word एव in bhashya indicates that one is thinking about the same विषयs from which only one is trying to withdraw the senses. अन्यथा संकल्प्य अन्यथा चरति इति स मिथ्याचारः उच्यते; – How will one become मिथ्याचार is explained as thinking to do something and acting differently. मिथ्यात्व is अन्यथाभाव only. His sankalpa is to do jnanayoga while in practice, he is indulging in sense objects which is opposed to his sankalpa.
 
@@ -127,7 +127,7 @@ The meaning is that by practising the knowledge of the self in this way, he beco
 इति विनष्टशब्देन स्मारितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मज्ञानायोद्युक्तो विपरी विपरीतो तो विनष्टो भवति इत्यर्थः – It is not that one simply gets a name that he is a मिथ्याचार but he will be completely lost. The words विपरीत and विनष्ट in Bhashya indicate that because of उपायवैपरीत्य that is what is done is contrary to the means, फलवैपरीत्य ensues, that is the result will also be contrary and one will be lost. This was also highlighted in second chapter starting with ध्यायतो विषयान् पुंसः… and ending with बुद्धिनाशात्प्रणश्यति. The word प्रणश्यति is told here as विनष्टो भवति.
 

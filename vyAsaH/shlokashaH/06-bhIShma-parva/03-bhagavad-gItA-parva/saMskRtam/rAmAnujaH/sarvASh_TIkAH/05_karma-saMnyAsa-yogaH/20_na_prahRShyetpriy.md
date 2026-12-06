@@ -19,7 +19,7 @@ Whatever is experienced as pleasant by one staying in a body and remaining in a 
 यदवस्थस्येत्य् एतद् देहादि-कृत-ज्ञान-सङ्कोचाद्यवस्था-विषयं वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 येन प्रकारेण अवस्थितस्य कर्मयोगिनः समदर्शनरूपो ज्ञानविपाको भवति, तं प्रकारम् उपदिशति –
 
@@ -55,7 +55,7 @@ How; By having the mind on that 'Which is steadfast' i.e., the self,
 समानाधिकरण-समासाद् अप्य् उपयोगातिशयाद् अत्र व्यधिकरण-समास उपपन्न इत्य् अभिप्रायेणाह -- **स्थिरे आत्मनीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 This is the summary of what is taught here – Having acquired the real knowledge of the nature of the Self through the teachings of a तत्त्वज्ञानि - knower of the Self, endeavoring in the contemplation of that alone, getting rid of the misconception of identifying the Self with the body
 
@@ -114,7 +114,7 @@ What is said is this: From the instructions received from the sages who know the
 **भूत्वेत्य्** एतद् अप्य् अनुवादत्व-सूचनार्थम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यादृशदेहस्थस्य यदवस्थस्य प्राचीनकर्मवासनया यत् प्रियं भवति, यच्च अप्रियं, तद् उभयं प्राप्य हर्षोद्वेगौ न कुर्यात् – प्रिय, अप्रिय, (the pleasant and the unpleasant) and due to that हर्ष, उद्वेग (joy and grief or anxiety) –
 

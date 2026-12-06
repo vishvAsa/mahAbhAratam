@@ -17,7 +17,7 @@ title = "18 विद्याविनयसम्पन्ने"
 इति प्राग्-उक्तं व्यनक्ति **विद्या-विनय** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विद्याविनयसंपन्ने Towards one who is learned and has humility, ब्राह्मणे towards a mere Brahmin, गवि a cow, हस्तिनि an elephant शुनिचैव and a dog श्वपाकेच and one who eats the flesh of a dog पण्डिताः समदर्शिनः the wise that is those who have realized the real nature of the Self perceive all of them as equal.
 
@@ -58,7 +58,7 @@ The sages are those who know the real nature of the self in all beings. They see
 सम द्रष्टुं शीलं येषां ते **समदर्शिनः**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विषमाकारः तु प्रकृतेः, न आत्मनः; आत्मा तु सर्वत्र ज्ञानैकाकारतया समः इति पश्यन्ति इत्यर्थः - The differences in forms are due to प्रकृति or matter and not due to the Selves in them. The Self being of the nature of consciousness everywhere, it has the same form in all of them and so they perceive similarity in all of them.
 
@@ -91,7 +91,7 @@ The dissimilarity of the forms observed is due to Prakrti (body) and not to any 
 न चैतद् अत्यन्त-स्थूलं, शुद्धानाम् आत्मनां स्वरूप-भेदस्य दुर्विवेचत्वात् स्फुट-विशेषाकारान्तराभावाद् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रकृति – matter which is modified and present as body, senses etc. The aspect of देवत्व, मनुष्यत्व etc are due to association with matter and the experience of happiness or grief is also due to that. So the dissimilarity due to bodies is not rejected here. Even the contraction or expansion of knowledge due to such association is also not rejected. So the वैषम्य is in bodies and धर्मभूतज्ञान. All these are told as औपाधिक, due to the limiting adjunct. What is told as similar is in स्वरूप, the essential nature of the Individual Selves. The nature of pure selves is equal in all is what is told here. Since they are all of the same nature of pure consciousness, they are perceived as similar is the meaning. In reality, there is no difference in the essential nature of Selves (स्वरूप). Some darshanas say that the Self is of the size of the body – in an Elephant it is of the size of elephant, in an ant it is of the size of ant etc. This is against pramanas and we do not accept that. In their essential nature or svarupa, all selves are same. The bodily differences and differences in their attributive consciousness are due to the upadhi of karma.
 

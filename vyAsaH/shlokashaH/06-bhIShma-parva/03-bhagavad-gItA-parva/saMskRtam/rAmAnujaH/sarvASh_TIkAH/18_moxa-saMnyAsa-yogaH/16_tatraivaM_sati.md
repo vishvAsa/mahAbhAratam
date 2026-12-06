@@ -20,7 +20,7 @@ title = "16 तत्रैवं सति"
 देहाद्यात्म-भ्रमवतां चानेकाधीने कर्मण्य् अनन्याधीनत्वाभिमानस्य निवारणम् अकर्तृत्वानुसन्धानम् इत्य् उच्यते -- **तत्रैवम्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.16 18.16
 
@@ -62,7 +62,7 @@ Sloka 18.16 18.16
 अन्यथाऽत्रापि "पञ्चैते तस्य हेतवः" \[18।15\] इति कर्तुरपि हेतुत्वेन परिगणनस्य भङ्ग-प्रसङ्गाद् इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं वस्तुतः परमात्मानुमतिपूर्वके जीवात्मनः कर्तृत्वे सति,- Thus in reality Jivatman having doership ity Jivatman having doership supported by Paramatman’s consent,
 
@@ -118,7 +118,7 @@ For, It does not perceive the agent as It really is, since It possesses an 'uncu
 अवश्य-कर्तव्येषु स्वभावादि-प्राप्तेष्व् अपि स्वस्मिन्न् अधिष्ठानादिषु च यथांशं कर्म-बन्धनम् अस्य प्रवर्तेतेति हृदयम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न पश्यति - न यथावस्थितं कर्तारं पश्यति – does not see – means does not perceive the doer as should be perceived.
 

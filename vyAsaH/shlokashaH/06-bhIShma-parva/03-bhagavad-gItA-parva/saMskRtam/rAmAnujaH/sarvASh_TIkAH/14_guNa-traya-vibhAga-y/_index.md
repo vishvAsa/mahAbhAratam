@@ -37,7 +37,7 @@ title = "+रामानुजः"
 सङ्ग्रहोक्त-गुण-कर्तृत्व--गति-त्रय-स्वमूलत्वयोर् भाष्येऽनुक्तिर् अन्यार्थानुवादत्व-प्रासङ्गिकत्वाभ्याम् इति द्रष्टव्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 In the 13 th thth chapter the following was taught – The Self has to realize the real nature of Prakruti and Purusha who are mutually united and he should resort to bhakti towards Bhag Bhagavan. Then pleased by that, Bhagavan would grace him with amanitva and other qualities avan. Then pleased by that, Bhagavan would grace him with amanitva and other qualities by which he would get released from the bondage of samsara.
 

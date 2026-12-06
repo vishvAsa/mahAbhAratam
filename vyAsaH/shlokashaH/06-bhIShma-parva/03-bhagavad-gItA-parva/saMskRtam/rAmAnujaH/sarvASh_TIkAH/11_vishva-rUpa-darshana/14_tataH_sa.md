@@ -14,7 +14,7 @@ title = "14 ततः स"
 Then Arjuna became overcome with amazement on seeing the Lord, at a point of whose being this wonderful universe in its entirely stands supported, who enables all things to act, and who is the possesor of a host of auspicious attributes like omniscience.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततः Then सः धनञ्जयः that Arjuna विस्मयाविष्टः being filled with amazement हृष्टरोमा experiencing horripilation all over due to joy देवं शिरसा प्रणम्य prostrated to Krishna flat on ground like a falling stick कृताञ्जलिः अभाषत spoke with folded hands. ततः धनंजयः महाश्च र्यस्य महाश्च र्यस्य कृत्स्नस्य जगतः स्वदेहैकदेशेन आश्रयभूतं कृत्स्नस्य प्रवर्तयितारं च आश्च र्यतमानन्तज्ञानादिकल्याणगुणगणं देवं दृष्ट्वा विस्मयाविष्टो हृष्टरोमा शिरसा दण्डवत् प्रणम्य कृताञ्जलिः अभाषत ।
 
@@ -34,7 +34,7 @@ Then Arjuna became overcome with amazement on seeing the Lord, at a point of who
 With his hairs standing erect, he bowed down like a stick, and with folded hands, he spoke thus:
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विस्मयाविष्टो हृष्टरोमा शिरसा दण्डवत् प्रणम्य - was filled with amazement and had horripilation due to excess joy and having prostrated head to heel like a stick as said d to heel like a stick as said अचिन्तित पांसु कर्दम शर्करादिके भूतले दण्डवत् कृताञ्जलिः अभाषत - folded his hands and spoke thus.
 

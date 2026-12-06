@@ -24,7 +24,7 @@ To a man endowed with Sattva, foods preponderating in Sattva become dear. The fo
 सत्त्वस्य तु विशेषतो मुमुक्षोर् अपेक्षितत्वात् तद्-अनन्तरोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.8 17.8
 
@@ -68,7 +68,7 @@ Sloka 17.8 17.8
 तथेहापि सत्त्व-गुणस्य ज्ञान-विवृद्धि-हेतुत्वे तद्-आश्रयस्याहार-द्रव्यस्यापीत्य् अभिप्रायेणाऽऽह -- **सत्त्वात् सञ्जायते ज्ञानम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सत्त्वम् अन्तःकरणम्, अन्तःकरणकार्यं ज्ञानम् इह सत्त्वशब्देन उच्यते – Satva told here means internal sense organ which is mind. The effect of the mind, knowledge is told as satva here.
 
@@ -123,7 +123,7 @@ likewise, they promote strength and health; they also promote pleasure and happi
 कट्व्-अम्ल -- इत्यदिन
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आयुः - This is told first to indicate that for attaining any पुरुषार्थ longevity is first needed. सत्त्व is told next because for a मुमुक्षु it is essential. Shruti says आहारशुद्धौ सत्त्वशुद्धिः - this increase in sattva will culminate in attaining ज्ञान. Accordingly here also satva is meaning jnaana. That is told in bhashya as सत्त्वस्य ज्ञानविवृद्धिहेतुत्वात्. Just as सत्त्वगुण helps in acquiring Jnaana, the आहार which increases satva guna also helps in ज्ञानवृद्धि. तथा बलारोग्ययोः अपि विवर्धनाः, सुखप्रीत्योः अपि विवर्धनाः – Though in the sloka बलारोग्यसुखप्रीति are told together, in bhashya they are split in two groups – बलारोग्ययोः सुखप्रीत्योः - because these dualities are related to one another. Bala and Arogya exist together and sukha and preeti exist together – that is indicated.
 
@@ -144,7 +144,7 @@ they engage in acts which cause stress to others and thus they aid in increasing
 They are sweet, viz., abundant in sweet juices. They are mixed with oil, viz., wholly oily. They are substantial, viz., they originate substantial effects. They are agreeable viz., they appear to the eye in beautiful forms. Food of this kind, full of Sattva-guna, is dear to the person characterised by Sattva.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 रस्याः - This is a general term meaning rasa or essence. Since other rasas such as कटु, आम्ल etc are told later as असात्त्विक, here it is explained as मधुर रस. It is said that माधुर्य aids specially in maintaining the state of the body compared to other rasas.
 

@@ -17,7 +17,7 @@ title = "24 अहं हि"
 फलस्य परिमितत्वं देशतः कालतः स्वरूपतश् च। अतस् तद्-भागिनां च्यवन-स्वभावता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः त्रैविद्यात्रै विद्या इन्द्रादिशरीरस्य परमपुरुषस्य आराधनानि एतानि कर्माणि, आराध्यः च स एव, इति न जानन्ति, ते च परिमितफलभागिनः च्यवनस्वभावाः च भवन्ति, तद् आह -
 
@@ -64,7 +64,7 @@ So they perish.
 How wonderful is this, that though devoting themselves to the same kind of action, on account of the difference in intention some partake of a very small reward with the likelihood of fall, while some others partake of a reward in the form of attainment of the Supreme Person which is unalloyed, limitless, and incomparable! Sri Krsna explains this:
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भोक्ता – By the word भोक्तृ it is indicated that HE is the आराध्य – one who is worshipped. च्यवन्ति – Means it is known that they fall down from something. What is it from where they fall is explained as the fruits obtained. The fruits obtained from such those respective karmas are impermanent. Those are indicated as यान्ति in the next sloka. परिमित फलभागिनः - The fruits get exhausted because they are limited by space, time and by their nature. So to the doubt that if Paramatman is only being worshipped, is it of no use worshipping Indra and others? Will one not get any benefit? Answer is worshipping Indra and others is also purposeful because whether one knows are not, Paramatman is the object of worship. Those who perform thus will also get fruits otherwise one would lose faith in Vedas itself. But if one performs the karmas with the proper knowledge they get aparimita phala and those who perform karmas without the knowledge that Paramatman only is being worshipped and HE is the one who gives the fruits, they get limited fruits based on the limited powers of those deities themselves. And such fruits will be impermanent because the deities themselves are impermanent.
 

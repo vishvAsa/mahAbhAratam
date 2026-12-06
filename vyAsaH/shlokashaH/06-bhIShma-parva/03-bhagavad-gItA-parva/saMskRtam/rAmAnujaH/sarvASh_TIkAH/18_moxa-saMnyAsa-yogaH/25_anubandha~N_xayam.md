@@ -19,7 +19,7 @@ title = "25 अनुबन्धङ् क्षयम्"
 ॥18.25॥ क्षय-शब्देन तादात्विकार्थ-व्यय-दोष-विवक्षणाद् उपसर्ग-शक्त्या चानुबन्ध-शब्द एतत्-सम्बन्धितया पश्चाद्-भावि-दुःख-पर इत्याह -- **कृते कर्मणीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.25 18.25
 
@@ -49,7 +49,7 @@ Sloka 18.25 18.25
 सामान्योक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 हिसा - तत्र प्राणिपीडा; - himsaa is sufferings caused to living beings, aused to living beings,
 
@@ -74,7 +74,7 @@ Slo Sloka ka 18.26
 दैव-प्रतिसम्बन्धिनः पौरुषस्य पुरुष-सम्बन्धि-दृष्ट-सामग्री-समवधान-रूपताम् आह -- **आत्मनः कर्म-समापन-सामर्थ्यम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पौरुषम् - आत्मनः कर्मसमापनसामर्थ्यम्, - one’s capability to take the karma to completion is paurusha,
 
@@ -97,7 +97,7 @@ Whenever an act is begun without consideration of these and from delusion, viz.,
 अनुबन्धाद्य्-अज्ञानस्य प्राग्-उक्तत्वात् प्रक्रान्ताकर्तृत्व-ज्ञान-प्रत्यनीकोऽत्र मोह-शब्दार्थ इत्याह -- **परमपुरुषेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतानि अनवेक्ष्य – अविमृश्य, - without considering all these carefully,
 

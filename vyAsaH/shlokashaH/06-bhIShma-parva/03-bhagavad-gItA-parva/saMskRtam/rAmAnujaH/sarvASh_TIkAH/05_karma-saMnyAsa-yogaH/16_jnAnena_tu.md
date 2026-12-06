@@ -54,7 +54,7 @@ While all these selves are thus deluded, in the case of enlightened souls, their
 परमार्थ-तत्त्वम् इति विवक्षा च परोक्ता निरस्ता।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 'सर्वं ज्ञानप्लवेनैव वृजिनं संतरिष्यसि' (गीता 4।36) 'ज्ञानाग्निः सर्वकर्माणि भस्मसात्कुरुते तथा' (गीता 4।37) 'न हि ज्ञानेन सदृशं पवित्रम्' (गीता 4।38) इति पूर्वोक्तं स्वकाले संगमयति –
 
@@ -150,7 +150,7 @@ Hence knowledge is taught as an attribute inseparable from the essential nature 
 तद् एतद् अभिप्रेत्य तत्-फलितम् आह -- **आदित्य-दृष्टान्तेनेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत् – ज्ञानावरणम् अनादिकालप्रवृत्तानन्तकर्मसञ्चयरूपं अज्ञानं नाशितं – The meaning of तत् in mula तदज्ञानम् is ज्ञानावरणम्. To show that such ignorance is very deep and that the purifying capacity of knowledge is unparalleled and it can destroy the entire collection of karmas amassed from beginningless time, it is explained as अनादिकालप्रवृत्त… etc तेषां तत् स्वाभाविकं परं ज्ञानं अपरिमितम् असंकुचितम् आदित्यवत् सर्वम् यथावस्थितं प्रकाशयति – The meaning of तत् in तत्परम् is स्वाभाविकम्. Self has consciousness as an attribute by nature. The word परम् is taken to qualify ज्ञानम्. परम् means अपरिमितम्, असङ्कुचितम् - unlimited, uncontracted and so through सामानाधिकरण्य it is qualifying knowledge here. With respect to knowledge when we say it is supreme, it means it can know everything or it is uncontracted and it shows everything ‘as is’
 
@@ -186,7 +186,7 @@ Therefore, it is appropriate to understand that knowledge contracts by Karma in 
 एवं प्रभा-तुल्य-द्रव्यत्वोपपादनेन प्रकृतम् आवृतत्वादिकं युज्यत इत्याह -- **तत एवेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत एव संसारदशायां ज्ञानस्य कर्मणा संकोचः मोक्षदशायां विकासः च उपपन्नः – Just as the rays of light are an attribute of Sun, knowledge is also an attribute of the Selves. The प्रभा or light is inseparably associated with Sun, Lamp etc and it is special luminous material. In the same way, the attributive consciousness of the Self undergoes contraction during the bound state in संसार and expansion when liberated. So though ज्ञान is an आत्मधर्म, it is also a material as it undergoes contraction and expansion and is inseparably associated with the Self as an attribute. This is established in Vedartha sangraha, shribhashya etc.
 

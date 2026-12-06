@@ -13,7 +13,7 @@ title = "07 योगयुक्तो विशुद्धात्मा"
 ॥5.7॥ कर्म-योगस्य सुख-साध्यत्वे शीघ्र-फलाधिगमे च हेतुरुच्यते -- "**योगयुक्तः**" इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगयुक्तः A Karmayoga niShTha विशुद्धात्मा has absolutely pure mind. विजितात्मा He has won over his mind. जितेन्द्रियः He has won over his senses. सर्वभूतात्मा He sees the souls in all ensouled bodies as similar to his own self. Such a person कुर्वन्नपि न लिप्यते though performing actions, does not get tainted by them.
 
@@ -41,7 +41,7 @@ Because of the fact that the differences in forms such as Gods, Men etc are all 
 विशुद्धिर् अत्र रजस्-तमो-निवृत्तिस् तन्-मूल-राग-द्वेषादि-कषाय-निवृत्तिश् च।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कर्मयोगयुक्तः तु शास्त्रीये परमपुरुषाराधनरूपे विशुद्धे कर्मणि वर्तमानः, तेन विशुद्धमनाः – The meaning of आत्मा in विजितात्मा and विशुद्धात्मा are to be taken as intending mind. Because these are told along with जितेन्द्रियः. The शुद्धि in mind is elimination of रजस् and तमस् and the defects of the nature of राग and द्वेष which are caused due to them. विजितात्मा स्वाभ्यस्ते कर्मणि व्यापृतमनस्त्वेन सुखेन विजितमनाः तत एव जितेन्द्रियः; - The winning over told in विजितात्मा is primarily with respect to mind. The meaning given as विजितदेहः by other commentators is not accepted by us. When the mind which is like the pillar for all sense organs is won over or controlled, the sense organs would be easily controlled. So Bhashya is तत एव जितेन्द्रियः. कर्तुःआत्मनो याथात्म्यानुसन्धाननिष्ठतया सर्वभूतात्मा - सर्वेषां देवादिभूतानाम् आत्मभूत आत्मा यस्य असौ सर्वभूतात्मा; - The explanation for the word सर्वभूतात्मा is very unique in our Bhashya. It is to be split as सर्वभूत आत्मभूत आत्मा यस्य असौ सर्वभूतात्मा. The word सर्वभूत means all bodies of embodied souls such as deva, manushya etc. आत्मभूत – here the word भूत indicates ‘being’ – it is क्रियात्मक like we say एवं भूते कर्मणि. It is also similar to धर्मभूतज्ञान – consciousness which is being the attribute.
 
@@ -112,7 +112,7 @@ One who contemplates on the true nature of the self understands that all selves 
 शुद्धाकार-विवक्षया तु समानत्वम् इहोच्यत इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आत्मयाथात्म्यम् अनुसन्दधानस्य हि देवादीनां स्वस्य च एकाकार आत्मा; - The intention is not ऐक्य but एकाकारत्व. So Bhashya is देवादीनां स्वस्य च एकाकार आत्मा; Because each आत्मा is different and real but they are all of the same essential nature of consciousness. Identity is of selves is opposed to all प्रमाणs – प्रत्यक्ष, अनुमान and शब्द and पूर्वापर. What was told earlier so far and what is going to be told later are also not positing identity but similarity in nature of selves. So there is no contradiction is telling that the selves in all – deva, tiryak, manushya, kshatriya, brahmana, pandita, daridra, dhanika, taruna and so on – though there are differences in forms, the self is similar in all. The differences are also real and due to karma but in the real nature of the Self, it is pure and all are similar.
 
@@ -190,7 +190,7 @@ Sri Krsna will teach: 'For the Brahman (an individual self), when untainted, is 
 साम्यस्यात्र विवक्षितत्वे संवादकम् अनन्तरम् एव साम्याभिधानं दर्शयति -- **प्रकृति-वियुक्त** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ….continuing…. स् वस्यविषयेषु वर्तन्ते इति धारयन् - अनुसन्दधानो न अहं किंचित् करोमि इति मन्येत – He should reflect that the senses are engaged in their respective objects and I am not doing anything.
 

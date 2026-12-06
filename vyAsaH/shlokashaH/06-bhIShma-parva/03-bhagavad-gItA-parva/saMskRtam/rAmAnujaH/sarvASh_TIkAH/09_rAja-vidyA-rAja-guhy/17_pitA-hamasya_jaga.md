@@ -28,7 +28,7 @@ Of the world consisting of mobile and immobile entities, I alone am the father, 
 धात्व्-अर्थ-भूत-धारणादि-द्वारोत्पत्ति-प्रयोजकत्वम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.17 9.17
 
@@ -71,7 +71,7 @@ Whatever is known from theVedas as purifying, I alone am that.
 सङ्कोचक-सञ्ज्ञा-परत्व-व्युदासाय **पावनम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यत् किंचिद् वेद वेद्यं पवित्रं – पावनं, तद् अहम् एव । वेदकश्च, वेदबीजभूतः प्रणवः अहम् एव । ऋक्सामयजुरात्मको वेदश्च अहम् एव – The words वेद्यं पवित्रं are used in विशेषण-विशेष्यभाव. वेद्यत्व or knowing is common and पवित्रम् is the विशेष्य. So pavitram is used along with vedya and not with ओङ्कार because it is in neuter gender. That पवित्रं (whatever is purifying) which is to be known from the vedas is the meaning.
 

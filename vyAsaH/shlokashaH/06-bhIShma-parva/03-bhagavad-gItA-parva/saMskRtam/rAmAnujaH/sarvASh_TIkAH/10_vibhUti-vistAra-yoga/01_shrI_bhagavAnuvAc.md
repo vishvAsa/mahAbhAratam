@@ -43,7 +43,7 @@ The Lord said: Listen with rapt attention to these words which I shall utter - w
 अतस् त्वयाऽत्यन्तावहितेन भवितव्यम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 महाबाहो Hey Arjuna, भूय एव again अहं प्रीयमाणाय ते हितकाम्यया यत् वक्ष्यामि what I am going to teach you who is pleased to listen मे परमंवचः शृणु listen to that supreme teaching of mine. मम माहात्म्यं श्रुत्वा प्रीयमाणाय ते मद्भक्त्युत्पत्ति विवृद्धिरूप हितकामनया भूयः मन्माहात्म्य-प्रपञ्च-विषयम् एव परमं वचो यद् वक्ष्यामि । तद् अवहितमनाः शृणु ।
 

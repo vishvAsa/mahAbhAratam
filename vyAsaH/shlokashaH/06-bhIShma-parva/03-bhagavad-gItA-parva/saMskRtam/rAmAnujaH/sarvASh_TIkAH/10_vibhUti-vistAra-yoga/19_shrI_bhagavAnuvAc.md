@@ -18,7 +18,7 @@ title = "19 श्री भगवानुवाच"
 **ते** अनसूयत्व-प्रीयमाणत्वातृप्तत्वादि-गुण-पूर्णायेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 हन्त That’s very good or what a wonderful thing. कुरुश्रेष्ठ Hey Arjuna, आत्मनः शुभाः विभूतीः My own auspicious manifestations प्राधान्यतः ते कथयिष्यामि I will tell you giving importance to the prominent ones मे विस्तरस्य अन्तः नास्ति There is no end to my manifestations. श्रीभगवानुवाच - हे कुरुश्रेष्ठ, मदीयाः कल्याणीः विभूतीः प्रधान्यतः ते कथयिष्यामि । प्राधान्यशब्देन उत्कर्षो विवक्षितः, 'पुरोधसां च मुख्यं माम्' (10 ' (10-24) इति हि वक्ष्यते । जगति उत्कृष्टाः काश्च न काश्च न विभूतीः वक्ष्यामि, विस्तरेण वक्तुं श्रोतुं च न शक्यते, तासाम् आनन्त्यात् । विभूतित्वं नाम नियाम्यत्वम्, सर्वेषां भूतानां बुद्ध्यादयः पृथग्विधा भावाः मत्त एव भवन्ति
 
@@ -36,7 +36,7 @@ title = "19 श्री भगवानुवाच"
 The Lord said O Arjuna, I shall tell you My auspicious manifestations - those that are prominent among these.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 श्रीभगवानुवाच - हे कुरुश्रेष्ठ, मदीयाः कल्याणीः विभूतीः प्रधान्यतः ते कथयिष्यामि – Bhagavan says thus n says thus – Hey Kurushreshtha, I will tell you about the prominent ones among my manifestations.
 
@@ -64,7 +64,7 @@ The term 'Pradhanya' connotes pre-eminence. For it will be said, 'Know Me to be 
 तस्यैव विवक्षितत्वं वक्ष्यमाणेन संवादयति -- **पुरोधसाम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्राधान्यशब्देन उत्कर्षो विवक्षितः, ', 'पुरोधसां च मुख्यं माम्' (10 ' (10-24) इति हि वक्ष्यते – The word प्राधान्य is used in the sense of prominence or excellence. L the sense of prominence or excellence. Later it is going to be told as ‘Know ME as the most ater it is going to be told as ‘Know ME as the most important one among Purohits’.
 
@@ -95,7 +95,7 @@ I shall declare to you those that are prominent in the world. For it would not b
 तद् एतद् उक्तं **नास्त्य् अन्त** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 जगति उत्कृष्टाः काश्च न काश्च न विभूतीः वक्ष्यामि, विस्तरेण वक्तुं श्रोतुं च न शक्यते, तासाम् आनन्त्यात् – Some of my manifestations which are prominent in this world, I will tell yo manifestations which are prominent in this world, I will tell you about them. It is not possible to u about them. It is not possible to either tell or listen to them in detail as they are endless.
 
@@ -147,7 +147,7 @@ To be a Vibhuti, the manifestation referred to should be under the control of th
 अतः प्रश्नोत्तर-पदयोर् ईषद्-वैरूप्यं सह्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विभूतित्वं नाम नियाम्यत्वम्, सर्वेषां भूतानां बुद्ध्यादयः पृथग्विधा भावाः मत्त एव भवन्ति इति उक्त्वा, ', 'एतां विभूति योगं च मम यो वेत्ति तत्त्वतः ।' (10 ' (10-7) इति प्रतिपादनात् – Here
 

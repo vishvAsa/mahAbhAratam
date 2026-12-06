@@ -13,7 +13,7 @@ title = "13 महात्मानस्तु माम्"
 ॥9.13॥ एवम् अवज्ञा-प्रवृत्त-मूढ-भूयिष्ठे लोके निष्फलस् तवावतार इति शङ्कायाम् अवतार-साफल्य-कारिणां महात्मनां वृत्त-कथन-व्याजेन भक्तिं प्रसञ्जयति -- **महात्मानस्त्व्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.13 9.13
 
@@ -42,7 +42,7 @@ Those who, through their multitude of good acts, have taken refuge in Me and hav
 **दैवीं** सात्त्विकीम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ये तु स्वकृतैः पुण्यसञ्चयैः मां शरणम् उपगम्य विध्वस्तसमस्तपापबन्धाः दैवीं प्रकृतिम् आश्रिताः महात्मानः – But those who having accumulated punya by their virtuous deeds, having surrendering unto ME and got destroyed the bondage of all sins and have resorted to daivee prakruti are the ed to daivee prakruti are the noble, noble, greatminded ones,
 
@@ -65,7 +65,7 @@ Knowing Me to be the immutable source of all beings, namely, as the Lord whose n
 अवतारस्य दयादि-मूलकत्वेन कर्म-मूलत्वाभावाज् ज्ञान-सङ्कोचाद्य्-अभावो **ऽव्यय**-शब्देनोच्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ते भूतादिम् अव्य यं अव्य यं – वाङ्मनसागोचर-नामकर्मस्वरूपं परमकारुणिकतया साधुपरित्राणाय मनुष्यत्वेन अवतीर्णं मां ज्ञात्वा अनन्यमनसो मां भजन्ते - such noble ones meditate with singleminded devotion on ME, who is the cause of all beings, who is अव्य य अव्य य means one who has name and acts the nature of which is beyond the grasp of speech and mind, one who has manifested taking the human form out of Supreme Compassion for the purpose of protecting the noble ones, the महात्मs s know my such divine nature and meditate on ME singlemindedly,
 
@@ -88,7 +88,7 @@ As I am extremely dear to them, without worshipping Me they are unable to find s
 **पार्थ**-शब्देनेन्द्र-सूनुस् त्वम् अपि दैव-प्रकृतिर् इति सूचितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 – because of having excessive love towards ME they cannot support their mind or Soul oul or external sense organs if they do not worship ME with devotion, they meditate on ME having my worship alone as the sole purpose.
 

@@ -20,7 +20,7 @@ title = "31 सर्वभूतस्थितं यो"
 न च समाधि-दशायाम् एव यथा-तथा-वर्तमानत्वम् उपपद्यते।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ततो विपाकदशाम् आह –
 
@@ -69,7 +69,7 @@ The Yogin who, fixed in the state of Yoga in oneness because he has the same for
 **मां भजति** -- मत्-समात्मावलोकनम् अपि हि मद्-भजनम् इत्य् अभिप्रायः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगदशायां सर्वभूतस्थितं माम् - During the state of meditation when the Yogi sees ME, who is existing as the inner controller of all sentient beings,
 
@@ -115,7 +115,7 @@ then that Yogin, even while coming out of Yoga, howsoever he may live, views Me 
 अतो वृत्तिर् अत्र बुद्धि-वृत्तिर् इत्य् अभिप्रायेणाह -- **माम् एव पश्यतीति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 स योगी व्यु त्थानकाले&पि यथा तथा वर्तमानः – The word सर्वथा वर्तमानोऽपि means though he is highly involved in wordly activities after getting up from meditation. स् वात्मानं सर्वभूतानि च पश्यन् मयि वर्तते माम् एव पश्यति – The meaning of मयि वर्तते is not being established in Paramatman but it is an act of the intellect and so commented as मामेव पश्यति. स् वात्मनि सर्वभूतेषु च सर्वदा मत्साम्यम् एव पश्यति इत्यर्थः – How can परमात्मदर्शन be possible through जीवदर्शन is explained here as seeing similarity with Paramatman in his own self as well as in all embodied souls.
 

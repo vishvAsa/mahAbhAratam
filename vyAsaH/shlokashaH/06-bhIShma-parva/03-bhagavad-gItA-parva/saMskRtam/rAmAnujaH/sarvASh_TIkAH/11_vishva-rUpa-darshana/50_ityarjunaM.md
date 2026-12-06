@@ -19,7 +19,7 @@ Sanjaya said Having spoken thus to Arjuna, the Lord, the son of Vasudeva, reveal
 **स्वकम्** इत्य् अत्र स्व-पदं कृष्णावतार-परम् इत्य् अभिप्रेत्य **स्वकीयम् एव चतुर्भुजं रूपम्** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इति Thus अर्जुनं वासुदेवः तथा उक्त्वा Krishna having told Arjuna like that भूयः again स्वकं रूपं दर्शयामास revealed HIS form. महात्मा The great Krishna पुनः सौम्यवपुः having taken on the pleasant form again भूत्वा भीतमेनम् आश्वासयामास assured him who was terrified. एवं पाण्डुतनयं भगवान् वसुदेवसूनुः उक्त्वा भूयः स्वकीयम् एव चतुर्भुजं रूपं दर्शयामास; अपरिचितस्वरूपदर्शनेन भीतम् एनं पुनः अपि परिचितसौम्यवपुः भूत्वा आश्वासयामास च, महात्मा - सत्यसंकल्पः । अस्य सर्वेश्वरस्य परमपुरुषस्य परस्य ब्र ह्मणोब्र ह्मणो जगदुपकृतिमर्त्यस्य वसुदेवसूनोः चतुर्भुजम् एव स्वकीयं रूपम्; कंसाद् भीत-वसुदेव-प्रार्थनेन आकंसवधात् भुजद्वयम् उपसंहृतं, पश्चात् आविष्कृतं च । 'जातोऽसि देवदेवेश शङ्खचक्रगदाधर । दिव्यं रूपमिदं देव प्रसादेनोपसंहर ।' (वि. पु. 5-
 
@@ -46,7 +46,7 @@ And the Mahatman, i.e., one whose resolves are always treu, reassured him who wa
 अप्रतिहत-सङ्कल्पत्वात् सर्वम् उपपन्नम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 The great Krishna who is of True Will – सत्यसङ्कल्प, reassured Arjuna who was terrified on seeing the unknown form by revealing HIS well known pleasant form.
 
@@ -80,7 +80,7 @@ Possession of His own four-armed form alone is proper to this Lord of all, the S
 **स्वकीयं रूपम्** इति कृष्णावतारस्य सहजं रूपम् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भावनाविषयः चतुर्भुजम् एव वसुदेवसूनो रूपम्, ', 'उदार-पीवर चतुर्बाहुं शङ्खचक्रगदाधरम् ।' (वि. पु. 4-15
 

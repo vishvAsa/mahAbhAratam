@@ -15,7 +15,7 @@ title = "06 सन्न्यासस्तु महाबाहो"
 अधिकारि-भेद-प्रतिनियतत्वाच् च न दुष्कर-विलम्बितोपाय-नैरर्थक्यम् इत्य् अभिप्रायेण वैषम्यम् उच्यत इत्याह -- **इयान् विशेष इत्याहेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इयान् विशेष इत्याह –
 
@@ -67,7 +67,7 @@ A person following Yoga, i.e., following Karma Yoga, being himself a Muni, i.e.,
 एवम् अव्यवहितात्म-प्राप्ति-साधनत्वं वदता प्रकृतः सन्न्यासो ब्रह्म-शब्देनोच्यत इति **शङ्करोक्तं** प्रत्युक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 संन्यासः means Jnanayoga अयोगतः means without karmayoga is impossible of adoption. योगयुक्तः means one who is engaged steadfast in Karmayoga is स्वयमेव मुनिः engaged in the contemplation of Self and achieves Karmayoga with ease and in very short time attains आत्म.
 
@@ -95,7 +95,7 @@ But one following Jnana Yoga by itself, completes Jnana Yoga with great difficul
 दुःख-साध्यत्वाद् विलम्बित-फलो ज्ञान-योगः, कर्म-योगस् तु सुख-साध्यत्वाद् अविलम्बित-फल इति वैषम्यम् अनेन श्लोकेनोक्तं भवति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न चिरेण अल्पेनैव कालेन ब्रह्म अधिगच्छति - आत्मानं प्राप्नोति – The word न is to be used with चिरेण and not with अधिगच्छति. This is made clear in Bhashya as अल्पेनैव कालेन. The word ब्रह्म is the end result as applicable to Karmayoga and so आत्मानं प्राप्नोति is Bhashya. Meaning of प्राप्ति is साक्षात्कार. ज्ञानयोगयुक्तः तु महता दुःखेन ज्ञानयोगं साधयति; दुःखसाध्यत्वाद् आत्मानं चिरेण प्राप्नोति इत्यर्थः – The end result is delayed in case of Jnanayoga while it is attained without delay in case of Karmayoga. That is the वैषम्य or differentiating factor between the two.
 

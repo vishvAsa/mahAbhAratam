@@ -11,7 +11,7 @@ title = "05 अशास्त्रविहितङ् घोरम्"
 'Whoso men practise severe auserties,—unprescribed by Śāstra,—wedded to pretence and self-ness, to lust, longing and ability;
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 17.5, 17.6
 

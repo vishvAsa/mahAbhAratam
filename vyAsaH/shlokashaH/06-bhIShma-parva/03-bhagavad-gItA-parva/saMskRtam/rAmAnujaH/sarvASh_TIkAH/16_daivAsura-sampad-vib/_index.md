@@ -17,7 +17,7 @@ title = "+रामानुजः"
 क-प्रत्यय-प्रयोगाभावे ऽप्य् अत्र बहुव्रीहित्वम् एवेति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ षोडशोऽध्यायः
 
@@ -75,7 +75,7 @@ title = "+रामानुजः"
 विभागो ऽत्र गुण-क्रियादिभिर् वक्ष्यमाणैर् "यया स्वप्नं (सुप्तं) भयं शोकम्" \[18।35\] इत्यादिभिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनन्तरम् उक्तस्य कृत्स्नस्य अर्थस्य स्थेम्ने - Following this, in order that all these teachings remain firm in our mind
 

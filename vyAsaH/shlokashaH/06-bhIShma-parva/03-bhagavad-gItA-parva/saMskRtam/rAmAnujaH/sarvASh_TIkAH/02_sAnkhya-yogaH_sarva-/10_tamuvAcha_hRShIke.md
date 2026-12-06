@@ -67,7 +67,7 @@ The Supreme Person spoke these words as if smiling, and looking at Arjuna, who w
 यद् वा प्रपन्नस्य दोष-निरीक्षणेन परिहासासम्भवं शिष्यं प्रत्य् अध्यात्मोपदेशे प्रहास-मात्रं दृष्टान्तानुपयोगं चाभिप्रेत्य **पार्थ**-शब्दः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 O Dhritaraashtra (Bhaarata), in the middle of the two armies (ubhayoh senayoh madhye), Arjuna who was lamenting (seedamaanam tam), Krishna (hrusheekeshah) as though smiling (prahasan iva) told these words (idam vachah uvaacha).
 
@@ -113,7 +113,7 @@ Sri Krsna said, as if in ridicule, to Arjuna the words beginning with, 'There ne
 अत्र "मां शुचः" [16।5] इत्य् एतद्-अन्तं भक्ति-योग-गोचरम् इति निर्देशः सर्व-साधकस्यापि चरम-श्लोकोक्त-प्रपदनस्य प्रकृतान्वयेन भक्ति-विरोधि-निवर्तकतयोदाहरिष्यमाणत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 18 18-66)
 

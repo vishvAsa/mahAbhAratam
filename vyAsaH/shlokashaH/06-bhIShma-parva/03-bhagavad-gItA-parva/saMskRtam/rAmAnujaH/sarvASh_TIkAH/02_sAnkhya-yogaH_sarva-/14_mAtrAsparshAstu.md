@@ -14,7 +14,7 @@ title = "14 मात्रास्पर्शास्तु"
 **इमम् अर्थम् अनन्तरम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इमम् अर्थम् अनन्तरमेव आह – मात्रास्पर्शास्तु कौन्तेय शीतोष्ण सुखदु सुखदुःखदा खदाः ।  
 आगमापायिनोऽनित्याः तान् तितिक्षस्व भारत ॥ 14 ॥
@@ -48,7 +48,7 @@ O Arjuna, the contact with objects of the senses give rise to cold, heat, happin
 ततश् च तत्-कार्य-द्रव्यस्यापि तद्-एक-द्रव्यत्वात् तच्-छब्द-गोचरत्वम् उपपन्नम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शब्दस्पर्शरूपरसगन्धाः साश्रयाः तन्मात्राकार्यत्वात् मात्रा इति उच्यन्ते – The meaning of मात्राः is given by Bhashyakarar as शब्द, स्पर्श, रूप, सर, गन्ध along with their आश्रयs. This is different from what is told in Shankarabhashya (where meaning of मात्राः is श्रोत्रादीनि इन्द्रियाणि). According to Bhashyakarar, मात्राः does not mean senses but shabda and others along with those where the quality of shabda etc are residing. शब्द is the गुण of आकाश. स्पर्श is the गुण of वायु etc. It is said that from शब्दतन्मात्रा आकाश is created. From स्पर्शतन्मात्र वायु is created etc. The effect of शब्दतन्मात्र is आकाश having the गुण of शब्द. गुणविशिष्टद्रव्य is the effect of तन्मात्रा. (तन्मात्रा is in-between state just like the state when milk is about to become curd. The state when it is neither milk nor curd but in-
 
@@ -83,7 +83,7 @@ The contact with these through the ear and other senses gives rise to feelings o
 शीतोष्णादिकं तु तेषु तेषु वर्णाश्रम-धर्मेषु यथा-सम्भवं ग्राह्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 श्रोत्रादिभिः तेषां स्पर्शाः शीतोष्णमृदुपरुषादिरूपसुखदुःखदा भवन्ति - When these मात्राs come into contact with श्रोत्र and other sense organs, they cause शीत, उष्ण, मृदु, परुष etc which then give सुख or दुःख to a person.
 
@@ -109,7 +109,7 @@ Endure these with courage till you have discharged your duties as prescribed by 
 तस्माद् अवर्जनीयेन्द्रियार्थ-स्पर्श-निमित्त-दुःखानां शोकेन दुष्परिहरत्वान् निरर्थके शोके तितिक्षैव युक्तेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शीतोष्णशब्दः प्रदर्शनार्थः; तान् धैर्येण यावद्युद्धादिशास्त्रीयकर्मसमाप्ति तितिक्षस्व - The words शीत and उष्ण are just indicative. Why are शीत and उष्ण which are not relevant in a war told here? The answer is they are just indicative. They indicate सुख and दुःख. In a war, injuries caused by weapons etc. are causes of सुख and दुःख. शीत and उष्ण have to be understood in the respective वर्ण and आश्रमधर्मs according to context.
 
@@ -141,7 +141,7 @@ The brave must endure them patiently, as they 'come and go'. They are transient.
 मुक्तौ तद्-अभावाच् च प्रवाहतो ऽपि नित्यत्वं नास्तीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ते च आगमापायित्वाद् धैर्यवतां क्षन्तुं योग्याः – They are not permanent but come and go. So the courageous ones have to tolerate them. Tolerating the सुखांश means neglecting it without being interested or involved in it. That is also because they also come and go.
 

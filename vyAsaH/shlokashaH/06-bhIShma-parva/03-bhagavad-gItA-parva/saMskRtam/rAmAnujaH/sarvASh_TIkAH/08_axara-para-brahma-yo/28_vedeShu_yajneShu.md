@@ -13,7 +13,7 @@ title = "28 वेदेषु यज्ञेषु"
 ॥8.28॥ "इदं विदित्वा" इति सामान्यतो निर्देशाद् अविशेषाच् चैक-प्रकरण-भूताध्याय-द्वयार्थो गृह्यत इत्य् अभिप्रायेणाह -- **अथेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.28 8.28
 
@@ -52,7 +52,7 @@ Whatever fruit is said to accrue for meritorious actions in the form of the regu
 अतिशयित-फल-वेदनं हि "मनः-प्रीतिर् अनायासात्" इत्यादि-न्यायेन फलान्तर-वैतृष्ण्य-हेतुर् इत्य् अभिप्रायेणाह -- **एतद्-वेदनेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ अध्यायद्वयोदित शास्त्रार्थवेदन फलम् आह -
 

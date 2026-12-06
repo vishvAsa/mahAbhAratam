@@ -13,7 +13,7 @@ title = "10 योगी युञ्जीत"
 ॥6.10॥ अथाध्याय-प्रधानार्थ-भूत-योगाभ्यास-विधिर् उच्यते -- **योगी युञ्जीत** इत्यादिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगी Such a yoganishtha सततं every day रहसि स्थितः staying in an isolated place एकाकी being alone यतचित्तात्मा having conquered buddhi and mind निराशीः not being interested in anything other than the Self अपरिग्रहः not having the idea of ownership in anything other than achieving the vision of the Self आत्मानं युञ्जीत should be established in the meditation of the nature of the
 
@@ -44,7 +44,7 @@ The Yogin who is steady in the practice of Karma Yoga, should 'constantly', i.e.
 आत्मा ऽत्र मनः स्वात्मा वा।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 योगी - उक्तप्रकारकर्मयोगनिष्ठः - The main teaching of thie chapter which is योगाभ्यासविधि is going to be taught now. Since it is said as युञ्जीत which is Yoga of the form of साक्षात्कार – vision of Self, the word योगी means karmayoga nishtha and bhashya is उक्तप्रकारकर्मयोगनिष्ठः. सततम् - अहरहः योगकाले – The word सततं in mula sloka does not mean all the time which is impossible and not said in योगशास्त्र also. So it means every day during specific timings which are considered सत्वोत्तर when one’s mind is clear and marked as suitable for practice of Yoga.
 
@@ -73,7 +73,7 @@ He must remain in a 'solitary place,' i.e., a place devoid of crowd and noise. A
 एतेन "**रहसि स्थितः एकाकी च** इति विशेषणात् सन्न्यासं कृत्वेत्य् अर्थः" इति शङ्करोक्तं प्रत्युक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 रहसि - जनवर्जिते निःशब्दे देशे स्थितः, एकाकी तत्रापि न सद्वितीयः, - If one choses a crowded place or a place where there are no people but there could be some noise etc. one would get disturbed.
 
@@ -98,7 +98,7 @@ He should 'control his thought and mind,' i.e., he should control the activities
 आत्म-शब्देन मनसो ऽभिधाने ऽपि तस्यैव चिन्ता-रूप-वृत्त्यपेक्षया तद्-विशिष्टापेक्षया वा चित्त-शब्द इत्य् अभिप्रायेणाह -- **यत-चित्त-मनस्क** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यतचित्तात्मा - यतचित्तमनस्कः,- Means having controlled mind and buddhi. Though आत्मानं युञ्जीत addresses the mind, the word चित्त is told again here to indicate the state of thinking of the mind. निराशीः - आत्मव्य तिरिक्ते कृत्स्ने वस्तुनि निरपेक्षः,- The word आशीः has several meanings and what is applicable here is that which is to be given up and so निरपेक्षः is bhashya. अपरिग्रहः - तद्व्यतिरिक्ते कस्मिश्चि द् अपि ममतारहितः – The word परिग्रह means स्वीकार – accepting knowingly. So that is to be given up is told as ममतारहितः not having the idea of ‘mine’.
 

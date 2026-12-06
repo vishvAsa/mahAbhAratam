@@ -21,7 +21,7 @@ I shall reveal to you the whole universe in one part of my body.
 पूर्व-श्लोकोक्तम् आकृष्य दर्शयति -- **अहम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अनेन स्वचक्षुषा एव With these material eyes only मां द्रष्टुं न तु शक्ष्यसे you will not be able to see ME. ते दिव्यं चक्षुः ददामि I will give you supernatural eyes. मे योगम् ऐश्वरम् पश्य Behold my endless Jnana and other Yogas and also vibhuti yoga.
 
@@ -48,7 +48,7 @@ But, with your physical eye, which can see only limited and conditioned things, 
 **माम्** इत्य् अनेनात्र विग्रहादि-विशिष्टत्वं विवक्षितम् इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 त्वं तु अनेन नियत परिमित-वस्तु-ग्राहिणा प्राकृतेन स्वचक्षुषा, - But you with your material eyes which have determined vision and can view only limited objects,
 
@@ -74,7 +74,7 @@ So I bestow on you, a divine, namely, supernatural, eye by which you may perceiv
 **मद्-दर्शन-साधनम्** इत्य् अप्राकृतत्व-फलितोक्तिः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तव दिव्य म् दिव्य म् - अप्राकृतं मद्दर्शनसाधनं चक्षुः ददामि – So, I will grant you the eyes that are supernatural which is the means to perceive the wonderful form that I am going to reveal to you.
 
@@ -101,7 +101,7 @@ Behold My Lordly Yoga' (sovereign endowment)! Behold My unie Yoga (special power
 अनन्त-वीर्यत्वादि-विशिष्ट-विशेषेण **पश्यामि** \[11।6\] इति वक्ष्यतीति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पश्य मे योगम् ऐश्वरं - मदसाधारणं योगं पश्य । मम अनन्तज्ञानादियोगम् अनन्तविभूतियोगं च पश्य इत्यर्थः - ‘पश्य मे योगमैश्वरम्’ means see my extraordinary Yoga. That means see my limitless Jnana and such
 

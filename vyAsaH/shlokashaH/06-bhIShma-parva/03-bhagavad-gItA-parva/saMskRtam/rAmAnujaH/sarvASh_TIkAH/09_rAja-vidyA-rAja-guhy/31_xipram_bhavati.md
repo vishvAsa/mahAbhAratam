@@ -29,7 +29,7 @@ title = "31 क्षिप्रम् भवति"
 क्षिप्रम् एवेत्यादिना।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ननु 'नाविरतो दु रितान्नाशान्तो दुश्च रितान्नाशान्तो नासमाहितः । नाशान्तमानसो वापि प्रज्ञानेनैनमाप्नुयात् ॥' (क. उ. 1-2-24)
 
@@ -65,7 +65,7 @@ It is this kind of worship which was alluded to by the term. Dharma at the comme
 सामान्य-शब्दस्य प्राकरणिक-विशेष-विषयत्वम् एव न्याय्यम् प्रयुक्तश् चायम् एव शब्दः प्रक्रमे भजन-रूप-विशेष-विषयतयेति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवंरूपभजनम् एव हि 'धर्मस्य अस्य परंतप ।' (9 ' (9-3) इति उपक्रमे धर्मशब्दोदितम् – Is it not this kind of Bhajane only that was told in the beginning with the word धर्म as in ‘Hey parantapa, in the aspect of this Upasa Upasana’.
 
@@ -92,7 +92,7 @@ Such a person obtains enduring peace, i.e., he attains to an eternal state, free
 मत्-प्राप्ति-विरोध्य्-आचार-निवृत्तिम् इति प्रकरण-विशेषतः शान्ति-शब्दार्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शश्वच्छान्ति निगच्छति । शाश्वतीम् अपुनरावर्तिनीं मत्प्राप्तिविरोध्याचारनिवृत्ति गच्छति – He gets rid of bad conduct which is opposed to my attainment. And this destruction will be for ever and such bad conduct will not happen again.
 
@@ -137,7 +137,7 @@ O Arjuna, you may affirm that one who has begun to worship Me in this way will n
 इति-शब्दस्यास्मिन्न् अर्थे इत्य् अनेनान्वयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कौन्तेय त्वम् एव अस्मिन् अर्थे प्रतिज्ञां कुरु - मद्भक्तौ उपक्रान्तो विरोध्याचारमिश्रः अपि न नश्यति – Hey Arjuna, in this matter you only take a vow that one who has started to worship ME with such devotion will not perish even though he has bad conduct that is opposed to attaining ME.
 

@@ -13,7 +13,7 @@ title = "40 अज्ञश्चाश्रद्दधानश्च"
 ॥4.40॥ उक्त एवार्थो व्यतिरेकेण स्थाप्यते -- **अज्ञश् च** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अज्ञश्च One who does not have the knowledge (of the Self) अश्रद्दधानश्च does not have faith also
 
@@ -53,7 +53,7 @@ The teaching of the previous sloka is repeated considering the negative aspects 
 "विनष्टा वा प्रणष्टा वा" [वा.रा. 5।13।15] इत्यादिषु प्रध्वंस-व्यतिरिक्त-विषये प्रयोगो ऽप्य् अनेन सूचितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अज्ञः एवम् उपदेशलब्धज्ञानरहितः – The meaning of अज्ञः which is related to अश्रद्दधान and संशयात्मा is शास्त्रजन्यज्ञानरहितः. So Bhashya is उपदेशलब्धज्ञानरहितः. उपदिष्टज्ञानवृद्ध्युपाये च अश्रद्दधानः अत्वरमाणः – Here अश्रद्दधानः is not absence of belief but absence of a sense of wanting or need. When that sense is abundant it leads to urgency. So Bhashya is
 
@@ -92,7 +92,7 @@ When this knowledge taught to him about the real nature of the self is doubted, 
 मोक्ष-प्रकरणत्वाच् चात्रायं-शब्द-पर-शब्दयोर् न भौम-दिव्य-विषयत्वम् उचितम् इत्य् अभिप्रायेणाह -- **धर्मार्थेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अस्मिन् उपदिष्टेआत्मयाथात्म्यविषये ज्ञाने संशयात्मनः अयम् अपि प्राकृतलोको न अस्ति, न च परः, धर्मार्थकामादिपुरुषार्थाः च न सिद्ध्यन्ति, कुतो मोक्ष इत्यर्थः – In the 31st sloka also नायं लोकोऽस्त्ययज्ञस्य – Loka was given the meaning of पुरुषार्थs attainable in the world. Here also the words अयं लोकः परः लोकः does not relate to this world and heavens since it is Mokshashastra, the other world means Moksha. When one doubts the means to attain liberation itself, how can it be possible to attain any other पुरुषार्थ Is the bhava. शास्त्रीयकर्मसिद्धिरूपत्वात् सर्वेषां पुरुषार्थानां शास्त्रीयकर्मजन्यसिद्धेः च देहातिरिक्तात्म-निश्चयपूर्वकत्वात्; अतः सुखलवभागित्वम् आत्मनि संशयात्मनो न संभवति – The fruits of Yajnas are heavens etc. as it is said ज्योतिष्टोमेन स्वर्गकामो यजेत etc. – and that fruit of the form of svarga cannot be attained while in this body but in another birth. If the body is destroyed and one does not believe in the existence of the Self, how can such benefit be possible for such a person? So belief in the existence of Atma who is different from the body is very necessary even for any other purushartha. Even artha and kaama attained in this world should be according to dharma. And धर्म is known from shastras only. So for all these, absolute faith or belief in shastras is necessary. It is not easy to get such belief or faith as there are so many different darshanas and even charvaka is called a darshana, though नास्तिक दर्शन. It is very easy to get distracted into various theories and thoughts which are against the shastras. In respect of extra-sensory aspects –
 
@@ -131,7 +131,7 @@ For all the ends of human life can be achieved through the actions which are pre
 अथवा पुरुषार्थ-योग्यताभिमान-मूल-सुखाभावो ऽभिप्रेतः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यं स्मा पृच्छन्ति कुहसेति घोरमुतेमाहुर्नैषो अस्तीत्येनम् ।  
 सो अर्यः पुष्टीः विज इवामिनाति श्रदस्मै धत्त स जनास इन्द्रः ॥ (II-12-5)

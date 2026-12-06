@@ -30,7 +30,7 @@ Those that undergo creation are 'creatures'. Their beginning is the cause. The m
 तद् एतद् अखिलम् अभिसंहितं **सर्वदेत्यादि**-वाक्य-त्रयेण।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्गाणाम् For all substances that are created आदिः अन्तः मध्यं च अहम् एव I am only the cause of creation, cause of destruction and cause of sustenance. विद्यानाम् Among vidyas अहम् अध्यात्मविद्या I am the Brahmavidya. प्रवदताम् Among those who engage in arguments अहं वादः I am vaada which is applied for deciding the nature of realities.
 

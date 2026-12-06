@@ -14,7 +14,7 @@ title = "10 काममाश्रित्य दुष्पूरम्"
 तद्-आश्रयेणेतिकर्तव्यता-रूपास् तु दम्भ-मानादयो ऽशुचि-व्रत-पर्यन्ता इत्य् उच्यते -- **कामम्** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 16.10 16.10
 
@@ -40,7 +40,7 @@ Turning to 'insatiable desires,' viz., which concern objects impossible to get;
 तद्-अभिप्रायेणाऽऽह -- **तत्-सिसाधयिषयेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दुष्पूरं - दुष्प्रापविषयं कामम् आश्रित्य – Having deep desire to attain things which cannot be attained,
 
@@ -69,7 +69,7 @@ seizing through 'delusion,' viz., through ignorance that such desires can be ful
 **गृहीत्वेति** तादात्विक-विनियोग-परत्वाद् आत्मीयत्वाभिमान-परत्वाद् वा पुनरुक्ति-परिहारः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तत्सिषाधयिषया मोहात् - अज्ञानात् – being deluded by the desire to attain the impossible,
 
@@ -97,7 +97,7 @@ and following impious vows, viz., associated with the vows prohibited in the Sas
 मदो ऽत्र धनाभिजन-विद्यादि-मूलम् अयथायथ-चेष्टितारम्भकम् औद्धत्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अशुचिव्रताः - अशास्त्रविहितव्रतयुक्ताः, - they follow vratas which are not ordained in the shastra, astra,
 

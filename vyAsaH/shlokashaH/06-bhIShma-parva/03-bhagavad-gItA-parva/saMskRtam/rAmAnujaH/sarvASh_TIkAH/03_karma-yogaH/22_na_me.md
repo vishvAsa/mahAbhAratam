@@ -17,7 +17,7 @@ title = "22 न मे"
 इत्य् उच्यते "न मे पार्थ" इत्यादि-श्लोक-त्रयेण।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पार्थ Hey Arjuna, मे त्रिषु लोकेषु किञ्चन कर्तव्यं नास्ति for me there is nothing to be done in all three worlds. अनवाप्तम् Some thing which is not yet obtained by me अवाप्तव्यं that is to be obtained न does not exist. कर्मणि वर्ते एव च Even then I am engaged in performing karma only, am I not? न मे सर्वेश्वरस्य आप्तकामस्यप्त कामस्य सर्वज्ञस्य सत्यसंकल्पस्य त्रिषु लोकेषु देवमनुष्यादिरूपेण स्वच्छन्दतो वर्तमानस्य किंचिद्िं कचिद्िं कचिद् अपि कर्तव्य म् अस्ति, यतः अनवाप्तं कर्मणा अवाप्तव्यं न किंचिद्िं कचिद्िं कचिद् अपि अस्ति, अथापि लोकरक्षायै कर्मणि एव वर्ते ।
 
@@ -63,7 +63,7 @@ Starting from this sloka, in three slokas (22, 23, 24) Krishna is making it clea
 इत्याशयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न मे – The word मे shows that it is referring to the Lord who is well established and distinct and different from other sentient beings who are all bound by karma. So Bhashya is giving all the necessary adjectives such as सर्वेश्वरस्य, आप्तकामस्य etc. thereby establishing his distinctness, eternally established sovereignty and the greatness of His qualities.
 
@@ -144,7 +144,7 @@ For Me, who is the Lord of all, who has all desires fulfilled, who is omniscient
 इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यदि ज्ञाननिष्ठायाम् अधिकरोषि ततः त्वदाचारानुवर्तिनः अकृत्स्नविदः शिष्टाः च मुमुक्षवः स्वाधिकारम् अजानन्तः कर्मनिष्ठायाम् नाधिकुर्वन्तो विनश्येयुः – If Arjuna is arguing that ‘One should follow dharma – what is ordained and Jnanayoga is a great dharma. So if one follows that and others take that lead and follow that too, would it not lead to utmost good for them? For such a doubt the answer is, स् वाधिकारम् अजानन्तः - those who are not eligible for jnanayoga may also start engaging in that and they would lose in both ways – not following karmayoga for which only they are eligible and following what is not possible thereby enging up in harm.
 
@@ -210,7 +210,7 @@ Gist is: One who is aware of the clear distinction between the qualities such as
 "अथापि लोक-रक्षायै" इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्रकृतेः गुणैः सत्त्वादिभिः – The qualities of prakruti such as satva, rajas and tamas and not the qualities such as shabda etc. which are well known. स् वानुरूपं – The word सर्वशः in mula sloka means स्वानुरूपम् as it indicates what is going to be told as he division of saatvika and other karmas.
 
@@ -241,7 +241,7 @@ Therefore though there is for Me nothing 'unacired', i.e., nothing yet to be aci
 एव-कारो ऽत्र भिन्न-क्रमः+++(=??)+++।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 क्रियमाणानि कर्माणि प्रति – The karmas of the Gunas such as satva etc are not being done by kartaa. So Bhashya is कर्माणि प्रति – with respect to the karmas being done by the qualities of prakruti such as satva etc.
 

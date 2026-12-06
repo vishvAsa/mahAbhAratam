@@ -45,7 +45,7 @@ The Lord said When a person is satisfied in himself with himself, i.e. when his 
 **प्रकर्षेणेति** अपुनरङ्कुरम् इत्यर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वृत्तिविशेषकथनेन स्वरूपम् अपि उक्तं भवति इति वृत्तिविशेष उच्यते
 

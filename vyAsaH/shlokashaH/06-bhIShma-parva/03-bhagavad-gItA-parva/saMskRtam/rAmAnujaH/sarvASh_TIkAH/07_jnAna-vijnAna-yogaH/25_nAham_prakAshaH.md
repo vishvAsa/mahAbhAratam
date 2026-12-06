@@ -33,7 +33,7 @@ Concealed by the Maya called Yogamaya, I am associated with a human form and oth
 **प्रकाशः** -- पर-स्वभावेनेति शेषः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कुत एवं न प्रकाश्यते इति, अत्र आह –
 
@@ -79,7 +79,7 @@ The foolish, by seeing in Me merely the human or the other generic structures, d
 **अजम् अव्ययं नाभिजानाति**, किन्तु पुरुषान्तरवत् कर्माधीन-जन्मानं ज्ञान-सङ्कोचादिमन्तं जानातीति शेषः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मयि मनुष्यत्वादि-संस्थानदर्शनमात्रेण मूढः अयं लोको – The people of this world are deluded by seeing mere form such as man etc. in ME.
 

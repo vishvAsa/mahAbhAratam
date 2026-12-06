@@ -18,7 +18,7 @@ Sri Krsna now specifies the times of His incarnations.
 ॥4.7॥ **"कदा"** इति प्रश्नस्योत्तरम् उच्यत इत्याह -- **"जन्म-कालम् आहे"ति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भारत Hey Arjuna, यदा यदा हि whenever धर्मस्य ग्लानिः भवति dharma gets to a low, अधर्मस्य अभ्युत्थानं and adharma becomes dominant तदा अहम् at that time I आत्मानं सृजामि manifest or incarnate myself.
 
@@ -49,7 +49,7 @@ There is no restriction as to the time of My birth;
 मन्व्-अन्तर--महा-कल्पादि-रूपो वा काल-नियमो नास्तीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 न कालनियमः अस्मत्सम्भवस्य; - The fact of there being no limitation or restriction of Yuga is told in sloka itself. So the meaning of यदा यदा is told as no restriction of time within a Yuga. This means there is no restriction of the nature of – - It is not like a Jiva for whom when the fruits of punya and papa become mature - It is not that at a pre-determined time out of HIS own will Lord will manifest - It is not at the beginning of manvantara or during mahakalpa etc. There are no such time restrictions
 
@@ -95,7 +95,7 @@ whenever the Dharma taught by the Vedas that must be observed according to the a
 **"उक्त-प्रकारेणे"ति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यदायदा हि धर्मस्य वेदोदितस्य चातुर्वर्ण्य – चातुराश्रम्यव्यवस्थया अवस्थितस्य कर्तव्यस्य ग्लानिः भवति, – In the words धर्मस्य ग्लानिः in mula sloka, the meaning of धर्मस्य is commented upon as वेदोदितस्य कर्तव्यस्य.
 

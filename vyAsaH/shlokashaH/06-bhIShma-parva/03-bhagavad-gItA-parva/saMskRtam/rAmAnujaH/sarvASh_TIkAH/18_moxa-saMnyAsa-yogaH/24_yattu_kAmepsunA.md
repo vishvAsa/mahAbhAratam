@@ -24,7 +24,7 @@ But whatever act is performed by one who seeks to gratify his desires, viz., by 
 तत्र च सर्वत्र स्वयम् एव हेतुर् इत्य् अभिमानः **साहङ्कार**-शब्देन विवक्षितः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka18.24 18.24
 
@@ -58,7 +58,7 @@ Whatever action is performed by one who possesses the misconceived notion, 'This
 तत एव बहुलायास-पदं च स-प्रयोजनम् इत्य् अभिप्रायेणाऽऽह -- **बहुलायासम् इदं कर्म मयैवेति**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 बहुलायासम् – The quality of rajas makes one to act. When rajas is more, it leads to even unwanted exertion and then becomes बहुलायासम्. साहङ्कारेण – Indicates the misconceived feeling that for all works self only is the cause – सर्वत्र स् वयमेव हेतुः इत्यभिमानः Swamy Deshikan explains.
 

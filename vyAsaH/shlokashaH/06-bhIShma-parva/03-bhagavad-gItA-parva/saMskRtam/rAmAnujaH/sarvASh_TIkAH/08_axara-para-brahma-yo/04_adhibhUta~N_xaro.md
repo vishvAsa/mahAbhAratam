@@ -27,7 +27,7 @@ title = "04 अधिभूतङ् क्षरो"
 एवंविधं च वैलक्षण्यं स्वासाधारण-भक्ति-योग-प्रसन्न-परमात्म-सङ्कल्प-विशेष-प्रसूत-भोग-रूपत्वात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 देहभृतां वर Hey Superior among the embodied ones अधिभूतं what is addressed by the word adhibhuta क्षरो भावः is the special modification that exists in substances. अधिदैवतं च one who is known by the word adhidaivata पुरुषः is the Atman or Self who is different from the groups of enjoyables of the deities. अत्र Here अहमेव I am only अधियज्ञः addressed by the word adhiyajna due to being the object of worship of all yajnas.
 
@@ -86,7 +86,7 @@ Adhidaivata connotes Purusa. The Purusa is superior to divinities like Indra, Pr
 उपरि वर्तमानत्वम् इह न केवलं देशाद्य्-अपेक्षया, किन्तु भोग-प्रकर्षाद् अपीत्य् अभिप्रायेणेत्याह -- **इन्द्रेत्यादि पुरुष** इत्य् अन्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पुरुषश्च अधिदैवतम् - अधिदैवतशब्दनिर्दिष्टः पुरुषः । अधिदैवतं - देवतोपरि वर्तमानः इन्द्रजापतिप्रभृति-कृत्स्नदेवतोपरि वर्तमानः, इन्द्रप्रजापतिप्रभृतीनां भोग्यजाताद् विलक्षणशब्दादेःभोक्ता पुरुषः । सा च भोक्तृत्वावस्था ऐश्वर्यार्थिभिः प्राप्यतया अनुसन्धेया – the one addressed by the word अधिदैवत is the पुरुष. अधिदैवतम् means one who is above what is related to the deities. He is above all deities such as Indra, Brahma and others. lated to the deities. He is above all deities such as Indra, Brahma and others. That means one who enjoys sense objects of shabda and others which are distinct compared to even the objects of experience enjoyed by deities such as Indra, Brahma and others. Such state of enjoyment is to be contemplated as to be attained by the ऐश्वर्यार्थिs.s.s.
 
@@ -111,7 +111,7 @@ The condition of being such an enjoyer is to be contemplated upon by the seekers
 पुरुष-शब्द-निर्देशश् चात्र भाव-प्रधान इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सा च भोक्तृत्वावस्था ऐश्वर्यार्थिभिः प्राप्यतया अनुसन्धेया - The word पुरुष is not about some other purusha and it is not needed to do परिशुद्ध स्वरूपानुसन्धान also here. That is why Bhashya explains it as सा च भोक्तृत्वावस्था as it is भावप्रधान. अधियज्ञः अहम् एव - अधियज्ञशब्दनिर्दिष्टः अहम् एव । अधियज्ञः - यज्ञैः आराध्यतया वर्तमानः – The questions raised were अधियज्ञः कथं कोऽत्र – the answer to अधियज्ञः कः is अहमेव. Answer to कथम् is explained as यज्ञैः आराध्यतया वर्तमानः. यज्ञे सम्बध्यमानः अधियज्ञः And that सम्बन्ध for सर्वेश्वर is being the object of worship आराध्य. अत्र इन्द्रादौ मम देहभूते आत्मतया अवस्थितः अहम् एव यज्ञैः आराध्य इति महायज्ञादि नित्य-नैमित्तिकानुष्ठानवेलायां त्र याणाम् अधिकारिणाम् अनुसन्धेयम् एतत् ।  
 अत्र देहे in the sloka is explained as अत्र इन्द्रादौ मम देहभूते. Because Krishna is telling देहे it means ईश्वर देहे as it is about HIS body. अहमेव यज्ञैः आराध्यः - IF a doubt is raised that why can’t it be deities such as Indra and others as per the root यज देवपूजायाम्? Answer is that Lord Krishna has already told earlier that यो यो यां यां तनुं भक्तः - because Indra and other deities are all body to Paramatman, worshipping them would mean worshipping Bhagavan only. The word देहभूते in Bhashya has special significance. One may get a body made of matter due to Karma but here it is not like that which comes only when karma is present. All the sentient and non-sentient entities are body to Bhagavan being supported, controlled and subservient to HIM. So this शरीर-शरीरि भाव is स्वरूपप्रयुक्त – by very nature. All these are indicated by the usage देहभूते. Shruti pramana also says विष्णुः सर्वा देवताः (ऐ. ब्रा.). And the अवधारण अहम् एव eliminates केवल इन्द्रादि devatas. This अधियज्ञ विज्ञान – विशेष ज्ञान – is not just aiding the अनुष्ठान but it is very much present in practice. It is not that it is applicable to only seekers of wealth. This has to be contemplated upon by all three अधिकारिs during the mandatory daily and occasional duties such as पञ्चमहायज्ञs and others. That is told clearly in Bhashya as त्रयाणाम् अधिकारिणाम् अनुसन्धेयम्. If the नित्यनैमित्तिक
@@ -156,7 +156,7 @@ I alone am connoted by the term Adhiyajna (sacrifice). Adhiyajna denotes one who
 "**देह-भृतां वर**" इत्य् अनेनाध्यात्म-चिन्तानुगुण-सत्त्वोत्तर-देहेन्द्रियादिमत्त्वं, स्वस्यालौकिकेन्द्रादि-देहवत्त्वे निदर्शनं चाभिप्रेतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अधियज्ञः अहम् एव - अधियज्ञशब्दनिर्दिष्टः अहम् एव । अधियज्ञः - यज्ञैः आराध्यतया वर्तमानः । अत्र इन्द्रादौ मम देहभूते आत्मतया अवस्थितः अहम् एव यज्ञैः आराध्य इति महायज्ञादि नित्य-नैमित्तिकानुष्ठानवेलायां त्रयाणाम्त्र याणाम् अधिकारिणाम् अनुसन्धेयम् एतत् – The one addressed by the word अधियज्ञ is I only. अधियज्ञः means one who is the: means one who is the object of worship in the Yajnas. All three categories of seekers have to contemplate during the performance of daily and occasional duties such as महायज्ञs that I who is presen s that I who is present as the Self in t as the Self in Indra and other deities who are my body is the one who is worshipped by all Yajnas.
 

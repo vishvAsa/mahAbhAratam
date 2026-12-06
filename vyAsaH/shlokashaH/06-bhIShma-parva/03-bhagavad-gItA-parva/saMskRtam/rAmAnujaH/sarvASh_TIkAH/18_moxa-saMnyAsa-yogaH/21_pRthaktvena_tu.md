@@ -27,7 +27,7 @@ Whatever knowledge perceives in Brahmana etc., at the time of work, the entity k
 **ज्ञानं वेत्तीति** कर्तृत्वोपचारः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.21 18.21
 

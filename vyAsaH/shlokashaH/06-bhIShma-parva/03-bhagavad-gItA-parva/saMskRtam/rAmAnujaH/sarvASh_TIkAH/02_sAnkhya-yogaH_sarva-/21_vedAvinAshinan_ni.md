@@ -15,7 +15,7 @@ title = "21 वेदाविनाशिनन् नित्यम्"
 **अविनाशिनम्** इत्यादिकं तु तद्-हेतुर् इत्य् अभिप्रायेणाह -- **एवम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 O Arjuna (paartha), one who (yah) (knows this) indestructible (avinaashinam), unborn (ajam), unchanging (avyayam) this aatman (enam) - knows it as eternal (nityam veda), that person (sah purushah) whom and how will he injure (kam katham ghaatayati), which aatman will he kill (kam hanti)?
 
@@ -41,7 +41,7 @@ He who knows the self to be eternal, as It is indestructible, unborn and changel
 **घातयति हन्त्योः** पौनरुक्त्यम् आशङ्क्य बुद्धिस्थ-क्रमेणार्थम् आह -- **कथं नाशयतीत्यादि**।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवम् अविनाशित्वेन अजत्वेन व्य यानर्हत्वेनव्य यानर्हत्वेन च नित्यम् एनम् आत्मानं यः पुरुषो वेद – Here अविनाशित्व, अजत्व and अव्य यत्व are हेतुs for नित्यत्व. By the word अव्य य – any changes or modifications such as अपक्षय or छेदन etc are indicated other than जन्म and नाश. One may say that there is no birth or death but will there be any changes or modifications? That is also ruled out here.
 
@@ -70,7 +70,7 @@ The meaning is this: the feeling of sorrow: 'I cause the slaying of these selves
 तद्-उत्पादक-प्रकार-प्रतिषेधायैव ह्य् अत्र **कथं**-शब्द इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कथं नाशयति कथं वा तत्प्रयोजको भवति इत्यर्थः – There is no पुनरुक्ति in words घातयति and हन्ति. That is shown by नाशयति meaning how will he be even प्रयोजक in the act of killing? एतान् आत्मनो घातयामि हन्मि इति अनुशोचनम् आत्मस्वरूपयाथात्म्याज्ञानमूलम् एव इत्यभिप्रायः - It is not that for one who is aware, there is हन्तृत्वनिषेध but even those who are not aware of नित्यत्व of आत्म cannot kill directly or through someone else. This is because Atma svarupa is eternal. So feeling sad or getting grief on such account can only be due to not knowing the real nature of आत्मस्वरूप. So in this sloka not only हन्तृत्व etc is negated but also any अनुशोचन on account of that. The word कथं shows it is not possible to get even grief on account of killing because atman cannot be killed.
 

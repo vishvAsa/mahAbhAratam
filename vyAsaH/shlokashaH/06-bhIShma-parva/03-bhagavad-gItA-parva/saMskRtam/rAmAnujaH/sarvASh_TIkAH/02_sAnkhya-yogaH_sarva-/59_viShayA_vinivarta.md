@@ -35,7 +35,7 @@ title = "59 विषया विनिवर्तन्ते"
 ज्ञान-निष्ठायाश् चतुर्विधाया अपीति शेषः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इदानीं ज्ञाननिष्ठाया दुष्प्रापतां तत्प्राप्त्युपायं च आह
 
@@ -76,7 +76,7 @@ The sense objects are the food of the senses. From the abstinent embodied being,
 **रस-वर्जम्** इत्य् एतावति वाक्य-तात्पर्यम् इति द्योतनाय **विनिवर्तमाना** इत्य् अनूदितम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इन्द्रियाणाम् आहा आहारा रारा राः - Here निराहाराः does not mean भोजननिषेध – complete stoppage of food. It is said in Mokshadharma, ‘दशैतानीन्द्रियोक्तानि द्वाराण्याहारसिद्धये’ (मो.238-9) meaning the sense objects are the food for the sense organs. It is also said in 6th chapter here, ‘न चैकान्तमनश्नतः’, ‘युक्ताहारविहारस्य’ (6- 16,17) etc. Also in taittiriya narayana, ‘अत्याशनादतीपानात्’ etc is told. So आहार means sense objects of all sense organs and not mere भोजन. विषयाः, निराहारस्य विषयेभ्यः प्रत्याहृतेन्द्रियस्य देहिनो विषयाः विनिवर्तमाना रसवज रसवर्जं विनिवर्तन्ते । रसो रागः,
 
@@ -97,7 +97,7 @@ Relish means hankering. The meaning is that the hankering for the sense-objects 
 आत्म-गोचर-राग-व्यवच्छेदायाह -- **विषय-राग** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 विषयरागो न निवर्तते इत्यर्थः – राग is commented as विषयराग because आत्मगोचरराग is needed.
 
@@ -124,7 +124,7 @@ But even this hankering will go away, when one sees that the essential nature of
 एवम् आत्म-दर्शनेन विना विषय-रागो न निवर्तत इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 रागः अपि आत्मस्वरूपं विषयेभ्यः परं सुखतरं दृष्ट्वा निवर्तते
 - Also here परं means विषयेभ्यः परम् as relevant to this context. The विषयाः are also सुखरूप but the आत्मस्वरूप is सुखतर - अतिशयेन सुखरूप.

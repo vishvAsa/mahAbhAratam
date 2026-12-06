@@ -19,7 +19,7 @@ title = "+रामानुजः"
 **सकलेतर-विलक्षणेन भगवद्-असाधारणेने**त्य् अनयोर् यथेष्टं हेतु-साध्य-भावेनान्वयात्, समाधिक-राहित्य-तात्पर्याच् च नानर्थक्यम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ' (11।11,13)
 
@@ -51,7 +51,7 @@ Bhagavan’s presence as the inner Self of all and due to that only the entire g
 "एवम् एतत्" इत्यादि-श्लोकार्थाभिप्रायेणाह -- **एवम् एवेति निश्चित्ये**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तम् एतं भगवदसाधारणं स्वभावं कृत्स्नस्य तदायत्त स्वरूप-स्थिति-प्रवृत्तितां च भगवत्सकाशाद् उपश्रुत्य एवम् एव इति निश्चित्य त्य तथाभूतं भगवन्तं साक्षात्कर्तुकामः अर्जुन उवाच – This unique characteristic of Bhagavan that everything is depending on HIM for their existence, their sustenance and functioning – having heard this directly from Bhagavan HIMSELF, having resolved firmly that it is true and like this only, Arjuna desired to see that Bhagavan’s form directly and said -
 

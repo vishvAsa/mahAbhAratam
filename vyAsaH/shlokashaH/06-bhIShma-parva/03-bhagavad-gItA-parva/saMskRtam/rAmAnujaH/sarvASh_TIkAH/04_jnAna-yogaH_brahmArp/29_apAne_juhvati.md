@@ -20,7 +20,7 @@ title = "29 अपाने जुह्वति"
 **प्राणायामेषु निष्ठां कुर्वन्तीति** पृथग्-वाक्यं कृतम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अपरे नियताहाराः प्राणान्प्राणेषु जुह्वति । first half of sloka 30 ॥  
 first half of sloka 30 ॥
@@ -61,7 +61,7 @@ They are of three types because of the differences in inhalation, exhalation and
 **प्राणान्** प्राण-वृत्ति-भेदान् इत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ते च त्रिविधाः पूरक रेचक कुम्भक भेदेन । अपाने जुह्वति प्राणम् इति पूरकः – Prana is that which moves up. Making it to go down is पूरक. That is told in sloka as जुह्वति in a secondary sense. Puraka is defined as – ऊर्ध्व प्रवृत्तस्य प्राणस्य अधः प्रवेशनं हि पूरकः. प्राणे अपानम् इति रेचकः – Similarly अधःस्थितस्य वायोः ऊर्ध्वप्रवर्तनं हि रेचकः. ‘प्राणापानगती रुद्ध्वा प्राणान्प्राणेषु जुह्वति’ इति कुम्भकः – Arresting the downward and upward movements and making the prana to stand still is called Kumbhaka. The meaning of प्राणान् is the various functional modes of Prana.
 
@@ -124,7 +124,7 @@ All these, according to their liking and capacity are engaged in performing the 
 उपसंहार-स्थं **सनातनं ब्रह्म यान्तीत्य्** एतद् अपि व्याख्यातम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 प्राणायामपरेषु त्रिषु अपि अनुषज्यते नियताहारा इति – Since आहारनियम or controlled intake helps directly and indirectly, it is commonly applicable to all the three types of Pranayamas. niyata aahaara - controlling intake - aitareya upa (1-2-1 to 1-2-3) - after creation of humans, ashanaaya and pipaasa came and asked Brahman to show them a place where they both can
 

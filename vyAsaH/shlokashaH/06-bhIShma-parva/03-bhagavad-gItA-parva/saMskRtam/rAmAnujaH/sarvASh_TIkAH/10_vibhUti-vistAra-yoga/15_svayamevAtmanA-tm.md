@@ -14,7 +14,7 @@ title = "15 स्वयमेवात्मनाऽत्मानं"
 अथ भगवत एव स्व-वैभव-वचन-योग्यताम् आह -- **स्वयम् एव** इति श्लोकेन।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पुरुषोत्तम Hey Purushottama, भूतभावन the cause of all beings, भूतेश Lord of all beings, देव देव God of Gods, जगत्पते Lord of entire world, त्वम् आत्मानम् आत्मना स्वयमेव वेत्थ you know yourself by virtue of your knowledge.
 
@@ -43,7 +43,7 @@ O Supreme Person, You Yourself know Yourself by Yourself; namely, by virtue of Y
 "आत्मा जीवे" इत्यारभ्य "यत्ने ऽर्के ऽग्नौ मतौ वायौ" इति पाठात्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 पुरुषोत्तम – This is one of the auspicious names of Bhagavan. It is going to be said later अतोऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः - it is a संज्ञा शब्द. It does not mean superior among humans here but it is
 
@@ -70,7 +70,7 @@ O Creator of beings, namely, O Originator of all beings!
 भावन-शब्दस्य चिन्ताद्य्-अर्थ-परत्व-व्युदासायाह -- **उत्पादयितर्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 भूतभावन - सर्वेषां भूतानाम् उत्पादयितः, - means cause of creation of all beings, भूतेश - सर्वेषां भूतानां नियन्तः, - means controller of all beings, देवदेव - दैवतानाम् अपि परमदैवत, - Supreme God of even Gods,
 
@@ -117,7 +117,7 @@ O God of gods, namely, O the Supreme Deity even of all divinities! Just as the g
 **सौन्दर्य-सौशील्ये**ति विग्रह-गुणानाम् आत्म-गुणानां चोपलक्षणम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यथा मनुष्यमृगपक्षिसरीसृपादीन् सौन्दर्यसौशील्यादिकल्याणगुणगणैः दैवतानि अतीत्य वर्तन्ते, - just as Gods exceed hum humans, animals, birds and insects and other creatures in their qualities of ns, animals, birds and insects and other creatures in their qualities of सौन्दर्य, सौशील्य (condescension) and such host of auspicious qualities,
 
@@ -135,7 +135,7 @@ O God of gods, namely, O the Supreme Deity even of all divinities! Just as the g
 O Ruler of the universe, O Master of the universe!
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 जगत्पते जगत्स्वामिन् – Hey master of the universe!
 

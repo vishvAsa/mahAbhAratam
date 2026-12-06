@@ -17,7 +17,7 @@ title = "69 या निशा"
 यद् वा श्लोक-द्वयेनावस्था-चतुष्टय-फलं तृतीयेन त्व् अवस्था-चतुष्टयं निगम्यत इति विभागः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एवं नियतेन्द्रियस्य प्रसन्नमनसः सिद्धिम् आह
 
@@ -94,7 +94,7 @@ All beings are awake, i.e., are actively cognisant in respect of objects of the 
 **पश्यत** इत्य् अत्र कर्माकाङ्क्षायाम् **आत्मानम्** इति प्रकरण-सिद्धम् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 निशा सर्वभूतानाम् – Here the word सर्वभूतानां means all beings who do not have control of senses. निशा means like night or darkness – that which is not seen by them. When some are sleeping, some others are awake means it is about अलौकिक विषय and hence Bhashya is निशेव अप्रकाशा in लक्षणार्थ (secondary sense). Though बुद्धि is स्वप्रकाश, the state in which it is not able to flow is addressed as अप्रकाश. संयमी – The mula sloka says just संयमी. In this प्रकरण, इन्द्रियनिग्रह is relevant and hence Bhashya is इन्द्रियसंयमी. In पातञ्जलपरिभाषा (यो.सू. 2-4), संयम is given the meaning of combination of धारणा, ध्यान and समाधि and is told as त्रयमेकत्र संयमः. But that meaning is not relevant here and so not taken. When इन्द्रियसंयम gives rise to आत्मविषयबुद्धि, it first causes purity of mind and that is told in Bhashya as प्रसन्नमनाः. The word जागर्ति cannot be given मुख्यार्थ and hence explained as आत्मानम् अवलोकयन् आस्ते. यस्यं जगर्ति…सा निशा – Here भूतानि is addressing those who are असंयमिs and for them it is निशा, so the word यस्यां is interpreted as शब्दादिविषया बुद्धिः The word पश्यतो expects an object for seeing, कर्माकाङ्क्षा is there (किं पश्यति). The object of seeing according to the context प्रकरण is commented as आत्मानं पश्यतो. The individual self is the object of seeing.
 

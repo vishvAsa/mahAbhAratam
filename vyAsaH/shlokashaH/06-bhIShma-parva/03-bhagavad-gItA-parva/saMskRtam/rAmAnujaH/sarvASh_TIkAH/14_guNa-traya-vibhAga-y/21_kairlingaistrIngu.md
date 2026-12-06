@@ -33,7 +33,7 @@ Arjuna said By what signs, namely, distinguishing features, is a man who has cro
 **कैर् लक्षणैर्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अथ गुणातीतस्य स्वरूपसूचनाचारप्रकारं गुणात्ययहेतुं च पृच्छन् उवाच –
 
@@ -68,7 +68,7 @@ What is his behaviour; With what kind of behaviour is he associated and how does
 तथापि परेषु बाह्यैर् आचारैस् तद्-अनुमानम् इति तद्-अर्थं पृथक्-प्रश्न इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 किमाचारः - केन आचारेण युक्तः असौ? – With what conduct is he associated?
 
@@ -93,7 +93,7 @@ How does he, i.e., by what means does he cross beyond the three Gunas, the Sattv
 **केनोपायेने**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 कथं च एतान् - केनोपायेन सत्त्वादीन् त्रीन् गुणान् अतिवर्तते? – And by what means does he transcend the three satva and other gunas.
 

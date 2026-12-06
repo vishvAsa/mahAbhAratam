@@ -15,7 +15,7 @@ title = "55 मत्कर्मकृन्मत्परमो"
 "**प्रवेष्टुम्**" इत्य् उक्तं प्राप्ति-हेतुं भक्त्य्-अवस्था-विशेषं विविनक्ति -- **मत्कर्मकृद्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यः One who मत्कर्मकृत् performs all karmas for my sake only मत्परमः has ME only as the ultimate goal मद्भक्तः and has bhakti in ME only सङ्गवर्जितः has detached himself from all other things सर्वभूतेषु निर्वैरः has no enemity with all beings सः such a person पाण्डव माम् एति Hey Arjuna, attains
 
@@ -39,7 +39,7 @@ Whosoever performs all acts like the study of the Vedas described above, conside
 कीर्तनादीनि तु प्राग् उक्तानि भक्त्य्-अन्तर्गतत्वान् मद्भक्त-शब्दे ऽनुप्रवेशम् अर्हन्तीत्य् अभिप्रायेणाह -- **वेदाध्ययने**ति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 मत्कर्मकृत् – In order to show that there is no contradiction between नाहं वेदैः न तपसा (गी. 11-53) told earlier and the shruti vakya वेदानुवचनेन ब्राह्मणा विविदिषन्ति (बृ. 4-4-22), it is established here that वेदानुवचन and others are accessories to Bhakti. The cause of attainment which is told as प्रवेष्टुम् is a specific state of Bhakti is also explained here.
 
@@ -78,7 +78,7 @@ He who is 'devoted to me,' i.e., is greatly devoted to me and hence unable to su
 लौकिकानाम् अन्न-पानादि-स्थाने ऽस्य कीर्तनादिकम् इत्य् अभिप्रायेणाह -- **आत्म-धारणम् अलभमान** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वेदाध्ययनादीनि सर्वाणि कर्मणि मदाराधनरूपाणि इति यः करोति, स मत्कर्मकृत् – One who performs all karmas such as study of Vedas and others with the idea that they are all forms of MY worship, such a person is मत्कर्मकृत्. मत्परमः - सर्वेषाम् आरम्भाणां अहम् एव परमोद्देश्यो यस्य सः मत्परमः – One who has ME as the ultimate goal of all acts that he has started to perform is मत्परमः.:.:.:. मद्भक्तः - अत्यर्थमत्प्रियत्वेन मत्कीर्तन-स्तुति-ध्यानार्चन-प्रणामादिभिः विना आत्मधारणम् अलभमानो मदेकप्रयोजनतया यः सततं तानि करोति स मद्भक्तः – A devotee of MINE who just cannot sustain himself without involving in chanting my names, praying, meditating and prostrating to ME with extreme loving devotion and hence does all these all the time only for MY sake is मद्भक्तः.:.:.:. सङ्गवर्जितः - मदेकप्रियत्वेन इतरसङ्गम् असहमानः – One who cannot tolerate attachment to anything other than ME as I am only most dear to him, is सङ्गवर्जितः.:.:.:. निर्वैरः सर्वभूतेषु - मत्संश्लेषवियोगैक-सुखदुःखस्वभावत्वात् स्वदुःखस्य स्वापराधनिमित्तत्वानुसंधानात् च – One who is of the nature of having the idea of joy when associated with ME and grief on dissociation with ME and due to thinking that his grief is only due to his own sins,
 
@@ -103,7 +103,7 @@ He is 'free from attachments,' as he is attached to me alone, and is therefore u
 तथा स्वयं सङ्गे जातोद्वेग इत्य् अभिप्रायेण **इतर-सङ्गम् असहमान** इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सङ्गवर्जितः - The detachment that is present in the state of perfection of Bhakti is explained with proper reasons here. When a devotee feels anxiety towards other things he naturally rejects them.
 
@@ -132,7 +132,7 @@ He who is without hatred towards any being, is one who fulfils all the following
 आत्मन इव परेषाम् अपि विश्वरूप-भगवद्-रूपत्वानुसन्धाने कथं वैरावकाश इति भावः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सर्वभूतानां परमपुरुष-परतन्त्रत्वानुसंधानात् च सर्वभूतेषु वैरनिमित्ताभावात् तेषु निर्वैरः – and having the understanding that all beings are subservient to Paramapurusha, has no reason to have enmity urusha, has no reason to have enmity with all beings is निर्वैरः सर्वभूतेषु. यः एवंभूतः स माम् एति - मां यथावत् अवस्थितं प्राप्नोति । निरस्त-अविद्यादि-अशेषदोषगन्धो मदेकानुभवो भवति इत्यर्थः
 
@@ -173,7 +173,7 @@ He who is without hatred towards any being, is one who fulfils all the following
 श्रीमद्-गीता-भाष्य-टीकायां तात्पर्य-चन्द्रिकायाम् एकादशो ऽध्यायः॥11॥
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 निरस्त-अविद्यादि – अविद्या told here is अज्ञान, अन्यथाज्ञान and the karma which causes them. So when all these are destroyed, it will not happen again. In earlier states of bhakti also parts of अविद्या and such defects get destroyed while here everything gets destroyed and hence bhashya is
 

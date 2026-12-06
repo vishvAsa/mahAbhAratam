@@ -55,7 +55,7 @@ Thus, this Sastra, the most mysterious of all mysteries and which teaches My asp
 प्राग्-उक्त-शास्त्रानुवादता-भ्रम-व्युदासायाह -- **तवोक्तम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इति एतत् पुरुषोत्तमत्ववेदनं पूजयति –
 
@@ -102,7 +102,7 @@ By understanding this, a man will become truly wise and will have fulfilled his 
 इत्य् अभिप्रायेणाह -- **यच् च तेन कर्तव्यम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतद् बुद्ध्वा बुद्धिमान् स्यात् कृतकृत्यः च - मां प्रेप्सुना उपादेया या बुद्धिः सा सर्वा उपात्ता स्यात् – Knowing this all the intellect that is needed one who wants to attain ME would be acquired.
 
@@ -141,7 +141,7 @@ He gets all spiritual fulfilment by this knowledge, except the direct vision of 
 श्रीमद्-गीता-भाष्य-टीकायां तात्पर्य-चन्द्रिकायां पञ्चदशोऽध्यायः॥15॥
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Purushottam that was told now in this sloka, though is acquired through shastra, will fulfill all these.
 

@@ -38,7 +38,7 @@ He, who, has no love for all pleasing objects, i.e., who is indifferent to them,
 एवं द्वेषे ऽपि।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 –
 

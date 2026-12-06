@@ -22,7 +22,7 @@ title = "01 श्री भगवानुवाच"
 आगामि-दुःख-हेतु-दर्शनजं दुःखम् इत्य् एव हि तत्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अभयं Not having fear, सत्व संशुद्धिः purity of mind ज्ञानयोग व्यवस्थितिः being established in the contemplation of the nature of Self दानं donating what is earned rightfully to the deserving दमः controlling external sense organs यज्ञश्च performing pancha maha yajnas with the idea that they are a form of Bhagavan’s worship स्वाध्यायः study of Vedas तपः performing vratas or penances such as kruchra, chandrayana and others आर्जवम् oneness of thought, word and deed अहिसा abstaining from injuring others सत्यं speaking truth that does good to others अक्रोधः not getting angry त्यागः renunciation of what is not conducive शान्तिः controlling senses अपैशुनम् not speaking words that harm others दयाभूतेषु not tolerating the grief of all beings अलोलुप्त्वं not desiring sense experiences मार्दवं not being of harsh nature ह्रीः being ashamed of doing wrong deeds अचापलम् not being overly desirous तेजः unshakable by evil persons क्षमा free from feelings of antagonism towards those who cause harm धृतिः being bold even during tough times शौचम् purity of external and internal senses अद्रोहः not acting in a way disagreeable to others नातिमानिता not having pride that is mis-placed भारत Hey Arjuna, all these qualities दैवीं संपदम् अभिजातस्य भवन्ति are found in those who are born being eligible for daivee sampath – or divine nature.
 
@@ -47,7 +47,7 @@ title = "01 श्री भगवानुवाच"
 तत्र कन्द-भूत-रजस्-तमो-निवृत्त्या काम-रागासूया-वञ्चनादि-सर्व-दोष-निवृत्तिम् अभिप्रेत्याह -- **रजस्-तमोभ्याम् असंस्पृष्टत्वम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अभयम् - Bhaya is the effect of Tamas. That would not be present in a सात्विक – one whose mind has abundance of satva. On seeing some signs, one starts to think of all the bad things that may come and gets scared. That is bhaya. Bhaya and abhaya in reality should be like -
 
@@ -71,7 +71,7 @@ title = "01 श्री भगवानुवाच"
 यद् वा शास्त्र-जन्य-ज्ञान-निष्पाद्यं चिन्तनं ज्ञान-योगः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 ज्ञानयोगव्यवस्थितिः प्रकृतिवियुक्तात्मस्वरूपविवेकनिष्ठा – Steadfastness in knowing the nature of pure Self as detached from Prakruti with the distinguishing characteristics.
 
@@ -104,7 +104,7 @@ Jnana. Because for सात्विकs all three karmayoga, jnanayoga and bha
 एतच् च यथा-विभवम् अनुसन्धेयम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दानं - न्यायार्जितधनस्य पात्रे प्रतिपादनम् – Distributing wealth earned through righteous means to the ous means to the deserving ones.
 
@@ -131,7 +131,7 @@ It should be donated because one wants to give and not for any other benefit.
 एतेन केषाञ्चिद् अनयोः शब्दयोर् व्युत्क्रमेणार्थ-व्याख्यानं निरस्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 दमः - मनसो विषयौन्मुख्यनिवृत्तिसंशीलनम् – Controlling the mind from going after sense objects.
 
@@ -208,7 +208,7 @@ Mind runs after sense objects. It is impossible to control it. One has to put gr
 समस्त-नित्य-नैमित्तिकोपलक्षणतया ऽत्र यज्ञोपादानम् इत्य् **आदि**-शब्दः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 इन्द्रियाणि हयानाहुः विषयान्स्तेषु गोचरान् बुद्धि तु सारथि विद्धि मनः प्रग्रह एव च. यज्ञः – फलाभिसन्धिरहित भगवदाराधनरूप महायज्ञाद्यनुष्ठानम् – Performance of maha yajna and others as a form of worship of Bhagavan and without any desire in fruits thereof. स् वाध्यायःस्वाध्यायः - सविभूतेः भगवतः तदाराधनप्रकारस्य च प्रतिपादकः कृत्स्नो वेदः, इति अनुसंधाय वेदाभ्यासनिष्ठा – Being
 
@@ -273,7 +273,7 @@ The 'study of the Vedas' is devotion to the Vedic study with the conviction that
 तपसा शुद्धस्य ह्य् अर्चनादिष्व् अधिकारः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तपः – कृच्छ्र चान्द्रायण द्वादश्युपवासादेः भगवत्प्रीणनकर्मयोग्यतापादनस्य करणम् – Tapas means austerities such as Kruchra, Chaandraayana and others and fasting on eleventh day on account of twel such as Kruchra, Chaandraayana and others and fasting on eleventh day on account of twelfth th day paaranaa etc. which are means to achieving capability to perform acts which please Bhagavan.
 
@@ -296,7 +296,7 @@ The 'study of the Vedas' is devotion to the Vedic study with the conviction that
 अत्रान्येषाम् अपि करण-त्रयस्य स्वस्मिन्न् ऐकरूप्यात् तद्-व्यावृत्त्यर्थम् आह -- **परेष्व्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 आर्जवम् मनोवाक्कायकर्मवृत्तीनाम् एकनिष्ठता परेषु – Having oneness of thought, speech and bodily action with respect to others.
 

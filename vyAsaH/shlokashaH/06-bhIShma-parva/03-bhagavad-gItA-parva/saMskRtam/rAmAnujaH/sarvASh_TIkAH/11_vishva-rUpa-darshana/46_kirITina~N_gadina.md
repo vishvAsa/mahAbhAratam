@@ -22,7 +22,7 @@ I wish to see You thus, as before, with a crown, and with a mace and discus in h
 पूर्व-दृष्ट-सजातीयम् एव द्रष्टुम् इच्छामीत्य् अर्थः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सहस्रबाहो O one of thousand arms, विश्वमूर्ते one who has entire world as body, किरीटिनं wearing a crown, गदिनं with a mace चक्रहस्तं and discuss in hand, त्वाम् अहं द्रष्टु म् इच्छामि such form of your I would like to see. तथैव तेनैव रूपेण भव And be in that form only.
 
@@ -45,7 +45,7 @@ Hence assume again that four-armed shape, shown to me before, O thousand-armed o
 **रूपेण** इत्य् अत्र तृतीयायाः करणार्थत्वासम्भवात् "**रूपेण** युक्तो भव" इत्य् उक्तम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 अतः तेन एव पूर्वसिद्धेन चतुर्भुजेन रूपेण युक्तो भव – So please take on your earlier known form with four arms.
 
@@ -66,7 +66,7 @@ Assume that shape in place of what You have now revealed with thousand arms and 
 सहस्र-बाहूदर-विश्व-मूर्ति-विशिष्टस्य चतुर्भुज-रूप-युक्तत्वासम्भवं काल-भेदेन परिहरति -- **इदानीम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 सहस्रबाहो विश्व विश्वमूर्ते इदानीं सहस्रबाहुत्वेन विश्वशरीरत्वेन दृश्यमानरूपः त्वं तेन एव रूपेण युक्तो भव इत्यर्थः – सहस्रबाहो विश्वमूर्ते means you who are now revealing your form with thousand arms and having the entire world as your body, be present with your earlier form only.
 

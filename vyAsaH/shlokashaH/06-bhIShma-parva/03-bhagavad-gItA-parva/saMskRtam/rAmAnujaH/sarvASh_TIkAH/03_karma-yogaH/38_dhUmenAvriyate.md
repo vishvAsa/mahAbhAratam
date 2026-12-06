@@ -52,7 +52,7 @@ As a fire is enveloped by smoke, as a mirror by dust and as an embryo by the mem
 स्वेच्छया निवर्तयितुम् अशक्यत्वं च दर्शयितुं दृष्टान्त-त्रयोपादानम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 38 So
 

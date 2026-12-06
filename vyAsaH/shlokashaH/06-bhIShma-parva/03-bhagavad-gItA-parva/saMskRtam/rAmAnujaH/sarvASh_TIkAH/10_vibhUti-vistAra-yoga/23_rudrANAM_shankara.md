@@ -18,7 +18,7 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 ॥10.23॥ **रुद्राणाम्** इति। रुद्रेष्व् एकस्य शङ्कर-सञ्ज्ञयैवोत्कर्ष-द्योतनम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 रुद्राणां शङ्करश्च अस्मि I am Shankara among the eleven Rudras. यक्षरक्षसां वित्तेशः I am Kubera the son of Vishravas among Yaksha-Rakshasas. वसूनां पावकश्च अस्मि Among the eight Vasus I am agni. शिखरिणाम् अहं मेरुः Among the parvatas having peaks, I am the Meru. रुद्राणाम् एकादशानां शङ्करः अहम् अस्मि । यक्षरक्षसां वैश्रवणः अहम् । वसूनाम् अष्टानां पावकः अहम् । शिखरिणां शिखरशोभिनां पर्वतानां मध्ये मेरुः अहम् ।
 
@@ -43,7 +43,7 @@ Of Yaksas and Raksasas I am Kubera, son of Visravas.
 वित्तेश-सञ्ज्ञया च धनदस्यासाधारणैश्वर्योत्कर्ष-द्योतनम्।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 यक्षरक्षसां वैश्रवणः अहम् - Among Yakshas and Rakshas, I am Kubera the son of Vishravas.
 
@@ -59,7 +59,7 @@ Of Yaksas and Raksasas I am Kubera, son of Visravas.
 Among the eight Vasus I am Agni.
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 वसूनाम् अष्टानां पावकः अहम् – Among the eight Vasus, I am Agni.
 
@@ -83,7 +83,7 @@ Of mountains, namely, of those mountains which shine with peaks, I am Meru.
 प्रशस्त-रत्न-काञ्चनादि-मय-शिखर-विशेष-योगान् मेरोर् अतिशयः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 शिखरिणां शिखरशोभिनां पर्वतानां मध्ये मेरुः अहम् – Among the mountains which shine with peaks, I am the Meru parvata.
 

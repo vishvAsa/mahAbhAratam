@@ -22,7 +22,7 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 "**एतेषाम्**" इति त्रयाणां परामर्शः।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.25 25
 
@@ -56,7 +56,7 @@ Whatever acts such as the study of the Vedas, sacrifices, austerities and gifts 
 "इति"-करण-सामर्थ्याद् "उदाहृत्य" इति पदं वा पूर्व-श्लोकाद् अनुषञ्जनीयम् इत्य् अभिप्रायेणाऽऽह -- **तद्-इति-शब्द-निर्देश्या** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 एतेषाम् – Indicates all three – braahmana, veda and yajna. तदित्यनभिसन्धाय फलं यज्ञतपःक्रियाः ।  
 दानक्रियाश्च विविधाः क्रियन्ते मोक्षकाङ्क्षिभिः ॥ 25 ॥  
@@ -113,7 +113,7 @@ Thus, the study of the Vedas, sacrifices etc., which are the means of attaining 
 श्लोके ऽनुक्तस्यापि वेदाध्ययनस्य प्रयोजकेन सङ्गृहीतत्वम् आह -- **एवम्** इति।
 </details>
 
-<details><summary>नरसिंहन् (En)</summary>
+<details><summary>नरसिंहः (En)</summary>
 
 तच्छ तच्छब्दनिर्देश्यतया तत् इति शब्दान्वय उक्तः – the relation of word Tat is told through utterance of the word ‘Tat’ in those acts. त्रै वर्णिकानाम्त्रै वर्णिकानाम् अपि तथाविध वेदाध्ययनाद्यनुष्ठानाद् एव तच्छब्दान्वय उपपन्नः
 
