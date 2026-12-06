@@ -339,164 +339,8 @@ That the terms Upāsana and Bhakti are equivalent in sense, is also evident from
 
 [^gov_7_1_15]: Tait: Āraṇ: III-2-7. ‘Tam evam vidvan amṛita iha bhavati, nānyaḥ pantha ayanaya vidyate.’ (Śvet: Upa: III. 8, and VI. 15., Tait: Āraṇ: III. 13.)
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
-
-<details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
-<details><summary>श्रीधर-स्वामी (सुबोधिनी) - अवतारिका</summary>
-
-विज्ञेयमात्मनस्तत्त्वं सयोगं समुदाहृतम्। भजनीयमथेदानीमैश्वरं रूपमीर्यते॥1॥
-</details>
-
-<details><summary>मधुसूदन-सरस्वती - अवतारिका</summary>
-
-यद्भक्तिं न विना मुक्तिर् यः सेव्यः सर्व-योगिनाम्।  
-तं वन्दे परम् आनन्दघनं श्रीनन्द-नन्दनम्॥1॥  
-  
-एवं कर्म-संन्यासात्मक-साधन-प्रधानेन  
-प्रथम-षट्केन ज्ञेयं त्वं-पद-लक्ष्यं सयोगं व्याख्यायाधुना ध्येय-ब्रह्म-प्रतिपादन-प्रधानेन मध्यमेन षट्केन तत्-पदार्थों व्याख्यातव्यः।  
-तत्रापि योगिनाम् अपि सर्वेषां मद्गतेनान्तरात्मना। श्रद्धावान् भजते यो मां स मे युक्त-तमो मतः  
-इति प्राग्-उक्तस्य भगवद्-भजनस्य व्याख्यानाय सप्तमो ऽध्याय आरभ्यते।
-</details>
-
-<details><summary>धनपतिः - अवतारिका</summary>
-
-यतो जातं येन स्थितम् इदम् अशेषं प्रविलयं प्रयात्याद्ये यस्मिञ्श्रुतिभिर् उदिते जन्तव इमे।  
-  
-भवत्येकं ब्रह्माम् अलम् अमृताम् आराध्य  
-यमहं शिवं रासं कृष्णं तमजमजरं नौम्यखिलगम्॥1॥
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
-
-<details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>जयतीर्थः - न्यायदीपिका</summary>
-
-हरिः ॐ॥ एतदध्यायप्रतिपाद्यमर्थं दर्शयति ॥ भगवदिति ॥ यत्पूर्वोक्तं ध्यानं तद्भक्तिपूर्वकमेव ज्ञानसाधनं, नान्यथा । अतो भक्त्यर्थं भगवन्महिमाऽस्मिन्नध्यायेऽभिधीयत इत्यर्थः । न त्वेवाहमित्यादिना प्रागपि भगवन्महिम्नो वर्णतत्वात् किमननेत्यत उक्तम् ॥ विशेषत इति ॥ प्राक् सङ्क्षेपेणोक्तोऽत्र विस्तरेणोच्यत इत्यर्थः । उपरितनाध्यायानामपि भगवन्महिमाभिधायकत्वादर्तेत्याहि नोक्तम् ।
-</details>
-
-<details><summary>Subba Rau</summary>
-
-In Chapter I, verse 49, the means of divine knowledge was promised to be described. The course of Karma-Yoga or the observance of Nivritta-Karma free from desire and other passions which forms the external condition for securing wisdom, has been described to the close of Chapter V. In the sixth the immediate and essential step for wisdom has been described to be the Yoga of contemplation and meditation. Now the contemplation just spoken of can be the means of securing wisdom only when it is nourished by Bhakti or Devotion, not through hatred, &c., as in the case of Sisupala, &c. Therefore the next six chapters describe the glory of the Almighty Lord so as to engender that devotion. Though in verses 12, &c., of the second chapter, &c., there is some mention of God's glory, still the main topic has been only of means. Similarly in the next six chapters now and then means may be spoken of; but mainly these are devoted to describing the greatness of the glorious Lord. Thus the distinction between the sets of chapters is clearly made out with reference to the main topics. The reason for the particular order in which the two sets are placed is as follows: The means to a certain end being discussed, next it is necessary to know what that end is. Hence the greatness of the thing to be known is dwelt upon at length. Thus we see there is the relation of cause and effect between the topics they deal with.
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
-
-<details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
-<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
-
-अथ सप्तमोऽध्यायः ।
-
-एवं यदङ्गभावमापन्नानां योगान्तराणां  
-योगत्वसिद्धिः तस्य ज्ञानकर्मसमुच्चयरूपस्य निरतिशयस्य  
-अनुष्ठातुः मद्भक्तस्य कर्मयोगिनोऽपि सतः तव ज्ञेयशेषो विद्यत  
-एव इत्यात्मन एव जगत्कारणत्वादि प्राक्सूचितप्रायं ज्ञेयान्तरं  
-स्फुटतया प्रतिपादयितुं भगवानुवाच -
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
-
-<details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-पूर्वत्रात्माधिगमनं साङ्ख्ययोगकृतेः फलम्। अथातो महिमज्ञानपूर्वकं भक्तिरुच्यते॥1॥  
-  
-माहात्म्यज्ञानपूर्वस्तु सुदृढः सर्वतोऽधिकः। स्नेहो भक्तिरिति प्रोक्तस्तया मुक्तिर्न चान्यथा॥2॥  
-  
-धात्वर्थ उत्तमा सेवा स्नेहोऽर्थो प्रत्ययस्य च। प्रकृतिप्रत्ययार्थात्मा निबन्धे भक्तिरुच्यते॥3॥  
-  
-माहात्म्यविज्ञानमत्र वासुदेवस्य योगिनाम्। अन्ते सिद्धिकरं नान्यदिति तस्योद्यमः पुनः॥4॥  
-  
-पुरुषोत्तममाहात्म्यविज्ञानं साङ्गमुत्तमम्। प्रयाणकाले सर्वस्य भक्तस्य स्मरतः फलम्॥5॥  
-  
-प्रथमं योगधर्मेण महिमज्ञानमुत्तमम्। ततः प्रपत्तिर्ज्ञानं च ज्ञानिनः श्रेष्ठता यतः॥6॥  
-  
-ईश्वरज्ञानवान् श्रेष्ठो नात्मविज्ञानवान् परम्। यतः स्वात्मज्ञानवद्भिरीश्वरः सेव्यतेऽनिशम्॥7॥
-</details>
-
-<details><summary>पुरुषोत्तमः</summary>
-
-भगवद्योगयुक्तात्मा युक्तो रूपप्रबोधने। अतः पार्थाय श्रीकृष्णः स्वरूपज्ञानमुक्तवान्॥1॥
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/07_jnAna-vijnAna-yogaH/_index.md">
-
-<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
-<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
-
-कदा सद्-आनन्द-भुवो महाप्रभोः कृपामृताब्धेश् चरणौ श्रयामहे । यथा तथा प्रोज्झित-मुक्ति-तत्-पथा भक्त्य्-अध्वना प्रेम-सुधाम् अयामहे ॥
-
-सप्तमे भजनीयस्य श्री-कृष्णैश्वर्यम् उच्यते ।  
-न भजन्ते भजन्ते ये ते चाप्य् उक्ताश् चतुर्विधाः ॥
-</details>
-
-<details><summary>बलदेवः (गीताभूषणम्)</summary>
-
-सप्तमे भजनीयस्य स्वस्यैश्वर्यं प्रकीर्त्यते ।  
-चातुर्विध्यं च भजतां तथैवाभजताम् अपि ॥
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
-
-<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
-<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
-
-सर्वेश्वरं हरिं कृष्णं भक्तिगम्यं परात्परम्। वन्दे भक्तिप्रदं नित्यं मायाध्वान्तनिवारकम् ॥ तदेवं मुमुक्षूणां भगवद्भावापत्तिलक्षणं परमपुरुषार्थं तत्प्राप्त्युपायभूतं तदनन्यभक्तियोगं च वक्तुं तत्साधनभूतं प्राप्तुः प्रत्यगात्मनस्त्वंपदार्थस्य ज्ञानं निष्कामकर्मोपशमवैराग्ययोगादिसाधनैः प्रथमेनाध्यायषट्केन निरूपितम्। इदानीं भगवद्भक्तियोगं भजनीयं गुणशक्त्यैश्वर्यादिविशिष्टं तत्पदार्थं परब्रह्मभूतवासुदेवस्वरूपं च भक्तभेदांश्च तत्प्रतियोग्यभक्तभेदांश्च निरूपयितुं मध्यमषट्कमारभ्यते। तत्रापि भजनीयस्वरूपं भक्तांश्च निरूपयितुं सप्तमाध्यायारम्भः।
-</details>
-
-<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
-
-_నన్దిని_
-
-ప్రథమషట్కమైన కర్మకాండ తరువాత,  ద్వితీయషట్కమైన ఉపాసనాకాండను శ్రీకృష్ణ రూపుడైన వ్యాసుడు చెపుతున్నాడు  -
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
-
-<details open><summary><h2>English …{Loading}…</h2></summary>
-<details><summary>Vireswarananda (Śrīdhara)</summary>
-
-The true nature of the Self that is to be known has been declared together with Yoga. Now is being described the Divine Form that is to be worshipped.
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
-
-<details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
-<details><summary>गोरक्षपुर-अनुवादः</summary>
-
-सम्बन्ध—छठे अध्यायके अन्तिम श्लोकमें भगवान्ने कहा कि—‘अन्तरात्माको मुझमें लगाकर जो श्रद्धा और प्रेमके साथ मुझको भजता है, वह सब प्रकारके योगियोंमें उत्तम योगी है।’ परंतु भगवान्के स्वरूप, गुण और प्रभावको मनुष्य जबतक नहीं जान पाता, तबतक उसके द्वारा अन्तरात्मासे निरन्तर भजन होना बहुत कठिन है; साथ ही भजनका प्रकार जानना भी आवश्यक है। इसलिये अब भगवान् अपने गुण, प्रभावके सहित समग्र स्वरूपका तथा अनेक प्रकारोंसे युक्त भक्तियोगका वर्णन करनेके लिये सातवें अध्यायका आरम्भ करते हैं और सबसे पहले दो श्लोकोंमें अर्जुनको उसे सावधानीके साथ सुननेके लिये प्रेरणा करके ज्ञान-विज्ञानके कहनेकी प्रतिज्ञा करते हैं—
-</details>
-</details>
-
-</div>
 
 <details><summary>नरसिंहन् (En) - अवतारिका</summary>
-
-[[P1]] Sri: Srimad Ramanuja Gita Bhashyam Srimad Ramanuja Gita Bhashyam – 7th thth Chapter Chapter (Explanations from Tatparya Chandrika of Swamy Deshikan)
 
 अथ  
 अथ सप्तमोऽध्याय  
@@ -622,9 +466,8 @@ Sva yaathaatmyam prakrutyaa asya tirodhi: sharanaagati:
 
 Bhaktabheda: prabuddhasya shraishthyam saptama uchyate॥  
 
-Page 1 of 81
 
-[[P2]] तदेतद्  
+तदेतद्  
 तदेतद् उत्तरत्र  
 उत्तरत्र  
 उत्तरत्र 'यतः  
@@ -911,9 +754,8 @@ on the Supreme as the one to be attained’, 'सत्त्वशुद्ध�
 
 ’If that Supreme who is the Self of all the sentients bot ’If that Supreme who is the Self of all the sentients both superior and inferior is h superior and inferior is realized, the knots of the heart such as desire, hatred etc get destroyed. All doubts get cleared and the karmas get destroyed’ and so on.
 
-Page 2 of 81
 
-[[P3]] स्मृतिसंतानरूपंस्  
+स्मृतिसंतानरूपंस्  
 मृतिसंतानरूपंस्  
 मृतिसंतानरूपं दर्शनसमानाकारं  
 दर्शनसमानाकारं  
@@ -1200,7 +1042,7 @@ as ‘नाहं
 चोच्यते  
 चोच्यते – Now in the seventh chapter, the real nature of the Supreme Purusha who  
 
-Now in the seventh chapter, the real nature of the Supreme Purusha who is the object of meditation, that is the object of meditation, that nature of the Supreme being hidden or covered by matter, nature of the Supreme being hidden or covered by matter, Page 3 of 81 [[P4]] surrendering unto the Supreme in order to get rid of that concealment by matter, four types of meditators and the supremacy of the
+Now in the seventh chapter, the real nature of the Supreme Purusha who is the object of meditation, that is the object of meditation, that nature of the Supreme being hidden or covered by matter, nature of the Supreme being hidden or covered by matter,  surrendering unto the Supreme in order to get rid of that concealment by matter, four types of meditators and the supremacy of the
 
 meditators and the supremacy of the ज्ञानि  
 ज्ञानि  
@@ -1244,9 +1086,8 @@ reasons which establish that Narayana is the ultimate object of attainment are s
 
 परत्वात् निरवद्यत्वात् पितृत्वात् हितवेदनात् ।  
 
-Page 4 of 81
 
-[[P5]] अन्तरात्मतया दोषप्रतिक्षेपक्षमत्वत: ॥  
+अन्तरात्मतया दोषप्रतिक्षेपक्षमत्वत: ॥  
 भोगलीलार्थ निस्सीम विभूतिद्वय योगत: ।  
 श्रीमत्वात् अपि उपास्योऽयं प्राप्यो नारायण: पर: ॥  
 प्राप्त्युपायभूतं तदुपासनं – The means to attain परमात्मन् is HIS उपासना only. जीवात्मज्ञान and कर्मानुष्ठान  
@@ -1271,13 +1112,12 @@ etc. culminate in भक्ति is told here. By these two sentences in the Bh
 ज्ञानकर्माभिनिर्वर्त्यो भक्तियोग: प्रकीर्तित: ॥ The meaning of सुसंस्कृते is indicated as आत्मज्ञानपूर्वक-कर्मानुष्ठान.  
 What is told as भगवत्तत्वयाथात्म्य – in that तत्त्व is स्वरूप of Paramatman and याथात्म्यम् is यथावस्थित:  
 प्रकार:.  
-तदेतद् उत्तरत्र 'यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् । स्वकर्मणा तमभ्यर्च्य सिद्धि विन्दति मानवः ।।' (18-46) इत्यारभ्य  
-'विमुच्य निर्ममः शान्तो ब्रह्मभूयाय कल्पते । ब्रह्मभूतः प्रसन्नात्मा न शोचति न काङ्क्षति ।। समः सर्वेषु भूतेषु मद्भक्ति लभते  
-पराम् ।।' (18-53, 54) इति संक्षिप्य वक्ष्यते – ब्रह्मभूयाय means to attain जीवात्मसाक्षात्कार. Then he will get  
+तदेतद् उत्तरत्र 'यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् । स्वकर्मणा तमभ्यर्च्य सिद्धि विन्दति मानवः ॥' (18-46) इत्यारभ्य  
+'विमुच्य निर्ममः शान्तो ब्रह्मभूयाय कल्पते । ब्रह्मभूतः प्रसन्नात्मा न शोचति न काङ्क्षति ॥ समः सर्वेषु भूतेषु मद्भक्ति लभते  
+पराम् ॥' (18-53, 54) इति संक्षिप्य वक्ष्यते – ब्रह्मभूयाय means to attain जीवात्मसाक्षात्कार. Then he will get  
 
-Page 5 of 81
 
-[[P6]] परभक्ति. In the 18th chapter also it is told that आत्मदर्शन which is attained through कर्मानुष्ठान leads to  
+परभक्ति. In the 18th chapter also it is told that आत्मदर्शन which is attained through कर्मानुष्ठान leads to  
 भक्ति and that is indicated in Bhashya here.  
 उपासनं तु भक्तिरूपापन्नम् एव परप्राप्त्युपायभूतम् इति वेदान्तवाक्यसिद्धम् – Here several doubts are clarified.  
 Doubts that may arise are: The shruti तमेव विदित्वा अतिमृत्युमेति (श्वे.3-8) talks about वेदन being the  
@@ -1326,9 +1166,8 @@ of श्रोतव्य
 
 विधि – are ordained to be done. That the generic terms such as वेदन etc culminate in the specific  
 
-Page 6 of 81
 
-[[P7]] terms ध्यान, उपासन is but logical as they are all appearing in same प्रकरण. ध्यान is तैलधारावत्  
+terms ध्यान, उपासन is but logical as they are all appearing in same प्रकरण. ध्यान is तैलधारावत्  
 अविच्छिन्नस्  
 मृतिसन्तानरूप् is known from ध्रुवा स्मृति:. It is ordained that such ध्रुवास्मृति cause the  
 destruction of all knots. For that दर्शन is needed. दर्शन qualifies ध्रुवास्मृति only. When we say स्मृति  
@@ -1352,7 +1191,7 @@ The second aspect that such उपासना has to be भक्तिरू�
 केवल श्रवण etc as all that has to be done with भक्ति.  
 पुनश्च  
 - 'नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन । यमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनूं स्वाम्  
-।।' (मु. उ. 3-2-3) इति विशेषणात् परेण आत्मना वरणीयताहेतुभूतं स्मर्यमाणविषयस्य अत्यर्थप्रियत्वेन स्वयम् अपि  
+॥' (मु. उ. 3-2-3) इति विशेषणात् परेण आत्मना वरणीयताहेतुभूतं स्मर्यमाणविषयस्य अत्यर्थप्रियत्वेन स्वयम् अपि  
 अत्यर्थप्रियरूपं स्मृतिसंतानम् एव उपासनशब्दवाच्यम् इति हि निश्च  
 ीयते– What is not present in any other  
 means is present in प्रीति. Loving meditation on the Paramatman who is most dear becomes  
@@ -1363,9 +1202,8 @@ statements such as या प्रीतिरविवेकानाम् �
 (Prahlada) and तेषु तेषु अच्युता भक्ति: अच्युतास्तु सदा त्वयि (वि.पु. 1-20-18)., and क्व नाकपृष्टगमनं  
 पुनरावृत्तिलक्षणम् । क्व जपो वासुदेवेति मुक्तिबीजमनुत्तमम् (वि.पु. 2-6-34).  
 
-Page 7 of 81
 
-[[P8]] तद् एव हि भक्तिः इत्युच्यते, 'स्नेहपूर्वमनुध्यानं भक्तिरित्यभिधीयते' (लैङ्ग. उ. खं.) इति वचनात् - Even then how is  
+तद् एव हि भक्तिः इत्युच्यते, 'स्नेहपूर्वमनुध्यानं भक्तिरित्यभिधीयते' (लैङ्ग. उ. खं.) इति वचनात् - Even then how is  
 it possible that Bhakti is the means to मोक्ष or liberation is established here. It is said महनीयविषये  
 प्रीतिरेव हि भक्ति:. For that the प्रमाण is also shown. It is to be understood that महनीयविषये प्रीतिरेव  
 स्नेहपूर्वमनुध्यानम्. If this is not accepted thus, there will be contradiction to shruti and smruti  
@@ -1376,8 +1214,8 @@ vakyas.
 of भक्ति.  
 'तमेवं विद्वानमृत इह भवति, नान्य: पन्था अयनाय विद्यते' (पुरुषसूक्त), 'नाहं वेदैर्न तपसा न दानेन न चेज्यया । शक्य  
 एवंविधो द्रष्टुं  
-दृष्टवानसि मां यथा ।।‘, ‘भक्त्या त्वनन्यया शक्य अहमेवंविधोऽर्जुन । ज्ञातुं द्रष्टुं  
-च तत्त्वेन प्रवेष्टुं च परंतप ।।'  
+दृष्टवानसि मां यथा ॥‘, ‘भक्त्या त्वनन्यया शक्य अहमेवंविधोऽर्जुन । ज्ञातुं द्रष्टुं  
+च तत्त्वेन प्रवेष्टुं च परंतप ॥'  
 (11-53, 54) इत्यनयोः एकार्थत्वं सिद्धं भवति । – By establishing that there is no other ‘upaya’ than  
 परमात्मन् HIMSELF, it is also established according to shrutis that there is no other means than  
 the knowledge of the nature of परमात्मन्. In स्मृति it is told that there is no other means than  
@@ -1397,7 +1235,159 @@ previous chapter. The परमपुरुष was told in the last sloka of pre
 
 All these establish the meanings as summarized by Bhagavad Yamunacharya –
 
-स्वयाथात्म्यं प्रकृत्यास्य तिरोधि: शरणागति: । भक्तभेद: प्रबुद्धस्य श्रैष्ठ्यं सप्तम उच्यते ।  
-
-Page 8 of 81
+स्वयाथात्म्यं प्रकृत्यास्य तिरोधि: शरणागति: । भक्तभेद: प्रबुद्धस्य श्रैष्ठ्यं सप्तम उच्यते ।
 </details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
+
+<details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>श्रीधर-स्वामी (सुबोधिनी) - अवतारिका</summary>
+
+विज्ञेयमात्मनस्तत्त्वं सयोगं समुदाहृतम्। भजनीयमथेदानीमैश्वरं रूपमीर्यते॥1॥
+</details>
+
+<details><summary>मधुसूदन-सरस्वती - अवतारिका</summary>
+
+यद्भक्तिं न विना मुक्तिर् यः सेव्यः सर्व-योगिनाम्।  
+तं वन्दे परम् आनन्दघनं श्रीनन्द-नन्दनम्॥1॥  
+  
+एवं कर्म-संन्यासात्मक-साधन-प्रधानेन  
+प्रथम-षट्केन ज्ञेयं त्वं-पद-लक्ष्यं सयोगं व्याख्यायाधुना ध्येय-ब्रह्म-प्रतिपादन-प्रधानेन मध्यमेन षट्केन तत्-पदार्थों व्याख्यातव्यः।  
+तत्रापि योगिनाम् अपि सर्वेषां मद्गतेनान्तरात्मना। श्रद्धावान् भजते यो मां स मे युक्त-तमो मतः  
+इति प्राग्-उक्तस्य भगवद्-भजनस्य व्याख्यानाय सप्तमो ऽध्याय आरभ्यते।
+</details>
+
+<details><summary>धनपतिः - अवतारिका</summary>
+
+यतो जातं येन स्थितम् इदम् अशेषं प्रविलयं प्रयात्याद्ये यस्मिञ्श्रुतिभिर् उदिते जन्तव इमे।  
+  
+भवत्येकं ब्रह्माम् अलम् अमृताम् आराध्य  
+यमहं शिवं रासं कृष्णं तमजमजरं नौम्यखिलगम्॥1॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
+
+<details open><summary><h2>मध्वः …{Loading}…</h2></summary>
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+हरिः ॐ॥ एतदध्यायप्रतिपाद्यमर्थं दर्शयति ॥ भगवदिति ॥ यत्पूर्वोक्तं ध्यानं तद्भक्तिपूर्वकमेव ज्ञानसाधनं, नान्यथा । अतो भक्त्यर्थं भगवन्महिमाऽस्मिन्नध्यायेऽभिधीयत इत्यर्थः । न त्वेवाहमित्यादिना प्रागपि भगवन्महिम्नो वर्णतत्वात् किमननेत्यत उक्तम् ॥ विशेषत इति ॥ प्राक् सङ्क्षेपेणोक्तोऽत्र विस्तरेणोच्यत इत्यर्थः । उपरितनाध्यायानामपि भगवन्महिमाभिधायकत्वादर्तेत्याहि नोक्तम् ।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+In Chapter I, verse 49, the means of divine knowledge was promised to be described. The course of Karma-Yoga or the observance of Nivritta-Karma free from desire and other passions which forms the external condition for securing wisdom, has been described to the close of Chapter V. In the sixth the immediate and essential step for wisdom has been described to be the Yoga of contemplation and meditation. Now the contemplation just spoken of can be the means of securing wisdom only when it is nourished by Bhakti or Devotion, not through hatred, &c., as in the case of Sisupala, &c. Therefore the next six chapters describe the glory of the Almighty Lord so as to engender that devotion. Though in verses 12, &c., of the second chapter, &c., there is some mention of God's glory, still the main topic has been only of means. Similarly in the next six chapters now and then means may be spoken of; but mainly these are devoted to describing the greatness of the glorious Lord. Thus the distinction between the sets of chapters is clearly made out with reference to the main topics. The reason for the particular order in which the two sets are placed is as follows: The means to a certain end being discussed, next it is necessary to know what that end is. Hence the greatness of the thing to be known is dwelt upon at length. Thus we see there is the relation of cause and effect between the topics they deal with.
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
+
+<details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ सप्तमोऽध्यायः ।
+
+एवं यदङ्गभावमापन्नानां योगान्तराणां  
+योगत्वसिद्धिः तस्य ज्ञानकर्मसमुच्चयरूपस्य निरतिशयस्य  
+अनुष्ठातुः मद्भक्तस्य कर्मयोगिनोऽपि सतः तव ज्ञेयशेषो विद्यत  
+एव इत्यात्मन एव जगत्कारणत्वादि प्राक्सूचितप्रायं ज्ञेयान्तरं  
+स्फुटतया प्रतिपादयितुं भगवानुवाच -
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
+
+<details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
+<details><summary>वल्लभः - मूलम्</summary>
+
+पूर्वत्रात्माधिगमनं साङ्ख्ययोगकृतेः फलम्। अथातो महिमज्ञानपूर्वकं भक्तिरुच्यते॥1॥  
+  
+माहात्म्यज्ञानपूर्वस्तु सुदृढः सर्वतोऽधिकः। स्नेहो भक्तिरिति प्रोक्तस्तया मुक्तिर्न चान्यथा॥2॥  
+  
+धात्वर्थ उत्तमा सेवा स्नेहोऽर्थो प्रत्ययस्य च। प्रकृतिप्रत्ययार्थात्मा निबन्धे भक्तिरुच्यते॥3॥  
+  
+माहात्म्यविज्ञानमत्र वासुदेवस्य योगिनाम्। अन्ते सिद्धिकरं नान्यदिति तस्योद्यमः पुनः॥4॥  
+  
+पुरुषोत्तममाहात्म्यविज्ञानं साङ्गमुत्तमम्। प्रयाणकाले सर्वस्य भक्तस्य स्मरतः फलम्॥5॥  
+  
+प्रथमं योगधर्मेण महिमज्ञानमुत्तमम्। ततः प्रपत्तिर्ज्ञानं च ज्ञानिनः श्रेष्ठता यतः॥6॥  
+  
+ईश्वरज्ञानवान् श्रेष्ठो नात्मविज्ञानवान् परम्। यतः स्वात्मज्ञानवद्भिरीश्वरः सेव्यतेऽनिशम्॥7॥
+</details>
+
+<details><summary>पुरुषोत्तमः</summary>
+
+भगवद्योगयुक्तात्मा युक्तो रूपप्रबोधने। अतः पार्थाय श्रीकृष्णः स्वरूपज्ञानमुक्तवान्॥1॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/07_jnAna-vijnAna-yogaH/_index.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+कदा सद्-आनन्द-भुवो महाप्रभोः कृपामृताब्धेश् चरणौ श्रयामहे । यथा तथा प्रोज्झित-मुक्ति-तत्-पथा भक्त्य्-अध्वना प्रेम-सुधाम् अयामहे ॥
+
+सप्तमे भजनीयस्य श्री-कृष्णैश्वर्यम् उच्यते ।  
+न भजन्ते भजन्ते ये ते चाप्य् उक्ताश् चतुर्विधाः ॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+सप्तमे भजनीयस्य स्वस्यैश्वर्यं प्रकीर्त्यते ।  
+चातुर्विध्यं च भजतां तथैवाभजताम् अपि ॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+सर्वेश्वरं हरिं कृष्णं भक्तिगम्यं परात्परम्। वन्दे भक्तिप्रदं नित्यं मायाध्वान्तनिवारकम् ॥ तदेवं मुमुक्षूणां भगवद्भावापत्तिलक्षणं परमपुरुषार्थं तत्प्राप्त्युपायभूतं तदनन्यभक्तियोगं च वक्तुं तत्साधनभूतं प्राप्तुः प्रत्यगात्मनस्त्वंपदार्थस्य ज्ञानं निष्कामकर्मोपशमवैराग्ययोगादिसाधनैः प्रथमेनाध्यायषट्केन निरूपितम्। इदानीं भगवद्भक्तियोगं भजनीयं गुणशक्त्यैश्वर्यादिविशिष्टं तत्पदार्थं परब्रह्मभूतवासुदेवस्वरूपं च भक्तभेदांश्च तत्प्रतियोग्यभक्तभेदांश्च निरूपयितुं मध्यमषट्कमारभ्यते। तत्रापि भजनीयस्वरूपं भक्तांश्च निरूपयितुं सप्तमाध्यायारम्भः।
+</details>
+
+<details><summary>मल्लवरपु-वेङ्कटरमणः (नन्दिनी)</summary>
+
+_నన్దిని_
+
+ప్రథమషట్కమైన కర్మకాండ తరువాత,  ద్వితీయషట్కమైన ఉపాసనాకాండను శ్రీకృష్ణ రూపుడైన వ్యాసుడు చెపుతున్నాడు  -
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
+
+<details open><summary><h2>English …{Loading}…</h2></summary>
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The true nature of the Self that is to be known has been declared together with Yoga. Now is being described the Divine Form that is to be worshipped.
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/07_jnAna-vijnAna-yogaH/_index.md">
+
+<details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+सम्बन्ध—छठे अध्यायके अन्तिम श्लोकमें भगवान्ने कहा कि—‘अन्तरात्माको मुझमें लगाकर जो श्रद्धा और प्रेमके साथ मुझको भजता है, वह सब प्रकारके योगियोंमें उत्तम योगी है।’ परंतु भगवान्के स्वरूप, गुण और प्रभावको मनुष्य जबतक नहीं जान पाता, तबतक उसके द्वारा अन्तरात्मासे निरन्तर भजन होना बहुत कठिन है; साथ ही भजनका प्रकार जानना भी आवश्यक है। इसलिये अब भगवान् अपने गुण, प्रभावके सहित समग्र स्वरूपका तथा अनेक प्रकारोंसे युक्त भक्तियोगका वर्णन करनेके लिये सातवें अध्यायका आरम्भ करते हैं और सबसे पहले दो श्लोकोंमें अर्जुनको उसे सावधानीके साथ सुननेके लिये प्रेरणा करके ज्ञान-विज्ञानके कहनेकी प्रतिज्ञा करते हैं—
+</details>
+</details>
+
+</div>

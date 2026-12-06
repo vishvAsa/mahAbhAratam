@@ -157,6 +157,171 @@ Also they are un-enduring (anitya), meaning that him,—whose karma (i. e., the 
 Is this passive or dull disposition to 'cold-heats' any use? The following verse tells us :—
 </details>
 
+<details><summary>नरसिंहन् (En)</summary>
+
+Shloka 14:
+
+इमम्  
+इमम् अर्थम्  
+अर्थम्  
+अर्थम् अनन्तरमेव  
+अनन्तरमेव  
+अनन्तरमेव आह  
+आह  
+आह –  
+मात्रास्पर्शास्तु  
+मात्रास्पर्शास्तु कौन्तेय  
+कौन्तेय  
+कौन्तेय शीतोष्ण  
+शीतोष्ण  
+शीतोष्ण सुखदु  
+सुखदु  
+सुखदु:खदा  
+खदा  
+खदा: : : : ।  
+आगमापायिनोऽनित्या  
+आगमापायिनोऽनित्या: : : : तान्  
+तान्  
+तान् तितिक्षस्व  
+तितिक्षस्व  
+तितिक्षस्व भारत  
+भारत  
+भारत ॥ 14 ॥  
+14 ॥  
+
+O son of Kunti (kounteya), O one born in Bharata kula (bhaarata), the contact with objects of senses (maatraa sparshaah tu) give rise to cold, heat, happiness, grief (sheeta ushna sukha dukhadaah). They dukhadaah). They come and go (aagamaapaayinah). They are not eternal (anityaah). You have come and go (aagamaapaayinah). They are not eternal (anityaah). You have to tolerate them (taan titikshasva).
+
+O Arjuna, the contact with objects of the senses give rise to cold, heat, happiness and grief. They come and go. They are not eternal. You have to They come and go. They are not eternal. You have to tolerate them. tolerate them.
+
+
+शब्दस्पर्शरूपरसगन्धाः  
+शब्दस्पर्शरूपरसगन्धाः साश्रयाः  
+साश्रयाः  
+साश्रयाः तन्मात्राकार्यत्वात्  
+तन्मात्राकार्यत्वात्  
+तन्मात्राकार्यत्वात् मात्रा  
+मात्रा  
+मात्रा इति  
+इति  
+इति उच्यन्ते  
+उच्यन्ते  
+उच्यन्ते । श्रोत्रादिभिः  
+श्रोत्रादिभिः  
+श्रोत्रादिभिः तेषां  
+तेषां  
+तेषां स्पर्शाःस्  
+पर्शाःस्  
+पर्शाः  
+शीतोष्णमृदुपरुषादिरूपसुखदुःखदा  
+शीतोष्णमृदुपरुषादिरूपसुखदुःखदा भवन्ति  
+भवन्ति  
+भवन्ति । शीतोष्णशब्दः  
+शीतोष्णशब्दः  
+शीतोष्णशब्दः प्रदर्शनार्थः  
+प्रदर्शनार्थः  
+प्रदर्शनार्थः; ; ; ; तान्  
+तान्  
+तान् धैर्येण  
+धैर्येण  
+धैर्येण यावद्युद्धादिशास्त्रीयकर्मसमाप्ति  
+यावद्युद्धादिशास्त्रीयकर्मसमाप्ति  
+तितिक्षस्व  
+तितिक्षस्व । तेतेतेते च आगमापायित्वाद्  
+आगमापायित्वाद्  
+आगमापायित्वाद् धैर्यवतां  
+धैर्यवतां  
+धैर्यवतां क्षन्तुं  
+क्षन्तुं  
+क्षन्तुं योग्याः  
+योग्याः  
+योग्याः । अनित्याः  
+अनित्याः  
+अनित्याः च एते  
+एते  
+एते बन्धहेतुभूतकर्मनाशे  
+बन्धहेतुभूतकर्मनाशे  
+बन्धहेतुभूतकर्मनाशे सति  
+सति  
+सति आगमापायित्वेन  
+आगमापायित्वेन  
+अपि  
+अपि निवर्तन्ते  
+निवर्तन्ते  
+निवर्तन्ते इत्यर्थः  
+इत्यर्थः  
+इत्यर्थः ।  
+इमम् अर्थम् अनन्तरमेव आह – Though this prakarana is about आत्मनित्यत्व and the nature of senses  
+
+etc are to be told at the end, the subject matter being of utmost importance, it is being told here immediately:
+
+शब्दस्पर्शरूपरसगन्धाः साश्रयाः तन्मात्राकार्यत्वात् मात्रा इति उच्यन्ते – The meaning of मात्रा: is given by  
+Bhashyakarar as शब्द, स्पर्श, रूप, सर, गन्ध along with their आश्रयs. This is different from what is told  
+in Shankarabhashya (where meaning of मात्रा: is श्रोत्रादीनि इन्द्रियाणि). According to Bhashyakarar,  
+मात्रा: does not mean senses but shabda and others along with those where the quality of  
+shabda etc are residing. शब्द is the गुण of आकाश. स्पर्श is the गुण of वायु etc. It is said that from  
+शब्दतन्मात्रा आकाश is created. From स्पर्शतन्मात्र वायु is created etc. The effect of शब्दतन्मात्र is आकाश  
+having the गुण of शब्द. गुणविशिष्टद्रव्य  
+is the effect of तन्मात्रा. (तन्मात्रा is in-between state just like the  
+
+state when milk is about to become curd. The state when it is neither milk nor curd but in-
+
+between is called तन्मात्रा). The शब्दतन्मात्रा द्रव्य  
+becomes आकाश. From आकाश dravya स्पर्शतन्मात्र is  
+created and from this वायु etc. The आकाश (शब्द), वायु (स्पर्श), अग्नि (रूप), अप् (रस), पृथिवी (गन्ध) are all  
+गुणविशिष्टद्रव्य  
+s. The शब्द, स्पर्श, रूप, सर, गन्ध and their आश्रयs namely आकाश, वायु, अग्नि, अप्, पृथिवी are  
+called by मात्रा here. The कार्यद्रव्य  
+is also having the कारणद्रव्य  
+(तन्मात्रा here) and hence called by  
+
+same name.
+
+श्रोत्रादिभिः तेषां स्पर्शाः शीतोष्णमृदुपरुषादिरूपसुखदुःखदा भवन्ति - When these मात्राs come into contact  
+with श्रोत्र and other sense organs, they cause शीत, उष्ण, मृदु, परुष etc which then give सुख or दु:ख to  
+
+a person.
+
+शीतोष्णशब्दः प्रदर्शनार्थः; तान् धैर्येण यावद्युद्धादिशास्त्रीयकर्मसमाप्ति तितिक्षस्व - The words शीत and उष्ण are  
+just indicative. Why are शीत and उष्ण which are not relevant in a war told here ? The answer is  
+they are just indicative. They indicate सुख and दु:ख. In a war, injuries caused by weapons etc. are  
+
+
+causes of सुख and दु:ख. शीत and उष्ण have to be understood in the respective वर्ण and आश्रमधर्मs  
+
+according to context.
+
+धैर्येण – In the previous sloka it was said ‘धीरस्तत्र न मुह्य  
+ति’ and in the next ‘समदु:खसुखं धीरम्’ –  
+accordingly it means धैर्येण with courage. Or, it could be as indicated by ‘कौन्तेय’ and ‘भारत’  
+meaning ‘one who is born to a क्षत्रिय mother’ and ‘one who is born in a क्षत्रिय clan’ and for such a  
+
+person courage only is proper.
+
+Just as in तपस्, याग etc. the effects of winds, heat, hunger, thirst, sacrifice of animals etc are to  
+be tolerated till the तपस् or याग is completed, in the same way here शस्त्रपात, शत्रुवध etc are to be  
+tolerated. So from these, the दु:ख which comes due to the objects coming in contact with senses  
+cannot be avoided and they cannot removed by शोक and hence tolerance (तितिक्षा) is only  
+
+proper.
+
+ते च आगमापायित्वाद् धैर्यवतां क्षन्तुं योग्याः – They are not permanent but come and go. So the  
+courageous ones have to tolerate them. Tolerating the सुखांश means neglecting it without being  
+
+interested or involved in it. That is also because they also come and go.
+
+अनित्याः च एते बन्धहेतुभूतकर्मनाशे सति आगमापायित्वेन अपि निवर्तन्ते इत्यर्थः – अनित्य is not पुनरुक्ति (or  
+
+repetition). So the meaning is given as follows: When the karmas which are causing the
+
+bondage get destroyed, though they are आगमापायिs, they also get destroyed. They do not come  
+again after कर्मनाश. So they are अनित्यs. After कर्मनाश they are no more present. अनित्य here  
+means it is not प्रवाहनित्य. If the breakup of words is done as आगमापायिनो नित्या: then they become  
+नित्य and it would not be proper to say they have to be tolerated. So it is आगमापायिनो अनित्या: and  
+means आगमापायित्वात्, मुक्तौ तदभावाच्च. They come and go and are not permanent and are  
+
+completely absent when one gets liberated (when the karmas which are causing this bondage get destroyed, these are also eliminated).
+</details>
+
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
 
 “O Arjuna! (Kauntheya, son of Kunthi, a great devotee of Bhagavaan Sri-Krishna and a highly evolved Soul) The senses coming in contact with the sense-objects, make us experience the feeling of cold, hot, happiness and sorrow. These feelings are temporary (transient), and they come and go (will never last long, forever). O Arjuna! (Bhaaratha, born in a great Kshathriya family of King Bharatha)Try to bear with them.

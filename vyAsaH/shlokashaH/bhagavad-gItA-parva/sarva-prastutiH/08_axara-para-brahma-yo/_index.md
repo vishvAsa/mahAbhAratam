@@ -119,110 +119,8 @@ And next, the Lecture showed how the differences of merit produced differences a
 
 After this, the Lecture concluded by making mention of several requisites of knowledge which those three classes of aspirants have to acquaint themselves with, and act in accordance therewith, (as Means to realize the several ideals of future felicity, which each class sets to itself).
 </details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/_index.md">
-
-<details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
-<details><summary>श्रीधर-स्वामी (सुबोधिनी) - अवतारिका</summary>
-
-ब्रह्मकर्माधिभूतादि विदुः कृष्णैकचेतसः। इत्युक्तं ब्रह्मकर्मादि स्पष्टमष्टम उच्यते॥1॥
-</details>
-
-<details><summary>मधुसूदन-सरस्वती - अवतारिका</summary>
-
-चतुर्षु भगवत्-प्रियेष्व् अपि मतो ऽधिकं यः प्रभोर् उदार-पदतः परः समचकार तं मामयम्।  
-  
-परोपनिषद्-अर्थदैरमल-वाक्य-दीपैस्तमो निवार्य परमं भजे तम् इह काशिराजं गुरुम्॥  
-पूर्वाध्यायान् ते ते ब्रह्म तद् विदुः कृत्स्नम् अध्यात्मं कर्म चाखिलम् इत्य्-आदिना सार्ध-श्लोकेन सप्त पदार्था ज्ञेयत्वेन भगवता सूत्रितास् तेषां वृत्ति-स्थानीयो ऽयमष्टमो ऽध्याय आरभ्यते।
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/08_axara-para-brahma-yo/_index.md">
-
-<details open><summary><h2>मध्वः …{Loading}…</h2></summary>
-<details><summary>Subba Rau</summary>
-
-In this Adhyaya is mainly given the explanation of what has been referred to in the latter half of 29 and 30. Incidentally are dealt with the consequence of remembering the Lord at the departing hour, the means of securing such remembrance and the path leading to Brahman. Thus the sequence of this Adhyaya and the unity of the subject in itself are seen. The Lord's glory in that He is the object of such remembrance, the goal of attainment, forms the purport of this Adhyaya; so it has a place in the second group.
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/08_axara-para-brahma-yo/_index.md">
-
-<details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
-<details><summary>वल्लभः - मूलम्</summary>
-
-ब्रह्मकर्मादिकं प्राज्ञैर्विज्ञेयं नास्मदादिभिः। इति जिज्ञासया पार्थः सन्दिहानोऽथ पृच्छति॥1॥
-</details>
-
-<details><summary>पुरुषोत्तमः</summary>
-
-पूर्वोक्तब्रह्मकर्मादिरूपजिज्ञासुरर्जुनः। पृष्टवान् स्पष्टमेतस्य कृष्ण उत्तरमुक्तवान्॥1॥
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/08_axara-para-brahma-yo/_index.md">
-
-<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
-<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
-
-पार्थ-प्रश्नोत्तरं योगं मिश्रां भक्तिं प्रसङ्गतः ।  
-शुद्धां च भक्तिं प्रोवाच द्वे गती अपि चास्टमे ॥
-</details>
-
-<details><summary>बलदेवः (गीताभूषणम्)</summary>
-
-उत्कान् पृष्टः क्रमाद् व्याख्यद् ब्रह्मादीन् हरिर् अष्टमे ।  
-योग-मिश्रां च शुद्धां च भक्ति-मार्ग-द्वयं तथा ॥
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/08_axara-para-brahma-yo/_index.md">
-
-<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
-<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
-
-पूर्वाध्यायान्ते यथाधिकारिज्ञेया ब्रह्माध्यात्म्यादिसप्तपदार्था भगवता निर्दिष्टास्तद्व्याख्यारूपोऽयमष्टमाध्याय आरभ्यते ।
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/_index.md">
-
-<details open><summary><h2>English …{Loading}…</h2></summary>
-<details><summary>Vireswarananda (Śrīdhara)</summary>
-
-Those whose mind is fixed on Sri Krishna alone know the Brahman, action, Adhibhuta. etc.—the Brahman, action, etc., mentioned thus (in the last chapter) are clearly explained in the eighth (chapter).
-</details>
-</details>
-
-</div>
-
-<div class="js_include" newlevelforh1="2" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/_index.md">
-
-<details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
-<details><summary>गोरक्षपुर-अनुवादः</summary>
-
-सम्बन्ध—गीताके सातवें अध्यायमें पहलेसे तीसरे श्लोकतक भगवान्ने अपने समग्ररूपका तत्त्व सुननेके लिये अर्जुनको सावधान करते हुए, उसके कहनेकी प्रतिज्ञा और जाननेवालोंकी प्रशंसा की। फिर सत्ताईसवें श्लोकतक अनेक प्रकारसे उस तत्त्वको समझाकर न जाननेके कारणको भी भलीभाँति समझाया और अन्तमें ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव और अधियज्ञके सहित भगवान्के समग्र रूपको जाननेवाले भक्तकी महिमाका वर्णन करते हुए उस अध्यायका उपसंहार किया; किंतु उनतीसवें और तीसवें श्लोकोंमें वर्णित ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव और अधियज्ञ—इन छहोंका तथा प्रयाणकालमें भगवान्को जाननेकी बातका रहस्य भलीभाँति न समझनेके कारण इस आठवें अध्यायके आरम्भमें पहले दो श्लोकोंमें अर्जुन उपर्युक्त सातों विषयोंको समझनेके लिये भगवान्से सात प्रश्न करते हैं—
-</details>
-</details>
-
-</div>
 
 <details><summary>नरसिंहन् (En) - अवतारिका</summary>
-
-[[P1]] Sri: Srimad Ramanuja Gita Bhashyam Srimad Ramanuja Gita Bhashyam – 8th thth Chapter Chapter (Explanations from Tatparya Chandrika of Swamy Deshikan)
 
 अथ  
 अथ अष्टमोऽध्याय  
@@ -334,7 +232,7 @@ or Bhagavan HIMSELF which arises based on their relative degree of knowledge whi
 
 seekers, a Jnani seeks Bhagavan only and is a नित्ययुक्त - incessantly associated with the  
 
-Parama Purusha and is devoted to Bhagavan only and no one else, and for these reasons such a Jnani is most dear to Bhagavan and so is most exalted and that such a Jnani is very very rare. Page 1 of 57 [[P2]] Then what are the things that these three categories of seekers need to know and put to practice was also indicated and the arising differences were also taught.
+Parama Purusha and is devoted to Bhagavan only and no one else, and for these reasons such a Jnani is most dear to Bhagavan and so is most exalted and that such a Jnani is very very rare.  Then what are the things that these three categories of seekers need to know and put to practice was also indicated and the arising differences were also taught.
 
 Now in this eight chapter the differences between what is to be known ज्ञातव्य  
 
@@ -371,9 +269,8 @@ Now Swamy Deshikan shows where the characteristics of Paramatman told in the Bha
 परमव्य  
 यम् (7-13) show HIS परत्व.  
 
-Page 2 of 57
 
-[[P3]] The sloka त्रिभि: गुणमयै: भावै: (7-13) says that the body, senses etc are all composed on three  
+The sloka त्रिभि: गुणमयै: भावै: (7-13) says that the body, senses etc are all composed on three  
 qualities of satva, rajas and tamas. The prapatti told in मामेव ये प्रपद्यन्ते (7-14) is done by those  
 who have done meritorious deeds is told in जना: सुकृतिन: (7-16). The greatness of a Jnani is told  
 in तेषां ज्ञानी नित्ययुक्त: (7-17).  
@@ -424,3 +321,103 @@ devotees - इदानीम्
 
 They are going to be explained in detail now
 </details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/_index.md">
+
+<details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
+<details><summary>श्रीधर-स्वामी (सुबोधिनी) - अवतारिका</summary>
+
+ब्रह्मकर्माधिभूतादि विदुः कृष्णैकचेतसः। इत्युक्तं ब्रह्मकर्मादि स्पष्टमष्टम उच्यते॥1॥
+</details>
+
+<details><summary>मधुसूदन-सरस्वती - अवतारिका</summary>
+
+चतुर्षु भगवत्-प्रियेष्व् अपि मतो ऽधिकं यः प्रभोर् उदार-पदतः परः समचकार तं मामयम्।  
+  
+परोपनिषद्-अर्थदैरमल-वाक्य-दीपैस्तमो निवार्य परमं भजे तम् इह काशिराजं गुरुम्॥  
+पूर्वाध्यायान् ते ते ब्रह्म तद् विदुः कृत्स्नम् अध्यात्मं कर्म चाखिलम् इत्य्-आदिना सार्ध-श्लोकेन सप्त पदार्था ज्ञेयत्वेन भगवता सूत्रितास् तेषां वृत्ति-स्थानीयो ऽयमष्टमो ऽध्याय आरभ्यते।
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/08_axara-para-brahma-yo/_index.md">
+
+<details open><summary><h2>मध्वः …{Loading}…</h2></summary>
+<details><summary>Subba Rau</summary>
+
+In this Adhyaya is mainly given the explanation of what has been referred to in the latter half of 29 and 30. Incidentally are dealt with the consequence of remembering the Lord at the departing hour, the means of securing such remembrance and the path leading to Brahman. Thus the sequence of this Adhyaya and the unity of the subject in itself are seen. The Lord's glory in that He is the object of such remembrance, the goal of attainment, forms the purport of this Adhyaya; so it has a place in the second group.
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/08_axara-para-brahma-yo/_index.md">
+
+<details open><summary><h2>वल्लभः …{Loading}…</h2></summary>
+<details><summary>वल्लभः - मूलम्</summary>
+
+ब्रह्मकर्मादिकं प्राज्ञैर्विज्ञेयं नास्मदादिभिः। इति जिज्ञासया पार्थः सन्दिहानोऽथ पृच्छति॥1॥
+</details>
+
+<details><summary>पुरुषोत्तमः</summary>
+
+पूर्वोक्तब्रह्मकर्मादिरूपजिज्ञासुरर्जुनः। पृष्टवान् स्पष्टमेतस्य कृष्ण उत्तरमुक्तवान्॥1॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="गौडीयम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/gauDIyam/08_axara-para-brahma-yo/_index.md">
+
+<details open><summary><h2>गौडीयम् …{Loading}…</h2></summary>
+<details><summary>विश्वनाथः (सारार्थवर्षिणी)</summary>
+
+पार्थ-प्रश्नोत्तरं योगं मिश्रां भक्तिं प्रसङ्गतः ।  
+शुद्धां च भक्तिं प्रोवाच द्वे गती अपि चास्टमे ॥
+</details>
+
+<details><summary>बलदेवः (गीताभूषणम्)</summary>
+
+उत्कान् पृष्टः क्रमाद् व्याख्यद् ब्रह्मादीन् हरिर् अष्टमे ।  
+योग-मिश्रां च शुद्धां च भक्ति-मार्ग-द्वयं तथा ॥
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/08_axara-para-brahma-yo/_index.md">
+
+<details open><summary><h2>अन्याः टीकाः …{Loading}…</h2></summary>
+<details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
+
+पूर्वाध्यायान्ते यथाधिकारिज्ञेया ब्रह्माध्यात्म्यादिसप्तपदार्था भगवता निर्दिष्टास्तद्व्याख्यारूपोऽयमष्टमाध्याय आरभ्यते ।
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/08_axara-para-brahma-yo/_index.md">
+
+<details open><summary><h2>English …{Loading}…</h2></summary>
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those whose mind is fixed on Sri Krishna alone know the Brahman, action, Adhibhuta. etc.—the Brahman, action, etc., mentioned thus (in the last chapter) are clearly explained in the eighth (chapter).
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="2" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/08_axara-para-brahma-yo/_index.md">
+
+<details open><summary><h2>हिन्दी …{Loading}…</h2></summary>
+<details><summary>गोरक्षपुर-अनुवादः</summary>
+
+सम्बन्ध—गीताके सातवें अध्यायमें पहलेसे तीसरे श्लोकतक भगवान्ने अपने समग्ररूपका तत्त्व सुननेके लिये अर्जुनको सावधान करते हुए, उसके कहनेकी प्रतिज्ञा और जाननेवालोंकी प्रशंसा की। फिर सत्ताईसवें श्लोकतक अनेक प्रकारसे उस तत्त्वको समझाकर न जाननेके कारणको भी भलीभाँति समझाया और अन्तमें ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव और अधियज्ञके सहित भगवान्के समग्र रूपको जाननेवाले भक्तकी महिमाका वर्णन करते हुए उस अध्यायका उपसंहार किया; किंतु उनतीसवें और तीसवें श्लोकोंमें वर्णित ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव और अधियज्ञ—इन छहोंका तथा प्रयाणकालमें भगवान्को जाननेकी बातका रहस्य भलीभाँति न समझनेके कारण इस आठवें अध्यायके आरम्भमें पहले दो श्लोकोंमें अर्जुन उपर्युक्त सातों विषयोंको समझनेके लिये भगवान्से सात प्रश्न करते हैं—
+</details>
+</details>
+
+</div>

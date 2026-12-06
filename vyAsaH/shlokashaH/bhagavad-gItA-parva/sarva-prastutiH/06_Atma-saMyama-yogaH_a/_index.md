@@ -227,12 +227,3 @@ Even though the mind be purified, yet without meditation Liberation cannot resul
 </details>
 
 </div>
-
-<details><summary>नरसिंहन् (En) - अवतारिका</summary>
-
-[[P1]] Sri: Srimad Ramanuja Gita Bhashyam Srimad Ramanuja Gita Bhashyam – 6th thth Chapter Chapter (Explanations from Tatparya Chandrika of Swamy Deshikan)
-
-अथ  
-अथ षष्ठोऽध्यायः  
-षष्ठोऽध्यायः
-</details>

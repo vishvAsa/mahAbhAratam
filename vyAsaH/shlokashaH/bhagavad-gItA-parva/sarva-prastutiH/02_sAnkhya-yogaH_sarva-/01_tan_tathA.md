@@ -211,6 +211,138 @@ The line down to Śāntanu has many omissions. The full line is given in Profess
 Sañjaya Continued :—
 </details>
 
+<details><summary>नरसिंहन् (En)</summary>
+
+Shloka 1: Sanjaya said (Sanjaya uvaacha): To him (tam), who was completely overwhelmed by compassion (krupayaa aavishtam) like this (tathaa), who had eyes filled with tears, (ashru poornaakulekshanam), with grief (visheedantam), Krishna, Madhusoodana, (visheedantam), Krishna, Madhusoodana, the slayer of demon Madhu (Madhusoodana), told the slayer of demon Madhu (Madhusoodana), told (uvaacha) these words (idam vaakyam).
+
+Shloka 2: Sri Bhagavaan said (Sri Bhagavaan uvaacha): O Arjuna, (arjuna), not what aaryaas are supposed to have (anaaryajustam), not leading to heaven (aswargyam), bringi heaven (aswargyam), bringing infamy (akeerthikaram), this sorrow (idam kashmalam), coming ng infamy (akeerthikaram), this sorrow (idam kashmalam), coming at the time of crisis (vishame)
+
+at the time of crisis (vishame) - wherefrom (kutah) did you get this (tvaa samupasthitam) ? wherefrom (kutah) did you get this (tvaa samupasthitam) ?
+
+Shloka 3:  O Arjuna (paartha), don't take to (maa sma gamah) cowardice (klaibyam). This (etat) does n O Arjuna (paartha), don't take to (maa sma gamah) cowardice (klaibyam). This (etat) does not ot suit (na upapadyate) you (tvayi). O one who torments the enemies (parantapa), leave this (tyaktvaa) petty low (kshudram) weakness of the heart (hrudaya dourbalyam), and get up (uttishtha).
+
+एवम्  
+एवम् उपवि  
+उपविष्टे  
+उपविष्टे पार्थे  
+पार्थे  
+पार्थे कुतः  
+कुतः  
+कुतः अयम्  
+अयम्  
+अयम् अस्थाने  
+अस्थाने  
+अस्थाने समुत्थितः  
+समुत्थितः  
+समुत्थितः शोकः  
+शोकः  
+शोकः इति  
+इति  
+इति आक्षिप्य  
+आक्षिप्य  
+आक्षिप्य तम्  
+तम्  
+तम् इमं  
+इमं  
+इमं विषमस्थं  
+विषमस्थं  
+विषमस्थं शोकम्  
+शोकम्  
+शोकम् अविद्वत्सेवितं  
+अविद्वत्सेवितं  
+परलोकविरोधिनम्  
+परलोकविरोधिनम् अकीर्तिकरम्  
+अकीर्तिकरम्  
+अकीर्तिकरम् अतिक्षुद्रं  
+अतिक्षुद्रं  
+अतिक्षुद्रं हृदयदौर्बल्यकृतं  
+हृदयदौर्बल्यकृतं  
+हृदयदौर्बल्यकृतं परित्यज्य  
+परित्यज्य  
+परित्यज्य युद्धाय  
+युद्धाय  
+युद्धाय उत्तिष्ठ  
+उत्तिष्ठ  
+उत्तिष्ठ इति  
+इति  
+इति श्रीभगवान्  
+श्रीभगवान्  
+श्रीभगवान् उवाच  
+उवाच  
+उवाच ।  
+
+When Arjuna thus sat, the Lord, opposing his action said: 'What is the reason for your misplaced grief? Arise for battle, abandoning this grief, which has arisen in a critical situation, which can come only in men of wrong understanding, which is art obstacle for reaching heaven, which does not confer fame on you, which is very mean, and which is caused by faintheartedness.
+
+एवम्  
+एवम् उपविष्टे  
+उपविष्टे  
+उपविष्टे पार्थे  
+पार्थे  
+पार्थे – Gives the meaning of तं तथा कृपयाविष्टम् अश्रुपूर्णाकुलेक्षणम् । विषीदन्तम् । - repeating  
+
+the state of Arjuna as told in previous adhyaya.
+
+कुत  
+कुत: : : : अयम्  
+अयम्  
+अयम् अस्थाने  
+अस्थाने  
+अस्थाने समुत्थितः  
+समुत्थितः  
+समुत्थितः शोकः  
+शोकः  
+शोकः इत्याक्षिप्य  
+इत्याक्षिप्य  
+इत्याक्षिप्य – Meaning of तथा is अस्थाने, कृपा – means grief  
+(आन्तरविषाद). That also pervaded external senses is said as – अश्रुपूर्णाकुलेक्षणम्. विषीदन्तम् – means  
+sitting totally grief stricken. उवाच मधुसूदन: - One who destroyed मधु and कैटभ who stand for रजस्  
+and तमस् which are the root cause of grief. विषमे – means अस्थाने, कश्मलम् – means शोक here as  
+told earlier शोकसंविग्नमानस:.  
+- Krishna is reminding Arjuna of his famous dynasty, valour etc. by the words अर्जुन (one who  
+faught with Shiva himself and got पाशुपतास्त्र), कौन्तेय(पाठान्तर) or पार्थ, त्वा, त्वयि, परन्तप (परान् तापयति)  
+and expressing his objection or complaint आक्षेप.  
+कुत  
+कुत: - The cause of his grief is not a proper cause at all – it is हेत्वाभास – so Krishna is strongly  
+
+objecting, why? why at all this grief without proper reason? This means Krishna is actually
+
+hinting that he never got such grief even during वस्त्रापहरण and other instances where he should  
+have and having made him his सारथि if he is turning back like this it is against his स्वरूप  
+(तात्पर्यचन्द्रिका version is मा क्लैब्यं गच्छ कौन्तेय for क्लैब्यं मा स्म गम: पार्थ)  
+
+
+क्लैब्य – कातर्यम् – anxiety – in mula क्षुद्रं हृदयदौर्बल्यं  
+तम्  
+तम् इमं  
+इमं  
+इमं विषमस्थं  
+विषमस्थं  
+विषमस्थं शोकम्  
+शोकम्  
+शोकम् – All the things told in earlier sloka – अनार्यजुष्टम्, अस्वर्ग्यम्, अकीर्तिकरम् – are  
+also reasons for getting rid of anxiety – that is summarized as तमिमं विषमस्थम्  
+अविद्वत्सेवितं  
+अविद्वत्सेवितं - अनार्यजुष्टम् – अतत्त्वेभ्य: कुतर्केभ्य: आरात् दूरात् याता बुद्धि: येषां ते आर्या: विद्वांस:; तदन्ये त्वनार्या:  
+परलोकविरोधिनम्  
+परलोकविरोधिनम् – In Mula it is अस्वर्ग्यम् – it is opposed to getting स्वर्ग – here due to absence of any  
+विशेष it is upalakshaka for परलोक itself and not just स्वर्गहेतुविरोधि  
+अतिक्षुद्रम्  
+अतिक्षुद्रम् – Shows that Arjuna who is such a great person got into such a low state of mind  
+हृदयदौर्बल्यकृतं  
+हृदयदौर्बल्यकृतं – result of weak mind, mind which is not firm  
+युद्धाय  
+युद्धाय उत्तिष्ठ  
+उत्तिष्ठ  
+उत्तिष्ठ इति  
+इति  
+इति श्रीभगवान्  
+श्रीभगवान्  
+श्रीभगवान् उवाच  
+उवाच  
+उवाच – The gist of this प्रकरण or section is said here and it is known from  
+the word त्यक्त्वोत्तिष्ठ परन्तप
+</details>
+
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
 
 Sanjaya said: “MaDhu-sudhana (Bhagavaan Sri-Krishna, who killed the demon Madhu, and brought happiness to the world, so it is not difficult for Him to bring happiness to Arjuna), spoke as follows, to Arjuna, who was overwhelmed with pity, whose eyes were filled with tears, and who was feeling very sorrowful”.
