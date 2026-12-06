@@ -1031,6 +1031,11 @@ Now as regards the contention that just as the actions which have begun their ef
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/24_ya_evam.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+’प्रकृतिं पुरुषं चैव’ इत्याद्युक्तार्थं बुभुत्सातिशयोत्पादनाय तज्ज्ञानफलमुच्यते-ऽय एनं’ इति । तत्प्रमाणवचनेनैव व्याचष्टे ॥ द्विविधमिति ॥ ज्ञात्वा परोक्षतः । ’सर्वथा वर्तमानः’ इत्यस्य प्रमादादन्यायेन वर्तमानोऽपि नियतमोक्ष इत्यर्थः ।
+</details>
+
 <details><summary>Subba Rau</summary>
 
 Paramatman (the supreme intelligence), the omnipotent Lord, is the Providence that impels, the most exalted witness, the support, enjoying the good essence of all action; so He is called Purusha and He is even declared to be in this body and is far different (from it).

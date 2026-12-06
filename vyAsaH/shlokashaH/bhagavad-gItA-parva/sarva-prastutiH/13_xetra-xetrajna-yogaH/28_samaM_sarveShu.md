@@ -799,6 +799,11 @@ The Supreme Lord exists, without any difference, in all living beings, from Brah
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/28_samaM_sarveShu.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+परमेश्वरस्य सर्वशरीरस्थात्वमुक्तम् । तर्ह्यधिष्ठानतारतम्यात्तस्य तारतम्यं दुःखिसहावस्थानात् दुःखं च स्यादित्यत उच्यते-ऽसमं’ इति । तत्र ’विनश्यत्स्वविनश्यन्तम्’ इत्ययुक्तम् । जीवानां विनाशाभावात् । न च तस्याचेतनविषयत्वम् । चशब्दाद्यभावादित्यत आह ॥ जीवेष्विति ॥ एवं विजानन्नेव ज्ञानीत्युक्तम् । तज्ज्ञानफलमुच्यते ’समं’ इति । श्लोकद्वयं स्मृत्यैव व्याचष्टे ॥ दुःखेति ॥ न हिनस्तीत्यस्यार्थः ’स एव’ इति ॥
+</details>
+
 <details><summary>Subba Rau</summary>
 
 Whatever being, moving or unmoving, is born, know thou, O Chief of Bharatas, it is from the combination of Kshetra and Kshetragna, (the intelligent Prakriti and the Supreme Lord).

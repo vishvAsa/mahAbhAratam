@@ -281,6 +281,11 @@ As the one sun illumines all this world, so does the embodied One, O Bhârata, i
 <div class="js_include" newlevelforh1="2" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/13_xetra-xetrajna-yogaH/33_yathA_sarvagatam.md">
 
 <details open><summary><h2>मध्वः …{Loading}…</h2></summary>
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+[[३२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>Subba Rau</summary>
 
 Being beginningless and free from the three Guṇás, Satva, &c., this Paramatma is changeless; though present in the body, O Kaunteya, He neither does, nor becomes attached to the consequences.
@@ -307,7 +312,12 @@ A. In the following is illustrated the importance of Kshetragna who, it has been
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
 
-शरीरस्थो जीवः । "स्वप्नेन शारीरमभिप्रहृत्यासुप्तः सुप्तानभिचाकशीति । " इति श्रुतेः । "शरीरस्थस्तु संसारी शरीराभिमतेर्मतः । विष्णुः शरीरगोऽप्येष न शरीरस्थ उच्यते ॥ शरीराभिमतिर्यस्मान्नैवास्यास्ति कदाचन । तद्गतानां तु दुःखानां योगोऽभिमतिरुच्यते । तदभावान्नाभिमानी भगवान् पुरुषोत्तमः ॥ इति च । अनादित्वान्निर्गुणत्वात्परमात्मा जीवोऽपि न, किमुत जडं न भवतीति । शरीरोत्पत्तिलक्षणमय्यादिमत्त्वं परस्य नास्तीति विशेषः । जीवस्य हि तदस्तीति । सत्त्वादिगुणसम्बन्धश्च । सर्वं करोति परमात्मा तथापि न लिप्यते । वादिप्रसिद्धत्वादेव "इष्टापूर्तं मन्यमाना वपिष्ठं " इत्यादिवन्निषेधः । कुर्वाणोऽपि यतः सर्वं पुण्यपापैर्न लिप्यते । जन्ममृत्यादिरहितः सत्त्वादिगुणवर्जतः । विष्णुस्तद्विपरीतस्तु जीवोऽतस्तौ पृथक् सदा ॥ " इति च । "स एष नेति नेति " इत्यादि च ॥ ३२-३४ ॥
+[[३२-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भावदीपः</summary>
+
+[[३२-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>

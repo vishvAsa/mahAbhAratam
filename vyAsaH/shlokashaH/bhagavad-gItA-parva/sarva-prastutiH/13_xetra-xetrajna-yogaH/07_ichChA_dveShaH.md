@@ -753,6 +753,11 @@ Now, the Lord proceeds to teach that even those which the Vaiseshikas speak of a
 ॥13.7॥ महाभूतानीत्यनुक्रम्यएतत्क्षेत्रं समासेन सविकारमुदाहृतं इत्युक्तम्; तत्र न ज्ञायते किं क्षेत्रं के च तद्विकारा इत्यत आह -- **इच्छादय** इति। पूर्वं क्षेत्रमिति भावः।
 </details>
 
+<details><summary>जयतीर्थः - न्यायदीपिका</summary>
+
+[[५-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>Subba Rau</summary>
 
 The great Bhutas (elements), Ahankâra, Buddhi and also Avyakta; the organs one and ten, and the five objects of sense.
@@ -778,6 +783,11 @@ A. Before explaining the point "From whom it derives its impulse," it is necessa
 ॥ पूर्वमिति ॥ ‘इच्छा’ इत्यतः पूर्वग्रन्थेन क्षेत्रनिरूपण-मित्यर्थः ॥ ७ ॥
 </details>
 
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+महाभूतानि इत्यारभ्य धृत्यन्त्यान्युक्त्वा क्षेत्रं सविकार-मित्युच्यते । तत्र क्षेत्रे के विकाराः किं क्षेत्रम् इत्यत आह– इच्छादय इति । आद्यं क्षेत्रमित्यर्थः ॥ ७ ॥
+</details>
+
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 ‘किं क्षेत्रम्’ इत्यस्याप्युत्तरं भाष्यभावोक्त्याह– पूर्वमिति ॥ ‘महाभूतान्यहङ्कार इति पूर्वश्लोकोक्तमित्यर्थः ॥ ७ ॥
@@ -785,9 +795,9 @@ A. Before explaining the point "From whom it derives its impulse," it is necessa
 गीताक्षरार्थस्तु इच्छादयः सप्त विकाराः । संघातो देहः । चेतना चित्तव्याप्तिः । धृतिर् धैर्यम् । उक्तमुपसंह्रियते– एतदिति ॥ समासेन सङ्क्षेपेण उदाहृतं निरूपितम् ॥७॥
 </details>
 
-<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
 
-महाभूतानि इत्यारभ्य धृत्यन्त्यान्युक्त्वा क्षेत्रं सविकार-मित्युच्यते । तत्र क्षेत्रे के विकाराः किं क्षेत्रम् इत्यत आह– इच्छादय इति । आद्यं क्षेत्रमित्यर्थः ॥ ७ ॥
+[[५-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
