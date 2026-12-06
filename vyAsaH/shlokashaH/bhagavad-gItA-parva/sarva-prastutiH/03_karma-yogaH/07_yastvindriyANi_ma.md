@@ -54,6 +54,15 @@ The gist is: One who controls the sense organs with the mind and starts performi
 For that reason only, one who starts karma yoga without attachment to the fruits with the senses in the performance of ordained duties which are of the same nature as what one is always used to, having controlled the senses with the mind which is directed towards attaining the vision of the Individual Self, deploying the same senses that are naturally inclined towards action, but does without any attachment etc., such a person exceeds one who is a jnananishtha (one who is performing meditation on the Individual Self) because for one who is performing karmayoga in this way there is no chance of any accidental mistakes etc. (which are very much possible in jnanayoga).
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+मूलक्कॆ अर्थवु:-हीगॆ करयोगवन्नु त्यजिसि ज्ञानयोगदल्लि उद्युक्त नादवनन्नु निंदिसि, मुंदिन श्लोकदिंद करयोगवन्नवलंबिसिदवनन्नु प्रशंसि सुत्तारॆ. हिंदिन विमूढात्मनिगिंत ईतनु बुद्दि शालियु, अवनिगिरुव प्रमाद दुर्दॆशॆगळु इवनिगिरुवदिल्लवॆंबभिप्रायदिंद ईतनु अवनिगिंत श्रेष्ठनॆंदु हेळु तारॆ :-यन्नु - यावनादरॆ, इल्लिन तु शब्दवु हिंदिनवनिगिंत ईतनु विलक्षण नॆंदु तोरिसुत्तदॆ, इंद्रियाणि - इंद्रियगळन्नु, मनसा नियम्म - मनस्सि निंद निग्रहिसि, करेंद्रियो - करॆ माडुवदरल्लि अभ्यासविरुव ई कर्मेंद्रि यगळिंद, असक्त - सरहितनागि, कर्मयोगवरु, आभते - अरंभिसु तानो, सः - अंतह मोक्षार्थियु, विशिष्यते - विलक्षणनागिरुत्तानॆ ऎंदरॆ प्रशंसॆगॆ अर्हनॆंब भाववु, कर्मयोगवन्नु त्यजिसि केवल ज्ञानयोगदल्लि प्रवर्तिसिदवनिगू, कर्मयोगदल्लि प्रवर्तिसिदवनिगू इरुव तारतम्यवु ई ऎरडु श्लोकगळिंद व्यक्तगॊळिसल्पट्टितु. मॊदलु विधद अनुष्ठानदल्लि मनस्सु परिशुद्धवागलु अवकाशविल्लदॆ, अदु विषयगळन्ने स्मरिसुत्तिरुवदरिंद मिथ्याचार नागि कडॆगॆ आत्मनष्टवन्नु माडिकॊळ्ळुवनु. कर्मयोगानुष्ठातृवादरो
+
+कर्मयोगदिंद मनस्सु परिशुद्धवागुवदरिंद आत्मज्ञानक्कॆ अर्हनागि तत्राप्ति मूलक परमात्मपासनदरु मुक्कियन्नु हॊंदुवनु ऎंब भाववु.
+
+भाष्यार्थवु : - अतः - आ कारणदिंद ऎंदरॆ कर्मयोगवन्नु त्यजिसि बरी नयोगद लंबिसिदवरु पुनः संसारवन्ने हॊंदि आत्मनष्ट माडिकॊळ्ळु वदरिंद, मुंदॆ इंद्रियाणि मनसानियम्म ऎंबुदक्कॆ व्याख्यान बरॆयुत्तारॆ, पूर्वध्यक्ष विषय सजातिये - मॊदले अभ्यासवागिरुव विषयगळिगागि माडिद कर्मगळिगॆ सजातीयवाद शास्त्रीयवाद करणि, मॊदलु अभ्यासवागि ई वुरु विषयोपभोगगळिगागि लौकिक करवु, अंतू करॆ माडि अभ्यासवागिरु वदरिंद हागॆये आ लौकिक करगळिगॆ सजातीयवाद शास्त्रीय करदल्लि, आत्मा वलोकनक्कागि प्रश्निसिद मनस्सिनिंद, यावाग मनस्सु आत्मावलोकनक्कागि प्रवन्निसितु, आग अदू मत्तु मनस्सिगॆ अधीनगळाद इंद्रियगळु विषयगळल्लि प्रसरिसुवदिल्लवॆंब अभिप्रायवु सूचितवु; इदरिंद करयोगाभ्यासविरुवागले मनस्स इंद्रियगळू विषयगळल्लि एकॆ प्रसरिसकूडदु ऎंबाक्षेपक्कॆ समाधा नवु हेळल्पट्टितु. नियम - निग्रहिसि, तैः - आ, स्वत एव कर प्रवणॆः - सह जवागि तावागिये करदल्लि आसक्तियुळ्ळ इंद्रियगळिंद, 'असण्ण पूर्वकं - फलाभि संधिराहित्य पूरैकवागि, यः - याव मोक्षार्थियु, करयोगवन्नु, आरभते - आरंभिसुत्तानो, सः - अवनु, असंभाव्यमान प्रमादन - यावविध प्रमादवु इल्लदिरुवदरिंद, ज्ञाननिष्ठादसि पुरुषात् - कर्मवन्नु तजिसि केवल ज्ञानयोगवन्नवलंबिसिद मिथ्याचारनाद पुरुषनिगिंतलू, विशि व्यते - श्रेष्ठनॆनिसुत्तानॆ.
+</details>
 </details>
 
 ॥3.7॥ अतः पूर्वाभ्यस्त-विषय-सजातीये  
@@ -81,6 +90,11 @@ For that reason only, one who starts karma yoga without attachment to the fruits
 शास्त्रीये कर्मणि – If there is a doubt that the fact of controlling the senses completely seems to be contradicting starting of karmayoga, it is made clear that the karma which to be started is not any karma but it is शास्त्रीय कर्म that are to be done. इन्द्रियाणि आत्मावलोकनप्रवृत्तेन मनसा नियम्य – Here a doubt may come: We are doing karma all the time in all our previous births and so it is useful for us to do karmayoga which is also of the nature of doing karma. But we have been doing karmas which are barred in the shastras, that is we are alwlys doing निषिद्धकर्मs only and hence a very strong interest (वासनाप्राचुर्य in doing निषिद्धकर्मs) has developed over births. So is it not going to be very difficult for us to control ourselves from not doing what is not to be done? To clear this doubt and also to make it clear that desire in other fruits are to be rejected completely, it is told as ‘आत्मावलोकनप्रवृत्तेन मनसा नियम्य’. It means, since निषिद्धकर्मs are opposed to आत्मावलोकन, even though their वासना is very strong, it gets removed by putting effort in the direction of आत्मावलोकन. That is the भाव. The आत्मावलोकनप्रवृत्ति reduces the effects of वासना over a period of time.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+हिंदॆ हेळद मिथ्याचारनिगिंतलू ईतनु श्रेष्ठनु ऎंद हेळल्पट्टनु, एकॆरॆ :-(१) ई कर्मयोगियु मनस्सिनिंद इंद्रिय गळन्नु ग्रहिसुवरु, निम्म चारनादरो इंद्रियगळन्नु निग्रहिसि मनस्सन्नु स्वच्छया प्रवत्निसुवहागॆ बिट्टु बिडुवनु.
+</details>
 </details>
 
 **इन्द्रियाणि** आत्मावलोकन-प्रवृत्तेन **मनसा नियम्य**  
@@ -104,6 +118,11 @@ Conseently, he who, with aspiration to have the vision of the self, directs his 
 निषिद्धानाम् आत्मावलोकन-विरोधित्वाध्यवसायात्  
 तेषु स्थिरा ऽपि वासना निराक्रियत इति भावः।
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(२) कनिष्कनु फलासक्तियिल्लदॆ कर वन्नु माडुवरु, केवल ज्ञानयोगियादरो ऐहिक फलसंगवन्न पेक्षिसुवनु.
+</details>
 </details>
 
 तैः स्वत एव **कर्म**-प्रवणैर् **इन्द्रियैः**  
@@ -120,6 +139,11 @@ Conseently, he who, with aspiration to have the vision of the self, directs his 
 
 तैः स्वत एव कर्मप्रवणैः इन्द्रियैः – The word कर्मेन्द्रियैः in mula shloka is explained as स्वत एव कर्मप्रवणैः इन्द्रियैः - by nature the karmendriyas are engaged in karmas. असङ्गपूर्वकं यः कर्मयोगम् आरभते – असङ्ग is pre-reuqisite to starting कर्मयोग is indicated as असङ्गपूर्वकं यः कर्मयोगमारभते. असक्तः सुखमन्वभूत् by Kalidasa, असक्त्या लोकरक्षायै by Yamunacharya. सः असंभाव्य मान असंभाव्य मान-प्रमादत्वेन ज्ञाननिष्ठाद् अपि पुरुषाद् विशिष्यते – Mula shloka has विशिष्यते – the वैशिष्ट्यप्रकार – in what way is it special and the limit of such specialty is told as असंभाव्य मान-प्रमादत्वेन – One who does karmayoga is having the specialty (विशेष) that there is no possibility of accidental mistakes (प्रमाद) happening in karmayoga. And, that he is superior to one who is ज्ञाननिष्ठ.
 
+</details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(२) करयोगवु सुकरवु एकॆंदरॆ कर्मेंद्रियगळु 8नॆय श्लोकदल्लि हेळिरुव हागॆ स्वतएन कर्म प्रवणगळु. केवल ज्ञानयोगवादरो दुष्करवॆंदु ऒंदॆ हेळल्पट्टितु. इदु मूलदल्लि ऎल्लि हेळिदॆ ऎंदरॆ कर्मेंद्रिय नयोगं ऎंब प्रयोगदिंद सुळरत्ववु तोरिबरुत्तदॆ, कर्मयोग ऎल्ल कर्मवणविरुवदरिंद विषयगळल्लि प्रवर्तिसबहुदल्ला ऎंदरॆ, मनस्सु ई कर्मगळिंद पवित्रवागुवदरिंदलू, आत्मयाथात्म ज्ञानदल्लि मनस्सु इडल्पडु वदरिंदलू, असक्तः कर्मानुष्ठान माडबेकॆंदु, फलाभि संधिरहित करगळे
 </details>
 </details>
 
@@ -154,6 +178,13 @@ and who then begins to practise Karma Yoga, after renouncing attachment, with th
 
 वैशिष्ट्य-प्रकारं, विशेषस्य चावधिं दर्शयति  
 अ-सम्भाव्यमान-प्रमादत्वेन ज्ञान-निष्ठाद् अपीति।
+</details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+कर्मण ? ।
+
+विधिसल्पट्टिरुवदरिंदलू, विषय प्रावण्य उंटागुवदिल्लवॆंदु भाविसतक्कद्दु. (४) कर्मयोगवु प्रमादरहितवादुदु, केवल ज्ञानयोगवादरो कॊनॆगॆ बंधकवागि परिणमिसबहुदादुदरिंद सप्रमादवु ई अभिप्रायवु. मूलदल्लि ऎल्लिदॆ ऎंदरॆ विशिष्टतॆ ऎंब पददिंद वैलक्षण्यवन्नु ऊहिसबहुदु. ॥६॥
 </details>
 </details>
 </details>

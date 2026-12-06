@@ -113,6 +113,11 @@ Then, Arjuna saw them all, just in front of him, all related very closely to him
 
 **Translation:** Subsequently, there (in the battle field), arjuna saw his fathers (paternal uncles), grand fathers, teachers, maternal uncles, brothers, sons, grandsons, friends…
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+मूलक्कॆ अर्थवु-पार्-अक्षुवनु, तत्र - आ युद्धरंगदल्लि, सेनयोरुभ योरसि - ऎरडु सैन्यगळल्लू कूड, स्थिर्ता - इरुव, पितृगळन्नू, पितामहरुग इन्नू, आचाररन्नू, सोदरमावंदिरन्नू, भ्रार्तृ - अण्णतम्मंदिरन्नू, मक्क ळन्नू, मॊम्मक्कळन्नू हागॆये मित्ररन्नू, श्वशुर्रा - मावंदिरन्नू, सुहृद
+</details>
 </details>
 
 </div>

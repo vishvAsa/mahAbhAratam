@@ -65,6 +65,11 @@ title = "02 अहिंसा"
 Either in vak, manas or kaa Either in vak, manas or kaaya ya –Injury caused by weapons would heal but not that caused by harsh words.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 **सत्यं** यथा-दृष्टार्थ-गोचर--भूत-हित-वाक्यम्।

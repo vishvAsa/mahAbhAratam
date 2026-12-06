@@ -48,6 +48,11 @@ title = "26 यतो यतो"
 Due to it very nature of being wavering the mind which does not stay focused on the Self, being attached to sense objects, seeking whichever sense object it wanders desiring to experience, from those very objects one should by one’s own effort control it and make it stay on the Self with the feeling that contemplation on the Self is incomparable bliss. With the warning that controlling the mind is very difficult it is taught that one should be very careful in that aspect.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 चल-स्वभावतयात्मन्य् **अस्थिरं मनः यतो यतो** विषय-प्रावण्य-हेतोर् बहिर् **निश्चरति**,

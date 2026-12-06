@@ -76,6 +76,11 @@ In regard to what,—knowing Thy great glory, Thy infinite Power, Thy measureles
 
 **Translation:** Oh one who does not abandon the devotees! I request you, the immeasurable, to pardon me for all of those ways you have been insulted by me while playing, reclining, sitting, eating and being together with you or while I was being alone or in front of others.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[४१-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

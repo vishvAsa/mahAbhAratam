@@ -63,6 +63,11 @@ Starting with selecting a suitable place and upto the meditation on the Supreme 
 अर्जुन Hey Arjuna, अत्यश्नतस्तु योगः नास्ति for one who overeats meditation on the Self will be impossible. अनश्नतः न चैकान्तम् For one who does not eat at all steadfastness on the Self would not be possible. अतिस्वप्नशीलस्य न For one who dreams too much, meditation would not be possible. जाग्रतः नैव For one who is always awake also, meditation is not possible. युक्ताहारविहारस्य One who is controlled in food intake and recreation कर्मसु युक्तचेष्टस्य and one who has controlled exertion in activities युक्तस्वप्नावबोधस्य for one who has limited sleep and vigil योगः दुःखहा भवति the meditation on the Self destroys all grief.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१७-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 अत्यशनानशने योग-विरोधिन्य्

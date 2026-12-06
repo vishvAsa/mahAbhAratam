@@ -56,6 +56,12 @@ The intermingling is verily damnation to both the caste-demolishers and the cast
 
 **Translation:** Intermingling of varNas leads to living in hell only for those who destroyed the clan and for the clan itself. For those who spoiled the clan, their ancestors become deprived of offerings of food, water etc [which are offered during pithru kAryams such as SrAdhdham etc] and fall (into lower planets).
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+मुंदॆ निगमन माडि हेळि, युद्ध माडुवुदिल्लवॆंब तन्न निष्कर्षॆयन्नु तिळिसुत्तानॆ. कुलम्म नां - कुलगळन्नु नाशमाडुव, वर्णसंकरकारक्कॆ - ई ब्रह्म क्षत्रियादि वर्णगळ सांकरवन्नुंटुमाडुव, दो रेतैः - ई मेलॆ विवरिसिद दोष परंपरॆगळिंद, शाश्वतगळाद जाति धर्मगळू कुलधरगळू सह, उत्पाद्यने नाशमाडल्पडुत्तवॆ. ई श्लोकदल्लि अर्जुननु वर्ण सा॰कर
+- वन्नुंटुमाडुव मत्तु जातिधर्म कुलधर्मगळन्नु कॆडिसुव प्रवृत्तिगळु कूड दॆंदु हेळिरुत्तानॆ. ई अभिप्रायवु श्रीकृष्णनिगॆ अभिमतवल्लवागिद्दरॆ, अर्जुन नॆंदिगू हागॆ हेळुत्तिरलिल्लवु, वर्णसांकर्य मत्तु जाति कुलधर्मगळ त्यागवन्नु गीतॆयु निरोधिसुत्तदॆंबुदु इदरिंद सुनक्कवु. हीगिद्दरू कॆलवरु गीतॆ यन्नु श्लाघिसुववरागि गीतॆयु वर्णभेदवन्नू, वर्ण तरतमभाववन्नू जाति धर्मवन्नू बोधिसुवदिल्लवॆंदु हेळुवदु अतिसाहसवे सरि. श्रीकृष्णनु अर्जु
+</details>
 </details>
 
 </div>

@@ -63,6 +63,11 @@ The Gāṇḍīvafootnote{The name of Arjuna's bow.} slips from my hand, my skin
 
 **Translation:** My bow gANdiva is slipping from my hands; my skin is fully burning; I am having no strength to stand steadily; and my mind too seems to be spinning.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[२८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

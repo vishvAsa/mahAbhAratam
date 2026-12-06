@@ -65,6 +65,11 @@ Then, many Sankha-s, trumpets, kettle-drums, tabors and blow-horns were sounded,
 
 **Translation:** Subsequently, various musical instruments like Sanka (conch), bhEri (kettle-drum), paNava (small-drum), Anaka (double-drum), gOmuka (cow-horn) were played immediately to make noise which became very loud.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+मूलक्कॆ अर्थवु -ततः - आ दुद्योधनन सेनॆयल्लि शंख भेरी घोष गळुंटाद नंतर, श्वेतैर्हयॆ 8- बिळि कुदुरॆगळिंद, युक्त - कट्टिरुव, महति सैंदने - महा प्रख्यातियन्नु हॊंदिद रथदल्लि, स्थित् - बिजमाडिरुव, माध वः - लक्ष्मीपतियाद श्री कृष्णनू, पांडवशैव - पांडुविन पुत्रनाद अर्जु ननू सह, दिव्यवाद शंखगळन्नु, प्रदक्ष्मतुः-ऊदिदरु. हृषीकेशः - समस्तर
+</details>
 </details>
 
 </div>

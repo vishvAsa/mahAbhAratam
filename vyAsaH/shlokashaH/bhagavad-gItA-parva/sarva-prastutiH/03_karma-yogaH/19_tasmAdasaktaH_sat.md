@@ -75,6 +75,11 @@ because of all the reasons explained so far to say that duties are to be perform
 Self)
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१७-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 ॥3.19॥ **तस्माद्** अ-सङ्ग-पूर्वकं **कार्यम्** इत्य् एव  

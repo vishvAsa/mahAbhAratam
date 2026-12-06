@@ -83,6 +83,11 @@ Thyself hast declared to Me, as in:—
 
 **Translation:** All sages, nAradha who is celestial sage, sage asitha, sage dhEvala, sage vyAsa and you are all saying in that manner (explained in previous SlOkam); [now] you are declaring the same to me.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१२-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

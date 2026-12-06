@@ -61,6 +61,11 @@ perceiving everyone as equal due to their essential nature of consciousness was 
 सर्वभूतहितेरतिव which is a very close and immediate means to achieving समदर्शित्व is taught. छिन्नद्वैधाः - शीतोष्णादिद्वन्द्वैः विमुक्ताः – The word छिन्नद्वैधाः is not meaning negation of the nature of duality. So Bhashya says those who have got rid of dualities or pairs of opposites such as heat, cold and so on.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[२४-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 **छिन्न-द्वैधाः** शीतोष्णादि-द्वन्द्वैर् विमुक्ताः,

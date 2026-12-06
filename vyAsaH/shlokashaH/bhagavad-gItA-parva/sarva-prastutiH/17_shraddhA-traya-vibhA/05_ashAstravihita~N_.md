@@ -108,6 +108,11 @@ Sloka
 
 **Translation:** Those men who perform severe penances and sacrifices which are not ordained in SAsthram, and are with pride and ego, and the strength of lust, attachment …
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[६-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

@@ -51,6 +51,11 @@ title = "09 प्रलपन्विसृजन्गृह्णन्न�
 
 **Translation:** The karma yOgi who truly knows AthmA (self) knowing firmly that while seeing the form with eyes, hearing the sound with ears, feeling the touch with skin, smelling the fragrance with nose, tasting the flavour with tongue, walking with the feet, while sleeping, while breathing, speaking with the mouth, discharging stool, urine using excretory organs, taking with hands, while opening the eyes and while closing the eyes, for Sabdham (sound) etc which are objects for the senses, only those senses are engaged and contemplates saying “I (the self) am not performing any (of these activities of the senses)”.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

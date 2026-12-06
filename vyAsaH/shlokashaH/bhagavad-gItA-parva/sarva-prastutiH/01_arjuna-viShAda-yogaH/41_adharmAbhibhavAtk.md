@@ -58,6 +58,11 @@ When unrighteousness holds sway, Kṛishṇa!footnote{See note 2, p-18.} the fam
 
 **Translation:** Oh krishNa who is born in vrshNi clan! As unrighteousness covers (the clan) family-women become spoiled. When the family-women become corrupt, intermingling of varNas occurs.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[३९-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

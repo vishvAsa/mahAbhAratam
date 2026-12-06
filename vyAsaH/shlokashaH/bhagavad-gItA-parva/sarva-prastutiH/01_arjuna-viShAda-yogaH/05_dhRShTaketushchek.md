@@ -58,6 +58,11 @@ Dhṛishtaketu and Chekitāna, the Kāṣi'sfootnote{Kāṣi=Vārāṇasi=Benare
 
 **Translation:** King named dhrushtakEthu, chEkithAna (another king), king of kASi who has valour, King purujith, King kunthibhOja, descendant of Emperor Sibi who is best among men … (are all mahArathas; mahAratha is a title for great warrior).
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[४-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

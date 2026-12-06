@@ -60,6 +60,11 @@ And heroes, many, ready to lay down their lives for me, armed with bows and othe
 
 **Translation:** … and many other brave men who have sacrificed their lives for me, who are having many warheads and weapons, who are greatly capable in all types of warfare (are here).
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[७-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

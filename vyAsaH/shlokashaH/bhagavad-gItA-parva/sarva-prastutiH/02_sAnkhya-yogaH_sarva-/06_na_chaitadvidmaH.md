@@ -92,6 +92,11 @@ reality principle as opposed to pleasure principle. Like shruti ‘यद्भ�
 
 **Translation:** We do not know whether we will win over them or they will win over us and we do not know which among the two is better as well. Those dhuryOdhana et al whom we do not desire to kill and live (after that victory) are standing in front of us to fight (with us).
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[७-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

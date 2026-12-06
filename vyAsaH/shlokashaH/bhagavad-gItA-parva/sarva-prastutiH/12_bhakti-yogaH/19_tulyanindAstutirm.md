@@ -65,6 +65,11 @@ Thus, having shown the superiority of the votary of Bhakti-yoga, (=God-seeker) o
 
 **Translation:** … who is equal towards praise and blame, who is silent (while others praise or blame him), who is satisfied with anything which he gets, even if that is insignificant, who is detached from home etc and is having firm mind in AthmA, that man who is devoted to me is dear to me.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

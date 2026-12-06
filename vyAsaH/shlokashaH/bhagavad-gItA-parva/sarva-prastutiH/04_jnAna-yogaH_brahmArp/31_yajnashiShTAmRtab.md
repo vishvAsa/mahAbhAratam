@@ -48,6 +48,11 @@ Those who are engaged in Karma Yoga by sustaining their bodies only by the ambro
 अयज्ञस्य means for one who is not performing the nitya naimittika karmas along with the five Maha Yajnas, this world which is associated with Prakruti is not attainable. Meaning, the पुरुषार्थs such as धर्म, अर्थ, काम associated with this material world (प्राकृतलोक) are not attainable. That being the case, where is the possibility of attaining the पुरुषार्थ called Liberation (मोक्ष) which is different from these. Since it was mentioned in the beginning that Moksha is परमपुरुषार्थ – ultimate benefit to be attained, any other benefit than that is mentioned as ‘this world’. Other पुरुषार्थs are all material benefits only.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+मूलक्कॆ अर्थवु :- हिंदिन श्लोकदल्लि नित्य नैमित्तिक कर्मगळॊंदिगॆ सेरिद कर्मयोगानुष्ठानदिंद आत्मावलोकनवु सिद्धिसुत्तदॆंदु हेळल्पट्टितु. यावाग आत्मावलोकन उंटायितो आग परभक्तियुंटागि भगवदुपासनवु कै गूडि मोक्षप्राप्तियुंटागुवदरल्लि संदेहविल्लवु. परब्रह्म प्राप्तियु क्रमेण लभिसुत्तदॆंदु हेळल्पट्टितु. अंतह कर्मानुष्ठानविल्लदवन गति ऎंता द्दॆंब विचारदल्लि, अंतवनु सकल ऐहिकामुष्टिक पुरुषार्थगळिगू अनर्ह नॆंदु तिळिसुत्तारॆ. अयज्ञस्य - नित्य नैमित्तिकगळिंद कूडिद कर्मयोगानु षानमाडदवनिगॆ, नायं लोकोसि : ई लोकवे इल्लवु, ऎंदरॆ इह लोकद पुरुषार्थगळे इल्लवु, हीगिरुवाग, कुरुसत्तम - कुरुवंशश्रेष्ठनाद अर्जुनने, कुतोन्यः - बेरॆयाद दिव्य वैकुंठलोकवु, अथवा परम पुरु षार्थवाद मोक्षवु, कुतः - ऎल्लियदु ? इदरिंद कर्मयोगिगू नित्य नैमित्ति कानष्ठानवु अज्ञवागि आवश्यकवॆंदू, अवुगळन्नु परित्यागमाडिदरॆ प्रत्यवाय वॆंदू, आ कारणदिंद अंतवनिगॆ याव पुरुषार्थवू इल्लवॆंदु हेळल्पट्टितु. अंत वनिगॆ इल्लियू श्रेयस्सिल्लवु. परम पदद श्रेयस्य इल्लवु ऎंब भाववु.
+</details>
 </details>
 
 **अयज्ञस्य** महा-यज्ञादि-पूर्वक--नित्य-नैमित्तिक-कर्म-रहितस्य **नायं लोकः** --  
@@ -83,6 +88,11 @@ Those who are engaged in Karma Yoga by sustaining their bodies only by the ambro
 न अयं लोकः न प्राकृतलोकः प्राकृतलोकसम्बन्धि-धर्मार्थकामाख्य पुरुषार्थो न सिध्यति – The पुरुषार्थs attainable in this world are told here as ‘this world’ itself. So it is not negating the लोकस्वरूप alone but the benefits attainable here such as धर्म, अर्थ and काम. कुतः इतः अन्यः मोक्षाख्यः पुरुषार्थः । परमपुरुषार्थतया मोक्षस्य प्रस्तुतत्वात् – If it is asked why can’t the meaning of अन्यः be स्वर्गलोक? Is answered in Bhashya. Because Moksha has been told as परमपुरुषार्थ and if it is made clear that that is not attainable if one does not perform nitya naimittika karmas only then, one would even be prompted to perform nitya, naimittika karmas etc. That is the meaning.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+भाष्यार्थवु - अयज्ञस्य - ऎंदरॆ महायज्ञादि पूरैक नित्य नैमित्तिक कररहितस्य - पंचमहायज्ञादि पूर्वकवाद नित्य नैमित्तिक कर्मानुष्ठान निल्लदवनिगॆ, ई कर्मयोग प्रभेदगळल्लि ऒंदरनुष्ठानवु तनगुंटॆंब हॆम्मॆयिंद नित्य, नैमित्तिक महा यज्ञादिगळन्नु परित्यागमाडुववनिगॆ, नायं लोकः - ऎंदरॆ न प्राकृतलोक- ई प्रकृतिसंबंधवुळ्ळ लोकवू इल्लवु, प्राकृत लोक संबंधि - ई प्राकृतलोक संबंधवुळ्ळ, धमार्थकामवॆंदु हॆसरुळ्ळ पुरुषा र्थवु, न सिद्धति - सिद्धिसुवदिल्लवु; हीगिरुवाग इतः - ई प्राकृत पुरुषार्थगळि गिंतलू, अन्यः - परम पुरुषार्थवागि बेरॆयाद मोक्षाख्यः पुरुषार्थ मोक्षवॆंब पुरुषार्थवु, कुतः - ऎल्लियदु ? ई ऐहिक पुरुषार्थगळाद, नश्वर गळाद धमार्थ कामगळे इल्लदिरुवाग, निरतिशयवाद परम निश्रेयस्सु ऎल्लि यदु ऎंब भाववु. इदु कै मुतिक न्यायसिद्दवॆंब भाववु. नायंलोक ई लोकवे इल्लवॆंदु हेळिदरॆ ई लोकाभाववु हेळल्पडलिल्लवॆंदु तोरिसुवद क्कागि तात्परार्थवाद ई लोकद श्रेयस्सुगळु यावुवू इल्लवॆंबर्थवॆंदु उप पादिसि हेळिदरु.
+</details>
 </details>
 
 परम-पुरुषार्थतया मोक्षस्य प्रस्तुतत्वात्  
@@ -106,6 +116,11 @@ As Moksa, man's supreme end, has been mentioned, other objectives different from
 
 तदितरपुरुषार्थः 'अयं लोकः' इति निर्दिश्यते । स हि प्राकृतः – Everything that is other than Moksha is addressed as ‘अयं लोकः’ and to indicate that that is opposed to attainment of Moksha, Bhashya is स हि प्राकृतः. These are all associated with Prakruti and attainment of these would lead to attaining something material only and so they are called as प्राकृत.
 
+</details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+परमपुरुषार्थ तया मोक्षस्य प्रस्तुतत्वात् - मोक्षवे परम पुरुषार्थवॆंदु हेळुव प्रकरणवादुदरिंद, तदितर पुरुषार्थ - आ मोक्षक्किंतलू बेरॆयाद पुरुषार्थवु, “ आयंलोक”वॆंदु निर्दिश्यते - इल्लि हेळल्पट्टिरुत्तदॆ; स हि - अंतह पुरुषार्थवे, प्राकृतः - ई प्रकृतिसंबंध वाद धर्मार्थ कामव. इवु मूरू प्राकृतवु, मोक्षवु अप्राकृतवु ऎंब भाववु.
 </details>
 </details>
 </details>

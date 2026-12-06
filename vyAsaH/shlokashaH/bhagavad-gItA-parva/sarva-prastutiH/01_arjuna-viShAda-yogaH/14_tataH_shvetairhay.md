@@ -79,6 +79,11 @@ Then, Bhagavaan Sri-Krishna (MaaDhava – Sri-Mahaa-Lakshmi’s Husband, where a
 
 **Translation:** Thereafter, mAdhava (the divine consort of SrI mahAlakshmi) and arjuna (the son of pANdu), who were seated in the big chariot that is pulled by white horses, blew their divine conches.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१३-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

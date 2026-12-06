@@ -153,6 +153,11 @@ Sanjaya said: “GudaakeSa (Arjuna, who conquered his sleep i.e.,indirectly – 
 
 **Translation:** sanjaya said – arjuna who makes his enemies tremble, after speaking thus to hrishIkESa, fell silent (with grief) saying to gOvindha “I will not fight”.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

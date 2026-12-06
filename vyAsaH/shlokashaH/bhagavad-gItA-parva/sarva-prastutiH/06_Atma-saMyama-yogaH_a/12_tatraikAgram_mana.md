@@ -70,6 +70,11 @@ Brahma-anubhavam of doing eternal service to our Divine Parents – Sri-Mahaa-La
 
 **Translation:** Being seated on that seat [explained in previous SlOkam], one should have his/her mind single-focussed, controlling actions of mind and senses, and should engage in having the vision of self, to be freed from bondage [in this material realm].
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[११-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
