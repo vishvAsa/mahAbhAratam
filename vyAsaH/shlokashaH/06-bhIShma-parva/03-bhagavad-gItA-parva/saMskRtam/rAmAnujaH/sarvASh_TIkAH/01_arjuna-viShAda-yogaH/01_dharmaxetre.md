@@ -56,7 +56,7 @@ title = "01 धर्मक्षेत्रे"
 </details>
 </details>
 
-## अवतारिका
+**अवतारिका**
 
 <details><summary>सर्वाष् टीकाः</summary>
 
