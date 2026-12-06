@@ -250,6 +250,11 @@ Then seated in their great chariot yoked to white horses, Mâdhava and the Pând
 
 पाञ्चजन्यं हृषीकेशो देवदत्तं धनञ्जयः ।
 </details>
+
+<details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
+
+श्लो॥ ततः श्वेतैर्हयैर्युक्ते महतिस्यन्दनेस्थितौ। माधवः पाण्डवश्बैव दिव्यौ शङ्खौ प्रदध्मतुः॥14/1 ॥
+</details>
 </details>
 
 </div>

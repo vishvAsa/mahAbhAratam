@@ -578,6 +578,11 @@ V. (8) Dambha: pretentiousness is to show oneself to be important or great when 
 
 (9) Absence of pride: absence of delusion caused by thinking that he possesses high qualities.
 </details>
+
+<details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
+
+इन्द्रियार्थेषु वैराग्यं शब्दादिषु रागाभावः । अनहङ्कारः अविद्यमानात्मगुणाभिमानमोहाभावः । जन्मादिषु दुःखदोषयोरनुदर्शनमिति वा दुःखरूपस्य दोषस्यानुदर्शनमिति वा । अनुक्षणमनुसन्धानमित्यर्थः ॥ 9 ॥
+</details>
 </details>
 
 </div>

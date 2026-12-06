@@ -216,6 +216,11 @@ Dhṛishtaketu and Chekitāna, the Kāṣi'sfootnote{Kāṣi=Vārāṇasi=Benare
 
 “Dhristaketu, Chekitana, the prince of Kasi, Purujit, Kuntibhoja, Saibya, (who are all) men of prowess and foremost among men;
 </details>
+
+<details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
+
+वीर्यवानिति विशेषणं नरपुङ्गवो नरश्रेष्ठ इत्यपि त्रयाणाम्॥5 ॥
+</details>
 </details>
 
 </div>

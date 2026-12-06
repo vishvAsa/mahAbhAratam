@@ -225,6 +225,11 @@ Drupada and the sons of Draupadî, O lord of earth, and the son of Subhadrâ, of
 
 Drupada, and the sons of Draupadi, O Lord of earth, Saubhadra the mighty-armed, all separately blew their conches.
 </details>
+
+<details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
+
+गी.वि --- पृथिवीपते हे धृतराष्ट्र महाबाहुः सौभद्रोऽभिमन्युश्च। शङ्खमिति समुदायाभिप्रायः। स्वस्वशङ्खान्दध्मुरिति ॥ 18 ॥
+</details>
 </details>
 
 </div>
@@ -334,7 +339,7 @@ Drupada, and the sons of Draupadi, O Lord of earth, Saubhadra the mighty-armed, 
 सर्वशः , पृथक् पृथक् , स्व स्व शङ्खान् दध्मुः । ....mvr
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 पाञ्चजन्यमिति श्रीकृष्णशंखस्य नाम । देवदत्तमित्यर्जुनशंखस्य नाम । एवमुपरिष्टादपि । एवं प्रधानपुरुषैः शंखध्मानकरणात् प्रोत्साहिता इतरेऽपि योधाः काश्यः काशीराजः तत्प्रभृतयस्सर्वेऽपि स्वस्वशंखान् पृथक् पृथक् प्रत्येकं प्रत्येकं दध्मुः पूरयामासुः ॥  
 १५-१८ ॥

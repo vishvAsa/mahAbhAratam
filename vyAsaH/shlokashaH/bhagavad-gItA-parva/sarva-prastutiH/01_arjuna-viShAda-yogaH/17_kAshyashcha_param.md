@@ -227,6 +227,11 @@ And Kâsya of the great bow, Sikhandi of the great chariot and Styaki the unconq
 
 द्रुपदो द्रौपदेयाश्च सर्वशः पृथिवीपते ।
 </details>
+
+<details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
+
+गी.वि --- परमेष्वासो महाधानुष्कः काश्यः। महारथः शिखण्डी च अपराजितः सात्यकिश्च॥ 17 ॥
+</details>
 </details>
 
 </div>

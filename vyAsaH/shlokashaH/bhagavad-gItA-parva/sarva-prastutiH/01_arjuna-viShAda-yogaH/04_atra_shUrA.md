@@ -215,6 +215,11 @@ Here are heroes, famous in archery, equal in fight to Bhīmafootnote{The brother
 “Here (in the army) are heroes and great bowmen who are equal in battle to Bhima and Arjuna, (to wit), Yuyudhana, Virata, Drupada, (all) of the great car, (i.e., great warriors);
 </details>
 
+<details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
+
+गी.वि --- अत्र सेनायां महेश्वासाः महाधानुष्काः युधि भीमार्जुनसमाः शूराः सन्ति। ते क इत्यत आह॥ “ युयुधान" इत्यादिना। महारथ इति प्रत्येकमन्वेति ॥4 ॥
+</details>
+
 <details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
 
 युयुधानः सात्यकिः।

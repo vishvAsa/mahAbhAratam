@@ -232,6 +232,11 @@ Seeing these kinsmen, O Krishna, arrayed and desirous to fight, my limbs droop d
 गाण्डीवं स्रंसते हस्तात् त्वक् चैव परिदह्यते ।
 </details>
 
+<details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
+
+शरीरे कम्पो रोमाञ्चश्च जायते। धनुः हस्तात् पतति। त्वक्च परितस्यप्यत एव ॥29 ॥
+</details>
+
 <details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
 
 मम गात्राणि सीदन्ति शीर्यन्ते।

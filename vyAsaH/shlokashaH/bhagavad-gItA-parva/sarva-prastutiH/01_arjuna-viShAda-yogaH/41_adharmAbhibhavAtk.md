@@ -201,6 +201,11 @@ By the prevalence of impiety, O Krishna, the women of the family become corrupt.
 
 ॥1.41॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
 </details>
+
+<details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>
+
+वार्ष्ण्येय वृष्णिकुलोद्भव॥ 41 ॥
+</details>
 </details>
 
 </div>
@@ -319,7 +324,7 @@ _धर्मस्य जयोऽस्तु ; अधर्मस्य न�
 वार्ष्णेय! - वर्षति अभिलषितानिति वृष्णिः। वृष्णिकुलसमुद्भवात् कुलमर्यादाभिज्ञः भूत्वा च किमर्थं उपेक्षसे? ....mvr
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 वंशस्य क्षये संप्रदायपरंपरागताचारादीनामपि स्वयं नाशः अवर्जनीयो भवेत् । एवं सदाचारादिमर्यादाविनाशे स्वतो दुर्बलाः मानवाः स्वयं
 

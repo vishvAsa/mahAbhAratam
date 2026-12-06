@@ -383,7 +383,7 @@ And having stayed it in front of. Bhishma, Drona and all the princes of earth, s
 ....mvr
 </details>
 
-<details><summary>वीरशैवभाष्यम्</summary>
+<details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 हे भारतेति धृतराष्ट्रसंबोधनम् । हृषीकेशः अन्तर्बाह्यकरणानां प्रेरकः । एतेनार्जुनस्यैतादृशबुद्ध्युदयस्तेनैव कृत इति सूच्यते ।  
 तादृशः
