@@ -88,6 +88,14 @@ As said by Bhagavan Parasara: 'On an infinitesimal fraction of this energy, this
 <details><summary>Govindacharya</summary>
 
 'But, what use is to thee, Arjuna! all this vast knowledge. Abiding therein, I am in the Kosmos with but a fraction (of Me).'
+
+What all that may be given to thee as knowledge on this subject is to no account. In whatever condition this Universe may be,—whether in the subtle unmanifest state or gross manifest state[^gov_10_42_1]—whether as regards its essentiality or its perpetuity, or as regards its ramifying out into various activities--this Universe, the compound of chit (conscious) and achit (unconscious) substances, is all planned out in such a manner as never to overstep the workings of My will. It is upheld but by an iota—a ten thousandth part of a ten-thousandth part (say)—of my Transcendent Power. Says the Blessed Parāśara :
+
+[^gov_10_42_1]: In the modern language of philosophy, the subtle state, is the 'Absolute Reality' and the gross state, the 'Relative Reality.' Herbert Spencer may be considered the modern oracle of Rāmānuja, when he says: 'Noumenon and Phenomenon are here presented in their primordial relation as two sides of the same change, of which we are obliged to regard the last as no less real than the first.' First Principles, p: 170. In other words the 'Unknowable' is necessarily correlated to the knowable.
+
+‘This Kosmic force is but the ten-thousandth of a ten-thousandth part.’[^gov_10_42_2]
+
+[^gov_10_42_2]: Vish: Pur: I-9-63. ‘Yasyāyutāyutāṁśāṁśe viṣva-śaktir mayi sthitā.’ Also vide, Stotra-Ratna, by Āḻavandār, Śl : 12.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -368,4 +376,20 @@ subservient to HIM. यथा उक्तं भगवता पराशरे
 दशमोऽध्यायः  
 
 Page 77 of 77
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! What use will it be for you, of all these manifestations and their extensive knowledge? Just one sentence will summarize everything that I (Bhagavaan Sri-Krishna) sustain all these Universes (with all the Sentient beings and Non-sentient entities, in their causal, subtle and gross states) with just one fragment of My power (for their Creation, Sustenance and Dissolution).
+
+(Maharsi ParaaSara said in the Vishnu PuraaNa: “yasya-ayutha-ayutha-amSa-amSe viSwa Sakthi:-iyam sThithaa“ – this whole Universe with all its Sentient and Non-sentient entities, rests on just a hundred-Millionth part, of the Power of the Supreme Lord Sriman-Narayana, who incarnated as pari-puurNa-avathaara, as Bhagavaan Sri-Krishna. Aayutha-Aayutha is 10,000th part of a 10,000th part, equal to a Hundred-Millionth part – i.e., 10 power minus 8 of a fragment of the Power of Lord Sri-Krishna).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे विभूति-योगो नाम दशमो ऽध्यायः ॥१०॥
+
+ithi Srimath Bhagavath Giithaasu Upanisathsu Brahma-vidhyaayaam Yoga Saasthre Sri  
+Krishna-Arjuna samvaadhe, Vibhuuthi Yogo naama dhaSama:-aDhyaaya: - 10
+
+Thus ends the Tenth Chapter named Vibhuuthi Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Lord Sri-Krishna and Arjuna.
+
+***
 </details>

@@ -50,6 +50,10 @@ And in what varied modes of mental dispositions, which are as yet untold and whi
 <details><summary>Govindacharya</summary>
 
 'How can I, Thy votary, know Thee, by constantly meditating on Thee? In what ways, O Lord! art Thou, by me, to be meditated?'
+
+I, Thy votary (yogī)=the follower of bhakti-yoga. How can I, embarked on constant meditation of Thee, in love, know Thee as the endowed of Perfection, Sovereignty and other Illustrious Attributes.
+
+In what other ways yet untold,—ways other than those already described by Thee as in: 'Decision, Knowledge etc.' (Gītā X-4 etc)., art Thou—as the Ruler &c.,—to be reflected on by Me.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -228,4 +232,9 @@ And this question of Arjuna is about what he does not know already and hence bha
 explains it as अनुक्तेषु केषु केषु च भावेषु.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhagavaan - Sri-Krishna! how can I (Arjuna), Your devotee (about to start practicing the Bhakthi-Yoga), understand You through constant meditation on You? In what different forms (other than what can be known by our human intelligence) can I meditate on You and know You (Bhagavaan Sri-Krishna, the Inner Controller of all beings, who can never be understood by anyone, either with our minds or speech)?
 </details>

@@ -35,4 +35,23 @@ title = "13 इदमद्य मया"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 "This has been gained to-day by me; this desire I shall obtain; this wealth is mine, and this other too will be mine.
+
+By describing their fanciful kingdom, their attainment of hell is being described in the four verses beginning with: This etc. Desire, what is agreeable to the mind, I shall obtain. The rest is clear. This and the next two verses are to be construed as follows: "Thus deluded by ignorance" (verse 15), "They fall into hell"—in the sixteenth verse.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+"This to-day has been gained by me; this desire I shall obtain; this is mine, and this wealth also shall be mine in future.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+"This to-day by me hath been won, that purpose I shall gain; this wealth is mine already, and also this shall be mine in future. (13)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+“This to-day by me hath been won, that purpose I shall gain; this wealth is mine already, and also this shall be mine in future.(13)
+
+**इदं** this; **अद्य** to-day; **मया** by me; **लब्धं** obtained; **इमं** this; **प्राप्स्ये** (I) shall obtain; **मनोरथम्** desire; **इदं** this; **अस्ति** is; **इदं** this; **अपि** also: **मे** of me; **भविष्यति** shall be **पुनः** again; **धनं** wealth.
 </details>

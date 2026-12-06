@@ -1061,6 +1061,14 @@ What was verily spoken of as the success arising from Karma (-yoga), characteriz
 <details><summary>Mahadeva Sastri</summary>
 
 The duty born with oneself, O son of Kuntî, though faulty, one ought not to abandon; for, all undertakings are surrounded with evil, as fire with smoke.
+
+It has been said that he who does the duty ordained according to his nature incurs no sin like a worm born in poison, that the duty of another brings on fear, and that he who does not know the Self cannot indeed remain even for a moment without doing action. Wherefore,
+
+Born with oneself: born with the very birth of man. Faulty: as everything is composed of the three guṇas. All undertakings: whatever the duties are; by context, one's own as well as other's duties; for, the reason here assigned is that they are all made up of the three guṇas.
+
+Though a man may perform another's duty, abandoning what is called his own duty, the duty born with himself, he is not free from fault; and another's duty brings on fear.[^ms_18_48_1] And since it is not possible for any man who does not know the Self to give up action entirely, therefore he ought not to abandon action (karma).
+
+[^ms_18_48_1]: Therefore, it is not right to do another's duty.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1080,4 +1088,15 @@ The duty born with oneself, O son of Kuntî, though faulty, one ought not to aba
 यथा ऽग्नेर्धूमांशम् अपास्य शीत-निवृत्तये अग्निः सेव्यते तथा कर्मणो दोषांशं फलाभिलाषं विहाय  
 गुणांशं सहजं कर्म चित्त-शुद्धये सेव्यं न त्याज्यम् इति भावः ।  
 क्रियमाणे कर्मणि दोषांश-परित्यागतो गुणांशः कथं संपद्यत इति तत्राह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सहजं स्वभावजं कर्म सदोषमपि न त्यजेत् । अपि-शब्दात्—दोष एवोक्तरीत्या नास्ति; सत्यपि दोषे न त्यजेदित्येतद्दर्शितम् । अन्यच्च सहजं कर्म सदोषमपीत्यनेन प्रदर्श्यते— स्वभावसिद्धं हि कर्म दुष्टमपि यस्य स्वभावसिद्धं तस्य दोषाय न भवति, यथा विषजातस्य क्रिमेः सहजं विषं न मरणाय भवतीति । यद्येवं स्थितेऽपि स्वधर्मे दोषं मत्वा परधर्ममेव बहुमन्यसे, तदा परधर्मेऽपि दोषतुल्य इत्याह— सर्वारम्भा इति । हि यस्मात् सर्वारम्भाः सर्वकर्माणि दृष्टादृष्टार्थरूपाणि धूमेनाग्निरिव दोषेण केनचिदावृता व्याताः । न हि त्रिगुणात्मके वस्तुन्यदुष्टं किंचिदस्तीति भावः ।  
+इत्थं गौणसंन्यासं निरूप्य ऽन द्वेष्ट्यकुशलं कर्मऽ इति प्रागुक्तं तत्फलभूतं विद्वत्संन्यासमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यदि पुनः सांख्यदृष्ट्या स्वधर्मे हिंसालक्षणदोषं मत्वा परधर्मं श्रेष्ठं मन्यते तर्हि सदोषत्वं परधर्मेपि तुल्यं इत्याशयेनाह । सहजमिति । स्वधर्मकारी इति शेषः । सहजं ब्राह्मणादियोनिजन्मना सह जातं सहजं सदोषमपि हिंसादिदोषेण सहवर्तमानमपि कर्म न त्यजेत् । हे कौंतेय ! हि यस्मात् कारणात् सर्वारंभाः आरभ्यंत इति आरंभाः सर्वे संपूर्णाश्च ते आरंभाः कर्माणि सर्वारंभाः दोषेण आवृताः व्याप्ताः संति । तत्र दृष्टांतमाह । सहजेन धूमेन अग्निरिवेति । प्रवृत्तिः अथवा निवृत्तिः साधनतया दोषं विना न सिद्ध्यति ।
 </details>

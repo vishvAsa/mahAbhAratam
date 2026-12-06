@@ -72,6 +72,10 @@ Sri Krsna next teaches the reason for the return to Samsara of those aspirants f
 <details><summary>Govindacharya</summary>
 
 'By attaining Me, the noble souls, who have reached supreme perfection, shall not go back to re-birth—the home of woe,—and transient.'
+
+Those who have attained Me; do not return to that impermanent condition, re-birth, the home of suffering. For they are: Mahātmas, noble-souled beings who are enlightened as to the real knowledge of My nature; those, who bear for Me such fervid love that in separatedness from Me, their very life becomes insupportable; those, whose heart and will are devoted to Me in love; those, whose Stay, I am; those, who by their meditating Me, have reached the highest perfection,—Myself.
+
+Reason is next assigned, why the attainers of fortune return, and why the attainers of God do not return.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -249,4 +253,13 @@ Page 32 of 57
 desired fruit of Jnanis is explained as माम् प्राप्ता:. That is परमपुरुषार्थरूप सिद्धि.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“All those great Souls (Mahaathma-s) who attain Me (the Supreme Lord Sri-Krishna i.e., those who reach Sri-VaikunTam), are never subjected to rebirth in any worlds, which are not eternal and full of sorrows. Such Great Souls – Mahaathma-s, have attained the highest perfection (the Supreme Lord Sriman-Narayana being their only goal).
+
+(Sri-VaikunTanaaTha, Sriman-NarayaNa with Sri-Devi, Bhu-Devi & NiiLaa-Devi)
+
+(Only those devotees who are initiated into SaraNaagathi or who became perfect in the Bhakthi-Yoga, will attain Sri-VaikunTam. Such devotees are well aware of the true nature of the Supreme Lord Sri-Krishna. They know that Lord Sriman-Narayana and His Incarnations like Sri-Lakshmi-Narasimha or Sri Rama or Sri-Krishna only can bless them with Salvation. They crave each and every moment for Lord Sri-Krishna because they are unable to live without Him and He is their only possession. Their minds are ever-attached to Lord Sri-Krishna, and they feel like a fish out of water without their Lord Sri-Krishna. Devotees feel that they own Him, as their own personal property).
 </details>

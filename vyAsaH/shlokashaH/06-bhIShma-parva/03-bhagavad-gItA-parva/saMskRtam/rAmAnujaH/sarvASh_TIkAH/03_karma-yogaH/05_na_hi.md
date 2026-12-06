@@ -156,7 +156,21 @@ Otherwise, one who engages oneself in Jnana Yoga becomes a hypocrite:
 
 <details><summary>Govindacharya</summary>
 
-‘None indeed can ever, even for an instant, remain actionless. By the matter-born guṇas,footnote{See note 1. p. 67 (the properties of matter which rule the dispositions of mankind in their several worldly avocations).} one is forced against his will, to work.’
+‘None indeed can ever, even for an instant, remain actionless. By the matter-born guṇas,[^gov_v_3_5_1] one is forced against his will, to work.’
+
+[^gov_v_3_5_1]: See note 1. p. 67 (the properties of matter which rule the dispositions of mankind in their several worldly avocations).
+
+No person who is a denizen of this world, remains even for a moment quiet, without busying himself with some one act or another.
+
+If he should ever determine to himself saying : ‘I shall do nothing,’ he will yet find himself compelled into action by the qualities of matter (with which he is bound), viz., satva, rajas and tamas,[^gov_3_5_1] whichever may get the ascendancy in response to the influences of past deeds.
+
+[^gov_3_5_1]: See note 3. p. 18.
+
+Hence by following the Karma-Yoga Course, the cumulated sins of the past must melt away, and then mastery over the qualities (Guṇas)[^gov_3_5_2] of matter is gained. The internal organ (mind) is then made pure, by which next jñāna-Yoga becomes possible.
+
+[^gov_3_5_2]: See note 1. p. 67 (the properties of matter which rule the dispositions of mankind in their several worldly avocations).
+
+Otherwise, the attempt to pursue Jñāna-Yoga alone becomes a pretence, says the verse :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -430,4 +444,9 @@ by eliminating the accumulated sins and that makes the mind pure and then it wil
 and tamas or eliminating the effects of those rajas/tamas which are राग, द्वेष etc. It is as told in  
 Ramayana, ‘इदमेवावगाहिष्ये तमसातीर्थमुत्तमम् । रमणीयं प्रसन्नाम्बु सन्मनुष्यमनोयथा’ ॥ (Valmiki tells his  
 shishya Bharadvaja). This is told here as निर्मलान्त:करणेन.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Not even a second passes for anyone without doing any work. Because, everyone is forced to do some kind of action (work), inspite of one’s intentions, by the three GuNa-s (Sathva, Rajas and Thamo guNa-s) born of Prakruthi (due to a person’s inherent Nature - vaasana-s, a result of one’s Karma-s from Millions of previous births).
 </details>

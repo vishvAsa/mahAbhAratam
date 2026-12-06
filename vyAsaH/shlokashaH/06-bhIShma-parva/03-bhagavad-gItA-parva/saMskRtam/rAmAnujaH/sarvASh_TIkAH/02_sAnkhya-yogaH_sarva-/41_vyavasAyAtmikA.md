@@ -364,7 +364,41 @@ The purport is: In performing obligatory and occasional rituals, all fruits, pri
 
 <details><summary>Govindacharya</summary>
 
-'O Kuru-nandana!,footnote{Arjuna, = Scion of the Kuru dynasty.} there is but one certain conviction of mind in this (to the cultured). But to the unsettled (or uncultured) the minds are many-branched and endless.'
+'O Kuru-nandana!,[^gov_v_2_41_1] there is but one certain conviction of mind in this (to the cultured). But to the unsettled (or uncultured) the minds are many-branched and endless.'
+
+[^gov_v_2_41_1]: Arjuna, = Scion of the Kuru dynasty.
+
+In this[^gov_2_41_1], i. e., the various methods of work prescribed in Ṣāstras, there is but one path of certainty.
+
+[^gov_2_41_1]: Arjuna, = Scion of the Kuru dynasty.
+
+Vyavasāya = niṣchaya = certainty or decision. The conviction or mind of such decisive nature is that which the moksha-aspirer has, in the works he performs. This decision indeed follows from a certain conviction as regards nature of ātmā.
+
+'Unsettled. or uncultured' is that mind which entertains ideas of fruit-breeding action. People of this latter kind need only have a simple general belief that ātmā, a something distinct from body, exists; and no more precise knowledge concerning ātmā is required in their case. Without such accurate knowledge of ātmā, they can wish for, try for, and obtain Svarga and similar fruit, so that such acquisitions do not conflict with the necessity for a definitely true knowledge of ātmā.
+
+On the other hand, the understanding of certainty is unique from its singleness of purpose and singleness of aim. All works enjoined for such a person have for their aim moksha (freedom). This is the gist: All Ṣāstras pointing in that definite direction, and such being the case, there can arise but one settled form of conviction. For the fulfilment of the one single aim, moksha, are all works enjoined for the moksha-aspirer. Hence as the main object of Ṣāstras is one, the certain understanding as regards the object of all works (karmas) can be but one, as in the case for example of all the six different rites (karmas) viz., Āgneya etc.,[^gov_2_41_2] with all their modus operandi though different, which may yet constitute into a conjoint means; for when all of them are directed towards the securing of one single fruit, the understanding thereof as regards these several acts is but one.
+
+[^gov_2_41_2]: The six Yāgas or religious Sacrifices, known as Āgneya, Aṣnī-shomīya, Upāṁṣu-yājis, Āgneyam, Aindra-sān-nāyya, aindrāgnam, constituting what is known as Darṣa-pūrṇamāsa. See note 2. below.
+
+Whereas in the case of those of unsettled minds, who engage in various acts (karmas) each intended to secure some one or the other fruit such as Svarga, sons, cattle, food etc., the understandings are endless inasmuch as the fruits are endless. Even there it is many-branched, for though such acts (or rites) as for example, Darṣa-pūrṇamāsa's[^gov_2_41_3] etc., are directed to be performed for the attainment of a definite end, yet they confer intermediate minor benefits such as a lengthened lease of life as said in:—
+
+[^gov_2_41_3]: See Yajus Saṁhitā. II-22, and other places. Darṣa is the new moon day, and Pūrṇamāsa is the full moon day. The 6 Yāgas, Āgneya &c. (vide note 1. supra) are three of them to be performed in Darṣa, and the othe[r] in Pūrṇamāsa.
+
+Hence it is stated that the understanding of the uncultured people is ‘endless and ramifying.’
+
+The purport of the whole is this: that all daily (nitya) and incidental (naimittika) rites prescribed in Ṣāstras shall be performed with the sole aim, moksha, being kept in view, though each rite, if so desired, is per se capable of giving its own specific, terminable, and intermedial reward; but all such reward, the moksha-aspirer shall reject.[^gov_2_41_4]
+
+[^gov_2_41_4]: Vide Kṛishṇa Yajus, Brāhmaṇa, 3, 5, 10, 23.
+
+As for fructiferous rites (kāmya,) even those shall be performed, in the manner prescibed for the several castes (varṇa)[^gov_2_41_5] and orders of life (āśrama),[^gov_2_41_6] and according to one's own ability;[^gov_2_41_7] but resigning their specific fruits in favour of moksha.
+
+[^gov_2_41_5]: The four varṇas are Brāhmaṇa, Kshatriya, Vaiśya and Śūdra.
+
+[^gov_2_41_6]: The four āśramas are Brahmacharya (bachelor and student), Gārhastya (married life), Vānaprastha (retired forest life) and Sanyāsa (monachic or ascetic life).
+
+[^gov_2_41_7]: Cp. Īṣa. Up°. 2:—‘Kurvanneve-ha karmāṇi &c.’
+
+The engagers in fruit-breeding rites (i. e., hungering for fruits thereof) are now condemned :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -959,4 +993,11 @@ Manusmruti – ‘तद्धि कुर्वन् यथाशक्ति
 observation is that when a मुमुक्षु does काम्यकर्म which is ordained for his वर्ण  
 and आश्रम as मोक्षसाधन only, then even if there are some defects in what  
 he does, there is no दोष.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (Kuru-Nandhana, a descendent of the Kuru-vamSa) In the practice of Karma-Yoga, the resolute (properly cultivated) mind is one-pointed in attaining Liberation and the irresolute mind (the uncultivated mind that strays away for other results as Karma-Phalam) is many branched and endless (will not get Liberation).
+
+(Doing the Nithya and Naimiththika karma-s, obligatory duties that are ordained and the occasional karma-s, are to be done without any expectations of Karma-Phalam, with a firm mind-set that the performance of these karma-s is a means to attain Liberation. But, the desire motivated yajna-s like – Agneya, DharSa-puurNamaasa, PuthreshTi, etc.., expecting heaven, wealth, children etc…, will only lead to repeated rebirths).
 </details>

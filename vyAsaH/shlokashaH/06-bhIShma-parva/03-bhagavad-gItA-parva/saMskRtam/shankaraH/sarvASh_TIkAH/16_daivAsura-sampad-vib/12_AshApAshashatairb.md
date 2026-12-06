@@ -107,6 +107,8 @@ Their intentions, too, are of this kind:
 <details><summary>Mahadeva Sastri</summary>
 
 Bound by hundreds of bands of hope, given over to lust and wrath, they strive to secure by unjust means hoards of wealth for sensual enjoyment.
+
+They are attracted here and there, bound by a hundred bands of false hopes. They secure wealth for sensual enjoyment, not for (performing acts of) dharma. By unjust means: by robbing other men's wealth.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -127,4 +129,15 @@ Bound by hundreds of bands of hope, given over to lust and wrath, they strive to
 ते काम-क्रोध-परायणा भूत्वा, कामित-विषय-भोगार्थं  
 काम-भोग-प्रयोजनाय न धर्मार्थम्, अन्यायेन चौर्यादिना ऽर्थानां संचयान्नाशीनीहन्ते इच्छन्ति ।  
 तेषां मनोर् अज्य-प्रभावतो नरकप्राप्तिं प्रकटयति—इदमिति चतुर्भिः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+स्वेष्टपरानिष्टाभिलाषरूपौ कामक्रोधौ, तावेव परमयनं येषां ते कामक्रोधपरायणास्तद्दशाः, अत एव आशापाशानां शतैः समूहैर्बद्धा इतस्तत आकृष्यमाणाः कामभोगार्थम् अन्यायेन चौर्यवञ्चनादिना अर्थसंचयान्धनराशीनीहन्ते ।  
+ऽकामक्रोधपरायणाःऽ इत्यनेन कामक्रोधपारवश्यमुक्तम्। तत्र कामपारवश्यं विवृणोति—
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+आश्रोति । पाश इव पाशः । बद्धा आकृष्यमाणाः । कामक्रोधौ परमयनं येषां ते कामक्रोधपरायणाः, कामक्रोधवशा इत्यर्थः । ईहन्त आर्जयन्ति कामभोगप्रयोजनार्थमन्यायेनशास्त्रविहितोपायैरर्थसञ्चयान्द्रव्यसञ्चयान् ।
 </details>

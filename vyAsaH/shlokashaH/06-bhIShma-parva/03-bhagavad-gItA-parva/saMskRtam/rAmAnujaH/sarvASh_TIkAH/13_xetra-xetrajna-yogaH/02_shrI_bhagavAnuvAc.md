@@ -257,7 +257,58 @@ Sri Krsna thus declares later on: 'When in identiciation with the Gunas he depar
 
 <details><summary>Govindacharya</summary>
 
-‘Know Me, also, Bhārata! the Kshetrajña in all the Kshetras. I deem that is knowledge,—the knowledge of Kshetra and the Kshetrajña.’
+‘Matter,—germ and patent; Soul,—bound and free; all's Lord;  
+Work; Mind; Love; such Discourse, Last Division doth afford’.  
+Śrī yogī S. Pārthasārathi Aiyangār.
 
-' . . . . . , and ahaṅkāra; thus constituting My eight-fold differentiated Nature (prakṛiti=matter)' (Gi,: VII-
+Of (1) Matter-stuff, of (2) Soul, and (3) How to find the Soul, (4) How Soul is bound, (5) its lib'ration, is Thirteenth's goal.
+
+IN the First Division comprising the First Six Lectures (Psychocrasy), it was shown that there were two Paths, viz., Karma-Yoga and Jñāna-Yoga by which an aspirant can achieve actual soul-realization.
+
+It was also shown that such soul-realization or soul-cognition is ancillary (or stepping-stone) to God-Love known as Bhakti, or the Means by which to reach the Supreme Goal, viz: the Blessed Lord Vāsudeva, Who is Parabrahma.
+
+Next, in the Middle Division, (comprising the Six Lectures, Seven to Twelve, or Theocrasy), the Path of Bhakti or Bhakti-Yoga was propounded,—Bhakti or God-Love, intense and one-pointed, preceded by a true knowledge of the Blessed Lord, and His glory-full Greatness,—the Lord, the aspirant's Exalted End.
+
+It was also shown (in the Middle Division) that Bhakti-Yoga constitutes the Means (also) by which those, ambitious of acquiring wealth (aiṣvarya) and those aspiring for mere soul-enjoyment (kaivalya), can gain their respective desires.
+
+And now in the present (and last) Division, comprising the Third Six Lectures (or Theo-Philosophy, XIII-XVIII.) the topics propounded in the First Two Divisions will be further examined, grouped under the heads of: matter and spirit (prakṛiti-purusha), their union constituting the manifested Kosmos, the nature of Īṣvara (God), the nature of (the Paths, or Means of Salvation) Karma (works), of Jñāna (knowledge), and of Bhakti (Love or Devotion), and how to acquire (and practise) these several Methods.
+
+Of this Third Division, the Thirteenth Lecture undertakes to discuss the following points:
+
+(1). The nature of body (matter) and soul;
+
+(2). The examination into the nature of body (matter);
+
+(3). The means by which to realize the soul (chit) in distinction from body (matter or achit);
+
+(4). The examination into the nature of soul as discriminated from body (matter);
+
+(5). The cause of such distinctive soul's association with matter and,
+
+(6). How the soul per se, may be meditated on.
+
+The Blessed Lord continued:
+
+This, the body: That, in correlated connection with which, the experiencer,-soul,-thinks, 'I am Deva,' 'I am man', 'I am corpulent', 'I am slender' etc; that which is distinct from the experiencing soul; and that which the wise who know what bodies are, assert as the field (kshetra)[^gov_13_2_1] for soul's enjoyment.
+
+[^gov_13_2_1]: Kshetra = matter, body, habitat, field, place or that which is enjoyed. = Capacity, the container.
+
+And him—who knows it (body) as composed of members (or parts i. e., divisible), or it, as an aggregated whole; who knows it in the manner of the statement: 'I know this (the body)'; who is thus the cognizer as contradistinguished from the cognized (or cognoscible) which he cognizes—the wise who know what soul is, assert as the 'knower of the field' (kshetra-jña.)[^gov_13_2_2]
+
+[^gov_13_2_2]: Kshetrajñā is the soul, the knower, the conscious dweller or he who enjoys the field (Kshetra) = Informer, the contained.
+
+It may be said that when cognition arises of objects like a pot etc, external to (ones' own) body, the cognition is of the form 'I who am Deva, or I who am man, cognize the pot etc.' implying that the cognizer is the cognizer, the soul, as correlated to an inseparable body (not I, the soul, independently of body). Admitted, but still when the soul has experience of its own body, the experience of the body itself is similar to the cognition of a pot, for, 'I cognize the pot' is equivalent to 'I cognize the body'; hence like the pot, does the body exactly stand in the place of cognized objects, external to a cognizing soul. Hence, as from a cognized pot, so from the cognized body also, the cognizer—the kshetra-jña,— is a distinct entity.
+
+To assert, however, the indiscerptible attributive character of the body to the soul, in accordance with the Law of Co-existence of Subject and Attribute (sāmānādhīkaraṇya) stands to reason in the same manner that a class—like cattle, a generic term—is an inseparable attribute (or common term) of every particular individual, say a cow or bull, falling under that generic term viz: the class, cattle.
+
+Inasmuch as the singularly unique nature of the cognizer (soul) precludes perceivability by any of the senses, the eye etc; and is only conceivable by the mind after the latter's subjection to the process of Yoga (or the practice of introspection developing the sense of intuition in the mind), the ignorant—ignorant by reason of the mere propinquity of matter—misconceive that the mere bodily configuration is itself the cognizer (soul). Thus declares a future stanza:
+
+‘The unenlightened perceive not (him) the guṇa-linked, the quitter, the dweller, the enjoyer; but they perceive, —the wisdom-eyed.’ (Gī: XV-10)
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “O Kauntheya! (Kunthi’s son, Arjuna), the learned scholars say this body is called the Kshethra (Field, where the Soul experiences the Karma-Phalam. But the experiencing Self and body are altogether different) and he who knows it is called Kshethrajna (knower of the Field - Kshethra).
+
+(The most important aspect to be understood in spiritual life is that the body is not the Self. When we say; I am a child, I am a grown-up, I am an old person, that I, the Self is not changing and it is the body which changes from a child to a grown-up to an old person).
 </details>

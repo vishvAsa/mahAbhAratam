@@ -140,7 +140,19 @@ And they contend thus: 'What else can exist without mutual causation;' i.e., exc
 
 <details><summary>Govindacharya</summary>
 
-'Say they : "the Universe is unreal, without prop, footnote{Dakshasmriti: 'Sandhyā-hīno2 ṣuchir nityam &c.} without Lord; and what else is it but the product of mutual union, (of male and female) having lust for (its) cause?"
+'Say they : "the Universe is unreal, without prop,[^gov_v_16_8_1] without Lord; and what else is it but the product of mutual union, (of male and female) having lust for (its) cause?"
+
+[^gov_v_16_8_1]: Dakshasmriti: 'Sandhyā-hīno2 ṣuchir nityam &c.
+
+Asatyam = Unreal, or that which is not an effect sprung from Brahm Who is Truth:
+
+Apratishṭham = Without prop i. e., not having Brahm for its (Universe's) rest or prop. Says an authority: 'This Universe is borne on the head of the Serpent-King, the Universe (in its turn) supporting the chain of spheres along with (their denizens) men, demons, and gods.'[^gov_16_8_1]
+
+[^gov_16_8_1]: Vish: Pur: II-5-27: 'Ten-eyam nāga-varyeṇa, śirasā vidhṛitā mahī.'
+
+Anīśvaram = Without a Lord or God-less; i. e., they say that this universe is not under the Government of a God—Myself—Who is Infallible-willed, Supreme Brahm, Lord of all etc., as declared for example in:—'I am the Origin of all; from Me operates everything' etc., (Gī: X-8).
+
+They also prate thus: "Do we find it (Universe) anything more then the product of the mutual union of male and female sexes—the products known as man, beast etc? It is quite evident that it is no more than this, and that lust (or sexual passion) is the only cause."
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -660,4 +672,11 @@ those of aasura svabhavas and that is how bhashya explains – योषित�
 every creation here happens only due to union of male and female beings. So everything has kaama only as the cause is the bhaava. Kaama is the cause means being under the control of excess passion. This also shows that to those of aasura svabhaava, only pratyaksha pramaana is valid like the chaarvaaka school.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such demoniac people always proclaim that the universe is without any Truth, without any scriptural foundation and without any Supreme-Authority - Iiswara. They propagate that this world is from male-female-union and has only lust for its cause.
+
+(Demoniac people do not understand that the Supreme Lord Sriman-Narayana is the Truth and that He is the Foundation for all the Universes. Also, they do not realize the Vishnu-Puraana saying – theneyam Naaga-varyeNa, SirasaaviDhruthaa Mahii …. - that this earth is supported on the Thousand-Hoods of that great Anantha, and supports all the worlds, with all the beings – men, gods etc..,. Also, Bhagavadh-Gita clearly says in 10-8 that Lord Sri-Krishna is the origin of all the Universes and everything comes from Him only. Many Scriptures like Chaandhogya-Upanishat-3-14-1 says that: “ सर्वं खल्व् इदं ब्रह्म तज्जलान् इति शान्त उपासीत ।… “. Also Taiththiriiya-Upanishat declares in 2-1-1: “… सत्यं ज्ञानम् अनन्तं ब्रह्म । यो वेद निहितं गुहायां परमे व्योमन् । … “).
 </details>

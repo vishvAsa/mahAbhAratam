@@ -35,9 +35,37 @@ title = "51 कर्मजम् बुद्धियुक्ता"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Endowed with wisdom, giving up the fruit resulting from action, attaining self-realization, and freed from the bondage of birth, verily, they go to that abode which is free from evil.
+
+How actions turn out to be means to Liberation is being stated : Endowed etc. They who giving up the fruit resulting from action, do work merely for the sake of worshipping the Lord, they attaining self-realization, knowledge and being freed from the bondage of birth, go to that abode of Vishnu known as Liberation, which is free from evil, all troubles.
 </details>
 
 <details><summary>Telang</summary>
 
 The wise who have obtained devotion cast off the fruit of action; and released from the shackles of (repeated)births, repair to that seat where there is no unhappiness.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(2.51–52)*
+
+Devotion is only cleverness in action. The wise, possessed of devotion, cast off the fruit born of action, and freed from the obligation of (repeated) birth, attain to that region where there is no unhappiness. When thy mind shall have crossed the maze of delusion, then shalt thou attain to an indifference as regards the hearable and the heard.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The wise, possessed of this evenness of mind, abandoning the fruits of their actions, freed for ever from the fetters of birth, go to that state which is beyond all evil.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Sages, united to the Pure Reason[^44],
+
+renounce the fruit which action yieldeth, and,liberated from the bonds of birth, they go tothe blissful seat.(51)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The Sages, united to the Pure Reason, renounce the fruit which action yieldeth, and, liberated from the bonds of birth, they go to the blissful seat. (51)
+
+**कर्मजं** action-born; **बुद्धियुक्ताः** united to Buddhi (see 50); **हि** indeed; **फलं** the fruit; **त्यक्त्वा** having abandoned; **मनीषिणः** the wise; **जन्मबंधविनिर्मुक्ताः = जन्मनः बंधात् विनिर्मुक्ताः** of birth, from the bondage, freed; **पदं** the abode; **गच्छंति**go; **अनामयं** painless.
 </details>

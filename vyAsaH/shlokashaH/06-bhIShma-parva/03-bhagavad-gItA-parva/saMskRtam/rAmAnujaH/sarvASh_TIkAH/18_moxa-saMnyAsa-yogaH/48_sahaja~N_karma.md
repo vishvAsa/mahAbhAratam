@@ -81,4 +81,15 @@ But still there is this difference: Karma Yoga is easy and does not involve negl
 <details><summary>Govindacharya</summary>
 
 'Let natural duty, Kaunteya!, though faulty, be not forsaken. Verily all endeavours are in faults svathed, like fire in smoke.'
+
+By showing that thus Karma-Path is better, the doctrine promulgated in the Third Lecture is now (corroboratively) noticed :
+
+Hence as act comes natural, easy of execution, and is beset with no dangers, let it be done though it be faulty and painful. The import is: 'Let even he who is competent for Jñāna-Yoga, follow the Path of Karma-Yoga. Endeavours, be they of Karma-Yoga or of Jñāna-Yoga, are all indeed surrounded with faults and pain. The difference however consists in that Karma-Yoga is easy and not beset with dangers, and Jñāna-Yoga is the reverse (in these respects).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Arjuna, Kunthi’s son) One should never relinquish (abandon) one’s own duties, even if they are not so perfect. Because, in the beginning, all endeavors are enveloped by mistakes, just as fire is enveloped by smoke.
+
+(Karma-Yoga is still advisable for everyone to practice, even if some people are capable of practicing Jnaana-Yoga, because imperfections like pain and negligence are normal to everyone, be it in Karma-Yoga or Jnaana-Yoga. Mahaathma-s like King Janaka practiced Karma-Yoga, even though they were well qualified to practice Jnaana-Yoga).
 </details>

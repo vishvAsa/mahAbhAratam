@@ -95,6 +95,22 @@ Moreover:
 <details><summary>Govindacharya</summary>
 
 'The Non-divine know not (the ways of) 'activity' or of 'passivity;' 'Neither cleanliness, nor holy conduct, nor truth is found in them.'
+
+Pravṛitti = Activity or 'Effort,' or engaging in Veda-enjoined Dharma, for securing (material) prosperity (power, riches, svarga, siddhis etc.)[^gov_16_7_1]
+
+[^gov_16_7_1]: For a full description of what the two Paths of Pravṛitti and Nivṛitti are, consult Bhāg: VII-15, 47 to 57. Also Mahābhā, Ṣānti Parva, Moksha Dharma, Ch: 217; Bh: Gī: VIII-23 to 25, refers to the destination to which these Paths lead.
+
+Nivṛitti = Passivity (or cessation from pravṛitti) or engaging in such Veda-enjoined Dharma as leads to moksha (spiritual beatitude). (Nivṛitti is literally retire-ment, or giving up all desires for material happiness, thus contrasting with pravṛitti).[^gov_16_7_2]
+
+[^gov_16_7_2]: For a full description of what the two Paths of Pravṛitti and Nivṛitti are, consult Bhāg: VII-15, 47 to 57. Also Mahābhā, Ṣānti Parva, Moksha Dharma, Ch: 217; Bh: Gī: VIII-23 to 25, refers to the destination to which these Paths lead.
+
+The Non-divine (Āsura) do not understand these ways. Ṣuacham = Cleanliness of heart inside and of person outside, so as to be fit for performing Veda-bid works.
+
+Āchāraḥ = Good or holy conduct, such as the perform-ance of Twilight-Prayers (=sandhyā-vandana) etc., by which ṣaucha would be produced, as declared in :
+
+Satyam = The utterance of that which is in conformity with fact.
+
+These qualities are not to be found in the Non-divine natures.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -359,4 +375,11 @@ Due to absence of आत्मगुणs, they do not have internal purity as we
 सन्ध्याहीन: अशुचि: - This applies to all the nitya karmas. Those who do not perform nityakarmas do  
 
 not have the purity needed as per shastra for any vaidika karma is the bhaava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“People with demoniac nature do not know either Karma (desire-driven actions that lead to endless cycles of rebirths) or renunciation (nishkaama-karma - actions that lead to Liberation from the endless cycles of Births-&-Deaths). Such people do not even understand how to observe cleanliness (physical and spiritual), nor right conduct (not performing ordained duties, mandated by scriptures) nor will they adhere to Sathyam.
+
+(in this context, the proclamation from Daksha-Smrithi-2-19, is very significant – sanDhyaa-hiino aSuchi: nithyam-anarha: sarva karmasu - one who is qualified, but does not offer the twilight prayers, is always unholy and unfit for any religious rites).
 </details>

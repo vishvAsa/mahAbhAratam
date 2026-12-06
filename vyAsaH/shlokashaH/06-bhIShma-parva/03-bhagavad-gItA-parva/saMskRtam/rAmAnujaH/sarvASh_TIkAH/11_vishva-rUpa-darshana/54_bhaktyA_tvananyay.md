@@ -126,4 +126,23 @@ So describes a Sruti passage: 'This Self cannot be obtained by instruction, nor 
 <details><summary>Govindacharya</summary>
 
 By Bhakti alone, Arjuna!—exclusive—am I possible to be thus—in essence—seen and known and penetrable, Parantapa!.
+
+By Vedas, includes teaching the Vedas, inculcating their sense, learning (by rote), hearing, meditating etc.
+
+Sacrifices=oblating in fire etc., (agnihotra), and performing the great ritualistic Sacrifices (yāga):
+
+Devoid of Love (Bhakti) to Me, none of these, almsgivings, or rigid austerities etc., are independently, of any avail to disclose Me as My true Self. But by Love (Bhakti) exclusive, I am easy to be known in the manner that Śāstras promulgate Me; I am easy to be seen as I, in essence, am; and I am easy to be penetrable, in essence. (=Divine Communion=the actual blessed experience of the soul in God-fellowship).
+
+So chants the Śruti:
+
+‘Not by deliberation is this Ātma reachable, nor by concentration, nor by much hearing (learning), but is reachd by him whom He may elect; to whom He may (choose to) reveal His Essence’.[^gov_11_54_1]
+
+[^gov_11_54_1]: Kath: Up°: II-23., ‘Nāāyam ātmā pravachanena labhyo’ &c.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Paranthapa! (Arjuna, a scorcher of his enemies), only with single-minded devotion (like Pathivratha-Bhakthi – absolute dedication practiced only for the pure love of Bhagavaan Sri-Krishna, with no expectations of any benefits as returns), it is possible to truly know Me (in actuality), to see Me and to enter into Me, in this Divine form.
+
+(All the SRuthi texts are unequivocally saying that the Supreme Lord Sriman-Narayana cannot be obtained either by study of the Scriptures, or by one’s intellect or by listening. Whom-so-ever the Supreme Lord Sriman-Narayana chooses, that person alone can see Him and He reveals Himself to such devotees, as given in Mundaka-Upanishat 3-2-3: “नायम् आत्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन । यम् एवैष वृणुते तेन लभ्यस् तस्यैष आत्मा विवृणुते तनूं स्वाम् ॥“).
 </details>

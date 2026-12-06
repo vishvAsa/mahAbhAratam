@@ -260,6 +260,10 @@ Thus, 'he who knows Me in reality becomes omniscient.' This is the idea. Therefo
 <details><summary>Mahadeva Sastri</summary>
 
 I shall fully teach thee this knowledge combined with experience, which being known, nothing more besides here remains to be known.
+
+And this knowledge concerning Me, as borne out by My own experience, I shall relate to thee in full.—In the latter portion of the verse the Lord extols the knowledge which is going to be taught, with a view to prepare the hearer to follow it.—Nothing more; no other means to a human end. He who knows Me in truth becomes omniscient. Thus the knowledge is productive of great results and is therefore very hard to obtain.
+
+How?—Listen:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -294,4 +298,20 @@ I shall fully teach thee this knowledge combined with experience, which being kn
 तेनैव कृतार्थो भविष्य-सीत्यर्थः ।  
 श्रुत्य्-आचार्य-मुखतो यथाविधि ज्ञातं ज्ञानम्, तद् एव पुनर् अनुभवारूढं विज्ञानम्, तत्-सहितम् इदं तत्-पद-लक्ष्य-गोचरं मत्-स्वरूप-ज्ञानं ते तुभ्यं वक्ष्यामि ।  
 त्वद्-विषयक-ज्ञानं किमतिदुर्लभम् इति तत्राह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम् श्रोतुरभिमुखीकरणाय विवक्षितं तज्ज्ञानं स्तौति— ज्ञानमिति । व्याख्या अहं वासुदेवः कृष्णः इदं पूर्वश्लोकनिर्दिष्टम्, स्वविषयकं ज्ञानम् शास्त्रजन्यम्, सविज्ञानम् स्वानुभवसहितम् । ते तुभ्यम् । अशेषतः
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+ऽ सविज्ञानमपरोक्षानुभवसहितम् इदं ज्ञानं शास्त्रसिद्धं ते तुभ्यमशेषतः साकल्येन अहं वक्ष्यामि, यज्ज्ञानं ज्ञात्वा स्थितस्य इह भूयः पुनः अन्यज्ज्ञातव्यं किमपि नावशिष्यते, ऽसर्वमिदं विज्ञातं भवतिऽ इति ब्रह्मस्वरूपाभिज्ञस्य सर्वज्ञतया ज्ञातव्यार्थाभावात्तत एव कृतार्थो भविष्यतीति भावः ।  
+न केवलं विशिष्टफलकत्वादेव ज्ञानस्य माहात्म्यम्, किं त्वतिदुर्लभत्वादपीत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+श्रीः । यद्योगजन्यं विज्ञानं स्फोटयन् करुणानिधिः।कृतार्थं कृतवान् भक्तं स कृष्णः शरणं मम ।
 </details>

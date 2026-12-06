@@ -35,9 +35,33 @@ title = "25 अनुबन्धङ् क्षयम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That action which is undertaken through delusion, without regard to consequence, loss, hurtfulness and capacity, is declared to be Tāmasika.
+
+Tāmasika action is being described: That action etc. That action which is undertaken through mere delusion, without regard to, without considering, consequence, lit., that which follows, i.e., the good or evil that would come in its wake; loss, expenditure of wealth; hurtfulness, injury to others; and capacity, one's own strength, is declared to be Tāmasika.
 </details>
 
 <details><summary>Telang</summary>
 
 The action is called dark, which is commenced through delusion, without regard to consequences, loss, injury, or strength.
+</details>
+
+<details><summary>Ganguli</summary>
+
+That action which is undertaken from delusion, without regard to consequences, loss, injury (to others), and (one's own) power also, is said to be of the quality of passion.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That action is declared to be Tâmasika which is undertaken through delusion, without heed to the consequence, loss (of power and wealth), injury (to others) and (one's own) ability.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The action undertaken from delusion, with-out regard to capacity and consequencesloss and injury to others--that is declared to be dark,(25)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The action undertaken from delusion, without regard to capacity and to consequences—loss and injury to others—that is declared to be dark. (25)
+
+** अनुबंधं** consequence; **क्षयं** loss; **हिंसाम्** injury ,**अनपेक्ष्य** without regarding; **च** and; **पौरुषं** exertion; **मोहात्** from delusion; **भारभ्यते** is begun; **कर्म** action; **यत्** which; **तत्** that; **तामसं** tâmasic; **उच्यते** is called.
 </details>

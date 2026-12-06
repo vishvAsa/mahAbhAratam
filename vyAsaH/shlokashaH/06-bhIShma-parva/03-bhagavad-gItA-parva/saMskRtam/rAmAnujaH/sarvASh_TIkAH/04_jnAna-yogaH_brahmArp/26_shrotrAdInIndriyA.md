@@ -62,9 +62,15 @@ Other Yogins endeavour to prevent the attachment of the senses to sound and othe
 
 <details><summary>Govindacharya</summary>
 
-25½. 'Others sacrifice the senses: hearing etc., into the Saṃyamafootnote{Saṃyama is restraining or controlling. It is allegorised as fire, because the function of the sense is burnt up by it. Each sense requires a fire. Hence in the plural 'fires,'}-fires.'
+25½. 'Others sacrifice the senses: hearing etc., into the Saṃyama[^gov_v_4_26_1]-fires.'
+
+[^gov_v_4_26_1]: Saṃyama is restraining or controlling. It is allegorised as fire, because the function of the sense is burnt up by it. Each sense requires a fire. Hence in the plural 'fires,'
 
 'Others sacrifice the sense-objects: sound etc, into the sense-fires.'
+
+I. e., Others engage in endeavours to control the senses.
+
+Other (karma)-yogīs strive to appease the appetites which the senses feel towards gratifying themselves by coming in contact with their respective objects.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -145,4 +151,9 @@ havis is offered in homa, it gets destroyed. Similarly destroying the contact wi
 objects or their effects, it is mainly about those which are prohibited and with respect to those
 
 which are not against dharma (धर्म-अविरुद्ध), not being too involved.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Others (Karma-Yogi-s) offer the sense-organs (Skin, eyes, ears, tongue, nose – thvak, chakshu, Srothra, jihva, ghraaNa-s) as an offering in the fire of sense-control. Some others offer as an offering all sense-objects (such as sound, touch, sight, taste, smell – Sabdha, sparSa, ruupa, rasa, ganDha-s) into the fires of their sense-organs (only to get rid of any and all attachment to all the sense-objects by all the sense-organs).
 </details>

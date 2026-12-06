@@ -35,9 +35,43 @@ title = "03 मम योनिर्महद्ब्रह्म"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The great Nature is My womb; in that I place the germ, and from that, O descendant of Bharata, is the origin of all beings.
+
+Thus making the listener attentive to what is going to be taught by praising it, the Lord declares the import of the teaching, viz., that the emergence of all beings from Prakriti and Purusha is subservient to the Lord and not independent of Him. The great Nature etc. Great, because it is not limited by time and space, (Brahma)[^sr1], literally, the cause of the expansion (evolution) of its effects, i.e., Nature (Prakriti). That great Nature is My womb, which I, the supreme Lord, impregnate. In that I place the germ, infuse the reflection of My intelligence, which is the cause of the evolution of the cosmos. At the time of creation I unite with a body suitable for enjoyment of the Kshetrajna, who during the period of dissolution was resolved in Me, endowed with the impressions of ignorance (nescience), desire and action. And from that impregnation is the origin, creation, of all beings, Brahmā and others.
+
+[^sr1]: Derived from a root meaning 'to expand'.
 </details>
 
 <details><summary>Telang</summary>
 
 The great Brahman is a womb for me, in which I cast the seed. From that, O descendant of Bharata! is the birth of all things.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+My womb is the great Prakriti; in that I place the germ; from thence, O descendant of Bharata, is the birth of all beings.
+
+> *Note:* Brahma: This word is derived from Brimh, 'to expand,' and means here the vast seed or womb (the Prakriti) out of which the cosmos is evolved or expanded.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(14.3–4)*
+
+This Universe the womb is where I plant  
+Seed of all lives! Thence, Prince of India, comes  
+Birth to all beings! Whoso, Kunti's Son!  
+Mothers each mortal form, Brahma conceives,  
+And I am He that fathers, sending seed!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+My womb is the great ETERNAL; in that I place the germ; thence cometh the birth of all beings,O Bhârata.(3)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+My womb is the great ETERNAL; in that I place the germ; thence cometh the birth of all beings, O Bhârata.(3)
+
+**मम** my; **योनिः** womb; **महद्ब्रह्म** the great Brahman; **तस्मिन्** in this; **गर्भे**the germ; **दधामि** place; **अहं I**; **संभवः** the birth; **सर्वभूतानाम्** of all beings; **ततः** thence; **भवति** becomes; **भारत** O Bhârata.
 </details>

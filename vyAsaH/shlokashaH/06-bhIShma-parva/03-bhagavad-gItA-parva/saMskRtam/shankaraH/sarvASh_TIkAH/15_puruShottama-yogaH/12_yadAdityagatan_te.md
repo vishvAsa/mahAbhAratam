@@ -237,6 +237,16 @@ Further,
 <details><summary>Mahadeva Sastri</summary>
 
 That light which residing in the sun illumines the whole world, that which is in the moon and in the fire, that light do thou know to be Mine.
+
+That Goal (the Supreme Self) which even such luminaries as fire and sun, the illuminators of all, do not illumine; which having reached, the seekers of moksha never return towards samsâra; of which the Jîvas (individual souls) are only parts manifesting themselves in conformity to the upâdhis, as the âkâsa (space) in a jar is but a portion of the all-pervading âkâsa,—with a view to show that that Goal is the essence of all and the real basis (i. e., object) of all experience, the Lord proceeds in the next four verses to give a brief summary of His manifestations.
+
+Light: splendour. Mine: Vishnu's.
+
+Or, 'light' may be understood to mean the light of consciousness (chaitanya).
+
+(Objection):—The light of consciousness exists in all alike, in the moving and unmoving objects: then why this qualification of light as 'residing in the sun,' etc.?
+
+(Answer):—This objection does not apply here; for, the qualification may be explained on the ground that the better manifestation (of consciousness in the sun, etc.) is due to a higher proportion of Sattva. In the sun and other bodies (mentioned here) the Sattva is very brilliant and luminous; wherefore it is in them that the light of consciousness is better manifested. Hence the qualification; not that the light is a specific attribute of those bodies only. To illustrate it by an example from ordinary experience: A man's face is not reflected in a wall, in a piece of wood or the like; but the same face is reflected in a mirror in a greater or less degree of clearness, according as the mirror is more or less transparent.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -263,4 +273,16 @@ That light which residing in the sun illumines the whole world, that which is in
 यथा दर्पण-कुड्यादौ पार्थिवत्वेन समे ऽपि दर्पणस्य स्वच्छत्वेन तत्र सौरं तेजः स्फुटम् अवगम्यते,  
 न तथा कुड्यादौ, तेन न च सौर-तेजसः सर्व-समप्रकाशकत्व-व्याहतिस्तद्वद् इत्य्-अर्थः ।  
 इतश् च प्रकृत-पदस्य सार्वात्म्यं स्फोरयति—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्याख्या—तद् धामरूपं तेजोरूपं यथोक्तं वैष्णवं पदम् सूर्य आदित्यो न भासयते न प्रकाशयति । न शशाङ्कः चन्द्रमाः न प्रकाशयति, न पावकोऽग्निः (अपि) न प्रकाशयति, तथा च श्रुतिः—ऽन तत्र सूर्यो भाति न चन्द्रतारकम् नेमा विद्युतो भान्ति कुतोऽयमग्निः ? तमेव भान्तमनु भाति सर्वम् तस्य भासा सर्वमिदं विभाति ॥ऽ इति ! यद धाम वैष्णवं पदं गत्वा प्राप्य विद्वांसस्ततो न निवर्तन्ते न आवर्तन्ते संसाराय । तद् धाम परमानन्दबोधरूपं सच्चिदानन्दात्मकं मम विष्णोः परमं प्रकृष्टं निरतिशयं स्वरूपम् अस्तीति शेषः ।  
+अवतरणम्—तद्धामगतानां नास्ति निवृत्तिरित्यत्र कारणं शृणु— ममेति ।  
+व्याख्या—जीवलोके जीवानां लोके संसारे जीवभूतः ऽकर्ता भोक्ताऽ इति प्रसिद्धः ममैव परमात्मनः एव सनातनः शाश्वतः, अंशो भागोऽवयव एकदेशः, अस्तीति शेषः । अत्र भाष्यम्—“यथाजलसूर्य्यकः सूर्यांशो जलनिमित्तापाये सूर्यमेव गत्वा न निवर्तते । तथा अयमपि अंशस्तेनैव आत्मना संगच्छति एवमेव । यथा वा घटाद्युपाधिपरिच्छिन्नो घटाद्याकाश आकाशांशः सन् घटादिनिमित्तापाये आकाशं प्राप्य न निवर्तते इत्येवम् । अत उपपन्नमुक्तं यद् गत्वा न निवर्तन्ते इति । ननु निरवयवस्य परमात्मनः कुतोऽवयव एकदेशोऽंश इति ? सावयवत्वे च विनाशप्रसङ्गोऽवयवविभागात् । नैष दोषः । अविद्याकृतोपाधिपरिच्छिन्न एकदेशोऽंश इव कल्पितो यतः । दर्शितश्चाऽयमर्थः क्षेत्राध्याये विस्तरशः ।” इति । अत्रानन्दगिरीये—ऽप्रतिबिम्बपक्षमादाय दृष्टान्तो यथेति । अवच्छेदपक्षमाश्रित्य दृष्टान्तान्तरम्-यथावेति । परस्य निरवयवत्वात् तदेकदेशत्वं जीवस्य अयुक्तमिति शङ्कते नन्विति । तस्य निरवयत्वं साधयति सावयवत्त्वे चेति । वस्तुतो निरंशस्यापि परस्य कल्पनया जीवोऽशो भविष्यति इति परिहरति-नैष दोष इति । वस्तुतस्तु जीवस्य नांशत्वं परमात्मनस्तावन्मात्रताया दर्शितत्वादित्याह दर्शितअवतरणम्-कस्मिन् काले कर्षतीत्युच्यते--शरीरमिति । व्याख्या--यच्चापि यदा चापि, ऽईश्वरो जीवो देहादिसंघातस्वामी, उत्क्रामति (शरीरं त्यजति), तदा कर्षतीति श्लोकस्य द्वितीयपादोऽर्थवशात् प्राथम्येन संबध्यते ।ऽ इति भाष्यम् । यद् यदा च शरीरं पूर्वस्माच्छरीराच्छरीरान्तरम्, अवाप्नोति प्राप्नोति तदा चापि एतानि मनः षष्ठानीन्द्रियाणि, वायुः पवनः, आशयात् पुष्पादैर्गन्धान् इव गृहीत्वा आदाय संयाति सम्यग् गच्छति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अनंतत्वेन निरवयत्वेन तत् पद इदं तत् इति निर्देष्टुं अशक्यत्वात् कार्येण कारणं प्रत्यक्षानुमेयं इति न्यायं अनुस्मृत्य कार्यद्वारा दर्शयति । यदादित्यमिति । यत् प्रसिद्धं आदित्यगतं आदित्ये सूर्ये गतं प्राप्तं आदित्यगतं सूर्यमंडलांतर्वर्त्ति तेजः प्रकाशनसामर्थ्यं अखिलं समस्तं जगत् स्थावरंजंगमात्मकं भासयते प्रकाशयति । किंच चंद्रमसि निशाकरे चंद्रे यत् प्रकाशकरं तेजः चंद्रमंडलांतर्वर्त्ति अस्ति किंच अग्नौ हुतवहे पावके यत् प्रकाशकरं तेजः दाहकशक्तिः अस्ति । हे अर्जुन! त्वं तत् कार्यावभासकं तेजः सूर्यचंद्राभिगतं तेजः मामकं मम इदं मामकं विद्धि जानीहि । दीपादौ महाभूततेजोवत् तेजः धातुं विनापि सूर्यादीन् प्रकाशयति तत्तेजः सर्वावभासकं तत्पदं मदीयं स्वरूपं जानीही-
 </details>

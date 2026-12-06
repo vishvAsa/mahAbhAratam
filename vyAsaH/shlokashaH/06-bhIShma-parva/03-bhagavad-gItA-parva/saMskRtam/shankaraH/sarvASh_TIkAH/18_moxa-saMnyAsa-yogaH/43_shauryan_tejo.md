@@ -101,6 +101,8 @@ title = "43 शौर्यन् तेजो"
 <details><summary>Mahadeva Sastri</summary>
 
 Bravery, boldness, fortitude, promptness, not flying from battle, generosity and lordliness are the duties of the Kshatriyas, born of nature.
+
+Fortitude: that by which upheld one is not subject to depression under any circumstances whatever. Promptness: the performing, without confusion, of duties which present themselves quite unexpectedly and demand ready action. Not flying from battle: not turning away from the foes. Lordliness: exercise of ruling power over those who are to be ruled.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -132,4 +134,15 @@ Bravery, boldness, fortitude, promptness, not flying from battle, generosity and
 ईशितव्यान्र्पति स्व-शक्ति-प्रकटी-करणम् ईश्वर-भावश् च क्षत्रिय-जातेः कर्तव्यं कर्म  
 क्षात्रं क्षत्रिय-स्वभाव–जम् इत्यर्थः ।  
 वैश्य-शूद्रयोः कर्माचष्टे—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+शौर्यं युद्धे निर्भयप्रवृत्तिः, तेजः परैरनभिभवनीयता, धृतिर्महत्यामपि विपद्यनवसादः, दाक्ष्यं प्रत्युत्पन्नेषु कार्येष्वव्यामोहेन तत्तत्कार्यनिर्वर्तनम्, युद्धे चापलायनमात्ममरणनिश्चयेऽप्यनिवर्तनम्, दानं देयेषु मुक्तहस्तत्वम्, ईश्वरभावो लोकनियमनशक्तिश्च क्षात्रं क्षत्रियजातेर्विहितं कर्म सत्त्वोपसर्जनरजोरूपस्वभावगुणजम् ।  
+वैश्यशूद्रयोः स्वभावगुणकर्माण्याह—
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+शौर्यमिति । शौर्यं मरणनिर्भयत्वम् । तेजः प्रतापः । धृतिर्धैर्यम् । दाक्ष्यं निपुणता । अपलायनं शत्रूणामभिमुखावस्थानम् । दानं हिरण्यादेः पात्रे समर्पणम् । क्षत्रियस्येदं क्षात्रं, स्वभावजं प्रकृतिभवम् ।
 </details>

@@ -16,3 +16,8 @@ title = "04 अत्र शूरा"
 
 “Here (in the army) are heroes and great bowmen who are equal in battle to Bhima and Arjuna, (to wit), Yuyudhana, Virata, Drupada, (all) of the great car, (i.e., great warriors);
 </details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+युयुधानः सात्यकिः।
+</details>

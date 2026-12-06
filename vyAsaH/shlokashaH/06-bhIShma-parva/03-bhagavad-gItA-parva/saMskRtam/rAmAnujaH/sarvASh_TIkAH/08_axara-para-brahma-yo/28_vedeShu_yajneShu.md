@@ -82,6 +82,18 @@ Be being a Yogin, viz., a Jnanin, he reaches the supreme, primal abode which is 
 <details><summary>Govindacharya</summary>
 
 'Whatever fruit is declared for Vedas, Sacrifices, Austerities and Gifts, the yogī transcends all by knowing this; and reaches the state, supreme and primal.'
+
+For Vedas=for prosecuting the studies of the Vedas, viz., Ṛik, Yajus, Sāma and Atharva. Yajñas = the various ritualistic Sacrifices.
+
+Tapas = austerities, mortification by fasting, rigorous penances etc.
+
+Dāna = gifts, giving in charity, philanthropic works etc.
+
+All these and such like are merit-bringing.
+
+Whatever rewards are assigned (in the Śāstras) for those pious practices, he, who knows the greatness of the nature of Bhagavān declared in these two discourses, transcends. This is to mean that the knowledge of this brings him so much blissfulness that he makes light of the rewards appointed for Vedas etc., considering them as insignificant as a blade of grass.
+
+Yogī = become yogī or jñāni or God-lover. He reaches the Supreme and Original Abode, the Abode of all the jñanis (saints = redeemed souls).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -290,4 +302,18 @@ Chapter Chapter 8.0 8.0 8.0 concluded concluded Page 56 of 57
 अष्टमोऽध्यायः  
 
 Page 57 of 57
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A Yogi transcends all the fruits and all the merits ascribed to the study of the four Vedha-s, performance of sacrifices (Yajna-s), the practice of austerities and giving gifts of charity. Understanding these teachings of Mine (Bhagavaan Sri-Krishna’s), a Yogi (Jnaani who is expert in Karma-Yoga also) attains My Supreme, Primordial-Abode (Sri-VaikunTam - Param-Dhaamam, the eternal abode of Bhagavaan Sri-Krishna).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे अक्षर-ब्रह्म-योगो नामाष्टमो ऽध्यायः ॥८॥
+
+ithi Srimath Bhagavath-Giithaasu Upanishathsu Brahma vidhyaayaam yoga SaaSthre Sri  
+Krishna-Arjuna samvaadhe Akshara-Brahma Yogo naama ashtama:-aDhyaaya: 8
+
+Thus ends, the Eighth Chapter named Akshara-Brahma Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Lord Sri-Krishna and Arjuna.
+
+***
 </details>

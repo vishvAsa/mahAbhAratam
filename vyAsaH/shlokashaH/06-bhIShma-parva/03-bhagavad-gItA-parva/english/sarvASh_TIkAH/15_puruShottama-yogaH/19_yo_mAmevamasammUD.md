@@ -35,9 +35,33 @@ title = "19 यो मामेवमसम्मूढो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who, being thus undeluded, knows Me, the supreme Being, worships Me in all respects, O descendant of Bharata, and becomes all-knowing.
+
+The result according to a knower of such a Lord is being stated: He who, etc. He who, being thus, in the above mentioned manner, undeluded, of fixed conviction, knows Me, the supreme Being, worships Me alone in all respects, in all ways, and thereby becomes all-knowing.
 </details>
 
 <details><summary>Telang</summary>
 
 He who, undeluded, thus knows me the best of beings, worships me every way, O descendant of Bharata! knowing everything.
+</details>
+
+<details><summary>Ganguli</summary>
+
+He who, without being deluded, knoweth Me as this Highest Being,--he knowing all, O Bharata, worshippeth Me in every way. Thus, O sinless one, hath this knowledge, forming the greatest of mysteries, been declared by Me (to thee).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who free from delusion thus knows Me, the Highest Spirit, he knowing all, worships Me with all his heart, O descendant of Bharata.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who undeluded knoweth Me thus as the Supreme Spirit,[^308] he, all-knowing, worshippeth Me with his whole being, O Bhârata.(19)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who undeluded knoweth Me thus as the Supreme spirit he, all-knowing, worshippeth Me with his whole being, O Bhârata.(19)
+
+**यः** who; **माम्** me; **एवं** thus; **असंमूढः** undeluded; **जानाति** knows; **पुरुषोत्तमम्** the highest spirit; **सः** he; **सर्वावित्** allknowing; **भजति** worships; **माम्** me; **सर्वभावेन = सर्वेण भावेन** (with) all, with being; **भारत** O Bhârata.
 </details>

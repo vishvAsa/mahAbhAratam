@@ -100,7 +100,21 @@ he, that Karma Yogin, is called integrated i.e., fit for the practice of Yoga wh
 
 <details><summary>Govindacharya</summary>
 
-'That (karma-)yogī is fit for yoga (yuktaḥ), whose mind is content with knowledge and higher knowledge; who is constant; who hath conquered the senses; and who looketh equally on a clod, a stone and on gold'.footnote{Cp. Bh: Gī: XIV-24.}
+'That (karma-)yogī is fit for yoga (yuktaḥ), whose mind is content with knowledge and higher knowledge; who is constant; who hath conquered the senses; and who looketh equally on a clod, a stone and on gold'.[^gov_v_6_8_1]
+
+[^gov_v_6_8_1]: Cp. Bh: Gī: XIV-24.
+
+Jñāna is knowledge or wisdom concerning the nature of ātma. Vijñāna is higher knowledge concerning ātma as contrasted with (the nature of) matter.
+
+Tṛipt-ātmā: is he whose sole contentment abides. in these two kinds of knowledge.
+
+Kūtasthaḥ=He who is constant, or who remains perpetually unchanging amidst the ever varying phenomenal conditions such as the conditioned form-existences as the being the devas, &c. (He who contemplates on such stable nature of ātma is kūtasthaḥ). Hence he is, vijitendriyaḥ, or he who has brought the senses under complete subjugation.
+
+Sama-loshṭ-āṣma-kāñchanaḥ=He to whom, a clod (of earth), (a piece of) stone, or (a bit of) gold are all of equal value, for when once ātma has been realised in its distinctive nature from matter, all material objects cease to have for him any pleasure-giving importance.
+
+That karma-yogī, to whom all material objects, clod, stone, gold etc., are of equal worth, is said to be yuktaḥ, meaning that he is fit to practise meditation leading to ātma-vision.
+
+Also:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -250,4 +264,11 @@ he does not find any joy in any of them, they are all of same use and treated ju
 स युक्त इति उत्यते – आत्मावलोकनरूप-योगाभ्यासार्ह इति उच्यते – The word युक्त: has the meaning योग्य:  
 
 here. One who is qualified for practicing Yoga or meditation.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That particular Yogi, who is content in his mind with the Jnaana (with a clear idea that the body is different from the Soul), who knows the difference between the Soul and the PrakRuthi, who is well established in the Soul (and the Super-Soul – Bhagavaan Sri-Krishna), who has strict control over all the senses and for whom a piece of dirt, a stone or gold are one and the same, is said to be well established in Yoga.
+
+(PRAKRUTHI - consists of Chit and Achit – Sentient and Nonsentient. The Soul, which is Chit, is eternal, is of the nature of Knowledge and Bliss and is always subservient to the Supreme-Lord Sriman-Narayana. This Soul is always of the nature of Knowledge, whether the Soul is in the body of a god or a human being or an animal or a plant. He alone can be the right Yogi who can treat a lump of dirt, a stone or gold as the same. JNAANA: Knowledge about the essential and determining attributes that must be known to realize Bhagavan Sri-Krishna - the Svaruupa-Niruupaka-Dharma-s – the Five determining characteristics: - 1:Sathyathva: no Change in His natural & essential Svaruupa & Svabhaava; 2:Jnaanathva: Self-Effulgence (knows past, present and future of all Souls); 3:Ananthathva - free from the three limitations of space, time and form; 4:Aanandhathva - an abode of unlimited bliss and 5:Amalathva - the only one without any imperfections: & VIJNAANA: Knowledge of the Supreme-Lord that distinguishes Him from all other animate and inanimate objects - Chith and Achith – Soul and PrakRuthi. After knowing the essential nature of Bhagavan Sriman-Narayana, based on Svaruupa-Niruupaka-Dharma-s like Sathyathva, Jnanathva, Ananthathva, Aanandhathva and Amalathva, the Niruupitha-Svaruupa-ViSeshaNa-s - Dhaya, Vaatsalya, KaaruNya, Audhaarya, Maardhava, SauSiilya, Gaambhiirya, MaaDhurya, Chaathurya, etc…, are to be understood by all aspiring Mumukshu-s – seekers of Salvation).
 </details>

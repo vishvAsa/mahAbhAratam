@@ -35,9 +35,28 @@ title = "18 ऊर्ध्वङ् गच्छन्ति"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Those who abide in Sattva go upwards (to higher spheres), the Rājasika dwell in the middle (spheres), and the Tāmasika, dwelling in the functions of the lowest Guna, go downwards (to lower spheres.)
+
+Now the different results attained by those who follow the course of Sattva etc. are being stated: Those who etc. Those who abide in Sattva, in the function of the Sattva, i.e., who are predominantly Sāttvika by nature, go upwards, attain according to differences in the degree of Sattva, spheres like the world of men, of Gandharvas, of the manes, and of gods—up to the Satyaloka (the world of Brahmā), where the happiness in each succeeding sphere is a hundred times that of the preceding one. The Rājasika, on the other hand, being overwhelmed by desire etc., dwell in the middle, are born only in the world of men. Those dwelling in the functions of the lowest Guna, Tamas, viz., inadvertence, delusion, etc., go downwards, are born in hells like Tamisra according to the degree of their Tāmasika functions.
 </details>
 
 <details><summary>Telang</summary>
 
 Those who adhere to (the ways of) goodness go up; the passionate remain in the middle; while those of the qualities of darkness, adhering to the ways of the lowest quality, go down.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Sattva-abiding go upwards; the Râjasika dwell in the middle; and the Tâmasika, abiding in the function. of the lowest Guna, go downwards.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+They rise upwards who are settled in Harmony; the Active dwell in the mid-most place : the Inert go downwards, enveloped in the vilest(18)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+They rise upwards who are settled in Harmony; the Active dwell in the midmost place; the Inert go downwards, enveloped in the vilest qualities. (18)
+
+**ऊर्ध्वं** upwards; **गच्छंति** go **सत्वस्था = सत्वे स्थिताः** in harmony, seated; **मध्ये** in the midst **तिष्ठंति** stand; **राजसाः** the active; **जघन्यगुणवृत्तिस्थाः = जघन्यस्य गुणस्य वृत्तौ स्थिताः** (of the) lowest, of the guṇa, in the mode, seated; **अधः** downwards; **गच्छंति** go; **तामसाः** the inert.
 </details>

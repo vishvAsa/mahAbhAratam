@@ -65,4 +65,11 @@ He shall reach the Lokas, i.e., the realms of the hosts of My devotees who have 
 <details><summary>Govindacharya</summary>
 
 'And whoso man, in faith, and exempt from envy, even hears (it), he also is released and shall reach the Blessed Abodes of the Righteous.'
+
+The mere hearing of our discourse by one of faith, by one from malice free, is enough. It will deliver him from the sins obstructing him in the pursuit of Bhakti-Yoga. He will join the ranks of My Bhaktas (God-lovers) dwelling in the Blessed Regions.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Any person who listens to this Bhagavad-Gita, with Faith (earnestness) and without any jealousy (caviling), will certainly be released (from all samsaara-banDhana-s) and will reach the auspicious worlds of those who performed puNya-Karma-s (from those worlds, that person will practice Bhakthi-Yoga or will do SaraNaagathi to attain Liberation and reach Sri-VaikunTam to serve the Dhivya-Dhampathi-s, eternally).
 </details>

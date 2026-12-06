@@ -47,6 +47,12 @@ So also all the seers of whom the divine seers are the foremost; and lustrous sn
 <details><summary>Govindacharya</summary>
 
 'I see, Lord! all the Gods in Thy Frame, and likewise all the diverse hosts of beings; Brahmā, and Īśa who is seated in Brahmā; all the Rishis and all the shining races of serpents'.
+
+Then did Arjuna perceiving the Lord Divine,—in a nook of whose Frame, upheld by Him, lay the whole marvellous Kosmos,— the Deva, the all-Wielder, and Container of all the wonderful countless glorious qualities such as wisdom etc,—became petrified with astonishment, his hairs bristling with transport of joy. And like an inanimate rod, fell prostrate, head bowed down; and with palms clasped, exclaimed:
+
+O Deva! In Thy Body, I do see all the gods; and similarly the several classes of creatures; similarly Brahmā, the four-faced ruler of the mundane egg (Brahmāṇḍa) similarly Īṣa or Śiva who is seated in Kamalāsana[^gov_11_15_1], (lotusseated) or Brahmā, meaning that Ṣiva is under the control of (his father) Brahmā; similarly all the Devarshis and other Ṛishis, and all the shining races of serpents, Vāsuki, Ṭakshaka etc..
+
+[^gov_11_15_1]: Vishṇu's navel is the lotus. Brahmā is born there. Hence he is called Kamalāsana or lotus-seated, vide Nāmalingānuśāsana I-17. Śiva is born from Brahmā. So he is said to be Kamalāsanastha or he who is seat-
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -163,4 +169,11 @@ give the meaning of Rudra for ईश but chaturmukha who rules over everyone. In
 थम् ब्रह्माणम्. Our  
 
 Bhashya is unique in interpreting this sloka.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna said: “O Supreme Lord Sri-Krishna! I could see all the gods and all the different hosts of beings in Your Divine Body. I see Brahma, Sankara (iiSa) who is in Brahma, all the Sages and all the Divine Snakes.
+
+(There are 330 Million gods and goddesses and among them 33 gods are very famous – the 12 Aadhithya-s, 11 Rudhra-s, 8 Vasu-s and 2 ASwin-s. The Four-Faced Brahma, who is created by Lord Sriman-Narayana, is the Creator of all the other beings, and he is the husband of Saraswathi. Sankara in Brahma means that Sankara who is abiding by the directions of Brahma, who created him from the centre of his eye-brows, after creating the 4 Kumaara-s. The Divine snakes are Vaasuki, Thakshaka etc..,).
 </details>

@@ -104,6 +104,8 @@ Therefore, deva, O Lord; darsaya, show; me, to me; tat eva, that very; rupam, fo
 <details><summary>Mahadeva Sastri</summary>
 
 I am delighted, having seen what was unseen before; and (yet) my mind is confounded with fear. Show me that form only, O God; have mercy, O God of Gods, O Abode of the Universe.
+
+What was unseen before: the Universal Form never before seen by me or anybody else. Therefore show me only that form (which Thou wearest) as my friend.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -125,4 +127,16 @@ I am delighted, having seen what was unseen before; and (yet) my mind is confoun
 तद् एव तावकं पूर्वरूपं मे दर्शय ।  
 इतः त्वद्-विश्वरूपं द्रष्टुं न शक्नोमि, क्षिप्रं प्रसीद ।  
 किं तन्मे रूपमित्य् अपेक्षायाम् आह —
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+पूर्वमदृष्टमदृष्टपूर्वमत्यद्भुतमत्युग्रं च तव रूपं दृष्ट्वा हृषितो हृष्टरोमास्मि, संतुष्टोऽस्मीति वा । तथा भयेन च मे मनः प्रव्यथितं व्याकुलीकृतम् । अतः तदेव प्राचीनमेव रूपं मे दर्शय, इदं तूपसंहर । एवमुक्त्या नियोजनप्राप्तेः पुनरपराधमाशङ्क्य क्षमापयितुमाह— प्रसीदेति । विश्वरूपोपसंहारेण प्राचीनरूपप्रदर्शनरूपं प्रसादं कुरु । देवेश जगन्निवासेत्यनेन नियोजनोक्त्ययोग्यत्वं दर्शितम् ।  
+ऽतदेव रूपम्ऽ इत्युक्तमेव विवृणोति--
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+पूर्वं दृष्टं न भवति तत् अदृष्टपूर्वं रूपं विश्वरूपं दृष्ट्वा अवलोक्य अलभ्यलाभेन हृषितः हर्षितः सन्तोषं गतः अस्मि । किं च भयेन भीत्या मे मम मनः अंतःकरणं प्रव्यथितं प्रकर्षेण व्यथा संजाता यस्य तत् प्रव्यथितं दुःखितं जातम् । ततः किं इत्यपेक्षायामाह । हे देव! हे स्वयंप्रकाश! त्वं तदेव पूर्वमेव रूपं स्वरूपं मे मह्यं दर्शय । हे देवेश ! हे देवनियंतः ! हे जगन्निवास ! हे विश्वाधार ! त्वं प्रसीद प्रसन्नो भव । दासेषु उपेक्षा नोचिता भवति इत्यर्थः ।  
+इति अर्जुनेन
 </details>

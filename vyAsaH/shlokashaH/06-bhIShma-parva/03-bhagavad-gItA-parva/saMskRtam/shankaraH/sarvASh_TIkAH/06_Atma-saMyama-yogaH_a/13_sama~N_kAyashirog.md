@@ -221,6 +221,10 @@ title = "13 समङ् कायशिरोग्रीवम्"
 <details><summary>Mahadeva Sastri</summary>
 
 Holding erect and still the body, head, and neck, firm, gazing on the tip of his nose, without looking around;
+
+An erect body may be in motion; hence the qualification 'still.' He is to gaze as it were on the tip of his nose.—Here we have to understand the words 'as it were'; for, the Lord means to prescribe, not the very act of 'gazing on the tip of his nose', but the fixing of the eye-sight within (by withdrawing it from external objects); and this, of course, depends on the steadiness of mind. If, on the other hand, the very act of 'gazing on the tip of his nose' were meant here, then the mind would be fixed only there, not on the Self. As a matter of fact, the Yogin is to concentrate his mind on the Self, as will be taught in vi. 25, 'Making the mind dwell in the Self.' Wherefore the words 'as it were' being understood, 'gazing' means here 'the fixing of the eye-sight within.'
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -256,4 +260,12 @@ Holding erect and still the body, head, and neck, firm, gazing on the tip of his
 अर्धोन्मीलित-चक्षुर्भ्यां स्व-नासिका ऽग्रं संप्रेक्ष्य  
 दश दिशश्चानवलोकयन्यथोक्तासन आसीतेत्यर्थः ।  
 प्रमाद-वृत्ति-जुष्टस्यैकत्रावस्थानं कुत इति तत्राह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अचलमिति । स्वम् आत्मीयम्, नासिकाग्रं नासिकाया अग्रम्, संप्रेश्य संप्रेक्ष्येव अर्धनिमीलितनेत्र इत्यर्थः । "इवशब्दो लुप्तो द्रष्टव्यः । न हि स्वनासिकाग्रसंप्रेक्षणमिह विधित्सितम् । किं तर्हिं चक्षुषोर्दृष्टिसंनिपातः । स च अन्तःकरणसमाधानापेक्षो विवक्षितः । स्वनासिकाग्रसंप्रेक्षणमेव चेद्, विवक्षितं, मनस्तत्रैव समाधीयेत, न आत्मनि, आत्मनि हि मनसः समाधानं वक्ष्यतिऽआत्मसंस्थं मनः कृत्वाऽ इति । तस्माद् इवशब्दलोपेन अक्ष्णोर्दृष्टिसन्निपात एव संप्रेक्ष्य इत्युच्यते ।” इति भाष्यम् ॥ दिशश्चानवलोकयन् दिशां च अवलोकनम् अन्तरा अकुर्वन् इत्यर्थः ।  
+(किञ्च) प्रशान्तात्मा प्रकर्षण शान्त आत्मा अन्तःकरणं यस्य सः, विगतभीः, विगता भीर्यस्य सः । ब्रह्मचारिव्रते स्थितः ब्रह्मचारिणो व्रतं ब्रह्मचर्यंगुरुशुश्रूषाभिक्षाभुक्त्यादि तस्मिन् स्थितः, व्युत्थानकाले तद् आचरन्, मनः संयम्य मनसो वृत्तीरुपसंहृत्य मच्चित्तो मयि परमेश्वरे चित्तं यस्य सः । युक्तः समाहितः सन्, मत्परः-अहं परमेश्वर एव परः श्रेष्ठो यस्य सः-आसीत उपविशेत् । भवति कश्चिद् रागी स्त्रीचित्तः किन्तु स्त्रियमेव परत्वेन न गृह्णाति । अपि तु राजानं महादेवं वा । अयन्तु मच्चित्तो मत्परश्च स्यादित्याशयः ।  
+अवतरणम्--अथेदानीं ध्यानयोगस्य अन्तःकरणशुद्धिद्वारकं प्रधानफलमाह-युञ्जन्निति । व्याख्या-योगी ध्यायी नियतमानसः नियतं संयतं मानसं मनो यस्य सः सन् एवं यथोक्तेन विधानेन सदा आत्मानं युञ्जन् सर्वदा स्वान्तःकरणस्य परमात्मनि समाधानं कुर्वन्, मत्संस्थाम् मदधीनां मदात्मिकामित्यर्थ इत्यानन्दगिरिः । निर्वाणपरमाम्-निर्वाणं मोक्षस्तत् परमा निष्ठा यस्यास्ताम् शान्तिम् उपरतिम्, सुखम्, अधिगच्छति प्राप्नोति ।  
+अवतरणम्--अथेदानीं योगाभ्यासनिष्ठस्य आहारादिनियममाह द्वाभ्याम्--नातीति ।
 </details>

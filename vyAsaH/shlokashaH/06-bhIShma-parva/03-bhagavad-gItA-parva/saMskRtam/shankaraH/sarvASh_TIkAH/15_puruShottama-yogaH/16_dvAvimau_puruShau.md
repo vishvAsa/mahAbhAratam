@@ -166,6 +166,15 @@ Kutasthah is the one existing as Maya: Kuta means a heap; kutasthah, is that whi
 <details><summary>Mahadeva Sastri</summary>
 
 There are these two beings in the world, [*] I am the witness of all that is good and evil in their hearts.—A. [†] Who am the wire-puller (Sûtra-dhâra) standing behind the machine of the universe, who presides over all actions.—A. [‡] Memory of what was experienced in the past births, and knowledge of things transcending the ordinary limits of space, time, and visible nature.—A. [§] Such as the sun.—A. the perishable and the imperishable : the perishable comprises all creatures; the immutable is called the imperishable.
+
+From xv. 12, et seq a summary has been given of the glories of Nârâyaṇa, the Blessed Lord, as manifested through superior upâdhis.[§] Now, in the following verses, the Lord proceeds to determine the true nature of the same (Blessed Lord), who is pure and unlimited, being quite distinct from all perishable (kshara) and imperishable (akshara) upâdhis. First, then, the Lord arranges all that is taught in the preceding as well as in the succeeding discourses in three groups and says:
+
+In samsâra, there are two categories, we see, arranged in two separate groups of beings, spoken of as 'purushas' [^ms_15_16_1] The one group consists of the perishable (kshara); and the other is the imperishable (akshara)—the contrary of the first—viz., the Màyá-Sakti, the Illusion-Power of the Lord, the germ from which the perishable being takes its birth, the seat of all the latent impressions (samskáras) of desires, actions, etc., pertaining to the numerous mortal creatures. As to what the two beings (Purushas) comprise, the Lord Himself says: The perishable comprises the whole universe of changing forms; the imperishable is what is known as immutable (kûtastha)—that which remains immovable like a heap. Or, 'kúta' means illusion, and 'kûtastha' means that which manifests itself in various forms of illusion and deception. As the seed of samsâra is endless [^ms_15_16_2], it is said to be imperishable.
+
+[^ms_15_16_1]: They are spoken of as 'purushas' because they are the upàdhis of the Purusha, the one Spirit. (A)
+[^ms_15_16_2]: In the absence of Brahma-jnäna the seed does not perish—(A).
+
+Distinct from these two,—the perishable and the imperishable,—and untainted by the evils of the two upàdhis of the perishable and imperishable, eternal, pure, intelligent and free by nature is the Highest Spirit.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>

@@ -36,3 +36,15 @@ title = "33 येषामर्थे काङ्क्षितम्"
 
 They for whose sake we desire sovereignty, enjoyments and pleasures, are gathered here for battle, giving up (their) lives and wealth.
 </details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Those for whose sake we desire kingdom, enjoyments and pleasures, they stand here in battle,abandoning life and riches— (33)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Those for whose sake we desire kingdom, enjoyments and pleasures, they stand here in battle, abandoning life and riches—
+
+**येषाम्** of whose; **अर्थे** sake; **कांक्षितं** (is) desired; **नः** of us; **राज्यं** kingdom; **भोगाः** enjoyments; **सुखानि** pleasures; **च** and; **ते** those; **इमे** these; **अवस्थिताः** are standing; **युद्धे** in battle; **प्राणान्** life-breaths; **त्यक्त्वा** having abandoned; **धनानि** riches; च and.
+</details>

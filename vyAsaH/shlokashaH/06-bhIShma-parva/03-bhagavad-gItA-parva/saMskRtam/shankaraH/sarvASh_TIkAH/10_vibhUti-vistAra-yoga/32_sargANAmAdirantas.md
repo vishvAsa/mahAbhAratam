@@ -198,6 +198,10 @@ By the word pravadatam are here meant the different kinds of date held by dators
 <details><summary>Mahadeva Sastri</summary>
 
 Of creations I am the beginning and the middle and also the end; of all knowledges I am the knowledge of the Self, and Vâda of disputants.
+
+I am the source, the stay and the end of all evolution.—At the commencement (x. 20) it was said that He is the beginning, the middle, and the end of all sentient existence; but here the whole creation in general is referred to. The knowledge of the Self is the chief among all knowledges, because it leads to moksha. By 'disputants' we should here understand the several kinds of disputation,—váda, jalpa, vitandá,[^ms_10_32_1] &c. Vâda is the chief of them, as it is a means of determining truth.
+
+[^ms_10_32_1]: Vâda is that way of arguing, of which the object is to arrive at truth regarding a certain question. 'Jalpa' is an argument in which a disputant tries to assert his own opinion and to refute that of his adversary by overbearing reply or wrangling rejoinder. 'Vitandà' consists in idly carping at the arguments or assertions of another without attempting to establish the opposite side of the question
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -245,4 +249,19 @@ Of creations I am the beginning and the middle and also the end; of all knowledg
 वादस् तु शिष्याचार्ययोः ब्रह्मात्म-तत्त्व-निर्णय-हेतुः ।  
 अतो मद्-भूतित्वं तस्योपपद्यत इत्य् अर्थः ।  
 अकारद्वं-द्वकाल-धातारो मद्-भूतित्वेन ज्ञेया इति स्फुटयति-
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+३२ ॥ द्वन्द्वः सर्व एव सर्वपदार्थप्रधानस्तदतिरिक्तो न कश्चित् । तत्राव्ययीभावोऽश्वपरि दण्डादण्डि तिष्ठद्गुप्रभृति विहाय प्रायेण पूर्वपदार्थप्रधानस्तत्पुरुषः पूर्वकायार्धपिप्पल्यादिकं विहाय प्रायेणोत्तरपदार्थप्रधानो बहुव्रीहिः सर्व एवाम्यपदार्थप्रधान इति सर्वपदार्थप्राधान्यादन्येभ्यः समासेभ्यो द्वन्द्वस्य श्रैष्ठ्यमित्याह-उभयपदार्थेत्यादिना ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्याख्या—(किञ्च) हे अर्जुन, सर्गाणां सृष्टीनाम् आदिश्च अन्तश्च मध्यञ्चैव उत्पत्तिस्थितिप्रलयस्थानम् अहम् अहमेवास्मि । उपक्रमे भूतानां जीवाधिष्ठितानामेव आदिरन्तश्च मध्यञ्चाहमित्युक्तम् । इह तु सर्वस्यैव सर्गमात्रस्येति विशेषः । इदम् उत्तमाधिकारिणां ध्यानविवक्षयेति भाति उपक्रमोक्तवत् । अत्र शेषे षष्ठी । ऽभूतानां चेतना इत्यत्र यथा । विद्यानां मध्ये अध्यात्मविद्या मोक्षार्थत्वात् प्रधानम् अस्मि । (तथा) प्रवदतां प्रवक्तृणां मध्ये वदनभेदानां कथाभेदानां तिसृणां वादजल्पवितण्डानां मध्ये इत्यर्थः । वादोऽस्मि । अत्र भाष्ये --"वादोऽर्थनिर्णयहेतुत्वात् प्रवदतां प्रधानम् । अतः सोऽहमस्मि । प्रवक्तृद्वारेण वदनभेदानामेव वादजल्पवितण्डानामपिह ग्रहणं प्रवदतामिति" इत्युक्तम् । तत्र तत्त्वबुभुत्स्वोः कथा वादः । स्वपक्षस्थापनपरपक्षखण्डनवतो विजिगीष्वोः कथा जल्पः । विजिगीष्वोः कथैव एककर्तृकस्वपक्षस्थापनमात्रफलाऽपरकर्तृकप्रतिपक्षखण्डनमात्रफला वितण्डेति संक्षेपेण तासां भेदः । विस्तरस्तु न्यायदर्शने द्रष्टव्यः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सृज्यन्त इति सर्गाः प्राणिनः, तेषामादिमध्यान्ताः सृष्टिस्थितिसंहाराः स्रष्टृपालयितृसंहर्तारो वा; ते मद्विभूतय इत्यर्थः । विद्यानां मध्ये मोक्षहेतुरध्यात्मविद्याहम् । प्रवदच्छब्देन वादिवाचकेन वादजल्पवितण्डाख्यास्तत्संबन्धिकथा लक्ष्यन्ते । तत्र वादो नाम तत्त्वबुभुत्सया गुरुशिष्ययोः सब्रह्मचारिणोर्वा वीतरागयोः प्रमाणतर्काभ्यां स्वपक्षस्थापनपरपक्षदूषणात्मकः पक्षप्रतिपक्षपरिग्रहः । वादफलस्य तत्त्वनिर्णयस्य दुर्दुरूत्वादिनिराकरणेन संरक्षणार्थे विजिगीषुकथे जल्पवितण्डे जयमात्रफले । तदुक्तम्— ऽतत्त्वाध्यवसायसंरक्षणार्थे जल्पवितण्डेऽ इति । अत्र च्छलजातिनिग्रहस्थानैः परपक्षदूषणस्य जल्पवितण्डयोरविशेषेऽपि जल्पे वादिनोरुभयोरपि स्वपक्षस्थापनम् । वितण्डायां त्वेकेन स्वपक्षः स्थाप्योऽन्येन स दूष्य एव, न तु तस्य स्थाप्यः पक्षोऽस्तीति भेदः । एतासु च कथासु वादस्य तत्त्वनिर्णय फलकत्वेन श्रेष्ठत्वात्स मद्विभूतिरित्यर्थः । एवं च प्रवदतामित्यस्य कथापरत्वे निर्धारणे षष्ठी, प्रवक्तृमात्रपरत्वे तु संबन्धे षष्ठी । ऽभू-तानामस्मि चेतनाऽ इत्यत्रापि भूतशब्दस्य तत्संवन्धिमनोवृत्तिपरत्वे एवमेवेति ध्येयम् ।
 </details>

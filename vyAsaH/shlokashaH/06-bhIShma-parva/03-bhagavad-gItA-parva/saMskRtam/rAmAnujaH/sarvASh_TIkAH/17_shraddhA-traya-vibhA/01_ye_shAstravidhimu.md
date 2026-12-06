@@ -119,6 +119,18 @@ Thus estioned, the Lord, for affirming the futility of faith and of sacrifices n
 <details><summary>Govindacharya</summary>
 
 'How is that Sacrifice characterized, Kṛishṇa! which by men, is done in faith (śraddhā), but incompatible with Śāstra's canons?'
+
+‘Lecture Sev’nteenth; ‘what Law bids not’s from rebels, vain.’  
+‘Law, suiting qual’ties bids;’ ‘what’s bid three-marked,’ says plain.’  
+Śrī Yogi S. Pārthasārathi Aiyangār.
+
+BY a treatment of the two classes of the Divine and the Non-divine natures, it has been shown that a knowledge regarding the truth of the Goal (for man), and knowledge regarding the Means by which to reach that Goal, are based solely on the Vedas, (Vide., Stanza: 24, Lecture XVI).
+
+And now, it will be shown, (1) that works performed in contravention of Śāstra,—being of the nature of the Non-divine,—prove abortive; (2) that works (etc.,) performed in accordance with Śāstra, are by reason of their nature, (or motive with which they are performed), divisible into three kinds; and (3) what (or how) are such works known to be in agreement with Śāstra.
+
+Arjuna, forgetting the abortiveness of works done, in contravention to Śāstra, asks to know how such works Yāgas etc—if performed in faith,—differ in their fruits, as may be characterizable by the several qualities (guṇas) Satvam etc:
+
+What is that (spiritual) status (nishṭhā) which consists in one renouncing Śāstrā's biddings, but who yet performs a Sacrifice in full faith.—Is that characterizable as falling under any one of the three qualities (of matter) Satvam, or Rajas or Tamas?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -522,4 +534,9 @@ The word तु in तेषां निष्ठा तु का – eliminat
 स्थिति: सत्वे किम् and so on.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna asked: “O Krishna! What is the status (position / classification / nishTaa) of those, who leave aside (disregard) the Scriptural injunctions and yet do worship (perform many yajna-s etc…,) endowed with a lot of Faith (SraDhdhaa)? Does it come under the category of Saththvik or Rajasik or Thaamasik mode?”
 </details>

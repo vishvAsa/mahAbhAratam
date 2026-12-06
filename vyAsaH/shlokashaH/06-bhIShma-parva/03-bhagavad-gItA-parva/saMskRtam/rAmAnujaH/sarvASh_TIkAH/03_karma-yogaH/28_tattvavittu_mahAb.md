@@ -50,5 +50,40 @@ But he who knows the truth about the divisions of the Gunas and their actions - 
 
 <details><summary>Govindacharya</summary>
 
-Whereas the truth-knower, O mighty-armed! of the nature and work of the guṇas,footnote{Guṇās=qualities of matter, see note 1, p. 79. See also XIII-20 and 29.} knowing that guṇasfootnote{Guṇās=qualities of matter, see note 1, p. 79. See also XIII-20 and 29.} rest in guṇas,footnote{Guṇās=qualities of matter, see note 1, p. 79. See also XIII-20 and 29.} giveth up attachment.’
+Whereas the truth-knower, O mighty-armed! of the nature and work of the guṇas,[^gov_v_3_28_1] knowing that guṇas[^gov_v_3_28_2] rest in guṇas,[^gov_v_3_28_3] giveth up attachment.’
+
+[^gov_v_3_28_1]: Guṇās=qualities of matter, see note 1, p. 79. See also XIII-20 and 29.
+
+[^gov_v_3_28_2]: Guṇās=qualities of matter, see note 1, p. 79. See also XIII-20 and 29.
+
+[^gov_v_3_28_3]: Guṇās=qualities of matter, see note 1, p. 79. See also XIII-20 and 29.
+
+In respect to the activities which are displayed by the three-fold nature of matter, satva, rajas and tamas,[^gov_3_28_1] the man who is blinded by ahaṅkāra[^gov_3_28_2]—fancies that he is the doer or author, (the agent, the cause, the root, the spring, or the fountain of the activities).
+
+[^gov_3_28_1]: See note 1, p. 67.
+
+[^gov_3_28_2]: See note 2, p. 111.
+
+Ahaṅkāra[^gov_3_28_3]=I-ness=the notion of egoism one feels for his body, or the mistaken notion that the non-self,—body,—is the self, ātmā.
+
+[^gov_3_28_3]: See note 2, p. 111.
+
+A man therefore who is under this wrong notion mistakes the doings of the body or the guṇas,[^gov_3_28_4] as ātma's doings. He thinks, ‘I am the doer.’
+
+[^gov_3_28_4]: See note 1, p. 67.
+
+Tatva-vit or truth-knower: is he who is capable of discerning in work the properties of the guṇas[^gov_3_28_5] manifesting themselves.
+
+[^gov_3_28_5]: See note 1, p. 67.
+
+Whoso therefore discovers in the manifestations of the guṇas,[^gov_3_28_6] the guṇas[^gov_3_28_7] themselves, will not commit the error of thinking, ‘I am the doer.’
+
+[^gov_3_28_6]: See note 1, p. 67.
+
+[^gov_3_28_7]: See note 1, p. 67.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O mighty armed Arjuna! Those who know the true nature and divisions of the Guna-s and the works done, realize that the GuNa-s are operating on their products (actions done in those three Sathva, Rajas and Thamo GuNa-s) and will not get attached (to the Karma-Phalam and they get liberated from the repeated cycles of Births-&-Deaths).
 </details>

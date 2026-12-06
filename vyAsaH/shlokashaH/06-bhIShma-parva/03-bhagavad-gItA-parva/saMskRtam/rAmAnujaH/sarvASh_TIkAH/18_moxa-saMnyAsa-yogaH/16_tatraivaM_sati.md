@@ -99,6 +99,8 @@ For, It does not perceive the agent as It really is, since It possesses an 'uncu
 <details><summary>Govindacharya</summary>
 
 'It being so, whoso looketh on his mere self as the actor, is one of warped will. He seeth not, since enlightenment hath not dawned (on him as yet).'
+
+In verity, the agentship of Jīvātma is subject to the sanction of Paramātma; and such being the case, should one fancy that one's own self is the actor in all independence, he is to be considered as durmati, or one whose understanding (or will) is perverted. And since no enlightenment (or wisdom) has yet bloomed in his case, he sees not, i.e., sees not every other necessary factor that is needed to constitute his agentship.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -260,4 +262,9 @@ explained in bhashya as न यथावस्थितं पश्यति. A
 is कर्तारम् the agent.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“If this were to be the situation (that the five are the causes of all actions), anyone who observes that the Self alone as the agent, is doing so due to an uncultivated (improper) knowledge, and such persons are not really seeing at all, due to their perverted intellect (crooked mind).
 </details>

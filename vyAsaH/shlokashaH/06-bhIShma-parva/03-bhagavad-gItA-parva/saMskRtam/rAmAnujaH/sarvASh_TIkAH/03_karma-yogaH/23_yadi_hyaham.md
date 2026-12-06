@@ -182,3 +182,10 @@ And in place of winning the self, they would go to Naraka because of their failu
 
 'Did I not, for once, out of indolence, engage in work, all mankind, Pārtha!^1 will copy My ways in everyway.'
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna) If I (Bhagavaan Sri-Krishna) do not work (all the duties of VarNa-AaSrama Dharma-s as ordained by the Vedha-s and the Dharma-Saasthra-s) without showing any negligence, all the humans will follow My way (will not follow Dharma).
+
+(If Bhagavaan Sri-Krishna did not follow Karma-Yoga, then all the human beings will not practice proper Karma-Yoga and will only give an excuse that Vaasudheva – Vasudheva’ son Sri-Krishna, did not follow the Karma-Yoga, so why should we? That is why, everyday Bhagavaan Sri-Krishna did all the Nithya, Naimiththika Karma-s, as ordained by the Vedha-s, including SanDhya-Vandhanam and Bhagavath-aaraaDhana).
+</details>

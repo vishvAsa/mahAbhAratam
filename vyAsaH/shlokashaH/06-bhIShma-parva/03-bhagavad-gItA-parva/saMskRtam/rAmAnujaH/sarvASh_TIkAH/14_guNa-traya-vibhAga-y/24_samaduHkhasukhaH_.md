@@ -406,3 +406,8 @@ and sukha as equal and so on. This is how all the three questions of Arjuna aske
 
 Page 47 of 53 [[P48]] crossover gunas – all these three are thus answered. And ofcourse the main means is Bhagavad Anugraha for all these and that is going to be told further.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“They remain the same in pleasure and pain and only dwell on the Self / Super-Self. They treat a lump of dirt or a stone or gold as the same (all three – gold, stone or dirt are of NO value to them). They treat everyone in the same way, be the other person is dear to them or one who hates them. They are well-balanced and accept both blame and praise as the same - both praise and censure are taken on an equal disposition.
+</details>

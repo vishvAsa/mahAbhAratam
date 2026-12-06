@@ -342,8 +342,6 @@ Further,
 आत्मेन्द्रिययो- रन्तःकरणेन व्यवधानाद् इति भावः।  
 [^१_६७४]आत्मनि तावद् अन्तःकरणम् अध्यस्यते, पश्चात्त्विन्द्रियाणीति कृत्वाऽन्तःकरणस्यात्मनः सन्निहितो- पाधित्वम् , इन्द्रियाणां तु व्यवहितोपाधित्वम् इति तत्त्वम्। 
 
-
-
 [^१_६७४]: अयं चाध्यास-क्रमः विवरणादौ निरूपितो द्रष्टव्यः।  
 (पञ्चपादिकाविवरणम् पृ. २६३) 
 
@@ -521,7 +519,19 @@ Further,
 
 <details><summary>Mahadeva Sastri</summary>
 
-Without and within (all) beings; the unmoving as also the moving. Because subtle, That is incomprehensible; and near and far away is That.
+Shining by the functions of all the senses, (yet) without the senses, unattached, yet supporting all; devoid of qualities; yet enjoying, qualities.
+
+The purpose of this verse is to prevent the supposition that the Knowable is (really) possessed of the upādhis—the sense-organs such as hands, feet, and the like,—which are merely superimposed (upon It).
+
+All the senses: the buddhi-indriyas and karma-indriyas, the organs of knowledge and the organs of action. The inner senses,—manas and buddhi,—which alike form the upādhis of the Knowable, are included in the term ‘all the senses’. Moreover, even hearing and other senses form upādhis only through the upādhi of the antaḥ-karaṇa, the inner sense. Thus, we should understand that Brahman manifests Itself through the upādhis of external and internal senses, through the functions of all the senses, viz., determination, purposes and thoughts, hearing, speech and the like. That is to say, the Knowable functions, as it were, through the functions of all the senses. The śruti says:
+
+“It meditates as it were, It moves as it were.” (Bri. Up. 4-3-7).
+
+Why should it not mean that It actually functions?—Says the Lord: It is not possessed of any of the senses. Wherefore, the Knowable does not actually function when the senses are functioning. And as regards the verse,
+
+“Without hands and feet He is swift, He grasps; He sees without the eye, He hears without the ear." (Svet. Up. 3-19). there, the śruti implies that the Knowable has the power to accomodate Itself to the varying functions of all the senses which are Its upâdhis, but not that It actually possesses swift motion and such other activities. The verse should be interpreted [^ms_13_15_1] like the passage " The blind one saw the gem." (Taitt. Áraṇyaka, i. 11). Because It is devoid of the senses, therefore It is unattached, devoid of all attachments.
+
+[^ms_13_15_1]: That is to say, the arthaváda passage should not be understood in its literal sense; it must be so interpreted as not to contradict the main subject of the section.—(A)
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -621,4 +631,24 @@ Without and within (all) beings; the unmoving as also the moving. Because subtle
 स्वभावतः सत्त्व-रजस्-तमो-गुणानां भावाभावोपलब्धृत्वात् गुण-भोक्तृ चेत्य् उपचर्यते ।  
 अतो न निर्गुणत्व-व्याहतिः ।  
 इतो ऽपि सदसद्-विलक्षणत्वेन ज्ञेयं ब्रह्मास्तीत्याह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+स्तमोभिर्गुणे रहितम्, (अथापि) गुणभोक्तृ च सत्त्वरजस्तमसां शब्दादिद्वारेण सुखदुःखमोहाकारेण परिणतानां गुणानां भोक्तृ उपाधिद्वारेण उपलब्धृ च विद्यते । सर्वभृत्त्वेन (सर्वाधिष्ठानत्वेन) गुणभोक्तृत्वेन च ज्ञेयब्रह्मणोऽस्तित्वं विभाव्यते इति वाक्यार्थः ।  
+इतोऽपि ज्ञेयं ब्रह्म विभाव्यते बहिरिति । भूतानां प्राणिनां, बहिरन्तश्च देहाद् बहिस्तद् ब्रह्म विद्यते । भूतेभ्यो बहिर्वाह्यविषयादिरूपेण ब्रह्म विद्यते इत्यर्थः । भूतानाम् अन्तश्च ब्रह्म विद्यते प्रत्यगात्मभूतमित्यर्थः । ऽबहिस्त्वक्पर्यन्तं देहम् आत्मत्वेन अविद्याकल्पितम् अपेक्ष्य तमेव अवधिं कृत्वा बहिरुच्यते । तथा प्रत्यगात्मानम् अपेक्ष्य देहमेवावधिं कृत्वा अन्तरुच्यते ।ऽ इति भाष्यम् । बहिरन्तश्च इत्युक्ते मध्ये अभावे प्राप्ते इदमुच्यते--अचरं चरमेव चेति । बहिर्विद्यमानान्तर्विद्यमानयोर्मध्ये च यच्चराऽचरं जङ्गमस्थावरदेहाभासं तदपि तदेव ज्ञेयं ब्रह्मास्तीति संबन्धः । विषयादिरूपेण बहिर्विद्यमानस्य ब्रह्मणः प्रत्यगात्मरूपेणान्तर्विद्यमानस्य च ब्रह्मणो मध्ये च यद् भूतं नानाविधदेहात्मना भासमानं तदपि ज्ञेयं तत्त्वं सएवेत्यर्थः । यथा रज्जुः सर्पाभासः । ननु यदि अचरं चरमेव च व्यवहारविषयं सर्वं ज्ञेयं ब्रह्म वास्ति किमिति सर्वैर्ब्रह्मेति न विज्ञायते इत्यत उच्यते-सूक्ष्मत्वादिति । सत्यम् । सर्वाभासं तत् तथापि व्योमवत् सूक्ष्मम् अतः सूक्ष्मत्वात् स्वेन रूपेण विदुषां ज्ञेयमपि अविदुषाम् अविज्ञेयम् अस्ति । विदुषां तु ऽआत्मैवेदं सर्वम्ऽ (छा० ७।  
+२५।२) ऽब्रह्मवेदं सर्वम्ऽ (बृ० २।  
+ज्ञेयस्य ब्रह्मणोऽस्तित्वस्यानुमाने हेत्वन्तरमाह- अविभक्तमिति । किञ्च भूतेषु सर्वप्राणिषु अविभक्तञ्च प्रतिदेहं व्योमवत् तदेकमेवास्ति अभिन्नम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सर्वेषां ज्ञानकर्मेन्द्रियाणां गुणास्तद्धर्माः श्रवणवचनादिव्यापाराः तेषामाभासः प्रतिभासमात्रं यस्य तत्सर्वेन्द्रियगुणाभासम्, तद्व्यवहारास्पदत्वेन प्रतीयते परम्; वस्तुतस्तु सर्वेन्द्रियविवर्जितम् । तथा च श्रुतिः— ऽध्यायतीव लेलायतीवऽ ऽअपाणिपादो जवनो ग्रहीता पश्यत्यचक्षुः स शृणोत्यकर्णःऽ इत्यादिः । अत्र ध्यानं बुद्धीन्द्रियव्यापारोपलक्षणम्, लेलायनं तु चलनं कर्मेन्द्रियव्यापारोपलक्षणम् । सर्वेन्द्रियविवर्जितत्वे हेतुः— असक्तं परमार्थतः सर्वसंबन्धशून्यम्; तथापि सर्वभृत्सर्वाधारभूतम्, निरधिष्ठानभ्रमायोगात् । तथा परमार्थतो निर्गुणमपि गुणभोक्तृ सत्त्वादिगुणपालकम् ।  
+किं च,
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+च तानि इंद्रियाणि ज्ञानकर्मेन्द्रियाणि सर्वेन्द्रियाणि सर्वेन्द्रियाणां गुणाः शब्दादयः सर्वेन्द्रियगुणेषु भासत इति सर्वेन्द्रियगुणाभासं अथवा सर्वेन्द्रियगुणानां आभासः कांतयः यस्मात् तत् अथवा सर्वेन्द्रियगुणान् भासयति तत् । सर्वेन्द्रियविवर्जितं सर्वाणि च तानि इंद्रियाणि च सर्वेन्द्रियाणि सर्वेन्द्रियैः ज्ञानकर्मेन्द्रियैः विवर्जितं रहितं सर्वेन्द्रियविवर्जितम् । ऽअपाणिपादो जवनो गृहीता पश्यत्यचक्षुः स शृणोत्यकर्णःऽ इति श्रुतेः । असक्तं संगेषु सक्तं न भवति तत् असक्तं संगशून्यम् । तथापि एवं सत्यपि सर्वभृत् सर्वं भूतभौतिकं बिभर्ति तत् सर्वभृत् रज्जुसर्पवत् सर्वापादनत्वेन सर्वाधारमिति भावः । निर्गुणं सत्त्वादिगुणविलक्षणं गुणभोक्तृ गुणानां सत्त्वादीनां भोक्तृ पालकं गुणभोक्तृ ।  
+अविभक्तमिति । किंच कीदृशं तत् ज्ञेयम् । भूतेषु स्थावरजंगमात्मकेषु अविभक्तं विभक्तं न भवति तत् अविभक्तं कारणात् कार्यस्य अनन्यत्वात् कार्येषु कारणरूपेण अभिन्नम् । तथा मृदि घट इव कार्यरूपेण विभक्तमिव स्थितम् । न तु विभक्तमित्यर्थः । भूतभर्तृ स्थितिकाले पालनसमये भूतभर्तृ भूतानि बिभर्ति तत् भूतभर्तृ भूतानां पालकं चेत्यपरं ग्रसिष्णु संहारकाले ग्रसनशीलं ग्रसिष्णु भूतानां संहारकं चेत्यपरं प्रभविष्णु उत्पत्तिकाले प्रभवशीलं प्रभविष्णु भूतानां उत्पादकम् । ऽयतो वा इमानि भूतानि जायंतेऽ इति श्रुतेः ।
 </details>

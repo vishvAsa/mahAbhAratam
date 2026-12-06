@@ -141,6 +141,22 @@ I dwell as their Self and I alone am the object of worship by sacrifice. In this
 <details><summary>Govindacharya</summary>
 
 'Adhib-hūtam is that which is of the nature of the perishable; and Adhidaivatam is Purusha (the enjoyer); and Adhiyajña in this body, is Myself, O Best of beings!'
+
+By Adhibhūtam,—that which is to be known by the fortune-seeker (aiṣvary-ārthi)—is that which is of the perishable nature, the transcendentally subtile principles of sound, touch, etc., with their supports—the senses—which are latent in the elements, ether (ākāṣa etc.,), and develope therefrom. The subtile and transcendentally exquisite sound, touch, colour, taste and smell—with their supports the (senses)—are mentioned here as objects upon which the fortune-seeker has necessarily to contemplate.
+
+Adhi-daivatam is Purusha; Purusha is the conscious spirit—the enjoyer,—whose status becomes above (adhi) the daivatas, the celestials or minor gods, such as Indra, Prajāpati and all such lower divinities. (Not merely above them in position but the) Purusha is one who becomes the enjoyer of rare and keenly exquisite (vilakshana) delights of sound etc., surpassing even those that pertain to such celestials as Indra, Prajāpati etc.,[^gov_8_4_1]
+
+[^gov_8_4_1]: To him who gets riches through loving God, the delights granted are of such kind.
+
+The fortune-seekers (aiśvary-ārthi) have to meditate on such a Purusha, as the enjoyer of subtle transcendent delights; and this is what is called 'knowing the adhidaivatam.'
+
+Adhiyajña is Myself:[^gov_8_4_2] The appellation Adhiyajña denotes Myself. It means that I am He, Who is present in Indra etc., that constitute My body—as He who is worshipped by sacrifices (yajñas.)
+
+[^gov_8_4_2]: Vide Taitti: Samh: i-74 (yajño vai Vishṇuḥ).
+
+The Adhiyajña is thus the Indwelling Myself and is He Whom all the three classes of My devotees (bhaktas) have to contemplate in all their acts of worship, viz: The Mahā-yajñās,[^gov_8_4_3] the Nitya and the Naimittika duties.
+
+[^gov_8_4_3]: Manu, iii, 69-71, note 2, p. 96.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -574,4 +590,9 @@ Page 10 of 57
 three अधिकारिs is made clear.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O best person Arjuna! ADhi-bhuutha are all the perishable material entities that originated from the Pancha-Bhuuthas. ADhi-dhaivatha is the Purusha, as individual Self in all beings, who enjoys these material entities. ADhi-yajna is Myself (Bhagavaan Sri-Krishna) in all beings (as Antharyaami – the Super-Soul).
 </details>

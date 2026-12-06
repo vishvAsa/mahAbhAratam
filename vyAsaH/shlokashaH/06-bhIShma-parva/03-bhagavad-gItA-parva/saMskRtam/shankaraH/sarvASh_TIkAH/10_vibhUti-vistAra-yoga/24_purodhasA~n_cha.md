@@ -116,6 +116,8 @@ Sarasam, among large expanses of water, among reservoirs dug by gods (i.e. among
 <details><summary>Mahadeva Sastri</summary>
 
 And of the household priests of kings, O son of Prithâ, know Me the chief one, Brihaspati; of generals I am Skanda, of lakes I am the Ocean.
+
+Brihaspati is the chief of priests, because he is the household priest of Indra. Skanda is the general of the Gods. Of the natural—i.e., made by the Gods—reservoirs, I am the Ocean.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -133,4 +135,21 @@ And of the household priests of kings, O son of Prithâ, know Me the chief one, 
 अकुण्ठित-पराक्रमत्वात् ।  
 सरसां देव-खातानां समुद्रो ऽस्मीत्याह—सागर इति ।  
 भृग्वेकाक्षर-जपयज्ञहिमाद्रयो ऽपि मद्धिभूतित्वेन सेव्या इत्याचष्टे—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+च = किञ्च हे पार्थ पुरोधसां राजपुरोहितानां मध्ये मुख्यं प्रधानं बृहस्पतिं मां विद्धि जानीहि । बृहस्पतिर्हि देवराजस्येन्द्रस्य पुरोधाः इति मुख्योऽस्ति । सेनानीनाम् सेनापतीनां मध्ये अहं स्कन्दोऽस्मि देवसेनापतिः । सरसां यानि देवखातानि सरांसि तेषां मध्ये अहं सागरः समुद्रोऽस्मि ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+‘इन्द्रस्य सर्वराजश्रेष्ठत्वात्तत्पुरोधंसं बृहस्पतिं सर्वेषां पुरोधसां राजपुरोहितानां मध्ये मुख्यं श्रेष्ठं मामेव हे पार्थ विद्धि जानीहि । सेनानीनां सेनापतीनां मध्ये देवसेनापतिः स्कन्दो गुहोऽहमस्मि । सरसां देवखातजलाशयानां मध्ये सागरः सगरपुत्रैः खातो जलाशयोऽहमस्मि ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+पुरोधसामिति । किं च हे पार्थ! त्वं पुरोधसां पुरोहितानां मध्ये मुख्यं बृहस्पतिं देवपुरोहितं मां विद्धि जानीहि । किं च सेनानीनां सेनाः नयंति ते सेनान्यः तेषां सेनानेतॄणां मध्ये स्कंदः षण्मुखः देवसेनानीः अहं अस्मि । किं च सरसां स्थिरोदकानां मध्ये सागरः समुद्रः अस्मि ।
+
+अस्मि।
 </details>

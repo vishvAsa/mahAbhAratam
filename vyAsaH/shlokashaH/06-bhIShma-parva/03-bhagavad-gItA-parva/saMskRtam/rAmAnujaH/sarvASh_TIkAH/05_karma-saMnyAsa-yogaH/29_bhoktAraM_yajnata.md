@@ -97,6 +97,12 @@ The meaning is that knowing Me as the Supreme Lord of all the worlds and the 'fr
 <details><summary>Govindacharya</summary>
 
 ‘Knowing Me to be the Acceptor of sacrifices (yajñas) and penances (tapas), the Great Lord of the Kosmos, the Friend of all beings, one goeth to Peace.’
+
+Knowing Me, to be the Accepter (bhoktā) of sacrifices and penances (or austerities),—to be the High Lord of the Universe, as declared in: ‘Him, the Supreme Lord Sovereign of lords’[^gov_5_29_1];—knowing Me to be the intimate Friend of all creatures, one attains Peace.
+
+[^gov_5_29_1]: Śvet: Up°. 6-7 ‘Tam Īśvarāṇām paramam Maheśvaram.’
+
+This means: that if Karma-yoga,—which is the sum total of all duties—be performed as acts of My worship, that way of doing Karma-yoga is the easiest. As worshipful service to Me, it is easy for them. Moreover, who would not do such service when it is one to be rendered to a Universal Friend?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -332,4 +338,21 @@ Shankaracharya says Narayana is Sarveshvara
 पञ्चमोऽध्यायः  
 
 Page 63 of 63
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such Yogi-s know that the Supreme Lord Sri-Krishna is the enjoyer of all Vedhic rituals and sacrifices and He is the Supreme Lord of all the Universes (all 14 worlds including those of gods) and a friend (well-wisher) of all beings, will attain peace (after attaining Sri-VaikunTam, either by practicing Bhakthi-Yoga or by SaraNaagathi through an Aachaarya).
+
+(Lord Sriman-Narayana is the Supreme Lord of all the gods, Ruler of all the 14 worlds, of all the Universes, is summarized in the SwethaaSwathaara-Upanishath 6-7 as: तम् ईश्वराणां परमं महेश्वरं तं देवतानां परमं च दैवतम् । पतिं पतीनां परमं परस्ताद् विदाम देवं भुवनेशम् ईड्यम् ॥६-७॥).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे संन्यास-योगो नाम पञ्चमो ऽध्यायः ॥५॥
+
+ithi Srimath Bhagavadh-Giithaasu Upanishathsu Brahma vidhyaayaam  
+Yoga Saasthre Sri KrishNa-Arjuna samvaadhe Samnyaasa Yogo naama  
+panchama:-aDhyaaya: 5
+
+Thus ends the Fifth Chapter named Samnyaasa-Yoga, in the Upanishath - Bhagavad-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Lord Sri-Krishna and Arjuna.
+
+***
 </details>

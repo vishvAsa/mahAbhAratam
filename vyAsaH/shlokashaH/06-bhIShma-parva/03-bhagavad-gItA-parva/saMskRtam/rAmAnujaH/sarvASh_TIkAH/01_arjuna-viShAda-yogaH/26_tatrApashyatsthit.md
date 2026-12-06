@@ -76,3 +76,8 @@ title = "26 तत्रापश्यत्स्थितान्पार�
 
 Pārthafootnote{Arjuna, see note 1, p. 15.} saw there his sires and grandsires, preceptors, maternal uncles and brothers, sons and grand-sons; and comrades as well.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Then, Arjuna saw them all, just in front of him, all related very closely to him, like fathers, grand-fathers, teachers, maternal-uncles, brothers, sons, grand-sons and friends etc.., .
+</details>

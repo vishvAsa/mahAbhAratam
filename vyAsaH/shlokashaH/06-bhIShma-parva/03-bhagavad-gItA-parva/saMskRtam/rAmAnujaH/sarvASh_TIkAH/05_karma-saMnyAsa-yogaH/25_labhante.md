@@ -123,7 +123,19 @@ For those possessing the characteristics mentioned above, Sri Krsna now teaches 
 
 <details><summary>Govindacharya</summary>
 
-'Those, the Seers, who have cut the 'pairs'footnote{See note 3, p: 42.} asunder, have set their minds on ātma, who delight in the well-being of all beings,—assoiled of taints—obtain brahma-nirvāṇa.'
+'Those, the Seers, who have cut the 'pairs'[^gov_v_5_25_1] asunder, have set their minds on ātma, who delight in the well-being of all beings,—assoiled of taints—obtain brahma-nirvāṇa.'
+
+[^gov_v_5_25_1]: See note 3, p: 42.
+
+Chinna-dvaidhāḥ, = Those who are rid of the 'pairs': 'cold-heats' and so on.
+
+Yat-ātmānaḥ = Those who have tutored their minds into ātma.
+
+Sarva-bhūta-hite ratāḥ = Those who ever wish for all other creatures, the happiness or good they would have for themselves.
+
+Rishis are the intent Seers of ātma. Those who are of this description get rid of all the impurities that are hostile to the realization of ātma, and then obtain brahma-nirvāṇa (ātma-bliss).
+
+That brahma (ātma) is very accessible (i.e., most easily reached) is now explained:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -255,4 +267,9 @@ pure and is similar in all.
 the Self, one would get rid of all obstacles is indicated by क्षीणकल्मषा: which is अनिष्टनिवृत्ति and the  
 इष्टप्राप्ति is indicated as ब्रह्मनिर्वाणं लभन्ते – the bliss of the experience of Self. ब्रह्म here is Jivatman.  
 It also reminds that knowledge is purifying in nature as told न हि ज्ञानेन सदृशम् पवित्रमिह विद्यते.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such Sages (devoted to the vision of the Supreme-Self), who are free from all pairs of opposites (pain & pleasure, distress & happiness, cold & heat, honor & dishonor etc..,), whose minds are focused on the Supreme-Self (a subdued mind, with all the senses under control) and who are striving for the welfare of all beings, will be cleansed of all their sins (imperfections) and attain the Bliss of enjoying that Supreme-Brahman (the Supreme Lord Sriman-Narayana / Bhagavaan Sri-Krishna, in Sri-VaikunTam).
 </details>

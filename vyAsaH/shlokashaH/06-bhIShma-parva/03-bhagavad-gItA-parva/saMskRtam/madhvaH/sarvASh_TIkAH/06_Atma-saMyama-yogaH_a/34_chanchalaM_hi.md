@@ -15,4 +15,18 @@ title = "34 चञ्चलं हि"
 <details><summary>Subba Rau</summary>
 
 Restless indeed is the mind, O Krishna; it is rebellious, strong, and unshaken (incorrigible); I think its control is very difficult as of the wind.
+
+It is rebellious : it throws the body and the organs into great agitation; strong : difficult to subdue by reasoning; and incorrigible : for anything that is good. As the blasts of wind cannot be restrained by throwing anything in its way; likewise, it is impossible to obtain perfect control over the mind. (34.)
+
+A. Admitting the fickleness or restlessness of the mind, &c., the Lord states the method of making that conquest.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+तदेव कुत इत्यत उक्तं– चञ्चलं हीति । सकलप्रमाणानुभव-सिद्धं तस्य चाञ्चल्यमिति द्योतयितुं हिशब्दः । प्रमाथि प्रमथनशीलं बलवद् विवेकेनाप्यजेयं दृढं विषयवासनाऽनुविद्धतया दुर्भेदम्, तस्य मनसो निग्रहं वायोरिव सुदुष्करं मन्ये इत्यर्जुनप्रश्नं स्वयमङ्गीकृत्य मनोनिग्रहोपायो भगवतोपदिश्यत इत्युच्यते भगवानुवाच– असंशयमिति । महाबाहो मनो दुर्निग्रहं स्वतश् चलम् इत्यत्र असंशयम्, अर्थाभावेऽव्ययीभावः संशयाभावः । तथाऽपि अभ्यासेन विषयवैराग्येण च गृह्यते निगृह्यते । तुरेवार्थः ॥ ३४ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+चञ्चलं सदाऽतिचलनस्वभावं मनो हि प्रसिद्धमेवैतत् भक्तानां पापादिदोषान् सर्वान् वारयितुमशक्यानपि कर्षति तेषामेव सर्वथा प्राप्तुमशक्यानपि पुरुषार्थानाकर्षति³ प्रापयतीति वा कृष्णः तेन सम्बोधयन् दुर्निवारमपि चित्तचाञ्चल्यं निवार्य दुष्प्राप्यमपि समाधिसुखं त्वमेव प्रापयितुं शक्नोषीति सूचयति। न केवलं चञ्चलम्, प्रमाथि शरीरमिन्द्रियाणि च प्रमथितुं क्षोभयितुं ⁴ शीलं यस्य तत्। किञ्च, बलवत् अभिप्रेताद्विषयात् केनाप्युपायेन निवारयितुं न शक्यम्। किञ्च दृढं वासनासहस्रानुस्यूतत्वाद्धेतुमशक्यं तस्यातिदृढतया बलवतो बलवत्तया प्रमाथिनः प्रमाथित्वादतिचञ्चलस्य महामत्तस्य राजस्येव मनसः निग्रहं निरोधं निवृत्तिकतयाऽवस्थानं सुदुष्करं सर्वथा कर्तुमशक्यं मन्ये वायोरिव यथाऽऽकाशे दोधूयमानस्य वायोर्निश्चलत्वं सम्पाद्य निरोधनमशक्यं तद्वत्। उत्तरमाह - असंशयमिति॥
 </details>

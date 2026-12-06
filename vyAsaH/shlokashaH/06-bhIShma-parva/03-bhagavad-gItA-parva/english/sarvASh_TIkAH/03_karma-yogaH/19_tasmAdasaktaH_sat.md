@@ -35,9 +35,33 @@ title = "19 तस्मादसक्तः सततम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Therefore always perform action which has to be done, unattached; verily, man attains the highest by performing action unattached.
+
+An action is useless only for such a man of knowledge and not for any other, therefore perform action. This is being stated: Therefore etc. Perform well, unattached, without attachment for the fruit, action which has to be done, which is prescribed (by Scriptures) and compulsory, actions like regular and occasional rites. For, by performing action unattached, man attains the highest, Liberation, through purification of the mind and knowledge.
 </details>
 
 <details><summary>Telang</summary>
 
 He has no interest at all in what is done, and none whatever in what is not done, in this world; nor is any interest of his dependent on any being. Therefore always perform action, which must be performed, without attachment. For a man, performing action without attachment, attains the Supreme.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Therefore, always do work that should be done, without attachment. The man who performeth work without attachment, attaineth to the Supreme.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Therefore, do thou always perform actions which are obligatory, without attachment;—by performing action without attachment, one attains to the highest.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Therefore, without attachment, constantly perform action which is duty, for, by performing action without attachment, man verily reacheth the Supreme.(19)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Therefore, without attachment, constantly perform action which is duty, for by performing action without attachment, man verily reacheth the Supreme. (19)
+
+**तस्मात्** therefore; **असक्तः** unattached; **सततं** always; **कार्यं**(necessary) to be done; **कर्म** action; **समाचर** perform; **असक्तः** unattached; **हि** indeed; **आचरन्** performing; **कर्म** action; **परं** the Supreme; **आप्नोति** obtains; **पूरुषः**man.
 </details>

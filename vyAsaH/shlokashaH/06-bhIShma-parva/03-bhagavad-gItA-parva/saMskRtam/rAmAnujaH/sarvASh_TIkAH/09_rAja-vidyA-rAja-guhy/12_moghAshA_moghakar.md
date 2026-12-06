@@ -91,6 +91,16 @@ Whatever they do regarding Me, the Lord of all, is done with an attitude that I 
 <details><summary>Govindacharya</summary>
 
 'Wedded to the deceitful fiendish and demoniac nature, they are of vain hopes, vain acts, vain knowledge, and of perverted minds'.
+
+The fiendish (rākshasī), the demoniac (āsurī) nature is inveigling, and shuts out from view the superior nature and the qualities of infinite mercy etc., which are hidden under My anthropomorphic exterior. And this, they espouse. And they become,
+
+Mogh-āśāh = of vain appetites, or longings destined to remain unfulfilled;
+
+Mogha-karmāṇaḥ = of vain endeavours; Mogha-jñānāḥ=of vain knowledge or fruitless knowledge, inasmuch as they have wrong notions of all movable and non-movable things which belong to Me;
+
+Vichetasaḥ=Likewise bereft of true understanding concerning everything.
+
+By taking Me, the Lord of all, as but resembling any ordinary mortal, whatever man may do towards Me, and whatever efforts, with any end in view, may he begin, shall all go in vain.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -381,4 +391,11 @@ When Jnaana is vipareeta, phala also will be vipareeta…
 कुर्वते, तत् सर्वं मोघं भवति इत्यर्थः – When they think I am like any other and equate ME with others,  
 
 whatever they do keeping me as the object will be futile as they have wrong knowledge. They do not know that I am different and distinct from everything else. Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such people with deprived intelligence, cultivate a nature similar to that of demons and monsters, which is deluding them (not revealing the truth about Bhagavaan’s true nature of Compassion, Generosity, Parental-Nurturing, etc..,). Such people’s hopes are vain, actions are unfruitful and knowledge is also very much perverted (due to their Rajo-guNa and Thamo-guNa). They become deluded, devoid of any discrimination.
+
+(Ignorant people are unable to understand the difference between bound-Souls taking birth, to go through their individual Karma-Phalam and the Divine Incarnations of the Supreme Lord Sriman-Narayana, through His own Free-Will. The Supreme Lord Sriman-Narayana will decide when, where and how He will Incarnate and who will be His parents, friends and what Divine Sportive activities - Liila-s He wants to exhibit during all those Billions of Incarnations. He decides who are the SaaDhu-s to be protected, who are the Evil-doers to be wiped out and how to establish Dharma on firm footing in all Yuga-s and at all times - past, present and future).
 </details>

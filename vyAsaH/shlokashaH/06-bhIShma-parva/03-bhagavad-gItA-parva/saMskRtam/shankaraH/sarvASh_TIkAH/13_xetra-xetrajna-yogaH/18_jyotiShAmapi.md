@@ -279,7 +279,21 @@ title = "18 ज्योतिषामपि"
 
 <details><summary>Mahadeva Sastri</summary>
 
-Thus the Kshetra, as well as knowledge and the Knowable, have been briefly set forth. My devotee, on knowing this, is fitted for My state.
+The Light even of lights, That is said to be beyond darkness. Knowledge, the Knowable, the Goal of knowledge, (It) is implanted in the heart of every one.
+
+The Knowable supports beings during sthiti, the period of sustenance of the Universe; and It devours them at pralaya, i. e., at the time of dissolution. It generates them at the time of utpatti, the origin of the Universe, just as a rope gives rise to an illusory snake.
+
+(Objection);—If the Knowable, though existing everywhere, is not perceived, then It is but darkness (Tamas).
+
+(Answer):—No.—What then?—
+
+Moreover:
+
+That, the Knowable, is the Light even of lights[^ms_13_18_1] such as the sun. Indeed these latter shine only when illumined by the light of the consciousness of the Self. The Chants say: ‘That Light by which illumined the sun shines’—(Taitt. Br. 3-12-9.)
+
+[^ms_13_18_1]: The existence of Brahman, the Knowable, can be recognised as the Light illumining the sun, etc., and reason (buddhi), etc.—(A.)
+
+‘By Its light all this shines’—(Svet. Up. 6-14). So says the smṛiti also here (in the Bhagavad-gîtà xv. 12.) It is said to be uncontaminated by Tamas, by ajñâna, by nescience.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -304,4 +318,20 @@ Thus the Kshetra, as well as knowledge and the Knowable, have been briefly set f
 सर्वस्य प्राणि-जातस्य हृदि प्रत्यग्-भेदेन विशेषतस्तिष्ठतीति विष्ठितम् ।  
 सर्वगम् अपि तत्रैवोपलभ्यमानत्वादित्यर्थः ।  
 क्षेत्र-क्षेत्रज्ञ-याथात्म्य-स्वरूपम् उक्त्वा तज्ज्ञानफलमुपसंहरति—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+क्षेत्रज्ञस्येति तदपनयनेन ज्ञेयत्वमुक्तम् ‘न सत् तन्नासदुच्यते’ इति । उपाधिकृतं मिथ्यारूपमपि अस्तित्वाऽधिगमाय ज्ञेयधर्मवत् परिकल्प्य उच्यते ‘सर्वतः पाणिपादं तदि’त्यादिना । ‘तथाहि सम्प्रदायविदां वचनम् ‘अध्यारोपापवादाभ्यां निष्प्रपञ्चं प्रपञ्च्यते’ इति ।’ इति भाष्यम् । अनेन श्लोकेन सर्वतः पाणिपाददिकम् अध्यारोप्य ‘न सत् तन्नासदुच्यते’ इत्यनेन तस्य निषेधः (अपवादः) कृत इति बोध्यम् । ‘ब्रह्मणः शक्तिःसन्निधिमात्रेण प्रवर्तनसामर्थ्यम् इत्यानन्दगिरिः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+तत्क्षेत्रज्ञाख्यं ज्ञेयवस्तु ज्योतिषामादित्यादीनामपि ज्योतिरवभासकमित्युच्यते ऽयेन सूर्यस्तपति तेजसेद्धःऽ ऽतस्य भासा सर्वमिदं विभातिऽ इत्यादिश्रुतिभिः। तथा तमसः अज्ञानात्वरं तेनास्पृष्टमित्युच्यते ऽआदित्यवर्णं तमसः परस्तात्ऽ इत्यादिभिः। तथा ऽप्रज्ञानं ब्रह्मऽ ऽतद्विजिज्ञासस्वऽ इत्यादिभिर्ज्ञानं ज्ञेयं च तदेवोच्यते। तथा ऽयो वेद निहितं गुहायाम्ऽ ऽआत्मा गुहायां निहितोऽस्य जन्तोःऽ ऽसर्वस्य चाहं हृदि संनिविष्टःऽ ऽअहमात्मा गुडाकेश सर्वभूताशयस्थितःऽ इत्यादिभिस्तदेव सर्वस्य प्राणिजातस्य हृदि स्थितमित्युच्यते। यद्येवं किमिति न सर्वैर्ज्ञायते? तत्राह— ज्ञानगम्यमिति । ऽअमानित्वमदम्भित्वम्ऽ इत्यादिलक्षणेन पूर्वोक्तज्ञानसाधनेन ग्राह्यमित्यर्थः ।  
+उपदिष्टमर्थमुपसंहरति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ज्योतिषामिति । किंच कीदृशं तत् ज्ञेयम् । ज्योतिषां चंद्रसूर्यादीनां ज्योतिः प्रकाशकम् । ऽतमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभातिऽ इति श्रुतेः । ज्ञानिभिः इति शेषः । तमसः अज्ञानात् परं विलक्षणं तत् ज्ञेयं उच्यते कथ्यते । ज्ञानं ज्ञायते सर्वं अनेनेति ज्ञानम् । ज्ञेयं तदेव परमपुरुषार्थत्वात् मुमुक्षुभिः ज्ञातुं योग्यं ज्ञेयं ज्ञानगम्यं ज्ञानेन आत्मानात्मलक्षणेन गम्यते प्राप्यत इति ज्ञानगम्यम् । एतादृशं ज्ञेयं कुत्रस्थितम् ? । सर्वस्य प्राणिजातस्य हृदि अंतःकरणे विष्ठितं विविधाकारसमुदायरूपेण स्थितम् । ज्ञेयं विना किमपि नास्तीति समुदायार्थः ।
 </details>

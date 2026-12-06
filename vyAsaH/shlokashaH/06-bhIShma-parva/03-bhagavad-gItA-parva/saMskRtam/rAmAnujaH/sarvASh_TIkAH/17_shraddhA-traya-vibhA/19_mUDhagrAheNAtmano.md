@@ -53,6 +53,8 @@ That austerity which is practised from deluded notion, viz., from the obstinate 
 <details><summary>Govindacharya</summary>
 
 'That is declared as Tāmasa-Tapas which by the witless willed is done to torture self, or others to hurt.'
+
+Mūḍhāḥ = the witless or stupid. Mūḍha-grāheṇa = By the will or resolve of the stupid. Whatever Tapas is done by such foolish resolve, regardless of one's own capacity etc., (to carry it out), and to torture himself, or for causing hurt to others, is called Tāmasa.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -186,4 +188,9 @@ capability of self etc. Such vratas should be performed.
 Causing harm to others is अधर्म and so any act which causes harm to others is said to be  
 
 taamasa. Taamasaguna causes ignorance. Thinking dharma as adharma and so on. Page 34 of 48 [[P35]] Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Austerities performed with deluded notions (by the superstitious and the ignorant), and employing prohibited methods (self-mortification and self-torture) and to ruin others (Kshudhra-Puuja-s), are of Thaamasik nature.
 </details>

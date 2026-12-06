@@ -186,7 +186,33 @@ Just like that here it is going to be stated in the conclusion of the account of
 
 <details><summary>Govindacharya</summary>
 
-'I am the Soul, Guḍākeṣa!footnote{Lit: the Conqueror of Sleep (guḍāka = sleep).} enthroned in the hearts of all beings. I am the Beginning, the Middle as well as the End of all creatures.'
+'I am the Soul, Guḍākeṣa![^gov_v_10_20_1] enthroned in the hearts of all beings. I am the Beginning, the Middle as well as the End of all creatures.'
+
+[^gov_v_10_20_1]: Lit: the Conqueror of Sleep (guḍāka = sleep).
+
+That the Powers of the Lord connoted by the term Yoga, viz: the Ruling of all creatures—or their Governance—is displayed by His abidance in every creature as its Soul, and that that term also connotes the function of the Lord as the Creator, the Protector, and the Destroyer of all, is now clearly declared (thus):
+
+In the hearts of all beings, who constitute My body, I am seated as their Ātma (Soul)—To be the Ātma is indeed to be in every manner the Support, the Ruler and the Master. As so it is further declared: ‘In the heart of all am I firmly seated; from Me is memory, reason and conjecture etc’ (Gītā: xv-15).
+
+‘Īśvara, Arjuna! resides in the hearts of all beings, causing them, by māyā, to whirl on the (Karma-) machine.’ (Gītā: xviii-61)
+
+Chant the Śrutis also thus:—
+
+‘He, Who is seated in all beings,—Who is Innermost than all beings,—Whom all the beings ken not,—of Whom all beings form the body,—Who rules in the interior of all beings,—is thy Ātma, Antaryāmī, (Inner Ruler), Immortal’[^gov_10_20_1]
+
+[^gov_10_20_1]: Bri: Up: 5-7-15. ‘Yas sarveshu bhūteshu tishṭhan sarvebhyo bhutebhyo'ntaro etc.,’
+
+‘He, Who seated in Ātma-Who is in the interior of ātma,—Whom ātma do not know—of Whom ātma is body—Who rules the interior of ātma—is thy ātma, Inner Ruler, Immortal.’[^gov_10_20_2]
+
+[^gov_10_20_2]: Bṛi: Up: 5-7-22. ‘Ya ātmani tishṭhan ātmano'ntaro etc.,’
+
+So seated then,—as Ātma—among all creatures, I am their Beginning, their Middle and their End, i. e., the Cause of their evolution, persistence and dissolution.
+
+Thus having shown how the Lord abides in all His manifested beings as their Soul, and how all terms in their ultimate reference (sāmānādhi-karaṇya)[^gov_10_20_3] connote the Lord Himself, this community of reference[^gov_10_20_4] as subsisting between the Lord and His manifested Kosmos is now illustrated (by many noted instances): Verily only then, can all terms have such ultimate connotation, as referring to the Lord, when He is in them as their Soul; as for example, the terms such as Deva, man, bird, tree etc., though denotative of the corporeal exterior, is connotative of the souls which indwell those exterior forms. The same rule holds good in regard to terms ultimately connotatively referring to the Lord Himself in His aspect as the Soul (of things denoted by such terms),—as will be shown in verse:—'Movable or immovable, nothing exists without Me, but within Me etc' (Gītā: x-39); a passage postulating the existence of nothing save as dependent on the Lord. That dependent existence means that which depends as 'the ruled by the Lord' was declared in the beginning:—'From Me moves all etc' (Gītā x-2).
+
+[^gov_10_20_3]: Means, that two or more terms signifying different ideas, referring to but one object, such as the terms yellow and round etc., in the expression, yellow round orange referring to the object orange. ‘The relation of co-ordinates.’
+
+[^gov_10_20_4]: Means, that two or more terms signifying different ideas, referring to but one object, such as the terms yellow and round etc., in the expression, yellow round orange referring to the object orange. ‘The relation of co-ordinates.’
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -803,4 +829,11 @@ also for creation. That is told as सुकृत in Taittiriya – यद्�
 स्थिति लय कारणम्.  
 
 Page 49 of 77
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (GudaakeSa, Arjuna, who conquered the sleep – the thamo-guNa) I am (Bhagavaan Sri-Krishna) the Self, dwelling in the hearts of all beings and I am the beginning (the material cause), the middle (the cause of sustaining) and also the end (cause of dissolution) of all beings (Creator, Sustainer and Destroyer of all beings – gods, humans, animals including reptiles and birds and trees and plants).
+
+(Bhagavaan Sri-Krishna says that He is seated in the hearts of everyone in Bhagavad-Gita – B.G. 15-15 and repeats the same in B.G. 18-61 that He is dwelling in the hearts of everyone. BRuhadhaaraNyaka-Upanishat 3-7-15 describes very clearly that – the Supreme Lord Sriman-Narayana dwells in all beings, all beings do not know Him, whose Divine Body all Beings are, who controls all beings from within, is that immortal Self – “यः सर्वेषु भूतेषु तिष्ठन् सर्वेभ्यो भूतेभ्यो ऽन्तरो यꣳ सर्वाणि भूतानि न विदुर् यस्य सर्वाणि भूतानि शरीरं यः सर्वाणि भूतान्य् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य्-अमृत इत्य् अधिभूतम् अथाध्यात्मम् ॥“).
 </details>

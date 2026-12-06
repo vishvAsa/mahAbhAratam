@@ -161,7 +161,19 @@ The supremacy of this light (i.e., individual self) consists in its capacity to 
 
 <details><summary>Govindacharya</summary>
 
-'That which the sun illumes not, nor the moon nor fire; That, My supreme light, going whence they return not.'footnote{I. Vide, Kaṭh: Up°: II-4-9; and Muṇḍ: Up°: II-2-11.}
+'That which the sun illumes not, nor the moon nor fire; That, My supreme light, going whence they return not.'[^gov_v_15_6_1]
+
+[^gov_v_15_6_1]: I. Vide, Kaṭh: Up°: II-4-9; and Muṇḍ: Up°: II-2-11.
+
+That ātma-light, no sun can illuminate (by its light), nor the moon nor the fire; for intelligence (or wisdom) indeed is that which gives light to all. The external luminaries are only so far helpful as to scatter the obscurity that intervenes between the senses and their objects. What illumines (or reveals) this—viz., ātma—is Yoga.[^gov_15_6_1]
+
+[^gov_15_6_1]: Yoga: meditation, devotion etc walking any of the several Paths of Salvation.
+
+Its antagonist is the time-less karma; and 'conquest' of this (antagonist), it was shown, is by accepting the Blessed Lord as the Deliverer, by attaining Whom there is no reversion to the world, etc., (Gī: XV-4).
+
+That light supreme (=paramam dhāma) is Mine, i. e., belongs to Me, i. e., belongs to My splendour; is a portion (aṁśa) of Myself.
+
+The supremacy (=paramatvam) of this light consists in its efficiency to light up (with its intelligence) even the sun etc., for, the lights, such as the sun and the rest can never illumine the light of intelligence (jñāna or consciousness); intelligence alone is the all-illuminator.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -518,4 +530,11 @@ other works according to shruti, smruti and sutra pramanas.
 
 आदित्यादीनाम् अपि प्रकाशकत्वेन तस्य परमत्वम् । आदित्यादीनि हि ज्योतींषि न ज्ञानज्योतिषः प्रकाशकानि, ज्ञानम् एव  
 हि सर्वस्य प्रकाशकम् – And it is said to be supreme because only Jnana can enlighten everything.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Sun, Moon, Fire etc.., get their power from Bhagavaan Sri-Krishna only)
+
+”That Supreme state (reaching Parama-Padham - Sri-VaikunTam), attaining which an individual Soul will NEVER return (to this mortal world of repeated cycles of Births-&-Deaths), is Mine (Bhagavaan Sri-Krishna’s). The Sun does not illuminate (that Sri-VaikunTam), nor Moon nor Agni (Jnaana alone illuminates the Sun, Moon and Agni).
 </details>

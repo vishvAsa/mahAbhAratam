@@ -35,9 +35,34 @@ title = "65 प्रसादे सर्वदुःखानाम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 When this serenity is attained there results the destruction of all his misery. Verily, the wisdom of the serene-minded one gets steady soon.
+
+What happens when serenity is attained? This is being stated: When this etc. When this serenity is attained there results the destruction of all misery. Further, the wisdom of the serene-minded one gets steady.
 </details>
 
 <details><summary>Telang</summary>
 
 When there is tranquillity, all his miseries are destroyed, for the mind of him whose heart is tranquil soon becomes steady.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+In tranquillity, all sorrow is destroyed. For the intellect of him who is tranquil-minded, is soon established in firmness.
+
+> *Note:* That is, firmly concentrates itself on the Self.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+In that Peace the extinction of all pains ariseth for him, for of him whose heart[^73]is peace-ful the Reason[^74]soon attaineth equilibrium. (65)
+
+[^73]: "* Chetah."
+
+[^74]: "+ Buddhi."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+In that Peace the extinction of all pains ariseth for him; for of him whose heart is peaceful the Reason soon attaineth equilibrium. (65)
+
+**प्रसादे** in (the state of) peace; **सर्वदुःखानां = सर्वेषां दुःखानां** (of) all, of pains; **हानिः**destruction; **अस्य** of him; **उपजायते** arises; **प्रसन्नचेतसः = प्रसन्नं चेतः यस्य तस्य** peaceful, mind, whose, his; **हि** indeed; **आशु** quickly; **बुद्धिः** the Reason; **पर्यवतिष्ठते** settles down.
 </details>

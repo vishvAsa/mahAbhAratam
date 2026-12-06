@@ -35,9 +35,28 @@ title = "10 न द्वेष्ट्यकुशलम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The relinquisher endued with Sattva and a steady understanding, having his doubts resolved, neither hates disagreeable work nor is attached to agreeable work.
+
+The characteristic of a person well established in such Sāttvika relinquishment is being stated: The relinquisher etc. The relinquisher endued with Sattva, permeated with Sattva, i.e., a Sāttvika relinquisher, neither hates disagreeable work, work which is painful, like taking an early morning bath in the winter, nor is attached to, relishes, agreeable work, work that gives pleasure, like bathing in the noon in summer, the reason being: he is a wise man, a man of steady understanding, that it to say, one who discriminates as follows: "In a state when even a great pain like humiliation by others is endured, and the pleasure of heaven etc., is renounced, what is this temporary pleasure and pain?" Therefore whose doubts, wrong knowledge of the nature of a desire to welcome bodily pleasure and avoid bodily pain are resolved.
 </details>
 
 <details><summary>Telang</summary>
 
 He who is possessed of abandonment, being full of goodness, and talented, and having, his doubts destroyed, is not averse from unpleasant actions, is not attached to pleasant (ones).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The relinquisher endued with Sattva and a steady understanding and with his doubts dispelled, hates not a disagreeable work nor is attached to an agreeable one.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+** **The relinquisher pervaded by purity, intelligent and with doubts cut away, hateth not unpleasurable action nor is attached to pleasurable.(10)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The relinquisher pervaded by purity, intelligent and with doubts cut away, hateth not unpleasurable action nor is attached to pleasurable. (10)
+
+**न** not; **द्वेष्टि** hates; **अकुशलं** unpleasant; **कर्म** action; **कुशले** in pleasant; **न** not; **अनुषज्जते** is attached; **त्यागी** the abandoner; **सत्त्वसमाविष्टः** satva-pervaded; **मेधावी** intelligent; **छिन्नसंशयः =** **छिन्नः** **संशयः यस्य सः** cut, doubt, whose, he.
 </details>

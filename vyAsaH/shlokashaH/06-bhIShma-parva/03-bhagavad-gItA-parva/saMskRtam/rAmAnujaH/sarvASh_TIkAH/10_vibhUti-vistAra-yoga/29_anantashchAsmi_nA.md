@@ -73,5 +73,16 @@ Of subdures, I am Yama, the son of the sun-god.
 
 <details><summary>Govindacharya</summary>
 
-'Of Nāgas, I am Ananta; of aquatic denizens, I am Varuṇa; of Piṭrisfootnote{Pitṛis = Vairājas or Somapās, Agnishvāttas, Barhishads (incorporeal classes = 3). Somapās, Havishmantas, Ājyapas, Sukālins (corporeal classes = 4). See Manu III-194-199, Harivamṣa; and Yajur-Veda.}, I am Aryamā; and of Judges, I am Yama.'
+'Of Nāgas, I am Ananta; of aquatic denizens, I am Varuṇa; of Piṭris[^gov_v_10_29_1], I am Aryamā; and of Judges, I am Yama.'
+
+[^gov_v_10_29_1]: Pitṛis = Vairājas or Somapās, Agnishvāttas, Barhishads (incorporeal classes = 3). Somapās, Havishmantas, Ājyapas, Sukālins (corporeal classes = 4). See Manu III-194-199, Harivamṣa; and Yajur-Veda.
+
+Nāgas = Serpents or many-headed snakes. Yādāmsi = inhabitants of water; of them, I am Varuṇa. Of Judges = I am Yama = Vaivasvat.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among the naaga-s (multiple-headed serpents), I am Anantha, the Thousand-hooded-Serpent. Among the aquatic-beings (water-based creatures), I am VaruNa (the god of waters). Among the manes (pithRu-s, the departed-souls), I am Aryamaa and among those in-charge of imposing punishment (subduers), I am Yama (Yama-Dharma-Raaja).
+
+(Anantha - the Thousand-headed Aadhi-Sesha, one of the ever-liberated-Souls – Nithya-Suuri, Divine Couch of Lord Sriman-Narayana, who incarnated as LakshmaNa in Threthaa-Yuga, Bala-Raama in Dhwaapara-Yuga and as Aachaarya Bhagavath Sri Raamaanuja in Kali-Yuga. Yama - the god of death, the dhik-paalaka, in-charge of Southern direction, son of Sun-god and Usha and the Brother-in-law of Bhagavaan Sri-Krishna, because Lord Sri-Krishna married his sister Yamuna, also known as the sacred River Yamuna / KaaLindhi).
 </details>

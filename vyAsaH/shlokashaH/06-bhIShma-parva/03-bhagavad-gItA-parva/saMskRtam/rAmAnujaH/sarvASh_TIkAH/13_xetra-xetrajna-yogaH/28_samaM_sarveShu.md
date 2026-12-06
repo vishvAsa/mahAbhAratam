@@ -79,5 +79,22 @@ Conversely the purport is that he who sees the Atman, only as characterised by t
 
 <details><summary>Govindacharya</summary>
 
-'Verily, by seeing the lord (soul) abiding alike everywhere, one causes not to his self mental injury; thereby doth he pass to the highest goal.'footnote{I draw the attention of the readers to the excellent article: 'Theosophical Axioms illustrated,' No. II. Religious consciousness, by W. A. Mayers (Theosophist for Octr: 1898 p. 31, 32 where reference is made to the 'Spiritual Soul as the Basis of Unity' &c., much in accord with Rāmānuja's System.}
+'Whatsoever a thing, mobile or immobile springs up into existence, know that, O Best of Bharatas, (to be) from union of kshetrā-kshetrajña.
+
+Whatsoever thing—how so ever minute the mobile or immobile is seen springing up into existence, it is so from the mutual conjunction of (matter) and (soul). It is always a compound existence, never independent of each other.
+
+Seeing alike = seeing or discriminatingly knowing that ātma is distinguished as the 'knower'; is separate from the diversities of (material) forms such as deva and the rest, and that in whatever bodies it may happen to dwell, it is, with reference to those bodies and senses and minds thereof, the lord transcending (= parameśvara); in other words seeing the ātma-nature to be the same in every compound of soul-matter existence, by the common attribute of consciousness.
+
+Also discriminatingly seeing that whilst bodies etc., decay, the principle of ātma does not decay, because of its inherent imperishable nature.
+
+For him who distinguishes ātma thus, it is well enough; but he who takes it as a variable thing varying like the forms, deva etc., and therefore subject to birth and destruction, will ever remain in bondage (saṁsāra).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That devotee alone can realize the Self, who is having a clear knowledge that the Supreme Ruler of the body (the Soul) is residing in the same way in all bodies (the Soul which is in a human body now, can enter an animal body in the next life, if it’s Karma dictates that way), and that the Soul is never dead when the body is dead.
+
+(The Soul in the body of King Bharatha, entered a deer’s body in the next life)
+
+(embodied beings are a compound of the Soul and body – the Purusha and the PrakRuthi – the Sentient and the non-Sentient, the Sath and Asath. Just by residing in a body, the Soul does Not become the body and will Not have death and rebirth like the body, when the body is born and when the body is dead. Whether the Soul is in the body of a god or a human or an animal or a plant / tree, the Soul is always immortal).
 </details>

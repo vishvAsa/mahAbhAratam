@@ -136,4 +136,27 @@ he should practise 'Yoga', i.e., practise the vision of the self for 'the purifi
 <details><summary>Govindacharya</summary>
 
 'There into the seat, let one enter and let the mind be made one-pointed, restraining all activities of the mind and the senses, and let concentration be practised, for ātma-purification.
+
+Suchau deṣe = In a pure place. Purity due to non-occupation or non-frequentation by unclean individuals; due to no unclean articles being in contact with the place.
+
+Sthiram = firm, i. e., prepared of wood etc., firmly set.
+
+The seat should be neither too lofty nor too low, and should be covered over with kuṣa[^gov_6_12_1]-grass, deerskin, and a sheet of (clean, washed) cloth. The seat ought to be comfortable and inviting, and should have a bolster-support to rest the body against.[^gov_6_12_2]
+
+[^gov_6_12_1]: Vide, note 1, p: 200.
+
+[^gov_6_12_2]: Vide, Brahma-Sūtra: IV-1-7 up to IV-1-11, Āsīnas-sambhavāt &c.
+
+Entering such a seat, and freeing the mind and the senses from their activities (or distractions), let the mind be made one-pointed, that is, directed to one thought. And let concentration be practised for the purpose of purification. Purification of ātma means, deliverance from (material) bondage.
+
+Let ātma be thus seen (i. e., realized).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“For the upliftment of the Soul (to get out of the repeated cycles of Births-&-Deaths), a Yogi should sit on a proper aasana (seat, as given in the previous verse, with KuSa-grass mat at bottom, deer skin over it and a cloth on top of them) and practice Yoga. The Yogi’s mind should be focused only on the Super-Self and should have a strict control over the senses and the mind (not allow them to indulge in any other activity).
+
+(Practicing Yoga is to realize the Supreme-Self, for the Purification of the Self, to put an end to the bondage of the Self from this vicious and unending cycle of Births-&-Deaths and reach Sri VaikunTam to enjoy the
+
+Brahma-anubhavam of doing eternal service to our Divine Parents – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana).
 </details>

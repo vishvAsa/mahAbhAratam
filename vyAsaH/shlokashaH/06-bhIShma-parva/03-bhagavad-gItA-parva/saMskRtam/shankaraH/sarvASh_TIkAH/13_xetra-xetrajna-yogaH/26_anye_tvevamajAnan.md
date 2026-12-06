@@ -159,7 +159,11 @@ The implication is; It goes without saying that those discriminating people who 
 
 <details><summary>Mahadeva Sastri</summary>
 
-Whatever being is born, the unmoving or the moving, know thou, O best of the Bharatas, that to be owing to the union of Kshetra and Kshetrajña.[*]
+Yet others, not knowing thus, worship, having heard from others; they, too, cross beyond death, adhering to what they heard.
+
+But there are yet others, who, not able to know the Self described above by any one of the several methods already pointed out, learn from others, from āchāryas or teachers who tell them "Do thou thus meditate upon this"; they then engage in worship, i.e., they contemplate the idea in full faith. Even they cross beyond death, i.e., beyond saṁsāra which is associated with death—even they whose best equipment when commencing to tread the path of moksha consists in what they have heard, i.e., who solely depend upon the authority of other's instructions and are [^ms_13_26_1] themselves ignorant. How much more so, then, those who can independently appreciate evidence and discriminate.
+
+[^ms_13_26_1]: Sānkhya is knowledge got through intellectual investigation (vichāra). As leading to Yoga, it is spoken of as Yoga itself.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -188,4 +192,16 @@ Whatever being is born, the unmoving or the moving, know thou, O best of the Bha
 अपि शब्दात् प्रमाण-ज्ञान-कुशला मृत्युम् अतिक्रामन्तीति किमु वक्तव्यम् इति द्योत्यते ।  
 ‘यज्ज्ञात्वा मोक्ष्यसे ऽशुभात्’ इति क्षेत्रज्ञ-याथात्म्य-ज्ञानं मोक्ष-साधनमित्युक्तम्; तन्निवर्त्यः संसारः  
 कस्मात् संभूत इत्य् आकाङ्क्षायां क्षेत्रक्षेत्रज्ञयाथात्म्याज्ञानादित्याचष्टे-
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+केचिदुत्तमाधिकारिणः ध्यानेन विजातीयप्रत्ययानन्तरितसजातीयप्रत्ययप्रवाहेण श्रवणमननफलभूतेन निदिध्यासनाख्येन आत्मनि हृदये आत्मानम् आत्मना मनसा पश्यन्ति साक्षात्कुर्वन्ति । अन्ये तु मध्यमाधिकारिणः सांख्येन योगेन श्रवणमननरूपेणात्मचिन्तनेन पश्यन्ति, निदिध्यासनाशक्ताः श्रवणमनने एव कुर्वन्ति; तेऽपि क्रमान्निदिध्यासनं प्राप्य साक्षात्कुर्वन्तीत्यर्थः । अपरे मन्दाः कर्मयोगेन परमेश्वरार्पणनिष्कामकर्मानुष्ठानरूपेणात्मानं पश्यन्ति ; श्रवणाद्यशक्ताः कर्मयोग एव निष्ठिताः सन्तः क्रमेण चित्तशुद्धिश्रवणमनननिदिध्यासनद्वारा पश्यन्तीत्यर्थः । अन्ये त्वतिमन्दाः यथोक्तोपायेषु केनाप्युक्तरूपमात्मानं द्रष्टुमजानन्तः अन्येभ्यः परमकारुणिकेभ्य आचार्येभ्यः श्रुत्वा ऽब्रह्मैवाहं न संसारी मुक्तोऽहमिति भावयेत् । अशक्नुवन्भावयितुं वाक्यमेतदुदीरयेत्ऽ इत्यादिशास्त्रप्रसिद्धम् ऽब्रह्मैवाहम्ऽ इति वाक्यं नित्यमावर्तयेत्युपदेशं लब्ध्वा तथैवोपासते श्रद्धयानुतिष्ठन्ति । तेऽपि मृत्युं संसारं क्रमेणातितरन्त्येव; यतः श्रुतिपरायणाः, श्रूयत इति श्रुतिराचार्योपदेशः, स एव परमयनं मोक्षमार्गः येषां ते तथोक्ताः । तेऽपीत्यपिशब्दात्कर्मयोगादिसाधननिष्ठा मृत्युमतितरन्तीति किमु वक्तव्यमित्यभिप्रायः ॥ २४—२५ ॥  
+ऽय एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सहऽ इति प्रागुक्तयोः संसारतत्त्वज्ञानयोः प्रपञ्चनार्थमतः परमध्यायशेषः । तत्र संसारस्याविद्यिकत्वं दर्शयति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अंतर्यामी आत्मा स्वरूपं यस्य सः परमात्मा सर्वोत्तमस्वरूपः इति उक्तः कथितः ।  
+अन्येत्विति । किंच अन्ये पूर्वोक्तविलक्षणाः एवं उक्तं ध्यानाद्युपायं अजानंतः संतः न जानंति ते अजानंतः अनभिज्ञाः संतः अन्येभ्यः गुरुभ्यः श्रुत्वा यथोपदेशं उपासते संततं ध्याय̍ति तेपि यथोपदिष्टोपासकाःमृत्युं संसारं अतितरंत्येव शनैः शनैः क्रमेण मुक्ताः भविष्यंति । कथंभूताः ते । श्रुतिपरायणाः श्रुतिः श्रवणमेव परं अयनं आत्मप्राप्तौ आश्रयो येषां ते श्रुतिपरायणाः । न तु तत्त्वदर्शने निपुणाः श्रद्धया श्रवणानुरूपनिष्णाताः क्रमेणोत्तरोत्तरज्ञानोपचयेन मुच्यंत इत्यर्थः ।
 </details>

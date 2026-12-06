@@ -115,7 +115,19 @@ The meaning is that having been liberated from the bonds of Prakrti, he attains 
 
 43½. 'By the previous habit alone, is he attracted into it (yoga), even involuntarily.'
 
-'Even he who has the (mere) desire to know Yoga passes beyond the name-greatfootnote{Name-great or the infinite matter-expanse, the greatness of which consists in having names and forms. The Nameless-Great is the Omnipresent Spirit, in contrast with the name-great (matter-stuff)} (ṣabda-brahma).'
+'Even he who has the (mere) desire to know Yoga passes beyond the name-great[^gov_v_6_44_1] (ṣabda-brahma).'
+
+[^gov_v_6_44_1]: Name-great or the infinite matter-expanse, the greatness of which consists in having names and forms. The Nameless-Great is the Omnipresent Spirit, in contrast with the name-great (matter-stuff)
+
+In the re-incarnation that comes, he gets back the yoga-memory or links of reminiscence connected with the habits cultivated in his previous body,—when, like one roused from slumber, he again presses on towards yoga-consummation, without encountering further obstacles.
+
+The affinities of the old yoga-practice are such as to impel him forward in that course, instinctively as it were, or as it were out of his own power (not to continue the process).
+
+Verily the power and greatness of Yoga, is well-known to be such.
+
+Even he who may not actually embark on Yoga, but is a mere inquirer, resumes such inquiry if he had discontinued the same on a previous occasion (or incarnation). And he gradually comes again to walk the Path of Karma-yoga, and eventually transcends the name-great. [or the vast expanse of matter which is the cause of names and forms (ṣabda-brahma)].
+
+Ṣabda-brahma signifies matter, for it is the great matter-stuff in its manifested modification which gets to be named (ṣabdita) as devas, men, earth, the sky, svarga, etc. Hence that which is nameable is the name-great (matter-stuff.) Even the mere inquirer as to what Yoga is, acquires merit, and ultimately passes beyond śabda-brahma. This means that he becomes unfettered from matter's coils, and attains to ātma, the sole harbour of intelligence and bliss (jñāna and ānanda), or that which cannot be named as can be named those objects as are matter-moulded, such as deva, man etc.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -291,4 +303,11 @@ forms of प्रकृति are called by the names of देव, मनु�
 The aspect of crossing over is told as प्रकृतिबन्धात् विमुक्त: and that state is the natural state of the  
 soul as told in Vishnu purana ‘पुमान्न देवो न नर: न पशु: न च पादप:’ (वि.पु. 2-13-98) and in पाञ्चरात्र आगम  
 as ‘ज्ञानानन्दमयस्त्वात्मा शेषो हि परमात्मन:’ (पाञ्चरात्र).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Regaining those spiritual practices of the earlier lives, a saaDhaka (a practioner of Yoga) will be drawn into the practice of Yoga, even if he / she does not want to. Even if that Yogi is only inquisitive, still he / she transcends the PrakRuthi (matter, referred in this verse in the present context as Sabdha-Brahma).
+
+(A Yogi who could not attain complete success in this present life, will start the Yoga again in the next life, starting from where he left in the past life. This is very similar to a person continuing the incomplete work on the next day, picking up from where he left that job yesterday, after some good rest and a sound sleep during the past night. Sabdha-Brahma is that Brahman who can be understood by words, and who manifests as gods, humans, animals and trees etc.., generally referred to as PrakRuthi - matter).
 </details>

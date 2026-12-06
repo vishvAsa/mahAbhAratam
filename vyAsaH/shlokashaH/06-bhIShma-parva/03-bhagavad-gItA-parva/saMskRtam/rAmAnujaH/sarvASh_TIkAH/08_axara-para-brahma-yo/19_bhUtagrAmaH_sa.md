@@ -161,4 +161,27 @@ Now Sri Krsna teaches that there is no return to Samsara even for those who have
 <details><summary>Govindacharya</summary>
 
 'The self-same bonded multitude of things repeatedly become, disappearing with approach of Night, and appearing with approach of Day.'
+
+Those who know the order of Day and Night, established by Me for all, from man etc., up to (the Demiurge) Brahmā, know that a Day of Brahmā ends with a thousand of Four Yugas, and a Night of equal duration. At the[^gov_8_19_1] dawning of Brahmā's Day, all things in the three-fold regions, viz., bodies, senses, objects of enjoyment, localities of enjoyment etc., all in their undeveloped state, emit from the Avyakta-state of Brahmā's body.—And when Night draws on, they are again re-absorbed into that unmanifest form of his body. The same groups of beings, bound down by karma, come and go, coming with the Day, and vanishing with the Night, coming again with the Day and so on (ad: infin).
+
+[^gov_8_19_1]: Mortal years. 1. Kali-yuga = 360,000; Sandhi = 72,000 Total = 432,000 = 4800, Divine years Tretā-yuga = 1,080,000; Sandhi = 216,000 Total = 1,296,000 = 2400, Divine years. Mortal years. Dvāpara-yuga = 720,000; Sandhi = 144,000 Total = 864,000 = 3600, Divine years. Kṛita-yuga = 1,440,000. Sandhi = 288,000 Total = 1,728,000 = 1200, Divine years. Total of Four Yugas = 4,320,000 = one Mahā-yuga. 1000 Mahā-yugas = A Day of Brahmā. 1000 Mahā-yugas = A Night of Brahmā. ) = A Kalpa 360 Kalpas = one year of Brahmā; 100 such years = a Mahā-Kalpa = The age of Brahmā. Vide also, Note 1, p: 141.
+
+When one hundred years,—a Day being equal to one-thousand of Four Yugas---are past, all systems of worlds up to Brahmā's own realm, and Brahmā himself, have an ending. And in the order stated in the Śruti:—
+
+'Earth is resolved into water, water into fire etc.,'[^gov_8_19_2] the Kosmos, from avyakta, merges back into akshara, akshara into tamas, and finally into Me.
+
+[^gov_8_19_2]: Sub: Up: 2, 'Pṛithivy-apsu pralīyate, āpas tejasi-līyante.'
+
+Thus, all things save Me, are circumscribed by time. All things derive their being from Me, and find their absorption in Me. There is no escape from birth and death. Thus, slipping back from material prosperity (aiśvarya) for those who have sought it, is inevitable.
+
+But in the case of those who attain to Me, returning (to re-birth) is not to be thought of.
+
+Now it is shown that there is no return (to re-birth) for those who have attained kaivalya (=ātma-isolation).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna) The same infinite number of beings (as gods, humans, animals and trees) that died earlier, are taking birth again and again at the beginning of a day of Brahma, in a helpless way (obtain new bodies that are appropriate to the karma-phalam that they have to go through). Again they are all dissolved (into Avyaktha) at the beginning of the night of Brahma. And again and again all beings come into existence (take birth again) at the start of another day of the 4-faced creator, Brahma.
+
+(One day of the Creator, the 4-faced Brahma is 8,640,000,000 or 8.64 Billion human years on the planet Earth. 360 such days will be 1 year for Brahma. Each Brahma will live for 100 such years. So, the life-time of one Brahma is (8,640,000,000 x 360 x 100) = 311,040,000,000,000 or 311.04 Trillion human years. SIX such Brahma-s’ life-times are over and the Present four-faced Brahma is the Seventh Brahma, created by the Supreme Lord Sriman-Narayana. For every entity, other than the Supreme Lord Sriman-Narayana, Birth and death are unavoidable. At the end of Every day of the four-faced Creator – Brahma, i.e., every 4.32 Billion years, the three upper worlds – Bhuu-Loka, Bhuvar-Loka and Svarga-Loka, together with all the beings in these three worlds will get destroyed. The Fourth upper world – Mahar-Loka, will be there at the end of everyday of Brahma, but without any beings. At the end of everyday of Brahma, the top three worlds – Thapo-Loka, Jana-Loka and Sathya-Loka-s will not get destroyed. The Pralaya or Deluge that happens at the end of Everyday of Brahma is called Naimiththika-Pralaya. But, at the completion of the 100 years of a Brahma, there will be a Mahaa-Pralaya or PraakRutha-Pralaya, and ALL the Fourteen worlds (seven Lower worlds – Athala, Vithala, Suthala, Thalaathala, Rasaathala, Mahaathala and Paathaala Loka-s and the seven Upper Worlds – Bhuu-Loka, Bhuvar-Loka, Svarga-Loka, Mahar-Loka, Thapo-Loka, Jana-Loka and Brahma-Loka), upto and including the Brahma-Loka, also known as Sathya-Loka, along with that Brahma, will be destroyed. All the infinite number of Jiivaathma-s – Souls, including Brahma will have to meet their death and all those Sentient and Non-Sentient – Chethana-s and Achethana-s, will rest on the Divine Body of the Supreme Lord Sriman-Narayana, without any name or Form. That is why that word NaaraayaNa is so special, as He is the sub-stratum for all the beings – Sentient and Non-Sentient. Afterwards, a new Brahma is created by Lord Sriman-Narayana, as explained in the SRuthi-s like the Subaala-Upanishat – 2 as: “सर्वाणि भूतानि पृथिव्य्-अप्सु प्रलीयत आपस् तेजसि प्रलीयन्ते तेजो वायौ विलीयते वायुर् आकाशे विलीयत आकाशम् इन्द्रियेष्व् इन्द्रियाणि तन्-मात्रेषु तन्-मात्राणि भूतादौ विलीयन्ते भूतादिर् महति विलीयते महान् अव्यक्ते विलीयते ऽव्यक्तम् अक्षरे विलीयते अक्षरं तमसि विलीयते तमः परे देव एकीभवति परस्तान् न सन् नासन् नासदसद् इत्य् एतन् निर्वाणानुशासनम् इति वेदानुशासनम् इति वेदानुशासनम् ॥“.
 </details>

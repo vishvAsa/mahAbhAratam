@@ -71,4 +71,13 @@ Except Myself, there is none who knows what ought and what ought not to be done 
 <details><summary>Govindacharya</summary>
 
 'But if from egotism thou wilt not heed (Me) thou wilt perish.'
+
+Egotism (ahaṅkāra) = the notion of selfness: I know well what is proper to be done and what is not.' If from such notion thou wilt pay no heed to Me, thou wilt become a ruined person. For verily no one except Myself, amongst the infinity of creatures, is, a knower of what is proper, or not, to be done; nor is there (amongst them) a Governor like Myself.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“With your mind focused completely on Me (Bhagavaan Sri-Krishna), you (Arjuna) will overcome all your difficulties (in Samsaara) by My grace. But, out of arrogance, if you do not listen to My advice, you (Arjuna) will perish.
+
+(Arrogance means self-deceiving – a peculiar thinking that I know what to do and what not to do, and I do not have to or why should I follow Bhagavaan Sri-Krishna’s teachings. It is that Supreme Lord Sriman-Narayana alone who knows the real purport of the Vedha-s and the Upanishath-s in their true sense and no one else knows).
 </details>

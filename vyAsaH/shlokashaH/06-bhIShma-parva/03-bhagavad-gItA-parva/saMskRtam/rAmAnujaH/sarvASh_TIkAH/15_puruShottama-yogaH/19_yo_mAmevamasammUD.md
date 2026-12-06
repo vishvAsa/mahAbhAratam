@@ -107,6 +107,16 @@ Whatever love is evoked in Me towards one approaching Me by all forms of knowled
 <details><summary>Govindacharya</summary>
 
 Thus, whoso wise (man), Bhārata! knows Me as the Prushottama, knows all and serves Me in every manner.'
+
+Whoso, grown wise, knows Me as the Purushottama described above: viz; as the Distinct from the Kshara and[^gov_15_19_1] the Akshara souls; as the Infinite; as Him Who is characterized as the Pervader, Sustainer, Sovereign etc.,
+
+[^gov_15_19_1]: Kapila teaches Devahūti in Bhâg: III-25-41. 'Nanyatra mad bhagavataḥ pradhāna-purush- eṣvarāt &c.'
+
+He knows all: Whatever there is that is to be known as the means by which to attain Me, he knows all that.
+
+He serves Me in every manner = Whatever ways of service, in order to attain to Me, have been prescribed, he serves Me by all those ways of service, (worship).
+
+By knowing Me as such (viz: Purushottama), he may assure himself of My love (for him) such as may be gainable by all other kinds of service (or worship) relating to Me (laid down in the Sāstras).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -382,4 +392,11 @@ futile. SO one who is सर्वविद् will do भजन of Bhagavan in 
 question is asked that should not one know also परव्यू  
 हविभवगुणचेष्टित and so on – they are all  
 included in the स्वरूपयाथात्म्यज्ञान of Bhagavan told here as told in bhashya सर्वै: मद्विषयै: भजनै:.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, born in the Bharatha-VamSa) Anyone who knows Me as the Supreme-Purusha (The Supreme Lord Sriman-Narayana who incarnated as a Pari-PuurNa-Avathaara in Dhvaapara-Yuga as Bhagavaan Sri-Krishna), without any delusion, knows all that is to be known, and worships Me in every way (to attain that punaraavRuththi-rahitha Parama-Padham – Sri-VaikunTam).
+
+(To realise that the Supreme Person is Bhagavaan Sri-Krishna, is the highest learning. He is the Supreme Purusha compared to the perishable or imperishable Purusha-s, Kshara and Akshara - the body and the Soul. He is Supreme compared to the BaDhdha-s, Muktha-s and Nithya-s – Bound-Souls, Liberated-Souls and Eternally-Liberated-Souls. The Worship of the Supreme Purusha Sriman-Narayana is the highest form of worship –“ aaraaDhanaam cha sarveshaam Vishno:-aaraDhanam param “).
 </details>

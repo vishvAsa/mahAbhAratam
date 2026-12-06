@@ -84,7 +84,25 @@ Why is it so difficult to know this Karma; Sri Krsna replies:
 
 <details><summary>Govindacharya</summary>
 
-'What is action? what is inaction? In this (matter), even the wise get confounded. That action will I explain to thee, knowing which thou mayst, from evil, be freed.’footnote{Vide Bhāgavata XI-3-47.}
+'What is action? what is inaction? In this (matter), even the wise get confounded. That action will I explain to thee, knowing which thou mayst, from evil, be freed.’[^gov_v_4_16_1]
+
+[^gov_v_4_16_1]: Vide Bhāgavata XI-3-47.
+
+‘What is the nature of action (karma), which ought to be practised by the moksha-ambitious, and what is inaction (a-karma)?’
+
+By the term ‘inaction’ a-karma), is meant the true knowledge (or wisdom) concerning the doer, ātma.
+
+‘What is action which is to be observed?’ And ‘what is the wisdom (inaction=a-karma) involved in the action?’. Even enlightened men are in this matter confused, i. e., they do not understand the distinction well.
+
+I am going to expound to thee this wisdom-involving (or wisdom-underlying) action. By making thyself conversant with it, thou shalt be assoiled of all defilement, i. e., saṁsāra[^gov_4_16_1]—bondage.
+
+[^gov_4_16_1]: Migratory existence; See note 1, p. 61.
+
+Where is the utility of performing a work, as bounden duty (kartavya-karma)? The utility or satisfaction in the consists wisdom discerning why the duty is to be discharged.[^gov_4_16_2] This is the wisdom-based duty. The knower is he who works for moksha; the ignorant is he who works with selfish motives. The former kind of work is, by its nature, exempt from personality, the latter tends to more and more indurate personality [egoism].
+
+[^gov_4_16_2]: This is the wisdom-based duty. The knower is he who does work for moksha; the ignorant is he who does it with selfish motives. Moksha is unselfish, all other fruits are selfish. The former is by its nature exempt from personality, the latter tends to more and more indurate personality [egoism].
+
+Why is it so difficult to understand? It is explained.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -269,4 +287,9 @@ which was told would be futile. So here the meaning of ज्ञात्वा 
 and so Bhashya is ज्ञात्वा अनुष्ठाय. So it is not simply knowing – ok I have known then what? This  
 
 question arises – then it has to be put to practice which is the purpose of knowing.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Even the very intelligent people are confused about what is action (Karma-Yoga, to be practiced for Liberation) and what is inaction (the not-doing of action – Knowledge about the true nature of the Self – Jnaana-Yoga). I (Bhagavaan Sri-Krishna), will declare to you (Arjuna) that specific Karma-Yoga (actions conducive for Liberation), knowing which you will be liberated from all inauspiciousness (the bondage of transmigration from one body to another, Billions of times).
 </details>

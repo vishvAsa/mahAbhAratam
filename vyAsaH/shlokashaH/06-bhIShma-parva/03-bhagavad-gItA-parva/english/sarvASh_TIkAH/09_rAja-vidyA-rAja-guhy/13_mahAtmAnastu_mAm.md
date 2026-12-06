@@ -35,6 +35,8 @@ title = "13 महात्मानस्तु माम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But the great-souled ones taking to the divine nature, O Pārtha, worship Me with one-pointed devotion, knowing Me to be the cause of all beings and immutable.
+
+Then who worship You ? It is being stated : But etc. Great-souled ones, those who are not overcome by passion etc., for they take to the divine nature which will be stated later as, "Fearlessness, purity of heart" etc. (XVI. 1), and therefore whose minds are not devoted to anything else but Me—they, however, knowing Me to be the cause of beings, of the universe, and immutable or eternal, worship Me.
 </details>
 
 <details><summary>Telang</summary>
@@ -58,4 +60,27 @@ But the high-souled ones, O son of Prithâ! who are inclined to the godlike natu
 [^telang_9_p1_n8]: Hope, viz. that some other deity will give them what they want; acts, vain as not offered to the supreme; knowledge, vain as abounding in foolish doubts, &c.
 
 [^telang_9_p1_n9]: Cf. p. 76 supra.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But the great-souled ones, O son of Prithâ, possessed of the Divine Prakriti, knowing Me to be the origin of beings, and immutable, worship Me with a single mind.
+
+> *Note:* Divine: Sâttvika.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Verily the Mahâtmâs, O Partha, partaking of My divine nature,\*[^204] worship with unwavering
+
+\* Prakriti. The Tamasic Guna, or the dark quality of Prakriti, characterises the beings here spoken of as rakshasic and asuric. Rakshasas were semi-human beirgs, brutal and bloodthirsty; Asuras were the opponents of the Devas.
+
+mind,\*[^95]having known Me, the imperishable source of beings.(13)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Verily the Mahâtmas, O Pârtha, partaking of My divine nature, worship with unwavering mind, having known Me, the imperishable source of beings. (13)
+
+**महात्मानः** mahâtmas; **तु** indeed; **मां** me; **पार्थ** O Pârtha; **दैवीम्** divine; **प्रकृतिं** nature; **आश्रिताः** refuged (in;) **भजंति** worship; **अनन्यमनसः = न अन्यस्मिन् मनः येषां ते** not, in another, mind, whose, they; **ज्ञात्वा** having known; **भूतादिम् = भूतानां आदिं** of beings, the beginning; **अव्ययम्** imperishable.
 </details>

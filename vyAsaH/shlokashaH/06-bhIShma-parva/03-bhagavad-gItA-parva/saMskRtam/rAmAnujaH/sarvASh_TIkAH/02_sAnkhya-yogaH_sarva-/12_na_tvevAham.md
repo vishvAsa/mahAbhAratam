@@ -719,5 +719,98 @@ Enough of these unsound doctrines which have all been refuted.
 
 <details><summary>Govindacharya</summary>
 
-Never at allfootnote{The particles 'tu' and 'eva' (meaning 'never at all') emphasizes God's eternality. Though souls are also eternal, this emphasis is wanting} was, that I was not, or thou or these rulers of men (were notfootnote{_i.e._, as _ātmās_, or spirits, we are all eternal _a parte ante_. in their case inasmuch as to show that souls are _subject_ to transmigration, whereas God is _not_. Cf: this verse with St John's Revelation I-8 "I am Alpha and Omega, the beginning and the ending," saith the Lord, "which is and which was, and which is to come, the Almighty."}). Never (will we all) again not going to befootnote{Eternal _a parte post_.} hereafter.
+Never at all[^gov_v_2_12_1] was, that I was not, or thou or these rulers of men (were not[^gov_v_2_12_2]). Never (will we all) again not going to be[^gov_v_2_12_3] hereafter.
+
+[^gov_v_2_12_1]: The particles 'tu' and 'eva' (meaning 'never at all') emphasizes God's eternality. Though souls are also eternal, this emphasis is wanting
+
+[^gov_v_2_12_2]: _i.e._, as _ātmās_, or spirits, we are all eternal _a parte ante_. in their case inasmuch as to show that souls are _subject_ to transmigration, whereas God is _not_. Cf: this verse with St John's Revelation I-8 "I am Alpha and Omega, the beginning and the ending," saith the Lord, "which is and which was, and which is to come, the Almighty."
+
+[^gov_v_2_12_3]: Eternal _a parte post_.
+
+As for Me, the Universal Lord (Sarveśvara[^gov_2_12_1]) there is never 'nay' to My having been in all the eternity anterior to the present. I always _was_. So is thyself and all these in thy front;—all souls (in short) under My control (_iśitavyāḥ_) and informers of bodies (_kshetrajñas_). Nor are all of us,—Myself, thyself and all,—not going to be in the future. We shall all be for ever in the future eternity. As indubitably ever-existent am I,—the Universal Lord (Sarveśvara),[^gov_2_12_2]-the Supreme Spirit (Paramātmā)[^gov_2_12_3], so also should you all, the matter-informing souls, be understood as ever-existent.
+
+[^gov_2_12_1]: This is the 97th name of God, meaning etymologically the Instantaneous Saviour of the faithful.
+
+[^gov_2_12_2]: This is the 97th name of God, meaning etymologically the Instantaneous Saviour of the faithful.
+
+[^gov_2_12_3]: The 11th name of God; one etymology is the Un-excelled or Peerless Spirit.
+
+It is thus evident that (1) the fact of the soul being distinct from Bhagavān[^gov_2_12_4] Sarveśvara (God), and (2) the fact of the multiety of souls, have been declared (in this verse) by Bhagavān[^gov_2_12_5] Himself. For, this is an occasion when (like the teacher to his pupil), eternal truths are imparted to one with the object of removing the cover of all his ignorance. And on such an occasion, the distinctions such as _I, thou, we all_, &c., are made (thus showing that souls are many and they are different from God; and it is this that Kṛishṇa is now teaching Arjuna).
+
+[^gov_2_12_4]: The 563rd name of God, meaning the All-good, All-worshipful; see also note 1, p. 28.
+
+[^gov_2_12_5]: The 563rd name of God, meaning the All-good, All-worshipful; see also note 1, p. 28.
+
+(A brief statement of objections to the interpretations above made, and refutations thereof now follow):—
+
+1st. Aupādhika-bheda-vāda, or the Controversy which holds the doctrine that all duality is caused by upādhi[^gov_2_12_6] (limitations or conditions):—
+
+[^gov_2_12_6]: A brief explanation of these technical terms and of the nature of the controversies of the Indian philosophers is very necessary to enable the reader to intelligently follow Rāmānuja's arguments:— Upādhi is that which limits, binds, conditions, circumscribes, environs, veils, obscures, contracts, dulls, fetters &c., or that which, in short, checks, bridles, restricts or obstructs freedom, and is that by which Unity is supposed to appear as Duality or Multiplicity. Aupādhika-bheda-vāda, is the argument of the Monistic (advaita) Philosophers asserting that all the duality (or plurality or diversity) manifested in the Universe is due to Upādhi or some inexplicable limiting condition. This argument belongs to the Schools of Yādava and Bhāskara. Read Commty: to xiii-2. Rāmānuja may now be followed.
+
+In the matter of the Controversy that duality (or that souls are different from God) is caused by upādhi, we ask why, at a time when instruction of veritable monistic knowledge has to be imparted, the upādhi attitude, (that of Kṛishṇa being different from Arjuna and so on) is still maintained (by Kṛishṇa)—an attitude clearly warranting the dualistic doctrine? Why any upādhi should, at such time, be allowed at all to interfere with the monistic truth? The teaching then, of Bhagavān, indicating the dualistic position (that souls are many, and they are distinct again from God) is thus a veritable axiom. That such is the case, receives support from such Śruti[^gov_2_12_7] texts as: ‘That Eternal among the eternals, that Intelligent among the intelligents that One among the many, is He who grants desires &c.’[^gov_2_12_8]
+
+[^gov_2_12_7]: Śruti is the Vedas, the Āryan Scriptures or Revelations. I shall use the Samskṛit term itself throughout my translation, as it is convenient.
+
+[^gov_2_12_8]: Ka: Up: ii-5, 13, and Sve: Up: vi-13.
+
+2nd. Ajñāna-kṛita-bheda-dṛishti-vāda, or the Controversy that the perception of duality is caused by ajñāna (ignorance or nescience or a-knowledge):—[^gov_2_12_9]
+
+[^gov_2_12_9]: This argument belongs to the Śankara School. It maintains that the dual appearance of the universe is unreal. The unreality is caused by ignorance.
+
+If this be the case, then we contend that for Paramapurusha (Supreme Spirit = God),—Who has definite knowledge of all things, and Who must be credited with the absence of all ignorance inasmuch as He ought to possess the true experiential knowledge, which (according to you) is that ātmā (soul) is (one, because), attributeless (nirviśesha)[^gov_2_12_10] immutable (kūṭastha)[^gov_2_12_11], eternal (nitya)[^gov_2_12_12] &c., (for Paramapurusha, who possesses this monistic knowledge) to deceive Himself by believing in the dualistic position caused by ignorance, and then to practically teach it to others, is most untenable.
+
+[^gov_2_12_10]: Nirviśesha:= void of attributes or qualities.
+
+[^gov_2_12_11]: Kūṭastha:= the immovable or the steady, the stable.
+
+[^gov_2_12_12]: Nitya:= the eternal, or that which is not affected by time. These three terms put together mean the noumenal, which is beyond space, causality and time.
+
+If it be again contended that the persistence of dual notion in Paramapurusha—in Whom the true monistic knowledge is inherent—is no objection, as in the case of a burnt cloth[^gov_2_12_13], we reply that this cannot be a tenable ground. For an example, we say that in a mirage, which is not water, the notion that it is water may continue, but no one would (with that dual notion) attempt to pursue the mirage in order to fetch water therefrom! Hence even though duality may persist (according to you) even after it has been proved false by monistic knowledge, yet no one with the conviction of the certainty that dualism is unreal, would yet deliberately proceed to teach (the same.) (Because, teaching from the monistic stand-point is impossible, as teaching demands the recognition, at the outset, of a real duality between person and person, between thing and thing). Nor can you maintain that Īṣvara[^gov_2_12_14] was once ignorant, and that He came to possess true knowledge (i. e., monistic knowledge) after acquaintance with Ṣāstra[^gov_2_12_15], and that therefore it might fairly be supposed that the dualistic knowledge which Īṣvara had in his ignorant stage, might yet continue even after the dawning of monistic knowledge, coming to him from Ṣāstra.[^gov_2_12_16] For, to maintain such a position would be to contradict all Ṣruti[^gov_2_12_17] and Smṛiti[^gov_2_12_18] declarations, such for example:—"Who is All-knowing and All-understanding"[^gov_2_12_19]; "Transcendent is His power, and verily varied; so it is heard. Knowledge, strength, and capacity for action are natural (to Him)"[^gov_2_12_20]; "I know, Arjuna! all the beings of the past, of the present and of the future; but Me, no one knows"[^gov_2_12_21]. Again, it must be asked (i.e., we ask you), that—admitting that Paramapurusha and all the line of the Apostolic succession of Preceptors (guru-paramparā) were convinced of the monistic nature of spirit, and admitting that dual notions (somehow) persisted as well,—to whom do they impart their conviction, the true monistic knowledge? If you rejoin that the imparting (of monistic instruction) is to such men as Arjuna &c. appearing as their reflections, (we say that) this position is also unmaintainable. For, who, unless he be mad, would,—knowing that the reflections of himself in a (polished) gem, sword or mirror, are but himself reflected therein and none other—yet be foolish enough to impart them (the reflections) any instruction?
+
+[^gov_2_12_13]: The idea is that when a piece of cloth is burnt, and is left undisturbed, it still retains the semblance of the cloth, the texture, form &c., so that though it is burnt up, the appearance that it is cloth still persists. And so it is argued that 'though monistic knowledge is in God, dual knowledge still persists in Him.' Thus the Monistic Philosopher contends.
+
+[^gov_2_12_14]: Īṣvara is the term which, in preference, Rāmānuja uses to denote God, in all his philosophical discussions; Chit being used for individual soul, meaning 'sentient or intelligent or conscious', and A-chit for matter or that which is not sentient, not intelligent, not conscious.' A-chit, chit and Īṣvara thus constitute the tattva-traya, or the Three Verities, or the Three necessary Postulates of Existence. It is well to remember this terminology. Also Īṣvara or the all-perfect Lord is Parabrahma Itself in the Viśishṭādvaita literature, not the Lower Brahm of the Advaita as distinguished from the Higher Brahm. The Vedānta-Sūtras make no such distinctions (vide: G. Thebaut's Vedānta-sūtras.)
+
+[^gov_2_12_15]: Ṣāṣtra means laws, learning, and therefore spiritual laws or science embodied in the Vedas or Ṣrutis &c.
+
+[^gov_2_12_16]: Ṣāṣtra means laws, learning, and therefore spiritual laws or science embodied in the Vedas or Ṣrutis &c.
+
+[^gov_2_12_17]: See note 2. p. 35. Ṣruti is what is heard, or that body of spiritual knowledge—the Vedas—which is handed down by oral instruction from teacher to pupil.
+
+[^gov_2_12_18]: Smṛiti is that which is remembered, such as the Institutes of Manu and others, who remembered the explanations of the Vedas and embodied them into their Institutes.
+
+[^gov_2_12_19]: Mund: Up: I-1-9. Means 'Generic' and 'Specific' knowledge.
+
+[^gov_2_12_20]: Svet: Up: VI-8.
+
+[^gov_2_12_21]: Bh: Gī: VII-26.
+
+To begin with, no continuance of dualistic notion can even be alleged by them (viz., the holders of the monistic theory), for (according to them) that which causes the dualistic notion of things as existing separate from ātmā, is, by reason of its antagonistic doctrine of the monistic nature of ātmā, should have exploded in time beginningless (anādi). (I. e. if at any one point of time, it can be asserted that monistic knowledge came and dualistic knowledge departed, only then it can be reasonably comprehended that from that time forward, the previous notion persisted and so on; but monistic knowledge is according to them (i. e., you) is eternal, i. e., never began in time; hence the argument itself is a fallacy)[^gov_2_12_22]. Next, we might suppose our opponent assailing us with the (analogical) argument of the 'duplicated moon.' Thus may he say:—The moon is one, and yet the diseased eye sees two moons. With the knowledge that there is but one moon, may not yet the knowledge of the 'duplicated moon' exist? (This is as much as to say that the unreal dualistic notion of ātmā, may, though unreal, yet continue to co-exist with the real monistic notion of ātmā). To this we reply:—'this analogy does not apply to your case'. For the disease of the eye is a fact, whereas your disease, viz: ignorance which produces the dualistic notion, is a figment. Again the cause, viz. the disease of the eye, giving birth to the sight of the 'duplicated moon,' remains; whereas your ignorance has vanished! There is thus reason for the persistence of the 'double moon' though it must be conceded that stronger evidence existing in favor of only one moon, renders the diseased eye a proof of little or no importance. But in your case, the dualistic notion (according to you) is a fiction! Not alone the notion or knowledge, but as well the objects of such knowledge, the causes of such knowledge, have no existence (according to you)! For your real knowledge of things, viz. the monistic knowledge, has dissipated it for ever! Hence in no way whatever is it possible for you to maintain the argument of 'the continuance or persistence of the dualistic notion' in the face of your monistic hypothesis.
+
+[^gov_2_12_22]: I put the argument in other words for better comprehension. "Ignorance or false notion is dualism which was instrumental in producing a knowledge of differences, which should disappear with the advent of the counter-knowledge of non-dualism of ātmā (viz., that there is but one Universal Soul, and a second doth not exist). But such disappearance is not referrible to any fixed point of time in the eternal past."
+
+Hence, if it is true that the hypothetic (monism) alone is the veritable knoledge that Sarveṣvara and all the Apostolic line of Teachers up to this time maintained, then the dualistic ground on which alone all tutorial function can be based, is inadmissible.
+
+If on the other hand, (you say) they have (still) had dualistic knowledge, then (because of such knowledge) ignorance and its cause must have existence. When, therefore, ignorance has existence, because of that very existence,—ignorance,—there can in no case be such a thing as imparting instruction of real (i. e., according to you, the monistic) knowledge. (For, how can an ignorant man teach truth?)
+
+A teacher again is (according to you) one who possesses the supreme knowledge that ātmā is non-dual; and hence Brahm[^gov_2_12_23]—ignorance and all its products do not exist for him. And therefore all instruction to a pupil is (under such circumstances) entirely futile.
+
+[^gov_2_12_23]: Brahm to for the neuter form Brahma to distinguished It from
+
+But if you should assert that the (spiritual) teacher as well as his (monistic) knowledge may be imagined, then the pupil and his (monistic) knowledge should also be imagined. Hence, not an imagined (monistic) knowlege of the pupil can be the means of dispelling his illusion (i.e., dualism).
+
+If, however, you should retort again that (monistic) knowledge—(even though it be of the imagined description)—has, in the, case of the pupil, the force of destroying the antecedent (dualistic) illusion,—by reason of their (mutual) antagonism,—then this argument equally applies to the teacher; and let it then be supposed, that the teacher's own (dualistic) illusion perish by means of his own (monistic) knowledge, thus rendering all necessity for indoctrination-(as the having to imagine the duality of a non-existent pupil, &c) superfluous and inconsistent.
+
+Hence, whichever way you argue, the giving and the taking of instruction (on the basis of the monistic hypothesis) is meaningless.
+
+Enough then with all such exploded sophistic controversies![^gov_2_12_24]. (This verse therefore, as we have interpreted, is a clear, exposition of the dualistic doctrine that ātmā (or soul is different from God, and that ātmā is plural).
+
+[^gov_2_12_24]: Brahmā, the masculine form, the former referring to the Infinite God, the latter to the four-faced Demiurge, the Lord of a Brahmāṇḍa, or one bubble-world in the Infinite Ākāśa. / 1. The drift of Rāmānuja's argument may be gathered from the following extract:—"If these rules of initiation be truthful, then the doctrine of One Being (a-dvaita) is necessarily falsified, for they presuppose the existence of the guru and of all things which are necessary for the performance of the Vedic ritual; and if the rules are themselves illusory, the Vedāntic initiation must itself be an illusion; and if the initiation be false, the indoctrination must be false too; for he only gets knowledge who has got an āchārya. The Vedānta will not allow that its grand consummation can be brought about without a qualified tutor. If there be no āchārya, there can be no teaching; and if the indoctrination is a delusion, the conclusion of this spiritual exercise,
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“There was never a time, when I (the Supreme Lord of all Souls, Bhagavaan Sri-Krishna), nor you (Arjuna), nor any of these kings present in the battle-field did not exist (in the past). Nor, will there be anytime in the future, when all of us cease to exist.
+
+(In this verse, the words I, You and They are used to differentiate between the different Souls. But, we all existed in the past and we all will continue to exist in the future also, but, may not be in the Same body as before or as present. Vedhic Texts from the SwethaaSwathaara-Upanishat 6-13 and also the Kata-Upanishat 2-2-13 also say that the Supreme Lord Sriman-Narayana fulfils the desires of all, as the eternal among the eternals and as the sentient among the countless sentients. “नित्यो नित्यानां चेतनश् चेतनानाम् एको बहूनां यो विदधाति कामान् । तत्-कारणं साङ्ख्य-योगाधिगम्यं ज्ञात्वा देवं मुच्यते सर्व-पाशैः ॥6-13॥“ & “नित्यो ऽनित्यानां चेतनश् चेतनानाम् एको बहूनां यो विदधाति कामान् । तम् आत्म-स्थं ये ऽनुपश्यन्ति धीरास् तेषां शान्तिः शाश्वती नेतरेषाम् ॥2-2-13॥“. Also, None other than Bhagavaan Sri-Krishna can be the ONE that knows the past, present and future, as said in the Mundaka-Upanishat 1-1-9: “यः सर्व-ज्ञः सर्व-विद् यस्य ज्ञान-मयं तपः । तस्माद् एतद् ब्रह्म नाम-रूपम् अन्नं च जायते ॥1-1-9॥“. Also, Bhagavaan Sri-Krishna alone has all the Knowledge, Strength etc.., as the Swethaaswathaara Upanishat 6-8 says: “न तस्य कार्यं करणं च विद्यते न तत्-समश् चाभ्यधिकश् च दृश्यते । परास्य शक्तिर् विविधैव श्रूयते स्वाभाविकी ज्ञान-बल-क्रिया च ॥6-8॥“).
 </details>

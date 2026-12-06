@@ -193,6 +193,10 @@ title = "04 बुद्धिर्ज्ञानमसम्मोहः"
 <details><summary>Mahadeva Sastri</summary>
 
 Intelligence, wisdom, non-illusion, patience, truth, self-restraint, calmness, pleasure, pain, birth, death, fear, and security; innocence, equanimity, contentment, austerity, beneficence, fame, shame; (these) different kinds of dispositions of beings arise from Me alone.
+
+Intelligence (buddhi) is the power which the inner sense (antah-karaṇa) has of understanding subtle objects of thought. He, indeed, is said to be intelligent who is possessed of this power. Wisdom is the knowledge of the Self and other such things. Non-illusion consists in acting with discrimination when any thing has to be done or known at the moment. Patience: not being agitated in mind when assaulted or abused. Truth: giving utterance to one's own actual experience of things, as heard or seen, with a view to impress it on the mind of another. Self-restraint: quieting the external senses. Calmness: the tranquillity of the inner sense or antaḥ-karaṇa......Innocence: not injuring living beings. Contentment: being satisfied with one's present acquisitions. Austerity: bodily torture accompanied with the restraint of the senses. Beneficence: sharing (one's own things) with others as far as one's own means may permit. Fame: due to dharma. Shame: due to adharma. All these different dispositions of living beings mentioned above, such as intelligence, arise from Me alone, the Lord (Îsvara), according to their respective karma.
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -219,4 +223,20 @@ Intelligence, wisdom, non-illusion, patience, truth, self-restraint, calmness, p
 तद् विपर्ययो ऽभयम् एव च ।  
 एतत् सर्वं मत्त एव भवतीत्युत्तरेणान्वयः ।  
 अहिंसाऽऽदयो ऽपि मत्त एव भवन्तीत्याह—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+४-७ ॥ उपादानं निमित्तं चेति । समस्तजगदाकारेण परिणममानाविद्याश्रयत्वेनाधिष्ठानतया विवर्तोपादानमित्यर्थोऽतएव सर्वस्यैव जगतः सद्रूपानुविद्धतया प्रतीतिरुपादानकारणानुविद्धतयैव कार्यस्य प्रत्ययात् । निमित्तं स कार्यानुकूलेक्षणेच्छादिमत्तया रूपभेदेनेकस्याप्यु--------ँणतानिगेधात् । तन्तन्प्रति लताशरीरस्य प्रयत्नविशेषावच्छेदकतया निमित्तत्वस्य लॢअतापरिणामलिलादिसंहतत्वेनोपादानलस्य च दृष्टत्वादिति भावः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+बुद्धिरन्तःकरणस्य सूक्ष्मार्थविवेकसामर्थ्यम्, तद्वन्तं हि बुद्धिमानिति वदन्ति । ज्ञानं पदार्थावबोधः । असंमोहः प्रत्युत्पन्नेषु बोद्धव्येष्वव्याकुलतया मनःप्रवृत्तिः । क्षमा सहिष्णुत्वम् । सत्यं यथार्थभाषणम् । दमो बाह्येन्द्रियनिग्रहः । सुखदुःखे प्रसिद्धे । भवाभावोत्पत्त्यनुत्पत्ती । भयाभये प्रमिद्धे । एते मत्त एव भवन्तीत्युत्तरेणान्वयः ।  
+किं च,
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+भावः क्षमा द्वंद्वसहनं चेत्यपरं सत्यं यथार्थभाषणं च दमः सर्वेंद्रियाणां स्वस्वविषयेभ्यः उपरतिः च शमः अंतःकरणस्य कामादिभ्यः उपरतिः च सुखं अनुकूलसंवेदनीयं च दुःखं प्रतिकूलसंवेदनीयं च भवः उद्भवः च अभावः नाशः च भयं त्रासः च अभयं त्रासराहित्यम् ।
 </details>

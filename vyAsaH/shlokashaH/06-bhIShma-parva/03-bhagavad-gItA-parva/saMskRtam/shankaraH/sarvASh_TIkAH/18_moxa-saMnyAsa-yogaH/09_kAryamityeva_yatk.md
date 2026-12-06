@@ -338,6 +338,16 @@ When it is pure and tranil, it becomes capable of contemplating on the Self. Sin
 <details><summary>Mahadeva Sastri</summary>
 
 Whatever obligatory work is done, O Arjuna, merely because it ought to be done, abandoning attachment and also the fruit, that abandonment is deemed to be Sâttvic.
+
+What then is the Sâttvic abandonment? — The Lord says:
+
+Abandoning etc.: These words of the Lord form, as we have said, the authority which declares that obligatory (nitya) works produce fruits.
+
+Or thus: — An ignorant man may even suppose that, though the fruits of obligatory works are not declared in the Scripture, the obligatory works, when performed, do produce their fruits for the doer in the form of self-regeneration, or by way of warding off pratyavâya or the sin of non-performance. But even this supposition is prevented by the words "abandoning the fruits." Hence the appropriateness of the words "abandoning attachment and the fruits." That abandonment: the abandoning of all attachment for, and of the fruits of, obligatory works.
+
+(Objection): — It is the threefold abandonment of works — referred to as 'samnyâsa' (xviii. 7) — that forms the subject of the present section (xviii. 4, &c.). Out of the three, the Râjasic and Tâmasic (sorts of abandonment of works) have been treated of. How is it that the abandonment of attachment and of the fruits of works is spoken of as the third? It is something like saying, "Three brâhmaṇas have come; two of them are proficient in shadangas or the six auxiliary sciences, and the third is a Kshatriya"
+
+(Answer):—No such objection can be raised here; for, the object of this section is to praise (the abandonment of the fruits of works, as compared with the abandonment of works, i. e., by comparing the two abandonments), both being alike abandonments. In fact the abandonment of works and the abandonment of desire for the fruits do agree in so far as they alike imply abandonment. Accordingly, by despising the two sorts of the abandonment of works, as Râjasic and Tâmasic abandonments, the abandonment of desire for the fruits of the works is praised as being the Sâttvic abandonment in the words 'that abandonment is deemed to be Sâttvic.'
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -372,4 +382,22 @@ Whatever obligatory work is done, O Arjuna, merely because it ought to be done, 
 हे अर्जुन ! नियतम् अवश्य-कर्तव्यतया स्वाश्रमोचितं नित्यं कर्म,  
 तत्र सङ्गं तत्फलं च त्यक्त्वा कार्यम् इत्येव क्रियत इति यत्तत्कर्म सङ्ग-फल-त्यागः सात्त्विको मतः निश्चित इत्य् अर्थः ।  
 एवं सात्त्विक-त्यागिनो लक्षणमाह—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+९-११ ॥ फले विशेष इति । कर्मत्यागतत्फलयोस्त्यागोरित्यादिः । एकस्य फलमात्रत्यागिनोऽन्यस्य कर्मत्यागिन इत्यर्थः । गौणत्वमेकस्येति मुख्यत्वमन्यस्येति चात्यन्तादरविषयरूपस्य मुख्यत्वस्य तदपेक्षयालग्दरविषयत्वलक्षणस्य गौणत्वस्य प्रतिपादकम् फले विशेषजिज्ञासायास्तत्रैवोपयोगात् । नतु शक्तगलशक्यगुणयोगिरूपमुख्यत्वगौणत्वपरं तत्रोक्तजिज्ञासानुपयोगादिति बोध्यम् । कर्मफलभोक्तृत्वाभोक्तृत्वलक्षणबन्धतदभावावेवास्तु तादृशगौणत्वमुख्यत्वप्रयोजकावित्यत आह-तुल्यमिति । तथाच द्वयोरपि कर्मफलभोक्तृत्वप्रयोजकफलाभिसन्धित्यागस्य समानत्वेनोक्तबन्धाभावस्य समानत्वाच्च विशेषकलमिति भावः । फलभोगाभावसाम्ये कर्मत्यागात्यागयोरप्युक्तमुख्यगौणत्वप्रयोजकत्वं न सम्भवतीति तन्न पृथङ्गिराकृतम् ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-यस्त्वधिकृतः सङ्गं फलाभिसंधिं च त्यक्त्वा नित्यं नैमित्तिकं च कर्म करोति तस्य फलरागाकर्मस्वरूपासङ्गैरकलुषीक्रियमाणम् अन्तःकरणम् नित्यनैमित्तिकैः कर्मभिः संस्क्रियमाणञ्च विशुद्ध्यति । विशुद्धं प्रसन्नम् अन्तःकरणम् आत्माऽऽलोचनक्षमं भवति । मलविकलत्व-प्रसन्नतवोभयवत्त्वं विशुद्धत्वम् संस्क्रियमाणत्वरूपम् । तस्यैव नित्यनैमित्तिककर्मानुष्ठानेन विशुद्धान्तःकरणस्य आत्मज्ञानाऽभिमुखस्य क्रमेण आत्मज्ञाननिष्ठा यथा स्यात् तद् वक्तव्यम् इत्याह क्रमेण श्रवणाद्यावृत्तिद्वारेणेत्यर्थः- न द्वेष्टीति ।  
+व्याख्या-त्यागी पूर्वोक्तेन सात्त्विकेन सङ्गफलपरित्यागेन त्यागवान् अर्थात् यः कर्मणि सङ्गं त्यक्त्वा तत्फलं च अनपेक्ष्य नित्यनैमित्तिककर्मानुष्ठायी वर्तते स त्यागी (यदा) सत्त्वसमाविष्टः सत्त्वेन आत्मानात्मविवेकविज्ञानहेतुना यथार्थग्रहणसमर्थेन अन्तःकरणेन समाविष्टः संव्याप्तः संयुक्त इत्येतत् । अत एव मेधावी मेधया आत्मज्ञानलक्षणया प्रज्ञया संयुक्तस्तादृशप्रज्ञावान् मेधावित्वादेव छिन्नसंशयश्छिन्नोऽविद्याकृतः संशयो ब्रह्मस्वरूपविषयको यस्य सः । आत्मस्वरूपावस्थानमेव परं निःश्रेयसम् । तस्य च साधनम्ऽअहमेव सर्वात्मा ब्रह्म, न मत्तोऽन्यत् किञ्चित्ऽ इत्येवम् ब्रह्मात्मैक्यदर्शनमेव नाऽन्यत् किञ्चित्ऽ इत्येवं निश्चयात्मकविद्यया छिन्नसंशयो भवति (तदा) अकुशलम् अशोभनं काम्यं निषिद्धं च कर्म न द्वेष्टि - ऽशरीरारम्भद्वारेण संसारकारणमिदम् काम्यं निषिद्धं च कर्म । किम् अनेन ?ऽ इत्येवं न द्वेष्टि । तथा कुशले शोभने नित्ये नैमित्तिके च कर्मणि न अनुषज्जते- ऽसत्त्वशुद्धिज्ञानोत्पत्तितन्निष्ठाहेतुत्वेन मोक्षकरणमिदम्ऽ इत्येवम् अनुषङ्गं प्रीतिं न करोति । तत्रापि प्रयोजनम् अपश्यन् इति भावः । योऽधिकृतः पुरुषः पूर्वोक्तेन प्रकारेण फलासङ्गत्यागात्मना कर्मयोगानुष्ठानेन संस्कृतात्मा सन् क्रमेण श्रवणाद्यनुष्ठानद्वारेण जन्मादिविक्रियारहितत्वेन निष्क्रियमात्मानम् आत्मत्वे संबुद्धवान् स सर्वकर्माणि मनसा संन्यस्य नैव कुर्वन् न कारयन् आसीनो नैष्कर्म्यलक्षणां ज्ञाननिष्ठां संप्राप्य मोदते इति वाक्यार्थः । एवं च पूर्वोक्तस्य कर्मयोगानुष्ठानस्य मोक्षसिद्धिरेव परम्परया (चित्तशुद्धिज्ञानप्राप्तिज्ञाननिष्ठाद्वारेण ) प्रयोजनम् इत्यनेन श्लोकेनोक्तम् ।  
+३, ६।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+फलाभिलाषत्यागः सात्त्विकः सत्त्वगुणात्मकः । मम मह्यं इति शेषः । मतः मान्यः । अस्ति इति शेषः ।  
+देहाभिमानवता अशेषकर्म त्यक्तुं अशक्यं इत्यभिप्रायेण कर्मफलत्यागिनं स्तौति । न हीति । देहभृता देहं बिभर्तीति देहभृत् तेन देहभृता देहाभिमानवता अशेषतः निरवशेषेण आत्मज्ञानं विना इति शेषः कर्माणि नित्यनैमित्तिकानि यथाधिकारप्राप्तानि त्यक्तुं परिहातुं न शक्यं न योग्यं भवति ॥ यावत् देहबुद्धिः अस्ति तावत् प्राप्तकर्माकरणे दोषः अस्ति । ननु-भोजने कृते सति
 </details>

@@ -161,6 +161,10 @@ Further,
 <details><summary>Mahadeva Sastri</summary>
 
 Resorting to a sequestered spot, eating but little, speech and body and mind subdued, always engaged in meditation and concentration, endued with dispassion;
+
+Resorting, &c.: ever accustomed to resort to such sequestered spots as a jungle, the sandbank of a river, the mountain-cave. Eating but little: as conducive to the serenity of thought by keeping off sleep and such other evils. This devotee of wisdom should also restrain his speech, body and mind. With all the senses thus quieted, he should always and devoutly practise Dhyāna or meditation upon the nature of the Self, and Yoga or concentration of the mind on the Self. Always: this implies that he has to do nothing else, no mantrajapa (repetition of chants or mystic formulæ), etc. Dispassion: absence of desire for visible and invisible objects. This should be a constant attitude of the mind.
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -214,4 +218,9 @@ Resorting to a sequestered spot, eating but little, speech and body and mind sub
 दृष्टाद् ऋष्ट-विषयेषु विरागस्य भावो  
 वैराग्यं वैतृष्ण्यं नित्यं सम्यग्-उपाश्रितः सन् ब्रह्म-भूयाय कल्पत इत्य् अर्थः ।  
 ततः किम् इति तत्राह—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+संभवत्येकशक्तावनेकक्तिकल्पनाया अन्याय्यत्वादाचार्यादिप्रेरणास्थले प्रवर्त्तनायां शक्तेः क्लृप्तत्वान्मूल्यक्रतुविधिस्यलेऽपि क्लङ्गताव्यभिचारात् वेदेऽपि तत्रैव शक्तिप्रहादङ्गविधिस्यलेऽपि प्रवर्तनाया अबाधात्क्रत्वर्थत्वं न विध्यर्थ इति भावः । अङ्गाङ्गिभावग्राहकमानसहकृताद्विधेरेव क्रत्वर्थत्वावगमात्साक्षादिति । अथ यद्यपि विधिर्बलवदनिच्छाविषयमाधनतां बोधयत्येवानर्थसाधनत्वाभावं च, तथापि यत्र ‘ज्योतिष्टोमेन स्वर्गकामो यजेत’ इत्यादौ प्रधानस्य कृतिविषयस्य भाव्यस्य स्वर्गादेरसमीहितसाधनत्वं तत्र यागादावेवाप्रधानेऽपि समीहितसाधनत्वादिकं बोधयति । यत्र त्वग्नीषोमीयमित्यादौ प्रवर्तनाविषयीभूता कृतिः क्रतुमेव भाव्यत्वेन प्रधानतया गोचरयति तत्र तस्य च समीहितसाधनत्वादिनार्वगन्तुं योग्यस्य प्रधानस्य तत्त्वेनावगमादेव विधेः कृतकृत्यत्वेनाङ्गभूतस्य क्रतुभावनायां करणतयान्वितत्वेन क्रत्वर्थत्वेन ज्ञातस्य पशुयागस्य समीहितसाधनत्वादिकं नावगमयतीति विधिस्पृष्टेऽवेऽपि निषेधविषयता न विरुध्यत इत्यत आह—प्रवर्तनाकर्मभूतत्वादिति । विषयीति । भाव्यनयेत्यादिः । अन्यदिति । स्वर्गं वा क्रतुं वा गोचरयत्वित्यन्यदप्रकृतोपयोगि, भाव्यत्वेन यदायं कमपि गोचरयति तं बलवदिच्छाविषयत्वरूपेष्टत्वेनैव नतु तत्साधनत्वेन, करणत्वेनान्विते कर्तव्ये तावतैव प्रवृत्त्युपपत्तेः प्रवर्तनायाः प्रक्षीणव्यापारत्वात् ।
 </details>

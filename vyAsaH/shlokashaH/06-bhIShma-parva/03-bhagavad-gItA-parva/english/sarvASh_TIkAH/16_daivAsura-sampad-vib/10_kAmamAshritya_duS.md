@@ -35,9 +35,28 @@ title = "10 काममाश्रित्य दुष्पूरम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Resorting to insatiable desires, full of hypocrisy, pride and arrogance, they of impure vows act holding false views through delusion,
+
+Further: Resorting to etc. Resorting to desires impossible to fulfil, and possessed of hyprocrisy etc., they act, take to the worship of minor deities, and so on. How? (By) holding to false views, holding merely through delusion to foolish obstinacies like, "By worshipping such and such a deity with such and such a mystic syllable I shall attain immense wealth." Of impure vows, those who observe vows with impure things like liquor and flesh.
 </details>
 
 <details><summary>Telang</summary>
 
 Entertaining insatiable desire, full of vanity, ostentatiousness, and frenzy, they adopt false notions through delusion, and engage in unholy observances.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Filled with insatiable desires, full of hypocrisy, pride and arrogance, holding evil ideas through delusion, they work with impure resolve.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Surrendering themselves to insatiable desires, possessed with vanity, conceit and arrogance, holding evil ideas evil ideas through delusion, they engage in action with impure resolves.(10)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Surrendering themselves to insatiable desires, possessed with vanity, conceit and arrogance, holding evil ideas through delusion, they engage in action with impure resolves.(10)
+
+**कामं** desire; **आश्रित्य** having based on; **दुष्पूरं** hard to fill; **दंभमानमदान्विताः = दंभेन च मानेन च मदेन** **च अन्विताः** by vanity, and, by pride, and, by intoxication, and, pursued; **मोहात्** from delusion; **गृहीत्वा** having held; **असद्ग्राहान्** **= असतः ग्राहान्** evil addictions; **प्रवर्तंते** engage (in action); **अशुचिव्रताः = अशुचीनि व्रतानि येषाम् ते;** impure, vows, whose, they.
 </details>

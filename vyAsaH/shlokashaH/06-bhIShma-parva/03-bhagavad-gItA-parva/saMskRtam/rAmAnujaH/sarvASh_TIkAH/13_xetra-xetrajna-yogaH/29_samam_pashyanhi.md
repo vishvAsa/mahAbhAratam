@@ -109,5 +109,28 @@ On the contrary, if he should view the self as dissimilar in every place, i.e., 
 
 <details><summary>Govindacharya</summary>
 
-'He seeth, who so seeth that by matter alone are all acts enactedfootnote{Cp. Bh: Gī. III-27-28; Cp: with Tyndall's Fragments of Science, p: 495 (Longmans, 1896). "The principle of every change resides in matter........, in nature the agent works within, being the most active and mobile part of the material itself."}; seeth that likewise ātma is not actor.'
+'He sees, indeed, who sees alike in all beings the abiding lord transcendant; the undecaying amid the decaying.'[^gov_v_13_28_1]
+
+[^gov_v_13_28_1]: Vish: Pur: VI-7-58: 'Pradhānādi viśeshāntam etc.'
+
+Seeing alike = seeing or discriminatingly knowing that ātma is distinguished as the 'knower'; is separate from the diversities of (material) forms such as deva and the rest, and that in whatever bodies it may happen to dwell, it is, with reference to those bodies and senses and minds thereof, the lord transcending (= parameśvara); in other words seeing the ātma-nature to be the same in every compound of soul-matter existence, by the common attribute of consciousness.
+
+Also discriminatingly seeing that whilst bodies etc., decay, the principle of ātma does not decay, because of its inherent imperishable nature.
+
+For him who distinguishes ātma thus, it is well enough; but he who takes it as a variable thing varying like the forms, deva etc., and therefore subject to birth and destruction, will ever remain in bondage (saṁsāra).
+
+Īṣvara=lord=ātma=soul, which resides everywhere in the bodies of deva and the rest, as their sovereign (ṣeshi), their prop (ādhāra) and ruler (niyantṛi); and which is free from the corporeal differences brought on by being a deva etc.,
+
+Seeing alike=seeing that the soul wherever it do abide, is, by its, essential character of intelligence (jñāna or consciousness), the same.
+
+By thus comprehending ātma-nature, one harms not that nature by his mind (i., e., by thinking otherwise than as stated). Harms not=saves=deliverance (or redemption from saṁsāra. (i. e., the soul is saved by understanding its nature aright).
+
+And then, by such knowledge,—viz : by comprehending ātma as the 'knower' and of uniform nature wherever it do dwell—one reaches the supreme goal ; i. e., one realizes the highest ambition, by obtaining ātma-vision, in its true light. But if he should view ātma as different in the differentiating light which the diverse bodily forms, deva etc., present, he injures it i. e., he hurls it into the midst of the ocean of saṁsāra.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A person who can see the Self as the ruler, residing in the same way in all the bodies in all places, that person will not do anything to injure the Self by the Self (mind). Thereby, that person will attain the highest goal (of attaining the nature of the Self).
+
+(the Self, who is the Master of the Body, abiding in all bodies alike means, the Self is the same in all the bodies of gods, humans, animals and plants, the same form of Knowledge - Jnaana, and attains the supreme goal. If the person sees the Self as different in respect to the bodies as gods, humans etc.., that person will fall back again and again into this Samsaara and keeps transmigrating from one body to another).
 </details>

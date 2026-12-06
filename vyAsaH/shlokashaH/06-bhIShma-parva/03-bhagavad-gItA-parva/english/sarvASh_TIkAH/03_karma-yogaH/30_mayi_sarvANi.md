@@ -35,9 +35,37 @@ title = "30 मयि सर्वाणि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Renouncing all actions in Me, with your mind resting on the Self, and giving up hope and idea of ownership, fight, being free from fever.
+
+So, even the knowers of Truth should perform action. But you have not as yet realized the Truth ; so just perform action. — This is being stated : Renouncing etc. Renouncing all actions in Me, offering them to Me, with your mind resting on the Self, with the idea, ‘I am doing as guided by the Lord, the Internal Ruler within’, giving up hope, without any attachment, and therefore being free from all ideas of (meum) ownership like ‘This action is for my sake, for accomplishing my purpose’, fight, being free from fever, banishing grief.
 </details>
 
 <details><summary>Telang</summary>
 
 Dedicating all actions to me with a mind knowing the relation of the supreme and individual self, engage in battle without desire, without (any feeling that this or that is) mine, and without any mental trouble.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(3.30–31)*
+
+Devoting all work to me, with (thy) mind directed to self, engage in battle, without desire, without affection and with thy (heart's) weakness dispelled.
+
+Those men who always follow this opinion of mine with faith and without cavil attain to final emancipation even by work.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Renouncing all actions to Me, with mind centred on the Self, getting rid of hope and selfishness, fight,—free from (mental) fever.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Surrendering all actions to Me, with thy thoughts resting on the supreme SELF, from hope and egoism freed, and of mental fever cured, engage in battle.(30)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Surrendering all actions to Me, with thy thoughts resting on the supreme SELF, from hope and egoism freed, and of mental fever cured, engage in battle. (30)
+
+**मयि**in me; **सर्वाणि** all; **कर्माणि** actions; **संन्यस्य** having abandoned; **अध्यात्मचेतसा = अध्यात्मनि चेतसा** in the Self, with mind; **निराशीः** unhoping; **निर्ममः** without 'mine'; **भूत्वा** having become; **युद्ध्यस्व**fight ( thou ); **विगतज्वरः = विगतः ज्वरो यस्य सः** gone, fever, whose, he.
 </details>

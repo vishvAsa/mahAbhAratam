@@ -35,4 +35,32 @@ title = "34 यया तु"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But the tenacity by which one holds fast to duty, pleasure and wealth, desiring their fruit because of attachment, is Rajasika, O Pārtha.
+
+The Rājasika tenacity is being described: But etc. The tenacity by which one holds fast primarily to duty, pleasure and wealth, does not given them up, and because of attachment to them becomes desirous of their fruit, is Rājasika.
+</details>
+
+<details><summary>Ganguli</summary>
+
+But that constancy, O Arjuna, by which one holds to religion, desire, and profit, through attachment, desiring fruit, that constancy, O son of Pritha, is of the quality of passion.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But the fortitude by which one regulates (one's mind) to Dharma, desire and wealth, desirous of the fruit of each from attachment, that fortitude, O Pârtha, is Râjasika.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But the firmness, O Arjuna, by which, from attachment desirous of fruit, one holdeth fast duty[^340], desire and wealth, that firmness, 0 Pârtha, is passionate. (34)
+
+[^340]: " Dharma."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But the firmness, O Arjuna, by which, from attachment desirous of fruit, one holdeth fast duty, desire
+
+and wealth, that firmness, O Pârtha, is passionate. (34)
+
+** यया** (by) which; **तु** indeed; **धर्मकामार्थान्** **= धर्मः च कामः च अर्थः च तान्** duty, and, pleasure, and, wealth, and, them; **धृत्या** by firmness **धारयते** holds **अर्जुन** O Arjnna; **प्रसंगेन** by attachment; **फलाकांक्षी फलस्य आकांक्षी** of fruit, desirous; **धृतिः** firmness; **सा** that; **पार्थ** O Pârtha; **राजसी** râjasic.
 </details>

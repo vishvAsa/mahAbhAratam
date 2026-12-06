@@ -35,9 +35,49 @@ title = "43 पितासि लोकस्य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 You are the father of this world of moving and unmoving things, adorable and the teacher, greater than any superior, there is none indeed equal to You in all the three worlds, how then could there be one greater than Kou, O You of unrivalled power?
+
+His inconceivable glory is being stated: You are etc. Unrivalled, which has no comparison; You whose power is of this kind, O You of unrivalled power, You are the father, progenitor, of this universe of moving and unmoving things, therefore adorable and the teacher, greater than any superior. Therefore there is none else indeed even equal to You in all the three worlds, there being none else than the Lord. How then could there be one greater than You?
 </details>
 
 <details><summary>Telang</summary>
 
 You are the father of the world-movable and immovable,--you its great and venerable master; there is none equal to you, whence can there be one greater, O you whose power is unparalleled in all the three worlds?
+</details>
+
+<details><summary>Ganguli</summary>
+
+There is none equal to thee, how can there be one greater?
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Thou art the Father of the world, moving and unmoving; the object of its worship; greater than the great. None there exists who is equal to Thee in the three worlds; who then can excel Thee, O. Thou of power incomparable?
+
+> *Note:* None... to Thee—There cannot be two or more Ishvaras; if there were, the world could not get on as it does. When one Ishvara desires to create, another may desire to destroy. Who knows that all the different Ishvaras would be of one mind, as they would all be independent of each other?
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Guru of Gurus; more  
+To reverence and adore  
+Than all which is adorable and high!  
+How, in the wide worlds three  
+Should any equal be?  
+Should any other share Thy Majesty?
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Father of worlds, of all that moves and stands, Worthier of reverence than the Guru's self,
+
+There is none like to Thee. Who passeth Thee ? Pre-eminent Thy power in all the worlds.(43)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Father of worlds, of all that moves and stands, Worthier of reverence than the Guru's self, There is none like to Thee. Who passeth Thee? Pre-eminent Thy power in all the worlds. (43)
+
+**पिता** father; **असि** (thou) art; **लोकस्य** of the world; **चराचरस्य** of moving and unmoving; **त्वं** thou; **अस्य** of this; **पूज्य** to be reverenced; **च** and; **गुरुः** the guru; **गरीयान्** weightier; **न** not; **त्वत्समः = तव समः** of the equal; **अस्ति** is;
+
+**अभ्यधिकः** surpassing; **कुतः** whence; **अन्यः** other; **लोकत्रये** in the world triplet; **अपि** also; **अप्रतिमप्रभावः= अप्रतिमः प्रभावः यस्य सः** unrivalled, might, whose, he.
 </details>

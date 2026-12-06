@@ -86,5 +86,26 @@ The difference in the functions of Prakrti and Purusa in combination is stated -
 
 <details><summary>Govindacharya</summary>
 
-'"For creating effect and instruments, matter is said to be the cause; for experiencing joys and griefs, the soul is said to be the cause.'
+'In brief has thus been told (thee what is) Kshetra, Knowledge and the Knowable. My Bhakta, well knowing this, is fitted for My state.'
+
+Thus, a concise description of what constitutes the principle of Kshetra has been given beginning with: 'The great Elements, Ahaṅkāra etc.,' (Gī: XII-5). and ending with: '.........the aggregate, the basis for the soul (Gī: XIII-6); of the Knowledge-means by which to know the Knowable soul-principle in; 'Reverence etc' (Gī: XIII-7) up to: 'Meditation of Knowledge regarding (spiritual) truths' (Gī: XIII-11) and of the truths regarding the Knowable or Kshetrajña-principle, in: 'Beginningless having Me as Goal etc' (Gī: XIII-12) up to: 'Centred in every heart' (Gī: XIII-17).
+
+My bhakta knowing this = knowing the truths regarding (1) Kshetra, (2) the means by which to reach the (or realize) soul-nature as distinct from Kshetra, and (3) Kshetrajña.
+
+Is fitted for My state: My state is My nature, different from saṁsāra (material mundane existence). To reach this state he becomes competent.
+
+Now (1) the beginninglessness of the conjoint state of the two distinct-natured verities, matter and soul, (2) the difference of function which (in union) each is supposed to perform and (3) how these two principles came to be conjoined, will be treated of:
+
+Know that from time out of beginning, exist matter (prakṛiti) and soul (purusha) enmeshed together.
+
+Vikāras=lit: or spirit modifications of properties= unspiritual tendencies or qualities=passions.
+
+Guṇas=lit: qualities=good qualities=virtues. Passions are desire, hatred etc., which forge bondage (bandha); and Virtues are 'Reverence etc,'—qualities which effectuate liberation (moksha).
+
+Matter in union with Soul, perpetuating from item immemorial,—evolved as body (kshetra)—conduces by its modifications of desire, aversion etc., to bind him (the soul); and the same prakṛiti (matter), by its modifications of 'Reverence' etc., constitutes the cause of soul's emancipation.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Know that both PrakRuthi (the Muula-PrakRuthi with 5 elements – Earth, Water, Fire, Wind and Ether) and the Purusha (the Self) have No beginning. Also know that all modifications (like desires, hatred, jealousy etc.., that lead to bondage and repeated births in samsaara) and all the different attributes (GuNa-s, like modesty, absence of ego, ahimsa etc…, lead a person to Salvation - liberation from the repeated cycles of births-&-deaths) are born of PrakRuthi.
 </details>

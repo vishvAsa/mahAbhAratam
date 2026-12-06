@@ -59,7 +59,13 @@ For that, rise up, O Arjuna.
 
 <details><summary>Govindacharya</summary>
 
-‘With the sword of wisdom, then, Bhārata!,footnote{Arjuna, (see note 2, p. 42).} cleaving all this ignorance-born doubt settling in thy heart, arise, and practise (karma) yoga.’
+‘With the sword of wisdom, then, Bhārata!,[^gov_v_4_42_1] cleaving all this ignorance-born doubt settling in thy heart, arise, and practise (karma) yoga.’
+
+[^gov_v_4_42_1]: Arjuna, (see note 2, p. 42).
+
+With the sword of ātma-wisdom, therefore, as imparted by Me, sever all the long-standing ignorance-born doubts concerning ātma, harbouring in thy bosom, and take thyself to practising karma-yoga in the manner that I have inculcated.
+
+To carry out My injunctions, then, arise, O Bhārata!
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -190,4 +196,18 @@ taught without having any doubts in the teachings of preceptors.
 चतुर्थोऽध्यायः  
 
 Page 105 of 105
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, the great person born in Bharatha-VamSa) Cut off all your doubts (in the matter of Soul and the Supreme-Soul – Bhagavaan Sri-Krishna) you have in your heart, due to ignorance, with this sword of Jnaana (Knowledge). Practice this Karma-Yoga, realizing the true nature of the Soul and get ready for the battle (that is here, right in front of you – to fight for a justified cause is your Kshathriya-Dharma).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे ज्ञान-कर्म-संन्यास-योगो नाम चतुर्थो ऽध्यायः ॥४॥
+
+ithi Srimath Bhagavadh-Giithaasu Upanishathsu Brahma vidhyaayaam  
+Yoga Saasthre Sri Krishna-Arjuna samvaadhe Jnaana-Karma-Samnyaasa Yogo naama chathurTha:-aDhyaaya: 4
+
+Thus ends the Fourth Chapter named Jnaana-Karma-Samnyaasa-Yoga, in the Upanishath named Bhagavad-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Bhagavaan Sri-Krishna and Arjuna.
+
+***
 </details>

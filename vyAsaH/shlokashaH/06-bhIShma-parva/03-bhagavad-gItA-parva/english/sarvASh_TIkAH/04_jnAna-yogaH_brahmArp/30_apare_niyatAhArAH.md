@@ -35,9 +35,40 @@ title = "30 अपरे नियताहाराः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 All these indeed are knowers of the sacrifices, purified of their sins through sacrifices.
+
+Now is being stated the result accruing to the knowers of the twelve sacrifices mentioned above: All these etc. Yajñavidāḥ, that is, those, who have attained or accomplished the sacrifices; or it may mean: Knowers of the sacrifices. Purified of their sins through sacrifices, those who have destroyed their sins through the performance of sacrifices.
 </details>
 
 <details><summary>Telang</summary>
 
 Others, who (take) limited food, offer up the life-breaths into the life-breaths. All of these, conversant with the sacrifice, have their sins destroyed by the sacrifice.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+*(4.30–31)*
+
+All of these are knowers of Yajna, having their sins consumed by Yajna, and eating of the nectar—the remnant of Yajna, they go to the Eternal Brahman. (Even) this world is not for the non-performer of Yajna, how then another, O best of the Kurus?
+
+> *Note:* They go to the Eternal Brahman: in course of time, after attaining knowledge through purification of heart.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Others regular in food, pour as sacrifice their life-breaths in life-breaths. All these are know-ers of sacrifice, and by sacrifice have destroyed their sins.(30)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Others, regular in food, pour as sacrifice their life- breaths in life-breaths. All these are knowers of sacrifice, and by sacrifice have destroyed their sins. (30)
+
+**अपरे** others; **नियताहाराः** = **नियतः आहारः येषाम् ते** restrained, food, whose, they; **प्राणान्** life-breaths; **प्राणेषु** in life-breaths; **जुह्वति** sacrifice; **सर्वे** all; **अपि** also
+
+; **एते**
+
+these; **यज्ञविदः**
+
+sacrifice-knowers; **यज्ञक्षपितकल्मषाः = यज्ञेन क्षपितः कल्मषः येषाम् ते**
+
+by sacrifice, thrown away, sins, whose, they.
 </details>

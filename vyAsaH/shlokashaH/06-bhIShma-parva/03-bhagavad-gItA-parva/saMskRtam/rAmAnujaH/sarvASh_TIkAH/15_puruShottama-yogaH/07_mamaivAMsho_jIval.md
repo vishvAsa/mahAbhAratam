@@ -56,7 +56,13 @@ But the bound individual self is very much contracted in power and knowledge. Th
 
 <details><summary>Govindacharya</summary>
 
-'This portion of Myself,—ancient,—(is) the life-entity in this world of life; it attracts to itself the matter-seated senses (five) with manas the sixth.'footnote{Consult Br: Sū: II-3-42: 'Aṁṣo nānā-vyapadeṣatvāt' etc., and Manu: I-16; Praṣ: Up°: III-9-10: Punarbhavam etc.'}
+'This portion of Myself,—ancient,—(is) the life-entity in this world of life; it attracts to itself the matter-seated senses (five) with manas the sixth.'[^gov_v_15_7_1]
+
+[^gov_v_15_7_1]: Consult Br: Sū: II-3-42: 'Aṁṣo nānā-vyapadeṣatvāt' etc., and Manu: I-16; Praṣ: Up°: III-9-10: Punarbhavam etc.'
+
+This (ātma) of the aforesaid nature, ancient (=eternal!), constituting a portion of Myself, yet becomes enmeshed in the immemorial nescience of karma, and becomes a life-entity in the world of life (=conditioned existence), and attracts to itself the (five) senses and the manas (mind) the sixth, having their seat in matter and fashioned out into specific shapes as deva, man etc. But when it treads the path laid down already (Gi: XV-4-5), it frees itself from the nescience (avidyā), and re-asserts itself in its native character (of soul-nature.)
+
+The living (or incorporeated) entity is very much limited in intelligence and power. Taking hold of the senses and the manas--of which he becomes lord—which he finds in the karma-begotten matter-moulded body, drags with them hither and thither.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -299,4 +305,11 @@ www.sadgopan.org Page 22 of 52 [[P23]] would touch the object too. It is also no
 
 the control of the amshi who is the sheshi. This अंश-अंशिभाव only is told severally as शरीर-  
 शरीरिभाव, प्रकार-प्रकारिभाव etc.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“One eternal part of Myself (of Bhagavaan Sri-Krishna) became the bound Souls in this mortal world of Births-&-Deaths. This Soul attracts the five senses and the mind, which is the sixth and abides in the PrakRuthi.
+
+(All these BaDhdha-Jiiva-s - Souls bound by the Karma-Phalam, have to go through the repeated cycles of Births-&-Deaths and they are all completely enveloped by ignorance, in the form of beginningless and also endless Karma, as was told in Bhagavad-Gita 3-38 and 3-39 that “ धूमेनाव्रियते वह्निर्यथादर्शो ….. “ and “आवृतं ज्ञानम् एतेन ……… काम-रूपेण कौन्तेय … “. The Self is the lord of the senses and the mind, in all different body forms as humans and gods and the result is that a bound-Soul attached to PrakRuthi has to go through the Karma-Phalam, until that time the Soul attains Sri-VaikunTam).
 </details>

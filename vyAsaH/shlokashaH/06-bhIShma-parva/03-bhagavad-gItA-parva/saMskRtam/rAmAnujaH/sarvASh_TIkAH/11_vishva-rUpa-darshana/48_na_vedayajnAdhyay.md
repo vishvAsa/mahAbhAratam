@@ -71,6 +71,10 @@ In this form, which represents My real nature, I cannot be realised by such mean
 <details><summary>Govindacharya</summary>
 
 'Not by Vedas, not by Yajñas, not by Veda-study, not by gifts, not by works, not even by hard austerities, am I, in this kind of Form, seeable by any in this world, save thyself, O Kuru-Hero!
+
+It is now shown that by no means whatever, except by exclusive Bhakti, is it possible to realize Me as I am:
+
+By means of Vedas, Yajñas etc., I am not to be seen in this kind of Form, — which reveals Me as I am in essence — by any one, who is devoid of intense and one-pointed love (bhakti) towards Me — by any one than thyself.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -236,4 +240,11 @@ means through devotion for attaining a vivid perception दर्शन. But her
 word केवलै:. Means mere Yajna or dana cannot be the means but combined with Bhakti they are  
 
 means for attainment.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kuru-praviira! (the best in the Kuru-vamSa, Arjuna) I was never seen before in this Cosmic form, in this mortal world of humans, by anyone other than you, neither by the study of the Vedha-s, nor by doing the Vedhic-Sacrifices (Yajna-s), nor by the recital of the Scriptures, nor by giving any amount of gifts as charity, nor by any rituals (Homa-s etc..,) as given in Vedic scriptures, nor by austere penances (Thapasya).
+
+(the following are the different religious practices, given in the Scriptures for God-Realization - study the Vedha-s, do Vedhic-Sacrifices (Yajna-s), recite the Scriptures, give to charity - dhaanam, rituals sanctioned by Scriptures, strict austerities. But none of them could get this kind of Bhagavat-Saakshaathkaaram as Arjuna had as this ViSva-Ruupa-dharSanam on the battle-front at Kurukshethra, just before the war).
 </details>

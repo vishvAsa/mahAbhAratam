@@ -15,4 +15,20 @@ title = "05 क्लेशोऽधिकतरस्तेषामव्य�
 <details><summary>Subba Rau</summary>
 
 Very, very great are the pains to be undergone by those whose mind is devoted to Avyakta, for the way through (the worship of) Avyakta is hard (to travel) for the embodied.
+
+V. Whose mind...Avyakta: i.e., to Avyakta alone as separated from the Lord. Avyakta: is an adjective qualifying Gati or way. It implies the worship of Avyakta is a means.
+
+The different steps difficult to gain on this course are: (1) The devotion and vigilance conveyed by the particle Pari in the predicate. (2) The complete restraint of all the senses. (3) The due regard for everything. (4) Seeking to be kind and useful to all beings without which Devi does not shed her grace on the devotee. Her grace not secured, no grace of the Lord. In the absence of His grace there is no attaining to Him. Thus the approach to the Lord through Avyakta is wrought with very great pains. (5.)
+
+A. "In worshipping Me there is no such trouble," says the Lord.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+क्लेशोऽधिकतरस्तेषामव्यक्तासक्तचेतसाम् । अव्यक्ता हि गति- र्दुःखं देहवद्भिरवाप्यते इत्यत्र ऋजुमार्गेण सिध्यतोऽर्थस्य वक्रेण साधनात् क्लेशः अधिकतरः । दुःखं दुःखं यथा भवति तथा, लक्ष्मीप्रीत्यर्थं देहदण्डनादितपः- करणात्, पुनः मत्प्रीत्यर्थञ्च करणात् । अव्यक्ता अव्यक्तद्वारा सम्पादिता । तर्हि कुत एवं कुर्युरिति चेत्, तथा तेषां योग्यता, किञ्चिदैहिकाशापूर्वकं परलोके आशावन्तश्च ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु–** ननु त्वदुपासकानामिव अव्यक्तोपासका-नामपि तत्प्राप्तिरूपमोक्षसद्भावे उभयेषां फलसाम्यात् कथं त्वदुपासकानामुत्तमत्वम् इत्यत उच्यते– क्लेशोऽधिकतर इति ॥ अव्यक्ते विष्णुं विनाकृतश्रीतत्वे आसक्तचेतसां क्लेश अधिकतरो ऽत्यन्ताधिकः । अव्यक्ता अत्राव्यक्तशब्दोऽव्यक्तोपासनं लक्षयति । तेन च तद्वाचकत्वं लक्ष्यते । ‘गम्यते मोक्षोऽनेन’ इति व्युत्पादनाद् उपायः गतिः । अव्यक्तोपासन-द्वारको मत्प्राप्तिलक्षणमोक्षमार्गः । अव्यक्तोपासनानन्तरभाविभगवदुपासनं देहवद्भिः प्राकृतकायैः पुरुषैर् दुःखं यथा भवति तथा अवाप्यते । ‘यतः क्लेशोऽधिकतरस्तेषां पृथक् श्रियमुपासताम्’ इत्यादिप्रमाणप्रसिद्धमेतदिति हिशब्दः । ‘अयमेव भगवदभिप्रायः, नान्यः’ इत्येतत्तु भाष्यटीकयोः स्फुटम् ॥ ५ ॥
 </details>

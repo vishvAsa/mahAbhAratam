@@ -35,9 +35,33 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Uttering 'Tat', the various acts of sacrifice, austerity and charity are performed by the seekers of Liberation without aiming at their fruit.
+
+The second name is being praised: Uttering 'Tat' etc. Uttering—this word is to be repeated from the previous verse—'Tat' the acts of sacriefice etc., are performed by the pure-minded seekers of Liberation without aiming at their fruit. Therefore designation by the word 'Tat' is auspicious. because, through the purification of the mind and the consequent renunciation of the desire for fruit, it creates the desire for Liberation. This is the idea.
 </details>
 
 <details><summary>Telang</summary>
 
 Those who desire final emancipation perform the various acts of sacrifice and penance, and the various acts of gift, without expectation of fruit, after (saying) 'Tad.'
+</details>
+
+<details><summary>Ganguli</summary>
+
+Therefore, uttering the syllable OM, the sacrifices, gifts, and penances, prescribed by the ordinance, of all utterers of Brahma begin.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Uttering Tat, without aiming at fruits, are the various acts of Yajna, austerity and gift performed by the seekers of Moksha.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+With the pronunciation of "TAT" and without aiming at fruit are performed the various acts of sacrifice, austerity and gift, by those desiring liberation.(25)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+With the pronunciation of “TAT” and without aiming at fruit are performed the various acts of sacrifice, austerity and gift, by those desiring liberation.(25)
+
+**तत्** that; **इति** thus; **अनभिसंधाय** without having aimed at; **फलं** fruit; **यज्ञतपःक्रियाः** acts of sacrifice and austerity; **दानक्रियाः** acts of gift; **च** and; **विविधाः** various; **क्रियंते** are done; **मोक्षक्तंक्षिभिः‌ =‌ मोक्षस्य कांक्षिभिः** of liberation, by the desirers.
 </details>

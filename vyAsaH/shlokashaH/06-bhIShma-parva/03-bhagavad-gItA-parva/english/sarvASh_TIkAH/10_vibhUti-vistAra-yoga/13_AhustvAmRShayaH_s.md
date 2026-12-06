@@ -36,3 +36,15 @@ title = "13 आहुस्त्वामृषयः सर्वे"
 
 Arguna said: You are the supreme Brahman, the supreme goal, the holiest of the holy. All sages, as well as the divine sage Nârada, Asita, Devala, and Vyâsa, call you the eternal being, divine, the first god, the unborn, the all-pervading.
 </details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+All the Rishis have thus acclaimed Thee, as also the divine Rishi, Nârada; so Asita, Devala, Vyâsa; and now Thou Thyself tellest and it me.(13)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+All the Ṛiṣhis have thus acclaimed Thee, as also the divine Ṛiṣhi, Nârada; so Asita, Devala, and Vyâsa; and now Thou Thyself tellest it me. (13)
+
+**आहुः** declare; **त्वाम्** thee; **ऋषयः** the Ṛiṣhis; **सर्वे** all; **देवर्षिः** divine Ṛiṣhi; **नारदः** Nârada; **तथा** also; **असितः** Asita; **देवलः** Devala; **व्यासः** Vyâsa; **स्वयं** (thy) self; **च** and; **एव** even; **ब्रवीषि** tellest; **मे** me.
+</details>

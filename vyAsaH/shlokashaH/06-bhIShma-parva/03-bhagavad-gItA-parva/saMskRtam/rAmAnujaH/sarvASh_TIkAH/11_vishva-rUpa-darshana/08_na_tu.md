@@ -81,7 +81,15 @@ Behold My Lordly Yoga' (sovereign endowment)! Behold My unie Yoga (special power
 
 <details><summary>Govindacharya</summary>
 
-By thy this eye alone, thou wilt not indeed be able to see Me: I grant thee the Divine eyefootnote{In re Divine Eye, read: Mund: Up°: II-i-2; Bh: Gi: xviii-34; Chh: Up°: VIII-12-5. It is also called the spiritual, celestial or luminous eye. Read also Bhāg: XI-14.}: See My Sovereign Yoga.
+By thy this eye alone, thou wilt not indeed be able to see Me: I grant thee the Divine eye[^gov_v_11_8_1]: See My Sovereign Yoga.
+
+[^gov_v_11_8_1]: In re Divine Eye, read: Mund: Up°: II-i-2; Bh: Gi: xviii-34; Chh: Up°: VIII-12-5. It is also called the spiritual, celestial or luminous eye. Read also Bhāg: XI-14.
+
+I shall reveal My Kosmic glory, all confined but to a small space in My frame. But with thy physical eye, fitted only to see limited and conditioned objects, thou wilt not be able to realize that sight, unique, beyond example, and beyond measure. Hence let Me confer on thee that Divya or spiritual (immaterial) eye, capable of seeing Me.
+
+See My Sovereign Yoga; Sovereign means: matchless or extraordinary. Yoga=(1) the assemblage or juncture of attributes, Omniscience etc., and (2) the centre of all displayed magnificence (vibhūti).
+
+Sañjaya said (to Dhṛitarāshtra):—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -307,4 +315,9 @@ Page 14 of 89
 
 [[P15]] also. And Arjuna says later अनन्तवीर्यम् (11-19) – that he is seeing the form of Lord qualified by  
 वीर्य and such attributes.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“You (Arjuna) will not be able to see Me (the Supreme Lord Sri-Krishna, as the Viraat-Purusha) with your own mortal eyes (of flesh and blood). I will bless you with Divine Eyes to see My Supreme glory of Yogic Powers (the Divine, Cosmic Body of Infinite Jnaana, Strength, Sovereignty, Splendour, etc…, with Millions of KalyaaNa-GuNa-s).
 </details>

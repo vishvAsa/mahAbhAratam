@@ -35,9 +35,35 @@ title = "38 सुखदुःखे समे"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Regarding pleasure and pain, gain and loss, victory and defeat, as alike, prepare yourself then for battle; you will not thus incur sin.
+
+And what was said in the passage, “Sin alone will overtake us” etc. (I. 36), is being answered: Regarding etc. Regarding as alike pleasure and pain, also their cause, viz., gain and loss, and also the cause of these, viz., victory and defeat. The cause of equanimity with regard to these is freedom from elation and despondency. Prepare yourself, get ready (for battle). Giving up the desire for pleasure etc., if you fight from a sense of duty, you will not incur sin (thereby).
 </details>
 
 <details><summary>Telang</summary>
 
 Looking alike on pleasure and pain, on gain and loss, on victory and defeat, then prepare for battle, and thus you will not incur sin.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Regarding pleasure and pain, gain and loss, victory and defeat, as equal, do battle for battle's sake and sin will not be thine.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Having made pain and pleasure, gain and loss, conquest and defeat, the same, engage thou then in battle. So shalt thou incur no sin.
+
+> *Note:* It is always the desire for one of the pairs of opposites that binds. When an act is done without attachment either for itself or its fruit, then Karma can be worked out without adding to its store, and this leads to Freedom.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Taking as equal pleasure and pain, gain andloss, victory and defeat, gird thee for the battle;thus thou shalt not incur sin.(38)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Taking as equal pleasure and pain, gain and loss, victory and defeat, gird thee for the battle; thus thou shalt not incur sin. (38)
+
+**सुखदुःखे** = **सुखं च दुःखं च** pleasure, and, pain, and; **समे** equal; **कृत्वा** having made; **लाभालाभौ = लाभः च अलाभः च** gain, and, loss, and; **जयाजयौ** = **जयः च अजयः च**, victory, and, defeat, and; **ततः** then ; **युद्धाय** for the battle; **युज्यस्व** join (thou ); **न** not; **एवं** thus; **पापं** sin; **अवाप्स्यासे** (thon) shalt obtain.
 </details>

@@ -35,9 +35,43 @@ title = "13 तत्रैकस्थञ्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Then the son of Pāṇḍu saw the entire universe with its manifold divisions united there, in the body of the God of gods.
+
+What happened after that? In answer Sañjaya said: Then etc. Then the son of Pāṇḍu, Arjuna, saw in the body of the God of gods the entire universe with its manifold divisions, which exists in manifold divisions, co-ordinated in sections as different parts of that one body.
 </details>
 
 <details><summary>Telang</summary>
 
 There the son of Pându then observed in the body of the god of gods the whole universe (all) in one, and divided into numerous (divisions).
+</details>
+
+<details><summary>Ganguli</summary>
+
+The son of Pandu then beheld there in the body of that God of gods the entire universe divided and sub-divided into many parts, all collected together.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+There in the body of the God of gods, the son of Pându then saw the whole universe resting in one, with its manifold divisions.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Silver of moon and gold  
+Of sun are glories rolled  
+From Thy great eyes; Thy visage, beaming tender  
+Throughout the stars and skies,  
+Doth to warm life surprise  
+Thy Universe. The worlds are filled with wonder
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+There Pândava beheld the whole universe, divided into manifold parts, standing in one in the body of the Deity of Deities.(13)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+There Pâṇḍava beheld the whole universe, divided into manifold parts, standing in one in the body of the God of Gods. (13)
+
+**तत्र** there; **एकस्थं** standing-in-one; **जगत्** the world; **कृत्स्नं** the whole; **प्रविभक्तम्** divided; **अनेकधा** in various ways; **अपश्यत्** saw; **देवदेवस्य = देवानाम् देवस्य** of the Gods, of the God; **शरीरे** in the body; **पांडवः** the Pâṇḍava; **तदा** then.
 </details>

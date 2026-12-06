@@ -35,9 +35,30 @@ title = "32 अधर्मन् धर्ममिति"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That understanding which, enveloped in ignorance, regards unrighteousness as righteousness and all things in an inverted way, is Tāmasika, O Pārtha.
+
+The Tāmasika understanding is being described. That understanding etc. That is to say, the understanding that grasps things in an inverted way is Tāmasika. Understanding, the inner organ (mind) already referred to. Knowledge is a function of that. Fortitude also is a function of it. Or it may mean: Understanding also is a determinative function of the entity that is the inner-organ. Though the inner-organ has many functions like desire and aversion, yet as understanding, tenacity and happiness, which lead to righteousness and unrighteousness, fear and absence of fear, are the chief ones, their threefold nature is stated. These are suggestive of the rest.
 </details>
 
 <details><summary>Telang</summary>
 
 That intelligence, O son of Prithâ! is dark, which shrouded by darkness, understands impiety (to be) piety, and all things incorrectly.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That which enveloped in darkness regards Adharma as Dharma and views all things in a perverted light, that intellect, O Pârtha, is Tâmasika.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That which, enwrapped in darkness, thinketh wrong[^336] to be right §[^23] and seeth all things subverted, that Reason +[^41], O Pártha, is of darkness.(32)
+
+[^336]: "Adharma."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That which, enwrapped in darkness, thinketh Wrong to be Right, and seeth all things subverted, that Reason O Pârtha, is of darkness. (32)
+
+** अधर्मं** wrong; **धर्मं** right; **इति** thus; **या** which **मन्यते** thinks; **तमसा** with darkness; **वृत्ता** covered; **सर्वार्थान् = सर्वान्** **अर्थान्** all, things; **विपरीतान्** perverted **बुद्धिः** reason **सा** that; **पार्य** 0 Pârtha; **तामसी** tâmasic.
 </details>

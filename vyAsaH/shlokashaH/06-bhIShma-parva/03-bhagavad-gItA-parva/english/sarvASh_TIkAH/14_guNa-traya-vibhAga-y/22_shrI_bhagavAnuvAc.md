@@ -35,4 +35,31 @@ title = "22 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who does not hate when the light (of knowledge), activity and delusion arise, O son of Pāṇdu, nor desires them when they cease;
+
+The Blessed Lord said:
+
+Though in the second chapter (verse 54) the question, "What is the definition of a man of steady wisdom?" etc., was put and answered, yet understanding that Arjuna was asking again to know further details, the Blessed Lord said, described the characteristics etc. of such a person in another way, in the six verses beginning with: He who does not etc. Of these, through one verse He states the characteristics, He who etc. Light (of knowledge), the result of Sattva, as stated before in, "When through all the sense-openings in the body the light of knowledge radiates," etc., (verse 11); activity, the result of Rajas; and delusion, the result of Tamas. Here only the typical characteristics of the three Guṇas are referred to. As a matter of fact, when all the activities of Sattva etc., as stated before, arise, present themselves, as the case may be, he who does not hate them, because he finds them painful, nor desire them when they cease, because he finds them pleasing, 'he is said to have transcended the Guṇas'—the construction is with the fourth succeeding verse (verse 25).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: He who hates not the appearance of light, (the effect of Sattva), activity (the effect of Rajas), and delusion (the effect of Tamas), (in his own mind), O Pândava, nor longs for them when absent;
+
+> *Note:* This answers Arjuna's first question. The man of right knowledge does not hate the effects of the three Gunas when they clearly present themselves as objects of consciousness; nor does he long after things which have disappeared.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+He, O Pândava, who hateth not radiance, nor outgoing energy, nor even delusion, when present,nor longeth after them, absent ;(22)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+He, O Pâṇḍava, who hateth not radiance, nor outgoing energy, nor even delusion, when present, nor longeth after them, absent;(22)
+
+** प्रकाशं** light; **च** and **प्रवृत्तिं** forthgoing; **च** and; **मोहं** delusion; **एव** even; **च** and; **पांडव** O Pâṇḍavs; **न** not; **द्वेष्टि** hates; **संप्रवृत्तानि** (when) gone forth न not; **निवृत्तानि** (when) returned; **कांक्षति** desires.
 </details>

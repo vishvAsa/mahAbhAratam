@@ -37,9 +37,39 @@ Commentary The verse is differently interpreted by different commentators. Sridh
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 "That army of ours, protected by Bhishma, is insufficient; but this army of theirs, protected by Bhima, is sufficient.
+
+What then? To answer this the text says: That army etc. That army of ours, our army possessing such great heroes and protected by Bhishma as it is, is insufficient, appears to be incapable of fighting with them. But this army of theirs, of the Pāndavas, being protected by Bhima, is sufficient, appears to be capable, Bhishma being interested in both sides, our army seems to be inferior to the Pāndava forces; but Bhima being interested in one side only, this army of theirs seems to be superior to our forces.
 </details>
 
 <details><summary>Telang</summary>
 
 Thus our army which is protected by Bhîshma is unlimited; while this army of theirs which is protected by Bhîma is very limited.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Our army, therefore, protected by Bhishma, is insufficient.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+"This our army defended by Bhishma (is) impossible to be counted, but that army of theirs, defended by Bhima (is) easy to number.
+
+> *Note:* In ancient Indian warfare, one commanding a force had for his main-stay a defender about him, whose position was no less important. Here are given the names of the chief defenders, and not of the chief commanders.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Yet insufficient seems this army of ours, thoughmarshalled by Bhîshma, while that army of theirsseems sufficient, though marshalled by Bhîma;+[^8] (10)
+
+[^8]: ". The commentators differ in their interpretation ofthis verse; Anandagiri takes it to mean just the reverseof Shridhara Svâmi, "
+
++. The commentators differ in their interpretation ofthis verse; Anandagiri takes it to mean just the reverseof Shridhara Svâmi, "aparyâptam" being taken bythe one as "insufficient," by the other as "unlimited."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Yet insufficient seems this army of ours, though marshalled by Bhîṣhma, while that army of theirs seems sufficient, though marshalled by Bhîṣhma¹; (10)
+
+**अपर्याप्तं** insufficient ; **तद्** that ; **अस्माकं** our ; **बलं** force ; **भीष्माभिरक्षितम्** = **भीष्मेण अभिरक्षितम्** by Bhîṣhma, commanded (or protected) ; **पर्याप्तं** sufficient ; **तु** indeed ; **इदम्** this; **एतेषां** of theirs ; **भीमाभिरक्षितम्** = **भीमेन अभिरक्षितम्** by Bhîma, commanded.
 </details>

@@ -76,6 +76,14 @@ But one following Jnana Yoga by itself, completes Jnana Yoga with great difficul
 <details><summary>Govindacharya</summary>
 
 'But sannyāsa without (karma)-yoga, is difficult to achieve, O Mighty-armed!. But the (karma-) yoga-united muni soon attains brahma (ātma).
+
+As for Sannyāsa or Jñāna-yoga, it is difficult to achieve, without (the help of) Karma-yoga.
+
+Yoga-yuktaḥ (yoga-united) is he who has united himself to (or has adopted the Path of) Karma-yoga.
+
+Muniḥ=he who is constantly ruminating on ātmā. (lit: he who is silent; i. e., silent as regards the world). This person easily journeys along the Path of Karma, and soon attains ātma (brahma).
+
+But he who has united himself to the method of Jñāna-yoga has to walk that Path with extreme difficulty. It takes long time, on account of its difficulty, to attain to ātma by this road.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -209,4 +217,11 @@ applicable to Karmayoga and so आत्मानं प्राप्नोत
 is delayed in case of Jnanayoga while it is attained without delay in case of Karmayoga. That is
 
 the वैषम्य or differentiating factor between the two.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O mighty-armed Arjuna! Renunciation (practicing Jnaana-Yoga alone) is very difficult for that person who is not adhering to Karma-Yoga. The meditating sage, practicing the Karma-Yoga (also called Muni), will realize the Para-Brahman soon (will Realize the Supreme Lord Sriman-Narayana, without any delay by engaging in the Karma-Yoga).
+
+(God-Realization is easy for a Karma-Yogi. But that sage who follows only Jnaana-Yoga, will complete the Jnaana-Yoga with very great difficulty and that is why, God-Realization takes a very long time, may even take many births, through Jnaana-Yoga).
 </details>

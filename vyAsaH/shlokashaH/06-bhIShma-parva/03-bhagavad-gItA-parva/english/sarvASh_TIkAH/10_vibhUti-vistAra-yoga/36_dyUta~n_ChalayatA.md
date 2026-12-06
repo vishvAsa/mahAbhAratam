@@ -35,4 +35,32 @@ title = "36 द्यूतञ् छलयतामस्मि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of those who deceive I am gambling, I am the prowess of the powerful, I am victory, I am effort, and I am the goodness of the good.
+
+Of those etc. Of, relating to, those who deceive, defraud one another, I am gambling; of the powerful, valorous, I am the prowess; of the victorious, I am victory; Of the enterprising, the energetic, I am effort, enterprise; of the good, the Sāttvika people, I am the goodness.
+</details>
+
+<details><summary>Ganguli</summary>
+
+I am the game of dice of them that cheat, and the splendour of those that are splendid. I am Victory, I am Exertion, I am the goodness of the good.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I am the gambling of the fraudulent, I am the power of the powerful; I am victory, I am effort, I am Sattva of the Sâttvika.
+
+> *Note:* I am victory, I am effort: I am victory of the victorious, I am the effort of those who make an effort.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I am the gambling of the cheat, and the splendour of splendid things I; I am victory, I am determination, and the truth of the truthful I. (36)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+I am the gambling of the cheat, and the splendour
+
+of splendid things I; I am victory, I am determination, and the truth of the truthful I. (36)
+
+**द्यूतं** the gambling; **छलयतां** of the cheating; **अस्मि** (I) am; **तेजः** the splendour; **तेजस्विनां** of splendours; **अहं** I; **जयः** victory; **अस्मि** (I) am; **व्यवसायः** determination; **अस्मि** (I) am; **सत्त्वं** the truth; **सत्त्ववतां** of the truthful; **अहं** I.
 </details>

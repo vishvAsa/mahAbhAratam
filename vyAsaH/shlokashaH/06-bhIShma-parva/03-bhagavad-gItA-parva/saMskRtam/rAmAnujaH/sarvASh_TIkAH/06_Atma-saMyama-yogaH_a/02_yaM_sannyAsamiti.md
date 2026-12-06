@@ -102,7 +102,15 @@ Sri Krsna now teaches that by Karma Yoga alone one succeeds in Yoga without the 
 
 <details><summary>Govindacharya</summary>
 
-‘What they call sannyāsa, Pāṇḍava!footnote{Patronymic of Arjuna, vide, Geneal: Table, at end, Lec : II.} know, it is yoga. For no one becometh a yogī who is not exempt from delusion.’
+‘What they call sannyāsa, Pāṇḍava![^gov_v_6_2_1] know, it is yoga. For no one becometh a yogī who is not exempt from delusion.’
+
+[^gov_v_6_2_1]: Patronymic of Arjuna, vide, Geneal: Table, at end, Lec : II.
+
+The next verse undertakes to show that in the kind of Karma-yoga, just described, there is wisdom also :
+
+(Arjuna)! know that what they call sannyāsa (renunciation) or Jñāna-yoga, or ātma-wisdom, is no other than Karma-yoga itself. How it is so is explained by : ‘For no one becometh a yogī who is not exempt from delusion. Delusion is the error one commits of mistaking matter for ātma. Sannyasta-saṅ-kalpaḥ is he who, by the power of his contemplation on true ātma-nature has given up this delusion. He who is otherwise is a-sannyasta-saṅkalpaḥ. No one who has not shaken off this delusion can be counted as a real Karma-yogī among Karma-yogīs, as shown in :
+
+That Karma-yoga alone leads, without danger, to yoga (contemplation or meditation) is now stated :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -355,4 +363,11 @@ Page 5 of 78
 earlier and so bhashya is उक्तेषु कर्मयोगिषु. The meaning of सङ्कल्प in this context is also found in  
 
 the quoted sloka.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Paandava! (King Paandu’s son, Arjuna) Know that which is called Samnyaasa (Jnaana-Yoga) is also called Yoga (Karma-Yoga). No one becomes a Karma-Yogi until all initiative for actions is abandoned (Jnaana is to realize that body is not the Soul).
+
+(Samkalpa is the deluded misidentification of the body as the Soul and that Samkalpa is to be abandoned to become a true Karma-Yogi. The Soul should not be identified with the body. This body is made up of the five elements – Earth, Water, Fire, Wind and Ether – belonging to the PrakRuthi. Every undertaking of a true Karma-Yogi is based on Karma-Phala-thyaagam – renouncing the fruits of all actions).
 </details>

@@ -162,6 +162,10 @@ And, as a conseence, a person's steadfastness in sattva etc. is to be inferred f
 <details><summary>Mahadeva Sastri</summary>
 
 The faith of each is in accordance with his nature, O Bhârata. The man is made up of his faith ; as a man's faith is, so is he.
+
+Each : every living being. Nature (Sattva) : the antaḥ-karaṇa with its specific tendencies or saṁskâra. Man : Jîva, saṁsârin. So : in accordance with that faith.
+
+So the Sâttvic faith or the like has to be inferred from its characteristic effects, namely, the worship of the Gods or the like. The Lord says :
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -197,4 +201,9 @@ The faith of each is in accordance with his nature, O Bhârata. The man is made 
 या श्रद्धा यस्य जीवस्य सो ऽयं यच् छ्रद्धः तच्छ्रद्धा-रूप एव स भवति ।  
 कथं पुनः पुरुषस्य सात्त्विकादिश्रद्धा ज्ञातुं शक्य  
 इत्यपेक्षायां कार्येणानुमेय इत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तस्याः एकत्वं अनुवदन् धर्मधर्मिणोः अभेदं दर्शयति । सत्त्वानुरूपेति । हे भारत ! सर्वस्य देहिनः सत्त्वादिगुणयुक्तस्य पुरुषस्य श्रद्धा भक्तिः सत्त्वानुरूपैव सत्त्वमेव सत्त्वगुण एव अनुरूपं आनुलक्ष्येण स्वरूपं यस्याः सा सत्त्वानुरूपा भवति । अन्यथा काम्यनिषिद्धानुष्ठानयोः श्रद्धाया अनुपपत्तेः । उक्तयोः धर्मधर्मिणोः अभेदं स्फोटयति । अयं प्रसिद्धः पुरुषः श्रद्धामयः श्रद्धाप्रचुरः श्रद्धामयः अस्ति । यथा शुक्लः पटः रक्तं उत्पलं नीलं उत्पलम् । यः पुरुषः यच्छ्रद्धः या सात्त्विकी वा राजसी वा तामसी श्रद्धा यस्य सः यच्छ्रद्धः अस्ति स एव पुरुष एव सः तच्छ्रद्धः भवति इति शेषः । यथा शुभ्रः स्फटिकः उपाधिरहितः शुभ्रतया प्रतीयते आरक्तोपाधौ वा कृष्णोपाधौ तथैव प्रतीयते तथैव गुणत्रय उपाधौ श्रद्धा भवतीति तात्पर्यम् ।
 </details>

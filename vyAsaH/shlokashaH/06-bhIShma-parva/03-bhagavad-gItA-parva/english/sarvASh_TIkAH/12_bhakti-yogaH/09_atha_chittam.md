@@ -35,9 +35,39 @@ title = "09 अथ चित्तम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 If, however, you are not able to fix the mind steadily on Me, then through the Yoga of practice seek to attain Me, O Dhanañjaya.
+
+To one who is unable to worship like that an easier means is being taught: If, etc. If you are not able to fix the mind on Me in such a way that it becomes steady, then bring the distracted mind back again and again and seek to attain Me, strive to attain Me, through the Yoga of practice which consists in remembering Me.
 </details>
 
 <details><summary>Telang</summary>
 
 But if you are unable to fix your mind steadily on me, then, O Dhanañgaya! endeavour to obtain me by the abstraction of mind (resulting) from continuous meditation. If you are unequal even to continuous meditation, then let acts for (propitiating) me be your highest (aim).
+</details>
+
+<details><summary>Ganguli</summary>
+
+If however, thou art unable to fix thy heart steadily on me, then, O Dhananjaya, strive to obtain me by devotion (arising) from continuous application.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+If thou art unable to fix thy mind steadily on Me, then by Abhyâsa-Yoga do thou seek to reach Me, O Dhananjaya.
+
+> *Note:* Abhyâsa-Yoga: the practice of repeatedly withdrawing the mind from the objects to which it wanders, and trying to fix it on one thing.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And if thou art not able firmly to fix thy mind[^249]
+
+[^249]: "§ Chitta."
+
+on Me, then by the yoga of practice seek to reach Me, O Dhananjaya.(9)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But if thou art not able firmly to fix thy mind on Me, then by the yoga of practice seek to reach Me, O Dhanaṅjaya.(9)
+
+**अथ** now; **चित्तं** the mind; **समाधातुं** to fix; **न** not; **शक्नोषि** canst; **मयि**in me; **स्थिरम्** firmly; **अभ्यासयोगेन=अभ्यासस्य योगेन** of practice, by the yoga; **ततः** then; **मां** me; **इच्छ**wish; **आप्तुं** to obtain; **धनंजय** O Dhanaṅjaya.
 </details>

@@ -129,6 +129,60 @@ This is meaning.
 <details><summary>Mahadeva Sastri</summary>
 
 Just as a man casts off worn-out clothes and puts on others which are new, so the embodied (Self) casts off worn-out bodies and enters others which are new.
+
+(Objection):—Even knowledge is intended for the unenlightened only, as it would be useless—like grinding the flour over again—to impart knowledge to those who already possess it. Wherefore, it is hard to explain the distinction that works are meant for the unenlightened, and not for the enlightened.
+
+(Answer):—This objection does not apply. For, the distinction can be explained by the existence or non-existence of something to be performed in the two cases respectively. (To explain): There remains something for the unenlightened man to do, on understanding the meaning of the injunctions regarding the Agnihotra &c. He thinks that the Agnihotra and other sacrificial rites are to be performed, and that the many necessary accessories thereto should be acquired. He thinks further, "I am the agent, 'this is my duty.'" Nothing, on the contrary, remains to be performed subsequent to the realization of the truth of such teachings as are contained in ii. 20 etc., regarding the real nature of the Self. No other conviction arises except that the Self is one and non-agent. Wherefore, the distinction referred to can be accounted for.
+
+In the case of him who thinks that the Self is the doer of actions, there will necessarily arise the idea that he has this or that thing to do. A man who possesses this sort of knowledge is qualified for actions, and on him actions are enjoined. Such a man is unenlightened, for it is said that "both these know not aright" (ii. 19). In ii. 21, the enlightened man is specified, and with reference to him actions are denied in the words "how does such a man slay?" Therefore the enlightened man who has seen the immutable Self and the man who is eager for emancipation have only to renounce all works.[^ms_2_22_1] Hence it is that Lord Nârâyaṇa distinguishes the enlightened Sânkhyas from the unenlightened followers of works, and teaches to them respectively two distinct paths (iii. 3). Accordingly, Vyàsa said to his son, "Now there are two paths." (Mokshadharma, xxiv. 6). In the same connection, Vyasa said that the path of works is the first, and that renunciation comes next. Our Lord will refer to this distinction again and again in this work. (vide iii. 27, 28; v. 13, &c.)
+
+[^ms_2_22_1]: The latter, i. e., he who is eager for Moksha, but who does not yet possess Self-knowledge, has no doubt to perform the acts enjoined on him, these acts being not prejudicial to his devotion to knowledge.
+
+(Objection):—In this connection some conceited pedants say: To no man can arise the conviction 'I am the immutable Self, the One, the non-agent, devoid of the six changes, such as birth, to which all things in the world are subject;' which conviction arising, renunciation of all works is enjoined.
+
+(Answer):—This objection does not apply here. For, in vain then would be the Scriptural teaching, such as "the Self is not born," &c. (ii. 20). They (the objectors) may be asked why knowledge of the immutability, non-agency, unity, &c., of the Self cannot be produced by the Scripture in the same way as knowledge of the existence of dharma and a-dharma and of the doer passing through other births is produced by the teaching of the Scripture?
+
+(Opponent):—Because the Self is inaccessible to any of the senses.
+
+(Answer):—Not so. For, the Scripture says "It can be seen by the mind alone." (Bṛi. Up. iv, 4, 19). The mind, refined by Śama and Dama—i. e., by the subjugation of the body, the mind and the senses—and equipped with the teachings of the Scripture and the Teacher, constitutes the sense by which the Self may be seen. Thus, while the Scripture and inference[^ms_2_22_2] (anumâna) teach the immutability of the Self, it is mere temerity to hold that no such knowledge can arise.
+
+[^ms_2_22_2]: The inference may be thus stated: such changes as birth, death, agency and the like are not inherent in the Self, any more than infancy, youth and old age are inherent in Him.
+
+It must be granted that the knowledge which thus arises necessarily dispels ignorance, its opposite. This ignorance has been already indicated in ii. 19. It is there taught that the notion that the Self is the agent or the object of the action of slaying is a product of ignorance. That the agency, &c., of the Self is a product of ignorance holds good in the case of all actions alike, since the Self is immutable. It is only the agent, subject to variations of condition, that causes another person, who can be acted on by him, to do an action. This agency—direct and causative with respect to all actions alike—Lord Vâsudeva denies in ii. 21 in the case of an enlightened man, with a view to show that the enlightened man has nothing to do with any action whatsoever.
+
+(Question) :—What, then, has he to do?
+
+(Answer) :—This has been already answered in iii. 3, that the Sânkhyas should resort to Jñâna-Yoga or devotion to knowledge. So also, the Lord will teach renunciation of all works in the words, “Renouncing all actions by thought, the self-controlled man rests happily in the nine-gated city,—in the body—neither acting nor causing to act” (v. 13).
+
+(Objection) :—Here the word ‘thought’ implies that there is no renunciation of the acts of speech and body.
+
+(Answer) :—No, for there is the qualification, ‘all actions.’
+
+(Objection) :—The renunciation of all mental acts only is meant.
+
+(Answer) :—No. Since all acts of speech and body are preceded by mental activity, they cannot exist when the mind is inactive.
+
+(Objection):—Then, let him renounce all other acts of mind except such as are necessary for those acts of speech and body which are enjoined by the Scripture.
+
+(Answer):--No, for, there is the qualification, "neither acting nor causing to act."
+
+(Objection):—Then, the renunciation of all actions, here taught by the Lord, may be meant for the dying man, not for the living man.
+
+(Answer):—No; for, then, the qualification 'rests in the nine-gated city—in the body' would have no meaning. No man who is dying can by giving up all activity be said to rest in the body.
+
+(Objection):—Let us then construe the passage thus: Neither acting nor causing another to act, he, the disembodied soul of the enlightened man, deposits (sam + nyas) all activity in the body (i. e., knows that all activity belongs to the body, not to the Self) and rests happily. Let us not, on the contrary, construe, as you have done, 'he rests in the body,' &c.
+
+(Answer):--No. Everywhere (in the sruti and in the smṛiti) is emphatically asserted that the Self is immutable.[^ms_2_22_3] Moreover, the act of resting presupposes a place to rest in, whereas the act of renunciation does not presuppose it. And the Sanskrit verb 'sam + nyas' means 'to renounce,' not 'to deposit.'
+
+[^ms_2_22_3]: Wherefore the Self cannot be the agent of an action.
+
+Therefore, the Gîtâ-Sâstra teaches that he who has acquired a knowledge of the Self should resort to renunciation only, not to works. This we shall show here and there in the following sections, wherever they treat of the Self.
+
+To return to the immediate subject. It has been stated that the Self is indestructible. Like what is He indestructible? Here follows the answer:
+
+Just as, in this world, a man casts off the clothes that have been worn-out and puts on others which are new, in the same manner, like the man (of the world), the embodied Self abandons old bodies, and, without undergoing any change, enters others which are new.
+
+Why is the Self quite changeless? The Lord says:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -161,4 +215,30 @@ Just as a man casts off worn-out clothes and puts on others which are new, so th
 > तथा शरीराणि विहाय जीर्णान्यन्यानि संयाति नवानि देही॥२२॥
 
 > यथा च जीर्णंवस्त्रं परित्यज्य नूतनं परिधत्ते मनुष्यस् तथा चेतन आत्मा नूतनं शरीरान्तरं स्वी करोति॥२२॥
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+विरुद्धोक्तधर्मपरिमाणादेर्व्यासात्म्यलक्षणस्य शरीरस्य भेदे सिद्धे आत्मनोऽभावे भेदे वा बाल्य इत्यादिप्रतीतेर्व्यावहारिकसकलपरीक्षकसाधारण्या अनुपपत्तेः । शरीरातिरिक्तस्यैकस्यात्मनः सिद्धिरिति भावः । अन्यनिष्ठसंस्कारस्येति । नच संस्कारसंक्रमादुपपत्तिः जन्यजनकयोरप्युपादानोपादेयभाव एव तथाभ्युपगमनेनातिप्रसंगासंभवात्प्रत्यभिज्ञायाश्च साजात्यविषयकत्वेनाप्युपपत्तेरिति वाच्यम् । संस्कारसंक्रमस्य संस्कारस्यामूर्तत्वेन यथाश्रुतस्यासंभवात् सजातीयोत्पत्तिरूपस्यैव वाच्यतयान्नन्ताप्रामाणिकसंस्कारकल्पनागौरवात् । आत्मैक्येऽनुपपत्तेरभावात् तस्य जातमात्रप्रवृत्त्यादितोऽवश्याभ्युपेयताया वक्ष्यमाणत्वाच्च गौरवस्यादोषातया वक्तुमशक्यत्वात् । एवं हस्ताद्यवच्छेदेनानुभूतस्य सुखादेः संस्कारस्यापि तदवच्छेदेनैव शरीरे स्वीकरणीयतयावच्छेदकहस्तापगमे संस्कारस्यापगमो वाच्यः, शाखापगमे तदवच्छिन्नसंयोगापगमवत् । नचावच्छेदकवृत्तिगुणसजातीयगुणस्यैव तथात्वमिति वाच्यम् । तस्य हस्तवृत्तिसंस्कारसजातीयत्वात् हस्तशरीरयोरुपादानोपादेयभावेनावयविवृत्तिविशेषगुणसजातीयगुणस्यावयवावयवे स्वीकर्तव्यत्वात्, ऽअतिरिक्तावयविपक्षेऽपि प्रत्युत प्रत्यक्षानुपपादकगुणस्यावयविन्वेव स्वीकर्तुमनर्हत्वात्, अवयविनोऽनतिरिक्तत्वे सुतरां तथात्वात् । एवंच निमित्तस्य संस्कारस्याभावेनोत्तरशरीरे पूर्वशरीरोपादानके संस्कारस्य नोत्पत्तिसंभवः । हस्तनाशेन शरीरनाशे संस्कारनाशे चावस्थिततच्छरीरावयवैः शरीरान्तरारम्भ इति पक्षे च नोत्तरशरीरे संस्कारेणोत्पत्तव्यं तत्पूर्वं संस्कारस्याभावात् ।
+
+२२ ॥ शस्त्रादीनामिति । शस्त्रपदेनात्राग्न्यादिभावमापन्ना पृथिवी ग्राह्या । तेन पृथिव्येत्यादेर्नासङ्गतिः । यद्यपि स्ततो युद्धे न प्रकृता अग्न्यादयस्तथाप्यामेयवारुणाद्यस्त्रभावमापन्ना भवन्ति प्रकृता इति पृथ्थिव्यादिषु चतुर्षु स्थूलेन तत्तद्भूतेन स्थूलस्य तस्य क्रमेणाविनाशेऽपि क्रमशः सूक्ष्मेण तत्तद्भूतेन भवेत्सूक्ष्मस्य तस्य विनाश इति शङ्का मा भूत् इति श्लोके क्रमरहिततयाभिधानं बोध्यम् । तथाच स्थूलत्वसूक्ष्मत्वयोरतन्त्रत्वं क्रमेण नाशकत्तायामिति सूचितमित्युक्तशङ्कानिरास इति भावः ।
+
+तथासत्युपाधिभेदस्योपहितप्रतियोगिकत्वादिकल्पन गौरवादेव हेयमिति वाच्यम् । सामानाधिकरण्यानुभवे हि नीलो घटो द्रव्यं घट इत्यादौ नीललोहितस्य तादात्म्यं शुद्धघटत्वोपहिते भासते तन्नामेदमात्रस्य संसर्गत्वे घटो घट इत्यादीनां प्रमात्वापत्तिः स्यादिति भेदस्य संसर्गतया भानमभ्युपेयम् । सच विशेषणतावच्छेदकनीलत्वमात्रप्रतियोगिको न नीलस्य संसर्गो भवितुमर्हति । अन्यप्रतियोगिकस्य संसर्गस्यान्यनिरूपितसंसर्गत्वासंभवात् । स्ववृत्तिनीलत्वभेदस्य संसर्गत्वसंभवेऽपि तस्य स्वातन्त्र्येण घटत्वे भानाभ्युपगमे गौरश्व इत्यादिः प्रमात्वधारणायामभेदेन विशेषणस्य तत्तद्धर्मोपहिते भानस्यावश्यमुपेयतया स्वतन्त्रमुख्यविशेष्यताद्वयापत्त्या समूहलम्बनवैलक्षण्यत्वानापत्तिः । अतो धर्मिपारतन्त्र्येण भानं वाच्यम् । तत्तत्त्वं धर्मिणि येन संबन्धेन विशेषणस्य भानं येन च संबन्धेन धर्मितावच्छेदकस्य तदुभयघटितसामानाधिकरण्येन भानत्वम् । अन्यादृशस्य तस्यानुभवविरुद्धत्वात् । तादृशस्य च घटो घट इत्यत्रापि घटस्य घटत्वेऽबाधात् प्रमात्वं स्यात् । विशेषणतावच्छेदकस्य विशेष्यतावच्छेदके भेदभानं तु न संभवत्वेव । विशेषणविशेषणतया भासमानस्य तस्य स्वातन्त्र्येणान्यविशेषणत्वासंभवात् । धर्मिपारतन्त्र्येण भानं तु स्वधर्मिसंबन्धिमात्रे स्यान्न तत्संबन्धिसंबद्धे नापि हि स्वधर्मिणि भासमानो यः स्वस्य संसर्गः स्वधर्मिणश्च यः संबन्धस्तद्घटितपरम्परान्यतरसंबन्धेन तस्य संसर्गतया अनुभवविरुद्धत्वादतिप्रसञ्जकत्वाच्च ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अत्र जीर्णवस्त्रत्यागे नूतनवस्त्रपरिग्रहवत् जीर्णशरीरत्यागेऽपि निर्विकारस्यात्मनो नूतनशरीरस्वीकार इत्येतावानुत्तानदृष्टयार्थः प्रतीयते । स च ऽदेहिनोऽस्मिन्ऽ इति श्लोके कौमारावस्थात्यागेन यौवनावस्थेव निर्विकारस्यात्मनो देहादेहान्तरप्राप्त्यवस्थेति निरूपणात् प्रागेवोक्त. इति पुनस्तत्प्रतिपादनस्य नातिप्रयोजनत्वात्, जीर्णानि वस्त्राणि विहाय यथा नवानि गृह्णाति तथा जीर्णानि शरीराणि विहाय नवानि यातीत्येतावतैव निर्वाहे सति अपराणि अन्यानीति च संयातीति समुपसर्गे च प्रयुञ्जानेन भगवता अर्थविशेषस्य गर्भीकृतत्वाच्च तमेवार्थे दर्शयामः। यथा हि लोके नरो जीर्णानि वासांसि त्यक्त्वान्यानि नवानि वासांसि गृह्णाति, तथा अयं देही भीष्मद्रोणादिः जीर्णानि जरसा कृशानि शरीराणि त्यक्त्वा अन्यानि नवानि शरीराणि ऽअन्यन्नवतरं कल्याणं रूपं कुरुते पित्र्यं वा गान्धर्वं वा दैवं वाऽ इत्यादिश्रुतिप्रसिद्धानि दिव्यशरीराणि संयाति सम्यग्गर्भवासादिक्लेशं विनैव प्राप्नोति । दुर्योधनादियुवशरीराणां जीर्णत्वाभावेऽपि भाविदिव्यशरीरापेक्षया हेयत्वाज्जर्जराण्येव तानीत्यभिप्रायेण जीर्णत्वोक्तिः । एवं च कचरपटच्चराणि परिहाप्य दुकूलानि परिधापयन्निव कश्मलनरशरीराणि युद्धे परिहाप्य भीष्मादीनां दिव्यभोगार्हदेवताशरीरोपनेता त्वं तेषामुपकर्तैवासीति तदीयैतच्छरीरनाशे हर्ष एव तवोचितः, धर्मयुद्धे शरीरं त्यजतः स्वर्गभोगार्हदिव्यशरीरप्राप्तेः शास्त्रप्रसिद्धत्वादिति भावः ।  
+ननु यदि जीर्णनूतनवस्त्रन्यायेन देहादेहान्तरमात्मा गृह्णाति, तदा वस्त्रान्तःस्थितस्य देहस्य वस्त्रच्छेददाहादिनेव देहान्तःस्थितस्यात्मनोऽपि देहच्छेददाहादिना नाशप्राप्तेरात्मनाशनिमित्तमेव शोको जात इति घटकुटीप्रभातन्यायापात इत्याशङ्क्य ऽन हन्यते हन्यमाने शरीरेऽ ऽकथं स पुरुषः पार्थ हन्तिऽ इति पूर्वश्लोकोक्तमात्महननाभावमुपपादयन्नेव परिहरति नैनमित्यादिभिस्त्रिभिः:—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+त्यक्त्वा अपराणि अन्यानि नवानि नूतनानि गृह्णाति । तथा देही देहः अस्यास्तीति देही देहाभिमानी जीवः जीर्णानि वयसा तपसा वा कृशानि शरीराणि भीष्मादिशरीराणि विहाय त्यक्त्वा नवानि नूतनानि अन्यानि देवादिशरीराणि संयाति सम्यक् गर्भवासादिक्लेशव्यतिरेकेण प्राप्नोति ।  
+हे पार्थ ! तत्त्वज्ञैः अयं आत्मा अव्यक्तः न व्यक्तो स्पष्टः अव्यक्तः चक्षुरादीनां अस्पष्टः चेत्यपरं अचिंत्यः चिंतितुं योग्यः न भवतीति अचिंत्यः मनसोप्यगोचरः । किं च अविकार्यः कर्मेंद्रियाणामपि अगोचरः उच्यते कथ्यते । तस्मात् कारणात् त्वं एवं एनं आत्मानं विदित्वा ज्ञात्वा अनु अनुलक्षेण शोचितुं नार्हसि न योग्यो भवसि ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+आत्मनो नित्यत्वं प्रतिज्ञातं शरीरेषु तत्कथं नश्यत्स्वित्यत्राऽऽह- वासांसीति । यथा नरो जीर्णानि वासांसि विहाय नवानि वस्त्राणि गृह्णाति स्वयं विद्यमान एव; तथा जीर्णानि शरीराणि विहायान्यान्यपि नवानि संयाति देही स्वयं पूर्वदेहविनाशेऽप्यविक्रियो विनाशरहितः ।
 </details>

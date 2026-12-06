@@ -147,4 +147,19 @@ The differences of case (from ablative to nominative form) is to teach that the 
 <details><summary>Govindacharya</summary>
 
 ‘This to thee. It is not to be revealed to the non-austere, to the loveless; not to the undutiful, and never to him who hateth Me’.
+
+This to thee = This Science, the most esoteric that I have divulged to thee. Atapaskāya=To one who does not undergo rigid austerities, this Science ought not to be disclosed.
+
+Abhaktāya=To him who has no love for thee, the teller (of the science,)—nor for Me. Even if one should undergo the tests (of discipleship), but if he is destitute of love, he ought not to be initiated (into this Secret).
+
+A-suśrūshave=Undutiful. This means that even if one has love, but if he does not show discipular homage (=śuśrūsha=reverential services to Teacher etc.,) he ought not to be trusted with the Secret.
+
+And never to him who hateth Me; i. e., to him who mockingly vilifies Me whenever he happens to hear about My nature, about My greatness, about my attributes (etc).
+
+The difference of case employed, or changing from the ablative form (a-tapaskāya, a-bhaktāya etc)., to nominative form (Yo māṃ etc.,) is to accentuate the despicable character of the latter person since it is he who hates more than the non-austere, or the non-loving etc (the former).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“This great Bhagavad-Gita should not be told to one who is not inclined to do proper meditation (austerities), who is not devoted to Bhagavaan Sri-Krishna, and to one who has not rendered service to the Aachaarya and certainly not to one who is envious of and looks for defects in Bhagavaan Sri-Krishna (the Supreme Lord Sriman-Narayana).
 </details>

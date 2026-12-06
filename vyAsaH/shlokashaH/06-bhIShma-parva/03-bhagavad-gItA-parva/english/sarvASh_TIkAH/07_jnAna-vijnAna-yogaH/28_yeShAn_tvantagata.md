@@ -35,9 +35,35 @@ title = "28 येषान् त्वन्तगतम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But those of virtuous actions whose sins have been at an end, are freed from the delusion of the dualities and worship Me with firmness of vow.
+
+But then, how is it that some people are seen to worship You? That is being answered: But those etc. But those habituated to virtuous actions whose sins, which are obstructions in the way (of realization), have been at an end, destroyed, are freed from the delusion arising out of the dualities, and worship Me with firmness of vow, i.e., being devoted to Me alone.
 </details>
 
 <details><summary>Telang</summary>
 
 But the men of meritorious actions, whose sins have terminated, worship me, being released from the delusion (caused) by the pairs of opposites, and being firm in their beliefs.
+</details>
+
+<details><summary>Ganguli</summary>
+
+But those persons of meritorious deeds whose sins have attained their end, being freed from the delusion of pairs of opposites, worship me, firm in their vow (of that worship).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Those men of virtuous deeds, whose sin has come to an end,—they, freed from the delusion of the pairs of opposites, worship Me with firm resolve.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But those men of pure deeds, in whom sin is to an end, they, freed from the delusive pairs of opposites, worship Me, steadfast in rows.(28)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But those men of pure deeds, in whom sin is come to an end, they, freed from the delusive pairs of opposites, worship Me, steadfast in vows.
+
+**येषाम्** of whom; **तु** indeed; **अन्तगतं=अंतं गतं** gone, to end; **पापं** sin; **जनानाम्** of men;**पुण्यकर्मणाम्=पुण्यं कर्म येषाम् तेषाम्** pure, action, whose, of them; **ते** they; **द्वंद्वमोहनिर्मुक्ताः=द्वंद्वस्य मोहात् निर्मुक्ताः**of pairs, from delusion, freed; **भजंते** worship; **मां** me; **दृढव्रताः=दृढं व्रतं येषां ते** firm, row, whose, they.
+
+**जरामरणमोक्षाय मामाश्रित्य यतंति येI
 </details>

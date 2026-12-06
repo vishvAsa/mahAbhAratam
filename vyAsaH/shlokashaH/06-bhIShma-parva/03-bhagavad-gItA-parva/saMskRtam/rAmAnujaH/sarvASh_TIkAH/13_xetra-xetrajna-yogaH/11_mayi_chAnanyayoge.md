@@ -50,5 +50,24 @@ title = "11 मयि चानन्ययोगेन"
 
 <details><summary>Govindacharya</summary>
 
-'Fixture in soul-knowledge, and meditation on knowledge regarding (spiritual) truths. This is declared to be knowledge; what is contrary thereto is ignorance.'
+'Relishlessness; absence of doting on son, wife, home etc., and ever keeping mind balanced, let good or bad befal.'
+
+Asaktiḥ = Relishlessness = not wanting things other than the soul. Anabhishvangaḥ = Absence of excessive fondness, or loving to extravagance, son, wife etc., beyond the law-allowed limit of use to which they are intended.
+
+Balance of mind etc: Good and evil, are the outcome of man's motives in the mind. When these happen, to be free from elation or dejection consequent thereon.[^gov_13_10_1]
+
+[^gov_13_10_1]: Read Seneca on 'Happiness.'
+
+Bhakti = Love to Me—the Lord of all—rendered in onepointed and steady devotion.
+
+Selecting places free from people, for habitation; and avoiding the company of men.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Exclusive and single-minded loving devotion (Pathivratha-Bhakthi) towards Bhagavaan Sri-Krishna only, confining to solitary places and dislike for crowds (are some of the qualities of devotees striving for Jnaana and realizing Bhagavaan and Sri-VaikunTa praapthi).
+
+(Bhagavad-Ramanuja & Vedanta-Desika taught & practiced Pathivratha-Bhakti)
+
+(Avyabhichaara Bhakthi is the most important quality of a true Jnaani. This kind of Avyabhichaara-bhakthi is all loving, unalloyed and exclusive devotion, Only towards the Parama-Purusha, the Supreme Lord Sriman-Narayana and His Incarnations like Lakshmi-Narasimha, Sri-Raama, Sri-Krishna, etc.., and His Parivaaram like Garuda, Hanumaan etc..,. Avyabhichaara-bhakthi means that which is not contaminated with devotion to any and all other 330 Million gods and goddesses of our Vedhic religion. Pathivrathaa-Bhakthi, with no anya-dhevathaa-samparkam, is a pre-requisite and a must to do SaraNaagathi and to attain Salvation, as instructed by all our great Puurva-Aachaarya-s Sri Yaamunaachaarya, Sri-Raamaanuja, Sri Vedhaantha-DheSika, etc..,).
 </details>

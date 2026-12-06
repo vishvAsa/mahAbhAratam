@@ -300,5 +300,32 @@ He in whom there is surpassing love for Me, I hold him also as surpassingly dear
 
 <details><summary>Govindacharya</summary>
 
-'Be thou of My thought, be My lover, My worshipper; do thou prostrate to Me. To Myself thou wilt come. In troth I promise (this) unto thee; (for) thou art sweet unto Me.'footnote{Cp: Kṛishṇa giving this assurance to Draupadi: 'Dyauḥ patet, pṛithivi siryet, himavan ṣakati bhavet ṣushyet toyanidhiḥ Krishne! na me mogham vacho Chavet.'}
+'Be thou of My thought, be My lover, My worshipper; do thou prostrate to Me. To Myself thou wilt come. In troth I promise (this) unto thee; (for) thou art sweet unto Me.'[^gov_v_18_65_1]
+
+[^gov_v_18_65_1]: Cp: Kṛishṇa giving this assurance to Draupadi: 'Dyauḥ patet, pṛithivi siryet, himavan ṣakati bhavet ṣushyet toyanidhiḥ Krishne! na me mogham vacho Chavet.'
+
+Manmanā bhava='Be thou etc.,' expresses a Divine Command embodied in such Vedānta texts as:
+
+'This Transcendent Purusha, of the radiance of the Sun, Who is beyond tamas (matter), I know by meditation. Knowing Him thus, one becomes here immortal. There exists no other Road for Immortality.'[^gov_18_65_1]
+
+[^gov_18_65_1]: Tait: Araṇ: III-12: 'Vedāham etam etc.' Sve: iii. 8.
+
+Be thou of My thought: is with reference to one's thought being of that kind which is implied by such expressions as vedana, dhyāna, upāsana etc., signifying an unbroken succession of memory, intensely made vivid, so much so as to approach the reality of a sensible experience; and this joined to deep devotion,—all directed to Me (as the Subject of this meditation.)
+
+Mad-bhaktaḥ=My lover; inasmuch as I am to thee dear, make thy constant thought (or meditation) of Me intensely loving, (or full of the exuberance of thy emotional mature.)
+
+Mad-yāji = My worshipper. Yajana = pūjana = ārādhanam = worship (and therefore not a mere dry formal observance of ceremonial ritual such as Jyotishṭhoma,—Tāt-chan.) 'My worshipper,' should be read with 'My lover', implying that the worship or services rendered to Me should be full of love. Worship means the carrying out of the entire round of services which are incumbent on a liege (to his Sovereign and Master).
+
+Mām namas-kuru:, namas = namanam = bending, implying the utmost attitude of reverence, love and humility to Me. Prastrate to Me is thus not a mere physical genuflexion; but the physical is to constitute outwardly the sincere expression of the love etc., felt within,—Tāt-chan).
+
+If thy conduct be like this, then wilt thou come to Myself. This is a Truth of which I give thee assurance; about which I make thee promise. It is not to be interpreted as a mere hollow persuasion addressed to thee, by reason that thou art My beloved. Was it not already statedthus?: I am verily dear to the wise, and he too is dear to Me.' (Gī: VII-17).
+
+Where there is in his heart much love for Me, much love on My part there is for him; so much so that I should hardly bear separation from him; and therefore will join him to Myself. 'Thou shalt come to Myself': is then Truth, and nothing but Truth, for which I pledge and vouch in the most positive manner.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Focus your mind (meditate) on Me (Bhagavaan Sri-Krishna), become ever devoted to Me, worship Me always, with unwavering devotion, prostrate before Me and you will attain Me only, and truly, I promise you, as you (Arjuna) are very dear to Me (Bhagavaan Sri-Krishna).
+
+(SwethaaSwathaara-Upanishat says in 3-8 - वेदाहम् एतं पुरुषं महान्तम् आदित्य-वर्णं तमसः परस्तात् । तम् एव विदित्वाति-मृत्युम् एति नान्यः पन्था विद्यते ऽयनाय ॥ This is a unique Promise given by Bhagavaan Sri-Krishna, in the name of Truth – Sathyam, that we will attain Him with Meditation - Dhyaana, Worship – Upaasana also called AaraaDhana, with absolute faith in our Supreme Lord Sriman-Narayana, with Mahaa-ViSvaasam and supremely abundant love. Similar statements are also there in Bhagavad-Gita 7-17: “… तेषां ज्ञानी नित्य-युक्त - एक-भक्तिर् विशिष्यते । प्रियो हि ज्ञानिनो ऽत्यर्थम् अहं स च मम प्रियः ॥ …).
 </details>

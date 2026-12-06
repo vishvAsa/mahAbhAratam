@@ -111,7 +111,21 @@ The disposition of mind (Buddhi) which is reired for the performance of works pr
 
 <details><summary>Govindacharya</summary>
 
-'This knowledge in ṣāṅkhyafootnote{Sāṅkhya is literally a numeral, and therefore counting. The Sāṅkhya system counts the 24 material categories, and declares ātmā the 25th spiritual category. The term therefore means 'the counting forth of spirit as distinct from matter,' as explained by Vijñāna Bhikshu in his commentaries on Sāṅkhya Sūtras. The same interpretation is given by Śaṅkara in his commentaries on Bhagavad-gīta and on Vishṇu-Sahasranāma-bhāshya.} has been told thee; as for that of yogafootnote{Sāṅkhya is literally a numeral, and therefore counting. The Sāṅkhya system counts the 24 material categories, and declares ātmā the 25th spiritual category. The term therefore means 'the counting forth of spirit as distinct from matter,' as explained by Vijñāna Bhikshu in his commentaries on Sāṅkhya Sūtras. The same interpretation is given by Śaṅkara in his commentaries on Bhagavad-gīta and on Vishṇu-Sahasranāma-bhāshya.}, hear it, united with which thou shalt cast off karma-bondage.'
+'This knowledge in ṣāṅkhya[^gov_v_2_39_1] has been told thee; as for that of yoga[^gov_v_2_39_2], hear it, united with which thou shalt cast off karma-bondage.'
+
+[^gov_v_2_39_1]: Sāṅkhya is literally a numeral, and therefore counting. The Sāṅkhya system counts the 24 material categories, and declares ātmā the 25th spiritual category. The term therefore means 'the counting forth of spirit as distinct from matter,' as explained by Vijñāna Bhikshu in his commentaries on Sāṅkhya Sūtras. The same interpretation is given by Śaṅkara in his commentaries on Bhagavad-gīta and on Vishṇu-Sahasranāma-bhāshya.
+
+[^gov_v_2_39_2]: Sāṅkhya is literally a numeral, and therefore counting. The Sāṅkhya system counts the 24 material categories, and declares ātmā the 25th spiritual category. The term therefore means 'the counting forth of spirit as distinct from matter,' as explained by Vijñāna Bhikshu in his commentaries on Sāṅkhya Sūtras. The same interpretation is given by Śaṅkara in his commentaries on Bhagavad-gīta and on Vishṇu-Sahasranāma-bhāshya.
+
+1. Sāṅkhya is the understanding; and sāṅkhyam is the ātmā-category which is apprehensible by the understanding or one's rational faculty.[^gov_2_39_1] The ātmā-principle having to be understood, that understanding hath been given thee by which to know it, viz., beginning from:
+
+[^gov_2_39_1]: Wisdom or Knowledge-Yoga is the method of works without seeking reward briefly named Yoga.
+
+and ending with:
+
+2. By the term yoga is meant that understanding or wisdom one has to acquire with regard to practising of works (karm-ānushṭhāna), which, founded on ātmā-knowledge (sāṅkhyam), is the path to emancipation. This understanding is what is declared in:—'(Fruit-seeking) karma is far inferior to wisdom-yoga¹.' (Bh: Gī, ii-49), Listen then to the wisdom that is contained in this yoga, which will be explained to thee. United to that wisdom, thou wilt cut asunder all karma-bonds (or knots of action).
+
+The virtue of work done with this wisdom is now shown:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -351,4 +365,11 @@ anushhthana is to be done with specific jn~Ana.
 And, साधन is of two types – परंपरया साधन, साक्षात् साधन – भक्तियोग/प्रपत्ति are  
 साक्षात्साधनs, कर्मयोग, ज्ञानयोग are परंपरयासाधनs as they lead one to भक्तियोग. So  
 संसारबन्ध will go means परंपरया – after finally performing भक्तियोग.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (PruTha, Kunthi’s son) This essential knowledge (BuDhdhi) about the Soul (which can be understood only with intellect) – Saamkhya, is imparted to you. Equipped with this knowledge, listen to Yoga (Karma-Yoga), knowing which you will be freed from all the bondage (Samsaara-banDhana-s that tie up all beings to this world).
+
+(bondage is due to the attachment to the fruits of all actions - Karma-phalam and renouncing all that Karma-Phalam leads to Liberation of the Soul. Refer to the verses 2-12 and 2-30 in this 2nd chapter of Bhagavad-Gita, for more information on Soul).
 </details>

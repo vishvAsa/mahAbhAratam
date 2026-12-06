@@ -113,6 +113,16 @@ Now Sri Krsna declares: 'But these others (i.e., who worship Indra etc.) regard 
 <details><summary>Govindacharya</summary>
 
 'But to those of small understanding, (all) fruit has an ending. The votaries of the deities join the deities; My votaries join Myself.'
+
+The fruits or rewards which the witless men who worship lower deities like Indra etc., obtain, are trivial and transient. Why?
+
+Because the worshippers of Indra etc., go to those very divinities whom they worship. The blessed state of Indra etc., is indeed restricted, and lasts, besides, for a time only. The worshippers achieve but that blessed state as is on a par with that of Indra etc., but when Indra and other deities reach the end of their happy state, they fall; with them do their worshippers necessarily also fall.
+
+As for My worshippers, they also perform the very same acts of worship as those men, but they do them with the knowledge that they are acts of My worship; and do them with regard for their appropriate fruits; do them as acts having for their reward nothing else than the pleasure they afford Me. My devotees, thus, attain to Myself, and they do not return (or fall, as the others do). Verily so, it is declared:—
+
+(Mām upetya etc.,) 'But, by joining Me, Kaunteya! there is no re-birth.' (viii-16).
+
+In the following verse, the Lord says: there are people who disregard even My Avatārs among men undertaken for the express purpose that they may have easy access to Me.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -444,4 +454,11 @@ Bhagavan only even if it is after a very long time and so it is नित्य 
 Finally the vishrama sthaana is Bhagavan only for HIS devotees. That is the meaning of मामपि  
 
 in sloka 23.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“But, perishable (very limited) are the fruits obtained by those devotees with very poor intelligence, who worship other gods. The worshippers of gods and goddesses will reach the worlds of those gods (all these worlds of these Deities are not eternal, and the worshippers of these gods will have to return to the planet Earth to take birth again and again). But, My devotees (of Bhagavaan Sri-Krishna) will reach Me (Sri-VaikunTam from where they will never return and enjoy the Brahma-anubhavam for ever).
+
+(Those who resort to worshipping the other gods and goddesses, to fulfill their desires, will only get limited and perishable boons, and can reach the perishable worlds of those gods only. At the time of deluge, all the worlds of these intermediary gods are also dissolved, and these devotees, along with those other gods must take birth again. Even Brahma-Loka will be dissolved at the end of the 100 years of Brahma and why talk about the intermediary worlds of Indhra etc.., gods. The Eternal world, VaikunTam, is the place of Bhagavaan Sri-Krishna and only those devotees who reach the Sri-VaikunTam, will Never return to take birth again, as they have no more karma to go through. Because the worshippers of the Supreme Lord Sri-Krishna always renounce the fruits of all their actions, they are not bound to Samsaara. Only by Knowing Him, one can overcome death, as given in the SvethaaSvathaara-Upanishat 3-8 as: “… तम् एव विदित्वातिमृत्युम् एति ….”).
 </details>

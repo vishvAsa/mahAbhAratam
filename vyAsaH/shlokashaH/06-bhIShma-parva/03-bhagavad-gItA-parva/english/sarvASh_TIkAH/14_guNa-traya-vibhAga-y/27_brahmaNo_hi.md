@@ -35,6 +35,10 @@ title = "27 ब्रह्मणो हि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 For I am the embodiment of Brahman, of immutable immortality, of the eternal religion and of absolute bliss.
+
+The reason for that is being stated: For I am etc. For I am the embodiment, image, of Brahman—I am but Brahman concentrated, even as the solar orb is concentrated light; likewise, of immutable, eternal, immortality, Liberation, being ever free; likewise, of the eternal religion, which is the means to this Liberation, for I am pure Sattva; likewise, I am the embodiment of absolute, undivided, bliss, for I am of the nature of supreme bliss. As My worshippers would inevitably attain My nature, it has been rightly said that they become fit for the state of Brahman.
+
+That the ocean of relative existence, which results from the attachment to the Gunas, which are subservient to the Lord Sri Krishna, is easily crossed by His devotees, is declared by the Lord in this fourteenth chapter.
 </details>
 
 <details><summary>Telang</summary>
@@ -54,4 +58,39 @@ For I am the embodiment of the Brahman, of indefeasible immortality, of eternal 
 [^telang_14_p3_n6]: For the whole passage, cf. p. 101 supra.
 
 [^telang_14_p3_n7]: Nîlakantha interprets this to mean 'the ultimate object of the Vedas.' I here Krishna. Srîdhara suggests this parallel, as light embodied is the sun, so is the Brahman embodied identical with Vâsudeva.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+For I am the abode of Brahman, the Immortal and Immutable, of everlasting Dharma and of Absolute Bliss.
+
+> *Note:* I—the Pratyagâtman, the true Inner-Self.
+
+*The end of the fourteenth chapter designated, The Discrimination of the Three Gunas.*
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+For I am  
+That whereof Brahma is the likeness! Mine  
+The Amrit is; and Immortality  
+Is mine; and mine perfect Felicity!
+
+*HERE ENDETH CHAPTER XIV OF THE BHAGAVAD-GITA, Entitled "Gunatrayavibhagayog," Or "The Book of Religion by Separation from the Qualities."*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+For I am the abode of the ETERNAL, and of the indestructible nectar of immortality, of immemorial righteousness,[^295]and of unending bliss.(27)
+
+[^295]: "Dharma,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+For I am the abode of the ETERNAL, and of the indestructible nectar of immortality, of immemorial righteousness, and of unending bliss.‌(27)
+
+**ब्रह्मणः** of Brahman; **हि** indeed; **प्रतिष्ठा** abode; **अहं** I **अमृतस्य** of nectar **अव्ययस्य** (of) inexhaustible; **च** and; **शाश्वतस्य** (of) everlasting; **च** and; **धर्मस्य** of duty; **सुखस्य** of pleasure; **एैकांतिकस्य** of the uttermost **च** and
+
+**
 </details>

@@ -185,6 +185,38 @@ He who knows Me thus to be the agent of creation etc., and still a non-agent, i.
 13½. 'Works soil Me not. No interest have I in works' fruit.'
 
 'Whoso, full well, knoweth Me thus, will not be bound by works (karmas).'
+
+Because, the wonderful works of creation etc., do not soil Me, i. e., do not bind Me. The wonderful variety, such as deva, man etc., are beings created by their own deeds of merit and demerit. Hence, inasmuch as one's own deed, or no-deed results in his becoming conditioned or not conditioned in material existence (prāptāprāpta-viveka), the man himself is his author; and I, am free, i. e., I am No-author (in the sense that I am not answerable for the conditions which creatures bring upon themselves by their own deeds or works).
+
+I am No-author, again, for another reason: that the born (or created in the world) embodied souls (kshetrajñas),—who by the conditions of creation, get endowed with limbs and bodies—take to enjoying the things of the world, as a consequence of their (selfish) attachment to fruit.[^gov_4_14_1] Hence it is these that have interest in the fruits of kosmic creations, not that I have any interest.
+
+[^gov_4_14_1]: Cp. Śvet: Up°. I-8. 'Anīṣaṣchātmā badhyate bhoktṛi-bhāvāt' etc., and many other passages.
+
+The Sūtra-kāra (or Vyāsa, the framer of what are known as Brahma-sūtras, Vedānta-sūtras or Vyāsa-sūtras, or aphorisms exegetic of the Upanishads), says:—
+
+'(The Lord) cannot be reproached with 'inequality and cruelty,' for (karma=merit and demerit) are regarded (by Him)''.[^gov_4_14_2]
+
+[^gov_4_14_2]: (Brahma-sūtra II-1-34) = 'Vaishamya-nairghriṇye na, sāpekshatvāt etc.'
+
+Bhagavān Parāṣara as well, declares:—
+
+'In the act constituting the creation of beings, (He the Lord) is but the directing (or instrumental) Cause, because the creating forces verily have their roots in nature (pradhāna)'.[^gov_4_14_3]
+
+[^gov_4_14_3]: 'Pradhāna' means the tendencies in the matter-stuff of creation, impressed thereon by the spiritual entities who are encased therein, by their Karma. Hence 'pradhāna' means karmic forces, or saṁskārās or skandhās (as the Buddhists call). This is equivalent to the Greek notion of 'plastic nature.'
+
+'Save that ideal (or instrumental) Cause, no other is desired, and, O chief of ascetics!, the beings (deva) etc., come into their (conditioned) existences in accordance with (their) own (karma)-potencies.'[^gov_4_14_4]
+
+[^gov_4_14_4]: Vishṇu Pur: I-4-51, 52:— 'Nimitta-mātram-evāyam etc.
+
+I, Paramount Spirit (Paramapurusha), indeed, am the fashioning ideal Cause of the created beings, the devas and such like; but the chief factors determining the diversities of the kosmos, such as the devas, man etc., are the antecedent karma-potencies.
+
+Save the instrumentality (or ideality), save the schematic power vested in Me, the Supreme Spirit, no other is needed to fashion out the marvellous representation of creatures, as devas etc., in their embodied condition, except the inherent primal karma-potencies, by which creatures become enfigured.
+
+Thus, i. e., (1) Me, as Author, and yet No-author in the way explained above; and (2) Me, the Non-concerned in the fruits of karma. (works) (iv-13 1/2).
+
+Whoso understands Me, thus, will not entangle himself in the past karmas, which forge connections with fruits thereof. (i. e. By knowledge, one renders the karma-power nugatory in producing effects). The past karmas are those that form the bar to the entrance of the postulant into (the portal of the kind of) Karma-Yoga (described here).
+
+He will not be bound, means: he will be delivered from them (the bounds of karma).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -826,4 +858,11 @@ performed with the desire to enjoy the fruits but now that a mumukshu is startin
 मुच्यते इत्यर्थः – The meaning of न बध्यते according to context here is मुच्यते because the karmas  
 
 which are addressed here also those which are obstructing start of karmayoga.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“All actions (such as Creation, Maintenance and Destruction etc..,) do not taint Me (Bhagavaan Sri-Krishna), as there is no desire for Me for the fruits of any and all such actions. Those devotees who understand Me (Bhagavaan Sri-Krishna) in this true perspective, will not be bound by the Karma-Phalam (they are sure to Surrender to Me and get liberated from the unending cycles of repeated Births-&-Deaths).
+
+(An embodied Soul gets a body that is appropriate to what the Soul has to go through as Karma-Phalam. This Karma-Phalam is accrued over the past Billions of births, for which we all had attachment in all those past births and also because, the Karma-Phalam is never renounced in all those previous births. Someone born as rich or poor; born in a religious family or otherwise; etc.., should not be attributed to some kind of partiality on the part of Bhagvaan Sri-Krishna. That is how it is declared in the Brahma-Suuthra-s, 2-1-34 that “Vaishamya nairguNye na saapekshathvaath“. Similar view is given in the VishNu PuraaNa also in 1-4-51 that “nimiththamaathram evaayam srujyaanaam sarga karmaNi“ – that Bhagavaan Sriman-Narayana is the Operative Cause – Nimiththa-KaaraNa only, in the creation of all beings. Therefore, the various actions of Bhagavaan Sri-Krishna – like creation, maintenance and dissolution etc.., will not taint - contaminate Him in any way).
 </details>

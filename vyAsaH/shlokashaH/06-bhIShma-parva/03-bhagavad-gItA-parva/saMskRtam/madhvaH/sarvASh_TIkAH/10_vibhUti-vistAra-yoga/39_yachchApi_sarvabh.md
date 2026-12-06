@@ -15,4 +15,25 @@ title = "39 यच्चापि सर्वभूतानाम्"
 <details><summary>Subba Rau</summary>
 
 And whatever is the seed (cause) of all beings that too I am, O Arjuna; naught there is that could be without Me—the moving or unmoving thing.
+
+I am the seed: because I confer that essential and important part on the thing. The second half establishes by a negative proposition that the Lord's pervasion is absolute. (39.)
+
+A. Sri Krishna concludes with a reason for being brief.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+उक्तस्ववचनानां स्वयमेवाभिप्रायमाह न तदस्ति विना यत्स्यान्मया भूतं चराचरम् इति । यत् चराचरं स्यात् तत् मया विनाभूतं नास्ति । किन्तु सर्वं मया अविनाभूतं व्याप्तम् । तत्र श्रेष्ठषु विभूतिरूपेण तिष्ठामीति भावः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+सर्वभूतानां बीजं कारणं च अहम् एव । यदि ज्योतिरादिषु रव्यादीनां त्वत्सन्निधानकृतं वैशिष्ट्यम्, तर्हि तदन्येषां ज्योतिरादीनां त्वत्सन्निधिर्न स्यात् । ततश्च तत्सत्तादिकं स्वत एव स्यात् ? इत्यत उच्यते मया विना यच्चराचरं भूतं स्यात् तन्नास्तीति । केचित् प्रकरणोपसंहारार्थं विभूतिसङ्क्षेप उच्यते ‘न तदस्तीति’ इत्यवातारयन्
+
+॥ ३९ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यदपि सर्वभूतानां प्ररोहकारणं बीजं सर्वज्ञत्वाद्यलौकिकानन्तगुणविशिष्टम् अहम् एव। चरमचरं च यद्भूतं जातं तन्मया सर्वेश्वरेण विना नास्ति। किन्तु, मया सर्वेश्वरेणाचिन्त्यशक्तिना सर्वान्तर्बहिश्च व्याप्तमिति भावः¹ ३९॥ प्रकरणार्थमुपसंहरन् विभूतिं सङ्क्षेपेणाह -
 </details>

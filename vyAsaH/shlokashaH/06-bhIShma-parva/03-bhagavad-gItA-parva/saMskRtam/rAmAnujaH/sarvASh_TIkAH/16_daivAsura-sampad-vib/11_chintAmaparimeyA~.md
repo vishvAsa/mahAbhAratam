@@ -71,6 +71,10 @@ They are convinced that this is all, viz., they are assured that there is no val
 <details><summary>Govindacharya</summary>
 
 'Wedded to immense schemes stretching so far even as (kosmic) dissolution; indulging in lusts as the highest goal, assured: "that is the be-all and end-all."
+
+Death is ready at their door, waiting to carry them off to-day or to-morrow, (i. e., at any moment), and yet they are given to (worldly) schemes or thoughts so vast in their conception and as to require all the time, till the very day that physical dissolution may approach, to carry it out.
+
+Similarly, they are given up to revelling in lusts as the very acme of all of man's ambitions. And they are rest assured that that is the be-all and end-all of all hopes, and nothing lies beyond.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -257,4 +261,11 @@ pleasures is the ultimate goal of life.
 याः – एतावत् negates स्वर्ग and अपवर्ग.  
 For them there is nothing greater than कामोपभोग. That is the ultimate purushaartha for them.  
 Like the chaarvakas who say भस्मीभूतस्य देहस्य पुनरागमनं कुत: तस्मात् सर्वप्रयत्नेन ऋणं कृत्वा घृतं पिब ।.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such demoniac people are overpowered by unlimited plans, that do not get dissipated till the final deluge - PraLayam (till the end of the life-time of a Brahma, which is 311.04 Trillion years on our Earth). Their highest goal is only satisfying their desires and they are convinced that this sense-gratification alone is to be achieved in this life-time.
+
+(The Life-time of one Brahma can be calculated easily: 8,640,000,000 years on the planet Earth is just I day of 24 hours for Brahma, according to Bhagavad-Gita 8-17. 360 such days is 1 year of Brahma and Each Brahma will live for 100 such years. So the Life-Time of one Brahma is (8,640, 000, 000 x 360 x 100) = 311,040,000,000,000 = 311.04 Trillion years. Such Demoniac people will take birth after birth, only to indulge in sense-gratification, for that many Trillions of years. But, they will not do anything to get out of this endless cycles of Births-&-Deaths and to attain Salvation).
 </details>

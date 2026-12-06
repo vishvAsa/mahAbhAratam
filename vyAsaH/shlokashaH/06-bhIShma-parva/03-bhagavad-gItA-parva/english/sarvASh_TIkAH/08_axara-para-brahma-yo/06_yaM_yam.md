@@ -2,6 +2,11 @@
 title = "06 यं यम्"
 +++
 
+<details><summary>आदिदेवानन्दः</summary>
+
+8.6 Remembering whatsoever thought one abandons the body at the end, to that alone he goes, O Arjuna, ever dwelling in the thought thereof.
+</details>
+
 <details><summary>गम्भीरानन्दः</summary>
 
 8.6 O son of Kunti, thinking of any entity whichever it may be one gives up the body at the end, he attains that very one, having been always engrossed in its thought.
@@ -32,9 +37,37 @@ birth. This desire will become very promenent in his next birth.You yourself are
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Thinking of whatever object at the time of death a person leaves the body, he attains, O son of Kunti, that very object, being constantly absorbed in its thought.
+
+It is not the rule that remembering Me alone people attain My being. What then is it? Thinking etc. Thinking of whatever object, any particular deity or other being, at the time of death a person leaves the body, he attains that very object remembered. The cause of remembering a particular object at the time of death is: Constantly thinking or meditating upon it, with his mind absorbed, steeped, in that.
 </details>
 
 <details><summary>Telang</summary>
 
 Also whichever form (of deity) he remembers when he finally leaves this body, to that he goes, O son of Kuntî! having been used to ponder on it.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(8.6–7)*
+
+There is no doubt in this.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Remembering whatever object, at the end, he leaves the body, that alone is reached by him, O son of Kunti, (because) of his constant thought of that object.
+
+> *Note:* Constant thought: the idea is, that the most prominent thought of one's life occupies the mind at the time of death. One cannot get rid of it, even as one cannot get rid of a disagreeable thought-image in a dream; so the character of the body to be next attained by one is determined accordingly, i.e., by the final thought.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Whosoever at the end abandoneth the body, thinking upon any being, to that being only he goeth, O Kaunteya, ever to that conformed in nature.(6)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Whosoever at the end abandoneth the body, thinking upon any being, to that being only he goeth, O Kaunteya, ever to that conformed in nature.(6)
+
+** यं** which; **यं** which; **वा** or; **अपि** also; **स्मरन्** remembering;**भावं** nature; **त्वजति**abandons; **अंते** in the end; **कलेवरम्** the body; **तं** to that; **तं** to that; **एव** only; **एति** goes; **कौंतेय**OKaunteya; **सदा**always; **तद्भावभावितः=तेन भावेन भावितः** (by) that, (by) nature, natured (inspired).
 </details>

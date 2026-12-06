@@ -129,6 +129,10 @@ The means for gaining That is being stated:
 <details><summary>Mahadeva Sastri</summary>
 
 What is called the Unmanifested and the Imperishable, That, they say, is the highest goal; which having reached none return. That is My highest place.
+
+That: that Avyakta which is called Akshara, the Imperishable, the Unmanifested Being. Having reached that state, none has returned to saṃsâra, the mundane life. That is My (i. e. Vishṇu's) Supreme Abode.
+
+The means of attaining to that state will now be pointed out:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -162,4 +166,16 @@ What is called the Unmanifested and the Imperishable, That, they say, is the hig
 ’ इति श्रुतेः ।  
 सर्वोप्येत्यत्वेन सूरि-पटल-प्राप्ताव् उपायः क इत्य् अपेक्षायां यथोक्ता  
 ऽनन्य-भक्तिर् एवाकुण्ठित उपाय इत्याचष्टे—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यो भावः पूर्वश्लोकेन अव्यक्त इति अक्षर इति चोक्तः, तं भावं परमामपुनरावर्तिनीं गतिं गम्यं पुरुषार्थमाहुः श्रुतिस्मृतयः ऽपुरुषान्न परं किंचित्सा काष्ठा सा परा गतिःऽ इत्यादिश्रवणात् । यं भावं प्राप्य न निवर्तन्ते, तन्मम परममुत्कृष्टं धाम स्वरूपम् । ऽराहोः शिरःऽ इतिवत् ऽमम धामऽ इति भेदकल्पनया षष्ठी । तद्धामेति च विधेयप्राधान्यान्नपुंसकनिर्देशः ।  
+तत्प्राप्तौ च ऽअनन्यचेताः सततम्ऽ इति प्रागुक्त एवोपाय इत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+शेषः । यं भावं प्राप्य लब्ध्वा न निवर्त्तते पुनर्जन्म न प्राप्नुवंति । सिंधुं प्राप्य सैंधवमिवेत्यर्थः । तत् प्रसिद्धं मम विष्णोः परमं उत्कृष्टं धाम स्वरूपं त्वं जानीहि इति शेषः ।  
+यत्रेति । प्राणोत्क्रमणानंतरं यत्र यस्मिन् काले कालाभिमानिनीदेवतोपलक्षिते मार्गे प्रयाताः गताः योगिनः चेत्यपरं उपासकाः चेत्यपरं कर्मिणः अनावृत्तिं अपरावृत्तिं चेत्यपरं आवृत्तिं परावृत्तिं यांति गच्छंति । देवयानमार्गे उत्तरायणे प्रयाताः उपासकाः अनावृत्तिं यांति पितृयानमार्गे दक्षिणायने प्रयाताः कर्मिणः आवृत्तिं यांति । तथापि एवं सत्यपि पितृयानमार्गे गताः आवर्त्तत एव । केपि क्रममुक्तिभाजः देवयानमार्गे गता यदि तर्हि केचित् आवर्त्तते भोगांते क्रमेण मुच्यंते ।
 </details>

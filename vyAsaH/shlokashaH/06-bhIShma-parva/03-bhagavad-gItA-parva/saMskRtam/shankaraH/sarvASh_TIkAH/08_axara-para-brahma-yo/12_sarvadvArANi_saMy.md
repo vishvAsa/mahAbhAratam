@@ -138,6 +138,8 @@ And while fixing it there itself,
 <details><summary>Mahadeva Sastri</summary>
 
 Having closed all the gates, having confined mind in the heart, having fixed his life-breath in the head, engaged in firm Yoga, uttering Brahman, the one-syllabled 'Om,' thinking of Me, whoso departs, leaving the body, he reaches the Supreme Goal.
+
+Having closed all the avenues of knowledge and having concentrated thought in the lotus of the heart, and with thought thus controlled, he ascends by the Nâdî which passes upwards from the heart, and then fixing life-breath in the head, he utters the syllable 'Om', the appellation of the Brahman, and meditates on Me. 'Leaving the body, shows the mode of departure. The departure takes place by the Self leaving the body, not by the Self being destroyed.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -175,4 +177,14 @@ Having closed all the gates, having confined mind in the heart, having fixed his
 ब्रह्मणा सह परमाम् उत्कृष्टां गतिं याति  
 ऽते ब्रह्म-लोकेषु परान्त-काले परामृताः परिमुच्यन्ति सर्वेऽ इति श्रुतेः ।  
 पूर्वोक्तम् उक्ति-द्वयं वायुधारण-कुशलानाम् एव, नेतरेषाम् इति तत्राह-
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+न तु यदेवान्ते स्मर्यंते तदेवाऽवाप्यते इति । एवं हि सति ज्ञानिनोऽपि यावच्छरीरभाविधातुदोषविकलितचित्तवृत्तेर्जडतां प्राप्तस्य तामसस्येव गतिः स्यात् । न च अभ्युपगमोऽत्र युक्तः, प्रमाणभूतश्रुतिविरोधात् । अस्ति हि तीर्थे श्वपचगृहे वा नष्टस्मृतिरपि परित्यजन् देहम् । ज्ञानसमकालमुक्तः कैवल्यं याति हृतशोकः ॥ऽ इति । ऽतनुं त्यजतु वा काश्यां श्वपचस्य गृहेऽथवा । ज्ञानसम्प्राप्तिसमये मुक्तोऽसौ विगतज्वरः ॥ऽ इति च । तस्माद् एवं विध्यनुवादौ-सदा येन भावितमन्तःकरणं तदेवान्ते प्रयाणानन्तरं प्राप्यते । तच्चस्मर्यंते न वा इति नात्र निर्बन्धः । अन्वानयश्च अयम् अपिशब्देन सूचितः । यं यं वापि इत्यत्र स्मरणस्य असर्वथाऽभावं वा शब्दः स्फुटयति । सदा च मत्परमो जनः सर्वथा स्यादिति तात्पर्यं मुनिरेव प्रकटयति ॥ऽ इति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+सर्वद्वाराणीति । यः पुरुषः सर्वद्वाराणि सर्वाणि च तानि द्वाराणि च सर्वद्वाराणि शब्दादिप्रवेशमार्गाणि श्रोत्रादींद्रियाणि संयम्य स्वस्वविषयेभ्यः परावृत्य चेत्यपरं मनः संकल्पविकल्पात्मकचित्तवृत्तिवासनारूपं हृदि हृदये निरुध्य रोधयित्वा अभ्यासवैराग्याभ्यां निर्वृत्तिकतां आपाद्य अंतः विषयचिंतां अकृत्वा किंच मूर्ध्नि भ्रुवोर्मध्ये ब्रह्मरंध्रे आत्मनः स्वस्य प्राणं मुखनासिकासंचारिणं वायुं आधाय संस्थाप्य तदुपरि गुरूपदिष्टमार्गेण आवश्य योगधारणां योगेन आसनादिनियमेन धारणा तां आत्मविषयसमाधिरूपां धारणां आस्थितः सन् आश्रितः सन् ।
 </details>

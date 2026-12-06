@@ -31,3 +31,8 @@ title = "14 ततः श्वेतैर्हयैर्युक्ते"
 
 Thereon Mādhavafootnote{The 169th and 741st name of Vishṇu—the husband of ‘Mā’ or Lakshmī, signifying that Mādhava stands in the relation of both Father and Mother to the universe. (Vide Bh. Gī. verse 17, Bk. IX); also it is said: “Mā vidyā cha hareḥ proktā tatrā īṣo yato bhavān, tasmān-Mādhava nāmāsi dhavas-svām-īti śabditaḥ;” also “Maunāddhyānācca yogācca viddhi Bhārata! Mādhavam” (Bhārata, Ud. Parva,—69, 4).} (Śrī Kṛishṇa) and Pāṇḍava (Arjuna), seated in their huge war-chariot, drawn by milk-white chargers, blew their divine conches.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Then, Bhagavaan Sri-Krishna (MaaDhava – Sri-Mahaa-Lakshmi’s Husband, where all opulences are bound to be) and Arjuna, sitting in a Great Chariot (presented to Arjuna by the Fire-God, Agni, during the Khaandava-vana-dhahanam), yoked with white horses, blew their Divine Sankha-s.
+</details>

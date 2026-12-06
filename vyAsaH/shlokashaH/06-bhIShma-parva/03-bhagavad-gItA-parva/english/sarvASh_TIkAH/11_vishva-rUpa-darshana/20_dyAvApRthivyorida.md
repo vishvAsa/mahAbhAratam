@@ -35,9 +35,45 @@ title = "20 द्यावापृथिव्योरिदमन्तर�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 This space betwixt heaven and earth is pervaded by You only, as also all the quarters; seeing this wonderful terrible form of Yours, the three worlds are extremely afflicted, O great Soul.
+
+Further : This space etc. This space betwixt heaven and earth, the sky, is pervaded by You only, as also are all the quarters; seeing this wonderful, not seen before, fierce, terrible, form of Yours, the three worlds are extremely afflicted, very much frightened. The connection is with 'I see' in the preceding verse.
 </details>
 
 <details><summary>Telang</summary>
 
 For this space between heaven and earth and all the quarters are pervaded by you alone. Looking at this wonderful and terrible form of yours, O high-souled one! the three worlds are affrighted.
+</details>
+
+<details><summary>Ganguli</summary>
+
+For the space betwixt heaven and earth is pervaded by Thee alone, as also all the points of the horizon. At sight of this marvellous and fierce form of thine, O Supreme Soul, the triple world trembleth. For these hosts of gods are entering thee.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The space betwixt heaven and earth and all the quarters are filled by Thee alone; having seen this, Thy marvellous and awful Form, the three worlds are trembling with fear, O Great-souled One.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Flanks, lit with sun and star,  
+Feet planted near and far,  
+Tushes of terror, mouths wrathful and tender;-  
+The Three wide Worlds before Thee  
+Adore, as I adore Thee,  
+Quake, as I quake, to witness so much splendour!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+By Thee alone are filled the earth, the heavens, And all the regions that are stretched between ; The triple worlds sink down, O mighty One, Before Thine awful manifested Form.(20)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+By Thee alone are filled the earth, the heavens, And all the regions that are stretched between; The triple worlds sink down, O mighty One, Before Thine awful manifested Form. (20)
+
+**द्यावापृथिव्योः= द्यावः च पृथिव्याः च** of heaven, and, of earth, and; **इदं** this; **अन्तरं** interspace; **हि** indeed; **व्याप्तं** pervaded; **त्वया** by Thee; **एकेन** by (the) One; **दिशः** quarters; **च** and; **सर्वाः** all; **दृष्ट्वा**
+
+having seen; **अद्भुतं** marvellous; **रूपं** form; **उग्रं** terrible; **तव** thy; **इदं** this; **लोकत्रयं = लोकानां त्रयं** of worlds triplet; **प्रव्यथितं** (is) oppressed; **महात्मन्** O mahâtmâ.
 </details>

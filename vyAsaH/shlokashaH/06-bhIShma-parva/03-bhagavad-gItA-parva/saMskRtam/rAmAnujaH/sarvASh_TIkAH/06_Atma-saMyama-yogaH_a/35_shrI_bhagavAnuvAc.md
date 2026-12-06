@@ -69,3 +69,10 @@ However, it can be subdued with difficulty by cultivating favourable attitude in
 
 'Doubtless, O mighty armed! the roving mind is difficult to subdue; but by industryfootnote{Abhyāsa = Exercise or effort or exertion or the Practice of Meditation as laid down in verses 10 ff.} and dispassionfootnote{Vairāgya = freedom from passions, contempt for life, dispassion, unworldliness, asceticism, non-attachment.}, Kaunteya! it is governable.'footnote{Cp. Pātanjala Yoga-Sūtra I-12. 'Abhyāsa vairāgyābhyām tan-nirodhaḥ' also Cp. Bh. Gīta. VIII-8 and XII-9. Vide also Annie Besant's 'Path of Discipleship,' pp: 50-53.}
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “O mighty-armed Arjuna! Undoubtedly, it is very difficult to control the mind and, Yes, the mind is very fickle. But, O Kauntheya! (Kunthi’s son, Arjuna) This mind can certainly be brought under control by constant practice and through detachment (by practicing total renunciation in mind, words and actions).
+
+(Constant reflection on the greatness and uniqueness of the Self and the Supreme-Self - Bhagavaan Sri-Krishna, will help to restrain the mind. To gain control over the mind, a Yogi has to contemplate on the auspicious attributes of the Self - Eternality, Aloofness from karma, Self-Luminosity, Bliss, Purity etc…, and also focus on the KalyaaNa-GuNa-s of the Supreme Lord Sri-Krishna – Jnaana, Bala, AiSvarya, Viirya, Sakthi, Theja, Sausiilya, Vaatsalya, Maardhava, Aarjava, Sauhaardha, Saamya, KaaruNya, MaaDhurya, Gaambhiirya, Audhaarya, Chaathurya, SThairya, Dhairya, Saurya, Paraakrama, Sathya-kaama, Sathya-Samkalpa, etc.., and then only controlling the mind is possible for a Yogi, after constant practice over a long period - abhyaasa)
+</details>

@@ -151,6 +151,22 @@ The purport is this: It has been stated that seeking refuge with the Lord is the
 <details><summary>Govindacharya</summary>
 
 'I indeed am the Support of brahma (= soul), the eternal and infinite, and of the eternal Dharma; and of the absolute Bliss.'
+
+Hi = Indeed: inasmuch as when by unerring Bhakti-yoga I am worshipped (vide XIV-26), I become the Support (or Centre) for the eternal and infinite (brahma) soul.
+
+Eternal Dharma = Exquisite eternal happiness.[^gov_14_27_1]
+
+[^gov_14_27_1]: This refers to material felicities, such as Svarga etc.
+
+Ekāntika-sukha = Absolute unique Bliss, which is the fruit of the saint (jñāni) who-answers to the description: ‘Vāsudeva is all’ etc., (Gī: VII-19).[^gov_14_27_2]
+
+[^gov_14_27_2]: This refers to Brahma-prāpti or God-acquisition.
+
+Although the expression ‘Eternal Dharma’ (the eternal laws, promulgated in the Vedas) usually implies a ‘Means’ to accomplish an ‘End,’ here it means the ‘End’[^gov_14_27_3] itself, occurring as the expression does between two other expressions which also imply ‘Ends’ (viz: brahmaṇo hi pratishṭhā = soul-acquisition and ekāntika-sukha = God-acquisition).
+
+[^gov_14_27_3]: The End, viz., Svarga etc., which would be gained by following the laws (rituals etc.,) laid down in the Vedas.
+
+The purport is that as declared in the Stanza: ‘Verily is this, My divine māyā, guṇā-imbued, and hard to surmount; but those who resort to Me alone as their Refuge pass this māyā’ (Gī: VII-14), and other stranzas following it, the surmounting of the qualities first and thence the securing of any of the goals (1) akshara (soul-gain), (2) aiṣvarya (material prosperity), (3) Bhagavat-prāpti (joining the Blessed Lord Himself), depends upon the Only Means being employed, viz: loving devotion to the Lord and praying Him to grant them. Thus it has now been shown that by means of Bhakti-yoga, the qualities are to be surmounted (Gī: XIV-26) and thence Brahma-state is attained (Gī: XIV-27).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -554,4 +570,21 @@ Bhaktiyoga here observes Swamy Deshikan.
 चतुर्दशोऽध्यायः  
 
 Page 53 of 53
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I am (Bhagavaan Sri-Krishna) the ONLY ONE who is the foundation of Para-Brahma (who can bestow the 4 achievements of human Life – Dharma, ArTha, Kaama and Moksha), who is Immortal (AmRutha - non-perishable), Immutable (Avyaya - without any diminution of Knowledge) and of Dharma that is Eternal and Unique Bliss of Liberation (of experiencing the Para-Brahma, the Supreme Lord Sriman-Narayana).
+
+(It is only by realizing that Bhagavaan Vaasudheva is the-all-and-end-all of every perfection, that makes a person eligible to attain Sri-VaikunTam, as stated in Bhagavad-Gita 7-19. Only by absolute Surrender to Bhagavaan Sri-Krishna, one can aspire to become a GuNaathiitha. As Bhagavad-Gita 7-14 says - Absolute Surrender to Bhagavaan Sri-Krishna alone can qualify a person to transcend the three GuNa-s, practicing Avyabhichaara-Bhakthi – the kind of Bhakthi that is not contaminated with anya-dhevathaa-puuja-s of any sort).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे  
+गुण-त्रय-विभाग-योगो नाम चतुर्-दशो ऽध्यायः ॥१४॥
+
+Ithi Sriimath Bhagavath Giithaasu Upanishathsu Brahma vidhyaayaam Yoga Saasthre Sri  
+Krishna-Arjuna samvaadhe guNa-thraya-vibhaaga Yogo naama chathurdhaSa:-aDhyaaya: 14
+
+Thus ends the 14th Chapter named guNa-thraya-vibhaaga Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Bhagavaan Sri- Krishna and Arjuna.
+
+***
 </details>

@@ -271,6 +271,12 @@ The monk yah, who; sada, ever remains thus; sah, he; is muktah yah, who;sada, ev
 <details><summary>Mahadeva Sastri</summary>
 
 Shutting out all external contacts and fixing the sight between the eye-brows, equalising the out-going and the in-going breaths which pass through the nostrils, controlling the senses, mind and intellect, having moksha as his highest goal, free from desire, fear and anger,—the sage who ever (remains thus) is verily liberated.
+
+It has been said that those who, renouncing all actions, remain steady in right knowledge obtain instant liberation. It has often been and will be declared by the Lord that Karma-Yoga, which is performed in complete devotion to the Lord and dedicated to Him, leads to moksha step by step: first the purification of the mind, then knowledge, then renunciation of all actions, and lastly moksha. And now, with a view to propound at length the Dhyâna-Yoga, the proximate means to right knowledge, the Lord teaches the Dhyâna-Yoga in the following few aphoristic verses :
+
+The sound and other sense-objects enter the mind within through the respective organs. These objects which are external are kept outside when a man does not think of them. A sage (muni) is one who is given to contemplation (manana) and who renounces all actions. Keeping the body in the posture described, he should always look up to moksha as his supreme goal. When the sage leads constantly this kind of life, renouncing all, he is no doubt liberated: he has nothing else to do for liberation.
+
+What has he—he whose mind is thus steadily balanced—to know and meditate upon in the Dhyâna-Yoga ?
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -313,4 +319,9 @@ Shutting out all external contacts and fixing the sight between the eye-brows, e
 स एव परमयनं पर्यवसानं यस्य सो ऽयं मोक्ष-परायणः, विगता  
 इच्छाभय-क्रोधा यस्य सो ऽयं विगतेच्छ  
 अभय-क्रोधः ; एवं यो वर्तते सो ऽयं यतिः नित्यं सदा स्वदेहे पर-दृष्ट्या स्थिते मृते वा मुक्त एव भवतीत्यर्थः ॥ २७, २८ ॥
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+स्पर्शानिति द्वाभ्याम् । यः योगी ब्रह्मभूतः सन् निर्वाणं ब्रह्म अधिगच्छति प्राप्नोति स एव योगी योगसंपन्नः सदा कालत्रयेपि मुक्तः अस्ति इति द्वितीयेनान्वयः । किं कृत्वा । बाह्यान् बहिर्भूतान् स्पर्शान् स्पृशंत इति स्पर्शाः तान् स्पर्शान् शब्दादिविषयान् वासणारूपेण हृदये प्रविष्टान् बहिः कृत्वा वासनात्यागेन दूरे त्यक्त्वा । चेत्यपरं पुनः किं कृत्वा । भ्रुवोः भ्रुकुट्योः अंतरे मध्यभागे आज्ञाचक्रोन्मुखं चक्षुः चक्षुषी कृत्वा । पुनः किं कृत्वा । प्राणापानौ प्राणश्च अपानश्च प्राणापानौ बहिरंतर्गमनशीलौ वायू समौ मंदगती यथा नासिकयोरेव तयोः व्यापारौ तथा समौ कृत्वा । कथंभूतौ प्राणापानौ । नासाभ्यंतरचारिणौ नासायाः नासिकायाः अभ्यंतरं मध्यभागः नासाभ्यंतरं नासाभ्यंतरे चरतः संचारं कुर्वतः तौ नासाभ्यंतरचा-
 </details>

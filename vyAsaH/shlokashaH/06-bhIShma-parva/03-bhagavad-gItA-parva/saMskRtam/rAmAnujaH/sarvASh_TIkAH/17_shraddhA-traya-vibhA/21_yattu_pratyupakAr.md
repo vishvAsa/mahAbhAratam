@@ -26,7 +26,13 @@ That gift which is given grudgingly, viz., gift of useless things with a sly exp
 
 <details><summary>Govindacharya</summary>
 
-'That is considered Rājasa-gift given with hope of return, or for fruit, and unwillinglyfootnote{Lit 'given with a pang.'} given'.
+'That is considered Rājasa-gift given with hope of return, or for fruit, and unwillingly[^gov_v_17_21_1] given'.
+
+[^gov_v_17_21_1]: Lit 'given with a pang.'
+
+Gifts proferred with an eye for, or expection of, a return; or proferred with an aim for fruit (or reward); or proferred unwillingly (pariklishtaṃ)[^gov_17_21_1] inferior (or spoiled or damaged articles (retaining good articles—kalyāṇa-dravya—for oneself, from which unwillingness is evident (vide: Tātparya-Chandrika) are Rājasa-gifts.
+
+[^gov_17_21_1]: Lit 'given with a pang.'
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -95,4 +101,9 @@ not want to give it away as daana. So keeping good things for oneself and giving
 These are all raajasa daana’s.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“dhaanam given on a reciprocity basis for something already received, or expecting a future reciprocity, or giving unwillingly (grudging / giving useless items / on compulsion and forced to give), is of Raajasik nature.
 </details>

@@ -100,6 +100,10 @@ title = "35 भयाद्रणादुपरतम्"
 <details><summary>Mahadeva Sastri</summary>
 
 The great car-warriors will think thou hast withdrawn from the battle through fear; and, having been (hitherto) highly esteemed by them, thou wilt incur their contempt.
+
+Duryodhana and others—warriors fighting in great cars—will think that you have withdrawn from the battle through fear of Karṇa and others, but not through compassion.—Who are they that will think so?—The very persons, Duryodhana and others, by whom you have been esteemed as possessed of many noble qualities. Having been thus esteemed, you will again grow very small (in their estimation).
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -130,4 +134,9 @@ The great car-warriors will think thou hast withdrawn from the battle through fe
 योद्धुं समागतस्त्वं यद्यपि दयालुतया प्रतिनिर्गच्छसि  
 तथाऽपि तवैतेषां दुर्जनानां वैरिणां कीदृशी मतिः स्याद् इति।  
 नूनम् एतइत्थं वदिष्यन्त्य् अस्मान् दृष्ट्वा भीतः सन्निर्गत इति॥३५॥
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+किं च महारथाः भीष्मद्रोणदुर्योधनादयः त्वां रणात् संग्रामात् भयात् कर्णादीनां भयेन उपरतं परावृत्तं इति एवं मंस्यंते मन्येरन् । ततस्तदनंतरं अपकीर्तिश्रवणानंतरं त्वं दुःखं अवाप्स्यसि । किं च येषां भीष्मादीनां त्वं प्राक् पूर्वं बहुमतः बहुमान्यः अभूः जातः तेषां भीष्मादीनां त्वं तादृशो भूत्वा लाघ वं लघुतां यास्यसि प्राप्स्यसि ।
 </details>

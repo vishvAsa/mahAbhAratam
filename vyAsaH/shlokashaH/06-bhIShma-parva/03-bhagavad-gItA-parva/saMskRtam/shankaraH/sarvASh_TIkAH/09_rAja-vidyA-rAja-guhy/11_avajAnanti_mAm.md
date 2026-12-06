@@ -166,6 +166,12 @@ As a result of that, as a result of continously disrespecting Me, those wretches
 <details><summary>Mahadeva Sastri</summary>
 
 Fools disregard Me clad in human form, not knowing My higher being as the Great Lord of beings.
+
+Though I am thus eternal, pure, wise, and free by nature, Omniscient, the Self of all,
+
+Fools, unable to discriminate, despise Me living among them with a human body, these fools not understanding My higher being,—not knowing that I am the Supreme Self, that I am, like àkàsa, more intimately connected with things than even ákása, that I am the Great Lord, the very Self, of all beings. Then by continually despising Me, these poor creatures are ruined.
+
+How (is their condition pitiable) ?
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -249,4 +255,15 @@ Fools disregard Me clad in human form, not knowing My higher being as the Great 
 केवलमनुष्यो ऽमित्य्-अवजानन्त्य्-अवज्ञां परिभवं च कुर्वन्ति ।  
 मदवज्ञादोषेण मामज्ञात्वा संसरन्तीत्यर्थः ।  
 ईश्वरावज्ञानात्तेषां किं भवतीति तत्राह —
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+च्छया भक्तोद्धाराय च केवलं मनुष्यदेहेन व्यवहरन्तं न तु मनुष्यवद् देहतादात्म्याऽभिमानेन युक्तं मां वासुदेवम् मूढा अविवेकिनः, मम परं प्रकृष्टं भावं परमात्मतत्त्वं नभःकल्पं नभसोऽप्यन्तरतमं भूतमहेश्वरं सर्वभूतानां महान्तमीश्वरं स्वमात्मानम् एव मूढत्वाद् अज्ञत्वाच्च अवजानन्ति नाद्रियन्ते न भजन्ति निन्दन्ति तिरस्कुर्वन्ति वा । ततश्च मदवज्ञानात् तज्जनितदुरितप्रभावात् प्रतिवद्धबुद्धयस्ते सर्वपुरुषार्थवाह्याः शोच्याः सन्तीति भावः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सर्वेषां ब्रह्मादिस्थावरान्तानां भूतानां महान्तमीश्वरं नियन्तारम्, सर्वान्तरात्मभूतमिति यावत्। परं निरतिशयं मम भावमात्मानम् ऽभूतभृन्न च भूतस्थो ममात्माऽ इत्याद्युपदिष्टमजानन्तः तत्सुलभोपायत्वेन सर्वसमाश्रयणीयत्वाय मानुषीं तनुमाश्रितं मामतिमानुषैकैकचरितावगन्तव्यपरमेश्वरभावं मूढा अवजानन्ति। न जानन्ति नाद्रियन्ते निन्दन्ति चेत्यज्ञानानादरनिन्दात्रयमप्यवजानन्वीत्यनेन विवक्षितम्। मूढा इत्यनेन चाविवेकिवाचिना भगवन्तमजानन्तो ज्ञात्वापि नाद्रियमाणा निन्दन्तश्चेति त्रिविधा अप्युत्तरोत्तरपापिष्ठा मूढाः संगृह्यन्ते ।  
+एतेषां क्रमेण फलान्याह—
 </details>

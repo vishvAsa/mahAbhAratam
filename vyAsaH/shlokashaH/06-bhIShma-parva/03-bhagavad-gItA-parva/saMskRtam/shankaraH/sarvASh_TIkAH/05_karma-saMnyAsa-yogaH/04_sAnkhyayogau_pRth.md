@@ -244,6 +244,18 @@ Therefore there is no discussion out of the context. How can the result of both 
 <details><summary>Mahadeva Sastri</summary>
 
 Children, not the wise, speak of Sânkhya and Yoga as distinct. He who is rightly devoted to even one obtains the fruits of both.
+
+(Objection):—Samnyâsa and Karma-Yoga, which are meant for two distinct classes of people and are opposed to each other, should, properly speaking, be mutually opposed in their results also. They should not, on the other hand, both lead to moksha alike.
+
+(Answer):—the Lord says:
+
+It is children who speak of Sânkhya and Yoga as producing distinct and opposite results. But the wise, men of knowledge, believe that they produce but one harmonious result. He who rightly observes even one of them, Sânkhya or Yoga, obtains the fruits of both. Both lead to the same result, viz., moksha. Wherefore, there is no diversity in the result.
+
+(Objection):—Having started with the words ‘Samnyâsa’ and ‘Karma-Yoga’, how is it that He speaks of Sánkhya and Yoga—with which we are not at present concerned—as producing the same results?
+
+(Answer):—There is no fault here. Arjuna indeed asked the question with reference to simple Samnyâsa and simple Karma-Yoga. But the Lord, without leaving these, has added to them some additional conceptions of His own and has answered the question, speaking of them under other names, Sânkhya and Yoga. In the opinion of the Lord, Samnyâsa and Karma-Yoga are themselves termed Sànkhya and Yoga when knowledge of the Self (jñâna) and equanimity (samabuddhitva) are respectively added to them. Hence no irrelevant topic.
+
+How can a man obtain the results of both by the right observance of only one?—The answer follows:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -288,4 +300,16 @@ Children, not the wise, speak of Sânkhya and Yoga as distinct. He who is rightl
 शास्त्रार्थ-परिज्ञानिनः पण्डितास् तु उपायोपेय-भूतयोः सांख्य-योगयोर् मध्ये सम्यग् एकम् अप्य् आस्थितो विद्वान् सर्व-कर्म-संन्यास-लक्षण-सांख्य-बुद्धि-फलं मोक्षः, समत्व-बुद्धि-कलितनिष्कामकर्मानुष्ठान-लक्षण-योग-फलम् अपि  
 ज्ञान-द्वारा मोक्षः, तयोः फल-वैषम्याभावात् उभयोः कर्म-संन्यास-कर्मानुष्ठानयोर् अपि निःश्रेयसफलं विन्दत इति प्रवदन्तीत्यर्थः ।  
 उक्तार्थम् एव स्पष्टयति—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+बालाः अज्ञाः सांख्ययोगौ, संख्या सम्यगात्मबुद्धिः तां वहती-ति सांख्यः संन्यासः, योगः पूर्वोक्तकर्मयोगः, तौ पृथग्विरुद्ध-फलौ प्रवदन्ति; न पण्डिता ज्ञानिनः। किं तर्हि तेषां मतम् ? तत्राह— एकमपीति । कर्मसंन्यासयोर्मध्ये एकमप्यास्थितः स्वाधि-कारानुगुण्येन यथाशास्त्रमनुष्ठितवान् उभयोः फलं ज्ञानद्वारा मोक्ष-रूपं विन्दते प्राप्नोति ।  
+ननु कथमेकानुष्ठानादुभयोः फलं प्राप्नुयात् ? अत आह— सांख्यैः ज्ञाननिष्ठैः संन्यासिभिः यत्स्थानं मोक्षाख्यं प्राप्यते प्रकर्षेण साक्षादवाप्यते, तत् योगैर्योगिभिरपि । अर्शआदित्वाद-च्प्रत्ययः । संन्यासप्राप्तिद्वारेणावाप्यते । अतः सांख्यं संन्यासं कर्म-योगं च एकफलकत्वादेकं यः पश्यति, स एव सम्यक्पश्यति, नान्यः । तस्मात्कर्मिणः संन्यासित्वमुपपद्यत इति भावः ।  
+एवम् ऽज्ञेयः स नित्यसंन्यासीऽ इत्येतदुपपादितम् । इदानीम् ऽसुखं बन्धात्प्रमुच्यतेऽ इत्येतदुपपादयन्कर्मसंन्यासयोरेकपुरुषानुष्ठेयत्वं भिन्नपुरुषानुष्ठेयत्वं वेति प्राक्पृष्टयोरुत्तरमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+सांख्ययोगाविति । बालाः शास्त्रहृदयं अनभिज्ञाः अज्ञानिनः सांख्ययोगौ सांख्यं आत्मानात्मविवेकजं तत्त्वज्ञानं च योगः कर्मानुष्ठानं सांख्ययोगौ पृथक् भिन्नफलौ प्रवदंति प्रकर्षेण कथयंति ज्ञानफलं मोक्षः कर्मफलं जन्मबंधः इति जल्पंति । तथा पंडिताः शास्त्रहृदयज्ञाः न प्रवदंति । किं तु तद्व्रह्माहं इति ज्ञात्वा सर्वबंधैः प्रमुच्यंते यज्ञादीनां करणेन अंतःकरणशुद्धिद्वारा ज्ञानं ज्ञानद्वारा मोक्षफलं प्रवदंति । पुमान् उभयोः ज्ञानकर्मणोः मध्ये एकमपि ज्ञानमपि अथवा कर्मापि सम्यक् यथाशास्त्रं आस्थितः सन् आश्रितः सन् एकमेव फलं मोक्षं विंदते प्राप्नोति । अथवा उभयोः फलं मोक्षं विंदते प्राप्नोति ।
 </details>

@@ -125,6 +125,14 @@ Sri Krsna elaborates in the next verses the nature of the connection of these sy
 <details><summary>Govindacharya</summary>
 
 'Brahm's denomination is declared as triple: 'OM, TAT (and) SAT.' Conjoined with it were, of old, Brāhmaṇas, Vedas and Yajñas created.'
+
+So far, the distinctions of Vaidika (or Veda-bid-Yajña, Tapas and Dāna, characterized by Guṇas, Satva the etc., have been shown. Now it is intended to show how these same Vaidika Yajña etc., become characterized when united with the Praṇava (OM), and when qualified by the symbols 'TAT' and 'SAT':
+
+The triplicit formula 'OM, TAT, SAT,' is used with reference to Brahm. Brahm here is Veda. By Veda is meant Veda-ordained work (=karma). Veda-ordained work is Yajña etc., The Yajña and other ritualistic works are connected with the symbols OM, TAT and SAT. The symbol OM is used as a necessary part of the equipment of the cultus, consisting in the performance of Vaidika-rituals; and the symbols TAT and SAT are terms of worship and symbolic ally related (in the sense explained later on) to the (aforesaid) cultus.
+
+Brāhmaṇas-are those who (from prescriptive right) have connection with these symbols; Brāhmaṇa representing the three Varṇas (=castes, Brahma, Kshatriya and Vaiṣya, eligible for Veda-observances.)
+
+They and the Vedas and the Yajñas were, of old, created by Myself.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -504,4 +512,13 @@ That fact that Vedas were taught is told as यो वै वेदांश्�
 वागुत्सृष्टा स्वयम्भुवा (भा.मो. 234-93) and such shruti and smruti pramanas.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The threefold expressions – OM (PraNavam), Thath and Sath (OM THATH SATH), are considered to be denoting Bhagavaan Sri-Krishna, the Para- Brahma. BraahmaNa-s, Vedha-s and the Vedhic Sacrifices – Yajna-s, are associated with these three terms – OM, THATH and SATH, as ordained by Me (Bhagavaan Sri-Krishna) in the past.
+
+(BraahmaNa-s are the ritualistic segments of the Vedha-s. OM is traditionally used at the very beginning of the Chanting of the Vedha-Manthra-s, by those who have undergone the Upanayanam as part of the ShodaSa-Karma-s and who are ordained to chant the Gaayathri-Manthra everyday, after a proper UpadheSam by a Guru. THATH and SATH signify that these Vedic-Karma-s are not just any other rituals, but are worthy of every honor. Only those are considered dhvija-s - the twice-born, true Braahmin-s who had proper Upanayana-samskaara with Gaayathri-Manthra UpadheSam and who chant that manthra at the thri-SanDhya-s, every day).
+
+(BrahmopadheSam to a newly initiated Vatu at the time of Upanayanam)
 </details>

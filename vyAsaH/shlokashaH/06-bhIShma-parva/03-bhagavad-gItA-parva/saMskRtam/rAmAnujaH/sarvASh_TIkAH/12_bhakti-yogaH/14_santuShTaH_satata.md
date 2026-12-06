@@ -194,4 +194,35 @@ Such a devotee of mine, i.e., who works in this manner as a Karma Yogin, is dear
 <details><summary>Govindacharya</summary>
 
 'Content, ever yogī, steady-minded, firm-faithed, and of manas and buddhi offered to Me,—such Bhakta is dear to Me.’
+
+Adveshṭā=Non-hater of any being, i. e., hating neither friend nor foe.
+
+Maitraḥ=To be benign, i. e., showing good-will to both well-wishers and ill-wishers, under the conviction that they love and hate, under the impulse imparted by Īṣvara to match his own (past good or ill deeds).
+
+Karuṇaḥ=To be clement i. e., evincing tenderness or sympathy towards both friend and foe in their sufferings.
+
+Nirmamaḥ=To be exempt from selfishness, i. e., to be free from the notion of ‘mine-ness’ attached to body, senses, or other belongings.
+
+Nir-ahaṅkāraḥ=To be exempt from self-love; i. e., to be free from the notion of ‘I-ness,’ or body-identified soul-ness.
+
+And therefore unafffected by pain and pleasure, i. e., to be free from grief and joy consequent on the mind-affections (sāṅkalpika) of pain, pleasure etc.
+
+Kshami=To be patient, i. e., to remain unaffected by physical incidents (or accidents).
+
+Santushṭaḥ=content with any chance-procured thing serving for corporeal sustenance.
+
+Ever yogi=To be ever engaged in meditaton of spirit as distinct from matter.
+
+Yat-ātma=The being able to govern the workings of the mind.
+
+Dṛidha-niṣchayaḥ=To be firmly rooted in faith or belief as regards the knowledge of spirit declared in the Śāstras.
+
+Manas and buddhi offered to Me=Head and heart concurring that by works performed without interest for fruit, the Lord Vāsudeva alone is worshipped (served), and that so worshipped, He would guide one’s efforts to obtain Soul-vision, etc. Such Bhakta—worshipping Me by his acts,—is dear to Me.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”That devotee who is always content (with what comes his way, due to puurva-janma-karma-phalam), who is always in meditation (on Bhagavaan Sri-Krishna), who is self-controlled, who is firm in one’s convictions (on the teachings of the Vedha-s, Upanishath-s and Bhagavad-Gita) and who has his mind and intellect completely surrendered to Me, is very dear to Me (Bhagavaan Sri-Krishna).
+
+(one such Parama-Aikaanthika-Bhaagavatha-Uththama - Prahlaadha)
 </details>

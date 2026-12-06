@@ -78,7 +78,19 @@ When does not become established in Yoga; Sri Krsna replies:
 
 <details><summary>Govindacharya</summary>
 
-‘For the yoga-ascendingfootnote{Ārurukshu, lit: yoga-scaling, the neophyte, or the novice.} muni, Work is declared as the Means. But for him,—the yoga-ascendedfootnote{Yogārūdha, lit: yoga-scaled, or yoga-risen, the adept.}—, Peace is declared as the Means.
+‘For the yoga-ascending[^gov_v_6_3_1] muni, Work is declared as the Means. But for him,—the yoga-ascended[^gov_v_6_3_2]—, Peace is declared as the Means.
+
+[^gov_v_6_3_1]: Ārurukshu, lit: yoga-scaling, the neophyte, or the novice.
+
+[^gov_v_6_3_2]: Yogārūdha, lit: yoga-scaled, or yoga-risen, the adept.
+
+Karma-yoga is prescribed as Means for the yoga-ascending (ārurukshuḥ)[^gov_6_3_1] or him who is striving to achieve ātma-vision. But for the same person, when yoga-ascended (ārūḍhaḥ)[^gov_6_3_2] or when securely established in yoga (meditation), Peace or surceasal from work is prescribed. Hence, the conclusion is that Work (karma) is incumbent, till moksha or ātma-seeing moksha is effected.
+
+[^gov_6_3_1]: Ārurukshu, lit: yoga-scaling, the neophyte, or the novice.
+
+[^gov_6_3_2]: Yogārūdha, lit: yoga-scaled, or yoga-risen, the adept.
+
+When is one supposed to be well established in yoga (i. e., meditation that leads to ātma-consciousness)? (It is said) :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -196,4 +208,11 @@ accepted by us.
 यावदात्मावलोकनरूप-मोक्षावाप्ति कर्म कार्यम् इत्यर्थः- To the doubt – ‘for one who is well established in  
 
 Yoga, there is no need for any cause and he is not expected to do anything else’, the reply is ‘the relief from karmas prescribed for one who is established in yoga is to actually say that till attaining such steadfastness in yoga, there is no relief from karmas’.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“For a Sage, actions (Karma-Yoga) is the means for reaching the heights of Yoga (to realize Bhagavaan Sri-Krishna). After reaching those heights of Yoga (post-Self-realization), it is the non-performance of Yoga (tranquility - Sama) that takes the Yogi to further heights (to realize the Supreme Lord Sriman-Narayana – Brahma-anubhavam).
+
+(All embodied persons should perform the Nithya and Naimiththika Karma-s – obligatory and occasional duties, until one attains Moksha - Liberation from the repeated cycles of Births-&-Deaths. The real Liberation is achieved only at the time of death, when the physical body falls down dead. Liberation is either through the practice of Pure Bhakthi-Yoga with Anthima-SmRuthi, as Bhagavaan Sri-Krishna said in Bhagavad-Gita - B.G. 8-5 or by SaraNaagathi as given in BG 18-66).
 </details>

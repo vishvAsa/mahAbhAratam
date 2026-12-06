@@ -349,6 +349,26 @@ Thus, the modes of contemplation on the Lord by the aspirants after prosperity a
 <details><summary>Govindacharya</summary>
 
 Stopping up all passages, locking the mind in the heart, forcing the prāṇa into the head, and thus establishing oneself in collected concentration (yoga-dhāraṇa), and methodically repeating the one-syllabled OM,—the Brahm—, whoso, thus, casteth away his body, intent on Me, goeth to the Supreme State.
+
+Stopping up passages, means: the repressing the sense-functions through the channels of the ear etc., in other words, abstracting the senses from their normal outgoing tendencies.
+
+Locking the mind in the heart, means: directing the thoughts (loving thoughts) towards Me, the Akshara, enthroned in the lotus-heart.
+
+Established in yoga-dhāraṇa, or collected concentration, means: perfect concentration of all attention on Me.
+
+Methodically repeating the one-syllabled OM. OM or AUM is the sign, symbol or appellation of the Indestructible.—(Akshara). OM being the sign, the indicator, I am the Indicated, Who is to be profoundly meditated upon.
+
+Whoso, holding up the prāṇa (life-breath) in the head, departs from the body, in the manner indicated, goes to the Exalted State.
+
+epilepsy. Newton had not time to think of marriage. 'It is good for a man not to touch a woman (I Cor., VII. 1) '...have made themselves eunuchs for the Kingdom of heavens' sake'. (Matt., XIX. 12), vide, p: 92, Engl: Tr: Tatva-traya by yogī Parthasārathi, Paramām gatim (the Exalted State) is the ātmā itself, as in essence contra-distinguished from matter, and comparable with My state, from which there is no return.
+
+It is this state (of self-realization) that is discoursed on in verses:—
+
+'He, who, when all beings perish, doth not perish (Bh: Gī: VIII-20).
+
+'It was described as Avyakta, Akshara; this, they say, is the Exalted State' (Bh: Gī: VIII-20½)
+
+The modes of Divine Meditation suited to those who are fortune-seekers (aiṣvary-ārthinaḥ), and to those who aspire after their self or soul (kaivaly-ārthinaḥ) have thus been declared. The mode of Divine Meditation suited to the jñānī or the God-aspirer, and the nature of his Goal are now declared:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -771,4 +791,9 @@ from Prakruti – प्रकृतिवियुक्त आत्मा as 
 this adhyaya itself where आत्मन् is addressed as परमगति.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A devotee interested in that goal (Parama-padham), will control all the senses (all the 10 senses - both Karma and Jnaana-indhriyas), which are like the gateways – doors, for sense-gratification. Such devotees fix their minds on Me, the Supreme Lord Sri-Krishna, who is in their hearts. They will center their PraaNa - life-breath, in the head (as DhaaraNa-Yoga) and maintain a steady concentration.
 </details>

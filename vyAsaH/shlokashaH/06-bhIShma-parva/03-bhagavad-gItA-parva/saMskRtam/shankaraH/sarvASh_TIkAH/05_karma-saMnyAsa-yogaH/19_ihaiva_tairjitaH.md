@@ -437,6 +437,16 @@ Since the Self is Brahman which is without blemish and is the same (in all), the
 <details><summary>Mahadeva Sastri</summary>
 
 Even here birth is overcome by them whose mind rests on equality. Spotless, indeed, and equal is Brahman; wherefore in Brahman they rest.
+
+(Objection):—They (the sages just spoken of) are sinful persons, whose food should not be eaten by others. For, the Law says:
+
+“Where one’s equals are honored in a different manner, and where persons who are not one’s equals are honored in the same manner as oneself, a dinner must not be eaten.” (Gautama’s Institutes, xvii. 20.)
+
+(Answer):—They are not sinful; for,
+
+Even while living here on earth, birth has been brought under control by those sages who see the One, and whose intuition (antaḥ-karaṇa) rests unwavering on the equality (i. e., homogeneity) of Brahman in all creatures. Though, to the ignorant, Brahman in such impure bodies as those of dog-eaters and the like appears to be contaminated by their impurities, yet He is unaffected by them and is therefore spotless. Further, He is not heterogeneous either, owing to any heterogeneous attributes inherent in Himself; for, consciousness (chaitanya) has no attributes. And the Lord speaks of desire and the like as the attributes of the Kshetra—of the body, of the not-Self (xiii 6),—and He speaks also of the Self as beginningless and without attributes (xiii. 31). Nor are there what are called 'ultimate particulars (antyaviseshas)' as the basis of individual distinctions in the Self, since no evidence can be adduced to prove their existence in relation to the several bodies.[^ms_5_19_1] Hence Brahman is homogeneous and one. Wherefore they (the sages) rest in Brahman only. Not in the slightest can blemishes of bodies affect them, since they have no egotism and do not identify themselves with the aggregate of the body and the like. It is only to those who are egotistic and who identify the Self with the aggregate of the body and the like, that the institute quoted above is applicable, since it refers to persons who are the objects of honor. In honoring and giving gifts, some special qualifications are taken into account, such as a knowledge of Brahman, a knowledge of the six auxiliary sciences (angas), a knowledge of the four Vedas and the like. But Brahman is free from all attributes, good and bad. Hence the statement 'they rest in Brahman.' Moreover, the institute quoted above is taken from a section which is concerned with works (Karma), whereas this portion of the Gîtâ (from v. 13 to the end of the adhyâya) is a section treating of renunciation of all works.
+
+[^ms_5_19_1]: According to the Vaiseshika system of philosophy 'antya-visesha' is that indefinable peculiar attribute inherent in an eternal substance which distinguishes it from another eternal substance. It is that in an eternal substance which marks its individual identity. The existence of such an attribute is only inferred in order to account for a distinction which is otherwise perceived. The eternal substances are thus enumerated:—The atoms of Earth, of Water, of Light, and of Air; Akâsa (ether), Time, Space, Atman (soul) and Manas (mind). The antya-viseshas in the Atman is only inferrible from a distinction in the Self, for which Vedânta sees no evidence. Distinctions in the body cannot certainly point to distinctions in the Self since a yogin can simultaneously assume, various bodies.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -486,4 +496,21 @@ Even here birth is overcome by them whose mind rests on equality. Spotless, inde
 प्रत्यग्-दृष्टया कबलित-विषम-भावे पर-ब्रह्मणि तद् भावमापद्य स्थिताः,  
 अत एव निर्दुष्टाः पण्डिता इत्य् अर्थः ।  
 साम्यब्रह्मभावापन्नपण्डितलक्षणमाह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+इति स्मृतेरितिचेद् मैवम् । न ते दोषवन्तः सन्ति । कथम् ? अत आह— इहैवेति । व्याख्या--येषां मनोऽन्तःकरणम् साम्ये सर्वभूतेषु समभावे ब्रह्मणि स्थितं निश्चलीभूतं तैः समदर्शिभिः पण्डितैरिहैव जीवद्भिरेव सर्गो जन्म जितो वशीकृतः । हि यस्मात् कारणात् । ब्रह्म आत्मा । निर्दोषम्-दोषवतामपि श्वपाकादीनां दोषैरस्पृष्टं समम् एकम् । अस्तीतिशेषः । नाऽपि श्वपाकादीनां स्वस्वगुणभेदैर्भिन्नम्—निर्गुणत्वाद्, आत्मतत्त्वस्य । ‘अनादित्वान्निर्गुणत्वात्परमात्माऽयमव्ययःऽ इति वक्ष्यमाणत्वात् । नापि दर्शनान्तरस्वीकृता अन्त्या विशेषा आत्मनः प्रतिशरीरं भेदकाः, तेषां सत्त्वे प्रमाणाऽभावाद् । अतो ब्रह्म निर्दोषमेव । तस्मात्, सर्वत्र निर्दोषैकब्रह्मदर्शनात्, ते समदर्शिनः पण्डिताः, ब्रह्मणि ब्रह्मण्येव स्थिताः । ऽब्रह्म वेद ब्रह्मैव भवतिऽ इति श्रुतेर्ब्रह्मभूतास्ते । तस्मात् पण्डितान् दोषगन्धमात्रमपि न स्पृशति । ऽसमासमाभ्यां विषमसमै पूजातःऽ (गौ. स्मृ. १७।२०) इति सूत्रं तु कर्मिविषयं, न ज्ञानिविषयं, ऽपूजातःऽ इति विशेपणात् । इदञ्च समदर्शनं सर्वकर्मसंन्यासिविषयं प्रस्तुतम् - ऽसर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी ।ऽ (५।१३) इत्यारभ्य आ अध्यायपरिसमाप्तेः । अतो विषयभेदान्न विरोधः । तथाहि— ऽतस्यान्नम् अभोज्यम्ऽ इत्युपक्रम्य गौतमः स्मरति ऽसमाऽसमाभ्यां विषमसमै पूजातःऽ (१७।२०) इति । अत्र समासमाभ्यामिति चतुर्थीद्विवचनान्तम् । विषमसमै इति समाहारद्वन्द्वे एकवद्भावेन सप्तम्येकवचनम् । पूजात इति हेत्वर्थपञ्चम्यन्तात् तसिल् । तथा च अध्ययनादिभिः समाथ विपमे पूजाप्रकारे कृते, असमाय समे पूजाप्रकारे कृते तादृशपूजाहेतोः पूजयिता दोषवान् अभोज्यान्नो भवतीत्यर्थः । एवञ्च कर्मिविषयमिदं सूत्रमिति स्पष्टम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+इहैव जीवनदशायामेव तैः सर्गो जितः सृज्यत इति सर्गः संसारप्रपञ्चोऽतिक्रान्तः ; देहपाताद्ध्वमतिक्रम्यत इति किमु वक्तव्यम् ? कैः ? येषां मनः साम्ये समत्वे सर्वभूतेषु विषमेष्वपि वर्तमानस्य ब्रह्मणः समभावे स्थितं निश्चलम् । तत्र हेतुः— हि यस्मात् ब्रह्म सममेकं निर्दोषं च, तस्मात् ते समदर्शिनः ब्रह्मण्येव स्थिताः । अयं भावः— दुष्टत्वं हि द्वेधा भवति । अदुष्टस्यापि दुष्टसंबन्धाद्यथा गङ्गोदकस्य मूत्रसंबन्धात्, स्वत एव वा यथा मूत्रादेः । तत्र नाद्यः ; यतः श्वपाकादिषु ब्रह्म तद्दोषेण दुष्यतीति मूढैर्विभाव्यमानमपि सर्वदोषासंस्पृष्टमेव, व्योमवदसङ्गत्वात् ऽअसङ्गो ह्ययं पुरुषःऽ इत्यादिश्रुतेः । अत एव नान्यः । तस्मान्निर्दोषब्रह्मरूपा यतयो जीवन्मुक्ता न दोषगन्धेनापि स्पृश्यन्ते। गौतमस्मृतिस्तु अविद्वद्दृष्टम्विषयैव, ऽतस्यान्नमभोज्यम्ऽ इत्युपक्रमात् ऽपूजातःऽ इति मध्ये निर्देशात् ऽधर्माद्धीयतेऽ इत्युपसंहाराच्चेति ।  
+अथास्य ब्रह्मणि स्थितस्य स्थितप्रज्ञस्य लक्षणमाह पञ्चभिः:—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+र्शिभिः पंडितैः सर्गः सृज्यत इति सर्गः प्रपंचः संसारः जितः निरस्तः अतिक्रांतः । कैः । येषां समदर्शिनां मनः अंतःकरणं साम्ये समस्य ब्रह्मणः भावः तद्गतधर्मः साम्यं तस्मिन् साम्ये ब्रह्मभावे स्थितं तद्रूपेण निश्चलां अवस्थां प्राप्तम् । हि यस्मात् ब्रह्म निर्दोषं सर्वविकारशून्यं कूटस्थं एकं अस्ति । तस्मात् कारणात् ते समदर्शिनः ब्रह्मणि कूटस्थे स्थिताः ब्रह्मरूपेण संवृत्ताः ब्रह्मभावं प्राप्ताः ।  
+बाह्यस्पर्शेष्विति । यः पुरुषः बाह्यस्पर्शेषु इंद्रियाणि स्पृशंति ते स्पर्शाः बाह्याः आत्मनो बहिर्भूताश्च ते स्पर्शाश्च शब्दादिविषयाः बाह्यस्पर्शाः तेषु बाह्यस्पर्शेषु असक्तात्मा सन् असक्तः निस्पृहः आत्मा चित्तं यस्य सः तथोक्तः सन् आत्मनि अंतःकरणे यत् प्रसिद्धं सुखं नित्यानंदं विंदति जीवन्मुक्तदशायां लभते सः तृष्णाशून्यः पुरुषः ब्रह्मयोगयुक्तात्मा सन् ब्रह्मणि परमात्मनि योगः समाधिः ब्रह्मयोगः ब्रह्मयो-
 </details>

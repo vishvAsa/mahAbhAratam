@@ -34,10 +34,35 @@ title = "04 तत्क्षेत्रं यच्च"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-It has been sung differently by the sages (Rishis) and variously in different Vedic hymns, as also in passages indicative and descriptive of Brahman, furnished with reasons and decisive.
+What that Kshetra is, what it is like, what its modifications are, whence it arises, and what its forms are; and also what the other entity (the Kshetrajna) is, and what its powers are—hear that from Me in brief.
+
+what powers it is endowed with—hear all that from Me in brief.
+
+Here, though Nature (Prakriti), which is divided into twenty-four categories, is meant by the word ‘Kshetra’, yet, since the non-discrimination of it as ‘I’ (ego-consciousness) is manifest only in matter evolved as this body, therefore in order to differentiate it, the body is called the Kshetra. To explain it further He proposes: What etc. What that Kshetra referred to by Me is in itself, i.e., inert, of the nature of an object, and so on; what it is like, i.e., possessed of attributes like desire; what its modifications are, i.e., with what modifications like the senses, it is endowed with; whence it arises, how it arises from the conjunction of Prakriti (matter) and Purusha (spirit), and what its forms are, i.e., how it is differentiated into varieties like sentient and insentient; and also what the other entity, the Kshetrajna, is in reality, and what its powers are, i.e., by virtue of its inconceivable majesty,
 </details>
 
 <details><summary>Telang</summary>
 
 Now hear from me in brief what that Kshetra (is), what (it is) like, what changes (it undergoes), and whence (it comes), and what is he, and what his powers, (all which) is sung in various ways by sages in numerous hymns, distinctly, and in well-settled texts full of argument, giving indications or full instruction about the Brahman.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+What the Kshetra is, what its properties are, what are its modifications, what effects arise from what causes, and also who He is and what His powers are, that hear from Me in brief.
+
+> *Note:* That: the true nature of Kshetra and Kshetrajna in all these specific aspects.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+What that Field is and of what nature, how modified, and whence it is, and what He[^254]is and what His powers, hear that now briefly from Me.(4)
+
+[^254]: "* Kshetrajña, the Knower of the Field,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+What that Field is and of what nature, how modified, and whence it is, and what He is and what His powers, hear that now briefly from Me.(3)
+
+**तत्** that; **क्षेत्रं** field; **यत्** which; **च** and; **यादृक्** what like; **च** and; **यद्विकारि=यः विकारः यस्य तत्**, which, modification, whose, that; **यतः** whence; **च** and; **यत्** which; **सः**He; and; **यः** what; **यत्प्रभावः=यः प्रभावः यस्य सः** which, power, whose, he; **च** and; **तत्** that; **समासेन** by aggregations (compression, brevity); **मे** of (from) me; **श्रृणु** listen.
 </details>

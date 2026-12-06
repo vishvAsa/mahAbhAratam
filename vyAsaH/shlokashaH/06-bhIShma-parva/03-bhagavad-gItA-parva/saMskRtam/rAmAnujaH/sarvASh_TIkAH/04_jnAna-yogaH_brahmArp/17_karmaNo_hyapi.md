@@ -75,6 +75,22 @@ Sri Krsna explains what must be known in regard to action and non-action.
 <details><summary>Govindacharya</summary>
 
 ‘Verily, karma has to be understood, vi-karma has to be understood, and a-karma, as well, has to be understood. Intricate, (or incomprehensible) is the way of karma.'
+
+Inasmuch as:
+
+(1) The nature of karma or action that is means to moksha, ought to be known; inasmuch as:
+
+(2) Vikarma, or vividha-karma, or variety of actions,—comprised of the nitya[^gov_4_17_1] (daily) naimittika[^gov_4_17_2] (incidental) etc., done with some object (of enjoyment) in view (kāma-rūpa), and demanding for their due performance, the earning of money and other activities,—ought to be known; and inasmuch as:
+
+[^gov_4_17_1]: Vide note 2, p: 97.
+
+[^gov_4_17_2]: Vide note 2, p: 97.
+
+(3), a-karma or jñāna (or wisdom), ought to be known,—therefore, the Path of Karma is abstruse to be understood by the moksha-seeker.
+
+Why vi-karma,—that connotes the performance of motived, daily, casual etc. acts, involving the earning of money and a variety of other acts—ought to be known by the moksha-aspirer is, to know that the variety therein consists in each act having a specific fruit promised therefor, but he ought to perform them all with the one understanding that they all have one uniform fulfilment in his case, as Ṣāstras teach, viz: the achievement of moksha. This is the 'fixed or cultured understanding' (vyavasāyātmikā buddhi) (ii-41) that was inculcated already, and so the subject is not expatiated on here.
+
+What is to be known as regards karma and a-karma,—is now stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -301,4 +317,11 @@ are done for various fruits? That is summarized as मोक्षैकफल�
 वसायात्मिका बुद्धिरेका' (गीता. 2-41) इत्यत्र एव उक्तम् इति न इह प्रपᲲयते - Since it is already taught  
 
 earlier it is not explained again – it can be taken as by Bhashyakarar or by Bhagavan Krishna.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“There are three things that should be known (understood) - what Karma - action is, what Vikarma - action in varied forms is (Nithya, Naimiththika and Kaamya karmas - obligatory, occasional and desire-motivated actions) and what is Akarma - inaction (Knowledge of the Self – Jnaana-Yoga). How Karma-Yoga works is very mysterious.
+
+(Our Scriptures always declared that we all should try to achieve only one thing – Liberation from the repeated cycles of Births-&-Deaths. The same was mentioned in Bhagavad-Gita 2-41 that “the Firm mind is one-pointed“. There is nothing superior to Sri-VaikunTa-Praapthi. Reaching that Sri-VaikunTam, also called Parama-Padham, the Soul will never return to this material world, which is temporary and full of misery. If the Soul attains any world other than Sri-VaikunTam, be it Swarga-Loka, or even Brahma-Loka – the highest place in this Material world - PrakRuthi, the Soul will certainly return to this world of mortals, and accepts a body again and again, and goes through the same unending cycles of Births-&-Deaths, as said in Bhagavad-Gita, 8-16).
 </details>

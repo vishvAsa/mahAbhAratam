@@ -35,9 +35,37 @@ title = "10 रजस्तमश्चाभिभूय सत्त्वम�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Sattva manifests, O descendant of Bharata, overpowering Rajas and Tamas; Rajas (manifests) overpowering Sattva and Tamas and likewise Tamas (manifests) overpowering Sattva and Rajas.
+
+The reason for that is being stated: Sattva etc. Sattva manifests, orginates, through the resultant of past work (Adrishta) (of the soul), overpowering, the two Gunas, Rajas and Tamas. Then it binds (the embodied self) to its effects, happiness, knowledge, etc. So also Rajas manifests overpowering the two Guṇas Sattva and Tamas and then binds (the soul) to its effects, desire, activity, etc. So also Tamas manifests overpowering Sattva and Rajas and then binds (the soul) to its effects, inadvertence, laziness, etc. This is the idea.
 </details>
 
 <details><summary>Telang</summary>
 
 Passion and darkness being repressed, goodness stands, O descendant of Bharata! Passion and goodness (being repressed), darkness; and likewise darkness and goodness (being repressed), passion.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(14.10–12)*
+
+Passion and darkness, being repressed, Goodness remaineth, O Bharata. Passion and goodness (being repressed), darkness (remaineth); (and) darkness and goodness (being repressed), passion (remaineth). When in this body, in all its gates, the light of knowledge is produced, then should one know that goodness hath been developed there. Avarice, activity, performance of works, want of tranquillity, desire,--these, O bull of Bharata's race, are born when passion is developed.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Sattva arises, O descendant of Bharata, predominating over Rajas and 'Tamas; and Rajas over Sattva and Tamas; so, Tamas over Sattva and Rajas.
+
+> *Note:* When one or the other of the Gunas asserts itself predominating over the other two, it produces its own effect. Sattva produces knowledge and happiness; Rajas, action; Tamas, veiling of discrimination &c.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Now Harmony prevaileth, having overpowered Motion and Inertia, O Bhârata ; now Motion, having overpowered Harmony and Inertia; and now Inertia, having overpowered Harmony and Motion.(10)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Now Harmony prevaileth, having overpowered Mobility and Inertia, O Bhârata, Now Mobility, having overpowered Harmony and Inertia; and now Inertia, having overpowered Harmony and Mobility.(10)
+
+**रजः** mobility: **तमः** inertia; **च** and; **अभिभूय** having overpowered; **सत्वं** harmony; **भवति** becomes; **भारत** O Bhârata; **रजः** mobility; **सत्वं** harmony; **तमः**inertia; **च** and; **एव** even; **तमः** inertia; **सत्वं** harmony; **रजः**mobility; **तथा** also.
 </details>

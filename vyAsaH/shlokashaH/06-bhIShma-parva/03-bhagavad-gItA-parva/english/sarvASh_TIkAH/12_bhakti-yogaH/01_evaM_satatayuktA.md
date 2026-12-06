@@ -35,9 +35,88 @@ title = "01 एवं सततयुक्ता"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Arjuna said: Between those devotees who worship You being thus ever devoted, and those who worship the Imperishable, the Unmanifest, who are better versed in Yoga?
+
+The twelfth chapter sets about to determine which of the two, viz, the worship of the Impersonal or that of the Personal, is superior.
+
+At the end of the last chapter in, "He who works for Me, has Me for the supreme goal" etc., the superiority of one who is steadfast in devotion has been declared. Here and there, in verses like, "O son of Kunti, proclaim (to the world)" etc. (IX. 31) his (the devotee's) superiority alone has been described. Similarly the superiority of one who is devoted to knowledge has also been declared in, "Of these, the man of knowledge, who is constantly in communion and single-minded in devotion excels" etc. (VII-17) and in, "You will cross all sin by the boat of knowledge alone" etc. (IV. 36). Thus though both are good, (yet) in order to know which one is superior, Arjuna questioned the Lord thus: Between etc. Between those devotees who being thus, by offering You all actions, ever devoted, attached to You, worship, meditate on, You of the universal form, the omniscient and omnipotent one, and those who worship the Imperishable Brahman, the Unmanifest, the Impersonal, who are better versed in Yoga, i.e., who excel?
 </details>
 
 <details><summary>Telang</summary>
 
 Arguna said: Of the worshippers, who thus, constantly devoted, meditate on you, and those who (meditate) on the unperceived and indestructible, which best know devotion?
+</details>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'Of those worshippers who, constantly devoted, adore thee, and those who (meditate) on thee as the Immutable and Unmanifest, who are best acquainted with devotion.'
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Arjuna said: Those devotees who, ever-steadfast, thus worship Thee, and those also who worship the Imperishable, the Unmanifested,—which of them are better versed in Yoga?
+
+> *Note:* Thus: as declared in the last preceding verse (xi. 55).
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(12.1–12)*
+
+Arjuna. Lord! of the men who serve Thee- true in heart-  
+As God revealed; and of the men who serve,  
+Worshipping Thee Unrevealed, Unbodied, Far,  
+Which take the better way of faith and life?  
+Krishna. Whoever serve Me- as I show Myself-  
+Constantly true, in full devotion fixed,  
+Those hold I very holy. But who serve-  
+Worshipping Me The One, The Invisible,  
+The Unrevealed, Unnamed, Unthinkable,  
+Uttermost, All-pervading, Highest, Sure-  
+Who thus adore Me, mastering their sense,  
+Of one set mind to all, glad in all good,  
+These blessed souls come unto Me.  
+Yet, hard  
+The travail is for such as bend their minds  
+To reach th' Unmanifest. That viewless path  
+Shall scarce be trod by man bearing the flesh!  
+But whereso any doeth all his deeds  
+Renouncing self for Me, full of Me, fixed  
+To serve only the Highest, night and day  
+Musing on Me- him will I swiftly lift  
+Forth from life's ocean of distress and death,  
+Whose soul clings fast to Me. Cling thou to Me!  
+Clasp Me with heart and mind! so shalt thou dwell  
+Surely with Me on high. But if thy thought  
+Droops from such height; if thou be'st weak to set  
+Body and soul upon Me constantly,  
+Despair not! give Me lower service! I seek  
+To reach Me, worshipping with steadfast will;  
+And, if thou canst not worship steadfastly,  
+Work for Me, toil in works pleasing to Me!  
+For he that laboureth right for love of Me  
+Shall finally attain! But, if in this  
+Thy faint heart fails, bring Me thy failure! find  
+Refuge in Me! let fruits of labour go,  
+Renouncing hope for Me, with lowliest heart,  
+So shalt thou come; for, though to know is more  
+Than diligence, yet worship better is  
+Than knowing, and renouncing better still.  
+Near to renunciation- very near-  
+Dwelleth Eternal Peace!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Arjuna said :
+
+Those devotees who ever harmonised worship Thee, and those also who worship the Indes tructible, the Unmanifested, whether of these is the more learned in yoga ?(1)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**Arjuna said :**
+
+Those devotees who ever harmonised worship Thee, and those also who worship the Indestructible, the Unmanifested, whether of these is the more learned in yoga?(1)
+
+**एवं** thus; **सततयुक्ताः** ever-balanced; **ये** who; **भक्ताः** devotees; **त्वां** Thee; **पर्युपासते** worship; **ये** who; **च** and; **अपि** also; **अक्षरं** the undecaying; **अव्यक्तं** the unmanifested; **तेषाम्** of these; **के** who; **योगवित्तमाः**yoga-learned-most.
 </details>

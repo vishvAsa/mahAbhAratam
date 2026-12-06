@@ -104,6 +104,10 @@ In fact, actions do not directly cause purity of the mind but indirectly by winn
 <details><summary>Govindacharya</summary>
 
 ‘Whoso, from fear of bodily fatigue, abandons work as of pain, such abstention is Rājasa; no benefit from abandonment doth he derive.’
+
+Doubtless, work by steps conduct to Moksha (release); but as it involves pain (or trouble) in the shape of having to earn money (etc.,) for its accomplishment, and (involves) chastisement of body in the shape of undergoing great fatigue, it is agonizing to the mind. Dreading this, should one confine himself to the practice of meditation alone (jñān-ābhyāsa) for achieving Yoga (=self-Cognition or God-cognition, refraining from doing the āśrama-proper duties, such as the Mahāyajñas etc., such abstention by him from work is due to Rajas; and such abstention is contrary to the sense of the Śāstras.
+
+The benefit from abandonment, or the acquisition of wisdom (—which he supposes as arising from surceasal of works—) never accrues to him. So it is shown further on : ‘That intellect, Pārtha! which apprehends wrongly is Rājasa’ (Gī: XVIII-31). And, forsooth, work does not by any visible means produce mind-purity, but by the medium of Bhagavān’s grace.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -406,4 +410,9 @@ bhaava. This is told by Dramidacharya as फलसंबिभन्त्सय
 Page 23 of 83 [[P24]] etc. Karmas do not give the fruits themselves but Bhagavan who is worshipped by karmas gets pleased and graces the fruits is the bhaava.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That person who abandons (relinquishes) the obligatory duties – Nithya and Naimiththika Karmas, as painful due to bodily strain (physical exertion and hardship), is doing a Raajasik abandonment and such people will never gain the fruits of any such relinquishment (cannot attain purity of mind as fruits of such renunciation and will certainly miss Sri-VaikunTa-Praapthi and end up being caught again in the most vicious and endless cycle of Births-&-Deaths).
 </details>

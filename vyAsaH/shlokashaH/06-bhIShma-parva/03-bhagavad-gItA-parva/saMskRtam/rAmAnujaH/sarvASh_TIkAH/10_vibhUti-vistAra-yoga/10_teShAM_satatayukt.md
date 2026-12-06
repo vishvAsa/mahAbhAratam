@@ -57,7 +57,13 @@ Likewise:
 
 <details><summary>Govindacharya</summary>
 
-'Them, ever athirst for union, I, in love, endow with that illuminated understanding by which they may pass to Me.'footnote{Vide Śrī Bhāshya, P: 562 (Telugu Edition).}
+'Them, ever athirst for union, I, in love, endow with that illuminated understanding by which they may pass to Me.'[^gov_v_10_10_1]
+
+[^gov_v_10_10_1]: Vide Śrī Bhāshya, P: 562 (Telugu Edition).
+
+Satata-yuktānām means: those who worship Me incessantly, intensely praying for communion with Me. I give them, out of loving grace, that ripe acute understanding (=illumination=buddhi-yoga) by which they can join Me.
+
+Further:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -158,4 +164,11 @@ Shankara Bhashya – ददामि बुद्धियोगम् – द�
 बुद्धियोग: तं बुद्धियोगम् । येन बुद्धियोगेन सम्यग्दर्शनलक्षणेन मां परमेश्वरम् आत्मभूतम् आत्मत्वेन उपयान्ति प्रतिपद्यन्ते ।  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“For such devotees, who are always longing to be united with Me, and who adore Me with immense love, I (Bhagavaan Sri-Krishna) will grant them with immense pleasure, that kind of a mental disposition (BuDhdhi-Yoga that culminates in Bhakthi-Yoga which leads to SaraNaagathi), by which they will undoubtedly come to Me (to Sri-VaikunTam).
+
+(All such devotees, whose devotional life culminated in immense love for the Supreme Lord Sri-Krishna, will reach Him in His Supreme Abode – Sri-VaikunTam. And, all those who reach Him in Sri-VaikunTam, will never be born again, in the Material world – PrakRuthi, due to Karma-Phalam, as they have exhausted all their papa-Karma-s, as promised by the Supreme Lord Sri-Krishna Himself in Bhagavad-Gita 18-65 and 18-66).
 </details>

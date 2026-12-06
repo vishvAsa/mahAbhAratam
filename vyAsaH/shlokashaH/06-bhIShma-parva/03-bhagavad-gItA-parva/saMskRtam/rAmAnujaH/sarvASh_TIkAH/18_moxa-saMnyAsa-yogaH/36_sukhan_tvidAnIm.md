@@ -59,9 +59,17 @@ Sri Krsna explains the same:
 
 <details><summary>Govindacharya</summary>
 
-35½. 'Now listen from Me, Bharatarshabha!footnote{A nom-de-guerre of Arjuna: 'The Bull of the Bharata-race.'} the three kinds of Happiness.'
+35½. 'Now listen from Me, Bharatarshabha![^gov_v_18_36_1] the three kinds of Happiness.'
+
+[^gov_v_18_36_1]: A nom-de-guerre of Arjuna: 'The Bull of the Bharata-race.'
 
 'Where, one by habit delighteth, and the end of pain reacheth.'
+
+All the aforesaid, Knowledge, Act, Actor etc., are with reference to, or to subserve the purpose of, obtaining Happiness. This is of a threefold complexion. Listen:
+
+That Happiness, by long habituation thereto, one gradually derives exquisite pleasure by, and finally reaches the end of pain=the termination of the pain of saṁsāra.
+
+The same (Happiness) is now examined:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -204,4 +212,9 @@ Page 76 of 83
 [[P77]] दु:खान्तम् – The scope of the word दु:ख is not reduced here and hence it means that one crosses  
 
 over all sorrows.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bharatharshabha! (Arjuna, the best in the Bharatha-VamSa) Listen from Me, the three categories of pleasure (sukham), in which people rejoice by practicing for a long time and in which they come to the end of all their pain (pain due to living long in this material world, Samsaara, with unending cycles of Births-&-Deaths).
 </details>

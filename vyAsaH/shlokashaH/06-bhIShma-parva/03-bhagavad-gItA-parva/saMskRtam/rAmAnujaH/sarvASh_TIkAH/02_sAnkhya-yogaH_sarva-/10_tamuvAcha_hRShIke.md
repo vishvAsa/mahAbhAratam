@@ -96,5 +96,42 @@ Sri Krsna said, as if in ridicule, to Arjuna the words beginning with, 'There ne
 
 <details><summary>Govindacharya</summary>
 
-"Bhāratafootnote{Dhṛitarāshṭra.}! with a smile did Hṛishīkeśafootnote{See note 2, p. 13.} regard him (Arjuna), who thus stood sad between the two armies; and He spoke to him these words:—
+"Bhārata[^gov_v_2_10_1]! with a smile did Hṛishīkeśa[^gov_v_2_10_2] regard him (Arjuna), who thus stood sad between the two armies; and He spoke to him these words:—
+
+[^gov_v_2_10_1]: Dhṛitarāshṭra.
+
+[^gov_v_2_10_2]: See note 2, p. 13.
+
+Beholding Arjuna overwhelmed with grief at not knowing the distinction between the true nature of body (matter) and soul (ātmā), and yet discoursing in a fashion that one, with a knowledge of soul existing as apart from body, would adopt,—a position of conflicting views for Arjuna—; beholding him, suddenly languishing into inactivity when both the armies were ready to engage in war, Paramapurusha lectured to him smilingly, commencing from verse:
+
+‘Never at all was, that I was not &c;[^gov_2_10_1]
+
+[^gov_2_10_1]: The 12th verse, Lec: ii.
+
+and ending with,
+
+‘I shall deliver thee from all sins &c.’[^gov_2_10_2];
+
+[^gov_2_10_2]: The 66th verse, Lec: xviii (the last Book of Bh: Gītā).
+
+embodying the three-fold doctrines of Karma-Yoga[^gov_2_10_3], Jñāna-Yoga,[^gov_2_10_4] and Bhakti-Yoga[^gov_2_10_5], which are the Means for acquiring the true knowledge of Ātmā (soul) Paramātma[^gov_2_10_6] (Supreme Soul = God), and for attaining them.
+
+[^gov_2_10_3]: Yoga here means method, path or means. ‘Karma-Yoga’ is thus ‘the Method of Works’ or doing deeds of virtue as inculcated in Scriptural and other ethical codes.
+
+[^gov_2_10_4]: ‘Jñāna-Yoga’ is ‘the Method of Knowledge,’
+
+[^gov_2_10_5]: ‘Bhakti-Yoga’ is ‘the Method of Loving Devotion.’ By these Methods one is to know (1) his Soul, (2) know his God, and (3) find them. I use the word ‘find’ so that it might suit the moksha-idea of any of the three Schools, Dvaita, Advaita or Viśishṭādvaita. / Throughout my translation, I retain the original expressions Karma-Yoga, Jñāna-Yoga, and Bhakti-Yoga, as for as possible, the convenience of which will be evident.
+
+[^gov_2_10_6]: Supreme Spirit, the Unexcelled or the Peerless Spirit.
+
+Smilingly means, (that Kṛishṇa discoursed on these most abstruse subjects of philosophy and religion) as if it were but a pleasant recreation.
+
+Śrī Bhagavān (Kṛishṇa), to Arjuna:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O DhRutharaashtra! Bhagavaan Sri-Krishna (HRushiikeSa, the inducer of all senses) spoke to Arjuna, who was grieving, sitting between the armies, in a smiling way”.
+
+(Bhagavaan Sri-Krishna is mocking at the pitiable condition of Arjuna, with so many titles as Bhibhatsu, Paramthapa etc.., whose mind is agitated due to misplaced compassion to the undeserving Kaurava-s and deluded with what is wrong as right and vice-versa and hence this Bhagavad-Gita).
 </details>

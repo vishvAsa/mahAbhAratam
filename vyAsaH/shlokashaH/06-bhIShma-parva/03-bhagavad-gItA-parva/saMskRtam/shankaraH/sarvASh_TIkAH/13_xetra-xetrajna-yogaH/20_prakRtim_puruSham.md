@@ -318,7 +318,18 @@ Which again, are those modifications and alities born of Nature;
 
 <details><summary>Mahadeva Sastri</summary>
 
-As the producer of the effect and the instrumentsfootnote{Or, (according to another interpretation), the effect and the cause.}, Prakṛiti is said to be the cause ; as experiencing pleasure and pain, Purusha is said to be the cause.
+Know thou that Prakriti as well as Purusha are both beginningless; and know thou also that all forms and qualities are born of Prakriti.
+
+In the seventh discourse were described two Prakritis, the superior and the inferior, corresponding to Kshetra and Kshetrajña; and it was said that they are the womb of all creatures (vii. 6).—It may now be asked, how can it be said that the two Prakritis, Kshetra and Kshetrajña, are the womb of all beings?—This question will now be answered:
+
+Prakriti and Purusha, Matter and Spirit, are the two Prakritis of the Îsvara, the Lord. These two, Prakriti and Purusha—you should know—have no beginning. As the Îsvara is the eternal Lord, it is but right that His Prakritis also should be eternal. The Lordship of the Îsvara consists indeed in His possession of the two Prakṛitis by which He causes the origin, preservation and dissolution of the universe. The two Prakṛitis are beginningless, and they are therefore the cause of saṁsāra.
+
+Some construe the passage so as to mean that the two Prakṛitis are not primeval. It is by such an interpretation, they hold, that the causality of the Îśvara can be established. If, on the other hand, Prakṛiti and Purusha were eternal, it would follow that they are the cause of the universe, and that the Íśvara is not the creator of the universe.
+
+It is wrong to say so; for the Íśvara would then be no Íśvara, inasmuch as there would be nothing for Him to rule over prior to the birth of Prakṛiti and Purusha. Moreover, if saṁsāra had no cause (other than Íśvara), there could be no cessation [^ms_13_20_1] thereof; and thus the śāstra (the scripture) would have no purpose to serve. Likewise, there could be neither bondage nor salvation. [^ms_13_20_2]
+
+[^ms_13_20_1]: If the Iśvara were the sole cause of the universe, quite independently of the two Prakṛitis, the saṁsāra would be endless, inasmuch as there is nothing to prevent even the emancipated souls from being hurled into saṁsāra, so long as there is Iśvara, as the sole cause of saṁsāra.—(A)
+[^ms_13_20_2]: Before the birth of the two Prakṛitis, there could be no bondage and consequently no moksha. If at any time there were neither bondage nor moksha, there could be no cause which would ever bring them into existence,—(A).,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -352,4 +363,15 @@ As the producer of the effect and the instrumentsfootnote{Or, (according to anot
 निर्विकारेश्वरस्य विकार-कारण-शक्तिः प्रकृतिः त्रिगुणात्मिका माया संभवो येषां  
 बुद्ध्यादि-देह-पर्यन्त-विकाराणां सुख-दुःख-मोहात्मकत्वेन परिणत-गुणानां च तान्प्रकृति-संभवान् इति विकारांश् च गुणांश्चैव विद्धि जानीहि ।  
 ईश्वरस्य निर्विकारत्व-निर्गुणत्व-स्थापनाथम् अपर-प्रकृतेः कर्तृत्वम्, पर-प्रकृत्य्-आत्म-पुरुषस्य भोक्तृत्वं चाह--
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+प्रकृतिस्त्रिगुणात्मिका पारमेश्वरी मायाशक्तिः क्षेत्ररूपा या समे पूर्वमपरा प्रकृतिरित्युक्ता । पुरुषस्तु क्षेत्रज्ञो यः परा प्रकृतिरित्युक्तः । तावुभावपि अनादी एव विद्धि, न विद्यते आदिः कारणं ययोस्तावनादी । यस्मात्प्रकृतिरनादिस्तस्मात्तस्याः सकलजगत्कारणत्वं युक्तमित्याह— विकारानिति । पञ्चमहाभूतैकादशेन्द्रियरूपान्षोडश विकारान् गुणांश्च सत्त्वरजस्तमोरूपान् सुखदुःखमोहान् प्रकृतिकारणकान्विद्धि । एतदेवोपपादयति— कार्यैर्यति । कार्यं शरीरं करणानीन्द्रियाणि । तेषां कर्तृत्वं नाम तदुत्पादकत्वम्, शरीरेन्द्रियाकारपरिणाम इति यावत् । तत्र प्रकृतिर्हेतुरुच्यते । प्रकृतिपरिणामाः शरीरेन्द्रियाणीत्यर्थः ।  
+एवम् ऽयद्विकारि यतश्च यत्ऽ इत्येतद्व्याख्याय ऽस च यो यत्प्रभावश्चऽ इत्येतत्प्राग्व्याख्यातमेव पुनः प्रपञ्चयति मार्धद्वयेन—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ऽमद्भक्त एतत् विज्ञायऽ इति यदुक्तं तदेव द्विधा राशिविभागेन दर्शयति । प्रकृतिमिति । हे पार्थ ! त्वं उभौ द्वौ अनादी न विद्यते आदिर्ययोस्तौ अनादी उत्पत्तिरहितौ विद्धि जानीहि । एव अपि अवधारणे । उभौ कौ । प्रकृतिं परापरभेदेन द्विधा क्षेत्रसंज्ञां कार्यभूतां चेत्यपरं पुरुषं क्षेत्रज्ञोपलक्षितं परमात्मानं कारणभूतं मां किंच त्वं विकारान् कर्तृत्वभोक्तृत्वसुखदुःखादीन् चेत्यपरं गुणान् देहेंद्रियादिरूपगुणपरिणामान् प्रकृतिसंभवान् प्रकृतेः संभवो येषां ते प्रकृतिसंभवाः तान् प्रकृतिसंभवान् विद्धि जानीहि । प्रकृतेः विकाररूपेण परिणतत्वात् तुच्छमित्यर्थः १९ ॥ उक्तौ प्रकृतिपुरुषौ हानोपादानाभ्यां का-
 </details>

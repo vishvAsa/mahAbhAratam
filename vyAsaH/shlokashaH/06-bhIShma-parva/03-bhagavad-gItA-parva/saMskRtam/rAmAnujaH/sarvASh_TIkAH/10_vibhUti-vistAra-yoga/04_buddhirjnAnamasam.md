@@ -1162,3 +1162,8 @@ There is no contradiction here.
 
 So anywhere this kind of kartrutva etc are discussed, it has to be understood under such framework.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Intelligence (to discern between Dharma and aDharma ), knowledge (regarding the Chethana, Achethana and IiSwara – sentient Soul, non-sentient matter and the Supreme Lord Sriman-Narayana), non-delusion (not mistaking the Soul as the Super-Soul), forbearance (tranquil - undisturbed state of mind), speaking the truth, restraint of external organs, control of the mind, pleasure and suffering (treating them equally), elevation of the mind and mental depression, fear and fear-less-ness (all these qualities arise from Bhagavaan Sri-Krishna only).
+</details>

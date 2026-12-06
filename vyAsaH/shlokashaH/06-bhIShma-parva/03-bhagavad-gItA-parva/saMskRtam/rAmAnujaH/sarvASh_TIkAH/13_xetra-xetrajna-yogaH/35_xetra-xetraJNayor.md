@@ -141,3 +141,41 @@ They, through the knowledge already imparted concerning the differences between 
 </details>
 </details>
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'As being single, the Sun illumines all the world, so does the Kshetrī, (soul) Bhārata! illumine all the Kshetra, (body).'
+
+The Sun, singly by his light, illuminates all the world. Like this does the Kshetri (=Kshetrajña=ātma) shine by the light of his intelligence in the Kshetra or his tabernacle, the body—everywhere outside and inside it from top of head to toe of foot—by thinking: 'this is my Kshetra (or residence), its state is such and so on.
+
+Hence as the Sun in his capacity of illuminater differs from the world, the illuminated, so ātma, according to the description given or in its capacity of cognizer, differs from the Kshetra the cognized, and is therefore of a unique nature as distinguished from Kshetra.
+
+Difference=(antaram)=the distinctive characteristics of Kshetra (matter) and Kshetrajña (soul).
+
+Wisdom-eye=(jñāna-chakshush)=the eye of discrimination.
+
+Bhūta-prakṛiti-moksha=matter as manifested in its differentiated aspects of diverse existences. This is bhūta-prakṛiti, (as distinguished from primordial or root-matter).
+
+Moksha=deliverance=that which effects deliverance, viz; the means of such deliverance as stated in 'Reverence' (etc., Gi: XIII-7-ff).
+
+Hence, those who comprehend (1) the distinction subsisting between matter (kshetra) and soul (kshetrajña) and (2) the means of effecting escape from the trammels of manifested corporeal existence—those means being the practice of such virtues as amānitvam (reverence) etc., already enumerated, (XIII-7 ff)—reach the param=the Transcendent, viz., the enfranchised ātma, or find ātma in its essential state of unhampered or infinitely expanded consciousness[^gov_13_35_1] (intelligence).
+
+[^gov_13_35_1]: 'This is the process of unravelling and unfolding' recognized by Bruns and others down to Tyndall. Cp: Śaunaka's; 'Yathodapāna-karaṇāt etc.' = 'All that's done's this: What already is, is made manifest, etc.' P. 104. Foot: note: Tatva-traya by Yogi S. Pārthasārathi Aiyangar.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those who can see the difference, with an eye of Knowledge (Jnaana-nethra), between the Body (Kshethra – Field) and the Soul (Knower of the Field – Kshethrajna) and the means of liberation from PrakRuthi, will attain the Supreme (the highest state, Parama-Padham of the Supreme-Self - Sri-VaikunTam of Bhagavaan Sri-Krishna).
+
+(There are a lot of references to this Self and the Super-Self, in the Upanishaths – He is the inner controller and the Immortal Self, in BRuhadhaaraNyaka-Upanishat 3-7-3 & 3-8-3: यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरो यं पृथिवी न वेद यस्य पृथिवी शरीरं यः पृथिवीम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥ and सा होवाच यद् ऊर्ध्वं याज्ञवल्क्य दिवो यद् अवाक् पृथिव्या यद् अन्तरा द्यावा-पृथिवी इमे यद् भूतं च भवच् च भविष्यच् चेत्य् आचक्षते कस्मिꣳस् तद् ओतं च प्रोतं चेति ॥. Similarly, SvethaaSvathaara-Upanishat 4-9 & 4-10 state that, the individual Self is confined by Maaya, and Maaya is PrakRuthi and the possessor of Maaya is the Supreme Lord Sriman-Narayana: छन्दांसि यज्ञाः क्रतवो व्रतानि भूतं भव्यं यच् च वेदा वदन्ति । अस्मान् मायी सृजते विश्वम् एतत् तस्मिंश् चान्यो मायया सन्निरुद्धः ॥ and मायां तु प्रकृतिं विद्यान् मायिनं च महेश्वरम् । तस्यावयव-भूतैस् तु व्याप्तं सर्वम् इदं जगत् ॥. Also, that the Lord alone rules both the perishable PrakRuthi and the imperishable Self in SvethaaSvathaara-Upanishat 1-10 as:- क्षरं प्रधानम् अमृताक्षरं हरः क्षरात्मानाव् ईशते देव एकः ।…. Also Subaala-Upanishat -7, states that the Divine Lord is Sriman-Narayana:… स एष सर्व-भूतान्तरात्मापहत-पाप्मा दिव्यो देव एको नारायणः ॥….
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे  
+क्षेत्र-क्षेत्रज्ञ-विभाग-योगो नाम त्रयो-दशो ऽध्यायः ॥१३॥
+
+ithi Srimath Bhagavath-Giithaasu Upanishathsu Bramha-vidyaayaam Yoga Saasthre Sri  
+Krishna-Arjuna samvaadhe kshethra-kshethrajna-vibhaaga Yogo naama thrayodhasa:-aDhyaaya: 13.
+
+Thus ends the Thirteenth Chapter named Kshethra-Kshethrajna-vibhaagaYoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Bhagavaan Sri-Krishna and Arjuna.
+
+***
+</details>

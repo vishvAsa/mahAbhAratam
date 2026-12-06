@@ -35,9 +35,30 @@ title = "08 दुःखमित्येव यत्कर्म"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 If from fear of bodily trouble, one relinquishes action because it is irksome, thus performing a Rājasika relinquishment, one certainly does not obtain the fruit of relinquishment.
+
+The Rājasika relinquishment is being stated If from etc. Without the knowledge, 'I am not a doer', if from fear of bodily trouble one relinquishes regular rites, considering only that they are irksome, such relinquishment is Rājasika, for pain is Rājasika. Performing such a Rājasika relinquishment, a Rājasika person certainly does not obtain the fruit of relinquishment, viz., steadfastness to knowledge.
 </details>
 
 <details><summary>Telang</summary>
 
 When a man abandons action, merely as being troublesome, through fear of bodily affliction, he does not obtain the fruit of abandonment by making (such) passionate abandonment.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who from fear of bodily trouble relinquishes action, because it is painful, thus performing a Râjasika relinquishment, he obtains not the fruit thereof.
+
+> *Note:* Fruit, i.e., Moksha, which comes out of the renunciation of all actions accompanied with wisdom.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who relinquisheth an action from fear of physical suffering, saying "Painful," "Painful," thus performing a passionate relinquishment, obtaineth not the fruit of relinquishment. (8)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who relinquisheth an action from fear of physical suffering, saying, “Painful,” thus performing a passionate relinquishment, obtaineth not the fruit of relin-quishment. (8)
+
+**दुःखं** pain; **इति** thus; **एव** even; **यत्** which; **कर्म** action; **कायक्लेशभयात् = कायस्य क्लेशस्य भयात्** of body, of pain, from fear; **त्यजेत्** may abandon **सः** he; **कृत्वा** having done; **राजसं** râjasic; **त्यागं** abandonment; **न** not; **एव** even **त्यागफलं = त्यागस्य फलं**of abandonment, the fruit; **लभते** may obtain.
 </details>

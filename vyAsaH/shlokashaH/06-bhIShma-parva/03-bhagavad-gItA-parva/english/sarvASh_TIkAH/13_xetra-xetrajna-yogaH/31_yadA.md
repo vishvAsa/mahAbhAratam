@@ -42,10 +42,29 @@ Atmata avirbhavatirobhavavatmatonnam.From the Self is life from the Self is desi
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-This supreme Self, being without a beginning and devoid of attributes, is immutable. Though residing in the body, O son of Kunti, It neither acts nor is It attached.
+When one sees the diversity of beings as abiding in the one (Prakriti) and their emanation from that one alone, then one becomes Brahman.
+
+Since all beings are nothing but Prakriti (Nature), they are not different from one another; therefore he who sees no difference in the Self because of the differentiation due to beings, attains Brahmanhood. This is being said: When etc. When one sees, preceives, the diversity, separateness, of beings, animate and inanimate, as abiding in the one only, the Prakriti, which is but the power of the Lord, at the time of dissolution (Pralaya), and who sees their emanation from that one Prakriti alone, at the time of creation, then, seeing the oneness of beings also on account of their being nothing but Prakriti, he turns out to be, becomes, the all-pervading Brahman indeed.
 </details>
 
 <details><summary>Telang</summary>
 
 When a man sees all the variety of entities as existing in one, and (all as) emanating from that, then he becomes (one with) the Brahman.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+When he sees the separate existence of all beings inherent in the One, and their expansion from That (One) alone, he then becomes Brahman.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+When be perceiveth the diversified existence of beings as rooted in One, and spreading forth from it, then he reacheth the KPERNAL.(31)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+When he perceiveth the diversified existence of beings as rooted in One, and spreading forth from it, then he reacheth the ETERNAL.(30)
+
+**यदा** when; **भूतपृथग्भावं=भूतानां पृथक् भावम्** of beings, several, existence; **एकस्थं=एके स्थितं** in one, seated; **अनुपश्यति** discerns; **ततः** thence; **एव** even; **च** and; **विस्तारं** the spreading; **ब्रह्म** Brahman; **संपद्यते** becomes; तदा then.
 </details>

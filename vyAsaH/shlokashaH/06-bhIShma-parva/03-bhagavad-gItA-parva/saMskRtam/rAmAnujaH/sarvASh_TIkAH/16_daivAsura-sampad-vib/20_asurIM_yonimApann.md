@@ -73,6 +73,14 @@ Sri Krsna proceeds to explain the root-cause of the ruin to the self of demoniac
 <details><summary>Govindacharya</summary>
 
 'Entering wombs demoniac, in error spawning from birth to birth, never (do they) find Me, Kaunteya! but drag themselves down the Nether Path.'
+
+Demoniac wombs = Such incarnate existences as are opposed to affinity for Me (=ānukūlya or harmony.) Again and again do they spawn in such wombs, and their error or illusion or distorted understanding increases.
+
+Never find Me = Never attain to the wisdom that Bhagavān (God) really doth exist,—the all-Lord, Vāsudeva.
+
+From such births, they slip further and further down the Nether Road.
+
+The root-cause by which these Non-divine natures lose their souls, is now stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -230,4 +238,9 @@ means it should be with respect to something better. So the word ततो is in
 जन्मन:. If they are involved in performance of evil deeds again and again, they will keep suffering  
 
 only.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Kunthi’s son, Arjuna) Such deluded people of demoniac nature, are falling into the demoniac wombs, birth after birth. Unable to attain Me (unable to attain Salvation, by reaching Sri-VaikunTam), they will be sinking further and further to the lowest levels (as animals, snakes, birds, plants, trees etc…, in their future births).
 </details>

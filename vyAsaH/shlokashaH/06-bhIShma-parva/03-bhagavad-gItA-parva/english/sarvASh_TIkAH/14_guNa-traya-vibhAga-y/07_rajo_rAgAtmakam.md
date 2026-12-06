@@ -35,9 +35,35 @@ title = "07 रजो रागात्मकम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Know Rajas to be of the nature of passion, the source of desire and attachment; O son of Kunti, it binds fast the embodied self by attachment to action.
+
+The characteristic of Rajas and its binding nature are being stated: Know Rajas etc. Know the Guna called Rajas, to be of the nature of passion, of the nature of gratification (fondness); therefore (it is) the source of desire and attachment. Desire is hankering for things not attained, and attachment is love or great fondness for things already attained; hence Rajas is that from which desire and attachment arise. It binds fast by attachment to action for visible and invisible ends. Verily from desire and attachment comes attachment to action.
 </details>
 
 <details><summary>Telang</summary>
 
 Know that passion consists in being enamoured, and is produced from craving and attachment. That, O son of Kuntî! binds down the embodied (self) with the bond of action.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Know that passion, having desire for its essence, is born of thirst and attachment. That, O son of Kunti, bindeth the embodied (soul) by the attachment of work. Darkness, however, know, is born of ignorance, (and) bewilders all embodied [soul].
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Know Rajas to be of the nature of passion, giving rise to thirst and attachment; it binds fast, O son of Kunti, the embodied one, by attachment to action.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Motion, the passion nature, know thou, is the source of attachment and thirst for life, O Kaunteya, that bindeth the dweller in the body by the attachment to action.(7)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Mobility, the passion-nature, know thou, is the source of attachment and thirst for life, O Kaunteya, that bindeth the dweller in the body by the attachment to action.(7)
+
+**रजः** mobility; **रागात्मकं=रागः आत्मा यस्य तत्** desire, self, whore, it; **विद्धि** know; **तृष्णासंगसमुद्भवम्=तृष्णा च आसंगःच तयोः समुद्भवः यस्मात् तत्** thirst, and attachment, and, from them (two), the source, from which, that; **तत्** that; **निबध्नाति** binds;
+
+**कौंतेय** O Kaunteya; **कर्मसंगेन=कर्मणः संगेन** of action, by the attachment; **देहिनं** the embodied.
 </details>

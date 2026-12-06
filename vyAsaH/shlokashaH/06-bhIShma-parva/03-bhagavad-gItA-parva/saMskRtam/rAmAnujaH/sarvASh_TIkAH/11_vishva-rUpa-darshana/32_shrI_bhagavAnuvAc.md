@@ -68,6 +68,10 @@ Therefore, by My will, even without you, namely, even without your effort, all t
 <details><summary>Govindacharya</summary>
 
 ‘I am Time, the world-Effacer, come to do the work of destroying the worlds. Even without thee, none of the warriors in the hostile ranks shall be.’
+
+‘It is to put thee in mind that no effort on thy part is expected to put an end to this world of kings,—those, to commence with, that are ranged in Dhṛitarāshtra’s faction—, but I, am prepared to do this even before thee; and to remind thee of this is the assumption by Me of this terrific Form.’ The Blessed Lord continued:
+
+Kāla is derived from the root Kalayati=gaṇayati=to count or calculate. I am the Time which reckons when the life-time of Dhṛitarāshtra is going to expire, and similarly of other royal dignitaries. I am now manifest in this Awful Form in order to complete the work of their destruction, and (know) I am engaged in that work directly. By My mere fiat—no waiting for thy help—the Dhārtarāshtras, and other warriors ranged in opposition to thee shall meet ruin.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -463,4 +467,9 @@ also means mere presence of Krishna in front of them is enough to destroy them.
 उद्यमविस्तर: (वि.पु. 5-22-15). For one who does creation and dissolution of entire world by mere  
 
 willing, how much effort is needed to destroy the enemies after all? It is very very meager is the bhaava. So the basic thing is that Arjuna has to do his duty which is engaging in dharma yuddha. He has been given the ‘individual freedom’ for acting thus. But he alone, even if he acts, cannot achieve it without Bhagavan’s grace. So individual freedom and divine grace are both there. Bhagavan gives freedom to beings to act as per shastra. Every being knows that they are doing something right or wrong and have to decide themselves what to do. Bhagavan helps that to be taken to completion. Here Bhagavan is telling Arjuna that HE sankalpa is already there and Arjuna has to do his duty of engaging in war. Even if Arjuna is not there, the time of all those warriors has come to an end and they cannot live one second beyond what is Page 50 of 89 [[P51]] granted as Bhagavan’s calculcations never go wrong. This will also be explained more in further slokas.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(here, Kaala: - Time, means the Supreme Lord Sri-Krishna, who calculates the end of life of all created beings. This most famous verse was quoted by Robert Oppenheimer, often called as the father of the Atomic Weapon. He was the wartime Head of the Los-Alamos Laboratory, and also one of the Principal Scientists of the Manhattan project, to develop a Nuclear-weapon, to put an end to World-War II. It was on July 16, 1945, the first Nuclear weapon was detonated at Trinity test-site in New-Mexico, USA, and Dr.Oppenheimer quoted this most famous verse from Bhagavad-Gita, after the successful first Test-Explosion of a Nuclear Weapon).
 </details>

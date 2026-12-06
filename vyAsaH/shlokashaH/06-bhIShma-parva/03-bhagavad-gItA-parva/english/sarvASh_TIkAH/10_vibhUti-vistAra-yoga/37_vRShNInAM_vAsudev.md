@@ -35,9 +35,37 @@ title = "37 वृष्णीनां वासुदेवोऽस्मि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of the Vrishnis I am Vāsudeva, of the Pāṇḍavas I am Dhananjaya (Arjuna), of sages I am Vyāsa, of seers I am the seer Ushanas.
+
+Of Vrishnis etc. I am Vāsudeva, who am now instructing you; yourself, Dhananjaya, are My glory; of sages, of those who contemplate on the meaning of the Vedas, I am Vedavyāsa (who classified the Vedas); of seers, of the omniscient, I am the seer named Ushanas, i.e., Shukra (the preceptor of the Asuras or demons).
 </details>
 
 <details><summary>Telang</summary>
 
 I am Vâsudeva among the descendants of Vrishni, and Arguna among the Pândavas. Among sages also, I am Vyâsa; and among the discerning ones, I am the discerning Usanas.
+</details>
+
+<details><summary>Ganguli</summary>
+
+I am Vasudeva among the Vrishnis, I am Dhananjaya among the sons of Pandu. I am even Vyasa among the ascetics, and Usanas among seers.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of the Vrishnis I am Vâsudeva; of the Pândavas, Dhananjaya; and also of the Munis I am Vyâsa; of the sages, Ushanas the sage.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Of the Vrishnis [^237]Vâsudeva am I; of the Pândavas[^237] Dhananjaya ; of the Sages [^239]also I am Vyâsa ; of poets Ushanâthe Bard.(37)
+
+[^237]: "* A family, or clan, among the Hindus."
+
+[^239]: "+ Munis."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Of the Vṛîṣhṇis Vâsudeva am I; of the Pâṇḍavas Dhanañjaya; of the Sages also I am Vyâsa; of poets Ushanâ the Bard. (37)
+
+**वृष्णीनां** of Vṛîṣhṇis; **वासुदेवः** Vâsudeva; **अस्मि** (I) am; **पांडवानां** Pâṇḍavas; **धनंजयः** Dhanañjaya; **मुनीनां** of munis; **अपि** also; **अहं** I; **व्यासः** Vyâsa; **कवीनाम्** of poets; **उशनाः** Ushaná; **कविः** the poet.
 </details>

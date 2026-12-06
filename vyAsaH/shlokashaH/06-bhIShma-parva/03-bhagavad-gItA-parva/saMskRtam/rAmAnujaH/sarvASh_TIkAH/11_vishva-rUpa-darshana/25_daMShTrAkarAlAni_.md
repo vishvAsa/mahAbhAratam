@@ -75,7 +75,23 @@ Arjuna's charioteer (Parthasarathi), thus showing that all the worlds depend upo
 
 <details><summary>Govindacharya</summary>
 
-'Beholding Thy Visages terrific with tushes, and flaming like the Fires of Time,footnote{The consuming Fires at cataclysmal periods.} I forget where I am, nor find comfort. Mercy, O God of gods! O Kosmos-Refuge!.'
+'Beholding Thy Visages terrific with tushes, and flaming like the Fires of Time,[^gov_v_11_25_1] I forget where I am, nor find comfort. Mercy, O God of gods! O Kosmos-Refuge!.'
+
+[^gov_v_11_25_1]: The consuming Fires at cataclysmal periods.
+
+Viewing Thy many a Visage, terrific like Time-flames,[^gov_11_25_1] waiting to consume, when the ends of Yugas come round, I fail to recognize directions, and I feel my happiness fled. O Habitat of the Kosmos! O, Supreme Lord of devas, of Brahmā and of Īśa too! deign to be kind, and let me return to my old nature's ways.[^gov_11_25_2]
+
+[^gov_11_25_1]: The consuming Fires at cataclysmal periods.
+
+[^gov_11_25_2]: That is, going back to his material condition with the usual physical eye-sight etc.
+
+In this manner did Pārtha's Charioteer[^gov_11_25_3] demonstrate to him how all the Universe rested on Him, lived from Him and functioned through Him. He will now prove to Pārtha (Arjuna), the destruction, He Himself, out of His Will, is going to bring on those who were seen siding with the party of Dhṛitarāshtra in the guise of kings, and of those belonging to Yudhishṭira,—possessed of Āsuric natures—so that (mother-) earth be rid of such burdens.
+
+[^gov_11_25_3]: Srī Krishṇa.
+
+Arjuna,—after having realized, with the spiritual eyes with which the Lord blessed Him, the Divine Powers of the Lord in His aspect as creating etc.,—now sees in the Lord, the all-Soul, with the self-same eyes, the event how all the hosts belonging to Dhṛitarāshtra meet their destruction,—though an event which has not actually yet happened.
+
+Arjuna continues:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -256,4 +272,11 @@ such powerful Gods as Chaturmukha Brahma and others are not able to see your ter
 
 And Arjuna praying to Lord as प्रसीद does not indicate that Bhagavan was angry with him. So  
 that is very well explained in bhashya as यथाहं प्रकृति गतो भवामि तथा कुरु.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”Looking at Your mouths, with fearful fangs, and looking like an all-consuming final destructive Cosmic-Fire, I am unable to find any directions or any happiness. Be merciful, O Supreme Lord of all the gods! O Supreme Abode of all the Universes!
+
+(The Supreme Lord Sriman-Narayana is glorified as the Lord of all gods - dheveSa, in all the SRuthi-s, like Manthra-Raaja-padha-sthothram composed by Lord Sankara in AhirbuDhnya-Samhitha as: “dhaasa bhuuthaa: swatha: sarve hy-aathmaana: Paramaathmana: - athoham-api the dhaasa: ithi mathvaa namaamy-aham“).
 </details>

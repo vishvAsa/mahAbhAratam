@@ -35,9 +35,47 @@ title = "08 शरीरं यदवाप्नोति"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 When the master (soul) acquires a body, he takes these (the six referred to above) from the one he leaves, even as the breeze carries odours from their seats, and attains (the new body).
+
+Drawing them (the senses) what does he do? That is being stated: When the master etc. When owing to the result of his actions the master, the owner of the body etc., acquires a fresh body, he takes these from the one he leaves, i.e., the previous body, and effectively attains another body. That whenever a body is taken the senses also come in, is shown by an example: Even as the breeze carries odours, blows taking with it the fine particles having odours, from their seats, viz., flowers etc., even so (the soul carries with it the senses, etc., i.e., the subtle body).
 </details>
 
 <details><summary>Telang</summary>
 
 Whenever the ruler (of the bodily frame) obtains or quits a body, he goes taking these (with him) as the wind (takes) perfumes from (their) seats.
+</details>
+
+<details><summary>Ganguli</summary>
+
+When the sovereign (of this bodily frame) assumeth or quitteth (a) body, it departeth taking away these, like the wind (taking away) perfumes from their seats.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+When the Lord obtains a body and when He leaves it, He takes these and goes, as the wind takes the scents from their seats (the flowers).
+
+> *Note:* Lord: Jiva spoken of in the preceding Sloka.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(15.8–11)*
+
+No longer grow at mercy of what breeze  
+Of summer pleasure stirs the sleeping trees,  
+What blast of tempest tears them, bough and stem:  
+To the eternal world pass such as these!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+When the Lord acquireth a body and when He abandoneth it, He seizeth these[^301]and goeth with them, as the wind takes fragrances from their retreats.(8)
+
+[^301]: "The senses and the mind."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+When the Lord acquireth a body and when He abandoneth it, He seizeth these and goeth with them, as the wind takes fragrances from their retreats. (8)
+
+**शरीरं** a body; **यत्** which **अवाप्नोति** obtains; **यत्** which; **च** and; **अपि** also; **उत्क्रामति** passes beyond; **ईश्वरः** the Lord; **गृहीत्वा** having seized **एतानि** these; **संयाति** goes; **वायुः** wind; **गंधान्** fragrances; इव like **आशयात्** from retreat.
 </details>

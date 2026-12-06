@@ -57,6 +57,8 @@ Assume that shape in place of what You have now revealed with thousand arms and 
 <details><summary>Govindacharya</summary>
 
 'Fain would I see Thee in that four-armed Form, O many-Armed! Be Thou, O Kosmic Form! That, with crown and club and discus in the hand.'
+
+That same old Form do I wish to see,—the Form with diadem, mace and wheel borne by Thee in Thine hands,—the Form with four arms. Assume that old Form of four arms, O (now) many-Armed! O (now) Universal Form!
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -241,4 +243,11 @@ The doubt ‘how can one who possesses thousand arms and stomachs be with four a
 answered as इदानीम् – now, at present. So there is time difference. The form with thousand arms  
 
 was earlier, with four arms is now.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Lord with a Thousand-hands! O Lord of Universal Form! (one who also has all the innumerable Universes as His Divine Body) I would like to see You, as ever-before, with a Crown (Kiriitam), with the Mace (Gadha - Kaumodhaki) and with the SudharSana Chakra in your hands. Please be kind to me and assume that four-handed form again.
+
+(Long before, Arjuna has already seen this Four-Handed form of Bhagavaan Sri-Krishna, with SudharSana-Chakra in His hands, during the Raajasuuya-yaaga of YuDhishtira, when the Supreme Lord Sri-Krishna did SudharSana-Chakra-Prayogam to kill SiSupaala and Dhanthavakra).
 </details>

@@ -35,9 +35,46 @@ title = "06 तत्र सत्त्वम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of these, Sattva on account of its stainlessness is luminous and free from evil; it binds (the embodied self) by attachment to happiness and by attachment to knowledge, O sinless one (Arjuna).
+
+Of these the characteristics of Sattva and the manner in which it binds are being stated: Of these, etc. Of these Gunas, Sattva on account of its stainlessness, transparency, is luminous, bright like a crystal, and free from evil, troubles, i.e., is serene. Hence, being serene, it binds by attachment to its product, happiness, and being luminous it binds by attachment to its product, knowledge, O sinless one. That is to say, it connects the mental states like, ‘I am happy’, ‘I am wise’, with the Kshetrajna (soul), which identifies itself with these states.
 </details>
 
 <details><summary>Telang</summary>
 
 Of these, goodness, which, in consequence of being untainted, is enlightening and free from (all) misery, binds the soul, O sinless one! with the bond of pleasure and the bond of knowledge.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of these Sattva, from its stainlessness luminous and free from evil, binds, O sinless one, by attachment to happiness, and by attachment to knowledge.
+
+> *Note:* Binds by attachment to happiness &c.: Binds the Self by the consciousness of happiness and knowledge in the shape of 'I am happy,' 'I am wise,' which belongs properly to the Kshetra, but which is associated with the Self, the Absolute Intelligence and Bliss, through Avidyâ.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(14.6–15)*
+
+Moreover, when a soul departeth, fixed  
+In Soothfastness, it goeth to the place-  
+Perfect and pure- of those that know all Truth.  
+If it departeth in set habitude  
+Of Impulse, it shall pass into the world  
+Of spirits tied to works; and, if it dies  
+In hardened Ignorance, that blinded soul  
+Is born anew in some unlighted womb.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Of these Harmonyfrom its stainlessness,
+
+luminous and healthy, bindeth by the attachment to bliss and the attachment to wisdom, O sinless one.(6)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Of these Harmony, from its stainlessness, luminous and healthy, bindeth by the attachment to bliss and the attachment to wisdom, O sinless one.(6)
+
+** तत्र** there; **सत्वं** harmony; **निर्मलत्वात्** from stainlessness; **प्रकाशकं** illuminating; **अनामयं** healthy; **सुखसंगेन=सुखस्य संगेन** pleasure, by the attachment; **बध्नाति** binds; **ज्ञानसंगेन=ज्ञानस्य संगेन** of wisdom, by the attachment; **च** and; **अनघ**Osinless one.
 </details>

@@ -35,4 +35,38 @@ title = "02 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Renunciation and the performance of (selfless) action both lead to Liberation; but of the two the performance of (selfless) action is superior to the renunciation of action.
+
+The Blessed Lord said :
+
+The answer to it is being stated: The Blessed Lord said: Renunciation etc. This is the purport: I do not prescribe the way of action for the knower of the truth of the Self, which is known (only) through the Vedanta (texts), in which case it might contradict the renunciation of action taught earlier (for such a person); but I tell you, who think the body to be the Self, to take to the Yoga of (selfless) action, which is a means to the knowledge of the supreme Self, by destroying this doubt caused by grief and delusion at the prospect of slaying the relations and so forth, with the sword of knowledge consisting in discrimination between the body and the Self. When, however, knowledge is attained by a person whe has become pure-minded through the practice of selfless action, for the maturity of that knowledge the renunciation of action has been taught as an accessory to the way of knowledge. Such being the case, since option is not possible between two faiths one of which is subsidiary to the other, the chief one, both renunciation and the performance of (selfless) action lead to Liberation only when practised by the same person according to the different stages of spiritual unfoldment. But, yet, of the two the performance of (selfless) action is superior to the renunciation of action.
+</details>
+
+<details><summary>Ganguli</summary>
+
+"The Holy One said--'Both abandonment of actions and application to actions lead to emancipation. But of these, application to action is superior to abandonment. He should always be known to be an ascetic who hath no aversion nor desire.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: Both renunciation and performance of action lead to freedom: of these, performance of action is superior to the renunciation of action.
+
+> *Note:* Performance of action—is superior to mere renunciation (i.e., unaccompanied with knowledge) in the case of the novice in the path of spirituality. See the 6th sloka of this chapter.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+Renunciation and yoga by action both lead to the highest bliss; of the two, yoga by action is verily better than renunciation of action.(2)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:**
+
+Renunciation and yoga by action both lead to the highest bliss; of the two, yoga by action is verily better than renunciation of action. (2)
+
+**संन्यासः** renunciation; **कर्मयोगः** action-yoga; **च** and; **निःश्रेयसकरौ** (two) highest-happiness-makers; **उभौ** both;**तयोः**of these two; **तु** indeed; **कर्मसंन्यासात् = कर्मणः संन्यासात्**
+
+of action, than renunciation; **कर्मयोगः** action-yoga; **विशिष्यते** excels.
 </details>

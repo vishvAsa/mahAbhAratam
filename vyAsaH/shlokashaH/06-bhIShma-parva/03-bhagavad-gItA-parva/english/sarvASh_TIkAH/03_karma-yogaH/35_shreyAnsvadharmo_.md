@@ -35,9 +35,34 @@ title = "35 श्रेयान्स्वधर्मो विगुणः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Better is one's own duty, though defective, than another's duty well performed. Death in one's own duty is better; the duty of another is fraught with fear.
+
+Thus it has been said that a person should engage himself in his duty, giving up his normal nature which is akin to that of animals etc. Hence he might like to take up the duty of another because his own duty—war, for example—is of a harmful nature and difficult to accomplish, while that of the other, such as non-violence, is easy to perform and both are equally duties. To such a person it is being replied: Better etc. Though defective in some respects, one's own duty is better, superior, as compared with another's duty well performed, though accomplished in all its details. The reason thereof being: For one engaged in one's own duty like war etc., even death is better, for it leads to heaven etc. But the duty of another is fraught with fear for oneself; for, being prohibited, it leads to hell.[^sr1]
+
+[^sr1]: The point is this: Though we may perform another's duty perfectly in all its details from an external point of view, yet the mental outlook necessary for its performance not being there, we would only be leading a hypocritical life, which is very detrimental to the manifestation of the potentialities of the soul.
 </details>
 
 <details><summary>Telang</summary>
 
 One's own duty, though defective, is better than another's duty well performed. Death in (performing) one's own duty is preferable; the (performance of the) duty of others is dangerous.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Better is one's own Dharma, (though) imperfect, than the Dharma of another well-performed. Better is death in one's own Dharma: the Dharma of another is fraught with fear.
+
+> *Note:* The implication is that Arjuna's thought of desisting from fight and going in for the calm and peaceful life of the Brahman is promoted by man's natural desire to shun what is disagreeable and embrace what is agreeable to the senses. He should on no account yield to this weakness.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Better one's own duty[^91]though destitute of merit, than the duty[^91] of another, well discharged. Better death in the discharge of one's own duty ;\* the duty\* of another is full of danger.(35)
+
+[^91]: "* Dharma,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Better one's own duty, though destitute of merit, than the duty of another well-discharged. Better death in the discharge of one's own duty; the duty of another is full of danger. (35)
+
+**श्रेयान्** better; **स्वधर्मः** own duty; **विगुणः** without (good) quality; **परधर्मात्** = **परस्य धर्मात्** of another, than the duty; **स्वनुष्ठितात्** (than) well done; **स्वधर्मे** in own duty; **निधनं** death **श्रेयः** better; **परधर्मः** another's duty; **भयावहः** fear bringing.
 </details>

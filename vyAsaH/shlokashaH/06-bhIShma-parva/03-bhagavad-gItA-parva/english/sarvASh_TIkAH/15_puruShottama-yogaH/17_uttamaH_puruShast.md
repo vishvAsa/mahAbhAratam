@@ -35,9 +35,37 @@ title = "17 उत्तमः पुरुषस्त्वन्यः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Different from these is the supreme Being known as the supreme Self (Paramātman), the immutable Lord, who having entered the three worlds sustains them.
+
+The purpose for which the two (persons) were described is being stated: Different etc. Different from, other than, these, the perishable and imperishable beings, is the supreme Being. The difference is being pointed out: He is known as, described by Sruti texts as, Parama or supreme and also Ātman or Self. As the Self He is different from the inert perishable being, and being supreme, He is different from the imperishable being, the conscious principle (the individual soul) that is the experiencer. His being the supreme Self is pointed out: The immutable Lord etc. The Lord, the Ruler, who is immutable, changeless all the while, and who having entered the three worlds, i.e., the whole universe, sustains, maintains, them.
 </details>
 
 <details><summary>Telang</summary>
 
 But the being supreme is yet another, called the highest self, who as the inexhaustible lord, pervading the three worlds, supports (them).
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(15.17–18)*
+
+But there is another, the Supreme Being, called Paramatman, who was the Eternal Lord, pervading the three worlds, sustaineth (them) (and) since I transcend the mutable, and am higher than even the immutable; for this I am celebrated in the world (among men) and in the Veda as Purushottama (the Highest Being).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But (there is) another, the Supreme Purusha, called the Highest Self, the immutable Lord, who pervading the three worlds, sustains them.
+
+> *Note:* Another: quite distinct from the two.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+** **The highest Energy[^306]is verily Another, declared as the Supreme SELF, He who, pervading all, sustaineth the three worlds, the indestructible Lord.(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The highest energy is verily Another, declared as the supreme SELF, He, who pervading all, sustaineth the three worlds, the indestructible Lord.(17)
+
+**उत्तमः** the highest; **पुरुषः** spirit; **तु** indeed; **अन्यः** another; **परमात्मा** highest Self; **इति** thus; **उदाहृतः** called; **यः** who; **लोकत्रयम्** triple world **आविश्य** having entered; **बिभर्ति** sustains; **अव्ययः** the imperishable; **ईश्वरः** Lord.
 </details>

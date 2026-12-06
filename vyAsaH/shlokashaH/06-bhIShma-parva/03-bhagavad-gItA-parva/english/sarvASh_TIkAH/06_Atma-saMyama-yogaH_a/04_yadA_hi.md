@@ -39,9 +39,32 @@ And whatever he wills; that he does.
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 When one habitually renounces all desires and is no more attached either to sense-objects or to actions, then one is said to have attained to Yoga.
+
+What is this person like, who has attained to the Yoga (of knowledge)—for whom inaction is prescribed as a means? That is being stated: When one etc. When one is no more attached either to sense-objects like sound which are enjoyed by the senses, or to actions which are means to them, the reason for that being that he is one who habitually renounces, gives up, all desires for objects of enjoyment and action, which desires are the root cause of all attachment—then one is said to have attained to Yoga.
 </details>
 
 <details><summary>Telang</summary>
 
 When one does not attach oneself to objects of sense, nor to action, renouncing all fancies, then is one said to have risen to devotion.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Verily, when there is no attachment, either to sense-objects, or to actions, having renounced all Sankalpas, then is one said to have attained concentration.
+
+> *Note:* Attained concentration: Yogârudha.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+When a man feeleth no attachment either for the objects of sense or for actions, renouncing the formative will[^128]then, he is said to be enthroned in yoga.(4)
+
+[^128]: "Sankalpa."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+When a man feeleth no attachment either for the objects of sense or for actions, renouncing the formative will, then he is said to be enthroned in yoga.(4)
+
+**यदा** when; **हि**indeed; **न** not; **इंद्रियार्थेषु** of the sense-objects; **न** not; **कर्मसु** in actions; **अनुषज्जते** is attached; **सर्वसंकल्पसंन्यासी=सर्वेषां संकल्पानां संन्यासी** of all, of wishings, renouncer; **योगारूढः=योगं आरूढः** to yoga, attained; **तदा** then; **उच्यते** is called.
 </details>

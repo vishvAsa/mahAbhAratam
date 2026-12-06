@@ -87,5 +87,20 @@ Because of the immortality of the selves and the natural destructibility of the 
 
 <details><summary>Govindacharya</summary>
 
-That boldfootnote{Bold means sagacious, wise.} man, O man-chief! who looks on pain as equal with pleasure, and whom, these ('colds and heats') cannot molest, is verily made for immortalityfootnote{Such a man of trained will is 'dear to me,' says Kṛishṇa (Vide XII-18-19.)}!
+That bold[^gov_v_2_15_1] man, O man-chief! who looks on pain as equal with pleasure, and whom, these ('colds and heats') cannot molest, is verily made for immortality[^gov_v_2_15_2]!
+
+[^gov_v_2_15_1]: Bold means sagacious, wise.
+
+[^gov_v_2_15_2]: Such a man of trained will is 'dear to me,' says Kṛishṇa (Vide XII-18-19.)
+
+Be it mild or acute, no arrow-hits can torment a person of courage,—one who is able to look upon an inevitable pain as equal to pleasure. That is the person to whom the discharge of duties, incumbent on his status (caste, occupation &c.) in society,—such as engaging in war (for a Kshatriya)—without anticipating any benefits therefrom—paves the way to immortality. Such a person wins immortality, Arjuna!, not thou who canst not suffer pain. That conduct (or character) i. e. bearing (up, or patient suffering without complaint) is a necessary sign of the eternality of ātmās (souls).
+
+Whether it be the eternality of ātmās, or the decaying character of the bodies that is regarded, it has been shown by verse: viz: 'The wise, grieve not either as respects bodies, or as respects ātmās, &c.', (Bh: Gī: ii-11), that no cause, in any case, exists for regret.
+
+This subject will now be expanded :—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Chief among all men! (Arjuna) That great person, whom these things (hot, cold, pain and pleasure etc..,) do not affect, and to whom happiness and distress are the same, that steadfast person alone is worthy of immortality (to attain Salvation - Liberation from the endless and repeated cycles of Births-&-Deaths).
 </details>

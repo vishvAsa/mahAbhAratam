@@ -264,7 +264,19 @@ The explanation as to how creatures have the two aspects, the field and the Know
 
 <details><summary>Mahadeva Sastri</summary>
 
-Know thou that Prakriti as well as Purusha are both beginningless; and know thou also that all forms and qualities are born of Prakriti.
+Thus the Kshetra, as well as knowledge and the Knowable, have been briefly set forth. My devotee, on knowing this, is fitted for My state.
+
+Now, with a view to cheer up Arjuna who seemed dejected at the thought of the knowledge (of Brahman) being very difficult of attainment, the Lord says: Knowledge, such as humility (xiii. 7-11); the Knowable, as described in xiii. 12-17; and the same thing, viz., the Knowable, which, when known, forms the fruit of knowledge and is therefore said to be the Goal of knowledge, and which as a thing to be known forms the Knowable: these three (knowledge, the Knowable, and the Goal of knowledge) are implanted pre-eminently in the heart (buddhi) of every living being; it is indeed there that the three are distinctly manifested.
+
+Here follows the verse which concludes the subject just treated of:
+
+Thus the Kshetra, described above (xiii-5-6), beginning with the ‘Great elements’ and ending with ‘firmness;’ knowledge, comprising the attributes which have been enumerated, beginning with ‘humility’ and ending with ‘perception of the end of the knowledge of truth' (xiii. 7-11); and the Knowable, described in xiii -12-17;—these have been set forth in brief.
+
+Such, indeed, is the whole doctrine, the doctrine of the Vedas and the doctrine of the Gîtá, taught in brief.
+
+(Question) :—Who is fit to attain this right knowledge?
+
+(Answer) :—He who is devoted to Me, who regards Me—Vâsudeva, the Supreme Lord, the Omniscient, the Supreme Guru—as the Self (Soul, Essence) of everything, i. e., he who is possessed (as it were) with the idea that all that he sees or hears or touches is nothing but the Lord, Vâsudeva. Thus devoted to Me, and having attained the right knowledge described above, he is fit to attain to My state, i. e., he attains moksha.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -304,4 +316,25 @@ Know thou that Prakriti as well as Purusha are both beginningless; and know thou
 सप्तमाध्याये परमेश्वरसंबन्धिन्य-परा परेति क्षेत्र-क्षेत्रज्ञ–स्वरूपिणी द्वे प्रकृती उपन्यस् ते, ताभ्याम् एव हीश्वरस्येश्वरत्वम् ‘एतद्योनीनि भूतानि’ इति प्रकृति-द्वययोनित्वम् उक्तम् ।  
 तत्-प्रकृति-द्वयस्य स्वाज्ञान-कालम् आरभ्य  
 स्वज्ञानावधिस्थायित्वेनानादित्वमाचष्टे—प्रकृतिमिति पञ्चभिः—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-यथोक्तार्थोपसंहारार्थोऽयं श्लोक आरभ्यते-इति क्षेत्रमिति । व्याख्या-इति-एवम्, क्षेत्रं महाभूतादि धृत्यन्तम्, तथा ज्ञानममानित्वादि तत्त्वज्ञानार्थदर्शनपर्यन्तम् ज्ञानसाधनजातम् ज्ञेयं च ऽज्ञेयं यत् तत्प्रवक्ष्यामिऽ इत्यादि ऽतमसः परमुच्यतेऽ इत्येवमन्तम्, समासतः संक्षेपतः, उक्तं-कथितम् । "अस्मिन् सम्यग्दर्शने कोऽधिक्रियते इति उच्यते-मद्भक्तःमयि-ईश्वरे सर्वज्ञे परमगुरौ वासुदेवे समर्पितसर्वात्मभावो ऽयत्पश्यामि, शृणोमि स्पृशामि वा तत् सर्वं भगवान् वासुदेव एवऽ इत्येवंग्रहाविष्टबुद्धिर्मद्भक्तः सः" (इति भाष्यार्थः) एतद् यथोक्तं सम्यग्दर्शनं विज्ञाय लब्ध्वा मद्भावाय मम भावो मद्भावः--परमात्मभावस्तस्मै उपपद्यते कल्पते मोक्षं गच्छतीत्यर्थः । तथा च श्रुतिः-ऽयस्य देवे परा भक्तिर्यथा देवे तथा गुरौ । तस्यैते कथिता ह्यर्थाः प्रकाशन्ते-महात्मनः ॥ऽ ( ) ऽब्रह्मवेद ब्रह्मैव भवतिऽ (मु.) इति च । ननु वक्तव्यान्तरे अवशिष्टे सति किमिति त्रितयमेव संक्षिप्योपसंहृतम् ? तत्राह भगवान् भाष्यकारः--ऽएतावान् सर्वो हि वेदार्थो गीतार्थश्चोपसंहृत्य उक्तःऽ इति । अवतरणम्-प्रकृतिमित्यादिवक्ष्यमाणं नाऽनन्तरपूर्वग्रन्थसंबन्धि, किन्तु व्यवहितपूर्वग्रन्थसम्बद्धं विद्यते । तथाहि सप्तमेऽध्याये ईश्वरस्य द्वे प्रकृती उपन्यस्ते पराऽपरे क्षेत्रक्षेत्रज्ञलक्षणे । ऽभूमिरापोऽनलो वायुःऽ इत्यादिना श्लोकेन (अपरेयमितस्त्वन्याम्) इत्यादिना च श्लोकेन । ततश्च ऽएतद्योनीनि भूतानिऽ इत्यनेन तयोः प्रकृत्योः सकलभूतयोनित्वमुक्तम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+इत्येवं क्षेत्रम् ऽमहाभूतानिऽ इत्यादि ऽचेतना धृतिःऽ इत्यन्तम्, तथा ज्ञानम् ऽअमानित्वम्ऽ इत्यादि ऽतत्त्वज्ञानार्थदर्शनम्ऽ इत्यन्तम्, ज्ञेयं च ऽअनादिमत्परम्ऽ इत्यादि ऽसर्वस्य हृदि धिष्ठितम्ऽ इत्यन्तं समासतः मंक्षेपेण मया तुभ्यमुक्तम्। एतावानेव हि सर्ववेदार्थो गीताशास्त्रार्थश्च; अत्र च मद्भक्त एवाधिकारीत्याह— मद्भक्त इति। एतच्च मद्भक्तो विज्ञाय मद्भावाय ब्रह्मत्वायोपपद्यते योग्यो भवति; ऽब्रह्म वेद ब्रहौव भवतिऽ ऽस एव तदभवत्ऽ इत्यादिश्रुतेरिति भावः ।  
+तदनेन ग्रन्थेन ऽतत्क्षेत्रं यच्च यादृक्चऽ इत्येतद्व्याख्यातम्। इदानीम् ऽयद्विकारि यतश्च यत्ऽ इत्येतत्साधेन व्याचष्टे—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+·संहरति । इति क्षेत्रमिति । इति अनेन प्रकारेण क्षेत्रं ऽ महाभूतानिऽ इत्यारभ्य ऽधृत्यंतंऽ शरीरं तथा ज्ञानं ऽअमानित्वादितत्त्वज्ञानार्थदर्शनांतंऽ ज्ञानसाधनं चेत्यपरं ज्ञेयं ऽअनादिमत्परं ब्रह्मऽ इत्यारभ्य ऽहृदि सर्वस्य विष्ठितंऽ इत्यंतं ज्ञानार्हं समासतः संक्षेपेण उक्तं कथितम् । मया इति शेषः। ततः किं इत्यत आह । मद्भक्तः मां अनन्यत्वेन भजतीति मद्भक्तः एतत् क्षेत्रादित्रयं विज्ञाय स्वरूपलक्षणया चेत्यपरं तटस्थलक्षणया ज्ञात्वा मद्भावाय मम भावः मद्भावः तस्मै मम स्वरूपभवनाय उपपद्यते योग्यो भवति । हेयत्वेन त्याज्यत्वेन क्षेत्रं ज्ञात्वा स्वरूपज्ञानेन प्रत्यग्ब्रह्मरूपेण अवतिष्ठति इत्यर्थः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+मद्भावाय मम भावायोपपद्यते मोक्षं गच्छति ।
 </details>

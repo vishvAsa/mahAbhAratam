@@ -81,6 +81,14 @@ The speakers are delighted by their own speech, because it is spontaneous, witho
 <details><summary>Govindacharya</summary>
 
 'Thoughts rivetted on Me, and life nestled in Me, do they (bhaktas) ever enlighten and entertain each other about Me. They are content and they are exultant.
+
+Macchittāḥ means: those who fix their thoughts on Me: Madgata-prāṇāḥ means: those whose life hangs on Me—, life which, without Me, would be extinct.
+
+They enlighten each other reciprocating their several 'experiences of my attributes; entertain each other with My Divine and delightful acts.
+
+They are content in that their mere conversation (about Me) carrying to them a sense of satisfaction, such that nothing more is wanted to complete it.
+
+They are exultant in that their very hearing (of Me) from others, causes in them a rapturous glow of love.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -322,4 +330,11 @@ other than Bhagavan. That is what is told here as अहं सर्वस्�
 बुधा: भावसमन्विता: ॥. So for such devotees भगवद्गुणानुसन्धान by way of telling about it or listening  
 
 to another - is most blissful is told here.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Some devotees live in complete contentment and eternal bliss, at all times, by focussing (fixing) their minds on Me (Bhagavaan Sri-Krishna). They keep their lives (PraaNa-s) completely centered on Me (having Bhagavaan Sri-Krishna only for the sustenance of their lives, and cannot imagine living a life without thinking of Me even for a moment). They inspire each other by speaking of Me always (about My KalyaaNa-GuNa-s). They take delight in exchanging their views on My Divine sportive activities (Liila-s) and both the listeners and the speakers rejoice in such narrations.
+
+(Bhagavaan Sri-Krishna is telling us in this verse, how we all should live in this material world. This is known as the post-SaraNaagathi code-of-conduct for all Prapanna-s, until the end of our lives in this material world. Death, which is the end for our lives here, is a beginning to our Divine life in Sri-VaikunTam. Let all of us follow this important post-Prapaththi way of living, as advised by our great Aachaarya-s, so that we all can attain that Sri-VaikunTam as quickly as possible - at the end of this life).
 </details>

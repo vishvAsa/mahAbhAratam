@@ -98,6 +98,16 @@ Sri Krsna declares that this knowledge, which will now be taught, is difficult t
 <details><summary>Govindacharya</summary>
 
 ‘That wisdom, with greater wisdom, I shall, in entirety, disclose to thee,—knowing which there shall remain naught else here to be known.’
+
+I shall exhaustively reveal to thee wisdom in general as well as greater wisdom, in all detail, concerning Me.
+
+Vijñāna=greater wisdom: is special or discriminating wisdom consisting in knowing Me as contradistinguished from all that is animate and inanimate,—inasmuch as I am the Opposite of evil,—inasmuch as I am the Master of Universal Estate, possessed as I am of the countless multitudes of Infinite Blessed Attributes. This is the greater or discriminating wisdom.
+
+Along with this, I shall reveal to thee jñāna, or wisdom concerning My (manifested or expressed) nature.
+
+Briefly, it is wisdom, knowing which there shall be no more of Me to be known.
+
+How difficult it is to arrive at the wisdom—which is going to be explained—is now mentioned:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -325,4 +335,13 @@ due to उभयलिङ्गत्व and उभयविभूतिवि�
 बहुना and concluded with the statement that ‘whatever is to be essentially known I will teach you  
 
 with all the attributes’.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I (Bhagavaan Sri-Krishna) will teach you completely, this knowledge (Jnaana), along with that special knowledge that makes it very distinguished (Vijnaana). Knowing this Jnaana and Vijnaana about Me, there will be nothing that remains to be known by you.
+
+(JNAANA: knowledge about the essential and determining attributes that must be known to realize what determines Sri-Krishna as Bhagavaan – the Swaruupa-Niruupaka-Dharma-s – the five determining characteristics that makes Bhagavaan Sri-Krishna (Sriman-Narayana), the Parama-Purusha: Sathyathva: no change in His natural & essential svaruupa & svabhaava; Jnaanathva: Self-Effulgence with knowledge of everything in all Universes; Ananthathva: free from limitations of space, time & form (their extensions); Aanandhathva: abode of unlimited Bliss (beyond grasp of mind & words); and Amalathva: only one without any imperfections (and no one else).
+
+VIJNAANA: Knowledge of Bhagavaan Sri-Krishna, that distinguishes Him from all other animate and inanimate objects - Chith and Achith – Souls and PrakRuthi – be they gods, humans, animals or trees or the elements. After knowing the essential nature of the Supreme Lord Sriman-Narayana, based on Swaruupa-Niruupaka-Dharmas like Sathyathva, Jnanathva, Ananthathva, Aanandhathva and Amalathva, the Niruupitha-Swaruupa- ViSeshaNas – the post determination attributes - like Dhaya, Vaatsalya, KaaruNya, SauSiilya, Audhaarya, MaaDhurya, Gaambhiirya, chaathurya, Saurya, Dhairya, Paraakrama, etc…, )
 </details>

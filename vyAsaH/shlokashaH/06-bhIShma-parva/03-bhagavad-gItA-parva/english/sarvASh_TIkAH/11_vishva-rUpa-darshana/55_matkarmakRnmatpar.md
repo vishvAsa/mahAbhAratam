@@ -35,9 +35,38 @@ title = "55 मत्कर्मकृन्मत्परमो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who works for Me, has Me for the supreme goal, is devoted to Me, and non-attached, and bears no hatred towards any creature, he attains to Me, O Pāṇḍava.
+
+Now hear the supreme secret, the essence of all Scriptures. That is stated: He who works etc. He who works for Me, he who has Me for the supreme goal, he who is devoted to Me and non-attached to sons etc., and who bears no hatred towards any creature—such a person as this attains to Me and not any one else.
+
+Thus the Lord showed to His devotee the universal form which is very difficult even for the gods to see or with millions of penances and sacrifices.
 </details>
 
 <details><summary>Telang</summary>
 
 He who performs acts for (propitiating) me, to whom I am the highest (object), who is my devotee, who is free from attachment, and who has no enmity towards any being, he, O son of Pându! comes to me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who does work for Me alone and has Me for his goal, is devoted to Me, is freed from attachment, and bears enmity towards no creature—he entereth into Me, O Pândava.
+
+> *Note:* Does work for Me alone: Serves Me alone in all forms and manner of ways, with his whole heart and soul, and thus does not become attached to them.
+
+*The end of the eleventh chapter designated, The Vision of the Universal Form.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who doeth actions for Me, whose supreme good I am, My devotee, freed from attachment without hatred of any being, he cometh unto Me, O Pândava. (55)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who doeth actions for Me, whose supreme good I am, My devotee, freed from attachment, without hatred of any being, he cometh unto Me, O Pâṇḍava. (55)
+
+**मत्कर्मकृत् = मम कर्म करोति इति** my work, does, this; **मत्परमः= अहं परमः यस्य सः** I, the supreme, whose, he; **मद्भक्तः= मम भक्तः** my devotee; **संगवर्जितः = संगेन वर्जितः** by attachment, abandoned; **निर्वैरः** without enmity; **सर्वभूतेषु** among all creatures;
+
+**यः** who; **सः** he; **मां** to me; **एति** goes; **पांडव** O Pâṇḍava.
+
+**
 </details>

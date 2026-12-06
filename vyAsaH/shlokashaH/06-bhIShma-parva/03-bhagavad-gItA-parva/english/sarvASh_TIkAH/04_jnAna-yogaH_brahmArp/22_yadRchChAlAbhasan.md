@@ -35,9 +35,28 @@ title = "22 यदृच्छालाभसन्तुष्टो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Contented with what chance brings, transcending the pair of opposites, free from jealousy, and unperturbed in success and failure, he is not bound even though performing actions.
+
+Further, Contented etc. Contented with what chance brings, what comes of it own accord unsought, transcending, going beyond, the pairs of opposites, heat and cold etc; that is to say, one who is able to endure them. Free from jealousy, grudge. Who is unperturbed, free from joy or despondency, in the success or failure of even chance bringing anything (i.e., whether chance brings anything or not). Such a person, even though performing actions, those prescribed by the Scriptures for the first or second stages according as he is an aspirant after knowledge or one who has attained knowledge, or natural actions, is not bound.
 </details>
 
 <details><summary>Telang</summary>
 
 Satisfied with earnings coming spontaneously, rising above the pairs of opposites, free from all animosity, and equable on success or ill-success, he is not fettered down, even though he performs (actions).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Content with what comes to him without effort, unaffected by the pairs of opposites, free from envy, even-minded in success and failure, though acting, he is not bound.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Content with whatsoever he obtaineth without effort, free from the pairs of opposites, without envy, balanced in success and failure, though acting.he is not bound.(22)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Content with whatsoever he obtaineth without effort, free from the pairs of opposites, without envy, balanced in success and failure, though acting he is not bound. (22)
+
+**यदृच्छालाभसंतुष्टः = यदृच्छया लाभेन संतुष्टः** by chance, with gain, contented; **द्वंद्वातीतः = द्वंद्वंअतीतः** the pairs, gone beyond; **विमत्सरः** un-envious; **समः** equal; **सिद्धौ** in success; **असिद्धौ** in non-success; **च** and; **कृत्वा** having done; **अपि** even; **न** not **निबद्ध्यते** is bound.
 </details>

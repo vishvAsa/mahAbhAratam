@@ -80,7 +80,15 @@ Then, the lower state, not far below it, of one established in firm wisdom, is d
 
 <details><summary>Govindacharya</summary>
 
-'Then is he called 'sthita-prajñaḥ,' Pārtha! when he shall have fully discarded all desires rooted in the heart, and when his mind shall have become solely Ātmā-satisfied.'footnote{This stage is called Vaṣīkāra-Samjñā.}
+'Then is he called 'sthita-prajñaḥ,' Pārtha! when he shall have fully discarded all desires rooted in the heart, and when his mind shall have become solely Ātmā-satisfied.'[^gov_v_2_55_1]
+
+[^gov_v_2_55_1]: This stage is called Vaṣīkāra-Samjñā.
+
+Whereas, when the peculiar occupation (of the Adept) is described, his character becomes known, therefore that occupation is described. By his mind (ātmanā), being made to fully occupy itself with (thoughts of) ātmā (soul) alone, he is said to be 'ātmā-satisfied.' When with mind so occupied (or absorbed), other desires abiding therein are thoroughly banished, then is he called 'sthita-prajñaḥ' (will-concentrated or wisdom-ripe).
+
+This is the ultimate stage (or climax) of wisdom-culture. (vide: Foot-notes 1, 2, 3, and 4, pp: 74 and 75).
+
+After this, the next lower stage—or intermediate stage—of the wisdom-culturer (or will-practicer) is defined;—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -205,4 +213,9 @@ and hence it is told in Bhashya as ज्ञाननिष्ठाकाष्
 as ‘दृष्टानुश्रविकविषयवितृष्णस्य वशीकारसंज्ञा वैराग्यम्’ (पा.सू.1-16). For one who is  
 disinterested in all the ऐहिक-आमुष्मिकफलs and has सवासनरागतयाग in those  
 fruits – this is called वशीकारसंज्ञा.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “O PaarTha! (Arjuna, PruTha’s son) When a person renounces all desires originating in the mind, when he is satisfied in his own Self, he is said to be a person of firm wisdom, well established in a transcendental state“ (this is the highest stage of attaining spiritual perfection).
 </details>

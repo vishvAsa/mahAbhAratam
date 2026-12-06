@@ -163,6 +163,28 @@ I reciprocate this love infinitely.
 <details><summary>Govindacharya</summary>
 
 'Of these, the jñānī is distinguished, as the ever-united and single-loving. Very dear indeed am I to the jñānī; he also is dear to Me.'
+
+Of these four classes, the jñānī or the God-lover is the most distinguished, for he is, nitya-yuktaḥ and eka-bhaktiḥ.
+
+Nitya-yuktaḥ=ever-united, i.e., ever-united to Me, by reason of My being his sole Goal. Others establish relations with Me only so long as their objects of desire are gained [or classes (1), (2), (3), verse 16, ante].
+
+Eka-bhaktiḥ=single-loving, i.e., I am to the jñānī, his exclusively single Object of love; to the others, their love for Me has but the motive of gaining their several objects of desire, using Me as but the means by which to gain them. Hence the jñāni is My Elect.
+
+And what is more?:—
+
+To the jñāni, I am the Object of his most passionate love. Atyartha=most, means beyond description or beyond utterance or expression.[^gov_7_17_1] The jñani's love for Me is so deep and abundant,—so it is meant—that even for Me, the Omniscient and Omnipotent, it is difficult to fathom.
+
+[^gov_7_17_1]: Cp: the striking parallel to Bhakti in the words of St: Augustine: "Quid est credere in Deum? credendo amare, credendo diligere, credendo in eum ire, et ejus membris incorporari." Meaning: what is to believe in God? Believing is loving (with passionate warmth=the love of emotion); Believing is loving (with reasoned attachment=the love of esteem): Believing is to pass in to Him, to be incorporated with his members,
+
+His love (for Me) can have no limits assigned to it, as in the case of Prahlāda,—the pre-eminent among the jñānis,—of whom it is said:—
+
+‘Though bitten by huge snakes, he did not know (or feel) he had a body; so much was his mind devotionally immersed in Kṛishṇa; so transported by rapture induced by incessant recollections of Him?[^gov_7_17_2]
+
+[^gov_7_17_2]: Vishṇu-purāṇa: I-17-39. ‘Satvāsakta matiḥ Kṛishṇe dasyamāno mahoragaih, na vived-ātmano gātram tat-smṛity-āhlāda-samsthitaḥ’.
+
+He also[^gov_7_17_3] is similarly loved by Me.
+
+[^gov_7_17_3]: Also has here the force: ‘My love to him is cool compared with the warmth and intensity of his love to Me. Or, it is impossible, even for Me, to sufficiently reciprocate his love for Me.’
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -616,4 +638,11 @@ Absence of pain inspite of cause being present was due to excessive love of Lord
 auspicious qualities am dear to a ज्ञानि, in the same way such a ज्ञानि alone is most dear to ME –  
 
 is the bhaava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Of these four kinds of devotees, that person who is endowed with Knowledge, is always with Me (the Supreme Lord Sri-Krishna), with single minded devotion to Me Only, and he excels everyone else. I am exceedingly dear to him (who possesses this Supreme Knowledge to do SaraNaagathi to attain Me) and he too is overwhelmingly dear to Me (because that kind of a devotee surrendered to Lord Sri-Krishna, totally).
+
+(In this verse, the word “athyarTham” means “ that which cannot be expressed adequately by any number of words”, meaning – that even the Supreme Lord Sri-Krishna cannot adequately express how much He loves such devotees who have the correct Jnaana that the Supreme Lord Sri-Krishna is everything – the-All and end-All - the means, the goal and the end result are all Bhagavaan Sri-Krishna for them).
 </details>

@@ -149,7 +149,95 @@ In what manner are You to be known by these three groups who are self-controlled
 
 <details><summary>Govindacharya</summary>
 
-'O Purushottama!footnote{insight, for enlightenment. These can be grouped as Class B [nearly corresponding to jijñāsu]. Lastly there are the prayers that ask for nothing, that consist in contemplation and adoration of the Divine Perfection, in intense aspiration for union with God--the ecstasy of the mystic, the meditation of the sage, the soaring rapture of the saint. These we will call class C [corresponding to jñānī]. Vide notes 2, 3, 4 of P: 243; and 1 of P: 244.}, What is Tad-Brahma? What is Adhyātma? What is Karma? What again is that which was called Adhibhūta; and what is Adhidaiva?
+'O Purushottama![^gov_v_8_1_1], What is Tad-Brahma? What is Adhyātma? What is Karma? What again is that which was called Adhibhūta; and what is Adhidaiva?
+
+[^gov_v_8_1_1]: insight, for enlightenment. These can be grouped as Class B [nearly corresponding to jijñāsu]. Lastly there are the prayers that ask for nothing, that consist in contemplation and adoration of the Divine Perfection, in intense aspiration for union with God--the ecstasy of the mystic, the meditation of the sage, the soaring rapture of the saint. These we will call class C [corresponding to jñānī]. Vide notes 2, 3, 4 of P: 243; and 1 of P: 244.
+
+Īśvara (God) H + Chit (souls) G + Achit (matter) J
+
+(1) Śuddha-Satvam (Pure matter) | (2) Miśra-Satvam (Mixed matter) | (3) Satva-Śūnyam (Time) I
+
+X (1) Mahat | (2) Ahaṅkāra | (3) Manas | (4) Ether | (5) Air | (6) Fire | (7) Water | (8) Earth
+
+Sātvik.-Ahaṅkāra or Vaikārika : Organs of Perception. The Sense of-Hearing (Ear) Auditory. Touching (Skin) or Tactile. Seeing (Eye) or Optic. Tasting (Tongue) or Gustatory. Smelling (Nose) or Olfactory.
+
+Rājas-Ahaṅkāra or Taijasa : Manas = Inner Organ of Perception and Action. Organs of Action. Talking (Voice) or Vocal. Handling (Hands) or Prehensile. Walking (Feet) or Locomotive. Procreating (the Genital) or Urinary. Excreting (the Excretory) or Defecating.
+
+Tāmas-Ahaṅkāra or Bhūtādi : Ether + Sound or Incipient Audibility. Air + Touch or Incipient Tangibility. Fire + Form or Incipient Visibility. Water + Taste or Incipient Gustability. Earth + Smell or Incipient Olfaction. The Incipient may be called 'Meta-elements,' (or Tan-mātras)
+
+(A) The 8 Categories as mentioned in Bhagavad Gītā (VII-4) are the same as the 24 Categories as detailed in XIII-5 (Op : Cit :)
+
+(B) The 8 Categories are as numbered in the Horizontal column marked X
+
+(C) The 24 Catagories as enumerated by Sāṅkhya are :— 1.—Mūlaprakṛiti (Achit or Non-Ego). 2.—Mahat (K below). 3.—Ahaṅkāra, 4—8. The Five Elements : Ether &c. 9—13. The Five Organs of Sensation or Perception : Hearing &c. 14—18. The Five Organs of Action : Talking &c. 19—23. The Five Objects of Sense : Sound &c. 24. the Manas or the Inner Organ of Sensation (or Perception) and Action).
+
+(D) The 25th Category is Chit = Ātmā = Soul or the Ego).
+
+(E) The 26th Category is Īṣvara = Param-ātmā = God.
+
+(F) The Three Verities are the Ultimate Postulates which give the Complete Solution of the Universe. These divide out into Eight Categories, or 26 Categories according to the manner in which the Division is made.
+
+(G) The Sub-Categories of Chit (Soul) are : Chit (Soul or the Ego) | . . . . . | . . . . . | (1) Nitya (2) Mukta † (3) Baddha † (The Ever Free Souls) (The Freed Souls) (The Bound Souls). who become Freed.
+
+(H) The Sub-Categories of Īṣvara (God) are :— Īṣvara (God) * | . . . . . | . . . . . | . . . . . | (1) Para (2) Vyūha (3) Vibhava (4) Antaryāmitva (5) Archāvatāra.
+
+(I) The Sub-Categories of Satva-ṣūnya (Time) are :— Satva-ṣūnya (Time) | . . . . . | Infinite (meta-physical) Finite (physical) | . . . . . | . . . . . | Past Present Future.
+
+(J) Avyakta or Achit, (1) of (C) is Seed-Matter (mūla-prakṛiti). Homogeneous Substance, because the Guṇas (or attractive and repulsive Forces) are balanced.
+
+(K) Mahat or the 1st swelling from seed-matter, is the state of seed-matter like the seed swollen under ground. This is substance when the Guṇas are thrown into heterogeneity.
+
+(L) Ahaṅkāra or the further development from Mahat is the sprout-like matter or ‘individual’, translated as Egotism, and Kosmic Ideation, because Ahaṅkāra is the Substance, which is formed into a distinct Centre, separated from the rest of Mahat, for manifestation as an individual system, striking out into its own individual course and development.
+
+(M) Buddhi in the Microcosm (man) is the counterpart of Mahat of the Macrocosm, and Manas in the Microcosm, (man) is the counterpart of Ahaṅkāra of the Macrocosm.[^gov_8_1_1][^gov_8_1_2]
+
+[^gov_8_1_1]: Vide, note 1, p : 9 and note 3, p: 233.
+
+[^gov_8_1_2]: Vide, Bh : Gī : XV-16.
+
+‘What things, seekers (1) of wealth, (2) of soul-sight, (3) of God's feet,  
+‘Need know and choose; of their marks, th' Eighth Lecture doth treat.  
+Ṣrī Yogī S. Pārthasārathi Aiyangār.
+
+IN the Seventh Lecture, the following points were discoursed on, viz: the nature of Parabrahma,[^gov_8_1_3] Vāsudeva,[^gov_8_1_4]—man's Object of Worship, as being:—
+
+[^gov_8_1_3]: See note, 3 p : 8.
+
+[^gov_8_1_4]: See note, 2 p : 246 and note 2, p : 263
+
+(1) The Spiritual Sovereign (Ṣeshi)[^gov_8_1_5] of all entities, the Sentient and the in-Sentient; as, (2) The Cause (Causa Causorum); as,
+
+[^gov_8_1_5]: Spiritual Sovereignty is used to distinguish from mere limited terrestrial Sovereignty. Spiritual Sovereignty is God's, absolute and exercised over bodies as well as souls. The term Sovereignty is used to translate Ṣeshi. Ṣeshi means the Sovereign Lord, between Whom and man exists the indissoluble relation of Lord and liege expressed by the phrase 'ṣesha-ṣeshibhāva'. Man is God's 'deposit' whom God has in His power to dispose of in any manner He may please. Ṣeshitva is thus the absolute power of disposability vesting in God. 'Sovereign Absolute Disposing Master' would nearly convey the sense implied by the term Ṣeshi, but as introducing such long phrases at every place must be lumbersome, 'Sovereign' is considered enough. Cp: '...they which live should not henceforth live unto themselves, but unto Him which died for them. Cor: 5-15. 33
+
+(3) The Support (or Prop); as,
+
+(4) The Ultimate Referee of all language, used as the expression of ideas, which ordinarily relate either to His body or His mode,—the Referee being ultimately Himself, of whom are all things the body, or all things the modes; as,
+
+(5) The Governor (or Ruler); and as,
+
+(6) The Most Exalted and Supreme, by possession of the multitudinous Blessed Attributes (Omniscience etc)., etc.
+
+Then the Lecture went on to give the rationale' of why Brahm is screened from man, on account of the series of iniquitous deeds committed by him in the long past,—being addicted as he is to the delights which the body and the senses furnish, sated with the triple qualities of satva, rajas, and tamas;
+
+And how this screen (hiding Brahm) is removable by man, by, in faith and resignation, throwing himself on Bhagavān's protection (such trust and resignation resulting as the fruit of highly meritorious works being performed).
+
+And next, the Lecture showed how the differences of merit produced differences among the votaries (upāsakas=bhaktas), as,
+
+(1). Seekers of fortune etc., (aṣivaryārthī).[^gov_8_1_6]
+
+[^gov_8_1_6]: Cp: Annie Besant's Article on Power in the Theosophical Review, vol: XXI, P: 538 (1897-98): 'We find prayers that are petitions for definite worldly advantages, for the supply of physical needs—prayers for food, clothing, money, employment, success in business, recovery from illness etc. These we will group together as class A [nearly corresponding to aiṣvaryārthī]. Then we have prayers for help in moral and intellectual difficulties and for spiritual growth for the overcoming of temptations, for strength, for
+
+(2). Seekers of akshara, or aspirants for realizing the imperishable ātma (jignāsu).[^gov_8_1_7]
+
+[^gov_8_1_7]: Cp: Annie Besant's Article on Power in the Theosophical Review, vol: XXI, P: 538 (1897-98): 'We find prayers that are petitions for definite worldly advantages, for the supply of physical needs—prayers for food, clothing, money, employment, success in business, recovery from illness etc. These we will group together as class A [nearly corresponding to aiṣvaryārthī]. Then we have prayers for help in moral and intellectual difficulties and for spiritual growth for the overcoming of temptations, for strength, for
+
+(3). Seekers of God (jñāni)[^gov_8_1_8] And that, of all these aspirants, the God-aspirant was the most eminent, inasmuch as by his incessant devotedness to God and singleness of love for him, he became the object of God's warmest love; and that such a God-lover was very hard to find.
+
+[^gov_8_1_8]: Cp: Annie Besant's Article on Power in the Theosophical Review, vol: XXI, P: 538 (1897-98): 'We find prayers that are petitions for definite worldly advantages, for the supply of physical needs—prayers for food, clothing, money, employment, success in business, recovery from illness etc. These we will group together as class A [nearly corresponding to aiṣvaryārthī]. Then we have prayers for help in moral and intellectual difficulties and for spiritual growth for the overcoming of temptations, for strength, for
+
+After this, the Lecture concluded by making mention of several requisites of knowledge which those three classes of aspirants have to acquaint themselves with, and act in accordance therewith, (as Means to realize the several ideals of future felicity, which each class sets to itself).
+
+Queries Arjuna:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -331,4 +419,9 @@ Page 4 of 57
 equally to all three aspirants.
 
 What is told as नियतात्मभि: is also applicable to all three aspirants.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna asked: “O Purushoththama! (the Supreme Lord Sri-Krishna, the Lord of Chith and Achith– sentient Souls and the non-sentient matter - PrakRuthi) Who is that Brahman and what are ADhyaathma, Karma, ADhibhuutha and ADhidhaiva?
 </details>

@@ -80,7 +80,15 @@ Yoga is the meditation practised day by day at the time of Yoga practice in the 
 
 <details><summary>Govindacharya</summary>
 
-'With mind, unwandering elsewhere, and inured to meditation, Pārtha!footnote{See note 7, p 15.} one, by fervid recollection, goeth to Parama-purusha,footnote{See note 4, p 21.}-Divine.'
+'With mind, unwandering elsewhere, and inured to meditation, Pārtha![^gov_v_8_8_1] one, by fervid recollection, goeth to Parama-purusha,[^gov_v_8_8_2]-Divine.'
+
+[^gov_v_8_8_1]: See note 7, p 15.
+
+[^gov_v_8_8_2]: See note 4, p 21.
+
+By meditation, daily practised, the mind is to be fixed thereto and not permitted to wander away elsewhere. With the mind so trained, I am to be thought of at the time of death, as the Paramapurusha-Divine, and so on in the manner further explained (verses 9 and 10). So thought of, one reaches Me alone. In the manner that Ādibharata brought himself to be born like an animal, one, by force of the mode of meditation prescribed for him, will be born, possessed of fortune etc., comparable to even that of Mine.
+
+Abhyāsa is practice or training or habiting, or exercise of the mind to ruminate on the object of meditation, at all those other times also than that which is set apart for the performance of daily and occasional duties. Yoga is the particular mode of meditation which is prescribed to be practised at a fixed time set apart for every day.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -306,4 +314,11 @@ explained as यथोक्तलक्षणम् उपासनम् and t
 perception of the most dear form of Bhagavan.
 
 Sloka Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna) Train the mind with such constant practice, so that it will not be wavering onto anything else, and meditating on Me, the Supremely Divine Person (Bhagavaan Sri-Krishna), everyone will attain Me.
+
+(The reason why we fail to attain Salvation - to reach the Lotus Feet of Bhagavaan Sri-Krishna, is that we never practiced to control our mind, and allowed the mind to brood on various material objects, and never meditated seriously on Bhagavaan Sri-Krishna. Better late than never, and let us start now and focus our mind on Bhagavaan Sri-Krishna and accept SaraNaagathi at His Lotus Feet through an Aachaarya, and we will certainly attain Sri-VaikunTam, at the end of this life itself and let there be no doubt about this. Because this SaraNaagathi is guaranteed 400% to bless us with Salvation, as assured by Lord Sri-Varaaha-Swamy, Sri Sithaa-Devi, Lord Sri-Raama-Chandhra and Bhagavaan Sri-Krishna. This SaraNaagathi is the guaranteed path to attain Salvation, as told by all the Aalvaars and Sri-Vaishnava Aachaarya-s. Bhagavad-Raamaanuja-Aacharya gave SaraNaagathi to all devotees who came to Him, a Thousand years ago).
 </details>

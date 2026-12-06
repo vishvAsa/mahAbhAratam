@@ -35,9 +35,39 @@ title = "02 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said: Those who worship Me fixing their mind on Me, ever devoted, and endowed with supreme faith—them I regard as the best Yogins.
+
+The Blessed Lord said in reply that of the two the first-mentioned ones excel: Those who etc. Those who worship Me fixing, concentrating, their mind on Me, the supreme Lord endowed with omniscience etc., ever devoted, attached to Me by performing work etc., for My sake, and endowed with supreme faith—them I regard as the best Yogins.
 </details>
 
 <details><summary>Telang</summary>
 
 The Deity said: Those who being constantly devoted, and possessed of the highest faith, worship me with a mind fixed on me, are deemed by me to be the most devoted.
+</details>
+
+<details><summary>Ganguli</summary>
+
+"The Holy One said, 'Fixing (their) mind on me, they that constantly adore me, being endued (besides) with the highest faith, are deemed by me to be the most devoted.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: Those who, fixing their mind on Me, worship Me, ever-steadfast, and endowed with supreme Shraddhâ, they in My opinion are the best versed in Yoga.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+They who with mind[^82]fixed on Me ever har-monised worship Me, with faith supreme endowed, these, in My opinion, are best in yoga.(2)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said :**
+
+They who with mind fixed on Me, ever harmonised worship Me, with faith supreme endowed, these in My opinion, are best in yoga.(2)
+
+**मयि** in me; **आवेश्थ** having fixed; **मनः** the mind; **ये** who; **मां** me; **नित्ययुक्ताः** ever-balanced; **उपासते** worship; **श्रद्धया** with
+
+faith; **परया** (with) supreme; **उपेताः** endowed; **ते**these; **मे**of me; **युक्ततामाः** harmonised-best: **मताः** thought.
 </details>

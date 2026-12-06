@@ -762,7 +762,46 @@ But, as that very arrow, when it has not acired the momentum, needed for action,
 
 <details><summary>Mahadeva Sastri</summary>
 
-By meditation some behold the Self in the self by the self, others by Sânkhya-Yoga, and others by Karma-Yoga.
+He who thus knows Purusha and Prakṛiti together with qualities, whatever his conduct, he is not born again.
+
+He who knows Purusha in the manner mentioned above,[^ms_13_24_1] i.e., he who directly perceives Him as his very Self, 'This I am,' he who knows Prakriti or Avidyâ described above [^ms_13_24_2] with all its modifications, i. e., he who knows the Prakriti as resolved into nothing (abháva) by vidyá or knowledge,—whatever life he may lead, (i. e., whether he is engaged in the prescribed duties or forbidden acts), he is not born again; that is, he will not have to put on another body on the death of this, i. e., at the end of the birth in which he has attained wisdom. How much more so the wise man who stands firm in the path of duty.
+
+[^ms_13_24_1]: As the basic Reality underlying all manifestations such as Jîva, Isvara, and so on.—A.
+[^ms_13_24_2]: As beginningless, as indefinable (anirváchya), as the source of all evil.—A.
+
+(Objection) :—What acts are neutralised by knowledge?—Absence of rebirth subsequent to the attainment of knowledge has indeed been taught here. But, inasmuch as it is not right (to suppose) the annihilation, before producing their respective effects, of those acts which were done (in the present birth) before the attainment of knowledge or of those acts which may be done thereafter, or of those which had been done in the many past births, there should be at least three (more) births; for it is not right to suppose the ann hilation of these acts any more than to suppose the annihilation of the deeds whose fruits are being reaped in the present birth. And we see no distinction between (these two groups of) acts[^ms_13_24_3]. Accordingly, the three clasess of acts will give rise to three births; or all of them combining together will give rise to a single birth. Otherwise, the possibility of annihilation of what has been done would lead to uncertainty everywhere, and the sâstra (all scriptural injunctions) would become useless. Wherefore it is not right to say that ‘he is not born again.’
+
+[^ms_13_24_3]: As all acts alike result from ajnâna, they must all alike be neutralised by knowledge, so that there is no force in the possible argument that the acts which can be neutralised by knowledge are those which have not yet begun their effects, not those which have already begun their effects by way of generating the present body.—A.
+
+(Answer):—No, (it is right), as the following passages of the sruti show:
+
+‘His deeds perish.’—(Mund. Up. 2-2-8.)
+
+‘He who knows Brahman, becomes Brahman Itself.’—(Ibid., 3-2-9).
+
+‘For him there is only delay so long as he is not delivered (from the present body).’—(Chhând. Up. 6-14-2).
+
+‘As the soft fibres of the ishîkà reed are burnt in the fire, so all his actions are burnt.’—(Ibid., 5-24-3).
+
+Consumption of all acts has been taught here also in iv. 37 and will be taught also hereafter.[^ms_13_24_4] And this also stands to reason; for, only those acts which spring from avidyâ (nescience), from desire (kâma) and such other affections, which are the seeds[^ms_13_24_5] of all evil, can cause future births; and it has also been stated by the Lord here and there in the Gîtâ that those actions which are accompanied with egotism and desire—but not other actions—are productive of results. It is also said elsewhere,
+
+[^ms_13_24_4]: In xviii. 66. the Lord teaches Arjuna to abandon all Dharmas, thus showing that knowledge consumes all actions—A.
+[^ms_13_24_5]: These seeds of evil, termed klesas are avidyâ, asmitâ, râga, dvesha, and abhinivesa. Only those acts of dharma and adharma which are occasioned by these klesas can bring about incarnate existence. But as to the acts of a wise man, their seeds have been fried in knowledge; those acts are said to exist only in so far as they present themselves to his consciousness, pratitimàtradehâh. Being karmâbhâsas, mere semblances of karma,they are not effective causes and cannot bring about births; a burnt cloth, for instance, cannot serve the purposes of a cloth—A.
+
+"As the fire-burnt seeds do not sprout again, so the body cannot be formed again by wisdom-burnt affections."
+
+(Objection):—Granted that knowledge consumes acts done subsequently to the attainment of knowledge, inasmuch as they are accompanied with knowledge; but it is not possible to explain how it can consume acts done in this life before the attainment of knowledge, and those done in the several past births.
+
+(Answer):—Do not say so, because of the qualification 'all acts' (iv. 37).
+
+(Objection):—It may mean all those acts only which are done subsequently to the attainment of knowledge.
+
+(Answer):—No, for, there is no reason for the limitation.
+
+Now as regards the contention that just as the actions which have begun their effects by way of bringing about the present birth do not perish in spite of knowledge, so also even those acts which have not yet begun to produce their effects cannot perish, (we say) it is wrong.—How?—For, the former have, like an arrow discharged, begun their effects. Just as an arrow once discharged from a bow at an aim does not, even after piercing through the aim, cease to act till it drops down on the exhaustion of the whole force with which it was propelled,[^ms_13_24_6] so also, though the purpose of the bodily existence has been gained, the effects of actions which have produced the body continue as before till the exhaustion of their inherent energy. (On the other hand), just as the same arrow when not yet propelled with the energy which is the cause of its activity, i.e., when not discharged, can be withdrawn, though already fixed in the bow, so also, the acts which have not yet begun their effects, which only abide in their own seat,[^ms_13_24_7] can be neutralised by the knowledge of truth. Thus it is but right to say that when the body of a wise man perishes 'he is not born again.'
+
+[^ms_13_24_6]: i. e., provided its action is not checked by some overpowering obstacle in the way. And Self-knowledge is no such obstacle in the way of the karma which has brought about the present birth; for, even while that knowledge arises, it arises with its power checked by that karma, as the latter has already begun to operate. Accordingly, the effects of the prārabdha-karma should be worked out in full.—A.
+[^ms_13_24_7]: Svâsraya, sâbhàsa-antaḥ-karaṇa, i.e., the inner sense or Manas containing the reflection of Spiritual Intelligence.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -813,4 +852,25 @@ By meditation some behold the Self in the self by the self, others by Sânkhya-Y
 देहान्तरायाभिजायते, देहारम्भक-हेत्व-ज्ञानाभावात् ।  
 अपि शब्दतः सुवृत्तो न जायत इति किमु वक्तव्यम् इति द्योत्यते ।  
 क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यज्ञानसाधनविकल्पानाचष्टे-
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+विकारांश्च बुद्ध्यादिदेहेन्द्रियान्तान् ऽकार्यकरणकर्तृत्वे हेतुःऽ इत्यादि श्लोके कार्यत्वेन वक्ष्यमाणान्, गुणांश्चैव सुखदुःखमोहप्रत्ययाकारपरिणतान् सत्त्वरजस्तमोरूपान् तत्रैव श्लोके ऽकरणऽ शब्देन वक्ष्यमाणान्, प्रकृतिसंभवान् प्रकृतीरीश्वरस्य बुद्ध्यादिसकलविकारकारणीभूतशक्तिस्त्रिगुणात्मिका माया नाम, सा संभवो येषां विकाराणां गुणानां च तान् प्रकृतिसंभवान् प्रकृतिपरिणामान् विद्धि जानीहि प्रकृतेरनादित्वे बुद्ध्यादीनां विकाराणां सुखदुःखादीनां च तत्कार्यत्वे च पुरुषस्य निर्विकारत्वम् निर्गुणत्वञ्च सिद्धयति, पुरुषस्य कथं भूतयोनित्वम् इति तु उत्तरश्लोके वक्ष्यते । अत्र केचिद् ऽअनादीऽ इति पदे न आदी अनादी इति नञ्तत्पुरुषसमासं वर्णयित्वा प्रकृतिपुरुषौ जगतः आदिकारणे न किन्तु ईश्वरः साक्षादेव जगत्कारणम् प्रकृतिपुरुषयोरपि ईश्वर एव कारणमिति वदन्ति । यदि पुनः प्रकृतिपुरुषौ नित्यौ एव स्यातां तत्कृतमेव जगत्स्यान्नेश्वरकृतमिति तेषां भावः। तदसत्, प्राक् प्रकृतिपुरुषयोरुत्पत्तेरीश्वरस्य ईशितव्याऽभावाद् अनीश्वरत्वप्रसङ्गात् । महाप्रलयान्ते पुनः नवीनकल्पारम्भे संसारस्य निर्निमित्तत्वापत्तौ महाप्रलयं विना अनिर्मोक्षप्रसङ्गात्, शास्त्रानर्थक्यप्रसङ्गाद् बन्धमोक्षाऽभावप्रसङ्गाच्च । किञ्च प्रकृतेरनादित्वाऽभावे प्रकृतिपरिणामभूतान्तःकरणोपाधिकस्य जीवस्य अनादे जीवत्वमेव न स्यात्, तस्य अनादित्वाऽभावे तु आदिभूतस्य जीवस्य प्राक्तनधर्माऽधर्माऽभावात् तं सुखदुःखाभ्यां योजयितुरीश्वरस्य वैषम्यनैर्घृण्यदोषौ स्याताम् । कृतविप्रणाशाऽकृताभ्यागमदोषप्रसङ्गश्च तस्य सादित्वे सान्तत्वे च स्याताम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यः एवमुक्तप्रकारेण पुरुषं वेत्ति साक्षात्करोति, प्रकृतिं चाविद्यां गुणैः स्वविकारैः सह मिथ्याभूतां वेत्ति, स ज्ञानी सर्वथा प्रारब्धकर्मवशाद्विधिमतिक्रम्य वर्तमानोऽपि नन् भूयो न जायते तत्कारणाविद्यानाशात् । तदधिगम उत्तरपूर्वाघयोरश्लेषविनाशौ तद्व्यपदेशात् इति न्यायात् । अपिशब्देन विधिमनतिक्रम्य वर्तमानः पुनर्न जायत इति किमु वक्तव्यमिति दर्शितम् ।  
+एवंविधात्मज्ञानेऽधिकारितारतम्येन साधनभेदान्दर्शयति द्वाभ्याम्—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+प्रकृतिपुरुषयोः विवेके सति ‘वाचारंभणं विकारो नामधेयं मृत्तिकेत्येव सत्यम्’ इति श्रुतेः । प्रकृतेः विकाररूपेण अनृतत्वात् पुरुष एव सत्यस्वरूपः तं विना किमपि नास्तीति ज्ञाने इयान् पुरुषार्थः भवति । तर्हि तदेव प्रकृतिपुरुषविवेकज्ञानं केन उपायेन भवति इत्यपेक्षायां यथाधिकारं साधनविकल्पान् आह द्वाभ्याम् । ध्यानेनेति । केचित् अंतर्मुखाः यतयः ध्यानेन विजातीयप्रत्ययतिरस्कारपूर्वकं सजातीयप्रत्ययप्रवाहीकरणेन आत्मनि प्रकृतिकार्यभूते देहे। आत्मना संस्कृतेन मनसा आत्मानं अंतर्यामिणं पुरुषं पश्यंति साक्षात् कुर्वंति । मनसैवेदं आप्तव्यं मनसैव अनुद्रष्टव्यम् । ‘दृश्यते त्वग्र्यया बुद्धया सूक्ष्मया सूक्ष्मदृष्टिभिःऽ इति । अन्ये सांख्ययोगिनः सांख्येन प्रकृतिपुरुषवैलक्षण्यदर्शनेन योगेन चित्तैकाग्रतापादकेन आत्मानं अंतर्यामिणं पश्यंति ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+गुणैर्विकारैः ।
 </details>

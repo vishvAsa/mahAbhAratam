@@ -31,3 +31,15 @@ title = "22 यावदेतान्निरीक्षेऽहं"
 
 1.21 -- 1.22 सेनयोः of the armies; उभयोः of both; मध्ये in the middle; रथम् car; स्थापय place; मे my; अच्युत O Achyuta (O changeless; Krishna); यावत् while; एतान् these; निरीक्षे behold; अहम् I; योद्धुकामान् desirous to fight; अवस्थितान् standing; कैः with whom; मया by me; सह together; योद्धव्यम् must be fought; अस्मिन् in this; रणसमुद्यमे eve of battle.No Commentary.
 </details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That I may behold these standing, longing forbattle, with whom I must strive in this outbreaking war, (22)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That I may behold these standing, longing for battle, with whom I must strive in this out-breaking war ; (22)
+
+**यावत्** while; **एतान्** these ; **निरीक्षे** see; **अहं I**; **योद्धुकामान् = योद्धुं कामो येषां ते** to fight, desire, whose, they; **अवस्थितान्** standing ; **कैः** with whom ; **मया** by me; **सह** together; **योद्धव्यम्** must be fought ; **अस्मिन्** in this ; **रणसमुद्यमे=रणस्य समुद्यमे** of war, in the uprising.
+</details>

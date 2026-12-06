@@ -245,7 +245,11 @@ Hence, lack of delight in an assembly of common people is Knowledge since it lea
 
 <details><summary>Mahadeva Sastri</summary>
 
-Constancy in Self-knowledge, perception of the end of the knowledge of truth. This is declared to be knowledge, and what is opposed to it is ignorance.
+Unflinching devotion to Me in Yoga of non-separation, resort to solitary places, distaste for the society of men;
+
+Yoga of non-separation: aprithak-samâdhi, a steady unflinching meditation on the One with the idea that there is no Being higher than the Lord, Vâsudeva, and that therefore He is our sole Refuge. And this devotion is (conducive to) knowledge. Solitary places: which are naturally free, or made free, from impurities, as also from fear of serpents, thieves and tigers: such as a jungle, the sandbank of a river, the temple of a God, and so on. It is in solitude that the mind becomes calm; so that meditation of the Self and the like is possible only in a solitary place. Wherefore resort to solitude is said to be (conducive to) knowledge. Society of men: of the ordinary unenlightened and undisciplined people, not of the enlightened and disciplined men, because the society of these latter is an aid to knowledge. Distaste for the society of ordinary men is knowledge, because it leads to knowledge.
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -280,4 +284,26 @@ Constancy in Self-knowledge, perception of the end of the knowledge of truth. Th
 विविक्त-देशे हि यतेश् चित्तं प्रसीदति ।  
 प्राकृत-जनानां संसदि संसर्गाभावो ज्ञानसाधनमित्याह— अरतिर् इति ।  
 इतश् च साधनान्तरमाह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+सेवितुं शीलमस्येति विविक्तदेशसेवी तद्भावः । विविक्तेषु हि देशेषु चित्तं प्रसीदति यतस्तत आत्मादिभावना विविक्ते उपजायते । अतो विविक्तदेशसेवित्वं ज्ञानहेतुत्वाज्ज्ञानम् उच्यते । (तथा) जनसंसदि जनानां प्राकृतानां संस्कारहीनानाम् अविनीतानाम् कलहोन्मुखचित्तानां संसत् समवाय स्तत्र । न संस्कारवतां विनीतानां संसद् तन्नेति । तस्यास्तु ज्ञानोपकारकत्वमेव । अतः प्राकृतजनसंसदि अरतिर् अक्रमणम् । ज्ञानार्थत्वाज्ज्ञानम् । अत्रापि तज्ज्ञानमिति संबध्यते पूर्वत्र च । साधनान्तरमाह—अध्यात्मज्ञाननित्यत्वम् । आत्मादिविषयं ज्ञानम् अध्यात्मज्ञानम् आत्माऽनात्मविवेक इत्यर्थः । तस्मिन् नित्यत्वम् नित्यभावः । तत्रैव निष्ठावत्त्वम् । विवेकनिष्ठो हि वाक्यार्थज्ञान समर्थोभवति । वाक्यार्थस्तत्त्वमसीतिवाक्यार्थः । (तथा) तत्त्वज्ञानार्थदर्शनम् अमानित्वादीनां ज्ञानसाधनानां भावनापरियाकनिमित्तं तत्त्वज्ञानम् ऽअहमस्मि परं ब्रह्मेऽति साक्षात्कारस्तस्यार्थो मोक्षः संसारोपरम स्तस्यालोचनम् तत्त्वज्ञानार्थदर्शनम् । तत्त्वज्ञानफलाऽऽलोचने सति हि तत्साधनानुष्ठाने प्रवृत्तिः--स्यादिति । एतद् अमानित्वादि तत्त्वज्ञानार्थदर्शनान्तम् उक्तं विंशतिसंख्याकं वृन्दं यत् तद् ऽज्ञानम्ऽ इति प्रोक्तं कथितं ज्ञानार्थत्वाद् । अतोऽन्यथा अस्माद्यथोक्ताद् अन्यथा विपर्ययेण मानित्वं दम्भित्वम्, हिंसा अक्षांन्तिर् अनार्जवम् इत्यादि यत् तद् अज्ञानम् ज्ञानविरोधित्वात् संसारप्रवृत्तिकारणत्वाद् ऽअज्ञानम्ऽ इति विज्ञेयं परिहरणायेति वाक्यशेषः । अत्र ऽयत्परः संन्यासी ज्ञाननिष्ठ उच्यतेऽ इति भाष्येण अयम् अमानित्वादिगणो विंशतिको ज्ञाननिष्ठाऽस्तीति गम्यते ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अनन्ययोगेन अपृथक्समाधिना अहमेव भगवान्वासुदेव इति निश्चयेन, अत एव स्वात्मभूते मय्यव्यभिचारिण्यैकान्तिकी भक्तिः । विविक्तः शुद्धचित्तप्रसादजनको यो देशस्तत्सेवित्वम् । जनानां वैयर्थ्यिकाणां संसदि रत्यभावः ।  
+किं च,
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+भावेन अव्यभिचारिणी व्यभिचारिणी न भवति सा अव्यभिचारिणी दृश्याननुविद्धा भक्तिः भजनम् । विविक्तदेशसेवित्वं विविक्तः एकांतश्चासौ देशश्च विविक्तदेशः विविक्तदेशं सेवितुं शीलं यस्य सः विविक्तदेशसेवी विविक्तदेशसेविनः भावः विविक्त देशसेवित्वम् । जनसंसदि जनानां प्राकृतजनानां संसद् सभा जनसंसद् तस्यां जनसंसदि प्राकृतजनसभायां अरतिः अप्रीतिः । अत्रापि त्रीणि ज्ञानसाधनानि ।  
+एभिः साधनैः यत् ज्ञेयं तदाह । ज्ञेयमिति । यत् प्रसिद्धं ज्ञेयं ज्ञातुं योग्यं ज्ञेयं ज्ञानविषयं अस्ति तत् ज्ञेयं अहं प्रवक्ष्यामि प्रकर्षेण वक्ष्यामि कथयिष्यामि इति प्रतिज्ञाय तत् ज्ञाने किं फलं
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+१ अत्र वामनःचित्तचैतन्ययोर्योगो यत्रायोगोऽन्यताधियः । सोऽनन्ययोगस्तेनेष्टा सगुणे भक्तिरुच्यते ॥ अद्वैतभक्तेः सगुणेऽसम्भवं वारयन्निह । चकारेण स्फोरयति सगुणे निर्गुणेक्षणम् ॥ नास्त्यन्यता नीरनिधेस्तरङ्गे यथा, यथा वा कनकात् किरीटे । न निर्गुणाख्यात्सगुणस्वरूपे भावातिलेशोऽपि तथाऽन्यतायाः ॥ या त्वन्यदेवताप्राप्तिर्भक्तौ साव्यभिचारिणी । इत्यनेन निरस्ताऽत्र तस्मादुक्तोऽर्थ एव सन् ॥ भावं यया भगवति प्रगुणं बिभर्ति प्रीत्या समाश्रयति चापरदेवतानि । सा जारिणी कुलवधूरिव गर्हणीया भक्तिर्बुधैरभिहिता व्यभिचारिणीति ॥-
 </details>

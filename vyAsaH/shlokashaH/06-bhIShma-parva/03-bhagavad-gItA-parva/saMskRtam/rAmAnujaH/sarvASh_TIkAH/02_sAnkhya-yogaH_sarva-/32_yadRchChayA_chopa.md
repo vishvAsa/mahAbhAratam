@@ -51,6 +51,10 @@ Only the fortunate Ksatriyas, i.e., the meritorious ones, gian such a war as thi
 <details><summary>Govindacharya</summary>
 
 ‘Fortunate Kshatriyas, Pārtha! meet with such an unsolicited war, leading unhindered to the door of Svarga.’
+
+As happening without effort, and as when it happens,[^gov_2_32_1] constituting the means for attaining to much happiness, without obstacles in the way, such a war can only fall to the lot of fortunate Kshatriyas.
+
+[^gov_2_32_1]: The mantra runs thus;—‘Na vā u vetan mṛiyase narishyasi Devān id-eshi pathibhis-sugebhih, yatra yanti sukruto nāpi dushkṛitas tatra tvā Devas-Savitā dadhātu (Kṛishṇa-yajus: 3-7-7-14.) The sacrifice is a religious Sacrament, not a cruel act of killing an animal for the sake of eating its flesh. Vide Bhāgavata, XI-5: ‘Tathā paṣor-ālabhanam na himsā.’ (13); ‘paṣūn druhyanti visrabdhāḥ’ (14). Śrīdhara quotes in his commentary:—‘Yā veda-vihitā himsā na sā hims-eti kīrtyate.”
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -124,4 +128,9 @@ cannot get one such an opportunity for dharmayuddha but पुण्य and henc
 bhashya says सुख means सुखसाधन – that which gets सुख and that is पुण्य. Or  
 it may also mean one who is eligible for such सुख and that also implies  
 पुण्यवन्त: only.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (PruTha’s son, Arjuna) A Kshathriya should feel happy if a war like this presents on its own accord, as this kind of a justifiable war opens the doors to heaven (viira-swargam, for all those who die in a scripturally justified battle).
 </details>

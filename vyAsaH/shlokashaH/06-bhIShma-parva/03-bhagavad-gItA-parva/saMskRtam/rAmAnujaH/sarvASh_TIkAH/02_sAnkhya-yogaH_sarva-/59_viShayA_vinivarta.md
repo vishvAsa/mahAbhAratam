@@ -103,6 +103,8 @@ But even this hankering will go away, when one sees that the essential nature of
 <details><summary>Govindacharya</summary>
 
 'From the embodied, who starves (the senses), the sense-pleasures depart, save the craving. Even the craving departs when the Transcendent is seen.'
+
+(External) objects (of enjoyment) are pabulum for the senses. These depart from him who famishes his senses by restraining (or rescuing) them from these objects. But the essence is left behind. Essence (rasa) is craving (rāga). The craving for pleasures does not leave still. But when the essence (or nature) of ātmā is seen to be transcendent, i. e., very much more beatific than even the sense-objects the residue of craving also vanishes.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -240,4 +242,11 @@ Karmas which one is going to do: If done without desire for fruits, whether nity
 Some fruits may come which are not against upasana – अन्नं बहुकुर्वीत –  
 
 upasaka may do an angaopasana for other fruits but it will be used for the purpose of upasane only. Those fruits would be enjoyed without attachment, without happiness or sadness etc.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The sense-objects, when not relished by the senses (the sense-objects are the food for the senses), will turn away from the person (the Self inside that body). Even the hankering desire to enjoy all the millions of sense-objects turns away from that person who is able to realize the Self, which is superior to all the senses.
+
+(All persons will shy away from a lower taste with a lower level of happiness when a higher taste, with a higher level of happiness is experienced and the highest state of happiness is enjoying the eternal service – Kaimkaryam to our Divine-Parents – Sri-Mahaa-Lakshmi and Lord Sriman-Narayana, here in this world and in Sri-VaikunTam).
 </details>

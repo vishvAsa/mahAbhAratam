@@ -79,3 +79,10 @@ title = "12 तस्य सञ्जनयन्हर्षम्"
 
 “The Kuru ancestor, the famous old Bhīshma then, to infuse cheer into him (Duryodhana), made a lion’s roar and blew his conchshell.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Then, the most valiant Bhiishma, the eldest in the Kuru dynasty, the Pithaamaha (Grand-Father), roaring like a lion, blew his Sankha (conch-shell), to remove the sorrow and bring some cheer to DhuryoDhana.
+
+(By blowing the conch shell first in the Kurukshethra war, it is well established that the Kaurava-s are the aggressors who started the war, but not the five Paandava-s or Bhagavaan Sri-Krishna, who are forced to fight in this war that was imposed on them).
+</details>

@@ -41,6 +41,14 @@ Those who thus worship Me, focusing their minds on Me as their supreme goal, att
 <details><summary>Govindacharya</summary>
 
 'Those who worship Me with minds fixed on Me, with intense faith imbued, and ever longing for communion, are those whom I count as My best-devoted.'
+
+They fix their minds (and hearts) in Me, or they let their minds enter into Me, inasmuch as I am to them the Dearest Object of love.
+
+'With intense faith (ṣraddhā) imbued,' they eagerly long for eternal Divine Communion.
+
+Those who in this spirit 'worship Me' i. e., the spirit in which the world of manas (mind and heart) is entirely occupied with thoughts of Me alone.
+
+These are My best-devoted (yukta-tamāḥ)=those who would expeditiously and happily make towards their Goal—Myself.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -203,4 +211,9 @@ him. So because the aspect of fixing their mind on Bhagavan thus is common to bo
 difference is indicated in bhashya as प्राप्यविषयं मनो मय्यावेश्य. One who is steadfast on Bhagavan  
 
 and has fixed his mind on Bhagavan with utmost faith with the resolution that ‘Bhagavan only is the goal and I should attain eternal union with HIM’. That is the meaning.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “Those who are desiring to be united with Me forever and endowed with supreme faith, worship Me, focusing their minds exclusively on Me only, are considered by Me as the highest (best) among the Yogis (those striving sincerely for God-realization and to attain Sri-VaikunTam at the end of this life itself).
 </details>

@@ -53,7 +53,17 @@ Of reservoirs of waters, O am the ocean.
 
 <details><summary>Govindacharya</summary>
 
-'Know Me, Pārtha! to be Bṛihaspati,footnote{The household priest of Indra.} the chief of the domestic priests; of the army-commanders, I am Skandafootnote{The 2nd son of Śiva also called Kumārasvāmi, or Subrahmaṇya. (Vide, Bhag: Vish: p. 1515).}; of water-reservoirs, I am the Ocean.'
+'Know Me, Pārtha! to be Bṛihaspati,[^gov_v_10_24_1] the chief of the domestic priests; of the army-commanders, I am Skanda[^gov_v_10_24_2]; of water-reservoirs, I am the Ocean.'
+
+[^gov_v_10_24_1]: The household priest of Indra.
+
+[^gov_v_10_24_2]: The 2nd son of Śiva also called Kumārasvāmi, or Subrahmaṇya. (Vide, Bhag: Vish: p. 1515).
+
+The chief of domestic priests, Bṛihaspati, I am. Senānī = Senāpati = commanders of armies. Of these I am Skanda[^gov_10_24_1].
+
+[^gov_10_24_1]: The 2nd son of Śiva also called Kumārasvāmi, or Subrahmaṇya. (Vide, Bhag: Vish: p. 1515).
+
+Of waters (or water-collections) I am the Ocean.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -135,4 +145,9 @@ of Gods and so has excellence.
 
 सरसाम् – This indicates stagnant water bodies and not flowing rivers. That is going to be told  
 later as स्रोतसामस्मि जान्हवी (10-31).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna, PruTha’s son) Among all the family Priests (purohitha-s), I am BRuhaspathi (the Chief preceptor of all the gods). Among all the commanders of Army (Generals, in the Samsaara, functioning according to the laws of Karma-Phalam), I am Skandha (also known as Subra:maNya, Muruga, Shanmukha) and of reservoirs of water, I am the Ocean.
 </details>

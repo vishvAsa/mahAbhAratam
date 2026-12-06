@@ -107,6 +107,8 @@ What will these pitiable persons do; There is none eal to me at all. Aham, I; am
 <details><summary>Mahadeva Sastri</summary>
 
 "That enemy has been slain by me, and others also shall I slay. I am a lord, I enjoy, I am successful, strong and healthy.
+
+That unconquerable enemy, say Devadatta by name, has been slain by me, and others also shall I slay. What can these poor men do? There is none equal to me in any respect.—How?—I am a lord, I enjoy, I am successful in every way, blessed with children and grandchildren; I am no ordinary man, I am alone strong and healthy.
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
@@ -117,4 +119,9 @@ What will these pitiable persons do; There is none eal to me at all. Aham, I; am
 तथा ऽहमेव भोगी स्याम्, अहम् एव सिद्ध-पुरुषः, अतीव बल-वानहम्, अतीव  
 सुखीत्यादि मनोरज्यं करोतीत्यर्थः ।  
 सर्व-प्रकारैः मत्तुल्यः को ऽपि नास्तीत्य्-अभिमन्यत इत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+असाविति । किंच यथा मया असौ शत्रुः वैरी हतः घातितः तथा अहं अपरान् अन्यान् अवशिष्टान् सर्वान् हनिष्ये नाशायिष्यामि । ननु-तव किं सामर्थ्यं इत्याशंक्य तत्र करतलेन बाहुस्फोटनं कृत्वा आह । अहं शत्रुहनने ईश्वरः समर्थः अस्मि। किंच अहं अहमेव भोगी भोगो ऽस्यास्तीति भोगी भोगवान् अस्मि । चेत्यपरं अहं सिद्धः कृतार्थः अस्मि । अहमेव बलवान् बलं विद्यते यस्य सः बलवान् शरीरद्रव्यबलेन संपन्नः अस्मि । अहमेव सर्वस्मादपि सुखी सुखमस्यास्तीति सुखी सुखवान् अस्मि ।
 </details>

@@ -748,7 +748,125 @@ Svāmī Ādidevānanda omits Rāmānuja's introductory Maṅgala and Avatārikā
 
 <details><summary>Govindacharya</summary>
 
-Dhṛitarāshṭra asked:—"O Sañjaya! what did my people and the Pāṇḍavās do, assembled on the plains of Kurukshetra,footnote{A tract of land to the east of the Jamna (yamuna) river, in the upper part of the Doab near Dehli. Hastināpura was its capital.}—the land of Dharma (righteousness),—to carry on war?"
+Dhṛitarāshṭra asked:—"O Sañjaya! what did my people and the Pāṇḍavās do, assembled on the plains of Kurukshetra,[^gov_v_1_1_1]—the land of Dharma (righteousness),—to carry on war?"
+
+[^gov_v_1_1_1]: A tract of land to the east of the Jamna (yamuna) river, in the upper part of the Doab near Dehli. Hastināpura was its capital.
+
+To the feet of Blest Rāmānuja, / Do I resort as (my) Refuge,— / Bhagavad[^gov_1_1_1]–Rāmānuja, Mercy's Ocean, / Who, from his love of the lotus-feet of Achyuta[^gov_1_1_2], / Regarded everything else as trivial.[^gov_1_1_3]
+
+[^gov_1_1_1]: This is an honorific title given to all great men and saints and sages. Its etymology and esotericism, when applied to God, will be explained further on.
+
+[^gov_1_1_2]: Achyuta is the 101st, 320th, 557th name of God, meaning chiefly, ‘He who does not abandon those who trust Him’ (vide Bhattar’s Sahasra-nāma-bhāshya).
+
+[^gov_1_1_3]: The sacred Vedic Syllable, known as praṇava, uttered at the commencement of all Scriptural recitations, and written at the beginning of all Holy Works. The mysteries of this symbol are explained in the Upanishats. (vide. p. 5 of Hinduism, Introd : 1, “Five Topics,” by Yogi Pārthasārathi Aiyangār).
+
+THE LORD of ṢRĪ[^gov_1_1_4]; Whose essential nature is the being the sole Reservoir of all illustrious Attributes[^gov_1_1_5], the Antithesis to all evil (hēya[^gov_1_1_6]),—(such Attributes) as Wisdom (jñāna[^gov_1_1_7]), and Bliss (ānanda[^gov_1_1_8]);—Who is the great Ocean of the legions of the boundless, exalted and countless glorious qualities, behoving His (essential) nature, such as Omniscience (jñāna), Strength (bala), Sovereignty (aiṣvarya), Constancy (vīrya), Power (ṣakti), and Lustre (tejas)[^gov_1_1_9]; Whose Divine Form is a mine of effulgence, beauty, comelinesss, (eternal) youth, and other Perfections of the Person,--beyond conception, divine, wonderful, constant, uninjurable[^gov_1_1_10], and superb, which are immutable and accordant with His will[^gov_1_1_11]--; Who is adorned in transcendental Ornaments[^gov_1_1_12],--diverse, marvellous, countless, wonderful and permanent, worthy of Him and perfect--; Who is accoutred in illustrious divine Weapons[^gov_1_1_13], agreeing with His nature,--innumerable, of inconceivable power, eternal, beyond injury[^gov_1_1_14] an beyond praise--; Who is the beloved of Śrī,--Śrī, Who is perfect in all the multitude of limitless, marvellous and innumerable qualities such as amiability (ṣīla) &c.,--harmonizing and co-ordinating with Him in nature, form, state (regal = vibhava), and plenitude or empire (aiṣvarya)--; Who has at His feet, ever singing hallelujahs, countless Illuminated Angels[^gov_1_1_15], whose essence, being, and wonderful works are in accordance with His will;—their delight solely consisting in rendering all service to Him, possessed as they are of a multitude of vast, eternal, uninjurable[^gov_1_1_16] and sublime attributes, past definition by speech or thought—; Who has His abode in the super-celestial Firmament[^gov_1_1_17] called akshara (the imperishable),—conforming with His nature, diversified, strange, endless, and abounding in objects,—means,—and localities,—of enjoyment;—that Firmament, of infinite wonderment, infinite glory, infinite extension, ever-existent and removed from harm[^gov_1_1_18]—; Whose will and pleasure, it is, to dramatically display the Universe in its modes of projection, sustentation, and dissolution—the Universe so replete with various and curious objects of enjoyment, and hosts of enjoyers thereof— : Who is Param Brahma[^gov_1_1_19], Purushottama[^gov_1_1_20], and Nārāyaṇa[^gov_1_1_21];—He (the Lord of Śrī), having made the kosmos from Brahmā[^gov_1_1_22] down to the immoveables[^gov_1_1_23], retired into His own Self, so that to the meditations and adorations of Brahmā, the celestials (devas), and the mortals, He became incognizant. But He, being the vast Ocean of infinite Mercy and Condescension, Love and Bounty, willed to assume (material) forms similar to those of His creatures, without abandoning His own essential divine (immaterial) nature, and repeatedly made descents (among them) as Incarnations[^gov_1_1_24] in the several spheres (where the creatures dwelt). (So accessible) To those by whom He was worshipped, He granted their desires, to wit, any of the four-fold aspirations of man, dharma (meritorious work done here carrying with it the virtue of bringing future happiness, mundane or otherwise), artha (riches and general prosperity), kāma (enjoyments), moksha (deliverance or Salvation). The object of Incarnations is to relieve the earth of its burden (of sin and suffering), but at the same time no less is the Lord's intention thereof that He should be within reach of even people of our (sinful), description. To fulfil this purpose, He manifested himself on earth so as to be actually an Object for all men's sights to see, and performed such other wonderful acts as to captivate the hearts and the eyes of all creatures high and low. (For example, in the Avatār as Kṛishṇa) He destroyed (evil pests to society such as) Pūtanā[^gov_1_1_25] and Ṣakaṭa[^gov_1_1_26], Yamaḻa[^gov_1_1_27] and Arjuna,[^gov_1_1_28] Arishṭa,[^gov_1_1_29] Pralamba[^gov_1_1_30] and Dhenuka,[^gov_1_1_31] Kāḷiya,[^gov_1_1_32] Keṣi[^gov_1_1_33] and Kuvalayāpīḍa,[^gov_1_1_34] Chāṇūra[^gov_1_1_35] and Mushtika,[^gov_1_1_36] Thōsala,[^gov_1_1_37] Kaṁsa[^gov_1_1_38]&c.
+
+[^gov_1_1_4]: ṢRĪ is the name of the Lord's Consort, esoterically the Sophia or the Logos, the eternally-united power of Īṣvara, and doing the function of a Mediatrix between the souls and the Lord. Īṣvara symbolizes JUSTICE, and Ṣrī, MERCY. Both are united in the God-head. Ṣrī is called Ṣraddhā as in "Ṣraddhayā devo devatvam aṣnute" (Krishna Yajur Veda, Ka. I, Pra. 3, Pan. 11, Va. 9). For esoteric explanations, read, Uttara-gopāla-tāpani Upanishat, Vishṇu Purāṇa, I. 9, 117-133, and Kenopanishat, III-12 (Ṣobhamānām u Mām &c.). Ṣrī is She who serves the Lord to serve Her creatures, vice versa.
+
+[^gov_1_1_5]: Kant says:--"Reason forms the idea of God, as the absolute substance and union of all perfections, or as the 'most perfect being'" Vide Brahma-Sūtra III-2-11: na sthānatoz pi parasyōbhayalingam sarvatra hi.
+
+[^gov_1_1_6]: Heya. I have found this word difficult to render. It is derived from the root 'ha' to quit, meaning that which is to be avoided or that which should be shunned. Dr. Rajendralala Mitra says:--"When heya is used as an adjective, this phrase 'that which is to be shunned' is too lumbering to be used with convenience. 'Avoidance-worthy' conveys the exact meaning, and is more easy of manipulation, but it too is lumbering. A single term is wanted, and not knowing any English word of the kind, I use what appears to me to approach the nearest to the original, without being its exact equivalent." I have decided to use the word "evil," as the best and most convenient word.
+
+[^gov_1_1_7]: Vide, 'satyam jñānam anantam Brahma' (Tait. Up. ; Ānandavalli, 1).
+
+[^gov_1_1_8]: Vide, 'Ānando Brahmeti vyajānat': Tait: Up; Bhr: valli, 6.) also, 'Raso vai saḥ rasamhy-eva &c.' (Tait Up.; Ānan: valli. 7.) also, 'Sahiṣrīramṛtam satām' (Yajus, ash. 3, pra. 7.) Jñāna and Ānanda are what may be called Primary Qualities.
+
+[^gov_1_1_9]: These are the 6 Chief Qualities of the Infinite one which may be called "Secondary Qualities." Spinoza says, (Def. VI) :--"By God we understand an absolute infinite Being, an unchangeable Essence, with infinite attributes, each of which expresses an infinite and eternal essence." And Huxley remarks on this :--"(God so conceived is one that only a very great fool would deny even in his heart." C/f. 'Yathā ratnāni jaladher-asaṅ-khyeyāni putraka! Tathā guṇāhyanantasya asaṅkhyeyā Mahātmanaḥ' (Mātsya Purāṇa).
+
+[^gov_1_1_10]: The term translated here is 'nir-avadya.' It means, invulnerable, invincible, out of the pale of danger, above imperilment &c.
+
+[^gov_1_1_11]: There are many Upanishad passages in support of all Attributes and the Divine Form. I quote only one "Bhārūpas-Satyasaṅkalpa, ākāśātmā, Sarvakarmā, Sarvakām-as-Sarvagandhaḥ-Sarvarasaḥ-Sarvam-idam-abhyāttho2vāky-anādaraḥ (Ch: Up: III-14).
+
+[^gov_1_1_12]: The esoteric interpretation of the Ornament-and Weapon-symbols of the Divinity is explained elsewhere. Symbology and metaphor are the national characteristics of Āryan writings. They represent great Truths and Kosmic Facts.
+
+[^gov_1_1_13]: There are many Upanishad passages in support of all Attributes and the Divine Form. I quote only one "Bhārūpas-Satyasaṅkalpa, ākāśātmā, Sarvakarmā, Sarvakām-as-Sarvagandhaḥ-Sarvarasaḥ-Sarvam-idam-abhyāttho2vāky-anādaraḥ (Ch: Up: III-14).
+
+[^gov_1_1_14]: The term translated here is 'nir-avadya.' It means, invulnerable, invincible, out of the pale of danger, above imperilment &c.
+
+[^gov_1_1_15]: Sūris or the Nitya sūris, the Eternals, or the eternally Free Souls, corresponding to the "Eternal Inheritances' of the Gnostics.
+
+[^gov_1_1_16]: See Footnote No: 2, P: 7.
+
+[^gov_1_1_17]: This is a short description of the beatitude of the spiritual regions, for a detailed account of which, the reader is referred to the Mahā-nārāyaṇopanishat, Vaikuṇṭha-gadya, Bhāgavata, and Lokāchārya's Archirādi &c.
+
+[^gov_1_1_18]: See Footnote No: 2, P: 7.
+
+[^gov_1_1_19]: 'The Great, par excellence,' the 669th name of God.
+
+[^gov_1_1_20]: 'The Super-excellent Person,' the 24th name of God, (vide also, Pātañjala Yoga-Sūtra I. 24, which says purusha-viśeshaḥ)—Purusha is the common term to denote a thinking substance from an unthinking substance. Utpurusha=bound soul; uttara-purusha=liberated soul, uttama-purusha=the ever-free soul; Purushottama=Soul Supreme=God.
+
+[^gov_1_1_21]: The 'All-Comprehending,' the 246th name of God (vide, footnote, p. 2. Yogī Parthasārāthy Aiyangār's Hinduism.)
+
+[^gov_1_1_22]: The Demi-urge, or the Fecundating Element of God personalized, the four-faced Prajāpati, the Sub-Lord for Special creations of limited systems such as a Brahmāṇḍa.
+
+[^gov_1_1_23]: Minerals and plants,
+
+[^gov_1_1_24]: God has five (hypostatised) aspects, para, vyūha, vibhava, antaryāmin and archāvatāra. Incarnations or Avatārs belong to vibhava. (vide p. 9 & 10 of 'Five Topics,' Hinduism, by Yogi Pārthasārathi Ayyangār).
+
+[^gov_1_1_25]: Vide Vishṇu Purāṇa V-5, 7 to 11.
+
+[^gov_1_1_26]: Ibid, V-6, 1 to 2.
+
+[^gov_1_1_27]: Ibid, V-6, 16 to 18.
+
+[^gov_1_1_28]: Ibid, V-6, 16 to 18.
+
+[^gov_1_1_29]: Ibid, V-14, 1 to 14.
+
+[^gov_1_1_30]: Ibid, V-9, 9 to 36.
+
+[^gov_1_1_31]: Read Vishṇu Purāṇa V-8, 1 to 13.
+
+[^gov_1_1_32]: Ibid, V-7, 3 to 80.
+
+[^gov_1_1_33]: Ibid, V-16, 1 to 15.
+
+[^gov_1_1_34]: Ibid, V-20, 31 to 41.
+
+[^gov_1_1_35]: Ibid, V-15, 7 and V-20, 64 to 76.
+
+[^gov_1_1_36]: Ibid, V-20, 77 to 78.
+
+[^gov_1_1_37]: Ibid, V-20, 79.
+
+[^gov_1_1_38]: Ibid, V-20, 80 to 88. Also consult other works as Bhāgavata, Harivaṁṣa, Gopāla-tāpani Upanishat and Kṛishṇā Upanishat.
+
+He delighted the worlds with His looks and language overflowing with the nectar of amity and love. Such men as Akrūra[^gov_1_1_39] and Mālākāra[^gov_1_1_40] became most godly (i. e., Saints) enraptured by the most agreeable Presence, the condescending deportment and numerous other qualities exhibited (by Lord Kṛishṇa.)
+
+[^gov_1_1_39]: Vish-Pur. V-17, 18, 19 (adh:)
+
+[^gov_1_1_40]: Ibid, V-19, 16 to 29.
+
+Under the pretext of having to persuade Arjuna to fight, Śrī Kṛishṇa promulgated the doctrine of Bhakti-Yoga[^gov_1_1_41],—led up to by Jñāna[^gov_1_1_42] and Karma,[^gov_1_1_43]—or that Path of Loving-Devotion which is the burthen of all the Vedānta-teaching, and by which He is indicated as The Only Object of Love, and that, loved, He Himself is The Means to lead man to the climax of his ambition, viz., Moksha (salvation or the final liberation from all ephemeral and conditioned existences).
+
+[^gov_1_1_41]: Bhakti is exclusive loving devotion to God. (See Bh: Gīta-Books. VII to XII).
+
+[^gov_1_1_42]: Jñāna is intellectually or psychologically realising soul and through it, God.
+
+[^gov_1_1_43]: Karma is work, or performing righteous works. Detailed descriptions of Bhakti, Jñāna and Karma will appear in the sequel.
+
+Thus then, when Kauravas[^gov_1_1_44] and Pāṇḍavas[^gov_1_1_45] became belligerents, He, Bhagavān,[^gov_1_1_46] Purushottama[^gov_1_1_47] and God of gods, appeared as Anthropomorph (Kṛishṇa), with a view to shower benefits on the world; and allowing Himself to be overpowered by love for His faithful dependents, gave Himself up to their service, and posted Pārtha[^gov_1_1_48] in his war-chariot, Himself undertaking the duty of the Charioteer so as to be witnessed by the whole Universe.[^gov_1_1_49]
+
+[^gov_1_1_44]: The descendents of Kuru, See Genealogical tree appended at the end of this book.
+
+[^gov_1_1_45]: The descendents of Pāṇḍu
+
+[^gov_1_1_46]: Bhagavān is He Who has the six chief attributes, described in the Proem, p. 6 and 7. Vide Vishṇu Purāṇa VI-5, 79: 'Jñāna-śakti-balaiśvarya-vīrya-tejāṁsy-aśeshataḥ' &c.,
+
+[^gov_1_1_47]: Purushottama: read note 4, p. 8.
+
+[^gov_1_1_48]: A patronymic of Arjuna, the Pāṇḍu champion of the Mahābhārata war (see Genealogical Tree and note 1 p. 15).
+
+[^gov_1_1_49]: i.e., the Universe witnessing the spectacle of God's Sacrifice for man, ocularly demonstrated by Kṛishṇa acting, for example, the part of a servant, a chariot-driver, &c., to his faithful Arjuna.
+
+Dhṛitarāshṭra[^gov_1_1_50] though knowing the state of affairs to be thus, yet totally blind (not merely physically blind,—which he was—but spiritually also) questioned Sañjaya,[^gov_1_1_51] with a desire to learn of the victory of Suyodhana[^gov_1_1_52] (his own son thus):—
+
+[^gov_1_1_50]: Lit: 'the bearer of the kingdom', the father of Duryodhana.
+
+[^gov_1_1_51]: The minister, charioteer and envoy of Dhṛitarāshṭra.
+
+[^gov_1_1_52]: Same as Duryodhana, the son of Dhṛitarāshṭra, and cousin-enemy of the Pāṇḍavas.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -835,4 +953,13 @@ mamakara/ahankaara all the time. Jiva does not know to differentiate between व
 With his grace, he gets to know that Viveka wins over in the end (Pandavas). To this, Sanjaya first tells him what is happening there.
 
 Sanjaya says – दृष्ट्वा तु - ‘tu’ – the moment he saw, he got some kind of fear. This is told till
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Sanjaya narrating all the events at Kurukshethra to DhRutharaashtra)
+
+DhRutharaashtra said: “O Sanjaya ! My sons (one hundred of them, headed by DhuryoDhana) and Paandava-s (five of them – YuDhishtira, Bhiima, Arjuna, Nakula and Sahadheva), having assembled at the holy land (Dharma-Kshethra) of Kurukshethra, what did they do, eager to fight.
+
+(Sanjaya, the son of GavalgaNa, is the Minister and Personal-Advisor and also the Chariot-Driver for DhRutharaashtra. And DhRutharaashtra’s wishful thinking and high expectations are that his unholy - aDhaarmic sons to win the war at the Holy Land - Dharma-Kshethra called Kurukshethra, and that too with Dharma personified as Bhagavaan Sri-Krishna being the Chariot-driver for Arjuna on the Paandava-s side).
 </details>

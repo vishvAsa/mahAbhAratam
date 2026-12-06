@@ -35,9 +35,53 @@ title = "02 अधश्चोर्ध्वम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Its branches, nurtured by the Gunas, spread below and above, its shoots are the sense-objects, and its rootlings are stretched below, producing actions in the world of men.
+
+Further: Its branches, etc. Hiranyagarbha and other beings, having for their limiting adjuncts the effects, have been spoken of as the branches of this tree. Of these, those who are evil-doers spread below, (taking birth) among animals etc., and the virtuous spread above, taking birth among the gods etc. These constitute the branches of the mundane tree. Further, they are nurtured by the Gunas, i.e., being watered as it were by the functions Sattva etc., they develop according to fitness. Further: In which tree the shoots, leaves, are the sense-objects, viz., colour etc., for they are connected with the functions of the senses, which stand for the tips of the branches. And its rootlings are stretched, spread out, below—and from the word 'cha', above as well. The tap root is the Lord alone; while these others are rootlings representing subtle impressions of particular enjoyments. Their effect is being stated: Producing actions, i.e., which result in actions later on, in the world of men. When (past) actions are exhausted, and people are born once more in the world of men on account of the impressions of what has been enjoyed in the worlds above and below, they have an inclination for actions in keeping with these impressions. The fitness to perform action is limited to this world alone, and so it is said, 'in the world of men'[^sr1].
+
+[^sr1]: This world is called the Karmabhumi, or the place for action, and the results of good and evil actions performed here, men reap in heaven or hell. After exhausting by enjoyment or suffering the fruit of such action, souls are again embodied as human beings.
 </details>
 
 <details><summary>Telang</summary>
 
 Upwards and downwards extend its branches, which are enlarged by the qualities, and the sprouts of which are sensuous objects. And downwards to this human world are continued its roots which lead on to action.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(15.2–5)*
+
+Downwards and upwards are stretched its branches which are enlarged by the qualities; its sprouts are the objects of senses. Downwards its roots, leading to action, are extended to this world of men. Its form cannot here (below) be thus known, nor (its) end, nor (its) beginning, nor (its) support. Cutting, with the hard weapon of unconcern, this Aswattha of roots firmly fixed, then should one seek for that place repairing whither one returneth not again (thinking)--I will seek the protection of that Primeval Sire from whom the ancient course of (worldly) life hath flowed.--Those that are free from pride and delusion, that have subdued the evil of attachment, that are steady in the contemplation of the relation of the Supreme to the individual self, from whom desire hath departed, freed from the pairs of opposites known by the names of pleasure and pain (and the like), repair, undeluded, to that eternal seat.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Below and above spread its branches, nourished by the Gunas; sense-objects are its buds; and below in the world of man stretch forth the roots, originating action.
+
+> *Note:* Below: from man downwards.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Its branches shoot to heaven and sink to earth,  
+Even as the deeds of men, which take their birth  
+From qualities: its silver sprays and blooms,  
+And all the eager verdure of its girth,  
+Leap to quick life at kiss of sun and air,  
+As men's lives quicken to the temptings fair  
+Of wooing sense: its hanging rootlets seek  
+The soil beneath, helping to hold it there,
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Downwards and upwards spread the branches of it, nourished by the qualities[^277]; the objects of the senses its buds; and its roots grow
+
+downwards, the bonds of action in the world of men.(2)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Downwards and upwards spread the branches of it, nourished by the qualities; the objects of the senses its buds; and its roots grow downwards, the bonds of action in the world of men. (2)
+
+**अधः** below; **च** and; **ऊर्ध्वं** above; **प्रसृताः** spread; **तस्य** of that; **शाखाः** the branches; **गुणप्रवृद्धाः =** **गुणैः प्रवृद्धाः** by the qualities, nourished; **विषयप्रवालाः = विषयाः प्रवालाः यासां ताः** objects of the senses, sprouts, whose, they; **अधः** below; **च**and; **मूलानि** the roots; **अनुसंततानि** ramified; **कर्मानुबंधीनि = कर्म अनुबंधः येषां तानि** action, the bond, whose, they; **मनुष्यलोके मनुष्याणाम् लोके** of men, in the world.
 </details>

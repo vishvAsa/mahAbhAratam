@@ -95,6 +95,10 @@ title = "27 यत्करोषि यदश्नासि"
 <details><summary>Mahadeva Sastri</summary>
 
 Whatever thou doest, whatever thou eatest, whatever thou sacrificest, whatever thou givest, in whatever austerity thou engagest, do it as an offering to Me.
+
+Whatever thou doest of thy own accord (i.e., not enjoined in the śâstra) and whatever thou offerest in sacrifice as enjoined in the śruti or the smṛiti, whatever thou givest—such things as gold—to the brâhmaṇas and others,...do all that as an offering to Me.
+
+Now listen as to what will accrue to you doing thus:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -113,4 +117,16 @@ Whatever thou doest, whatever thou eatest, whatever thou sacrificest, whatever t
 यत् करोषि, प्राप्तं प्राप्तं यद् अश्नासि, श्रौतं स्मार्तं वा यज् जुहोषि, ब्राह्मणादिभ्यो हिरण्यान्नादि  
 यद् ददासि, कृच्छ्र-चान्द्रायणादि यत्तपस्यसि, तत् सर्वं मद्-अर्पणं कुरुष्व समर्पयेत्यर्थः ।  
 त्वद्-अर्पण-बुद्ध्या सर्वं कुर्वतो मम किं स्याद् इत्याकाङ्क्षायां कर्मणां मयि समर्पितत्वात् निर्मुक्त-कर्म-बन्धनो भूत्वा विदेहमुक्तो भवसीत्याह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यद्यद्यात्रार्थं गमनागमनादि लौकिकं कर्म करोषि, यच्च देहधारणायाश्नासि, यच्च वैदिकं होमदानतपःप्रभृतिकं नित्यनैमित्तिकं कर्म करोषि, तत्सर्वं मदर्पणं कुरुष्व। अर्प्यत इत्यर्पणम्।  
+एवं कुर्वतस्तव यत्फलं भवति तच्छृणु—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+कर्म करोषि निर्वर्तयसि यत् किमपि अश्नासि भक्षयसि अथवा सर्वान् विषयान् सेवसे । यत् अग्नौ होमादिकं जुहोषि करोषि यत् ददासि स्त्रीपुत्रादिभ्यः अन्नवस्त्रादिकं प्रयच्छसि यत् तपस्यसि तपः स्वधर्मादिकं कृच्छ्रचांद्रायणादिकं करिष्यसि तत् उक्तं अनुक्तलक्षणं सर्वं मदर्पणं मयि वासुदेवे अर्पणं समर्पणं यथा भवति तथा कुरुष्व ।  
+यदि भक्तेभ्य एव मोक्षं ददासि नाभक्तेभ्यः तर्हि तवापि किं रागद्वेषादिकृतं वैषम्यमस्ति? नेत्याह । सम इति । हे पार्थ ! अहं सर्वभूतेषु सर्वाणि च तानि भूतानि च सर्वभूतानि तेषु सर्वभूतेषु ब्रह्मादिमशकांतेषु समः समानः अस्मि । समत्वेन मे मम द्वेष्यः द्वेष्टुं योग्यः
 </details>

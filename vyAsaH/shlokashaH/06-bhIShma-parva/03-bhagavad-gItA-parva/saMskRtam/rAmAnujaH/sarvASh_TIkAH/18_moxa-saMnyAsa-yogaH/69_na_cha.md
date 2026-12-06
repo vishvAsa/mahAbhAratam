@@ -82,4 +82,13 @@ The first reference is to those who are not worthy to hear the Gita. It is meant
 <details><summary>Govindacharya</summary>
 
 ‘There is not one among mankind who does Me dearer service than he; nor shall there be on earth any one dearer to Me than he.’
+
+There has not been in the past one man in all mankind, who has done to Me dearer service than he, and one such is not going to be in the future. The reference in this verse to those outside the God-lovers, is with the object of strongly placing them in contrast (with the Lovers). The exposure of the wicked is more imperious than the laudation of the good in as much as the former are most despicable.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(anyone doing SaraNaagathi through an Aacharya is guaranteed Salvation)
+
+“Among all the human beings, there is none who serves Me better than the one who preaches this Bhagavad-Gita to My devotees. There will be none more dearer to Me, on this Earth, than he who propagates this Bhagavad-Gita, relentlessly.
 </details>

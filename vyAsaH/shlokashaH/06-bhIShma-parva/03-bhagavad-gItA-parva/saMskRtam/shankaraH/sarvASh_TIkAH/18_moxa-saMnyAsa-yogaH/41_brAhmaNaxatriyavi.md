@@ -344,6 +344,22 @@ Which, again, are those duties; They are being spoken of:
 <details><summary>Mahadeva Sastri</summary>
 
 Of Brâhmaṇas and Kshatriyas and Vaisyas, as also of Sûdras, O Parantapa, the duties are divided according to the qualities born of nature.
+
+The whole saṁsâra, manifested as action, instruments of action, and results, made up of the guṇas (Sattva, Rajas, and Tamas), and set up by avidyá,—the evil of samsâra has been thus described as well as its root. It has also been figuratively represented as a tree, in xv. 1, et seq. It has also been said that after having cut the tree of samsára asunder with the strong sword of non-attachment, "then That Goal should be sought after" (xv. 3, 4). From this it may follow that, as everything is made up of the three guṇas, a cessation of the cause of samsàra cannot be brought about. Now, it is with a view to show how its cessation can be brought about, with a view, further, to sum up the whole teaching of the Gìtâ-sàstra, and with a view to show what the exact teaching of the Vedas and the smṛitis is which should be followed by those who seek to attain the highest end of man,—it is with this view that the next section, from xviii. 41 onward, is commenced.
+
+Sûdras are separated from others—who are all mentioned together in one compound word—because Súdras are of one birth and are debarred from the study of the Vedas. Divided: the duties are allotted to each class, as distinguished from those pertaining to the other classes.—By what standard?—According to the qualities (guṇas) born of nature. Nature (svabhàva) is the Ísvara's Prakṛiti, the Màyâ made up of the three guṇas. It is in accordance with the guṇas of the Prakṛiti that duties—such as serenity and the like—are assigned to the Bráhmaṇas, etc. respectively.
+
+Or to explain in another way: The source of the Brāhmaṇa's nature (svabhāva) is the guṇa of Sattva; the source of the Kshatriya's nature is Rajas and Sattva, the latter being subordinate to the former; the source of the Vaisya's nature is Rajas and Tamas, the latter being subordinate to the former; the source of the Sūdra's nature is Tamas and Rajas, the latter being subordinate to the former. For, as we see, the characteristic features of their nature are serenity, lordliness, activity, and dullness respectively.
+
+Or to interpret yet in another way:—Nature (svabhāva) is the tendency (Saṁskāra, Vāsanā) in living beings acquired by them in the past births, and manifesting itself in the present birth by way of being ready to yield its effects: and this nature is the source of the guṇas, it being impossible for the guṇas to manifest themselves without a cause. The assertion that nature (Saṁskāra, Vāsanā) is the cause (of the guṇas) means that it is a kind of specific cause.[^ms_18_41_1] The duties, such as serenity, are assigned to the four classes in accordance with the guṇas of Sattva, Rajas and Tamas, which are brought into manifestation by their respective natural tendencies, and which lead to those duties as their natural effects.
+
+[^ms_18_41_1]: Nimitta-kāraṇa or secondary cause, as opposed to the Upādāna-kāraṇa or material cause of the guṇas, namely, Prakṛiti.—A.
+
+(Objection):— The duties of Brāhmaṇas, &c., are enjoined by the śāstra and are assigned to them by the śāstra. How then can it be said that they are divided according to the Sattva and other guṇas?
+
+(Answer):—There is no room here for any such objection. By the śāstra, too, are the duties—such as serenity— assigned to the Brāhmaṇas, &c., only in accordance with their respective guṇas, such as Sattva, but not independently of them. Wherefore it is said that duties are assigned according to guṇas, though it has also been said that they are assigned by the śástra.
+
+What then are those duties?—The answer follows:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -379,4 +395,32 @@ Of Brâhmaṇas and Kshatriyas and Vaisyas, as also of Sûdras, O Parantapa, the
 अथ वा सत्त्व-गुण-प्रभवो ब्राह्मणस्वभावः, सत्त्वोपसर्जन–रजः-प्रभवः क्षत्रिय-स्वभावः,  
 तमौपसर्जन–रजःप्रभवो वैश्य-स्वभावः, रजौपसर्जनतमःप्रभवः शूद्रस्वभाव इति तेषां स्वस्वभावप्रभवैः सत्त्वादिभिर् गुणैः शम-दमादि-कर्माणीतरेतरासंस्पृष्टतया प्रविभक्तानि व्यवस्थापितानि भवन्तीत्यर्थः ।  
 तत्र ब्राह्मणस्वाभाविककर्माण्र्याह—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+अध्ययनमात्रस्य भाव्यत्वे तत्र पुरुषप्रवृत्त्ययोगादध्ययनगृहीतेन स्वाध्यायेनेष्टं भावयेदित्यत्र स्वाध्यायविधेस्तात्पर्यमुपवर्णितमस्ति अत्रानेनेति स्वाध्यायमाह यच्छ्रुतयादितीष्टमिष्टं च स्वर्गाद्यवच्छिन्नप्रवृत्तिरूपशब्दभावनाभाव्यमपि तत्कर्मिकायामुक्तभावनायां स्वाध्यायरूपलिङ करणत्वस्य स्वाध्यायोऽध्येतव्य इत्यनेन प्रमाणेन बोधितत्वात्प्रमाणस्य हि नास्त्यतिभार इति पदार्थेऽपिंशब्दस्य करणत्वं नाप्रामाणिकमिति भावः । शब्दानुपस्थितस्यापि शाब्दे भाने दृष्टान्तमाह— यथाज्योतीति । स्वरूपतो नामधेयान्वयप्रकारश्चात्रैव वक्ष्यति—नत्वनभिहितविशेषणेति । एतेनैतदुक्तं भवति । विशिष्टान्वयबोधरूपे शाब्दबोधे विशेषणोपस्थितिरूपं ताविना विशिष्टबोधादर्शनात् । नतूपस्थितौ शब्दवृत्तिजन्यत्वमपेक्षितं गौरवादनुपयोगाच्च । तथाच प्रत्यक्षेण मनःप्रभृतिसहकृतेनोपस्थितस्य प्रवृत्त्यभिधायकशक्तिविशिष्टलिङः शब्दादनुपस्थितस्यापि करणत्वेन शाब्दभावनानन्वयितया शाब्दबुद्धिविषयत्वं नाप्रामाणिकमिति । अथैवमर्थाध्याहारवादिनः प्राभाकरस्य विजयः शाब्दी ह्याकाङ्क्षा शब्देनैव प्रपूर्येत इति सिद्धान्तभङ्गश्चेति चेन्न । शब्देनैव प्रपूर्येत इति नियमस्यापरित्यागेन सिद्धान्तभङ्गाभावादर्थाध्याहाराप्रसङ्गाच्च । नचैवं लिङाद्युपस्थापकशब्दापेक्षाप्रसङ्ग इति वाच्यमाशयानवबोधात् । तथाहि साकाङ्क्षस्य कस्यचिच्छब्दस्य श्रवणानन्तरं तदर्थान्वयिवस्तुगोचराकाङ्क्षाहि शाब्दी साच शब्देनैव शाम्यति ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+स्वभाव ईश्वरस्य प्रकृतिस्त्रिगुणात्मिका माया सा प्रभवो येषां गुणानां ते स्वभावप्रभवाः तैर्गुणैः सत्त्वादिभिः शमादीनि परिचर्यान्तकर्मणि प्रविभक्तानि ब्राह्मणादीनाम् शूद्राणाञ्चेति संवन्धः । अथवा स्वभावस्य प्रभवाः कारणानि तैः, स्वभावश्च स्वोभावः स्वभावः । तत्तदसाधारणो धर्मः । ऽब्राह्मणस्वभावस्य सत्त्वगुणः प्रभवः क्षत्रियस्वभावस्य सत्त्वोपसर्जनं रजः प्रभवः । वैश्यस्वभावस्य तम उपसर्जनं रजः प्रभवः । शूद्रस्वभावस्य रजौपसर्जनं तमः प्रभवः । प्रशान्त्यैश्वर्येहामूढतास्वभावदर्शनाच्चतुर्णाम्ऽ इति भाष्यम् । अथवा जन्मान्तरकृतसंस्कारः प्राणिनाम् वर्तमानजन्मनि स्वकार्याऽभिमुखत्वेन अभिव्यक्तः स्वभाव उच्यते प्रकृतिरिति च । स्वभावः प्रभवो येषां गुणानां तैरित्यर्थः । गुणप्रादुर्भावस्य निष्कारणत्वाऽनुपपत्तेः स्वभावः कारणम् इति कारणविशेषस्योपादानम् । ऽसत्त्वं प्रकृतिजैर्मुक्तम्ऽ इति पूर्वश्लोके एव यद्यपि गुणानां प्रादुर्भावस्य कारणमुक्तम्-प्रकृतिजैरिति तथापि तत्र प्रकृतिर्माया सा उपादानकारणम् गुण प्रादुर्भावस्य । इह तु प्रकृतिः स्वभावो वासना सा निमित्तकारणं गुणप्रादुर्भावस्योक्तमित्यपुनरुक्तम् । एवं स्वभावप्रभवैः प्रकृतिप्रभवैर्वासनाप्रभवैः सत्त्वादिगुणैः स्वकार्यानुरूपेण शमादीनि कर्माणि परिचर्या च
+
+ब्राह्मणादीनां शूद्राणां च प्रविभक्तानीत्यर्थः । शास्त्रेणाऽपि ब्राह्मणादीनां सत्त्वादिगुणविशेषाऽपेक्षयैव शमादीनि कर्माणि शूद्राणां परिचर्या च गुणविशेषापेक्षयैव प्रविभक्तानि, न गुणविशेषाऽनपेक्षयां इति शास्त्रप्रविभक्तान्यपि कर्माणि गुणप्रविभक्तानीत्युच्यन्ते ।  
+अवतरणम्-कानि पुनस्तानि कर्माणि ? इत्युच्यन्ते त्रिभिः । तत्र ब्राह्मणस्य तावदाह -शम इति ।  
+व्याख्या-अत्र भाष्यम् ऽशमो दमश्च यथाव्याख्याताथौꣳऽ इति । तत्रानन्दगिरिः- ऽअन्तःकरणोपशमो शमः । दमो बाह्यकरणोपरतिरित्युक्तं स्मारयति-यथेति ।ऽ इत्याह । षोडशेऽध्याये -ऽअभयम्ऽ इत्यादिदैवसंपत्प्रदर्शनसमये-ऽदमश्च बाह्यकरणानामुपशमः । अन्तःकरणस्योपशमं शान्ति वक्ष्यतिऽ इति भाष्ये । अभयम् इत्यादि श्लोके उक्तम् । ततश्च ऽअहिंसा सत्यम्ऽ इत्यादि श्लोके भाष्ये-- ऽशान्तिरन्तःकरणस्योपशमः ।ऽ इत्युक्तम् । (एवमेव) श्रीधरस्वामिमधुसूदनसरस्वतीनीलकण्ठधन तिभिरपि शमदमशब्दौ व्याख्यातौ । किन्तु रामानुजाचार्येण तौ अन्यथा उक्तौ -शमो बाह्येन्द्रियनियमनम् । दमोऽन्तःकरणनियमनम् ।ऽ इति । तत्र व्याकरणकोशपर्यालोचनायाम् भगवच्छङ्कराचार्यकृतं व्याख्यानमेव रमणीयं प्रतिभाति नेतरन् । तथा हि वैयाकरणसिद्धान्तकौमुद्याम् उक्तम्- ऽदमु उपशमे अन्तर्भावितण्यथौऽयम् । न तु शमिवदकर्मकःऽ इति । तथा च शमेरकर्मकत्वात् मुनिः शाम्यति इति प्रयोगे मुनिः शान्ति प्राप्नोतीत्यर्थः । वृषभोऽयं दान्तः स्वामिनेति वृषभस्यदमं कृतवान् तत्स्वामी इत्यर्थः प्रतीयते । अमरकोशेऽपि- ऽशमथस्तु शमः शान्तिर्दान्तिस्तु दमथो दमःऽ इत्येवमुक्तम् । तथा च ऽअन्तःकरणस्यैव जीवोपाधित्वेन शमुधातोरकर्मकत्वात् स्वरूपभूतस्य अन्तःकरणस्यैवोपशमः शमपदवाच्यो भवितुमर्हति । दमुधातोस्तु सकर्मकत्वात् स्वेतरभूतानाम् बाह्येन्द्रियाणामेव उपशमो दमपदवाच्यः स्यादिति स्पष्टम् । एवञ्च भगवच्छङ्कराचार्यस्य सर्वज्ञस्य प्रातिकूल्ये प्रवृत्तोऽयं रामानुजाचार्यः सर्वथोपेशणीय एव प्रेक्षावद्भिरिति स्फुटं व्याकरणक्रोशप्रामाण्यादिति ॥ तपः शारीरादि सप्तदशे व्याख्यातम् । शौचं बाह्यान्तरभेदेन व्याख्यातं षोडशे । तथा क्षान्तिराक्रुष्टस्य ताडितस्य वा अन्तर्विक्रियाऽनुत्पत्तिरिति षोडशे व्याख्यातम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हे परंतप शत्रुतापन, ब्राह्मणानां क्षत्रियाणां वैश्यानां शूद्राणां च कर्माणि प्रविभक्तानि प्रकर्षेण परस्परं विभागेन व्यवस्थितानि । कैः? स्वभावप्रभवैर्गुणैः, स्वभावः पूर्वजन्मसंस्कारः, स एव प्रभवः कारणं येषां तैः सात्त्विकादिगुणैः । तथा हि— सत्त्वप्रधाना ब्राह्मणाः, सत्त्वोपसर्जनरजःप्रधानाः क्षत्रियाः, तमौपसर्जनरजःप्रधाना वैश्याः, रजौपसर्जनतमःप्रधानाः शूद्रा इति । यद्यपि ब्राह्मणादीनां कर्माणि शास्त्रेणैव प्रविभक्तानि, तथापि शास्त्रस्यापि पुरुषस्वभावगुणापेक्षत्वाद्गुणैः प्रविभक्तानीत्युच्यन्ते ।  
+तत्र ब्राह्मणस्य स्वाभाविकगुणकृतानि कर्माण्याह— शमोऽन्तरिन्द्रियनिग्रहः, दमस्तु बहिरिन्द्रियनिग्रहः, तपः शारीरादिकं पूर्वाध्यायोक्तम्, शौचं बाह्याभ्यन्तरम्, क्षान्तिः क्षमा, आर्जवं परेषु मनोनुरूपं बाह्यवाक्चेष्टाप्रदर्शनम्, ज्ञानं शास्त्रीयम्, विज्ञानमनुभवः, आस्तिक्यमागमार्थेषु सत्यत्वनिश्चयः; एतच्छमादिकं स्वभावजं स्वभावगुणजन्यं ब्राह्मं ब्रह्मजातेरिदं कर्म। यद्यपि चातुर्वर्ण्यस्यापि सात्त्विकावस्थायां शमादीनि भवन्ति; तथापि बाहुल्येन ब्राह्मणे भवन्ति, अस्य सत्त्वस्वभावत्वात्। वर्णान्तरे तु मत्त्वोद्रेकवशेन कदाचिद्भवन्तीति। तदभिप्रायेण स्मृतिपुराणादिषु शमादीनां सर्ववर्णसाधारणधर्मेत्वोक्तिः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+सत्त्वात् ब्राह्मणजातिस्वभावः । सत्त्वोपसर्जनात् रजसः क्षत्रियजातिस्वभावः तमौपसर्जनात् रजसः वैश्यजातिस्वभावः केवलात् तमसः शूद्रजातिस्वभावः इति उक्तम् । तत्र कस्य वर्णस्य कः स्वभावः इत्यपेक्षायां चतुर्णां वर्णानां स्वभावान् दर्शयति । शम इति । हे पार्थ ! एतत् ब्रह्मकर्म ब्रह्मणः ब्राह्मणस्य कर्म ब्रह्मकर्म स्वभावजं स्वभावात् जातं स्वभावजं अस्ति । एतत्किम् । शमः अंतःकरणनियमः चेत्यपरं दमः बाह्येन्द्रियोपरमः च तपः कृच्छ्रचांद्रायणादि च शौचं मृज्जलाभ्यां देहसंस्कारः च क्षांतिः सहिष्णुता च आर्जवं अकुटिलतया ऋजुस्वभावः च ज्ञानं सर्वशास्त्राभिज्ञत्वं चेत्यपरं विज्ञानं अनुभवजन्यं ज्ञानं चेत्यपरं आस्तिक्यं वेदोक्तेषु कर्मसु विश्वासः परलोकः अस्ति इति निश्चयः ।
+
+वप्रभवाः तैः स्वभावप्रभवैः । द्विजातिसंस्काररहितत्वात् शूद्राणां ब्राह्मणादिसमासात् पृथक्करणं ज्ञेयम् ।  
+क्षत्रियस्य स्वाभाविकं कर्म आह । शौर्यमिति । हे पार्थ ! त्वं एतत् प्रसिद्धं क्षात्रं क्षतात् दुःखात् त्रायते संरक्षते इति क्षत्रं क्षत्रस्य क्षत्रियस्य इदं क्षात्रं कर्म स्वभावजं स्वभावात् जातं स्वभावजं नैसर्गिकम् । जानीहि इति अध्याहारः । एतत् किम् । शौर्यं शूरस्य कर्म शौर्यं पराक्रमः चेत्यपरं तेजः प्रागल्भ्यं चेत्यपरं धृतिः धैर्यं चेत्यपरं दाक्ष्यं दक्षस्य कुशलस्य इदं दाक्ष्यं कौशल्यं अथवा
 </details>

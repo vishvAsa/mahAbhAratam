@@ -35,9 +35,37 @@ title = "76 राजन्संस्मृत्य संस्मृत्�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 O king, recalling often this wonderful and sacred dialogue between Keshava and Arjuna, I rejoice again and again.
+
+Further, O king etc. I rejoice, I get horripilation; or it may mean, I find joy. The rest is clear.
 </details>
 
 <details><summary>Telang</summary>
 
 O king! remembering and (again) remembering this wonderful and holy dialogue of Kesava and Arguna, I rejoice over and over again.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(18.76–77)*
+
+O King recollecting and (again) recollecting this wonderful (and) holy converse of Kesava and Arjuna, I rejoice over and over again. Recollecting again and again that wonderful form also of Hari, great is my amazement, O king, and I rejoice ever more.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+O King, as I remember and remember this wonderful and holy dialogue between Keshava and Arjuna, I rejoice again and again.
+
+> *Note:* King: Dhritarâshtra.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+O King, remembering, remembering this marvellous and holy dialogue between Keshava and Arjuna, I rejoice again and again.(76)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+O King, remembering, remembering this marvellous and holy dialogue between Keshava and Arjuna, I rejoice again and again.(76)
+
+**राजन्** O King; **संस्मृत्य** having remembered; **संस्मृत्य** having remembered; **संवादम्** dialogue; **इमं** this; **अद्भुतं** marvellous; **केशवार्जुनयोः = केशवस्य च अर्जुनस्य च** of Keshava, and, of Arjuna, and; **पुण्यं** holy; **हृष्यामि** (I) rejoice; **च** and; **मुहुः** again; **मुहुः** again.
 </details>

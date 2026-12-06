@@ -121,6 +121,12 @@ Just as a lotus leaf is not wetted by water, actions do not affect or defile a p
 <details><summary>Govindacharya</summary>
 
 Whoso performeth acts, ascribing them to matter (brahma), and abandoning all attachment, is not touched by sin, like unto the lotus-leaf unwetted by water.
+
+The term brahma here signifies prakṛiti (matter). That such application of the term obtains, is exemplified by such passages as:—
+
+'The great brahma (matter) is my womb (seat)' (xiv-3) Whoso performs work, reflecting that all activities such as hearing, seeing etc., pertain to matter, and matter's modifications into the organized forms of senses; and whoso therefore, performs work imputing it to brahma (matter), and, renouncing all attachment, thinks 'naught do I do,' he remains uncontaminated with the sin that arises from the misconception of taking matter for ātma,—that causes bondage.
+
+The analogy to this idea is that of the lotus-leaf and water. Though they are in contact with each other, water remains intact with reference to the leaf.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -334,4 +340,11 @@ punya and paapa as both bind one to samsara.
 of a Lotus leaf is not just for showing the aspect of mere association but a Lotus leaf is born in water, grows in water, lives in water etc. and so everything happens in water itself for it. Even then it does not get tainted by any effects of water. In the same way, the Jivatman who is having enjoyment, existence etc under the influence of Matter does not get tainted by its effects such
 
 as देहात्मभ्रमे and so on. That is the भाव.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The true Karma-Yogi, who does everything without any attachment to the Karma-Phalam, ascribing all karmas to Brahman (the PrakRuthi, material nature) is not affected by any sin, similar to a lotus-leaf that is untouched by water (even though the lotus leaf is always in water, it just rolls down, but does not stick to the leaf anytime).
+
+(in this context, Brahman is to be understood as PrakRuthi, as explained in 14-3 as “mama yoni:-mahath Brahma ….“. A Realized Soul is aware that he / she will not be contaminated with any sin, since he / she is not identifying the Soul with the body. It is always the body that is made up of the 5 elements of PrakRuthi and the Soul is independent of PrakRuthi, similar to a lotus-leaf that is always in water, but any amount of water poured on it, will only roll down, but never sticks to that lotus-leaf).
 </details>

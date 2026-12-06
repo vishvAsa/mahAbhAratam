@@ -44,6 +44,8 @@ title = "06 एतान्यपि तु"
 <details><summary>Govindacharya</summary>
 
 'That such works as these ought to be done, forsaking attachment and fruits, is, Pārtha! My best and veritable verdict.'
+
+Inasmuch as Yajña, Dāna, Tapas etc., are lustrational to the upāsakas, and partake of the nature of My worship, they must like the upāsana itself, be practised daily by the Moksha-aspirant till time of dissolution, forsaking attachment=idea of 'my-ness' (mamatā), and forsaking fruits. This is My true and best opinion.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -232,4 +234,13 @@ Bhagavan only.
 उत्तमम् – Indicates that all other views are to be rejected as this is superior.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna) This is My (Bhagavaan Sri-Krishna’s) final (firm) and best opinion (doctrine / view),that these three acts (Yajna, dhaanam and thapasya) should be performed, with relinquishment of any and all attachment and also the fruits that may be obtained by doing these three must-do acts.
+
+(Lord Sri-Raama performed ASvameDha Yajna, with Gold Sitha-dhevi)
+
+(All of us are expected to do these three acts – Yajna, dhaanam and thapasya, with absolute abandonment of three things - KarthRuthva-thyaaga, Mamathaa-thyaaga and Phala-thyaaga. Bhagavaan Sri-Raama performed Yajna-s, King Bali gave dhaanam to Lord Sri Vaamana and the 4-faced Brahma did Thapasya for Thousands of years).
 </details>

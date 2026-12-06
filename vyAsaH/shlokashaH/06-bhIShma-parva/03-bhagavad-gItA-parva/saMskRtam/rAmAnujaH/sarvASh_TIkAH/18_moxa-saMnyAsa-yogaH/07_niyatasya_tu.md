@@ -202,6 +202,26 @@ It is for this reason that the renunciation of obligatory and occasional actions
 <details><summary>Govindacharya</summary>
 
 'Abstention from a prescribed duty is not meet. Such abstention out of misconception, is considered as Tāmasa.
+
+Prescribed (niyata) duties are the Nitya, Naimittika etc.,—the Mahāyajña.[^gov_18_7_1] Ceasing altogether to perform them is not rightful, as according to : 'Actionless, thou shalt not be able even to sustain they bodily existence' (Gī : III-8),' even bodily existence would (without action) be impossible. As for sustaining bodily existence, it (has been shown that it) must be done from partaking of the vestiges of food after its consecration to Yajña, only such food being conducive to produce holy knowledge. Otherwise, as declared in : 'But those who cook for self-enjoyment—sinners—incur sin' (Gī : III-13), food unconsecrated to Yajña is sinful, and such food is productive of erroneous knowledge in the mind. For, as affirmed by the Śruti : 'O Somya ! mind verily is formed of food,'[^gov_18_7_2] etc., mind is by food verily fed and nourished ; also, that knowledge of the kind of direct apperception of Brahm (Brahma-sākshātkāra=God-cognition) is dependent on the purity of food, is evidenced by such passages as : 'Food (being) pure, mind (becomes) pure ; mind (being) pure, sustained (or perfect)[^gov_18_7_3] memory (ensues) ; memory obtained, the loosening (follows) of all knots (bondage).'[^gov_18_7_4]
+
+[^gov_18_7_1]: Vide : note 2, p : 96 ; note 2, p : 97.
+
+[^gov_18_7_2]: 'Anna-mayam etc.,'
+
+[^gov_18_7_3]: Perfect memory means incessant meditation or memory of God.
+
+[^gov_18_7_4]: Chh : Up : VI-5-4 and VII-26-2
+
+Hence, since Mahāyajñas, etc.,[^gov_18_7_5]—the Nitya, Naimittika-duties—practised until the last moment of departure, are worthy of adoption as leading to Brahm-knowledge, abstention therefrom is not meet. The ceasing, thus, to do knowledge-creating work, influenced by ignorance (moha) is called tāmasa. For to tamas as origin is traceable the idea of abstention, arising from ignorance; ergo, an effect of tamas. That tamas is indeed the root of ignorance or unwisdom was declared in: ‘Inattention and infatuation, come from Tamas, as well as unwisdom, (Gī: XIV-17).
+
+[^gov_18_7_5]: Vide : note 2, p : 96 ; note 2, p : 97.
+
+Ignorance or unwisdom is that which is hostile to wisdom, and it is erroneous (or perverted=viparita) knowledge.
+
+The same is illustrated further on as in: ‘That intellect is Tāmasa, Pārtha! which, (being) enshrouded in Tamas (mis)apprehends Adharma as Dharma and all things pervertedly.’ (Gī: XVIII-32).
+
+Hence, the surceasal to perform nitya, naimittika etc., duties arises from perverted knowledge.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -867,4 +887,13 @@ If we say we will eat anything – it will lead to vipareeta jnaana – ayajnash
 here includes even kaamya karmas performed without desire in fruits – फलाभिसन्धिरहित काम्यकर्मs.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The Renunciation of obligatory-karmas (must-do acts – Nithya and Naimiththika Karmas - like SanDhyaa-Vandhanam, Pancha-Mahaa-Yajna-s, AmaavaaSya TharpaNam etc..,) is not appropriate (not proper). Such non-performance of all the obligatory duties due to delusion (because of ignorance) is considered as Thaamasik in nature.
+
+(we are what we eat. All animals and birds feel pain & pleasure as we do)
+
+(Thaamasik people can not understand the necessary and must-know conditions that determine the real attributes to define an object - Svaruupa-Niruupaka-Dharma, whereas the Raajasik people always misunderstand the qualities of an already well-established and determined object - Niruupita-Svaruupa-ViSeshaNa-s. Both Raajasik and Thaamasik people indulge in sinful activities, even in such daily activities of taking the appropriate food, as given in Bhagavad-Gita 3-13 that the sinful ones eat only sin, by cooking the food for themselves and not offering to Bhagavaan Sri-Krishna. For a proper mind-set to discharge the obligatory duties, proper food habits are very important, as stated in Chaandhogya-Upanishat 6-5-4 - that the mind consists of food …, stated as: “.. अन्न-मयꣳ हि सोम्य मनः आपो-मयः प्राणस् तेजो-मयी वाग् इति भूय एव मा भगवान् विज्ञापयत्व् इति तथा सोम्येति होवाच ॥ Also, Chaandhogya-Upanishat 7-26-2 says that when the food that we eat is pure, then ONLY our mind becomes pure, and when the mind is pure, we are released from all the knots of the heart – Samsara-banDhanas, stated as:“… आहार-शुद्धौ सत्त्व-शुद्धौ ध्रुवा स्मृतिः स्मृति-लम्भे सर्व-ग्रन्थीनां विप्रमोक्षः …“. If not, from Thaamasik nature, negligence, ignorance and delusion will arise, as said in Bhagavad-Gita 14-17).
 </details>

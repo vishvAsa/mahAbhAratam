@@ -37,9 +37,28 @@ title = "11 न हि"
 Action cannot be entirely relinquished by an embodied being. He who relinquishes the fruit of action, is called a relinquisher.
 
 performing action, relinquishes the fruit of action is called a real relinquisher.
+
+It may be urged that better than relinquishment of the fruit of action is the renunciation of all action, for then there being no distraction from work, one attains the joy of steadfastness in knowledge. This is being answered: Action etc. Action cannot be entirely relinquished by an embodied being, by one who identifies himself with the body. As it has been said: "Verily, no one ever remains inactive even for a moment," etc. (III. 5). Therefore, he who, while
 </details>
 
 <details><summary>Telang</summary>
 
 Since no embodied (being) can abandon actions without exception, he is said to be possessed of abandonment, who abandons the fruit of action.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Actions cannot be entirely relinquished by an embodied being, but he who relinquishes the fruits of action is called a relinquisher.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Nor indeed can embodied beings completely relinquish action; verily he who relinquisheth the fruit of action, he is said to be a relinquisher, (11)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Nor indeed can embodied beings completely relinquish action; verily he who relinquisheth the fruit of action he is said to be a relinquisher. (11)
+
+**न** not; **हि** indeed; **देहभृता** by the embodied; **शक्यं** possible; **त्यक्तुं** to abandon **कर्माणि** actions; **अशेषतः**without remainder; **यः** who; **तु** indeed; **कर्मफलत्यागी = कर्मणः फलस्य त्यागी** of action, of fruit, abandoner; **सः** he; **त्यागी** abandoner; **इति** thus; **अभिधीयते** is called.
 </details>

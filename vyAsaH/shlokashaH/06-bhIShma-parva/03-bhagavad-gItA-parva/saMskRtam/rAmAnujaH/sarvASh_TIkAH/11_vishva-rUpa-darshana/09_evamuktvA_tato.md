@@ -61,7 +61,19 @@ And that form was like this:
 
 <details><summary>Govindacharya</summary>
 
-So saying then, O king! Hari,footnote{Hari=The 361st and 656th name of Vishṇu=He who removes obstacles or sins. Also vide Mahā: bhā Śānti-parva III-43-39.} the Great Lord of yoga, disclosed to Pārtha, His Supreme Sovereign spectacle.
+So saying then, O king! Hari,[^gov_v_11_9_1] the Great Lord of yoga, disclosed to Pārtha, His Supreme Sovereign spectacle.
+
+[^gov_v_11_9_1]: Hari=The 361st and 656th name of Vishṇu=He who removes obstacles or sins. Also vide Mahā: bhā Śānti-parva III-43-39.
+
+So saying, He who was seated as Charioteer in the chariot, Arjuna's own maternal brother-in-law[^gov_11_9_1] (!) the Great Lord of yoga—or united centre of Perfections and Magnificence—or the Lord of wonderful Powers—Hari,[^gov_11_9_2]—Who is Parabrahma Nārāyaṇa,—unravelled to Arjuna, His own paternal brother-in-law,[^gov_11_9_3] His extraordinary Sovereign Form;—the Form, the Seat of all the diverse and wonderful Kosmos; the Form, commanding all.
+
+[^gov_11_9_1]: Maternal uncle's son.
+
+[^gov_11_9_2]: See footnote 2, p. 351.
+
+[^gov_11_9_3]: Paternal aunt's son.
+
+That Form, was like this:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -259,4 +271,9 @@ relation he had with Arjuna.
 essential nature and also through दिव्य  
 मङ्गलविग्रह – HIS divine auspicious form. Meaning of  
 प्रशासितृ is अधिष्ठातृत्व – being the refuge.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Sanjaya said: “O King! (Dhrutharaashtra) Having spoken thus, the Supreme Lord of all Yoga (Bhagavaan Sri-Krishna, with all the Supreme and wonderful KalyaaNa-Gunas, who is none other than the Aadhi-Purusha, Parama-Padha-NaaTha, the Supreme Lord Sriman-Narayana), revealed His majestic, Supreme Cosmic form to Arjuna.
 </details>

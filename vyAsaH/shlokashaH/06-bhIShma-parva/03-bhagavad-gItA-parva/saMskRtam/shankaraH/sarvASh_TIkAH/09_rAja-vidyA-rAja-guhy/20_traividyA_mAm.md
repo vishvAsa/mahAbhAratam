@@ -118,6 +118,10 @@ And asadya, having reached; surendra-lokam, the place (world) of the kind of god
 <details><summary>Mahadeva Sastri</summary>
 
 Men of the three Vedas, the soma-drinkers, purified from sin, worshipping Me by sacrifices, pray for the goal of heaven; they reach the holy world of the Lord of the Gods and enjoy in heaven the heavenly pleasures of the Gods.
+
+Those men of wisdom who are devoted to Me, adoring Me by the sacrifices mentioned above, leading lives of Retirement in various forms described above, and regarding Me as One or as different,—they reach Myself according to their knowledge. But as regards those who are ignorant and who long for objects of desire,
+
+Men who know the three Vedas, the Ṛik, the Sâman and the Yajus; who drink Soma and are thereby purified from sins; who worship Me as the Vasus and other gods by sacrifices such as the Agnishtoma; who seek for Svarga as the reward of their sacrifices;—they go to the world of Indra who had performed a hundred sacrifices, and there enjoy supernatural (a-pràkṛita) pleasures.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -146,4 +150,10 @@ Men of the three Vedas, the soma-drinkers, purified from sin, worshipping Me by 
 तेनैव पूत-पापा विगत-कल्मषाः सन्तः स्वर्गतिं स्वर्ग-लोक-गमनं प्रति ये प्रार्थयन्ते ते कामिनः पुण्य-फलं सुरेन्द्र-लोकमासाद्य  
 दिवि स्वर्गे दिव्यानानुत्तमान् देव-भोगान् अश्नन्ति भुञ्जते ।  
 स्वर्ग-प्राप्तिर् अपि भगवत्-प्राप्ति-तुल्येति तत्राह--
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+थवा तिस्रः विद्याः अधीयते जानंति ते त्रैविद्याः । वेदत्रयोक्तकर्मतत्परा इत्यर्थः । इंद्रादिरूपेण मां वासुदेवं अत्रजानंतः संत: अवजानंति अपमानयंति ते अवजानंतः अज्ञानेन देवतांतरोद्देशेन मामेव यज्ञैः वेदत्रयविहितैः यज्ञैः इष्ट्वा पूजयित्वा स्वर्गतिं स्वर्गस्य गतिः फलं स्वर्गतिः तां अंतवत् स्वर्गफलं प्रार्थयंते इच्छंति । कथंभूताः त्रैविद्याः । सोमपाः सोमं यज्ञं संपाद्य तच्छेषं सोमं पिबंति ते सोमपाः अत एव पूतपापाः तेनैव सोमपानेन पूतं पापं येषां ते पूतपापाः शोधितैकमनसः । ते त्रैविद्याः पुण्यं पुण्यफलसाध्यं सुरेंद्रलोकं सुराणां देवानां इंद्रः सुरेंद्रः तस्य इंद्रस्य लोकः तं सुरेंद्रलोकं इंद्रलोकं आसाद्य प्राप्य दिवि स्वर्गलोके देवभोगान् देवानां भोगाः देवभोगाः तान् देवभोगान् अश्नंति भुंजंति । कथंभूतान् देवभोगान् । दिव्यान् दिवि स्वर्गलोके भवाः दिव्याः तान् ।  
+ते तमिति । ते वेदत्रयविहितकर्मपराः इंद्रादिदेवतायाजकाः तं प्रसिद्धं स्वर्गलोकं तत्रत्यं दिव्यभोगजन्यं सुखं भुक्त्वा अनुभूय पुण्ये पुण्यकर्मणि क्षीणे सति नश्यति सति स्वर्गलोकात् च्युताः संत: भ्रष्टाः संत: मर्त्यलोकं मर्त्यानां मनुष्याणां लोकः तं मर्त्यलोकं भूप्रदेशं विशंति प्रविशंति । एवं पुनरपि पूर्वसंस्कारयोगेन ते इंद्रादिदेवतायाजकाः त्रयीधर्मं वेदत्रयीविहितं कर्म अनुप्रपन्नाः संतः अनुयुक्ताः संत: गतागतं यातायातं वारंवारं स्वर्गं गत्वा पुनः मर्त्यलोकं प्रत्यागमनं लभंते प्राप्नुवंति । कथंभूताः ते । काम-
 </details>

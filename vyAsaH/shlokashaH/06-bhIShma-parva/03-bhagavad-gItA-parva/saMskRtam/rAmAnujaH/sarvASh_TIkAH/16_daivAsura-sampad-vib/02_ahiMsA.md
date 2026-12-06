@@ -200,3 +200,8 @@ title = "02 अहिंसा"
 
 'Harmlessness, veracity, wrathlessness, renunciation, serenity, slanderlessness, sympathy for life, relishlessness, gentleness, modesty, ficklelessness.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Non-violence, speak the truth, absolutely free from anger, renunciation (of all desires), tranquility, non-slander (no vilification of others), compassion to all beings, being detached from sense-objects, gentleness, sense of shame to indulge in forbidden acts and no temptations for sense-objects (are some qualities of those with Divine nature).
+</details>

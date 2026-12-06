@@ -229,3 +229,8 @@ There is no destruction for आत्म as it is nitya. But what is told as न
 able to attain the true state of existence which is स्वरूपाविर्भाव which happens in moksha.  
 Attaining the undesired state which is against its true nature is told as आत्मनाश here.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“As all the rivers that are in a spate, with their many currents of waters, are rushing straight towards the Ocean (only to lose their individual identities), so too, these great heroes, are rushing to enter Your flaming mouths (to end all their physical existence).
+</details>

@@ -87,6 +87,12 @@ Sri Krsna will declare later on: 'It is very hard to find such a great-souled pe
 <details><summary>Govindacharya</summary>
 
 'One perchance amid a thousand mortals strives for perfection. Even of those who so strive for perfection, 'tis seldom one knows Me truly.'
+
+Men are capable of acting in accordance with the behests of Sāstra. Thousands may so act, but hardly one is found who will persevere till the end—viz: perfection,—is attained. Of thousands again, who may be found to be sustaining in their efforts to reach the goal, scarcely one is discovered, who, understanding Me, works through Me to perfection. Of thousands who may know Me, rarely one knows Me verily as I am. Not one, is meant.. So it is declared further on thus:—
+
+(Sa mahātmā etc).: 'That great-souled one is most hard to find' (VII-19).
+
+(Māṁ tu veda etc): 'But Me, not one knows' (VII-26).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -291,4 +297,13 @@ is going to be taught here is meant by न कश्चि
 त् in bhashya.  
 
 Page 14 of 81
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among the thousands of beings endowed with discrimination (humans and gods), someone strives for perfection (for achieving the end-result - Salvation). And, among all those who are striving for perfection, someone only knows Me (Bhagavaan Sri-Krishna) and among those who know Me, someone only knows Me in reality.
+
+(The most fortunate YaSodha is that One-in-a-Million, with pure love for Krishna)
+
+(gods and humans are the only two who are endowed with discrimination to follow the scriptures. Among these humans and gods, only one-in-a-thousand will strive for perfection and among those who are striving for perfection, only-one-in-a-thousand will really know Bhagavaan Sri-Krishna. This literally translates to One-in-a-Million only, who will actually realize the Supreme Lord Sriman-Narayana. And, it is our choice whether we want to be that special One-in-a-Million and attain Sri-VaikunTam or we want to be one-among-the-Million who are just born and dead, life-after-life, with no end in sight, birth-after-death followed by death-after-birth and on and on).
 </details>

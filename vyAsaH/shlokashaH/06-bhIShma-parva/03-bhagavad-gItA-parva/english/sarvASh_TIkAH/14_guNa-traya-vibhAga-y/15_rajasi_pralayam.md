@@ -35,9 +35,35 @@ title = "15 रजसि प्रलयम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 If it meets with death when Rajas is predominant, then it is born amongst those who are attached to work; likewise if it meets with death when Tamas is predominant, then it is born in the wombs of irrational species.
+
+Further: If it meets etc. Meeting with death when Rajas is predominant, it is born amongst men attached to work; likewise if it meets with death when Tamas is predominant, then it is born in the wombs of irrational species like the animals.
 </details>
 
 <details><summary>Telang</summary>
 
 Encountering death during (the prevalence of) passion, he is born among those attached to action. Likewise, dying during (the prevalence of) darkness, he is born in the wombs of the ignorant.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Going to dissolution when passion prevails, one is born among those that are attached to work.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Meeting death in Rajas he is born among those attached to action; so dying in Tamas, he is born in the wombs of the irrational.
+
+> *Note:* Meeting... Rajas: If he dies when Rajas is predominant in him.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Having gone to dissolution in Motion, he is born among those attached to action; if dissolved in Inertia, he is born in the wombs of the sense-less.(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Having gone to dissolution in Mobility, he is born among those attached to action; if dissolved in Inertia, he is born in the wombs of the senseless. (15)
+
+**रजसि** in mobility; **प्रलयं** to dissolution; **गत्वा** having gone; **कर्मसंगिषु**=**कर्मणि** **संगः येषां तेषु** in action, attachment, whose, amongst them; **जायते** is born; **तथा**so;**प्रलीनः** dissolved; **तमसि** in inertia; **मूढयोनिषु = मूढानाम् योनिषु** of the senseless, in the wombs; **जायते** is born.
 </details>

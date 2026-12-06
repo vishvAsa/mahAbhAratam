@@ -36,3 +36,22 @@ title = "09 इन्द्रियार्थेषु"
 
 Absence of vanity, absence of ostentatiousness, absence of hurtfulness, forgiveness, straightforwardness, devotion to a preceptor, purity, steadiness, self-restraint, indifference towards objects of sense, and also absence of egoism; perception of the misery and evil of birth, death, old age, and disease; absence of attachment, absence of self-identifying regard for son, wife, home, and so forth; and constant equability on the approach of (both what is) agreeable and (what is) disagreeable; unswerving devotion to me, without meditation on any one else; resorting to clean places, distaste for assemblages of men, constancy in knowledge of the relation of the individual self to the supreme, perception of the object of knowledge of the truth, this is called knowledge; that is ignorance which is opposed to this.
 </details>
+
+<details><summary>Swarupananda</summary>
+
+The renunciation of sense-objects, and also absence of egoism; reflection on the evils of birth, death, old age, sickness and pain;
+
+> *Note:* Sense-objects: such as sound, touch &c., of pleasures seen or unseen.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Dispassion towards the objects of the senses, and also absence of egoism, insight into the pain and evil of birth, death, old age and sickness, (9)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Indifference to the objects of the senses, and also absence of egoism, insight into the pain and evil of birth, death, old age and sickness,(8)
+
+**इंद्रियार्थेषु=इंद्रियाणाम् अर्थेषु** of the senses, in theobjects; **वैराग्यं** dispassion; **अनहंकारः** non-egoism; **एव** even; **च** and; **जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम्=जन्म च मृत्युः च जरा च व्याधयः च तेषां दुःखस्य च दोषस्य च अनुदर्शनं** birth, and, death, and, old age, and, sicknesses, and, of them, of the pain, of the evil, the seeing.
+</details>

@@ -35,9 +35,32 @@ title = "34 इन्द्रियस्येन्द्रियस्य�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 In respect of each of the senses, attachments and aversions to objects are fixed. One should not come under their sway, for they are impediments in one's way.
+
+If a man's inclination is thus dependent on his nature (Prakriti) alone, then injunctions and prohibitions are useless? Apprehending such a doubt the text says: In respect of etc. The repetition of the word 'sense' ('Indriyasya Indriyasya' in the text) suggests that each and every one of the senses is meant. Attachment, when the object is pleasure-giving, and aversion, when it is disagreeable—thus (in respect of each of the senses) attachments and aversions to their respective objects are fixed, inevitable. Hence in accordance with them is the inclination; this is the nature (Prakriti) of being. Yet the Scripture prescribes that one should not come under their sway. For they are impediments, obstacles, to a person who seeks Liberation. This is the purport: By producing attraction and aversion through the remembrance of sense-objects and so forth, Nature forcibly engages the unwary person in evil, like one falling into a deep torrent. But the Scripture engages him beforehand in the worship of the Lord and the like, which resists the attraction and aversion for objects, and he does not come to grief, like one who resorts to a boat before falling into the deep current.
 </details>
 
 <details><summary>Telang</summary>
 
 Every sense has its affections and aversions towards its objects fixed. One should not become subject to them, for they are one's opponents.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Attachment and aversion of the senses for their respective objects are natural: let none come under their sway: they are his foes.
+
+> *Note:* His: of the seeker after truth.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Affection and aversion for the objects of sense abide in the senses; let none come under the dominion of these two they are obstructors of the path.(34)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Affection and aversion for the objects of sense abide in the senses; let none come under the dominion of these two; they are obstructors of the path. (34)
+
+**इंद्रियस्य** of the sense; **इंद्रियस्य** of the sense; **अर्थे**in the object; **रागद्वेषौ** = **रागः च द्वेषः च** attraction, and, repulsion, and; **व्यवस्थितौ** seated; **तयोः** of these (two ); **न** not; **वशम्** (under
+
+the) control; **आगच्छेत्** let (him) come; **तौ** these (two); **हि** indeed; **परिपंथिनौ** (two) obstructors of the way.
 </details>

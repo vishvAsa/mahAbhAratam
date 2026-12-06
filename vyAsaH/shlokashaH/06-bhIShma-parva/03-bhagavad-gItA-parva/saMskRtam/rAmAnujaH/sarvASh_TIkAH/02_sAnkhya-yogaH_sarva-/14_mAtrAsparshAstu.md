@@ -108,5 +108,32 @@ The brave must endure them patiently, as they 'come and go'. They are transient.
 
 <details><summary>Govindacharya</summary>
 
-The sense-contacts, Kaunteya!footnote{Son of Kuntī = Arjuna.} produce pleasures and pains through 'cold-heat'footnote{The sense-contacts with external phenomena is sensations which are the sense-with-mind-contacts, 'cold-heat' &c., and then follow the reactions, pleasures and pains.} experiences. They come and go, and are inconstant. Take them coolly, Bhārata!footnote{Descendent of Bharata = Arjuna (see Geneol: Tree at end of Lec: I).}
+The sense-contacts, Kaunteya![^gov_v_2_14_1] produce pleasures and pains through 'cold-heat'[^gov_v_2_14_2] experiences. They come and go, and are inconstant. Take them coolly, Bhārata![^gov_v_2_14_3]
+
+[^gov_v_2_14_1]: Son of Kuntī = Arjuna.
+
+[^gov_v_2_14_2]: The sense-contacts with external phenomena is sensations which are the sense-with-mind-contacts, 'cold-heat' &c., and then follow the reactions, pleasures and pains.
+
+[^gov_v_2_14_3]: Descendent of Bharata = Arjuna (see Geneol: Tree at end of Lec: I).
+
+The qualities viz: sound, touch, color, taste and smell, with their functioning seats viz., the senses, are called mātras (or tan-mātrās), because they are the evolutes from mātras or the rudimentary elements. The contacts of the senses with sound &c., produce cold,—heat,—soft,—hard &c.,—experiences, and cause pleasures and pains[^gov_2_14_1].
+
+[^gov_2_14_1]: The sense-contacts with external phenomena is sensations which are the sense-with-mind-contacts, 'cold-heat' &c., and then follow the reactions, pleasures and pains.
+
+The expression "cold and heat"[^gov_2_14_2] is to imply or typify the sum of all experiences. Bear them up with courage till thou carriest out thy Śāstra-enjoined war &c., to completion. As these experiences accrue and depart, they are but fit to be tolerated (i. e., disregarded) by men of courage.
+
+[^gov_2_14_2]: The sense-contacts with external phenomena is sensations which are the sense-with-mind-contacts, 'cold-heat' &c., and then follow the reactions, pleasures and pains.
+
+Also they are un-enduring (anitya), meaning that him,—whose karma (i. e., the fruit of deeds done) has ceased, (as in the case of the mukta, or the freed soul),—the 'cold-heat'[^gov_2_14_3] adventitious experiences can never disturb (or distract).
+
+[^gov_2_14_3]: The sense-contacts with external phenomena is sensations which are the sense-with-mind-contacts, 'cold-heat' &c., and then follow the reactions, pleasures and pains.
+
+Is this passive or dull disposition to 'cold-heats' any use? The following verse tells us :—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (Kauntheya, son of Kunthi, a great devotee of Bhagavaan Sri-Krishna and a highly evolved Soul) The senses coming in contact with the sense-objects, make us experience the feeling of cold, hot, happiness and sorrow. These feelings are temporary (transient), and they come and go (will never last long, forever). O Arjuna! (Bhaaratha, born in a great Kshathriya family of King Bharatha)Try to bear with them.
+
+(Pancha-Than-Maathra-s are – Sabdha, SparSa, Ruupa, Rasa and GanDha - sound, touch, form, taste and smell, corresponding to the 5 gross Elements, also called Maathra-s / Pancha-Bhuutha-s – AakaaSa, Vaayu, Theja, Aapa and Pruthivi – Sky, Air, Fire, Water and Earth. These 5 Than-Maathra-s are experienced as heat, cold, pain, pleasure etc.., by the 5 Jnaana-Indhriya-s - sense organs – Srothra, Thvak, Chakshu, Jihva, GhraaNa – ears, skin, eyes, tongue and nose, respectively).
 </details>

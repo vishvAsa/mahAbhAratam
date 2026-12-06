@@ -35,9 +35,32 @@ title = "64 रागद्वेषवियुक्तैस्तु"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But that person of controlled self who moves about amidst sense-objects with the senses governed by the self and free from attachment and aversion,—he attains serenity.
+
+It may be urged: Since it is impossible to control the senses, which by nature tend towards their objects, it is difficult to overcome those defects, and so where is the possibility of attaining a ‘steady wisdom’? Apprehending such a doubt the text says in the two verses beginning with: But that etc. A person whose senses are free from attachment and aversion, free from excitement, though he moves about amidst sense-objects, experiences sense-objects, yet attains serenity or peace. The freedom from attachment and aversion is being explained: He whose senses are governed by the self, the mind, which (again) is under his control. By this the fourth question, ‘How does he move amidst or experience (sense-objects)?’ is answered: He experiences the sense-objects with his senses under control.
 </details>
 
 <details><summary>Telang</summary>
 
 But the self-restrained man who moves among objects with senses under the control of his own self, and free from affection and aversion, obtains tranquillity.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But the self-controlled man, moving among objects with senses under restraint, and free from attraction and aversion, attains to tranquillity.
+
+> *Note:* The above is in answer to Arjuna's fourth question, "How does he move?"
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But the disciplined self, moving among sense objects with senses free from attraction and re-pulsion, mastered by the Self, goeth to peace. ( 64 )
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But the disciplined self, moving among sense-objects with senses free from attraction and repulsion mastered by the SELE, goeth to Peace.(64)
+
+**रागद्वेषवियुक्तैः** = **रागेण च द्वेषेणच वियुक्तैः** with(from) attraction, and,(from) repulsion, and,(from) disjoined; **तु** indeed; **विषयान्** objects (of sense); **इंद्रियैः** with senses; **चरन्** moving
+
+(after); **आत्मवश्यैः = आत्मनः वश्यैः**of the Self. (by) the controlled; **विधेयात्मा = विधेयः आत्मा यस्य सः** subdued, self, whose, he; **प्रसादं** to peace; **अधिगच्छति** attains.
 </details>

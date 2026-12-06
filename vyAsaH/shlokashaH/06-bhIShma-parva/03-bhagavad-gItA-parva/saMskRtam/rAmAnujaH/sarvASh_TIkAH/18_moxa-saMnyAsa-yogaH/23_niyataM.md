@@ -76,6 +76,16 @@ when obligatory works are performed in the above-mentioned way by one who is not
 <details><summary>Govindacharya</summary>
 
 That Act is called Sātvika, which by a non-desirer for fruit, is done as duty, void of attachment and void of love and hate.'
+
+Duty (niyatam) = that which is prescribed as appropriate to ones varṇa[^gov_18_23_1] and āśrama[^gov_18_23_2].
+
+[^gov_18_23_1]: Vide notes 1 and 2, p: 65.
+
+[^gov_18_23_2]: Vide notes 1 and 2, p: 65.
+
+Void of attachment such as one's being the agent etc.
+
+Void of love for acquiring fame, and void of hate for infamy. Act not done with such loves and hates is act done without vanity. And done as duty without desiring for fruit. This kind of work (or act) is called Sātvika.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -261,4 +271,11 @@ It is also explained as अदम्भेन कृतमितर्थ: - neg
 And कार्यमित्येव कृतम् – indicates सात्त्विकत्याग.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Only those obligatory acts are considered Saathvik, which are performed without any attachment (that I am doing), without any liking or dislike, and by a person who is not doing them expecting any results as rewards for doing those ordained Karma-s.
+
+(Obligatory acts are those actions to be done that are mandated by the Vedhic Scriptures, according to an individual’s VarNa-AaSrama-Dharma-s. Such Obligatory acts are to be done with Saathvika-thyaagam, involving KarthRuthva, Mamatha and Phala thyaagam-s. There is no room either for a liking or for dislike while doing the Ajnaa-Kaimkaryams, as they must be done. This leads a person to Saathvik nature).
 </details>

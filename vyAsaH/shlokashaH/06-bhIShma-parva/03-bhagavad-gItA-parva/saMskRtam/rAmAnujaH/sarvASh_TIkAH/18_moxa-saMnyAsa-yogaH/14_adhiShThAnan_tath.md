@@ -1603,3 +1603,8 @@ Jivatman. Even here, Paramatman’s upakara is indicated as तदन्तर�
 
 Page 46 of 83 [[P47]] Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The place of action (body, where the Self is residing), the agent (Self) for all actions, the various sense-organs (the five organs of action and the mind), the different and distinct movements of the PraaNa (vital-airs), and also the fifth, the Supreme-Self (Bhagavaan Sri-Krishna, as Antharyaami in gods, humans, animals & plants).
+</details>

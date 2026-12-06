@@ -196,6 +196,8 @@ Of whom; Bhavisyatam, of those destined to be prosperous, i.e. of those who are 
 <details><summary>Mahadeva Sastri</summary>
 
 And I am all-seizing Death, and the prosperity of those who are to be prosperous; of the feminine (I am) Fame, Fortune and Speech, Memory, Intelligence, Constancy, Endurance.
+
+Death is of two sorts, he who seizes wealth, etc., and he who seizes life. Of them the seizer of life is the all-seizer. I am He. Or, I am the Supreme Lord who is the All-seizer, because of His carrying all away at the time of pralaya or dissolution. I am the prosperity—and the means of attaining it—of those who are to be prosperous in future, who are fit to attain prosperity. I am Fame, &c., the best of the feminine; and possessed of the mere semblance thereof, people regard themselves successful in life.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -220,4 +222,15 @@ And I am all-seizing Death, and the prosperity of those who are to be prosperous
 मेधा ग्रहण-धारण-शक्तिः, धृतिः धैर्यं धीरता, क्षमा  
 मानावमानयोर् अविकृत-चित्तता ।  
 बृहत्-सामगायत्री-मार्ग-शीर्ष-कुसुमाकरा मद्भूतय इति वदति—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+३४-३९ ॥ सर्वज्ञेनापीति । परमेश्वरातिरिक्तसर्वज्ञेनापीत्यर्थः । सन्मात्रविषयत्वादिति । सत्पदं विद्यमानार्थकम् । मात्रपदं च कृत्स्नार्थकम् । तेन निखिलसदेकविषयत्वादित्यर्थः । तथाच परमेश्वरातिरिक्तस्य या सर्वज्ञता सर्वविषयकं ज्ञानं तद्विद्यमानसर्वविषयकमेव नतु भूतभविष्यद्वर्तमानपर्याप्तसर्वत्वव्यापकविषयतार्क । तथाच मात्रपदस्येतरव्यावर्तकपरत्वे सत्पदस्य पारमार्थिकसत्परत्वे ब्रह्माकारनिर्विकल्पकज्ञानान्यसांग्रहः । नृशृङ्गादिव्यावृत्तस्य कालसंबन्धितया सत्त्वेन वा प्रतीयमानस्य बोधकत्वे सर्वथैव किंचिज्ज्ञातसर्वज्ञस्य वैलक्षण्यानुपपत्तिः । सर्वज्ञस्यापि निखिलविभूतित्त्वस्योक्तस्य हेतुत्वानुपपत्तिः निखिलविभूतिज्ञसाधारण्यात् । मात्रपदस्य कृत्स्नार्थकत्वेऽपि सत्पदस्य नृशृङ्गादिव्यावृत्तवस्तुपरत्व उक्तस्याखिलविभूतिज्ञत्वहेतुत्वेन तद्विपरीतहेतुत्वानुपपत्तिः । विद्यमानार्थकत्वे च परमेश्वरातिरिक्तसर्वज्ञज्ञानेऽपि भूतादेरपि विषयत्वेन तदसंग्रह इत्यादिदूषणानां नावकाश इति
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ल्पवितंडाख्या : द्वाभ्यां वादकर्तृभ्यां प्रमाणेन उत च युक्त्या स्वपक्षस्थापनं परपक्षदूषणं क्रियते सा जल्पकथा । एकः स्वपक्षं केवलं स्थापयति अपरस्तु छलजातिनिग्रहैः कुतर्कैः स्वपक्षस्थापनं विना परपक्षं दूषयति सा वितंडा नाम कथा । वादस्तु वीतरागयोः शिष्याचार्ययोः अथवा अन्ययोः तत्त्वनिर्णयफलः एकार्थनिश्चयवादः सद्भिर्भूतः ।  
+मृत्युरिति । किं च संहारकाणां मध्ये सर्वहरः सर्वान् हरति संहरतीति सर्वहरः संहर्त्ता मृत्युः मारयतीति मृत्युः अहं अस्मि । भविष्यतां भविष्यंति ते भविष्यंतः तेषां भाविजन्मवतां प्राणिनां उद्भवः उदयः अहं अस्मि । नारीणां मध्ये कीर्त्तिः यशः चेत्यपरं श्रीः संपत् च वाक्श्रोतृमनोहारिणी वाणी च स्मृतिः पूर्वापरानुसंधानं मेधा ग्रंथार्थधारणा धृतिः
 </details>

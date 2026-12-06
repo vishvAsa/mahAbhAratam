@@ -16,3 +16,15 @@ title = "15 पाञ्चजन्यं हृषीकेशो"
 
 Hrishikesa (the ruler of the senses) blew his Panchajanya and Dhananjaya his Devadatta; Vrikodara of terrible deeds blew his mighty conch Poundra.
 </details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+अक्षरार्थस्तु– हृषीकेशः हृषीकेशशब्दार्थो भाष्य एकादशाध्याये इन्द्रियाणाम् इत्यादिना वक्ष्यते । पाञ्चजन्यं तन्नामानम् । देवदत्तं तन्नामानं शङ्खम् । भीमानि भयङ्कराणि कर्माणि यस्य स तथा । वृकोदरो भीमः ॥ १५ ॥
+
+अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः ।
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+भीमं भयङ्करं कर्म यस्य। वृकनामाग्निविशेष उदरे यस्य।
+</details>

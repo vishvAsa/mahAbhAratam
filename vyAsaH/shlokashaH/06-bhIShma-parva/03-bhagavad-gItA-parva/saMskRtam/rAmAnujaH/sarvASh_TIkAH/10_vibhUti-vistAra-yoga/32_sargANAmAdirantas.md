@@ -64,6 +64,18 @@ Of those who indulge in Jalpa (argument) and Vitanda (perverse criticism) etc., 
 <details><summary>Govindacharya</summary>
 
 'I am, Arjuna! the Beginning, the End, also the Middle of creation. Of sciences, (I am) the Science of ātma; of the debaters, I am the argument.'
+
+Creation means the sum of things created. Of this, I am the Beginning, i. e., Cause; i. e., I Myself am the Creator of everything created, then and there.
+
+Similarly I am their End, i. e., I am Myself the Destroyer, then and there, of whatever things come to be destroyed.
+
+Similarly am I the Middle meaning Protector; i. e., whatever things are being protected, then and there, I am the Protector.
+
+Vāda is right argument employed in order to arrive at truth or truthful decision, differing from what are called Jalpa[^gov_10_32_1] and Vitaṇḍā.[^gov_10_32_2]
+
+[^gov_10_32_1]: and 2. Jalpa and Vitaṇḍā are both absurd ways of arguing, beyond even the rules of fallacy. Monier Williams describes Jalpa as 'the argument in which a disputant tries to assert his own opinion and to refute that of his adversary by overbearing reply or wrangling rejoinder. Vitaṇḍā consists in idly carping at the arguments or assertions of another without attempting to establish the opposite side of the question.
+
+[^gov_10_32_2]: and 2. Jalpa and Vitaṇḍā are both absurd ways of arguing, beyond even the rules of fallacy. Monier Williams describes Jalpa as 'the argument in which a disputant tries to assert his own opinion and to refute that of his adversary by overbearing reply or wrangling rejoinder. Vitaṇḍā consists in idly carping at the arguments or assertions of another without attempting to establish the opposite side of the question.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -327,4 +339,9 @@ courts is that. वाद is परस्पर तत्वैचार to deci
 that can lead to gaining the fruit of liberation – अपवर्गफल. So that has उत्कर्ष.  
 
 Page 64 of 77
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! Of all the creatures (beings that are created are called creatures), I am the Creator (the Efficient-Cause – PraDhaana-kaaraNa, whereas Prakruthi is the Material-Cause – Upaadhaana-kaaraNa), the Destroyer and also the Sustainer (aadhi, antha and maDhyam). Among all the Sciences (that give knowledge and educate us) I am the Science of the Self (Philosophy - Vedhaantha, dealing with the individual Self and also the Universal-Self or Super-Self or Paramaathma or Antharyaami). Among those who debate (arguing in a reasonable manner is Jalpa and in an unreasonable or pervert criticism is Vithanda), I am Vaadha - the fair-reasoning (open-minded arguments, leading to a logical conclusion to arrive at the truth).
 </details>

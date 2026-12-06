@@ -194,6 +194,14 @@ Thus there is no hatred towards them (the latter). 'Listen to the greatness of d
 <details><summary>Mahadeva Sastri</summary>
 
 The same I am to all beings ; to Me there is none hateful or dear ; but whoso worship Me with devotion, they are in Me, and I am also in them.
+
+(Objection) :—Then the Lord has love and hatred, since He bestows His grace on His devotees, not on others.
+
+(Answer) :—Not so :
+
+I am like fire : just as fire does not ward off cold from those who are at a distance and wards it off from those who go near it, so I bestow My grace on My devotees, not on others. Those who worship Me, the Lord, with devotion are in Me, as a matter of course, but not owing to any attachment on My part. In them also I am, only as a matter of course, not in others. By this behaviour, I cannot (be said to) hate the latter.[^ms_9_29_1]
+
+[^ms_9_29_1]: Those who are devoted to Me, performing the duties of their caste and order, become pure in mind, in virtue of that very devotion of unthinkable grandeur ; and they are in Me, i. e., their minds are rendered fit for My presence. And, being in their presence as a matter of course, I ever do good to them. Just as the Sun's light, though pervading everywhere, is reflected in a clean mirror, so also is the Supreme Lord present as a matter of course in those persons only from whose minds all dirt has been removed by devotion. It has been said in ix. 13 that those are devoted to the Lord, who partake of the nature of the devas.—(A.)
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -225,4 +233,22 @@ The same I am to all beings ; to Me there is none hateful or dear ; but whoso wo
 राज-विद्येति विशेषणेन सूचितं ब्रह्म-विद्या-व्यतिरिक्त-विद्यानां सकल-वेद-शास्त्राध्ययन-समुत्पन्नानां बन्धकत्वं ‘मोघाशा’ इति ‘त्रैविद्या माम्’  
 इत्यादौ प्रतिपाद्य ब्रह्म-विद्यायाश् च मोक्ष-प्रदत्वं ‘महात्मानस्तु’ इति ‘यान्ति  
 मद्याजिनो ऽपि माम्’ इत्यादौ प्रतिपाद्याधुना ‘पवित्रम् इदम् उत्तमम्’ इति ज्ञानस्य यत् पावकतमत्वं प्रतिज्ञातं तद्विशदयति—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२९-३४ ॥ इति श्रीधर्मदत्तशर्मणा विरचिते गीतागूढार्थदीपिका लोके नवमोऽध्यायः ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम् - रागद्वेषवान् तर्हि भवान् यतो भक्तान् अनुगृह्णासि नेतरान् ? तद् नेत्याह- समोऽहमिति । व्याख्या-अहं सर्वभूतेषु समस्तुल्योऽस्मि । (यतः) मे मम द्वेष्यः द्वेषविषयो, न नास्ति कश्चित् । न प्रियः न च कश्चित् प्रियः प्रीतिविषयोऽस्ति । तु किन्तु ये मां भक्त्या प्रीत्या भजन्ति श्रवणकीर्तनादिभिर्वर्णाश्रमधर्माऽनुष्ठानैश्च सेवन्ते । ते भक्ताः, मयि सन्ति अहमपि च तेषु अस्मि । ऽअग्निवद्
+
+अहम् । दूरस्थानां यथा अग्निः शीतं न अपनयति, समीपमुपसर्पताम् अपनयति, तथा अहं भक्तान् अनुगृह्णामि नेतरान् । ये भजन्ति तु माम् ईश्वरं भक्त्या मयि ते स्वभावत एव न मम रागनिमित्तं मयि वर्तन्ते । तेषु चापि अहं स्वभावत एव वर्ते नेतरेषु । न एतावता तेषु द्वेषो मम ॥ऽ इति भाष्यम् । सप्तमीद्वयम् सामीप्ये । औपश्लेषिकाधिकरणे ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+द्वेष्यः द्वेषविषयः नास्ति चेत्यपरं प्रियः प्रीतिविषयोपि नास्ति । किं तर्हि तत्राह । ये सभाग्वाः मां अक्षयपरमानंदरूपं भक्त्या प्रेम्णा भजंति ते सभाग्वाः मयि सर्वाधिष्ठाने वर्त्तंते । जले तरंगा इव । तेषु सभाग्वेषु अहमपि वर्त्ते । तरंगेषु जलमिव । यथा सर्वत्र समः कल्पवृक्षः कल्पनायोगेन तथा तथा फलति तथा अहमपि अंतर्यामितया सर्वेषु भूतेषु समः सन् तत्तत्प्रार्थनानुसारेण फलवैषम्यं करोमि । एवं सति मम वैषम्यगंधोपि नास्तीति भावः ।  
+साधुत्वमेव प्रकटयति । क्षिप्रमिति । सः दुराचारः मां परमेश्वरं भजन् सन् क्षिप्रं शीघ्रं धर्मात्मा धर्मस्व-
 </details>

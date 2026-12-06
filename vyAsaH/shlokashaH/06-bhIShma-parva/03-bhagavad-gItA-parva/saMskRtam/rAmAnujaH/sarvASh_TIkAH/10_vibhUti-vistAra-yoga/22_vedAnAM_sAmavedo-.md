@@ -107,6 +107,10 @@ Of living beings, namely, of those with consciousness, I am that consciousness. 
 <details><summary>Govindacharya</summary>
 
 'Of the Vedas, I am Sāma-veda, of the Devas, I am Vāsava (Indra); of the senses, I am manas; of the beings, I am intelligence.'
+
+I am the Sāma-veda, the chief among the four Vedas, Ṛik, Yajus, Sāma and Atharvaṇa; of the devas (celestials), I am Indra. Of the eleven senses[^gov_10_22_1], the chief manas, I am. Of the beings (or living things) I am intelligence (cetanā), i.e., what is intelligence in them, I am that.
+
+[^gov_10_22_1]: The five organs of perception, the five organs of action, and the manas = 11. Vide Table, p: 257-258.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -283,4 +287,11 @@ being called चेतना and so it means the consciousness in beings. The bh
 just like तेजस्तेजस्विनामहम् (10-36), सत्वं सत्ववताम् (10-36) where the most prominent quality of a  
 
 qualified object is intended.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Of the Four Vedas (Ruk, Yajur, Saama and ATharva Vedha-s), I am the Saama-Veda. Among the thirty-three crores (330 Millions) of gods, I am Indhra (the king of Heavens). Of the Eleven sense-organs, I am the mind (manas) and of the living (sentient) beings, I am the consciousness.
+
+(11 sense-organs are: 5 Jnaana-indhriyas - thvak, chakshu, Srothra, jihva and ghraana – skin, eyes, ears, tongue and nose; 5 Karma-indhriyas are vaak, paaNi, paadh, paayu and upasTha – mouth, hands, feet, excretory and genitals and the eleventh is Mind).
 </details>

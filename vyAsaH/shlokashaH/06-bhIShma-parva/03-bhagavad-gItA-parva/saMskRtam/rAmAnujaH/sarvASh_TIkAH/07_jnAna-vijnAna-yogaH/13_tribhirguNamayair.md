@@ -135,6 +135,20 @@ How is it possible that all experiencing beings think as enjoyable objects which
 <details><summary>Govindacharya</summary>
 
 ‘Beguiled is the world by things possessed of these three qualities. That I am the Exhaustless, Superior to these, it knoweth not.’
+
+All this Universe, abounding in objects animate and inanimate is Mine. At appointed periods, it emanates from Me, and at appointed periods, it immanates into Me. It is existent in Me alone, forming My body which I ensoul.
+
+Hence, I alone am the Ever-existent, both in potential and in kinetic conditions. (i. e., I am both Cause and Effect). For all things constitute My body, and are related to Me as adjuncts. Whether I be considered as the Cause, or as Sovereign Lord (Ṣeṣhi) or as the Possesser of the countless hosts of Glorious attributes (kalyāṇaguṇāḥ), and in many another manner, I am the Most Superior above all things. There is not a second who is fit to be so characterized.
+
+But the world knows Me not as such, i. e., knows Me not as above and beyond all sātvika, rājasa and tāmasa things; knows Me not as the Exalted Being possessed of the multitude of the extraordinary Blessed Qualities; knows Me not as That (joy) compared with which no other thing exists which can, the least, claim to any of the characteristics which constitute that Joy.[^gov_7_13_1]
+
+[^gov_7_13_1]: Meaning is, that all delights are found in Me, the Brahm; for says Chh: Up°: III-14-4: 'Sarva-Kāmas sarva-Gandhas-sarva - Rasaḥ. Tait: Up°: Araṇ: VII-1: 'Raso vai Saḥ' etc.
+
+Avyaya = The Exhaustless = The Infinite = The Changeless.
+
+Though I am Such, the ignorant world, consisting of devas, man, animals, trees (etc)., fascinated by the trivial and ephemeral tri-quality-full objects,—appearing as bodies and senses, adopted to furnish enjoyments to creatures according to the dispensations of old (prior) karmas—recognises Me not as Such.
+
+(If Arjuna should ask:—). 'How is it that, when Thou dost exist—the Immeasurable Beatitude, the Eternal, the Changeless, Who surpassest every delight that world-objects are capable of affording,—(how is it) desire arises in all enjoying ātmas for the most vulgar, guṇa-impregnated, and inconstant pleasures?', the answer is:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -537,4 +551,11 @@ are present in unequal proportions exist all the time together – their अव�
 even ब्रह्म, रुद्र and others. The word जगत् indicates the beings living in this world अचिद्विशिष्ट चेतनs  
 and so commented as देव, तिर्यक् etc. It is as said in Vishnu purana, ब्रह्माद्या: सकला देवा: मनुष्या:  
 पशवस्तथा । विष्णुमायामहावर्त मोहान्धतमसावृता: । (वि.पु. 5-30-17).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The whole universe (consisting of the gods, humans, animals and trees/plants) is deluded by the entities emanating from the three GuNas (Sathva, Rajas and Thamas of PrakRuthi) and everyone fails to understand Me (the Supreme Lord Sri-Krishna, with all His KalyaaNa-GuNa-s) who is the immutable (Avyaya) and the Supreme Lord.
+
+(All the different Universes – Brahmaanda-s, consisting of the Chethana-s and Achethana-s, have evolved from the Supreme Lord Sriman-Narayana, are withdrawn again into Him and are abiding in Him only. The Chethana-s and the Achethana-s make up the Divine body of Lord Sriman-Narayana and He is the inner Soul for that Body. It is evident that all the gods, humans etc.., are completely deluded by the three GuNa-s of PrakRuthi, as explained in Srimath-Bhaagavatham – Brahma stealing all the calves and cowherd boys of Lord Sri-Krishna, Rudhra fighting on behalf of BaaNa-asura with Lord Sri-Krishna, Indhra ordering terrible rains during GovarDhanoDharaNam etc…,)
 </details>

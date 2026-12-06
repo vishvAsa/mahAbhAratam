@@ -35,9 +35,37 @@ title = "27 प्रकृतेः क्रियमाणानि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Actions are done in all cases by the Gunas of Prakriti. He whose mind is deluded through egoism thinks, 'I am the doer'.
+
+If the man of knowledge also has to perform action, then wherein is the different between the ignorant and the wise? Apprehending such a doubt the difference between the two is being shown in the two verses beginning with: Actions are done etc. Actions are done in every way by the Gunas of Prakriti, i.e., by the senses, which are the products of Prakriti; (but) the ignorant person thinks, 'I am the doer, I am doing these actions'. The reason being: He is one whose self, mind, is deluded through egoism, by the superimposition of the Self on the senses.
 </details>
 
 <details><summary>Telang</summary>
 
 He whose mind is deluded by egoism thinks himself the doer of the actions, which, in every way, are done by the qualities of nature.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(3.27–28)*
+
+All works are, in every way, done by the qualities of nature. He, whose mind is deluded by egoism, however, regards himself as the actor. But he, O mighty-armed one, who knoweth the distinction (of self) from qualities and work, is not attached to work, considering that it is his senses alone (and not his self) that engage in their objects.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Gunas of Prakriti perform all action. With the understanding deluded by egoism, man thinks, "I am the doer."
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+All actions are wrought by the qualities[^80] of nature only. The self, deluded by egoism[^89]thinketh: "I am the doer."(27)
+
+[^89]: "+Ahamkâra, the separate I am"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+All actions are wrought by the qualities of nature only. The self, deluded by egoism, thinketh : “I am the doer.” (27)
+
+**प्रकृतेः** of nature; **क्रियमाणानि** being performed; **गुणैः** by the qualities; **कर्माणि** actions; **सर्वशः** everywhere; **अहंकारविमूढात्मा = अहंकारण विमूढः आत्मा** **यस्य सः** by egoism, deluded, self, whose, he; **कर्ता** the doer; **अहं** I; **इति** thus; **मन्यते** thinks.
 </details>

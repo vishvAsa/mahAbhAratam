@@ -35,9 +35,30 @@ title = "60 स्वभावजेन कौन्तेय"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 O son of Kunti, what you out of delusion do not wish to do, you shall do in spite of yourself, fettered by your own duty born of your nature.
+
+Further, O son of Kunti, etc. Your nature, the tendencies of past life that are the cause of your birth as a Kshatriya; duty born of this, viz., valour etc., already enumerated—fettered, constrained, by this that you are, what, viz., work, you out of delusion do not wish to do shall surely do in spite of yourself.
 </details>
 
 <details><summary>Telang</summary>
 
 That, O son of Kuntî! which through delusion you do not wish to do, you will do involuntarily, tied down by your own duty, flowing from your nature.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Fettered, O son of Kunti, by thy own Karma, born of thy own nature, what thou, from delusion, desirest not to do, thou shalt have to do in spite of thyself.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+O son of Kuntî, bound by thine own duty[^178]born of thine own nature, that which from delusion thou desirest not to do, even that helplessly thou shalt perform, (60)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+O son of Kuntî, bound by thine own duty, born of thine own nature, that which from delusion thou desirest not to do, even that helplessly thou shalt perform. (60)
+
+**स्वभावजेन** by own-nature-born; **कौंतेय** O Kaunteya; **निबद्धः** bound; **स्वेन** by own; **कर्मणा** by action; **कर्त्तुं** to do; **न** not;
+
+**इच्छसि** (thou) wishest; **यत्** that; **मोहात्** from delusion; **करिष्यसि** (thou) shalt do; **अवशः** helpless; **अपि** also; **तत्** that.
 </details>

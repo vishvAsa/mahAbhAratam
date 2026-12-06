@@ -36,6 +36,8 @@ The threefold austerity practised with supreme faith through the body, speech an
 <details><summary>Govindacharya</summary>
 
 'The threefold Austerity, done by men in fervid faith, exempt from hope of fruit, and devoutly, is Sātvikam, they say.'
+
+Not longing for fruit; and devout, (yuktaiḥ)—i. e., imbued with the thought that all is worship rendered to Paramapurusha—; and united to ardent faith, the Tapas done by men, of the three kinds, Bodily, Oral and Mental (aforesaid), is declared to be Sātvikam.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -111,4 +113,11 @@ Now Bhagavan teaches about three types of tapas which differ based on satva and 
 the worship of Paramapurusha only as that makes Bhagavan be pleased and enables HIS grace to flow towards us.
 
 Sloka [[P42]] Sloka 17.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Absolute Faith in God & 100% pure mother’s love expects no rewards)
+
+“Of the threefold Austerity, the Saathvik Austerity is the one practiced with Absolute faith in Bhagavaan Sri-Krishna, by those who do not crave for any results (no expectation of any returns or rewards in maintaining that faith), and are totally convinced and devoted to the worship of Bhagavaan Sri-Krishna (who is exactly the same as the Supreme Lord Sriman-Narayana – Krishnasthu Bhagavaan svayam… as given in Srimadh-Bhaagavath-1-3-28).
 </details>

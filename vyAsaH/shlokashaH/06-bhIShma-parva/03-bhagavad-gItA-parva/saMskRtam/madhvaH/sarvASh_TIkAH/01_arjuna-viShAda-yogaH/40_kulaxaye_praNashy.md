@@ -16,3 +16,8 @@ title = "40 कुलक्षये प्रणश्यन्ति"
 
 In the destruction of the race, the virtues of the race handed down from time immemorial perish altogether. When virtue is lost, vice invades the race. / Being overpowered with vice the women of the race become corrupt; women corrupted, O Varshneya, the confusion of the Varnas (castes) arises; / (such) confusion of castes leads to hell the race as well as those who prove its ruin; for their ancestors fall deprived of rice-balls and libations of water. / By these misdeeds of the slayers of family leading to the confusion of castes, the eternal caste virtues of the race are destroyed, O Janardana, and men who have lost the virtues the family, we are told; surely live for ever in hell.
 </details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+परम्पराप्राप्ताः प्रवर्त्तकाभावात् ततोऽवशिष्टं कृत्स्नम् अपि कुलमधर्मो व्याप्नोति।
+</details>

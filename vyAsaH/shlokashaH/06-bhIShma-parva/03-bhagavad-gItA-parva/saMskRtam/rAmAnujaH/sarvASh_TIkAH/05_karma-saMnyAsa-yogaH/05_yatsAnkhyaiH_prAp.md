@@ -71,6 +71,12 @@ Sri Krsna points out, if the aforesaid is the case, wherein the difference betwe
 <details><summary>Govindacharya</summary>
 
 'The place that is gained by the Sāṅkhyas, is gained by the Yogīs as well. 'He sees, who sees that Sāṅkhya and Yoga are but one.'
+
+The Sāṅkhyas are the followers of the Jñāna-method. Whatsoever goal is reached by these is that reached, as well, by the followers of Karma-yoga.
+
+He sees (or knows) correctly, who sees (or knows) that either of the methods, Sāṅkhya and Yoga, leads to the same one fruit. Such person alone is wise.
+
+The difference is this-much :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -189,4 +195,9 @@ sutrakara says विकल्पोऽविशिष्टफलत्वा�
 fruit achieved by all is the same.
 
 [[P11]] Sloka 5.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That particular state of Realization (of the Supreme Lord Sriman-Narayana) reached by those practicing Jnaana-Yoga (Saankhya-Yoga), the same state is also attained by the Yogi-s (practicing Karma-Yoga). That person alone is a learned one who can see that Jnaana-Yoga (Saankhya) and Karma-Yoga (Yoga) are one and the same (the paths are different, but the end result – Realization of Bhagavaan Sri-Krishna, is the same whichever path a saaDhaka – the ardent devotee chooses to practice).
 </details>

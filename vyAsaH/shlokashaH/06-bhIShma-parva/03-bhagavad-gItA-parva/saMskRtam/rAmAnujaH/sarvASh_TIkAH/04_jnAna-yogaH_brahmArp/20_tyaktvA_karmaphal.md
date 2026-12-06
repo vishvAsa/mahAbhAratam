@@ -81,6 +81,14 @@ Again, Karma, having the form of knowledge, is examined:
 <details><summary>Govindacharya</summary>
 
 'Whoso is dissociated from works' fruit, ever self-contented, and self-reliant, though he engage in work, never doth anything.'
+
+Whoso has abandoned all connection with fruit of works, whoso is nitya-tṛipta (ever content), i. e., ever content in the eternal ātma;
+
+Whoso is nirāśraya (self-reliant), i. e., who does not depend on matter (prakṛiti);
+
+Though such a man may act and seem to be ever so intent therein, he does no act (i. e., an act which would have a binding effect), for, though what ostensibly seems as if he does work, he is inwardly really cultivating knowledge (or wisdom).
+
+The wisdom-aspect of work is further examined:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -204,4 +212,9 @@ karma – sounds contradicting – so explained as he actually does ज्ञा
 of karma. He will be performing karma but he is so steadfast at the same time in the contemplation of Self that he actually does that only. So karmayoga is actually only making the
 
 senses involve in objects which are favourable and prevents the senses from विपरीतविषयसंचरण.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A learned person should renounce all attachments to the fruits of all actions (karma-phala-thyaagam), should always be content with the Self (and the Supreme Lord), should not depend on anyone for anything (Except on Bhagavaan Sri-Krishna) and should consider that we are not doing anything even though we are doing everything that we are expected to do – Mandatory, Occasional and desire-motivated actions).
 </details>

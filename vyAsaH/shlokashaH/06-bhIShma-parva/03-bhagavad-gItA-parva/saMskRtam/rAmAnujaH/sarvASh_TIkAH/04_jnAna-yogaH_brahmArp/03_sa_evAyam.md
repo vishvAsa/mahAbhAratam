@@ -78,4 +78,17 @@ In this connection, in order to know the truth about the Lord's descent correctl
 <details><summary>Govindacharya</summary>
 
 'This self-same ancient Yoga is what is now propounded by Me to thee,—mysterious and best—, as thou art My devotee, My friend.
+
+Thou shouldst not suppose: 'The Yoga, Thou hast expounded, is but a persuasive speech intended to induce me to fight'; for I expounded it Myself to Vivasvān (the Sun), as the Method by which to obtain moksha—the sublime ambition of man—, a Measure designed for the salvation of the whole Universe. Vivasvān to Manu, Manu to Ikshvāku, and so on successively transmitted, the Royal Saints came to learn it. But with (long lapse of) time, and owing to the dull understanding of men, the Yoga well nigh became forgotten. That very same Yoga, pure, entire and in all detail, is what is revealed to thee by Me, now; because thou bearest Me friendship, and hast, in all loving devotion, sought Me as thy sole Asylum. No one, save Myself, is able to understand or to preach (to others) this Yoga inasmuch as it is the Sublime Wisdom, the Mystery of the Vedāntas[^gov_4_3_1].
+
+[^gov_4_3_1]: See note 3, p. 87.
+
+In the course of this dialogue, Arjuna, with the object of accurately knowing the nature of Divine Incarnations, asks:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I am (Bhagavaan Sri-Krishna) teaching you (Arjuna), the very same ancient Yoga (taught before to Sun god, passed on to his son Manu and then to Ikshvaaku, etc..,), as you are My devotee and My good friend. This is also a Supreme Mystery.
+
+(Bhagavaan Sri-Krishna’s teaching to Sun God, Suurya teaching to his son, etc.., is a great mystery and no one can teach the mystery of Karma-Yoga from the Upanishath-s, except Bhagavaan Sri-Krishna. He did not create this Bhagavad-Gita just now, to encourage Arjuna to fight, but it is the same old Philosophy that Bhagavaan Sri-Krishna taught Billions of years back to Sun-god etc..,).
 </details>

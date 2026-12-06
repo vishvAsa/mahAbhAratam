@@ -132,6 +132,16 @@ Sri Krsna expands the same:
 <details><summary>Govindacharya</summary>
 
 'The devas, propitiated by sacrifice (yajña) will surely grant you all wished-for enjoyments. He is verily the thief who eats what is given by them without offering it to them.'
+
+Yajña-bhāvitāḥ=Honored or recognized by yajñas, i.e., worshipped. 'The devas, of whom I am the soul, shall confer on you whatever enjoyments you may pray for.' This means that whatever good you receive from them shall be such as would enable you to worship the devas again and again.
+
+If one should enjoy the gifts granted by them with the view that they may be worshipped by you in return, without offering to them beforehand, he is a thief indeed:
+
+Chaurya is larceny. Its definition is thus:—'It is the intention one forms that property which belongs to others, and for the use of which they have the right, is his own; and (by depriving them of the same, unlawfully) appropriates it to himself and lives by it.'
+
+Hence to an individual of this description, there is not only the forfeiture of the highest aspiration of man (moksha) but he will deserve a journey to the Infernum (niraya).
+
+The same subject is continued:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -324,4 +334,11 @@ Bhaktiyoga etc, one loses the अधिकार itself for purushartha.
 अपि तु निरयगामित्वं च भविष्यति इत्यभिप्रायः – In addition, one will also go to hell. The word भविष्यति  
 
 indicates the punishment will come in another life and so it cannot be refuted just because it is not seen here.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“All the gods will be pleased with the Yajna-s you do and they will fulfill all your desired enjoyments. Any person, who enjoys the blessings bestowed by gods (By Bhagavaan Sri-Krishna, who is their Antharyaami), without offering the sacrifices to gods (in turn to Bhagavaan Sri-Krishna as Antharyaami) in Yajna-s, is certainly a thief.
+
+(it is the Supreme Lord Sriman-Narayana, the Supreme Lord of all gods, who is blessing us all with all our daily needs - food, water, air, heat, light etc..,. Anything that we enjoy without offering them to Him, will make us only thieves and we will be ending up in Naraka-loka, to go through that paapa-phalam. So, we all should at least say KrishNaarpaNam, before we eat, before we drink even water or give to charity etc.., ).
 </details>

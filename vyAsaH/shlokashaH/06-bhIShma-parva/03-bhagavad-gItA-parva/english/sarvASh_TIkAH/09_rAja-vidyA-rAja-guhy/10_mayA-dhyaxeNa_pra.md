@@ -35,9 +35,39 @@ title = "10 मयाऽध्यक्षेण प्रकृतिः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Presided over by Me, Prakriti brings forth the world of moving and unmoving things; for this reason, O son of Kunti (Arjuna), the world revolves.
+
+That is being demonstrated: Presided etc. Presided over by Me, owing to My presiding over, Prakriti brings forth, gives birth to, the world of moving and unmoving things. For this reason, owing to My presiding over, this world revolves, is created again and again. As My presiding over consists only in My nearness (to Prakriti), agency and indifference (in Me) are not incompatible. This is the sense.
 </details>
 
 <details><summary>Telang</summary>
 
 Nature gives birth to movables and immovables through me, the supervisor, and by reason of that, O son of Kuntî! the universe revolves.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+By reason of My proximity, Prakriti produces all this, the moving and the unmoving; the world wheels round and round, O son of Kunti, because of this.
+
+> *Note:* In verses VII to X the Lord defines His position, following the Arundhati Nyâya. When a bride is brought to her husband's house for the first time, he shows her a very tiny star, called Arundhati. To do this, he has to direct her gaze the right way, which he does by asking her to look at something near and something big, in the direction of the star, e.g., a branch of a tree. Next, he draws her attention to a large bright star observed beyond this branch, and so on, till by several steps, he succeeds in leading her eyes to the right thing. This method of leading to a subtle object through easy steps, is called Arundhati Nyâya. The Lord begins by stating that He projects all beings at the beginning of evolution: Prakriti is only an instrument in His hands. Next, He says, He is not affected by that act, since He sits by, as one neutral, perfectly unattached. Lastly, He leads up to the final truth that really He does nothing, that it is Prakriti, who animated by His proximity produces all that is. It is His Light that lights up Prakriti, and makes her live and act. That is all the relation between Him and her.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Thus doth the stuff of worlds, moulded by Me,  
+Bring forth all that which is, moving or still,  
+Living or lifeless! Thus the worlds go on!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Under Me as supervisor, Nature[^201]sends forth
+
+the moving and unmoving: because of this, O Kaunteya, the universe revolves.(10)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Under Me, as supervisor, Nature sends forth the moving and unmoving; because of this, O Kaunteya, the universe revolves. (10)
+
+**मया** by me; **अध्यक्षेण** (by, as) supervisor (lord); **प्रकृतिः** nature; **सूयते** sends out; **सचराचरम् = चरेण च अचरेण च सह** with the moving, and, with the unmoving, and, together; **हेतुना** by cause; **अनेन** (by) this; **कौंतेय** O Kaunteya; **जगत्** the world; **विपरिवर्तते** revolves.
 </details>

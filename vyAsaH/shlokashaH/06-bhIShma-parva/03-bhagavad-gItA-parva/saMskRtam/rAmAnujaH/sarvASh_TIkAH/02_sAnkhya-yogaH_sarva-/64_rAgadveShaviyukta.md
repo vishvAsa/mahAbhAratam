@@ -63,7 +63,13 @@ The meaning is that his mind will be free of impurities.
 
 <details><summary>Govindacharya</summary>
 
-'With senses bereft of longings and loathings, and kept under control, the man who despises delights, and whose mind is in his bidding, obtains pellucidnessfootnote{Prasāda is 'the serene and blessed mood' of the poet. Serene contentment or benignant tranquillity.} of mind.'
+'With senses bereft of longings and loathings, and kept under control, the man who despises delights, and whose mind is in his bidding, obtains pellucidness[^gov_v_2_64_1] of mind.'
+
+[^gov_v_2_64_1]: Prasāda is 'the serene and blessed mood' of the poet. Serene contentment or benignant tranquillity.
+
+Whoso, as above declared (verse 61, ante), places his mind in Me, the Lord of all,—because I am the Holy Subject for thought—, all his taints are thoroughly expunged. The senses become destitute of cravings and loathings, and are mastered. He thus rejects from him all sense-delights; and has his mind under control. He gains pellucidness of mind (prasāda),[^gov_2_64_1] i. e., purity (plus cheerfulness) of the internal organ (antaḥ-karaṇa).
+
+[^gov_2_64_1]: Prasāda is 'the serene and blessed mood' of the poet. Serene contentment or benignant tranquillity.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -166,4 +172,11 @@ over of external sense organs and the sense organs themselves winning over the s
 प्रसादम् – The meaning of this word is given in Bhashya as निर्मलान्त:करण: or  
 मनोनैर्मल्य. This is justified here because of the usage of विधेयात्मा which  
 indicates mind and in the next sloka it is said प्रसन्न चेतस:.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“But, a person free from all attachments and hatred, who can control the senses from all sense-objects, will attain serenity (even though that person is in the middle of all those sense-objects that others are craving for).
+
+(to remain unperturbed in the midst of sense-objects is possible only with the Divine grace of Bhagavaan Sri-Krishna, which can only be obtained with the blessings of a Spiritual-Master, who has experienced that Divine Love for our Supreme Lord Sriman-Narayana, and the merciful Aachaarya will pass on that grace to the sincere disciples).
 </details>

@@ -15,4 +15,27 @@ title = "04 सन्नियम्येन्द्रियग्राम�
 <details><summary>Subba Rau</summary>
 
 They who restraining all the senses with equally correct understanding of all things (worship such Avyakta), bent upon doing good to all beings (taking delight in what is beneficial to all beings), they surely come unto Me only.
+
+V. Avyakta: Sri, the intelligent Prakriti herself subtle, presiding over the subtle matter or the non-intelligent Prakriti in the causal state, is here spoken of by the term Avyakta. Worship Avyakta: this worship, it should be noted, should be joined to the devotion to Him, the knowledge of His supremacy and His contemplation. Incomprehensible: because innumerable are the attributes of excellence. Unchanging: not changing her place or position with regard to the Lord on one side and on the other to all finite beings. Kûta: or Avyâkrita Akâsa is space. Eternal: unmodified. Restraining all the senses: withdrawing them from their objects. With equally..... things: (as laid down in the sixth chapter) having properly understood every thing.
+
+Further the following is impressed on us by this reply. As conveyed by the Sruti, &c., the worshippers of Avyakta may also obtain Moksha, but it involves very great difficulty, whereas the Lord's worship does not. Hence these are to be placed higher in the scale.
+
+The several epithets to Avyakta are intended to convey the possibility of attaining Moksha by her worship. (3-4.)
+
+A. If the worship of Avyakta should also bring them to the Lord, how does that make the Lord's worshippers superior? In answer Sri Krishna says:
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+ते प्राप्नुवन्ति मामेव सर्वभूतहिते रता इत्यत्र ते श्रियमुपास्य तद्द्वारा मदुपासकाः ।
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+विष्णोरन्यं१ न स्मरेद्यो विना तत्परिनारताम् । तदधीनतां वाऽनन्ययोगी स परिकीर्तितः ॥ इति च । " अन्तवत्तु फलं तेषाम् " इत्यादिनाऽन्यदेवतो२ पासनायाः पूर्वं३ निन्तितत्वात् लक्ष्म्यास्त्वतिसामीप्याद् तदुपासनाविषय एव प्रश्नः कृतः । " वैष्णवान्येव कर्माणि यः करोति सदा नरः । जपार्चामार्जनादीनि स्वश्रमोक्तानि यानि च ॥ न तत्कर्मेति विज्ञेयो योऽन्यदेवादिपूजनम् । कृत्वा हरावर्पयति स तु तद्योगमात्रवान् ॥ तत्र पूर्वो विशिष्टः स्यादादिमध्यान्ततः स्मृतेः । अवान्तरे च नियमाद्विष्णोस्तद्दास्यताऽस्य यत् ॥ मनसा वर्ततेऽन्योपि यथाशक्ति हरिस्मृतेः । पूर्वोक्तयोग्यो भवति यदि नित्यं तदिच्छति ॥ असम्यग्ज्ञानिनो ध्यानाज्ज्ञानमेव विशिष्यते । ज्ञात्वा ध्यानं ततस्तस्तात्तत्फलेच्छाविवर्जितम् ॥ तस्माज्ज्ञानाद्भवेन्मुक्तिः त्यागाद्ध्यानयुतात्१ स्फुटम् ॥ " इति च । शान्तिर्मुक्तिः ॥ ४-१५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+इन्द्रियग्रामम् इन्द्रियसमूहम् विषयेभ्यो निवत्र्य सर्वत्र समबुद्धयः सर्वभूतेषु रागद्वेषरहिताः। इन्द्रियपदानां बाह्येन्द्रियाणामिवान्तरेन्द्रियस्य मनसोऽपि ग्रहणम्। तन्नियमनं च सामाध्यं तेन योगेन भवतीति सन्नियम्य इत्यनेन समाध्यन्तो योगोऽभिप्रेत इति सूचितम्। सर्वभूतहिते रताः सर्वभूतानां निरूपाधिकोपकारे रताः। ते मां प्राप्नुवन्ते। व्याख्यान्तरे चाक्षरत्वादयो धर्माश्चित्प्रकृतौ, जीपेऽपि च सन्ति। ततस्तदुपासका अपि मां प्राप्नुवन्त्येवेत्यर्थः। गुणत्रयकृतोऽनर्थो जीवस्य न स्वतः क्वचित्। तन्नाशो हरिभक्त्यैवेति चतुर्दश उच्यते॥ ‘यावत् सञ्जायते किञ्चित् सत्वं स्थावरजङ्गमम्। क्षेत्रक्षेत्रसंयोगात् तद्विद्धि’¹ इत्युक्तम्। तत्र निरीश्वरसाङ्ख्यनिराकरणेनेश्वराधिष्ठितप्रकृतेरेव विश्वमुत्पद्यत इति वक्तव्यम्। एवं ‘कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु’² इत्युक्तम्। तत्र कस्मिन् गुणे? कथं सङ्गः? के वा गुणाः? कथं वा ते बध्नन्ति? इति वक्तव्यम्। तथा ‘भूतप्रकृतिमोक्षं च ये विदुर्यान्ति ते परम्’³ इत्युक्तम्। तत्र भूतप्रकृतिशब्दितेभ्यो गुणेभ्यः कथं मोक्षणं स्यात् ? मुक्तस्य च किं लक्षणम् ? इति वाच्यम्। तदेतत् सर्वं विस्तरेण वक्तुं चतुर्दशोऽध्याय आरभ्यते। तत्र श्रोतुराभिमुख्याय वक्ष्यमाणमर्थं स्तौति - परमिति द्वाभ्याम्॥ देवमनुष्यादिसर्वयोनिषु याः मूर्तयः जरायुजोद्भिज्जादिभेदेन विलक्षणदेहाः सम्भवन्ति, तासां मूर्तीनां तत्तत्कारणभावापन्नं महद्ब्रह्म एव योनिः मातृस्थानीयम्। अहं सर्वेश्वरः जीवप्रदः गर्भाधानस्य कर्ता पिता। प्रदश्यमाना मात्रादयो महतो ब्रह्मण एव परिणामा अवस्थाविशेषाः। तत्तद्रूपेण महद्ब्रह्मैव सर्वमूर्तीनां कारणमिति भावः। तदेवं निरीश्वरसाङ्ख्यं निराकृत्य, ईश्वराधीनप्रकृतिहेतुकां भूतोत्पत्तिमुक्त्वा कस्मिन् गुणे? कथं सङ्गः? के वा गुणाः? कथं वा बध्नन्तीत्युच्यन्ते - सत्त्वमित्यादिनाऽन्यमित्यतः प्राक् चतुर्दशभिः॥
 </details>

@@ -35,9 +35,33 @@ title = "17 कर्मणो ह्यपि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 There is (something) to know about prescribed action and about action that is prohibited, as also about inaction; the way of action is mysterious.
+
+It may be urged: But it is well known that bodily activity and so forth is action, and the absence of that is inaction. Therefore how do You say that even the wise are deluded in this matter? To answer this the text says: There is etc. There is (something) to know about prescribed action, the real nature of activities that are enjoined by the Scriptures—action is not merely what is commonly known as such—and about inaction, the true nature of the non-performance of action, as also about action that is prohibited, the true nature of forbidden action; for the way of action is mysterious. Here action implies inaction and prohibited action also. That is to say, the way of action, inaction, and prohibited action is mysterious.
 </details>
 
 <details><summary>Telang</summary>
 
 One must possess knowledge about action; one must also possess knowledge about prohibited action; and again one must possess knowledge about inaction.
+</details>
+
+<details><summary>Ganguli</summary>
+
+One should have knowledge of action, and one should have knowledge of forbidden actions: one should also know of inaction. The course of action is incomprehensible.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+For verily, (the true nature) even of action (enjoined by the Shâstras) should be known, as also, (that) of forbidden action, and of inaction: the nature of Karma is impenetrable.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+It is needful to discriminate action, to dis-criminate unlawful action, and to discriminate inaction ; mysterious is the path of action. (17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+It is needful to discriminate action, to discriminate unlawful action, and to discriminate inaction ; mysterious is the path of action. (17)
+
+**कर्मणः** of action ; **हि** indeed; **अपि** also; **बोद्धव्यं** should be known; **बोद्धव्यं** shonld be known ; **च** and ; **विकर्मणः** of wrong action ; **अकर्मणः** of inaction; **च** and ; **बोद्धव्यं** should be known; **गहना** deep; **कर्मणः** of action; **गतिः** the path.
 </details>

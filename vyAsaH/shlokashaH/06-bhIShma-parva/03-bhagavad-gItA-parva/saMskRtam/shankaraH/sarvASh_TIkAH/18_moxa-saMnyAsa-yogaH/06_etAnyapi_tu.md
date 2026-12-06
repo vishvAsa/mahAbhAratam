@@ -291,6 +291,14 @@ For a seeker of Liberation who wants to give up even the nityakarmas from fear o
 <details><summary>Mahadeva Sastri</summary>
 
 But even those actions should be performed, setting aside attachment and the fruits; this, O son of Pṛithâ, is My firm and highest belief.
+
+Those actions, &c: the acts of worship, gift and austerity, which have been said to be purifiers, should be performed, setting aside attachment for them and abandoning their fruits.
+
+A proposition was started in the words, 'Learn from Me the truth about this' (xviii. 4); and as a reason for it, it has been stated that worship, etc., are the purifiers; so that the words "even those actions should be performed........ this is My firm and highest belief" form a mere conclusion of the proposition started in xviii. 4. "Even those actions should be performed" cannot be a fresh proposition; for, it is better to construe the passage as related to the immediate subject of the present section. The word "even" implies that these actions should be performed by a seeker of liberation, though they form the cause of bondage in the case of one who has an attachment for the actions and a desire for their fruits. The words 'even those' cannot certainly refer to actions other (than the acts of worship, etc).
+
+But others explain: Since obligatory (nitya) actions bear no fruits, it is not right to speak of "setting aside attachment and the fruits." Therefore in the words "even those actions" etc., the Lord teaches that even those works which are intended to secure objects of desire—i. e., even kâmya or interested works, as opposed to nitya or obligatory works—should be performed; how much more then the obligatory acts of worship, gift and austerity.
+
+It is wrong to say so; for, it has been declared here that even obligatory actions are productive of fruits, in the words "worship, gift and austerity are the purifiers of the wise" (xviii. 5). To a seeker of liberation who would give up even the obligatory works, looking upon them as the cause of bondage, where is an occasion to engage in interested works? "Even these actions" cannot refer to interested (kâmya) works, inasmuch as these have been despised as constituting an inferior path (ii. 49) and decisively declared to be the cause of bondage (iii. 9, ii. 45, ix. 20, 21), and are too far removed from the present section.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -321,4 +329,25 @@ But even those actions should be performed, setting aside attachment and the fru
 बुद्धियोगात्ऽ ऽयज्ञार्थात्कर्मणो ऽन्यत्रऽ बन्ध-हेतुत्वस्य निश्चितत्वात् निश्चयं शृणु मे तत्रेति प्रतिज्ञाय  
 पावन-हेतवे एतान्यपि तु कर्माणि कर्तव्यानीत्य् उपसंहृत्य  
 कर्तव्यस्य कर्मणः तामसादि-भेदेन त्रैविध्यं दर्शयति—नियतस्येति त्रिभिः ।
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+६ ॥ भिन्नविषयत्वेनेति । समानविषयत्वे यथा घटोऽत्रास्ति घटो नास्तीति विधिनिषेधयोरेकबाधविना नापरसमावेशो न तथात्र घटोऽस्ति नात्र पटोऽस्तीति विधिनिषेधयोर्भिन्नविषयत्वे, विनाप्येकबाधमुभयसमावेशादेवमेव ऽअग्नीषोमीयं पशुमालभेतऽ ऽमा हिंस्यात्सर्वाभूतानिऽ इति विधिनिषेधशास्त्रयोर्भिन्नविषयत्वेन बाध्यबाधकभावं विनैवाग्नीषोमीयपशुहिंसायां समावेशसंभवादित्यर्थः । एवं ज्योतिष्टोमादावपीति । स्वर्गेऽप्यर्थरागवतो हिंसानन्यदुःखे बलवद्वेषभावाज्ज्योतिष्टोमादावप्यधिकारः प्रवृत्तिश्चोपपद्यत इत्यर्थः । तथाच ज्योतिष्टोमादेरपि दोषवत्त्वाद्विवेकिभिस्तदपि त्याज्यमेव कर्मेति सांख्याशयः । अथ नित्याना दर्शपूर्णमासज्योतिष्टोमादीना दोषवत्त्वान्ननुष्ठानेऽप्यनर्थः, नित्यत्वादकरणे प्रत्यवायश्रवणात्परित्यागेऽप्यनर्थ इति सांख्यमत उभयतःपाशारज्जुरापतितेति चेन्न । यथाहि स्वर्गोत्कटरागिभिर्हिंसाजन्यदुःखे द्वेषानुपद्यादनुष्ठीयते ज्योतिष्टोमादिस्तथा हिंसानन्यदुःखे परित्यागजन्यदुःखादधिके बलवद्वेषवता विवेकिना स्वर्गेऽपि पातभयादिदुःखमाकलय्य विरज्यता शुक्लेन सन्ध्योपासनजपयज्ञादिना नित्याकरणजन्यपापक्षयस्य साध्यलमाकलयता परित्यज्यतेऽपि । वस्तुतः येषां हिंसारूपाङ्गविकलानां नित्यानां शक्यमनुष्ठानं ते तथानुष्ठीयन्तेऽपि, तथाप्यकरणजन्यप्रत्यवायानुत्पत्तेः । साङ्गताविरहेण स्वर्गाद्यनुत्पत्तावपि तत्र रागाभावेन क्षत्यभावादिति सांख्याशयात् । प्रवर्त्तनां कुर्वतेति ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+यद्यपि ब्रह्मात्मैक्यविज्ञानादौ विज्ञानवादिनोऽपि बौद्धा न प्रमाणम् तथापि ऽविज्ञानव्यतिरेकेण वस्तु एव नास्तिऽ इत्यत्र तेऽस्माकं सहयोगिन एव सन्तीति तेषां नामाऽत्र गृहीतम् । ऽतस्माद् अविद्याऽध्यारोपणनिराकरणमात्रं ब्रह्मणि कर्तव्यं, न तु ब्रह्मज्ञाने यत्नः (कर्तव्यो) ऽत्यन्तप्रसिद्धत्वाद्ऽ इति भाष्यम् । ऽयत्नोऽत्र भावनाऽ इत्यानन्दगिरिः । ब्रह्मणस्तज्ज्ञानस्य च अत्यन्तप्रसिद्धत्वेपि ब्रह्मणि अन्यथा प्रथा लौकिकानाम् अविद्याकल्पितनामरूपविशेषाकाराऽपहृतबुद्धित्वाद् एव भवति । तथा च भाष्यम्"अविद्याकल्पितनामरूपविशेषाकाराऽपहृतबुद्धित्वाद् अत्यन्तप्रसिद्धं सुविज्ञेयम् आसन्नतरम् आत्मभूतमपि अप्रसिद्धं दुर्विज्ञेयम् अतिदूरम् अन्यदिव च प्रतिभाति अविवेकिनाम् । बाह्याकारनिवृत्तबुद्धीनां तु लब्धगुर्वात्मप्रसादानां नातः परं सुखं सुप्रसिद्धं सुविज्ञेयं स्वासन्नम् अस्ति । तथा चोक्तम्-ऽप्रत्यक्षावगमं धर्म्यम्ऽ (गी. ९) इत्यादि । केचित्तु पण्डितंमन्या निराकारत्वाद् आत्मवस्तु न उपैति बुद्धिः । अतो दुःसाध्या सम्यग्ज्ञाननिष्ठा इत्याहुः । सत्यमेवम्, गुरुसम्प्रदायसहितानाम् अश्रुतवेदान्तानाम् अत्यन्तबहिर्विषयासक्तबुद्धीनां सम्यक् प्रमाणेषु अकृतश्रमणाम् । तद्विपरीतानां तु लौकिकग्राह्यग्राहकदैतवस्तुनि सद्बुद्धिर्नितरां दुःसंपाद्या । आत्मचैतन्यव्यतिरेकेण वस्त्वन्तरस्य अनुपलब्धेः । यथा च एतदेवम् (अद्वैतमेव सद्, द्वैतं तु मिथ्या) नान्यथा इति (तथा तत्र-तत्र अध्यायेषु) अवोचाम । उक्तं च भगवता (वासुदेवेन) ऽयस्यां जाग्रति भूतानि सा निशा पश्यतो मुनेःऽ (२।६९) इति ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+तु-शब्दः पूर्वोक्तदोषनिरासार्थः । यानि यज्ञादीनि कर्माणि एतानि कर्तृत्वाभिमानफलाभिसंधिपूर्वकत्वेन बन्धकान्यपि सङ्गं कर्तृत्वाभिनिवेशं फलानि च त्यक्त्वा कर्तव्यानीति मे मम सर्वज्ञस्य सर्वलोकेश्वरस्य निश्चितमुत्तमं श्रेष्ठं मतम् । न च फलत्यागे निष्फलेषु कर्मसु कथं प्रवृत्तिः स्यादिति वाच्यम्; कर्मणां प्रतिपदोक्तस्वर्गपैत्यादिफलत्यागेऽपि ऽतमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्तिऽ इत्यादिश्रुत्युक्तब्रह्मविविदिषाख्यफलार्थित्वेन तदनुष्ठानसंभवात्। न च विनियुक्तविनियोगविरोधः, संयोगपृथक्त्वन्यायेन तदविरोधादिति भावः। अत्र फलानि त्यक्त्वैतानि कर्तव्यानीत्यनेन काम्यकर्मत्यागः संन्यास इति पक्षो दूषितः, नित्यवत्काम्यस्यापि फलाभिसंधित्यागेनानुष्ठितस्य चित्तशुद्धिहेतुत्वेन तत्त्यागायोगात्। न हि नित्यकाम्ययोः स्वरूपकृतो विशेषोऽस्ति। पुरुषाभिप्रायकृतो हि विशेषः। स च फलाभिसंधित्यागे कुतस्यः? तदेतदभिप्रेत्योक्तं वार्त्तिके— ऽयद्वा विविदिषार्थत्वं सर्वेषामपि कर्मणाम्। तमेतमिति वाक्येन संयोगस्य पृथक्त्वतःऽ इति। संक्षेपशारीरकेऽपि—ऽयज्ञेनेत्यादिवाक्यं शतपथविहितं कर्मबृन्दं गृहीत्वा स्वोत्पत्त्यान्यायसिद्धं पुरुषविविदिषामात्रसाध्ये युनक्तिऽ इति ॥  
+तदेवं सर्वकर्मफलत्यागः संन्यास इति स्वमतमुक्त्वा काम्यकर्मत्यागः संन्यास इति मतं निरस्तम्। इदानीम् ऽत्याज्यं दोषवत्ऽ इत्यनेनोक्तं सर्वकर्मत्यागः संन्यास इति मतं निराकुर्वन्नेव पूर्वोक्तं त्यागत्रैविध्यं दर्शयति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+येन प्रकारेण कृतानि एतानि कर्माणि पावनानि भवंति तं प्रकारं दर्शयन् सन् आह । एतानीति । हे पार्थ ! एतान्यपि यज्ञदानादीन्यपि कर्माणि क्रियाः कर्तव्यानि कर्तुं योग्यानि कर्तव्यानि संति । किं कृत्वा संगं कर्तृत्वाभिनिवेशं चेत्यपरं फलानि अदृष्टजनकानि त्यक्त्वा विहाय केवलं ईश्वरस्य आराधनतया कर्तव्यानीत्यर्थः । इति एवं प्रकारेण निश्चितं अध्यवसितं उत्तमं निर्दोषं मे सर्वज्ञस्य मतं अभिप्रायः अस्ति । कथंभूतं मतम् । उत्तमं उत् उद्गतं तमःतमोगुणः यस्मात् तत् उत्तमम् ।
 </details>

@@ -271,7 +271,53 @@ With this purpose is view, that as a result of the superimposition of the organs
 
 <details><summary>Mahadeva Sastri</summary>
 
-Shining by the functions of all the senses, (yet) without the senses, unattached, yet supporting all; devoid of qualities; yet enjoying, qualities.
+With hands and feet everywhere, with eyes and heads and mouths everywhere, with hearing everywhere, That exists enveloping all.
+
+After saying that He is going to speak of what, as leading to immortality, is worth knowing, and after having thus called the hearer's attention by creating a desire for the knowledge, the Lord says: It is not said to be 'sat (existent)' or 'asat (non-existent).'
+
+(Objection) :—After proclaiming very loudly that He is going to speak of the Knowable, it does not become the Lord to describe It as neither 'sat' nor 'asat.'
+
+(Answer) :—No; it is quite the right thing that has been said.—How?—Thus: being inaccessible to speech, Brahman, the Knowable, is defined in all Upanishads only by a denial of all specialities,—'Not thus' (Bṛi. Up, 2-3-6) and 'not gross, not subtle' (Ibid, 3-8-8)—in the terms "It is not this."
+
+(Objection) :—That thing (alone) exists which can be spoken of as existing. If the Knowable cannot be spoken of as existing, then It cannot exist. And it is a contradiction in terms to say that It is knowable and that It cannot be spoken of as existing.
+
+(Answer) :—Neither is It non-existent, since It is not an object of the consciousness of non-existence.
+
+(Objection) :—Every state of consciousness involves either the consciousness of existence or that of non-existence. Such being the case, the Knowable should be comprehended either by a state of consciousness accompanied with the consciousness of existence, or by a state of consciousness accompanied with the consciousness of non-existence.[^ms_13_14_1]
+
+[^ms_13_14_1]: If not, you cannot escape the conclusion that Brahman is indefinable—(A).
+
+(Answer):—No; for, being beyond the reach of the senses, It is not an object of consciousness accompanied with the idea of either (existence or non-existence). That thing, indeed, which can be perceived by the senses, such as a pot, can be an object of consciousness accompanied with the idea of existence, or an object of consciousness accompanied with the idea of non-existence. Since, on the other hand, the Knowable is beyond the reach of the senses and as such can be known solely through that instrument of knowledge which is called ‘Śabda’ (the Word, i.e., Revelation), It cannot be, like a pot, etc., an object of consciousness accompanied with the idea of either (existence or non-existence) and is therefore not said to be ‘sat’ or ‘asat’.
+
+Now, as regards the allegation that it is a self-contradiction in terms to say that the Knowable is not said to be ‘sat’ or ‘asat’, (we say that) there is no contradiction; for, the śruti says,
+
+‘It is other than the known and above the unknown.’—(Kena-Up. 2-3.)
+
+(Objection):—Even the passage of the śruti just quoted is self-contradictory,[^ms_13_14_2] just as the śruti is self-contradictory when, after putting up the hall for the sacrifice, it says "(who knows) there exists (any good) in the next world?" (Taittirîya-Saṁhitâ, 6-1-1).
+
+[^ms_13_14_2]: If so, we do not accept the passage as authoritative, since that passage alone is accepted as authoritative which contradicts no accepted authority.—(A)
+
+(Answer):—No; the passage which says that "It is other than the known and above the unknown, teaches, by itself, something which should be accepted as true, [^ms_13_14_3] whereas the passage quoted by the opponent—"who knows if there exist any good in the next world?"—is a mere artha-vàda, a statement which, to be understood in its full import, should be read along with the injunction to which it is subsidiary.[^ms_13_14_4]
+
+[^ms_13_14_3]: That is to say, we should not reject the passage as teaching no new truth; for, it teaches this new truth, namely, that Brahman is no other than one's own Inner Self, and it should therefore be accepted as authoritative in itself.-(A)
+[^ms_13_14_4]: Hence it is no authority in itself—(A)
+
+Moreover, it stands to reason to say that Brahman cannot be expressed in words such as 'sat'; for, every word employed to denote a thing denotes that thing—when heard by another—as associated with a certain genus, or a certain act, or a certain quality, or a certain mode of relation. Thus: cow and horse imply genera, cook and teacher imply acts, white and black imply qualities, wealthy and cattle-owner imply possession. But Brahman belongs to no genus [^ms_13_14_5] wherefore It cannot be denoted by such words as 'sat (existent)'. Being devoid of attributes, It possesses no qualities. If It were possessed of qualities, then It could be denoted by a word implying a quality. Being actionless, It cannot be indicated by a word implying an act. The Śruti says:
+
+[^ms_13_14_5]: Brahman is described in the śruti as belonging to no class, as possessing no colour, and so on.—(A)
+
+"It is without parts, actionless and tranquil." (Svet. Up. 6-19). It is not related to anything else; for It is one, It is without a second, It is no object (of any sense), It is the very Self. Wherefore, it is but right to say that It can be denoted by no word at all; and the passages of the śruti like the following point to the same thing:
+
+Whence (i.e., away from Brahman, unable to approach Brahman) all words return.”—(Tait. Up. 2-4-1.)
+
+When it is said that Brahman the Knowable is not accessible to the word or thought of ‘sat’ (existent), one may perhaps suppose It to be ‘asat’ or non-existent. To prevent this supposition the Lord proceeds to declare Its existence as manifested through the upâdhis, through the senses of all living beings.
+
+[To explain: Since nothing is found which is devoid of all conditions and quite beyond all speech and thought,—nay, since everything we experience is of a contrary nature,—one may suppose that Brahman as described above must be a void or non-entity (sùnya). To prevent this supposition, the Lord proceeds to teach that Brahman exists (1) as the Inner Self (Pratyak), (2) as the source of all activity of the senses and the like, (3) as the source whence arises our consciousness of existence with reference to all duality which is imaginary, (4) as Îśvara or the Lord of the universe. First of all, here, the Lord proves, by way of inference, the existence of Brahman as the Inner Self-consciousness: there must be some self-conscious principle (pratyak-chetana) behind insentient principles in activity, such as the physical body; for, we invariably find self-consciousness lying behind all insentient objects in activity, such as a carriage in motion.—(A)]
+
+The Knowable has hands and feet everywhere. The existence of Kshetrajña is indicated by the upâdhis of the sense-organs [^ms_13_14_6] of all living beings. Kshetrajña (the self-conscious principle lying behind the sense-organs) is so-called because of the upâdhi of Kshetra; and this Kshetra is of various forms, such as hands, feet, etc. All the variety caused in Kshetrajña by the variety in the upâdhis of Kshetra is but illusory, and it has therefore been said—in the words "It is not said to be 'sat' or 'asat'"—that It should be known as devoid of all variety. Though what is caused (in Kshetrajña) by upâdhis is illusory, still it is spoken of—in the words that 'It has hands and feet everywhere'—as though it were an attribute of the Knowable, only with a view to indicate Its existence. Accordingly there is the saying of the sampradâya-vids—of those who know the right traditional method of teaching—which runs as follows: "That which is devoid of all duality is described by adhyâropa and apavâda," *i. e.*, by superimposition and negation, by attribution and denial. Hands, feet and the like, constituting the limbs of all bodies in all places, derive their activity from the Energy inherent in the Knowable[^ms_13_14_7], and as such they are mere marks of Its existence and are spoken of as belonging to It only by a figure of speech.—All the rest should be similarly interpreted.—It (Brahman) exists in the world, in the whole animal creation, pervading all.
+
+[^ms_13_14_6]: Because there must be self-consciousness at the back of their activity.—(A)
+[^ms_13_14_7]: *i. e.*, they act in virtue of the mere presence of that Energy.—(A)
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -329,4 +375,31 @@ Shining by the functions of all the senses, (yet) without the senses, unattached
 यत् तिष्ठति तद् एतद् वैराजं ब्रह्म  
 सर्वोपेय-भूत–क्षेत्रज्ञयाथाऽऽत्म्योपायत्वात् ज्ञेयमित्युच्यते ।  
 क्षेत्रज्ञे सर्व-क्षेत्राध्यारोपात् तद्वत्ता स्यादित्यपेक्षायामाह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+समानमेव एवं लक्षणैक्यान्न जीवेश्वरभेदः संभवति । न च तयोर्भेदे द्वयोः सर्वगतत्वं संभवति अन्योन्यव्यावृत्तत्वेन असर्वगतत्वापत्तेः न च जीवबहुत्वं संभवति व्यापकानेकजीववादे भोगासाङ्कर्यप्रसङ्गात् अन्त करणरूपोपाधिभेदात्तु एकस्याऽपि आत्मनः क्षेत्रज्ञस्य ईश्वरस्य जन्ममरणवन्धमोक्षादिसर्वव्यवस्थाया उपपत्तेर्न पुरुषबहुत्वं सिद्ध्यति । जीवेश्वरयोरैक्यमित्यत्र जीवपदेन बुद्ध्याद्युपाधिरहितस्य क्षेत्रज्ञस्य बोधः । यदा तु जीवपदेन बुद्ध्याद्युपाधिसहितस्य क्षेत्रज्ञस्य ग्रहणं क्रियते तदा तु तस्य ईश्वराद् भिन्नत्वमेव । तस्मात् क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु इति क्षेत्रज्ञमित्येकवचनं सर्वक्षेत्रेषु इति बहुवचनं च मां विद्धीति च सर्वं सम्यग् उपपद्यते इत्यलम् ।  
+अवतरणम्- ऽइदं शरीरं कौन्तेयऽ इत्यादिश्लोकोपदिष्टस्य क्षेत्राध्यायार्थस्य संग्रहश्लोकं प्रतिपत्तिसौकर्यार्थम् उपन्यस्यति-तत्क्षेत्रमिति । किञ्च यद्यपि चतुर्विंशत्या भेदैर्भिन्ना प्रकृतिः क्षेत्रमित्यभिप्रेतं तथापि देहरूपेण परिणतायामेव प्रकृतौ ऽअहं स्थूलः, अहं कृशः, अहं मनुष्यः, अहं ब्राह्मणःऽ इत्यादिरूपेण अहंभावेन लोकस्य अविवेकः स्फुट इति तद्विवेकार्थम् भगवता ऽइदं शरीरं क्षेत्रमित्याद्युक्तम् । तदेतत्प्रपञ्चयिष्यन् श्रोतुर्मनः समाधानाय तावत् संग्रहं प्रतिजानीते-तत्क्षेत्रमिति ।  
+व्याख्या-अत्र किञ्चेत्यतः प्राक्तनमवतरणं भाष्योक्तं बोध्यम् । किञ्चेत्यादिकं च श्रीधरस्वाम्युक्तमिति बोध्यम् । भाष्यस्य समान्यरूपत्वेन अस्याऽपि तदन्तर्गतत्वेन तदविरुद्धत्वमिति मयाऽत्र दर्शितमिदम् । तत् क्षेत्रम् ---ऽइदं शरीरं (१३।१) कौन्तेयऽ इति निर्दिष्टं यत् तत्क्षेत्रमित्यर्थः । यच्च यत्स्वरूपवांश्च, यादृक् च यद्धर्मवांश्च, यद्विकारि यो विकारोऽस्य तद् यद्विकारि यद्विकारवांश्च, अत्रापि सामर्थ्याच्चकारस्य अनुकर्षः । सर्वत्र अस्तीति शेषः । यच्चास्ति, यादृक्चास्ति, यद्विकारि चास्तीत्येवम् । यतश्च यस्माच्च कारणाद्, यत् ऽकार्यमुत्पद्यतेऽ इति वाक्यशेषः । स च पूर्वश्लोके निर्दिष्टः- क्षेत्रज्ञश्च यः यत्स्वरूपवान्, यत्प्रभावश्च ये प्रभावा उपाधिकृताः शक्तयो यस्य स च, अस्तीति शेषः । तत् क्षेत्रक्षेत्रज्ञयोर्याथात्म्यं यथाविशेषितं समासेन संक्षेपेण मे मम वाक्यतः शृणु श्रुत्वाऽवधारयेत्यर्थः ।  
+८ ) इत्यादि विशेषप्रतिषेधेनैव निर्दिश्यते न तु ऽइदं तद्ऽ इति विशेषविधानेन, तस्य निर्विशेषत्वेन वाचोऽगोचरत्वात् । तस्मिन् अविद्यया अध्यस्तानाम् अतद्धर्माणं निवृत्तेर्बोधनाय तु निषेधमुखेनैव ब्रह्मणो निरूपणस्य श्रुतिषु प्रसिद्धेः । ननु न तदस्ति किञ्चिद् वस्तु यद् अस्तिशब्देन न उच्यते । अथ अस्ति शब्देन नोच्यते, नास्ति तद् ज्ञेयम् । ज्ञेयञ्च तद्, अस्ति शब्देन न उच्यते चेति विप्रतिषिद्धम् । इतिचेद् मैवम्, न तावन्नास्ति ज्ञेयं तदिति नास्तिबुद्धेरविषय७) इति । ज्ञेयं ब्रह्म ति संबन्धः । कस्मात्पुनः कारणाद् न व्यापृतमेवेति गृह्यते इत्यत आह—सर्वेन्द्रियविवर्जितम् । सर्वकरणरहितम् । अतो न करणव्यापारै व्यांपृतं ब्रह्म । यस्तुअयं मन्त्रः ‘अपाणिपादो जवनो ग्रहीता पश्यत्यचक्षुः स शृणोत्यकर्णः’ (श्वेता ३।१९) इत्यादिः । स स्वेपाधिभूतसर्वेन्द्रियगुणानुगुण्यभजनशक्तिमद् ब्रह्म - त्येवं प्रदर्शनार्थो, न तु साक्षादेव जवनादिक्रियावत्त्वप्रदर्शनार्थः ।’ ‘अन्धो मणिमविन्दत’ (तै० आ० १।११) इत्यादिमन्त्रार्थवत् तस्य मन्त्रस्यार्थः ।’ इति भाष्यम् । यस्मात्सर्वकरणरहितं ब्रह्म तस्माद् असक्तं सर्वसंश्लेषरहितम्, (तथापि) सर्वभृच्चैव मायया सर्वमेव बिभर्ति धारयति च । सदास्पदं हि सर्वम् सर्वत्र सद्बुद्ध्यनुगमात् । न हि मृगतृष्णिकादयोऽपि निरास्पदा भवन्ति । यथाऊषरभूमिर्मरीचिकोदकेन कल्पितेन असक्ता भवति, अधिष्ठानतया सर्वं मरीचिकोदकं बिभर्ति च तथा ब्रह्माऽपि वस्तुतः सर्वसंश्लेषरहितमपि आरोपाधिष्ठानतया सर्वं विभर्त्येवेति भावः । किञ्च ज्ञेयं ब्रह्म निर्गुणं सत्त्वरज-
+
+७)ऽ इत्यादीनि वाक्यानि ग्राह्याणि । अत्र ऽअथातो ब्रह्म जिज्ञासाऽ इत्यादीन्यपि सूत्राणि गृहीतानीत्यानन्दगिरिः श्रीधरस्वामिधनपतिश्च । छन्दोभिरिति ऋगादिमन्त्रपरम् उपनिषदां ब्रह्मसूत्रपदशब्देन ग्रहणादिति भाष्याशयः ।  
+२२ ) ऽअस्थूलमणणुऽ ( बृह० ३।  
+९ ) इति । ध्येयं ब्रह्म सगुणं तु विधिमुखेनापि शब्दविषय एवेत्यलम् ।  
+५) इति । एतदुक्तं भवति-पुरुषस्य संसारित्वे अद्यिओपादानं कारणम् अस्ति गुणसङ्गो निमित्तकारणम् अस्तीति । एवम् अज्ञानात्मा अविद्या, तत्प्रयुक्त एव कामात्मा गुणसङ्गश्च संसारस्य कारणम् इति तौ परिवर्जनीयौ मुमुक्षुभिः ।  
+२) ऽइषीकातूलवच्च सर्वकर्माणि प्रदह्यन्तेऽ (छा. ५।
+
+एवं पाणिपादमुखवत्त्वम्, अवशिष्टकर्मेन्द्रियवत्त्वस्यापि उपलक्षणार्थम् । सर्वदेहावयवत्वेन गम्यमानाः पाणिपादादयो रथादिवदचेतनाः क्षेत्रज्ञाऽभिन्नचेतनब्रह्मशक्तिसद्भावनिइमत्तकप्रवृत्तिमन्तोऽचेतनत्वादिति ज्ञेयब्रह्मसद्भावे लिङ्गानि सन्ति इत्येवं सर्वप्राणिकरणोपाधिभिः क्षेत्रज्ञाऽभिन्नज्ञेयब्रह्माऽस्तित्वं विभाव्यते । चेतनस्यैव (ब्रह्मणः) क्षेत्रोपधिना क्षेत्रज्ञत्वात् । क्षेत्रज्ञस्य च ब्रह्मणोऽभेदात् । अत एव ऽस च यो यत्प्रभावश्च तत्समासेन मे शृणुऽ इति प्रतिज्ञातं क्षेत्रज्ञस्यैव सप्रभावस्य श्रावणं करोति भगवान् ऽज्ञेयं यत्-तत्प्रवक्ष्यामीऽत्यादिनेति ध्येयम् । अन्यथा प्रतिज्ञातस्य न्यूनतापत्तिः । अत एव भाष्यकृतोक्तम् अमानित्वमित्यादिश्लोकावतरणे ऽक्षेत्रज्ञो वक्ष्यमाणविशेषणो यस्य सप्रभावस्य क्षेत्रज्ञस्य परिज्ञानामृतत्वं भवति तं ऽज्ञेयं यत् तत्प्रवक्ष्यामिऽ इत्यादिना सविशेषणं स्वयमेव वक्ष्यति भगवान् ।ऽ इति । उपाधिभूतं क्षेत्रं पाणिपादादिभिः प्रकारैरनेकधा भिन्नम् । क्षेत्ररूपोपाधिभेदकृतं विशेषजातं मिथ्यैव
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सर्वतः सर्वदेहेषु पाणयः पादाश्च सर्वव्यापारेषु प्रवर्तनीया यस्य क्षेत्रज्ञस्वरूपत्वेनाभिमतस्य परब्रह्मणः तत्सर्वतःपाणिपादम्, अन्येतनप्रवृत्तेश्चेतनाधिष्ठानपूर्वकत्वात् । तथा सर्वतोऽक्षीणि शिरांसि मुखानि च यस्य प्रवर्तनीयानि तत्तथोक्तम् । सर्वतः श्रुतयः श्रोत्राणि च यस्य तत्तथोक्तम् । लोके सर्वप्राणिनिकायेषु सर्वमचेतनवर्गरूपं क्षेत्रमात्रत्य सत्तास्फूर्तिप्रदतयाध्यासिकसबन्धन व्याप्य तत्तिष्ठति । एवं च निर्विशेषस्य स्वयमवाङ्मनसगोचरत्वेऽपि सर्वजगत्प्राणिगतपाणिपादादिसर्वव्यवहारास्पदत्वरूपेण ज्ञेयत्वमविरुद्धमिति भावः ।  
+ननु संव्यवहारास्पदस्य तद्धेतुपाणिपादादिमत्त्वमपि वास्तवमेवेति निर्विशेषत्वानुपपत्तिरित्याशङ्क्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+सर्वत इति। कीदृशं तत् ज्ञेयं तदाह । सर्वतःपाणिपादं पाणयः हस्ताः च पादाः चरणाः पाणिपादाः सर्वतः ब्रह्मांडगोले ब्रह्मादिपिपीलिकानां पाणिपादाः यस्य तत् सर्वतःपाणिपादम् । सर्वतोऽक्षिशिरोमुखं अक्षीणि नेत्राणि च शिरांसि मस्तकानि च मुखानि आननानि अक्षिशिरोमुखानि सर्वतः ब्रह्मांडगोले ब्रह्मादिपिपीलिकानां अक्षिशिरोमुखानि यस्य तत् सर्वतोऽक्षिशिरोमुखं सर्वतः श्रुतिमत् सर्वतः ब्रह्मांडगोले ब्रह्मादिपिपीलिकानां श्रुतयः श्रोत्राणि विद्यंते यस्य तत् सर्वतःश्रुतिमत् । ननुअनेकस्य अनेकप्राणिसंबंधिनः पाणिपादायः कथं वक्तुं शक्याः इत्याशंक्य सुवर्णखचितानेकमूर्तीनां अवयवाः सुवर्णस्येव इति अभिप्रायेणाह । सर्वं भूतभौतिकं मृदादिवत् तन्मयविकारं आवृत्य अंतर्बहिर्व्याप्य तिष्ठति ।
 </details>

@@ -35,9 +35,32 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Greed, activity, undertaking of works, restlessness, desire—these prevail, O best of the Bharatas, when Rajas predominates.
+
+Further : Greed, etc. Greed, the ever-increasing desire for wealth etc., already acquired in various ways; activity is engaging oneself always in work; undertaking of works, the effort to construct houses etc.; restlessness, constant cogitation of the kind, ‘After doing this I will do that’; desire, longing to possess good or bad things from all sides the moment they are seen. When Rajas predominates these characteristics prevail. That is to say, by these characteristics one should know the predominance of Rajas.
 </details>
 
 <details><summary>Telang</summary>
 
 Avarice, activity, performance of actions, want of tranquillity, desire, these are produced, O chief of the descendants of Bharata! when passion is developed.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Greed, activity, the undertaking of actions, unrest, longing—these arise when Rajas is predominant, O bull of the: Bhâratas.
+
+> *Note:* Unrest—being agitated with joy, attachment &c.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+** **Greed, outgoing energy, undertaking of actions,
+
+restlessness, desire—these are born of the increase of Motion, O best of the Bhâratas.(12)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Greed, outgoing energy, undertaking of actions, restlessness, desire—these are born of the increase of these are Mobility, O best of the Bharatas.(12)
+
+** लोभः** greed; **प्रवृत्तिः**forthgoing; **आरंभः**beginning; **कर्मणाम्** of actions; **अशमः**unpeacefulness; **स्पृहा** desire; **रजसि** in (the state of) mobility; **एतानि** these; **जायंते** are born; **विवृद्धे** (in having become) increased; **भरतर्षभ** O best of the Bharatas.
 </details>

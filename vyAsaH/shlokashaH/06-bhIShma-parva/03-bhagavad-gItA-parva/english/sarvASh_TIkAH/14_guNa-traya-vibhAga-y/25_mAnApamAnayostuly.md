@@ -35,4 +35,25 @@ title = "25 मानापमानयोस्तुल्यस्तुल�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The same in honour and dishonour, the same towards friend and foe, habituated to renounce all actions—such a person is said to have transcended the Gunas.
+
+Further: The same etc. The same in honour and dishonour, the same towards friend and foe, who is habituated to renounce all actions, undertakings producing visible or invisible results—such a person, one of such conduct, is said to have transcended the Gunas.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The same in honour and disgrace, the same to friend and foe, relinquishing all undertakings—he is said to have gone beyond the Gunas.
+
+> *Note:* Inclining to neither of the dual throng, he firmly treads the path of Self-knowledge, and rises above the Gunas.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The same in honour and ignominy, the same to friend and foe, abandoning all under-takings he is said to have crossed over the qualities[^289]25)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The same in honour and ignominy, the same to friend and foe, abandoning all undertakings—he is said to have crossed over the qualities.(25)
+
+**मानापमानयोः = माने च अपमाने च** in honour, and, in dishonour, and; **तुल्यः** equal; **तुल्यः** equal; **मित्रारिपक्षयोः = मित्रस्य च अरेः च पक्षयोः** of the friend, and, of the enemy, in the sides; **सर्वारंभपरित्यागी = सर्वेषां आरंभाणां परित्यागी** (of) all, of undertakings, the abandoner; **गुणातीतः =** **गुणान् अतीतः** the qualities, crossed; **सः** he; **उच्यते** is called.
 </details>

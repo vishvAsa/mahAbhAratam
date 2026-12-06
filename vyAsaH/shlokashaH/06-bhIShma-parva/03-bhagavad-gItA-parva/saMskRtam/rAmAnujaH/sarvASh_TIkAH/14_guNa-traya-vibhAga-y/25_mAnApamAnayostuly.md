@@ -88,4 +88,21 @@ Now Sri Krsna states the main method (technie) for transcending such Gunas:
 <details><summary>Govindacharya</summary>
 
 'Equal-minded for honour or ignominy; the same towards friends and foes; retired from all effort;—such an one is called the surmounter of the qualities.'
+
+Sama = Equal = Keeping the mind (or heart) balanced in both grief and joy.
+
+Svasthaḥ = Self-centred = he who is established in himself, i.e., from his love centred in ātma, his mind is not distracted with regard to external things, such as the events of rejoicing, the birth of a son etc., and events of grief, such as his death etc.,
+
+Hence a lump of earth, or stone or gold appear of equal (worth) in his eyes. And hence there is to him nothing which he particularly loves or particularly hates.
+
+Dhīraḥ = Wise = he who is edified as to the distinction between matter and ātma. Hence he preserves equanimity whether blame or praise come to him; for love of praise is a consequence of egotism which inheres in the body, but which is mistakingly referred to ātma, making one to think that it is a great honor to get praise. Similarly his aversion to blame, is a consequence of the same egotism making him to think that it is an ignominy to get blame; but neither of these illusions exists in the case of him who is ātma-wise,—a wisdom which perceives that no adventitious limitations such as being a man etc., attach to ātma. For the same reason that egotism is foreign to ātma, what pertains to egotism, such as honor and disgrace, friends and enemies, does not affect ātma. He who has such (spiritual) light is unconcerned about such matters. Similarly, since all effort or activity is the outcome of the embodied state of existence, the ātma-wise abandon all such effort.
+
+Such a person is said to be the surmounter of the qualities.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“They treat both honor and dishonor the same. They remain the same to a friend or an enemy. They abandon all initiative for any enterprise to secure any material gain and such persons alone are said to have risen above the three GuNa-s.
+
+(All GuNa-athiitha-s accept both pleasure and pain the same. They realize that pleasure and pain are experiences of the body. As they are already realized that they are the Soul and not the body, they have nothing to do about bodily considerations of pain and pleasure. Pleasure and pain, due to birth or death, are to the body, as the effects of the three GuNa-s. Whereas, the Soul which is of the form of pure Knowledge - Jnaana, has nothing to do with these effects of the GuNa-s. Be it gold, stone or dirt, they are of no value to Realized Souls. Intelligence is to know that the Soul is not the body, and the bodily pleasures and pains have no bearing on the Soul. Friends and enemies are again bodily denominations and the Soul has nothing to do with either the friend or an enemy. They do not treat anyone as enemy, but it is the others who think of them as their enemies. All initiatives for any enterprise are only sources of misery and the realized Souls abandon all such initiatives for any and all such enterprises).
 </details>

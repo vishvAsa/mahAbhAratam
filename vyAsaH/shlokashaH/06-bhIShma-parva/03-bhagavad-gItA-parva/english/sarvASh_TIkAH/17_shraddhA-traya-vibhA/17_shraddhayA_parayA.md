@@ -35,9 +35,37 @@ title = "17 श्रद्धया परया"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 This threefold austerity practised with great faith by men who desire no fruit and are steadfast, is said to be Sāttvika.
+
+Thus the threefold austerity performed through the body, speech and mind has been shown. The three divisions of this threefold austerity into Sāttvika etc., are being described: This threefold etc. This threefold austerity practised with great, supreme, faith by men who desire no fruit and are steadfast, concentrated in mind, is said to be Sāttvika.
 </details>
 
 <details><summary>Telang</summary>
 
 This threefold penance, practised with perfect faith, by men who do not wish for the fruit, and who are possessed of devotion is called good.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+This threefold austerity practised by steadfast men, with great Shraddhâ, desiring no fruit, is said to be Sâttvika.
+
+> *Note:* Steadfast—unaffected in success and failure.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Such threefold faith, in highest piety  
+Kept, with no hope of gain, by hearts devote  
+Is perfect work of Sattwan, true belief.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+This threefold austerity, performed by men with the utmost faith, without desire for fruit, harmonised, is said to be pure.(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+This threefold austerity, performed by men with the utmost faith, without desire for fruit, harmonised, is said to be pure.(17)
+
+**श्रद्धया** by faith; **परया** (by) highest; **तप्तं** suffered; **तपः** aueterity; **तत्** that; **त्रिविधं** threefold; **नरैः** by men; **अफलाकांक्षिभिः =**(by) not-desirous-of-fruit; **युक्तैः** by balanced; **सात्विकं** sâttvic; **परिचक्षते** (they) declare.
 </details>

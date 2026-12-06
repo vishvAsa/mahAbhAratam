@@ -94,6 +94,14 @@ Thinking thus of My sovereignty, natural and unhindered, and knowing Me as endow
 <details><summary>Govindacharya</summary>
 
 'I am the Origin of all; from Me operates everything. So do the wise comprehend Me, and with thoughts imbued with devotion, worship Me.'
+
+I am the Origin, i. e., the Cause originating all the wonderful works displayed in creation, comprised of the Intelligent and Non-intelligent objects. And everything too derives its impulses, or energies required for action, from Me.
+
+The wise are the illuminated sages (jñānis). And they comprehend Me in My native character as the Independent Lord of Creation, and as Him Who is possessed of the illustrious attributes such as Condescending Simplicity (Sau-śīlya), Beauty (Saundarya), Affection (Vātsalya) etc;
+
+The wise worship Me in such aspects. They are bhāva-samanvitāḥ. Bhāva is a certain function or attitude of the mind, when it is directed to Me in loving devotion. The wise work their minds in order that it may enter into such a mood.
+
+How?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -363,4 +371,11 @@ form – आकर्षकतम-दिव्य
 of that knowledge is मयि स्पॄहयालव: - desiring ME intensely with utmost love.  
 
 Page 20 of 77
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Sri Annamayya & Sri Raama-dhaas of recent past are great Prapanna-s)
+
+“I am (Bhagavaan Sri-Krishna) the origin of all beings and because of Me, everything is functioning. The wise devotees, realizing as above, worship Me (will totally Surrender to Me with absolute dedication) with all their Heart-and-Soul (Bhakthi-Bhaava, filled with devotion).
 </details>

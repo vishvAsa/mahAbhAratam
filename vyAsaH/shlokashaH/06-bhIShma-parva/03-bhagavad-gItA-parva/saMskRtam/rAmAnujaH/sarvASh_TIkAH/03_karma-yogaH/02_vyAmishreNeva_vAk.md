@@ -106,4 +106,19 @@ Therefore tell me clearly the path following which I can take a determined cours
 <details><summary>Govindacharya</summary>
 
 It seems as if thou confusest my understanding by thy ambiguous speech? Tell me one (thing) decidedly, by which I may derive supreme blessedness.
+
+‘If thy opinion be that knowledge (or cultivation of spiritual wisdom by the intellect) is superior to work (or physical performance of duties as means. to Moksha), why then dost Thou enjoin Me to engage in terrible deeds (like war)?’ The purport of this is :—
+
+‘Intellectual Discipline or Path,—or Path of Knowledge (Jñāna-nishṭhā)—is the means by which to accomplish ātmā-vision.. Work-discipline (Karma-nishṭhā)=bodily activities) leads to the Knowledge-Path. The Knowledge-Path, it was shown, is to be acquired by abstracting all the senses and the mind from their objects : sound etc. If then it holds that ātmā-vision is to be effected (immediately) by the sense-and-mind discipline above alluded to, then I ought to be instructed how to practise this Intellectual Mode (or Knowledge-Path), by abstaining entirely from all active work. But instead, why dost Thou command me to engage in all kinds of violent and such-like acts requiring the use of all the faculties of sense and mind?’
+
+‘Hence, I fancy, as if Thou art imposing upon me with Thy duplicate language!’ The language is verily equivocal inasmuch as the intellectual Path to achieve ātmā-vision consists in the annulment of all the sense-and-mind faculties, whereas Thy speech ordains me to embark them on actual work. Hence tell me a single (i.e., consistent) unequivocal word, by which I may know for certainty the exact course to pursue, and achieve (thereby) the highest good.’
+
+The Lord said :—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Your (Bhagavaan Sri-Krishna’s) words are confusing my (Arjuna’s) understanding, with statements that look contradicting each other. Tell me that only one path, following which I can attain the highest good.
+
+(Arjuna’s concern is that if the Supreme Lord Sri-Krishna had really meant that Jnaana-Yoga is superior to Karma-Yoga, then why is He forcing him to indulge in this war, which is under the inferior Karma-Yoga, that too with 11 AkshauhiNi’s to be killed?)
 </details>

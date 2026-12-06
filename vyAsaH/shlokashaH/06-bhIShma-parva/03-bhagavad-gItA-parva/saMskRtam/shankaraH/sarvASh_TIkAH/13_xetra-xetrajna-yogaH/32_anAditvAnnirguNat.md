@@ -424,7 +424,21 @@ It has been accordingly shown by the Lord in various places that there is no dut
 
 <details><summary>Mahadeva Sastri</summary>
 
-As the all-pervading âkâsa is, from its subtletyfootnote{Because âkàsa is so subtle that it pervades all without obstruction, it is not at all affected by mire, etc., which it pervades.—A.}, never soiled, so the Self seated in the body everywhere is not soiled.
+Having no beginning, having no qualities, this Supreme Self, imperishable, though dwelling in the body, O son of Kuntî, neither acts nor is tainted.
+
+If the one Self be the Self in all the bodies, then He must be necessarily affected by their defects. To avoid this conclusion it is said:
+
+The Self has no beginning, no cause. That which has a cause perishes by itself, whereas This(Self) does not perish, because, as having no cause, He is without parts. Further, He does not perish because He is without qualities; for that which has qualities perishes by loss of qualities; whereas the Self does not perish, because He is devoid of qualities. Thus the Supreme Self is imperishable. He suffers no destruction. Therefore, though dwelling in the body,—the Self is said to dwell in the body because the Self is manifested in the body,—yet He does not act. Because He does not act, He is not affected by the results of acts. The meaning is this:—He that is an agent is affected by the fruit of the act; but this (the Self) is a non-agent and is therefore not tainted by the fruit of action.
+
+(Objection):—Who, then, in the bodies acts and is tainted? If, on the one hand, an embodied self, distinct from the Supreme Self, acts and is tainted, then the identity of Kshetrajña with the Ísvara spoken of in such places as xiii. 2 would be inexplicable. If, on the other hand, there be no embodied self distinct from the Ísvara, then tell me who acts and is tainted: or say that the Ísvara is not Supreme.[^ms_13_32_1] On the ground that the doctrine of the Upanishads taught by the Lord is thus in every way difficult to understand and difficult to explain, it has been abandoned by the Vaiseshikas, as well as by the Sánkhyas, the Árhatas, and the Buddhists.
+
+[^ms_13_32_1]: If the Isvara be the doer and enjoyer, He is no longer the Isvara, any more than ourselves.—A.
+
+(Answer):—As regards this objection, the following answer[^ms_13_32_2] has been afforded by the Lord Himself.—"It is Nature that acts" (xiii. 2). The idea that there is one who acts and is tainted is a mere illusion (avidyâ) and nothing else. Action does not really exist in the Supreme Self. It has, for this very reason, been pointed out by the Lord here and there that there is no necessity of performing works (karma) for those devotees of Wisdom, for the order of Paramahamsa-Parivrâjakas, who adhere to this doctrine of Supreme Truth (Paramàrtha-Sánkhya-darsana) and have risen above avidyá and vyavahàra, nescience and all experience (due to avidyá).
+
+[^ms_13_32_2]: The answer is this: The Supreme is in reality neither the doer nor the enjoyer. Agency and enjoyment are attributed to Him by avidyà. Therefore the Lord's teaching should be accepted as true.—A.
+
+Like what does He not act, like what is he not tainted?—Here follows the illustration:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -478,4 +492,24 @@ As the all-pervading âkâsa is, from its subtletyfootnote{Because âkàsa is so
 
 अनादित्वादिति । यद्ध्यादिमत्तत्स्वेनात्मना व्येति सावयवत्वात् । यस्यादिः कारणं नास्ति सो ऽनादिः, तद्भावो ऽनादित्वम्, तस्मादनादित्वात् संभूतिप्रयुक्तव्ययशून्य इत्यर्थः । सगुणं वस्तु गुणव्ययाद्व्येति । अयं तु निर्गुणत्वात् न व्येति । स्वतः परतो वा व्ययो ऽस्य न विद्यत इत्यव्ययः । अव्यक्तादिदेहान्तात्परत्वेन विभानात्परमात्मा सर्वगतत्वे ऽप्यात्मनः शरीरेषूपलब्धिर्भवतीति शरीरस्थ इत्युच्यते, तथा ऽपि न करोति किंचिदपि कर्म, कर्माकरणादेव तत्फलेन न लिप्यते । यः करोति स हि कर्मफलेन लिप्यते । यतो ऽयमकर्ता अतो न लिप्यते । क्षीरसुराभाण्डयोः मूर्तद्रव्यत्वेन संश्लेषात् क्षीरस्यापवित्रतोचिता । क्षेत्रक्षेत्रज्ञयोः मूर्तामूर्तत्वेन घटाकाशयोरिव संश्लेषायोगान्नापवित्रताऽवकाश इति भावः । कः पुनरसौ शरीरस्थः कर्म करोति तेन लिप्यत इत्युच्यते । स तावच्छरीरी परस्माद्भिन्नो यदि स्यात्तदा ऽ क्षेत्रज्ञं चापि मां विद्धि ऽ इति क्षेत्रज्ञेश्वरत्वमनुपपन्नम् । यदि क्षेत्रज्ञादन्यः संसारी न स्यात् तदा करोति लिप्यते इत्याद्यनुपपन्नतरं भवेत् । तथा सति करोति लिप्यत इति व्यवहृतिः कथं प्रवर्तत इत्याशङ्कायां पूर्वमेव भगवतोक्तम् ऽ स्वभावस्तु प्रवर्तते ऽ इति । अविद्यामात्रस्वभावः करोति लिप्यत इति व्यवह्रियते, न परमार्थतो ऽव्यवहार्ये क्षेत्रज्ञे व्यवहारः संभवति ऽअमात्रश्चतुर्थो ऽव्यवहार्यः प्रपञ्चोपशमः शिवो ऽद्वैतः꣡ऽ इत्यादिश्रुतेः । यत एवमतः परमात्मदर्शनेन तिरस्कृताविद्यातत्कार्याणां परमहंसपरिव्राजकानां कर्माधिकारस्तत्र तत्र निराकृतः ऽतस्य कार्यं न विद्यतेऽ ऽज्ञाने परिसमाप्यतेऽ इत्यादिनेत्यर्थः ।  
 किमिवात्मा न करोति न लिप्यत इत्यपेक्षायामाकाशदृष्टान्तेनात्मनो निर्लेपत्वं प्रकटयति—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—आत्मज्ञानेन को लाभः ? इति पुनराह—य एवमिति । व्याख्या--यः कश्चिद्, ऽएवं यथोक्तप्रकारेणऽ इति भाष्ये । यथोक्तप्रकारेण—जीवेश्वरादि सर्वकल्पनाधिष्ठानत्वेन इत्यर्थः ।ऽ इत्यानन्दगिरिः । पुरुषं वेत्ति ऽअयमहम्ऽ इति आत्मभावेन साक्षात्करोति । प्रकृतिञ्च यथोक्ताम् अनाद्यनिर्वान्याम् सर्वानर्थोपाधिभूताम्, अविद्यालक्ष्णाम्, गुणैः स्वविकारैर्यथोक्तैः, सह प्रागुक्तया एकत्वगोचरया विद्यया निर्वर्तिताम् अभावम् आपादितां वेत्ति अनुभवति स आत्मैकत्वसाक्षात्कारी, ऽसर्वथा प्रारब्धकर्मवशाद् इन्द्रवद् विधिम् अतिक्रम्य वर्तमानोऽपि भूयो न जायतेऽ इति मधुसूदनसरस्वती । सर्वथा सर्वप्रकारेण विहितेन निषिद्धेन च वर्तमानोऽपि वर्णाश्रमधर्मान् उल्लङ्घ्य प्रवर्तमानोऽपि भूयः पतितेऽस्मिन् विद्वच्छरीरे पुनर्देहान्तराय नाऽभिजायते नोत्पद्यते । देहान्तरं न गृह्णातीत्यर्थः । अपिशब्दात् किमुवक्तव्यं स्ववृत्तस्थो भूयो नाभि जायते इति, इत्यभिप्रायः । तथा च श्रुतयः— ऽक्षीयन्ते चास्य कर्माणिऽ (मु. उ. २।
+
+परिहारो भगवता स्वेनैव उक्तः-ऽस्वभावस्तु प्रवर्ततेऽ (५।१४) इति । अविद्यामात्रस्वभावो हि ऽकरोति लिप्यतेऽ इति व्यवहारो भवति । न तु परमार्थत एकस्मिन् परमात्मनि तदस्ति । अत एतस्मिन् परमार्थसांख्यदर्शने स्थितानां ज्ञाननिष्ठानां परमहंसपरिव्राजकानां-तिरस्कृताऽविद्याव्यवहाराणां कर्माऽधिकारो नास्ति, इति तत्र तत्र दर्शितं भगवता ॥" इत्युक्तमत्र भाष्ये ।  
+गीतासु सर्ववेदार्थं यः प्रकाशितवान् परम् । वन्दे तं परमानन्दं कृष्णं शङ्करमद्वयम् ।  
+ॐ तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्सु वंशीव्याख्यायां वंशीधरमिश्रकृतायां शाङ्करभाष्यानुसारिण्यां त्रयोदशोऽध्यायः ।
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+३० ॥ नसन्त्येवेति । यद्यप्यनादिरविद्या जन्मरहितापि तत्तद्विकारवती तत्त्वज्ञानात्स्वरूपेणापि विनश्यतीत्यनादिलादित्यस्याव्ययहेतुलकथनमसङ्गतं तथाप्युत्पत्तिरहितस्य स्वरूपेण भावभूतविकारावस्थापन्नरूपेण न विनाश इत्यत्र तात्पर्यमविद्यापि हि भावभूतचरमतत्त्वसाक्षात्कारत्मकविकारावस्थापन्नैव विनश्यतीति न हेत्वसङ्गतिः । विकारवत्तस्या अपि कल्पितत्वेन सर्वकल्पितविरोधिज्ञानोदये स्वरूपतोऽपि तस्या अत्यन्तं हि विनाश इति । स्वगतभेद इति । गुणक्रियावस्थायेकविशिष्टस्य गुणक्रियायन्तरैः स्वस्याद्यो भेद इत्यर्थः
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+उत्पत्त्यादिहीनत्वात् चेत्यपरं निर्गुणत्वात् निर्गुणस्य भावः निर्गुणत्वं तस्मात् वर्णाश्रमादिगुणरहितत्वात् न करोति कर्मणा न लिप्यते। कर्मफलेन असंस्पृष्टो भवतीत्यर्थः ।  
+अध्यायार्थं क्षेत्रक्षेत्रज्ञविविक्तज्ञानं सकलं उपसंहरति । क्षेत्रक्षेत्रज्ञयोरिति । ये आत्मानात्मविवेकिनः संन्यासिनः एवं
 </details>

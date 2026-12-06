@@ -123,6 +123,13 @@ title = "07 एतां विभूतिम्"
 <details><summary>Mahadeva Sastri</summary>
 
 He who knows in truth this glory and power of Mine is endowed with unshaken Yoga; there is no doubt of it.
+
+He who knows in truth this vast extent of My being and My achievement (Yoga)—or Yoga may here stand for what is born of Yoga, viz., the power of achieving and controlling mighty things as well as Omniscience [^ms_10_7_1]—he is endowed with unshaken Yoga, i. e., with steadiness in right knowledge. [^ms_10_7_2]
+
+[^ms_10_7_1]: i. e., he who knows the fact that the Great Rishis and the Manus possessed their power and wisdom, as partaking of a very small portion of the Lord's power and wisdom.—(A.)
+[^ms_10_7_2]: The knowledge of the Conditioned is the doorway leading to the knowledge of the Unconditioned.—(A.)
+
+What is that unshaken Yoga with which they are endowed?—The answer follows:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -140,4 +147,23 @@ He who knows in truth this glory and power of Mine is endowed with unshaken Yoga
 सकल-ज्ञानस्य निष्कल-ज्ञान-हेतुत्वात् ।  
 अत्रास्मिन्नर्थे संशयो नास्तीत्यर्थः ।  
 पूर्वोक्त-सकलनिष्ठातो निष्कल-निष्ठा भवतीत्याह—अहमिति चतुर्भिः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+एताम् ऽमहर्षयः--ऽ इति पूर्वश्लोकोक्तामृषिमन्वादिरूपां वि- भूतिं योगं च ऽबुद्धिर्ज्ञानम्ऽ इत्यादिनोक्तं बुद्ध्यादिप्रवर्तकत्वरूप- मैश्वर्यं तत्त्वतो यो वेत्ति, सः अविकम्पेन अप्रचलितेन योगेन मुक्ति- हेतुसम्यग्ज्ञानयोगेन युक्तो भवति ; नास्त्यत्र संशयः ।  
+एतदेवोपपादयति चतुर्भिः--
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+एतामिति । यः पुरुषः मम सर्वांतर्यामिणः एतां अनंतरोक्तां विभूतिं भृग्वादिरूपां चेत्यपरं योगं मम अचिंत्यघटनाचातुर्यं तत्त्वतः सत्यत्वेन वेत्ति जानाति । सः पुरुषः अविकंपेन अप्रचलितेन योगेन सम्यग्ज्ञानेन युज्यते युक्तो भवति । मम यथार्थात्मज्ञानवान् भवतीत्यर्थः । अत्र मद्विभूतियोगवित् सम्यग्ज्ञानी भवति इति अस्मिन् अर्थे संशयः नास्ति सर्वेषामपि मद्वाक्यं प्रमाणम् ।  
+बुधाः मां भजंते इति उक्तं तेषां भजनप्रकारं आह । मच्चित्ता इति । बुधाः मत्प्राप्तिविदः शिष्येभ्यः बोधयंतः संतः बोधयंति ते बोधयंतः सच्चिदानंदरूपेण परमेश्वरेण विना नामरूपादिकं किमपि नास्ति इति बोधं कुर्वतः तथा सर्वत्र न्यायेन सर्वे विद्वांसोपि संभूय परस्परं यथास्यात्तथा मां सच्चिदानंदविग्रहं कथयंतः संतः कथयंति ते कथयंतः स्वविषयं परमात्मानं मां नित्यं सर्वकालं निवेदयंतः तुष्यंति अनु-
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+३४ ) इति । मरुतां विभूतित्वे निदानं च दित्याचरितं भगवद्वतमिति ज्ञेयम् । तदुक्तं भागवते-[ ६।
+
+एतामिति । एतां विभूतिं विस्तारं योगं च विभूतिहेतुभूतं मदीयं यो वेत्ति तत्त्वतो यथावत् , सोऽविकम्पेन योगेन समाधिना युज्यते ।
 </details>

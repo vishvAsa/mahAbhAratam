@@ -65,7 +65,15 @@ Thus, prayed to by Arjuna, who was desirous to know, and whose voice was therefo
 
 <details><summary>Govindacharya</summary>
 
-'Master!footnote{The 35th and 300th name of Vishṇu=the Master of hearts(Prabhu)} shouldst Thou deem Me fit to see (the Form), then do Thou, Yogeṣvara! reveal Thyself to me in all (things).'
+'Master![^gov_v_11_4_1] shouldst Thou deem Me fit to see (the Form), then do Thou, Yogeṣvara! reveal Thyself to me in all (things).'
+
+[^gov_v_11_4_1]: The 35th and 300th name of Vishṇu=the Master of hearts(Prabhu)
+
+If Thou so thinkest that Thy form, connotative of the Divine functions of 'all-Creater', 'all-Destroyer', 'all-Prop' etc., is fit to be seen by me, then do Thou reveal Thyself to me. Avyayam is an adverb meaning, in entirety. Yogeṣvara!=Lord of Yoga. Yoga=the consensus of Divine attributes: Wisdom, Power, Sovereignty, Energy, Wonder, Glory,[^gov_11_4_1] etc., not to be found allied to any other being save Thyself. That Yoga means this is testified to by:
+
+[^gov_11_4_1]: These are the Six Primary or Principal Attributes (explained elsewhere). Wisdom (jñāna)=Omniscience; Power (bala)=all-Supporting; Sovereignty (aiṣvarya)=all-Ruling; Energy (vīrya)=Exhaustlessness; Wonder (ṣakti)=miracle-working, and glory (tejas)=all-Overpowering. (Vide Tāt-Chan:p:3). These attributes have also been explained elsewhere.
+
+To supplicating Arjuna, who was so desirous, and whose voice was convulsive with rapturous emotion, spake the Blessed Lord thus:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -352,4 +360,11 @@ denote lordship, one who rules over even the qualities which are limitless, he i
 by this word. This denotes the form that is qualified by the entire set of auspicious qualities,
 
 vibhuti, roopa etc. That is commented in bhashya as सकलम्.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhagavaan Sri-Krishna! If You think Your Divine Cosmic Form can be seen by me, then, O Lord of Yoga! (Bhagavaan Sri-Krishna, the repository of all KalyaaNa-guNas) Please reveal Yourself to me, completely (Your Divine Form that has NO end at all).
+
+(Arjuna is very humble in asking Bhagavaan Sri-Krishna to show him His Cosmic form, if the Lord thinks that he is qualified to see such Cosmic form. Also Arjuna’s material eyes can only see the praakRutha-forms but not the Divine form of Bhagavaan Sri-Krishna, that is beyond PrakRuthi. His Cosmic form is SuDhdha-Saththva in nature).
 </details>

@@ -77,5 +77,24 @@ Next (1) the beginninglessness of the conjunction between the Prakrti and the se
 
 <details><summary>Govindacharya</summary>
 
-'Matter and Spirit, know, are both beginningless. Know that passions as well as virtues are matter-born.'
+'It is the light even of lights and is said to be beyond darkness (tamas); wisdom-knowable; wisdom-gainable; centred in every heart.'
+
+Lights are such as those of sun, fire, gem etc., Light of these lights means that which illuminates these or that by the light of which these lights are seen, meaning light of knowledge before which all the luminaries, the sun etc., shine. As for lamp-light and the rest, they but dispel the darkness intervening between the sense of (sight) and its object; the illuminating power of these lights is but limited to such work. (Not so the light of the soul). It is said to be beyond darkness (tamas). The term tamas is designatory of the subtle condition of prakṛiti (=matter). It (soul) transcends even this subtle principle..
+
+Hence jñānam-jñeyam=Comprehensible by intellect or knowledge) as that which is characterized by intelligence (or consciousness=jñānākāra).
+
+It is jñāna gamyam=wisdom-gainable or that what can be reached by wisdom embodied in the qualities: 'Reverence' etc., or by qualities which constitute knowledge by means of which to gain wisdom.
+
+Centred in every heart=Present or seated in the hearts of all creatures, man etc. in a pronounced form.
+
+Thus, a concise description of what constitutes the principle of Kshetra has been given beginning with: 'The great Elements, Ahaṅkāra etc.,' (Gī: XII-5). and ending with: '.........the aggregate, the basis for the soul (Gī: XIII-6); of the Knowledge-means by which to know the Knowable soul-principle in; 'Reverence etc' (Gī: XIII-7) up to: 'Meditation of Knowledge regarding (spiritual) truths' (Gī: XIII-11) and of the truths regarding the Knowable or Kshetrajña-principle, in: 'Beginningless having Me as Goal etc' (Gī: XIII-12) up to: 'Centred in every heart' (Gī: XIII-17).
+
+My bhakta knowing this = knowing the truths regarding (1) Kshetra, (2) the means by which to reach the (or realize) soul-nature as distinct from Kshetra, and (3) Kshetrajña.
+
+Is fitted for My state: My state is My nature, different from saṁsāra (material mundane existence). To reach this state he becomes competent.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“This is how Kshethra (the field, the body, the means of enjoyment of karma-phalam), Knowledge and the object of Knowledge (the Self) have been briefly told. By knowing these, My devotee becomes eligible to attain My own nature (My state of being, Svabhaava - to become like Me, Bhagavaan Sri-Krishna – the state of freedom from the vicious, repeated and innumerable cycles of Births-&-Deaths).
 </details>

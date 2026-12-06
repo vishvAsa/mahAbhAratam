@@ -15,4 +15,26 @@ title = "53 अहङ्कारम् बलम्"
 <details><summary>Subba Rau</summary>
 
 Having eschewed the notion that he is the doer, he is strong, having given up arrogance, desire, anger, covetousness, becoming selfless and tranquil—he is fit to be in Brahman.
+
+V. Vairagya: the absence of liking to everything when the futility of desires is realised. He is strong: he is able to do. Arrogance or Darpa is not realising the cause of fear though present. Parigraha: the tendency to appropriate to one self what belongs to others, i.e., covetousness. Becoming selfless: eschewing the notion that what he does belongs to himself. Tranquil: unperturbed even when the causes of disturbance are present. To be in Brahman: to set the mind always on Brahman. (51—53.)
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+ब्रह्मभूयाय कल्पते इत्यत्र ‘स्याद् ब्रह्मभूयं ब्रह्मत्वं ब्रह्मसायुज्य- मित्यपि’ इत्यभिधानात्, ‘बृह वृद्धौ’ इति धातुव्याख्यानाच्च ब्रह्मभूयाय ब्रह्मत्वाय स्वयोग्यसुखाद्यभिवृद्ध्यै, ‘युजिर् योगे’इति धातोः नित्यसम्बन्ध- रूपब्रह्मसायुज्याय वा । यद्वा ‘या’ धातोः भावार्थे औणादिकडप्रत्यये कृते यं गमनम् । ब्रह्मणो विष्णोः भूः स्थानं वैकुण्ठलोकः । तत्प्राप्तये कल्पते इत्यर्थः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु**- अहङ्कारं स्वस्य कर्तृत्वाभिमानं बलं समर्थ-ताऽभिमानं दर्पं मदात् समुपनतभीतिहेतोरदर्शनं कामम् अभिलाषं क्रोधं द्वेषं परिग्रहं देहधारण-मात्रानुकूलपरिग्रहाद् अधिकं विमुच्य विशेषेण मुक्त्वा निर्ममः ‘ममेदं कर्म’ इति ममताभिमान-हीनः शान्ता भगवन्निष्ठबुद्धिः, हेतुभिरपि अनुत्थितकोप इति स्वामिनः । ब्रह्मभूयाय ब्रह्मणि भावः ब्रह्मभूयम् ब्रह्मणि स्थितिः सर्वदा तन्मनस्कतेति यावत् कल्पते ॥ ५३ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+'विमुच्य निर्ममः शान्तः' नैष्कर्म्यसिद्धिं प्राप्तो भूत्वा ब्रह्मणि भूयाय भवतीत्यर्थः ॥ ४३-५५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अहङ्कारं महाकुलीनोऽहं विद्यादिना मतुल्यो नास्तीत्यभिमानं बलमदाग्रहं नतु शारीरं स्वाभाविकत्वेन त्यक्तुमशक्यत्वात्। दर्पं हर्षजन्यं मदं धर्मातिक्रमहेतुम्। कामं विषयाभिलाषम्। 'वैराग्यम्' इत्यत्रोक्तस्यापि कामत्यागस्य पुनरुक्तिर्यत्नाधिक्यार्था। क्रोधं द्वेषम्। परिग्रहं देहधारणार्थमस्पृहत्वेऽपि परोपनीतं बाह्योपकरणम्। विमुच्य त्यक्त्वा शान्तः चित्तविक्षेपरहितः पुमान् क्रमेण ब्रह्मभूयाय साक्षात्काराया तत्प्राप्तये वा कल्पते योग्यो भवति।
 </details>

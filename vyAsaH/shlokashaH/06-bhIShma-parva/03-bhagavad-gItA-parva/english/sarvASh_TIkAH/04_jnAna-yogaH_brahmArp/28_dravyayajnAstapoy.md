@@ -35,9 +35,35 @@ title = "28 द्रव्ययज्ञास्तपोयज्ञा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 There are others who sacrifice through gifts, others (again) who sacrifice through penance, and still others who sacrifice through Yoga; while there are others, aspirants of austere vows, who sacrifice through knowledge from scriptural studies.
+
+Further, There are etc. Others who sacrifice through gifts, whose sacrifice consists in charity; others who sacrifice through penance, whose sacrifice consists in the performance of penances like the Krichchra and Chāndrāyana. Yoga is Samādhi (absorption) consisting in controlling the modifications of the mindstuff. Those who perform this as sacrifice are called Yogayajnas, or those who sacrifice through Yoga. Others who sacrifice through knowledge from scriptural studies, i.e., through a comprehension of the meaning of the Vedas acquired through hearing them and reasoning on them; or it may mean, two kinds of sacrifice, viz., that consisting in the study of the Vedas and that consisting in a comprehension of the meaning of the Vedas. Aspirants, those who preserve. Of austere vows, whose vows are well sharpened, or very rigid.
 </details>
 
 <details><summary>Telang</summary>
 
 Others perform the sacrifice of wealth, the sacrifice of penance, the sacrifice of concentration of mind, the sacrifice of Vedic study, and of knowledge, and others are ascetics of rigid vows.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Others again perform the sacrifice of wealth, the sacrifice of ascetic austerities, the sacrifice of meditation, the sacrifice of (Vedic) study, the sacrifice of knowledge, and others are ascetics of rigid vows.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Others again offer wealth, austerity, and Yoga, as sacrifice, while still others, of self-restraint and rigid vows, offer study of the scriptures and knowledge, as sacrifice.
+
+> *Note:* Offer Yoga as sacrifice: Practise the eightfold Yoga as an act of sacrifice.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Yet others the sacrifice of wealth, the sacrifice of austerity, the sacrifice of yoga, the sacrifice of silent reading and wisdom, men concentrated and of effectual vows;(28)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Yet others the sacrifice of wealth, the sacrifice of austerity, the sacrifice of yoga, the sacrifice of silent reading and wisdom, men concentrated and of effectual de (28)
+
+**द्रव्ययज्ञाः = द्रव्येण यज्ञः येषां ते** by substances, sacrifice, whose, they; **तपोयज्ञाः = तपः यज्ञः येषां ते** austerity, sacrifice, whose, they; **योगयज्ञाः = योगः यज्ञः येषां ते** yoga, sacrifice, whose, they; **तथा** so; **अपरे** others; **स्वाध्यायज्ञानयज्ञाः = स्वाध्यायः च ज्ञानं च यज्ञः येषां ते,** study, and, knowledge, and, sacrifice, whose, they; **च** and; **यतयः** the restrained (anchorites); **संशितव्रताः = संशित व्रतं येषाम् ते** sharp (difficult), vows, whose, they.
 </details>

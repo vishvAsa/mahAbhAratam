@@ -35,9 +35,32 @@ title = "24 समदुःखसुखः स्वस्थः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Alike in pleasure and pain, Self-abiding, regarding a clod of earth, a stone and gold as of equal worth, the same towards agreeable and disagreeable objects, calm, and the same to praise and blame bestowed on him;
+
+Further: Alike etc. To whom pleasure and pain are alike, because he is Self abiding, abides in his real nature; consequently to whom a clod of earth, a stone and gold are of equal worth, and to whom agreeable and disagreeable objects, which are the cause of pleasure and pain, are the same, calm, of steady intellect, and to whom praise and blame bestowed on him are the same.
 </details>
 
 <details><summary>Telang</summary>
 
 The Deity said: He is said to have transcended the qualities, O son of Pându! who is not averse to light and activity and delusion (when they) prevail, and who does not desire (them when they) cease; who sitting like one unconcerned is never perturbed by the qualities; who remains steady and moves not, (thinking) merely that the qualities exist; who is self-contained; to whom pain and pleasure are alike; to whom a sod and a stone and gold are alike; to whom what is agreeable and what is disagreeable are alike; who has discernment; to whom censure and praise of himself are alike; who is alike in honour and dishonour; who is alike towards the sides of friends and foes; and who abandons all action.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Alike in pleasure and pain, Self-abiding, regarding a clod of earth, a stone and gold alike; the same to agreeable and disagreeable, firm, the same in censure and, praise;
+
+> *Note:* Self-abiding: He remains in his own true-nature.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Balanced in pleasure and pain, self-reliant, to whom a lump of earth, a rock and gold are alike, the same to loved and unloved, firm, the same in censure and in praise,(24)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+2
+
+Balanced in pleasure and pain, self-reliant, to whom a lump. of earth, a rock and gold are alike; the same to loved and unloved, firm, the same in censure and in praise,(24)
+
+**समदुःखसुखः = समं दुःखं च सुखं च यस्मै सः** the same, sorrow, and, pleasure, and, for whom, he; **स्वस्थः= स्वात्मनि स्थितः** in own self, standing; **समलोष्टाश्मकांचनः = समः लोष्टः च अश्मा च कांचनं च** **यस्मै सः** equal, clod, and, stone, and, gold, and, for whom, he; **तुल्यप्रियाप्रियः = तुल्यः प्रियः च अप्रियः च यस्मै सः** equal, loved, and unloved, and, for whom, he; **धीरः** firm; **तुल्यानिंदात्मसंस्तुतिः =तुल्या निंदा च आत्मनः संस्तुतिः च यस्मै सः** equal, blame, and, of self, praise, and, for whom, he.
 </details>

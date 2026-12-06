@@ -35,9 +35,60 @@ title = "74 इत्यहं वासुदेवस्य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Thus have I heard this wonderful dialogue between Vasudeva and the high-souled Pārtha, that causes my hair to stand on end.
+
+Thu, having narrated to Dhristarashtra the dialogue between Sri Krishna and Arjuna, Sanjaya, resuming the thread of the narrative, said: Thus etc. I have heard the dialogue that causes my hair to stand on end, causes horripilation.
 </details>
 
 <details><summary>Telang</summary>
 
 Sañgaya said: Thus did I hear this dialogue between Vâsudeva and the high-minded son of Prithâ, (a dialogue) wonderful and causing the hair to stand on end.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Sanjaya continued, "Thus I heard this converse between Vasudeva and the high-souled son of Pritha, (that is) wonderful and causeth the hair to stand on end.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Sanjaya said: Thus have I heard this wonderful dialogue between Vâsudeva and the high-souled Pârtha, causing my hair to stand on end.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(18.74–78)*
+
+Sanjaya. Thus gathered I the gracious speech of Krishna, O my  
+King!  
+Thus have I told, with heart a-thrill, this wise and wondrous thing  
+By great Vyasa's learning writ, how Krishna's self made known  
+The Yoga, being Yoga's Lord. So is the high truth shown!  
+And aye, when I remember, O Lord my King, again  
+Arjuna and the God in talk, and all this holy strain,  
+Great is my gladness: when I muse that splendour, passing speech,  
+Of Hari, visible and plain, there is no tongue to reach  
+My marvel and my love and bliss. O Archer-Prince! all hail!  
+O Krishna, Lord of Yoga! surely there shall not fail  
+Blessing, and victory, and power, for Thy most mighty sake,  
+Where this song comes of Arjun, and how with God he spake.
+
+*HERE ENDS, WITH CHAPTER XVIII, Entitled "Mokshasanyasayog," Or "The Book of Religion by Deliverance and Renunciation," THE BHAGAVAD-GITA. THE END*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+**Sanjaya said :**
+
+I heard this marvellous dialogue of Vâsudeva, and of the great-souled Partha, causing my hair to stand on end.(74)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**Saṅjaya said:**
+
+I heard this marvellous dialogue of Vâsudeva and of the great-souled Pârtha, causing my hair to stand on end;(74)
+
+**इति** thus; **अहं** I; **वासुदेवस्य** of Vâsudeva; **पार्थस्य** of Pârtha; **च** and **महात्मनः** of the great-souled **संवादं** dialogue;
+
+**इमम्** this; **अश्रौषम्** heard; **अद्भुतं** marvellous; **रोमहर्षणम् = रोम्णां हर्षणम् यस्मात् तत्** of the hair, excitement, from which, that.
 </details>

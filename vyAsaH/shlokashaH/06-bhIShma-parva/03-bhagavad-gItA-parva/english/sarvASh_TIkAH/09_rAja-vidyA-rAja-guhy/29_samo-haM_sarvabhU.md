@@ -35,9 +35,45 @@ title = "29 समोऽहं सर्वभूतेषु"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am the same to all beings; there is no one hateful or dear to Me; but they who worship Me with devotion, are in Me, and I am also in them.
+
+If You grant Liberation to Your devotees alone and not to non-devotees, then are You also partial through attachment and aversion? No. That is being stated: I am etc. I am the same to all beings; therefore verily there is no one hateful or dear to Me. Even though it is so, yet they, those devotees, who worship Me, are in Me. I am also in them as their helper. This is the idea: Even as fire, which destroys the misery of darkness, cold, etc., only for those who tend it, is not partial, nor the wishing tree (which grants desired objects only to those who sit under it), so also, though I favour My devotees, there is certainly no partiality in Me; it is but the glory of devotion to Me.
 </details>
 
 <details><summary>Telang</summary>
 
 I am alike to all beings; to me none is hateful, none dear. But those who worship me with devotion (dwell) in me, and I too in them.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(9.29–30)*
+
+With self endued with renunciation and devotion, thou wilt be released and will come to me. I am alike to all creatures; there is none hateful to me, none dear. They, however, who worship me with reverence are in me and I also am in them. If even a person of exceedingly wicked conduct worshippeth me, without worshipping any one else, he should certainly be regard as good, for his efforts are well-directed.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I am the same to all beings: to Me there is none hateful or dear. But those who worship Me with devotion, are in Me, and I too am in them.
+
+> *Note:* I am like fire. As fire gives heat to those who draw near to it, and not to those who move away from it, even so do I. My grace falls upon My devotees, but not owing to any attachment on My part. As the sun's light, though pervading everywhere, is reflected in a clean mirror, so also I, the Supreme Lord, present as a matter of course everywhere, manifest Myself in those persons only, from whose minds all the dirt of ignorance has been removed by devotion.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+I am alike for all! I know not hate,  
+I know not favour! What is made is Mine!  
+But them that worship Me with love, I love;  
+They are in Me, and I in them!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The same am I to all beings; there is none hateful to Me nor dear. They verily who worship Me with devotion, they are in Me, and I also in them.(29)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The same am I to all beings; there is none hateful to Me nor dear. They verily who worship Me with devotion, they are in Me, and I also in them. (29)
+
+**समः** equal; **अहं** I; **सर्वभूतेषु = सर्वेषु भूतेषु** in all, beings; **न** not; **मे** of me; **द्वेष्यः** hateful; **अस्ति** is; **न** not; **प्रियः** dear; **ये** who; **भजंति** worship; **तु** indeed; **मां** me; **भक्त्या** with faith; **मयि** in me; **ते** they; **तेषु** in them; **च** and; **अपि** also; **अहं** I.
 </details>

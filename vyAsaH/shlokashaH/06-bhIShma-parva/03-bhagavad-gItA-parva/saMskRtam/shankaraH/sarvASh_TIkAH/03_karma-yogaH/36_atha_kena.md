@@ -179,6 +179,18 @@ That Vasudeva, in whom reside for ever, unimpeded and in their fullness, the six
 <details><summary>Mahadeva Sastri</summary>
 
 But by what dragged on, O Vârshneya, does a man, though reluctant, commit sin, as if constrained by force?
+
+Though the source of evil has been pointed out in ii. 62, &c., and in iii. 34, yet with a view to elicit a concise and clear statement of what was but desultorily and vaguely expressed,—for, the exact cause being known, he might exert himself to exterminate it,—Arjuna asks:
+
+Dragged on and constrained : as a servant by the king. Vârshneya : one born in the family of the Vrishnis.
+
+The Lord says : Listen, I shall tell you who that enemy is, of whom you ask,—who the source of all evil is :
+
+[Vâsudeva is here called the Lord (Bhagavat), because He is one in whom the six attributes of unimpeded dominion, &c., ever abide collectively and in perfection, and who possesses a complete knowledge of the origin of the universe &c. Says the Vishnu-Purâna :
+
+" 'Bhaga' means the six attributes—perfect dominion, might, glory, splendour, dispassion and salvation." (vi. 5-74).
+
+"He is called the Lord (Bhagavat), who knows the origin and the end, the coming and going of beings, what is wisdom and what is ignorance." (vi. 5-78.)]
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -203,4 +215,26 @@ But by what dragged on, O Vârshneya, does a man, though reluctant, commit sin, 
 न चानर्थ-मूलस्य परिहर्तव्यत्वेन  
 तद् भेदनेस्या किंचित्करत्वात् न तत्-प्रश्नार्हम् इति वाच्यम् , तद्याथाऽऽत्म्य-ज्ञानाभावे परिहर्तुमशक्यत्वात् तद् अर्थः प्रश्नः उपपद्यत इत्य् अर्थः ।  
 अर्जुन-प्रश्नानुरूपं प्रतिवचनं श्रीभगवानुवाच—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+प्रवर्तित इव केन प्रयुक्तः केन प्रयोजककर्त्रा प्रयुक्तः प्रेरितः सन्, पापं दुष्कृतं चरति करोति ? अथेति नूतन वाक्यारम्भद्योतकम् ।  
+अवतरणम्-अत्रोत्तरं कर्तुम् श्रीभगवान, उवाच-काम इति ।  
+व्याख्या--अत्र ऽभाष्ये- "श्रीभगवानुवाच - ऽऐश्वर्यस्य समग्रस्य धर्मस्य यशसः श्रियः। वैराग्यस्याथ मोक्षस्य षण्णां ऽभग इतीरणा ॥ऽ (विष्णु० ६।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अयं पुरुषः केन प्रेरितः पापं चरति । पापमिति निषिद्धं काम्यं च कर्मोच्यते । अथशब्दः प्रकृतादर्थादर्थान्तरवचनः । एवं च किम् ऽतौ ह्यस्य परिपन्थिनौऽ ऽप्रकृतेर्गुणसंमूढाःऽ ऽध्यायतो विषयान्पुंसःऽ इत्यादिना पूर्वोक्तं रागद्वेषादिकमेव पापाचरणहेतुः, किं वा ततोऽन्यत्किंचिदस्ति यन्मयापनोदनीयमिति प्रश्नार्यः । रागादिभ्योऽन्यस्य पापप्रेरकत्वं संभावयति— अनिच्छन्नपीति । स्वयं कर्तुमनिच्छन्नपि राज्ञा भृत्य इव बलान्नियोजितः पापं चरति । अतो रागाद्यतिरिक्तोऽपि पापप्रवर्तकः कश्चित्संभावित इत्यर्थः । बलादित्यनेन पापप्रेरकेषु यः प्रबलः, यस्य जयादन्ये स्वत एव पराजीयन्ते, स वक्तव्य इत्युक्तं भवति । वार्ष्णेयेत्यनेन वृष्णिवंशोऽवतीर्णेन त्वया तद्वंशप्रसूतकुन्तीतनयोऽहमनुपेक्षणीय इति सूच्यते ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अथ केनेति । हे वार्ष्णेय ! वृष्णिवंशे अवतीर्णः वार्ष्णेयः तत्संबुद्धौ हे वार्ष्णेय हे कृष्ण ! अथेत्यनंतरं स्वधर्माचरणानंतरं अयं त्वन्मतानुवर्त्ती पुरुषः पापं अनर्थरूपं पापं कर्तुं अनिच्छन्नपि अनिच्छतीति अनिच्छन् बलादिव बलात्कारेणेव नियोजितः सन् नितरां अतिशयेन योजितः प्रेरितः सन् पापं चरति पापाचरणं करोति । कथंभूतः पूरुषः । केन हेतुना प्रयुक्तः प्रेरितः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+बुद्धिपूर्वककारिपुरुषेषु प्रसिद्धपरधर्मानुष्ठानदर्शनात्तस्य कारणबुभुत्सयाऽर्जुन उवाच- अथेति । नियोजित इव ।
 </details>

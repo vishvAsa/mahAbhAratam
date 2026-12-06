@@ -79,6 +79,22 @@ Among these, action itself, which is the object of knowledge, is briefly describ
 <details><summary>Govindacharya</summary>
 
 'Knowledge, Knowable, Knower: this Triple constitutes the motive to act; 'the Means, the Act, the Actor: this Triple constitutes the factors of act.'
+
+Jñānam=Knowledge of the act to be done.
+
+Jñeyam=Knowable is the act itself which is to be known and done.
+
+Parijñātā = Knower or he who knows the act.
+
+These Three are requisites to impel one to undertake such acts as jyotishtoma etc.,
+
+Among these the jñeyam or the act itself is comprised of the three elements:
+
+Karaṇam = the means, such as money (and other materials) required to carry out an act.
+
+Karma = the Acts such as Yāga etc.,
+
+Kartā = the Actor or performer of the work.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -358,4 +374,11 @@ useful for acquiring discriminatory knowledge – अवान्तरविभ
 in bhashya is proper is explained.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Knowledge, the object of Knowledge and the Knower (with a clear understanding that I am not the doer) are the threefold initiators of all actions. The actual doer, the instrument (materials required to do that action) for doing those actions and the very act itself, are the threefold constituents of all actions.
+
+(Knowledge is to know about the actions that must be performed – Aajnaa-kaimkaryams like Thri-kaala-SanDhyaa-Vandhana, Tharpanam, Pancha-Mahaa-Yajna-s etc.., . Object of Knowledge is that “action“, that must be performed. Knower is that person who knows that action, that must be performed and that he is not the doer).
 </details>

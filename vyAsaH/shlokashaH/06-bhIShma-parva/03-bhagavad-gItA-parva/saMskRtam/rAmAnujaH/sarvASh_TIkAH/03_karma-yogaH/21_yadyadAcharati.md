@@ -159,4 +159,25 @@ Otherwise, the evil generated from the ruin of the large masses of the world (wh
 <details><summary>Govindacharya</summary>
 
 'What the wise man doth, another doth likewise; what law he may make, the world follows it.'
+
+Considering from the stand-point that by one's acts the world is profitted, then oughtest he to act (i. e., act altruistically.)
+
+Śreshṭhaḥ : is a wise man, a worthy man, a man of note and respectability; and is one well versed in Ṣāstras.[^gov_3_21_1] Whatever such a man does, is imitated by all other men. It may be that it is generally known that a certain act is one which ought to be performed, yet all men wait to see how a good man, a leader of society, takes the initiative, and then they will do it, following suit.
+
+[^gov_3_21_1]: Vide; note 2, p. 37.
+
+Hence a man of special distinction or character ought always to show the example to the world, by first playing himself the part in all dutiesassigned to his caste (varṇa)[^gov_3_21_2] and order in life (āṣrama).[^gov_3_21_3] If he should fail to do so, he commits sin,—the sin of not having benefitted the world by example.
+
+[^gov_3_21_2]: Vide; notes 1 and 2, p. 75.
+
+[^gov_3_21_3]: Vide; notes 1 and 2, p. 75.
+
+The consequence to himself will further be that he will slip from the Path of his own jñāna-yoga.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Whatever is practiced by great people (practioners of Jnaana and Karma-Yoga-s), the rest of the world will follow their example. Whatever standards set by such honorable persons, will become the guidelines for the rest of the people in the world to follow (in all matters related to Jnaana and Karma-Yoga-s, for all religious schools of thought).
+
+(Even Bhu-Dhevi, remanifested as Aandaal and followed the practices of the Parama-Aikaanthika Bhaagavatha-s, the Gopika-s, and did the Special Puuja to Bhagavaan Sri-Krishna in the Dhanur-maasa. In Mahaa-Bhaaratha, YuDhishTira said, while replying to Yaksha’s questions, that the best way to practice Dharma is to follow the foot-steps of Mahaathma-s and to adopt their laid down path at each and every moment of our lives).
 </details>

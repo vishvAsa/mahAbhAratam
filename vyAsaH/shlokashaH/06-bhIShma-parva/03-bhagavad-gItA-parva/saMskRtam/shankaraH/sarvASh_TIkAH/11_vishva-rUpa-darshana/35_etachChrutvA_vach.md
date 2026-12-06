@@ -188,6 +188,12 @@ From that will follow peace on either side. Under the influence of fate, Dhrtara
 <details><summary>Mahadeva Sastri</summary>
 
 Having heard that speech of Keśava, the crowned one (Arjuna), with joined palms, trembling, prostrating himself, again addressed Kṛshṇa, stammering, bowing down, overwhelmed with fear.
+
+Sañjaya said:
+
+When a man is overpowered with fear or with love, his eyes become full of tears, owing to the attack of pain or owing to the rise of joy: then his throat is choked up with phlegm, and this again causes indistinctness and dulness in speech. Thus did Arjuna speak in a stammering tone.
+
+Sañjaya's speech on this occasion is very significant.—How?—Sañjaya hoped that on seeing that his (Dhṛitaràshtra's) son would certainly be killed for want of support if the unconquerable four, including Droṇa, should be killed by Arjuna, Dhritarâshtra might despair of success and bring about peace. Thus he hoped there would be happiness to both. Even to this, Dhritaráshtra did not listen, owing to mighty Destiny.
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
@@ -201,4 +207,15 @@ Having heard that speech of Keśava, the crowned one (Arjuna), with joined palms
 धृतराष्ट्रः तयोः संधिं करिष्यतीति संजयाभिप्रायः ।  
 भगवतः सत्य-संकल्पत्वेन तद् अन्यथा कर्तुम् अशक्यत्वात् धृतराष्ट्रः तद् वचः कथं श्रद्-दध्याद् इति भावः ।  
 भगवन्तं प्रत्यर्जुनः किं तद् गद्गद-वचनमुक्तवा नित्यपेक्षायाम् अर्जुन उवाचेत्यर्जुनवाक्यमनुक्रामति—स्थाने इत्य् एकादशभिः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+एतदाश्रितवात्सल्यजलधेः केशवस्य वचनं श्रुत्वा किरीटी अर्जुनः ऽजित्वा शत्रून्भुङ्क्ष्व राज्यं समृद्धम्ऽ इत्यमोघभगवदाशिषैव सद्यःप्राप्तपट्टाभिषेकतया किरीटीत्यपि ध्वनिः। कृताञ्जलिः वेपमानः परमाश्चर्यदर्शनेन कम्पमानः अतिश्रयेन भीतश्च सन् कृष्णं नमस्कृत्य भूय एव पुनरपि प्रणम्य अतिनम्रो भूत्वा सगद्गदं भक्त्या हर्षेण वाश्पपूर्णनेत्रस्य कफरुद्धकण्ठतया वाचो मन्दत्वसकम्पत्वादिविकारो गद्गदः, तत्सहितं यथा तथाह ।  
+ऽकिरीटिनंऽ इत्युक्त्वापि पुनरर्जुन उवाचेत्युक्तिस्तदीयभाग्यातिशयानुसंधानप्रयुक्तादरनिबन्धना ॥
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+वेपमानः कम्पमानः । किरीट्यर्जुनः । सगद्गदं भीतभीतः प्रकारम् (?) ।
 </details>

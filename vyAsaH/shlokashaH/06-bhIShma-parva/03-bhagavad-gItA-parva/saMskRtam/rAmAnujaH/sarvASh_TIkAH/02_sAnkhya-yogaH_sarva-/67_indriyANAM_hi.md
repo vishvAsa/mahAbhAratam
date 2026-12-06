@@ -71,6 +71,12 @@ Just as a contrary wind forcibly carries away a ship moving on the waters, in th
 <details><summary>Govindacharya</summary>
 
 'Whose mind is permitted to rove after the rambling senses, that mind verily steals him of his intelligence (or wisdom), like the wind, the ship in the waters.'
+
+When the senses are wandering away amongst their delights, and when the person permits his mind to ramble after them, that mind will deprive him of (or draw away from him) that intellgence or wisdom which concerned itself with (thoughts of) ātmā. That is to say that, that mind will, instead, induce a will full of sensuous thoughts.
+
+The analogy to this state of things is that of a ship over the ocean violently tossed hither and thither by virulent winds.
+
+(Conclusion from this is):—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -204,4 +210,9 @@ sense objects. The example indicates that the boat is being carried away to a pl
 हरति and that is indicated as अम्भसि नीयमानाम्. प्रतिकूलवायु means winds which  
 
 are not favourable but blowing in some other direction.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“When the mind is carried away by the senses that are experiencing the sense-objects, a person’s understanding (wisdom) is carried away by the senses, as a strong wind carries away a ship in the waters (with no direction and away from desired destination).
 </details>

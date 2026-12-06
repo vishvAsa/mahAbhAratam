@@ -78,5 +78,30 @@ Then Arjuna puts estions in order to hear the greatness of Yoga, as it really is
 
 <details><summary>Govindacharya</summary>
 
-'My belief is that yogafootnote{Yoga means here the quiescent state into which by practice &c., the mind is disciplined. It is the state of mind freed from all thoughts or trains of consciousness relating to worldly concerns. This state of mind functioning purely on the spiritual plane is called samādhi, when all consciousness of body and self are withdrawn for the time being. It is the state of trance, or spiritual ecstasy. (vide, my Lectures on Inspiration, Intuition and Ecstasy in 3 Parts).} is hard to be won by him of ungoverned mind; but can be won by him of mind mastered, using (proper) means (therefor).'
+'My belief is that yoga[^gov_v_6_36_1] is hard to be won by him of ungoverned mind; but can be won by him of mind mastered, using (proper) means (therefor).'
+
+[^gov_v_6_36_1]: Yoga means here the quiescent state into which by practice &c., the mind is disciplined. It is the state of mind freed from all thoughts or trains of consciousness relating to worldly concerns. This state of mind functioning purely on the spiritual plane is called samādhi, when all consciousness of body and self are withdrawn for the time being. It is the state of trance, or spiritual ecstasy. (vide, my Lectures on Inspiration, Intuition and Ecstasy in 3 Parts).
+
+That it is difficult to arrest the mind, which by nature is of a roaming character, is beyond denial. But the possibility of taming it anyhow depends upon generating in the mind a love (or liking) for ātma by accustoming it to reflect on its (ātma's excellences), and an aversion (or dislike) for objects other than ātma, by presenting before its imagination the inherent imperfections of those objects.
+
+By him who has not subjugated the mind, yoga[^gov_6_36_1] is certainly difficult to achieve, but it (i.e., yoga of spiritual equality, or the cognizing sameness of spirit everywhere), is feasible to him who gains control over mind, by using proper methods.
+
+[^gov_6_36_1]: See note 4, p. 212.
+
+Mind-control is attainable by the performance of the already described Wisdom-based Karma-Yoga,—which is worshipping Me—.
+
+Arjuna asks again, in order to understand well, the greatness (or virtue) of (Karma-)yoga, he had already heard about, in the verse:
+
+‘In this there is no loss of effort’ &c., (II-40).
+
+The greatness of Karma-yoga there described is certainly that which embodies ātma-wisdom (or that which involves ātma-wisdom) within it, and culminating in yoga (meditation or ātma-union by meditation). That greatness of yoga itself,[^gov_6_36_2] (is what Arjuna now asks:)—
+
+[^gov_6_36_2]: The meaning is that the nature of Karma-yoga declared in Lecture III should not be considred as in any way differing from what is taught here: for Karma-yoga is that which has calm ātma-meditation for its culmination, previous to ātma-revealment.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Bhagavaan Sri-Krishna continued): ”This is my conviction that it is very difficult to attain Yoga for a person with an unrestrained mind. But, Yoga can be attained by proper means of Karma-Yoga (as detailed earlier), if a person strives for it and, with a mind (and all the 5 Jnaana-Indhriya-s and the 5 Karma-Indhriya-s) fully under control.
+
+(Karma-Yoga is of the nature of worship of Bhagavaan Sri-Krishna and this Karma-Yoga includes Jnaana also within itself. Karma-Yoga is not exclusive of Jnaana-Yoga, but true Karma-Yoga is inclusive of Jnaana-Yoga. That is why Karma-Yoga is said to be much Superior to Jnaana-Yoga by Bhagavaan Sri-Krishna in Bhagavad-Gita 5-2).
 </details>

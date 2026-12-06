@@ -35,9 +35,45 @@ title = "21 अमी हि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Verily, these hosts of gods are entering into You, some being frightened are praising You with joined palms, while the bands of great sages and perfected souls, uttering the word 'peace', are praising You with numerous hymns.
+
+Further : Verily, etc. Those hosts of gods being frightened are entering into You, are taking refuge in You. Of these, some being frightened are praising You from a distance with joined palms saying, "Glory to You, save us, O save us!" The rest is clear.
 </details>
 
 <details><summary>Telang</summary>
 
 For here these groups of gods are entering into you. Some being afraid are praying with joined hands, and the groups of great sages and Siddhas are saying 'Welfare!' and praising you with abundant (hymns) of praise.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Some, afraid, are praying with joined hands. Saying Hail to Thee--the hosts of great Rishis and Siddhas praise Thee with copious hymns of praise.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Verily, into Thee enter these hosts of Devas; some extol Thee in fear with joined palms; "May it be well!" thus saying, bands of great Rishis and Siddhas praise Thee with splendid hymns.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(11.21–23)*
+
+I mark Thee strike the skies  
+With front, in wondrous wise  
+Huge, rainbow-painted, glittering; and thy mouth  
+Opened, and orbs which see  
+All things, whatever be  
+In all Thy worlds, east, west, and north and south.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+To Thee the troops of Suras enter in, Some with joined palms in awe invoking Thee; Banded Maharshis, Siddhas, cry : “ All hail ” ! Chanting Thy praises with resounding songs. (21)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+To Thee the troops of Suras enter in, Some with joined palms in awe invoking Thee: Banded Maharṣhis, Siddhas, “Svasti!” cry, Chanting Thy praises with resounding songs. (21)
+
+**अमी** these; **हि** indeed; **त्वां** Thee; **सुरसंघाः= सुराणाम् संघाः** of Gods, the hosts; **विशंति** enter; **केचित्** some; **भीताः** frightened; **प्रांजलयः** with-joined-palms; **गृणंति** utter; **स्वस्ति= सु+अस्ति** well is (be it); **इति** thus; **उक्त्वा** having said; **महर्षिसिद्धसंघाः= महर्षीणाम् च सिद्धानाम् च संघाः** of Maharṣhis, and, of Siddhas, and, hosts; **स्तुवन्ति** hymn; **त्वां** Thee; **स्तुतिभिः** with songs; **पुष्कलाभिः** resounding.
 </details>

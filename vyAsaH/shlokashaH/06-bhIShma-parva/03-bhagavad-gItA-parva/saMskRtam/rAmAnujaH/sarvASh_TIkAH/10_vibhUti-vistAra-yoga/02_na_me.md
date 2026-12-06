@@ -111,6 +111,10 @@ Sri Krsna proceeds to explain that knowledge about His real nature, which is bey
 <details><summary>Govindacharya</summary>
 
 'Not the hosts of Suras, nor the Maharshis, ken My Greatness; (for) verily am I, every way, the prior to Devas and Maharshis.'
+
+The companies of the Suras (Devas), and even the Maharshis who are capable of supersensuous perception, and are highly illuminated, know not My High Nature=prabhavam=prabhāvam. In other words, they know not the Divine nature of My titles, My deeds, My essence, and My attributes. In every way am I the Source of the being, the intelligence and the power possessd by them (the Devas etc). What intelligence etc., they have, is limited, being but the measure of their merit awarded by Me, making them what they are, Devas and Devarshis. Their intelligence (or consciousness) being limited, they cannot gauge the exactitude of My nature.
+
+That knowledge concerning Me is now stated, which Devas etc., cannot conceive,—knowledge which would remove the obnoxious elements which stand in the way of Love (bhakti) growing.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -326,4 +330,11 @@ them. That is limited and hence they cannot know HIS प्रभाव. That is
 तद्विष्णो: परमं पदम् (वि. 1-9-55).  
 
 Page 4 of 77
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Neither the hosts of all gods nor the great Sages, know My real majesty (power). I am (Bhagavaan Sri-Krishna) the only primary source (of all knowledge, authority, greatness, etc..,) of all gods and all the great Sages.
+
+(It is the Jnaana given to them, by Bhagavaan Sri-Krishna, according to their puurva-Janma-Karma-phalam, that gave these beings their birth as gods, great Sages etc.., . Still their Jnaana is very limited compared to the Unlimited Jnaana of Bhagavaan Sri-Krishna and so all of them cannot comprehend His greatness and all His KalyaaNa-GuNa-s).
 </details>

@@ -223,5 +223,60 @@ The self's conditions as effect and cause have arisen on account of veiling by A
 
 <details><summary>Govindacharya</summary>
 
-‘Everywhere hands and feet, that (kshetrajña, is); eyes, heads and faces everywhere, and all-hearing; abides in the world encompassing all.’
+'Fixture in soul-knowledge, and meditation on knowledge regarding (spiritual) truths. This is declared to be knowledge; what is contrary thereto is ignorance.'
+
+Adhyātma-jñāna = soul-knowledge = knowledge of soul. Fixture (= nityatva = nishṭhatva) is to be permanently established therein.
+
+Tatva-jñānārtha-chintanam = meditation or musing on such thoughts as would subserve the purpose of gaining an insight into the truths of Eternal Principles (= tatvas).
+
+Jñānam = knowledge = That, or the means, by which one can achieve soul-wisdom. The aggregate of virtues, viz: Reverence etc., aforesaid, tend to produce soul-knowledge to the kshetra-conjoined soul (=embodied soul). And whatever are the other qualities, opposed thereto, that the kshetra is capable of evolving, are obstructive to soul-knowledge, and hence all that is ignorance.
+
+Hereafter, the nature of kshetrajña will be inquired into, alluded to in: 'He who knows this' (Gī: XIII).
+
+That which is to be known: is that which is to be gained, viz: the nature of pratyag-ātma (soul),—to be known by means of the virtues: Reverence etc., (vide supra).
+
+Immortality: is the immortal soul itself, exempt from the material necessities of birth, decrepitude, death etc,
+
+Anādi = That which has no beginning; for to pratyag-ātma (soul) there is no birth; hence it has no end; for says the Śruti: 'The intelligent soul (vipaśchit) is neither born nor dieth'[^gov_13_13_1]
+
+[^gov_13_13_1]: Kaṭh: Up°: II-18. 'Najāyate mriyate vā vipaschit;
+
+Mat-param = That (soul) to which I am the High (para), as declared in the Stanza: 'But know My other Nature, superior, the jīva' (Gī: XII-5), by which, teaching that soul-nature is in essence that which is body to, and which depends on, the Blessed Lord.
+
+Similarly do Śrutis declare, as for example:
+
+'Who seated in the soul; in the interior of the soul; Whom the soul knows not; to Whom the soul is body; Who rules in the inside of the soul'[^gov_13_13_2], etc. And also, 'He is the Cause, and the Lord of the lord of the senses; to Him there is no progenitor or lord;'[^gov_13_13_3] . . . . . (He is) the Lord of matter (pradhāna) and soul (Kshetrajña), and the Master of qualities.'[^gov_13_13_4]
+
+[^gov_13_13_2]: Bri: Up°: V-7-22: 'Ya ātmano2ntaro &c.'
+
+[^gov_13_13_3]: Śvet: Up°: VI-9: 'Sakāraṇam karaṇādhipādhipo nacpāsya kaschijjanit nachādhipaḥ.'
+
+[^gov_13_13_4]: Śvet: Up°: VI-16: 'Pradhāna kshetrajña pathiṛ guṇeṣaḥ.'
+
+Brahma = That which is great, because soul is an entity separate from body, and is that which cannot be parted or divided off by body etc. (Brahma = indivisible, bipartite). So brahma = the Category of Kshetrajña = soul;
+
+Śruti also declares:—'He can become infinite.'[^gov_13_13_5] Soul's limitation by body is due to Karma; but limitlessness or infinity would be its attribute when liberated. In Gītā also the term brahma is applied to designate soul as in: 'He, transcending these guṇas, is fitted to be brahma' (Gī: XIV-26); 'I am brahma's Prop,—the immortal, imperishable (brahma)' (Gī: XIV-27). 'Brahma, purified, grieves not, craves not; same to all beings, he acquires the highest love for Me'. (Gī: XVIII-54)
+
+[^gov_13_13_5]: Śvet: Up°: V-9. 'Ṣachānanthyāya kalpate.'
+
+It is called neither sat = ens, nor asat = non-ens, because it is that which never undergoes the states known as causes and effects. The term 'Ens' comes to be applied to it when it (soul) assumes names and forms such as deva etc; and when no such names and forms are donned, the name 'Non-ens' comes to be applied to it. (Hence, essentially) it is neither 'ens' nor 'non-ens.' Declare also the Śrutis thus:—
+
+'Asat (non-being) was in the beginning, from it was sat (being) born.'[^gov_13_13_6]
+
+[^gov_13_13_6]: Cp: (Tait: II-7-9, also Rig-Veda (VIII-7-17).
+
+'This verily was unfashioned, which was (then) fashioned out into names and forms;'[^gov_13_13_7] and so on, showing that the occurrence of states—as cause and as effect—to soul is due to the enshroudment brought on by ignorance (avidyā); and is not inherent to the nature of the soul itself. Hence soul-nature is undefinable by such terms as sat and asat.
+
+[^gov_13_13_7]: Bṛi: Up°: 1-4-7: 'Taddhedam etc.'
+
+It may be said that the Śruti: ‘Asat was in the beginning, etc’ refers to the causal state in which Parabrahm (God) is; to which it is replied that the causal state of Parabrahm is the state of Parabrahm having the principles, chit and achit (soul and matter) as the body. Hence in the causal state, the body also, viz: kshetra and kshetrajña (matter and soul) are fit to be designated as asat; but a causal state to kshetrajña (soul) is accounted for by karma, the pure soul-nature itself being one which can neither be called ‘ens’ (sat) nor ‘non-ens’ (asat).[^gov_13_13_8]
+
+[^gov_13_13_8]: Vide: Bh: Gi: IV-34.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I (Bhagavaan Sri-Krishna) will declare to you now, what is to be known. Anyone who knows that, can attain liberation from the repeated cycles of births-and-deaths. That Self (and the Super-Self) which must be known is very vast (infinite – BRuhath), with no beginning and having Me as its Supreme Lord. It is said to be in a Pure state, that can be designated neither with an effected state (Sath) nor with a causal state (Asath).
+
+(Ignorance: a tiny ant thinks it is equal to or greater than a mighty elephant – Soul, of the size of a small atom thinks it is equal to or greater than Bhagavaan Sri-Krishna. KaTa-Upanishat declares the same, in 1-2-18, the Soul, the one with Knowledge is neither born nor dies – न जायते म्रियते वा विपश्चिन् नायं कुतश्चिन् न बभूव कश्चित् । अजो नित्यः शाश्वतो ऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥. Similar passages are also seen in SwethaaSwathaara-Upanishat - 6-9 & 6-16: the Supreme Lord of all the gods and of all senses has no master nor denominations – न तस्य कश्चित् पतिरस्ति लोके न चेशिता नैव च तस्य लिङ्गम् । स कारणं करणाधिपाधिपो न चास्य कश्चिज् जनिता न चाधिपः ॥ स विश्व-कृद् विश्व-विद् आत्म-योनिर् ज्ञः काल-कालो गुणी सर्व-विद् यः । प्रधान-क्षेत्र-ज्ञ-पतिर् गुणेशः संसार-मोक्ष-स्थिति-बन्ध-हेतुः ॥ The Nature of Soul, which is extremely small, is also detailed in SwethaaSwathaara-Upanishat - 5-9 as: “ बालाग्र-शत-भागस्य शतधा कल्पितस्य च । भागो जीवः स विज्ञेयः स चानन्त्याय कल्पते ॥”. Brahman being Sath and Asath is from the Thaiththiriiya-Upanishat 2-7-1: असद् वा इदम् अग्र आसीत् । ततो वै सद् अजायत । तद् आत्मानं स्वयम् अकुरुत ।. That the Brahman which was undifferentiated, became differentiated with names and forms is given in BRuhadhaaraNyaka-Upanishat –1-4-7: तद् धेदं तर्ह्य् अव्याकृतम् आसीत् तन् नाम-रूपाभ्याम् एव व्याक्रियतासौ नामायम् इदꣳ रूप इति ।. That Paramaathma is within the Self, whose body is the Self and whom the Self does not know is given in the same BRuhadhaaraNyaka-Upanishat ).
 </details>

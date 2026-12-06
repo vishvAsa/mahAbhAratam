@@ -35,6 +35,8 @@ title = "18 विस्तरेणात्मनो योगम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 O Janārdana, tell me once more in detail about Your powers and glories; for I am not satiated by listening to Your nectar-like words.
+
+So tell me in detail (about Your powers and glories) in such a way that even a mind that is not introspective can contemplate You alone in different objects through Your diverse glories. This is being said: Tell me, etc. Tell me once more in detail about Your powers, Yogic splendours like omniscience and omnipotence, and glories, for I am not satiated, I do not feel as having heard enough, by listening to Your nectar-like words.
 </details>
 
 <details><summary>Telang</summary>
@@ -46,4 +48,23 @@ Again, O Ganârdana! do you yourself declare your powers and emanations; because
 [^telang_10_p2_n2]: Scil. in human form for the good of the gods and the destruction of demons.
 
 [^telang_10_p2_n3]: To know you fully being impossible, what special manifestation of you should we resort to for our meditations?
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Speak to me again in detail, Jnanârdana, of Thy Yoga-powers and attributes; for I am never satiated in hearing the ambrosia (of Thy speech).
+
+> *Note:* Janârdana—to whom all pray for prosperity and salvation.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+In detail tell me again of Thy yoga and glory, O Janardana; for me there is never satiety in bearing thy life-giving words.(18)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+In detail tell me again of Thy yoga and glory, O Janârdana; for me there is never satiety in hearing. Thy life-giving words. (18)
+
+**विस्तरेण** by (in) detail; **आत्मनः** of (thy) own;**योगं** yoga; **विभूतिं** glory; **जनार्दन** O Janârdana; **भूयः** again; **कथय** tell; **तृप्तिः** contentment; **हि** indeed; **शृण्वतः** (of) hearing; **न** not; **अस्ति** is; **मे** of me; **अमृतम्** nectar.
 </details>

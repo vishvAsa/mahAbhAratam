@@ -131,7 +131,29 @@ Therefore, the votaries of the three Vedas do not understand that these rituals 
 
 <details><summary>Govindacharya</summary>
 
-'Even those who worship other divinities, in love and faith, worship Myself, Kaunteya!, but (they do so) in an informal manner.'footnote{With reference to this verse, Annie Besant said in her address before the Theosophical Society in December 1895:—"The Christian writer said he envied Hinduism that phrase in its Scriptures, and he wished he was able to quote it from his own Bible instead of finding it in the language of another faith."}
+'Even those who worship other divinities, in love and faith, worship Myself, Kaunteya!, but (they do so) in an informal manner.'[^gov_v_9_23_1]
+
+[^gov_v_9_23_1]: With reference to this verse, Annie Besant said in her address before the Theosophical Society in December 1895:—"The Christian writer said he envied Hinduism that phrase in its Scriptures, and he wished he was able to quote it from his own Bible instead of finding it in the language of another faith."
+
+Those also, who are worshippers of Indra and other lesser divinities—being followers of the Tri-Veda lines,—and who perform sacrifices directed to Indra etc., are in reality directing them to Myself. For, for reasons stated previously, all (Indra etc)., form My body, of which I am the Soul. And every term, Indra etc., finds its ultimate significance in referring to Myself.
+
+They however perform sacrifices, ignorant of this form, or law. They do not worship Indra and other divinities in the manner that Vedānta passages such as: 'Where (in Paramātma) the Four-Hotri-rituals, obtain their fulfilment through the devas'[^gov_9_23_1] etc., inform how ceremonial worship applies to those divinities. For such Vedānta passages, while directly enjoining worship of Indra etc., as constituting the body of Paramapurusha, indirectly enjoin the worship of Paramapurusha Himself, as the Spirit ensouling that body.
+
+[^gov_9_23_1]: Tait: Aran III-11-2. (Chatur hotāro yatra sampadam gacchanti devaiḥ).
+
+(The meaning of the Vedānta passage quoted is this) :
+
+'The Four-Hotri-service of rituals: Agnihotra[^gov_9_23_2], Darṣa,[^gov_9_23_3] Pūrṇamāsa[^gov_9_23_4] etc., find their fulfilment through Indra etc., constituting the body of Paramātma, by means of Paramātma Himself, Who is their Soul. That, of such (Paramātma-ensouled) Indra etc., these rituals being the worship, they (the rituals) obtain their fulfilment from Him. (sampat=fulfilment=fruition)
+
+[^gov_9_23_2]: Keeping sacred fire, and daily throwing oblations into it, rice, ghee etc.,
+
+[^gov_9_23_3]: Darṣa=A penance. Says Tait: Sam: I-6-8: (ya evam vidvān amāvāsyām yajate).
+
+[^gov_9_23_4]: Another penance. Says Tait: Sam: I-6-8: (ya evam vidvān paurṇamāsīm yajate). See note under II-41 Bh: Gi: and Śruta-prakāṣika, p. 188 (Telugu Edition),=gloss on Śri: Bhāshya.
+
+Hence, the votaries of the Traividya (or the Karma-Kāṇḍa of the Vedas) do not understand that rituals are but worship-services of Paramapurusha Himself having Indra etc., as His body, and that Paramapurusha Himself is the real Object of that worship.
+
+Hence they are entitled to limited recompense, and possess the character to fall (from the place or state, gained).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -610,4 +632,11 @@ Page 55 of 88
 इन्द्रादिदेवतानाम् आराधनानि एतानि कर्माणि इति इमां संपदं गच्छन्ति इत्यर्थः – The संपत् or glory or benefit that  
 
 is obtained through Karmas having Devatas as objects of worship is the excellence of the form of worshipping Bhagavan only.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Kunthi’s son, Arjuna) Even those devotees who are worshipping other gods (and goddesses), endowed with faith, are worshipping Me only, but in the improper way (not authorized by the Vedhic scriptures and Bhagavaan Sri-Krishna).
+
+(worshippers of Brahma, Indhra, Chandhra etc.., and any and all the other 330 Million gods and goddesses are worshipping Bhagavaan Sri-Krishna only, but in the improper way - not authorized by the Vedhic scriptures, because they have not studied or understood the prescribed Vedhic Rules. Bhagavaan Sri-Krishna is the Antharyaami (Super-Soul) within the Souls of Brahma, Indhra etc.., and all other gods. Also, the Souls of Brahma and all other gods, constitute the Body of the Supreme-Lord Sriman-Narayana, at the time of Nithya or Mahaa-Pralaya - the final deluge, at the end of the 100 years of Brahma, and that time, there is no Brahma nor any other gods).
 </details>

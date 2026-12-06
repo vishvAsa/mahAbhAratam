@@ -35,9 +35,37 @@ title = "15 यं हि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 O best of men, that wise person whom these do not afflict, who is equanimous in pleasure and pain, is fit for immortality.
+
+Rather than try to remedy them, one should just endure them, as this yields a great result. This is being stated: O best of men etc. That person whom these sense-contacts do not afflict, overpower, who is equanimous in pleasure and pain, not being perturbed by them, becomes fit for immortality, Liberation, through his spiritual knowledge.
 </details>
 
 <details><summary>Telang</summary>
 
 For, O chief of men! that sensible man whom they (pain and pleasure being alike to him) afflict not, he merits immortality.
+</details>
+
+<details><summary>Ganguli</summary>
+
+For the man whom these afflict not, O bull among men, who is the same in pain and pleasure and who is firm in mind, is fit for emancipation.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That calm man who is the same in pain and pleasure, whom these cannot disturb, alone is able, O great amongst men, to attain to immortality.
+
+> *Note:* Thus perfect sameness amidst the ills of life means full and unbroken consciousness of our oneness with the Immortal Self. Thus is immortality attained.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The man whom these torment not, O chief ofmen, balanced in pain and pleasure, steadfast, heis fitted for immortality.(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+** **The man whom these torment not, O chief of men, balanced in pain and pleasure, steadfast, he is fitted for immortality. (15)
+
+** यं** whom; **हि** indeed; **न** not; **व्यथयन्ति** torment; **एते** these; **पुरुषं** man; **पुरुषर्षभ = पुरुषाणां ऋषभ** of men, O best;
+
+**समदुःखसुखं = समं दुःखं च सुखं च यस्य सः** equal, pain and pleasure, and whose (to whom ), him; **धीरं** firm;**सः** he; **अमृतत्वाय** for immortality; **कल्पते** becomes fit.
 </details>

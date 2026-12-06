@@ -35,9 +35,35 @@ title = "20 त्यक्त्वा कर्मफलासङ्गम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Renouncing the attachment for action, and its fruit, ever contented, and without any refuge, he does not do anything, even though engaged in action.
+
+Further, Renouncing etc. Renouncing, giving up, attachment for action and its fruit, he who is ever contented with his own bliss, and therefore who has nothing to depend on for the purpose of acquisition or preservation—such a person, though well engaged in action, either natural or prescribed, does not do anything, that is to say, his actions are turned into non-actions.
 </details>
 
 <details><summary>Telang</summary>
 
 Forsaking all attachment to the fruit of action, always contented, dependent on none, he does nothing at all, though he engages in action.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(4.20–23)*
+
+Whoever, resigning all attachment to the fruit of action, is ever contented and is dependent on none, doth nought, indeed, although engaged in action. He who, without desire, with mind and the senses under control, and casting off all concerns, performeth action only for the preservation of the body, incurreth no sin. He who is contented with what is earned without exertion, who hath risen superior to the pairs of opposites, who is without jealousy, who is equable in success and failure, is not fettered (by action) even though he works. All his actions perish who acts for the sake of sacrifice, who is without affections, who is free (from attachments), and whose mind is fixed upon knowledge.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Forsaking the clinging to fruits of action, ever satisfied, depending on nothing, though engaged in action, he does not do anything.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Having abandoned attachment to the fruit of action, always content, nowhere seeking refuge, he is not doing anything, although doing actions.(20)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Having abandoned attachment to the fruit of action, always content, nowhere seeking refuge, he is not doing anything, although doing actions. (20)
+
+**त्यक्त्वा** having abandoned; **कर्मफलासंग = कर्मणः फले आसंगं** of action, in (to) the fruit, attachment, **नित्यतृप्तः** always-contented; **निराश्रयः** without dependence; **कर्मणि** in action ; **अभिप्रवृत्तः** engaged; **आपे** also; **न** not; **एव** even; **किंचित्** anything; **करोति** does; **सः** he.
 </details>

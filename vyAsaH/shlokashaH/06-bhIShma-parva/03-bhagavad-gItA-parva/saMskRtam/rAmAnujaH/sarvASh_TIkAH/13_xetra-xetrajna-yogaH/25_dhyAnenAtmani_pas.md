@@ -64,5 +64,22 @@ The different type of Yogis are described herein: (1) Some with perfect Yoga per
 
 <details><summary>Govindacharya</summary>
 
-'But others who, knowing not thus, (merely) contemplate after hearing from others, do verily (also) overcross death; also those of (simple-) faith in hearing (what is told them.')
+'Who thus kens soul (purusha) and matter (prakṛiti) together with the guṇas ; in whatever condition he exist at present, he is never born again.'
+
+Thus=in the manner described,—whoso intelligently understands the nature of purusha (soul) and prakṛiti (matter) ; and also the guṇas=the humours or qualities of matter as will be described further on (vide the Succeeding Lecture XIV).
+
+Whatever condition=(material conditions) such as being deva, man etc., in bodies, though (much against the will (of the indwelling soul).
+
+Never born again=will never get into the company of matter ; meaning that at the time when the body ceases to exist, soul is realized, in its characteristic state of boundless consciousness and sinlessness.
+
+Some, who are perfect in yoga, perceive the soul (ātma) by the mind (ātma) in the body (ātma), by means of Dhyāna-yoga (Bhakti or Path of Love). Others, who are unadvanced in yoga, render the mind fit for yoga by means of Sāṅkhya-yoga = Jñāna-yoga (= Path of Knowledge) and perceive the soul.
+
+Others, who are unfit for Jñāna-yoga, as well as those who are fit but who prefer the easier road, also men of note who have a duty to perform viz; to set an example to others, follow Karma-yoga (= Path of Works) embodying knowledge, and train the mind to be fit for yoga, and perceive the soul.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those devotees who are experts in Yoga, realize the Self within the body by meditation, with the help of a pure mind. Some others try to do the same (realizing the Self) by the Saankhya-Yoga (path of Knowledge) and some others by the Karma-Yoga.
+
+(In this verse, the word Aathma is used three times with three different meanings – Aathmani = in the body; Aathmaanam = the Self - Soul; and Aathmanaa = with the help of a pure mind. Maharaaja Janaka is the most famous practitioner of Karma-Yoga, which includes within itself the Jnaana (knowledge) also.
 </details>

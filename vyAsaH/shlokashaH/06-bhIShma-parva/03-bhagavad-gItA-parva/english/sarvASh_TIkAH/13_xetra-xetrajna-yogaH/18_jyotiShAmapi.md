@@ -34,10 +34,31 @@ title = "18 ज्योतिषामपि"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-Thus the Kshetra, knowledge and the Knowable have been stated in brief. Knowing this, My devotee becomes fit to attain My being.
+It is the Light of lights and is said to be beyond all darkness, It is knowledge, the knowable and accessible through knowledge, and is implanted in the heart of all beings.
+
+Further: It is the Light of lights, illuminer of even the sun, the moon, etc. As the Sruti says, "Kindled by which Light the sun shines" (Taitt. Br. 3. 12. 9. 3), "There the sun shines not, nor the moon, nor the stars, nor these lightnings, and much less this fire. He shining, everything shines after Him; by His light all this universe is lighted" (Kath. 5. 15) and so on. Therefore It is said to be beyond all darkness, untouched by ignorance. As the Śruti says, "(He shines) with the brilliance of the sun, beyond darkness" (Śvet. 3.8), etc. It is knowledge which is manifest in the functions of the intellect. It is also the knowable in the form of colour etc., and also accessible, attainable, through knowledge, i.e., through the means to knowledge enumerated earlier, viz., "humility, unostentatiousness" etc. 'Accessible through Knowledge' is being elucidated: Is implanted, i.e., resides in Its unflinching essence as the Ruler in the heart of all beings.
 </details>
 
 <details><summary>Telang</summary>
 
 It is the radiance even of the radiant (bodies); it is said (to be) beyond darkness. It is knowledge, the object of knowledge, that which is to be attained to by knowledge, and placed in the heart of all.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Light even of lights, It is said to be beyond darkness; Knowledge, and the One Thing to be known, the Goal of' knowledge, dwelling in the hearts of all.
+
+> *Note:* The Light even of lights:—The illuminator of all illuminating things, such as the sun &c., and Buddhi &c. Indeed, these latter shine only when illuminated by the Light of the consciousness of the Self.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+THAT, the Light of all lights, is said to be beyond darkness; Wisdom, the Object of Wisdom, by Wisdom to be reached, seated in the hearts of all. (18)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+THAT, the Light of all lights, is said to be beyond darkness; Wisdom, the object of Wisdom, by Wisdom to be reached, seated in the hearts of all.(17)
+
+**ज्योतिषाम्** of lights; **अपि**also; **तत्** That; **ज्योतिः** light; **तमसः** from darkness; **परं** beyond; **उच्यतऽ** is called; **ज्ञानं** knowledg; **ज्ञेयं** that which is to be known; **ज्ञानगम्यं=ज्ञानेन गम्यं** by knowledge, to be reached; **हृदि** in the heart; **सर्वस्य** of all; **धिष्ठितम्** seated.
 </details>

@@ -35,9 +35,35 @@ title = "03 यो मामजमनादिम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who knows Me, the birthless and beginningless Lord of creatures, is undeluded among men and is freed from all sins.
+
+The result of such self-realization is being stated: He who etc. He who knows Me, the beginningless, who has no beginning or cause, being verily the cause of everything; therefore, birthless, without birth, and the Lord of all creatures, is undeluded, free from delusion, among men and is freed from all sins.
 </details>
 
 <details><summary>Telang</summary>
 
 Of (all) mortals, he who knows me to be unborn, without beginning, the great lord of the world, being free from delusion, is released from all sins.
+</details>
+
+<details><summary>Ganguli</summary>
+
+He that knoweth me as the Supreme Lord of the worlds, without birth and beginning, (he), undeluded among mortals, is free from all sins.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who knows Me, birthless and beginningless, the great Lord of worlds—he, among mortals, is undeluded, he is freed from all sins.
+
+> *Note:* All sins—consciously or unconsciously incurred.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who knowsth Me, unborn, beginningless, the great Lord of the world, he among mortals without delusion, is liberated from all sin.(3)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who knoweth Me, unborn, beginningless, the great Lord of the world, he, among mortals without delusion, is liberated from all sin.
+
+**यः** who; **माम्** me; **अजम्** unborn; **अनादिं** beginningless; **च** and; **वेत्ति** knows; **लोकमहेश्वरम् = लोकस्य महेश्वरम्** of the world, the great Lord; **असंमूढः** undeluded; **सः** he; **मर्त्येषु** among mortals; **सर्वपापैः = सर्वैः पापैः** (by) all, by sins; **प्रमुच्यते** is quitted.
 </details>

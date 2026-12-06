@@ -35,9 +35,41 @@ title = "11 देवान्भावयतानेन ते"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 “By this entertain the gods and let the gods entertain you; entertaining each other you will both attain supreme good.
+
+How would the sacrifice yield desired enjoyments? This is being answered: By this etc. By this sacrifice you entertain the gods, please them by oblations. And let the gods entertain you by producing food through rain etc. Thus entertaining each other, you and the gods will mutually attain supreme good, the desired objects.
 </details>
 
 <details><summary>Telang</summary>
 
 Please the gods with this, and may those gods please you. Pleasing each other, you will attain the highest good.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Let this (Sacrifice) be to you (all) the dispenser of all objects cherished by you. Rear the gods with this, and let the gods (in return) rear you. Thus fulfilling the mutual interest you will obtain that which is beneficial (to you).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+"Cherish the Devas with this, and may those Devas cherish you: thus cherishing one another, ye shall gain the highest good.
+
+> *Note:* Devas: (lit. the shining ones) beings much higher than man in the scale of evolution, who are in charge of cosmic functions.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+"With this nourish ye the Shining Ones, and
+
+may the Shining Ones nourish you; thus nourishing one another ye shall reap the supremest good. (11)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+“With this nourish ye the shining ones and may the shining ones nourish you; thus nourishing one another, ye shall reap the supremest good, (11)
+
+**देवान्** the Gods; **भावयत** nourish (ye); **अनेन** by this; **ते** those; **देवाः**Gods; **भावयंतु** may nourish; **वः**you; **परस्परं**
+
+each other; **भावयतः** nourishing; **श्रेयः** good; **परं** the highest; **अवाप्स्यथ** (ye) shall obtain.
+
+1 The cow of Indra, from which each could milk what he wished for; hence the giver of desired objects.
 </details>

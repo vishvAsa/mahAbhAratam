@@ -64,5 +64,24 @@ even so the self, though 'present in all the bodies,' everywhere, namely, in div
 
 <details><summary>Govindacharya</summary>
 
-'As being single, the Sun illumines all the world, so does the Kshetrī, (soul) Bhārata! illumine all the Kshetra, (body).'
+'Beginningless and quality-less, this exhaustless exalted ātma, Kaunteya! acts not; is tainted not, though seated in the body.'
+
+This exalted ātma (=param-ātma) has now been defined as of a nature distinct from that of the body.
+
+Though stationed in the body, ātma is inexhaustible or devoid of exhaustion (=perishment) inasmuch as it did not begin (at any point of time). (The meaning is that infinite in time means infinite in nature).
+
+Quality-less=Destitute of satva and other qualities.
+
+And therefore acts not and is tainted not i. e., is not affected by the properties of the body.
+
+Granting that ātma, being quality-less, acts not, how it in its constant association with body, is not tainted by the bodily properties is explained:
+
+Ākāṣa or space prevails everywhere, and is in contact with all objects; and yet by reason of its subtle nature, the properties of those objects never stain it. So is ātma very subtle, and though it do dwell everywhere in the bodies of deva, man etc., the peculiar properties (or natures) that pertain to such bodies do not sully it.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Even though the Soul is residing in the body and pervades the whole body, still the Soul is not tainted, similar to the all-pervading Ether (AakaaSa) not being tainted because of its extremely subtle nature.
+
+(Ether is in contact with all substances that are under the Sky, but it is NOT tainted, and so also the Soul is not tainted while in association with any body, be it that of a god, human, animal or plant, because of its extremely subtle nature. The Soul is extremely subtle and finer than the Ether. Likewise, Bhagavaan Sri-Krishna is not tainted even though He is in every being as Antharaathma).
 </details>

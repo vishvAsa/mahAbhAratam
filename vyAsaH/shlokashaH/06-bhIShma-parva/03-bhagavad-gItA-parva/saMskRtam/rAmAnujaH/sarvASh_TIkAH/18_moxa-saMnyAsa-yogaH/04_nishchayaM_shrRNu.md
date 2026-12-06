@@ -92,6 +92,16 @@ Renunciation referring to agency is the renunciation of agency of oneself by asc
 <details><summary>Govindacharya</summary>
 
 ‘Hear from Me, O Bharata-Best! the truth about this Tyāga. Verily Tyāga, O Tiger of men! is distinguished as threefold.’
+
+While yet performing Vaidika-works there can yet be Tyāga or Renunciation (not abandonment) which I have already expounded to thee as of three kinds:
+
+(Firstly): Renunciation with reference to fruit; (Secondly): Renunciation with reference to work; (Thirdly): Renunciation with reference to agent.
+
+Renunciation with reference to fruit, in other words (performing works, and) abandoning fruits thereof, such as Svarga etc., they beget, found its expression in the Stanza:
+
+‘With mind, ātma-absorbed, rest all works in Me. Rid of desire and ‘my-ness’ and of (mental) fever, fight’ (Gī: III-30). The phrase, [nirāṣīḥ] rid of desire means: ‘Let not the fruit of Svarga etc., be for me.’
+
+Renunciation with reference to work is (performance of work, but) renouncal or abandonment of the egoistic notion: ‘This work is mine, and is the means for procuring my fruit’ (implied in the phrase [nirmamaḥ] rid of ‘my-ness.’) Renunciation with reference to agent is (performance of work, but) resting them in, or surrendering them to, the High Lord, with the thought that He is the Agent (or Author or Auctor), and abondoning the idea that self is the agent or author of his works, (implied in the phrase [Mayi sannyasya] surrendering or resigning them to Me).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -408,4 +418,9 @@ pleasure. – स्वप्रीतये स्वकीयैश्च
 mere sankalpa but we have to realise this in every act that we do. Then we will have no worries of any sort as nothing will bind us. Our doership is under HIS control and is subject to HIS granting us HIS consent or anumati. At the first instant HE has given us the freedom to do sankalpa. As we do, HE will give anumati from second instant onwards. Whether good or bad – whatever is our sankalpa he gives anumati. The freedom given by HIM to us is also part of HIS sarveshvaratva only. That way everything is under HIS control. This will be again examined in later slokas.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bharatha-saththama! (the best in Bharatha-VamSa) Listen to My (Bhagavaan Sri-Krishna’s) decision about relinquishment (thyaaga). This abandonment (thyaaga) is also declared to be of three types, O tiger-among-men, Arjuna!
 </details>

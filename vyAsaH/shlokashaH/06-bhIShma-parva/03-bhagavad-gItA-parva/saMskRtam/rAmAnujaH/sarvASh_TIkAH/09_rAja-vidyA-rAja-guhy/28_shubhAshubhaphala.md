@@ -79,6 +79,12 @@ Listen now, to My supreme nature which transcends the world:
 <details><summary>Govindacharya</summary>
 
 'Thus shalt thou be rescued from the bonds of karma consisting of good and evil fruits. With mind co-ordinated to this resigned contemplation (sanyāsa yoga), the liberated thou, shalt attain to Me.'
+
+The yoga or method called sanyāsa, is the complete surrendering or the offering up of all. One whose mind has found reconciliation in such mental resignation is sanyāsa-yoga-yukt-ātma.
+
+Thus, pondering on the ātma as solely My vassal, as solely under My rule, and calculating all act as My worship, do thou perform all acts, secular and scriptural. And thou shalt thus be freed from the fetters of all the deeds of the measureless past embodying good and evil fruits, barricading thy passage to Me. So rescued from them, thou shalt attain to Me.
+
+Listen now as to My paramount nature, transcending all that is worldly:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -198,4 +204,9 @@ So when one gives up attachment and performs all actions there will be no bondag
 रक्षति) – he does not worry ‘I did not do good deeds which lead to svarga and others or I done  
 
 bad deeds which leads to hell’ and so on. Both punya and paapa does not taint such a one.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“One has to equip the mind with a strict practice of the Yoga of renunciation. Then, one can become free from the bondage of Karma (puNya-karma-s and paapa-karma-s), which manifests as auspicious and inauspicious results. Liberated from the bondage of Karma, one will be able to reach Me (Bhagavaan Sri-Krishna in Sri-VaikunTam).
 </details>

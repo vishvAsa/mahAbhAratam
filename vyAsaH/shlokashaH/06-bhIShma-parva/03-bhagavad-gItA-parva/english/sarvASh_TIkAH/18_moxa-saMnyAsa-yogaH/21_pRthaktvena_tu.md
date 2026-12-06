@@ -35,9 +35,37 @@ title = "21 पृथक्त्वेन तु"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But the knowledge by which one sees as distinct, in all beings, different entities of various kinds, should be known to be Rājasika.
+
+The Rājasika knowledge is being stated: But etc. But the knowledge by which one sees as distinct—this clause is elaborated in the rest of the verse—In all beings, or bodies, really different entities, or souls, of various kinds, diversely conditioned by pleasure, pain, etc., should be known to be Rājasika.
 </details>
 
 <details><summary>Telang</summary>
 
 Know that knowledge to be passionate, which is (based) on distinctions (between different entities), which sees in all things various entities of different kinds.
+</details>
+
+<details><summary>Ganguli</summary>
+
+That knowledge which discerneth all things as diverse essences of different kinds in consequence of their separateness, know that that knowledge hath the quality of passion.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But that knowledge which sees in all beings various entities of distinct kinds as different from one another, know thou that knowledge as Râjasika.
+
+> *Note:* Entities: Souls.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But that knowledge which regardeth the
+
+several manifold existences in all beings as separate, that knowledge know thou as of passion ;(21)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But that knowledge which regardeth the several manifold existences in all beings as separate, that knowledge know thou as of passion. (21)
+
+**पृथक्त्वेन** by separateness; **तु** indeed; **यत्** which; **ज्ञानं** wisdom; **नाना** various; **भावान्** natures; **पृथग्विधान्** of various kinds; **वेत्ति** kuows; **सर्वेषु** (in) all; **भूतेषु** in beings; **तत्** that; **ज्ञानं** knowledge; **विद्धि** know; **राजसं** râjasic.
 </details>

@@ -88,6 +88,10 @@ Why is He not manifest (to them); Sri Krsna says:
 <details><summary>Govindacharya</summary>
 
 'The unwise, ignorant of My superior, infinite and exalted nature, take Me as though one, unmanifest, became manifest.
+
+My superior, infinite and exalted nature is, that I am the Adorable, by all acts of worship,—I am the Lord of all,—I am He, Whose essence and attributes are unfathomable by speech or thought. Never relinquishing this (Divine) nature of Mine, I am yet born as the son of Vasudeva, actuated by motives of compassion and affection, so that I may be accessible to all. But senseless people do not understand Me as such, but take Me to be like any other physically born son of a king, forced by necessity of karma to be brought into patency from an antecedent state of latency. Such men do not seek Me as their Shelter, and do not worship Me by their acts.
+
+Why is He not revealed (to all)? Reason:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -411,4 +415,11 @@ unto ME – that is they do not do प्रपत्तिपूर्वक �
 upasana. Because they do not take refuge in Bhagavan, it is implied that they do not follow
 
 वर्णाश्रमधर्मs, do not do स्तुति, नमस्कार etc and this is told as न कर्मभि: आराधयन्ति च.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Being ignorant of My Higher nature (of Bhagavaan Sri-Krishna) that I am Immutable (will never disappear - Avyaya), Never-Born (Aja) and Unparalleled, the not-so-intelligent beings think of Me as an unmanifest entity that has manifested now.
+
+(Bhagavaan Sri-Krishna is never forced to take a birth due to Karma, like all other Souls. All Souls are forced to get into the bodies of gods, humans, animals and plants, to go through their Karma-Phalam. The not-so-intelligent people think that Bhagavaan Sri-Krishna is also forced to take birth in Dhvaapara-Yuga like any other Soul and this assumption is totally incorrect. The Supreme Lord Sriman-Narayana will Incarnate as Sri-Raama, Sri-Krishna etc.., on His own free-will, at any time and any place and to which parents of His own choice, as given in Bhagavad-Gita 4-7 and 4-8).
 </details>

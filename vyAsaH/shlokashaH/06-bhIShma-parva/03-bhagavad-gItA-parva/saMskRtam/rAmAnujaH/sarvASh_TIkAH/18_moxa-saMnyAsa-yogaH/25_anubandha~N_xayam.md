@@ -72,6 +72,16 @@ Whenever an act is begun without consideration of these and from delusion, viz.,
 <details><summary>Govindacharya</summary>
 
 'That Act is called Tāmasa which, in daring, is undertaken from delusion, heedless of issues, loss and hurt.
+
+Issues (anubandha)=the pain etc., which is a necessary concomitant of work.
+
+Loss (kshaya) is the expenditure of money (etc.,) accruing from performing a work.
+
+Hurt (himsā)=injury (trouble, annoyance, pain etc.,) that a work subjects creatures to.
+
+Daring (paurusha)=the boast of the person to be able to carry a work on to completion.
+
+A work done in such a heedless manner, from delusion (moha) or ignorance of the real Actor-ship of Parama-purusha, is called Tāmasa.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -236,4 +246,11 @@ doing that is told here as अनवेक्ष्य – अविमृश्
 means ignorance of अकर्तृत्वज्ञान explained in Bhashya as परमपुरुषकर्तृत्व अज्ञानात्.  
 
 Slo Sloka ka ka 18.26
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those acts are said to be Thaamasik, which are undertaken only under delusion, without any consideration for the consequences, resulting in a huge loss, or injury (to oneself and / or to others) and beyond a person’s capacity to do that job.
+
+(Injury is pain caused to other living entities – humans and / or animals, while doing that kind of work. Capacity is individual limitations to do and complete that job as it was expected to be done. Delusion is to forget the Agency of the Supreme Lord Sriman-Narayana while doing that act, and also thinking that the body is the Soul).
 </details>

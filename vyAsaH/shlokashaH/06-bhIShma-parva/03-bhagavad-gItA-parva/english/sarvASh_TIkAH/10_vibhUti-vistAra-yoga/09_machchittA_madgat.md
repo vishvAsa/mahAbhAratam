@@ -35,9 +35,30 @@ title = "09 मच्चित्ता मद्गतप्राणा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 With their mind and senses directed to Me, explaining Me to each other, and talking of Me—they are always pleased and happy.
+
+That worship with devotion is being described: With their mind etc. Whose mind is on Me alone; whose Prāṇas or senses are directed to, have attained, Me alone; or Madgataprāṇa may mean, who have dedicated their life to Me. Such wise people, explaining Me to each other through scriptural and other authority backed by reasoning, and after understanding, talking of Me, singing My praise, they are always pleased, contented with others' approval, and happy, delighted.
 </details>
 
 <details><summary>Telang</summary>
 
 (Placing their) minds on me, offering (their) lives to me, instructing each other, and speaking about me, they are always contented and happy.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+With their minds wholly in Me, with their senses absorbed in Me, enlightening one another, and always speaking of Me, they are satisfied and delighted.
+
+> *Note:* Satisfied: when there is cessation of all thirst.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Mindful of Me, their life hidden in Me, illumining each other, ever conversing about Me, they are content and joyful.(9)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Mindful of Me, their life hidden in Me, illumining each other, ever conversing about Me, they are content and joyful. (9)
+
+**मच्चित्ताः= मयि चित्तं येषाम् ते** in me, mind, whose, they; **मद्गतप्राणाः= मां गताः प्राणाः** **येषाम् ते** to me, gone, breaths, whose, they; **बोधयंतः** illumining (making wise); **परस्परम्** mutually; **कथयंतः** talking (of); **च** and; **मां** me; **नित्यं** always; **तुष्यंति** are content; **च** and; **रमंति** rejoice; **च** and.
 </details>

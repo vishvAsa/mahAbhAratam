@@ -234,6 +234,44 @@ Therefore, listen from Me alone the meaning or the essene of the Vedas.
 <details><summary>Govindacharya</summary>
 
 'Verily am I enshrined in the hearts of all; from Me is memory, wisdom, and deprivation. And I, by all the Vedas, am to be known; I the Maker of the ends of the Vedas; and I too am the Veda-knower.'
+
+Inasmuch as the moon, and fire (Vaiṣvānara) constitute Parama-purusha's expressed glory, 'the expressions 'I, becoming the moon' (XV-13)., 'Becoming Vaiṣvānara' (XV-14) etc., are meant to indicate the predicated relation those objects stand to Him. That such relation subsists with reference to all things is next proved:
+
+As their Soul, ruling by My will, I am seated in the hearts of the moon, fire, and all the sum of beings,—the heart being the centre from which all intelligence (or consciousness=jñatā) radiates,—intelligence, the root of all impulses, positive (=active=pravṛitti) and negative (=passive=nivṛitti). So aver the Śrutis. For example:
+
+'Penetrating the interior, the all-Soul directs all creatures'[1]. 'Who seated in earth³... ... ..., Who, seated in the soul, guides inside the soul'². 'Resembling the lotus[^gov_15_15_1][^gov_15_15_2][^gov_15_15_3] flower-bud, with the point downward, is the heart etc'[^gov_15_15_4]. 'Now, the heart-lotus, in this city of brahma (=body) is the abode etc'[^gov_15_15_5].
+
+[^gov_15_15_1]: Tait: Āraṇ: III-11 (21).
+
+[^gov_15_15_2]: Bṛi: Up: V-7-3 - 22.
+
+[^gov_15_15_3]: " " " 3
+
+[^gov_15_15_4]: Tait: Up: Nārā: 11.
+
+[^gov_15_15_5]: Chh: Up: VIII-1-1.
+
+Also do Smṛitis thus aver. For example:
+
+'Vishṇu is the Judge of all the universe; He permeates it, and directs the minutiose of the minutest things.'[^gov_15_15_6] 'He the Judge, the Effulgent King, Who is seated in thy heart'[^gov_15_15_7] etc etc.
+
+[^gov_15_15_6]: Vish: Pur: 1-17-20.
+
+[^gov_15_15_7]: Manu: 12-112. VIII, 92.
+
+Hence, from Me comes to all, memory, (=smṛiti)=the consciousness awakened of a past experience. Also from Me is wisdom (=jñāna)=right knowledge of things accruing from sense (=perception), sign (=inference), Scriptural Authority (āgama) and meditation (=Yoga=intuitive or supersensuous perception).
+
+Also from Me is deprivation (apohana) of wisdom (or loss of consciousness); or apohanam may mean ūhanam, ūha=conjecture, or that power of the mind which hits on a probability or a probable hypothesis by reasoning out that such a probability or hypothesis must work out in such and such a manner. This is knowledge which would contribute to the constructing or the establishing of a fact (in the future) from what was but a conjectural theory hitherto.
+
+I am to be known by all the Vedas: since it is the Vedas that assert that of fire, the Sun, the wind, the moon, Indra etc., I am the Soul, and the Inner Guide. The terms, deva, man etc., (which may occur in the Vedas) are in allusion to the individual souls (jīvātmās, infilling those forms).
+
+Ved-ānta-kṛit: Anta=end=fruit, the fruit for performing such Veda-enjoined sacrifices as: 'Let sacrifice be made to Indra;' 'Let sacrifice be made to Varuṇa' etc.,
+
+As in fruit do all these Vedas find their ending (or consummation), so end means fruit.
+
+I am the Maker of the fruit, i. e., the Granter or Bestower of the fruit promised in the Vedas. This fact it may be remembered, was already declared, in the Stanzas:— 'Whatsoever form a devotee wishes in faith to worship, that very faith in him do I render firm' (Gī: VII-21). '(He) obtains his wishes thence verily granted by My-self' (Gī: VII-22). 'I verily am the Enjoyer of all sacrifices, and the Sole Lord' (Gī: IX-24).
+
+I am also the Veda-knower: for I know the Veda that teaches about Myself, in that I am the Giver of the fruit (to all My creatures). Whoso knows or understands the Veda otherwise than what has been taught here, is no knower (of it) at all.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -1526,4 +1564,13 @@ then it would not be proper as the question of not being Vedavit anytime does no
 
 How can वेदविच्च अहमेव be justified as it is said ये च वेदविदोविप्रा: (भा. व. 86-26) etc. for others also  
 as Vedavits is answered as एवं मदभिधायिनं वेदम् अहम् एव वेद.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I am (Bhagavaan Sri-Krishna) seated in the hearts of all beings (gods, humans, animals and plants / trees etc..,). Memory, Knowledge and their absence also, originate from Me only. In fact, I am (Bhagavaan Sri-Krishna) the only one to be realized from the study of all the Vedha-s. I am the only one who bestows the results of all the Vedhic activities and I am the only one who knows all the Vedha-s, and also the Upanishath-s – Vedhaantha, as also their (Vedha-s and Upanishath-s) inner meaning.
+
+(Lord Sri-Krishna is in the hearts of all – gods, humans, animals, trees)
+
+(The Supreme Lord Sri-Krishna is Bhagavaan, with all the six GuNa-s in Pari-puurNathvam, who fulfills all the desires of all beings in response to all their prayers either addressed to Him directly or addressed to other gods, is already mentioned in Bhagavad-Gita 7-21 and 7-22. Bhagavaan Sri-Krishna is the enjoyer of all sacrifices is said in Bhagavad-Gita 9-24. Chaandhogya-Upanishat-8-1-1 declares that He is the Supreme Lord in the city of Brahma, as stated in Dhara-Vidhya - one of the 32 Brahma-Vidhya-s as: अथ यद् इदम् अस्मिन् ब्रह्म-पुरे दहरं पुण्डरीकं वेश्म दहरो ऽस्मिन्न् अन्तराकाशस् तस्मिन् यद् अन्तस् तद् अन्वेष्टव्यं तद् वाव विजिज्ञासितव्यम् इति ॥ Taiththiriiya-AaraNyaka-3-11 states that the Supreme Lord Sriman-Narayana is the ruler of all beings, entering from within and the Super-Self in all beings – “ antha: pravishta: Saasthaajanaanaam sarvaathmaa “; BRuhadhaaraNyaka-Upanishath says in a similar way in 3-7-3 and 3-7-22 that the Supreme Lord Sriman-Narayana, who is dwelling in the Earth, … who is dwelling in the Self, who controls the Earth, .. who controls the Self … “यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरो यं पृथिवी न वेद यस्य पृथिवी शरीरं यः पृथिवीम् अन्तरो यमयत्य् … “ and “ …. यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥“).
 </details>

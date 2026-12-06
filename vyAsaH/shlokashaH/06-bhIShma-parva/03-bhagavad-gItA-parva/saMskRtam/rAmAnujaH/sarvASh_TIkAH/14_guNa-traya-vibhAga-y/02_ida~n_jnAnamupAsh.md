@@ -65,6 +65,18 @@ In order to show how the Gunas of Prakrti constitute the cause of bondage, Sri K
 <details><summary>Govindacharya</summary>
 
 'Those, embracing this wisdom, have attained to My state, are neither born at evolution nor suffer at dissolution.'
+
+This wisdom is extolled, viewing it by its fruits:
+
+Wisdom is that which is going to be expounded in this Lecture.
+
+Mama sādharmyam = My state or My estate, or status comparing with My (divine) status.
+
+Born at evolution is to be subjected to the processes of evolution; similarly to be subjected to pains in the course of dissolution. But those who have obtained wisdom are subjected to neither.
+
+In order to show how matter's qualities come to be the cause of bondage, it is first declared how all existing beings,—resultants of the commingling of the elements of matter and souls howsoever small, as stated already:—"a thing, immobile or mobile, springs up into existence" etc., (Gi: XIII-26),—are so fashioned out by the Blessed Lord Himself.[^gov_14_2_1]
+
+[^gov_14_2_1]: Cp: Bhāg: III. 26. 20: Daivāt kshubhita-dharmiṇyām.'
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -214,4 +226,11 @@ Page 3 of 53
 थन्ति – This word has the meaning of experiencing sorrow. But since it is used along with the  
 
 act of creation here, it is commented as not being subjected to pralaya or dissolution.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those great Sages, having acquired this Knowledge, attain My nature. They will not be born at the time of Creation nor do they suffer due to the contraction of Jnaana at the time of the Cosmic Dissolution (Naimiththika and Nithya PraLaya-s at the end of every day and at the end of the 100 years of the Creator – the 4-faced Brahma).
+
+(Attain My Nature means become like Me, and this is to state that we can clearly see the distinction between the Self and Bhagavaan, and also among the Souls, Nithya-s, Muktha-s and BaDhdha-s – Ever-liberated, Liberated and still-bound-by-Karma).
 </details>

@@ -155,6 +155,16 @@ And for one practising the discipline for attaining the self (Jnana Yoga) withou
 <details><summary>Govindacharya</summary>
 
 'Next to (God-) devotion, (soul-) knowledge is preferable; next to (soul-) knowledge, (soul-) meditation is preferable; next to (soul-) meditation, surrender of work's fruit; from surrender follows peace.'
+
+If (God-) exercise or practising (God-) devotion constantly (=abhyāsa) (as a mere head-exercise) is hard, by reason of no response coming to it in the interests of the soul from the heart, then the next alternative is to attempt soul-exercise, or practise the akshara-path (Gi: XII-3-4-5) through which to attain to soul-vision (jñāna).
+
+In the interests of the soul, next to the achievement of soul-vision (or soul-cognition),—not arising—the mere contemplation on soul-nature (dhyāna), (as Spiritual Books teach) is to be adopted as the next alternative.
+
+If soul-contemplation be found hard to practise—then it is best to perform works, resigning fruits thereof. This would lead (gradually) to soul-contemplation.
+
+Performing action this-wise; viz.,—without interest in the reward,—results in the divorcement of sin; and there-after comes peace of mind. (Thus):— (1). From peace of mind comes soul-contemplation; (2). From Soul-contemplation results soul-cognition. (3). From soul-cognition arises Parā-bhakti (God-love)
+
+Hence, to him who is inept for Bhakti-Yoga (=the Path of God-love), soul-devotion is recommended as (next) best; but to him who cannot bring a mind peaceful enough to try this, let him devote himself to doing fruit-forsaken works, based on soul-faith. This would (gradually) lead to soul-contemplation and soul-vision (in order).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -1377,4 +1387,79 @@ clearly states that. Because the context here is to suggest the means to one who
 प्रिय: - Means Bhagavan is telling that such a yogi is the object of HIS love and Bhagavan  
 
 bestows whetever is desired to such a Yogi.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”Knowledge of the Self is better than the Abhyaasa (repeated chanting of the Lord’s Divine names and His remembrance). Meditation is much better than this knowledge of the Self (that is achieved without any perfection). Renouncing the fruits of all actions (Karma-Yoga) is much better than the imperfect Meditation. Eternal peace is obtained only from such renunciation of the fruits of all actions (true Karma-Yoga).
+
+(Attaining perfection in Bhakthi-Yoga is similar to a fruit that can be enjoyed, as it changes from an unripe state to a fully ripened stage. A devotee must do Upaasana of one of the 32 Brahma-Vidhya-s associated with Bhakthi-Yoga to attain perfection in Bhakthi-Yoga)
+
+The 32 Brahma-Vidhya-s of Bhakthi-Yoga from the Upanishath-s:
+
+(We should NOT practice any of these 32 Brahma-Vidhya-s by ourselves through self-study. We MUST get UPADHESAM from an Aachaarya from a Sath-Saampradhaayam, before we even think of attempting to practice any of these 32 Brahma-Vidhya-s to attain Perfection in Bhakthi-Yoga, which certainly leads to Sri-VaikunTa praapthi).
+
+1: Sath-Vidhya: The Supreme Lord Sriman-Narayana as the Universal Cause: सद् एव सोम्येदम् अग्र आसीद् एकम् एवाद्वितीयम् । तद् धैक आहुर् असद् एवेदम् अग्र आसीद् एकम् एवाद्वितीयं तस्माद् असतः सज् जायत ॥ कुतस् तु खलु सोम्यैवꣳ स्याद् इति होवाच कथम् असतः सज् जायेतेति । सत् त्व् एव सोम्येदम् अग्र आसीद् एकम् एवाद्वितीयम् ॥ Chaandhogya-Upanishath, 6-2-1 & 2.
+
+2: Antharaadhithya-Vidhya: The Supreme Lord Sriman-Narayana as Purusha in Sun: अथ यद् एवैतद् आदित्यस्य शुक्लं भाः सैव साथ यन् नीलं परः कृष्णं तद् अमस् तत्-सामाथ य एषो ऽन्तरादित्ये हिरण्मयः पुरुषो दृश्यते हिरण्य-श्मश्रुर् हिरण्य-केश आ प्रणखात् सर्व एव सुवर्णः ॥ Chaandhogya-Upanishat, I-6-6.
+
+3: AakaaSa-Vidhya: The Supreme Lord Sriman-Narayana as the Celestial Ether: अस्य लोकस्य का गतिर् इत्याकाश इति होवाच सर्वाणि ह वा इमानि भूतान्य् आकाशाद् एव समुत्पद्यन्त आकाशं प्रत्यस्तं यन्त्य् आकाशो ह्य् एवैभ्यो ज्यायान् आकाशः परायणम् ॥ Chaandhogya-Upanishat, 1-9-1.
+
+4: PraaNa-Vidhya: The Supreme Lord Sriman-Narayana as the PraaNa (vital breath): प्राण इति होवाच सर्वाणि ह वा इमानि भूतानि प्राणम् एवाभिसंविशन्ति प्राणम् अभ्युज्जिहते सैषा देवता-प्रस्तावम् अन्वायत्ता तां चेद् अविद्वान् प्रास्तोष्यो मूर्धा ते व्यपतिष्यत् तथोक्तस्य मयेति ॥१.११.५॥ Chaandhogya-Upanishat, 1-11-5.
+
+5: Paramjyothi-Vidhya: The Supreme Lord Sriman-Narayana as the Supreme Light: अथ यद् अतः परो दिवो ज्योतिर् दीप्यते विश्वतः पृष्ठेषु सर्वतः पृष्ठेष्व् अनुत्तमेषूत्तमेषु लोकेष्व् इदं वाव तद् यद् इदम् अस्मिन्न् अन्तः पुरुषे ज्योतिः ॥ Chaandhogya-Upanishat, 3-13-7.
+
+6: Saandilya-Vidhya: The Supreme Lord Sriman-Narayana as described by Saandilya: सर्व-कर्मा सर्व-कामः सर्व-गन्धः सर्व-रसः सर्वम् इदम् अभ्यात्तो ऽवाक्य् अनादर एष म आत्मान्तर्-हृदय एतद् ब्रह्मैतम् इतः प्रेत्याभिसम्भवितास्मीति यस्य स्याद् अद्धा न विचिकित्सास्तीति ह स्माह शाण्डिल्यः शाण्डिल्यः ॥ Chaandhogya-Upanishath-3-14-7.
+
+7: Upakosala-Vidhya: The Supreme Lord Sriman-Narayana as described by Upakosala: उपकोसलो ह वै कामलायनः सत्यकामे जाबाले ब्रह्मचार्यम् उवास तस्य ह द्वादश वार्षाण्य् अग्नीन् परिचचार स ह स्मान्यान् अन्ते-वासिनः समावर्तयꣳस् तं ह स्मैव न समावर्तयति ॥ Chaandhogya-Upanishath - 4-10-1.
+
+8: VaiSvaanara-Vidhya: The Supreme Lord Sriman-Narayana as Vaiswaanara-agni: ते ह सम्पादयाञ्चक्रुर् उद्दालको वै भगवन्तो ऽयम् आरुणिः सम्प्रतीमम् आत्मानं वैश्वानरम् अध्येति तꣳ हन्ताभ्यागच्छामेति तꣳ हाभ्याजग्मुः ॥ Chaandhogya-Upanishath- 5-11-2.
+
+9: Bhuuma-Vidhya: The Supreme Lord Sriman-Narayana as the Parama-Purusha: यत्र नान्यत् पश्यति नान्यच् छृणोति नान्यद् विजानाति स भूमाथ यत्रान्यत् पश्यत्य् अन्यच् छृणोत्य् अन्यद् विजानाति तद् अल्पं यो वै भूमा तद् अमृतम् अथ यद् अल्पं तन् मर्त्यꣳ स भगवः कस्मिन् प्रतिष्ठित इति स्वे महिम्नि यदि वा न महिम्नीति ॥ Chaandhogya-Upanishath- 7-24-1.
+
+10: Sathyakaama-Vidhya: The Supreme Lord Sriman-Narayana as taught by Sathyakaama-Jaabaala: सत्यकामो ह जाबालो जबालां मातरम् आमन्त्रयाञ्चक्रे ब्रह्मचर्यं भवति विवत्स्यामि किङ्-गोत्रो न्व् अहम् अस्मीति ॥ Chaandhogya-Upanishath – 4-4-1.
+
+11: Dhahara-Vidhya: The Supreme Lord Sriman-Narayana as the Sky in the heart: अथ यद् इदम् अस्मिन् ब्रह्म-पुरे दहरं पुण्डरीकं वेश्म दहरो ऽस्मिन्न् अन्तर्-आकाशस् तस्मिन् यद् अन्तस् तद् अन्वेष्टव्यं तद् वाव विजिज्ञासितव्यम् इति ॥ Chaandhogya-Upanishath- 8-1-1.
+
+12: MaDhu-Vidhya: The Supreme Lord Sriman-Narayana as Honey in the Vedas: असौ वा आदित्यो देव-मधु तस्य द्यौर् एव तिरश्चीन-वꣳशो ऽन्तरिक्षम् अपूपो मरीचयः पुत्राः ॥ तस्य ये प्राञ्चो रश्मयस् ता एवास्य प्राच्यो मधु-नाड्यः । ऋच एव मधु-कृत ऋग्वेद एव पुष्पं ता अमृता आपस् ता वा एता ऋचः ॥ Chaandhogya-Upanishath- 3-1-1 & 3-1-2.
+
+13: Samvarga-Vidhya: The Supreme Lord Sriman-Narayana as Vaayu, the Swallower: वायुर् वाव संवर्गो यदा वा अग्निर् उद्वायति वायुम् एवाप्येति यदा सूर्यो ऽस्तम् एति वायुम् एवाप्येति यदा चन्द्रो ऽस्तम् एति वायुम् एवाप्येति ॥ Chaandhogya-Upanishath- 4-3-1.
+
+14: Gaayathri-Vidhya: The Supreme Lord Sriman-Narayana through Gaayathri: गायत्री वा इदꣳ सर्वं भूतं यद् इदं किञ्च वाग् वै गायत्री वाग् वा इदꣳ सर्वं भूतं गायति च त्रायते च ॥ Chaandhogya-Upanishath - 3-12-1.
+
+15: Panchaagni-Vidhya: The Supreme Lord Sriman-Narayana meditated with five fires around: श्वेतकेतुर् हारुणेयः पञ्चालानाꣳ समितिम् एयाय तꣳ ह प्रवाहणो जैवलिर् उवाच कुमारानु त्वाशिषत् पितेत्य् अनु हि भगव इति ॥ Chaandhogya-Upanishath- 5-3-1 & BRuhadhaaraNyaka-Upanishath-6-2-1 - श्वेतकेतुर् ह वा आरुणेयः पञ्चालानां परिषदम् आजगाम ।
+
+16: Akshi-Vidhya: The Supreme Lord Sriman-Narayana within the Eye: य एषो ऽक्षिणि पुरुषो दृश्यत एष आत्मेति होवाचैतद् अमृतम् अभयम् एतद् ब्रह्मेति तद् यद्य् अप्य् अस्मिन् सर्पिर् वोदकं वा सिञ्चति वर्त्मनी एव गच्छति ॥ Chaandhogya-Upanishath- 4-15-1.
+
+17: Antharyaami-Vidhya: The Supreme Lord Sriman-Narayana as Inner-Controller: सा होवाच यद् ऊर्ध्वम् याज्ञवल्क्य दिवो यद् अवाक् पृथिव्या यद् अन्तरा द्यावा-पृथिवी इमे यद् भूतं च भवच् च भविष्यच् चेत्य् आचक्षते कस्मिꣳस् तद् ओतं च प्रोतं चेति ॥ BRuhadhaaraNyakopanishath-3-7-3.
+
+18: Akshara-Vidhya: The Supreme Lord Sriman-Narayana as the Imperishable: स होवाचैतद् वै तद् अक्षरं गार्गि ब्राह्मणा अभिवदन्त्य् अस्थूलम् अनण्व् अह्रस्वम् अदीर्घम् अलोहितम् अस्नेहम् अच्छायम् अतमो ऽवाय्व् अनाकाशम् असङ्गम् अचक्षुष्कम् अश्रोत्रम् अवाग् अमनो ऽतेजस्कम् अप्राणम् अमुखम् अमात्रम् अनन्तरम् अबाह्यं न तद् अश्नाति किं चन न तद् अश्नाति कश्चन । BRuhadhaaraNyaka-Upanishat- 3-8-8.
+
+19: Jyothishaam-jyothi-Vidhya: The Supreme Lord Sriman-Narayana as Jyothi - Light: यस्माद् अर्वाक् संवत्सरो ऽहोभिः परिवर्तते । तद् देवा ज्योतिषां ज्योतिर् आयुर् होपासते ऽमृतम् ॥ BRuhadhaaraNyaka-Upanishat - 4-4-16.
+
+20: Maithreyi-Vidhya: The Supreme Lord Sriman-Narayana as taught by Yaajnavalkya to Mythreyi: मैत्रेयीति होवाच याज्ञवल्क्य उद्यास्यन् वा अरे ऽहम् अस्मात् स्थानाद् अस्मि । हन्त ते ऽनया कात्यायन्याऽन्तं करवाणीति ॥ BRuhadhaaraNyaka-Upanishath-2-4-1.
+
+21: Sarvaantharaathma-Vidhya: The Supreme Lord Sriman-Narayana as the Inner-Self: अथ हैनम् ऊषस्तश् चाक्रायणः पप्रच्छ । याज्ञवल्क्येति होवाच यत् साक्षाद् अपरोक्षाद् ब्रह्म य आत्मा सर्वान्तरस् तं मे व्याचक्ष्वेत्य् एष त आत्मा सर्वान्तरः । कतमो याज्ञवल्क्य सर्वान्तरो । यः प्राणेन प्राणिति स त आत्मा सर्वान्तरो यो ऽपानेनापान् इति स त आत्मा सर्वान्तरो यो व्यानेन व्यानिति स त आत्मा सर्वान्तरो य उदानेनोदान् इति स त आत्मा सर्वान्तर एष त आत्मा सर्वान्तरः ॥ BRuhadhaaraNyaka-Upanishat - 3-4-1.
+
+22: Aanandhamaya-Vidhya: The Supreme Lord Sriman-Narayana as Supreme Bliss: आनन्दो ब्रह्मेति व्यजानात् । आनन्दाद् ध्य् एव खल्व् इमानि भूतानि जायन्ते । आनन्देन जातानि जीवन्ति । आनन्दं प्रयन्त्य् अभिसंविशन्तीति । सैषा भार्गवी वारुणी विद्या । Taittiriya-Upanishat - Aanandhavalli.
+
+23: Vaaruni-Vidhya: The Supreme Lord Sriman-Narayana as taught by VaruNa to Bhrugu: भृगुर् वै वारुणिः । वरुणं पितरम् उपससार । अधीहि भगवो ब्रह्मेति । तस्मा एतत् प्रोवाच । अन्नं प्राणं चक्षुः श्रोत्रं मनो वाचम् इति । तꣳ होवाच । यतो वा इमानि भूतानि जायन्ते । येन जातानि जीवन्ति । यत् प्रयन्त्य् अभि-संविशन्ति । तद् विजिज्ञासस्व । तद् ब्रह्मेति । स तपो ऽतप्यत । स तपस् तप्त्वा । Taittiriya-Upanishat - Bhriguvalli.
+
+24: Nyaasa-Vidhya: The Supreme Lord Sriman-Narayana through SaraNaagathi: सर्व-धर्मान् परित्यज्य माम् एकं शरणं व्रज । अहं त्वा सर्व-पापेभ्यो मोक्षयिष्यामि मा शुचः ॥ Bhagavad-Gita- 18-66 & सकृद् एव प्रपन्नाय तव अस्मि इति च याचते । अभयम् सर्व-भूतेभ्यो ददामि एतद् व्रतम् मम ॥ आनय एनम् हरि-श्रेष्ठ दत्तम् अस्य अभयम् मया । विभीषणो वा सुग्रीव यदि वा रावणः स्वयम् ॥ Ramayana-6-18-33 & 34.
+
+25: Parama-Purusha-Vidhya: The Supreme Lord Sriman-Narayana as Supreme-Person: ऋतं पिबन्तौ सु-कृतस्य लोके गुहां प्रविष्टौ परमे परार्धे । छायातपौ ब्रह्म-विदो वदन्ति पञ्चाग्नयो ये च त्रिणाचिकेताः ॥ KaTa-Upanishat - 1-3.
+
+26: Nachiketa-Vidhya: The Supreme Lord Sriman-Narayana through the Nachiketa Fire: अन्यच् छ्रेयो ऽन्यद् उतैव प्रेयस् ते उभे नानार्थे पुरुषँ सिनीतः । तयोः श्रेय आददानस्य साधु भवति हीयते ऽर्थाद् य उ प्रेयो वृणीते ॥ KaTa-Upanishath- 1-2.
+
+27: AngushTa-pramitha-Vidhya: The Supreme Lord Sriman-Narayana as the size of thumb: एको वशी सर्व-भूतान्तरात्मा एकं रूपं बहुधा यः करोति । तम् आत्म-स्थं ये ऽनुपश्यन्ति धीराः तेषां सुखं शाश्वतं नेतरेषाम् ॥ KaTa Upanishath - 2-4-12.
+
+28: Paryanka-Vidhya: The Supreme Lord Sriman-Narayana as the Supreme Abode: स होवाच ये वै के चास्माल् लोकात् प्रयन्ति चन्द्रमसम् एव ते सर्वे गच्छन्ति तेषां प्राणैः पूर्व-पक्ष आप्यायते ऽथापर-पक्षे न प्रजनयत्य् एतद् वै स्वर्गस्य लोकस्य द्वारं यश् चन्द्रमास् तं यत् प्रत्याह तम् अतिसृजते य एनं प्रत्याह तम् इह वृष्टिर् भूत्वा वर्षति स इह कीटो वा पतङ्गो वा शकुनिर् वा शार्दूलो वा सिंहो वा मत्स्यो वा परश्वा वा पुरुषो वान्यो वैतेषु स्थानेषु प्रत्याजायते यथा-कर्मं यथा-विद्यं तम् आगतं पृच्छति को ऽसीति तं प्रतिब्रूयाद् विचक्षणाद् ऋतवो रेत आभृतं पञ्चदशात् प्रसूतात् पित्र्यावतस् तन् मा पुंसि कर्तर्येरयध्वं पुंसा कर्त्रा मातरि मा सिषिक्तः स जायमान उपजायमानो द्वादश-त्रयोदश उपमासो द्वादश-त्रयोदशेन पित्रा सन् तद् विदेहं प्रति तद् विदेहं तन् म ऋतवो मर्त्यव आरभध्वं तेन सत्येन तपसर्तुर् अस्म्य् आर्तवो ऽस्मि को ऽसि त्वम् अस्मीति तम् अतिसृजते ॥ Kaushitaki-Upanishath-1.
+
+29: Prathardhana-Vidhya: The Supreme Lord Sriman-Narayana as taught to Prathardana: प्रतर्दनो ह वै दैवोदासिर् इन्द्रस्य प्रियं धामोपजगाम युद्धेन पौरुषेण च तं हेन्द्र उवाच प्रतर्दन वरं ते ददानीति स होवाच प्रतर्दनस् त्वम् एव वृणीश्व यं त्वं मनुष्याय हिततमं मन्यस इति तं हेन्द्र उवाच न वै वरं परस्मै वृणीते त्वम् एव वृणीश्वेत्य् अवरो वै तर्हि किल म इति होवाच प्रतर्दनो ऽथो खल्व् इन्द्रः सत्याद् एव नेयाय सत्यं हीन्द्रः स होवाच माम् एव विजानीह्य् एतद् एवाहं मनुष्याय हिततमं मन्ये यन् मां विजानीयां त्रिशीर्षाणं त्वाष्ट्रम् अहनम् अवाङ्मुखान् यतीन् साला-वृकेभ्यः प्रायच्छं बह्वीः सन्धा अतिक्रम्य दिवि प्रह्लादीन् अतृणम् अहम् अन्तरिक्षे पौलोमान् पृथिव्यां कालकाश्यांस तस्य मे तत्र न लोम च नामीयते स यो मां विजानीयान् नास्य केन च कर्मणा लोको मीयते न मातृ-वधेन न पितृ-वधेन न स्तेयेन न भ्रूण-हत्यया नास्य पापं च न चकृषो मुखान् नीलं वेत्तीति ॥ Kaushitaki-Upanishath -3.
+
+30: Baalaaki-Vidhya: The Supreme Lord Sriman-Narayana as taught to Baalaaki: गार्ग्यो ह वै बालाकिर् अनूचानः संस्पष्ट आस सो ऽयम् उशिनरेषु संवसन् मत्स्येषु कुरु-पञ्चालेषु काशी-विदेहेष्व् इति स हाजातशत्रुं काश्यम् एत्योवाच ब्रह्म ते ब्रवाणीति तं होवाच अजातशत्रुः सहस्रं दद्मस् त एतस्यां वाचि जनको जनक इति वा उ जना धावन्तीति ॥ Kaushitaki-Upanishath – 4
+
+31: Aksharapara-Vidhya: The Supreme Lord Sriman-Narayana as the Imperishable: ॐ ब्रह्मा देवानां प्रथमः सम्बभूव विश्वस्य कर्ता भुवनस्य गोप्ता । स ब्रह्म-विद्यां सर्व-विद्या-प्रतिष्ठाम् अथर्वाय ज्येष्ठ-पुत्राय प्राह ॥ Mundaka-Upanishath – 1.
+
+32: ISaavaasya-Vidhya: The Supreme Lord Sriman-Narayana as explained in IiSaavaasya-Upanishat - 1: ॐ ईशा वास्यम् इदꣳ सर्वं यत् किञ्च जगत्यां जगत् । तेन त्यक्तेन भुञ्जीथा मा गृधः कस्य स्विद् धनम् ॥)
 </details>

@@ -37,9 +37,28 @@ these; प्रजाः beings.Commentary If I did not engage in action; peopl
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 If I cease doing work, these worlds would be ruined, and I should be causing an admixture of castes and destroying these beings.
+
+What would happen then? It is being stated: If I cease etc. Would be ruined, would be destroyed owing to absence of work. And I should be causing an admixture of castes that would result from it. Thus I alone should be destroying, polluting, these beings.
 </details>
 
 <details><summary>Telang</summary>
 
 If I did not perform actions, these worlds would be destroyed, I should be the cause of caste interminglings; and I should be ruining these people.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+If I did not do work, these worlds would perish. I should be the cause of the admixture of races, and I should ruin these beings.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+These worlds would fall into ruin, if I did not perform action; I should be the author of confusion of castes, and should destroy these creatures,(24)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+These worlds would fall into ruin, if I did not perform action; I should be the author of confusion of castes, and should destroy these creatures. (24)
+
+** उत्सीर्देयुः** would be destroyed; **इमे** these; **लोकाः** worlds; **न** not; **कुर्या** if (I) perform; **कर्म** action; **चेत्** if; **अहं** I; **संकरस्य** of confusion; **च** and; **कर्ता** author; **स्याम्** (I) would **उपहन्याम्** (I) would slay; **इमाः** these; **प्रजाः**peoples.
 </details>

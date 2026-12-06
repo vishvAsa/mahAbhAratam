@@ -160,5 +160,27 @@ This verse is meant for summarizing the idea of the whole of this chapter:
 
 <details><summary>Mahadeva Sastri</summary>
 
-They who by the eye of wisdom perceive the distinction between Kshetra and Kshetrajña, and the dissolution of the Cause of beings,—they go to the Supreme.
+As the one sun illumines all this world, so does the embodied One, O Bhârata, illumine all bodies.
+
+Moreover,[^ms_13_34_1]
+
+[^ms_13_34_1]: The Lord proceeds to show that the Self, being the cogniser, cannot be affected by the attributes of the cognised.—A.
+
+The embodied one (Kshetrin), the Supreme Self (Paramâtman), is one and illumines all bodies, the whole material being (Kshetra), from the Avyakta (the unmanifested material cause of the universe) down to the unmoving objects, from the 'Great Elements' down to 'firmness' (xiii. 5-6).—The illustration by means of the sun serves here a double purpose with reference to the Self,—showing that, like the sun, the Self is One only in all bodies, and that like the sun, He is unsoiled.
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+(किञ्च) यथा एको रविरादित्यः कृत्स्नं संपूर्णम् इमंलोकं प्रकाशयति अवभासयति स्वसत्तामात्रेण तथा क्षेत्री आध्यासिकसंबंधेन क्षेत्रवान् आत्माकृत्स्नं सं पूर्ण क्षेत्रं महाभूतादि धृत्यन्तं (यथोक्तं पूर्वत्र) प्रकाशयति स्वसत्तामात्रेणैव अवभासयति । रविदृष्टान्तोऽत्र आत्मन उभयार्थोऽपि भवति रविवत्सर्वक्षेत्रेषु एक आत्मा अलेपश्चेति ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+ऽसूर्यो यथा सर्वलोकस्य चक्षुर्न लिप्यते चाक्षुषैर्बाह्यदोषैः । एकस्तथा सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन बाह्यःऽ इति श्रुत्यर्थप्रतिपादकोऽयं श्लोकः ।  
+अध्यायार्थं सफलमुपसंहरति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ननु-एकस्य अंतर्यामितया सर्वप्रकाशकत्वं कथं इत्यपेक्षायां सदृष्टांतमाह । यथेति । यथा यद्वत् एकः असहायः रविः सूर्यः इमं प्रमाणेन दृष्टभुतं कृत्स्नं समस्तं लोकं लोक्यत इति लोकः तं भूर्भुवःस्वरादिलोकं प्रकाशयति स्वकिरणैः प्रकाशीकरोति तथा तद्वत् । हे भारत ! क्षेत्री क्षेत्राणि नियम्यतया विद्यंते यस्य सः क्षेत्री अंतर्यामी परमात्मा कृत्स्नं समस्तं क्षेत्रं ब्रह्मादिस्तंबपर्यंतं शरीरजातं प्रकाशयति प्रकाशीकरोति प्रकाशक्षमं करोति ।
 </details>

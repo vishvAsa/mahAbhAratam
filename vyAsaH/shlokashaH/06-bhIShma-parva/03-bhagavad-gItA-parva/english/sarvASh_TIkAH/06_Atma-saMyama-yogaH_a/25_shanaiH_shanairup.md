@@ -35,4 +35,27 @@ title = "25 शनैः शनैरुपरमेद्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 One should withdraw by degrees, establishing the mind in the Self by the intellect regulated by concentration, and should not think of anything else.
+
+If the mind should waver owing to the latent impressions, of past actions, then it should be made steady by concentration (Dhāraṇā). Therefore it is being stated: One should etc. By the intellect regulated, controlled, by concentration, establishing the mind completely in the Self, i.e., making it steady in the Self alone, one should withdraw. That also by degrees, by gradual practice, and not all on a sudden. The nature of the withdrawal is being stated: He should not think of anything else. Having become one with the supreme Spirit manifesting spontaneously in the tranquil mind, one should desist even from the meditation on the Self.[^sr1] This is the sense.
+
+[^sr1]: That is, all mental waves should be avoided, and the mind made absolutely placid. Even the mental state that presents the Self as an object meditated upon and something different from the person meditating, should be avoided.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+With the intellect set in patience, with the mind fastened on the Self, let him attain quietude by degrees: let him not think of anything.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Little by little let him gain tranquillity, by means of Reason[^140]controlled by steadiness; having made the mind[^139] abide in the SELF, let him not think of anything.(25)
+
+[^140]: "Buddhi"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Little by little let him gain tranquillity by means of Reason controlled by steadiness;having made the mind abide in the SELF, let him not think of anything.(25)
+
+**शनैः** gradually; **शनैः** gradually; **उपरमेत्** let him cease (from activity); **बुद्ध्या** by the reason;**धृतिगृहीतया=धृत्या गृहीतया** by firmness, (by) seized;**आत्मसंस्थं** self-seated; मनः the mind; **कृत्वा** having made; **न**not; **किंचित्** anything; **अपि** also;**चिंतयेत्** let him think.
 </details>

@@ -128,4 +128,13 @@ Reflecting on it fully, do what you wish to do according to your alification - i
 <details><summary>Govindacharya</summary>
 
 ‘Thus is wisdom taught thee by Me,—the mystery of mysteries; reflect on it all and act as thou wilt.’
+
+Wisdom=(jñānam), wisdom that is to be indispensably acquired by the moksha-aspirant,—wisdom which is more secret than all that is secret,—wisdom concerning (1) Karma-Yoga (2) Jñāna-Yoga and (3) Bhakti-Yoga.
+
+Reflect etc=Examine them all well and then act as may harmonize with thy wish; i. e., use thy choice and elect any of them, Karma-Yoga, Jñāna-Yoga or Bhakti-Yoga.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Thus, this great Jnaana - Knowledge, the greatest mystery of all the mysteries (with regards to Jnaana, Karma and Bhakthi Yoga-s), is given to you by Me (Bhagavaan Sri-Krishna). Contemplate (comprehend, ponder over) on it completely and do whatever you want to do (you wish to fight or not to fight or to follow Jnaana or Karma or Bhakthi or SaraNaagathi Yoga).
 </details>

@@ -153,6 +153,10 @@ How;
 <details><summary>Mahadeva Sastri</summary>
 
 How much more then the holy brâhmaṇas and devoted royal saints. Having reached this transient joyless world, do thou worship Me.
+
+Holy: of pure birth. This world: the world of man, human birth[^ms_9_33_1] which is the means of attaining spiritual aspirations (purushártha), and which is very hard to attain. Moreover,
+
+[^ms_9_33_1]: As non-human bodies such as those of animals are not fit for a life of devotion to the Lord, those who have attained to human birth should lead a life of devotion to the Lord.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -175,4 +179,11 @@ How much more then the holy brâhmaṇas and devoted royal saints. Having reache
 दुर्लभ-मनुष्य-लोकस्य प्राप्तत्वात् कालान्तरे भजनीयम् इति तत्राह—अनित्यमिति ।  
 क्षण-भङ्गुरत्वात् सुखाभासमप्यसुखमिमं लोकं प्राप्य त्वया ऽहं भजनीय इति भावः ।  
 भजन-प्रकारं दर्शयन्नुपसंहरति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इति श्रीमद्भगवद्गीतासू० राजविद्याराजगुह्ययोगो नाम नवमोऽध्यायः ।  
+इत्याह । किं पुनरिति । पुण्याः पुण्यकर्माणः ब्राह्मणाः द्विजोत्तमाः तथापि एवं सत्यपि भक्ताः स्वधर्मानुष्ठानेन मद्भजकाः तथा राजर्षयः राजानश्च ते ऋषयश्च राजर्षयः सूक्ष्मार्थदर्शिनः त्वत्सदृशाः क्षत्रियवर्याः परां सर्वोत्कृष्टां गतिं मत्प्राप्तिं यांति इति किमु वक्तव्यम्? त्वमपि एवं कुरु इत्याह । हे पार्थ! त्वं इमं प्रत्यक्षं लोकं लोक्यते स्वात्मानं लोक्यते अनेनेति लोकः तं लोकं नृदेहं सर्वपुरुषार्थसाधकं प्राप्य केनापि भाग्योदयेन प्रयत्नं विना लब्ध्वा मां अंतर्यामिणं भजस्व निरंतरं सेवस्व । कथंभूतं लोकम् । अनित्यं न नित्यः अनित्यः तं अनित्यं अध्रुवं क्षणिकम् । पुनः कथंभूतं लोकम् । असुखं नास्ति सुखं यस्य सः असुखः तं असुखं सुखसहितम् ।  
+॥ नवमेऽभिभवं योगं राजगुह्याख्यमादरात् । समर्पयन् स्वभक्ताय विश्वस्मै विशदीकृतम् ।
 </details>

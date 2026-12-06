@@ -102,4 +102,21 @@ title = "43 शौर्यन् तेजो"
 <details><summary>Govindacharya</summary>
 
 ‘Bravery, fire, constancy, adroitness, and not retreating in battle, benevolence, and the nature to rule;—these are duties native to the Kshatriya.’
+
+Ṣauryam = Bravery = The intrepid plunging into conflict. Tejas = fire = The invincibility or irresistible front presented to others.
+
+Dhṛitiḥ = Constancy = The perseverent carrying through any enterprize despite difficulties or hindrances.
+
+Dākshyam = Adroitness = The ability in execution of all work.
+
+Apalāyanam = Not running away from battle, albeit one is convinced of his death.
+
+Dānam = Benevolence = The parting with one's own property for the benefit of others.
+
+Īśvarabhāva = Nature or capacity to govern others. All these are duties proper to a Kshatriya.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Heroism (fearlessness in jumping into a battle-field), invincibility (undefeated by others), steadfastness (to complete the job that is started in spite of many obstacles), adroitness (skill in executing an undertaken job) and not-running-away from a battle, generous giving for charity and maintaining lordliness (ability to govern people) are the ordained duties of those born with their inherent nature of Kshathriya-s.
 </details>

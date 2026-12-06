@@ -279,6 +279,10 @@ It has been said that 'oneself is verily one's own friend, oneself verily is one
 <details><summary>Mahadeva Sastri</summary>
 
 Let a man raise himself by himself, let him not lower himself; for, he alone is the friend of himself, he alone is the enemy of himself.
+
+Let a man lift up himself who is drowned in the ocean of samsàra, i.e., let him so train himself as to become a Yogàrùdha, let him practise and attain to Yoga. Let him not lower himself; for, he alone is the friend of himself. There is indeed no other friend that can lead to liberation from samsâra; nay, the so-called friend is only inimical to him who seeks liberation, as the former forms an object of affection, which is the cause of bondage. Hence the emphasis 'he alone is the friend of himself.' And he alone is the enemy of himself. The other enemy who is outside is made an enemy; only by himself. Hence the emphasis ‘he alone is the enemy of himself.’
+
+It has been said that “he alone is the friend of himself, he alone is the enemy of himself.” Now it may be asked, what sort of a man is the friend of himself and what sort of a man is the enemy of himself?—The answer follows:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -401,4 +405,21 @@ Let a man raise himself by himself, let him not lower himself; for, he alone is 
 तस्मात् स्वेनैव स्वात्मोद्धर्त्तव्य इत्य् अर्थः ।  
 एकस्यैवात्मनो बन्धुत्वं रिपुत्वं च मिथो-विरुद्धमित्याशङ्क्य  
 वस्तुतः एकत्वे ऽपि पराक् प्रत्यग्-भावालम्बन-कृतस्य भेदस्य सत्त्वात् बन्धुत्वं रिपुत्वं चाविरोधेनोपपन्नमित्याह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+आत्मनो रिपुः शत्रुश्रात्मैव । योज्योऽपकारी वाह्यः शत्रुः, सोऽपि आत्मप्रयुक्त एवेति युक्तमवधारणम् आत्मैव रिपुरात्मन इति ।” इति भाष्यम् ।  
+अवतरणम्-सर्वेषां योगारूढानां मध्ये विशिष्टमाह- सुहृदिति । व्याख्या-सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु- सुहृत् प्रत्युपकारम् अनपेक्ष्य उपकर्ता । मित्रं स्नेहवान् । अरिः शत्रुः । उदासीनः यो न कस्यचित्पक्षं भजते सः । मध्यस्थो यो विरुद्धयोर्द्वयोर्हितैषी विद्यते सः । द्वेष्यः अप्रियः, बन्धुः सम्बन्धी । एतेषु (तथा) साधुषु शास्त्रानुवर्तिषु अपि च पापेषु प्रतिषिद्धकारिषु (सर्वेषु एतेषु) समबुद्धिस्तुल्यबुद्धिः ऽकः किंकर्माऽ इत्यव्यापृतबुद्धिर्योगारूढः, विशिष्यते योगारूढानां सर्वेषां मध्ये अत्युत्तम इत्यर्थः । ऽविमुच्यते इति वा पाठान्तरम्ऽ इति भाष्यम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+आत्मना मनसा आत्मानं जीवमुद्धरेदिति प्रथमं संबन्धः । कः पुनरात्मनोऽनर्थः प्राप्तो यतः स उद्धर्तव्य इत्याशङ्क्य उद्धरेदिति-पदसूचितमनर्थं दर्शयितुमाह— नात्मानमवसादयेत् । संसारसागर-पतितमात्मानमधोऽधः पातनेन न विनाशयेदित्यर्थः । तर्हि तत्र मनः किं करिष्यतीत्यत्राह— आत्मैव ह्यात्मनो बन्धुः । हि यस्मान्मन एव जीवस्य हितकारी बन्धुः । न ह्यन्यः कश्चिद्बन्धुः संसारमुक्तये भवति; लौकिकस्य बन्धोरपि स्नेहानुबन्धेन बन्धहेतुत्वात् । अतो मन एव जीवस्य योगारूढत्वसंपादनेन तारकमिति भावः । नन्वेवं तर्हि तारकं मनः सर्वेषामप्यस्त्वेति सर्वेऽपि संसारात्किमिति नोत्तरेयुः ? तत्राह— आत्मैव रिपुरात्मनः । न सर्वमपि मनः सर्वस्य मित्रम्; किं तु कस्यचित्किंचिन्मित्रं कस्यचित्किंचिदमित्रम् । अतो न सर्वेषामप्युत्तरणमित्यर्थः । बाह्यस्यापि रिपोरात्मप्रयुक्तत्वादात्मैव रिपुरित्यवधारणम्, जितमनसो बहिःशत्रुप्रसक्तेरभावादिति ध्येयम् ।  
+कीदृशं मनस्तावदात्मनो मित्रं कीदृशं वाऽमित्रम् ? तत्राह—
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+यदैवं योगारूढस्तदाऽऽत्माऽऽत्मनोद्धृतो भवति संसारादनर्थप्रदादयम्- उद्धरेदिति । उद्धरेत्संसारसागरे निमग्नमात्मानमात्मना तत ऊर्ध्वं हरेद्योगारूढतामापादयेदित्यर्थः । नाऽऽत्मानमवसादयेन्नाधो नयेत् । आत्मैव हि यस्मादात्मनो बन्धुः संसारमुक्तये भवति । बन्धुरपि तावन्मोक्षं प्रति प्रतिकूल एव, स्नेहनिबन्धनायतनत्वात् । तस्माद्युक्तमवधारणमात्मैव ह्यात्मनो बन्धुरिति । आत्मैव रिपुः शत्रुर्योऽन्योऽपकारी बाह्यः शत्रुः सोऽप्यात्मनि युक्त एवेति युक्तमवधारणमात्मैव रिपुरात्मन इत्युक्तम् ।
 </details>

@@ -93,6 +93,10 @@ If it is said, 'How could dishonour accrue to me, who am a hero, but have withdr
 <details><summary>Govindacharya</summary>
 
 'Besides, people (the world) will be narrating of thy eternal disgrace; but disgrace to a man of honor is worse than death.'
+
+Not only are loss of happiness and fame entailed, but the world at large—both men competent to judge, and those incompetent—will speak of thy disgrace, eternally; that is, at all times and in all places, will they talk thus:—'Pārtha beat a retreat when war commenced.' If thou sayst, 'what matters that'?, then, understand, that to one like thy noble self, inbued with such virtues as heroism, puissance, redoubtable courage, &c., the contrary behaviour (of beating retreat), bringing thee bad reputation, is worse than death. Than acquiring ill-fame of this kind, death for thee is much better!
+
+If thou shouldst question how ignominy could attach itself to one who is a hero (like thee), and whose retirement from conflict is only prompted by motives of friendship and compassion for relatives, then know that :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -260,4 +264,11 @@ get सद्गति but will be lying in अधमलोकs only. While deat
 as this will immediately get one स्वर्गलोक.  
 
 Page 22 of 57
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Even the ordinary people will speak in a very negative way about you all the time, and for you (Arjuna) who is accustomed to being so well-respected (by all your peers), dishonor is worse than death.
+
+(There were some people who talked bad about Lord Sri-Rama and Bhagavaan Sri-Krishna in the past and they will not stop talking bad about Arjuna, because that is how some people are and that is all what some people can do – talk bad about others. When people talked bad about our Supreme Lord Sriman-Narayana’s Incarnations like Sri-Raama and Sri-Krishna, will they not talk bad about Arjuna. All such people will never realize that Arjuna was overwhelmed with compassion and that he is not a coward. They will simply conclude that Arjuna ran away from the battle-field, out of fear and unable to face Bhiishma, DhroNa and KarNa in the final Kurukshethra battle).
 </details>

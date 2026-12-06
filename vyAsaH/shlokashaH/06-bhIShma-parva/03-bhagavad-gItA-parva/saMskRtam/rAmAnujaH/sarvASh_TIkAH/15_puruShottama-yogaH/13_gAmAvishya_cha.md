@@ -65,6 +65,10 @@ Likewise, becoming the Soma consisting of the juice of the nectar, I nourish all
 12½. 'Interpenetrating the earth, do I, by My vigour, support creatures (thereon).'
 
 'And becoming the juicy moon, I do nourish all the plants.'
+
+Gā=earth; Ojas=vigour or energy irresistible. Entering into the earth, I support all creatures thereon by My vigour.
+
+Similarly, I become the moon full of the essence (rasa) of ambrosia, and nourish the growth of plants.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -214,4 +218,9 @@ Shruti says, येन द्यौरुग्रा पृथिवी च द
 रसात्मक: - The form of Soma is qualified by being रसात्मक. The meaning is रसै: पुष्णामि – I nourish  
 
 them with nectarine essence. And having Moon as my body, I am only responsible for the growth of plants, trees etc is the bhaava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I (Bhagavaan Sri-Krishna) enter the Earth and uphold all beings (chara-and-achara - moving and non-moving beings – humans, animals, plants and trees) by My Divine Power. In the form of Moon, I am the one who will nourish all herbs and plants making them juicy (with their respective nourishing qualities, in the form of food).
 </details>

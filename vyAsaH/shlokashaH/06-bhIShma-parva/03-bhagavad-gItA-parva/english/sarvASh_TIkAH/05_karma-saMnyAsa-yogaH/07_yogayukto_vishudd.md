@@ -35,9 +35,33 @@ title = "07 योगयुक्तो विशुद्धात्मा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who is devoted to (selfless) action (Yoga) and pure in mind, whose body and senses are under control, and whose Self has become the Self of all, is not touched even though he may be performing work.
+
+Though through the way of (selfless) action etc. Brahman may have been attained, still work done after that might ineed lead to bondage? Apprehending such a doubt, the text says: He who etc. He who is devoted to (selfless) action, and hence who is pure in self or mind, and consequently whose body is under control, and therefore whose senses too are under control, and thus whose Self has become the Self of all—such a person, even though he may be performing work, as an example to others, or just natural work, is not touched, is not bound by it.
 </details>
 
 <details><summary>Telang</summary>
 
 He who is possessed of devotion, whose self is pure, who has restrained his self, and who has controlled his senses, and who identifies his self with every being, is not tainted though he performs (actions).
+</details>
+
+<details><summary>Ganguli</summary>
+
+He who is engaged in devotion (by action) and is of pure soul, who hath conquered his body and subdued his senses, and who indentifieth himself with all creatures, is not fettered though performing (action).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+With the mind purified by devotion to performance of action, and the body conquered, and senses subdued, one who realises one's Self, as the Self in all beings, though acting, is not tainted.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who is harmonised by yoga, the self puri-fied, SELF-ruled, the senses subdued, whose SELF is the SELF of all beings, although acting he is not affected.(7)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who is harmonised by yoga, the self purified, SELF-ruled, the senses subdued, whose SELF is the SELF of all beings, although acting he is not affected. (7)
+
+**योगयुक्तः** yoga-united; **विशुद्धात्मा = विशुद्धःआत्मा यस्य सः** pure, self, whom, he; **जितेन्द्रियः = जितानि इंद्रियाणि येन सः** conquered, senses, by whom, he; **सर्वभूतात्मभूतात्मा = सर्वेषाम् भूतानाम् आत्मा भूतः आत्मा यस्य सः** of all, (of) beings, the Self, become, the Selt, whose, be; **कुर्वन्** acting; **अपि** even**; न** not;' **लिप्यते** is affected.
 </details>

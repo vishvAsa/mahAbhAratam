@@ -104,7 +104,21 @@ This statement may be estioned in the following manner: 'Agnihotra, the full moo
 
 <details><summary>Govindacharya</summary>
 
-'Verily, for on vested in a body, to desert work wholesale, is not feasible; but he is called the Renouncer who resigns the fruit of work.'footnote{The gist of all these verses is contained in XVIII-66 which with Commentary should be studied.}
+'Verily, for on vested in a body, to desert work wholesale, is not feasible; but he is called the Renouncer who resigns the fruit of work.'[^gov_v_18_11_1]
+
+[^gov_v_18_11_1]: The gist of all these verses is contained in XVIII-66 which with Commentary should be studied.
+
+It is notable that for him, who is in a body confined, to entirely give up work is beyond possibility, for such work (at least) as that of having to provide oneself with food and drink required to maintain the body, and other acts cognate, are not evitable. Hence, the observance of the Mahāyajñas etc., becomes unavoidable. Hence, he who resigns the fruit of works such as the Mahāyajñas, is called the (true) Renouncer (tyāgi), and this is the Renunciation referred to in such Śrutis as:
+
+‘Some by Renunciation obtain immortality.’[^gov_18_11_1] Renouncer of fruit of work is to imply all the three kinds of Renunciation, viz., (1) of fruit, (2) of authorship, and of (3) attachment, alluded to in:
+
+[^gov_18_11_1]: Mahā-Nārāyaṇa: Up°: 12; Tait: Nārā: Up°: VI-10-21: ‘Tyāgen-aike amṛitatvam ānaṣuḥ’.
+
+‘Has been explained as of three kinds’ (Gī: XVIII-4).
+
+But, one may argue thus:—Are not all acts such as Agnihotra, Darṣa-pūrṇamāsa, Jyotishtoma etc., and the Mahāyajñas, decreed by the Ṣastras, in connection always with appropriate fruits such as Svarga etc., to be achieved therefrom? Are not, even for the performance of nitya and naimittika acts, such incentives are held as: ‘For Householders, Prājāpatya (-ceremony) etc.’[^gov_18_11_2] implying fruits therefor? Hence it would clearly seem that between acts prescribed by Ṣāstras and appropriate fruits, therefor, there is inseparable relation, inasmuch as every act must have its fruit, as a seed sown (into the ground) must grow into a fruit (ultimately). Hence fruit, either desirable or undesirable, is inevitable, albeit one may perform the act with no motive for fruit. Such fruit then would necessarily be inimical to Moksha and hence no Moksha-aspirant ought to perform any work. Answers (to this objection) are now given:
+
+[^gov_18_11_2]: Vish: Pur: I-6-38: ‘prājāpatyam &c.,’
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -364,4 +378,11 @@ Mimamsakas say nitya naimittika karmas help one to get rid of prarabdha karmas. 
 not get moksha they say. नाभुक्तं क्षीयते कर्म they say.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“For anyone who is confined to a body, it is practically impossible to abandon (relinquish) all actions completely. Therefore, that person who renounces the fruits of all the karmas (actions), is the real thyaagi (one who had really relinquished).
+
+(the quotation from Mahaa-NaaraayaNa-Upanishat is significant here, as stated in 8-14 that only through relinquishment, a person attains immortality:“ … न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वम् आनशुः …“).
 </details>

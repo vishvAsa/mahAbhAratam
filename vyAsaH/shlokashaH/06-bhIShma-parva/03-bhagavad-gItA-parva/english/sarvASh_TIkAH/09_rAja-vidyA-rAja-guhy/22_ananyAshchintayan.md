@@ -35,9 +35,30 @@ title = "22 अनन्याश्चिन्तयन्तो माम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Those persons, who think of nothing else and worship Me through meditation—the accession to and the maintenance of the welfare of such ever devout persons I look after.
+
+But My devotees become blessed by My grace. This is being stated: Those persons, etc. Those persons, who think of nothing else, who have no other object of desire than Myself—and worship Me through meditation, the accession to and maintenance of the welfare, the attainment of wealth, etc., and its protection when attained, as also final Liberation, of such ever devout persons, persons who are always exclusively devoted to Me, I Myself look after, see that they get unasked.
 </details>
 
 <details><summary>Telang</summary>
 
 To those men who worship me, meditating on me and on no one else, and who are constantly devoted, I give new gifts and preserve what is acquired by them.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Persons who, meditating on Me as non-separate, worship Me in all beings, to them thus ever jealously engaged, I carry what they lack and preserve what they already have.
+
+> *Note:* Ananyâh—as non-separate, i.e., looking upon the Supreme Being as not separate from their own self. Or Ananyâh may mean, without any other (thought). Then the translation of the Sloka should be—persons who worship Me in all beings, never harbouring any other thought, to them &c.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+To those men who worship Me alone thinking of no other, to those ever harmonious, I bring full security.(22)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+To those men who worship Me alone, thinking of no other, to those, ever harmonious, I bring full security. (22)
+
+**अनन्याः** without-others; **चिंतयंतः** thinking; **मां** me; **ये** who; **जनाः** men; **पर्युपासते** worship; **तेषाम्** of them; **नित्याभियुक्तानाम्** of the ever-balanced; **योगक्षेमं** security; **वहामि** bring; **अहं** I.
 </details>

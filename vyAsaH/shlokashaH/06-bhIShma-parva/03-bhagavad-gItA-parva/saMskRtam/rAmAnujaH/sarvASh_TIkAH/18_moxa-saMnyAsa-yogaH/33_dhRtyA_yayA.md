@@ -71,6 +71,10 @@ The meaning is that the Dhrti or fortitude by means of which one sustains the ac
 <details><summary>Govindacharya</summary>
 
 'That is Sātvikā-Purpose, Pārtha!,—that of unerring Yoga,—by which the energies of mind prāṇa and the senses are sustained.'
+
+'That Purpose of unerring Yoga (concentratedness), by the strength of which a person sustains all the energies of manas (mind), prāṇa (vitality), and the senses,' is the paraphrase. Yoga = The meditation on Bhagavān, which is the Means for release (moksha). This Yoga is the only efficacious one and should be done with singleness of purpose: (the efficacy consisting in the effecting of the highest beatific bliss for man, and singleness consisting in the discarding of all other fruits antagonistic to moksha, vide., Tātparya-chandrika).
+
+Now, the mind, the vitality (or the organic life of the body), the senses and all acts of a person, to, as means, be made to be engrossed in the achievement of such a Yoga, is the Sātvika-Purpose or Will.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -263,4 +267,11 @@ whatever is started.
 So the steadfastness which one has controlling the mind, senses etc to engage in yoga till the final goal is achieved is saatvika dhruti.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna) That persisting perseverance (DhRuthi, firmness) is Saathvik in nature, which maintains an unswerving activity of the mind, the vital forces (PraaNa) and the sense-organs, through a pure uncontaminated Yoga, like a Pathivratha.
+
+(Yoga is worship and that worship of the Supreme Lord Sriman-Narayana, who is also known as Bhagavaan Sri-Krishna, should be exclusive, not contaminated with any kind of vyabhichaaram in that Yoga. Then only that Yoga will become the means of attaining Punaraavruththi-Rahitha-SaaSwatha-Sri-VaikunTa-Praapthi. This is the Third time Bhagavaan Sri-Krishna is using the word vyabhichaaram in our holiest of the holiest Scripture – Bhagavad-Gita, the First time in 13-10, the Second time in 14-26 and the Third time now, in 18-33. We have taken Millions of births and failed to attain Salvation and that-is-why we are still here on this planet Earth, in this Material world, in this present human body. May we all be fortunate to make this life as our last life. We all can practice that kind of Pathivrathaa-Bhakthi, as told repeatedly by Bhagavaan Sri-Krishna, and attain the Lotus Feet of our Divine Parents - SriMahaa-Lakshmi and Lord Sriman-NaaraayaNa in Sri-VaikunTam, at the end of this life and never be born again. Let us practice Pathivrathaa-Bhakthi of the Gopika-s and our Salvation is guaranteed).
 </details>

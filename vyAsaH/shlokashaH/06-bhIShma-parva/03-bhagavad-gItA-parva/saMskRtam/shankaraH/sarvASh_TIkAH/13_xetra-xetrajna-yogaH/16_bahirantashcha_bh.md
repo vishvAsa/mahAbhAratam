@@ -389,7 +389,17 @@ It is durastham, far away, since, to the unenlightened, It is unattainable even 
 
 <details><summary>Mahadeva Sastri</summary>
 
-And undivided, yet remaining divided as it were in beings; supporter of beings, too, is That, the Knowable; devouring, yet generating.
+Without and within (all) beings; the unmoving as also the moving. Because subtle, That is incomprehensible; and near and far away is That.
+
+Though It is so, yet It supports all. Indeed, everything is based on the 'sat,' the Existent; for everywhere the idea of 'sat' is present. Not even the mirage and the like exist without a basis. Hence it is said that It supports all.
+
+There is this yet another gate to a knowledge of the existence of the Knowable: Though devoid of the guṇas,—Sattva, Rajas, and Tamas—yet ' the Knowable is the enjoyer, the perceiver, of the guṇas which, assuming the forms of sound and other (objects of sense), transform themselves into pleasure, pain and delusion.
+
+Moreover,
+
+Without: What lies outside the body which is inclusive of the skin and which is regarded through ignorance as one's own self. And 'within' refers to the Inner Self, Pratyagâtman, lying inside the body.—The statement that It is 'without and within' may imply Its absence in the middle.[^ms_13_16_1] To prevent this implication, the Lord says that It is 'the unmoving as also the moving.' It is Brahman, the Knowable, that appears as the bodies, moving and unmoving, just as a rope appears as a snake.
+
+[^ms_13_16_1]: i. e. in the body which intervenes between the Pratyagâtman and external objects.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -465,4 +475,15 @@ And undivided, yet remaining divided as it were in beings; supporter of beings, 
 तद् अन्तर् अस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः३ ॥ ऽ  
 इति श्रुतेः ।  
 सर्व-विलक्षणत्वेन ज्ञेयतासिद्धयै हेत्वन्तरमाह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+चराचराणां भूतानां बहिरन्तश्च तदेव सुवर्णमिव कटकमुकुटादीनाम् । तथा चरमचरं च सर्वं जगत्तदेव नान्यत्, कारणातिरेकेण कार्यस्यासत्त्वात् । एवमपि सूक्ष्मत्वाद्दूरादिहीनत्वात्तदविज्ञेयम् इदं तदिति विस्पष्टज्ञानार्हं न भवति । अत एव अविदुषां योजनलक्षकोट्यन्तरितमिव दूरस्थं च, विदुषां पुनः स्वात्मत्वादन्तिके च तत् नित्यसंनिहितम् । तथा च मन्त्रः—ऽतदेजति तन्नैजति तद्दूरे तदु अन्तिके । तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतःऽ इति ।  
+ननु प्रतिदेहं भिन्नत्वेनोपलभ्यमानस्य क्षेत्रज्ञस्य कथं सर्वात्मकत्वमित्याशङ्क्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+बहिरंतरिति । किंच कीदृशं तत् ज्ञेयं भूतानां चराचराणां अंतः चेत्यपरं बहिः सत्तास्फुरणरूपेण वर्त्तमानं भूतसृष्टेः पूर्वं कारणरूपेण भूतेषु अवस्थानं अंतःशब्देन गृह्यते । सृष्टेः ऊर्ध्वं कार्यरूपेणैव भूतेषु अवस्थानं बहिःशब्देन गृह्यते । एवं च सति ज्ञेयव्यतिरिक्तं किमपि नास्तीति ध्वनितम् । किंच अचरं चरं न भवति तत् अचरं स्थावरजातं चरं चरति तत् चरं जंगमजातं तदपि सर्वं ज्ञेयम् । सूक्ष्मत्वात् सूक्ष्मस्य भावः सूक्ष्मत्वं तस्मात् सर्वांतरत्वात् कारणत्वात् व्यापकत्वात् तत् ज्ञेयम् । अविज्ञेयं विशेषेण ज्ञेयं न भवति तत् अविज्ञेयम् । तस्मात् बहिर्दृष्टीनां ज्ञातुमयोग्यमित्यर्थः । देहात्मबुद्धीनां दूरस्थं दूरे तिष्ठति तत् दूरस्थं योजनलक्षां-
 </details>

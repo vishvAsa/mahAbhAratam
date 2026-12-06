@@ -69,5 +69,18 @@ It has been told before that everything originates from Me and all this is perva
 
 <details><summary>Govindacharya</summary>
 
-'Whence all beings evolve,footnote{'Activity' may also be used to translate pravṛitti or 'Potecy' mean-sing 'power for action' as contrasted with latency,} by Whom all this is pervaded, Him doth man, worshipping by his acts, attain.'
+'Whence all beings evolve,[^gov_v_18_46_1] by Whom all this is pervaded, Him doth man, worshipping by his acts, attain.'
+
+[^gov_v_18_46_1]: 'Activity' may also be used to translate pravṛitti or 'Potecy' mean-sing 'power for action' as contrasted with latency,
+
+Every man devoted to his own duty obtains Samsiddhi=Paramapada=The final State of Perfection. How a man wins Paramapada, listen :
+
+Man attains perfection, i.e., attains Myself by My grace granted, when he worships Me as the Inner Soul abiding in Indra etc.,—Me, from whom all beings originate, move etc., and by Whom all this is pervaded. That everything originates from Me alone, and that by Me is all pervaded, has already been declared in such Stanzas as: 'I am the Origin as well as the End of all the Kosmos': (Gī: VII-6); 'There is naught else higher than I, Dha-nañjaya!' (Gī: VII-7); 'By Me is all this Kosmos filled—by My subtle form': (Gī: IX-4); 'By Me the Supervisor, matter begets all mutables and immutables' (Gī: IX-10); 'I am the Source of all, from Me all operates': (Gī: X-8), and so on.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“By worshipping (absolutely Surrendering to) Bhagavaan Sri-Krishna, from whom all these activities of all beings arise and by whom all these worlds are pervaded, while discharging their assigned duties, all beings (both the Chethana-s and Achethanaas – Sentient and Non-Sentient – Souls and PrakRuthi) will attain perfection.
+
+(This verse can be better understood, if we contemplate on a few of the other teachings of Bhagavaan Sri-Krishna, in Bhagavad-Gita: In 7-6, Bhagavaan Sri-Krishna said that He is the Creator and Annihilator of all Universes: “अहं कृत्स्नस्य जगतः प्रभवः प्रलयस् तथा ॥“, and in 7-7, Bhagavaan Sri Krishna Said that there is none superior to Himself: “मत्तः परतरं नान्यत् किञ्चिद् अस्ति धनञ्जय ।“; and in 9-4 Bhagavaan Sri Krishna Said that this entire Universe is pervaded by Him in an unmanifest form: “मया ततम् इदं सर्वं जगद् अव्यक्त-मूर्तिना ।“; and in 9-10 Bhagavaan Sri-Krishna Said that under His Authority, this PrakRuthi gives birth to all moving and non-moving entities: “मयाध्यक्षेण प्रकृतिः सूयते स-चराचरम् ।“; and also in 10-8, Bhagavaan Sri Krishna said that He is the Origin of all Beings and everything proceeds from Him only: “अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते ।“. Many SRuthi-s and SmRuthi-s also talk of the same – in Subaala-Upanishat text – 2 and 7 as: “… भूतादिर् महति विलीयते महान् अव्यक्ते विलीयते ऽव्यक्तम् अक्षरे विलीयते अक्षरं तमसि विलीयते तमः परे देव एकी-भवति …“ and “.. स एष सर्व-भूतान्तरात्मापहत-पाप्मा दिव्यो देव एको नारायणः ॥.. “)
 </details>

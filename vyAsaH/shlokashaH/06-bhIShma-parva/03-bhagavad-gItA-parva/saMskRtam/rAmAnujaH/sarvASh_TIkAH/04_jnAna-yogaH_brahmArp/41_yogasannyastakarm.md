@@ -49,7 +49,17 @@ The countless ancient Karmas which constitute the cause of bondage, do not bind 
 
 <details><summary>Govindacharya</summary>
 
-'No deeds bind him, Dhanañjayafootnote{Arjuna, (see note, 2, p. 70).}!, whose works are yoga-dedicated, whose doubts are wisdom-cut, whose mind is firmly-fixt'
+'No deeds bind him, Dhanañjaya[^gov_v_4_41_1]!, whose works are yoga-dedicated, whose doubts are wisdom-cut, whose mind is firmly-fixt'
+
+[^gov_v_4_41_1]: Arjuna, (see note, 2, p. 70).
+
+'Work, yoga-dedicated (yoga-sanyasta-karma)': yoga is karma-yoga, or the Mode of performing works in the manner inculcated (above). Dedication or resignation means: that work is performed from the stand-point of wisdom. (When so performed the binding power of work becomes nullified).
+
+Also in the manner inculcated, doubts concerning ātma are dispelled by ātma-wisdom.
+
+Ātmavantam = manasvinam (self-contained) or he whose mind is untrammelled or unassailed by any doubts, or whose mind has attained to a state of unshakable certitude as regards ātma,—from the teaching received.
+
+No string of endless deeds, done by him, can ever bind such a person.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -146,4 +156,11 @@ has to perform karmas which does not bind one to samsara and one has to acquire 
 liberates – तत् कर्म यत् न बन्धाय सा विद्या या विमुक्तये. In the primary sense karma and vidya are giving  
 
 these meanings.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Dhananjaya! (Arjuna, who conquered all the wealth) Actions do not bind that person to Samsaara, whose doubts are all dispelled through Jnaana and who renounced all actions (Karma-Phalam) through the practice of true Karma-Yoga, and such a person will have a steadfast mind.
+
+(It is the Sanchitha-Karma, accumulated over the past Billions of lives, that binds all of us to this Samsaara. That person who renounces the Karma-Phalam, through the perfect practice of Karma-Yoga, is not bound by all actions done now and the past Karma-Phalam can also be wiped out by doing SaraNaagathi through an Aachaarya).
 </details>

@@ -43,7 +43,11 @@ Here the term Yogin connotes one associated with good actions.
 
 <details><summary>Govindacharya</summary>
 
-'Smoke, night and similarly the dark fortnight, and the six months of the south (solstitial) declination ;—there, attaining to Lunar light, the yogī returns.'footnote{This is called the Dhūm-ādi Mārga or Pitṛi-yāna.}
+'Smoke, night and similarly the dark fortnight, and the six months of the south (solstitial) declination ;—there, attaining to Lunar light, the yogī returns.'[^gov_v_8_25_1]
+
+[^gov_v_8_25_1]: This is called the Dhūm-ādi Mārga or Pitṛi-yāna.
+
+This indicates the Path of smoke etc., on which lies the Pitṛi-loka etc., (or the realms of the Manes). The term yogī here is used to denote the man of good deeds.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -118,4 +122,13 @@ this is told in shruti as अथ य इमे ग्रामे इष्ट�
 आकाशात् चन्द्रमसमेव सोमोराजा तद्देवानामन्नं तं देवा भक्षयन्ति (छा. 5-10-3,4).  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”Those Yogi-s who take another path will reach the light of the Moon and will return (to take another Birth) when they take the path of smoke, during the night time, during the dark fortnight (the 15 days after full-moon and until the new-moon) and within the six months of the Southern course of Sun (DhakshiNayana - about July 14th to Jan 13th ).
+
+(those persons who did the Punya-karma-s - meritorious deeds, looking for the fruits of their positive actions, will reach the Swarga-Loka, follow the path guided by the presiding deities of smoke, night, dark fortnight and the Southern Solstice, pass through the PithRu-Loka and the Swarga-loka and will Return to take rebirths, as given in Chandhogya-Upanishat 5-10-3
+
+“.. धूमम् अभिसम्भवन्ति धूमाद् रात्रिꣳ रात्रेर् अपर-पक्षम् अपर-पक्षाद् यान् षड् दक्षिणैति मासाꣳस् तान् नैते संवत्सरम् अभिप्राप्नुवन्ति ॥“ ५.१०.३॥).
 </details>

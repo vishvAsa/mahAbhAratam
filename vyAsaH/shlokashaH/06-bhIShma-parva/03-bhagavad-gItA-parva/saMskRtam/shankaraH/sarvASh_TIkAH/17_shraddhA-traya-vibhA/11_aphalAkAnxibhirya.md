@@ -72,6 +72,10 @@ title = "11 अफलाकाङ्क्षिभिर्यज्ञो"
 <details><summary>Mahadeva Sastri</summary>
 
 That worship is Sâttvic which is offered by men desiring no fruit, as enjoined in the Law, with a fixed resolve in the mind that they should merely worship.
+
+Now the three sorts of worship will be described:
+
+That they should merely worship : that their duty lies in the mere performance of the worship itself, that no personal end has to be achieved by that means.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -87,4 +91,15 @@ That worship is Sâttvic which is offered by men desiring no fruit, as enjoined 
 यष्टव्यम् एवेति मनः समाधाय विधिना ऽऽवश्यकतया दृष्टो विहितो यो यज्ञः इज्यते अनुष्ठीयते  
 स सात्त्विको यज्ञः चित्त-शुद्धि-हेतुत्वात् ।  
 सात्त्विक-यज्ञम् उक्त्वा राजस-यज्ञं दर्शयति—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यज्ञो द्विविधः काम्यो नित्यश्चेति । तत्र फलसंयोगेन चोदितः काम्यः ; स तु सर्वाङ्गोपसंहारेण मुख्यकल्पेनैवानुष्ठेयः । फलसंयोगं विना जीवनादिनिमित्तसंयोगेन चोदितः सर्वाङ्गोपसंहारासंभवे प्रतिनिध्यादयुपादानेनामुख्यकल्पेनाप्यनुष्ठेयो नित्यः । तत्र सर्वाङ्गोपसंहारासंभवेऽपि प्रतिनिधिमुपादायावश्यं यष्टव्यमेव, प्रत्यवायपरिहारायावश्यजीवनादिनिमित्तेन चोदितत्वादिति शास्त्रमर्यादा । तदनेन निश्चयेन मनः समाधायैकाग्रं कृत्वा अफलाकाङ्क्षिभिरीश्वरैकाराधनबुद्ध्या विधिदृष्टो यथाशास्त्रं निश्चितो यो यज्ञ इज्यतेऽनुष्ठीयते, स सात्त्विको यज्ञः ।  
+अभिसंधाय तु फलं दम्भार्थमपि चैव यत् । इज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम् ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+अफलेति । यष्टव्यमेवेति मनः कृत्वा यज्ञः सात्त्विकः ।
 </details>

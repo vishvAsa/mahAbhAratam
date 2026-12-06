@@ -120,7 +120,15 @@ Arjuna, thus taught, estions about the nature of 'firm wisdom' which constitutes
 
 <details><summary>Govindacharya</summary>
 
-'When thy reason (or will), enlightened by thy hearing (us), can unshakably be rested in thy mind, then shalt thou attain to 'yoga.'footnote{This verse is aphoristic of all the Yoga philosophy. See Introduction.}
+'When thy reason (or will), enlightened by thy hearing (us), can unshakably be rested in thy mind, then shalt thou attain to 'yoga.'[^gov_v_2_53_1]
+
+[^gov_v_2_53_1]: This verse is aphoristic of all the Yoga philosophy. See Introduction.
+
+Śruti=Śravaṇam=hearing. From thy hearing (or instruction) from us, thy reason is greatly cultured, i.e., it begins to reflect on the peerless, eternal and exceedingly subtle category (the ātmā). When this reason, intelligence (or wisdom), which by nature is steadfast and uniform, can firmly be planted in the mind,—made pure by the practice of unselfish work,—then shalt thou achieve 'yoga' or ātmā-illumination.
+
+The purport, so far, is this:—That practice of works Karma-yoga), preceded by a knowledge of ātmā as gathered from Ṣāstra, developes a certain illumination or consciousness called 'sthita-prajñatā'. And this 'sthita-prajñatā or the sustained effort of consciousness will result in 'yoga' i.e., Ātmā-illumination (or ātmā-consciousness).
+
+So lectured, Pārtha asks to be enlightened as to the nature of this 'sthita-prajñatā'—culture of concentrated will (or will-power)—conducive to 'yoga' or ātmā-cognition; 'sthita-prajñatā,' achievable by Karma-Yoga of the form of non-attachment (described in verses, ante). Arjuna questinos:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -351,4 +359,9 @@ The आत्मज्ञान first can be had only from शास्त्र
 नित्य: शाश्वतोयं पुराण: - all these were told – only through the shastra this  
 
 atma jnaana can be had. There is no other way. Just knowing atman exists is not sufficient, atma’s svarupa has to be know well from shastra. Then with that buddhi karmayoga has to be done and then mind gets rid of the impurities of the nature of moha and it becomes pure. Page 6 of 33 [[P7]] Then continuous remembrance will be possible. Then finally atmasaakshaatkaara will happen.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“When you (Arjuna) are enlightened and unwavering by listening to My (Bhagavaan Sri-Krishna’s) teachings, and become firm and unshakable, then you (Arjuna) will be able to attain perfection in Yoga (will come to the realization that the Soul is eternally subservient – Sesha, to the Supreme Lord Sriman-Narayana – Seshi, Ubhaya-Vibhuuthi-NaaTha - the Master of both Liilaa-Vibhuuthi and Nithya-Vibhuuthi – all these material worlds in PrakRuthi and the Eternal World called Sri-VaikunTam).
 </details>

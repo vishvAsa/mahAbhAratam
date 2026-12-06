@@ -67,6 +67,8 @@ But he becomes blessed by the experience and gets immersed in the bliss of the s
 <details><summary>Govindacharya</summary>
 
 That man is fit (yuktaḥ), and is happy, who, even here, before deliverance from body, is able to resist the violence born of lust and anger.’
+
+‘Even here before separation from body’ : means even during the prosecution of the Means of Salvation (i.e., during practice of yoga while yet in body). Whoso, even then, is able, from the grateful experiences he may have of ātma, to oppose the on-rush of desires and passions, he is said to be yukta=harmonized, or he who is fit to pursue yoga. And finds his sole bliss in ātma-experience after departing from the body.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -167,4 +169,11 @@ equanimity of mind and so becomes eligible for vision of Self. Page 52 of 63
 [[P53]] स एव शरीरविमोक्षोत्तरकालम् आत्मानुभवैक सुखः संपत्स्यते – The implication of प्राक्शरीरविमोक्षणात् is that the  
 fruits are obtained only after the fall of the body. What was told as सुखमक्षयमश्नुते in the 21st sloka  
 is told here as स: सुखी नर:. Bhashya is आत्मानुभवैक सुखः संपत्स्यते.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That devotee is a real Yogi who can control the cravings due to desire and anger, well before shedding off this physical body (while he is still alive), and fit for Self-realization (and Bhagavaan realization also) and will attain eternal happiness (in Sri-VaikunTam).
+
+(A devotee will enjoy the unlimited Brahma-anubhavam, after the present karma-anubhava-body falls down, at the expiration of all PraarabDha-Karma. Bhagavaan Sri-Krishna is saying that the term Jiivan-mukthi is not tenable. A saaDhaka can only aspire for the sThitha-Prajna state of steady wisdom while the Soul is still with the body and some philosophers may like to call that state of sThitha-Prajnathvam as jiivan-mukthi. The real Brahma-anubhavam – Divine-Bliss, is possible only in Sri-VaikunTam, after the Soul leaves this body at the expiration of all PraarabDha-Karma).
 </details>

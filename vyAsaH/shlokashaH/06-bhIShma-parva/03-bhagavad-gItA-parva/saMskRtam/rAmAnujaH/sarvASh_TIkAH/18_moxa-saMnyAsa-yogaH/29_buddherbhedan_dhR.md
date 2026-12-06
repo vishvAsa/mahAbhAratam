@@ -72,6 +72,14 @@ Of these two, hear now the threefold division according to Sattva and other Guna
 <details><summary>Govindacharya</summary>
 
 'Listen Dhanañjaya ! to the distinction of Reason and Purpose made threefold by the Guṇas;—completely and severally to be described.'
+
+Thus has the threefold character been described of the (1) Knowledge of work to be done, (2) Act that is to be done etc., (3) the Actor of the work (vide., Stanza 19 ante). And now the threefold character of Reason (buddhi) and Purpose (dhṛiti), the essentials for determining all truth and all aim, is described :
+
+Reason (buddhi)=the ratiocinative faculty, or the intelligence which wisely determines.
+
+Purpose (dhṛiti)=The resolve, steadfastness or courage to stand any trial which may attend the prosecution of a work undertaken :
+
+Hear the threefold distinctions of these rendered so by the Guṇas:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -299,4 +307,9 @@ Sloka has – अशेषेण शृणु – means listen to it without any
 and others just like worldly wealth etc.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Dhanamjaya! (Arjuna, who conquered all the Wealth) Listen now completely and individually, about the three types of buDhdhi (intellect, proper reasoning, discriminative determination of right and wrong) and DhRuthi (fortitude, firmness, with a resolute mind), according to the three GuNa-s.
 </details>

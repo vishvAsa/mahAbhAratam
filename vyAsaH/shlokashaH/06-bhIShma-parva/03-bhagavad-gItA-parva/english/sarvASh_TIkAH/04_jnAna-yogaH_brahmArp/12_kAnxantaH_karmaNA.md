@@ -35,9 +35,35 @@ title = "12 काङ्क्षन्तः कर्मणाम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 People seeking the fruit of actions worship the gods in this world; for in this world of men the fruit of action comes quickly.
+
+It may be urged: Then why don't all worship You for attaining Liberation alone? This is being answered: People seeking etc. People seeking the fruit of actions generally worship Indra and other gods alone in this world of mortals, and not Me directly; for the fruit of action comes very soon, and not Liberation, which is the result of knowledge, as knowledge is hard to attain.
 </details>
 
 <details><summary>Telang</summary>
 
 Desiring the success of actions, men in this world worship the divinities, for in this world of mortals, the success produced by action is soon obtained.
+</details>
+
+<details><summary>Ganguli</summary>
+
+It is my way, O Partha, that men follow on all sides. Those in this world who are desirous of the success of action worship the gods, for in this world of men success resulting from action is soon attained. The quadruple division of castes was created by me according to the distinction of qualities and duties.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Longing for success in action, in this world, (men) worship the gods. Because success, resulting from action, is, quickly attained in the human world.
+
+> *Note:* Because success... human world: Worldly success is much easier of attainment than Self-knowledge. Hence it is that the ignorant do not go in for the latter.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+They who long after success in action on earth worship the Shining Ones ; for in brief space verily, in this world of men, success is born of action. (12)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+They who long after success in action on earth sacrifice to the Shining Ones; for in brief space verily, in this world of men, success is born of action. (12)
+
+** कांक्षतः** desiring; **कर्मणां** of actions; **सिद्धिं** success; **यजंते** (they) sacrifice to; **इह** here; **देवताः** the Shining Ones; **क्षिप्रं** quickly; **हि** indeed; **मानुषे** in the human; **लोके** (in the) world; **सिद्धिः** success; **भवति** is; **कर्मजा** karma-born.
 </details>

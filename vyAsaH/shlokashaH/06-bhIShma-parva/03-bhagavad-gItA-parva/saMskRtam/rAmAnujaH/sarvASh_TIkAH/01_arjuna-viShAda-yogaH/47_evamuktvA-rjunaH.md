@@ -70,3 +70,18 @@ So he threw away his bow and arrow and sat on the chariot as if to fast to death
 
 So saying, did Arjuna, agitated with grief, let go his arrowed-bow, and sat down in his car between the two armies."
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Sanjaya said: “Having said thus on the war-front, Arjuna threw aside his divine bow Gaandiiva and the arrows (from the never-emptying Akshaya-thuuNiira) and sat down in his Chariot, with his mind completely overwhelmed by grief.
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे अर्जुन-विषाद-योगो नाम प्रथमो ऽध्यायः ॥१॥
+
+ithi Srimath Bhagavath-Giithaasu, Upanishathsu, Brahma vidhyaayaam,  
+Yoga Saasthre, Sri Krishna-Arjuna samvaadhe, Arjuna-vishaadha Yogo  
+naama praThama:-aDhyaaya: 1
+
+Thus ends the First Chapter named Arjuna-vishaadha Yoga, in the Upanishath Bhagavad-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Bhagavaan Sri-Krishna and Arjuna.
+
+***
+</details>

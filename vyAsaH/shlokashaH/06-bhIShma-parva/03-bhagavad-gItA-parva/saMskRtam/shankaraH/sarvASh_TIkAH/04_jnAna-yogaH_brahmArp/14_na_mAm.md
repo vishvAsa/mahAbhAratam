@@ -178,6 +178,12 @@ This is the import.
 <details><summary>Mahadeva Sastri</summary>
 
 Actions pollute Me not, nor have I a desire for the fruit of actions. He who knows Me thus is not bound by actions.
+
+Since I am not in reality the author of those actions of which you think Me to be the author,
+
+For want of egoism (ahamkâra), these actions do not pollute Me by necessitating incarnation; nor have I a desire for the fruit of these actions. On the other hand, it is but right that actions should pollute those men of the world (samsàra) who are attached to their actions, thinking themselves to be the authors thereof, and longing for the fruits of such actions. As I have none of these, (viz., desire and attachment), actions cannot pollute Me. Any other person, too, who knows Me to be his Self, who thinks “I am no agent, I have no longing for the fruits of actions,”—his actions too will not necessitate incarnation.
+
+Knowing that ‘I am no agent, I have no longing for the fruits of actions,’
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -227,4 +233,19 @@ Actions pollute Me not, nor have I a desire for the fruit of actions. He who kno
 तद् विपरीतो ऽसि स्व-बन्धुवध-प्रयुक्त–शोक-मोह-बाहुल्यात् , अतः चित्त-शुद्धि-पर्यन्तं कर्म-कर्तृत्वाभिमानं फलेच्छां च विहाय ‘नाहं कर्ता,  
 न मे कर्म-फले स्पृहा’ इति प्राचां रीत्या  
 स्वाश्रमोचित-कर्माणि कुर्वित्याह—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१४ ॥ अस्मिन्सुग इति । दैवयुगाभिप्रायेण अन्यथा विद्यमानद्वापरे ययातिप्रभृतेरभावादसङ्गतिरेव स्यात् ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+न मामिति । कर्माणि विश्वसृष्ट्यादीनि कर्माणि मां निरहंकारत्वेन कर्तृत्वोभिमानहीनं भगवंतं न लिंपंति देहारंभकत्वेन न बध्नंति।मे पूर्णमनोरथस्य भगवतः कर्मफले कर्मणः फलं कर्मफलं तस्मिन् स्पृहा इच्छा नास्ति इति एवंप्रकारेण यः पुरुषः मां अकर्त्तारं अभोक्तारं अभिजानाति आत्मत्वेन जानाति सः पुरुषः कर्मभिः न बध्यते न बद्धो भवति ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+७ हं. पै. भा. - कर्तृत्वे कर्मफलसम्बन्धाच्चानीश्वरत्वमित्याशङ्कयाऽऽह - न मामिति । न मां कर्माणि यज्ञादीनि लिम्पन्ति उपश्लिष्यन्ति; देहाद्यारम्भकत्वेनाहङ्काराभावात् । न मे कर्मफले स्पृहा । अतो हेतोरकर्त्रात्मज्ञानादहं कर्मभिरलिप्त इत्यतोऽपि मां परमात्मानं योऽभिजानात्यवगच्छति कर्मभिर्न स बध्यते न लिप्यते ।
 </details>

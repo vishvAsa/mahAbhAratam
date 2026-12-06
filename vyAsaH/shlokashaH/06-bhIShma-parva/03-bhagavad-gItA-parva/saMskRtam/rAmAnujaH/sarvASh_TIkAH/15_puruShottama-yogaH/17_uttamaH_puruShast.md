@@ -101,6 +101,10 @@ Similarly, He is the Lord of these 'three worlds,' a category distinct from thos
 <details><summary>Govindacharya</summary>
 
 'But the Soul Paramount is Another, who is proclaimed as Paramātma, Who—the Infinite, the King,—penetrates all the three worlds and sustains (them).'
+
+But there is a Supreme Soul (or Spirit) Who is different from both Kshara and Akshara, or Conditioned souls and Freed souls, respectively. That Spirit is declared as a distinct Postulate, as the Paramātma, in all the Śrutis. The very epithet Param-ātma (the Supreme or Exalted Soul) shows that the Supreme Spirit is a distinct Verity other than the bound and the freed souls. How? Because He, penetrating all the three worlds, sustains (them).
+
+Loka=world, because it is seen (lokyate). Such worlds are three in number viz: (1) the inanimate world (achetana), (2) the animate world in conjunction with the inanimate, (baddha-chetana), and (3) the freed souls (mukta). All these three are proved to us by Authority. And these three worlds, He—the Spirit Paramount—permeates and sustains. By the fact that these are worlds, by Him pervaded, and by Him sustained, He is a Principle distinct from them. Also is this the fact by reason that He is Infinite and King, inasmuch as only a Principle Infinite can be distinct from the finite-natured achetana (inert matter), the chetanas (soul), conjoined thereto and following its lead, and the muktas, who once before were in union with it (matter) and now freed; inasmuch as only a King or Universal Sovereign can be distinct from those over who mhe holds sway.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -590,4 +594,11 @@ that both prakrutis are HIS or HE is the master, that aspect of शेषित�
 here.
 
 All these Bhagavan said in third person –as though HE is talking about some one else as Purushottam. In order make it clear that the Purushottam told thus is none other than HIMSELF, Bhagavan continues..
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That Supreme Person (Bhagavaan Sri-Krishna) – Purusha, is other than these two – Kshara & Akshara. He is called the Supreme-Self - Parama-aathma, in all the Vedha-s. That Supreme-Self is Immutable – never-perishing (Avyaya) and He is the Supreme-Lord (iiSwara) and He enters the three-fold world and supports it.
+
+(The three-fold worlds are: first world is that of the Insentient Matter – achethana PrakRuthi, second world is that of the Sentient Souls conjoined with matter as bound souls – baDhdha-Jiivaathma-s – Chethana-s, and the third world is that of Liberated Souls – muktha-Jiivaathma-s. That Supreme-Soul is different from Achethana, BaDhdha-s and Muktha-s - insentient matter, Bound-Souls and Liberated-Souls, and He is the Supreme Lord of all these three worlds of beings, Bhagavaan Sri-Krishna).
 </details>

@@ -118,3 +118,10 @@ Does he then get lost by falling down from both sides, these being attainment of
 
 'Is he, cut off from both (ends), lost, like a divided cloud, unfixed (apratiṣṭho), and unenlightened in the Path of Brahma?
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Mighty-armed Sri-Krishna! With no support (to enjoy the results of his pious actions), very confused in realizing the Supreme Brahman, and having failed in both material and spiritual worlds, is he not going to perish like cloud that is torn apart?
+
+(Such a Yogic-dropout – or a Yoga-bhrashta, is not able to enjoy the pleasures in heaven and also unable to attain Liberation, and is called a ubhaya-bhrashta, who lost both worlds – Heaven and Sri-VaikunTam and what happens to that kind of a Yogi?).
+</details>

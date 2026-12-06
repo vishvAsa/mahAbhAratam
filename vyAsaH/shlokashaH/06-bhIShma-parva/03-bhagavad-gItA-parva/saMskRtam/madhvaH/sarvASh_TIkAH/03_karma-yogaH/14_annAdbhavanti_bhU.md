@@ -15,4 +15,11 @@ title = "14 अन्नाद्भवन्ति भूतानि"
 <details><summary>Subba Rau</summary>
 
 A. From food proceed the beings; from Parjanya issues food; from Yagna (sacrifice) comes forth Parjanya; and Yagna is the product of duties.
+
+V. From food, i.e., through seed which goes to make the bodies of creatures. Parjanya is the deity presiding over clouds, also called Aditya, yagna here denotes ghee and other articles of offering in a sacrifice. Parjanya is figuratively spoken of as proceeding from sacrifice (Yagna), since the deity grows propitiated and stronger with the offerings of the sacrificer. Or Parjanya may stand for the whole class of clouds presided over by Aditya; or according to Nirukti it denotes a cloud that grows and matures the crops for others; and clouds issue from Aditya propitiated with offerings in Yagna and so they are also figuratively said to proceed from sacrifice. So says the Sruti. The term Parjanya when it is taken to denote rain means particular clouds appointed to bring rain in due season. Sacrifice or yagna is the giving away or offering of certain articles in the name of the gods. Many small accessory acts collectively go to make a sacrifice and so Yagna is said to arise from Karma or action.
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अन्नात् रेतोद्वारा भूतानि उत्पद्यन्ते। अन्नं च पर्जन्यात् भवति वृष्टिद्वारा। यज्ञात् परित्यक्तहविरादेः पर्जन्यः। ‘अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठति। आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाः॥’ इति स्मृतेः।³ सः यज्ञः देवतोद्देशेन द्रव्यत्यागादिरूप ऋत्विग्यजमानादिकर्मणा जायते⁴।
 </details>

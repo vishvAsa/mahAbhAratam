@@ -263,6 +263,10 @@ What need it be said that, one who remains established only in Brahman during th
 <details><summary>Mahadeva Sastri</summary>
 
 This is the Brâhmic state, O son of Prithâ. Attaining to this, none is deluded. Remaining in this state even at the last period of life, one attains to the felicity of Brahman.
+
+This devotion to knowledge is extolled as follows:
+
+This foregoing state—to renounce all and to dwell in Brahman—is the Divine state, the state of Brahman. It pertains to and has its being in Brahman. On reaching this state, one is no longer deluded. Remaining in this state even at the last period of life, one attains moksha, the felicity of Brahman. And it needs no saying that he who renounces while yet a student and dwells in Brahman throughout life attains the Felicity of Brahman, the Brahma-Nirvána.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -410,4 +414,14 @@ This is the Brâhmic state, O son of Prithâ. Attaining to this, none is deluded
 अमृत-सागर-स्वरूपश्चतृतीयाध्यायम् आरभ्य  
 वर्ण्यत इत्य्-एवम् उवाच भावार्थ-दीपिकायां श्री-ज्ञान-देवः॥७२॥  
 **श्री-कृष्णार्पणम् अस्तु**॥
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+७२ ॥ इति श्रीधर्मदत्तशर्मणा विरचिते मधुसूदनसरस्वतीकृतद्वितीयाध्यायभगवद्गीतागूढार्थदीपिकातत्त्वालोके द्वितीयोऽध्यायः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इति श्रीमद्भगवद्गीतासूपनिषत्सु० सांख्ययोगो नाम द्वितीयोऽध्यायः ।
 </details>

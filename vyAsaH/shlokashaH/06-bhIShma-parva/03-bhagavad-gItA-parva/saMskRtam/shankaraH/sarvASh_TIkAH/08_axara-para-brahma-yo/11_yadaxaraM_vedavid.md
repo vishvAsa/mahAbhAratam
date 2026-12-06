@@ -209,6 +209,16 @@ Commencing with, '"O venerable sir, which world does he really win thery who, am
 <details><summary>Mahadeva Sastri</summary>
 
 That Imperishable Goal which the knowers of the Veda declare, which the self-controlled and the passion-free enter, which desiring they lead the godly life, — That Goal will I declare to thee with brevity.
+
+The Lord now assigns a name to that Brahman whom the Yogin wishes to reach by means to be pointed out again in the sequel, and who will be now described in such terms as 'being declared by the knowers of the Veda,' &c. :
+
+Those who understand the teaching of the Veda declare the Imperishable as devoid of any attribute whatsoever. The sruti says : "This verily is that (which you wished to know of), the Imperishable, O Gàrgî, as the brâhmanas (the knowers of the Brahman) declare, 'not gross, not subtle'" &c. (Bri-Upa. 3-8-8.) The samnyâsins, ever controlling themselves, free from passion, enter the Imperishable, on attaining to right knowledge. And desiring to know the Imperishable they enter on godly life (Brahmacharya) with a Guru. Of That Goal which is called Akshara, the Imperishable, I shall tell thee with brevity.
+
+Having started with the words “He who verily among men meditates on the syllable ‘Om’ till death, what region will he thereby attain to?” he (Pippalâda) said to him (Satyakâma): “O Satyakâma, this, the Brahman, the Higher and the Lower, is the syllable ‘Om’.” (Prasna-Upanishad, 5—1, 2); and it was subsequently said: “He who will meditate on the Supreme Purusha by the three-lettered syllable ‘Om’—he is borne up by the Sâma-hymns to the Brahma-loka, to the region of Brahman.” (Ibid, 5-5).
+
+Again, having started with the words “Elsewhere than in dharma and elsewhere than in a-dharma, tell me what thou seest;” (Katha-Upanishad, 2-13), the sruti says, “that goal which all the Vedas speak of (i.e., are intended for), which all the austerities speak of, desiring which they lead the life of Brahmacharya (celibacy), that goal I tell thee in brevity: It is this, the syllable ‘Om.’” (Ibid 2-14).
+
+In such passages as these, the syllable ‘Om’, regarded either as an expression of the Para-Brahman or as a symbol of Him like an idol, is intended for persons of dull and middling intellects as a means of knowing the Para-Brahman; and the contemplation of the ‘Om’ is said to produce moksha at a subsequent period. Now, the same contemplation (conjoined with firmness in Yoga) of the syllable ‘Om’, productive of mukti at a subsequent period—the ‘Om’ forming, as shown above, a means of knowing the Para-Brahman described here (viii. 9, 11)—has to be taught here as well as some minor matters connected with the main subject. With this view, the Lord proceeds with the sequel:
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
@@ -246,4 +256,21 @@ That Imperishable Goal which the knowers of the Veda declare, which the self-con
 किं विस्तरेण वदसि ? नेत्याह-संग्रहेणेति ।  
 यथा ते तद् विषयको बोधो भवेत् तथा संक्षेपतः कथयिष्यामीत्यर्थः ।  
 तत्ते पदं संग्रहेण प्रवक्ष्य इति प्रतिज्ञातोपायं व्यनक्ति-सर्वद्वाराणीति द्वाभ्याम् ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—श्रुतौ ऽयः पुनरेतं त्रिमात्रेणोमित्येनेनैवाक्षरेण परं पुरुषमभिध्यायीत स तमधिगच्छतिऽ (प्रश्नो०५।५) इत्यादिना वचनेन ऽसर्वे वेदा यत्पदमामनन्ति, तपांसि सर्वाणि च यद् वदन्ति, यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण ब्रवीम्योमित्येतत्ऽ (कठो० १।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+वेदविदो यदक्षरं वदन्ति ऽएतद्वै तदक्षरं गार्गिऽ ऽअथ परा यया तदक्षरमधिगम्यतेऽ इत्यादिभिः । न केवलं वाचा वदन्ति, किं तु मुक्ताः स्वप्राप्यतयानुभवन्ति चेत्याह — विशन्तीति । वीतरागा निःस्पृहा यतयः यदक्षरं विशन्ति स्वरूपतया प्रविशन्ति । न केवलं ज्ञानिभिरनुभूतम्, किं तु जिज्ञासूनामपि सर्वः प्रयाश्चस्तदर्थ एवेत्याह — यदिच्छन्त इति । ज्ञातुमिति शेषः । यज्ज्ञातुमिच्छन्तः साधकाः गुरुकुलवासादिरूपं ब्रह्मचर्यमाचरन्ति । ब्रह्मचर्यमिति गृहस्थवानप्रस्थधर्माणां यागदानतपसामप्युपलक्षणम्, ऽतमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेनऽ इति श्रुत्या ब्रह्मचारिधर्माणामिव गृहस्थादिधर्माणामपि विविदिषामाधनत्वेन विधानात् । एवं वेदानुवचनयज्ञदानतपोभिर्जिज्ञासितव्यं वीतरागैर्यतिभिः प्रवेष्टव्यमक्षिवेदग्रह्यं कथमहं विजानीयामित्याकुलो मा भूः, अहं खलु ज्ञापयामीत्यभिप्रायेणाह — तत्ते पदमिति । तदक्षराख्यं पदयते गम्यत इति पदं ब्रह्म ते तुभ्यं संग्रहेण संक्षेपेण प्रवक्ष्ये यथा तच्च बोधो भवति तथा प्रकर्षेण वक्ष्ये ॥  
+तदेवाह द्वाभ्याम्—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+संग्रहेण संक्षेपेण प्रवक्ष्ये वक्ष्यामि तत्प्राप्त्युपायं कथयिष्यामि । कथं मया ज्ञेयं इति व्याकुलो मा भूत् ।  
+ओमिति । किंच एकाक्षरं अकारोकारमकारसंज्ञं उत्पत्तिस्थितिसंहाराधिष्ठानं पंचाशन्मातृकात्मकं वेदादिरूपेण ब्रह्मादिभ्यः स्वयं राति संरक्षतीति एकाक्षरं अरूपेण सर्वेषु अक्षरेषु प्रविश्य सर्वं सेश्वरं व्याप्नोति अथवा अक्षेषु इंद्रियेषु रमति तत् अक्षरं अथवा न क्षरति तत् अक्षरं सर्ववेदोपसंहारेपि अविनाशि एकं च तत् अक्षरं च एकाक्षरं ओंकारवाच्यं ब्रह्म बृहत्त्वात् बृंहणत्वाद्वा ब्रह्म व्याहरन् उच्चारयन् प्रणवजपं कुर्वन् सन् यः भिक्षुः मां प्रणवरूपिणं परमात्मानं अनुस्मरन् अनुलक्षेण स्मरन् अहमेव परमात्मा इति भावयन् देहं त्यजन् सन् मरणकाले त्यक्तुं इच्छन् सन् प्रयाति पुनरावृत्तिराहित्येन गच्छति सः
 </details>

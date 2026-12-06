@@ -158,6 +158,14 @@ After having stated variously the reasons for the idea conveyed through the vers
 <details><summary>Mahadeva Sastri</summary>
 
 For, the mind which yields to the roving senses carries away his knowledge, as the wind (carries away) a ship on water.
+
+(Question) :—Why is there no knowledge for the unsteady?
+
+(Answer) :—Listen:
+
+For, the mind which yields to the senses engaged in their respective objects, i. e., the mind which is altogether engrossed in the thought of the various objects of the senses, destroys the devotee’s discriminative knowledge of the Self and the not-Self.—How?—As the wind carries away a ship from the intended course of the sailors and drives her astray, so the mind carries away the devotee’s consciousness from the Self and turns it towards sense-objects.
+
+Having explained in several ways the proposition enunciated in ii. 60—61, the Lord concludes by reaffirming the same proposition:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -194,4 +202,15 @@ For, the mind which yields to the roving senses carries away his knowledge, as t
 उत्तरणस्य प्रवेशानुविधायित्वात्  
 तथाऽपि न तदर्थं हठाद् विषयोन्मुखेन भवितव्यम्।  
 किंत्वे तावत्-काल-पर्यन्तं यावान् विषयोपभोगो जातस्तावानेव तत्र पर्याप्तो भवति)॥६७॥
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+चरतां स्वस्वविषयेषु स्वैरं प्रवर्तमानानामिन्द्रियाणां मध्ये यदिन्द्रियमनुसृत्य मनो विधीयते प्रवर्त्यते, यदिन्द्रियविषयाविष्टं मनो भवतीत्यर्थः । तदिन्द्रियम् अस्य साधकस्य प्रज्ञामात्मतत्त्वबुद्धिं हरति विक्षिप्य नाशयति । तदित्येकवच्चनात् एकमपीन्द्रियं प्रज्ञां हरति, किमु वक्तव्यं सर्वाणि हरन्तीत्येतत्सूचितम् । अत्र दृष्टान्तः— वायुरिति । दार्ष्टान्तिके मनोनुयातत्वेनेन्द्रियस्य विशेषितत्वाद्दृष्टान्तेऽपि नाविकानुयातत्वं वायोर्विशेषणं गम्यते । ततश्चायमर्थः—लोके हि समुद्रे नावमारुह्य द्वीपान्तरं गच्छतां प्रतिकूलवायौ सति नाविकः सावधानतया नौकाबन्धं दृढीकृत्य तां पालयति । स यदि नाविकः कालविपर्ययवशात्कदाचित्प्रतिकूलवायुमनुसृत्यैव नावं प्रवर्तयेत्तदा नाविकानुसृतो वायुरितस्ततः समुद्रे नावं परिभ्राम्य नाशयेदेव । तथा संसारसमुद्रे प्रज्ञानावमवलम्ब्य पारं जिगमिषतः इन्द्रियलक्षणप्रतिकूलवायौ सति, तदा मनोनाविके परमेश्वरानुबन्धदृढबन्धनेन तामपरिपाल्येन्द्रियाण्येवानुयातवति मनोनाविकानुयातेन्द्रियप्रतिकूलवायुः प्रज्ञानौकामितस्ततो विक्षिप्य नाशयतीति । ऽयततो ह्यपिऽ इति श्लोकार्थस्यैव सदृष्टान्तोपपादनरूपोऽयं श्लोकः ।  
+एवमिन्द्रियनिग्रहस्य ज्ञानहेतुत्वं व्यतिरेकमुखेणोक्त्वा अन्वयमुखेनापि तत्प्रतिपादयति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अंतःकरणं अनुलक्षीकृत्य विधीयते प्रेर्यते तत् मनोयुक्तं एकं इंद्रियं अस्य साधकस्य प्रज्ञां आत्मविषयां बुद्धिं हरति एकमपि इंद्रियं प्रज्ञां हरति किमुत सर्वाणि हरंति इति वक्तव्यम् ? । अत्र दृष्टांतः । यथा प्रमत्तस्य कर्णधारस्य नावं नौकां वायुः अंभसि समुद्रे सर्वतः परिश्रमयति तद्वत् ।
 </details>

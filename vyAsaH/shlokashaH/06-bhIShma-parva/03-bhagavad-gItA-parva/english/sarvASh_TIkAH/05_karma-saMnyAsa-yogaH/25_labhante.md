@@ -35,9 +35,37 @@ title = "25 लभन्ते"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Sages whose Sins have waned away, whose doubts have been dispelled, who have controlled their mind, and who are devoted to the welfare of all beings, attain absorption in Brahman.
+
+Moreover, Sages etc. Sages, men of true vision, whose sins have waned away, whose doubts have been dispelled, whose self or mind, is controlled, and who are devoted to the welfare of all beings, i.e., compassionate,—they attain absorption in Brahman, i.e., Liberation.
 </details>
 
 <details><summary>Telang</summary>
 
 The sages whose sins have perished, whose misgivings are destroyed, who are self-restrained, and who are intent on the welfare of all beings, obtain the Brahmic bliss.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(5.25–26)*
+
+Those saintly personages whose sins have been destroyed, whose doubts have been dispelled, who are self-restrained, and who are engaged in the good of all creatures, obtain absorption into Brahma. For these devotees who are freed from desire and wrath, whose minds are under control, and who have knowledge of self, absorption into Brahma exists both here and thereafter.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+With imperfections exhausted, doubts dispelled, senses controlled, engaged in the good of all beings, the Rishis obtain absolute freedom.
+
+> *Note:* Rishis: Men of right vision and renunciation.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Rishis, their sins destroyed, their duality re-moved, their selves controlled, intent upon the welfare of all beings, obtain the Peaceof the ETERNAL,(25)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Ṛiṣhis, their sins destroyed, their duality removed, their selves controlled, intent upon the welfare of all beings, obtain the Peace of the ETERNAL.(25)
+
+**लभंते** obtain; **ब्रह्मनिर्वाणं** the Brahma-Nirvâṇa; **ऋषयः** the Ṛiṣhis; **क्षीणकल्मषाः=क्षीणाः कल्मषाः येषाम् ते** worn away, sins, whose, they; **छिन्नद्वैधाः=छिन्नं द्वैधं येषाम् ते** cut off, dualities, whose, they; **यतात्मानः यतः आत्मा येषाम् ते** controlled, self, whose, they; **सर्वभूतहिते=सर्वेषाम् भूतानाम् हिते** of all, (of) beings, in the welfare; **रत्नाः**pleased.
 </details>

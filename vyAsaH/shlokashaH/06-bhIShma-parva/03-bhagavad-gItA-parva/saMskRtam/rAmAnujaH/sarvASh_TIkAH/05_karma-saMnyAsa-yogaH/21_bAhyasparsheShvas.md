@@ -61,6 +61,8 @@ Sri Krsna speaks of the abandonment of material pleasure as easy:
 <details><summary>Govindacharya</summary>
 
 With mind unattached to external contacts (sense-delights), whoso feels delight in ātma (itself), joins himself in mind, to brahma-yoga, and tastes eternal bliss.’
+
+Thus, in the way described, whoso desists from clinging to pleasures form objects other than ātma, and begins to derive pleasure from the internal ātma, alone gives up his pursuit after physical delights, and unites his mind to brahmayoga, (brahm-ābhyāsa=repeated contemplation of ātma). And he obtains the imperishable bliss of brahma-enjoyment.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -152,4 +154,9 @@ that, ब्र
 यस्सुखम् is due to the knowledge acquired through instruction from a preceptor. While  
 सुखमक्षयमश्नुते is the unmatched joy obtained after Self realization. That is indicated in Bhashya as ब्र  
 ह्मानुभवरूपं सुखम्.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That person enjoys the everlasting and unlimited Bliss, whose mind is completely detached from all external contacts (other than the Supreme-Soul), and who finds happiness in experiencing his Self (and the Antharyaami who is the Self of the Self) and whose mind is completely immersed on the contemplation of Bhagavaan Sri-Krishna – the Brahman – the Para-Brahman – Para-Vaasudheva – Sriman-Narayana.
 </details>

@@ -35,4 +35,25 @@ title = "11 चिन्तामपरिमेयाञ् च"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Beset with immense cares ending only with death, regarding gratification of sensual enjoyment as their highest aim, and convinced that this is all;
+
+Further: Beset etc. Beset with immense, innumerable, cares which end only with death, i.e., always worried with cares; to whom gratification of sensual enjoyment is the highest aim; convinced that this is all, that this gratification of the sensual enjoyment is the highest aim of human life and that there is nothing else, they "strive to collect hoards of wealth" in the next verse—this is the construction. As Brihaspati's Aphorisms say: "Sensual enjoyment is the only end of man;" "The body endowed with consciousness is the Self."
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Beset with immense cares ending only with death, regarding gratification of lust as the highest, and feeling sure that that is all;
+
+> *Note:* Cares—as to the means of acquiring and preserving the innumerable objects of desire.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Giving themselves over to unmeasured thought whose end is death, regarding the gratification of desires as the highest, feeling sure that this is all, (11)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Giving themselves over to unmeasured thought whose end is death, regarding the gratification of desires as the highest, feeling sure that this is all,(11)
+
+**चितां** care; **अपरिमेयां** unmeasurable; **च** and **प्रलयांताम् = प्रलयः अन्तः यस्याः तां** dissolution, end, whose, it; **उपाश्रिताः** refuged in; **कामोभोगपरमाः = कामानां उपभोगः परमः येषां ते** of (objects of) desires, enjoyment, the supreme (goal), whose, they; **एतावत्** thus much (is all);**इति** thus; **निश्चिताः** assured.
 </details>

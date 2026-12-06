@@ -275,3 +275,8 @@ accessory. Eliminating mental effort in order to gain external gain is the meani
 
 unfavourable and towards some one may be indifferent – all these with respect to anything other than the Self is not to be even thought of is the meaning.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A Yogi should mentally renounce all desires arising out of possessiveness, completely (as though such desires do not belong to him). Such Yogi should also restrain the mind, so that all the senses (all the 5 Jnaana-Indhriyas – Skin, Eyes, Ears, Tongue and Nose, and all the 5 Karma-Indhriyas – Mouth, Hands, Feet, Excretory and Reproductive) will not be coming in contact with their corresponding sense-objects, to indulge in.
+</details>

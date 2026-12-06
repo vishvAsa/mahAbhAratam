@@ -75,6 +75,12 @@ Although he does not know at the time of worship that divinities like Indra, who
 <details><summary>Govindacharya</summary>
 
 'Possessed with that faith, whoso devotes himself to that worship, obtains thence his wishes, but they are verily granted by Myself.,
+
+Whoso, then, with such unhampered faith (granted by Me) lovingly worships Indra etc., he obtains from such worship of Indra and other lower deities, who but form My body, his several desires. But these desires are decreed and granted by Myself.
+
+When the votary is engaged in his worship of Indra etc., he is, indeed, ignorant that they constitute My body, and that worship rendered to My body is worship to Myself. And yet I consider the worship, forsooth, as My worship, and it is Myself Who grant the desires longed for by the worshipper.[^gov_7_22_1]
+
+[^gov_7_22_1]: Cp. Brahma Sūtra: III-2-37;38 'Phalam ata upapatteḥ.'
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -306,4 +312,11 @@ the answer is indicated in the अवधारण - मया एव in the slok
 यद्यपि. Whether he knows or not, in reality it is my worship and so I will only bestow the desired  
 
 fruits is the bhava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Endowed with that faith in a particular Deity, those devotees worship a particular god and obtain the objects of their desires. All the objects of desire obtained by them are granted only by Me (Bhagavaan Sri-Krishna).
+
+(Even if those devotees are praying to other gods expecting some material benefits, it is only the Supreme Lord Sri-Krishna, who fulfills all those desires of all those devotees of all the other gods. The Supreme Lord Sri-Krishna sanctions and the 330 Million gods will only pass on those sanctioned benefits to their devotees. If the Supreme Lord Sri-Krishna does not grant those benefits, no god or goddess have the power to grant those desires of their devotees).
 </details>

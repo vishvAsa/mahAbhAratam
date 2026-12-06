@@ -79,4 +79,31 @@ for there is no other remover of this doubt than You, who always perceive direct
 <details><summary>Govindacharya</summary>
 
 'Thou art fit, Kṛishṇa! to thoroughly clear this doubt of mine. None else, save Thee, have I, to cut this doubt asunder."
+
+One may ever so enthusiastically embark on yoga, but if he lack persistent application, his mind is liable to be distracted therefrom, and he must fail to reach perfection in yoga. What will be the fate (gati) of such a person?
+
+Doth he not get lost or disappear like a broken bit of cloud leaving one big mass of cloud behind, and failing to unite with another in front?
+
+What is meant by the double loss ('cut off from both', see text).? The one is the non-fixture (apratiṣṭhā) and the other is non-enlightenment or ignorance of the Path of Brahma (brahmaṇaḥ pathi vimūḍhatva).
+
+The first loss is the failure to secure svarga,[^gov_6_39_1] the fruit appropriate for works performed. Works (or karma) performed with that object in view, liberally promise that fruit. But works are done by this person with no such intent; and hence he forfeits the (material) fruit on the one side.
+
+[^gov_6_39_1]: Cp. Bh; Gī: IX-20-21.
+
+The second loss consists in the 'ignorance of the Path of Brahma.' This means that the (spiritual) Path (i.e., doing works with no regard to reward, and contemplating on self and God etc.,) is begun to be trodden, but the man fails to pursue in it steadily, and strays away. So he is cut off from this side.
+
+When, then, one is so cut off from both ends, is he lost or not lost?
+
+This doubt of mine, Kṛishṇa![^gov_6_39_2], Thou canst clear. 'Thou art Omnipresent and Omniscient. Thou canst therefore cut my doubts asunder.
+
+[^gov_6_39_2]: See note, 2. p. 18.
+
+Śrī Bhagavān[^gov_6_39_3] (Lord Kṛishṇa) replies:—
+
+[^gov_6_39_3]: See note, 7. p. 28.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Sri-Krishna! Please eradicate all my doubts altogether, as there is none other than You who can clear all my doubts (about the fate of a person who started Yoga with great enthusiasm and later on, drifts away from Yoga due to diminished interest).
 </details>

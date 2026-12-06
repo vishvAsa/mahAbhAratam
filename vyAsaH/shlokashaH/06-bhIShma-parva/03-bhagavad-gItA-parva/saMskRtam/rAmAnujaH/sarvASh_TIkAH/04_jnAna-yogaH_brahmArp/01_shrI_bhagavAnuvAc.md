@@ -173,5 +173,91 @@ Because of long lapse of time and because of the dullness of the intellect of th
 
 <details><summary>Govindacharya</summary>
 
-'I was the Teacher of this eternal Yoga,footnote{Read, Pātañjala Yoga Sūtra I-26.} to Vivasvānfootnote{This is the Solar Dynasty.} (the Sun); Vivasvān declared it to Manufootnote{This is the Solar Dynasty.}; Manu imparted it to Ikshvāku.footnote{This is the Solar Dynasty.}
+'I was the Teacher of this eternal Yoga,[^gov_v_4_1_1] to Vivasvān[^gov_v_4_1_2] (the Sun); Vivasvān declared it to Manu[^gov_v_4_1_3]; Manu imparted it to Ikshvāku.[^gov_v_4_1_4]
+
+[^gov_v_4_1_1]: Read, Pātañjala Yoga Sūtra I-26.
+
+[^gov_v_4_1_2]: This is the Solar Dynasty.
+
+[^gov_v_4_1_3]: This is the Solar Dynasty.
+
+[^gov_v_4_1_4]: This is the Solar Dynasty.
+
+Thus closes Lecture Three, named Karma-Yoga, or the Path of Works, With Śrī Rāmānuja's Commentaries thereon, in the colloquy between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, in the Divine Knowledge of the Upanishads or the chants of Bhagavān the Bhagavad-Gītā.[^gov_4_1_1][^gov_4_1_2]
+
+[^gov_4_1_1]: The motive underlies thought tersely expresses what is meant by 'Yo buddeḥ paratas tu saḥ."
+
+[^gov_4_1_2]: "Steadying the manas with buddhi, is equivalent to: 'Steadying thy vacillating mind by thy firm will.' In popular expositions, the strict philosophical meanings of terms must be partly forgotten.
+
+Number. | Name of Vidyā. | Reference to Upanishad. | A few leading words of the Upanishad to enable the student to trace them out. 1 | Īśāvāsya-Vidyā. | Īsāvāsyopanishat. | ‘Īsāvāsyam idam sarvam’ etc., 2 | Parama-purusha-Vidyā. | Kaṭhopanishat, 3rd Valli. | ‘Ritam pibantau……Purushān na param’ etc. 3 | Sad-Vidyā.[^gov_4_1_3] | Chhāndogya: Up° 6-2-1 ff. | ‘Sad eva Somya—edam agra āsīt’ etc. 4 | Ānanda-maya-Vidyā. | Taittirīya: Up°, Ānandavalli 5 ff. | ‘Vijñānam yajñam tanute…ānanda Ātmā’. 5 | Antar-āditya-Vidyā. | Chhāndogya: Up° 1-6-6 and Bṛihadāraṇya: Up° 7-5-1 ff. | ‘Esho’ntar-āditye hiraṇmayaḥ Purusho’ etc. ‘Ādityo ya esha etasmin maṇḍale’ etc. 6 | Ākāṣa-Vidyā. | Chhāndogya: Up° 1-9-1 ff. Do. do. 8-14-1 ff. | ‘Asya lokasya kā gatir ity ākāṣa’ etc. ‘Ākāṣo vai nāma-rūpayor nirvahitā’ etc. 7 | Prāṇa-Vidyā. | Do. do. 1-11-5. | ‘Prāṇa iti ho (u) vācha sarvānha vā’ etc. 8 | Parañjoti-Vidyā. | Do. do. 3-13-7 ff. | ‘Atha yad ataḥ paro divo Jyotir dīpyate’ etc. 9 | Pratardana-Vidyā. | Kaushītakī: Up° 3-1. | ‘Pratardano ha vai daivodāsiḥ’ etc. 10 | Ṣāṇḍilya-Vidyā. | Chhāndogya: Up° 3-14 1 ff. Agnirahasya, Ṣukla-Yajus. Bṛihadāraṇya: Up° 7-6. | ‘Sarvam khalv idam Brahma…āha Ṣāṇḍilyaṣ Ṣāṇḍilyaḥ.’ ‘Sa Ātmānam upāsīta manomayam’ etc. ‘Manomayo’ yam Purusho bhāssatyam’ etc. 11 | Paryaṅka-Vidyā. | Kaushītakī: Up° 1st Adhyāya. | ‘……Agni-lokam āgacchati… …virajā nadī……Amitaujasam paryaṅkam’ etc. 12 | Nāchiketa-Vidyā. | Kaṭhopanishat, 2nd Valli. | ‘……Ṣravaṇāyāpi bahubhir yo na labhyaḥ’ etc. 13 | Upakosala-Vidyā. | Chhāndogya: Up° 4-10. | ‘Upakosalo ha vai……Brahma kam’ etc. 14 | Uddālak-āntaryāmi-Vidyā. | Bṛihadāraṇyaka: Up° 5-7. | ‘Atha hainam Uddālaka Āruṇiḥ……Esha ta Ātmāntaryamy amṛito’ etc. 15 | Akshara-para-Vidyā. | Muṇḍakopanishat. 1. | ‘Atha parā yayā tad aksharam’ etc. 16 | Vaiṣvānara-Vidyā. | Chhāndogya: Up° 5-11 ff. | ‘Imam Ātmānam Vaiṣvānaram……tad Vaiṣvānare hutam syāt……’ 17 | Bhūma-Vidyā. | Chhāndogya: Up° 7-1 ff. | ‘Yo vai Bhūma tat sukham’ etc. 18 | Gārgy-akshara-Vidyā. | Bṛihadāraṇyaka: Up° 5-8-8 ff. | ‘Etad vai tad Aksharam, Gārgi!’ etc. 19 | Satya-kāma-Vidyā | Chhāndogya: Up° 4-4 ff. | ‘Satyakāmo hi Jābālo (4)……atra ha na kiñchana vīyā eti vīyā eti (9).’
+
+[^gov_4_1_3]: Rāmānuja's Ved-ārtha-saṅgraha is said to be the exegesis of this Vidyā,
+
+Number. | Name of Vidyā. | Reference to Upanishad. | A few leading words of the Upanishad to enable the student to trace them out.
+
+20 | Dahara-Vidyā (vide Rāmānuja's Proem to Bhagavad-Gītā Lecture III). | 1. Chhāndogya: Up° 8-1 to 6.  
+2. Taittirīya: Up° Nārāyaṇīyam-10th Anuvāka 23 and the whole of 11th Anuvāka. | 'Atha yad idam asmin brahma-pure Daharam (1)......utkramaṇe bhavanti (6).'  
+'Daharam vi-pāpmam vara veṣma bhūtam yat puṇḍarīkaṁ (10-23)..tasyāṣ-ṣikhāyā madhye Paramātmā vyavasthitaḥ' etc.
+
+21 | Aṅgushṭha-pramita-Vidyā. | 1. Kathopanishat 2-4-12 f and 2-6-17.  
+2. Śvetāśvatara: Up°. 5-8ff. | 'Aṅgushṭha-mātraḥ Purusho madhya ātmani tishṭhati' etc.  
+'Aṅgushṭha-matraḥ Purusho 2ntarātma' etc.  
+'Aṅgushṭha-mātro ravi-tulya-rūpaḥ' etc.
+
+22 | Madhu-Vidyā. | Chhāndogya: Up°. 3-1ff. | 'Asau vā ādityo-deva-madhu(i) etad eva tato bhūya iti (ii).'
+
+23 | Saṃvarga-Vidyā. | Do. 4-3. | 'Vāyur vāva saṃvargo' etc.
+
+24 | Jyotishāṃ-Jyotir-Vidyā. | Bṛihadāraṇyakā: Up°. 6-4-16. | 'Tad devā jyotishām jyotiḥ' etc.
+
+25 | Bālāki-Vidyā. | 1. Kāushītakī: Up°. 4th Adhyāya.  
+2. Bṛihad-āraṇya Up°. 4-1. | 'Gārgyo ha vai Bālākir anūchānaḥ' etc.,  
+'Dṛipta Bālakir h-ānūchāno' etc.
+
+26 | Maitreyī-Vidyā. | Bṛihad-āraṇya Up°. 4-4 and 6-5. | 'Maitreytīti h ou vācha' etc. (4-4)  
+'Atha ha Yājñavalkyasya, etc. (6-5).
+
+27 | Gāyatrī-Vidyā. | Chhāndogya: Up°. 3-12. | 'Gāyatrī vā idam sarvam' etc.
+
+28 | Ushasta-Kahola-Vidyā or Sarvāntarātma-Vidyā. | Bṛihadāraṇya Up°. 5-4 and 5. | 'Atha hainam Ushastaṣ' etc. (5-4).  
+'Atha hainam Kaholaḥ'etc. 5-5.
+
+29 | Pañch-āgni-Vidyā (vide Bhagavad-Gītā. VIII-3 and Rāmānuja's Commentary thereon). | 1. Chhāndogya Up°. 5-3 to 10.  
+2. Bṛihadāraṇya: Up° 8-2. | 'Śvetaketurh-āruṇeyaḥ.......vettha yathā pañchamyām......(3)......etān eva pañch-āgnīn veda' etc., (10).  
+'Śvetaketur ha vā Āruṇeyaḥ' etc.
+
+30 | Akshi-Vidyā. | Chhāndoġya: Up°. 4-15-1. | 'Ya Esho akshiṇi Purusho dṛiṣyate' etc.
+
+31 | Bhārgavī-Vāruṇī-Vidyā. | Taittirīya Up°. Bhṛigu-Valli, 1 to 6. | 'Bhṛigur vai Vāruṇiḥ......Vāruṇī-Vidyā,' etc.
+
+32 | Śrīman-Nyāsa-Vidyā. | Taittirīya: Up°. Nārāyaṇam-49 to 52 Anuvākas. | '...Nyāsa iti Brahma..., nyāsa evātyarechayat...' (49).  
+'...Nyāsa ity āhur...' (50).  
+'...Om ity ātmānaṃ yuñjīta.' 51f.  
+'Tasyaivam vidusho...Brahmano mahimānam ity Upanishat.
+
+N. B.—This Table has been prepared as a result of 12 years of study and research, and I feel sure many will welcome it as an index to the study of the Upanishads.
+
+‘Passing, Self’s own Nature; how work, knowledge becomes,  
+‘How works vary; how great’s knowledge, Book Four enounces.’ Ṣrī Yogī S. Pārthasārathi Aiyangār.
+
+IN the Third Lecture, it was shown that Karma-Yoga (Path of Works) alone, was best fitted for the matter-bound moksha-aspirant, and that therefore this candidate was not competent, all at once, to enter on a course of Jñāna-Yoga (Path of Knowledge).
+
+It was also shown, with reasons, that even to the jñāna-yogī, karma (works)—when performed with ideal mechanic impersonality,—(a-kartṛitv-ānusandhāna), was preferred.
+
+It was further shown that, to persons of light and leading (viśishṭatayā vyapadeśyāḥ), the practice of Karma-Yoga was an imperious necessity (for reasons stated).
+
+The object of this, the Fourth Lecture, is to further emphasize the necessity there is for Karma-Yoga, by declaring that it was taught (to great men) at the beginning of the Manvantara[^gov_4_1_4]; and to show how karma-yoga partakes of the nature of jñāna-yoga, by reason of knowlege (jñāna) underlying work (karma);—(the Lecture) winding up by a discussion of the nature of karma-yoga, its varieties, and the importance of the knowledge-aspect inherent in it.
+
+[^gov_4_1_4]: The present Manvantara is Vaivasvata Manvantara. (See note 2, p: 135).
+
+Episodically, the Truths (viz: purpose etc.,) regarding Avatāras (or Divine Incarnations, or 'God made flesh') are dwelt on.
+
+Śrī Bhagavān (Lord Kṛishṇa) spake:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “This imperishable Karma-Yoga was taught by me to Vivasvaan (Sun God, in the very beginning of the Manvanthara) and he taught the same to his son Vaivasvatha Manu. Manu taught this same Yoga to Ikshvaaku.
+
+(Ikshvaaku is the great-great Grand-father of Lord Sri-Rama of Thretha-Yuga, Millions of years before the Supreme Lord Sriman-Narayana’s Incarnation as Bhagavaan Sri-Krishna in Dhvaapara-Yuga and who taught this Bhagavad-Gita now to Arjuna).
 </details>

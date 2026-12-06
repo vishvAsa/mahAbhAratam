@@ -35,9 +35,35 @@ title = "27 रागी"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 An agent who is interested, desirous of the fruit of action, greedy, malevolent, unclean and subject to elation and dejection, is declared to be Rājasika.
+
+The Rājasika agent is being described: An agent etc. Interested, affectionate to sons etc.; desirous of, longing for, the fruit of action; greedy, covetous of another's property; malevolent, inclined to killing; unclean, not observing the prescribed cleanliness; subject to elation and dejection at gain or loss—such an agent is declared to be Rājasika.
 </details>
 
 <details><summary>Telang</summary>
 
 That agent is called passionate, who is full of affections, who wishes for the fruit of actions, who is covetous, cruel, and impure, and feels joy and sorrow.
+</details>
+
+<details><summary>Ganguli</summary>
+
+The agent who is full of affections, who wisheth for the fruit of actions, who is covetous, endued with cruelty, and impure, and who feeleth joy and sorrow, is declared to be of the quality of passion.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who is passionate, desirous of the fruits of action, greedy, malignant, impure, easily elated or dejected, such an agent is called Râjasika.
+
+> *Note:* Elated or dejected—at the success or failure of the action in which he is engaged.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Impassioned, desiring to obtain the fruit of actions, greedy, harmful, impure, moved by joy and sorrow, such an actor is pronounced passionate.(27)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Impassioned, desiring to obtain the fruit of actions, greedy, harmful, impure, moved by joy and sorrow, such an actor is pronounced passionate. (27)
+
+** रागी** passionate; **कर्मफलप्रेप्सुः = कर्मणः फलस्य प्रेप्सुः** of action, of the fruit, desirous; **लुब्धः** greedy**; हिंसात्मकः = हिंसा आत्मानि यस्य सः** cruelty, in self, whose, he; **अशुचिः** impure; **हर्षशोकान्वितः = हर्षेण च शोकेन च अन्वितः** with joy, and, with sorrow, and, followed, **कर्ता** actor; **राजसः** râjasic; **परिकीर्तितः** is named.
 </details>

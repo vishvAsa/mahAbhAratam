@@ -35,9 +35,30 @@ title = "08 अहं सर्वस्य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am the source of all, everything is produced out of Me, knowing thus the wise worship Me with devotion.
+
+How through the knowledge of (this) glory and power (of the Lord) complete realization is attained, is being shown in four verses beginning with: I am etc. I am the source of all the world through My glories, Brighu and others; everything, viz., discrimination, knowledge, non-delusion, etc., of the world is produced out of Me—knowing, realizing, thus the wise, the discriminative, worship Me with devotion, with love.
 </details>
 
 <details><summary>Telang</summary>
 
 The wise, full of love, worship me, believing that I am the origin of all, and that all moves on through me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+l am the origin of all, from Me everything evolves;—thus thinking the wise worship Me with loving consciousness.
+
+> *Note:* Loving consciousness—of the One Self in all.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I am the Generator of all; all evolves from Me; understanding thus, the wise adore Me in rapt emotion.(8)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+I am the Generator of all; all evolves from Me; understanding thus, the wise adore Me in rapt emotion. (8)
+
+**अहं** I; **सर्वस्य** of all; **प्रभवः** the generator; **मत्तः** from me; **सर्वे**all; **प्रवर्तते** evolves; **इति** thus; **मत्वा** having thought; **भजंते** worship; **मां** me; **बुधाः** the wise; **भावसमन्विताः = भावेन समन्विताः** with emotion, endowed.
 </details>

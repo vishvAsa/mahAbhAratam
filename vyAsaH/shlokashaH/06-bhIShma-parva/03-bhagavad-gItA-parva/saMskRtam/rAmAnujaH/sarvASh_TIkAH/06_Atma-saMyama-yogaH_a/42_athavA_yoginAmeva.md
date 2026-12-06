@@ -65,6 +65,8 @@ Thus, these two types of birth - one in the family of those who are fit to pract
 <details><summary>Govindacharya</summary>
 
 'Or, he is born in a family of wise yogīs, but this kind of birth indeed is in this world most seldom merited.
+
+If he had diverged from Yoga almost at the stage of fruition, he is (now) born in a family of illuminated sages (yogīs), or those who are themselves versed in the Science of Yoga and can indoctrinate others too in it. In both these cases, difficult among mankind is such re-incarnation viz; (1) that of being born among the yoga-fit, and (2) of being born among the yoga-full. When it doth take place, it is a result of the efficacy of Yoga pursued to a certain extent already and discontinued for (some reason or the other).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -226,4 +228,9 @@ themselves and can also teach Yoga – that is what is meant. In the previous sl
 योगोपक्रमयोग्यानाम् and here योगं कुर्वतां स्वयमेव योगोपदेशक्षमाणाम् – both these are impossible to attain  
 
 for those who are attached to material benefits only.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Or, the devotee who drifted away from Yoga (who has fallen from Yoga at a very very advanced stage), will be born in a family of very wise Yogi-s, who are highly knowledgeable and capable of teaching Yoga to others. But such a birth, in that kind of a family of wise Yogi-s is very difficult to get (one-in-a-Million will get that kind of birth).
 </details>

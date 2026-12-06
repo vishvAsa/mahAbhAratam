@@ -35,9 +35,32 @@ title = "37 अयतिः श्रद्धयोपेतो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Arjuna asked: He who, though endowed with faith, strives not, and whose mind wanders from Yoga—failing to attain the fruition of Yoga, what goal, O Krishna, does a person attain..
+
+What goal does one reach who somehow has failed to attain realization for want of practice and dispassion? This Arjuna asked: He who etc. He who at the outset takes to Yoga endowed with faith and not hypocritically, but who later strives not, does not put in proper effort, i.e., is slack in practice; and whose mind wanders from Yoga, i.e., is inclined towards sense-objects, in other words, one of indifferent dispassion; thus owing to slackness of practice and dispassion, failing to attain the fruition of Yoga, i.e., knowledge, what goal does he attain?
 </details>
 
 <details><summary>Telang</summary>
 
 Arguna said: What is the end of him, O Krishna! who does not attain the consummation of his devotion, being not assiduous, and having a mind shaken off from devotion, (though) full of faith?
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Arjuna said: Though possessed of Shraddhâ but unable to control himself, with the mind wandering away from Yoga, what end does one, failing to gain perfection in Yoga, meet, O Krishna?
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Arjuna said :
+
+He who is unsubdued but who possesseth faith, with the mind\*[^82] wandering away from yoga, fail -ing to attain perfection in yoga, whatpath doth he tread, O Krishna?
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**Arjuna said:**
+
+He who is unsubdued but who possesseth faith, with the mind wandering away from yoga, failing to attain perfection in yoga, what path doth he tread, O Kṛiṣhṇa? (37)
+
+** अ-यतिः** un-subdued; **श्रद्धया** by (with) faith; **उपेतः** endowed; **योगात्** from yoga; **चलितमानसः=चलितं मानसं यस्य सः** strayed, mind, whose, he; **अ-प्राप्य** not having attained; **योगसंसिद्धिं=योगस्य संसिद्धि** of yoga, perfection; **कां** to what; **गति** path; **कृष्ण** O Kṛiṣhṇa; **गच्छति** goes (he).
 </details>

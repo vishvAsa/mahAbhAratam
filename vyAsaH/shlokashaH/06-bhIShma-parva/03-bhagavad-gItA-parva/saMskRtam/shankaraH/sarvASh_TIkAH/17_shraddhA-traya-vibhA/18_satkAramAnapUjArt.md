@@ -85,7 +85,12 @@ title = "18 सत्कारमानपूजार्थन् तपो"
 
 <details><summary>Mahadeva Sastri</summary>
 
-That austerity which is practised with the object of gaining good reception, honour and worship, and with hypocrisyfootnote{With no sincere belief, for mere show.—A.}, is said to be of thisfootnote{Yielding fruit only in this world—A.} world, to be Râjasic, unstable and uncertain.
+That austerity which is practised with the object of gaining good reception, honour and worship, and with hypocrisy[^ms_17_18_v_1], is said to be of this[^ms_17_18_v_2] world, to be Râjasic, unstable and uncertain.
+
+[^ms_17_18_v_1]: With no sincere belief, for mere show.—A.
+[^ms_17_18_v_2]: Yielding fruit only in this world—A.
+
+Good reception : in such words as 'Here is a good brâhmaṇa of great austerities.' Honour : the act of rising to greet, of making a reverential salutation, &c. Worship : the washing of feet, adoring and feeding. Unstable : as productive of a transient effect.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -105,4 +110,24 @@ That austerity which is practised with the object of gaining good reception, hon
 तदर्थं केवलं दम्भेन चैव यत् तपः क्रियते  
 तत्तपो राज-समनियत-फलत्वाच्चलं क्षण-भङ्गुरत्वाद् अध्रुवम् इति च प्रोक्तम् ।  
 तामसं तप आह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—सात्त्विकं तप उक्त्वा राजसं तप आह—सत्कारेति । व्याख्या—सत्कारः ऽसाधुरयं तपस्वीऽत्येवंस्तुतिरूपः साधुकारः । मानः प्रत्युत्थानाऽभिवादनादिरादरः, पूजा पादप्रक्षालनार्चनभोजनदानादिः । सत्कारश्च मानश्च पूजा च सत्कारमानपूजाः, ताभ्य इदम् इति सत्कारमानपूजार्थम् सत्कारमानपूजारूपफललाभार्थमित्यर्थः । दम्भेन चैव तथा धर्मध्वजितवेनैव न तु आस्तिक्यबुद्ध्या, यत् तपः क्रियते तत् तपो राजसं रजोगुणनिर्वृत्तं चलम् क्षणिकफलम् अध्रुवम् अनियत फलम्, इह अस्मिन्नेव लोके फलदं यदि किञ्चित्फलदं स्यात् न तु लोकान्तरे पुण्यफलमित्यर्थः । प्रोक्तं कथितं शिष्टैः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+साधुरयं तपस्वीति स्तुतिः सत्कारः, प्रत्युत्थानाभिवादनादि-मानः, पादप्रक्षालनधनदानादिः पूजा, एतदर्थे दम्भेनैव केवलधर्मध्वजित्वेनैव, न त्वास्तिक्यबुद्धया यत्तपः क्रियते अत एव चलमत्यल्पकालस्थाय्यैहिकसत्कारादिफलम्, अध्रुवं तत्रापि नियमशून्यं तत्तपो राजसं प्रोक्तम् ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+राजसं तपः आह । सत्कारेति । हे पार्थ! नरैः पुरुषैः इति शेषः । सत्कारमानपूजार्थं सत्कारः साधुवादः ‘अयं तापसः धर्मात्मा अनेन सदृशः कोऽपि नास्ति’— इति साधुवादः च मानः प्रत्युत्थानाभिवादनपूर्वकसन्मानः च पूजा गोधनान्रवस्त्रादिदानपूजा सत्कारमानपूजाः सत्कारमानपूजाभ्यः इति सत्कारमानपूजार्थं चेत्यपरं दंभेन परैः सत्कारमानपूजाविहीनोऽपि स्वयमेव अहं धर्मात्मा इति धर्मध्वजित्वेन यत् प्रसिद्धं तपः अनुष्ठानं क्रियते विद्वज्जनैः इति शेषः । यत् प्रसिद्धं तपः अनुष्ठानं इह लोके राजसं रजसः रजोगुणयुक्तस्य इदं राजसं प्रोक्तं उच्चारितं सत्कारादिकास नया कृतम् । कथंभूतं तपः । चलं चंचलं अनित्यम् । पुनः कथंभूतम् । अध्रुवं क्षणिकं फलव्यभिचारम् ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+सत्कारेति । सत्कारश्च मानश्च पूजा च सत्कारमानपूजाः । सत्कारः साधुरयं तपस्वीति प्रत्ययः । मानः प्रत्युत्थानाभिवादनादिः । पूजा पादप्रक्षालनार्चनादिः ।
 </details>

@@ -68,6 +68,16 @@ Of mountains, namely, of those mountains which shine with peaks, I am Meru.
 <details><summary>Govindacharya</summary>
 
 'Of the Rudras, I am Śaṅkara; of the Yakshas and Rakshas, I am Vitteṣa; of the Vasus, I am Pāvaka; of the mountains, I am Meru.'
+
+Of the eleven Rudras[^gov_10_23_1], I am Śaṅkara; of the Yakshas and Rakshas, I am Vitteṣa = (lit: the Lord of Riches) = Vaiśravaṇa = Kubera.
+
+[^gov_10_23_1]: Vāyu: Pur: (1) Ajaikapād, a (2) Ahvi-bradhna, (3) Hara, (4) Nir-ṛita, (5) Īśvara, (6) Bhuvana, (7) Aṅgarāka (8) Ardha-ketu, (9) Mṛityu, (10) Sarpa, (11) Kapālin.
+
+Of the eight Vasus[^gov_10_23_2], I am Pāvaka.
+
+[^gov_10_23_2]: (1) Āpa, (2) Dhruva, (3) Soma, (4) Dhava, (5) Anila, (6) Anala or Pāvaka, (7) Pratyūsha, (8) Prabhāsa. (See Vish: Pur:).
+
+Among the mountains crowned with peaks, I am Meru.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -198,4 +208,13 @@ Eight Vasus are mentioned as – आप:, ध्रुव:, सोम:, धर�
 मेरु: शिखरिणाम् – Later mountains without peaks are mentioned as स्थावराणां हिमालय:. So शिखरिणाम्  
 
 is taken to mean mountains which shine with high peaks. And among them Meru is superior due to having Golden peaks etc.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Of the Eleven Rudhra-s, I am Sankara and among the Yaksha-s and Raakshasa-s, I am Kubera, the care-taker of Wealth of all gods (the Treasurer of gods - Kubera means the most ugliest looking person). Among the Eight Vasu-s, I am Agni (the god of Fire) and among the mountains, I am Mount Meru.
+
+(the 11 Rudhra-s are Hara, Bahuruupa, Thrayambaka, Aparaajitha, Vrushaakapi, Sambhu, Kapardhi, Raivatha, MrugavyaaDha, Sarva and Kapaali. There are some variations in the names of 11 Rudhra-s and 8 Vasus in different PuraaNa-s. The Eight Vasuus are Dhara, Dhruva, Soma, Ahaha, Anila, Agni, Prathyuusha and Prabhaasa).
+
+(Lord Sri-Krishna’s AmSa-s are Sankara, Kubera, Agni and Mount Meru)
 </details>

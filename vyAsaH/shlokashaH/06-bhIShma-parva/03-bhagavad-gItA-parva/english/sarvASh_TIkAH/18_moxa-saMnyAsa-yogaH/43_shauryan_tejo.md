@@ -35,9 +35,33 @@ title = "43 शौर्यन् तेजो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Heroism, boldness, firmness, dexterity, not fleeing from the battle, generosity and lordliness, are the duties of a Kshatriya born of his nature.
+
+The natural duties of a Kshatriya are being stated: Heroism etc. Heroism, valour; boldness, spiritedness; firmness, steadiness; dexterity, skilfulness; not fleeing from the battle, not turning away (from the enemy), generosity, liberality; lordliness, leadership—these are the duties of a Kshatriya born of his nature.
 </details>
 
 <details><summary>Telang</summary>
 
 Valour, glory, Courage, dexterity, not slinking away from battle, gifts, exercise of lordly power, this is the natural duty of Kshatriyas.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Agriculture, tending of cattle, and trade, are the natural duties of Vaisyas.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Prowess, boldness, fortitude, dexterity, and also not flying from battle, generosity and sovereignty are the duties of the Kshatriyas, born of (their own) nature.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Prowess, splendour, firmness, dexterity, and also not flying from battle, generosity, the nature of a ruler, are the Kshattriya duty[^178], born of his own nature.(43)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Prowess, splendour, firmness, dexterity, and also not flying from battle, generosity, the nature of a ruler, are the Kṣhattriya duty, born of his own nature. (43)
+
+** शौर्यं** prowess; **तेजः** splendour; **धृतिः** firmness; **दाक्ष्यं** dexterity; **युद्धे** in battle; **च** and; **अपि** also; **अपलायनम्** not fleeing; **दानं** gift; **ईश्वरभावः = ईश्वरस्य भावः** of a lord, the nature; च and; **क्षात्रं**belonging to the Kṣhattriya;**कर्म** action; **स्वभावजं** own-nature-born.
 </details>

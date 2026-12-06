@@ -124,6 +124,24 @@ Aspiring for eternal communion with Me, desiring eternal union with Me, they wor
 <details><summary>Govindacharya</summary>
 
 'By ever chanting hymns of Me, in firm resolve engaged in My services, falling prostrate before Me in rapt love, the hopers of eternal union with Me, meditate on Me.'
+
+Overwhelmed with intense love for Me, they discover that it is impossible to support existence for even an infinitessimal part of a moment without being engaged in singing My names, or in holy exercises, or falling prostrate before Me, (the physical representation of the humbleness and poverty of the soul, and offering of self in love).
+
+They repeat and call upon My names,—which connote the several distinguishing attributes of My nature,—their frames quivering and hairs bristling with joy, thrilled in holy excitement at such recollections, their voices tremulous and convulsed with holy joy, uttering broken speech, and constantly reapeating in yearning notes such names as Nārāyaṇa,[^gov_9_14_1] Kṛishṇa,[^gov_9_14_2] Vāsudeva[^gov_9_14_3] etc.
+
+[^gov_9_14_1]: 'Or the Eternal Lord of Bliss,—in Whom all the nārāḥ or eternal hosts of psychical and material entities ever live, move and have their being, and who, consequently, is designated their Ayana or Sustainer, Mover and Final Goal (according to the threefold etymology of the word Ayana).' P: 87. Engl: Tran: Tatva-traya. Also see note 5, p: 8.
+
+[^gov_9_14_2]: See note: 2, p: 18.
+
+[^gov_9_14_3]: See note 2, p: 246; note 2, p: 261.
+
+With equal zeal are they assiduous in the performance of holy duties and worship, as helps to which, in firm determination, they employ themselves in the laying out of gardens and construction of temples etc.
+
+They stretch themselves on the ground—(overcome by holy passion)—like a fragile reed, regardless of dust, mire or pricking pebbles, all the eight[^gov_9_14_4] members of the body—the heart (manas), the intellect (buddhi), the sense of self-regard (abhimāna), the two hands and the two feet, and the head—falling prostrate in united concerted devotion and worship.
+
+[^gov_9_14_4]: 'Mano buddhyabhimānena &c.'
+
+Ever and incessantly praying (in accents of love) to be eternally united to Me, they ever meditate on Me and worship Me, with the vivid fervent appeal that in holy service they may realize their true ātma-nature of abasement and abnegation (dāsya).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -486,4 +504,11 @@ with Lord. The pratyaya क्त is in आशंसार्थ – so bhashya 
 servitude to Bhagavan for ever यावदात्मभावि – that is the specialty of that नित्ययोग – and they  
 
 have their mind firmly established in it is explained in bhashya. Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such Mahaathma-s (great-souls - Naaradha, Prahlaadha etc..,), desiring an eternal communion with Me, always worship me (in sarva-kaala-sarva-avasTha-s) with overwhelming love (Bhakthi), singing My glories at all times (chanting My names as Sriman-Narayana, Govindha, Dhaamodhara, MaaDhava, Sri-Krishna, Sri-Raama, Vaasudheva, etc..,), striving with steadfast resolution (that Bhagavaan Sri-Krishna is the Supreme Lord of all beings), and prostrating before Me with utmost devotion.
+
+(saashtaanga-dhanda-praNaama – with all the eight parts of the devotees – 2 legs, 2 hands, head, Mind, BuDhdhi and Ahamkaara. Great Bhaagavatha-s like Naaradha, Prahlaadha, Ambariisha, etc.., and recently Annamayya, Miiraa-Bai, Raamadhaas, Purandhara-dhaasa etc.., have totally dedicated themselves to serve the Supreme Lord Sriman-Narayana, in sarva-kaala-sarva-avasTha-s, every second of their lives. At present also, there are many devotees, who have totally surrendered to Bhagavaan Sri-Krishna and sacrificed their lives to propagate SaraNaagathi as a sure means of attaining His Lotus-Feet in Sri-VaikunTam, at the end of this life itself. SaraNaagathi is open to all devotees, irrespective of the family in which we are born, does not matter man or woman or whatever be the past sins committed knowingly or unknowingly and guarantees Salvation to all who accept SaraNagathi, at the end of this life itself, as long as we don’t commit Bhaagavatha-apachaaram and maintain Pathivratha-Bhakthi).
 </details>

@@ -39,6 +39,8 @@ If in delusion, you do not wage this war, which has started and which is the dut
 <details><summary>Govindacharya</summary>
 
 'If thou wouldst not engage in this righteous war, thou shouldst then be sacrificing thy duty and fame, incurring also sin.'
+
+If through blind sentiment or ignorance, thou shouldst fail to perform duties incumbent on a Kshatraya, viz., the prosecution of this impending contest, thou shouldst then have not only to forego the most excellent reward that would accrue to thee on the due performance of one's own bounden duty, but shouldst also have to stake the reputation depending on victory; and instead, thou shouldst have to contract great sin.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -182,4 +184,9 @@ we do not see here but get the fruits in another birth – is धर्मफल
 are निरतिशय – कीर्ति and सुख. Not only you will lose these two but you will  
 also get पाप which will lead to निरतिशयदु:ख. पाप is अदृष्टप्रत्यवाय. There is  
 also दृष्टप्रत्यवाय is being told in the next sloka.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“But, if you decide not to fight in this justified war, you will be failing in your prescribed duty, lose your honor as a hero and you will incur only sin (for having abandoned your ordained duty (in the Varna-AaSrama-Dharma as a Kshathriya, and also you are well-trained, and obtained the great PaaSupatha-Asthra from Umaa-pathi – Sankara and for what purpose, Bhagavaan Sri-Krishna is questioning Arjuna).
 </details>

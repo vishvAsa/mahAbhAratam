@@ -221,7 +221,21 @@ There is no specific restrictions of the Yugas like Krta, Treta etc., for the ap
 
 <details><summary>Govindacharya</summary>
 
-'For protecting the virtuous and destroying (punishing) the wicked, and for firmly re-installing dharma, am I born from yuga to yugafootnote{Kṛita-Yuga with Sandhis = 4800 × 360 = 1,728,000 mortal years. / Tretā-Yuga do. do. = 3600 × 360 = 1,296,000 do. do. / Dvāpara-Yuga do. do. = 2400 × 360 = 864,000 do. do. / Kali-Yuga do. do. = 1200 × 360 = 432,000 do. do. / Total. 4,320,000 = a Mahā-Yuga. Also vide note 29 p: 135. (Read Vishṇu-purāṇa, I-3).} (age to age).'
+'For protecting the virtuous and destroying (punishing) the wicked, and for firmly re-installing dharma, am I born from yuga to yuga[^gov_v_4_8_1] (age to age).'
+
+[^gov_v_4_8_1]: Kṛita-Yuga with Sandhis = 4800 × 360 = 1,728,000 mortal years. / Tretā-Yuga do. do. = 3600 × 360 = 1,296,000 do. do. / Dvāpara-Yuga do. do. = 2400 × 360 = 864,000 do. do. / Kali-Yuga do. do. = 1200 × 360 = 432,000 do. do. / Total. 4,320,000 = a Mahā-Yuga. Also vide note 29 p: 135. (Read Vishṇu-purāṇa, I-3).
+
+Sādhus: are the good and virtuous, the godly, the eminent Vaishṇavas (or worshippers of the All-Pervading Spirit = Vishṇu[^gov_4_8_1]), who are seeking Me out as their Shelter. They are those who feel that without seeing Me—Whose names and wonderful works transcend the powers of speech and mind—they cannot live and move, cannot support their very being. They are those to whom a single moment of My absence from their memory, is as it were a kalpa.
+
+[^gov_4_8_1]: The 259th, 663rd name of God, derived from the root : 'Viśh!, vyāptau.'—'Yasmād vishṭam idam sarvam tasya śaktyā mahātmanaḥ, tasmāt sa proch yate Vishṇuḥ viṣer-dhātoḥ praveśanāt'. (Āditya-purāṇa) Also 'Vishṇur vikramaṇād-devaḥ' (Mahābhā: Ud: Par. 69-15.
+
+For the protection of these holy men,—lest they, in their agony at not seeing Me, pine away—, I grant them the privilege (or right) to be able to see Me and My doings, and hold converse with Me, and so on.
+
+For this purpose, viz., (1) protecting the good, (2) destroying the wicked (the doers of heinous things,—sinners), who stand in contrast to the good, and (3) for re-instating the Vaidīk or Veda-forms of dharma, which had suffered decay, I take Incarnations. Dharma is, in fact Modes of My '' Worship, (in order to attain salvation, or other minor objects which men may aspire for through Me), and My manifestations as Avatāras serve as Objects of that worship. And (hence), I become like the devas, like men etc., from age to age :
+
+'Age to age (yuga to yuga)'': is to imply that I should incarnate whenever I chose, not that My Incarnations should be confined to any particular yuga such as the kṛita, tretā etc.[^gov_4_8_2]
+
+[^gov_4_8_2]: See note 1, p. 141.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -456,4 +470,11 @@ Establishing by several means including by HIMSELF.
 sloka as युगे युगे (repetition) is commented as कृत-त्रेतादि. It is not that HE manifests every Yuga or  
 during a particular Yuga etc. Whenever there is a need for all these – साधुपरित्राण, धर्म संस्थापन,  
 दुष्कृत् विनाश HE manifests which ever Yuga it is and again and again if needed.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“For protecting the good people (Virtuous, who are completely surrendered to Me), and for destroying all the evil-doers (aDharma-varthi-s – Raakshasa-s) and for establishing the right Vedhic Dharma, I (Bhagavaan Sri-Krishna) will incarnate in every Yuga.
+
+(The 4 Yuga-s that go in a cycle are KRutha or Sathya-Yuga, Thretha-Yuga, Dhvaapara-Yuga and Kali-Yuga. The purpose of His Incarnations is mainly to offer protection to His devotees. At the Same time, He will also wipe out all those wicked people who are opposed to such devotees and who are hurting those devotees. The destruction of the wicked is only secondary to Him, and protection of His Devotees is His Primary goal, as seen in the Supreme Lord Sriman-Narayana’s Billions of Incarnations, like Sri-Varaaha, Sri-Nara-Simha, Lord Sri-Raama-Chandhra, Bhagavaan Sri-Krishna, etc..,)
 </details>

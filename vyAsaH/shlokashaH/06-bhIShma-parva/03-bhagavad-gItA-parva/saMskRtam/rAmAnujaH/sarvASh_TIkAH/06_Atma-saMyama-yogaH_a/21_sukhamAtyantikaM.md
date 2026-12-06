@@ -112,3 +112,8 @@ where, remaining in that Yoga, one does not 'swerve from that state,' because of
 
 'That, wherein one feels infinite intellectual bliss in excelsis; that, wherein once planted firmly, no one would be inclined to retire from its (beatific) experience;'
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A Yogi knows that the unlimited happiness (Brahma-anubhavam) can only be experienced through intuition, by the intellect and not by the senses. A Yogi once established in the path of Yoga, will never swerve (deviate / detour) from that path (of realizing the Supreme Lord Sriman-NarayaNa / Bhagavaan Sri-Krishna, either by practicing one of the 32-Upaasana-s of Pure Bhakthi-Yoga or through SaraNaagathi).
+</details>

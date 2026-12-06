@@ -35,9 +35,39 @@ title = "40 अज्ञश्चाश्रद्दधानश्च"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who is ignorant, wanting in faith, and of a doubting mind is ruined; for the doubting man there is neither this nor the other world, nor happiness.
+
+After describing a fit aspirant for knowledge, the opposite, an unfit aspirant, is being described: He who etc. He who is ignorant, who has not grasped the teaching of the Guru, or, though he may somehow have knowledge (of it), is wanting in faith in it; or, though he may have faith in it, is of a doubting mind, as to whether it would fructify in him or not—such a person is ruined, fails to reach his goal. Of these three, again, the doubting man perishes in all respects, for he has neither this world, since acquisition of wealth, marriage, etc. are impossible for him, nor has he the other world, since he has not acquired any merit[^sr1], nor happiness, since owing to his very doubt enjoyment is an impossibility in his case.
+
+[^sr1]: As a result of performing his duties.
 </details>
 
 <details><summary>Telang</summary>
 
 He who is ignorant and devoid of faith, and whose self is full of misgivings, is ruined. Not this world, not the next, nor happiness, is for him whose self is full of misgivings.
+</details>
+
+<details><summary>Ganguli</summary>
+
+One who hath no knowledge and no faith, and whose minds is full of doubt, is lost.
+
+Neither this world, nor the next, nor happiness, is for him whose mind is full of doubt.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The ignorant, the man without Shraddhâ, the doubting self, goes to destruction. The doubting self has neither this world, nor the next, nor happiness.
+
+> *Note:* The ignorant: one who knows not the Self.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But the ignorant, faithless, doubting self goeth to destruction ; nor this world, nor that beyond,nor happiness, is there for the doubting self. (40)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But the ignorant, faithless, doubting self goeth to destruction; nor this world, nor that beyond, nor happiness, is there for the doubting self) (40)
+
+**अ-ज्ञः** un-knowing; **च** and; **अ-श्रद्दधानः**non-believing; **च** and; **संशयात्मा** = **संशयः आत्मा यस्य सः**doubt, self, whose, he; **विनश्यति** is destroyed;**न** not; **अयं** this; **लोकः** world; **अस्ति** is; **न** not; **पर** beyond; **न** not; **सुखं** happiness; **संशयात्मनः** of (for) the doubting-self.;
 </details>

@@ -77,6 +77,14 @@ You should perform them; you should accept them alone.
 <details><summary>Govindacharya</summary>
 
 'Hence thy Authority is Ṣāstra, to judge what is duty and not. Knowing what Ṣāstra's canons teach and do enjoin, it is now for thee to act.'
+
+Ṣāstra alone is thy Supreme Authority deciding for thee what is worthy for thee to adopt and what is worthy to reject.
+
+What Ṣāstra-canons teach and enjoin are what the Vedas and their exegetic Codes, viz., Dharma-Ṣāstra (= Moral social Institutes) Itihāsas and Purāṇas (=legendary lore of men and Gods) etc, teach as regards (1) the Highest Truth of Purushottama, and enjoin (2) works or services which are pleasing to Him, and constituting Means to reaching Him. Knowing both these, (1) Truth and (2) Works,—neither more nor less,—it is meet for thee now to act in accordance therewith.
+
+OM TAT SAT
+
+Thus closes the Sixteenth Discourse, Named, Daiv-Āsura-Sampat-Vibhāga-Yoga, Or the Book of the Division of the Divine and the Undivine, With Ṣrī Rāmānujā's Commentary thereon, Between Ṣrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Theosophy of the Upanishads, Of the Chants of Ṣrī, Bhagavān, The Bhagavad-Gītā.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -363,4 +371,22 @@ Summary of this chapter: Page 51 of 52 [[P52]] 1. Daivee, aasuree sampath – da
 षोडशोऽध्यायः  
 
 Page 52 of 52
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Therefore, let the Scriptures – Vedha-s (if not Bhagavad-Gita), be your Authority, while determining what actions should be done and what actions should not be done. After knowing what is permitted to be done by the injunctions – commandments of the Scriptures, you should perform only such activities, here (in this material world).
+
+(ViDhi means injunctions. Vedhic knowledge alone can reveal the Supreme Lord Sriman-Narayana, as mentioned in Bhagavad-Gita 15-15. Lord Sriman-Narayana is the one who grants the fruits of all actions prescribed in the Vedha-s, including the Kaamya-Karma-s – desire-motivated actions, as given in Bhagavad-Gita 7-21 and 7-22. The rest of the Scriptures – Dharma-Saasthra-s like the Manu-Smruthi etc.., and the Ithihaasa-s like RaamaayaNa and Maha-Bhaaratha, and the PuraaNa-s like Vishnu-PuraaNa, Srimath-Bhaagavatham etc… are only supplementing the Vedhic Injunctions. If we find any of the teachings in the present day available PuraaNa-s contradictory to the teachings in the Vedhic Injunctions, those writings in those PuraaNa-s are to be considered as interpolations and / or extrapolations to the original PuraaNa-s, as decided by our learned Puurva-Aachaarya-s).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे  
+दैवासुर-सम्पद्-विभाग-योगो नाम षोडशो ऽध्यायः ॥१६॥
+
+Ithi Sriimath Bhagavath Giithaasu Upanishathsu Brahma vidhyaayaam  
+Yoga Saasthre Sri Krishna-Arjuna samvaadhe dhaiva-asura sampath  
+vibhaaga Yogo naama shodaSa:-aDhyaaya: 16
+
+Thus ends the Sixteenth Chapter named dhaiva-asura sampath-vibhaaga Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Lord Sri- Krishna and Arjuna.
+
+***
 </details>

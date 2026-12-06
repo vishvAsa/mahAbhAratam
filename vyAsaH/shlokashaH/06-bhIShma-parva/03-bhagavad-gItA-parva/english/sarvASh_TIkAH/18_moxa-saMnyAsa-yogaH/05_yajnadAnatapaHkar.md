@@ -35,9 +35,39 @@ title = "05 यज्ञदानतपःकर्म न"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Work in the form of sacrifice, gift and austerity should not be relinquished, but should indeed be performed; (for) sacrifice, gift and austerity are sanctifying to the wise.
+
+At first the final truth is being stated in the two verses beginning with: Work etc. To the wise, the discriminative, (they are) sanctifying, i.e., leading to the purification of the mind.
 </details>
 
 <details><summary>Telang</summary>
 
 The actions of sacrifice, gift, and penance should not be abandoned; they must needs be performed; for sacrifices, gifts, and penances are means of sanctification to the wise.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The work of Yajna, gift and austerity should not be relinquished, but it should indeed be performed; (for) Yajna, gift and austerity are purifying to the wise.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+'Tis well set forth, O Chaser of thy Foes!  
+Renunciation is of threefold form,  
+And Worship, Penance, Alms, not to be stayed;  
+Nay, to be gladly done; for all those three  
+Are purifying waters for true souls!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Acts of sacrifice, gift and austerity should not be relinquished, but should be performed;
+
+sacrifice, gift and also austerity are the purifiers of the intelligent.(5)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Acts of sacrifice, gift and austerity should not be relinquished, but should be performed; sacrifice, gift and also austerity are the purifiers of the intelligent. (5)
+
+**यज्ञदानतपःकर्म** acts of sacrifice, gift, and austerity; **न** not; **त्याज्यं** should be abandoned; **कार्यम्** to be done; **एव** even; **तत्** that; **यज्ञं** sacrifice; **दानं** gift; **तपः** austerity **च** and; **एव** even; **पावनानि** purifiers **मनीषिणाम्** of the wise.
 </details>

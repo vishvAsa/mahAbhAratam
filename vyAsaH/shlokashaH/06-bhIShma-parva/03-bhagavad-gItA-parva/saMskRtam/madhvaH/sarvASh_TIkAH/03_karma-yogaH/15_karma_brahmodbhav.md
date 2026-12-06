@@ -15,4 +15,31 @@ title = "15 कर्म ब्रह्मोद्भवम्"
 <details><summary>Subba Rau</summary>
 
 Know thou that Karma has its source in Brahman; Brahman has its source in Letters (Akshara); [and letters issue from beings]; the all-pervading Brahman is ever established in Yagna (sacrifice).
+
+V. Brahman: Para Brahman, the Supreme Lord, from whom all activity proceeds. Has its source in Letters: is revealed by the Vedas which are called Akshara or the Imperishable, being Eternal Testimony. The sense of the first two clauses is: only when Duty is known as it is through the Vedas, Brahman enables Jiva to do righteous duty. And Letters....beings: this link in the chain should be supplied in order to complete the circle or wheel here spoken of. Thus: According to the aforesaid series of relations, Brahman is to be revealed to us through Yagna; so Brahman is said to be established in it (sacrifice). Since the Lord is always present in it in a special manner, and, if the wheel of the world should be allowed to move on smoothly by the observance of such Yagna, twofold merit is acquired, that is, the person has contributed to the well-being of all creatures and to the revelation of the Supreme Self. (15.)
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+ब्रह्माक्षरसमुद्भवम् । तस्मात् सर्वगतं ब्रह्म नित्यं यज्ञे प्रतिष्ठितम् इत्यत्र अक्षरो वेदः, तस्मात् समुद्भवः सम्यक्प्रतिपादनेन व्यक्तीकरणं यस्य तत्तथोक्तम् । तस्मात् स्वप्रतिपादकवेदविहितत्वात् ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+‘कर्म ब्रह्मोद्भवम्’ इत्यत्र ‘ब्रह्म वेदः स उद्भवः प्रकाशको यस्य तद् ब्रह्मोद्भवम्’ इति परेषां भाष्यं सप्रतीकमर्थतोऽनुवदति– कर्म ब्रह्मोद्भवं ब्रह्मणा वेदेन प्रकाश्यमितीति ॥ ब्रह्मशब्देन वेदग्रहणे किं परेणापराद्धम् ? इत्यतः ‘मुख्यस्य निर्विशेषेण शब्दः’ इति शास्त्रं मनसि निधाय तदर्थमाह– ब्रह्मणः परब्रह्मण इति ॥ कुत इति ॥ ‘कर्म ब्रह्मणो जायते’ इत्येतत् कुतः प्रमाणाज्ज्ञातव्यमित्यर्थः । एषः परमात्मा । ‘बुद्धिर्ज्ञानम्’ इति गीतावचन एव ‘भवन्ति भावा भूतानाम्’ इति भावशब्देन बुद्ध्यादिधर्माणां जीवनिर्वर्त्यसर्व-कर्मणां च ‘मत्त एव’ इति भगवदेकायत्तत्वश्रवणादिति भाष्यार्थः ।
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+‘कर्म ब्रह्मोद्भवम्’ इत्यत्र ब्रह्मशब्दोक्तो वेद उद्भवशब्दोक्तः प्रकाश इत्येतामपव्याख्यामपाकर्तुं तावद्ब्रह्मशब्दोक्तं परब्रह्म, उद्भवशब्दोक्तं जन्मेति सप्रमाणकं सम्यगेव व्याचष्टे– कर्मेति ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+‘कर्म ब्रह्मोद्भवम्’ इत्येतत् ‘कर्म वेदेन प्रकाश्यते इति’ इत्यपव्याख्यां दूषयितुं व्याचष्टे– कर्मेति ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+कर्म च परब्रह्मोद्भवम्। ‘एष ह्येव साधु कर्म कारयति एष ह्येवासाधु कर्म कारयति’ इत्यादिश्रुतेः। कीदृशं ब्रह्म? अक्षरसमुद्भवं वेदाभिव्यङ्ग्यम्, वेदैकप्रमाणकम्। ‘शास्त्रयोनित्वात्’¹ इति सूत्रात्। ‘यश्छन्दसामृषभो विश्वरूपः छन्दोभ्योऽध्यमृतात् सम्बभूव’ इत्यादिश्रुतेश्च। शास्त्रं योनिः = अभिव्यक्तिकारणं यस्य तदित्यर्थः। यस्मादेवं परम्परया यज्ञपर्जन्यान्नभूतवेदद्वारा यज्ञाभिव्यङ्ग्यं ब्रह्म, तस्मात् सर्वगतम् अपि ब्रह्म नित्यं यज्ञे विशेषतो भोक्तृत्वादिरूपेण सन्निहितम्²। ³
 </details>

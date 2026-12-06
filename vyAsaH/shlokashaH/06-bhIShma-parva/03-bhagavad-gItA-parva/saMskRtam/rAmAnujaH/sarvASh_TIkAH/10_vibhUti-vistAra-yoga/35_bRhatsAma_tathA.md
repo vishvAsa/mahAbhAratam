@@ -60,7 +60,17 @@ Of seasons, I am the season of flowers (spring).
 
 <details><summary>Govindacharya</summary>
 
-'Similarly, of Sāma-chants, I am the Bṛihat-Sāma; of poetic metres, I am Gāyatrī; of months, I am Mārgaśīrsha;footnote{November-December, called the Agrahāyaṇa, or the month with which the year commenced at one time.} of seasons, I am the Flowery.footnote{April-May (Vasanta).}
+'Similarly, of Sāma-chants, I am the Bṛihat-Sāma; of poetic metres, I am Gāyatrī; of months, I am Mārgaśīrsha;[^gov_v_10_35_1] of seasons, I am the Flowery.[^gov_v_10_35_2]
+
+[^gov_v_10_35_1]: November-December, called the Agrahāyaṇa, or the month with which the year commenced at one time.
+
+[^gov_v_10_35_2]: April-May (Vasanta).
+
+Of Sāma-chants (Vide X-22), I am Bṛihat-Sāma; of Vedic (holy) metres, I am Gāyatrī.
+
+Kusumākara, or the Season of flowers = Vasanta.[^gov_10_35_1]
+
+[^gov_10_35_1]: April-May (Vasanta).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -122,4 +132,11 @@ because Kashava who is the presiding deity - अधिदेवता of that mo
 कुसुमाकरः वसन्तः – The वसन्तऋतु or spring season is well known for bringing happiness to all  
 beings. It is also the season which is prescribed to be the best time for performing ज्योतिष्टोम याग  
 as said वसन्ते वसन्ते ज्योतिषा यजेत.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among all the Saama-Veda hymns, I am the BRuhath-saama. Among all the meters (Sanskrit grammar for composing the Vedhic-Hymns), I am the Gaayathri (SavithRu-Gaayathri with 24 letters). Among all the months, I am MaargaSira (the first month in the Himavantha-Ruthu, sometimes late-November-early-December) and among the six seasons, I am the Vasantha-Ruthu (Spring, when all the flowers bloom, the two months of Chaithra and VaiSaakha of the Lunar Calendar, the auspicious time to do Yajna-s).
+
+(Mahaa-Bhaaratha declares that all of us must always keep the 4-G-s in our minds to avoid rebirth – Ganga, Gaayathri, Giitha - Bhagavath-Giitha & Govindha. Ganga to wash off some of our sins, Gaayathri for attaining Tranquility before we Chant the greatest Ashtaakshara-Manthra, Gita to understand the concept of SaraNaagathi as given in Bhagavad-Gita by Bhagavaan Sri-Krishna and Govindha at whose Divine-Feet, we all should do SaraNaagathi to attain Parama-Padham – Sri-VaikunTam).
 </details>

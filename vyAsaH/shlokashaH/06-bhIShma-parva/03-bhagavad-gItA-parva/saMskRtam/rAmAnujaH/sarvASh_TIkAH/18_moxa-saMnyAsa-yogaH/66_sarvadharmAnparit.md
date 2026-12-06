@@ -931,5 +931,154 @@ _क्षमं_ मम सहानेन,
 
 <details><summary>Govindacharya</summary>
 
-'Renouncing all Dharmas, hold Me as thy Sole Refuge. I will deliver thee from all sins. Grieve not.'footnote{Cp: Matt: IX-2. 'Son, be of good cheer, thy sins be forgiven thee' This verse is known as the Charama-śloka, or the quintessence of Bhagavad-Gīta-teaching. This verse constitutes one of the Three Rahasyas or Mysteries of the Viṣishṭādvaitis, and voluminous Commentaries have been written thereon. Rāmānuja gives here the ordinary interpretation mean-}
+'Renouncing all Dharmas, hold Me as thy Sole Refuge. I will deliver thee from all sins. Grieve not.'[^gov_v_18_66_1]
+
+[^gov_v_18_66_1]: Cp: Matt: IX-2. 'Son, be of good cheer, thy sins be forgiven thee' This verse is known as the Charama-śloka, or the quintessence of Bhagavad-Gīta-teaching. This verse constitutes one of the Three Rahasyas or Mysteries of the Viṣishṭādvaitis, and voluminous Commentaries have been written thereon. Rāmānuja gives here the ordinary interpretation mean-
+
+All Dharmas = All the Paths of Rightousness inculcated in BHAGAVAD-GĪTĀ as Means to Moksha, viz: Karma-yoga, Jñāna-yoga and Bhakti-Yoga.
+
+Renouncing = The practising of these Means as Modes of My worship, and in love; but entirely renouncing or relinquishing,—as explained above (vide Commentary to stanza 4,—(1) the fruit thereof (phala-tyāga) (2) the personal ownership of act, (karma-tyāga) and (3) personal authorship of act (kartṛitva-tyāga);
+
+Hold Me = Adopt Me i. e., reflect that I am solely The Actor, the Worthy of worship, the End. (=the Worthy of acquisition) and the Means.
+
+That this is the kind of Renunciation, the Śāstras warrant, was emphatically asseverated in the opening of this Lecture, in the following manner:—
+
+‘Hear from Me, O Bharata-Best! the truth about this Tyāga (Renunciation). Verily, Renunciation, O Tiger of men! is distinguished as three-fold. (Gī: XVIII-4).
+
+‘That is deemed Sātvika-Renunciation, where attachment, as also fruit, is renounced. (Gī: XVIII-9).
+
+‘Verily for one housed in a body, to desert work wholesale is not possible; but he is called the Renouncer who renounces the fruit of work. (Gī: XVIII-11).
+
+I will from all sins deliver thee: If thou behavest thyself in the manner explained, I will deliver thee from all the sins of omission and of commission, cumulated in the long immemorial past,—sins which stand as a bar against thy reaching Me. Grieve not.’ Another interpretation is this.
+
+Śrī Bhagavān consoles Arjuna in his griefs which may be supposed to be caused by the reflection that Bhakti-ing ‘Bhakti’, whereas a higher interpretation is ‘Prapatti’. An attempt will be made to elucidate this subject in my Second Volume; but in the meanwhile, the Reader is referred to the most valuable Table appended at the end of this work, where he can generally gather some account as to how ‘Prapatti’ differs from ‘Bhakti’. Yoga is one which has to be practised by a person whose sins have (first) entirely ceased and who dearly loves the Lord, but the sins that obstruct at the very outset of the undertaking of Bhakti-Yoga are endless, and it is impossible to exhaust them by expiatory duties occupying but a short duration, and hence Arjuna reflected on his unfitness to launch on Bhakti-Yoga, and cried out in his helplessness. To console Arjuna in this predicament, the Lord may be understood to have counselled him thus:—‘The endless sins hoarded up in the long past are barriers to Bhakti-Yoga being commenced; and to perform, in the short time thou livest, all the expiatory ceremonies prescribed as appropriate to the several kinds of sins committed, such as Kṛicchra, Chāndrāyaṇa, Kūṣmāṇḍa, Vaiṣvānara, Vrātapati, Pavitreshti, Trivṛit, Agniṣṭhoma, et hoc,[^gov_18_66_1]—ceremonies these, of various kinds, countless, and difficult of performance—is out of the question. Therefore give up these Dharmas (of duties otherwise incumbent), and adopt Me in lieu thereof, so as to enable thee to launch on Bhakti-Yoga,—adopt Me, Sole,—Me the Most Merciful,—Me, the Asylum of the Kosmos, demanding no price whatever for admission,—Me, the Ocean of compassion for those who depend on Me.’
+
+[^gov_18_66_1]: Vide note 2, p: 158.
+
+If thou comest to Me thus, I will untrammel thee from all the fetters of the sins described, which obstruct thy embarking on Bhakti-Yoga.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Completely relinquishing all Dharmaas (realizing your inability to practice Jnaana or Karma or Bhakthi-Yoga-s), Surrender to Me alone (Bhagavaan Sri-Krishna) for refuge. I (Bhagavaan Sri-Krishna) will release you from all sins (the reactions of all sins as Karma-Phalam). Do not grieve.
+
+(This is the most Important verse, called the Charama-Sloka of Bhagavaan Sri-Krishna, the complete essence of Bhagavad-Gita. Bhagavaan Sri-Krishna is giving us this unimaginably great offer of SaraNaagati to anyone and everyone, irrespective of our family-of-birth or gender or with no questions asked about past sins committed. A brief and simple-to-understand procedure of SaraNaagathi is given here:
+
+SaraNaagathi is also known as Prapatti OR Bharanyasam OR Bhara-Samarpanam.
+
+Sri Maha-Lakshmi and the Supreme Lord Sriman-NaaraayaNa are considered as our Divine Parents, and They are usually referred to as the Divya-Dampathi-s (the Divine-Couple) and whenever we say Bhagavaan, we actually address both of Them – Sri-Maha-Lakshmi & the Supreme Lord Sriman-NaaraayaNa.
+
+Sri-Vaishnavism is centered around the Philosophical principle that SaraNaagathi (also called Prapatti or Bhara-Nyasam or Bhara-Samarpanam or Total Surrender) at the Holy Feet of the Supreme Lord Sriman-Narayana, is a guaranteed path to attain Salvation (Moksha or Sri-Vaikuntha Prapti or Liberation from the repeated cycles of Births-and-Deaths), at the end of this life itself.
+
+This SaraNaagathi is a Two-Step process in the DheSika Saampradhaayam:
+
+1: Samaasrayanam (also called Pancha-Samskaaram-s): Accepting the Holy imprints of Chakra – SudharSana and Sankha – Paanchajanya on our shoulders, getting a dhaasa-naamam, UurDhva-Pundra-DhaaraNam, upadheSam of the 4 Secret Mantras from an Aachaarya, and ijya - daily worship of the Lord, (to avoid being dragged to Narakam – Hell, by the messengers of the God of Death, Yama or Yama-Dharma-Raaja), and
+
+2: Prapatti (the actual process of Surrender) is given by all Acharya-s in this path of Sri-Vaishnavism, who will offer these 2 procedures to any and all interested devotees, and will guarantee Moksham to all Prapanna-s at the end of this life itself.
+
+No Pre-Requisites for doing SaraNaagathi:
+
+1: It is not at all a pre-requisite that one should be born in a Priest family. We are all eligible to accept SaraNaagathi, in whatever family we are born.
+
+2: It is not at all a pre-requisite that only men can undergo SaraNaagathi. Both Men and Women are equally eligible to undergo SaraNaagathi.
+
+3: It is not at all a pre-requisite that we must be pure and did not make any mistakes before and no questions asked about any and all mistakes we committed in the past.
+
+4: Bhagavaan Sri-Krishna will wipe out all our sins at the time of SaraNaagathi.
+
+Prapaththi has five accessories that are to be understood before SaraNaagathi:
+
+1: Willingness to do only those things that are favourable to Bhagavaan Sri-Krishna,
+
+2: Determination not to do anything that is not favourable to Bhagavaan Sri-Krishna, (like indulging in violence and eating prohibited foods etc.., ),
+
+3: Have Absolute Faith in Bhagavaan Sri-Krishna that He will protect us and also bless us with Salvation at the end of this life,
+
+4: Accepting the Supreme Lord Sriman-Narayana and His Incarnations as our only Saviors,
+
+5: Realize complete helplessness to attain Salvation by any other known means (like Jnaana, Karma or Bhakthi Yoga-s).
+
+Two very Important things that we all must do after SaraNaagathi: 1: Being absolutely loyal to the Supreme Lord Sriman-Narayana and His Incarnations only (those who are in the Vishnu-tattva). Vishnu-tattva-s are limited to the forms of the Lord are: Sriman-Narayana, Vishnu, Raama, Krishna, Srinivaasa, Lakshmi-Nara-Simha, Haya-Griiva, Dhanvanthari, Maha-Lakshmi, Andal, Garuda, Hanuman etc..,) and
+
+2: Always respect all Bhaagavatas (never cause or even think of causing, physical or emotional hurt and / or pain to already surrendered devotees like ourselves).
+
+Role of an Aachaarya: Aachaarya offers SaraNaagathi and His role is very significant and that one’s Aachaarya should be worshipped as much as we worship the Supreme Lord Sriman-Narayana, like accepting the Acharya-Paduka-Teertham everyday, or whenever possible, certainly on DhwaadhaSi day (after fasting on EkaadhaSi) etc..,
+
+Four Important Mantras will be given at the Time of Samaasrayanam (accepting the holy imprints of Sudarsana-Chakra and Panchajanya-Samkha on our shoulders ) – 1:The Ashtaakshara-Manthra of the Supreme Lord Sriman-Narayana; 2: The Dhvaya-Manthra called the twin-Manthra or the SaraNaagathi Mantra, which can be chanted at all Times, at all Places and in all circumstances; 3: The Charama-Sloka of Bhagavaan Sri-Krishna (Bhagavad-Gita Chapter-18 verse-66) and 4: The Sri-Manthra of Sri Mahaa-Lakshmi (who recommends to the Supreme Lord Sriman-Narayana to accept our SaraNaagathi and bless us all with Salvation).
+
+Each of these 4 mantras are to be chanted by every initiated devotee, Everyday, at least 28 times (or more - 108 times or 1,008 times and the only Exception is for Dhvaya-Mantra, which can be chanted always, at any and all times and in all circumstances).
+
+Post-SaraNaagathi code of conduct involves:
+
+Eating Saathvic Food Only, is another basic principle of Sri-Vaishnavism. Saathvic Food is also called prasadham, when all types of prepared food is offered to the Supreme Lord Sriman-Narayana – That means - Avoid taking any non-vegetarian food etc.., and Rajo-guna and Thamo-guna foods. As part of the Sri-Vaishnava Tradition, even that Saathvic food items prepared in a religiously hygienic way, must first be offered to the Lord, in the traditional way or at least by chanting Krishna-ArpaNam (means we offer these items to Bhagavaan Sri-Krishna, who is the actual Owner of all the materials in all these Universes).
+
+A person with SaraNaagathi also leads the daily life in a normal way, like any other uninitiated person, except that the mental out-look of a Prapanna ( person who got Prapatti ) is totally different – i.e., Devotees after SaraNaagathi can also have children, will also do their jobs and will keep buying houses and cars etc.., .
+
+Before SaraNaagathi: a person thinks that I bought this Car, I bought this house, and these are MY children, whereas,
+
+After SaraNaagathi: a initiated devotee thinks that it is Bhagavaan Sri-Krishna who blessed us with this car, Bhagavan Sri-Krishna blessed us with this house and Bhagavaan Sri-Krishna blessed us with these children to continue the self-less service to the Supreme Lord Sriman-Narayana.
+
+General Rules, common for ALL human beings, and more so that a devotee after SaraNaagathi (called a Prapanna), is expected to follow are: to tell the Truth, to practice Ahimsa (non-Violence) and abstain from Alcoholic drinks etc.., . These rules are applicable to all Prapanna-s who accept SaraNaagathi and also to all human beings.
+
+SaraNaagathi is Supreme, because Salvation is Guaranteed, 400%, at the end of this life itself. Bhakti and SaraNaagathi are the Only 2 Highways for Salvation. Jnana-Yoga and Karma-Yoga cannot get us Salvation directly, as they are only the Service Roads and that Jnana-Yoga and Karma-Yoga should merge either in Bhakti or SaraNaagathi.
+
+Lord Sri-Raama proclaimed that SaraNaagathi will 100% guarantee Salvation, in Valmiki-Ramayana, YuDhdha-Kaanda, Chapter-18, verse-33, when Vibhiishana came for SaraNaagathi:
+
+सकृद् एव प्रपन्नाय तवास्मि इति च याचते । अभयं सर्व-भूतेभ्यो ददामि एतद् व्रतं मम ॥
+
+sakRuth eva prapannaaya thava-asmi ithi cha yaachathe –  
+abhayam sarva bhuuthebhyo dhadhaami ethath vratham mama. 6-18-33
+
+Sitha-Devi explains to Hanumaan in Valmiki RamayaNa, Sundara-Kaanda, Chapter-38, verse-33 about a crow, Kaakaasura, who is protected after doing SaraNaagathi, at the Feet of Lord Sri-Raama .
+
+स पित्रा च परित्यक्तः सुरैः सर्वैर् महर्षिभिः - त्रीन् लोकान् सम्परिक्रम्य त्वाम् एव शरणं गतः ॥
+
+sa pithraa cha parithyakytha: surai: sarvai: maharshibhi:  
+thriin lokaan samparikramya thvaam-eva SaraNam gatha: 5-38-33
+
+Sithaa-Devi guaranteed 100% protection to all the female demons who did SaraNaagathi at Her Feet in Valmiki-RamayaNa-YuDhdha-Kaanda-Chapter-113-verse-46:
+
+पापानां वा शुभानां वा वधार्हाणां प्लवङ्गम । कार्यं कारुण्यम् आर्येण न कश्चिन् नापराध्यति ॥
+
+paapaanaam vaa Subhaanaam vaa vaDhaarhaaNaam Plavangama: kaaryam karuNam-aaryeNa na kaSchith na-aparaaDhyathi. 6-113-46
+
+Bhagavaan Sri-Krishna guaranteed 100% Salvation to Everyone who do SaraNaagathi at His Feet in Bhagavad-Gita, Chapter-18, Verse-66:
+
+सर्व-धर्मान् परित्यज्य - माम् एकं शरणं व्रज । अहं त्वा सर्व-पापेभ्यो - मोक्षयिष्यामि मा शुचः ॥
+
+sarva Dharmaan parithyajya - maam ekam SaraNam vraja  
+aham thvaa sarva paapebhyo - mokshayishyaami maa Sucha:
+
+Also Lord Varaha Swamy guaranteed 100% Salvation and said that: “ even if a person who did SaraNaagathi were to die during sleep (like a log of wood) or while in a coma (like a stone, with no consciousness) and if the devotee cannot think of the Supreme Lord Sri-Hari at the Last moment, Bhagavaan Sri-Varaaha Swamy promised to remember that devotee who did SaraNaagathi and will take him to His Divine abode, Sri-VaikunTam and guaranteed Salvation“.
+
+स्थिते मनसि सु-स्वस्थे शरीरे सति यो नरः - धातु-साम्ये स्थिते स्मर्ता विश्व-रूपं च माम् अजम् ॥  
+ततः-स्थं म्रियमाणं तु काष्ठ-पाषाण-संनिभं - अहं स्मरामि मद्-भक्तं नयामि परमां गतिम् ॥
+
+sThithe manasi susvasThe Sariire sathi yo nara: Dhaathu saamye sThithe smrthaa ViSvaruupam cha maam-ajam II thathasTham mriyamaanam thu kaashTa paashaana sannibham aham smaraami math bhaktham nayaami paramaam gathim II
+
+After SaraNaagathi, any and all mistakes committed innocently, or committed involuntarily beyond our control, are Forgiven by the Supreme Lord Sriman-Narayana, on our asking for His forgiveness.
+
+About a 1,000 years back, this Sri-VaishNava Saampradayam is resurrected as an Authentic Philosophical System based on the Vedha-s and Upanishath-s by His Holiness Bhagavath Sri Ramanuja-Acharya, and this SaraNaagathi concept was well reinforced about 750 years ago by Sri Vedanta-Desika Swamy. This SaraNaagathi is currently followed by thousands of Devotees belonging to Sri Raamaanuja-Desika Saampradhaayam, by Sri Parakaala-Mutt, Sri Ahobila Mutt, Sri Aandavan Asramam and Sri Poundarika-puram-Aandavan Asramam. Sri Raamanuja Saampradhaayam devotees follow this Saranaagathi as a one step process.
+
+Mahaathma Sri Vedhaantha DeSika explains briefly, how a person should prepare for SaraNaagathi, in his Nyaasa-dhaSakam:
+
+1: My self, the responsibility of taking care of me and the fruits of taking care of me, do NOT belong to me and they all belong to the Lord of Sri (Sriman-NaaraayaNa, the Lord of Sri Maha-Lakshmi). Fully convinced like this, an intelligent person should place oneself at the Holy Feet of the Supreme Lord Sriman-NaraayaNa and do SaraNaagathi.
+
+2: O Supreme Lord Sriman-NaaraayaNa! I am a helpless one and I will only do things that are favorable to You. I will avoid all other things that are not favorable to You. I am placing with You, the burden of my protection, with sincere prayers and absolute faith in You.
+
+3: As a bonded servant of my master, the Supreme Lord Sriman NaaraayaNa, I am under His control, for His own sake. Even this awareness of Him is granted by Him only. I am His burden now, as I am sub-servient to Him, and I am under His control and I am free of any and all other responsibilities.
+
+4: O Lord of Sri! O Sriman-Naaraayana! O Varadha! You grant all the boons and I have surrendered to You and please lead me to Your Feet, at the end of this life (at the end of this life itself, with no more births to follow after death).
+
+5: Make me Your eternal servant and make my mind firm in being Your servant, with the only purpose of attaining You. Let me not commit any forbidden acts and also any and all desire-motivated-acts.
+
+6: O Bhagavaan Lord Sriman-NaaraayaNa! Without committing any mistakes, please engage me always in Your service, who is always accompanied by Your Consorts (Sri-dhevi, Bhu-dhevi and NiiLaa-dhevi), along with Your Divine Ornaments (Kausthubham, Kiriitam etc…,) and Your Divine Weapons (SudharSana Chakram, Paanchajanya Sankham, Kaumodhakii Gadha, Saarngam Dhanus and Nandhakam Khadgam).
+
+7: O Lord Sri Varadharaaja! May You Yourself be pleased to accept me along with all that belongs to me, both sentient and non-sentient (sentient ones like the spouse, children etc…, and non-sentient ones - house, money, jewellery etc..), as instruments for Your own service (kaimkaryam).
+
+8: O abode of compassion! You are the one and only one to protect me. You, Yourself may kindly wipe out all my past sins, and also prevent me from committing any more sins in the future.
+
+9: O Supreme Lord! You are the Remover of all the difficulties of those who surrender to You and please forgive all the mistakes I did so far – doing all those forbidden things AND not doing those things that I ought to have done. (doing forbidden things, like the five greatest sins – stealing, taking alcoholic drinks, illicit relationships, killing an unborn fetus etc…, and not doing certain things like everyday SanDhyaa-vandhanam, PithRu-tharpaNam-s, etc.., )
+
+10: The Lord of Sri Mahaa-Lakshmi, the Supreme Lord Sriman-Narayana made me entrust the responsibility of my protection to Himself. Now that, this SaraNaagathi (Bhara-Nyaasam, Prapaththi or Surrender) at His Holy-Feet, along with the five accessories (doing only those things that are favourable to Sri-Hari, not doing anything that is not favourable to Sri-Hari, having absolute faith in Sri-Hari, Accepting Sri-Hari as our only lord for our protection and realizing our utter helplessness to protect ourselves) is done, I am absolutely free from all burden (of protecting myself, and I am care-free).
 </details>

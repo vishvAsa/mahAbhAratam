@@ -433,3 +433,10 @@ becoming like असत्, that is not being able to attain स्वरूप.
 getting such यथावस्थितस्वरूपज्ञान – देहात्मभ्रम etc would ensue. So that is  
 indicated in Bhashya as संसारे निमग्न:.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“With a mind that is constantly longing and thinking about sense-objects, a person develops attachment to enjoy them, and attachment leads to desire (to possess all those desired sense-objects to enjoy them) and unfulfilled desires lead to anger.
+
+(Constant contemplation on the sense-objects is due to the subtle impressions from our past lives – vaasana-s. These vaasana-s are lingering in our minds, from the past Millions of births, from time immemorial. Brooding on sense-objects leads to attachment, which leads to a desire to enjoy those sense-objects and that leads to anger when we cannot get those sense-objects to enjoy, and ….).
+</details>

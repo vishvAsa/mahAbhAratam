@@ -35,4 +35,28 @@ title = "09 अन्ये च"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 "And many other heroes as well are there, determined to give up their lives for my sake, wielding various (kinds of) weapons for attack, all dexterous in battle.
+
+And many others etc. Determined to give up their lives for my sake, for attaining my purpose. Those who wield various weapons for attack, as means of attack. Dexterous, well-skilled, in battle.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Besides these, are many heroic warriors, prepared to lay down their lives for my sake, armed with diverse kinds of weapons, and all accomplished in battle.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+"And many other heroes also, well-skilled in fight, and armed with many kinds of weapons, are here, determined to lay down their lives for my sake.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And many others, heroes, for my sake renouncing their lives, with divers weapons and missiles,and all well-skilled in war. (9)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And many others, heroes, for my sake renouncing their lives, with divers weapons and missiles, and all well-skilled in war. (9)
+
+**अन्ये** others; **च** and ; **बहवः** many; **शूराः** heroes; **मदर्थे = मम अर्थे**my, for sake ; **त्यक्तजीविताः = त्यंक्तं जीवितं यैःते** renounced, life, by whom, they; **नानाशस्त्रप्रहरणाः = नाना शस्त्राणि प्रहरणानि येषां ते** various, weapons, means of striking, whose, they ; **सर्वे** all; **युद्धविशारदाः = युद्धे विशारदाः** in battle, skilled.
 </details>

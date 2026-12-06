@@ -114,6 +114,20 @@ Now Sri Krsna teaches that there is an element of knowledge in the Karma Yoga as
 <details><summary>Govindacharya</summary>
 
 ‘He is the sannyāsi, he is the yogi, who discharges work as duty, independent of its fruit; not he that is fire-less (na niragniḥ), not he that is act-less (na-ch-ākriyaḥ).
+
+Thus closes Lecture Five, Named Karma-Sannyāsa-Yoga, Or the Path of (mind)-renouncal of works, With Śrī Rāmānuja's Commentary. In the collogny between Śrī Kṛishṇa and Arjuna In the Science of Yoga, In the Divine Knowledge of the Upanishads Or the Chants of Bhagavān The Bhagavad-Gītā.
+
+ŚRĪ BHAGAVĀN Continued :—
+
+Karma-yoga with all its constituents has so far been expounded. The rules for the practice of yoga or meditation to secure ātma-vision, through Jñāna-yoga and Karma-yoga, will now be declared.
+
+This verse is a short recapitulatory re-assertion of what has already been stated, viz., that (1) Karma-yoga is the immediate (or unaided) means (for ātma-attainment); that (2) it has in it the wisdom-aspect; and that (3) Karma-yoga has for its aim yoga (meditation which precedes ātma-vision).
+
+Independently of the rewards of works, such as svarga etc., whosoever performs work as a duty, with no other idea than that it is worshipful service rendered to the Supreme Spirit,—Who is in every way our Real Loving Friend,—he is the sannyāsī or the Jñāna-yogī; and he is the true yogī or Karma-yogī. Such a person may be considered as walking both the paths (of Karma and of Jñāna), leading to ātma-realization.
+
+So that the sannyāsī or Jñānī is not he that simply abstains from fire-duties,[^gov_6_1_1] or he who ceases to do any work, enjoined by the Śāstras viz., yajñas (sacrifices) etc., but he who engages in work, answering at once both the requirements of act and knowledge.
+
+[^gov_6_1_1]: ‘Agnihotra’ &c prescribed as karma.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -507,4 +521,13 @@ chapter and so Bhashya is केवल ज्ञाननिष्ठ:.
 performing karmas. It is not about सन्यासाश्रम as told by Manu as अनग्निरनिकेतस्स्  
 यात् or त्यक्त्वा द्रव्य  
 ाग्नि साध्यानि कर्माणि (मनु. 6-25, 43). Etc. which are about an ascetic.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “Only that Karma-Yogi is a true Samnyaasi and a Yogi who performs all ordained and occasional duties without desiring any results (Karma-Phalam, as results for doing those actions) and not the person who does not do the sacred fires and does no actions (actions to be done with Agni and actions without Agni).
+
+(Mahaathma-s who discharged Divine Commands with no expectations)
+
+(Samnyaasi is one who is well-established in Jnaana-Yoga, and Yogi is one who is a true practioner of Karma-Yoga. Karma-Yoga encompasses both Jnaana and Karma. So a Karma-Yogi can be both Jnaana and Karma-Yogi. Bhagavath Raamaanuja-Aachaarya describes a Jnaani as “na chodhitha yajnaadhi karmasu apravRuththa:, kevala jnaana nishTa:“ – renouncing the vedhic rites and confining only to Jnaana).
 </details>

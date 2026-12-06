@@ -35,6 +35,8 @@ title = "58 मच्चित्तः सर्वदुर्गाणि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Fixing your mind on Me, you will overcome all difficulties through My grace. But if from self-conceit you do not listen to Me, you will perish.
+
+Hear what will follow from that: Fixing etc. Fixing your mind on Me, you will through My grace overcome all difficulties whatsoever, all worldly trouble difficult to get over. The evil that would result from a contrary behaviour is being stated: But if, on the contrary, from self-conceit, from the notion that you are wise, you do not listen to what I have said, then you will perish, fail to attain the goal of life.
 </details>
 
 <details><summary>Telang</summary>
@@ -42,4 +44,21 @@ Fixing your mind on Me, you will overcome all difficulties through My grace. But
 (Placing) your thoughts on me, you will cross over all difficulties by my favour.
 
 But if you will not listen through egotism, you will be ruined.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Fixing thy mind on Me, thou shalt, by My grace, overcome all obstacles; but if from self-conceit thou wilt not hear Me, thou shalt perish.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Thinking on Me, thou shalt overcome all obstacles by My grace: but if from egoism thou wilt not listen, thou shalt be destroyed utterly. (58)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Thinking on Me, thou shalt overcome all obstacles by My grace; but if from egoism thou wilt not listen, thou shalt be destroyed utterly.(58)
+
+**मच्चित्तः** intent on me; **सर्वदुर्गाणि = सर्वाणि दुर्गाणि** all obstacles, **मत्प्रसादात्** by my grace; **तरिष्यसि** (thou) shalt cross over; **अथ** now; **चेत्** if; **त्वं** thou; **अहंकारात्** from egoism; **न** not; **श्रोष्यसि** wilt listen: **विनंक्ष्यसि** (thou shalt be destroyed.
 </details>

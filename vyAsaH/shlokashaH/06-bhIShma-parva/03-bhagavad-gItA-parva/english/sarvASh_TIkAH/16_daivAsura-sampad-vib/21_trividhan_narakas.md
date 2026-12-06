@@ -35,9 +35,45 @@ title = "21 त्रिविधन् नरकस्येदम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 There are three types of gates to hell destructive of the self—lust, anger and greed; therefore these three should be shunned.
+
+Of the demoniac vices described above, three that are the basis of all the rest should be shunned by all means. This is being stated: There are etc. Lust, anger and greed—these are the three types of gates to hell; hence they are destructive of the self i.e., leading to lower births. Therefore these three should be shunned by all means.
 </details>
 
 <details><summary>Telang</summary>
 
 Threefold is this way, to hell,-- ruinous to the self,--lust, anger, and likewise avarice; therefore one should abandon this triad.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Triple is this gate of hell, destructive of the self,—lust, anger and greed; therefore one should forsake these three.
+
+> *Note:* Destructive of the self: making the self fit for no human end whatever.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(16.21–24)*
+
+The Doors of Hell  
+Are threefold, whereby men to ruin pass,-  
+The door of Lust, the door of Wrath, the door  
+Of Avarice. Let a man shun those three!  
+He who shall turn aside from entering  
+All those three gates of Narak, wendeth straight  
+To find his peace, and comes to Swarga's gate.
+
+*HERE ENDETH CHAPTER XVI OF THE BHAGAVAD-GITA, Entitled "Daivasarasaupadwibhagayog," Or "The Book of the Separateness of the Divine and Undivine."*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Triple is the gate of this hell, destructive of the self—lust, wrath, and greed; therefore let man renounce these three, (21)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Triple is the gate of this hell, destructive of the self—lust, wrath and greed; therefore let man renounce these three.(21)
+
+**त्रिविधं** triple; **नरकस्य** of hell; **इदं** this; **द्वारं** gate; **नाशनं** destructive: **आत्मनः** of the self; **कामः** desire; **क्रोधः** wrath; **तथा** also; **लाभः** greed; **तस्मात्** therefore; **एतत्** this; **अयं** triplet; **त्यजेत्** let him throw away.
 </details>

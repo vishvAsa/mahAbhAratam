@@ -116,6 +116,26 @@ It has been declared that the existence and acts of all beings originate by the 
 <details><summary>Govindacharya</summary>
 
 'Know, that like unto the mighty air, suspended in space and moving everywhere, all things are supported in Me.'
+
+'As in the supportless space, the mighty air rests and moves everywhere.' This means that the air is so held in the propless vault of space by My power; that is, it is so held by Myself.
+
+Hence know that all things are in Me, Myself being Unseen.
+
+The Veda-wise declare thus:—
+
+'The genesis of the clouds, the massing (of the waters) in the seas, the phases of the moon and the waftings of the winds, the flashings of the lighting, and the movements of the Sun, are all the marvellous miracles of Vishṇu.'[^gov_9_6_1]
+
+[^gov_9_6_1]: (Meghodayas sāgara-sannivṛittirindor-vibhāgas sphuritāni vāyoḥ etc).
+
+The Śrutis also declare likewise:—
+
+'By the command of this Imperishable alone, the Sun and the Moon are kept supported in their places.'[^gov_9_6_2] 'By His fear, the wind blows; by fear, the Sun rises; by His fear also, the fire and Indra etc.'[^gov_9_6_3]
+
+[^gov_9_6_2]: Bṛi: Upº: V-8-9 (Etasya vā aksharasya praśāsane Gārgi sūryāchandramasau vidhṛitau tishṭhataḥ).
+
+[^gov_9_6_3]: Tait: Up: ii-8-1 (Bhīshāzsmād vātaḥ pavate, bhīshodeti sūryaḥ etc).
+
+That by the fiat of Bhagavān's (God's) unaided will alone, that all things live and move has thus been declared. That, likewise, the origin and the dissolution of things also is due to His will is next declared:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -519,4 +539,11 @@ There are so many wonderful things happening around us which are not perceivable
 भीषा means out of fear – भयात्.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Understand this (Bhagavaan Sri-Krishna is telling Arjuna) - just as the powerful element Air, moving all over, is ever abiding in the Sky (air abiding in the sky, which is another element like air and without any support), so also, all these beings abide in Me.
+
+(The most powerful Air moves around everywhere in Ether – Aakaasa, without any support. Both Air, Ether and all Pancha-Bhuuthas, are subservient to Bhagavaan Sri-Krishna, for their very existence. The SRuthi-s declare so, in BRuhadhaaraNyaka-Upanishath 3-8-9 that the Sun and the Moon are staying apart by Order of the Supreme Lord, Akshara. Likewise in Thaiththiriiya-Upanishat 2-8-1, says that “Only out of fear of the Supreme Lord Sriman-Narayana, the Wind blows, the Sun rises, Agni, Indhra and Yama do their duty…. “एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठत ..“ & “भीषा ऽस्माद् वातः पवते । भीषोदेति सूर्यः । भीषा ऽस्माद् अग्निश् चेन्द्रश् च । मृत्युर् धावति पञ्चम इति ।“).
 </details>

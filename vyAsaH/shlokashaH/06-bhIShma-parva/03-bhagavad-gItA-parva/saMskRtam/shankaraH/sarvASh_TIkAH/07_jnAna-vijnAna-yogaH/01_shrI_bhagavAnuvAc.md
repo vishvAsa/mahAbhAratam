@@ -271,6 +271,10 @@ Srnu, hear; tat, that, which is being spoken of by Me; as to yatha, how, the pro
 <details><summary>Mahadeva Sastri</summary>
 
 The Blessed Lord said: With the mind intent on Me, O Pârtha, practising Yoga, and finding refuge in Me, how in full without doubt thou shalt know Me, that do thou hear.
+
+Having given in vi. 47 an occasion for further interrogation, and wishing to teach, without being asked, that "so and so is My Real Being, and such and such is the one whose inner self abides in Me," the Lord said:
+
+The Yogin's mind is intent on Me, the Supreme Lord, possessed of such attributes as will be mentioned below. He practises Yoga or steadfastness of mind and finds refuge in Me alone, the Supreme Lord. He who seeks a human end resorts to some action such as Agnihotra, or to an austerity, or to a gift or the like, as a means of attaining that end. The Yogin, on the other hand, resorts to Me alone, abandoning all other means with his thought intent on Me alone. Now, listen to what I am going to say as to how you also, thus acting, will, without doubt, know Me in full, possessed of infinite greatness, strength, power, grace and other attributes; you will know Me undoubtingly, that "The Lord is so and so only."
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -287,4 +291,21 @@ The Blessed Lord said: With the mind intent on Me, O Pârtha, practising Yoga, a
 समस्त-विभूति-बल-शक्त्य्-ऐश्वर्यादि-संपन्नं तत्-पद-वाच्यं नित्य-बुद्धानन्द-शुद्ध-चैतन्य-रूपेण तत्-पद-लक्ष्यं वा यथा येन प्रकारेणासंशयं विस्पष्टं मां ज्ञास्यसि  
 तन्मत्-स्वरूप-विषयक-विज्ञानं शृणु ।  
 वक्ष्यमाणं ज्ञानं स्तौति—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१-३ ॥ प्रकृतिशब्दसामान्याधिकरण्येन स्वार्थहानेरावश्यकत्वादिति । प्रकृतिशब्दस्य तन्मात्राद्यष्टकएव रूढत्वात् तत्समानविभक्तिकभूम्यादिपदार्थस्य तदर्थाभेदेन प्रतीयमानत्वेन तद्बाधाय स्वार्थत्यागस्यावश्यकत्वादित्यर्थः । साङ्ख्यसिद्धान्त एवाष्टानां प्रकृतित्वेन प्रसिद्धत्वात्तन्मतेन प्रथमं व्याख्याय स्वमतेऽप्युक्तश्लोकार्थ सङ्गमयति-- इयमपरोक्षेत्यादिना ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+मयि परमेश्वरे आसक्तं क्षणमात्रमपि मद्विश्लेषे सद्य एव विशीर्यमाणस्वभावतया सुगाढबद्धं मनो यस्य स तथोक्तः, अत एव मदाश्रयः मदेकशरणो भूत्वा योगं पूर्वाध्यायोक्तं युञ्जन्नभ्यस्यन् योगविषयं मां समग्रं सर्वभूतिबलैश्वर्यादिसंपन्नम् असंशयं यथा भवति तथा येन ज्ञानेनोक्तेन ज्ञास्यसि तच्छृणु ।  
+एतदेव श्रोतुरभिमुखीकरणाय स्तुवन्नाह द्वाभ्याम्—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+मय्यासक्तमना इति । हे पार्थ ! पृथायाः कुंत्याः अपत्यं पुमान् पार्थः तत्संबुद्धौ हे पार्थ ! हे कुंतीपुत्र ! त्वं योगं पूर्वोक्तं योगं युंजन् सन् युंजतीति युंजन् मनःसमाधानं कुर्वन् असंशयं न विद्यते संशयो यस्मिन् कर्मणि यथा भवति तथा असंशयं गतसंदेहं यथा स्यात्तथा समग्रं विभूतिबलैश्वर्यादिसहितं मां परमात्मानं यथा येन प्रकारेण ज्ञास्यसि ज्ञातुं एष्यसि तत् मया वाच्यमानं शृणु । कथंभूतः त्वम् । मयि अंतर्यामिणि आसक्तमनाः आसक्तं प्रेम्णा संलग्नं मनो यस्य सः। पुनः कथंभूतः त्वम् । मदाश्रयः अहमेव आश्रयो यस्य सः मदाश्रयः ।  
+ज्ञानं तेऽहमिति । अहं अंतर्बहिः अंतः अंतर्यामी बहिः सारथिः ते तुभ्यं जिज्ञासवे सविज्ञानं विज्ञानेन अनुभवेन सहितं सविज्ञानं ज्ञानं ज्ञायते तत् ज्ञानं साधनं इदं वक्ष्यमाणप्रकारेण अशेषतः साकल्येन वक्ष्यामि कथयिष्यामि। यत् ज्ञानं नित्यचैतन्यरूपं ज्ञात्वा वेदांतजन्यमनोवृत्तिविषयीकृत्यं इह ज्ञानानुभवे व्यवहारभूमौ भूयः पुनरपि अन्यत् किंचिदपि ज्ञातव्यं ज्ञातुं योग्यं ज्ञातव्यं नावशिष्यते अवशिष्टं किंचित् ज्ञातव्यं अस्ति इति कांक्षितं न भवति तन्मात्रज्ञानेनैव त्वं कृतार्थो भविष्यसि ।
 </details>

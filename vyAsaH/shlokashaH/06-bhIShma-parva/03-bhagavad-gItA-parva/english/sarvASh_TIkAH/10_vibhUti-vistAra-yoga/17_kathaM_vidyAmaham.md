@@ -35,9 +35,39 @@ title = "17 कथं विद्यामहम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 In what ways always thinking of You, O Yogin, can I know You? In which particular objects are You to be meditated upon by me?
+
+Showing the need for telling, he prays in the two verses beginning with: In what ways etc. O Yogin, in what ways, through which particular glories of Yours, always thinking of You, can I know You? Though You are to be meditated upon through Your different glories, in which particular objects, are You to be meditated upon by me?
 </details>
 
 <details><summary>Telang</summary>
 
 How shall I know you, O you of mystic power! always meditating on you? And in what various entities, O lord! should I meditate on you?
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(10.17–18)*
+
+O Creator of all things; O Lord of all things, O God of gods, O Lord of the Universe, it behoveth thee to declare without any reservation, those divine perfections of thine by which perfections pervading these worlds thou abidest. How shall I, ever meditating, know thee, O thou of mystic powers, in what particular states mayst thou, O Holy One, be meditated upon by me? Do thou again, O Janardana, copiously declare thy mystic powers and (thy) perfections, for I am never satiated with hearing thy nectar-like words." [^g6_6_34_2_n1]
+
+[^g6_6_34_2_n1]: To know thee fully is impossible. In what particular forms or manifestations, therefore, shall I think of thee? The word Bhava in the second line is rendered "entities" by K. T. Telang, and "form of being" by Mr. Davies.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+How shall I, O Yogin, meditate ever to know Thee? In what things, Bhagavân, art Thou to be thought of by me?
+
+> *Note:* In what things &c.: In order that the mind even thinking of external objects, may be enabled to contemplate Thee in Thy particular manifestations in them.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+How may I know thee, O Yogi, by constant meditation? In what, in what aspects art Thou to be thought of by me, O blessed Lord ?(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+How may I know Thee, O Yogî, by constant meditation? In what, in what aspects art Thou to be thought of by me, O blessed Lord? (17)
+
+**कथं** how; **विद्याम्** may know; **अहं** I; **योगिन्**O yogî; **त्वाम्** thee; **सदा** always; **परिचिंतयन्** meditating; **केषु** (in) what; **केषु** (in) what; **च** and; **भावेषु** in moods, **चिंत्यः** to be thought; **असि** art; **भगवन्** O blessed Lord; **मया** by me.
 </details>

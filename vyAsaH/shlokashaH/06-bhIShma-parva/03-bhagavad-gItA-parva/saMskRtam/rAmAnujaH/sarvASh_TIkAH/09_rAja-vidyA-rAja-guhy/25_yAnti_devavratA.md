@@ -130,7 +130,25 @@ Sri Krsna continues to say, 'There is also another distinguishing characteristic
 
 <details><summary>Govindacharya</summary>
 
-'To the Devasfootnote{Celestial beings.} go the devotees of the Devas'; to the Pitṛisfootnote{The Manes or the Lords of ancestors next to the Rishis (vide Manu III-194 to 201).} go the devotees of the Pitṛis ; to the Bhūtas go the worshippers of the Bhūtas, and My worshippers indeed to Myself (go).'footnote{Vide Bhāg : III-32 to 35.}
+'To the Devas[^gov_v_9_25_1] go the devotees of the Devas'; to the Pitṛis[^gov_v_9_25_2] go the devotees of the Pitṛis ; to the Bhūtas go the worshippers of the Bhūtas, and My worshippers indeed to Myself (go).'[^gov_v_9_25_3]
+
+[^gov_v_9_25_1]: Celestial beings.
+
+[^gov_v_9_25_2]: The Manes or the Lords of ancestors next to the Rishis (vide Manu III-194 to 201).
+
+[^gov_v_9_25_3]: Vide Bhāg : III-32 to 35.
+
+Vrata = devotion, holy resolve or willing. Those who will thus: 'By the ceremonies, Darśa-pūrṇamāsa etc., let us, worship Indra', go to Indra etc. Those who determine : 'By these Pitṛi-yajñās etc., let us worship the Pitṛis', go to the Pitṛis. Those who resolve: 'We shall worship with sacrifices the Yakshas,[^gov_9_25_1] Rakshas,[^gov_9_25_2] Piṣāchas[^gov_9_25_3] etc., go to the respective Bhūtas (elemental spirits). But those who will: 'We shall sacrifice to Paramātma, Who is the Lord Vāsudeva, Whose body are those Devas, Pitṛis etc.,' attain to Me alone.
+
+[^gov_9_25_1]: Supernatural beings (See Vish: Pur. I-5-43).
+
+[^gov_9_25_2]: Demons (See Vish: Pur: I-5-43)
+
+[^gov_9_25_3]: Hobgoblins and other evil spirits.
+
+The votaries of the Devas etc., go to them, share with them measured enjoyment, and when the time comes for its finale, the votaries also share the same fate; but those who direct sacrifices to Me, attain to Myself, the 'Beginningless and Endless, the Omniscient, the Infallible-Willed, the vast Ocean of the multitudinous and infiniteglorious Attributes, and the Measureless Bliss Itself; and' from Whom there is no return.
+
+There is, further, another distinguishing characteristic of My worshippers :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -588,4 +606,11 @@ MINE to go back to Samsara’ is true as HE is सत्यसङ्कल्प
 as the bliss of communion with Paramatman is by very nature unsurpassed and incomparable. And because the bliss is unsurpassed by nature, the attainer also by himself does not desire to
 
 come back. Either way it is अपुनरावृत्तिलक्षण.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those devotees who worship the gods and goddesses will go to the gods (after their death, will reach the world of gods), and those who worship the manes (departed souls – pithRu-s) go to the manes (to pithRu-loka), and the worshippers of Bhutha-s (spirits like Yaksha-s, Raakshasa-s, piSaacha-s and Bhutha-GaNa-s) go to the Bhuta-s. But ONLY those who are worshipping Me (Bhagavaan Sri-Krishna) will come to Me (the Supreme Lord Sri-Krishna, in Sri-VaikunTam – Parama-padham – Nithya-Vibhuuthi).
+
+(Those who undergo SaraNaagathi at the Holy Feet of Bhagavaan Sri-Krishna, will reach the Supreme world, Sri-VaikunTam, the only one world, going where the Souls will never return to these worlds of mortals. All other Souls who go to the worlds of Gods, Mane-s and Bhuutha-s, must return to the mortal world after enjoying there for a very limited time, however long or short that may be. Animals and plants cannot get Salvation in those births (exceptions can be Gajendhra etc.., ) and when the Souls get the bodies of gods and humans, they have to go through endless cycles of Births-&-Deaths, until they attain Salvation either through pure Bhakthi-Yoga or SaraNaagathi).
 </details>

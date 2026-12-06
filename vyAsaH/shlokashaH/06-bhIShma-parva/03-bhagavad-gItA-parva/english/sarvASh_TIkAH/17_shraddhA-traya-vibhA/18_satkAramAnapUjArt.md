@@ -35,9 +35,39 @@ title = "18 सत्कारमानपूजार्थन् तपो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That austerity which is practised to gain respect, honour and adoration, and that with ostentation, and which is transitory and unstable, is here said to be Rājasika.
+
+The Rājasika austerity is being stated: That austerity etc. Respect, verbal worship through words such as, 'He is good', 'He is a man of great austerities'; honour, physical worship by acts such as rising up and salutation; adoration, gaining wealth etc. That austerity which is practised for this purpose, and that with ostentation, and which is therefore transitory, not constant, and unstable, fleeting, is here said to be Rājasika.
 </details>
 
 <details><summary>Telang</summary>
 
 The penance which is done for respect, honour, and reverence, and with ostentatiousness, and which is uncertain and transient, is here called passionate.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That austerity which is practised with the object of gaining welcome, honour and worship, and with ostentation, is here said to be Râjasika, unstable and transitory.
+
+> *Note:* With ostentation: for mere show, hypocritically, with no sincere belief.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Religion shown in act of proud display  
+To win good entertainment, worship, fame,  
+Such- say I- is of Rajas, rash and vain.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The austerity which is practised with the object of gaining respect, honour and worship, and for ostentation, is said to be of passion, unstable and fleeting.(18)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The austerity which is practised with the object of gaining respect, honour and worship, and for ostentation, is said to be of passion, unstable and fleeting.(18)
+
+**सत्कारमानपूजार्थं = सत्कारः च मानः च पूजा च तासां अर्थं** respect, and, honour, and, worship, and, of these, for the sake; **तपः** austerity; **दंभेन** by hypocrisy; **च** and; **एव** eren; **यत्** which;
+
+**क्रियते** is done; **तत्** that; **इह** here; **प्रोक्तं** is said **राजसं** râjasie; **चलं** movable; **अध्रुवम्** unsteady.
 </details>

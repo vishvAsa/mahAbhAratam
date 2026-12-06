@@ -15,6 +15,20 @@ title = "25 धूमो रात्रिस्तथा"
 <details><summary>Subba Rau</summary>
 
 Smoke, night time, and the dark fortnight; the six months, the Southern path ; on this (road) (going forth) the yogi having reached the Jyotis of the Moon returneth.
+
+V. Smoke, etc., are as before indicative of the deities at the different stages of the Second route. The Yogi mentioned here is the Karma Yogi. By this term distinction is drawn between those that have seen Brahman and those that follow Karma, so that the preparations enabling either of them to go by the one or the other path are different as the case may be. It should be borne in mind that the possibility of travelling by these paths depends upon their remembrance of either at the last moment of departing, from the body (Vide Sutra). (25.)
+
+A. The description of the path is concluded,
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+‘धूमः’ इत्यत्र धूमादिशब्दैर्दशदेवता उच्यन्ते । तत्र तत्त-द्देवताधिष्ठितमार्गेषु । चान्द्रमसं चन्द्रमसि भवं ज्योतिः प्रकाशं योगी इष्ट्यादिकारी ॥ २५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अत्रापि धूमः इति धूमाभिमानिनी देवता, रात्रिः इति रात्र्यभिमानिनी, कृष्णः इति कृष्णपक्षाभिमानिनी षण्मासा दक्षिणायनम् इति दक्षिणायनाभिमानिनी लक्ष्यते। एतदप्यन्यासां श्रुत्युक्तानामुपलक्षणार्थम्। तथा हि श्रुतिः 'ते धूममभिसम्भवन्ति। धूमाद्रात्रिं रात्रेरपरपक्षमपरपक्षाद्यान् षड् दक्षिणैति मासांस्तान्नैते संवत्सरमभिप्राप्नुवन्ति। मासेभ्यः पितृलोकं पितृलोकादाकाशमाकाशाच्चन्द्रमसमेष सोमो राजा तद्देवानामन्नं तं देवा भक्षयन्ति। तस्मिन् यावत्सम्पातमुषित्वाऽथैतमेवाध्वानं पुनर्निवर्तन्ते'² इति। तत्र पथि प्रयाताः चान्द्रमसं ज्योतिफलं योगी कर्मयोगीष्टादिकारी प्राप्य यावत्सम्पातमुषित्वाऽथैतमेवाध्वानं पुनर्निवर्तते। सम्पतत्यनेनेन सम्पातः कर्म। तस्मादावृत्तिमार्गादनावृत्तिमार्गः श्रेयानिति भावः। उक्तौ मार्गावुपसंहरति - शुक्लेति॥
 </details>
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>

@@ -75,6 +75,18 @@ Whichever devotee seeks to worship with faith whatever form of Mine, such as the
 <details><summary>Govindacharya</summary>
 
 'Whatsoever body (form) a devotee wisheth, in faith, to worship, that very faith in him do I render firm.'
+
+Even those other deities (Indra) constitute My body.[^gov_7_21_1] Though ignorant of this truth as enounced in such Śruti texts:—
+
+[^gov_7_21_1]: Cp, Tait: Up⁰: Ṣikshā-vallī 5-1 (angān anyā devatāḥ).
+
+'Who is seated in the sun, (but) Whom the sun knoweth not, of Whom the sun is body' etc.,[^gov_7_21_2] yet, whoso wishes to worship Indra etc., who form My body, I grant him unwavering faith for that very worship he desires, knowing as I do that his faith is pinned to that which in fact constitutes My own body.[^gov_7_21_3]
+
+[^gov_7_21_2]: Bṛi: Up⁰. 5-7-9 (Ya aditye tishṭhan Yam adityo na veda, Yasy ādityas śarīram) ;
+
+[^gov_7_21_3]: Cp. IV-11 Bh: Gi.
+
+Unwavering or firm faith=unhindered or undisturbed faith.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -371,4 +383,11 @@ even they do not have that knowledge, Paramatman thinks that the devotees worshi
 obtained.
 
 When one garlands another person, the garland is decorating the body of the person but the Self is the one who rejoices. Even if the person garlanding is not aware that there is an atman inside, the person who is receiving the honour knows it and feels happy and will be favourably disposed towards the person who garlanded him. The same way, Paramatman does is what is told here.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Whichever form of a Deity a devotee wants to worship (to fulfill the desires, arising out of deprivation of true knowledge), I (the Supreme Lord Sri-Krishna) will make that faith steadfast for all those devotees, so that they can worship that particular god.
+
+(All the Souls of all beings - gods, humans, animals and plants, are constituting the Divine Body of the Supreme Lord Sriman-Narayana. The ignorant human beings and sometimes gods also, over-powered by Maaya and not endowed with real spiritual knowledge, think that all the 330 Million gods are either equal to or superior to the Supreme Lord Sri-Krishna / Sriman-Narayana. This is a wrong notion which is not supported by the Vedha-s. It is very clearly mentioned in the BRuhadhaaraNyaka-Upanishat 3-7-9 that “the Supreme Lord Sriman-Narayana is the one who dwells in the Sun, whose body is the Sun and whom even the Sun does not know fully…, “ य आदित्ये तिष्ठन्न् आदित्याद् अन्तरो यम् आदित्यो न वेद यस्याऽऽदित्यः शरीरम् ……..,“)
 </details>

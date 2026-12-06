@@ -161,6 +161,10 @@ The very State is being elaborated again:
 <details><summary>Mahadeva Sastri</summary>
 
 Free from pride and delusion, with the evil of attachment conquered, ever dwelling in the Self, their desires having completely turned away, liberated from the pairs of opposites known as pleasure and pain, the undeluded reach that Goal Eternal.
+
+What sort of persons reach that Goal?—Listen:
+
+Dwelling, etc.: constantly engaged in the contemplation of the nature of the Supreme Self. Their desires, etc: they become saṃnyâsins, all desires having fled without leaving any taint behind. That: described above.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -187,4 +191,16 @@ Free from pride and delusion, with the evil of attachment conquered, ever dwelli
 द्वंद्वाभिभूतानामकामित्वं कुत इति तत्राह-विमुक्ता इति ।  
 शीतोष्ण-सुख-दुःख-प्रियाप्रियादिद्वंद्वैर्विमुक्तत्वात् तेषामकामित्वं निरङ्कुशम् इत्यर्थः ।  
 एवं-विशेषण-विशिष्टैः सूरिभिः यत् पदं प्राप्यते तद् एव पुनर्विशिनष्टि—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+निर्गतौ मानमोहावहंकाराविवेकौ येभ्यस्ते, अत एव जितः पुत्रवित्तादिसङ्गरूपो दोषो यैः, अत एव च प्रतिबन्धकाभावाद्ध्यात्म आत्मज्ञाने नित्याः, अत एव ऽरसोऽप्यस्य परं दृष्ट्वा निवर्ततेऽ इति प्रागुक्तेर्विषयतो निरवशेषेण निवृत्ताः कामा विषया येभ्यस्ते, तत एव सुखदुःखसंज्ञैर्द्वन्द्वैर्विमुक्ताः, अत एवंविधा अमूढा निवृत्ताज्ञानाः तदव्ययं त्रिविधपरिच्छेदशून्यं पदं गच्छन्ति ॥  
+तदेव गन्तव्यं पदं विशिनष्टि—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+सुखदुःखानि सुखदुःखानि संज्ञा नाम येषां तानि सुखदुःखसंज्ञानि तैः सुखदुःखसंज्ञैः शीतोष्णादिभिः द्वंद्वैः युगलैः विमुक्ताः विशेषेण मुक्ताः विमुक्ताः रहिताः । अत एव अमूढाः ज्ञानिनः भूत्वा अव्ययं विनाशरहितं पदं सर्वाधिष्ठानं प्रत्यग् अंतर्गतं ब्रह्म गच्छंति तादात्म्येन प्राप्नुवंति । अनुभवंतीति भावः ।  
+पराग्दृष्टित्वेन बहिर्दृष्टित्वेन सूर्यादीनां अधिकारितया वर्त्तमानानां अध्यात्मसंबंधेन संसारांतःपातित्वं भवति । मनुष्याणां संसारांतःपातित्वं भवति इति किमुवक्तव्यम् ? इत्याशयेनाह । ममैवांश इति । जीवलोके जीवानां लोकः
 </details>

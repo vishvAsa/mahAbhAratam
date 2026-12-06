@@ -96,6 +96,18 @@ Whatever actions have been begun by the self from longiing for sensual enjoyment
 <details><summary>Govindacharya</summary>
 
 'Rajas, know, Kaunteya! is lustful; it engenders desire and attachment; it ties the embodied to work.'
+
+Rajas is lustful or the cause of lust. Rāga = Lust, concupiscence or carnal desire between males and females.
+
+Rajas is the birth-place of tṛishṇā and saṅga.
+
+Tṛishṇa is desire or thirst for all sensual enjoyments, such as sound (= music) etc.
+
+Saṅga is attachment or desire to be united to, or to be in the company of, sons, friends etc.
+
+Thus Rajas, by engendering desires, ties one (or prompts one) to activity or active works. A pruriency for active engagements or undertakings; then performance of works of the kinds of merits and demerits—thus does Rajas become the reason for one being born in such places and such bodies as are peculiarly suited to enjoy the fruits of such (Rājasa-) labours.
+
+Hence by provoking an itching for works, Rajas confines a man. Hence Rajas is said to be the cause of lust, sensual desires and attachment.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -440,4 +452,11 @@ engage in acts which are the means to acquire them. That would lead to attachmen
 कर्मसङ्ग. So what is it that differentiates rajas and satva? Is the question that arises. The  
 
 difference is explained thus – the quality of satva has happiness as the main objective and to attain that it leads to attachment in other things. While the quality of rajas has those respective substances and actions themselves as the main objects and is indifferent to small or excess happiness. Rajas makes one desire for even small happiness and engage in acts to achieve it is the bhaava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Kunthi’s son, Arjuna) The Rajas is of the nature of Passion arising out of deep desire and attachment. Rajas also binds the embodied Soul with attachment to work, work and more work.
+
+(Passion – raaga or anuraaga, also means excessive attachment to the spouse, or the opposite sex, with an insatiable desire for sense-gratification. This insatiable desire – thRushNa, can also be excessive longing for all kinds of sense-objects, which lead to sense-gratification - audio, visual, touch, aroma and taste. This Rajas of the nature of attachment leads to sexuality, sensuality, pleasure-seeking with an endless and unimaginable attachment to family, friends and possessions, that certainly leads the embodied Soul to innumerable and endless cycles of Births-&-Deaths).
 </details>

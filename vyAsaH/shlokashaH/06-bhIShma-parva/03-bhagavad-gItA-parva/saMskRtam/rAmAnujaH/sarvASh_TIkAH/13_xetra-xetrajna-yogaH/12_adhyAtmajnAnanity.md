@@ -83,5 +83,26 @@ Now, the nature of Ksetrajna, characterised as the knower in the stanza, 'He who
 
 <details><summary>Govindacharya</summary>
 
-'That will I declare which is to be known, knowing which one tastes immortality; (that which is) the beginningless; having Me for the Highest; the brahma; called neither 'ens' nor 'nonens.'
+'Exclusive love to Me in Unerring devotion; resort to sequestered spots; tastelessness for men's society'.[^gov_v_13_11_1]
+
+[^gov_v_13_11_1]: Cp. Bh: Gī: XIV-26, VI-10, XVIII-52.
+
+Bhakti = Love to Me—the Lord of all—rendered in onepointed and steady devotion.
+
+Selecting places free from people, for habitation; and avoiding the company of men.
+
+Adhyātma-jñāna = soul-knowledge = knowledge of soul. Fixture (= nityatva = nishṭhatva) is to be permanently established therein.
+
+Tatva-jñānārtha-chintanam = meditation or musing on such thoughts as would subserve the purpose of gaining an insight into the truths of Eternal Principles (= tatvas).
+
+Jñānam = knowledge = That, or the means, by which one can achieve soul-wisdom. The aggregate of virtues, viz: Reverence etc., aforesaid, tend to produce soul-knowledge to the kshetra-conjoined soul (=embodied soul). And whatever are the other qualities, opposed thereto, that the kshetra is capable of evolving, are obstructive to soul-knowledge, and hence all that is ignorance.
+
+Hereafter, the nature of kshetrajña will be inquired into, alluded to in: 'He who knows this' (Gī: XIII).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Always getting immersed on the wisdom with respect to the Self (and Supreme-Self) and focusing on the attainment of Knowledge of the Truth, is declared as True Knowledge and anything contrary to this kind of a True Knowledge is ignorance - antagonistic to the Knowledge of the Self and the Super-Self for God-realization.
+
+(Jnaanam = jnaayathe anena ithi jnaanam – helps in acquiring the Knowledge – Jnaanam, which helps in the realization of Bhagavaan Sri-Krishna, who said in Bhagavad-Gita 11-32 “..aDhyaathma vidhyaa vidhyaanaam..”. Other forms of knowledge that do not help in realizing Bhagavaan Sri-Krishna is ignorance - Ajnaana).
 </details>

@@ -224,6 +224,8 @@ Masanam, of the months, I am Marga-sirsa (Agrahayana, November-December). Rtunam
 <details><summary>Mahadeva Sastri</summary>
 
 Of Sâmans also I am the Brihat-Sâman, of metres Gâyatrî am I, of months I am Mârgasîrsha, of seasons the flowery season.
+
+'Brihat-Sâman' is the chief of the Sâmans. Of the Riks, composed in Gáyatrî and other metres, I am the Gàyatrí Rik. The flowery season is what is called Vasanta, the spring.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -252,4 +254,9 @@ Of Sâmans also I am the Brihat-Sâman, of metres Gâyatrî am I, of months I am
 षण्णामृतूनां मध्ये वसन्तो ऽस्मीत्याह—कुसुमाकर इति ।  
 रमणीयत्वात् ।  
 द्यूत-तेजो-जय-व्यवसाय-सत्त्वानि मद्-भूतित्वेन मन्तव्यानीत्याह-
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+बृहत्सामेति । किंच साम्नां सप्तसंख्याकानां ‘त्वामिंद्र हवामहे’ इत्यस्यां ऋचि यद्गीयमानं बृहत् श्रेष्ठं साम तत् अहं अस्मि । छंदसां मध्ये छंदोविशिष्टानां मंत्राणां मध्ये गायत्री चतुर्विंशत्यक्षरात्मकः द्विजत्वप्रतिपादको मंत्रः अहं अस्मि । तथा मासानां मध्ये चैत्रादिफाल्गुनांतानां द्वादश मासानां मध्ये मार्गशीर्षः मासः अहं अस्मि । ऋतूनां मध्ये हेमंतादिशरदंतानां मध्ये कुसुमाकरः कुसुमानां पुष्पाणां आकरो यस्मिन् सः कुसुमाकरः वसंतः अहं अस्मि ।
 </details>

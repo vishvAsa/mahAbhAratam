@@ -115,7 +115,15 @@ Sri Krsna further explains the same subject:
 
 <details><summary>Govindacharya</summary>
 
-'The faith of every one, Bhārata! accords with his mind; one is saturated with faith; of what one is, he is that:'footnote{'Desire first fathers the belief' says Alger. thought, and then thought woos}
+'The faith of every one, Bhārata! accords with his mind; one is saturated with faith; of what one is, he is that:'[^gov_v_17_3_1]
+
+[^gov_v_17_3_1]: 'Desire first fathers the belief' says Alger. thought, and then thought woos
+
+Satvam = Antaḥ-karaṇam = (The inner-sense), the mind As is the mind, so is the faith of every person; in other words, whatever quality is the mind conjoined with, faith is begot for such things as are of that quality. The term satvam (mind) implies the body and the senses mentioned afore-said (See Comm: Stanza 2).
+
+Śraddhāmayaḥ or the man saturated with faith: means that man is the embodiment of faith itself.
+
+Of whatever faith he is united to, into that faith he becomes transformed. The sense is that if a person is filled with faith for a meritorious work, he becomes entitled to meritorious fruit thereof; so that faith of any kind leads to a fruit corresponding to that faith.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -375,4 +383,11 @@ have specific kind of shraddhaa is told as यो यत् श्रद्ध: 
 was told in bhashya – modification of shraddhaa – that if one performs punya karmas, one attains good fruits and so the fruits are primarily dependent on the nature of shraddhaa one has. Arjuna wanted to know what is the difference in the fruits obtained by people having different kinds of shraddhaa is the bhaava.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna) Everyone’s faith is in accordance with their internal make-up - antha:karaNa – the mind (saththva means the antha:karaNa – the mind). All people are associated with a certain faith. Whatever is that SraDhdha – faith, that is what that person is.
+
+(The mind is conjoined with the GuNa-s, which are like objects. Saaththvic body, senses etc…, means any being with a particular faith corresponding to those GuNa-s. Vaasana-s influence Ruchi which influences SraDhdha).
 </details>

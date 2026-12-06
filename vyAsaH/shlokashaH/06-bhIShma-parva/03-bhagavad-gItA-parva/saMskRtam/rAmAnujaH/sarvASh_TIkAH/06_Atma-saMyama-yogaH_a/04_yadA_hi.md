@@ -77,6 +77,18 @@ Sri Krsna further elucidates the same:
 <details><summary>Govindacharya</summary>
 
 ‘Then is he called yoga-perfected (fixed in meditation) when he has ceased from loving sense-objects and (sense-) promptings; when he has shaken off every illusion.
+
+The yog-ārūdha (or meditation-accomplished man) is he who, from his experience of ātma-bliss, has ceased to love the sensuous material objects, nor does he countenance the impulses of the senses, in relation to such objects.
+
+Not loving means that he becomes incapable of (or above) such associations.
+
+He is yog-ārūḍha, who has cast aside all illusions (or erroneous notions).
+
+Hence, as the yoga-aspirer,—or who is preparing for meditation—is yet in object-associations, he has need to practise karma (work) as a means to estrange him from such associations, and (then) lead him on to meditation.
+
+Hence, the yoga-aspirer shall practise karma alone, so as to abstract him from object-associations.
+
+The same subject is further amplified:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -233,4 +245,11 @@ attachment does not happen by itself.
 experience of sense objects cannot become योगारूढ.  
 तस्माद् आरुरुक्षोः विषयानुभवार्हतया तदननुषङ्गाभ्यासरूपः कर्मयोग एव योगनिष्पत्तिकारणम् । अतो  
 विषयाननुषङ्गाभ्यासरूपं कर्मयोगम् एव आरुरुक्षुः कुर्यात् ।
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“When a devotee develops detachment from all sense-objects and to all actions that lead to sense-gratification (with a deep desire to experience Bhagavaan Sri-Krishna), and when all thoughts of I and MINE are renounced (does not start any action leading to sense-gratification), that person is said to have climbed the heights of Yoga.
+
+(Devotees who want to make progress in Yoga, must renounce all attachments to sense-objects leading to sense-gratification. Also, a devotee trying to make progress in Yoga must overcome the internal enemies - I & MINE and should do ahamkaara-mamakaara-&-Phala-thyaagam, which is easy said and difficult to practice. With Bhagavaan Sri-Krishna’s blessings, everything is possible and nothing is impossible).
 </details>

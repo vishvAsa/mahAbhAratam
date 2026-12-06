@@ -35,9 +35,35 @@ title = "20 असुरीं योनिमापन्ना"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Obtaining demoniac bodies, and deluded birth after birth, far from attaining Me, O son of Kunti, they fall into still lower conditions.
+
+And they Obtaining etc. Far from attaining Me: The word एव (verily) suggests that far from attaining Me, they do not attain even the path of righteousness that leads to Me, but fall into still lower conditions like the bodies of worms and insects.
 </details>
 
 <details><summary>Telang</summary>
 
 Coming into demoniac wombs, deluded in every birth, they go down to the vilest state, O son of Kuntî! without ever coming to me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(16.20–22)*
+
+Coming into demoniac wombs, deluded birth after birth, they, O son of Kunti, without attaining to Me go down to the vilest state. Three-fold is the way to hell, ruinous to the self, viz., lust, wrath, likewise avarice. Therefore, these three, one should renounce. Freed from these three gates of darkness, a man, O son of Kunti, works out his own welfare, and then repairs to his highest goal. He who, abandoning the ordinances of the scriptures, acts only under the impulses of desire, never attains to perfection, nor happiness, nor the highest goal.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Obtaining the Asurika wombs, and deluded birth after birth, not attaining to Me, they thus fall, O son of Kunti, into a still lower condition.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Cast into demoniacal wombs, deluded birth after birth, attaining not to Me, O Kaunteya, they sink into the lowest depths. (20)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Cast into a demoniacal womb, deluded birth after birth, attaining not to Me, O Kaunteya, they sink into the lowest depths. (20)
+
+**आसुरीं** demoniacal; **योनिम्** womb; **आपन्ना** fallen into; **मूढाः** deluded: **जन्मनि** in birth; **जन्मनि** in birth; **मां** me; **अप्राप्य** not having obtained; **कौंतेय** 0 Kaunteya; **ततः** thence; **यांति** go; **अधमां** to the lowest; **गतिम्** path (goal).
 </details>

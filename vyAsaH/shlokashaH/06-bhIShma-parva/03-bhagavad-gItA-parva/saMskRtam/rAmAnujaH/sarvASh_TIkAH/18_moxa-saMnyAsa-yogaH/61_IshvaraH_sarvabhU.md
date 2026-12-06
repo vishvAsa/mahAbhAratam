@@ -151,5 +151,26 @@ He now explains the way to get rid of the Maya:
 
 <details><summary>Govindacharya</summary>
 
-'Īśvara, Arjuna! sits in the heart-region of all beings, borne (as it were) on a machine, spinning them by His māyā.’footnote{Magic, Marvellous or Mysterious Power of the Almighty, vide., Commy to VII-14.}
+'Īśvara, Arjuna! sits in the heart-region of all beings, borne (as it were) on a machine, spinning them by His māyā.’[^gov_v_18_61_1]
+
+[^gov_v_18_61_1]: Magic, Marvellous or Mysterious Power of the Almighty, vide., Commy to VII-14.
+
+Indeed, the totality of creatures are ordered forth by Me, the Lord of all, to follow the ways of matter, in the manner determined by past Karma :
+
+Īṣvara = The all-powerfull Ruling Lord, Vāsudeva.
+
+Hṛid-deṣe = The region or cavity of the heart, which is the source of all intelligence or consciousness, the basis of all active (pravṛitti) and passive (nivṛitti) energies of man.
+
+The Lord has taken up His abode here. To do what? He Himself makes the machine, called the body,—the body with limbs and senses, etc., moulded out of matter-stuff; the creatures are made to ride this machine and whirled round in it by His māyā, the māyā that is full of the guṇas, satvam etc. The creatures are made to spin in this machine consistently with the guṇas (for which they are predisposedly born). This import was already expressed in the Stanzas: ‘And I am infixed in the hearts of all; from Me is memory, knowledge and (its) forfeiture’ (Gī: XV-15). ‘From Me does all operate’ (Gī: X-8). Śrutis also, as the following, proclaim likewise: ‘Who, seated in ātma etc.’[^gov_18_61_1]
+
+[^gov_18_61_1]: Bṛi: Up°: V-7-22. ‘Yaātmani &c.,’ (51, पृ, ब्रा २
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! The Supreme Lord (Sriman-Narayana / Sri-Krishna) is residing in the hearts of each and every being. It is His power (Maaya - PrakRuthi with its 3 GuNa-s) that is spinning all beings, go round and round, mounted on a wheel / machine (this body).
+
+(Lord Sri-Krishna is in everyone’s heart, and makes everything go round-&-round)
+
+(Bhagavad-Gita declares in 15-15 that the Supreme Lord Sri-Krishna is in the hearts of all beings, and from Him only are the memory, Jnaana and forgetfulness arise – “सर्वस्य चाहं हृदि सन्निविष्टो - मत्तः स्मृतिर् ज्ञानम् अपोहनं च । …”. Also, in Bhagavad-Gita 10-8, it is said that from Him only everything proceeds – “… मत्तः सर्वं प्रवर्तते । …”. BRuhadhaaraNyaka-Upanishat 3-7-22 also declares that the Supreme Lord Sriman-Narayana is dwelling in the Self – “यो विज्ञाने तिष्ठन् विज्ञानाद् अन्तरो यꣳ विज्ञानं न वेद यस्य विज्ञानꣳ शरीरं यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥”).
 </details>

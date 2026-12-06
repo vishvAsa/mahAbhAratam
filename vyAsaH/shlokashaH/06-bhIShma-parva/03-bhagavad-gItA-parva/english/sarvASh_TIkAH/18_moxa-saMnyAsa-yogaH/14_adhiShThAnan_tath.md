@@ -35,9 +35,35 @@ title = "14 अधिष्ठानन् तथा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The seat of action and likewise the agent, the various senses, the different and manifold efforts—the presiding divinity being the fifth of these.
+
+These are being enumerated: The seat etc. The seat of action, the body; the agent, the union of spirit and matter, i.e., egoism; the various different, senses like the eyes and ears; the efforts, the activities of the inhaled and exhaled breath etc., which are different in function and manifold in nature. Among these, the presiding divinity, the sun and other gods presiding over the (functions of the) eyes etc., or the Inner Ruler who is the director of everything, being the fifth cause.
 </details>
 
 <details><summary>Telang</summary>
 
 The substratum, the agent likewise, the various sorts of organs, and the various and distinct movements, and with these the deities, too, as the fifth.
+</details>
+
+<details><summary>Ganguli</summary>
+
+(They are) substratum, agent, the diverse kinds of organs, the diverse efforts severally, and with them the deities as the fifth.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The body, the agent, the various senses, the different functions of a manifold kind, and the presiding divinity, the fifth of these;
+
+> *Note:* Presiding divinity: Each of the senses has its god who presides over it, and by whose aid it discharges its own functions; e.g., the Aditya (Sun) is the presiding divinity of the eye, by whose aid it sees and acts; and so on with the other senses.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The body, the actor, the various organs, the diverse kinds of energies, and the presiding deities also, the fifth.(14)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The body, the actor, the various organs, the divers kinds of energies, and the presiding deities also, the fifth. (14)
+
+**अधिष्ठानं** the body; **तथा** also; **कर्ता** the doer; **करणं** organ; **च** and; **पृथग्विधम्** severally; **विविधाः** various; **च** and; **पृथक्**several; **चेष्टाः** activities; **दैवं** divinity; **च** and; **एव** even; **अत्र** here; **पंचमं** fifth.
 </details>

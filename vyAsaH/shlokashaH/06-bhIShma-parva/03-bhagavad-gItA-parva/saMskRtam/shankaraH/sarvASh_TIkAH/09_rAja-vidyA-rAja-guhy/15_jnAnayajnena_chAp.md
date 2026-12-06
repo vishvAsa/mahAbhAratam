@@ -219,6 +219,10 @@ Adoring with that (knowledge) they worship Me. And some others Me prthaktvena, m
 <details><summary>Mahadeva Sastri</summary>
 
 Worshipping by the wisdom-sacrifice, others adore Me, the All-faced, in various ways, as One, as different.
+
+Knowledge of the Lord is itself a sacrifice. Worshipping by this sacrifice of wisdom, others [^ms_9_15_1] adore Me, having abandoned all other forms of worship. And that knowledge varies thus: — Some worship with the knowledge of the real truth that 'One, verily, is the Para-Brahman.' Some worship with the knowledge that the Lord Vishṇu Himself exists as different beings, as the sun, the moon and the like. Others worship Him, — who exists in all forms — as the All-faced, thinking that the one Lord exists in all the different forms, with his face on all sides.
+
+[^ms_9_15_1]: The Brahma-nishṭhas, those who are devoted to Brahman.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -261,4 +265,9 @@ Worshipping by the wisdom-sacrifice, others adore Me, the All-faced, in various 
 केचिन्मन्दाधिकारिणो बहुधा बहु-प्रकारेण विश्वतो मुखं विराड्भावं प्रतिपद्य  
 चेतनाचेतनेषु भगवान्नेक एवावस्थित इत्य् उपासते, ‘एको देवो बहुधा संनिविष्टः’ इति श्रुतेः ।  
 एकस्त्वं बहुधा कथम् उपास्यो भवसीति तत्राह—अहमिति चतुर्भिः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+वासुदेवः सर्वमिति सर्वात्मकत्वदर्शनं ज्ञानम्, तदेव यज्ञः, तेन ज्ञानयज्ञेन मां यजन्तः ज्ञानपूजां कुर्वन्तः उपासते अनुसंदधते । ज्ञाने यज्ञत्वनिरूपणं तु ऽश्रेयान्द्रव्यमयाद्यज्ञाज्ज्ञानयज्ञःऽ इति चतुर्थाध्यायोक्तश्रेष्ठत्वस्मारणायेति ध्येयम् । अपि चेत्यनेन पूर्वश्लोकोक्तभजनस्य ज्ञानयज्ञात्त्वादज्ञाङ्गिभावकृतसमुच्चयो दर्शितः । ज्ञानयज्ञे प्रकारभेदानाह— एकत्वेनेति । ब्रह्यैवाहमित्यैक्यानुसंधानरूप एको ज्ञानयज्ञः; तथा पृथक्त्वेन आदित्यचन्द्रादिरूपेण भगवानेक एव बहुधा स्थित इत्यनुसंधानरूपो द्वितीयो ज्ञानयज्ञः; तथा विश्वतोमुखं विश्वरूपम्, सर्वात्मको भगवानित्यनुसंधानरूपस्तृतीयो ज्ञानयज्ञः । एतेषां च वस्तुतः स्वरूपभेदाभावेऽपि मुखभेदमात्रान्भेदः ॥ विश्वरूपत्वमेव प्रपञ्चयति चतुर्भिः:—
 </details>

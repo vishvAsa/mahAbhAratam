@@ -81,9 +81,17 @@ In the texts, 'O by You of infinite form, is the cosmos pervaded' (11.38) and 'Y
 
 <details><summary>Govindacharya</summary>
 
-39-39½. 'Homage, homage to Thee! a thousand times again and again homage, homage to Thee; homage before, and homage behind to Thee; homage to Thee, O All,footnote{Sarvaḥ = The twenty fifth name of Vishṇu, Vide Mahābhā: Ud: Parva: 70-13. 'Asatascha sataschaiva sarvasya prabhavāpyayaḥ sarvasyacha parijñānāt Sarvam enam prachakshate.' and Tait: Nārā VI-50: 'Sa vai sarvam idam.' Gītā. XI-40, explains the term.} from every side'.
+39-39½. 'Homage, homage to Thee! a thousand times again and again homage, homage to Thee; homage before, and homage behind to Thee; homage to Thee, O All,[^gov_v_11_40_1] from every side'.
 
-'O Infinite Energy! of infinite prowess art Thou. Thou dost interpenetrate all things. So art Thou the All'.footnote{Sarvaḥ = The twenty fifth name of Vishṇu, Vide Mahābhā: Ud: Parva: 70-13. 'Asatascha sataschaiva sarvasya prabhavāpyayaḥ sarvasyacha parijñānāt Sarvam enam prachakshate.' and Tait: Nārā VI-50: 'Sa vai sarvam idam.' Gītā. XI-40, explains the term.}
+[^gov_v_11_40_1]: Sarvaḥ = The twenty fifth name of Vishṇu, Vide Mahābhā: Ud: Parva: 70-13. 'Asatascha sataschaiva sarvasya prabhavāpyayaḥ sarvasyacha parijñānāt Sarvam enam prachakshate.' and Tait: Nārā VI-50: 'Sa vai sarvam idam.' Gītā. XI-40, explains the term.
+
+'O Infinite Energy! of infinite prowess art Thou. Thou dost interpenetrate all things. So art Thou the All'.[^gov_v_11_40_2]
+
+[^gov_v_11_40_2]: Sarvaḥ = The twenty fifth name of Vishṇu, Vide Mahābhā: Ud: Parva: 70-13. 'Asatascha sataschaiva sarvasya prabhavāpyayaḥ sarvasyacha parijñānāt Sarvam enam prachakshate.' and Tait: Nārā VI-50: 'Sa vai sarvam idam.' Gītā. XI-40, explains the term.
+
+Beholding the most Majestic Pageant of the Lord, I prostrate to Him from every side, with joy-elated eyes and reverent with fear.
+
+O Infinite Energy! Thy valour is beyond measure. As Soul (or Spirit), Thou dost enter into all things. Hence Thou art the All, for Thou art the Soul of all the multitude of entities, the Intelligent and the Non-intelligent. All the Intelligent and the Non-intelligent Principles constitute Thy body, and are related to Thee as Thy modes. Hence Thou art the Substance or Kernel, of which all else is but mode; and every name is a name of Thee. It is clear the immanent or omnipresent character of God (in Spirit) is the rationale of all such descriptions as: 'Thou art Akshara, Sat, Asat' etc, (Gī: xi-37); 'Vāyu, Yama, Agni (etc., art Thou)' (Gī: xi-39); known as the method of 'Common reference of predicates' (sāmānādhikaraṇya). Of similar import are also the passages: 'O of Infinite Form! pervaded by Thee is all the Kosmos' (Gī: xi-38); 'Thou dost interpenetrate all' (Gī: xi-40); etc.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -389,4 +397,11 @@ Self as HIS Self and do the division into name and form. So everything that has 
 denote Bhagavan only. This – सर्वशब्दवाच्यत्व of Bhagavan is established in detail by  
 
 Bhashyakarar in Vedartha sangraha.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Salutations to You from the front and from behind and Salutations to You from all sides, O All-in-All! O You of Infinite Power and Unlimited Heroism! (having the power to enter any place, unobstructed), You pervade all beings (the inner-Self of all moving and non-moving beings) and therefore You are All-in-All, O Bhagavaan Sri-Krishna!
+
+(as the very name suggests, NaaraayaNa means that Supreme Purusha, for whom the Sentient and Non-sentient beings – Chith and Achith, constitute His Divine Body – Sariira. That Sriman-NaaraayaNa is Sri-Krishna Himself).
 </details>

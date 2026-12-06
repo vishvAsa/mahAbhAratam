@@ -35,9 +35,34 @@ title = "40 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said : Verily neither here nor hereafter, O Pārtha, is there destruction for him; for the doer of good, my child, never comes by evil.
+
+The answer to the above question is given in four and a half verses beginning with: The Blessed Lord said: Verily etc. Destruction in this world is the loss of status arising from this fall from both (the goals, viz., heaven and Liberation); destruction hereafter, in the world after death, is the attainment of hell; neither of these ever befalls such a person. For verily the virtuous, the doer of good, never comes by evil, and this one is a doer of good, inasmuch as he has taken to Yoga with faith. He addresses endearingly by the term 'my child' according to popular usage.
 </details>
 
 <details><summary>Telang</summary>
 
 The Deity said: O son of Prithâ! neither in this world nor the next, is ruin for him; for, O dear friend! none who performs good (deeds) comes to an evil end.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: Verily, O son of Prithâ, there is destruction for him, neither here nor hereafter: for, the doer of good, O my son, never comes to grief.
+
+> *Note:* Tâta—son. A disciple is looked upon as a son; Arjuna is thus addressed having placed himself in the position of a disciple to Krishna.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+O son of Prithâ, neither in this world nor in the life to come is there destruction for him; never doth any who worketh lighteousness, O beloved, tread the path of woe. (40)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+O son of Pṛithâ, neither in this world nor in the life to come is there destruction for him; never doth any who worketh righteousness, O beloved, tread the path of woe.(40)
+
+**पार्थ** O Pârtha; **न** not; **एव** even; **इह** here; **न** not; **अमुत्र** in the next world; **विनाशः** destruction; **तस्य** of him; **विद्यते** is; **नहि** surely; **कल्याणकृत्** righteous-doer; **कश्चित्** any one; **दुर्गतिं** to an evil path (fate); **तात** O beloved; **गच्छति** goes.
 </details>

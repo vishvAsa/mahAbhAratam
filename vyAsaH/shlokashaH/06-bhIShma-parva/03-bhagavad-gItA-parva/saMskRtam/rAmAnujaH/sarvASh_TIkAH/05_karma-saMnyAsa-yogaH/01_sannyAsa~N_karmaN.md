@@ -105,7 +105,37 @@ Therefore, of these two, Jnana Yoga and Karma Yoga - tell me precisely which by 
 
 <details><summary>Govindacharya</summary>
 
-'On renouncal of work, Kṛishṇa! footnote{See note 4, p-15.} and again on doing of works (yoga), dost Thou descant. Which of the two is better, conclusively tell me.'
+'On renouncal of work, Kṛishṇa![^gov_v_5_1_1] and again on doing of works (yoga), dost Thou descant. Which of the two is better, conclusively tell me.'
+
+[^gov_v_5_1_1]: See note 4, p-15.
+
+Thus closes Discourse Four, named, Jñāna-Yoga, or the Path of Knowledge With Śrī Rāmānuja's Commentary thereon. Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Divine Knowledge of the Upanishads Or the Chants of Bhagavān. The Bhagavad-Gīta.
+
+‘To show, that mode of works, bings soon the fruit, to men, Book Five begins, and then dwells on the Brahma-Ken.’
+
+IN Lecture Four, the wisdom-(or knowledge) aspect of Karma-Yoga was treated of, with special reference to the importance of the wisdom-element in it.
+
+In Lecture Three, it was shown that even to the person who may be qualified to practise Jñāna-Yoga, Karma-Yoga (or method of works) was still preferable, inasmuch as jñāna or ātma-wisdom is involved therein; inasmuch as works are destitute of accidents (such as attend jñāna-yoga), easy to perform, and constitute per se an independent Means.
+
+In the Present (Fifth) Lecture, Karma-Yoga is examined in its character of expeditiousness as compared with Jñāna-Yoga,—in effecting ātma-attainment; and as to how it should be practised by eliminating the element there-from of ones' being the actor.
+
+How jñāna (wisdom) is seen from this stand-point is also investigated.
+
+Questions Arjuna:—
+
+Arjuna:—
+
+The renunciation of works is Jñāna-Yoga. Yoga is Karma-Yoga, the prosecution of works. Once, thou dost extol the former, once the latter! Here is a summary of Thy teachings:—
+
+In Lecture Two, Thou didst declare that Karma-Yoga was worthy to be followed by the moksha-aspirant, and that as soon as the inner organ (antaḥkaraṇa = mind) became purified of taints, it was then time to embark on Jñāna-Yoga, which would bring about ātma-vision (i. e., soul-consciousness).
+
+But in Lectures Three and Four, Thou didst maintain that Karma-Yoga was preferable even in the case of him who is qualified for Jñāna-Yoga; that Karma-Yoga was alone sufficient,—without the aid of Jñāna-Yoga—as a Means to ātma-attainment.
+
+As between these two then, viz: Karma-Yoga and Jñāna-Yoga, wilt thou tell me truly, which of them is the superior, the ready, the easy, means to attain to ātma?[^gov_5_1_1]
+
+[^gov_5_1_1]: On 'renouncal' (sanyāsa), vide XVIII-1.
+
+Śrī Bhagavān responds thus:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -315,4 +345,9 @@ The use of being superior is to be taken in that sense – ‘अत्रैक
 योगात् श्रेयस्त्वोक्ति:’ – When the end result achieved by both the means is the same which is  
 आत्मदर्शन, the fact of one being superior can only be in respect of other characteristics and they  
 are to be understood as सौकर्य and शैᯚय.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna asked: “O Bhagavaan Sri-Krishna! You glorify the renunciation of all actions (Jnaana-Yoga) and again You praise the performance of all actions (Karma-Yoga, which is independent of Jnaana-Yoga). Please tell me, as You see it best, which one of these two (Jnaana-Yoga OR Karma-Yoga) is the most commendable one”.
 </details>

@@ -58,6 +58,14 @@ Then, devoid of desire for these enjoyment, this person who has swerved from Yog
 <details><summary>Govindacharya</summary>
 
 'The yoga-fallen, on attaining to the realms of the meritorious, and having dwelt there for long years, is well-born again in a family of well-to-do people (śrīmatām).'
+
+Whatever was the desire which diverted one from pursuing to the very end the Path of Yoga, that desire will find its fulfilment,—and exquisitely enhanced manifold,—in the regions of those men who did most virtuous deeds: He enjoys there to the utmost limit of his capacity to enjoy;—that enjoyment extending over a considerable period. This, by virtue of the yoga, which he trod and left (unfinished).
+
+After enjoying there to his utmost, his capacity for more pleasure comes to an end. And then he is again reincarnated in a family of pure and prosperous souls, qualified for prosecuting Yoga.
+
+To be thus born in favorable environments, is also due to the efficacy of the Yoga which the disciple began to tread but swerved therefrom.[^gov_6_41_1]
+
+[^gov_6_41_1]: Cp. Bh: Gī: IX. -20-21.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -236,4 +244,11 @@ quality which is favourable to starting Yoga and so are competent to start Yoga.
 Atman itself is a पुण्यकार्य and one who does it is very very rare and the greatness of such a one  
 
 who had discontinued Yoga during starting itself is told here.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That devotee who fell away from Karma-Yoga (unable to realize perfection), will enjoy all the happiness for many many years in those worlds (heavens) of the doers of good deeds. After enjoying all those pleasures, that person is born in the house of either very pious people or very prosperous people (who will help him to continue his Yoga).
+
+(The impediments for attaining perfection in Yoga are the other desires for enjoyment and sense-gratification. Such Yogi-s will enjoy all those unfulfilled desires for enjoyment in the other worlds like Swarga-loka etc.., for a long time, until all those desires for enjoyment are over. Then they will take birth in the family of pure and / or very prosperous devotees, who are qualified and fit to practice Yoga, in a better way).
 </details>

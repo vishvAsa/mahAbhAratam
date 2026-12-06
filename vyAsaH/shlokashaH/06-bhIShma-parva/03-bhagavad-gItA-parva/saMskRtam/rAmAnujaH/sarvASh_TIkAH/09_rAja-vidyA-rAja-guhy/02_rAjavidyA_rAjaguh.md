@@ -177,6 +177,28 @@ It is 'abiding', imperishable. It does not perish even after leading to My attai
 <details><summary>Govindacharya</summary>
 
 'Sovereign knowledge is this, and sovereign mystery—sanctifying and best; conducive to realization; inseparable from Dharma; most agreeable to practise; and unfailing.'
+
+Rāja-vidyā=Kingly knowledge, or knowledge most supreme.
+
+Rāja-guhyam=Kingly mystery, or mystery of the highest kind.
+
+Kings are those of large and deep hearts. So is this kingly knowledge one, appropriate to those having such minds (or hearts). Only people of lofty minds possess the discretion as to what things they must keep secret (or sacred from profane view). To these is this knowledge, a sacred mystery, pure and,
+
+Pavitram=sanctifying=having the virtue to cleanse all taints which prevent My being gained.
+
+Pratyaksh-āvagamam. 'Avagamam is that which is apprehended, and therefore an object of apprehension, or direct perception.' Hence that fact which becomes a real perceived fact in consciousness is pratyaksh-āvagamam. The import of this is that, worshipped in loving devotion (bhakti), I immediately reveal Myself to the devotee. Then, also, it is,
+
+Dharmyam = that which is inseparable from Dharma, (righteousness, virtue). The quality of virtue or righteousness is known to be the means to effect spiritual consummation (niṣṣreyas).
+
+In itself, by very nature, the practice of virtue is happiness. But when it is found capable of making Me present (or revealed to the devotee), it is, while itself a most pleasant quality to cultivate, is besides the way leading to the exquisitely blissful Goal, Myself.
+
+Hence it is su-sukham = most pleasant or agreeable to practice. Being so congenial, it (the knowledge I am going to reveal) is one which must, in gratefulness and love, be acceptable. (It is also),
+
+Avyayam = akshayam = unfailing = imperishable. For, God-love (bhakti), is, one which does not cease as soon as I am reached, but it continues unabatingly thereafter.
+
+I reckon, that, when to a loving devotee of this kind I deliver My Own Self entirely, even then that is no sufficient compensation for the love he has borne (for Me). I reckon too that even when I have given My own Self to them, I have done little or nothing for him. That is how I think of My beloved lovers.[^gov_9_2_1]
+
+[^gov_9_2_1]: Kṛishṇa Incarnate is here considered as Virtue itself having taken that Form, which could be actually seen and felt by men. In Bhāgavata, Rudra praises Kṛishṇa thus : ' Namo dharmāya bṛihate Kṛishṇāy-ākuṇṭha medhase.' Also Bhārata says: 'Kṛishnam dharmam sanātanam.'
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -762,4 +784,11 @@ nature is most favourable and the object of devotion is also such, Bhaktiyoga ca
 कोऽयमुदारभाव: ॥  
 
 Page 7 of 88 [[P8]] Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“This special knowledge (Upaasana) is the Sovereign of all knowledge and the King of all Mysteries and a Supreme purifier. This will enable you (Arjuna) for direct realization and experiencing the Supreme Lord (Myself – Bhagavaan Sri-Krishna). It is very easy to practice and is never exhausted.
+
+(The Supreme Lord Sri-Krishna will certainly bless us all with Salvation if we adopt this great Science – SaraNaagathi, as elaborated in 7-14, 7-19, 9-34, 18-65, 18-66 etc..,. All Prapanna-s - those who did SaraNaagathi, will go to Sri-VaikunTam, at the end of this life itself, with no more Sanchitha-Karma to go through. Other than SaraNaagathi, no other Yoga can guarantee Salvation at the end of this life. Bhakthi-Yoga will also guarantee Salvation, but it can be at the end of this life or after a few more lives. Salvation through Bhakthi-Yoga is when we become 100% perfect through Upaasana of one of the 32 Brahma-Vidhya-s, after proper upadheSam from an Aachaarya).
 </details>

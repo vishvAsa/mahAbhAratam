@@ -63,3 +63,8 @@ title = "20 अथ व्यवस्थितान्"
 
 "Then did Pāṇḍavafootnote{Descendant of Pāṇḍu (= Arjuna).}-the Kapidhvaja,footnote{Lit., "the monkey-bannered," Arjuna's war-standard bearing a monkey's figure thereon.}-seeing the hosts of Dhṛitarāshtra drawn up, and seeing the shower of arrows falling fast, raising his bow,
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Then, Arjuna, with Hanumaan on his flag (banner on Arjuna’s chariot), looking at the hundred sons of DhRutharaashtra who are ready to fight, took up his bow, as the arrows are ready to fly in all directions and at everyone on the battle-field.
+</details>

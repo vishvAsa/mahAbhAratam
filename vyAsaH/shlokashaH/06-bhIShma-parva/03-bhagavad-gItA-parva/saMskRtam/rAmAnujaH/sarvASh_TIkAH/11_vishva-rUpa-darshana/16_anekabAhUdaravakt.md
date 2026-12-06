@@ -62,6 +62,14 @@ As You are infinite, therefore, I see no end, no middle and no beginning for You
 <details><summary>Govindacharya</summary>
 
 'I see Thee on every side countless-armed—(countless-) breasted, (countless-) faced and (countless-) eyed, and of Form limitless. Yea! Kosmic King! Yea! Kosmic Figure! I see not the end or the middle, or even a beginning for Thee'.
+
+Everywhere do I see Thee infinite, of countless arms and of countless breasts, of countless faces and of countless eyes.
+
+Viṣveṣvara = The Wielder or King of the Universe.
+
+Viṣvarūpa = The Kosmic Figure, or He to whom the Kosmos is the body.
+
+Inasmuch as Thou art ananta = endless, Thou hast no end, no middle, and no beginning. Thus do I see Thee.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -177,4 +185,11 @@ proved through logic – Vishnu Purana says अचिन्त्या: खल�
 Kathopanishat says नैषा तर्केण मतिरापनेया etc. Such is the wonderful form of Lord which Arjuna  
 
 saw.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I could see Your Cosmic form on all sides, with innumerable hands, stomachs, mouths and eyes. I cannot see the beginning or the middle or the end of Your Infinite Cosmic form, O Lord of all the Universes! O Lord with Universal Cosmic form!
+
+(For the Supreme Lord Sri-Krishna, who is of an Infinite Order, no one can ever see the beginning or end of that Cosmic form, as He has all the beings and all the Universes for His Body. All the Chethana-s and Achethana PrakRuthi rest on the Body of the Supreme Lord Sriman-Naaraayana, at the end of the day of Brahma and also at the end of Brahma’s 100 years – Naimiththika and Nithya PraLaya-s).
 </details>

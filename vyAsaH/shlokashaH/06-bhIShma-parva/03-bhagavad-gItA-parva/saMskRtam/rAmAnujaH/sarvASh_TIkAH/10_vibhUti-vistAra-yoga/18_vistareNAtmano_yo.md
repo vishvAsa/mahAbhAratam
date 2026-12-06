@@ -60,6 +60,12 @@ For I am not satiated by hearing Your ambrosial words. The meaning is, 'My enthu
 <details><summary>Govindacharya</summary>
 
 'Recount again in detail, Janārdana! Thy yoga and Thy vibhūti. To Me, the listener to Thy nectar (of words), there is indeed never enough satisfaction.'
+
+As explained briefly in :
+
+'I am the Origin of all, from Me all operates' (Gītā : X-8) ; now, in detail again, describe Thy Yoga and Thy Vibhūti, Thy Governance (niyamana) etc., such as the being the Creator etc. Listening to Thy ambrosia-like Greatness, there is verily no end of delight to Me. That it is insatiable Thou Thyself knowest.
+
+Śrī Bhagavān responded thus:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -249,4 +255,9 @@ means most enjoyable. Bhagavan’s greatness is enjoyable to listen to. And when
 ात् कतमच्चनापि । - An Acharya feeds profusely the nectar of tatvopadesha through  
 
 the ears and makes one get rid of all grief. Similarly here Arjuna says listening to Bhagavan’s greatness is most enjaoyable like nectar.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Janaardhana! (Lord Sri-Krishna, who dispels the difficulties of all people) Tell me again very elaborately, about Your manifestations and glories (mystic powers and Lordship over all beings). I am not content yet by listening to Your nectar-like words.
 </details>

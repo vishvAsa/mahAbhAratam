@@ -15,4 +15,18 @@ title = "47 एवमुक्त्वाऽर्जुनः"
 <details><summary>Subba Rau</summary>
 
 Sanjaya said:—“Having thus spoken on the battlefield Arjuna sank down on the seat of the chariot, casting away his bow and arrow, his mind perplexed with grief.”
+
+Thus ends the first Adhyaya of the Upanishads of the Bhagavad-Gita entitled the Despondency of Arjuna.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+अक्षरार्थस्तु– ततः किं जातमित्यत्र सञ्जयवचनं सञ्जय उवाचेति ॥ सङ्ख्ये युद्धे । सशरं चापं सज्यबाणं गाण्डीवम्, विसृज्य, शोकेन संविग्नं कम्पतं मानसं यस्य स तथा, रथोपस्थे रथमध्ये, उपाविशदिति ॥ ४७ ॥
+
+॥ इति गीताक्षरार्थे प्रथमोऽध्यायः ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सङ्ख्ये युद्धे। रथोपस्थे रथोपरि।
 </details>

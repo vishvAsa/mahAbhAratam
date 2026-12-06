@@ -113,6 +113,8 @@ Api, and; muninam, of the wise, of the thoughtful, of those who know of all thin
 <details><summary>Mahadeva Sastri</summary>
 
 Of the Vrishnis I am Vâsudeva, of the Pândavas I am Dhananjaya, and of the saints I am Vyâsa, of the sages I am Usanâs the sage.
+
+Vâsudeva: Myself, who am your friend. Vrishnis: the descendants of Yadu. The saints: those who are engrossed in meditation and know all things. Sages: those of extensive knowledge, the omniscient beings.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -131,4 +133,17 @@ Of the Vrishnis I am Vâsudeva, of the Pândavas I am Dhananjaya, and of the sai
 कवीनां क्रान्त-दर्शिनां शुक्नो ऽस्मीत्याह—उशना कविर् इति ।  
 कविशब्दो ऽत्र यौगिको न रूढः ।  
 दण्डनीति मौन-ज्ञानानि मदैश्वर्यत्वेनोपास्यानीत्याह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्--किञ्च । वृष्णीति । किञ्च-वृष्णीनां वृष्णिवंश्यानां मध्ये अहं वासुदेवोऽस्मि, अयमेव तव सखा । (तथा) पाण्डवानां मध्ये अहं धनञ्जयोऽस्मि, त्वमेव । ऽमुनीनां मननशीलानां सर्वपदार्थज्ञानिनाम् अपि अहं व्यासःऽ इति भाष्यम् । कवीनां क्रान्तदर्शिनां मध्ये अहम् उशना नाम कविः क्रान्तदर्शी शुक्राचार्योऽस्मि । ऽकवि शब्दोऽत्र यौगिको न रूढः पौनरुक्त्यादित्यआनन्दगिरिः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+आपदि वैकल्याभावः क्षमा सहिष्णुता अहं अस्मि । यासां सप्तानां स्त्रीणां भाप्तमात्रेण लोके प्राणिनः श्लाघ्याः भवंतीति भावः ।  
+वृष्णीनामिति । किं च वृष्णीनां मध्ये यादववंशभेदानां मध्ये वासु-
+
+देवः वसुदेवस्य अपत्यं पुमान् वासुदेवः वसुदेवात्मजः त्वदुपदेष्टा अहं अस्मि । पांडवानां पांडुपुत्राणां मध्ये धनं जयतीति धनंजयः त्वं अहं अस्मि । मुनीनां मननशीलाः मुनयः तेषां मननशीलानां मध्ये व्यासः वेदविभागकर्त्ता सत्यवतीसुतः अहं अस्मि । कवीनां सूक्ष्मदर्शिनां मध्ये उशनाः शुक्राचार्यः कविः सर्वात्मदर्शी अहं अस्मि ।
 </details>

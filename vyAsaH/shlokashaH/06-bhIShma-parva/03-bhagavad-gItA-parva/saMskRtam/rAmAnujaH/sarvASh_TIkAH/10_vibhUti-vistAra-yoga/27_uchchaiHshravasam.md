@@ -48,3 +48,10 @@ title = "27 उच्चैःश्रवसमश्वानां"
 
 ‘Of steeds, know, I am Ucchaiṣravas, the nectar-bornfootnote{Amṛita = the Milky Ocean. The horse Ucchaiṣravas was born at the time of its churning.}; of elephant monarchs, Airāvata; of men, the king,—their ruler.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”Among the horses, I am the Uchchai:Sravasam (the white-Horse that can also fly with its natural wings) born during the churning of the Ocean of Milk. Among the elephants, I am Airaavatham (the white Elephant with 4 Tusks, also born during the churning of the Ocean of Milk, Airam-avathi = one who protects Sri Maha-Lakshmi), and among the human beings, I am the King (monarch, a country’s Dhaarmic-king).
+
+(Sri-Krishna’s amSa-s: Flying-Horse, 4-tusked white-elephant & the King)
+</details>

@@ -96,6 +96,14 @@ title = "18 समः शत्रौ"
 <details><summary>Mahadeva Sastri</summary>
 
 He who is the same to foe and friend, and also in honor and dishonor; who is the same in cold and heat, in pleasure and pain; who is free from attachment; to whom censure and praise are equal; who is silent, content with anything, homeless, steady-minded, full of devotion; that man is dear to Me.
+
+He has no attachment for objects of any kind. He is content with the bare means of bodily sustenance. It is said (in the Mahàbhárata),
+
+‘Who is clad with anything, who is fed on any food, who lies down anywhere, him the Gods call a bráhmanȧ. (Sânti-parva, Moksha-Dharma, 245-12).
+
+He has no fixed abode, he is ‘houseless’ as has been said in another smṛiti. His thought is fixed steadily on the Supreme Reality.
+
+The enumeration, which was commenced in xii. 13, of the various attributes of the saṁnyàsins—the worshippers of the Akshara who are constantly devoted to the knowledge of the Supreme Reality—is concluded as follows:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -161,4 +169,14 @@ He who is the same to foe and friend, and also in honor and dishonor; who is the
 यः स्वात्मातिरिक्तवस्तुनि जात्व् अपि न रमत इति नरो ज्ञानी ।  
 स हि मे प्रियो भक्तिमान् ।  
 निष्कल-ब्रह्म-भक्ति-निष्ठानां संन्यासिनामद्वेष्टेत्यादिना धर्म-पूगो यः प्रपञ्चितस्तमुपसंहरति—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+ऽसमदुःखसुखःऽ इति पूर्वोक्तस्यैवायं प्रपञ्चः । सङ्गविवर्जितः कचिदप्यासक्तिरहितः । स्पष्टव्याख्यानमन्यत् ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+सम इति । किं च यथा सुवर्णानुसंधाता सुवर्णगोव्याघ्रोपाधौ समदृष्टिः तथा ऽसर्वं खल्विदं ब्रह्मऽ इति श्रुतेः । सर्वात्मदर्शी यतिः शत्रौ प्रतिकूले चेत्यपरं मित्रे अनुकूले समः समं ब्रह्मदर्शनं यस्य सः समः एकरूपः अस्ति । तथा मानापमानयोः मानः पूजा च अपमानः तिरस्कारः मानापमानौ तयोः मानापमानयोः समः हर्षविषादशून्यः अस्ति । शीतोष्णसुखदुःखेषु शीतं च उष्णं च सुखं च दुःखं च शीतोष्णसुखदुःखानि तेषु शीतोष्णसुखदुःखेषु समः कल्पितत्वेन आगमापायदर्शनात् सर्वेष्वपि हर्षविषादरहितः । अत एव द्वितीयाभावात् संगवर्जितः अस्ति ।
 </details>

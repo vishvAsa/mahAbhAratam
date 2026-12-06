@@ -35,9 +35,35 @@ title = "40 न तदस्ति"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 There is no being on earth or again in heaven among the gods, that is free from these three Guṇas born of Nature.
+
+Summing up even what has not been specifically mentioned, the subject-matter of the section is being concluded: There is etc. There is no being, no creature or anything else, on earth among men etc., or in heaven among the gods, that is free from, devoid of, these three Guṇas, Sattva etc., born of Nature. That is to say, nowhere does such a being exist.
 </details>
 
 <details><summary>Telang</summary>
 
 There is no entity either on earth or in heaven among the gods, which is free from these three qualities born of nature.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+There is no entity on earth, or again in heaven among the Devas, that is devoid of these three Gunas, born of Prakriti.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+For nothing lives on earth, nor 'midst the gods  
+In utmost heaven, but hath its being bound  
+With these three Qualities, by Nature framed.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+There is not an entity, either on the earth or again in heaven among the Shining Ones, that is liberated from these three qualities,[^277]born of Matter[^263].(40)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+There is not an entity, either on the earth or again in heaven among the Shining Ones, that is liberated from these three qualities, born of matter. (40)
+
+** न** not; **तत्** that; **अस्ति** is; **पृथिव्यां** in the earth; **वा** or; **दिवि** in heaven; **देवेषु** among the Gods; **वा** or; **पुनः** again; **सत्वं** a being; **प्रकृतिजैः**by (from) nature-born; **मुक्तं** freed; **यत्** which; **एभिः** from these; **स्यात्** may be **त्रिभिः** from three; **गुणैः** by (from) qualities.
 </details>

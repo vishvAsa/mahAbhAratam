@@ -101,6 +101,12 @@ Further,
 <details><summary>Mahadeva Sastri</summary>
 
 From Sattva arises wisdom, and greed from Rajas; heedlessness and error arise from Tamas, and also ignorance.
+
+And what arises from the guṇas?
+
+From Sattva: When Sattva asserts itself.
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -122,4 +128,10 @@ From Sattva arises wisdom, and greed from Rajas; heedlessness and error arise fr
 रजसो दुःख-हेतुत्वात् तत्-पूर्वकस्य कर्मणः दुःखम् एव फलं भवति ।  
 तमसस्तमौद्रिक्त-कर्मणः प्रमादमोहौ फलं भवतः अज्ञानम् एव च ।  
 सत्त्वादि-प्रवृत्ति-प्रधानानां फल-भेदं प्रत्याययति—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सर्वकरणद्वारकं प्रकाशरूपं ज्ञानं सत्त्वात्संजायते; अतस्तदनुरूपं सात्त्विकस्य कर्मणः प्रकाशबहुलं सुखं फलं भवति । रजसो लोभो जायते; तस्य च दुःखहेतुत्वाद्राजसस्य कर्मणो दुःखं फलं भवति । तमसस्तु प्रमादमोहाज्ञानानि भवन्ति; अतस्तामसस्य कर्मणस्तामसज्ञानादिप्रायमेव फलमिति युक्तमेवैतदित्यर्थः ।  
+इदानीं सत्त्वादिवृत्तशीलानां फलभेदमाह—
 </details>

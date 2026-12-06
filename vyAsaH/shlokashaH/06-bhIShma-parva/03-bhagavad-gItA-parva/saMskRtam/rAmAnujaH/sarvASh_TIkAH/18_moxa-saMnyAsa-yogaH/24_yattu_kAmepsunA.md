@@ -44,6 +44,8 @@ Whatever action is performed by one who possesses the misconceived notion, 'This
 <details><summary>Govindacharya</summary>
 
 'But that Act is declared Rājasa, which is done with desire-aim and egotism, and attended with great effort.'
+
+Desire-aim = aiming or desiring for fruit, and attended with egotism (ahaṅkāra), or the self-love that one is the performer of the work; and also 'attended with great effort' or trouble. This kind of work is called Rājasa,—work which is done with the egotistic idea or conceit: 'What a work of enormous trouble this; it has by me been done' etc.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -222,4 +224,9 @@ unwanted exertion and then becomes बहुलायासम्.
 वयमेव हेतु: इत्यभिमान: Swamy Deshikan explains.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those acts are said to be Raajasik, which are performed only to gratify one’s desires (doing desire-motivated actions, expecting results as rewards for those actions), motivated by egoism and with enormous effort (more effort than actually needed, to create a show before all others that I alone could do such a herculean task).
 </details>

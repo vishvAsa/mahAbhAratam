@@ -77,7 +77,11 @@ Therefore he is not in the habit of showing favour towards someone and intoleran
 
 <details><summary>Govindacharya</summary>
 
-‘He from whom the world fears not; he who, by the world, is frightened not; who is quit of joy and wrath, dread and distress; isfootnote{Note the chorus ‘dear to Me’ in all the stanzas from 13 to 20.} also dear to Me.’
+‘He from whom the world fears not; he who, by the world, is frightened not; who is quit of joy and wrath, dread and distress; is[^gov_v_12_15_1] also dear to Me.’
+
+[^gov_v_12_15_1]: Note the chorus ‘dear to Me’ in all the stanzas from 13 to 20.
+
+That person, who by his actions, does not become the cause of fear or trouble to the world; in other words who acts not so as to afflict the world; and who has no cause to fear the world, in other words, no act on the part of the world can cause him affliction inasmuch as no elements of antagonism exist for him anywhere; and therefore who is free from being the author of joy to some one, or of wrath to another (and so on)—such an one is also dear to Me.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -311,4 +315,11 @@ unfriendly towards anyone.
 if one does not engage in any act causing distress to others, just by such an act he becomes
 
 dear to me is the bhaava of स च मे प्रिय:.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”That devotee who is not a cause of any fear to anyone at any time in this world and who is not frightened by the world, who is always free from joy, impatience - anger, fear and repulsion - aversion, is very dear to Me (Bhagavaan Sri-Krishna).
+
+(Miiraa-Bai said Krishna-arpaNam and drank the poison – such is her faith)
 </details>

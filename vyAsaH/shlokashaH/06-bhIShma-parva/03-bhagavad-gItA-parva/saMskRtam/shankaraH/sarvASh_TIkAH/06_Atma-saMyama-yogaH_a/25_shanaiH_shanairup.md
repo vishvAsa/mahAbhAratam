@@ -242,6 +242,12 @@ Thisis the highest instruction about Yoga.
 <details><summary>Mahadeva Sastri</summary>
 
 Little by little let him withdraw, by reason (buddhi) held in firmness; keeping the mind established in the Self, let him not think of anything.
+
+He should make the mind constantly abide in the Self, bearing in mind that the Self is all and that nothing else exists. This [^ms_6_25_1] is the highest form of Yoga.
+
+[^ms_6_25_1]: The steadiness of mind.--(A.)
+
+Now, as to the Yogin who thus strives to make the mind abide in the Self,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -284,4 +290,14 @@ Little by little let him withdraw, by reason (buddhi) held in firmness; keeping 
 प्रत्यग्-अभिन्न-ब्रह्मातिरेकेण न किंचिद् वस्तु-जातं चिन्तयेत्, ततः परं चिन्तनीयस्य मृग्यत्वादित्यर्थः ।  
 ‘ परं ब्रह्माहमस्मीति स्मरणस्य मनो न हि’ इत्यादि-श्रुतेः ।  
 एवं ब्रह्मात्मभावेन तूष्णींभावापन्नमन्तःकरणं गुण-त्रय-विजृम्भित-विषय-तृष्णया बहिर्निर्गतं चेत् पुनः किं कर्तव्यम् इति तत्राह —
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२५-२८ ॥ इति विशेष इति । तस्मात्सं प्रज्ञाते चित्तदर्शनसद्भावाद संप्रज्ञात एवोपाय इति शेषः । उपायासंभवादिति । प्रपञ्चपरमार्थतानिश्चयदाढ्यैन वेदान्तार्थश्रद्धाभावेन श्रवणादिप्रवृत्त्ययोगादित्यर्थः । ऋतंभरायां प्रज्ञायां जातायां तेषामपि प्रपञ्चामृतत्वाद्वितीयब्रह्मादिनिश्चयादिना मोक्षस्य संभव इति योगोऽप्युपादेय एवेति भावः । तस्येति । चित्तदोषनिवर्तकयोगस्येत्यर्थः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+तत्रैवाऽऽत्मसंस्थं मनः कृत्वा प्रवृत्तो योगी - यतो यतो यस्माद्यस्मान्निमित्ताच्छब्दादेर्निञ्चरति निर्गच्छति स्वभावदोषादेतन्मनश्चञ्चलमत एवास्थिरं ततस्ततस्तस्मात्तस्माच्छब्दादेर्निमित्तान्नियम्यैतन्निमित्तयाथात्म्यनिरूपणेनाभावीकृत्य वैराग्यभावनया वाऽऽत्मन्येव वशं नयेत् । तथा सति आत्मन्येव प्रशाम्यति ।
 </details>

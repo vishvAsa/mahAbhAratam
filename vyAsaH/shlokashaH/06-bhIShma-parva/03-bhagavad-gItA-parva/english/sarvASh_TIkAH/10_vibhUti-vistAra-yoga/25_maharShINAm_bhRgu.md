@@ -35,9 +35,41 @@ title = "25 महर्षीणाम् भृगुरहम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of the great sages I am Bhrigu, of words I am the monosyllable (Om), of sacrifices I am the Japa sacrifice, of immovables I am the Himālayas.
+
+Of the great etc. Of words, speech consisting of words, I am the monosyllable, the word called Om; of sacrifices prescribed by the Sruti and the Smriti I am the Japa[^sr1] sacrifice.
+
+[^sr1]: Japa is more or less silent repetition of mystic syllables or names of the Lord.
 </details>
 
 <details><summary>Telang</summary>
 
 I am Bhrigu among the great sages. I am the single syllable (Om) among words.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Of sacrifices I am the Japa-sacrifice. Of immobiles I am the Himavat.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of the great Rishis I am Bhrigu; of words I am the one syllable "Om"; of Yajnas I am the Yajna of Japa (silent repetition); of immovable things the Himâlaya.
+
+> *Note:* Yajna of Japa—because there is no injury or loss of life involved in it, it is the best of all Yajnas.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Of the great Rishis Bhrigu; of speech I am the one syllable[^229]of sacrifices I am the sacrifice of silent repetitions[^230]of immovable things the Himâlaya. (25)
+
+[^229]: "*Om."
+
+[^230]: "Japa"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Of the great Ṛiṣhis, Bhrigu; of speech I am the one syllable; of sacrifices I am the sacrifice of silent repetitions; of immovable things the Himâlaya. (25)
+
+**महर्षीणां** of the great Ṛiṣhis; **भृगुः** Bhṛigu; **अहं** I; **गिरां** of speech; **अस्मि** (I) am; **एकं** the one; **अक्षरम्** syllable; **यज्ञानां** of sacrifices; **जपयज्ञः= जपस्य यज्ञः** of repetition, the sacrifice; **अस्मि** (I) am; **स्थावराणाम्** of immovable (Things); **हिमालयः** Himâlaya.
 </details>

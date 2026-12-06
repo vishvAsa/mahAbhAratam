@@ -35,9 +35,33 @@ title = "07 आहारस्त्वपि सर्वस्य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The food also liked by each is threefold, as also sacrifice, austerity and gift. Listen about these distinctions among them.
+
+To show the distinction about (people being) Sāttvika etc., even from the differences in food etc., the Lord says in the thirteen verses beginning with: The food etc. The food, cooked rice, etc., that is liked by each person is threefold according to his type; similarly sacrifice, austerity and gift are also threefold. Listen about these distinctions among them that is going to be stated. This is being declared in order that people may give up Rājasika and Tāmasika food, sacrifice, etc., and strive to increase their Sattva by resorting to Sāttvika food, sacrifice, etc.
 </details>
 
 <details><summary>Telang</summary>
 
 The food also, which is liked by all, and likewise the sacrifice, the penance, and gifts, are of three kinds. Listen to the distinctions regarding them as follows.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Listen to their distinctions as follows.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The food also which is liked by each of them is threefold, as also Yajna, austerity and almsgiving. Do thou hear this, their distinction.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The food also which is dear to each is threefold, as also sacrifice, austerity and almsgiving. Hear thou the distinction of these.(7)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The food also which is dear to each is threefold, as also sacrifice, austerity and almsgiving. Hear thou the distinction of these. (7)
+
+** आहारः** food; **तु** indeed **अपि**; also; **सर्वस्य** of all; **त्रिविधः** threefold; **भवति** is; **प्रियः** dear; **यज्ञः** sacrifice; **तपः** austerity; **तथा** also; **दानं** gift; **तेषाम्** of these, **भेदं** distinction; **इमं** this; **शृणु** hear.
 </details>

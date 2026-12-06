@@ -232,6 +232,10 @@ For this very reason, ayam, this; mudhah, deluded; lokah, world; na abhijanati, 
 <details><summary>Mahadeva Sastri</summary>
 
 I am not manifest to all, veiled (as I am) by Yoga-Mâyâ. This deluded world knows not Me, unborn and imperishable.
+
+I am not manifest to all people; that is to say, I am manifest only to a few who are my devotees. I am veiled by Yoga-Mâyâ.—Yoga-Mâyâ is the Mâyâ which is none other than the Yoga or union of the three guṇas.—Or, Yoga is the firm will of the Lord or Îśvara. The Illusion or veil thereby spread is called Yoga-Mâyâ.—Wherefore people are deluded and know Me not as unborn and imperishable.
+
+That Yoga-Mâyâ by which I am veiled and on account of which people do not recognise Me, is Mine, i. e., subject to My control, and, as such, it cannot obstruct My knowledge—the knowledge of the Îśvara, of the possessor (or wielder) of the Mâyâ, just as the glamour (mâyâ) caused by a juggler (mâyâvin) does not obstruct his own knowledge. Wherefore,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -274,4 +278,21 @@ I am not manifest to all, veiled (as I am) by Yoga-Mâyâ. This deluded world kn
 किम् इति तत्राह अजमव्ययमिति ।  
 षड्भाव–विकार-रहितत्वेनाविद्या-द्वयातीतम् इति न जानातीत्यर्थः ।  
 यथा त्वां लोको न जनाति तथा त्वम् अपि लोकं न जानासीत्यत आह-
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-तेषां वासुदेवस्य अज्ञाने विवेकहीनत्वं कारणमित्यभिधाय कारणान्तरमपि तत्राह - नाहमिति । व्याख्या- यस्मादहं योगमायासमावृतस्तस्मादहं सर्वस्य लोकस्य प्रकाशो नास्मि । केषाञ्चिदेव (मद्भक्तानाम्) अहं प्रकाशः प्रत्यक्षज्ञानगोचरोऽस्मीत्यभिप्रायः । “योगः सत्त्वादीनां गुणानां युक्तिर्घटनम् । सैव माया योगमाया, तया समावृतः संछन्न इत्यर्थः ।” इति भाष्यम् । तस्मात्सर्वस्य लोकस्य अहं प्रकाशो नास्मीत्यर्थः । अत एव मूढोऽयं लोको माम् अजम् अजन्मानम् अव्ययं नाशरहितं सर्वेश्वरं नअभिजाति न परिचिनोति अयम् ईश्वर इति ।
+
+अवतरणम् - यया योगमायया समावृतं मां लोको नाऽभिजानाति सा योगमाया मम ईश्वरस्य मायाविनो मायापतेर्ज्ञानं न प्रतिबध्नातीत्याह - वेदेति । व्याख्या - हे अर्जुन ! अहं भगवान् ईश्वरः परमात्मा वासुदेवः सर्वज्ञः समतीतानि समतिक्रान्तानि वर्तमानानि विद्यमानानि च भविष्याणि भविष्यन्ति च भूतानि चराचरजातानि वेद जानामि । मां तु किन्तु मां कश्चन
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+नाहमिति । अहं सर्वाधिष्ठानभूतः परमात्मा सर्वस्य बहिर्दृष्टेः लोकस्य प्रकाशः स्वेन रूपेण प्रकटः न • भवामि किं तु केषांचित् भक्तानां प्रकटो भवामीत्यभिप्रायः । कथंभूतः अहम् । योगमायासमावृतः योगस्य मम संकल्पस्य वशवर्तिनी माया योगमाया योगमायया अयं अभक्तः जनः मां स्वरूपेण न जानातु इति संकल्पानुविधायिन्या मायया समावृतः सम्यक् आवृतः अयं चतुर्विधभक्तविलक्षणः लोकः मूढः सन् स्वरूपज्ञानशून्यः सन् मां परमेश्वरं न अभिजानाति किंतु विपरीतदृष्ट्या मां मनुष्यमेव मन्यते । कथंभूतं माम् । अजं जन्ममरणशून्यम् । पुनः कथंभूतम् । अव्ययं नाशशून्यम् । कथंभूतः लोकः । योगमायासमावृतः योगस्य अघटितघटनापटोः मम परमेश्वरस्य माया योगमाया योगमायया समावृतः आच्छादितः अत एव योगमायामोहितत्वात् अयं लोकः मूढः मूर्खः भूत्वा मां अजं अव्ययं स्वात्मभूतं न जानाति ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+नाहमिति । नाहं प्रकाशः सर्वस्य लोकस्य । केषाञ्चिदेव मद्भक्तानां प्रकाशोऽहमित्यभिप्रायः । गुणैर्यौग एव माया, योगमायासमावृतो मूढोऽयमविवेकी लोको नाभिजानाति मामजमव्ययमुत्पत्तिविनाशरहितम् ।
 </details>

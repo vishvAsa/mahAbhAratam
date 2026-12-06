@@ -35,9 +35,30 @@ title = "41 प्राप्य पुण्यकृताम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Having attained the worlds of the righteous and lived there for many, many years, one who has fallen from Yoga is born again in the house of the pure and prosperous.
+
+In that case what goal does he attain? This is being stated: Having etc. Having attained the worlds of the righteous, worlds attained by the performers of Ashwamedha and others sacrifices, and lived there, i.e., having experienced the pleasure of living there, for eternal or many, many years, one who has fallen from Yoga is born again, attains a birth, in the house of the pure, virtuous, and prosperous, wealthy.
 </details>
 
 <details><summary>Telang</summary>
 
 He who is fallen from devotion attains the worlds of those who perform meritorious acts, dwells (there) for many a year, and is afterwards born into a family of holy and illustrious men.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Having attained to the worlds of the righteous, and dwelling there for everlasting years, one fallen from Yoga reincarnates in the home of the pure and the prosperous.
+
+> *Note:* Everlasting years—not absolutely, meaning a very long period.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Having attained to the worlds of the pure-doing, and having dwelt there for immemorial years, he who fell from yoga is reborn in a pure and blessed house;(41)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Having attained to the worlds of the pure-doing, and having dwelt there for immemorial years, he who fell from yoga is reborn in a pure and blessed house.(41)
+
+**प्राप्य** having obtained; **पुण्यकृताम्** of the right-doers; **लोकान्** worlds; **उषित्वा** having dwelt; **शाश्वतीः** everlasting; **समाः** years; **शुचीनां** of the pure; **श्रीमतां** of the prosperous; **गेहे** in the house; **योगभ्रष्टः=योगात् भ्रष्टः** from yoga, fallen; **अभिजायते** is born.
 </details>

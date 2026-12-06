@@ -109,6 +109,22 @@ He further extols this knowledge, distinguishing it by its fruits:
 <details><summary>Govindacharya</summary>
 
 'Yet more, I shall declare, of the best wisdom of wisdoms, having which the Munis all have, from hence, passed to perfection.'
+
+Thus closes the Thirteenth Discourse, Named, Kshetra-Kshetrajña-Vibhāga-Yoga, Or the Book of Matter-Spirit-Distinction With Śrī Rāmānuja's Commentary thereon, Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Theosophy of the Upanishads, Or the Chants of Śrī Bhagavān, The Bhagavad-Gītā.
+
+(1) How Qual'ties bind, (2) their actorship; (3) how them to cross, That He the Source of all three Aims, the Fourteenth shows.’ Śrī Yogī S. Pārthasārathi Aiyaṅgār.
+
+IN the Thirteenth Lecture, it was shown that by comprehending the real nature of the mutually related verities of Prakṛiti and Purusha, and then practising the virtues of Reverence etc., (XIII-7. ff.), sanctified by the Grace of the Blessed Lord, obtained through Bhakti (XIII-10), release from bondage would result. And it was also there made mention of that the cause of bondage was traceable to concatenated antecedents of attachments for satva and other guṇa-impregnate (material) pleasures, viz:
+
+‘Attachment to qualities is the cause of births in good and evil wombs’. (Gī: XIII-21).
+
+In this Lecture, it is proposed to treat of how the qualities (guṇas) come to bind, and how deliverance therefrom may be effected.
+
+The Blessed Lord continued:
+
+Param=yet more, of the wisdom concerning satva etc., the qualities influencing the matter-soul union different from what has been told. This wisdom surpasses all that has yet been told thee relating to this union.
+
+Munis=those who possessing this wisdom ponder over it; and pass on to the supreme state of spiritual realization (siddhi), from hence i. e., from the sphere of saṁsāra.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -433,4 +449,11 @@ was taught earlier. Otherwise it would lead to पुनरुक्ति as th
 In the previous chapter it was briefly told that Gunas are responsible for bandha or bondage. Here that is told in more detail and so there is no punarukti. Page 2 of 53
 
 [[P3]] परां सिद्धिम् – As per prakarana, this is about attainment of परिशुद्ध आत्मस्वरूप.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “I will declare another knowledge, which is the best of all kinds of knowledge, and knowing which all the Sages attained the perfect state, beyond this material world called Samsaara.
+
+(Great Sages attained Sri-VaikunTam – the eternal world of Bhagavaan Sri-Krishna. Once a Soul reaches Sri-VaikunTam, it will never take birth again due to Karma, since a bound-Soul – baDhdha becomes liberated – Muktha, only after exhausting all Karma – PraarabDha and Sanchitha-Karma-s).
 </details>

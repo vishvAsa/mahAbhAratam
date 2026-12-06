@@ -134,6 +134,24 @@ This is supported by the statements: 'He sees sameness everywhere' (6.29). The s
 <details><summary>Govindacharya</summary>
 
 'The meditation-absorbed equal-seer everywhere, perceives ātma abiding in all beings and all beings abiding in ātma.'
+
+'Equal-seeing everywhere' (=sarvatra sama-darśana), means the realizing, that ātma, wherever it do abide in one-self or in other beings, is of the self-same essence, looked at from the point of 'intelligence' or 'consciousness' (jñāna) which is an attribute, equal or common to all ātmas. This is equality, sameness, or agreement which is perceived when ātma-nature is divested of its matter-connection (i. e., ātma in its disembodied condition).
+
+Inequality or difference comes from viewing ātma in its matter-conditioned states.
+
+The yogī or he who is ripe in meditation does not see the differences produced by matter-environments, but perceives the sameness of ātma-nature, wherever it do abide, by its essential or inherent common attribute or property of 'intelligence' or 'consciousness.' This is equal-seeing.
+
+Thus the equal-seer is he who perceives the ātma in him to be the same or of the same character, as the ātmas which abide in other creatures, and that other creatures are equal to himself in this respect. (In other words, he sees ātmas in all beings as like his own ātma, and sees his ātma as like ātmas of other beings).
+
+The conclusion is that all ātmas being of one essential nature, when one ātma's nature is known or seen, the nature of all ātmas are become known or seen. This sense is expressed by the sentence:—
+
+'He is a seer of sameness everywhere' (VI-29). Referred to again in :
+
+'What this sameness-seeing meditation (yoga) is, that Thou hast declared.' (yo-2-yam yogaḥ &c), VI-33.
+
+This sameness was what was again alluded to in:—nirdoṣhaṁ &c):—'Verily is brahma (ātma) stainless and the same'[^gov_6_29_1] (V-19).
+
+[^gov_6_29_1]: Cp. 'Yastu sarvāṇi bhūtāni ātma-ny-ev-ānupaśyati &c.' (Īṣa: Upᵒ: 6).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -525,4 +543,11 @@ is no scope for ऐक्य as it is clearly told as समदर्शन: and
 only is intended here.
 
 Page 43 of 78
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A Yogi whose mind is well established in Yoga (after experiencing the Self and realizing the Supreme-Self), will only see all the Souls as the same. Such Yogi will be able to see his own Self abiding in all beings and also all beings in the Supreme-Self.
+
+(For all practical purposes, the Yogi will see no difference in any and all Selves. A Yogi will see no difference from one Self to another Self, whether that Self is in the body of a god or a human being, or an animal or a tree or a blade of grass. Whatever difference that is seen, is only in the bodies made up of the five elements of PrakRuthi and the Soul is not PrakRuthi, but Jnaana and an eternal servant of Bhagavaan Sri-Krishna).
 </details>

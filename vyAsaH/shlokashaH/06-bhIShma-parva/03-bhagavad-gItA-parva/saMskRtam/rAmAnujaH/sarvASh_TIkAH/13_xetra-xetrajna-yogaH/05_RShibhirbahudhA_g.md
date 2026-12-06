@@ -243,5 +243,92 @@ It has been sung in various ways; the meaning of this Sloka is this: Listen abou
 
 <details><summary>Govindacharya</summary>
 
-'The great elements, Ahaṇkāra, Buddhi and also the Avyakta (Unmanifest); the senses Ten and One, and the five Sensibles.'
+‘Listen from Me briefly, what that Kshetra is, its purpose, its mutations, its origin, its nature; and what he (Kshetrajña) is, and his powers.
+
+That Kshetra: ‘(yat)’=what it is, means what its substantial nature is. Yādṛik = what kind = what-use or purpose it serves = to what is it a support or how it lends itself for service ?
+
+Yad-vikāri = The mutations or modifications or changes it undergoes.
+
+Yataḥ = From whence, means whence it originates, or for whose use it is originated.
+
+Yat = its nature or properties. And
+
+What he is means what is Kshetrajña i.e., soul's nature. Yat prabhāvāḥ = his virtues or properties or powers.
+
+Hear from Me a summary of all this.
+
+The truths regarding the Kshetra and the Kshetrajña have been variously declared by the Rishis, Parāṣara etc. Thus for example :
+
+'O Earth-king! Myself, thyself and others likewise, are all of the elements. Entities (or egos) en masse, take the bodily shape by following the stream of the guṇas.'[^gov_13_5_1]
+
+[^gov_13_5_1]: Vish: Pur: II-13-69. 'Aham tvañcha etc.'
+
+'Verily, King! are the guṇās, satva etc., dependent upon deeds (=karma); and deeds are gathered together through (i. e., the consequence of) avidyā (ignorance); and this (avidyā) is in all creatures.'[^gov_13_5_2]
+
+[^gov_13_5_2]: Vish: Pur: II-13-70. 'Karma-vaṣyā guṇā etc.'
+
+'The soul is pure, imperishable, tranquil, void of qualities, being distinct from prakṛiti (=matter).'[^gov_13_5_3]
+
+[^gov_13_5_3]: Vish: Pur: II-13-71. 'Ātmā ṣuddho etc.'
+
+Similarly, 'Inasmuch as the body characterised by head, hands and the like, is different from the person, to which of these, O King! can I refer the symbol 'I'?[^gov_13_5_4]
+
+[^gov_13_5_4]: Vish: Pur: II-13-89. 'Piṇḍaḥ pṛithag etc.'
+
+Similarly again, 'Art thou this head, or thy breast or the belly? or art thou the foot etc., and the like, or are they, O King! thine?'[^gov_13_5_5]
+
+[^gov_13_5_5]: Vish: Pur ii-13-102. 'Kim-, tvam etat-chiraḥ etc.'
+
+'Distinct, art thou O King! from all the members. Now, like a clever man, King! think who in this is 'I'.'[^gov_13_5_6]
+
+[^gov_13_5_6]: Vish: Pur: ii-13-103. 'Samast-āvayavebhyaḥ etc.'
+
+That of both these postulates (matter and soul) distinct from each other, Vāsudeva is Soul, is sung in such verses as:
+
+'The senses, manas, buddhi and egoship, health, strength and spirit are all, they say, ensouled by Vāsudeva,—both the Kshetra and the Kshetragña.'[^gov_13_5_7]
+
+[^gov_13_5_7]: Vish: Sahasra-nāmādhyāya: Mahābhā: Anu: Parva CILIX-137. 'Indriyāṇi, mano etc.'
+
+Distinctly by various Chants (of Vedas), = by Ṛig, Yajus, Sāma and Atharva Vedas, the distinctions of body-nature and soul-nature are variously sung, as for example:—
+
+'From this Ātma, verily is ākāṣa (space) sprung; from space, air; from air, fire; from fire, water; from water, earth, from earth, the plants; from plants, food; from food, man (purusha = any embodied creature); and this man is truly full of food-essence.'[^gov_13_5_8]; by which, the nature of the body has been stated. And then the subtler principle of Prāṇa (=life), and then the still subtler principle of manas (=mind), have been stated, closing up with the statement:
+
+[^gov_13_5_8]: Tait: Up°: Anan: ii-1-2. 'Tasmād vā etasmāt etc.'
+
+'Other again than this mano-maya principle (mind-full sheath) is the still subtler princple, vijñāna-maya (=intelligence-full sheath = soul)',[^gov_13_5_9] by which the nature of soul has been stated. And lastly, the nature of Paramātma (= God) has been stated by the passage: 'Other again than this vijñāna-maya, the still subtler principle is Ānanda-maya (=God).[^gov_13_5_10]
+
+[^gov_13_5_9]: Tait ii: Up°: 4-1. Tasmād-va etasmāt etc.'
+
+[^gov_13_5_10]: Tait: Up: ii-5-2. 'Tasmādevā etasmāt etc.'
+
+Similarly also in many places in the other Vedas, Ṛig Sāma, and Atharva, the distinctive features in which Kshetra and Kshetrajña exist, and their ensoulment by Brahm, are all clearly enunciated.
+
+Also by Brahma-Sūtra passages i.e., Aphoristic sentences which treat of the knowledge of Brahm, also called Ṣārīraka-Sūtras,—authoritative judgments on the topic in question. For instance,—commencing with the Aphorism: 'Space (=viyat) (does) not (originate), on account of the absense of Ṣruti (to that effect)',[^gov_13_5_11]—the decisions regarding Kshetra-nature have been formulated.
+
+[^gov_13_5_11]: Br: Sū: ii-3-1. 'Na viyad aṣruteḥ.'
+
+And, commencing with Aphorisms:
+
+'The soul is not (born etc.,) says the Ṣruti; also it is eternal as the same (Ṣrutis) say'.[^gov_13_5_12]
+
+[^gov_13_5_12]: Br: Sū: ii-3-18. 'Nāsa tma sruter nityatvāccha tābhyaḥ.'
+
+'Ātma (soul) is intelligent'.[^gov_13_5_13] etc., the decisions regarding the truth of Kshetrajña have been formulated.
+
+[^gov_13_5_13]: Br: Sū: ii-3-20. jño'ta eva.'
+
+And by the Aphorism:
+
+'But from the Highest (Lord), because Ṣruti says,'[^gov_13_5_14] decision has been pronounced regarding everything being under His Guidance and Power (=pravartyatva) and therefore He is the Soul of all things.
+
+[^gov_13_5_14]: Br: Sū: ii-3-40. 'Parāt tu tach-chruteḥ.'
+
+In this manner the truths regarding Kshetra and Kshetrajña have been expounded in numerous places (and numerous ways). And now hear the same which in a lucid and compendious manner I am going to explain.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“It is well established (that Bhagavaan Sri-Krishna is the Kshethrajna) by the great Sages in various ways, and also in various distinctive hymns in the Vedha-s, and also in logically-reasoned and all-conclusive and inclusive Aphorisms known as the Brahma-Suuthra-s.
+
+(Great Sages like ParaaSara in Vishnu-PuraaNa and Vedha-Vyaasa in Maha-Bhaaratha, have established the glory of the Supreme Lord Sriman-Narayana as the Kshethrajna. Thaiththiriiya Upanishath 2-1-2 establishes that:- तस्माद् वा एतस्माद् आत्मन आकाशः सम्भूतः । आकाशाद् वायुः । वायोर् अग्निः । अग्नेर् आपः । अद्भ्यः पृथिवी । पृथिव्या ओषधयः । ओषधीभ्यो ऽन्नम् । अन्नात् पुरुषः । स वा एष पुरुषो ऽन्न-रस-मयः । Also, Thaiththiriiya Upanishat 2-4-2 states that: - तस्माद् वा एतस्मान् मनो-मयात् । अन्यो ऽन्तर आत्मा विज्ञान-मयः ।. Brahma-Suthras also say the same: न वियद् अश्रुतेः - 2.3.1 & ज्ञो ऽत एव - 2.3.18 & यथा च तक्षोभयथा - 2.3.40 ).
 </details>

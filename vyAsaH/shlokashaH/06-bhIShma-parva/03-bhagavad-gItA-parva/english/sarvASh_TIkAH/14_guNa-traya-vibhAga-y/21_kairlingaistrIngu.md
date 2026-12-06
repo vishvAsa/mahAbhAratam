@@ -35,9 +35,36 @@ title = "21 कैर्लिङ्गैस्त्रीन्गुणा�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 By what characteristics, O Lord, is one who has transcended these three Gunas known? What is his conduct, and how does he transcend these three Gunas?
+
+Arjuna said:
+
+Hearing that one who transcends these Gunas attains immortality, Arjuna, with a view to fully knowing the characteristics and conduct of such a person, as also the means to go beyond these Gunas, said: By what etc. O Lord, by what characteristics, by what marks manifest in him, is the embodied self who has transcended these Gunas known? This is the question with regard to characteristics. What is his conduct, that is to say, how does he live? And how, by what means, does he transcend, happen to go beyond, these three Gunas? Please tell me these.
 </details>
 
 <details><summary>Telang</summary>
 
 Arguna said: What are the characteristics, O lord! of one who has transcended these three qualities? What is his conduct, and how does he transcend these three qualities?
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Arjuna said: By what marks, O Lord, is he (known) who has gone beyond these three Gunas? What is his conduct, and how does he pass beyond these three Gunas?
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+**Arjuna said:**
+
+What are the marks of him who hath crossed over the three qualities[^289], O Lord? How acteth he, and how doth he go beyond these three qualities[^289]? (21)
+
+[^289]: " Gunas."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**Arjuna said:**
+
+What are the marks of him who hath crossed over the three qualities, O Lord? How acteth he, and how doth he go beyond these three qualities? ( 21)
+
+**कैः** (by) what; **लिंगैः** by marks; **त्रीन्** three; **गुणान्** qualities; **एतान्** these; **अतीतः** erossed; **भवति** becomes; **प्रभो**O lord; **क्रिमाचारः** what-conduct; **कथं** how; **च** and; **एतान्** these; **त्रीन्** three; **गुणान्** qualities; **अतिवर्तते** goes beyond.
 </details>

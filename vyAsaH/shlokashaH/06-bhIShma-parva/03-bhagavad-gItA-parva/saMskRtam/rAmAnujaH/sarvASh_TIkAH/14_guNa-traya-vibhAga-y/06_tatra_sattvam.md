@@ -100,6 +100,16 @@ When attachment to knowledge and happiness is born, one engages oneself in secul
 <details><summary>Govindacharya</summary>
 
 'Of them, O Sinless! Satvam, luminous and painless from (its) purity, links (souls) to blessedness and wisdom.'
+
+The characteristic nature amid Satvam, amid the three qualities of Satvam, Rajas and Tamas is thus:
+
+Being pure or lucid, it is bright. Purity or clearness is that which is the negation of obscuration; or brightness and happiness. As only brightness and gladness result from Satvam, it is said to be their cause.
+
+Prakāśa=luminosity, means true enlightenment, or exact knowledge of things accruing.
+
+Anāmayam=That in which inhere not causes for producing pain (sickness) etc., and therefore Satvam is the cause of health.
+
+This Satva-quality produces in the embodied creature a predisposition for happiness and knowledge. And when such leanings for happiness and knowledge arise, then one embarks on such worldly and spiritual pursuits as conform with his leanings. Thence he is propelled to be born in such wombs (i.e., made to be born in such bodies as are favourably fitted for the enjoyment of the fruits of his (sātvik-) labours. So born, his inclinations fostered by satva again tend towards happiness and knowledge. Happiness and knowledge do thus result which in turn produce a desire for more of them.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -525,4 +535,11 @@ Satva causes knowledge and happiness and also attachment towards them - ज्�
 How to increase satva without getting bound is going to be tod later – निवर्तनप्रकार. First how  
 
 these gunas bind one is being told.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O sinless Arjuna! Of these three GuNa-s, Saththva is Pure, without any kind of impurity, is illuminating. It is free from all kinds of morbidity (will not cause disease). Still, the Saththva GuNa binds the Soul with attachment to pleasure and knowledge.
+
+(Purity means 100 % pure and must be with NO contamination of any kind of impurity from Rajas and Thamas. Illuminating means enlightening about things as they are. Morbidity means any kind of unhealthiness – ill-health, does not exist. Attachment to Happiness and Knowledge means, attachment to such Vedhic Knowledge of Karma-Kaanda, that leads a person to more and more material Happiness and sense-gratification, which certainly leads to repeated cycles of Births-&-Deaths. One such example of attachment to Knowledge is - Sage Bharadhwaaja, who prayed repeatedly, for multiple extensions of life, so that he can learn all the Vedha-s completely).
 </details>

@@ -35,9 +35,50 @@ title = "04 मया ततमिदम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 All this is pervaded by Me of unmanifest form; all beings are in me, but I am not in them.
+
+Thus having made the hearer inquisitive by praising the knowledge that has been introduced as the topic, that very knowledge is being expounded in the two verses beginning with: All this etc. All this is pervaded, permeated, by Me, the cause, of unmanifest form, whose nature is beyond sense perception. Witness the Sruti: "Having projected it, It entered into it" (Taitt. 2.6). Therefore all beings are in Me, all beings moving and stationary dwell in Me who am their cause. Though it is so, yet I am not in them as clay is in its effects, the pots, etc.—being unattached like space.[^sr1]
+
+[^sr1]: Though all objects are in space, space is not in any object, being non-attached.
 </details>
 
 <details><summary>Telang</summary>
 
 This whole universe is pervaded by me in an unperceived form. All entities live in me, but I do not live in them.
+</details>
+
+<details><summary>Ganguli</summary>
+
+This entire universe is pervaded by me in my unmanifest form.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+All this world is pervaded by me in My unmanifested form: all beings exist in Me, but I do not dwell in them.
+
+> *Note:* Unmanifested: being invisible to the senses.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+By Me the whole vast Universe of things  
+Is spread abroad;- by Me, the Unmanifest!  
+In Me are all existences contained;  
+Not I in them!  
+Yet they are not contained,  
+Those visible things! Receive and strive to embrace  
+The mystery majestical! My Being-  
+Creating all, sustaining all- still dwells  
+Outside of all!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+By Me all this world is pervaded in My un-manifested aspect; all beings have root in Me, I am not rooted in them.(4)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+By Me all this world is pervaded in My unmanifested aspect; all beings have root in Me, I am not rooted in them. (4)
+
+**मया** by me; **ततम्** pervaded; **इदं** this; **सर्वम्** all; **जगत्** world; **अव्यक्तमूर्तिना=अव्यक्ता** **मूर्तिः यस्य तेन** unmainifested, aspect, whose, by him; **मत्स्थानि = मयि तिष्ठंति इति तानि** in me, stand, thus, they; **सर्वभूतानि = सर्वाणि भूतानि** all being; **न** not; **च** and; **अहं** I; **तेषु** in them; **अवस्थितः** placed.
 </details>

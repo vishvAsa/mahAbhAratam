@@ -154,6 +154,8 @@ Kutah anyah, what to speak of the other world which can be achieved through spec
 <details><summary>Mahadeva Sastri</summary>
 
 Eating of ambrosia, the remnant of the sacrifice, they go to Eternal Brahman. This world is not for the non-sacrificer; whence the other?—O best of Kurus.
+
+Performing the sacrifices mentioned above, they eat, at intervals, of prescribed food in a prescribed manner. Food so eaten is called ambrosia, amṛita (immortal). If they wish for moksha, they go to Brahman in course of time, not at once, as we should understand for consistency's sake. Even this world, which is common to all beings, is not for one who performs none of the sacrifices mentioned above. How can there be to him another world which can be secured only by superior means?
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
@@ -168,4 +170,11 @@ Eating of ambrosia, the remnant of the sacrifice, they go to Eternal Brahman. Th
 तस्य सर्व-प्राणि-साधारणो ऽयं मनुष्य-लोको ऽपि नास्ति ।  
 तद् विपरीतत्वेनान्य-स्वभाव–कवलिताविद्या-द्वय तत्-कार्यत्वेन प्रसिद्धो ब्रह्मात्म-लोकः क्रमाद-क्रमाद् वा कुतः कथं स्याद् इत्यर्थः ।  
 पूर्वोक्तय-ज्ञानां स्व-कपोल-कल्पितत्वात् न ते प्रमाण-भूत-वेदानुग्राह्या भवन्तीति तत्राह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यज्ञान्विदन्ति जानन्ति लभन्त इति च यज्ञविदो यज्ञाभिज्ञास्तत्कर्तारश्च । त एते सर्वैरपि यज्ञैर्ज्ञातैरनुष्ठितैश्च क्षपितकल्मषाः क्षीणपापा भवन्ति । कर्तारस्तु न केवलं क्षीणपापाः, किं तु यज्ञनिर्वर्त्यं तदवशिष्टममृताख्यमन्नं भुञ्जानाश्चित्तशुद्धिज्ञानद्वारा सनातनं ब्रह्म यान्ति मुच्यन्ते । यस्य तु पुनरेतेषु यज्ञेष्वेकोऽपि यज्ञो नास्ति, तस्यायज्ञस्य अयं सर्वप्राणिसाधारणोऽल्पसुखदो मनुष्यलोकोऽपि नास्ति, शिष्टगर्हितत्वात्; कुतोऽन्यः परलोकोऽनेकसाधनसाध्यः? तस्मादवश्यं यज्ञाः कर्तव्या इत्यर्थः ।  
+अत्र वेद एव प्रमाणमित्याह— एवमुक्तरीत्या बहुविधा एते यज्ञाः ब्रह्मणो वेदस्य मुखे विततां विस्तृताः । वेदेन साक्षाद्विहिता इत्यर्थः । तानि च वेदवाक्यानि विस्तरभिया नोदाहियन्ते । यस्मिन्मुखे वेदो जातस्तस्मिनेव मुखे विततां एते यज्ञाः; तथा च वेदवदेते विश्वसितव्या इत्यपि कश्चिदर्थो घ्वन्यते । एवं यज्ञानां प्रामाणिकत्वेनावश्यकर्तव्यत्वमुक्त्वा आत्मनस्तच्छ्लेषाभावं दर्शयति—कर्मजानिति । तान्सवर्न्यज्ञान् कर्मजान्विद्धि कायिकवाचिकमानसिककर्मजानेव जानीहि; न त्वात्मजान्, तस्यासङ्गोदासीनत्वात् ऽअसङ्गो ह्ययं पुरुषः, असङ्गो न हि सज्जतेऽ इति श्रुतेः । एवमात्मानमकर्तारं ज्ञात्वा कर्मबन्धाद्विमुक्तो भविष्यसि ।  
+उक्तेषु यज्ञेषु को यज्ञः श्रेष्ठ इत्याकाङ्क्षायामाह—
 </details>

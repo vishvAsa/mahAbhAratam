@@ -103,6 +103,8 @@ a person of such a description is the Yogin, who 'having become the Brahman (the
 <details><summary>Govindacharya</summary>
 
 ‘Who finds joy within, enjoyment within, and similarly light within alone, he, the brahma-like yogī, attains brahma-bliss.’
+
+Antas-sukhaḥ is he who feels the desire for the happy ātma-experiece, after abrogating the pleasures of external objects. Antar-ārāmaḥ is he who finds his ātma his pleasure-garden. That is to say, his ātma has the capacity, by its inherent qualities, to enhance his (spiritual happiness). Similarly, he whose sole light or illumination is the wisdom concerning ātma, is brahma-like yogi. And he attains brahma-nirvāṇa, i.e., bliss that comes from ātma-enjoyment.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -253,4 +255,11 @@ s explained in the 24th sloka.
 24 ॥  
 
 Page 54 of 63
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That Yogi who can find all happiness within the Self (and the Anthryaami as the true object of joy), all pleasures within the Self (and the Super-Self as the garden of all pleasures), all light within the Self (wisdom of experiencing the Supreme-Self with focused Jnaana), is the true Yogi (transcendentalist) and attains the Brahman and enjoys the bliss of Brahman – the Supreme Lord Sri-Krishna (Sriman-NaaraayaNa).
+
+(Thaiththiriiya-Upanishat 3-6 says that Bhagavaan is Bliss: “.. आनन्दो ब्रह्मेति व्यजानात् । आनन्दाद् ध्य् एव खल्व् इमानि भूतानि जायन्ते । आनन्देन जातानि जीवन्ति । आनन्दं प्रयन्त्य् अभिसंविशन्तीति ।)
 </details>

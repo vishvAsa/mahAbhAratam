@@ -152,6 +152,28 @@ As Karma Yoga is superior to Jnana Yoga because it is more easily pursued and is
 <details><summary>Govindacharya</summary>
 
 'The (karma-)yoga-united, pure-minded, whose mind and senses are under control, who looks on the ātmas of all beings as his ātma, is not tainted (by works), though he works.'
+
+The performer of Karma-yoga is he who fulfils the sacred canons of Śāstra, which are but Modes of Worship to the Supernal Spirit (Parama-purusha[^gov_5_7_1]).
+
+[^gov_5_7_1]: See note 4, p. 21.
+
+By this, one becomes purified of mind (viśuddhātma). He is vijitātma (having mind under control), because he is absorbed in the performance of the said Worship. Hence, he is jit-endriya (who has governed the senses.)
+
+He is sarva-bhūt-ātma-bhūt-ātma; or he who is enabled—by the way he performs work with the knowledge of the true nature of the performer thereof, ātma,—to contemplate on the ātmas abiding in all beings such as devas etc., as on his own ātma; for the essential nature of ātma(-principle), wherever it may abide,—devas etc.,—is the same to the meditator of ātma-nature.
+
+The true nature of ātma is not in the changeful matter which constitutes the bodies of devas etc. Bodies vary, but the informing ātmas therein are one like the other, in their essential nature of being conscious entities, as viewed distinct from the (non-conscious) bodies (veiling them).
+
+Gītā tells us further on this fact that:
+
+‘Faultless indeed is brahma (ātma), and equal’. (v-19).
+
+A man of the above description is never infatuated with the erroneous notion of taking what is non-ātma (non-spirit or, material substance) for ātma (soul or spiritual essence), albeit he works.
+
+He works, but (his spiritual notions are of such a nature that) his works do not bind him.
+
+Ere long, therefore, he realizes ātma.
+
+As Karma-yoga has been declared to be easy of performance, and fructifying soon, what is required to enable one to so perform it, is now stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -681,4 +703,11 @@ In the liberated state the कर्तृत्व, भोक्तृत्व
 enjoying the rapture of union with Brahman etc. are all present and a Mukta can also take one or more bodies as desired in order to carryout Bhagavan’s sankalpa but they are all not due to Karma because in that state he is freed from the bondage of karma. But while here, he is associated with karma and all the different types of doerships seen here are due to association with matter which is modified into body, senses etc and this kind of doership is not in his Page 18 of 63 [[P19]] essential nature. So he should do the karmas but should think that ‘I am not doing because it is
 
 not in my essential nature’. This is the अनुसन्धान needed for a karmayogi.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“One who follows Karma-Yoga, who is pure in mind, who conquered the mind and all the senses (Jnaana and Karma-indhriyas – organs of knowledge and action) and whose Self has become the Self of all beings (realizing that all Souls are of the same nature - Knowledge), is not tainted by any karma (karma-s are not an obstruction for God-Realization), even though that person is indulged in doing all karma-s.
+
+(A Yogi does all the actions prescribed in the Vedhic Scriptures, as part of Karma-Yoga, only to please the Supreme Lord Sriman-Narayana. And these actions are done, with strict sense-control and without any attachment to the Karma-Phalam. That Yogi finds his Soul is very similar to all other Souls, be they in the bodies of gods, humans, animals or trees - the 4 ways a Soul will get a body to go through the Karma-Phalam).
 </details>

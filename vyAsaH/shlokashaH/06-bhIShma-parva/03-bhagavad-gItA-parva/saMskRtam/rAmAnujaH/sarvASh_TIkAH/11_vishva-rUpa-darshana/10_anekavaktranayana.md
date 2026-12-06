@@ -258,3 +258,10 @@ These slokas are to be taken along with दर्शयामास told the pre
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(That Supreme form of Bhagavaan Sri-Krishna, the Viraat-Purusha, was shown to Arjuna) “With innumerable mouths, eyes, with countless marvelous aspects, with so many Divine ornaments (kiriita, kundala, keyuura, kataka, haara, nuupura etc…,) and with many Divine Weapons (Sankha, Chakra, Gadha, Khadga etc.., Millions of AayuDha-s and more).
+
+(as given in the Purusha-Suuktha – “sahasra Siirshaa purusha: sahasra-aksha sahasra paath….“,- with Thousands of Heads, Thousands of Eyes and Feet … the Divine weapons - Paanchajanya-Sankha, SudharSana-Chakra, Kaumodhaki-Gadha, Saarnga-Dhanu:, Nandhaka-Sword, etc.., the 16 weapons that are well-known and also many more Thousands of weapons in the Thousands of Hands of that Cosmic-Form, with every god and goddess present in that form. Very similar to yogurt from milk, butter from yogurt, ghee from butter and so on, all the gods, starting with Brahma, came from the Supreme Lord Sriman-Narayana - Brahma from His navel, Sankara from the centre of the eye-brows of Brahma and so on…).
+</details>

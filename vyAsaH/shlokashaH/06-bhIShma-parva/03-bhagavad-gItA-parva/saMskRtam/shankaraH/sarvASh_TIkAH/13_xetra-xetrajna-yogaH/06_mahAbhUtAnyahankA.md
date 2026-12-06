@@ -233,7 +233,15 @@ Ekam ca, and the one-which is that;-the mind, the eleventh, possessed of the pow
 
 <details><summary>Mahadeva Sastri</summary>
 
-Desire, hatred, pleasure, pain, the aggregate, intelligence, courage;—the Kshetra has been thus briefly described with its modifications.
+The Great Elements, Egoism, Reason, as also the Unmanifested, the ten senses and one, and the five objects of the senses;
+
+To Arjuna who has, by this praise (of the doctrine), been prepared to hear it, the Lord says:
+
+The Great Elements (Mahàbhûtas) are so called because they pervade all vikáras, all modifications of matter. The elements here referred to are the subtle ones (súkshma), not the gross (sthùla) elements, which latter will be spoken of as "the objects of the senses."
+
+Egoism (Ahamkàra): self-consciousness, consciousness of ego, the cause of 'the Great Elements'. Reason (Buddhi) is defined by determination and is the cause of Ahamkàra. The cause of Reason (Buddhi) is the Avyakta, the Unmanifested, the Avyàkṛita or Undifferentiated, the Energy of the Lord (Îsvara-Sakti) spoken of in vii. 14. So much alone is Prakriti, divided eightfold.[^ms_13_6_1] The ten senses are made up of the five "buddhi-indriyas", senses of knowledge—such as hearing,—so called because they produce knowledge, and of the five "karma-indriyas," senses of action such as speech and hand, so called because they bring about action. And the one: the manas, which is composed of thoughts and purposes (samkalpa) and so on, is the eleventh sense. The five objects of the senses are sound, etc. The Sànkhyas speak of these as the twenty-four principles (tattvas).
+
+[^ms_13_6_1]: The Isvara-Sakti here referred to is the root of the insentient matter, spoken of as Màyá in vii. 14, not the root of consciousness (chaitanya); i.e., the Múla-prakriti in its eight modifications.—(A)
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -273,4 +281,9 @@ Desire, hatred, pleasure, pain, the aggregate, intelligence, courage;—the Kshe
 श्रोत्रादीनि ज्ञानेन्द्रियाणि पञ्च ज्ञानोत्पादकत्वात्, वागादीनि कर्मेन्द्रियाणि पञ्च कर्म-निर्वर्तकत्वात्, ज्ञान-कर्मेन्द्रियाणि दश, एकं च, किं तत् ? संकल्पात्मकं मनः, शब्दादि-विषयाः पञ्च चेन्द्रिय-गोचराः ।  
 तानि खल्वेतानि चतुर्विंशतिस्तत्त्वान्युच्यन्ते ।  
 यान् काणादा आत्म-गुणा इति वदन्ति ते ऽपि क्षेत्र-धर्मा एवेत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इदानीं प्रकृतं सविशेषं शरीरस्वरूपं क्षेत्रस्वरूपं आह द्वाभ्याम् । महाभूतानीति । महाभूतानि पृथिव्यप्तेजोवाय्वाकाशानि अहंकारः तत्कार्यभूतः द्रव्यज्ञानक्रियाशक्तिमान् बुद्धिः निश्चयात्मिका वृत्तिः चेत्यपरं अव्यक्तं तत्कारणभूतं अविद्याख्यं अज्ञानं दश इंद्रियाणि पंच ज्ञानेंद्रियाणि पंच कर्मेंद्रियाणि एवं च दशेंद्रियाणि एकं मनः साधारणेंद्रियं चेत्यपरं पंच इंद्रियगोचराः इंद्रियाणां गोचराः तत्तद्वारा आविर्भूताः शब्दादयः शब्दस्परेxइस्तिन्ग्शरूपरसगंधाः ।
 </details>

@@ -68,6 +68,8 @@ The immutable selves in all these perishing forms or bodies are unaffected by th
 <details><summary>Govindacharya</summary>
 
 'That knowledge, know, is Sātvika, by which one seeth the one indestructible reality in all beings, —the indivisible in the divisible.'
+
+The division among beings is the division as Brāhmaṇas (the hierarchy), Kshatriyas (the royalty) etc., (Brahmachāri (student), Gṛihastha (householder) etc., who are all qualified for performing works; and also the divisions (or differences) numerous such as white, tall etc., Seeing the one reality is seeing the oneness of the essence of ātma, and seeing it as indivisible is by reason of all ātma sharing in common the one attribute of intelligence; and seeing it as indestructible or unchangeable amid the destructible or changeable bodies such as that of a Brāhmaṇa etc., and also seeing that while in the capacity of performing an act (or ceremoney) that the actor (= ātma) has no interest in the fruit of that act. This kind of Knowledge is Sātvika.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -339,4 +341,11 @@ Page 55 of 83
 his knowledge.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+That particular Knowledge alone can be called Saaththvic, which makes a person see an imperishable (avyayam) existence of the Soul (which is of the form of pure Jnaana, and that Bhagavaan Sri-Krishna as the Super-Soul), undivided in all the divided beings - whether that Soul is in the body of a god, or a human, or an animal or a plant / tree.
+
+(Even though the Soul is residing in a perishable body made up of the 5 Elements, It is never born, always imperishable and is not different based on the 4 VarNa-AaSrama-s, or with different physical features - tall, short, fat, lean, fair, dark etc…, or the four forms of created beings - gods, humans, animals/reptiles/birds and plants/trees) .
 </details>

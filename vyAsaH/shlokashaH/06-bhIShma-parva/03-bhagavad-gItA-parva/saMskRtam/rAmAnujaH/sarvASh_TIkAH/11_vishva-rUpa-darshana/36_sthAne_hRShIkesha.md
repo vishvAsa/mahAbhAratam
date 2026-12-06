@@ -73,6 +73,12 @@ Rightly after beholding You, the Raksasas flee in fear on all sides, and rightly
 <details><summary>Govindacharya</summary>
 
 'Worthily, Hṛishīkeṣa! doth the universe rejoice and revel at Thy glory. Panic-struck, the Rākshasas flee to all quarters; and the Siddha-ranks salute Thee.
+
+Having heard the words of Keṣava,—the Ocean of love for His loving creatures—Arjuna bowed, and again in holy fear prostrated; and trembling with palms joined, again did he in broken accents address Kṛishṇa thus:
+
+Sthāne=right, just, worthy. What (is right)? That the Kosmos of the Devas, the Gandharvas, the Siddhas, the Yakshas, the Vidyādharas, the Kinnaras, the Kimpurushas etc., should have come to witness the conflict, and justly admire the Lord of all, manifesting Himself to them, out of grace, and rejoice and revel at Thy glory; and it is right that the Rākshasas, dismayed, should take their flight in all directions. Right again that the Siddha-hosts revere Thee.
+
+Further reasons for just admiration etc., (are now given):—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -307,4 +313,9 @@ dear.
 अनुरज्यते – This indicates the love of a father towards son. So there is no repetition पुनरुक्ति.  
 त्वामवलोक्य - The gods and asuras saw the vishvarupa. The very sight was terrifying to asuras.  
 That they saw is told earlier वीक्षन्ते त्वां (11-22) for both Gods and demons.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna said: “O HRushiikeSa! (the Lord who controls all the senses of all the people, Sri-Krishna) It is but appropriate that Your glorification should delight this whole world and fill all the worlds with love for You. The Raakshasa-s are running away with fear, in all directions and all the hosts of SiDhdha-s (Kapila etc.., ) are bowing down to You.
 </details>

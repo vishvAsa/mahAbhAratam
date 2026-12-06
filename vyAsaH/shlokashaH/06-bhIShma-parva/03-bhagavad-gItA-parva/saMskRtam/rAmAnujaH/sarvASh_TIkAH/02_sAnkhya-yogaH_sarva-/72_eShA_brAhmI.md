@@ -124,7 +124,27 @@ This has been explained in the following verse by Sri Yamunacarya: Sankhya and Y
 
 <details><summary>Govindacharya</summary>
 
-This is the Brāhmī-state, Pārtha!footnote{See note 1. p. 15.} 'attaining which one will not be deluded. Remaining in it (state), even in old age, he will attain to Brahm-bliss.'
+This is the Brāhmī-state, Pārtha![^gov_v_2_72_1] 'attaining which one will not be deluded. Remaining in it (state), even in old age, he will attain to Brahm-bliss.'
+
+[^gov_v_2_72_1]: See note 1. p. 15.
+
+This is the state, or condition of work-performance in an unselfish or disinterested manner, based on the knowledge (or belief) of the eternal (nature of) ātmā. This method has for its aim the achievement of true wisdom (sthita-dhī);[^gov_2_72_1] It is Brāhmī or that which leads to Brahm. Knowing the philosophy of work to be like this, he will no more be under infatuation, meaning that he will not again enter saṃsāra[^gov_2_72_2] (the mirage of conditioned existence). If one adopts this method, even in his declining years, he will attain Brahma-nirvāṇa, or Brahm-bliss (final liberation), i.e., he will attain to ātmā, the seat of exclusive beatitude.
+
+[^gov_2_72_1]: Vide note 3, [p. 80.]
+
+[^gov_2_72_2]: Note 1. p. 61. See note 6. p. 73. (sthita-prajñatā). See verse II-39.
+
+Thus, in the Second Lecture,—to him who was ignorant of the nature of ātmā, and that work like war etc., leads to ātmā-attainment;—to him who laboured under the misconception that body is ātmā; who, under this misconception retired from battle,-(to Arjuna),-was declared the Sāṅkhya-knowledge[^gov_2_72_3] concerning the eternal ātmā, and the Yoga (or union)-producing sthita-prajñatā[^gov_2_72_4] or setted knowledge, thus teaching a karma-yoga, or the philosophy of performing work, disinterestedly, based on the (Sāṅkhya)-knowledge.
+
+[^gov_2_72_3]: Note 1. p. 61. See note 6. p. 73. (sthita-prajñatā). See verse II-39.
+
+[^gov_2_72_4]: This wisdom or sthita-prajñatā, is the superior illumination, or super-sensuous consciousness, or intuition produced by Yoga-practice; see my Three Lectures on “Inspiration etc.”
+
+This doctrine is what is summarized in the verse :— ‘Ātmā is eternal, and work is to be void of interest ; ‘the one is Sāṅkhya-wisdom; the other, Yoga-wisdom; also ‘the aim of the sthita-dhī,[^gov_2_72_5] or him of illumined understand-ing ; ‘these are declared in the Second Lecture for curing his ‘(Arjuna's) folly.’[^gov_2_72_6]
+
+[^gov_2_72_5]: See note 1. p. 73, and note 2. p. 83. (supra).
+
+[^gov_2_72_6]: Verse 6, Yāmunāchārya's Gītārtha-Saṅgraha.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -336,4 +356,19 @@ which is attained through स्थितप्रज्ञता.
 समाप्त  
 
 : Page 33 of 33
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna, PruTha’s son) This is the Braahmi-State (attaining the Supreme Lord by practicing the nishkaama-Karma-Yoga) and anyone attaining this special status will never be bewildered / deluded. By attaining this state, one attains the bliss of realizing Bhagavaan Sri-Krishna (the same as the Supreme Lord Sriman-Narayana) at the time of death.
+
+(It is this Braahmi state, which guarantees the attainment of Para-Brahma – Bhagavaan Sri-Krishna / the Supreme Lord Sriman-Narayana. In this state, the Soul is fully cognizant of its true nature, as an eternal servant – Sesha, of the Master – Seshi, Bhagavaan Sri-Krishna / the Supreme Lord Sriman-Narayana and to all Bhaagavatha-s, Muktha-s and Nithya-s).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे साङ्ख्य-योगो नाम द्वितीयो ऽध्यायः ॥२॥
+
+ithi Srimath Bhagavath-Giithaasu Upanishathsu Brahma vidhyaayaam Yoga Saasthre Sri Krishna-Arjuna samvaadhe Saankhya Yogo naama dhvithiiyoDhyaaya: 2
+
+Thus ends the Second Chapter named Saankhya yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a Science of Yoga, as a dialogue between Bhagavaan Sri-Krishna and Arjuna.
+
+***
 </details>

@@ -92,6 +92,12 @@ The joy born of the experience of the self in its distinct nature, when all obje
 <details><summary>Govindacharya</summary>
 
 'That is called Sātvika-Happiness, which at first as venom is, but nectar in the end;—springing from ātma-knowing serenity.'
+
+That Happiness, which by hard effort at the beginning of Yoga has to be achieved, and which by its singular nature has not yet been tasted; and therefore seems like venom, i. e., painful. But in the end, or when by the strength of practice, its singular nature is experienced, it is like nectar.
+
+And this Happiness springs from ātma-knowing serenity. The mind or the understanding which concerns itself with ātma is ātma-knowing mind.
+
+Serenity means the calmness which comes to this mind when all other objects (save ātma) have been divorced from its contemplation. From this divorcement arises the experience of ātma, and this experience is the Happiness which is like nectar; and this is called Sātvika-Happiness.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -346,4 +352,13 @@ with objects which are unworthy of contact. That is explained as निवॄत
 It is said that such sukha is equal to amruta as it gets rid of old age, death etc. and it is most enjoyable and impossible to leave once experienced. And the experience of the bliss of Paramatman is included in the experience of the true nature of the Self as subservient to only Bhagavan and hence is not separately told here.
 
 Page 78 of 83
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That pleasure (sukham) is called Saathvik, which is like poison at the start (in the beginning of Yoga – start of worship, due to the strict discipline to be followed), but will be like celestial nectar at the end. This pleasure is due to a tranquil, absolutely calm mindset, focusing on the Self (and the Super-Self - Paramaathma within that Self).
+
+(SaraNaagathi / Pathivratha-Bhakthi guarantees Salvation to everyone)
+
+(Parama-Aikaanthika-Bhakthi of Sri Hanumaan and SaraNaagathi as propounded by Bhagavath Sri Raamaanuja-Aachaarya, may seem very difficult in the beginning. But is certainly like AmRutham at the end. One has to withdraw all objects of sense-gratification from the senses and then only that tranquil state can be experienced, which is like an unperturbed, calm state in the middle of an ocean, without any waves of any kind. Tranquility can only be experienced, but cannot be explained in words).
 </details>

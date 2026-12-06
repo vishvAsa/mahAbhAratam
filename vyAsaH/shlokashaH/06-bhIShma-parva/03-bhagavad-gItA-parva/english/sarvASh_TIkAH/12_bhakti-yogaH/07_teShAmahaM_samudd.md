@@ -36,3 +36,19 @@ title = "07 तेषामहं समुद्धर्ता"
 
 As to those, however, O son of Prithâ! who, dedicating all their actions to me, and (holding) me as their highest (goal), worship me, meditating on me with a devotion towards none besides me, and whose minds are fixed on me, I, Without delay, come forward as their deliverer from the ocean of this world of death.
 </details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+These I speedily lift up from the ocean of death and existence, O Pârtha, their minds[^246]being fixed on Me.(7)
+
+[^246]: "* Chetah"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+These I speedily lift up from the ocean of death and existence, O Pârtha, their minds being fixed on Me.(7)
+
+**तेषाम्** of those; **अहं** I; **समुद्धर्ता** lifter up; **मृत्युसंसारसागरात् मुत्योः च संसारस्य च सागरात्** of death, and, of procession, and,
+
+from the ocean; **भवामि** become; **न** not; **चिरात्** from lang; **पार्थ**OPâṛtha; **मयि**in me; **आवेशितचेतसाम्=आवेशितं चेतः येषाम् तेषाम्** fixed, mind, whose, of them.
+</details>

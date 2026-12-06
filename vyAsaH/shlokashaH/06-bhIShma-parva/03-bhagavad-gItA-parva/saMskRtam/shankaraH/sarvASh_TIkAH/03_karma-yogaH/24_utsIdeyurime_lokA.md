@@ -139,6 +139,8 @@ This would be unbefitting of Me, who am God. 'On the other, if, like Me, you or 
 <details><summary>Mahadeva Sastri</summary>
 
 These worlds would be ruined if I should not perform action; I should be the cause of confusion of castes, and should destroy these creatures.
+
+If I should not perform action, then there would be no action conducive to the continuance of the universe, and all these worlds would fall into ruin. Moreover, I would be the author of confusion of castes, and thereby destroy these creatures. Thus, though working for the welfare of the creatures, I would bring about their ruin,—which would be unbecoming of ME, their lord.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -175,4 +177,21 @@ These worlds would be ruined if I should not perform action; I should be the cau
 एवं प्रजोपहत्या तव किं स्याद् इति चेत् मम लोकानां स्व-पद-प्राप्ति-हेतुत्वेनोपायोपेय-भूत-निष्ठाद्वय-प्रवर्तकत्वात् तद् वैपरीत्येन प्रजोपहतिर् अनुपपन्नेत्यर्थः ।  
 यस्मात् सर्वज्ञः परमेश्वरो ऽप्यहं लोक-संग्रहार्थं कर्मणि प्रवृत्तः,  
 तस्मात् मयेव त्वया ऽन्येन वा ऽप्यज्ञानुकम्पया कर्म कार्यमित्याह—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२४ ॥ लोकसंग्रहं कर्तुमिच्छुरिति । यद्यपीच्छेष्टसाधनताऽज्ञानपूर्विका स्वफलाभिसन्धिरहितस्य विदुषो न संभवति तथापि करुणामयस्य स्वप्रारब्धलोकप्रारब्धप्रेरितस्य लोकहितसाधनताज्ञानाद्भवत्येवेति भावः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+इमे लोकाः ऽधर्मो विश्वस्य जगतः प्रतिष्ठाऽ इति श्रुत्युक्तधर्मलोपादुत्सीदेयुर्नश्येयुः। किं च अहं चेत्कर्म न कुर्यां तदा धर्मभ्रंशेनावश्यंभाविनो वर्णसंकरस्याप्यहमेव कर्ता स्याम्। तेन च संकरेण अहमेव इमाः प्रजा उपहन्यामुपहतवान्भवेयम्। न हि प्रजारक्षणार्थमवतीर्णस्य मम प्रजाविनाशनमुचितमित्यर्थः ।  
+ननु परमेश्वरस्य तव लोकरक्षार्थं कर्मानुष्ठानेऽपि न क्षतिः; मम तु जीवस्य कर्मबद्धस्वभावस्य न तदनुष्ठानं युक्तमनिर्मोक्षप्रसङ्गात्; अतः कथं त्वदृष्टान्तेन मया कर्म कर्तव्यमित्याशङ्क्य असक्ततया कर्मानुष्ठानं ममेव तवाप्यबाधकमित्याह--
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यत् शुभं अशुभं वा कर्म आचरति करोति तत् तदेव इतरः प्राकृतः जनः लोकः शुभं अशुभं कर्म कुरुते । सः श्रेष्ठजनः यत् लौकिकं वैदिकं च कर्म प्रमाणं कुरुते प्रमाणत्वेन मन्यते तत् कर्म लोकः प्राकृतजनः अनुमन्यते प्रमाणत्वेन मन्यते ।  
+उत्सीदेयुरिति । हे पार्थ ! अहं ईश्वरः कर्म वेदप्रतिपादितं कर्म न कुर्यां चेत् तर्हि इमे सर्वे लोकाः उत्सीदेयुः कर्मलोपेन भ्रश्येयुः। भ्रष्टाः भविष्यंतीति भावः । चेत्यपरं अहं संकरस्य वर्णसंकरस्य
 </details>

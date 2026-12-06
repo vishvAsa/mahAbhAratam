@@ -35,9 +35,47 @@ title = "36 स्थाने हृषीकेश"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Arjuna said: It is mete, O Hrishikesha (Krishna), that by Your glorification the world gets delighted and attracted (towards You), the demons, getting frightened, run in all directions, and all the hosts of perfected beings bow down to You.
+
+The eleven verses beginning with, It is mete etc. give Arjuna's words. Sthāne is an indeclinable, meaning, 'It is proper'. O Hrishikesa (Krishna), since You are thus of wonderful prowess and kind to Your devotees, therefore by Your glorification, by singing Your greatness, it is not I alone that get delighted, but the whole world gets delighted, derives great pleasure—this indeed is mete, is but proper. So also that the world gets attracted, is drawn (towards You), that the demons, getting frightened, run, flee, in all directions, and that all the hosts of beings perfected by Yoga, austerities, Mantra, etc., bow down to You, offer salutations to You,—all this is proper indeed, i.e., there is nothing surprising in it.
 </details>
 
 <details><summary>Telang</summary>
 
 Arguna said: It is quite proper, O Hrishîkesa! that the universe is delighted and charmed by your renown, that the demons run away affrighted in all directions, and that all the assemblages of Siddhas bow down,(to you).
+</details>
+
+<details><summary>Ganguli</summary>
+
+Arjuna said, "It is meet, Hrishikesa, that the universe is delighted and charmed in uttering thy praise, and the Rakshasas flee in fear in all directions, and the hosts of the Siddhas bow down (to thee).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Arjuna said: It is meet, O Hrishikesha, that the world is delighted and rejoices in Thy praise, that Râkshasas fly in fear to all quarters and all the hosts of Siddhas bow down to Thee in adoration.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Thou, of all souls the Soul!  
+The Comprehending Whole!  
+Of being formed, and formless being the Framer;  
+O Utmost One! O Lord!  
+Older than eld, Who stored  
+The worlds with wealth of life! O Treasure-Claimer,
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Arjuna said :
+
+Hrishîkesha ! in Thy magnificence Rightly the world rejoiceth, hymning Thee ; The Râkshasas to every quarter fly In fear ; the hosts of Siddhas prostrate fall, (36)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**Arjuna said :**
+
+Hṛiṣhîkesha! in Thy magnificence Rightly the world rejoiceth, hymning Thee; The Râkṣhasas to every quarter fly In tear; the hosts of Siddhas prostrate fall. (36)
+
+**स्थाने** in (the right) place (rightly); **हृषीकेश** O Hṛiṣhîkesha; **तव** Thy; **प्रकीर्त्या** by (singing) thy fame; **जगत्** the world; **प्रहृष्यति** rejoices, **अनुरज्यते** is pleased; **च** and; **रक्षांसि** the Râkṣhasas; **भीतानि** terrified; **दिशः** to the quarters; **द्रवंति** fly; **सर्वे** all; **नमस्यंति** prostrate; **च** and; **सिद्धसंघाः= सिद्धानाम् संघाः** of Siddhas, the hosts.
 </details>

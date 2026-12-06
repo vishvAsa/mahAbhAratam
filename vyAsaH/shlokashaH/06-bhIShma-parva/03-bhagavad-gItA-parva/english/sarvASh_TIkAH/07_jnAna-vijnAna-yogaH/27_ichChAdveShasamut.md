@@ -35,9 +35,53 @@ title = "27 इच्छाद्वेषसमुत्थेन"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 All beings, O scorcher of foes, are deluded at birth by that deception due to the pairs of opposites which arises out of desire and aversion, O descendant of Bharata.
+
+Thus the ignorance of individual souls with respect to the Lord on account of their being subject to Māyā has been stated. The reason for the toughness of that very ignorance is being stated: All beings, etc. That which is created is creation (viz., the gross body). At birth, when the gross body comes into existence, by that deception, loss of discrimination, due to the pairs of opposites like heat and cold, happiness and misery, which arises out of desire for what is pleasing to it and aversion for that which is disagreeable, all beings are deluded, i. e., are deeply identified (with the body) feeling, ‘I am happy’, ‘I am miserable’. Therefore, having no knowledge of Me, they do not worship Me. This is the idea.
 </details>
 
 <details><summary>Telang</summary>
 
 All beings, O terror of (your) foes! are deluded at the time of birth by the delusion, O descendant of Bharata! caused by the pairs of opposites arising from desire and aversion.
+</details>
+
+<details><summary>Ganguli</summary>
+
+All creatures, O chastiser of foes, are deluded at the time of their birth by the delusion, O Bharata, of pairs of opposites arising from desire and aversion.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+By the delusion of the pairs of opposites, arising from desire and aversion, O descendant of Bharata, all beings fall into delusion at birth, O scorcher of foes.
+
+> *Note:* To one whose mind is subject to the dualistic delusion, caused by the passions of desire and aversion, there cannot indeed arise a knowledge of things as they are, even of the external world; far less can such an intellect grasp the transcendental knowledge of the innermost Self.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(7.27–28)*
+
+By passion for the "pairs of opposites,"  
+By those twain snares of Like and Dislike, Prince!  
+All creatures live bewildered, save some few  
+Who, quit of sins, holy in act, informed,  
+Freed from the "opposites," and fixed in faith,  
+Cleave unto Me.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+By the delusion of the pairs of opposites, sprung from attraction and repulsion, O Bhârata, all bei ngs walk this universe wholly deluded, O Parantapa.(27)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+By the delusion of the pairs of opposites, sprung from
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+¹ Yoga-mâyâis the creative power of yoga, all things being but thought-forms.
+
+attraction and repulsion, O Bhârata, all beings walk this universe wholly deluded, O Parantapa. (27)
+
+** इच्छाद्वेषसमुत्थेन=इच्छायाः चः द्वेषात् च समुत्तिष्ठति इति तेन** from desire, and, from hate, and, arises, this, by it; **द्वंद्वमोहेन=द्वंद्वस्य मोहेन** of the pair, by the delusion; **भारत** O Bhârata; **सर्वभूतानि=सर्वाणि भूतानि** all beings; **संमोहं** to delusion; **सर्गे** in creation; **यांति** go; **परंतप**OParantapa.
 </details>

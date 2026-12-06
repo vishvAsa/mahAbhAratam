@@ -107,6 +107,8 @@ title = "09 अथ चित्तम्"
 <details><summary>Mahadeva Sastri</summary>
 
 If thou art unable to fix thy thought steadily on Me, then by yoga of constant practice do thou seek to reach Me, O Dhananjaya.
+
+If you cannot fix your thought on Me steadily in the manner I have mentioned, then seek thou to reach Me in the Universal Form, by yoga of constant practice (abhyâsa-yoga). Practice (abhyâsa) consists in withdrawing thought from all quarters and fixing it again and again on one particular object. ‘Abhyâsa-yoga’ means samâdhâna or steadfastness of mind acquired by such practice.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -137,4 +139,15 @@ If thou art unable to fix thy thought steadily on Me, then by yoga of constant p
 यदि तदा ततः पश्चात् स्थूल-प्रतिमाऽऽदौ पौनःपुन्येन मनः प्रत्याहृत्य स्थिरीकरणम् अभ्यासः,  
 स एव योगः, तेनाभ्यास-योगेन विश्वरूप-धरं मामाप्तुम् इच्छ प्रार्थयेत्यर्थः ।  
 तत्राप्यशक्तश् चेत् मदर्थं कर्म कुर्वित्याह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अथेति पक्षान्तरे । मयि स्थिरं निश्चलं यथा भवति तथा चित्तं स्थापयितुं न शक्नोषि चेत्, तदा अभ्याससयोगेन एकस्मिन्प्रतिमालम्बने चित्तस्य सर्वतः प्रत्याहृत्य पुनः पुनः स्थापनमभ्यासः, स एव योग उपायस्तेन स्थिरचित्तसमाधानं लब्ध्वा मां प्राप्तुमिच्छ अन्तर्ध्यातुं यतस्वेत्यर्थः ।  
+अभ्यासाशक्तौ भगवत्कथाश्रवणकीर्तनादिकं कार्यमित्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+मनोबुद्धिनिवेशने असमर्थश्चेत्तथाकरणे सुगमोपायं शृणु इति अभिप्रायेणाह । अथेति । हे धनंजय ! अथ यदि त्वं मयि सर्वात्मके स्थिरं निश्चलं चित्तं संकल्पाध्यवसायात्मकं अंतःकरणं समाधातुं सम्यक् आधातुं अवस्थापयितुं न शक्नोषि चेत् न समर्थो भवसि चेत् ततः तर्हि अभ्यासयोगेन अभ्यासस्य पुनः पुनः ममानुस्मरणलक्षणस्य योगः प्रत्ययावृत्तिः अभ्यासयोगः तेन मां सर्वात्मानं आप्तुं प्राप्तुं इच्छां कुरु । प्रयत्नं कुर्वित्यर्थः ।
 </details>

@@ -21,3 +21,10 @@ title = "37 तस्मान्नार्हा वयम्"
 
 Hence 'tis not meet for us to despatch the party of Dhṛitarāshtra along with our kinsmen. How, Mādhava!footnote{See note 1, p-13.} can we be happy by slaying our own people?
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Therefore, it is not proper for us to kill the sons of DhRutharaashtra (all these 100 Kaurava-s) and all our other relatives. O Krishna! How can we be happy after killing our own people?
+
+(Bhagavaan Sri-Krishna is addressed as MaaDhava, the husband of the Goddess of Fortune, Sri-Mahaa-Lakshmi. If it is only the wealth that we are going to gain by killing all these people in this war, there is no need to fight, O Maadhava! – as the husband of Sri-Mahaa-Lakshmi, You are with us, on our side already. So, why this unnecessary war ??).
+</details>

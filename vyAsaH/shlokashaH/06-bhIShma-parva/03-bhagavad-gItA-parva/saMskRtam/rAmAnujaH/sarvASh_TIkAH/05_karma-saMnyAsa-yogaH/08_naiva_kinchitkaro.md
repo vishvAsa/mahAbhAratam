@@ -95,5 +95,18 @@ He should reflect, 'My intrinsic nature is one of knowledge. The sense of agency
 
 <details><summary>Govindacharya</summary>
 
-‘Knowing that the senses abide in their appropriate objects, the truth-seeing yukta (karma-yogī), shall reflect (thus): ‘naught, do I do,’ though he be seeing or hearing, touching or smelling, eating or walking, sleeping or breathing, talking ‘answering’footnote{Answering means answering the calls of nature, and other excretions from the body.} or grasping, opening the eyes or closing (them).’footnote{Cp. Īṣa-Up.º 2 ‘Kurvann-ev-eha karmāṇi etc.’}
+‘Knowing that the senses abide in their appropriate objects, the truth-seeing yukta (karma-yogī), shall reflect (thus): ‘naught, do I do,’ though he be seeing or hearing, touching or smelling, eating or walking, sleeping or breathing, talking ‘answering’[^gov_v_5_8_1] or grasping, opening the eyes or closing (them).’[^gov_v_5_8_2]
+
+[^gov_v_5_8_1]: Answering means answering the calls of nature, and other excretions from the body.
+
+[^gov_v_5_8_2]: Cp. Īṣa-Up.º 2 ‘Kurvann-ev-eha karmāṇi etc.’
+
+Thus, he who is edified concerning ātma-nature, shall reflect thus:—'Though the senses of perception,—the auditory etc.,—the senses of action, the voice etc.,—and the prāṇas (life-breaths)—all function within their several corresponding objects, I virtually do not do any of those actions. For I am in reality the conscious entity (and not any of these), and doer-ship for (such) me is derived from the senses, prāṇas etc., union with which has been forced by (past) deeds; and it, (doer-ship or actor-ship), is not an essential attribute of ātma-nature.' Thus shall the ātma-knowing man reflect.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That person who knows the truth (God-Realized person), devoted to (immersed in) Karma-Yoga, should always think: “I am Not doing anything at all“, even though he is seeing, hearing, touching, smelling, eating, moving, sleeping and breathing.
+
+(A God-realized person knows that it is only the senses, both Jnaana-Indhriyas – skin, eyes, ears, tongue and nose, and Karma-Indhriyas – mouth, hands, feet, excretory and reproductive organs, that are doing their job, while seeing, eating, etc…, and the Soul will not be bound by these actions, as that Yogi is not interested in the Karma-Phalam).
 </details>

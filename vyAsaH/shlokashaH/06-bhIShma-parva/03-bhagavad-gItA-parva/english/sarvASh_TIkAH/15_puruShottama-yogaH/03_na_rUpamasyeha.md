@@ -35,9 +35,40 @@ title = "03 न रूपमस्येह"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Its form as such is not experienced here, nor its end nor its beginning nor its continuity. Having severed this deep-rooted Ashvattha tree with the strong weapon of non-attachment, one should next seek that goal reaching which they do not return, saying, "I seek refuge in that primordial Purusha from whom this eternal process has sprung."
+
+Further: Its form etc. The form as such of this mundane tree, i.e., as having its root above etc., is not experienced here, by beings inhabiting this relative world (Samsāra); nor its end, its limit, it being unlimited; nor its beginning, since it is beginningless; nor its continuity, its existence—it is not known how it exists. Since this tree of the world, being such, is hard to uproot and also the cause of all suffering, therefore having severed this tree with the strong weapon of dispassion one should strive for realization. This is being stated: Having severed etc. Having severed, cut into two, this deep rooted, firmly fixed, Ashvattha tree with the strong, fully discriminative, weapon of non-attachment, which consists in the giving up of all ideas of 'me' and 'mine' one should next seek that goal, the entity called Vishnu, which is the source of this tree. What kind of goal is it? Reaching, attaining, which they do not return, are not reborn. The way of seeking this goal is being stated: I worship, seek refuge in that primordial Purusha from whom this eternal process, this ever-flowing stream of the world phenomena, has sprung. That is to say, one should seek it with such one-pointed devotion.
 </details>
 
 <details><summary>Telang</summary>
 
 Its form is not thus known here, nor (its) end, nor beginning, nor support.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+*(15.3–4)*
+
+Its form is not here perceived as such, neither its end, nor its origin, nor its existence. Having cut asunder this firm-rooted Ashvattha with the strong axe of non-attachment,—then that Goal is to be sought for, going whither they (the wise) do not return again. I seek refuge in that Primeval Purusha whence streamed forth the Eternal Activity.
+
+> *Note:* As such: it cannot be said to exist, because it appears and vanishes every other moment. See commentary on II. 16.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+As actions wrought amid this world of men  
+Bind them by ever-tightening bonds again.  
+If ye knew well the teaching of the Tree,  
+What its shape saith; and whence it springs; and, then
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+** **Nor here may be acquired knowledge of its form, nor its end, nor its origin, nor its rooting- place; this strongly rooted Asvattha having been cut down by the unswerving weapon of nonattachment,(3)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Nor here may be acquired knowledge of its form, nor its end, nor its origin, nor its rooting-place; this strongly-rooted Ashvattha having been cut down by the unswerving weapon of non-attachment,(3)
+
+**न** not; **रूपं** form; **अस्य** of this; **इह** here; **तथा**so; **उपलभ्यते** is obtained; not; **अंतः** end; **न** not: **च** and; **आदिः** beginning; **न** not; **च** and; **संप्रतिष्ठा** foundation; **अश्वत्थम्** ashvattha; **एनं** this; **सुविरूढमूलं = सुविरूढानि मूलानि यस्य तम्** well-grown, roots whose, this; **असंगशस्त्रेण = असंगस्य शस्त्रेण** of non-attachment, by the weapon: **दृढेन** (by) strong; **छित्त्वा** having cut;
 </details>

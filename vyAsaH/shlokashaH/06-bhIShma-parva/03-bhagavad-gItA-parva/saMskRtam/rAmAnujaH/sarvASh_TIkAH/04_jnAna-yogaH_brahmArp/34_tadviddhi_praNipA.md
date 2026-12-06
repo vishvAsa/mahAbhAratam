@@ -113,6 +113,14 @@ Sri Krsna now speaks of the characterisitcs of knowledge concerning the nature o
 <details><summary>Govindacharya</summary>
 
 'By prostrations, by fair questionings and by service (sevā), know this. The truth-seeing Saints (jñāninaḥ) shall instruct thee in wisdom'.
+
+Know this: that is, knowledge (or wisdom) relating to ātma, propounded by Me in the verses, from: 'know that that verily is imperishable etc.,' (ii-17) up to: 'This has been told thee etc.,' (ii-39).
+
+Learn this thou, as,—while engaged in prescribed work (or duties)—thou advancest; (acquire wisdom) or learn knowledge more and more—as thou progressest in thy work— from wise men, by due prostrations (falling at their feet, as a mark of veneration and humility); by timely questionings; and rendering them (all kinds of) service.
+
+The wise,—the truth-seers—are those to whom ātma is a demonstrated verity. Pleased by thy suppliant demeanour: service etc.—they will divine what thou in thy heart desirest to know, by thy reverent questionings etc, and impart thee the wisdom thou art eager to acquire.
+
+The nature of wisdom concerning the true nature of ātma, which becomes a matter of actual perception, (experience or demonstration, i. e., ātma is no more a hypothesis then) is described:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -322,4 +330,11 @@ as Karma culminates in Jnana. So परिसमाप्ति
 Jnana.
 
 That one has to approach an Acharya in the right way prostrating before him, asking the right relevant questions and serve an Acharya and acquire such knowledge as ordained. And such Acharyas who have realized the Atma Jnana, will teach such a disciple who has approached as ordained.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Obtain this knowledge (about the Self and the Supreme-Self – Bhagavaan Sri-Krishna) by prostrating to the Aachaarya and asking questions (with humility, and at the appropriate time) and by rendering service to the Aachaarya. Those learned Aachaarya-s, who realized the Truth (about the true nature of the Self and Bhagavaan Sri-Krishna), will impart that Knowledge to you by way of UpadheSam.
+
+(Manthram and manthra-arTham - the meaning of the Manthra that guarantees Salvation to all of us - the baDhdha-jiivaathma-s – the Souls that are bound by our Karma, should be obtained as UpadheSam from an Aachaarya, who obtained the same from His Aachaarya, and it goes on and on all the way upto the Supreme Lord Sriman-Narayana. That way a seeker of Salvation will establish a connection through the Aachaarya-Parampara, all the way to the Supreme Lord Sriman-Narayana. That is the reason why, Bhagavaan Sriman-Narayana, in His incarnations as Sri-Rama and Sri-Krishna, accepted the Aachaarya-s as His Guru-s - Sri Vasishta and Sri Viswaamithra in Sri-Raama-Avathaara and Sri Saandhiipani in Sri Krishna-Avathaara. Lord Sri Rama and Sri Krishna also served Their respective Aachaarya-s, gave Guru-dhakshiNa etc…, and showed by example, the need to obtain Manthra-UpadheSam from an Aachaarya).
 </details>

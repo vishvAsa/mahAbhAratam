@@ -15,4 +15,23 @@ title = "40 नमः पुरस्तादथ"
 <details><summary>Subba Rau</summary>
 
 Bow to Thee before and behind; and bow to Thee on all sides, O Perfect One; Thou art infinite force and immeasurable prowess; because Thou prevadest everything, therefore Thou art All.
+
+V. The explanation of All in the latter half is necessary to make the preceding statements consistent with regard to the Lord's glories. If the Vedic texts such as "All this indeed is Brahman" be thought contradictory to what has been described, the present verse institutes the rule of interpretation in all such cases. The Supreme Being is All because He compasses all, not because He is identically All. (40.)
+
+A. Arjuna prays for pardon for his past faults towards the Lord of such glories.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+‘नमोऽस्तु ते सर्वत एव सर्व’ इति स्वोक्तसम्बुद्धेः स्वयमेवार्थमाह – सर्वं समाप्नोषि ततोऽसि सर्व इति ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु तथा नमः पुरस्तात् पूर्वस्यां दिशि ते तुभ्यं नमोऽस्तु । सर्वतः सर्वासु दिक्षु विद्यमानाय ते नमः । सर्व परिपूर्ण अनन्तं वीर्यं सामर्थ्यमस्य, तत्सम्बुद्धिः । अमितो विक्रमः पराक्रमो यस्य स तथा । वीर्यवानपि कश्चिच्छस्त्रादिविषये न पराक्रमते, मन्दपराक्रमो वा दृश्यते । त्वं तु अनन्तवीर्यश्च अमितविक्रमश्चेति स्तुतिः । ननु ‘सर्वं खल्विदं ब्रह्म’ इत्यादेः सर्वस्य जगतो ब्रह्मात्मकत्वात् ‘त्वमस्य विश्वस्य परं निधानम्’, ‘त्वया ततं विश्वम्’ इत्याद्ययुक्तम् ? इत्यतः श्रुतिगतसर्वशब्दो व्याक्रियते सर्वं समाप्नोषि ततोऽसि सर्व इति ॥ यतस्त्वं सर्वं विश्वं व्याप्नोषि, ततः सर्वोऽसि ‘सर्वं खल्विदं ब्रह्म’, ‘पुरुष एवेदं सर्वम्’, ‘सर्वं ह्येतद् ब्रह्म’ इत्यादिवाक्येषु श्रुतसर्वशब्दवाच्योऽसीत्यतः ‘इदं ब्रह्म सर्वजगद्व्यापि खलु’ इत्यादिरूपेण श्रुत्यर्थो ज्ञेयः, नतु जगदात्मकत्वेनेत्यभिप्रायः ॥ ४० ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+तुभ्यं पुरोऽग्रतो नमः। अथशब्दः समुच्चये। पृष्ठतः तुभ्यं नमस्तात्। नमोऽस्तु ते तुभ्यं सर्वत एव सर्वासु दिक्षु स्थिताय। हे सर्व सर्वव्यापी। वीर्यं शारीरबलं विक्रमः शिक्षा शस्त्रप्रयोगकौशलम्। समस्तमेकपदम्। अनन्तवीर्य इति सम्बोधनं वा। यतः सर्वं जगदुत्पादकत्वाधारकत्वनियामकत्वसत्ताप्रदत्वादिना समाप्नोषि अतः सर्वः सर्वशब्दवाच्यस्त्वम्। एतेन ‘सर्वं खल्विदं ब्रह्मऽ२ इत्याद्याः श्रुतयो व्याख्याताः। यतोऽहं त्वन्माहात्म्यापरिज्ञानादपराधमजस्रमकार्षम्, अतः परमकारुणिकं त्वां प्रणम्यापराधक्षमां कारयामीत्याह - सखेति द्वाभ्याम्॥
 </details>

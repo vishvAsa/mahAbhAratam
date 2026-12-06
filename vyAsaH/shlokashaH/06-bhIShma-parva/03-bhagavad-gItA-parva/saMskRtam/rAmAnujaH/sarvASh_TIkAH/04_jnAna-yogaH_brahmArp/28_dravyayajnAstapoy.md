@@ -125,6 +125,26 @@ Some are devoted to recitation of Vedic texts and some to learning their meaning
 <details><summary>Govindacharya</summary>
 
 'Some do wealth-sacrifices; some, tapas-sacrifices; some yoga-sacrifices; some, svādhyāya-sacrifices; and some yatis of fixed resolve, go in for jñāna-sacrifices.'
+
+Some few karma-yogis go in for wealth-sacrifices; that is, they earn money in the right way, and devote the same to Divine-worship; others devoting it to charitable purposes; others performing Yāgas[^gov_4_28_1] and Homas[^gov_4_28_2] therewith. All these come under wealth-sacrifices.
+
+[^gov_4_28_1]: Vide, notes 2, 3, p. 157.
+
+[^gov_4_28_2]: Vide, notes 2, 3, p. 157.
+
+Others betake themselves to tapas-sacrifices. Tapas is austerity (or penance or mortification of the flesh). Its modes are known as Kṛicchra, Chāndrāyaṇa[^gov_4_28_3], fasting etc.
+
+[^gov_4_28_3]: Expiatory penances. See Manu XI-217, Hemādri and other Dharma-Śāstras which give detailed rules. Tapas, Rajendralal Mitra L. L. D., C. I. E., translates, as 'religious austerity or self-denial, p. 60. Yoga Sūtras.
+
+Others resort to yoga-sacrifices. Yoga here refers to a variety of karma-yoga, in agreement with the subject that is discussed here. Yoga means joining. Joining or making pilgrimages to holy waters, holy shrines etc., is meant by yoga-sacrifices.
+
+Others take to svādhyāya-sacrifices, i. e., study of the Vedas (Holy Scriptures).
+
+Others employ themselves in jñāna-sacrifices, i. e., they endeavour to enquire into the import of the Vedas and understand them.
+
+Yatis (plu: yatayaḥ) are those who assiduously persevere to accomplish what they undertake.
+
+Saṁśita-vratāḥ=dṛidha—saṅkalpāḥ=those of fixed resolve or firm determination.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -280,4 +300,9 @@ common to all karmayoga varieties and hence this is how the word is commented.
 Meaning of संशितव्रता: is दृढसङ्कल्पा: - Here व्रत means सङ्कल्प which is needed for performance of  
 
 Karmayoga.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Some other Yogi-s, who have self-control and a firm resolve, do practice renouncing the material objects (all objects for a luxurious living are renounced and only such objects needed for a bare minimum living are retained), or Yogic practices (like bathing in sacred rivers and visiting holy places) or the Yoga itself. Some others offer as sacrifice their self-study of Scriptures and knowledge of the Soul and the Super-Soul.
 </details>

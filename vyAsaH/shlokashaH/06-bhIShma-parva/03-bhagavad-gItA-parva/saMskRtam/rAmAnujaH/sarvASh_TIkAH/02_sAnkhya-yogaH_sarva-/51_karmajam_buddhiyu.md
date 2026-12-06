@@ -43,6 +43,10 @@ Those who possess this evenness of mind while performing actions and relinish th
 <details><summary>Govindacharya</summary>
 
 'The wisdom-united forsake work-born fruit; and released from bondage of birth, repair indeed to that state which is free of ill.
+
+Those who are so wise do work, unmindful of the fruit it produces. These, delivered from bonds of births, journey to that state which is void of ills: (disease, death, affliction, misery etc). Indeed this is the well-known doctrine (or teaching) of all the Upanishads.[^gov_2_51_1]
+
+[^gov_2_51_1]: Or the Vedantas, the spiritual doctrines of the Vedas. Lit: the word means 'sitting near.' And so Upanishad is confidential knowledge imparted to a postulant disciple sitting near.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -134,4 +138,11 @@ Here Shankarabhashya says विष्णो: मोक्षाख्यं प
 - हि shabda is प्रसिद्धिपर – shows प्रसिद्धि. This is  
 
 well known in all upanishats.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The intelligent person, possessed with an equipoised mind, will renounce the fruits of all actions and is freed from the bondage of rebirth. Such a person attains the region beyond all sorrow and misery (Sri-VaikunTam, which is beyond this material world).
+
+(That place is Sri-VaikunTam, the Supreme abode of Bhagavaan Sri-Krishna, attaining which, a Soul will never come back to this material world which is temporary and filled with misery. That Sri-VaikunTam is beyond this material world – PrakRuthi, and is even beyond the Brahma-Loka which is the highest world in this PrakRuthi mandalam. That Sri-VaikunTam can only be attained either through the practice of SaraNaagathi or Bhakthi-Yoga. Those Souls attaining Sri-VaikunTam are called Muktha-s – the Liberated Souls, and they join the Ever-Liberated-Souls – Nithya-Muktha-s in enjoying the Divine Brahma-anubhavam, rendering eternal service to the Dhivya-Dhampathi-s).
 </details>

@@ -103,6 +103,16 @@ To follow what conducts leads to the creation of demons - listen about that cond
 <details><summary>Govindacharya</summary>
 
 'Twofold is the creation of beings in this world, Divine and Non-divine. The Divine has been described (thee) at length; hear from Me, Pārtha! the Non-divine.'
+
+This world, where works are performed (i.e., causes are created). Beings are those who give birth to works; of whom there are two kinds, the Divine and the Non-divine. Creation = the time of birth. The beings are made so to be born as either to follow the Commands of Bhagavān or rebel against them, as may be predetermined by merits or demerits (respectively) accumulated in the past.
+
+Of these two kinds of creation, the Divine has been described at length, viz: those Divine Beings who strive to walk according to My will, and whose walking corresponds to the methods of Karma-Yoga,[^gov_16_6_1] Jñāna-Yoga[^gov_16_6_2] and Bhakti-Yoga,[^gov_16_6_3] described at great length. Now, listen from Me the other kind of creation, the Non-divine, what they are born for, and how they behave.
+
+[^gov_16_6_1]: Consult the Important Table at glance Analysis of all the modes end of Lect: XVIII, showing at a of Salvation, made by Śrī Rāmānuja.
+
+[^gov_16_6_2]: Consult the Important Table at glance Analysis of all the modes end of Lect: XVIII, showing at a of Salvation, made by Śrī Rāmānuja.
+
+[^gov_16_6_3]: Consult the Important Table at glance Analysis of all the modes end of Lect: XVIII, showing at a of Salvation, made by Śrī Rāmānuja.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -358,4 +368,11 @@ that something is to be rejected, it is not possible to get rid of it. Hence Kri
 Arjuna is listening only.
 
 Page 16 of 52
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“There are always two types of beings born in this material world – the ones with Divine nature and the ones with demoniac nature. The Divine qualities are described at length and O PaarTha! (Arjuna, PRutha’s son) Listen about the demoniac qualities.
+
+(It is all due to our Millions of previous births’ karma-phalam that we are born either with Divine or demoniac qualities. Following Dharma - the commands of the Supreme Lord Sriman-Narayana, as given in the Vedhic Scriptures, results in our birth with Divine qualities. Transgressing Dharma, ordained by the Supreme Lord Sriman-Narayana, as given in the Vedhic Scriptures, results in a deplorable and shameful birth with demoniac qualities, as seen in the case of Vaali, Raavana, SiSupaala, etc.., ).
 </details>

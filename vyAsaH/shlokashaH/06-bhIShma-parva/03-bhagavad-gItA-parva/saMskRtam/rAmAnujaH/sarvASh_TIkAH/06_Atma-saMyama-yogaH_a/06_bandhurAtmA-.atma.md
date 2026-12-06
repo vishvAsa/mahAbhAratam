@@ -90,6 +90,14 @@ The proper condition for the beginning of Yoga is now taught:
 <details><summary>Govindacharya</summary>
 
 'The mind is friend to him (ātma) who has himself conquered it. But to him who has not conquered mind, it assumes an inimical attitude.'
+
+The mind is friendly to him who restrains it from flowing outward to (sense-) objects; but if one has not so subdued the mind, it militates against him as his enemy.
+
+The meaning is, that the unsubdued or ungoverned mind interposes obstacles in the way of attaining Supreme Bliss. So declares Bhagavān Parāśara:— ‘To men, their mind alone is the cause of bondage as well as emancipation. The mind addicted to sense-objects, constitutes bondage, the mind when destitute thereof, constitutes freedom’[^gov_6_6_1].
+
+[^gov_6_6_1]: ‘Mana eva manushyāṇām kāraṇam bandha mokshayoḥ &c.’ *Vish: P.* VI-7-28; also see Amṛita-bind-Upanishad, beginning; *Manu*, VIII-84; *Bhāgavata*, III-25-15 and XI-8-41., *Mahābhārata*, Sanat-sujātīya, 15. &c. &c.
+
+The preliminary competency to be acquired before commencing yoga (meditation) is now stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -239,4 +247,9 @@ is nothing but being opposed to attainment of liberation.
 ॥' (वि॰ पु॰ 6।7।28) इति – To answer the doubt how can winning over the mind mean turning it  
 
 away from sense experiences, the reference from Vishnu Purana is given. Page 11 of 78
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“One’s own mind is one’s best friend if that mind is under one’s own control. For a person whose mind is not under control, one’s own mind becomes one’s enemy (like all other external enemies) and remains very hostile (will make us do hostile acts, which will take us all away from our efforts to attain Salvation, at the end of this life).
 </details>

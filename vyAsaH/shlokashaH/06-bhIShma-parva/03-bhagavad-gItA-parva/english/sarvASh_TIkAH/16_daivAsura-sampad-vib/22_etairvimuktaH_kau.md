@@ -35,9 +35,28 @@ title = "22 एतैर्विमुक्तः कौन्तेय"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The man who has got rid of these three gates to darkness, O son of Kunti, practises what is good for himself, and thus goes to the supreme Goal.
+
+The special result of renouncing these three is being stated: The man etc. The man who has got rid of these three, viz., lust etc., which are the gates to darkness, hell, practises austerities, Yoga, etc., which are good for himself and thereby attains Liberation.
 </details>
 
 <details><summary>Telang</summary>
 
 Released from these three ways to darkness, O son of Kuntî! a man works out his own welfare, and then proceeds to the highest goal.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The man who has got beyond these three gates of darkness, O son of Kunti, practises what is good for himself, and thus goes to the Goal Supreme.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+A man liberated from these three gates of darkness, O son of Kunti, accomplisheth his own welfare, and thus reacheth the highest goal,
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+A man liberated from these three gates of darkness, O son of Kuntî, accomplisheth his own welfare and thus reacheth the highest goal.(22)
+
+**एतैः** by these, **विमुक्तः** liberated; **कौंतेय** 0 Kaunteya; **तमोद्वारैः**=**तमसः** **द्वारैः** of darkness; by gates: **त्रिभिः** (by) three; **नरः** the man; **आचरति** acts; **आत्मनः** own; **श्रेयः** bliss; **ततः** thence;**याति** goes **परां** highest; **गतिम्** path.
 </details>

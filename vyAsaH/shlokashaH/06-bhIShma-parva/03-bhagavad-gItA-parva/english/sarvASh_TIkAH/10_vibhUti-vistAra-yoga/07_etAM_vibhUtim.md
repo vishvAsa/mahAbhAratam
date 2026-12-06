@@ -35,9 +35,32 @@ title = "07 एतां विभूतिम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who knows in truth this glory and power of Mine, attains unflinching Yoga; there is no doubt about this.
+
+The fruit of a true knowledge of the glories that have been expounded is being stated: He who etc. He who knows in truth this glory of Mine as Brighu and others and power as lordship, attains unflinching, certain, Yoga, complete realization; there is no doubt about this.
 </details>
 
 <details><summary>Telang</summary>
 
 Whoever correctly knows these powers and emanations of mine, becomes possessed of devotion free from indecision; of this (there is) no doubt.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who in reality knows these manifold manifestations of My being and (this) Yoga power of Mine, becomes established in the unshakable Yoga; there is no doubt about it.
+
+> *Note:* This Yoga power—i.e., the fact that the great Rishis and the Manus possessed their power and wisdom, as partaking of a very small portion of the Lord's infinite power and wisdom.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who knows in essence that sovereignty and yoga of Mine, he is harmonised by unfaltering yoga ; there is no doubt thereof.(7)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who knows in essence that sovereignty and yoga of Mine, he is harmonised by unfaltering yoga; there is no doubt thereof. (7)
+
+**एतां** this; **विभूतिं** sovereignty; **योगं** yoga; **च** and; **मम** of me; **यः** who; **वेत्ति** knows; **तत्त्वतः** by essence; **सः** he; **अविकं**-
+
+**पेन = न विकम्पते इति तेन** not, shakes, thus, by it; **योगेन** yoga; **युज्यते** is balanced; **न** not; **अत्र** here; **संशयः** doubt.
 </details>

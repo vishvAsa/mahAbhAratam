@@ -35,9 +35,41 @@ title = "24 अहं हि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am the enjoyer, and the Lord also, of all sacrifices. But they do not know Me in truth; therefore they fall down.
+
+That very thing is being explained: I am etc. I am the enjoyer of all sacrifices in the form of those respective deities, and I Myself am the Lord also of all sacrifices, i.e., the bestower of their fruit. They do not know Me, who am of this nature, in truth, truly. Therefore they fall down, i.e., are reborn.—The verb should be ātmanepadi.—But those who see Me, the Inner Ruler, in all the gods and worship Me, do not come back.
 </details>
 
 <details><summary>Telang</summary>
 
 For I am the enjoyer as well as the lord of all sacrifices. But they know me not truly, therefore do they fall.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+For I alone am the Enjoyer, and Lord of all Yajnas; but because they do not know Me in reality, they return, (to the mortal world).
+
+> *Note:* They return—by worshipping other gods they attain no doubt to the spheres of their sacrifice, but after the exhaustion of this merit, they fall from those spheres and return to the mortal world.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(9.24–25)*
+
+But to those blessed ones who worship Me,  
+Turning not otherwhere, with minds set fast,  
+I bring assurance of full bliss beyond.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I am indeed the enjoyer of all sacrifices and
+
+also the Lord, but they know Me not in Essence, and hence they fall. (24)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+I am indeed the enjoyer of all sacrifices, and also the Lord, but they know Me not in Essence, and hence they fall. (24)
+
+**अहं** I; **हि** indeed; **सर्वयज्ञानाम् = सर्वेषाम् यज्ञानाम्** of all, (of) sacrifices; **भोक्ता** the enjoyer; **च** and; **प्रभुः** lord; **एव** even; **च** and; **न** not; **तु** indeed; **मां** me; **अभिजानंति** know; **तत्त्वेन** by essence; **अतः** hence; **च्यवंति** fall; **ते** they.
 </details>

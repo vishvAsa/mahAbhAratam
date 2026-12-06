@@ -35,9 +35,37 @@ title = "14 सर्वमेतदृतम् मन्ये"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 All this and what (else) You say unto me, O Keshava, I regard as true; O Lord, verily, neither the gods nor the demons know Your manifestations.
+
+Therefore my misgivings about Your powers are now gone. That is being stated: All this etc., All this, that You are the supreme Brahman, etc., I regard as true. And what You say unto me, viz., ‘Even the gods do not know My birth’, etc., (verse 2), I also regard as true indeed. This is being said: Verily, the gods, etc. O Lord, neither the gods know that these manifestations of Yours are for favouring them, nor do the demons know that they are for their punishment.
 </details>
 
 <details><summary>Telang</summary>
 
 And so, too, you tell me yourself, O Kesava! I believe all this that you tell me (to be) true; for, O lord! neither the gods nor demons understand your manifestation.
+</details>
+
+<details><summary>Ganguli</summary>
+
+All this that thou tellest me, O Kesava, I regard as true since, O Holy One, neither the gods nor the Danavas understand thy manifestation.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I regard all this that Thou sayest to me as true, O Keshava. Verily, O Bhagavân, neither the Devas nor the Dânavas know Thy manifestation.
+
+> *Note:* Bhagavân—is he in whom ever exist in their fulness, all powers, all Dharma, all glory, all success, all renunciation and all freedom. Also he that knows the origin and dissolution and the future of all beings, as well as knowledge and ignorance, is called Bhagavân.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+All this I believe true that Thou sayest to me, O Keshava. Thy manifestation, O Blessed Lord, neither Shining Ones nor Dânavas[^223] compre-hend. (14)
+
+[^223]: "* Demigods, in the Greek sense."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+All this I believe true that Thou sayest to me, O Keshava. Thy manifestation, O Blessed Lord, neither Shining Ones nor Dânavas comprehend. (14)
+
+**सर्वम्** all; **एतत्** this; **ऋतं** true; **मन्ये** (I) think; **यत्**which **मां** to me; **वदसि** thou sayest; **केशव** O Keshava; **न** not; **हि** indeed; **ते** thy; **भगवन्** O blessed Lord; **व्यक्तिं** manifestation; **विदुः** know; **देवाः** Gods; **न** not; **दानवाः** Dânavas.
 </details>

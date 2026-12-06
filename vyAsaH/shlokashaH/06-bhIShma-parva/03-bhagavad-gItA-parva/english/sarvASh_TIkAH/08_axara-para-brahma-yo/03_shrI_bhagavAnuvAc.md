@@ -2,6 +2,11 @@
 title = "03 श्री भगवानुवाच"
 +++
 
+<details><summary>आदिदेवानन्दः</summary>
+
+8.3 The Lord said: The brahman is the Akṣara or the supreme and imperishable self. Nature (Svabhāva) is spoken as that which dwells with the self. Karma is that creative force which produces the origination of material beings.
+</details>
+
 <details><summary>गम्भीरानन्दः</summary>
 
 8.3 The Blessed Lord said The Immutable is the supreme Brahman; self-hood is said to the entity present in the individual plane. By action is meant the offerings which bring about the origin of the existence of things.
@@ -30,9 +35,45 @@ title = "03 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The highest imperishable principle is Brahman, Its existence as the embodied soul is called Adhyātma, and the offering (into the sacrificial fire) which causes the origin and development of beings is called action.
+
+The Blessed Lord said:
+
+In answer to the questions, according to their order, the Blessed Lord said in the three verses beginning with: The highest etc. That which does not decay, which is constant, is the imperishable. The imperishable principle that is the highest, the primal cause of the universe, is Brahman. For the Scripture says: "O Gārgi, the knowers of Brahman say, this immutable Brahman is that" (Brih. 3. 8. 8.). Its, Brahman's own coming into being in part as the individual soul, is called Swabhāva. The same principle existing as the experiencer presiding over the body, is called, i.e., designated by the word, Adhyātma. Origin, birth, of viviparous and other beings, and their development, evolution in a higher form, in the order stated in the text: "The oblations offered in the fire reaches the sun in full, from the sun results rain, from rain (results) food and from it beings" (Manu 3. 76). That offering, or sacrifice consisting in the putting of things into the fire for some deity, which causes the above origin and development (of beings) is called action. This offering includes by implication all (ritualistic) action.
 </details>
 
 <details><summary>Telang</summary>
 
 The Deity said: The Brahman is the supreme, the indestructible. Its manifestation (as an individual self) is called the Adhyâtma. The offering (of an oblation to any divinity), which is the cause of the production and development of all things, is named action. The Adhibhûta is all perishable things.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Adhyatma is said to be its own manifestation.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: The Imperishable is the Supreme Brahman. Its dwelling in each individual body is called Adhyâtma; the offering in sacrifice which causes the genesis and support of beings, is called Karma.
+
+> *Note:* Offering in sacrifice—includes here all virtuous works.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+The indestructible, the supreme is the ETER-NAL[^176]His essential nature is called SELF-know- ledge[^171]the emanation that causes the birth of beings is named Action[^178] (3)
+
+[^176]: "* Brahman"
+
+[^178]: "Karma."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+The indestructible, the supreme, is the ETERNAL; His essential nature is called SELF-knowledge; the emanation that causes the birth of beings is named Action;(3)
+
+**अक्षरं** undecaying; **ब्रह्म** Brahman; **परमं** supreme; **स्वभावः** own being (His nature); **अध्यात्मं** Adhyâtma; **उच्यते** is called; **भूतभावोद्भवकरः=भूतानाम् भावस्य उद्धवं करोति इति सः** of beings, of the nature the birth, makes, thus, that; **विसर्गः** emanation; **कर्मसंज्ञितः=कर्म संज्ञा यस्य सः** action, name, whose, that.
 </details>

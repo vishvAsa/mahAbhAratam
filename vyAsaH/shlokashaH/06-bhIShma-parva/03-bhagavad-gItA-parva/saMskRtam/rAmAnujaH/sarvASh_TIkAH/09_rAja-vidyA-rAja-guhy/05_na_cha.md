@@ -159,4 +159,55 @@ He gives an illustration to show how all beings depend on His will for their bei
 <details><summary>Govindacharya</summary>
 
 'Behold My Divine Power that while beings are not upheld by Me, I am yet the Upholder of all beings; and yet am I not seated in them. By my will I hold all.'
+
+All this Kosmos constituted of Sentient and Insentient creatures, is permeated by Me.
+
+By My subtle Form,=insensible or indiscernible (avyakta) Form. This means: 'My nature as the unrevealed presence, as the internal (hidden) Ruler (antaryāmin).' In spirit, thus, I pervade. I do so in My relation to the Universe as the Sovereign Lord (Ṣeshi),[^gov_9_5_1] and for sustaining and ordering it, as declared in the Śruti—(Antaryāmi-Brāhmaṇa):— '(He) Who sits in earth,......, Whom earth knows not,'[^gov_9_5_2] (He) Who sits in ātmā,......, Whom ātmā knows not'[^gov_9_5_3], etc, in which the pervasive character of the indwelling Deity in all sentient and insentient things, unseen by them, is evident.
+
+[^gov_9_5_1]: Vide, note 3, p: 261. The word Seshi is also rendered as Appro-
+
+[^gov_9_5_2]: Bṛi: Up: V-7-3 (Yaḥ prithivyām tishṭnam etc).
+
+[^gov_9_5_3]: Bṛi: Upº: 4-7-22, Kāṇvapāṭhaṣ (Ya ātmani tishṭhan etc).
+
+Hence all existences have their Rest in Me, in My aspect as the Internal Ruler. That I am the Internal Ruler, is expressed in the same Antaryāmi-Brāhmaṇa* thus:—
+
+'(He) to whom earth is body, Who, in the interior of earth, rules'[^gov_9_5_4]
+
+[^gov_9_5_4]: Bṛi: Upº: V-7-3, (Yasya prithivī śarīram etc).
+
+'(He), to Whom ātma is body, Who, in the interior of ātmā, rules.'[^gov_9_5_5]
+
+[^gov_9_5_5]: Bṛi: Upº: V-7-22 (Yasy-ātmā arīram etc.)
+
+By saying 'body' and 'Ruler', the subjection of all things to His rule, and all things deriving their existence from Him is established. Hence He is also the Sovereign Lord and Master (Ṣeshī).[^gov_9_5_6]
+
+[^gov_9_5_6]: priator and Disposer. The sense conveyed by the Ṣesha-ṣeshī relation is as in Cor: 5-15: 'they which live should not live unto themselves, but unto Him. * Bṛi Upº: V-7, goes by the name of Antaryāmi-Brāhmaṇa.
+
+'But I do not rest in them'. = As for Me, I do not derive support from them; meaning that I do not in any way owe to them My own Being.
+
+Beings are not upheld by Me.' This means that I am no held by them in the manner that a vessel upholds water, but that I support all existence by My will.
+
+Just fancy this wonderful Divine mode of Mine (yogam aiśvaram). The wonder or Divine Power is that my way is so unique and singular, and that it does not find comparison elsewhere.
+
+What is this yoga (wonderful Mode or Power)?
+
+'I am the Upholder of all beings, and yet I am not seated in them. By My will I hold all':—
+
+I am the Supporter of all beings (bhūta-bhṛit)[^gov_9_5_7] and I derive no kind of benefit from them.
+
+[^gov_9_5_7]: The 6th name of God. Cp: Taittirīya: Nārāyaṇaṁ: I-2; Kaushitaki Upº: III-9.
+
+Mam-ātma = My mind = My will. My abundance of will (manomayaḥ) alone is the Cause of existence, the Prop of existences, and What establishes an order for existences (Bhūta-bhāvanaḥ).[^gov_9_5_8]
+
+[^gov_9_5_8]: The 9th name of God = The Bearer, Nourisher, and Giver of all good things.
+
+An illustration is now given to show how all things depend on My will for their being and moving:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Yet, all these beings do not abide in Me (I do not hold all these beings, like a pot or a vessel, holding some water inside. All Souls have a certain degree of freedom - Free-Will). Look at the power of My Divine Yoga (the wonderful Divine Power that is Unique to Him, Bhagavaan Sri-Krishna), and see that I am the support (upholder) of all beings, and yet, I am not in those beings and My Will alone supports their entire existence.
+
+(The Divine Yoga Power of the Supreme Lord Sri-Krishna is manifested as His Divine modes, very Unique to Him only, like His Power to uphold all beings and yet not being in them and His Will sustains all beings and Himself not getting anything from them).
 </details>

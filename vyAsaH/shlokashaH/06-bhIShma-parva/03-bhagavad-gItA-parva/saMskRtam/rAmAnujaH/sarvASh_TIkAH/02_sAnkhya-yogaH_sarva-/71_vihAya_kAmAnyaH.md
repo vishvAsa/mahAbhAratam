@@ -51,6 +51,8 @@ The person, who wants peace must abandon all sense-objects such as sound, touch 
 <details><summary>Govindacharya</summary>
 
 'Whichsoever person, abandoning all desires, is free from longing; who is void of 'my-ness' and 'I-ness', well attains to peace.'
+
+Kāmas=desires, or those things that are wished to be enjoyed, sound etc. Whichsoever person resigns these, and is free of craving therefor, and is free of 'my-ness' (nir-mamāḥ) therein, and free of 'I-ness' (nir-ahaṅkāraḥ), i. e., free of mistaking the un-ātmic body for ātmā, he sees ātmā, and attains peace.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -148,4 +150,11 @@ abandoning or getting rid of the experience of the sense objects such
 as शब्द etc.  
 
 Page 30 of 33
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Only that person will attain peace, who gives up all desires (for material pleasures arising out of sense-gratification), and has no longing for any possessions and renounced the sense of I and mine (a true Mahaathma).
+
+(The mistaken notion that the body is the Soul, is the root cause of all misery. The body which has birth, growth and death, can never be identified as Soul, which has no birth, no growth and no death. The body is perishable, whereas the Soul is Eternal. The body can be that of a god, a human being, an animal or a tree, whereas the Soul has NO such distinctions in what-so-ever body the Soul is).
 </details>

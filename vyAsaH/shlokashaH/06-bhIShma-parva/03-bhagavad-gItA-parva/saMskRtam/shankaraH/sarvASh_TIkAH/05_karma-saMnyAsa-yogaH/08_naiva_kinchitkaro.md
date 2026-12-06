@@ -165,4 +165,15 @@ Indeed, one who proceeds to drink water in a mirage thinking that water is there
 <details><summary>Mahadeva Sastri</summary>
 
 ‘I do nothing at all’; thus should the truth-knower think, steadfast,—though seeing, hearing, touching, smelling, eating, going, sleeping, breathing, speaking, letting go, seizing, opening and closing the eyes,—remembering that the senses move among sense-objects,
+
+Neither does he really do anything. Wherefore,
+
+The truth-knower is he who knows the true nature of the Self, who sees the Supreme Reality.—When and how should he think so, ever intent on the truth?—The answer is given thus: ‘though seeing, &c.’
+
+The duty of the man who, thus knowing the truth and thinking rightly, sees only inaction in actions—in all the movements of the body and the senses—consists in renouncing all actions; for, he sees the absence of action. The man, for instance, who thinks of quenching his thirst in a mirage, mistaking it for water, will not, even after knowing that it is no water, resort to the same place for the purpose of quenching his thirst.
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+नैव किंचिदिति । तत्त्ववित् तत्त्वं वास्तव रूपं वेत्ति जानातीति तत्त्ववित् युक्तः आदौ कर्मयोगेन युक्तः पश्चात् अंतःकरणशुद्धिद्वारा तत्त्वविद्भूत्वा इति मन्येत । इतीति किम् । अहं किंचित् किमपि नैव करोमि किं कुर्वन् चक्षुरिंद्रियेण पश्यन् पश्यतीति पश्यन् श्रोत्रेंद्रियेण शृण्वन् शृणोतीति शृण्वन् त्वगिंद्रियेण स्पृशन् स्पृशतीति स्पृशन् घ्राणेंद्रियेण जिघ्रन् जिघ्रति अवघ्राणं करोतीति जिघ्रन् रसनेंद्रियेण अश्नन् अश्नाति भक्षयतीति अश्नन् चरणेंद्रियेण गच्छन् गच्छतीति गच्छन् बुद्धिगुणेन स्वपन् स्वपति निद्रां करोतीति स्वपन् प्राणवायुना श्वसन् श्वसतीति श्वसन् ।
 </details>

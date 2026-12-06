@@ -35,9 +35,39 @@ title = "13 समङ् कायशिरोग्रीवम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Holding the trunk, head and neck erect and steady, becoming firm, fixing the gaze on the tip of his nose and not looking around, tranquil in mind, fearless, practising continence, controlling the mind, intent on Me, he should sit absorbed having Me as the supreme goal.
+
+The pose of the body etc. that is helpful to concentration of the mind is being described in the two verses beginning with: Holding etc. By ‘body’ is meant the trunk. Holding the trunk, neck and head, i.e., (the upper part of the body) from the Mulādhāra or sacral plexus to the head, erect, not bent, and steady, motionless, becoming firm, resolute, fixing the gaze on the tip of the nose, i.e., keeping the eyes half open, and not looking around—this is to be construed with ‘he should sit’ in the next verse (13).
+
+Tranquil etc. He whose self or mind is tranquil, whose fear is gone, observing the vow of Brahmacharya, i.e., practising continence, controlling, withdrawing, the mind, whose mind is intent on Me alone and to whom I am the supreme Goal—being thus absorbed, he should sit, remain (14).
 </details>
 
 <details><summary>Telang</summary>
 
 Holding his body, head, and neck even and unmoved, (remaining) steady, looking at the tip of his own nose, and not looking about in (all) directions, with a tranquil self, devoid of fear, and adhering to the rules of Brahmakârins, he should restrain his mind, and (concentrate it) on me, and sit down engaged in devotion, regarding me as his final goal.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(6.13–14)*
+
+Holding body, head, and neck even, unmoved and steady, and casting his glance on the tip of his nose, and without looking about in any of the different directions, with mind in tranquillity, freed from fear, observant of the practices of Brahmacharins, restraining the mind, with heart fixed on me, the devotee should sit down, regarding me as the object of his attainment.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Let him firmly hold his body, head and neck erect and still, (with the eye-balls fixed, as if) gazing at the tip of his nose, and not looking around.
+
+> *Note:* Gazing at the tip of his nose,—could not be-literally meant here, because then the mind would be fixed only there, and not on the Self: when the eyes are half-closed in meditation, and the eye-balls are still, the gaze is directed, as it were, on the tip of the nose.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Holding the body, head and neck erect, im-movably steady, looking fixedly at the point of the nose, with unseeing gaze,(13)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Holding the body, head and neck erect, immovably steady, looking fixedly at the point of the nose, with unseeing gaze,(13)
+
+**समं** straight; **कायशिरोग्रीवं=कायः च शिरः च ग्रीवा च** body, and, head, and, neck, and; **धारयन्** holding; **अचलं** immovable; **स्थिरः** steady; **संप्रेक्ष्य** looking at; **नासिकाग्रं=नासिकायाः अग्रं**of the nose, forepart; **स्वं** (his) own; **दिशः** the quarters; **च** and; **अनवलोकयम्** not seeing.
 </details>

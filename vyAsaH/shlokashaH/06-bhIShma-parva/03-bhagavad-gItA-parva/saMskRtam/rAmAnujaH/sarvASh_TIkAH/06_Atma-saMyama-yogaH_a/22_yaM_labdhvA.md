@@ -115,3 +115,10 @@ where one is not moved even by 'the heaviest sorrow' caused by any berevaement l
 
 'That, which gained, no other is considered a footnote{Śrī Bhāgavata, III-24-44, gives another illustration: 'Praṣāntormir iva udadhiḥ; meaning: like the ocean with its waves subsided.} higher gain; that, wherein harboured, no affliction, ever so heavy, can agitate one;'
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A Yogi, having gained a firm hold on Yoga, feels that there is no better thing to aspire for and to be gained. Being well established in Yoga, a Yogi is not disturbed (shaken to abandon that Yoga) by any sorrow, however worst that sorrow may be.
+
+(A Yogi is one who is immune to all dualities, like – happiness-distress, pain-pleasure, hot-cold, honor-dishonor etc…, and accepts them as fleeting experiences that one has to live with. In fact, many Mahaathma-s like Kunthi-dhevi, Vidhura etc..,, welcomed the difficulties, as they feel that through these difficulties, they got closer and closer to Bhagavaan Sri-Krishna, remembering Him more and more as the sorrows escalate).
+</details>

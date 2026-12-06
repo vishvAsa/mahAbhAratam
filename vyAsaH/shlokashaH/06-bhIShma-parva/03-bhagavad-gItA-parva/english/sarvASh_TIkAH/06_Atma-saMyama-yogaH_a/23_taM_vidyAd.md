@@ -36,3 +36,17 @@ title = "23 तं विद्याद्"
 
 That devotion should be practised with steadiness and with an undesponding heart.
 </details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That should be known by the name of yoga, this disconnection from the union with pain. This yoga must be clung to with a firm conviction and with undesponding mind[^137].(23)
+
+[^137]: "chetah"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That should be known by the name of yoga, this disconnection from the union with pain. This yoga must be clung to with a firm conviction and with undesponding mind.(23)
+
+** तं** that; **विद्यात्** let (him) know; **दुःखसंयोगवियोगं=दुःखैः संयोगेन वियोगं** with pains,with (from) conjunction, (the) disjunction; **योगसंज्ञितम्** yoga-named; **निश्चयेन** surely; **योक्तव्यः** should be practised; **योगः** yoga; **अनिर्विण्णचेतसा=न निर्विण्णं चेतः यस्य तेन** not despondent, mind, whose, by him;
+</details>

@@ -35,9 +35,28 @@ title = "16 अनेकचित्तविभ्रान्ता"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Perplexed by many a fancy, entangled in the net of delusion, and addicted to the gratification of desires, they fall into foul hell.
+
+Listen what such people attain to: Perplexed etc. Perplexed, distracted, by many a fancy, lit., by a mind entertaining many fancies; entangled thereby in the net of delusion, even as fish are fettered by a net made of strings; thus addicted to, engrossed in, the gratification of desires, they fall in to foul loathsome, hell.
 </details>
 
 <details><summary>Telang</summary>
 
 Thus deluded by ignorance, tossed about by numerous thoughts, surrounded by the net of delusion, and attached to the enjoyment of objects of desire, they fall down into impure hell.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Bewildered by many a fancy, covered by the meshes of delusion, addicted to the gratification of lust, they fall down into a foul hell.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Bewildered by numerous thoughts, enmeshed in the web of delusion, addicted to the gratification of desire, they fall downwards into a foul hell. (16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Bewildered by numerous thoughts, enmeshed in the web of delusion, addicted to the gratification of desire, they fall downwards into a foul hell. (16)
+
+**अनेकचित्तविभ्रांताः = अनेकैः चित्तैः विभ्रांताः** (by) various, by thoughts, bewildered; **मोहजालसमावृताः = मोहस्य जालेन समावृताः** of delusion, by the net, covered; **प्रसक्ताः** attached **कामभोगेषु = कामस्य भोगेषु** of desire, in the enjoyments; **पतंति** fall; **नरके** into hell; **अशुचौ** impure.
 </details>

@@ -58,6 +58,20 @@ Thus, so far the vision of the self, which has been expounded in the teaching of
 <details><summary>Govindacharya</summary>
 
 'The yogī ranks higher than the tapasvis, higher yet than the jñānīs; higher is he than the karmis. Hence, Arjuna! become thou the yogī.'
+
+As Yoga (or The Path) leads to the highest aspiration of man, it is greater than what is attainable by the austere[^gov_6_46_1] and ascetic mode of life (tapas); greater than what is attainable by various kinds of knowledge inferior to ātma-knowledge, (this is the jñāni meant here); greater even than what is attainable by performers of Aśvamedha[^gov_6_46_2] and other Veda-writ ritualistic ceremonies (the karmīs).
+
+[^gov_6_46_1]: Vedāntāchārya says in his Tātparya-chandrika: 'Santi hi tat tad-yoga-śāstrokt āni aupa-nishad-oktāni cha, devatāntara chandra-sūryādi-graha praṇ-en-driya-visha-yāṇi jñānāni. Knowledge such as attaining psychic powers, or getting a knowledge of planets, the Sun, vital energy ect.
+
+[^gov_6_46_2]: Lit: horse-sacrifices, a ceremony emblematic of the immolation of a horse, by a king ambitious of universal empire. See Yajur-Veda, 22nd to 25th Chapters. They are not real sacrifices, but emblematic ceremonies. After certain prayers have been recited, the victims are let loose without injury. If the animals are actually immolated, they are in turn said to wreak their vengeance on the Sacrificer. Vide, Bhāgavata: IV-28-26: 'I am yajña-paśavoz nena saṃjñaptā ye 2 dayāḷunā, kuṭhāraiṣ chicchiduḥ kruddhāḥ smaranto 2 mīvam asya yat.'
+
+Hence the yogī is superior to the tapasvīs, to the jñānīs and to the karmīs.
+
+Thou, Arjuna!, become, therefore, this (kind of) yogī.
+
+So far, thus, the subject relating to (or how to acquire) ātma-intuition (or ātma-knowledge) as preliminary to the Higher knowledge (Para-vidyā = God-intuition, or God-wisdom or Theosophy) propounded by Prajāpati in the (Upanishad) passages, (Chh: Up. VIII-7, et seq:)[^gov_6_46_3], has been discoursed upon. This verse is a eulogy on this Higher Theosophy.
+
+[^gov_6_46_3]: The reader is referred to Rāmānuja's Proem to Lec: III and the Table of Vidyās appended at end of Lec: III.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -213,4 +227,9 @@ compared to the आत्मज्ञान which is attained by Yoga taught her
 अधिको योगी; तस्माद् योगी भव अर्जुन – Krishna is instructing Arjuna to  
 
 become a Yogi for that reason only.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A Yogi (engaged in Self-Realization and God-Realization) is superior to those who practice austerities, superior to those who possess scriptural knowledge (Jnaana) and also superior to those who follow the Karma-Kaanda (rituals to fulfill various desires - ASvameDha-Yajna, Puthra-KaameshTi, etc…,). Therefore, O Arjuna! Become a Yogi.
 </details>

@@ -82,7 +82,29 @@ I shall tell you briefly My essential nature which is beyond all description and
 
 <details><summary>Govindacharya</summary>
 
-That Way will I now briefly declare to thee, which the Veda-wise declare as that of Aksharafootnote{‘Sāhovācha-itad vai tad Aksharam Gārgi! brāhmaṇā abhivadanty-asthūlam anaṇv-ahrasvam &c.,} (imperishable); which, the desire-weaned Yatis enter; which to tread, aspirants lead the life of Brahma-charya.footnote{Chastity or continence. See Note 2, p. 256. Those who would find their soul, should strictly lead an ascetic life. Unless vital energies are conserved and re-absorbed into the system, Self-illumination is not easily accomplished. Even the atomic philosopher Democritus did not approve of a man’s marrying and getting children. He used to say also, that the pleasure of love was a slight}
+That Way will I now briefly declare to thee, which the Veda-wise declare as that of Akshara[^gov_v_8_11_1] (imperishable); which, the desire-weaned Yatis enter; which to tread, aspirants lead the life of Brahma-charya.[^gov_v_8_11_2]
+
+[^gov_v_8_11_1]: ‘Sāhovācha-itad vai tad Aksharam Gārgi! brāhmaṇā abhivadanty-asthūlam anaṇv-ahrasvam &c.,
+
+[^gov_v_8_11_2]: Chastity or continence. See Note 2, p. 256. Those who would find their soul, should strictly lead an ascetic life. Unless vital energies are conserved and re-absorbed into the system, Self-illumination is not easily accomplished. Even the atomic philosopher Democritus did not approve of a man’s marrying and getting children. He used to say also, that the pleasure of love was a slight
+
+That other Path, the Path which is for those who would find their soul, and secure isolation (Kaivalya-moksha), I will briefly explain.
+
+That Path is the Path of Akshara, or the imperishable, described as:—
+
+‘Not gross etc.’ (Bṛ: Up. V-8-8)[^gov_8_11_1], by the versed in the Vedas.
+
+[^gov_8_11_1]: ‘Sāhovācha-itad vai tad Aksharam Gārgi! brāhmaṇā abhivadanty-asthūlam anaṇv-ahrasvam &c.,
+
+It is that, which the Yatis (or renouncers of the world, attempt to enter.
+
+It is that, hungering for which, men keep the vow of Brahma-charya.[^gov_8_11_2]
+
+[^gov_8_11_2]: Chastity or continence. See Note 2, p. 256. Those who would find their soul, should strictly lead an ascetic life. Unless vital energies are conserved and re-absorbed into the system, Self-illumination is not easily accomplished. Even the atomic philosopher Democritus did not approve of a man’s marrying and getting children. He used to say also, that the pleasure of love was a slight
+
+Padam=Path or Way, or that by which one mentally proceeds and gains his object. Padyate=gamyate, or that which is followed, or the method adopted by the mind.
+
+The import is this: 'I give thee a short description of the method by which, the soul-seeker (kaivaly-ārthī) has to meditate on Me to achieve the end he has in view, viz., the meditating on Me in the aspect of the Akshara (the Imperishable etc., as described in the Bṛihad-āraṇyak-Upanishad, V-8-8 to 11).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -329,4 +351,11 @@ And the meditation of Paramatman as अक्षरस्वरूपि is told
 अक्षरस्वरूपजीवात्म.  
 
 Slokas Slokas 8.12
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I (Bhagavaan Sri-Krishna) will tell you (Arjuna), very briefly, about that Supreme goal called Parama-Padham. That Parama-Padham is also called the Imperishable by those who know the Vedha-s (Akshara-Vidhya). Also, all the ascetics desire to reach only that Parama-Padham, by practicing strict vows of sense-control (Brahmacharya).
+
+(That which is attained by the mind as the goal is known as Padha, and since Sri-VaikunTam is the Highest Goal that can be attained, it is called Parama-Padham. All the Vedhaanthic Texts in the Upanishaths talk about that Supreme goal to be attained. SaraNaagathi guarantees that Parama-Padham at the end of this life itself, to one and all, irrespective of in which family a person is born, for all men and women and no questions asked about our past actions – both positive and negative – puNya-paapa-s).
 </details>

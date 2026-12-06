@@ -35,9 +35,41 @@ title = "04 बुद्धिर्ज्ञानमसम्मोहः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Discrimination, knowledge, nondelusion, forgiveness, truthfulness, selfcontrol, tranquillity, happiness, misery, existence, non-existence, fear and also fearlessness, non-injury, equanimity, contentment, austerity, charity, fame, ill-fame—these different dispositions of beings are indeed born of Me.
+
+His being the great Lord of all beings is made clear in the three verses beginning with: Discrimination, etc. Discrimination, the skill to differentiate the essential from the worthless; knowledge, about the Self; non-delusion, absence of bewilderment; forgiveness, forbearance; truthfulness, veracity; self-control (Dama), control of the external sense-organs; tranquillity (Shama), control of the internal organ (mind); happiness, the sensation of what is agreeable; misery, its opposite; fear, dread; fearlessness, its opposite; existence, coming into being; non-existence, its opposite. This verse is to be construed with the words 'are indeed born of Me,' in the next verse (4).
+
+Further: Non-injury, etc., non-injury, refraining from causing pain to others; equanimity, absence of attachment, aversion, etc.; contentment, satisfaction with what comes by destiny; austerity, of the body, etc., to be described later on; charity, giving away of wealth, etc., earned by honest means to a worthy person; fame, reputation; ill-fame, obloquy. These different dispositions of beings, viz., discrimination, knowledge, etc., and their opposites, viz., non-discrimination, etc., are indeed born of Me (5).
 </details>
 
 <details><summary>Telang</summary>
 
 Intelligence, knowledge, freedom from delusion, forgiveness, truth, restraint of the senses, tranquillity, pleasure, pain, birth, death, fear, and also security, harmlessness, equability, contentment, penance, (making) gifts, glory, disgrace, all these different tempers of living beings are from me alone.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(10.4–5)*
+
+Intelligence, knowledge, the absence of delusion, forgiveness, truth, self-restraint, and tranquillity, pleasure, pain, birth, death, fear, and also security, abstention from harm, evenness of mind, contentment, ascetic austerities, gift, fame, infamy, these several attributes of creatures arise from me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+*(10.4–5)*
+
+Intellect, knowledge, non-delusion, forbearance, truth, restraint of the external senses, calmness of heart, happiness, misery, birth, death, fear, as well as fearlessness, non-injury, evenness, contentment, austerity, benevolence, good name, (as well as) ill-fame;—(these) different kinds of qualities of beings arise from Me alone.
+
+> *Note:* Arise &c.—according to their respective Karma.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Reason,\*[^99] wisdom, non-illusion, forgiveness, truth, self-restraint, calmness, pleasure, pain, existence, non-existence, fear, and also courage (4)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Reason, wisdom, non-illusion, forgiveness, truth, self-restraint, calmness, pleasure, pain, existence, non-existence, fear, and also courage, (4)
+
+**बुद्धिः** reason; **ज्ञानम्** wisdom; **असंमोहः** non-illusion; **क्षमा** forgiveness; **सत्यं** truth; **दमः** self-restraint; **शमः** calmness; **सुखं** pleasure; **दुःखं** pain; **भवः**existence; **अ-भावः** non-existence; **भयं** fear; **च** and; **अभयं** fearlessness; **एव** even; **च** and;
 </details>

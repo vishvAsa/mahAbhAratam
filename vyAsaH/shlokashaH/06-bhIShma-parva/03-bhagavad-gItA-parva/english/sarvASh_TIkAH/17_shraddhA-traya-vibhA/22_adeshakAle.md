@@ -35,9 +35,45 @@ title = "22 अदेशकाले"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The gift that is given at the wrong place and time and to unworthy persons, without regard and disdainfully, is said to be Tāmasika.
+
+The Tāmasika gift is being stated: The gift etc. The gift that is given at the wrong, unholy, place, at the wrong time, during defilement, and to unworthy persons, such as rogues, (and vulgar) actors and dancers; or even where the conditions regarding the proper time, place and person are fulfilled, which is given without regard, without hospitable reception like washing the feet, or disdainfully, contemptuously—such a gift is said to be Tāmasika.
 </details>
 
 <details><summary>Telang</summary>
 
 And that gift, is described as dark, which is given to unfit persons, at an unfit place and time, without respect, and with contempt.
+</details>
+
+<details><summary>Ganguli</summary>
+
+In an unfit place and at an unfit time, the gift that is made to an unworthy object, without respect, and with contempt, is said to be of the quality of darkness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The gift that is given at the wrong place or time, to unworthy persons, without regard or with disdain, that is declared to be Tâmasika.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(17.22–28)*
+
+The gift churlishly flung, at evil time,  
+In wrongful place, to base recipient,  
+Made in disdain or harsh unkindliness,  
+Is gift of Tamas, dark; it doth not bless!
+
+*HERE ENDETH CHAPTER XVII OF THE BHAGAVAD-GITA, Entitled "Sraddhatrayavibhagayog," Or "The Book of Religion by the Threefold Kinds of Faith."*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That alms given at unfit place and time, and to unworthy persons, disrespectfully and contemptuously, that is declared of darkness.(22)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That alms given at unfit place and time, and to unworthy persons, disrespectfully and contemptuously, that is declared of darkness.(22)
+
+**अदेशकाले = न देशे काले च** not, in right place, and, in (right) time, and; **यत्** that; **दानं** gift; **अपात्रेभ्यः** to unfit persons; **दीयते** is given; **असत्कृतम्** unhonored; **अवज्ञातं** contemned; **तत्** that; **तामसम्** tâmasic; **उदाहृतम्** is called.
 </details>

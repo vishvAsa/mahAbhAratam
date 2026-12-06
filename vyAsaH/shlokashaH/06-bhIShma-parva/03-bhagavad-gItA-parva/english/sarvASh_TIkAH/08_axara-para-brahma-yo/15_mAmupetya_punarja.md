@@ -2,6 +2,11 @@
 title = "15 मामुपेत्य पुनर्जन्म"
 +++
 
+<details><summary>आदिदेवानन्दः</summary>
+
+8.15 Having attained Me, great souls are never again subject to birth which is transient and the abode of sorrow. They have found the highest perfection.
+</details>
+
 <details><summary>गम्भीरानन्दः</summary>
 
 8.15 As a result of reaching Me, the exalted ones who have attained the highest perfection do not get rirth which is an abode of sorrows and which is impermanent.
@@ -30,9 +35,37 @@ title = "15 मामुपेत्य पुनर्जन्म"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The great-souled ones, having attained Me, have no more birth, which is the abode of misery and non-eternal, for they have attained the highest perfection.
+
+Though You are so easy of attainment, what of that? This is being answered: The great-souled ones, etc. The great-souled ones, described above, i.e., My devotees, having attained Me, have no more birth which is the abode of misery and non-eternal. For they have attained the highest perfection, viz., Liberation itself. Or it may mean: Having attained Me, they do not come to the abode or place of rebirth and misery.
 </details>
 
 <details><summary>Telang</summary>
 
 The high-souled ones, who achieve the highest perfection, attaining to me, do not again come to life, which is transient, a home of woes.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(8.15–16)*
+
+High-souled persons who have achieved the highest perfection, attaining to me, do not incur re-birth which is the abode of sorrow and which is transient, All the worlds, O Arjuna, from the abode of Brahman downwards have to go through a round of births, on attaining to me, however, O son of Kunti, there is no re-birth.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Reaching the highest perfection, and having attained Me, the great-souled ones are no more subject to re-birth—which is the home of pain, and ephemeral.
+
+> *Note:* Ephemeral: non-eternal, of an ever-changing nature.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Having come to Me, these Mabâtmâs come not again to birth, the place of pain, non-eternal ;they have gone to the highest bliss. (१५)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Having come to Me, these Mahâtmâs come not again to birth, the place of pain, non-eternal; they have gone to the highest bliss.(15)
+
+**माम्** to me; **उपेत्य** having come; **पुनः** again; **जन्म** birth; **दुःखालयम्=दुःखानाम् आलयं** of sorrows,the place; **अशाश्वतम्**non-eternal; **न** not; **आप्नुवंति**gain; **महात्मानः** Mahâtmâs; **संसिद्धिं** to perfection; **परमां** (to) highest; **गताः** gone.
 </details>

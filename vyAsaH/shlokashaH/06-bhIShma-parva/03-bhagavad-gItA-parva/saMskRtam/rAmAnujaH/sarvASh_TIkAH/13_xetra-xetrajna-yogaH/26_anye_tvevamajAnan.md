@@ -83,5 +83,22 @@ Now, in order to teach the contemplation on the distinctness of the self conjoin
 
 <details><summary>Govindacharya</summary>
 
-'Whatsoever a thing, mobile or immobile springs up into existence, know that, O Best of Bharatas, (to be) from union of kshetrā-kshetrajña.
+'By Dhyāna-yoga some do mentally perceive the soul in the body; by Sāṅkhya-yoga, others; and by Karma-yoga, others again.'[^gov_v_13_25_1]
+
+[^gov_v_13_25_1]: All the Three Paths are here summarized. As to what Saṅkhya and Yoga mean, read, II-39; III-2; V-4-5 and XVIII-13 (Bh: Gī).
+
+Some, who are perfect in yoga, perceive the soul (ātma) by the mind (ātma) in the body (ātma), by means of Dhyāna-yoga (Bhakti or Path of Love). Others, who are unadvanced in yoga, render the mind fit for yoga by means of Sāṅkhya-yoga = Jñāna-yoga (= Path of Knowledge) and perceive the soul.
+
+Others, who are unfit for Jñāna-yoga, as well as those who are fit but who prefer the easier road, also men of note who have a duty to perform viz; to set an example to others, follow Karma-yoga (= Path of Works) embodying knowledge, and train the mind to be fit for yoga, and perceive the soul.
+
+Others again there are, incompetent to walk the Paths of Karma etc,—leading to soul-vision,—who listen to the teachings of sages, the seers of truth; and then by treading the Paths of Karma etc., contemplate on ātma. These perceive ātma and cross beyond death. Also those who are able only to believe in what they hear from others, get purged of their sins, and are gradually enabled to embark on the several Paths (laid down) viz., Karma-Yoga etc., and thus pass over death. 'Api' = also, signifies the degrees of competency or capacity (that different sets of men have).
+
+Now, in order to discriminatingly understand the matter-bound soul, it is pointed out that whatever comes into being, movable or unmovable, is a product of the union of sentient and insentient substances, chit and achit.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“But some others, who do not know the Karma-Yoga proper (or who are not qualified to practise Karma-Yoga), will offer worship based on what they heard from others (learned people – Jnaani-s). They too, are devoted to what they heard and will also go beyond death - attain Self-Realization.
+
+(worship is another form of meditation on the Self, through the practice of nishkaama-Karma - do all the actions, but with no desire for the fruits of all those actions done).
 </details>

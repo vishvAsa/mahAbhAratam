@@ -55,5 +55,20 @@ The meaning is that the self is the supreme consummation, the supreme end, of kn
 
 <details><summary>Govindacharya</summary>
 
-'Learn from Me in brief, Kaunteya! how the perfection-attained reaches Brahmfootnote{Brahm here means the soul in agreement with that sense intended to be conveyed by the same term according in Stanza 53, following.}, the culminating Goal of Knowledge.'
+'Learn from Me in brief, Kaunteya! how the perfection-attained reaches Brahm[^gov_v_18_50_1], the culminating Goal of Knowledge.'
+
+[^gov_v_18_50_1]: Brahm here means the soul in agreement with that sense intended to be conveyed by the same term according in Stanza 53, following.
+
+The perfection-attained = He who by ceaselessly practising Karma-Yoga has attained to the perfection of dhyāna or devotional contemplation.
+
+Learn from Me briefly how, or by what conduct, such a person reaches Brahm :
+
+Brahm (or soul) is described as that which is the High Goal or Aim of knowledge, or knowledge full of devotion.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Kunthi’s son - Arjuna) Learn briefly from Me (Bhagavaan Sri-Krishna), how a person experiences (attains) the Supreme Lord (Para-Brahma – Bhagavaan Sri-Krishna), who is the Supreme Goal – the consummation of all Knowledge, through perfection in Karma-Yoga.
+
+(Perfection can only be attained in meditation through the diligent practice of Karma-Yoga, every day and every minute, until the last breath. This way, all Souls attain the Super-Soul - Para-Brahma, Bhagavaan Sri-Krishna, Para-Vaasudheva – the Supreme Lord Sriman-Narayana, in Sri-VaikunTam, as soon as all sins are wiped out by Him).
 </details>

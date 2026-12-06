@@ -35,9 +35,35 @@ title = "22 यत्तु"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Whilst that knowledge which is confined to a single product as if it were the whole, which is irrational, not founded upon truth, and trivial, is declared to be Tāmasika.
+
+Tāmasika knowledge is being stated: Whilst etc. Knowledge which is attached to a single product, the body or an image, for instance, as if it were the whole, the all, believing that this much is the Self or the Lord, which is irrational, not based on reason, not founded upon truth, without any support in reality, and therefore petty, trivial, because it concerns very limited things and produces meagre results—knowledge that is of this kind is declared to be Tāmasika.
 </details>
 
 <details><summary>Telang</summary>
 
 And that is described as dark, which clings to one created (thing) only as everything, which is devoid of reason, devoid of real principle, and insignificant.
+</details>
+
+<details><summary>Ganguli</summary>
+
+But that which is attached to (each) single object as if it were the whole, which is without reason, without truth, and mean, that knowledge hath been said to be of the quality of darkness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Whilst that which is confined to one single effect as if it were the whole, without reason, without foundation in truth, and trivial,—that is declared to be Tâmasika.
+
+> *Note:* One single effect: such as the body,—thinking it to be the Self.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+While that which clingeth to each one thing as if it were the whole, without reason, without grasping the reality, narrow, that is declared to be dark.(22)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+While that which clingeth to each one thing as if it were the whole, without reason, without grasping the reality, narrow, that is declared to be dark. (22)
+
+**यत्** which; **तु** indeed;**कृत्स्नवत्** like the whole;**एकस्मिन्** in one; **कार्ये** in action; **सक्तं** attached;**अहैतुकं** without cause; **अतत्त्वार्थवत्** without essential significance; **अल्पं** small; **च** and; **तत्** that; **तामसं** tâmasic; **उदाहृतम्** is called.
 </details>

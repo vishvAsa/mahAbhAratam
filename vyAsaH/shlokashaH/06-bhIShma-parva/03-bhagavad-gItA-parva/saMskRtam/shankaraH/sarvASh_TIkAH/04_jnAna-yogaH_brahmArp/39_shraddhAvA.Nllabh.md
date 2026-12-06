@@ -254,6 +254,12 @@ That Liberation soon follows from full Knowledge is a fact well ascertained from
 <details><summary>Mahadeva Sastri</summary>
 
 He obtains wisdom who is full of faith, who is devoted to it, and who has subdued the senses. Having obtained wisdom, he ere long attains to the Supreme Peace.
+
+The surest means of acquiring wisdom is taught as follows:
+
+A man full of faith obtains wisdom. But he may be slow; whence it is enjoined that he should ever be intently devoted to the means of obtaining wisdom, such as constant attendance on the Teachers (Gurus)[^ms_4_39_1]. A man of faith and devotion may not have mastery over the senses; whence it is also enjoined that he should withdraw his senses away from their engrossment in objects. Such a man of faith, devotion and self-control is sure to obtain wisdom. Mere external acts (iv. 34), such as long prostration before the Guru, may fail to produce the required effect, since they may be tinged with hypocrisy. But hyprocisy is impossible when a man is full of faith and so on. Whence these are the certain means of acquiring wisdom.—What is the result of this acquisition of wisdom?—The answer follows: Having obtained wisdom, he swiftly attains the Supreme Peace, called Moksha. That the right knowledge quickly leads to moksha is an established truth clearly taught by all śâstras as well as reason.
+
+[^ms_4_39_1]: And listening to their teachings. &c.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -306,4 +312,16 @@ He obtains wisdom who is full of faith, who is devoted to it, and who has subdue
 तद् ब्रह्माहम् इति ज्ञात्वा ब्रह्म संपद्यते ध्रुवम् ॥  
 ’ इत्यादि-श्रुतेः ।  
 अज्ञाश्रद्-दधान-संशयात्मनामिहामुत्रापि सुखाभावं प्रकटयति—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्याख्या—ऽकर्मयोगेन समाधियोगेन च सम्पन्नस्य-- साक्षात् कारोत्पत्तौ अन्तरङ्गं साधनम् उपदिशति-श्रद्धावान् इतीऽत्यानन्दगिरिः । श्रद्धावान् शास्त्राचार्योपदेशे ऽइदम् इत्थमेवऽ इतिप्रमारूपास्तिक्यबुद्धिः श्रद्धा । ऽगुरुवेदान्तवाक्येषु ऽइदमित्यमेवेति प्रमारूपास्तिक्यबुद्धिः श्रद्धेतिमधुसूदनसरस्वती । तद्वान्, श्रद्धालुः । श्रद्धालुत्वेऽपि भवति कश्चिन्मन्दप्रयत्नः, इत्यत आह तत्पर इति । तत्परः ज्ञानलाभोपाये शास्त्रगुरूपासनादौ अभियुक्तः । श्रद्धावान् तत्परोऽपि अजितेन्द्रियो माभूदत आह—संयतेन्द्रिय इति । संयतानि विषयेभ्यो निवर्त्तितानि इन्द्रियाणि यस्य सः (एवंभूतो जिज्ञासुः) ज्ञानं लभते । ऽय एवंभूतः श्रद्धावांस्तत्परः संयतेन्द्रियश्च सोऽवश्यं ज्ञानं लभते । प्रणिपातादिस्तु बाह्योऽनैकान्तिकोऽपि भवति मायावित्वादिसंभवाद् न तु तथा तच्छ्रद्धावत्त्वादौ इत्येकान्ततो ज्ञानलब्ध्युपायः ।ऽ इति भाष्यम् । ज्ञानलाभस्य फलमाह--ज्ञानं लब्ध्वेति । ज्ञानं लब्ध्वा ब्रह्मात्मैक्यसाक्षात्कारं कृत्वा, परां मोक्षाख्यां शान्ति सुखम् अचिरेण क्षिप्रमेव अधिगच्छति । ऽसम्यग्दर्शनात् क्षिप्रं मोक्षो भवतीति सर्वशास्त्रन्यायप्रसिद्धः सुनिश्चितोऽर्थः ॥ऽ इति भाष्यम् । अत्रानन्दगिरिः—ऽशास्त्रशब्देन ऽतमेव विदित्वाऽ ऽज्ञानादेव तु कैवल्यम्ऽ इत्यादि विवक्षितम् । न्यायस्तु ज्ञानादज्ञाननिवृत्तेः रज्ज्वादौ प्रसिद्धत्वाद् आत्मज्ञानादपि निरपेक्षाद् अज्ञानतत्कार्यप्रक्षयलक्षणो मोक्षः स्यादित्येवंलक्षणः ॥ऽ इत्याह ।  
+अवतरणम्—यथोक्तसाधनवान् उपदेशम् अपेक्ष्य अचिरेण ब्रह्म साक्षात्करोति । साक्षात्कृतब्रह्मत्वे अचिरेणैव मोक्षं प्राप्नोतीत्येतस्मिन्नर्थे सर्वशास्त्रन्यायप्रसिद्धे सुनिश्‍चिते संशयो न कर्तव्यः । पापिष्ठो हि संशयः । कथम् ? इत्यत आह—अज्ञेति ।  
+व्याख्या—अज्ञश्च—अज्ञोऽनात्मज्ञः, स च । अश्रद्दधानश्च—गुरुवेदान्तवाक्यार्थे ऽइदम् एवं न भवत्येवऽ इति विपर्ययरूपा नास्तिक्यबुद्धिरश्रद्धा, तद्वान् अश्रद्दधानः स च । संशयात्मा ( च ), अत्रापि चकारोऽध्याहार्यः
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+श्रद्धावानिति । श्रद्धावान् श्रद्धा गुरुशास्त्रादौ विश्वासः विद्यते यस्य सः श्रद्धावान् ज्ञानं लभते प्राप्नोति । कथंभूतः श्रद्धावान् । तत्परः तदेव ज्ञानमेव परं श्रेष्ठपुरुषार्थः यस्य सः तत्परः । पुनः कथंभूतः संयतेंद्रियः । संयतानि विषयेभ्यः पराङ्मुखानि इंद्रियाणि यस्य सः संयतेंद्रियः सः श्रद्धावान् ज्ञानं ज्ञप्तिमात्रं लब्ध्वा तादात्म्यं प्राप्य अचिरेण ज्ञानव्यवधानेन परां चरमां शांतिं अविद्यानिवृत्तिरूपां मुक्तिं अधिगच्छति प्राप्नोति । यथा दीपः स्वोत्पत्तिमात्रेणैव अंधकारनिवृत्तिं करोति साहायं नापेक्षते तथा ज्ञानमपि स्वोत्पत्तिमात्रेणैव अज्ञाननिवृत्तिं करोति न तु कालांतरेण ।
 </details>

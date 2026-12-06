@@ -87,4 +87,19 @@ Thus, after teaching the knowledge of the real nature of the self, Sri Krsna beg
 <details><summary>Govindacharya</summary>
 
 'Making joy and grief equal, (so) gain and loss, victory and defeat, then engage in war. Thus shalt thou incur no sin.'
+
+Thus then, knowing ātmā to be that which is distinct from body, uncontaminated with qualities pertaining to bodies, and to be that which is eternal; keeping the mind imperturbable under the varying conditions of pleasure and pain, gain and loss, victory and defeat (&c.,) caused by arrows pelting &c; and destitute of any wish for reward, such as gaining Svarga etc, fight as if it were a duty to be discharged. In this-wise wilt thou escape sin. Sin is what gives (or is seen as) suffering, consequent on matter-tied existence (saṁsāra[^gov_2_38_1]). In other words, thou wilt be liberated from the bondage of conditioned existence.
+
+[^gov_2_38_1]: Lit: that which 'runs or courses'; means the circuit or circle of worldly existence, mundane life, material existence, matter-tied or matter-consorting existence, conditioned secular career, or matter-soul existence, coursing though a transmigratory revolution of births and deaths alternating. In Indian terms, Purusha consorting with Prakṛiti (or spirit-matter combination).
+
+After thus imparting (to Arjuna) a knowledge of the real nature of ātmā, Śri Kṛishṇa now begins to expound Karma-yoga (the path or mode of works leading to moksha:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Accepting all dualities, like happiness-&-sorrow, gain-&-loss, victory-&-defeat, praise-&-censure, etc.., on an equal footing, prepare yourself for the battle. That way, you will not incur any sin (by fighting in this holy war).
+
+(Do not be attached to Heaven or to the fruits of your actions. Transmigration from one body to the other is due to our Karma-s and this
+
+leads to untold misery in life-after-life. When Karma-phalam is renounced, the Soul gets liberated from bondage. “same-kRuthvaa” may also mean that all nithya-naimiththika karma-s - obligatory as-well-as occasional duties are to be done with a firm and open mind, that everything we do as a SESHA – an eternal-servant, is a kaimkaryam to that SESHI - the Supreme Lord Sriman-Narayana, the Lord of Sri-Maha-Lakshmi, Sri-VaikunTa-NaaTha, Sriya:-Pathi).
 </details>

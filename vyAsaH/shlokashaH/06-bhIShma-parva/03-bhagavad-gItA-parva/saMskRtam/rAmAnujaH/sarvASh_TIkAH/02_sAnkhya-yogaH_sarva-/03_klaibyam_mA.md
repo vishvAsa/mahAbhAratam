@@ -100,5 +100,22 @@ Arise for battle, abandoning this grief, which has arisen in a critical situatio
 
 <details><summary>Govindacharya</summary>
 
-Get thou not unnerved, Pārthafootnote{i.e., Arjuna (See note 1, p-15).}!; it doth not become thee. Weakness of heart is undignified. Hence, Parantapa!footnote{Epithetic for Arjuna, signifying 'the foe-harasser.'}, shake it off and rouse thyself up.
+Get thou not unnerved, Pārtha[^gov_v_2_3_1]!; it doth not become thee. Weakness of heart is undignified. Hence, Parantapa![^gov_v_2_3_2], shake it off and rouse thyself up.
+
+[^gov_v_2_3_1]: i.e., Arjuna (See note 1, p-15).
+
+[^gov_v_2_3_2]: Epithetic for Arjuna, signifying 'the foe-harasser.'
+
+Śrī Bhagavān[^gov_2_3_1] deprecates the ill-timed despondency of Arjuna, and counsels him to shake it off, and stand up for battle inasmuch as his is a sadness which is felt out of place; (a sadness) uncountenanced by wise men; (a sadness) antagonistic to higher-world[^gov_2_3_2] interests; (a sadness) inglorious and ignoble; and (a sadness) which can only spring from a faint heart.
+
+[^gov_2_3_1]: Bhagavān = Epithetic for God (See note 8 p. 10); also read Vish: Pur āṇa VI-73 to 79. 'Bha' implies the Cherisher and Supporter of the Universe, 'Ga' implies, the Leader, Impeller or Creator. 'Bhaga' indicates the six properties, dominion, might, glory, splendour, wisdom and dispassion. 'Va' implies that the Spirit dwells in all, and all dwells in It.
+
+[^gov_2_3_2]: See note 4, p. 18.
+
+Arjuna not appreciating the wise counsellings of Bhagavān,—because he was still agitated with sentiments of friendship and pity, and with dread of what may be right and what may be wrong—, again delivered himself thus:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Kunthi’s original name, Prutha, her son PaarTha, Arjuna ) Do not yield to degradation and unmanliness and it does not befit your nature (of a Kshathriya born in the great Kuru-vamSa). Get rid of this weak-heartedness and stand-up, O Paranthapa! (you have a title as chastiser of enemies, Arjuna, and you want to run away from the battle-field now?)”
 </details>

@@ -35,9 +35,28 @@ title = "09 कार्यमित्येव यत्कर्म"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 When obligatory work is performed, O Arjuna, only because it ought to be done, giving up attachment for it and its fruit—that relinquishment is regarded as Sāttvika.
+
+Sāttvika relinquishment is being stated: When etc. When obligatory work, work which is prescribed as compulsory, is performed with the knowledge that it ought to be done, giving up attachment for it and its fruit—that relinquishment is regarded as Sāttvika.
 </details>
 
 <details><summary>Telang</summary>
 
 When prescribed action is performed, O Arguna! abandoning attachment and fruit also, merely because it ought to be performed, that is deemed (to be) a good abandonment.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+When obligatory work is performed, O Arjuna, only because it ought to be done, leaving attachment and fruit, such relinquishment is regarded as Sâttvika.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who performeth a prescribed action, saying, “ it cught to be done, " O Arjuna, relinquishing attachment and also fruit, that relinquishment is regarded as pure.(9)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who performeth a prescribed action, saying, “It ought to be done,” O Arjuna, relinquishing attachment and also fruit, that relinquishment is regarded as pure. (9)
+
+**कार्यम्** ought to be done; **इति** thus; **एव** even; **यत्** which; **कर्म** action; **नियतं** prescribed; **क्रियते** is done; **अर्जुन** 0 Arjuna; **संगं** attachment; **त्यक्त्वा** having abandoned; **फलं** fruit; **च** and; **एव** even; **सः** that; **त्यागः** abandonment; **सात्त्विकः** sâttvic;**मतः** is thought.
 </details>

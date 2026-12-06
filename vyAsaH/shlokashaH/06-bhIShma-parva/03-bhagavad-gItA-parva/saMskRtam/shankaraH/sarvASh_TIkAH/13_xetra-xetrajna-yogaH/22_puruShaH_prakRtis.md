@@ -486,7 +486,21 @@ That knowledge about the field and the Knower of the field, too, has been presen
 
 <details><summary>Mahadeva Sastri</summary>
 
-Spectator and Permitter, Supporter, Enjoyer, the Great Lord, and also spoken of as the Supreme Self, (is) the Purusha Supreme in this body.
+Purusha,'when seated in Prakṛiti, experiences the qualities born of Prakṛiti. Attachment to the qualities is the cause of his birth in good and evil wombs.
+
+It has been said that Purusha is the saṃsārin as experiencing pleasure and pain. What is this (experiencing of pleasure and pain) due to?—The Lord says:
+
+Because Purusha, the experiencer, is seated in Prakṛiti, in avidyā or nescience,—that is to say, because he identifies himself with the body and the senses which are emanations of Prakṛiti,—he experiences the qualities born of Prakṛiti, manifesting themselves as pleasure, pain and delusion; he thinks, "I am happy, I am miserable, I am deluded, I am wise." Over and above avidyà (the cause of birth), His attachment to (i. e., identification of Himself with) what He experiences,—namely, the qualities of pleasure, pain and delusion, — forms the main cause of Purusha's birth. The śruti says :
+
+"As is his desire, so is his will." (Bri. Up. 4-4-5.) Accordingly the Lord says here :—The experiencer's attachment for qualities leads him to births in good and evil wombs.
+
+Or, the second half of the verse may be construed, by supplying the word 'samsâra,' so as to mean : Attachment for qualities is the cause of His samsàra through births in good and evil wombs.
+
+Good wombs are those of Devas and the like; evil wombs are those of lower animals. We may also add, as implied here—being opposed to no teaching,—the wombs of men which are (partly) good and (partly) evil.
+
+The sense of the passage may be explained as follows : Avidyá,—spoken of as (Purusha's) being 'seated in Prakriti,'—and Káma or attachment for qualities, together constitute the cause of samsâra.[^ms_13_22_1]
+
+[^ms_13_22_1]: Avidyà being the upádána or material cause, and kàma the nimitta or efficient cause.—A
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -537,4 +551,28 @@ Spectator and Permitter, Supporter, Enjoyer, the Great Lord, and also spoken of 
 ‘यज् ज्ञात्वा मोक्ष्यसे ऽशुभात्’ इत्य्-आदिना  
 क्षेत्रज्ञयाथाऽऽत्म्य-वेदनं ज्ञानं तद्ध्येयं क्षेत्रज्ञ-शब्द-वाच्यं ज्ञेयम् इति चोक्तम् ।  
 तादृश-क्षेत्रज्ञस्य स्वयाथाऽऽत्म्याज्ञान-लक्षण–प्रकृति तत्-कार्य-सङ्गात्, संसारित्वं पुनः स्वयाथाऽऽत्म्य्-अज्ञानक-बलित–प्रकृति तत्-कार्य तत्-सङ्गतः स्व-स्वरूपत्वं प्रतिपादयति—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+नित्यत्वेपुनरीश्वरस्य प्रकृत्योः सर्वमेतदुपपन्नं भवेन् । अतः प्रकृतेः पुरुषस्य च अनादित्वं नित्यत्वरूपं श्रुतिसिद्धम् एष्टव्यमेवेत्यभिप्रायः ॥ अत्र केचिद् अन्यथाऽवतरणं कल्पयन्ति । ऽयतश्च यत्ऽ ऽस च यो यत्प्रभावश्चऽ इति व्याख्यातुमाह -प्रकृतिं पुरुषं चैवेति । इति । तदुपेक्ष्यम् । भाष्यविरोधाद् ऽएतत्क्षेत्रं
+
+योनयः, असत्यो योनयोऽसद्योनयः पश्वादियोनयः, सामर्थ्यात् सदसद्योनयो मनुष्ययोनयस्तासु जन्मानि तेषु विषयभूतेषु कारणं प्रधानं कारणम् अस्तीति शेषः । अथवा अस्य पुरुषस्य सदसद्योनिजन्मसु संसारस्य कारणं गुणसङ्ग इति संसारपदमध्याहार्यम् । तथा च श्रुतिः--"स यथाकामो भवति-तत्क्रतुर्भवति यत्क्रतुर्भवति तत्कर्म कुरुते यत्कर्म कुरुते तदभि संपद्यते ।" (बृह.। अवतरणम्-पूर्वश्लोकेन पुरुषस्य संसारित्वे अविद्याया उपादानकारणत्वं गुणसङ्गस्य च निमित्तकारणत्वम् उक्तम् । एतत्कथनम् अविद्यागुणसङ्गयोः परिवर्जनार्थमेव । तत्र ससङ्गस्य अज्ञानस्य निवर्तकम्-वैराग्यपूर्वक-कर्मसंन्यासपूर्वकम् आत्मज्ञानं गीताशास्त्रे प्रसिद्धम् । तच्च मोक्षसाधकम् आत्मज्ञानम् अस्मिन्नध्याये पूर्वत्र अध्यायादौ क्षेत्रक्षेत्रज्ञविषयम् उपन्यस्तम् । (क्षेत्रक्षेत्रज्ञविषयकत्वेन रूपेण परम्परया उपन्यस्तम् इति भावः ।) अपि च तदेव ज्ञानम् ऽयज्ज्ञात्वाऽमृतमश्नुतेऽ (१३।१२) इत्यादिना ऽन सत् तन्नासदुच्यतेऽ (१३।१२) इत्यन्तेन तदन्यापोहेन (तदन्यनिषेधेन) व्याख्यातम् । ऽसर्वतः पाणिपादं तत्ऽ (१३।१३) इत्यादिना च अतद्धर्माऽध्यारोपेण व्याख्यातम् । सम्प्रति तु तस्यैव मोक्षसाधनभूतस्य आत्मज्ञानस्य साक्षान्निर्देशः क्रियते-उपद्रष्टेति । व्याख्या-अस्मिन् प्रत्यक्षे, देहे प्रकृतिपरिणामभूते जीवरूपेण वर्तमानोऽपि पुरुषः परः प्रकृतेर्भिन्न एव, सर्वथा प्रकृतिगुणैर् असंसृष्ट एवास्ति । तत्र हेतवः-यस्माद् अयम् ऽउपद्रष्टाऽ इत्युक्त. श्रुत्या ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हि यस्मात्कारणात्पुरुषः प्रकृतिस्थः प्रकृतिपरिणामभूतदेहतादात्म्याध्यासेन स्थितः सन् प्रकृतिजान्गुणान्सुखदुःखमोहान्भुङ्क्ते । अतोऽस्य पुरुषस्य सुखदुःखमोहहेतुषु सदसद्योनिजन्मसु, सतीषु देवयोनिषु असतीषु पश्चादियोनिषु सदसतीषु धर्माधर्ममिश्रासु मनुष्ययोनिषु च यानि जन्मानि तेषु गुणसङ्गः सत्त्वरजस्तमोगुणात्मकप्रकृतिमयदेहतादात्म्याध्यासरूपः संबन्धः, स एव कारणम् । न त्वसङ्गस्यास्य स्वरूपेण संसारोऽस्ति, ऽआत्मेन्द्रियमनोयुक्तं भोक्तेत्याहुर्मनीषिणःऽ इत्यादिश्रुतेरिति भावः ।  
+एतदेवोपपादयन्पुरुषस्य स्वरूपमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+सदसत्यौ सदसतीभ्यां मिश्राः योन्यः सदसद्योन्यः सदसद्योनिषु जन्मानि सदसद्योनिजन्मानि तेषु सदसद्योनिजन्मसु गुणसंगः गुणेषु शुभाशुभेषु कर्मसु संगः गुणबुद्ध्या आसक्तिः गुणसंगः कारणं हेतुः अस्ति । गुणसंगेन शुभाशुभयोनिषु स्वनिष्ठितेषु सत्सु मिथ्याभूतोपि संसारः अस्य प्रतीयत इत्यर्थः ।  
+एवं प्रकृतिपुरुषविवेकज्ञाने किं फलं इत्यत आह । य एवमिति । यः साधनसंपन्नः यतिः एवं उक्तलक्षणं पुरुषं चेत्यपरं गुणैः सह सुखदुःखादिविकारैः सह प्रकृतिं देहद्वयात्मिकां वेत्ति विविक्तत्वेन जानाति सः यतिः सर्वथा विध्युल्लंघनेन अस्मिन् देहे वर्त्तमानः सन्नपि प्रारब्धकर्मणि क्षीणे सति भूयः पुनः नाभिजायते नोत्पद्यते । मुक्तो भवतीत्यर्थः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+पुरुषः प्रकृतिस्थो हि ।
 </details>

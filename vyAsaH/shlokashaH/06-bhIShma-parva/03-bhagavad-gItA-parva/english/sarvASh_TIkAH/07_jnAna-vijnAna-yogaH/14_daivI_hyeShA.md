@@ -35,9 +35,34 @@ title = "14 दैवी ह्येषा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 This divine illusion of Mine, constituted of the Gunas, is indeed hard to surmount; those who take refuge in Me alone, get over this illusion.
+
+Then who know You? To answer this the text says: This divine, etc. This divine supernatural, i.e., extremely wonderful illusion of Mine, power of the supreme Lord, constituted of the Gunas, consisting of the products of the three Gunas, Sattva, etc., is hard to surmount indeed, i.e., this is a well-known fact. Yet those who take refuge in, worship, Me alone, through unwavering devotion—this is suggested by the word ‘alone’—get over this illusion, although unsurmountable, and then know Me. This is the idea.
 </details>
 
 <details><summary>Telang</summary>
 
 Those cross beyond this delusion who resort to me alone.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Verily, this divine illusion of Mine, constituted of the Gunas, is difficult to cross over; those who devote themselves to Me alone, cross over this illusion.
+
+> *Note:* Divine: transcending human perception.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+This divine illusion[^160] of Mine, caused by the qualities[^161][]is hard to pierce ; they who come to Me,they cross over this illusion[^160] (14)
+
+[^160]: "Maya"
+
+[^161]: "* Gunas. + Maya. + Asuras, the opponents of the Suras or gods,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+This divine illusion of Mine, caused by the qualities, is hard to pierce; they who come to Me, they cross over this illusion.(14)
+
+** दैवी** divine; **हि**indeed;**एषा** this; **गुणमयी** guṇa-made; **मम** my; **माया** illusion; **दुरत्यया** hard to go beyond; **माम्**to me; **ये** who; **प्रपद्यंते** approach;**मायाम्** illusion; **एताम्** this; **तरंति**cross; **ते** they
 </details>

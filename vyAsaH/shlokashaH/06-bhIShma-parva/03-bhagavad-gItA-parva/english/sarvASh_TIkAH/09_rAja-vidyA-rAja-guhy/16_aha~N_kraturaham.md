@@ -35,9 +35,30 @@ title = "16 अहङ् क्रतुरहम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am Kratu, I am Yajna, I am the oblation to the Manes, I am the product of annuals, I am the Mantra, I alone am the clarified butter, I am the (sacrificial) fire and the offering in the fire.
+
+His being the universal Self is being declared in the four verses beginning with: I am etc. Kratu, Vedic sacrifice like the Agnishtoma. Yajna, sacrifice prescribed by the Smritis like the five great sacrifices. The oblation to the manes like the Shrāddha (offerings to the departed) ceremony. The product of annuals, food produced from annual plants; or it may mean medicine. The Mantra, mystic words such as those uttered before the performance of the sacrifice and during its performance; the clarified butter—the means to the performance of the sacrifice. Fire, sacrificial fire such as the Āhavaniya etc. The offering in the fire, the ceremony itself. Verily I am all this.
 </details>
 
 <details><summary>Telang</summary>
 
 I am the Kratu, I am the Yagña, I am the Svadhâ, I the product of the herbs. I am the sacred verse. I too am the sacrificial butter, and I the fire, I the offering.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I am the Kratu, I the Yajna, I the Svadhâ, I the Aushadham, I the Mantra, I the Ajyam, I the fire, and I the oblation.
+
+> *Note:* Kratu is a particular Vedic rite.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I the ablation ; I the sacrifice ; I the ancestral offering; I the fire-giving herb; the mantram I; I also the butter; I the fire ; the burnt-offering I; (16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+I the oblation; I the sacrifice; I the ancestral offering; I the fire-giving herb; the mantra I; I also the butter; I the fire; the burnt-offering I; (16)
+
+**अहं** I; **क्रतुः** the oblation; **अहं** I; **यज्ञः** the sacrifice; **स्वधा** the offering to pitris; **अहं** I; **औषधम्** the herb; **मंत्रः** the mantra; **अहं** I; **अहं** I; **एव** even; **आज्यं** butter; **अहं** I; **अग्निः** the fire; **अहं** I; **हुतम्** the burnt-offering;
 </details>

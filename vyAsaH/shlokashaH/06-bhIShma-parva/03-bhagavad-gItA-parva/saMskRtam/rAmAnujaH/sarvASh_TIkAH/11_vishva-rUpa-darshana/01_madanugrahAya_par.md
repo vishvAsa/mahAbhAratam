@@ -105,6 +105,18 @@ Arjuna said To show favour to me, who is deluded by the misconception that the b
 <details><summary>Govindacharya</summary>
 
 ‘Rid I am of my infatuation, by the speech Thou hast, for my grace, made, concerning Adhyātma, the Supreme Mystery.’
+
+Thus closes The Tenth Discourse, Named The Vibhūti-Vistara-Yoga, Or The Book of Divine Glories, With Śrī Rāmānuja's Commentary thereon, In the colloquy Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Divine Knowledge of the Upanishads, Or the Chants of Śrī Bhagavān, The Bhagavad-Gītā.
+
+'Th' Eleventh mentions Eye Divine, Arjun to view. That Love's sole means to know, to see, to reach, God true.' Śrī Yogī Pārthasārathi Aiyangār.
+
+THUS, in order to kindle affection for the Divine (bhakti), and inflame the same, the nature of Divinity as ensouling all things, accompanied with the expression of the multitude of blessed Divine attributes,—unique, and essentially characterising that Divine nature—was dwelt upon; and that contingent on such Nature, the relation to It as body, of all the differing natures viz., the sum of chit Intelligent (chit) and Non-intelligent (achit) entities, and their derivation from Divine Nature, of their very substance, being and movement, were also dwelt on.
+
+Having heard thus from the Blessed Lord Himself, the singularity of Divine Nature, and the dependence of all things on Him for their very being, living and moving, Arjuna brought home to himself the conviction that such was the truth; but desirous of perceptually demonstrating to himself the same, Arjuna queries again : [Conformable to Arjuna's desire, he is going to sight Divinity, as will be apparent further on in verse : ‘All-wonderful, Resplendent, Infinite, All-faced, (Gī: XI-11). ‘The whole Kosmos located There in a part, and diversifiedly manifold’ (Gī: XI-13).] Arjuna spake thus:—
+
+I have hitherto been labouring under the misapprehension of loving my body as if that were the ātma. But Thy speech constituting the Supreme Mystery, concerning ātma, has removed this misapprehension with regard to ātma; in other words, my misconception has been far dispelled. The Adhyātma or knowledge regarding ātma is that which is embodied in the Gītā, beginning with : ‘Never at all was that I was not’, (II-12) and ending with : ‘Therefore become thou yogī, O Arjuna!’ (VI-46).[^gov_11_1_1] Likewise also :
+
+[^gov_11_1_1]: Constituting the first Division of Six Lectures, called ‘Psychocrasy’.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -523,4 +535,11 @@ Self.
 
 विगत: - The उपसर्ग वि indicates that his मोह was removed along with वासनाs and so bhashya is  
 सर्वो मोह: दूरतो निरस्त:.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna said: “Out of a great compassion for me (Arjuna), You (Bhagavaan Sri-Krishna) have revealed this most profound mystery about the Self. Because of Your kind teachings, my delusion disappeared completely.
+
+(by teaching Arjuna, there is nothing as a gain for Bhagavaan Sri-Krishna, as He is known as avaaptha-samastha-kaama or pari-puurna-kaama, One who has All desires completely fulfilled. The root cause of our suffering in this Samsaara is only because of our delusion of misidentifying the perishable paancha-bhauthika body as the Sentient, eternal Soul).
 </details>

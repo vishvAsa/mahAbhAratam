@@ -69,3 +69,8 @@ They hanker for heaven, i.e. think of the enjoyment of the felicities of heaven,
 
 (Who), hearts full of lusts, Svarga-minded, talk of the laborious varieties of rites which would bring pelf and power, and produce such effects as would end in re-births.’
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such academic Vedhic scholars, with their minds filled with sense gratification only and craving for heavenly pleasures, speak very pleasant words which will certainly lead to Birth-&-Death, as results for doing some Vedhic rituals in Karma-kaanda.
+</details>

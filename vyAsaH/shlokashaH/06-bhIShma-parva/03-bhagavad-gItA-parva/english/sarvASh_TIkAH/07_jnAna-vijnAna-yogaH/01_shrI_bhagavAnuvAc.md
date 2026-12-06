@@ -35,9 +35,58 @@ title = "01 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said: Listen how, with the mind intent on Me, taking refuge in Me, and practising Yoga, O Pārtha (Arjuna), you will know Me in full, free from doubt.
+
+The true nature of the Self that is to be known has been declared together with Yoga. Now is being described the Divine Form that is to be worshipped.
+
+At the end of the last chapter it was said, "Of all yogis even, he who, possessed of faith, worships Me with his mind absorbed in Me, is in My opinion the greatest." Now, of what nature are You to whom worship is to be made? To answer this possible question the Blessed Lord with a view to describing His own nature, said: Listen how etc. He whose mind is intent, engrossed, on Me, the Lord; taking refuge in Me, to whom I am the sole refuge, and practising Yoga, listen how, listen to the knowledge—to be presently described—by which, you will know Me in full, i e., with all My manifestations, might, Lordship, etc., free from doubt, so as to leave no room for doubt.
 </details>
 
 <details><summary>Telang</summary>
 
 The Deity said: O son of Prithâ! now hear how you can without doubt know me fully, fixing your mind on me, and resting in me, and practising devotion.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(7.1–2)*
+
+"The Holy One said, 'Listen, O son of Pritha, how, without doubt, thou mayst know me fully, fixing thy mind on me, practising devotion, and taking refuge in me. I will now, without leaving anything speak to thee about knowledge and experience, knowing which there would be left nothing in this world (for thee) to know.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: With the mind intent on Me, O son of Prithâ, taking refuge in Me, and practising Yoga, how thou shalt without doubt know Me fully, that do thou hear.
+
+> *Note:* Fully, i.e., possessed of infinite greatness, strength, power, grace, and other infinite attributes.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(7.1–2)*
+
+Krishna. Learn now, dear Prince! how, if thy soul be set  
+Ever on Me- still exercising Yog,  
+Still making Me thy Refuge- thou shalt come  
+Most surely unto perfect hold of Me.  
+I will declare to thee that utmost lore,  
+Whole and particular, which, when thou knowest,  
+Leaveth no more to know here in this world.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+With the mind \*[^149] clinging to me, O Pârtha, per-forming yoga, refuged in Me, how thou shalt without doubt know Me to the uttermost, that hear thou,(1)
+
+[^149]: "* Manah,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+With the mind clinging to Me, O Pârtha, performing yoga, refuged in Me, how thou shalt without doubt know Me to the uttermost, that hear thou.(1)
+
+** मयि** in me; **आसक्तमनाः=आसक्तं मनः यस्य सः** attached, mind, whose, he: **पार्थ** O Pârtha; **योगं** yoga; **युंजन्** practising; **मदाश्रयः=अहं आश्रयः यस्य सः I,** refuge, whose, he; **असंशयं** doubtless; **समग्रं** whole; **मां** me; **यथा**as; **ज्ञास्यसि** (thou) shalt know; **तत्** that; **श्रृणु** listen.
 </details>

@@ -35,9 +35,37 @@ title = "38 विषयेन्द्रियसंयोगाद्यत�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The happiness that arises from a contact between the objects and the senses, which is like nectar at the beginning, but like poison at the end, is said to be Rājasika.
+
+The Rājasika happiness is being described: The happiness etc. The well known happiness that arises from a contact between the objects and the senses, for example, enjoyment, which is like, comparable to, nectar at the beginning, at first, but like poison at the end, because it causes pain both here and hereafter, is said to be Rājasika.
 </details>
 
 <details><summary>Telang</summary>
 
 That happiness is called passionate, which (flows) from contact between the senses and their objects, and which is at first comparable to nectar and in the long run like poison.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(18.38–40)*
+
+That which is from the contact of the senses with their objects which resembleth nectar first but is like poison in the end, that happiness is held to be of the quality of passion. That happiness which in the beginning and its consequences deludeth the soul, and springeth from sleep, indolence, and stupidity, that is described to be of the quality of darkness. There is not, either on earth or heaven among the gods, the entity that is free from these three qualities born of nature.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That which arises from the contact of object with sense, at first like nectar, but at the end like poison, that happiness is declared to be Râjasika.
+
+> *Note:* At the end like poison—because it leads to deterioration in strength, vigour, complexion, wisdom, intellect, wealth and energy.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That which from the union of the senses with their objects at first is as nectar, but in the end is like venom, that pleasure is accounted passionate.(38)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That which from the union of the senses with their objects at first is as nectar, but in the end is like venom, that pleasure is accounted passionate. (38)
+
+** विषयोंद्रियसंयोगात् = विषयेभ्यः इंद्रियाणाम् संयोगात्** with the objects, of the senses, from union; **यत्** which; **तत्** that; **अग्रे** in the beginning;**अमृतोपमम्** like nectar; **परिणामे** in the end; **विषम्** poison; **इव** like;**तत्** that; **सुखं** pleasure;**राजसं** râjasic; **स्मृतम्** remembered.
 </details>

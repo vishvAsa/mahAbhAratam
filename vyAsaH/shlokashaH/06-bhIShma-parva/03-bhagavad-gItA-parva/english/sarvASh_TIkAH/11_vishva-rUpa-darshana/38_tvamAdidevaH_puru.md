@@ -35,9 +35,38 @@ title = "38 त्वमादिदेवः पुरुषः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 You are the primeval God, the ancient Being, You are the supreme repository of this universe, You are the knower and the knowable, and the highest abode; O You of infinite form, by You is the universe pervaded.
+
+Further: You are etc. You are the primeval God, the first among the gods. Since you are the ancient, beginningless, Being, therefore You are the supreme repository, place of dissolution, of this universe. Likewise, You are the knower of the universe, and You are everything that is knowable, as also the highest abode, the status of Vishnu. Therefore, O You of infinite form, by You is this universe pervaded. Owing to these seven reasons You alone are worthy of salutation—this is the idea.
 </details>
 
 <details><summary>Telang</summary>
 
 You are the primal god, the ancient being, you are the highest support of this universe. You are that which has knowledge, that which is the object of knowledge, you are the highest goal. By you is this universe pervaded., O you of infinite forms!
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Thou art the Primal Deva, the Ancient Purusha; Thou art the Supreme Refuge of this universe, Thou art the Knower, and the One Thing to be known; Thou art the Supreme Goal. By Thee is the universe pervaded, O Boundless Form.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Of Narak, Yama dark;  
+And Agni's shining spark;  
+Varuna's waves are Thy waves. Moon and starlight  
+Are Thine! Prajapati  
+Art Thou, and 'tis to Thee  
+They knelt in worshipping the old world's far light,
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+First of the Gods, most ancient Man Thou art. Supreme receptacle of all that lives ; Knower and known, the dwelling-place on high ; In Thy vast Form the universe is spread.(38)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+First of the Gods, most ancient Man Thou art, Supreme receptacle of all that lives; Knower and known, the dwelling-place on high; In Thy vast Form the universe is spread. (38)
+
+**त्वं** Thou; **आदिदेवः** first God; **पुरुषः** Man; **पुराणः** ancient; **त्वं** thou; **अस्य** (of) this; **विश्वस्य** of world; **परं** highest; **निधानम्** treasure-house; **वेत्ता** knower; **असि** (thou) art; **वेद्यं** to be known; **च** and; **परं** highest; **च** and; **धाम** dwelling; **त्वया** by Thee; **ततं** spread; **विश्वम्** the universe; **अनन्तरूप** O endless-Formed.
 </details>

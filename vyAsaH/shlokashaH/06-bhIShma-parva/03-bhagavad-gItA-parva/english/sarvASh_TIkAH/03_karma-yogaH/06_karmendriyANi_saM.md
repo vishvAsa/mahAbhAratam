@@ -35,9 +35,33 @@ title = "06 कर्मेन्द्रियाणि संयम्य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That fool, who (outwardly) controlling the organs of action keeps dwelling on sense-objects with the mind, is called a hypocrite.
+
+Therefore the ignorant renouncer of action is being censured: That fool, etc. Even controlling, restraining, speech, hands and other organs of action, he who under the pretext of meditating on the Lord, keeps dwelling on sense-objects with the mind, for being impure, the mind lacks steadfastness in the Self—he is called a hypocrite, a cheat, an egotistic person. This is the meaning.
 </details>
 
 <details><summary>Telang</summary>
 
 The deluded man who, restraining the organs of action, continues to think in his mind about objects of sense, is called a hypocrite.
+</details>
+
+<details><summary>Ganguli</summary>
+
+That man of deluded soul who, curbing the organs of sense, liveth mentally cherishing the objects of sense, is said to be a dissembler.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He, who restraining the organs of action, sits revolving in the mind, thoughts regarding objects of senses, he, of deluded understanding, is called a hypocrite.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Who sitteth, controlling the organs of action, but dwelling in his mind\* on the objects of the senses, that bewildered man is called a hypocrite. (6)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Who sitteth, controlling the organs of action, but dwelling in his mind on the objects of the senses, that bewildered man is called a hypocrite. (6)
+
+**कर्मेन्द्रियाणि = कर्मणां इंद्रियाणि** of actions, the organs; **संयम्य** having controlled ; **यः** who ; **आस्ते** sits ; **मनसा** by the mind; **स्मरन्** remembering ; **इंद्रियार्थान्** the objects of the senses (see ii. 58.) ; **विमूढात्मा = विमूढः आत्मा यस्य सः** confused, mind, whose, he ; **मिथ्याचारः = मिथ्या आचारः यस्य सः** false, conduct, whose, he ; **सः** he; **उच्यते** is called.
 </details>

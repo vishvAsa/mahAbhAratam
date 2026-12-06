@@ -103,7 +103,11 @@ Soon after attaining such kind of knowledge, he will reach supreme peace, i.e., 
 
 <details><summary>Govindacharya</summary>
 
-'Whoso is full of faith, is intent thereon, and is of subdued senses, he attains wisdom. Wisdom attained, soon after, attains he to Supreme Peace.'footnote{Cp. With XVIII-31.}
+'Whoso is full of faith, is intent thereon, and is of subdued senses, he attains wisdom. Wisdom attained, soon after, attains he to Supreme Peace.'[^gov_v_4_39_1]
+
+[^gov_v_4_39_1]: Cp. With XVIII-31.
+
+Receiving knowledge by instruction, (see verse 34 ante), growing more and more devoted and attentive as knowledge (or wisdom) ripens, and becoming more and more abstracted from external matters towards which the senses pull, one soon reaches the summit of wisdom. After attaining wisdom, he attains Supreme Peace, viz Nirvāṇa (Spiritual Bliss).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -264,4 +268,9 @@ Page 98 of 105 [[P99]] Bhashyakarar says shraddhe, a sense of urgency, tatparatA
 to further the knowledge gained from Acharya – उपदिष्टज्ञानवृद्धौ so both these interpretations are  
 
 nice and in these aspects there are no differences of opinion among the Acharyas.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That person who is endowed with faith and who is intent on the Jnaana (with a focused mind on Karma-Yoga) and who maintains a strict sense-control, will obtain that mature Knowledge called Jnaana. Having obtained that Jnaana, that person attains the supreme peace, in no time (will reach Parama-Padham – Sri-VaikunTam).
 </details>

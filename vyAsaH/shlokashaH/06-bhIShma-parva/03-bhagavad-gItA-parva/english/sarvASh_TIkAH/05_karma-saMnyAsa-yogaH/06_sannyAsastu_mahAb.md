@@ -35,9 +35,30 @@ title = "06 सन्न्यासस्तु महाबाहो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But renunciation of action, O mighty-armed one, is difficult to attain without performance of (selfless) action; the sage devoted to (selfless) action attains Brahman quickly.
+
+If men of selfless action have finally to attain the stage of knowledge through renunciation of action, then one ought to renounce action from the very beginning. To those who think like this it is said in reply: But renunciation etc. Renunciation of action is difficult, painful i.e., impossible, to attain without the performance of (selfless) action. For the practice of knowledge is impossible without the Purity of mind. But the sage who is devoted to (selfless) action, being pure-minded, becomes a Sannyāsin and attains, knows intuitively, Brahman quickly. Therefore, before purity of mind is obtained, what has been said before, viz., that the way of selfless action is superior to renunciation of action, holds good. As it has been said by the author of the Vārttika: “One comes across Sannyāsins even, whose minds are externalized and thoughts polluted by fate, and who are careless, malicious and quarrelsome.”
 </details>
 
 <details><summary>Telang</summary>
 
 Renunciation, O you of mighty arms! is difficult to reach without devotion; the sage possessed of devotion attains Brahman without delay.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Renunciation of action, O mighty-armed, is hard to attain to without performance of action; the man of meditation, purified by devotion to action, quickly goes to Brahman.
+
+> *Note:* It is not that renunciation of action based on knowledge is not superior to performance of action, but that the latter method is easier for a beginner, and qualifies him for the higher path, by purifying his mind. Hence it is the proper, and therefore the superior course, in his case.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But without yoga, O mighty-armed, renun-ciation is hard to attain to; the yoga-harmonised Muni swiftly goeth to the ETERNAL.(6)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But without yoga, O mighty-armed, renunciation is hard to attain to; the yoga-harmonised Muni swiftly goeth to the ETERNAL. (6)
+
+**संन्यासः** renunciation; **तु** indeed; **महाबाहो**O mighty-armed; **दुःखम्** hard; **आप्तुम्** to obtain; **अयोगतः** from non-yoga; (without yoga); **योगयुक्तः** = **योगेन** **युक्तः** with yoga, joined; **मुनिः** muni; **ब्रह्म** to Brahman; **न** not; **चिरेण** by a long time; **अधिगच्छति** goes
 </details>

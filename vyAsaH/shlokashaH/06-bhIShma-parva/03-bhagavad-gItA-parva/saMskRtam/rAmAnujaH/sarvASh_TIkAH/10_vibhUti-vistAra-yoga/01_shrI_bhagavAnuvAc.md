@@ -68,6 +68,17 @@ The Lord said: Listen with rapt attention to these words which I shall utter - w
 <details><summary>Govindacharya</summary>
 
 'Hearken, O of mighty arm! to My sublime speech, which, again, I am about to deliver for the good of thee, (My) beloved.'
+
+Thus closes The Ninth Discourse, Named, Rāja-vidyā-Rāja-guhya-Yoga, Or The Book of Kingly Wisdom, Kingly Mystery, With Śrī Rāmānuja's Commentary thereon, Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Divine Wisdom of the Upanishads, Or the Chants of Śrī Bhagavān., The Bhagavad-Gītā.
+
+'To cause and fan God-love, Book Ten takes to discuss;  
+His Pow'r over all, and His Glories num'rous.
+
+BHAKTI or God-love with its requirements was treated (in Lecture IX). In order to engender such loving devotion, and nourish it, this Lecture undertakes to expatiate on the subject of the infinity of infinite Glories of Bhagavān such as unrivalled Sovereignty (or inviolable Power=aiṣvarya), and the governance of the Kosmos vesting in Him as its Soul,—the Kosmos constituting His body.
+
+ŚRĪ BHAGAVĀN Continued:—
+
+My beloved, because thou becomest delighted at hearing My greatness. To thee then, for thy benefit,—viz., to awaken in thee loving devotion and fan it to flame,—I shall again sublimely harangue on the amplification of My Greatness. Listen to it with rapt attention.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -223,4 +234,9 @@ taught earlier.
 शृणु – When Arjuna is listening only why again telling him to listen? The reason is that what is  
 
 going to be told is more important and that he should listen to it with rapt attention. First Arjuna was taught the secret teachings as he did not have any jealousy. Now due to Arjuna showing great love for Krishna and being immensely pleased and having all good qualities to listen to HIS teachings, Krishna is going to teach in detail all the inner meanings. So he has to listen to this teaching very carefully and attentively is the bhaava. [[P61]] Sloka 1 [[P67]] Sloka 1
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “O Mahaa-baahu! (mighty-armed Arjuna) Listen to My great (ultimate and Supreme) advice (words). I am telling you desiring your welfare and you will be delighted to hear my elaborate, great and auspicious qualities.
 </details>

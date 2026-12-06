@@ -54,7 +54,13 @@ Arjuna now wants to know about the characteristics of one who has transcended th
 
 <details><summary>Govindacharya</summary>
 
-'Transcending these three body-bred qualities, the embodied (ego), freed from the pains of death and age, tastes immortality.'footnote{Cp: Vish; Pur; I-7-47; "Guṇa-traya-mayam etc."}
+'Transcending these three body-bred qualities, the embodied (ego), freed from the pains of death and age, tastes immortality.'[^gov_v_14_20_1]
+
+[^gov_v_14_20_1]: Cp: Vish; Pur; I-7-47; "Guṇa-traya-mayam etc."
+
+These three qualities Satvam etc., are born of the matter-stuff symbolized by 'body.' When the embodied (entity) overcrosses these and cognizes that which is different from them, viz: ātma, which is essentially of the nature of intelligence, he becomes relieved from birth, death, dotage and other such sorrows and attains to ātma-enjoyment. This is (akin to) My state.
+
+Arjuna queries as to what sort of conduct distinguishes the person who has transcended the qualities and how he can so transcend them?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -238,4 +244,11 @@ birth as well as from the sorrows arising from them.
 is commented as आत्मानम् अनुभवति, एष मद्भाव:. This is not against shrutis because मद्भाव: has this  
 
 meaning.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That particular embodied Soul which surpasses all the three GuNa-s (Saththva, Rajas and Thamas) that arise in the body, is completely liberated from all sufferings of birth, death and old-age and will attain immortality (gets Liberated – Sri-VaikunTa-praapthi to enjoy Brahma-anubhavam along with other Liberated-Souls – Muktha-s and Ever-Liberated, Nithya-Suuri-s).
+
+(PrakRuthi – Nature, comprising of the five elements, transforms into a body and the three GuNa-s arise in the body. The wise will realize that the Self is totally different from the Body and its GuNa-s, and that the Soul is of the nature of Pure and Infinite Knowledge and will attain immortality and attains Sri-VaikunTam to eternally serve the Dhivya-Dhampathi-s – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana).
 </details>

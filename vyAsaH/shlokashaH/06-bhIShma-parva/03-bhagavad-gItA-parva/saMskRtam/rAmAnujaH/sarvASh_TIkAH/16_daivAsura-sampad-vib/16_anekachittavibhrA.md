@@ -80,6 +80,8 @@ they die in the middle of such enjoyments and fall into foul Naraka \[Naraka is 
 <details><summary>Govindacharya</summary>
 
 'Tossed about by various fancies, meshed in the net of folly, steeped in the tastings of lust, (they) fall into foul infernum.'
+
+Deluding themselves into the belief that without the help of an unseen Īṣvara (=God), they are themselves capable of accomplishing everything, they are restlessly pitched about by such foolish thoughts as:— 'Thus will I do,' 'And this will I do' 'And that other will I do,' and so on. And in this way are they caught in the trap of folly, and well steeped in the enjoyments of lust, they are in the meanwhile snatched away by death, and flung into a foul infernum
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -271,4 +273,9 @@ be done, they will be without any anxiety – कृतकृत्या: प�
 But the asuras do not realise that.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such demoniac people are distracted (bewildered) by so many thoughts and are completely ensnared (caught) in the net of weird delusion. They are completely absorbed (addicted to) in sense-gratification and they will all fall into the worst Hell (filthy Naraka to go through severe punishments for their sins and have more rebirths).
 </details>

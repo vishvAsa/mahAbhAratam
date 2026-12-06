@@ -35,9 +35,43 @@ title = "06 महर्षयः सप्त"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The seven great sages, the earlier four, and also the Manus, were born of My mind endowed with My essence—whose progeny are these in the world.
+
+Further: The seven etc. The seven great sages, Brighu and others, well known in the Purānas, as stated in texts like, “These have been assorted in the Purānas as the seven Brāhmanas”; earlier even than these,—the other four great sages—Sanaka and the rest; and so also the Manus, Swayambhuva and others, endowed with My essence, in whom there existed My power, were born of My mind, were born of Myself alone as Hiranyagarbha by My mere wish. That very power is being stated; Whose progeny, etc. Whose, i.e., of Brighu and other sages, of Sanaka and the rest, and of the (fourteen) Manus, progeny, these Brāhmanas and others, multiplying in the world as sons, grandsons, etc., or as disciples, grand disciples, etc., as the case may be.
 </details>
 
 <details><summary>Telang</summary>
 
 The seven great sages, and likewise the four ancient Manus, whose descendants are (all) these people in the world, were all born from my mind, (partaking) of my powers.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(10.6–9)*
+
+The Seven great Rishis, the four Maharishis before (them), and the Manus, partaking of my nature, were born from my mind, of whom in this world are these offsprings. He that knoweth truly this pre-eminence and mystic power of mine, becometh possessed of unswerving devotion. Of this (there is) no doubt. I am the origin of all things, from me all things proceed. Thinking thus, the wise, endued with my nature, worship me. Their hearts on me, their lives devoted to me, instructing one another, and gloryfying me they are ever contented and happy.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The seven great Rishis as well as the four ancient Manus, possessed of powers like Me (due to their thoughts being fixed on Me), were born of (My) mind; from them are these creatures in the world.
+
+> *Note:* The four ancient Manus: The four Manus of the past ages known as Savarnas.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The seven great Rishis, the ancient Four,\*[^220] and also the Manus,†[^221] were born of My nature, and mind; of them this race was generated.(6)
+
+[^220]: "* The four Kumaras, or Virgin Youths, the highest in the occult Hierarchy of this earth."
+
+[^221]: "+ The heads and legislators of a race."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The seven great Ṛiṣhis, the ancient Four[^24], and also the Manus, were born of My nature and mind; of them this race was generated. (6)
+
+[^24]: "The four Kumâras, or Virgin Youths, the highest in the occult Hierarchy of this earth."
+
+**महर्षयः** the great ṛiṣhis; **सप्त** seven; **पूर्वे** ancient; **चत्वारः** four; **मनवः** manus; **तथा** also; **मद्भावाः = मयिभावो येषां ते** in me, being, whose, they; **मानसाः** mental; **जाताः** born; **येषाम्** of whom; **लोके** in world; **इमाः** these; **प्रजाः** races.
 </details>

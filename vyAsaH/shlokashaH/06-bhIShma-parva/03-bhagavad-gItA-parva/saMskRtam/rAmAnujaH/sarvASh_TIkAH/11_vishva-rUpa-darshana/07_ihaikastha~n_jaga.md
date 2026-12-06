@@ -42,6 +42,10 @@ Whatever else you desire to see (i.e., Arjuna's chances of victory), behold that
 <details><summary>Govindacharya</summary>
 
 Behold now all the Kosmos moving and non-moving nestling here, Guḍākeṣa! in a corner of My body; and whichever else thou mayst wish to see.
+
+In My body sole, in but a corner of it too, look, the whole universe of moving and non-moving things, lies.
+
+And whatever else that Thou shalt desire to see, thou mayst find it all to so lie in but a portion of My Form.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -173,4 +177,11 @@ Arjuna and so bhashya is मम एकस्मिन् देहे.
 म् इच्छसि – The fact of Pandavas winning over Kauravas is meant here. See that also  
 
 in one small very part of this one body only is the bhaava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O GudaakeSa! (Arjuna, who could conquer his sleep) See the entire Universe, with all the moving and non-moving entities, concentrated in just one corner of My body. Also, see whatever you wish to see (anything you want to see that you never heard before).
+
+(Bhagavaan Sri-Krishna is telling Arjuna that he can see whatever he desires to see, including his dilemma, whether Paandava-s can win this Kurukshethra war or not, whether great heroes like Bhiishma, DhroNa, KarNa etc…, can be wiped out in this war or not, who all will die and who all will survive this unprecedented war, what happens after the war, what will be the fate of DhuryoDhana and his 99 brothers, and many more that are never before seen or heard, in Viraat-ruupa of Bhagavaan Sri-Krishna).
 </details>

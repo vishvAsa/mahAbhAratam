@@ -905,3 +905,8 @@ baddhasthiti and due to that addressing it as परमं धाम.
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“However, there is another unmanifested being (Soul, which is ajada, not-inert - Chethana – Sentient), superior to this unmanifested entity (muula-prakruthi, which is jada and Achethana – Non-Sentient). That unmanifested being, Soul, is eternal and is not destroyed when all beings (the bodies made up of the 5 elements) are destroyed.
+</details>

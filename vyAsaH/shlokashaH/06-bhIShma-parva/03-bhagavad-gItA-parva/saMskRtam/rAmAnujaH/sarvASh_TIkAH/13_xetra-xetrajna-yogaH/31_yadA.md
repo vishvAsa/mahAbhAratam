@@ -84,5 +84,24 @@ then he reaches the brahman. The meaning is that he attains the self devoid of l
 
 <details><summary>Govindacharya</summary>
 
-'Beginningless and quality-less, this exhaustless exalted ātma, Kaunteya! acts not; is tainted not, though seated in the body.'
+'He seeth, who so seeth that by matter alone are all acts enacted[^gov_v_13_30_1]; seeth that likewise ātma is not actor.'
+
+[^gov_v_13_30_1]: Cp. Bh: Gī. III-27-28; Cp: with Tyndall's Fragments of Science, p: 495 (Longmans, 1896). "The principle of every change resides in matter........, in nature the agent works within, being the most active and mobile part of the material itself."
+
+Whoso sees—that all actions proceed from the agency of matter in the manner previously averred in:
+
+‘For creating effect and instruments, matter is said to be the cause’ (Gī: XIII-20); and sees that the soul being one of intelligence is not the actor; and therefore sees, that it is ignorance in the shape of karma, that brings about (1) the associating with matter, (2) the condition of informing it, and (3) the experiencing of joys and griefs occasioned thereby,—such a man—sees ātma in its true light.
+
+Diversity (pṛithag-bhāva) is the diversity such as being deva, being man, being short, being tall etc., seen in the variety of existences such as deva and the rest,—existences constituted of the dual principles of prakṛiti (matter-stuff) and purusha (spirit-stuff)
+
+Eka-stham = centred in the unity = the unic principle (=eka-tatva) = the matter-stuff not the soul-stuff.
+
+Expansion (vistāra) is the multiplication of differentiated existences to run on in successive form-manifestations such as children, grand-children etc., all emanating from that unic matter-principle. Whoso thus perceives that all differences have their origin in matter, (not ātma), attains to brahma, i. e., realizes ātma in its state of infinitely expanded consciousness.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“When a person is able to realize the changes in the bodily way of living of all beings, (like childhood, youth, old-age etc…, ) are applicable only to PrakRuthi - body, and also their expansions coming from that one (PrakRuthi, body) alone, that person attains that Brahman (the Self attains its original state, of being an eternal Servant – Sesha, of the Supreme Lord Sriman-Narayana – Seshi, in Parama-padham - Sri-VaikunTam).
+
+(of all beings means, among the gods, humans, animals, trees etc…, based on the two basic principles as PrakRuthi and Self - Purusha, and the expansions like the children and the grand-children etc…, are also from PrakRuthi alone. That person only attains Brahman - realizes the Brahman – realizes that the Self is Pure Knowledge only).
 </details>

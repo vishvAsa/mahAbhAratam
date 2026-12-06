@@ -306,7 +306,75 @@ The idea is that I, who by Myself alone see all things directly as they are, loo
 
 <details><summary>Govindacharya</summary>
 
-'Even more beyond the yogīs and of all, is he said to be the most superior who, in faith, and with his inmost manas immersed in Me, worshippeth Me.'footnote{See Proem to Lect. III; this verse is introductory to the 2nd Division of Bhagavad-gīta, the Bhakti-yoga, Lectures (VI to XII). See Proem to Lect: XII and XII-2.}
+'Even more beyond the yogīs and of all, is he said to be the most superior who, in faith, and with his inmost manas immersed in Me, worshippeth Me.'[^gov_v_6_47_1]
+
+[^gov_v_6_47_1]: See Proem to Lect. III; this verse is introductory to the 2nd Division of Bhagavad-gīta, the Bhakti-yoga, Lectures (VI to XII). See Proem to Lect: XII and XII-2.
+
+The genitive case of the word yoginām has the force of the ablative case yogibhyaḥ; yoginām thus meaning not of the yogīs, but beyond the yogīs. (The ablative case gives the sense that the yogī of this verse is not one amongst the four kinds of yogīs described (in the twenty-ninth verse, ff. ante), but is the fifth above and beyond, and superior to, the four kinds.
+
+The description of the four kinds of the yogīs is as contained in verse (sarva-bhūtastham etc.,) :—
+
+'Perceives Ātma abiding in all beings etc., (vi-29.) and following verses : (vi-30, 31 and 32).
+
+As the yogī referred to in this verse, does not fall as one of this four-fold classification, the genitive case has not the force of specifying a class among those already mentioned.
+
+Api sarveshām, = 'and of all': refers to those mentioned in verse forty-seven, viz the tapasvīs etc., Likewise here, as of the word yoginām, the genetive case of the word sarveshām, has the ablative force, for reasons the same as stated above; in this case meaning that this yogī (described in this verse and the following lectures, vii to xii, viz., the bhakta, the Lover of God) is greater than all the yogīs (verses 29 to 32) and the tapasvīs etc., (verse 46).
+
+In comparison with this yogī, they are all, by inferiority, to be grouped into one class. The comparison between him and them is as between the Mount of Meru,[^gov_6_47_1] and a handful of mustard seed. Between one seed and another, differences certainly do exist, but that difference is impalpable when compared with that which subsists between the seed and the huge Mount Meru.[^gov_6_47_2]
+
+[^gov_6_47_1]: This is the golden mountain, according to the Purāṇas, in the centre of Jambu-dvīpa. Its height is eighty-four thousand yojanas (yojana = 9 miles); its depth below the surface of the earth sixteen thousand; its diameter at the summit is thirty-two thousand and at its base sixteen-thousand.
+
+[^gov_6_47_2]: This is the golden mountain, according to the Purāṇas, in the centre of Jambu-dvīpa. Its height is eighty-four thousand yojanas (yojana = 9 miles); its depth below the surface of the earth sixteen thousand; its diameter at the summit is thirty-two thousand and at its base sixteen-thousand.
+
+'The inmost manas immersed in Me' means : that out of his overflowing love for Me, all his manas ('heart, life and soul') is merged in Me. His nature is thus unique, singling him out from all other kinds of yogīs.
+
+Aṇtar-ātma,='inmost manas' is so called from its being the receptacle of all internal and external experiences.
+
+So drunk in (God-) Love is this yogī, that he is unable, without Me, to support his very existence. In this way he is merged in Me as one.
+
+Śraddhāvān: is one full of earnestness or faith. The earnestness in worshipping Me, comes from the inordinate desire which impels him to find Me, for, the intensity of yearning Love that he has for Me is such that he is unable to tolerate a moment's separation from Me,—
+
+Me, to Whom, the emanations, sustentations, and immanations of the Kosmos, abounding in objects of enjoyment, enjoyers, and enjoying instruments—viz; body and senses—are but sport.
+
+Me, the Treasury of the countless groups of glorious attributes,—antidotal to evil,—such as wisdom or omniscience (jñāna),[^gov_6_47_3] power (bala),[^gov_6_47_4] dominion (aiśvarya),[^gov_6_47_5] energy (vīrya),[^gov_6_47_6] capacity (śakti),[^gov_6_47_7] lustre (tejas)[^gov_6_47_8] etc., etc.,
+
+[^gov_6_47_3]: Jñana=of Himself, He, all things, in every respect, and at every moment, cognizes directly.'
+
+[^gov_6_47_4]: Bal-aiśvarye='All things thus cognized, He ever supports and controls.'
+
+[^gov_6_47_5]: Bal-aiśvarye='All things thus cognized, He ever supports and controls.'
+
+[^gov_6_47_6]: Vīrya='Nevertheless, is never exhausted.'
+
+[^gov_6_47_7]: Śakti='Works miracles, or transcends our very conception.'
+
+[^gov_6_47_8]: Tejas=Overpowers all, Himself being unaided or undaunted by anything P. 64. S. Parthasārathi Aiyangār's English Trans: of Tatva-troya.
+
+Me, whose Divine Figure is a synthesis of every thing beautiful, becoming Me, inconceivable, transcendent, mirific, imperishable, invulnerable, super-excellent etc.,—such as radiance (aujjvalya), loveliness (soundarya), fragrance (sau-gandhya), softness (sau-kumārya), grace (lāvaṇya), and youth (yauvana); Me, in essence and in attributes, beyond mind to conceive, and speech to extol;
+
+Me, the unbounded majestic Ocean of compassion (kāruṇya), condescension (sauśīlya), love (vātsalya), bounty (audārya) etc.,
+
+Me, the Saviour or the Impartial Asylum of all the worlds;
+
+Me, the Reliever of the distresses of my supplicants;
+
+Me, the sole Object of passionate Love for My postulants;
+
+Me, Who become theophanous, or become ocularly demonstrable to all men;
+
+Me, incarnate in Vasudevā's house, without laying aside my true (Divine) nature (on that account);
+
+Me, illumining all the Universe by My infinitely sublime glory;
+
+Me, the Promoter of the well-being of, or the Filler with gladness, the whole Universe, by the resplendent glory of My Divine Self;
+
+Whoso meditates on Me in this-wise, I hold him to be the nearest to Me, the most estimable to Me above all others.
+
+Because, I am Omnipresent and Omniscient in Eternity, I know all this: (that what I say is the Truth).
+
+OM TAT SAT.
+
+Thus closes The Sixth Discourse, Named, Abhyāsa-Yoga, or the Practice of Meditation With Śrī Rāmānuja's Commentary thereon, Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Divine Knowledge of the Upanishads, Or the Chants of Śrī Bhagavān., The Bhagavad-Gītā.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -969,4 +1037,20 @@ HIS सर्वज्ञत्व is reminded.
 समाप्तम्  
 
 Page 78 of 78
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I, the Supreme Lord Sri-Krishna, consider him as the greatest among all Yogi-s, who worships Me (Bhagavaan Sri-Krishna) with absolute faith (Mahaa-ViSvaasam) and whose mind is completely focused on Me only (exclusively on Bhagavaan Sri-Krishna).
+
+(The Supreme Lord Sri-Krishna states almost at the end of this Bhagavad-Gita 18-66, that we all can attain salvation at the end of this life itself by completely Surrendering to Him by accepting SaraNaagathi, also known as Prapaththi, through an Aachaarya. We need not have to wait for so many births to become perfect in Yoga to attain Salvation. That SaraNaagathi as a guaranteed path to Salvation, is also affirmed by Lord Sri-Raama in Vaalmiki-Raamayana 6-18-33, and also by Siithaa-Dhevi in Valmiki-Raamayana 6-113-46 and also by Sri Varaaha-Swamy in Varaaha-Charama-Sloka).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे आत्म-संयम-(ध्यान)-योगो नाम षष्ठो ऽध्यायः ॥६॥
+
+ithi Srimath Bhagavadh-Giithaasu Upanishathsu Brahma Vidhyaayaam Yoga Saasthre  
+Sri Krishna-Arjuna samvaadhe aathma-Samyama (Dhyaana) Yogo naama shashta:-aDhyaaya: 6
+
+Thus ends the Sixth Chapter, named Aathma-Samyama (Dhyaana) Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Bhagavaan Sri-Krishna and Arjuna.
+
+***
 </details>

@@ -35,9 +35,43 @@ title = "04 साङ्ख्ययोगौ पृथग्बालाः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The ignorant say that knowledge and (selfless) action are different, (but) not the wise; practising thoroughly even one, a person attains to the fruit of both.
+
+As in this way both action and renunciation, one main and the other subsidiary, have to be practised in sequence according to the stage of spiritual development, the question as to which is superior, based on the assumption that the two are prescribed as alternatives, is indeed becoming of the ignorant and not of the discriminating. This is being stated:
+
+The ignorant etc. The word 'knowledge', denoting the way of knowledge, here implies renunciation of action, which is an accessory to it. As both (selfless) action and renunciation give rise to the same result, the ignorant, the unwise, alone say that they are different, independant of each other, but not the wise. The reason being, practising, resorting to, thoroughly even one, a person attains to the fruit of both. For instance, practising the way of action well and thus becoming pure-minded, one attains through knowledge the fruit of both, viz., Liberation. Similarly, being well established in renunciation (of action), one attains Liberation, which is the fruit of both, it being also the indirect fruit of Karma-Yoga, practised earlier. Hence they do not produce separate results. This is the purport.
 </details>
 
 <details><summary>Telang</summary>
 
 Children--not wise men--talk of sankhya and yoga as distinct. One who pursues either well obtains the fruit of both.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(5.4–6)*
+
+Fools say, but not those that are wise, that Sankhya and Yoga are distinct. One who stayeth in even one (of the two) reapeth the fruit of both. Whatever seat is attained by those who profess the Sankhya system, that too is reached by those who profess the Yoga. He seeth truly who seeth Sankhya and Yoga as one. But renunciation, O mighty-armed one, without devotion (to action), is difficult to attain. The ascetic who is engaged in devotion (by action) reacheth the Supreme Being without delay.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Children, not the wise, speak of knowledge and performance of action, as distinct. He who truly lives in one, gains the fruits of both.
+
+> *Note:* Children: the ignorant people devoid of insight into the purpose of the Shâstra.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Children, not sages, speak of the Sâukhya[^115] and the Yoga[^116] as different; he who is duly esta-blished in one obtaineth the fruits of both.(4)
+
+[^115]: "+ See footnote, page 32."
+
+[^116]: "+ Ibid."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Children, not Sages, speak of the Sâṅkhya and Yoga as different; he who is duly established in one obtaineth the fruits of both. (4)
+
+**सांख्ययोगौ= सांख्यः च योगः च** Sâṅkhya, and, Yoga, and; **पृथक्** separate; **बालाः** children; **प्रवदंति** say; **न** not; **पंडिताः** the wise; **एकं** one; **अपि** even; **आस्थितः** established (in); **सम्यक्** together with; **उभयोः** of both; **विंदते** obtains; **फलं** the fruit,
 </details>

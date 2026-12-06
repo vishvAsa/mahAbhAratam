@@ -420,3 +420,8 @@ The bhashya मय्येवावस्थिता: - indicates that the cau
 
 with Paramatman. They are in ME only means they are inseparably associated with ME.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya ! (Arjuna) I am (Bhagavaan Sri-Krishna), the taste in the waters (special quality of water), the light in the Sun and Moon, the most sacred syllable OM (PraNava) - the essence of all Vedha-s, the sound in the sky (thunder) and the manliness in men.
+</details>

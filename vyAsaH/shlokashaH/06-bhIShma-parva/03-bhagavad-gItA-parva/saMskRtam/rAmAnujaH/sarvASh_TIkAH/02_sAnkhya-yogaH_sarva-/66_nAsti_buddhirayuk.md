@@ -105,6 +105,12 @@ Sri Krsna speaks again of the calamity that befalls one who does not practise th
 <details><summary>Govindacharya</summary>
 
 To the unconcentrated (a-yukta), there is no illumination, and to the un-illuminated, there can be no contemplation. To the uncontemplating, there is no tranquillity, and to the untranquil, where is bliss?'.
+
+To him who does not concentrate his mind in Me a-yukta) and who essays to control the senses by his own effort, no clear illumination (or distinct consciousness) can develope; ergo, he can have no contemplation (bhāvanā). Then, to him who cannot contemplate on the distinct (nature of) ātmā, there can be no tranquillity, or the supplanting (or suppression) of the inclinations after sense-objects.
+
+To him, then, who is untranquil, and who is immersed in sense-appetites, how can eternal and transcendental blessedness come?
+
+Again, as stated aforesaid, the disastrous consequences that would flow from not governing the senses, are pointed out:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -215,4 +221,11 @@ Here the accessories of योग such as प्रत्याहार, धा
 In नास्ति बुद्धिरयुक्तस्य the प्रत्याहार which is withdrawing the mind from sense  
 objects is indicated. In न चायुक्तस्य – The accessory धारणा is indicated.  
 नचाभावयत: indicates ध्यान.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“There is no intellect (awareness of the true concept of Soul) for the unintegrated (who is not focussed on Bhagavaan Sri-Krishna), nor has he any contemplation on the Soul. Without contemplation on the Soul, there is no peace and for one without peace (a state of no desires), where is happiness? (absolutely, there is no happiness).
+
+(Real Happiness is achieved only when we get liberated from the repeated cycles of Births-&-Deaths, by reaching Sri-VaikunTam, either by practicing pure Bhakthi-Yoga or by resorting to SaraNaagathi. Without reaching Sri-VaikunTam, even if we reach the highest world in the Material World, Brahma-Loka, we still have to return to Earth and take birth again. But, only by attaining Parama-padham, we will not return to this material world, which is full of misery and temporary – dhu:khaalayam, aSaaSvatham).
 </details>

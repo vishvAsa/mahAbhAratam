@@ -195,6 +195,12 @@ Besides,
 <details><summary>Mahadeva Sastri</summary>
 
 I am kratu, I am yajna, I am svadhâ, I am aushadha, I am mantra, Myself the butter, I am fire, I the act of offering.
+
+If they worship in so many different ways, how do they (as Thou sayest) worship Thee only? — The Lord says:
+
+Kratu is a class of Vedic sacrifices. Yajna is the worship enjoined in the smṛiti. Svadhâ is the food offered to ancestors (Pitris). The aushadha means plants in general, including rice and barley, eaten by all living beings.—Or, svadhâ is food in general, and aushadha is the medical (food) serving to alleviate sickness.—I am the mantra, the chant with which the oblation is offered to the Pitṛis and the Devatàs. I am the fire into which the offering is poured.
+
+And,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -228,4 +234,20 @@ I am kratu, I am yajna, I am svadhâ, I am aushadha, I am mantra, Myself the but
 हवन-क्रिया ऽप्यहमित्यादिशति—हुतमिति ।  
 क्रिया-कारक-फलादिकं मद्-अतिरिक्तं नास्तीत्यर्थः ।  
 इतश् च सर्वात्मकत्वं स्फोरयति—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१६ ॥ सैव ऋगेव साम प्रकृते सामपदाभिधेया । पूर्वापरयोर्मन्त्ररूपआन मध्ये स्थितस्य साम्नोऽपि तद्रूपताया एवोचितत्वात् । सामपदंत्विति । ‘गीतिषु सामाख्या’इति सूत्रानुसारादिति षः । गीतिमात्रेति । मात्रपदेन ऋचोव्यवच्छेदः । अन्यदिति । प्रकृतानुपयोगि । रथन्तरादीनां साम्नां तासु तास्त्वृक्षु त्रेधानाद्गीतिविशिष्टाया ऋचः सामरूपत्वे तस्या ऋक्षु विधानस्यासंभवात् गीतिमात्रस्य सामसंज्ञाकरणं तद्धि तत्प्रयोजनमिह आस्तीति भावः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सर्वस्वरूपोऽहमिति वक्तव्ये तत्तदेकदेशाकथनं वैश्वानरद्वादशकपालेऽष्टाकपालत्वादिकीर्तनवदवयुत्यानुवादः । क्रतुः श्रौतोऽग्निष्टोमादिः । यज्ञस्तु स्मार्तो वैश्वदेवादिर्महायज्ञत्वेन श्रुतिस्मृतिप्रसिद्धः । स्वधा पित्र्यं श्राद्धम् । औषधमोषधिभवमन्नं भेषजं वा । मन्त्रो याज्यापुरोनुवाक्यादिः । आज्यम्, सर्वहविरुपलक्षणमिदम् । अग्निराहवनीयादिः । हुतं होमः । एतत्सर्वमहमेव ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+वासुदेवः क्रतुः श्रौतोऽग्निष्टोमादिः । अस्मि इति शेषः । इति केचन भावयंति इति सर्वत्रानुषंगः । अहं वासुदेवः यज्ञः स्मार्त्तः पंचयज्ञादिः यद्वा क्रतुः सयूपः यज्ञः अयूपः अहं वासुदेवः स्वधा पितृनुद्दिश्य श्राद्धादिः अस्मि । अहं वासुदेवः औषधं व्रीहियवादिप्रभवं अन्नं अस्मि । अहं वासुदेवः मंत्रः कर्मोपयुक्तः याज्या पुरोनुवाक्यादिः अस्मि । अहमेव आज्यं होमसाधनं अस्मि । अहं अग्निः हवनीयादिः होमाधिकरणं अस्मि । अहं वासुदेवः हुतं आज्यादिहोमः अस्मि । एतत्सर्वं अहमेवेत्यर्थः । क्रियाकारकं फलजातं किमपि भगवदतिरिक्तं नास्ति ।  
+किंच गतिरिति । अहं गतिः गम्यते प्राप्यते इति गतिः फलं अस्मि । अहं भर्त्ता पालयिता अस्मि । अहं प्रभुः स्वामी मदीयः अयं इति स्वीकर्त्ता । अहं साक्षी सर्वशुभा-
 </details>

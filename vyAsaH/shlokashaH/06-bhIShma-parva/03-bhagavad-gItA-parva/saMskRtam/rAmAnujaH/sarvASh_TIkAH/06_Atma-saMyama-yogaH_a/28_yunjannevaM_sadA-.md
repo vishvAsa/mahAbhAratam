@@ -49,7 +49,17 @@ Now Sri Krsna says that the mature stage of Yoga consists of four degrees, as st
 
 <details><summary>Govindacharya</summary>
 
-'Ever thusfootnote{'Thus' or in the manner described in verse 10, ff.} vowed to ātma, the yogī is cleansed of sin, and, with ease, tasteth the endless bliss of contact (or communion) with brahma.'
+'Ever thus[^gov_v_6_28_1] vowed to ātma, the yogī is cleansed of sin, and, with ease, tasteth the endless bliss of contact (or communion) with brahma.'
+
+[^gov_v_6_28_1]: 'Thus' or in the manner described in verse 10, ff.
+
+Completely vowed to ātma, the yogī is delivered from all the vast past accumulation of sins. And he comes to enjoy infinite bliss arising from brahma-communion.
+
+Brahma-samsparṣa means: contact with brahma, meaning bliss like that of brahma-bliss.
+
+Atyanta=endless or eversomuch, means limitless. With ease (sukhena) means, without effort (anāyāsena).
+
+That the mature state of meditation is of four kinds, is now described (verses 29 to 32):—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -200,4 +210,9 @@ While commenting on Sloka 53 of chapter 2, Ramanuja points out: Shruti vipratipa
 The Jnananishthaa mentioned is Jnanayoga and aatmavalokana is the end result of yoga. The view of this system is that a very very rare adhikari can only start Jnanayoga directly while all are strongly adviced to adopt Karmayoga only which also leads to Jnanayoga or aatmavalokana.
 
 Page 39 of 78 [[P40]] A karmayogi after attaining the state of sthitaprajnata becomes eligible for Yoga which will lead to atmavalokana. In that state of meditation there are four stages of Yogis as described in Gita.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A Yogi will be freed from all sins by total devotion to the Yoga of the Super-Self and will enjoy everlasting and supreme bliss without any difficulty, having experienced Bhagavaan Sri-Krishna (Para-Brahma - the Supreme Lord Sriman-Narayana).
 </details>

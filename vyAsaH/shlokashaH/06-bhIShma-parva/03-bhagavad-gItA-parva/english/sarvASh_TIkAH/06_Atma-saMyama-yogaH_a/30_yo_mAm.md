@@ -35,9 +35,35 @@ title = "30 यो माम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who sees Me everywhere and sees all things in Me, does not lose sight of Me, nor do I of him.
+
+Worshipping Me as the Self of all beings is the chief means to realization of the Self. This is being stated: He who etc. He who sees Me, the supreme Lord, everywhere, in every being, and sees all, every being, in Me, does not lose sight of Me, nor do I of him. That is to say, manifesting Myself before him and looking at him graciously I favour him.
 </details>
 
 <details><summary>Telang</summary>
 
 To him who sees me in everything, and everything in me, I am never lost, and he is not lost to me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Unto him who beholdeth me in everything and beholdeth everything in me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who sees Me in all things, and sees all things in Me, he never becomes separated from Me, nor do I become separated from him.
+
+> *Note:* Separated, i.e., by time, space, or anything intervening.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who seeth Me everywhere, and seeth every-thing in Me, of him will I never lose hold, and he shall never lose hold of Me, (30)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who seeth Me everywhere, and seeth everything in Me, of him will I never lose hold, and he shall never lose hold of Me.
+
+** यः** who;**मां** me; **पश्यति** sees ; **सर्वत्र** everywhere; **सर्वं**all; **च** and; **मयि**in me; **पश्यति** sees; **तस्य** of him; **अहं** I; **न** not; **प्रणश्यामि** perish (get lost); **सः** he; **च** and; **मे** of (to) me; **न** not; **प्रणश्यति** perishes (gets lost).
 </details>

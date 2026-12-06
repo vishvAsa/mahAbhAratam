@@ -35,9 +35,28 @@ title = "13 ततः शङ्खाश्च"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Then, all of a sudden, conchs, kettle-drums, trumpets, drums, and horns blared forth; that sound was tumultuous.
+
+Then, seeing commander Bhishma's eagerness to fight, on all sides there was eagerness for battle. To describe it the text says: Then etc. Trumpets, drums, and horns—different kinds of musical instruments—blared forth all of a sudden, were sounded at that very moment. And that sound of the conchs etc. was tumultuous, uproarious.
 </details>
 
 <details><summary>Telang</summary>
 
 And then all at once, conchs, and kettledrums, and tabors, and trumpets were played upon; and there was a tumultuous din.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Then following Bhishma, conches and kettle-drums, tabors, trumpets and cowhorns blared forth suddenly from the Kaurava side and the noise was tremendous.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Then conches and kettledrums, tabors anddrums and cowhorns, suddenly blared forth, andthe sound was tumultuous. (13)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Then conches and kettledrums, tabors and drums and cowhorns suddenly blared forth, and the sound was tumultuous. (13)
+
+**ततः** then ; **शंखाः** conches; **च** and ; **भेर्यः**kettledrums ; **च** and ; **पणवानकगोमुखाः= पणवाः च आनकाः च गोमुखाः च** tabors, and, drums, and, cowhorns, and; **सहसा** suddenly; **एव** also **अभ्यहन्यंत** were struck ; **सः** that ; **शब्दः** sound; **तुमुलः** tumultuons; **अभवत्** was.
 </details>

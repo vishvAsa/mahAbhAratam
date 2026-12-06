@@ -135,4 +135,13 @@ As you are exceedingly dear to Me, therefore, I shall declare what is good for y
 <details><summary>Govindacharya</summary>
 
 'Hearken again to My Supreme Word, the most secret of all as thou art to Me, precious and beloved. So I will tell what is good for thee.'
+
+Among these three Paths, Bhakti-Yoga is pre-eminent, and hence it is the most secret, as declared already in: 'To thee, who art devoid of malice, I shall disclose this the profoundest secret etc.,' (Gi: IX-1).
+
+Again do thou hear My Word Supreme concerning this topic. Because thou art dear to Me and attached to Me, I tell thee what is for thy good.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Listen again to My (Bhagavaan Sri-Krishna’s) Supreme advice, the greatest secret of all. As you are very dear to Me, I am telling you what is good for you – Arjuna (most beneficial, here in this world and hereafter to enjoy the eternal Bliss in Sri-VaikunTam).
 </details>

@@ -28,3 +28,8 @@ title = "13 ततः शङ्खाश्च"
 
 (Following suit), there rang in the air deafening notes sent from other conches, drums and tabors (paṇava), trumpets (ānaka) and cowhorns (gomukha).
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Then, many Sankha-s, trumpets, kettle-drums, tabors and blow-horns were sounded, and that noise created a terrific atmosphere (creating an unimaginable terror in the hearts of Kaurava-s).
+</details>

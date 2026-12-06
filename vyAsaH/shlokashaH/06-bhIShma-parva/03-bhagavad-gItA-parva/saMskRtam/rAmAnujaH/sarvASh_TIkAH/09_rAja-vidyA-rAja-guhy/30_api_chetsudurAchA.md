@@ -184,7 +184,19 @@ No, if it be said that transgression of rules will annul the flow of worship, as
 
 <details><summary>Govindacharya</summary>
 
-'Even if one were of flagitiously wicked ways, if he but pay Me exclusive worship, he is to be esteemed as virtuous; for he has verily steered aright'.footnote{Vide Bhāg: 'III-33-7: Aho bata śvapacho etc.' Cp: Bh: Gī: IV-36; and IX-32.}
+'Even if one were of flagitiously wicked ways, if he but pay Me exclusive worship, he is to be esteemed as virtuous; for he has verily steered aright'.[^gov_v_9_30_1]
+
+[^gov_v_9_30_1]: Vide Bhāg: 'III-33-7: Aho bata śvapacho etc.' Cp: Bh: Gī: IV-36; and IX-32.
+
+People are born of several castes, each caste having its own rules of conduct, whether of the mandatory or the prohibitory kind. Even if they should transgress those laws, they are deserving of being accounted as righteous men, if, in the manner aforesaid, they do but worship Me, with a worship exclusively devoted to Me. Such a person is to be esteemed or honored as a sādhu or the most staunchly eminent Vaishṇava; or to be classed as equal to those of My worshippers already mentioned.
+
+But how is this possible? Because His (present) conduct or resolution is definitely settled in the right direction (viz., of unswervingly worshipping Me). His firm attitude of mind consists in his implicit belief,—which all cannot get—that "the Lord alone is the Cause of the infinite Kosmos, the Para-brahma, Nārāyaṇa, the Ruler of movable and immovable things, 'My own' Sovereign Lord, 'My' Teacher, 'My' friend, and 'My' Object of supreme delight." Such a man is hence a good or righteous man.
+
+He is also to be honored, or, in other words, he is not an object to be lightly regarded, on account of any slight derelictions from the institutes of his caste, inasmuch as all his attention and effort are co-centred on the kind of worship aforesaid. He is thus to be more honored.
+
+But if it be objected, that transgression of customary laws (of caste), must impede the further and further development of the flow of God-devotion, as in the manner declared in the Śruti:—'He shall not attain Him, who has not ceased from wickedness, who is not free from passions, whose mind is distracted, and engrossed with manifold occupation, even though he may possess knowledge (of Brahm)'[^gov_9_30_1], the answer is:—
+
+[^gov_9_30_1]: _Kaṭh: Up_ II-24 'Nāvirato duścharitān nāśānto nāsamāhitaḥ, nāśānta-mānaso vāpi prajñānēnainam āpnuyāt.'
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -716,4 +728,11 @@ is only the prayojana for such devotees. In the sloka, भजते माम्
 अनादरणीयः, अपि तु बहुमन्तव्य  
 एव इत्यर्थः – Such devotees though having some lacuna in conduct  
 should not be looked at with disrespect. That would be a great sin – महापराध is the bhaava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Even if the most sinful person (of extremely bad conduct) worships Me with unalloyed loving devotion (without expecting any benefits in return – nishkaama-Karma-Yoga), that person must be regarded as a holy person (must be highly honoured). Because, that person has taken the correct resolution (to Surrender to Bhagavaan Sri-Krishna).
+
+(The highest resolve is to Surrender to Bhagavaan Sri-Krishna, who is none other than the Supreme Lord Sriman-Narayana. That firm resolve is that Lord Sri-Vaasudheva is everything. He is the sole cause of all the Universes. He is the Supreme Brahman. He is the Master of all Chethanas and Achethanas – the animate and inanimate beings. All devotees desiring to do eternal service to Bhagavaan Sri-Krishna will do SaraNaagathi at His Holy Feet, as He is our father, mother, grand-father, friend, Teacher, wealth and our everything. He will bless us with everything without our asking Him for anything, as He will provide us with what we need and protect what we have – Yoga-Kshema).
 </details>

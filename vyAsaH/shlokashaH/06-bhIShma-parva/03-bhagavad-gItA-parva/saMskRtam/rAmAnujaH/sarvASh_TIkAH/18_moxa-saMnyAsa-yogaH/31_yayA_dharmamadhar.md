@@ -24,6 +24,8 @@ That Buddhi by which one does not know exactly the twofold Dharma previously men
 <details><summary>Govindacharya</summary>
 
 'That is Rājasa-reason, Pārtha! which erroneously conceives Dharma and Adharma, duty and non-duty.'
+
+That is Rājasa-Reason, which rightly discerns not between the two kinds of Dharma above mentioned (i. e., pravṛitti and nivṛitti), and their opposites, Adharma; and which rightly discerns not what a person ought and ought not to do according to time, place, and circumstance.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -87,4 +89,9 @@ By which buddhi one knows the two types of dharmas told earlier in a wrong way a
 the vyutpatti धृतिसाधनं धर्म:. So bhashya is पूर्वोक्तं द्विविधं धर्मं.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (PRuTha’s son - Arjuna) That intellect is Raajasik in nature, which gives a misconstrued knowledge (contrary to truth) of right as wrong (Dharma as aDharma), and also what should be done as should not be done (kaaryam as akaaryam).
 </details>

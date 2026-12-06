@@ -121,7 +121,25 @@ He gets the vision of the self by Karma Yoga of this kind itself, and need not r
 
 <details><summary>Govindacharya</summary>
 
-'Bereft of expectancy, restraining the anxiety (chitta)footnote{Buddhi, ahaṅkāra and chitta are the vṛittis or functions of the mind. Buddhi is adhyavasāya (or determination), ahaṅkāra is abhimāna (attachment or longing), and chitta is chintā (anxiety or anxious thought). If mind is thought, then buddhi, ahaṅkāra, and chitta, are respectively, the determinative, the longing, and the anxious, thoughts, which are certain classes into which thought in general is divided. Buddhi and ahaṅkāra of mind are not to be confused with the buddhi-tatva and ahaṅkāra-tatva of primordial matter. Read also p: 10, of Vivekānanda's Vedānta (1897.)} of mind, and forsaking all possessions (parigraha), whoso does work as if it were a mere bodily function, incurs no evil.'
+'Bereft of expectancy, restraining the anxiety (chitta)[^gov_v_4_21_1] of mind, and forsaking all possessions (parigraha), whoso does work as if it were a mere bodily function, incurs no evil.'
+
+[^gov_v_4_21_1]: Buddhi, ahaṅkāra and chitta are the vṛittis or functions of the mind. Buddhi is adhyavasāya (or determination), ahaṅkāra is abhimāna (attachment or longing), and chitta is chintā (anxiety or anxious thought). If mind is thought, then buddhi, ahaṅkāra, and chitta, are respectively, the determinative, the longing, and the anxious, thoughts, which are certain classes into which thought in general is divided. Buddhi and ahaṅkāra of mind are not to be confused with the buddhi-tatva and ahaṅkāra-tatva of primordial matter. Read also p: 10, of Vivekānanda's Vedānta (1897.)
+
+Nirāśīḥ=(bereft of expectancy) or one who is destitute of all longings for fruit. Yata-chitt'-ātmā=[ātmā here is mind, chitta is one of its functions (mind being a general term).[^gov_4_21_1] Hence] the expression means one who has restrained the anxieties of the mind (manas).[^gov_4_21_2]
+
+[^gov_4_21_1]: Buddhi, ahaṅkāra and chitta are the vṛittis or functions of the mind. Buddhi is adhyavasāya (or determination), ahaṅkāra is abhimāna (attachment or longing), and chitta is chintā (anxiety or anxious thought). If mind is thought, then buddhi, ahaṅkāra, and chitta, are respectively, the determinative, the longing, and the anxious, thoughts, which are certain classes into which thought in general is divided. Buddhi and ahaṅkāra of mind are not to be confused with the buddhi-tatva and ahaṅkāra-tatva of primordial matter. Read also p: 10, of Vivekānanda's Vedānta (1897.)
+
+[^gov_4_21_2]: See note 1, p-153, and notes 2 and 4, p. 123. Restraint of chitta implies the restraint as well of the other functions of manas also, viz., adhyavasāya and abhimānā (Tātparya-chandrika). This is 'the suppression of mind's functions.' See Pātañjala Yoga Sūtra I-2.
+
+Tyakta-sarva-parigrahaḥ = one who has abdicated all property or belongings, i. e., to say, one who has given up selfish love for material objects (prakṛiti) and sense-cravings (prākṛita), (and centering all his interest in ātma).
+
+And, as long as life may last, doing work as if it were mechanically, as a mere function of the body, he incurs no evil.
+
+Evil is saṃsāra[^gov_4_21_3] (physical existence). He will be free from this.
+
+[^gov_4_21_3]: See note 1, p. 61.
+
+If Karma-Yoga be performed this-wise, that alone is sufficient to lead to ātma-vision, obviating the necessity for an intermediate (strict, i. e., without karma, or cessation of all work) jñāna-course.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -273,4 +291,9 @@ significant. This does not exclude यज्ञ and such karmas. So the word क
 वधानरहित: केवलकर्मयोगेन. This is significant in our  
 
 Bhashya – one can attain the vision of the Self directly by Karmayoga itself without entering into Jnanayoga.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That person alone will not incur any sin, who is free from any and all desires, whose intellect and mind are always under control, who had given up the ownership of all material posessions (both Chethana and achethana-s - be it the family members like the spouse, children etc…, or cars, money, house, farm-land, gold, jewelry, etc…,) and who does only those absolutely needed actions, to keep the body alive (until death – till the call comes from Bhagavaan Sri-Krishna, to go to Sri-VaikunTam).
 </details>

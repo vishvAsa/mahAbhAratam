@@ -224,7 +224,35 @@ Now it is said that the agency of works, first attributed to Gunas, ultimately g
 
 <details><summary>Govindacharya</summary>
 
-‘Deluded by matter's guṇas,footnote{See note 1, p. 67.} they find employment in the workings of the guṇas.footnote{See note 1, p. 67.} The all-informed wise man shall not disturb the ill-informed ignorant.’
+‘Deluded by matter's guṇas,[^gov_v_3_29_1] they find employment in the workings of the guṇas.[^gov_v_3_29_2] The all-informed wise man shall not disturb the ill-informed ignorant.’
+
+[^gov_v_3_29_1]: See note 1, p. 67.
+
+[^gov_v_3_29_2]: See note 1, p. 67.
+
+The ill-informed people attempt ātma-realization, but they are ignorant of the true nature of ātma by reason of their connection with matter, the guṇas of which obstruct him. He is naturally drawn to connect himself with the activities of the guṇas and cannot divert these natural tendencies towards the contemplation of the distinct ātma-nature. Hence they are not competent for the Path of Jñāna, but only good enough for that of Karma.
+
+The all-wise man, again, shall, seeing the capacities of these sluggish people and their slow understanding, though himself a jñāna-yogī, shall not try to turn them from their own easy Path of Action. The danger is that they are on the watch to follow the lead of wise men; while so, when they are not capable themselves to tread the Path of Jñāna, but when they find their wise man, above necessity of action, they may mistake the wise man, by giving up action themselves (and not be able to join the wise man in his ways.)
+
+The conclusion thus is that the leading man, the man of wisdom, shall himself stay in Karma-Yoga; and though he know from his knowledge of the true ātmā-nature that ātmā is essentially no actor, shall yet persuade men of less knowledge that ātmā-vision is solely possible by the unaided Path of Karma (or action).
+
+It was also previously pointed out that even to a jñāna-yogī, the karma-course was (for reasons stated) preferable.
+
+Hence men of light and leading (vyapadeśyāḥ) shall themselves tread the karma-Path as a measure, beneficent to the masses in the world.
+
+The method of practising Karma-Yoga by ascribing all agency to the guṇas,—because ātmā has been shown to be a distinct essence—has now been described.
+
+The ascription or attribution of agency to the guṇas is thus:—
+
+Reflect, that ātmā from its essential nature, cannot be actor, but action comes to it from its conjunction with matter. (It is actorship not natural but derived or borrowed). Hence in association with matter (prāpta)[^gov_3_29_1], there is actorship; in the absence of such association (aprāpta)[^gov_3_29_2], there is no actorship.
+
+[^gov_3_29_1]: Prāptāzprāpta = agreement and difference; or prāpta, positive premiss, corresponding with the universal d proposition 'All A. is B.' The aprāpta is negative premiss, corresponding with the converted A proposition 'All not B is not A.' Its application to the present case is thus:—'Ātmā becomes actor when in contact with the guṇas'; 'not contact with the guṇas, is no actorship to ātmā.' Ātmā is thus, per se, no actor.
+
+[^gov_3_29_2]: Prāptāzprāpta = agreement and difference; or prāpta, positive premiss, corresponding with the universal d proposition 'All A. is B.' The aprāpta is negative premiss, corresponding with the converted A proposition 'All not B is not A.' Its application to the present case is thus:—'Ātmā becomes actor when in contact with the guṇas'; 'not contact with the guṇas, is no actorship to ātmā.' Ātmā is thus, per se, no actor.
+
+It is next shown how works may be viewed by attributing authorship thereof--an attribution hitherto considered with reference to the guṇas,[^gov_3_29_3]—to Bhagavān, the Supreme Spirit, the all-Soul,—a consideration justified by the fact that all ātmas constitute His body, and are related to Him in the relation of the guided and the Guide.
+
+[^gov_3_29_3]: Vide : note 1, p: 67.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -511,4 +539,11 @@ so’ – Bhashya is अनुसन्धानम्. Because the Atman or Ind
 कर्ता शास्त्रार्थवत्त्वात् (ब्र.सू. 2-3-33) – because shastra has meaning and is to be followed, the Self  
 
 has doership. If he does not have doership at all, shastra would be futile. But in essential nature, Self does not have these kinds of acts which are influenced by the qualities such as satva, rajas etc of Prakruti. This is only due to association with Prakruti. That kind of thinking is to be adopted.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those who are mesmerized by the three GuNa-s of Nature (PrakRuthi), are attached to the works of these three GuNa-s (aspiring for the Karma-Phalam). Those who know the real nature of the GuNa-s should not deviate from Karma-Yoga and should not disturb the ignorant people (who do not know the true nature of the three GuNa-s).
+
+(Bhagavaan Sri-Krishna advises all people to be aware of the superiority of Karma-Yoga over Jnaana-Yoga, and to practice Karma-Yoga even though some of the wise people are capable of practicing Jnaana-Yoga. Such learned people should not disturb the not-so-learned people, and be the trend-setters in practicing Karma-Yoga always).
 </details>

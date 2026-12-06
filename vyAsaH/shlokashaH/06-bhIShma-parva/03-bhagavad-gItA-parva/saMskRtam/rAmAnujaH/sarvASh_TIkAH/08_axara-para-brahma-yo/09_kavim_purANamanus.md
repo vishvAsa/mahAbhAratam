@@ -538,3 +538,8 @@ abundance of wealth that one is seeking and not as what is to be attained itself
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”That Supreme Lord is Omniscient, Primeval, Lord of all entities, Smaller than the smallest (who exists as the Super-Soul inside all the Souls, including the smallest unicellular creatures), Creator of all, Inconceivable (either with our mind or speech or by actions), with the brilliance of Millions of Suns, and He (the Supreme Lord Sriman-Narayana) is beyond all darkness (ignorance, avidhya, material nature, Prakruthi).
+</details>

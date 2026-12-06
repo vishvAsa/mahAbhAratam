@@ -97,6 +97,16 @@ Sri Krsna further expounds the same:
 <details><summary>Govindacharya</summary>
 
 'Sāṅkhya and Yoga are different,' say children, not savants. Whoso is well established in one, reapeth the fruits of both.'
+
+Those are lads (or uninformed men), or to whom wisdom has not yet bloomed, who utter that Sāṅkhya[^gov_5_4_1] (jñāna-yoga) and Yoga[^gov_5_4_2] (karma-yoga) differ from difference of fruit. Such men are no-paṇḍits (erudite men),—meaning that their understanding is shallow,—who would affirm that Karma-yoga can but lead to Jñāna-yoga, and that it is Jñāna-yoga alone that conducts to ātma-vision, thus making a distinction between the two, from the difference of fruit. (The fruit of karma being jñāna, and the fruit of jñāna being ātma-cognition).
+
+[^gov_5_4_1]: See ii-39, and iii-3, and commentaries thereon for an explication of he terms Sāṅkhya and Yoga. Briefly the former is Knowledge; the latter Work or Action.
+
+[^gov_5_4_2]: See ii-39, and iii-3, and commentaries thereon for an explication of he terms Sāṅkhya and Yoga. Briefly the former is Knowledge; the latter Work or Action.
+
+But this is not the case, inasmuch as the aim of both the Paths is but one, viz., ātma-vision. And that is realized by both, so long as one firmly adopts any one of them.
+
+The same (view) is further expanded :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -242,4 +252,11 @@ is practicing what is not according to shastra. So Bhashya is अकृत्स
 not have complete knowledge.
 
 Page 8 of 63
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“It is only the ignorant children (not skilled in Yoga), but not the learned, who speak of Saankhya (Jnaana-Yoga) and Yoga (Karma-Yoga) as two separate entities giving different results. A person who is firmly established in one of the above two (Karma-Yoga or Jnaana-Yoga), will certainly get the fruits of practicing both the Yoga-s.
+
+(Karma and Jnaana Yoga expert, Janaka did Kanya-dhaanam to Sri-Raama)
 </details>

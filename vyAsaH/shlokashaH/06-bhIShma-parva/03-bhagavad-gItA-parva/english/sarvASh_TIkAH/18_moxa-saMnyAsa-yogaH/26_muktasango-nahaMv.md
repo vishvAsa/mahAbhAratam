@@ -35,9 +35,50 @@ title = "26 मुक्तसङ्गोऽनहंवादी"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 An agent who is free from attachment, non-egoistic, endued with fortitude and enthusiasm, and unaffected by success or failure, is called Sāttvika.
+
+The threefold agent is being stated in the three verses beginning with: An agent etc. Free from attachment, ardent longing; non-egoistic, not given to boasting; fortitude, steadiness; enthusiasm, zeal; endued with, possessed of these, and unaffected, i.e., free from joy and despondency at the success or failure of a work that was undertaken—such an agent is called Sāttvika.
 </details>
 
 <details><summary>Telang</summary>
 
 That agent is called good, who has cast off attachment, who is free from egotistic talk, who is possessed of courage and energy, and unaffected by success or ill-success.
+</details>
+
+<details><summary>Ganguli</summary>
+
+The agent who is free from attachment, who never speaketh of himself, who is endued with constancy and energy, and is unmoved by success and defeat, is said to be of the quality of goodness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+An agent who is free from attachment, non-egotistic, endued with fortitude and enthusiasm and unaffected in success or failure, is called Sâttvika.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(18.26–28)*
+
+There is the "rightful" doer. He who acts  
+Free from self-seeking, humble, resolute,  
+Steadfast, in good or evil hap the same,  
+Content to do aright- he "truly" acts.  
+There is th' "impassioned" doer. He that works  
+From impulse, seeking profit, rude and bold  
+To overcome, unchastened; slave by turns  
+Of sorrow and of joy: of Rajas he!  
+And there be evil doers; loose of heart,  
+Low-minded, stubborn, fraudulent, remiss,  
+Dull, slow, despondent- children of the "dark."
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Liberated from attachment, not egoistic, endued with firmness and confidence, unchanged by success or failure, that actor is called pure. (26)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Liberated from attachment, not egoistic, endued with firmness and confidence, unchanged by success or failure, that actor is called pure. (26)
+
+** मुक्तसंगः =मुक्तः संगः येन सः** abandoned, attachment, by whom, he; **अनहंवादी = न अहं वदति इति** not, I, says, thus; **धृत्युत्साहसमन्वितः = धृत्या च उत्साहेन च समन्वितः** with firmness, and, with confidence, and, endowed; **सिद्धसिद्धोः = सिद्धौ च असिद्धौ च** in success, and, in failure, and; **निर्विकारः** unchanged; **कर्ता** actor; **सात्विकः** sâtvic; **उच्यते** is called.
 </details>

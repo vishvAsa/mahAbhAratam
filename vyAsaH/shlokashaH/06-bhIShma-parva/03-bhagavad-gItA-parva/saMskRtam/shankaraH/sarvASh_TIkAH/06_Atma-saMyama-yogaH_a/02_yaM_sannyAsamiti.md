@@ -285,6 +285,12 @@ Thereafter, now the Lord shows how Karma-yoga is helpful to Dhyana-yoga:
 <details><summary>Mahadeva Sastri</summary>
 
 Do thou, O Pâṇḍava, know Yoga to be that which they call renunciation ; no one, verily, becomes a Yogin who has not renounced thoughts.
+
+Do thou understand that the Yoga, which consists in performance of action, is that which those who are versed in the śruti and the smṛiti declare to be saṁnyâsa, the true renunciation which consists in the abandonment of all action as well as its fruit.
+
+(Question) :—On what point of similarity between Karma-Yoga which consists in the performance of action (pravṛitti) and the pure Saṁnyâsa which consists in abstaining from action (nivṛitti) is the representation of identity of the former with the latter based ?
+
+(Answer) :—There is of course a certain amount of similarity between Karma-Yoga and pure saṁnyâsa so far as the agent is concerned. For, he who is a pure Saṁnyâsin, who has renounced all actions as well as their accessories, abandons thoughts (saṁkalpa) concerning all actions and their fruits,—those thoughts causing the desires which impel one to action. A follower of Karma-Yoga, too, renounces thoughts of results, while he performs actions. This the Lord teaches in the following words : No devotee to action who has not given up the thought of reward can be a Yogin, a man of steadfastness ; for, the thought of reward causes unsteadiness of mind. That is to say, that devotee to action who has given up all thoughts of reward will become a Yogin, a man of steadfastness, a steady-minded man, inasmuch as all thought of reward which is the cause of unsteadiness has been given up.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -338,4 +344,15 @@ Do thou, O Pâṇḍava, know Yoga to be that which they call renunciation ; no 
 काम्य-कर्मानुष्ठातृभ्यो वैशिष्ट्यात् गौण्या वृत्त्या  
 निष्काम-कर्म-योगी संन्यासी च योगी च भवतीत्युच्यत इत्य् अर्थः ।  
 एवं निष्काम-कर्मयोगं स्तुत्वा तस्यावधिमाह—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२ ॥ चित्तवृत्तिनिरोधे योगेऽभ्यासवैराग्ययोरेव कारणत्वात्साक्षात्कर्मणोऽकारणत्वाद्योगपदार्थमाह-अन्तःकरणशुद्धिरूपमिति । कारणमात्रोक्तेर्निष्फलत्वात्परयत्नानुष्ठेयमिति । तथाच प्रवृत्त्युपयोगिनोऽनुष्ठेयस्य कर्मणि लाभान्न वैयर्थ्यमिति भावः । उफ्रियायाः करणकर्त्रोरपेक्षितलादाह-वेद्मुखेन मयेति
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हे पाण्डव, यं संन्यासम् ऽन्यास एवात्येरेचयत्ऽ इति प्राहुः, तं निष्कामकर्मानुष्ठानाख्यं योगमेव जानीहि । कुत इत्यत आह— न हीति । असंन्यस्तसंकल्पः अपरित्यक्तफलाभिसंधिः कश्चिदपि योगी न भवति । किं तु सर्वोऽपि योगी त्यक्तफलसंकल्प एव । हि यस्मादेवं तस्मात्फलत्यागसाम्यात्तृष्णारूपचित्तवृत्तिनिरोधसाम्याच्च गौण्या वृत्त्या कर्मैव संन्यासी योगी चेति स्तूयते, ऽअब्रह्मदत्तं ब्रह्मदत्त इत्याह; ते वयं मन्यामहे ब्रह्मदत्तसदृशोऽयमितिऽ इति महाभाष्योक्तन्यायात् । ऽन निरग्निर्न चाक्रियःऽ इति च निरग्नेरक्रियस्य च न वस्तुतः संन्यासित्वं योगित्वं च प्रतिषिध्यते; किं तु ऽअपश्चवो वा अन्ये गोऽश्वेभ्यः पशवो गोऽश्वाःऽ इतिवत्प्रशंसामात्रपरमिति न कश्चिद्विरोध इति भावः ।  
+एवं कर्मयोगं स्तुत्वा तस्य ध्यानयोगसाधनत्वमाह—
 </details>

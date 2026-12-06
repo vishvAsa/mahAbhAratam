@@ -148,6 +148,8 @@ They promote pain, sorrow and disease.
 <details><summary>Govindacharya</summary>
 
 'Dear to Rājasa-men is food, bitter, sour, saltish, over-hot, pungent, dry and burning; productive of pain, grief and illness.'
+
+The bitter, the acid; the most saltish,—very hot, very biting, dry (or hard) and burning kinds of food. Tīkshṇa are useless foods either because they are too hot or too cold. Rūksha or dry foods are those which are dry (and produce thirst). Vidāhinaḥ are those that cause a burning sensation. Such foods are liked by the Rajasa-full men. Those foods promote pain, grief and ailments, and also increase Rajas.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -338,4 +340,9 @@ rajas – as told earlier रजो रागात्मकं विद्ध�
 ात्ताप etc when  
 
 one thinks back after consuming these food items. Over a period of time they lead to diseases. So not only in this body, they can cause grief in future births also is the bhaava. Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those food items that are bitter (some varieties of alcoholic drinks), sour, very salty (some pickles), extremely hot, very pungent (hot-peppers), dry and produce a burning sensation (too many Chillies, and black-pepper), are all very dear to all those people with Raajasik nature (who are in the mode of passion) and such foods only produce pain, sorrow (grief) and diseases.
 </details>

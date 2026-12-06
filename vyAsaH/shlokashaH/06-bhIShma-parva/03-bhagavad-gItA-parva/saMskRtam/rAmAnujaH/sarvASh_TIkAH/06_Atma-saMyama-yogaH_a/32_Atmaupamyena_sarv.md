@@ -76,6 +76,14 @@ tht Yogin is deemed the highest; he is judged as having reached the summit of Yo
 <details><summary>Govindacharya</summary>
 
 'He is to be known as the superior yogī, Arjuna! who, by reason of ātma-similitude, looketh everywhere, on happiness or misery, as equal.'
+
+Ātma-similitude consists in the sameness of all ātmas as well as his (yogī's) own, in its native character of all-pervading consciousness.
+
+Knowing thus that ātma has no connection with happiness or misery, he looks on them as one like the other, whether they befal him or befal others;—happiness or joy in the shape of a son being born etc., and misery or grief in the shape of that son dying etc.—In other words, it is the same to him whether other people's sons are born or die, or his sons are born or die etc.
+
+He who looks on all joy and affliction with such supreme indifference, is to be classed as the highest yogī.
+
+Queries Arjuna:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -683,4 +691,11 @@ who are external with weapons etc but has not conquered the mind which needs to 
 
 tactfully (उपायत:).  
 उपायेन तु यत् शक्यं न तत् शक्यं पराक्रमै: - सुभाषितम्
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! A Yogi will reason out that all Souls are similar in all bodies and will treat happiness or distress in the same way (surpassed all dualities like hot-cold; pain-pleasure etc..,). Such a Yogi is considered as the most exalted among all the Yogis.
+
+(The essential Nature of the Soul is that of Knowledge, whether that Soul is in the body of a god or a human or an animal or a plant. A Yogi treats a happy event like the birth of a child or an unhappy event like the death of a child as two routine events. They are just two events for a realized Yogi – the birth of a person is simply a Soul accepting a body and the death of a person is simply a Soul leaving a body. So, a realized Yogi does not feel elated at the birth of a child or feel depressed at the death of a relative).
 </details>

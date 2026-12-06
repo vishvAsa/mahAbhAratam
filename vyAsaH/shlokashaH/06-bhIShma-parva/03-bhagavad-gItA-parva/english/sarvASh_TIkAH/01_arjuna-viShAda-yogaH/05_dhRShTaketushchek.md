@@ -36,3 +36,17 @@ title = "05 धृष्टकेतुश्चेकितानः"
 
 "Dhrishtaketu, Chekitāna, the valient king of Kāshi, Purujit, Kuntibhoja and that prince amongst men, the king of the Shibis.
 </details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Drishtaketu, Chekitâna and the valiant Kingof Kâshi Purujit and Kuntibhoja, and Shaivya,bull[^4]among men ; (5)
+
+[^4]: "The bull, as the emblem of manly strength andvigour, is often used as an epithet of honour."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Dhṛiṣhṭaketu, Chekitâna, and the valiant Râjâ of Kâshî; Purujit and Kuntibhoja, and Shaibya, bull among men ; (5).
+
+**धृष्टकेतुः** Dhṛiṣhṭaketu; **चेकितानः** Chekitana; **काशिराजः = काश्याः राजा** of Kâshî, the King; **च** and; **वीर्यवान्** valiant; **पुरुजित्** Purujit; **कुंतिभोजः** Kuntibhoja; **च** and; **शैब्यः** Shaibya; **च** and; **नरपुंगवः = नरेषु पुंगवः** among men, bull.
+</details>

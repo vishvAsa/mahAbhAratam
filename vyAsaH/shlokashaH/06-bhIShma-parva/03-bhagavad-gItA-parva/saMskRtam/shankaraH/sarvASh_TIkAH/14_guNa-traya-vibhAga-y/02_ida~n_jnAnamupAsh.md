@@ -148,6 +148,10 @@ The Lord says that association of this kind between the field and the Knower of 
 <details><summary>Mahadeva Sastri</summary>
 
 They who, having resorted to this knowledge, have attained to unity with Me, are neither born in the creation, nor disturbed in the dissolution.
+
+'Unity' (sâdharmya) here means 'identity.' It does not mean 'equality in attributes,' since in the Gîtâ-sâstra no distinction is made between the Îsvara and the Kshetrajña. And a declaration of the (true main) end (of knowledge) is here necessary to praise the knowledge.[^ms_14_2_1] They who, having resorted to this knowledge,—i. e., having practised the necessary means whereby to attain that knowledge,—have attained to identity with Me, the Supreme Lord, are neither born at the time of creation nor disturbed at the time of dissolution; i. e., they are not affected even at the time of Brahmâ's dissolution.
+
+[^ms_14_2_1]: If equality were meant here, then it would only be a statement of the fruit of dhyâna, not that of knowledge, of which the Lord is here speaking.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -165,4 +169,10 @@ They who, having resorted to this knowledge, have attained to unity with Me, are
 संभूति-प्रलय-हेतु-स्वाज्ञानाभावादित्यर्थः ।  
 एवं ज्ञान-प्रशंसया श्रोतारम् अभिमुखी-कृत्य  
 क्षेत्र-क्षेत्रज्ञ-संयोगो निखिल-कारणम् इति प्रकाशयति—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+इदं वक्ष्यमाणं ज्ञानं ज्ञानसाधनमुपाश्रित्यानुष्ठाय मम साधर्म्यं मद्रूपत्वमागताः प्राताः सन्तः सर्गेऽपि हिरण्यगर्भादिपूत्पद्यमानेष्वपि नोपजायन्ते, तथा तेषां प्रलयेऽपि न व्यथन्ति, न प्रलीयन्त इत्यर्थः। अत्र "मम साधर्म्यम्" इत्युक्त्वा मुक्तानामीश्वरसमानरूपत्वमेव, न त्वभेदः" इति रामानुजो बभ्राम। तत्तु "परमेश्वरस्वरूपत्वमेव तत्साधर्म्यं न तत्समानधर्मत्वम्, क्षेत्रज्ञेश्वरभेदाभावात्" इति भाष्यवचनैरेव चिकित्सितम्। न हि "क्षेत्रज्ञं चापि मां विद्धि" इत्युपक्रम्य "मद्भावायोपपद्यते" "नान्यं गुणेभ्यः कर्तारं यदा द्रष्टानुपश्यति। गुणेभ्यश्च परं वेत्ति मद्भावं सोऽधिगच्छति" इत्यादि मध्ये परामर्शपूर्वकम् "स गुणान्समतीत्यैतान्ब्रह्मभूयाय कल्पते" इत्युपसंह्रियमाणेऽस्मिन्ग्रन्थसंदर्भे जीवेश्वरभेदवादः स्वारस्यमश्नुते। किं च "निरञ्जनः परमं साम्यमुपैति" इति त्वन्मतसाधकत्वेनाभिमतश्रुतौ "परमं साम्यम्" इत्यभेद एवोच्यते, कि यत्यपि भेदे सति तद्याप्यधर्मप्रयुक्तवैलक्षण्यावश्यंभावेन परमसाम्यायोगात्। अतः श्रुतिरेवेयम् "मम साधर्म्यम्" इत्यस्य मत्स्वरूपत्वमित्यर्थमानयति। अपि च प्रत्येकं मुक्तिसाधनत्वेन त्वदभिमतयोनिरन्तरचिन्ताभरन्यासरूपयोर्भक्तिप्रपत्त्योः स्वरूपतः कर्मापेक्षानपेक्षाभ्यामावृत्त्यनावृत्तिभ्यां च विषमत्वेन तयोर्मिथस्तारतम्यात्तत्साध्यमुक्तावप्यग्निहोत्रदर्शपूर्णमासज्योतिष्टोमसाध्यस्वर्गे इव साम्यं न भवतीत्याद्यन्यत्र विस्तरः ।  
+एवं प्रशंसया श्रोतारमभिमुखीकृत्य प्रथमं तावदीश्वराधीनयोरेव प्रकृतिपुरुषयोः सर्वभूतहेतुत्वं न तु स्वतन्त्रयोरित्यमुमर्थे दर्शयाति द्वाभ्याम्—
 </details>

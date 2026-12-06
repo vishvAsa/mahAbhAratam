@@ -120,6 +120,32 @@ You, who were till now known to me as the most distinguished of the race of Yadu
 'Thou art to be known as the Supreme Imperi-
 
 shable; Thou art the great Shelter of this Kosmos; Thou art the Undecaying; the Shield of the Permanent Dharma; and I ken, Thou art the Primal Purusha.'
+
+ed in Kamalāsana. vide Ṣruti, 'Brahmaṇaḥ putrāya jyeshṭhāya ṣresh-ṭhāya', = the noble eldest son of Brahmā.
+
+Thou art the Supreme Akshara, or the Imperishable (=Unchanging), declared as that which is to be known, in such Upanishad Texts as:—
+
+‘There are two Vidyas (sciences) to be learnt’ etc.[^gov_11_18_1]
+
+[^gov_11_18_1]: Mund: Up: I-1-4: Dve vidye veditavye.’
+
+Nidhānam = Shelter = Support = Prop (of the Universe).
+
+Avyayaḥ = That which can never exhaust, for in what-ever aspect, or character, or manifestation, Thou willest to be, so dost Thou evèr remain.
+
+The Shield of the Permanent Dharma = The Protecter of the Eternal Laws of Virtue etc., embodied in the Vedas, by incarnating Thyself in any of the known ways (such as Rāma, Kṛishṇa etc).
+
+Thou art the Primal Purusha or Ancient Spirit as declared in such Upanishad-passages as:
+
+‘I understand this Purusha the Magnificent’ etc.[^gov_11_18_2]
+
+[^gov_11_18_2]: Tāit: Araṇ III-12; and Purusha-Sūkta: Ved-āham etam Purusham Mahāntam &c.
+
+‘The Sublimer than the sublime, Purusha’.[^gov_11_18_3]
+
+[^gov_11_18_3]: Mund: Up: I-1-4: Dve vidye veditavye.’
+
+That, this Thou art, I understand; i. e., Thou, the Ornament of the Yadu-race, hast Thyself appeared to Me as such.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -575,4 +601,11 @@ direct vivid perception of Lord – explained in bhashya as इदानीं �
 Brahmanandagiribhashya says – एतावन्तं कालम् अपरिमितबलपराक्रमशाली सर्वलोकमान्यस्त्वं महापुरुष इत्येव  
 स्थितम् । इदानीम् एतदैश्वर्यप्रदर्शनात्परं ब्रह्मैव त्वमिति निश्च  
 यो मम जात इत्यर्थ: ।
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”You are the Imperishable, Supreme Lord to be realized through the authorized Scriptures (Vedha-s, Upanishath-s, etc..,). You are the Supreme Substratum for all the Universes. You are the Immutable (Avyaya), the Guardian (Protector) of the eternal Dharma-s (laws of the Universe that are ageless) and I realize that You are the Supreme Purusha (who is ever-lasting, since time immemorial).
+
+(Mundaka-Upanishat 1-1-4 says that the Supreme Imperishable Person Sriman-Naaraayana is the only one to be realized: “द्वे विद्ये वेदितव्ये इति ह स्म यद् ब्रह्म-विदो वदन्ति परा चैवापरा च“. The Thaiththiriiya-AaraNyaka 3-12-7 says that the Supreme Lord Sriman-Naaraayana alone is the Purusha to be realized, who is blazing like a Sun, who is beyond all the dark matter - Thamas - “वेदाहम् एतं पुरुषं महान्तम् आदित्य-वर्णं तमसः परस्तात्”; and the Mundaka-Upanishat 3-2-8 glorifies the same Supreme Lord Sriman-Naaraayana as “…. परात् परं पुरुषम् उपैति दिव्यम्“. That Parama-Purusha is Immutable, without any change in His Swaruupa, GuNa, Vibhava, AiSwarya etc.., ).
 </details>

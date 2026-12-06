@@ -35,9 +35,37 @@ title = "09 न च"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 These acts (of creation, etc.) do not bind Me, O Arjuna, who remain unattached to them like one indifferent.
+
+But then, how is it that You who are performing such various actions are not bound by them like the embodied soul? Anticipating such a question the Lord says: These acts etc. These acts of creation etc. do not bind Me. Attachment to actions is the cause of bondage. I have not that attachment, being one whose desires are already fulfilled. Therefore, in the case of Myself, who remain like one indifferent, they do not lead to bondage. Agency is incompatible with indifference, and indifference with agency; therefore it is stated, 'like one indifferent'.
 </details>
 
 <details><summary>Telang</summary>
 
 But, O Arguna! these actions do not fetter me, who remain like one unconcerned, and who am unattached to those actions.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+These acts do not bind Me, sitting as one neutral, unattached to them, O Dhananjaya.
+
+> *Note:* These acts—which involve the unequal creation and dissolution of the universe.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Yet these great makings, Prince! involve Me not  
+Enchain Me not! I sit apart from them,  
+Other, and Higher, and Free; nowise attached!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Nor do these works bind me, O Dhananjaya, enthroned on high unattached to actions.(9)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Nor do these works bind me, O Dhanañjaya, enthroned on high, unattached to actions. (9)
+
+**न** not; **च** and; **माम्** me; **तानि** these; **कर्माणि** works; **निबध्नंति** bind; **धनंजय** O Dhanañjaya; **उदासीनवत्** like indifferent; **आसीनं** seated; **असक्तं** unattached; **तेषु** in those; **कर्मसु** action.
 </details>

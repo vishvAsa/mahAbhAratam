@@ -35,9 +35,35 @@ title = "49 दूरेण ह्यवरम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Far inferior is work (prompted by desire) to work done through wisdom, O Dhananjaya. Take refuge in wisdom; those who are impelled by results are miserable.
+
+But work prompted by desire is very inferior. This is being stated: Far inferior, etc. Work done through wisdom, i.e., Karma-Yoga performed with one-pointed determination, or (it may mean) Karma-Yoga which is the means to wisdom. Compared with this, work prompted by desire is far, extremely, inferior. Because it is so, therefore take refuge in wisdom, knowledge, i.e., perform Karma-Yoga; (or it may mean) take refuge in the Lord, the Saviour who abides in the intellect. But those who are impelled by results, the man of desire, are miserable or watched. For the Śruti says: “He, O Gārgi, who departs from this world without knowing this Immutable, is miserable” (Brih. 3.8.10).
 </details>
 
 <details><summary>Telang</summary>
 
 Action, O Dhanañgaya! is far inferior to the devotion of the mind. In that devotion seek shelter. Wretched are those whose motive (to action) is the fruit (of action).
+</details>
+
+<details><summary>Ganguli</summary>
+
+This equanimity is called Yoga (devotion). Work (with desire of fruit) is far inferior to devotion, O Dhananjaya.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Work (with desire) is verily far inferior to that performed with the mind undisturbed by thoughts of results. O Dhananjaya, seek refuge in this evenness of mind. Wretched are they who act for results.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Far lower than the Yoga of Discrimination[^51] of Atma")is action, O Dhananjaya. Take thou refuge inthe Pure Reason[^44]; pitiable are they who workfor fruit. (49)
+
+[^51]: "Union with Buddhi, the innermost sheath (orvehicle
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Far lower than the Yoga of Discrimination is action, O Dhanañjaya. Take thou refuge in the Pure Reason; pitiable are they who work for fruit. (49)
+
+**दूरेण** by far; **हि** indeed; **अवरं** inferior; **कर्म** action; **बुद्धियोगाद् = बुद्धेः योगात्** of discrimination, than the yoga; **धनंजय** 0 Dhanañjaya; **बुद्धौ**in (the) Pure Reason; **शरणं** refuge; **अन्विच्छ**, seek; **कृपणाः** pitiable; **फलहेतवः = फलं हेतुः येषां ते** fruit, motive, whose, they.
 </details>

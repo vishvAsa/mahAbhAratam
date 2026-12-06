@@ -172,6 +172,10 @@ The conseences of these natures are being stated:
 <details><summary>Mahadeva Sastri</summary>
 
 Ostentation, arrogance and self-conceit, anger as also insolence, and ignorance, belong to one who is born, O Pârtha, for a demoniac lot.
+
+Here follows a description of the demoniac (âsuric) nature:
+
+Ostentation: pretending to be righteous. Arrogance: pride of learning, wealth, high connection, etc. Insolence: in speech; e. g. to speak of the blind as having eyes, of the ugly as handsome, of a man of low birth as one of high birth, and so on. Ignorance: misconception of duties and the like.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -193,4 +197,15 @@ Ostentation, arrogance and self-conceit, anger as also insolence, and ignorance,
 कस्यैतानि विशेषणानि भवन्तीत्यत आह—अभि जातस्येति ।  
 हे पार्थ ! असुराणाम् इयमासुरी संपद्-राजसी, तामभि जातस्य पुरुषस्य दम्भादीन् यज्ञानान्तानि ज्ञानानधिकारितासूचकानि षड् लिङ्गानि भवन्ति ।  
 अनयोः संपदोः फलमाह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+धार्मिकत्वख्यापनरूपं धर्मध्वजित्वं दम्भः । धनविद्यादिनिमित्तो गर्वो दर्पः । अतिमानो व्याख्यातः । अभिज्वलनात्मकश्चित्तवृत्तिविशेषः क्रोधः । निष्ठुरत्वं पारुष्यम् । कृत्याकृत्यविवेकशून्यत्वमज्ञानम् । एते दम्भाद्यज्ञानान्ताः षड् दोषाः आसुरीं संपदमभिजातस्य असुरयोग्यां रजस्तमोमयीमशुभवासनामभिलक्ष्य जातस्य कुपुरुषस्य भवन्ति ।  
+आसुरसंपदमुक्त्वा तद्विरोधित्वेन दैवसंपदोऽधिकारिविशेषणत्वं दर्शयति—
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+सर्वेति । सर्वयोनिषु देवाद्यासु मूर्तयः संस्थानानि विशिष्टानि भूतानि । तासां महद्योनिरहं ब्रह्म वासुदेवः ।
 </details>

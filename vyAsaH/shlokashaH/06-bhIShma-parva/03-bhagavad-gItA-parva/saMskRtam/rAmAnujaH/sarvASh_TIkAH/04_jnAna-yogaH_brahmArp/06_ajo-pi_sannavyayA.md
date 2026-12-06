@@ -345,6 +345,72 @@ Thus constured, there is no contradiction also between what was taught earlier a
 <details><summary>Govindacharya</summary>
 
 'Birthless, and of nature Imperishable, and Lord of all beings, yet do I establish Myself in my own Prakṛiti (matter), and will (māyā) Myself to be born.'
+
+Never divesting Myself of My essential attributes of Suzerainty, that of being Birthless, of being Exhaustless (avyaya), of being the Lord of all, et cetera, I go into birth, of My own free choice, by planting Myself in My own native (material) nature.
+
+Prakṛiti = substance literally, or the material part of My nature, or nature itself.
+
+'I enter into My own nature, take on My own form, and with My own free-choice, I take on births.' This is the purport.
+
+The forms or shapes in which I make Myself visible are such as are described in such Śruti passages as:—
+
+‘Him, Who is of Sun-color, Who is beyond tamas (darkness).’[^gov_4_6_1]
+
+[^gov_4_6_1]: ‘Āditya varṇam tamasaḥ parastāt.’ Śvet-Up°. III-8. yaj. 31. 18
+
+‘Him, Who dwells beyond rajas (matter)’[^gov_4_6_2]
+
+[^gov_4_6_2]: ‘Kshayantam asya rajasaḥ-parāke.’ Tait. Samh. II-2-12. 1.
+
+‘He, the Spirit in the interior of the sun, of golden hue.’[^gov_4_6_3]
+
+[^gov_4_6_3]: ‘Ya esho antar-āditye hiraṇmayaḥ Purushaḥ.’ Chh: Up°. I-66.
+
+‘That Spirit in it (the heart), Who is mind-pervaded (i.e., Whom a cleansed mind perceives), the Immortal, the Golden.’[^gov_4_6_4]
+
+[^gov_4_6_4]: ‘Tasminn-ayam Purusho manomayaḥ, amṛito hiraṇmayaḥ.’ Tait: Up°. I-6-1.
+
+‘All the unwinking (devas), (or the winking = man etc.,) sprang from the lightning-like Spirit.’[^gov_4_6_5]
+
+[^gov_4_6_5]: ‘Sarvenimeshā jajñire vidyutaḥ purushād-adhi.’ Tait: Nārā. I-1-8.
+
+‘He of resplendent Form, the Firm-resolved, and Subtile-souled like space (ākāśa).’[^gov_4_6_6]
+
+[^gov_4_6_6]: ‘Bhārūpas sattya-saṅkalpa ākāṣ-ātmā.’ Chh: Up°. III-14-2.
+
+‘He is All-act, All-desire, All-odour, All-taste.’[^gov_4_6_7]
+
+[^gov_4_6_7]: ‘Sarva-karmā Sarva-kāmas Sarva-gandhas Sarva-rasaḥ.’ Chh: Up°. III-14-2.
+
+‘Whose raiment is gold-colored.’[^gov_4_6_8] etc., etc.
+
+[^gov_4_6_8]: ‘Māhārājanam vāsaḥ.’ Bṛi: Up°. IV-3-6.
+
+Ātma-māyā = Ātmiyāyā māyayā = By My own native Māyā or will (or will-power).’
+
+Māyā meaning will, knowledge, consciousness, intelligence or understanding is from the authority:—‘Māyā vayunam jñānam’ (nighant). (7 1 ...)
+
+Famous authors have used māyā in the above sense, as for example:—
+
+‘By His intelligence (or omniscience = māyā), He knows the ‘goods’ and ‘bads’ of His creatures.’[^gov_4_6_9] 'By My intelligence' or 'by My knowledge', means: 'by My will (saṅkalpa = resolve).
+
+[^gov_4_6_9]: ‘Māyayā satatam vetti prāṇināñcha śubhāaśubham.’ Also consult Bhagavad-vishaya Vol. III, p. 1264. Also See Vedānta-Tatva-Sāra (Benares Edition) on Māyā, and Śāṇḍilya Sūtras.
+
+By My (free)-will, thus, I am born, but not laying aside My essential (godly) attributes of, viz; the being evil-Opposed, the being the Abode of Glorious Perfections, the being the Lord of all, etc.
+
+I take on forms as pertain to the devas (celestial beings), man (terrestrial creatures), and so on: and manifest Myself as if I were of their nature, by My own free choice. It is this that is voiced in the Śruti:—
+
+'Being Unborn, He is (yet) born Multiform.,'[^gov_4_6_10] etc., meaning that Īśvara incarnates in manifold ways as like the devas, like man etc.,—only so far is He in common with His creatures. As for taking, birth it is, in His case, by free-will, whereas in the case of the creatures, it is impelled by karma.
+
+[^gov_4_6_10]: 'Ajāyamāno bahudhā vijāyate.' (Tait: Āraṇ: III-13).
+
+In declaring this sense, the previous verse, viz; 'Many births have past for Me; for thee also, Arjuna!. I remember them all etc.' (iv-5), and the following verses viz:
+
+'Then do I create Myself.' (iv-7);
+
+'Whoso understandeth rightly, thus, My births and Works etc.' (iv-9),—are one in agreement.
+
+The times of the Avatāras are now indicated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -1117,4 +1183,11 @@ The answer to the question ‘when do you manifest thus’ asked by Arjuna is gi
 is indicated in Bhashya as जन्मकालमाह.  
 
 Page 22 of 105
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Inspite of My being without any Birth (Aja), and also of immutable nature (Avyaya - possessing imperishable Jnaana, Sakthi and Anandha) and also the Lord of all beings (iiSvara), yet, I am born - Incarnate on My own free-will, employing My own non-material form of SuDhdha-Sathva-PrakRuthi.
+
+(There are many Upanishath references to establish the Supremacy of Bhagavaan Sri-Krishna, that He is Aja – one who does not take a birth due to Karma, like all other Souls. ShwethaSwathaara-Upanishat in 3-8 says that He is of Sun-like colour, and who is beyond the darkness – “वेदाहम् एतं पुरुषं महान्तम् आदित्य-वर्णं तमसः परस्तात् । ..“. Also Chandhogya-Upanishat in 1-6-6 says that the Supreme Lord Sriman-Narayana is the Golden person within the Sun “… य एषो ऽन्तर् आदित्ये हिरण्मयः पुरुषो दृश्यते …“. Also, Chandhogya-Upanishat in 3-14-2 says that the Supreme Lord’s form is light, His form is Truth.., “मनो-मयः प्राण-शरीरो भा-रूपः सत्य-सङ्कल्प आकाशात्मा सर्व-कर्मा सर्व-कामः सर्व-गन्धः सर्व-रसः सर्वम् इदम् अभ्यात्तो ऽवाक्य् अनादरः ॥“).
 </details>

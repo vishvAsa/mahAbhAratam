@@ -82,6 +82,18 @@ who is moved by 'delight and grief' in war etc., is one who is elated or depress
 <details><summary>Govindacharya</summary>
 
 'That is Rājasa-Actor who is ambitious, fruit-seeking, niggardly, hurtful, impure, and enslaved by joy and grief.'
+
+Ambitious (rāgī)=An eager desiring after fame, power honor, or distinction.
+
+Fruit-seeking=expecting to reap the benefits of work done.
+
+Niggardy (lubdha)=The being unwilling to incur expenditure demanded by a work.
+
+Hurtful (hiṁs-ātmaka)=The getting of a work done by subjecting others to cruelty.
+
+Impure (aśuchiḥ)=The being destitute of (personal and other) holiness, a prerequisite for work.
+
+And a slave to joy and grief, consequent on success or failure attending any work such as war;—such is the Rājasa-Actor.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -232,4 +244,11 @@ this is explained as the bad quality of not willing to spend for materials which
 अशुचि: - It is not general uncleanliness that is meant here. One may be considered शुचि for स्पर्शन  
 
 but that alone does not make one eligible for performance of karma. So what is meant here is lack of purity needed for performance of karma as prescribed for that karma. Page 64 of 83 [[P65]] Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Infatuation for wealth leads to Raajasik & sleepiness to Thaamasik modes)
+
+“That Karthaa (the agent doing the action, doer) is considered Raajasik (in the mode of passion), who is very passionate (aspiring for name and fame), who craves for the fruits of all his actions, very greedy, will hurt others (cruel with regards to all work-ethics) and impure (in thought, speech and actions) and who is prone to celebrate a little success (pleasure) and gets depressed in failure (pain).
 </details>

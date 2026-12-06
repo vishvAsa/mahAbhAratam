@@ -15,4 +15,23 @@ title = "32 श्री भगवानुवाच"
 <details><summary>Subba Rau</summary>
 
 The blessed Lord said: I am Kâla, the destroyer of the world, perfect and all-pervading; to destroy these people I have come here; except thee all these will cease to be, viz., the warriors who are arrayed in the opposing armies.
+
+V. Kāla : (from a root Kala having several meanings) (1) full of or perfect in every kind of excellence; (2) one that binds down the world, destroys it, enlightens it and so on. Pravriddha: (1) One without beginning or end, (2) pervading all time and space; hence perfect. Except thee: includes some others also, all the Pandavas, Asvatthama, Kritavarma, and Kripa. Opposing armies: the plural is with reference to the many Akshowhinis or myriads on both sides. (32.)
+
+A. In the second Adhyaya when Arjuna expressed his doubt as to the victory he has been told that in spite of the doubt it was worth fighting, since victorious or vanquished he is sure to gain fame on earth or Svarga after death. Now he is urged to go to fight, since the result or victory cannot be doubted.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+‘कालोऽस्मि’ इत्यादिश्लोकत्रयाक्षरार्थस्तु एवमर्थितस्य भगवत उत्तरमिदम्– भगवानुवाच– कालोऽस्मीत्यादि ॥ कालशब्दो जगद्बन्धनच्छेदनज्ञानादिनाना-धर्मविशिष्टभगवद्वाची । ‘उग्ररूपः किमर्थः’ इति प्रश्नस्य परिहारः– लोकक्षयकृदिति ॥ प्रवृद्धः वृद्धेर्धात्वर्थत्वेऽपि साऽत्र देशतः कालतश्च सदातनी विवक्षितेति परिपूर्णो ऽनादिनित्य इति वा । लोकस्य क्षयकृद्भवान् इह युद्धमण्डले विद्यमानान् जनान् युगपद्बहून् प्रत्यक्षत एव संहर्तुं प्रवृत्तोऽस्मीत्यत ‘इह’ इति विशेषोक्तिः । पार्थानामपि संहरणे किं प्रवृत्तः ? नेत्युच्यते– ऋतेऽपीति ॥ त्वां धर्मादिपाण्डवान्, अश्वत्थामानम्, कृतवर्माणं च ऋते इति समुच्चयार्थोऽपि-शब्दः । त्वा त्वाम्् ऋते इत्यत्र, ‘ऋते द्वितीया च’ इति चान्द्रसूत्राद् द्वितीया । ‘प्रत्यनीकेषु’ इत्यत्र सेनाद्वयस्यापि प्रत्यनीकत्वं परस्परतयाऽवगन्तव्यम् । अक्षोहिण्यादीनां बहुत्वाद् बहुवचनम् । सर्वे योद्धारः सेनाद्वयगता अपि ॥ ३२ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" कालः कलितसम्पूर्णसद्गुणत्वाज्जनार्दनः । संहारात् सर्ववित्त्वाद्वा सर्वविद्रावणेन वा ॥ " इति महावाराहे । अपिशब्देन भ्रात्रादीनप्यृते ॥ ३२-३३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+कालयतीति कालः। जगत्वकलयनस्य संस्थानस्योत्पत्तिलयादेश्च कर्ता प्रकर्षेण वृद्धः = परिपूर्णः, अनादिनित्यो वा। लोकानां क्षयकृत् सदा क्षयकर्ताऽपीदानीं युगपद्वहून् दुर्योधनादीन् प्रत्यक्षेण संहर्तुमिह प्रवृत्तः। उग्ररूपं किमर्थम् ? इति प्रश्नपरिहारायोक्तम् - लोकक्षयकृदिति॥ उक्तमुपपादयति - ऋतेऽपीति॥ अपिपदात् ते भ्रात्रादीनपि विनेत्यर्थः¹ अष्टादशाक्षोहिणीरूपेषु प्रत्यनीकेषु प्रतिपक्षभूतेष्वनीकेषु सैन्येषु येऽवस्थिताः ते सर्वे अपि न भविष्यन्ति न स्थास्यन्ति, किन्तु मरिष्यन्तीत्यर्थः। भीष्मद्रोणादयो ये योद्धुमनर्हत्वेन त्वयोक्ताः, ते मयैव निहताः। तत्र विषादं मा कार्षीरित्याह - तस्मादिति॥
 </details>

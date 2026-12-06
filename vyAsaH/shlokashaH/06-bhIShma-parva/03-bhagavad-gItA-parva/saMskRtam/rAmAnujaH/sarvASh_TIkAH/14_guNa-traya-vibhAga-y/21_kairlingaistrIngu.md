@@ -74,6 +74,10 @@ How does he, i.e., by what means does he cross beyond the three Gunas, the Sattv
 <details><summary>Govindacharya</summary>
 
 'By what signs is he to be (recognized), O Lord! who has surmounted these three qualities? What is his conduct, and how doth he step beyond these qualities?'
+
+Liṅga = signs = Characteristics which distinguish the person who has surmounted the three qualities. Āchāra = conduct or his behaviour in life, connoting his nature.
+
+How = by what means he transcends the qualities, Satvam etc?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -278,4 +282,11 @@ can know only through external signs. Hence this question is raised separately i
 The word कथम् here is about the way it becomes a means and not raised as an objection. The  
 
 question is ‘by which means does he cross over the three gunas’. Page 41 of 53
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna asked: “O Prabhu! (Bhagavaan Sri-Krishna) What are the characteristics of a person who crossed beyond the three GuNa-s? How does that person behave and how did that person cross beyond the three GuNa-s (and became GuNa-athiitha)?
+
+(What are the distinguishing features of a person who went beyond the three GuNa-s and how did that person attain that state? How to identify such persons? What will they speak, eat, sleep, pray, do, don’t do and how did they cross the three GuNas?).
 </details>

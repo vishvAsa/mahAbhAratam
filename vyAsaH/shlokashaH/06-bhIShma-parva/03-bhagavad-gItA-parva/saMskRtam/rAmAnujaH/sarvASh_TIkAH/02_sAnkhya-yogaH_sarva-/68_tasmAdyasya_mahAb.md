@@ -46,6 +46,10 @@ Sri Krsna now speaks of the state of attainment by one whose senses are subdued 
 <details><summary>Govindacharya</summary>
 
 'Therefore, O mighty-armed! whose senses have in every way been withdrawn from their objects, his wisdom (or will) is established.’
+
+Therefore in the manner expounded by Me thus, whoso, with his mind entered into Me—a Holy Subject for contemplation—has his senses in every way completely abstracted from their objects, to him belongs the establishment (or installation) of his wisdom (or will) in ātmā.
+
+The attainments of the man who has subjugated senses, and whose mind is in pure serenity, is now mentioned:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -105,4 +109,9 @@ is opposed to getting steadfast knowledge or wisdom.
 senses only a mind which is firmly established in Lord is the cause is reminded here.
 
 Page 25 of 33
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Therefore, O mighty-armed! (Arjuna) Wisdom (regarding the true nature of the Soul) is perfectly set for a person whose senses are restrained in every way, from following the sense-objects (if not, the mind goes astray, in all directions, with no aim at all, and will fail to reach the desired destination – Sri-VaikunTam, the Parama-Padham).
 </details>

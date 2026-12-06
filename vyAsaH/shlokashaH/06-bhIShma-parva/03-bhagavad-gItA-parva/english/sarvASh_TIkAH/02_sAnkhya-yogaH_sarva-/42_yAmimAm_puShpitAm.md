@@ -35,9 +35,43 @@ title = "42 यामिमाम् पुष्पिताम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The dull-witted, whose minds are full of desire, who regard heaven as their highest goal, who are enamoured of the panegyric statements in the Vedas and assert that there is nothing else (higher than this), speak familiar flowery words about numerous kinds of rites (prescribed by the Vedas) producing birth, actions, and their results, as the means to enjoyment and power. Those who are attached to enjoyment and power, and whose minds are carried away by these (flowery words) do not attain one-pointed determination leading to concentration on the Lord.
+
+One may question: Why do not even persons with desire give up desires which are difficult to fulfil, and take to this one-pointed determination? This is being answered: The dull-witted etc. The connection is with the stanza after next as follows: One-pointed determination leading to concentration is not attained by those whose minds are carried away by the flowery words—fine words that are appealing for the time being like a poisonous creeper in blossom—of those who refer to the mention of heaven etc., in the Vedas and say that it only sets forth results constituting the highest end of human life (Liberation). Why do they talk like that? Because they are dull-witted, unwise. The reason for their dullness is that they are enamoured of, i.e., are satisfied with, only the panegyric statements in the Vedas, like: "For everlasting indeed is the merit of those who perform the rite that lasts for four months", "We have drunk the soma juice and have become immortal" (RV. 8.48.3) etc. Therefore they assert that there is nothing else, no other entity called God higher than that to be attained (42). For this very reason they are people whose minds are full of desire, and hence they regard heaven as their highest goal. They speak familiar, flowery words—this is the connection—about numerous kinds of rites producing birth, actions done in them and their results, as the means to enjoyment and power (43). And, therefore, Those who are attached to, are intent on, enjoyment and power, and whose minds are carried away, attracted, by these flowery words, do not attain one-pointed determination leading to concentration of the mind, turning it exclusively towards the Lord. 'Vidhiyate' is an instance of reflexive use (44).
 </details>
 
 <details><summary>Telang</summary>
 
 The state of mind consisting in firm understanding regarding steady contemplation does not belong to those, O son of Prithâ! who are strongly attached to (worldly) pleasures and power, and whose minds are drawn away by that flowery talk which is full of (ordinances of) specific acts for the attainment of (those) pleasures and (that) power, and which promises birth as the fruit of acts --(that flowery talk) which those unwise ones utter, who are enamoured of Vedic words, who say there is nothing else, who are full of desires, and whose goal is heaven.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(2.42–46)*
+
+In this (the Yoga system) there is no waste of even the first attempt. There are no impediments. Even a little of this (form of) piety delivers from great fear. Here in this path, O son of Kuru, there is only one state of mind, consisting in firm devotion (to one object, viz., securing emancipation). The minds of those, however, that are not firmly devoted (to this), are many-branched (un-settled) and attached to endless pursuits. That flowery talk which, they that are ignorant, they that delight in the words of the Vedas, they, O Partha, that say that there is nothing else, they whose minds are attached to worldly pleasures, they that regard (a) heaven (of pleasures and enjoyments) as the highest object of acquisition,--utter and promises birth as the fruit of action and concerns itself with multifarious rites of specific characters for the attainment of pleasures and power,--delude their hearts and the minds of these men who are attached to pleasures and power cannot be directed to contemplation (of the divine being) regarding it as the sole means of emancipation. The Vedas are concerned with three qualities, (viz., religion, profit, and pleasure).
+
+Be thou, O Arjuna, free from them, unaffected by pairs of contraries (such as pleasure and pain, heat and cold, etc.), ever adhering to patience without anxiety for new acquisitions or protection of those already acquired, and self-possessed, whatever objects are served by a tank or well, may all be served by a vast sheet of water extending all around; so whatever objects may be served by all the Vedas, may all be had by a Brahmana having knowledge (of self or Brahma).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+*(2.42–44)*
+
+O Pârtha, no set determination is formed in the minds of those that are deeply attached to pleasure and power, and whose discrimination is stolen away by the flowery words of the unwise, who are full of desires and look upon heaven as their highest goal and who, taking pleasure in the panegyric words of the Vedas, declare that there is nothing else. Their (flowery) words are exuberant with various specific, rites as the means to pleasure and power and are the causes of (new) births as the result of their works (performed with desire).
+
+> *Note:* Samâdhi has been rendered into 'mind' in the above. The generally accepted significance of the term (absorption in God-consciousness produced by deep meditation) would give an equally consistent and happy meaning: Persons attached to pleasure and power cannot have perfect steadiness of mind in divine meditation.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas[^42],O Pârtha,saying : “ There is naught but this”; (42)
+
+[^42]: "The Hindu Scriptures."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Flowery speech is uttered by the foolish, rejoicing in the letter of the Vedas, O Pârtha, saying: “There is naught but this.” (42)
+
+** याम्** which; **इमां** this; **पुष्पितां**Flowery;**वाचं** speech; **प्रवदंति**utter; **अविपश्चितः** the un-wise;**वेदवादरताः = वेदस्य वादे रताः** of the Veda, in the word, rejoicing; **पार्थ** Pârtha; **न** not; **अन्यत्** other; **अस्ति** is; **इति** thus ; **वादिनः** saying.
 </details>

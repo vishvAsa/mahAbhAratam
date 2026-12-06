@@ -79,6 +79,8 @@ Now, He teaches the cause of continuing births as divinities etc., of those born
 <details><summary>Govindacharya</summary>
 
 'Of every form, Kaunteya! that is born of every womb, the great womb of all is matter, and I am the seed-giver, the father.'
+
+Whatever forms are seen to proceed from the wombs of Devas, Gandharvas, Yakshas, Rakshas, man, animals beasts, birds, serpents etc., matter-stuff is the great field of conception, i. e., the material nature that transforms itself into the variations, Mahat etc., with the aggregate of the animate Element imbedded by Me therein, is the cause. I am the father i. e, I am the Imbedder or Uniter, according to circumstances, determined by each one's (soul's) karma.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -281,4 +283,11 @@ Then to the doubt that there is one योनि prakruti and one father – Bha
 so much variety in the creation is explained as तत्र तत्र तत्तत् कर्मानुगुण्येन. The karma of each being  
 
 is different and accordingly such wonderful variety of beings are born with various wonderful bodies.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (Kunthi’s son, Kauntheya) All beings that are born in any and all wombs, it is PrakRuthi, the great womb - Mother and I am the seed-imbedding father of all Souls.
+
+(All beings taking birth in different wombs include Yaksha, Kinnara, GanDharva, Kimpurusha, Naaga, Sura, Nara, thiryak – animals, birds, snakes, plants and trees etc…, and for all of them Brahman – PrakRuthi is the womb, the mother. It is Bhagavaan Sri-Krishna who is the Father, implanting the seed, imbedding the germ-seed – the Sentient Souls into that Womb of PrakRuthi, according to the individual Karma-Phalam that all these Souls have to go through, with an appropriate body. In the Vedhic way of Creation, there are 26 Thathva-s – 1: PrakRuthi – the non-sentient, Achethana, matter; 2: Mahat – sometimes referred to as BuDhdhi – discriminative intellect; 3: Ahamkaara – the ego – the I-ness; 4: Manas – the mind; 5 to 9: The 5 Senses of Knowledge – Jnaana-Indhriyas – Thvak-Chakshu-Srothra-Jihva-GhraaNa – Skin, Eyes, Ears, Tongue and Nose; 10 to 14: The 5 Senses of Action – Karma-Indhriyas – Vaak-PaaNi-Paadha-Paayu-UpasTha – Mouth to talk, Hands to do things, Feet to walk, Excretory organ for eliminating and Genitals for procreation; 15 to 19: The 5 Subtle-Elements – Thanmaathra-s – Sabdha, SparSa, Ruupa, Rasa and GanDha – Sound as heard, Touching as sensation, Form as seen, Taste as experienced, Fragrance as smelled; and 20 to 24: The 5 Gross Elements – Pancha-Maha-Bhuutha-s – PruThvi-Aapa:-Thejo-Vaayu-AakaaSa: - Earth, Water, Fire, Wind and Ether – AkaaSa; 25: Purusha – the Sentient, Chethana, the Self; and 26: The Parama-Purusha – the Supreme Lord, Bhagavaan Sriman-Narayana / Bhagavaan Sri-Krishna).
 </details>

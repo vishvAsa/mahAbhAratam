@@ -92,4 +92,13 @@ title = "02 अधियज्ञः कथम्"
 <details><summary>Govindacharya</summary>
 
 Who, Madhusūdana!, and how, is the Adhiyajña in this body; and how art Thou known by the mind-fixt (bhaktas) at their departing time?
+
+What is, Tad-brahma what is, Adhyātma and what is, Karma which those who, to effect liberation from death and dotage by resorting to Bhagavān, have to know; what Adhibhta and Adhidaiva are which fortune-seekers have to know; and what is That which is indicated by the term Adhiyajña, which all the three classes (of aspirants) have to know, and why is Adhiyajña so characterized?, and in what way art Thou to be known by all these mind-disciplined men (niyat-ātmabhiḥ) at time of their departure (death)?
+
+The best Bhagavān responded thus:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Madhu-suudhana! (Lord Sriman-Narayana, who killed the demon MaDhu) Who is ADhi-yajna in this body and how is it so? How can You, the Supreme Lord Sri-Krishna, be realized at the time of death by the devotees, who practiced strict Self-control.
 </details>

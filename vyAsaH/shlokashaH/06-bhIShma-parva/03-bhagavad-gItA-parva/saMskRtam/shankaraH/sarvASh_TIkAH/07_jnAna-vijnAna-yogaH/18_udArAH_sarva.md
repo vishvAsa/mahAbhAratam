@@ -218,6 +218,10 @@ Hi, for; yuktatma, with a steadfast mind-having his mind absorbed in the idea, '
 <details><summary>Mahadeva Sastri</summary>
 
 Noble indeed are all these; but the wise man, I deem, is the very Self; for, steadfast in mind, he resorts to Me alone as the unsurpassed goal.
+
+These are all noble indeed; i.e., those three also are dear to Me. There is no devotee of Mine but is dear to Me, Vâsudeva. There is, however, this difference: the wise man is excessively dear to Me.—Why so?—It is my conviction that the wise man is the very Self, not different from Me. The wise man strives to reach Me, firm in the faith that he himself is the Lord Vâsudeva and is no other than He. He seeks Me only, the Supreme Brahman, as the highest goal to be reached.
+
+The wise man is again extolled:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -260,4 +264,10 @@ Noble indeed are all these; but the wise man, I deem, is the very Self; for, ste
 मद्-व्यतिरिक्त-भावानाम् अभावात् ।  
 तस्मात् त्रिभ्यो मद्-भावारूढत्वेन ज्ञान्य्-अधिक इति भावः ।  
 एवं-भूतो ज्ञानी दुर्लभ इत्याह--
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+था हि मां न भजेयुः । किं तु ज्ञानी तु आत्मैव अहमेव अस्मि । हि इति निश्चयेन मे मम मतं निश्चयः अस्ति । सः ज्ञानी युक्तात्मा सन् युक्तः मयि स्थितः आत्मा चित्तं यस्य सः तथोक्तः सन् मामेव सर्वात्मानमेव गतिं गम्यते प्राप्यते इति गतिः तां गतिं सर्वागमैः प्रतिपादितां आस्थितः आसमंतात् मामेव अधिष्ठाय स्थितः मद्रूपेण अवस्थितः। कथंभूतां गतिम् । अनुत्तमां न विद्यते उत्तमा यस्याः सा अनुत्तमा तां अनुत्तमां सर्वोत्तमाम् ।  
+बहूनामिति । यः कश्चित् पुरुषः बहूनां असंख्यानां जन्मनां सर्गाणां किंचित्पुण्योपचयहेतूनां अंते चरमे जन्मनि सर्वसुकृतविपाकरूपे ज्ञानवान् सन् ज्ञानं विद्यते यस्य सः तथोक्तः सन् मां सर्वात्मकं निरुपाधिसर्वास्पदं प्रपद्यते सर्वात्मभावेन भजति । कथंभूतः यः । सर्वं वासुदेवः इति ज्ञानवान् । इदं सर्वं ऽयदद्यमात्माऽ इति श्रुतेः । यत् किंचित् दृश्यते श्रूयते तत्सर्वं वासुदेवः सर्वाणि भूतानि वसति यस्मिन् सः वसुः तानि भूतानि स्वसत्तास्फुरणेन द्योतयति प्रकाशयति इति देवः । यद्वा दीव्यतीति देवः दीव्यति स्वस्वव्यवहारयोग्यानि करोतीति देवः वसुश्चासौ देवश्च वसुदेवः वसुदेव एव वासुदेवः । यद्वा देवकार्यार्थं वसुदेवात् देवकीपतेः आविर्भूतः वासुदेवः निर्विशेषं ब्रह्म इति एवं प्रकारेण ज्ञानवान् ज्ञानं विद्यते यस्य सः अतः हेतोः सः एवं विज्ञानपूर्वकमद्भक्तिमान् महात्मा महान् अत्यंतशुद्धः आत्मा अंतःकरणं यस्य सः महात्मा जीवन्मुक्तः सर्वोत्कृष्टः तत्समः अन्यो नास्ति अधिकस्तु नास्त्येव अतः हेतोः सुदुर्लभः सुतरां मनुष्याणां सहस्रेषु दुःखेनपि कष्टेनापि लब्धुं प्राप्तुं
 </details>

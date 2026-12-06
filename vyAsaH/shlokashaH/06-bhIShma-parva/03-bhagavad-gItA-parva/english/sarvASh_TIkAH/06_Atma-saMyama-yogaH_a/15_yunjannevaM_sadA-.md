@@ -35,9 +35,39 @@ title = "15 युञ्जन्नेवं सदाऽऽत्मानम�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Thus constantly concentrating the mind, the Yogi, with his mind controlled, attains the peace culminating in final Beatitude in the form of abiding in me.
+
+The fruit of Yoga practice is being stated: Thus etc. Thus, in the above mentioned manner, constantly concentrating the self, mind, with his mind controlled, he attains the peace, the cessation of this worldly existence. What kind of peace? The Peace culminating in, the goal of which is, final Beatitude, which consists in abiding in Me.
 </details>
 
 <details><summary>Telang</summary>
 
 Thus constantly devoting his self to abstraction, a devotee whose mind is restrained, attains that tranquillity which culminates in final emancipation, and assimilation with me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Thus applying his soul constantly, the devotee whose heart is restrained, attains to that tranquillity which culminates in final absorption and assimilation with me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Thus always keeping the mind steadfast, the Yogi of subdued mind attains the peace residing in Me,—the peace which culminates in Nirvâna (Moksha).
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Yogî ever united thus with the SELF, with the mind[^134]controlled, goeth to Peace, to the SE supreme Bliss[^135]that abideth in Me.(15)
+
+[^134]: "manah"
+
+[^135]: " Nirvana"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The Yogî, ever united thus with the SELF, with the mind controlled, goeth to Peace, to the supreme Bliss that abideth in Me.(15)
+
+**युंजन्** balancing; **एवं** thus; **सदा** always; **आत्मानं** the self; **योगी** the Yogî; **नियतमानसः=नियतं मानसं यस्य सः** controlled, mind, whose, he; **शांति** to peace; **निर्वाणपरमां = निर्वाणं परमं यस्याः तां** nirvâṇa, the end of which to that; **मत्सस्थाम् = मयिसंस्था**
+
+**यस्याः तां** in me, foundation, of which, to that; **अधिगच्छति** attains.
 </details>

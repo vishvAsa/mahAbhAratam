@@ -80,5 +80,22 @@ Therefore, roayl sage that you are, do worship Me, as you have come to this tran
 
 <details><summary>Govindacharya</summary>
 
-‘Why doubt then, about the merit-full loving brāhmaṇas and king-saints. Do thou, who art in this transient and joyless world, worship Me’.footnote{Vide Bhāg: II-7-4: ‘Te vai vidanty etc.’}
+‘Why doubt then, about the merit-full loving brāhmaṇas and king-saints. Do thou, who art in this transient and joyless world, worship Me’.[^gov_v_9_33_1]
+
+[^gov_v_9_33_1]: Vide Bhāg: II-7-4: ‘Te vai vidanty etc.’
+
+By putting trust in Me, even women, the vaiṣyas, (or the trading class who, by the very nature of their calling, commit sin) or the Śūdras, (the low servile class) though sin-born, do yet go to the supreme state. While so, that well-born brāhmaṇas (priest-class) and king-saints are established in My love, need not be questioned.
+
+Joyless world: because it is stricken with the three-fold afflictions (tāpa);[^gov_9_33_1] and it is fleeting.
+
+[^gov_9_33_1]: The three kinds of sufferings man is subject to, viz., ādhy-ātmika=self-caused, ādhi-bhautika=those arising from the external world, and ādhidaivika=providential visitations.
+
+Thou (Arjuna)! art a king-saint and art living in such a world. Do thou worship Me.
+
+The nature of bhakti (God-love) is thus described:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“How much more then, the people born with great meritorious deeds, devotees, and those engaged in priestly duties (without expecting any monetary benefits - the great Periyaazhwaar, ThondarippodiAzhwaar etc…,) and the Royal-sages (Janaka), who are pure and who are completely surrendered to Me (following the strict Bhaagavatha Dharma-s) will get. Even though they are in this transient (very temporary, not really eternal) world filled with unhappiness, they all will surrender to Me (realizing the Vedhic Truth that, I – Bhagavaan Sri-Krishna, is their ONLY Savior).
 </details>

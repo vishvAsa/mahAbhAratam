@@ -113,9 +113,23 @@ Tatha, so also, O Son of Prtha; the sat-sabdah, word sat; yujyate (-which is the
 <details><summary>Mahadeva Sastri</summary>
 
 The word 'Sat' is used in the sense of reality and of goodness; and so also, O Pârtha, the word 'Sat' is used in the sense of an auspicious act.
+
+In expressing the reality of an object which is unreal—as for example, the birth of a son who is unreal—and in expressing that a man is one of good conduct who is not so, this designation of the Brahman, viz., the word 'Sat,' is employed. It is also used with reference to the act of marriage and the like[^ms_17_26_1].
+
+[^ms_17_26_1]: It may be further explained thus: A son when born is said to come into existence. From the stand-point, however, of the Absolute, he never exists. Thus the word 'Sat' meaning 'real' properly applicable to Brahman who alone is real, is applied also to a son who is unreal or is only relatively real. Similarly, the word 'Sat,' properly applicable to Brahman who is absolutely Good and absolutely Auspicious, is applied to a man whose conduct is not good or is only relatively good, or to an act which is not auspicious or which is only relatively auspicious. This is only to illustrate how to imperfectly performed acts of sacrifice, gift and austerity the designation of Brahman may be applied—as enjoined here—with a view to make them perfect.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
 
 सद्भाव इति द्वाभ्याम् । सद्भावे विद्यमानस्य वस्तुनोऽस्तित्वं सद्भावस्तस्मिन् सद्भावे देवदत्तस्य पुत्रोऽस्तीत्येतस्मिन्नर्थे पण्डितैः सदित्येतत्पदं प्रयुज्यते । यद्वा सतो ब्रह्मणो भावः सद्भावस्तस्मिन् सर्वस्य ब्रह्मभावे विवक्षिते सदिदमिति सच्छब्दः प्रयुज्यते । साधुभावे च सद्वृत्तता साधुभावस्तस्मिन् विवक्षिते । साधोः साधुभावे सद्भिः सन्नयमिति सच्छब्दः प्रयुज्यते । तथा च कर्मणः प्रशस्तत्वे विवक्षिते सदिदं कर्मेति सच्छन्दः प्रयुज्यत इत्यर्थः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+हे पार्थ, सदित्येतन्नाम सद्भावे अविद्यमानत्वशङ्कायां विद्यमानत्वे, तथा साधुभावे असाधुत्वशङ्कायां साधुत्वे च प्रयुज्यते शिष्टैः। तस्मादैगुण्यपरिहारेण यज्ञादेः साधुत्वं तत्फलस्य च विद्यमानत्वं कर्तुं शक्यमेतदित्यर्थः। तथा सद्भावसाधुभावयोरिव प्रशस्ते माङ्गलिके विवाहादिकर्मणि सच्छब्दो युज्यते प्रयुज्यते। तस्माद्यज्ञादेः प्राशस्त्यसंपादनक्षममेतन्नामेत्यर्थः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+एवं तन्निर्देशस्य प्राशस्त्यं सक्त्वा इदानीं सच्छब्दस्य प्राशस्त्यं दर्शयति द्वाभ्याम् । सद्भाव इति । सद्भावे सच्चासो भावश्च सद्भावः तस्मिन् सद्भावे अस्तित्त्वे देवदत्तस्य पुत्रादिकं अस्ति इति अस्मिन् अर्थे चेत्यपरं साधुभावे साधुश्चासौ भावश्च साधुभावः तस्मिन् साधुभावे साधुत्वे देवदत्तस्य पुत्रादिश्रैष्ठ्यं अस्ति इति अस्मिन् अर्थे सत् इति एतत् पदं प्रयुज्यते प्रकर्षेण युक्तं भवति । हे पार्थ! तथा सच्छब्दः सत् इति शब्दः सच्छब्दः प्रशस्ते मांगलिके कर्मणि विवाहादिकर्मणि युज्यते संगच्छते ।
 </details>

@@ -35,6 +35,8 @@ title = "23 योत्स्यमानानवेक्षेऽहं य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 (And while) I see those who are gathered here ready for fight, desirous of pleasing in battle the evil-minded son of Dhritarāshtra.
+
+(And while) I see etc. Place my chariot between the two armies while I see those who are gathered here, desirous of doing what is agreeable to Duryodhana, the son of Dhritarāshtra—this is the construction.
 </details>
 
 <details><summary>Telang</summary>
@@ -44,4 +46,23 @@ I will observe those who are assembled here and who are about to engage in battl
 [^telang_1_p5_n1]: I. e. to join in the fight.
 
 [^telang_1_p5_n2]: In the original, several derivatives from the root yudh, meaning 'to fight,' occur with the same frequency as 'battle' here.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+For I desire to observe those who are assembled here for fight, wishing to please the evil-minded Duryodhana by taking his side on this battle-field.
+
+> *Note:* Arjuna is impatient to see who dared face him in fight!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And gaze on those here gathered together readyto fight, desirous of pleasing in battle the evilminded son of Dhritarâshtra. (23)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And gaze on those here gathered together, ready to fight, desirous of pleasing in battle the evil-minded son of Dhṛîtarâṣhṭra. (23)
+
+**योत्स्यमानान्** these going to fight; **अवेक्षे** see; **अहं** I; **ये** who ; **एते** these ; **अत्र** here; **समागताः** gathered together ; **धार्तराष्ट्रस्य** of the son of Dhṛîtarâṣhṭra; **दुर्बुद्धेः** (of the) evilminded ; **युद्धे** in fight; **प्रियचिकीर्षवः= प्रियस्य चिकीर्षवः** of the pleasure, desirous to do.
 </details>

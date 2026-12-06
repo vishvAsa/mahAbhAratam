@@ -111,6 +111,20 @@ non-injury, viz., not hurting any being - these constitute the austerity of the 
 <details><summary>Govindacharya</summary>
 
 'That is called Bodily Austerity (tapas) which consists in the worship of the Devas, the Twice-born, the Teachers and wise men; in cleanliness, rectitude, chastity and harmlessness'.
+
+Now, in order to explain the three kinds of Austerity (tapas) as affected by the qualities, their character first, as that of Bodily Austerity, that as Oral, and that as Mental, the three sources from which Austerity springs—is first examined:
+
+Worship (or reverent treatment rendered by the body) to the Gods, the Twice-born (= the deivas or the Brāhmaṇas, the spiritual classes), the Teachers (= the gurus) and other men, who are ripe in (spiritual) wisdom.
+
+Śaucham = Cleanliness of person by ablutions in holy waters, etc.
+
+Ārjavam = Conduct in keeping with the intent (of mind)
+
+Brahma-charyam = Chastity or the absence of lustful looking at women etc.,
+
+Ahimsā = Absence of injury to creatures (harmlessness).
+
+These constitute Bodily Austerity.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -269,4 +283,9 @@ everything as it is without hiding any thing though she is a stranger. Valmiki s
 ह्मचर्य – Is also shaareera tapas.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Worship of the gods, the twice-born (Priests who are meticulously following the Scriptures and doing SanDhya-vandhanam three times-a-day), the Preceptors (Aachaarya-s and Guru-s ) and the enlightened ones, maintaining purity, straightforwardness (thri-karaNa-SuDhdhi – mind, speech and actions, all three should be pure), abstaining from sense-gratification, non-violence are austerities of the Body.
 </details>

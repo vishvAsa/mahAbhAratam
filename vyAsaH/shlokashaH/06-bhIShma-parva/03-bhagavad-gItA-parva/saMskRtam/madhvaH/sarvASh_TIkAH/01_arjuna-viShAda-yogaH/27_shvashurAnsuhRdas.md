@@ -11,3 +11,8 @@ title = "27 श्वशुरान्सुहृदश्चैव"
 
 ॥1.27॥ Sri Jayatirtha did not comment on this sloka. The commentary starts from 2.11.
 </details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+आविष्टः व्याप्तः।
+</details>

@@ -118,7 +118,25 @@ Arjuna says: 'Therefore You alone are expressed by the terms Vayu etc.'
 
 37-37½. O Infinite! Devas'-Lord! Universe's Abode! Thou art the Imperishable, the Effect and the Cause, and What that is beyond. Thou art the Original Lord, the Ancient Purusha, the Superb Prop of the Kosmos.
 
-'Thou art the Knower and the Knowablefootnote{Vedyah = the 165th name of God. Vide: Sahasra-nāma-Bhāshya.}; the Superb Asylum; by Thee, O Infinite-formed! is the Kosmos filled.
+'Thou art the Knower and the Knowable[^gov_v_11_38_1]; the Superb Asylum; by Thee, O Infinite-formed! is the Kosmos filled.
+
+[^gov_v_11_38_1]: Vedyah = the 165th name of God. Vide: Sahasra-nāma-Bhāshya.
+
+Ananta=Endless=Infinite. Nivāsa=Abode=Rest. Aksharam = Undeclining = Imperishable = the Category of Jīvātmas, or individual souls as declared in such Śrutis as: 'The illuminated (soul) is neither born nor dieth.'[^gov_11_38_1]
+
+[^gov_11_38_1]: Kaṭh: Up°: I-2-18: 'Najāyate mriyatevā vipaśchit.'
+
+Thou art Thyself the Effect (sat) and the Cause (asat): This refers to the Category of Prakṛiti, or matter.
+
+Sat is with reference to matter's existence in its manifested or differentiated state = Effect. And asat with reference to its latent or undifferentiated state (or indiscernible state) = Cause. The Effect is when there are names, forms and parts, distinguishing objects; the Cause, when all names, forms and parts are obliterated.
+
+What that is beyond is in reference to the mukt-ātmas, or liberated souls who are beyond both the above-mentioned Categories of (bound) souls and matter. Thou Thyself art this also.
+
+Hence, 'Thou art the original Lord, the Ancient Purusha, and the Prop Supreme of the Kosmos.'
+
+Nidhānam = Rest or Receptacle, for all the Kosmos is rested in Thee;—meaning that as soul is to body, Thou art the Highest Support of the Kosmos.
+
+What in the Universe are the sum of Knowers and the Knowable, Thou art that. Abiding as Spirit (or Soul) in all, Thou art the Highest ne plus ultra Goal. All existences, Sentient as well as Insentient, are impregnate with Thee as (their) Spirit.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -820,4 +838,11 @@ body – यस्य पृथिवी शरीरम् य: पृथिव
 शरीरम् य: आत्मानमन्तरो यमयति etc. The same is told as ‘eeshaa vaasyam idam sarvam yat kincha  
 
 jagatyaam jagat’ – whatever is existing in this world and other worlds also is all pervaded by Bhagavan. That is why HE is only the knower and the known that is told in this sloka.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“You are the Primeval Lord, and the most Ancient Person (Purusha) and You are the Supreme resting place (support) of all the Universes. You are the Knower and that which must be known (Knowledge) and You are the Supreme Abode (VaikunTa-Dhaama). O You of Infinite Forms! All these Universes are pervaded by You only.
+
+(puraaNa means puraa-api nava: - though He is the Most Ancient Person, still He is Incarnating as New again and again, in every Yuga. This Universe is composed of Chit and Achit – the Sentient and the Nonsentient and Lord Sriman-NaaraayaNa is the Supreme-Lord, iiSwara of both Chith and Achith and He is the substratum for them all to rest before and after each day of Brahma, when there is no creation during the night of Brahma).
 </details>

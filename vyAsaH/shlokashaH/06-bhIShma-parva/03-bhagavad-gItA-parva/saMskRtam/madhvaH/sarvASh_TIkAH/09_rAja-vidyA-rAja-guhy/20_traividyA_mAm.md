@@ -15,4 +15,26 @@ title = "20 त्रैविद्या माम्"
 <details><summary>Subba Rau</summary>
 
 The Traividyas who drink the juice of Soma and are thereby purified from sin, having performed sacrifices, pray to Me for the goal of Svarga; having ascended the happy abode of the Ruler of the gods, they enjoy the celestial pleasures in the celestial region.
+
+V. Traividyas: Rik, Sama, Yajus. Those that possess Traividyas are Trividyas. They know that Vishnu is the Supreme Being; but are generally contented with the superficial understanding of the Vedas and think that the sacrifices are to be made to propitiate the other gods for the sake of Svarga, &c.; accordingly they perform sacrifices and at the close formally offer them to Vishnu. They drink of the Soma juice left after sacrificing and thereby they have their sins washed off. They only solicit the attainment of Svarga as a reward for their righteous deeds. They go to the region of Indra and partake of the enjoyments of that celestial region. (20.)
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+त्रैविद्या मां सोमपाः पूतपापा यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते इत्यत्र तिस्रो विद्याः वेदविद्याः, तत्सम्बन्धिन्अस्त्रैविद्याः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताश्लोकाक्षरार्थस्तु- ‘अहं क्रतुः’ इत्यादिना सर्वक्रत्वादि-भोक्तृत्वमपि भगवतोऽभिसंहितम् । तत्र यदि सर्वत्र भोक्ता भगवांस्तर्हि भागवतादीनां त्रैविद्या-दीनां च फलसाम्यमेव स्यात् ? भगवद्भोगनिमित्तकत्वात् फलस्य, इत्यभिप्रायेण प्रश्ने, उत्तरम्– त्रैविद्या इत्यादि ॥ तिस्रो विद्या ऋग्यजुस्सामलक्षणा येषां ते त्रिविद्याः, त एव प्रज्ञादित्वात् त्रैविद्याः, विष्णुं सर्वोत्तमं ज्ञात्वाऽपि त्रय्यां मुखतः प्रतीयमानं स्वर्गाद्युद्देश्यकान्यदेवतायजनं बुद्ध्वा तथैवानुष्ठाय, अन्ते विष्णौ समर्पणं कुर्वाणा इत्यर्थः । मां यज्ञैरिष्ट्वा अन्ते मयि समर्प्य, सोमपाः पूतपापा यज्ञशिष्टसोमरसपानेन शोधितकल्मषा इति यावत् । स्वर्गतिं स्वर्गादिफलं प्रार्थयन्ते । ते च पुण्यं पुण्यप्राप्यसुरेन्द्रलोकम् आसाद्य प्राप्य दिवि स्वर्गे दिव्यान् उत्तमान् देवभोगान् देवभोगसदृशान् अश्नन्ति भुञ्जते ॥ २० ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" अनन्यदेवतायागाद् भक्त्युद्रेकादकामनात् । सदा योगाच्च वैशिष्ट्यं त्रैविद्याद्वैष्णवादपि ॥ स्याद्धि भागवतस्यैव तेन ब्रह्मादयोऽखिलाः । अश्वमेधादिभिर्यज्ञैरपि केशवयाजिनः ॥ वैष्णवा इति बुद्ध्यैव मानयन्त्यन्यदेवताः ॥ " इत्याग्नेये । " सम्यग् गुणगणज्ञानादुपासा पर्युपासना । " इति च ॥ २०-२३ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+ऋग्वेदयजुर्वेदसामवेदरूपा हौत्राध्वर्यवौद्गात्रप्रतिपत्तिहेतवस्तिस्रो विद्या येषां ते त्रिविद्या एव त्रैविद्याः। तिस्रो विद्या वदन्तीति वेदत्रयविदो याज्ञिका यज्ञैः अग्निष्टोमादिभिः माम् इन्द्राद्यन्तर्यामिणम् इष्ट्वा तत्र मामजानन्तोऽपि वस्तुवृत्तेन पूजयित्वाऽभिष्टुत्य हुत्वा सोमं पिबन्तीति सोमपाः सन्तः, तेनैव सोमपानेन पूतपापाः निरस्तस्वर्गभोगबन्धकपापाः सकामतया स्वर्गतिं प्रार्थयन्ते, ते दिवि स्वर्गलोके पुण्यं पुण्यफलं सर्वोत्कृष्टं सुरेन्द्रलोकं शतक्रतोः स्थानम् आसाद्य प्राप्य दिव्यान् मनुष्यैरलभ्यान् देवभोगान् देवदेहोपभोग्यान् कामान् अश्नन्ति भुञ्जते।
 </details>

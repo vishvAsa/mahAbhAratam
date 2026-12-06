@@ -121,7 +121,42 @@ It is far away and yet It is very near - though present in one's own body, It is
 
 <details><summary>Govindacharya</summary>
 
-15½. ‘Undivided among beings, it abides as divided.’
+'Shining with all the sense-faculties, without all the senses; unaffected, assuming all; guṇa-less, guṇa-tasting.'
 
-'And as supporter of elements it is to be known; as devourer and as causer.'
+Shining with all sense-faculties: that which is capable of shining or functioning with all the faculties of the senses.
+
+Sense-faculties = Sense-activities.
+
+The meaning is that with such faculties also, it (soul) is capable of perceiving objects; but by nature, it is devoid of all senses, for without sense-faculties even, it is by its own virtue capable of knowing all.
+
+Asaktam = unaffected, or by nature unattached to bodies such as deva etc. And yet,
+
+Sarvabhṛit = assuming or capable of assuming all bodies such as deva etc., as declared in the Śruti:
+
+'He becomes unifid, becomes trifid etc.[^gov_13_15_1]
+
+[^gov_13_15_1]: Chh: Up°: VII-26-2: 'Sa ekadhā etc.'
+
+Nirguṇam = guṇa-less or intrinsically without the qualities such as satva etc., pertaining to matter and yet,
+
+Guṇa-bhoktṛi = the enjoyer of the guṇas, satva etc.
+
+Without = the soul can exist disembodied abandoning the elements, earth etc., and it is within them also.
+
+It can roam about or not at will, as stated in the Śruti: ‘Eating and playing and enjoying with partners, équipages etc.’[^gov_13_16_1]
+
+[^gov_13_16_1]: Chh. Up°: VII-12 3: ‘Jakshan etc.’
+
+By nature, it is steady (unmoving), but moving in the embodied state.
+
+Being subtle, incomprehensible = The soul-principle is possessed of all powers, and all knowledge, and though it inhabits this bodily tenement, it is very subtle; and therefore difficult by worldly men to understand it in separation from the body.
+
+It stands far and yet near = It stands far to those men who are not possessed of the aforesaid virtues of ‘Reverence’ etc., but possessed of vices contrary thereto; and therefore far to them though it is present in their own bodies. But it is near to those who are possessed of the virtues ‘Reverence’ etc., (Gī: XIII-7 to 11).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That Pure Self is within and outside of all the Pancha-Bhuutha-s, It is not moving and yet moving, It is extremely subtle and none can comprehend It ever and It is far away for those who do not have the qualities of modesty, non-egoistic etc.., and yet is very near for those with all those qualities.
+
+(This verse, explaining the nature of the Supreme Lord Sriman-Narayana is also in Chaandhyogya-Upanishat-8-12-3 that the Supreme Lord can be everywhere, while eating, playing or enjoying ….: …. एवम् एवैष सम्प्रसादो ऽस्माच् छरीरात् समुत्थाय परं ज्योतिर् उपसम्पद्य स्वेन रूपेणाभिनिष्पद्यते स उत्तम-पुरुषः स तत्र पर्येति जक्षत् क्रीडन् रममाणः स्त्रीभिर् वा यानैर् वा ज्ञातिभिर् वा नोपजनꣳ स्मरन्न् इदꣳ शरीरꣳ स यथा प्रयोग्य आचरणे युक्त एवम् एवायम् अस्मिञ् छरीरे प्राणो युक्तः ॥..... ).
 </details>

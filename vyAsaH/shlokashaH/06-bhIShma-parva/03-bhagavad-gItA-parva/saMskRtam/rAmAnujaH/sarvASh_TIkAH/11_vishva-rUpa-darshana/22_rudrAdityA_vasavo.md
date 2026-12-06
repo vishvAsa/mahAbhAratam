@@ -36,6 +36,8 @@ All these, struck with amazement, behold You.
 <details><summary>Govindacharya</summary>
 
 ‘In astonishment, look on Thee all the Rudras, the Ādityas, Vasus, and those Sādhyas, the Viṣvas, and the Aṣvins, Maruts and Ushmapas, the hosts of Gandharvas, Yakshas, Asuras and Siddhas.’
+
+The Ushmapas belong to the Piṭris, as the Śruti says: ‘Verily are the Ushmabhāgas, Piṭris’.¹ All these, struck with astonishment, stare at Thee
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -129,4 +131,11 @@ Page 35 of 89
 Because the word ऊष्म is used while telling about the various classes of gods, ऊष्मपा: is  
 
 interpreted as Pitrus.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“All the 11 Rudhra-s, the 12 Aadhithya-s, the 8 Vasu-s, the 12 SaaDhya-s, the 10 ViSve-dhevatha-s, the 2 Asvin-s, the 49 Maruth-s, and the Mane-s (PithRu-s) and the hosts (multitudes) of GanDharva-s, Yaksha-s, Asura-s and the SiDhdha-s – are all gazing at You in great amazement (perplexed).
+
+(the 11 Rudhra-s are: Hara, Bahuruupa, Thrayambaka, Aparaajitha, VRushaakapi, Sambhu, Kapardhi, Raivatha, MRuga-vyaaDha, Sarva and Kapaali – there may be some variations in these names in some PuraaNas; & the 12 Aadhithya-s -Adhithi’s Children through KaSyapa-Prajaapathi are: Dhaatha, Mithra, Aaryamaa, Indhra, VaruNa, AmSa, Bhaga, Vivasvaan, Puusha, Savitha, Thavshta and VishNu; & the 8 Vasu-s are: Dhara, DhRuva, Soma, Ahaha, Anila, Anala (Agni), Prathyuusha and Prabhaasa; & the 12 SaaDhya-s, born of Dhaksha’s daughter SaaDhya are: Mana, Anumanthaa, PraaNa, Nara, NaaraayaNa, VRuDhdhi, Thapa, Haya, Hamsa, Dharma, Vibhu and Prabhu; & the 10 ViSve-dhevatha-s, born of Daksha’s daughter ViSva and Yama-Dharma-Raaja are: Krathu, Dhaksha, Vasu, Sathya, Kaala, Kaama, Dhurii, Lochana, Aarthrava, Puruurava; & the 2 ASwini dhevathas born of horse-like Usha (Dhvaasthrii) and Sun-god Savith, are Naasathyan and Thasran; & Maruth-s got the name from Don’t Cry – maa-rudh – Indhra shouted at them not to cry, as he was cutting the fetus of Dhithi in her womb into 49 pieces; & Some GanDharva-s are Haahaa, Huuhuu etc.., Kubera is the king of Yaksha-s; Prahlaadha’s son Virochana etc.., are Asura-s and Sage Kapila etc…, are known as SiDhdha-s).
 </details>

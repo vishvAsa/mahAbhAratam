@@ -35,9 +35,37 @@ title = "09 जन्म कर्म"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who thus knows truly My divine birth and work, is no more born after death; he attains Me, O Arjuna.
+
+The result of knowing the birth and work of the Lord which are of this nature is being stated: He who etc. He who knows truly, that it is for the good of others alone, My divine, supernatural, birth, which is due to My free will and work, consisting in the protection of religion, — he, giving up attachment for the body, is no more born, does not attain rebirth, but attains Me alone.
 </details>
 
 <details><summary>Telang</summary>
 
 Whoever truly knows thus my divine birth and work, casts off (this) body and is not born again. He comes to me, O Arguna!
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(4.9–10)*
+
+He who truly knoweth my divine birth and work to be such, casting off (his body) is not born again; (on the other hand) he cometh to me, O Arjuna. Many who have been freed from attachment, fear, wrath, who were full of me, and who relied on me, have, cleansed by knowledge and asceticism, attained to my essence.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who thus knows, in true light, My divine birth and action, leaving the body, is not born again: he attains to Me, O Arjuna.
+
+> *Note:* He who knows &c.: He who knows the great truth,—that the Lord though apparently born is ever beyond birth and death, though apparently active in the cause of righteousness, is ever beyond all action,—becomes illumined with Self-knowledge. Such a man is never born again.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who thus knoweth My divine birth and action, in its essence, having abandoned the body, cometh not to birth again, but cometh unto Me, O Arjuna. (9)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who thus knoweth My divine birth and action, in its essence, having abandoned the body, cometh not to birth again, but cometh unto Me, O Arjuna. (9)
+
+**जन्म** birth; **कर्म** action; **च** and ; **मे** my; **दिव्यं** divine; **एवं** thus: **यः** who; **वेत्ति** knows; **तत्त्वतः** from (in) reality; **व्यक्त्वा** having abandoned; **देहं** the body; **पुनः** again; **जन्म** to birth; **न** not; **एति** comes; **माम्** to me; **एति** comes; **सः** he ; **अर्जुन** O Arjuna.
 </details>

@@ -192,5 +192,26 @@ This Ksetra has been explained briefly with its modifications and effects.
 
 <details><summary>Govindacharya</summary>
 
-'Reverence, Simplicity, Harmlessness, Forbearance, Rectitude, Teachers' service, Purity, Faith, Self-control.
+The great elements, Ahaṇkāra, Buddhi and Avyakta, are the germinal materials of Kshetra.
+
+The great elements are (1) the Earth, (2) Water (3) Fire (4) Air, and (5) Space. Ahaṇkāra is the root of the elements. Buddhi is Mahān (or Mahat-tatva). Avyakta is Prakṛiti or primordial matter-stuff of which all the foregoing are differentiations or mutations, (or several terms in an evolving series).
+
+The Senses Ten and One, and the Five Sensibles, are the (material) principles which depend on Kshetra The Five Senses of perception (or knowledge) are the auditory, tactual, visual, gustatory and olfactory, senses. The Five Senses (=organs) of action, are the vocal, the prehensible, the locomotive, the excretory and the generative organs; thus Ten. The One is the manas (=mind). The Sensibles are the five objects of the senses, viz: sound, touch, color (or form) taste and smell.
+
+Longing, Aversion, Joy and Affliction: These are said to be the products, or the modifications of Kshetra. They are so said to be on account of their resulting from 'Kshetra by the union with it of soul, albeit, properly speaking, those are affections which pertain to soul as its characteristics (in its mundane state).
+
+That Longing etc., are moods or affections of the (incorporeal) soul is shown further on as: 'Purusha is[^gov_13_7_1] said to be the cause for being the experiencer of joy and grief.,'
+
+[^gov_13_7_1]: Cp: Bh: Gī: XIII-19.
+
+Saṅghātaṣ-chetanādhṛitiḥ,:—ādhṛitiḥ=ādhāraḥ=the basis = the medium or vehicle or fundamental materials. Saṅghātaḥ = the aggregate or the collocated ingredients (= body) 'to work with, for the intelligent principle, the soul, either by its aid to experience joy, grief etc., or by its aid to procure material happiness (on Earth, and elsewhere as in Svarga etc. or to procure) liberation (apavarga).
+
+Thus Kshetra or the aggregate fashioned out of the root-matter (=prakṛiti) down to earth-stuff, is the foundation for the senses; is the compound, giving birth to changes of temperament such as longings, aversions, joys and griefs; and the instrument for soul to experience pleasure, pain etc., with.
+
+This Kshetra has thus now briefly—with its variations and its moods (or affections)—been explained.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Desire, Hatred, Pleasure, Pain, and their combinations add up to form the foundation of the Consciousness (Self). Thus the Kshethra is given briefly along with its modifications, which forms the AadhRuthi – substratum – support, for the Self to experience the world and also to seek Liberation.
 </details>

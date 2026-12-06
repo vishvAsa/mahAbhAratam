@@ -54,6 +54,14 @@ It is unsteady and impermanent, because of the temporary nature of its rewards l
 <details><summary>Govindacharya</summary>
 
 'That is here called Rājasa-Tapas which is practised for the sake of gaining regard, praise and worship, and for display; (it is) unstable and unenduring.'
+
+Satkāra = Regard for others (in the mind.)
+
+Māna = Praise, or verbal adulation (by others).
+
+Pūja = Worship such as bowing, prostrating etc., with the body.
+
+Whatever Tapas is practised, actuated with motives for fruit, for securing regard etc., from others, and to parade before others, is said to be Rājasa. Since this kind of Tapas constitutes the means for such transitory) fruit such as Svarga etc., it is chalam = unstable, because it is ever fraught with the fear of falling down therefrom; and it is adhruvam = not lasting, or declining.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -229,4 +237,9 @@ upanishats also – न ह्यध्रु
 पुण्यचितो लोक: क्षीयते (छा. 8-1-6), नास्त्यकृत: कृतेन (मु. 1-2-12) etc.  
 
 Page 33 of 48 [[P34]] Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That Austerity, practiced for gaining some respect from others, to attain some special social status, for recognition and salutation by others and for self-glorification (to create a show as a pious person), is Raajasik and such Austerity is unsteady and very very temporary (because the rewards themselves are very temporary, like becoming rich, Swarga-loka-nivaasam, etc…,which lasts for less than one day of Brahma).
 </details>

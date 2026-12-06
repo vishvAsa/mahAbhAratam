@@ -112,6 +112,18 @@ The meaning is this: 'On account of the nature of the self which has the form of
 <details><summary>Govindacharya</summary>
 
 'Supreme bliss verily comes to that yogī whose mind has attained peace, whose rajas-nature has been calmed, who is stainless and brahma-like.'
+
+'Mind in peace' means: mind immovably fixed in ātma, or mind placed in ātma.
+
+From this state, it (naturally) follows that the yogī has had all his stains or sins expunged.
+
+This implies that the rajas-quality (or passion-nature) has been stilled down (or eradicated).
+
+Hence is he brahma-like. Brahma is ātma. Brahma-like is to be re-established in his own true essence.
+
+To such a yogī (or one who has reached the pinnacle of meditation), comes exquisite transcendent felicity, i. e., ātma-beatitude.
+
+Hi, translated as 'verily,' is an indeclinable particle, giving a reason; meaning that by reason of ātma-nature being essentially blissful, (the yogī attains to it).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -249,4 +261,9 @@ experience. So Bhashya is स्वरूपानुभवरूपम् indic
 essential nature of the Atman. That joy is unsurpassed and far from even coming into contact
 
 with grief. Such joy is told as उत्तमं सुखम्.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Supreme bliss comes by itself to that Yogi whose mind is always in a state of tranquility. Such Yogi, free from any and all sins (evil), the Rajo-GuNa (mode of passion) having been destroyed, will realize the Supreme-Self (will not be deluded by thinking that the body is the Self and knows that the Self is eternally subservient to the Supreme Lord Sriman-Narayana and real bliss is only on reaching Parama-Padham).
 </details>

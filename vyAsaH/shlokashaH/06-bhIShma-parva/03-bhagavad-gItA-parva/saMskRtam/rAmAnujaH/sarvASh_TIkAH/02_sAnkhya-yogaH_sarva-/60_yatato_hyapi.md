@@ -59,7 +59,13 @@ Thus, the subduing of the senses depends on the vision of the self, and the visi
 
 <details><summary>Govindacharya</summary>
 
-'Forsooth, Kaunteya!footnote{A matronymic of Arjuna. (=son of Kunti)} the turbulent senses forcibly seduce away the mind of even the sedulous sage.'footnote{Cf: 'The roving eye misleads the careless heart.' Cowper.}
+'Forsooth, Kaunteya![^gov_v_2_60_1] the turbulent senses forcibly seduce away the mind of even the sedulous sage.'[^gov_v_2_60_2]
+
+[^gov_v_2_60_1]: A matronymic of Arjuna. (=son of Kunti)
+
+[^gov_v_2_60_2]: Cf: 'The roving eye misleads the careless heart.' Cowper.
+
+Without ātmā-cognition, the cravings for sensuous experiences never entirely surcease. The exertions of even the persevering sage nevertheless, the restless or powerful senses forcibly decoy the mind away. Thus the conquest of the senses is dependent on ātmā-perception; and ātmā-perception is dependent on sense-conquest. Hence the difficulty of pursuing the Wisdom-Course (or Jñāna-nishṭhā).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -172,4 +178,11 @@ capability to cause turbulence. It is said ‘बलवानिन्द्र�
 –
 
 It is shown thus that there is अन्योन्याश्रय between इन्द्रियजय and विषयराग.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Kunthi’s son, Arjuna) That wise person may be diligently striving to control his senses and realize the Self. But, the agitating and turbulent senses will forcibly over-power and carry away the mind of such wise persons also.
+
+(Strict sense-control is a pre-requisite for Self-realization and Bhagavaan-realization. Why talk about the way most people are living these days, where sense-gratification alone, is the one and only one primary goal of their lives. All people, over-powered by the senses, will transgress every Dharma for their sense-gratification and end up doing the most sinful, unimaginable, unrighteous and unforgivable acts, even though they know very well that they are forbidden acts, which they always preach to others not to indulge).
 </details>

@@ -35,9 +35,37 @@ title = "13 चातुर्वर्ण्यम् मया"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The four castes were created by Me according, to differences in aptitudes and actions (of men). Though the author of them, know Me the immutable as non-agent.
+
+Some perform action with desires and others without desires; thus there is difference in sections. And amongst the performers of these actions, the Brāhmanas and others, there are differences like superior, mediocre, etc. How can You who are the creator of (both) these differences be free from partiality? Apprehending such a doubt the text says: The four castes etc. The word Chāturvarnyam means the four castes only, the affix 'Syang' denoting an identical meaning. This is the meaning: The Brāhmanas have a preponderance of the Sattva element, and their duties are the control of the mind and the external organs etc. The Kshatriyas have Sattva plus a preponderance of Rajas, and their duties are courage, war, etc. The Vaishyas have the Rajas plus a preponderance of Tamas, and their duties are agriculture, trade, etc. The Sudras have a preponderance of Tamas, and their duty consists in service etc. to the other three castes. It is true that the four castes were created by Me alone according to differences in aptitudes and actions in the above manner. Though I am thus the author of them, yet in actuality know Me as non-agent, the reason being that I am immutable, imperishable, being free from attachment.
 </details>
 
 <details><summary>Telang</summary>
 
 The fourfold division of castes was created by me according to the apportionment of qualities and duties. But though I am its author, know me to be inexhaustible, and not the author.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(4.13–14)*
+
+Though I am the author thereof, (yet) know me to be not their author and undecaying. Actions do not touch me. I have no longing for the fruits of actions. He that knoweth me thus is not impeded by actions.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The fourfold caste was created by Me, by the differentiation of Guna and Karma. Though I am the author thereof, know Me to be the non-doer, and changeless.
+
+> *Note:* This sloka is intended to explain the diversity of human temperaments and tendencies. All men are not of the same nature, because of the preponderance of the different Gunas in them.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The four castes were emanated by Me, by the different distribution of qualities[^80] and actions ; know Me to be the author of them, though the actionless and inexhaustible. (13)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The four castes were emanated by Me, by the different distribution of qualities and actions; know Me to be the author of them, though the actionless and inexhaustible. (13)
+
+**चार्तुवर्ण्यं** the four castes; **मया** by me; **सृष्टं**emanated; **गुणकर्मविभागशः** = **गुणानाम् च कर्मणाम् च विभागशः** of qualities and of actions, and, by division; **तस्य** of it; **कर्तारम्** the author; **अपि** also; **माम्**me; **विद्धि** know; **अकर्तारम्** unacting; **अव्ययम्** inexhaustible.
 </details>

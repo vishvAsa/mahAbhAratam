@@ -92,6 +92,16 @@ It has been stated that actions have the form of knowledge because of the inclus
 <details><summary>Govindacharya</summary>
 
 'Thus have the varieties of yajña been expounded, as means leading to brahma (ātma). Know them all as springing from action (karma), Knowing thus, thou shalt be emancipated.'
+
+Such, in truth, are the various kinds of Karma-Yoga-known to be the various Means for attaining to real ātma-state (brahmano mukhe),[^gov_4_32_1] described so far.
+
+[^gov_4_32_1]: Brahmano mukhe. The term brahma signifies here the true nature of ātma; and mukhe signifies the means to attain that ātma. So that brahmano mukhe, means 'the means to attain ātma' (vide Tātparya chandrika, by Vedāntāchārya).
+
+Know them, (the yajñās) all, to spring from action,—as already explained—involving the regular performance of the daily (nitya), incidental (naimittika) etc., duties.
+
+Knowing thus and reducing the same to practice, thou shalt be freed (from bondage).
+
+The wisdom aspect of karma has been explained by showing how wisdom (jñāna or knowledge) is involved in work (karma). The importance of the wisdom—element in this compound of jñāna-karma (wisdom-work) is now dwelt on :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -227,4 +237,9 @@ Karmayoga and the nitya-naimittika karmas are needed for those karmayogas also. 
 सत्व as several sins would get removed daily and also one would avoid प्रत्यवाय.  
 एवं ज्ञात्वा यथोक्तप्रकारेण अनुष्ठाय मोक्ष्यसे – Meaning of jnaatvaa is यथोक्तप्रकारेण अनुष्ठाय. Rigveda says –  
 मन्त्रश्रुत्यं चरामसि – means चराम: - whatever has been learnt has to be put to practice.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“So many different sacrifices (of Karma-Yoga) are there for a person to have a vision of that Para-Brahma, the Supreme Lord Sri-Krishna. All these Yajna-s are possible only through Karma-Yoga and realizing this, a person is freed from transmigration (freed from the Samsara-banDhanas, leading to the release from repeated Births-&-Deaths).
 </details>

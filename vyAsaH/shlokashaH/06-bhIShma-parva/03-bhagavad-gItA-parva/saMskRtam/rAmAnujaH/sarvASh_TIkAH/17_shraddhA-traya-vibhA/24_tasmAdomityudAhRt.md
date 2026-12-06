@@ -148,6 +148,14 @@ Now, He describes the manner by which the word Tat is connected with them:
 <details><summary>Govindacharya</summary>
 
 'With Brahmavādis, therefore, all Veda-enjoined acts, Sacrifice (yajña), Gift (dāna) and Austerity (tapas) always begin with the repetition of OM.'
+
+The manner how these three Symbols are connected (or applied) is now explained. How, first, OM is connected is explained:
+
+Brahmavādis=Veda-vādis, or those who follow the Vedas or the Three Castes.
+
+Yajña, Dāna, and Tapas are Veda-prescribed performances. They always begin by the recital of the holy Syllable OM. Vedas also begin thus. Thus the connection of the symbol OM with Vedas and Veda-bid Yajñās etc., has been shown. Since in conjunction with OM, Vedas are repeated, and Yajñās etc., are performed by the Three Castes, the connection of OM with the Three Castes indicated by the word Brāhmaṇas, has also been shown.
+
+How the symbol TAT is connected with these is now shown:--
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -420,4 +428,11 @@ There is प्रणव प्रशंसा in taittiriya upanishat – य�
 Page 41 of 48 [[P42]] a capsule having Brahman inside. All the ritviks start their mantras with pranava only it is said –
 
 ओमिति ब्रह्मा प्रसौति, ओमित्यध्वर्यु: प्रतिगरं प्रतिगृणाति, ओमित्यग्निहोत्रमनुजानाति and so on.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Therefore (as ordained by Bhagavaan Sri-Krishna), all the Vedhic Yajna-s - Sacrificial rites, gifts of charity - dhaana and Meditations – thapasya, are always done at all times, only after chanting OM at the very beginning, by all those who are the custodians and propagators of Vedha-s.
+
+(Maanduukya-Upanishat glorifies PraNavam – OM in verse - 1 that: “ॐ इत्य् एतद् अक्षरम् इदꣳ सर्वं तस्योपव्याख्यानं भूतं भवद् भविष्यद् इति सर्वम् ओङ्कार एव यच् चान्यत् त्रिकालातीतं तद् अप्य् ओङ्कार एव ॥“ Also, KaTa-Upanishat-1-2-15, 16 glorifies the PraNava – OM, as: “ सर्वे वेदा यत् पदम् आमनन्ति तपाꣳसि सर्वाणि च यद् वदन्ति । यद् इच्छन्तो ब्रह्मचर्यं चरन्ति तत् ते पदꣳ सङ्ग्रहेण ब्रवीम्य् ओम् इत्य् एतत् ॥ एतद् ध्य् एवाक्षरं ब्रह्म एतद् ध्य् एवाक्षरं परम् । एतद् ध्य् एवाक्षरं ज्ञात्वा यो यद् इच्छति तस्य तत् ॥ “).
 </details>

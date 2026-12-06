@@ -121,4 +121,17 @@ But Jnana Yoga is liable to negligence, because it reires the control of the sen
 <details><summary>Govindacharya</summary>
 
 'Doing work that by nature is appointed, one incurs not sin.'
+
+Moreover it is shown :
+
+To a being joined to matter, and endowed with senses, it is normality to act, inasmuch as his organs tend in that direction. Fulfilling acts so warranted, no sin, i. e., saṁsāra is incurred, for to action, no danger is incidental. But Jñāna-Yoga is one which has to be achieved by first obtaining mastery over the senses, and is besides beset with dangers, dragging one to sin.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Best is to follow one’s own Dharma, even if not done perfectly, rather than doing the duty of another, even if it is done perfectly. When a person does his duty as ordained by his own inherent nature, he incurs no sin of coming back to this material world of repeated Births-&-Deaths.
+
+(our inherent nature is to Practice Swa-Dharma and to avoid Para-Dharma)
+
+(Our great puurva-Aachaaryas gave the meaning of SvaDharma as practicing Karma-Yoga. Even if there are defects in practicing Karma-Yoga, still it is better than Jnaana-Yoga, even if it is well-done. Jnaana-Yoga involves strict control of all sense-organs from the very beginning, and the likelihood of deflections are too many and negligence could creep into it. Karma-Yoga consists of all activities of all the sense-organs, as ordained by the Scriptures and comes naturally to all of us and we all can dedicate those karma-s done with our mind, speech and body to Bhagavaan Sri-Krishna).
 </details>

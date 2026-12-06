@@ -80,6 +80,8 @@ This is not the case with one who runs after desires. Whoever is agitated by sou
 <details><summary>Govindacharya</summary>
 
 ‘Like unto the waters entering a full and commotion-less ocean, when all desires enter (the like-minded) man, that man attains peace; not the lust-craving man (kāma-kāmī).’
+
+The sea is full in itself, and always preserves one form. The waters of rivers enter it. Whether they enter or not enter, the sea undergoes no difference whatever. Even so, when all sense-objects like sound &c.. enter into the saṃ-yamī (sense-victor),—meaning that when they (sound etc.,) become apprehended by his senses, (he preserves calmness),—he attains peace: He attains peace, that is to say, whose satisfaction from ātmā-cognition prevents his becoming disturbed (or corrupted) whether sounds etc., (i.e., sense-delights) contact his senses or not contact them. But not the kāmakāmī (the hungerer after desires), or he who permits himself to be sold by his lusts. Never can such a person achieve peace.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -209,4 +211,9 @@ When one is immersed completely in the abundance of the defect-free eternal unpa
 कदाचिदपि – Never gets शान्ति means will he leaves all कामs completely.  
 This also indicates that when there is विषयदर्शन he undergoes विकार –  
 distraction and when there is no विषयदर्शन he will not be without desire.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Only that sThitha-prajna (one with a well-established intellect) will remain in tranquility, even if all the sense-objects enter him, similar to all the waters, entering the ever-full and calm ocean, can not cause any undue perturbations in the Ocean. But not that person (who cannot attain that tranquil state) who is longing for the sense-objects.
 </details>

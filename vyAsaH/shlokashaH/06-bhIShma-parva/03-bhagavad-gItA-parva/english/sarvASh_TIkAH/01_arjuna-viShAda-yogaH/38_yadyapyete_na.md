@@ -35,4 +35,32 @@ title = "38 यद्यप्येते न"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Although these, with their minds overcome by greed, see no evil in destroying the family or sin in hostility to friends, why should we, O Janārdana, who see the evil resulting from destruction of the family, not learn to desist from this sin ?
+
+It may be urged: The aim of slaying kinsmen is common to both your case and theirs ; yet, even as they, accepting such a contingency, are inclined to fight, so you too better engage yourself in battle, what is the use of this despondency ? This is being answered by the two verses beginning with : Although etc. Although these, i.e., Duryodhana and others, see no evil, with their minds overcome, deprived of the power of discrimination, by the greed of sovereignty, yet why should we, who see the evil of it, view its sinfulness, not learn to desist from this sin ? That is to say, we should resolve not to do it.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(1.38–41)*
+
+Even if these, with judgments perverted by avarice, do not see the evil that ariseth from the extermination of a race, and the sin of internecine quarrels, why should not we, O Janarddana, who see the evils of the extermination of a race, learn to abstain from that sin? A race being destroyed, the eternal customs of that race are lost; and upon those customs being lost, sin overpowers the whole race. From the predominance of sin, O Krishna, the women of that race become corrupt.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+*(1.38–39)*
+
+Though these, with understanding overpowered by greed, see no evil due to decay of families, and no sin in hostility to friends, why should we, O Janârdana, who see clearly the evil due to the decay of families, not turn away from this sin?
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Although these, with intelligence overpoweredby greed, see no guilt in the destruction of a family,no crime in hostility to friends, (38)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Although these, with intelligence overpowered by greed, see no guilt in the destruction of a family, no crime in hostility to friends, (38)
+
+** यदि** if; **अपि** even; **एते** these; **न** not; **पश्यंति** see; **लोभोपहतचेतसः = लोभेन उपहतं चेतः येषां ते** by greed, carried away, mind, whose, they; **कुलक्षयकृत = कुलस्य क्षयेन कृतं** of a family, by the destruction, made; **दोषं** fault (evil); **मित्रद्राहे = मित्राणाम् द्रोहे** of friends, in hostility; **च** and; **पातकम्** crime.
 </details>

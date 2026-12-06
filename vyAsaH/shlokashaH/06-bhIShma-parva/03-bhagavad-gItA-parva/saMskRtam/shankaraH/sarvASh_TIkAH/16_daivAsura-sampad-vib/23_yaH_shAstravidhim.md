@@ -73,6 +73,10 @@ title = "23 यः शास्त्रविधिमुत्सृज्य"
 <details><summary>Mahadeva Sastri</summary>
 
 He who, neglecting the scriptural ordinance, acts under the impulse of desire, attains not perfection, nor happiness, nor the Supreme Goal.
+
+The scripture (sâstra) is the authority on which all this renunciation of âsuric nature, and the observance of what is good, are based. One would engage in these only on the authority of the scriptures (sástra), not otherwise. Therefore,
+
+Scriptural ordinance: the command of the Veda in the form of injunctions and prohibitions, giving us to know what ought to be done and what ought not to be done. Perfection: fitness for attaining the end of man. Happiness: in this world. Supreme Goal: Svarga or Moksha, (as the case may be).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -99,4 +103,9 @@ He who, neglecting the scriptural ordinance, acts under the impulse of desire, a
 काम-कारतः स्वेच्छाचरणेन वर्तते सो ऽयं स्वेच्छाचारी पुरुषार्थोपयोगिनीं सिद्धिं नाप्नोति ।  
 नापि सुखं नापि परां प्रकृष्टां गतिं स्वर्गं मनुष्यादि-लोकं वा आप्नोतीत्यर्थः ।  
 यतः स्वेच्छाऽऽचारतः पुरुषार्थ-वैरस्यं भवत्य् अतः शास्त्रानुरोधेन निःश्रेयससाधनमनुष्ठेयमित्युपसंहरति-
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अन्यथा दोषमाह । य इति । यः असुरभावमापन्नः शास्त्रविधिं शास्त्रस्य विधिः शास्त्रविधिः तं शास्त्रविधिं शास्त्रेण कर्त्तव्यतया उपदिष्टं श्रेयोऽनुष्ठानं उत्सृज्य त्यक्त्वा कामकारतः यथेच्छं वर्त्तते वर्त्तनं करोति सः असुरभावसंपन्नः सिद्धिं कामादित्रयनिरसकद्वारहेतुभूतां चित्तशुद्धिं न आप्नोति न प्राप्नोति । चेत्यपरं सुखं चित्तशुद्ध्यभावेन ऐहिकं निरीहजन्यं अनुकूलसंवेदनीयं आनंदवृत्तिविशेषं सुखं न प्राप्नोति । तथा परां आमुष्मिकीं गतिं गम्यत इति गतिः तां गतिं फलं न प्राप्नोति तत्साधनोपायमपि न प्राप्नोति । तत्र कुतस्तत्प्राप्तिरित्यर्थः ।
 </details>

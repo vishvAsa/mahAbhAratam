@@ -77,7 +77,21 @@ I am the Veda comprising Rk, Saman and Yajus.
 
 <details><summary>Govindacharya</summary>
 
-'Of this Universe, I am the Father, the Mother, the Patriarch, the Grandsire; the Knowable, the Holy, the syllable 'Aum'; also the Ṛik, the Sāma, the Yajus.'footnote{The three divisions of the Vedas = the Trayī.}
+'Of this Universe, I am the Father, the Mother, the Patriarch, the Grandsire; the Knowable, the Holy, the syllable 'Aum'; also the Ṛik, the Sāma, the Yajus.'[^gov_v_9_17_1]
+
+[^gov_v_9_17_1]: The three divisions of the Vedas = the Trayī.
+
+It is Myself Who stand to this Universe, composed of moving and non-moving things, in the relation of Father, of Mother, of Patriarch and of Grandsire.[^gov_9_17_1]
+
+[^gov_9_17_1]: Cp: Sub: Up: 6: ‘Mātā Pitā Bhrātā Nivāsaṣ Śaraṇam Suhṛid Gatir Nārāyaṇaḥ’. About Motherhood of God, vide P: 747, Neely's Hist: Part of Rel.
+
+The term Dhātā = Patriarch, signifies that intelligent Original Progenitor Who is the Cause of birth, distinct from the immediate mother and father.
+
+Whatever little, that by the Vedas is knowable, is Myself; and Myself am the Holy Sanctifier.
+
+The Indicator also, the Praṇava (Aum), the Seed of the Vedas, is Myself.
+
+The Veda itself composed of Ṛik, Sāma and Yajus, is Myself.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -297,4 +311,9 @@ neuter gender. That पवित्रं (whatever is purifying) which is to be
 meaning.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“For each and every entity (to all the Souls in all the 14 worlds), I am (Bhagavaan Sri-Krishna) the father, the mother, the Creator and also the grand-father. I am the Only One to be realized through all the Vedha-s, the Purifier (who can wipe out all sins when devotees do SaraNaagathi at My Feet), the sacred syllable OM (OM – the seed of the Vedha-s, and its substitute and equally sacred syllable AM for anupaniitha-s), and also the Ruk, Saama and Yajur Vedha-s.
 </details>

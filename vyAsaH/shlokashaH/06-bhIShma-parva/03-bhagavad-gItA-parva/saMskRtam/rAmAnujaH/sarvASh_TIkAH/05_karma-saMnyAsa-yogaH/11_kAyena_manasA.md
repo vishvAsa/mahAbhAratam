@@ -62,7 +62,17 @@ i.e., for annulling the bonds of his previous Karma which have afected the self 
 
 <details><summary>Govindacharya</summary>
 
-'Unattached,—for sake of self-purification—, do the yogīs act,—by their body,—by the manasfootnote{See notes 2 and 3, p. 159.},—by the buddhi,footnote{See notes 2 and 3, p. 159.}—and even by the mere senses.
+'Unattached,—for sake of self-purification—, do the yogīs act,—by their body,—by the manas[^gov_v_5_11_1],—by the buddhi,[^gov_v_5_11_2]—and even by the mere senses.
+
+[^gov_v_5_11_1]: See notes 2 and 3, p. 159.
+
+[^gov_v_5_11_2]: See notes 2 and 3, p. 159.
+
+Devoid of all clingings to fruits such as svarga etc., the (karma)-yogīs (mechanically) let their body, manas, buddhi and the senses do work, as but the instruments with which to effect self-purification.
+
+Self-purification (ātma-śuddhi) is the breaking of the bonds of past deeds binding ātma.
+
+Work is done to get this release (and therefore not for securing any fruit like svarga etc).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -168,4 +178,9 @@ which has no fruits – so does karmayoga have any fruit – it has the fruit of
 
 destroying the obstruction to आत्मसाक्षात्कार – and then one realizes the atman. So it is explained  
 as आत्मगत-प्राचीन-कर्मबन्धनविनाशाय.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A true Karma-Yogi does all actions with the body, mind, intellect and the senses, renouncing all attachment to the Karma-Phalam and free from any feeling of I and Mine. All such actions are done only for the purification of the Soul, and to wipe out all sins that resulted from the previous Karma-s done in the past Millions of lives.
 </details>

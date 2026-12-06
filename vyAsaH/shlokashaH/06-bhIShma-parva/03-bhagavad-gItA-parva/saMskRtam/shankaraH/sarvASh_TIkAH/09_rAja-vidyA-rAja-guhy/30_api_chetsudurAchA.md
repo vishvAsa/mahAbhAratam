@@ -84,6 +84,12 @@ title = "30 अपि चेत्सुदुराचारो"
 <details><summary>Mahadeva Sastri</summary>
 
 If one of even very evil life worships Me, resorting to none else, he must indeed be deemed righteous, for he is rightly resolved.
+
+Now I shall tell you how excellent a thing devotion to Me is :
+
+He is rightly resolved: he is a man of good resolution.
+
+By abandoning evil ways in his external life, and by the power of his internal right resolution,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -144,4 +150,9 @@ If one of even very evil life worships Me, resorting to none else, he must indee
 ततो निष्कल ब्रह्माहमस्मीति प्रत्यगभिन्न–ब्रह्म-ज्ञान-लक्षणानन्य-भक्तितः सुदुराचार-बीज-भागो ऽपि विलीयते ।  
 यत एवम् अतो ऽनन्य-भाक्त्वतः सुदुर्-आचार-निवृत्तेः कृत-कृत्यता-प्राप्तेश् च न तयोर् अन्योन्याश्रयादि-दोषावकाश इत्य् अर्थः ।  
 कथं पुनस् त्वद्-अनन्य-भाक्त्वतो दुराचार-निवृत्तिर् इति तत्राह-
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+हे कौंतेय! शृणु । ये पुण्यकर्माणः अनन्यत्वेन भजंति ते मां प्राप्नुवंति इति न चित्रम् । किं तु पूर्वं दुराचारोपि अनन्यभाक् सन् मां भजते सोपि मुक्तो भवति इत्याशयेनाह । अपीति । सुदुराचारोपि सुतरां अत्यंतं दुष्टः महापापोपलक्षणः आचारः क्रिया यस्य सः दुराचारः अनन्यभाक् सन् दुराचारं विहाय मां विना अन्यं न भजतीति अनन्यभाक् मां परमात्मानं भजते चेत् तर्हि सः सुदुराचारः साधुरेव वेदांगत्वेन यज्ञाद्यनुष्ठानेनैव मंतव्यः ज्ञातव्यः । पंडितैरिति शेषः । हि यस्मात् फलसाम्यात् हेतोः सः सुदुराचारः सम्यग्व्यवसितः सम्यक् शोभनं व्यवसितं निश्चयः यस्य सः सम्यग्व्यवसितः अस्ति । अनेकासह्यदुःखदं दुराचारं विहाय परमानंदे मद्भजने प्रवृत्तत्वात् शोभनाध्यवसायवान् इत्यर्थः ।
 </details>

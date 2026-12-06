@@ -77,3 +77,10 @@ And activity arises from 'Brahman', the body born of Prakrti.
 
 'From food come all beings ; by rainfootnote{Cp. "Parjanyo varshati" &c, Tait: Nārāyaṇa 50th Anuvāka.} is produced food ; Yajña causes rain ; and result of actions is Yajña.'
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“All beings come into existence from food (all Souls get their bodies from food), and it is rain-bearing-clouds that produce food, and clouds arise from Yajna-s and other sacrifices, and all Yajna-s are originating only from the Karma-s we are expected to do.
+
+(Manu Dharma-Saasthra declares in 6-76 that: the aahuthi-s we offer in Agni will reach the Sun-god and the rains are coming from Sun-god. Therefore, we should all do our Nithya and Naimiththika Karma-s, by practicing the Karma-Yoga meticulously).
+</details>

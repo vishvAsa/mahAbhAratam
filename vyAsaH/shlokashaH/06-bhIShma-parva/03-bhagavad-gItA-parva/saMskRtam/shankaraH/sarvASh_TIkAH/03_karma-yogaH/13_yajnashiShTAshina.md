@@ -191,6 +191,10 @@ For the following reasons also actions should be undertaken by an eligible perso
 <details><summary>Mahadeva Sastri</summary>
 
 The righteous, who eat the remnant of the sacrifice, are freed from all sins; but sin do the impious eat who cook for their own sakes.
+
+Those who, after performing sacrifices to the Gods, &c., eat the remains of the food—which is called amṛita, ambrosia—are freed from all sins committed at the five[^ms_3_13_1] places of animal-slaughter (such as the fire-place), as well as from those sins which result from involuntary acts of injury and other causes. But as to the others, who are selfish and cook food for their own sakes, what they eat is sin itself, while they themselves are sinners.
+
+[^ms_3_13_1]: The five places referred to are the fire-place, the water-pot, the cutting, grinding and sweeping apparatus. These are the five places where injury to life is daily committed. The sins committed here are said to be washed away by the five mahà-yajnas or great sacrifices which every dvija ought to perform, and which are intended to satisfy the Bhùtas, the Rishis, men, the Gods, and the Pitris. Vide Manu, iii, 67—73.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -229,4 +233,16 @@ The righteous, who eat the remnant of the sacrifice, are freed from all sins; bu
 ते तु कर्मठाः पापा दुराचाराः सन्तो ऽघं पापं भुञ्जते रौरवादिनरकमनुभवन्तीत्यर्थः ।  
 इतश् च कर्मणो जगच्-चक्र-प्रवृत्ति-हेतुत्वाद् अप्य् अधिकृतेन  
 कर्मैव कर्तव्यमित्याह--अन्नादिति त्रिभिः ।
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१३ ॥ यज्ञपदस्याग्निहोत्रादिकर्मपरत्वे तस्य कर्मसमुद्भवत्वोक्तिरसङ्गता स्यादित्यत आह-अपर्वोख्याद्धर्मादिति ।
+
+तेषामभावस्य कारणतदवच्छेदकत्वयोरनुपगमात् आवश्यक्रे चावस्थारूपनानाऽज्ञाने सति यथा निद्राजाग्रत्प्रपञ्चजीवावावृत्य स्वाप्नप्रपञ्चजीवौ विक्षिपन्त्यज्ञानावस्थारूपा तत्तज्जीवप्रतिनियता सादिस्तथा तत्तज्जीवंप्रत्यावरणामिका तत्तद्विषयविषयिणी तत्तद्विषयवृत्तौ निवृत्ता वृत्त्यपगमे पुनरुद्भवन्त्यज्ञानावस्थापि सादिरुपेयते । न तन्न काचिदप्यनुपपत्तिः । अज्ञानावस्थाप्यज्ञानत्वादिरेव । यद्यपि विषयो घटादिरुत्तरकालिकस्तथापि सूक्ष्मरूपेण प्रागपि तदस्तीति घटाद्यवच्छिन्नस्य चितोनाश्रयत्वायमुपपत्तिः । यद्वा जातिरिवोत्पन्नव्यक्तिं शुद्धाश्रितैव पूर्वं घटाद्युत्पत्तौ तदवच्छिन्नचितमाश्रयतीति पक्षे च । घटाद्येकैकविषयविषयिणी तत्तदवच्छिन्नचिदुपादानकभ्रमतद्विषयोपादानतया तदवच्छिन्नचिदाश्रयावश्यकी चाभानापादिका तत्तदाकारा परोक्षवृत्तिनिवर्त्या, परोक्षवृत्तिनिवर्त्या चासत्त्वापादिका प्रमातृगता चानन्तोपेयते । अथैकया तत्तद्विषयाकारवृत्त्या तत्तद्विषयकाशेषाज्ञाननिवृत्तौ वृत्त्यन्तरस्य वैयर्थ्यमनिवृत्तौ चापरस्यावरकाज्ञानस्य सत्त्वाद्विषयप्रकाशायोगात्तद्वृत्तिवैयर्थ्यमेवमेकान्तःकरणपरिणामवृत्त्याज्ञाननाशे सर्वान्तःकरणावच्छेदेन जीवस्य विषयावभासप्रसङ्ग इति चेदन्न तत्तदन्तःकरणावच्छेदेन ज्ञातृत्वविरहप्रयोजकावरणकारकमज्ञानं भिन्नभिन्नमुपेयम् । तत्तदन्तःकरणवृत्त्या तदवच्छिन्नाज्ञातृत्वप्रयोजकावरणकारिणो ज्ञानस्यैव नाशो नान्यस्य ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यज्ञशिष्टेति । यज्ञशिष्टाशिनः ऽयज्ञशिष्टं अभ्रंति ते यज्ञशिष्टाशिनः वैश्वदेवादिंयज्ञावशिष्टभक्षिणः संतः शिष्टाः सर्वकिल्बिषैः सर्वाणि च तानि किल्बिषाणि पंचसूनाजनितपातकानि च सर्वकिल्बिषाणि तैः मुच्यंते मुक्ताः भवंति । ये पुरुषाः आत्मकारणात् आत्मनः कारणं आत्मकारणं तस्मात् पचंति स्वभोजनार्थमेव अन्नं पचंति न तु वैश्वदेवार्थं ते तु पुरुषाः पापाः संतः पापरूपिणः संतः अघं पंचसूनाजनितपापं भुंजते, भक्षणं कुर्वंति । ऽकंडणी पेषणी चुल्ली उदकुंभी च मार्जनी । पंचसूना गृहस्थस्य.ताभिः स्वर्गं न विंदतिऽ इति ।
 </details>

@@ -35,9 +35,32 @@ title = "27 यत्करोषि यदश्नासि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Whatever you do, or eat, or sacrifice, or give, whatever austerity you perform, that, O son of Kuntī, offer unto Me.
+
+Even this leaf, flower, etc., need not be procured with effort just for My sake, like the (sacrificial) animal, Soma plant and other things collected for a sacrifice, and then offered to Me. What then is to be done? That is being stated: Whatever etc. Whatever action you do, whether natural or prescribed by the Scriptures, likewise whatever you eat, or sacrifice, or give, whatever austerity you perform, all that offer unto Me, perform in such a way that it becomes an offering to Me.
 </details>
 
 <details><summary>Telang</summary>
 
 Whatever you do, O son of Kuntî! whatever you eat, whatever sacrifice you make, whatever you give, whatever penance you perform, do that as offered to me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Whatever thou doest, whatever thou eatest, whatever thou offerest in sacrifice, whatever thou givest away, whatever austerity thou practisest, O son of Kunti, do that as an offering unto Me.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Whatsoever thou doest, whatsoever thou eatest,
+
+whatsoever thou offerest, whatsoever thou givest, whatsoever thou doest of austerity, O Kaunteya, do thou that as an offering unto Me.(27)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Whatsoever thou doest, whatsoever thou eatest, whatsoever thou offerest, whatsoever thou givest, whatsoever thou doest of austerity, O Kaunteya, do thou that as an offering unto Me. (27)
+
+**यत्** what; **करोषि** (thou) doest; **यत्** what; **अश्नासि** (thou) eatest; **यत्** what; **जुहोषि** (thou) offerest; **ददासि** (thou) givest;
+
+**यत्** what; **यत्** what; **तपस्यसि** (thou) doest of austerity; **कौंतेय** O Kaunteya; **तत्** that; **कुरुष्व** do (thou); **मदर्पणम् = मयि अर्पणम्** in (to) me, offering.
 </details>

@@ -36,3 +36,15 @@ title = "39 कथन् न"
 
 Although having their consciences corrupted by avarice, they do not see the evils flowing from the extinction of a family, and the sin in treachery to friends, still, O Ganârdana! should not we, who do see the evils flowing from the extinction of a family, learn to refrain from that sin?
 </details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Why should not we learn to turn away fromsuch a sin, O Janârdana, who see the evils in thedestruction of a family? (39)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Why should not we learn to turn away from such a sin, O Janârdana, who see the evils in the destruction of a family ? (39)
+
+**कथं** how; **न** not; **ज्ञेयम्** to be known; **अस्माभिः** by us; **पापात्** from sin; **अस्मात्** (from) this; **निवर्तितुम्** to turn away; **कुलक्षयकृतं** = (as shl. 28) caused by the destruction of a family; **दोषं** evil; **प्रपश्यद्भिः** by the seeing ( by us who see); **जनार्दन** 0 Janârdana.
+</details>

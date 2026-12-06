@@ -35,9 +35,37 @@ title = "14 देवद्विजगुरुप्राज्ञपूज�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Worship of the gods, the twice-born, the preceptor and the wise, purity, straightforwardness, continence and non-injury, are said to be physical austerity.
+
+To show the Sāttvika and other varieties of austerity, its threefold division with respect to the body etc., is stated first in the three verses beginning with: Worship of the gods, etc. The wise, knowers of Truth as well other than one's preceptor (spiritual guide); the worship of the gods, the Brāhmaṇas (the twice-born) etc., and purity and the rest, are said to be physical austerity, i.e., austerity which is performed by the body.
 </details>
 
 <details><summary>Telang</summary>
 
 Paying reverence to gods, Brâhmanas, preceptors, and men of knowledge; purity, straightforwardness, life as Brahmakârin, and harmlessness, (this) is called the penance bodily.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(17.14–19)*
+
+Reverence to the gods, regenerate ones, preceptors, and men of knowledge, purity, uprightness, the practices of a Brahmacharin, and abstention from injury, are said to constitute the penance of the body. The speech which causeth no agitation, which is true, which is agreeable and beneficial, and the diligent study of the Vedas, are said to be the penance of speech. Serenity of the mind, gentleness, taciturnity, self-restraint, and purity of the disposition,--these are said to be the penance of the mind. This three-fold penance performed with perfect faith, by men without desire of fruit, and with devotion, is said to be of the quality of goodness.
+
+That penance which is performed for the sake of (gaining) respect, honour, and reverence, with hypocrisy, (and) which is unstable and transient is said to be of the quality of passion. That penance which is performed under a deluded conviction, with torture of one's self, and for the destruction of another, is said to be of the quality of darkness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Worship of the Devas, the twice-born, the Gurus and the wise, purity, straightforwardness, continence, and non-injury are called the austerity of the body.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Worship given to the Gods, to the twiceborn, to the [teachers](http://Gurus. " Gurus.")and to the wise, purity, straightforwardness, continence and harmlessness, are called the austerity of the body.(14)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Worship given to the Gods, to the twice-born, to the teachers and to the wise, purity, straightforwardness, continence and harmlessness, are called the austerity of the body. (14)
+
+**देवद्विजगुरुप्राज्ञपूजनं = देवानां च द्विजानां च गुरूणां च प्राज्ञानां च पूजनं** of the Gods, and, of the twice-born, and, of the gurus, and, of the wise, and, worship; **शौचं** purity; **आर्जवम्** rectitude; **ब्रह्मचर्यम्** continence; **अहिंसा** harmlessness; **च** and; **शारीरं** bodily **तपः** austerity; **उच्यते** is called.
 </details>

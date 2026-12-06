@@ -110,6 +110,14 @@ How does he attain; That is being stated:
 <details><summary>Mahadeva Sastri</summary>
 
 When the seer beholds not an agent other than the guṇas and knows Him who is higher than the guṇas, he attains to My being.
+
+It has been briefly taught in the preceding discourse that the cause of saṃsāra—of the Purusha's birth in the wombs of high and low creatures—is the attachment which the Purusha, when under the influence of the illusory knowledge that leads him to identify himself with Prakṛiti, has for objects of experience, i.e., for the guṇas which assume the forms of pleasure, pain and delusion,—the attachment which makes him feel "I am happy, miserable, deluded." The same thing has been described at length here (xiv. 5, et. seq.): the nature of the guṇas, their functions, how they bind by their functions, the destination of the persons enslaved by the functions of the guṇas; all about the cause of bondage rooted in illusion. Now, with a view to teach that moksha accrues from right knowledge, the Lord says:
+
+When a man is enlightened and realises that there is no agent other than the guṇas which transform themselves into the bodies, senses and sense-objects, when he sees that it is the guṇas that in all their modifications constitute the agent in all actions; when he sees Him who is distinct from the guṇas, who is the Witness of the guṇas and of their functions, then he attains to My being: i. e., seeing that All is Vâsudeva, he becomes Vâsudeva.[^ms_14_19_1]
+
+[^ms_14_19_1]: Then his identity with Brahman becomes manifest.—A.
+
+Now the Lord proceeds to teach how he attains to it.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -149,4 +157,15 @@ When the seer beholds not an agent other than the guṇas and knows Him who is h
 तदैव स विद्वान् वासुदेवः सर्वम् इति मद्-भावं प्रत्यग्-अभिन्न-ब्रह्मस्वरूपावस्थान-लक्षणं कैवल्यम् अधिगच्छति, सद्योमुक्तिमुपैतीत्यर्थः ।  
 कथं पुनर्-गुण-तत्कार्य-विजृम्भितद्वैत-भ्रान्तिमुन्मूल्य  
 तद् विपरीतम् अद्वैत–ब्रह्मात्मभावमुपैतीत्यत आह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+पश्यतीति द्रष्टा विवेकी यदा विद्याविद्यावस्थायां गुणेभ्यः सत्त्वादिगुणेभ्यः सकाशात् अन्यं अपरं कर्त्तारं करोतीति कर्त्ता तं कर्त्तारं नानुपश्यति नावलोकयति । अपि तु गुणा एव कर्माणि कुर्वन्ति आत्मा न करोति इति विचारेण आलोचयति । चेत्यपरं गुणेभ्यः सत्त्वादिगुणेभ्यः परं आत्मानं विलक्षणं अकर्त्तारं वेत्ति जानाति । गुणसाक्षिणं जानातीति भावः । सः आत्मानात्मदर्शी मद्भावं मम भावः मद्धर्मः मद्भावः तं मद्भावं मद्रूपतां प्रत्यग्ब्रह्मैक्यलक्षणां अधिगच्छति प्राप्नोति । मामेव प्रविशतीति भावः ।  
+गुणातीतः स्वरूपं भजते
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+नान्यमिति । द्रष्टा विद्वान् । गुणेभ्यः परं गुणव्यापारसाक्षिभूतम् । मद्भावमीश्वरभावम् ।
 </details>

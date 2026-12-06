@@ -34,5 +34,35 @@ title = "21 कार्यकारणकर्तृत्वे हेतु�
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-For the Purusha residing in Prakriti experiences the Gunas born of Prakriti. The cause of its birth from good and evil sources is its attachment to the Gunas (senses).
+With respect to the production of the effect (body) and the causes (the senses), Prakriti is said to be the cause, while with respect to the experience of happiness and misery, the Purusha is said to be the cause.
+
+Having shown that the evolutes are born of Prakriti, the Lord is now showing that the Purusha is the cause of transmigratory existence: With respect to etc. Effect, the body; the causes, the means to the experience of happiness and misery, viz., the senses—with respect to the production of these, i.e., their modification in those forms, Prakriti is said to be the cause by Kapila and others. Purusha, the embodied soul, is said to be the cause with respect to the experience of happiness and misery which are of its own making. This is the idea: Though the inert Prakriti cannot by itself be the cause, nor can the Purusha, who is changeless, be an experiencer, yet agency (here) means merely the accomplishment of an act. Such a thing is possible for an inert entity through the Adrishta (the resultant of past work) of a sentient principle, even as fire burns upwards, the wind blows obliquely, the milk in the udder streams forth owing to the Adrishta of the calf, and so on. Therefore Prakriti's agency is said to be due to the proximity of the Purusha. Experience is the cognition of happiness and misery. That being the quality of only a sentient being, the experience of the Purusha is said to be due to the proximity of the Prakriti.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(13.21–22)*
+
+Know that Nature and Spirit are both without beginning (and) know (also) that all modifications and all qualities spring from Nature. Nature is said to be the source of the capacity of enjoying pleasures and pains. For Spirit, dwelling in nature enjoyeth the qualities born of Nature. The cause of its births in good or evil wombs is (its) connection with the qualities.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+In the production of the body and the senses, Prakriti is said to be the cause; in the experience of pleasure and pain, Purusha is said to be the cause.
+
+> *Note:* Senses—five organs of perception, five of action, mind, intellect and egoism.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Matter[^263] is called the cause of the generation of causes and effects; Spirit[^264] is called the cause of the enjoyment of pleasure and pain. (21)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Matter is called the cause of the generation of causes and effects; Spirit is called the cause of the enjoyment of pleasure and pain.(20)
+
+**कार्यकारणकर्तृत्वे=कार्याणाम् च कारणानाम् च कर्तृत्वे** of acts, and, of causes, and, in the creativeness; **हेतुः** the cause; **प्रकृतिः**
+
+matter; **उच्यते** is called; **पुरुषः**spirit; **सुखदुःखानाम्=सुखानाम् च दुःखानाम् च** of pleasures, and, of pains, and; **भोक्तृत्वे** in the enjoyingness; **हेतुः** the cause; **उच्यते** is called.
 </details>

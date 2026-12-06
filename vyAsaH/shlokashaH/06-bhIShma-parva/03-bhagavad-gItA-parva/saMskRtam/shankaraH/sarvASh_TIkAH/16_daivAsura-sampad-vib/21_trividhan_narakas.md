@@ -137,6 +137,12 @@ This is a eulogy of renunciation.
 <details><summary>Mahadeva Sastri</summary>
 
 Triple is this, the gate to hell, destructive of the self : LUST, WRATH, and GREED. Therefore, these three, one should abandon.
+
+Here follows a summary of the whole demoniac (âsuric) nature in which, in its three forms, the whole variety of âsuric nature, though endless, is comprehended; which being avoided, the whole âsuric nature becomes avoided, and which is the source of all evil.
+
+The gate to hell : the gate leading to hell (naraka). By merely entering at the gate, the self is ruined, i. e., is fit for no human end whatever. Since this gate is ruinous to the self, let every one abandon these three: lust, wrath and greed.
+
+Here follows the praise of this abandonment:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -175,4 +181,20 @@ Triple is this, the gate to hell, destructive of the self : LUST, WRATH, and GRE
 यस्माद् एतत् कामादि-त्रयम् आत्मनो नीचयोनिद्वारं  
 तस्मात् भागवत-सङ्ग-जनित-भगवद्भक्तिखड्गत एतत्-कामादि-त्रयं त्यजेदुन्मूलयेद् इत्य् अर्थः ।  
 एतत्-त्यागात् किं फलं स्यादित्यपेक्षायामाह-
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अस्ति । कामः क्रोध स्तथा लोभ इति । तस्माद् आत्मनो नाशकत्वाद् नरकस्य द्वारत्वाच्च एतत्त्रयं कामक्रोधलोभान् त्यजेत् श्रेयोऽर्थी ।  
+ॐ तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्सु वंशीव्याख्यायां वंशीधरमिश्रकृताग शाङ्करभाष्यानुसारिण्यां षोडशोऽध्यायः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+आसुरीसंपदः विस्तारं ब्रह्मायुषापि वक्तुं अशक्यमिति मत्वा उक्तानुक्तसंग्रहं त्रिधा राशौ सिद्धवत् कृत्वा आह । त्रिविधमिति . नरकस्य नरकप्राप्तेः इदं वक्ष्यमाणं त्रिविधं त्रिप्रकारं द्वारं प्रवेशमार्गः. अस्ति । कथंभूतं द्वारम् । आत्मनः स्वस्य नाशनं नाशयति तत् नाशनं नाशकारकं यथा वर्त्तमानस्य सूर्यप्रकाशस्य सर्वोपि त्रिविधः व्यवहारः नेत्रतिमिरं मेघावरणं नीहारः अदर्शनहेतुभूतः । तथा इदमपि त्रिविधं नरकद्वारं आविर्भूतप्रकाशस्य आत्मनः अदर्शनहेतुभूतमित्यर्थः । किं तत् त्रिविधम् ? । कामः विषयाभिलाषः चेत्यपरं क्रोधः प्रसिद्धः तथा लोभः अधिकतृष्णा तस्मात् कारणात् मुमुक्षुः एतत् प्रसिद्धं त्रयं कामक्रोधलोभात्मकं नरकद्वारं त्यजेत् ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+एतत्त्रयत्यागे किं फलं ? इत्यत्राऽऽह— एतैरिति । एतैस्तमोद्वारैर्नर कद्वारैर्विमुक्त आचरति अनुतिष्ठत्यनुगच्छति ।
 </details>

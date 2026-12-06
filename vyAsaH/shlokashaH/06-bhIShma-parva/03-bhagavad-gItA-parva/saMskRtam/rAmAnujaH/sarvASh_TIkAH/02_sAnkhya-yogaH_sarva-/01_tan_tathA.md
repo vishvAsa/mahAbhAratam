@@ -100,5 +100,86 @@ Arise for battle, abandoning this grief, which has arisen in a critical situatio
 
 <details><summary>Govindacharya</summary>
 
-"Madhusūdana,footnote{See note 4-p. 18.} seeing Arjuna so deeply moved by compassion, and eyes suffused with tears and so sad, addressed him thus:—
+"Madhusūdana,[^gov_v_2_1_1] seeing Arjuna so deeply moved by compassion, and eyes suffused with tears and so sad, addressed him thus:—
+
+[^gov_v_2_1_1]: See note 4-p. 18.
+
+'Pārtha,[^gov_2_1_1]—the most noble-minded,[^gov_2_1_2] the most compassion-ate, the eternal-kinsman, and the most virtuous,—albeit often subjected by thee, along with his brothers, to horrid acts of treachery, with intent to kill—such as for instance, the burn-ing them up in a lac-made house[^gov_2_1_3] &c.,—albeit thy knowing that, by him (Pārtha), the destruction of all thy people is cer-tain,—by the fact that he has the help of Parama-purusha[^gov_2_1_4] Himself present with him—(yet, Pārtha) looked on them all with feelings of friendship for kinsmen, and overcome by pity, and by fear lest right (or righteousness) may suffer, he shrank within himself and said:—'In no case whatsoever shall I fight.' So saying, he became most dejected (in mind), affected with grief at the thought of separation from kin, and letting go his arrowed-bow, sat himself down in his car.
+
+[^gov_2_1_1]: Name of Arjuna, (See note 1. page 15.)
+
+[^gov_2_1_2]: Or 'deep-minded (mahā-manāḥ).' So called because he knew the God-ship of Kṛishṇa (Vide Bhaga-vad-vishaya vol. II, pp. 954-55).
+
+[^gov_2_1_3]: Such a mansion was built in Vāraṇāvata for the reception of the Pāṇḍava princes, by Purochana, at the instigation of Duryodhana, with the object of burning them alive, when asleep, after a festival. Warned, how-ever, by Vidura, they knew the insi-dious character of the plot, and made their escape by an underground pass-age. Purochana was burnt instead. (See Mahābhārata I. 5864).
+
+[^gov_2_1_4]: Parama-Purusha = Synonym Purushottama (See note 4, p. 8.):—Purusha means etymologically He who grants abundance: "puru = bahu, sanoti = dadāti." Thus Para-ma-Purusha means the Supreme all-Giver.
+
+OM TAT SAT.
+
+Thus closes the First Lecture, with Rāmānuja's Commentaries, called, the Book of Arjuna's Mood of Melancholy, in the colloquy between Śrī Kṛishṇa and Arjuna, in the Science of Yoga, in the Divine Knowledge of the Upanishads, or the Chants of Bhagavān, The Bhagavad-Gītā.
+
+Atri, One of the Ṛishis (ancient Sages).  
+Soma (or Chandra,) the Moon.  
+Budha + Iḷā or Idā, d. of Ikshvāku.  
+Purûravas (or Aila) + the Nymph Urvaṣi.  
+Ayus  
+Devayânî + Yayâti + Sarmishṭha
+
+Yadu (the eldest Son)  
+Vṛishṇi  
+Devaratha  
+Andhaka  
+Vasu or Sūra  
+Vasudeva, b. of Kunti (Pṛithā)  
+Balarāma Kṛishṇa (Contemporaries with the Sons of Pāṇḍu)
+
+Puru, King of Pratishṭhāna (the youngest son)  
+Dushyanta + Ṣakuntalā  
+Bharata  
+Hastin (built Hastināpura)  
+Kuru  
+Ṣāntanu + Satyavati  
+Chitrāngada Vichitravīrya Vyāsa, Kṛipa, an adopted son.
+
+Ambā. + Vyāsa + Ambālikā.  
+Dhṛitarāshṭra + Gāndhārī  
+Duryodhana, and ninety nine sons.  
+Kunti + Pāṇḍu + Mādri  
+Karṇa Yudhishṭhira Arjuna Bhīma Nakula Sahadeva.  
+Abhimanyu  
+Parîkshit  
+Janamejaya.
+
+The line down to Śāntanu has many omissions. The full line is given in Professor Dowson's "Classical Dictionary of Hindu Mythology," S. V. Chandra-vaṃśa. Bhīshma was a Son of Śāntanu by a former wife, the goddess Gangā, whence he is sometimes called Gāṅgeya. Another name, Śāntanava, is from his father, Śāntanu.
+
+(1.) They are usually numbered as seven, and are represented by the 7 stars of the Great Bear (Ursa Major). The hymns of the Vedas were revealed to them.
+
+(2.) Son of the Manu Vaivasvat, who was the Son of Vaivasvat, the Sun. Founder of the Solar dynasty.
+
+(3.) A celestial nymph mentioned in the Rig-veda. The loves of Purūravas and Urvasī are the subject of Vikramorvaṣī, a drama by Kālidāsa.
+
+(4.) From Yadu, Kṛishṇa is called Yādava, as being a descendent.
+
+(5.) The heroine of Kālidāsa's drama of that name.
+
+(6.) From him India is sometimes called Bhārata-varsha, the kingdom of Bharata.
+
+(7.) Vyāsa was the Son of Satyavatī, but not Śāntanu. His father was the Sage Parāṣara: he was therefore the half brother of Vichitravīrya.
+
+(8.) Karṇa was the Son of Kuntī, also called Pṛithā, by Surya, the Sun, before her marriage with Pāṇḍu.
+
+(9.) Arjuna visited Kṛishṇa at Dvārakā, and there he married Subhadra the Sister of Kṛishṇa. Abhimanyu was her Son from this marriage. He was killed in the great contest of the rival princes, but the kingdom of Hastināpura descended to his son Parīkshit. The City of Hastināpura was about fifty seven miles N. E. of Delhi, on the banks of an old bed of the Ganges. It is now in ruins.
+
+7. Adopted from Davies.
+
+‘Wisdom:—(1) Soul’s' ternal'ty, (2) work of unselfishness,  
+‘And (3) mind-calm, Book Two taught, to cure his foolishness.’  
+Yogī S. Pārthasārathi Aiyangār.
+
+Sañjaya Continued :—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Sanjaya said: “MaDhu-sudhana (Bhagavaan Sri-Krishna, who killed the demon Madhu, and brought happiness to the world, so it is not difficult for Him to bring happiness to Arjuna), spoke as follows, to Arjuna, who was overwhelmed with pity, whose eyes were filled with tears, and who was feeling very sorrowful”.
 </details>

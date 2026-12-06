@@ -97,6 +97,10 @@ They are sweet, viz., abundant in sweet juices. They are mixed with oil, viz., w
 <details><summary>Govindacharya</summary>
 
 'Dear to Sātvika-men is food promoting life, mind, strength, health, comfort and relish; tasteful, oleaginous, substantial and cordial.'
+
+To those who are of Satva-quality, pure Satva-food becomes dear; and Satva-food prolongs life; also promotes the mind (satvam = antaḥkaraṇa), the mind here signifying its manifestation or function of intelligence (jñānam). As stated already in: "From Satva-quality, knowledge is born" (Gī: XIV-17), Satvam is promotive of intelligence; and hence food which is of Satvam is promotive of intelligence; also it is promotive of strength and health, and also comfort and relish. Comfort (sukha) is the feeling of happiness that arises when the food is undergoing the process of assimilation in the body. Relish (prīti), means that good food serves to produce a relish or interest for undertaking works which are congenial. Rasyāḥ = Tasteful, savoury, sweet. Snigdhāḥ = Oleaginous = Mixed with clarified butter etc. Sthirāḥ = Substantial or that which is well assimilable with the body. Hṛidyāḥ = Cordial or agreeable.
+
+These are called Satva-foods which Satva-men like.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -435,4 +439,9 @@ and also ayurveda. What is told here is उपलक्षण to all others told
 ayurveda.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Only those food items that increase the longevity, intellectual alertness, strength, health, happiness and pleasure, and which are sweet and juicy, oily (like cashews, almonds, etc..,), substantial and pleasant (pleasing to the eyes and the mind at the very first look), are liked by those with Saathvik nature (those in the mode of goodness).
 </details>

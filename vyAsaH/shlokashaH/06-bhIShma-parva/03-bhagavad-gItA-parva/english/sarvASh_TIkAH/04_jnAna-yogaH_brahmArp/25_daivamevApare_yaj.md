@@ -35,9 +35,32 @@ title = "25 दैवमेवापरे यज्ञम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Sacrifices to the gods alone other (Karma-) Yogins resort to. (Still) others offer the sacrifice by way of a sacrifice in the fire of Brahman alone.
+
+This knowledge consisting in the seeing of Brahman everywhere, accomplished as a sacrifice, being the aim attainable through all sacrifices, this kind of sacrifice is superior to all other sacrifices. In order to praise it thus, the various sacrifices which are means to the attainment of this knowledge are being stated according to differences amongst the aspirants in the eight verses beginning with: Sacrifices etc. Those sacrifices in which the gods like Indra and Varuna are worshipped are called Daiva-Yajnas. The word 'alone' (in the text) shows that Indra and others are not viewed as Brahman. Those sacrifices to the gods alone others, the Karma-Yogins resort to, perform with great devotion. Others, viz., the Jñāna-Yogins, offer the sacrifice in the fire of Brahman by way of a sacrifice, using it as a means, as described in, "The ladle is Brahman" etc., i.e., they dissolve all actions like sacrifices (in Brahman). This is the knowledge-sacrifice.
 </details>
 
 <details><summary>Telang</summary>
 
 Some devotees perform the sacrifice to the gods, some offer up the sacrifice by the sacrifice itself in the fire of Brahman.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Some Yogis perform sacrifices to Devas alone, while others offer the self as sacrifice by the self in the fire of Brahman alone.
+
+> *Note:* Others offer &c.: The sacrifice referred to here, is, divesting the Self of Its Upâdhis (limiting adjuncts), so that It is found to be the Self.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Some Yogis offer up sacrifice to the Shining Ones[^107]others sacrifice only by pouring sacrifice into the fire of the ETERNAL ;(25)
+
+[^107]: "† Literally, divine sacrifice."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Some Yogîs offer up sacrifice to the Shining Ones; others sacrifice only by pouring sacrifice into the fire of the ETERNAL; (25)
+
+** दैवम्** divine; **एव** only; **अपरे** some; **यज्ञं** sacrifice; **योगिनः** yogis; **पर्युपासते** practise; **ब्रह्माग्नौ** = **ब्रह्मणः अग्नौ** of Brahman, in the fire; **अपरे** others; **यज्ञं**sacrifice; **यज्ञेन** by sacrifice; **एव** even; **उपजुह्वति** offer up.
 </details>

@@ -67,6 +67,10 @@ Sri Krsna states that the power in the earth to support all those that reside on
 <details><summary>Govindacharya</summary>
 
 'Know that light in the sun which lights up all the Kosmos, that in the moon, and that in fire, as Mine.'
+
+All the lights that are of the Sun etc., which illumine the worlds, is Mine i. e., it is light granted them by Me in answer to the worship which they severally paid to Me.
+
+'The power in the earth to support all beings that rest thereon, is also Mine' is now stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -377,4 +381,11 @@ www.sadgopan.org Page 29 of 52
 [[P30]] illumine घट and others to us. Hence तेज: is explained as प्रकाशकत्वशक्ति: - power to illumine objects  
 
 – means by removal of darkness in between.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That great effulgence in the Sun, who is illuminating the whole Universe, that (moon-light) existing in the Moon and that power (ability to burn and give out heat) existing in Agni - fire, understand that all that brilliance is Mine (from Bhagavaan Sri-Krishna).
+
+(The power of Sun, Moon, Agni etc.., is bestowed on them by Bhagavaan Sri-Krishna, as all those gods worshipped the Supreme Lord Sriman-Narayana and got the power as a boon by doing Thapasya, like all other gods who are endowed with some power).
 </details>

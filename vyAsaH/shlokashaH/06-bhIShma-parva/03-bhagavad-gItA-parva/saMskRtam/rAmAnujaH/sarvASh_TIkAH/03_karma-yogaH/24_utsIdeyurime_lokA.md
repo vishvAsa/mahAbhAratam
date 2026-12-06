@@ -147,5 +147,38 @@ Therefore work should be done by one who is recognised as learned and worthy.
 
 <details><summary>Govindacharya</summary>
 
-'Did I not Myself perform work, all these worldsfootnote{The "three worlds" is a world-conception. Richard Garbe in his address before the Philological Congress at Chicago, 1893, says: "It may be here remarked, by the way, that the Pythagoreans, and Ocellus in particular, distinguish as parts of the world, the heaven, the earth, and the interval between them, which they term, lofty and aërial." . . . . . "Pythagoras, as after him Ocellus, peoples the middle or aërial region with demons, as heaven with Gods, and the earth with men. Here again they agree precisely with the Hindus, who place the Gods above, man beneath, and spiritual creatures flitting unseen, in the intermediate regions."} would go to ruin. I would be creating disorder (saṅkara) and working the downfall of all those creatures.'
+'Did I not Myself perform work, all these worlds[^gov_v_3_24_1] would go to ruin. I would be creating disorder (saṅkara) and working the downfall of all those creatures.'
+
+[^gov_v_3_24_1]: The "three worlds" is a world-conception. Richard Garbe in his address before the Philological Congress at Chicago, 1893, says: "It may be here remarked, by the way, that the Pythagoreans, and Ocellus in particular, distinguish as parts of the world, the heaven, the earth, and the interval between them, which they term, lofty and aërial." . . . . . "Pythagoras, as after him Ocellus, peoples the middle or aërial region with demons, as heaven with Gods, and the earth with men. Here again they agree precisely with the Hindus, who place the Gods above, man beneath, and spiritual creatures flitting unseen, in the intermediate regions."
+
+If I, the Lord of all, of Will Infallible, and in Whose command lies the phenomenal display of the kosmos in its several scenes of emanation, continuance and immanation; if I, taking births—seemingly as if it were a common event like the births of other (karma-bound) creatures,[^gov_3_24_1]—for the purpose of benefitting the world,—did not at any time, out of indifference (say), not act; if I, having been born in the pedigree of the famous man-chief Vasudeva[^gov_3_24_2] (My father), did not conduct Myself in all seriousness, in the ways and manners adapted to his race (etc.,), why, all mankind would begin to act likewise, carried away with the notion that My ways are the ways of virtue, the worthy ways of the worthy son of the worthy Vasudeva[^gov_3_24_3]!. They would thus be put on the way to Infernum by the mere omission on My part to do a duty, which amounts to the commission of the gravest wrong. Mankind would be put out of the way of realizing ātmā.
+
+[^gov_3_24_1]: Cp: Galatians: 4-4:—'God sent forth His Son made of a woman, made under the law.'
+
+[^gov_3_24_2]: Vide General: Table at end of Lect: I.
+
+[^gov_3_24_3]: Vide General: Table at end of Lect: I.
+
+If I did not Myself observe the customs of the country, mankind would take that as the final verdict as to what is right. They would desist from all (right) effort, and be lost.
+
+If, again, I failed to respect the behests of Śāstra, by practising them Myself, I would be the author of causing a mixture or turbidity in the races of pure and holy people.[^gov_3_24_4] I would thus be the cause of such men's ruination.
+
+[^gov_3_24_4]: About caste, read Lect. I. 39 to 44.
+
+If thou also, Arjuna! thou the son of Pāṇḍu,[^gov_3_24_5] thou the brother of Yudhiṣṭhira,[^gov_3_24_6] should betake thyself away to Jñāna-Yoga (to which class thou belongest), all the worthy rest of men, moksha-aspirants, would likewise follow thy example, not knowing that their own stage is not of that advanced kind as thine is.
+
+[^gov_3_24_5]: Vide General: Table at end of Lect: I.
+
+[^gov_3_24_6]: Vide General: Table at end of Lect: I.
+
+Thus, failing to walk in the Path of Works, mankind must meet ruin.
+
+Hence, even for the specially distinguished men (who do not need any action) there is this reason requiring them to act.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“If I (Bhagavaan Sri-Krishna) am not working, these people (humans and gods) will be lost as sinners and I will be the cause of all the confusion of intermingling of Dharma-s and thereby all these people (humans and gods) will be ruined.
+
+(people will be ruined means - without proper Karma-Yoga, they will not be able to attain Salvation. It is only through the practice of Karma-Yoga, a person will realize his / her inability to practice proper Karma-Yoga. Then that person will certainly resort to SaraNaagathi and that SaraNaagathi, also known as Prapaththi or Bharanyaasam or Bhara-SamarpaNam, is sure to lead that person to Sri-VaikunTam, 400% guaranteed by Sri Varaaha-Swaamy, Sri Siitha-dhevi, Lord Sri-Raama and Bhagavaan Sri-Krishna).
 </details>

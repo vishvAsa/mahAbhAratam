@@ -237,3 +237,10 @@ readily available. In order to remove that doubt, bhashya is संपन्न�
 
 meditation gets perfected.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! Yoga (Karma-Yoga) is not for that person who eats too much, nor for that person who fasts too much (absolutely does not eat), also not for that person who habitually sleeps too much, nor for that person who keeps awake for too long a time.
+
+(Karma-Yoga is not for that person who over-does everything, be it eating, or not eating, be it sleeping, or keeping awake, be it recreation or no-recreation, be it work or no-work at all. Everything should be appropriate, in moderation and in accordance with Varna-aaSrama Dharma-s. This is the best advice from Bhagavaan Sri-Krishna).
+</details>

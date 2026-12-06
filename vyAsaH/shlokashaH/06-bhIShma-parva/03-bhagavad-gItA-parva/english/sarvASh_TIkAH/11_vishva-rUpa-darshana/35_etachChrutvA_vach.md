@@ -35,6 +35,8 @@ title = "35 एतच्छ्रुत्वा वचनम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Sanjaya said: Hearing these words of Keshava (Sri Krishna), the trembling Arjuna, saluted with folded palms and said again to Sri Krishna in faltering accents, bowing down and in great fear.
+
+What happened after that, Sanjaya related to Dhritarāshtra: Hearing these words of Sri Krishna, spoken in the last three verses, the trembling diademed one, Arjuna, saluted with folded palms and said again to Sri Krishna. How did he say? In faltering accents, with his voice choked under the impulse of fear, joy, etc., bowing down and in great fear, being too much frightened.
 </details>
 
 <details><summary>Telang</summary>
@@ -42,4 +44,42 @@ Sanjaya said: Hearing these words of Keshava (Sri Krishna), the trembling Arjuna
 Sañgaya said: Hearing these words of Kesava, the wearer of the coronet, trembling, and with joined hands, bowed down; and sorely afraid, and with throat choked up, he again spoke to Krishna after saluting him. [^telang_11_p6_n1]
 
 [^telang_11_p6_n1]: Arguna, who had this coronet given him by Indra.--Madhusûdana.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Sanjaya continued,--"Hearing these words of Kesava, the diadem-decked (Arjuna), trembling, (and) with joined-hands, bowed (unto him); and once more said unto Krishna, with voice choked up and overwhelmed with fear, and making his salutations (to him).--
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Sanjaya said: Having, heard that speech of Keshava, the diademed one (Arjuna), with joined palms, trembling, prostrated himself, and again addressed Krishna in a choked voice, bowing down, overwhelmed with fear.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Of Siddhas sound Thy name.  
+How should they not proclaim  
+Thy Majesties, Divinest, Mightiest?  
+Thou Brahm, than Brahma greater!  
+Thou Infinite Creator!  
+Thou God of gods, Life's Dwelling-place and Rest.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Sanjaya said:
+
+Having heard these words of Keshava, he who weareth a diadem, with joined palms, quaking
+
+and prostrating himself, spake again to Krishna, stammering with fear, casting down his face. (35)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**Saṅjaya said:**
+
+Having heard these words of Keshava, he who weareth a diadem, with joined palms, quaking, and prostrating himself, spake again to Kṛiṣhṇa, stammering with fear, casting down his face. (35)
+
+**एतत्** this; **श्रुत्वा** having heard; **वचनं** word; **केशवस्य** of Keshava; **कृतांजलिः = कृतः अञ्जलिः येन सः** made, folded-hands by whom, he; **वेपमानः** trembling; **किरीटि** the diademed one; **नमस्कृत्वा** having prostrated; **भूयः** again; **एव** even; **आह** said; **कृष्णं** to Kṛiṣhṇa; **सगद्गदं = गद्गदेन सह** with stammoring, together **भीतभीतः** frightene, frightened; **प्रणम्य** having prostrated.
 </details>

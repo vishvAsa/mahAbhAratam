@@ -35,9 +35,30 @@ title = "11 अथैतदप्यशक्तोऽसि कर्तुम�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 If, however, you are unable to do even this, then taking refuge in Me and being self-controlled, renounce the fruit of all actions.
+
+To one who is altogether unable to practise rites steadfastly for the Lord, an alternative means is suggested. If, however, etc. If, however, you are unable to do even this, then taking refuge in Me, surrendering yourself to Me alone, and being self-controlled, renounce the fruit of all actions which have visible results and obligatory rites like the Agnihotra. This is what is meant: "All I can do is to work under the Lord's command according to my ability, but the results, whether visible or invisible, are in the hands of the Lord"—if you live thus, leaving all responsibility to Me, and renouncing the hankering for results, than you will through My grace attain blessedness.
 </details>
 
 <details><summary>Telang</summary>
 
 If you are unable to do even this, then resort to devotion to me, and, with self-restraint, abandon all fruit of action.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+If thou art unable to do even this, then taking refuge in Me, abandon the fruit of all action, self-controlled.
+
+> *Note:* In the preceding Slokas,—first, the concentration of the mind on the Lord is enjoined; in case of inability to do that, Abhyâsa-Yoga is advised; if one finds that to be too hard, the performance of actions for the sake of the Lord alone, has been taught. Those who cannot do this even, who want to do things impelled by personal or other desires, are directed to give up the fruits of those actions to the Lord—i.e., not to anticipate, dwell or build on, or care for, the results, knowing them to be dependent upon the Lord. Those who cannot control their desire for work are taught to practise: indifference to the effects thereof.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+If even to do this thou hast not strength, then, taking refuge in union with Me, renounce all fruit of action with the self controlled. (11)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+If even to do this thou hast not strength, then taking refuge in union with Me, renounce all fruit of action, with the self controlled.(11)
+
+** अथ** now; **एतत्** this; **अपि** also; **अशक्तः** not able; **असि** (thou) art; **कर्तुं** to do; **मद्योगं=मम योगं** my yoga; **आश्रितः** refuged (in); **सर्वकर्मफलत्यागं=सर्वेषाम् कर्मणां फलस्य त्यागं** (of) all, of actions, of fruit, renunciation; **ततः** then; **कुरु** act; **यतात्मवान्=यतः आत्मा यस्य सः** controlled, self, whose, he.
 </details>

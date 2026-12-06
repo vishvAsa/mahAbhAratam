@@ -104,6 +104,16 @@ Sri Krsna speaks of the same thing:
 <details><summary>Govindacharya</summary>
 
 'Whoso understandeth in their true nature, My Divine Incarnations and Doings, he, Arjuna! doth not come to re-birth after quitting the body, but goeth to Me.'
+
+Whoso, in verity, comprehends the divine, immaterial and unique nature of My Incarnations, and My Acts (connected therewith) which are solely designed for the benefit of those who seek Me as their Rest ; and which are intended for the protection of the good (sādhu) ;—whoso understands the real nature of Incarnate-manifestations (viz ; Vibhava[^gov_4_9_1] manifestation', No 3 from Para)—and Works thereof,—as different from the compulsory births which come to beings as a consequence of their past deeds (karma), arising from the union between pure ātmā (spirit) and the triple-natured impure prakṛiti (matter) ;—whoso knows the Incarnations to be of Him, Who is possessed of such Glorious Attributes, such as Lordship over all, Omniscience, Firm-will etc.,—such a man does not return to re-birth after departing from his present body. He reaches Me alone.
+
+[^gov_4_9_1]: Vide : note 1, p. 9
+
+That is, by accurate discriminative knowledge which he may possess regarding My divine Avatāras and Divine Acts, one becomes rid of all sin which may stand as a barrier against his coming to Me.
+
+In his present birth alone, he will gain Me, by placing implicit reliance on Me (in the aforesaid manner), by making himself exclusively dear to Me, by making Me the absorbing Occupation for all his thoughts.
+
+The same (the superb godly character of these sādhus etc.,) is described :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -373,4 +383,11 @@ told as प्रियोहि ज्ञानिनोऽत्यर्थ�
 मदेकचित्तो – Indicates समाधि अवस्था – the state of steadfast meditation at its peak. मदेकस्मिन्नेव चित्तं  
 यस्य स मदेकचित्त: - One who has his mind steadfast in ME alone.  
 मामेव प्राप्नोति – such a person attains ME only.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! Those devotees who know the reality as-it-is, about My (Lord Sri-Krishna’s) Divine Birth and Divine sportive-acts (liilaas, beyond the realm of Karma), will not get a rebirth after leaving their bodies and will attain Me (Salvation – Sri-VaikunTa praapthi).
+
+(The Divine Birth of Bhagavaan Sri-Krishna is never due to any Karma, where as the birth of gods, humans, animals and plants is to go through their Karma-Phalam. All the individual Souls have to go through their Karma-Phalam for all their previous actions through their bodies, whereas Bhagavaan Sri-Krishna is not subjected to any Karma-Phalam. Bhagavaan chooses who His parents should be, where He will be incarnating and at what time, whereas the individual Souls have no such choice and are forced to take birth at a place and time as dictated by their Karma-Phalam).
 </details>

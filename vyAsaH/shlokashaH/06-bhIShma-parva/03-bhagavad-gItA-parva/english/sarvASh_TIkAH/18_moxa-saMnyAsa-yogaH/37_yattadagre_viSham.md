@@ -36,3 +36,44 @@ title = "37 यत्तदग्रे विषमिव"
 
 That happiness is called good, in which one is pleased after repetition (of enjoyment), and reaches the close of all misery, which is like poison first and comparable to nectar in the long run, and which is produced from a clear knowledge of the self.
 </details>
+
+<details><summary>Ganguli</summary>
+
+That in which one findeth pleasure from repetition (of enjoyment), which bringeth an end to pain, which is like poison first but resembleth nectar in the end, that happiness born of the serenity produced by a knowledge of self, is said to be of the quality of goodness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That which is like poison at first, but like nectar at the end; that happiness is declared to be Sâttvika, born of the translucence of intellect due to Self-realisation.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(18.37–39)*
+
+Good Pleasure is the pleasure that endures,  
+Banishing pain for aye; bitter at first  
+As poison to the soul, but afterward  
+Sweet as the taste of Amrit. Drink of that!  
+It springeth in the Spirit's deep content.  
+And painful Pleasure springeth from the bond  
+Between the senses and the sense-world. Sweet  
+As Amrit is its first taste, but its last  
+Bitter as poison. 'Tis of Rajas, Prince!  
+And foul and "dark" the Pleasure is which springs  
+From sloth and sin and foolishness; at first  
+And at the last, and all the way of life  
+The soul bewildering. 'Tis of Tamas, Prince!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Which at first is as venom but in the end is as nectar; that pleasure is said to be pure, born of the blissful knowledge of the SELF. (37)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Which at first is as venom but in the end is as nectar; that pleasure is said to be pure, born of the blissful knowledge of the SELF. (37)
+
+** यत्** which; **तत्** that; **अग्रे** in beginning; **विषम्** poison; **इव** like; **परिणामे** in end; **अमृतोपमम् = अमृतं उपमा यस्य तत्** nectar, simile, whose, it; **तत्** that; **सुखं** pleasure; **सात्विकम्** sâtvic; **प्रोक्तं** is called; **आत्मबुद्धिप्रसादजम् = आत्मनः बुद्धेः प्रसादात् जातं** of the Self, of knowledge, from the placidity, born.
+</details>

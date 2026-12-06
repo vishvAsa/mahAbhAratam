@@ -530,4 +530,27 @@ The occupation of a Ksatriya is protecting the people and that of the Vaisyas is
 <details><summary>Govindacharya</summary>
 
 'Agriculture, cattle-tending, and commerce are duties native to a Vaiṣya. And service constitutes the duty native to a Sūdra.'
+
+Krishi = Culture intended to produce crop.
+
+Go-raksha = The protection of cattle.
+
+Vaṇijyam = All those trading concerns consisting of buying and selling which bring in money.
+
+These are duties proper to a Vaiṣya.
+
+And acts of service to all these three classes constitute the duty proper to a Sūdra.
+
+Thus in defining the duties, the necessary performance of Ṣāstra-enjoined acts such as Yajña etc., and the occupations of the Four Varṇas, have all been implied.
+
+Yajñas etc., are certainly common to the Three Varṇas (Brāhmaṇa, Kshatriya and Vaiṣya). Ṣama, Dama etc., are also common to all the Three Varṇas, but being natural to and easily attained by, the Brāhmaṇa, by reason of Satvam being regnant in him, they were allotted to him as his characteristics proper; and not allotted to the Kshatriya and the Vaiṣya inasmuch as by reason of Rajas and Tamas being uppermost in them, they (Ṣama) etc., are not easily attained by them.
+
+As for the occupation of the Brāhmaṇa, it is to teach others to conduct Yajñas, to teach others Vedas, and receive gifts; the occupation of the Kshatriya is to rule the country ; of the Vaiṣya, cultivation of land etc., as aforesaid ; and of the Ṣūdra, to do all menial services necessary for the due discharge of duties apportioned to the three (above-stated) classes.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Agriculture (producing food-grains), rearing the cattle (go-Dhanam - protecting the cows), trade (to accumulate wealth) are the duties of VaiSya-s born of their inherent nature. The duty of Sudhra-s is to render service, born of their inherent nature.
+
+(Our Great Puurva-Aachaarya-s have laid down some guidelines for indulging in trade - some permitted trades are dealing with grains, gold, silver, jewellery etc..,. They also said not to do some trades like butchery involving jiiva-himsa, intoxicating materials, which are forbidden by scriptures etc….,. All the four categories of people are to pursue the 4 PurushaarThas – Dharma, ArTha, Kaama and Moksha. Specifically for Moksha-Praapthi, all people have an equal right through SaraNaagathi, open for all).
 </details>

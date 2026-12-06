@@ -35,9 +35,30 @@ title = "14 असौ मया"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 "That enemy has been slain by me, and others too I will slay. I am the Lord, I am full of enjoyments, I am successful, powerful and happy.
+
+Further: That etc. I am successful, I have accomplished my purpose. The rest is clear.
 </details>
 
 <details><summary>Telang</summary>
 
 'This have I obtained to-day; this wish I will obtain; this wealth is mine; and this also shall be mine; this foe I have killed; others too I will destroy; I am lord, I am the enjoyer, I am perfect, strong, happy; I have wealth; I am of noble birth; who else is like me?
+</details>
+
+<details><summary>Swarupananda</summary>
+
+"That enemy has been slain by me, and others also shall I slay. I am the lord, I enjoy, I am successful, powerful and happy.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+"I have slain this enemy, and others also I shall slay. I am the Lord, I am the enjoyer, I am perfect, powerful, happy ; (14)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+“I have slain this enemy, and others also I shall slay. I am the Lord, I am the enjoyer, I am perfect, powerful, happy:(14)
+
+**असौ** this; **मया** by me; **हतः** slain; **शत्रुः** enemy; **हनिष्ये** (I) shall slay; **च** and; **अपरान्** others; **अपि** also; **ईश्वरः** ruler; **अहं** I;
+
+**अहं** I; **भोगी** the enjoyer **सिद्धः** perfect; **अहं** ‍I; **बलवान्** strong; **सुखी** happy.
 </details>

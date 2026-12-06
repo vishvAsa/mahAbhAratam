@@ -15,4 +15,33 @@ title = "35 श्री भगवानुवाच"
 <details><summary>Subba Rau</summary>
 
 The blessed Lord said : Doubtless, O mighty-armed, the mind is fickle and very difficult to restrain; but, O Kaunteya, it is restrained by force of habit and by eschewing passions or attachment.
+
+A. Like the proud elephant that has become exhausted the mind which becomes satiated with all the enjoyments may of itself come under restraint. What is the necessity for constant practice or for eschewing the passions for the purpose? The Lord answers the question.
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+॥ एतेनेति ॥ विनाभ्यासादित्युत्तरार्धेनेत्यर्थः ॥ ३५ ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ आगमे ‘अभ्यासं विना वैराग्यादिना योगस्य स्थिरा स्थितिर्न शक्या’ इत्यन्वयः । ‘आपादयितुम्’ इति शेषः । ‘मनसश्चञ्चलत्वाद्धि स्थितिर्योगस्य न स्थिरा’ इत्येतावत एव प्रकृतोपयोगित्वेऽप्यधिकांशोदाहरणप्रयोजनं दर्शयति– एतेनेति । ‘विना’ इत्यर्धोदाहरणेनेत्यर्थः । न केवलं ‘न पश्यामि चञ्चलत्वात् स्थितिं स्थिराम्’ इति प्रश्नवाक्यं पूर्वार्धेन व्याख्यातमिति अपिशब्दः ॥ ३४-३५ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ व्याख्यातमिति ॥ ‘अभ्यासेन वैराग्येण च विना दुर्ग्रहणं नास्त्यसंशयम्’ इत्युक्त्या ‘ताभ्यां लभ्यते’ इत्यर्थस्यात्र प्रतीतेरिति भावः ॥ ३५ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+एतच्छ्लोकार्थं समर्थयन्नुत्तरश्लोकं व्याचष्टे– उक्तं चेति
+
+॥ ३५ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सम्यग्विदितं ते चित्तचेष्टितमतो निग्रहीतुं शक्यसीति सन्तोषेण सम्बोधयति हे महाबाहो प्रारब्धकर्मप्राबल्यादसंयतात्मना दुर्निग्रहं दुःखेनैआपि निग्रहीतुमशक्यं चञ्चलत्वं चलस्वभावं मनः इति असंशयं नास्त्येवात्र संशयः। एवं सत्यपि संयतात्मना समाधिमात्रोपायेन योगिना अभ्यासेन च१ गृह्यते निगृह्यते। मनोनिग्रहेऽभ्यासवैराग्ययोः समुच्चयबोधनाय चशब्दः। प्रारब्धकर्मणा तत्त्वज्ञानादपि प्रबलेन स्वफलदानाय मनसो वृत्तिषूत्पाद्यमानासु कथं तासां निरोधः ? इति यदुक्तं तथैव। परन्तूपायेन निरोधः सम्भवतीत्याह - असंयतात्मनेति॥
 </details>

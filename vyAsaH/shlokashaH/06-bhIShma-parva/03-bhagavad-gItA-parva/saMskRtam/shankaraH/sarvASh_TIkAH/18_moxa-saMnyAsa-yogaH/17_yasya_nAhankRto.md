@@ -869,6 +869,20 @@ Thereafter, now is being stated what promts actions:
 <details><summary>Mahadeva Sastri</summary>
 
 He who is free from egotistic notion, whose mind is not tainted,—though he kills these creatures, he kills not, he is not bound.
+
+Who then is the wise man that sees rightly?—The answer follows:
+
+He whose mind has been well trained in the scriptures, well-trained by a master's instructions, and well-trained in the sound principles of reasoning, is free from the egotistic notion that 'I am the agent.' He thinks thus: It is these five—the body, &c., ascribed to the Self through avidyâ—that are the causes of all action, not I. I am the witness of their actions, I am 'without breath, without mind, pure, higher than the Indestructible which is Supreme' (Muṇḍ. Up. 2-1-2). I am pure and immutable. He whose antaḥ-karaṇa (buddhi), which is an upâdhi of the Self, is not tainted, does not repent thus: "I have done this; thereby I shall go to naraka (hell)." He is wise; he sees rightly; though he kills all these living creatures, he commits no act of killing, nor is he bound by the fruit of a-dharma as an effect of that act.
+
+(Objection):—Even supposing that this is intended as a mere praise, the statement that "though he kills all these creatures, he does not kill" involves a self-contradiction.
+
+(Answer) :—This objection cannot stand; for, the statement can be explained by distinguishing the two standpoints of worldly conception and absolute truth. From the stand-point of worldly conception, which consists in thinking 'I am the killer' by identifying the Self with the physical body, &c., the Lord says, "though he kills;" and from the stand-point of absolute truth explained above, He says, 'he kills not, he is not bound.' Thus both are quite explicable.
+
+(Objection) :—The Self does act in conjunction with the body, &c., as implied by the use of the word 'pure' in xviii. 16, 'he who looks on the pure Self as the agent.'
+
+(Answer) :—This contention is untenable; for, the Self being, by nature, immutable, we cannot conceive Him to act in conjunction with the body, &c. What is subject to change can alone conjoin with others, and thus conjoined can become the agent. But there can be no conjunction of the immutable Self with anything whatsoever, and He cannot therefore act in conjunction with another. Thus, the isolated condition being natural to the Self, the word 'pure' simply refers to that natural condition. And His immutability is quite evident to all, as taught by the śruti, smṛiti, and reason. In the Gītā itself, for instance, it has been over and over again taught in the words, "He is unchangeable" (ii. 25); "actions are wrought by guṇas" (III. 27); "though dwelling in the body, he acts not" (xiii. 31). And the same thing is also taught in the passages of the śruti such as "It meditates as it were, It moves as it were" (Bṛi. Up. 4-3-7). By reasoning also we may establish the same, thus:—That the Self is an entity without parts, is not dependent on another, and is immutable, is the royal road (i. e. is undisputed). Even if it be admitted that the Self is subject to change, He should only be subject to a change of His own; the actions of the body, &c., can never be attributed to the agency of the Self. Indeed, the action of one cannot go to another that has not done it. And what is attributed to the Self by avidyâ cannot really pertain to Him, in the same way that the mother-of-pearl cannot become silver, or (to take another illustration) in the same way that surface and dirt ascribed by children through ignorance to âkâsa cannot really pertain to âkâsa. Accordingly, any changes that may take place in the body, &c., belong to them only, not to the Self. Wherefore, it is but right to say that in the absence of egotism and of all taint in the mind, the wise man neither kills nor is bound.
+
+Having started this proposition in the words "he slays not, nor is he slain" (ii. 19), having stated in ii. 20 as the reason therefor the immutability of the Self, having in the beginning of the sâstra (ii. 21) briefly taught that to a wise man there is no need for works, and having introduced the subject here and there in the middle and expatiated upon it, the Lord now concludes it in the words that the wise man "kills not, nor is he bound," with a view to sum up the teaching of the sâstra. Thus in the absence of the egotistic feeling of embodied existence, the samnyâsins renounce all avidyâ-generated action, and it is therefore right to say that the threefold fruit of action "evil, good and mixed" (xviii. 12), does not accrue to the samnyâsins; and the further conclusion also is inevitable that quite the reverse is the lot of others. This teaching of the Gîtâ-sâstra has been concluded here. To show that this essence of the whole Vedic Teaching should be investigated and understood by wise men of trained intelligence, it has been expounded by us here and there in several sections in accordance with the Scripture (śāstra) and reason.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -965,4 +979,10 @@ He who is free from egotistic notion, whose mind is not tainted,—though he kil
 इत्य्-आदिना सर्व-कर्म-संन्यास-लक्षण-ज्ञान-निष्ठां प्रकटी-कृत्ये हास्मिन् प्रकरणे विद्वान् न हन्ति न निबध्यत  
 इत्य् उपसंहारः कृत इति पण्डितैः प्रतिपत्तव्यमित्यर्थः ।  
 अधिष्ठानादेर् एव कर्तृत्वं नात्मनः तद् विलक्षणत्वाद् इत्य-विक्रियत्वं प्रतिपाद्येदानीम् ‘चोदनेति क्रियायाः प्रवर्तकं वचनम्꣡’ इति भाष्यानुरोधेन कर्मणां प्रवर्तकत्वं प्रत्याययति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+हेतोः यस्य पुरुषस्य बुद्धिः न लिप्यते इष्टानिष्टबुद्धया कर्मसु न सज्जते । अतः हेतोः एवंभूतः देहादिव्यतिरिक्तात्मदर्शी सः पुरुषः इमान् लोकान् सर्वानपि प्राणिनः लोकदृष्टया हत्वापि न हंति न मारयति तत्फलैः हननफलैः न निबध्यते न बंधं प्राप्नोति । राज्याधिकारित्वात् राजन्यवंशोत्पन्नस्य अर्जुनस्य अयं उपदेशः । उत्पन्नात्मसाक्षात्कारेपि जनकादयः यथापराधं प्राणांतदंडेषु दोषाधिकारिणः न भवंति इति तात्पर्यम् ।  
+चोदनासंग्रहयोः ज्ञानकर्मकर्तृणां प्राधान्यात् तेषां ज्ञानकर्मकर्तृणां गुणभेदेन त्रैविध्यं आह । ज्ञानमिति । गुणसंख्याने गुणाः स्वबोधार्थे कृता व्याख्या गणेशेनाल्पबुद्धिना । पाउकेत्युपनाम्ना वै जयरामस्य चाज्ञया ।
 </details>

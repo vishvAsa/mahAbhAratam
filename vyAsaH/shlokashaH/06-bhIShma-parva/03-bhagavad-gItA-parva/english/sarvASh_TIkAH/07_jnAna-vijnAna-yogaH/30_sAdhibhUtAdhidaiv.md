@@ -35,9 +35,47 @@ title = "30 साधिभूताधिदैवम् माम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Those who know Me together with what concerns beings, the gods and sacrifices—fix their mind (on Me) and know Me even at the time of death.
+
+For such people there is no fear of a lapse from Yoga also. This is being stated: Those who etc. The meaning of the terms 'what concerns beings (Adhibhuta) etc.' the Lord Himself will explain in the next chapter. Those who know Me together with what concerns beings, what concerns the gods (Adhidaiva) and what concerns sacrifices (Adhiyajna), fix their mind on (Me), have their minds intent on Me, and know Me even at the time of passing away, i.e., death. Even at that moment they do not get perplexed and forget Me. Therefore there is no fear of a lapse from Yoga for My devotees. This is the idea.
+
+That the knowledge of Brahman is attained without effort by the devotees of Krishna, is clearly stated in the seventh (chapter) entitled 'The Yoga of Realization.'
 </details>
 
 <details><summary>Telang</summary>
 
 And those who know me with the Adhibhûta, the Adhidaiva, and the Adhiyagña, having minds devoted to abstraction, know me at the time of departure (from this world).
+</details>
+
+<details><summary>Ganguli</summary>
+
+And they who know me with the Adhibhuta, the Adhidaiva, and the Adhiyajna, having minds fixed on abstraction, know me at the time of their departure (from this world).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Those who know Me with the Adhibhuta, the Adhidaiva, and the Adhiyajna, (continue to) know Me even at the time of death, steadfast in mind.
+
+> *Note:* Their consciousness of Me continues as ever, unaffected by the change of approaching death.
+
+*The end of the seventh chapter, designated The Way of Knowledge with Realisation.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+They who know Me as the knowledge of the elements, as that of the Shining Ones, and as that of the Sacrifice[^168]they harmonised in mind, know Me verily even in the time of forthgoing.[^169] (30)
+
+[^168]: " These six terms are: Brahman, Adhyâtma, Karma, Adbibhûta, Adhidaiva, Adhiyajña"
+
+[^169]: ". + Death-going forth from the body."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+They who know Me as the knowledge of the Elements, as that of the Shining Ones, and as that of the Sacrifice, they, harmonised in mind, know Me verily even in the time of forthgoing[^19].(30)
+
+[^19]: " Death—going forth from the body."
+
+**साधिभूताधिदैवं=अधिभूतेन च अधिदैवेन च सह** with the adhibhuta (concerning the elements), and, with the adhidaiva (concerning the gods), together; **साधियज्ञं=अधियज्ञेन सह** with the adhiyajña (concerning the sacrifice), together; **मां** me; **च** and; **ये** who; **विदुः** know; **प्रयाणकाले=प्रयाणस्य काले** of going-forth, in the time; **अपि** also; **च** and; **मां** me; **ते** they; **विदुः** know; **युक्तचेतसः=युक्तं चेतः येषाम् ते** balanced, mind, whose, they.
+
+**
 </details>

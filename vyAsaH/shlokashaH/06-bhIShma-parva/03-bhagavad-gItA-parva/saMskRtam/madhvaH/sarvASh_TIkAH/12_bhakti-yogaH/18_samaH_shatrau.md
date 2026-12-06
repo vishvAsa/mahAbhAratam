@@ -16,3 +16,8 @@ title = "18 समः शत्रौ"
 
 Equal to the friend and foe, also in honour and dishonour, the same under heat and cold, pleasure and pain, destitute of attachment;
 </details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु–** समः प्रियाप्रियलाभे उत्सेकानुत्सेकहीनः, सङ्गवर्जितः फलस्नेहरहितः ॥ १८ ॥
+</details>

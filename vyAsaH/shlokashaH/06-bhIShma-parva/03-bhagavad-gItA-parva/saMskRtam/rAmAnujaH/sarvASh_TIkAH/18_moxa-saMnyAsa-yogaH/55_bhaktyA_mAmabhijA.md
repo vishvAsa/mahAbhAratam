@@ -110,5 +110,20 @@ In this way, the crowning development has been told starting from the disinteres
 
 <details><summary>Govindacharya</summary>
 
-'By Love, doth he full know, Who and What I am in truth; by it, after knowing Me in truth doth he enter into Me.'footnote{Cp: Bh: Gī: VIII-22; XI-54.}
+'By Love, doth he full know, Who and What I am in truth; by it, after knowing Me in truth doth he enter into Me.'[^gov_v_18_55_1]
+
+[^gov_v_18_55_1]: Cp: Bh: Gī: VIII-22; XI-54.
+
+Who I am = Who I am in essence, and by essential attributes what I am = What I am by manifested attributes and manifested glories of the Universe. By Bhakti or Love, (i.e., the emotional part of man's nature—which constitutes the subjectivity of the heart—employed in seeking out God), of this kind, one finds Me out in My true-Self. This knowledge or finding Me out means the obtaining of the vision of Myself as I am in essence, in essential attributes, properties and glories (such as that which Arjuna saw, described in the Eleventh Lecture). After this Vision, is the 'entering' into Me, i.e., joining Me, borne aloft by the same intense Love.
+
+Tataḥ='By it' means here thereby (not there)=by Bhakti, this constituting verily the Means by which the said 'entry' into Me, is in reality effected; this is testified to by what has been declared in the Stanza:
+
+'But by Love, undivided, I am possible' (Gī: XI-54).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Through Supreme Devotion only (Para-Bhakthi), a person will know Me (Bhagavaan Sri-Krishna) completely, who I am (Svaruupa of Bhagavaan Sri-Krishna) and what I am (the Svabhaava of Bhagavaan Sri-Krishna), and knowing Me (Bhagavaan Sri-Krishna) in reality, such a person alone will enter into Me (Sri-VaikunTam, the Parama-Padham).
+
+(Only such devotees who really know the Supreme Lord Sriman-Narayana, will attain Sri-VaikunTam, to enjoy Brahma-anubhavam with Bhagavaan, in any bhaava the devotee chooses – Vaatsalya, Sakhya, Dhaasya, MaaDhurya Bhaava-s. Reference to this are in Bhagavad-Gita itself, in 4-9: “जन्म कर्म च मे दिव्यम् एवं यो वेत्ति तत्त्वतः । त्यक्त्वा देहं पुनर्-जन्म - नैति माम् एति सो ऽर्जुन ॥”. 11-54 says: “भक्त्या त्व् अनन्यया शक्य – अहम् एवं-विधो ऽर्जुन ।”. Here, Svabhaava of the Lord refers to the Svaruupa-Niruupaka-Dharma-s - Sathyathvam, Jnaanathvam, Ananthathvam, Aanandhathvam, Amalathvam and ….,. Once the nature of Bhagvaan Sri-Krishna is established with the above qualities, then His other qualities refer to the Niruupitha-Svaruupa-ViSeshaNa-s - Jnaana, Bala, AiSvarya, Viirya, Sakthi, Theja and on and on …, . Para-Bhakthi is the direct means to attain Bhagvaan Sri-Krishna and Para-Jnaanam and Parama-Bhakthi are different stages of that Para-Bhakthi).
 </details>

@@ -780,6 +780,24 @@ Also, no one who has realized his Self as God through valid means of knowledge w
 <details><summary>Mahadeva Sastri</summary>
 
 Better indeed is knowledge than practice; than knowledge is meditation more esteemed; than meditation the abandonment of the fruits of actions; on abandonment, Peace follows immediately.
+
+Knowledge is better than practice[^ms_12_12_1] accompanied with ignorance;[^ms_12_12_2] better than that knowledge is meditation (dhyána) with knowledge; better than meditation with knowledge is the abandonment of the fruits of actions. From such an abandonment of the fruits of actions, accompanied with the qualification[^ms_12_12_3] mentioned above, cessation of saṁsára and of the cause thereof follows immediately; it admits of no delay.
+
+[^ms_12_12_1]: Abhyása (practice)—occurring in the text and the commentary—may mean either (1) the act of listening to the teaching of the śrutis with a view to obtain knowledge, or (2) the practice of dhyána with a firm resolve.—(A.)
+[^ms_12_12_2]: Two different readings are found here in the MSS. of the bhâshya: (1) viveka-pùrvakât, and (2) aviveka-pùrvakàt. The former would mean 'accompanied with discrimination.'
+[^ms_12_12_3]: The qualification being 'self-controlled.' (xii. 11).—(A.)
+
+Abandonment of the fruit of all action is taught as a means to Bliss in the case of an ignorant person engaged in action, only when unable to tread the paths taught before, but not at first. Wherefore the act of abandoning the fruit of all action is merely extolled by the declaration, in this verse, of the superiority of one over another; for it has been taught as the course to be adopted when a man is unable to follow the paths already taught.[^ms_12_12_4]
+
+[^ms_12_12_4]: ¶ The abandonment of the fruits of actions forms here the subject of praise, because it is the path intended to be taught in this connection—(A.)
+
+In what way does it (the declaration) form a mere praise?
+
+In the Kathopanishad (vi. 14) it is said that immortality results from the abandonment of all objects of desire; and this is a truth quite familiar[^ms_12_12_5] to all. And all objects of desire are fruits of actions enjoined in the śruti and in the smṛiti. In the case of the enlightened person who is steadily engaged in contemplation, Peace immediately follows the abandonment of desires. Now mere abandonment of desires constitutes a factor of even an ignorant man's abandonment of the fruits of actions; and because of this point of similarity, mere abandonment of the fruits of all actions is praised—with a view to create a desire to follow the course—in the same way that, in saying that the ocean was drunk by the brâhmaṇa sage Agastya, even the brâhmaṇas of this age are praised for the mere reason that they too are brâhmaṇas.
+
+[^ms_12_12_5]: ☧ As taught in the śruti. (Vide Bri. Up. 4—4—6)—(A.)
+
+Thus, it has been taught that Karma-yoga accompanied with the abandonment of the fruits of actions is a means to Bliss.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -810,4 +828,9 @@ Better indeed is knowledge than practice; than knowledge is meditation more este
 अतः तद् अर्जुन-प्ररोचनार्थम् इति सिद्धम् ।  
 सकल-ब्रह्म-निष्ठानां तत्-प्राप्तौ साधनम् उक्त्वा  
 निष्कल-ब्रह्म-निष्ठानां संन्यासिनां धर्म-पूगम् उपन्यस्यति - अद्वेष्टेत्यादिभिरष्टभिः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तमेव सर्वकर्मफलत्यागं केनचित् साम्येन मोक्षोपयोगितया स्तौति । श्रेयोहीति । केवलं पांडित्याभिनिवेशेन अभ्यासात् शास्त्राध्ययनाभ्यासात् ज्ञानं आत्मनिष्ठं ज्ञानं श्रेयः प्रशस्यतरम् । अस्ति इति शेषः । पराकाष्ठा उक्ता । ज्ञानाधिकाराभावे ज्ञानात् युक्तिसहितोपदेशपूर्वकज्ञानात् ध्यानं दृश्यत्यागपूर्वकं अहं ब्रह्मास्मीति प्रवाहीकरणं विशिष्यते । वर्णाश्रमविहितानुष्ठानादेः श्रेष्ठं तदशक्तावपि ध्यानात् उक्तलक्षणात् कर्मफलत्यागः कर्मणां नित्यनैमित्तिकानां फलानि फलाभिलाषाः कर्मफलानां त्यागः मदर्पणफलत्यागः श्रेयान् श्रेष्ठः । त्यागात् ईश्वरकर्मफलसमर्पणात् अनंतरं ईश्वरप्रसादेन ज्ञानलाभानंतरं शीघ्रमेव शांतिः सर्वानर्थनिवृत्तिलक्षणा स्वरूपास्थितिः भवति ।
 </details>

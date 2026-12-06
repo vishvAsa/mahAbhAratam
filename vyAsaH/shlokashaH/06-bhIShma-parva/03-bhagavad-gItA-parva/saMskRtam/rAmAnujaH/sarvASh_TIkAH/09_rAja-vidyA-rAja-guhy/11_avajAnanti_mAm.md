@@ -58,7 +58,13 @@ The meaning is that they disregard Me, not knowing My higher nature which is an 
 
 <details><summary>Govindacharya</summary>
 
-'The witless fancy Me as man incarnate, ignoring My transcendent character, that I am, of beings, the Sovereign Paramount'.footnote{Cp: Bh: Gī: IV-5 to 9; VII-24-25; X-40; XI-51.}
+'The witless fancy Me as man incarnate, ignoring My transcendent character, that I am, of beings, the Sovereign Paramount'.[^gov_v_9_11_1]
+
+[^gov_v_9_11_1]: Cp: Bh: Gī: IV-5 to 9; VII-24-25; X-40; XI-51.
+
+On account of their sins, ignorant dunces mistake Me—Who am in human semblance—to be like any other specimen of (ordinary) humanity;—Me the Great Lord of creatures, the Omniscient, The True-willed, the only Cause of the vast Kosmos,—Who assume the mask of humanity from motives of infinite compassion for creatures that they may have access to Me.
+
+Ignoring this My superior and singular hypostatic nature, disguised in human form,—assumed on purpose, to be within the reach of all, and a vehicle for the display of Divine qualities of shoreless mercy and bounty, simplicity, love, etc., pertaining to the Great Lord of beings—they despise and disregard Me as if I belonged to the human kind.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -276,4 +282,9 @@ human form as found in all others here and that similarity in form makes them no
 मनुष्यत्व समाश्रयणमात्रेण माम् इतरसजातीयं मत्वा तिरस्कुर्वन्ति इत्यर्थः – And is this aspect of taking resort to  
 
 a human form a defect? No. Bhagavan taking the form of a human without leaving HIS Supreme Nature is also considered a divine quality only. But just because HE has disguised HIMSELF with the human form, they think HE is a human only and disregard HIM. Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Because I (Bhagavaan Sri-Krishna) accepted a body similar to that of a human being, foolish people cannot understand Me. Such foolish people cannot realize My superior status (of being Omniscient and Omnipotent), that I am the one who is never born (Aja), never have an end (Anantha) and that I am the Supreme Lord of all beings (MaheSvara – the Supreme Lord of all Souls – like gods, humans, animals and plants).
 </details>

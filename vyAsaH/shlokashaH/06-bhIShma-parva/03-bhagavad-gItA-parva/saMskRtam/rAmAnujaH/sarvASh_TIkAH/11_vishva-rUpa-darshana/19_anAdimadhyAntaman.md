@@ -173,6 +173,16 @@ How, in one divine body, can there be many stomachs etc.; This is possible in th
 <details><summary>Govindacharya</summary>
 
 ‘I see Thee, beginningless, middle-less and endless; of infinite energy; and of countless arms; having eyes like the moon and the sun; the mouth with burning fire; and Thy glorious light warming up the Kosmos.’
+
+Devoid of beginning, middle or end = infinite. Infinite energy = Limitless supreme power. Other qualities are implied, such as wisdom, might, dominion, power, strength, lustre, etc. Countless arms imply countless breasts, feet etc. All eyes, like the moon gladdening, and like the sun glowing. The gladdening eye is the cool soft beaming eye with regard to those friendly creatures, the Devas etc., who bow and bend. The glowing eye is the cruel hot burning eye with regard to the inimical hosts of Asuras, Rākshasas, etc. It is said: 'The terrified Rakshas (flee from Thee) in all directions, and all the Siddha-hosts do salute (Thee), etc. (Gī. xi-36).
+
+The mouth with fire burning = The mouth as if the Fire of Destruction, in the bosom of time, raged therein.
+
+Tejas = glory = dazzling presence, a beaming presence, a presence, conquering everything before it, or which nothing can resist in its course. And this life-giving glory flows unresisted into the Universe.
+
+Thus do I—in the manner Thou hast deigned to teach me—realize Thy Apparition Divine, a demonstration that Thou art the all-Creator, the all-Refuge, the all-Wielder, the all-Destroyer, the Asylum of all the Divine virtues of Omniscience etc., the Beginning-less, Middle-less, and End-less.
+
+How, in one body, are countless breasts etc., possible? The reply to such an objection would be: It is possible to imagine a single middle trunk above which countless hands etc., do branch off, and below which countless feet etc., do branch off; and every one of the countless faces too may be imagined to have a pair of eyes each. So it is no impossible conception.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -763,4 +773,11 @@ Sri Brahmanandagiribhashya quotes several shruti pramanas here. He says ब्�
 ाग्निश्च  
 and स्वतेजसा विश्वमिदं  
 तपन्तम् – येन सूर्यस्तपति तेजसेद्ध:.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I (Arjuna) behold You (Bhagavaan Sri-Krishna, the Supreme Cosmic Purusha), One without a beginning or the middle or an end. Your Valour (prowess) is Infinite. You are endowed with Infinite number of Arms. Your eyes are the Sun and the Moon. Burning Fires are emitted from Your mouths. Your own effulgence (splendour) is scorching all these Universes.
+
+(Sun & Moon will not co-exist for us on the planet Earth. But for Bhagavaan Sri-Krishna, both Sun & Moon are His two eyes, one showering His Grace and another displaying His Power. Time becomes fire from the Mouths of the Cosmic form that can wipe out all the innumerable Universes in all the Millions of Brahmaanda-s, similar to what happens at the Nithya, Naimiththika and Yugaantha-PraLayam-s).
 </details>

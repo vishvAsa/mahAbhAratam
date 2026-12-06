@@ -83,7 +83,21 @@ All these, according to their liking and capacity are engaged in performing the 
 
 <details><summary>Govindacharya</summary>
 
-29½. 'Others, the practicers of prāṇāyāma,footnote{The controlling and regulation of breath. See Yoga Sūtra I-34, and Haṭha-yoga-pradīpika and other works on Yoga. Prāṇa is not mere breath, but life-breath, or vital energy having intimate relation with mind, nerve-force and all forces which direct organic processes. It is called by various names, animal magnetism, aura, odic force etc).} observing food-restrictions, sacrifice prāṇa in apāna, apāna in prāṇa, and restraining both the currents, prāṇa and apāna, sacrifice prāṇa in prāṇa.'
+29½. 'Others, the practicers of prāṇāyāma,[^gov_v_4_29_1] observing food-restrictions, sacrifice prāṇa in apāna, apāna in prāṇa, and restraining both the currents, prāṇa and apāna, sacrifice prāṇa in prāṇa.'
+
+[^gov_v_4_29_1]: The controlling and regulation of breath. See Yoga Sūtra I-34, and Haṭha-yoga-pradīpika and other works on Yoga. Prāṇa is not mere breath, but life-breath, or vital energy having intimate relation with mind, nerve-force and all forces which direct organic processes. It is called by various names, animal magnetism, aura, odic force etc).
+
+Other karma-yogis devote themselves to prāṇāyāma¹-practices. They consist of three parts, called Rechaka, Pūraka and Kumbhaka.
+
+'Sacrificing prāṇa in apāna' is Pūraka or breathing in.
+
+'Apāna in Prāṇa' is Rechaka or breathing out.
+
+'And restraining both the currents, prāṇa and apāna, and sacrificing prāṇa in prāṇa, is Kumbhaka or stopping (or holding) the breath.
+
+The practicers of these require regulated diet.[^gov_4_29_1]
+
+[^gov_4_29_1]: Cp. Bh: Gi: VI 16; XVII-7.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -219,4 +233,9 @@ and indirectly, it is commonly applicable to all the three types of Pranayamas. 
 [[P79]] have enough food to live - sa gaam aanayat - he brought a cow - they said 'न वै नोऽयमलमिति’.  
 
 This is not certainly enough for us. Then he brought an horse – ashwa - then also they said 'na alam', then when he brought a man – they said 'sukrutam bata' sukrutam bata' – they were delighted to live there. Hunger and thirst always trouble people. man eats and drinks even when not hungry or thirsty - someone forced me and I ate off we say. And food has a direct effect on mind – ahaara shuddhau satva shuddhi:. So niyata aahaara is very important for a Karmayogi which ever type of karmayoga one has adopted.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Some Yogic practitioners sacrifice the incoming breath in the outgoing breath. Some others do the other way (sacrifice the outgoing breath in the incoming breath). Some others practice PraaNaayaama (breath-control in a religious way) - stop both incoming and outgoing-breath (Kumbhakam) and sacrifice both of them (to remain in SamaaDhi).
 </details>

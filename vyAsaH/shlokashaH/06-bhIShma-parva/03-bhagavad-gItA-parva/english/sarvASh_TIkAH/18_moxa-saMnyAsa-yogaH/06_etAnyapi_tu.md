@@ -35,9 +35,36 @@ title = "06 एतान्यपि तु"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But even these activities should be performed giving up attachment and fruit—this is My decided and best view.
+
+The way these (sacrifices etc.) are to be performed to be purifying is being stated: But even etc. These activities, sacrifices etc., which I have said to be purifying, should indeed be performed. How? They should be performed giving up attachment, giving up the idea of being a door and merely as acts of worship to the Lord, and also giving up (the desire for) fruit, this is My decided view and therefore the best.
 </details>
 
 <details><summary>Telang</summary>
 
 But even these actions, O son of Prithâ! should be performed, abandoning attachment and fruit; such is my excellent and decided opinion.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But even these works, O Pârtha, should be performed, leaving attachment and the fruits;—such is My best and certain conviction.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Yet must be practised even those high works  
+In yielding up attachment, and all fruit  
+Produced by works. This is My judgment, Prince!  
+This My insuperable and fixed decree!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But even these actions should be done leaving aside attachment and fruit, O Pârtha; that is my certain and best belief.(6)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But even these actions should be done leaving aside attachment and fruit, O Pârtha; that is my certain and best belief. (6)
+
+**एतानि** these; **अपि** also; **तु** indeed **कर्माणि** actions; **संगं** attachment; **त्यक्त्या** having abandoned **फलानि** fruits; **च** and; **कर्तव्यानि** to be done (obligatory); **इति** thus; **मे** my; **पार्थ** 0 Pârtha; **निश्चित्तं** certain; **मतं** opinion; **उत्तमम्** best.
 </details>

@@ -108,7 +108,19 @@ These Bhrgu etc., and the Manus, derive their mental condition from Me. Their di
 
 <details><summary>Govindacharya</summary>
 
-'In the past, the Maharshis Seven,footnote{Sub: Up⁰. I. 'Sa mānasān sapta-putrān asṛijat,} and the Manus Four, were the mind-born those from whom sprang all this progeny in the world.'
+'In the past, the Maharshis Seven,[^gov_v_10_6_1] and the Manus Four, were the mind-born those from whom sprang all this progeny in the world.'
+
+[^gov_v_10_6_1]: Sub: Up⁰. I. 'Sa mānasān sapta-putrān asṛijat,
+
+The next verse teaches that the active agents in the work of creating, sustaining etc., all the sum of existences derive their impulses from My Will:
+
+The past is the past manvantara. The seven[^gov_10_6_1] Maharshis are Bhṛigu etc, who were born from the mind of Brahmā (Demiurge) to inaugurate the Day-creation (of Brahmā). The Four Manus are those named Sāvarṇikas[^gov_10_6_2] etc., the mind-born, as well, of Brahmā, appointed to look to the maintenance of the created Kosmos. All the people of this world are descendants from these. They create and sustain, (respectively) their off-sping, every moment, till the eve of Kosmic dissolution.
+
+[^gov_10_6_1]: Sub: Up⁰. I. 'Sa mānasān sapta-putrān asṛijat,
+
+[^gov_10_6_2]: (1) Brahma-Sāvarṇika (2) Rudra-Sāvarṇika (3) Dharma-Sāvarṇika (4) Daksha-Sāvarṇika, are the Four Sons of Priya, the daughter of Daksha. Also consult Tātparyā Chandrika.
+
+Bhṛigu, etc and the Manus are followers after My ideals. Hence they are those who are after My mind (mad-bhāvāḥ), or who share in My designs.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -434,4 +446,9 @@ Here the teaching is that all these Manus and those created by them are all havi
 
 उत्पादका: पालकाश्च  
 – the creators are महर्षिs and पालकाs are Manus.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The great seven sages of olden times (Bhrugu, Mariichi, Pulasthya, Pulaha, Krathu, Athri and VasishTa) and also the four Manus (Brahma-SaavarNa, Rudhra-SaavarNa, Dharma-SaavarNa and Dhaksha-Saavarna, begotten by Brahma, Rudhra, Dharma and Dhaksha), all having My own mental disposition (they act according to Bhagavaan Sri-Krishna’s Will), were born of the mind of Brahma. All these beings (gods, humans, animals and trees) in all these worlds descended from them, as their progeny.
 </details>

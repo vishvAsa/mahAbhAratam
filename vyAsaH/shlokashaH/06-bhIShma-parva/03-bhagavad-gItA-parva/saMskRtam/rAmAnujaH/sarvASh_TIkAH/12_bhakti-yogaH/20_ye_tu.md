@@ -90,6 +90,10 @@ such devotees are exceedingly dear to Me.
 <details><summary>Govindacharya</summary>
 
 ‘Whoso, in fervid faith, with Me as Hope, devote themselves to this Holy Blissful Way, as set forth (above) are Bhaktas exceedingly dear to Me.’
+
+The Way or Path which is dharmyam (Holy) and which is amṛitam (Blissful) namely BHAKTI-YOGA, which as means is equal to its end is that which was briefly expounded in the Stanza: ‘Who letting their mind enter into Me’ etc., (Gī. XII-2).
+
+Whoso devote themselves to this Path in the manner set forth, they are My Bhaktas most exceedingly dear to Me
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -264,4 +268,18 @@ Karmanishthas Bhagavan has प्रियत्व and उदारत्व wh
 द्वादशोऽध्यायः  
 
 Page 40 of 40
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”But, those devotees who follow this nectar-like Bhakthi-Yoga, with a virtuous conduct (not at all deviating from the path as ordained by Dharma), as taught above, with full faith in Me (with Pathivrathaa-Bhakthi, also known as Avyabhichaara-bhakthi) and who think of Me as the Supreme goal (the ONLY Supreme Purusha to be attained), are exceedingly dear to Me (Bhagavaan Sri-Krishna).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे भक्ति-योगो नाम द्वादशो ऽध्यायः ॥१२॥
+
+ithi Srimath Bhagavath-Giithaasu Upanishathsu Brahmha vidhyaayaam Yoga Saasthre  
+Sri Krishna-Arjuna samvaadhe Bhakthi-Yogo naama dhvaadhasa:-aDhyaaya: 12
+
+Thus ends the Twelfth Chapter named Bhakthi-Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Bhagavaan Sri-Krishna and Arjuna.
+
+***
 </details>

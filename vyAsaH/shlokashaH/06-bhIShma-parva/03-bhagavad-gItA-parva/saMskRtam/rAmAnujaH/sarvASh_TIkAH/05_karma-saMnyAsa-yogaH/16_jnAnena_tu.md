@@ -149,6 +149,30 @@ Therefore, it is appropriate to understand that knowledge contracts by Karma in 
 <details><summary>Govindacharya</summary>
 
 ‘But, for the ātmas whose ignorance is destroyed by knowledge, their extraordinary intelligence illumines (all) like the Sun.’
+
+While all ātmas are thus circumstanced, there come forth, out of them, those whose unwisdom becomes dispersed by knowledge. Unwisdom or ignorance is in the shape of the endless mass of cumulated karma (deeds) persisting from beginningless time. Knowledge is the above-described ātma-related knowledge derived from the teachings, inculcated, regarding real ātma-nature; that which increases by virtue of daily culture; and that which is exceedingly pure.
+
+For these, the innate extraordinary (or transcendental) consciousness or intelligence, (hitherto, cooped, cribbed and confined in the ātma by external obstructions) becomes all shining; i.e., like the Sun, it, limitless and expanded, illuminates (or reveals) all things in their exact nature.
+
+In this verse, the terms ‘teshām’ (for them) and ‘ātmanām’ (of many ātmas) occur. This declares most clearly the multeity (or plurality) of ātmas (souls), already enunciated in verse:—
+
+(Na tv-ev-āham etc.,) ‘Never at all was that I was not’ etc-(ii-12), and other contiguous (or contextural) passages.
+
+It may not be contended that this plurality is attributable to upādhi[^gov_5_16_1] (limiting conditions); for, no trace of upādhi[^gov_5_16_2] (limitation) can exist in the case of those whose ignorance has become dispelled.[^gov_5_16_3]
+
+[^gov_5_16_1]: See note 1, p: 35.
+
+[^gov_5_16_2]: See note 1, p: 35.
+
+[^gov_5_16_3]: The conclusion is that multiplicity of ātmas is not a temporary imposition due to Upādhi, but it is a truth which is established by the use of plural terms even to souls who have risen to the ultra-upādhic state or moksha.
+
+The expression ‘their intelligence’ (teshām jñānam) is composed of two terms, of which the term ‘their’ (teshām), is in the genetive case, and is a pronominal adjective, qualifying the term ‘intelligence’ (jñānam) in another case. This shows that intelligence or consciousness is an attribute or quality possessed by a possessor. Possessors are ātmas, entities whose attribute, the possessed, is ‘intelligence.’ Intelligence (or consciousness) has thus an attributive (dharma) existence only, [in relation to the substantial (dharmi) existence (ātma)]. The analogy of the Sun, employed in the verse, is an illustration to prove the relation between the cognizer and cognition (or knower and knowledge), such as the relation existing between the Sun—the source of light—and the light (emanating from him as a quality).
+
+Hence it holds, that in the Saṃsāra[^gov_5_16_4] (conditioned) state, intelligence is contracted (limited) by karma, and in the Moksha (emancipated) state, it is expanded (unlimitedly diffused).[^gov_5_16_5]
+
+[^gov_5_16_4]: See note 1, p. 61.
+
+[^gov_5_16_5]: Consciousness becomes universal; as the Chh: Up.° VII-26-2 says: 'sarvaṃ ha paśyaḥ paśyati,' and many another text. Read also, Bh: Gi: XIII-13, 14 and 15.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -477,4 +501,11 @@ attributive consciousness of the Self undergoes contraction during the bound sta
 expansion when liberated. So though ज्ञान is an आत्मधर्म, it is also a material as it undergoes  
 
 contraction and expansion and is inseparably associated with the Self as an attribute. This is established in Vedartha sangraha, shribhashya etc.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“But for those people whose ignorance (nescience, due to past Karma-Phalam) is destroyed by the knowledge of the Soul, that knowledge (Jnaana) which is supreme, shines like a bright Sun (reveals everything and removes all delusion about misidentifying the body as the Soul).
+
+(our Knowledge is in a contracted state (Jnaana-samkocha) when the Soul is bound to a body in this Samsaara, due to the past Karma-s. The same Knowledge is in an expanded state when Moksha – Liberation is attained. In Liberated state, the Soul has two forms of Knowledge – Dharmi-Jnaana, which is Self-awareness, and Dharma-Bhuutha-Jnaana, which is the awareness of all objects other than itself. It is Dharma-Bhuutha-Jnaana that is contracted by ignorance in a bound state and the same Dharma-Bhuutha Jnaana, in a completely expanded state after Liberation in Sri-VaikunTam – Parama-Padham).
 </details>

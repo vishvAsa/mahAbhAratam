@@ -53,6 +53,8 @@ you will completely cross over the sea of sins previoulsy accumulated, with the 
 <details><summary>Govindacharya</summary>
 
 ‘Wert thou an evil-doer, even greater than the greatest sinners, thou shouldst yet, with this wisdom-bark, swim across (the sea of) evil.
+
+Supposing that thou wert a sinner greater than the greatest sinners, thou wouldst yet be able to cross the sea of long-hoarded sins, by means of the bark of ātma-wisdom (or ātma-knowledge).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -132,4 +134,11 @@ Bhashya is ‘वृजिनरूपं समुद्रम्’. The word 
 from beginningless time etc which is in accordance to the nature of समुद्र or sea. The sins have  
 
 grown to such an extent being accumulated from beginningless time that it is like an ocean.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Even if someone were to be the most sinful of all the sinners, that person will still cross over all those sins with the help of this boat of Jnaana alone.
+
+(Everyone can cross this Samsaara-Saagara with the help of a boat called Knowledge of the Soul and the Supreme-Soul (Bhagavaan Sri-Krishna). Jnaana is the boat to cross the Ocean of all sins. One of the most sinful persons – SiSupaala. got Salvation after realizing in his last moments that Bhagavaan Sri-Krishna is the same Supreme Lord Sriman-Narayana – “ ..kshaNam adhbhutha Krishna ruupa dharSii….”).
 </details>

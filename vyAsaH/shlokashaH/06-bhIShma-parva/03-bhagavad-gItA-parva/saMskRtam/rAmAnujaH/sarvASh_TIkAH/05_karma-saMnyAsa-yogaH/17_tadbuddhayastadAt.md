@@ -103,7 +103,19 @@ such persons, having their previous impurities cleansed by the knowledge which i
 
 <details><summary>Govindacharya</summary>
 
-'Meditating on that (ātma), engrossed in that, pursuing that, aiming that, they go, wisdom-effaced of taint, to the non-reverting (that).' footnote{Another rendering of 17: 'Those who, set the whole intellect on that, the whole heart on that, strive for that, view that as the only goal, go, wisdom-wiped of stain, to whence there is no return.'}
+'Meditating on that (ātma), engrossed in that, pursuing that, aiming that, they go, wisdom-effaced of taint, to the non-reverting (that).'[^gov_v_5_17_1]
+
+[^gov_v_5_17_1]: Another rendering of 17: 'Those who, set the whole intellect on that, the whole heart on that, strive for that, view that as the only goal, go, wisdom-wiped of stain, to whence there is no return.'
+
+Tad-buddhayaḥ = Those, having all the understanding (buddhi = or will, reasoning, or intellect) employed on that i. e., employed to secure ātma-vision of the kind described (V-16, ante). (Understanding or intellect fixed, is meditation).
+
+Tad-ātmānaḥ = Those, having all the mind (ātma = manas) centred on that, i. e., making ātma the sole subject of (loving) reflection. (Intellect is mere thought, but mind involves emotion. Hence engrossment is when a desired object takes loving possession of the heart).
+
+Tan-nishṭhāḥ = Those, who practise earnestly all that is necessary to take them to their desired end. Practice is pursuit.
+
+Tat-parāyaṇaḥ = Those whose single noble aim is ātma alone. Wisdom, cultivated (or consciousness developed) in the above-said fashion, removes all taint; and they (of these qualifications) will reach ātma, which, once awake, there is no falling back from thence to forgetfulness (which is existence in restricted and conditioned grades of conciousness.)
+
+When that state (or estate) of ātma is reached, from which ātma does not fall back (or return), it it is called the non reverting that. It means that ātma, as in its own pure native state, is reached (or realized) by them.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -243,4 +255,11 @@ before creation. The pot which is not yet created is existing as अभाव �
 that goes and pot appears. When the pot is broken, it is in प्रध्वंसाभाव – pot exists in that state  
 
 and it cannot be broken again as it is already broken. This state cannot be reversed to go back to the previous state of existence as that is already broken. )
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those devotees whose intellect is firmly set on the Self (and the Super-Self), whose minds are focused, who practice a strict religious discipline for understanding the Self and who hold that Self as their highest goal, have washed off their sins with that knowledge of the Self and reach that Supreme world from where they will not return.
+
+(Such devotees who are focussed, who set their goal and realized the true nature of the Soul that it is eternally subservient – Sesha, to the Supreme Lord Sriman-Narayana, who is called the Seshi, the Master, will certainly undergo SaraNaagathi at the Divine Feet of Bhagavaan Sri-Krishna and will attain Parama-Padham. After attaining Liberation, they will never return to this material world that is full of misery and temporary – dhu:khaalayam aSaaSvatham. They will never be caught again in this vicious cycle of repeated Births-&-Deaths, and become Muktha-jiivaathma-s – already Liberated Souls, and enjoy the Brahma-anubhavam in Sri-VaikunTam along with the other Liberated-Souls - Muktha-s and the Ever-Liberated-Souls - Nithya-Suuri-s, like Anantha, Garuda, Vishvaksena etc..,).
 </details>

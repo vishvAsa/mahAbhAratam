@@ -35,4 +35,30 @@ title = "16 वक्तुमर्हस्यशेषेण दिव्य�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Verily, You alone can fully tell about Your divine glories, through which pervading all these worlds You exist.
+
+As You Yourself know Your manifestations, and not the gods or others, therefore, Verily, etc. All those divine, wonderful, glories of Yours, You alone can tell, are fit to tell. Through which etc., qualifies 'glories'; its meaning is clear.
+</details>
+
+<details><summary>Ganguli</summary>
+
+O Best of Male Beings.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Thou shouldst indeed speak, without reserve, of Thy divine attributes by which, filling all these worlds, Thou existest.
+
+> *Note:* Since none else can do so.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Deign to tell without reserve of Thine own divine glories, by which glories Thou remainest, pervading these worlds.(16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Deign to tell without reserve of Thine own divine glories, by which glories Thou remainest, pervading these worlds. (16)
+
+**वक्तुम्** to tell; **अर्हसि** shouldst; **अशेषेण** by without-remainder; **दिव्याः** divine; **हि** indeed; **आत्मविभूतयः = आत्मनः विभूतयः** of self, glories; **याभिः** (by) which; **विभूतिभिः** by glories; **लोकान्** worlds; **इमान्** these; **त्वम्** thou; **व्याप्य** having pervaded; **तिष्ठसि** sittest.
 </details>

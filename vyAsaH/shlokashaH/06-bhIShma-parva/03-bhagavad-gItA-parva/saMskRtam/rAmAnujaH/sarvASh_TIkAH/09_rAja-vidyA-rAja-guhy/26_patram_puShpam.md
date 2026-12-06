@@ -185,6 +185,20 @@ Sri Krsna proceeds to say: As there is this distinctive excellence, incomprehens
 <details><summary>Govindacharya</summary>
 
 'Whoso, in love, proffers Me a leaf, a flower, a fruit, water;—what is so lovingly dedicated in purity of heart,— I do enjoy.'
+
+'Whoso offers Me a leaf, or a flower, or a fruit or (a little) water—the most easily obtainable articles—in love.' Love is loving Me so ardently as that without dedicating for My acceptance something, the devotee finds himself unable to tolerate his very existence, and so impassionately doth he love Me as to feel that the very act of paying Me homage of leaf etc., is in itself a fulfilment of his grand aim, (prayojana).
+
+Prayat-ātma is the pure-minded devotee, purity consisting in the attitude of the mind in dedicating the offering with motives of pure devotion and love, which per se is his highest ambition fullfilled. Leaf etc., are offerings brought by such a person.
+
+'I'=The Lord of all; He to Whom all the Universe's coming into existence, its marvellous show and its disappearance are like sport; He Whose will is unalterable; He Who is all-satisfied; He, Whose glorious attributes are illimitable and transcendent;
+
+Though I, as such, am naturally in the enjoyment of supreme felicity, yet do I enjoy the offering brought Me (in the manner aforesaid), as if I came (anew) in possession of a treat so rare as to be beyond the most distant expectations of a desiring heart. It is thus declared in the Moksha-Dharma:—
+
+‘Whatsoever acts are consecrated to the Deva (God) with single-pointed devotion, the Deva Himself, forsooth, accepts them all on His head.’[^gov_9_26_1]
+
+[^gov_9_26_1]: Mahā-bhā, Śānti-parva, 171-63, 63½: ‘Yāḥ kriyāḥ samprayuktāssyur ekāntagata-buddhibhiḥ, tās-sarvās śirasā Devaḥ pratigṛiṇhāti vai svayam.’
+
+Inasmuch as such is the special character of the noblesouled jñānīs (God-saints), beyond measure of speech or thought, do thou also therefore become such a jñānī; do thou, thyself and thine, bend under the load of such Godlove (bhakti) as has been described; do thou ever be singing My praises, doing My services, worshipping Me, and prostrating before Me; and do thou perform thy secular, and religious duties,—daily and casual,—in the manner stated in:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -562,4 +576,11 @@ devotees offer with Bhakti. That is told as परिपूर्णोपि �
 प्रीतो ददात्यलम् ॥ (भा.मो. 353-64).  
 अश्नामि – It just indicates all that Bhagavan enjoys. If food is not available to offer to Bhagavan,  
 even पत्र and others that are offered will do is the bhaava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Whoever offers Me (Bhagavaan Sri-Krishna), with loving devotion, a leaf (Thulasi), a flower, a fruit or some water, I will (Bhagavaan Sri-Krishna) accept those offerings made with loving devotion (as though those simple offerings are the most delightful offerings to Me), because those devotees are pure at heart.
+
+(the great devotees who pleased Bhagavaan Sri-Krishna with their pure loving devotional offerings of pathram, pushpam, phalam and thoyam are: Sri Rukmini-dhevi, who offered Thulasi-pathram and could get back Bhagavaan Sri-Krishna; Gajendhra – the King-Elephant who offered a flower at the Lotus-Feet of the Supreme Lord Sriman-Narayana; Vidhura to Sri-Krishna and Sabari to Lord Sri-Rama, who offered fruits; and the great devotee Ranthi-dheva, who could offer only water to Lord Sri Mahaa-Vishnu who came in the disguise of a beggar, with pure loving devotion and attained Salvation by His grace – (Vedha-Vyaasa’s Srimath-Bhaagavatham – 9th Canto – Chapter – 21). May we all strive hard to attain that kind of pure loving devotion, comparable to that of Sri RukmiNi-dhevi, Gajendhra, Vidhura, Sabari and King Ranthi-dheva. At that level of pure loving devotional service, a Pathram, Pushpam, Phalam or Water we offer, Bhagavaan Sri-Krishna will accept them all and will enjoy our loving offerings, as though they are all very dear to Him, like Kuchela’s offering a handful of puffed-rice).
 </details>

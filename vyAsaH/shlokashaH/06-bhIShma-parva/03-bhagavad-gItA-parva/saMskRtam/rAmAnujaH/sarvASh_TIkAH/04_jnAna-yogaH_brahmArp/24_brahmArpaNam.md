@@ -125,7 +125,17 @@ All actions performed by an aspirant for release have the form of knowledge beca
 
 <details><summary>Govindacharya</summary>
 
-'By Brahma-apparatus, the Brahma-oblation is, by Brahma, offered in Brahma-fire. He who (so) contemplates karma (work) to be Brahma-full, goeth to Brahma Itself.'footnote{This is the highest contemplation in Spiritual Philosophy. It is the ultimate view of all work. This is tantamount to seeing God everywhere, in all acts by oneself, and acts seen by him external to himself. This is a spiritual height, that only saints of the stamp of Prahlāda and Nammāḻvār scaled.}
+'By Brahma-apparatus, the Brahma-oblation is, by Brahma, offered in Brahma-fire. He who (so) contemplates karma (work) to be Brahma-full, goeth to Brahma Itself.'[^gov_v_4_24_1]
+
+[^gov_v_4_24_1]: This is the highest contemplation in Spiritual Philosophy. It is the ultimate view of all work. This is tantamount to seeing God everywhere, in all acts by oneself, and acts seen by him external to himself. This is a spiritual height, that only saints of the stamp of Prahlāda and Nammāḻvār scaled.
+
+Brahmārpaṇa is adjectival to (Brahma)-haviḥ. That by which an oblation is offered is arpaṇa, viz., the yajña-apparatus, ladle etc., (The ladle etc., are accessories or instruments by which haviḥ, oblations—food etc—are offered into the fire, in yajña-ceremonies). Being an effect (or created thing), it (the ladle etc) is Brahma. That Brahma which is the instrumental accessory (arpaṇa) to oblation (food etc), is Brahmārpaṇa. By this Brahmārpaṇa, the oblation (Brahma-haviḥ), which is again Brahma, is offered by the performer (or offerer)—who is Brahma again—, into Brahma-fire, or fire which is Brahma.
+
+Whoso thus contemplates Brahm to be abidant in all acts,—(this realization of Brahm in every act is samādhi),—which is called Brahma-karma-samādhi—, he reaches Brahm itself. Reaching Brahm: is the realizing of the Brahma-like ātma-nature.
+
+So that, the work that the moksha-aspirant does is by him contemplated as Brahma-ensouled work, or in other words, that the Soul of all work is Brahm. Work, in this view, becomes itself wisdom, and, precluding a distinct course of jñāna, is itself the means to achieve ātma-vision.
+
+Having now demonstrated how work (karma) may be viewed in the aspect of wisdom (jñāna), the varieties of Karma-yoga are now mentioned:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -389,4 +399,11 @@ So ब्रह्मैवेदं सर्वं, सर्वं खल्�
 not identity with Brahman in svarupa but existing as separate entities being inseparably
 
 associated with Brahman through the relation of शरीरात्मभाव.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Brahman (Bhagavaan Sri-Krishna) is the instrument for the offering (oblation / Havis, offered in a sacrifice). Brahman is the actual offering. By Brahman is the offering (havis) offered into the Fire of Brahman. Brahman alone is to be reached by the person who surrenders all his actions (as part of Karma-Yoga) to that Brahman (Bhagavaan Sri-Krishna).
+
+(The agent who is offering the oblation is the Para-Brahman, with the instrument which is Para-Brahman, the oblation itself is Para-Brahman, into the fire of Para-Brahman, to reach that Para-Brahman, by one who meditates on the Para-Brahman. That Supreme Lord Sri-Krishna is the Para-Brahman Himself, to be realized through all the actions).
 </details>

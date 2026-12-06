@@ -313,6 +313,22 @@ Hence,
 <details><summary>Mahadeva Sastri</summary>
 
 When a man, renouncing all thoughts, is not attached to sense-objects and actions, then he is said to have attained to Yoga.
+
+When is a man said to be a Yogárûdha, to have attained to Yoga?-The answer follows:
+
+When a Yogin, keeping the mind steadfast, feels no attachment for the objects of the senses such as sound, nor thinks that he has to do any action,-whether nitya (obligatory) or naimittika (obligatory and incidental) or kâmya (done with a motive) or pratishiddha (forbidden by law),-regarding it as of no use to him; and when he has learned to habitually renounce all thoughts which give rise to desires for objects of this world and of the next, then he is said to have become a Yogárúdha, to be one who has attained to Yoga.-The words "renouncing all thoughts" imply that all desires as well as all actions should be renounced. For, all desires spring from thoughts, as the smṛiti says:
+
+"Verily desire springs from thought (saṁkalpa), and of thought yajñas are born."-(Manu ii. 2).
+
+"O Desire, I know where thy root lies. Thou art born of thought. I shall not think of thee, and thou shalt cease to exist as well as thy root."-(Mahàbhárata, Sántiparva, 177-25).
+
+On the abandonment of all desires, the abandonment of all actions necessarily follows, as passages in the sruti like the following show:
+
+"Whatever forms the object of desire, that he wills; and whatever he wills, that he acts."-(Bri. Up. 4-4-5).
+
+Reasoning also leads to the same conclusion. For, on surrendering all thoughts, one cannot move at all. Wherefore, by saying that the aspirant should renounce all thoughts, the Lord implies that he should abandon all desires and all actions as well.
+
+When a man has attained to Yoga, then the self is raised by the self from out of the numerous evils of samsára. Therefore,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -338,4 +354,22 @@ When a man, renouncing all thoughts, is not attached to sense-objects and action
 ’ इत्यादि-स्मृतेः ।  
 यतः सर्व-संकल्प-संत्याग-मात्रेण मोक्षः  
 तद् अभावे बन्धो भवत्य् अतः सर्वसंकल्पसंन्यासेनात्मानमुद्धरेदित्याह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+प्रसिद्धमिति द्योतयितुं हीत्युक्तम् । इन्द्रियार्थेषु इन्द्रियाणा मर्थेषु श्रोत्रादीनां शब्दादिविषयेषु, कर्मसु ऽकर्मसु चेति भाष्यम् । नित्यनैमित्तिककाम्यप्रतिषिद्धेषु कर्मसु च (प्रयोजनाऽभावबुद्धया) न अनुषज्जते अनुषङ्गं कर्तव्यताबुद्धि न करोति । सर्वसंकल्पसंन्यासी, सर्वान् संकल्पान् इहामुत्रार्थकामहेतून् मनोवृत्तिविशेषान् संन्यसितुं शीलम् अस्य सः । सर्वसंकल्पसंन्यासी (च भवति, समाधीयमानचित्तो योगाभ्यासी) तदा हि तस्यां समाधानावस्थायां हि ऽयोगारूढःऽ योगारूढः प्राप्तयोगः । इत्युच्यते शिष्टैः । अत्र भाष्ये --"सर्वसंकल्पसंन्यासीति वचनात् सर्वांश्च कामान् सर्वाणि च कर्माणि संन्यसेदित्यर्थः" संकल्पमूला हि सर्वे कामाः- ऽसंकल्पमूलः कामो वै यज्ञाः संकल्पसंभवाः ।ऽ (मनु० २।३) ऽकाम जानामि ते मूलं संकल्पात् त्वं हि जायसे । न त्वां संकल्पयिष्यामि तेन मे न भविष्यसि ॥ऽ (महा. शान्ति. १७७।२५) इत्यादिस्मृतेः । सर्वकामपरित्यागे च सर्वकर्मसंन्यासः सिद्धो भवति । (स यथाकामो भवति तत्क्रतुर्भवति यत्क्रतुर्भवति तत्कर्म कुरुतेऽ (बृह. ४।  
+अवतरणम्-यदा एवं योगारूढस्तदा तेन आत्मा आत्मना उद्धृतो भवति संसारादनर्थव्राताद् अतः--प्राह--उद्धरेदिति ।  
+व्याख्या-आत्मना स्वेन, आत्मानं स्वम्, (संसारसागरे निमग्नम्) उद् ऊर्ध्वं हरेत् कुर्यात् । संसारबन्धनाद् मोक्षं प्रापयेदित्यर्थः, योगारूढो भूत्वेति शेषः प्रकरणात् । साधक इति कर्तृपदम् अध्याहार्यम् । आत्मानं स्वम् न अवसादयेत् अधो न नयेत् न अधो गमयेत् । योगारोहणाद् औदासीन्यादिति शेषः । ननु आत्मीयो बन्धुरुद्धरिष्यतीति चेद्-मैवम् इत्याह-आत्मैवेति । हि यस्माद् आत्मनः स्वस्य बन्धुः सहायकः आत्मैव स्व एव । "न ह्यन्यः कश्चिद् बन्धुर्यः संसारमुक्तये भवति । बन्धुरपि तावन्मोक्षं प्रति प्रतिकूल एव स्नेहादिबन्धनायत्तनत्वात् । तस्माद् युक्तम् अवधारणम् आत्मैव ह्यात्मनो बन्धुरिति (तथा) अवतरणम्-ननु एकस्यैवात्मनो मिथो विरुद्धं बन्धुत्वं रिपुत्वं च कथम् अत आह-वेति । व्याख्या--येन आत्मना जीवेन देवदत्तादिना, आत्मा एव, कार्यकारणसंघातरूपः स्वशरीरेन्द्रियसमुदाय एव, नान्यो जितो वशीकृतः, यो जितेन्द्रियोऽस्तीत्यर्थः । तस्य जितेन्द्रियस्य आत्मनो जीवस्य देवदत्तादेः, आत्मा स्वः (स्वं प्रति ) वन्धुर्मित्रम् । अस्तीति शेषः । स्ववशीकृतकार्यकारणसंघातस्य विक्षेपाऽसंभवाद् उपपन्नम् स्वं प्रति स्वस्य वन्धुत्वम् । इतरस्य तु विक्षेपोपपत्तेरात्मनि समाधानाऽयोगात् स्वं प्रति स्वस्य शत्रुत्वम् इत्याह-अनात्मनस्तु अजितेन्द्रियस्य तु शत्रुत्वे शत्रुभावे आत्मैव स्व एव स्वं प्रति शत्रुवत् वर्तेत । यथा स्वभिन्नः शत्रुः स्वस्य अपकारी वर्तते तथा स्वोऽपि स्वस्यापकारे वर्तते । अन्योऽपि शत्रुरजितेन्द्रियस्य स्वप्रयुक्त एव भवतीति मुख्यं शत्रुत्वं स्वस्यैव स्वं प्रति भवतीति भावः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+इन्द्रियार्थेषु शब्दादिषु कर्मसु च तत्साधनेषु लौकिकवैदिकेषु यदा नानुषज्जते कर्तव्यतानुबन्धं न करोति । तत्र हेतुः— सर्वसंकल्पसंन्यासी । इदमहं करिष्य इति चित्तवृत्तिविशेषः संकल्पः । सर्वशब्देन संकल्पहेतोः कामस्य परिग्रहः । निखिलकामसंकल्पत्यागशीलो दृढवैराग्य इत्यर्थः । यदा एवंभूतो भवति तदा योगारूढ इत्युच्यते ।  
+अथास्य योगारूढत्वस्य मन एव मुख्यसाधनमित्याह त्रिभिः—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यदाहीति । यदा यस्मिन् चित्तसमाधानकाले योगी इंद्रियार्थेषु इंद्रियाणां अर्थाः इंद्रियार्थाः तेषु इन्द्रियार्थेषु शब्दादिविषयेषु चेत्यपरं कर्मसु नित्यनैमित्तिककाम्यलौकिकप्रतिषिद्धेषु नानुषज्जते तेषां मिथ्यात्वदर्शनेन अभिनिवेशं न करोति । हि यस्मात् कारणात् तदा तस्मिन् काले सर्वसंकल्पसंन्यासी सर्वे च ते संकल्पाश्च कर्ममूलसंकल्पाः सर्वसंकल्पाः सर्वसंकल्पान् संन्यसितुं त्यक्तुं शीलं स्वभावः यस्य सः सर्वसंकल्पसंन्यासी विद्वद्भिः पंडितैः योगारूढः योगं समाधिं आरूढः योगारूढः जीवब्रह्मणोः ऐक्यफलकारूढः उच्यते कथ्यते ।
 </details>

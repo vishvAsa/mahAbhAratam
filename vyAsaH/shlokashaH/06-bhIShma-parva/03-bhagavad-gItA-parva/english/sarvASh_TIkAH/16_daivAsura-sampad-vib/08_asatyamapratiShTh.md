@@ -35,9 +35,39 @@ title = "08 असत्यमप्रतिष्ठन् ते"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 They describe the world as being without a truth, without a basis, without a God and brought about by mutual union—as nothing but originating in lust.
+
+It may be urged: How is it they do not know how to perform acts declared by the Vedas as right conduct or to refrain from what has been declared by them as wrongful conduct? How, again, can there be any explanation for happiness and misery in this world without the acceptance of right and wrong conduct? And how can they transgress the Lord's command with respect to purity, good conduct, etc.? Also unless God is accepted, whence can the world originate? All this is being answered They describe etc. They describe the world as being without a truth, without any authority like the Vedas and Purānas, i.e., they do not accept the authority of the Vedas etc. As it is said (by them). "Cheats, hypocrites and fiends—these three classes are the authors of the Vedas," etc. (Sar. Dar. Sang.—Chārvāka Darshana). Hence without any moral basis in the shape of right and wrong. They regard the manifoldness in this world as natural (spontaneous). Therefore without a God, as the maker and dispenser. Then from whence do they say the world has originated? This is being answered: Brought about etc. (The world is) brought about by mutual union, of man and woman. What else can be the cause of this? Nothing but merely originating in lust, i.e., they say that only the passion between the sexes as a continuous stream in the cause of this world.
 </details>
 
 <details><summary>Telang</summary>
 
 They say the universe is devoid of truth, devoid of fixed principle, and devoid of a ruler, produced by union (of male and female) caused by lust, and nothing else.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(16.8–11)*
+
+Hear now, from me, O son of Pritha, about the demoniac. Persons of demoniac nature know not inclination or disinclination. Neither purity, nor good conduct, nor truth exist in them. They say that the universe is void of truth, of guiding principle, (and) of ruler; produced by the union of one another (male and female) from lust, and nothing else. Depending on this view, these men of lost selves, little intelligence, and fierce deeds, these enemies (of the world), are born for the destruction of the universe. Cherishing desires that are insatiable, and endued with hypocrisy, conceit and folly, they adopt false notions through delusion and engage in unholy practices. Cherishing boundless thoughts limited by death (alone), and regarding the enjoyment of (their) desires as the highest end, they are persuaded that that is all.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+They say, "The universe is without truth, without a (moral) basis, without a God, brought about by mutual union, with lust for its cause; what else?"
+
+> *Note:* Without truth: As we are unreal so this universe is unreal, and the sacred Scriptures that declare the truth are unreal.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+"The universe is without truth, without basis,” they say, “ without a God[^311]; brought about by mutual union, and caused by lust and nothing else.”(8)
+
+[^311]: " Isvara; the ruler of a universe,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+“The universe is without truth, without (moral) basis,” they say; “without a God, brought about by mutual union, and caused by lust and nothing else.” (8)
+
+**असत्यं** without-truth; **अप्रतिष्ठं** without-foundation; **ते** they; **जगत्** the world; **आहुः** say; **अनीश्वरम्** without-God; **अपरस्परसंभूतं = अपरः च परः च ताभ्यां संभूतं** another, and, other, and, from them (two), born; **किं** what; **अन्यत्** else; **कामहैतुकम् = कामः हेतुः यस्य तत्** lust, cause, whose, that.
 </details>

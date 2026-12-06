@@ -56,7 +56,11 @@ Behold all those things directly perceived in this world and those described in 
 
 <details><summary>Govindacharya</summary>
 
-Behold the Ādityas, the Vasus, the Rudras, the Aṣvins, and the Maruts. Behold wonders, Bhārata!, many, and never before seen.footnote{‘The Sun, the moon, the stars the seas, the hills and the plains. ‘Are not these, O Soul, the vision of Him Who reigns? Tennyson.}
+Behold the Ādityas, the Vasus, the Rudras, the Aṣvins, and the Maruts. Behold wonders, Bhārata!, many, and never before seen.[^gov_v_11_6_1]
+
+[^gov_v_11_6_1]: ‘The Sun, the moon, the stars the seas, the hills and the plains. ‘Are not these, O Soul, the vision of Him Who reigns? Tennyson.
+
+In My One Form, find the Ādityas, twelve; the Vasus, eight; the Rudras, eleven; the Aṣvins, two; the Maruts, forty-nine-etc., for example. Find in it the many marvels, those directly perceived (or sensed) in this world, and those related in the Ṣāstras, even all those that are to be found in all the other worlds,—all that may be mentioned in all the Ṣāstras;—all that has never been seen before.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -244,4 +248,11 @@ bhashya as मम एकस्मिन् रूपे.
 though one can get general knowledge of all supersensory entities from Shastras, there are
 
 many things that are to be known only through साक्षात्कार is the bhaava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“See all the twelve Adhithya-s, the eight Vasu-s, the eleven Rudhra-s, the two Asvinis, and the forty-nine Maruths, in My Cosmic form. O Bhaaratha! (born in the Bharatha-VamSa) Behold many more marvels that are never seen before, by anyone.
+
+(Many forms of the Supreme Lord Sri-Krishna, were not only seen before, by anyone, but also not even heard of before, even by the gods, and all those forms can be so marvelous, beyond human imagination, in multi-hued and multi-formed, can now be seen in the Divine-Body of the Supreme Lord Sri-Krishna, by Arjuna).
 </details>

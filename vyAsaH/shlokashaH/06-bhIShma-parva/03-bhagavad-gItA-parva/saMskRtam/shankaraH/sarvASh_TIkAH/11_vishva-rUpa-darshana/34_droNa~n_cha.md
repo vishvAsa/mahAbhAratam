@@ -257,6 +257,8 @@ Ma, do not; vyathisthah, be afraid of them. Yuddhyasva, fight. Jetasi, you shall
 <details><summary>Mahadeva Sastri</summary>
 
 Droṇa and Bhîshma, Jayadratha, Karṇa and other brave warriors, —these, killed by Me, do thou kill; fear not, fight, thou shalt conquer the enemies.
+
+The Lord speaks of these warriors—whom Arjuna had any reason to fear—as killed by Himself. Now it is evident why there should be any hesitation (on the part of Arjuna) concerning Droṇa and Bhīshma. Droṇa was his teacher in the science of archery, was possessed of celestial weapons and was especially his (Arjuna's) own dear greatest Guru. Bhīshma had his death at his own command and was possessed of celestial weapons. He, once entered into a single combat with Parasu-Râma and was not defeated. As to Jayadratha, his father was engaged in austerity, firmly resolved that "whoever causes my son's head to drop down on earth, his head too shall fall." Karṇa, too, was furnished with an unerring Sakti (missile) given him by Indra. He was a son of the sun, born of a maiden. Wherefore he is also mentioned by name. Enemies: such as Duryodhana.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -282,4 +284,21 @@ Droṇa and Bhîshma, Jayadratha, Karṇa and other brave warriors, —these, ki
 निःशङ्कं युध्यस्व ।  
 त्वत्सपत्नान् दुर्योधन-प्रभृतीन् जेतासि ।  
 कृष्णार्जुन-वृत्तान्तं धृतराष्ट्रं प्रति संजय उवाच—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+दुर्योधनादीन् योधवीरान् वीरयोद्धॄन् मया हृतांस्त्वं जहि मारय निमित्तमात्रेण । अतो मा व्यथिष्ठाः, तेभ्यो भयं मा कार्षीः । युद्ध्यस्व युद्धं कुरु, रणे युद्धे, सपत्नान् शत्रून् दुर्योधनादीन्, जेतासि जेष्यसि ।  
+व्याख्या—इमं वृत्तान्तं धृतराष्ट्राय संजयः कथयामासेति वैशम्पायनो जनमेजयमाह—संजय उवाचेति । भगवतः श्रीकृष्णस्य एतत् पूर्वोक्तं ऽकालोऽस्मिऽ इत्यादि श्लोकत्रयात्मकं वचनं वाक्यजातं श्रुत्वा वेपमानः कम्पमानः किरीटी अर्जुनः, कृताञ्जलिः सन् संपुटीकृतहस्तः सन् नमस्कृत्वा भगवतोऽभिवादनं कृत्वा भीतभीतः पुनः पुनर् भयाविष्टचेताः सन् प्रणम्य नम्रीभूय एव पुनरेव कृष्णं भगवन्तं सगद्गदम् आह । ऽभयाविष्टस्य दुःखाभिघातात् स्नेहाविष्टस्य च हर्षोद्भवाद् अश्रुपूर्णनेत्रत्वे सति श्लेष्मणा कण्ठावरोधस्ततश्च वाचोऽपाटवं मन्दशब्दत्वं यत् स गद्गदो नाम ।ऽ इति भाष्यम् । तेन सह वर्तते इति सगद्गदम्, क्रियाविशेषणमिदम् । सगद्गदं यथा स्यात्तथा आह उक्तवान् । अत्र भाष्ये—ऽअत्रावसरे संजयवचनं साभिप्रायम् । कथम् ? द्रोणादिषु अर्जुनेन हतेषु अजेयेषु चतुर्षु निराश्रयो दुर्योधनो निहत एवेति मत्वा धृतराष्ट्रो जयं प्रति निराशः सन् संधिं करिष्यति । ततः शान्तिरुभयेषां भविष्यतीति । तदपि नाशृणोद् धृतराष्ट्रो भवितव्यतात्।ऽ इति प्रोक्तम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अत्र द्रोणं चेत्यादिचकारत्रयेण तथान्यानपीति तथाशब्दापिशब्दाभ्यां च द्रोणादीनां पूर्वोक्ताजय्यत्वमनूद्यते। एवंविधानप्येतान्मया हतांस्त्वं जहि । न हि हतहनने कश्चिद्दारोऽस्ति । अतो मा व्यथिष्ठाः कथमेनान्हनिष्यामीति भयनिमित्तां व्यथां मा गाः । किं नु युध्यस्व । अवध्यं रणे सपत्नाञ्जयिष्यसि जेष्यसि ।  
+संजय उवाच— सर्वस्य गीताशास्त्रस्य संजयवचनत्वे स्थिते, विशिष्यात्र संजय उवाचेत्यस्य कारणं भगवत्पादैरेव वर्णितम्— द्रोणभीष्मजयद्रथकर्णेषु जयाशाहेतुषु हतेषु निराश्रयो दुर्योधनो हत एवेत्यनुसंधाय यदि धृतराष्ट्रः संधिं कुर्यात्तदोभयेषामपि शान्तिः स्यादित्यभिप्रायेण संजयवचनम्, धृतराष्ट्रस्तु तन्नाश्रौषीदित्यवितव्यतावशादिति ॥
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ननु-क्षीणायुषोपि महाप्रभावाः एते मया कथं हंतुं योग्याः तत्राह । द्रोणमिति । हे अर्जुन ! मया हतान् युद्धसामर्थ्यात् वियोजितान् । मृतप्रायकृतानित्यर्थः । एतान् त्वं जहि घातय । एतान् कान् ? । द्रोणं चेत्यपरं भीष्मं चेत्यपरं जयद्रथं चेत्यपरं कर्णं तथा अन्यान् योधवीरान् योधेषु वीराः योधवीराः तान् । एते मया कथं हंतव्याः इति एवं मा व्यथिष्ठाः व्यथां चिंतां मा प्राप्नुहि । रणे संग्रामे सपत्नान् शत्रून् जेतासि जेष्यसि । त्वं युध्यस्व युद्धाय सन्नद्धो भव इति भगवता अर्जुनस्य पृष्ठ
 </details>

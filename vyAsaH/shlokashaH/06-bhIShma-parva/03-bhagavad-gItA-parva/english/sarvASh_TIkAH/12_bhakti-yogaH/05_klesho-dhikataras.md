@@ -35,9 +35,30 @@ title = "05 क्लेशोऽधिकतरस्तेषामव्य�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The trouble of those whose minds are attached to the unmanifest is greater; for the way of the Unmanifest is attained with difficulty by the embodied soul.
+
+If they also attain You alone, then where is the excellence of the former? In reply, the distinction between them, due to one being easy and the other difficult, is being stated in the three verses beginning with: The trouble etc. The trouble of those whose minds are attached to the Unmanifest, the Impersonal, Immutable One, is greater, for the way of the Unmanifest, devotion to the Unmanifest, is attained with difficulty by the embodied soul. Because, to those who are identified with the body, devotion to the inner Self is always difficult.
 </details>
 
 <details><summary>Telang</summary>
 
 For those whose minds are attached to the unperceived, the trouble is much greater. Because the unperceived goal is obtained by embodied (beings) with difficulty.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Greater is their trouble whose minds are set on the Unmanifested; for the goal of the Unmanifested is very hard for the embodied to reach.
+
+> *Note:* The embodied—Those who are attached to, or have identified themselves with, their bodies.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The difficulty of those whose minds are set on the Unmanifested is greater; for the path of the Unmanifested is hard for the embodied to reach. (5)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The difficulty of those whose minds are set on the Unmanifested is greater; for the path of the Unmanifested is hard for the embodied to reach.(5)
+
+** क्लेशः** the trouble; **अधिकतरः** greater; **तेषाम्** of those; **अव्यक्तासक्तचेतसाम्=अव्यक्ते आसक्तं चेतः येषाम् ते** in the unmanifested attached, mind, whose, they; **अव्यक्ता** the unmanifested; **हि** indeed; **गतिः**path; **दुःखं** (with) pain; **देहवद्भिः** by the embodied;**अवाप्यते** is reached.
 </details>

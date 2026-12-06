@@ -35,4 +35,25 @@ title = "41 अधर्माभिभवात्कृष्ण"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 When unrighteousness prevails, O Krishna, the women of the family become corrupt, and when the women are corrupt, O descendant of the Vrishnis (Krishna), there arises a mixture of castes.
+
+And from that: When unrighteousness etc.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+On the prevalence of impiety, O Krishna, the women of the family become corrupt; and women being corrupted, there arises, O Vârshneya, intermingling of castes.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Owing to predominance of lawlessness, OKrishna, the women of the family become corrupt;women corrupted, O Vârshneya[^22],there arisethcaste confusion ;(41)
+
+[^22]: "Belonging to the family of Vrishni."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Owing to predominance of lawlessness, O Kriṣhṇa, the women of the family become corrupt; women corrupted, O Vârṣhṇeya, there ariseth caste-confusion; (41)
+
+**अधर्माभिभवात् = अधर्मस्य अभिभवात्** of lawlessness, from prevalence; **कृष्ण** 0 Kriṣhṇa; **प्रदुष्यंति** become wicked; **कुलस्त्रियः** = **कुलस्य स्त्रियः** of the family, women; **स्त्रीषु** in (the state of) women; **दुष्टासु** (being) wicked; **वार्ष्णेय** O Vârṣhṇeya; **जायते** arises; **वर्णसंकरः** = **वर्णस्य संकरः**of caste, confusion.
 </details>

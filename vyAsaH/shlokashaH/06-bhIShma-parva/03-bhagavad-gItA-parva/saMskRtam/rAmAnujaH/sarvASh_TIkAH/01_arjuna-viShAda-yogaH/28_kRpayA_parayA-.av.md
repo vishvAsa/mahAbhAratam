@@ -76,3 +76,8 @@ title = "28 कृपया परयाऽऽविष्टो"
 
 Overcome by compassion, Arjuna became sad and spake thus :—'Beholding my own people standing to fight, O Kṛishṇa!,
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna was overwhelmed with great compassion and sorrowfully told Bhagavaan Sri-Krishna: “O Krishna! I see all my own people assembled here, all very eager to fight.
+</details>

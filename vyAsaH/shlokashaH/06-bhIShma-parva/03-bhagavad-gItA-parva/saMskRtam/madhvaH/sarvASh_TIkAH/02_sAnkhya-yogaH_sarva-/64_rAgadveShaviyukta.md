@@ -17,4 +17,59 @@ title = "64 रागद्वेषवियुक्तैस्तु"
 <details><summary>Subba Rau</summary>
 
 But he who with the senses free of Like and Dislike and obedient to self (him) experiences their objects, finds an obedient mind and attains serenity (of mind).
+
+V. In the latter half of 61 Knowledge has been shown to result from controlling the senses. But that does not directly and does only through serenity of mind, which point is dwelt upon in this and the following verses. When he succeeds in reducing the passions of love and hate, the senses have nothing to prompt their straying and rebellion and necessarily become manageable, so that he may employ them to bring him the experience of those objects alone, and to that extent, that may be necessary for bare existence. Thereupon the mind, free from distraction through the senses, becomes a willing servant of the self (soul), its master; it is then that the mind becomes serene, serenity consisting in the absence mostly of the inclination to turn to the objects of sense.
+
+The first three lines of the verse treat of the control to be gained over the senses.
+
+Like and Dislike not prompting the senses, the mind becomes manageable. When the mind is at the disposal of the self, it is evident, the senses also become obedient to the self. To say that these are under his control means that they cannot throw him into agitation.
+
+Experiences their objects:—By this it is made clear that abstinence as mentioned above cannot be the practicable way to control the senses. In order to bring out that the mere experience of objects for the barely maintaining the body is neither an impediment in the way of wisdom, nor an objection to it, (1) ‘the control over the senses’, and (2) ‘the effect thereof, viz., the possession of an obedient will and serene mind, are consecutively stated in the text. That is, once the senses controlled, will obedient, mind serene, the mere activity of the senses and their relation to the objects are powerless to cause any disturbance. (64.)
+
+A. What can the serenity of mind do for him?
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+रागद्वेषवियुक्तैस्तु विषयानिन्द्रियैश्चरन् । आत्मवश्यैर्विधेयात्मा प्रसादमधिगच्छति इत्यत्र आत्मवश्यैः इन्द्रियैः विषयान् चरन् यावता प्राणधारणं तावदेव चरन् । विधेयः स्वाधीनः ‘विधेयो विनयग्राही’ इत्यमरः । आत्मा अन्तःकरणं यस्य स तथोक्तः । प्रसादं भगवत्प्रसादम् ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+‘आत्मवश्यैर्विधेयात्मा ’ इत्यन्तेन रागद्वेषपरिहारस्येन्द्रिय-जयाख्यं फलमुच्यते ‘प्रसादमधिगच्छति’ इत्यादिना चेन्द्रियजयस्य फलम् । अतस्त-दुभयानुगुण्याय व्याचष्टे– इन्द्रियजयश्च तदित्यादिना ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+‘आत्मवश्यैर्विधेयात्मा’ इति तृतीयपादेन रागद्वेषपरिहार-फलस्येन्द्रियजयस्य तदुत्तरपादपञ्चकेन प्रसादादेरिन्द्रियजयसाध्यत्वस्य चोक्तेस्तदनुरोधेन भाष्यं द्वेधा व्याचष्टे – इन्द्रियजयश्च तदित्यादिना ॥ उक्तमितीति ॥ ‘वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता’ इत्युक्तत्वादिति भावः ॥ यथा भवति तथाऽऽहेति ॥ यथा येन प्रकारेण, मनःप्रसादद्वारेणेति यावत्, तथा तं प्रकारं ज्ञानस्य मनप्रसादद्वारेन्द्रियजयजन्यत्वरूपं ‘प्रसाद-मधिगच्छति । प्रसन्नचेतसो ह्याशु बुद्धिः पर्यवतिष्ठति’ इत्यनेनाऽहेत्यर्थः । तथाच ‘वशे हि’ इत्युक्तविवरणरूपत्वान्न पुनरुक्तिरिति भावः ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+‘रागद्वेष’ इत्यादि त्रिपाद्या रागद्वेषपरिहारस्येन्द्रियजयाख्यं फलमुच्यते । ‘प्रसादमधिगच्छति’ इत्यादिना चेन्द्रियजयस्य फलम् । अतस्तदुभयानुरोधेन भाष्यं द्वेधा व्याचष्टे– इन्द्रियजयश्च तत्फलमित्यादिना ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+‘यदा’ इत्यस्य प्रतिसम्बन्ध्युक्त्या अर्थोक्तिस् तदा दोषादृष्टेर् इति । गीतायां पूर्वोत्तरभागोक्तार्थानुरोधेन भाष्यस्यापि द्वेधाऽर्थमाह– इन्द्रियजयश्च तदिति ॥ कर्मधारयतत्पुरुषयोस् तन्त्रेणायं निर्देशो भाष्य इति भावः ॥ इन्द्रियजयाख्यफलोक्ताववसर-सङ्गतिमाह– अस्त्वेवमिति ॥ उत्तरार्धे इन्द्रियजयस्य फलोक्तेरप्याकाङ्क्षालक्षणसङ्गतिमाह– इन्द्रियजयेन किमिति ॥ ‘फलम्’ इत्यनुषङ्गः ॥ किं फलंं भवतीति पृष्टे ‘वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा’ (२.६१) इति प्रागुक्तज्ञानरूपफलमाशङ्क्य तदङ्गीकारेण स्वप्रश्नाभिप्रायं विविच्याऽह– ‘वशे हि’ इत्यादिना ‘इति’ इत्यन्तेन ॥ यथेति ॥ येन प्रकारेण मनःप्रसादद्वारा भवति तथाऽह इत्यर्थः । तथा चेन्द्रियजयेन ज्ञानोदयप्रकारोक्ति-परत्वादस्य ‘वशे हि’ इत्यनेन न गतार्थतेति भावः ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+‘आत्मवश्यैर्विधेयात्मा’ इति तृतीयपादे रागद्वेषपरिहार-फलस्येन्द्रियजयस्य तदुत्तरपादपञ्चकेन प्रसादादेरिन्द्रियजयसाध्यस्योक्तेस् तदनुरोधेन भाष्यं द्वेधा व्याचष्टे – इन्द्रियजयश्च तदित्यादिना ॥ इन्द्रियजयस्य फलं ज्ञानं यथा भवतीति ॥ यथा येन प्रकारेण मनःप्रसादद्वारेणेति यावत् । तथा तं प्रकारं ज्ञानस्य मनःप्रसादद्वारेन्द्रिय-जन्यत्वरूपं प्रसादमधिगच्छति । ‘प्रसन्नचेतसो ह्याशु बुद्धिः पर्यवतिष्ठति’ इत्येनेन आह इत्यर्थः । तथा च ‘वशे हि’ इत्युक्तविवरणरूपत्वान्न पुनरुक्ततेति भावः ।
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+रागादिदोषपरिहारस्य किं फलम् ? इत्याकाङ्क्षोत्तर-त्वेनोत्तरश्लोकमवतार्य व्याचष्टे– इन्द्रियजयफलमिति ॥ इन्द्रियजयाख्यं फलम् इन्द्रिय-जयस्य फलमिति च । तत्र रागद्वेषपरिहारस्येन्द्रियजयाख्यं फलं प्रथमश्लोकेनाह । इन्द्रिय-जयस्य फलं सर्वदुःखहानिं द्वितीयेन ॥ ६४ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+नन्वेवं रागादिजये किं फलम् ? इत्याशङ्कोत्तरत्वेनोत्तर-श्लोकद्वयमवतार्य व्याचष्टे– इन्द्रियेति ॥ रागादिजयादिन्द्रियजयाख्यं फलमाद्यश्लोके । इन्द्रियजयस्य फलं द्वितीय इति ज्ञेयम् ।
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+स्वस्य विधेयं = वशीभूतम् आत्मा = मनो यस्य सः। आत्मवश्यैः स्वाधीनैः। रागद्वेषाभ्यां वियुक्तैः = रहितैः इन्द्रियैः श्रोत्रादिभिः विषयान् शब्दादीन् अनिषिद्धान् चरन् उपलभमानः प्रसादं चित्तस्य स्वच्छतां परमात्मसाक्षात्कारयोग्यताम् अधिगच्छति। रागद्वेषप्रयुक्तानि हीन्द्रियाणि दोषहेतुतां प्रपद्यन्ते। मनसि स्ववशे तु न रागद्वेषौ। तयोरभावे तु न तदधीनेन्द्रियप्रवृत्तिः। प्रारब्धवशाद्देहनिर्वाहाय विषयोपलम्भो न दोषाय भवेत्। निषिद्धाचारस्य रागाद्यधीनस्य प्राक् त्यक्ततया तत्र स्वभावत एव तन्मनो न चलतीति भावः। अतो किं व्रजेत इत्यस्योत्तरमुक्तम्। प्रसादे सति किम् ? इत्यत आह - प्रसाद इति॥
 </details>

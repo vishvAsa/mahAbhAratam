@@ -77,5 +77,29 @@ title = "09 एवमुक्त्वा हृषीकेशम्"
 
 <details><summary>Govindacharya</summary>
 
-So speaking to Hṛishīkeṣa,footnote{See note 2, p: 13 (a name of God).} Guḍākeṣafootnote{Epithetic for Arjuna meaning "the Sleepless."} the Harasser of foes, saying to Govindafootnote{Govinda: vide note 3, p. 18.} : 'I will not fight', kept silent. Strange indeed!
+So speaking to Hṛishīkeṣa,[^gov_v_2_9_1] Guḍākeṣa[^gov_v_2_9_2] the Harasser of foes, saying to Govinda[^gov_v_2_9_3] : 'I will not fight', kept silent. Strange indeed!
+
+[^gov_v_2_9_1]: See note 2, p: 13 (a name of God).
+
+[^gov_v_2_9_2]: Epithetic for Arjuna meaning "the Sleepless."
+
+[^gov_v_2_9_3]: Govinda: vide note 3, p. 18.
+
+(Arjuna said) :—'How can I slay venerable teachers, such as Bhīshma and Droṇa? The pleasures to which they are wedded, how am I better to enjoy, by taking their places? Pleasures, aye! dripping with their blood! Let it be that we prepared for war and withdrew, and that the hosts of Dhṛitarāshtra put a violent end to us; for it seems to me more honorable to be killed by those not knowing right and wrong, than an unjust victory obtained by our destroying them. So saying, and reverently and most humbly approaching the feet of Bhagavān, Arjuna appealed to him thus :—'What is decidedly the best for me,—Thy disciple and Thy-refuge-seeker—deign to tell me.' Finding Arjuna thus helpless by misplaced sentiments of friendship and sympathy; finding him mistaking a lawful kshatriya war to be unrighteous; and seeing him also suppliant, desiring to know what is Right (dharma); Bhagavān Paramapurusha thought that the infatuation under which Arjuna was labouring would not leave him unless the knowledge was imparted to him that the prosecution of a (lawful) warfare preceded by a knowledge of ātmā (soul)—but carried on without any interest in the result—, would itself constitute the means to self-realization (ātma-prāpti). And in this manner was this Science of the Soul (viz., BHAGAVAD-GĪTĀ) introduced by the All-perfect and Supreme Spirit.
+
+It is this that the verse:
+
+"Gīt was introduced to Pārtha, who refuge sought,  
+Fearing rights' wrong, by misplaced love and pity caught,"[^gov_2_9_1] declared.
+
+[^gov_2_9_1]: 5th verse, Yāmunāchārya's Gītārtha-Saṅgraha.
+
+Sañjaya continued:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Sanjaya said: “GudaakeSa (Arjuna, who conquered his sleep i.e.,indirectly – one who conquered his sense of sleep, laziness or Thamo-guNa) spoke thus to HRushiikeSa (one who is the Lord of all our senses), and said - I will not fight, and became silent.
+
+(in spite of Arjuna having a title Paramthapa - a terror to all his enemies, he is not willing to fight, thus contradicting his very own name - Paranthapa).
 </details>

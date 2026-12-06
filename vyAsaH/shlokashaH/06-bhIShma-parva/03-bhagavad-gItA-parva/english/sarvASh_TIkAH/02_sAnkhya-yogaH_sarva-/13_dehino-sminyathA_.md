@@ -35,9 +35,37 @@ title = "13 देहिनोऽस्मिन्यथा देहे"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Even as the embodied self attains in this body childhood, youth, and old age, so does it attain another body; the wise man does not get deluded at this.
+
+It may be urged that it is no doubt true that You, the Lord (Ishwara), have no birth etc., but it is well known that the individual souls have birth and death. This is being answered: Even as etc. Even as the embodied self, i.e., the individual self identified with the body, attains in this gross body various conditions like childhood which are due to that body, and not by itself, for even when a previous state comes to an end and another is attained, there is the recognition, 'I am the same person', so on the destruction of this body does the self attain another body on account of the subtle body only. But the self is not destroyed, for we observe, in one just born, the tendency to suck and so on, owing to past impressions. Therefore the wise man does not get deluded at this destruction and origination of the body, does not think that the self is dead and born.
 </details>
 
 <details><summary>Telang</summary>
 
 As, in this body, infancy and youth and old age (come) to the embodied (self), so does the acquisition of another body; a sensible man is not deceived about that The contacts of the senses, O son of Kuntî! which produce cold and heat, pleasure and pain, are not permanent, they are ever coming and going.
+</details>
+
+<details><summary>Ganguli</summary>
+
+The contacts of the senses with their (respective) objects producing (sensations of) heat and cold, pleasure and pain, are not permanent, having (as they do) a beginning and an end. Do thou.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+As are childhood, youth, and old age, in this body, to the embodied soul, so also is the attaining of another body. Calm souls are not deluded thereat.
+
+> *Note:* According to this, the continuity of the ego is no more interrupted by death than by the passing of childhood into youth and youth into old age in this body.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+As the dweller in the body experienceth in thebody childhood, youth, old age, so passeth ho onto another body; the steadfast one grieveth notthereat.(13)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+As the dweller in the body experienceth, in the body, childhood, youth and old age, so passeth he on to
+
+another body; the steadfast one grieveth not thereat. (13)
+
+**देहिनः** of the embodied; **अस्मिन्** in this; **यथा** as; **देहे** in body; **कौमारं** childhood; **यौवनं** youth; **जरा** old age; **तथा** so; **देहान्तरप्राप्तिः = देहान्तरस्य प्राप्तिः** of another body, the obetaining; **धीरः** the firm; **तत्र** there; **न** not; **मुह्यति** grieves.
 </details>

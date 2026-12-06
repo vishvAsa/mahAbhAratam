@@ -70,6 +70,18 @@ Therefore, what is said amounts to this: the Dhrti by which one maintains activi
 <details><summary>Govindacharya</summary>
 
 'That is Rājasa-Purpose, Pārtha! by which,—from motives of attachment and fruit—, Dharma, pleasures and wealth are maintained.'
+
+'That is Rājasa-Purpose or Will by which a person' who, longing for fruit, and who, on account of much attachment,—maintains, feeds or keeps alive such desires as virtue (dharma), pleasures (kāma), and wealth (artha) is the paraphrase.
+
+Dharma, Kāma and Artha[^gov_18_34_1] figuratively stand for the means by which those ambitions are achieved, viz., the powers of mind, life, and the senses.
+
+[^gov_18_34_1]: Read page 9 for explanation of Dharma &c.
+
+Fruit, aimed at, is only the fruit of these, viz: Dharma Kāma and Artha (not Moksha of Stanza 33).
+
+So, that Purpose or Will is called Rājasa, which maintains or sustains the energies of the mind, life and the senses directing themselves to the achieval of the ends, viz: Dharma, Kāma and Artha.[^gov_18_34_2]
+
+[^gov_18_34_2]: Read page 9 for explanation of Dharma &c.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -276,4 +288,9 @@ attained thru saatvika tyaaga etc. But that is not meant here. In this context a
 per the intended meaning of the words.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! That persisting perseverance (DhRuthi, firmness) is Raajasik in nature, which is after the fruits of all actions and longs for the results with excessive attachment and holds firm to Dharma, ArTha and Kaama only (to the first three PurushaarTha-s - right conduct, wealth and desires, but not for Liberation - Salvation).
 </details>

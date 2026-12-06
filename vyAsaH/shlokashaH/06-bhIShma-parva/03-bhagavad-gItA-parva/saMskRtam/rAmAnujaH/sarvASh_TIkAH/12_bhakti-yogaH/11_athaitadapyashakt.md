@@ -311,6 +311,24 @@ and ending with
 <details><summary>Govindacharya</summary>
 
 'If, even to do this—with a view to My union—thou art unable, then, mind-controlling, resign all action's fruit.'
+
+With a view to My union (mad-yoga): means adopting the Bhakti-Yoga, which demands all love being centered in Me alone. Whoso then,—the follower of this Path,—always musing on My attributes, finds himself unable to perform all works for My sake,—from which procedure God-love would be born—then let him launch on akshara-yoga, or the contemplation on soul-nature,—described in the first six Lectures,—which would (gradually) engender Para-bhakti (or God-love).
+
+The resignation or renouncal of the fruits of action, is preliminary, or the preparatory stage, to insure soul-vision.
+
+Yat-ātmavān = yata-manaskaḥ = mind-controlling in this case, the mind made willing to do works without craving for fruition).
+
+It is only to one, who is entirely cleansed of all his sins, that I become the Object of Love. It is only such a person who would converge all the strength of his intellect (buddhi) to Me (the Fullness of Love as his sole Aim.
+
+Thus, by performing actions—which in truth are forms of My Worship,—and not craving for their reward, (1) Soul-contemplation ensues ; (2) From Soul-contemplation results the obliteration of all beclouding impediments, such as ignorance (avidyā). (3) From this follows Soul-vision (Pratyag-ātma-) (sāshātkāra), or the experiencing of soul-nature as essentially relate to Me. (4) When this experience is had, Parā-bhakti (God-love+God-vision) for Me becomes a natural product.[^gov_12_11_1]
+
+[^gov_12_11_1]: Supreme Love is intense Love, resulting in God-vision (=parami bhaktim). Love has three stages; Parabhakti, Parajñāna, Parama-bhakti.
+
+It will be shown further on that 'By worshipping Him by his acts, man wins the Goal' (Gī: XVIII-46).
+
+'Relinquishing, and freed from 'my-ness', and in repose, he is made fit to become like unto Brahm' '(Gī: XVII-53).
+
+'Become Brahm-like and clear-souled, he laments not and longs not; same to all beings, he doth attain to My love supreme' (Gī: XVIII-54).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -768,4 +786,11 @@ then to Bhaktiyoga which finally leads to Moksha. So Karmayoga is a means to Bha
 This is told clearly in 18th chapter as मद्भक्ति लभते पराम्. There is ample proof for this in Vishnu  
 Dharma also तत्र चित्तं समावेष्टुं न शक्नोति भवान् यदि । तदभ्यासपरस्तस्मिन् कुरु योगं दिवानिशम् ।  
 तत्राप्यसामर्थ्यवत: क्रियायोगो महात्मन: and so on.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”If you are unable to do My service also, take refuge in My Yoga, with complete sense-control and renouncing the fruits of all actions, and You will certainly reach Me (will come to Sri-VaikunTam).
+
+(Karma-Yoga, actions done for the pleasure of Bhagavaan Sri-Krishna, will form the sprouts of Self-realization and God-realization through Bhakthi, as will be seen in the next few verses and also from the 32 Vidhya-s of Bhakti-Yoga, gleaned from various SRuthi texts – Upanishath-s, as explained a little later in this Chapter on Bhakthi-Yoga).
 </details>

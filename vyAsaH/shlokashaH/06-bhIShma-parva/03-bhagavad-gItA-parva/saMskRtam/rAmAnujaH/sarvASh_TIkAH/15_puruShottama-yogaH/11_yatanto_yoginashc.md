@@ -73,6 +73,12 @@ Thus, it has been said that the self, whether released or not, is a manifestatio
 <details><summary>Govindacharya</summary>
 
 'And the persisting Yogis perceive him who in body dwells; but if they be of mind unrefined and impotent, they perceive him not in spite of their effort.'
+
+The persistence is the effort of the Yogis in the Paths of Karma etc., undertaken after resorting to Me (to crown their efforts with success). Their culture in these Paths purify their inner nature, and with the eye of Yoga, they perceive the true nature of ātma abiding in the body (ātmani) as distinct from the body.
+
+But if their effort is destitute of confidence and trust in Me, their inner nature remains unrefined; and therefore are they impotent or of feeble mind, incapacitated for ātma-vision, and hence such do not perceive him.
+
+After affirming that both the state of liberated souls— described as the light of intelligence (jñāna-jyotiḥ), lighting up even the external luminaries, the sun, moon fire, etc. whose power, it was said, was but limited to that of removing the gloom preventing the senses from perceiving objects;—and the state of bound souls (baddh-ātma) are both of them the constituent feature of Bhagavān's manifested Kosmic glory, as in Stanzas: 'That, My supreme light' (Gī: XV-6), 'This portion of Myself—ancient—(is) the life-entity in this world of life' (Gī: XV-7); it is now declared that even the lights of those luminaries, etc., which are but matter so disposed is a part of Bhagavan's glory.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -283,4 +289,11 @@ They take refuge in Bhagavan and then put effort towards realization. www.sadgop
 असंस्कृतमनस: - Those who have not done sharanagati in Bhagavan are addressed thus. Though  
 
 they have a mind, it is as if they do not have it as it is of no use for them.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those Yogi-s who are striving hard (accepting SaraNaagathi at My Feet and practicing Karma-Yoga as appropriate to their respective Varna-AaSrama Dharma-s) will realize the Self (and the Super-Self) and will be well established in themselves. But some others, even though striving hard, will not realize the Soul (and the Super-Soul), as they are with impure (uncultivated) minds and are not equipped with pure intelligence.
+
+(All of us should be aware of the fact that this Self, bound to the physical body, meant to go through the Karma-Phalam, is but a small speck of Bhagavaan Sri-Krishna, as mentioned in Bhagavad-Gita 15-7. The process of SaraNaagathi guarantees the realization of the Supreme Lord Sriman-Narayana, at the end of this life itself, to anyone and everyone, irrespective of our family of birth, or gender or our past sins).
 </details>

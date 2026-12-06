@@ -35,9 +35,30 @@ title = "23 रूपम् महत्ते"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 O mighty-armed one, seeing Your great form consisting of many mouths and eyes, many arms, thighs and feet, and many bellies, and fearful with many tusks, the worlds are awe-struck, and so am I.
+
+Further: O mighty-armed one, etc. Seeing Your great, mighty, form all the worlds are awe-struck, extremely frightened; so also am I awe-struck. Seeing what kind of form? That form in which there are many mouths and eyes, many arms, thighs and feet, and many bellies, and fearful, distorted, that is to say, fierce, with many tusks.
 </details>
 
 <details><summary>Telang</summary>
 
 Seeing your mighty form, with many mouths and eyes, with many arms, thighs, and feet, with many stomachs, and fearful with many jaws, all people, and I likewise, are much alarmed, O you of mighty arms!
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Having seen Thy immeasurable Form—with many mouths and eyes, O mighty-armed, with many arms, thighs and feet, with many stomachs, and fearful with many tusks,—the worlds are terrified, and so am I.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Thy mighty Form, with many mouths and eyes, Long armed, with thighs and feet innumerate, Vast-bosomed, set with nany fearful teeth, The worlds see terror-struck, as also I. (23)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Thy mighty Form, with many mouths and eyes, Long-armed, with thighs and feet innumerate, Vast-bosomed, set with many fearful teeth, The worlds see terror-struck, as also I. (23)
+
+**रूपं** form; **महत्** great; **ते** Thy; **बहुवक्त्रनेत्रं = बहूनि वक्त्राणि च नेत्राणि च यस्मिन् तत्** many, mouths, and eyes, and, in which, that; **महाबाहो** O mighty-armed; **बहुबाहूरुपादम् = बहवः बाहवः च ऊरवः च पादाः च यस्मिन् तत्** many, arms, and, thighs, and, feet,
+
+and, in which, that; **बहूदरं = बहूनि उदराणि यस्मिन् तत्** many stomachs, in which, that; **बहुंदष्ट्राकरालं= बह्वीभिः दंष्ट्राभिः करालं** (with) many, with teeth, terrible; **दृष्ट्वा** having seen; **लोकाः** the worlds **प्रव्यथिताः** (are) distressed; **तथा** also; **अहं** I.
 </details>

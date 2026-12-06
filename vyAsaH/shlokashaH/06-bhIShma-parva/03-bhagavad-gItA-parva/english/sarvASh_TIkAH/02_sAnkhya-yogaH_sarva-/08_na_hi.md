@@ -35,6 +35,10 @@ title = "08 न हि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I do not indeed see that which would remove this grief of mine that is utterly drying up my senses, even if I were to attain in this world a kingdom without rivals and prosperous, and even lordship over the gods.
+
+If it be urged: You better think for yourself and do what is proper. This is being answered: I do not etc. I do not see that action which would remove this grief of mine that is utterly drying up my senses. Even if I were to attain in this world a kingdom without rivals and prosperous, and likewise attain even lordship over the gods, thus getting everything that is coveted, still I do not see the means of overcoming this grief. This is the construction.
+
+Anticipating a question, 'After speaking thus what did Arjuna do?', the text says: Sanjaya said: Having thus spoken etc. The meaning is clear.
 </details>
 
 <details><summary>Telang</summary>
@@ -46,4 +50,34 @@ For I do not perceive what is to dispel that grief which will dry up my organs a
 [^telang_2_p3_n2]: I. e. by the heat of vexation; the meaning is, 'which will cause constant vexation of spirit.'
 
 [^telang_2_p3_n3]: I. e. if the means employed are the sinful acts referred to.
+</details>
+
+<details><summary>Ganguli</summary>
+
+O, instruct me, I seek thy aid. I do not see (that) which would dispel that grief of mine blasting my very senses, even if I obtain a prosperous kingdom on earth without a foe or the very sovereignty of the gods. '" [^g6_6_26_3_n1] [^g6_6_26_3_n2] [^g6_6_26_3_n3] [^g6_6_26_3_n4]
+
+[^g6_6_26_3_n1]: The commentators betray their ingenuity by emphasizing the word ishubhis (with arrows), explaining, "how can I encounter them with arrows whom I cannot encounter with even harsh words?"
+
+[^g6_6_26_3_n2]: Arthakaman is an adjective qualifying Gurun. Some commentators particularly Sreedhara, suggest that it may, instead, qualify bhogan. The meaning, however, in that case would be far-fetched.
+
+[^g6_6_26_3_n3]: Sreedhara explains that Karpanya is compassion (for kinsmen), and dosha is the fear of sin (for destroying a race). The first compound, therefore, according to him, means,--"My nature affected by both compassion and fear of sin, etc. It is better, however, to take Karpanya itself as a dosha (taint or fault). K. T. Telang understands it in this way. Upahata, however, is affected and not contaminated.
+
+[^g6_6_26_3_n4]: What Arjuna says here is that "Even if I obtain such a kingdom on Earth, even if I obtain the very kingship of the gods, I do not yet see that will dispel that grief which will overtake me if I slay my preceptor and kinsmen." Telang's version is slightly ambiguous.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I do not see anything to remove this sorrow which blasts my senses, even were I to obtain unrivalled and flourishing dominion over the earth, and mastery over the gods.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+For I see not that it would drive away thisanguish that withers up my senses, if I shouldattain unrivalled monarchy on earth, or even thesovereignty of the Shining Ones.(8)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+For I see not that it would drive away this anguish that withers up my senses, if I should attain unrivalled monarchy on earth, or even the sovereignty of the Shining Ones. (8)
+
+**नहि** not; **प्रपश्यामि** (I) see; **मम** my; **अपनुद्यात्** may drive away; **यत्** that; **शोकम्** grief; **उच्छोषणम्** drier-up; **इंद्रियाणाम्** of my senses; **अवाप्य** having obtained; **भूमो** in the earth; **असपत्रम्** unrivalled; **राज्यं** kingdom; **सुराणाम्** of the Suras; **अपि** even; **च** and; **आधिपत्यम्** lordship.
 </details>

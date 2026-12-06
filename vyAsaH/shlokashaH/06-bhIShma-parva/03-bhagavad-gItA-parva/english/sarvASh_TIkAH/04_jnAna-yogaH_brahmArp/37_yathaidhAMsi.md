@@ -35,9 +35,39 @@ title = "37 यथैधांसि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Even as a blazing fire burns the fuel to ashes, O Arjuna, even so the fire of knowledge burns to ashes all actions.
+
+To remove the misconception (likely to arise from the previous verse) that sin, remaining as it is like the ocean, is only crossed and not destroyed, another example is being cited: Even as etc. Even as a blazing fire burns the fuel, wood, to ashes, even so the fire of Self-knowledge burns to ashes all actions—except the Prārabdha work, that is.
 </details>
 
 <details><summary>Telang</summary>
 
 As a fire well kindled, O Arguna! reduces fuel to ashes, so the fire of knowledge reduces all actions to ashes.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(4.37–38)*
+
+As a blazing fire, O Arjuna, reduceth fuel to ashes, so doth the fire of knowledge reduce all actions to ashes. For there is nothing here that is so cleansing as knowledge. One who hath attained to success by devotion finds it without effort within his own self in time.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+As blazing fire reduces wood into ashes, so, O Arjuna, does the fire of knowledge reduce all Karma to ashes.
+
+> *Note:* Excepting of course the Prârabdha, or Karma which, causing the present body, has begun to bear fruits.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+As the burning fire reduces fuel to ashes, O Arjuna, so doth the fire of wisdom reduce all actions to ashes.(37)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+As the burning fire reduces fuel to ashes, O Arjuna, so doth the fire of wisdom reduce all actions to ashes. (37)
+
+**यथा** as; **एधांसि** fuels; **समिद्धः**kindled; **अग्निः** fire; **भस्मसात्**
+
+(to) ashes; **कुरुते** makes; **अर्जुन** O Arjuna; **ज्ञानाग्निः** = **ज्ञानस्य अग्निः** of wisdom, fire; **सर्वकर्मणि = सर्वाणि कर्माणि** all actions; **भस्मसात्** (to) ashes; **कुरुते** makes; **तथा** so.
 </details>

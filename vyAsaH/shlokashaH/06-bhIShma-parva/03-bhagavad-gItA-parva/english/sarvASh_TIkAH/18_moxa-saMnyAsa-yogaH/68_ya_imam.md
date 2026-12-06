@@ -35,9 +35,32 @@ title = "68 य इमम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who will impart this profound secret to My devotees, has supreme devotion to Me, and being free from doubt comes to Me alone.
+
+The result of teaching the Gītā to My devotes who are free from the defects mentioned (above) is being stated: He who etc. He who will impart this to My devotees, has supreme devotion to Me, and being thereby free from doubt attains Me alone.
 </details>
 
 <details><summary>Telang</summary>
 
 He who, with the highest devotion to me, will proclaim this supreme mystery among my devotees, will come to me, freed from (all) doubt.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who with supreme devotion to Me will teach this deeply profound philosophy to My devotees, shall doubtless come to Me alone.
+
+> *Note:* Teach—in the faith that he is thus doing service to the Lord, the Supreme Teacher.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who shall declare this supreme secret among My devotees, having shown the highest devotion for Me, without doubt he shall come to Me[^366] (68)
+
+[^366]: " Some read “ asamsayah,” which would mean "
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who shall declare this supreme secret among My devotees, having shown the highest devotion for Me, without doubt he shall come to Me.(68)
+
+**यः** who; **इदं** this; **परमं** highest; **गुह्यं** secret; **मद्भक्तेषु = ममभक्तेषु** my, among devotees; **अभिधास्यति** shall declare; **भक्तिं** devotion; **मयि** in (for) me **परां** highest; **कृत्या** having done;. **माम्** to me; **एव** even **एष्यति** shall come; **असंशयः** doubtless..
 </details>

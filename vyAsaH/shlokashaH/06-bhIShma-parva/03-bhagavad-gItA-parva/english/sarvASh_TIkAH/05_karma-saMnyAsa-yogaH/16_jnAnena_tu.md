@@ -35,9 +35,28 @@ title = "16 ज्ञानेन तु"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But those whose ignorance has been destroyed by the knowledge of the Self—their knowledge, like the sun, manifests that highest Being.
+
+But men of knowledge do not get deluded. This is being stated: But those etc. But those whose ignorance, which makes them see that partiality, has been destroyed by the knowledge of the Self, of the Lord, their knowledge, destroying their ignorance, manifests that highest Being, manifests the nature of the infinite Lord, even as the sun destroying darkness manifests all things.
 </details>
 
 <details><summary>Telang</summary>
 
 But to those who have destroyed that ignorance by knowledge of the self, (such) knowledge, like the sun, shows forth that supreme (principle).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But whose ignorance is destroyed by the knowledge of Self,—that knowledge of theirs, like the sun, reveals the Supreme (Brahman).
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Verily, in whom unwisdom is destroyed by the wisdom of the SELF, in them wisdom, shining as the sun, reveals the Supreme.(16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Verily, in whom hom unwisdom is destroyed by the wisdom of the SELF, in them wisdom, shining as the sun, reveals the Supreme. (16)
+
+**ज्ञानेन** by wisdom; **तु** indeed; **तत्** that; **अज्ञानं** ignorance; **येषाम्** of whom; **नाशितम्** (is) destroyed; **आत्मनः** of the Self; **तेषाम्** of them; **आदित्यवत्** sunlike; **ज्ञानं** wisdom; **प्रकाशयति** shines forth; **तत्परं** that highest.
 </details>

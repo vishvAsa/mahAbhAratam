@@ -70,4 +70,15 @@ He elucidates the same:
 <details><summary>Govindacharya</summary>
 
 'If by embracing egotism, thou resolvest: 'I will not fight,' that resolve of thine shall be vain; (for) nature will impel thee.'
+
+Egotism (ahaṇkāra) = The notion of self-ness or freedom in deciding for oneself what is good and what is bad.
+
+If by assuming this independence, thou shouldst determine to thyself: 'I will not fight', in disregard of My Mandate (to the contrary), thy independent resolve shall prove to be a failure, inasmuch as thy nature (prakṛiti) will compel thee to the combat; for thy nature will govern thee usurping My place, because thou ownest Me not.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Out of your arrogance (self-deceipt), if you (Arjuna) think that you will not fight, your decision is futile, short-lived, will change and the Kshathriya Dharma inherent to you, will force you to fight, against your own will.
+
+(If Arjuna does not have the simple common sense to listen to Bhagavaan Sri-Krishna, then, a non-sentient PrakRuthi – his own Kshathriya nature, will force him to do what he did not want to do, very much against his own will and there is no way out).
 </details>

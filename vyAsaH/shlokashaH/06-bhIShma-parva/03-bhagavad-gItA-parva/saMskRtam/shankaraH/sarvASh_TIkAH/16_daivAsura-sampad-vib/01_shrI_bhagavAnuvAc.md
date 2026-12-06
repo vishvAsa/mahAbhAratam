@@ -367,7 +367,21 @@ Further,
 
 <details><summary>Mahadeva Sastri</summary>
 
-Fearlessnessfootnote{Devout observance of scriptural precepts without doubting.—A.}, purity of heart, steadfastness in knowledge and Yoga; alms-giving, self-restraint and worship, study of one's own (scriptures), austerity, uprightness;
+Fearlessness[^ms_16_1_v_1], purity of heart, steadfastness in knowledge and Yoga; alms-giving, self-restraint and worship, study of one's own (scriptures), austerity, uprightness;
+
+[^ms_16_1_v_1]: Devout observance of scriptural precepts without doubting.—A.
+
+In the ninth discourse were indicated three kinds of nature (prakṛiti) belonging to sentient beings, namely, the nature of the Gods, that of the Asuras, and that of the Ràkshasas. The sixteenth discourse proceeds to describe them at length. Of these the nature of the Gods (Daivî Prakṛiti) leads to liberation from saṃsàra, and those of the Asuras and the Râkshasas lead to bondage. Accordingly the nature of the Gods will be described with a view to its acceptance, and the other two with a view to their rejection.[^ms_16_1_1]
+
+[^ms_16_1_1]: These are respectively the Sàttvic, Râjasic, and Támasic natures, manifested in men according to the karma of their previous births. They are the tendencies (vâsanàs) showing themselves out in actions and spoken of in XV. 2 as the secondary roots of saṃsàra.—A.
+
+The Blessed Lord said :
+
+Purity of heart: purity of the antaḥ-karaṇa (sattva), i.e., abandonment of deception, dissimulation, falsehood and the like, in all transactions; that is to say, transacting business in perfect honesty. Knowledge consists in understanding the nature of things, such as the Self, as taught in the Scripture (śástra) and by the Teacher (Áchârya). Yoga consists in making what has been thus learnt an object of one's own direct perception, by concentration (one-pointedness) through the subjugation of the senses. This—viz., fearlessness, purity of heart, and steadfastness in knowledge and Yoga—forms the Daiví or Sàttvic nature by pre-eminence. Whatever attributes among those (mentioned in xvi. 1—3) can possibly pertain to the disciples treading a particular path, [^ms_16_1_2] they constitute the Sâttvic nature of the disciples in that particular path. Alms-giving: distributing food and the like as far as lies in one's power. Self-control: the subjugation of external senses; that of the antah-karana (internal sense, manas) being mentioned in the next verse. Worship: including the fire-worship (agnihotra) and the like enjoined in the sruti, as also the worship of the Gods (Deva-yajña) and the like enjoined in the smṛiti. Study, etc: study of the Rig-Veda and the like with a view to some unseen results (adrishta). Austerity: bodily mortification and other penances, which will be mentioned in the sequel. Uprightness: this should be a constant attitude.
+
+[^ms_16_1_2]: Karma-Yoga or Jñána-Yoga. The first three of the attributes mentioned here can be found in Jñâna-Yogins only, the rest being common to Jñâna-Yogins and Karma-Yogins. The latter, though wanting in the first three attributes, are nevertheless classed among Sàttvic men.
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -406,4 +420,9 @@ Fearlessnessfootnote{Devout observance of scriptural precepts without doubting.�
 आत्मानात्मयाथाऽऽत्म्या-लोचनं तपः ।  
 सर्वदा ऋजुत्वम् आर्जवम् ।  
 अहिंसाऽऽदिरपि दैवी संपदित्याह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+इष्टानिष्टवियोगसंयोगहेतुदर्शनजन्यं यद्दुःखभयं तद्राहित्यमभयम्, यद्वा शास्त्रोपदिष्टेऽर्थे संदेहं विनानुष्ठाननिष्ठत्वमभयम् । सत्त्वस्यान्तःकरणस्य सम्यक्शुद्धिर्निर्मलता सत्त्वसंशुद्धिः । शुद्धेः सम्यक्त्वं नाम भगवत्तत्त्वस्फूर्तियोग्यत्वम् । शास्त्राचार्योपदेशाभ्यामात्मतत्त्वावगतिर्ज्ञानम्, अवगतस्यार्थस्य चित्तैकाग्रतया स्वानुभवारूढत्वापादनं योगः, ज्ञानयोगयोर्व्यवस्थितिः सदा तन्निष्ठतेत्यर्थः । यथाधिकारं स्वद्रव्यस्य पात्रे प्रतिपादनं दानम् । बाह्येन्द्रियसंयमो दमः । श्रौतोऽग्निहोत्रदर्शपूर्णमासादिः स्मार्तश्च देवयज्ञः पितृयज्ञो भूतयज्ञो मनुष्ययज्ञ इति चतुर्विधो यज्ञो यज्ञः, ब्रह्मयज्ञस्य स्वाध्यायपदेन पृथगुक्तेः । स्वाध्यायो ब्रह्मयज्ञोऽदृष्टार्थमृग्वेदाद्यध्ययनरूपः । उत्तराध्याये वक्ष्यमाणं शारीरादिभेदेन त्रिविधं तपः । आर्जवम् अवक्रत्वम्, मनोवाक्कायवृत्तीनामेकरूप्यमिति यावत् ।
 </details>

@@ -35,9 +35,54 @@ title = "01 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said : To you who are not cavilling, I shall teach this most secret knowledge in particular, coupled with realization, knowing which you will be freed from evil.
+
+In the eighth (chapter) it has been established that the Lord is attained by pure devotion. Now in the ninth His most wonderful glory is being delineated.
+
+Having first taught in the seventh and eighth chapters that His own supreme divine Essence is easily attained through devotion alone and by no other means, now in order to expound His incomprehensible glory and the extraordinary power of devotion, the Blessed Lord said: To you etc. That by which (the Lord) is well comprehended is Vijnāna, i.e., meditation. To you who are not cavilling, that is, who do not find fault with Me, the infinitely merciful one, thinking that I am repeatedly teaching My own greatness, verily I shall teach this knowledge in particular about the Lord, coupled with realization. The words, ‘in particular’, indicate speciality. This is being explained: Most secret etc. Knowledge about religion is a secret. A greater secret is knowledge about the (individual) self, which is different from the body, etc. Knowledge about the supreme Self, being a much greater mystery than even that, is the most secret knowledge: knowing which (knowledge) you will be freed, liberated this moment, from evil, from this mundane existence.
 </details>
 
 <details><summary>Telang</summary>
 
 Now I will speak to you, who are not given to carping, of that most mysterious knowledge, accompanied by experience, by knowing which you will be released from evil. It is the chief among the sciences, the chief among the mysteries.
+</details>
+
+<details><summary>Ganguli</summary>
+
+"The Holy One said, 'Now I will tell thee that art without envy that most mysterious knowledge along with experience, knowing which thou wilt be freed from evil.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: To thee, who dost not carp, verily shall I now declare this, the most profound knowledge, united with realisation, having known which, thou shalt be free from evil (Samsâra).
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(9.1–2)*
+
+Krishna. Now will I open unto thee- whose heart  
+Rejects not- that last lore, deepest-concealed,  
+That farthest secret of My Heavens and Earths,  
+Which but to know shall set thee free from ills,-  
+A royal lore! a Kingly mystery!  
+Yea! for the soul such light as purgeth it  
+From every sin; a light of holiness  
+With inmost splendour shining; plain to see;  
+Easy to walk by, inexhaustible!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+To thee, the uncarping, verily shall I declare this profoundest Secret, wisdom with knowledge combined, which, having known, thou shalt be freed from evil.(1)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+To thee, the uncarping, verily shall I declare this profoundest Secret, wisdom with knowledge combined, which, having known, thou shalt be freed from evil. (1)
+
+**इदं** this; **तु** indeed; **ते** of (to) thee; **गुह्यतमं** most secret; **प्रवक्ष्यामि** (I) will declare; **अनसूयवे** (to) the uncarping; **ज्ञानं** wisdom; **विज्ञानसहितं= विज्ञानेन सहितं** with knowledge, together; **यत्** which; **ज्ञात्वा** having known; **मोक्ष्यसे** (thou) shalt be freed; **अशुभात्** from sin.
 </details>

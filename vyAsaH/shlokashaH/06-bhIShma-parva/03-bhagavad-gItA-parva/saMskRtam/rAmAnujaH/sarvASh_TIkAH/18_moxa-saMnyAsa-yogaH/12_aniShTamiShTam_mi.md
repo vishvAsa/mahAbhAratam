@@ -120,6 +120,30 @@ Sri Krsna now explains the manner of realising that one is non-agent, by attribu
 <details><summary>Govindacharya</summary>
 
 ‘Three-fold is the fruit of work: good, evil, and mixed, which befals, after death, to the non-renouncers, but never to the renouncers.'
+
+Evil (or undesirable) fruit is hades (naraka) etc. Good (or desirable) fruit is heaven (svarga) etc. Mixed is that which is related to evil, such as sons, cattle, food etc. These fruits befal to him only, after death, who does not renounce (=a-tyāgī) viz., the three kinds of renouncement, (1) of fruit, (2) of attachment, and (3) of authorship (or agentship).
+
+Pretya = (Lit): After death. It means, subsequent to the performance of an act:[^gov_18_12_1]
+
+[^gov_18_12_1]: Rāmānuja comments thus on the word 'pretya' keeping in view that there are some fruits like getting a son etc., which a man reaps, as a result of his work, before death.
+
+Never do such fruits, evil etc., inimical to Moksha, fall to the lot of renouncers (=sannyāsinām) of authorship etc.
+
+The gist is this :—No doubt, Agnihotra etc., are nitya-acts ; i. e., obligatory acts for one, by the fact of his birth (in a certain varṇa, in a certain society, nation, country etc)., and for one who has in view the achieving of fruits therefor (kāmya). How the same one act (i. e., Agnihotra etc)., finds a different application in each case (in the case of fruit-seeker, giving fruit, and in the case of Moksha-seeker not giving fruit) finds justification by the canons of 'Variety of Application.'[^gov_18_12_2] Its application or employment in the case of Moksha, is seen in such Texts as :
+
+[^gov_18_12_2]: This is called the 'viniyoga-pṛithaktva-nyāya' (vide: Pūrva Mīmāṁsa: Su: IV-3-3-5. And Śrī Bhāshya (Telugu: Edn: p: 724).
+
+'By study of the Vedas, by Yajñas, by Dānas, by Tapas, observance of fasts, do the Brāhmaṇas try to know Him.'[^gov_18_12_3] Hence sannyāsa that the Śāstras proclaim is no other than tyāga, both meaning renunciation of agentship etc., while acts are being necessarily performed. Renunciation doth not therefore mean the total abandonment of acts themselves (in other words entire cessation from work).[^gov_18_12_4]
+
+[^gov_18_12_3]: Bṛ: Up°: VI-4-22. etc., this implying, as Vedāntāchārya explains that works lead to contemplation and by contemplation, God is known, so that works indirectly help to God being known. Hence works are necessary.
+
+[^gov_18_12_4]: The argument started by the Lord in Stanza 2 ante,—is thus closed by his verdict that Tyāga and Sannyāsa are identical. cf VI 1 sadhana
+
+Now, the manner how one may disown for himself authorship of his acts by assigning authorship to Bhagavān, Purushottama, the Inner Guide, is pointed out. From this kind of reflection, it is a necessary corollary that all self-ness (or personality = mamatā), as regards a work having been performed by him or as regards fruit thereof, is completely resigned. For the case would stand to him thus: 'Verily it is Parama-purusha, that is the Motor of all acts,—which He performs by His own (instrument) jīvātma (soul), by His own (sub-instrument of) body and members of it and the Prāṇas (therein),—to subserve His own Purposes of Pleasure.[^gov_18_12_5] Hence even the gratification, such as getting one's appetite appeased, and all work which such nature's demands necessitates, all belong to Him (not me).'[^gov_18_12_6]
+
+[^gov_18_12_5]: Pleasure etc., (līlādi is a lect: vari:) Then the Purpose is Pleasure as well as the salvation of creatures; says Vedāntāchār a (vide Tāt: Chand).
+
+[^gov_18_12_6]: This is 'directing the Intention to God alone.' P: 244: Thomas ā Kempis's Imitation of Christ.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -745,4 +769,13 @@ that way. Some karmas such as agnihotra are also ordained to be performed lifelo
 Page 33 of 83 [[P34]] becomes adhikaara. The fact that one is alive means he becomes adhikaari to perform agnihotra. That is said to be jeevanaadhikaara. To live, one has to consume food, food has to be bhagavatprasaada and that needs sandhya and others. So, one has to perform them as daily duties.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The fruits of all actions are of three types – undesirable, desirable and mixed. For those who have not renounced (Saaththvika-thyaaga) the results, they accrue after performing the karma (this can also mean, after death, in the future lives), but will not accrue for those who renounced the fruits of all actions performed.
+
+(we celebrate a child’s birth, mourn a death and have lot of mixed feelings)
+
+(the teachings from BRuhadhaaraNyaka-Upanishat are useful to understand the nishkaama-karma, as stated in 4-4-22 that the learned desire to know that Supreme Lord Sriman-Narayana, through the study of the Vedha-s, by sacrifices, by giving to charity and by austerities along with fastings: “ … तम् एतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसा … “).
 </details>

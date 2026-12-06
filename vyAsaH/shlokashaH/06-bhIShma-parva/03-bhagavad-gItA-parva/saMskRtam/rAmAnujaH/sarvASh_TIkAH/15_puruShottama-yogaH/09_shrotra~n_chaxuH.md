@@ -25,6 +25,8 @@ Presiding over these sense-organs, of which the mind is the sixth, the lord of t
 <details><summary>Govindacharya</summary>
 
 'Presiding over hearing, sight, touch, taste and smell, and manas, it (soul) enjoys sense-objects.'
+
+Ruling these senses in such manner as they are fitted to function, the soul enjoys their appropriate objects, viz., sound etc.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -123,4 +125,9 @@ bhashya as स्वस्वविषयवृत्त्यनुगुणा
 www.sadgopan.org Page 24 of 52 [[P25]] become causes of bondage. In the same way they can also be used to get released from the bondage. The sense organs connect with objects and cause experience through the mind. In
 
 order to stress this point, bhashya says अधिष्ठाय मनश्च
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The Soul presides over the five Senses of Jnaana – Ears (to hear), Eyes (to see), Skin (to feel the touch), Tongue (to taste) and the Nose (to smell), and also the sixth one, the Mind. With these Senses, the Soul enjoys (experiences) the sense-objects.
 </details>

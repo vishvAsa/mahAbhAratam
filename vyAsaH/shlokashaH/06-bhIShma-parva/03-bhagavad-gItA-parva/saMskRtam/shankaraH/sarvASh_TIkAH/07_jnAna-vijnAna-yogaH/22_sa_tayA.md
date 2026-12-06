@@ -150,6 +150,12 @@ And labhate, he gets; tan hi, those very; kaman, desired results; tatah, there-f
 <details><summary>Mahadeva Sastri</summary>
 
 Possessed of that faith he engages in the worship of that (form); thence he obtains his desires, these being indeed ordained by Me.
+
+Possessed of that faith ordained by Me, he engages in the worship of that form of God. From the God worshipped in this form he obtains the objects of his desire as ordained by Me, the Supreme Lord, the Omniscient, as I alone know the precise relation between actions and their fruits. Because their desires are all ordained by the Lord Himself, therefore the devotees are sure to obtain them.
+
+Another interpretation is also given which would make the last part of the verse mean that desires are beneficial. But desires can be beneficial only in a secondary sense; for, strictly speaking, they are beneficial to nobody.
+
+Because they are unwise and full of desires and resort to the means of attaining finite results, therefore,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -183,4 +189,15 @@ Possessed of that faith he engages in the worship of that (form); thence he obta
 ऽएको बहूनां यो विदधाति कामान्ऽ इत्यादि-श्रुतेः ।  
 सर्वासां देवतानां त्वत्-तनुत्वात् तद् आराधनस्यापि त्वद्-आराधनत्वात्तवैव  
 सर्व-कर्माध्यक्षत्वेन सर्वेषां फल-दातृत्वाच् च साक्षात्त्वद्-भक्तानाम् अन्य-देवता-भक्तानां च को विशेष इति तत्राह —
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+स कामी तया श्रद्धया मया स्थिरीकृतया युक्तः सन् तस्यास्तस्या देवतातन्वाः, राधनम् आराधनम् ईहते चेष्टते निर्वर्तयतीत्यर्थः । पूर्वश्लोके यां यामिति यच्छब्देननिर्दिष्टाया उत्तरश्लोके तस्या इति तच्छब्देन प्रतिनिधिर्नदेशो देवतातन्वा बोध्यः । च किञ्च स देवताविशेषभक्तस्तत्तत्कामी, मयैव सर्वज्ञेन परमेश्वरेण कर्मफलविभागज्ञाननिपुणेन तत्तद्देवताया अधिष्ठात्रा विहितान् निर्मितान् दत्तान् तान् कामान् यत्फलार्थितया प्रवृत्तस्तानि फलानि, ततस्तस्या आराधिताया देवतातन्वाः सकाशाद् लभते प्राप्नोति । हि यस्मात् तानि फलानि मयैव विहितानि अतस्तानि अवश्यं लभते इत्यर्थः । ऽहितान् इति पदच्छेदे हितत्वं कामानाम् उपचरितं कल्प्यम् । न हि कामा हिताः कस्यचिद्ऽ इति भाष्यम् । ऽफलमतस्तदुपपत्तेःऽ इतिब्रह्मसूत्रे च स्पष्टमिदम् ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+स तयेति । सः देवताभक्तः कामी तया मद्दत्तया श्रद्धया स्थिरया भक्त्या युक्तः सन् संयुक्तः सन् तस्याः देवतायाः आराधनं पूजनं ईहते करोति उपसर्गरहितः सन् आराधयति चेत्यपरं ततः देवतायाः सकाशात् कामान् ईप्सितमनोरथान् लभते प्राप्नोति । कथंभूतान् कामान् । मयैव सर्वज्ञेन सर्वकर्मफलदायिना तत्तद्देवतांतर्यामिणा विहितान् तत्तत्फलविपाकसमये निर्मितान् । पुनः कथंभूतान् कामान् । हितान् मनःप्रियानित्यर्थः ।  
+अव्यक्तमिति । अल्पबुद्धयः अल्पा विवेकशून्या बुद्धिर्येषां
 </details>

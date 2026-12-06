@@ -124,6 +124,12 @@ Sri Krsna now teaches how action is induced. For this he differentiates actions 
 <details><summary>Govindacharya</summary>
 
 'He who is exempt from 'self-ness,' whose mind is not tainted,—even though he kill those beings, he killeth not, nor is he fettered.'
+
+Self-ness (=ahaṅkṛiti=ahaṅkāra)=Egoity,=that function of the mind which attaches to one's own self the notion of 'I do the act' (aham karomi) arising out of self-love. This idea is absent in him who is sufficiently enlightened to refer all agentship to Paramapurusha.
+
+Whose mind is not tainted='Since I am no (independent) agent, the fruit resulting from the act, doth not concern me. The act itself is not mine.' Whose enlightenment is of this sort, his mind is said to be untainted. The inference is that though he kill all these people (lokān)—i. e., not merely Bhīshma etc., in the conflict, he killeth not. Hence by the act called war, he is not fettered i. e., he does not commit himself in a manner so as to be a party to share in the good or the evil fruit consequent on such an act.
+
+That this (higher) reflection of one's not being (independently) actor, arises from the prevalence of Satva-guṇa, that Satvam is therefore worthy of acquisition (or culture), and that differences in acts result from the Guṇas, are now explained at length in order to demonstrate wherein inducement or incentive to act lies.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -428,4 +434,11 @@ shastra. But himsa in yajna is allowed and said to be not himsa. Similarly yuddh
 dharmayuddha here and so is not प्रतिषिद्ध is the bhaava.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That person who is liberated from the false notion that “ I am the doer “, and whose understanding is not clouded (not tainted by the notion that I am the doer and the fruits are also mine), does not kill anyone, even though a person is killing all these people (in a fair battle) and is not bound (by the karma-phalam for doing all material activities).
+
+(Bhagavaan Sri-Krishna said King Janaka is the perfect Karma-Yogi)
 </details>

@@ -34,10 +34,31 @@ title = "23 शक्नोतीहैव यः"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-He who is able to withstand the urge arising from passion and anger in this very life, before the fall of the body, is poised and a happy man.footnote{The second construction given by the commentary is adopted in this version of the text.}
+He who is able to withstand the urge arising from passion and anger in this very life, before the fall of the body, is poised and a happy man.[^sr1]
+
+[^sr1]: The second construction given by the commentary is adopted in this version of the text.
+
+As Liberation is the highest aim of man, and as the urge of desire and anger is its great enemy, it is only the man who is able to withstand it that attains Liberation. This is being said : He who etc. He who is able to withstand, to control, even here, i.e., even when it bubbles up, the urge arising from passion and anger, characterized by the agitation of the mind, the eyes, etc., and that also not for a moment, but till the fall of the body, i.e., till death, such a person alone is poised, concentrated, and happy, and none else. Or it may mean : Just as one bereft of life is able to withstand the urge of passion or anger, though (the body is) embraced by wailing young women or burnt by the sons and others after death, even so he who before death, i.e., even while living, is able to withstand that urge, is alone poised and a happy man. As has been said by Vashishtha : "The body, after life has departed from it, does not feel pleasure or pain. If it behaves like that when there is life in it, then it can contribute to Liberation."
 </details>
 
 <details><summary>Telang</summary>
 
 He who even in this world, before his release from the body, is able to bear the agitations produced from desire and wrath, is a devoted man, he is a happy man.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who can withstand in this world, before the liberation from the body, the impulse arising from lust and anger, he is steadfast (in Yoga), he is a happy man.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who is able to endure here on earth, ere he be liberated from the body, the force born from desire and passion, he is harmonised, he is a happy man.(23)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who is able to endure here on earth, ere he be liberated from the body, the force born from desire and passion, he is harmonised, he is a happy man.(23)
+
+**शक्नोति** is able to; **इह** here; **एव** even;**यः** who; **सोढुं** to bear; **प्राक्** before; **शरीरविमोक्षणात्=शरीरात् विमोक्षणात्** from the body, (from) liberation; **कामक्रोधोद्भवं=कामात् च क्रोधात् न उद्भवः यस्य तं** from desire, and, from anger, and, birth, whose, it; **वेगं** force; **सः** he; **युक्तः** united; **सः** he; **सुखी** happy; **नरः** man.
 </details>

@@ -90,7 +90,23 @@ Know this, which is born of the Guna called Rajas, as the natural enemy of Jnana
 
 <details><summary>Govindacharya</summary>
 
-'Lust (kāma) it is,—hate (krodha) it is—, which is begotton of rajo-guṇa.footnote{See note 1, p. 67.} This foe, here (on earth), know, is all-consuming, all-polluting.'footnote{Read II-62 to 64.}
+'Lust (kāma) it is,—hate (krodha) it is—, which is begotton of rajo-guṇa.[^gov_v_3_37_1] This foe, here (on earth), know, is all-consuming, all-polluting.'[^gov_v_3_37_2]
+
+[^gov_v_3_37_1]: See note 1, p. 67.
+
+[^gov_v_3_37_2]: Read II-62 to 64.
+
+What obstructs a person in his pursuit of Jñāna-Yoga is this lust, this appetite or longing for sense-objects, such as sound etc., sharpened all the more by past habits; because the person is attached to matter, the guṇas[^gov_3_37_1] of which, rising and falling, constantly influence all beings.
+
+[^gov_3_37_1]: See note 1, p. 67.
+
+This lust is a most devouring (or exacting) foe, and inveigles him into its province of sense-pleasures.
+
+This self-same lust, when hampered in its course, turns into hate (or wrath)—the most sinful—displayed against those who come in the way (of gratification), and resulting in the perpetration of violent acts against (such) creatures.
+
+Know this lust is begotten of rajo-guṇa,[^gov_3_37_2] and it is the adversary, hostile to Jñāna-Yoga.
+
+[^gov_3_37_2]: See note 1, p. 67.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -251,4 +267,11 @@ in Srimadramayana – क्रुद्धो हन्याद्गुरू
 – these are the causes and that which is their effect is told here as रजोगुणसमुद्भवं सहजम्.  
 ज्ञानयोगविरोधिनं वैरिणं – The mula sloka has विद्धि एनम् इह वैरिणम् – the word इह is addressing  
 Jnanayoga which is filled with difficulties and so Bhashya is ज्ञानयोगविरोधिनं वैरिणम्.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “It is a person’s desires and anger, born out of the Rajo-guNa (the mode of passion, which is dominating) that forces a person to commit the sins of indulging in sense-gratification. Let everyone know that Rajo-guNa will engulf all people and they all should know that Rajo-GuNa is their formidable enemy.
+
+(Desire is similar to blindness and anger is similar to craziness and a combination of both desire and anger is certainly an unimaginable Hell for a spiritual aspirant. One who cannot control one’s desires and anger cannot make progress in Spiritual life).
 </details>

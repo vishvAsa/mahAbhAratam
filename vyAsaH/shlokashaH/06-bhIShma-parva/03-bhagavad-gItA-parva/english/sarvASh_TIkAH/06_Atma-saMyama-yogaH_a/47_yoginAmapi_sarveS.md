@@ -35,6 +35,10 @@ title = "47 योगिनामपि सर्वेषाम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of all Yogis even, he who, possessed of faith, worships Me with his mind absorbed in Me, is in My opinion the greatest.
+
+Even among Yogis who are devoted to Yama, Niyama, etc. (i.e., self-control and other steps to Yoga), My devotee is superior. This is being stated: Of all Yogis, etc. He who, possessed of faith worships Me, the supreme Lord, Vāsudeva, with his inner self or mind absorbed in Me, is in My opinion, the greatest of those devoted to Yoga. Therefore be My devotee—is the purport.
+
+He who taught the Yoga of the Self to the greatest of the devotees (Arjuna), I worship that Mādhava, the embodiment of supreme Bliss—the treasure of the devotees.
 </details>
 
 <details><summary>Telang</summary>
@@ -46,4 +50,34 @@ And even among all devotees, he who, being full of faith, worships me, with his 
 [^telang_6_p5_n2]: I. e. final emancipation.
 
 [^telang_6_p5_n3]: 'As Arguna himself,' says Madhusûdana, 'receives instruction in knowledge, though he comes to the battle-field without any such object; hence it was said before, "nothing is here abortive."' See p. 47.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Even amongst all the devotees, he who, full of faith and with inner self resting on me, worshippeth me, is regarded by me to be the most devout." [^g6_6_30_5_n1]
+
+[^g6_6_30_5_n1]: The Divine-Word i.e., the Vedas. So great is the efficacy of devotion that one merely enquiring of it transcends him who conforms to the rites of the Vedas.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And of all Yogis, he who with the inner self merged in Me, with Shraddhâ devotes himself to Me, is considered by Me the most steadfast.
+
+> *Note:* Of all Yogis &c.:—of all Yogis he who devotes himself to the All-pervading Infinite, is superior to those who devote themselves to the lesser ideals, or gods, such as Vasu, Rudra, Aditya, etc.
+
+*The end of the sixth chapter, designated The Way of Meditation.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And among all Yogîs, he who, full of faith, with the inner SELF abiding in Me, adoreth Me, he is considered by Me to be the most completely harmonised. (47)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And among all Yogîs, he who, full of faith, with the inner SELF abiding in Me, adoreth Me, he is considered by Me to be the most completely harmonised.(47)
+
+**योगिनाम्** of yogîs; **सर्वेषां** of all; **मद्गतेन=मां गतेन** in me, gone; **अंतरात्मना** with inner self; **श्रद्धावान्** faith-filled; **भजते** worships; **यः** who; **मां** me; **सः** he; **मे** by me; **युक्ततमः** most-harmonised; **मतः** is thought.
+
+**
 </details>

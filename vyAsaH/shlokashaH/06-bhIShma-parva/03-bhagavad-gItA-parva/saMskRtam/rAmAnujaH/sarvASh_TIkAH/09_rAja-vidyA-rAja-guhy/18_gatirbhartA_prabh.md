@@ -169,6 +169,24 @@ The imperishable seed is that exhaustless cause everywhere. I alone am that.
 <details><summary>Govindacharya</summary>
 
 ‘(I am) the Way, the Prop (or Spouse), the Master, the Witness, the Abode, the Refuge, the Friend; the Seat of evolution and dissolution, the Deposit, and the Imperishable Seed.’
+
+Gatiḥ = That which is reached, or the several regions (of bliss) reached; the Way; the Goal.
+
+Bhartā = He who Supports, the Prop or the Stay (like the husband of the house); Or the Sustainer (like Gravitation).
+
+Prabhuḥ = The Master = the Ruler the Sovereign.
+
+Sākshi = The Witness or immediate Seer.
+
+Nivāsaḥ = The Abode or the Place where all things dwell.
+
+Śaraṇam = The Refuge, or The Intelligent Being, to Whom souls may resort, for fulfilment of hopes and avoidance of evils.
+
+Suhṛit = Friend, or Who wishes all well. Prabhava-pralaya-sthānam = The Seat, I am, of whatever comes into being, in whatever dissolves, and wherever these may happen.
+
+Nidhānam, That in which is deposited = the things that are born and disappear. Myself are they.
+
+Avyayam bījam = The Imperishable Seed, the Exhaustless Cause, wherever found.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -508,4 +526,11 @@ is in the sense of protector as per शरणं गृहरक्षित्�
 एव – निधानम् means whatever is created and whatever gets merged – उत्पाद्य, उपसंहार्य.  
 
 Page 42 of 88 [[P43]] Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I am (Bhagavaan Sri-Krishna) the ultimate goal to be attained, the supporter, the Supreme Lord, the witness (for all actions), the final abode, the Only refuge (for all the helpless who want to Surrender) and the best friend (well-wisher of all). I will Create (everything starts from Bhagavaan Sri-Krishna), Dissolve and Preserve all entities (that are created, maintained and destroyed) and I am the imperishable Seed (responsible for the creation of all beings in all the 14 worlds of this Brahmaanda and in all the other Millions of worlds in Millions of other Brahmaanda-s).
+
+(The Supreme Lord Sriman-Narayana is the SRushti, SThithi and Laya KaaraNa – He becomes Brahma, He becomes Vishnu and He becomes Rudhra, and the multitudes of gods headed by Indhra, as the Narayana-Upanishat says: “aTha Purusho ha vai NaaraayaNo'-kaamayatha prajaa: sRujeyethi – NaaraayaNaath praaNo jaayathe - mana: sarvendhriyaaNi cha – kham-vaayur-jyothiraapa: pRuThivi viSvasya DhaariNii - NaaraayaNaath Brahmaa jaayathe – NaaraayaNaath Rudhro jaayathe – NaaraayaNaath Indhro jaayathe - NaaraayaNaath Prajaapathaya: prajaayanthe – NaaraayaNaath dhvaadhaSa-Aadhithyaa Rudhraa Vasava: sarvaaNi cha Chandhaamsi – NaaraayaNaath-eva samuthpadhyanthe – NaaraayaNaath pravarthanthe - NaaraayaNe praliiyanthe - ya evam vedha - ithy-Upanisath)
 </details>

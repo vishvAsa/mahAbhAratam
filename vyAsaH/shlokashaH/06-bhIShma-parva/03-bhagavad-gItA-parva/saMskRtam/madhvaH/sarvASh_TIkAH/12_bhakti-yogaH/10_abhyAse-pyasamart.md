@@ -16,3 +16,13 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 
 If thou art not able constantly to practise even, be it thy chief thing (aim) to do duties towards Me; even (by doing duties for My sake) thou shalt obtain the reward (lit. what is sought after).
 </details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+अभ्यासेऽप्यसमर्थोऽसि मत्कर्मपरमो भव इत्यत्र मत्कर्म मम पूजादिकर्म ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु–** अभ्यासे शास्त्रश्रवणमननावृत्तौ अप्य-समर्थोऽसि चेन् मत्कर्मपरमः मत्पूजात्मकानि कर्माणि परमाणि उत्तमानि यस्य सः भव । मत्प्रीत्युद्देश्यककर्मानुष्ठानतत्परो भव । ततः किं सिद्ध्येद् इत्यत उच्यते– मदर्थमिति ॥ कर्माणि कुर्वन्नपि सिद्धिम् ‘कर्मणा ज्ञानमातनोति’, ‘ज्ञानेनामृतीभवति’ इति शास्त्राज् ज्ञानं मोक्षं वा ॥ १० ॥
+</details>

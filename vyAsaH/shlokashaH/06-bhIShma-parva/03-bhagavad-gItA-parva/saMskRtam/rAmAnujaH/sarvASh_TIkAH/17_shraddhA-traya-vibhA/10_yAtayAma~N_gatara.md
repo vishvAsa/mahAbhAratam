@@ -275,7 +275,15 @@ Hence, those persons who care for their own welfare by the growth of Sattva, sho
 
 <details><summary>Govindacharya</summary>
 
-'Dear to Tāmasa-men is food which is stale, changed, stinking, and putrid; refuse and foul.'footnote{Vide: Yoga-tatvopanishat: "Yoga-vighna-karmāhāraṁ varjayed yogavittamaḥ, lavaṇaṁ sarṣhapaṁ ch-āmlaṁ ushṇaṁ rūkshaṁ cha etc."}
+'Dear to Tāmasa-men is food which is stale, changed, stinking, and putrid; refuse and foul.'[^gov_v_17_10_1]
+
+[^gov_v_17_10_1]: Vide: Yoga-tatvopanishat: "Yoga-vighna-karmāhāraṁ varjayed yogavittamaḥ, lavaṇaṁ sarṣhapaṁ ch-āmlaṁ ushṇaṁ rūkshaṁ cha etc."
+
+Yātayāmam = Stale or very old (kept over-night, or literally old by a yāma or three hours). Gata-rasam = changed or that which has lost its (original) natural taste. Pūti = Stinking or that which emits a strong offensive smell. Paryushitam = Putrid or corrupted into a different taste by long standing. Ucchishtam = Refuse or leavings after food has been eaten by others except Gurus (= spiritual teachers, and other privileged (holy) persons. Amedhyam = Foul, or that which is to be considered impure by not having been consecrated at a Yajña.
+
+Such foods are dear to those who are Tamas-full.
+
+Bhojana = Food, because it is that which is eaten (bhujyate). Tamas-food eaten breeds still Tamas. Hence those who have a care for themselves, ought to serve themselves with Satva-food, to promote Satva.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -652,4 +660,9 @@ bhashya यथा
 be taken from sinners it is said. This is be taken from sinners it is said. This is just an example. Like this it is discussed in many places just an example. Like this it is discussed in many places in various smrutis, puranas and so on.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those food items that are stale (cooked before a yaamam – more than three hours), tasteless, putrid (with a foul smell), stale and with changed taste (due to slow decay over a period of time), left-overs (half-eaten and left-out in the plate by others) and unhygienic (prepared by people in unclean conditions and food items unfit to be offered to Bhagavaan Sri-Krishna),are liked by those with Thaamasik nature.
 </details>

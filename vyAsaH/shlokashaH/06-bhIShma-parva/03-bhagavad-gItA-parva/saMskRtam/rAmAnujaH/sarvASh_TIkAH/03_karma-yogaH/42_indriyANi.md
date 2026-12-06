@@ -211,7 +211,27 @@ Thus it is said here: 'But what is greater than intellect is that.' What is grea
 
 <details><summary>Govindacharya</summary>
 
-'The senses, they say, are the chief; manas,footnote{See note 3. p. 125.} even more than the senses; yet buddhifootnote{See note 2. p. 125.}, more than manasfootnote{See note 2. p. 123.} but that (saḥfootnote{This pronominal particle has been wrongly interpreted to mean 'Him' or 'Brahm' or 'ātma,' by other commentators, except Rāmānuja, whose interpretation, that it means lust or desire, is justified by the tenor of the subject-matter, which Gītā deals with just here. Cf: Dhammapāda, V-203, which says:—'Desire is the worst of diseases; if one knows that truly, that is Nirvāṇa.' Also read (61): The Quatrains of Omar Khayyam by E. H. Whinfield. M. A. 'Men's lusts like house-dogs, still the house distress, 2 'With clamour, barking for mere wantonness; 3 'Foxes are they, and sleep the sleep of hares; 4 'Crafty as wolves, as tigers pitiless.'}=kāma=lust) is even more than buddhifootnote{See note 2. p. 125.}.
+'The senses, they say, are the chief; manas,[^gov_v_3_42_1] even more than the senses; yet buddhi[^gov_v_3_42_2], more than manas[^gov_v_3_42_3] but that (saḥ[^gov_v_3_42_4]=kāma=lust) is even more than buddhi[^gov_v_3_42_5].
+
+[^gov_v_3_42_1]: See note 3. p. 125.
+
+[^gov_v_3_42_2]: See note 2. p. 125.
+
+[^gov_v_3_42_3]: See note 2. p. 123.
+
+[^gov_v_3_42_4]: This pronominal particle has been wrongly interpreted to mean 'Him' or 'Brahm' or 'ātma,' by other commentators, except Rāmānuja, whose interpretation, that it means lust or desire, is justified by the tenor of the subject-matter, which Gītā deals with just here. Cf: Dhammapāda, V-203, which says:—'Desire is the worst of diseases; if one knows that truly, that is Nirvāṇa.' Also read (61): The Quatrains of Omar Khayyam by E. H. Whinfield. M. A. 'Men's lusts like house-dogs, still the house distress, 2 'With clamour, barking for mere wantonness; 3 'Foxes are they, and sleep the sleep of hares; 4 'Crafty as wolves, as tigers pitiless.'
+
+[^gov_v_3_42_5]: See note 2. p. 125.
+
+The senses are said to be the chief impediments to knowledge in the hostile camp arrayed against it; for while the senses are occupied with objective concerns, knowledge can never develope as regards ātma.
+
+But manas (the fickle mind, the lord of feelings), surpasses the senses (in its obstructive character.) This means that the senses may be quiescent, but if the mind is full of objective thoughts, no knowledge of ātma can develope.
+
+But buddhi (the intelligence or the intellect, which judges, ascertains, which is one of the four functions of the antaḥkaraṇa) even exceeds manas. This means that the manas may be quiet, but if the intellect or intelligence is ill-directed along the channels of world-activities, (a perversion of intelligence quickens or) no wisdom developes in the realms of ātma.
+
+Supposing the senses and all, buddhi inclusive, were quiet and passive, desire or lust, which is craving, deeply rooted in the heart, and rajas-born, will yet assert mastery over all, and wins them all to its domain of objective-pleasures, obscuring the light of knowledge as respects ātma.
+
+That which then is the most strong and overpowering, viz., kāma (lust, desire, craving, or appetite for phenomenal experiences) is denoted by the pronoun 'saḥ.'¹
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -498,4 +518,11 @@ told so. Atman is told as one who is getting distracted and confused by these fo
 [[P109]] is told in the next sloka. With all these considerations, the word स: is told as काम: and that is only  
 
 apt here.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The learned say that the Senses are superior (to the sense-objects). But, the Mind is superior to the Senses and the Intellect is superior to the Mind. But, Desire is certainly superior (most powerful) even to the Intellect (desire can easily suppress the intellect).
+
+(Our Body is like a Cart; the horses pulling the Cart are the 5 Senses; the Ropes controlling the Horses is the Mind and these ropes are held by the chariot-driver called Intellect, and the passenger travelling in that cart is the Soul. The Soul has to go through the Karma-Phalam by taking Millions of births, in addition to going through Svarga-loka bhoga-s and Naraka-loka punishments. This process continues until we attain Salvation either by practicing Bhakthi-Yoga or by doing SaraNaagathi / Prapaththi or Bhara-nyaasam or Bhara-samarpaNam through a Sri-Vaishnava-Aachaarya).
 </details>

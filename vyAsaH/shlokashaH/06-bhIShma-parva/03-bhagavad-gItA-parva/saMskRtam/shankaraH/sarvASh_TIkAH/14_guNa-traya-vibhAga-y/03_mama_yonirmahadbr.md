@@ -248,6 +248,10 @@ Tatah, from that, from that deposition of the seed; O scion of the Bharata dynas
 <details><summary>Mahadeva Sastri</summary>
 
 My womb is the great Brahman; in that I place the germ; thence, O Bhârata, is the birth of all beings.
+
+The Lord now proceeds to explain what sort of conjunction of Kshetra and Kshetrajña is the cause of all beings:
+
+My womb: My own Prakṛiti,—i. e., the Prakṛiti which belongs to Me, the Mâyâ made up of the three Guṇas, the material cause of all beings. This Prakṛiti is spoken of as great because it is greater than all effects; and as the source and nourishing energy of all Its modifications, It is termed Brahman. In that Great Brahman I place the germ, the seed of the birth of the Hiraṇyagarbha, the seed which gives birth to all beings. I who am possessed of the two potencies (Saktis), the two Prakṛitis of Kshetra and the Kshetrajña, unite the Kshetrajña with Kshetra, the Kshetrajña conforming Himself to the upâdhis of avidyâ (nescience), kâma (desire), and karma (action). This act of impregnation gives rise to the birth of all beings through the birth of the Hiraṇyagarbha.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -281,4 +285,15 @@ My womb is the great Brahman; in that I place the germ; thence, O Bhârata, is t
 ततस् तस्मात् गर्भ-निधानात् चतुराननोत्पत्ति-द्वारेण  
 सर्व-भूतानां संभव उत्पत्तिर् भवति ।  
 न केवलं सृष्टि-काल एव मद्-अधिष्ठित-प्रकृति-द्वयतो भूतोत्पत्तिः, किं तु सर्वदैवेत्याह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+देशतः कालतो वानवच्छेदान्महत् । सर्वकार्यवृद्धिहेतुत्वरूपाद्ब्रह्मणत्वाद्ब्रह्म प्रकृतिः । तन्महद्ब्रह्म ममेश्वरस्य योनिर्गर्भाधानस्थानम् । तस्मिन्नहं गर्भं सर्वभूतजन्मकारणम् ऽबहु स्यां प्रजायेयऽ इति श्रुत्युक्तमीक्षणरूपं संकल्पं दधामि । यथा हि लोके पिता पुत्रमनुशयिनं त्रीह्याद्याहाररूपेण स्वशिल्लीनं शरीरेण योजयितुं योनौ रेतःसेकपूर्वकं गर्भमाधत्ते, ततः स पुत्रः शरीरेण युज्यते, तदर्थं च मध्ये कलिलाद्यवस्था भवन्ति; तथा प्रलये मयि लीनमविद्याकामकर्मानुशयवन्तं क्षेत्रज्ञं सृष्टिसमये क्षेत्रेण कार्यकरणसंघातरूपेण योजयितुं चिदाभासाख्यरेतःसेकपूर्वकं मायाव्यत्तिरूपं गर्भमादधामि, तदर्थं च मध्ये आकाशवायुतेजोजलभूम्याद्युत्पत्त्यवस्था भवन्ति । ततो गर्भाधानात्सर्वभूतानां हिरण्यगर्भादीनां संभव उत्पत्तिर्भवति, न त्वीश्वरकृतगर्भाधानं विनेत्यर्थः ।  
+सर्वभूतानां संभवस्ततो भवतीत्येतदेवोपादयति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+प्रकृतिपुरुषाभ्यां भूतोत्पत्तिः भवति । इति स्वविवक्षितार्थं दर्शयति । मम योनिरिति । हे पार्थ ! मम प्रकृतिपुरुषयोः नियंतुः महत् अपरिच्छिन्नत्वात् महती ब्रह्मस्वकार्याणां वृद्धिहेतुत्वात् मूलप्रकृतिः योनिः गर्भाधानाश्वयं अस्ति । अहं तस्मिन् महति ब्रह्मणि मूलप्रकृतौ योनौ गर्भाधानाश्रये गर्भं भूतभौतिकविस्तारहेतुं चिदाभासं दधामि क्षिपामि । पूर्वं प्रलयकाले उपरतायां प्रकृतौ लीनं संतं पुनः सृष्टिकाले सर्गोन्मुखायां प्रकृतौ अविद्याकामकर्म्याशयवंतं पुरुषसंज्ञकं क्षेत्रज्ञं भोगायतनेन क्षेत्रेण संयोजयामीत्यर्थः । हे भारत ! ततः तस्मात् क्षेत्रक्षेत्रज्ञसंयोगात् सर्वभूतानां भूतभौतिकानां संभवः उत्पत्तिः भवति जायते ।
 </details>

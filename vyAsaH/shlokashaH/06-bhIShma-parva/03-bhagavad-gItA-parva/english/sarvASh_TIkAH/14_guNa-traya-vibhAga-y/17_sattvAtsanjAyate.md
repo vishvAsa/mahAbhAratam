@@ -35,9 +35,35 @@ title = "17 सत्त्वात्सञ्जायते"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 From Sattva results knowledge, from Rajas only greed, and from Tamas nothing but inadvertence, delusion and ignorance.
+
+The reason for this variety of results is being stated:—From Sattva etc. From Sattva results knowledge. Therefore the result of Sāttvika action is happiness, which is highly luminous. From Rajas results greed; that (greed) being the cause of pain, the result of greedy action is pain. From Tamas result inadvertence, delusion and ignorance; therefore it is but mete that the result of Tāmasika action should be ignorance. This is the idea.
 </details>
 
 <details><summary>Telang</summary>
 
 From goodness is produced knowledge, from passion avarice, and from darkness heedlessness and delusion and ignorance also.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(14.17–18)*
+
+The fruit of good action is said to be good and untainted. The fruit, however, of passion, is misery; (and) the fruit of Darkness is ignorance. From goodness is produced knowledge; from passion, avarice; (and) from darkness are error and delusion, and also ignorance. They that dwell in goodness go on high; they that are addicted to passion dwell in the middle; (while) they that are of darkness, being addicted to the lowest quality, go down.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+From Sattva arises wisdom, and greed from Rajas; miscomprehension, delusion and ignorance arise from Tamas.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+From Harmony wisdom is born, and also greed from Motion; heedlessness and delusion are ofInertia and also unwisdom.(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+From Harmony wisdom is born, and also greed from Mobility; heedlessness and delusion are of Inertia, and also unwisdom. (17)
+
+**सत्वात्** from harmony; **संजायते** is born; **ज्ञानं** wisdom; **रजसः** from mobility; **लोभः** greed; **एव** even; **च** and; **प्रमादमोहौ = प्रमादः च मोहः च** heedlessness, and, delusion, and; **तमसः** from inertia; **भवतः** (two) become; **अज्ञानं** ignorance; **एव** even; **च** and.
 </details>

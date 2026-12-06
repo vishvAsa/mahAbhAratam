@@ -35,4 +35,36 @@ title = "05 अशास्त्रविहितङ् घोरम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Those men who practise severe austerities not enjoined by the Scriptures, being given to ostentation and self-conceit, possessed of desire, attachment and pertinacity, and senseless, torture the elements in the body, as also Me residing within it—know them to be of demoniac resolves.
+
+Further distinctions regarding the Rājasika and Tāmasika groups are being stated in the two verses beginning with: Those men etc. Some, even without knowing about the injunctions of the Scriptures, are only of a Sāttvika nature on account of former good tendencies (Saṃskāras); others, the mediocre ones, are Rājasika by nature; and the lowest are Tāmasika by nature. Those, however, who are extremely unfortunate, and who follow custom and the practices of the heretic owing to their keeping company with such people, practise severe, terrible to beings, austerities—the reasons for which are: being given to ostentation and self-conceit, likewise possessed of desire, cravings, attachment, clinging, and pertinacity, foolhardiness—"know them to be of demoniac resolves." This is the connection with the next verse (5).
+
+Further: Senseless, etc. Who, being senseless, non-discriminative, torture, cause to wither by useless fasts etc., the elements, earth, etc., existing in the body as being its material cause, as also Me residing within it as the Inner Ruler, by transgressing My commands—those who practise austerities like this, know them to be of demoniac, extremely cruel, resolves.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(17.5–6)*
+
+Those people who practise severe ascetic austerities not ordained by the scriptures, are given up to hypocrisy and pride, and endued with desire of attachment, and violence,--those persons possessed of no discernment, torturing the groups of organs in (their) bodies and Me also seated within (those) bodies,--should be known to be of demoniac resolves. Food which is dear to all is of three kinds. Sacrifice, penance, and gifts are likewise (of three kinds).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+*(17.5–6)*
+
+Those men who practise severe austerities not enjoined by the Shâstras, given to ostentation and egoism, possessed with the power of lust and attachment, torture, senseless as they are, all the organs in the body, and Me dwelling in the body within; know them to be of Asurika resolve.
+
+> *Note:* Austerities—which cause pain to himself and to other living beings.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The men who perform severe austerities, unenjoined by the Scriptures, wedded to vanity and egoism, impelled by the force of their desires and passions,(5)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The men who perform severe austerities, unenjoined by the Scripture, wedded to vanity and egoism, impelled by the force of their desires and passions,(5)
+
+** अशास्त्रविहितं = न शास्त्रेण विहितं** not, by the Shâstras, ordained; **घोरं** terrible; **तप्यंते** endure; **ये** who; **तपः** austerity; **जनाः** people; **दंभाहंकारसंयुक्ताः = दंभेन च अहंकारेण च संयुक्ताः** with vanity, and, with egoism, and, joined; **कामरागबलान्विताः = कामस्य च रागस्य च बलेन अन्विताः** of desire, and, of passion, and, by force, filled.
 </details>

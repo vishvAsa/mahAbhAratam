@@ -35,9 +35,30 @@ title = "02 अहिंसा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Non-injury, truthfulness, absence of anger, self-sacrifice, tranquillity, freedom from slander, kindness to beings, non-covetousness, gentleness, modesty, absence of fickleness,
+
+Further: Non-injury, etc. Non-injury, abstaining from hurting others; truthfulness, speaking of things as they have been perceived; absence of anger, absence of agitation in the mind even when beaten; self-sacrifice, generosity; tranquillity, self-collectedness of the mind; freedom from slander, avoiding back-biting; kindness to beings, to the distressed; non-covetousness: the elision of the final a from the word ‘alolupa’ in the text is a license allowed to sages; gentleness, meekness, not being cruel; modesty, feeling shy to commit a wrong; absence of fickleness, avoidance of useless activity;
 </details>
 
 <details><summary>Telang</summary>
 
 Freedom from fear, purity of heart, perseverance in (pursuit of) knowledge and abstraction of mind, gifts, self-restraint, and sacrifice, study of the Vedas, penance, straightforwardness, harmlessness, truth, freedom from anger, renunciation, tranquillity, freedom from the habit of backbiting, compassion for (all) beings, freedom from avarice, gentleness, modesty, absence of vain activity, noblemindedness, forgiveness, courage, purity, freedom from a desire to injure others, absence of vanity, (these), O descendant of Bharata! are his who is born to godlike endowments.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Non-injury, truth, absence of anger, renunciation, tranquillity, absence of calumny, compassion to beings, un-covetousness, gentleness, modesty, absence of fickleness;
+
+> *Note:* Uncovetousness: Unaffectedness of the senses when in contact with their objects.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Harmlessness, truth, absence of wrath, renunciation, peacefulness, absence of crookedness, compassion to living beings, uncovetousness, mildness, modesty, absence of fickleness, (2)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Harmlessness, truth, absence of wrath, renunciation, peacefulness, absence of crookedness, compassion to living beings, uncovetousness, mildness, modesty, absence of fickleness,(2)
+
+**अहिंसा** barmlessness; **सत्यं** truth; **अक्रोधः** absence of anger; **त्यागः** renunciation; **शांतिः** peace; **अपैशुनं** absence of guile; **दया** compassion; **भूतेषु** among beings; **अलोलुप्त्वं** uncovetousness; **मार्दवं** mildness; **ह्रीः**modesty **अचापलं** absence of fickleness.
 </details>

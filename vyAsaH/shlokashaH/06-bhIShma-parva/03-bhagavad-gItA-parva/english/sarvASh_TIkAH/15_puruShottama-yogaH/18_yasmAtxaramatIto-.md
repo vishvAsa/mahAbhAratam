@@ -35,9 +35,32 @@ title = "18 यस्मात्क्षरमतीतोऽहमक्ष�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Since I am beyond the perishable and even excel the imperishable, therefore I am well known in this world and in the Vedas as the supreme Being (Purushottama).
+
+That He is the supreme Being of the nature described above, the Lord is showing from the derivation of His name: Since I am etc. Since I am beyond the perishable, i.e., the entire group of inert things, being eternally free, and even excel the imperishable, the entire group of conscious beings, being their Ruler, therefore in this world and in the Vedas, I am well known, celebrated, as the supreme Being (Purushottama). The Scripture also says, "This Ātman is the controller of everyone, the lord of all, the ruler of all and governs all this" (Brih. 5. 6. 1).
 </details>
 
 <details><summary>Telang</summary>
 
 And since I transcend the destructible, and since I am higher also than the indestructible, therefore am I celebrated in the world and in the Vedas as the best of beings.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+As I transcend the Perishable and am above even the Imperishable, therefore am I in the world and in the Veda celebrated as the Purushottama, (the Highest Purusha).
+
+> *Note:* The Perishable—The Tree of Samsâra called Ashvattha.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Since I excel the destructible, and am more excellent also than the indestructible, in the world and in the Veda I am proclaimed the Supreme Spirit.[^308] (18)
+
+[^308]: "Purushottama, the highest Purusha."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Since I excel the destructible, and am more excellent also than the indestructible, in the world and in the Veda I am proclaimed the supreme Spirit. (18)
+
+**यस्मात्** whereas; **क्षरं** destructible; **अतीतः** beyond; **अहं** I; **अक्षरात्** than the indestructible; **अपि** also; **च** and; **उत्तमः** best; **अतः** hence; **अस्मि** (I) am **लोके** in the world; **वेदे** in the Veda; **च** and; **प्रथितः** declared **पुरुषोत्तमः** the highest spirit.
 </details>

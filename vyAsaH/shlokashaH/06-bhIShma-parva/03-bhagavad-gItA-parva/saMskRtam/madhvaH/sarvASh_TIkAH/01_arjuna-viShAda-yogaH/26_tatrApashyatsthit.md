@@ -16,3 +16,10 @@ title = "26 तत्रापश्यत्स्थितान्पार�
 
 There standing up in both the armies, Partha saw fathers (uncles) and grandfathers, teachers and mother's brothers, brothers (cousins), sons and grandsons, comrades, fathers-in-law, and benefactors; seeing all these kinsmen standing arrayed that Kunti's son was deeply moved to pity and in sadness spoke this (as follows).
 </details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+अक्षरार्थस्तु– सखीन् मित्राणि ॥
+
+श्वशुरान् सुहृदश्चैव सेनयोरुभयोरपि ।
+</details>

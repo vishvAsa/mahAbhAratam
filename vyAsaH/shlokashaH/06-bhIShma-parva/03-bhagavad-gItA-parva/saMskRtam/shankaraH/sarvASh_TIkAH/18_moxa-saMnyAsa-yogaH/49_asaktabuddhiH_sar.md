@@ -189,6 +189,58 @@ Accordingly has it been said, '…having given up all actions mentally,…withou
 <details><summary>Mahadeva Sastri</summary>
 
 He whose reason is not attached anywhere, whose self is subdued, from whom desire has fled, he by renunciation attains the supreme state of freedom from action.
+
+(Now, let us enquire): Is it because of the impossibility of entire abandonment of action that no one ought to renounce one's own (nature-born) duty, or is it because some sin[^ms_18_49_1] accrues from the abandoning of the duty born with oneself?
+
+[^ms_18_49_1]: The sin (pratyavāya) arising from the neglect of the duty enjoined in the śruti as obligatory.—A.
+
+(Question):—Now, of what good is this enquiry?
+
+(Answer):—In the first place, if the duty born with oneself ought not to be abandoned (merely) because of the impossibility of renouncing action entirely, then it would follow that there can be nothing but merit in renouncing it entirely.
+
+(Objection):—Yes; but an entire renunciation is not possible.—Is the soul (Purusha) always mobile like the guṇas of the Sânkhyas? Or, is action itself the actor (soul), like the five Skandhas of the Buddhists, undergoing destruction every moment? In either case, an entire renunciation of action is impossible.[^ms_18_49_2]
+
+[^ms_18_49_2]: Inasmuch as it would imply that the soul undergoes change in its very nature.—A.
+
+Now there is also a third theory:—When the thing (soul) acts, then it is active; when it does not act, then it is actionless. Such being the case, it is possible to renounce action entirely. And there is this peculiarity in this theory: neither is the thing (soul) ever mobile, nor is action itself the actor (the soul); but it is a permanent fixed substance, wherein action which was non-existent before arises, and wherein action which has been existent ceases while the substance remains pure (actionless), with the potentiality (of the activity) in it, and as such forms the actor.—Thus say the followers of Kaṇàda. What objection is there to this theory?
+
+(Answer):—There is certainly this objection, that it is contrary to the Lord's teaching.—How do you know?—For, the Lord has said 'there can be no existence of the non-existent' (ii. 16) and so on. But according to the followers of Kaṇâda, the non-existent comes into existence, and the existent becomes non-existent. Wherefore their theory is contrary to the Lord's teaching.
+
+(Objection):— How can it be objected to if it agrees with reason, though it may be opposed to the Lord's teaching? (Answer) :— We reply :
+
+This view is certainly objectionable, because it is opposed to all evidence.—How?—If a dvyaṇuka (an aggregate of two atoms) or other substance is absolutely non-existent before its production, and if, remaining for a time after production, it again becomes non-existent, then it follows that what was non-existent becomes existent, and what is existent will become non-existent; that non-entity becomes an entity and an entity becomes non-entity. In that case it must be that a non-entity (abhāva) which is to become an entity (bhāva) is like a rabbit's horn before becoming an entity, and that it becomes an entity by the action of the threefold cause,—of the material, the non-material or accidental, and the efficient causes, (samavāyi-asamavāyi-nimitta-kāraṇas). Now, it is not possible to hold (in the present case) that a non-entity is born and needs a cause; for, it does not apply to other non-entities, such as a rabbit's horn. If a pot or the like, which is to be produced (as an effect), be of the nature of an entity, then we can understand that when it is to be produced as an effect, it needs a cause so far merely as regards its manifestation.
+
+Moreover, if the non-existent should become existent and the existent should become non-existent, then nobody can be certain as to anything whatsoever in matters of evidence and things ascertainable by evidence, inasmuch as there can be no certainty that the existent will continue to be existent and the non-existent will continue to be non-existent.
+
+Moreover, when they (the followers of Kaṇāda) say that a dvyaṇuka or such other substance is produced as an effect, they speak of it as connected with its cause and as existent. Having been non-existent before production, it becomes, in virtue of the operation of its cause, connected with that cause—the ultimate atoms—and with existence, by the relation known as samavâya, i. e., intimate or inseparable relation. When (thus)related, i.e., when it is inseparably connected with the cause, it becomes existent. Here they may be asked to explain how the non-existent can have a cause of its own. We cannot indeed think of a thing which can cause the birth of a barren woman's son or his relation to anything else.
+
+(Objection):—The Vaiseshikas do not hold that the non-existent is related to anything. It is substances, such as dvyanukas, that are said to be intimately related to their causes.
+
+(Answer):—No; because they are not supposed to exist prior to this relation.—The Vaiseshikas do not argue that a pot or the like exists prior to the action of the potter, the potter's stick and wheel. Neither do they hold that clay assumes by itself the form of a pot. Wherefore, as the only other alternative, they have to admit that the non-existent (pot) becomes related (to the cause).
+
+(Objection):—It is not opposed to reason to hold that, though non-existent, it may be related by samavâya or intimate relation (to the cause).
+
+(Answer):—Not so; for, no such thing can be admitted in the case of a barren woman's son.—If we are to hold that the antecedent non-existence (prâgabhâva) of a pot or the like becomes related to the cause, but not the barren woman's son, notwithstanding that both are alike non-entities (abhâva), it is necessary to show how one non-entity can be distinguished from the other. Non-existence of one, non-existence of two, non-existence of all, antecedent non-existence ( prágabháva ), non-existence after destruction (pradhvamsábhâva), mutual non-existence (anyonyâbhâva) absolute non-existence (atyantàbhâva),—nobody can point out any definite distinction among these in themselves. In the absence of a distinction, it is unreasonable to hold that only the antecedent non-existence of a pot becomes a pot through the action of a potter, &c., that it becomes related to a cause of its own, viz., the pot-shreds which are existent, that when thus related it can very well be spoken of as being produced and so on, but that such is not the case with regard to the non-existence after destruction (pradhvamsâbhàva) of the same pot, though both alike are non-existent. It is unreasonable to hold that other non-existences (abhâvas), such as non-existence after destruction, can never become ( an existent effect ) and so on, whereas antecedent non-existence alone, such as that of dvyanuka and the like substances, can become (an existent effect) and so on, though it is an abhàva or non-existent quite as much as non-existence after destruction or absolute non-existence.
+
+(Objection):—We do not hold that the non-existent becomes the existent.
+
+(Answer):—Then the existent becomes existent,—for instance, a pot becomes a pot, a cloth becomes a cloth. This, too, is opposed to all evidence, like the theory that non-existent becomes existent.
+
+As the Parinàma (transformation) theory of the Sànkhyas, even that theory does not differ from the theory of the Vaiseshikas, inasmuch as it postulates the production of properties non-existent before, as well as their destruction. Even admitting their explanation that by manifestation or disappearance (an effect is said to come into existence or undergo destruction), the theory is all the same opposed to evidence, as may be found if we enquire whether the manifestation and disappearance are previously existent or non-existent.
+
+For the same reason, we have to condemn that theory also which says that production, etc., of an effect, are only different states of the cause itself.
+
+As the only other alternative, there remains this theory, that the One Existence, the sole Reality, is, by avidyâ, imagined variously, as so many things undergoing production, destruction and the like changes, like an actor on the stage. This doctrine of the Lord has been stated in ii. 16; the consciousness of the existent (sat) being constant and the consciousness of all the rest being inconstant.
+
+(Objection):—Then, the Self being immutable, where is the impossibility of renouncing all action entirely?
+
+(Answer):—Action is the property or attribute of the guṇas, be they regarded as real things, or as things set up by avidyâ. It is ascribed to the Self through avidyâ, and it has therefore been said that no ignorant man (avidvân) can renounce action entirely even for a moment (iii. 5). On the other hand, he who knows the Self is able to renounce action entirely, inasmuch as avidyâ has been expelled by vidyâ or wisdom; for, there can be no residue left of what is ascribed by avidyâ. Indeed, no residue is left of the second moon created by the false vision of the timira-affected eye, even after the removal of timira. Such being the case, the statements contained in v. 13, xviii. 45, 46 are quite reasonable.
+
+It has been said that the perfection reached by means of Karma-Yoga consists in becoming qualified for jñâna-nishthâ, the Path of Wisdom; and it is with a view to describe, as the fruit thereof, the naishkarmyasiddhi,—perfection in the form of absolute freedom from action, known as jñâna-nishthâ,—that the Lord now proceeds to teach as follows:
+
+He whose reason (buddhi, antaḥ-karaṇa) is free from attachment to sons, wife, and other objects of attachment, whose self (antaḥ-karaṇa) is brought under his own control, from whom desire for the body, for life, and for pleasures has fled,—a person of this sort who knows the Self attains to the supreme perfection, to absolute freedom from action (naishkarmyasiddhi), by saṁnyâsa. In virtue of his knowledge of the unity of the actionless (nishkriya) Brahman and the Self, all actions have fled from him. This is known as the state of absolute freedom from action; and it is a siddhi or perfection. Naishkarmyasiddhi may also mean the attainment (siddhi) of naishkarmya, the state in which one remains as the actionless Self. It is supreme as distinguished from the perfection attainable by Karma-Yoga; it is the state of immediate liberation (sadyo-mukti). This state is attained by saṃnyâsa or right knowledge,—or better still, by the renunciation of all actions for which one is prepared by his right knowledge, and so says the Lord in v. 13.
+
+Now, the Lord proceeds to teach how a man who, having attained perfection (as described above in xviii. 46) by performing his duty (as taught above) in the service of the Lord, has come by the discriminative knowledge of the Self, can attain the perfection known as naishkarmya or absolute freedom from action, i. e., a firm unswerving stand in the knowledge of the pure Self.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -211,4 +263,16 @@ He whose reason is not attached anywhere, whose self is subdued, from whom desir
 निष्क्रिय-ब्रह्मात्म-प्रबोधान्निर्गतानि  
 कर्माणि यस्मात् स निष्कर्मा, तस्य भावो नैष्कर्म्यं च तन्-निष्क्रिय-ब्रह्मात्म-स्वरूपावस्थान-लक्षणा सिद्धिश् च तां नैष्कर्म्यसिद्धिं कर्मज-सिद्धेः परमां सर्व-कर्म-संन्यासेनाधिगच्छति, विदेहमुक्तो भवतीत्यर्थः ।  
 एवं-भूतस्य परमहंसस्य निष्ठां निगमयति—सिद्धिमिति षड्भिः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+एवं निरूपितेन सात्त्विकत्यागरूपेण गौणसंन्यासेन हेतुना दुरितक्षये सति, गतस्पृहो वीतरागमलः, तत एव हेतोर्विजितात्मा विषयेभ्यः प्रत्याहरणेन वशीकृतान्तःकरणः, ततो हेतोः सर्वत्र पुत्रदारादिष्वासक्तिनिमित्तेष्वपि ऽअहमेषां ममैतेऽ इत्यासक्त्रहितबुद्धिः सन् परमां श्रेष्ठां नैष्कर्म्यसिद्धिम्, निष्कर्म ब्रह्म, तद्विषयं ज्ञानं नैष्कर्म्यं सर्वकर्मसंन्यासात्मकज्ञाननिष्ठा, तद्रूपां सिद्धिमधिगच्छति साधनपरिपाकेन प्राप्नोतीत्यर्थः । यद्वा गतस्पृहो विजितात्मा असक्तबुद्धिः सन्नुपजातब्रह्मविविदिषस्तद्वेदनसाधनवेदान्तविचारहेतुचित्तशुद्धिलाभाद्वैतुष्ट्यसिद्धाववहननस्येव शुद्धिसाधकसर्वकर्मकलापस्य त्यागलक्षणेन विविदिषासंन्यासेन श्रवणादिप्रणाड्या नैष्कर्म्यसिद्धिमधिगच्छतीति योजनीयम् ।  
+अथैतस्या नैष्कर्म्यसिद्धेः साधनक्रमं वक्तुं प्रतिजानीते—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+सर्वत्र ईश्वराराधनार्थे स्वधर्मानुष्ठानैः शुद्धांतःकरणेन इहामुत्रफलभोगेषु असक्तबुद्धिः असक्ता संगशून्या बुद्धिर्यस्य सः असक्तबुद्धिः अत एव जितात्मा जितः वशीकृतः आत्मा कार्यकारणसंघातः येन सः जितात्मा अहंकारशून्यः । पुनः कथंभूतः पुरुषः । विगतस्पृहः विगता आत्मनोऽन्यत्र न गता स्पृहा इच्छा यस्य सः विगतस्पृहः विषयाभिलाषशून्यः संन्यासेनैव मोक्षः न कर्मणा इत्यभिप्रायेणोक्तम्-‘मुखजानामयं धर्मो यद्विष्णोलिंगधारणम्। बाहुजातोरुजातानां नायं धर्मः प्रशस्यते ॥ऽ ब्राह्मणस्यैव संन्यासे अधिकारः न क्षत्रियवैश्ययोः । शूद्रस्य तु उपनयनाभावात् स दूरतः उपास्तः । तस्मात् संन्यासेनैव ब्राह्मणस्य मोक्षाधिगमः नऽ तद्व्यतिरिक्तानां त्रयाणां वर्णानाम् । वर्णबाह्यानां नैव इति भगवतः अभिप्रायो गम्यते । कर्मफलत्यागेन ईश्वरार्पितकर्मणा बहवः सिद्धिं गताः ।  
+तदेव ज्ञानमेव
 </details>

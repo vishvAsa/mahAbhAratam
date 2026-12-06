@@ -70,6 +70,8 @@ Yoga is skill in action. That is, this evenness of mind when one is engaged in a
 <details><summary>Govindacharya</summary>
 
 'Even here, the wisdom-united (man) casts off both good as well as bad deeds. Hence strive for that mode (yoga). (Wisdom)-mode in works is cleverness.
+
+Whoso acts under the protection afforded by wisdom-yoga (or wise or right performance of work as explained), is divorced from his myriad, age-cumulated, good and evil deeds,—the cause of bondage. Hence, wed thyself to that firm wisdom. When acts are being performed, the performance under this understanding, with mind preserved in calmness, is indeed great cleverness. The cultivation of this understanding requires enormous effort, indeed.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -215,4 +217,9 @@ That is the greatness of samatvabuddhi. And that is why Bhashyakarar
 says it is अतिसामर्थ्यसाध्यः  
 
 Page 57 of 57
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“An enlightened person renounces both good and evil here itself, in this life. Therefore, strive to practice Karma-Yoga, as Yoga is the skillful way of doing ordained karma-s (Aajnaa-Kainkaryam-s as a means of attaining Salvation after this life itself).
 </details>

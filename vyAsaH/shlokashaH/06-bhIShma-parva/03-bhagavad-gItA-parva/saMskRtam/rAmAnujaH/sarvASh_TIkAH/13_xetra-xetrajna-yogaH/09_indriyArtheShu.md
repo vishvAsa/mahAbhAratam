@@ -65,5 +65,40 @@ title = "09 इन्द्रियार्थेषु"
 
 <details><summary>Govindacharya</summary>
 
-'Relishlessness; absence of doting on son, wife, home etc., and ever keeping mind balanced, let good or bad befal.'
+'Reverence, Simplicity, Harmlessness, Forbearance, Rectitude, Teachers' service, Purity, Faith, Self-control.
+
+Now the virtues or powers as will enable one to obtain soul-knowledge,—(that the evolutes mentioned aforesaid) of Kshetra, can aid him to develope are now enumerated:
+
+Amānitvam = reverence = absence of affront or contumely for good and great men.
+
+Adambhitvam = Simplicity = absence of ostentation or show in the discharge of pious duties, in order to gain notoriety or a name for piety.
+
+Ahiṁsā = Harmlessness = absence of hurtfulness to others in word, thought and deed.
+
+Kshāntiḥ = Forbearance = preserving temper undisturbed even when molested by others.
+
+Ārjavam = Rectitude, or sincerity or oneness in tongue, mind and body.
+
+Āchāryopāsanam = Teachers' service[^gov_13_8_1] = By prostration, respectful speech etc., services to the Holy Teachers imparting instruction concerning soul.
+
+[^gov_13_8_1]: Vide Bh Gī: IV-34.
+
+Śaucham = Purity = cultivation of thought, speech and deed, as dictated by Śāstra so as to be fit to strive for and acquire soul-knowledge.
+
+Sthairyam = Faith = unshakable confidence in the spiritual teachings of Śāstra.
+
+Ātma-vinigrahaḥ = self control = the abstracting or withdrawing the mind from pursuits other than that of the spiritual science.
+
+Vairāgyam = Non-attachment obnegation or distaste arising for things other than the soul, by reflecting that they contain evil.
+
+An-ahaṅkāra = non-egoism = the absence of the love of mistaking the non-ego = body, for ego = soul. This is a single illustration (to stand for all similar mis-notions). It includes the absence of the notion of property for what is not property (= the 'mine-ness)'.
+
+Remembrance of the evils of birth etc = the constant dondering over the fact that so long as existence, incorporeate lasts, evils of birth etc., cannot be averted.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Absence of all desires (dispassion) pertaining to sense-objects, absence of egotism, realizing the evil in birth, death, old age, diseases and sorrow (are some qualities of devotees striving to attain Jnaana, Knowledge).
+
+(absence of ego – ahankaara, means realization of the fact that the Self is not the body and that person who has this ahankaara is sure to have mama-kaara – feeling all the possessiveness for things that do not belong to him. Taking birth is also painful due to the garbha-naraka that we all have to go through, when we are forced to take birth again due to our Karma, from the womb of a human mother or an animal mother).
 </details>

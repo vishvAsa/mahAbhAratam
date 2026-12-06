@@ -35,9 +35,40 @@ title = "16 मनःप्रसादः सौम्यत्वम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Serenity of mind, kindliness, silence, self-control and purity of heart, are said to be mental austerity.
+
+Mental austerity is being stated: Serenity etc. Serenity, composure of the mind; kindliness, freedom from harshness; silence, lit., the condition of the Muni, i.e., practice of meditation; self-control, withdrawing the mind from sense-objects, purity of heart, absence of deceit in conduct, are said to be mental austerity.
 </details>
 
 <details><summary>Telang</summary>
 
 Calmness of mind, mildness, taciturnity, self-restraint, and purity of heart, this is called the penance mental.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Serenity of mind, kindliness, silence, self-control, honesty of motive,—this is called the mental austerity.
+
+> *Note:* Silence—Maunam—is the result of the control of thought so far as it concerns speech. Or it may mean, the condition of the Muni, i.e., practice of meditation.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Serenity of soul, benignity,  
+Sway of the silent Spirit, constant stress  
+To sanctify the Nature,- these things make  
+Good rite, and true religiousness of Mind.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Mental happiness, equilibrium, silence, selfcontrol, purity of nature—these are called the austerity of the mind[^146].(16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Mental happiness, equilibrium, silence, self-control,
+
+purity of nature—this is called the austerity of the mind.(16)
+
+**मनः प्रसादः = मनसः प्रसादः** of the mind, happiness; **सौम्बत्वं** equanimity; **मौनम्** silence; **आत्मविनिग्रहः** self-restraint; **भावसंशुद्धिः = भावस्य संशुद्धिः** of nature, purity; **इति** thus; **एतत्** this; **तपः** austerity; **मानसम्** mental; **उच्यते** is called.
 </details>

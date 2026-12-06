@@ -79,6 +79,14 @@ By the repeated practice of remembrance full of immense love, concentrate your m
 <details><summary>Govindacharya</summary>
 
 'If, to firmly plant in me the mind, thou art unable, then by means of practice, seek, Dhanañjaya! to reach Me.'
+
+If, at once, to steadily keep the mind in me, thou findest not possible, then ceaselessly endeavour by discipline to so fix it in Me,—Me, the natural boundless Ocean of all the exalted countless glorious Attributes, such as Beauty, Compassion and Condescension, Love and Clemency, Sweetness and Dignity and Bounty; Courage, Valour and Daring; Wisdom, Lorship of spiritual kingdom (satya-kāmatva),[^gov_12_9_1] Lordship of secular kingdom (satya-sankalpatva),[^gov_12_9_2] Godship and Cause-ship of all things;—Me, the Antithesis (or Antidote) of all vice.
+
+[^gov_12_9_1]: Līla-vibhūtimatvam (Vide Śrutaprakāśikāchārya's commentary on Śaraṇāgati-gadya).
+
+[^gov_12_9_2]: Supreme Love is Intense Love resulting in God-vision =pārām bhaktim.
+
+Practice or effort is that of constant loving remembrance of Me. By this means, steadiness of mind is attained, and then thou mayst seek to reach Me.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -366,4 +374,9 @@ of thought. That itself is योग or means. In Gita and योगानुश
 is told as अभ्यास and वैराग्य.  
 स्थिरं चित्तसमाधानं लब्ध्वा – It is not mere अभ्यास which leads to the goal but through equanimity of  
 mind or चित्तसमाधान only is confirmed by this.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+” O Dhananjaya! (Arjuna, who conquered all the wealth) If you cannot focus your mind firmly on Me in deep meditation, then try to reach Me by the practice of repetitive chanting (chanting My Holy Names and activities, with immense love, constantly thinking of all My KalyaaNa-GuNa-s – KaaruNya, Vaatsalya, SauSiilya, Sauhaardha, Saulabhya, MaaDhurya, Gaambhiirya, Audhaarya, Jnaana, Bala, AiSvarya, Viirya, Sakthi, etc..,).
 </details>

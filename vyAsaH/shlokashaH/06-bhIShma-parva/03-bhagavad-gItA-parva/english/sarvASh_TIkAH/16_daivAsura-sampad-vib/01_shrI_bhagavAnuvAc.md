@@ -35,4 +35,63 @@ title = "01 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Fearlessness, purity of heart, steadfastness in the Yoga of knowledge, charity, self-control, sacrifice, study of the Vedas, austerity, uprightness,
+
+The Blessed Lord said :
+
+In order to determine that persons who renounce demoniac wealth and take only to divine wealth are freed, these two (kinds of wealth) are distinguished in the sixteenth chapter.
+
+At the end of the last chapter it was said, "Knowing this, one becomes wise, and accomplished are all his duties, O descendant of Bharata." Now, who knows this Truth, and who does not? As an answer to this, the sixteenth chapter is begun to distinguish between a fit and an unfit aspirant after true knowledge. It is only when the object to be accomplished has been determined that the inquiry about a fit aspirant arises. As Kumarila Bhatta has said: "Only when a load that is to be carried by somebody has been weighed, can one fix who is to carry it."
+
+Now the divine wealth that characterizes a fit aspirant is being stated in the three verses beginning with: Fearlessness, etc. Fearlessness, absence of fear; purity of heart, perfect serenity of the mind; steadfastness in the Yoga of knowledge, steady devotion to the means for attaining Self-knowledge; charity, a proper apportionment of one's food; self-control, control of the external organs; sacrifice, performing rituals like Darshapurnamāsa according to one's fitness; study of the Vedas (Swādhyāya), teaching and reciting the Vedas, or it may mean repetition of holy names; austerity, that pertaining to the body etc., to be described in the next chapter; uprightness, straightforwardness;
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(16.1–3)*
+
+"The Holy One said, 'Fearlessness, purity of heart, perseverance in (the pursuit of) knowledge and Yoga meditation, gifts, self-restraint, sacrifice, study of the Vedas, ascetic penances, uprightness, abstention from injury, truth, freedom from anger, renunciation, tranquillity, freedom from reporting other's faults, compassion for all creatures, absence of covetousness, gentleness, modesty, absence of restlessness, vigour, forgiveness, firmness, cleanliness, absence of quarrelsomeness, freedom from vanity,--these become his, O Bharata, who is born to godlike possessions.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: Fearlessness, purity of heart, steadfastness in knowledge and Yoga; almsgiving, control of the senses, Yajna, reading of the Shâstras, austerity, uprightness;
+
+> *Note:* Yoga—consists in making what has been learnt from the Shâstras and the Achârya an object of one's own direct perception, by concentration and self-control.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(16.1–3)*
+
+Krishna. Fearlessness, singleness of soul, the wilL  
+Always to strive for wisdom; opened hand  
+And governed appetites; and piety,  
+And love of lonely study; humbleness,  
+Uprightness, heed to injure nought which lives,  
+Truthfulness, slowness unto wrath, a mind  
+That lightly letteth go what others prize;  
+And equanimity, and charity  
+Which spieth no man's faults; and tenderness  
+Towards all that suffer; a contented heart,  
+Fluttered by no desires; a bearing mild,  
+Modest, and grave, with manhood nobly mixed,  
+With patience, fortitude, and purity;  
+An unrevengeful spirit, never given  
+To rate itself too high;- such be the signs,  
+O Indian Prince! of him whose feet are set  
+On that fair path which leads to heavenly birth!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+Fearlessness, cleanness of life, steadfastness in the Yoga of wisdom, almsgiving, self-restraint, and sacrifice and study of the Scriptures, austerity and straightforwardness,(1)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Fearlessness, cleanness of life, steadfastness in the Yoga of wisdom, almsgiving, self-restraint and sacrifice and study of the Scripture, austerity and straightforwardness,(1)
+
+**अभयं** fearlessness **सत्त्वसंशुद्धिः = सत्वस्य संशुद्धिः** of being (living), purity **ज्ञानयोगव्यवस्थितिः = ज्ञाने च योगे च व्यवस्थितिः** in wisdom, and, in yoga, and, fixity; **दानं** gift; **दमः** selfrestraint; **च** and; **यज्ञः** sacrifice; **च** and **स्वाध्यायः** study (of Shâstras); **तपः** austerity; **आर्जवं** rectitude.
 </details>

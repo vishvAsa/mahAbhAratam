@@ -206,6 +206,26 @@ The meaning is let your interest be only in the discharge of such obligatory dut
 <details><summary>Govindacharya</summary>
 
 ‘But to work, hast thou the right, not to the fruits thereof. Become not the cause of works’ fruit, nor have interest in desisting from work.’
+
+To thee who is fixt in satva, to thee whose sole end is moksha, belongs but the mechanical part in the performance of nitya (daily), naimittika (casual), and kāmya (fruit-bearing) duties, to each of which is assigned some certain kind of recompense; but thou shalt not think of reaping any fruit therefor.
+
+Desire for fruit, and enjoying fruit (fruition in one word), has a binding effect; without that idea, however, works performed as Worship paid to Me, become means to secure moksha. Hence have no motive for action, nor wish to reap its fruit.
+
+Though thou art the actor, but because thou art rested in satva, and aspirest for moksha, thou mayst consider thyself as no actor or agent in the act.
+
+The appeasing of hunger &c, are also desires satisfied, but thou mays’t fancy thyself as not the cause of the appeasal &c.
+
+Further on[^gov_2_47_1] it will be pointed out that both (the cause of gratification and agent of gratification) are due either to the qualities, or to be ascribed to Me, the Lord of all.
+
+[^gov_2_47_1]: Read verses 27 to 30, Lecture III.
+
+Reflecting thus, do work.
+
+Inaction (a-karma) implied in thy saying 'I am not going to fight' (Bh: Gī. ii—9);—have no interest in that even. This is to say: 'engage, thou oughtest to, in war and other acts.'[^gov_2_47_2]
+
+[^gov_2_47_2]: 'Consider thyself as the mere instrument or channel or agent of some other responsible source and act un-concerned about result.
+
+The same is further elucidated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -477,4 +497,11 @@ Page 51 of 57
 Meaning, do not have सङ्ग in अननुष्ठान of युद्ध but have सङ्ग in युद्ध with the  
 
 state of mind as told.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“To the prescribed works (Nithya, Naimiththika and Kaamya Karma-s – obligatory, occasional and desire-motivated actions) alone you have a right and never for the results. Let not the results be the motivating factor to perform your ordained duties and do not be attached to not performing your obligatory duties.
+
+(Since we are not supposed to expect any results as a benefit for doing those prescribed Karma-s, then why do anything at all - this kind of attitude is also not recommended. Expecting results, like wages for doing our ordained duty is not Karma-Yoga. A person interested in Salvation alone, will not go for desire-motivated works, as they are not conducive for Moksha-praapthi. If Arjuna does not want to fight, that is inaction and he is not supposed to resort to inaction, which is not Karma-Yoga. As a Kshathriya, it is Arjuna’s ordained duty – Aajnaa-kainkaryam, to protect Dharma at any cost, even if it necessitates a war and irrespective of his own personal likings and dislikes and even at the cost of his own life).
 </details>

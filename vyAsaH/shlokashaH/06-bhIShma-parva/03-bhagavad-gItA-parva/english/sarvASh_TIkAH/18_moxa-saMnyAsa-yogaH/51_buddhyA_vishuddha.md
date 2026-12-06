@@ -35,4 +35,82 @@ title = "51 बुद्ध्या विशुद्धया"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Endued with a pure understanding, controlling the mind with tenacity, relinquishing sense-objects such as sound, and laying aside likes and dislikes,
+
+That is being stated: Endued etc. Endued with a pure understanding, with the Sāttvika understanding, already referred to, purified in the manner described above, controlling the mind, making that very understanding steady, with Sāttvika tenacity, relinquishing sense-objects such as sound, and laying aside likes and dislikes with repect to them—these words are to be construed with, 'He is fit for becoming Brahman' in the third verse (of this quarter).
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(18.51–53)*
+
+Endued with a pure mind, and restraining his self by constancy, renouncing sound and other objects of sense, and casting off affection and aversion, he who resideth in a lonely place, eateth little, and restraineth speech, body, and mind, who is ever intent on meditation and abstraction, who hath recourse to indifference, who, abandoning egoism, violence, pride, lust, wrath, and (all) surroundings, hath been freed from selfishness and is tranquil (in mind), becometh fit for assimilation with Brahma.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Endued with a pure intellect, subduing the body and the senses with fortitude, relinquishing sound and such other sense-objects, abandoning attraction and hatred;
+
+> *Note:* Pure: free from doubt and misconception, being merged in Brahman through the elimination of all alien attributes ascribed to It.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(18.51–63)*
+
+Devoted- with a heart grown pure, restrained  
+In lordly self-control, forgoing wiles  
+Of song and senses, freed from love and hate,  
+Dwelling 'mid solitudes, in diet spare,  
+With body, speech, and will tamed to obey,  
+Ever to holy meditation vowed,  
+From passions liberate, quit of the Self,  
+Of arrogance, impatience, anger, pride;  
+Freed from surroundings, quiet, lacking nought-  
+Such an one grows to oneness with the BRAHM;  
+Such an one, growing one with BRAHM, serene,  
+Sorrows no more, desires no more; his soul,  
+Equally loving all that lives, loves well  
+Me, Who have made them, and attains to Me.  
+By this same love and worship doth he know  
+Me as I am, how high and wonderful,  
+And knowing, straightway enters into Me.  
+And whatsoever deeds he doeth- fixed  
+In Me, as in his refuge- he hath won  
+For ever and for ever by My grace  
+Th' Eternal Rest! So win thou! In thy thoughts  
+Do all thou dost for Me! Renounce for Me!  
+Sacrifice heart and mind and will to Me!  
+Live in the faith of Me! In faith of Me  
+All dangers thou shalt vanquish, by My grace;  
+But, trusting to thyself and heeding not,  
+Thou can'st but perish! If this day thou say'st,  
+Relying on thyself, "I will not fight!"  
+Vain will the purpose prove! thy qualities  
+Would spur thee to the war. What thou dost shun,  
+Misled by fair illusions, thou wouldst seek  
+Against thy will, when the task comes to thee  
+Waking the promptings in thy nature set.  
+There lives a Master in the hearts of men  
+Maketh their deeds, by subtle pulling-strings,  
+Dance to what tune HE will. With all thy soul  
+Trust Him, and take Him for thy succour, Prince!  
+So- only so, Arjuna!- shalt thou gain-  
+By grace of Him- the uttermost repose,  
+The Eternal Place!  
+Thus hath been opened thee  
+This Truth of Truths, the Mystery more hid  
+Than any secret mystery. Meditate!  
+And- as thou wilt- then act!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+United to thisReason,[^44]purified, controlling the self by firmness, having abandoned sound and the other objects of the senses, having laid aside passion and malice,(51)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+United to the Reason purified, controlling the self by firmness, having abandoned sound and the other objects of the senses, having laid aside passion and malice,(51)
+
+**बुद्ध्या**by reason; **विशुद्धया** (by) purified; **युक्तः** united; **धृत्या** by firmness; **आत्मानं** the self; **नियम्य** having controlled; **च** and; **शब्दादीन् = शब्दः आदिः येषाम् तान्** hearing, beginning, whose, they; **विषयान्** objects (of the senses); **त्यक्ता** having abandoned; **रागद्वेषै = रागः च द्वेषः च** passion, and, hatred, and; **व्युदस्य** having thrown off; **च** and.
 </details>

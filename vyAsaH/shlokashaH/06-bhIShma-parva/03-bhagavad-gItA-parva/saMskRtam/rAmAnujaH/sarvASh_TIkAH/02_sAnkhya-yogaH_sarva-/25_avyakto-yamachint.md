@@ -138,4 +138,11 @@ So knowing this self to be possessed of the above mentioned alities, it does not
 <details><summary>Govindacharya</summary>
 
 'This is described as indiscrete, inconceivable, and incorruptible. Knowing this to be so, thou hast no cause for regret.'
+
+Avyakta=indiscrete or indiscernible, because ātmā is such an entity as cannot be palpably demonstrated like the proof that can be given of physical things subjected to the operations of division (by weapons) etc.; ātmā is dissimilar to such perceptible things. (So ātmā is not a percept). Achintya=inconceivable, because it is impossible to think of it as of this or that quality, which is familiar to us as belonging to this or that substance. It differs from all existences and is a unique category by itself. (So ātmā is not concept). And therefore it is avikārya=incorruptible, i. e., intransmutable or unmodifiable. Knowing ātmā to be such, thou (Arjuna) hast no cause for grief!
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“This immortal Soul is said to be unmanifest, inconceivable and unchanging (The Self is vilakshana: - is of a very different kind of a nature). So, knowing the true nature of the Soul, it does not go well with you (a great hero who obtained PaaSupatha-Asthra from Lord Sankara, have great titles like – Paranthapa etc..,) to grieve for the Soul.
 </details>

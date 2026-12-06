@@ -35,9 +35,37 @@ title = "19 य एनम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who thinks it (self) to be a slayer and he who thinks it is slain, both are ignorant (of the truth); it (self) neither slays nor is slain.
+
+Thus the grief that would arise from the death of Bhishma and others has been negated. As to that which would arise from his being a killer, referred to in, "I do not like to kill them" etc. (I. 35), even that is equally groundless. This is being stated: He who etc. It, i.e., the self. Just as the self is not an object of the act of slaying, even so it is not an agent (of it). The reason for this is: It neither etc.
 </details>
 
 <details><summary>Telang</summary>
 
 He who thinks it to be the killer and he who thinks it to be killed, both know nothing. It kills not, is not killed.
+</details>
+
+<details><summary>Ganguli</summary>
+
+He who thinks it (the soul) to be the slayer and he who thinks it to be the slain, both of them know nothing; for it neither slays nor is slain.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who takes the Self to be the slayer, he who takes It to be the slain, neither of these knows. It does not slay, nor is It slain.
+
+> *Note:* Cf. Katha Up. I. ii. 19-20.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who regardeth this[^33]as a slayer, and hewho thinketh he is slain, both of them are ignorant. He slayeth not, nor is he slain.(19)
+
+[^33]: "The_dweller in the body."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who regardeth this as a slayer, and he who thinketh he is slain, both of them are ignorant. He slayeth not, nor is he slain. (19)
+
+**यः** he who; **एनं** this; **वेत्ति** knows; **हंतारं** slayer;**यः** he who; **च**and; **एनं** this; **मन्यते** thinks; **हतम्** slain; **उभौ** the two; **तौ** those; **न** not; **विजानीतः** (two) know; **न** not; **अयं** this; **हंति** kills; **न** not; **हन्यते**is killed.
 </details>

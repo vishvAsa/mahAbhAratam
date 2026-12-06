@@ -302,6 +302,12 @@ There is also a saying from Manu: 'This, verily, is the fulfilment of a Brahmana
 <details><summary>Mahadeva Sastri</summary>
 
 Thus, this most Secret Science has been taught by Me, O sinless one; on knowing this, (a man) becomes wise, O Bhârata and all his duties are accomplished.
+
+Though the whole of the Gîtâ is called Science (Sâstra), yet from the context it appears that the fifteenth discourse alone is here spoken of as the Science, for the purpose of extolling it. In fact the whole teaching of the Gîtâ-Sâstra has been summed up in this discourse. Not the teaching of the Gîtâ-Sâstra only, but the whole teaching of the Veda is here embodied; and it has been said that 'he who knows it (the Asvattha) knows the Veda (xii. 1), and that 'It is I who am to be known by all the Vedas' (xv. 15). On knowing this science as taught above—but not otherwise—a man becomes wise. He has accomplished all duties. Whatever duty a brāhmaṇa of superior birth has to do, all that duty has been done when the real truth about the Lord is known; that is to say, by no other means can a man's duty have been accomplished. And it has been said "All actions, without exception, O son of Pṛthā are comprehended in wisdom" (iv. 33). And here is the saying of Manu:
+
+"This is the fulfilment of the birth, especially for a brāhmaṇa; for, by attaining to this does the twice-born become the accomplisher of all duties, and not other--wise" (xii. 93).
+
+Since you have heard from Me this truth about the Supreme Being, you are a happy man, O Bhārata.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -350,4 +356,20 @@ Thus, this most Secret Science has been taught by Me, O sinless one; on knowing 
 दैवीं प्रकृतिं यो भजति स एव मत्-प्रापक-ज्ञानाधिकारी नान्य इति प्रतिपादयितुं  
 षोडशाध्यायं श्री-भगवानुवाच ।  
 तत्रादौ दैवीं संपदमाह— अभयम् इति त्रिभिः ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्याख्या—हे अनघ अपाप, इति-एतद्, गुह्यतमं गोप्यतमम् अत्यन्तरहस्यमित्येतद् । इदं पञ्चदशाऽध्यायरूपं शास्त्रम् मया उक्तम् कथितम् । अत्र भाष्यम्—ऽयद्यपि गीताख्यं समस्तं शास्त्रम् उच्यते तथापि अयमेवाध्याय इह शास्त्रम् उच्यते स्तुत्यर्थं प्रकरणात् । सर्वो हि गीताशास्त्रार्थोऽस्मिन् अध्याये समासेन उक्तो न केवलं सर्वश्च वेदार्थ इह परिसमाप्तः । ऽयस्तं वेद स वेदवित्ऽ ऽवेदैश्च सर्वैरहमेव वेद्यःऽ ऽइति चोक्तम् ।ऽ इति । एतद्-शास्त्रं यथादर्शितार्थं बुद्ध्वा ज्ञात्वा बुद्धिमान् स्याद् भवेद् नान्यथा । ऽकृतकृत्यश्च कृतं कृत्यं कर्तव्यं येन सः, कृतकृत्यः । विशिष्टजन्मप्रसूतेन ब्राह्मणेन यत्कर्तव्यं तत्सर्वं भगवत्तत्त्वे विदिते कृतं भवेदित्यर्थः । न च अन्यथा कर्तव्यं परिसमाप्यते कस्यचिद् इत्यभि प्रायः । ऽसर्वं कर्माऽखिलं पार्थ ज्ञाने परिसमाप्यतेऽ इति चोक्तम् । ऽएतद् हि जन्मसामग्र्यं ब्राह्मणस्य विशेषतः । प्राप्यैतत् कृतकृत्यो हि द्विजो भवति नान्यथा ॥ऽ (मनु स्मृति-१२।९३) इति च मानवं वचनम् । यत एतत्परमार्थं तत्त्वं मत्तः श्रुतवान् असि ततः कृतार्थस्त्वं भारत इति ॥ऽ इति ॥ तदेवम् अनेन अध्यायेन गीताशास्त्रोक्तं भगवत्तत्त्वं विज्ञाय कृतकृत्यता स्याद् नान्यथेति विशेषतः प्रदर्शितम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+इति अनेन प्रकरेण गुह्यतमं रहस्यतमं संपूर्णं शास्त्रमेव संक्षेपेणेदमस्मिन्नध्याये मयोक्तम् । ब्रह्मतत्त्वज्ञानिनः परब्रह्मभावापत्तिरूपा मुक्तिर्भवतीत्येवंरूपस्यैतदध्यायार्थस्यैव कृत्स्नगीताशास्त्रार्थत्वादित्यभिप्रायः । एतदध्यायार्थरूपं शास्त्रं बुद्ध्वा बुद्धिमान् कृत्स्नशास्त्रार्थज्ञानवान्स्यात्, तथा कृतकृत्यश्च स्याद्गर्वात । अनघ भारतेयनेन यः कश्चिदप्येतद्बुद्ध्वा कृतार्थो भवति; महाकुलप्रसूतः परिशुद्धस्त्वं कृतकृत्योऽसीति किमुत वक्तव्यमिति प्रदर्शितम् ।  
+इति श्रीमत्परमहंसपरिव्राजकसार्वभौमश्रीमद्वैतविद्याप्रतिष्ठापनाभिनवशंकराचार्यसर्वतन्त्रस्वतन्त्रश्रीमद्रामब्रह्मानन्दतीर्थभगवत्पूज्यपादानां शिष्येण श्रीवेङ्कटनायेन कृते ब्रह्मानन्दगिर्याह्वयाने भगवद्गीताव्याख्याने पञ्चदशोऽध्यायः ॥ पञ्चदशोऽध्याये ब्रह्मात्मतत्त्वज्ञिनस्तद्भावापत्तिरूपा मुक्तिरुपवर्णिता । षोडशे तु तदधिकारी निरूप्यते । तत्र ज्ञानाधिकारिविशेषणभूतां दैवीं संपदं त्रिभिः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अध्यायार्थ शास्त्रसमाप्तिद्योतनार्थं चोपसंहरति । इति गुह्यतममिति । हे अनघ हे व्यसनशून्य! इति उक्तप्रकारेण मया इदं प्रसिद्धं गुह्यतमं अतिशयेन गुह्यं इति गुह्यतमं गुह्यादपि गुह्यं शास्त्रं शास्त्ररहस्यं तवानुरोधेन उक्तं कथितम्। हे भारत! हे भरतवंशोद्भव ! पुमान् एतत् शास्त्रं बुद्ध्वा ज्ञात्वा बुद्धिमान् बुद्धिर्विद्यते यस्य सः बुद्धिमान् तत्त्वज्ञानवान् स्यात् भवेत् । बुद्धिमत्त्वेपि किं स्यात् इत्यत आह । किंच कृतकृत्यः कृतं समाप्तिं गतं कृत्यं कर्म यस्य सः कृतकृत्यः भवति । कर्मभिर्निर्मुक्तो भवतीत्यर्थः । ऽसर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यतेऽइति वचनात् । हे ! अनघ! हे भारत! इति संबोधनाभ्यां निष्पापत्वात् शुद्धवंशोत्पन्नस्य तव अग्रे मया उक्तं अन्यस्य अग्रे वक्तव्यं इति संकल्पयितुं अयोग्यं इति सूचितम् ।
 </details>

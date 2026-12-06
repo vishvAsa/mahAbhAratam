@@ -52,6 +52,10 @@ The mode of incarnation, the reality of His body and the cause of His birth are 
 <details><summary>Govindacharya</summary>
 
 'Many births have past for Me; for thee also, Arjuna! I remember them all, but not thou Parantapa!'
+
+This statement: 'Many births have past for Me' is an affirmation of the reality of Incarnations, (and therefore it is no illusion or magic). The example (or analogy) of Arjuna intended by the phrase, 'tavacha' (for thee also), is as a proof of that reality. (That is to say, My Incarnation now is as real as your present birth is real,' and so the past Incarnations of both of us are real).
+
+The manner the Avatāras take place, the essential nature of the bodies assumed, add the purpose fulfilled by the Avatāras are now explained:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -136,4 +140,9 @@ did not ask about it is to just show an example for the births being all real. A
 not मिथ्या and it is not mere प्रतिभास or appearance. When that is true, how can there be doubt  
 about Krisna’s birth being real. The words बहूनि showing relation to count (संख्या सम्बन्ध) and व्य  
 तीतानि showing relation to time indicate that the births are all real.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “O Arjuna! Many of My past births have passed away and you also have taken many births. O Paranthapa! (a scorcher of his enemies, Arjuna) I know all those previous births (because Lord Sri-Krishna is the Supreme Lord, Vibhu). But you (being an individual Soul, aNu) do not know any of them (previous births).
 </details>

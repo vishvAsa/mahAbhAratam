@@ -35,9 +35,35 @@ title = "38 दण्डो दमयतामस्मि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of punishers I am the rod, of those desirous of victory I am policy, of secrets also I am silence, I am the knowledge of the wise.
+
+Of punishers etc. Of punishers, regarding those that chastise, I am the rod; that rod; by which the unruly become controlled is My glory. Of those desirous of victory I am policy consisting of reconciliation[^sr1], etc. Of secrets, with regard to mysteries, I am silence or absence of speech, which keeps a secret. Verily the intention of one who keeps silent is not known. I am the knowledge of the wise, that belongs to men of realization.
+
+[^sr1]: Reconciliation, bribery, dissension and punishment are four methods adopted by kings against enemies.
 </details>
 
 <details><summary>Telang</summary>
 
 I am the rod of those that restrain, and the policy of those that desire victory. I am silence respecting secrets. I am the knowledge of those that have knowledge And, O Arguna!
+</details>
+
+<details><summary>Ganguli</summary>
+
+I am the Rod of those that chastise, I am the Policy of those that seek victory. I am silence among those that are secret. I am the Knowledge of those that are possessed of Knowledge. That which is the Seed of all things, I am that, O Arjuna. There is nothing mobile or immobile, which can exist without me. There is no end, O chastiser of foes, of my divine perfections.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of punishers I am the sceptre; of those who seek to conquer, I am statesmanship; and also of things secret I am silence, and the knowledge of knowers am I.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Of rulers I am the sceptre; of those that seek victory I am statesmanship; and of secrets I am also silence ; the knowledge of knowers am I. (38)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Of rulers I am the sceptre; of those that seek victory I am statesmanship; and of secrets I am also silence; the knowledge of knowers am I. (38)
+
+**दंडः** the sceptre; **दमयतां** of rulers; **अस्मि** (I) am; **नीतिः** policy; **अस्मि** (I) am; **जिगीषतां** of the victory-seekers; **मौनं** silence; **च** and; **एव** even; **अस्मि** (I) am; **गुह्यानां** of secrets; **ज्ञानं** the knowledge; **ज्ञानवतां** of knowers; **अहं** I.
 </details>

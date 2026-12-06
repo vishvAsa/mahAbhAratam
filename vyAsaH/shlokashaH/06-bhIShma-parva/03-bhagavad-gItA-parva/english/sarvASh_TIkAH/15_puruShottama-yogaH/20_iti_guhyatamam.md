@@ -35,6 +35,10 @@ title = "20 इति गुह्यतमम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Thus this most secret doctrine has been expounded by Me, O sinless one. Knowing this, one becomes wise, and accomplished are all his duties, O descendant of Bharata.
+
+The subject-matter of the chapter is being concluded: Thus etc. Thus, in this brief way, this most secret, esoteric, doctrine has been expanded by Me in full, and not merely a chapter of twenty verses, O sinless one, one free from vice. Hence, knowing this doctrine taught by Me, any and every one becomes wise, truly enlightened, and accomplished are his duties. Therefore it goes without saying, O descendant of Bharata, that your duties are accomplished (having known the secret doctrine).
+
+Having cut asunder the mundane tree, the Lord has in this fifteenth chapter called 'the way to the supreme Spirit', clearly taught the supreme state.
 </details>
 
 <details><summary>Telang</summary>
@@ -68,4 +72,59 @@ Thus, O sinless one! have I proclaimed this most mysterious science. He who know
 [^telang_15_p1_n13]: Cf. Svetâsvatara, p. 294.
 
 [^telang_15_p1_n14]: The two are the whole collection of things as they appear and their material cause. The supreme being is a third principle.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Knowing this, O Bharata, one will become gifted with intelligence, and will have done all he needs do.' [^g6_6_39_1_n1] [^g6_6_39_1_n2] [^g6_6_39_1_n3] [^g6_6_39_1_n4] [^g6_6_39_1_n5] [^g6_6_39_1_n6] [^g6_6_39_1_n7] [^g6_6_39_1_n8] [^g6_6_39_1_n9]
+
+[^g6_6_39_1_n1]: The 'Aswattha' is the sacred Indian fig tree, here emblematical of the course of worldly life. Its roots are above; those roots are the Supreme Being. Its branches are below, these being the inferior deities. Its leaves are the sacred hymns of the Vedas, i.e., as leaves keep the tree alive and even conduce to its fruits, so the Vedas support this tree and lead to salvation.
+
+[^g6_6_39_1_n2]: Upwards and downwards i.e., from the highest to the lowest of created things. Enlarged by the qualities, i.e., the qualities appearing as the body, the senses, etc. The sprouts are the objects of sense, being attached to the senses themselves as sprouts to branches. The roots extending downwards are the desires for diverse enjoyments. Thus Telang, following the commentators.
+
+[^g6_6_39_1_n3]: Joined to the qualities, i.e., perceiving objects of sense or experiencing pleasure and pain.
+
+[^g6_6_39_1_n4]: "Atmani" in the first line is "in the body" as explained by Sreedhara and others: "in the understanding" as explained by Sankara. It seems, however, to be used in the general senses of "themselves", without particular reference to either body or understanding. An Akritatman is one whose soul is not made or formed; generally, "a person of unsubdued passions."
+
+[^g6_6_39_1_n5]: There can be no question that Soma here means the moon and not the Soma juice quaffed in sacrifices, or sap. It is the moon that supports, nourishes all herbs and numerous passages may be quoted from Hindu sacred literature to show this. Mr. Davies, therefore, clearly errs in rendering Soma as "the savoury juice."
+
+[^g6_6_39_1_n6]: The four kinds of food are: that which is masticated, that which is sucked, that which is licked, and that which is drunk.
+
+[^g6_6_39_1_n7]: Apohanam is loss or removal. It is a well-known word and its application here is very natural. I am memory and knowledge (to those that use them for virtuous acts). I am the loss of these faculties (to those that engage in unrighteous acts). Mr. Davies erroneously renders it as "The power of reason."
+
+[^g6_6_39_1_n8]: Kutashtha is rendered by K. T. Telang as "the unconcerned one", by Mr. Davies as "the lord on high." I incline to the scholiasts who explain it as "the uniform or the unchangeable one."
+
+[^g6_6_39_1_n9]: Sarvabhavena is explained by Sankara by Sarvatma-chintaya (thinking Me to be the soul of everything). Sreedhara explains it as Sarvaprakarena. Why may it not mean "with the whole soul" or "with excess of love."
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Thus, O sinless one, has this most profound teaching been imparted by Me. Knowing this one attains the highest intelligence and will have accomplished all one's duties, O descendant of Bharata.
+
+> *Note:* Highest intelligence—which realises the Brahman.
+
+*The end of the fifteenth chapter designated: The Way to the Supreme Spirit.*
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Now is the sacred, secret Mystery  
+Declared to thee! Who comprehendeth this  
+Hath wisdom! He is quit of works in bliss!
+
+*HERE ENDETH CHAPTER XV OF THE BHAGAVAD-GITA, Entitled "Purushottamapraptiyog," Or "The Book of Religion by Attaining the Supreme."*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Thus by Me this most secret teaching hath been told O sinless one. This known, he hath become illuminated and hath finished his work, O Bhârata.(20)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Thus by Me this most secret teaching hath been told, O sinless one. This known, he hath become illuminated, and hath finished his work, O Bhârata. (20)
+
+**इति** thus; **गुह्यतमं** most secret; **शास्त्रम्** teaching; **इदं** this; **उक्तं** spoken; **मया** by me; **अनघ** O sinless one; **एतत्** this; **बुध्वा** having known; **बुद्धिमान्** wise; **स्यात्** may become; **कृतकृत्यः = कृतं कृत्यं येन सः** work, done, by whom, he; **भारत** O Bhârata,
+
+**
 </details>

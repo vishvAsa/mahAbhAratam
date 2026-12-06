@@ -239,4 +239,31 @@ The 'study of the Vedas' is devotion to the Vedic study with the conviction that
 <details><summary>Govindacharya</summary>
 
 'Fearlessness, purity of heart, settlement in Jñāna-yoga, charity, self-restraint and sacrifices, sacred study, penance, uprightness;
+
+Ṣrī Yamunāchārya, Gītārtha-Saṅgraha: (Stanza, 19). 'Natures Divine and Undivine', — is Sixteenth's lore To Law to bind; Truth's wisdom, and discipline sure.
+
+IN the preceding three Lectures (xiii-xiv-xv), the topics dealt with were:
+
+(1). The essential natures of matter and spirit (or soul) when separate, and when in conjunction;
+
+(2). That conjunction was the result of attachment to matter's qualities (guṇas), and that separation was the result of non-attachment thereto;
+
+(3). That matter and spirit,—in whatever condition they be,—both constitute Bhagavān's Glorious kosmos;
+
+(4). That Bhagavān, the Container (or Owner of such Glory, is distinct from the contained (or what is owned) viz: that which is comprised of the matter-stuff (achit) and the spirit-stuff (chit) of the twofold division,—the bound and the freed (souls),—inasmuch as He is possessed of such attributes and powers as (1) Infinity, (2) Pervasion, (3) Sustenance, and (4) Lordship, Paramount.
+
+In order now to strengthen conviction in all that has been said, adherence or submission to Ṣāstra's authority is inculcated. This is done by instituting a comparison between the Divine (Daiva)[^gov_16_1_1] and Non-divine (Āsura)[^gov_16_1_2] natures, found in creation who respectively profess and disown allegiance to Ṣāstra.[^gov_16_1_3]
+
+[^gov_16_1_1]: Vide: Bṛi: Up°: III-3
+
+[^gov_16_1_2]: Vide: Bṛi: Up°: III-3
+
+[^gov_16_1_3]: Vide note 2, p: 37.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “Absolutely no fear, purity of mind (without Raajasic and Thaamasic GuNa-s), well established in Jnaana (that the Self is different from the Paancha-Bhauthika-Sariira), charity (to the deserving), self-control, Yajna-s (worship the Supreme Lord Sriman-Narayana with Pancha-Yajna-s, without any expectations), study of the Vedha-s, austerity and thri-karaNa-SuDhdhi - straightforwardness in thoughts, talk and actions (are some of the qualities of people with Divine nature).
+
+अहिंसा सत्यम् अक्रोधस् त्यागः शान्तिर् अपैशुनम् - दया भूतेष्व् अलोलुप्त्वं मार्दवं ह्रीर् अचापलम् ॥१६-२॥
 </details>

@@ -86,6 +86,10 @@ Beholding the Lord in a most marvellous form, Arjuna, bent with great awe, salut
 <details><summary>Govindacharya</summary>
 
 38½. 'Vāyu, and Yama, Agni and Varuṇa, and the moon art Thou; the Grand-sire and the Great Grand-sire'.
+
+Hence by all terms such as Vāyu etc., Thou alone art implied:
+
+Thou art the Great Grand-sire: The Prajāpatis are the Patriarchs of all creatures. The Father of the Prajāpatis is Hiraṇyagarbha, and therefore Thou art the Grand-Sire = Pitāmaha. Of Hiraṇyagarbha also, Thou art the Father and therefore the great Grand-sire of creatures = Prapitāmaha; the sense being that every term such as Pitāmaha, is Thy name by the fact of Thy being the indwelling Soul of all viz., Hiraṇyagarbha etc.,
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -384,4 +388,9 @@ Page 64 of 89
 जुहुराणमेन: भूयिष्ठां ते नम उक्ति विधेम । - भूयिष्ठां ते नम उक्ति विधेम – we will do namaskara to you very  
 
 many times. That is what Arjuna is doing here.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Supreme Lord Sri-Krishna! You are Vaayu (the wind-god), Yama (the god in-charge of Dharma and/or death), Agni (the fire-god), VaruNa (the rain-god), SaSaanka (the Moon), Prajaapathi (Brahma and creators like Dhaksha, KaShyapa etc.., in-charge of progeny) and the great-grand-father (Prajaapathi is like a father to all of us, Prajapathis’ father, the four-faced-Brahma is the grand-father and Brahma’s father, the Supreme Lord Sriman-Narayana is the Great-Grand-Father). Salutations and Salutations a Thousand times to You, O Supreme Lord Sri-Krishna! And again and again repeated Salutations to You.
 </details>

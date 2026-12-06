@@ -35,6 +35,8 @@ Gifts given without thought of return of favours and with the feelings, 'These g
 <details><summary>Govindacharya</summary>
 
 'That is considered Sātvika-gift, which thus: 'it ought to be given,' is given, to one unable to return; (given) in place, in time, and to recipient, meet.'
+
+'The gift ought to be given,' as a duty, and not in expection of a reward. The gift is to be given to one who can render nothing back; in due place, at due time, and to a proper recipient. Such gift is said to be Sātvikam.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -112,4 +114,11 @@ daana.
 तद्धि पात्रं प्रचक्षते’ (या.स्मृ.आ. 200). One whose conduct is good is a deserving person and not does  
 
 not become deserving by mere education or birth it is said. Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“dhaanam should be done (gifts for charity), with the conviction that it is our duty to give, with no expectation of rewards or returns, and to a person who cannot reciprocate (unlike, give something today and in future, expect something from them), at proper place and time and to a deserving person (for use in serving Bhagavaan Sri-Krishna), is Saathvik in nature.
+
+(King Sibi gave his flesh to save a dove & some donate blood to save a life)
 </details>

@@ -35,9 +35,51 @@ title = "14 मात्रास्पर्शास्तु"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 O son of Kunti, sense-contacts (with objects) result in heat and cold, pleasure and pain. They are subject to coming and going and are transient; (therefore), O descendant of Bharata (Arjuna), (just) endure them.
+
+It may be said: "I am not grieving for those who are dead or living, but for myself who am miserable on account of their loss and so forth." This is being answered: O son of Kunti, etc. Those by which the objects of the senses are perceived are called mātrā, i.e., the functions of the senses; their contact, or connection, with the objects produces the sensations of heat, cold, etc. But as they are subject to coming and going, they are transient, fleeting. Therefore endure them, put up with them. Just as contacts occasioned at particular times with rain, sunlight, etc., by their very nature give rise to cold, heat, etc., even so the connection and disconnection with desired objects give rise to pleasure, pain, etc. And as these are transitory, it is becoming of a wise man like you to endure them, and not to yield to mirth or despondency on account of them.
 </details>
 
 <details><summary>Telang</summary>
 
 Bear them, O descendant of Bharata!
+</details>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, endure them.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Notions of heat and cold, of pain and pleasure, are born, O son of Kunti, only of the contact of the senses with their objects. They have a beginning and an end. They are impermanent in their nature. Bear them patiently, O descendant of Bharata.
+
+> *Note:* They have a beginning and an end: as distinguished from the Permanent Self. The more one is able to identify oneself with the Permanent Self, the less one is affected by the agreeable and disagreeable conditions of life.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The contacts of matter, O son of Kuntî, givingcold and heat, pleasure and pain, they come andgo, impermanent; endure them bravely, OBhârata.(14)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The contacts of matter, O son of Kuntî, giving cold and heat, pleasure and pain, they come and go, impermanent; endure them bravely, O Bhârata. (14)
+
+** मात्रास्पर्शाः = मात्रायाः स्पर्शाः** of the matter, the touches; **तु** indeed
+
+; **कौंतेय**
+
+O Kaunteya; **शीतोष्णसुखदुःखदाः = शीतं च उष्णं च सुखं च दुःखं च ददति इति**
+
+cold, and, heat, and, pleasure, and pain, and, give; thus **आगमापायिनः = आगमः च अपायः येषां ते,**
+
+coming, and, going, and, whose, they; **अनित्याः**
+
+transitory; **तान्**
+
+these; **तितिक्षस्व**
+
+bear (thou); **भारत**
+
+O Bhârata.
 </details>

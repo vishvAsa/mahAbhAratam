@@ -80,6 +80,16 @@ purity of mind, viz., absence of thought about subjects other than the self - th
 <details><summary>Govindacharya</summary>
 
 'That is called Mental Austerity, which consists in good temper, benevolence, quietude, self-control, and purity of purpose.'
+
+Manaḥ-prasādaḥ = Good-temper, or mind kept free of anger etc., Saumyatvam = Benevolence, or mind filled with love for others' happiness.
+
+Maunam = Quietude, or by will restraining the function of speech.
+
+Ātma-vinigrahaḥ = Self-control or fixing the mind or keeping the mind engaged in the (holy) objects of contemplation.
+
+Bhāva-saṃśuddhiḥ = Purity of purpose = Absence of thoughts wandering away on subjects other than ātma.
+
+These constitute the Mental Tapas or Austerity of the mind.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -178,4 +188,9 @@ primary in these and does not mean one is not involved in the other. Because it 
 so there is no विरोध with that.  
 
 Page 31 of 48 [[P32]] Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Tranquility - placidity, serenity (benevolence, no anger and hatred) ,silence (controlling what we speak and observing silence at least on some important days and at specific times, like Pradhosham etc..,), Self-Control (keeping the Self focused on Bhagavaan Sri-Krishna), purity of thought (not diverting the thoughts onto sinful and lustful subjects leading to sense gratification in privacy), is Austerity of the Mind.
 </details>

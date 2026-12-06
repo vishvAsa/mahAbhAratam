@@ -128,6 +128,24 @@ Now, Sri Krsna distinguishes the Buddhi or mental disposition concerned with tho
 <details><summary>Govindacharya</summary>
 
 'In this¹ there is no loss of effort, nor can any harm accrue. Even an iota of this Dharma² saves from great fear.'
+
+Any little effort that may have been made in this,¹ viz, karma-yoga, is not in vain. Abhikrama means ārambha=beginning (i. e, effort). Nāṣa=destruction, i. e., the destruction or loss, that the effort is means to a certain fruit.
+
+No failure of fruit attends even when a duty begun is not completed on account of interruptions intervening. And no harm whatever will accrue if it be interrupted at the commencement itself.
+
+'Even an iota of this dharma saves from great fear:' viz., the fear of sasmsāra (mundane career).
+
+This same truth is further elaborated in verse:—
+
+'Neither here, nor hereafter, is there loss to him, Pārtha!' (Bh: Gī. VI-40).
+
+There are other ways (or efforts) both secular (laukik) and Scriptural (Vaidik), which when interrupted become abortive, and are moreover attended with evil consequences.[^gov_2_40_1][^gov_2_40_2]
+
+[^gov_2_40_1]: That is Karma-Yoga or doing works as duty with no interest in fruit. This is the philosophy of action.
+
+[^gov_2_40_2]: Dharma here means the right performance of work,
+
+The difference between the wisdom of performing fructiferous action (kāmya), and the wisdom of performing action with final deliverance (moksha) as aim, is now pointed out:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -348,4 +366,11 @@ ashvamedha – even if small vaikalya is there, it will lead to great pratyavaya
 fruits, svarga etc will not come and also it will lead to ब्रह्मरक्षस्त्व etc.  
 
 So the greatness of Karmayoga was told. Karmayoga and jn~Anayoga are angas (accessories) to Bhaktiyoga. In our Siddhanta, Karmayoga can lead to either Jn~Anayoga or directly Bhaktiyoga. This is a special aspect of our siddhanta.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“In this Karma-Yoga, there is no effort that will be lost nor any accumulation of sin due to incomplete performance. Even a little of this Dharma (Karma-Yoga) practiced, will protect a person from the great fear of endless and repeated cycles of Births-&-Deaths.
+
+(Transmigration from one body to another, from time immemorial, millions of times, with no end in sight, can certainly be brought to an end by practicing this Karma-Yoga, Nishkaama-Karma, doing every action with all the results, Karma-Phalam renounced).
 </details>

@@ -99,7 +99,29 @@ Because of the self being the only end of Yoga, and because of there being no ga
 
 <details><summary>Govindacharya</summary>
 
-'He is specially distinguished, who looks with equal eye on friends or comrades, foes or strangers, neutrals, born-enemies or kinsmen, on the virtuous or the vile.'footnote{Bhāgavata, IV-20-13: 'Samas samānottama-madhyamādhamaḥ.'}
+'He is specially distinguished, who looks with equal eye on friends or comrades, foes or strangers, neutrals, born-enemies or kinsmen, on the virtuous or the vile.'[^gov_v_6_9_1]
+
+[^gov_v_6_9_1]: Bhāgavata, IV-20-13: 'Samas samānottama-madhyamādhamaḥ.'
+
+Suhṛit = friend, or he who, taking no account of the differences in age, wishes one well.
+
+Mitra = comrade or compeer, is one who is of equal age, who wishes one well.
+
+Ari = foe, is one who for a given cause, wishes one ill.
+
+Udāsīna = stranger, is one who has no cause to be either a friend or a foe.
+
+Madhyastha = neutral, is one who from birth is neither a friend nor a foe.
+
+Dveshya = a born-enemy, or one who bears ill-will from birth.
+
+Bandhu = kinsman, or one who bears good-will from birth.
+
+Sādhu = the virtuous man, or he who always walks in the path of rectitude.
+
+Pāpa(ḥ) = the vile or the wicked man who walks the path of iniquity.
+
+The Yuktaḥ is the man, who has ceased from all relationship with the world, i. e., who has to gain nothing from friends, foes, etc., And therefore he has an equal eye on all. In his case, all opposition or inimicality is absent. Such a person is competent to engage in meditative practice.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -237,4 +259,11 @@ should aspire for साधुसङ्ग – the company of the wise because i
 this answer is – the Yogi told here is not in that stage. He is one who has heard shastras and has done his duties and is in a state where he is very fit for attaining the vision of the Self. For such a Yogi, there is no gain or loss from even the virtuous or sinners. For him a calm isolated place etc. are needed. So he has equal disposition towards all of them too is the bhava. The Page 16 of 78 [[P17]] state where one is fit for Yoga was told earlier also. What is told here is about a Yogi who is in a
 
 much more advanced state which is indicated as विशिष्यते.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Only that person who treats a well-wisher, a friend, a reluctant one, the indifferent, an enemy, a person who hates, a relative, the virtuous and even the sinful, as the same (as another Soul in a different body), is said to be excelling in every aspect for the true practice of Yoga.
+
+(SuhRuth is well-wisher, Mithra is friend, Ari is enemy, Udhaasiina is indifferent, MaDhyasTha is neutral, Dhveshi is one who hates, BanDhu is a relative, SaaDhu is virtuous who follows the Scriptures and Paapi is a sinful person and all these persons are to be treated the same, by a true practioner of Karma-Yoga).
 </details>

@@ -68,5 +68,18 @@ The sense is that it is born only from this combination, i.e., is born as a comp
 
 <details><summary>Govindacharya</summary>
 
-'He sees, indeed, who sees alike in all beings the abiding lord transcendant; the undecaying amid the decaying.'footnote{Vish: Pur: VI-7-58: 'Pradhānādi viśeshāntam etc.'}
+'But others who, knowing not thus, (merely) contemplate after hearing from others, do verily (also) overcross death; also those of (simple-) faith in hearing (what is told them.')
+
+Others again there are, incompetent to walk the Paths of Karma etc,—leading to soul-vision,—who listen to the teachings of sages, the seers of truth; and then by treading the Paths of Karma etc., contemplate on ātma. These perceive ātma and cross beyond death. Also those who are able only to believe in what they hear from others, get purged of their sins, and are gradually enabled to embark on the several Paths (laid down) viz., Karma-Yoga etc., and thus pass over death. 'Api' = also, signifies the degrees of competency or capacity (that different sets of men have).
+
+Now, in order to discriminatingly understand the matter-bound soul, it is pointed out that whatever comes into being, movable or unmovable, is a product of the union of sentient and insentient substances, chit and achit.
+
+Whatsoever thing—how so ever minute the mobile or immobile is seen springing up into existence, it is so from the mutual conjunction of (matter) and (soul). It is always a compound existence, never independent of each other.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bharatharshabha! (Arjuna, the best in the Bharatha-vamSa) Any and all beings that are born (that came into existence), moving or non-moving (gods, humans, animals and plants / trees), know that it is through the coming together of the Kshethra (the field - body) and the Kshethrajna (the knower of the Field - Soul).
+
+(the Body and the Soul coming together means - the two – Kshethra and Kshethrajna are coming together as a compound of the two and never as separate entities. There is Soul in all non-moving objects like trees and plants also. The Soul is forced to accept a body proportionate to the Karma-Phalam it has to go through, as sura – gods, nara – humans, thiryak – animals, birds and snakes - whose vertebral column is horizontal, and sThaavara – non-moving beings - trees and plants. But the Souls in plants and trees are in a compacted stage with respect to their Jnaana. How the Soul accepts its next body as a god, human, animal or a plant or tree, based on their PuNya and Paapa Karma-s, is explained systematically in the BRuhadhaaraNyaka-Upanishat 4-4-5: “ … साधु-कारी साधुर् भवति, पाप-कारी पापो भवति, पुण्यः पुण्येन कर्मणा भवति पापः पापेन ।…).
 </details>

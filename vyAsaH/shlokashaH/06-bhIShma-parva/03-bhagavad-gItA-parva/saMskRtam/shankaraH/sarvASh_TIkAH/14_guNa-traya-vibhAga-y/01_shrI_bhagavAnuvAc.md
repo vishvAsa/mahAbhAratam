@@ -385,6 +385,16 @@ And the Lord shows the infallibility of this Perfection:
 <details><summary>Mahadeva Sastri</summary>
 
 I shall again declare that sublime knowledge, the best of all knowledges; which having learnt, all the sages have passed to high perfection from here.
+
+It has been said that all that is born is produced by the conjunction of Kshetra and Kshetrajña.—How can it be so?—The present discourse is intended as an answer to this question.
+
+Or the connection may be explained thus: With a view to show that it is Kshetra and Kshetrajña, both dependent on the Îsvara,—but not independent in themselves as the Sânkhyas hold,—that constitute the cause of the universe, it has been stated that the dwelling (of the Kshetrajña) in the Kshetra (i. e., his self-identification with Kshetra) and his attachment for the Guṇas form the cause of saṁsâra (xiii. 21).—In what Guṇas and in what way is He attached? What are the Guṇas? How do they bind him? How is liberation from the Guṇas attained? What are the characteristics of a liberated soul?—With a view to answer these questions, the Lord proceeds as follows:
+
+The Blessed Lord said:
+
+Though declared more than once in the preceding discourses, I shall again declare that knowledge which is sublime as concerning itself with the Supreme Being, and which is the best of all knowledges as productive of the best result. 'All knowledges' does not refer to those which have been spoken of as knowledge in the verses xiii. 7-10, but to those kinds of knowledge which relate to sacrifices and other such things to be known. These (latter kinds of knowledge) do not lead to salvation, whereas the knowledge which is going to be imparted in this discourse does lead to salvation. So, the Lord praises this latter knowledge by the epithets 'sublime' and 'best,' in order to rouse interest in the minds of the hearers. And having learnt this knowledge, all the sages (munis)—the saṃnyâsins, those who are devoted to contemplation (manana)—have passed from here—from this bondage of the body—to high perfection, known as moksha or liberation.
+
+The Lord now proceeds to declare that this knowledge unfailingly leads to perfection:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -430,4 +440,23 @@ I shall again declare that sublime knowledge, the best of all knowledges; which 
 पर-ब्रह्म-विषयकत्वात् परम् ।  
 सर्वेषां यज्ञ-तपोदानतत्-फल-ज्ञेय-विषयाणां ज्ञानानाम् इदम् एव ज्ञानम् उत्तमम् , सर्वोत्कृष्ट-कैवल्य-फलत्वात् ।  
 ज्ञान-फलस्य कर्मफलवैलक्षण्यमुपलम्भयति—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+परमात्मज्ञानसाधनमिति । श्रवणादिकमित्यर्थः । बहिरङ्गानां यज्ञादीनामिति । अत्र निर्धारणे षष्ठी । प्रकृत्यर्थतावच्छेदकस्य बहिरङ्गत्वरूपविशेषणविशिष्टस्य यज्ञादिलक्ष्योत्तमत्वेन निर्धारणीयान्तरङ्गज्ञानसाधनासाधारणत्वान्निर्धारणयोतकस्य मध्य इत्यस्यासङ्गतिरित्यपि तथापि ज्ञानसाधनानामित्यनेनैव मध्य इत्यस्य संबन्धः । ज्ञानसाधनत्वं चोद्देश्यसाधारणं भवत्येव । उत्तमत्वं हि सावधिकं तद्वधि च तदेव यत उत्तमत्वं व्यावर्तते तानि यज्ञादीनि षष्ठी चावधित्वरूपसंबन्धार्था संबन्धत्वेन तत्प्रतिपादनाच्च पञ्चमी । पञ्चमीप्रयोगस्तु युक्तः । यद्वापेक्ष्येति शेषस्तथासति यज्ञादीनामपेक्ष्योत्तममित्यन्वयेनानुपपत्तिः । एतेन नलमानित्वादीनामित्वपि व्याख्यातम् । ज्ञानमात्रस्य फलाजनकत्वाज्ज्ञानस्यानुष्ठानपर्यन्तस्य विवक्षिततया ज्ञात्वेत्यस्यानुष्ठायेति विवरणम्
+
+१-४ ॥ कम्पादिमत्त्वेनेति । उपदर्शयन्तीत्यनुषज्यते । पुरुषं प्रतीत्यस्य पुरुषनिरूपितत्वमर्थः । अन्वयश्चास्य परतःकै कपदार्थैकदेशे परतन्त्र्ये पुरुषंप्रतीति प्रामादिक पाठो वा । तर्हीति । प्रकृतेर्गुणन्त्रयात्मकत्व इत्यर्थः । कथं प्रकृतिसंभवा इति । गुणा इति शेषः । अमेदे कार्यकारणभावासंभवदिति भावः । परस्परेति । अङ्गाङ्गिभावलक्षणविषमावस्थारूपो यः पूर्वावस्थान्यथाभावरूपः परिणामस्तद्विशिष्टा गुणाः पूर्वावस्थया साम्यलक्षणया विशिष्टानां गुणानां कार्यभूता इत्यर्थः । ये निबध्नन्तीत्यन्वयः । ते प्रकृतिसंभवा गुणा इति बोध्याः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+परं परवस्तुविषयकं ज्ञानं ज्ञायतेऽनेनेति ज्ञानं परमात्मज्ञानसाधनं भूयः पुनः पूर्वाध्यायोक्तमपि प्रकर्षेण विस्तरेण वक्ष्यामि। कथंभूतम्? ज्ञानानां ज्ञानसाधनानां यज्ञादीनां मध्ये उत्तममुत्कृष्टम्, अन्तरङ्गत्वेन बहिरङ्गयज्ञादिभ्यो‍ऽतिशयितत्वात्। अत एवाह— यज्ज्ञात्वानुष्ठाय मुनयः सर्वे इतः संसारबन्धात्परां सिद्धिं मुक्तिं गताः॥ एतदेव विवृणोति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+श्रीः । शरीरात्मविवेकेन संसारो जायते मृषा । इत्युक्तविशदार्थाय प्रस्तुतोऽध्याय ईर्यते ।  
+भगवान् पुरुषस्य संसारनिरसनोपायं वक्तुं अभ्यायं आरभमाणः सन् तावत् संसारनिवर्तकं ज्ञानं अपृष्टमपि वात्सल्यात् श्रोतृबुद्धिप्ररोचनार्थं स्तौति । परंभूय इति । हे अर्जुन ! अहं पूर्वं प्रथमं उक्तमपि भूयः पुनः ज्ञानानां सत्त्वरजस्तमात्मकानां प्रत्ययानां परं उत्कृष्टं ज्ञानं प्रकाशकं ज्ञानं प्रवक्ष्यामि प्रकर्षेण कथयामि । कथंभूतं ज्ञानम् । उत्तमं उद्गतं तमो तमोगुणः यस्मात् तत् उत्तमं सर्वे समस्ताः मुनयः यथाश्रुतं मननशीलाः मुनयः यत् ज्ञानं ज्ञात्वा स्वरूपत्वेन अनुभूय इतः देहपातात् ऊर्ध्वं परां सर्वोत्कृष्टां चरमपुरुषार्थलक्षणां सिद्धिं स्वरूपावस्थितिं गताः प्राप्ताः । मननेन मुनयो भूत्वा मुक्ताः अभूवन्नित्यर्थः ।  
+पुनरपि ज्ञानस्तुत्या उक्तस्वरूपं गमयति । इदमिति । मुनयः इदं वक्ष्यमाणत्वेन प्रतिश्रुतं ज्ञानं ज्ञप्तिस्वरूपं उपाश्रित्य अहं इति अंगीकृत्य मम सत्यज्ञानादिलक्षणस्य साधर्म्यं समानधर्मस्य भावः साधर्म्यं समानधर्मतां मद्रूपतां आगताः प्राप्ताः देहाध्यासेन मां विस्मृत्य संसारे अनुसरंतः संतः पुनः प्रबुद्धा इव भ्रमवृत्त्या स्वात्मानं मां प्राप्ताः । ननु-त्वत्प्राप्तौ को वा पुरुषार्थस्तत्राह । ये मुनयः मम साधर्म्यं आगताः प्राप्ताः ते मुनयः सर्गेऽपि अनादि-
 </details>

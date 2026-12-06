@@ -214,3 +214,8 @@ was told as शुचीनाम् श्रीमताम् etc has become 
 
 which indicate the great families in which he is born.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kuru-Nandhana! (Arjuna, born in the Kuru-VamSa) Having taken birth in that kind of a family of the pious and the prosperous or in a family of great Yogi-s, an unsuccessful Yogi regains that mental disposition, that Yogi had in the earlier births. From that level of spiritual disposition, a Yogi strives for full perfection in Yoga and attains Liberation.
+</details>

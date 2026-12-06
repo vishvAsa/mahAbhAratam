@@ -35,9 +35,46 @@ title = "04 दम्भो दर्पोऽभिमानश्च"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Ostentation, arrogance, self-conceit, anger, rudeness, and ignorance belong, O Pārtha, to one who is born for demoniac wealth.
+
+The demoniac wealth is being stated; Ostentation, etc. Ostentation, sanctimoniousness; arrogance, pride due to wealth, learning, etc.; self-conceit, already explained; anger, well known; rudeness, harshness; ignorance, want of discrimination. Demoniac implies fiendish also. These qualities, ostentation, etc., are found in one who is born to attain demoniac wealth—the attributes of demons and fiends.
 </details>
 
 <details><summary>Telang</summary>
 
 Ostentatiousness, pride, vanity, anger, and also harshness and ignorance (are) his, O son of Prithâ! who is born to demoniac endowments.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Hypocrisy, pride, conceit, wrath, rudeness and ignorance, are, O son of Pritha, his who is born to demoniac possessions.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Ostentation, arrogance and self-conceit, anger as also harshness and ignorance, belong to one who is born, O Pârtha, for an Asurika state.
+
+> *Note:* Asurika: demoniac.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Deceitfulness, and arrogance, and pride,  
+Quickness to anger, harsh and evil speech,  
+And ignorance, to its own darkness blind,-  
+These be the signs, My Prince! of him whose birth  
+Is fated for the regions of the vile.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Hypocrisy, arrogance and conceit, wrath and also harshness and unwisdom are his who is born, O Pârtha, with demoniacal[^310]properties.(4)
+
+[^310]: "Asuric; the Asuras were the enemies of the Suras for Gods."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Hypocrisy, arrogance and conceit, wrath and also harshness and unwisdom, are his who is born, O Pârtha, with demoniacal properties,(4)
+
+**दंभः** hypocrisy; **दर्पः** arrogance **अभिमानः** pride; **च** and; **कोधः** wrath **पारुष्यं** harshness; एव even; **च** and; **अज्ञानं** ignorance; **च** and **अभिजातस्य** of the born, **पार्थ** O Pârtha; **सपदं** to the endowment; **आसुरीम्** (to) demoniacal.
 </details>

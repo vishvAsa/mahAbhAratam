@@ -376,6 +376,12 @@ So also, I am the bhuta-bhavanah, originator of beings, one who gives birth to o
 <details><summary>Mahadeva Sastri</summary>
 
 Nor do those beings dwell in Me; behold My Divine Yoga! Sustaining all beings, but not dwelling in them, is My Self, the cause of beings.
+
+And yet these beings, from Brahmâ downwards, dwell not in Me; behold My Divine working, the Divine Mystery, the real nature of the Self. Accordingly, the śruti speaks of the unattached condition of the Self, seeing that He is unconnected with any object: "Devoid of attachment, He is never attached."—(Brih. Up. 3-9-26.)
+
+Behold, there is yet another mystery. Though unattached, My Self supports all beings, but does not dwell in them, as shown above with reasons.*—Then how to justify the Lord's words, 'My Self'?—We answer: Separating (from the Real Self) the aggregate of the physical and other material environments, and regarding that aggregate as the 'I', the Lord speaks of the Self as 'My Self',—so far following only the popular conception; not certainly that He believes, as the masses ignorantly believe, that the Âtman, the Self, is distinct from Himself.† And further it is Myself that cause all beings to come into being, that cause all beings to grow.
+
+By way of illustrating by an example what has been taught in the two preceding verses, the Lord says:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -473,4 +479,10 @@ Nor do those beings dwell in Me; behold My Divine Yoga! Sustaining all beings, b
 अस्त्व् एवं त्वद्-भावारूढानां तेषां कृत-कृत्यत्वात् ।  
 प्रकृते तावद् यथा देहादि-जन्म-स्थिति-भङ्ग-कर्मणा जीवः श्लिष्यते, तथा त्वम् अपि भूत-ग्राम-जन्म-स्थिति-भङ्ग-कर्मणा श्लिष्यस इत्य् आकाङ्क्षायाम् ‘मया ततम् इदम्’ इत्यादि-श्लोक-द्वयेन  
 यो ऽर्थो ऽभिहितः तम् एतम् अर्थं दृष्टान्तेन स्पष्टयति—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+भूतानि चराचरात्मकानि भावयत्युद्भावयतीति भूतभावनः, तथा भूतानि बिभर्ति पोषयतीति भूतभृत्, भूतभावनो भूतभृच्चापि सन्मात्मा न भूतस्थः परमार्थतो न भूतसंबन्धी, भूतानां कल्पितत्वात्। न हि कल्पितेन रजतत्वेन शुक्तेर्वस्तुतः संबन्धोऽस्ति। तथा च शुक्तावारोपितस्य रजतत्वस्य वास्तवारजतात्मकशुक्तितत्त्वाविघातकत्ववद्ब्रह्मण्यारोपितस्य द्वैतप्रपञ्चस्य वास्तवाद्वैतस्वरूपब्रह्मतत्त्वाविरोधित्वाविष्यत्यूहमद्वितीयब्रह्मतत्त्वमिति भावः। यत्त्वत्र रामानुजव्याख्यानम्— ऽइदं सर्वं जगन्मयान्तर्यामिणा व्याप्तम्, ऽयः पृथिव्यां तिष्ठन्पृथिव्यामन्तरःऽ इत्यादिश्रुतेः। अतो मत्स्थानि मदधीनानि सर्वभूतानि, अहं तु न तदधीनः। न च मत्स्थानि भूतानीति स्वाधारकत्वनिषेधः स्वसंकल्पाधीनानीत्यर्थःऽ इति, तन्न; मत्स्थानि सर्वभूतानीति जगदधिष्ठानत्वपरम्, वाक्यशेषानुरोधेन मया ततमित्यस्याधिष्ठानतया जगद्व्यापिपरत्वस्यैव वक्तव्यत्वात्। न हि मत्स्यानीत्यस्य मदधीनानीत्यर्थः, तथा सति न च मत्स्थानीति तन्निषेधायोगात्। न चात्र स्वाधारकत्वरूपं मत्स्थत्वं निषिध्यत इति युक्तम्; पूर्वत्र स्वाधीनत्वरूपं मत्स्थत्वम्, अत्र स्वाधारकत्वरूपमिति वैरूप्यापातात्। न ह्येकरूपार्थे संभवति वैरूप्यं न्याय्यम्। ऽयः पृथिव्यां तिष्ठन्ऽ इत्यादिश्रुतिरपि ब्रह्मणो न पृथिव्याद्यधिष्ठानकत्वपरा, ऽस्वे महिम्निऽ इत्यादिप्रागुक्तश्रुतिविरोधात्। किं तु पृथिव्याद्यधिष्ठानतया तदन्वयित्वमात्रपरेत्यतो यथोक्त एवार्थः ।  
+न केवलं द्वैतप्रपञ्चस्य मिथ्यात्वादेव ब्रह्मणः पारमार्थिकतत्संबन्धाभावः, किं त्वसङ्गस्वभावत्वादपीत्याह—
 </details>

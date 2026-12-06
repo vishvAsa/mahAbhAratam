@@ -107,3 +107,8 @@ Therefore the self is eternal. It is stable, immovable and primeval. The meaning
 
 'This ātmā the weapons cleave not; this, fire burns not; this, water wets not; and wind withers not this.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“No weapon can cleave, no fire (Agni) can burn, no water can wet and dissolve, no wind can dry (withered by wind) that immortal Soul (either in an embodied condition or otherwise, as the Soul is much more subtle compared to anything in this universe).
+</details>

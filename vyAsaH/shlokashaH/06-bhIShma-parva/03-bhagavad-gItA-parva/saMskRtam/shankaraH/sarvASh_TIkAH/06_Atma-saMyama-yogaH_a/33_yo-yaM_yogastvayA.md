@@ -87,6 +87,10 @@ title = "33 योऽयं योगस्त्वया"
 <details><summary>Mahadeva Sastri</summary>
 
 This Yoga in equanimity, taught by Thee, O Destroyer of Madhu,—I see not its steady continuance, because of the restlessness (of the mind).
+
+Seeing that the Yoga above described, the Yoga of right knowledge, is very difficult of attainment, Arjuna wished to know the surest means of attaining it, and said:
+
+This is a well-known fact:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -107,4 +111,19 @@ This Yoga in equanimity, taught by Thee, O Destroyer of Madhu,—I see not its s
 सर्व-प्राणि-समभाव-योगः प्रोक्तः, तस्य साम्य-योगस्य स्थिरां दीर्घ-कालां स्थितिं न पश्यामि ।  
 कस्मात् ? मनसश् चञ्चलत्वात् ।  
 मनश् चाञ्चल्यम् एव स्पष्टयति—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+३३ ॥ विरोधिसद्भावाच्चेति । एतदेव विवृणोति-प्रतिक्षणेत्यादिना
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+योयमिति । हे मधुसूदन ! मधोः मधुनाम्नः दैत्यस्य सूदनं नाशनं यस्मात्सः मधुसूदनः तत्संबुद्धौ हे मधुसूदन ! यः अयं सर्वत्र समदृष्टिलक्षणः योगः युज्यते अनेनेति योगः युज्यते जीवः ब्रह्मणा सह ऐक्यं प्राप्यत इति योगः शास्त्रप्रसिद्धः साम्येन समत्वेन त्वया सर्वज्ञेन ईश्वरेण प्रोक्तः प्रकर्षेण कथितः । अहं एतस्य त्वदुक्तस्य सर्वमनोवृत्तिनिरोधलक्षणस्य योगस्य स्थितिं विद्यमानतां स्थिरां दीर्घकालानुवर्त्तिनीं मनसः चंचलत्वात् चंचलस्य भावः चंचलत्वं तस्मात् न पश्यामि नानुभवामि ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+सर्वयोगिनामेतस्य यथोक्तस्य समदर्शनलक्षणस्य योगस्य दुस्सम्पादतामासाद्य शुश्रूषुस्तत्प्राप्युपायमर्जुन उवाच - योऽयमिति । योऽयं योगस्त्वया प्रोक्तः साम्येन, एतस्य योगस्याहं न पश्यामि नोपलभे चञ्चलत्वान्मनसः स्थितिं स्थिरामचञ्चलाम् ।
 </details>

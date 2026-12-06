@@ -124,6 +124,14 @@ For the aspirants who perform such worship (Upasana) throughout their lives, the
 <details><summary>Govindacharya</summary>
 
 'Work,—Yajña, Dāna and Tapas, should never be abandoned; it must of necessity be done; for Yajña, Dāna and Tapas sanctify the wise.'
+
+Never, by the Moksha-aspirant, are Vaidika-acts such as Yajña, Dāna, Tapas and the rest, to be abdicated; but must be daily practised until the last day of death. Why?
+
+Because those acts pertaining as they do to the several varṇas and āśramas[^gov_18_5_1] ('castes' and 'orders' of life) do purify the wise (manīshiṇaḥ) = the thoughtful or reflecting persons.
+
+[^gov_18_5_1]: Vide., notes 1 and 2, page 65.
+
+The thoughtfulness or reflection here meant is upāsana or religious meditation, in which the Moksha-aspirant is supposed to be engaged till the last. And the practising of Yajña etc., destroy the past deeds (karma) which hinder progress of the aforesaid upāsana.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -296,4 +304,9 @@ told for upaasana. But nitya naimittika karmas cannot do that. They can destroy 
 karmas which are obstructing upaasana nishpatti. That is why प्राचीनकर्म विनाशनानि is told here.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“These three acts as enjoined in the Vedha-s - Sacrifices (Yajna-s), giving for Charity (dhaanam) and Austerities (thapasya) should never be abandoned, but should be performed. Because, Yajna, dhaana and thapasya are the means of purification for the learned people (who engage in meditation – Upaasana of Bhagavaan Sri-Krishna).
 </details>

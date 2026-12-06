@@ -113,6 +113,8 @@ Whatever result is achieved even after death, that is also owing to attachment a
 <details><summary>Mahadeva Sastri</summary>
 
 Darkness, heedlessness, inertness, and error,—these arise when Tamas is predominant, O descendant of Kuru.
+
+Darkness: absence of discrimination. Inertness: Extreme inactivity, the result of darkness. Heedlessness and error are also the effects of darkness.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -130,4 +132,21 @@ Darkness, heedlessness, inertness, and error,—these arise when Tamas is predom
 मोहो मिथ्या ऽभिनिवेश एव च तमसि प्रवृद्धे सत्य् एतानि लिङ्गानि जायन्ते ।  
 एतैर् लिङ्गैः तमसो वृद्धिं जानीयादित्यर्थः ।  
 मरण-काले विवृद्धानां सत्त्वादीनाम् अपि फल-विशेषं विवृणोति — यद् एति द्वाभ्याम्—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अप्रकाशः सत्यपि ज्ञानकारणे ज्ञानानुदयः । अप्रवृत्तिः स्तब्धता । प्रमादः कर्तव्यार्थानुसंधानशून्यत्वम् । मोहो विपरीतज्ञानम् । शेषं सुगमम् ।  
+अथ मरणसमये विवृद्धानां सत्त्ववादीनां फलविशेषमाह द्वाभ्याम्—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तमोगुणवृद्धौ यानि लिंगानि तान्याह । अप्रकाश इति। हे कुरुनंदन ! तमसि तमोगुणे विवृद्धे सति वृद्धिं गते सति एतानि लिंगानि जायन्ते उत्पन्नानि भवंति । एतानि कानि । अप्रकाशः कार्याकार्यविवेकाभावः चेत्यपरं अप्रवृत्तिः सदा अनुद्यमस्वभावता च प्रमादः सर्वत्र अनवधानं च मोहः देहगेहादौ । अहं मम इति अभिनिवेशः ।  
+रजसीति । किंच देहभृत् देहं बिभर्तीति देहभृत् जीवः विवृद्धे वृद्धिं गते रजसि रजोगुणे प्रलयं प्रकर्षेण लयः मृत्युः प्रलयः तं प्रलयं मरणं गत्वा प्राप्य कर्मसंगिषु कर्मणः
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+अप्रकाशोऽज्ञानम् । अप्रवृत्तिरालस्यम् । प्रमादः प्राप्ताप्रतिपत्तिः । मोहोऽविवेकः ।
 </details>

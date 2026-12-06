@@ -127,4 +127,63 @@ Sri Krsna now says that there is no need for the performance of the 'great sacri
 <details><summary>Govindacharya</summary>
 
 'Thus is the wheel made to revolve. Whoso, here, doth not follow it, his is a life of sin,—he is a reveller in the garden of the senses,—he liveth a vain life, O Pārtha.'
+
+From food, all creatures spring, and from rain, of course, comes food. That it is so, the world is witness to.
+
+As for Yajña causing rain, we know it so from the authority of the Śāstras, for it is therein declared :—
+
+'Oblations well delivered into the fire, mount up to the sun. From the sun is born rain etc.'[^gov_3_16_1]
+
+[^gov_3_16_1]: Manu. III-76; 'Agnau prāṣ-tāhutis samyag ādityam upatishṭhate &c. This is also quoted at end of VI-73, Maitri. Upº. Asiat: Society of Bengal Edtn. p. 284 (Engl :)
+
+And actions, such as the earning of money etc., by an agent, result in Yajña. And actions proceed from the body (brahma).
+
+The term brahma (here) denotes the body, an aggregate of material particles. That such denotation is sanctioned, may be seen from the Veda-passage:—
+
+‘From Him, this brahma (matter=the extended stuff=body) name, form, as well as food are born’[^gov_3_16_2]
+
+[^gov_3_16_2]: If brahma as interpreted here by some commentators is Supreme Spirit, the Supreme spirit Springing from Akshara or Spirit, again, would be meaningless. Some others interpret it as the Vedas. Both are irrelevant here.
+
+This use of the term is also found in the Gītā:—
+
+‘My womb is the extensive brahma’ (xiv-3). Hence our interpretation of the passage ‘karma brahmodbhavam’ meaning ‘that actions proceed from the body’—a compound of matter—is correct.
+
+Brahm-ākshara sam-udbhavam; the term akshara (the imperishable) refers to jīvātma, the individual soul, for it is jīvātma, who informs the body and obtains gratification from food, water etc., and so fortified, is able to engage in action. Hence the body which serves as the instrument of jīvātma for work, is said to spring from it (akshara).[^gov_3_16_3] Thus ‘the all-prevalent body,’ i.e., the body that every votary of Yajña must own, is the inevitable requisite for Yajña.
+
+[^gov_3_16_3]: If brahma as interpreted here by some commentators is Supreme Spirit, the Supreme spirit Springing from Akshara or Spirit, again, would be meaningless. Some others interpret it as the Vedas. Both are irrelevant here.
+
+(From Yajña, rain; from rain food and so on, again), is the wheel set in motion by the Supreme Spirit.
+
+‘From food comes all beings:’ Bhūtas are beings or creatures, meaning embodied entities (souls=ātmas) or souls clothed in bodies.
+
+Thus:—food from rain; rain from yajña; yajña from works, performed by a doer; works from a living body; living bodies again from food; is the wheel of ceaseless antecedents and sequences.
+
+Whoso that is born here,—be he karma-yogi or jñāna-yogi—, follows not this wheel, leads a sinful life by the reason that he omits to nourish or support his embodied existence by the leavings of Yajña-dedicated food.
+
+Aghāyuḥ = He whose is a life of sin: means either he whose life is devoted to commision of sin, or he whose life is born of sin. It may mean both.
+
+Therefore he becomes an indriyārāmaḥ: or he who has the senses for his pleasure-garden, meaning he who indulges in the delights of the senses.
+
+And therefore he is no ātmārāmaḥ: or he who would revel in the delights of the garden of ātmā (or spiritual transports of bliss). In other words the person (aghāyuḥ) is one who is exclusively addicted to sensuous enjoyments.
+
+Food, not consecrated to yajña before-hand, nourishing the body and the mind, provokes rajas (passions) and tamas (darkness of intellect etc). A man in whom these dispositions are uppermost, becomes hostile to achieving ātma-illumination, and finds all his pleasures in the gratifications of the senses alone.
+
+(With a necessary body then, which is to be used as an instrument for Divine Worship, and which has therefore to be served with food, let one act and fulfil this object. He who does not do so), albeit his attempt to practice jñāna-yoga, is destined to fail.
+
+‘He, therefore, Pārtha! lives a useless life’.
+
+It is now shown that necessity for works such as the mahā-yajñas[^gov_3_16_4], incumbent for the several castes (varṇa)[^gov_3_16_5] and orders (āśrama)[^gov_3_16_6], ceases in the case of that person who is a mukta, (the liberated), and therefore he is under no obligation to adopt any Means whatever to accomplish ātma-vision.
+
+[^gov_3_16_4]: See note 2, p. 96.
+
+[^gov_3_16_5]: See notes 1 and 2, p: 65.
+
+[^gov_3_16_6]: See notes 1 and 2, p: 65.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna) A person who is not following this samsaara-chakra (the wheel of Life), set in motion (by Bhagavaan Sri-Krishna), is actually living in sin. Such persons are using their senses for sense-gratification only and their lives are lived in vain.
+
+(The body should be maintained by eating the remnants from Sacrifices – Prasadham only. On the contrary, if this body is nourished with food that is not offered in proper sacrifices, it is only fed with sin and the consequences are: Rajo-GuNa and Thamo-GuNa will certainly possess this body. All such lives are lived in-vain, not attaining the goal of human life – Salvation - reaching Sri-VaikunTam at the end of this life).
 </details>

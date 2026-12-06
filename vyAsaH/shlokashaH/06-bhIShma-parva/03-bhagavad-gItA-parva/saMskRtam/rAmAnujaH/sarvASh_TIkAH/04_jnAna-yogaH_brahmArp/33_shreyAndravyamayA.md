@@ -125,7 +125,21 @@ This knowledge alone, which is to be obtained by all means, is practised as comp
 
 <details><summary>Govindacharya</summary>
 
-'The wisdom-element, Parantapafootnote{'Harasser of foes,' a nom de guerre of Arjuna.}! is superior in the yajñas, requiring a profusion of material.footnote{Dravya means any material required for an act, and therefore includes money.} complete act, Pārtha!footnote{Arjuna (see note 1, p 15).} ultimately ends in wisdom.'footnote{A confusion will arise here in the mind of the student, as to why karma was all the while extolled, and now jñāna is extolled. Are they separate, or the one in the other? These doubts will be cleared up in an Introduction.}
+'The wisdom-element, Parantapa[^gov_v_4_33_1]! is superior in the yajñas, requiring a profusion of material.[^gov_v_4_33_2] complete act, Pārtha![^gov_v_4_33_3] ultimately ends in wisdom.'[^gov_v_4_33_4]
+
+[^gov_v_4_33_1]: 'Harasser of foes,' a nom de guerre of Arjuna.
+
+[^gov_v_4_33_2]: Dravya means any material required for an act, and therefore includes money.
+
+[^gov_v_4_33_3]: Arjuna (see note 1, p 15).
+
+[^gov_v_4_33_4]: A confusion will arise here in the mind of the student, as to why karma was all the while extolled, and now jñāna is extolled. Are they separate, or the one in the other? These doubts will be cleared up in an Introduction.
+
+Karma (all action) has two aspects, (the act as the unintelligent act itself, with materials, instruments etc., taken to perform it with, and the intelligence which is used in the act [this is the wisdom-aspect]).
+
+That part of the act which is wisdom (or intelligence or motive or intent with which it is performed) is superior to the part which consists of an abundance of material (money etc).
+
+All (sarvam) act, with its complete (akhilam) accessories, ends in wisdom (i. e., finds its meaning in wisdom; act in itself without the directing intelligence being dead and meaningless). Hence all work is performed that wisdom involved therein may be cultivated (or evolved);—wisdom being the end that is intended, by every means, to be reached. By constant endeavour, that itself (wisdom), is reached, and conducts one to the final stage.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -294,4 +308,9 @@ of यज्ञ is यज्ञांश – aspect of yajna.
 अवस्थाभेद. As the intensity of the contemplation on Self which is done along with karma reaches  
 
 a high, it gradually culminates in the vision of the Self.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The knowledge portion of these Karma-Yoga practices is much superior to the sacrifices with material component of the Yajna-s, O Paranthapa! (one who is a terror to his enemies, Arjuna). All forms of Karma-Yoga and everything else, only culminates in the Knowledge (of Bhagavaan Sri-Krishna), O PaarTha! (Arjuna, Prutha’s son).
 </details>

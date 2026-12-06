@@ -16,3 +16,12 @@ title = "17 काश्यश्च परमेष्वासः"
 
 And Kâsya of the great bow, Sikhandi of the great chariot and Styaki the unconquered,
 </details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+अक्षरार्थस्तु– परम इष्वासो धनुर्यस्य स तथा । महारथशब्दार्थ उक्तः । शिखण्डी च
+
+॥ १७ ॥
+
+द्रुपदो द्रौपदेयाश्च सर्वशः पृथिवीपते ।
+</details>

@@ -124,6 +124,10 @@ Sri Krsna says that they perform sacrifices in the following manner:
 <details><summary>Govindacharya</summary>
 
 'Self-adulated, self-sufficient, and inflated with wealth and pride, are they. They perform name-sacrifices for show, with no rule conforming.'
+
+Self-adulated = Flattering oneself by oneself. Self-sufficent (stabdhāḥ): thinking oneself perfect in all respects and doing nothing. Why?, because puffed up with pride born of wealth, and of learning, birth etc.
+
+Name-Sacrifices = Sacrifices (yajña) performed for the mere sake of acquiring a name: 'I performed such a sacrifice';—actuated by motives of showing forth to the world an empty fame that so and so is a 'Sacrificer'! ; and performed without regard to any rule or law.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -346,4 +350,13 @@ ways such as ब्रह्मार्पणं ब्रह्महवि: �
 ब्रह्मकर्मसमाधिना.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“All such demoniac people, who do self-glorification and self-conceit, are completely intoxicated with wealth, self-esteem and arrogance. They also perform some religious rites, for name-sake only, to earn some name and fame (in their friends’ circle), which are certainly not according to the injunctions of the Scriptures.
+
+(kill the animals here and our throats are cut in Yama-Loka as punishment)
+
+(the demoniac people either glorify themselves or pay their henchmen to glorify them. Wealth is usually accompanied by arrogance even for normal people and why to speak of the demoniac people. The so-called religious rites they perform are only for getting some name and fame and these demoniac people will not hesitate to perform a few scripturally forbidden acts. Our Scriptures say that we all have to suffer in Hell, as punishment for some of our sinful actions, and will also have to go through rebirths).
 </details>

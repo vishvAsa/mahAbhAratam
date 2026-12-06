@@ -35,9 +35,39 @@ title = "27 प्रशान्तमनसं ह्येनम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 To this Yogin whose activity (Rajas) has subsided, who is of a tranquil mind, sinless and identified with Brahman, comes supreme bliss.
+
+To one who thus again and again brings the mind under control through self-withdrawal etc., the bliss of Yoga comes when the spirit of activity (Rajas) has been exhausted. So it is being stated: To this Yogin etc. To him whose activity (Rajas) has subsided in the above-mentioned way, and, therefore whose mind is tranquil—to this sinless Yogi who has attained the Brahmanhood, comes of its own accord the supreme bliss, the bliss of perfect absorption (Samādhi).
 </details>
 
 <details><summary>Telang</summary>
 
 The highest happiness comes to such a devotee, whose mind is fully tranquil, in whom the quality of passion has been suppressed, who is free from sin, and who is become (one with) the Brahman.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Indeed, unto such a devotee whose mind is in tranquillity, whose passions have been suppressed, who hath become one with Brahma and who is free from sin, the highest felicity cometh (of his own accord).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Verily, the supreme bliss comes to that Yogi, of perfectly tranquil mind, with passions quieted, Brahman-become, and freed from taint.
+
+> *Note:* Brahman-become, i.e., one who has realised that all is Brahman.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Supreme joy is for this Yogi whose mind[^139]is
+
+peaceful, whose passion-nature is calmed, who is sinless and of the nature of the ETERNAL.(27)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Supreme joy is for this Yogîwhose mind is peaceful, whose passion-nature is calmed, who is sinless and of
+
+the nature of the ETERNAL.(27)
+
+** प्रशांतमनसं=प्रशांतं मनः यस्य तं** peaceful, mind, whose, him; **हि** indeed; **एनं** this; **योगिनम्** yogî; **सुखं** pleasure; **उत्तमम्** highest; **उपैति** comes; **शांतरजसम्=शांतं रजः यस्य तं**; subsided, passion-nature, whose, to him; **ब्रह्मभूतम्=**Brahman-become; **अकल्मषम्** (to) sinless.
 </details>

@@ -84,7 +84,11 @@ Moreover
 
 <details><summary>Govindacharya</summary>
 
-‘The Great-carredfootnote{The Great-carred, thy equals,} will think thee retired from the battle-field from fear. Having been before honored by them, thou shalt then be slighted.’
+‘The Great-carred[^gov_v_2_35_1] will think thee retired from the battle-field from fear. Having been before honored by them, thou shalt then be slighted.’
+
+[^gov_v_2_35_1]: The Great-carred, thy equals,
+
+Whereas, hitherto, thou wert held in high esteem as a hero and fit opponent by such valiant men as Karṇa, Duryodhana &c., thou wouldst in their eyes appear light, by thy ceasing to act, just on the eve of battle. Those great-carred heroes would surely impute thy abstention from fight to feelings of dread. Vindication of retirement by motives of friendship for relatives &c., is not considered a propriety for heroes and belligerents.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -264,4 +268,11 @@ in mind the लाघव that he will attain in future (how he will be
 illtreated by them as being cheap or lowly) and further is reminding
 
 him of more अपकारs that would come due to अस्थानस्नेहकारुण्य -
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The great Chariot-warriors (Mahaa-raTha-s who can single-handedly deal with 100,000 Archers) will think that you ran away from the battle-field out of fear. These great heroes who held you in high esteem so far, will talk very lightly about you.
+
+(If you do not fight now, it is not just the ordinary people who will talk bad about you, but all the Mahaa-Rathi-s will consider you, as a very very insignificant person, not worthy of any respect, honour or adoration, since you could not give a fight).
 </details>

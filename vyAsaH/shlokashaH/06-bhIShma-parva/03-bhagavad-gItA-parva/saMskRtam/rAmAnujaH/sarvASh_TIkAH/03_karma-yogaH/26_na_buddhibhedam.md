@@ -94,4 +94,29 @@ Sri Krsna declares (in the verses 27 to 30) the way in which the self is to be c
 <details><summary>Govindacharya</summary>
 
 'Let not be unsettled, the mind of the unwise, attached to works. Let the wise heartily (yuktaḥ) enter into works, to encourage them.'
+
+The unwise (avidvāṁsaḥ) : are the unlearned in all the wisdom concerning ātma.
+
+Attached to works : are those who wed themselves to works entirely, who lacking knowledge of ātma, are unable to take up jñāna; or those who are but fitted to walk the Path of Works, which to them is the sole Means by which to achieve ātmā-illumination.
+
+Let the wise man also behave like the work-attached person, albeit his possession of full ātma-knowledge, and albeit absence of interest for him in the result of works, and who is fit to walk in the Path of jñāna-yoga. For,
+
+He is looked up to by the world as the best pattern for imitation. To profit the world therefore, by dictating to it the principles of right and wrong, he must set a personal example; which is, by himself treading the Path of Works.
+
+The unwise are the moksha-aspirants, who ignorant of a thorough knowledge of ātma, are incapable of adopting the jñāna-yoga method.
+
+They are work-attached (karma-saṅginaḥ): or those who from the persistence of past habits of doing works, have inherited the same tendencies, fitting them for that Path (Karma-Yoga.)
+
+Let not the intention of such people be unhinged by preaching to them the existence of other methods—besides karma-yoga,—by which ātma-cognition may be accomplished.
+
+What the wise man has to do in these circumstances, is to seem as if, like the work-attached persons, he is at one heartily (yuktaḥ) with them for work, and that Karma-yoga alone, with no extraneous help of Jñāna-yoga, is sufficient to lead to ātma-illumination.
+
+By taking the lead thus in the Karma-Path, he must inspire other people with love for good works (so that eventually they may become competent to take higher steps and reach perfection).
+
+The difference between how the wise man practices Karma-Yoga,—and how the unwise man—, having been pointed out, the doctrine of how one may act, and yet contemplate on disownment of responsibility as actor, is now inculcated.—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The realized person should not distract the minds of the ignorant people, who are attached to practicing Karma-Yoga (as some ignorant people are not knowledgeable about Jnaana-Yoga). It is better for those wise persons (even though they are knowledgeable about and are capable of practicing the Jnaana-Yoga), to practice Karma-Yoga, with all sincerity and make others also practice the same Karma-Yoga.
 </details>

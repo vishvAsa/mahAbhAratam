@@ -84,6 +84,8 @@ slay, i.e., destroy this foe, in the shape of desire which is difficult to overc
 <details><summary>Govindacharya</summary>
 
 'O strong-armed! thus knowing this (lust = kāma) which surpasses buddhi, and steadying the manas with (thy) buddhi², destroy the irrepressible lust-shaped foe.*
+
+Thus knowing that desire is even prior to buddhi, know it to be the antagonist to jñāna-yoga. Do will, or firmly resolve, then, to keep thy mind firmly established in ātmā; and destroy this, thy inveterate foe in the guise of lust.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -215,4 +217,21 @@ Sloka 30 – इदानीमात्मनां परमपुरुषश
 समाप्त:  
 
 Page 110 of 110
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O mighty-Armed! (Arjuna) Realize in this way, what is superior to the Intellect and focus your mind on the Karma-Yoga, with the help of that Intellect. Win over this enemy that takes the form of desire, even though it is difficult (to control the desires).
+
+(The Supreme Lord Sriman-Narayana is the Supreme-Soul without any evil etc.., as stated in Chandhogya-Upanishat 8-7-1 as: “य आत्मापहत-पाप्मा विजरो विमृत्युर् विशोको विजिघत्सो ऽपिपासः सत्य-कामः सत्य-सङ्कल्पः …“. Also Chandhogya-Upanishat states in 8-6-6 that the individual Self reaches the Supreme Light …, “तयोर्ध्वम् आयन्न् अमृतत्वम् एति विष्वङ्ङन्या उत्क्रमणे भवन्त्य् उत्क्रमणे भवन्ति ॥८.६.६॥“ KaTa-Upanishat declares about Yogic Concentration in 1-2-12 as: “… अध्यात्म-योगाधिगमेन देवं मत्वा धीरो हर्ष-शोकौ जहाति ॥१२॥“, and about the nature of the Self as never born and never dead, in 1-2-18 as: “अजो नित्यः शाश्वतो ऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥१८॥“, and that the Supreme-Self is smaller than the smallest and bigger than the biggest in 1-2-20 as: “अणोर् अणीयान् महतो महीयान् आत्मा ऽस्य जन्तोर् निहितो गुहायाम् ।“, also in 1-2-22 it is stated that the wise will not grieve after knowing the Self, as: ”महान्तं विभुम् आत्मानं मत्वा धीरो न शोचति ॥२२॥“ Also in 1-2-23 it is said that whomsoever He chooses, he alone can know Him, as: ”यम् एवैष वृणुते तेन लभ्यः तस्यैष आत्मा विवृणुते तनूꣳ स्वाम् ॥२३॥“, and only that person who has absolute control over the senses can reach the highest abode of Sri Mahaa-Vishnu, as given in 1-3-9 as: “विज्ञान-सारथिर् यस् तु मनः-प्रग्रहवान् नरः । सो ऽध्वनः पारम् आप्नोति तद् विष्णोः परमं पदम् ॥९॥”
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे कर्म-योगो नाम तृतीयो ऽध्यायः ॥३॥
+
+ithi Srimath Bhagavath-giithaasu Upanishathsu Brahma-vidhyaayaam  
+Yoga Saasthre Sri Krishna-Arjuna samvaadhe Karma-Yogo naama  
+thRuthiiya-aDhyaaya: 3
+
+Thus ends the Third Chapter named Karma-Yoga, in the Upanishath named Bhagavad-Gita, which is a Brahma-Vidhya and is also a science of Yoga, as a dialogue between Lord Sri-Krishna and Arjuna.
+
+***
 </details>

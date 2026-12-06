@@ -35,9 +35,30 @@ title = "31 यया धर्ममधर्मम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That understanding by which one knows incorrectly righteousness and unrighteousness, and what ought to be done and what ought not to be done, is Rājasika, O Pārtha.
+
+Rājasika understanding is being stated: That etc. Knows incorrectly, so as to cause doubt. The rest is clear.
 </details>
 
 <details><summary>Telang</summary>
 
 That intelligence, O son of Prithâ! is passionate, by which one imperfectly understands piety and impiety, what ought to be done and also what ought not to be done.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That which has a distorted apprehension of Dharma and its opposite and also of right action and its opposite, that intellect, O Pârtha, is Râjasika.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That by which one understandeth away Right and Wrong[^334] and also what ought to be done and what ought not to be done, that Reason,+[^41] O Pârtha, is passionate.(31)
+
+[^334]: "Dharma and Adharma, Right and Wrong in the widest sense, law and lawlessness."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That by which one understandeth awry Right and Wrong, and also what ought to be done and what ought not to be done, that Reason, O Pârtha, is passionate.(31)
+
+** यया** by which; **धर्मम्** right; **अधर्मम्** wrong; **च** and; **कार्यं** what should be done; **च** and; **अकार्यं** what should not be done; **एव** even; **च** and; **अयथावत्** incorrectly; **प्रजानाति** understands; **बुद्धिः** reason; **सा** that; **पार्थ** O Pârtha; **राजसी** râjasic.
 </details>

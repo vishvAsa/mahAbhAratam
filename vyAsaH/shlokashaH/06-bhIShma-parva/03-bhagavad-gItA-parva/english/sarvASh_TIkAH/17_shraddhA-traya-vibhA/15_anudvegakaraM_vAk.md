@@ -37,9 +37,38 @@ title = "15 अनुद्वेगकरं वाक्यम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Speech that causes no worry and is also truthful, agreeable and beneficial, as also study of the Vedas, are said to be verbal austerity.
+
+Verbal austerity is being stated: Speech etc. Speech that causes no worry, fear, and is also truthful and agreeable to hear and beneficial, i.e., resulting in good, as also study of the Vedas, are said to be verbal austerity, i.e., austerity performed through speech.
 </details>
 
 <details><summary>Telang</summary>
 
 The speech which causes no sorrow, which is true, agreeable, and beneficial, and the study of the Vedas, (this) is called the penance vocal.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Speech which causes no vexation, and is true, as also agreeable and beneficial, and regular study of the Vedas,— these are said to form the austerity of speech.
+
+> *Note:* Speech, to be an austerity, must form an invariable combination of all the four attributes mentioned in the Sloka; if it lacks in one or other of them, it will no longer be an austerity of speech.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Words causing no man woe, words ever true,  
+Gentle and pleasing words, and those ye say  
+In murmured reading of a Sacred Writ,-  
+These make the true religiousness of Speech.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Speech causing no annoyance, truthful, pleasant and beneficial, the practice of the study of the Scriptures, are called the austerity of speech.(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Speech causing no annoyance, truthful, and beneficial, the practice of the study of the Scriptures, are called the austerity of speech. (15)
+
+**अनुद्वेगकरं = न उद्वेगं करोति इति** not, excitement, causes, thus; **वाक्यं** speech; **सत्यं** truthful; **प्रियहितं = प्रियं च हितं च** pleasant, and, beneficial, and; **च** and; **यत्** which; **स्वाध्यायाभ्यसनं = स्वाध्यायस्य** **अभ्यसनं** of the study, practice; and; **एव** even **वाङ्मयं** of speech; **तपः** austerity; **उच्यते** is called.
 </details>

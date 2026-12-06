@@ -81,6 +81,10 @@ Others, the bands of seers and Siddhas, knowers of the truth, higher and lower, 
 <details><summary>Govindacharya</summary>
 
 'Verily into Thee, do the Sura-hosts enter, some in fright, clasping their palms and lauding Thee. Saying ‘all hail,’ the Maharshis and the Siddha-hosts lavish on Thee hymns of praise.’
+
+These Sura-communities, good in nature, seeing Thy Universal Image, are rejoiced, and make towards Thee. Some among them are frightened at the wonderful and awful Spectacle, and consequently join their palms, and ejaculate songs of praise, each according to his light.
+
+Others, the Maharshi-groups and the Siddha-clans,—those who have realized higher and lower truths,—say ‘all hail’ (=svasti ‘be it well,’ a form of well-wishing and benediction), and break out into lavishly singing hymns of Thy praise apposite to the Lord’s character.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -310,4 +314,9 @@ as it is said - when a servant devoted to the Master sees the Master, the first 
 वस्ति. Then the prayers eulogizing the greatness of Master’s qualities follow. पौष्कल्य means  
 प्रामाणिक सर्वेश्वरत्वादि कथन. The prayers are true based on valid means and about Bhagavan’s  
 being the Supreme ruler and other attributes. That is explained in bhashya as भगवदनुरूपाभि:.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Certainly, all the hosts of gods that are devoted and brave, are entering into You. Some other hosts of gods (who are scared of You) are glorifying You with folded hands (with Anjali-mudhra), chanting “Hail the Supreme Lord“. The great Sages and the SiDhdha-s (the perfected beings like Kapila etc.., ) are singing Your glory with selected hymns of endless praise.
 </details>

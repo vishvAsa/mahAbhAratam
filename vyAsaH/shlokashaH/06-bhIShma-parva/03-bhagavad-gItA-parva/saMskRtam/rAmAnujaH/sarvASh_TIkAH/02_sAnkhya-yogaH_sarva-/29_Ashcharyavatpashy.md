@@ -103,7 +103,11 @@ The term 'ca' (and) implies that even amongst the seers, the speakers and hearer
 
 <details><summary>Govindacharya</summary>
 
-'One looketh on this (ātmā) as wonderful; similarly some one else speaketh of it in wonderment; another heareth about it as wonderful but no one knoweth at all what it is.'footnote{Cf. Śravaṇāyāpi bahubhir-yona labhyaḥ, śṛiṇvantopi bahavo yaṁ na vidyuh, āścharyo vaktā kuśalosya labdhā (Kat: Up. II-7). This Śruti-is with reference to Paramātma.}
+'One looketh on this (ātmā) as wonderful; similarly some one else speaketh of it in wonderment; another heareth about it as wonderful but no one knoweth at all what it is.'[^gov_v_2_29_1]
+
+[^gov_v_2_29_1]: Cf. Śravaṇāyāpi bahubhir-yona labhyaḥ, śṛiṇvantopi bahavo yaṁ na vidyuh, āścharyo vaktā kuśalosya labdhā (Kat: Up. II-7). This Śruti-is with reference to Paramātma.
+
+Amongst innumerable beings, rarely is there one whose sins have become expunged by rigorous austerities, and who has so accumulated merit as to realize ātmā in its singularly distinct nature (as such) from all the rest of things, according to the description given above. Such a person talks about it to another. Another person similarly circumstanced gives it hearing and so on. But no one definitely understands the true nature of ātmā. The conjunctive particle cha used at the end of the verse is to cannote that even among the seers, talkers and hearers of ātmā, the definite seeing, the definite talking and the definite hearing, of what ātmā precisely is, is rare.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -383,4 +387,9 @@ time, the विशेषदर्शन happens by चिरनिरीक्�
 which it happens.
 
 Here if one gets a doubt that if Atman is different and distinct from the body why do we not perceive that? To answer this doubt, it is told that we do not perceive it because it is extremely difficult to see that Atman is different and distinct and then to realize such an Atman of most wonderful nature in totality.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Someone looks upon this Soul as a wonder (as if never seen before), another speaks of this Soul as amazing and another hears about this Soul as strange. Even after hearing about this Soul, no one really knows or understands this Soul (not even the great sages who talk so much about the Soul, which is not complex, but complex because of Karma-Phalam).
 </details>

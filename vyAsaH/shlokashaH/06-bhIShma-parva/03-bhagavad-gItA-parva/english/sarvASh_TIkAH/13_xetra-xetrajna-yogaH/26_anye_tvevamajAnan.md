@@ -34,10 +34,35 @@ title = "26 अन्ये त्वेवमजानन्तः"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-Whatever being is born, moving or unmoving (animate or inanimate), know that, O best of Bharatas, to come from the mixing of the Kshetra and the Ksheトラjna.
+Others (again), not knowing thus, worship by hearing from others; verily, they also, being devoted to hearing, go beyond death.
+
+The means to deliverance for very dull-witted aspirants is being taught: Others etc. Others again, not knowing how to realize the Self which is an onlooker and so on, by the path of knowledge, Yoga, etc., worship, meditate, by hearing from others, viz., the preceptors, through instructions. They also, being devoted with faith to hearing the instructions, slowly go beyond death, this transmigratory existence.
 </details>
 
 <details><summary>Telang</summary>
 
 They, too, being (thus) devoted to hearing (instruction) cross beyond death.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Others again not knowing thus, worship as they have heard from others. Even these go beyond death, regarding what they have heard as the Supreme Refuge.
+
+> *Note:* Not knowing thus: not able to know the Self described above, by one of the several methods as pointed out.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Others also, ignorant of this, having heard of it
+
+from others, worship; and these also cross beyond death, adhering to what they had heard.(26)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Others also, ignorant of this, having heard of it from others, worship; and these also cross beyond death, adhering to what they had heard.(25)
+
+** अन्ये** others; **तु** indeed; **एवं** this; **अजानंतः** not knowing;
+
+**श्रुत्वा** having heard; **अन्येभ्यः** from others;**उपासते** worship; **ते** they; **अपि** also; **च** and; **अतितंरति** cross over; **एव** even; **मृत्युं** death; **श्रुतिपरायणाः=श्रुतिः परं अयन् येषाम् ते** scripture, highest, refuge, whose, they
 </details>

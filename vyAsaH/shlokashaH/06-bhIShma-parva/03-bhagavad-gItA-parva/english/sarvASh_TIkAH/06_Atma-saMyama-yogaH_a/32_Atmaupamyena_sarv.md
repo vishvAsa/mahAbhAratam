@@ -35,9 +35,37 @@ title = "32 आत्मौपम्येन सर्वत्र"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who by comparison with himself looks upon the pleasure and pain in all creatures as similar—that Yogi, O Arjuna, is considered the best.
+
+Amongst those Yogis, again, who worship Me thus, he who is compassionate to all beings excels. This is being stated: He who etc. He who by comparison with himself looks upon the pleasure and pain in all creatures as similar, i.e., feels: "Even as pleasure is pleasing to me and pain disagreeable, so are they to others also," and therefore who wishes only pleasure to all creatures and not pain to any being, that Yogi is the best in My opinion.
 </details>
 
 <details><summary>Telang</summary>
 
 That devotee, O Arguna! is deemed to be the best, who looks alike on pleasure or pain, whatever it may be, in all (creatures), comparing. all with his own (pleasure or pain).
+</details>
+
+<details><summary>Ganguli</summary>
+
+He who worshippeth me as abiding in all creatures, holding yet that all is one, is a devotee, and whatever mode of life he may lead, he liveth in me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who judges of pleasure or pain everywhere, by the same standard as he applies to himself, that Yogi, O Arjuna, is regarded as the highest.
+
+> *Note:* Seeing that whatever is pleasure or pain to, himself, is alike pleasure or pain to all beings, he, the highest of Yogins, wishes good to all and evil to none,—he is always harmless and compassionate to all creatures.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who, through the likeness of the SELF \*,[^144] 0 Arjuna, seeth equality in everything, whether pleas ant or painful, he is considered a perfect Yogî.(32)
+
+[^144]: "The same SELF shining in the heart of each,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who, through the likeness of the SELF, O Arjuna, seeth equality in everything, whether pleasant or painful, he is considered a perfect Yogî.(32)
+
+** आत्मौपम्येन=आत्मनः औपम्येन** of the self, by the likeness; **सर्वत्र** everywhere; **समं** equality; **पश्यति** sees; **यः** who; **अर्जुन** O Arjuna; **सुखं** pleasure;**वा** or; **यदि** if; **वा** or; **दुःखं** sorrow; **सः** he; **योगी** yogî; **परमः** highest; **मतः** is thought.
 </details>

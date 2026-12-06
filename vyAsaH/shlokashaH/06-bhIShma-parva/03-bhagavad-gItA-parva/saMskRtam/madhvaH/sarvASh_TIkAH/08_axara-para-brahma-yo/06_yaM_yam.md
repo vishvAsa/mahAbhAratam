@@ -15,4 +15,15 @@ title = "06 यं यम्"
 <details><summary>Subba Rau</summary>
 
 Remembering whatever being at the end he casts off body he goes to that, that alone, O Kunti's son, being prepared by the constant setting of the mind upon that (thing).
+
+V. Bhâva in the first foot means a thing in the widest sense, i.e., any state of embodied existence. The last foot describes how it is possible to remember a particular thing at the last moment of life. Tadbhâva is used in a technical sense, meaning the mind lost into a particular thing, i.e., wholly given to it. Bhavita, (also used in a technical sense) prepared or habituated. The mind constantly made to think of a particular thing and gradually by force of habit remembers that alone without any effort. A person with such fixed habits expiring remembers that thing alone. It is the constant practice of the mind in contemplating the Lord, that leads to the direct vision of the Lord and, when Prarabdha Karma has decayed, tends to remembering the Lord when the soul finally departs from the body.
+
+The simultaneousness conveyed by the present participle 'remembering' with expiring removes the doubt that it might not be possible to remember any thing owing to the extreme suffering at the last moment; for the wise who are always convinced of the futility of the body &c, and seek to cast them off, the separation from such things cannot cause pain. So, such memory is not improbable. Further, even in the case of an ignorant person the suffering does not really extend to the very last moment, but it is observed only in the preceding moments. (6)
+
+A. The following states the use of the aforesaid description of the advantages of remembrance at the last moment.
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+न केवलं मां स्मरन् मद्भावं यातीति नियमः, किन्तु यं यं भावं देवताविशेषं वाकारादन्यदपि यत्किञ्चित् स्मरन् चिन्तयन् अन्ते प्राणवियोगकाले कलेवरं त्यजति सः तं तमेवैति नान्यदाप्नोति। अन्तकाले स्मरणोद्यमासम्भवेऽपि पूर्वाभ्यासजनिता वासनैव स्मृतिहेतुरियाह - सदा सर्वदा तस्मिन् = तद्देवताविशेषादौ भावो = भावना वासना तद्भावः, स भावितः = सम्पादितो येन स तथा। आहिताग्न्यादेराकृतिगणत्वादद्भावितपदस्य परनिपातः। यतः सर्वदा चिन्तनाभ्यासादेव संस्कारदार्ढ्यादिन्द्रियवैकल्यकाले स्मृतिर्भवति, अतः सर्वदा भगवच्चिन्तनमनवरतं कार्यमित्याह - तस्मादिति॥
 </details>

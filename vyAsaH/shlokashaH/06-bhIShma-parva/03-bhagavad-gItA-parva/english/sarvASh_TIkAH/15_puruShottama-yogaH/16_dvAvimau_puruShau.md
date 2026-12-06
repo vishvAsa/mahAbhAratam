@@ -35,9 +35,39 @@ title = "16 द्वाविमौ पुरुषौ"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 There are two beings (Purushas) in this world—perishable and imperishable; the perishable one is all these creatures, and the immutable is called the imperishable.
+
+Now, what has been referred to in the text, "That is My supreme state" (verse 6), that supreme nature of His is being shown in the three verses beginning with: There are etc. There are two beings, perishable and imperishable, which are well known in this world. They are being stated: Of these, the being called perishable is all these creatures, consists of bodies beginning with that of Brahmā down to immovable things, for the ignorant commonly use the word 'person' with respect to bodies only. The immutable, that which stands firm like a rock without any change when the bodies perish, i.e., the conscious principle (soul) that is the experience; he is said to be the imperishable being by the discriminative.
 </details>
 
 <details><summary>Telang</summary>
 
 There are these two beings in the world, the destructible and the indestructible. The destructible (includes) all things. The unconcerned one is (what is) called the indestructible.
+</details>
+
+<details><summary>Ganguli</summary>
+
+The unchangeable one is called the immutable.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+There are two Purushas in the world,—the Perishable and the Imperishable. All beings are the Perishable; and the Kutastha is called Imperishable.
+
+> *Note:* Two Purushas: Two categories—arranged in, two separate groups of beings,—spoken of as: 'Purushas,' as they are the Upâdhis of the Purusha.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+There are two Energies[^306]in this world, the destructible and the indestructible; the destructible is all beings, the unchanging is called the indestructible.(16)
+
+[^306]: " Purusha."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+There are two energies in this world, the destructible and the indestructible; the destructible is all beings, the unchanging is called the indestructible.(16)
+
+**द्वौ** two; **इमौ** (in) this; **पुरुषौ** Puruṣhas (two); **लोके** in world; **क्षरः** destructible; **च** and; **अक्षरः** Indestructible; **एव** even: **च** and;**क्षरः** the destructible; **सर्वाणि** all; **भूतानि** beings;
+
+**कूटस्थः** the rock-seated **अक्षरः** the indestructible; **उच्यते** is called.
 </details>

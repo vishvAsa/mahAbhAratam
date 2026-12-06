@@ -101,7 +101,13 @@ In order to fulfil these various kinds of desires they take refuge in, i.e., see
 
 <details><summary>Govindacharya</summary>
 
-'Deprived of knowledge by various desires, and impelled by nature,footnote{These are tendencies, or natural instincts derived from habits cultivated in prior lives. These old reminiscences influence man.} men take to worship other divinities (devatās), imposing on themselves appropriate obligations therefor.'footnote{Obligations are the course of conduct one will have to adopt in order to propitiate, and ingratiate oneself into the graces of any of the lowers gods of his choice.}
+'Deprived of knowledge by various desires, and impelled by nature,[^gov_v_7_20_1] men take to worship other divinities (devatās), imposing on themselves appropriate obligations therefor.'[^gov_v_7_20_2]
+
+[^gov_v_7_20_1]: These are tendencies, or natural instincts derived from habits cultivated in prior lives. These old reminiscences influence man.
+
+[^gov_v_7_20_2]: Obligations are the course of conduct one will have to adopt in order to propitiate, and ingratiate oneself into the graces of any of the lowers gods of his choice.
+
+All worldly people indeed are impelled by their material inclinations. They are environed by such influences, it is meant. The material inclinations or impulses are the tendencies or instincts of old sins, in relation to guṇa-impregnate objects. These tendencies give birth to fresh longings for guṇa-sated things. And these desires rob people of their knowledge (or understanding) concerning Me. In order to gain their (material) desires, they resort to other lower deities different from Me, like the ordinary deity Indra etc. And observing such ritualistic rules and regulations as are laid down (in Ṣāstras), in order to propitiate such lower divinities, they place faith in them, and worship them.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -408,4 +414,11 @@ worship. They pray with faith that fruits should be bestowed and they please the
 
 Gods with the prescribed karmas. That is explained by Swamy Deshika as विश्वासगर्भ फलप्रदत्व  
 वरणपूर्वकं तत्तत् कर्मभि: प्रीणयन्ति इत्यर्थ:.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Controlled by their inherent nature (due to puurva-janma karmas and their subtle impressions as Vaasana-s), and being robbed of their intelligence (not having appropriate knowledge) due to various desires, people will worship various other gods (like Brahma, Indhra, Chandhra and a few more of the 330 Millions gods), observing various religious rites and principles.
+
+(All the 330 Million gods in our Vedhic discipline like Indhra, VaruNa, Brahma etc.., are not equal to and are totally different from the Aadhi-Purusha, Lord Sriman-Narayana and His Incarnations like Sri Varaaha, Sri Lakshmi-Nrusimha, Sri Vaamana, Sri Rama, Sri Krishna, Sri Srinivasa, Sri Haya-Griiva etc.., as given in Bhagavad-Gita 11-43).
 </details>

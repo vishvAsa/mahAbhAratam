@@ -418,3 +418,10 @@ a person is already in that state) स हि मुक्त एव । So a mu
 
 adopt any more means as the fruits are already attained.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“But for those (unlike the materialistic people), who are always attached to the Self (and in turn to the Supreme-Self, Bhagavaan Sri-Krishna), experiencing and satisfied with the Self, the Self being their only enjoyment, there is nothing more to be achieved.
+
+(Such persons who realize the true nature of the Soul as always a Sesha – a servant, sub-servient to Bhagavaan Sri-Krishna - Seshi, the Master, are already Liberated).
+</details>

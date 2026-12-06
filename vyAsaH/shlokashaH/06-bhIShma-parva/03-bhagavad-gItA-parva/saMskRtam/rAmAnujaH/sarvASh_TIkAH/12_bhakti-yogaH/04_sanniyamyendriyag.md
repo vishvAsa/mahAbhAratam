@@ -226,3 +226,8 @@ But in the teaching in Aksara-vidya 'Now that higher science by which that Aksar
 
 Restraining well the group of senses, equal-minded everywhere, and well-disposed towards all beings, also reach Me.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those who have subdued all their senses, always even-minded towards all beings (Sentient and Non-sentient) and working for the well-being of all beings, all the time, will also come to Me (to Sri-VaikunTam, the Supreme Abode of Bhagavaan Sri-Krishna and reaching where, they will never take birth again due to Karma and will eternally enjoy the Supreme-Bliss – Brahma-anubhavam serving the Dhivya-Dhampathi-s – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana).
+</details>

@@ -15,6 +15,20 @@ title = "09 मच्चित्ता मद्गतप्राणा"
 <details><summary>Subba Rau</summary>
 
 With their mind fixed on Me, with their activity directed to Me, imparting (My knowledge to pupils), mutually talking about Me, they are ever contented and.delighted.
+
+V. Prâna: energy, activity. They use all their energy in intensifying. their devotion to Me and in working their way to Me. Nitya (ever) is to be construed as qualifying every epithet. Contented: turned away from the objects of sense, for which they have begun to feel a disgust. (9.)
+
+A. In the next two the fruit of the worship is declared.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+कथम्भूता भजन्ते मच्चित्ता मय्यर्पितमानसाः । मद्गतप्राणा मद्विषयप्राणादिचेष्टाः । बोधयन्तः मत्प्रभावं शिष्यान् अवगमयन्तः । कथयन्तः कीर्तयन्तः । ‘नित्यम्’ इति सर्वत्र सम्बध्यते । तुष्यन्ति विषयेष्वलम्बुद्धिमन्तो भवन्ति च इति । तत्र हेतुः रमन्ति रमयन्ते भगवदनुग्रहप्राप्तं स्वरूपसुखमनुभवन्ति च इति ॥ ९ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+मय्यनन्तगुणालये वासुदेवे चित्तं येषां ते मच्चित्ताः। तथा मद्गता मां प्राप्ताः प्राणाश्चक्षुरादयो येषां ते मद्गतप्राणाः मद्भजननिमित्तचक्षुरादिव्यापाराः, मय्युपसंहृतसर्वकरणा वा। यद्वा, मद्गतप्राणाः मद्भजनार्थं जीवना मद्भजनातिरिक्तप्रयोजनशून्यजीवना इति यावत्। विद्वद्गोष्ठीषु परस्परम् अन्योन्यं श्रुतिभिर्युक्तिभिश्च मामेव बोधयन्तः तत्त्वबुभुत्सुकथया ज्ञापयन्तः। तथा स्वशिष्येभ्यश्च मामेव कथयन्तः उपदिशन्तश्च। मयि चित्तार्पणं तथा बाह्यकरणार्पणं तथा जीवनार्पणम् एवं समानामन्योन्यं मद्दोधनं न्यूनेभ्यश्च मदुपदेशनमित्येवंरूपं यन्मद्भजनं तेनैव तुष्यन्ति च 'एतावतैव लब्धसर्वार्था वयम्, अलमन्येन लब्धव्येन' इत्येवं प्रत्ययरूपं सन्तोषं प्राप्नुवन्ति। तेन सन्तोषेण रमन्ति च रमन्ते च। प्रियसङ्गमेनेवोत्तमं सुखमनुभवन्ति।
 </details>
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>

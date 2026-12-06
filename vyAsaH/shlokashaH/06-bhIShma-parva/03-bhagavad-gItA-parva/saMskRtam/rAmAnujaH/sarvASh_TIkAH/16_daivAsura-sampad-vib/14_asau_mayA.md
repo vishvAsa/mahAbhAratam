@@ -139,6 +139,8 @@ Likewise, I am strong and happy by myself.
 <details><summary>Govindacharya</summary>
 
 (Say they): 'By me has this foe been slain; and others too I am going to slay. I am Lord, I am the enjoyer, I am self-existent, I am powerful and happy.'
+
+"Powerful as I am, this foe has been despatched by me; and hero and valiant as I am, I am going to do likewise to others. Are they not weak people and of little understanding who fancy and create a series of unseen causes (for all these matters)?." "Similarly, I am Lord, i. e, I am my own master, and also the ruler of others. I am the enjoyer, by my own making, not that by anything unseen I am so made! I am self-existent (siddha), not that I am made (or allowed) to exist by any Invisible Agency! Similarly, I am powerful and happy by my own self's means."
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -445,4 +447,11 @@ parents, education and all these are decided at the time of birth. Shruti says �
 think they have everything under their control etc.
 
 Page 32 of 52
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such demoniac people always think that - this enemy is killed by me today, and I will kill other enemies also. I am the Lord of everyone, I am the one to enjoy, I am the one who is ever-successful and I am the one with all the power and all happiness is mine.“
+
+(Such demoniac people cannot even think that the very word “ I “ is their own worst enemy, making them prisoners to their prohibited actions and thereby they are forced to go through repeated cycles of Births-&-Deaths, after unimaginable suffering in hell).
 </details>

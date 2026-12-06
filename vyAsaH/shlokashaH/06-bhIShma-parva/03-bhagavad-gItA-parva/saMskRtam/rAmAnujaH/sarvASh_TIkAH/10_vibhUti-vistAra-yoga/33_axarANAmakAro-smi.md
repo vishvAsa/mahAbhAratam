@@ -82,7 +82,17 @@ I am the four-faced Hiranyagarbha who is the creator of all.
 
 <details><summary>Govindacharya</summary>
 
-'Of the alphabet, I am the letter A; of compound-words, the dvandva.footnote{Compound formations such as Rāma-Lakshmaṇa.} I Myself am the perishless Time. I am the all-faced Dhātṛi.'
+Among the letters of the Alphabet, I am the letter A, which is the base or root of all other letters. So says Śruti: 'A-kāra (or Letter A) itself is all speech.'[^gov_10_33_1] Sāmāsikaḥ means the class of samāsāḥ or compound word-forming (as in Saṁskṛit). Of the several ways of compounding, I am the collective-compound or compound of which all the terms are substantives or attributes, each term being of equal value with the other, grammatically.
+
+[^gov_10_33_1]: Ṛig-Veda: Aitareya-Āraṇyaka III-2-3 'Akaro vai sarvā-vāk.'
+
+I am Time—never-ending,—composed of the divisions, called kalā[^gov_10_33_2] and muhūrta.[^gov_10_33_3]
+
+[^gov_10_33_2]: Kalā = about 8 Seconds. Muhūrta = 1/30 of the day.
+
+[^gov_10_33_3]: Kalā = about 8 Seconds. Muhūrta = 1/30 of the day.
+
+I am the Creator of all, viz: Dhātṛi = Hiraṇyagarbha = the four-faced (Demiurge).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -335,4 +345,11 @@ paramatman is the controller of it.
 
 सर्वस्य स्रष्टा हिरण्यगर्भः चतुर्मुखः अहम् – The word विश्वतोमुख: qualified by धाता indicates हिरण्यगर्भ. Here  
 विश्वत: denotes the four directions only and that is shown in Bhashya with the usage चतुर्मुख:.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among all the Alphabet, I am the letter “A“ and among the various compound-words, I am the dhvandhva. I, Myself, am the imperishable Time and I am the Creator with a face on each side (the 4-faced Brahma, HiraNya-garbha, Sarasvathi’s husband).
+
+(dhvandhva - where meaning of both words is equally important - copulative compound-words - like – Rama-Krishna; happiness-distress; rich-poor, summer-winter, hot-cold etc.., . The SRuthi-s declare in Aithareya-BraahmaNa that “Akaarovai sarva vaak” – and that is the reason why even the Greatest Ashtaakshara Manthram is given with “AM” instead of with PraNavam - OM, at the time of SamaaSrayanam in the very orthodox Sri-VaishNava saampradhaayam, for all those mumukshus who are anupaniithaas - those who are not doing Gaayathri-japam as prescribed in the SRuthi. Vishnu PuraaNa declares that: “anaadhir Bhagavaan kaala: naanthosya dhvija vidhyathe“ – Bhagavaan Sri-Krishna is the imperishable Time, with neither a beginning nor an end – aadhi-maDhya-antha rahitha is the Supreme Lord Sriman-Narayana).
 </details>

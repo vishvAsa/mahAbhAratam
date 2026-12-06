@@ -137,7 +137,29 @@ Between them the difference is very little, as both of them seek wealth.
 
 <details><summary>Govindacharya</summary>
 
-'Four classes of men, of good deeds, O Arjuna, Lion of the Bharata-race!, worship Me: (1) the fortune-wrecked, (3) the soul-seeker, (2) the fortune-seeker, and (4) the God-seeker.'footnote{Vide, Ṣāṇḍilya-Sūtra 72: 'Gauṇaṁ traividhyam.' Also Read Vish: Pur:, III-8-6: "Bhaumaṁ manorathaṁ svargaṁ, svargi-vandyañcha yat padam, prāpnotyārādhite Vishṇau Nirvāṇaṁ api ch-ottamaṁ."}
+'Four classes of men, of good deeds, O Arjuna, Lion of the Bharata-race!, worship Me: (1) the fortune-wrecked, (3) the soul-seeker, (2) the fortune-seeker, and (4) the God-seeker.'[^gov_v_7_16_1]
+
+[^gov_v_7_16_1]: Vide, Ṣāṇḍilya-Sūtra 72: 'Gauṇaṁ traividhyam.' Also Read Vish: Pur:, III-8-6: "Bhaumaṁ manorathaṁ svargaṁ, svargi-vandyañcha yat padam, prāpnotyārādhite Vishṇau Nirvāṇaṁ api ch-ottamaṁ."
+
+The men of virtuous deeds (sukṛitinaḥ), seek Me as their Asylum, and worship Me alone.
+
+They are of four classes, as distinguished by their several acts of virtue. In the order they are treated of (infra) each class is more superior than the preceding, by virtue of more and more meritorious deeds which they do, by which they are more elevated and exalted. They are:
+
+(1). The ārta[^gov_7_16_1]=the distressed, or he who has lost fortune etc., which he is earnestly longing to recover.
+
+[^gov_7_16_1]: Ārta='The impoverished and ditressed soul=He who, having been possessed of power and fortune and lost the same, seeks to be re-instated in the same.
+
+(2). The arthārthī[^gov_7_16_2]=the fortune-seeker, or he who is in quest of fortune which had never been possessed before.
+
+[^gov_7_16_2]: Arth-ārthī='The novice in fortune-seeking = He who, having ever before tasted the sweets of power and fortune, has come to desire the same. Aspirants of this class, and those coming under the class mentioned in the last preceding note, are, together, included in one generic group, as being alike, seekers of power and fortune (aiṣvary-arthinaḥ)'
+
+(3). The jijñāsu[^gov_7_16_3]=the soul-seeker or the soul-wise person or he who is in quest of ātma, or who aspires to realize ātma per se, or in its state as dissociated from matter. Pure self-knowledge distinguishes this class, and hence one belonging to it is called jijñāsu, or he who is 'anxious to know, or anxious of knowledge (regarding ātma).' And,
+
+[^gov_7_16_3]: Jijñāsu='The seeker of self-knowledge and self-satisfaction,' prays the Lord, only to enable him to attain such goal by being released from entanglement in material bodies." (Ṣrī Yogī Pārthasārathi Aiyangār's Engl: Trans: of Tatva-traya, p. 64.
+
+(4). The jñānī[^gov_7_16_4]=the sage, or the God-wise person, or he who has the wisdom to know that ātma (soul) is essentially characterized by its being essentially related as liege to Lord, as declared in: (itastv-anyām etc)='but know My other nature, superior than that' (VII-5). The jñānī therefore does not halt or stop away at the point where he may cognize the mere matter-distinct ātma, but journeys onward to reach the Lord. It is he who thinks the Lord as the fulfilment of the very height of his ambition.
+
+[^gov_7_16_4]: Jñānī='The seeker of knowledge concerning God, and the sole satisfaction of God'=he who, being enlightened (Jñānī), stops not with he merely disembodied soul-essence, but desires to reach the Lord, holding the Lord alone to be his Goal, for, he fully realizes, and thence is ever loyal to, and delights solely in enjoying, the Lord in all His Universal Sovereignty.' Śrī Yogī Pārthasārathi Aiyangār's, Engl: Trans: of Tatva-traya, p. 65. Vide note 1, page 262.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -523,4 +545,11 @@ who is desiring to reach a city takes a small break on way and sleeps for a whil
 केवल आत्मनि अपर्यवस्यन् भगवन्तं प्रेप्सु: भगवन्तमेव परमप्राप्यं मन्वान: - unable to tolerate mere experience  
 
 of Self, he wants to attain the Supreme only.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (best among the Bharatha-clan) Four types of people who do good deeds, worship Me, the Supreme Lord Sri-Krishna – those who are in distress (trying to regain those possessions lost earlier), the knowledge seekers (to realize their Soul – Kaivalya-seekers), those who are after wealth and those who are after knowledge.
+
+(Those with Knowledge – Jnaana, know that the Supreme Lord Sri-Krishna is the goal to be attained and He is also the means of attaining that goal. They also know that the essential nature of the Self is to seek eternal happiness, only as a Sesha - servant of the Supreme-Lord Sri-Krishna, who is the Seshi, the Master of all Souls and PrakRuthi).
 </details>

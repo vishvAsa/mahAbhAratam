@@ -93,3 +93,8 @@ After slaying those elders, though they are intensely attached to enjoyments, ho
 
 Madhusūdana!footnote{See note 4, p. 18.} How can I, with darts, fight against Bhīshmafootnote{& 4. Both are preceptors of Pāṇḍavas and Kauravas. Bhīshma is the son of Śāntanu (See Geneal: Tree at end of Lec: I) and is a Kshatriya. He is called Bhīshma or "the Dreadful" because of his vow in abdicating the kingdom of his father in favor of a step-mother's sons. He is one of the leading characters of the Mahābhārata, a model of faithfulness and loyalty. In the great war he became the generalissimo of the Kaurava army. He was mortally wounded by Arjuna on the 10th day. Droṇa is a Brāhmaṇa by birth, the son of Rishi Bharadvāja. After his leaving the court of Pāñchāla in disgust, he was entrusted by Bhīshma with the education of the five Pāṇḍus and the hundred young Kuru princes. He assumed command of the Kuru army after Bhīshma's disablement.} and Droṇa?footnote{That is, Bhīshma and Droṇa.} O Striker of foes! are they not (on the other hand) fit to worship?
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna Said: “O MaDhu-suudhana! How can I attack and shoot arrows at Bhishma and DhroNa, who are all worthy of our worship?”(Bhagavaan Sri-Krishna, addressed as MaDhu-suudhana, one who killed the demon MaDhu and one who kills the enemies. But, O Lord Sri-Krishna, Bhishma and DhroNa are my grand-father and teacher and not my enemies to be killed, is the argument of Arjuna).
+</details>

@@ -35,9 +35,50 @@ title = "18 ज्ञानञ् ज्ञेयम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Knowledge, the knowable and the knower form the threefold impulse to action. The instrument, the object and the agent form the threefold basis of action.
+
+It is to establish the point, "Though he kills, he really does not kill, nor is he bound," that the impulse and the basis of action are being described so as to show that the Self, which is without qualities, has no connection with the cause, the basis and the fruit of action, which are all made up of the three Guṇas. Knowledge etc. Knowledge, the understanding that this is a means to obtain the desired object; the knowable, the work that achieves what is desired; the knower, the person having such knowledge—thus threefold is the impulse to action, i.e., that by which action is prompted. That is to say, these three, viz., knowledge etc., are the incentives to action. Or Chodanā (incentive) may mean scriptural injunction. As Kumārilla Bhaṭṭa has said: Direction (Chodanā) prescription and injunction are synonymous. In that case the meaning of the sentence would be: All injunctions with respect to work take effect depending on the threefold cause, viz., knowledge etc., which are made up of the three Gunas. As has been said: "The Vedas deal with subjects coming under the three Gunas" etc. (II. 45). And likewise: The instrument, the best means for effecting knowledge (viz., the sense-organs); the object, what is most desired; and the agent, he who performs the action; Karma-Sangraha means that which epitomises action; in other words, the three factors of work, viz., instrument etc., form the basis of action. The other three factors, viz., the person for whom something is done and so forth, merely help to bring about an action indirectly, and are not the basis of action directly. Hence the triad consisting of the instrument etc., are alone called the heads of action.
 </details>
 
 <details><summary>Telang</summary>
 
 Knowledge, the object of knowledge, the knower--threefold is the prompting to action. The instrument, the action, the agent, thus in brief is action threefold.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Instrument, action, and the agent, form the three-fold complement of action.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Knowledge, the known and the knower form the threefold cause of action. The instrument, the object and the agent are the threefold basis of action.
+
+> *Note:* Basis—because the threefold action inheres in these three.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(18.18–19)*
+
+Knowledge, the thing known, and the mind which knows,  
+These make the threefold starting-ground of act.  
+The act, the actor, and the instrument,  
+These make the threefold total of the deed.  
+But knowledge, agent, act, are differenced  
+By three dividing qualities. Hear now  
+Which be the qualities dividing them.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Knowledge, the knowable and the knower,
+
+the threefold impulse to action; the organ, the action, the actor, the threefold constituents of action.(18)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Knowledge, the knowable and the knower, the threefold impulse to action; the organ, the action, the actor, the threefold constituents of action. (18)
+
+**ज्ञानं** knowledge; **ज्ञेयं** the knowable **परिज्ञाता** the knower; **त्रिविधा** threefold **कर्मचोदना = कर्मणां चोदना** to action, incentive; **करणं** the organ; **कर्म** the action **कर्ता** the actor; **इति** thus; **त्रिविधः** threefold; **कर्मसंग्रहः = कर्मणः संग्रहः** of action, the assemblage.
 </details>

@@ -15,4 +15,13 @@ title = "08 अभ्यासयोगयुक्तेन चेतसा"
 <details><summary>Subba Rau</summary>
 
 With the mind furnished with the course of constant practice and not straying to any other thing, thinking upon the most exalted divine Person,—he goeth to Him.
+
+V. Abhyasa: repetition. Yoga: the way or course. Yukta: furnished with. Divine: (Divya): that which is engaged in the blissful sport of creating the world, and so on. Person: Purusha. The Lord is called Purusha for He is abiding as the Ruler in the bodies of all beings (Puri: in the body; Sètè: abides). Purusha also means the perfect. And the Lord is the Perfect Being. (8.)
+
+A. Of what description is the Person to be remembered?
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अभ्यासः = विजातीयप्रत्ययानन्तरितसजातीयप्रत्ययप्रवाहः स एव योगः = समाधिः, तेन युक्तं तत्रैव व्यापृतं भगवदाकारवृत्तीतरवृत्तिशून्यं यच्चेतः, तेन चेतसा अभ्यासपाटवेन अनन्यगामिना नान्यत्र विषयान्तरे निरोधप्रयत्नं विनाऽपि गन्तुं शीलमस्येति। तेन परमं निरतिशयं पुरुषं पूर्णगुणं दिव्यम् अतिवैरिञ्चिप्रपञ्चवैभवं याति अर्चिरादिमार्गेण प्राप्नोति। अनुचिन्तयन् शास्त्राचार्योपदेशमनुध्यायन्। पुनरपि मुमुक्षुज्ञेयं मुक्तप्राप्यं पुरुषं विशिनष्टि - कविमिति॥ ॥ श्रीकृष्णाय नमः ॥ रहस्यं भक्तियोगं च स्वभक्तायातिगोपितम्। नवमेऽद्भुतमैश्वर्यं ब्रवीति भक्तिवृद्धये॥ तत्र ‘अनन्यचेताः सततं यो मां स्मरति नित्यशः। तस्याहं सुलभःऽ^१ इति भगवत्प्राप्तौ भक्तिरेवासाधारणो हेतुः। सा च सर्वोत्तमधीपूर्वकाविच्छिन्नप्रेमप्रवाहरूपाऽत्र निरूप्यते। तत्र निविष्टं सर्वोत्तमत्वज्ञानं ‘ज्ञानं तेऽहं सविज्ञानम्ऽ^२ इति सप्तमे प्रतिज्ञातं सङ्क्षेपान्निरूपितं च प्रसक्तानुप्रसक्तसप्तप्रश्नान् निरूप्य तद्विस्तरेण वक्तुमादौ स्तौति - इदमिति॥
 </details>

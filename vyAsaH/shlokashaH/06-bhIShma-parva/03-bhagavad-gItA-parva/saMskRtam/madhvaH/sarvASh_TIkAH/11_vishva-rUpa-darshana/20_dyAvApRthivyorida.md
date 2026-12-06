@@ -15,6 +15,34 @@ title = "20 द्यावापृथिव्योरिदमन्तर�
 <details><summary>Subba Rau</summary>
 
 This space between heaven and earth is filled by Thee with one form; and all these directions (are filled with other forms of Thine), seeing this wonderful, awful form of Thine, O Mahâtman, the three worlds are deeply troubled (cast in fear).
+
+V. The addition of Ekena indicates that there is one form occupying all space between earth and heaven, while other forms fill the different quarters. Since the Lord has now appeared to reduce the burden of the earth, the form is as if terrific, but not terrific by itself. Even this awfulness is with reference to the special circumstance that there are some to be destroyed or that such a sight is not a familiar one. To those who are accustomed to see this grand form of the Lord the feeling is one of blissfulness. By the expression 'the three worlds' the devoted in the three worlds should be taken. Other than the devotees are not to see such a sight. Or the beings of the three worlds afraid at the thought of the Visvarupa are regarded by Arjuna as directly seeing the Visvarupa like himself. Hence he attributes to them the fear caused by the sight as in his own case. (20.)
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+गीताक्षरार्थस्तु द्यावापृथिव्योरिति ॥ द्यावापृथिव्योरिद-मन्तरम् एकेनैव रूपेण त्वया व्याप्तम्, सर्वा दिशश्च रूपान्तरैर् व्याप्ताः । ‘त्वया’ इत्यनेनैक-त्वस्य सिद्धावपि ‘एकेन’ इत्युक्तिः ‘अन्तरिक्षव्यापिरूपमेकम्, दिग्व्यापिरूपाणि बहूनि’ इति विवेकप्रत्यायनार्था । तथा च श्रुतिः ‘द्यावापृथिव्योरन्तरङ्गः स एकरूपेण चान्यैः सर्वगतः स एकः’ इति । हे महात्मन् अक्षुद्रविग्रह तव इदमुग्रं भयङ्करम् अद्भुतं रूपं दृष्ट्वा लोकत्रयं लोकत्रयस्थितविश्वरूपदर्शनयोग्यप्रतिबन्धकहीनभक्तजनाः प्रव्यथितं भगवतः किञ्चिदुग्रत्वात् तद्दर्शिनां भयं समुत्पतितम् । यद्वा विश्वरूपदर्शनार्थं यतमानानां लोकत्रयस्थानां पुंसां तददृष्ट्वाऽपि मनसाऽनुसन्धाय स्थितानां भये जाते सति तद्द्रष्टाऽर्जुन ‘अहमिवैतेऽपि दृष्ट्वा बिभ्यति’ इति बुद्धिर्जाता । अतो ‘लोकत्रयं दृष्ट्वा प्रव्यथितम्’ इत्याहेति योज्यम् । अत्र ‘दृष्ट्वाऽद्भुतम्’ इत्यादिना विश्वरूपदर्शनस्य यद्भयहेतुत्वमावेदितं तन् न सर्वेषां सर्वदा, किन्तु केषाञ्चित्, कारणवशादेव । तथा च श्रुतिः ‘प्रीयन्ति केचित्तस्य रूपस्य दृष्टौ बिभेति कश्चिदभ्यसे सर्वतृप्तिः’ इति । एवं तद्दर्शनस्य भयहेतुत्वनियमाभाव इव लोकत्रयस्य दर्शन-नियमाभावोऽपि द्रष्टव्यः । तथा च तात्पर्यनिर्णये
+
+त्रिलोकेषु स्थितैर्भक्तैरर्जुनाय प्रदर्शितम् ।
+
+दृष्टं विष्णोर् विश्वरूपं स्वयोग्यत्वानुरूपतः ॥
+
+प्रायः सहैव पार्थेन प्रायो भीताश्च तेऽखिलाः ।
+
+दर्शनाभ्यासतो दृष्टिरानन्दोद्रेकदा भवेत् ॥
+
+तस्मिन् काले तु भूमेश्च भारहारार्थमुद्यमात्् ।
+
+उग्रत्वमिव सर्वत्र न भीतिर्ब्रह्मदर्शिनाम् ॥
+
+अजुन•दधिका ये तु तेषां भीतिर्न चाभवत् ।
+
+श्रीब्रह्मरुद्रपूर्वाणां कृष्णाया भीमरामयोः ॥ इति ॥ २० ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+द्यावापृथिव्योरिदमन्तरम् अन्तरिक्षं हि एव त्वयैकेन व्याप्तं दिशश्च सर्वाः व्याप्ताः। दृष्ट्वाऽद्भुतम् अत्यन्तविस्मयकरम् इदमुग्रं दुरधिगमं महातेजस्वित्वात् तव रूपम् उपलभ्य लोकत्रयं प्रव्यथितम् अत्यन्तभीतं जातम्। हे महात्मन्! साधूनामभयप्रदायक। अणुत्वमहत्वाद्यनन्तपरिमाणानां समावेश एकत्र लोके विरुद्धोऽपि भगवत्यचिन्त्यशक्त्या न विरुद्धः। ‘विचित्रशक्तिः पुरुषः पुराणः’ इति श्रुत्या ‘आत्मनि चैवं विचित्राश्च हिऽ१ इति सूत्रेण च भगवत्यचिन्त्यशक्तेरुक्तत्वात्। न चाज्ञत्वसंसारित्वादिकप्यचिन्त्यशक्त्या समावेश्यतामिति वाच्यम्। अविरोधोपपादकैश्वर्याद्यविरोधिनामेव समावेषाङ्गीकारात्। अज्ञत्वादीनामैश्वर्यविरोधित्वात्। अधुना भूभारावतारणमात्मनः प्रकटयन्तं भगवन्तं पश्यन्नाह - अमी हीति॥
 </details>
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>

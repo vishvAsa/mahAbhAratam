@@ -35,9 +35,41 @@ title = "15 नादत्ते कस्यचित्पापम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The omnipresent Lord does not accept the sin or virtue of anybody. Knowledge is enveloped by ignorance; because of this beings get deluded.
+
+As it is so, therefore the text says: The omnipresent Lord etc. The Lord, though He is the prompter, does not accept, partake of, the sin or virtue of anybody. The reason being, He is omnipresent, infinite, i.e., one whose desires are satisfied. If He had directed beings to actions out of selfish desire then He would have acquired sin and virtue. But He does not; for He, with His desires already fulfilled, directs beings according to their previous actions through His inscrutable power called Māyā.
+
+But as He is seen to favour His devotees and punish non-devotees, there is partiality in Him; so, how can He be one whose desires are fulfilled? To answer this the text says; Knowledge etc. The knowledge that the Lord is the same to all is enveloped by ignorance, i.e., the failure to know that the Lord's chastisement also is His grace in the form of punishment. Because of this beings get deluded, that is to say, attribute partiality to the Lord.
 </details>
 
 <details><summary>Telang</summary>
 
 The Lord receives no one's sin, nor merit either. Knowledge is enveloped by ignorance, hence all creatures are deluded.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(5.15–17)*
+
+It is nature that engages (in action). The Lord receiveth no one's sin, nor also merit. By ignorance, knowledge is shrouded. It is for this that creatures are deluded. But of whomsoever that ignorance hath been destroyed by knowledge of self, that knowledge (which is) like the Sun discloseth the Supreme Being. Those whose mind is on Him, whose very soul is He, who abide in Him, and who have Him for their goal, depart never more to return, their sins being all destroyed by knowledge.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Omnipresent takes note of the merit or demerit of none. Knowledge is enveloped in ignorance, hence do beings get deluded.
+
+> *Note:* In unmistakable words, Krishna describes the position of Iswara, or the Lord, in relation to the Universe, in these two verses.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Lord accepteth neither the evil-doing nor
+
+yet the well-doing of any. Wisdom is enveloped by unwisdom ; therewith mortals are deluded.(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The Lord accepteth neither the evil-doing nor yet the well-doing of any. Wisdom is enveloped by unwisdom; therewith mortals are deluded. (15)
+
+**न** not; **आदते** takes; **कस्यचित्** of anyone; **पापं** sin; **न** not; **च** and; **एव** even; **सुकृतं** virtue; **विभुः** the Lord; **अज्ञानेन** by ignorance; **आवृतं**enveloped; **ज्ञानं** wisdom; **तेन** by this; **मुह्यंति** are deceived; **जंतवः** beings.
 </details>

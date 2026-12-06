@@ -104,7 +104,31 @@ It is proved on the basis of the Srutis and Smrtis that these two, Prakrti and P
 
 <details><summary>Govindacharya</summary>
 
-'That all beings, understand, have these (two Natures) as their womb. And I am the Origin as well as the End of all the Kosmos'.footnote{Cp. with XIV-3. Bh: Gi: and Māṇḍ: Upᵒ II-4. This verse refers thus to the Principle of the Īṣvara, thus constituting the three-fold Constituents of the Kosmos, of which Achit (verse 4) and Chit (verse 5), are the material and spiritual substances, evolving from Īṣvara, their Identity or Viṣishtādvaita. Śrī Rāmānuja's Monism is very nearly the Monism of Spinoza, who would say:}
+'That all beings, understand, have these (two Natures) as their womb. And I am the Origin as well as the End of all the Kosmos'.[^gov_v_7_6_1]
+
+[^gov_v_7_6_1]: Cp. with XIV-3. Bh: Gi: and Māṇḍ: Upᵒ II-4. This verse refers thus to the Principle of the Īṣvara, thus constituting the three-fold Constituents of the Kosmos, of which Achit (verse 4) and Chit (verse 5), are the material and spiritual substances, evolving from Īṣvara, their Identity or Viṣishtādvaita. Śrī Rāmānuja's Monism is very nearly the Monism of Spinoza, who would say:
+
+This is My dual Nature, so constituting synthetically generally the two-fold Categories of the (samashti).[^gov_7_6_1] Sentient (Chit) and the Insentient (Achit) Principles. This double Nature is the womb (i. e., source or basis) out of which all things, high and low, from the Demiurge (Brahmā) down to the blade of grass are modelled,—compounds of the Intelligent and the Non-intelligent Principles.
+
+[^gov_7_6_1]: Samashti-Sṛishṭi is general or collective creation, or creation into broad principles, the minor divisions of which constituting vyashtis-sṛishṭi, or particularization of the general principles or distributive creation, this function being committed to minor Lords of creation, the Demiurge or the four faced Brahmā etc. "There is but one Infinite Substance, and that is God. Whatever is, is in God; and without Him, nothing can be conceived. He is the universal Being of which all things are the manifestations. He is the sole Substance; everything else is a Mode; yet, without Substance, Mode cannot exist. God, viewed under the attributes of Infinite Substance, is natura naturans—, viewed as a manifestation, as the modes under which his attributes appear, he is the nātura naturata. He is the Cause of all things, and that immanently, but not transiently. He has two infinite attributes—Extension and Thought." (Page 430, G. H. Lewes' History of Philosophy). In Rāmānuja's phraseology, there is but One God, Sat or the one Substance to whom Achit or Extension (= Brahma [V-10] or Mahad-Barhma [XIII-2] or Ṣabda-Brahma [VI-44] = matter-stuff), and chit or Thought (= Jñāna or 'intelligence' or 'sentiency or 'conciousness' = soul-stuff) are the Prakāra, or Modes, or Viṣeshana or Attributes. God is Sat, or Pra āvi or Substance, without whom Achit (matter) and Chit (souls) cannot have independent existence. God (Īṣvara) is the uncaused Cause, or the Identity of all effects which are ever potentially contained in Him, and at certain epochs kinetically expressed. God is thus, both the material as well as the spiritual, or in other words, both the Objective as well as the Subjective basis of the Kosmos. Identity in Rāmānuja's Monism does not mean sameness, 'but the root from which spring two opposite stems, and in which they have a common life. Man for instance, is the identity of soul and body; water is the identity of oxygen and hydrogen.' (Footnote to page 431, Op: Cit.). An exhaustive article on the necessity of Three Postulates to explain the Kosmos has been written separately, which see.
+
+This dual Nature is verily My own. In the same manner that they constitute the basis of all things, understand that I am, in turn, their basis (womb). They belong to Me. I alone am the Origin (Projector) and the End (Retractor) and the Lord, of the whole Kosmos.
+
+I, Paramapurusha,[^gov_7_6_2] am the womb again, (the causa causorum), of this collective compound womb, of the Universe, viz; the Intelligents plus Non-intelligents or purusha plus prakṛiti. This is evident from Śruti and Smṛiti passages, thus:—
+
+[^gov_7_6_2]: See note 4 p. 21.
+
+‘The mahat (or 1st manifest differential) resolves back into avyakta (unmanifest matter), avyakta into akshara (still subtler (invariable substance), akshara into tamas (the still primodial undifferenced basic substance mūla-prakṛiti, called darkness, for it is a homogeneous indiscrete nebulosity of substance); and tamas merges as oneness with the Supreme Divinity (Pare Deve).’[^gov_7_6_3]
+
+[^gov_7_6_3]: Sub: Up: 2: (mahān avyakta līyate, aksharam tamasi līyate, tamaḥ Pare Deva ekī bhavati).
+
+‘Two forms issue from the Supreme Nature of Vishṇu, O Vipra!, pradhāna (=matter,) and purusha(=soul).’[^gov_7_6_4]
+
+[^gov_7_6_4]: Vish: Pur: i-2-24. (Vishṇos-svarūpā paratodite dve rūpe etc.,)
+
+‘What was described by me, as prakṛiti,—in its dual aspect of ‘differenced’ and ‘undifferenced’—and purusha, do merge in Paramātma. And Paramātma is the Support of all, is the Highest Lord, named Vishṇu, sung in all the Vedas and Vedāntas.’[^gov_7_6_5]
+
+[^gov_7_6_5]: Vish: Pur: IV-4-39, 40. (Prakṛitir yā mayā khyātā, vyakt-âvyakta-svarūpiṇī; purushaṣ-chāpi etc.,)
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -551,4 +575,13 @@ yakarar adds one more aspect to प्रभव
 उपधारय.  
 
 Now we agree that Paramatma is the creator, sustainer etc and also owns the two prakrutis. But is there anyone above him? That aspect is also made clear next.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Know that all beings (from the Creator - the four-faced Brahma to a simple unicellular creature or a blade of grass) depend on these two natures for their birth (the aggregate and individual creations – samishTi and vyashTi sRushti). I, the Supreme Lord Sri-Krishna, is responsible, for the creation and dissolution of this whole universe.
+
+(Bhagavaan Sri-Krishna is the Creator and Destroyer of everyone, from Brahma to a blade of grass. He is the Lord (Seshi) and all the Souls - from Brahma to a blade of grass, are sub-servient (Sesha) to Him. Vishnu PuraaNa and SRuthi-s like Subaala-Upanishat text-2 says: Avyaktha comes from Mahath; Akshara from Avyaktha; Thamas from Akshara; and Thamas becomes one with the Supreme Lord Sriman-Narayana:
+
+“असद् वा इदम् अग्र आसीद् अजातम् अभूतम् अप्रतिष्ठितम् अशब्दम् अस्पर्शम् अरूपम् अरसम् अगन्धम् अव्ययं महान्तं बृहन्तम् अजम् आत्मानं मत्वा धीरो न शोचति ॥“)
 </details>

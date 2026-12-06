@@ -90,6 +90,26 @@ I am the fire such as Ahavaniya etc. I am the act of offering into fire.
 <details><summary>Govindacharya</summary>
 
 'I am the kratu, I the yajña, I the svadhā, I the aushadha, I the mantra', I Myself the buttter, I the fire, and I the hutam.'*
+
+1. Kratu: I am the rituals of Veda-sacrifices known as Jyotishtoma[^gov_9_16_1] etc.
+
+[^gov_9_16_1]: The name of a Sacrifice to gain Svarga.
+
+2. Yajña: I am the acts of daily Sacrifices, the enjoined daily obligations, the Mahāyajña.[^gov_9_16_2]
+
+[^gov_9_16_2]: See note 2. p. 96. Cp. iv-24 : Bh: Gi: [*]: For an explanation, see note under ix-20. [§]: The Tretāgni or the Three Fires, are the Gārhapatya = the householder's consecrated fire transmitted from father to son perpetually; the Āhavanīya is the fire that is lit from this for sacrificial purposes; the Dakshiṇā is the sacred fire placed towards the south, called Anvāhārya-pachana in the Brāhmā; as. See Chh: Up°: iv-11, 12, 13.
+
+3. Svadhā: I am the food oblated in the Sacrifices, which goes to nourish the hosts of Piṭris (departed ancestors, or divinities who preside over them).
+
+4. Āushadha: The classes of plants in general, or herbic compounds, or grain etc., offered, is Myself.
+
+5. Mantra: I Myself am the mantra, or holy verses chanted during ritualistic ceremonies.
+
+6. I am the clarified butter (which is poured into the fire accompanied with mantras). This implies all other offerings such as soma.*
+
+7. I am the fire known as Āhavanīya§ etc.
+
+8. Hutam = Homam = the act of Sacrifice. This also is Myself.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -338,4 +358,9 @@ the five elements (पञ्चभूतs). So according to context it is हो
 दाक्षिणाग्नि.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I (Bhagavaan Sri-Krishna) am the Krathu (vedic rituals like Jyothishtoma, Aapthoryaama, etc..,), the 5 great Yajna-s - Sacrifices (pancha-mahaa-Yajna-s - Dheva, Rishi, Pithru, Bhuutha & Brahma Yajna-s), the offering to the Pithru-s, the herbs that are offered, the Manthra-s that are chanted, the ghee that is offered in Yajna, the sacred Fire into which all offerings are made and the oblation (the act of offering oblations / aahuthi).
 </details>

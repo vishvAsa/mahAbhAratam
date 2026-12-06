@@ -76,7 +76,15 @@ All beings are awake, i.e., are actively cognisant in respect of objects of the 
 
 <details><summary>Govindacharya</summary>
 
-‘What is night to all creatures, then awake is the saṁyamī (sense-victor); when all creatures are awake, that is night to the seeing muni.’footnote{‘The silent and steady meditator,’ read verse 56 and Commentary thereon (ante). A holy retired man. An Ascetic.}
+‘What is night to all creatures, then awake is the saṁyamī (sense-victor); when all creatures are awake, that is night to the seeing muni.’[^gov_v_2_69_1]
+
+[^gov_v_2_69_1]: ‘The silent and steady meditator,’ read verse 56 and Commentary thereon (ante). A holy retired man. An Ascetic.
+
+What understanding concerning ātmā is darkness to all creatures—i.e., that understanding or wisdom about ātmā which like night does not shine to them—in that understanding or wisdom concerning ātmā, the saṁyamī or the conquerer of the senses, has his mind lucidly awake or serenely alive. This means that he remains seeing ātmā.
+
+What understanding—which occupies itself with sensuous delights, sound etc.,—all other creatures are awake in or alive to,—that sensuous understanding does not shine, like night, to the ātmā-seeing muni[^gov_2_69_1].
+
+[^gov_2_69_1]: ‘The silent and steady meditator,’ read verse 56 and Commentary thereon (ante). A holy retired man. An Ascetic.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -212,4 +220,9 @@ The word पश्यतो expects an object for seeing, कर्माका�
 as आत्मानं पश्यतो. The individual self is the object of seeing.  
 
 Page 27 of 33
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“When all human beings are asleep (in Thamo-GuNa – being in the dark with respect to the Soul, like in the night), the Yogi (samyami, with senses completely under his control) is awake. When all others are awake (engaged in mundane material activities - eating, sleeping, defending and mating), that will be a night for a realized-Soul (Muni) who is able to see (the uselessness of material possessions and associated misery).
 </details>

@@ -195,4 +195,25 @@ Sri Krsna declares the fruits of this (devotion):
 <details><summary>Govindacharya</summary>
 
 'Become Brahm-like and clear-souled, he laments not and longs not: equal towards all beings, he doth attain to My love supreme.'
+
+Brahma-bhūtaḥ = The realizing of ātma-nature as that which is characterized by infinite intelligence (Jñāna or consciousness), and essentially leige to Me. The essential character of leigeship forsooth, was that which was posited in: 'But My other nature, higher than that, know' (Gi: VII-5).
+
+Clear-souled (prasannātma) = Clearness of on's nature: meaning nature not rendred turbid by deeds of pain etc.[^gov_18_54_1]
+
+[^gov_18_54_1]: That is deeds of sin and merit (vide Tāt: Chan:)
+
+Laments not = Save Myself, he has no grief as in relation to any other being. (His only grief is God-grief); nor has he love for anything else. (His only love is God-love).
+
+Same or equal to all beings = An attitude of indifference towards every creature, save Myself; and thus not caring a straw for anything. Supreme (=parā-) bhakti for Me is attained.
+
+Parā-bhakti, or supreme loving devotion is of the form of exquisite or rapturous bliss occasioned by (the soul's enjoyment of Me,—Me the Lord of all,—the Author of the drama of Kosmic evolutions, processions and dissolutions, —the Antithesis of all trace of evil,—the sole Depository of the boundless and superb multitude of Illustrious Attributes,—the Nectar-ocean of beauty,—the Śrī-united,— the Lotus-eyed,—and the soul's own Sovereign.
+
+The fruit of this Love is declared:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A devotee reaching that state worthy of experiencing the Para-Brahma, is always in a tranquil state (without the influence of any and all vaasana-s), neither grieving nor craving (for anything), regarding all beings alike, will attain that Supreme devotion to Me (Para-Bhakthi to Bhagavaan Sri-Krishna – the Supreme Lord Sriman-Narayana).
+
+(A person can be in a Tranquil state when that person could overcome the five forms of grief – Pancha-KleSa-s, as given in the Patanjali Yoga-Suuthra-s – 1: Avidhya – ignorance, 2: Asmitha - egoism, 3: Raaga - attachments / cravings, 4: Dhwesha – hatred / aversion and 5: AbhiniveSa - clinging to life. Bhagavaan Sri-Krishna is the Master of all Chethanas and Achethanas – the conscious Souls and the inert matter – PrakRuthi – as given in Bhagavad-Gita 7-5: “… अपरेयम् इतस् त्व् अन्यां प्रकृतिं विद्धि मे पराम् । ...”).
 </details>

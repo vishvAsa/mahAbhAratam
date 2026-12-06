@@ -218,7 +218,27 @@ When a person free from attachment does the work for the sake of sacrifices etc.
 
 <details><summary>Govindacharya</summary>
 
-‘Outside Yajñafootnote{From yaja = deva-pūjāyām = the Sacrifices; or the Formulated holy rites of Divine Worship, daily, occasional &c. Throughout, it is the postulation of the Law of Sacrifice. For praises of Yajña, see 49th and 50th Anuvākas, Tait: Up°: Nārāyaṇam.}-intended work, the world becomes work-bound. With that object, Kaunteya!, do work, void of attachment.’
+‘Outside Yajña[^gov_v_3_9_1]-intended work, the world becomes work-bound. With that object, Kaunteya!, do work, void of attachment.’
+
+[^gov_v_3_9_1]: From yaja = deva-pūjāyām = the Sacrifices; or the Formulated holy rites of Divine Worship, daily, occasional &c. Throughout, it is the postulation of the Law of Sacrifice. For praises of Yajña, see 49th and 50th Anuvākas, Tait: Up°: Nārāyaṇam.
+
+Instead of work, such as that of acquiring money required to enable one to perform the sāstra-bid Yajñas[^gov_3_9_1], works for selfish ends are inaugurated. It is the latter by which the world (men) becomes bound. Hence engage in works, such as getting money, for the sake of the Yajñas[^gov_3_9_2].
+
+[^gov_3_9_1]: From yaja = deva-pūjāyām = the Sacrifices; or the Formulated holy rites of Divine Worship, daily, occasional &c. Throughout, it is the postulation of the Law of Sacrifice. For praises of Yajña, see 49th and 50th Anuvākas, Tait: Up°: Nārāyaṇam.
+
+[^gov_3_9_2]: From yaja = deva-pūjāyām = the Sacrifices; or the Formulated holy rites of Divine Worship, daily, occasional &c. Throughout, it is the postulation of the Law of Sacrifice. For praises of Yajña, see 49th and 50th Anuvākas, Tait: Up°: Nārāyaṇam.
+
+Saṅga or attachment comes, when work is undertaken for self-service (ātma-prayojna). Free from such motive, go to work.
+
+All labour, when solely spent in the service of the Yajñas[^gov_3_9_3], becomes consecrated, through the Yajñas[^gov_3_9_4], as acts of Worship done to please the Supreme Spirit (Paramapurusha[^gov_3_9_5]). He (God) will then efface all the deeds (sin and merit) of the immemorial past, binding the man, and point out the way how, with little trouble, one can achieve ātmā-cognition.
+
+[^gov_3_9_3]: From yaja = deva-pūjāyām = the Sacrifices; or the Formulated holy rites of Divine Worship, daily, occasional &c. Throughout, it is the postulation of the Law of Sacrifice. For praises of Yajña, see 49th and 50th Anuvākas, Tait: Up°: Nārāyaṇam.
+
+[^gov_3_9_4]: From yaja = deva-pūjāyām = the Sacrifices; or the Formulated holy rites of Divine Worship, daily, occasional &c. Throughout, it is the postulation of the Law of Sacrifice. For praises of Yajña, see 49th and 50th Anuvākas, Tait: Up°: Nārāyaṇam.
+
+[^gov_3_9_5]: See note 1, p. 2.
+
+It is now shown that all persons of every ambition, without exception, must support existence by yajña-consecrated food only; and that sin is incurred.by those who do not do so.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -452,4 +472,11 @@ bestows the fruits and hence the five aspects विग्रह:, हविर�
 are all known from these.
 
 Page 32 of 110 [[P33]] Sl
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Arjuna, Kunthi’s son) All people in this world will be bound by their actions (will certainly be entangled to this material world) when work is not performed as a sacrifice – as an offering to Bhagavaan Sri-Krishna. So, everyone should keep doing their assigned duties – Nithya, Naimiththika karma-s, with NO attachment to the Karma-Phalam, to become free from all material bondage (and attain Salvation).
+
+(Yajna is a religious sacrifice, “Yajnovai Vishnu:“ - and renouncing the Karma-Phalam – the results of all actions performed is a must, to be released from the Samsaara-banDhana-s. Attachment to the Karma-phalam is forcing us to have Births-&-Deaths).
 </details>

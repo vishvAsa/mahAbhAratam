@@ -15,4 +15,18 @@ title = "17 सहस्रयुगपर्यन्तमहर्यद्�
 <details><summary>Subba Rau</summary>
 
 The people who know the day of Brahman to be a thousand ages in extent and the night (also) a thousand ages in extent—they are the knowers of day and night.
+
+V. Thousand: is to be taken in the sense of many, many. The extent or duration of the day or night is usually denoted by the term Dvi parârdha. Of Brahman: of Para Brahman, the Supreme Being. The relative base yat may be taken as an indeclinable equivalent to Yè: Who (in the plural). Or the relative may be supplied in construing the original. Para Brahman being an entity and worker through boundless eternity, the division of day and night depends upon our attributing to Him the active and inactive states according to our limited range of understanding. (17.)
+
+A. What happens then?
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+सहस्रमिति बह्वेव । ब्रह्मणः परब्रह्मणः । " अव्यक्ताद्व्यक्तयः सर्वाः प्रभवन्त्यहरागमे । रात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्तसंज्ञकः ॥ " इति वाक्यशेषात् । न हि विरिञ्चाहन्येव सर्वव्यक्तिलयः । " नित्यस्यापि हरेः कालो द्विपरार्धात्मकस्त्वयम् । अहश्चासौ निमेषश्चेत्यप्रवृत्त्योपचर्यते ॥ " इति च ॥ १७-२२ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सहस्रं युगानि = चतुर्युगानि पर्यन्तः = अवसानं यस्य तत्। ‘चतुर्युगसहस्रं तु ब्रह्मणो दिनमुच्यते’⁶ इति पुराणवचनम्। तादृशं ब्रह्मणः प्रजापतेः अहः दिनं यत् ये विदुः। तथा रात्रिं युगसहस्रान्तां चतुर्युगसहस्रपर्यन्तां 'विदुः' इत्यनुवर्तते। तेऽहोरात्रविदः योगिनः जनाः। ये तु चन्द्रार्कगत्यैव विदुः, न तेऽहोरात्रविदः। स्वल्पदर्शित्वादित्याशयः। यथोक्ताहोरात्रैः पक्षमासादिगणनया पूर्णं वर्षशतं प्रजापतेः परमायुरिति कालपरिच्छिन्नत्वात्¹ तल्लोकात् पुनरावृत्तिर्युक्तैव। ततोऽर्वाचीनानां तदहर्मात्रपरिच्छिन्नत्वात् सुतरां पुनरावृत्तिरित्याह - अव्यक्तादिति॥
 </details>

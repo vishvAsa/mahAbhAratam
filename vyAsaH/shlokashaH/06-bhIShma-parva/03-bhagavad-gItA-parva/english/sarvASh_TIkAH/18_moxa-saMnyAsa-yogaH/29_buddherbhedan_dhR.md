@@ -35,9 +35,39 @@ title = "29 बुद्धेर्भेदन् धृतेश्चैव"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Listen now to the threefold variety, according to the Guṇas, of the understanding and tenacity, as I declare them exhaustively and severally, O Dhananjaya.
+
+Now is being introduced the threefold distinction of the understanding and tenacity: Listen etc. The meaning is clear.
 </details>
 
 <details><summary>Telang</summary>
 
 Now hear, O Dhanañgaya! the threefold division of intelligence and courage, according to qualities, which I am about to declare exhaustively and distinctly. That intelligence, O son of Prithâ!
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Hear thou the triple distinction of intellect and fortitude, according to the Gunas, as I declare them exhaustively and severally, O Dhananjaya.
+
+> *Note:* Dhananjaya: the conqueror of wealth—human and divine, earthly and celestial; an epithet of Arjuna.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Hear, too, of Intellect and Steadfastness  
+The threefold separation, Conqueror-Prince!  
+How these are set apart by Qualities.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The division of Reason[^44] and of firmness also, threefold according to the qualities[^289], hear thou related, unreservedly and severally, 0 Dhananjaya. (29)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The division of Reason and of firmness also, threefold according to the qualities, hear thou related, unreservedly and severally, O Dhananjaya. (29)
+
+** बुद्धेः** of reason; **भेदं** division; **धृतेः** of firmness; **च** and; **एव** even; **गुणतः** from (according to) qualities; **त्रिविधं** three-fold; **शृणु** hear; **प्रोच्यमानम्** being declared; **अशेषेण** without
+
+remainder; **पृथक्त्वेन** by severalness; **धनंजय** O Dhanaṅjaya.
 </details>

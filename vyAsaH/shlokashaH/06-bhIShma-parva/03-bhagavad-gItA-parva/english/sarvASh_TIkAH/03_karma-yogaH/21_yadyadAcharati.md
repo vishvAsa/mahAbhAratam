@@ -35,9 +35,33 @@ title = "21 यद्यदाचरति"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Whatever a great man does others also copy; that which he accepts as authority, people only follow.
+
+How the performance of action (by the man of knowledge) will act as an incentive to people is being stated: Whatever etc. Others, i.e., the masses, also copy. That Scripture which a great man accepts as authority, be it one dealing with action or with renunciation, people only follow.
 </details>
 
 <details><summary>Telang</summary>
 
 Whatever a great man does, that other men also do. And people follow whatever he receives as authority.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Whatever a great man doth, is also done by vulgar people.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Whatsoever the superior person does, that is followed by others. What he demonstrates by action, that, people follow.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Whatsoever a great man doeth, that other men also do; the standard he setteth up, by that the people go.(21)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Whatsoever a great man doeth, that other men also do; the standard he setteth up, by that the people go. (21)
+
+**यत्** what; **यत्** what; **आचरति** does; **श्रेष्ठः** the best; **तत्** that; **तत्** that; **एव** only; **इतर**: the other; **जनः** people; **सः** he **यत्** what; **प्रमाणं** measure (authority); **कुरुते** makes; **लोकः** theworld(people); **तत्** that; **अनुवर्तते** follows.
 </details>

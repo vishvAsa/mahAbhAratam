@@ -71,6 +71,10 @@ The Lord, the charioteer of Arjuna, being estioned, 'What is Your intention in a
 <details><summary>Govindacharya</summary>
 
 ‘(Pray) rehearse, who Thou art, this dreadful Form? salutation to Thee, O Deva-chief!, be merciful; Thee, the Primitive, I wish well to learn. Thy work I do not indeed understand.’
+
+‘Thou manifested Thyself in this Awful Form, in order to show me Thy Sovereign Power,—limitless—in response to my prayer to see Thee thus, viz: ‘Do thou reveal thyself, in all, to me, (Gī: xi-4) I desire to know Thee as to who Thou art, of this fearful shape; and what Thou didst intend to do? For I know not what thy intentions may be. Explain this to me. O Lord of all (Deva-vara)! bestow Thy grace. Say with what object, and for what purpose Thou didst appear in this manner? And then, pray put on thy pleasing Form.
+
+Questioned as to why the Blessed Lord, the Charioteer of Arjuna, while, out of love for His proteges, he undertook to exhibit His Kosmic glory, He yet assumed the Awful Form, He significantly delivered Himself this-wise;
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -391,4 +395,9 @@ not for any gain. It is the dharma of one who is शेषभूत and not done
 as तदेव मे दर्हय रूपम् (11-45).  
 
 Page 47 of 89
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Bhagavaan Sri-Krishna is addressed as dheva-vara, meaning, He is the Lord of Brahma and all other 330 Million gods. Ahir BuDhdhniya Samhitha states that – Only the Supreme Lord Sriman–NaaraayaNa deserves to be worshipped by all – gods, humans etc.., . All other gods are only called the worshippers of that Supreme Lord Sriman-Narayana. No one can ever understand the birth and activities of Bhagavaan Sri-Krishna, as mentioned in Bhagavad-Gita 4-9. Can anyone even imagine this Never-Before-Seen Visva-Ruupam of Bhagavaan Sri-Krishna or His proposed actions ? Arjuna is no exception, as all the gods themselves are perplexed looking at this Cosmic form, seen-never-before by Brahma, Rudhra, Indhra etc…, gods).
 </details>

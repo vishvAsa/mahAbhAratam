@@ -313,5 +313,52 @@ How the imperishableness of the self is to be understood, Sri Krsna now teaches:
 
 <details><summary>Govindacharya</summary>
 
-To the non-constant (asat=matter) fixity is not; to the constant (sat=spirit) non-fixity is not. To Truth-Seers are known, the essential natures of both.footnote{Rāmānuja' tells us that this verse has no allusion to the Satkārya-vāda of the Sāṅkhyās (vide, Sāṅkhya Sūtra I-78). Yogī Pārthasārathi writes:—'What is here taught is, not the inconvertibility of nothing into a thing, but the inconvertibility of one kind of thing or category (viz., the ever mutable matter) into another kind of thing or category (viz., the ever immutable soul)?—Nāgapūr. 15-11-87. 'What is not cannot come to be, / (And) what is, cannot cease to be.' is a possible meaning, which though stating a true doctrine entitled 'the Satkārya-vāda', is here rejected as irrelevant to the context, and the following interpretation is therefore preferred:— 'No matter can soul-nature take, / 'No soul can matter's nature take.' Another more liberal rendering is: 'To the Non-real, existence is not, / 'Non-existence is not to the Real. Yogi Pārthasārathi Aiyaṅgār.}
+To the non-constant (asat=matter) fixity is not; to the constant (sat=spirit) non-fixity is not. To Truth-Seers are known, the essential natures of both.[^gov_v_2_16_1]
+
+[^gov_v_2_16_1]: Rāmānuja' tells us that this verse has no allusion to the Satkārya-vāda of the Sāṅkhyās (vide, Sāṅkhya Sūtra I-78). Yogī Pārthasārathi writes:—'What is here taught is, not the inconvertibility of nothing into a thing, but the inconvertibility of one kind of thing or category (viz., the ever mutable matter) into another kind of thing or category (viz., the ever immutable soul)?—Nāgapūr. 15-11-87. 'What is not cannot come to be, / (And) what is, cannot cease to be.' is a possible meaning, which though stating a true doctrine entitled 'the Satkārya-vāda', is here rejected as irrelevant to the context, and the following interpretation is therefore preferred:— 'No matter can soul-nature take, / 'No soul can matter's nature take.' Another more liberal rendering is: 'To the Non-real, existence is not, / 'Non-existence is not to the Real. Yogi Pārthasārathi Aiyaṅgār.
+
+Of that which is 'asat', or body, it cannot be predicated that it is 'sat'. Of that which is 'sat' or spirit, it cannot be predicated that it is 'asat'. To Seers of truth (or Sages), the ultimate natures (anta) of both these postulates are matters of their definite apprehension (or direct perceptual matters of observation)[^gov_2_16_1].
+
+[^gov_2_16_1]: This means that the essential or substantial natures of these super-sensuous categories are demonstrably or by observation, known to Sages. They are as certain knowledge to them as sense-knowledge is to us.
+
+Anta is literally the 'end'. Here it means the 'end' of proof, or the conclusive end of a thing indicated. (So that the 'end' of sat and asat means their ultimate or essential natures).
+
+The conclusion or certitude arrived at by Sages in this matter is that the nature of the non-sentient 'body', is 'asat' only (=inconstancy), and that the nature of the sentient 'ātmā' is 'sat' only (=constancy). Asat is thus that which is of the perishable character, and sat that which is of the imperishable character. Says Bhagavān Parāṣara :—
+
+‘O Twice-born (dvija)!, there is therefore nothing,—even a little,—that, in the number of things, can at any time not be said to be (sat) with the exception of the intelligent vijñāna-ātmā).’[^gov_2_16_2]·
+
+[^gov_2_16_2]: Vishṇu-purāṇa; II-12, 43.
+
+‘(What has been told thee by me) is that jñāna (=ātmā) is that which is (truth=satyam); everything else is that which is not (asatyam).’[^gov_2_16_3]·
+
+[^gov_2_16_3]: Ibid; II-12, 45.
+
+‘That which is indestructible is admitted by the wise to be the highest Truth (paramārtha): But that which is derived by means of destructible things is doubtless destructible.’[^gov_2_16_4]·
+
+[^gov_2_16_4]: Ibid; II-14, 24.
+
+‘What would ye call that, O king!, thing?, which by changes &c., effected by time, receives not different signs (names)?, what is that.?’[^gov_2_16_5] And so on.
+
+[^gov_2_16_5]: Ibib; II-13, 100.
+
+In Gīta itself it is affirmed :—
+
+‘These bodies have endings &c.,” (ii-18).
+
+‘But as for that, know it is indestructible (ii-17).
+
+Hence it is clear that what are indicated by ‘satva’ and ‘a-satva’ are these (viz., ātmā and body)
+
+The context does not here admit of this verse having any reference to what is known as the satkārya-vāda. For, the occasion indeed is one when Kṛishṇa has to explain to Arjuna—who is labouring under the delusion of not knowing the distinction between the natures of body and ātmā,—the perishability and the imperishability of these two (categories), in order to dispel that delusion.
+
+It is to show this that the verse: ‘As respects bodies or as respects ātmas &c. (ii-11)’ was begun. And it is to further elaborate the same (subject) that verses: 'But know that to be indestructible &c.' (ii-17) 'These bodies have endings &c.' (ii-18), undertake.
+
+But how is ātmā's (or the soul's) indestructibility known? This verse tells us:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The nonexistent (unreal, virtual, temporary – the body) can never come into being the eternal. The real (the sentient, Chethana, the eternal – Soul) will never cease to exist. This truth about the real and the unreal (Soul and Body) is realized by the realized persons who are fit to attain Salvation.
+
+(VishNu-PuraaNa talks of the same thing in 2-12-43 to 45 that “the conscious entity, the sentient Chethana – Soul, alone is real and all else is unreal“ – also VishNu-PuraaNa 2-14-24 says that “anything obtained from an unreal thing is also unreal“ and also the same VishNu-PuraaNa in 2-13-100 says that “That Soul alone is real, which does not change with time and always retains its Knowledge)”.
 </details>

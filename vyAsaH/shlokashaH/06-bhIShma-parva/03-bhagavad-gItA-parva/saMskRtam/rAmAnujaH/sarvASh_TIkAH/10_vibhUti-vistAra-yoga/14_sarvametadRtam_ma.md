@@ -62,6 +62,8 @@ Therefore, O Lord, O Treasure of unsurpassed knowledge, power, strength, soverei
 <details><summary>Govindacharya</summary>
 
 ‘All that thou tellest Me, Keṣava! I take to be true, for neither the Devas nor the Dānavas, Lord! understand Thy manifestations.’
+
+I take, that all that Thou sayest is but fact, not a mere (poetic) description;—all that Thou tellest me of thy extaordinary and infinite native glory and illustrious attributes. Hence, O Lord!—Treasure of the matchless qualities of wisdom, power, strength, dominion, energy, and lustre!,—the Devas (celestials), and the Dānavas (evil spirits), who are of limited understandings, know Thee not.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -240,4 +242,11 @@ Bhagavan’s अभिव्य
 anyone.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O KeSava! (one who killed the rakshasa KeSi. Also the Lord of Brahma and Sankara and all other gods). I (Arjuna) consider it as true what all You said to me. O Bhagavaan! (the Supreme Lord Sri-Krishna, the blemishless Ocean of Anantha-KalyaaNa-GuNas) Neither gods nor demons can ever know Your manifestations, and this is certainly true.
+
+(Even though the word Bhagavaan is sometimes used for Vedha-Vyaasa and others out of respect – as given in Vishnu-Sahasra-naama as “Vedha-Vyaaso Bhagavaan Rushi:” - Bhagavaan means One who has all the six Opulences – Jnaana, Bala, AiSwarya, Viirya, Sakthi and Theja, in Unsurpassed Pari-Puurna form and that Bhagavaan Sabdham is applicable only to Sriman-Narayana and to His Puurna-Avathaaraas like Sri Lakshmi-Nrusimha, Sri-Raama, Sri-Krishna etc.., )
 </details>

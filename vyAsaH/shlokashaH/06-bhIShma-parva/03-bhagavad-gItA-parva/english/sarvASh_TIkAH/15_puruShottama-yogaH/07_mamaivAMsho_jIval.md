@@ -35,9 +35,37 @@ title = "07 ममैवांशो जीवलोके"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Verily, a part of Myself, having become this eternal embodied soul, draws to this world of beings the senses with the mind and the sixth, which rest in Nature (Prakriti).
+
+If attaining Your abode they do not return, then as every one attains You at the time of dissolution (Pralaya) and deep sleep (Sushupti) according to the Sruti, "When they have become merged in the True (Sat), they know not that they are merged in the True" (Chh. 6.9.2), who then will be a Samsārin (transmigrating soul)? Apprehending such a question, the text describes the Samsārin in the five verses beginning with: Verily, a part etc. He who, although being but a part of Myself, has on account of ignorance become the eternal embodied soul that is always well known as the Samsārin, again draws to this world of beings, to the mundane existence, for the purpose of enjoying or suffering, the senses with the mind as the sixth, from Nature, in which they merged at the time of deep sleep and dissolution. These imply also the organs of action and the vital force. This is the idea: It is true that in deep sleep and in dissolution every individual soul, being a part of Myself and getting merged in Me, attains Me; yet, as covered with ignorance and carrying the impressions of his past work, it gets merged in Me as endowed with My Prakiriti and not in My Pure Being. As it has been said, "From the unmanifest all manifested beings are born" etc. (VIII, 18). Therefore going forth again to the relative world, the ignorant person draws out to the senses, his limiting adjuncts, which remained merged in Nature. But for men of realization, who have attained My Pure Being, there is no return.
 </details>
 
 <details><summary>Telang</summary>
 
 An eternal portion of me it is, which, becoming an individual soul in the mortal world, draws (to itself) the senses with the mind as the sixth.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Whither going none returneth, that is my supreme seat. An eternal portion of Me is that which, becoming an individual soul in the world of life, draweth to itself the (five) senses with the mind as the sixth which all depend on nature.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+An eternal portion of Myself having become a living soul in the world of life, draws (to itself) the (five) senses with mind for the sixth, abiding in Prakriti.
+
+> *Note:* The Jiva or the individual soul is that aspect of the Supreme Self which manifests itself in every one as the doer and enjoyer, being limited by the Upâdhis set up by Avidyâ; but in reality, both are the same. It is like the Akâsha (space) in the jar, which is a portion of the infinite Akâsha, and becomes one with the latter on the destruction of the jar, the cause of limitation.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+A portion of Mine own Self, transformed in the world of life into an immortal Spirit,[^298]draweth round itself the senses of which the mind[^61]is the sixth, veiled in matter.[^263] (7)
+
+[^298]: "Jîva, a life, individualised from the Universal Spirit."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+A portion of Mine own Self, transformed in the world of life into an immortal Spirit, draweth round itself the senses of which the mind is the sixth, veiled in Matter.(7)
+
+**मम** my; **एव** even; **अंशः** portion; **जीवलोके = जीवानाम् लोके** of living things, in the world; **जीवभूतः** jîva-become; **सनातनः** ancient; **मनःषष्ठानि = मनः षष्ठं येषां तानि** mind, sixth, of whom, them; **इंद्रियाणि** senses; **प्रकृतिस्थानि = प्रकृतौ स्थितानि** in nature, placed; **कर्षति** draws,
 </details>

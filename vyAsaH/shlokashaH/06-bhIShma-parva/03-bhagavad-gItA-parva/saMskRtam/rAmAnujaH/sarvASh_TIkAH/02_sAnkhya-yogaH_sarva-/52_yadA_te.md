@@ -73,6 +73,10 @@ Sri Krsna now teaches the goal called self-realisation (Yoga) which results from
 <details><summary>Govindacharya</summary>
 
 'When thy understanding well soareth beyond the maze of (world-) bewilderment, then from what has been heard, and what shall be heard (from Me), thou shalt get to indifference (or disgust for saṁsāra).'
+
+Doing work in the manner aforesaid, and therefore purged of all taint, one's understanding shall get across all muddle of (worldly) fancies arising from the connecting the work with its fruit. Then, from what thou hast hitherto heard from us as to the wisdom of forsaking fruit, and from what thou wilt further hear from us, thou wilt, of thy own free-will, attain to a state of indifference, (or disregard for world etc).
+
+What has so far,—commencing from: 'As for that of yoga, hear it' etc. (Bh. Gī. ii-39, ante),—been taught, is that mode of performing work as enlightened by wisdom, and based on a real knowledge of ātmā. The fruition of this, called 'yoga,' is now stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -236,4 +240,9 @@ Page 3 of 33
 be no need for me to convince you with युक्ति (logic) or आगम (shruti  
 
 pramana) etc about it.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“When a person’s intellect surpasses the entangling delusion (of misidentifying the body as the Soul), that person realizes the disgust in what we will hear and what we heard already (That person will certainly renounce all attachments to this material world, based on the utter disgust for all material possessions). Such a person will regret the delay in not knowing the truth so far (for not practicing Karma-Yoga earlier).
 </details>

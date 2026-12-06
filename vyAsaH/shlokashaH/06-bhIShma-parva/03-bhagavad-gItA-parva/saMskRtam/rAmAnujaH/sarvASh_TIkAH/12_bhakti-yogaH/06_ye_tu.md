@@ -373,3 +373,8 @@ as मृत्यु it can be understood that it is opposed to attainment of B
 न चिरात् – The word न that is found separately in the sloka is taken along with चिरात् and  
 explained as अचिरेणैव कालेन.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“For those devotees (unlike those who resort to Self-Realization) who dedicate all their actions to Me (Bhagavaan Sri-Krishna) only, and who hold Me as their Supreme goal, and completely intent on Me (Me being their sole object of worship) and worship Me, meditating on Me with exclusive loving devotion ( Bhagavaan Sri-Krishna will certainly become their Savior).
+</details>

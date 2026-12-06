@@ -90,6 +90,10 @@ Therefore, it is not fit for you to feel grief for any of the beings beginning f
 <details><summary>Govindacharya</summary>
 
 'The embodied (ātmā), Bhārata!—in whichever body dwelling,—is invulnerable. Therefore hast thou no cause to grieve for any creature.
+
+The embodied (or the dweller in the body—ātmā)—whichever be the bodies tenanted, those of devās (gods) or others—remains eternal and invulnerable even though the bodies be slaughtered. Hence whatever diversity may be presented in the forms of bodies assumed by devas and down to the immovable (minerals &c.) creation, equality prevails as regards the essential ātmā-nature abiding there-in, and such ātmās are all eternal, whereas the bodily variety is transient.[^gov_2_30_1] While thou hast thus no ground to be regretful as regards devas and all beings, that it is so as regards Bhīshma &c, goes without saying.
+
+[^gov_2_30_1]: ‘Man’s nature—by which is meant the soul—is thus divine not corrupt, according to the Christian conception’ (Annie Besant’s Theosophy and Christianity).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -549,4 +553,11 @@ So there also there is no हिसा at all because Manu smruti says ‘तस
 वधो अवध:’. In the same if someone says the killing in a धर्मयुद्ध is हिसा  
 that means they do not have तत्त्वज्ञान because even in a dharmayuddha  
 killing is considered as अवध only.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, a descendent of Bharatha VamSa) The Soul in the body is eternal and can never be killed and this is true for all the Souls in all the bodies. Therefore, it is inappropriate for you to lament for all these beings (like Bhiishma, DhroNa, KRupa, Salya, KarNa, DhuryoDhana etc.., that you have to kill them).
+
+(Even in the religious sacrifices – Yajna-s, like the Agnisomiiya and other yaaga-s, the sacrificial animal – a he-goat, is not injured at all, as said in the Yajur-Vedha 4-6-9-46 that: “during this sacrifice you will leave this body of a goat, and will get a divine body after reaching the realm of gods, where the virtuous people alone can enter and not the sinners and may the god SavithRu provide you with an appropriate place“).
 </details>

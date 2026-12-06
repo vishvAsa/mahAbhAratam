@@ -35,9 +35,37 @@ title = "23 तत्सदिति निर्देशो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 'Om Tat Sat'—this is considered to be the threefold designation of Brahman. By that were fashioned, of old, the Brāhmaṇas, the Vedas and sacrifices.
+
+But then, considered in this light, all the sacrifices, austerities and gifts would mostly be Rājasika or Tāmasika; so all efforts at performing sacrifice etc., would be useless. Apprehending such a doubt, the Lord, in order to show a means by which even such sacrifices etc., can be turned into Sāttvika, says: ‘Om Tat Sat’ etc. ‘Om Tat Sat’—this is considered by the cultured to be the threefold designation by name of Brahman, the supreme Self. Of these, being well known through Śruti texts like, “Om is Brahman” (Taitt. 1.8.1), Om is the name of Brahman. Being well known as the cause of the world, and not being cognized by the ignorant, ‘Tat’ also is the name of Brahman. The word ‘Sat’ also is the name of Brahman, for it denotes absolute reality, goodness and auspiciousness. These three designations (of Brahman) are praised with a view to showing that all of them are capable of rectifying a defective rite (by merely being pronounced): By that threefold designation of Brahman were fashioned, created, or the word may mean, perfected, by the Lord, of old, at the beginning of creation, the Brāhmaṇas, the Vedas and sacrifices. Or the sentence may mean: The supreme Lord to whom this threefold designation is applied, created the Brāhmaṇas etc., as holiest. Therefore this threefold designation of Brahman is exceedingly praiseworthy. This is the idea.
 </details>
 
 <details><summary>Telang</summary>
 
 Om, Tad, and Sat, this is said (to be) the threefold designation of the Brahman. By that, the Brâhmanas and the Vedas and sacrifices were created in olden times.
+</details>
+
+<details><summary>Ganguli</summary>
+
+OM, TAT, SAT, this is said to be the three-fold designation of Brahma.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+"Om, Tat, Sat": this has been declared to be the triple designation of Brahman. By that were made of old the Brâhmanas, the Vedas and the Yajnas.
+
+> *Note:* Om, Tat, Sat: Om is the principal name of the Lord, because it means all that is manifest and the beyond. It also means "Yes." Tat means "That"; the Indefinable, that which can only be described indirectly as "That which." Sat means Reality; which is ever permanent in one mode of being.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+"AUM TAT SAT," this has been considered to be the threefold designation of the ETERNAL. By
+
+that were ordained of old Brâhmanas, Vedas and sacrifices.
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+“AUM TAT SAT,” this has been considered to be the threefold designation of the ETERNAL. By that were ordained of old Brahmaṇas, Vedas and sacrifices. (23)
+
+** ओं तत् सत्** Aum, That, Being; **इति** thus; **निर्देशः** designation; **ब्रह्मणः** of Brâhman; **त्रिविधः** threefold **स्मृतः** remembered; **ब्राह्मणाः** Brâhmaṇas; **तेन** by this; **वेदाः** Vedas; **च** and; **यज्ञाः** sacrifices; **च** and; **विहिताः** ordained; **पुरा** formerly.
 </details>

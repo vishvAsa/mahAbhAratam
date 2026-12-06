@@ -66,7 +66,23 @@ Therefore Sri Krsna declares: 'I, having the universe for My body, alone abide'.
 
 <details><summary>Govindacharya</summary>
 
-'Others again worship Me with the Sacrifice of Knowledge,footnote{Or what may be called the 'homage of intellectual worship'.} and (so) meditate on Me as the Unity, the Distinctivity, the Diversity, the Infinity?'footnote{This verse explains the pure mental form of contemplative devotion without bodily service).}
+'Others again worship Me with the Sacrifice of Knowledge,[^gov_v_9_15_1] and (so) meditate on Me as the Unity, the Distinctivity, the Diversity, the Infinity?'[^gov_v_9_15_2]
+
+[^gov_v_9_15_1]: Or what may be called the 'homage of intellectual worship'.
+
+[^gov_v_9_15_2]: This verse explains the pure mental form of contemplative devotion without bodily service).
+
+Others, the great-souled, there are, who by means of the aforesaid methods of hymning etc., meditate on Me with what is called the 'Knowledge-Sacrifice.'[^gov_9_15_1] How? By reflecting Me as the Unity comprising the infinite varied diversity displayed in the form of the Kosmos. The gist of the teaching here is, thus, this:—
+
+[^gov_9_15_1]: Or what may be called the 'homage of intellectual worship'.
+
+The Blessed Lord Vāsudeva[^gov_9_15_2] alone is (the Unity) having as his body in the most tenuous subtle state, the Principles of Intelligents (chit) and Non-Intelligents (achit), having no names, forms or divisions (or partition). By His unopposable Will he resolves: 'I shall be as My manifested mode having for My body the Principles of Intelligents and Non-Intelligents in their gross state, having names, forms and divisions.'
+
+[^gov_9_15_2]: See note 2, p: 246.
+
+Hence, He Himself, the Unity, is seen as in His manifested Kosmic body, exhibiting the marvellous variety of existences, such as the devas, Hes the human, the animal and the stationary kingdoms. Contemplating Me thus, do they worship Me.
+
+And therefore do I declare that I am the Kosmic-constitutioned:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -390,4 +406,11 @@ Brahman which was ONE became MANY can be known only from Shastras. That kind of
 एकत्वानुसन्धान is the gist here which is explained as स एक एव विचित्रजगच्छरीर:.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Other devotees also worship Me (Bhagavaan Sri-Krishna) through the offering of Jnaana-Yajna (Sacrifice of Knowledge). They know Me as one with diversity in numerous ways and in multiple forms and as One having all the entities as My body.
+
+(These multiple forms can be seen in the Cosmic Form – ViSwa-Ruupa of Bhagavaan Sri-Krishna, with Primal-Matter known as PrakRuthi or Mahath, Ahamkaara and the other 24 thaththva-s making up to become the Cosmic Shell – Brahmaanda. There are 14 worlds in our Brahmaanda, and there are Millions of such Brahmaanda-s, each presided by a Brahma. Each Brahmaanda is filled with Trillions of Souls, in different bodies of gods, humans, animals and plants. All the Millions of Brahmaanda-s are pervaded by Bhagavaan Sri-Krishna and function under His control).
 </details>

@@ -36,3 +36,29 @@ title = "32 न काङ्क्षे"
 
 I do not wish for victory, O Krishna! nor sovereignty, nor pleasures: what is sovereignty to us, O Govinda! what enjoyments, and even life?
 </details>
+
+<details><summary>Ganguli</summary>
+
+*(1.32–34)*
+
+Of what use would sovereignty be to us, O Govinda, or enjoyments, or even life, since they, for whose sake sovereignty, enjoyments, and pleasures are desired by us, are here arrayed for battle ready to give up life and wealth, viz., preceptors, sires, sons and grandsires, maternal uncles, father-in-laws, grandsons, brother-in-laws, and kinsmen.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+*(1.32–34)*
+
+Of what avail is dominion to us, of what avail are pleasures and even life, if these, O Govinda! for whose sake it is desired that empire, enjoyment and pleasure should be ours, themselves stand here in battle, having renounced life and wealth—Teachers, uncles, sons and also grandfathers, maternal uncles, fathers-in-law, grandsons, brothers-in-law, besides other kinsmen.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+For I desire not victory, O Krishna, nor kingdom, nor pleasures ; what is kingdom to us, OGovinda, what enjoyment or even life ? (32)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+For I desire not victory, O Kriṣhṇa, nor kingdom, nor pleasures ; what is kingdom to us, O Govinda, what enjoyment, or even life ? (32)
+
+**न** not; **कांक्षे** (I) desire; **विजयं** victory; **कृष्ण** O Kriṣhṇa;**न** not; **च** and; **राज्यं** kingdom; **सुखानि**pleasures; **च** and; **किं** what; **नः** to us; **राज्येन** by (or with) kingdom; **गोविंद** O Govinda; **किं** what; **भोगैः**by (or with) pleasures; **जीवितेन** by (or with) life; **वा** or.
+</details>

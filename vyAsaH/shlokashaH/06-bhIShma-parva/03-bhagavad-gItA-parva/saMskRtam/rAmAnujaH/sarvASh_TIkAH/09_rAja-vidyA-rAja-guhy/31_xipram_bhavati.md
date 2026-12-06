@@ -111,7 +111,15 @@ O Arjuna, you may affirm that one who has begun to worship Me in this way will n
 
 <details><summary>Govindacharya</summary>
 
-'Speedy becometh he a holy soul, and flieth to eternal rest. Promise Me, Kaunteya! that My _Bhakta_ (beloved) perisheth not.'footnote{Cp: XVIII-65, _Bh: Gī:_ where the Lord makes the promise to Arjuna: '_Prati-jāne priyo' si Me._' In this verse, Arjuna's pledge is asked.}
+'Speedy becometh he a holy soul, and flieth to eternal rest. Promise Me, Kaunteya! that My _Bhakta_ (beloved) perisheth not.'[^gov_v_9_31_1]
+
+[^gov_v_9_31_1]: Cp: XVIII-65, _Bh: Gī:_ where the Lord makes the promise to Arjuna: '_Prati-jāne priyo' si Me._' In this verse, Arjuna's pledge is asked.
+
+Through love to Me, loving for love's sake, and ecstatically transported by that love as he is, he is soon shorn of all sin; the humours of _rajas_ and _tamas_ are rooted out; and he speedily becomes a holy soul (_dharm-ātma_), that is to say, he soon becomes of a mind exclusively devoted to My worship with all its auxiliaries, unobstructed. It is this devotion which was alluded to at the commencement: _viz._, 'of this _Dharma_ (Path of Virtue), Parantapa!' (Bh: Gī. IX-3), by the term _Dharma_.
+
+Such a person goes to an eternal state from which there is no return,—a state where all effort contrari-wise to reaching Me ceases.
+
+Do thou Kaunteya! give Me assurance as to the certitude of this opinion of Mine that, whoso is My loving votary, he perishes not, albeit his demeanour vitiated with inimical factors. The great virtue of loving devotion is such that all the army of opposition is destroyed, and having reached the eternal position of non-obstructiveness (or freedom), the devotee becomes speedily, deeply, imbued with love for Me.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -502,4 +510,11 @@ of Bhagavan, remembered his previous birth and with utter grief surrendered unto
 One who has bkahti very soon becomes धर्मात्मा – dharma is – कृष्णं धर्मं सनातनम्, रामो विग्रहवान् धर्म:  
 
 - as told he will be thinking of Bhagavan only all the time. Now Krishna tells Arjuna directly that Arjuna has that capability and that he should do Bhajane.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That person (who rightly resolved to worship Bhagavaan Sri-Krishna with unalloyed loving devotion – SaraNaagathi), will very soon become the most righteous (Dharmaathma) and obtains ever-lasting peace (will be free from all anxieties, by attaining Salvation – will reach Sri-VaikunTam). O Kauntheya! (Kunthi’s son, Arjuna) You, yourself can declare it on My behalf that MY devotee will NEVER perish.
+
+(This is an unimaginable, but a truly great declaration by Bhagavaan Sri-Krishna that His devotee who is rightly resolved, will NEVER perish. The Unalloyed devotion to Bhagavaan Sri-Krishna, which will lead to SaraNaagathi, will wipe out all previous omissions and commissions of such pure devotees and will also wipe out all sins that are there as obstacles in the path of attaining Mukthi. This is what Bhagavaan Sri-Krishna said in Bhagavad-Gita 18-66 that all sins of such surrendered souls are wiped out, by Him at the time of their SaraNaagathi and all such devotees will get Liberation).
 </details>

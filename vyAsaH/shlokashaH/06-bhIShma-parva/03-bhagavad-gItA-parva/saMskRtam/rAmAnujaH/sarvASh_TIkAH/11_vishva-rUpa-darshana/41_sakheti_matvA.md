@@ -400,3 +400,8 @@ mistake.
 
 Page 68 of 89 [[P69]] Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Being ignorant of Your Majesty, and either due to delusion, or due to intimacy, or considering You to be just a friend (as we two are of the same age-group, friends and also brother-in-laws), whatever I might have said in a derogatory way, as “hey Krishna (because of Your dark complexion), hey Yaadhava (who was born in Yadhu-Vamsa, with a curse – not to rule a kingdom) or hey friend“, please forgive me (for all such ignorant and inappropriate ways of addressing You, O Bhagavaan Sri-Krishna).
+</details>

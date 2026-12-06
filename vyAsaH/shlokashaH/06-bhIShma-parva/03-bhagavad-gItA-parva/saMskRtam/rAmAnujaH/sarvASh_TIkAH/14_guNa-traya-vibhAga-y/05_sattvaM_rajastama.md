@@ -138,7 +138,19 @@ Sri Krsna proceeds to speak of the nature of Sattva, Rajas and Tamas and their m
 
 <details><summary>Govindacharya</summary>
 
-'Satvam, Rajas, Tamasfootnote{Vide, note, 1, p: 67.}, are qualities matter-born, which, O Great-armed! bind the imperishable ego in the body.
+'Satvam, Rajas, Tamas[^gov_v_14_5_1], are qualities matter-born, which, O Great-armed! bind the imperishable ego in the body.
+
+[^gov_v_14_5_1]: Vide, note, 1, p: 67.
+
+Thus in the manner determined by previous karma, souls, matter-bound, spring forth from the wombs of deva etc. The cause that tends to perpetuate such generation is now pointed out:
+
+Satvam, Rajas and Tamas are the three qualities (or affections or humours or tempers) of matter=those inhering in the matter-stuff. To matter they stand in the relation of attributes, and their existence is to be inferred from the effects which they are instrumental in producing such as brightness (of disposition, dullness etc).
+
+These qualities are in a latent state in matter when unevolved; but manifest in its evolutes, Mahat etc.
+
+And they impound in a body, the essentially free soul, but forced withal to dwell in bodies such as those of deva, man etc.,—forms manufactured from out of the Mahat and other evolutes of matter-stuff.
+
+The properties severally of Satvam, Rajas and Tamas, and the mode of their binding the souls are now described:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -397,4 +409,11 @@ For the Atman who is ज्ञानस्वरूपि of the nature of consc
 the form of bondage? That means having limiting adjunct of the form of the association of body
 
 without break till he gets liberation is only bondage. And it is not मिथ्या or false. It is also real.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O mighty-Armed Arjuna! Saththva, Rajas and Thamas are the three GuNa-s that arise from the PrakRuthi. These three GuNa-s bind the immutable Self in the body (to innumerable and endless transmigratory cycles of Births-&-Deaths- as gods, humans, animals and plants).
+
+(Self is Avyaya – never-perishing, never-disappearing. The three GuNa-s can only be known through their effects - goodness, passion and ignorance. The GuNa-s are not clearly manifest in the unevolved PrakRuthi, but can be clearly noticed in the transformed state of PrakRuthi as Mahath. The GuNa-s keep the Soul confined to the Body, making the Soul go through the Karma-Phalam, which is both good and bad).
 </details>

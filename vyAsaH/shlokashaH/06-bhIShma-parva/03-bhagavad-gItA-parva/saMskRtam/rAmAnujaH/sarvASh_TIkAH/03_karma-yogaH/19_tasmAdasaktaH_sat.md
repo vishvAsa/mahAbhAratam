@@ -53,6 +53,20 @@ Therefore, considering that work has to be performed with detachment, you perfor
 <details><summary>Govindacharya</summary>
 
 ‘Hence, unconcerned, work as if it were a duty to be discharged. The person so unconcerned, verily reaches the Transcendent.’
+
+The person who is in need of neither the Path of Wisdom nor the Path of Action, is naturally he who is ātmā-ward. To him ‘ātmā is his satisfaction:’ i.e., no satisfaction such as he feels in ātmā, has he for food, water etc. nothing in fact, save ātmā. ‘His contentment is of ātmā’: i.e. not of pleasure-gardens, of flowers, of chandana (sandal wood etc., paste, smeared over the body), of vocal and instrumental music, dancing etc.
+
+To him whose care, whose support, and whose everything is ātmā, what need is there to do any work to lead him to ātmā-cognition, for to him the nature of ātmā is ever and naturally evident?
+
+Hence he stands in need of no Means to accomplish for him ātmā-cognition nor by practising any Means does he lose anything, for he is no more dependent on any Means, because ātma-cognition has, for him, become a fait accompli
+
+Means or Paths are for those whose attention has to be diverted from material objects, but to one who has accomplished this end, he has no need to resort to any help which in the shape of ether (ākāṣa) or other differentiation of primordial matter in creation, constitutes the Means;[^gov_3_19_1] for all Means are intended to create an aversion for all that is material (phenomenal). He indeed is liberated (mukta) whose engagement in action is not an engagement with a view that it does constitute any means to effect ātma-cognition. Whether one engages in action as a means, or engages in it as no means, as in the case of a pure Jñāna-Yogi, engagenent in action is easy, bereft of danger, and involves fundamentally the contemplation on the true nature of ātmā (as Ṣāstras inform); and action in all cases is therefore desirable. (In the case of the Jñāna-Yogi, action will be showing a good example to the world, like the action of the Supreme Spirit Himself, as will be shown further on).
+
+[^gov_3_19_1]: This has reference to what is known as Pratīk-opāsana, or worship of material symbols. Consult Brahma Sūtras: (1) Na pratīkena etc. IV-1-4; and (2) A-pratīkālambanāt nayati etc. IV-3-4.
+
+Hence always engage in work, disinterestedly, and as a duty to be discharged, until ātmā is realized.
+
+Asaktaḥ=without attachment; kāryam=a duty, bounden to be discharged. How work may be done without the egotistic notion of self as the actor is further illustrated. So practising Karma-Yoga, the individual reaches the Transcendent (param), i. e., ātmā.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -212,4 +226,11 @@ meaning of पर: is जीवात्म as the context here is to know the I
 the body. So Bhashya is आत्मानं प्राप्नोति.  
 
 Page 59 of 110
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Therefore, without any attachment to the Karma-Phalam (the fruits of all actions), do all Karma-s that you must do (Aajnaa-Kaimkaryam). Those people who do all karma-s, practicing the Karma-Yoga, without any attachment to the Karma-Phalam, attain the Supreme Lord (Bhagavaan Sri-Krishna, will be Liberated, will attain Sri-VaikunTam).
+
+How the individual Soul reaches Bhagavaan Sri-Krishna by the knowledge of the Self is given in KaTa-Upanishat 1-2-12 as: “तं दुर्दर्शं गूढम् अनुप्रविष्टं गुहा-हितं गह्वरेष्ठं पुराणम् । अध्यात्म-योगाधिगमेन देवं मत्वा धीरो हर्ष-शोकौ जहाति ॥)
 </details>

@@ -79,6 +79,14 @@ Or the word may be construed as follows: The self is secured greatly - Atma parm
 <details><summary>Govindacharya</summary>
 
 ‘By him, who has effected mind-control and has peace in the midst of cold and heat, joy and grief, honor and dishonor, the exalted ātma is realized.’
+
+When the mind is under control, when it is governed *i. e.*, when it is incapable of being affected by cold or heat, joy or grief, honor or disgrace; when, in other words, it is serenely placid, then is the exalted ātma fully realized therein.
+
+*Samāhitaḥ* = *samyag-āhitaḥ* = well-placed, or placed near, means that ātma is realised in its own true essence.
+
+*Param-ātma*, or exalted soul is here used to denote Pratyag-ātma, *i. e.*, individual soul, as that is the subject in reference. The designating the individual soul by the term *param-ātma* may be justified from the fact, that the experiences of ātma are such that when different stages are attained, each subsequent stage is experienced as more exalted from its antecedent stage.
+
+Or, if the phrase be read as ‘*ātmā param samāhitaḥ*’, it would mean: ‘ātma is sublimely realized.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -231,4 +239,11 @@ keeps attaining improved states progressively and so he can be called so. Also, 
 आत्मा परं समाहित इति वा अन्वय: - One more explanation for the word परमात्मा is also indicated in  
 
 Bhashya. The Self is present abundantly in the mind of such a yogi is the meaning.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“For a person whose mind is always conquered and who is in tranquility (all sense organs remaining in a subdued state) and who is well established in the Supreme Lord, the dualities like cold-hot, pleasure-pain and honor-dishonor are simply, immaterial.
+
+(All Dualities are not worth worrying about for a pure devotee, compared to enjoying Bhagavaan Sri-Krishna as Antharyaami and serving the Supreme Lord Sri-Krishna as His eternal servant, either here on Earth or anywhere in the Universe. Such devotees are not worried about Salvation or rebirth if it happens, when, where and how).
 </details>

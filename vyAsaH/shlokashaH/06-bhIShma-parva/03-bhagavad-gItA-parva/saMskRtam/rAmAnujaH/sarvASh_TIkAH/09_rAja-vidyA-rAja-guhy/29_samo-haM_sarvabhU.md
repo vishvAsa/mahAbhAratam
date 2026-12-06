@@ -132,6 +132,16 @@ I also abide in them, as if they are My superiors. Moreover:
 <details><summary>Govindacharya</summary>
 
 'To all beings I am the same; to Me is there neither foe nor friend. But whoso worship Me in love, they are indeed in Me, and I also (am) in them.'
+
+Be it the divine, the human, the animal, or the stationary, kingdoms; be they high or low, in point of kind (or caste), in point of look, (color etc.,) in point of nature, (character etc.,) or in point of enlightenment, as Refuge to all, independent of such distinctions, I am equal. Inferiority as regards kind, look, nature, or understanding in any person does not, because of it, warrant that he is hateful to me or fit to be rejected as unworthy to come to Me as his Refuge. No one on the other hand claiming superiority of caste etc., is, because of it, specially entitled to claim Me as is Refuge, or has warrant to be particularly dear to Me. Save the ground that he elects Me as his Refuge, not any qualification (as caste, color etc.,) will constitute a claim for My acceptance of Him.
+
+But whoso, of whichever description he be, worship Me as the Object of the most endearing love, worship Me with a fervour as that, without it, their very being would be imperilled, worship Me as that worship alone were their sole end and aim, they,—without regard to their superiority or inferiority as regards caste etc.—would dwell-in Me in such a state of blessedness, as compare only with the blessedness of Myself.
+
+I also dwell in them. i. e., dwell in them as if they were My betters.[^gov_9_29_1]
+
+[^gov_9_29_1]: The meaning is that love would be reciprocated, and sentiments of love—unmixed with fear or differences as between a master and a servant—would be such as subsist between parents and children.
+
+Moreover:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -479,4 +489,11 @@ order to show there is no repetition here, the word भक्त्या is exp
 विना आत्मधारणालाभात् मद्भजनैकप्रयोजना:.  
 ये मां भजन्ते ते जात्यादिभिः उत्कृष्टाः अपकृष्टा वा मत्समानगुणवत् यथासुखं मयि एव वर्तन्ते; अहम् अपि तेषु मदुत्कृष्टेषु  
 इव वर्ते ।
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I am (Bhagavaan Sri-Krishna) the same towards all beings in this creation. There is none whom I hate nor anyone who is dear to Me. But, those who worship Me with utmost loving Devotion, are abiding in Me and I too will abide in them.
+
+(Bhagavaan Sri-Krishna will reciprocate each and every devotee’s loving devotion and responds to the devotees’ each and every call. He is the Same to all, with no hatred or endearment to anyone. We are all familiar with the facts that – as Lord Sri-Raama, He protected Sugriva – the son of Sun-god and killed Vaali – the son of Indhra. That Same Supreme Lord Sriman-Narayana, in His Incarnation as Bhagavaan Sri-Krishna, protected Arjuna – the son of Indhra and made sure Karna – the son of Sun-god got killed. It does not matter to Bhagavaan Sriman-Narayana, whether someone is the son of Suurya or Indhra. The Supreme Lord Sriman-Narayana, as Sri-Raama and Sri-Krishna, was always there on the side of Dharma, at all times and in all Yuga-s).
 </details>

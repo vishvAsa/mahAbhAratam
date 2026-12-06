@@ -35,9 +35,43 @@ title = "05 दैवी सम्पद्विमोक्षाय"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Divine wealth is deemed to lead to Liberation and the demoniac to bondage. Grieve not, O son of Pāṇḍu, you are born for divine wealth.
+
+Showing the result of these two kinds of wealth the text says: Divine etc. He who is endowed with divine wealth is fit for attaining the knowledge that I have expounded. But one endowed with demoniac wealth is ever bound. The Lord cheers up Arjuna who was perturbed on hearing this, doubting whether he was a fit aspirant or not: O son of Pāṇḍu, grieve not, do not be sorrowing, for you are born for divine wealth.
 </details>
 
 <details><summary>Telang</summary>
 
 Godlike endowments are deemed to be (means) for final emancipation, demoniac for bondage. Grieve not, O descendant of Bharata! you are born to godlike endowments.
+</details>
+
+<details><summary>Ganguli</summary>
+
+God-like possessions are deemed to be for deliverance; the demoniac for bondage. Grieve not, O son of Pandu, for thou art born to god-like possessions.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The divine state is deemed to make for liberation, the Asurika for bondage; grieve not, O Pândava, thou art born for a divine state.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+The Heavenly Birth brings to deliverance,  
+So should'st thou know! The birth with Asuras  
+Brings into bondage. Be thou joyous, Prince!  
+Whose lot is set apart for heavenly Birth.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The divine properties are deemed to be for liberation, the demoniacal for bondage. Grieve not, thou art born with divine properties, 0 Pândava.(5)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The divine properties are deemed to be for liberation, the demoniacal for bondage. Grieve not, thou art
+
+born with divine properties, O Pâṇḍava.(5)
+
+**दैवी** divine; **संपत्** endowment; **विमोक्षाय** for liberation; **निबंधाय** for bondage; **आसुरी** demoniacal; **मता** is thought; **मा** do not; **शुचः** grieve; **संपदं** to endowment; **दैवीम्** (to) divine; **अभिजातः** born; **असि** (thou) art; **पांडव** O Pâṇḍava,
 </details>

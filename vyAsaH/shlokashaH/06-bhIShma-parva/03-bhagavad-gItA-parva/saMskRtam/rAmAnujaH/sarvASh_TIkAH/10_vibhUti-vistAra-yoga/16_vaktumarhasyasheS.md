@@ -79,6 +79,8 @@ What is the need for such description; The answer follows:
 <details><summary>Govindacharya</summary>
 
 'Thou alone art fit to tell Thy own glories,—glories wherewith Thou abidest by filling all those worlds.'
+
+Whatever glories (or wondrous works) there be, that are peculiar, to Thyself, Thou alone art capable of describing them, i. e., displaying them. They are glories endless; and Thou, conversant with the ways of governing all these worlds, pervadest them as the Governor, and abidest therein.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -251,4 +253,11 @@ bhashya is नियन्तृत्वेन व्य
 ाप्य नारायण: स्थित:.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Lord Sri-Krishna! Please tell me (Arjuna) all your Divine manifestations, without any reserve. You pervade all the Universes with Your innumerable forms and glories.
+
+(Bhagavaan Sri-Krishna alone can reveal all His manifestations, as He alone knows them all, and no one else knows them, be it any of the other gods like Brahma, Rudhra, Indhra etc…, as they are all created by Him, and one who is created cannot know everything about the Creator. Also because, He is the Creator, Sustainer and Destroyer of all the Universes, He alone knows all His manifestations, among the gods, humans, animals, and trees, as can be seen in this present Chapter-10 – Vibhuuthi-Yoga).
 </details>

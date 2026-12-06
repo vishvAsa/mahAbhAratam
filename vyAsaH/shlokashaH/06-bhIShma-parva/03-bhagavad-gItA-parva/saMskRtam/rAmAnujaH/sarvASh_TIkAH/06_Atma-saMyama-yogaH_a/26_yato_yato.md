@@ -59,6 +59,8 @@ he should, subduing the mind everywhere with effort, bring it under control in o
 <details><summary>Govindacharya</summary>
 
 'From thence and thence to whence the fickle, unsteady mind rambles, shall it again be forced back; and placed under the power of ātma alone.'
+
+Whithersoever the mind, by nature fickle, and refusing to stay in ātma, wanders out to cling to its cherished objects, let effort be made to withdraw it therefrom, and rested in ātma, persuading it to believe (or think) that therein is found supreme happiness.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -156,4 +158,11 @@ has to put effort to control the mind.
 आत्मनि एव अतिशयितसुखभावनया वशं नयेत् – The mind has to be controlled with great effort. That is  
 
 possible by teaching the mind again and again about the defects in material things and the bliss in the experience of Atman. The mind has to be made to understand that experience of Self is unlimited joy in order to make it interested in it.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Wherever the restless and unsteady mind (not focused on the Supreme-Self) is wandering (going after sense-objects), the Yogi must over-power the mind immediately then and there and should bring the mind back under the control of the Intellect / Self.
+
+(Why talk about ordinary humans, when Mahaathma-s like the great Sages Saubhari, ViSvaamithra etc.., had to go through the ordeals of the wavering mind, wandering away from spiritual advancement and the senses getting involved with sense-objects).
 </details>

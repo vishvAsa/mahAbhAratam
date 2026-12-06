@@ -37,9 +37,30 @@ title = "17 अविनाशि तु"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But know that by which all this is pervaded to be imperishable. No one can bring about the destruction of this immutable principle.
+
+The imperishable substance whose nature is real, and which has been taught above in a general way, is being specially shown: But know etc. But know that reality of the Self by which all this, the body etc., which have a beginning and an end, is pervaded as its witness, to be imperishable, to have no destruction. The reason for this is being stated: No one etc.
 </details>
 
 <details><summary>Telang</summary>
 
 Know that to be indestructible which pervades all this; the destruction of that inexhaustible (principle) none can bring about.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That by which all this is pervaded,—That know for certain to be indestructible. None has the power to destroy this Immutable.
+
+> *Note:* That by which all this is pervaded, i.e. He that pervades all this as the Witness.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Know THAT to be indestructible by whom allNor can any work the destructhis is pervaded.tion of that imperishable One.(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Know THAT to be indestructible by whom all this is pervaded. Nor can any work the destruction of that imperishable One.(1)
+
+**अविनाशि** indestructible; **तु** indeed; **तद्** That; **विद्धि** know (thon); **येन** by whom; **सर्वं** all; **इदं** this; **ततं** (has been) spread; **विनाशम्** the destruction; **अव्ययस्य** of the imperishable; **अस्य** of this; **न** not ; **कश्चित्** anyone;**कर्तुम्** to do; **अर्हति** is able.
 </details>

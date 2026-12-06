@@ -245,6 +245,12 @@ What kind of a person, being established in Brahman, attains Brahman; The Lord s
 <details><summary>Mahadeva Sastri</summary>
 
 He that is able, while still here, to withstand, before liberation from the body, the impulse of desire and anger, he is a Yogin, he is a happy man.
+
+And there is also a wicked thing, an enemy on the path to Bliss, a most difficult thing to deal with, the source of all evil, very difficult to ward off, so that, very mighty efforts should be made, says the Lord, to repel the enemy:
+
+While still here: while yet living. Before liberation from the body: up to the point of death. By thus marking death as the limit, the Lord teaches that the impulse of desire and anger is unavoidable during life, since its causes are innumerable, and that till the very moment of death it should not be trusted. Desire (Kâma) is the longing for a pleasure-giving agreeable object of our experience when coming within the ken of our senses, heard of, or remembered; and anger (krodha) is the aversion for the disagreebale, for the cause of pain, when being seen, heard of, or remembered. The impulse of desire (kàma) is the agitation of the mind (antaḥ-karaṇa) as indicated by hairs standing on end and by a joyful countenance; and the impulse of anger is the mental agitation indicated by the trembling of the body, by perspiration, lip-biting, fiery eyes, and the like. He who can withstand the impulses of desire and anger is a Yogin, and he is a happy man here on earth.
+
+What sort of a man resting in Brahman attains Brahman?—The Lord says:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -298,4 +304,25 @@ He that is able, while still here, to withstand, before liberation from the body
 प्रत्यग्-अभिन्ने ब्रह्मणि युक्तः स्व-ज्ञान-कवलित–स्वाज्ञानतत्-कार्य-कामक्रोधोद्भव-वेगत्वान्  
 स एवापरिमित-सुखी, नेतरः काम-क्रोधादि-वेग-वेगित इत्य् अर्थः ।  
 यः काम-क्रोध-वेग–सहिष्णुः ज्ञानी सो ऽयमन्तर्-मुखः सन्मोक्षमेतीत्याह—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२३ ॥ ऽअवस्थितेरिति काशकृत्स्नऽ इति प्रथमाध्यायचतुर्थपादसूत्रम् । अत्राविकृतस्यैव ब्रह्मणो जीवात्मता व्यवस्थापिता युक्तिभिः श्रुत्यनुकूलाभिरिति बोध्यम्
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्--अयं च श्रेयोमार्गप्रतिपक्षी कष्टतमो दोषः कामक्रोधोद्भवो वेगः । सर्वानर्थप्राप्तिहेतुर्दुनिवार्यश्च, तस्मात् तत्परिहारे यत्नाधिक्यं कर्तव्यं मुमुक्षुणा इत्याशयेनाह--शक्नोतीति । व्याख्या--यो नरः शरीरविमोक्षणात् शरीरत्यागाद् मरणात् प्राक् पूर्वकालं, यावदिति शेषः । इहैव अस्मिन्नेव लोके जीवन्नेव, कामक्रोधोद्भवं कामश्च क्रोधश्च तौ उद्भवौ कारणे यस्य वेगस्य तम्, वेगम्, अन्तःकरणप्रक्षोभरूपं, सोढुं प्रसहिनुं शक्नोति उत्सहते, स नरः, युक्तः योगी, समाहितः, सुखी
+
+मोक्षसुखभाक् (च) भवतीत्यर्थः । इष्टे विषये या तृष्णा स कामः । प्रतिकूले विषये यो द्वेषः स क्रोधः । ऽरोमाञ्चनहृष्टनेत्रवदनादिलिङ्गोऽन्तःकरणप्रक्षोभरूपो कामोद्भवो वेगः । गात्रप्रकम्पप्रस्वेदसंदष्टौष्ठपुटरक्तनेत्रादिलिङ्गः क्रोधोद्भवो वेगः।ऽ इति भाष्यम् । ऽमरणसीमाकरणं जीवतोऽवश्यं भावी हि कामक्रोधभवो वेगः । अनन्तनिमित्तवान् हि स इति । यावद् मरणं तावद् न विश्वम्भणीय इत्यर्थः ।ऽ इति च भाष्यम् ।  
+अवतरणम् —कथं भूतश्च ब्रह्मणि स्थितो ब्रह्म प्राप्नोति ? अत आह— योऽन्त इति ।  
+व्याख्या—यो योगी समाहितः पुरुषः, अन्तः सुखः अन्तर् आत्मनि एव सुखं यस्य सः । तथा अन्तरारामः अन्तर् आत्मन्येव आराम आक्रीडा यस्य सः । तथा अन्तर्ज्योतिः अन्तर् आत्मैव ज्योतिः प्रकाशो यस्य सः । एव शब्दस्य तथा शब्दस्य च सामर्थ्यात् प्रत्येकम् अन्वयः । सुखक्रीडाप्रकाशेषु बाह्यविषयनिरपेक्ष इत्यर्थः । स यथोक्तविशेषणो योगी समाहितः ब्रह्मभूतो जीवन्नेव ब्रह्मभावं प्राप्तो ब्रह्मनिर्वाणं ब्रह्मणि निर्वाणं निर्वृति निरतिशयानन्दरूपं मोक्षम् अधिगच्छति प्राप्नोतीत्यर्थः । "अन्तर् आत्मनि सुखमिति बाह्यविषयनिरपेक्षत्वं विवक्षितम् । अन्तरारामत्वञ्च स्त्र्यादिविषयापेक्षामन्तरेण क्रीडाप्रयुक्तफलभाक्त्वम् अभिमतम् । इन्द्रियादिजन्यप्रकाशशून्यत्वम् आत्मज्योतिष्ट्वमिष्टम् ।” इत्यानन्दगिरिः । अन्तरितिशब्दोऽत्र श्लोके प्रत्यगात्मपरः ।  
+अवतरणम्--मुक्तिहेतोर्ज्ञानस्य साधनान्तरमाह लभन्ते इति । व्याख्या—क्षीणकल्मषाः क्षीणपापादिवोपाः छिन्नद्वैधाः छिन्नसंशयाः, यतात्मानः संयतेन्द्रियाः, सर्वभूतहिते रताः सर्वेषां भूतानां हिते आनुकूल्ये रता अहिंसका इत्यर्थः । एवंभूताः ऋषयः सम्यग्दर्शिनः संन्यासिनः ब्रह्मनिर्वाणं मोक्षं लभन्ते । पूर्वंकृताद् यज्ञादिनित्यनैमित्तिककर्मानुष्ठानात् पापादिलक्षणकल्मषाणां नाशे श्रवणाद्यावृत्तेः सम्यग्दर्शनं जायते । श्रवणाद्यावृत्तेरेव संशयनिरसनं कार्यकारणसंघातनियमनम् अहिंसकत्वञ्च सम्यग्ज्ञानप्राप्तौ कारणं भवति । ततश्च मुक्तिप्राप्तिरिति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+गेन युक्तः ऐक्यं प्राप्तः आत्मा अंतःकरणं यस्य सः ब्रह्मयोगयुक्तात्मा अक्षयं न विद्यते क्षयो नाशः यस्य तत् तथोक्तं सुखं निरतिशयं आनंदं अश्नुते व्याप्नोति सुखानुभवरूप एव सर्वदा भवति ।  
+शक्नोतीति । यः नरः इहैव अस्मिन् देहे एव शरीरविमोक्षणात् शरीरस्य देहस्य विमोक्षणं शरीरविमोक्षणं तस्मात् प्राक् मरणात्पूर्वं कामक्रोधोद्भवं कामः इष्टविषयाभिलाषः च क्रोधः तद्विनाशेन गात्रकंपनादिरूपः कामक्रोधौ कामक्रोधाभ्यां उद्भवो यस्य सः कामक्रोधोद्भवः तं वेगं आवेशं सोढुं सहितुं शक्नोति विवेकेन परिमार्जनं कर्त्तुं समर्थो भवति सः नरः युक्तः योगी । चेत्यपरं सः नरः सुखी सुख-
 </details>

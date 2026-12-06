@@ -323,6 +323,15 @@ It makes (the Self) attached, as it were; \[Here Ast. adds 'asangam saktam iva, 
 <details><summary>Mahadeva Sastri</summary>
 
 Of these, Sattva, which, from its stainlessness, is lucid and healthy, binds by attachment to happiness and by attachment to knowledge, O sinless one.
+
+Of these three guṇas, Sattva is thus defined:
+
+It is stainless like a pebble-stone, and therefore lucid and healthy.‡ Sattva binds the Self by making Him think 'I am happy;'—it binds Him by causing in Him attachment to happiness §, by bringing about a union of the subject, (the Self,) with the object, (happiness). It makes Him think, "Happiness has accrued to me." This attachment to happiness is an illusion; it is avidyā. An attribute of the object cannot indeed belong to the subject; and it has [^ms_14_6_1] [^ms_14_6_2] [^ms_14_6_3] [^ms_14_6_4] been said by the Lord that all the qualities from 'desire' to 'courage' (xiii. 6) are all attributes of Kshetra (matter), the object. Thus it is through avidyâ alone—which forms an attribute (dharma) of the Self as the non-discrimination. between the object and the subject,—that Sattva causes the Self to be attached as it were to happiness which is not His own, causes Him, who is free from all attachment, to be engrossed as it were in happiness; causes to feel happy as it were Him who does not possess the happiness. Similarly, Sattva binds the Self by attachment to knowledge. From its mention here along with 'happiness,' 'knowledge' meant here must be an attribute of the antah-karana—of the Kshetra (matter), of the Object,—not of the Self; for if it were an attribute of the Self, it cannot be an attachment and cannot be a bondage. Attachment to knowledge arises in the same way that attachment to happiness arises.
+
+[^ms_14_6_1]: Him who identifies himself with the body—A.
+[^ms_14_6_2]: They make it appear that the Self undergoes all the changes that take place in them.—A.
+[^ms_14_6_3]: It is stainless, because it is able to ward off all veiling; lucid, as able to reflect Consciousness; healthy, because it is so pure as to perfectly mirror the Spiritual Bliss.—A.
+[^ms_14_6_4]: The happiness and knowledge here spoken of are those modifications of the Sattva in which Ātman's inherent happiness and consciousness are manifested.-A
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -338,4 +347,15 @@ Of these, Sattva, which, from its stainlessness, is lucid and healthy, binds by 
 
 तत्रेति । हे अनघ ! गुणानां मध्ये स्फटिकमणिवत् निर्मलत्वात् स्वेतरगुणप्रकाशकमनामयं निरुपद्रवं यथा भवति तथा देहे देहिनं बध्नाति । कथम् ? स्वकार्येण गुणेन सुख्यहमिति यः सङ्गस्तेन गुणसङ्गेन, सत्त्वपरिणामो ज्ञानमहं ज्ञानीति ज्ञानसङ्गेन च निबध्नातीत्यर्थः । क्षेत्रधर्मत्वेन विषयभूतयोः सुखज्ञानयोः विषयिणि क्षेत्रज्ञात्मनि संश्लेषभ्रमादेव सुखं ज्ञानं च मे संजातमिति या धीः सैषा क्षेत्रक्षेत्रज्ञाविवेककरी मृषैव । न हि विषयभूतक्षेत्रधर्मो विषयिणं क्षेत्रज्ञं स्प्रष्टुं पारयति । येनाहं सुखी दुःखीत्यभिमन्यते तत्सर्वं मृषेत्यर्थः ।  
 रजोलक्षणं किम् ? तत्कथं वा बध्नातीत्यत आह--
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+६॥ रागस्तेच्छारूपतया प्रसिद्धस्नेह ग्रहणे तृष्णेत्यादेः पौनरुक्त्यादसङ्गतिरतो व्याचष्टे-रज्यत इत्यादिना । कामः स्थूलावस्थतया व्यक्तिमापन्नस्य रागपदार्थतया प्रसिद्धस्याभिलाषस्य हेतुः सूक्ष्मावस्था । गर्योऽहंकारस्तद्रहितस्यापि रागोयजनननात्सोऽपि रागहेतुः । रज्यत इत्यत्र धात्वर्थरागाश्रयत्व लक्षणकर्तृत्वमुच्यते । अनेनेत्यनेन यो रागहेतुः कामादी रागात्मकमित्यत्र रागपदेन स एवोच्यत इत्यर्थः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+तत्र तेषां गुणानां मध्ये सत्त्वं प्रकाशकं चैतन्यस्यावरणाभिभवरूपप्रकाशजनकम् । कुतः? निर्मलत्वात्स्फटिकस्येव स्वच्छत्वात्, चिद्विम्बग्रहणयोग्यत्वादिति यावत् । तथा अनामयम् आमयस्य दुःखस्य विरोधि, सुखाभिव्यञ्जकमित्यर्थः । एतादृशं सत्त्वं सुखसङ्गेन ज्ञानसङ्गेन च स्वकार्यभूतसुखज्ञानाभ्यां यः सङ्गस्तेन क्षेत्रज्ञं बध्नाति ऽअहं सुखी ज्ञानी चऽ इति मनोधर्मास्तदभिमानिनि क्षेत्रज्ञे संयोजयतीत्यर्थः ।  
+अथ रजसो लक्षणं बन्धकत्वप्रकारं चाह—
 </details>

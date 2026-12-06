@@ -524,6 +524,18 @@ Or, brahman means the conditioned Brahman, since It (too,) is referred to by tha
 <details><summary>Mahadeva Sastri</summary>
 
 For I am the abode of Brahman, the Immortal and the Immutable, the Eternal Dharma, and the unfailing Bliss.
+
+How can it be so[^ms_14_27_1] ?—Listen:
+
+[^ms_14_27_1]: i. e., how can the sage be himself Brahman?
+
+For, in Me, in the Pratyagâtman, in the true Inner Self, abides Brahman, the Supreme Self (Paramâtman) who is immortal and immutable; who is the Eternal Dharma, i. e., who is attainable by the Dharma of Jñâna-Yoga or wisdom-devotion; who is the unfailing Bliss, the Supreme Bliss, the Bliss Immortal. Because I,—the Pratyagátman, the Immortal Self,—am the abode of the Supreme Self, therefore by Right Knowledge one sees that the Pratyagâtman is the very Supreme Self. It is this truth which has been declared in the preceding verse in the words "he is fitted for becoming Brahman."
+
+The meaning of the passage may be explained as follows: It is through His Îśvara-Sakti,—through the power He has to manifest Himself as Îśvara or the Lord of the universe,—that Brahman shews His grace to His devotees, and so on. I am only that power or Sakti in manifestation, and am therefore Brahman Himself; for Sakti—power, potentiality, energy—cannot be distinct from the one in whom it inheres.
+
+The verse may also be explained as follows:
+
+By 'Brahman,' is here meant the Conditioned Brahman, who alone can be spoken of by any such word as 'Brahman.'—I, the Unconditioned and the Unutterable, am the abode of the Conditioned Brahman, who is Immortal and Indestructible. I am also the abode of the Eternal Dharma of Wisdom-Devotion, and the abode of the unfailing Bliss born of that Devotion.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -564,4 +576,17 @@ For I am the abode of Brahman, the Immortal and the Immutable, the Eternal Dharm
 तत्-प्रवृत्ति-फलं च प्रतिपादयितुं पञ्च-दशाध्याय आरभ्यते ।  
 तत्रादौ मुमुक्षोः संसारे जुगुप्सावैराग्यसंन्यासादि-मोक्ष-साधन-सिद्धये संसारं वृक्षत्वेन वर्णयति ।  
 श्रीभगवानुवाच—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+ऽहि यस्माद्ब्रह्मणः प्रतिष्ठा अहम्, यया ईश्वरशक्त्या भक्तानुग्रहादिप्रयोजनाय ब्रह्म प्रतिष्ठते प्रवर्तते सा शक्तिरेवाहं शक्तिशक्तिमतोरनन्यत्वात्। यद्वा ब्रह्मशब्दवाच्यस्य सविकल्पकस्य निर्विकल्पकोऽहं प्रतिष्ठा आश्रयःऽ इति भाष्यकारोक्तमर्थद्वयम्। ऽब्रह्मणोऽहं प्रतिष्ठा प्रतिमा घनीभूतं ब्रह्मैवाहम्, यथा घनीभूतः प्रकाश एव सूर्यमण्डलं तद्वत्ऽ इति श्रीधराचार्यव्याख्यातोऽर्थः। ऽब्रह्मणः परमात्मनः प्रतिष्ठा पर्यांतिरहमेव, न मन्दिरं ब्रह्मऽ इति नवीनोक्तोऽर्थः। सर्वथापि ब्रह्मणो हि प्रतिष्ठाहमिति युक्तम्। अमृतस्य मोक्षस्य। कीदृशस्य? अव्ययस्य नाशरहितस्यापि प्रतिष्ठा अहमाश्रयः। मदधीनो मोक्ष इत्यर्थः। तथा शाश्वतस्य नित्यमोक्षफलस्य धर्मस्य ज्ञाननिष्ठारूपस्य प्रतिष्ठाहम्। सोऽपि मदायत्त इत्यर्थः। तस्मायुक्तमेवोक्तं मद्भक्तो ब्रह्मभूयाय कल्पत इति ।  
+चतुर्दशोऽध्याये गुणातीतस्य ब्रह्मभावापत्तिरूपा मुक्तिरूपवर्णिता । पञ्चदशे तु निःसंसारस्य मोक्षवर्णनेन पूर्वाध्यायार्थ एव प्रपञ्च्यते । तत्र संसारतो विरक्तस्यैव निःसंसारत्वं नान्यस्येति ततो विरक्त्यर्थे प्रथमं तावत्संसारस्वरूपं वृक्षत्वेन निरूपयन् ,
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इति श्रीमद्भगवद्गीतासू० गुणत्रयविभागयोगो नाम चतुर्दशोऽध्यायः ।  
+अतिक्रम्य प्रत्यग्दृष्ट्या पराग्भूतान् कृत्वा ब्रह्मभूयाय ब्रह्मभावाय कल्पते योग्यो भवति ।  
+॥ इति श्रीबालबोधिन्यां श्रीमद्भगवद्गीताटीकायां चतुर्दशोऽध्यायः ।
 </details>

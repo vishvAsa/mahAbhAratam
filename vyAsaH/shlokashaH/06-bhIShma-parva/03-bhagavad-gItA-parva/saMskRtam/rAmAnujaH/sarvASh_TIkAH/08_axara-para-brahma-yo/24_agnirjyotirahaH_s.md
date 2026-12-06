@@ -222,5 +222,21 @@ By the clause, 'Light in the form of fire, the day, bright fortnight, six months
 
 <details><summary>Govindacharya</summary>
 
-'Fire, light, day-time, the bright fortnight, the six months of the north (solstitial) declination,— then, going forth, the Brahma-knowing men go to Brahm.'footnote{This is called the Archir-ādi Mārga or Deva-yāna.}
+'Fire, light, day-time, the bright fortnight, the six months of the north (solstitial) declination,— then, going forth, the Brahma-knowing men go to Brahm.'[^gov_v_8_24_1]
+
+[^gov_v_8_24_1]: This is called the Archir-ādi Mārga or Deva-yāna.
+
+Time in this verse implies the Path where the Presiding Intelligences or deities who preside over time-divisions, from the day up to the year, dwell in great numbers. The Path or the Road is either that, going by which, yogīs do not return, or that, going by which, men of good deeds return. That road, I shall describe. The mention of fire, light, day, bright fortnight, and the six months constituting the Northern journey (of the sun), implies the year also.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”Those Yogi-s who realized the Para-Brahma, will reach that Supreme Lord Sri-Krishna when they take the path of light in the form of fire, during the daytime, during the bright fortnight (the 15 days after the new-moon and until the full-moon) and within the six months of the northern course of Sun (UththaraayaNam – about Jan 14th to July 13th).
+
+(those persons who follow this path called Archiraadhi-maarga, guided by the Deities of light as fire, daytime, bright fortnight and the Northern Solstice, named as Agni, Daytime, Sukla-Paksha, Uththaraayana, Samvatsara, Vaayu, Suurya, Chandhra, Vidhyuth - lightning, VaruNa, Indhra and Prajaapathi - Brahma, will reach the Para-Brahman and will attain salvation and will never have to take another Birth.
+
+This is precisely the reason why Bhiishma-pithamaha in Mahaa-Bhaaratha, who had the boon to choose his own time of death, waited for so long on the bed-of-arrows - ampa-Sayya, for leaving his body. He waited for Uttaraayana, Bright fortnight and daytime on an EkadhaSi day for his departure. The same ideas are conveyed in Chandhogya-Upanishat 5-10-1 in the Vidhya-of-Five-Fires and by means of faith and meditation by the forest dwellers. Also those who reach the Brahman will not return for a rebirth is stated in Chandhogya-Upanishat 4-15-5:
+
+“ये चेमे ऽरण्ये श्रद्धा तप इत्य् उपासते ते ऽर्चिषम् अभिसम्भवन्त्य् अर्चिषो ऽहर् अह्न आपूर्यमाण-पक्षम् आपूर्यमाण-पक्षाद् यान् षड् उदङ्ङ् एति मासाꣳस् तान् ॥“ ५.१०.१॥  
+“..च् चन्द्रमसं चन्द्रमसो विद्युतं तत् पुरुषो ऽमानवः स एनान् ब्रह्म गमयत्य् एष देव-पथो ब्रह्म-पथ एतेन प्रतिपद्यमाना इमं मानवम् आवर्तं नावर्तन्ते नावर्तन्ते ॥“ ४.१५.५॥)
 </details>

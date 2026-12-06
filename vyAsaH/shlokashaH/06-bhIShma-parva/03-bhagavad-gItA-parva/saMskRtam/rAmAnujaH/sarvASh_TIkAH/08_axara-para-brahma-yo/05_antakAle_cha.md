@@ -83,6 +83,16 @@ Sri Krsna further elucidates that it is the nature of one's last thought that le
 <details><summary>Govindacharya</summary>
 
 'Whoso, at the hour of death, meditating on Me alone, casts off his mortal coil, attains unto My state. No doubt is there about this.
+
+This meditation (at time of death) is also common to all the three classes of votaries (or aspirants.)
+
+He who, when his end approaches, has Me alone in his remembrance, and thus departs from the body, becomes like unto Me.
+
+Like unto Me (madbhāva)=like unto My nature. Whatsoever image of Me is vividly present in his imagination at time of death, that he becomes, as in the case of Ādi-bharata[^gov_8_5_1] and others, who incarnated in the forms of animals etc., by reason of such images having prominently been present in their thoughts at their last moments.
+
+[^gov_8_5_1]: See Vish: pur: ii-13-32, 33. Another name of this king-saint is Jada-bharata. He died, watched by the deer, with tears in its eyes, like a son mourning for his father; and he himself, as he expired, cast his eyes upon the animal, and thought of nothing else, being wholly occupied
+
+That whatsoever be the image present in the last thought of the meditator, that he becomes, is further elucidated ;—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -240,4 +250,11 @@ he did not attain तादात्म्य with the deer but was born again w
 (मृग-सजातीय-आकार).  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That person alone will attain Me (Bhagavaan Sri-Krishna, in Sri-VaikunTam), who, at the last moment while leaving the material body, will focus all the thoughts on Me (Bhagavaan Sri-Krishna) ONLY. Let there be NO doubt about this.
+
+(anthya-kaala Hari naama smaraNa is the deciding factor that guarantees Salvation to all beings. If NOT, all of us, after going through the routine sufferings in Hell - Naraka-yaathana-s and enjoyment in heavens - Swarga-bhoga-s, will take birth again, to go through our Karma-Phalam. This process continues birth-after-birth, until we attain Salvation. According to Sri-Vaalmiiki RaamaayaNa, King DhaSaraTha, father of Lord Sri-Raama, attained only heavens but not Salvation, may be because he did not have that last moment Hari-Naama smaraNa and he might have breathed his last either in his sleep or in a coma and did not think of Sri-Raama in the last moments before his Soul left his body. But for anyone and everyone who do SaraNaagathi, Bhagavaan Varaaha Swamy assured that He will think of them and take them to Sri-VaikunTam, even if they were to die in their sleep or in a coma and could not think of the Supreme Lord Sriman-Narayana in their last moments).
 </details>

@@ -34,10 +34,36 @@ title = "29 समम् पश्यन्हि"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-He who sees that actions are in every way performed only by Prakriti, and likewise (sees) the Self as the non-doer, (alone) sees (in truth).
+For, seeing the Lord abiding equally everywhere, he does not injure the Self by the self; therefore he attains the supreme goal.
+
+Why (is he said to see rightly)? This is being explained: For, seeing etc. For, seeing, because he sees, the Lord equally abiding, truly in His unflinching essence, everywhere, in all beings, he does not injure the Self by the self, does not deny through ignorance the Self, whose nature is Existence, Knowledge and Bliss and thus kill it; and therefore he attains the supreme goal, i.e., Liberation. But he who does not see like this, is indeed one who looks upon the body as the Self, and along with the body kills the Self. As the Śruti says, "Those, verily, are worlds of the Asuras, which are covered by blinding darkness, and to these worlds go, after death, those who destroy their Self" (Ish. 3).
 </details>
 
 <details><summary>Telang</summary>
 
 For he who sees the lord abiding everywhere alike, does not destroy himself by himself, and then reaches the highest goal.
+</details>
+
+<details><summary>Ganguli</summary>
+
+For seeing the Lord dwelling alike everywhere, one doth not destroy himself by himself, and then reacheth the highest goal.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Since seeing the Lord equally existent everywhere, he injures not Self by self, and so goes to the highest Goal.
+
+> *Note:* He injures... by self—like the ignorant man either by ignoring the Self in others (Avidyâ or nescience), or regarding the non-Self (physical body, &c.) as the Self (Mithyâ-jnâna or false knowledge)—the two veils that hide the true nature of the Self.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Seeing indeed everywhere the same Lord equally dwelling, he doth not destroy the SELF, and thus treads the highest Path, (29)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Seeing indeed everywhere the same Lord equally dwelling, he doth not destroy the SELF by the self, and thus treadeth the highest Path.(28)
+
+**समं** equal; **पश्यन्** seeing; **हि** indeed; **सर्वत्र** everywhere; **समवस्थितम्** equally dwelling; **ईश्वर** lord; **न** not; **हिनस्ति** slays; **आत्मना** by the self; **आत्मानं** the Self; **ततः** then; **याति** goes; **परां** the highest; **गतिं** path.
 </details>

@@ -108,7 +108,15 @@ Actuated by overwhelming love, contemplate yourself and other factors such as th
 
 <details><summary>Govindacharya</summary>
 
-‘Whatsoever thou dost do, dost eat, dost oblate, dost give, dost do of tapas, Kaunteya!, do thou that, as dedication (to Me).’footnote{Cp. XII-6; and XVIII-65. Bh: Gī and Śāṇḍ: Sū: 64. And Vide Bhāg: III-9-13: Pumṣām ato etc.’}
+‘Whatsoever thou dost do, dost eat, dost oblate, dost give, dost do of tapas, Kaunteya!, do thou that, as dedication (to Me).’[^gov_v_9_27_1]
+
+[^gov_v_9_27_1]: Cp. XII-6; and XVIII-65. Bh: Gī and Śāṇḍ: Sū: 64. And Vide Bhāg: III-9-13: Pumṣām ato etc.’
+
+Whatsoever mundane calling thou mayst be engaged in, out of necessity to live; whatsoever thou mayst be eating as thy food, whatsoever daily and occasional Veda-enjoined duties thou mayst be fulfilling, such as homa (fire-sacrifices), dāna=gifts, tapas=austerities, deliver them all unto Me.
+
+That which is dedicated, delivered, or offered up is arpaṇa. That is to say, do all acts as if the doer, the enjoyer, and the worshipped were all offered up in Me.
+
+The import is this: ‘In all acts constituting yāgas (sacrifices) and dānas (gifts), the devas (or lesser gods) are resorted to as objects of worship; and thou art the performer of the act and the enjoyer. But both the devas and thyself are Mine; and depend on Me alone as your Prop, and for all your impulses and very being. In Me, therefore, Who am the Absolute Lord (ṣeshi), the Paramount Agent or Actor, offer up (1) thyself, the actor, the enjoyer, the worshipper, (2) the hosts of devas, the worshipped; and (3) the sum of acts constituting worship. Let thy mode of contemplation united with rapt love be of the manner that thou art My ruled, deriving thy chief characteristic of liegeship (or vassalage) relatively to such (God-) rule, and that the worshipped devas are of similar nature.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -533,4 +541,11 @@ perform Yaga, Dana etc and enjoy the fruits, the deities who are worshipped thro
 as शेषि and that way Paramatman becomes the आराध्य, कर्तृ, भोक्तृ everything for all karmas. This  
 is how one should contemplate. Because HE is परमकर्ता one should think of कर्तृत्व in HIM.  
 Because HE is परमशेषि one should do समर्पण of आराध्यत्व etc to HIM only.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Kunthi’s son, Arjuna) What-so-ever you do (like doing a job for a livelihood, eating, gardening and all other daily activities), what-so-ever you eat (you relish), what-so-ever you do (rituals ordained in Scriptures), what-so-ever you give as charity (for religious, social and cultural forums), what-so-ever meditation you do (austerities observed), perform them all as an offering to Me (Bhagavaan Sri-Krishna).
+
+(Let us dedicate all acts we do, materialistic or religious, to Bhagavaan Sri-Krishna, as He is the Supreme-Purusha and the Master – Seshi, of all Chethanas and Achethanas. The individual Soul is a servant – Sesha of Bhagavaan Sri-Krishna, and we can at the most be an agent, the worshipper and the experiencer. When everything we do is offered with utmost love to Bhagavaan Sri-Krishna, it translates to pure Bhakthi, which leads us all to SaraNaagathi that guarantees us Salvation at the end of this life itself).
 </details>

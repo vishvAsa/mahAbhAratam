@@ -87,6 +87,10 @@ title = "40 इन्द्रियाणि मनो"
 <details><summary>Mahadeva Sastri</summary>
 
 The senses, mind, and reason are said to be its seat; veiling wisdom through these, it deludes the embodied.
+
+He now tells us where is seated desire which, by enveloping wisdom, forms the enemy of the whole world. The seat of the enemy being known, it is easy to kill it.
+
+Its seat: the seat of desire. These: the senses, mind (manas), and reason (buddhi).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -121,4 +125,10 @@ The senses, mind, and reason are said to be its seat; veiling wisdom through the
 स्वाधिष्ठा नैर् एतैः इन्द्रियादिभिः देहिनं संसाराटवीं प्रापय्य  
 तत्रैव विविधं मोहयति तद् गतं स्नेहं न मुञ्चतीत्यर्थः ।  
 काम-मूलं प्रदर्श्य तत्समूलोत्पाटनोपायमाह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+इन्द्रियाणि ज्ञानकर्मात्मकानि दश मनः संकल्पात्मकं बुद्धिर्व्यवसायात्मिका च अस्य कामस्य अधिष्ठानम् अधितिष्ठत्येभिरात्मानमित्यधिष्ठानमुपकरणमुच्यते । यतः एतैरिन्द्रियादिभिरुपकृतः स एष कामः ज्ञानमावृत्य देहिनं विमोहयति । लोके हि कामी पुरुषश्चक्षुरादिना विषयमुपलभ्य तस्य सुखहेतुत्वं मनसि संकल्प्य ऽअहमेनं विषयमवश्यं भोक्ष्येऽ इत्यध्यवसायगलितविवेको मुह्यति ॥  
+एवमुपकरणान्युक्त्वा तन्निग्रहमेव कामजयोपायत्वेन विधत्ते—
 </details>

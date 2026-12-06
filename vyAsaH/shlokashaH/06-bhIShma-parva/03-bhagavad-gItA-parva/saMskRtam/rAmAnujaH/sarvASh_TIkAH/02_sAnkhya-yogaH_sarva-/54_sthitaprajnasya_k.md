@@ -69,6 +69,24 @@ His specific conduct is now described as his nature can be inferred therefrom.
 <details><summary>Govindacharya</summary>
 
 'What is the nature, Keṣava!, of the mind-fixt man's concentrated consciousness? What doth the will-concentrated talk? How doth he sit? How doth he move?.'
+
+What is the name of, or what defines, the sthita-prajñaḥ (or Adept in Spiritual Science)? This means: what are the characteristics of him, who has gathered himself up in his mind? What does he speak, and what does he do?[^gov_2_54_1][^gov_2_54_2][^gov_2_54_3][^gov_2_54_4][^gov_2_54_5][^gov_2_54_6][^gov_2_54_7]
+
+[^gov_2_54_1]: Vide note 5 p. 31.
+
+[^gov_2_54_2]: This term is explained in the following verses. Vide: my 'Inspiration' Part II: (Ritambharā prajñā).
+
+[^gov_2_54_3]: A name of Arjuna; see note I p. 15.
+
+[^gov_2_54_4]: See note 1, p. 18.
+
+[^gov_2_54_5]: Talk is 'word', sit is (to sit for) 'thought', move is 'deed.'
+
+[^gov_2_54_6]: Will-concentration is ripened wisdom; this is a spiritual illumination of the mind which sets in before ātmā is realised. It may be called intuition.
+
+[^gov_2_54_7]: For meaning of Ṣāstra, see note 2, p. 37.
+
+Śrī Bhagavān (Lord Kṛishṇa) answers :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -160,4 +178,9 @@ The word किं is to be taken as क्रियाविशेषण and so
 The question is to know the modes of activities. So, किं प्रभाषेत – is  
 about वाचिक, किं व्रजेत – is about कायिक and किम् आसीत – is about मानसिक  
 because here आसन is in ध्यानार्थ.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna said: “O KeSava! (Bhagavaan Sri-Krishna, one who Himself manifests as the three – ka: is Brahma, a: is Vishnu and iiSa is Sankara) How does a person with a firm wisdom and who has his mind completely under control speak ? How will that person of firm intellect sit and how will that person move about?
 </details>

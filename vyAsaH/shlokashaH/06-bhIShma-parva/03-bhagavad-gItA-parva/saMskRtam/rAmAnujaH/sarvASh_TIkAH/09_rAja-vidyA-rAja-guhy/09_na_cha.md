@@ -112,6 +112,18 @@ Accordingly, the author of the Vedanta-sutras says: 'Not ineality and cruelty, o
 <details><summary>Govindacharya</summary>
 
 'Never do those acts, Dhanañjaya! fetter Me; (for) I am, (or do sit) indifferent as one with no attachment for those acts.'
+
+The diversities of creation etc, do not implicate Me, nor do they point to a charge of mercilessness being laid against Me; because, the reason for all differences such as devas, man etc., lies in the fact of embodied ātmas,—which are of a conscious (or intelligent) nature,—having, to their account, past deeds (which determine the varieties).
+
+As for Myself, I am quite unconcerned as regard the differences, and I stand as a passive neutral. Says the Framer of the (Vedānta) Aphorisms(= the Sutrakāra=Vyāsa): 'Inequality (of dispensation) and cruelty,[^gov_9_9_1] are not (to be ascribed to the Lord), on account of His regarding (Karma=atma's merit and demerit).'[^gov_9_9_2]
+
+[^gov_9_9_1]: These terms mean 'injustice and partiality' in ordinary parlance.
+
+[^gov_9_9_2]: Bra: Sū: II-1-34. (Vaishamya nairghṛiṇye na, sāpekshatvāt).
+
+"(If it be objected): no Karma, because of non-distinction (between souls at time of dissolution)' ; (we say) 'no, because it (the ātmās) is beginningless; non-distinction holds also (because names and forms for ātmas were absent at time of dissolution), and it is so declared (by Śruti'.[^gov_9_9_3]
+
+[^gov_9_9_3]: Bra: Sū: ii-1-35. (Na karmāvibhāgād-iti-chet, na, anāditvāt upapadyate-ch-āpy-upalabhyate cha).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -331,4 +343,11 @@ one has to do karma needed for it.
 Now a doubt may arise here – If Bhagavan does creation purely based on Creation why not prakruti modify itself based on karma? Why should Bhagavan do creation? That is answered next.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Dhananjaya! (one who conquered all wealth, Arjuna) All these actions (Creation, Maintenance and Annihilation of all these Universes, along with the Multitudes of all Beings) do not bind Me (Bhagavaan Sri-Krishna). Because I am completely detached from all these actions, and not concerned about these routine course of events.
+
+(It is the individual karmas of all these beings that is responsible for the differences in these beings getting different bodies like gods, humans, animals and plants. The Supreme Lord Sri-Krishna cannot be blamed as being either partial or cruel for some of the beings’ happiness and some others’ distress. The Scriptures declare the same in Brahma-Suuthraas– 2- 1-34 & 2-1-35 that: “वैषम्य-नैर्घृण्ये न सापेक्षत्वात् तथा हि दर्शयति ॥“ and “न कर्माविभागाद् इति चेन् नानादित्वात् ॥“).
 </details>

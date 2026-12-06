@@ -104,5 +104,46 @@ It is devoid of Gunas, i.e., by nature It is devoid of Sattva etc., and yet It i
 
 <details><summary>Govindacharya</summary>
 
-'Without and within the elements; unmoving and moving; being subtle, incomprehensible; it (soul) stands far and yet near.'footnote{Laotze; ‘After calling it Distant, I say it comes back to me’ p: 249. Max Muller’s Intro: to Science of Religion.}
+Everywhere hands and feet, that=The pure soul-nature is capable of doing everywhere what hands and feet do (in the embodied state). Similarly, it is capable of performing the functions of seeing,-hearing etc (without the physical organs).
+
+That Para-brahm,—albeit possessing no hands, feet etc., is yet capable of performing the functions of such members,—is declared by such Śruti passages as:
+
+‘Handless, footless, He fast moves and grasps; eyeless, He sees; earless, He hears etc.’[^gov_13_14_1]
+
+[^gov_13_14_1]: Śvet: Up⁰: III-19, ‘Apāṇi-pādo javano grihīta etc.,’ Vide also Tait: Nārā: I-12.
+
+That pratyagātma (soul) also, in its pure nature, and as co-essential with Para-brahm, has this capacity of performing functions without organs, is a clear conclusion from the Śruti, when it declares:
+
+'Then the wise (soul), casting off merit and demerit, and become purified, attains transcendent equality (with Brahm)'.[^gov_13_14_2]
+
+[^gov_13_14_2]: Muṇḍ: Up° III-1-3. 'Tathā vidvā puṇya-pāpe vidhūya nirañjanaḥparamam sāmyam upaiti.'
+
+Also in the Gītā, itself the Stanza further occurs: 'Embracing this knowledge, whoso attain to My standard of righteousness' etc. (Gī: XIV-2).
+
+And that (or this kshetrajña), abides in the world encompassing all: means that soul pervades all things in the world without exception; for pure soul-nature has no limitations of space etc., and therefore it is all-pervasive.
+
+Shining with all sense-faculties: that which is capable of shining or functioning with all the faculties of the senses.
+
+Sense-faculties = Sense-activities.
+
+The meaning is that with such faculties also, it (soul) is capable of perceiving objects; but by nature, it is devoid of all senses, for without sense-faculties even, it is by its own virtue capable of knowing all.
+
+Asaktam = unaffected, or by nature unattached to bodies such as deva etc. And yet,
+
+Sarvabhṛit = assuming or capable of assuming all bodies such as deva etc., as declared in the Śruti:
+
+'He becomes unifid, becomes trifid etc.[^gov_13_15_1]
+
+[^gov_13_15_1]: Chh: Up°: VII-26-2: 'Sa ekadhā etc.'
+
+Nirguṇam = guṇa-less or intrinsically without the qualities such as satva etc., pertaining to matter and yet,
+
+Guṇa-bhoktṛi = the enjoyer of the guṇas, satva etc.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The Pure Self is in its splendor by the functions of the senses and still does not need any of the senses, detached completely, but supporting all activities of the body, and without any of the GuNa-s (Saththva, Rajas, Thamas), still experiencing all the GuNa-s.
+
+(Bhagavaan Sri-Krishna can be One, become three-fold, five-fold, a thousand-fold … is from Chaandhyogya-Upanishath-7-26-2:“ … स एकधा भवति त्रिधा भवति पञ्चधा सप्तधा नवधा चैव पुनश् चैकादशः स्मृतः शतं च दश चैकश् च सहस्राणि च विꣳशतिर् आहार-शुद्धौ सत्त्व-शुद्धौ ध्रुवा स्मृतिः ....“).
 </details>

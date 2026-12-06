@@ -378,6 +378,12 @@ Or:-When steadfastness in Knowledge and steadfastness in action become incapable
 <details><summary>Mahadeva Sastri</summary>
 
 In this world a twofold path was taught by Me at first, O sinless one : that of the Sânkhyas by devotion to knowledge, and that of the Yogins by devotion to action.
+
+The Blessed Lord gives the following reply, which is in conformity with the question :
+
+In this world—with reference to the people of the three castes, for whom alone are intended the teachings of the sâstra (the Scripture),—a twofold nishṭhâ or path of devotion was taught by Me, the Omniscient Lord, when at first, at the beginning of creation, I created people and revived the tradition of the Vedic doctrine for teaching them the means of attaining worldly prosperity and Bliss.—What was that twofold path of devotion?—One of them was jñâna-yoga, the devotion of knowledge—knowledge itself being yoga—suited to the Sânkhyas, to those who possessed a clear knowledge of the Self and the not-Self, who renounced the world from the Brahmacharya (the first holy order or âsrama), who determined the nature of things in the light of the Vedântic wisdom, who belonged to the highest class of samnyâsins known as the Paramahamsas, whose thoughts ever dwelt on Brahman only. The other was karma-yoga, the devotion of action,—action itself being Yoga or devotion,—suited to yogins, to karmins, to those who were inclined to action.
+
+If it had already been taught or is going to be taught by the Lord in the Gîtâ—and if it had been taught in the Vedas as well—that both knowledge and action should be conjoined in one and the same person as a means to one and the same end, how might the Lord teach Arjuna, who approached Him as a beloved pupil, that the two paths of knowledge and action were respectively intended for two distinct classes of aspirants? If, on the other hand, we suppose, that the Lord meant that Arjuna, after hearing Him teach knowledge and action, would devote himself, of his own accord, to both of them simultaneously conjoined, but that to others He would teach that the two paths were intended for two distinct classes of aspirants, then it would be tantamount to saying that the Lord is subject to love and hatred and that therefore He is no authority (in such matters): which is absurd. Wherefore by no argument can a conjunction of knowledge and action be proved.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -424,4 +430,23 @@ In this world a twofold path was taught by Me at first, O sinless one : that of 
 स पुरस्ताद् एव भगवद्-भाष्य-काराभ्यां निराकृत इत्य् अर्थः ।  
 यतः चित्त-शुद्धि-ज्ञान-हेतूपायोपेय-भेदेन निष्ठाद्वयम् उक्तम् ; अतः चित्त-शुद्ध्या ज्ञानोत्पत्ति-पर्यन्तं तत् तद् वर्णाश्रमोचितानि कर्माणि मुमुक्षुणा कर्तव्यान्य् एव ; अन्यथा चित्त-शुद्ध्य्-अनुदयेन  
 ज्ञानानुत्पत्त्या कदा ऽपि पुरुषार्थो न सिध्यतीत्याह-
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+अभानापादकाज्ञानस्यापरोक्षवृत्तेश्चान्तःकरणस्य चक्षुरादिद्वारा विषयदेशप्राप्तौ विषयरूपैकदेशावच्छिन्नचिन्निष्ठाश्रयताकत्वात्तथात्वम् । शुद्धविच्छिन्नमूलाज्ञानाश्रयत्वस्यानवच्छिन्नतयैव ज्ञानाश्रयतानवच्छेदकानवच्छिन्नत्वमस्तीति न साध्याप्रसिद्धिः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+मदुक्तं न त्वया सम्यगवगतम् । मया हि ज्ञानकर्मयोगाख्यं परस्परनिरपेक्षतया स्वतन्त्रं मोक्षसाधनद्वयं नोक्तम्, किं तु साक्षान्मोक्षसाधनं ज्ञानं तदपेक्षितचित्तशुद्धिजनकत्वेन तदङ्गभूतं कर्म चोक्तम् । अतः साक्षान्मप्रधानविषयिण्येकैव ज्ञाननिष्ठा मुमुक्षुणानुष्ठेया । तत्र त्वधिकारिभेदात्प्रकारद्वयमस्ति— जन्मान्तरसुकृतवशात्स्वतः शुद्धान्तःकरणस्य साक्षाज्ज्ञान एव स्थितिः, अतथाभूतस्य तु चित्तशुद्धिपर्यन्तं ज्ञानाङ्गे कर्मणि स्थितिरिति । तव तु ज्ञानोपदेशमात्रार्था चित्तशुद्धिः, न तूपदिष्टज्ञानस्याप्रतिबद्धसाक्षात्कारत्वपर्यन्तेति तावत्पर्यन्तं कर्मैव स्वव्रणाश्रमविहितं त्वया कार्यमित्युक्तम् । अतो बुद्धेर्ग्यायस्त्वेऽपि क्षत्रधर्मे त्वां नियोजयामीति भगवतोऽभिप्रायः । तदेतस्मिन्नर्थे श्लोकं योजयामः— अस्मिन् अधिकारित्वेनाभिमते लोके शुद्धान्तःकरणभेदेन द्विविधे जने द्विविधा ज्ञानकर्मरूपप्रकारद्वयवती निष्ठा स्थितिः मया पुरा पूर्वाध्याये प्रोक्ता । ते एव द्वे विधे दर्शयति— ज्ञानयोगेनेति । चित्तशुद्ध्या ज्ञानभूमिकामारूढाः सांख्याः, ते॥ ज्ञानयोगेन ज्ञानमेव योगः श्रेयःप्राप्युपायः तेन निष्ठा, तत्परत्वमित्यर्थः । योगिनां चित्तशुद्ध्युपायभूतकर्मयोगाधिकारिणां कर्मयोगेण कर्मरूपेणैव श्रेयःप्राप्युपायेन निष्ठेति । एवं द्विविधा निष्ठोक्ता । नन्वहं शुद्धचित्तोऽस्मि, न वा; अन्ये मां प्रति कर्मोपदेशायोगः, अन्ये त्वधिकारिभावाज्ज्ञानोपदेशानुपपत्तिरित्याशङ्क्योक्तम्— अनघेति। अत्रानघेत्यनेन ज्ञानोपदेशाधिकारार्था दैवासुरसंपद्विभागाध्याये वक्ष्यमाणा सत्त्वशुद्धिरुच्यते। तेन च कर्मोपदेशनिमित्तम् ऽयदा ते मोहकलिलम्ऽ इति पूर्वोक्तमपरोक्षसाक्षात्कारप्रतिबन्धकबुद्धिकालुष्यं ज्ञापितम्। अतो नोक्तदोष इति भावः। निष्ठेत्येकवचनेन च— कर्मज्ञानविषयकनिष्ठयोर्न पृथक्स्वातन्त्र्यं गुणप्रधानयोस्तदयोगात्, किं त्वैक्यमेव; वक्ष्यते हि— ऽएकं सांख्यं च योगं च यः पश्यति स पश्यतिऽ इतीत्यमर्थः सूचितः। पुरा प्रोक्तत्वेनेन ऽव्यवसायात्मिका बुद्धिरेकेह कुरुनन्दनऽ इति पूर्वाध्यायोक्तं कर्मज्ञानयोरङ्गाङ्गिभावप्रयुक्तमेकत्वं स्मार्यते ।  
+तत्र तावत् ऽकर्मयोगेण योगिनाम्ऽ इत्यनेनोक्तामशुद्धचित्तस्य ज्ञानोत्पत्तिपर्यन्तां कर्मकर्तव्यतामुपादयति न कर्मणामित्यादित्रयोदशभिः—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+पुरुषः ज्ञानायोग्यः बहिर्मुखः कर्मणां वेदोक्तानां अनारंभात् अननुष्ठानात् नैष्कर्म्यं सर्वकर्मशून्यं ज्ञानं न अश्नुते न प्राप्नोति । किंच चित्तशुद्धिं विना संन्यसनात् ज्ञानशून्यात् कृतसंन्यासात् सिद्धिं मोक्षं न समधिगच्छति न प्राप्नोति ।
+
+शुद्धांतःकरणानां ज्ञानभूमिकामारूढानां ज्ञानयोगेन ज्ञानमेव योगः ज्ञानयोगः तेन ध्यानादिना निष्ठा ब्रह्मपरता उक्ता । योगिनां कर्मयोगाधिकारिणां कर्मयोगेन कर्मैव योगः कर्मयोगः तेन निष्ठा उक्ता।  
+कर्मेंद्रियाणीति । यः पुरुषः विमूढात्मा विशेषेण मूढः आत्मा बुद्धिः यस्य सः रागद्वेषादिदूषितांतःकरणः सन् कर्मेंद्रियाणि वाक्पाण्यादीनि संयम्य निगृह्य इंद्रियार्थान् इंद्रियाणां अर्थाः इंद्रियार्थाः तान् शब्दादिविषयान् मनसा अंतःकरणेन भगवद्भ्यान-
 </details>

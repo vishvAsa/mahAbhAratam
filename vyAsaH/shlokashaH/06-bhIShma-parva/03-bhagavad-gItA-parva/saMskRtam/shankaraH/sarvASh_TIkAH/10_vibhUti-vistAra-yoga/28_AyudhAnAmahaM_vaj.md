@@ -120,6 +120,8 @@ I am Kandarpa, prajanah, the Progenitor, (the god) Kama (Cupid). Sarpanam, among
 <details><summary>Mahadeva Sastri</summary>
 
 Of weapons I am the thunderbolt, of cows I am the Kâmadhuk, I am the progenitor Kandarpa, of serpents I am Vâsuki.
+
+The thunderbolt: the Vajra made of Dadhîchi's bone. Kâmadhuk: that cow of Vasishtha which yielded all objects desired; or any cow in general which may yield plenty of milk. Kandarpa: Kâma or love. Vâsuki: the lord of serpents.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -139,4 +141,20 @@ Of weapons I am the thunderbolt, of cows I am the Kâmadhuk, I am the progenitor
 प्रजनो जनयिता ऽहमस्मीत्याह—कंदर्प इति ।  
 सर्पाणां सर्पराजो ऽस्मीत्याह—वासुकिरिति ।  
 अनन्त-वरुणार्यमयमा अपि मद्-विभूतय इत्याह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+कायाम् ॥ ऽनिरीश्वरप्रधानवादी कपिलस्त्वन्यऽ इति ब्रह्मसूत्रस्थशाङ्करभाष्ये ।  
+(किञ्च) आयुधानाम् अस्त्राणां मध्ये अहं वज्रं दधीच्यस्थिसंभवम् आयुधम् अस्मि । धेनूनां दोग्ध्रीणां मध्ये कामधुग् सर्वेषां कामानां दोग्ध्री वसिष्ठस्य धेनुः सामान्या वा कामधेनुरस्मि । प्रजनश्च प्रजनयतीति प्रजनः प्रजनयिता कन्दर्पः कामदेवोऽस्मि । सर्पाणां सर्पभेदानां मध्ये वासुकिः सर्पराजोऽस्मि ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+आयुधानामिति। किं च आयुधानां मध्ये प्रहरणसाधनानां शस्त्राणां मध्ये वज्रं दध्यङ्स्थिनिर्मितं शतपर्वेद्रायुधं अहं अस्मि । धेनूनां सुरभीणां मध्ये कामधुक् कामान् मनोरथान् दोग्धीति कामधुक् इच्छितकामप्रसवा अहं अस्मि । प्रजनः प्रजोत्पत्तिहेतुः कंदर्पः कामः अहं अस्मि । सर्पाणां मध्ये सविषाणां मध्ये वासुकिः तीव्रविषधरः प्रसिद्धः अहं अस्मि ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+आयुधानामिति । प्रजनः प्रजनयिता ।
 </details>

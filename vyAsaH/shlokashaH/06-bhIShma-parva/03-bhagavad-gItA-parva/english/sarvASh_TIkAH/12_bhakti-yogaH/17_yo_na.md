@@ -35,9 +35,35 @@ title = "17 यो न"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who neither rejoices nor dislikes nor grieves nor desires, who renounces good and evil, and who is devoted, is dear to Me.
+
+Further: He who etc. He who neither rejoices on getting what is pleasing nor dislikes on getting what is unpleasant, who neither grieves on the loss of a desired object, nor desires an object not (yet) attained, who habitually renounces good and evil, merit and demerit, who, being like this, is devoted to Me, is dear to Me.
 </details>
 
 <details><summary>Telang</summary>
 
 He who is full of devotion to me, who feels no joy and no aversion, who does not grieve and does not desire, who abandons (both what is) agreeable and (what is) disagreeable, he is dear to me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+He who hath no joy, no aversion, who neither grieveth nor desireth, who renounceth both good and evil, (and) who is full of faith in me, even he is dear to me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who neither rejoices, nor hates, nor grieves, nor desires, renouncing good and evil, full of devotion, he is dear to Me.
+
+> *Note:* Hates: Frets at receiving anything undesirable.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who neither loveth nor hateth, nor grieveth, nor desireth, renouncing good and evil, full of devotion, he is dear to Me.(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who neither loveth nor hateth, nor grieveth, nor desireth, renouncing good and evil, full of devotion, he is dear to Me.(17)
+
+**यः** who; **न** not; **हृष्यति** rejoiceth; **न** not;**द्वेष्टि** hates; **न** not; **शोचति** grieves; **न** not; **कांक्षति** desires; **शुभाशुभपरित्यागी=शुभस्य च अशुभस्य च परित्यागी** of good, and, of evil, and, therenouncer; **भक्तिमान्** devont; **यः** who; **सः** he; **मे** to me; **प्रिय** dear.
 </details>

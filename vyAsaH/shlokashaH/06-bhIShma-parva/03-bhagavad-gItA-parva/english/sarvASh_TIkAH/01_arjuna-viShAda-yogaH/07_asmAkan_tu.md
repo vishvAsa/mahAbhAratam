@@ -35,6 +35,8 @@ title = "07 अस्माकन् तु"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 "Know also, O best amongst the twice-born (Brāhmaṇas), those who are distinguished amongst us, the leaders of my army. I shall name them for your information.
+
+Know also etc. Know, learn; leaders, commanders (in our army); for your information or full knowledge.
 </details>
 
 <details><summary>Telang</summary>
@@ -46,4 +48,28 @@ And now, O best of Brâhmanas! [^telang_1_p2_n1] [^telang_1_p2_n2]
 [^telang_1_p2_n2]: This is a literal rendering; the technical meaning is 'a warrior proficient in military science, who can fight single-handed a thousand archers.'
 
 learn who are most distinguished among us, and are leaders of my army. I will name them to you, in order that you may know them well.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Hear, however, O best of regenerate ones, who are the distinguished ones among us, the leader of army. I will name them to thee for (thy) information.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+"Hear also, O Best of the twice-born! the names of those who (are) distinguished amongst ourselves, the leaders of my army. These I relate (to you) for your information.
+
+> *Note:* However well-versed in the science of war you might be, you are after all a Brâhmana (best of the twice-born) a lover of peace, that is to say, a coward. It is therefore natural for you to be afraid of the Pândava force. But take heart, we too have, great warriors in our ranks—is the veiled meaning of Duryodhana's words.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Know further all those who are our chiefs, Obest of the twice-born, tho loaders of my armly ;these Iname to thee for thy information: (7)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Know further all those who are our chiefs, O best of the twice-born, the leaders of my army; these I name to thee for thy information:(7)
+
+**अस्माकं** ours; **तु** indeed; **विशिष्टाः** the best; **ये** who; **तान्** those; **निबोध** know (thou); **द्विजोत्तम द्विजेषु उत्तम** among the twice-born, O best; **नायकाः** the leaders; **मम** my; **सैन्यस्य** of army; **संज्ञार्थं**= **सज्ञायाः अर्थं**, of recognition, for the sake: **तान्** these **ब्रवीमि** (I) speak ; **ते** of (to) thee.
 </details>

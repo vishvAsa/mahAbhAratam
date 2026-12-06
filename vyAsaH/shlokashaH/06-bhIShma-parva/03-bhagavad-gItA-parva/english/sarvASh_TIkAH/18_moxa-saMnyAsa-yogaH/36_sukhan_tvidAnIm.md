@@ -35,9 +35,36 @@ title = "36 सुखन् त्विदानीम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Now hear from Me, O Prince among the Bharatas, of the threefold happiness: The happiness which one relishes through practice, in which one comes to the end of all pain, and which is like poison at first, but like nectar at the end, is declared to be Sāttvika, born of the serenity of the understanding that concerns itself with the Self.
+
+The threefold happiness is being introduced in half a verse: Now hear etc. The meaning is clear. Of these, the Sāttvika happiness is being stated in a verse and a half beginning with: The happiness etc. The happiness which one relishes through practice, by familiarity, and not suddenly like sense pleasure, and rejoicing in which one comes to, reaches, the end, cessation, of all pains. Of what kind is it? Which is etc,—Something which at first, at the beginning, is like poison, seems to be painful, being dependent on the control of the mind, but at the end is like nectar. Ātmabuddhi—the understanding that concerns itself with the Self; serenity of that, that is, its resting as transparent by the giving up of the impurities, Rajas and Tamas; the happiness that results from this is called Sāttvika by the Yogis.
 </details>
 
 <details><summary>Telang</summary>
 
 Now, O chief of the descendants of Bharata! bear from me about the three sorts of happiness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And now hear from Me, O bull of the Bhâratas, of the threefold happiness. That happiness which one learns to enjoy by habit, and by which one comes to the end of pain;
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Hear further, Chief of Bharatas! from Me  
+The threefold kinds of Pleasure which there be.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And now the threefold kinds of pleasure hear
+
+thou from Me, O bull of the Bbâratas. That in which one by practice rejoiceth, and which putteth an end to pain;(36)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And now the threefold kinds of pleasure hear thou from Me, O bull of the Bharatas. That in which one by practice rejoiceth, and which putteth an end to pain; (36)
+
+** सुखं** pleasure; **तु** indeed; **इदानीं** now; **त्रिविधं** threefold; **शृणु** hear; **मे** of me; **भरतर्षभ** bull of the Bharatas; **अभ्यासात्** from practice; **रमते** rejoices; **यत्र** where **दुःखांतं = दुःखस्य अन्तं** of pain, the end; **च** and; **निगच्छति** goes.
 </details>

@@ -34,10 +34,31 @@ title = "22 पुरुषः प्रकृतिस्थो"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-The supreme Purusha in this body is called the Onlooker, the Permitter, the Nourisher, the Protector, the great Lord, and also the supreme Self.
+For the Purusha residing in Prakriti experiences the Gunas born of Prakriti. The cause of its birth from good and evil sources is its attachment to the Gunas (senses).
+
+Even then how can the changeless and birthless Purusha be an experiencer? This is being answered: For the Purusha etc. For the Purusha residing in Prakriti, i.e., its effect, the body, as identified with it, experiences happiness etc., produced by the body. The cause of its, the Purusha's birth from good sources like those of the gods and evil sources like those of animals etc. is its attachment to the Gunas, the senses, which perform good and evil acts.
 </details>
 
 <details><summary>Telang</summary>
 
 And the cause of its birth in good or evil wombs is the connexion with the qualities.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Purusha seated in Prakriti, experiences the Gunas born of Prakriti; the reason of his birth in good and evil wombs is his attachment to the Gunas.
+
+> *Note:* Seated in: identifying himself with.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Spirit[^264] seated in Matter[^263]useth the qualities[^265]born of Matter[^263]; attachment to the qualities[^265]is the cause of his births in good and evil wombs. (22)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Spirit seated in Matter useth the qualities born of Matter; attachment to the qualities is the cause of his births in good and evil wombs.(21)
+
+**पुरुषः** spirit; **प्रकृतिस्थः=प्रकृतौ तिष्ठति इति,** in matter, sits, thus; **हि** indeed; **भुंक्ते** enjoys; **प्रकृतिजान्=प्रकृतेः जातान्** from matter, born; **गुणान्** qualities; **कारणं** the cause; **गुणसंगः=गुणेषु संगः** in the qualities, attachment; **अस्य** of his; **सदसद्योनि जन्मसु=सतीषु च असतीषु च योनिषु जन्मानि तेषु** (in) good, and, (in) evil, and, in wombs, births, in them.
 </details>

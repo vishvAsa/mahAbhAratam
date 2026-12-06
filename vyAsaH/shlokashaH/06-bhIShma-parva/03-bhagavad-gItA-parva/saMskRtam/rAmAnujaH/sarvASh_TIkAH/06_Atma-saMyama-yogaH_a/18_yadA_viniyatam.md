@@ -52,6 +52,10 @@ then, being 'free of yearning for all desires,' one is said to be integrated. He
 <details><summary>Govindacharya</summary>
 
 'Then is he called yoga-fit (yukta), untouched by any desire, when the fickle mind (chitta) is firmly planted in ātma.'
+
+'The mind firmly planted in ātma' means: making the mind so to dwell on ātma so as to make ātma to be its highest object of ambition, or highest goal, and so keeping the mind riveted to ātma, i. e., let it never stray away from ātma. When the mind is so tutored, then he becomes weaned from all lusting after a multiplicity of desires.
+
+And then, he is called yukta (harmonized), or he who is fit for practising meditation (yoga).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -168,4 +172,11 @@ Here युक्त: alone is विधेय (predicate) and to indicate that 
 युक्त इति उच्यते - योगार्ह इति उच्यते – yukta is not one who has already attained yoga but one who is  
 
 fit for yoga here.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A person’s habits are said to be appropriate (and fit for Karma-Yoga), if that person’s mind (which is kept well under control) is focussed on the Self (and the Super-Self), and if that person is free from all desires (craving for objects of sense-gratification).
+
+(It is the mind that forces a person to go for sense-gratification. We will be qualified to practice Karma-Yoga when our minds are stopped from going after the sense-objects. Then only we all can focus on the Self and the Supreme-Self, Bhagavaan Sri-Krishna).
 </details>

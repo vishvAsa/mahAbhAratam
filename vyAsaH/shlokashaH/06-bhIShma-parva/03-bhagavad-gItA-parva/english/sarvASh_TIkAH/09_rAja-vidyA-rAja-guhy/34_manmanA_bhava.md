@@ -35,6 +35,10 @@ title = "34 मन्मना भव"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Fix your mind on Me, be My devotee, sacrifice to Me and bow down to Me; thus fixing the mind on Me and having Me for the supreme goal, you will attain Me alone.
+
+By showing the method of worship the Lord concludes the subject: Fix etc. He whose mind is fixed on Me—be such. Likewise, be My devotee, My servant; sacrifice to Me, habitually offer sacrifices to Me; and bow down to Me alone. Thus, by these methods, having Me for the supreme goal, fixing the self or mind on Me, concentrating it on Me, you will attain Me alone, who am supreme bliss.
+
+In this ninth chapter named the royal secret the Lord has spoken out of His grace about His own transcendental glory and the wonderful greatness of devotion.
 </details>
 
 <details><summary>Telang</summary>
@@ -50,4 +54,25 @@ Fix your mind on Me, be My devotee, sacrifice to Me and bow down to Me; thus fix
 [^telang_9_p4_n4]: Viz. that the supreme Being alone should be reverenced.
 
 [^telang_9_p4_n5]: Sankara takes Vaisyas &c. as examples of this; not so Srîdhara. Cf. as to women and Sûdras, Nrisimha-tâpinî, p. 14. 'Of sinful birth' = of low birth (Srîdhara) = birth resulting from sins (Sankara).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Fill thy mind with Me, be My devotee, sacrifice unto Me, bow down to Me; thus having made thy heart steadfast in Me, taking Me as the Supreme Goal, thou shalt come to Me.
+
+*The end of the ninth chapter, designated The Way of the Kingly Knowledge and the Kingly Secret.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+On Me fix thy mind,\*[^82] be devoted to Me; sacrifice to Me; prostrate thyself before Me; harmonis ed thus in the SELF, thou shalt come unto Me, having Me as thy supreme goal.(34)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+On Me fix thy mind; be devoted to Me; sacrifice to Me; prostrate thyself before Me; harmonised thus in the SELF, thou shalt come unto Me, having Me as thy supreme goal. (34)
+
+**मन्मनाः = मयि मनः यस्य सः** in me, mind, whose, he; **भव** be; **मद्भक्तः = मम भक्तः** my devotee; **मद्याजी = मां यजते इति** to me,
+
+sacrifices, thus; **मां** me; **नमस्कुरु** salute; **मां** to me; **एव** even; **एष्यसि** shalt come; **युक्त्वा** having balanced; **एवं** thus; **आत्मानं** the self; **मत्परायणः = अहं परायणं यस्य सः** I, supreme goal, whose, he.
 </details>

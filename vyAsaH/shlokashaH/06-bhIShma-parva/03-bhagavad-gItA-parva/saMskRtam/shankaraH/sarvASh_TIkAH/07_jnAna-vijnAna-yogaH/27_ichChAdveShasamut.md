@@ -325,6 +325,10 @@ The idea is that all creatures that come into being do so prepossessed by delusi
 <details><summary>Mahadeva Sastri</summary>
 
 From the delusion of pairs caused by desire and aversion, O Bhârata, all beings are subject to illusion at birth, O harasser of thy foes.
+
+It may be asked, “What is that obstacle to their knowledge of My real nature, whereby deluded, all creatures that are born know Me not?”—Listen:
+
+The very desire and aversion which are opposed to each other like heat and cold, and which, arising in connection with pleasure and pain and their causes, occur to every being in its turn, are known as pairs (dvandva). Now, when desire and aversion arise on the occurrence of pleasure and pain or of the causes thereof, they cause delusion in all beings and create obstruction to the rise of a knowledge of the Supreme Reality, the Self, by subjugating to themselves the intelligence of those beings. To one whose mind is subject to the passions of desire and aversion, there cannot indeed arise a knowledge of things as they are, even of the external world; and it needs no saying that to a man whose intellect is overpowered by passion there cannot arise a knowledge of the Innermost Self, inasmuch as there are many obstacles in its way. All creatures coming into existence are born subject to this delusion. Wherefore every being has its intelligence obscured by the delusion of pairs; and thus deluded it knows not that I am the Self, and therefore worships Me not as the Self.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -368,4 +372,19 @@ From the delusion of pairs caused by desire and aversion, O Bhârata, all beings
 ऽथ वेदान्त-श्रवणाद्य्-अनुष्ठानेन मां भजन्ति हि ।  
 तेषामेवं-भूतानां विद्यमानत्वात् मद्-भजन-प्रतिपादक-वेद-शास्त्र-पुराणानि  
 न वैतथ्यपदमर्हन्तीत्याह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+कश्चिदपि ऽएकं मच्छरणं मद्भक्तं मुक्त्वा अन्यःऽ न वेद न अभिजानाति । (एकमित्यादेर् अध्याहारो भाष्येऽत्र) अतो मत्तत्वपरिज्ञानाऽभावादेव सर्वो लोको मां न भजते इति वाक्यार्थः ।  
+अवतरणम्-केन पुनस्त्वत्तत्ववेदनप्रतिबन्धेन मूलाऽज्ञानाऽतिरिक्तेन अन्येन प्रतिबद्धानि सन्ति जायमानानि सर्वभूतानि त्वां न विदन्ति ? इत्यपेक्षायाम् आह- इच्छेति ।  
+व्याख्या-हे भारत, इच्छाद्वेष समुत्थेन इच्छा च द्वेषश्च, इच्छाद्वेषौ ताभ्यां समुत्तिष्ठतीति इच्छाद्वेषसमुत्थस्तेन । द्वन्द्वमोहेन द्वन्द्वनिमित्तो मोहो द्वन्द्वमोहस्तेन । तावेव इच्छाद्वेषौ द्वन्द्वम्, सुखदुःखतद्धेतुविषयकत्वात् । शीतोष्णादिवत् परस्परविरुद्धत्वाच्च । तत्र यदा इच्छाद्वेषौ सुखदुःखतद्धेतुसंप्राप्त्या लब्धात्मानौ भवतस्तदा तौ सर्वभूतानां प्रज्ञाया स्ववशापादनद्वारेण परमार्थतत्त्वविषयकज्ञानोत्पत्तिप्रतिबन्धकारणं मोहं जनयतः । न हि इच्छाद्वेषवशीकृतचित्तस्य यथाभूतार्थविषयकज्ञानमुत्पद्यते बहिरपि । किं नु वक्तव्यम् ताभ्याम् आविष्टा बुद्धिर्यस्य तस्य संमूढस्य प्रत्यगात्मनि बहुभिः प्रतिबन्धैर् दुर्बोधे परमार्थतत्त्वे ज्ञानं नोत्पद्यते इति ? अतस्तेन इच्छाद्वेषसमुत्थेन द्वन्द्वमोहेन सर्वभूतानि सर्गे जन्मनि उत्पत्तिकाले संमोहं-संमूढताम् अविवेकं यान्ति गच्छन्ति हे परन्तप । "जायमानानि सर्वभूतानि मोहवशान्येव जायन्ते । इत्यभिप्रायः ।" इति भाष्यम् । यत एवम् अतस्तेन द्वन्द्वमोहेन प्रतिबद्धप्रज्ञानानि सर्वभूतानि माम् आत्मभूतमपि सन्तम् न जानन्ति । अत एव ते आत्मभावेन मां न भजन्ते इति वाक्यार्थः ।  
+अवतरणम्-के पुनरनेन द्वन्द्वमोहेन निर्मुक्ताः सन्तस्त्वां यथाशास्त्रं विदित्वाऽऽत्मभावेन भजन्ते ? इत्यपेक्षितमर्थं दर्शयितुम् उच्यते-येषामिति ।  
+व्याख्या-येषां तु पुण्यकर्मणाम् पुण्यं कर्म सत्त्वशुद्धिकारणं विद्यते येषां ते पुण्यकर्माणस्तेषाम् । जनानां, पापम् अन्तगतं समाप्तप्रायं क्षीणं भवति पुण्यकर्मवशात् । ते जना द्वन्द्वमोहनिर्मुक्ता द्वन्द्वमोहेन यथोक्तेन निर्मुक्ताः
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+इच्छाद्वेषाभ्यामनुकूलप्रतिकूलविषयाभ्यां समुत्थितेन शीतोष्णादिद्वन्द्वाख्यमोहेन सर्वभूतानि सर्गे जन्मकाल एव संमोहं यान्ति । अयमर्थः— गुणमयेषु सुखदुःखादिद्वन्द्वेषु पूर्वजन्मनि यादृशयाविच्छाद्वेषाभ्यस्तौ तद्वासन५। पुनरपि जन्मकाल एव तदेव द्वन्द्वाख्यमिच्छाद्वेषविषयत्वेन समुत्थितं भूतानां मोहनं भवति । तेन मोहेन सर्वभूतानि संमोहं यान्ति तद्विषयेच्छाद्वेषस्वभावान्येव भवन्ति, न तु मत्संश्लेषवियोगसुखदुःखस्वभावानि । अतो न मां प्रपद्यन्त इति ।  
+यदि सर्वभूतानि द्वन्द्वमोहग्रस्तानि न त्वां भजन्ति, कथं तर्हि ऽचतुर्विधा भजन्ते माम्ऽ इत्युक्तमित्याशङ्कां परिहरन्नध्यायार्थमुपसंहरति—
 </details>

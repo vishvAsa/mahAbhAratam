@@ -562,6 +562,24 @@ And it has been pointed out by the Lord also: 'Knowledge remains covered by igno
 <details><summary>Mahadeva Sastri</summary>
 
 By Me presiding, Prakṛiti produces the moving and the unmoving; because of this, O son of Kuntî, the world revolves.
+
+By Me presiding: as a mere viewer on evey side and the immutable witness. My Mâyâ, i.e., the Avidyâ, composed of the three guṇas, produces the universe comprising the moving and the unmoving objects. So says the chant:
+
+'The one, the luminous, hidden in all beings, all-pervading, the Inner Self of all, the superintendent of all acts, the abode of all beings, the witness, the perceiver, alone, and free from qualities.'—(Svetàsvatara-Up. 6-11).
+
+Because I am the witness, because I preside, this universe comprising the moving and the unmoving objects, the manifested and the unmanifested, moves on through all stages. Indeed, all activity in the world—such as 'I shall enjoy this,' 'I see this,' 'I hear this,' 'I feel pleasure,' 'I feel pain,' 'To gain this I shall do it,' 'I shall learn this'—arises by way of forming an object of consciousness; it has its being in consciousness and has its end in consciousness. Such chants as 'Who in the Supreme Heaven (of the heart) is the witness of this;' (Tai. Br. 2-8-9) point only to this view. Accordingly[^ms_9_10_1] as there is no conscious entity other than the One Divine Being, there cannot be a separate enjoyer; and it is therefore irrelevant to ask or to answer the question[^ms_9_10_2], 'Of what purpose is this creation by the One, the Divine, the pure all-witnessing Spirit or Consciousness, having really no concern with any enjoyment whatever?' So says the śruti[^ms_9_10_3]:
+
+[^ms_9_10_1]: ★ The Isvara being the creator of the Universe is the mere witness thereof.
+[^ms_9_10_2]: It is not right to ask or answer the question 'what is the purpose of Creation?' We cannot say that it is meant for the enjoyment of the Supreme; for, the Supreme really enjoys nothing. It is pure consciousness, a mere witness. And there is no other enjoyer, for there is no other conscious entity. The Isvara is one only; and what is not conscious cannot enjoy. Nor is Creation intended to secure moksha, because it is opposed to moksha. Thus, neither the question nor an answer to it is possible; and there is no occasion for it, as Creation is due to the Màyâ of the Supreme.—(A.)
+[^ms_9_10_3]: This śruti means that it is very hard to know the Supreme Self.
+
+'Who could perceive (It) directly, and who could declare whence born and why this variegated creation?'—(Tai. Br. 2-8-9).
+
+The Lord has also said:
+
+'Wisdom is enveloped by unwisdom; thereby mortals are deluded.'[^ms_9_10_4]—(v. 15).
+
+[^ms_9_10_4]: This passage shows that creation is due to ajnàna or nescience.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -595,4 +613,22 @@ By Me presiding, Prakṛiti produces the moving and the unmoving; because of thi
 ननु ‘एको देवः सर्व-भूतेषु गूढः सर्व-व्यापी सर्वभूतान्तरात्मा’  
 इत्यादि-श्रुत्या अद्वैत-परम् आनन्द-स्वरूपेण सर्वात्म-भूतम् अपि त्वां ज्ञात्वा  
 कुतो न भजन्तीत्याकाङ्क्षायामाह—अवजानन्तीति द्वाभ्याम् ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+चेतनसन्निधानादेवेति बोध्यम् । स्फुटमेतद्यक्षोपाख्याने (केनोपनिषदि) । अतः ऽसर्वासु अवस्थासु हेतुनाऽनेन जगद् विपरिवर्ततेऽ इति यदुक्तं भगवता वासुदेवेन भाष्यकृता च तत् सूपपन्नम् । तथा च परमात्मनोऽध्यक्षत्वमात्रेण जगतश्चेष्टा भवतीत्यत्र प्रमाणम्-ऽयोऽस्याध्यक्षः परमे व्योमन्ऽ (तै. ब्रा. २।  
+अवतरणम्-नन्वेवं भूतं सर्वाध्यक्षं सर्वभूताधिवासं त्वां किमिति सर्वे आत्मत्वेन भेदेन वा न भजन्ते ? इत्याशङ्क्याह-अवेति ।  
+व्याख्या-ऽएवं नित्यशुद्धबुद्धमुक्तस्वभावं सर्वजन्तूनाम् आत्मानमपि सन्तं मानुषीं मनुष्यसम्बन्धिनीं तनुं देहम् आश्रितं स्वीकृतवन्तं भक्तेअवतरणम्—ये पुनः श्रद्दधाना भगवद्भक्तिलक्षणे मोक्षमार्गे प्रवृत्ताः, तानाह—महात्मेति । व्याख्या—हे पार्थ, महात्मानस्तु अक्षुद्रचित्ताः श्रद्दधाना भगवद्भक्तिलक्षणे मोक्षमार्गे प्रवृत्तास्तु जनाः, दैवीं देवानाम् इयं दैवी ताम्, शमदमदयाश्रद्धादिलक्षणां प्रकृतिं स्वभावम् आश्रिताः प्राप्ताः, सन्तः मां वासुदेवम्, भूतादिं भूतानां वियदादीनाम् प्राणिनां च आदिं कारणम्,ऽ अव्ययं विनाशरहितं परमात्मानं ज्ञात्वा अनन्यमनसोजन्यचित्ताः सन्तः, (मां) भजन्ति
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+मया निर्विकारचिन्मात्ररूपेण अध्यक्षेण नियन्त्रा भासकेनावभासिता प्रकृतिः सचराचरं जगत्सूयते जनयति, ऐन्द्रजालिकाधिष्ठितेव माया गजतुरगादिकम् । न त्वहं प्रकृतिभासनमन्तरेण व्यापारान्तरं करोमि । अनेनाध्यक्षत्वरूपहेतुना जगद्विपरिवर्तते पुनः पुनर्जायते । अतो भासकत्वमात्रेण विसृजामीत्युक्तिः । तावता चादित्यादेरिव कर्तृत्वाभावादुदासीनमित्युक्तिरिति न विरोधः । तदुक्तम्—ऽअस्य द्वैतेन्द्रजालस्य यदुपादानकारणम् । अज्ञानं तदुपाश्रित्य ब्रह्म कारणमुच्यतेऽ इति । श्रुतिस्मृतयोऽप्यत्र सहस्रमुदाहार्याः ।  
+एवमसक्तोदासीनस्वभावमद्वितीयचिदानन्दैकघनमखिलभूतान्तरात्मभूतं मत्स्वरूपं न कोऽपि द्रष्टुं शक्तोतीति तत्सुलभोपायत्वेन सर्वलोकसंश्रयणीयत्वाय दिव्यमङ्गलविग्रहेण वसुदेवगृहेऽवतीर्णमपि मां न लोका जानन्तीत्यहो दौर्भाग्यमित्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+मयेति । मया सर्वतः दृश्यमात्रस्वरूपेण अध्यक्षेण अधिष्ठात्रा निमित्तेन प्रकृतिः मदीया माया त्रिगुणात्मिका सचराचरं चराचराभ्यां सहितं सचराचरं स्थावरजंगमं विश्वं सूयते जनयति । हे कौंतेय! हेतुना निमित्तेन अनेन अध्यक्षत्वेन जगत् स्थावरजंगमात्मकं विश्वं विपरिइति श्रीबालबोधिन्यां श्रीमद्गीतटीकायां नवमोऽध्यायः ।
 </details>

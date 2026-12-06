@@ -35,4 +35,30 @@ title = "24 यत्तु कामेप्सुना"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But an action that is done by a person seeking desire or possessed of conceit, and that with much trouble, is declared to be Rājasika.
+
+Rājasika action is being described; But an action etc. But an action that is done by a person seeking desire, craving fruit, or possessed of conceit, deep-rooted egotism of the kind, 'who else is such a Vedic scholar as myself?' and which, again, is done, with much trouble, with great strain, is declared to be Rājasika.
+</details>
+
+<details><summary>Ganguli</summary>
+
+But that action which is done by one seeking objects of desire, or by one filled with egoism, and which is attended with great trouble, is said to be of the quality of passion.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But the action which is performed desiring desires, or with self-conceit and with much effort, is declared to be Râjasika.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But that action that is done by one longing for
+
+desires, or again with egoism, or with much effort, that is declared to be passionate.(24)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But that action that is done by one longing for desires, or again with egoism, or with much effort, that is declared to be passionate. (24)
+
+**यत्** which; **तु** indeed **कामेप्सुना = कामस्य ईप्सुना** of desire, by desirer; **कर्म** action; **साहंकारेण = अहंकारः यस्य अस्ति तेन** egoism, whose, is by him; **वा** or; **पुनः** again; **क्रियते** is, done; **बहुलायासं = बहुलः आयासः यस्मिन् तत्** great, labor, in which, that; **तत्** that; **राजसं** râjasic; **उदाहृतं** is called.
 </details>

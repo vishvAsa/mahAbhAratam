@@ -77,6 +77,8 @@ They are multi-formed and multi-coloured like white, black etc. And they are of 
 <details><summary>Govindacharya</summary>
 
 - ‘Behold My forms Divine, Pārtha! by the hundred, and by the thousand, in every variety, in every color, and in every contour.’
+
+Gaze on My all-embracing (all-sustaining) Form, in hundred and in thousand phases. Divyāni=Divine=Immaterial transcendental colors: white, dark etc.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -203,4 +205,11 @@ manifestations those who desire different benefits can meditate upon the Lord ha
 
 colours and for that purpose also Bhagavan shows HIMSELF in such colours. The word आकृति  
 indicates specific forms of Bhagavan similar to सुर, नर, तिर्यक् etc.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “O PaarTha! (Arjuna, PruTha’s son - PruTha is original name of Kunthi), behold My Divine forms, that are Hundreds of Thousands, in many different forms, beyond-the-prakRuthi, all Divine, in different colours and shapes.
+
+(the Millions of forms of the Supreme Lord Sriman-Narayana could be in any of the five modes – Para, Vyuuha, Vibhava, Archa and Antharyaami and can also be in any number of all these Brahmaanda-s, with all Their sub- divisions in PrakRuthi, and beyond PrakRuthi in Sri-VaikunTam also, and in all the Millions of past Yuga-s).
 </details>

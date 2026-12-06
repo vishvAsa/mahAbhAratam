@@ -35,9 +35,28 @@ title = "15 आढ्योऽभिजनवानस्मि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 "I am rich and of noble birth; who else is equal to me? I will sacrifice, I will make gifts, I will rejoice" Thus deluded by ignorance,
+
+Further: I am rich etc. I am rich, endowed with wealth etc.; of noble birth, aristocratic; I will sacrifice, i.e., by performing sacrifices etc., also I shall attain a greater name than other sacrificers; I will make gifts to flatterers; I will rejoice, enjoy myself. Thus deluded, made to entertain false notions, by ignorance.
 </details>
 
 <details><summary>Telang</summary>
 
 I will sacrifice; I will make gifts; I will rejoice.'
+</details>
+
+<details><summary>Swarupananda</summary>
+
+"I am rich and well-born. Who else is equal to me? I will sacrifice, I will give, I will rejoice." Thus deluded by ignorance,
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+"I am wealthy, well-born; what other is there that is like unto me? I will sacrifice, I will give alms, I will rejoice." Thus deluded by unwisdom,(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+“I am wealthy, well-born; what other is there that is like unto me? I will sacrifice, I will give (alms), I will rejoice.” Thus deluded by unwisdom, (15)
+
+**आढ्यः** wealthy; **अभिजनवान्** well-born; **अस्मि** (I) am: **कः** who; **अन्यः** other; **अस्ति** is; **सदृशः** like; **मया** by me; **यक्ष्ये** (I) will sacrifice; **दास्यामि** (1) will give; **मोदिष्ये** (I) will rejoice; **इति** thus: **अज्ञानविमोहिताः = अज्ञानेन विमोहिताः** by unwisdom, deluded.
 </details>

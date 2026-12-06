@@ -35,9 +35,33 @@ title = "04 सर्वयोनिषु कौन्तेय"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Whatever forms, O son of Kunti, are born in different wombs, of them the great Nature is the womb, and I am the seed-giving father.
+
+It is not merely at the starting of creation that all beings are produced from Prakriti and Purusha presided over by Me, but it is the case always. This is being stated: Whatever forms, etc. Whatever forms, animate and inanimate, that are born in different wombs, human and so forth, of them the great Brahma, Nature is the womb, is the matrix, and I am the seed-giving, generating, father.
 </details>
 
 <details><summary>Telang</summary>
 
 Of the bodies, O son of Kuntî! which are born from all wombs, the (main) womb is the great Brahman, and I (am) the father, the giver of the seed.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Whatever (bodily) forms, O son of Kunti, are born in all wombs, of them Brahma is the mighty womb, (and) I the seed-imparting Sire.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Whatever forms are produced, O son of Kunti, in all the wombs, the great Prakriti is their womb, and I the seed-giving Father.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+In whatsoever wombs mortals are produced, O Kauntera, the great ETERNAL is their womb, I their generating father.(4)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+In whatsoever wombs mortals are produced. O Kaunteya, the ETERNAL is their mighty womb, I their generating father.(4)
+
+** सर्वयोनिषु=सर्वासु योनिसु** (in) all, in wombs; **कौंतेय** O Kaunteya; **मूर्तयः** forms; **संभवंति** are born; **याः** which; **तासां** of these; **ब्रह्म** Brahman; **महद्योनिः=महती योनिः** the great womb;**अहं I**; **बीजप्रदः=बीजं प्रददाति इति**, the seed, gives, thus; **पिता** father.
 </details>

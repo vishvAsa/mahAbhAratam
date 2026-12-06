@@ -69,7 +69,15 @@ title = "04 भूमिरापोऽनलो वायुः"
 
 <details><summary>Govindacharya</summary>
 
-'Earth, water, fire, air, and space, mind (manas), buddhi and egotism thus constitute My Nature, differentiated eightfold.'footnote{Cp. XIII-5, and XIV-3 (mahad-brahma).}
+'Earth, water, fire, air, and space, mind (manas), buddhi and egotism thus constitute My Nature, differentiated eightfold.'[^gov_v_7_4_1]
+
+[^gov_v_7_4_1]: Cp. XIII-5, and XIV-3 (mahad-brahma).
+
+Know that this primeval matter-stuff (mūla-prakṛiti—) is the basis (or matrix) of this infinite and marvellous Universe, ministering (to sentient creatures=souls) in a variety of ways, as objects of enjoyment, instruments (or organs) to enjoy with, and regions of enjoyment, and it is of Me. It is divisible into the (chief) eight categories of (1) earth (solids), (2) water (liquids), (3) fire (light and heat), (4) air (gases), (5), space (ether), with their distinguishing qualities, viz., odour (for[^gov_7_4_1] earth etc., respectively); (6) of mind (manas), with its train of senses, (7) of buddhi or mahat and (8) of egotism (ahaṅkāra).[^gov_7_4_2]
+
+[^gov_7_4_1]: Vide Bhāgavata, III-24-28: 'Bahu janma-vipakvena, 'samyag yoga-samādhinā, 'drashtum yatante yatayaḥ, 'sūny-āgāeshu yat padam.'
+
+[^gov_7_4_2]: For an explanation as to what these terms are intended to denote, vide Table at end of this Lecture, and explanations of the Table.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -212,4 +220,11 @@ Page 16 of 81
 the Lord and swami and everything belongs to HIM is clearly told as मदीया. Nothing can exist  
 
 independent of HIM and everything exists for HIS sake.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“My (Bhagavaan Sri-Krishna’s) PrakRuthi (material nature which is the cause of creation of all the Universes) is eight-fold – the Pancha-Bhuutha-s - Earth, Water, Fire, Air, Ether, and Mind (manas), and Intellect (BuDhdhi, the basic principle called Mahath) and the Ego-sense (Ahamkaara).
+
+(PrakRuthi is the Upaadhaana-KaaraNa - Material Cause of the Universe. The 5 gross elements, the 5 Thanmaathra-s, the 5 Jnaana-Indhriya-s, the 5 Karma-Indhriya-s, Mind, Intellect – also known as BuDhdhi or Mahath and the Ego-Sense, are the evolutes of this PrakRuthi. The Pancha-Bhuutha-s are the 5 Gross Elements – AakaaSa, Vaayu, Fire, Water and Earth and corresponding to these 5 Elements, there are 5 Thanmaathra-s – Sabdha, SparSa, Ruupa, Rasa and GanDha – sound, touch, form, taste and smell. The Thanmathra is a stage where a transition takes place – somewhat similar and very close to milk transforming into yogurt. All these constitute the Muula-PrakRuthi, a non-sentient, primordial matter. This Muula-PrakRuthi is of a Lower nature – Aparaa-PrakRuthi, compared to a Higher and a superior one called Paraa-PrakRuthi – the aggregate of all the sentient beings – the Souls. Bhagavaan Sri-Krishna is the IiSwara, the Supreme Lord of both Chethana-s and Achethana – Sentient and the non-sentient – Purusha and PrakRuthi. Hence all those striving to understand Bhagavaan Sri-Krishna should know the three things – Thathva-thraya – PrakRuthi, Purusha and IiSwara – non-sentient material nature, sentient Soul and The Supreme Lord Sriman-Naaraayana, the Master of the other two – Achethana and Chethana).
 </details>

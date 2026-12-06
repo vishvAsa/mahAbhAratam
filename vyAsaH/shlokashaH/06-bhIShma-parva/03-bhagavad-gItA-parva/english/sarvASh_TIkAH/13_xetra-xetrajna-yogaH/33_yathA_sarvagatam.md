@@ -34,10 +34,29 @@ title = "33 यथा सर्वगतम्"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-Even as the one sun illumines the whole world, even so, O descendant of Bharata, does the embodied soul illumine all bodies.
+Just as the all-pervading ether, being subtle, is not contaminated, so is the Self located in every body not contaminated.
+
+An example is being given: Just as etc. Just as the ether, which exists everywhere, even in mire etc., being subtle, being untouched, is not contaminated by mire etc., so is the Self, though abiding in every body, superior, mediocre or inferior, not contaminated, not connected with the merits or defects of the body.
 </details>
 
 <details><summary>Telang</summary>
 
 As by (reason of its) subtlety the all-pervading space is not tainted, so the self stationed in every body is not tainted.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+As the all-pervading Akâsha, because of its subtlety, is not tainted, so the Self existent in the body everywhere is not tainted.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+As the omnipresent ether is not affected, by reason of its subtlety, so seated everywhere in the body the SELF is not affected.(33)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+As the omnipresent ether is not affected, by reason of its subtlety, so seated every where in the body the SELF is not affected.(32)
+
+**यथा** as; **सर्वगतं** the omnipresent; **सौक्ष्म्यात्** from subtlety; **आकाशं** ether; **न** not; **उपलिप्यते** is affected; **सर्वत्र** everywhere; **अवस्थितः** seated; **देहे** in the body; **तथा**so; **आत्मा** the Self; **न** not; **उपलिप्यते** is affected.
 </details>

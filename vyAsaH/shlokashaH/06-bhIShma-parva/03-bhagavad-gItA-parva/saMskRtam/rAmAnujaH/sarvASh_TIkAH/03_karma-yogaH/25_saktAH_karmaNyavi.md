@@ -142,3 +142,10 @@ As they should practise Karma Yoga for the vision of the self in the same manner
 
 'Like the unwise, attached to works, act, Bhārata! (but) let the wise, in the interests of the world, also act, but unattached.'
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna) Just as the ignorant people (not having a good grasp of Jnaana-Yoga) attach themselves to the work (actually, the results of their work, Karma-Phalam), so also, the learned people (with a proper understanding of Jnaana-Yoga) should work without any attachment to the Karma-Phalam, and that too, only for the welfare of all the other people in the world (to be the role-models to the general public).
+
+(This is Bhagavaan Sri-Krishna’s instruction to all of us that even those people who are qualified to practice Jnaana-Yoga, should adopt only Karma-Yoga, for the welfare of the general public, to show them the right path, that leads them to Salvation through SaraNaagathi, without any limitations of family-of-birth, gender or our past mistakes).
+</details>

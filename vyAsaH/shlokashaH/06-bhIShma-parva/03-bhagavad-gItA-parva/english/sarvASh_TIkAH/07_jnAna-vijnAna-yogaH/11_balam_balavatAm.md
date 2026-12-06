@@ -35,6 +35,8 @@ title = "11 बलम् बलवताम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am the strength of the strong, free from passion and attachment, and, O best of the Bharatas (Arjuna), I am that passion in people which is unopposed to one's duty (Dharma).
+
+Further: I am, etc. Passion is an active (Rājasika) desire for things not attained. Attachment, on the other hand, is a passive (Tāmasika) colouring of the mind which is synonymous with thirst for more of a desired object even when it has been attained. I am the strength of the strong bereft of these two (viz., passion and attachment), i.e., I am that serene (Sāttvika) strength which enables one to perform one's duty. I am that passion which is unopposed to one's duty, which is helpful in merely having a son by one's wife.
 </details>
 
 <details><summary>Telang</summary>
@@ -42,4 +44,32 @@ I am the strength of the strong, free from passion and attachment, and, O best o
 I am also the strength, unaccompanied by fondness or desire, of the strong.
 
 And, O chief of the descendants of Bharata! I am love unopposed to piety among all beings. And all entities which are of the quality of goodness, and those which are of the quality of passion and of darkness, know that they are, indeed, all from me; I am not in them, but they are in me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(7.11–17)*
+
+I am also the strength of all that are endued with strength, (myself) freed from desire and thirst, and, O bull of Bharata's race, am the desire, consistent with duty, in all creatures. And all existences which are of the quality of goodness, and which are of the quality of passion and quality of darkness, know that they are, indeed, from me. I am, however, not in them, but they are in me. This entire universe, deluded by these three entities consisting of (these) three qualities knoweth not me that am beyond them and undecaying; since this illusion of mine, depending on the (three) qualities, is exceedingly marvellous and highly difficult of being transcended. They that resort to me alone cross this illusion. Doers of evil, ignorant men, the worst of their species, robbed of their knowledge by (my) illusion and wedded to the state of demons, do not resort to me. Four classes of doers of good deeds worship me, O Arjuna, viz., he that is distressed, that is possessed of knowledge, being always devoted and having his faith in only One, is superior to the rest, for unto the man of knowledge I am dear above everything, and he also is dear to me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of the strong, I am the strength devoid of desire and attachment. I am, O bull among the Bhâratas, desire in beings, unopposed to Dharma.
+
+> *Note:* Desire—Kâma: thirst for objects not present to the senses.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And I the strength of the strong, devoid of desire and passion. In beings I am desire not contrary to duty[^157]O Lord of the Bharatas. (11)
+
+[^157]: "Dharma"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And I the strength of the strong, devoid of desire and passion. In beings, I am desire not contrary to duty, O Lord of the Bharatas.(11)
+
+** बलं** strength; **बलवताम्** of the strong; **अस्मि** am (I); **कामरागविवर्जितम्=कामेन च रागेण च विवर्जितम्** by desire, and, by passion, and, abandoned; **धर्माविरुद्धः=धर्मेण अविरुद्धः** with (to) duty, not opposed; **भूतेषु** in beings; **कामः** desire; **अस्मि** am (I); **भरतर्षभ** O Lord of the Bharatas.
 </details>

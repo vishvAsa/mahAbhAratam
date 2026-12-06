@@ -140,6 +140,12 @@ title = "42 अथवा बहुनैतेन"
 Whatever being is glorious, prosperous, or strong, that know thou to be a manifestation of a part of My Splendour.
 
 But, of what avail to thee is this vast thing being known, O Arjuna? I stand sustaining this whole world by one part (of Myself).
+
+My: the Îsvara's.
+
+Of what avail to you can be this knowledge of vast but imperfect details? Listen, I will tell you completely of it. I stand sustaining firmly this whole world by one part, by one limb, by one foot; i.e., one part of Myself constitutes all beings. So says the chant:
+
+‘All beings form His foot.’—(Taittirîya Âraṇyaka, 3-12).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -190,4 +196,16 @@ But, of what avail to thee is this vast thing being known, O Arjuna? I stand sus
 एकादशेन पार्थाय विश्वरूपम् अदर्शयत् ॥  
 पूर्वाध्यायान्ते ‘विष्टभ्याहम् इदं कृत्स्नम्’ इत्यादिनोक्तं भागवतं सोपाधिक-भावं श्रुत्वा  
 ऽथ तत्-साक्षात्कर्तुमिच्छन् भगवन्तं प्रत्यर्जुन उवाच— मद्-अनुग्रहायेति चतुर्भिः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अथ वेति पक्षान्तरे । बहुना पृथक्पृथग्ज्ञातेन तव किं कार्यम् ? यस्मात् इदं सर्वं जगत् एकांशेन एकदेशमात्रेण विष्टभ्याधिष्ठाय व्याप्येति वा, अहमेव स्थितः । न मद्व्यतिरिक्तं किंचिदस्ति, ऽपादोऽस्य विश्वा भूतानिऽ इति श्रुतेः ।  
+इति श्रीमत्परमहंसपरिव्राजकाचार्यसार्वभौमश्रीमद्द्वैतविद्याप्रतिष्ठापनाभिनवशंकराचार्यसर्वतन्त्रस्वतन्त्रश्रीमद्रामब्रह्मानन्दतीर्थभगवत्पूज्यपादानां शिष्येण श्रीवेङ्कटनायेन कृते ब्रह्मानन्दगिर्याख्याने भगवद्गीताव्याख्याने दशमोऽध्यायः ॥ एवं दशमेऽध्याये भगवतो विभूतय उपदिष्टाः । एकादशे तदीयं विश्वरूपप्रदर्शनमनुवर्ण्यते । तत्र तावत् ऽअशोच्यानन्वशोचस्त्वंऽ इत्यादि ऽविष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्ऽ इत्यन्तं भगवदुपदेशमाकर्ण्य विगतमोहः स्वकीयं कृतार्थभावमावेदयन्नर्जुन उवाच—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+॥ इति श्रीमद्भगवद्गीतासूपनिषत्सु० विभूतियोगो नाम दशमोऽध्यायः ॥ च्छिन्नं त्वां कथं जानीयां इति आह । अहं सच्चिदानंदरूपः इदं दृष्टश्रुतं कृत्स्नं संपूर्ण जगत् चराचरं एकांशेन एकश्चासौ अंशश्च एकांशः तेन विष्टभ्य धृत्वा अथवा व्याप्य अवस्थितः परिपूर्णरूपेण स्थितः अस्मि । ऽपादोस्य विश्वाभूतानिऽ इति श्रुतेः ।  
+इंद्रियद्वारतश्चित्ते बहिर्धावति सत्यपि । ईशदृष्टिविधानाय विभूतीर्दशमेऽब्रवीत् ।
 </details>

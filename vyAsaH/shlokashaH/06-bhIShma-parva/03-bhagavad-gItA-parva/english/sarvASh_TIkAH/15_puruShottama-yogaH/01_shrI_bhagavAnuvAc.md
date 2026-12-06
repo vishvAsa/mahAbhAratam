@@ -35,9 +35,52 @@ title = "01 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said : They speak of the immutable Ashvattha tree with its root above and branches below, whose leaves are the Vedas; he who knows it is a knower of the Vedas.
+
+Without dispassion there can be neither devotion nor knowledge. Therefore the Lord teaches clearly in the fifteenth chapter knowledge together with dispassion.
+
+At the end of the last chapter it has been stated in the (two) verses beginning with, "And he who serves Me through the unswerving Yoga of devotion" (XIV. 26), that one who worships the Lord with unflinching devotion, attains oneness with Brahman by knowledge obtained through His grace. But as it is not possible for one bereft of dispassion to attain either unflinching devotion or knowledge, the Blessed Lord, in order to expound knowledge together with dispassion, first described the nature of this mundane existence through the metaphor of a tree and said in a verse and a half beginning with: They speak etc. With its root above, whose root (source), the supreme Person, superior to things perishable and the imperishable soul, is beyond. Below: By this are meant entities that come into existence later than the Ishvara (the Lord) and have for their limiting adjuncts the effects, i.e., Hiranyagarbha and other beings. These are branches as it were (of this tree). Being perishable, there is no surety that it will last till the morrow, and hence they speak of it as the Ashvattha[^sr1]. They also speak of it as immutable, because it is everlasting as a continuous stream (though ever changing). The Sruti also says: "This is the ancient Ashvattha tree whose root is above and branches (spread) below" etc. (Kath. 6. 1). Whose leaves are the Vedas, i.e., by propounding what is good and bad, the Vedas establish that the mundane tree gives shelter to all beings through the fruit of their work, which can be compared to the shade of leaves; hence the Vedas are the leaves as it were of this tree. He who knows the Ashvattha tree of this kind is a knower of teachings of the Vedas. The source of the mundane tree is the Lord (Ishvara) Nārāyana. Brahmā and others, who are parts of Him, stand for the branches. That mundane tree is perishable, and yet eternal like an ever-flowing stream. It becomes the resort of people through actions prescribed by the Vedas. This much is the purport of the Vedas, and therefore a man of knowledge is praised as the knower of the Vedas.
+
+[^sr1]: 'Svas'—to-morrow. That which lasts till to-morrow is 'Shvattha'. So Ashvattha means that which will not last till to-morrow, i.e., perishable.
 </details>
 
 <details><summary>Telang</summary>
 
 The Deity said: They say the inexhaustible Asvattha has (its) roots above, (its) branches below; the Khandas are its leaves. He who knows it knows the Vedas.
+</details>
+
+<details><summary>Ganguli</summary>
+
+"The Holy One said, 'They say that the Aswattha, having its roots above and branches below, is eternal, its leaves are the Chhandas. He who knoweth it, knoweth the Vedas.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: They speak of an eternal Ashvattha rooted above and branching below, whose leaves are the Vedas; he who knows it, is a Veda-knower.
+
+> *Note:* Ashvattha: literally, that which does not endure till to-morrow: the Samsâra, the ever-changing, phenomenal world.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Krishna. Men call the Aswattha,- the Banyan-tree,-  
+Which hath its boughs beneath, its roots above,-  
+The ever-holy tree. Yea! for its leaves  
+Are green and waving hymns which whisper Truth!  
+Who knows the Aswattha, knows Veds, and all.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+With roots above, branches below, the Asvattha is said to be indestructible; the leaves of it are hymns; he who knoweth it is a Vedaknower.(1)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+With roots above, branches below, the Ashvattha is said to be indestructible; the leaves of it are hymns; he who knoweth it is a Veda-knower. (1)
+
+**ऊर्ध्वमूलम् = ऊर्ध्वं मूलं यस्य तम्** above, the root, whose, it; **अधः शाखं = अधः शाखाः यस्य तम्** below, branches, whose, it; **अश्वत्थं** the ashvattha; **प्राहुः** (they) call; **अव्ययम्** indestructible; **छंदांसि** hymns; **यस्य** of which; **पर्णानि** the leaves ; **यः** who; **तम‌्** that; **वेद** knows; **सः** he; **वेदवित्** Veda-knower.
 </details>

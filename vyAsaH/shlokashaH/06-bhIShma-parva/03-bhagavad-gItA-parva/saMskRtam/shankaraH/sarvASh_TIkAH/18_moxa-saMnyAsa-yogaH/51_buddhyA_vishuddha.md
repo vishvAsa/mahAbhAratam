@@ -125,6 +125,62 @@ Therefore,
 <details><summary>Mahadeva Sastri</summary>
 
 Endued with a pure reason, controlling the self with firmness, abandoning sound and other objects, and laying aside love and hatred ;
+
+What the attainment of Brahman—referred to in the words "how he reaches Brahman," is, the Lord proceeds to specify in the words "that supreme consummation of knowledge." Consummation (nishthá) means perfection, the final or highest stage.
+
+[^ms_18_51_1](Question) :—Consummation of what?
+
+[^ms_18_51_1]: The following discussion in the form of questions and answers is intended to show that the consummation of knowledge is a well-defined end as spoken of here. It is the consummation of Brahma-jnâna (knowledge of Brahman). Brahma-jnâna is not different from Self-knowledge, and the nature of the Self is defined here in ii. 20 and in the Upanishads; and it can also be ascertained by reasoning upon scriptural texts, which describe him as "devoid of attachment and immutable".—A.
+
+(Answer) :—Of Brahma-jñâna or knowledge of Brahman.
+
+(Question) :— Of what nature is the consummation of Brahma-jñána?
+
+(Answer) :— Of the same nature as Átmajñána or Self-knowledge.
+
+(Question) :— Of what nature is the Self-knowledge?
+
+(Answer) :— Of the same nature as the Self.
+
+(Question) :— Of what nature is the Self?
+
+(Answer) :— Of the nature described by the Lord and in the passages of the Upanishads, and (ascertainable) by nyáya or reasoning (upon the scriptural texts).
+
+(Objection) :— Knowledge or cognition (jñâna) is of the form of its object. But it is nowhere admitted that the Self is an object of cognition or has a form.
+
+(Answer):— The Self has a form, as taught in the scriptural passages, ‘In colour like the sun’ (Sve. Up. 3-8); ‘Luminous in form’ (Chhâ. Up. 3-14-2); ‘Self-luminous’ (Bṛi. Up. 4-3-9).
+
+(Objection):— No; those passages are intended to remove the idea that the Self is of the nature of darkness (Tamas).—When the Self is said to be neither of the form of a substance nor of an attribute, it would follow that the Self is of the nature of darkness: and the preventing of this idea is the aim of the descriptions such as ‘In colour like the sun.’ Form is specifically denied, the Self being described as ‘formless’ (Kaṭha-Up. 3-15). Neither is the Self an object of cognition, as taught in passages like the following: “His form stands not in (our) ken, nor can any one see Him with the eye” (Sve. Up. 4-20); “Without sound and touch” (Kaṭha-Up. 3-15). Wherefore it is wrong to speak of a cognition of the form of the Self.
+
+Such being the case, how can there be a cognition of the Self? Indeed, all cognition, whatever be its object, is of the form of that object. And it has been said that the Self is formless. If both the Self and the cognition thereof be formless, how is the constant meditation of Self-knowledge or the consummation thereof to be attained?
+
+(Answer):— Do not think so; for, it can be shown that the Self is extremely pure, extremely clear, and extremely subtle. And Buddhi (reason) being as pure, etc., as the Self, it can put on the semblance of that aspect of the Self which is manifested as consciousness. Manas puts on a semblance of Buddhi, the sense-organs put on a semblance of Manas, and the physical body again puts on a semblance of the sense-organs. Wherefore common people look upon the mere physical body as the Self. And the Lokáyatikas (materialists) who argue that consciousness is a property of the physical body declare that the Purusha or Soul is identical with the physical body endued with consciousness. Similarly, others argue that consciousness is a property of the senses; others again argue that consciousness is a property of Buddhi. There are a few who hold that there is something within even beyond the Buddhi, viz., the Avyakta (the Unmanifested) also called the Avyákrita (the Undifferentiated), in the form of Avidyâ; and they say that the Avyàkrita is the Self.[^ms_18_51_2] Everywhere, from Buddhi down to the physical body, the cause of illusory identification of each with the Self is its wearing a semblance of the consciousness of the Self; and it is therefore unnecessary to impart directly a knowledge of the Self.—What then is necessary?—What is necessary is the mere elimination of the not-Self associated with the Self,—names, forms and the like; but it is unnecessary to try and teach what the consciousness of the Self is like, inasmuch as it is invariably comprehended in association with all objects of perception which are set up by avidyá. Accordingly, the Vijñánavàdins, the Buddhistic Idealists, hold that there is nothing real except ideas, and that these ideas require no external evidence(to prove their existence), inasmuch as it is admitted that they are self-cognized. Therefore we have only to eliminate what is falsely ascribed to Brahman by avidyâ; we have to make no more effort to acquire a knowledge of Brahman as He is quite self-evident. Though thus quite self-evident, easily knowable, quite near, and forming the very Self, Brahman appears—to the unenlightened, to those whose reason (Buddhi) is carried away by the differentiated phenomena of names and forms created by avidyâ—as unknown, difficult to know, very remote, as though He were a separate thing. But to those whose reason (Buddhi) has turned away from external phenomena, who have secured the grace of the Guru and attained the serenity of the self (manas), there is nothing, nothing else so blissful, so well-known, so easily knowable, and quite so near as Brahman. Accordingly, the knowledge of Brahman is said to be immediately comprehended and unopposed to dharma. (ix. 2.)
+
+[^ms_18_51_2]: Those who study and contemplate upon the Cause of the universe regard the Antaryâmin, the Avyàkṛita endued with cousciousness as the Self.—A.
+
+Some conceited philosophers hold that reason (Buddhi) cannot grasp the Self, as He is formless, and that therefore the Devotion of Right Knowledge is impossible of attainment.
+
+True, it is unattainable to those who have not been properly initiated into the traditional knowledge by the Gurus (the Great Ones), who have not learned and studied the (teachings of the) Vedànta, whose intellect is quite engrossed in the external objects of senses, and who have not been trained in the right sources of knowledge. But, for those who are differently situated, (i. e., who have been duly initiated, etc.,), it is quite impossible to believe in the reality of the dual—the perceiver and the perceived—of our external perception, because they perceive no reality other than the consciousness of the Self. And we have shewn in the preceding sections that this—not the reverse—is the truth, and the Lord also has declared the same in ii.
+
+69. Wherefore it is only a cessation of the perception of the differentiated forms of the external world that can lead to a firm grasp of the real nature of the Self. For, the Self is not a thing unknown to anybody at any time, is not a thing to be reached or got rid of or acquired. If the Self be quite unknown, all undertakings intended for the benefit of oneself would have no meaning. It is not, indeed, possible to imagine that they are for the benefit of the physical body or the like which has no consciousness; nor is it possible to imagine that pleasure is for pleasure's sake and pain is for pain's sake. It is, moreover, the Self-knowledge which is the aim of all endeavour.[^ms_18_51_3] Wherefore, just as there is no need for an external evidence by which to know one's own body, so there is no need for an external evidence by which to know the Self who is even nearer than the body. Thus it is clear that, to those who can discriminate, the Âtma-jñâna-nishthâ (devotion to Self knowledge) is easy of attainment.
+
+[^ms_18_51_3]: All action enjoined in the sruti is intended only as a means to Self-knowledge. Vide, Vedânta-Sûtras III. iv 26-27—A.
+
+Those also who hold that cognition (jñâna) is formless and is not known by immediate perception must admit that, since an object of knowledge is apprehended through cognition, cognition is quite as immediately known as pleasure or the like.
+
+Moreover, it cannot be maintained that cognition is a thing which one seeks to know.—If cognition were unknown, it would be a thing which has to be sought after just as an object of cognition is sought after. Just as, for example, a man seeks to reach by cognition the cognisable object such as a pot, so also would he have to seek to reach cognition by means of another cognition. But the fact is otherwise. Wherefore cognition is self-revealed, and therefore, also, is the cogniser self-revealed.
+
+Therefore it is not for the knowledge (of Brahman or the Self) that any effort[^ms_18_51_4] is needed ; it is needed only to prevent us from regarding the not-Self as the Self. Therefore, Devotion to Knowledge (jñāna-nishṭhā) is easily attainable.
+
+[^ms_18_51_4]: With a view to bring into existence something that does not already exist by means of an act enjoined in the Śruti. —A.
+
+How is this consummation of knowledge[^ms_18_51_5] to be attained? Listen :
+
+[^ms_18_51_5]: A continuous current of the knowledge of Brahman ; the reason merging in Brahman through the elimination of all alien attributes ascribed to Him.—A.
+
+Pure : free from illusion (mâyâ), from doubt and misconception. Reason (buddhi) : the determining faculty. The Self : the aggregate of the body and the senses. Abandoning &c. : (as we should understand from the context) all superfluous luxuries, all objects except those only which are necessary for the bare maintenance of the body, and
+
+Then,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -159,4 +215,10 @@ Endued with a pure reason, controlling the self with firmness, abandoning sound 
 तत्रापि राग-द्वेषौ व्युदस्य च परित्यज्य  
 ब्रह्म-भूयाय कल्पत इत्य्-उत्तरेणान्वयः ।  
 ततः किमित्यत आह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+आह । बुद्ध्या इति । हे कौंतेय ! मुमुक्षुः इति शेषः । मोक्तुमिच्छतीति मुमुक्षुः विशुद्धया पूर्वं स्वधर्मानुष्ठानेन रागादिमलरहितया बुद्ध्या निश्चयात्मिकया युक्तः सन् चेत्यपरं धृत्या आत्मावष्टंभेन आत्मानं स्थूलं शरीरं नियम्य नियुज्य चेत्यपरं शब्दादीन् शब्दः आदिर्येषां ते शब्दादयः तान् शब्दादीन् विषयान् विषिंचंति निबध्नंति ते विषयाः तान् विषयान् त्यक्त्वा त्वंपदं शोधयित्वा चेत्यपरं रागद्वेषौ रागः विषयप्रीतिः च द्वेषः अमर्षः रागद्वेषौ अंतःकरणवृत्तिविशेषौ व्युदस्य निरस्य ब्रह्मभूयाय ब्रह्मभावाय कल्पते योग्यो भवति इति तृतीयश्लोकस्य चरमपादेन संबंधः ।  
+एवं च स्थूलसूक्ष्मधर्मपरित्यागेन त्वंपदशोधने कृते सति लक्ष्यं अधिकृत्य वर्तमानेन कथं भाव्यं इत्यपेक्षायां आह । विविक्तेति । कथंभूतः मुमुक्षुः । विविक्तसेवी विविक्तं पवित्रं परमात्मस्वरूपं सेवितुं शीलं यस्य सः विविक्तसेवी अत एव लघ्वाशी लघु स्वल्पं यथेष्टं विना भिक्षान्नमात्रं अशितुं भक्षितुं शीलं स्वभावः यस्य सः लघ्वाशी अत एव यतवाक्कायमानसः वाक् वाणी च कायः देहः च मानसं . अंतःकरणं वाक्कायमानांसि यतानि नियमितानि वाक्कायमानांसि यस्य सः यतवाक्कायमानसः अत एव नित्यं सर्वदा ध्यानयोगपरः ध्यानं दृश्यतिरस्कारः अनुभवप्रत्ययः च योगः जीवब्रह्मणोः ऐक्यं ध्यानयोगौ ध्यानयोगावेव परः पुरुषार्थो यस्य सः ध्यानयोगपरः । पुनः कथंभूतः मुमुक्षुः । नित्यं निरंतरं वैराग्यं विगतः
 </details>

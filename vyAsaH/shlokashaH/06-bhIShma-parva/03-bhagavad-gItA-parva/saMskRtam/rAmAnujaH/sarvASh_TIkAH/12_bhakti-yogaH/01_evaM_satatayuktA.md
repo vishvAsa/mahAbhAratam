@@ -156,6 +156,44 @@ Sri Krsna clearly states later on, 'O Arjuna, I become before long their redeeme
 <details><summary>Govindacharya</summary>
 
 'Of those who thus—Thy bhaktas—ever devout, worship Thee, and of those who betake to the Imperishable-Immanifest, which are the better informed of yoga?
+
+Thus closes the Eleventh Discourse, Named, Viṣvarūpa-Sandarṣana—Yoga, Or The Book of Kosmic Vision, With Śrī Rāmānuja's Commentary thereon, Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Theosophy of the Upanishads, Or the Chants of Śrī Bhagavān, The Bhagavad Gītā.
+
+(1) ‘That God-love ‘xpedient is; (2) the-means to do it; (3) Akshara-path for God-unfit; (4) its, requisite; (5) Bhakta is God-beloved,— Proclaims Book Twelve aloud. Ṣrī Yogi Pārthasārathi Aiyaṅgār.
+
+ARJUNA desired to see the unrestricted Sovereign Power of Parabrahma—The Blessed Lord Nārāyaṇa, —the Object of Worship to all treaders of the Path of Bhakti. And This Power (or Universal Dominion) was made manifest to him by the Blessed Lord of Will Resolute, —the Lord of the Divine Attributes,—countless and exalted, —of mercy, bounty, affability etc., of which He is the Ocean.
+
+Also it was shown that one-pointed and profound Bhakti alone was the Means by which to know and see and gain the Lord in His real nature.
+
+Next, in this Lecture (XII), the following points will be considered:
+
+(1). The superiority of the Mode of Bhakti, involving God-meditation, over Soul-meditation (leading to Soul-realization only) in order to accomplish one's hoped-for ambition (i. e., any of the Four Purushārthas),[^gov_12_1_1]—(superiority) in point of early fulfilments (of hopes), and in point of felicity of performance.
+
+[^gov_12_1_1]: Purushārthas are the Four Ambitions of man: (1) Dharma (meritorious works), subdivided into Vedic Sacrifice (ishta), and public works of charity such as tank-constructing (pūrta) etc. (2) Artha (wealth), or the Ved-appointed means of achieving 'works' on the one hand and enjoyment (kāma=3) on the other. (3) Kāma (enjoyment), or the tasting of pleasures, be they of this world or other material worlds such as svarga. (4) Moksha (Deliverance or Salvation) is either Kaivalya or soul-enjoyment (=the Goal of Self-seekers), or Brahmānubhava or God-enjoyment (the Goal of God-seekers).
+
+2. The method of practising it (Gī: xii-2)
+
+3. The Akshara-Path (Gī: xii-3-4-5) for him who is inept[^gov_12_1_2] for Bhakti and its requisites.
+
+[^gov_12_1_2]: The ineptitude comes from the absence of love in devotion. This is explained in the commentary to stanza 12 ff.
+
+The superiority of God-Love (Bhakti-Path) consists in the superiority of the Object of that Love, viz., God Himself. This superiority was briefly indicated in the Stanza: 'More even than the Yogīs and of all, is he said to be the most superior, who, in faith and with his inmost heart (manas) plunged in Me, worships Me.' (Gī: VI-47).[^gov_12_1_3]
+
+[^gov_12_1_3]: See Foot note under this stanza where it was stated that it was the index stanza to the Middle Division of Gīta (VI-XII).
+
+Queries Arjuna:
+
+Satata-yuktāḥ = ever devout (or ever intent in thought for union with Thee): are those of the character pourtrayed in the Stanza: 'Doing work for Me' etc., (Gī: XI-55). 'Tvām upāsate = Worship Thee = Worship Thee, the Lord, deeming Thee as the very Fulfilment of their sublimest ambition;—Thee the Perfect,—the Sovereign of all Kosmic glories,—the Possessor of such countless and exalted characteristics as (Divine) Beauty, Affability, etc., and Omniscience, Infallible Will etc—; these are Thy Lovers.
+
+The other worshippers are the worshippers of The Imperishable-Immanifest (Aksharam-avyaktam), those who contemplate on the nature of pratyagātma (= jīvātma = Individual soul).
+
+Pratyag-ātma is aksharam = imperishable; and avyaktam = indiscernible, inasmuch as ātma is that which is not an object of perception or manifest to any of the senses, the eye etc.
+
+Of these two classes, which are the better yoga-informed (yoga-vit-tamāḥ)?, meaning, who would reach their respective goals sooner?.
+
+'Ere long, Pārtha! I become' etc. (Gī: XII-7), is the Stanza further on, in which it will be made clear that the 'better-versed of yoga' is with reference to the rapid reaching of the (God-)Goal.
+
+Rejoined the Blessed Lord thus:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -793,4 +831,12 @@ superior in all ways – the object of meditation itself is superior and one att
 additional notes For Yogavittamaah… Advaitis – The question raised here is whether saguna upasane is superior or nirguna upasane? Shankara says without sagunopasane one cannot do nirgunopasane at all. Nirgunopasane is better they say.
 
 Madhva – avyaktam etc is lakshmi upasane. Question here is whether bhagavadupasane is superior or lakshmi upasane.  No where in gita so far there is any mention of lakshmi and hence it cannot be justified.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna said: “Those devotees, who are always desiring to be united with You (Bhagvaan Sri-Krishna) and meditate on You, and those who meditate on the Imperishable (akshara, the individual Self) and Unmanifest (whose nature can not be grasped by our external sense organs) – which of these two have a greater knowledge of the Yoga (will attain their goal soon)?”
+
+श्री-भगवान् उवाच ।  
+मय्य् आवेश्य मनो ये मां – नित्य-युक्ता उपासते ।
 </details>

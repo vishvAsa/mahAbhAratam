@@ -35,9 +35,36 @@ title = "35 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said: Undoubtedly, O mighty-armed one (Arjuna), the mind is restless and hard to control; yet by practice and dispassion, O son of Kunti, it is controlled.
+
+Accepting what has been said about the restlessness etc., the Blessed Lord said regarding the means of controlling the mind: Undoubtedly etc. Your statement that owing to restlessness etc., it is impossible to control the mind, is quite true. Yet by practice, by repetition of the mental states in the form of the Self to the exclusion of sense-objects and by dispassion for the latter, it is controlled, restrained. Being free from the obstacles, stupor and distractions, through constant practice and dispassion respectively, the mind, with the modifications at rest, remains absorbed in the supreme Self (Paramātman). This is the idea. As it is said in the Yoga Scriptures: "The resting of the mind in the form of Brahman, free from all modifications, is what this called the Asamprajnāta (Nirvikalpa) Sāmādhi."
 </details>
 
 <details><summary>Telang</summary>
 
 Still, O son of Kuntî! it may be restrained by constant practice and by indifference (to worldly objects).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: Without doubt, O mighty-armed, the mind is restless, and difficult to control; but through practice and renunciation, O son of Kunti, it may be governed.
+
+> *Note:* Cf. Patanjali I. 12.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+Without doubt, O mighty-armed, the mind\*[^146] is hard to curb and restless; but it may be curbed by constant practice and by dispassion.(35)
+
+[^146]: " Manah."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+Without doubt, O mighty-armed, the mind is hard to curb and restless; but it may be curbed by constant practice and by dispassion.(35)
+
+**असंशयं** doubtless; **महाबाहो**Ogreat-armed; **मनः** the mind; **दुर्निग्रहं** hard to grip; **चलम्** moring; **अभ्यासेन** by practice; **तु** indeed; **कौंतेय** O Kannteya; **वैराग्येण** by dispassion; **च** and; **गृह्यते** is held.
 </details>

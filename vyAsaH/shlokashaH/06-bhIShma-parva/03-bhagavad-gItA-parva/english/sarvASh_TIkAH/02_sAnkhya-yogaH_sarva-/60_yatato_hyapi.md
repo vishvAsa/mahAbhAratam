@@ -35,9 +35,28 @@ title = "60 यततो ह्यपि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The turbulent senses, O son of Kunti, forcibly lead astray the mind of even the struggling wise person.
+
+Since without the control of the senses it is not possible to attain the state of steadiness in wisdom, therefore during the period of spiritual practice (Sādhanā) one should struggle hard for this end. This is being stated in the two verses beginning with: The turbulent etc. The senses forcibly, violently, lead astray the mind of even the wise or discriminative person who is struggling, making an effort, for Liberation, for the senses are turbulent, distracting.
 </details>
 
 <details><summary>Telang</summary>
 
 The boisterous senses, O son of Kuntî! carry away by force the mind even of a wise man, who exerts himself (for final emancipation).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The turbulent senses, O son of Kunti, do violently snatch away the mind of even a wise man, striving after perfection.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+O son of Kuntî, the excited senses of even awise man, though he be striving, impetuouslycarry away his mind[^61].(60)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+O son of Kuntî, the excited senses of even a wise man, though he be striving, impetuously carry away his mind. (60)
+
+** यततः** of the endeavouring; **हि** indeed; **अपि** even; **कौंतेय** O Kaunteya; **पुरुषस्य** of man; **विपश्चितः** (of the) wise; **इंद्रियाणि** the senses; **प्रमाथीनि** (the) uptearing; **हरंति**carry away; **प्रसभं** impetuously; **मनः** the mind.
 </details>

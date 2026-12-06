@@ -637,3 +637,10 @@ In all प्रकरणs which talk of creation and pralaya, it is to be under
 
 Page 38 of 57 [[P39]] Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”Those who are familiar with the day and night of Brahma (the four-faced Creator) understand that a Thousand Mahaa-Yugas is his day time and equally good another Thousand Mahaa-Yugas, is his (4-faced Brahma’s) night time.
+
+(Kali-Yuga, Dhwaapara-Yuga, Thretha-Yuga and Sathya-Yuga are the four Yugas that constitute a set of four-Yugas, known as One Maha-Yuga. Sathya-Yuga is also known as KRutha-Yuga. The Duration of the four Yugaas, in terms of human years is: Kali-Yuga 432,000 years, Dhwapara-Yuga 864,000 years, Thretha-Yuga 1,296,000 years and Sathya-Yuga is 1,728,000 years. So one Maha-Yuga (the sum of these four Yugas) is 4,320,000 years. One Thousand such Maha-Yugas, which is 4,320,000,000 years is the day-time of Brahma and equally good 4,320,000,000 years is the night time of Brahma. One day of Brahma is 8,640,000,000 or 8.64 Billion years. One year of Brahma will be 360 such days, equal to 3,110.4 Billion Years. Each Brahma will live for 100 such years, i.e., 311,040 Billion Years or 311.04 Trillion human Years on the planet Earth).
+</details>

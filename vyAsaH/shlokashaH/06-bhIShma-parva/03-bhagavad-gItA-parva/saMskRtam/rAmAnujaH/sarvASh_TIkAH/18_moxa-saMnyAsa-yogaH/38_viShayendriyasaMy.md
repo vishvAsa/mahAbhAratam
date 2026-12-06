@@ -51,6 +51,8 @@ but 'at the end,' i.e., when satiation or further incapacity to enjoy due to ove
 <details><summary>Govindacharya</summary>
 
 'That is declared Rājasa-Happiness, which by contact of sense with object, is at first as nectar, but venom in the end.'
+
+What, when enjoying objects by means of the senses, seems as nectar, but which in the end,—when no more relish or hunger remains for obtaining such sense-gratification, when it is realized too as a premium paid for infernum—, is felt as if a potion were taken of poison, that is said to be Rājasa-Happiness.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -197,4 +199,11 @@ can be neglected because it causes great grief afterwards is explained as नि
 विषम् इव.  
 
 Page 79 of 83
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That pleasure (sukham) is Raajasik, which is like celestial nectar in the beginning, due to the senses getting all the gratification with those sense-objects, but will become poison at the end (because of the incapacity for any further enjoyment, due to over-indulgence in the beginning, and these enjoyments will lead to all the pain to be experienced in Naraka - hell).
+
+(forbidden pleasures enjoyed here ends up in horrible sufferings in Hell)
 </details>

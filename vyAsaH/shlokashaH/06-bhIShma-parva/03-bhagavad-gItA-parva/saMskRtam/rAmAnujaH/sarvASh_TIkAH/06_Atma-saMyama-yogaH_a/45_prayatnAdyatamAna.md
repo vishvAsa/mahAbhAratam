@@ -48,7 +48,15 @@ Sri Krsna now speaks of the superiority of the Yogin above all others because of
 
 <details><summary>Govindacharya</summary>
 
-'The sedulously exerting yogī becomes assoiled of sin; and obtaining perfection after many births,footnote{Cp. Bh.-Gīta. VII-3, and VII-19.} thence passes on to the Supreme State.
+'The sedulously exerting yogī becomes assoiled of sin; and obtaining perfection after many births,[^gov_v_6_45_1] thence passes on to the Supreme State.
+
+[^gov_v_6_45_1]: Cp. Bh.-Gīta. VII-3, and VII-19.
+
+Such is the greatness or virtue of this Yoga that merit goes on accumulating as man passes through many an incarnation, and purifying him by disengaging him from all defilement.
+
+Thus does he become more and more competent for prosecuting Yoga. And, by force of strenuous effort, despite (failures or breaks), he surely makes his way to the Supreme Goal.
+
+The superiority, above all others, of that yogī, who has chosen the Highest of human Ambitions (ātma-realisation) is now stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -127,4 +135,9 @@ so on is meant by प्रयत्नात् यतमान:. Or, प्र
 चलितोऽपि पुनः परां गति याति एव – Here परां गतिम् may mean Yoga itself or what is attained through  
 
 Yoga which is self realization.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Because the Yogi is striving sincerely to attain perfection, he / she will be purged of all sins, and will become a perfect Yogi after going through many births and will reach the Supreme state (will attain Salvation – Sri-VaikunTa-praapthi, with no more rebirths).
 </details>

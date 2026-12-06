@@ -242,4 +242,11 @@ Such a devotee of mine, i.e., who works in this manner as a Karma Yogin, is dear
 <details><summary>Govindacharya</summary>
 
 'Whoso is non-hater of any being, benign and clement, exempt from selfishness and self-love, unaffected by pain and pleasure, patient;
+
+The qualifications required for such a disinterested worker are now enumerated:
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”That devotee who never hates any being, who is friendly with everyone, who has compassion for all, who is free from the egoistic feelings of I and MINE (not identifying the body as the Self), who treats pain and pleasure as the same and who is forgiving and enduring (is a true devotee, who is very dear to Bhagavaan Sri-Krishna. Some such exemplary devotees are Prahlaadha, Ambariisha, Annamaacharya, Meera-Bai etc..,).
 </details>

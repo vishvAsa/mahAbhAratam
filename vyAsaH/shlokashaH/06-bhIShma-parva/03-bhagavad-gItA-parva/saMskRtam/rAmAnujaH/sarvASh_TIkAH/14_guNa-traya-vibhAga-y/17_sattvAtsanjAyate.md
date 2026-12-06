@@ -49,6 +49,12 @@ From Tamas similarly develops 'negligence' leading to evil deeds; and from this,
 <details><summary>Govindacharya</summary>
 
 'From Satvam springs forth wisdom; from Rajas avidity itself; inattention and infatuation come from Tamas, as well as unwisdom.'
+
+When thus Satvam goes on more and more increasing, wisdom, or more and more direct enlightenment (or verification) of ātma-nature is produced.
+
+Similarly, as Rajas goes on more and more increasing, more and more avidity or appetite is produced for Svarga and similar fruits.
+
+Similarly, Tamas increasing, produces inattention, meaning a proclivity for wickedness etc. Hence arises infatuation, or a distorted understanding. From this more and more Tamas is begotten. Thence unwisdom or nullification of wisdom or intelligence ensues.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -220,4 +226,11 @@ from that delusion or wrong knowledge, from that further increase in tamas and a
 happens.
 
 In the previous sloka it was told that from the quality of satva the excess impurities of mind will be removed and their mind will become pure. It was also told that from the quality of rajas which has increased grief arises and from the quality of tamas which has increased ignorance arises. When these conditions happen, what important things happen due to them is told here. In the mind which is pure, knowledge of discrimination arises and the leads to the realization of the knowledge of the Self. From the quality of rajas, desire in the experience of wordly and heavenly pleasures arises. When the quality of tamas increases, engagement in wrong activities happens and that leads to wrong knowledge and finally lack of knowledge.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“From Saththva arises Knowledge, and greed only arises from Rajas. Negligence and delusion, which are just ignorance, arise from Thamas.
+
+(Saththva-Guna leads to Knowledge in the form of Self-Realization and God-Realization. Rajo-GuNa leads to intense desire to do desire-motivated-works and to be in Heaven and enjoy the purely temporary Svarga-Bhoga-s. Ignorance - Ajnaana is the absence of any kind of Knowledge that certainly leads to birth as animals and plants).
 </details>

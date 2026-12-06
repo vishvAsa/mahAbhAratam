@@ -37,9 +37,34 @@ nonperformance of the bounden duties causes demerit. The performance of the obli
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Perform the prescribed duties; for action is superior to inaction; moreover, if you are inactive, even the maintenance of your body will be impossible.
+
+Since it is so, therefore, perform etc. Perform the prescribed duties, i.e., the regular rites, like Sandhyā[^sr1], and meditation. For as compared with inaction, abstention from work, action is superior, higher. Otherwise, if you are inactive, give up all work, even the maintenance of your body will be impossible.
+
+[^sr1]: Morning, noon and evening prayers of a Brahmana.
 </details>
 
 <details><summary>Telang</summary>
 
 Do you perform prescribed action, for action is better than inaction, and the support of your body, too, cannot be accomplished with inaction.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Do thou perform obligatory action; for action is superior to inaction, and even the bare maintenance of thy body would not be possible if thou art inactive.
+
+> *Note:* See comment on V. 13.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Perform thou right[^84] action, for, action is rior to inaction, and, inactive, even the maintenance of thy body would not be possible.(8)
+
+[^84]: "Regulated, prescribed as a duty; or, regularly."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Perform thou right action, for action is superior to inaction, and, inactive, even the maintenance of thy would not be possible. body(8)
+
+**नियतं** prescribed; **कुरु** do; **कर्म** action ; **त्वं** thou; **कर्म** action : **ज्यायः** better; **हि** indeed; **अकर्मणः** than inaction; **शरीरयात्रा** = **शरीरस्थ यात्रा** of the body, pilgrimage ; **आप** even ; **च** and ; **ते** thy : **न** not ; **प्रसिद्ध्येत्** may succeed; **अकर्मणः** from (by) inaction.
 </details>

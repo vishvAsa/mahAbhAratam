@@ -178,4 +178,25 @@ Hence, just as lancing and such other operations of a surgeon are for curing a p
 <details><summary>Govindacharya</summary>
 
 ‘Also, the considerations of what is one’s own duty do not warrant thy grief, for nothing is more meritorious for a Kshatriya than a virtuous war.’
+
+This impending war, moreover, involving as it does much sacrifice of life, falls, like the Agnīshomīyam, within the sphere of one’s own legitimate duties. On merely such considerations even, thou canst have no cause for regret. Quite lawfully and righteously, has the war ensued, than which therefore no work more meritorious for a Kshatriya exists. This is what will be found stated further on viz:—
+
+In the Vedic sacrifices such as Agniṣhomīyaṃ[^gov_2_31_1], really no cruelty is inflicted on the animal that is enjoined to be sacrificed therein. For the immolation of the goat is, on the one hand, attended by the loss of its present inferior body, and on the other, the gain of an excellent body with Svarga in addition. So says the Śruti:—
+
+[^gov_2_31_1]: A Vedic Sacrifice performed in the name of Agni and Soma. The fruit to accrue to the performer is Svarga. Agniṣhomīya is the same as Jyotishṭhoma, and is described in the 4th to 8th Adhyāyās, Śukla Yajurveda and the seventh Ashtaka of Kṛiṣhṇa Yajurveda, and the Tāṇḍya-brāhmaṇa of the Sāma-veda.
+
+‘Therefore dost thou (addressing the goat) never die, nor art thou destroyed. By an excellent road shalt thou reach the Devas. Let the shining (or vivifying) Deva grant thee That, where neither the virtuous nor the wicked go.’
+
+That the killed in war obtain illustrious bodies and win other rewards, has in this work itself been declared:—
+
+‘As casting off worn out garments, man puts on other new ones’ &c’ (Bh: Gī:ii-22).
+
+The animal sacrifice is thus a beneficent measure, similar to that of a physician applying his healing art to his patient.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Also, considering your own duty as a Kshathriya (the warrior class), it does not go well to have this kind of hesitation to fight. For a Kshathriya, there is no greater Dharma (most appropriate thing to do) than to fight for a scripturally justified cause.
+
+(Dharma can be very subtle. One example is: ParaSu-Raama insisted that His student Bhiishma have to fight with Him if he is not willing to marry the helpless girl Amba, rejected by her man - Saalva. But Bhiishma felt that after taking a terrible oath that he will never marry, it is improper for him to marry Amba. He preferred to fight with his own teacher ParaSu-Raama, as ordered by his own teacher and as he had no other option. During that fight, Bhishma will hurt ParaSu-Raama with his sharp arrows during the day. But as a sishya, he will nurse the teacher’s wounds in the night, and the next morning, he will continue the fight with his teacher. Such is the nature of Dharma, as ordained in our scriptures, and very difficult for the ordinary people to comprehend and adopt, especially in the present Kali-Yuga, the most sinful age).
 </details>

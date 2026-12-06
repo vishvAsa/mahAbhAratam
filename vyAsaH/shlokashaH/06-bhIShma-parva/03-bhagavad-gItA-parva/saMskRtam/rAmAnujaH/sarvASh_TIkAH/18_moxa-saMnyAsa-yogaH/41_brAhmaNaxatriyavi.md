@@ -114,4 +114,25 @@ The duties and works assigned to them according to the Gunas constituting their 
 <details><summary>Govindacharya</summary>
 
 ‘The duties, O Foe-harasser! of Brāhmaṇas, Kshatriyas, Vaiṣyas and Sūdras, are assigned according to the qualities born of (their) nature.’
+
+And now, that complexion of work—as the Guṇas modify, so as to fit itself to the several spheres of life in which the natures and occupations of Brāhmaṇas etc., find expression—will be illustrated, in order to show that all work performed as means to Moksha is of the nature of worship to Paramapurusha, and to show that when work is performed in this view the fruition thereof becomes Himself the Goal:
+
+Svabhāva = nature = own or inherent nature, of Brāhmaṇas, etc. This nature means the past Karma that has been the cause of determining the several births as Brāhmaṇa etc. The Guṇas, viz: Satvam etc., are born of this.
+
+Of the Brāhmaṇa, the quality dominating is Satvam which supresses the qualities of Rajas and Tamas.
+
+Of the Kshatriya, the quality dominating is Rajas, by suppressing the qualities of Satvam and Tamas.
+
+Of the Vaiṣya, the quality slightly dominating is Tamas, by overpowering the qualities of Satvam and Rajas.
+
+But of the Ṣūdra, the quality strongly regnant is Tamas, by eclipsing the qualities of Satvam and Rajas.
+
+Duties, varying according to the qualities born of the natures of Brāhmaṇas etc., are assigned by the Ṣāstras; i.e., the Ṣāstras define that such are the qualities possessed by the Brāhmaṇas etc., such the duties proper to their station, and such their occupations etc.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Paranthapa! (Arjuna, who is terror to his enemies) The duties (actions to be performed - functions) of the four classes of people - BraahmaNa, Kshathriya, VaiSya and Suudhra, are very clearly classified, according to their GuNa-s (Saththva, Rajas and Thamas), born of their inherent nature (from Vaasana-s of past Millions of births).
+
+(All the individual Souls have to experience the previous Janmas’ Karma-Phalam and the appropriate births can be as Sura, Nara, Thiryak and SThaavara – gods, humans, animals and plants. Among the Humans, their birth in different families as BraahmaNa, Kshathriya, VaiSya and Suudhra is to discharge their respective duties, based on their inherent nature and the three GuNas – Saththva, Rajas and Thamas. Based on our Puurva-Aachaarya’s teachings, only that person is a BraahmaNa in whom Saththva Guna is dominant by suppressing Rajas and Thamas. In Kshathriya, Rajas is dominant, suppressing Saththva and Thamas. In VaiSya, Thamas is dominant suppressing Saththva and Rajas and rendering service is the duty of a Suudhra, who works for an earning, as wages. But, when it comes to attaining Salvation, everyone has an equal opportunity to do SaraNaagathi and attain Sri-VaikunTam after this life).
 </details>

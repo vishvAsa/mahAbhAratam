@@ -131,6 +131,12 @@ It is stated that one attains to the likeness of the Lord after perceiving the s
 <details><summary>Govindacharya</summary>
 
 'When the Seer cognizes no agent other than the qualities and knows what is beyond the qualities, then doth he reach to My state.'
+
+Thus by eating food of Satva-description, and performing works without regard to fruit but solely intended as worship to the Blessed Lord, the Rajas and Tamas qualities must be completely suppressed; and one should become thoroughly established in the pure Satva-quality.—When this Seer (conversant with the ways of the qualities) perceives that thus there is no actor or agent beyond the qualities themselves, in other words that the qualities themselves are the actors according to their respective natures; when the Seer also perceives that there is ātma, the actionless,-beyond the qualities, he reaches My state, or state like unto Mine.
+
+The purport is that ātma per se is perfectly pure, that agency in performing various acts comes to it derived or as a result of the union with the qualities as may be predetermined by the past Karmas; that ātma by itself is no actor, and is essentially of the nature of infinitely expanding intelligence. When ātma-nature is thus realized, then is reached a state equal to My State.
+
+It is stated that after cognizing the actionless nature of ātma, which is beyond or other than, the action-full qualities, the state of the Blessed Lord is gained. What is this state like is now described:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -519,4 +525,11 @@ Page 38 of 53
 वरूपैक्य is not meant here. So मद्भावम् is to be taken as साम्य – similarity. By this the word परम्  
 
 does not denote Paramatman is clear.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That sentient being (Chethana) who is able to see that it is the GuNa-s that are the agents of all actions, and that the Self is different from the GuNa-s, will transcend the GuNa-s, and will certainly attain My state (will get Salvation and attain Sri-VaikunTam).
+
+(Such people will ever remain in Pure-Saththva state – SuDhdha-Saththva, which is way beyond the three GuNa-s, and will totally conquer the Rajasic and Thamasic states. To accomplish that state, they ONLY accept Saththvic Food, and, that too offered to Bhagavaan Sri-Krishna and His other forms like Sri-Raama, Sri-Nara-Simha etc.., and only as His blessing – Prasaadh. Just as a good person does prohibited actions due to association with bad people, the Soul which is Pure, engages in evil actions due to the association with PrakRuthi, consisting of the three GuNa-s. They realize that the Guna-s are the agents of all actions and that the Self is pure, of infinite Knowledge, and they attain Bhagavaan Sri-Krishna’s state i.e., the Liberated state. The Liberated-Self – Muktha-Aathma, has a lot of similarities with Bhagavaan Sri-Krishna, in some specific aspects like Jnaanam, Aanandham etc.., ).
 </details>

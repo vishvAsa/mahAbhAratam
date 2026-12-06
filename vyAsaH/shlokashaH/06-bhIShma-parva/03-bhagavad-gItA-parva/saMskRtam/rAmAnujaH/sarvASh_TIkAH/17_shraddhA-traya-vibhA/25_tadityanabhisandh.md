@@ -121,6 +121,10 @@ In order to show how the term Sat is connected with these, Sri Krsna shows the e
 <details><summary>Govindacharya</summary>
 
 'With TAT, are acts of Yajña Tapas, and of Gift, performed by Moksha-aspirants, wishing not for fruit.'
+
+Whatever acts, Veda-learning, Yajña, Tapas and Gifts are done by the Moksha-aspiring Three Castes, they are designated by the word TAT, since they are means to attain Brahm,—TAT signifying Brahm. That TAT signifies Brahm is evident from such authority as:
+
+Hence the connection of the symbol TAT, has been shown by showing that it signifies the Moksha-leading acts, Veda-learning, Yajña etc. Its connection with the Three Castes also is shown, because of their following them.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -420,4 +424,11 @@ not explained – this is answered in bhashya as त्रैवर्णिक�
 In the sloka, क्रियन्ते मोक्षकाङ्क्षिभिः – indicates that it is परम्परया अन्वय. Those desiring moksha will  
 
 need to pronounce tat for all karmas etc. and successively it would lead to moksha. Performing karmas like this will cause manas shuddhi, then self realization (that one is shesha to Paramatman) and then bhakti will arise leading to bhaktiyoga and finally lead to moksha.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those who are not interested in any of the rewards for their works – those who do nishkaama-karma, and who are only interested in Liberation (from the endless and repeated cycles of Births-&-Deaths), will perform the various acts of Vedhic sacrifices - Yajna-s, gifts to charity – dhaana and Meditations - thapasya, after chanting THATH.
+
+(THATH Sabdham denotes the Supreme Lord Sriman-Narayana – the Para-Brahma, given in Mahaa-Bhaaratha-13-254-91, in the Vishnu-Sahasra-naama-sthothram: sa: va: ka: kim yath THATH padham-anuththamam …).
 </details>

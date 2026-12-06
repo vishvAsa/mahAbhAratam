@@ -787,3 +787,10 @@ even if many things are told in the Vedas, a person should select those for his 
 which are मोक्षसाधनव्य  
 तिरिक्त for a मुमुक्षु), is the bhaava.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Vedha-s deal with the three GuNa-s (Sathva, Rajas and Thamo guNa-s) and Arjuna, try to be free of the three GuNa-s and the pair of Rajas and Thamas. Abide in Pure Sathva- GuNa, and never care about acquiring things and protecting what is acquired, and be established firmly in the Self (and Supreme-Self to attain Sri-VaikunTam).
+
+(The first half of the Vedha-s – Puurva-miimaamsa or Karma-Kaanda, deals with only desire-motivated ritualistic Yajna-s, that only lead to rebirths. The second-half of the Vedha-s – Uththara-miimaamsa or Jnaana-kaanda or Upanishath-s, deal with the only subject of attaining Salvation. Yoga is obtaining what has not been obtained so far, like Moksha and Kshema is protecting / preserving the things that are already acquired. Once Moksha is attained, Kshema is not returning to this material world, that is full of misery and temporary – dhu:kha-aalayam, aSaasvatham).
+</details>

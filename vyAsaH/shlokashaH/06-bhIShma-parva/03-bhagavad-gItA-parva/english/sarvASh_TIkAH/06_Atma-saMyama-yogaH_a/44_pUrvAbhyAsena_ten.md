@@ -35,9 +35,32 @@ title = "44 पूर्वाभ्यासेन तेनैव"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 By that very previous practice he is irresistibly carried away. Even a mere inquirer after Yoga transcends the Vedas.
+
+The reason (for the statement made) is given: By that etc. By that very practice of his previous body he is irresistibly carried away; that is, even though he be unwilling through some obstacle, he is forced to devotee himself to Brahman, being turned away from sense-objects. Thus struggling under the momentum of his former practice, he gradually attains Liberation.—This meaning is made explicit fortiori in the latter half of this verse and the next one: Even a mere etc. Even a mere inquirer into the nature of Yoga, not one who has attained it—even such a novice in Yoga, though fallen from it owing to sin, transcends the Vedas, the results of ritualistic work prescribed by the Vedas, that is to say, attains greater results than those and is liberated.
 </details>
 
 <details><summary>Telang</summary>
 
 For even though reluctant, he is led away by the self-same former practice, and although he only wishes to learn devotion, he rises above the (fruits of action laid down in the) divine word.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+By that previous practice alone, he is borne on in spite of himself. Even the enquirer after Yoga rises superior to the performer of Vedic actions.
+
+> *Note:* Borne on in spite of himself: carried to the goal of the course which he marked out for himself in his last incarnation, by the force of his former Samskâras, though he might be unconscious of them—or even unwilling to pursue it, owing to the interference of some untoward Karma.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+By that former practice he is irresistibly swept away. Only wishing to know yoga, even the seeker after yoga goeth beyond the Brâhmic world ;\*[^148] (44)
+
+[^148]: "* The Vedas."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+By that former practice he is irresistibly swept away. Only wishing to know yoga, even the seeker after yoga goeth beyond the Brâhmic word.(44)
+
+** पूर्वाभ्यासेन=पूर्वेण अभ्यासेन** by former (by) practice; **तेन** (by) that; **एव** even; **ह्रियते** is swept away; **हि** indeed; **अवशः** helpless; **अपि** also; **सः** he; **जिज्ञासुः** wishing to know; **अपि** also; **योगस्य**of yoga; **शब्दब्रह्म** sound Brahman; **अति वर्तते**goes beyond.
 </details>

@@ -212,7 +212,9 @@ One does not become happy on the attainment of the desirable, nor does he become
 
 <details><summary>Mahadeva Sastri</summary>
 
-Unflinching devotion to Me in Yoga of non-separation, resort to solitary places, distaste for the society of men;
+Unattachment, absence of affection for son, wife, home and the like, and constant equanimity on the attainment of the desirable and the undesirable;
+
+Unattachment: absence of liking for things which may form objects of attachment. Affection is an intense form of attachment and consists in complete identification with another, as in the case of a man who feels happy or miserable when another is happy or miserable and who feels himself alive or dead when another is alive or dead. The like: others who are very dear, other dependants. Unattachment and absence of affection are termed knowledge because they lead to knowledge. Constant equanimity consists is not being delighted on attaining the desirable, and in not chafing on attaining the undesirable. This equanimity also is (conducive to) knowledge.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -229,4 +231,21 @@ Unflinching devotion to Me in Yoga of non-separation, resort to solitary places,
 इष्टं सुख-मनिष्टं दुःखम् ।  
 तदुपपत्तिषु हर्ष-विषाद-राहित्यं ज्ञानसाधनमित्याह—समचित्तत्वमिति ।  
 उक्तेभ्यो ज्ञानस्यान्तरङ्गसाधनमाह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+पुत्रादिष्वसक्तिः प्रीतित्यागः । तेष्वनभिष्वङ्गः पुत्रादीनां सुखे दुःखे चाहमेव सुखी दुःखीत्यध्यासाभावः । इष्टानिष्टयोरुपपत्तिषु प्रातिषु नित्यं सर्वदा समचित्तत्वं हर्षविषादशून्यत्वम् ।  
+किं च,
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+क्रियाणां मनोधीनत्वात् । मनसि निरुद्धे सति तत्स्थैर्य इति भावः । अस्मिन् श्लोके नव ज्ञानसाधनानि उक्तानि ।  
+असक्तिरिति । किंच पुत्रदारगृहादिषु पुत्राश्च दाराः स्त्रियश्च गृहाश्च पुत्रदारगृहाः पुत्रदारगृहाः आदयो येषां धनादीनां ते पुत्रदारगृहादयः तेषु असक्तिः न सक्तिः असक्तिः प्रीतित्यागः एकं ज्ञानसाधनम् । तथा पुत्रादिषु अनभिष्वंगः अभिष्वंगो नाम तेषां पुत्रादीनां सुखे जाते सति अहमेव सुखी इति अध्यासातिरेकः न भवतीति अनभिष्वंगः द्वितीयम् । इष्टानिष्टोपपत्तिषु सत्सु इष्टं अनुकूलं च अनिष्टं प्रतिकूलं इष्टानिष्टे इष्टानिष्टयोः उपपत्तयः प्राप्तयः इष्टानिष्टोपपत्तयः तासु इष्टानिष्टोपपत्तिषु नित्यं सर्वदा समचित्तत्वं समे ब्रह्मणि चित्तं अंतःकरणं यस्य सः समचित्तः समचित्तस्य भावः समचित्तत्वं तृतीयम् । अस्मिन् श्लोके त्रीणि ज्ञानसाधनानि ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+असक्तिः सङ्गाभावः । अनभिष्वङ्गोऽभिष्वङ्गोऽन्यस्मिन्नहम्बुद्धिः ।
 </details>

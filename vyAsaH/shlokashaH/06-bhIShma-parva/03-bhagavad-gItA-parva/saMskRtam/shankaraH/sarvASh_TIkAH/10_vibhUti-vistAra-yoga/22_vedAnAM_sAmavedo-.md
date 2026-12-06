@@ -118,6 +118,10 @@ And I am the cetana, intelligence \[It is the medium for the manifestation of Co
 <details><summary>Mahadeva Sastri</summary>
 
 Of the Vedas I am the Sâma-Veda, I am Vâsava of the Gods, and of the senses I am the mind, I am the intelligence in living beings.
+
+Gods: such as the Rudras and the Âdityas. Vâsava: i.e., Indra. Of the eleven senses I am the mind. Chetana, sentiency or intelligence, is that state of[^ms_10_22_1] the intellect (buddhi) which manifests itself in the aggregate of the body and the senses.
+
+[^ms_10_22_1]: It exhibits itself in the aggregate body, pervading it throughout till death, and forming the medium for the manifestation of the Spirit or Consciousness (Chaitanya.), — (A.)
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -146,4 +150,9 @@ Of the Vedas I am the Sâma-Veda, I am Vâsava of the Gods, and of the senses I 
 मनआदि-सर्वेन्द्रियाणां चेतयति प्रकाशयतीति चेतना बुद्धिर् अहम् अस्मि ।  
 भूतानां चेतनेत्यादिषु संबन्धषष्ठी ।  
 शंकर-वित्तेशपावकमेर् अवो मद्-विभूतित्वेनोपास्या इत्याह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अपि च अहम् -वेदानाम् ऋग्यजुःसामाऽऽथर्वणानां मन्त्रब्राह्मणसमुदायानां मध्ये अहं सामवेदोऽस्मि । तत्र ऽअग्निमीले पुरोहितम्ऽ इत्यादि ऋग्वेदः । ऽइषेत्वोर्जेत्वाऽ इत्यादिर्यजुर्वेदः । ऽअग्न आयाहि वीतयेऽ इत्यादिः सामवेदः । ऽशं नो देवीरभीष्टयेऽ इत्यादिश्थर्ववेदः । तत्र भगवान् सामवेदत्वेन ध्यातव्यः । ऽगानेन रमणीयत्वात्सामवेदस्यऽ इति नीलकण्ठः । ऽगानमाधुर्येण अतिरमणीयः सामवेदो भगवान् इति मधुसूदनसरस्वती । देवानां रुद्रादित्यादीनां मध्ये वासव इन्द्रोऽस्मि । इन्द्रियाणां एकादशानां मनश्चक्षुःश्रोत्रनासिकात्वग्रसनापायूपस्थहस्तपादवानां मध्ये अहं मनः संकल्पविकल्पात्मकम् अन्तःकरणम् अस्मि । (तथा) भूतानां प्राणिनां संबन्धिनी, चेतना कार्यकारणसंघाते जीवा-
 </details>

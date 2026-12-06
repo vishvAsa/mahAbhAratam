@@ -69,7 +69,27 @@ title = "12 ये चैव"
 
 <details><summary>Govindacharya</summary>
 
-‘Those things that are sātvikafootnote{Read Lect: XIV for a discourse on this subject. Sātvika things are those in which goodness and all benificent qualities are predominant. Rājasa are those in which passion, self-love and other self-seeking qualities are predominant. Tāmasa are those in which badness and all maleficent qualities are predominant. See note 1-p. 67.}, and those, rājasafootnote{Read Lect: XIV for a discourse on this subject. Sātvika things are those in which goodness and all benificent qualities are predominant. Rājasa are those in which passion, self-love and other self-seeking qualities are predominant. Tāmasa are those in which badness and all maleficent qualities are predominant. See note 1-p. 67.} and tāmasa,footnote{Read Lect: XIV for a discourse on this subject. Sātvika things are those in which goodness and all benificent qualities are predominant. Rājasa are those in which passion, self-love and other self-seeking qualities are predominant. Tāmasa are those in which badness and all maleficent qualities are predominant. See note 1-p. 67.} know, they all deduce from Me alone. But I (am) not in them; in Me are they.’
+‘Those things that are sātvika[^gov_v_7_12_1], and those, rājasa[^gov_v_7_12_2] and tāmasa,[^gov_v_7_12_3] know, they all deduce from Me alone. But I (am) not in them; in Me are they.’
+
+[^gov_v_7_12_1]: Read Lect: XIV for a discourse on this subject. Sātvika things are those in which goodness and all benificent qualities are predominant. Rājasa are those in which passion, self-love and other self-seeking qualities are predominant. Tāmasa are those in which badness and all maleficent qualities are predominant. See note 1-p. 67.
+
+[^gov_v_7_12_2]: Read Lect: XIV for a discourse on this subject. Sātvika things are those in which goodness and all benificent qualities are predominant. Rājasa are those in which passion, self-love and other self-seeking qualities are predominant. Tāmasa are those in which badness and all maleficent qualities are predominant. See note 1-p. 67.
+
+[^gov_v_7_12_3]: Read Lect: XIV for a discourse on this subject. Sātvika things are those in which goodness and all benificent qualities are predominant. Rājasa are those in which passion, self-love and other self-seeking qualities are predominant. Tāmasa are those in which badness and all maleficent qualities are predominant. See note 1-p. 67.
+
+Whatever things are in the Universe, severally of satva[^gov_7_12_1],-rajas,[^gov_7_12_2]-and tamas[^gov_7_12_3]-charecteristics, which combine and form into bodies and senses, and objects serving for enjoyment, know, they all are emanted from Me alone. Constituting My body as they do, they ever abide in Me[^gov_7_12_4].
+
+[^gov_7_12_1]: Read Lect: XIV for a discourse on this subject. Sātvika things are those in which goodness and all benificent qualities are predominant. Rājasa are those in which passion, self-love and other self-seeking qualities are predominant. Tāmasa are those in which badness and all maleficent qualities are predominant. See note 1-p. 67.
+
+[^gov_7_12_2]: Read Lect: XIV for a discourse on this subject. Sātvika things are those in which goodness and all benificent qualities are predominant. Rājasa are those in which passion, self-love and other self-seeking qualities are predominant. Tāmasa are those in which badness and all maleficent qualities are predominant. See note 1-p. 67.
+
+[^gov_7_12_3]: Read Lect: XIV for a discourse on this subject. Sātvika things are those in which goodness and all benificent qualities are predominant. Rājasa are those in which passion, self-love and other self-seeking qualities are predominant. Tāmasa are those in which badness and all maleficent qualities are predominant. See note 1-p. 67.
+
+[^gov_7_12_4]: Cp : ‘ṭasmin lokās-ṣritās sarve tadunātyeti kaṣchana’. Kaṭh: Up°, II-5-8.
+
+‘I am not in them,’ however. In the case of others, ātma is seen to depend on the body, deriving profit from such body, though it is true that without ātma, no body can as such keep together. But in My case, I am never dependent on body; never is there any purpose served Me by the things (in which I dwell). That I so order things, has no other purpose save that it is My will and pleasure; in other words, it is My sport (līlā).[^gov_7_12_5]
+
+[^gov_7_12_5]: Vide Br: sutrā II-1-33 (lokavat tu līlā-kaivalyam). Heraclitus said ‘To make worlds is Jove's pastime. Plato said: ‘Man is but the play thing of God.’
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -323,4 +343,11 @@ Page 32 of 81
 [[P33]] is his अधीन and HE is not under the control of anything else. This aspect is made clear here by  
 
 Bhashyakarar.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Know that all the three GuNa-s – Sathva, Rajas and Thamas, have originated from Me only (Bhagavaan Sri-Krishna is the creator of all of them) and I support all these three GuNa-s as they abide in Me and I do not depend on these GuNa-s for my existence).
+
+(All the entities, with Saththva, Rajas and Thamo guNa-s, have their origin in Bhagavaan Sri-Krishna and they abide in Him, as they form the Body of the Supreme Lord Sriman-Narayana. He is not in them means that He is not depending on them for His existence at any point of time, in the past, at present or in the future. The Creation, Maintenance and Destruction etc…, are a Divine-Play – sport – liila for Bhagavaan Sri-Krishna, who is the Supreme Lord Sriman-Narayana. It is only to give the baDhdha-Jiivaathma-s – the Souls that are bound by their Karma-s, an opportunity to attain Salvation, Bhagavaan Sri-Krishna is indulging in His sport of creating these Universes. Unfortunately, the bound Souls are failing repeatedly to attain Salvation everytime we take birth and are forced to go on taking birth-after-birth in an endless manner).
 </details>

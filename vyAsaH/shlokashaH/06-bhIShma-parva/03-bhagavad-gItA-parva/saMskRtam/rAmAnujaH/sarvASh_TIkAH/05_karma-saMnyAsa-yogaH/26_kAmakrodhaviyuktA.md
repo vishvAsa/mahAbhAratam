@@ -111,6 +111,10 @@ Sri Krsna concludes the examination of Karma Yoga already stated, as reaching th
 <details><summary>Govindacharya</summary>
 
 'Brahma-nirvāṇa is everywhere for them who, are weaned from lust and wrath; who are perseverers (yatayaḥ); who have restrained the mind; who have mastered the mind.'
+
+To them, the yatayaḥ, or plodders (on the Spiritual Path), who are exempt from greed and hate, who have controlled the mind, and who have subdued the mind, brahma-nirvāṇa (or ātma-bliss) is everywhere, i.e., bliss lies in their hand. (means: at hand and not far away).
+
+The subject of karma-yoga having for its aim, yoga (meditation = dhyāna) is now brought to a close:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -232,4 +236,9 @@ taught here. It has to be started immediately – इह चेदवेदी�
 (केनोपनिषत्), उत्तिष्ठत जाग्रत प्राप्य वरान् निबोधत (कठ) । etc.  
 
 The fact that the fruits are available here itself and soon is told to make one get interested in putting it to practice.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“To those Sages who are free from all desires and anger, who are self-disciplined (exerting themselves in the strict practice of spiritual-discipline) and whose thoughts are under control, and who conquered their minds, the bliss of experiencing the Supreme-Brahman is very close (just at hands-reach, at the end of this life).
 </details>

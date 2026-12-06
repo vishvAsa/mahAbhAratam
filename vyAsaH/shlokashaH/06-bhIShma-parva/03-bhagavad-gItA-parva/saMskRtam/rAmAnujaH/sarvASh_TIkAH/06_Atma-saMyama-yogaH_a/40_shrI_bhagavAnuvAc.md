@@ -66,7 +66,19 @@ Sri Krsna explains how this is so:
 
 <details><summary>Govindacharya</summary>
 
-'Neither here nor in the next (world), Pārtha! is there destruction for him. Verily none, Beloved! who is a doer of good work, goeth the evil way.'footnote{Cp. Bh: Gīta, II-40: n-ch-ābhikrama-nāsoऽsti. &c,'}
+'Neither here nor in the next (world), Pārtha! is there destruction for him. Verily none, Beloved! who is a doer of good work, goeth the evil way.'[^gov_v_6_40_1]
+
+[^gov_v_6_40_1]: Cp. Bh: Gīta, II-40: n-ch-ābhikrama-nāsoऽsti. &c,'
+
+Neither here (in the present life) nor there (in the life to come) is there loss for him, who, in all earnestness engages in yoga, but who may fall away therefrom.
+
+Destruction means deprivation or forfeiture of the material enjoyment of svarga, on the one hand, and spiritual (Brahma-)enjoyments on the other hand, either of which he could have aspired for.
+
+Destruction means the intervention of undesirable obstacles, in the shape of evils.
+
+But, when one has performed even a little of the yoga of this super-excellent character (described already), he will not indeed find himself at a loss, neither in the past, nor the present, nor the future.
+
+How can it be so? Answer:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -197,4 +209,11 @@ who has accumulated unlimited virtues for a long time and that shows there is no
 The word दुर्गति indicates नरक or hell or just undesirable things. There is also no valid proof to  
 
 say that one who has ventured on the path of Yoga will attain a state of distress at any time.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavan Sri-Krishna said: “O PaarTha (Arjuna, PruTha’s son)! Anyone who strayed away from Yoga will not be destroyed either in this world or in the other (next) worlds. Because, anyone who practiced the Yoga that is so very auspicious, will never come to a tragic end (like going to hell or to another unpleasant end of having an inferior birth).
+
+(The attainment of undesirable results – like - Prathyavaaya, is not applicable for those who practiced Yoga, even if they were not successful in attaining the Parama-Padham - Liberation at the end of this life. The practitioners of Karma-Yoga will never come to a disastrous end, either in this world or in the other worlds, but will get a better birth).
 </details>

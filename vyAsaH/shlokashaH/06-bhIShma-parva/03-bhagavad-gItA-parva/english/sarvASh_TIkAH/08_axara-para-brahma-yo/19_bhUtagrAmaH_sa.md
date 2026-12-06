@@ -2,6 +2,11 @@
 title = "19 भूतग्रामः स"
 +++
 
+<details><summary>आदिदेवानन्दः</summary>
+
+8.19 The same multitude of beings comes forth again and again irresistibly, and is dissolved at the coming of the night. And again it comes forth at the coming of the day.
+</details>
+
 <details><summary>गम्भीरानन्दः</summary>
 
 8.19 O son of Prtha, after being born again and again, that very multitude of beings disappears in spite of itself at the approach of night. It comes to life at the approach of day.
@@ -32,6 +37,8 @@ title = "19 भूतग्रामः स"
 That very multitude of beings, being born again and again, is absorbed at the approach of night, O Pārtha, and at the approach of day is born again in spite of itself.
 
 of day, is absorbed again and again at the approach of night, and is born again at the approach of day in spite of itself, being subject to its past actions (Karma), etc.
+
+Refuting the possibility therein of the destruction of what is done and the enjoyment of the result of what is not done, an unbroken succession of creation and dissolution is being shown in order to infuse a spirit of dispassion: That very etc. That very multitude or group of beings, moving and stationary creatures, which existed before, and none other, being born again and again at the approach
 </details>
 
 <details><summary>Telang</summary>
@@ -39,4 +46,30 @@ of day, is absorbed again and again at the approach of night, and is born again 
 This same assemblage of entities, being produced again and again, dissolves on the advent of night, and, O son of Prithâ!
 
 issues forth on the advent of day, without a will of its own.
+</details>
+
+<details><summary>Ganguli</summary>
+
+That same assemblage of creatures, springing forth again and again, dissolveth on the advent of night, and springeth forth (again), O son of Pritha, when day cometh, constrained (by the force of action, etc.).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The very same multitude of beings (that existed in the preceding day of Brahmâ), being born again and again, merge, in spite of themselves, O son of Prithâ, (into the unmanifested), at the approach of night, and re-manifest at the approach of day.
+
+> *Note:* Being born... themselves: They repeatedly come forth and dissolve, being forced by the effects of their own Karma.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+This multitude of beings, going forth repeated-ly, is dissolved at the coming of night: by ordination, O Pârtha, it streams forth at the coming of day.(19)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+This multitude of beings, going forth repeatedly, is dissolved at the coming of night; by ordination, O Pârtha, it streams forth at the coming of day.(19)
+
+**भूतग्रामः=भूतानाम् ग्रामः** of beings, the aggregate; **सः** that; even; **अयं** this; **भूत्वा** having been; **भूत्वा** having been;
+
+**प्रलीयंते** dissolves; **रात्र्यागमे** in the coming of night; **अवशः** the coming helpless; पार्थ O Pârtha; **प्रभवति** flows forth; **अहरागमे** in the coming of day.
 </details>

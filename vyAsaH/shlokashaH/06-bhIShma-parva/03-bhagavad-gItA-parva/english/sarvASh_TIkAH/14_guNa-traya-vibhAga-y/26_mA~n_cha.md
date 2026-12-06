@@ -35,9 +35,38 @@ title = "26 माञ् च"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who serves Me alone through the unswerving Yoga of devotion, transcends these Gunas and becomes fit for the state of Brahman.
+
+Now the question, "How does he trescend the Gunas?" is being answered: He who etc. The word cha (and) is for the sake of emphasis. He who serves Me alone, the supreme Lord. Nārāyaṇa, through the unswerving, exclusive, Yoga of devotion, transcends, rises well above, the Gunas and becomes fit for, worthy of, the state of Brahman, Liberation.
 </details>
 
 <details><summary>Telang</summary>
 
 And he who worships me with an unswerving devotion, transcends these qualities, and becomes fit for (entrance into) the essence of the Brahman.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And he who serves Me with an unswerving devotion, he, going beyond the Gunas, is fitted for becoming Brahman.
+
+> *Note:* This answers Arjuna's third question.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+And such-  
+With single, fervent faith adoring Me,  
+Passing beyond the Qualities, conforms  
+To Brahma, and attains Me!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And he who serveth Me exclusively by the Yoga of devotion, he, crossing beyond the qualities,[^289]he is fit to become the ETERNAL (26)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And he who serveth Me exclusively by the yoga of devotion, he, crossing beyond the qualities, he is fit to become the ETERNAL.(26)
+
+**मां** me; **च** and; **यः** who; **अव्यभिचारेण** without-straying; **भक्तियोगेन = भत्त्याः योगेन** of devotion, by the yoga; **सेवते** serves; **सः** he; **गुणान्** the qualities; **समतीत्य** having crossed over; **एतान्** these; **ब्रह्मभूयाय = ब्रह्मणः भूयाय** of Brahman, for the becoming; **कल्पते** is fit.
 </details>

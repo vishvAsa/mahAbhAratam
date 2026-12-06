@@ -122,3 +122,10 @@ title = "18 अव्यक्ताद्व्यक्तयः"
 
 'With the advent of the Day, all things latent burst forth into manifestation; when Night draws on, they disappear into the same latent state.'
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”All the manifested entities (those Souls who are forced to get into bodies as gods, humans, animals (including birds and snakes) and plants (trees included) come from the Unmanifest (Avyaktha, the subtle matter that constitutes the body of the Supreme Lord Sriman-Narayana) at the beginning of the day of Brahma and again get dissolved into the Unmanifest (Avyaktha) at the beginning of the night of Brahma.
+
+(all the Souls will keep on accepting various bodies, with repeated Births-&-Deaths for 4.32 Billion years during the daytime of Brahma, and will get dissolved into the Unmanifest – Avyaktha, will be dormant in Avyaktha for the next 4.32 Billion years during the night-time of Brahma and the whole process keeps repeating again and again at the beginning of the next day and every day of Brahma).
+</details>

@@ -125,7 +125,21 @@ The meaning is that he attains the self as It really is, immortal and immutable.
 
 <details><summary>Govindacharya</summary>
 
-'And whoso serves Me with unerring Bhaktiyoga, surmounts these qualities and is fit to become like Brahm.'footnote{This refers to kaivalya-moksha or soul-acquisition (which is found in Me the Seat).}
+'And whoso serves Me with unerring Bhaktiyoga, surmounts these qualities and is fit to become like Brahm.'[^gov_v_14_26_1]
+
+[^gov_v_14_26_1]: This refers to kaivalya-moksha or soul-acquisition (which is found in Me the Seat).
+
+The chief Means by which to surmount the aforesaid qualities, is now stated:
+
+Not by mere reflection over the matter-soul distinction, in the manner declared in: 'No agent other than the qualities etc.,' (Gi: XIV-19), can qualities be crossed; for reflection is ever liable to be violated by habits inimical to it which the mind has contracted in the long past.
+
+Me = The Infallible-willed, the Infinitely Merciful, the Ocean of Love to My faithful, etc.
+
+Avyabhichāreṇa = Lit: without adulteration: means unerring = one-pointed and exclusively devoted (to Me).
+
+Bhakti-yoga = Intense incessant and all-absorbing love-devotion to Me. The votary of Bhakti will surmount the otherwise insurmountable qualities, Satvam etc.
+
+Brahma-bhūyāya = Brahma-bhāvāya = Eligibility to partake of the nature of Brahm. This state is the realization of the essential nature of ātma,—ātma, immortal and imperishable.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -444,4 +458,15 @@ says – साङ्गेनैकान्तिकात्यन्ति�
 Bhaktiyoga performed singlemindedly with the accessories (साङ्गभक्तियोग), Bhagavan only is the  
 
 bestower of Moksha for a Mumukshu.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Only that person with uncontaminated Bhakthi-Yoga (with the kind of Pathivratha-Bhakthi) and who worships and serves Me Alone (Bhagavaan Sri-Krishna), will cross beyond the three GuNa-s and becomes fit for the real state of Brahman (also known as Brahma-saamyam - attain Salvation – reach Sri-VaikunTam, with no worries about janma-mRuthyu-jaraa-vyaaDhi bhayam – no fear of birth, death, old-age and diseases).
+
+(Mahaathma-s Prahlaadha, Hanumaan, Miiraa-Bai practiced Pathivratha-Bhakthi)
+
+(By the word MAAM, Lord Sri-Krishna states that it is He, who is Sathya-SanDha, Sathya-Sankalpa, the most merciful Lord and SaraNaagatha-Vatsala. Only with single-minded, one-pointed Bhakthi-Yoga, a person can surpass the three GuNa-s and attain Liberation from the repeated cycles of Births-&-Deaths. Our great puurva-Aachaarya-s commented on this Avyabhichaara-Bhakthi as similar to that of a Pathivratha, who is totally dedicated to her husband. Further, they also stated that Exclusive worship of the Parama-PuruSha, Bhagavaan Sri-Krishna, with no consideration of any benefits in return and with NO inclination - samparkam of other gods and goddesses along with the worship of the Supreme Lord Sriman- Narayana, will be qualified to be called as Avyabhichaara-Bhakthi. This is a very important concept of SaraNaagathi, also known as Prapaththi, Bhara-nyaasam, Bhara-samarpaNam, absolute Surrender to Bhagavaan Sri-Krishna. This is the 2nd time Bhagavaan Sri-Krishna is using the words “bhakthi:-avyabhichaariNii“, in Bhagavad-Gita, the 1st time was in Chapter-13 verse-10 and again He will be using this word for the 3rd time in Chapter-18 Verse-33:“YogeNa-avyabhichaariNyaa“).
+
+ब्रह्मणो हि प्रतिष्ठाहम् अमृतस्याव्ययस्य च - शाश्वतस्य च धर्मस्य सुखस्यैकान्तिकस्य च ॥१४-२७॥
 </details>

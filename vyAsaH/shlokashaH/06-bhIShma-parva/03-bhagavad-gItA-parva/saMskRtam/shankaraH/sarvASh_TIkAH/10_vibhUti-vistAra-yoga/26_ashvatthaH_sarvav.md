@@ -86,6 +86,8 @@ Gandharvanam, among the gandharvas, I am the gandharva called Citraratha. Siddha
 <details><summary>Mahadeva Sastri</summary>
 
 Of all trees (I am) the Asvattha, and Nârada of divine Rishis, Chitraratha of Gandharvas, the Sage Kapila of the Saints (Siddhas).
+
+Divine Rishis: Who are Devas and are at the same time Rishis or seers of mantras. The Saints (Siddhas): those who at their very birth attained to a very high degree of Dharma, of knowledge, of detachment (vairâgya) from worldly concerns, and of supremacy.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -105,4 +107,14 @@ Of all trees (I am) the Asvattha, and Nârada of divine Rishis, Chitraratha of G
 गायकोत्तमत्वात् ।  
 जातमात्रेणावगत-परमार्थ-तत्त्वानां राजा ऽस्मीत्याह— कपिलो मुनिर् इति ।  
 उच्चैःश्रवऐरा सेर्मोन्तनराधिपा मद्-भूतित्वेन सेव्या इत्य् आह —
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+ऽसर्वेषां वृक्षाणां वनस्पतीनामन्येषां च । देवा एव सन्तो ये मन्त्रदर्शित्वेन ऋषित्वं प्राप्तास्ते देवर्षयः; तेषां मध्ये नारदोऽहमस्मि । गन्धर्वाणां गानधर्मणां देवगायनानां मध्ये चित्ररथोऽहमस्मि । सिद्धानां जन्मनैव विना प्रयत्नं धर्मज्ञानवैराग्यैश्वर्यातिशयं प्राप्तानामधिगतपरमार्थानां मध्ये कपिलो मुनिरहम् ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+किं च अश्वत्थ इति सर्ववृक्षाणां सर्वे च ते वृक्षाश्च सर्ववृक्षाः तेषां मध्ये सर्ववनस्पतीनां मध्ये अश्वत्थः शमीगर्भः अहं अस्मि । देवर्षीणां मध्ये देवाश्च ते ऋषयश्च देवर्षयः तेषां देवर्षीणां मध्ये नारदः ब्रह्मपुत्रः, सर्वात्मदृक् अहं अस्मि । गंधर्वाणां मध्ये देवगायकानां मध्ये चित्ररथः चित्ररथगंधर्वः अहं अस्मि । सिद्धानां मध्ये उत्पन्नज्ञानवतां मध्ये कपिलः कर्दमात् देवहूत्यां आविर्भूतः मुनिः मननशीलः मुनिः अहं अस्मि ।
 </details>

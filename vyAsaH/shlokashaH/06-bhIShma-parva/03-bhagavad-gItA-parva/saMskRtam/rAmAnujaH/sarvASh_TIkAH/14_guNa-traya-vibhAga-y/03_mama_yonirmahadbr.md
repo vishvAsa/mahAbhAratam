@@ -128,6 +128,22 @@ He continues to say: 'I Myself bring about the conjunction of the conscient and 
 <details><summary>Govindacharya</summary>
 
 ‘The vast brahma (matter) is My womb, into which I sow the germ (soul). Thence comes, Bhārata! the birth of all beings.’
+
+The inert or inanimate matter-stuff alluded to in: ‘Earth, water, fire, air and space, manas, buddhi and ahaṅkāra, thus constitute My eightfold differentiated matter.’ ‘But this is inferior’ (Gi: VII-4, 5), is what is designated here by the term brahma, (the vast or great, or infinitely extended) by reason of its being the primal cause of all the differentiations which emanate therefrom in the forms of Mahat (=buddhi), Ahaṅkāra etc. Passages of Śrutis are also found here and there calling matter-stuff by this name, brahma. As an allusion, is the following:
+
+‘Who is omniscient and all-knowing; Whose meditation is wisdom-full; Whence, this brahma (matter-stuff) and the Kosmos (annam) of (manifested) names and forms, springs forth’.[^gov_14_3_1]
+
+[^gov_14_3_1]: Muṇḍ: Up⁰: I-2-7: ‘Yas sarvajñas etc.’
+
+By the term garbha (=germ=fœtus=embryo), the seed en masse of all animate creatures is meant as alluded to in:
+
+‘Other than this, My superior Nature, the life-nature etc. (Gī: VII-5).
+
+Thus in the inanimate (or inert)-natured womb-like vast matter-stuff I cast the seed of the aggregate of the animate principle (jīva=soul). In other words it means: ‘I unite with the field that is inanimate,—the field of enjoyment,—the aggregate constituting the animate principle,—the enjoyers in (and of) the field.’
+
+Thus are all beings from Brahmā down to the tuft of grass are by My will produced, from the conjunction of the aforesaid dual Principles.
+
+That this evolute-product or the manifested condition of this union, has been produced by Myself is now shown:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -787,4 +803,11 @@ rudra and others are subjected to this cycle of samsara. Not only devas, even th
 brahma. That is told as अबुद्धिपूर्वकस्सर्ग: प्रादुर्भूतस्तमोमय: (वि. 1-5-4). So not only Hiranyagarbha but  
 
 all those created by Hiranyagarbha till a blade of grass – for all Paramatman is the creator is clear.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, born in Bharatha-VamSa) The cause of all these worlds is that great Brahman - PrakRuthi, (the womb) and in that I place all the Souls (implanting as germ-seeds). All beings’ birth takes place therefrom only.
+
+(As mentioned earlier in Bhagavad-Gita 7-4, the Supreme Lord Sriman-Narayana’s PrakRuthi is eightfold in nature, comprising of the pancha-Bhuuthas - Earth, Water, Fire, Air, Ether and Manas, BuDhdhi and Ahankaara. PrakRuthi, which is Non-Sentient - Achethana, undergoes Changes like Mahath, Ahankaara etc…, That is why the Word Brahman here in this verse is taken as PrakRuthi. This PrakRuthi is spread everywhere below the river VIRAJAA, which is the demarcation between Nithya-Vibhuuthi, also known as Sri-VaikunTam and Liilaa-Vibhuuthi – the material worlds, consisting of many Brahmaanda-s, and includes our Brahmaanda with the 14 worlds. Mundaka-Upanishat 1-1-9 states that, from Bhagavaan Sri-Krishna, all these universes with names and forms are produced – “यः सर्वज्ञः सर्व-विद् यस्य ज्ञान-मयं तपः । तस्माद् एतद् ब्रह्म नाम रूपम् अन्नं च जायते ॥“ – And into that non-Sentient PrakRuthi, the Sentient Soul is placed as the germ-seed, by Bhagavaan Sri-Krishna. Also in Bhagavad-Gita 7-5, it is said that there is Higher PrakRuthi, with all the Sentient – Chethana-s – Souls, that is higher than the Lower-PrakRuthi of Non-Sentient – Achethana matter).
 </details>

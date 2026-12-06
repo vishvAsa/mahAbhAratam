@@ -393,6 +393,44 @@ If it is contended that any action such as earning money implies 'I-ness', 'My-n
 <details><summary>Govindacharya</summary>
 
 'Action is inherent. Do it (then). Action verily is superior to non-action (a-karma). Without action, thou shalt not be able even to sustain bodily existence.'
+
+Niyatam = extended,[^gov_3_8_1] pervading, therefore inherent. An act is pervading or co-extensive[^gov_3_8_2] because it is a product of the union (of ātmā) with matter. Union with matter (prakṛiti) is a persisting inheritance of the unknown past. To do therefore comes as an easy natural accomplishment, and not subject to dangers (attending the Path of Knowledge). Therefore do work. That is superior to non-action, viz., the mental course, Jñāna.
+
+[^gov_3_8_1]: Vedāntāchārya explains that extension is co-extension; the co-extension or co-existence of action with substance, or matter with inherent motion or energy. Hence embodied souls must act.
+
+[^gov_3_8_2]: Vedāntāchārya explains that extension is co-extension; the co-extension or co-existence of action with substance, or matter with inherent motion or energy. Hence embodied souls must act.
+
+A-karma, non-action, means jñāna,—knowledge,—and is the same as naish-karmya, occuring in such verses as:—
+
+"None can attain the actionless (naish-karmya) state (iii-4), and elsewhere.
+
+Even to the follower of the jñāna-Path, karma-Path is superior, for the former is one to which he is not accustomed, and which does not flow to him as an inherent tendency, and is therefore difficult to practice, and attended with risk.
+
+Further on it will be shown how even one possessed of the real ātmā-knowledge, may work and yet look upon himself as no agent of (i. e., not responsible for) the act.[^gov_3_8_3] Thus even ātmā-knowledge is a part and parcel of (or involved in) Work. Hence Work is superior. What is said about the superiority of Work, above Knowledge, will be evident to him who is actually engaged in Jñāna-Yoga.
+
+[^gov_3_8_3]: Cp. III-27, and XIII-20. (Kāryakāraṇa kartṛitve &c).
+
+Again supposing thou resignest all action, and embarkest on the jñāna-course alone, then how dost thou expect to support thy bodily existence, which is necessary and helpful to thee in thy practice of jñāna-yoga, when thou hast taken that course up and retired from all activity? The maintaining of the body is a sine qua non as long as one has to finish the particular method he has adopted, and till he reaches the end he has in view. The way that one has to maintain the body is, by labour, to acquire money in rightful ways; then perform, by its means, the Mahāyajnas,[^gov_3_8_4] partake of the residue of food offered at these holy ceremonials, and sustain existence by such food alone. For, the Śruti declares:—
+
+[^gov_3_8_4]: The five Great Sacraments or Acts of Divine Worship ordained for every holy man are:— (1.) Adhyāpana = The teaching of the Sacred Scriptures &c., called Brahma-yajña. (2.) Tarpaṇa = The oblation of water, food &c., called Pitṛi-yajña. (3.) Homa = The offering of clarified butter &c., into fire, called Deva-yajña. (4.) Bali = The distribution of food to creatures in general, called Bhūta-yajña. (5.) Athiti-pūjana = entertainment of holy guests, called Nṛi-yajña Vide Manu, III. 69 to 73.
+
+‘From pure food, mind becomes pure; when mind is pure, (the continued stream of) memory (on ātmā) accrues etc.’[^gov_3_8_5] Also in the Gītā itself it will be shown:
+
+[^gov_3_8_5]: ‘Āhāra-śuddhau satva-śuddhiḥ, satva-śuddhau dhṛivā-smṛitiḥ, smṛiti-lambhe sarva-granthīnām vipra-mokshaḥ’ Chh. Up°. VII-26-2.
+
+‘They, the sinful who cook food for themselves eat sin’ etc., (iii-13.)
+
+Hence to the postulant of Jñāna-Yoga,—when he desists from all work,—what is the manner by which he must necessarily support his body? (consider).
+
+Hence, because (1) that the jñāna-candidate also has to keep up the body, and has to continue performing the daily and occasional duties[^gov_3_8_6] such as the mahā-yajñas[^gov_3_8_7] etc., till the end of his course is accomplished; because (2) that in the Karma-Yoga path, also, the contemplation of the reality of ātmā-nature is included,—that contemplation involving the conception that the worker is no agent &c—; because also, (3) that the Karma-Yoga is easiest done and with no prospect of dangers (such as do attend Jñāna-Yoga practice), Karma-Yoga is preferably recommended even to the Jñāna-Yogi.
+
+[^gov_3_8_6]: The daily duties (nitya) are Snāna, Sandhyā, Vaiṣvadeva-brahma-, yajña, Deva-ṛshi-pitṛi-tarpaṇa, 1and Aupāsana. The occasioned (naimittika) are the Śrāddhās, Tarpaṇas &c. performed on the Eclipse-day, Saṅkrānti, Mahālaya &c. Pūrva-Mīmāṁsa says: ‘nitya naimittika karmācharaṇe phalaṁ nāsti: akaraṇe pratyavāyaḥ’.
+
+[^gov_3_8_7]: Vide: Note 2, p. 96.
+
+The decision on the whole is:—‘Do thou therefore practice Karma-Yoga.
+
+But if it be argued that work, such as the acquiring of money etc., involves the vanities of ‘I-ness’ and ‘my-ness’ etc., demanding the vexatious exercise of all the sensefaculties, and that this procedure must eventually cause bondage to the person, it is said :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -879,4 +917,11 @@ directly, resorting to कर्मयोग is better. So even if you are eligi
 karmayoga is one meaning. OR, right now you are not eligible for jnanayoga and so the only
 
 way for you is karmayoga. This is meant by त्वम्.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Everyone should perform their obligatory duties (Nithya-Karma-s), because Karma-Yoga (performing obligatory actions) is much superior to non-action (Jnaana-Yoga). Even the maintenance of the body is not possible if a person resorts to inaction.
+
+(Even though a person is competent to practice Jnaana-Yoga, Karma-Yoga is still Superior to Jnaana-Yoga. Knowledge of this Soul is also there in the Karma-Yoga and so Yoga - meaning Karma-Yoga, is Superior to Jnaana-Yoga. While practicing Karma-Yoga, some very helpful statements are found in Chandhogya-Upanishat - 7-26-2 that: when the food we eat is pure, the Saththva – Mind becomes pure and when the mind is pure, the meditation becomes steady: “…. आहार-शुद्धौ सत्त्व-शुद्धौ ध्रुवा स्मृतिः । स्मृति-लम्भे सर्व-ग्रन्थीनां विप्रमोक्षस् तस्मै मृदित-कषायाय तमसस् पारं दर्शयति भगवान् …”).
 </details>

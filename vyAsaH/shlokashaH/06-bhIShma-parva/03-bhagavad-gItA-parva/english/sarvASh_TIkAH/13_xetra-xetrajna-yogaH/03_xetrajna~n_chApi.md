@@ -34,12 +34,38 @@ title = "03 क्षेत्रज्ञञ् चापि"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-What that Kshetra is, what it is like, what its modifications are, whence it arises, and what its forms are; and also what the other entity (the Kshetrajna) is, and what its powers are—hear that from Me in brief.
+And know the Kshetrajna (embodied self) in all the bodies (Kshetras) to be Myself, O descendant of Bharata. The knowledge of the Kshetra and Kshetrajna (i.e., matter and spirit) is, in My opinion, true knowledge.
 
-what powers it is endowed with—hear all that from Me in brief.
+Thus the transmigratory nature of the embodied self has been stated. Now the transcendental non-transmigratory nature of that very self is being stated: And know etc. And know the Kshetrajna, the embodied self, to be in reality Me alone, who am pervading all bodies, for My nature is referred to by the fraction of Pure Consciousness which is implied by the Sruti text, "Thou art That." (Chh. 6.8.7)[^sr1]. That knowledge (of the Kshetra and Kshetrajna) is being praised to show its desirability: The knowledge which differentiates the Kshetra (body of matter) from the Kshetrajna (embodied self or spirit) is, in My opinion, true knowledge, for it leads to Liberation. Knowledge other than that is useless learning, since it leads to bondage. So it is said: "That is real work which does not lead to bondage, and that is true learning which leads to Liberation. Work other than that causes only fatigue, and knowledge other than that gives one mere technical skill."
+
+[^sr1]: See Commentary on IV, 10, and foot-note on pages 125 and 126.
 </details>
 
 <details><summary>Telang</summary>
 
 And know me also, O descendant of Bharata! to be the Kshetragña in all Kshetras. The knowledge of Kshetra and Kshetragña is deemed by me (to be real) knowledge.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(13.3–5)*
+
+Know me, O Bharata, to be Kshetras. The knowledge of Kshetra and Kshetrajna I regard to be (true) knowledge. What that Kshetra (is), and what (it is) like, and what changes it undergoes, and whence (it comes), what is he (viz., Kshetrajna), and what his powers are, hear from me in brief. All this hath in many ways been sung separately, by Rishis in various verses, in well-settled texts fraught with reason and giving indications of Brahman.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Me do thou also know, O descendant of Bharata, to be Kshetrajna in all Kshetras. The knowledge of Kshetra and Kshetrajna is considered by Me to be the knowledge.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Understand Me as the Knower of the Field in all Fields, O Bhârata. Wisdom as to the Field and the Knower of the Field, that in My opinion is the wisdom.(3)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Understand Me as the Knower of the Field in all Fields, O Bhârata. Wisdom as to the Field and the Knower of the Field, that in My opinion is the Wisdom.(2)
+
+**क्षेत्रज्ञं**the knower of the field; **च** and; **अपि** also; **मां**Me; **विद्धि**know; **सर्वक्षेत्रेषु= सर्वेषु क्षेत्रेषु** (in) all, in fields; **भारत** O Bhârata; **क्षेत्रक्षेत्रज्ञयोः=क्षेत्रस्य च क्षेत्रज्ञस्य च** of the field, and, of the knower of the field, and; **ज्ञानं** knowledge; **यत्** which;**तत्** that; **ज्ञानं** knowledge; **मतं** (thought); **मम** My.
 </details>

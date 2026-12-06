@@ -35,9 +35,34 @@ title = "19 तपाम्यहमहं वर्षम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I give heat, I restrain and let loose the rain, I am immortality, I am death, I am manifest and unmanifest also, O Arjuna.
+
+Further: I give etc. Existing as the sun, during summer I give heat to the world. During the rainy season I let loose, shower, the rain. Sometimes I restrain, withhold, the rain. I am immortality or life, death, destruction, manifest, the gross visible universe, unmanifest, the subtle invisible universe. Knowing that all this is Myself, they worship Me alone in different forms. The connection is with these words in verse 15.
 </details>
 
 <details><summary>Telang</summary>
 
 I cause heat and I send forth and stop showers. I am immortality and also death; and I, O Arguna! am that which is and that which is not.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+(As sun) I give heat: I withhold and send forth rain; I am immortality and also death; being and non-being am I, O Arjuna!
+
+> *Note:* Being: The manifested world of effects.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I give heat; I hold back and send forth the rain ; immortality and also death, being and non being ‡[^209] am I, Arjuna.(19)
+
+[^209]: "Sat and Asat, the final pair of opposites, beyond which is only the One."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+I give heat; I hold back and send forth the rain; immortality and also death, being and non-being am I, Arjuna. (19)
+
+**तपामि** burn; **अहं** I; **अहं** I; **वर्षं** rain; **निगृह्णामि** hold; **उत्सृजामि** let go; **च** and; **अमृतं** immortality; **च** and; **एव** even;
+
+**मृत्युः** death; **च** and; **सत्** being; **असत्** non-being; **च** and; **अहं** I; **अर्जुन** O Arjuna.
 </details>

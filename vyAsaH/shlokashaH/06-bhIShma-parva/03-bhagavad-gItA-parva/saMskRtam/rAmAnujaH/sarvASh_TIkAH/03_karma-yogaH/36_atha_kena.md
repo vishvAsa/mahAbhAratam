@@ -45,7 +45,13 @@ Arjuna said: Impelled by what does a man practising Jnana Yoga commit sin in the
 
 <details><summary>Govindacharya</summary>
 
-'What is it then, Vārshṇeyafootnote{A patronymic of Kṛishṇa (vide Genealog: Tree at end of Lec: I.).}! prompted by which one wallows in sin? as if forced into it against his will?'.
+'What is it then, Vārshṇeya[^gov_v_3_36_1]! prompted by which one wallows in sin? as if forced into it against his will?'.
+
+[^gov_v_3_36_1]: A patronymic of Kṛishṇa (vide Genealog: Tree at end of Lec: I.).
+
+What is it, (Kṛishṇa!) that impels a person—dragged as it were by force, into the ways of evil,—who is desirous of embarking on the course of Jñāna-Yoga?
+
+Śrī Bhagavān (Kṛishṇa) answers :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -154,4 +160,9 @@ The अन्वय of the sloka is explained in steps in order to make clear th
 though the answer to अथ केन is given here itself. So just as one does things unwillingly when  
 
 forced by water or winds etc. in the same way one engages in activities unwillingly as if pushed by force there has to be a reason and what is that? is the question raised here. Page 95 of 110
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna asked: “O Vaarshneya! (Vrushni Vamsa born, Bhagavaan Sri-Krishna) Why do some people commit sins (while practicing Jnaana-Yoga), as though they are forced to commit such sins? Why are they forced to experience the sense-objects, even against their own will of not to engage in such forbidden sense-gratification?”
 </details>

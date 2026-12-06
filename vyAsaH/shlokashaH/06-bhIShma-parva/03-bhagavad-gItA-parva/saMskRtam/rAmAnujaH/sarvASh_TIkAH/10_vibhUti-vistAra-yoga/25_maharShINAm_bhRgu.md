@@ -101,6 +101,16 @@ Of immovables or mountains, I am the Himalaya.
 <details><summary>Govindacharya</summary>
 
 'Of Maharshis, I am Bhṛigu; of speech, the monosyllable (AUṀ); of sacrifices, I am the sacrifice of japa; of the stationaries, Himālaya.’
+
+Of the Maharshis,[^gov_10_25_1] etc, I am Bhṛigu. Speech means articulate sounds, signifying things (and ideas); of these, I am the monosyllabic symbol (AUṀ), the Praṇava.[^gov_10_25_2]
+
+[^gov_10_25_1]: Amṛita = the Milky Ocean. The horse Ucchaiṣravas was born at the time of its churning.
+
+[^gov_10_25_2]: Vide note 1, p: 5.
+
+Of sacrifices (yajñas), the best is that of Japa (or pious meditations on the Deity with the help of sacred formulæ).
+
+Of the (terrestrial) mountains, I am Himavān (or the Himālayas).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -219,4 +229,11 @@ Page 58 of 77
 
 [[P59]] पर्वतमात्राणां हिमवान् अहम् – Himavan is well known as king among mountains and since वृक्षs are  
 going to be told and शिखरिs were already told, it is commented as पर्वतमात्राणाम्.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among the great Seers, I am BhRugu (in one of Her manifestations as Bhaargavi, Sri-Mahaa-Lakshmi accepted BhRugu as Her father) and among all the words, I am the single-syllabled word (PraNavam - OM). Among the sacrifices, I am the Sacrificial Rite Japa and of the immovable things, I am the great Mountain Himaalaya-s.
+
+(Japa is repeated chanting of sacred Manthra-s or Bhagavaan Sri-Krishna’s names – Hari-naama-smaraNa, and Japa involves no animal-sacrifices. Japa is the best way to practice Ahimsa, as “Ahimsaa paramo Dharma: – nonviolence is the greatest Dharma)
 </details>

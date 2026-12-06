@@ -35,4 +35,28 @@ title = "18 अहङ्कारम् बलम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Possessed of self-conceit, power, insolence, lust and anger, these cavilling people perform sacrifices, hating Me (residing) in their own bodies and in those of others.
+
+That disregard of prescribed methods is being described: Possessed of self-conceit, etc. Being possessed of self-conceit etc., these cavilling people, people who cast aspersions on the virtues of the righteous, perform sacrifices hating Me who reside in their own bodies and in those of others as the Inner Self. Sacrifices performed just for show result in mere trouble to oneself, since they are lacking in faith. Similarly, when animals too are sacrificed without due regard for the injunctions, it merely results in injury to the Conscious Principle (manifesting through all beings). Hence it is said, 'hating Me'.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Wedded to vanity, power, pride, lust and wrath, these revilers hate Me in their own bodies and those of others.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Possessed of egoism, power, insolence, lust and wrath, these malignant people hate Me (the Self within) in their own bodies and those of others.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Given over to egoism, power, insolence, lust and wrath, these malicious ones hate Me in the bodies of others and in their own.(18)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Given over to egoism, power, insolence, lust and wrath, these malicious ones hate Me in the bodies of others and in their own.(18)
+
+**अहंकार** (to) egoism; **बलं** (to) power; **दर्पं** (to) insolence; **कामं** (to) desire; **क्रोधं** (to) wrath; **च** and; **संश्रिताः** refuged in; **माम्** me; **आत्मपरदेहेषु = आत्मनः च परेषां च देहेषु** of self, and, of others, and, in the bodies, **प्रद्विंषतः** hating; **अभ्यसूयकाः** carping ones.
 </details>

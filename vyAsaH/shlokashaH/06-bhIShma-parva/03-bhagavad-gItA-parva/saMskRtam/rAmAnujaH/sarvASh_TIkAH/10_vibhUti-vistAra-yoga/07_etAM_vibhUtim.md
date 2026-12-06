@@ -86,6 +86,16 @@ The meaning is: You yourself will see that the knowledge concerning the supernal
 <details><summary>Govindacharya</summary>
 
 'Whoso comprehends the truths of My vibhūti and yoga, will be linked in steady (bhakti-) yoga. No doubt is there about this.'
+
+(1) Vibhūti = aiṣvarya = Universal Sovereignty or Majesty, as displayed in all the marvellous works of creation, sustenance, and the workings of the Universe etc, all depending on Me.
+
+(2) Yoga = the consensus or assemblage of all the Glorious Attributes, exempt from all that is abhorrent.
+
+Whoso comprehends Me truly in My character comprised in (the two groups of) (1) vibhūti and (2) yoga, will succeed in acquiring unwavering or rapt devotion (bhakti-yoga).
+
+That is to say: the knowledge respecting My vibhūti and yoga, (or pondering over the Lord as seen in his wondrous works and conceived as with divine attributes), will aid in the arousing of devotion. That such is the case thou shalt experience thyself.
+
+The development of Bhakti resulting as the fruition of vibhūti-knowledge, is shown (thus):—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -261,4 +271,9 @@ when it is directly perceived – that is साक्षात्कार give
 यसि is the bhashya.  
 
 Page 18 of 77
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That devotee who knows this truth of My Divine Lordship (Srushti, SThithi and Laya – Creation, Sustenance and Dissolution, are all under Bhagavaan Sri-Krishna’s control) and the splendor of all My (Bhagavaan Sri-Krishna’s) attributes (KalyaaNa-GuNa-s), becomes united with the unshakable Bhakthi-Yoga. Of this, let there be NO doubt.
 </details>

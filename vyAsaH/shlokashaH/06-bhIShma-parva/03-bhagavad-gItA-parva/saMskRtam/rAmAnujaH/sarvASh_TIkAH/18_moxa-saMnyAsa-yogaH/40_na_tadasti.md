@@ -73,4 +73,17 @@ Now Sri Krsna, with a view to inculcate that actions done including their fruits
 <details><summary>Govindacharya</summary>
 
 'No being exists either on earth, or above amid the Devas, exempt from these triple matter-born Guṇas.'
+
+On earth = among men; above in the higher regions amongst the Devas = celestials. All from Brahmā down to the plant, there is not one creature which is free from these three qualities (guṇas), begotten of matter.
+
+Thus, Tyāga—Renunciation—referred to in the Śruti: 'By Tyāga they obtain Immortality'[^gov_18_40_1], as the Means to Moksha, does not differ from what the term Sannyāsa signifies. Both mean Renunciation in the sense that works ought to be performed, but all idea of agentship therein (personality) should be sacrificed. Sacrifice (1) of fruit for work done (2), of the idea of arrogation of work to self, and (3) of one's own authorship of work, are to be realized by the reflection which sacrifices to, or ascribes to, Paramapurusha alone, all Authorship. This reflection is evoked under the dominating influence of Satva-guṇa alone. In order to apprise one that this Guṇa is worthy of culture, the effects of the other Guṇas, Rajas and Tamas have also had to be dwelt upon.
+
+[^gov_18_40_1]: Tait: Nārā: X-21. 'Tyāgena-ike Amṛitatvam-ānaśuḥ.'
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Saththva-Rajas-Thamas - intertwined in all - 4-faced Brahma to a tiny plant)
+
+“There is absolutely no living entity, either on earth or among the gods in heaven (right from the Creator – the four-faced-Brahma to a small blade of grass), that is liberated (free) from these 3 GuNa-s – Saththva, Rajas and Thamas, that are born of PrakRuthi. (Only by Phala-Thyaagam, Mamatha-Thyaagam and KarthRuthva-Thyaagam - renouncing the results of all actions, possessiveness of doing all the actions and also by relinquishing the Agency, we can attain Liberation from the repeated cycles of Births-&-Deaths. This is the meaning of Thyaaga as mentioned in Maha-NaaraayaNa-Upanishath – 8-14:“न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वम् आनशुः ।
 </details>

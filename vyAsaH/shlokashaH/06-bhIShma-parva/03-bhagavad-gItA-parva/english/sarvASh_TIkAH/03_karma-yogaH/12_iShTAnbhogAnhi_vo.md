@@ -35,9 +35,35 @@ title = "12 इष्टान्भोगान्हि वो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 "Being entertained by sacrifices the gods will surely bestow on you the desired enjoyments. He who enjoys what is given by them without offering it to them, is indeed a thief.
+
+Explaining it further, the defect in not doing work is being stated: Being entertained etc. Being entertained by sacrifices the gods will surely bestow enjoyments on you through rain etc. Therefore he who enjoys food etc. given by the gods without offering it to them through the five daily sacrifices[^sr1] etc., is indeed a thief—should be regarded as such.
+
+[^sr1]: The five daily sacrifices or acts of piety to be performed by a Brāhmaṇa householder. They are, Brahmayajna or imparting scriptural knowledge to aspirants, Pitriyajna or offering oblations to the manes, Devayajna or sacrificial offerings to gods, Bhutayajna or offerings to all created beings and Nriyajna or entertainment of guests who may seek shelter with a householder.
 </details>
 
 <details><summary>Telang</summary>
 
 For pleased with the sacrifices, the gods will give you the enjoyments you desire. And he who enjoys himself without giving them what they have given, is, indeed, a thief.'
+</details>
+
+<details><summary>Ganguli</summary>
+
+Propitiated with sacrifices the gods will bestow on you the pleasures you desire. He who enjoyeth (himself) without giving them what they have given, is assuredly a thief. The good who eat the remnant of sacrifices are freed from all sins.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+"The Devas, cherished by Yajna, will give you desired-for objects." So, he who enjoys objects given by the Devas without offering (in return) to them, is verily a thief.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+“For, nourished by sacrifice, the Shining Ones shall bestow on you the enjoyments you desire." A thief verily is he who enjoyeth what is given by Them without returning Them aught.(12)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+“For, nourished by sacrifice, the Shining Ones shall bestow on you the enjoyments you desire.” A thief verily is he who enjoyeth what is given by Them without returning Them aught. (12)
+
+**इष्टान्** desired; **भोगान्** enjoyments; **हि** indeed; **वः** to you; **देवाः** the Gods; **दास्यंते** will give; **यज्ञभाविताः** = **यज्ञेन भाविताः** by sacrifice, nourished; **तैः** by them; **दत्तान्** given; **अप्रदाय** not having given ( returned ); **एभ्यः** to these; **यः** who; **भुंक्ते** enjoys; **स्तेनः** thief; **एव** only; **सः** he.
 </details>

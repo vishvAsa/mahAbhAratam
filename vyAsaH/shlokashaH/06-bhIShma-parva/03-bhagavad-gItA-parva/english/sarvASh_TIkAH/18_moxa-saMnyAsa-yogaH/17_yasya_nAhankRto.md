@@ -35,9 +35,35 @@ title = "17 यस्य नाहङ्कृतो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who is free from the notion of 'I' (egoism), and whose understanding is not trammelled, though he kills these beings does not really kill, nor is he bound.
+
+Who then is the wise person who was said to be not tainted by action? Such a possible question is being answered: He who etc. He who is free from the notion of 'I', i.e., is free from the idea. 'I am the doer'. Or it may mean: Free from the notion of egoism which regards the Self as the agent, on account of the discrimination that it is the body etc., that are the agents of actions. Therefore whose understanding is not trammelled, not attached to work, considering it as agreeable or disagreeable. Such a person who has realized the Self, which is different from the body etc., though in the eyes of the world he kills these beings, all creatures, yet in his own detached vision does not really kill, nor is he bound by its fruit. That is to say, where, then, is the possibility of his being bound by actions that are intended to be a means to intuitive realization through purification of the mind? As it has been said: "He who performs actions dedicating them to the Lord and giving up attachment, is not touched by sin" etc. (V. 10).
 </details>
 
 <details><summary>Telang</summary>
 
 He who has no feeling of egoism, and whose mind is not tainted, even though he kills (all) these people, kills not, is not fettered, (by the action).
+</details>
+
+<details><summary>Ganguli</summary>
+
+He that hath no feeling of egoism, whose mind is not sullied, he, even killing all these people, killeth not, nor is fettered (by action). --Knowledge, the object of knowledge, and the knower, form the three-fold impulse of action.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who is free from the notion of egoism, whose intelligence is not affected (by good or evil), though he kills these people, he kills not, nor is bound (by the action);
+
+> *Note:* He whose self-consciousness, by the force of long, strenuous, and properly-trained self-concentration, is ever identified with Brahman, and not with the five causes of action as mentioned in Sloka 14,—he whose self-consciousness never mistakes itself for the body, mind and the like, even when performing physical acts,—he is ever free from the taint of action.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who is free from the egoistic notion, whose Reason[^140] is not affected, though he slay these peoples, he slayeth not, nor is bound.(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who is free from the egoistic notion, whose Reason is not affected, though he slay these peoples, he slayeth not, nor is bound. (17)
+
+**यस्य** of whom; **न** not; **अहंकृतः** egoistic; **भावः** notion; **बुद्धिः** reason; **यस्य** of whom; **न** not; **लिप्यते** is affected; **हत्वा** having slain; **अपि** also; **सः** he; **इमां** these; **लोकान्** peoples; **न** not; **हंति** slays; **न** not; **निबध्यते** is bound.
 </details>

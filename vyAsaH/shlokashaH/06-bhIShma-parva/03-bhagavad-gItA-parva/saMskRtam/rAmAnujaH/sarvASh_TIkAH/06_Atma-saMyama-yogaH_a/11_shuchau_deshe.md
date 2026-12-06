@@ -536,3 +536,8 @@ In our siddhanta a significant aspect is that whether one does karmayoga or jnan
 
 auspicious form of the Lord is an accessory or उपकरण.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A Yogi should stay (establish) in a sacred place (like AyoDhya, Brundaavan, Kanchi, NaimiSa-araNya, Sri-Rangam, Thirumala etc.., far away from any and all impure persons - athiests and polluting materials), and sit on a firm seat, that is not too high, nor too low, and arrange a place to sit for meditation (an aasana) with KuSa-grass mat at the bottom, with a deer-skin over it and a cloth on top, for practicing Yoga.
+</details>

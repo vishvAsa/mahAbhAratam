@@ -36,9 +36,45 @@ title = "15 न माम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Wretches among men, the wicked and the ignorant do not take refuge in Me, being deprived of discrimination by Māyā, and betaking themselves to demoniac attitude.
+
+Why then don’t all worship You alone? This is being answered: Wretches, etc. Wretches among men, those who are the worst, do not take refuge in Me, worship Me. The cause of their wretchedness: They are ignorant, bereft of discrimination. Why are they so? Because they are wicked or sinful; therefore who are deprived of their discrimination, though arising from the teaching of the Scripture and the Guru, by Māyā; consequently, betaking themselves to demoniac attitude, which will be described as, “Ostentation, arrogance, self-conceit, anger, rudeness”, etc. (XVI. 4), they do not worship Me.
 </details>
 
 <details><summary>Telang</summary>
 
 Wicked men, doers of evil (acts), who are deluded, who are deprived of their knowledge by (this) delusion, and who incline to the demoniac state of mind, do not resort to me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+They do not devote themselves to Me,—the evil-doers, the deluded, the lowest of men, deprived of discrimination by Mâyâ, and following the way of the Asuras.
+
+> *Note:* Way of the Asuras, i.e., cruelty, untruth, and the like.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+I am not known  
+To evil-doers, nor to foolish ones,  
+Nor to the base and churlish; nor to those  
+Whose mind is cheated by the show of things,  
+Nor those that take the way of Asuras.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The evil-doing, the deluded, the vilest men, they come not to Me, they whose wisdom is destroyed by illusion[^163]who have embraced the nature of demons[^164] (15)
+
+[^163]: "Mâyâ"
+
+[^164]: "Asuras, the opponents of the Suras or gods,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The evil-doing, the deluded, the vilest men, they come not to Me, they whose wisdom is destroyed by illusion, who have embraced the nature of demons.(15)
+
+**न** not; **माम्** to me; **दुष्कृतिनः** evil-doers; **मूढाः** deluded; **प्रपद्यंते** approach; **नराधमाः=नरेषु अधमाः** among men, lowest,
+
+**मायया** by mâyâ; **अपहृतज्ञानाः=अपहृतं ज्ञानं येषां ते** torn away, wisdom, whose, they; **आसुरं** âsuric;**भावम्** nature; **आश्रिताः**refuged (in).
 </details>

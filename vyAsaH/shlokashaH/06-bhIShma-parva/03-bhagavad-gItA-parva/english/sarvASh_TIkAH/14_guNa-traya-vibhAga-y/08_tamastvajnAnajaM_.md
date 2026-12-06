@@ -35,9 +35,35 @@ title = "08 तमस्त्वज्ञानजं विद्धि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But know Tamas to be born of ignorance and deluding all embodied beings; it binds fast, O descendant of Bharata, through inadvertence, laziness and sleep.
+
+The characteristic of Tamas and its binding nature are being stated: But know etc. But know Tamas to be born of ignorance, from that portion of Prakriti which has the power of concealment (of the real nature of things), and therefore deluding, confounding, all embodied beings. Hence that Tamas binds fast the embodied being through inadvertence, laziness and sleep. Inadvertence, negligence; laziness want of effort; sleep, the dissolution (inaction) of the mind through fatigue.
 </details>
 
 <details><summary>Telang</summary>
 
 Darkness (you must) know to be born of ignorance, it deludes all embodied (selfs). And that, O descendant of Bharata! binds down (the self) with heedlessness, indolence, and sleep.
+</details>
+
+<details><summary>Ganguli</summary>
+
+That bindeth, O Bharata, by error, indolence, and sleep.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And know Tamas to be born of ignorance, stupefying all embodied beings; it binds fast, O descendant of Bharata, by miscomprehension, indolence, and sleep.
+
+> *Note:* Stupefying: causing delusion or non-discrimination.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But Inertia, know thou, born of unwisdom, is the deluder of all dwellers in the body; that bindeth by heedlessness, indolence and sloth, O Bharata.(8)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But Inertia, know thou, born of unwisdom, is the deluder of all dwellers in the body; that bindeth by heedlessness, indolence and sloth, O Bhârata.(8)
+
+**तमः** inertia; **तु** indeed; **अज्ञानजं=अज्ञानात् जातं** from ignorance, born; **विद्धि** know; **मोहनं** the causer of delusion; **सर्वदेहिनाम्=सर्वेषां देहिनां** (of) all, of embodied; **प्रमादालस्यनिद्राभि=प्रमादेन च आलस्येन च निद्रया च** by heedlessness and, by indolence, and, by sloth, and; **तत्** that; **निबध्नाति** binds; **भारत** O Bhârata.
 </details>

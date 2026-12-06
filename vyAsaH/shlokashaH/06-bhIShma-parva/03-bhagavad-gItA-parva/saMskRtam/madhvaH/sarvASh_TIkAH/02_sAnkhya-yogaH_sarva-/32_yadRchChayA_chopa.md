@@ -15,4 +15,18 @@ title = "32 यदृच्छया चोपपन्नम्"
 <details><summary>Subba Rau</summary>
 
 And by chance (Fortune) has sought (thee); the gates of Heaven are thrown open. Only the happy Kshatriyas, O Partha, come upon such a war,
+
+A. By chance; without effort or unsought; it also means by the will of the Supreme Lord. The gates....... opens the means of obtaining happiness in the world hereafter is ready to hand. Such a war, as constitutes the worship of God as well as one's own duty. Such a war is found only by those Kshatriyas who possess a store of merit qualifying them for heavenly bliss. The latter half may also be construed thus: Those Kshatriyas are blessed who have to wage such a war. Hereby Arjuna's question how he could be happy after slaying his knismen is refuted.
+
+A. Again the Lord points out that if he avoids this war he will be surely committing a positive sin and that therefore he ought to take it up.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+किञ्च महति श्रेयसि स्वयमेवोपनते तत्र विकम्पोऽनुचित इत्युच्यते– यदृच्छयेति ॥ भगवदिच्छया उपपन्नं प्राप्तम् अपावृतम् अपगतावरणं स्वर्गद्वारम् उद्घाटितपारलौकिकसुखद्वारम् ईदृशं धर्म्यं युद्धं ये लभन्ते ते क्षत्रियाः सुखिनः । अतिशायिनि क इनिः । अतिशयित-सुखशालिनः । एतेन ‘स्वजनं हि कथं हत्वा सुखिनः स्याम’ इति यदुक्तं तन्निरस्तम् ॥३२॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यदृच्छया केनापि भाग्येनार्थितप्राप्तं सकामानाम् अपावृतं निरावरणं स्वर्गद्वारं निष्कामस्य मोक्षोपयुक्तम्। सुखिनः भाग्यवन्तः क्षत्रिया ईदृशं युद्धं लभन्ते । युद्धाकरणे दोषमाह - अथेति॥
 </details>

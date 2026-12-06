@@ -36,3 +36,15 @@ title = "06 कर्षयन्तः शरीरस्थम्"
 
 Know those to be of demoniac convictions, who practise fierce penance not ordained by scripture; who are full of ostentatiousness and egoism, and of desire, attachment, and stubbornness; who are without discernment; and who torment the groups of organs in (their) bodies, and me also seated within (those) bodies.
 </details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Unintelligent, tormenting the aggregated elements forming the body, and Me also, seated in the inner body, know these demoniacal in their resolves.(6)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Unintelligent, tormenting the aggregated elements forming the body, and Me also, seated in the inner body, know these demoniacal in their resolves.(6)
+
+** कर्षयंतः** tormenting; **शरीरस्थं = शरीरे स्थितं** in the body, seated; **भूतग्रामम् = भूतानाम् ग्रामम्** of elements, assemblage; **अचेतसः** unintelligent; **मां** me; **च** and; **एव** even **अन्तःशरीरस्थं = अंतः शरीरे स्थितं** within, in the body, seated **तान्** them; **विद्धि** know; **आसुरनिश्चयान् = आसुराणां निश्चयः येषाम् ते** of asuras, resolve, whose, they.
+</details>

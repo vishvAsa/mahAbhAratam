@@ -401,7 +401,19 @@ Lest it be doubted that what was said in, 'seeing eally God who is present in al
 
 <details><summary>Mahadeva Sastri</summary>
 
-He sees, who sees all actions performed by Prakriti alone and the Self not acting.
+Because he who sees the Lord, seated the same everywhere, destroys not the self by the self, therefore he reaches the Supreme Goal.
+
+To praise the Right Knowledge described above by way of stating its results the Lord proceeds as follows:
+
+He who realises that the Îsvara described in the last preceding verse is the same—i.e., he who sees that He dwells in all creatures alike—destroys not his own self by himself. Because he does not destroy the self, he reaches the Supreme Goal, he attains moksha.[^ms_13_29_1]
+
+[^ms_13_29_1]: Knowledge destroys ignorance, and with it all evil is destroyed. On the destruction of nescience (ajnâna) and false knowledge (mithyà-jnâna), the two veils that have hidden the true nature of the Self, the sage attains the highest goal, the highest end of man, the Supreme Bliss (Paramânanda).—A.
+
+(Objection) :—No living being whatever destroys itself by itself. Where then is the necessity for the denial "He destroys not the self by the self," any more than for the prohibition [^ms_13_29_2] "fire should be consecrated not on earth, not in the sky, not in heaven" (Tait. Sam. 5-2-7) ?
+
+[^ms_13_29_2]: The prohibition of the construction of the altar on Earth has a meaning, because it is possible to erect one on earth. But the prohibition of the construction of altars in the sky and in the heaven has no meaning, as there is no occasion for the procedure. It has been therefore determined that the prohibition in this latter case should not be understood literally. Similarly we cannot understand the denial here literally.—A.
+
+(Answer) :—This objection does not apply here; for, the necessity may be explained on the ground that ignorant men are guilty of ignoring the Self. An ignorant man ignores the Self who is quite manifest to all, self-manifested, and directly visible, and he regards the not-Self (physical body, etc.) as himself. Having performed good and evil works (dharma and a-dharma), he kills even this self (the physical body, etc.) which he had accepted and accepts another new self; he kills this again and accepts another, and so on; thus he goes on killing every new self that he has accepted. An ignorant man is, accordingly, a slayer of the self. Even the real Self is always killed by avidyâ, inasmuch as there is no perceptible effect of His existence. Thus, all ignorant men are but the slayers of the self. He who, on the other hand, sees the Self as described above, kills not self by self in either of the ways shown above. Wherefore, he reaches the supreme goal; he reaps the fruit spoken of above.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -453,4 +465,20 @@ He sees, who sees all actions performed by Prakriti alone and the Self not actin
 हि शब्दद्योतितः अज्ञ-जन-विलक्षणो मुमुक्षुः ब्रह्मात्मातिरस्-करणतः ब्रह्मात्मभाव-लक्षणां परां गतिं यातीति भावः ।  
 आत्मनो देहं प्रति धर्माधर्मादि-वैचित्र्यतो विषमत्वात् कथं समत्वमित्याशङ्क्य  
 घटं प्रत्यनुस्यूताकाशवत् सर्व-देहानुस्यूत-प्रतीचस्त्व् एकत्वात् सर्व-भूत-समत्वं निरङ्कुशमित्याह —
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+विद्वानित्यर्थः । ततो याति परां गतिम् तस्माद् आत्मनोऽहिंसनात् परमानन्दप्राप्तिरूपं मोक्षाख्यं फलं तस्य संपद्यते इत्यर्थः ॥ सति सम्यग्दर्शने अविद्याया नाशाद् आनन्दस्वरूपस्य आत्मन आवरणस्य अज्ञानस्य नाशाद् अनन्तसुखाऽभिव्यक्तिर्भवतीति भावः ।  
+अवतरणम्—ननु सर्वभूतस्थमीशं समं पश्यन् न हिनस्ति आत्मनाऽऽत्मानम् इत्युक्तं नोपपद्यते स्वगुणकर्मवैलक्षण्यभेदभिन्नेषु बहुषु आत्मसु समत्वैकत्वदर्शनस्यायोगाद् इत्येतदाशङ्क्य आह—प्रकृत्यैवेति ।  
+व्याख्या—प्रकृत्या प्रकृतिर्भगवतो माया त्रिगुणात्मिका, ऽमायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम्ऽ (श्वे. उ. ४।१०) इति मन्त्रवर्णात् । तया प्रकृत्या, एव च न अन्येन, महदादिकार्यकरणाकारपरिणतया क्रियमाणानि निर्वर्त्यमानानि सर्वशः सर्वप्रकारैर्-नित्यत्व-नैमित्तिकत्व-काम्यत्व-निषिद्धत्वस्वाभाविकत्वरूपैः प्रकारैरुपलक्षितानि कर्माणि वाङ्मनःकायारभ्याणि कर्माणि यः पश्यति उपलभते तथा आत्मानम् क्षेत्रज्ञम् अकर्तारं सर्वोपाधिविवर्जितम् पश्यति उपलभते साक्षात् करोति स पश्यति स सम्यक् पश्यति परमार्थदर्शी अस्तीत्यभिप्रायः । निर्गुणस्य अकर्तु निर्विशेषस्य च आत्मनः प्रतिदेहं भेदे प्रमाणाऽभावः प्रतिघटम् आकाशस्येव । एतेन प्रतिदेहं भिन्नत्वेन सर्वभूतेषु एकब्रह्मदर्शनम् अयुक्तमित्यपास्तम् । अत्र प्रकृत्यैवेत्येवकारेण सांख्याऽभिमतायाः प्रकृतेर्व्यवच्छेद इत्यानन्दगिरिः । पुरुषस्य तु न निषेधस्यावश्यकत्वम् ऽतथात्मानमकर्तारंस पश्यतिऽ इत्यनेनैव कर्तृत्वस्य निषेधसिद्धेरिति तस्य भावः । अपि च सांख्याभिमतकर्तृत्ववादी नास्ति सम्यग्दर्शीति ब्रह्मसूत्रेषु विस्तरः ।  
+अवतरणम्—पूर्वंत्न आपाततः क्षेत्रभेददर्शनम् अभ्यनुज्ञाय क्षेत्रज्ञभेददर्शनम् अपाकृतम् । इदानीं तु क्षेत्रभेददर्शनमपि मायिकत्वेन अपाकरोति । अतश्च प्रकृतेस्तद्विकाराणां च सांख्यमत इव नास्मन्मते सत्यत्वम् । इति निरूपयितुं तदेव सम्यग्दर्शनं शब्दान्तरेण पुनः प्रपञ्चयति—यदेति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+चेत्यपरं अपरे कर्मयोगिनः कर्मयोगेन ईश्वरार्पितेन चित्तशुद्धिद्वारा विवेकज्ञानसाधनेन आत्मानं अंतर्यामिणं पश्यंति साक्षात्कुर्वति ।  
+एवं प्रकृतिपुरुषाविवेकात् संसारो जायते इति उक्तम् । इदानीं तन्निवृत्त्युपायं तत्त्वज्ञानं निरूपयति । सममिति ।
+
+सम्यक् स्वरूपदर्शने हेतुमाह । समं पश्यन्निति । यः पुरुषः सर्वत्र सर्वकार्येषु मूर्त्तामूर्तेषु समवस्थितं सम्यक् अवस्थितः समवस्थितः तं सद्भावेण सम्यगवस्थितं ईश्वरं सर्वनियामकं मुकुटकुंडलादिषु सुवर्णमिव समं समरूपेण पश्यन् पश्यतीति पश्यन् सन् अवलोकयन् सन् आत्मानं न हिनस्ति देहात्मबुद्ध्या न तिरस्करोति सर्वत्र आत्मदर्शनात् स एव पश्यति । इति उक्तं युक्तमित्यर्थः । ततः किं इत्यत आह । सः पुरुषः ततः तस्मात् सर्वात्मदर्शनात् परां पुनरावृत्तिरहितां गतिं गम्यते स्वरूपेण प्राप्यते इति गतिः तां गतिं आत्मप्राप्तिं याति प्राप्नोति । विस्मृतकंठगतचामीकरप्राप्तिमिव भ्रांत्या आत्मानं विस्मृत्य भ्रांतिनाशे सति आत्मानं पुनः प्राप्नोति इति भावः ।
 </details>

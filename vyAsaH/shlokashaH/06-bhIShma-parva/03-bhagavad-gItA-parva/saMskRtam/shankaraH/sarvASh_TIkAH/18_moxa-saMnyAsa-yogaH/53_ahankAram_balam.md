@@ -154,6 +154,12 @@ title = "53 अहङ्कारम् बलम्"
 <details><summary>Mahadeva Sastri</summary>
 
 Having abandoned egotism, strength, arrogance, desire, enmity, property, free from the notion of "mine," and peaceful, he is fit for becoming Brahman.
+
+Egotism: identifying the Self with the body, &c. Strength: that strength which is combined with passion and desire, but not the physical or any other strength: the latter being natural, its abandonment is not possible. Arrogance: which follows the state of exultation and leads to the transgression of dharma, as said in the smṛiti:
+
+“When a man exults, he becomes arrogant, and when he becomes arrogant, he transgresses dharma”—(Âpastamba-Dharmasútra, I-13-4).
+
+Property: though a man is free from all passions of the mind and the senses, he may own so much of external belongings as is necessary for bodily sustenance and for the observance of his duties (dharma); but even this the aspirant abandons; i. e., he becomes a Paramahaṁsa-Parivrâjaka, a saṁnyâsin of the fourth or highest order. He does not regard even the bodily life as his. Peaceful: free from exultation and care. Such a devotee of wisdom is fit to become Brahman.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -232,4 +238,15 @@ Having abandoned egotism, strength, arrogance, desire, enmity, property, free fr
 ब्रह्मात्म-रूपावस्थान-लक्षणं कैवल्यं ब्रह्म-भूयम्, तस्मै ब्रह्म-भूयाय  
 कैवल्याय कल्पते समर्थो भवतीत्यर्थः ।  
 ब्रह्मभवनावस्थानलक्षणफलमाह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अत्र बुद्ध्या युक्त इत्यादीनां ब्रह्मभूयाय कल्पत इति तृतीयेनआन्वयः। विशुद्ध्या संशयविपर्ययशून्यया ऽअहं ब्रह्मास्मिऽ इति बुद्ध्या युक्तः; धृत्या पूर्वोक्तया सात्त्विक्या आत्मानं च मनो नियम्य निश्चलीकृत्य, शब्दादीन्विषयान् ज्ञाननिष्ठार्थशरीरस्थितिमात्रप्रयोजनानुपयुक्तानन्निषिद्धानपि त्यक्त्वा, शरीरस्थितिमात्रार्थेष्वपि तेषु रागद्वेषौ व्युदस्य, विविक्तसेवी जनसंमर्दरहितारण्यगिरिगुहादिस्थितः; चित्तविक्षेपकरहित इति यावत्। लघ्वाशी मितभोजी, निद्रालस्यादिचित्तलयकारिविरहित इति यावत्। यतानि संयतानि वाक्कायमानसानि येन स तथा, यमनियमादिसाधनसंपन्न इत्यर्थः। ध्यानयोगपरः, चित्तस्यात्माकारप्रत्ययावृत्तिर्ध्यानम्, आत्माकारप्रत्ययेन निर्वृत्तिकतापादनं योगः, तत्परः। नित्यग्रहणेन च मन्त्रजपतीर्थयात्रादिकर्तव्यान्तराभावः प्रदर्शितः। ध्यानयोगाविच्छेदार्थे वैराग्यं दृष्टादृष्टविषयवैतृष्ण्यरूपं सम्यग्दृढतयोपाश्रितः; अहंकारम् ऽअहं ब्रह्मध्यानयोगपरो विरक्तोऽस्मि, को वान्यो मत्समः!ऽ इत्यभिमानम्, बलं तद्वासनाबलम्, दर्पं तन्निमित्तकं मदम्, प्रारब्धत्वात्प्राप्यमाणेष्वपि विषयेषु कामं क्रोधं परिग्रहं विमुच्य, निर्ममः देहजीवनमात्रेऽपि ममकारशून्यः, अत एवाहंकारममकाराभावात् शान्तः उपरतसर्वकर्मा परमहंसपरिव्राजकः ब्रह्मभूयाय ब्रह्मसाक्षात्काराय कल्पते समर्थो भवति। ब्रह्मभूयस्य तदज्ञाननिवर्तकब्रह्मसाक्षात्कारमात्रपर्यवसायितया साक्षात्कारस्य ताच्छब्न्यं द्रष्टव्यम्॥  
+अथ केन क्रमेण ब्रह्मभूयाय कल्पत इत्यत्राह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+किंच अहंकारमिति । पुनः कथंभूतः मुमुक्षुः । अहंकारं देहे अहं इति अनुकरणं चेत्यपरं बलं वैदिकक्रियानिवर्तनसामर्थ्यं च दर्प धनाढ्यतया पराभवहेतुं च कामं सर्वाभिलाषं चेत्यपरं क्रोधं प्रसिद्धं चेत्यपरं परिग्रहं जायापुत्रादिपरिग्रहं विमुच्य त्यक्त्वा निर्ममः निर्गतः गतः मम देहो मदीय इति ममता यस्मात्सः निर्ममः ममताशून्यः अत एव शांतः निर्विकारः एवंलक्षणः मुमुक्षुः ब्रह्मभूयाय ब्रह्मभावाय कल्पते योग्यो भवति ।
 </details>

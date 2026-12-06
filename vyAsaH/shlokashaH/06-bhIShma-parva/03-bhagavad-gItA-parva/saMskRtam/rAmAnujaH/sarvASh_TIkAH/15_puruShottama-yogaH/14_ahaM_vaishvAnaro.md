@@ -48,6 +48,8 @@ The Supreme Person who has the Soma, digestive fire etc., as his glory (Vibhuti)
 <details><summary>Govindacharya</summary>
 
 'Becoming Vaiṣvānara, I do take possession of the bodies of living creatures; and joined with Prāṇa and Apāna, do digest the four-fold food.'
+
+Vaiṣvānara=the digesting heat in the stomach. That, I become in the bodies of all living beings (prāṇayaḥ), and joined with the varieties of vital breath, viz., Prāṇa and Apāna, digest the four classes of food which they eat, viz: that which is (1) chewed (khādva), (2) sucked (ṣoshya), (3) licked (lehya) and (4) drunk (peya).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -162,4 +164,11 @@ www.sadgopan.org Page 31 of 52
 that which is taken through tongue by licking, पेय – liquids which are drunk.  
 प्राणापानसमायुक्त: - As told in अपानप्राणयोर्मध्ये प्राणापान समाहित: । समन्वित: समानेन सम्यक् पचति पावक: (भा.  
 आनु. 246-23), the fire which glows due to the functions of air helps in digestion is the bhaava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I am (Bhagavaan Sri-Krishna) becoming the Digestive-Fire (JaTara-Agni in the stomach) and function within the stomach of all beings. In association with the inhaling and exhaling breaths (PraaNa and Apaana), I digest the four kinds of food.
+
+(The 4 kinds of food people eat are bhakshya, bhojya, lehya, choshya – those which are chewed, sucked, licked and drunk. Chandhogya-Upanishat-5-11-2, talks about the VaiSvaanara-Vidhya - 1 of the 32 Brahma-Vidhya-s of Bhakthi-Yoga, where the Supreme-Lord Sriman-Narayana is realized as VaiSvaanara:“ ते ह सम्पादयाञ्चक्रुर् उद्दालको वै भगवन्तो ऽयम् आरुणिः सम्प्रतीमम् आत्मानं वैश्वानरम् अध्येति तꣳ हन्ताभ्यागच्छामेति तꣳ हाभ्याजग्मुः ॥“ )
 </details>

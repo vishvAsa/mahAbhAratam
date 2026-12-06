@@ -104,7 +104,25 @@ and be without the 'sense of possession,' without the idea of mineness with rega
 
 <details><summary>Govindacharya</summary>
 
-'Let the (karma)-yogī, alone and in secret,—checking the thoughts of the mind,—rid of desires and belongings,—constantly practise ātma-concentration.'footnote{Cp. Bh: Gi: XIII-10.}
+'Let the (karma)-yogī, alone and in secret,—checking the thoughts of the mind,—rid of desires and belongings,—constantly practise ātma-concentration.'[^gov_v_6_10_1]
+
+[^gov_v_6_10_1]: Cp. Bh: Gi: XIII-10.
+
+Yogī is he who walks the path of Karma-yoga as explained already.
+
+Satatam, constantly, means: daily, at fixed times set apart for meditative practice.
+
+Ātmānaṁ yuñjīta means: let concentration on ātma be attempted, i. e., let attention be closely directed so as to clear the way for ātma-vision.
+
+Rahasi = sequestered or in secret, i. e., in a retired place, free from men and sounds.
+
+Ekākī = solitary or alone, without a companion (or a disciple).
+
+Yata-chitt-ātma; ātma = mind, chitta stands for the thought-changes which rapidly occur in the mind. Hence the term means: 'checking the capricious stream of thought,' or 'restraining the fugitive nature of the mind.'
+
+Nirāṣī = to be weaned from every other desire save that for ātma.
+
+Aparigrahaḥ = to be quit of every possession or property save ātma.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -245,4 +263,11 @@ applicable here is that which is to be given up and so निरपेक्ष:
 अपरिग्रहः - तद्व्यतिरिक्ते कस्मिश्चि  
 द् अपि ममतारहितः – The word परिग्रह means स्वीकार – accepting  
 knowingly. So that is to be given up is told as ममतारहित: not having the idea of ‘mine’.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A Yogi (Karma-Yogi) must always keep his mind focused on Yoga, remain alone, control his mind and thoughts (not to wander after sense-objects), free from any and all desires (for material acquisitions & posessions) and avoid any and all possessions, and should meditate with a pure mind, on the nature of the Soul and the Super-Soul.
+
+(A Yogi should always remain alone, in a solitary place, devoid of noise and crowd and control the mind and thoughts and focus them only on Bhagavaan Sri-Krishna. That Yogi must not crave for any material possessions and must depend on the Supreme Lord Sriman-Narayana, only for the bare minimum basic day-to-day needs, just to live).
 </details>

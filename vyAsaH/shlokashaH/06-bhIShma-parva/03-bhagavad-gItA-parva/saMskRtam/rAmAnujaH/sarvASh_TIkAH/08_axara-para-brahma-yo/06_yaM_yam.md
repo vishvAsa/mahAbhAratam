@@ -68,6 +68,8 @@ As the final thought results only about an object previously contemplated upon,
 <details><summary>Govindacharya</summary>
 
 'With whatever idea, occupying his thought, one leaves the body, at time of death, that he becomes, Kaunteya!, as a result of his constant brooding over that (idea).'
+
+Whatever image prominently floats in one's thought at the hour of death, and he leaves his body with that as the last thought, that he becomes after death (thought becomes form.) The last thought will naturally be of the kind over which one will have been constantly brooding during his lifetime.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -188,4 +190,11 @@ chetanas how they will get the right kind of smruti in the end and how will they
 and then found varaha charama sloka where Bhagavan says अहं स्मरामि मद्भक्तम् – a prapanna  
 
 need not worry as Bhagavan himself will remember such a one and take him to uttama gati. Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! Whatever a person remembers in the last moments while leaving this body, that person will become that remembered one only, because that person was always dwelling in that thought while living.
+
+(Those thoughts that we all constantly brood on, will create an indelible impression in our minds and those thoughts only will come to our mind at our last minute and we get that kind of body only in the next birth. Best example is King Bharatha, also known as jada-Bharatha, renounced everything and was spending his time in meditation in a forest. But, he became a deer in the next birth, as he was thinking of a deer in his last moments - Srimath-Bhagavatham 5th Canto – 8th Chapter. So, in the next life, we will become what we think of in our last moments in this life).
 </details>

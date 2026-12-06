@@ -346,6 +346,88 @@ The Lord said Listen attentively to My words imparting knowledge to you, by whic
 <details><summary>Govindacharya</summary>
 
 ‘Hearken, Pārtha! how thou canst know Me, with certitude, in My finality, by thy mind placed in love with Me; and—relying on Me—by engaging in (bhakti-)yoga.’
+
+‘For Gain of God-ver'ty's true Essence' Presence Blest,' ‘Love,—fruit of deeds' and thoughts' wit—is by Mid-six exprest.’ Śrī Yogī Pārthasārathy Aiyangār.
+
+Śrī Yāmunâchārya.
+
+‘The truths of Div’nity; how matter veils the same.’ The Div’sions of the Saints; of faiths; is Sevens’s theme.’
+
+IN the the first Six Lectures (constituting the First Division of the Bhagavad-Gītā, called Psychocrasy), the subject-matter discussed was with reference to how ātma-cognition may be attained by the aspirant, by adopting the Path of Karma, founded on the recognition of ātma.
+
+Ātma-cognition (or ātma realized) is ancillary to the incessant devotion—upāsana[^gov_7_1_1]—by which to effect communion[^gov_7_1_2] with Śrī-united-Nārāyaṇa[^gov_7_1_3], (or Theocrasy), Who is the ultimate Supreme Goal for any one to reach, Who is the Supreme-Great (Parabrahma),[^gov_7_1_4] the Indefective (niravadya = Perfect), the sole Uncaused Cause of the Universe, the Omniscient, the All-pervading Spirit, the Infallible-willed, the Great Lord of universal empire.
+
+[^gov_7_1_1]: 'Lit: 'dwelling near,' means constant reflecting or meditating on the God-head, so as to bring about a coalescence of one's being with God's essence. Upāsana is synonymous with Bhakti, Dhyāna and Vedana; see Proem to Lect. iii.
+
+[^gov_7_1_2]: The Consort of (Nārāyaṇa,) the Emblem of Mercy &c., the Universal Mother and Mediatrix (or the Mother of God), See note 1, p: 6.
+
+[^gov_7_1_3]: See note 5 p. 8.
+
+[^gov_7_1_4]: See note 3 p. 8.
+
+Now, in the Mid-Section of Six Lectures (constituting the Second Division of the Bhagavad-gītā, called Theocrasy-. Lect: VII to XII), the subject-matter discussed is the nature of the Supreme-Great (Param-brahma),[^gov_7_1_5] the Supreme-Spirit (Parama-purusha),[^gov_7_1_6] and the mode of lovingly devoutly meditating on Him, called Upāsana or Bhakti.
+
+[^gov_7_1_5]: See note 3 p. 8.
+
+[^gov_7_1_6]: See note 4, p: 21.
+
+This mode of devout love called Bhakti, is summarized in the closing Lecture (of this Lay, Divine) in such language as:—
+
+(Yataḥ pravṛittiḥ &c): ‘Man attains perfection by rendering worshipful service to Him from Whom all beings receive their impulses, by Whom all this is pervaded.’ (XVIII-46); and closing up with:—
+
+(Vimuchya etc.): ‘Resigned, become selfless and calm, one makes for becoming Brahma-like’ (XVIII-53).
+
+(Brahma-bhūtaḥ etc). ‘The brahma-like, ātma-purified (saint), grieveth not, yearneth not. Equanimous to all beings, he obtains supreme Bhakti.’ (XVIII-54).
+
+This constant meditation (upāsana) of the form of Love (bhakti), constituting the mode by which to reach the Supreme (God), is what is declared in the Vedānta passages:
+
+‘Knowing (or meditating on = viditva) Him alone thus, doth one cross over mortality.’[^gov_7_1_7]
+
+[^gov_7_1_7]: Śvet: Up⁰: III-8: (Tam evam viditvā-2ti mṛityum eti).
+
+‘Knower of him = (vidvān), thus becomes immortal here’;[^gov_7_1_8] analogous with passages:—
+
+[^gov_7_1_8]: Tait: Araṇ: III-12-7: (Tam evam vidvān amṛita iha bhavati), also see Purusha: Sukta.
+
+‘O (Maitreyī) !, Ātmā alone is to be seen......intently contemplated on etc.’[^gov_7_1_9]
+
+[^gov_7_1_9]: Bṛi: Up°: II-4-5: (Ātmā vā are ! drashtavyo..........nididhyāsitavyaḥ).
+
+‘The all-seeing Ātmā alone is to be worshipped.’[^gov_7_1_10]
+
+[^gov_7_1_10]: Bṛi: Up°: I-4-15: (Ātmānam eva lokam upāsīta).
+
+‘Mind being pure, meditation is firm ; meditation being fixed, all knots untie.’[^gov_7_1_11]
+
+[^gov_7_1_11]: Chh: Up°: VII-26-2: (Satva-ṣuddhau dhṛivā smṛitiḥ &c).
+
+‘The knot of the heart is cut asunder, all doubts get vanished, and all deeds (karmas) do perish, to him to whom He is manifest’[^gov_7_1_12] etc., etc., in which the terms dhyāna, upāsana, etc are synonymous, expressive of the continuity of reflection or contemplation on the Divine (smṛiti), so intensified as to approach to the characteristic of perceptive experience.
+
+[^gov_7_1_12]: Muṇḍ. Up°: II-2-8: (Bhidyate hṛidaya-granthiḥ...........tasmin dṛishte par-āvare).
+
+Again in the Upanishad-passage :
+
+‘Not by deliberation is this ātma gained, nor by concentration, nor by much hearing (learning), but is gained by him whom He may elect, and to whom He may reveal His essence.’[^gov_7_1_13], conclusively affirms that what the term Upāsana connotes is that incessancy of Divine Meditation of an ecstatically blissful kind;—which makes the Divine to descend to the devotee,—blissful or felicitous by reason of the Object of meditation, viz., the Divinity itself, being the Object of Love.
+
+[^gov_7_1_13]: Kaṭh. Up°: II-23: (Nā-2 yam ātma pravachanena labhyo na medhayā na bahunā ṣrutena, yam evaisho vṛiṇute &c).
+
+That this self-same Upāsana is Bhakti, is declared by the definition :—
+
+‘Constant memory, coupled with Love, is denominated Bhakti.’[^gov_7_1_14]
+
+[^gov_7_1_14]: Sneha-pūrvam anudhyānam Bhaktir ity abhidhīyate.
+
+That the terms Upāsana and Bhakti are equivalent in sense, is also evident from such passages as:— ‘The knower of Him thus, becomes immortal here; no other Path to liberation (ayana) exists.’[^gov_7_1_15] (Nā-ham vedaiḥ etc): ‘Not by Vedas, not by austerities, not by gifts, and not by sacrifices, am I to be seen thus, as thou hast seen’. (xi-53) (Bhaktyā tv-ananyayā etc.,): ‘By exclusive Bhakti alone, Arjuna! am I possible to be seen thus, known thus, and essentially penetrable, Parantapa!’ (xi-54). Thus the Seventh Lecture in this Middle Division of the Gītā treats of:— (1). The essential nature of Paramapurusha (the Supreme Spirit), the Object of meditation (upāsana); (2). The occultation of this Divine Nature, caused by matter's veil; (3). The resignation of oneself to Him, in firm faith (prapatti) so as to be able to tear this veil; (4) The classification of the upāsakas (meditators) who have chosen this Path of Bhakti. And, (5). The pre-eminence among them of those known as jñānis (God's own Saints).
+
+[^gov_7_1_15]: Tait: Āraṇ: III-2-7. ‘Tam evam vidvan amṛita iha bhavati, nānyaḥ pantha ayanaya vidyate.’ (Śvet: Upa: III. 8, and VI. 15., Tait: Āraṇ: III. 13.)
+
+Śrī Bagavan addresses (Arjuna):—
+
+‘Mayy-āsakta-manāḥ’: means he whose mind is, in friendly spirit, set on Me; so much is he attached to Me and so impassionately doth he love Me that if he should ever happen to be separated from Me, even for a moment, or should chance to suspend his thoughts for a moment from musing on My attributes, or on My doings, or should perchance forget for a moment to think of the magnificence of My universal Divine Estate, that would suffice to imperil his very existence.
+
+‘Mad-āśrayaḥ’=reliant on Me=he who exclusively trusts to Me as his Prop, without which he could not stand.
+
+Thus, listen, how thou canst learn by what I am going to tell thee, how one of the above description, who engages in (bhakti-)yoga, or Love-full Divine meditation, can know Me in all my total perfection as I am, and as I am in very truth.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -551,4 +633,11 @@ realities and so it needs lot of concentration. It is said in Kathopanishat that
 लभ्य: शृण्वन्तोऽपि बहवो यं न विद्यु:. Even hearing about such great truths or realities is very very  
 
 difficult and not available to many and so on.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “O PaarTha! (PRuTha’s son, Arjuna) Focus your mind on Me only and have Me only for your support and practice Yogic contemplation on Me. Listen, how you can know Me completely, and without any doubts.
+
+(Kunthi’s original name is PRuTha and PRuTha’s son is ParTha, Arjuna. Without knowing the Supreme Lord Sri-Krishna, everyone, be that a god or a human, is just restless, as it happened in the case of Brahma, Sankara and Indhra etc.., gods. With pure and overwhelming love for the Supreme Lord Sri-Krishna, a tranquil state comes naturally to all of us and all the Souls can rest on Him, peacefully. That is why all our puurva-Aachaarya-s told us to do saraNaagathi at the Lotus Feet of the Supreme Lord Sri-Krishna, who alone can help us all, without any consideration as to – our family of birth, man or a woman or our past sins / mistakes committed).
 </details>

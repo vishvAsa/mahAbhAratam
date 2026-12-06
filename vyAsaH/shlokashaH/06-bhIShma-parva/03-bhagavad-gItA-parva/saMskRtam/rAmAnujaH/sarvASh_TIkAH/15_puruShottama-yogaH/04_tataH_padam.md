@@ -150,4 +150,27 @@ The tendencies of ancient persons seeking liberation are also ancient. The purpo
 <details><summary>Govindacharya</summary>
 
 'Let Him the Primal Purusha alone be sought as the Refuge—He from Whom is the old will with derived.'
+
+He is Primal or the Beginning of everything, as declared in such Stanzas as:
+
+'By Me the Presider, matter begets all the Mobiles and the Immobiles' (Gī : IX-10).
+
+'I am the Origin of all, from Me operates everything' (Gī: X-8).)
+
+'Naught whatsoever higher than I the Primal Purusha; exists, Dhanañjaya!' (Gī: VII-6½); and let Him therefore be sought as the Refuge, inasmuch as all old material instincts in the shape of attachment for Guṇa-charged enjoyments proceed from Him, the all-Creator (vide, Gī: XIV 3 and 4).
+
+I Myself have already declared:—
+
+'Verily is this My divine Māyā Guṇa-full, hard to surmount. Those who resort to Me alone as their Refuge, do pass this Māyā' (Gī: VII-14).
+
+A variant in this Stanza is 'prapady-iyataḥ.' Instead of 'prapadyed-yataḥ.' In this case the division of the former compound term would be 'prapadya, iyataḥ'; The interpretation of the Stanza would then stand thus:--
+
+'By the mere step taken (iyata) viz., of having taken Him as Refuge, all those (spiritual) instincts of old will awaken in him. Instincts are impulses which are means to dispel all ignorance etc. They are called old because they are the instincts of the ancient moksha-seekers, (mumukshus) for they of old sought Me alone as their Asylum, and became released from bondage.—'
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”Then, one has to seek the Supreme goal, attaining which one will never return (to this mundane world of repeated Births-&-Deaths, called Samsaara). One has to seek that Absolute Surrender (Prapaththi – SaraNaagathi – Bhara-SamarpaNam - Bharanyaasam) at the feet of that Primeval Purusha (the Aadhi-Purusha, Bhagavaan Sri-Krishna), from whom originated all this ancient activity of creation etc.., .
+
+(Let us all be fortunate to focus on a few facts - Bhagavaan Sri-Krishna very clearly said, in Bhagavad-Gita (B-G) to help us all to attain Salvation: 1: Under HIS Lordship, PrakRuthi creates moving and non-moving entities – chara and achara – humans, animals and plants etc., in B-G 9-10: मयाध्यक्षेण प्रकृतिः सूयते स-चराचरम् । 2: Bhagavaan Sri-Krishna is the Origin of all and from Him, all creation comes out, starting from Brahma: BG-10-8: अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते । 3: That there is NOTHING Superior to Bhagavaan Sri-Krishna and that He holds all these Universes in-tact, is very clearly said in B-G 7-7: मत्तः परतरं नान्यत् किञ्चिद् अस्ति धनञ्जय । 4: That the Divine Maaya of Bhagavaan Sri-Krishna, made up of the three GuNa-s, can never be overcome, EXCEPT by absolute Surrender – SaraNaagathi at His Holy Feet, is clearly said in B-G 7-14: दैवी ह्य् एषा गुण-मयी मम माया दुरत्यया । माम् एव ये प्रपद्यन्ते मायाम् एतां तरन्ति ते ॥
 </details>

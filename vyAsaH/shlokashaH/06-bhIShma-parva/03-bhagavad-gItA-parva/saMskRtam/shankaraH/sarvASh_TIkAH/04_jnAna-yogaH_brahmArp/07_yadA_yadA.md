@@ -99,6 +99,12 @@ Why;
 <details><summary>Mahadeva Sastri</summary>
 
 Whenever there is a decay of religion, O Bhârata, and an ascendency of irreligion, then I manifest Myself.
+
+When and for what purpose is He so born?—The answer follows:
+
+Religion: Dharma as embodied in the institution of castes (varṇa) and religious orders (âśrama) which are the means of attaining worldly prosperity and salvation. Whenever there is a decay of religion (Dharma),... I manifest Myself through Màyà.
+
+For what purpose?
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -120,4 +126,25 @@ Whenever there is a decay of religion, O Bhârata, and an ascendency of irreligi
 तदा तदा हे भारत ! आत्मानम् उक्त-लक्षणं मायया सृजामि ।  
 स्वेच्छाशक्त्या अवतरामीत्यर्थः ।  
 एवं महता प्रयत्नेन किम्-अर्थम् अवतारं करोषीत्यत्राह—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+७ ॥ पूर्ववदिति । सृजामीतिव्याख्येयम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+न जीवस्येव ममावतारे कालनियमोऽस्ति; किं तु यदा यदा धर्मस्य वेदविहितस्य प्रवृत्तिनिवृत्तिलक्षणस्य ग्लानिर्हानिर्भवति, यदा यदा च अधर्मस्य वेदनिषिद्धस्य अभ्युत्थानमुद्भवो भवति, तदा आत्मानं देहं सृजाम्यहमेव स्वेच्छया । न तु कर्मणस्तत्र कारणत्वेनानुप्रवेशोऽस्तीत्यर्थः ।  
+तत्किं धर्मस्य हानिरधर्मस्य च वृद्धिस्तव परितोषकारणं येन तस्मिन्नेव काले त्वमाविर्भवसीत्यर्जुनस्य सविनोदाशङ्कायाम्, नेत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यदा यदेति । हे भारत ! हे भरतवंशोद्भव ! यदा यदा यस्मिन् यस्मिन् काले धर्मस्य वेदविहितस्य धर्मस्य ग्लानिः हानिः भवति । हीति निश्चयेन । अधर्मस्य वेदनिषिद्धस्य अधर्मस्य अभ्युत्थानं आधिक्यं भवति तदा तदा तस्मिन् तस्मिन् काले अहं आत्मानं देहं सृजामि दर्शयामि ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+- तच्च जन्म कदा किमर्थं च ? इत्यत्रोच्यते- - यदा यदा यस्मिन्यस्मिन्काले धर्मस्य प्राणिनामभ्युदयस्य निश्श्रेयससाधनस्य ग्लानिर्भवति । अधर्मस्य यदाऽभ्युत्थानमुद्भवो भवति तदाऽहमात्मानं सृजाम्युत्पत्त्यामीति ।
 </details>

@@ -142,6 +142,8 @@ Noticing Arjuna to have become afraid, and withdrawing the Cosmic form, reassuri
 <details><summary>Mahadeva Sastri</summary>
 
 I wish to see Thee as before, crowned, possessed of the club, with the discus in the hand, in Thy former form only, having four arms, O Thousand-armed, O Universal Form.
+
+Thy former form: as the son of Vasudeva. Thousand-armed: referring to the Universal Form manifested at present. Withdrawing Thy Universal Form, do Thou put on Thy former one.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -171,4 +173,14 @@ I wish to see Thee as before, crowned, possessed of the club, with the discus in
 यत एवम् अतो न पुनर् उक्तिः ।  
 अर्जुन-प्रत्ययहेतुं विश्वरूपम् उपसंहृत्य  
 तद् दर्शनतो भीतम् अर्जुनं प्रिय-वचनैराश्वासयन् श्री-भगवानुवाच — मयेति त्रिभिः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+किरीटिनं गदिनं चक्रहस्तं च त्वामहं द्रष्टुमिच्छामि । ननु पश्यस्येव किरीटादिमन्तं माम्; उक्तं हि त्वयैव ऽकिरीटिनं गदिनं चकिणं च तेजोराशिम्ऽ इति तत्किमुच्यते द्रष्टुमिच्छामीति ? तत्राह— तथैवेति । यथा त्वं पूर्वं किरीटादिमांस्तथैव त्वां द्रष्टुमिच्छामि, न तु दुर्निरीक्षतेजोराश्यनन्तकिरीटगदाचक्रादिरूपमित्यर्थः । तस्मादिदानीं सहस्रबाहुत्वविश्वरूपत्वादिनोपलक्ष्यमाणमिदमुपसंहृत्य तेनैव चतुर्भुजेन वसुदेवनन्दनरूपेणाविर्भव ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तदेव रूपं दर्शय इति उक्ते सति किं तद्रूपं इत्यपेक्षायामाह । किरीटिनमिति । अहं तथैव यथापूर्वमेव त्वां द्रष्टुं अवलोकितुं इच्छामि इच्छां करोमि । कथंभूतं त्वाम् । किरीटिनं किरीटोस्यास्तीति किरीटी तम् । पुनः कथंभूतम् । गदिनं गदा यस्यास्तीति गदी तं गदिनं गदावंतम् । पुनः कथंभूतम् । चक्रहस्तं चक्रं सुदर्शनं हस्ते यस्य सः चक्रहस्तः तम् । हे सहस्रबाहो ! हे विश्वमूर्त्ते ! इति संबोधनद्वयेन विश्वरूपांतर्धानप्रार्थनया पूर्वाभ्यस्तदर्शनहेत्वभिप्रायेणाह । तेनैव मत्सखिस्वरूपेणैव रूपेण स्वरूपेण त्वं भव । कथंभूतेन रूपेण । चतुर्भुजेन चत्वारः भुजाः हस्ताः यस्मिन् तत् चतुर्भुजं तेन ।
 </details>

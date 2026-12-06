@@ -43,6 +43,8 @@ It also involves studying scriptural texts.
 <details><summary>Govindacharya</summary>
 
 'That is called Oral Austerity, which consists in inoffensive truthful speech sweet and soft, and the reading of the Sacred Writ.'
+
+That is called Oral Tapas, or Austerity of speech, which offends not others, and which consists in uttering truth, and pleasing (priya = sweet) and gentle (hitam = soft or comforting) language, and the recitations of Scriptures (svādhyāya).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -124,4 +126,11 @@ leads to some good. स्
 eligible. This is said to be जपयज्ञ्.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Speaking without causing any hurt or fear and no emotional disturbance in others, always speaking the Truth, pleasant (agreeable), beneficial, practicing the recitation of the Vedhic Hymns etc…, is Austerity of Speech.
+
+(regarding speaking the Truth, the most appropriate teaching is in Manu-Smruthi: सत्यं ब्रूयात् प्रियं ब्रूयात् - न ब्रूयात् सत्यम् अप्रियम् - प्रियं च नानृतं ब्रूयात् - एष धर्मः सनातनः ॥ “ sathyam bruuyaath priyam bruuyaath – na bruuyaath sathyam-apriyam – priyam cha na-anRutham bruuyaath – esha Dharma: sanaathana: “ – Speak the truth, speak only that truth that is agreeable to others. Never speak that truth which is unpleasant to others. Never speak untruth even if it is pleasing to others - this is Good-Old Dharma).
 </details>

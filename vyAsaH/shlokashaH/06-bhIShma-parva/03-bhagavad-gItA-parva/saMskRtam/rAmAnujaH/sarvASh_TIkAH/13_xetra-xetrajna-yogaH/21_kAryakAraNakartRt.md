@@ -139,7 +139,41 @@ The term Guna figuratively represents effects. The self (in Its pristine nature)
 
 <details><summary>Govindacharya</summary>
 
-20½. 'Verily being in matter planted, the soul eats of the matter-bred products.'
+'Matter and Spirit, know, are both beginningless. Know that passions as well as virtues are matter-born.'
 
-'Attachment to qualities (guṇas) is the cause of births in good and evil wombs.'
+Now (1) the beginninglessness of the conjoint state of the two distinct-natured verities, matter and soul, (2) the difference of function which (in union) each is supposed to perform and (3) how these two principles came to be conjoined, will be treated of:
+
+Know that from time out of beginning, exist matter (prakṛiti) and soul (purusha) enmeshed together.
+
+Vikāras=lit: or spirit modifications of properties= unspiritual tendencies or qualities=passions.
+
+Guṇas=lit: qualities=good qualities=virtues. Passions are desire, hatred etc., which forge bondage (bandha); and Virtues are 'Reverence etc,'—qualities which effectuate liberation (moksha).
+
+Matter in union with Soul, perpetuating from item immemorial,—evolved as body (kshetra)—conduces by its modifications of desire, aversion etc., to bind him (the soul); and the same prakṛiti (matter), by its modifications of 'Reverence' etc., constitutes the cause of soul's emancipation.
+
+Kārya=effect=body.
+
+Kāraṇāni=the instruments viz: the senses of perception, the organs of action, with manas (=mind). In the making of these two (body and senses) to function the sou envisaged matter alone is the cause. That is to say that all work—or manifested activity—as means to afford enjoyment or experiences (to the soul) is dependent on matter in its state of 'the field' impulsed by the soul. The soul simply carries with it the function of the 'director' or 'superintendent' (adhishṭhātṛi). In this sense, the following Vedānta Aphorism applies to the soul viz:—
+
+'(The soul is) agent, because Ṣāstra's purport is (then) fulfilled,'[^gov_13_21_1] etc.
+
+[^gov_13_21_1]: Br: Su: II-3-33: 'Kartā ṣāstrārthavatvāt.''
+
+What is agency (or being the doer), to the soul but the being the cause of initiating effort through the medium (or by the governing) of matter?
+
+The soul is the cause for experiencing joy and grief: means that the matter-consorting soul is the seat for such experiences.[^gov_13_21_2]
+
+[^gov_13_21_2]: Consult Bh: Gī: III-27 to 29 in this connection. Also read Bhāg: III-26-9: 'Kārya-kāraṇa kartṛitve etc.'
+
+Thus difference of function each appropriate to matter and soul—when in conjunction,—has been mentioned. Next it is shown how the soul which is inherently fit for self-blessedness, comes to experience pleasures and pains derived from objects (products of matter).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“It is PrakRuthi that is the cause of agency to the body (Kaarya) and the sense-organs (KaaraNa). It is the Self that is the cause of enjoying the pleasures and pains.
+
+(PrakRuthi is always subservient to the Purusha, in this case the Soul / Self. That the Soul is the Karthaa, is well established in the Brahma-Suuthraas 2-3-33 that “ karthaa SaasthraarThavathvaath“. This Self, associated with the body, is experiencing the karma-phalam as pleasures and pains in this life and will continue in future lives).
+
+पुरुषः प्रकृति-स्थो हि भुङ्क्ते प्रकृति-जान् गुणान् -  
+कारणं गुण-सङ्गो ऽस्य सद्-असद्-योनि-जन्मसु ॥१३-२१॥
 </details>

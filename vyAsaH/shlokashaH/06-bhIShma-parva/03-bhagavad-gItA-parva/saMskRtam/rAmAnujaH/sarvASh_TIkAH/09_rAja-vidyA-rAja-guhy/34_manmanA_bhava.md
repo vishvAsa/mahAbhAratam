@@ -362,6 +362,26 @@ Thus, with such a turn of mind you carry on, for pleasing Me alone, your secular
 <details><summary>Govindacharya</summary>
 
 ‘Fix thy heart on Me, be My beloved, be My worshipper, and bend thyself to Me. Mind thus devoted, and giving thyself up to Me, thou shalt gain Myself.’
+
+Man-manāh=My-minded or thy heart set on Me. This means, let thy heart ceaselessly, like the continuous stream of poured oil, be fixed on Me;—Me, the Lord of all;—Me, the Sole Asylum of all excellences, exempt from fault;—Me, the Omniscient;—Me, of Indomitable Will;—Me, the sole Cause of the Universe;—Me, the Parabrahma the Purushottama;—Me of the lotus-like clear and large eyes, and of uniform blue cloud-hue ;—Me of a resplendence as if a thousand suns had simultaneously shone ;—Me, the Nectar-Ocean of loveliness, of arms four, broad and stout, and of effulgent orange-hued raiment,[^gov_9_34_1]—Me, ornate in immaculate diadem, fish-shaped ear-rings, garlands, bracelets, wristlets etc.,—Me, again, the Ocean of infinite Mercy, Compassion, Beauty, Sweetness, Dignity, Bounty, Affection etc.,—Me, the Asylum of all the globes, regardless of differences;—Me, the Sovereign Paramount.
+
+[^gov_9_34_1]: Along with other texts, read ‘yuvā-suvāsāḥ parivītā āgāt’ Yajus, rāhmaṇa: VI-1-3. with reference to the personality of God.
+
+Further, such a heart should be permeated with absorbing love for Me. He is Mad-bhaktaḥ or My beloved. Again let him be madyājī = My worshipper : worship resulting from the delights of enjoying Me in love. Yajna = worship, means the fullness of service that a loving leige renders to his beloved master. Service is of three kinds :—
+
+(1) Aupachārika (= externals of worship such as waving lighted camphor, fanning etc.,) (2) sāmsparṣika, (tactual service, as garlanding, smearing sandal-paste, perfumes etc.,) and (3) ābhyavahārika (= offerings, food, fruit, milk etc.) Yāga is thus rendering all kinds of pleasing services. The meaning is: let thy mind be tutored as to be ever bent on doing such loving service.’
+
+And further bend thyself, or prostrate to Me. This means: let thy mind,—not satisfied with services rendered out of infinite love created by thy communal bliss with Me—be bent in homage and humility to Me, thy Inner Soul.
+
+Mat-parāyaṇaḥ or one who has given himself up, is he to whom I am the Supreme Seat (or State or Rest), or he who, independently of Me, would not exist, and therefore relies on Me.
+
+Thus disciplining thy mind to be one-pointed towards Me, render it strong enough to be able to revel in the delights of communing with Me. Possessed of such a mind and heart (manas) thou shalt attain to Myself. The term ātmā (in the verse) stands for manas or mind.
+
+The import of the verse is: that if with such a prepared manas, thou shouldst meditate on Me, thou shouldst enjoy Me, thou shouldst serve Me, thou shouldst prostrate to Me, and shouldst trust to Me Solely, thou shouldst gain Myself.
+
+Thus, then, in conclusion, thou shalt carry on all thy worldly duties required for thy bodily subsistence, and scriptural duties,—viz: daily, casual etc., ritès—as if all was done to please Me, as done by one who is essentially My leige, and done, being actuated to do so, by Myself. Thou shalt ever in love be engaged in singing My praises, in My services, in bowings etc. Thou shalt contemplate that the Universe is under My rule and guidance, and subsists as essentially My appendage. Thou shalt ponder and reflect over the multitude of My loveable Attributes.
+
+Occupying thyself daily, thus, in devotion of the aforesaid description, thou shalt reach Myself.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -1379,4 +1399,19 @@ the form of unsurpassable love towards Bhagavan – engaging in such upasana is 
 नवमोऽध्यायः  
 
 Page 88 of 88
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Focus your mind on Me (develop that unalloyed love for Me like Pathivrathaa-Bhakthi), become My devotee (render loving devotional service unto Me, always), worship Me always and bow down before Me (do saashtaanga-dhanda-praNaama-s to Me). Always engaging your mind in this kind of pure and unalloyed loving devotional service (practicing true SaraNaagathi), and concentrating your mind on Me and realizing Me as the Only Supreme goal, you will undoubtedly attain Me.
+
+(All devotees who practice this unalloyed loving Devotion to Bhagavaan Sri-Krishna, will certainly be blessed with SaraNagathi and they all will attain Salvation – reach the highest abode of Bhagavaan Sri-Krishna - Sri-VaikunTam. A very similar verse is also there in the 18th Chapter – 65th verse, where Bhagavaan Sri-Krishna promises in the name of Sathyam, that all Truly Surrendered Souls will attain Salvation and reach Him).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे राज-विद्या-राज-गुह्य-योगो नाम नवमो ऽध्यायः ॥९॥
+
+Ithi Srimath Bhagavath-Giithaasu Upanisathsu Brahma vidhyaayaam Yoga Saasthre Sri Krishna Arjuna samvaadhe Raaja-vidhyaa Raaja-guhya Yogo naama navamoDhyaaya: 9
+
+Thus ends the Ninth Chapter named Raaja-vidhya Raaja-guhya Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Bhagavaan Sri-Krishna and Arjuna.
+
+***
 </details>

@@ -34,10 +34,38 @@ title = "14 सर्वतः पाणिपादम्"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-It is manifest in the functions of the various sense-organs, yet bereft of all sense-organs, unattached, yet sustaining everything, without attributes, yet the protector of the qualities.
+With hands and feet everywhere, with eyes, heads and faces everywhere, with ears everywhere, It rests pervading everything in this world.
+
+But if Brahman is neither being nor non-being. then Sruti texts like, “All this is indeed Brahman” (Chh. 3. 14. 1); “All this is nothing but Brahman” (Nri. Ut. 7. 3), will be contradicted. Apprehending such a doubt, the text, showing Brahman’s all-pervasiveness (or being the Self of all) through Its incomprehensible power as described in Sruti texts like, “The supreme power of this Being is said to be manifold, and His knowledge, strength and action are described as inherent in Him” (Svet. 6. 8), says in the five verses beginning with: With hands etc. He who has his hands and feet everywhere, who has his eyes, heads and faces everywhere, with organs of hearing everywhere, i.e., having ears everywhere, —It rests pervading everything in this world, i.e., It remains as the basis of all activity, through its adjuncts such as the hands belongnig to all creatures.
 </details>
 
 <details><summary>Telang</summary>
 
 It has hands and feet on all sides, it has eyes, heads, and faces on all sides, it has ears on all sides, it stands pervading everything in the world.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(13.14–18)*
+
+whose hands and feet are on all sides, whose eyes, heads and faces are on all sides, who dwells pervading everything in the world, who is possessed of all the qualities of the senses (though) devoid of the senses, without attachment (yet) sustaining all things, without attributes (yet) enjoying (a) all attributes, without and within all creatures, immobile and mobile, not knowable because of (his) subtlety, remote yet near, undistributed in all beings, (yet) remaining as if distributed, who is the sustainer of (all) beings, the absorber and the creator (of all); who is the light of all luminous bodies, who is said to be beyond all darkness; who is knowledge, the Object of knowledge, the End of knowledge and seated in the hearts of all.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+With hands and feet everywhere, with eyes, heads and mouths everywhere, with ears everywhere in the universe,—That exists pervading all.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Everywhere THAT hath hands and feet,
+
+everywhere eyes, heads, and mouths;mouths; allhearing, He dwelleth in the world, enveloping all,(14)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Everywhere THAT hath hands and feet, everywhere eyes, heads, and mouths; all-hearing, He dwelleth inthe world, enveloping all; (13)
+
+** सर्वतः पाणिपादं=सर्वतः पाणयः च पादाः च यस्य तत्** everywhere hands, and, feet, and, whose, that; **तत्** that; **सर्वतोऽक्षिशिरोमुखम्=सर्वतः अक्षीणि च शिरांसि च मुखानि च यस्य तत्** everywhere, eyes, and, heads, and, mouths, and, whose, that; **सर्वतः** everywhere; **श्रुतिमत्** possessing ears; **लोके** in the world; **सर्वं**all; **आवृत्य** having enveloped; **तिष्ठति**sits.
 </details>

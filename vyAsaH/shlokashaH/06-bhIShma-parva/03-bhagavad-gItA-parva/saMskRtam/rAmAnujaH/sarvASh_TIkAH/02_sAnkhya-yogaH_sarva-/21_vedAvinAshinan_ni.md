@@ -67,4 +67,15 @@ Let it be granted that what is done is only separation of the bodies from the et
 <details><summary>Govindacharya</summary>
 
 'Knowing this ātmā to be indestructible, eternal and birthless, which person, Pārtha! can, any, kill or cause to be killed?'
+
+Thus, how can any person, knowing ātmā to be eternal by reason of its birthlessness and deathlessness and its inexhaustible nature, destroy any ātmā which dwells in the numerous bodies of celestial, human, animal and vegetable kingdoms? Whom can he kill? How can he kill? How can one cause killing?
+
+Hence ignorance of the true nature of ātmā is the cause of grief that is born by thinking: 'I cause these ātmās to be killed or I kill them.'
+
+Admitting that what happens to the eternal ātmās is but disjunction from bodies, yet it may form good ground for regret that bodies, serving as they do as instruments for enjoying, or for securing enjoyment of, pleasures, should so separate away! Reply (to this objection) :—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (PruTha’s son Arjuna) The wise person (can discriminate between the body and the Soul) knows that the Self as indestructible, never born, unchanging and eternal. How can anyone be the one to kill any Self and which Self is being killed ??
 </details>

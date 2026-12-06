@@ -79,6 +79,12 @@ So the Vedas, Vedic acts and the three stations, expressed by the term 'brahmana
 <details><summary>Govindacharya</summary>
 
 ‘To be implanted in Yajña, Tapas and Gifts, is called SAT; and all acts on that account are by Sat itself designated.’
+
+Hence the settlement of the three Vaidika Castes in Yajña, Tapas and Gifts, (because they follow and observe[^gov_17_27_1] them, is called SAT (good), since they are of an auspicious character. And these acts, Yājna &c. which are for the sake of the Three Castes, are themselves called SAT.
+
+[^gov_17_27_1]: Vish: Sah: Nāma: (Mahā-bhā: Anu: Parva, 149 92)
+
+Hence the relation to (1) Vedas, (2) Vaidika works and (3) The Three Castes implied by the word Brāhmaṇa, of the symbols OM, TAT, and SAT, is denotative of how these differ from what are non-Vedas, and from such as are not Vaidikas.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -255,4 +261,9 @@ After telling about the way the word ‘sat’ is derived and also its use, the 
 थातॄणां स्थापकानां च वेदानां सच्छब्दार्थान्वयोऽर्थादुच्यते. By the word sthiti, those who are established in  
 
 these and the Vedas which help one perform those karmas are meant. The purpose of telling this here is for the purpose of anushthaana. Page 46 of 48
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The firm belief (Complete adherence to Scriptures) in the Vedha-s, the Sacrifices –Yajna-s, austerities - thapasya and gifts of charity – dhaana, are also called SATH and all acts undertaken for such purposes to yield the desired results are also called SATH.
 </details>

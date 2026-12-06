@@ -35,9 +35,35 @@ title = "26 सद्भावे साधुभावे"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 'Sat' is used to denote existence and goodness; so also, O Pārtha, the word 'Sat' is used for any auspicious act.
+
+The auspiciousness of the word 'Sat' is being stated in the two verses beginning with: 'Sat' etc. The word 'Sat' is used to denote existence, meaning, for instance, 'Devadatta has sons etc.,' and goodness, excellence, meaning, for example, 'Devadatta's sons are excellent.' So also the word 'Sat' is used, or is apt, for any auspicious, sacramental, act like marriage, (as when we say), 'This act is auspicious (Sat).'
 </details>
 
 <details><summary>Telang</summary>
 
 'Sat' is employed to express existence and goodness; and likewise, O son of Prithâ! the word 'Sat' is used to express an auspicious act. Constancy in (making) sacrifices.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Uttering TAT, the various rites of sacrifice, penance, and gifts, without expectation of fruit, are performed by those that are desirous of deliverance. SAT is employed to denote existence and goodness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The word Sat is used in the sense of reality and of goodness; and so also, Pârtha, the word Sat is used in the sense of an auspicious act.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+"SAT" is used in the sense of reality and
+
+goodness ; likewise, O Pârtha, the word " SAT "is used in the sense of a good work.(26)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+“SAT” is used in the sense of reality and goodness likewise, O Pârtha, the word “SAT” is used in the sense of a good work.(26)
+
+**सद्भावे** in (reference to) reality; **साधुभावे** in (reference to) goodness; **च** and; **सत्** being; **इति** thus; **एतत्** this; **प्रयुज्यते** is spoken; **प्रशस्ति** in praiseworthy; **कर्मणि** actions; **तथा** also; **सत्** Being; **शब्दः** word; **पार्थ** O Pârtha; **युज्यते** is used.
 </details>

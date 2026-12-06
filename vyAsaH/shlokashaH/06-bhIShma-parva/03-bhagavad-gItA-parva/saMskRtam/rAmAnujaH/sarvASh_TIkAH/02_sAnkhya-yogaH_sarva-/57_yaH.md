@@ -52,7 +52,15 @@ Sri Krsna now mentions the next lower state.
 
 <details><summary>Govindacharya</summary>
 
-‘His will (or consciousness) is (said to be) established who, nowhere, forms attachments; who neither exults when an auspicious event may befal, nor abhors an inauspicious event befalling.’footnote{This stage is called Vyatireka-Samjñā,}
+‘His will (or consciousness) is (said to be) established who, nowhere, forms attachments; who neither exults when an auspicious event may befal, nor abhors an inauspicious event befalling.’[^gov_v_2_57_1]
+
+[^gov_v_2_57_1]: This stage is called Vyatireka-Samjñā,
+
+Nowhere forming attachments: means, to be in an indifferent, (passive or unconcerned) attitude. Auspicious is the event when something liked happens; inauspicious is that, when a thing detested happens. So be not over-joyed at the one, and be not hateful towards the other.
+
+This man also is the will-cultured (sthita-prajñaḥ).
+
+The next lower stage still, is:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -121,4 +129,9 @@ due to प्रारब्धकर्म or दैवागत. This means wi
 controlled yet also, he will withdraw his मनो  
 ापार in order to control  
 राग etc.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“He who has no attachment and liking for anything, remains indifferent to good and evil, neither rejoices nor hates anything. Such person’s wisdom is firmly established. (and this stage is still at a lower level than the one given in verse-56 above).
 </details>

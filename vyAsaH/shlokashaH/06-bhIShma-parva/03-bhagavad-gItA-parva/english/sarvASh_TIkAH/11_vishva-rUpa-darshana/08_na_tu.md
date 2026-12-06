@@ -35,9 +35,45 @@ title = "08 न तु"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But you will not be able to see Me just with these eyes of yours ; I am giving unto you the celestial eye, behold My divine miracle.
+
+With respect to what Arjuna said, "If you think I can see", etc., it is stated : But you etc. But you will not be able to see Me just with these physical eyes of yours. Therefore I am giving unto you the celestial eye, supernatural eye of illumination. Behold My divine Yoga or miracle, the marvellous capacity of bringing to pass things that have never taken place.
 </details>
 
 <details><summary>Telang</summary>
 
 But you will not be able to see me with merely, this eye of yours. I give you an eye divine. (Now) see my divine power.
+</details>
+
+<details><summary>Ganguli</summary>
+
+I give thee celestial sight.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But thou canst not see Me with these eyes of thine; I give thee supersensuous sight; behold My Yoga Power Supreme.
+
+> *Note:* Me—in My Universal Form.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+And eyes,- on every side  
+Perfect, diversified;  
+And nowhere end of Thee, nowhere beginning,  
+Nowhere a centre! Shifts-  
+Wherever soul's gaze lifts-  
+Thy central Self, all-wielding, and all-winning!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But verily thou art not able to behold Me with these thine eyes; the divine eye I give unto thee. Behold My sovereign Yoga.
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But verily thou art not able to behold Me with these thine eyes; the divine eye I give unto thee. Behold My sovereign Yoga.
+
+**न** not; **तु** indeed; **मां** me; **शक्यसे** canst (thou); **द्रष्टुम्** to see; **अनेन** with this; **एव** even; **स्वचक्षुषा** with own-eyes; **दिव्यं** divine; **ददामि** give (I); **ते** of (to) thee; **चक्षुः** the eye; **पश्य** behold; **मे** my; **योगं** yoga; **ऐश्वरं** sovereign.
 </details>

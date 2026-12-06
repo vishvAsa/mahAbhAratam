@@ -108,4 +108,31 @@ This Yoga must be practised with the determination of its nature as such from th
 <details><summary>Govindacharya</summary>
 
 'Know, that is called meditation (yoga),—the disunion from union with pain; that, into which one, with misery-less mind, shall positively penetrate.'
+
+That meditation, wherein, by dint of practice, the completely abstracted mind feasts, i. e., wherein it gets transported with ecstatic felicity;
+
+Wherein, the mind, perceiving ātma, attains supreme contentment, leaving nothing else to be desired for;
+
+Wherein is experienced by the intellect, that ineffable bliss, beyond the range of the senses to comprehend.
+
+Wherein, established, one does not desire to give up the exquisite happiness felt;
+
+Which (meditation) when achieved, one, even in the hours of non-meditation, does not think there is any higher gain;
+
+That, wherein established, one, whether immersed in its (meditation's) depths or risen therefrom (virataḥ), is not shaken by afflictions even as grave as the bereavement[^gov_6_23_1] (by death) of bright and good sons etc.,
+
+[^gov_6_23_1]: [Printed as a bare vertical stroke: '1']
+
+Learn that is called meditation which shall sever connection with affliction; or meditation is that which is antithetical to affliction.
+
+Knowing the nature of meditation to be such, one should enter its portals with the mind steeped in faith (or certitude), and freed from all embarassments, i, e., a mind happy and contented.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Yoga means getting liberated from all kinds of association with misery. This exalted state called Yoga, must be practiced with utmost determination and with a mindset that is free from any and all types of despondency, however difficult the situation may be.
+
+(Yogi-s meditated on Sri-Krishna - VaSishta, Suura-dhas, Miirabai, etc..,)
+
+(Our Misery can be of three types – thaapa-thraya - AaDhya-aathmika, AaDhi-bhauthika and AaDhi-dhaivika. AaDhya-aathmika is pertaining to the Aathma, our Soul being embodied in this body and going through some physical and mental diseases like cancer, leprosy, attachments, separations, anxiety etc…, . AaDhi-bhauthika is pertaining to the other bhuutha-s, like tigers, snakes and enemy human beings. AaDhi-dhaivika is pertaining to the gods, like floods, fires, Earthquakes, lightning etc..,).
 </details>

@@ -172,7 +172,11 @@ No translation.
 
 <details><summary>Mahadeva Sastri</summary>
 
-This, the body, O son of Kuntî, is called Kshetra; him who knows it, they who know of them call Kshetrajna.
+In the Seventh Discourse two Prakṛitis (Natures) of the Supreme Lord were shown,—the one composed of the three guṇas and divided eightfold, forming the inferior (aparā) Prakṛiti, because of its being the cause of saṁsāra or mundane life; and the other, the superior (parā) Prakṛiti, forming the very life (jīva), the Kshetrajña or 'the Knower of Matter', being essentially one with the Lord Himself. And through these two Prakṛitis, the Lord becomes the cause of the origin, sustenance and dissolution of the Universe. Now this discourse on Kshetra (Matter) is commenced with a view—by way of describing the two Prakṛitis of Kshetra and Kshetrajña—to determine the essential nature of their possessor, the Lord (Īśvara).
+
+Again, in the last preceding discourse, from verse 13 to the end, the path of the saṁnyāsins who possess the knowledge of Truth,—i.e., what sort of life they lead,—has been described. Now arises the question: Possessed of what sort of knowledge of truth do they become dear to the Lord by following the rule of life set forth above?—The present discourse is also intended as an answer to this question.
+
+That Prakṛiti which is composed of the three guṇas transforms itself into all objective forms, such as the bodies (kārya), the senses (karaṇa), and sense-objects (vishaya), and is combined into various aggregates of the body and the senses, to subserve the two ends of Purusha or Spirit, viz., enjoyment and liberation. Such an aggregate is this, our body. In reference to this body, the Lord says:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>

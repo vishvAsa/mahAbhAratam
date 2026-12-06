@@ -117,5 +117,34 @@ It is present in the heart of all, i.e., It is specially settled, or present in 
 
 <details><summary>Govindacharya</summary>
 
-'In brief has thus been told (thee what is) Kshetra, Knowledge and the Knowable. My Bhakta, well knowing this, is fitted for My state.'
+15½. ‘Undivided among beings, it abides as divided.’
+
+'And as supporter of elements it is to be known; as devourer and as causer.'
+
+By its intrinsic property of ‘knower,’ it is void of divisions, abiding everywhere among creatures, deva, man etc. But to (spiritually) unwise people, it appears divided as: ‘This is deva’; ‘This is man’ etc.
+
+From what is said in the Stanza: ‘He who knows this etc.,’ (Gī: XIII-1), it is understood that the soul being ‘knower,’ it is possible to comprehend it as an entity separate from the body, though in expressions like: ‘I am deva,’ ‘I am man’ etc., it (soul = I) is always comprehended with reference to the body (its cloak). And now it will be shown how to comprehend it as a distinct entity, in other ways :
+
+Inasmuch as it supports or holds together the combination of the elements, earth etc., known as body, it is to be known or is capable of being known as the 'supporter,' as contradistinguished from the 'supported (body).'
+
+Similarly, it is grasiṣhṇu=devourer of material elements such as food. And therefore it is capable of being comprehended as the 'devourer,' as contradistinguished from the 'devoured articles.'
+
+And prabhavishṇu=causer or cause of transformations such as devoured food undergoes, and hence 'causer' of transformations may be inferred from the transformations of food effected.
+
+Inasmuch as no such properties are discovered in a dead body, it is concluded that mere matter-combined Kshetra is incapable of being the 'supporter,' the 'devourer or 'causer.' (Hence soul is to be inferred as such).
+
+Lights are such as those of sun, fire, gem etc., Light of these lights means that which illuminates these or that by the light of which these lights are seen, meaning light of knowledge before which all the luminaries, the sun etc., shine. As for lamp-light and the rest, they but dispel the darkness intervening between the sense of (sight) and its object; the illuminating power of these lights is but limited to such work. (Not so the light of the soul). It is said to be beyond darkness (tamas). The term tamas is designatory of the subtle condition of prakṛiti (=matter). It (soul) transcends even this subtle principle..
+
+Hence jñānam-jñeyam=Comprehensible by intellect or knowledge) as that which is characterized by intelligence (or consciousness=jñānākāra).
+
+It is jñāna gamyam=wisdom-gainable or that what can be reached by wisdom embodied in the qualities: 'Reverence' etc., or by qualities which constitute knowledge by means of which to gain wisdom.
+
+Centred in every heart=Present or seated in the hearts of all creatures, man etc. in a pronounced form.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The Self (the Supreme-Self) is the light of all lights and it is beyond the Thamas (PrakRuthi, in its subtle state is Thamas). It is known as Knowledge, and can be attained only by Knowledge, and it is present in the hearts of all beings.
+
+(even though the Sun, a lamp or a diamond are all luminous objects, it is the effulgence of the Supreme-Self that illuminates them all in the form of Knowledge. And it is only Knowledge that illuminates all objects. The Self is of the form of Knowledge, which means that the Self is SELF-ILLUMINATED or Svayam-PrakaaSa. The Self will manifest in its form as: having independent existence, with Knowledge is called DHARMI-JNAANA. The Self reveals the external world in its attributive Knowledge – DHARMA-BHUTHA-JNAANA. It is the Self that enables us to realise that the Self is Eternal - Nithya, it is atomic – aNu, it is subservient – Sesha to Bhagavaan Sri-Krishna, who is Vibhu - Seshi - Master of all Souls and PrakRuthi).
 </details>

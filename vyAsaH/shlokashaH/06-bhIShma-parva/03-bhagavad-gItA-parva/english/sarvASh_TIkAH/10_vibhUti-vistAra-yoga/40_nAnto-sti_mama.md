@@ -35,9 +35,33 @@ title = "40 नान्तोऽस्ति मम"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 O tormentor of foes, there is no end to My divine glories; these details of My glories I have only stated in brief.
+
+The subject matter of the chapter is being concluded: O tormentor of foes, etc. As My glories are infinite, it is not possible to state them in detail. I have only stated in brief these details of My glories.
 </details>
 
 <details><summary>Telang</summary>
 
 O terror of your foes! there is no end to my divine emanations.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Whatever of exalted things (there is) or glorious, or strong, understand thou that everything is born of a portion of my energy.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+There is no end of My divine attributes, O scorcher of foes; but this is a brief statement by Me of the particulars of My divine attributes.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+There is no end of My divine powers, O Parantapa. What has been declared is illustra-tive of My infinite glory.(40)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+There is no end of My divine powers, O Parantapa. What has been declared is only illustrative of My infinite glory. (40)
+
+**न** not; **अंतः** end; **अस्ति** is; **मम** my; **दिव्यानां** (of) divine; **विभूतीनां** glories; **परंतप** O Parantapa; **एष** this; **तु** indeed; **उद्देशतः** by (way of) illustration; **प्रोक्तः** said; **विभूतेः** of glory; **विस्तरः** extent; **मया** by me.
 </details>

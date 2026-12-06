@@ -102,7 +102,17 @@ By this He makes it clear that He, being the Self of all things, is the ground f
 
 <details><summary>Govindacharya</summary>
 
-'And what the seed of all things is, Arjuna! that itself I am.footnote{Cp. Bh: Gī: XIV-4 and Bhāg: XI-16.} Mutable or immutable, nothing exists that, without Me, can exist.'footnote{Cp. Bh: Gī: VII-6½.}
+'And what the seed of all things is, Arjuna! that itself I am.[^gov_v_10_39_1] Mutable or immutable, nothing exists that, without Me, can exist.'[^gov_v_10_39_2]
+
+[^gov_v_10_39_1]: Cp. Bh: Gī: XIV-4 and Bhāg: XI-16.
+
+[^gov_v_10_39_2]: Cp. Bh: Gī: VII-6½.
+
+What the seed (or soul) is in all things, in whatever condition they be, manifest or inferred (or immanifest) I am that.
+
+Whatever sum of things may be deemed to exist, without Me as their ātma, it cannot so exist.
+
+The purport throughout, thus,—from:—'I am ātma, Guḍākeṣa! enthroned in the hearts of all beings' (Gītā: X-20), up to, 'Movable or immovable, nothing exists without Me but with Me' (Gītā: X-39),—is that the Lord exists in all things as ātma (or Spirit). All things in all conditions are ever united with Me as ātma (Spirit). It is evident from this that what is intended to be shown by sāmānādhikaraṇya, (or communal existence of substance and attribute as one object) is the fact of the Lord dwelling in all things as Spirit (ātma), (or that all things have only a relative existence with reference to the Absolute Spirit).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -582,4 +592,11 @@ as the substances where they reside are also शरीर
 शरीर of Bhagavan.  
 
 of Bhagavan.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (one who does only the Saathvic-karma-s) Among all these created beings, I am the seed (the father who implants the seed) and there is nothing that can exist without Me, be they moving or non-moving beings.
+
+(Bhagavaan Sri-Krishna, as the Super-Self – Antharyaami, is in all moving beings like gods - Sura, humans - Nara and animals - Thiryak and also in the non-moving beings like the plants and trees – SThaavara. A Soul accepts the body of a Sura, Nara, Thiryak or SThaavara, depending on the Karma-Phalam it has to go through with that body).
 </details>

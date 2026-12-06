@@ -66,6 +66,8 @@ Sri Krsna now teaches that the main cause of this Kind of degeneration is lack o
 <details><summary>Govindacharya</summary>
 
 'The man, Kaunteya! who, from these triple dark portals, is rescued, works for souls' good; thence to the Highest End doth he wend.'
+
+The three tamas-doors = doors of darkness, viz: lust, wrath and greed, which beget curious wrong notions regarding Myself. The man who shakes them off, finds he can work for the good of the soul (or employ himself in a manner that is conducive to the advantage of the soul). Having gained (true) knowledge of Myself, he will ever work in harmony, or in a friendly spirit, towards Me. And thence he proceeds to the Highest End = Sublime Goal—Myself.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -214,4 +216,11 @@ Page 46 of 52
 road of samsara.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Kunthi’s son, Arjuna) People who are released from these three gateways (desires, anger and greed) of ignorance (darkness, due to Thamo-Guna, leading to contrary knowledge, math-vipariitha-jnaana-hethubhi:) will work for the betterment of the Self and they will reach the Supreme State (attain Sri-VaikunTam).
+
+(One-in-a-Thousand will think of attaining Salvation and one-in-a-Thousand who are thinking of Salvation, will actually attain Sri-VaikunTam. So, only one-in-a-Million will attain Salvation and serve the Supreme Lord Sriman-Narayana by attaining Sri-VaikunTam, after many many births either by practicing Pure Bhakthi-Yoga or at the end of this life itself by adopting SaraNaagathi as administered by an Aachaarya. The choice is ours – whether we want to be one-in-a-Million OR one-among-the-Million).
 </details>

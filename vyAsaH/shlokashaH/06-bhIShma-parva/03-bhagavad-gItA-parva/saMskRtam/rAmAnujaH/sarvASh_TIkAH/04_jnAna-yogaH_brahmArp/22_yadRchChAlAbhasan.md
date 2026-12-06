@@ -111,7 +111,21 @@ such a person 'is not bound,' i.e., he does not fall into Samsara, though devote
 
 <details><summary>Govindacharya</summary>
 
-'Content with whatever gain may, by chance, befal, above 'pairs',footnote{'Pairs of opposites,' = 'cold-hat's vide, note 3, p: 42.} exempt from malice, equal in success or failure,—though one may act, he is not bound.'
+'Content with whatever gain may, by chance, befal, above 'pairs',[^gov_v_4_22_1] exempt from malice, equal in success or failure,—though one may act, he is not bound.'
+
+[^gov_v_4_22_1]: 'Pairs of opposites,' = 'cold-hat's vide, note 3, p: 42.
+
+One who is content with whatever may spontaneously come to him for the support of existence.[^gov_4_22_1] Dvandv-ātītaḥ is one who has crossed beyond the 'pairs.' This means that he patiently endures the experiences of 'cold-heat'[^gov_4_22_2]-like opposites, which inevitably happen till he reaches the end of the Means (i. e., the Means or the Method he has employed to gain ātma-intuition). Vimatsaraḥ : to be exempt from malice :, is one who by imputing to himself the authorship of all evil, that may accidentally happen, is free from malice consisting in the thinking that the evil (to him) is due to others.
+
+[^gov_4_22_1]: Cp. 'Santosham yena kena chit'. Bhāgavata, XI-3-29.
+
+[^gov_4_22_2]: For explanation of 'cold-heats,' vide, note 3, p. 42.
+
+Siddhāv-asiddhau samaḥ : is one who preserves the balance of his mind whether success or failure may attend his efforts, such as war etc.
+
+Despite such a man doing work, he shall, though he pursue not a (pure) jñāna-course, not be fettered. It means that he shall never be hurled into saṁsāra[^gov_4_22_3] (material life).
+
+[^gov_4_22_3]: See note 1, p: 61.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -239,4 +253,11 @@ contemplation on the Self which is very much part of Karmayoga itself would lead
 न निबध्यते, न संसारं प्रतिपद्यते – So when gets the end result of ज्ञाननिष्ठा through Karmayoa itself, one  
 
 does not get bound to samsara.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Anyone who is happy with what comes our way by the will of Bhagavaan Sri-Krishna, raising above the pairs of opposites (pain-pleasure, heat-cold, honor-dishonor etc..,), free from any form of jealousy and being even-minded in success-and-failure, is not bound to this material world by any Karma-Phalam, even though that person is doing all the Karma-s.
+
+(Nithya and Naimiththika Karma-s – mandatory and occasional duties, like thri-kaala-SanDhyaa-Vandhanam, PithRu-tharpaNam on Amaavaasya, SankramaNa days, etc.., must be done by all people, even after doing SaraNaagathi. Such Karma-s must be performed, as it is the law – Bhagavaan Sri-Krishna’s Aajna, laid down by Himself, in the Vedhic Scriptures. Bhagavaan Sri-Krishna did all the Nithya-Karma-s, even though He is not obligated to do anything and is not expecting any Karma-Phalam).
 </details>

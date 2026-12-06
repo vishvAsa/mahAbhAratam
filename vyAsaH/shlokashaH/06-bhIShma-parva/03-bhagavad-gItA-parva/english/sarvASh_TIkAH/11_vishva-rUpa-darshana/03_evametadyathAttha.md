@@ -35,9 +35,34 @@ title = "03 एवमेतद्यथात्थ"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 What You say about Yourself, O great Lord, is just so; O best of persons, I desire to see Your Divine form.
+
+Further: What you etc. I have heard before (Your statement), "I am the oringin of the entire universe as also its destroyer" (VII.6). And what You now say about Yourself, "I exist pervading this entire universe by a portion of Myself", etc., O great Lord, is just so. That is, about this also I have no doubt. Still, O best of persons, out of curiosity, I desire to see Your Divine form, endowed with knowledge, lordship, power, strength, prowess and splendour.
 </details>
 
 <details><summary>Telang</summary>
 
 O highest lord! what you have said about yourself is so. I wish, O best of beings! to see your divine form.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+So it is, O Lord Supreme! as Thou hast declared Thyself. (Still) I desire to see Thy Ishvara-Form, O Purusha Supreme.
+
+> *Note:* Thy Ishvara-Form—as possessed of omnipotence, omnipresence, infinite wisdom, strength, virtue and splendour.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+O supreme Lord[^240]even as Thou describest
+
+[^240]: "* Ishvara, the Creator and Ruler of a Universe."
+
+Thyself, O best of beings, I desire to see Thy Form omnipotent.(3)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+O supreme Lord, even as Thou describest Thyself, O best of beings, I desire to see Thy Form omnipotent. (3)
+
+**एवं** thus; **एतत्** this; **यथा** as; **आत्य** sayest; **त्वम्** thou; **आत्मानं** (thy) self; **परमेश्वर** O highest Lord; **द्रष्टुम्** to see; **इच्छामि** (I) desire; **ते** thy; **रूपं** form; **ऐश्वरं** sovereign; **पुरुषोत्तम** O best of beings.
 </details>

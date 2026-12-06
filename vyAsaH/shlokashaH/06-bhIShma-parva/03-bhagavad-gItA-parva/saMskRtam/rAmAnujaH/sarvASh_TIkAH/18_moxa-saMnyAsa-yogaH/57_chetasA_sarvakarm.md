@@ -66,4 +66,23 @@ Thus
 <details><summary>Govindacharya</summary>
 
 'In thought, dedicating all works to Me, be ever thoughtful of Me, wedded to Buddhi-Yoga.'
+
+Since it is so, therefore:
+
+In thought = In the thought that ātma (soul) is Mine and under My guidance. In this wise was the sense of the term (chetasā) glossed in the Stanza:—
+
+'With mind, ātma-absorbed, rest all works in Me' (Gī: III-30).
+
+Dedicating works = Offering up to Me everything in relation to works, whether it be the Authorship (of the works) or the worshipped objects (of the works, viz; Indra etc.)
+
+Thoughtful of Me (mat-paraḥ) = Considering Myself thy Goal and as thy Fruit, and doing all works from this point of view. This constitutes Buddhi-Yoga or the Religion of Wisdom, in which ever do rest.
+
+With heart (chitta or thoughts) placed on Me, (or thy heart given to Me), thou shalt engage in all acts; and by My Grace sole, all saṃsāra-obstacles shalt thou cross.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Surrendering all actions (Nithya, Naimiththika and Kaamya karma-s) to Me, thinking of Me as the Supreme Goal (to be attained) in your mind, resorting to BuDhdhi-Yoga (a state-of-mind that renounces - KarthRuthvam and BhokthRuthvam – feeling that I am the doer and enjoyer), focus all your thoughts always (till the end-of-life) on Me only (Bhagavaan Sri-Krishna).
+
+(Similar statements are in Bhagavad-Gita 3-30: “मयि सर्वाणि कर्माणि – संन्यस्याध्यात्म-चेतसा ।”. Another beautiful aspect is that Our Supreme Lord Sriman-Narayana is both the Means and the Goal also. Here BuDhdhi-Yoga is that special state of mind of a pure devotee seeking Salvation, without any feeling of the doership or a desire for the fruits of all actions that one may enjoy – a pure devotee is neither the doer nor the enjoyer)
 </details>

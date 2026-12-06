@@ -55,6 +55,12 @@ That sacrifice is marked by Sattva which is offered by those desiring no fruits,
 <details><summary>Govindacharya</summary>
 
 That Law-sanctioned Sacrifice (yajña) is Sātvika, which is done regardless of fruit, with such resolve of mind as: '(this) ought to be done.'
+
+Regardless of fruit = expecting not any reward for Sacrificial works &c. performed.
+
+Vidhi-dṛishtah = Ṣāstra-dṛishtah = Law-sanctioned.
+
+Yashtavyam = 'Ought to be done' as a duty, as in itself an end, since it is worship rendered to Bhagavān;—to be done completely in its three-fold features of Mantra, money and labour. Where a resolve like this is made in the mind, and a Yajña is performed, that Yajña is of Satva-character.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -232,4 +238,11 @@ Whatever saatvika is told thus – यष्टव्य
 several places can be seen - ज्ञानविधि पिऴैयामे अच्युतन् तन्नै मेवितोऴऴुम् (5-2-9) Nammalwar Pashuram  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Only those sacrifices (Yajnaas / Puuja-s) are considered as Saathvik, when they are performed without desiring any benefits (nishkaama-karma – not seeking any karma-phalam – offering prayers NOT-for-Results as-returns), and performed with a firm conviction that they must be performed and also, as prescribed in the Scriptures (with the appropriate Manthra-s and with permitted materials as given in Scriptures).
+
+(Upavaasam – fasting is a good example. EkaadhaSi fasting is prescribed in many Scriptures and great Devotees like Ambariisha, Rukmaangadha, and many others observed strict EkaadhaSi fasting. BUT, there are many devotees who observe fasting on various other days to please various gods, expecting some favours as returns-for-their-fasting on those days of their choice, not sanctioned by Scriptures. Even that fasting is not observed properly as given in Scriptures but according to individual preferences as to what to eat and what not to eat on all fasting days).
 </details>

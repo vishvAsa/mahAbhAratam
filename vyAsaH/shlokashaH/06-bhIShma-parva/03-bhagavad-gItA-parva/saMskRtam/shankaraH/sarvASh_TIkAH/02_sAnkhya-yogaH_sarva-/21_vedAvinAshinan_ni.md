@@ -1158,7 +1158,24 @@ And now we shall speak of the matter on hand: As to that, the indestructibility 
 
 <details><summary>Mahadeva Sastri</summary>
 
-Whoso knows Him as indestructible, eternal, unborn and inexhaustible,—How, O son of Prithâ, and whom, does such a man cause to slay, and whom does he slay? footnote{Such as birth, existence, growth, transformation, decline, and destruction.}
+Whoso knows Him as indestructible, eternal, unborn and inexhaustible,—How, O son of Prithâ, and whom, does such a man cause to slay, and whom does he slay? [^ms_2_21_v_1]
+
+[^ms_2_21_v_1]: Such as birth, existence, growth, transformation, decline, and destruction.
+
+Having started (in ii. 19) the proposition that the Self is neither the agent nor the object of the action of slaying, and having stated in the next verse the immutability of the Self as the reason for that statement, the Lord concludes the proposition as follows:—
+
+He who knows the Self (described in the last verse) as indestructible, i.e., devoid of the final change called death, as eternal, i.e., devoid of change called transformation, as unborn and inexhaustible, i.e., devoid of birth and decline,—how does an enlightened man of this description do the act of slaying, or how does he cause another to slay? He slays nobody at all, nor does he at all cause another to slay.—In both the places, denial is meant, since no question can have been asked.[^ms_2_21_1] The reason[^ms_2_21_2] for the denial of slaying applying to all actions alike, what the Lord means to teach in this section appears to be the denial of all action whatsoever in the case of the enlightened; the denial, however, of the specific act of slaying being only meant as an example.
+
+[^ms_2_21_1]: Because no reply follows.
+[^ms_2_21_2]: viz., the immutability of the Self.
+
+(Objection) :— What special reason for the absence of action in the case of an enlightened man does the Lord see when denying actions in the words "how does such a man slay?"
+
+(Answer) :—The immutability of the Self has already been given as the reason for the absence of all actions.
+
+(Objection) :—True, it has been given; but that cannot be a sufficient reason, since the enlightened man is distinct from the immutable Self. We cannot indeed say that a man who has known an immovable pillar can have no action to do.
+
+(Answer) :—This objection does not apply. For, the enlightened man is identical with the Self. Enlightenment (vidvatta) does not pertain to the aggregate of the body, etc. Therefore, as the only other alternative, the enlightened man should be identical with the Self, who is not included in the aggregate and is immutable. No action being possible in the case of an enlightened man, it is but just to deny all action in the words "how does such a man slay?" Now, for instance, the Self, while remaining immutable, is, by reason of His not being distinguished from intellectual states (buddhi-vrittis), imagined, through ignorance, to be the percipient of objects, such as sound, perceived by the intellect and other means. Similarly, the Self is imagined to be enlightened, merely because of avidya associating Him with that intellectual perception—which is unreal—which takes the form of discrimination between the Self and the not-Self, while in reality the Self has undergone no change whatever. From this assertion of impossibility of action in the case of an enlightened man, the conclusion of the Lord is evident, that those acts which are enjoined by the scripture are intended for the unenlightened.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1188,4 +1205,25 @@ Whoso knows Him as indestructible, eternal, unborn and inexhaustible,—How, O s
 ऽ इत्यादि-श्रुतेः ।  
 आत्मनो ऽविक्रियत्वे विविदिषोर् विदुषश् च सर्व-कर्म-संन्यासाधिकारः स्याद् एव ;  
 तद् अभावात् पुरातन-देह-हाने नूतन-देहोपादाने च सविक्रियत्वस्य ध्रौव्यात्तेन विद्वत्ताऽऽद्यसिद्धौ सर्व-कर्म-संन्यासा-सिद्धिर् इति तत्राह —
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२१ ॥ अपराणीतिविशेषणमुत्कर्षेत्यादि । न विद्यते परो यस्मात् तदपरमनुत्तमवत् परशब्दश्चोत्कृष्टवचनः । तथाचापरशब्दादलन्तोत्कृष्टार्थप्रत्ययो युक्त इति । अन्यानि देवा दिशरीराणीति । यद्यप्यन्यशब्दस्य ह्मानकर्मशरीरापेक्षयोत्कृष्टशरीरबोधकत्वं पदमर्यादयाऽपरशब्दवन्न संभवति तथापि हानप्रयोजकस्य जीर्णत्वस्योक्ततयोपादानप्रयोजकमपि वक्तुमुचितम् एवं दृष्टान्ते तस्योक्तत्वात् दार्शन्तिकेऽपि तत्प्रतिपादयितुमुचितमिति लक्षणयाप्यन्यशब्दोऽप्यतिशयोत्कृष्टपरो वाच्यः सचोत्कर्षो मनुष्यशरीरापेक्षया देवशरीरादिकमेवेति तथोक्तम् । नच दृष्टान्तदार्शन्तिकयोर्नवानीत्युक्तमेव नवत्वमुपादानप्रयोजकमिति वाच्यम् । उत्कृष्टत्वेन ज्ञायमानमेव हि नवत्वं भवति तथात्नुक्तस्यापि नवस्य संभवादित्यपरपदान्यपदयोर्मिथ्यार्थकत्वं विहायोत्कृष्टार्थकताया एव वाच्यत्वात् ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-ननु किं पुनरसदिति ? यत् सर्वदा असदेवेति ? इत्यत आह-अन्तवन्त इति । व्याख्या नित्यस्य कूटस्थस्य । अनाशिनः, नाशरहितस्य । नित्यस्य अनाशिन इति न पुनरुक्तम् नित्यत्वस्य नाशस्य च प्रत्येकं द्विविधत्वाद्, मुख्यनित्यत्वबोधस्य द्विविधनाशराहित्यबोधस्य च स्फुटीकरणाय तदोभयावश्यकत्वात् । तथाहि नित्यत्वं द्विविधं मुख्यं, गौणं च । तत्राद्यं कूटस्थत्वरूपम् । यथा ब्रह्मणः । अन्त्यन्तु कल्पादिप्रभृतिकल्पान्तपर्यन्त स्थायित्वरूपं यथा पृथिव्यादीनाम् । तत्र अनाशिन इति वलात् कूटस्थत्वरूपमेव मुख्यं नित्यत्वं स्फुटतया गृह्यते । एवं नाशोऽपि द्विविधो मुख्यो गौणश्च । तत्राऽऽद्योऽदर्शनरूपः । अन्त्यस्तु अन्यथा परिणामरूपः । यथा देहो भस्मीभूतोऽदर्शनं गतो नष्ट इत्युच्यते । विद्यमानोऽपि देहो व्याध्यादिना अन्यथा परिणतो नष्ट इत्युच्यते तथा च नित्यस्येति विशेषणबलाद् द्विविधेनापि नाशेन असंबन्धोऽस्य शरीरिणः स्फुटतया गृह्यते । अप्रमेयस्य, प्रत्यक्षादिप्रमाणैरपरिच्छेद्यस्य । रूपादिरहित्यात् आत्मा तावन्न चक्षुरादिप्रत्यक्षः । नापि अनुमेयो व्याप्तिग्रहाऽभावात् । नाप्युपमेयः तत्सदृशस्याऽन्यस्याऽभावात् । ननु आगमेन आत्मा परिच्छिद्यते ? न, आत्मनः स्वप्रकाशत्वेन स्वत एव (प्रमाणानपेक्षयैव) । ज्ञातत्वात् । ज्ञाते हि आत्मनि प्रमातरि सति प्रमेयं घटादिकं प्रमित्सोः पुरुषस्य प्रत्यक्षादीनां प्रमाणानाम् अन्वेषणा भवति न हि आत्मा नाम कस्यचिद् अप्रसिद्धो भवति । नहि पूर्वम् ऽइत्थमहम्ऽ इत्यात्मानम् अप्रमाय पश्चात् प्रमेयघटादिपरिच्छेदाय प्रवर्तते लोकः । तस्माद् आत्मनः स्वप्रकाशचैतन्यरुपतया स्वत एव ज्ञातत्वाद् न प्रमाणपरिच्छेद्यता । शास्त्रन्तु ऽमनुष्योऽहम्ऽ कर्ताऽहम्ऽ ऽभोक्ताऽहम्ऽ इत्याऽचनात्मधर्माध्यारोपनिवर्तकत्वमात्रेण प्रमाणत्वम् आत्मनि प्रतिपद्यते । नतु अज्ञातार्थज्ञापकत्वेन । तथा च श्रुतिः-ऽयत्साक्षादपरोक्षाद्ब्रह्म य आत्मा सर्वान्तरःऽ (बृह० ३।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अत्र षड्भावविकारराहित्येनात्मा विशेष्यते । जायते अस्ति वर्धते परिणमते अपक्षीयते नश्यति चेति षड् भावविकाराः । अत्र अजमिति जन्मप्रतिषेधः, तेनैव जन्मोत्तरकालीनसत्तारूपद्वितीयविकारोऽपि जन्मान्तर्भूतः प्रतिषिद्धः । नित्यमेकरूपम्, तेन वृद्धिपरिणामरूपतृतीयचतुर्थविकारप्रतिषेधः । अव्ययं न विद्यते व्ययोऽवयवापचयरूपो गुणापचयरूपो वा यस्य निरवयवस्य निर्गुणस्य च तमव्ययमित्यपक्षय्याख्यपञ्चमविकारप्रतिषेधः । अविनाशिनं न विनष्टुं शीलं यस्य तमित्यन्त्यविकारनिषेधः । एवंभूतमेनम् ऽअविनाशि तु तद्विद्धिऽ इत्याद्येतत्पर्यन्तश्लोकोक्तलक्षणं त्रिविधपरिच्छेदशून्यमकर्तृभोक्तृस्वरूपमखिलजगदध्यासाधिष्ठानभूतमात्मानं यो वेद जानाति, स विद्वान्पुरुषः पूर्णः कं हन्ति? न कंचिदपि, अद्वितीयात्मदर्शित्वेन तस्य हन्तव्याद्वितीयपदार्थस्यैवाभावात् । तथा कथं हन्ति? न कथंचिदपि, हन्तव्यत्वेनाभिमतस्यात्मनो निर्विकारत्वेन तत्र च्छेददाहादेर्ध्ननप्रकारस्य कस्याप्यनवतारात् । एतदेव ऽनैनं छिन्दन्ति शस्त्राणिऽ इत्यादिना प्रपञ्चयिष्यते । एवं कं घातयति कथं घातयतीत्यपि व्याख्येयम् । अत्र कथं घातयति हन्तीति न घातयितृत्वहन्तृत्वाक्षेपः, किं तु तत्कार्यप्रत्यवायाक्षेपः । अतः ऽमयैवैते निहताः पूर्वमेवऽ ऽमया हतांस्त्वं जहिऽ इत्यादिना भगवतैव स्वस्मिन्हन्तृत्वघातयितृत्वप्रदर्शनं न विरुध्यते । तदेतद्भगवानेव वक्ष्यति— ऽततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसिऽ इति । न च वास्तवहन्तृत्वघातयितृत्वाभावोऽत्र विवक्षितः ऽमयैवऽ इत्याद्युक्तं तु हन्तृत्वादिकं न वास्तवमित्यविरोध इति वाच्यम्; वास्तवहन्तृत्वाभावस्य विद्वद्विद्वत्साधारण्येन कथं स पुरुष इति विशिष्य विदुषस्तत्प्रतिषेधोक्त्ययोगात् । अतो भृत्यकर्म कुर्वति कथं भृत्य इत्याक्षेप इव कं घातयतीत्याक्षेपोऽपि ज्ञानिनि तत्कार्यप्रतिषेधपर इति त्वमप्येतादृशात्मज्ञानेन निवृत्ताधासो भूत्वा तन्निबन्धनप्रत्यवायशङ्कां मा कार्षीरिति भावः । अत्र कथं स हन्तीति हननाक्षेपोक्तिर्विदुषः सर्वकर्माक्षेपपरा, विद्वत्त्वहेतोरविशेषात् । हेतुसाधारण्येन हेतुमति सर्वत्रार्थाद्विधेयलाभ इति हि मीमांसकमर्यादा । अत एव ऽचतुर्गृहीतान्याज्यानि भवन्ति, न ह्यत्रानूयाजा इज्यन्तेऽ इति वचनस्य प्रकरण्यातिथ्येष्टिमात्रविषयत्वेऽपि ऽन ह्यत्रानूयाजा इज्यन्तेऽ इति हेतुसाधारण्याच्चेष्टावनूयाजानामभावस्तत्र सर्वत्रापि चतुर्गृहीतमेव नाष्टगृहीतमिति सिद्धिरिष्यते । एवं च विद्वत्त्वसंबन्धरूपहेतुसाधारण्यात्कर्ममात्रनिषेधरूपविधेयलाभ इति स्थिते सति, यानि शास्त्रविहितकर्माणि तान्यविद्वद्विषयाण्येवेति भगवतो निश्चयोऽवगम्यते । तथा च वक्ष्यति— ऽतस्य कार्यं न विद्यतेऽ इति । भाष्ये चास्य विस्तारः ।  
+ननु मास्त्वात्मनिमित्तकः शोकः, शरीरनिमित्तकस्तु स्यादेव; यद्यपि शरीराणि स्वतो नश्वराणि तद्धर्मश्च युद्धे विहित इति न तानि शोकस्थानमित्युक्तम्, तथापि रमणीयभोगसाधनेषु तेषु नश्यत्सु तन्निमित्तः शोकोऽपरिहार्य एवेत्याशङ्क्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+हे पार्थ ! पृथायाः कुंतेः अपत्यं पुमान् पार्थः तत्संबुद्धौ हे पार्थ हे अर्जुन ! यः पुरुषः एनं आत्मानं वेद जानाति सः पुरुषः कं हंति वा कथं हंति । एवंभूतस्य आत्मनः वधे साधनाभावात् साधनस्य अभावः साधनाभावः तस्मात् । तथा स्वयं प्रयोजको भूत्वा अन्येन पुरुषेण कं घातयति वा कथं घातयति । कथंभूतं एनम् । अविनाशिनं नाशरहितम् । पुनः कथंभूतम् । नित्यं वृद्धिशून्यम् । पुनः कथंभूतम् । अजं जन्ममरणशून्यम् । पुनः कथंभूतम् । अव्ययं न विद्यते व्ययो क्षयः यस्य सः अव्ययः तं क्षयशून्यम् ।
 </details>

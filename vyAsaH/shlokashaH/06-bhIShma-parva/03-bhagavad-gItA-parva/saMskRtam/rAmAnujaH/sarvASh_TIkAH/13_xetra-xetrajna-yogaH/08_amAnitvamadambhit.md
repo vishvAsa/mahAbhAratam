@@ -181,5 +181,48 @@ title = "08 अमानित्वमदम्भित्वमहिंस�
 
 <details><summary>Govindacharya</summary>
 
-'Non-attachment for sense-objects, and also non-egoism and remembrance of the evils of birth, death, dotage, disease and misery.
+Longing and aversion; joy and affliction, constitute Kshetra with its mutations. This is (thus) briefly described—this aggregate, this basis for the soul.'[^gov_v_13_7_1]
+
+[^gov_v_13_7_1]: Cp: Bh: Gī: VII-4.
+
+Longing, Aversion, Joy and Affliction: These are said to be the products, or the modifications of Kshetra. They are so said to be on account of their resulting from 'Kshetra by the union with it of soul, albeit, properly speaking, those are affections which pertain to soul as its characteristics (in its mundane state).
+
+That Longing etc., are moods or affections of the (incorporeal) soul is shown further on as: 'Purusha is[^gov_13_7_1] said to be the cause for being the experiencer of joy and grief.,'
+
+[^gov_13_7_1]: Cp: Bh: Gī: XIII-19.
+
+Saṅghātaṣ-chetanādhṛitiḥ,:—ādhṛitiḥ=ādhāraḥ=the basis = the medium or vehicle or fundamental materials. Saṅghātaḥ = the aggregate or the collocated ingredients (= body) 'to work with, for the intelligent principle, the soul, either by its aid to experience joy, grief etc., or by its aid to procure material happiness (on Earth, and elsewhere as in Svarga etc. or to procure) liberation (apavarga).
+
+Thus Kshetra or the aggregate fashioned out of the root-matter (=prakṛiti) down to earth-stuff, is the foundation for the senses; is the compound, giving birth to changes of temperament such as longings, aversions, joys and griefs; and the instrument for soul to experience pleasure, pain etc., with.
+
+This Kshetra has thus now briefly—with its variations and its moods (or affections)—been explained.
+
+Now the virtues or powers as will enable one to obtain soul-knowledge,—(that the evolutes mentioned aforesaid) of Kshetra, can aid him to develope are now enumerated:
+
+Amānitvam = reverence = absence of affront or contumely for good and great men.
+
+Adambhitvam = Simplicity = absence of ostentation or show in the discharge of pious duties, in order to gain notoriety or a name for piety.
+
+Ahiṁsā = Harmlessness = absence of hurtfulness to others in word, thought and deed.
+
+Kshāntiḥ = Forbearance = preserving temper undisturbed even when molested by others.
+
+Ārjavam = Rectitude, or sincerity or oneness in tongue, mind and body.
+
+Āchāryopāsanam = Teachers' service[^gov_13_8_1] = By prostration, respectful speech etc., services to the Holy Teachers imparting instruction concerning soul.
+
+[^gov_13_8_1]: Vide Bh Gī: IV-34.
+
+Śaucham = Purity = cultivation of thought, speech and deed, as dictated by Śāstra so as to be fit to strive for and acquire soul-knowledge.
+
+Sthairyam = Faith = unshakable confidence in the spiritual teachings of Śāstra.
+
+Ātma-vinigrahaḥ = self control = the abstracting or withdrawing the mind from pursuits other than that of the spiritual science.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Sri-Raama and LakshmaNa serving Their Guru, Brahmarshi-ViSvaamithra)
+
+“Modesty, absence of ostentation (unpretentiousness - bragging), non-injury (ahimsa paramo-Dharma: - the greatest Dharma which all of us can follow is Ahimsa – Non-Violence), patience (forbearance), sincerity (straightforwardness), service to the Aachaarya, purity (cleanliness in mind, speech and bodily actions), firmness and self-restraint (these are some of the qualities of a person with Jnaana - Knowledge).
 </details>

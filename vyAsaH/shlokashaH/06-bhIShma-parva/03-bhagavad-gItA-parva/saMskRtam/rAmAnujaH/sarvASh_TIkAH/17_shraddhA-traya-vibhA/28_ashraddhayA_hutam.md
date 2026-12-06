@@ -73,6 +73,8 @@ Why so; Because it is naught here or hereafter; it will not lead to release nor 
 <details><summary>Govindacharya</summary>
 
 'What without faith is given, what Tapas done, and what is done, (Yajna) is called A-SAT, Pārtha! which is neither for here nor for hereafter.'
+
+Even if it be according to Śāstra-ordinance, but if it be without faith, Homa etc., done, is called A-SAT. Why? Because it is neither for here nor for hereafter, i. e., neither for any fruit to be obtained in the world (iha) nor for any fruit to be obtained in the shape of Moksha (pretya).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -246,4 +248,21 @@ Swamy Deshikan summarises the essence of the teaching of this chapter thus: श�
 सप्तदशोऽध्यायः  
 
 Page 48 of 48
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna) Whatever oblations offered in sacrifices - hutham, whatever gifts of charity – dhaanam made or whatever austerities practiced - thapasya and whatever actions performed without absolute faith – SraDhdha, is called ASATH, and has no benefit either here in this world or hereafter (will not lead to Liberation, after death).
+
+(Absolute faith – Mahaa-Viswaasam in Vedha-s and the Vedha-Purusha – Bhagavaan Sri-Krishna, as given in Bhagavad-Gita-15-15, is a pre-requisite for doing Yajna-s, dhaana and thapasya. Without that absolute faith in the Supreme Lord of all the Universes – Bhagavaan Sri-Krishna, a spiritual aspirant can neither have any happiness here in this world, nor will attain Liberation after death. We can easily recognize whether a particular Yajna or Dhaana or a Thapasya is Vedhic or non-Vedhic by their conformity to the three words – OM THATH SATH as described above).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे  
+श्रद्धा-त्रय-विभाग-योगो नाम सप्तदशो ऽध्यायः ॥१७॥
+
+Ithi Sriimath Bhagavath-Giithaasu Upanishathsu Brahma-Vidhyaayaam  
+Yoga Saasthre Sri Krishna-Arjuna samvaadhe SraDhdhaa-thraya-vibhaaga Yogo naama saptha-dhaSa:-aDhyaaya: 17
+
+Thus ends the 17th Chapter named SraDhdhaa-thraya-vibhaaga-Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Bhagavaan Sri- Krishna and Arjuna.
+
+***
 </details>

@@ -35,9 +35,30 @@ title = "03 आरुरुक्षोर्मुनेर्योगङ्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 For the sage who desires to attain to Yoga, action is said to be the means ; and for him alone, when he has attained to Yoga, inaction is said to be the means.
+
+In that case one will have to practise Karma-Yoga all through life? Apprehending such a doubt, the text sets a limit to it: For the sage etc. For the person who desires to attain to the Yoga of knowledge, action is said to be the means to attain that, because it purifies the mind. But for him alone, when he has attained to the Yoga of knowledge, and is devoted to meditation, inaction, absorption, the cessation of all activity that distracts meditation, is said to be the means for the maturity of knowledge.
 </details>
 
 <details><summary>Telang</summary>
 
 To the sage who wishes to rise to devotion, action is said to be a means, and to him, when he has risen to devotion, tranquillity is said to be a means.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+For the man of meditation wishing to attain purification of heart leading to concentration, work is said to be the way: For him, when he has attained such (concentration), inaction is said to be the way.
+
+> *Note:* Purification of the heart leading to concentration—Yoga. "For a Brâhmana there is no wealth like unto (the eye of) one-ness, (and) even-ness, trueness, refinement, steadiness, harmlessness, straightforwardness, and gradual withdrawal from all action."—Mahâbhârata, Shânti Parva. 175, 88.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+For a Sage who is seeking Yoga, action is called the means; for the same Sage, when he is enthroned in yoga, serenity is called the means.(3)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+For a Sage who is seeking yoga, action is called the means, for the same Sage, when he is enthroned in yoga, serenity is called the means.
+
+** आरुरुक्षोः** (of the) wishing to ascend; **मुनेः** of (a) muni; **योगं** yoga; **कर्मं**action; **कारणम्** the cause; **उच्यते** is called; **योगारूढस्य=योगं आरुढस्य** (to) yoga, of the ascended; **तस्य** of him; **एव** even; **शमः** peacefulness, **कारणम्** the cause; **उच्यते** is called.
 </details>

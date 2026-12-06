@@ -35,9 +35,34 @@ title = "35 भयाद्रणादुपरतम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 (These) mighty warriors will think that you have retired from battle through fear. Having been highly esteemed by them, you will (now) fall into disgrace.
+
+(These) mighty etc. Moreover, those who held you in high esteem before as possessing many good qualities, will (now) think that you have retired from battle through fear. Thereby, having been highly esteemed before, you will (now) fall into disgrace.
 </details>
 
 <details><summary>Telang</summary>
 
 (Warriors who are) masters of great cars will think that you abstained from the battle through fear, and having been highly thought of by them, you will fall down to littleness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The great chariot-warriors will believe that thou hast withdrawn from the battle through fear. And thou wilt be lightly esteemed by them who have thought much of thee.
+
+> *Note:* Vide commentary I. 6.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The great car-warriors[^37]will think thee fled from
+
+[^37]: "The generals."
+
+the battle from fear, and thou, that wast highlythought of by them, wilt be lightly held.(35)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The great car-warriors will think thee fled from the battle from fear, and thou that wast highly thought of by them, wilt be It be lightly held. (35)
+
+**भयात्** from fear; **रणात्** from the battle; **उपरतं** withdrawn; **मंस्यंते** will think; **त्वां** thee; **महारथाः** the great car-warriors; **येषां** of whom; **च** and; **त्वं** thou; **बहु** much; **मतः** thought (of); **भूत्वा** having been ; **यास्यंसि**wilt go; **लाघवम्** to lightness.
 </details>

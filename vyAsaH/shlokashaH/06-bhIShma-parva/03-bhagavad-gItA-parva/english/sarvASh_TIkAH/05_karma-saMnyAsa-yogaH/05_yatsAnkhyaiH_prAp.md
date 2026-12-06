@@ -35,9 +35,28 @@ title = "05 यत्साङ्ख्यैः प्राप्यते"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That status which is attained by men of knowledge is also attained by men of (selfless) action; he sees (truly) who sees the way of knowledge and that of (selfless) action as one.
+
+That is being clarified: That status etc. That very status, viz., Liberation, which is attained directly by men of knowlddge, by men devoted to the way of renunciation, the Sannyāsins, is also attained by men of (selfless) action, through knowledge. It should be understood that in the word 'Yoga' (in the original text) the suffix ach—as in words of the arśas group—denotes one who has (i.e., practises) Yoga. As the ways of knowledge and action have a common fruit, he who sees them as one, alone sees truly.
 </details>
 
 <details><summary>Telang</summary>
 
 The seat which the sânkhyas obtain is reached by the yogas also. He sees (truly), who sees the sânkhya and yoga as one.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The plane which is reached by the Jnânins is also reached by the Karmayogins. Who sees knowledge and performance of action as one, he sees.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That place which is gained by the Sânkhyas is reached by the Yogîs also. He seeth, who seeth that the Sânkhya and the Yoga are one.(5)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That place which is gained by the Sâṅkhyas is reached by the Yogas also. He seeth who seeth that the Sâṅkhya and the Yoga are one.(5)
+
+** यत्** that; **सांख्यैः** by the Sâṅkhyas; **प्राप्यते** is obtained;**स्थानं** place; **तत्** that; **योगैः** by the Yogas; **अपि** also; **गम्यते** is gone to; **एक** one; **सांख्यं** the Sâṅkhya; **च** and; **योगं** the yoga; **च** and; **यः** who; **पश्यति** sees; **सः** he; **पश्यति** sees.
 </details>

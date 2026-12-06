@@ -35,9 +35,45 @@ title = "23 येऽप्यन्यदेवता भक्ता"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Even those devotees of other gods who worship (them) endowed with faith, worship Me alone, O son of Kunti (Arjuna), though in an unauthorized way.
+
+But then, as there is really no other god than Yourself, the worshippers of Indra and the rest are verily Your devotees; so how do they go and come? It is being answered: Even etc. It is true that even those people who, endowed with faith, becoming devotees, worship other gods like Indra and others, worship Me alone. But they worship in an unauthorized way, without following the enjoined way for Liberation; therefore they go and come.
 </details>
 
 <details><summary>Telang</summary>
 
 Even those, O son of Kuntî! who being devotees of other divinities worship with faith, worship me only, (but) irregularly.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(9.23–25)*
+
+Even those devotees who, endued with faith worship other godheads even they, O son of Kunti, worship me alone, (though) irregularly. I am the enjoyer, as also the lord, of all sacrifices. They, however, do not know me truly; hence they fall off (from heaven). They whose vows are directed to the Pitris attain to the Pitris; who direct (their) worship to the inferior spirits called Bhutas attain to Bhutas; they who worship me, attain even to myself.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Even those devotees, who endued with Shraddhâ, worship other gods, they too worship Me alone, O son of Kunti, (but) by the wrong method.
+
+> *Note:* Wrong method—ignorantly, not in the way by which they can get Moksha.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+They had their recompense! they stored their treasure,  
+Following the threefold Scripture and its writ;  
+Who seeketh such gaineth the fleeting pleasure  
+Of joy which comes and goes! I grant them it!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Even the devotees of other Shining Ones, who worship full of faith, they also worship Me, O son of Kuntî, though contrary to the ancient rule.(23)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Even the devotees of other Shining Ones who worship full of faith, they also worship Me, O son of Kuntî, though contrary to the ancient rule. (23)
+
+**ये** who; **अपि** also; **अन्यदेवताभक्ताः = अन्यासां देवतानां भक्ताः** (of) other, of gods, devotee; **यजंते** worship; **श्रद्धया** with faith; **अन्विताः** endowed; **ते** they; **अपि** also **मां** me; **एव** even; **कौंतेय** O Kaunteya; **यजंति** worship; **अविधिपूर्वकम् = अविधिः पूर्वं यथा स्यात् तथा** non-rule, preceding (guide), as, may be, so.
 </details>

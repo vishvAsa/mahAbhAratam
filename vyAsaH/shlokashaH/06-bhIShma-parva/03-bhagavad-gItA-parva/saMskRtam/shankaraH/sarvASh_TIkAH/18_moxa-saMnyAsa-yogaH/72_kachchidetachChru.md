@@ -126,6 +126,10 @@ title = "72 कच्चिदेतच्छ्रुतम् पार्थ"
 <details><summary>Mahadeva Sastri</summary>
 
 Has it been heard by thee, O Pârtha, with an attentive mind? Has the delusion of ignorance been destroyed, O Dhanañjaya?
+
+The Lord now asks with a desire to know whether the pupil has understood or not the teaching of the śâstra, the object of the question being that He might make the pupil understand the teaching by some other means, if the latter be found to have not understood it. And this is to show that it is the duty of the teacher to try again to make the pupil understand the teaching and enable him to attain his object.
+
+It: what I have told thee. Heard: have you heard it without distraction and understood? Delusion of ignorance: that absence of discrimination which is caused by ignorance and which is natural. Has your delusion been destroyed? Its destruction is the object of all this exertion on your part to hear the śàstra and of the exertion on My part as the teacher.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -148,4 +152,20 @@ Has it been heard by thee, O Pârtha, with an attentive mind? Has the delusion o
 कच्चिच् छ्रवणेनावधारितं किम्, किं वा प्रमादतो नावधारितम् ।  
 तव शास्त्र-श्रवणायासो ममोपदेष्टृवायासाश् च यद् अर्थो ऽयं प्रवृत्तः सो ऽयमज्ञान-संमोहः प्रनष्टः कच्चित् हे धनं-जय ! अविवेक-स्वभावो नाशं गतः किम् इति प्रश्नार्थः ।  
 भगवद्-उपदेशतः स्वात्मनः कृतार्थतां ख्यापयन्नर्जुन उवाच —
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+कच्चिदिति प्रश्ने। एतन्मयोक्तं गीताशास्त्रमेकाग्रेण व्यासङ्गरहि-तेन चेतसा हे पार्थ, त्वया किं श्रुतमर्थतोऽवधारितम्? कच्चित्किम-ज्ञानसम्मोहोऽज्ञाननिमित्तः संमोहो विपर्ययोऽज्ञाननाशात्प्रनष्टः प्रक्-रणेन पुनरुत्पत्तिविरोधित्वेन नष्टस्ते तव हे धनंजय। यदि स्यात्पुन-रुपदेशं करिष्यामीत्यभिप्रायः ।  
+एवं पृष्टः कृतार्थत्वेन पुनरुपदेशानपेक्षतामात्मनः
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इदानीं गुरुणा शिष्यः कृतार्थः कर्त्तव्यः इति शास्त्रमर्यादायां समग्रं तत्त्वं उपदिष्टमपि शिष्येण अवधारितं वा नावधारितं इति परीक्षार्थं प्रष्टव्यम् । न अवधारितं चेत् पुनरपि प्रकारांतरेण वक्तव्यं इति गुरुकर्त्तव्यप्रदर्शनार्थं भगवान् अर्जुनं पृच्छति । कच्चिदिति । हे पार्थ! त्वया एतत् मयोक्तं रहस्यं एकाग्रेण सावधानेन चेतसा अंतःकरणेन श्रुतं कच्चित् अवधारितं किम् । हे धनंजय ! ते तव अज्ञानसंमोहः अज्ञानेन अन्यथाज्ञानेन संमोहः मिथ्याभ्रमः अज्ञानसंमोहः अहंता एते मदीयाः, मन्निमित्तेन मरिष्यंति, तन्मूलं स्वधर्माख्यं युद्धं न करिष्यामि इति संभ्रमः प्रनष्टः कच्चित् प्रकर्षेण नष्टः किं अभावं गतः किम् । नो चेत् पुनः उपदेक्ष्यामीति भावः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+कच्चिदिति । कच्चिदिति प्रश्ने । यथोक्तं श्रुतमिति सम्बन्धः । अज्ञानमनिश्चयस्तन्निमित्तः संशयः सम्मोहः स कच्चित्प्रणष्टः ? ।
 </details>

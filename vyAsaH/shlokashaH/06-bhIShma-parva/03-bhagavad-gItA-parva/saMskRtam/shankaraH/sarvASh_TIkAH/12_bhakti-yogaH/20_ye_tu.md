@@ -248,6 +248,8 @@ After having explained what was hinted in, 'For I am very much dear to the man o
 <details><summary>Mahadeva Sastri</summary>
 
 They, verily, who follow this immortal Law described above, endued with faith, looking up to Me as the Supreme, and devoted, they are exceedingly dear to Me.
+
+They: the saṃnyāsins. Immortal: as leading to immortality. Above: in the portion beginning with xii. 13. Looking up to Me as the Supreme: whose highest unsurpassed goal is Myself, the Imperishable Self. Devoted: resorting to the highest devotion, which consists in the knowledge of the Supreme Reality. What was implied in the words, 'I am exceedingly dear to the wise man' (vii. 12) has been explained at length and concluded here thus: 'They are exceedingly dear to me.' The meaning of the verse is: Because he who follows the Immortal Law which has been now described becomes exceedingly dear to Vishṇu, the Supreme Lord, therefore this Immortal Law should be zealously followed by every seeker of Liberation, by every one who desires to attain to the Supreme Abode of Vishṇu.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -303,4 +305,10 @@ They, verily, who follow this immortal Law described above, endued with faith, l
 भगवद्-रूपा भवन्तीत्याकाङ्क्षा-पूरणार्थं वा त्रयो-दशाध्यायोपक्रमः ।  
 सप्तमाध्याये परमात्मनः अपरा परेति च द्वे प्रकृती सूचिते याभ्याम् इदं जगदाविर्भाव-तिरो-भाव-हेतुतामापन्नम् इव लक्ष्यते  
 तत् प्रकृति-द्वयस्वरूप-कथनेन तत्-कल्पनाऽऽस्पद-ब्रह्मात्म-तत्त्वं प्रतिपिपादयिषुः श्रीभगवानुवाच—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+ये तु मुमुक्षवः श्रद्दधाना मत्परमाश्च सन्तः ऽमय्यावेश्य मनो ये मांऽ इत्यादिना यथोक्तमुक्तप्रकारमिदं धर्मामृतम्, प्रथमतः सगुण-ब्रह्मनिष्ठारूपो धर्मः स एवामृतम् ऽअद्वेष्टा सर्वभूतानाम्ऽ इत्यादिनोक्तनिर्गुणनिष्ठाद्वारेणामृतत्वसाधनत्वात् । ऽधर्म्यामृतम्ऽ इति पाठेऽप्ययमेवार्थः । पर्युपासते अनुतिष्ठन्ति, ते भक्ताः ज्ञानरूपमक्षपरब्रह्मात्मकमद्वजनं कुर्वाणाः अतीव मे प्रियाः ऽप्रियो हि ज्ञानिनोऽत्यर्थम्ऽ इत्युक्तेरिति भावः। तदेवं मुक्तिहेतुमहावाक्यान्वय-बोधयोग्यस्तत्पदार्थोऽनुसंधेय इति मध्यमषट्केन सिद्धम्।  
+इति श्रीमत्परमहंसपरिव्राजकसार्वभौमश्रीमदद्वैतविद्या-प्रतिष्ठापनाभिनवशंकराचार्यमर्वतन्त्रस्वतन्त्रश्रीम-द्ब्रह्मानन्दतीर्थभगवत्पूज्यपादानां शिष्येण श्रीवेङ्कटनाथेन कृते ब्रह्मानन्दगिर्याख्याने भगवद्गीताव्याख्याने द्वादशोऽध्यायः॥ तत्त्वंपदार्थौ पूर्वाभ्यां षट्काभ्यां प्रतिपादितौ। तदैक्यरूपवाक्यार्थः षट्केनान्त्येन वर्ण्यते ॥ तत्र तावत्पूर्वाध्याये ऽतेषामहं समुद्धर्ता मृत्युसंसारसागरात्ऽ इति प्रतिज्ञातं संसारोत्तरणं प्रति मुख्यहेतुभूतं जीवब्रह्मैकत्वज्ञानमुपदिदिक्षुः कर्तृत्वभोक्तृत्वादिमतो जीवस्य कथं तद्विपरीतब्रह्माभेद इति शङ्कानिरासाय कर्तृत्वादीनां क्षेत्रधर्मत्वात्तदुपपत्तिरिति दर्शयितुं देहेन्द्रियान्तःकरणरूपेभ्यः क्षेत्रेभ्यो निर्विकारशुद्धचिन्मात्ररूपक्षेत्रज्ञाख्यजीवस्य विवेचनार्थ त्रयोदशाध्याय आरभ्यते। तत्र यत्सप्तमाध्याये ऽभूमिरापोऽनलो वायुःऽ इत्यादिना भूम्यादिक्षेत्ररूपतया जीवाख्यक्षेत्रज्ञरूपतया च प्रकृतिद्वयमुक्तं तदेव परस्परविविक्ततया तत्त्वतो निरूपयितुकामः,
 </details>

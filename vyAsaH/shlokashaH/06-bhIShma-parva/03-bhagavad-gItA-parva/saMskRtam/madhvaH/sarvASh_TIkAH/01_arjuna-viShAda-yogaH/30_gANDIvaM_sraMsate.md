@@ -16,3 +16,10 @@ title = "30 गाण्डीवं स्रंसते"
 
 "And I am not able to stand and my mind is whirling, and I see evil omens, O Kesava,
 </details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+अक्षरार्थस्तु– स्रंसते– गलति । परिदह्यते– सर्वतः सन्तप्यते । अपि च । अवस्थातुमपि न शक्नोमि । भ्रमतीव– नावतिष्ठत्येव ।
+
+निमित्तानि च पश्यामि विपरीतानि केशव ।
+</details>

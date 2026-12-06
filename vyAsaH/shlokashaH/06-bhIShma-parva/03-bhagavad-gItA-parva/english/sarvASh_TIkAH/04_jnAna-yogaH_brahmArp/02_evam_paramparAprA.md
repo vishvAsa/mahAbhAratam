@@ -35,9 +35,37 @@ title = "02 एवम् परम्पराप्राप्तमिमम�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 This (Yoga), thus traditionally handed down, the royal sages knew. Through the great lapse of time this Yoga is lost in this world, O scorcher of foes.
+
+This (Yoga), etc. Royal sages, i.e., those who are kings as also sages, for example, Nimi, knew
+
+nothing but Brahman. While a sacrifice ordinarily helps one to attain heaven etc., a spiritual sacrifice performed as described above gives a much higher result, as it leads the sacrificer to the realization of Brahman. this Yoga taught by their ancestors, Ikshvāku and others. The reason why the kings of the day do not know it is being stated: O scorcher of foes, this Yoga through lapse of time is lost, has become extinct, in this world.
 </details>
 
 <details><summary>Telang</summary>
 
 Coming thus by steps, it became known to royal sages. But, O terror of (your) foes! that devotion was lost to the world by long (lapse of) time.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(4.2–3)*
+
+But, O chastiser of foes, by (lapse of a) long time that devotion became lost to the world. Even the same (system of) devotion hath today been declared by me to thee, for thou art my devotee and friend, (and) this is a great mystery.'
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Thus handed down in regular succession, the royal sages knew it. This Yoga, by long lapse of time, declined in this world, O burner of foes.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+This, handed on down the line, the King-Sages knew. This yoga by great efflux of time decayed in the world, O Parantapa.(2)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+This, handed on down the line, the King-Sages knew. This yoga by great efflux of time decayed in the world, O Parantapa. (2)
+
+**एवं** thus; **परंपराप्राप्तम् = परंपरया प्राप्तम्** by succession, obtained; **इमं** this; **राजर्षयः** the king-sages; **विदुः** know ; **सः** this; **कालेन** by time; **इह** here; **महता** (by) great; **योगः** yoga; **नष्टः** destroyed; **परंतप** O Parantapa.
 </details>

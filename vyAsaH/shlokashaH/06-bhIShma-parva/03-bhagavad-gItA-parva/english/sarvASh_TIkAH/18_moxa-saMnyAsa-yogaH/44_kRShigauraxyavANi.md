@@ -35,9 +35,33 @@ title = "44 कृषिगौरक्ष्यवाणिज्यं"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Agriculture, cattle-rearing and trade are the duties of a Vaishya born of his nature; and work of the nature of service is the duty of a Sudra born of his nature.
+
+The duties of a Vaishya and a Sudra are being stated: Agriculture etc. Agriculture, cultivation; one who raises cattle is a cattle raiser; the calling of such a person, i.e., cattle-rearing; trade, buying, selling, etc.—these are the duties of a Vaisya born of his nature Work of the nature of service to the other three castes i also the duty of a sudra born of his nature.
 </details>
 
 <details><summary>Telang</summary>
 
 Agriculture, tending cattle, trade, (this) is the natural duty of Vaisyas, And the natural duty of Sûdras, too, consists in service.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Of Sudras also, the natural duty consists in servitude.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Agriculture, cattle-rearing and trade are the duties of the Vaishyas, born of (their own) nature; and action consisting of service is the duty of the Sudras, born of (their own) nature.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Ploughing, protection of kine, and trade are the Vaishya duty, born of his own nature. Action of the nature of service is the Shûdra duty,[^178] born of his own nature.(44)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Ploughing, protection of kine, and trade are the Vaishya duty, born of his own nature. Action of the nature of service is the Shûdra duty, born of his own nature.(44)
+
+** कृषिगोरक्ष्यवाणिज्यं = कृषिः च गोरक्ष्यं च वाणिज्यं च** ploughing, and, cow-protection, and, trade, and; **वैश्यकर्म** = **वैश्यानां कर्म** of Vaishyas, the action;**स्वभावजम्** own-nature-born; **परिचर्यात्मकं = परिचर्या आत्मा यस्य तत्** service, nature, whose, that; **कर्म** action; **शुद्रस्य** of the Shûdra; **अपि** also **स्वभावजं** own-nature-born.
 </details>

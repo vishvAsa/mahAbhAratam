@@ -35,9 +35,36 @@ title = "32 मां हि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Even they who are of sinful birth, women, Vaishyas, as also Sudras, taking refuge in Me, verily attain the highest goal.
+
+What is there to wonder at that devotion to Me purifies one who is lax in conduct, when it liberates from transmigratory existence even the low-born and unqualified persons. This is being stated: Even they etc. Even they who are of sinful birth, of low birth, i.e., the outcastes, etc., and they who are Vaishyas, engaged merely in agriculture, etc., and women, Sudras and the rest, who are devoid of (Vedic) study, etc.—even they, taking refuge in Me, worshipping Me, verily, undoubtedly, attain the highest goal.
 </details>
 
 <details><summary>Telang</summary>
 
 For, O son of Prithâ! even those who are of sinful birth, women, Vaisyas; and Sûdras likewise, resorting to me, attain the supreme goal.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+For, taking refuge in Me, they also, O son of Prithâ, who might be of inferior birth,—women, Vaishyas, as well as Sudras,—even they attain to the Supreme Goal.
+
+> *Note:* Of inferior birth... Sudras—Because by birth, the Vaishyas are engaged only in agriculture &c., and the women and Sudras are debarred from the study of the Vedas.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+They who take refuge with Me, O Partha, though of the womb of sin, women, Vaishyas,\*[^215] even Shûdras,+[^216] they also tread the highest path.(32)
+
+[^215]: "* The third, the merchant caste."
+
+[^216]: "+ The fourth, the manual labouring class."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+They who take refuge with Me, O Pârtha, though of
+
+the womb of sin, women, Vaishyas, even Shûdras, they also tread the highest Path. (32)
+
+**मां** me; **हि** indeed; **पार्थ** O Pârtha; **व्यपाश्रित्य** having taken refuge (in); **ये** who; **अपि** even; **स्युः** may be; **पापयोनयः = पापा योनिः येषाम् ते** sinful, womb, whose, they; **स्त्रियः** women; **वैश्याः** vaishyas; **तथा** also; **शूद्राः** shûdras; **ते** they; **अपि** also; **यांति** go; **परां** highest; **गतिं** goal.
 </details>

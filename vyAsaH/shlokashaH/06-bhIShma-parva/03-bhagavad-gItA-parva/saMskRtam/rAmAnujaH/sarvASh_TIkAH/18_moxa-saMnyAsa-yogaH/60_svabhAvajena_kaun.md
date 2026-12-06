@@ -57,4 +57,15 @@ All beings have been ordained by Me to follow their Prakrti acired by their prev
 <details><summary>Govindacharya</summary>
 
 'Bound (as thou art) Kaunteya! by thy own nature-born act, despite, in thy folly, not wishing to do the act, thou wilt yet do it even against thy will.'
+
+The same (subject) is amplified :
+
+Nature-born act: It is the natural tendency of the Kshatriya to be heroically predisposed. In case, thou desirest not fight, out of some misnotion, this heroic nature of thine shall however exercise such power over thee, as to compel thee to plunge into fight even against thy own will; when thou wilt find thou art unable to withstand the sting of vituperation by others.
+
+Moha = misnotion = ignorance.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Kunthi’s son - Arjuna) Bound by your duty that is inherent to your own Kshathriya Dharma – svabhaava / your own nature, you will have no control over your own will, and helplessly you will be forced to do the very same thing – to fight in this war, which you are not planning to do now, due to your own ignorance (delusion).
 </details>

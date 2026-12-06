@@ -105,6 +105,18 @@ Now Sri Krsna proceeds to speak of the maturest stage beyond this:
 <details><summary>Govindacharya</summary>
 
 'He, taking his stand in unity, worshippeth Me, Abidant in all beings,—that yogī, in whatever condition he be, dwelleth in Me.'
+
+Ekatvam-āsthitaḥ=the taking stand, or the being established, in unity, means the eschewing of all the differences arising from material conditions; and the expanding of the yogī's consciousness[^gov_6_31_1] in his meditative moments, so as to cognize Me as abiding everywhere.
+
+[^gov_6_31_1]: According to Rāmānuja, consciousness is rendered finite in bondage, and recovers its natural infinite state in freedom.
+
+In whatever condition he be means: whether he be immersed in meditation, or awake from out of that state (vyutthāna), or whatever he be in. The yogī so far advanced, seeing his own self and seeing all creatures, ever 'dwelleth in Me,' i.e., ever seeth Me alone.
+
+Dwelling in Me means: he ever sees Me and Me alone; i. e., he ever feels that his ātma-nature as well as the ātma-nature of all beings are like Mine.[^gov_6_31_2]
+
+[^gov_6_31_2]: This is the yogī who realises Vaishṇava Parama-pada, (Vide Śaṅkara's Commentary).
+
+The still further advanced stage of meditation is now stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -297,4 +309,11 @@ established in Paramatman but it is an act of the intellect and so commented as 
 जीवदर्शन is explained here as seeing similarity with Paramatman in his own self as well as in all  
 
 embodied souls.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The Yogi who is fixed in the one Supreme Lord Sri-Krishna, will always experience the Supreme Lord as the one Super-Soul residing in all beings. Such Yogi will always be experiencing Bhagavaan Sri-Krishna, at all times, in the past, present and the future.
+
+(A true Yogi is always immersed in realizing the Supreme Lord Sriman-Narayana, in himself and in all beings – be it a learned scholar, a cow, an elephant, or a dog or a dog-eater, as the Super-Soul within the Soul. A Yogi is not concerned about the body, but only the Soul in all bodies, which is an eternal servant of Bhagavaan Sri-Krishna).
 </details>

@@ -35,9 +35,48 @@ title = "52 यदा ते"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 When your understanding will get beyond the maze of delusion, then you will have attained indifference to what is to be heard and what is heard.
+
+If it be urged: when shall I attain to that abode?—that is being stated in the two verses: When etc. Identifying oneself with the body etc., is delusion; that itself is the maze, or abyss, for that is the synonym given by dictionaries and lexicons. Therefore the meaning is this: Worshipping the Lord thus, when through His mercy your understanding will completely get beyond this maze of delusion consisting in the identification of the Self with the body, then you will have attained, i.e., you will attain, indifference, dispassion, for things that are to be heard and have been heard. You will cease to inquire about them as they are not worth having. This is the meaning.
 </details>
 
 <details><summary>Telang</summary>
 
 When your mind shall have crossed beyond the taint of delusion, then will you become indifferent to all that you have heard or will heard.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+When thy intellect crosses beyond the taint of illusion, then shalt thou attain to indifference, regarding things heard and things yet to be heard.
+
+> *Note:* The taint of illusion: the identifying of the Self with the non-Self, the ego.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+When thy mind[^44]shall escape from this tangleof delusion, then thou shalt rise to indifference asto what has been heard and shall be heard.(52)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+When thy mind shall escape from this tangle of delusion, then thou shalt rise to indifference as to what has been heard and shall be heard. (52)
+
+**यदा** when; **ते** thy; **मोहकलिलं = मोहस्य कलिल** of delusion, the confusion
+
+; **वुद्धिः**
+
+mind; **व्यतितरिष्यति**
+
+will cross; **तदा**
+
+then; **गंतासि**
+
+(thon) shalt go; **निर्वेदं**
+
+to indifference; **श्रोतव्यस्य**
+
+of (what) should be heard; **श्रुतस्य**
+
+of (what) has been heard; **च**
+
+and.
 </details>

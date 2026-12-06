@@ -228,6 +228,10 @@ Besides,
 <details><summary>Mahadeva Sastri</summary>
 
 Harmlessness, truth, absence of anger, renunciation, serenity, absence of calumny, compassion to creatures, uncovetousness, gentleness, modesty, absence of fickleness;
+
+Harmlessness: abstaining from injury to sentient beings. Truth: speaking of things as they are, without giving utterance to what is unpleasant or what is false. Absence of anger: suppression of anger arising when beaten or reviled. Renunciation: 'tyâga' (lit., giving up) is thus explained, since 'alms-giving' has already been mentioned. Serenity: tranquillity of mind (antaḥ-karaṇa). Compassion to creatures: to those in suffering. Uncovetousness: unaffectedness of the senses when in contact with their objects. Absence of fickleness: not to speak or move hands and legs in vain.
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -250,4 +254,14 @@ Harmlessness, truth, absence of anger, renunciation, serenity, absence of calumn
 
 अहिंसेति । प्राणिनामहिंसनमहिंसा । प्राण्‍यप्रियानृतवर्जनपूर्वकं यथाऽर्थवचनं सत्यम् । स्थावरजनकृतस्वपरिभवताडनादिभवक्रोधसहनमक्रोधः । सर्वसङ्गरपरित्यागलक्षणः संन्यासस्त्यागः, पूर्वमेव दानस्योक्तत्वात् । सर्वत्रालंमतिः शान्तिः । अन्यत्र पररन्ध्रप्रकटीकरणं पैशुनम्, अपैशुनं तद्भावः । दुःखितेषु भूतेषु कृपैव दया । विषयसंनिधाने ऽप्यविकृतचित्तत्वमलोलुप्त्वम् । अलोलुपत्वमिति वक्तव्ये अलोप आर्षः । कुत्रापि क्रौर्यानवकाशात् सर्वत्र मृदुत्वं मार्दवम् । अविद्वद्गोचरार्थप्रवृत्तौ लज्जैव ह्रीः । दुःसाधे ऽर्थे बाह्यान्तरिन्द्रियाव्यापारयितृत्वमचापलम् ।  
 प्रागल्भ्यादिकमपि दैवी संपदित्याह—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२ ॥ सामर्थ्य इति । तर्जनताडनादिप्रतीकारसामर्थ्य इत्यर्थः । क्रोधस्येति । क्रोधकार्यताडनादेरीति वक्तव्यम् । जातेऽपि क्रोधे क्षान्तं मयाऽनेनेत्यादिव्यवहारादिति । अवसादं यथोचितकार्यान्‌ईत्वमित्यर्थः । केनचिद्रूपेनेति । खजन्यधर्मोत्मकवासनाजनकत्वरूपेण गौणवासनास्वरूप इत्यर्थः
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+परपीडावर्जनमहिंसा । यथादृष्टार्थवचनं सत्यम् । परैराक्रोशे ताडने वा कृते सति सद्यः प्राप्तस्य क्रोधस्य तत्कालमुपशमनमक्रोधः । दानस्य प्रागुक्तस्यागो दुःखसङ्गपरित्यागः । शान्तिरन्तरिन्द्रियोपरतिः । परदोषप्रकाशनं पैशुनम्, तदभावः अपैशुनम् । दुःखितेषु भूतेषु तदीयदुःखासहिष्णुत्वं दया । अलोलुप्त्वमलोलुत्वम्, इन्द्रियाणां विषयसंनिधानेऽप्यविक्रियत्वमिति यावत् । पवर्णलोप आर्षः । अलोलुप्त्वमिति वा पाठः । मृदुत्वं मार्दवम्, साधुजनसंश्लेषार्हतेत्यर्थः । अकार्यकरणे लज्जा ह्रीः । वृथाचेष्टारहित्यमचापलम् ।
 </details>

@@ -35,9 +35,28 @@ title = "33 अथ चैत्त्वमिमम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 If, however, you do not fight this righteous battle, then failing in your duty and losing your reputation, you will incur sin.
+
+This disadvantage of acting contrary to this is being shown: If, however, you etc.
 </details>
 
 <details><summary>Telang</summary>
 
 But if you will not fight this righteous battle, then you will have abandoned your own duty and your fame, and you will incur sin.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But if thou refusest to engage in this righteous warfare, then, forfeiting thine own Dharma and honour, thou shalt incur sin.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But if thou wilt not carry on this righteouswarfare, then casting away thine own duty[^23]andthino honour, thou wilt incur cin.(33)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But if thou wilt not carry on this righteous warfare, then, casting away thine own duty and thine honour, thou wilt incur sin. (33)
+
+**अथ** now; **चेत्** if; **त्वम्** thou; **इमम्** this; **धर्म्यं** righteous, **संग्रामं** battle; **न** not; **करिष्यसि**(thou) wilt do; **ततः** then; **स्वधर्मं**own duty; **कीर्तिम्** fame; **च** and; **हित्वा** having thrown away; **पापं** sin; **अवाप्स्यसि**(thou) wilt obtain.
 </details>

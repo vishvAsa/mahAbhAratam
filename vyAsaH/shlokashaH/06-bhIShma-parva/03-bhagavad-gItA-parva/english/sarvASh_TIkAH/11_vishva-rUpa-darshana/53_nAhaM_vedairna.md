@@ -35,9 +35,28 @@ title = "53 नाहं वेदैर्न"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Neither by the Vedas, nor by austerities, nor by gifts, nor by sacrifices, am I visible in this form, as you have seen Me.
+
+The reason for it is: Neither etc. The meaning is clear.
 </details>
 
 <details><summary>Telang</summary>
 
 I cannot be seen, as you have seen me, by (means of) the Vedas, not by penance, not by gift, nor yet by sacrifice.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Neither by the Vedas, nor by austerity, nor by gifts, nor by sacrifice can I be seen as thou hast seen Me.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Nor can I be seen as thou hast seen Me by the Vedas, nor by austerities, nor by alms, or by offerings ;(53)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Nor can I be seen as thou hast seen Me by the Vedas, nor by austerities, nor by alms, nor by offerings; (53)
+
+**न** not; **अहं** I; **वेदैः** by the Vedas; **न** not; **तपसा** by austerity; **न** not; **दानेन** by gift; **न** not; **च** and; **इज्यया** by offering; **शक्यः** (am) possible; **एवंविधः** (of) this—kind **द्रष्टुम्** to see; **दृष्टवान्** (one who) has seen; **असि** (thou) art; **मां** me; **यथा** as.
 </details>

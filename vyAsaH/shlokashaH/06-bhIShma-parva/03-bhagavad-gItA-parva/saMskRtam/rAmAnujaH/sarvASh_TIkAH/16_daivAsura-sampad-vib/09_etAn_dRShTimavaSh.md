@@ -99,6 +99,16 @@ These are of 'cruel deeds' viz., they do much harm to everybody; they are born t
 <details><summary>Govindacharya</summary>
 
 'Adopting this view, the soul-lost, small-witted, and deed-cruel, vile (beings), become the ruin of the Universe.'
+
+Adopting: means embracing or holding.
+
+Nasht-ātmānaḥ = Soul-lost, or those who have lost their souls, or who have not seen that a soul is distinct from body (either by faith or by experience)[^gov_16_9_1]
+
+[^gov_16_9_1]: Consult Table at end of Lect: XVIII,
+
+Alpa-buddhayaḥ = Small-witted = those who cannot cognize that there is a 'cognizer'—Ātma—in the 'cognized body, which is like a pot (which one sees as a separate object). .. Ugra-karmāṇaḥ = Deed-cruel = Those who are persecutors or molesters of all beings, by their cruel acts.
+
+These creatures are pests who undermine the Universe
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -264,4 +274,11 @@ for any purushartha and they only suffer from तापत्रयs and thus th
 meaning.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“These demoniac people, holding all atheistic views, have no knowledge that the Soul is different from the body. Such people have a very feeble intellect and resort to cruel deeds, only for the destruction of all Universes (for their unjustified pleasure).
+
+(atrocities are committed on the innocent public by some selfish people)
 </details>

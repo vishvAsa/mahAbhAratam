@@ -35,9 +35,30 @@ title = "33 सदृशञ् चेष्टते"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Even a wise man acts according to his own disposition; beings follow (their) nature; what can restraint do?
+
+In that case, as it yields such great results, why don't all people perform their duties, restraining the senses and being unattached? This is being answered: Even a wise etc. Disposition (Prakriti), one's own nature dominated by the Samskāras or impressions of past actions. Even a wise man, aware of good and bad qualities, acts according to, in keeping with, his own disposition or nature. So it goes without saying that the ignorant man acts like that. Therefore, beings, all creatures, conform to, follow, (their) nature. This being so, what can restraint of the senses do, nature being all powerful? This is the meaning.
 </details>
 
 <details><summary>Telang</summary>
 
 Even a man of knowledge acts consonantly to his own nature. All beings follow nature. What will restraint effect?
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Even a wise man acts in accordance with his own nature: beings follow nature: what can restraint do?
+
+> *Note:* The reason why some people do not follow the teaching of the Lord is explained here: Their (lower) nature proves too strong for them.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Even the man of knowledge behaves in confor mity with his own nature; beings follow nature'; what shall restraint avail ?(33)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Even the man of knowledge behaves in conformity with his own nature; beings follow nature; what shall restraint avail ? (33)
+
+**सदृशं** conformably; **चेष्टते** behaves; **स्वस्याः**(of) his own; **प्रकृतेः** of nature; **ज्ञानवान्** the wise man; **अपि** even; **प्रकृतिं**to nature: **यांति** go; **भूतानि**creatures; **निग्रहः**restraint; **किं** what; **करिष्यति** will do.
 </details>

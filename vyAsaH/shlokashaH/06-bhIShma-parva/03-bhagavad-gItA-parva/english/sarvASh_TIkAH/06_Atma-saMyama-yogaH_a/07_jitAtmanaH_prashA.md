@@ -35,9 +35,35 @@ title = "07 जितात्मनः प्रशान्तस्य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The self of one who is self-controlled and serene is alone poised in heat and cold, happiness and misery, as also in honour and dishonour.
+
+The friendliness of the self-controlled person to himself is elucidated: The self etc. The self of one who is self-controlled and serene, free from attachment etc., is alone poised, steadfast in the (real) Self, even in the presence of heat and cold etc., and not of any other person; or it may mean: The supreme Self of such a person is (truly) established in his heart.
 </details>
 
 <details><summary>Telang</summary>
 
 The self of one who has subjugated his self and is tranquil, is absolutely concentrated (on itself), in the midst of cold and heat, pleasure and pain, as well as honour and dishonour.
+</details>
+
+<details><summary>Ganguli</summary>
+
+The soul of one who has subjugated his self and who is in the enjoyment of tranquillity, is steadily fixed (on itself) amid cold and heat, pleasure and pain, and also honour and dishonour.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+To the self-controlled and serene, the Supreme Self is, the object of constant, realisation, in cold and heat, pleasure and pain, as well as in honour and dishonour.
+
+> *Note:* Hence he remains unruffled in pleasant and adverse environments.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The higher Self of him who is SELF-controlled and peaceful is uniform in cold and heat, pleasure and pain, as well as in honour and dishonour. (7)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The higher Self of him who is SELF-controlled and peaceful is uniform in cold and heat, pleasure and pain, as well as in honour and dishonour.(7)
+
+** जितात्मनः=जितः आत्मा यस्य तस्य** conquered, self whose, of him; **प्रशांतस्य** of the peaceful; **परमात्मा** highest self; **समाहितः** balanced; **शीतोष्णसुखदःखेषु=शीते च उष्णे च सुखे च दुःखे च** in heat, and, in cold, and, in pleasure, and, in pain, and; **तथा** so; **मानापमानयोः=माने व अपमाने च** in respect, and, in disrespact, and.
 </details>

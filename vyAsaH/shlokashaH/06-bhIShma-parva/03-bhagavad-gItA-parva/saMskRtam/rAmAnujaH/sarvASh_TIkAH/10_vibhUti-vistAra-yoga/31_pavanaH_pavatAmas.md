@@ -65,7 +65,11 @@ Aditya etc., being individual selves, constitute attributes of the Lord, who is 
 
 <details><summary>Govindacharya</summary>
 
-'Of fluids, I am Pāvana; of the wearers of weapons, I am Rāma; of the finny tribe, I am the dolphin; of rivers, I am Jāhnavī.footnote{Ganges, the daughter of Jahnu Rishi. (Vide Vishṇu: Pur: IV. 7-3, 4.)}
+'Of fluids, I am Pāvana; of the wearers of weapons, I am Rāma; of the finny tribe, I am the dolphin; of rivers, I am Jāhnavī.[^gov_v_10_31_1]
+
+[^gov_v_10_31_1]: Ganges, the daughter of Jahnu Rishi. (Vide Vishṇu: Pur: IV. 7-3, 4.)
+
+Of those which are fluidic, I am Pāvana = wind. Of weapon-bearers (of warriors), I am Rāma. Unlike other manifestations (which are indirect) Rāma here is a direct manifestation. Rāma thus being directly the Lord Himself, the manifested aspect in 'I am Rāma' being the manifestation of wearing weapons. In indirect manifestations, such as 'of Āditāyas, I am Vishṇu' etc, Ādityas etc, are kshetrajñas or jīvās (individual souls) and constituting the body of the Lord—Who is their Soul—they are in the relation of attributes to Him, like the weapons (in this case) forming attributes to Rāma (the direct Incarnation of the Lord).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -210,4 +214,11 @@ Page 62 of 77
 in the hair locks by Shiva who is hailed as सर्वज्ञ. And that river flows in all three worlds. So these  
 
 are the outstanding merits attributed to Ganga.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among the moving things, I am the Wind (Vaayu, father of Hanumaan in Threthaa-Yuga and father of Bhiima in Dhwaapara-Yuga, and a dhik-paalaka in-charge of North-West direction). Among those who bear weapons (wielders of bow-and-arrows), I am Sri-Raama (an Incarnation of the Supreme Lord Sriman-Narayana in Threthaa-Yuga, son of DhaSaraTha, the King of AyoDhya). Among all the fish, I am the Makara (the Shark, king of all fish) and among all the rivers, I am the most sacred River Ganga.
+
+(Ganga, the Divine River, originated from the feet of Lord Sriman-Narayana during His incarnation as Vaamana. After accepting the 3 feet of Land from King Bali, Sri-Vaamana transformed into Thrivikrama, occupying all the worlds. When Thrivikrama’s Holy Foot reached the Brahma-loka, the four-faced Creator - Brahma washed that Divine Foot of the Supreme Lord Sriman-Narayana with water from his Kamandalu (the holy pot) and that holy water became River Ganga, and flowed down from Brahma-Loka to Heavens, to Earth, to PaathaaLa and got the name ThripaTha-gaamini).
 </details>

@@ -62,6 +62,12 @@ I am the magnanimity of those who possess magnanimity of mind.
 <details><summary>Govindacharya</summary>
 
 'Of dupes, I am the gambling; of the illuminated, I (am) the lustre; I am victory; I am effort; and the goodness of the good.'
+
+Of the dupes or those engaged in imposing on each other, I am the materials such as dice etc., used for gambling purposes.
+
+I am victory of the victorious; and the effort of those who labour.
+
+Satvam=goodness=magnanimity of mind.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -155,4 +161,11 @@ without effort. That is how Swamy Deshika explains this aspect.
 is told earlier, this is given the meaning महामनस्त्व.  
 तेजस् – Is defined as पराभिभवन्सामर्थ्य. The very presence of one makes the enemy shiver with  
 fear. Example given is the way मारीच used to shiver at the very thought of श्रीराम.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among the fraudulent (those who practice fraud to grab others possessions), I am gambling (that is why religious people are forbidden from participating in any kind of gambling). I am the Splendour (theja: - brilliance) among the splendid (brilliant) and I am the Victory of the Victorious, I am the Resolve of the resolute (those who exert) and I am the Magnanimity among the magnanimous.
+
+(Gambling is one of the Seven prohibited sins to be avoided by everyone, as declared in the Vedic Scriptures: - “dhyuutha, maamsa, suraa, veSyaa, khetha, chaurya, paraanganaa:, mahaa-paapaani sapthaiva, vyasanaani thyajeth buDha:” - The seven great sins to be renounced by those who want to practice a good religious life are: dhyuutha = gambling, maamsa = eating non-vegetarian food, suraa = taking alcoholic drinks, veSyaa = prostitution, khetha = hunting for pleasure, chaurya = stealing and paraanganaa = having their heart on others’ spouse).
 </details>

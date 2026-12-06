@@ -35,9 +35,36 @@ title = "37 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said: This is desire, this is anger, born of the constituent (of Prakriti called) Rajas—of inordinate appetite and most sinful. Know it to be an enemy here.
+
+This is being answered: The blessed Lord said: This is desire etc. The cause about which you have questioned is indeed desire. 'But you have referred to anger also in, "In respect of each of the senses" etc. (III. 34)' (interposes Arjuna). True, but this (anger) is not different from that (desire); for anger also is this, because desire, when frustrated by anything, takes the form of anger. Hence, though anger has been referred to separately earlier, yet considering the fact that the conquest of desire leads to the conquest of anger, it is mentioned here as identified with desire. It is born of the constituent (of Prakriti called) Rajas. By this it is indicated that when Rajas is destroyed through an increase of Sattva (serenity), desire also is destroyed. Know it, this desire, to be an enemy here, in the path of Liberation. This desire has indeed to be killed by the method to be prescribed hereafter, for one cannot appease it through gifts. So it is being stated: Of inordinate appetite, (literally) one whose food is vast, i.e., insatiable. Nor can it be appeased through peaceful means, for it is most sinful, very impetuous.
 </details>
 
 <details><summary>Telang</summary>
 
 It is desire, it is wrath, born from the quality of passion; it is very ravenous, very sinful. Know that that is the foe in this world.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: It is desire—it is anger, born of the Rajo-guna: of great craving, and of great sin; know this as the foe here (in this world).
+
+> *Note:* It is desire etc.: anger is only another form of desire,—desire obstructed. (See Note, II. 62-63).
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+It is desire, it is wrath, begotten by the quality of motion[^93]all-consuming, all-polluting, know thou this as our foe here on earth.(37)
+
+[^93]: "* Rajah."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+It is desire, it is wrath, begotten by the quality of mobility; all-consuming, all-polluting, know thou this as our foe here on earth. (37)
+
+**कामः** desire; **एषः** this; **क्रोधः** wrath; **एषः** this; **रजोगुणसमुद्भवः = रजसः गुणात् समुद्भवः यस्य सः** of mobility, from the quality, birth, whose, it; **महाशनः** = **महत् अशनं यस्य सः** great, devouring, whose, it; **महापाप्मा** very hurtful; **विद्धि** know ( thou ); **एनं** this; **इह** here; **वैरिणम्** the foe.
 </details>

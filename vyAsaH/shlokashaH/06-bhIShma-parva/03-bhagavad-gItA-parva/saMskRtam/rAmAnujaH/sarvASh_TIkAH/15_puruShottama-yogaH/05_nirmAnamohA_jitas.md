@@ -192,6 +192,22 @@ Conseently for those who seek refuge in Me, all actions become easy of performan
 <details><summary>Govindacharya</summary>
 
 'That enduring state, only those enlightened reach, who are rid of love for non-self;—those victors over the evils of attachment;—the soul-absorbed;—the weaned from lusts;—the freed from the 'pairs' of joys and griefs;'—
+
+Attaining to Me as their Shelter or Saviour, they become rid of such illusions as the love of non-self (or non-soul).
+
+The evils of attachment are those of attachment to Guṇa-impregnate enjoyments. They conquer this.
+
+Adhyātma-nityāḥ: adhyātma is soul-knowledge; who-so are engrossed in that knowledge are the soul-absorbed.
+
+Lust-weaned = Those from whom all other appetites save the one for soul alone, have departed.
+
+And they become delivered from the 'pairs of opposites' characterized as joys and griefs.
+
+Enlightened = Ripe in the wisdom discriminating between soul-nature and non-soul nature.
+
+Avyayam padam = Enduring state: is the realization of the true nature of ātma, in its unbounded-intelligence-characterized state (or infinitely expanded consciousness).
+
+To those who claim Me as their Saviour (or Protector), all the several stages of the aforesaid (spiritual) character forming are effected through My sole agency. Those states are easily traversed through till perfection (or the goal) is reached.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -508,4 +524,9 @@ only and not to be searched like the nature of Atman through समाधि etc
 denoting Jivatma svarupa is inline with what is going to be told next as मम धाम, ममैवांशो जीवलोके  
 
 etc.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“One has to get out of the delusion of all perverted notions (identifying the Self with the body and Who that Supreme-Lord – Bhagavaan is, who can grant Salvation to all the imprisoned-Souls), win over the evil of all attachments (to sense-objects), be ever devoted to the Self (established in the knowledge of the Self and the Super-Self – Bhagavaan Sri-Krishna), turn away from all desires (which are prohibited by the Scriptures and which lead to further bondage) and get liberated from the dualities like pleasure-pain etc.., Only that person who is completely undeluded, will attain that imperishable state (attain the Supreme Self, Bhagavaan Sri-Krishna in Sri-VaikunTam).
 </details>

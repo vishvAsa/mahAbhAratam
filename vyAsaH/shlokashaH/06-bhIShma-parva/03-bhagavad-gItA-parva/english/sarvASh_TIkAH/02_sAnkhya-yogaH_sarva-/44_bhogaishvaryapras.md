@@ -31,3 +31,27 @@ title = "44 भोगैश्वर्यप्रसक्तानान्"
 
 2.44 भोगैश्वर्यप्रसक्तानाम् of the people deeply attached to pleasure and lordship; तया by that; अपहृतचेतसाम् whose minds are drawn away; व्यवसायात्मिका determinate; बुद्धिः reason; समाधौ in Samadhi; न not; विधीयते is fixed.Commentary Those who cling to pleasure and power cannot have steadiness of mind. They cannot concentrate or meditate. They are ever busy in planning projects for the acisition of wealth and power. Their minds are ever restless. They have no poised understanding.
 </details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+For them who cling to pleasure and lordship,whose minds are captivated by such teaching, isnot designed this determinate Reason[^44],on contemplation[^45]steadily bent.¹[^46] (44)
+
+[^44]: "Buddhi."
+
+[^45]: "Samadhi, the third state of consciousness in meditation."
+
+[^46]: "The following alternative translation of Slokas 42,43, and 44 is offered: "
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+For them who cling to pleasure and lordship, whose minds are captivated by such teaching, is not designed this determinate Reason, on contemplation steadily bent.¹ (44)
+
+**भोगैश्वर्यप्रसक्तानां = भोगे च ऐश्वर्ये च प्रसक्तानां** in enjoyment, and, in lordship, and, of the attached; **तथा** by that; **अपहृतचेतसाम्** =
+
+“The flowery speech that the anwise utter, O Pârtha, clinging to the word of the Veda, saying there is nothing else, ensouled by selfish desire and longing after heaven—(the flowery speech) that offereth only rebirth as the (ultimate) fruit of action, and is full of (recommendations to) various rites for the sake of (gaining) enjoyments and sovereignty,— the thought of those who are misled by that (speech) and cling to pleasures and lordship, not being inspired with resolution, is not engaged in concentration.”
+
+**अपहृतं चेतः येषां तेषां** dragged away, mind, whose, of them; **व्यवसायात्मिका** determinate (see 41); **बुद्धिः** thought; **समाधौ** in Samâdhi; **न** not; **विधीयते** is fixed.
+
+1 The following is offered as an alternative translation of shlokas 42, 43, 44.
+</details>

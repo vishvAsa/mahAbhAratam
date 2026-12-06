@@ -37,6 +37,10 @@ title = "42 अथवा बहुनैतेन"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But of what avail is it to you to know all these details; I exist pervading this entire universe by a portion of Myself.
+
+But of what avail is this limited vision of Myself? Better see Me in everything. This is being stated: But of what etc. Of what avail is it to you to know all (these details), to know all this separately, when I alone exist, supporting or pervading, this entire universe by a portion, only a fraction, of Myself? There is nothing else besides Me. For the Śruti says: "All creatures are but a quarter of this Being" (Rig. V. 10. 90. 3).
+
+Even though the mind runs after external objects through the gates of the senses, to enjoin seeing God in everything, the Lord has stated His glories in the tenth chapter.
 </details>
 
 <details><summary>Telang</summary>
@@ -114,4 +118,52 @@ I stand supporting all this by (but) a single portion (of myself). [^telang_10_p
 [^telang_10_p3_n35]: Making peace, bribing, &c.
 
 [^telang_10_p3_n36]: Cf. Purusha-sûkta (Muir, Sanskrit Texts, vol. i, p, 9).
+</details>
+
+<details><summary>Ganguli</summary>
+
+Supporting this entire universe with only a portion (of myself), I stand. " [^g6_6_34_3_n1] [^g6_6_34_3_n2] [^g6_6_34_3_n3] [^g6_6_34_3_n4] [^g6_6_34_3_n5] [^g6_6_34_3_n6] [^g6_6_34_3_n7] [^g6_6_34_3_n8] [^g6_6_34_3_n9] [^g6_6_34_3_n10] [^g6_6_34_3_n11]
+
+[^g6_6_34_3_n1]: Vistarasya evidently refers (as explained by all the commentators) to Vibhutinam. it is a question of grammar and not of doctrine that there can be any difference of opinion. Mr. Davies, however, renders it "of (my) greatness." This is inaccurate.
+
+[^g6_6_34_3_n2]: The Adityas are the solar deities, twelve in number, corresponding to the twelve months of the year. The Maruts are the wind-gods, whose chief is Marichi.
+
+[^g6_6_34_3_n3]: The Rudras are a class of destructive gods, eleven in number. The Vasus are an inferior class of deities, eight in number. The lord of treasures is Kuvera.
+
+[^g6_6_34_3_n4]: The Japa-sacrifice is the sacrifice by meditation which is superior to all sacrifices.
+
+[^g6_6_34_3_n5]: Kamadhuk, the wish-giving cow called Surabhi. The cause of re-production, i.e., I am not the mere carnal passion, but that passion which procreates or is crowned with fruit.
+
+[^g6_6_34_3_n6]: In 28, Vasuki is called the chief of the Sarpas (serpents); in 29 Ananta is spoken of as the chief of the Nagas. The latter are Sarpas as well, Sreedhara says that the distinction lies in the fact of the Nagas being without poison. This is hardly correct.
+
+[^g6_6_34_3_n7]: Pavatam may also mean "of those that have motion." Rama is Dasaratha's son, the hero of Valmiki's poem. Ganga is called Jahnavi because she was, after having been drunk up, let out by the ascetic Jahnu through his knee.
+
+[^g6_6_34_3_n8]: Mr. Davies renders Vedas 'Pravadatam' as "the speech of those that speak." K. T. Telang renders it "the argument of controversialists."
+
+[^g6_6_34_3_n9]: A, or rather the sound of A as in full, is the initial letter of the Sanskrit alphabet. Of compounds, the Dwanda, or the copulative compound, is enumerated first. In other respects again, the Dwanda is the best kind of compound for the words forming it are co-ordinate, without one being dependent on the other or others.
+
+[^g6_6_34_3_n10]: The Vrihat-saman is said to be the best, because it leads to emancipation at once. Thus Sankara. The Margasirsha is the month from the middle of February to the middle of March. Productive of flowers, i.e., the Spring.
+
+[^g6_6_34_3_n11]: Mr. Davies renders the last line of this verse as "I have established in continuance all this universe by one part myself." This is both obscure and inaccurate.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Or what avails thee to know all this diversity, O Arjuna? (Know thou this,. that) I exist, supporting this whole world by a portion of Myself.
+
+*The end of the tenth chapter, designated Glimpses of the Divine Glory.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But what is the knowledge of all these details to thee, O Arjuna? Having pervaded this whole universe with one fragment of Myself, I remain. (42)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But what is the knowledge of all these details to thee, O Arjuna? Having pervaded this whole universe with one fragment of Myself, I remain. (42)
+
+**अथ** now; **वा** or; **बहुना** (by) many; **एतेन** (by) this; **किं** what; **ज्ञातेन** by (with being) known; **तव** of (by) thee; **अर्जुन** O Arjuna; **विष्टभ्य** having established; **अहं** I; **इदं** this; **कृत्स्नं** all; **एकांशेन** by one portion; **स्थितः** (am) seated; **जगत्** the world.
+
+**
 </details>

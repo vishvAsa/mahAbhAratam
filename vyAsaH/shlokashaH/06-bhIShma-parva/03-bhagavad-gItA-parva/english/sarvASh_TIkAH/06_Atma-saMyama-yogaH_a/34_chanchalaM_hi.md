@@ -35,6 +35,8 @@ title = "34 चञ्चलं हि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 For the mind, O Krishna, is restless, turbulent, strong and obstinate; I think it is extremely difficult to control like the wind.
+
+This statement is being elucidated further: For the mind etc. Restless, by nature fickle. Also turbulent, capable of agitating the body and the senses. Moreover, it is strong, hard to control even by discrimination. Further, it is obstinate, i.e., being bounded by attachment for sense-objects, is difficult to pierce through. Therefore, just as it is impossible to confine within a pot, the wind that is blowing hither and thither in space, even so I think it is extremely difficult, altogether impossible, to control, restrain, that mind.
 </details>
 
 <details><summary>Telang</summary>
@@ -44,4 +46,23 @@ For, O Krishna! the mind is fickle, boisterous strong, and obstinate; and I thin
 [^telang_6_p2_n1]: Troublesome to the body, senses, &c.
 
 The Deity said: Doubtless, O you of mighty arms! the mind is difficult to restrain, and fickle.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Verily, the mind, O Krishna, is restless, turbulent, strong, and unyielding;. I regard it quite as hard to achieve its control, as that of the wind.
+
+> *Note:* 'Krishna,' is derived from 'Krish,' to scrape: Krishna is so called, because He scrapes or draws away all sins and other evils from His devotees.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+For the mind \*[^82] is verily restless, O Krishna ; it is impetuous, strong and difficult to bend, I deem it as hard to curb as the wind.(34)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+For the mind is verily restless, O Kṛiṣhṇa; it is impetuous, strong and difficult to bend; I deem it as hard to curb as the wind.(34)
+
+** चंचलं** restless; **हि** indeed; **मनः** the mind; **कृष्ण**OKṛiṣhṇa; **प्रमाथि** impetuous; **बलवत्** strong; **दृढम्** hard; **तस्य** of it; **अहं I**; **निग्रहं** gripping; **मन्ये** think; **वायोः** of the wind; **इव** as; **सुदुष्करम्** hard to be done.
 </details>

@@ -35,9 +35,33 @@ title = "15 शरीरवाङ्मनोभिर्यत्कर्म"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Whatever action a man performs by his body, speech and mind, whether proper or the reverse, has these five as its causes.
+
+That these alone are the causes of all actions is being stated: Whatever etc. Including all actions done by the five causes enumerated, in three kinds (those done by the body, speech and mind), it is said, by his body, speech and mind; for it is well known that all actions are either physical, vocal or mental. Whatever action a man performs by his body etc., whether virtuous or sinful, has these five as the causes of it all.
 </details>
 
 <details><summary>Telang</summary>
 
 Whatever action, just or otherwise, a man performs with his body, speech, and mind, these five are its causes.
+</details>
+
+<details><summary>Ganguli</summary>
+
+With body, speech, or mind, whatever work, just or the reverse, a man undertakes, these five are its causes.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Whatever action a man performs by his body, speech and mind—whether right or the reverse—these five are its causes.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Whatever action a man performeth by his body, speech and mind,\*[^61] whether right or the reverse, these five are the cause thereof.(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Whatever action a man performeth by his body, speech and mind, whether right or the reverse, these five are the cause thereof. (15)
+
+**शरीरवाङ्मनोभिः = शरीरेण च वाचा च मनसा च** with hody, and, with speech, and, with mind, and; **यत्** which; **कर्मं** action; **प्रारभते** undertakes; **नरः** a man; **न्याय्यं** just; **वा** or; **विपरीतं** evil; **वा** or; **पंच** five; **एते** these; **तस्य** of that; **हेतवः** causes.
 </details>

@@ -35,9 +35,30 @@ title = "10 ब्रह्मण्याधाय कर्माणि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who performs actions dedicating them to the Lord and giving up attachment, is not touched by sin, as a lotus leaf by water.
+
+Then he who has the consciousness, ‘I am the doer’, cannot help being tainted by action, and on account of his impure mind there is no renunciation of action also for him; so it is a great fix! Apprehending such a doubt the text says: He who etc. He who performs actions dedicating them to the Lord, offering them to the Lord, and giving up attachment for their fruit, is not touched by sin, by good and evil actions, which on account of their binding nature are most vicious, even as a lotus leaf, though remaining in water, is not wetted by it.
 </details>
 
 <details><summary>Telang</summary>
 
 He who, casting off (all) attachment, performs actions dedicating them to Brahman, is not tainted by sin, as the lotus-leaf (is not tainted) by water.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who does actions forsaking attachment, resigning them to Brahman, is not soiled by evil, like unto a lotus-leaf by water.
+
+> *Note:* Evil: the results, good and bad, producing bondage.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who acteth, placing all actions in the E:ERNAL, abandoning attachment, is unaffected by sin as a lotus leaf by the waters.(10)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who acteth, placing all actions in the ETERNAL, abandoning attachment, is unaffected by sin as a lotus leaf by the waters. (10)
+
+**ब्रह्मणि** in Brahman; **आधाय** having placed; **कर्माणि** actions; **संगं** attachment; **त्यक्त्वा** having abandoned; **करोति** acts; **यः** who; **लिप्यते** is affected; **न** not; **सः** he; **पपिन** by sin; **पद्मपत्रम् = पद्मस्य पत्रम्** of the lotus, the leaf; **इव** like; **अंभसा** by water.
 </details>

@@ -63,4 +63,21 @@ he attains Dhyana Yoga (Yoga of meditation) consisting in the complete cessation
 <details><summary>Govindacharya</summary>
 
 'With Buddhi unfettered, with self subdued, and desires departed,—by Renunciation, doth one attain to high devotional consummation.'
+
+Buddhi (or intellect) unfettered=unattached to fruits or anything.
+
+Self subdued=mind, conquered.
+
+Desires departed: because all claims of self being agent &c., are abdicated and transferred to Paramapurusha.
+
+Renunciation=Sannyāsa, established to be the same as Tyāga,=Renunciation of fruit etc., but discharging duty as incumbent.
+
+By this Renunciation, one attains to the supreme stage of devotional contemplation=naishkarmya-siddhi-paramām,=the stage of meditation (dhyāna) where the stilling of all sense-faculties is easily obtained, the end sought after by Jñāna-Yoga itself.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“One whose intelligence is not curtailed by any attachments in any way to the results of one’s actions, whose mind (and all the 10 senses) is under control, who is free from any and all desires, who thinks that he / she, is not the doer, will attain that Supreme Perfection, by transcending all actions through renunciation (thyaaga).
+
+(The most important aspect of Samnyaasa is not to have any attachments of any kind for anything, so that Samnyaasa becomes Thyaaga, with KarthRuthva, Mamatha and Phala-Thyaaga-s, all three of them in proper place – relinquishing the doership, ownership and the results.. Then that Jnaana-Yoga leads to Dhyaana-Yoga - a complete Yoga of meditation, along with the cessation of all sensory activities).
 </details>

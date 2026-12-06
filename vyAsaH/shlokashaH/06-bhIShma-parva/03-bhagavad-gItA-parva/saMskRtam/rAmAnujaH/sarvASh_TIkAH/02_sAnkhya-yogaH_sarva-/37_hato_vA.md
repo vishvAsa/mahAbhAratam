@@ -84,7 +84,17 @@ Sri Krsna then explains to the aspirant for liberation how to conduct oneself in
 
 <details><summary>Govindacharya</summary>
 
-'Killed, thou wilt attain Svarga; conquering, thou wilt enjoy earth. Hence, arise, Kaunteya! resolving to fight.'footnote{Cf. 'Hato vā divam ārohet, hatvā vā kshitim āvaset' (131-12, Āpad-dharma, Bhīshma: Parva, Mahā-bhārata).}
+'Killed, thou wilt attain Svarga; conquering, thou wilt enjoy earth. Hence, arise, Kaunteya! resolving to fight.'[^gov_v_2_37_1]
+
+[^gov_v_2_37_1]: Cf. 'Hato vā divam ārohet, hatvā vā kshitim āvaset' (131-12, Āpad-dharma, Bhīshma: Parva, Mahā-bhārata).
+
+If in a just warfare, thou art killed by others, thou wilt obtain superior bliss (Svarga), but if thou killest others, thou wilt find thyself in the unrivalled enjoyment of earthly royalty.
+
+A duty, like the war, discharged as duty, with no anticipation of fruit, will be the means by which thou wilt attain to supremest bliss. Making thyself sure therefore that embarking on warfare is the means for winning moksha (final liberation)—which is the goal ne plus ultra of man's aspiration—prepare thyself for it (war).
+
+Kaunteya: Such conduct, indeed, behoves the son of Kuntī.
+
+How the moksha (salvation)-aspirer should go to war is explained :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -377,4 +387,11 @@ So, आत्मस्वरूपज्ञान - Atma is नित्य, अ
 कार्यबुद्ध्या rememeribg atmasvarupa. For Arjuna it is this धर्मयुद्ध, for others  
 
 all the respective duties ordained.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (Kunthi’s son, Kauntheya) If killed in the battle-field, you will attain heaven (viira-swargam, reserved only for the great warriors who die while fighting in a justified battle and that viira-swargam is much superior to living on this Earth). And if you are victorious, you will enjoy this vast Kingdom. (you are a winner either way, whether you win or lose, in this justified Kurukshethra war). So get up, with a firm resolve to fight.
+
+(Not just that, the entire Paandava’s army is solely dependent on Arjuna and his victory is the victory of the Paandava-s. And if he does not fight, then the Paandava-s have lost the war without even giving a fight, and that is against his own Kshathriya-Dharma, fight-until-death - kill the opponents or get killed by them in a justified war).
 </details>

@@ -105,9 +105,19 @@ Some Karma Yogins resort to the sacrifice relating to gods, i.e., the sacrifice 
 
 24½. 'Some Yogīs devoutly observe the Daiva-yajña only.
 
-'Others pour into Brahma-fire, yajña with yajña'.footnote{Cp: 'Yajñēna yajñam ayajanta Devāḥ.' (Tait: Up°. Purusha-sūkta).} Here, with yajña refers to the apparatus, food etc., used in the (Vedic) Sacrifices.
+'Others pour into Brahma-fire, yajña with yajña'.[^gov_v_4_25_1] Here, with yajña refers to the apparatus, food etc., used in the (Vedic) Sacrifices.
+
+[^gov_v_4_25_1]: Cp: 'Yajñēna yajñam ayajanta Devāḥ.' (Tait: Up°. Purusha-sūkta).
 
 'By Brahma-apparatus, the Brahma-oblation' &c (iv-
+
+Daivam yajñam=Sacrifices or acts of worshipping the Divinity itself (God). This, some yogis i. e., some Karma-yogis, devoutly practise. That is, they make this, their fixed occupation.
+
+Others, (karma-yogis), adopt for their practice the several yāgas[^gov_4_25_1] and homas,[^gov_4_25_2] in consonance with the ideal presented in:—
+
+[^gov_4_25_1]: Yāgas are the great Sacrificial rites inculcated in the Vedas, such as aśvamedha-yāga, rājasūya-yāga, garuḍa-chayana etc.,
+
+[^gov_4_25_2]: Homas are Sacrifices in which consecrated fire is a sine qua none, in which offerings (food etc.,) are burnt.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -252,4 +262,9 @@ the anusandhana that everything is भगवदात्मक and that is told 
 Also, since this is a karmayoga prakarana, meanings cannot be taken as मानसयज्ञ as  
 
 commented by others.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Some practioners of Karma-Yoga tend to do the sacrifices relating to some gods only. Others do all sacrifices, as part of Karma-Yoga, as an offering to the Para-Brahman, the Supreme Lord Sri-Krishna (as an oblation in that sacrifice), in the fire of Para-Brahman.
 </details>

@@ -41,6 +41,8 @@ So far, the divisions due to differences of Gunas in respect of sacrifices, aust
 <details><summary>Govindacharya</summary>
 
 'That is considered Tāmasa-gift which is given in wrong place, wrong time and to wrong recipients; (given) without honor, without ceremony'.
+
+Gifts rendered in wrong (or unholy) places, (or wrong countries), wrong times (such as the Dead of the night), and to unworthy persons; also those given, without honor asatkritam) = devoid of such respects as washing the feet (of the worthy recipients), and without ceremony (avajñātam) = unceremoniously = with disdain; (such gifts) are considered Rājasa (gifts).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -120,4 +122,9 @@ daana, it is our bhagya that we have such a person as you receiving daana and so
 daana. So even in proper place and time, सत्कार etc are necessarily to be followed.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That charity, given at the wrong place, at a wrong time and to an unworthy recipient (a cruel person, a thief, a cheat etc…,), without due respect for the recipient (without washing the feet of the recipient etc..,), and with contempt (without any courtesy, followed by a threat or abuse after giving that gift), is certainly Thaamasik in nature.
 </details>

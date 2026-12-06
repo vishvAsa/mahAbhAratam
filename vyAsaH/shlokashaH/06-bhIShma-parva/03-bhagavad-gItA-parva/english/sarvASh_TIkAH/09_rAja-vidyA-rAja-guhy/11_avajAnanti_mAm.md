@@ -35,4 +35,70 @@ title = "11 अवजानन्ति माम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The ignorant deride Me who have taken a human form, not knowing My higher nature as the great Lord of beings.
+
+Then why don't some people revere You—such a supreme Ruler? It is being answered by the two verses beginning with: The ignorant etc. Not knowing My higher nature or essence, as the great Lord of all beings, the ignorant, fools, deride Me, disregard Me. The reason for derision is being stated: Though My form is made of pure Sattva, yet (they disregard Me) because I have taken a human form at the instance of My devotees.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Unaware of My higher state, as the great Lord of beings, fools disregard Me, dwelling in the human form.
+
+> *Note:* Great Lord—Supreme Self.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(9.11–20)*
+
+The minds untaught mistake Me, veiled in form;-  
+Naught see they of My secret Presence, nought  
+Of My hid Nature, ruling all which lives.  
+Vain hopes pursuing, vain deeds doing; fed  
+On vainest knowledge, senselessly they seek  
+An evil way, the way of brutes and fiends.  
+But My Mahatmas, those of noble soul  
+Who tread the path celestial, worship Me  
+With hearts unwandering,- knowing Me the Source,  
+Th' Eternal Source, of Life. Unendingly  
+They glorify Me; seek Me; keep their vows  
+Of reverence and love, with changeless faith  
+Adoring Me. Yea, and those too adore,  
+Who, offering sacrifice of wakened hearts,  
+Have sense of one pervading Spirit's stress,  
+One Force in every place, though manifold!  
+I am the Sacrifice! I am the Prayer!  
+I am the Funeral-Cake set for the dead!  
+I am the healing herb! I am the ghee,  
+The Mantra, and the flame, and that which burns!  
+I am- of all this boundless Universe-  
+The Father, Mother, Ancestor, and Guard!  
+The end of Learning! That which purifies  
+In lustral water! I am OM! I am  
+Rig-Veda, Sama-Veda, Yajur-Ved;  
+The Way, the Fosterer, the Lord, the Judge,  
+The Witness; the Abode, the Refuge-House,  
+The Friend, the Fountain and the Sea of Life  
+Which sends, and swallows up; Treasure of Worlds  
+And Treasure-Chamber! Seed and Seed-Sower,  
+Whence endless harvests spring! Sun's heat is mine;  
+Heaven's rain is mine to grant or to withhold;  
+Death am I, and Immortal Life I am,  
+Arjuna! SAT and ASAT, Visible Life,  
+And Life Invisible!  
+Yea! those who learn  
+The threefold Veds, who drink the Soma-wine,  
+Purge sins, pay sacrifice- from Me they earn  
+Passage to Swarga; where the meats divine
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The foolish disregard Me, when clad in human semblance, ignorant of My supreme nature, the great Lord of beings;(11)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The foolish disregard Me, when clad in human semblance, ignorant of My supreme nature, the great Lord of beings; (11)
+
+**अवजानंति** despise; **मां** me; **मूढाः** the foolish; **मानुषीं** human; **तनुम्** form; **आश्रितम्** refuged (in); **परं** highest; **भावम्** nature; **अजानंतः** unknowing; **मम** my; **भूतमहेश्वरम् =** **भूतानाम् महेश्वरं** of beings, the great Lord.
 </details>

@@ -230,6 +230,12 @@ And he, Vivasvan, praha, taught (this); manave, to Manu. Manu abravit, transmitt
 <details><summary>Mahadeva Sastri</summary>
 
 I taught this imperishable Yoga to Vivasvat ; Vivasvat taught it to Manu ; Manu taught it to Ikshvâku.
+
+This Yoga of Devotion to knowledge taught in the last two Discourses, accompanied with renunciation and attained by means of Karma-Yoga,—this Yoga in which the Vedic teaching regarding the life of activity and retirement (Pravṛitti and Nivṛitti) is comprehended,—it is this Yoga which forms the subject of the Lord's teaching throughout the Gîtâ. Thinking, therefore, that the Vedic Doctrine has been concluded, He extols it by relating its pedigree.
+
+The Blessed Lord said :
+
+This Yoga, treated of in the two preceding Discourses, I taught to the Sun (Vivasvat) at the commencement of Evolution in order to infuse strength into the kshatriyas, the rulers of the world. It is only when possessed of the strength of this Yoga, that they can protect the brâhmaṇas, the spiritual class. And when the spiritual and ruling classes are well maintained, it is possible to maintain the world. That Yoga is imperishable, because of its imperishable results. Indeed, Moksha, the fruit of this Yoga of complete devotion to right knowledge, never perishes. Vivasvat taught it to Manu; and Manu taught it to his son Ikshvâku the first ruler.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -266,4 +272,20 @@ I taught this imperishable Yoga to Vivasvat ; Vivasvat taught it to Manu ; Manu 
 सो ऽयं विवस्वान् स्व-पुत्राय मनवे प्राह ; मनुरादि-राजाय  
 स्व-पुत्रायेक्ष्वाकवे ऽब्रवीत् ।  
 परं-पराऽऽगत–योगस्य शिष्टजनसंमतिमुदाहरति-
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+इति भगवद्गीतागूढार्थदीपिकाचतुर्थाध्यायस्य श्रीधर्मदत्तशर्मणा विरचितो गूढार्थतत्त्वालोकः ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+४) इति श्रुतेः ।" इति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+श्रीः । अहं भगवान् वासुदेवः इमं अध्यायद्वयेनोक्तं योगं कर्मनिष्ठोपायलभ्यं ज्ञाननिष्ठालक्षणयोगं विवस्वते विवांसि किरणाः विद्यंते यस्य सः विवस्वान् तस्मै विवस्वते सर्वक्षत्रियवंशबीजभूताय सूर्याय प्रोक्तवान् प्रकर्षेण सर्वसंशयच्छेदादिरूपेण उक्तवान् कथितवान् । सः मम शिष्यः विवस्वान् सूर्यः मनवे वैवस्वताय स्वपुत्राय प्राह उक्तवान् । मनुः वैवस्वतमन्नुः इक्ष्वाकवे स्वपुत्राय आदिराजाय अब्रवीत् कथयामास । वैवस्वतमन्वंतराभिप्रायेण आदित्यमारभ्य संप्रदायो गणितः । कथंभूतं योगम् । अव्ययं न विद्यते व्ययो नाशः यस्य सः अव्ययः तं अव्ययम् ।  
+स एवायमिति । स एव पुरातन एव अयं योगः मया अतिकृपालुना अद्य संप्रदायविच्छेदकाले ते तुभ्यं प्रोक्तः
 </details>

@@ -100,6 +100,14 @@ O Savyasacin! The root 'Sac' means 'fastening'. A 'savyasacin' is one who is cap
 <details><summary>Govindacharya</summary>
 
 ‘Therefore do thou arise, win renown, and by vanquishing thy foes, enjoy the prosperous kingdom. Already have these, by Myself, been slain; and (thou) Savya-sāchin!^1 be but the instrument.’^2
+
+Therefore, arise to fight with them. By vanquishing them, acquire glory, and thy kingdom by right, and enjoy the same abounding in prosperity. By Myself have these unrighteous men been already slain, i. e., picked out for the work of destruction. In that work, thou hast but to play the part of an instrument; in other words, take the place of (the destroying) implements of war.
+
+Savya-sāchin^1=ambidextrous, from the root shach=to unite, meaning he who is able to fix the arrow (to the[^gov_11_33_1][^gov_11_33_2] bow) with the left hand, or who can shoot an arrow with the left hand, and therefore one who is able to fight with both his hands.
+
+[^gov_11_33_1]: Vide Mahābhārata: ‘Ubhau me dakshiṇau pānī gāndīvasya vikarshaṇe tena deva-manushyeshu savya-sāchīti mām viduḥ.’
+
+[^gov_11_33_2]: Cp. With Bhattar’s Ashtaśloki 1: ‘Makārārtho jīvas tad-upakaraṇam vaishṇavam idam.’
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -403,4 +411,9 @@ the arrow even with left hand.
 It also means that Bhagavan has graced him with such capability in order to use Arjuna in the
 
 act of भूभारावतरण.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Therefore, O Savyasaachi! (Arjuna, who can shoot the arrows with both hands with equal dexterity) Get up and receive all the glory. Win over your enemies and enjoy this most prosperous kingdom. All these warriors are already killed by Me. You just be a mere instrument (and take all the credit by physically killing all these warriors, who are already killed by Me, just by My mere looking at all of them).
 </details>

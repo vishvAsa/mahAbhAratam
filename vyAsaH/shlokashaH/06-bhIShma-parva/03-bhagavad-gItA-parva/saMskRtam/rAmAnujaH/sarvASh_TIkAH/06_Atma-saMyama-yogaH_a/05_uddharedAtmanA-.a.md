@@ -53,6 +53,8 @@ title = "05 उद्धरेदात्मनाऽऽत्मानन्"
 <details><summary>Govindacharya</summary>
 
 'Let one elevate his ātma by his mind, and let not ātma be molested. The mind verily is ātma's friend, as well, indeed, its foe.'
+
+Ātmanā means: by the mind. Through the mind, detached from sense-pleasures, ātma shall be lifted (i. e., elevated to noble thoughts and spiritual heights). But let not,—through the mind being employed in a reverse direction to that above stated (i. e., by attachment to objects)—, ātma be harassed. For, mind is really both the friend, and the foe of ātma (according to the use it is made of).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -153,4 +155,11 @@ sinking low is explained as आत्मैव बन्धु:, आत्मै
 liberation and so are not at all relatives. Mind only is the real relative and not anyone else. Other enemies also cause one’s mind to act. So mind only is the real enemy when it is going after sense experiences.
 
 The sense organs and mind which are inert have so much power that they can drag one to the nadir. The same can be used to uplift oneself too. A mind which is detached from sense experiences is the real relative while the same mind which is attached to sense experiences becomes one’s enemy. That is the gist.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“One should raise the Soul from the samsaara-banDhana-s (material bondage) with one’s own mind and should never allow the Soul to be disturbed (sink) by one’s mind (with attachment to sense-objects). Because, a person’s own mind is one’s best friend and one’s own mind is one’s worst enemy (no other outside enemies are needed).
+
+(our own mind, that is not attached to the sense-objects, is our best friend and the same mind craving for sense-gratification is our worst enemy. Attachments bind the Soul to the body, and leads to transmigration - repeated and endless cycles of Births-&-Deaths. Samsaara is like an Ocean and the individual Self is sure to sink in that Ocean, if the mind is addicted to sense-gratification through attachment to sense-objects. Our own mind will be our Best Friend and Our own mind can be our Worst Enemy. The 5 senses - Skin, Eyes, Ears, Tongue and the Nose are the 5 unreined horses that ruin us by forcing us to have sense-gratification. The Mind has the reins that can control the senses and our Intelligence can guide the mind in the right direction, if we want to make progress in spiritual life, leading to Salvation).
 </details>

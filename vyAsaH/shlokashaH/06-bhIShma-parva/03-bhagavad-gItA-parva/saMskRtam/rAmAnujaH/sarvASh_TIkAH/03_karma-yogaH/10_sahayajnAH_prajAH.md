@@ -227,7 +227,33 @@ How, then, should this be done;
 
 <details><summary>Govindacharya</summary>
 
-‘Creating beings along with Yajñas,footnote{Cp. ‘Tasmād Yajñāt sarva hutaḥ’ Tait: Up°. Purusha-Sūkta, 9-10.} Prajāpatifootnote{A term generally applied to the four-faced Brahmā, the lord commissioned to create his own single} spoke (thus) in the past :—"With this, multiply; verily it is all-desire-giver (kāmadhuk)."
+‘Creating beings along with Yajñas,[^gov_v_3_10_1] Prajāpati[^gov_v_3_10_2] spoke (thus) in the past :—"With this, multiply; verily it is all-desire-giver (kāmadhuk)."
+
+[^gov_v_3_10_1]: Cp. ‘Tasmād Yajñāt sarva hutaḥ’ Tait: Up°. Purusha-Sūkta, 9-10.
+
+[^gov_v_3_10_2]: A term generally applied to the four-faced Brahmā, the lord commissioned to create his own single
+
+As declared in the Śruti :—
+
+‘The Lord of the Universe’ (Patim viṣvasya)[^gov_3_10_1] etc., the term Prajāpati is an unrestricted designation of Nārāyaṇa,[^gov_3_10_2] the Lord of all, the Creater of the Universe, the Soul of the Universe (viṣvātmā),[^gov_3_10_3] and the Supreme Resource (Parāyaṇa).[^gov_3_10_4]
+
+[^gov_3_10_1]: Tait: Up°. Nārāyaṇam. VI-11.
+
+[^gov_3_10_2]: The import of this most Holy Name has already been noted, vide note 5, p. 8. It is also the 246th name of Vishṇu. Read (1) Tait: Up° Nārāyaṇam VI. (2) Atharva-Śikha, Nārāyaṇam; (3) Mahopanishat-1; (4) Subāl-opanishat. 6, and many another Upanishat.
+
+[^gov_3_10_3]: The 227th name of God.
+
+[^gov_3_10_4]: The 592nd name of God. He from whom all yama, niyama &c., are obtained. He from whom all bhakti-qualifications referred to in Bh: Gī. XI-54, XVIII-53, 54, are derived.
+
+In the past, this Prajāpati,—the Bhagavān,[^gov_3_10_5]—intently reflected, at the time of creation, on the entities (chit), entangled in matter (a-chit), from an immemorial past. They were destitute of a name, of a form and of a distinction (one from the other), and embosomed in Him. They were fit for fulfilling great aims, but were lying latent like inert or unintelligent substances.
+
+[^gov_3_10_5]: See note 1, p: 28, note 8, p; 10.
+
+Prajāpati, out of infinite mercy, looked on them, and wishing to work out their deliverance, created them (or projected them into manifestation). With them he inaugurated the institution of Yajñas, so that they may worship Him thereby. And he spake thus :—
+
+‘By this (yajña), multiply yourselves (ātmas)’ (iii-10) And ‘let it grant you or fulfil for you, your highest ambition, viz, moksha, and all the rest of lower ambitions, helpful to moksha.’
+
+How (does this happen)? (It is explained):—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -618,4 +644,11 @@ there are pramanas such as नान्य: पन्था: (पु) etc.
 पारदर्शिन: (भा.मो.247-7). Also, नैव धर्मी न चाधर्मी (भा.आश्व.19-7), ज्ञानं संन्यासलक्षणम् (ना.प.उ,  
 भा.आश्व.43-26) etc. So, how can the karmas which help one to obtain desires which are  
 connected to विचित्रसंसार which is outside of liberation be helpful to liberation?
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The Supreme Lord (Bhagavaan Sri-Krishna, in this context referred to as Prajaapathi, the Lord of all beings), created the humans along with Yajna-s (sacrifices) and said in the very beginning of creation, “do these Yajna-s and you will prosper, as the Yajna-s will be a wish-fulfilling cow (KaamaDhenu) who will grant all your desires”.
+
+(When sacrifices are performed as His worship, these sacrifices can fulfill all our desires, including Liberation and any and all other desires that are in conformity with Dharma. Mahaa-NaaraayaNa-Upanishat very clearly declares in 1-11-3 that the Supreme Lord Sriman-Narayana created everything “… विश्वतश् चक्षुर् उत विश्वतो-मुखो विश्वतो हस्त उत विश्वतस् पात् । सं बाहुभ्यां नमति सं पतत्रैर् द्यावा-पृथिवी जनयन् देव एकः ॥ ......“)
 </details>

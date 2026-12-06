@@ -159,6 +159,22 @@ Thus, has been told the threefold division in terms of the Gunas of the knowledg
 <details><summary>Govindacharya</summary>
 
 'That is called Tāmasa-Actor, who is unqualified, vulgar, inert, wicked, deceitful, remiss, doleful and rancorous.'
+
+Unqualified (ayuktaḥ)=The not having the requisite competency for performing a Śāstra-prescribed work.
+
+Vulgar (prākritaḥ)=The not having letters or wisdom.
+
+Inert (stabdho)=The being destitute of inclination to even begin a work.
+
+Wicked (śaṭhaḥ)=The having a predilection for black magic such as sorcery.
+
+Deceitful (naikṛitiko)=The character to impose on others.
+
+Remiss (alasaḥ)=The being dilatory or lazily slack in a work undertaken.
+
+Doleful (vishādī)=The being always most despondent or gloomy.
+
+Rancorous (dīrgha-sūtrī)=The harbouring of deep and long vengeance against others towards whom, even witchcraft has been practised. Such a person is tāmasa-Actor.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -344,4 +360,9 @@ Indrajaala. Some are for getting rid of gandharvas, spirits which seize people a
 happiness in life.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That Karthaa (the doer) is called Thaamasik (in ignorant mode), who is unfit to do that job (as prescribed by Scriptures), not knowledgeable (unrefined), stubborn (improper behavior), depraved (have a liking for forbidden acts like black-magic), indolent (very lazy), despondent (in a very dejected mood) and dilatory (planning to hurt others).
 </details>

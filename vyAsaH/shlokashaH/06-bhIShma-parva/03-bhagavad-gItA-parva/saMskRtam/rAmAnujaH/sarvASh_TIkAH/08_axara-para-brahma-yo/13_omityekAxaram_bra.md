@@ -293,3 +293,10 @@ Thus, the modes of contemplation on the Lord by the aspirants after prosperity a
 </details>
 </details>
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such practitioners of Yoga, while chanting the sacred single syllable OM (PraNavam), that denotes the Para-Brahma, Bhagavaan Sri-Krishna, and thinking of Me (Bhagavaan Sri-Krishna) constantly, while leaving this body, will certainly attain the Supreme goal - Parama-padham - Sri-VaikunTam.
+
+(Those devotees, who are not properly initiated into the Gaayathri Japam everyday, are advised by our great puurva-Aacharya-s to substitute OM with its Vedhic-equivalent – AM, as given in Bhagavad-Gita 10-33 – “aksharaaNaam akara:-Asmi … “).
+</details>

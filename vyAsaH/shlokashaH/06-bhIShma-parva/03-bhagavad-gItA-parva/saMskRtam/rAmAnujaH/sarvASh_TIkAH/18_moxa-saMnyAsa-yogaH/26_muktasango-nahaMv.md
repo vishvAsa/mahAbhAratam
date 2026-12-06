@@ -75,6 +75,16 @@ One who is enduded with these, and whose mind remains firm, untouched by success
 <details><summary>Govindacharya</summary>
 
 'He is called Sātvika-Actor who is attachment-free, boasts not of 'I-ness,' full of courage and zeal, unmoved by success or failure.'
+
+Attachment-free=Exempt from attachment for fruit.
+
+An-aham-vādi=who boasts not of self (=I-ness), as the agent, or who is devoid of the pride or love of self being agent (of an act).
+
+Dhṛiti=Courage or fortitude, or the being able to bear up against all unavoidable sufferings incidental to the prosecution of a work undertaken.
+
+Utsāha=Zeal, enthusiasm for effort, or the being enlivened with an active spirit for work.
+
+And to be unmoved whether success or failure follow an action such as that of a war, or other acts such as earning money and other necessaries for prosecuting such a war. To be such an Actor is called Sātvika.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -237,4 +247,11 @@ about दृष्टफलs and hence explained in bhashya as युद्ध�
 that the result of मुक्तसङ्गत्व is निर्विकारत्व.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Hanuman crossed the Ocean in search of Siitha-dhevi in RaamaayaNa)
+
+“That person doing an act (karthaa) is considered Saathvik (in the mode of goodness), who is free from all attachments (to any and all fruits of those actions), does not make it for a show of himself (that I am the doer), endued with steadfastness, with a lot of enthusiasm and who is not perturbed by success or failure (in doing that act).
 </details>

@@ -128,7 +128,19 @@ Therefore though there is for Me nothing 'unacired', i.e., nothing yet to be aci
 
 <details><summary>Govindacharya</summary>
 
-'In all the three worlds,footnote{The "three worlds" is a world-conception. Richard Garbe in his address before the Philological Congress at Chicago, 1893, says: "It may be here remarked, by the way, that the Pythagoreans, and Ocellus in particular, distinguish as parts of the world, the heaven, the earth, and the interval between them, which they term, lofty and aërial." . . . . . "Pythagoras, as after him Ocellus, peoples the middle or aërial region with demons, as heaven with Gods, and the earth with men. Here again they agree precisely with the Hindus, who place the Gods above, man beneath, and spiritual creatures flitting unseen, in the intermediate regions."} Pārtha!footnote{See note 1, p. 15.} naught is there (binding) for Me to do; naught is there not gained or to gain. Yet I am in work.'
+'In all the three worlds,[^gov_v_3_22_1] Pārtha![^gov_v_3_22_2] naught is there (binding) for Me to do; naught is there not gained or to gain. Yet I am in work.'
+
+[^gov_v_3_22_1]: The "three worlds" is a world-conception. Richard Garbe in his address before the Philological Congress at Chicago, 1893, says: "It may be here remarked, by the way, that the Pythagoreans, and Ocellus in particular, distinguish as parts of the world, the heaven, the earth, and the interval between them, which they term, lofty and aërial." . . . . . "Pythagoras, as after him Ocellus, peoples the middle or aërial region with demons, as heaven with Gods, and the earth with men. Here again they agree precisely with the Hindus, who place the Gods above, man beneath, and spiritual creatures flitting unseen, in the intermediate regions."
+
+[^gov_v_3_22_2]: See note 1, p. 15.
+
+In all the three worlds,[^gov_3_22_1] where I could, by mere will, be present in the guise of man, or deva, or anything I choose,[^gov_3_22_2] there is no work which I am bound to do, for I am the Lord of all (Sarveśvaraḥ),[^gov_3_22_3] for I have nothing which has not been gained or which I have to gain by working. Hence the sole reason why I have applied myself to work (ceaselessly) is for the interests of the world.
+
+[^gov_3_22_1]: The "three worlds" is a world-conception. Richard Garbe in his address before the Philological Congress at Chicago, 1893, says: "It may be here remarked, by the way, that the Pythagoreans, and Ocellus in particular, distinguish as parts of the world, the heaven, the earth, and the interval between them, which they term, lofty and aërial." . . . . . "Pythagoras, as after him Ocellus, peoples the middle or aërial region with demons, as heaven with Gods, and the earth with men. Here again they agree precisely with the Hindus, who place the Gods above, man beneath, and spiritual creatures flitting unseen, in the intermediate regions."
+
+[^gov_3_22_2]: This alludes to the mystery of Divine Avatārs, (read Part I. Occidental of my Papers on Inspiration etc). God has nothing to gain for Himself by his 'Descents,' which are intended as sacrifice and service for others. The three Lokas or kosmic regions are the Deva, the Pitṛ, and the Manushya, Lokas.
+
+[^gov_3_22_3]: See note 2, p. 15. This is the 97th name of God.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -1082,4 +1094,11 @@ one is heading to.
 The word गुण is not meaning here the qualities such as shabda etc which are qualities of  
 senses. Because in that case the usage of Guna twice becomes secondary. So Bhashya is स्  
 वगुणेषु स्वेषु कार्येषु. Even the actions or effects of the Gunas are made separate and distinct.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna) In all the three worlds, there is nothing as a duty that I (Bhagavaan Sri-Krishna, who will Incarnate at My own will) have to do, nor there is anything that is not acquired or that has to be achieved. Still, I (Bhagavaan Sri-Krishna) keep on working (as appropriate during all those Incarnations, in accordance with the Time and Place and circumstances).
+
+(The words “thrishu lokeshu“ is not referring to just three worlds, but all the 6 Upper-worlds above Bhu-Loka, the Bhu-Loka and all the 7 Lower-worlds, 14 worlds all-together – 6 worlds above the Bhu-Loka – Bhuvar, Suvar, Mahar, Thapo, Jana, and Brahma-Loka-s, the Bhu-Loka and the 7 Lower-worlds – Athala, Vithala, Suthala, Thalaathala, Rasaathala, Mahaathala and PaathaaLa Loka-s, are the 14 worlds).
 </details>

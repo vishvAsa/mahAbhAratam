@@ -65,6 +65,16 @@ He now elucidates the time-period settled by the Supreme Person's will in regard
 <details><summary>Govindacharya</summary>
 
 'All regions, Arjuna! from Brahmā's home downward, are of the nature, from which there is return. Whereas attaining Me, Kaunteya! precludes re-birth evermore.
+
+All worlds poised in the bosom of the Brahmāṇḍa, (or the Great Sphere under Brahmā's control,—the Mundane Egg—up to the world of Brahmā (Demiurge) himself, are appointed mansions for the tasting of material happiness, wealth, power etc. But these material regions are perishable and inpermanent.
+
+Inasmuch therefore as the very seats of enjoyment are unstable, subject to decay, the joys themselves that are experienced there must terminate. This is inevitable.
+
+On the other hand, in the case of those that attain to Me,—Me, the Omniscient,—Me, the True-resolved, or True-willed,—Me, to Whom, Kosmic manifestations, progressions and dissolutions are mere sport,[^gov_8_16_1]—Me, the Most Merciful,—Me, the Enduring (or Unchanging),—there can be no talk of destruction; and hence they have no re-incarnation.
+
+[^gov_8_16_1]: Read Bra: Sū: II-1-33: 'Loka-vat tu līlā-kaivalyam. Also read, Vish Pur: I-2-20.
+
+A dissertation is now entered into as regards the time-periods, appointed by Will of Paramapurusha, regulating the appearances and disappearances of all regions, beginning from the sphere of Brahmā and all things embosomed therein.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -254,4 +264,11 @@ special reasons associated with it are explained in Bhashya starting with the at
 Attaining the worlds of gods who do not have these attributes would lead to पुनरावृत्ति.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! All the worlds, down from the Brahma-Loka (or all the way upto Brahma-Loka), are subject to return and rebirth. But only on reaching Me, the Supreme Lord Sri-Krishna (in Sri-VaikunTam), there is NO rebirth at all.
+
+(There are Fourteen worlds in this PrakRuthi - the seven lower worlds – Athala, Vithala, Suthala, Thalaathala, Rasaathala, Mahaathala, Paathaala loka-s; and the seven upper worlds – Bhuu, Bhuvar, Swarga, Mahar, Thapo, Jana and Brahma-Loka-s. Even if a Soul reaches any of the 14 worlds all the way upto the Brahma-loka - the Highest loka in this material world, that Soul can stay there in that world for a long long time – enjoying all the pleasures as long as the puNya-Karma lasts. Once the PuNya-Karma is exhausted, that Soul must return to Earth and will get a rebirth, and this process is repeated. Only when a Soul attains Salvation and reaches Parama-Padham - Sri-VaikunTam – the eternal world beyond PrakRuthi, then only there is no rebirth).
 </details>

@@ -36,3 +36,27 @@ title = "04 ततः पदम्"
 
 But having with the firm weapon of unconcern, cut this Asvattha, whose roots are firmly fixed, then should one seek for that seat from which those that go there never return, (thinking) that one rests on that same primal being from whom the ancient course (of worldly life) emanated.
 </details>
+
+<details><summary>Edwin Arnold</summary>
+
+How it must end, and all the ills of it,  
+The axe of sharp Detachment ye would whet,  
+And cleave the clinging snaky roots, and lay  
+This Aswattha of sense-life low,- to set
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+** **That path beyond may be sought, treading which there is no return. I go indeed to that
+
+Primal Man[^297] , whence the ancient energy forth-streamed.(4)
+
+[^297]: "Purusha."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That path beyond may be sought, treading which there is no return. I go indeed to that Primal Man whence the ancient energy forthstreamed.(4)
+
+**ततः** then; **पदं** foot (stepping-place); **तत्** that; **परिमार्गितव्यं** should be sought; **यस्मिन्** in which; **गताः** gone; **न** not; **निवर्तेति** return; **भूयः** again; **तम्** to that; **एव** even; **च** and; **आद्यं** original; **पुरुषं** Man; **प्रपद्ये** (I) go; **यतः** whence; **प्रवृत्तिः** forth-going; **प्रसृता** issued; **पुराणी** ancient.
+</details>

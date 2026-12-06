@@ -135,6 +135,26 @@ All the acts associated with that should be considered by aspirants after releas
 <details><summary>Govindacharya</summary>
 
 'The superior, imperishable (akshara=ātmā), is Brahma; nature (svabhāva), is called Adhyātma; and that act of emission by which beings are brought forth is signified as Karma.
+
+What is designated as Tad-brahma is the superior-indestructible (soul=paramam aksharam.) Aksharam is that 'which is not subject to decay, and is the collective name for kshetrajñas (the informers of uninformed matter-stuff=matter-joined souls). So declare such Śruti—texts as: 'Avyakta (indiscernible compound of spirit-matter) merges into akshara (the indivisible compound), akshara into tamas (the impartite compound).'[^gov_8_3_1]
+
+[^gov_8_3_1]: Sub: Up°: 2. Avyaktam ashare līyate, aksharam tamasi līyate. Tamas=chaos.
+
+And Paramam aksharam, the superior-indestructible (or indivisible) is ātma-nature, divorced or disengaged from prakṛiti (or akshara=the spirit-matter amalgam).
+
+'Svabhāva=Nature, is called adhyātma.' The term adhyātma signifies Nature=matter, or that subtle elemental stuff and its accompany erratic tendencies—the non-soul which adheres to soul, and which is referred to in the Panchāgni-vidyā,[^gov_8_3_2] as that which has to be known (by the aspirants)
+
+[^gov_8_3_2]: The subtile quintuple process, the last of which becomes the seminal fluid, It is the evolution of the soul in subtle matter, by a five-fold condensation or concentration. This is a spiritual descent into embodiment, called the Sacrifice of the Fve Fres,, Vide Chh: Up°: v-3 to 10 for a description.
+
+Both these (akshara and adhyātma) have to be known by the emancipation-seekers (mumukshu),—the one akshara (soul) as that which is worthy of election, and adhyātmā (matter) as that which is worthy of rejection.
+
+Next is karma,—act,—referring to that emittive act which results in the (final) fashioning out of creatures, the becoming human etc.,—(embodied states). The emittive act (visarga) which results into this state, is the act of intercourse with the female. The Śruti declares:—'The waters sacrificed in the fifth (fire=woman)—comes to be called purusha (embodied soul)'.[^gov_8_3_3] This act is called karma.
+
+[^gov_8_3_3]: Chh: Up°: 'Pañchamām āhutrvāḥ purush-vachaso Chavanti,' vide Bha: Vish: p: 1384.
+
+This karma as well as akshara and adhyātma are requisites of knowledge, to the moksha-seeker, so that by that knowledge he may know that he is to dread what it signifies and desist from involving himself in that which is worthy of rejection.
+
+So teaches Gīta further on (Yadicchanto etc): 'That, desiring, they observe (the vow of) Brahmacharya' (VIII-11).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -678,4 +698,11 @@ Page 7 of 57 [[P8]] ‘Association with matter continues in all states and extre
 grief such as गर्भ, जन्म and so on. So one should develop dejection towards it. It is frightening to  
 
 the Self’ is told in Panchagni Vidya. It will be told later that one should endeavor to get rid of it.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “The Brahman is the Akshara (the essential nature of the Supreme and Imperishable Self). Swabhaava (inherent nature - the subtle body, the Vaasanaas etc..,) is the one that is associating with the Self, called ADhyaathma. Karma is the creative fluid mixed with the five elements that gives rise to the origination of all material beings.
+
+(The Supreme Lord Sriman-Narayana is the Akshara, never-born, never-destroyed and the cumulative-sum-total of all the Chethanas. Vedha-s say that Avyaktha dissolves into Akshara, as in Subaala-Upanishath - 2 as “…. महान् अव्यक्ते विलीयते ऽव्यक्तम् अक्षरे विलीयते अक्षरं तमसि विलीयते तमः परे देव एकीभवति …”. The Material Nature, Svabhaava, will not form the Self, but attaches itself to the Self, as explained in the panchagni Vidhya of Chaandhogya-Upanishat. That Creative force leads to the birth of all beings as in Chandhogya-Upanishat – 5-3-3: “वेत्थ यथासौ लोको न सम्पूर्यत३ इति न भगव इति वेत्थ यथा पञ्चम्याम् आहुताव् आपः पुरुष-वचसो भवन्तीति नैव भगव इति ॥“).
 </details>

@@ -35,9 +35,33 @@ title = "09 सुहृन्मित्रार्युदासीनम�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He excels, who looks equally on a well-wisher, a friend, an enemy, a neutral, an arbiter, a hateful person, a relative and also on the good and the sinful.
+
+But he who looks equally on a well-wisher, friend, etc, is superior even to him (one who has attained to Yoga). So it is being said: He excels etc. Well-wisher, one who by nature is well-disposed. Friend, one who does good through affection. Enemy, one who does harm. Neutral, one who is indifferent to both the contending parties. Arbiter, one who is a well-wisher of both these parties. A hateful person, an object of aversion. A relative, kinsman. The good, those who are of good behaviour. The sinful, those who are of bad conduct. He who looks equally on these, whose mind is free from attachment or aversion etc. with respect to these, indeed excels.
 </details>
 
 <details><summary>Telang</summary>
 
 And he is esteemed highest, who thinks alike about well-wishers, friends, and enemies, and those who are indifferent, and those who take part with both sides, and those who are objects of hatred, and relatives, as well as about the good and the sinful.
+</details>
+
+<details><summary>Ganguli</summary>
+
+He, who views equally well-wishers, friends, foes, strangers that are indifferent to him, those who take part with both sides, those who are objects of aversion, those who are related (to him), those who are good, and those who are wicked, is distinguished (above all others).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He attains excellence who looks with equal regard upon well-wishers, friends, foes, neutrals, arbiters, the hateful, the relatives, and upon the righteous and the unrighteous alike.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who regards impartially lovers, friends, and foes, strangers, neutrals, foreigners and relatives, also the righteous and unrighteous, he excelleth.(9)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who regards impartially lovers, friends, and foes, strangers, neutrals, foreigners and relatives, also the righteous and unrighteous, he excelleth.(9)
+
+** सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबंधुषु=सुहृत्सु च मित्रेषु च अरिषु च उदासीनेषु च मध्यस्थेषु च द्वेष्येषु च बंधुषु, च** in lovers, and, in friends, and, in enemies, and, in apathetics, and, in neutrals, and, in haters, and, in relatives, and; **साधुषु** in the good; **अपि**also; **पापेषु** in the bad; **समबुद्धिः=समा बुद्धिः यस्य सः** equal, mind, whose, he; **विशिष्यते** excels.
 </details>

@@ -234,6 +234,58 @@ The way in which Sri Krsna answers Arjuna's estion, justifies the construing of 
 <details><summary>Govindacharya</summary>
 
 'Thy birth is recent; but the birth of Vivasvān is prior; (then) how Thou wert the Teacher in the beginning, is what I desire to know.'
+
+(Arjuna):—Judged by the march of time, Thy birth is recent. Thou art verily our contemporary, on this earth. According to time-calculation, Vivasvān is old by twenty-eight cycles of four Yugas each.[^gov_4_4_1] The explanation of this anomalous anachronism that Thou wert the First Speaker, is what I wish to know.
+
+[^gov_4_4_1]: A Mahā-kalpa is the life-period of Brahmā, which is one hundred (Brahmā) years. Each day of the year is called a Kalpa. A Kalpa consists of fourteen Manvantaras. Each Manvantara is equal to 71 3/7 Mahāyugās, a Mahāyuga being a group composed of the four Yugas, amounting to 4,320,000 human years. Fifty years of Brahmā have now passed away. We are in his fifty-first year, seventh Manvantara (presided by Vaivasvata-Manu = Manu the Son of Vivasvat). Of the 71 3/7 Mahāyugas, the present Mahāyuga is the twenty-eighth, of which the present Yuga is Kali, the first quarter of which is now closing (5000 years). The discourse between Krishna and Arjuna, was in Dvāpara, the preceding Yuga to Kali, or more than 5000 years ago.
+
+A question here arises, as to why a doubt of this kind should be expressed by Arjuna, inasmuch as it must have been easy for him to have known the possibility for Kṛishṇa to have been the First Speaker (or Teacher), by the fact of previous Incarnations; because it is said that noble souls remember the events of past incarnations[^gov_4_4_2]. That, besides, Arjuna knew perfectly well that the Son of Vasudeva (Kṛishṇa) was no other than the universal Lord Himself, goes without saying, as there is such evidence of that knowledge, as:—
+
+[^gov_4_4_2]: Cp. Manu:—'Jāti-smaraṇa-vṛittāntaḥ jātiṃ smarati paurvikī.'
+
+"Thou art the Supreme Brahm, the Sublime Glory, the Superbly Holy, The Spirit (purusha) Eternal and Divine, the First Lord, the Birthless, the Omnipresent. So declared Thee, all the Rishis, Devarshi[^gov_4_4_3] Nārada, Asita, Devala, Vyāsa. And Thou Thyself hast declared to me (so)." (Bh: Gī. x-12, 13).
+
+[^gov_4_4_3]: For notes on Devarshi Nārada &c, see Gītā. X-12-13.
+
+Not unfrequently, were Bhīshma and others also heard to say, during the Rājasūya[^gov_4_4_4] and other Yāgas performed by Yudhisṭhira,[^gov_4_4_5] thus:—
+
+[^gov_4_4_4]: A great sacrificial ceremony performed at the time of the coronation of emperors. This is described in the Sabhā-parva, Mahā-bhārata.
+
+[^gov_4_4_5]: The eldest brother of the five Pāṇḍus, Arjuna being the 3rd younger. See also note 1, p. 14.
+
+'Kṛishṇa alone is the Origin and the End of the Universe. All this Universe composed of the movable and of the immovable (things), is verily for Kṛishṇa's sake.'[^gov_4_4_6]
+
+[^gov_4_4_6]: 'Kṛishṇa eva hi lokānām utpattir api ch-āvyayaḥ, Kṛishṇasya hi kṛite bhūtam idam viṣvam charācharam'. Mahābhārata, Sabhāparva. 38-23.
+
+In this verse, the expression 'for Kṛishṇa's sake' (Kṛishṇasya hi kṛite) is to connote that all the Universe is subordinate (or disposable property=ṣesha) to Him.
+
+What then is to be understood by Arjuna's question?
+
+Arjuna certainly knew that the son of Vasudeva (Kṛishṇa) was no other than the Blesssed Lord (God) Himself. And his question was put purposely in order to have an exposition (from Kṛishṇa, for the information of all,) of the meaning of Avatāras, viz.
+
+(1). Whether the Avatāras of Him, Who is, (a). The Antidote to all evil, (Heya-pratyanīka),[^gov_4_4_7] (b). The Abode of all perfections (Kalyāṇaikatāna),[^gov_4_4_8] (c). The Lord of all, (Sarveśvara),[^gov_4_4_9] (d). The Omniscient, (Sarvajña),[^gov_4_4_10] (e). The Infallible-willed, (Satya-saṅkalpa),[^gov_4_4_11] and (f). The Fulfilled of all desires (Avāpta-samasta-kāma),[^gov_4_4_12] are like the karma-determined births of devas, men etc.,?
+
+[^gov_4_4_7]: There is sense in the sequence of the attributes of God, as used here. Vedāntāchārya glosses thus in his Tātparya-chandrikā:— (a). 'God must be free from evil,' otherwise He cannot remove others' evil. (b). 'God must be the Abode of all perfections' for, unless He is so, He cannot make others perfect. Being perfect, his Incarnations are for others. (c). 'God must be the Lord of all', for if He were not, some other Lord over Him must have forced Him to take birth. (d). 'God must be Omniscient', for if He were parviscient or nescient, we must suppose Him not to know what is good and what is bad, and He may out of ignorance fall into the fire, like a child, and burn Himself! (e.) 'God must be True-willed,' for otherwise, He must will one thing but do another, and He could not thus be trusted. (f.) 'God must be all-satisfied,' for if He were in want, His Incarnation may have to be attributed to some want having to be satisfied. Hence the Incarnation of One Who has these enumerated attributes, it is established, must be for the deliverance of creatures. If it be asked why He may not simply will away salvation, instead of 'descending' into matter, the reply is, whatever He does, He does as His pleasure, for, (g.) He is Independent.'
+
+[^gov_4_4_8]: There is sense in the sequence of the attributes of God, as used here. Vedāntāchārya glosses thus in his Tātparya-chandrikā:— (a). 'God must be free from evil,' otherwise He cannot remove others' evil. (b). 'God must be the Abode of all perfections' for, unless He is so, He cannot make others perfect. Being perfect, his Incarnations are for others. (c). 'God must be the Lord of all', for if He were not, some other Lord over Him must have forced Him to take birth. (d). 'God must be Omniscient', for if He were parviscient or nescient, we must suppose Him not to know what is good and what is bad, and He may out of ignorance fall into the fire, like a child, and burn Himself! (e.) 'God must be True-willed,' for otherwise, He must will one thing but do another, and He could not thus be trusted. (f.) 'God must be all-satisfied,' for if He were in want, His Incarnation may have to be attributed to some want having to be satisfied. Hence the Incarnation of One Who has these enumerated attributes, it is established, must be for the deliverance of creatures. If it be asked why He may not simply will away salvation, instead of 'descending' into matter, the reply is, whatever He does, He does as His pleasure, for, (g.) He is Independent.'
+
+[^gov_4_4_9]: There is sense in the sequence of the attributes of God, as used here. Vedāntāchārya glosses thus in his Tātparya-chandrikā:— (a). 'God must be free from evil,' otherwise He cannot remove others' evil. (b). 'God must be the Abode of all perfections' for, unless He is so, He cannot make others perfect. Being perfect, his Incarnations are for others. (c). 'God must be the Lord of all', for if He were not, some other Lord over Him must have forced Him to take birth. (d). 'God must be Omniscient', for if He were parviscient or nescient, we must suppose Him not to know what is good and what is bad, and He may out of ignorance fall into the fire, like a child, and burn Himself! (e.) 'God must be True-willed,' for otherwise, He must will one thing but do another, and He could not thus be trusted. (f.) 'God must be all-satisfied,' for if He were in want, His Incarnation may have to be attributed to some want having to be satisfied. Hence the Incarnation of One Who has these enumerated attributes, it is established, must be for the deliverance of creatures. If it be asked why He may not simply will away salvation, instead of 'descending' into matter, the reply is, whatever He does, He does as His pleasure, for, (g.) He is Independent.'
+
+[^gov_4_4_10]: There is sense in the sequence of the attributes of God, as used here. Vedāntāchārya glosses thus in his Tātparya-chandrikā:— (a). 'God must be free from evil,' otherwise He cannot remove others' evil. (b). 'God must be the Abode of all perfections' for, unless He is so, He cannot make others perfect. Being perfect, his Incarnations are for others. (c). 'God must be the Lord of all', for if He were not, some other Lord over Him must have forced Him to take birth. (d). 'God must be Omniscient', for if He were parviscient or nescient, we must suppose Him not to know what is good and what is bad, and He may out of ignorance fall into the fire, like a child, and burn Himself! (e.) 'God must be True-willed,' for otherwise, He must will one thing but do another, and He could not thus be trusted. (f.) 'God must be all-satisfied,' for if He were in want, His Incarnation may have to be attributed to some want having to be satisfied. Hence the Incarnation of One Who has these enumerated attributes, it is established, must be for the deliverance of creatures. If it be asked why He may not simply will away salvation, instead of 'descending' into matter, the reply is, whatever He does, He does as His pleasure, for, (g.) He is Independent.'
+
+[^gov_4_4_11]: There is sense in the sequence of the attributes of God, as used here. Vedāntāchārya glosses thus in his Tātparya-chandrikā:— (a). 'God must be free from evil,' otherwise He cannot remove others' evil. (b). 'God must be the Abode of all perfections' for, unless He is so, He cannot make others perfect. Being perfect, his Incarnations are for others. (c). 'God must be the Lord of all', for if He were not, some other Lord over Him must have forced Him to take birth. (d). 'God must be Omniscient', for if He were parviscient or nescient, we must suppose Him not to know what is good and what is bad, and He may out of ignorance fall into the fire, like a child, and burn Himself! (e.) 'God must be True-willed,' for otherwise, He must will one thing but do another, and He could not thus be trusted. (f.) 'God must be all-satisfied,' for if He were in want, His Incarnation may have to be attributed to some want having to be satisfied. Hence the Incarnation of One Who has these enumerated attributes, it is established, must be for the deliverance of creatures. If it be asked why He may not simply will away salvation, instead of 'descending' into matter, the reply is, whatever He does, He does as His pleasure, for, (g.) He is Independent.'
+
+[^gov_4_4_12]: There is sense in the sequence of the attributes of God, as used here. Vedāntāchārya glosses thus in his Tātparya-chandrikā:— (a). 'God must be free from evil,' otherwise He cannot remove others' evil. (b). 'God must be the Abode of all perfections' for, unless He is so, He cannot make others perfect. Being perfect, his Incarnations are for others. (c). 'God must be the Lord of all', for if He were not, some other Lord over Him must have forced Him to take birth. (d). 'God must be Omniscient', for if He were parviscient or nescient, we must suppose Him not to know what is good and what is bad, and He may out of ignorance fall into the fire, like a child, and burn Himself! (e.) 'God must be True-willed,' for otherwise, He must will one thing but do another, and He could not thus be trusted. (f.) 'God must be all-satisfied,' for if He were in want, His Incarnation may have to be attributed to some want having to be satisfied. Hence the Incarnation of One Who has these enumerated attributes, it is established, must be for the deliverance of creatures. If it be asked why He may not simply will away salvation, instead of 'descending' into matter, the reply is, whatever He does, He does as His pleasure, for, (g.) He is Independent.'
+
+(2). Whether the Avatāras are real, or illusory like magic (indrajāla)?
+
+(3). Under what circumstances do the Avatāras take place?
+
+(4). What is the nature of the body that is assumed? and,[^gov_4_4_13] (5). At what times do they take place?
+
+[^gov_4_4_13]: Cp. 'Devatve deva-deheyam manushyatve cha mānushī.' Vishṇu Purāṇa, I-9-145.
+
+Śrī Bhagavān (Lord Kṛishṇa) replied:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -938,4 +990,9 @@ These are the doubts that are clearly stated in the commentary and it is not abo
 four shlokas जन्मसत्यत्व, जन्मप्रकार, देहयाथात्म्य and हेतुकालप्रयोजनs for जन्म in order. So Arjuna’s  
 
 questions have to be understood as regarding these aspects only.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna asked: “Your (Lord Sri-Krishna’s) birth is much later (almost at the same time as my birth) and quite earlier is the birth of Sun God, Vivasvaan and Ikshvaaku. How am I to understand it as true that You taught this Yoga in the beginning to Sun God?”
 </details>

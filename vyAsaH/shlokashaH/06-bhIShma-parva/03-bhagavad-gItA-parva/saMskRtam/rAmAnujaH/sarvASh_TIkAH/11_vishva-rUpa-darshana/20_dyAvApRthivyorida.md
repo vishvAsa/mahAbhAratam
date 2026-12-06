@@ -105,6 +105,22 @@ It has to be understood that like Arjuna, other beings also were granted by the 
 <details><summary>Govindacharya</summary>
 
 'Indeed, is the interval betwixt the heavens (above) and earth (below), and every direction, filled by Thyself alone. At sight of this,—Thy Marvellous Awful Form—all the Worlds Three, O Great Soul! are panic-struck'.
+
+'Seeing Thee this-wise, Devas etc., and myself are, all, inspired with awe, etc., says the following verse:
+
+The terms, heaven and earth, imply all the upper and all the lower worlds (respectively). 'The interval between' is to mean the intervening plenum or space. In the spaces in which all the globes dwell, and in every direction, art Thou and Thou alone extended.
+
+Thy marvellous Awful Form is solely by reason of its infinite pervasion, ineffably awe-inspiring.
+
+All the three worlds: the worlds inhabited by Brahmā etc., the Deva and Asura bands, the Piṭri-hosts the Siddhas, the Gandharvas, the Yakshas, the Rakshas etc.,—all present now to witness the (impending) conflict (between the Pāṇḍavas and Kauravas),—the three worlds distinguished as the habitat of (1) the friendly, (2) the inimical and (3) the middling, beings.
+
+Panic-struck is to be over-terrified or staggered with awe.
+
+Great Soul=One, Whose soul's (or mind's) working is unfathomable.
+
+Like unto Arjuna, unto all beings were granted divine sight competent for direct apperception of the Kosmos-enfolding Image (of the Lord). If it be asked why, it is because to prove to Arjuna the extent of His Power.
+
+Hence it is stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -593,4 +609,9 @@ And to the objection that how can gods and others see the Vishvarupa as Arjuna o
 चक्षुस् as told, the answer is explained in bhashya as अर्जुनाय स्वैश्वर्यं सर्वं प्रदर्शयितुम्.  
 
 Page 33 of 89
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Mahaathma! (One with an unfathomable mind, with no limits), You alone have pervaded the entire space between the Heavens (upper worlds) and the Earth (the lower worlds), and in all directions. Looking at Your marvelous and terrible (most fearful) form, all the three worlds (the upper, middle and lower worlds – Swarga, Marthya and PaathaaLa Loka-s) are exceedingly overwhelmed with fear.
 </details>

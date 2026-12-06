@@ -110,6 +110,18 @@ Sri Krsna proceeds to say, 'It is not possible that I can be realised as I am, t
 <details><summary>Govindacharya</summary>
 
 'In graceful response, Arjuna! this Form of Mine, transcendent, has by My will, to thee been unveiled; (Form) Glorious, all-Souled, Infinite, and First, and Such as not seen before by other than thee.
+
+The Blessed Lord said:
+
+Tejo-maya=Glorious=a mass of light or flood of brilliant light.
+
+Viṣvam = All-Soul, or pervading all things as Spirit. Anantam = Endless = Infinite; meaning having neither beginning nor middle nor end.
+
+Ādyam = First = He Who is Prior to all else besides Me.
+
+Thou art My votary (bhakta). To thee therefore has been revealed, out of grace, a Spectacle never before been witnessed by any other.
+
+Ātma-yoga = Own free-will = Immutable or Infallible will.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -310,4 +322,11 @@ Bhagavan does have any defect of the nature of वैषम्य or partialty a
 आत्मयोगात् – Here the word योग does not mean ध्यान etc and so आत्मसङ्कल्पयोगात् is the bahshya.  
 
 Page 76 of 89
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “O Arjuna! It is only because of My grace, this Supreme Form of Mine, full of effulgence, Universal (spreading over all the Universes), Infinite (with NO beginning, middle or end – aadhi-maDhy-antha-rahitha), Primeval (the root-cause of everything), Never-Seen-Before by anyone other than you, is revealed to you, through My own Free-Will.
+
+(Bhagavaan Sri-Krishna is Sarva-Swathanthra and there is nothing to stop Him from exercising His Free-Will. Even though the Supreme Lord Sri-Krishna did show His Universal Form, a couple of times before, once before to YaSodha, and another time to DhRutharaashtra, those forms are very different compared to this Most astonishing form, now shown to Arjuna. That is why, Bhagavaan Sri-Krishna says – adhRushta puurvam thvath-anyena – never-seen-before by anyone other than you, Arjuna).
 </details>

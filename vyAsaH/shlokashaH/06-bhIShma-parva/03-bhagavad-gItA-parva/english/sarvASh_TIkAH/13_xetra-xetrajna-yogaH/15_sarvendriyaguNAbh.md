@@ -34,10 +34,31 @@ title = "15 सर्वेन्द्रियगुणाभासं"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-It is without and within all beings, It is moving and unmoving, being subtle, It is incomprehensible, It is far, yet near.
+It is manifest in the functions of the various sense-organs, yet bereft of all sense-organs, unattached, yet sustaining everything, without attributes, yet the protector of the qualities.
+
+Further: It is manifest etc. It is manifest in the functions in the form of colour etc., of the various sense-organs, viz., the eyes, etc., as those particular objects; or it may mean: It manifests all the sense-organs together with their functions, viz., their respective objects; and is yet bereft of all sense-organs. As the Scripture says, "Without hands and feet He moves fast and grasps. He sees without eyes and hears without ears" etc. (Svet. 3. 19). Unattached, devoid of all attachments, yet sustaining or supporting, i.e., the substratum of, everything; That (Knowable) is without attributes, without qualities like Sattva, yet is the protector of the qualities, viz., Sattva etc.
 </details>
 
 <details><summary>Telang</summary>
 
 Possessed of the qualities of all the senses, (but) devoid of all senses, unattached, it supports all, is devoid of qualities, and the enjoyer of qualities.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Shining by the functions of all the senses, yet without the senses; Absolute, yet sustaining all; devoid of Gunas, yet their experiencer.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Shining with all sense-faculties without any senses; unattached supporting everything and free from qualities \*[^261] enjoying qualities ; \*[^261] (15)
+
+[^261]: "Gunas"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Shining with all sense-faculties without any senses; unattached supporting everything; and free from qualities enjoying qualities.
+
+**सर्वेंन्द्रियगुणाभासां=सर्वेषाम् इंद्रियाणाम् गुणेषु आभासः यस्य तत्** (of) all, of senses, in the qualities, the splendour, whose, that; **सर्वैन्द्रियाविवर्जितम्=सर्वैइंद्रियैः विवर्जितम्** by all, (by) senses, abandoned; **असक्तं** unattached; **सर्वभृत्=सर्वंविभर्ति इति** all, supports, thus; **च** and; **एव** even; **निर्गुणं** without qualities; **गुणभोक्तृ=गुणानां भोक्तृ** of qualities, the enjoying; **च** and.
 </details>

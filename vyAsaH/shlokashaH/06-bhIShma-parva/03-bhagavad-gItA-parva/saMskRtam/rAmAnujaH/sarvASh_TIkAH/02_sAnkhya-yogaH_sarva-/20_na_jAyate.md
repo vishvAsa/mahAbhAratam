@@ -177,5 +177,26 @@ Therefore, when the body is slain the self is not slain.
 
 <details><summary>Govindacharya</summary>
 
-'At no time is it (ātmā) born, nor doth it die. Having been (in the past), it cannot be that it is not going to be (in the future). It is birthless (aja), eternal (nitya), constant (ṣāṣvata), and ancient (purāṇa), and is never destroyed though the body be destroyed.'footnote{Cf. 'Na jāyate mriyate vā vipaschin-nāyaṃ kutaschin na babhūva kaschit, ajo nityaṣ ṣāṣvato-yam purāṇo nahanyate hanyamāne ṣarīre.' (Kat. Up. II-18).}
+'At no time is it (ātmā) born, nor doth it die. Having been (in the past), it cannot be that it is not going to be (in the future). It is birthless (aja), eternal (nitya), constant (ṣāṣvata), and ancient (purāṇa), and is never destroyed though the body be destroyed.'[^gov_v_2_20_1]
+
+[^gov_v_2_20_1]: Cf. 'Na jāyate mriyate vā vipaschin-nāyaṃ kutaschin na babhūva kaschit, ajo nityaṣ ṣāṣvato-yam purāṇo nahanyate hanyamāne ṣarīre.' (Kat. Up. II-18).
+
+For reasons set forth, the characteristics, which are natural to insentient (inert) bodies such as birth, death &c, do not pertain to ātmā, for it has no changes on account of its ternality. The bodily experiences known as birth and death do not affect ātmā, and hence the expressions "it is not born, nor doth it die." It cannot be said that having been before a kalpa[^gov_2_20_1], ātmā is not going to be after a kalpa. Such births and deaths, at beginnings and ends of kalpās, the Āgamās (Scriptures) say, as happening to Prajāpati[^gov_2_20_2] and others, are with reference to their bodies, but do not affect ātmā.
+
+[^gov_2_20_1]: Brahmā's age.
+
+[^gov_2_20_2]: The Lord of creatures, lit; meaning the four-faced Brahmā who is charged with the minor creations falling within the limits of a single globular system in the infinite kosmos, called brahmāṇḍa (or Brahmā's egg).
+
+Ātmā which pervades all bodies is therefore unborn (aja); and therefore it is eternal and constant. These two terms denote that like matter (prakṛiti), even its incessant subtle (or insensible) changes (in the stage before manifestation as the visible kosmos) do not affect ātmā.
+
+Purāṇa (ancient): is etymologically purāpi navaḥ, meaning 'old, yet new'; meaning that ātmā is such that though ancient or old, it is experiencable (or enjoyable) ever as new.
+
+Hence, though bodies may perish, never can perish ātmā.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“At any time, the Soul is never born and never dies. Having come into existence, the Soul continues to exist, and it is unborn, eternal, permanent and primeval. The Soul never dies when the body is dead.
+
+(All these Souls come into existence – will acquire a body at the beginning of a Kalpa – at the start of the day of the creator - the 4-faced-Brahma and will not disappear at the end of the Kalpa, but will emerge again at the beginning of the next Kalpa. This process continues until the Soul attains Liberation – Salvation and reaches the Lotus-Feet of the Supreme Lord Sriman-Narayana in Sri-VaikunTam).
 </details>

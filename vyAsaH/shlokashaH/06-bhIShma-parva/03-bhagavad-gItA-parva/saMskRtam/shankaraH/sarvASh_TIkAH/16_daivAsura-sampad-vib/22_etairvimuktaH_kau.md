@@ -137,6 +137,8 @@ Hence,
 <details><summary>Mahadeva Sastri</summary>
 
 A man who is released from these, the three gates to darkness, O son of Kuntî, does good to the self, and thereby reaches the Supreme Goal.
+
+Gates to darkness: leading to hell (naraka) which is full of pain and delusion. He who is released from lust, wrath and greed will act for the good of the self, because of the absence of that by which obstructed he has not heitherto so acted. By so doing he even attains moksha.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -161,4 +163,9 @@ A man who is released from these, the three gates to darkness, O son of Kuntî, 
 तेन नरकानर्हत्वात् नरः स्वात्मनः श्रेयः-साधनं निष्काम-कर्म-तपो-योग-भगवद्-भक्त्यादिकमाचरति,  
 ततस् तद् अनुष्ठान-प्रभव-प्रत्यग्-अभिन्न-ब्रह्म-ज्ञानेन स्वाविद्यातत्-कार्य-लक्षणासुरी-संपदः परां गतिं मुक्तिं याति प्राप्नोति ।  
 सर्वासुर् असंपत्त्याग-हेतु-निःश्रेयस-साधनाचरणस्य शास्त्र-मूलकत्वात् तद् एव प्रमाणम्, तद् व्यतिरेकेण काम-कारेण वर्तमानस्य पूर्वविपरीतफलमाह-
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+(अवः) कामक्रोधलोभत्यागस्य फलमाह- एतैरिति । हे कौन्तेय, एतैः कामक्रोधलोभैस्त्रिभिः त्रिसंख्याकैस्तमोद्वारैः तमसो नरकस्थ दुःखमोहात्मकस्य द्वारैः प्रवेशमार्गैः, विमुक्तः परित्यक्तो नरः पुरुषः, आत्मनः स्वस्य श्रेयः कल्याणसाधनम् ईश्वराराधनादिकम्, आचरति करोति प्रतिबन्धकनिवृत्तेरित्याशयः । ततः श्रेयःसाधनानुष्ठानात् परां गतिं मोक्षाख्याम् (अपि) याति प्राप्नोति किमु वक्तव्यम् लौकिकं सुखं यातीति । भाष्ये मोक्षम् अपीति पाठाद् अपिना लौकिकसुखप्राप्तेः समुच्चय इत्यानन्दगिरिः ।
 </details>

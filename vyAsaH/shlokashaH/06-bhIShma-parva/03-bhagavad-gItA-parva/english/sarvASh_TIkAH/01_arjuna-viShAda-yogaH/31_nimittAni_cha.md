@@ -43,3 +43,29 @@ And I see no good from killing kinsmen in battle. I do not desire victory, O Kri
 
 I see adverse omens; and I do not perceive any good (to accrue) after killing (my) kinsmen in the battle.
 </details>
+
+<details><summary>Ganguli</summary>
+
+I behold adverse omens, too, O Kesava. I do not desire victory, O Krishna, not sovereignty, nor pleasures.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Neither, O Krishna, do I see any good in killing these my own people in battle. I desire neither victory nor empire, nor yet pleasure.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And I see adverse omens, O Keshava.Nordo I foresee any advantage from slaying kinsmenin battle. (31)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And I see adverse omens, O Keshava¹. Nor do I foresee any advantagefrom slaying kinsmen in battle. (31)
+
+**निमित्तानि** causes (omens); **च** and; **पश्यामि** (I) see; **विपरीतानि** opposed; **केशव¹**0 Keshava; **न** not; **च** and; **श्रेयः**the better (the good); **अनुपश्यामि**(I) foresee; **हत्वा** having killed; **स्वजनम्** kinsfolk; **आहवे** in battle.
+
+**\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
+
+1 An epithet explained by some as meaning: “he who has fine or luxuriant hair. **केश ;**” by others as meaning: he who sleeps. **शेते**, in the waters, **क**.”
+</details>

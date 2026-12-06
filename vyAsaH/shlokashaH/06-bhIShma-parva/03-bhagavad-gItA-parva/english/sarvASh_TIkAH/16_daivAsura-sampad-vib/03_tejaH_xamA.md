@@ -35,4 +35,23 @@ title = "03 तेजः क्षमा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Boldness, forgiveness, fortitude, purity, absence of hatred, absence of conceit, —these belong to one born for divine wealth, O descendant of Bharata.
+
+Further: Boldness, etc. Boldness, courage; fogiveness, not getting angry in humiliation etc.; fortitude, steadying the mind when drooping under pain etc.; purity, external and internal cleanliness; absence of conceit, not thinking too much of oneself. These twenty-six characteristics beginning with fearlessness belong to one born for divine wealth. That is to say, they are found in one who is born to attain Sāttvika wealth befitting a god, i.e., one for whom well-being is in store.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Boldness, forgiveness, fortitude, purity, absence of hatred, absence of pride; these belong to one born for a divine state, O descendant of Bharata.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Vigour, forgiveness, fortitude, purity, absence of envy and pride—these are his who is born with the divine properties, O Bhârata.(3)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Vigour, forgiveness, fortitude, purity, absence of envy and pride—these are his who is born with the divine properties, O Bhârata.(3)
+
+**तेजः** splendour; **क्षमा** forgiveness; **धृतिः** fortitude: **शौचं** purity; **अद्रोहः** absence of malice; **न** not; **अतिमानिता** over-pride; **भवंति** are; **संपदं** to endowment; **दैवीम्** (to) divine; **अभिजातस्य** of the born; **भारत** O Bhârata.
 </details>

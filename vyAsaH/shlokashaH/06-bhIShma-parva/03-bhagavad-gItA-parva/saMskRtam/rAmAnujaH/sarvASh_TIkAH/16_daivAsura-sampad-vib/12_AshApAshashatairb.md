@@ -60,6 +60,8 @@ To satisfy their sensual desires, they endeavour for wealth through immortal mea
 <details><summary>Govindacharya</summary>
 
 'Bound by the bonds of a hundred hopes, and given up to lust and wrath, (they) un-justly yearn for hoarding up wealth to minister to gratify (their) lust.'
+
+The bounds or bonds are those of hopes, by which they are fettered. They are wholly devoted to passions, the cultivation and gratification thereof constituting the highest calls of life (niṣṭhā). In order to gratify (their) passions, they long, by illegitimat methods, to amass riches.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -152,4 +154,11 @@ Subhashita says – how much can one enjoy even if one earns lot of money – �
 प्रस्थं ग्रामशतादपि । प्रासादादपि खट्वार्धं शेषं परविभूतये ।. But the aasura svabhaavas are after money,  
 
 wealth and are cought in the web of hundreds of desires.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such demoniac people are bound by shackles in the form of millions of desires (like prisoners who are chained). They are completely possessed by desires and anger and sense-gratification is their primary goal. They struggle hard to earn wealth, even by unfair means, only for sense-gratification (to fulfill their scripturally prohibited desires, living their lives, worse than those of animals – eating, sleeping, mating & defending).
+
+(we suffer in hell for the sins we commit - Kumbhii-paaka-narakam etc..,)
 </details>

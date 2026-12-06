@@ -71,6 +71,12 @@ Other learned men say that acts like sacrifices etc., should not be renounced.
 <details><summary>Govindacharya</summary>
 
 ‘Some philosophers declare that work should be abandoned as evil; and others that works,—Yajña, Dāna and Tapas—should not be abandoned.’
+
+Some philosophers like Kapila,[^gov_18_3_1] and others also, who are Vaidikas, but who still follow Kapila, assert that as all works such as Yajña, etc., are prolific of evil, such as desire etc., since they conduce to bondage, they are fit to be abandoned by the Moksha-aspirant.
+
+[^gov_18_3_1]: The Father of Sāṅkhya Philosophy.
+
+Other learned men say they are not to be given up.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -239,4 +245,9 @@ which is going to be told next and so that view is indicated as told by पण�
 Pandita means one who knows to discriminate what is to be renounced and what is to be accepted.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Some learned Sages (followers of Saamkhya of Sage Kapila) say that all actions should be given up (abandoned), as evil (in the form of desires, anger, violence etc…,) is associated with all actions. But some others declare that some specific works, like Vedhic Sacrifices (Yajna-s), giving for Charity (dhaanam) and Austerities (thapasya) should never be given up.
 </details>

@@ -35,9 +35,58 @@ title = "10 योगी युञ्जीत"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Yogi, with his mind and self (body) subjugated, free from desire, destitute, and living alone in solitude, should constantly concentrate his mind.
+
+Having thus stated the characteristics of one who has attained to Yoga, the text now goes on to describe the Yoga with its parts with reference to him, in the verses beginning with, "The Yogi" etc. and ending with, "That Yogi is considered as the best" (32). The Yogi, or one who has attained to Yoga, should constantly, always, concentrate his self or mind, living in solitude, in a sequestered place, alone, free from company, with his mind and self, body, subjugated, free from desire, craving or taking no food, and destitute, free from possessions.
 </details>
 
 <details><summary>Telang</summary>
 
 A devotee should constantly devote his self to abstraction, remaining in a secret place, alone, with his mind and self restrained, without expectations, and without belongings.
+</details>
+
+<details><summary>Ganguli</summary>
+
+A devotee should always fix his mind on contemplation, remaining in a secluded place alone, restraining both mind and body, without expectations (of any kind), and without concern (with anything).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Yogi should constantly practise concentration of the heart, retiring into solitude, alone, with the mind and body subdued, and free from hope and possession.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(6.10–15)*
+
+Sequestered should he sit,  
+Steadfastly meditating, solitary,  
+His thoughts controlled, his passions laid away,  
+Quit of belongings. In a fair, still spot  
+Having his fixed abode,- not too much raised,  
+Nor yet too low,- let him abide, his goods  
+A cloth, a deerskin, and the Kusa-grass.  
+There, setting hard his mind upon The One,  
+Restraining heart and senses, silent, calm,  
+Let him accomplish Yoga, and achieve  
+Pureness of soul, holding immovable  
+Body and neck and head, his gaze absorbed  
+Upon his nose-end, rapt from all around,  
+Tranquil in spirit, free of fear, intent  
+Upon his Brahmacharya vow, devout,  
+Musing on Me, lost in the thought of Me.  
+That Yogin, so devoted, so controlled,  
+Comes to the peace beyond,- My peace, the peace  
+Of high Nirvana!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Let the Yogî constantly engage himself in yoga, remaining in a secret place by himself, with thought and self subdued, free from hope and greed.(10)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Let the Yogîconstantly engage himself in yoga, remaining in a secret place by himself, with thought and self subdued, free from hope and greed.(10)
+
+**योगी** the yogî; **युंजीत** let (him) balance; **सततं** always; **आत्मानं** (him) self (his mind); **रहसि** in secret;**स्थितः** seated; **एकाकी** alone; **यतचित्तात्मा=यतं चित्तं च आत्मा च यस्य सः** controlled, mind, and, self, and, whose, he;**निराशीः** without-wish; **अपरिग्रहः** withont-taking.
 </details>

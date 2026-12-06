@@ -85,7 +85,21 @@ Now listen to what constitutes the instruments with which desire subdues the sel
 
 <details><summary>Govindacharya</summary>
 
-'The understanding (jñāna)footnote{Jñāna is a term in Saṁskṛit, which, according to the place where} of the jñāni (the wise man), Kaunteyafootnote{A matronymic of Arjuna, see Note 1. p. 42.}! is enwrapped by this eternal foe, in the guise of lust, insatiable and inexhaustible.'
+'The understanding (jñāna)[^gov_v_3_39_1] of the jñāni (the wise man), Kaunteya[^gov_v_3_39_2]! is enwrapped by this eternal foe, in the guise of lust, insatiable and inexhaustible.'
+
+[^gov_v_3_39_1]: Jñāna is a term in Saṁskṛit, which, according to the place where
+
+[^gov_v_3_39_2]: A matronymic of Arjuna, see Note 1. p. 42.
+
+The intellect or understanding of the intelligent or enlightened man, in respect of ātma-knowledge, is beclouded by the eternal foe which comes in the shape of lust,—that which generates a fascination for object-enjoyments.
+
+It is dushpūra or insatiable, i. e., it hungers and thirsts after gratifications, though inaccessible to its grasp.
+
+It is anala[^gov_3_39_1] or inexhaustible, i.e., nothing will completely satisfy lust. When it gets one object it desired for, it will want another. It is unappeasable. (Inexhaustible greed is never satisfied).
+
+[^gov_3_39_1]: Anala means also fire. In which case, lust is like fire, which, once it attacks a thing, will burn it outright. So lust burns a man out.
+
+What are the instruments by which lust takes possession of ātmā? It is said:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -212,4 +226,9 @@ experiencing the sense objects in great measure? No. It is said that the more th
 the more the desire. So it is दुष्पूर and hence is it also said as अनल. So the Bhashya is दुष्पूरेण  
 प्राप्त्यनर्हविषयेण अनलेन च पर्याप्तिरहितेन. OR, the word अनल can mean अग्नि or fire which consumes  
 anything without differentiation and any amount. In the same way, this काम also works.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Kunthi’s son Arjuna) Jnaana of the intelligent Soul is completely enveloped by desire for sense-gratification. Desire is an eternal enemy of the Soul. It is very difficult to satisfy this eternal enemy, desire, as it is insatiable and is always burning like a blazing fire (desires fulfilled is like adding more fuel to the raging fire).
 </details>

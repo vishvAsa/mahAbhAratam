@@ -15,4 +15,30 @@ title = "14 अधिष्ठानन् तथा"
 <details><summary>Subba Rau</summary>
 
 The place, the actor, the various instruments, the different and distinct kinds of activity and the Daiva is here the fifth.
+
+V. The place: the body, the ground (earth, &c.) The actor: Vishṇu. The various instruments; the organs, sacrificial ladles, &c. Activity: movements of the hand, &c., as well as the mental activity of contemplation; also the accessory work involved in a sacrificial act or Homa or Yâga. The Daiva: destiny. Here: in the matter of Karma.
+
+The word actor may also denote Jîva the dependent actor. Now the Daiva is Vishṇu. (14.)
+
+A. The correlatives of an action may be six: (1) the doer; (2) the object or the sufferer; (3) the instrument; (4) the dative or anything to which the object is directed; (5) the ablative or that from which it proceeds; (6) the locative or the place wherein it takes place. Some of these are not mentioned, not being constant. The following tells what the instrument is or to whom the instruments belong:
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+अधिष्ठानं तथा कर्ता करणं च पृथग्विधम् । विविधा च पृथक् चेष्टा दैवं चैवात्र पञ्चमम् इत्यत्र अधिष्ठानं भूमिः । कर्ता यजमानः । पृथक् पृथक्कारणं व्रीहियवादि । चेष्टाः मन्त्रेण होमादिचेष्टाः । दैवम् उद्देश्यदेवता, कर्मप्रेरको देवो वा ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** अधिष्ठानमिति ॥ अधिष्ठानं देहभूम्यादि कर्ता सर्वस्वतन्त्रकर्ता विष्णुः पृथग्विधं नानाप्रकारं करणम् इन्द्रियस्रुवादि विविधा नानाप्रकाराः पृथक्चेष्टाः परस्परं भिन्ना हस्तादिक्रियाः । सावान्तरव्यापारं हि कारणं कारकमुच्यते । तत्तदधिष्ठानादिपदैर् देहाद्यर्थकैर् व्यापारिणो निर्दिश्यन्ते । चेष्टाशब्देन क्रियावाचिना तु अवान्तरव्यापारः । कारकाश्रिताभिर् देहावान्तरक्रियाभिः प्रधानक्रियाजननं प्रसिद्धमिति भावेन भाष्ये हस्तादिक्रियाभिर्हि होमादिकर्माणि जायन्त इत्युपपादितम् । अत्र कर्मनिष्पत्तौ दैवम् अदृष्टं पञ्चमं पञ्चानां पूरणम् । तथाचशब्दाः परस्परसमुच्चये, एवशब्दस्तु ‘एवं पञ्चैव कर्मकारणानि, न पुनर्जीवोऽपि कारणकोटिनिविष्टः’ इत्यर्थः सन् जीवे क्रियाकर्तृत्वाभिमानत्यागं द्योतयति ॥ १४ ॥
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+अधिष्ठानं शरीरादि ॥ १४-१६ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+इन्द्रियाद्याश्रयः अधिष्ठानं देहः। तथा कर्ता परमेश्वरः। करणं च इन्द्रियवृन्दं पृथग्विधं ज्ञानेन्द्रियकर्मेन्द्रियादिभेदेन नानाप्रकारं करणम्। विविधाः नानाप्रकाराः पञ्चधा दशधा वा प्रसिद्धाः पृथक् असङ्कीर्णाः। चेष्टाः प्राणापानव्यानोदानसमानाः नागकूर्मकृकलदेवदत्तधनञ्जयाख्याश्चान्तर्भूता वायवः। दैवम् अदृष्टम्¹ । ‘देहो ब्रह्माथेन्द्रियाद्याः क्रियाश्च तथाऽदृष्टं पञ्चमं कर्महेतुः’ इति श्रुतेः² यद्वा, कर्ता शास्त्रार्थवत्त्वाद्यनुसारान् कर्ता जीवः। दैवम् ईश्वरः। अदृष्टस्य करणादावन्तर्भावः। यथा चत्वारः क्रियायां हेतवः तथा जीवोऽपि, नतु केवलो जीव एव कर्तेति भावः³। तेषां कारणत्वमुपपादयति - शरीरेति॥
 </details>

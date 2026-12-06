@@ -35,9 +35,34 @@ title = "52 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Exceedingly difficult is it to see this form of Mine that you have seen; even the gods are ever eager to see this form.
+
+The Blessed Lord said :
+
+Showing the rarity of the grace that He had bestowed on Arjuna, the Blessed Lord said : Exceedingly etc. This universal form of Mine that you have seen is exceedingly difficult, impossible, to see; for even the gods are only ever eager to see this form, but they do not see it.
 </details>
 
 <details><summary>Telang</summary>
 
 The Deity said: Even the gods are always desiring to see this form of mine, which it is difficult to get a sight of, and which you have seen.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: Very hard indeed it is to see this Form of Mine which thou hast seen. Even the Devas ever long to behold this Form.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+This Form of Mine beholden by thee is very hard to see. Verily the Shining Ones ever long to behold this form.(52)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+This Form of Mine beholden by thee is very hard to see. Verily the Gods ever long to behold this Form. (52)
+
+**सुदुर्दर्शम्** very hard to see; **इदं** this; **रूपं** form; **दृष्टवान्** (one who) has seen; **असि** (thon ) art; **यत्** which; **मम** my; **देवाः** Gods; **अपि** also; **अस्य** (of) this; **रूपस्य** of form; **नित्यं** always; **दर्शनकांक्षिणः= दर्शन कांक्षंते इति**, vision, (they) desire, thus.
 </details>

@@ -35,9 +35,37 @@ title = "35 यया स्वप्नम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The tenacity by which a stupid person does not give up sleep, fear, grief, depression and pride, is Tamasika, O Partha.
+
+The Tāmasika tenacity is being described: The tenacity etc. The tenacity by which a stupid person, a person whose intellect is wanting in discrimination, does not give up sleep etc.—Svapna (primarily meaning dream) here means sleep—but indulges in them again and again, is Tāmasika.
 </details>
 
 <details><summary>Telang</summary>
 
 But, O Arguna! that courage is passionate, by which one adheres to piety, lust, and wealth, and through attachment wishes, O son of Prithâ! for the fruit, That courage is dark, O son of Prithâ! by which an undiscerning man does not give up sleep, fear, sorrow, despondency, and folly.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(18.35–36)*
+
+That through which an undiscerning person abandons not sleep, fear, sorrow, despondency, and folly, that constancy is deemed to be of the quality of darkness. Hear now from me, O bull of Bharata's race, of the three kinds of happiness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That by which a stupid man does not give up sleep, fear, grief, despondency and also overweening conceit, that fortitude, O Pârtha, is Tâmasika.
+
+> *Note:* Does not give up sleep &c.,—is inordinately addicted to sleep &c., regarding these to be only proper.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That by which one from stupidity doth not abandon sleep, fear, grief, despair, and also vanity, that firmness, O Pârtha, is dark.(35)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That by which one from stupidity doth not abandon sleep, fear, grief, despair, and also vanity, that firmness, O Pârtha, is dark. (35)
+
+** यया** by which; **स्वप्नं** sleep; **भयं** fear;**शोकं** grief; **विषादं** despair; **मदं** intoxication; **एव** even; **च** and; **न** not; **विमुञ्चति** abandons; **दुर्मेधाः** evil-witted; **धृतिः** firmness; **सा** that; **पार्थ** O Pârtha; **तामसी** tâmasic.
 </details>

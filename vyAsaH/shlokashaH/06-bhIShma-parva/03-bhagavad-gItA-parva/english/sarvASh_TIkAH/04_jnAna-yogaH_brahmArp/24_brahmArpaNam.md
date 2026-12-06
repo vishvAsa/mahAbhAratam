@@ -35,9 +35,41 @@ title = "24 ब्रह्मार्पणम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The ladle is Brahman, the oblation is Brahman, it is offered by Brahman in the fire, which is Brahman; Brahman alone he attains who sees Brahman in action.
+
+Thus, work done for worshipping the Lord, since it leads to knowledge, does not bind and so is (as good as) non-action. But in the case of one who has attained knowledge, as action is sublated by the knowledge of the Self as a non-agent, even natural action is indeed non-action. So the dissolution of action mentioned in, "He who sees inaction in action" etc. (IV. 18), has been explained. Now is being stated the dissolution of action by seeing Brahman as pervading rituals and their auxiliaries: The ladle is Brahman etc. That by which libations are made is an Arpana, i.e., a ladle, even that is indeed Brahman. The oblation which is offered, viz., the clarified butter etc., is also verily Brahman. Fire is indeed Brahman and in that the sacrifice is offered by the performer, who is (also) Brahman. That is to say, the fire, the performer (of the sacrifice), and the act (of offering) are indeed Brahman. He who sees, whose mind is absorbed in this Brahman alone in the from of action, attains Brahman alone and no other result.
 </details>
 
 <details><summary>Telang</summary>
 
 Brahman is the oblation; with Brahman (as a sacrificial instrument) it is offered up; Brahman is in the fire; and by Brahman it is thrown; and Brahman, too, is the goal to which he proceeds who meditates on Brahman in the action.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(4.24–25)*
+
+Brahma is the vessel (with which the libation is poured); Brahma is the libation (that is offered); Brahma is the fire on which by Brahma is poured (the libation); Brahma is the goal to which he proceedeth by fixing his mind on Brahma itself which is the action. Some devotees perform sacrifice to the gods.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The process is Brahman, the clarified butter is Brahman, offered by Brahman in the fire of Brahman; by seeing Brahman in action, he reaches Brahman alone.
+
+> *Note:* How can the whole Karma of a person engaged in work melt away as stated here? Because after knowledge, his whole life becomes one act of Yajna, in which the process of oblation, the offering, the fire, the doer of the sacrifice, the work, and the goal, are all Brahman. Since his Karma produces no other result than the attainment of Brahman, his Karma is said to melt away.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The ETERNAL the oblation, the ETERNAL the clarified butter, are offered in the ETERNAL the
+
+fire by the ETERNAL; unto the ETERNAL verily shall he go who in his action meditateth wholly upon the ETERNAL[^106] (24)
+
+[^106]: "* He who sees the ETERNAL beneath the transi-tory alone goes to the ETERNAL; all others remain bound in the world of forms."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The ETERNAL the oblation, the ETERNAL the clarified butter, are offered in the ETERNAL the fire by the ETERNAL; unto the ETERNAL verily shall he go who in his action meditateth wholly upon the ETERNAL.(24)
+
+**ब्रह्म** Brahman; **अर्पणं** (the act) of offering; **ब्रह्म** Brahman; **हविः** the offering (the thing offered); **ब्रह्माग्नौ = ब्रह्मणः अग्नौ** of Brahman, in the fire; **ब्रह्मणा** by Brahman; **हुतम्** (is) offered: **ब्रह्म** Brahman; **एव** only ; **तेन** by him; **गंतव्यं** (is) to be attained, **ब्रह्मकर्मसमाधिना = ब्रह्म एवं कर्म तस्मिन् समाधिः यस्य तेन** Brahman, only, action, in that, meditation, whose, by him;
 </details>

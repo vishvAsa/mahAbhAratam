@@ -100,6 +100,10 @@ The use of the words Om and tat has been stated. Thereafter, the use of the word
 <details><summary>Mahadeva Sastri</summary>
 
 With 'Tat,' without aiming at the fruits, are the acts of sacrifice and austerity and the various acts of gift performed by the seekers of moksha.
+
+With 'Tat': with the utterance of 'Tat', which is a designation of Brahman. The fruits: of sacrifice, &c. Acts of gift: gifts of land, gold, &c.
+
+The use of 'Om' and of 'Tat' has been explained. Now the use of 'Sat' is given as follows:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -123,4 +127,14 @@ With 'Tat,' without aiming at the fruits, are the acts of sacrifice and austerit
 यज्ञादि-कर्म-फलम् अनभिसंधाय यज्ञ-क्रियाः  
 तपः-क्रियाश् च क्षेत्र-हिरण्यादि-भेदेन विविधा दान-क्रियाश् च क्रियन्ते निर्वर्त्यन्ते ।  
 ब्रह्मणस्तृतीयं निर्देशं निर्दिशति—सदिति द्वाभ्याम् ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+चेत्यपरं दानक्रियाः दानानां क्रियाः कर्माणि दानक्रियाः क्रियंते संपाद्यंते निर्वर्त्यंत इत्यर्थः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+तदिति । क्रियन्ते कर्त्रेति क्रियाः । दानक्रियाश्च विविधाः क्रियन्ते मोक्षकाङ्क्षिभिः । तदिति ॐ तत्सदित्युपलक्षणार्थम् । ऽओं तत्सत् ऽ इति ब्रह्मस्वरूपं प्रतिपाद्य यज्ञदानतपःक्रियाणां फलं चानभिसन्धायेश्वरार्पणबुद्ध्या यज्ञदानतपःक्रिया मुमुक्षुभिः क्रियन्ते, कर्त्रेत्यर्थः । दानक्रियाश्च विविधा गोभूहिरण्यादिविषयाः । ऽ दानक्रियाश्च विविधाः ऽ इति पुनः क्रियाग्रहणं दानस्य मोक्षं प्रति प्रकृष्टोपकारकत्वप्रदर्शनार्थम् ।
 </details>

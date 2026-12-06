@@ -35,6 +35,8 @@ title = "20 गुणानेतानतीत्य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Having transcended these three Gunas, which are the cause of this body, the embodied self, bereft of birth, death, old age and misery, attains immortality.
+
+Then by the cessation of all evils that result from the Gunas, he becomes blessed. That is being stated: Having transcended etc. Having transcended, gone beyond, all the three Gunas, which are the causes of this body, which have transformed themselves into the form of this body, and bereft of birth, etc., which results from that, (the embodied self) attains immortality, the bliss of Brahman.
 </details>
 
 <details><summary>Telang</summary>
@@ -70,4 +72,46 @@ The embodied (self), who transcends these three qualities, from which bodies are
 [^telang_14_p1_n14]: I. e. what has been called Kshetragña before, the supervising principle within one.
 
 [^telang_14_p1_n15]: Bodies are developments of the qualities, say the commentators, which is not incompatible with the explanation of qualities given above. As to transcending qualities, cf. p. 48 supra.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(14.20–27)*
+
+The embodied [soul], by transcending these three qualities which constitute the source of all bodies, enjoyeth immortality, being freed from birth, death, decrepitude, and misery.' [^g6_6_38_1_n1] [^g6_6_38_1_n2] [^g6_6_38_1_n3] [^g6_6_38_1_n4]
+
+[^g6_6_38_1_n1]: Itas is explained by Sreedhara as "from the fetters of this body."
+
+[^g6_6_38_1_n2]: Sreedhara makes mahat an adjective of yoni; Sankara makes it an adjective of Brahma. K. T. Telang follows Sankara.
+
+[^g6_6_38_1_n3]: Happiness and knowledge are attributes of the mind, not of the soul. Hence, when attached to the soul, they are as fetters from which the soul should be freed.
+
+[^g6_6_38_1_n4]: Deha samudbhava is explained by the commentators as having their "samudbhava or parinama in deha." It is an instance of the vahuvrihi compound.
+
+"Arjuna said, 'What are indications, O Lord, of one who hath transcended these three qualities? What is his conduct? How also doth one transcend these three qualities?"
+
+"The Holy One said, 'He who hath no aversion for light, activity, and even delusion, O son of Pandu, when they are present, nor desireth them when they are absent, who, seated as one unconcerned, is not shaken by those qualities; who sitteth and moveth not, thinking that it is the qualities (and not he) that are engaged (in their respective functions); to whom pain and pleasure are alike, who is self-contained, and to whom a sod of earth, a stone, and gold are alike; to whom the agreeable and the disagreeable are the same; who hath discernment; to whom censure and praise are the same; to whom honour and dishonour are the same; who regardeth friend and foe alike; who hath renounced all exertion--is said to have transcended the qualities. He also who worshippeth Me with exclusive devotion, he, transcending those qualities, becometh fit for admission into the nature of Brahma. For I am the stay of Brahma, of immortality, of undestructibility, of eternal piety, and of unbroken felicity.' [^g6_6_38_3_n1] [^g6_6_38_3_n2]
+
+[^g6_6_38_3_n1]: Light, activity, and delusion are the three qualities as indicated by their effects.
+
+[^g6_6_38_3_n2]: Pratishtha is explained by Sankara as "something on which another (here Brahma) stays or rests." Sreedhara explains it as Pratima. Telang following Sreedhara, renders it "embodiment;" Mr. Davies, as "seat." Amritasya and Avyayasya are taken separately by the commentators.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The embodied one having gone beyond these three Gunas out of which the body is evolved, is freed from birth, death, decay and pain, and attains to immortality.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+When the dweller in the body hath crossed over these three qualities,[^277]whence all bodies have been produced, liberated from birth, death, old age and sorrow, he drinketh the nectar ofimmortality.[^288] (20)
+
+[^288]: "The Amrita."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+When the dweller in the body hath crossed over these three qualities, whence all bodies have been produced, liberated from birth, death, old age and sorrow, he drinketh the nectar of immortality. (20)
+
+**गुणान्** the qualities; **एतान्** these; **अतीत्य** having crossed beyond; **त्रीन्** three; **देही** the embodied; **देहसमुद्भवान् = देहात् समुद्भवः येषां तान्** from the body, the origin, of whom, them; **जन्ममृत्युजरादुःखैः = जन्मनः च मृत्योः च जरायाः च दुःखैः** of birth, and, of death, and, of old age, and, by (from) sorrows; **विमुक्तः** freed; **अमृतम्** immortality; **अश्नुते** enjoys.
 </details>

@@ -208,6 +208,10 @@ Those men of Knowledge who meditate of Me while worshpping Me according to the r
 <details><summary>Mahadeva Sastri</summary>
 
 I give heat, I hold back and send forth rain, I am the immortality as well as death, existence and non-existence, O Arjuna.
+
+As the sun I give heat by some powerful rays; by certain rays I send forth rain; and having sent it forth I take it back by certain rays during eight months, and again send it forth in the rainy season. I am the immortality of the gods (devas) and the death of the mortals. I am existence, (the manifested, the effect), which manifests itself in relation (to the cause); and I am the reverse, the non-existence (the unmanifested, the cause).—Indeed the Lord can never be altogether non-existent; nor (can it be said) that the effect is existence and the cause is non-existence.[^ms_9_19_1]
+
+[^ms_9_19_1]: The manifested world of effects is spoken of as 'existence' and the unmanifested cause as 'non-existence.' We cannot indeed hold that the Divine essence is non-existence, for then we are driven to nihilism; nor can the cause be spoken of as non-existence, as it is impossible to conceive existence arising out of non-existence; for the śruti itself says, "How can existence come out of non-existence?" — (Chhând. Up. 6.)
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -267,4 +271,22 @@ I give heat, I hold back and send forth rain, I am the immortality as well as de
 ते स्व-कृतोपासनातारतम्येन सद्योमुक्तिं क्रममुक्तिं वा प्राप्नुवन्तीति प्रकटयितुम् ‘अवजानन्ति मां मूढाः’  
 इत्यादि-श्लोक-द्वयेन क्षिप्रफल-प्रतिपित्सया  
 मद्-अतिरिक्त-धिया देवताऽन्तर-याजकानां गतागतत्व-लक्षण-संसारगतिं निगमयति—त्रैविद्या इति द्वाभ्याम् ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+णैवंवर्षम् उत्सृजामि त्यजामि, उत्सृज्य पुनः कैश्चिद्रश्मिभिरष्टभिर्मासै वर्षं वर्षणं जलं निगृह्लामि शोषयन् गृह्णामि । पुनरुत्सृजामि प्रावृषि । देवानाम् अमृतञ्च अहमेवास्मि । मर्त्यानां मृत्युश्चाहम् सत् व्याकृतं जगद, असद् अव्याकृता प्रकृतिश्च अहमेवास्मि । यतः ऋत्वादीनामुपलक्षणार्थतया सर्वात्मतया अहमेव स्थितोऽस्मि । अतः पूर्वोक्तैरेकत्वपृथक्त्वादिज्ञानेऐर्यज्ञै मां पूजयन्तो ये ज्ञानविदो जना उपासते ते यथाविज्ञानं मामेव प्राप्नुवन्ति सद्यः क्रमेण वेति वाक्यशेषः ।  
+अवतरणम्--ये पुनरज्ञाः कामकामास्ते तु--त्रैविद्या इति । व्याख्या--त्रैविद्याः तिस्रो विद्या अधीयते विदन्ति वा त्रैविद्याः । यद्वा तिस्रो विद्या येषां ते त्रिविद्याः, ते एव त्रैविद्याः, ऋग्यजुःसामविदः, सोमपाः सोमं पिवन्तीति सोमपाः, सोमो लता विशेषः ऋतुविधौ तद्रसपानकर्तारः, पूतपापास्तैनैव विहितेन सोमपानेन शुद्धकिल्विषः, यज्ञैरग्निष्टोमादिक्रतुभिः, मां वस्वादिदेवरूपिणं परमेश्वरम् इष्ट्वा पूजयित्वा स्वर्गतिं स्वर्गगमनं प्रार्थयन्ते प्रकर्षेण याचन्ते । ततरते पुण्यं पुण्यफलम्, सुरेन्द्रलोकं सुरेन्द्रस्य शतक्रतोः स्थानम्, आसाद्य संप्राप्य दिवि स्वर्गे दिव्यान् दिविभवान् अप्राकृतान् देवभोगान् भुजन्ते इति भोगाः, देवानां भोगादेवभोगास्तान् अश्नन्ति भुञ्जते ।  
+अवतरणम् नेयं स्वर्गप्राप्तिर्भगवत्प्राप्तितुल्यास्तीत्याह ते इति । व्याख्या-ते अग्निष्टोमादिसोमयागकारिणः, कामकामाः काम्यन्ते इति कामाः विषयाः, तान्, कामयन्ते इति कामकामाः विषयाभिलाषिणो जनाः, तं पूर्वोक्तं विशालं विस्तीर्णम्, स्वर्गलोकं सुरेन्द्रलोकम्, भुक्त्वा
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+आदित्यात्मना अहमेव तपामि तापं करोमि निदाघे । तदानीं चाहमेव वर्षं निगृह्णामि । वर्षासु च वर्षमहमेवोत्सृजामि । येन लोको जीवति तदमृतम्, येन म्रियते स मृत्युः, तदुभयमप्यहमेव । किमत्र बहुनोक्तेन ? सदसच्चाहम् । यद्वर्तते तत्सत्, यदतीतमनागतं च तदसत्, सर्वमपि वस्तुजातमहमेव । तस्मात्सर्वात्मकतया मदुपासनं युक्तमेवेति भावः ।  
+एवम् ऽसततं कीर्तयन्तो मांऽ ऽज्ञानयज्ञेनऽ इति श्लोकद्वयेन सप्रकारं भगवदुपासनान्युक्तानि । तेषु केनापि प्रकारेण भगवन्तमनुपासीनानां केवलकाम्यकर्मानुष्ठायिनां जन्ममृत्युप्रवाहो दुर्निवार इत्याह द्वाभ्याम्—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तपामीति । किंच हे अर्जुन! अहं तपामि ग्रीष्मकाले सूर्यात्मना जगतः संतापं करोमि । अहं वर्षं वृष्टिं निगृह्णामि आकर्षामि । कदाचित्तु अहं वर्षं वृष्टिं उत्सृजामि विमुंचामि । किंच अहं अमृतं देवानां सर्व्वप्राणिनां जीवनं चेत्यपरं अहं मृत्युः मर्त्यानां सर्वप्राणिनां विनाशः अस्मि च अहं सत् स्थूलं दृश्यं कार्यजातं असत् सूक्ष्मं अदृश्यं कारणं अस्मि । एतत् सर्वं अहमेव इति मत्वा मामेव बहुधा उपासते ।
 </details>

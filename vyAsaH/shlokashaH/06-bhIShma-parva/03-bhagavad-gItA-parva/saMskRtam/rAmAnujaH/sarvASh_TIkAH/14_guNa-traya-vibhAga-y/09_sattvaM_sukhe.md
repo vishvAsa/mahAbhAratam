@@ -40,6 +40,8 @@ The Sattva and other alities evolve from the nature of Prakrti, developed into t
 <details><summary>Govindacharya</summary>
 
 'Satvam, Bhārata! unites (one) to blessedness, Rajas to activity, and Tamas, forsooth! beclouds intelligence, and unites (one) to inattention.'
+
+Satvam is chief in creating a rest for blessedness; Rajas is chief for impelling one to work; and Tamas is chief in obscuring intelligence, and producing a perversity of the understanding, and thus create tendencies for unnatural work.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -152,4 +154,11 @@ wrong doings – not doing as ordained.
 One more thing explained by this is – even sushupti is an effect of tamas. Since there is no activity during sushipti, one cannot do pramaada – why is it a defect then? That is because the Page 21 of 53 [[P22]] real knowledge of objects is hidden there. One does not know himself in sushupti. So it is also a defect. If one is not able to know oneself, it is not a desired state and it is caused by tamas. So
 
 even though no action is performed, वस्तुयाथात्म्यज्ञान is not there. That is also explained by this.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, born in Bharatha-VamSa) Saththva produces attachment to pleasure, Rajas generates attachment to work, and Thamas, enveloping true knowledge, generates attachment to negligence (and procrastination).
+
+(All these three GuNa-s, Saththva, Rajas and Thamas are qualities evolving from PrakRuthi, and co-exist in the body and bind the embodied Soul. That is why the devotees seeking Salvation are advised to transcend all the three GuNa-s and be situated firmly in SuDhdha-Sathva GuNa to be eligible for Brahma-anubhavam).
 </details>

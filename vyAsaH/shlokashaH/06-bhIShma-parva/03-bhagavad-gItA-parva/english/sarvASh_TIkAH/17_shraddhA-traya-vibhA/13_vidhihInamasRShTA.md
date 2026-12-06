@@ -36,9 +36,37 @@ title = "13 विधिहीनमसृष्टान्नम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The sacrifice which is contrary to ordinance, in which no food is distributed, which is devoid of Mantras, gifts to the priests and faith, is said to be Tāmasika.
+
+The Tāmasika sacrifice is being stated: The sacrifice etc. The sacrifice which is contrary to ordinance, in which the scriptural injunctions are not observed; in which no food is distributed, offered to Brāhmaṇas and others; which is devoid of Mantras, the prescribed gifts to the priests and faith, is said to be Tāmasika by the cultured.
 </details>
 
 <details><summary>Telang</summary>
 
 They call that sacrifice dark, which is against the ordinances (of scripture), in which no food is dealt out (to Brâhmanas, &c.), which is devoid of Mantras, devoid of Dakshinâ presents, and which is without faith.
+</details>
+
+<details><summary>Ganguli</summary>
+
+That sacrifice which is against the ordinance, in which no food is dealt out, which is devoid of mantras (sacred verse), in which no fees are paid to the brahmanas assisting to it, and which is void of faith, is said to be of the quality of darkness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Yajna performed without heed to ordinance, in which no food is distributed, which is devoid of Mantras, gifts, and Shraddhâ, is said to be Tâmasika.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The sacrifice contrary to the ordinances, without distributing food, devoid of words of power[^318] and without gifts[^319], empty of faith, is said to be of darkness.(13)
+
+[^318]: "Mantras."
+
+[^319]: " To the officiating priests."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The sacrifice contrary to the ordinances, without distributing food, devoid of words of power and without gifts, empty of faith, is said to be of darkness. (13)
+
+**विधिहीनं = विधिना हीनं** by rule, wanting; **असृष्टान्नं = न सृष्टं अन्नं यस्मिन् तत्** not, given, food, in which, that; **मंत्रहीनं** mantrawithout; **अदक्षिणम्** giftless; **श्रद्धाविरहितं = श्रद्धया विरहितं** by (of) faith, devoid; **यज्ञ** sacrifice; **तामसं** tâmasic; **परिचक्षते** (they) declare.
 </details>

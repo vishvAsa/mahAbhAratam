@@ -35,9 +35,33 @@ title = "19 यथा दीपो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Even as a lamp placed in a place free from any breeze does not flicker—this is the simile for a Yogi of controlled mind, practising concentration on the Self.
+
+An illustration of the mind resting absorbed in the Self is being given : Even as etc. Even as a lamp placed in a place free from any breeze does not flicker—this is the simile, example—with respect to whom?—for a Yogi of controlled mind, practising concentration on the self. That is to say, his mind rests steady and bright like that flame.
 </details>
 
 <details><summary>Telang</summary>
 
 As a light standing in a windless (place) flickers not, that is declared to be the parallel for a devotee, whose mind is restrained, and who devotes his self to abstraction.
+</details>
+
+<details><summary>Ganguli</summary>
+
+As a lamp in a windless spot doth not flicker, even that is the resemblance declared of a devotee whose heart hath been restrained and who applieth his self to abstraction.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+"As a lamp in a spot sheltered from the wind does not flicker,"—even such has been the simile used for a Yogi of subdued mind, practising concentration in the Self.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+As a lamp in a windless' place flickereth not, to such is likened the Yogi of subdued thought, absorbed in the yoga of the SELF.(19)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+As a lamp in a windless place flickereth not, to such is likened the Yogîof subdued thought, absorbed in the yoga of the SELF.(19)
+
+** यथा** as; **दीपः** a lamp; **निवातस्थः** in (a) windless (-place)-standing; **न** not; **इंगते** flickers; **सा** that ; **उपमा** simile; **स्मृता** is remembered; **योगिनः** of the Yogî; **यतंचित्तस्य=यतं चित्तं यस्य तस्य** controlled, mind, whose, of him; **युंजतः** (of the) practising; **योगम्** the yoga; **आत्मनः** of the self.
 </details>

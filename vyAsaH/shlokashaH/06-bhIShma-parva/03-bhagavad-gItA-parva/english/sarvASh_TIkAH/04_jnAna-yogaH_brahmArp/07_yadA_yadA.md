@@ -35,9 +35,41 @@ title = "07 यदा यदा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Whenever, O descendant of Bharata, righteousness declines and unrighteousness prevails, I manifest Myself.
+
+Anticipating a question, 'When do You come into being?' the text says: Whenever etc. Righteousness declines, decreases. Unrighteousness prevails, preponderates.
 </details>
 
 <details><summary>Telang</summary>
 
 Whensoever, O descendant of Bharata! piety languishes, and impiety is in the ascendant, I create myself.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Whenever, O Bharata, loss of piety and the rise of impiety occurreth, on those occasions do I create myself.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Whenever, O descendant of Bharata, there is decline of Dharma, and rise of Adharma, then I body Myself forth.
+
+> *Note:* The Dharma and its opposite Adharma imply all the duties (and their opposites) as ordained for men in different stations by the definite scheme of their life and salvation.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Whenever there is decay of righteousness[^101]O Bhârata, and there is exaltation of unrighteousness[^102]then I Myself come forth ;(7)
+
+[^101]: "+ Dharma."
+
+[^102]: "† Adharma,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Whenever there is decay of righteousness, O Bhârata, and there is exaltation of unrighteousness, then I Myself come forth; (7)
+
+**यदा** when; **यदा** when; **हि** indeed; **धर्मस्य** of duty; **ग्लानिः** decay; **भवति** is; **भारत** O Bhârata; **अभ्युत्थानम्** rising up; **अधर्मस्य** of sin; **तदा** then; **आत्मानम्** myself; **सृजामि** send forth; **अहं** I
+
+1 Mâyâ, the power of thought that produces form, which is transient and therefore unreal compared with the eternal Reality : hence Mâyâ comes to be taken as the power of producing illusion.
 </details>

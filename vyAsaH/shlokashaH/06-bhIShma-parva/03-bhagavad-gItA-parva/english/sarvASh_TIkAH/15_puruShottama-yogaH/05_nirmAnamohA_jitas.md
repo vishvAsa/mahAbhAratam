@@ -35,9 +35,36 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Free from pride and delusion, overcoming the evil of attachment, ever devoted to spiritual pursuits, rid of desires and the dual throng named pleasure and pain, the wise go to that immutable goal.
+
+Describing other means for attaining that goal the text says : Free from etc. From whom pride and delusion, egoism and false identifications have departed; by whom the evil of attachment to sons etc., has been overcome; who are ever devoted to spiritual pursuits, the knowledge of the Self; from whom desires have completely receded; rid of the dual throng named pleasure and pain, freed from the pairs of opposites such as heat and cold designated as pleasure and pain, because they are the cause of them, and therefore being wise, i.e., bereft of ignorance, they go to that immutable goal, the state of Vishnu.
 </details>
 
 <details><summary>Telang</summary>
 
 Those who are free from pride and delusion, who have overcome the evils of attachment, who are constant in (contemplating) the relation of the supreme and individual self, from whom desire has departed, who are free from the pairs (of opposites) called pleasure and pain, go undeluded to that imperishable seat.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Free from pride and delusion, with the evil of attachment conquered, ever dwelling in the Self, with desires completely receded, liberated from the pairs of opposites known as pleasure and pain, the undeluded reach that Goal Eternal.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+New growths upspringing to that happier sky,-  
+Which they who reach shall have no day to die,  
+Nor fade away, nor fall- to Him, I mean,  
+FATHER and FIRST, Who made the mystery
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Without pride and delusion, victorious over the vice of attachment, dwelling constantly in the SELF, desire pacified, liberated from the pairs of opposites known as pleasure and pain, they tread, undeluded, that indestructible path.(5)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Without pride and delusion, victorious over the vice of attachment, dwelling constantly in the SELF, desire pacified, liberated from the pairs of opposites known as pleasure and pain, they tread, undeluded, that indestructible path.(5)
+
+**निर्मानमोहाः = मानः च मोहः च निर्गतौ येभ्यः ते** pride, and, delusion, and, gone, from whom, they; **जितसंगदोषाः = जिताः संगस्य दोषाः यैः ते** conquered, of attachment, the faults, by whom, they; **अध्यात्मनित्याः = अध्यात्मनि नित्याः** in the inner self, permanently established; **विनिवृत्तकामाः = विनिवृत्ताः कामाः येषां ते** departed, desires, whose, they; **द्वंद्वैः** by (from) the pairs **विमुक्ताः** freed; **सुखदुःखसंज्ञैः = सुखं च दुःखं च संज्ञा येषां तैः** pleasure, and, pain, and, name, whose, by (from) them; **गच्छंति** go; **अमूढाः** un-deluded; **पदं** to the goal, **अव्ययं** indestructible; **तत्**that,
 </details>

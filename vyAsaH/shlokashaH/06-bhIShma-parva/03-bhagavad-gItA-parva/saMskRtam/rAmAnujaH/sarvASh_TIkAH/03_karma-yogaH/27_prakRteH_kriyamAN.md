@@ -134,3 +134,10 @@ The meaning is that it is because of this (Ahankara), that one who is ignorant o
 
 All kinds of activities are born of the guṇāsfootnote{Guṇās=qualities of matter, see note 1, p. 79. See also XIII-20 and 29.} of matter. Whoso is deluded with the egoistic notion (ahaṅkāra),footnote{Means pride, or intumescence of selfness, egoism or egotism. Ahaṅkāra, here means the deluded notion that what is not-self (body) is self (ātma).} thinks, ‘I am the doer.’
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“All actions (in Karma-Yoga) are due to the GuNa-s (Sathva, Rajas and Thamo GuNa-s) of Material Nature (PrakRuthi). But those people, deluded by ahankaara (ego due to misidentification of the Soul as the body and the associated arrogance), think that they are the ones doing all the Karma-s.
+
+(Kartha is the person who does all the Karma-s).
+</details>

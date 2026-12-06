@@ -53,6 +53,16 @@ After having thus classified the threefold division of knowledge relating to wor
 <details><summary>Govindacharya</summary>
 
 'But that (Knowledge) is called Tāmasa, which clings to one act as if it were all, without reason, without grasping the reality, and narrow.'
+
+Any one act, such as constitutes the worship of the hordes of Pretas, Bhutās etc., and considering this one act, which by nature carries but small fruit, as if it were all, or as that which would bestow any and every fruit desired.
+
+Without reason (ahetukam) = Blindly thinking that that which is productive of but small result is pregnant with all results.
+
+Without reality (atatvārthavat) = the notion of separateness in substance, quality etc., of ātmā-nature referred to previously (in Stanzas 20, 21).
+
+Narrow (alpam), since it relates to such trivial acts as those of worshipping ghosts etc.
+
+After thus showing the Guṇa-formed threefold character of Knowledge as abiding in one in the capacity of Performer of an act, the Guṇa-formed threefold character of the performed Act itself is now explained:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -243,4 +253,11 @@ compared to saatvika. That was also told as अध्यात्मज्ञा
 अल्पं च, तद् ज्ञानं तामसम् उदाहृतम् ।  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+That Knowledge is said to be Thaamasik, which sticks to one single action as if that act alone is everything (as the whole). That kind of Knowledge is not based on any Scriptural reasoning, not true and is very insignificant.
+
+(Thaamasik acts like the worship of ghosts and evil spirits, will only yield very insignificant results; never permanent; will lead to inferior births in the future and can never be helpful in attaining Salvation, even after a long time, undergoing many births).
 </details>

@@ -74,6 +74,12 @@ Sri Krsna stresses the difficulty of undertaking the type of Karma that is going
 <details><summary>Govindacharya</summary>
 
 'So understanding, did the moksha-seeking ancients do work. Do thou also work, like the ancients, in the ancient way.'
+
+Understanding Me in the way propounded above, did the ancients work (work as if it were all My Worship);—the moksha-aspiring and sinless ancients.
+
+Do thou also—released from all evil by thy knowledge of Me in the way inculcated—work, or observe Karma-Yoga in the old style, as adopted by the ancients, Vivasvān, Manu etc., (read iv-1),—Karma-Yoga, as taught by Me at that time, and such as is going to be expounded further on.
+
+The difficulty of understanding the kind of Karma-(yoga)—which is going to be described—is stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -207,4 +213,9 @@ Krishna cites the अनुष्ठान परंपरा for karmayoga and 
 what HE taught to Vivasvan during the beginning of manvantara and how it was passed on to manu and others etc. is all cited by Lord and so Arjuna should follow their steps and perform karmayoga.
 
 At the same time it is not easy to understand…
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Everyone has to know this (as mentioned earlier) that even in ancient times, all the devotees aspiring for Liberation (from the repeated cycles of Births-&-Deaths) practiced Karma-Yoga. Therefore, you too (Arjuna), do your duty (practice Karma-Yoga) as all your fore-fathers did in the past.
 </details>

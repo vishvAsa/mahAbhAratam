@@ -35,9 +35,41 @@ title = "21 यत्तु प्रत्युपकारार्थम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That gift, however, which is given with a view to receiving in return, or loooking for its fruit, or grudgingly, is said to be Rājasika.
+
+The Rājasika gift is being described: That gift, etc. That gift, however, which is given with a view to receiving in return, with the expectation that the person would in time return the service, or looking for its fruit, i.e., with the object of attaining heaven etc., or grudgingly, with reluctance, is said to be Rājasika.
 </details>
 
 <details><summary>Telang</summary>
 
 But that gift which is given with much difficulty, for a return of services, or even with an expectation of fruit, is said to be passionate.
+</details>
+
+<details><summary>Ganguli</summary>
+
+That, however, which is given reluctantly, for return of services (past or expected), or even with an eye to fruit,--that gift is said to be of the quality of passion.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And what is given with a view to receiving in return, or looking for the fruit, or again reluctantly, that gift is held to be Râjasika.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+The gift selfishly given, where to receive  
+Is hoped again, or when some end is sought,  
+Or where the gift is proffered with a grudge,  
+This is of Rajas, stained with impulse, ill.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That given with a view to receiving in return, or looking for fruit again, or grudgingly, that alms is accounted of passion.(21)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That given with a view to receiving in return, or looking for fruit again, or grudgingly, that alms is accounted of passion. (21)
+
+**यत्** which; **तु** indeed; **प्रत्युपकारार्थे = प्रत्युपकारस्य अर्थं** of return-benefit, for the sake; **फलं** fruit; **उद्दिश्य** having looked for; **वा** or; **पुनः** again; **दीयते** is given; **च** and; **परिक्लिष्टं** painful (grudgingly); **तत्** that; **दानं** gift; **राजसं** râjasic; **स्मृतम्** is remenabered.
 </details>

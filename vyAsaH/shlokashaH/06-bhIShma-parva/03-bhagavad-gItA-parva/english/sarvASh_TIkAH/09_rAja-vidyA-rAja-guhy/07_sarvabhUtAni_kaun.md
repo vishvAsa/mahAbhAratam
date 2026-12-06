@@ -35,9 +35,44 @@ title = "07 सर्वभूतानि कौन्तेय"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 At the end of a cycle all beings, O son of Kunti, attain My Prakriti; at the beginning of the (next) cycle I again send them forth.
+
+Thus it has been stated that the unattached (Lord) is the cause of sustenance through His mysterious power. That He is also the cause of creation and dissolution through that very mysterious power, is being stated: At the end etc. At the end of a cycle, at the time of dissolution, all beings attain My Prakriti, get resolved in My Prakriti consisting of the three Gunas. At the beginning of the (next) cycle, at the time of creation, I again send them forth, create them conspicuously.
 </details>
 
 <details><summary>Telang</summary>
 
 At the expiration of a Kalpa, O son of Kuntî! all entities enter my nature; and at the beginning of a Kalpa, I again bring them forth.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+At the end of a Kalpa, O son of Kunti, all beings go back to My Prakriti: at the beginning of (another) Kalpa, I send them forth again.
+
+> *Note:* Prakriti: The inferior one composed of the three Gunas.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+At closing of each Kalpa, Indian Prince!  
+All things which be back to My Being come:  
+At the beginning of each Kalpa, all  
+Issue new-born from Me.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+All beings, O Kaunteya, enter my lower nature[^198]at the end of a world-age[^199] at the beginning of a world age[^199] again I. emanate them.(7)
+
+[^198]: "* Prakriti. "
+
+[^199]: "Kalpa a period of activity, of manifestation"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+All beings, O Kaunteya, enter My lower nature at the end of a world-age; at the beginning of a worldage again I emanate them.(7)
+
+**सर्वभूतानि** all beings; **कौंतेय** O Kaunteya; **प्रकृतिं** to nature;
+
+**यांति** go; **मामिकाम्** my; **कल्पक्षये = कल्पस्य क्षये** of a kalpa, in the decay; **पुनः** again; **कल्पादौ = कल्पस्य आदौ** of a kalpa, in the beginning; **विसृजामि** emanate; **अहं** I.
 </details>

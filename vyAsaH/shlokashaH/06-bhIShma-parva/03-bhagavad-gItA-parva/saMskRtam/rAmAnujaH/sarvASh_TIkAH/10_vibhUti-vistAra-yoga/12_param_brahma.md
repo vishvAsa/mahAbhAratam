@@ -326,6 +326,52 @@ And you yourself say so in the passage beginning with 'Earth, water, fire, ether
 11½. 'Thou art the Supreme-Great, the Supernal Light, the Superbly Holy (Paramam-Pavitram).'
 
 ‘The Spirit (Purusha), the Constant, the Divine the First Lord, the Birthless, the Omnipresent.’
+
+Thou art He Whom the Śrutis proclaim as Param-brahma, Param-dhāma, and Paramam-Pavitram.
+
+Parambrahma or Supreme-Great is He as stated in:—
+
+'Search for Him from Whom alone are all these beings born; by Whom the born live on; into Whom they enter and merge; He is Brahm'.[^gov_10_12_1]
+
+[^gov_10_12_1]: Tait: Up: iii-1-1. 'Yato vā imāni bhūtani jāyante, yena jātāni jīvanti etc.'
+
+'The Brahma-knower attains the supreme (state)'[^gov_10_12_2]
+
+[^gov_10_12_2]: Tait: Up: ii-1-1. 'Brahma-vid āpnoti param'.
+
+'Is not he, the knower of Param-brahma, who verily becomes Brahm Himself?'[^gov_10_12_3]
+
+[^gov_10_12_3]: Muṇḍ: Up: iii-2-9. 'Sa yo ha vai tat Param-Brahma veda Brah-maiva bhavati.'
+
+Similarly, Param-dhāma[^gov_10_12_4] = Param-jyotiḥ = Supernal Light, as declared in:
+
+[^gov_10_12_4]: Muṇḍ: Up: iii-2-1. 'Sa ve-daitat Paramam-dhāma'.
+
+'Now, (where) above all this, the Supernal Divine Light shines forth'.[^gov_10_12_5]
+
+[^gov_10_12_5]: Chh: Up: iii-13-7. 'Aṭha yad ataḥ Paro Divo Jyotir dīpyate.'
+
+'Reaching the Supreme Light, one resurrects in his own essential nature.'[^gov_10_12_6]
+
+[^gov_10_12_6]: Chh: Up: viii-3-4. Param-Jyotir upasampadya svena rūpeṇaz bhinishpadyate.'
+
+'Him, the Light of lights, the devas etc.'[^gov_10_12_7]
+
+[^gov_10_12_7]: ?: Up: vi-4-6. 'Tam devā—Jyotishām Jyotish'.
+
+Similarly, Paramam-Pavitram, the Superbly Holy or ‘Sanctifier, or He Who purifies the devotee of all his sins, —the sins of the past (Pūrv-āgha), and the sins of the future (Uttarāgha). The Śrutis say:—
+
+‘As water wets not the lotus-leaf, so do evil deeds cling not to him who understands thus.’[^gov_10_12_8]
+
+[^gov_10_12_8]: Chh: Up:° iv-14-3. ‘Yathā pushkara-palāṣa āpo naṣliṣhyanta evam evam vidi pāpam-karma na ṣlishyate.’
+
+‘As the point of a reed (Ishīkā) cast into the fire, is at once burnt, so do indeed the sins of him become consumed.’[^gov_10_12_9]
+
+[^gov_10_12_9]: Chh: Up°: v-24-3. ‘Tad ya-ṭheshīkā-tūlam agnau protam pradū-yet-aivam hazsya sarve pāprānaḥ pradūyante.’
+
+‘Nārāyaṇa is Param-brahma, Nārāyaṇa is the Highest Truth, Nārāyaṇa is the Supreme Light, Nārāyaṇa is the Paramount Ātma.’[^gov_10_12_10]
+
+[^gov_10_12_10]: Tait: Up:° Nārā. 11. ‘Nārā-yaṇa Param-brahma, tatvam Nārāya-ṇaḥ paraḥ, Nārāyaṇa paro-jyotir ātmā Nārāyaṇaḥ paraḥ’.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -2031,4 +2077,11 @@ are also telling me. The slokas भूमिरापोऽनलो etc quoted 
 सर्वशेषित्व, सर्वकारणत्व, सर्वशरीरित्व and others.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna said: “You are the Supreme Brahman (the Supreme Lord Sriman-Narayana, as glorified in all the Vedha-s and the Upanishath-s), the Supreme Light and the Supreme Sanctifier. You are the Eternal, the Divine Person (Creation, Sustenance and Dissolution of all the innumerable Universes is just a sport for You), the Eternal Lord, the Primeval Purusha, the Unborn (never born due to Karma) and the All-Pervading.
+
+(the SRuthi-s declare that the Supreme Lord Sriman-Narayana is the Aadhi-muulam of all these Universes, the Creator, Sustainer and the Destroyer - Thaiththiriiya-Upanishat - Bhrugu-Valli 3-1-1 as: “यतो वा इमानि भूतानि जायन्ते । येन जातानि जीवन्ति । यत् प्रयन्त्य् अभि-संविशन्ति । तद् विजिज्ञासस्व । तद् ब्रह्मेति ।“. Similarly, Thaiththiriiya-Upanishat 2-1-1 says that he who knows the Supreme-Lord Sriman-Narayana, attains that highest Sri-VaikunTam - “ब्रह्म-विद् आप्नोति परम्“. Mundaka-Upanishat 3-2-9 says that one who knows that Supreme Brahman attains that Supreme Brahman– “स यो ह वै तत् परमं ब्रह्म वेद ब्रह्मैव भवति …“. The Supreme Lord is also known as the Supreme Light as given in Chandhogya-Upanishat – 3-13-7 as: “अथ यद् अतः परो दिवो ज्योतिर् दीप्यते …“ and also Chandhogya-Upanishat 8-12-2 that attaining that Supreme Light, he appears with His own Form as: “… परं ज्योतिर् उपसम्पद्य स्वेन रूपेणाभिनिष्पद्यते ॥8-12-2॥“. BRuhadhaaraNayaka-Upanishat 4-4-16 says that all the gods worship the Supreme Lord as light of all lights – “… तद् देवा ज्योतिषां ज्योतिः …”. Chandhogya-Upanishat 4-14-3 says that papa-karmas will not stick to him who knows the Lord, as water drops will not stick to a lotus leaf: “…. यथा पुष्कर-पलाश आपो न श्लिष्यन्त एवम् एवं-विदि पापं कर्म न श्लिष्यत इति …“. Also the same Chandhogya-Upanishat 5-24-3 says that all the sins of a knower of Brahma are burnt up as fire burns the fibres of red-cotton thrown on it – “तद् यथेषीका-तूलम् अग्नौ प्रोतं प्रदूयेतैवꣳ हास्य सर्व-पाप्मानः प्रदूयन्ते य एतद् एवं विद्वान् अग्निहोत्रं जुहोति”).
 </details>

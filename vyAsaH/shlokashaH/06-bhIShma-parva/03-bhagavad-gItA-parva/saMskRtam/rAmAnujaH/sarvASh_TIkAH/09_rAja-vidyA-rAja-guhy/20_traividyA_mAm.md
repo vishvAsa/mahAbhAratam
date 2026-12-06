@@ -795,3 +795,10 @@ enjoyments there. The word गतागति shows it is like a flood and innum
 
 causes cannot be even expressed.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those who are well-versed in the three Vedha-s (Ruk, Yajur and Saama) get purified by drinking the Soma Juice (by doing the Yajna-s) and worship Me to reach the Heavens (Swarga-Loka). Reaching the Heavens, the place of the Chief of the gods (Indhra), they will enjoy all the celestial pleasures of gods until all the puNya-phalam of their meritorious deeds is exhausted.
+
+(the first half of the 3 Vedha-s – Ruk, Yajur and Saama, deals with the Karma-Kaanda, for desire-motivated worship, that can, at the most get us Swarga-loka to enjoy all the celestial pleasures, which are limited to the extent of our PuNya-Karma-s - positive actions. But, Vedhaantha – Upanishath-s, the second half of the Vedha-s, deals with how to attain Salvation that is Eternal, through Pure Bhakthi Yoga or SaraNaagathi).
+</details>

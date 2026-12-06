@@ -15,4 +15,18 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 <details><summary>Subba Rau</summary>
 
 He who wants nothing, is pure, capable, indifferent, untroubled, renouncing every undertaking becomes My devotee,—he is beloved of Me.
+
+V. Who wants nothing:—Except the grace of the Almighty God. Pure: in and out. Capable (Daksha): able to discharge the godly duties well. Indifferent: overlooking good or evil that another may do. Untroubled: without feeling any pain at the malignity of others. Renouncing every undertaking: (1) renouncing every undertaking which may not please the Almighty Lord Vishnu; (2) renouncing Abhimana or his own agentship in every undertaking; (3) renouncing the fruit of every undertaking; (4) offering every undertaking for the acceptance of the Lord. (16.)
+
+A. In the previous stanzas the use of the participial adjectives might be mistaken as referring to the Bhaktas in the past only. So Sri Krishna explains the same more plainly in the following.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+उदासीनो गतव्यथ इत्यत्र उदासीनः विषयेष्वासक्तिरहितः ।
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु–** अपि च अनपेक्षः काम्यकर्मफलाभि-लाषरहितः शुचिर् बाह्याभ्यन्तरशुद्धिमान्, उदासीनः कर्तव्य उपकारे अपकारे वा उपेक्षाबुद्धिमान््, गतव्यथः परकृतापकारैरनवाप्तमनःपीडः, सर्वारम्भपरित्यागी सर्वेषां कर्मणाम् आरम्भं परित्यक्तुं शीलमस्यास्तीति तथा ॥ १६ ॥
 </details>

@@ -60,7 +60,25 @@ Of women (i.e., of goddesses who are the powers of the Lord) I am prosperity (Sr
 
 <details><summary>Govindacharya</summary>
 
-'And the all-capturing Death, I am; and the Origin of all to come; of feminine (virtues) I am fame,footnote{In Saṁskṛit, all these terms are of feminine gender.} prosperityfootnote{In Saṁskṛit, all these terms are of feminine gender.} and speech,footnote{In Saṁskṛit, all these terms are of feminine gender.} memoryfootnote{In Saṁskṛit, all these terms are of feminine gender.} and intellect,footnote{In Saṁskṛit, all these terms are of feminine gender.} couragefootnote{In Saṁskṛit, all these terms are of feminine gender.} and forbearance.footnote{In Saṁskṛit, all these terms are of feminine gender.}
+'And the all-capturing Death, I am; and the Origin of all to come; of feminine (virtues) I am fame,[^gov_v_10_34_1] prosperity[^gov_v_10_34_2] and speech,[^gov_v_10_34_3] memory[^gov_v_10_34_4] and intellect,[^gov_v_10_34_5] courage[^gov_v_10_34_6] and forbearance.[^gov_v_10_34_7]
+
+[^gov_v_10_34_1]: In Saṁskṛit, all these terms are of feminine gender.
+
+[^gov_v_10_34_2]: In Saṁskṛit, all these terms are of feminine gender.
+
+[^gov_v_10_34_3]: In Saṁskṛit, all these terms are of feminine gender.
+
+[^gov_v_10_34_4]: In Saṁskṛit, all these terms are of feminine gender.
+
+[^gov_v_10_34_5]: In Saṁskṛit, all these terms are of feminine gender.
+
+[^gov_v_10_34_6]: In Saṁskṛit, all these terms are of feminine gender.
+
+[^gov_v_10_34_7]: In Saṁskṛit, all these terms are of feminine gender.
+
+I am Death, the great Depriver of all life. And I am the act known as Birth of all that is going to be born. Of what is feminine (or known as feminine perfections, or the female Deities presiding over these qualities), I am Prosperity (Śrī), also Fame (Kīrti), also Speech (Vāk), also Memory (Smṛiti), also Intellect (Medhā), also courage (Dhṛitiḥ), also forbearance (Kshamā).[^gov_10_34_1]
+
+[^gov_10_34_1]: In Saṁskṛit, all these terms are of feminine gender.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -157,4 +175,13 @@ And the word नारीणाम् is not about those of feminine gender as i
 as among women. So it indicateस् specific persons in that class. Though sloka has कीर्ति: श्री:,  
 according to अर्थक्रम which is more important, श्री: who is महालक्ष्मि and superior among all women  
 is taken first in Bhashya. Others are all told to be भगवदसाधारण शक्तिस्वरूपिणिs.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I am also the Death that snatches away everyone’s life and I am the origin of all that will be created. Among women (goddesses who are the extraordinary and exceptional power-potencies of the Supreme Lord Sriman-Narayana), I am Fame - Kirthi, Prosperity - Sri (Sri-Mahaa-Lakshmi), Speech - Vaak (Saraswathi), Memory - SmRuthi, Intelligence - MeDhaa, Endurance - Dhruthi and Forgiveness - Kshamaa.
+
+(Sri-Mahaa-Lakshmi and Sri Sarasvathi are Sri-Krishna’s female Amsa-s)
+
+(We are all scared of Death, as it brings everything to an end. But, Surprisingly, the so called death- MRuthyu, lives eternally in the world of the god of death – Yama-loka. As stated in the PuraaNa-s, it is Rudhra who brings all the worlds to an end, and Yama, the god-of-death, takes away the Soul from the body with Yama-Paasa – the rope, used to pull the Soul).
 </details>

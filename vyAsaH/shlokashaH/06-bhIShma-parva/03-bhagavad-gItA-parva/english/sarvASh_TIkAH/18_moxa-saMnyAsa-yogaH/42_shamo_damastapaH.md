@@ -35,9 +35,28 @@ title = "42 शमो दमस्तपः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Serenity, self-control, austerity, purity, forbearance, and also uprightness, knowledge, realization and faith, are the duties of a Brāhmana born of his nature.
+
+Of these, the natural duties of a Brāhmana are being stated: Serenity etc. Serenity, control of the mind; self-control, control of the external senses; austerity of the body etc., mentioned earlier; purity—external and internal; forbearance, forgiveness; uprightness, straightforwardness; knowledge, scriptural; realization, direct intuition; faith, the conviction that there exists a next world—these, the control of the mind etc., are the duties of a Brāhmana born of his nature.
 </details>
 
 <details><summary>Telang</summary>
 
 Tranquillity, restraint of the senses, penance, purity, forgiveness, straightforwardness, also knowledge, experience, and belief (in a future world), this is the natural duty of Brâhmanas.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The control of the mind and the senses, austerity, purity, forbearance, and also uprightness, knowledge, realisation, belief in a hereafter,—these are the duties of the Brâhmanas, born of (their own) nature.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Serenity, self-restraint, austerity, purity, forgiveness and also uprightness, wisdom, knowledge, belief in God, are the Brâhmana duty[^178], born of his own nature.(42)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Serenity, self-restraint, austerity, purity, forgiveness and also uprightness, wisdom, knowledge, belief in God, are the Brahmaṇa duty, born of his own nature. (42)
+
+** शमः** calm; **दमः** self-control; **तपः** austerity; **शैाचं** purity; **क्षांतिः** forgiveness; **आर्जवम्** rectitude; **एव** even; **च** and; **ज्ञानं** wisdom; **विज्ञानं** knowledge; **आस्तिक्यं** belief; **ब्रह्मकर्म = ब्रह्मणः कर्म** of the Brahmaṇa, the action.
 </details>

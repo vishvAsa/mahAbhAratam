@@ -207,6 +207,15 @@ But, if one who is not a knower of the self does not perform prescribed action, 
 <details><summary>Mahadeva Sastri</summary>
 
 None, verily, even for an instant, ever remains doing no action; for every one is driven helpless to action by the energies born of Nature.
+
+For what reason, then, does a person not attain perfection, i.e., freedom from activity, by mere renunciation unaccompanied with knowledge?—The reason thus asked for is given as follows:
+
+The energies (guṇas) are three, Sattva, Rajas and Tamas.[^ms_3_5_1] 'Every one' means every living being that is ignorant, (ajña), who knows not (the Self) ; for, it is said (of a wise man [^ms_3_5_2] that he is one) "who is unshaken by the energies" (xiv. 23.)
+
+[^ms_3_5_1]: For a description of these, vide Discourse xiv.
+[^ms_3_5_2]: He who knows the Self is immovable by the guṇas, and is therefore said to have crossed over them. The man who knows not the Self and who has not completely controlled the body and the senses—he alone is driven to action by the guṇas.—(A.)
+
+Since the Sânkhyas have been distinguished from the Yogins (iii. 3), the Karma-yoga, devotion to action, is indeed meant for the ignorant only, not for the wise. As for the wise who are unshaken by the guṇas, and who in themselves are devoid of any change whatever, the Karma-yoga is out of place. And this was explained at length in our comments on ii. 21.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -229,4 +238,15 @@ None, verily, even for an instant, ever remains doing no action; for every one i
 भूरितरायास-साध्य-कर्म-करणापेक्षया  
 ज्ञवद् अज्ञस्यापि कर्म-सामान्याकरण-लक्षणस्  
 तूष्णींभाव एव वरम् इति तत्राह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+जातु कस्यांचिदवस्थायामपि क्षणमपि कालम् । अत्यन्तसंयोगे द्वितीया । कश्चिदपि अकर्मकृत् कर्माण्यकुर्वाणो न तिष्ठति । हिः प्रसिद्धो । प्रसिद्धं होतत्सर्वदापि प्राणिनः कर्मकृत्त्वम्, सुषुप्तावपि निःश्वासोच्छ्वासकर्मकृत्त्वात् ऽसुषुप्तो भूर्भूरित्येव श्रुतिऽ इति श्रुतेरित्यभिप्रायः । ननु ऽनाहं किमपि कर्म कुर्याम्ऽ इत्यभिसंधाय काष्ठवत्तिष्ठन्कर्मकृत्स्यादित्यत आह— कार्यत इति । हि यस्मात् सर्वोऽपि जन्तुः अवशः अस्वतन्त्र एव सन् प्रकृतिजैः प्रकृतितोऽभिव्यक्तैः गुणैः सत्त्वरजस्तमोभिः समुद्तरङ्गवनिरन्तरमुपर्युपरि प्रवर्धमानैः स्वस्वोचितं कर्म प्रति कार्यते प्रवर्त्यते । अतः कर्मणां स्वरूपेण त्यागस्याशक्यत्वान्न तद्रूपः संन्यासः संभवतीत्यर्थः ।  
+कर्मेन्द्रियाणि वाक्पाण्यादीनि संयम्य निगृह्य इन्द्रियार्थान्रूपरसादीन् मनसा यः स्मरन्नास्ते । तत्र हेतुः— विमूढात्मा रागादिदूषितान्तःकरणः । स मिथ्याचारः अश्रद्धाचारः, पापिष्ठ इति यावत् । उच्यते, ऽत्वंपदार्थविवेकाय संन्यासः सर्वकर्मणाम् । भुत्येव विहितो यस्मात्त्यागी पतितो भवेत्ऽ इत्यादिस्मृतिभिरिति शेषः ॥ अतश्चित्तशुद्ध्यभावे केवलकर्मेन्द्रियनिग्रहमात्रस्यानर्थकत्वान्न तद्रूपः संन्यासः इति भावः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+नहीति । कश्चिदपि ज्ञानी वा अज्ञो वा जातु कस्यां चित् अवस्थायां क्षणमपि क्षणमात्रमपि अकर्मकृत् सन् कर्माणि करोतीति कर्मकृत् न कर्मकृत् अकर्मकृत् कर्माणि अकुर्वाणः सन् न तिष्ठति । हि यस्मात् सर्वः चित्तशुद्धिरहितः सर्वजनः अवशः सन् अस्वतंत्रः सन् प्रकृतिजैः प्रकृत्याः जाताः कृतिप्रजाः तैः स्वभावप्रभवैः रागद्वेषादिभिः गुणैः सत्त्वरजस्तमोभिः कर्म लौकिकं वा वैदिकं कार्यते कर्मणि प्रवर्त्त्यते ।
 </details>

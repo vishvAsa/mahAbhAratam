@@ -35,9 +35,41 @@ title = "09 यज्ञार्थात्कर्मणोऽन्यत�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 This world is bound by action other than that done for sacrifice: (therefore) perform actions for the sake of that, O son of Kunti (Arjuna), free from attachment.
+
+The Sānkhyas say: As all action leads to bondage, it should not be performed. Refuting this it is being stated: This world etc. Sacrifice here means Vishnu (the Lord) for the Scripture says, "Sacrifice indeed is Vishnu" (Taitt. Sam. 1. 7. 44). By action other than that done for worshipping Him, except this one (kind of work), this world is bound; but not by action done for worshipping Him. Therefore perform action properly, for the sake of that, for pleasing Vishnu, free from attachment, desire.
 </details>
 
 <details><summary>Telang</summary>
 
 This world is fettered by all action other than action for the purpose of the sacrifice. Therefore, O son of Kuntî! do you, casting off attachment, perform action for that purpose.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(3.9–10)*
+
+This world is fettered by all work other than that which is (performed) for Sacrifice. (Therefore), O son of Kunti, perform work for the sake of that, freed from attachment. In olden times, the Lord of Creation, creating men and sacrifice together, said,--flourish by means of this (Sacrifice).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The world is bound by actions other than those performed for the sake of Yajna; do thou therefore, O son of Kunti, perform action for Yajna alone, devoid of attachment.
+
+> *Note:* Yajna: means a religious rite, sacrifice, worship: Or an action done with a good or spiritual motive. It also means the Deity. The Taittiriya-Samhitâ (I. 7. 4.) says, "Yajna is Vishnu Himself."
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The world is bound by action, unless performed for the sake of sacrifice; for that sake, free from attachment, O son of Kuntî, perform thou action.(9)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The world is bound by action, unless performed for the sake of sacrifice; for that sake, free from attachment, O son of Kuntî, perform thou action. (9)
+
+**यज्ञार्थात् = यज्ञस्य अर्थात्** of sacrifice, ( from ) for the sake of ;
+
+**कर्मणः** from (than) action; **अन्यत्र** otherwise; **लोकः** the world; **अयं** this; **कर्मबंधनः = कर्म बंधनं यस्य सः** action, bond, whose, it; **तदर्थं** = **तस्य अर्थं** of that, for the sake; **कर्म** action; **कौंतेय** O Kaunteya; **मुक्तसंगः = मुक्तः संगो येन** **सः** abandoned, attachment, by whom, he; **समाचर** perform.
+
+1 Karma-Yoga is the conseeration of physical energy on the Divine Altar, *i. e.,* the using of one's organs of action simply in service, in obedience to Law and Duty.
 </details>

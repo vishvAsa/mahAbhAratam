@@ -82,7 +82,11 @@ Inasmuch as You are the father of all, the most worthy of reverence, teacher and
 
 <details><summary>Govindacharya</summary>
 
-'O matchless Glory! Father art Thou of the world,—mobile and immobile; its Adorable art Thou; and Teacher Venerable; none is there equal to Thee, nor superior, in all the three worlds.'footnote{Cp. Bh: Gī IX-17, and Śvet: Up: 'Na tat-samaśch-ābhyadhikaścha dṛiśyate,'}
+'O matchless Glory! Father art Thou of the world,—mobile and immobile; its Adorable art Thou; and Teacher Venerable; none is there equal to Thee, nor superior, in all the three worlds.'[^gov_v_11_43_1]
+
+[^gov_v_11_43_1]: Cp. Bh: Gī IX-17, and Śvet: Up: 'Na tat-samaśch-ābhyadhikaścha dṛiśyate,'
+
+O Incomparable Glory! Of all this world of moving and stable things, Thou art Father; also art Thou its Preceptor; hence its Adorable Worshipful. None is equal to Thee in point of any virtue such as mercy etc. How could there be any one, in all the three worlds, above Thee!.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -358,4 +362,11 @@ of equality in respect of other qualities such as जगत्कारणत्
 सौलभ्य, सौशील्य, आर्जव and so on. By this all other views propounding equality or some one being  
 
 superior or some one other than the trinity is Brahman and so on are all set aside. Page 71 of 89
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Supreme-Lord of matchless greatness! (Bhagavaan Sri-Krishna) You are the father of all these worlds and also of all the moving and the non-moving beings. You are their teacher and the worthiest of their worship. When there is none even equal to You, how can there be someone who is superior to You, in any and all the three Worlds.
+
+(You alone are Your Equal and No One Else can ever be Your Equal, based on the Sruthi vaakya-s – “ekohavai NaaraayaNa aasiith, na Brahma na iiSaana: ….” .The three worlds referred to, are known as Kruthakam – created, the Bhuu-Loka, Bhuvar-Loka and Suvar-Loka also called Swarga-Loka. They will get destroyed at the end of the day of Brahma - the 12 hours of the day-time of Brahma, equal to 4,320,000,000 years on Earth and these three worlds are created again – Kruthakam - created, at the beginning of the next day of Brahma - after another 12 hours of night time of Brahma, equal to our 4,320,000,000 years on Earth. Whereas, the other three worlds, known as Akruthakam – not-created - the Jana-Loka, the Thapo-Loka, and the Sathya-Loka (Brahma-Loka) do NOT get destroyed, akruthakam - not-created, at the daily Pralayam (at the end of the daytime) of Brahma, and the inhabitants of these three Lokaas continue to be as before. The Mahar-Loka, called Kruthaka-Akruthakam, situated in between these two sets of worlds, also continues to exist during the daily-Pralaya at the end of the day of Brahma, BUT there will be no occupants during that time of Daily PralaYa. They will move upwards, to the next Loka-s during that daily PraLayam of four-faced Brahma).
 </details>

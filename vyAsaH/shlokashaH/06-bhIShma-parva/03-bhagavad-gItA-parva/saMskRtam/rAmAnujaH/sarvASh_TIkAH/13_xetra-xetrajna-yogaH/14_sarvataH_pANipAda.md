@@ -90,5 +90,70 @@ It exists encompassing all things, whatever aggregate of things that exist in th
 
 <details><summary>Govindacharya</summary>
 
-'Shining with all the sense-faculties, without all the senses; unaffected, assuming all; guṇa-less, guṇa-tasting.'
+'That will I declare which is to be known, knowing which one tastes immortality; (that which is) the beginningless; having Me for the Highest; the brahma; called neither 'ens' nor 'nonens.'
+
+That which is to be known: is that which is to be gained, viz: the nature of pratyag-ātma (soul),—to be known by means of the virtues: Reverence etc., (vide supra).
+
+Immortality: is the immortal soul itself, exempt from the material necessities of birth, decrepitude, death etc,
+
+Anādi = That which has no beginning; for to pratyag-ātma (soul) there is no birth; hence it has no end; for says the Śruti: 'The intelligent soul (vipaśchit) is neither born nor dieth'[^gov_13_13_1]
+
+[^gov_13_13_1]: Kaṭh: Up°: II-18. 'Najāyate mriyate vā vipaschit;
+
+Mat-param = That (soul) to which I am the High (para), as declared in the Stanza: 'But know My other Nature, superior, the jīva' (Gī: XII-5), by which, teaching that soul-nature is in essence that which is body to, and which depends on, the Blessed Lord.
+
+Similarly do Śrutis declare, as for example:
+
+'Who seated in the soul; in the interior of the soul; Whom the soul knows not; to Whom the soul is body; Who rules in the inside of the soul'[^gov_13_13_2], etc. And also, 'He is the Cause, and the Lord of the lord of the senses; to Him there is no progenitor or lord;'[^gov_13_13_3] . . . . . (He is) the Lord of matter (pradhāna) and soul (Kshetrajña), and the Master of qualities.'[^gov_13_13_4]
+
+[^gov_13_13_2]: Bri: Up°: V-7-22: 'Ya ātmano2ntaro &c.'
+
+[^gov_13_13_3]: Śvet: Up°: VI-9: 'Sakāraṇam karaṇādhipādhipo nacpāsya kaschijjanit nachādhipaḥ.'
+
+[^gov_13_13_4]: Śvet: Up°: VI-16: 'Pradhāna kshetrajña pathiṛ guṇeṣaḥ.'
+
+Brahma = That which is great, because soul is an entity separate from body, and is that which cannot be parted or divided off by body etc. (Brahma = indivisible, bipartite). So brahma = the Category of Kshetrajña = soul;
+
+Śruti also declares:—'He can become infinite.'[^gov_13_13_5] Soul's limitation by body is due to Karma; but limitlessness or infinity would be its attribute when liberated. In Gītā also the term brahma is applied to designate soul as in: 'He, transcending these guṇas, is fitted to be brahma' (Gī: XIV-26); 'I am brahma's Prop,—the immortal, imperishable (brahma)' (Gī: XIV-27). 'Brahma, purified, grieves not, craves not; same to all beings, he acquires the highest love for Me'. (Gī: XVIII-54)
+
+[^gov_13_13_5]: Śvet: Up°: V-9. 'Ṣachānanthyāya kalpate.'
+
+It is called neither sat = ens, nor asat = non-ens, because it is that which never undergoes the states known as causes and effects. The term 'Ens' comes to be applied to it when it (soul) assumes names and forms such as deva etc; and when no such names and forms are donned, the name 'Non-ens' comes to be applied to it. (Hence, essentially) it is neither 'ens' nor 'non-ens.' Declare also the Śrutis thus:—
+
+'Asat (non-being) was in the beginning, from it was sat (being) born.'[^gov_13_13_6]
+
+[^gov_13_13_6]: Cp: (Tait: II-7-9, also Rig-Veda (VIII-7-17).
+
+'This verily was unfashioned, which was (then) fashioned out into names and forms;'[^gov_13_13_7] and so on, showing that the occurrence of states—as cause and as effect—to soul is due to the enshroudment brought on by ignorance (avidyā); and is not inherent to the nature of the soul itself. Hence soul-nature is undefinable by such terms as sat and asat.
+
+[^gov_13_13_7]: Bṛi: Up°: 1-4-7: 'Taddhedam etc.'
+
+It may be said that the Śruti: ‘Asat was in the beginning, etc’ refers to the causal state in which Parabrahm (God) is; to which it is replied that the causal state of Parabrahm is the state of Parabrahm having the principles, chit and achit (soul and matter) as the body. Hence in the causal state, the body also, viz: kshetra and kshetrajña (matter and soul) are fit to be designated as asat; but a causal state to kshetrajña (soul) is accounted for by karma, the pure soul-nature itself being one which can neither be called ‘ens’ (sat) nor ‘non-ens’ (asat).[^gov_13_13_8]
+
+[^gov_13_13_8]: Vide: Bh: Gi: IV-34.
+
+Everywhere hands and feet, that=The pure soul-nature is capable of doing everywhere what hands and feet do (in the embodied state). Similarly, it is capable of performing the functions of seeing,-hearing etc (without the physical organs).
+
+That Para-brahm,—albeit possessing no hands, feet etc., is yet capable of performing the functions of such members,—is declared by such Śruti passages as:
+
+‘Handless, footless, He fast moves and grasps; eyeless, He sees; earless, He hears etc.’[^gov_13_14_1]
+
+[^gov_13_14_1]: Śvet: Up⁰: III-19, ‘Apāṇi-pādo javano grihīta etc.,’ Vide also Tait: Nārā: I-12.
+
+That pratyagātma (soul) also, in its pure nature, and as co-essential with Para-brahm, has this capacity of performing functions without organs, is a clear conclusion from the Śruti, when it declares:
+
+'Then the wise (soul), casting off merit and demerit, and become purified, attains transcendent equality (with Brahm)'.[^gov_13_14_2]
+
+[^gov_13_14_2]: Muṇḍ: Up° III-1-3. 'Tathā vidvā puṇya-pāpe vidhūya nirañjanaḥparamam sāmyam upaiti.'
+
+Also in the Gītā, itself the Stanza further occurs: 'Embracing this knowledge, whoso attain to My standard of righteousness' etc. (Gī: XIV-2).
+
+And that (or this kshetrajña), abides in the world encompassing all: means that soul pervades all things in the world without exception; for pure soul-nature has no limitations of space etc., and therefore it is all-pervasive.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That Pure Self can do all the actions, with hands and feet everywhere, also with eyes, heads and mouths everywhere, with ears on all sides, and exists encompassing all things in the Universe.
+
+(This concept of the Supreme Brahman is from SwethaaSwathaara-Upanishat 3-19: … अपाणि-पादो जवनो ग्रहीता पश्यत्य् अचक्षुः स शृणोत्य् अकर्णः । स वेत्ति वेद्यं न च तस्यास्ति वेत्ता तम् आहुर् अग्र्यं पुरुषं महान्तम् ॥१९॥.. And the Mundaka-Upanishat 3-1-3 also tells us the nature of the Self and the Para-Brahman as: … यदा पश्यः पश्यते रुक्म-वर्णं कर्तारम् ईशं पुरुषं ब्रह्म-योनिम् । तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति ॥....)
 </details>

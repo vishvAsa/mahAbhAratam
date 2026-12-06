@@ -35,9 +35,38 @@ title = "14 अहं वैश्वानरो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Residing in the bodies of beings as the digestive fire (Vaishvānara), and united with Prāna and Apāna (breaths), I digest the four kinds of food.
+
+Further: Residing etc. Becoming the digestive fire and entering the bodies of beings, I with the outgoing (Prāna) and incoming breaths (Apāna), which excite this fire, digest the four kinds of food, eaten by beings, viz., what is chewed, mulled, licked and sucked. Of these, the first is that which is eaten by cutting into pieces with the teeth; for instance, a cake; the next is that which is only swallowed after mulling with the tongue; for instance, porridge; the third is that which is only taken by placing on the tongue so as to enjoy its taste; for example, molasses; and the last is that which is pressed between the teeth etc., and only the juice of it is taken, rejecting the rest; for instance, sugar-cane. This is the difference among these.
 </details>
 
 <details><summary>Telang</summary>
 
 I becoming the fire, and dwelling in the bodies of (all) creatures, and united with the upward and downward life-breaths, cause digestion of the fourfold food.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Abiding in the body of living beings as (the fire) Vaishvânara, I, associated with Prâna and Apâna, digest the fourfold food.
+
+> *Note:* See IV. 29.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I, having become the Fire of Life[^304],take possession of the bodies of breathing things, and united with the life-breaths[^305], I digest the four kinds of food.(14)
+
+[^304]: " + Vaisvânara,"
+
+[^305]: "Prâna and Apâna."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+I, having become the Fire of Life, take possession of the bodies of breathing things, and united with the life-breaths I digest the four kinds of food.(14)
+
+**अहं I; वैश्वानरः** Vaishvânara; **भूत्वा** having become; **प्राणिनां** of living beings **देहम्** the body; **आश्रितः** sheltered in; **प्राणापानसमायुक्तः = प्राणेन व अपानेन व समायुक्तः** with the in-breath, and, with the out-breath, and, united **पचामि** (I) cook; **अन्नं** food; **चतुर्विधम्** fourfold.
+
+**\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
+
+1 “Having become the watery moon” is the accepted translation
 </details>

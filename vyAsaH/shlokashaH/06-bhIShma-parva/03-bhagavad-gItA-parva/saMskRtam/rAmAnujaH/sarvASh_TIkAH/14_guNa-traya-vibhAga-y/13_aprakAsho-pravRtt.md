@@ -57,6 +57,16 @@ title = "13 अप्रकाशोऽप्रवृत्तिश्च"
 <details><summary>Govindacharya</summary>
 
 'When Tamas, Kuru's Son! is regnant, then are bred obscurity, inertness, listlessness and error.
+
+Aprakāṣa = absence of illumination or intelligence = obscurity = stupidity.
+
+Apravṛitti = Inertness = sluggishness = disinclination to work.
+
+Pramāda=listlessness=attention diverted to the committal of misdeeds.
+
+Moha=error, perverseness, hallucination or illusion=the disposition of the intellect to take distorted view of, or to misinterpret, things.
+
+These arise when Tamas is uppermost. That is when stupidity etc., are seen to be rife, the inference therefrom is that Tamas is in the ascendant.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -199,4 +209,11 @@ Here अप्रकाश and अप्रवृत्ति are सामा�
 to laziness or sleepiness etc. Though aware that unwanted fruits will come, not being careful
 
 about it while अप्रकाश is not knowing itself.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (born in the Kuru-VamSa – Kuru-Nandhana) When Knowledge is not shining, resulting in non-illumination, inactivity, negligence and delusion are manifested, know that Thamas is prevailing by dominating over the other two GuNa-s – Sathva and Rajas.
+
+(Non-illumination means the absence of Knowledge of the Self and the Super-Self, due to a person’s spending most of the time in sleep. Inactivity is laziness. Negligence is not being attentive and thereby prohibited works are done. Delusion results from wrong kind of Knowledge, thinking wrong as right and right as wrong, as was the case with HiraNya-KaSipu and Raavana etc.., ).
 </details>

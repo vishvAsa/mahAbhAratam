@@ -35,9 +35,49 @@ title = "25 दंष्ट्राकरालानि च"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Seeing verily Your mouths fearful with teeth, and blazing like the fire of dissolution, I know not the cardinal points, nor do I find pleasure; O Lord of the gods, O abode of the universe, be merciful.
+
+Further: Seeing etc. O Lord of the gods, seeing Your mouths, I, overcome with fear, know not the cardinal points, nor do I find pleasure, happiness. O abode of the universe, be merciful (propitious).
+
+What kind of mouths? Fearful with teeth and blazing like the fire of dissolution[^sr1].
+
+[^sr1]: That consumes the universe at the end of a cycle.
 </details>
 
 <details><summary>Telang</summary>
 
 And seeing your mouths terrible by the jaws, and resembling the fire of destruction, I cannot recognise the (various) directions, I feel no comfort. Be gracious, O lord of gods! who pervadest the universe.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Be gracious, O God of gods, O thou that art the refuge of the Universe.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Having seen Thy mouths, fearful with tusks, (blazing) like Pralaya-fires, I know not the four quarters, nor do I find peace; have mercy, O Lord of the Devas, O Abode of the universe.
+
+> *Note:* Pralaya-fires: The fires which consume the worlds at the time of the final dissolution (Pralaya) of the universe
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Fierce as those flames which shall  
+Consume, at close of all,  
+Earth, Heaven! Ah me! I see no Earth and Heaven!  
+Thee, Lord of Lords! I see,  
+Thee only- only Thee!  
+Now let Thy mercy unto me be given,
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Like Time's destroying flames I see Thy teeth, Upstanding, spread within expanded jaws; Nought know I anywhere, no shelter find; Mercy, O God ! re of all the worlds ! (25)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Like Time's destroying flames I see Thy teeth, Upstanding, spread within expanded jaws; Nought know I anywhere, no shelter find, Mercy, O God! refuge of all the worlds! (25)
+
+**दंष्ट्राकरालानि = दंष्ट्राभिः करालानि** with teeth, terrible; **च** and; **ते** thy; **मुखानि** mouths; **दृष्ट्वा** having seen; **एव** even; **कालानलसंनिभानि = कालस्य अनलस्य च संनिभानि** of time, of the fire, and, resembling; **दिशः** quarters; **न** not; **जाने** know; **न** not; **लभे** obtain; **च** and; **शर्म** protection; **प्रसीद** be pleased; **देवेश = देवानां ईश** of the Gods, O Lord, **जगन्निवास = जगतः निवास** of the world, O dwelling.
 </details>

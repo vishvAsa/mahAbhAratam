@@ -186,6 +186,10 @@ Being based on rajas and tamas, those that are the dualistic philosophies are in
 <details><summary>Mahadeva Sastri</summary>
 
 That by which a man sees the one Indestructible Reality in all beings, inseparate in the separated,—that knowledge know thou as Sâttvic.
+
+Here follows the threefold character of knowledge :
+
+Reality (Bháva) : the one Self. Indestructible : which cannot be exhausted either in itself or in its properties ; Kútastha or immutable. All beings : from Avyakta, or the unmanifested matter, down to the sthâvara or unmoving objects. That Reality, the Self, is not different in different bodies ; like the âkâsa, the Self admits of no division. Know thou this direct and right perception of the non-dual Self as Sâttvic.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -216,4 +220,14 @@ That by which a man sees the one Indestructible Reality in all beings, inseparat
 प्रत्यग्-अभिन्न-ब्रह्म-तत्त्वं येन ज्ञानेनेक्षते पश्यति  
 तत्तु परमाद्वैत-प्रत्यग्-अभिन्न-ब्रह्म-ज्ञानं सात्त्विकम् इति विद्धि जानी-हीत्यर्थः ।  
 सात्त्विक-ज्ञानम् उक्त्वा राजसज्ञानमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तत्रादौ ज्ञानत्रैविध्यं वदन् सन् प्रथमं सात्त्विकज्ञानं आह । सर्वभूतेष्विति । हे पार्थ! पुरुषः इति शेषः । येन ज्ञानेन सर्वभूतेषु ब्रह्मादिस्थावरांतेषु भावं सद्रूपं ईक्षते पश्यति त्वं तत् प्रसिद्धं ज्ञानं सात्त्विकं सत्त्वस्य सत्त्वगुणस्य इदं सात्त्विकं विद्धि जानीहि । कथंभूतं भावम् । एकं जात्यादिसंबंधरहितम् । पुनः कथंभूतम् । अव्ययं न विद्यते व्ययो नाशः यस्य सः अव्ययः तं अव्ययं विकाररहितम् । पुनः कथंभूतम् । अविभक्तं विभक्तः भिन्नः न भवतीति अविभक्तः तं अविभक्तं अनुस्यूतम् । कथंभूतेषु सर्वभूतेषु । विभक्तेषु विभागेन वर्त्तमानेषु ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+अव्यक्तादिस्थावरान्तेषु येन ज्ञानेनैकं भावम्- भावशब्दो वस्तुवाची, एकमात्मनस्तत्त्वमित्यर्थः- ईक्षते पश्यति । येन ज्ञानेन । कथम्भूतं भावं ? अविभक्तमभिन्नं ब्रह्मादिस्थावरान्तेषु भूतेषु देहभेदेषु व्योमवन्निरन्तरं साधुज्ञानं विद्धि । सात्त्विकं सत्त्वनिर्वृत्तम् ।
 </details>

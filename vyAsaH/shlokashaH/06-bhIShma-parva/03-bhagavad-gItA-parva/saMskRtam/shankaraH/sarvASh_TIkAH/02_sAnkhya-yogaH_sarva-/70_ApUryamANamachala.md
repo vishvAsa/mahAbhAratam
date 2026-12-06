@@ -176,6 +176,18 @@ Since this is so, therefore.
 <details><summary>Mahadeva Sastri</summary>
 
 He attains peace, into whom all desires enter as waters enter the ocean, which, filled from all sides, remains unaltered; but not he who desires objects.
+
+Wherefore works are enjoined on the ignorant, not on the wise. Wisdom (Vidyâ) arising, nescience (Avidyâ) disappears as does the darkness of the night at sunrise. Before the dawn of wisdom, nescience presents itself in various forms—as actions, means and results,—is regarded as authoritative, and becomes the source of all action. When it is regarded as of no authority, it cannot induce action. A man engages in action regarding it as his duty—regarding that action is enjoined by such an authority as the Veda,—but not looking upon all this duality as mere illusion, as though it were night. When he has learnt to look upon all this dual world as a mere illusion, as though it were night, when he has realised the Self, his duty consists not in the performance of action, but in the renunciation of all action. Our Lord will accordingly show (v. 17 et seq.) that such a man's duty consists in devotion to wisdom, in jñâna-nishthâ.
+
+(Objection) :—In the absence of an injunction (pravartaka pramàna = vidhi) one cannot have recourse to that course either.
+
+(Answer) :—This objection does not apply; for, the knowledge of Âtman means the knowledge of one's own Self. There is indeed no need of an injunction impelling one to devote oneself to one's Âtman, for the very reason that Âtman is one's own very Self. And all organs of knowledge (pramánas) are so called because they ultimately lead to a knowledge of the Self. When the knowledge of the true nature of the Self has been attained, neither organs of knowledge nor objects of knowledge present themselves to consciousness any longer. For, the final authority, (viz., the Veda), teaches that the Self is in reality no percipient of objects, and while so denying, (i. e., as a result of that teaching), the Veda itself ceases to be an authority, just as the dream-perception (ceases to be an authority) in the waking state. In ordinary experience, too, we do not find any organ of knowledge necessitating further operation (on the part of the knower) when once the thing to be perceived by that organ has been perceived.
+
+The Lord proceeds to teach, by an illustration, that that devotee only who is wise, who has abandoned desires, and whose wisdom is steady, can attain moksha, but not he who, without renouncing, cherishes a desire for objects of pleasure.
+
+The ocean is filled with waters flowing from all sides. Its state is unaltered, though waters flow into it from all sides; it remains all the while within its bounds without change. That sage into whom in this manner desires of all sorts enter from all sides without affecting him—as waters enter into the ocean—even in the presence of objects; in whose Self they are absorbed, and whom they do not enslave; that sage attains peace (moksha), but not the other who has a longing for external objects.
+
+Because it is so, therefore,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -340,4 +352,15 @@ He attains peace, into whom all desires enter as waters enter the ocean, which, 
 (यासु ऋद्धिसिद्धिसु सर्वेषां लोकानाम् असाधारणः सविशेष आदरस्ता ऋद्धि-सिद्धयः  
 तत्र बुद्धि-युक्तस्य योगिनो गृहे तुण-तुल्यां भवन्ति।  
 यत्र स्वर्ग-सुखम् अपि न गण्यते तत्र का वार्ता ऋद्धि-सिद्धीनाम्)॥७०॥
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+आपूर्यमाणमचलप्रतिष्ठं यं सर्वे कामाः प्रविशन्ति, स शान्तिमा-प्नोतीति प्रथमन्वयः । आपूर्यमाणं निरतिशयस्वात्मानन्देनैव परि-पूर्णम्, अत एव अचला क्षुद्रविषयानन्देच्छारूपविकाराभावान्निर्वि-कारा प्रतिष्ठा स्थितिर्यस्य तमेवंविधं यं पुरुषं सर्वे कामाः काम्यमा-ना विषयाः प्रविशन्ति इन्द्रियगोचरतामापद्यन्ते न तु विकुर्वन्ति । अनेन कामैरविकार्यत्वं स्थितप्रज्ञलक्षणमित्युक्तं भवति । स शान्ति-माप्नोतीति मोक्षफलोक्तिः । ननु विषयेन्द्रियसंबन्धे विकारः स्यादेवे-त्याशङ्क्यां दृष्टान्तमुखेन निराकरोति— समुद्रमिति । आपूर्यमाण-मचलप्रतिष्ठमिति समुद्रेऽपि योज्यम् । आपूर्यमाणं निरवधिकनिजस्व-रूपजलभरणेनैव परिपूर्णम्, अत एव अचलप्रतिष्ठं निर्विकारस्थितिं च समुद्रम् आपो यद्वत्प्रविशन्ति तद्वत्कामा इति संबन्धः । यथा हि निजस्वरूपपरिपूर्णस्यार्णवस्य नद्यादिजलप्रवेशाप्रवेशाभ्यां नोत्सेकहास्वरूपः कश्चिद्विकारः, एवं निजस्वरूपानन्दपूर्णस्य विषयेन्द्रियसंबन्धासंबन्धाभ्यां न कोऽपि विकार इत्यर्थः । न कामकामीत्यनेन स्थितप्रज्ञस्यैव मोक्षो नान्यस्येति प्रदर्शितम् । ऽप्रजहाति यदा कामान्ऽ इत्यस्यैवायं प्रपञ्चः ।  
+यस्मादेवं कामिनो न शान्तिरतस्मात्—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+आपूर्यमाणमिति । यद्वत् यथाप्रकारेण आपः वृष्ट्यादिप्रभवाणि उदकानि आपूर्यमाणं सर्वाभिः नदीभिः आपूर्यमाणं समुद्रं प्रविशंति । कथंभूतं समुद्रम् । अचलप्रतिष्ठं अचला प्रतिष्ठा यस्य सः अचलप्रतिष्ठः तं अनतिक्रांतमर्यादं तद्वत् तथाप्रकारेण सर्वे संपूर्णाः कामाः विषयाः यं अंतर्दृष्टिं मुनिं भोगैः अविक्रियमाणमेव प्रारब्धकर्मभिः आक्षिप्ताः संतः प्रविशंति सः मुनिः शांतिं कैवल्यं प्राप्नोति । कामकामी तु कामेषु विषयेषु कामो अभिलाषः यस्यास्तीति कामकामी विषयाभिलाषी शांतिं कैवल्यं न प्राप्नोति । कथंभूतं मुनिम् । अचलप्रतिष्ठं अचला प्रतिष्ठा स्थितिः यस्य सः अचलप्रतिष्ठः तम् ।
 </details>

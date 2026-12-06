@@ -88,7 +88,15 @@ Then you will 'live in Me alone,' i.e., You will live in Me alone immediately af
 
 <details><summary>Govindacharya</summary>
 
-'In Me alone rest thy manas,footnote{Līla-vibhūtimatvam (Vide Śrutaprakāśikāchārya's commentary on Śaraṇāgati-gadya).} into me let thy buddhifootnote{Supreme Love is Intense Love resulting in God-vision =pārām bhaktim.} enter; in me alone shalt thou thence doubtless abide.'
+'In Me alone rest thy manas,[^gov_v_12_8_1] into me let thy buddhi[^gov_v_12_8_2] enter; in me alone shalt thou thence doubtless abide.'
+
+[^gov_v_12_8_1]: Līla-vibhūtimatvam (Vide Śrutaprakāśikāchārya's commentary on Śaraṇāgati-gadya).
+
+[^gov_v_12_8_2]: Supreme Love is Intense Love resulting in God-vision =pārām bhaktim.
+
+Inasmuch as I am the Highest Hope (of man), most easily attainable, and swiftly reachable, let thy manas (heart) find its peace in Me; and let thy buddhi (intellect) enter=let it constantly think that I am the Supreme End.
+
+Thence, i.e., after the heart and intellect are so directed and disciplined, thou shalt reside (ever) in Myself.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -299,4 +307,9 @@ meant. Here it means that once you fix your mind firmly on ME you will be like a
 So here Krishna is doing अनुशासन or ordaining him to have firm resolution about the fact that  
 
 Bhagavan is the ultimate object of attainment having extolled the superiority earlier due to speed of attainment of purpose and being enjoyable by nature.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”Focus your mind on Me (Bhagavaan Sri-Krishna) only and let your intellect enter into Me (with the firm conviction that Bhagavaan Sri-Krishna, is the only Supreme Goal to be attained). Then you will live with Me only and let there be no doubt about this eternal Truth, given in the Vedha-s).
 </details>

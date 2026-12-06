@@ -190,6 +190,10 @@ title = "18 अहङ्कारम् बलम्"
 <details><summary>Mahadeva Sastri</summary>
 
 Given over to egotism, power, haughtiness, lust, and anger, these malicious people hate Me in their own and other's bodies.
+
+Egotism: they esteem themselves very high for qualities which they really possess and for those which they falsely attribute to themselves. This egotism is what is called avidyâ; and it is the hardest thing (to overcome), the source of all perversities (doshas), of all evil acts. Power: accompanied with lust and passion, and seeking to humiliate others. Haughtiness: when this arises one transgresses the path of virtue; it is a peculiar vice seated in the antaḥ-karaṇa. Lust: sexual passion, and the like. Anger: at something unpleasant. They are given over to these and other great vices. Moreover, they hate Me, the Îsvara, abiding in their own and other bodies as the Witness of their thoughts and actions. To hate Me is to transgress My commands.[^ms_16_18_1] They are malicious, jealous of the virtue of those who tread the right path.
+
+[^ms_16_18_1]: Not caring to know and follow the Sruti and the Smṛiti.—(A) Îsvara's commands as embodied in the
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -220,4 +224,10 @@ Given over to egotism, power, haughtiness, lust, and anger, these malicious peop
 दुर्गुण-विकलेषु सत्स्वपि दोषारोपका इत्य् अर्थः ।  
 आसुर-वैदिकानाम् आसुरस्वभाव–प्रच्युतिर् जात्व् अपि  
 न भवतीत्याह— तानिति द्वाभ्याम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अहमेव सर्वोत्कृष्ट इत्यभिमानोऽहंकारः, तत्प्रयुक्तपराभिभवहेतुसामर्थ्यविशेषो बलम्, तत्कृतं परावधीरणं दर्पः, तत्प्रयुक्तः परदाराद्यभिलाषः कामः, तत्प्रतिकूलेषु क्रोधः, चकारात्तत्संहार इत्येवमहंकारादीनाश्रिताः; अतो न तेषां विवेकवैराग्यादिप्रसक्तिरित्यभिप्रायः। तादृशा अपि यदि मद्भक्तिं कुर्युः पूता एव स्युः, न तु तत्कुर्वन्ति प्रत्युत द्विषन्तीत्याह— मामात्मपरदेहेषु प्रद्विषन्त इति। मां भगवन्तमीश्वरम् आत्मदेहेषु परदेहेषु च प्रकर्षेण द्विषन्तः। तत्रात्मदेहेषु भगवद्वेषो नाम अन्तर्यामितया नियन्तृभावेन स्वदेहावरिथते भगवति ऽको नामेश्वरः? स्वत एवाहं बुद्धिबलेन सर्वं करोमिऽ इति भगवन्नियन्तृभावासहनम् । परदेहेषु भगवद्द्वेषस्तु रामकृष्णादिभगवद्विग्रहेष्वतिमानुषमपि दिव्यवैभवमनालोच्य मनुष्यबुद्ध्या तेषु दोषारोपणम्, ऽअवजानन्ति मां मूढाःऽ इत्युक्तेः । नन्वेवं दुर्बुद्धीन्गुर्वादयः कथं नानुशासति? तत्राह— अभ्यसूयका इति । गुर्वादीनां हितोपदेशेष्वज्ञानविप्रलम्भादिदोषारोपका इत्यर्थः ।  
+एवमासुरसंपदं निरूप्य तत्फलमाह द्वाभ्याम्—
 </details>

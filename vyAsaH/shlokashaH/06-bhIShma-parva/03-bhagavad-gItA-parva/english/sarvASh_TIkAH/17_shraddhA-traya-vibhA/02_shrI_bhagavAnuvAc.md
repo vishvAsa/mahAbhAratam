@@ -35,9 +35,38 @@ title = "02 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said: Threefold is that natural faith of embodied beings—Sātvika, Rājasika or Tāmasika. Hear about it.
+
+In reply the Blessed Lord said: Threefold etc. This is the meaning: The faith in the worship of the Lord of those who act with the knowledge of Scriptural injunctions is of one kind alone, viz., Sāttvika. But that faith of embodied beings who act only according to popular usage is threefold, viz., Sāttvika, Rājasika and Tāmasika. The reason being: It is natural, resulting from their nature, i.e., the impressions left in their minds in previous lives (Saṃskāras). Only discriminative knowledge taught by the Scriptures is able to change nature. But this they have not. Therefore their faith arises only out of their former nature, and is of three kinds. Hear about it, this threefold faith. As it has been said, "In this, O descendant of Kuru, there is a single one-pointed determination" etc. (II. 41).
 </details>
 
 <details><summary>Telang</summary>
 
 The Deity said: Faith is of three kinds in embodied (beings), it is produced from dispositions. It is of the quality of goodness, of the quality of passion, and of the quality of darkness. Hear about it.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: Threefold is the Shraddhâ of the embodied, which is inherent in their nature,—the Sâttvika, the Râjasika and the Tâmasika. Do thou hear of it.
+
+> *Note:* Inherent... nature: born of their past Samskâras. It—the threefold Shraddhâ.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+Threefold is by nature the inborn faith of the
+
+embodied—pure, passionate, and dark. Hear thou of these.(2)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+Threefold is by nature the inborn faith of the embodied—pure, passionate and dark. Hear thou of these. (2)
+
+** त्रिविधा** threefold; **भवति** is; **श्रद्धा** faith; **देहिनां** of the embodied; **सा** this; **स्वभावजा = स्वभावात् जाता** from own nature,
+
+born ; **सात्विकी** sâtvic; **राजसी** râjasic; **च** and; **एव** even; **तामसी** tâmasic; **च** and; **इति** thus; **तां** it; **श्रृणु** hear.
 </details>

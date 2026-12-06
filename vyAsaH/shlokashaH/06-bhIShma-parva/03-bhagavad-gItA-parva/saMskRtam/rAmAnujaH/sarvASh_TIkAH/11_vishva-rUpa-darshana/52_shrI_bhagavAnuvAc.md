@@ -48,6 +48,12 @@ Why; Sri Krsna says:
 <details><summary>Govindacharya</summary>
 
 'That, My Form, that thou hast seen, is most hard to see. Even Devas do ever long to see this Form.'
+
+Śrī Kṛishṇa answered:
+
+That Form of Mine, displaying Me as the Universal Director, as the Universal Asylum, as the Cause of all etc.,—which thou hast seen,—is most inaccessible for any one to see. Even the Devas—gods—ever longing to see it, have not seen it.
+
+Why?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -196,4 +202,11 @@ able to know.
 nature is told as आदेश, शासन, प्रशासन, controllership of everything.  
 नित्यम् – The desire is always there and so it is nitya while the absence of such vision is also  
 indicated. SO bhashya is न तु दृष्टवन्त:.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “It is very hard to see this form of Mine, which you have seen now. Even the gods are always craving to see this form of Mine (but have not seen yet, as no one can see this Cosmic form of Bhagavaan Sri-Krishna unless He Wills to show, and blesses them with Divine-Eyes, even if they are gods like Brahma).
+
+(This Cosmic form of Lord Sri-Krishna is the source of all the Millions of Universes, their creation, sustenance and dissolution. That is why no other god can ever be on par with Bhagavaan Sri-Krishna - Sriman-Narayana Himself, the Parama-Purusha).
 </details>

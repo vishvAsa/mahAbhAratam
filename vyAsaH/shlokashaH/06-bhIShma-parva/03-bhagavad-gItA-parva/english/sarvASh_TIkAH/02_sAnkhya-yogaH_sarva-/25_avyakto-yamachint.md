@@ -35,9 +35,35 @@ title = "25 अव्यक्तोऽयमचिन्त्योऽयम�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 This (self) is said to be unmanifest, unthinkable, and unchangeable; therefore, knowing it to be such, you ought not to grieve.
+
+Further, it is unmanifest, not an object of the eye and other senses. Unthinkable, not an object of the mind either. Unchangeable, that is to say, not an object of the organs of action also. The words 'is said to be' adduce authoritative testimony in support of the eternity etc. (stated in the previous verse). It is being concluded: Therefore etc.
 </details>
 
 <details><summary>Telang</summary>
 
 It is said to be unperceived, to be unthinkable, to be unchangeable.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Therefore, knowing it to be such, it behoveth thee not to mourn (for it).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+This (Self) is said to be unmanifested, unthinkable, and unchangeable. Therefore, knowing This to be such, thou oughtest not to mourn.
+
+> *Note:* This Self is infinite and partless, so can be neither subject nor object of any action.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Unmanifest, unthinkable, immutable, he iscalled; therefore knowing him as such, thoushouldst not grieve.(25)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Unmanifest, unthinkable, immutable, he is called ; therefore knowing him as such, thou shouldst not grieve. (25)
+
+**अव्यक्तः** unmanifest; **अयं** this; **अचिंत्यः**inconceivable; **अयं** this; **अविकार्यः** immutable; **अयं** this; **उच्यते** is called; **तस्मात्** therefore; **एवं** thus; **विदित्वा** having known; **एनं** this; **न** not; **अनुशोचितुम्** to grieve; **अर्हसि**(thon) oughtest.
 </details>

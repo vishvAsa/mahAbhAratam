@@ -76,6 +76,12 @@ Thus having heard of the Lord as having a host of auspicious attributes, and of 
 <details><summary>Govindacharya</summary>
 
 'Solely, out of tender grace for them, Pārtha!, do I destroy their ignorance-born darkness, by the resplendent light of wisdom, filling the course of their thoughts.'
+
+Out of compassion alone for them, I am present in their mind-functions (or mind-workings) as their chief Object (i. e., subject-matter of their thoughts). And there do I make manifest to them My Blessed Attributes.
+
+The light is Myself in his thoughts,—the light of wisdom,—shining. The darkness is that begotten of ignorance,—darkness to which men are long inured. Ignorance is what is found in the shape of past Karma. This darkness is antagonistic to wisdom, and produces a desire for things other than Myself. And I do dispel it.
+
+Having heard thus, the character of Bhagavān (1) as in his vibhūti, or splendour of manifested Kosmic works, and (2) as in his yoga, or in relation to Blessed Attributes,—a character, unique and matchless,—a character productive of infinite bliss to hearers, Arjuna asked with the desire to know at greater length this two-fold character of Bhagavan:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -215,4 +221,9 @@ Sri ShankaraBhashya is also very nice here – He says ज्ञानदीप�
 ऐकाᯙयध्यानजनितसम्यग्दर्शन-भास्वता-ज्ञानदीपेनेत्यर्थ:.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Out of deep compassion for such devotees, I will (Bhagavaan Sri-Krishna) always shower My grace on them, by living in their minds as their sole object of love and will drive away the darkness born of ignorance (due to their previous Karma-s) from their minds, by the brilliant lamp of Knowledge (and make them continue their Bhakthi-Yoga filled with unconditional love for Me, the Parama-Purusha – Bhagavaan Sri-Krishna).
 </details>

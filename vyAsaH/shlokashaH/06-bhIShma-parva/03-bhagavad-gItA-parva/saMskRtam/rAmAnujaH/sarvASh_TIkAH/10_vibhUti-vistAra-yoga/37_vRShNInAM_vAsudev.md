@@ -107,7 +107,21 @@ The seers are those who are wise.
 
 <details><summary>Govindacharya</summary>
 
-'Of the Vṛishṇisfootnote{See Geneal: Tree at end, Lec: I.} I am Vāsudeva; of the Pāṇḍavas, Dhanañjayafootnote{'The Conqueror of wealth'=Arjuna.}; of the Munīs also, I am Vyāsa; (and) of Sages, I am Uśanas.footnote{Uśanas=Śukra=the Son of Bhṛigu,=the priest, and preceptor of the Daityas.}
+'Of the Vṛishṇis[^gov_v_10_37_1] I am Vāsudeva; of the Pāṇḍavas, Dhanañjaya[^gov_v_10_37_2]; of the Munīs also, I am Vyāsa; (and) of Sages, I am Uśanas.[^gov_v_10_37_3]
+
+[^gov_v_10_37_1]: See Geneal: Tree at end, Lec: I.
+
+[^gov_v_10_37_2]: 'The Conqueror of wealth'=Arjuna.
+
+[^gov_v_10_37_3]: Uśanas=Śukra=the Son of Bhṛigu,=the priest, and preceptor of the Daityas.
+
+The being the son of Vasudeva is the manifested expression of the Lord, Vāsudeva being the Lord direct.
+
+Of the Pāṇḍavas, I am (2) Dhanañjaya=Arjuna.
+
+Munis are those who in silent meditation realize truths. Of them I am Vyāsa.
+
+Kavayaḥ are sages or savants.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -213,4 +227,13 @@ also counted as an avatara of Bhagavan. It is said ‘अचतुर्वद�
 वाल्मीकि would have been mentioned. So it means here क्रान्तदर्शी – one who can see what is past  
 
 etc. Shkracharya who is called Ushanas is distinguished among the knowledgeable ones.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among the VRushNis, I am Vaasudheva, (Lord Sri-Krishna, son of Vasudheva and Dhevaki). Among the Paandava-s (sons of king Paandu), I am Dhanamjaya (one who conquered all the wealth, Arjuna). Among the Sages (scholars who know the scriptures, who see the Truth by realizing the Para-Brahman, by meditation), I am Sage Vedha-Vyaasa and among all the Seers (very Wise people who have a great grasp of all matters), I am USana (Sukraachaarya, the Guru of all Raakshasa-s).
+
+(Sri-Krishna’s manifestations as Krishna, Arjuna, Vyaasa & Sukraachaarya)
+
+(VRushNi-s, AnDhaka-s, Kukuru-s and Bhoja-s, all belong to the Yadhu-VamSa, the descendents of King Yadhu, who was one of the sons of King Yayaathi, and who was cursed by Yayaathi not to become the rulers of any land. Saathvatha’s son is VRushNi and his son is DhevamiiDusha, and his son is Shuurasena, and his son is Vasudheva and his son is Bhagavaan Sri-Krishna in the VRushNi-vamSa. Veda-Vyaasa is also known as BaadharaayaNi because of his living in Badhari, Krishna-Dhavipaayana due to his dark complexion and due to his living on an Island, and PaaraaSara being the son of Sage Paraasara, Saathyavatheya - son of Sathyavathi).
 </details>

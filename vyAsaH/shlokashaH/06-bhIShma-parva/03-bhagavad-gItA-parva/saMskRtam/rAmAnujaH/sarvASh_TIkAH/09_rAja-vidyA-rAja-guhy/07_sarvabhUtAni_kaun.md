@@ -116,7 +116,39 @@ The Srutis also declare thus: 'He whose body is Avyakta' (Su. U., 7); 'The Avyak
 
 <details><summary>Govindacharya</summary>
 
-'All beings, Kaunteya!footnote{A matronymic of Arjuna.} enter into My Nature at the end of a Kalpa.footnote{See note 1, p. 135; 1, p: 141.} Again do I emit them at the beginning of a Kalpa.footnote{See note 1, p. 135; 1, p: 141.}
+'All beings, Kaunteya![^gov_v_9_7_1] enter into My Nature at the end of a Kalpa.[^gov_v_9_7_2] Again do I emit them at the beginning of a Kalpa.[^gov_v_9_7_3]
+
+[^gov_v_9_7_1]: A matronymic of Arjuna.
+
+[^gov_v_9_7_2]: See note 1, p. 135; 1, p: 141.
+
+[^gov_v_9_7_3]: See note 1, p. 135; 1, p: 141.
+
+All movable and immovable things enter into My own Nature, i. e., prakṛiti which is My body designated tamas (darkness = the indistinguishable, indifferentiate vast expanse of matter-stuff), which has no name, form and division (in its indistinct state).
+
+At the end of a Kalpa: when the period of dissolution comes for the four-faced Brahmā. At that time all creatures pass into Me by My will.
+
+The self-same creatures do I bring forth again at the dawning of a Kalpa. Says Manu:—
+
+'This became full of tamas (darkness)' etc.,[^gov_9_7_1]
+
+[^gov_9_7_1]: Manu: i-5. (Āsīd idam tamo-bhūtam etc).,
+
+'He, willing (to produce) from His own body' etc.,[^gov_9_7_2] Say the Śrutis also thus:—
+
+[^gov_9_7_2]: Manu: i-8. (Sozbhidhyāya śarīrāt svāt etc).,
+
+'Of Whom avyakta (indiscernible matter) is body'.[^gov_9_7_3]
+
+[^gov_9_7_3]: Sub: Up°: 7. (Yasyāz vyaktam śarīram etc).,
+
+'Avyakta merges into akshara, and akshara into tamas'.[^gov_9_7_4]
+
+[^gov_9_7_4]: Sub: Up: 2 (Avyaktam aksha-re līyate etc).,
+
+'It was tamas in the beginning, by tamas was all hidden and indiscernible (apraketam)'.[^gov_9_7_5]
+
+[^gov_9_7_5]: Tait: Brā: ii-8-9 and Ṛig Veda viii-7-17. (Tama āsīt tamasā gūdham agrezpraketam). apraketam = apra-jñāyamānām = incomprehensible,
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -539,4 +571,11 @@ the body of Paramatman, being called as Tamas at the time of Pralaya. The slokas
 तदण्डमभवद्धैमं सहस्रांशुसमप्रभम् । तस्मिन् जज्ञे स्वयं ब्रह्मा सर्वलोकपितामह: ॥  
 
 Page 18 of 88 [[P19]] In these slokas, the facts that Narayana is the ultimate cause of creation and HE only create everything starting with Chaturmukha Brahma are all very clearly established. Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Kunthi’s son, Arjuna) All beings enter into My PrakRuthi at the end of every Kalpa (at the end of the 12 hours of daytime of the Creator, the 4-faced-Brahma). Again, I will (Bhagavaan Sri-Krishna) send all these beings (to those bodies they deserve, as appropriate to the Karma-Phalam that they have to go through) at the beginning of the Kalpa (after the 12 hours of night of Brahma, i.e., at the beginning of another Kalpa, at the beginning of another day of Brahma).
+
+(This 12 hour period of day-time or night-time of Brahma is called a Kalpa and each Kalpa is equal to 4,320,000,000 = 4.32 Billion years on our planet Earth, and Brahma’s one day of 24 hours will be our 8,640,000,000 = 8.64 Billion years. There is a deluge – Naimiththika-PraLaya, at the end of every 12 hours of the daytime of Brahma. There is also a Mahaa-PraLaya – Nithya-PraLaya, at the end of the lifetime of one Brahma, who lives for 100 years, and each year consisting of 360 days, which will be (8,640,000,000 x360x100= 311,040,000,000,000 = 311.04 Trillion Years on Earth. That all beings are sent forth by the Supreme Lord Sri-Krishna is from the SRuthi texts - from Subaala-Upanishat 2 and 7: “…. महान् अव्यक्ते विलीयते ऽव्यक्तम् अक्षरे विलीयते अक्षरं तमसि विलीयते तमः परे देव एकीभवति ….” and “यस्याव्यक्तं शरीरं यो ऽव्यक्तम् अन्तरे सञ्चरन् यम् अव्यक्तं न वेद ॥“)
 </details>

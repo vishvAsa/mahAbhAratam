@@ -192,4 +192,75 @@ The meaning is that these are endowments in those who are born with a tendency o
 <details><summary>Govindacharya</summary>
 
 'Lustre, forgiveness, fortitude, cleanliness, non-interference, absence of self-esteem ;—(these), Bhārata! become his who is born of the Divine kind ;
+
+Bhayam = Fearlessness = the absence of that pain which is caused by dread at the prospect of the loss of what is dear to one and dread of what is hated may befal.
+
+Satva-saṁṣuddhiḥ = purity of heart = the reigning of Satva-guṇa in the antaḥ-karaṇa (heart), undefiled by Rajas and Tamas.[^gov_16_3_1]
+
+[^gov_16_3_1]: Vide, note 1, p: 67 as to the Guṇas and Lecture XIV.
+
+Jñāna-yoga-vyavasthitiḥ = Settlement in the practice of devotion resulting from the knowledge which discriminates soul from matter.
+
+Dānam = Charity = The giving of gifts to deserved recipients,-the property of one's own legitimate acquisition.
+
+Damaḥ = Self-restraint = The power of the mind to withdraw itself from, or oppose itself to, sense-objects.
+
+Yajña = Sacrifices = The performance of the Mahā-yajña[^gov_16_3_2] and other ceremonies, regardless of fruit, as service rendered to Bhagavān.
+
+[^gov_16_3_2]: Vide, note 2, p: 96.
+
+Svādhyāya = Sacred study, or devotion to the learning of the Holy Vedas, with the belief that they all teach of the Gloriful Bhagavān, and the Methods of worshipping Him.
+
+Tapas = Penance = Rigid performance of such expiatory ceremonies as Kṛicchra[^gov_16_3_3], Chāndrāyaṇa[^gov_16_3_4], etc., and keeping Dvādaśī-fasts[^gov_16_3_5] etc., which would qualify a person to be fit for performing other acts for the glorification of Bhagavān.
+
+[^gov_16_3_3]: These are ascetic practices such as Prājāpatya, Sāntapana etc., consisting in partial fasts, etc., prescribed in the Dharma-Śāstras.
+
+[^gov_16_3_4]: Several varieties of fasting regulated by the moon's age. (Vide pp: 59, 60, 100, 101 of Rājendralāl's Yoga-Sūtas, Engl: Trans).
+
+[^gov_16_3_5]: The fortnightly fasts and early breakfasts.
+
+Ārjavam = Uprightness = conduct towards others, consistent in thought, speech and deed.
+
+Ahiṁsā = Harmlessness = absence of causing pain or injury to others.
+
+Satyam = Veracity = The speaking of bare truth beneficial to all beings.
+
+Akrodhaḥ = Wrathlessness = Absence of resentment in the mind which may be caused by others giving pain.
+
+Tyāgaḥ = Renunciation = The giving up of whatever is hostile or injurious to ātma (soul, or soul-advancement).
+
+Śāntiḥ = Serenity = Keeping the senses in peace against distractions which a love for sense-objects would naturally create.
+
+Apaiśunam = Slanderlessness = Ceasing to utter language calculated to injure another's reputation. Dayā = Sympathy for life = Condolence for grief, distress or misfortune of others.
+
+Aloluptvam or Alolupatvam (lect:) = Alolutvam = Relishlessness or absence of relish for sense-pleasures.
+
+Mārdavam = Gentleness = Opposite of hard-heartedness = Fitness for the company of good people.
+
+Hrīḥ = Modesty = Feeling of shame to do what is unworthy.
+
+Achāpalām = Fickle-lessness = The remaining firm or not permitting oneself to be tempted in the presence of attractive objects.
+
+Tejas = Lustre = The illustrious or radiant presence, resisting, or proof against, evil men's attacks.
+
+Kshamā = Forgiveness = The absence of revengeful feelings in the heart against those by whom one is subjected to suffering.
+
+Dhṛitiḥ = Fortitude = The capacity to continue to do what is right under the stress of the heaviest of misfortunes.
+
+Saucham = Cleanliness = That state of heart and of the external senses, fit to perform Sāstra-enjoined duties.
+
+Adroha = Non-interference = Not crossing (the purposes of) others, or not obstructing others in going their own cherished ways.
+
+Nātimānitā = Absence of self-esteem = Absence of boasting or rating oneself high in places where doing so is unworthy.
+
+Daivī-Sampat = Virtues or accomplishments that would belong to such as the Devas (divine beings), who are loyal to the Divine Laws, or Laws made by Bhagavān. The Sampat or (Virtue) of those who are godly is to walk, in the ways of such Laws.—
+
+Abhijātaḥ = He who is born conformable to this Divine character, or in harmony with the Divine, or who is born to walk the Divine Path indicated.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, born in the Bharatha-VamSa) Splendour, forgiveness, determination (to follow the Dharma even in extremely adverse conditions), purity (of thought, speech and actions), free-from-hatred, no Over-Self-pride, these qualities belong to the persons born with a Divine nature (Dhaivii-Sampaththi).
+
+(These qualities mentioned above are there only in Parama-Aikaanthika-Bhaagavatha-Uththamas – greatest of the great devotees - like the Gopikaas, Prahlaadha, Naaradha, Ambariisha, Suka, DhRuva, Hanumaan etc.., as all of them followed the ordained Dharma even during the most testing times, sometimes even unimaginable torture).
 </details>

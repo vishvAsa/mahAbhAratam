@@ -35,4 +35,25 @@ title = "53 अहङ्कारम् बलम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Forsaking egotism, power, arrogance, desire, anger and superfluous things, free from the notion of 'mine' and tranquil, he is fit for becoming Brahman.
+
+Further, Forsaking etc. Forsaking egotism of the form, 'I am free from worldly attachment'; power, foolhardiness; arrogance, the inclination to go astray from a sense of spiritual strength; forsaking, giving up completely, desire, for objects of enjoyment, even though attained through Prārabdha, anger and superfluous things, free from the notion of 'mine' with regard to objects of enjoyment that have come to him in spite of himself, and tranquil i.e., having attained supreme peace, is fit for becoming Brahman, fit to remain steady in the idea, 'I am Brahman,'
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Forsaking egoism, power, pride, lust, wrath and property, freed from the notion of "mine," and tranquil, he is fit for becoming Brahman.
+
+> *Note:* Power—that power which is combined with passion and desire.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Having cast aside egoism, violence, arrogance, desire, wrath, covetousness, selfless and peaceful — he is fit to become the ETERNAL, (53)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Having cast aside egoism, violence, arrogance, desire, wrath, covetousness, selfless and peaceful-he is fit to become the ETERNAL.(53)
+
+**अहंकारं** egoism; **बलं** violence; **दर्पं** arrogance; **कामं** desire; **क्रोधं** anger; **विमुच्य** having abandoned; **निर्ममः** without-mineness; **शांतः** peaceful; **ब्रह्मभूयाय = ब्रह्मणः भूयाय** of Brahman, for the nature; **कल्पते** is fit.
 </details>

@@ -37,9 +37,43 @@ dullwitted); कृत्स्नवित् man of perfect knowledge; न not
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Being deluded by the constituents of Prakriti (Nature), people get attached to the senses and their functions. He who knows everything should not unsettle these people who are dull-witted and imperfect in knowledge.
+
+What was said in "One should not unsettle the mind" etc. (III. 26), is being concluded: Being deluded etc. Those who being deluded by the constituents of Prakriti, viz., Sattva etc., get attached to the Gunas, i.e., the senses and their functions, thinking, 'We are doing'. He who knows everything, who is perfect in knowledge, should not unsettle, disturb the minds of, these people who are dull-witted and imperfect in knowledge.
 </details>
 
 <details><summary>Telang</summary>
 
 But those who are deluded by the qualities of nature form attachments to the actions of the qualities. A man of perfect knowledge should not shake these men of imperfect knowledge (in their convictions).
+</details>
+
+<details><summary>Ganguli</summary>
+
+Those who are deluded by the qualities of nature, become attached to the works done by the qualities. A person of perfect knowledge should not bewilder those men of imperfect knowledge.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Men of perfect knowledge should not unsettle (the understanding of) people of dull wit and imperfect knowledge, who deluded by the Gunas of Prakriti attach (themselves) to the functions of the Gunas.
+
+> *Note:* Those of imperfect knowledge—those who can only see as far as the immediate effect of actions.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Those deluded by the qualities of nature are attached to the functions of the qualities. The man of perfect knowledge should not unsettle the foolish whose knowledge is imperfect.(29)
+
++qualities, as sense-organs move amid the Gunas, qualities, as sense-objects. A suggested reading is "The functions dwell in the propensities." Sankarâchârya says, "of the class of qualities and the class of actions;" or the arrangement, or relations of qualities and actions.
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Those deluded by the qualities of nature are attached to the functions of the qualities. The man of perfect knowledge should not unsettle the foolish whose knowledge is imperfect. (29)
+
+**प्रकृतेः** of nature; **गुणसंमूढाः = गुणैः संमूढाः** by the qualities, deluded; **सज्जंते** are attached; **गुणकर्मसु = गुणानां कर्मसु** of the qualities, in the actions; those; **अकृत्स्नविदः** not-all-
+
+2:**गुणकर्मविभागयोः***(a)* Shaṅkara says; “of guṇa-vibhâga and karma-vibhâga”= of the *class* of guṇas and the class of karmas; or *(b)* vibhâga= apportionment, arrangement, the arrangements of guṇas and of karmas. or the *relations* of them.
+
+knowing; **मन्दान्** the slow; **कृत्स्नवित्** the all-knowing; **न** not; **विचालयेत्** should unsettle.
+
+1 The qualities as sense-organs move amid the qualities as sense- objects. A suggested reading is: “The functions dwell in the propensities.”
 </details>

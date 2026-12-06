@@ -35,9 +35,37 @@ title = "20 कर्मणैव हि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 By action alone Janaka and others realized perfection. Even considering the incentive to people you should perform action.
+
+Here the approved usage is being adduced as authority: By action alone etc. By action alone, being thereby purified in mind, (Janaka and others) realized, attained, perfection, complete knowledge. Even if you should consider yourself as having attained complete knowledge, yet performing action is becoming of you. This is being stated: Even considering etc. Incentive to people, i.e., engaging them in their duties. ‘If I perform action, all people will also do it; otherwise, following the example of the man of knowledge, the ignorant, by giving up work, will come to ruin’—even considering thus at least the need of the welfare of people, you should perform action, and not give it up.
 </details>
 
 <details><summary>Telang</summary>
 
 By action alone, did Ganaka and the rest work for perfection. And having regard also to the keeping of people (to their duties) you should perform action.
+</details>
+
+<details><summary>Ganguli</summary>
+
+By work alone, Janaka and others, attained the accomplishment of their objects. Having regard also to the observance by men of their duties, it behoveth thee to work.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Verily by action alone, Janaka and others attained perfection;—also, simply with the view for the guidance of men, thou shouldst perform action.
+
+> *Note:* Guidance of men: the Sanskrit word means, gathering of men,—that is, into the right path.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Janaka and others indeed attained to perfection by action then having an eye to the welfare of he world also, thou shouldst perform action. (20)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Janaka and others indeed attained to perfection by action; then having an eye to the welfare of the world also, thou shouldst perform action. (20)
+
+**कर्मणा** by action; **एव** only; **हि** indeed; **संसिद्धिम्** to perfection; **आस्थिताः** attained; **जनकादयः = जनकः आदिः येषां ते** Janaka,the beginning, whose, they; **लोकसंग्रहम् = लोकस्य संग्रहम्** of the
+
+world, welfare; **एव** even; **अपि** also; **संपश्यन्** looking to; **कर्तुम्** to do; **अर्हसि** thou shouldst.
 </details>

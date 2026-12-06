@@ -34,5 +34,30 @@ title = "05 ऋषिभिर्बहुधा गीतम्"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-The (five) great elements, egoism (Ahankāra), the intellect, and the unmanifest, the ten sense-organs and the one (mind) and the five objects of the senses; desire, aversion, happiness, misery, the body, intelligence and patience—thus the Kshetra has been described in brief together with its modifications.
+It has been sung differently by the sages (Rishis) and variously in different Vedic hymns, as also in passages indicative and descriptive of Brahman, furnished with reasons and decisive.
+
+Of whose elaborate teachings is this a brief summary? That is being stated: It has been etc. It has been sung, taught, by sages like Vasishṭha in the Yoga Scripture, differently, in various ways as objects of meditation and concentration in the form of the Virāj (cosmic intellect) etc.; and which has been sung variously, in the form of various gods to whom sacrifices are to be offered, in different Vedic hymns prescribing daily and occasional rites and those for the attainment of specific desires; as also in passages indicative of Brahman, Upanishadic texts like, "That from which all these beings are born" etc. (Taitt. 3.1), which describe Brahman indirectly, and passages descriptive of Brahman which help one to attain Brahman directly, i.e., Upanishadic passages like, "Existence, Knowledge, Infinity is Brahman" (Taitt. 2.1), which define Brahman in Its true essence. Further, (they are) furnished with reasons like, "This universe, my child, was Existence alone in the beginning" (Chh. 6.2.1); "How can Existence come out of non-existence?" (Chh. 6.2.2); "Who would have breathed in and who would have lived had not Bliss existed in this ether (of the heart)? This verily it is that bestows bliss" (Taitt. 2.7). The words, 'Anyāt' and 'Prāṇyāt' of (the last quotation from) the Śruti[^sr1] mean: "Who would have performed the function of the Apāna and the vital force?" Decisive, establishing an indisputable meaning through an identity of the introductory and concluding statements. What has thus been taught elaborately by those texts, and is difficult to summarise, I shall tell you in brief; listen to it—this is the purport.
+
+[^sr1]: Translated above as 'breathed in' and 'lived', respectively.
+
+Or we may take 'Brahma-sutra' to mean the aphorisms beginning with: "Now therefore an inquiry into Brahman" (B.S. 1.1.1), which are also descriptive of Brahman ('Brahma-pada'), inasmuch as they ascertain the nature of Brahman. By such aphorisms furnished with reasons, as, for example, "On account of thinking, (Pradhāna) is not (the First Cause); it is not based on the Scriptures" (B.S. 1.1.5); and "(In the passage) 'The Self consisting of bliss', (Brahman is put forward as an independent entity) on account of the repetition of Brahman (as the main topic in that chapter)" (B. S. 1.1.12.)—which decide the thing to be known (Brahman). The rest as in the first interpretation.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+(This truth) has been sung by Rishis in many ways, in various distinctive chants, in passages indicative of Brahman, full of reasoning, and convincing.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Rishis have sung in manifold ways, in many various chants, and in decisive Brahma-sûtra verses[^255] full of reasonings.(5)
+
+[^255]: "† Short terse sayings, concerning the ETERNAL,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Ṛiṣhis have sung in manifold ways, in many various chants, and in decisive Brahma-sûtra words, full of reasonings.(4)
+
+**ऋषिभिः** by Ṛiṣhis; **बहुधा** in many ways; **गीतं**sung; **छंदोभिः** by metres; **विविधः** (by) various: **पृथक्** severally; **ब्रह्मसूत्रपदैः**by Brahma-sûtra-words; **च**and; **एव**even; **हेतुमद्भिः** (by) full of reason; **विनिश्चितैः** (by) ascertained.
 </details>

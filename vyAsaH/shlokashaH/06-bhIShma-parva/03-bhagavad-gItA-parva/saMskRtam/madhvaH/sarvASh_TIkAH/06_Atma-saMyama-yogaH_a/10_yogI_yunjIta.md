@@ -15,4 +15,45 @@ title = "10 योगी युञ्जीत"
 <details><summary>Subba Rau</summary>
 
 The yogin betaking himself to a secluded place, remaining single and having controlled the mind and body, eschewed desires, and refused the charity of others, should incessantly fix the mind (on the Lord).
+
+V. The yogin : he who is practising the means of wisdom. Should……Lord: should keep the mind in the state of Samâdhi, i.e., dead to all external things and alive only to the glories of the Lord within the self. Betaking……single : remaining in a place remote from the resort of other people and avoiding the company of a second person. Atman in the first half means the mind ; in the second half the body. Parigraha means to receive what another may give, to receive the help that may be rendered by others for the necessaries of his life. The last attribute therefore signifies the importance of overcoming the passion to acquire. Nothing gives the mind or the body so much rest as the eschewing of hope and desire for gain. (10).
+
+A. In the following verses are given several conditions favourable to securing the serenity of mind indispensable for intense meditation.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+एकाकी जितचित्तात्मा निराशीरपरिग्रहः इत्यत्र जितचित्तात्मा जितचित्तप्रयत्नवान् ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+॥ प्रकारकथनायेति । आसनाद्यङ्गकथनायेत्यर्थः । प्रकरणा-दिति । समाधिप्रकरणादित्यर्थः ॥ १० ॥
+</details>
+
+<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
+
+ननु प्रकारे वक्तव्ये विध्यनुवादो व्यर्थ इत्यत आह– प्रकारेति ॥ ‘युञ्जीत’ इति यत् तत् ‘एकाकी’ इत्यादिप्रकारेणेति प्रकारकथनाय विध्यनुवाद इत्यर्थः । सामान्यशब्दोऽपीति ॥ ‘युञ्जीत’ इति सामान्यतो योगोक्तिपरोऽपीत्यर्थः । प्रकरणेति ॥ समाधियोगप्रकरणेत्यर्थः ॥ १० ॥
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+॥ कथनायेति ॥ रहःस्थित्याद्यङ्गकलापकथनायेत्यर्थः । प्रकरणादिति । समाधियोगप्रकरणादित्यर्थः ॥ अत एव ‘समाधियोगमाह’ इत्यध्यायगम-निकाभाष्यमिति भावः ॥
+
+आ – अध्यायपरिसमाप्तेर्योगप्रघट्टकस्यायमक्षरार्थः ‘उद्धेरत्’ इति विहित एव योग इत्थम्भावकथनाय पुनरनूद्यते– योगी युञ्जीतेति ॥ ज्ञानोपायमनुतिष्ठन् आत्मानं मनो युञ्जीत समादध्याद् इति यत् तत् सततं निरन्तरं रहसि एकान्ते स्थित एकाकी ‘एकादाकिनच् असहाये’ इत्याकिनच्प्रत्ययः । असहायः सङ्गशून्यः, यतचित्तात्मा यतौ नियमरूपेण तपआदिना संयतौ चित्तात्मानौ अन्तःकरणदेहौ यस्य स तथोक्तः, निराशीर् वीततृष्णो ऽपरिग्रहो ऽपरिग्रहशब्दोप-लक्षित-अहिंसा-असत्य-अस्तेय-ब्रह्मचर्यादिशास्त्रोक्तधर्मवान्, समादध्यादिति विध्यनुवादेन प्रकारकथनं द्रष्टव्यम् ॥ १० ॥
+</details>
+
+<details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>
+
+अत्यन्तं सुखमश्नुते इत्येतदन्तं प्रघट्टकमवतारयति– समाधीति । प्राधान्यत एतेषु श्लोकेषु योगप्रकार एवोच्यते । तत्फलादि चान्यत् तदर्थमेव ॥ १० ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+उत्तरप्रघट्टकमवतारयति– समाधीति । योगी युञ्जीत इति व्याचष्टे– युञ्जीतेति ॥ १० ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+योगी योगारूढः आत्मानं चित्तं सततं निरन्तरं युञ्जीत क्षिप्तमूढविक्षिप्तभूमित्रयपरित्यागेनैकाग्रनिरोधभूमिभ्यां परमानन्दे भगवति समाहितं कुर्यात्। 'क्षिप्तं मूढं विक्षिप्तमेकाग्रं निरुद्धमिति चित्तभूमयः' इति योगभाष्यम्। अस्यार्थः। क्षिप्तं रजसा विषयेष्वेव बुद्धिमत्। मूढं तमसा निद्रादिवृत्तिमत्। क्षिप्ताद्विशिष्टं विक्षिप्तम्, सत्त्वाधिक्येन समं दधदपि चित्तं रजोमात्रयान्तराविषयान्तरवृत्तिमत्। एकस्मिन्नेव विषये अग्रं शिखा यस्य चित्तदीपस्येत्येकाग्रम्, सम्प्रज्ञातसमाधिप्राप्तम्। निरुद्धं निरुद्धसकलवृत्तिकं संस्कारमात्रशेषमसम्प्रज्ञातसमाधिप्राप्तमित्यर्थः। रहसि गिरिगुहादौ योगप्रतिबन्धकदुर्जनादिवर्जितदेशे स्थितः, एकाकी , त्यक्तसर्वग्रहपरिजनः¹ चित्तम् अन्तःकरणं आत्मा देहश्च संयतौ योगविरोधिव्यापारशून्यौ यस्य सः। निराशीः वैराग्यदार्थ्येन विगततृष्णः। अत एव अपरिग्रहः शास्त्राभ्यानुज्ञातेनापि योगविरोधिपरिग्रहेण शून्यः। तत्रासननियममाह - शुचाविति द्वाभ्याम्॥
 </details>

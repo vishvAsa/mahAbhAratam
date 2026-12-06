@@ -15,4 +15,11 @@ title = "24 अच्छेद्योऽयमदाह्योऽयमक�
 <details><summary>Govindacharya</summary>
 
 'Invulnerable is this, incombustible is this; never is this moistened nor is dried up; this is eternal, all-pervading, fixed, motionless and ancient.'
+
+Weapons have no power to cut (or inflict wounds on), nor fire power to consume, nor water to wet, nor air to dry, this (ātmā). Ātmā being capable of pervading all i. e., being of a nature to interpenetrate all substances, it is subtler than any substance, and no substance can penetrate it: The effects, cleaving, burning, soaking, drying etc., take place by the agents (weapons etc.,) penetrating the things which become subject to their operation. Hence ātmā is essentially fixed (sthāṇu) i. e., of permanent nature; it is motionless (achala), i. e., imperturbable (a-prakampya). It is sanātana=purātana=ancient, primitive.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The Soul cannot be cut (cannot be killed by any weapon), cannot be burnt (by any kind of fire – Agni), cannot be wet (drowned by any amount of water) or cannot be dried (dehydrated to death). The Soul is Eternal (Nithya: - it will not perish, as the Soul is everlasting), all-pervading (sarva-gatha: - will permeate any and all bodies and is there in all bodies), immovable (achala) and primeval (sanaathana - has no beginning).
 </details>

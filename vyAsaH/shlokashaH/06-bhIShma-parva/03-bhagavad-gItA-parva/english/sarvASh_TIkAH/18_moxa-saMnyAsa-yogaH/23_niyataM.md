@@ -35,9 +35,50 @@ title = "23 नियतं"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 An action that is ordained, performed without attachment, free from attraction or repulsion, by one not coveting its fruit, is declared to be Sāttvika.
+
+Now the threefold action is being described in the three verses beginning with: An action etc. An action that is ordained, prescribed as a regular rite, performed without attachment, without hankering; free from attraction or repulsion, which is not done out of love for one's son etc., or hatred towards one's enemy; by one not coveting its fruit, i e., a disinterested agent, as opposed to one who desires its fruit, is declared to be Sāttvika.
 </details>
 
 <details><summary>Telang</summary>
 
 That action is called good, which is prescribed, which is devoid of attachment, which is not done from (motives of) affection or aversion, (and which is done) by one not wishing for the fruit. That is described as passionate, which (occasions) much trouble, is performed by one who wishes for objects of desire, or one who is full of egotism.
+</details>
+
+<details><summary>Ganguli</summary>
+
+The action which is prescribed (by the scriptures), (done) without attachment, performed without desires and aversion, by one who longeth not for (its) fruit, is said to be of the quality of goodness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+An ordained action done without love or hatred by one not desirous of the fruit and free from attachment, is declared to be Sâttvika.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(18.23–25)*
+
+There is "right" Action: that which- being enjoined-  
+Is wrought without attachment, passionlessly,  
+For duty, not for love, nor hate, nor gain.  
+There is "vain" Action: that which men pursue  
+Aching to satisfy desires, impelled  
+By sense of self, with all-absorbing stress:  
+This is of Rajas- passionate and vain.  
+There is "dark" Action: when one doth a thing  
+Heedless of issues, heedless of the hurt  
+Or wrong for others, heedless if he harm  
+His own soul- 'tis of Tamas, black and bad!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+An action which is ordained, done by one undesirous of fruit, devoid of attachment, without love or hate, that is called pure.(23)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+An action which is ordained, done by one undesirous of fruit, devoid of attachment, without love or hate, that is called pure.
+
+**नियतं** prescribed; **संगरहितं = संगेन रहितं** by (of) attachment, devoid; **अरागद्वेषतः = न रागात् वा** **द्वेषात् वा इति** not, from love, or, from hate, or, thus; **कृतं** done; **अफलप्रेप्सुना = न फलस्य प्रेप्सुना** not, of fruit, by desirer; **कर्म** action; **यत्** which; **तत्** that; **सात्विकम्** sâtvic; **उच्यते**isealled.
 </details>

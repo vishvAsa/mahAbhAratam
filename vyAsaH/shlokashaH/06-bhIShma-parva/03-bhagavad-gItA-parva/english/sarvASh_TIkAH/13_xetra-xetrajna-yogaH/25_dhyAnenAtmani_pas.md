@@ -34,10 +34,36 @@ title = "25 ध्यानेनात्मनि पश्यन्ति"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-Others (again), not knowing thus, worship by hearing from others; verily, they also, being devoted to hearing, go beyond death.
+Some see the Self in the Self by the self through meditation, others by (the path of) knowledge, some others by Yoga and (still) others by the path of action.
+
+With respect to this kind of discriminative knowledge of the Self, alternative paths are being declared in the two verses beginning with: Some see etc. Some see the Self in the self or body by the self or mind, through meditation, by a repetition of mental states in the form of the Self. Others see (the Self) by knowledge, by thinking of the difference between the Prakriti and the Purusha, some others by Yoga (as taught by Patanjali) which has eight steps, and (still) others by the path of selfless action (Karma-Yoga). The verb 'see' is understood in all cases. Though meditation etc. are fit to be practised in sequence, yet from the standpoint of differences in allegiance, they are spoken of as alternative paths (to the realization of the Self).
 </details>
 
 <details><summary>Telang</summary>
 
 Some by concentration see the self in the self by the self; others by the Sânkya-yoga; and others still by the Karma-yoga; others yet, not knowing this, practise concentration, after hearing from others.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(13.25–26)*
+
+Some by meditation behold the self in the self by the self; others by devotion according to the Sankhya system; and others (again), by devotion through works. Others yet not knowing this, worship, hearing of it from others. Even these, devoted to what is heard, cross over death.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Some by meditation behold the Self in their own intelligence by the purified heart, others by the path of knowledge, others again by Karma Yoga.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Some by meditation behold the SELF in the self by the SELF; others by the Sânkhya Yoga, and others by the Yoga of Action;(25)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Some by meditation behold the SELF in the self by the SELF; others by the Sâñkhya Yoga, and others by the Yoga of Action;(24)
+
+**ध्यानेन** by meditation; **आत्मनि**in the self; **पश्यंति** see; **केचित्** some;**आत्मानं** the Self; **आत्मना** by the Self; **अन्ये** others; **सांख्येन**(by) the Sáñkhya; **योगेन** by Yoga; **कर्मयोगेन=कर्मणः योगेन** of action, by the Yoga; **च** and; **अपरे** others.
 </details>

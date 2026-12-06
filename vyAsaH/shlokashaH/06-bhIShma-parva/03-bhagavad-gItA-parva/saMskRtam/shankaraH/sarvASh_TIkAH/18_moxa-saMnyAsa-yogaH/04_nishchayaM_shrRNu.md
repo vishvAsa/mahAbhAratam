@@ -160,6 +160,12 @@ Hence, listen to the firm conclusion of the Lord with regard to the supreme Trut
 <details><summary>Mahadeva Sastri</summary>
 
 Learn from Me the truth about this abandonment, O best of the Bharatas; abandonment, verily, O best of men, has been declared to be of three kinds.
+
+Now, as to these divergent views,
+
+Do thou learn from My words the truth as to the alternatives of abandonment and renunciation referred to. Abandonment (tyâga): the Lord has used this single word here, implying that the meaning of 'tyâga' and 'samnyâsa' is one and the same. Of three kinds: Tâmasic, &c. Declared: in the sâstras. Because it is hard to know the fact that the threefold (Tàmasic, &c.) abandonment denoted by the words 'tyàga' and 'samnyàsa' is possible in the case of him alone who does not know the Self and for whom works are intended,—not in the case of him who sees the Supreme Reality,—therefore no one, other than Myself, is able to teach the real truth about the subject. Wherefore, learn from Me what My—the Lord's—decree is as to the real teaching of the sàstra.
+
+What is the decree then?—The Lord says:
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
@@ -173,4 +179,16 @@ Learn from Me the truth about this abandonment, O best of the Bharatas; abandonm
 यस्मान्न तत्-तत्त्वमन्यो वक्तुं पारयति  
 तस्माद् ऐश्वरं मतम् अवधारयेति भावः ।  
 कः पुनरसौ त्वदीयो निश्चय इत्यपेक्षायामाह—यज्ञेति द्वाभ्याम् ।
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+४ ॥ यज्ञादानतपःस्यैवेति । नच सन्ध्योपासनादीनामन्येषामपि पावनत्वमस्तीत्येवकारासङ्गतिरिति वाच्यम् । तेष्वेव तेषामप्यन्तर्भावात् यज्ञादिपदार्थस्यानेकविधस्य प्रागुक्तेरिति ।
+
+तत्रापि यत्र भाव्यस्य स्वपदेनोपस्थितिखतोपस्थितप्रकारस्येष्टतावच्छेदकत्वेन गृहीतत्वे तेन रूपेण भाव्यतया तस्यान्वयो, यत्र तु प्रवर्तकवाक्ये तादृशरूपोपस्थापकपदं नास्ति तत्र बलवदिच्छाविषयत्वेनैव भाव्यस्यान्वयोऽग्नीषोमीयादिवाक्ये च नास्ति भाव्योपस्थापकं पदमिति तत्राग्नीषोमीयपशूकरणकयागकरणिकायां भावनायां बलवदिष्टत्वेनैव भाव्यस्य यागादेरन्वयो वाच्य इति स्वर्गवतस्यापि तदानीं प्रधानस्यापीष्टसाधनत्वयोग्यस्य तत्त्वेन बोधासंभव इति प्रवर्तनाविषयत्वलिङ्गेन तादृशेष्टतत्साधनत्वेन गृहीतेऽङ्गक्रतौ मुख्यकृताविवानर्थसाधनत्वाभावोऽर्थाद्वोधनीय एवेति भावः । यथाप्राप्तमेव गोचरयतीति । बलवदिच्छाविषयत्वेन गृहीतमेव भाव्यतया विषयीकरोतीत्यर्थः । अतएवेति । विधिना भाव्यस्यानिष्टसाधनत्वाप्रतिषेधादेवेत्यर्थः । विषयत्वाभावादिति । विधेयत्वाख्यविषयत्वाभावादित्यर्थः । तेन भाव्यतया विषयत्वस्य फले प्रागुक्तस्य नासङ्गतिः । अवलम्बत इति । विधेयत्वेनेत्यादिः । विशेषविधिबाधितमिति । अग्नीषोमीयपशुहिंसाया अपि विधिना प्रवर्तनात्मक्रेन विधेयतया गोचरीक्रियमाणत्वेन बलवदनिष्टसाधनत्वेनार्थाद्बोधितत्वेन तादृशबोधस्यापि प्रमात्वेन सुग्रहत्वेन प्रमितानिट्टसाधनत्वाभावेन बाधितमित्यर्थः । वैषम्यादिति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+एवं परमतं अनूद्य त्यागे स्वमतं वदन् प्रथमं श्रोतारं संमुखीकरोति । निश्चयमिति। हे भरतसत्तम ! भरतेषु भरतराजेषु सत्तमः श्रेष्ठः भरतसत्तमः तत्संबुद्धौ हे भरतसत्तम ! त्वं तत्र तस्मिन्निति तत्र त्यागे विषये निश्चयं निर्णयं मे मत्तः शृणु अवधारय । ननु-त्यागस्तु लोकशास्त्रयोः प्रसिद्ध एव तद्विषयं निश्चयं शृणु इति किं गोप्यमिव वदसि इत्याशंक्य त्यागेपि सूक्ष्मतया दुर्विज्ञेयः त्रिविधप्रकारः त्यागः अस्ति इति अभिप्रायेणाह । हे पुरुषव्याघ्र ! पुरुषेषु नरेषु व्याघ्रः श्रेष्ठः तत्संबुद्धौ हे पुरुषव्याघ्र हे नरश्रेष्ठ ! हि यस्मात् कारणात् . त्यागः त्रिविधः त्रिप्रकारः संप्रकीर्तितः सम्यक् कथितः । विद्वद्भिरिति शेषः ।
 </details>

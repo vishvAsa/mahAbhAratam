@@ -97,3 +97,10 @@ I do not see how this Yoga can be steadily established in my mind, fickle as the
 
 What this sameness-seeing yoga (or doctrine of meditation) is, that thou hast expounded, Madhusūdana!footnote{See note 4, p. 18.}, I do not, from heedlessness, understand the exact nature of.’
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna said: “O MaDhu-suudhana! (Lord Sri-Krishna, who killed the demon Madhu) The Yoga that You mentioned - Equality in pain and pleasure, I am unable to observe it as steady, because the state of the mind is always very, very restless.
+
+(Nobody is practicing that equality in the day-to-day life in any world. Arjuna is unable to see it anywhere in this world or all the worlds, in the case of almost all the people).
+</details>

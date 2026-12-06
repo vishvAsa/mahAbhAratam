@@ -35,9 +35,44 @@ title = "20 दातव्यमिति यद्दानम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 To give is a duty—a gift given with this idea to one who will do no service in return, in a fit place and time and to a worthy person, is known to be Sāttvika.
+
+The threefold division of gifts introduced earlier is being stated; To give etc. To give is a duty—a gift given with this conviction to one who will do no service in return, who can give no return, in a fit place, like (the holy) Kurukshetra and fit time as during an eclipse (considered auspicious for a gift) and to a worthy person—the seventh case-ending is used instead of the fourth, being grouped with ‘time’ and ‘place’, which have got the seventh case-ending—that is to say, to a Brāhmaṇa endowed with austerities and scriptural learning; or the word ‘pātre’, may be taken as having the fourth case-ending, meaning, ‘to a protector’ (from the root pā); for a Brāhmaṇa protects the giver from all dangers—such a gift is Sāttvika.
 </details>
 
 <details><summary>Telang</summary>
 
 That gift is said (to be) good, which is given, because it ought to be given, to one who (can) do no service (in return), at a (proper) place and time, an d to a (proper) person.
+</details>
+
+<details><summary>Ganguli</summary>
+
+That gift which is given because it ought to be given, to one who cannot return any service for it, in a proper time, and to a proper person, is said to be of the quality of goodness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+To give is right, gift given with this idea, to one who does no service in return, in a fit place and to a worthy person, that gift is held to be Sâttvika.
+
+> *Note:* Who... return: one who cannot, or who though able is not expected to return the good.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+The gift lovingly given, when one shall say  
+"Now must I gladly give!" when he who takes  
+Can render nothing back; made in due place,  
+Due time, and to a meet recipient,  
+Is gift of Sattwan, fair and profitable.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That alms given to one who does nothing in return, believing that a gift ought to be made in a fit place and time to a worthy person, that alms is accounted pure.(20)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That alms given to one who does nothing in return, believing that a gift ought to be made, in a fit place and time, to a worthy person, that alms is accounted pure.(20)
+
+**दातव्याम्** onght to be given; **इति** thus; **यत्** that; **दानं** gift; **दीयते** is given; **अनुपकारिणे** to the non-requiting; **देशे** in place: **काले** in time; **च** and; **पात्रे** in a right person and **तत्** that; **धने** gift; **सात्विकं**sâtvic; **स्मृतं** is remembered.
 </details>

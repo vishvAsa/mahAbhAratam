@@ -344,6 +344,74 @@ Isvaratva is the same as Sesitva, which means controllership. Sri Krsna declares
 <details><summary>Govindacharya</summary>
 
 ‘With mind, ātmā-absorbed, rest all works in Me. Rid of desire and ‘my-ness’, and of (mental) fever, fight.,
+
+‘In Me, the Inner-Soul of all living beings, place all thy acts; with thy mind ātmā-engrossed, desireless (of fruit for work done), destitute of the vanity of ‘my-ness, and free from feverish (cankering) care, fight, i. e., discharge all Śāstrā-enjoined duties.
+
+Adhyātma-chetasā = with the mind ātmā-absorbed i. e., all thought absorbed in the contemplation of the nature of ātmā as proclaimed by hundreds of Śruti-texts, such for example as:—
+
+‘Penetrating the interior, the Ruler of all creatures, the all-Soul etc.’[^gov_3_30_1].
+
+[^gov_3_30_1]: ‘Antaḥ pravishtaṣṣāstā janānām sarvātmā.’ Tait: Araṇ. III-11-2.
+
+‘Him, the Penetrator into the interior, the Author (or Actor) etc.,’[^gov_3_30_2]
+
+[^gov_3_30_2]: ‘Antaḥ pravishtam kartāram etam.’ Tait : Araṇ. III-11-2.
+
+‘He, Who is seated in ātmā, Who is interior to ātmā, Whom ātmā knows not, to Whom ātmā is body, Who rules in the interior of ātmā, (He) is thy Indwelling Governor (Guide), and Immortality (i. e., Giver of Immortality) etc’;[^gov_3_30_3] declaring that ātmā constitutes the body of the Supreme Spirit (Parama-purusha)[^gov_3_30_4], and is subject to His direction, He being the Director or Guide.
+
+[^gov_3_30_3]: ‘Ya ātmani tishṭhann ātmano2 ntaro Yam-ātmā na veda, Yasy-ātmā śarīram, Ya ātmānam antaro yamayati Sa ta Ātmā2ntaryāmy-Amṛitaḥ.’ Bri : Up: V-7-22, Kāṇva-pāṭha.
+
+[^gov_3_30_4]: See note 4, p. 21. This name is synonymous with Param-ātmā.
+
+Likewise do the Smṛitis also declare, as for example:—
+
+‘The Supreme Ruler of all’[^gov_3_30_5] &c.
+
+[^gov_3_30_5]: ‘Praśāsitāram sarveshām,’ &c. Manu: XIII-112.
+
+The Gīta itself will be found further on to say:—
+
+‘(Sarvasya chā=ham &c.):—In the heart of all, indeed, I am enthroned, and from Me is memory (smṛiti) and reason (apohanam)’ (xv-15).
+
+‘(Īṣvaras-sarva-bhūtānām &c.):—Īṣvara, Arjuna! dwells in the heart-region of all creatures, whirling them by His māyā (wonderful power), (as if they were) mounted on a machine.’ (xviii-61.)
+
+As a necessary inference, therefore, from the consideration that ātmā constitutes My body, and derives all energies (or powers) from Me, do thou surrender all acts to Me, the Supreme Spirit, imagining that they are all done by Myself. In other words, let all acts be done as acts of Worship paid to Me.
+
+Also, be nirāṣīh, desireless, i. e., remaining without any expectancy of fruit for work done.
+
+Nirmamaḥ=to be free from the idea of ‘my-ness’ or owning an act for oneself.
+
+Thy (mental) fever thus cured (vigata-jvaraḥ), do fighting and all the round of duties (that the sacred Edicts make binding on thee).
+
+Thus ought thy reflections to run:—‘My Soul (Ātmā) is the Supreme Spirit, and therefore, He, my Ātmā, is the Author (or Actor). The Lord of all, the Master of all, it is He, Who causes acts being done—acts of worship to Him—by me, who am His body, and therefore His instrument. And therefore no notion of ‘my-ness’ or ownership of acts done, I can entertain.’ 'Thus shall thy fever leave thee,—the fever or mental trouble evinced by thy thoughts: 'how am I going to escape from the enormous mass of sins committed in the immemorial past etc.?'
+
+Thou mayst thus cheerfully enter on the duties prescribed for thee—Karma-Yoga—reflecting that by them, thou dost but worship the Supreme Spirit; and He so worshipped delivereth thee from bondage.
+
+That Paramapurusha[^gov_3_30_6] is the Supreme Lord (Sarveśvaraḥ)[^gov_3_30_7], and the Supreme Master (Sarvaśeshī),[^gov_3_30_8] is declared in such Śrutis as:—
+
+[^gov_3_30_6]: See note 4, p. 21.
+
+[^gov_3_30_7]: All-Lord (97th name).
+
+[^gov_3_30_8]: The all-Disposer.
+
+'Him, the Great Supreme Lord of Lords,—Him the Supreme Devata of the Devatas, etc.'[^gov_3_30_9]
+
+[^gov_3_30_9]: 'Tamīśvarāṇāṁ paramam Maheśvaram, tam daivatānām paramañcha Daivatam.' Svet: Up°. VI-7.
+
+'The Master of the universe'[^gov_3_30_10].
+
+[^gov_3_30_10]: Patim viṣvasya etc: Mahā Nārāyaṇa Up°: XI-3.
+
+'The Master of masters'[^gov_3_30_11] etc., etc.
+
+[^gov_3_30_11]: Patim patīnām etc. Svet: Up°. VI-7.
+
+Īśvaratva, Lordship: is Niyantṛitva, Kingship or Commandership.
+
+Patitva, Mastership: is the relationship between the Lord and the liege, or Master and the disposable right He has for His property (the liege).
+
+That such is the actual quintessence of all Upanishad teachings is now shown:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -950,4 +1018,11 @@ Page 80 of 110
 
 [[P81]] told is nothing but ईश्वरत्व and शेषित्व is पतित्व. This is also the difference between ईश्वरत्व and  
 शेषित्व.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“With a clear understanding of the Soul, renouncing all actions as a dedication to Me (Bhagavaan Sri-Krishna) and free from all desires (with no desire for the Karma-Phalam) and selfishness (no ownership for those actions), fight without any anxiety (about the end- result, whether you will win or not in this battle or who will kill whom).
+
+(BRuhadhaaraNayaka Upanishat 3-7-22 states that the Supreme Lord Sriman-Narayana is the internal ruler and the Immortal Self of all: “यो विज्ञाने तिष्ठन् विज्ञानाद् अन्तरो यꣳ विज्ञानं न वेद यस्य विज्ञानं शरीरं यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥“ . Also, that the Supreme Lord Sriman-Narayana is the Lord of all rulers, the Supreme God of all gods, is very clearly stated in SwethaaSwathaara-Upanishat, 6-7 as: “तम् ईश्वराणां परमं महेश्वरं तं देवतानां परमं च दैवतम् । पतिं पतीनां परमं परस्ताद् विदाम देवं भुवनेशम् ईड्यम्” ॥७॥).
 </details>

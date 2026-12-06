@@ -69,7 +69,11 @@ Of celestial seers I am Narada.
 
 <details><summary>Govindacharya</summary>
 
-‘Of all the trees, I am the Aṣvattha;footnote{The 329th name of ‘Vishṇu’ the 330th being Skanda-dharaḥ. (Vide Bhattar’s Sahasranāma-Bhāshya).} of Devarshis, Nārada; Of Gandharvas, Chitraratha; and of Sidhhas, Muni Kapila.’
+‘Of all the trees, I am the Aṣvattha;[^gov_v_10_26_1] of Devarshis, Nārada; Of Gandharvas, Chitraratha; and of Sidhhas, Muni Kapila.’
+
+[^gov_v_10_26_1]: The 329th name of ‘Vishṇu’ the 330th being Skanda-dharaḥ. (Vide Bhattar’s Sahasranāma-Bhāshya).
+
+Of trees, I am the worshippable Aṣvattha; of Devarshis, I am Nārada; (rest as in verse).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -260,4 +264,11 @@ vehicle and that is superior to others. Since ऐरावत also came during c
 Page 60 of 77
 
 [[P61]] अर्यमा – Is the king of Pirtus.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among all the trees, I am the ASvaThtha (Holy-Fig tree), and among the Celestial Seers, I am Naaradha (Brahma’s mind-born son, who grants the Divine knowledge about the Supreme Lord Sriman-Narayana). Among the GanDharva-s, I am ChithraraTha and among those who attained perfection, I am Kapila (an Incarnation of Sriman-Narayana, as the son of Kardhama-Prajaapathi, who taught Saamkhya-yoga to His own mother Dhevahuuthi).
+
+(Skaandha-Puraana glorifies Holy-Fig tree, ASvaThtha as: Where Brahma resides in the roots, Vishnu in the trunk and Sankara at the tips – “muulatho Brahma-ruupaaya, maDhyatho Vishnu-ruupiNe, agratha: Siva-ruupaaya, vRuksha raajaaya the nama:”. Perfectionists attain the Ashta-SiDhdhis – ANima, Mahima, Garima, Laghima, Praapthi, Praakaamya, IiSithva and VaSithva. Kapila also means the Supreme Lord Sriman-Narayana - sRushti, sThithi, laya karaka: - KA = personified happiness - sRushti, PI = protector of all the worlds and LA: = laya-kaaraka - the destroyer of all the worlds)
 </details>

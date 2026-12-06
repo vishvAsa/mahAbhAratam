@@ -35,9 +35,38 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The threefold fruit of action—disagreeable, agreeable and mixed—accrues to non-relinquishers after death, but never to relinquishers.
+
+The result of such relinquishment of the fruit of action is being stated: The threefold etc., Disagreeable, birth in hell, agreeable, birth as god, and mixed, birth as man—this threefold fruit of action that is either sinful, virtuous or mixed respectively, which is well known, accrues only to non-relinquishers, i.e., those who are full of desire, after death, in the next world, for the performance of these three kinds of work is possible for them, but never to relinquishers (Sannyāsins). By the word ‘Sannyāsin’ even the relinquishers of the fruit of action, who are being discussed, are meant, because this giving up of the fruit of action is a common factor (between them and the real Sannyāsins, who renounce work as well as its fruit), and also because this word ‘Sannyāsin’ has been used to denote the relinquisher of the fruit of action in texts like, “He who does the prescribed work without caring for the fruit, is a Sannyāsin as also a Yogī" etc. (VI. 1). The idea is that in the case of these Sāttvika persons, sinful conduct being impossible, and the fruit of virtuous action having been given up as offering to the Lord, none of the threefold fruit of action accrues to them.
 </details>
 
 <details><summary>Telang</summary>
 
 The threefold fruit of action, agreeable, disagreeable, and mixed, accrues after death to those who are not possessed of abandonment, but never to renouncers.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The threefold fruit of action—disagreeable, agreeable and mixed,—accrues to non-relinquishers after death, but never to relinquishers.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+The fruit of labours, in the fives to come,  
+Is threefold for all men,- Desirable,  
+And Undesirable, and mixed of both;  
+But no fruit is at all where no work was.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Good, evil and mixed—threefold is the fruit of action hereafter for the non-relinquisher; but there is none ever for the renouncer.(12)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Good, evil and mixed-threefold is the fruit of action hereafter for the non-relinquisher; but there is
+
+none ever for the renouncer. (12)
+
+**अनिष्टम्** unwished; **इष्टं** wished; **मिश्रं** mixed; **च** and; **त्रिविधं** threefold; **कर्मणः** the fruit; **भवति** is; **अत्यागिनाम्** of non-abandeners; **प्रेत्य** having departed (hereafter); **न** not,
 </details>

@@ -162,7 +162,37 @@ Therefore all selves dissociated from Prakrti are eal in nature to one another a
 
 <details><summary>Govindacharya</summary>
 
-'Knowing which(jñāna), Pāṇḍavafootnote{The son of Pāṇḍu = Arjuna.}! thou wilt not again be under delusion;—that jñāna, by which thou wilt see the sum of beings in thyself, then in Me.'footnote{See VI-30, and Īṣā Up°. 6 and 7.}
+'Knowing which(jñāna), Pāṇḍava[^gov_v_4_35_1]! thou wilt not again be under delusion;—that jñāna, by which thou wilt see the sum of beings in thyself, then in Me.'[^gov_v_4_35_2]
+
+[^gov_v_4_35_1]: The son of Pāṇḍu = Arjuna.
+
+[^gov_v_4_35_2]: See VI-30, and Īṣā Up°. 6 and 7.
+
+(Jñāna is the wisdom mentioned in the last verse. The term is conveniently translated as 'consciousness' in some places in the following lines).
+
+It is that wisdom, knowing which thou wilt not fall again under the delusion which makes one to mistake (the forms or bodies of) deva etc., for ātma, and the notion of egotism (my-ness or selfish personal interest) which it produces therein[^gov_4_35_1].
+
+[^gov_4_35_1]: 'I-ness' and 'Myness,' in other words.
+
+It is that wisdom or consciousness, by which thou shalt see the universe of creatures of all concievable forms, devas etc., as in thyself, because as between thyself and other beings, there exists equality, in that all ātmas, viewed when divested of their (temporary) material environments, are one in their nature, of being conscious entities.
+
+That all ātmas are of one uniform (intelligent) nature, when they are dissociated from matter-union, is averred in a future stanza viz:—
+
+‘Faultless indeed is brahma (ātma), and equal’ (v-19).
+
+Thou wilt see……, then in Me i. e., thou wilt see the universe of creatures in Me, for all ātma-principle is, by its nature and purity, one, i. e., the same as Mine. So says the verse:—
+
+‘Embracing this knowledge, they have attained to My equality’ (xiv-2).
+
+Śruti also chants thus:—
+
+‘Then the enlightened man, casting off merit and de-merit, becomes cleansed, and attains the highest equality.’[^gov_4_35_2]
+
+[^gov_4_35_2]: ‘Tadā Vidvān puṇya-pāpe vidhūya nirañjanaḥ paramam sām-yam upaiti.’ (Mund: Up°. III-1-3).
+
+Stripped of name and stripped of form, the ātma, essence is the same in all beings and equal with the nature of Para (Supreme = God).
+
+Hence, when viewed in its dissociated condition from matter, one ātma is like another, and like Īśvara.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -553,4 +583,11 @@ The other aspects of Paramatman’s nature are well established in shruti, smrut
 
 pramanas – HIS विभुत्व, सर्वजगत्कारणत्व, सर्वान्तर्यामित्व, लक्ष्मीपतित्व, मोक्षप्रदत्व, सर्वकर्म-आराध्यत्व,  
 सर्वशेषित्व and so on are unique to HIM.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Paandava! (King Paandu’s son, Arjuna) If you acquire this Jnaana (knowledge), you will not fall into this Maaya (delusion). By that Jnaana, you will be able to see all the Souls (not even a single Soul left out, realizing that the Soul is having Jnaana as its essence) in yourself and also in Me (Bhagavaan Sri-Krishna), after seeing in yourself.
+
+(Maaya – delusion, is mistaking the body as the Self and this leads to the concept of I and Mine. This forces us to enjoy the Karma-Phalam, which leads to repeated cycles of Births-&-Deaths. All Souls are the same, and they do not have any Name, Form, Caste or Gender, whether they are in the bodies of a god, or a human being or an animal or a tree. Similar teachings are found in Mundaka-Upanishat 3-1-3 that the wise attain the ultimate equality, by erasing good and bad and understanding the blemishless – “…… तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति …“).
 </details>

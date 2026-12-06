@@ -105,6 +105,8 @@ and who then begins to practise Karma Yoga, after renouncing attachment, with th
 <details><summary>Govindacharya</summary>
 
 'Whoso Arjuna! curbing the senses by the mind, disinterestedly practises Karma-Yoga with the organs of action, he is great.'
+
+Inhibiting the senses by mental effort, whoso constrains them to co-operate with him in his endeavours to accomplish ātmā-vision, by performing the Śāstra-enjoined duties, to which, by circumstances of his birth, caste etc., he is fitted, and which come to be naturally facilely performed by his organs, which are as it were made for action, such a person is even more distinguished than the Jñāna-Yogī inasmuch as the path of Karma-Yoga is free from dangers which are incidental to Jñāna-Yoga.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -266,4 +268,11 @@ Page 24 of 110
 मान-प्रमादत्वेन – One  
 who does karmayoga is having the specialty (विशेष) that there is no possibility of accidental  
 mistakes (प्रमाद) happening in karmayoga. And, that he is superior to one who is ज्ञाननिष्ठ.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“But, O Arjuna! That person who subdues all the senses with the mind first and then starts practicing Karma-Yoga with the same organs of action, is free from any kind of attachment and is considered as an excellent practitioner of Karma-Yoga.
+
+(Since there is no desire for the results of those actions, a Karma-Yogi excels a Jnaana-Yogi. There is always a probability for a Jnaana-Yogi to fall down but there is no fear that a Karma-Yogi will ever fall down. There are no failures in Karma-Yoga).
 </details>

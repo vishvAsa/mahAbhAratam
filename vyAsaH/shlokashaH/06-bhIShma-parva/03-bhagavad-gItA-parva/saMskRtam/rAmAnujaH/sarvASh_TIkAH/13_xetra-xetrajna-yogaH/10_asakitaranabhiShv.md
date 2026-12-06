@@ -65,5 +65,24 @@ title = "10 असक्तिरनभिष्वङ्गः"
 
 <details><summary>Govindacharya</summary>
 
-'Exclusive love to Me in Unerring devotion; resort to sequestered spots; tastelessness for men's society'.footnote{Cp. Bh: Gī: XIV-26, VI-10, XVIII-52.}
+'Non-attachment for sense-objects, and also non-egoism and remembrance of the evils of birth, death, dotage, disease and misery.
+
+Vairāgyam = Non-attachment obnegation or distaste arising for things other than the soul, by reflecting that they contain evil.
+
+An-ahaṅkāra = non-egoism = the absence of the love of mistaking the non-ego = body, for ego = soul. This is a single illustration (to stand for all similar mis-notions). It includes the absence of the notion of property for what is not property (= the 'mine-ness)'.
+
+Remembrance of the evils of birth etc = the constant dondering over the fact that so long as existence, incorporeate lasts, evils of birth etc., cannot be averted.
+
+Asaktiḥ = Relishlessness = not wanting things other than the soul. Anabhishvangaḥ = Absence of excessive fondness, or loving to extravagance, son, wife etc., beyond the law-allowed limit of use to which they are intended.
+
+Balance of mind etc: Good and evil, are the outcome of man's motives in the mind. When these happen, to be free from elation or dejection consequent thereon.[^gov_13_10_1]
+
+[^gov_13_10_1]: Read Seneca on 'Happiness.'
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Having Non-attachment, absence of excessive attachment to sons, wife, home and the like, always having even-mindedness towards all pleasurable and painful events (are some of the qualities of devotees striving to attain Jnaana for Liberation - Moksha-Praapthi).
+
+(Non-attachment to anything and everything is what helps us in our pursuit of realizing Bhagavaan Sri-Krishna. Excessive attachment beyond what the scriptures permit towards children, spouse, home and all such things, will lead us to re-birth-&-death).
 </details>

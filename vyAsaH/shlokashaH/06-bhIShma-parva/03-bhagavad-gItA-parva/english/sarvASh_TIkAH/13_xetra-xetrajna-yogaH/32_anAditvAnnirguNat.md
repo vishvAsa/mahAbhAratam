@@ -34,10 +34,31 @@ title = "32 अनादित्वान्निर्गुणत्वा�
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-Just as the all-pervading ether, being subtle, is not contaminated, so is the Self located in every body not contaminated.
+This supreme Self, being without a beginning and devoid of attributes, is immutable. Though residing in the body, O son of Kunti, It neither acts nor is It attached.
+
+Even then differentiation in the Self is inevitable owing to actions and their results, viz., happiness, misery, etc., arising from Its connection with the body during Its transmigratory existence (i.e., as an embodied being); so how can there be sameness? That is being answered: This supreme etc. What is created, alone changes or is destroyed. And a thing that has attributes is destroyed when those attributes are gone. But this supreme Self is without a beginning and devoid of attributes, hence immutable, changeless; therefore though residing in the body It neither acts, does anything, nor is It attached to the fruit of actions.
 </details>
 
 <details><summary>Telang</summary>
 
 This inexhaustible supreme self, being without beginning and without qualities, does not act, and is not tainted, O son of Kuntî! though stationed in the body.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Being without beginning and devoid of Gunas, this Supreme Self, immutable, O son of Kunti, though existing in the body neither acts nor is affected.
+
+> *Note:* Being without beginning—having no cause.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Being beginningless and without qualities[^277],the imperishable supreme SELF, though seated in the body, O Kaunteya, worketh not nor is affected. (32)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Being beginningless and without qualities, the imperishable supreme SELF, though seated in the body, O Kaunteya, worketh not nor is affected.(31)
+
+**अनादित्वात्** from beginninglessness; **निर्गुणत्वात्** from attributelessness; **परमात्मा** the supreme Self; **अयं** this; **अव्ययः** imperishable; **शरीरस्यः** body-seated; **अपि** also;**कौंतेय**OKaunteya; **न** not, **करोति** acts; **न** not; **लिप्यते** is affected.
 </details>

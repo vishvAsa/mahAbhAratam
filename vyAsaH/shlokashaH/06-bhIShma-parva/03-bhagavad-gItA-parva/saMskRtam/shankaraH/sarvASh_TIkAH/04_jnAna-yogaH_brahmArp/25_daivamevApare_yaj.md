@@ -227,6 +227,20 @@ This is the meaning. Beginning with, 'The ladle is Brahman' etc., this sacrifice
 <details><summary>Mahadeva Sastri</summary>
 
 Other yogins resort to sacrifices to Gods; in the fire of Brahman others offer the Self by the Self.
+
+After representing the right knowledge as a sacrifice, the Lord proceeds to enumerate other kinds of sacrifice with a view to extol the right knowledge:
+
+Some yogins, devotees to action, perform only sacrificial rites in devotion to the Gods, while others who know Brahman, the Absolute, sacrifice the Self by the Self in the fire of Brahman. The oblation (âhuti) in this latter sacrifice is yajña, the Self,—for 'yajña,' is enumerated among the terms synonymous with 'âtman'—who is in reality one with Brahman, but who is conditioned by the upâdhis (such as buddhi) with all their attributes superimposed upon Him. This oblation of the Self is poured by the Self into Brahman,—here termed fire, the place into which that oblation is poured,—as described in the following texts:
+
+"Brahman is the Real, Consciousness, the Infinite." (Tait. Up. 2-1).
+
+"Brahman who is Consciousness and Bliss." (Bri. Up. 3-9-28).
+
+"Brahman who is immediately cognised by all, and who is the Innermost Self of all" (Bri. Up. 3-2-1). Brahman is devoid of all characteristics of mundane existence (samsâra) such as hunger and thirst, inconceivable in any particular form or aspect, as taught by the Scripture in the terms, "It is not thus, it is not thus." (Bṛi. Up. 4-4-22).
+
+To know the conditioned Self as identical with the unconditioned Brahman is to sacrifice the Self in Brahman. This is the sacrifice which is performed by those who, having renounced all action, are ever steady in their knowledge of the identity of the Self with Brahman.
+
+This Wisdom-Sacrifice (described in iv. 24) is here enumerated along with the Gods-Sacrifice (Daiva-yajña) and others, with a view to extol it (iv. 33).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -266,4 +280,16 @@ Other yogins resort to sacrifices to Gods; in the fire of Brahman others offer t
 यद् वा देहेन्द्रियादि-व्यापार-रूपं कर्मैव यज्ञः, तं ब्रह्मार्पणमित्याद्य्-उक्त-ज्ञान-यज्ञेनैवोपजुह्वति ।  
 अतद्धोमप्रकरणादतत्-कार्य-जातं तन्-मात्रत्वेन प्रविलापयन्तीत्यर्थः ।  
 नैष्ठिक-ब्रह्मचारिणः किं कुर्वन्तीति तत्राह --
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२५ ॥ प्रसंख्यानेऽपीत्यादियोगसूत्रम् । प्रसंख्यानं संप्रज्ञातः समाधिः । तत्राप्यकुसीदस्य तत्फलमप्यैश्वर्यादिकमनभिलषतस्तत्रापि विरक्तस्येति यावत् । धर्ममेघः समाधिः संप्रज्ञातचरमावस्थारूप इत्यर्थः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+देवा इन्द्राग्न्यादय इज्यन्ते येन स दैवः। तमेव यज्ञं दर्शपूर्णमासज्योतिष्टोमादिरूपम् अपरे योगिनः कर्मिणः पर्युपासते नित्यं श्रद्धयानुतिष्ठन्ति। अथापरे तु तत्त्वज्ञाननिष्ठाः ब्रह्माग्नौ, ब्रह्म तत्पदार्थः, तस्मिन्नग्नौ यज्ञं प्रत्यगात्मानं त्वंपदार्थं यज्ञेनैवात्मनैव उपजुह्वति प्रक्षिपन्ति। इत्थंभावे तृतीया। सोपाधिकमात्मानं निरुपाधिकब्रह्मरूपेण पश्यन्तीत्यर्थः। यज्ञशब्दस्यात्मनामसु यास्केन पठितत्वादात्मनामत्वमवगम्यते। एवं जीवब्रह्माभेदज्ञानं यज्ञत्वेन निरूप्य तत्साधनयज्ञमध्ये पठ्यते ऽश्रेयान्द्रव्यमयाद्यज्ञाज्ज्ञानयज्ञः परंतपऽ इति स्तोतुम् ।  
+तत्र वैदिकश्रेयःसाधनानि सर्वाण्यपि यज्ञत्वेन निरूपयन्निन्द्रियसंयमाख्यं यज्ञमाह— अन्ये प्रत्याहारपराः श्रोत्रादीनि ज्ञानेन्द्रियाणि शब्दादिभ्यः स्वविषयेभ्यः प्रत्याहृत्य संयमाग्निषु जुह्वति । धारणा ध्यानं समाधिरिति त्रयमेकविषयं संयमः । तदुक्तं योगपातञ्जले—ऽत्रयमेकत्र संयमःऽ इति । तत्र धारणा नाम हृत्पुण्डरीकादौ मनसश्चित्तकालस्थापनम् । तत एकत्र धृतस्य चित्तस्य ध्येयाकारवृत्तिप्रवाहोऽन्तरान्तरान्याकारप्रत्ययव्यवहितो ध्यानम् । विजातीयप्रत्ययानन्तरितः सजातीयप्रत्ययप्रवाहः समाधिः । स द्विविधः—संप्रज्ञातोऽसंप्रज्ञातश्च । ध्येयाकारवृत्तिप्रतिभासे संप्रज्ञातः, तस्या अपि निरोधे चित्तनिरोधादसंप्रज्ञातः । इति योगशास्त्रप्रक्रिया । एवं चोक्तलक्षणा ये धारणाध्यानसमाधिरूपाः संयमाः, त एवाम्यः, तेष्विन्द्रियाणां हवनं नाम धारणादिसिद्ध्यर्थं तेषां स्वस्वविषयेभ्यः प्रत्याहारः । तस्मिन्हि संपद्यमाने विक्षेपाभावाच्चित्तधारणादिकं भवति । सोऽयं समाध्यवस्थायामखिलेन्द्रियवृत्तिनिरोधरूपः संयमयज्ञ उक्तः ॥  
+इदानीं व्युत्थानावस्थायां रागद्वेषशून्यत्वेन विषयभोगो यः सोऽप्येको यज्ञ इत्याह—
 </details>

@@ -59,4 +59,17 @@ Sanjaya said Thus, in this way have I been hearing, this wondrous and thrilling 
 <details><summary>Govindacharya</summary>
 
 Thus did I hear the discourse between Vāsudeva and the highly wise Pārtha, so wondrous as to set the hairs athrill.
+
+Sañjaya (now) addressed Dhṛitarāshtra who had questioned him as to what his own sons (the Kauravas) and the Pāṇḍavas were going to enact in the (impending) war :
+
+Vāsudeva=The son of Vasudeva (showing how the Divine condescends to man hiding Its Divinity by the very mask of humility and fleshly form to which mankind is accustomed).
+
+Pārtha=(Arjuna), the son of His (Vāsudeva's) paternal aunt (implying how dearly the Divine loves all its creation.) Mahātma=(Lit: Great-Souled): is adjectival to Arjuna meaning, 'one who is eminently wise,' inasmuch as he has betaken himself to His (Vasudeva's) Foot-Pair as his Rest.
+
+Thus did I hear, etc: =I gathered this conversation—so wondrous as to set the hairs athrill—just as it passed (between the interlocutors).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Sanjaya Said: “Thus, I heard in person, this wonderful (awe-inspiring) conversation between Bhagavaan Sri-Krishna (Vaasudheva - Vasudheva’s son), and Arjuna, the Mahaathma (one who sought shelter at the Holy Feet of Bhagavaan Sri-Krishna), which makes my hair stand on its end (horriplations - getting goose-bumps).
 </details>

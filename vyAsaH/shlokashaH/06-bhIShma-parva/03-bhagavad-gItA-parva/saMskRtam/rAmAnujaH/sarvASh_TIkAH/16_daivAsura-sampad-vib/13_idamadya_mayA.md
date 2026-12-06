@@ -77,6 +77,10 @@ And this also shall be mine through my own ability.
 <details><summary>Govindacharya</summary>
 
 (Say they): "By me has this to-day been gained; I shall gain this heart-desire; this money I have, and again it, will I earn."
+
+This = Land, sons etc. They have all been acquired by me, i. e., by my own exertion; there is no other unseen cause therefor. And whatever be my heart's-desires manoratha), I shall be able to have them fulfilled by Myself; no other unseen Agent exists.
+
+'And this money that I have I have earned indeed, by my own single individual efforts. And I am going to have more of it too by my own effort.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -247,4 +251,11 @@ what is their thinking with respect to अनिष्टनिवारण
 is going is going to be told.
 
 to be told.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such demoniac people always think - this much I gained today, and I will fulfill these desires. This wealth is all mine and all the remaining wealth will also be mine in future.
+
+(Such demoniac people cannot realize that death can put a stop to all their thinking, planning, acting etc.., and that they will have to go through unimaginable hells - like Thaamisra, AnDha-Thaamisra, Raurava, Asipathra, Saalmali, Thaapana, Kumbhii-Paaka etc.., as punishment for doing all those prohibited and sinful acts in this life).
 </details>

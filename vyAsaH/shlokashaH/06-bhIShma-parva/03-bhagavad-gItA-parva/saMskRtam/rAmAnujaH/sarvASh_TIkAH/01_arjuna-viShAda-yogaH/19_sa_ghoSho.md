@@ -145,6 +145,14 @@ Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battl
 <details><summary>Govindacharya</summary>
 
 The din rent the hearts of Dhṛitarāshtra's men, filled the earth below and the vault (above).
+
+(Sañjaya): "Duryodhana himself, witnessing the strength of the Pāṇḍavas under the auspices of Bhīma, and his own strength under Bhīshma, and then submitting to the notice of his master (Droṇa) the perfection of strength on Bhīma's side to win victory over him, and defect in his own strength against obtaining victory (over the opposite side), felt inwardly grieved. Bhīshma understanding this, sent up a lion's roar and blew his conch followed by a tumult of sounds emanating from (beating) drums, (blowing) conches, &c., as if indicative of (coming) success—in order to cheer up Duryodhana. On hearing this, Pārtha's[^gov_1_19_1] Charioteer, the Lord of all lords[^gov_1_19_2] (Ṣrī Kṛishṇa) and the rider in the chariot, viz., Pāndu's son (Arjuna), both posted in their majestic car—fit to conquer all the three[^gov_1_19_3] worlds with—sounded their respective conches, named the Blissful Pāñchajanya and Devadatta, which shook the three worlds. Then did Yudhishṭhira, Vṛikodara (Bhīma), &c., each blow his instrument. The uproar caused went cleaving into the hearts of Duryodhana and of thy other sons, and all. Dhṛitarāshtra's men thought: 'the Kuru army is as good as already destroyed.'!" Thus did Sañjaya narrat/ to Dhṛitarāshtra who was longing for his sons' success.
+
+[^gov_1_19_1]: Epithet of Arjuna, being a descendant of Pṛithu-Chakravarti.
+
+[^gov_1_19_2]: Sarveṣvareṣvaraḥ=The 97th name of Vishṇu. "Yatra devānām adhi-Deva āste," (Kaushītakī Brāhmaṇopanishat), "Tam daivatānām Paramañcha Daivatam" (Ṣvetāṣvatara: Up.)
+
+[^gov_1_19_3]: Bhūḥ, Bhuvaḥ, Svaḥ=the Earth, Intermediate Regions and Heaven; or the Terrene, Aërial and, Celestial plains.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -725,4 +733,9 @@ and tells him the answer and they agree and come back. Yajnavalkya says this is 
 इति भगवद्गीताषु उपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकिष्णार्जुनसंवादे अर्जुनविषादयोगो नाम प्रथमोऽध्याय:  
 
 Page 26 of 26
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+That blaring sound of the Sankha-s reverberating through the earth and the sky, tore apart the hearts of all the hundred sons of DhRutharaashtra (all the hundred sons of DhRutharaashtra and GaanDhaari – the Kaurava-s are destined to die in the hands of Bhiima in this Kurukshethra war).
 </details>

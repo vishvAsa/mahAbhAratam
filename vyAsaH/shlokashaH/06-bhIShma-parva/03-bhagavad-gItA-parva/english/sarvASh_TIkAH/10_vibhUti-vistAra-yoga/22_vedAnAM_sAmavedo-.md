@@ -35,9 +35,35 @@ title = "22 वेदानां सामवेदोऽस्मि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of the Vedas I am the Sāma Veda, of the gods I am Indra, of the senses I am the mind, and in beings I am consciousness.
+
+Of the Vedas etc. Vāsava, Indra. With reference to beings I am consciousness, the faculty of knowledge.
 </details>
 
 <details><summary>Telang</summary>
 
 Among the Vedas, I am the Sâma-veda. I am Indra among the gods. And I am mind among the senses. I am consciousness in (living) beings.
+</details>
+
+<details><summary>Ganguli</summary>
+
+I am the Sama Veda among the Vedas; I am Vasava among the gods; I am the mind among the senses; I am the intellect in (living) beings.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I am the Sâma-Veda of the Vedas, and Vâsava (Indra) of the gods; of the senses I am Manas, and intelligence in living beings am I.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Of the Vedas I am theSâma-Veda; I amVâsava of the Shining Ones; and of the senses I am the mind[^82] I am of living beings the intelligence[^225].(22)
+
+[^225]: "+ Chetana."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Of the Vedas I am the Sâma-Veda; I am Vâsava of the Shining Ones; and of the senses I am the mind; I am of living beings the intelligence. (22)
+
+**वेदानाम्** of the Vedas; **सामवेदः** the Sâmaveda; **अस्मि** (I) am; **देवानाम्** of the gods; **अस्मि** (I) am; **वासवः** Vâsava; **इंद्रियाणाम्** of the senses; **मनः** mind; **च** and; **अस्मि** (I) am; **भूतानाम्** of beings; **अस्मि** (I) am; **चेतना** intelligence.
 </details>

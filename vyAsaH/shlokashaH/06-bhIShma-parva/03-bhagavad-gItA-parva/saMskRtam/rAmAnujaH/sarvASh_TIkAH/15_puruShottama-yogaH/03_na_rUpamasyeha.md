@@ -146,6 +146,22 @@ This Asvattha, described above, firm-rooted, i.e., the roots of which are firm a
 2½. 'Neither its shape as such, nor its end, nor beginning nor source, is here understood'.
 
 3½. 'Having by the mighty weapon of non-attachment, hewn down this firm-rooted Aṣvattha; / Then is that state to be sought after, reaching which they return not again.'
+
+By people immersed in Saṁsāra, the shape (i. e., the meaning) of this Tree is not understood in that it has its root above,—the four-faced Brahmā being the origin there—; in that it has branches spreading gradually downwards having man at the terminals; and in that its branches again spread upwards and downwards determined by karmas enacted when in the condition of men. What they perceive is simply this much, viz: 'I am man; the son of Devadatta I am; the father of Yajñadatta I am,' etc., and occupy themselves in such worldly affairs as are appropriate to these relations.
+
+They perceive not too that an end can be put to this Tree by weaning themselves from the Guṇa-generated enjoyments; nor do they perceive that its beginning lies in the connection formed with the Guṇas; nor do they, too, perceive the source or origin wherefrom the tree springs, viz: unwisdom producing the delusion of mistaking what is not ego for what is ego (or what is body for what is soul).[^gov_15_3_1]
+
+[^gov_15_3_1]: Unwisdom is the perversity or wrong use of our free-will.
+
+Pratishṭhā = source, origin, or the seat wherein all this-want of understanding (or perception) is fixed, viz: unwisdom (ajñāna) itself.
+
+The Aṣvattha Tree of the aforesaid kind has its diverse roots wide spreading below.
+
+The strong axe or weapon is that of non-attachment for the Guṇa-sated enjoyments,—a weapon furnished by ripe spiritual enlightenment.
+
+Cleaving the Tree asunder by this weapon, detachment from (or dislike for) sense-delights, is produced, followed up by a search for that (high spiritual) state which, when once attained, there is no falling back from.
+
+How will this attachment for Guṇa-full pleasures, persisting for a long time past, depart? And its (attachment's) cause, viparīta-jñāna or perverted understanding?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -1191,4 +1207,11 @@ eliminated is answered by this directly.
 the bondage. This also establishes शिष्टाचार which is very important.  
 
 www.sadgopan.org Page 15 of 52 [[P16]] An important thing to be noted here is that for this sloka, all acharyas have extolled the greatness of prapatti and that without prapatti at the lotus feet of Bhagavan, nothing can be achieved is being stressed.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The form of this ASvaThtha tree is not perceived here (without proper Vedhic-Knowledge), nor its end, nor its beginning, nor its support (ignorance born of Karma). Everyone has to cut-off this firm-rooted Samsaara-tree with a strong axe - detachment.
+
+(The strong axe of detachment is really the renunciation of all enjoyments propelled by the three GuNa-s. Detachment can only happen when ignorance is driven out. The ignorance or lack of Knowledge is due to the fact that almost all human beings misidentify the perishable body as the immutable Self. Once the real Knowledge is obtained that the eternal Self is NOT the ephemeral body, then the bodily pleasures propelled by the three GuNa-s can be renounced and detachment will cut off the Samsaara-VRuksham, that originated right from the four-faced Brahma, the Creator).
 </details>

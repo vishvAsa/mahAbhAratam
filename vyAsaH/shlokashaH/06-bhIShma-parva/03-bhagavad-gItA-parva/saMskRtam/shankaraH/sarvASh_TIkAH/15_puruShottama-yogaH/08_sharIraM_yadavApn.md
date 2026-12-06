@@ -161,6 +161,16 @@ Which, again, are those (organs);
 <details><summary>Mahadeva Sastri</summary>
 
 When the Lord acquires a body, and when He leaves it, He takes these and goes, as the wind takes scents from their seats.
+
+How does the Jíva or individual Soul, who is only an imaginary portion of Myself, live in the world? Or how does he leave it?[^ms_15_8_1]—Listen: He draws round himself the (five) senses, such as hearing, with the manas, the sixth sense—those six senses which abide in the Prakriti, i. e., in their respective seats such as the orifice of the ear.
+
+[^ms_15_8_1]: i. e., if Jîva’is the Supreme Self, how is it that he is spoken of as a saṁsârin, or as departing from this world?—A.
+
+When (does he draw them round himself)?
+
+When the Jíva, the lord of the aggregate of the body and the rest, is to leave the body, then (he draws round himself the senses and the manas). When he leaves a former body and enters another, he does so, taking these—the (five) senses with the manas the sixth—with him as the wind takes with it the scents of flowers.
+
+What then are those (senses)?
 </details>
 
 <details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
@@ -172,4 +182,20 @@ When the Lord acquires a body, and when He leaves it, He takes these and goes, a
 मनःषष्ठान्येतानि सर्वेन्द्रियाणि गृहीत्वा आदाय संयाति  
 लोकान्तरं शरीरान्तरं स्वीकृत्य गच्छतीत्यर्थः ।  
 कानि तानीन्द्रियाणि यदर्थं गृहीत्वा गच्छतीति तत्राह—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+८ ॥ तद्ग्राहेति । शरीरान्तरपरिग्रहस्य भोगार्थत्वेन भोगस्य चेन्द्रियसाध्यत्वात् शरीरवत्प्रतिशरीरमिन्द्रियादीनामभिनवानां कल्पनेऽतिगौरवात्पूर्वत्तरशरीरयोरिन्द्रियैकत्वे प्रमाणविरोधाभावात्तान्येवेन्द्रियाणि गृह्णातीत्याहेत्यर्थः
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+ईश्वरो देहेन्द्रियादिस्वामी जीवः यद्यदा प्रबोधे शरीरमवाप्नोतीति, ऽसुषुप्तिकाले सकले विलीनेऽ इति शरीरस्य सुषुम्नावसत्प्रायत्वात्सुप्नोतीत्यतस्य शरीरावाप्त्युक्तिः । यदा चोत्क्रामति अस्माच्छरीराद्धिर्निर्गच्छति, तदा एतानि मनःषष्ठानीन्द्रियाणि गृहीत्वा संयाति गच्छति, यथा वायुः सक्चन्दनकस्तूरिकाद्याश्रयाद्गन्धानान्घात्मकान्सूक्ष्मानंशान्गृहीत्वा याति तद्वत् ।  
+किमर्थमेतानीन्द्रियाणि गृहीत्वा गच्छति ? तत्राह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तानि आकृष्य किं करोति इत्यपेक्षायामाह द्वाभ्याम् । शरीरमिति । ईश्वरः शरीरस्वामी जीवः यत् यदा कर्मवशात् शरीरं शरीरांतरं अवाप्नोति प्राप्नोति चेत्यपरं यत् यस्मात् प्राक्तनशरीरात् उत्क्रामति अतिक्रम्य गच्छति । किंच जीवः एतानि मनःषष्ठानि इंद्रियाणि गृहीत्वा याति तैः सह गच्छति । ननु-देहे मृते सति श्रोत्रादीनि तथैव दृश्यंते । कथं तानि गृहीत्वा याति इति । उच्यते । इत्याशंक्य सदृष्टांतमाह । आशयात् गंधाश्रयात् पुष्पात् वायुः गंधान् सुगंधान् गृहीत्वा गच्छति । तथा श्रोत्रादिगोलकाशयात् इंद्रियाण्येव गृहीत्वा गच्छतीत्यर्थः ।
 </details>

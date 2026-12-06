@@ -79,7 +79,37 @@ Sri Krsna speaks of that which is most important among the adversaries:
 
 <details><summary>Govindacharya</summary>
 
-‘By first constrainingfootnote{Constraint is here used in preference to restraint or repression, to mean that the senses are to be ‘restrained’ from material pursuits, and ‘constrained’ to employ themselves in the performance of Śāstra-enjoined duties.} the senses therefore, O Bharatarshabha!,footnote{Epithet of Arjuna, meaning the Bull (or Lion) of the Bharata race.} do thou vanquish this sinner (lust), the destroyer of jñānafootnote{The beginnings of ātma-knowledge, or wisdom collectively.} and vijñāna.footnote{The thorough, complete or discriminative ātma-knowledge or wisdom, in a distributive sense.}
+‘By first constraining[^gov_v_3_41_1] the senses therefore, O Bharatarshabha!,[^gov_v_3_41_2] do thou vanquish this sinner (lust), the destroyer of jñāna[^gov_v_3_41_3] and vijñāna.[^gov_v_3_41_4]
+
+[^gov_v_3_41_1]: Constraint is here used in preference to restraint or repression, to mean that the senses are to be ‘restrained’ from material pursuits, and ‘constrained’ to employ themselves in the performance of Śāstra-enjoined duties.
+
+[^gov_v_3_41_2]: Epithet of Arjuna, meaning the Bull (or Lion) of the Bharata race.
+
+[^gov_v_3_41_3]: The beginnings of ātma-knowledge, or wisdom collectively.
+
+[^gov_v_3_41_4]: The thorough, complete or discriminative ātma-knowledge or wisdom, in a distributive sense.
+
+One, who is desirous of entering on the Path of jñāna-yoga, has to cease from the natural out-going tendencies of the senses; but lust, his foe in that disguise, creates, on the one hand, antipathy for ātma, and creates on the other hand, love (or sympathy) for sense-delights.
+
+Thou shalt, therefore, accustomed as thou art to the senses working in their own natural spheres,—because of thy intimate union with matter (prakṛiti)—constrain the senses to busy themselves, in their appropriate occupations pertaining to Karma-yoga.
+
+[Discarding (or repelling) lust from thee in this manner] vanquish that foe, the great sinner, the destroyer of jñāna[^gov_3_41_1] and vijñāna.[^gov_3_41_2]
+
+[^gov_3_41_1]: The beginnings of ātma-knowledge, or wisdom collectively.
+
+[^gov_3_41_2]: The thorough, complete or discriminative ātma-knowledge or wisdom, in a distributive sense.
+
+Jñāna[^gov_3_41_3] is knowledge relating to ātma-nature.
+
+[^gov_3_41_3]: The beginnings of ātma-knowledge, or wisdom collectively.
+
+Vijñāna[^gov_3_41_4] is deeper, inner or discriminative knowledge of the same.
+
+[^gov_3_41_4]: The thorough, complete or discriminative ātma-knowledge or wisdom, in a distributive sense.
+
+The chief of the obstacles which hampers the understanding, is (now) mentioned :—[^gov_3_41_5]
+
+[^gov_3_41_5]: 3+4. For example, to know generally that there is an immortal entity, ātmā, constitutes jñāna, but to know it deeper in its nature as atomic, essentially blissful, and so on, constitutes vijñāna. Or jñāna is previous knowledge, and vijñāna, after-knowledge; vide Commentary on this verse and also on XVIII-42; XVIII-73. Vide also Vilakshaṇa mokshādhikāra nirṇaya, p. 51 (Telugu edition, 1891) on the various kinds of jñāna.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -245,4 +275,11 @@ understood.
 
 पाप्मानं कामरूपं वैरिणं प्रजहि नाशय – Because काम is opposed to knowledge and gives undesired  
 fruits, it is told as enemy and addressed as पाप्मा as it is something to be rejected.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Therefore, O Bharatharshabha! (the best in Bharata-Vamsa, Arjuna) Regulate the senses first, in the beginning itself (by engaging the senses in the practice of real Karma-Yoga). Wipe out (kill) this desire that destroys a person’s knowledge (of the Self) and the discrimination (that distinguishes the Soul from the body and others).
+
+(Senses should be brought under control at the very beginning, before we practice the Karma-Yoga. Like the uncontrolled horses taking the Chariot in all directions in an aimless way, uncontrolled Senses will make the Soul a victim of millions of illusions).
 </details>

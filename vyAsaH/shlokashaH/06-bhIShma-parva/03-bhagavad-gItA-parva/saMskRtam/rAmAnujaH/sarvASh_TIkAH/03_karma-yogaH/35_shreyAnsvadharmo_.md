@@ -129,9 +129,31 @@ Jnana Yoga is fraught with fear because of the possibility of errors for anyone 
 
 <details><summary>Govindacharya</summary>
 
-'Though wanting in merit, better is one's own Dharmafootnote{Prescribed duty. The ways of virtue.} than another's Dharmafootnote{Prescribed duty. The ways of virtue.} well performed. In one's own Dharma, death is noble; others' Dharmafootnote{Prescribed duty. The ways of virtue.} is danger-fraught.'footnote{Cp. XVIII-45 to 48; Vish: Pur. III-7-20; Bhāg. XI-21-2.}
+'Though wanting in merit, better is one's own Dharma[^gov_v_3_35_1] than another's Dharma[^gov_v_3_35_2] well performed. In one's own Dharma, death is noble; others' Dharma[^gov_v_3_35_3] is danger-fraught.'[^gov_v_3_35_4]
+
+[^gov_v_3_35_1]: Prescribed duty. The ways of virtue.
+
+[^gov_v_3_35_2]: Prescribed duty. The ways of virtue.
+
+[^gov_v_3_35_3]: Prescribed duty. The ways of virtue.
+
+[^gov_v_3_35_4]: Cp. XVIII-45 to 48; Vish: Pur. III-7-20; Bhāg. XI-21-2.
 
 46½. 'Better one's own Dharma, (though) void of merit, than doing another's Dharma even though it be done excellently well.'
+
+For reasons stated, one's own Dharma[^gov_3_35_1] or prescribed duty (by Śāstra) viz., karma-yoga, is the best, albeit it be destitute of great virtues in it. Such duty (dharma) is easy to discharge, and unattended with risk. Whereas, to the man who is wedded to matter, jñāna-yoga,—though assuredly it is most excellent—is most difficult of achievement. Jñāna-yoga is besides surrounded by danger, though the Path indeed is shorter than karma-yoga.
+
+[^gov_3_35_1]: Prescribed duty. The ways of virtue.
+
+Karma-yoga comes to a man easily and most naturally befitting him. Death, he may encounter, before, by this method, he is able, in one life, to achieve his purpose; but his progress does not get barred by any obstacles. In his next birth, the thread of previously accomplished progress is easily picked up and continued.[^gov_3_35_2]
+
+[^gov_3_35_2]: Cp. II-40, and VI-40.
+
+Whereas to one who is allied (or tied) to matter, the attempt to tread the Path of jñāna is surrounded by dangers, which beset its Path, and which deter one from adopting that scheme readily. Jñāna-yoga is thus difficult.
+
+Arjuna (now) asks:—
+
+One's own Dharma is, as pointed out already, the sum of acts constituting My worship, fit for the person to observe, sacrificing all claims to agentship etc. Dharma or duty expressed in visible act (karma-yoga) conforming with the nature of the incorporeated person, comes to him easily. Karma-yoga is thus by nature one's own Dharma albeit it be destitute of merit. By another's Dharma is meant Jñāna-Yoga demanding the ability on his part to conquer the senses, and it is a Yoga which presupposes the conquest of all the senses. This Yoga being, besides, subject to dangers, Karma-Yoga is better, even though the former be performed excellently well on occasions.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -391,4 +413,11 @@ oneself. That is told as तयोन
 . This shows an individual also has freedom and Lord by granting him the freedom at the first instant, exercises his sovereignty also. These are explained in detail by Sudarshana Suri in Shrutaprakashika while co Suri in Shrutaprakashika while commenting on the Brahmasutras mmenting on the Brahmasutras mmenting on the Brahmasutras – kartaa shaastraarthavatvaat kartaa shaastraarthavatvaat and paraat tu tat shrute:.
 
 Though this solution is generally applicable to all in all situations, in this prakarana, it is specifically told for one who enters into Jnanayoga without achieving the specifically told for one who enters into Jnanayoga without achieving the purity of mind needed purity of mind needed through karmayoga.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“It is better to follow one’s own duty (Karma-Yoga), though incomplete, than the duty of another one (Jnaana-Yoga), even if the other’s duty seems to be well-done. Even if death happens midway while doing one’s own duty (Karma-Yoga), it is still better, because the duty of another (Jnaana-Yoga) is sure to generate some unwanted fear.
+
+(While practicing Karma-Yoga, it is alright even if we were to die before attaining complete success in Karma-Yoga, because we will be in a better position to achieve success in Karma-Yoga in the next birth. Such practice of Karma-Yoga in our present birth, to attain success later in the future births, is clearly confirmed in B.G. 6 -41 & 42).
 </details>

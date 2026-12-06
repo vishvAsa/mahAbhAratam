@@ -131,6 +131,18 @@ the devotee who is like this is dear to Me.
 <details><summary>Govindacharya</summary>
 
 ‘Desireless, pure, proficient, unconcerned, unafflicted, surceasing from all undertakings,—that Bhakta is dear to Me.’
+
+An-apekshaḥ = Having no love or desire for any thing else save ātma (= desireless).
+
+Śuchiḥ = To be pure: is to sustain the body by Śāstra-prescribed articles (= food).
+
+Dakshaḥ = Proficient or expert in carrying out Śāstra-enjoined works. And,
+
+Udāsīnaḥ = unconcerned in other matters.
+
+Gata-vyathaḥ = Unmoved or unafflicted by the necessary experiences of heat, cold, hardness etc., contingential to the successful carrying out of Śāstra-enjoined duties. And,
+
+Who gives up every other undertaking than that demanded by Śāstra; such a Bhakta is dear to Me.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -315,4 +327,11 @@ those done with वाक् and काय – speech and body.
 And what is important is य एवंभूतो मद्भक्त: - all these should be qualified by bhakti in order to get  
 
 Bhagavan’s grace.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”That devotee who is free from all desires, who is pure, who is an expert (in performing all Nithya and Naimiththika karmas, as ordained in the Scriptures), indifferent to all other actions not ordained by Scriptures, free from all anxiety and who has renounced every undertaking (like all the kaamya-karma-s – desire-motivated actions and any action that is not prescribed by Scriptures), is very dear to Me, Bhagavaan Sri-Krishna.
+
+(Pure means, pure in thought, speech and all bodily actions – Thri-KaraNa-SuDhdhi. Nourishing the body should ONLY be with Prasaadham - sanctified food offered to the Supreme Lord Sriman-Narayana and His Incarnations. That Prasadham should be prepared in a pure condition, by pure devotees who surrendered to Bhagavaan Sri-Krishna, and only with such permitted materials that are given in the Scriptures, that are not jaathi-dhushta-s and with no guNa-dhosha-s).
 </details>

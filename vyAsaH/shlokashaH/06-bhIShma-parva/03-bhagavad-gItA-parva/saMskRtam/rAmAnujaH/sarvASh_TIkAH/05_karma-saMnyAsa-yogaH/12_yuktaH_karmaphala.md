@@ -84,6 +84,16 @@ What is said is this: Free of attachment for fruits and attributing one's action
 <details><summary>Govindacharya</summary>
 
 'The yuktaḥ, forsaking actions' fruit, attains to everlasting rest. The a-yuktaḥ, prompted by lust, clings to fruit thereof, and remains bound.'
+
+Yuktaḥ is the right performer of action, or he who does not desire for other fruition save ātma,—in other words, who centres all his love in ātma. He resigns fruit of works, and performs work merely for the purpose of self-purification. And he attains permanent peace, i. e., the eternal beatitude of ātma-enjoyment.
+
+A-yuktaḥ is the wrong performer of action, or he who desires for other fruits than ātma, or who is averse to obtaining ātma-vision. Incited by lust, he hungers for fruit. The acts of such a person therefore perpetually bind him down. That is, he becomes a constant saṁsārī[^gov_5_12_1] (the creature of incessant material limitations).
+
+[^gov_5_12_1]: See note 1, p: 61.
+
+Hence, he who is weaned from attachment to fruit, shall (credit or) attribute all action to matter,—manifesting itself in the shape of the senses—and act for effecting ātma's deliverance from bondage.
+
+(After saying how agency of action may be imputed to the senses etc., or parts or members of the body), it is now shown how agency of action may be attributed to the body itself, an aggregate of matter.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -393,4 +403,11 @@ sloka.
 matter is only existing in all these forms and as told earlier पश्यन्, शृण्वन् etc, one should attribute  
 
 the karma to matter addressed as brahma here. then having given up attachment to fruits and reflecting that ‘I am not doing anything’ and does karmas, such a person even though is present being associated with matter does not get tainted by the sin which binds one to samsara.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A true Karma-Yogi (whose goal is to attain Liberation), renouncing all Karma-Phalam (the fruits of all actions) attains ever-lasting peace (of experiencing Bhagavath-anubhavam of Sri-Krishna in Parama-padham, after leaving this body). But, anyone engrossed with material objects (not a Karma-Yogi), who is attached to the Karma-Phalam, does all actions impelled by desires, and is bound to the material world – samsaara (with unending and repeated cycles of Births-&-Deaths).
+
+(The Yogi does all actions, without attachment to Karma-Phalam, to free the Soul from Samsaara and gets Liberation from the endless cycles of repeated Births-&-Deaths. But, the unsteady person does all actions, with full attachment to the Karma-Phalam that is resulting in bondage, ending up in endless cycles of repeated Births-&-Deaths).
 </details>

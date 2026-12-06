@@ -35,9 +35,34 @@ title = "46 तपस्विभ्योऽधिको योगी"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Yogi is regarded as greater than ascetics, greater than even men of knowledge and greater also than those devoted to work; therefore be a Yogi, O Arjuna.
+
+Since the result of Yoga is as stated above, therefore, The Yogi, etc. The Yogi is regarded as greater than ascetics, devoted to penances like the Krichchra and Chāndrāyana, greater than even men of knowledge, knowers of the Scriptures[^sr1] and greater also than those devoted to work, who perform rites like Ishta and Pūrta[^sr2]. Therefore be a Yogi.
+
+[^sr1]: Possessing mere scriptural knowledge and not realization.
+
+[^sr2]: Ishta means sacrificial rites and Purta includes acts of charity like building rest-houses, digging wells, tanks, etc., for public use, installing temples and giving food in charity.
 </details>
 
 <details><summary>Telang</summary>
 
 The devotee is esteemed higher than the performers of penances, higher even than the men of knowledge, and the devotee is higher than the men of action; therefore, O Arguna! become a devotee.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Yogi is regarded as superior to those who practise asceticism, also to those who have obtained wisdom (through the Shâstras). He is also superior to the performers of action, (enjoined in the Vedas). Therefore, be thou a Yogi, O Arjuna!
+
+> *Note:* Wisdom: Knowledge from precepts, but not direct insight into the Divine Truth.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Yogî is greater than the ascetics; he is thought to be greater than even the wise; the Yogîis greater than the men of action; therefore become thou a Yogî, O Arjuna ! (46)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The Yogîis greater than the ascetics; he is thought to be greater than even the wise; the Yogîis greater than the men of action; therefore become thou a Yogî, O Arjuna.(46)
+
+** तपस्विभ्यः** than the ascetics; **अधिकः** higher; **योगी** the yogî; **ज्ञानिभ्यः** than the wise; **अपि** also; **मतः** thought; **अधिकः** greater; **कर्मिभ्यः** than the actors; **अधिकः** greater; **योगी** the yogî; **तस्मात्** therefore; **योगी** a yogî; **भव** be; **अर्जुन** O Arjuna.
 </details>

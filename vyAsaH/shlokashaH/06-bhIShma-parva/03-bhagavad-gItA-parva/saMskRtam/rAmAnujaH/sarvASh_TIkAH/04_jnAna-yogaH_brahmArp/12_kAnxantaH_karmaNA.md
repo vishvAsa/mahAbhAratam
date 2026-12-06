@@ -128,6 +128,20 @@ Sri Krsna now speaks of the cause which annuls the evil obstructing the starting
 <details><summary>Govindacharya</summary>
 
 'Those who wish for the fulfilment of works, worship the devatas (lower gods) here. In mortal realms, work-born fruit is speedily realized.'
+
+Generally all men, who long for the fruit of their works, worship Indra[^gov_4_12_1], and other devatas (material celestials). It is seldom that one takes to My worship—Me, Who am the Soul of Indra and other gods,—and Who am the actual Recipient of all Sacrifices (Yajñās). Why is this the case? Because the workers readily find the fulfilment of their works in the mortal regions alone, such as obtaining progeny, cattle, food etc., (all,—material prosperity).
+
+[^gov_4_12_1]: The Ruler of svarga,—the paradise or material heaven. He is also a Vedic Deity. He is the Original of Jupiter Tonans of the West and the Thor of the North. Derived from the root ind, to govern. Consult Vishṇu Purāṇa and other works for various accounts of Indra.
+
+Manushya-loka=mortal world: implies all material spheres, svarga etc., (included in the material globe, the brahmāṇḍa, the mundane egg).
+
+People of the world, witless by reason of the vast past accumulation of sins not having exhausted itself, desire (for) immediate fruit, to secure which, therefore, they readily resort to the worship of Indra and other minor deities. The fruit is either prosperity in this world, such as offspring, food, cattle etc., or prosperity in higher spheres, such as obtaining svarga.
+
+He is rare, who dreading saṁsāra[^gov_4_12_2] in his heart, aspires for moksha; who would therefore engage in karma-yoga, as a duty,—as worship rendered to Me.
+
+[^gov_4_12_2]: See note 1, p. 61 (transmigratory existence).
+
+(The next verse) points out the way how to get rid of sins which obstruct the undertaking of the kind of karma-yoga described above.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -380,4 +394,13 @@ do not see all these and say वरमद्य काक: श्वो मय�
 लोकान् कर्मचितान् ब्राह्मणो निर्वेदमायात् – निर्वेद has to set in first. Then one would perform all karmas  
 
 directed at Lord who is the inner-self of all other devatas and thus start karmayoga. Such karmayoga which is already told is nothing but the worship of Bhagavan only. And, people who are aware of this aspect of Bhagavan being the inner-self of all other gods and perform everything keeping this in mind all the time are very very rare. Page 41 of 105
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Some people worship different gods (like Indhra, Chandhra etc.., ), desiring some material benefits (Karma-Phalam) for their actions (Karmas). Success quickly happens (of getting those material benefits but not Sri-VaikunTa-Praapthi) as a result of such actions of worship (to those gods like Brahma etc…,) in this world of humans.
+
+(Forced by their desire for quick results, most of the people worship different gods like Brahma, Indhra, Chandhra etc.., without realizing that it is Bhagavaan Sri-Krishna who is the Inner-Self of all those gods. Bhagavaan Sri-Krishna is the real enjoyer of those sacrifices, and that it is He who sanctions all their desires, as given in Bhagavad-Gita-7-22. But,
+
+most often, people do not do exclusive worship of Bhagavaan Sri-Krishna, abandoning all attachment to Karma-Phalam. That is why almost all the people are caught in this vicious cycle of repeated Births-&-Deaths and fail to attain Salvation).
 </details>

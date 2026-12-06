@@ -35,9 +35,35 @@ title = "34 मृत्युः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am the all-destroying death, the prosperity of potentially prosperous beings, amongst women I am fame, prosperity, speech, memory, intelligence, fortitude and forgiveness.
+
+I am etc. Amongst destroyers, I am the all destroying death; of potentially prosperous beings, of those beings who are to be prosperous in future, I am prosperity; amongst women I am the seven goddesses—fame, etc. These women—fame etc.—through whose mere trace people become praise-worthy, are My glories.
 </details>
 
 <details><summary>Telang</summary>
 
 I am death who seizes all, and the source of what is to be. And among females, fame, fortune, speech, memory, intellect, courage. forgiveness.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(10.34–35)*
+
+I am also Time Eternal, and I am the Ordainer with face turned on every side. I am Death that seizeth all, and the source of all, that is to be. Among females, I am Fame, Fortune, Speech, Memory, Intelligence, Constancy, Forgiveness. Of the Sama hymns, I am the Vrihat-sama and Gayatri among metres. Of the months, I am Margasirsha, of the seasons (I am) that which is productive of flowers.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And I am the all-seizing Death, and the prosperity of those who are to be prosperous; of the feminine qualities (I am) Fame, Prosperity (or beauty), Inspiration, Memory, Intelligence, Constancy and Forbearance.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And all-devouring Death am I, and the origin of all to come ; and of feminine qualities, fame, prosperity, speech, momory, intelligence, con-stancy, forgiveness.(34)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And all-devouring Death am I, and the origin of all to come; and of feminine qualities, fame, prosperity, speech, memory, intelligence, firmness, forgiveness. (34)
+
+**मृत्युः** death; **सर्वहरः= सर्वं हरति इति** all, seizes, thus; **च** and; **अहं** I; **उद्भवः** the birth; **च** and; **भविष्यतां** of future things; **कीर्तिः** fame; **श्रीः** prosperity; **वाक्** speech; **च** and; **नारीणाम्** of feminine things; **स्मृतिः** memory; **मेधा** intelligence; **धृतिः** firmness; **क्षमा** forgiveness.
 </details>

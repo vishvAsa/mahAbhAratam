@@ -57,6 +57,12 @@ In the Sruti both the bright and dark paths are said to be eternal in relation t
 <details><summary>Govindacharya</summary>
 
 'Verily are these Paths—the White and the Black—permanently ordained for the Kosmos. By the one, the non-returning (state) is reached, by the other, there is return again.'
+
+The White Path is the archir-ādi, the Black is the dhūm-ādi. He who goes, by the White Path, goes to that, from which he returns not; but by the Dark Path, he turns back. The White is for the two kinds of the jñānīs (the God-seeker, and the ātma-seeker), and the Black is for the man who does meritorious work (entitling him to reap material pleasures). These two Paths for the three kinds of devotees (wealth-seeker, soul-seeker and God-seeker), are thus declared in the Śruti:—
+
+'(1) Those who understand it (ātma) thus, and (2) those who in forest (retired place) meditate on Śraddhā-Tapas (or Mother-Father aspect of God), join the Archi(= the Bright Path). Then, those who in their own place (or village) devote themselves to sacrifices (=ishti), public works (=pūrtam=constructing tanks, wells etc)., charities (=dattam), and other pious acts (iti), join the Dhūma (= the Smoky Path)'.[^gov_8_26_1]
+
+[^gov_8_26_1]: Chh: Up°: V-10-1 and 3 'Tad sham abhisambhavanti; atha ya ime Ya itthan vidur ye ch-eme aranye grāma ishtā-pūrte dattam ity upāsate Śraddhā-Tapa ity upāsate te archi- dhūmam abhisambhavanti.'
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -404,4 +410,15 @@ they do not have beginning or end as they are present as a continuous stream of 
 दत्तमित्युपासते ते धूममभिसम्भवन्ति' (छा. उ. 5।10।3) इति ।  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“These two paths – the Bright and the Dark paths, are always there eternally in this world. At the time of leaving the body, the Yogi taking the Bright-path will not return (will attain Salvation and will NOT have rebirth) and the Yogi taking the Dark path will return (will have rebirths until Salvation is attained, either through the practice of pure Bhakthi-Yoga or doing SaraNaagathi as administered by an Aachaarya).
+
+(the Bright path or Sukla-maarga is also called the dheva-yaana or the Archiraadhi-maarga and is the pure path of No-Return (no more re-births).
+
+The Dark path or Krishna-maarga or Pithru-yaana, is certain to bring a person back for rebirths. These two are the eternal paths. Chandhogya-Upanishat 5-10-7 talks about those with balance of Good and Bad Karmas –
+
+“… रमणीय-चरणा अभ्याशो ह यत् ते रमणीयां योनिम्.. कपूय-चरणा अभ्याशो ह यत् ते कपूयां योनिम्… ॥५.१०.७॥“).
 </details>

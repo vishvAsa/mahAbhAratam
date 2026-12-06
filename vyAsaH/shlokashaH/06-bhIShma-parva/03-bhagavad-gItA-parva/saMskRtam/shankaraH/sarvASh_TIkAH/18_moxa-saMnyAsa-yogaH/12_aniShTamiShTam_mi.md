@@ -239,6 +239,14 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 <details><summary>Mahadeva Sastri</summary>
 
 The threefold fruit of action,—evil, good, and mixed,—accrues after death to non-abandoners, but never to abandoners.
+
+Now, what is the benefit which accrues from the abandonment of all actions?—The Lord says:
+
+Fruit: brought forth by the operation of various external factors. It is a doing of avidyâ; it is like the glamour cast by a juggler's art, very delusive, inhering, to all appearance, in the Innermost Self; by its very etymology, the word 'phala,' fruit, implies something that vanishes, something unsubstantial. Action (karma): Dharma and Adharma. Evil: such as hell (naraka), the animal kingdom, etc. Good: such as the Devas. Mixed: Good and evil mixed together in one; the humanity. These three sorts of fruits accrue after death to non-abandoners, to the unenlightened, to the followers of Karma-yoga, to the abandoners (samnyâsins) not strictly so called[^ms_18_12_1] but never to the real samnyâsins, engaged exclusively in the path of knowledge (jñàna-nishthà) and belonging to the highest order of samnyàsins, the Paramahamsa-Parivràjakas. Indeed, exclusive devotion to Right Knowledge cannot but destory avidyà and other seeds of samsára.
+
+[^ms_18_12_1]: That is to say, those who perform works without desire for their fruits will necessarily reap, after death, the fruits of their respective actions.—A.
+
+Accordingly, a complete abandonment of all works is possible for him alone who has attained to Right Knowledge, inasmuch as he sees that action and its accessories and its results are all ascribed to the Self by avidyá; but, for the unenlightened man identifying himself with the body, etc., which constitute action, its agent and accessories, complete abandonment of action is not possible. This truth, the Lord proceeds to teach in the following verses :
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -293,4 +301,19 @@ The threefold fruit of action,—evil, good, and mixed,—accrues after death to
 तन्-निवृत्तिर् वा न क्वचिद् अपि संभवतीत्यर्थः ।  
 कर्म कुर्वतः कर्म-फलं कथं न भवेदित्यपेक्षायां  
 तत्फल-सङ्गाभावात् तल्लेपो नास्तीत्याह—पञ्चैतानीति पञ्चभिः ।
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१२-१७ ॥ अचेतनत्वेऽपि वेदस्य यथाचार्यवाक्यादेराचार्यनिष्ठप्रवर्तनावगमकत्वात्प्रवर्तकत्वं तथा वेदस्य पौरुषेयत्वे परमेश्वरनिष्ठप्रवर्तनावोधकत्वादेव प्रवर्तकत्वं स्यादेवेति वेदे प्रवर्तणारूपधर्मकल्पना व्यर्थेत्यत आह - पौरुषेयत्वादिति ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अनुष्ठीयमाननित्यनैमित्तिकसर्वकर्मफलमात्रत्यागस्त्यागशब्दार्थः, इत्येवं संन्यासत्यागशब्दार्थयोरवान्तरभेदेऽपि त्यागरूपेऽर्थेऽभेदाद् नात्यन्तिकभेदः । अतो न घटपटशब्दाविव जात्यन्तरभूतार्थौ संन्यासत्यागशब्दाविति । भगवन्मते तु ऽअनिष्टमिष्टं मिश्रञ्चेति श्लोके (१८।१२) ऽफलं भवति अत्यागिनां न तु संन्यासिनाम्ऽ इति विवरणदर्शनात् सर्वथा एकार्थां एव संन्यासत्यागशब्दाविति अवगम्यते । अत एवाग्रे ऽत्यागो हि पुरुषव्याघ्र त्रिविधः संप्रकीर्तितःऽ (१८।४) इत्यत्र संन्यासस्य गतार्थत्वेन न न्यूनतापत्तिः । अवतरणम्-काम्यानि वर्जयित्वा नित्यनैमित्तिकानि विविदिषाऽतिरिक्तफलाऽभिलाषाद् ऋते अनात्मज्ञेन मुमुक्षुणा सत्त्वशुद्ध्यर्थं तद्द्वारा विविदिषादिसिद्ध्यर्थं कर्माणि अनुष्ठेयान्येवेति पूर्वाऽध्यायेषूक्तं स्वमतं प्रतिपक्षनिरासेन द्रढयितुं विप्रतिपत्तिमाह प्रसङ्गात्—त्याज्यमिति । व्याख्या—एके सांख्यादिदृष्टिमाश्रिता मनीषिणः पण्डिताः दोषवद्दोषोऽस्यास्तीति दोषवद्, बन्धहेतुत्वदोषयुक्तम् अस्तीतिशेषः । इति कृत्वा कर्म सर्वमेव त्याज्यम् त्यक्तव्यम् । अथवा दोषवद् दोषेण तुल्यम् । दोषो यथा त्यज्यते तथा, सर्वमेव कर्म त्याज्यं त्यक्तव्यम् अधिकृतैःपि कर्मिभिरिति प्राहुः कथयन्ति । अपरे च पूर्वमीमांसकाः यज्ञदानतपःकर्म न त्याज्यम् अधिकृतैः कर्मिभिरिति प्राहुः । अत्र भाष्ये—"कर्मिण एव अधिकृतान् अपेक्ष्य एते विकल्पाः—ऽकाम्यानां कर्मणां न्यासम्ऽ इत्यारभ्य ऽन त्याज्यमिति चापरे ॥ऽ इत्यन्ताभ्यां श्लोकाभ्याम् उक्ताः श्लोकान्तरैर्वक्ष्यमाणाश्च । न तु ज्ञाननिष्ठान् (एषणाभ्यो) व्युत्थायिनः परमार्थसंन्यासिनोऽपेक्ष्य ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+एवंभूतस्य कर्मफलत्यागस्य फलमाह । अनिष्टमिति । हे पार्थ ! अत्यागिनां कर्मफ लं न त्यजंति ते अत्यागिनः तेषां अत्यागिनां सकामानां कर्मणः पापपुण्यमिश्रितस्य कर्मणः त्रिविधं त्रिप्रकारकं फलं प्रेत्य परलोके भवति । किं तत् त्रिविधम् । अनिष्टं तामसस्य कर्मणः फलं नरकसंबंधि, चेत्यपरं इष्टं सात्त्विकस्य कर्मणः फलं देवसंबंधि, चेत्यपरं मिश्रं राजसस्य कर्मणः फलं मनुष्यसंबंधि यदा विधिप्राप्तानि कर्माणि ईश्वरार्पितानि न फलंति तदा विधिना न्यस्तकर्मणां कर्मफलं न भवतीति किमु वक्तव्यम् ? इति अभिप्रायेणाह । संन्यासिनां तु विधिना त्यक्तकर्मफलानां तु क्वचिदपि त्रिविधं कर्मफलं न भवति ईश्वरार्पणेन कृतस्य कर्मणः त्रिविधमपि कर्मफलं न भवतीत्यर्थः ।
 </details>

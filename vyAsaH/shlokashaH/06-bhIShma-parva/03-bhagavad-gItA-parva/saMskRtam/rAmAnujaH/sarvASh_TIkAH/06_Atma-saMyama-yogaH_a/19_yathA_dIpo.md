@@ -84,6 +84,10 @@ The meaning is that the self remains with its steadily illumining light of knowl
 <details><summary>Govindacharya</summary>
 
 'To like unto the flame flickering not,' when screened from wind, they compare the ātma, with which communes the yogī of restrained mind.'
+
+The lamp-flame, when sheltered from wind, does not flutter, but burns bright and steady. (This is cited [= smṛitā] by those who are experienced in meditation) as an illustration to show how ātma-nature becomes steady and effulgent to that yogī who con-centres his thoughts on it, after abstracting them (or stopping them) from all other outward functionings.
+
+The purport is, that ātma shines steady and radiant in its light of intelligence (jñāna), by reason of all extraneous workings or distractions of the mind having been shut out, like the flame of a lamp burning steady and bright when all breeze is shut out from blowing against it.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -588,4 +592,11 @@ without any grief. So अनिर्विण्णचेतसा is commented
 helps in starting meditation. This grief or निर्वेद which is absent is different from निर्वेद which is  
 useful to get विरक्ति. This is as per what is told मनसा क्लिश्यमानस्तु समाधानं च कामयेत् । अनिर्वेदं  
 मुनिर्गच्छन् कुर्यादेवात्मनो हितम् ॥ where it means with a happy mind.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The learned people think that, just like a lamp that does not flicker in a place well protected from the wind, the controlled mind of a Yogi, engaged in meditation on Bhagavaan Sri-Krishna, will not be perturbed (by desires for sense-gratification).
+
+(The Self must always be focused on illuminating the light of Jnaana – Knowledge. That is possible when the mind stops going after the sense-objects. But the senses are always going after the sense-objects. So the senses must be kept under strict control by the mind and then only the mind can be engaged in meditation on the Self and the Super-Self. That focused mind leads us to Salvation through Total-Surrender).
 </details>

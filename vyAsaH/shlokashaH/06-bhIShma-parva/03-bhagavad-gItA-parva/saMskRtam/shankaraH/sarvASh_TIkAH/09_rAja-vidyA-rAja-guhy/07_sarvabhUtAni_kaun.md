@@ -121,6 +121,15 @@ Punah, again; aham, I; visrjami, project forth, create; tani, them, the beings, 
 <details><summary>Mahadeva Sastri</summary>
 
 All beings, O son of Kuntî, go into My Prakriti at the end of a kalpa. I send them forth again at the beginning of (the next) kalpa.
+
+Thus, as the wind rests in the ákása, so do all beings rest in Me as long as the world lasts. [^ms_9_7_1] [^ms_9_7_2]
+
+[^ms_9_7_1]: Because the Self is unconnected with any object. — (A.)
+[^ms_9_7_2]: Because such a relation between the Self & the bodily aggregate is illusory. (A)
+
+Prakriti: the inferior one composed of the three guṇas. The end of a kalpa is the time of dissolution (pralaya), and the beginning of a kalpa is the time of production (utpatti).
+
+Thus:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -156,4 +165,10 @@ All beings, O son of Kuntî, go into My Prakriti at the end of a kalpa. I send t
 प्रकृतेर् जडत्वात् भूतानां चेतनत्वे ऽपि प्रकृति-पर-तन्त्रत्वाद्दीश्वरस्यापि स्वेतरवस्तु-शून्यत्वेन  
 कार्य-कारणताऽनुपपत्तेर् इत्य् एवं प्राप्ते, तत्रोच्यते ।  
 परमेश्वरस्य स्वेतरवस्तु-शून्यत्वे ऽपि प्रकृत्य्-अवष्टम्भतः कार्यत्वं कारणत्वं चोमुपपद्यत इत्याह —
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+सर्वभूतानि कल्पक्षये प्रलयकाले मामिकां मच्छक्तिं प्रकृतिमुपादानभूतां त्रिगुणात्मकामनिर्वचनीयां मायां यान्ति, तस्यैव सूक्ष्मरूपेण लीयन्ते। तथा च मृत्तिकायामुत्पन्न तत्र लीयमानस्य घटस्य मृत्तिकामात्रत्ववन्मायायामुत्पन्न तत्र लीयमानः प्रपञ्चोऽपि मायामात्ररूप एवेत्यर्थः। नन्वेवं मायाया एव जगत्कारणत्वं स्यान्न तवेत्यत आह— पुनस्तानीति। तानि प्रकृतौ लीनानि भूतानि कल्पादौ सर्गकाले पुनरहं विसृजामि विभागेन सृजामि ।  
+नन्वसङ्गस्य तव कथं सृष्टृत्वम्? तत्राह—
 </details>

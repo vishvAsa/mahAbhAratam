@@ -53,4 +53,13 @@ Such is the prospect of victory for your men.
 <details><summary>Govindacharya</summary>
 
 So that it may be within sight of Bhīshma, Drōṇa and other leaders and rulers of countries, and said: 'See thou, Pārtha! these Kurus, assembled here.'"
+
+After making a survey of the party of Dhṛitarāshtra ranged in battle-order, (Arjuna) the son of Pāṇḍu,—he on whose standard is that monkey (Hanumān) which set Lanka on fire,—wished Him, Kṛishṇa, to plant his chariot between the two armies;—(wished Whom? no less a Personage than) Him, The Treasury of such attributes as wisdom, strength, lordliness, constancy, power and lustre;—Him, to Whom His will-created Kosmos, in all its (triple) aspects of inception, development and decline is but sport;—Him, who is Hṛishīkeṣa[^gov_1_25_1];—Him, the Supreme Governor, the Exterior and Interior of all beings high and low;—Him, Who (so high, yet) descended, out of His condescending love for His faithful, (so low as even) to be Arjuna's Charioteer, carrying out Arjuna's orders to station his car in - such a commanding position as to admit of a good view being had of all the belligerents, and within the range of the vision of such heroes as Bhīshma, Droṇa &c., and Kings of territories. He, Kṛishṇa, said (after this) to Arjuna, — 'See then, what chances there be for thy relatives' success (over thee)!'.
+
+[^gov_1_25_1]: Kṛishṇa, see note 2, p. 13.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+As all the great heroes Bhishma, DhroNa and other important kings are watching, Bhagavaan Sri-Krishna told Arjuna: “O PaarTha! (PruTha’s son, Kunthi’s original name PruTha, sister of Bhagavaan Sri-Krishna’s father, Vasudheva) Look at all the great heroes assembled here for the battle.
 </details>

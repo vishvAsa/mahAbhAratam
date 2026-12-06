@@ -52,4 +52,21 @@ By the grace of Vyasa i.e., by the benefit of the divine sense of perception, gr
 <details><summary>Govindacharya</summary>
 
 What, direct by Kṛishṇa Himself—the Lord of Yoga,—was narrated, that most Mysterious and Exalted Yoga, I did, by Vyāsa's blessings, hear.
+
+By Vyāsa's blessings=By Vyāsa's grace, obtaining the divine (or spiritual) eyes and ears.[^gov_18_75_1]
+
+[^gov_18_75_1]: These are the preternatural faculties of clairvoyance and clairaudience developed in adepts etc.
+
+That or the Mystery known by the denomination of Yoga:
+
+The Lord of Yoga (Yogeśvara): The Lord, Who is the Treasury of Wisdom, Prowess, Empire, Energy and Power,[^gov_18_75_2]—LORD KRISHṆA.
+
+[^gov_18_75_2]: Vide verses 6 and 18, Bk. X, where 'Yoga' was explained by Rāmānuja as meaning the 'union' of divine attributes with Divinity (=the God of Perfect Qualities).
+
+What He (Kṛishṇa) in person did discourse, I directly heard (by means of the boon of the clairaudient faculty conferred on me by Vyāsa for the time being).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“By the grace of Maharshi Vedha-Vyaasa, I (Sanjaya) directly heard this supremely mysterious Yoga, personally delivered by Bhagavaan Sri-Krishna Himself, the Supreme Lord of all Yoga (Bhagavaan Sri-Krishna is ShaadguNya-pari-puurna - Master of Jnaana, Bala, AiSwarya, Viirya, Sakthi, Theja – Knowledge, Strength, Sovereignty, Valour, Power, Splendour).
 </details>

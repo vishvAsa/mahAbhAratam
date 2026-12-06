@@ -100,7 +100,11 @@ Sri Krsna explains why this is repeatedly said:
 
 <details><summary>Govindacharya</summary>
 
-'Equanimous, (yogastha), Dhanañjaya!footnote{An epithet of Arjuna, lit: 'the despiser of wealth.'} and without attachment, do works. The equal mindedness as regards fulfilment or failure, is called yoga.'
+'Equanimous, (yogastha), Dhanañjaya![^gov_v_2_48_1] and without attachment, do works. The equal mindedness as regards fulfilment or failure, is called yoga.'
+
+[^gov_v_2_48_1]: An epithet of Arjuna, lit: 'the despiser of wealth.'
+
+Poised in Yoga (steady-minded), and renouncing attachment for realm, relations &c, engage in acts such as war etc. Engage in it equally unconcerned whether success or failure may attend. This balanced attitude of the mind as regards successes or failures is called 'yoga.' It is calmness in the mind giving it steadiness, so as not to get disturbed whatever may happen, be it fulfilment or disappointment.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -216,4 +220,9 @@ use of the word योग as meaning सिद्ध्यसिद्धिस�
 there ‘अथ योगानुशासनम्’ is the first sutra and the second sutra is ‘योग:  
 चित्तवृत्तिनिरोध:’. This is also to be understood in the same way and is  
 indicated as चित्तसमाधानम्.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Dhanamjaya! (Arjuna, who conquered a lot of wealth) Abandoning all attachment and well established in Yoga (Karma-Yoga), perform all prescribed duties, accepting success and failure with an equipoised mind. Evenness of mind in case of success and failure, is called Yoga (the Karma-Yoga proper).
 </details>

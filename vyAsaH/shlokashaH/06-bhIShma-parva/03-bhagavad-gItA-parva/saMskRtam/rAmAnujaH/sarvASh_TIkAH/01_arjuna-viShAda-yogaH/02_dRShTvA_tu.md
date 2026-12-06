@@ -21,3 +21,8 @@ title = "02 दृष्ट्वा तु"
 
 Sañjaya replied:—"King Duryodhana, then, (thy son), surveying the Pāṇḍava forces marshalled, approached his preceptor (Droṇa)footnote{The Brāhmaṇa instructor of the Pāṇḍavas and the Kauravas in military sciences.} and addressed him thus:—
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Sanjaya said: “King DhuryoDhana, having seen the amazing battle formation of the Paandava-s, approached his Aachaarya, DhroNa and said:
+</details>

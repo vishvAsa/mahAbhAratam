@@ -146,6 +146,16 @@ Again it is stated: 'I am the origin of all; from me proceed everything; thinkin
 <details><summary>Govindacharya</summary>
 
 'So be it, Kuru-Chief! I will unfold to Thee My blessed glories, in their salient points; (for) there is no end to My Infinity.'
+
+O, Chief of Kurus! My glories are illustrious. By salient features are meant those prominent expressions of My glories as will be declared in : 'I am, of the household priests, the Chief etc.,' (Gītā,-X-23¼). A few important instances alone in the world, I am going to cite; for it would not be possible to tell all, or hear all, as they (the glories) are exhaustless.
+
+By vibūtitva is meant the being governed (i. e., all the Kosmos is under His government), for after stating that 'Decision etc.,' (Gītā, X-4) of beings,—their manifold dispositions—all 'come forth from Me alone, it was then declared:
+
+'Whoso comprehends the truth of My Vibhūti and Yoga etc.' (Gītā, X-7).
+
+Similarly, to show that by the term Yoga, the being the Creator etc., was meant, and by the term Vibhūti, the governance of such creation by that (Creator), the verse:
+
+'I am the Origin of all, from Me all operates. So do the wise know Me, and, with thoughts steeped in devotion, worship Me' (Gītā: X-8), undertook.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -565,4 +575,9 @@ word विभूति here.
 वात्सल्यादि कल्याणगुणगणयोगम्’. And here it is said योगशब्दनिर्दिष्टं स्रष्टृत्वादिकम्. These two explanations  
 are not contradicting as both places the word आदि includes everything else. That is way in the  
 7th sloka, एतां विभूति योगं च (10-7), bhashya summarises as मम हेय प्रत्यनीक कल्याण गुणगणरूपं योगं च.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “Wonderful! (you alone are interested in knowing about Me, unlike any of the other general public). O Arjuna! Certainly I will (Bhagavaan Sri-Krishna) tell you, Kuru-SreshTa (the best in Kuru-vamSa), all about My auspicious manifestations. Only the prominent manifestations will be told to you, as there is no end to the extent of all My Divine manifestations (as there are Millions of them).
 </details>

@@ -83,6 +83,14 @@ That Dhrti by which one maintains the activities of the mind, the vital force et
 <details><summary>Govindacharya</summary>
 
 'That is Tāmasa-Purpose, Pārtha! by which the fool doth not shake off slumber, dread, grief, despair and folly.'
+
+Svapnam=slumber, or sleep.
+
+Madam=folly arising from the enjoyment of objects. The fool or the ill-wise man (durmedhāḥ) does not hinder the mind and other life-forces in him dragging him into sleep and surrounding him with fancies. He abets them in their coursings in that direction.
+
+The terms, dread, grief and despair symbolize the objects which cause these feelings.
+
+The sustenance of the powers of the mind, life etc., which occupy themselves along these lines is the Rājasa-Purpose or Will.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -261,4 +269,11 @@ Things which cause fear are strong antagonism etc which arise out of durmaana or
 य etc. - when money is spent in a  
 
 wasteful way etc.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna) That persisting perseverance (DhRuthi, firmness) is Thaamasik, by which an evil-minded person (with perverted intelligence) cannot give up (the negative qualities) over-sleeping, fear, sorrow, depression and arrogance.
+
+(Arrogance is arising out of excessive indulgence in sense-gratification, through mind, speech and the body, by any and all artificial and unholy means, which may even be forbidden by scriptures. Thaamasik people lead a life full of fear – fear of losing their wealth, their power and ultimately death, whereas a Surrendered-Soul lives a life filled with peace and tranquility, and will welcome death, which brings a closure to this material life and opens up the doors to an eternal life filled with unending bliss in Sri-VaikunTam, and blesses us with an opportunity to do eternal service to our Divine Parents – Sri Maha-Lakshmi and the Supreme Lord Sriman-Narayana in Sri-VaikunTam).
 </details>

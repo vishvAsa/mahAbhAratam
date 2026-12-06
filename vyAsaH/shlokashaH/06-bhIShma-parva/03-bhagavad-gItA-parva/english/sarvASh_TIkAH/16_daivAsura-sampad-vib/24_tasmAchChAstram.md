@@ -37,6 +37,10 @@ The Divine and the Demoniacal. ,
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 So let the Scriptures be your authority in ascertaining what ought to be done and what ought not to be done. Having known what has been prescribed by the Scriptures, you should act in this matter.
+
+The conclusion reached is being stated: So let etc. "This ought to be done, and this ought not to be done"—in ascertaining this, the Scriptures, viz., Śruti, Smṛiti and the Purāṇas, are your sole authority. Therefore, having known the work prescribed by the Scriptures, you should do work according to your fitness, in this matter, in this sphere of work, to which you belong; for purification of the mind, perfect knowledge and Liberation spring from that.
+
+By differentiating between the divine and the demoniac wealth, it is shown in the sixteenth chapter that the pure-souled alone are fit for the knowledge of Truth.
 </details>
 
 <details><summary>Telang</summary>
@@ -84,4 +88,42 @@ Therefore in discriminating between w hat should be done and what should not be 
 [^telang_16_p1_n20]: I. e. of God.
 
 [^telang_16_p1_n21]: The commentators render the original here by 'the paths of life and death,' or 'path to hell.'
+</details>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee to do work here, having ascertained what hath been declared by the ordinances of the scriptures.'" [^g6_6_40_1_n1] [^g6_6_40_1_n2] [^g6_6_40_1_n3]
+
+[^g6_6_40_1_n1]: I adopt Sankara's explanation of the last compound of the first line of this sloka, Sreedhara explains it differently.
+
+[^g6_6_40_1_n2]: Prabritti I render "inclination" and Nivritti as "disinclination." The inclination is, as all the commentators explain, towards righteous actions, and the disinclination,--consequently, is about all unrighteous actions. K. T. Telang renders these words as "action" and "inaction". Mr. Davies, following the French version of Burnouf, takes them to mean "the creation and its end."
+
+[^g6_6_40_1_n3]: Sankara seems to connect the genitive Jagatas with achitas Sreedhara connects it (which is natural) with Kshayaya, which I accept.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+So let the Shâstra be thy authority in ascertaining what ought to be done and what ought not to be done. Having known what is said in the ordinance of the Shâstra, thou shouldst act here.
+
+> *Note:* Here: in this world.
+
+*The end of the Sixteenth Chapter designated: The Classification of the Divine and the Non-Divine Attributes.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Therefore let the Scriptures be thy authority, In determining what ought to be done, or what ought not to be done. Knowing what hath been
+
+declared by the ordinances of the Scriptures, thou oughtest to work in this world.(24)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Therefore let the Scriptures be thy authority, in determining what ought to be done, or what ought not to be
+
+done. Knowing what hath been declared by the ordinances of the Scriptures, thou oughtest to work in this world. (24)
+
+**तस्मात्** therefore; **शास्त्रं** Shâstra **प्रमाणं** authority; **ते** of thee; **कार्याकार्यव्यवस्थितौ = कार्यस्य च अकार्यस्य** **च व्यवस्थितौ** of duty, and, of non-duty, and, in the determination; **ज्ञात्वा** having known; **शास्त्रविधानोक्तं = शास्त्रस्य विधानेन उक्तं** of Shâstra, by the rule, spoken **कर्म** action **कर्तुम्** to do **इह** here; **अर्हसि** oughtest.
+
+**
 </details>

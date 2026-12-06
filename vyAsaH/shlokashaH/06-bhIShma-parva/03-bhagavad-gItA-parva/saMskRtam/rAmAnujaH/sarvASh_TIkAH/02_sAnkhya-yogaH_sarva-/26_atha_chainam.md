@@ -86,6 +86,8 @@ because, birth and death are inevitable for the body, whose nature is modificati
 <details><summary>Govindacharya</summary>
 
 'If thou wouldst think this (ātmā) as repeatedly taking births and repeatedly dying, even then hast thou, O mighty-armed! no reason to grieve.'
+
+If thou wouldst still consider this ātmā to be the body itself subject to constant births and deaths, in other words that it is not a distinct principle—according to the given definition—from body, even then it cannot form a ground for thy grief, for then you must know that for bodies undergoing constant changes, 'births and deaths' is a law of nature which cannot be averted.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -224,4 +226,9 @@ of dying or killing others! And it is अवर्जनीय Because it is
 vinasha cannot be avoided and so even if you think body only is atman, you should not grieve in what is implied here.
 
 This is the anvaaruhya vaada – or naastika vaada done here and now how is it that it will definitely get destroyed is explained in the next sloka.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Arjuna! (what is the use of your being called mahaa-baahu, one with great arms, if you do not want to take part in this most important war that is going to decide what Dharma and ADharma are) Even if you consider that this Self as constantly born and dying (like this body), still you should not grieve for it (as it will be born again after death, just like a body comes into existence, disappears and reappears as another body).
 </details>

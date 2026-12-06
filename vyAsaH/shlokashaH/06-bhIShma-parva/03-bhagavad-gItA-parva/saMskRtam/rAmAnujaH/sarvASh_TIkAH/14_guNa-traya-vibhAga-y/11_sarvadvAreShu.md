@@ -39,6 +39,10 @@ title = "11 सर्वद्वारेषु"
 <details><summary>Govindacharya</summary>
 
 'When intelligence is seen to shine through all the avenues of this body, then it is to be known that Satvam is regnant'.
+
+That such is the case has to be inferred from the knowledge we have of (visible) effects (produced thereby):
+
+When jñāna (understanding) or intelligence is seen to shine through all the channels of knowledge, the eye and the rest, producing a right conception of things, then it is to be inferred from this that Satvam is in the ascendant.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -135,4 +139,11 @@ takes on many bodies – like सौभरि ऋषि – differences in quali
 That is indicated as अस्मिन् देहे – in that specific body.  
 
 When there is prakaasha – we say something flashed to us – then satva is high we can infer. All good jnanas – which reveal real true nature of objects is due to satva. When such knowledge arises, we can infer that satva is high.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“When Knowledge, as light, is illuminating from all the gateways (the 5 Senses-of-Jnaana – skin, eyes, ears, tongue and nose), then we should understand that Saththva GuNa is prevailing by dominating over the other two GuNa-s - Rajas and Thamas.
+
+(In this context, Srimath-Bhagavatham Canto-9, Chapter 6 states that: A great Sage, Saubhari, had taken many forms, with many bodies, all at the Same Time. All those different bodies, can still be functioning independently, with any one of the Three GuNa-s overpowering the other two GuNa-s in all those individual bodies).
 </details>

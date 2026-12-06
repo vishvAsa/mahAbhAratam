@@ -81,5 +81,26 @@ Granted that the self being without Gunas, does not act; but how is it possible 
 
 <details><summary>Govindacharya</summary>
 
-'As, being subtle, the all-pervading ākāṣa (space) is soiled not, so is ātma tainted not, though everywhere present in body.'
+‘When he percieves the diversity of existence centred in the unity; that from thence (unity) alone is expansion, then doth he attain to brahma (soul).’
+
+Diversity (pṛithag-bhāva) is the diversity such as being deva, being man, being short, being tall etc., seen in the variety of existences such as deva and the rest,—existences constituted of the dual principles of prakṛiti (matter-stuff) and purusha (spirit-stuff)
+
+Eka-stham = centred in the unity = the unic principle (=eka-tatva) = the matter-stuff not the soul-stuff.
+
+Expansion (vistāra) is the multiplication of differentiated existences to run on in successive form-manifestations such as children, grand-children etc., all emanating from that unic matter-principle. Whoso thus perceives that all differences have their origin in matter, (not ātma), attains to brahma, i. e., realizes ātma in its state of infinitely expanded consciousness.
+
+This exalted ātma (=param-ātma) has now been defined as of a nature distinct from that of the body.
+
+Though stationed in the body, ātma is inexhaustible or devoid of exhaustion (=perishment) inasmuch as it did not begin (at any point of time). (The meaning is that infinite in time means infinite in nature).
+
+Quality-less=Destitute of satva and other qualities.
+
+And therefore acts not and is tainted not i. e., is not affected by the properties of the body.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Arjuna, Kunthi’s son) Paramaathma – Bhagavaan Sri-Krishna (superior to and Master of both the Chethana Souls and Achethana PrakRuthi), even though residing in all the beings (as Antharaathma), is Immutable (Avyaya), without a beginning (anaadhi) and being devoid of any and all GuNa-s (like Sathva, Rajas, Thamas), and He neither does anything nor gets tainted, by being in the body.
+
+(Bhagavaan Sri-Krishna, being Supreme, the ruler, is Immutable - means not liable to any kind of decay or death. Devoid of GuNa-s means, is of the form of Pure Knowledge and Bliss – Jnaana-Aanandha-maya-dheva. Not having any of the Sathva, Rajas and Thamo GuNa-s because the GuNa-s belong to PrakRuthi. Anaadhithvaath means never created at any point of time, without a beginning and it also means without an end).
 </details>

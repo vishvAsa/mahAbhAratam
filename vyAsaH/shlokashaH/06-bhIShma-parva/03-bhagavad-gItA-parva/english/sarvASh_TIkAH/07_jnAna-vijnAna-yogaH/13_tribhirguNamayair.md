@@ -35,9 +35,30 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 All this world, deluded by these three states composed of the Gunas, does not know Me, who am beyond these and immutable.
+
+Why don't these people know You, the supreme Lord, whose nature is like this? That is being stated: All this world, etc. All this world is deluded by these above-mentioned three kinds of states or dispositions, like passion and avarice, which are composed of the Gunas, which are products of the Gunas. Therefore it (the world) does not know Me—of what nature?—who am beyond, unaffected by, these states, being their ruler, and therefore immutable, i.e., changeless.
 </details>
 
 <details><summary>Telang</summary>
 
 The whole universe deluded by these three states of mind, developed from the qualities, does not know me, who am beyond them and inexhaustible; for this delusion of mine, developed from the qualities, is divine and difficult to transcend.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Deluded by these states, the modifications of the three Gunas (of Prakriti), all this world does not know Me, beyond them, and immutable.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+All this world, deluded by these natures made by the three qualities[^159]knoweth not Me, above the se, imperishable.(13)
+
+[^159]: " Gunas"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+All this world, deluded by these natures made by the three qualities, knoweth not Me, above these, imperishable.(13)
+
+**त्रिभिः** (by) three; **गुणमयैः** (by) the guṇa-made; **भावैः** by natures; **एभिः** (by) these, **सर्वम्** all; **इदं**this; **जगत्** world; **मोहितं** deceived; **न** not;**अभिजानाति** knows well; **माम्** me; **एभ्यः** than these; **परम्** higher; **अव्ययम्** inexhaustible.
 </details>

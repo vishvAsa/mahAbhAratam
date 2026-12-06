@@ -74,6 +74,10 @@ In the case of such devotees aspiring after eternal union with Me, I Myself unde
 <details><summary>Govindacharya</summary>
 
 'Whoso, personages, devoutly meditate on Myself, precluded from all else, for such,—the ambitious of eternal unionship with Me,—I undertake to secure that unionship (yoga), and perpetuate it (kshema).'
+
+An-anyāḥ = Who have excluded themselves from all other desires, or whose Centre of Hope and Joy is exclusively Myself and no other. They ever ruminate on My thoughts, for a deprivation of such thinking would, in their case, be cessation of their very being itself. Hence, incessant pondering over Me is to them an end in itself. Whoso, Mahātmas of this description, devoutly contemplate Me *i. e.*, wholly contemplate Me, *i. e.*, contemplate Me in My fullness and entirety (*paritaḥ upāsate*) as possessed of all the glorious (Divine) attributes, and in My relation to all Kosmic glories,—whoso, Mahātmas, contemplate Me thus—and who aspire for eternal fellowship with Me, I Myself accomplish that end (*yoga*) for them,—from which there is no returning,—and I do (further) preserve that relationship in perpetuity (*kshema*).[^gov_9_22_1]
+
+[^gov_9_22_1]: Sch: ' *Yoga*z *lābhasya labdhas syāt, kshemo labdhasya rakshaṇam.*'
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -326,4 +330,11 @@ such Bhagavan says HE will take care of योगक्षेम – योग�
 greatness of such devotees.
 
 The meaning of वहामि is ददामि – I will give them.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“There are some devotees, who leave everything other than Me, think of Me and worship Me only (Bhagavaan Sri-Krishna) with pure love and craving for eternal union with Me. Such parama-aikaanthika devotees’ (singularly dedicated to Bhagavaan Sri-Krishna) Prosperity and Welfare (Yoga and Kshema - granting what they do not have and protecting what they already have) are completely looked after by Me.
+
+(A devotee with unalloyed Pathivratha-Bhakthi towards Bhagavaan Sri-Krishna is sure to attain Salvation at the end of this life itself. In a spiritual sense, Yoga is granting those devotees Salvation - the Lord gives them Himself, and Kshema is to make sure that they will Never return to the world of mortals, to go through all the miseries of the life on Earth and they are never separated from Him. In a material sense, Yoga is providing such devotees all the physical prosperity like houses, wealth etc.., and Kshema is to protect their houses, wealth etc.., This verse is known as the crest-jewel of the entire Bhagavad-Gita, the most precious central-Piece of Bhagavad-Gita, which talks about “Ananya-Bhakthi, leading to SaraNagathi, that guarantees Salvation to one and all, at the end of this life, irrespective of our family-of-birth, gender and past sins).
 </details>

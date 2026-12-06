@@ -38,3 +38,23 @@ title = "28 कृपया परयाऽऽविष्टो"
 
 [^telang_1_p6_n3]: The words in this list include all standing in similar relationships to those directly signified.
 </details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Deeply moved to pity, thus uttered in sadness:
+
+Arjuna said:
+
+Seeing these my kinsmen, O Krishna, arrayed,eager to fight,(28)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Deeply moved to pity, this uttered in sadness:
+
+Arjuna said:
+
+Seeing these, my kinsmen, O Kriṣhṇa , arrayed eager to fight,
+
+**कृपया** by pity; **परया** (by) extreme; **आविष्टः**entered (filled); **विषीदन्** sorrowing; **इदम्** this; **अब्रवीत्** raid; **अर्जुनः** Arjuna; **उवाच** said; **दृष्ट्वा** having seen; **इमं** this; **स्वजनम् = स्वस्य जनम्** of one's own, people; **कृष्ण** O Kriṣhṇa; **युयुत्सुं** wishing to fight; **समुपस्थितम्** standing together.
+</details>

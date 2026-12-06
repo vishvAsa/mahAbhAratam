@@ -99,6 +99,10 @@ Further,
 <details><summary>Mahadeva Sastri</summary>
 
 The sages attain Brahman's bliss,—they whose sins have been destroyed and doubts removed, who are self-controlled and intent on the welfare of all beings.
+
+Sages (Rishis): men of right knowledge and renunciation. Intent, &c.: injuring none.
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -126,4 +130,9 @@ The sages attain Brahman's bliss,—they whose sins have been destroyed and doub
 त एव ब्रह्म-निर्वाणं कैवल्यं लभन्त इत्य् अर्थः ।  
 उक्त-विशेषण-विशिष्टत्वेन काम-क्रोध-वेग-कुण्ठनकारिणाम् ऋषीणाम् अपि  
 देह-पत-नानन्तरम् एव कैवल्यावाप्तिः नार्वागित्युएवं प्राप्ते तत्रोच्यते—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+लभंत इति । ऋषयः वाक्यार्थज्ञानसंपन्नाः निर्वाणं ब्रह्म मोक्षं लभंते प्राप्नुवंति । कथंभूताः ऋषयः । क्षीणकल्मषाः क्षीणं विवेकज्ञानेन नाशितं कल्मषं जन्ममरणबीजभूतं अज्ञानं येषां ते । पुनः कथंभूताः ऋषयः । छिन्नद्वैधाः छिन्नं गतं द्वैधं संशयः येषां ते। पुनः कथंभूताः । यतात्मानः यतः संयतः आत्मा अंतःकरणं येषां ते। पुनः कथंभूताः ऋषयः । सर्वभूतहिते सर्वाणि च तानि भूतानि च सर्वभूतानि सर्वभूतानां हितं सर्वभूतहितं तस्मिन् रताः तत्पराः ।
 </details>

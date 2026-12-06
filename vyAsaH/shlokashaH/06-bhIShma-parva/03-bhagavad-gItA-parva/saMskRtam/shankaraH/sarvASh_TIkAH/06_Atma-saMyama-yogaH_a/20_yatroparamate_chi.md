@@ -95,6 +95,10 @@ title = "20 यत्रोपरमते चित्तम्"
 <details><summary>Mahadeva Sastri</summary>
 
 When thought is quiescent, restrained by the practice of Yoga; when, seeing the Self by the self, he is satisfied in his own Self;
+
+When the mind is restrained from all quarters by practice of Yoga, the Yogin sees the Self—the Supreme Intelligence (chaitanya) and the All-resplendent Light—by self (the antaḥkaraṇa, the inner sense), by the mind which has been purified by samâdhi, and attains satisfaction in the Self.
+
+And:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -133,4 +137,15 @@ When thought is quiescent, restrained by the practice of Yoga; when, seeing the 
 तत्-पद-लक्ष्यं परमात्मानं त्वं-पद-लक्ष्ये प्रत्यगात्मन्य-प्रतिबद्धापरोक्षतया पश्यंस्तुष्यति अखण्डानन्द-भरितो भवति तदा मत्-स्वरूपो भवतीत्यर्थः ।  
 ऽजीवात्म-परमात्मैक्यावस्था त्रि-पुटि-रहिता परमानन्द-स्वरूपा शुद्धचैतन्यात्मिका समाधिःऽ इति श्रुतेः ।  
 आत्मनि तुष्यतीति यद् उक्तं तद्विवृणोति—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२० ॥ निवृत्तिकेन तु चित्तेन स्वरूपसुखानुभव इति । यद्यपि स्वरूपसुखं स्वरूपचैतन्येनैवानुभवितुमर्हं तथापि सवृत्तिकस्य चित्तस्य तद्विरोधिलात्तद्विपरीतस्यान्यव्यतिरेकाभ्यां भवति साधनत्वमिति भावः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यत्रेति सप्तमी । यत्र यस्मिन्नन्तःकरणपरिणामे योगसेवया योगाभ्यासपाटवेन जाते सति चित्तं निरुद्धं सदुपरमते निरिन्धनामिवत्तमशिलोपरिक्षिप्तजलवचोपशाम्यति । निर्वृत्तिकतया सत्त्ववृत्तिनिरोधरूपेण परिणतं भवतीति यावत् । यत्र च यस्मिश्च परिणामे सति आत्मना रजस्तमोनभिभूतशुद्धसत्त्वमात्ररूपेणान्तःकरणेन आत्मानं प्रत्यक्चैतन्यमखण्डानन्दघनं पश्यन्नुपलभमानः तत्रैवात्मनि तुष्यति, तमन्तःकरणपरिणामं योगं विद्यादिति चतुर्थश्लोकेनान्वयः ।  
+आत्मन्येव तोषे हेतुमाह—
 </details>

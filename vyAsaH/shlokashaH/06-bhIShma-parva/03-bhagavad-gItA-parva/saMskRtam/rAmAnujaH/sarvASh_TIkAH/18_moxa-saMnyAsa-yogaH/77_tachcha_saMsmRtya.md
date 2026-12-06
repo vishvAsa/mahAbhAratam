@@ -44,5 +44,20 @@ Why say more;
 
 <details><summary>Govindacharya</summary>
 
-And that,—Hari's most Miraculous Figurefootnote{The Form displayed to Arjuna in the manner described in Book XI.}—strikes me, Great King! with astonishment, the more I recall (it); and again and again do I exult.
+And that,—Hari's most Miraculous Figure[^gov_v_18_77_1]—strikes me, Great King! with astonishment, the more I recall (it); and again and again do I exult.
+
+[^gov_v_18_77_1]: The Form displayed to Arjuna in the manner described in Book XI.
+
+That (kosmic) Figure (or Form) of Hari, the most glorious (or godly=aiṣvaram), and marvellous, which was revealed to Arjuna,[^gov_18_77_1] and which I gazed on (with the celestial eye). The more and more I recall it (in my thought) the more filled with rapturous transport I do become. So becoming, I again marvel (at that strange Transcendental Spectacle). Marvelling, I again am transported with delight.
+
+[^gov_18_77_1]: The Form displayed to Arjuna in the manner described in Book XI.
+
+Why expatiate on this topic?
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O King DhRutharaashtra! I (Sanjaya) am recollecting again and again that most marvelous form of Sri-Hari (the great ViSwa-Ruupam shown by Bhagavaan Sri-Krishna, which is more wonderful than the actual words of Bhagavad-Gita) and I (Sanjaya) rejoice again and again, with a great feeling of amazement.
+
+(Bhagavaan Sri-Krishna’s Cosmic-Form / ViSva-Ruupam never seen before)
 </details>

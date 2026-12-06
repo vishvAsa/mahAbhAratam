@@ -194,4 +194,21 @@ When there is no possibility of another being eal toYou, kutah eva, how at all; 
 <details><summary>Mahadeva Sastri</summary>
 
 Thou art the Father of this world, moving and unmoving. Thou art to be adored by this (world), Thou the Greatest Guru; (for) Thy equal exists not; whence another, superior to Thee, in the three worlds, O Being of unequalled greatness?
+
+Thy equal exists not: for there cannot be two Ísvaras or Lords; if there were more than one Ísvara, the world could not get on as it now does.[^ms_11_43_1] When even Thy equal exists not, how can there exist a being superior to Thee?
+
+[^ms_11_43_1]: When one Isvara desires to create, another may desire to destroy. There is no guarantee that all the different Isvaras would be of one mind; and as they would all be independent of each other, the effort of one Isvara in one direction would be neutralised by that of another in the opposite direction. The world could not exist as it exists now.—(A.)
+
+Because it is so,
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अस्य चराचरस्य लोकस्य पिता त्वमसि; तथा अस्य लोकस्य पूज्यश्चासि; तथा गुरुः शास्त्रोपदेष्टा; तथा गुणैः स्वरूपतः कर्मणा च गरीयान् श्रेष्ठतरोऽसि । अत्र च पितृत्वादिषु चतुर्वेकैकमेव सभक्तिविश्वासप्रणामार्हताप्रयोजकम्; किमुत चत्वार्यप्येकत्र . स्थितानि ! तादृशे त्वयि परिहासममत्कारं च कुर्वन्मोद्दतो हा हतोऽहमित्यर्थः । किं च परिहासगोष्ठी समानयोरेव लोके भवति; न हि निःसमाभ्यधिकस्य परमेश्वरस्य तवाहं वराकः समान इत्यभिप्रेत्याह- न त्वत्सम इति ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ख्ये त्वत्समः त्वया समः त्वत्समः त्वत्तुल्यः अन्यः पुरुषः नास्ति । त्वत्तः अभ्यधिकः अधिकपराक्रमः कुतः कस्मात् हेतोः भवति ? अपि तु न भवतीत्यर्थः ।  
+एवं क्षमापयित्वा प्रार्थनां कुरुते अदृष्टपूर्वमिति । अहं अदृष्टपूर्वं केनापि
 </details>

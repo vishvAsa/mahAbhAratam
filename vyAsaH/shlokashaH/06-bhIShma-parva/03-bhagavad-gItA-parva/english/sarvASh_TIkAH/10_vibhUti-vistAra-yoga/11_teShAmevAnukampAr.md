@@ -35,6 +35,8 @@ title = "11 तेषामेवानुकम्पार्थमहमज�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Just to bless them, I, residing in their intellect, destroy the darkness born of ignorance by the resplendent light of knowledge.
+
+And having given him the Yoga of understanding, I make it last till he attains realization, and destroy his mundane existence that results from ignorance. This is being stated: Just to bless etc. Just to bless, favour, them, I destroy the darkness called mundane world, born of ignorance. Remaining where, or by what means do You destroy the darkness? That is being answered: Residing in their self, in the functions of their intellect, and by the resplendent, shining, light of knowledge.
 </details>
 
 <details><summary>Telang</summary>
@@ -50,4 +52,28 @@ And remaining in their hearts, I destroy, with the brilliant lamp of knowledge, 
 [^telang_10_p1_n4]: The words are also otherwise construed, 'The four ancients (Sanaka, Sanandana, Sanâtana, Sanatkumâra) and the Manus.' According to the later mythology the Manus are fourteen.
 
 [^telang_10_p1_n5]: By the mere operation of my thought. As to ancients, cf. Aitareya-âranyaka, p. 136.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Of them, for compassion's sake.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Out of mere compassion for them, I, abiding in their hearts, destroy the darkness (in them) born of ignorance, by the luminous lamp of knowledge.
+
+> *Note:* Luminous lamp of knowledge—characterised by discrimination; fed by the oil of contentment due to Bhakti; fanned by the wind of absorbing meditation on Me; furnished with the wick of pure consciousness evolved by the constant cultivation of Brahmacharyam and other pious virtues; held in the reservoir of the heart devoid of worldliness; placed in the wind-sheltered recess of the mind, withdrawn from the sense-objects, and untainted by attachment and aversion; shining with the light of right knowledge, engendered by incessant practice of concentration.—Sankara.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Out of pure compassion for them, dwelling within their SELF, I destroy the ignorance-born darkness by the shining lamp of wisdom.(11)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Out of pure compassion for them, dwelling within their SELF, I destroy the ignorance-born darkness bythe shining lamp of wisdom. (11)
+
+**तेषाम्** of them; **एव** even; **अनुकंपार्थं = अनुकम्यायाः अर्थं** of compassion, for the sake; **अहं** I; **अज्ञानज= अज्ञानात् जातं** from unwisdom, born; **तमः** darkness; **नाशयामि** (I) destroy; **आत्मभावस्थः = आत्मनः भावे स्थितः** of the self, in the nature, seated; **ज्ञानदीपेन = ज्ञानस्य दीपेन** of wisdom, with the light; **भास्वता** (with the) shining.
 </details>

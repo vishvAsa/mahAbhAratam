@@ -58,4 +58,31 @@ Hence, in an aspirant for liberation, there should be no attachment to rituals o
 <details><summary>Govindacharya</summary>
 
 ‘To those, covetous of pelf and power, with hearts enslaved by them, no settled conviction can arise in their minds.’
+
+Pushpitām = Flowery, or that, whose fruit is no more than the flower itself. And therefore the flowery langauge is that which is pleasant to hear, (like, it is pleasant to look on a flower),—a mere superficial pleasure (an empty talk). This, the unwise or those of little understanding prate;— this, which has concern with the acquirement of pelf and power.
+
+Veda-vāda-ratāḥ : those who are addicted to those parts of the Vedas which treat of rewards like svarga &c. (sensuous enjoyments).
+
+N-ānyad astīti vādinaḥ : are those who contend that no higher goal exists surpassing svarga and similar states.
+
+Kāmātmānaḥ: are those whose minds are engrossed in appetites (material).
+
+Svarga-parāḥ : are those whose attention is entirely given to svarga, or who ever ruminate on thoughts of Svarga.
+
+Janma-karma-phala-pradām: that which relates to acts which would bring about the fruit that would result again in re-birth. Kriyā-viśesha-bahuḷām :—(passages) full of discussing the manifold rites or sacrificial acts (requisite to complete a Sacrifice), in the absence, because of tattva-jñāna = knowledge of (spiritual) Principles.
+
+All this talk is with reference to the goal, viz: of acquiring opulence and power.
+
+To those then, whose hearts are captivated by pelf and power, and whose light of understanding is dimmed and dazed by the discourses on subjects relating to these aims, no certain resolve, as that which was mentioned (verse 41, ante), can enter their minds (samādhi).
+
+Samādhi means mind, for the mind is that in which ātma-jñāna or knowledge of ātmā is collected, rested or gathered together (samādhīyate). The sense is that at no time, to such people, comes that understanding or wisdom or conviction, which looks on work as the means to moksha (freedom from material connections),—work which may be performed, founded or based upon real definite convictions regarding ātmā.
+
+Hence the moksha-aspirant ought not to connect himhimself with kāmya-karmas (acts or rites which bring carnal desires.)
+
+Why do the Vedas, then, which, more than a thousand mothers and fathers, are supposed to have much tender regard and concern in the matter of souls' Salvation, busy themselves in lengthily expounding such rites (works) as would produce but poor harvest (compared with moksha) and re-births following in their train? And how can such Veda-ordained rites be considered as fit to be rejected? The reply is:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“For all those whose minds are too attached to material prosperity and sense-gratification and who are mesmerized by such flowery words (of the academic Vedhic scholars), the determination to have a properly cultivated intellect, will not happen (to attain Liberation from the repeated cycles of Birth-&-Death and attain Sri-VaikunTam).
 </details>

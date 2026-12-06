@@ -119,6 +119,24 @@ Sri Krsna elaborates this point again:
 <details><summary>Govindacharya</summary>
 
 'He, whose all-acts are devoid of desire and delusion (saṅkalpa),—the wise say—is the enlightened man, whose works are burnt up in the fire of wisdom.'
+
+How is wisdom-aspect tenable, to an act which is actually visibly performed? Reply:
+
+Kāma, desire, is the attachment (i. e., longing) for fruit. Saṅkalpa is delusion, imagining, or fancy. Delusion is the fanciful or wrong notion in one's mind. The fancying (saṅkalpa) here alluded to consists in the thought which identifies ātma with prakṛiti (matter), and its (the latter's) guṇās (qualities), and mis-conceiving them all as one (principle).
+
+To the moksha-aspirant, all the nitya[^gov_4_19_1], naimittika[^gov_4_19_2] etc., frugiferous (kāmya) acts, necessitating the worldly activities such as earning money etc., for their sake, are devoid of desire (kāma).
+
+[^gov_4_19_1]: Vide note 2, p: 97.
+
+[^gov_4_19_2]: Vide note 2, p: 97.
+
+To him, those acts are further exempt from fancies (saṅkalpa), because he performs them with the distinct knowledge he has of ātma, as contrasted with matter (prakṛiti).
+
+Whoso does work in this fashion—work involving meditation of ātma-wisdom—the wise, or truth-knowers consider him as one, whose all past deeds have become consumed in the fire of that (ātma)-wisdom.
+
+Hence to work, is assignable a knowledge-(or-wisdom)-aspect.
+
+The same subject is further elaborated;
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -306,4 +324,11 @@ about karmayoga which is the means to attain such a knowledge are called as त�
 अतः कर्मणो ज्ञानाकारत्वम् उपपद्यते – Because of all these, the fact that karma is ज्ञानाकार is  
 
 reasonable.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The intelligent people will consider only that person as a learned one, whose undertakings are completely devoid of any desire, free from any delusion (who will not misidentify body as Soul) and whose actions are all purified in the fire of knowledge.
+
+(Whenever a person misidentifies the Soul with the Material Nature – PrakRuthi and its GuNa-s, it is Sankalpa. That is why Sankalpa-thyaagam is a must for all spiritual aspirants, and all Nithya, Naimiththika and Kaamya-Karma-s, are done as an offering to the Supreme Lord Sriman-Narayana / Bhagavaan Sri-Krishna, for His own Pleasure).
 </details>

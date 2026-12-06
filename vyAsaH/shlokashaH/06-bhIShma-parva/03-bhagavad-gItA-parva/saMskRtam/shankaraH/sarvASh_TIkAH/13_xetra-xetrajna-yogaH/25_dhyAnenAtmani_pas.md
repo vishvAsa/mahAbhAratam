@@ -237,7 +237,16 @@ And anye, others; karma-yogena, through Karma-yoga-action itself being the Yoga:
 
 <details><summary>Mahadeva Sastri</summary>
 
-Yet others, not knowing thus, worship, having heard from others; they, too, cross beyond death, adhering to what they heard.
+By meditation some behold the Self in the self by the self, others by Sânkhya-Yoga, and others by Karma-Yoga.
+
+Now, there are several paths to Self-knowledge, and they are mentioned here as follows:
+
+Meditation (Dhyâna) consists in withdrawing by concentration hearing and other senses into the Manas away from sound and other sense-objects, then withdrawing Manas into the Inner Intelligence, and then contemplating (that Inner Intelligence). Hence the comparison, "the crane meditates as it were; the earth meditates as it were ......the mountains meditate as it were" (Chhà. Up. 7-6-1) Dhyàna is a continuous and unbroken thought like a line of flowing oil. By meditation the Yogins behold[^ms_13_25_1] the Self, the Inner Intelligence, in the self (Buddhi) by the self, by their own intelligence, i.e., by the antaḥ-karaṇa refined by Dhyāna.—Sānkhya consists in thinking thus: 'these, Sattva, Rajas and Tamas, are Guṇas, Ātman is the witness of their acts, eternal, and distinct from the Guṇas.' By Sānkhya-Yoga some [^ms_13_25_2] behold the Self in the self by the self.—Karma is Yoga [^ms_13_25_3], i.e., that Karma or action which is performed in the service of the Lord (Îśvara). Such a course of action is Yoga—only by a figure of speech—inasmuch as it leads to Yoga. Some [^ms_13_25_4] behold the Self by this Yoga of action, which, causing purity of the mind (sattva), gives rise to knowledge.
+
+[^ms_13_25_1]: These Yogins, who are of the highest class of aspirants (uttamâdhikârins) behold the Self, by meditation, to be identical with the Paramâtman.—A.
+[^ms_13_25_2]: These are the aspirants of the middling class (madhyamādhikārins).—A.
+[^ms_13_25_3]: As causing purity of mind, Karma leads to Yoga, to the concentration of mind.—A.
+[^ms_13_25_4]: These are the lowest class of aspirants.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>

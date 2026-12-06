@@ -43,5 +43,33 @@ title = "01 प्रकृतिम् पुरुषम्"
 
 <details><summary>Govindacharya</summary>
 
-'This, the body, Kaunteya! is designated as Kshetra,footnote{Kshetra = matter, body, habitat, field, place or that which is enjoyed. = Capacity, the container.} and he who knows it, as the Kshetrajña ;footnote{Kshetrajñā is the soul, the knower, the conscious dweller or he who enjoys the field (Kshetra) = Informer, the contained.} so say the savants versed (in spiritual lore.)
+‘Matter,—germ and patent; Soul,—bound and free; all's Lord;  
+Work; Mind; Love; such Discourse, Last Division doth afford’.  
+Śrī yogī S. Pārthasārathi Aiyangār.
+
+Of (1) Matter-stuff, of (2) Soul, and (3) How to find the Soul, (4) How Soul is bound, (5) its lib'ration, is Thirteenth's goal.
+
+IN the First Division comprising the First Six Lectures (Psychocrasy), it was shown that there were two Paths, viz., Karma-Yoga and Jñāna-Yoga by which an aspirant can achieve actual soul-realization.
+
+It was also shown that such soul-realization or soul-cognition is ancillary (or stepping-stone) to God-Love known as Bhakti, or the Means by which to reach the Supreme Goal, viz: the Blessed Lord Vāsudeva, Who is Parabrahma.
+
+Next, in the Middle Division, (comprising the Six Lectures, Seven to Twelve, or Theocrasy), the Path of Bhakti or Bhakti-Yoga was propounded,—Bhakti or God-Love, intense and one-pointed, preceded by a true knowledge of the Blessed Lord, and His glory-full Greatness,—the Lord, the aspirant's Exalted End.
+
+It was also shown (in the Middle Division) that Bhakti-Yoga constitutes the Means (also) by which those, ambitious of acquiring wealth (aiṣvarya) and those aspiring for mere soul-enjoyment (kaivalya), can gain their respective desires.
+
+And now in the present (and last) Division, comprising the Third Six Lectures (or Theo-Philosophy, XIII-XVIII.) the topics propounded in the First Two Divisions will be further examined, grouped under the heads of: matter and spirit (prakṛiti-purusha), their union constituting the manifested Kosmos, the nature of Īṣvara (God), the nature of (the Paths, or Means of Salvation) Karma (works), of Jñāna (knowledge), and of Bhakti (Love or Devotion), and how to acquire (and practise) these several Methods.
+
+Of this Third Division, the Thirteenth Lecture undertakes to discuss the following points:
+
+(1). The nature of body (matter) and soul;
+
+(2). The examination into the nature of body (matter);
+
+(3). The means by which to realize the soul (chit) in distinction from body (matter or achit);
+
+(4). The examination into the nature of soul as discriminated from body (matter);
+
+(5). The cause of such distinctive soul's association with matter and,
+
+(6). How the soul per se, may be meditated on.
 </details>

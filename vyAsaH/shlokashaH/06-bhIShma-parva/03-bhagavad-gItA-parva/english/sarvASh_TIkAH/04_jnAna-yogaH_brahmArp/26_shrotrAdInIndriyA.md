@@ -35,9 +35,35 @@ title = "26 श्रोत्रादीनीन्द्रियाण्�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Others offer the ear and other senses as a sacrifice in the fire of self-control; others, again, offer sound and other objects of the senses in the fires of the senses.
+
+Others etc. Others, viz., the Brahmachārins for life, offer as a sacrifice, dissolve, the ear and other senses in the fire of self-control regarding each particular sense. That is to say, restraining the senses, they predominantly lead a life of self-control. Others again, viz., the householders, offer sound and other objects of the senses as a sacrifice in the fires of the senses, i.e., being unattached even at the time of enjoying the sense-objects, they offer sound and other objects of the senses, imagined as oblations, into the senses, imagined to be the fires.
 </details>
 
 <details><summary>Telang</summary>
 
 Others offer up the senses, such as the sense of hearing and others, in the fires of restraint; others offer up the objects of sense, such as sound and so forth, into the fires of the senses.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Others, by means of sacrifice, offer up sacrifices to the fire of Brahma. Others offer up (as sacrificial libation) the senses of which hearing is the first to the fire of restraint. Others (again) offer up (as libations) the objects of sense of which sound is the first to the fire of the senses.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Some again offer hearing and other senses as sacrifice in the fire of control, while others offer sound and other sense-objects as sacrifice in the fire of the senses.
+
+> *Note:* Others offer sound &c.: Others direct their senses towards pure and unforbidden objects, and in so doing regard themselves as performing acts of sacrifice.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Some pour as sacrifice hearing and the other senses into the fires of restraint; some pour sound and the other objects of sense into the fires of the senses as sacrifice; (26)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Some pour as sacrifice hearing and the other senses into the fires of restraint; some pour sound and the other objects of sense into the fires of the senses as sacrifice; (26)
+
+**श्रोत्रादीनि = श्रोत्रं आदिः येषाम् तानि** hearing, the beginning, whose, them; **इंद्रियाणि** the senses; **अन्ये** others; **संयमाग्निषु = संयमस्य अग्निषु** of restraint (concentration), in the fires; **जुह्वति** sacrifice; **शब्दादीन् = शब्दः आदिः येषाम्** **तान्** sound, the beginning, whose, them; **विषयान्** sense objects; **अन्ये** others **इंद्रियानिषु = इंद्रियाणाम् अग्निषु** of the senses, in the fires; **जुह्वति** sacrifice;
 </details>

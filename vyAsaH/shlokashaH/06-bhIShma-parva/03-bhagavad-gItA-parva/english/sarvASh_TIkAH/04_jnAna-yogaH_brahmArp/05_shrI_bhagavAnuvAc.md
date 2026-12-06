@@ -35,9 +35,39 @@ title = "05 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said : Many lives have I passed through as also yourself; I know them all, but you do not know them, O scorcher of foes.
+
+To Arjuna, who thus questioned Him, the Blessed Lord, suggesting that He taught (Vivaswat) in a different form (body), said: Many lives etc. Many lives have I, as also yourself passed through. I know them all, through My undecaying power of knowledge. But you do not know them, being enveloped by ignorance.
 </details>
 
 <details><summary>Telang</summary>
 
 The Deity said: I have passed through many births, O Arguna I and you also. I know them all, but you, O terror of (your) foes! do not know them.
+</details>
+
+<details><summary>Ganguli</summary>
+
+"The Holy One said,--'Many births of mine have passed away, O Arjuna, as also of thine. These all I know, but thou dost not, O chastiser of foes.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: Many are the births that have been passed by Me and thee, O Arjuna. I know them all, whilst thou knowest not, O scorcher of foes.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+Many births have been left behind by Me and by thee, O Arjuna. I know them all, but thou knowest not thine, O Parantapa.(5)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said;**
+
+Many births have been left behind by Me and by
+
+thee, O Arjuna. I know them all, but thou knowest not thine, O Parantapa. (5)
+
+**बहूनि** many; **मे** my; **व्यतीतानि** past; **जन्मानि** births; **तव** thy; **च**.and; **अर्जुन** O Arjuna; **तानि** these; **अहं** I; **वेद** know; **सर्वाणि** all; **न** not; **त्वं** thou; **वेत्थ** knowest; **परंतप** O Parantapa.
 </details>

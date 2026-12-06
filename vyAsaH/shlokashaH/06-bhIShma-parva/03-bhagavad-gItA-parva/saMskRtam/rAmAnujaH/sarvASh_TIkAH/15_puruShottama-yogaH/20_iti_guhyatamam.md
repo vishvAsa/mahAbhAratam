@@ -120,6 +120,22 @@ He gets all spiritual fulfilment by this knowledge, except the direct vision of 
 <details><summary>Govindacharya</summary>
 
 'Thus is this most Occult Science unfolded by Me, O Sinless! Knowing it Bhārata! one shall become wise and shall have accomplished all his work.'
+
+This aforesaid Purushottama-knowledge is now eulogised:
+
+Considering thee sinless i. e., worthy, this Secret of all secret Sciences, viz., the revelation to thee of the Purushōttama-aspect of Myself has been divulged.
+
+He who knows this shall become wise: i. e., he shall have acquired every wisdom which one who aspires to reach Me ought to possess.
+
+He shall have accomplished all his work: i. e., He shall have performed every act of duty which one, of his stamp is expected to perform.
+
+This Stanza informs us that the Purushottama-knowledge—declared in this Lecture—a knowledge learnt from Sāstra, is, alone sufficient to accomplish what is stated in this Stanza (viz., becoming wise etc); and no direct knowledge (or actual witnessing etc., of Purushottama) is demanded (as a sine qua none for growth of spiritual wisdom, and all that may follow thereon).
+
+OM TAT SAT.
+
+Thus closes Discourse Fifteen Named The Purāṇa-Purushottama-Yoga, or The Way to the Primal Spirit Supreme, With Śrī Rāmānuja's Commentary thereon, Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Theosophy of the Upanishads Or the Chants of Śrī Bhagavān The Bhagavad-Gītā.[^gov_15_20_1]
+
+[^gov_15_20_1]: This Lecture contains an explicit explanation of the Three inevitable Postulates, viz., achit (matter) chit (soul) and Īṣvara (God) to render a complete solution of the mystery of Life and Universe. This is the fundamental Thesis of Rāmānuja's Visishtādvaitic Monism.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -434,4 +450,21 @@ Hey Arjuna, by knowing this, you have also become one who has done the required 
 पञ्चदशोऽध्यायः  
 
 www.sadgopan.org Page 52 of 52
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, born in the Bharatha-VamSa) This most mysterious philosophy (this holy scripture – Bhagavad-Gita) is thus imparted by Me (Bhagavaan Sri-Krishna), to you, Arjuna, O sinless one! A person will become truly knowledgeable and would have fulfilled all his duties by completely understanding this philosophy (that the Supreme Lord - Purushoththama is Bhagavaan Sri-Krishna).
+
+(kRutha-kRuthya – accomplished whatever is to be accomplished, will become sThitha-Prajna while still alive, and will get Sri VaikunTa-praapthi after leaving this body, after all the left-over PraarabDha-Karma is exhausted, will do eternal kaimkaryam to our Divine Parents – Sri Maha-Lakshmi and Lord Sriman-Narayana in Sri VaikunTam).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे  
+पुरुषोत्तम-योगो नाम पञ्चदशो ऽध्यायः ॥१५॥
+
+ithi Srimath Bhagavath-Giithasu Upanishathsu Brahma vidhyaayaam Yoga-Saasthre Sri  
+Krishna-Arjuna samvaadhe Purushoththama-Yogo naama panchadhasa:-aDhyaaya: 15
+
+Thus ends the Fifteenth Chapter named Purushoththama Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Bhagavaan Sri- Krishna and Arjuna.
+
+***
 </details>

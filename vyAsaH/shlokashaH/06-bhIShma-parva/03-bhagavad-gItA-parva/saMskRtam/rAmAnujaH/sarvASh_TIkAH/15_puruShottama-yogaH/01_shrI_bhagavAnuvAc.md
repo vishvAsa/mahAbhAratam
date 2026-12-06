@@ -151,7 +151,63 @@ This tree spreads downward with men etc., who are the products of their Karma, a
 
 <details><summary>Govindacharya</summary>
 
-'With root above and branches below, they speak of an Aṣvattha Treefootnote{For yogic interpretation of this Symbol consult Uttara-Gīta : ch : II-15, 17. Also see Simon Magus, p: 78.} indestructible, of which the leaves are the Vedas. Whoso knows this knows the Vedas.'
+'With root above and branches below, they speak of an Aṣvattha Tree[^gov_v_15_1_1] indestructible, of which the leaves are the Vedas. Whoso knows this knows the Vedas.'
+
+[^gov_v_15_1_1]: For yogic interpretation of this Symbol consult Uttara-Gīta : ch : II-15, 17. Also see Simon Magus, p: 78.
+
+Śrī Yāmunāchārya, Gītārtha-Saṅgraha, (Stanza, 19).
+
+Distinct from souls, both stained and cleansed, is the Lord Supreme, For He's in all, props, owns, rules. Such is Fifteenth's theme'. Śrī Yogī Pārthasārathi Aiyaṅgār.
+
+IN the Lecture (XIII), treating of the distinction between the natures of matter and soul in their relationship as Kshetra (the abode) and Kshetrajña (the abider) respectively, it was shown that the association of the pure and infinitely (essentially) conscious soul with matter as represented by the bodies of deva, man etc.,—brought about by his attachment for eons to the qualities (of matter)—was one which has had no beginning.
+
+In the next Lecture (XIV), the points treated of were that:—
+
+(1) This association with matter in both its subtle and manifested forms, due to the attachment which the soul has for (matter's) qualities—is by the decrees of the Blessed Lord Himself (XIV-3 and 4);
+
+(2) The manner, in some detail, in which this association with the qualities is formed (XIV-6 to 25); and that
+
+(3) The method by which to surmount these qualities and realise soul nature is by Loving Devotion to the Blessed Lord (XIV-26-27).
+
+Now in this Lecture (XV), will be shown how the Worshippable Blessed Lord's Sovereign glory of the Universe is constituted of kshara—transient bound souls[^gov_15_1_1]—and akshara—freed souls, for eternity[^gov_15_1_2]—and how from this twofold kshara and akshara souls constituting His Kosmos the Lord differs, He being the Supreme Person (Purushottama), supreme beyond description, and distinguished as He who is endowed with Glorious Attributes, as he Who is exempt from all that is evil. For the elucidation of this truth, the Blessed Lord takes the Aṣvattha Tree as the symbol,[^gov_15_1_3] to represent the evolved material universe as one of bondage (or keeping the kshara souls in bondage) and as one which (i. e., the Tree) the souls ought to exterminate, so that the kshara souls may escape from the bondage (in this Tree of Saṃsāra), to become the akshara souls of His glorious scheme of evolution. And this freedom (from the Tree of Saṃsāra) is to be effected by cutting the Tree asunder by the weapon of non-attachment.
+
+[^gov_15_1_1]: Called Līlā-vibhūti or Bhoga-vibhūti.
+
+[^gov_15_1_2]: Called Nitya-vibhūti-
+
+[^gov_15_1_3]: For yogic interpretation of this Symbol consult Uttara-Gīta : ch : II-15, 17. Also see Simon Magus, p: 78.
+
+The Blessed Lord continued:—
+
+Saṃsāra is emblematized as the Tree Aṣvattha, with root above and branches below. Its indestructible or everlasting nature is declared in the Śrutis thus:
+
+'Having root above, and branches below, this Aṣvattha is primeval'.[^gov_15_1_4]
+
+[^gov_15_1_4]: Kath: Up: VI-1. 'Urdhva-mūlo &c.'
+
+'Whoso, now, knows this Tree, of root above and branches below'[^gov_15_1_5], etc., etc.,
+
+[^gov_15_1_5]: Tait: Aran-I-11 (57). do:
+
+The Tree is said to have the root above, since the four-faced Brahmā (the Demiurge of the Brahmāṇḍa, or a mundane egg) is seated above the seven[^gov_15_1_6] worlds. It is said to have branches below since on earth below, are all its denizens, man, animals, beasts, worms, insects, moths, plants etc.
+
+[^gov_15_1_6]: Bhūr, Bhuvaḥ, Svaḥ, Mahaḥ, Janaḥ, Tapaḥ, Satya.
+
+It is said to be indestructible, (avyayam) or never-ending like a stream flowing for ever, or a Tree which cannot be felled, till the dawning of spiritual illumination which would wean one from (material) clingings.
+
+Chhandāmsi=the Śrutis=the Vedas, which are said to be the Tree's leaves, since the Tree of Saṃsāra flourishes in proportion to the performance of Śruti-enjoined kāmya-karmas (or works performed with a view to obtain material pleasures). Such as are declared in:
+
+'The desirer of riches (prosperity) shall sacrifice a white (victim) for Vāyu (-deva).'[^gov_15_1_7]
+
+[^gov_15_1_7]: Tait: Sam: II-1-1: "Vāyavyam &c."
+
+'The desirer of offspring shall oblate to Indra-Agni in eleven cups (or dishes=kapāla)[^gov_15_1_8] etc.
+
+[^gov_15_1_8]: Tait: Sam: II-2-1. Aindrāgnam &c."
+
+Leaves are supposed to be instrumental in preserving trees.
+
+Whoso has the knowledge of this aforesaid Tree is the knower of the Vedas, since the Vedas teach the way how to fell the Tree. He is called the knower of the Vedas, since a knowledge of the nature of this destructionworthy Tree, is essential as giving the knowledge necessary for felling the same.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -687,4 +743,11 @@ Pranava. It is also going to be said तत: परं तत् परिमा
 म् which does not apply to pranava  
 
 also. For all these reasons, the ashvattha tree said to be known is the nature of samsara only. www.sadgopan.org Page 7 of 52
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “They talk about an imperishable ASvaThtha tree (peepal – one kind of Fig tree), whose roots are above and branches below. Its leaves are the Vedha-s. That person who knows this ASvaThtha tree, truly knows the Vedha-s.
+
+(This ASvaThtha tree is the Samsaara. With roots above means in 4-faced Brahma, the Creator, also known as HiraNya-Garbha. We all come from Brahma, at the start of his day. Its branches below means - what all we see in Brahma’s creation as gods, humans, animals, birds, worms, insects, trees etc…, . This ASvaThtha tree is imperishable – immutable – Avyaya, because it cannot be eliminated or uprooted, unless a person is equipped with perfect knowledge that helps us acquire the sharp axe called detachment. The leaves of this tree are the Vedha-s, with all the Karma-Kaanda, motivating us to do all the desire-motivated Yajna-s etc.., . Similar description about this Samsara - ASvaThtha tree is in the Thaiththiriiya-AaraNyaka 1-11-5 as: “ UurDhva muulam-avaak Saakham vRuksham yo vedha-samprathi “ and in KaTa-Upanishat 2-3-1 as: “ऊर्ध्व-मूलो ऽवाक्-शाख एषो ऽश्वत्थः सनातनः ।….“).
 </details>

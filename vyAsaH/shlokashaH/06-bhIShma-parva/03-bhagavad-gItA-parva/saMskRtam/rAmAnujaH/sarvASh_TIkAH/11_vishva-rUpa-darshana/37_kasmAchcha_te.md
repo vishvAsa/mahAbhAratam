@@ -119,6 +119,8 @@ You alone are the 'existent and the non-existent,' the principle of Prakrti, in 
 <details><summary>Govindacharya</summary>
 
 36½. 'O noble Soul! how should they not in veneration bend to Thee, the Sublime, the Creator prior even to Brahmā?
+
+How should they refuse obeisance to Thee?—they, viz: Hiraṇyagarbha etc—to Thee, Who art even prior to them?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -223,4 +225,11 @@ Page 57 of 89 [[P58]] Sloka 37 Sloka 37 – second half second half
 यत्  
 यत् ।।।।।।।। 37 ॥ (second half)  
 37 ॥ (second half)
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“And why should not the SiDhdha-s and all other gods bow down to You, O Mahaathma! (the most Exalted Person) You are the Greatest of all, and You being the First Creator, even Brahma, the four-faced god is created by You. O Infinite! O God of all gods! All these Universes are Your abode. You are the Imperishable Supreme-Self (Akshara), You are the existent (the effected PrakRuthi - Sath ), the non-existent (the causal PrakRuthi / the muula-PrakRuthi, Asath ) and also transcendental to both Sath and Asath (the liberated souls, muktha-jiivaathma-s).
+
+(Bhagavaan Sri-Krishna is the aadhi-karthre, the Primal and also the Creator – the Material cause and also the Efficient cause. Sath is the manifested gross PrakRuthi, with names and forms. Asath is the subtle Prakruthi, the muula-PrakRuthi, with no diversity - Mahath, Ahankaara etc..,. Bhagavaan Sri-Krishna is Akshara – the One that never perishes, as said in the SRuthi-s – KaTa-Upanishat 1-2-18 that the Soul, unlike the body, is never born and never dead: – “…. न जायते म्रियते वा विपश्चिन् नायं कुतश्चिन् न बभूव कश्चित् । अजो नित्यः शाश्वतो ऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥“).
 </details>

@@ -76,5 +76,22 @@ This self of the said nature is totally different from the body, because It is t
 
 <details><summary>Govindacharya</summary>
 
-They attain to the Transcendent, who by the wisdom-eye ken the difference betwixt Kshetra and Kshetrajña, also (do they attain) deliverance from matter manifest.'
+'As, being subtle, the all-pervading ākāṣa (space) is soiled not, so is ātma tainted not, though everywhere present in body.'
+
+Granting that ātma, being quality-less, acts not, how it in its constant association with body, is not tainted by the bodily properties is explained:
+
+Ākāṣa or space prevails everywhere, and is in contact with all objects; and yet by reason of its subtle nature, the properties of those objects never stain it. So is ātma very subtle, and though it do dwell everywhere in the bodies of deva, man etc., the peculiar properties (or natures) that pertain to such bodies do not sully it.
+
+The Sun, singly by his light, illuminates all the world. Like this does the Kshetri (=Kshetrajña=ātma) shine by the light of his intelligence in the Kshetra or his tabernacle, the body—everywhere outside and inside it from top of head to toe of foot—by thinking: 'this is my Kshetra (or residence), its state is such and so on.
+
+Hence as the Sun in his capacity of illuminater differs from the world, the illuminated, so ātma, according to the description given or in its capacity of cognizer, differs from the Kshetra the cognized, and is therefore of a unique nature as distinguished from Kshetra.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (the descendent of the Bharatha-VamSa, Arjuna) As one single Sun illuminates this whole world, so also, the Soul, who is the Kshethrajna (Kshethrii, the Soul, the knower of the Field) illuminates the whole body (Kshethra – Field).
+
+(Soul pervades & illuminates the body as Sun illuminates the whole world)
+
+(The Soul illuminates the whole body by virtue of its own Knowledge - Jnaana. The illuminating Sun is different from the illuminated world. So also, the illuminating Soul is totally different from the illuminated body. Soul is Akshara and body is Kshara).
 </details>

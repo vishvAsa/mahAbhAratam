@@ -126,9 +126,17 @@ For, the effect of actions done in the human state brings about the further cond
 
 <details><summary>Govindacharya</summary>
 
-1½. 'Below as well as above, do its branches spread nourished by the Guṇasfootnote{Or qualities or properties of matter, Satvam &c., (note 1, p: 67.)}; its sprouts (are) the sense objects.'
+1½. 'Below as well as above, do its branches spread nourished by the Guṇas[^gov_v_15_2_1]; its sprouts (are) the sense objects.'
+
+[^gov_v_15_2_1]: Or qualities or properties of matter, Satvam &c., (note 1, p: 67.)
 
 'Below, in the world of men, do stretch its karma-bound rootlets'.
+
+This Tree having the branches of man etc., ramify downwards along with other branches,—arising from karma-showing out as men, animals etc. It ramifies upwards in the shape of Gandharvas, Yakshas, Devas etc. The branches get nourished by the Guṇas, viz; Satvam etc. (Vide: Lecture XIV). It has for its sprouts the various objects of the senses.
+
+How?
+
+This Tree having the root in Brahma-loka, and the (branch-) ends in (the world of) man, has its rootlets again in this world of man. And these rootlets are karma-bound, i. e., karmas are their causes, and they make these rootless in this world of man. For, works (karma) wrought when in the state of man, are the roots from which, on the one hand, the conditions of man, animals etc., result on lower levels, and the conditions of devas etc., on higher levels above.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -456,4 +464,11 @@ be told as being in Manushya loka as roots is explained as मनुष्यत
 मनुष्यपश्वादय:, ऊर्ध्वं च देवादयो भवन्ति - Because of the karmas peformed by sentients when born as  
 
 humans, they are born again as humans, pashus etc in the worlds below and as gods in the worlds above.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The branches of this ASvaThtha tree extend both above and below, and they are nourished by the three GuNa-s. Their shoots are the sense-objects and their secondary roots extend downwards, in the form of actions which can bind us all in the mortal world – with repeated cycles of Births-&-Deaths.
+
+(The main roots of this tree are above, in Brahma-Loka and the secondary roots are in this mortal world, binding all humans with the Karma-Phalam of our actions. It is the Karma-Phalam that results in transmigration, with repeated cycles of Births-&-Deaths, as gods, humans, animals, plants etc…,. Its branches extending above and below refers to the celestials – Yakshas, Kinnaras, GanDharvas, and other gods and below - referring to the animals, birds, worms etc..,).
 </details>

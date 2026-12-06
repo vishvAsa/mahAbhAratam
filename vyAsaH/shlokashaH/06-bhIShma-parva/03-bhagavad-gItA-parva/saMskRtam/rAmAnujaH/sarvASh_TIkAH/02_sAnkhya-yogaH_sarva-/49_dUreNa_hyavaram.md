@@ -112,7 +112,23 @@ Refuge means abode. Live in that Buddhi, is the meaning.
 
 <details><summary>Govindacharya</summary>
 
-'(Fruit-breeding) works, Dhanañjaya!footnote{An epithet of Arjuna, lit: 'the despiser of wealth.'} are verily far inferior to wisdom-yoga. Seek refuge in wisdom. Poor are the fruit-seeking.'footnote{Cf. Bṛ: Up°: V-8-10, 'aviditvāz smāl-lokāt praiti sa kṛpaṇo' &c.}
+'(Fruit-breeding) works, Dhanañjaya![^gov_v_2_49_1] are verily far inferior to wisdom-yoga. Seek refuge in wisdom. Poor are the fruit-seeking.'[^gov_v_2_49_2]
+
+[^gov_v_2_49_1]: An epithet of Arjuna, lit: 'the despiser of wealth.'
+
+[^gov_v_2_49_2]: Cf. Bṛ: Up°: V-8-10, 'aviditvāz smāl-lokāt praiti sa kṛpaṇo' &c.
+
+Verily far inferior is work (done with self-interest), than work which is performed without regard to fruit, and which does not destroy the balance of mind under gain or no gain (of fruit). (This is wisdom-yoga, or work done without expectations and keeping the mind steady under all circumstances). The one kind of work which is done with the wise understanding mentioned, viz., buddhi-yoga or wisdom-yoga (or philosophy of work), removes all saṃsāra[^gov_2_49_1]-suffering, and conducts (the worker) to moksha,—the highest spiritual acme of man's ambition. The other kind of work (done with longing for fruit) breeds saṃsāra[^gov_2_49_2], the nature of which is extreme affliction.
+
+[^gov_2_49_1]: Vide note 1, p. 61.
+
+[^gov_2_49_2]: Vide note 1, p. 61.
+
+Hence, during actual performance of work, seek shelter under wisdom, with mind in equipoise (under every circumstance).
+
+Phala-hetavaḥ are those whose motive to act is reward. But such men are kṛpaṇāḥ: poor or pitiable, inasmuch as they go into saṃsāra[^gov_2_49_3]. (What makes them poor is the non-gain of moksha, which is eternal wealth).
+
+[^gov_2_49_3]: Vide note 1, p. 61.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -384,4 +400,11 @@ Accordingly, the meaning of कृपणा: is given as संसारिण:.
 कर्मफलहेतुर्भू: so कृपणा: means फलसङ्गादिना कर्म कुर्वाणा: पुरुषा: they remain in  
 samsara itself. So be firmly established in this type of बुद्धियोग which  
 can get rid of संसारबन्ध was taught.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Actions done with any kind of attachment are far inferior compared to duties discharged with an even mind, O Dhanamjaya! (Arjuna). Try to surrender to your intellect regarding evenness of mind. Pitiable (very miserable) are those who are motivated by results only, even to do their obligatory duties (Aajnaa-kainkaryam-s).
+
+(BuDhdhi-Yoga is evenness of mind. Anyone and everyone will be bound to samsaara by doing desire-motivated-karmas, leading to repeated cycles of Births-&-Deaths, with endless suffering and with no end in sight. Such people are miserable / pitiable, as we are all accumulating and adding more and more karma to the already accumulated Sanchitha-Karma, which will force us all to have an endless number of Births-&-Deaths. We already have enough Sanchitha-Karma for the next Millions of births and each time we take birth as a human or as a celestial, we are adding more and more Karma to that already existing Sanchitha-Karma, and this is not what intelligent people should do. Smart people will try to attain Salvation in this life itself, just after death).
 </details>

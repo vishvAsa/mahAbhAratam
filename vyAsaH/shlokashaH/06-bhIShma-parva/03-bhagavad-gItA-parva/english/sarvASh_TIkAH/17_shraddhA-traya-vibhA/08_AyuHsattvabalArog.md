@@ -35,9 +35,33 @@ title = "08 आयुःसत्त्वबलारोग्यसुखप�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The foods that augment life, energy, strength, health, happiness and joy, and which are savoury, oleaginous, nourishing and agreeable, are liked by the Sāttvika.
+
+Of these, the threefold food is being described in the three verses beginning with: The foods etc. Life, longevity; energy, vivacity; strength, vigour; health, freedom from sickness; happiness, serenity of the mind; joy, relish. The foods that augment, particularly increase, life etc., and which are savoury, juicy, oleaginous, fatty, nourishing, which as serum remain long in the body, and agreeable, relished at sight—foods masticated, sucked, etc., which are of this kind are liked by the Sāttvika.
 </details>
 
 <details><summary>Telang</summary>
 
 The kinds of food which increase life, energy, strength, health, comfort, and relish, which are savoury, oleaginous, full of nutrition, and agreeable, are liked by the good.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Those kinds of food that increase life's period, energy, strength, health, well-being, and joy, which are savoury, oleaginous, nutritive, and agreeable, are liked by God.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The foods which augment vitality, energy, strength, health, cheerfulness and appetite, which are savoury and oleaginous, substantial and agreeable, are liked by the Sâttvika.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The foods that augment vitality, energy, vigour, health, joy and cheerfulness, delicious, bland, substantial and agreeable, are dear to the pure. (8)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The foods that augment vitality, energy, vigour, health, joy and cheerfulness, delicious, bland, substantial and agreeable, are dear to the pure. (8)
+
+** आयुः सत्वबलारोग्यसुखप्रीतिविवर्धनाः = आयुः च सत्वं च बलं च आरोग्यं च सुखं च प्रीतिः च तासाम् विवर्धनाः** vitality, and, purity, and, strength, and, health, and, pleasure, and, cheerfulness, and, these, the increasers; **रस्याः** delicious; **स्निग्धाः** bland; **स्थिराः** substantial; **हृद्याः** agreeable; **आहाराः** foods; **सात्विकप्रियाः**=**सात्विकानां** **प्रियाः** of the sâtvic, dear.
 </details>

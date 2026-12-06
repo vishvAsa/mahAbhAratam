@@ -35,9 +35,50 @@ title = "20 सर्वभूतेषु येनैकम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The knowledge by which one sees the one undivided, imperishable substance in all beings, which are divided, should be known to be Sāttvika.
+
+Of these, the threefold nature of knowledge as Sāttvika etc., is being stated in the three verses beginning with: The knowledge etc. The knowledge by which one sees in all beings, from Brahmā down to immoving objects, which are divided, distinguished from one another, the one undivided underlying, imperishable, changeless, substance, viz., the supreme Self, should be known to be Sāttvika.
 </details>
 
 <details><summary>Telang</summary>
 
 Know that knowledge to be good, by which (a man) sees one entity, inexhaustible, and not different in all things (apparently) different (from one another).
+</details>
+
+<details><summary>Ganguli</summary>
+
+That by which One Eternal Essence is viewed in all things, undivided in the divided, know that to be knowledge having the quality of goodness.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That by which the one indestructible Substance is seen in all beings, inseparate in the separated, know that knowledge to be Sâttvika.
+
+> *Note:* Inseparate: undifferentiated; permeating all.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(18.20–22)*
+
+There is "true" Knowledge. Learn thou it is this:  
+To see one changeless Life in all the Lives,  
+And in the Separate, One Inseparable.  
+There is imperfect Knowledge: that which sees  
+The separate existences apart,  
+And, being separated, holds them real.  
+There is false Knowledge: that which blindly clings  
+To one as if 'twere all, seeking no Cause,  
+Deprived of light, narrow, and dull, and "dark."
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That by which one indestructible Being is seen in all beings, inseparate in the separated, know thou that knowledge as pure.(20)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That by which one indestructible Being is seen in all beings, inseparate in the separated, know thou that knowledge as pure. (20)
+
+**सर्वभूतेषु** in all beings; **येन** by which; **एकं** one; **भावं** being; **अव्ययं** indestructible; **ईक्षते** sees; **अविभक्तं** inseparate; **विभक्तेषु** in the separate; **तत्** that; **ज्ञानं** wisdom; **विद्धि** know; **सात्विकम्** sâtvic.
 </details>

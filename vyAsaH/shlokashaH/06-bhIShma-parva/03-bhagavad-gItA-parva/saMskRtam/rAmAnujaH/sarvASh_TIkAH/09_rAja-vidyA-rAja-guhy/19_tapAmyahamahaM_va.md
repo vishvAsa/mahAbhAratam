@@ -98,7 +98,19 @@ Thus, after depiciting the character of the noble-minded, whose enjoyment consis
 
 <details><summary>Govindacharya</summary>
 
-'I give heat; I send, and also hold back, rain; I am Immortality as well as Death; and Sat and Asat am I, Arjuna!'.footnote{See Praṣ: Up°: II-5 (Eshoz gnis-tapati etc).}
+'I give heat; I send, and also hold back, rain; I am Immortality as well as Death; and Sat and Asat am I, Arjuna!'.[^gov_v_9_19_1]
+
+[^gov_v_9_19_1]: See Praṣ: Up°: II-5 (Eshoz gnis-tapati etc).
+
+Through Sun, fire etc., I myself emit heat. During the summer season etc., I hold back rain, and in the rainy season etc., I give it forth.
+
+I am Immortality = the Life by which the world lives. I am Death or that by which the world becomes destroyed.
+
+Not to be prolix, I am Sat = Ens, and Asat = Non-ens. Sat = Existence = that which exists in the present time. Asat = Non-existence = that which existed in the past, that which may exist in the future. I am thus He who exists in every mode in which the sum of things Intelligent and Non-Intelligent, composing My body, exists.
+
+The noble-souled (Mahātmas, referred to in verse 13, ante) are, thus, those who contemplate Me as the Unity. corporeally manifesting Itself in multiformity and multeity, in the macrocosmic scene. Thus do they worship Me, the million-shaped Shapeless.
+
+In order to bring into stronger relief the character of the noble-souled God-wise,—whose method of enjoying the Blessed Lord and Lord alone, has just been depicted,—the behaviour of ignorant men, covetous of desires, is now described:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -448,4 +460,9 @@ part and future) would be more proper. This anyway includes sentients and non-se
 एव अवस्थित इति एकत्वज्ञानेन अनुसंदधानाः च माम् उपासते etc.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (who does the Saathvic karma-s) I am (Bhagavaan Sri-Krishna) the one giving the heat (from the Sun). I am the one holding back and sending forth all the rains. I am the cause of life (Immortality) as well as the cause of death. I am everything that is existing at present (being) and all that existed in the past and that will exist (non-being) in the future also.
 </details>

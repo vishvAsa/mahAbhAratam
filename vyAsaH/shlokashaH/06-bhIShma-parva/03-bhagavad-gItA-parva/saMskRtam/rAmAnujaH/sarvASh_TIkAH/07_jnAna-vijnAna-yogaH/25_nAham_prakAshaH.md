@@ -72,7 +72,15 @@ The foolish, by seeing in Me merely the human or the other generic structures, d
 
 <details><summary>Govindacharya</summary>
 
-'Enveloped—in yoga-māyā, I do not shine to all. This ignorant world knows Me not as the Birthless and Deathless.'footnote{Cp. IX-11. Bh: Gī.}
+'Enveloped—in yoga-māyā, I do not shine to all. This ignorant world knows Me not as the Birthless and Deathless.'[^gov_v_7_25_1]
+
+[^gov_v_7_25_1]: Cp. IX-11. Bh: Gī.
+
+I am not obvious to all, as I am enveloped in that congeries of material units (=the compound, called the body=yoga), taking the form of the human, and appearing to mortals as but a human shape, the usual habitat to which the embodied (karma-bound) souls are accustomed.
+
+Just because I appear anthropomorphic, the blind world does not understand that corporeity (or incarnation) is, in purpose, assumed with a view to be within the reach of all.
+
+Albeit that My feats (or miraculous acts) transcend the powers of Vāyu and Indra (Symbols of the mighty forces of Nature, the Deified Powers of the wind, of the firmament etc)., and that My lustrous glory dims and darkens the light of the sun and the glare of the fire, the stupid world knows Me not,—just because of My appearance as human,—as the Birthless (because I am the Causa Causorum), and Deathless (being the Lord of all).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -335,4 +343,11 @@ Page 72 of 81
 [[P73]] अजम  
 यमिति नाभिजानाति. On the other hand, they think HE is just like any other person and is  
 born due to karmas and undergoes variations in HIS knowledge etc. That is the भाव.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Being enveloped by My own Maaya, I (Lord Sri-Krishna) am not manifesting Myself as the Supreme Lord, to all the beings. These ignorant people, being under the delusion of My Maaya, will not recognize Me as the Unborn and Immutable (never diminishing).
+
+(Unborn – The Supreme Lord Sriman-Narayana is never born like other beings, and He can never be forced to take birth due to Karma. BUT, He incarnates on His own accord, in Every Yuga, to protect the devotees, to wipe out the wrong-doers and to establish the right code-of-conduct. He incarnates on the Planet Earth as Lord Sri-Rama and Sri-Krishna, so that all the human beings can do SaraNaagathi at His Holy Feet and attain Salvation. His powers are beyond our imagination and Trillions and Trillions of times greater than those of any of the gods. He created the 4-faced Brahma, the creator, who is the highest among all the gods and the Supreme Lord Sri-Krishna is Superior to Brahma. His brilliance is millions of times greater than that of the Sun, Chandhra, Agni, the stars etc…).
 </details>

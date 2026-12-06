@@ -69,7 +69,27 @@ Sri Krsna enumerates what special things are to be known and what ought to be at
 
 <details><summary>Govindacharya</summary>
 
-'But when sins of men of virtuous deeds have come to an end, then do they have their full dis- footnote{Vide, note 3, p: 42.}
+'But when sins of men of virtuous deeds have come to an end, then do they have their full dis-[^gov_v_7_28_1]
+
+[^gov_v_7_28_1]: Vide, note 3, p: 42.
+
+charge from the witchery of 'the pairs;' and with a will resolute, worship Me.'
+
+'Men of virtue' are those in whose case sins have dissolved away,—sins descended from an immemorial past, and obstructing them from becoming God-ward—sins which had been the cause of his longings and aversions. Exhausted become these sins by virtue of high merits acquired during many lives. Determined by the various degrees of such merit, men take shelter under Me, and are delivered from the guṇa-sated beguilements. They make a firm resolve to devote themselves to My worship, seeking either:—
+
+(1). Great fortune (riches, power etc.,) (aiṣvary-arthi)[^gov_7_28_1]
+
+[^gov_7_28_1]: This includes the aspirants, ārta and arthārthi (vide, verse 16, ante).
+
+(2). Enfranchisement from dotage and death (kaivaly-ārthi)[^gov_7_28_2]
+
+[^gov_7_28_2]: This is the class; jijñāsu (op: cit).
+
+(3) Myself, as their Goal. (moksha-ārthi)[^gov_7_28_3]
+
+[^gov_7_28_3]: This is the class: jñāni (op: cit). Vide, Foot notes also under verse 16.
+
+Enumeration is now (briefly) made of the qualifications which the above-said three classes of the Lord's own votaries, have to acquire, and the requisites of knowledge (they have to cultivate).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -265,4 +285,13 @@ only and so bhashya धृढसङ्कल्पा:. The commentary माम
 also includes the discipline that one should reject the idea of worshipping only other deities and
 
 so on. The अवधारण एव and माम् explain that aspect.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“But those who do good deeds (that promote an attachment to Bhagavaan Sri-Krishna) and whose sins came to an end (at the time of SaraNaagathi), are liberated from the influence of Maaya arising out of the pairs of opposites (pleasure-pain, hot-cold etc..,). Such devotees worship Me, Bhagavaan Sri-Krishna, with firm vows (firm conviction that Bhagavaan Sri-Krishna is the only means and also the goal of Liberation).
+
+(the most fortunate Gopikas’ love for Bhagavaan Sri-Krishna has no match)
+
+(Sins are accruing to all of us from the beginningless time – from time immemorial, from the past Millions of births and will only come to an end through the Upaasana-s of Bhakthi-Yoga or SaraNaagathi. Such devotees will totally Surrender to Bhagavaan Sri-Krishna to attain Liberation from the repeated and endless cycles of Births-&-Deaths).
 </details>

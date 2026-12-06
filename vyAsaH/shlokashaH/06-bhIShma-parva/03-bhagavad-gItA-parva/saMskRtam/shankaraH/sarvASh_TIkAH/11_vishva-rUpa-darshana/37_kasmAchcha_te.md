@@ -249,6 +249,10 @@ This is the idea. He praises again:
 <details><summary>Mahadeva Sastri</summary>
 
 And how should they not, O Mighty Being, bow to Thee, Greater (than all else), the Primal Cause even of Brahmâ, O Infinite Being, O Lord of Gods, O Abode of the Universe ; Thou art the Imperishable, the Being and the non-Being, That which is the Supreme.
+
+Brahmâ : the Hiranyagarbha. (Because Thou art the Mighty Being), therefore Thou art the proper object of delight and worship. Thou art the Supreme Being, as revealed in the Vedàntas (Upanishads) : Thou art the Sat and the A-sat. The existent, as well as the non-existent—i. e., that with reference to which arises our consciousness of non-existence,—form the upâdhis (conditions) of the Akshara, on account of which He is spoken of as the Sat or the A-sat, the existent or the non-existent. In reality, the Imperishable (Akshara) whom the Veda-knowers speak of transcends the Sat and the A-sat, and He is Thyself and none else.
+
+He again extols the Lord thus:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -303,4 +307,17 @@ And how should they not, O Mighty Being, bow to Thee, Greater (than all else), t
 ऽअन्यदेव तद् विदितादथो अविदितादधिऽ इति श्रुतेः ।  
 महाऽऽत्मत्वादिभिर्नवभिर् हेतुभिः सर्व-नमस्-कार्यताम् उक्त्वा  
 संप्रति जगत्-स्रष्टृत्वादि-कर्तृत्वेनापि तद् एव द्रढयति-
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—भगवति हर्षादिविषयताया युक्तत्वे हेतुं दर्शयति—कस्मादिति । व्याख्या--च = किञ्च, हे महात्मन्, हे अनन्त, हे देवेश हे जगन्निवास, ब्रह्मणोऽपि हिरण्यगर्भस्यापि आदिकर्त्रे आदिकारणाय, गरीयसे गुरुतराय, ते तुभ्यम्, कस्माद् हेतो स्ते सिद्धसंघादयो न नमेरन् न नमस्कुर्युः ? यतस्त्वं ब्रह्मणोऽपि आदिकर्ता गरीयान् अतः स्थाने एव तेषां हर्षादयो नमस्कारश्चेत्यभिप्रायः । भगवतो नमस्कारादियोग्यत्वे हेत्वन्तरमाह—त्वमितिऽ सत् कार्यम् असत् कारणम्, एतदुभयाऽभिन्नम् अक्षरं सोपाधिकं ब्रह्म यद् वेदान्तेषु श्रूयते ‘सर्वं खल्विदं ब्रह्मऽ ‘एतदक्षरं गार्गिऽ इत्यादि, तत् त्वमेवासि । परमार्थतस्तु तत्परं ताभ्यां सदसद्भ्यां कार्यकारणाभ्यां व्यक्ताऽव्य-
+
+अवतरणम्—यतोऽहं त्वन्माहात्म्याऽपरिज्ञानापराधी अतः—सखेति । व्याख्या—अज्ञाननिमित्तं स्वापराधं क्षमापयति—हे अच्युत सर्वदेशकालवस्तुषु च्युतिरहित, मया अर्जुनेन तव ईश्वरस्य इदं विश्वरूपं महिमानम्, माहात्म्यम् लक्षणया अभेदारोपेण विश्वरूपात्मकं माहात्म्यमित्यर्थः । विश्वरूपे महिमत्वारोपो मुखे चन्द्रत्वारोप इव ज्ञातव्यः । ऽतवेमम्ऽ इति पाठे तु तव इमं सम्प्रति प्रत्यक्षभूतं विश्वरूपाख्यं महिमानम् माहात्म्यम् इत्यर्थः । महिमानम् (सदा) अजानता ऽअज्ञानिना मूढेन मया अज्ञात्वा सखा, समानवयाः इति मत्वा । विपरीतबुद्ध्या ज्ञात्वा प्रसभं प्रसह्य अभिभूय प्रमादाद् विक्षिप्तचित्ततया प्रणयेन वाऽपि प्रणयो नाम स्नेहनिमित्तको विश्रम्भस्तेन वाऽपि कारणेन यद् उक्तम् हे कृष्ण, हे यादव, हे सखेति । हे सखे इति भाष्ये विवरणाद् अत्र इकारलोप आर्षः । ऽसंधिरार्षंऽ इति श्रीधरस्वाम्यादयः । भाष्ये ऽतत् प्रसभोक्तम् तादृशप्रसभोक्तिनिमित्तकम् स्वस्यं अपराधम् अहम् अप्रमेयं त्वां क्षामयेऽ इति उत्तरश्लोकगतेन संबन्धः । अत्र भाष्ये
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तत्परं यत् प्रसिद्धं परं ब्रह्म तत् त्वमेव असि ।  
+व्याप्तिं सर्वात्मकत्वेन दर्शयति । वायुरिति । हे भगवन्! वायुः जगत्प्राणः त्वमेवासि ।
 </details>

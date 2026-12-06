@@ -34,10 +34,42 @@ title = "23 उपद्रष्टाऽनुमन्ता च"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-He who thus knows the Purusha and the Prakriti togeher with the Gunas is not born again, whatever his mode of life.
+The supreme Purusha in this body is called the Onlooker, the Permitter, the Nourisher, the Protector, the great Lord, and also the supreme Self.
+
+Thus the transmigratory existence of the Purusha is due to want of discrimination with respect to Prakriti, and not by itself. To bring this out the essential nature of the Purusha is being set forth: The supreme Purusha etc. Though the Purusha resides in this body, which is a product of Prakirti, yet it is supreme, quite different from it, that is to say, it is not associated with its qualities. The reasons are: Because it is called the Onlooker, being a distinct entity, it only watches as a bystander, i.e., a Witness; similarly the Permitter, it helps by the mere presence like one who approves. The Sruti also describes it as, "The witness, the pure consciousness, absolute and devoid of attributes" (Svet. 6.11). So also, as God it is called the Nourisher, sustainer, and the Protector, preserver, the great Lord, the ruler even of Brahmā and others, and is also called by the Sruti the supreme Self, the Inner Ruler. As the Sruti says, "It is the ruler of all beings, It is the lord of all beings, It is the protector of all beings" (Brih. 4. 4. 22).
 </details>
 
 <details><summary>Telang</summary>
 
 The supreme spirit in this body is called supervisor, adviser, supporter, enjoyer, the great lord, and the supreme self also.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(13.23–24)*
+
+The Supreme Purusha in this body is said to be surveyor, approver, supporter, enjoyer, the mighty lord, and also the Supreme Soul.
+
+He who thus knows Spirit, and Nature, with the qualities, in whatever state he may be, is never born again.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And the Supreme Purusha in this body is also called the Looker-on, the Permitter, the Supporter, the Experiencer, the Great Lord, and the Highest Self.
+
+> *Note:* Looker-on, the Permitter—He himself does not participate in the activities of the bodily organs, the mind and the Buddhi, being quite apart from them, yet appears to be so engaged. And being a looker-on, He never stands in the way of the activities of Prakriti as manifested in the body. Indeed, all the consciousness or intelligence that manifests itself in the activities of life is but the reflection of the All-pervading, Absolute and Perfect Intelligence—the Supreme Spirit.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Supervisor and permitter, supporter, enjoyer, the great Lord, and also the supreme SELF; thus is styled in this body the supreme Spirit,[^274] (23)
+
+[^274]: "prakriti"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Supervisor and permitter, supporter, enjoyer, great Lord and also the supreme SELF: thus is styled in this body the supreme Spirit.(22)
+
+**उपद्रष्टा** supervisor; **अनुमंता** permitter; **च** and; **भर्ता** supporter; **भोक्ता** enjoyer; **महेश्वरः** the great Lord; **परमात्मा** the Supreme Self; **इति** thus; **च** and; **अपि** also; **उक्तः** called; **देहे** in the body; **अस्मिन्** (in) this; **पुरुषः** the spirit; **परः** highest.
 </details>

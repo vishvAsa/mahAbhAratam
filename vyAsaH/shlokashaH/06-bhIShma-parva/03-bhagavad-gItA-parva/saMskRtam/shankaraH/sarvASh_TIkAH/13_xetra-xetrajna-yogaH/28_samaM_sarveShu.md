@@ -611,7 +611,17 @@ Others, though seeing, do not see because they see contrarily like the person wh
 
 <details><summary>Mahadeva Sastri</summary>
 
-Because he who sees the Lord, seated the same everywhere, destroys not the self by the self, therefore he reaches the Supreme Goal.
+He sees, who sees the Supreme Lord, remaining the same in all beings, the undying in the dying.
+
+It has been said (xiii. 23) that the effect of right knowledge is the cessation of births through the removal of avidyā (nescience) and the like[^ms_13_28_1] which form the seed of saṃsāra. It has also been said that the cause of birth is the union of Kshetra and Kshetrajña caused by avidyā. Therefore, the right knowledge which alone can remove avidyā, though already described, will again be described in other words as follows:
+
+[^ms_13_28_1]: i. e., effects (saṃskāra) of avidyā—A.
+
+The Supreme Lord exists, without any difference, in all living beings, from Brahmá down to the unmoving object (sthávara). He is the Lord Supreme as compared with the body, senses, Manas, Buddhi, the Avyakta (the unmanifested, i. e., the causal body, the kâraṇa-śaríra, avidyà) and the individual soul (Átman, Jíva). All living beings are perishable while the Supreme Lord is imperishable. Thus there is a great disparity between the Supreme Lord and the created beings. For, of all changing states of a being (bhàva-vikàras), the change of state called birth is the root; all the other changes ending with destruction occur subsequently to birth. There can be no change of state subsequent to destruction, since the object itself does not exist. Attributes can exist only when the substance exists. Wherefore, the denial of the final change of state comprehends the denial of all the preceding changes as well as their effects. Thus it may be seen that the Supreme Lord is quite unlike all beings and that He is one and immutable in all. He sees (rightly) who sees the Supreme Lord as now described.
+
+(Objection) :—The whole world sees; why this one in particular?
+
+(Answer) :—True, the world sees; but it sees erroneously. Hence the particularisation ‘he alone sees.’ A man whose eye is affected with timira sees more moons than one; and with reference to him, he who sees one moon may be specified thus, ‘he alone sees.’ Similarly here, he who sees the one undivided Self as described above is distinguished—from those who erroneously see many distinct selfs—in the words 'he alone sees.' Others, though seeing, yet do not see, inasmuch as they see erroneously like those who see more moons than one.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -635,4 +645,15 @@ Because he who sees the Lord, seated the same everywhere, destroys not the self 
 एकम् अविभक्तं सर्व-प्रत्यगभेदेन समं ब्रह्मास्मीति  
 यः पश्यति स पश्यतीति विशिष्यते, इतरो लोकस् तावत् पश्यन्नपि न पश्यति, स्वाज्ञानावृत-दृष्टित्वादित्यर्थः ।  
 सम्यग्-ज्ञान-साधन-श्रवणादौ पुरुषं प्रवर्तयितुं तत्फलं स्तौति—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+यमनोबुद्ध्यव्यक्तनामकान् आत्मनोऽपेक्ष्य परमं श्रेष्ठम् ईश्वरम् आत्मानम् । अविद्यया हि देहादीनि अव्यक्तान्तानि आत्मत्वेन कल्प्यन्ते कैश्चित् तदपेक्षया परमम् इति विशेषणं प्रयुज्यते-देहेन्द्रियाद्यव्यक्तान्तव्यावर्तनाय । विनश्यत्सु जन्मादिनाशान्तसर्वविकारयुक्तेषु (सर्वेषु भूतेषु) अविनश्यन्तं सकलविकारहीनं कूटस्थं यः पश्यति साक्षात्करोति स विद्वान् एव वस्तुतः पश्यति । अत्र विनश्यत्सु अविनश्यन्तम् इति विशेषणाभ्याम् भूतेभ्योऽत्यन्तवैलक्षण्यं परमेश्वरस्य सूचितम् विशेषणयोस्तयोरुपलक्षणार्थत्वात् । तथा च-भूतानि बहूनि, सविशेषाणि सविकाराणि, असत्यानि अनित्यानि जडानि च । परमेश्वरस्तुएकोऽद्वितीयो निर्विशेषो निर्विकारः सत्यः कूटस्थश्चेतनश्चेत्यर्थो लभ्यते । तथाभूतम् एकम् अविभक्तं परमेश्वरम् आत्मानं यः पश्यति सम्यग्दर्शी सः । स एव तु वस्तुतः पश्यति । इतरे तु अर्थात् एतद्विपरीतदर्शिनो विभक्ताऽनेकात्मदर्शिनश्च विमूढा अन्धा एव विद्यन्ते, यथाविशेषितपरमेश्वरस्य आत्मभूतस्य अतिसन्निहितस्यापि अदर्शनाद् इति भगवतोऽभिप्रायः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यः अविद्यापटेन अनावृतदृष्टिः यतिः सर्वेषु संपूर्णेषु भूतेषु स्थावरजंगमेषु समं समरूपेण तिष्ठंतं तिष्ठतीति तिष्ठन् तं विद्यमानं परमेश्वरं परमात्मानं पश्यति साक्षात् अवलोकयति सः पुरुषः सम्यक् स्वरूपदर्शनात् चक्षुष्मान् सन् पश्यति अन्यः न पश्यति । कथंभूतं परमेश्वरम् । सर्वेषु भूतेषु विनश्यत्सु सत्सु नाशं गतेषु सत्सु अविनश्यन्तं न विनश्यतीति अविनश्यन् तं नाशरहितम् ।  
+प्रकृत्यैवेति । एवं प्रकृतिपुरुषविवेके किं फलति इति आह द्वाभ्याम् । यः यतिः प्रकृत्यैव कार्यकारणरूपयैव न तु आत्मना । सर्वशः सर्वप्रकारेण कर्माणि कर्तुं योग्यानि कर्माणि । कर्तुः इष्टतमानि क्रियमा-
 </details>

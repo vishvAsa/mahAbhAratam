@@ -34,10 +34,37 @@ title = "12 मोघाशा मोघकर्माणो"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-Of vain hopes, of vain efforts, of vain knowledge, thoughtless and taking to footnote{Being deluded by this human form, people think Me to be an ordinary man and deride Me.} the deceptive demoniac and fiendish nature (they deride Me).
+Of vain hopes, of vain efforts, of vain knowledge, thoughtless and taking to[^sr1] the deceptive demoniac and fiendish nature (they deride Me).
+
+[^sr1]: Being deluded by this human form, people think Me to be an ordinary man and deride Me.
+
+Further : Of vain hopes, etc. They who are of vain hopes, who entertain futile hope that a god other than Myself would grant results sooner, and therefore, whose efforts owing to their turning away from Me are vain, of no avail; whose knowledge of the Scriptures based on fallacious reasoning is vain; consequently who are thoughtless, whose minds are distracted. The underlying reason for all this is : They take to the deceptive, destructive of discrimination, nature—demoniac or Tāmasika, predominating in cruelty etc., and fiendish or Rājasika, predominating in passion, pride, etc.—they deride Me. The verse is to be construed with these words in the previous one.
 </details>
 
 <details><summary>Telang</summary>
 
 Deluded people of vain hopes, vain acts, vain knowledge, whose minds are disordered, and who are inclined to the delusive nature of Asuras and Râkshasas, not knowing my highest nature as great lord of all entities, disregard me as I have assumed a human body.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of vain hopes, of vain works, of vain knowledge, and senseless, they verily are possessed of the delusive nature of Râkshasas and Asuras.
+
+> *Note:* Vain—because they neglect their own Self. They see no Self beyond the body.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Empty of hope, empty of deeds, empty of wisdom, senseless, partaking of the deceitful,brutal and demoniacal nature.\*([^204]12)
+
+[^204]: "* Prakriti. The Tamasic Guna, or the dark quality of Prakriti, characterises the beings here spoken of as rakshasic and asuric. Rakshasas were semi-human beirgs, brutal and bloodthirsty; Asuras were the oppo- nents of the Devas. 5"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Empty of hope, empty of deeds, empty of wisdom, senseless, partaking of the deceitful, brutal, and demoniacal nature. (12)
+
+**मोघाशाः = मोघाः आशाः येषाम् ते** vain, hopes, whose, they;
+
+**मोघकर्मणः = मोघानि कर्माणि येषाम् ते** vain, deeds, whose, they; **मोघज्ञानाः = मोघं ज्ञानं** **येषाम् ते** vain, knowledge, whose, they; **विचेतसः** mindless; **राक्षसीम्** râkshasic; **आसुरीम्** âsuric; **च** and; **एव** even; **प्रकृतिं** nature; **मोहिनीं** deceitful; **श्रिताः** refuged (in).
 </details>

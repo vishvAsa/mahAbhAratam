@@ -125,6 +125,20 @@ Sri Krsna says that, from the standpoint of the world as well as that of the scr
 <details><summary>Govindacharya</summary>
 
 'The partakers of Yajña-consecrated food are delivered from all evils. But those who cook for self-enjoyment,—sinners,—incur sin.'
+
+Those who prepare food from money earned, with the sole object of worshipping the Supreme Spirit,—Who ensouls Indra[^gov_3_13_1] etc., (the lower gods),—and who only partake of such consecrated residual food, become absolved from the æonic accumulation of iniquity, impeding the fulfilment, viz., of the cognition of true ātmā-nature.
+
+[^gov_3_13_1]: The ruler of Svarga, the material Elysium.
+
+But they, the sinful souls, who fancy that what the Supreme Spirit, as the Indwelling Spirit in Indra etc., grants, with the view that it may be used for His worship, is for themselves, and prepare and eat of food with this notion, eat of sin itself.
+
+Agha=sin: is here used to denote the consequences or fruits of sin.
+
+Adverse to achieving ātma-perception, such people prepare food, eat etc., paving for them the way to infernal regions.
+
+Again it is shown that everything is traceable to Yajña whether it be viewed from the stand-point of the world, or from the stand-point of Śāstra[^gov_3_13_2] ; and it is shown that the observance of Yajña is a necessity, and that its omission is attended with evil consequences :—
+
+[^gov_3_13_2]: See note 2, p. 37.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -936,4 +950,11 @@ his tamas and rajas will become very high and his mind turns away from the medit
 to one who is trying to start ज्ञानयोग also and such a person will not be able to achieve the  
 
 means and his life will be wasted as his efforts will be wasted.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Religious people, who eat the leftovers of sacrifices (Yajna-s) are relieved of all sins. But those sinners who cook for their own eating only, are certainly eating sin only.
+
+(If we are cooking only to eat, without performing the sacrifices and without offering the prepared food items to gods, and in turn to the Supreme Lord Sriman-Narayana, who is the Antharyaami of all those gods, it is turning us into Sinners, and leads us to punishment in Naraka-loka, for the expiation of all those sins, and to future births. That is why, all religious people will only use those items that are fit to be offered and will eat only the Prasaadh – the mercy of the Lord, after offering all those prepared food items to the Supreme Lord Sriman-Narayana, everyday and every food item).
 </details>

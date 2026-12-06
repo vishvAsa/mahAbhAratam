@@ -153,3 +153,10 @@ feet are those प्रणत-सुर-किरीट-प्रान्त�
 
 are filled with the sweet honey flowing from the garlands of Mandara flower that are decorating the crowns of gods who prostrate at HIS feet.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Sanjaya said: “Arjuna (Kiriiti, wearing a celestial crown) heard what the Supreme Lord Sri-Krishna said (KeSava, the Lord of Brahma and Rudhra) and prostrated to Him. Arjuna bowed down again and with folded palms (doing Anjali), and trembling with great fear, spoke to Bhagavaan Sri-Krishna, in a choked and faltering voice.
+
+(here, Krishnam means the Supreme Lord Sri-Krishna, who destroys all the shackles that bind all the devotees to this Samsaara – PrakRuthi, when they Surrender to Him).
+</details>

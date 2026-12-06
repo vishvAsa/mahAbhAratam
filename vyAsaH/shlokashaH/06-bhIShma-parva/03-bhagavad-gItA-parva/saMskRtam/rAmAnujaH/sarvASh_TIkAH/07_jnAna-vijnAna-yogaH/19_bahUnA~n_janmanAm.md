@@ -180,7 +180,43 @@ Therefore the knower of this truth alone is here spoken of as a man of knowledge
 
 <details><summary>Govindacharya</summary>
 
-Become wise at the end of many births, one worships Me. That high-souled saint (mahātma) is very rare, to whom Vāsudevafootnote{This is the 334th, 700th and 714th name of God. See Mahā-bhā. Moksha Dharma-166; Ud: par: 68-3; and Vish: pur: i-2-12. Vāsudeva has four hypostases, Para-Vāsudeva, Vyūhas-Vāsudeva, Vāsudeva's Son, He who permeates all and sports. Vide note 2, p: 261.} is all³.'
+Become wise at the end of many births, one worships Me. That high-souled saint (mahātma) is very rare, to whom Vāsudeva[^gov_v_7_19_1] is all³.'
+
+[^gov_v_7_19_1]: This is the 334th, 700th and 714th name of God. See Mahā-bhā. Moksha Dharma-166; Ud: par: 68-3; and Vish: pur: i-2-12. Vāsudeva has four hypostases, Para-Vāsudeva, Vyūhas-Vāsudeva, Vāsudeva's Son, He who permeates all and sports. Vide note 2, p: 261.
+
+It takes not a few births of meritorious works, for one to ripen into that consummate wisdom that the soul is by nature the servant of the Lord. It takes many births of a meritorious kind, at the end of which one will know: 'I am essentially liege (Ṣesha) to Vāsudeva; my doings, my (nature) and my very being, dependent on Him. As for Him, He is most Superior by His countless Glorious Attributes?' Then is he jñānavān, the sage or the wise or illuminated person. This is how he reflects: 'Vāsudeva is My Highest Goal, Vāsudeva is My Way; whatsoever my heart longeth, all that is Vāsudeva to me,'[^gov_7_19_1] Such is the high-souled one who is very rare to be found in the world.
+
+[^gov_7_19_1]: He who looks on God as his father, friend, mother lover etc., and all. Cp. Sub: Up.º 6, and Bh: Gi, XI-17.
+
+'Vāsudeva is All' to me,' means that which was declared to be the nature of the jñāni in:
+
+(Priyo hi etc.,) 'Very dear indeed am I to the jñāni,' (vii-17) and,[^gov_7_19_2]
+
+[^gov_7_19_2]: Cp. with VII-3.
+
+(Āsthitas etc.,) 'Is not he My sole-devoted, dependent on Me as the only Unsurpassable Goal?' (vii-18).
+
+And the jñanavān, or the wisdom-ripe is he who is of the kind described in these verses. (a real God lover= the Bhakta).
+
+The knowledge or wisdom of this jñānī is such as is declared in:—
+
+(Bhūmir āpo etc) 'Earth, water etc'.......,...and egotism is the eight-fold division of My Nature' (vii-4)
+
+(Apareyam etc.,) 'But this is inferior. Know My other Nature superior than that, the living Nature' (vii-5); where the essentially dependent (or allegiant) nature of the two Categories of Matter and Soul, on the Supreme Spirit, is pointed out. Again is his wisdom such as is declared in:—
+
+(Aham kṛitsnasya etc.,) I am the Origin and the End of all the Kosmos. (vii-6).
+
+(Mattaḥ parataram etc.,) 'Naught whatever higher than I exists, Dhanañjaya!' (vii-7).
+
+(Ye-ch-aiva etc.,) 'Those things that are sātvika, and those rājasā and tāmasa know, they all deduce from Me alone. But I am not in them, in Me are they.' (vii-12);
+
+It is evident from these (verses) that both the two Natures (Matter and Soul), in both their conditions of cause and effect, are dependent on the Supreme Spirit for their very existence, character and impulses, and that the Supreme Spirit is in every way Superior to all.[^gov_7_19_3]
+
+[^gov_7_19_3]: Cp: 'We live and move and have our being in Him, (Acts. xvii-28)
+
+Hence, he who possesses this wisdom, is the jñānī.
+
+That such a jñānī is most rare is further dwelt on:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -1003,4 +1039,11 @@ that is why it is said न अल्पसंख्या
 Incidentally this sloka is also quoted at the very end (can say last sentence before सर्वं समञ्जसम्)  
 
 of SriBhashya by Bhashyakarar to end the commentary extolling a Jnani who attains Bhagavan. Now again the greatness of Now again the greatness of Jnani is going to be told by telling why such a one is rare. Jnani is going to be told by telling why such a one is rare.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“At the end of many, many auspicious births (endowed with knowledge and practicing spiritual life), the person with that perfect knowledge will Surrender to Me, realizing the fact that Vaasudheva (Vasudheva’s son, Lord Sri-Krishna) is Everything (the-all and end-all, the means, the goal and the end result to be attained). It is very hard to find such a truly surrendered person, who is certainly a Mahaathma (a very great-soul).
+
+(Miiraabai, Prahlaadha, Sudhaama also known as Kuchela, etc.., are a few among such Mahaathma-s with correct Jnaana and with firm faith - “..Vaasudheva sarvam ithi ...“ and they totally surrendered to Bhagavaan Sri-Krishna as their ONLY Supreme Lord and attained Sri-VaikunTam).
 </details>

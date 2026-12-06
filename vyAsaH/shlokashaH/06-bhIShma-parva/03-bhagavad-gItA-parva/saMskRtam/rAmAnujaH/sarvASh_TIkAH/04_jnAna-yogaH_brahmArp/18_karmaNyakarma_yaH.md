@@ -153,6 +153,28 @@ How is the form of knowledge accomplished through works which are obviously acti
 <details><summary>Govindacharya</summary>
 
 'Whoso seeth a-karma in karma, whoso, too, seeth karma in a-karma,—he is the wise among mankind; he is the fit (yuktaḥ); he has done all work.'
+
+A-karma is the negative of karma. Karma is action. A-karma or the other than action, is wisdom (jñāna), viz; wisdom concerning ātma, which is the subject to be considered.
+
+(The two predications thus are) :—
+
+(1) Whoso sees ātma-wisdom in an action which is actually being performed ; and,
+
+(2) Whoso, while stationed in ātma-wisdom, yet sees (therein) action.
+
+He who, by contemplation of the real nature of ātma sees, thus, the wisdom-aspect of the action which he actually performs, realizes the first predication. And again he who could conceive the work-aspect of all wisdom,—in other words, who could conceive all wisdom,—or mental or intellectual operations, such as meditation on ātma-nature and such other deep and intense thoughts,—as but act (i. e., wisdom or knowledge is a kind of act also), realizes the second predication.[^gov_4_18_1]
+
+[^gov_4_18_1]: In this connection, reflect on the expression 'thought-form', a scientific term of the Nineteeth Century. Also the metaphysical abstractions 'thought is act intended' 'act is thought extended.' Also the Vedic statement such as 'He thought and He became', becoming being the act, or thought executed.
+
+By actually doing work—the objective—and at the same time reflecting (or meditating) in the mind the true nature of ātma (in connection with work)—the subjective—both the positions are realized.[^gov_4_18_2]
+
+[^gov_4_18_2]: Read Introduction to this Lecture for an apt illustration, taken from Toḷappar's Smṛiti-ratnākara, to elucidate this abstruse point in Karma-yoga.
+
+Whoso thus sees how in work (karma) is involved wisdom (a-karma) or meditation of ātma-nature, he is the wise man among men i. e., he is said to be conversant with the ultimate import of all the Ṣāstras.
+
+He is the yukta or fit man to earn moksha.
+
+He has done all work (Kṛitsna-karma-krit), i. e., he has accomplished or carried out in actuality, the essence of all Ṣāstra-teaching.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -399,4 +421,11 @@ shastra. Also, this is inline with what is told later in the sloka as कृत�
 Bhashya is मोक्षायार्ह:.  
 स एव कृत्स्नकर्मकृत् कृत्स्नशास्त्रार्थकृत् - One who is addressed as स बुद्धिमान्, स युक्त: only is कृत्स्नकर्मकृत् and  
 so स एव कृत्स्नकर्मकृत्.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among all the people, only that person is considered as intelligent, who can see action (Karma-Yoga) in inaction (Knowledge of the Self and the Super-Self – Jnaana-Yoga) and also inaction (Jnaana-Yoga) in action (Karma-Yoga). Only that person is the most deserving one for Liberation. That person is the Only one who carried out what all has to be done (as given in the Vedha-s, Upanishath-s and other Scriptures).
+
+(We all must realize that action – Karma-Yoga, as true Knowledge of the Self and the Supreme Lord Sriman-Narayana, who is the Anthryaami of all the beings and that true Knowledge alone is action. At that stage of realization, we will be automatically resorting to SaraNaagathi – Surrendering at the Lotus-Feet of Bhagavaan Sri-Krishna. Those Mahaathma-s - the most merciful Aachaarya-s performing SaraNaagathi, will make us eligible for Liberation from the repeated cycles of Births-&-Deaths. Then only we are guaranteed Sri-VaikunTa-praapthi. Bhagavaan Sri-Krishna Himself gave this promise in Bhagavad-Gita, 18-65 - “Let there be no doubt about this Eternal Truth”).
 </details>

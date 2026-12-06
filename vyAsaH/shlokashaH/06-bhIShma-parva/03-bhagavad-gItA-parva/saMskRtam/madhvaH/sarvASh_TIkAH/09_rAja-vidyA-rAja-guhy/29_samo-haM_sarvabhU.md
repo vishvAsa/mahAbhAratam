@@ -15,11 +15,47 @@ title = "29 समोऽहं सर्वभूतेषु"
 <details><summary>Subba Rau</summary>
 
 Equal am I in all beings; for Me none is hateful, none beloved; but they who worship Me with devotion—they are in Me and in them also am I.
+
+V. I am neither partial nor cruel to beings one and all; for there is no more hatred towards any than what may be found in them. There is none dearer to Me than what his devotion makes him. But I am only in the form of the fruit which their devotion or hatred may deserve. So I am equal. For Yama is not regarded as being partial for the reason that he rewards or punishes the several souls according to their action. Hence is the well-known saying, "Impartial is the Ruler of the dead."
+
+The latter half now states what the devout gain. They are in Me: they are under My control, which they also perceive. In them also am I: I am ready to hear their prayers.
+
+Another interpretation. Supply the words 'Bhakta' and 'Abhakta' in the first half. I am equal to all; among all beings no Bhakta becomes hateful to Me and no Abhakta becomes the receptacle of My love. So I am impartial. There would be partiality only when the Bhakta is hated and the Abhakta is loved. But this I never do. I bestow fruit only according to Bhakti or devotion. I take delight in those who take delight in Me. (29.)
+
+A. Bhakti is extolled in the following.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः इत्यत्र तत्तत्कृतपुण्य- पापादिकमतिक्रम्य लौकिकजनस्य न द्वेष्यः, प्रियोऽपि न । तदेव दर्शयति ये भजन्ति तु मां भक्त्या मयि ते तेषु चाप्यहम् इति । इदञ्चोपलक्षणम् । ये तु द्विषन्ति ते मयि न, अहं तेष्वपि नेत्यपि द्रष्टव्यम् । अत एव पार्थादीनां परिग्रहः, कंसादीनां वधश्चेति भावः ।
+</details>
+
+<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
+
+॥ विपरीतमर्थमिति ॥ सर्वथा द्वेष्यः प्रियश्च नास्तीति विपरीतमित्यर्थः । ननु भक्तेः प्रयोजनत्वाभावस्य परं प्रति सिद्धत्वात् तत्कथनमयुक्तम् । अप्राप्ते शास्त्रमर्थवदिति न्यायादित्यत आह– प्रयोजनं फलस्येति ॥ करणव्युत्पन्नोऽयं प्रयोजनशब्द इति भावः । यच्छब्दश्रवणादबुद्धिपूर्वं योऽवशमित्यतः परमध्याहार्यमाह– यौ वशः स इति ॥ २९ ॥
+</details>
+
+<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
+
+॥ उक्तेति ॥ भक्तेरेव साधनोपायत्वं यदुक्तं तद्विरोध इत्यर्थः ॥
+</details>
+
+<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
+
+भक्तेर्विष्णुप्रीतिद्वारा मोक्षसाधनत्वेन यदि तेन प्रियो नास्ति तर्हि न भक्तिः प्रयोजिकेति वक्तव्यमित्यत आह– प्रयोजनं फलस्येति ॥ प्रयुज्यते येन तत्प्रयोजनमित्यर्थः ॥ २९ ॥
+</details>
+
+<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
+
+ननु यदि भक्तप्रियः, तर्हि भक्तानां फलं ददासि द्वेषिणां दुःखमिति वैषम्यनैर्घृण्ये तव स्यातामित्याशङ्क्य, श्लोकार्धमवतारयति– तर्हीति ॥ यदि त्वं समः, तर्हि भक्तेरप्रयोजकत्वमित्याशङ्क्य, उत्तरार्धमवतारयति– तर्हीति ॥ अयमेव समत्वार्थ इत्यर्थः ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सर्वेषु भूतेषु प्राणिषु समः तुल्यः अहम् , सर्वान्तर्यामित्वात्, उदासीनत्वाच्च।¹ अतो न मम द्वेषविषयः प्रीतिविषयो वा कश्चित् अस्ति। कथं तर्हि भक्ताभक्तयोः फलवैषम्यम् ? तत्राह - ये भजन्ति तु ये भजन्ते सेवन्ते माम् सर्वकर्मसमर्पणरूपया भक्त्या। अभक्तापेक्षया भक्तस्य विशेषद्योतकस्तुशब्दः। कोऽसौ ?² मयि ते मदर्पितैः निष्कामैः कर्मभिः शोधितचित्ता निरस्तसमस्तरजस्तमोमला उद्रिक्तविशुद्धसत्वा अपरोक्षीकृतज्ञानानन्दघनमत्स्वरूपाः ‘भगवान् वासुदेव एवास्माकं सर्वस्वम्' इति धीयुक्तेनाविच्छिन्नप्रेमप्रवाहेणानिशं मयि वर्तन्ते। मयि प्रीतिचिन्तनात् क्षणमपि स्वस्वरूपमधारयमानाः सन्तः स्वप्राणादिकं मत्प्रीत्यर्थमेव धारयन्तीत्यर्थः। अहमाकाशवदुदासीनोऽनेकब्रह्माण्डसर्जनपालनादिव्यापारशक्तोऽपि निरधिकप्रेम्णा ‘मदीया इमा न कदाचिदिमान् विसृजामि' इति धियाऽनिशं तेषु वर्ते। सुरतरुस्वभावस्य मम न वैषम्यादिकमिति भावः। किञ्च मद्भक्तेरेवायं महिमा, यत् समे वैषम्यमापादयति। शृणु तन्महिमानमित्याह - अपि चेदिति॥
 </details>
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
 
-" नास्य भक्तोऽपि यो द्वेष्यो न चाभक्तोऽपि यः प्रियः .  
-किन्तु भक्त्य नुसारेण फलदोऽतः समो हरिः .. "  
-इति पाद्मे . प्रीत्या मयि ते .. २९-३१ ..
+" नास्य भक्तोऽपि यो द्वेष्यो न चाभक्तोऽपि यः प्रियः । किन्तु भक्त्य नुसारेण फलदोऽतः समो हरिः ॥ " इति पाद्मे । प्रीत्या मयि ते ॥ २९-३१ ॥
 </details>

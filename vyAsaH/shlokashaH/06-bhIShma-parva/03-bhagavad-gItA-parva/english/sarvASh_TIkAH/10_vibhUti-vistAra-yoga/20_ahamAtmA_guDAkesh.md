@@ -35,9 +35,35 @@ title = "20 अहमात्मा गुडाकेश"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am, O Guḍākesha, the Self residing in the minds of all creatures ; I am the beginning, the middle and also the end of beings.
+
+Now, to begin with, He describes the nature of the Lord: I am, etc. O Guḍākesha, I am the supreme Self, residing as the controller endued with qualities like omniscience in the minds, the internal organs, of all creatures. Beginnings, origin; the middle, continuance; the end, destruction; that is, I alone am the cause of the origin, etc., of all beings.
 </details>
 
 <details><summary>Telang</summary>
 
 I am the self, O Gudâkesa! seated in the hearts of all beings. I am the beginning and the middle and the end also of all beings.
+</details>
+
+<details><summary>Ganguli</summary>
+
+I am the soul, O thou of curly hair, seated in the heart of every being, I am the beginning, and the middle, and the end also of all beings.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I am the Self, O Gudâkesha, existent in the heart of all beings; I am the beginning, the middle, and also the end of all beings.
+
+> *Note:* Gudâkesha—conqueror of sleep.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I, O Gudakesha, am the SELF, seated in the heart of all beings; I am the beginning, the middle, and also the end of all beings,(20)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+I, O Guḍâkesha, am the SELF, seated in the heart of all beings; I am the beginning, the midule, and also the end of all beings. (20)
+
+**अहं** I; **आत्मा** the self; **गुडाकेश** O Guḍâkesha; **सर्वभूताशयस्थितः = सर्वेषाम् भूतानाम् आशये स्थितः** (of) all of beings, in the heart, seated; **अहं** I; **आदिः** the beginning; **मध्यं** the middle; **च** and; **भूतानाम्** of beings; **अन्तः** the end; **एव** even; **च** and.
 </details>

@@ -77,7 +77,13 @@ title = "14 यदा सत्त्वे"
 
 <details><summary>Mahadeva Sastri</summary>
 
-If the embodied one meets death when Sattva is predominant, then he attains to the spotless regions footnote{The Brahma-loka and the like, where Rajas and Tamas never predominate, as we are told in the scriptures (âgamas).—A.} of the knowers of the Highest.
+If the embodied one meets death when Sattva is predominant, then he attains to the spotless regions [^ms_14_14_v_1] of the knowers of the Highest.
+
+[^ms_14_14_v_1]: The Brahma-loka and the like, where Rajas and Tamas never predominate, as we are told in the scriptures (âgamas).—A.
+
+Whatever result is obtained after death,—even that is caused by attachment and desire and is all due to the gunas. This is taught as follows:
+
+The embodied one: the Self. The Highest: the Mahat and the like principles (Tattvas).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -106,4 +112,9 @@ If the embodied one meets death when Sattva is predominant, then he attains to t
 तदोत्तमान् हिरण्य-गर्भादीन् विदन्तीत्युत्तम् अविदः, तेषां ये लोकाः  
 अमलाः सुख-भोग-स्थान-विशेषास्तान् लोकान् प्रतिपद्यते ।  
 रजस्-तमसोरेद्रके मरणं प्रपन्नस्य फल-विशेषं विवृणोति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इदानीं मरणावसरे यस्मिन् गुणे विवृद्धे सति यत्फलं भविष्यति तत् आह द्वाभ्याम् । यदेति । यदा यस्मिन् मरणावसरे सत्त्वगुणे प्रवृद्धे सति वृद्धिंगते सति देहभृत् देहं बिभर्तीति देहभृत् जीवः प्रलयं प्रकर्षेण लयः मृत्युः प्रलयः तं मरणं याति प्राप्नोति तदा तस्मिन् मरणावसरे देहभृत् जीवः उत्तमविदां उत्तमं अश्वमेधादिना प्राप्य कार्यं ब्रह्म विदंति जानंति ते उत्तमविदः तेषां उत्तमविदां अथवा उत्तमान् हिरण्यगर्भादीन् विदंति उपासते तेषां लोकान् भोग्यत्वेन लोक्यंत इति लोकाः तान प्रतिपद्यते प्राप्नोति । कथंभूतान् लोकान् । अमलान् न विद्यंते मलाः येषु ते अमलाः तान् अमलान् रजस्तमप्रतिबंधराहित्येन सत्त्वाधिक्यात् प्रकाशमयान् ।
 </details>

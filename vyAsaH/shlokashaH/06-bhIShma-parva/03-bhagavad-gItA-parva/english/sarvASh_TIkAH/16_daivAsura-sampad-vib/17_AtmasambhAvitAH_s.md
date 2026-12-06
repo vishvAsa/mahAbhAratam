@@ -35,9 +35,33 @@ title = "17 आत्मसम्भाविताः स्तब्धा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Self-esteemed, arrogant, filled with vanity and haughtiness due to wealth, they ostentatiously perform sacrifices in name, disregarding prescribed methods.
+
+Their fancy, 'I shall sacrifice,' that has already been referred to, is only dominated by ostentation and conceit, and not at all inspired by pure motives. This idea is being elaborated in the two verses beginning with: Self-esteemed, etc. Self-esteemed, glorified by themselves and not by good people; therefore who are arrogant, not humble; filled with vanity and haughtiness due to wealth, they perform sacrifices which are so only in name; or it may mean: they perform sacrifices which are meant only to gain a name such as, "He is a sacrificer", "He is a Soma sacrificer." In what way do they perform these sacrifices? They perform them ostentatiously and not with devotion, and disregarding prescribed methods.
 </details>
 
 <details><summary>Telang</summary>
 
 Honoured (only) by themselves, void of humility, and full of the pride and frenzy of wealth, these calumniators (of the virtuous) perform sacrifices, which are sacrifices only in name, with ostentatiousness and against prescribed rules; indulging (their) vanity, brute force, arrogance, lust, and anger; and hating me in their own bodies and in those of others.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Self-conceited, stubborn, filled with the pride and intoxication of wealth, they perform sacrifices that are nominally so, with hypocrisy and against the (prescribed) ordinance.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Self-conceited, haughty, filled with the pride and intoxication of wealth, they perform sacrifices in name, out of ostentation, disregarding ordinance;
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Self-glorifying, stubborn, filled with the pride and intoxication of wealth, they perform lip-sacrifices for ostentation, contrary to scriptural ordinance.(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Self-sufficing, obstinate, filled with the pride and intoxication of wealth, they perform lip-sacrifices for ostentation, contrary to scriptural ordinance. (17)
+
+**आत्मसंभाविताः = आत्मना संभाविताः** by self, glorified; **स्तब्धाः** stubborn; **धनमानमदान्विताः = धनस्य** **मानेन च मदेन च अन्विताः** of wealth, by the pride, and, by the intoxication, and, filled; **यजंते** worship; **नामयज्ञैः** by nominal sacrifices; **ते** they; **दंभेन** by hypocrisy; **अविधिपूर्वकम्** contrary to rule.
 </details>

@@ -15,4 +15,18 @@ title = "24 उत्सीदेयुरिमे लोका"
 <details><summary>Subba Rau</summary>
 
 These worlds would perish, if I should not perform Karma; then I would be the author of confusion of castes, and I would be destroying these creatures.
+
+V. Perish: fall into misery and hell for omission of duty. Further, when duties are abandoned, the distinction between the castes would become effaced. Then the confusion of castes and the ruin of all beings should appear to proceed from Me. (24.)
+
+A. 'If the wise man also should perform duties with the same attachment as the ignorant, the action of both could not then differ.' This supposition is amended in the following.
+</details>
+
+<details><summary>वादिराजः - लक्षालङ्कारः</summary>
+
+सङ्करस्य च कर्ता स्याम् इत्यत्र सङ्करस्य जातिसङ्करस्य ।
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+अहम् ईश्वरश्च यदि कर्म न कुर्यां तदा मदनुवर्तिनां मन्वादीनामपि कर्मलोपेन लोकस्थितिहेतोः कर्मणो लोका उत्सीदेयुः विनश्येयुः। तथा च वर्णसङ्करस्य कर्ता अहमेव स्याम्। तेन चेमाः सर्वाः प्रजाः अहमेव हन्याम्। तत्पालनाय कृपया प्रवृत्तोऽहमीश्वरः कथं हन्याम् ? इति भावः। नन्वज्ञेनेव ज्ञानिनाऽपि कर्मकरणे विद्वदविद्वत्कर्मणोः को विशेषः? तत्राह - सक्ता इति॥
 </details>

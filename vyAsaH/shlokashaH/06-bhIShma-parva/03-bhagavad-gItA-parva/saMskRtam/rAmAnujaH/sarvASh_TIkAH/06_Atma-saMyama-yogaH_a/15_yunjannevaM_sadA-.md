@@ -89,6 +89,16 @@ For the person who commences Yoga of the self, Sri Krsna, after thus teaching ho
 <details><summary>Govindacharya</summary>
 
 ‘Thus the yogī, ever uniting his mind in Me, becomes mind-disciplined, and reaches the supreme Peace of Bliss abiding in Me.’
+
+‘Uniting the mind in Me,’ means to constantly fix the thoughts on Me, Para-brahma[^gov_6_15_1], Purushottama[^gov_6_15_2], the Holiest Subject for mind to muse on. *Mind-disciplined* or disciplined of mind, means : mind made steady or firm by the purification it undergoes by being brought in contact with Me.
+
+[^gov_6_15_1]: See note 3. p. 8.
+
+[^gov_6_15_2]: See note 4. p. 8.
+
+Such a person attains that Peace which has Nirvāṇa or Moksha for its ultimate goal,—that Peace which is to be found in Me.
+
+Thus, after declaring how one who would commence meditation (yoga) should fix the mind on Bhagavān,—the Holy Subject to concentrate thoughts on,—in order to effect its (mind's) purification, other helps to meditation are now stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -231,4 +241,9 @@ Page 23 of 78
 word निर्वाणपरमाम् is explained as निर्वाणस्य परमाम्. The word परमा shows the ultimate state. The  
 शान्ति or calm that is existing in Paramatman is being without अशनाया and other ऊर्मिषट्कs which  
 are अशनाया, पिपासा, शोक, मोह, जरा, and मृत्यु.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A Yogi should always purify the mind with strict control over the senses and should be focused only on Bhagavaan Sri-Krishna. Such Yogi attains that peaceful state, which is the zenith of all tranquility, which always abides in Bhagavaan Sri-Krishna.
 </details>

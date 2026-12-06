@@ -35,9 +35,40 @@ title = "50 सिद्धिम् प्राप्तो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Learn from Me in brief, O son of Kuntī, how reaching (such) perfection he attains Brahman, which is the supreme consummation of knowledge.
+
+The manner in which such a Paramahamsa attains Brahmanhood through steadfastness in knowledge, is being stated in the six verses beginning with: Learn from Me etc. How, reaching the perfection of freedom from action, he attains Brahman, learn that manner from My words just in brief.
 </details>
 
 <details><summary>Telang</summary>
 
 Learn from me, only in brief, O son of Kuntî! how one who has obtained perfection attains the Brahman, which is the highest culmination of knowledge.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Learn from me, only in brief, O son of Kunti, how one, having obtained (this kind of) perfection, attaineth to Brahma which is the supreme end of knowledge.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Learn from Me in brief, O son of Kunti, how reaching such perfection, he attains to Brahman, that supreme consummation of knowledge.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Learn from me, Son of Kunti! also this,  
+How one, attaining perfect peace, attains  
+BRAHM, the supreme, the highest height of all!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+How he who hath attained perfection obtaineth the ETERNAL, that highest state of wisdom, learn thou from Me only succinctly, O Kaunteya. (50)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+How he who hath attained perfection obtaineth the ETERNAL, that highest state of wisdom learn thou from Me only succinctly, O Kaunteya.(50)
+
+**सिद्धिं** perfection; **प्राप्तः** attained; **यथा** as; **ब्रह्म** Brahman; **तथा** so; **आप्नोति** obtains; **निबोध** learn; **मे** of me; **समासेन** by summary; **एव** even; **कौंतेय** O Kaunteya; **निष्ठा** state; **ज्ञानस्य** of wisdom; **या** or; **परा** highest.
 </details>

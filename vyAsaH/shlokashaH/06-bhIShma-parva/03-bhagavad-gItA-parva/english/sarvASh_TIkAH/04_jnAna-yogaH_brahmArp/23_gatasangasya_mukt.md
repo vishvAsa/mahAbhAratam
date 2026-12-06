@@ -35,6 +35,8 @@ title = "23 गतसङ्गस्य मुक्तस्य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who is devoid of attachment, free, whose mind is established in knowledge, and who does work as a sacrifice (for the Lord)—his entire action melts away.
+
+Further, He who etc. He who is devoid of attachment, i.e., who is desireless, free from attraction etc., whose mind is established in knowledge, and who does work as a sacrifice, i.e., for the Lord, his entire action, action together with its (resultant) impressions in the mind, melts away, becomes as good as non-action. In the case of a man who has attained knowledge, the words would mean: Who does work for the preservation of sacrifices, i.e., merely as an inducement to people.
 </details>
 
 <details><summary>Telang</summary>
@@ -64,4 +66,31 @@ The acts of one who is devoid of attachment, who is free, whose mind is fixed on
 [^telang_4_p3_n11]: The commentators vary in their interpretations of this word (mukta), but the common point appears to be 'free from attachment to worldly concerns,' Cf. Sutta Nipâta, p. 8.
 
 [^telang_4_p3_n12]: Sacrifice here apparently means every act for the attainment of the supreme; cf. supra, p. 53. In Âsvalâyana Grihya-sûtra III, 1, 5, a text is cited meaning 'salutation verily is a sacrifice.'
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Devoid of attachment, liberated, with mind centred in knowledge, performing work for Yajna alone, his whole Karma dissolves away.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Of one with attachment dead, harmonious, with his thoughts established in wisdom, his works sacrifices, all action melts away.(23)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Of one with attachment dead, harmonious, with his thoughts established in wisdom, his works sacrifices, all action melts away. (23)
+
+**गतसंगस्य = गतः संगः यस्य तस्य** gone, attachment, whose, of him; **मुक्तस्य** of the liberated; **ज्ञानावस्थितचेतसः = ज्ञाने अवस्थितं चेतः यस्य तस्य** in wisdom, established, mind, whose, his; **यज्ञाय** for sacrifice
+
+; **आचरतः**
+
+(of) acting; **कर्म**
+
+action; **समग्रं**
+
+entirely ; **प्रविलीयते**
+
+is dissolved.
 </details>

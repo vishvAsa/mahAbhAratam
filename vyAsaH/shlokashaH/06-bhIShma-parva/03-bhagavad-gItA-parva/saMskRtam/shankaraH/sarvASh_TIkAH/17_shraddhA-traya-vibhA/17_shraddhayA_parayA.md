@@ -75,7 +75,13 @@ title = "17 श्रद्धया परया"
 
 <details><summary>Mahadeva Sastri</summary>
 
-This threefold austerity, practised by devoutfootnote{Balanced in mind: unaffected in success and failure—A.} men with utmost faith, desiring no fruit, they call Sâttvic.
+This threefold austerity, practised by devout[^ms_17_17_v_1] men with utmost faith, desiring no fruit, they call Sâttvic.
+
+[^ms_17_17_v_1]: Balanced in mind: unaffected in success and failure—A.
+
+The Lord proceeds to show that the foregoing austerity,—bodily, vocal and mental,—as practised by men, is divided into classes according to Sattva and other guṇas.
+
+Threefold : having respectively to do with the three seats—body, speech, and mind. With faith : believing in the existence of things (taught in the scriptures.)
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -91,4 +97,25 @@ This threefold austerity, practised by devoutfootnote{Balanced in mind: unaffect
 अफलाकाङ्क्षिभिः फलाकाङ्क्षारहितैः फल-सङ्गतो नरकं भवतीति ये मन्यन्ते तैः सत्त्व-प्रकृतिभिः नरैः परया श्रद्धया युक्तैः  
 यत् तपः कायिक-वाचिक-मानस-भेदेन त्रि-विधं तप्तं तत्-तपः सत्त्व–निर्वृत्तत्वात् सात्त्विकम् इति परिचक्षते शिष्टाः कथयन्तीत्यर्थः ।  
 सात्त्विक-तपो-लक्षणम् उक्त्वा राजसतपोलक्षणमाह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—यथोक्तं कायिकं वाचिकं मानसं च तपः कथं सात्त्विकत्वादिभेदेन त्रिविधं भवति ? इत्युच्यते तत्र प्रथमं सात्त्विकं तप आह-श्रद्धयेति । व्याख्या—श्रद्धया आस्तिक्यबुद्ध्या परया प्रकृष्टया अफलाकाङ्क्षिभिः फलाकाङ्क्षारहितैः, युक्तैः समाहितचित्तैः नरैः तप्तं निर्वर्तितं तत् पूर्वोक्तं त्रिविधं कायिकवाचिकमानसं तपः सात्त्विकं सत्त्वगुणनिर्वृत्तं परिचक्षते कथयन्ति शिष्टाः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+तत्पूर्वोक्तं त्रिविधं तपः परया श्रद्धया आस्तिक्यबुद्ध्या फलाकाङ्क्षारहितैः युक्तैः समाहितचित्तैः सिद्ध्यसिद्ध्योर्निर्विकारैः नरैः तत्तमनुष्ठितं सात्त्विकं कथयन्ति शिष्टाः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+येषां ते फलाकांक्षिणः फलाकांक्षिणः न भवंति ते अफलाकांक्षिणः तैः अफलाकांक्षिभिः । पुनः कथंभूतैः । युक्तैः नियतांतःकरणैः नियतांतःकरणत्वात् अफलकांक्षित्वम् ।  
+तामसं तपः आह । मूढग्राहेणेति । अविवेकजनैः इति शेषः । मूढग्राहेण मूढेन अविवेकेन ग्राहः दुराग्रहः मूढग्राहः तेन मूढग्राहेण आत्मनः देहद्वयसंघातस्य पीडया यत् प्रसिद्धं तपः अनुष्ठानं क्रियते वा अथवा परस्योत्सादनार्थं परस्य शत्रुभूतस्य उत्सादनं नाशः परस्योत्सादनं परस्योत्सादनाय इति परस्योत्सादनार्थं तपः अनुष्ठानं क्रियते तत् तपः बामसं तमसः तमोगुणयुक्तस्य इदं
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+श्रद्धयेति । श्रद्धयाऽऽस्तिक्यबुद्ध्या परया प्रकृष्टया तप्तमार्जितं त्रिविधं तपः कायिकादि नरैः पुरुषैः फलनिरपेक्षैर्युक्तैः सात्त्विकमित्यभिधीयते ।
 </details>

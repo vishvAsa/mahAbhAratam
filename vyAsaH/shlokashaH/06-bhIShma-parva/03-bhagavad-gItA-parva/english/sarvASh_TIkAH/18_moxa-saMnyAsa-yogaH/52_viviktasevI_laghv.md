@@ -35,9 +35,32 @@ title = "52 विविक्तसेवी लघ्वाशी"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Resorting to a sequestered place, eating little, controlled in speech, body and mind, always devoted to the Yoga of contemplation. cultivating dispassion.
+
+Further, Resorting etc. Resorting to a sequestered place residing in a pure place, eating little, moderately, and by these means controlled in speech, body and mind, i.e., having speech, body and mind under restraint, always devoted to that Yoga, union with Brahman, which comes of contemplation, cultivating again and again firm dispassion for keeping the contemplation etc., unbroken.
 </details>
 
 <details><summary>Telang</summary>
 
 A man possessed of a pure understanding, controlling his self by courage, discarding sound and other objects of sense, casting off affection and aversion; who frequents clean places, who eats little, whose speech, body, and mind are restrained, who is always intent on meditation and mental abstraction, and has recourse to unconcern, who abandoning egoism, stubbornness, arrogance, desire, anger, and (all) belongings, has no (thought that this or that is) mine, and who is tranquil, becomes fit for assimilation with the Brahman.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Resorting to a sequestered spot, eating but little, body, speech and mind controlled, ever engaged in meditation and concentration, possessed of dispassion;
+
+> *Note:* Eating but little—as conducive to the serenity of thought by keeping off languor, sleepiness and the like.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+** **Dwelling in solitude, abstemious, speech, body and mind[^61] subdued, constantly fixed in meditation and yoga[^359], taking refuge in dispassion, ( 52 )
+
+[^359]: "Some read “dhâynayoga”,yoga of “meditation”"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Dwelling in solitude, abstemious, speech, body and mind subdued, constantly fixed in meditation and yoga, taking refuge in dispassion, (52)
+
+**विविक्तसेवी=विविक्तं सेवते इति** solitude, serves, thus; **लघ्वाशी = लघु अश्नाति इति** little, eats, thu **यतवाक्कायमानसः = यता वाक् च कायः च मानसं च यस्य सः** controlled, speech, and, mind, whose, he; **ध्यानयोगपरः = घ्यानं च योगः च परः यस्य सः** meditation, and, yoga, and, supreme, whose, he; **नित्यं** always; **वैराग्यं** dispassion; **समुपाश्रितः** taking refuge in,
 </details>

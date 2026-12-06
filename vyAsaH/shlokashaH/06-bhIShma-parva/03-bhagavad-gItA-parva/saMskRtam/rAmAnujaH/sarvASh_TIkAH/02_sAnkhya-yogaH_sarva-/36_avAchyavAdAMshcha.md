@@ -81,6 +81,10 @@ Sri Krsna now says that for a hero, enemies being slain by oneself and oneself b
 <details><summary>Govindacharya</summary>
 
 ‘They will also be using language (to thee) unutterable and derogatory, and speak of thy ability with contumely. Is there anything more painful than this?’
+
+Thy antagonists, the hosts of Dhṛitarāshtra &c., will be deriding thee thus :—‘How for a single moment could Pārtha stand before heroes like ourselves? His boasts are elsewhere than in our presence.’ Thus would they be freely discussing in a style, inexpressible and unworthy for heroes. What pain to thee could be greater than this? Thou wilt surely know that death is much better than having to listen to such calumny!
+
+Hence the next verse declares that for a hero, either course is beneficient: to himself kill others, or himself be killed by others :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -226,4 +230,9 @@ this.
 – It is better to die than listen to this kind of bad words which are not deserving of a person of your stature. It is as though Krishna is telling Arjuna that later during the wat you will think of killing even Dharmaraja in one situation. Krishna is reminding Arjuna what is his true nature. Arjuna had a pratijna – if someone talks ill of my Gaandheeva, I will kill them, if not, I will do agnipravesha (jump into a fire and die). One day bhishma told duryodhana that he will capture dharmaraja and fought fierecely and caused much grief to him. Arjuna had a tough time getting him out. Then dharmaraja says ‘what is the use of keeping this gandheeva, burn it’. Then Arjuna has to kill him but cannot kill his elder brother and so he said he will do agnipravesha. This is going to happen later during the war and it is as though Krishna is telling him ‘you are such a person’. So such a person you are who could not tolerate if someone talks ill of even gandheeva and now if your enemies who have given so much trouble to you, if they talk ill of you only, how will you tolerate.
 
 So, even if you turn away now, you are not going to leave them not able to tolarete their words which will be unbearable to you. This is the meaning in this sloka. Krishna is first making him to decide to engage in war and later will teach him how he should do it as his dharma.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Your detractors (DhuryoDhana and all the other 99 sons of DhRutharaashtra) will use very unkind (unbecoming) words (which should never be said about you, who got PaaSupatha-asthra), degrading your prowess. What can be more sorrowful than that, for a great hero like you?
 </details>

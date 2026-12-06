@@ -149,5 +149,38 @@ As eating, generating etc., are not seen in a corpse, it is settled that the bod
 
 <details><summary>Govindacharya</summary>
 
-'It is the light even of lights and is said to be beyond darkness (tamas); wisdom-knowable; wisdom-gainable; centred in every heart.'
+'Without and within the elements; unmoving and moving; being subtle, incomprehensible; it (soul) stands far and yet near.'[^gov_v_13_16_1]
+
+[^gov_v_13_16_1]: Laotze; ‘After calling it Distant, I say it comes back to me’ p: 249. Max Muller’s Intro: to Science of Religion.
+
+Without = the soul can exist disembodied abandoning the elements, earth etc., and it is within them also.
+
+It can roam about or not at will, as stated in the Śruti: ‘Eating and playing and enjoying with partners, équipages etc.’[^gov_13_16_1]
+
+[^gov_13_16_1]: Chh. Up°: VII-12 3: ‘Jakshan etc.’
+
+By nature, it is steady (unmoving), but moving in the embodied state.
+
+Being subtle, incomprehensible = The soul-principle is possessed of all powers, and all knowledge, and though it inhabits this bodily tenement, it is very subtle; and therefore difficult by worldly men to understand it in separation from the body.
+
+It stands far and yet near = It stands far to those men who are not possessed of the aforesaid virtues of ‘Reverence’ etc., but possessed of vices contrary thereto; and therefore far to them though it is present in their own bodies. But it is near to those who are possessed of the virtues ‘Reverence’ etc., (Gī: XIII-7 to 11).
+
+By its intrinsic property of ‘knower,’ it is void of divisions, abiding everywhere among creatures, deva, man etc. But to (spiritually) unwise people, it appears divided as: ‘This is deva’; ‘This is man’ etc.
+
+From what is said in the Stanza: ‘He who knows this etc.,’ (Gī: XIII-1), it is understood that the soul being ‘knower,’ it is possible to comprehend it as an entity separate from the body, though in expressions like: ‘I am deva,’ ‘I am man’ etc., it (soul = I) is always comprehended with reference to the body (its cloak). And now it will be shown how to comprehend it as a distinct entity, in other ways :
+
+Inasmuch as it supports or holds together the combination of the elements, earth etc., known as body, it is to be known or is capable of being known as the 'supporter,' as contradistinguished from the 'supported (body).'
+
+Similarly, it is grasiṣhṇu=devourer of material elements such as food. And therefore it is capable of being comprehended as the 'devourer,' as contradistinguished from the 'devoured articles.'
+
+And prabhavishṇu=causer or cause of transformations such as devoured food undergoes, and hence 'causer' of transformations may be inferred from the transformations of food effected.
+
+Inasmuch as no such properties are discovered in a dead body, it is concluded that mere matter-combined Kshetra is incapable of being the 'supporter,' the 'devourer or 'causer.' (Hence soul is to be inferred as such).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That pure Self, though undivided, yet looks as if divided among all beings (to the ignorant, the Soul appears to be different in the bodies of gods, humans, animals, plants etc…,). This Self is the supporter of all elements. It devours them all (consuming all the food items) and also causes their generation (like the blood and bones etc…, and also generating their off-springs – sons, daughters etc.., ).
+
+(there is no difference in the essential nature of individual Selves in different bodies of gods, humans, animals and plants. It is the Supreme Lord Sriman-Narayana who supports the different Elements – Earth, Water, Fire, Air and Ether, which evolve into physical bodies of gods, humans, animals, plants etc….,. Bhagavaan Sri-Krishna digests all the food that all the beings are eating and produces their off-springs also).
 </details>

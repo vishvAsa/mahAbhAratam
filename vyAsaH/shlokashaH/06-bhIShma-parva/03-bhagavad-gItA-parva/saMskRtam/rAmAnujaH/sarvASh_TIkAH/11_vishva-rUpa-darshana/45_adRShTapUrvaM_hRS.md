@@ -75,6 +75,8 @@ Be gracious, O Lord of all gods! O Abode of the universe! Show me that form, O g
 <details><summary>Govindacharya</summary>
 
 'Sighting what never before was sighted, I am glad (in heart), but troubled in mind. Thy other Form, show Me, Lord!; O Lord of lords! have mercy, O world's Asylum!.'
+
+Beholding Thy Most Marvellous and Awful Form, I am satisfied, but my mind is filled with fear. Deign therefore to transform Thyself into Thine other benign Presence. O God of gods,—viz: of even Brahmā! O Abode of the Kosmos! show me grace.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -275,4 +277,9 @@ surrendered unto you and so please withdraw this fierce form and reveal your ear
 
 जगन्निवास – Arjuna was seeing that the whole world was resting in Bhagavan’s form as he said  
 तत्रैकस्थं जगत् कृत्स्नम् (11-13).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhagavaan Sri-Krishna! Having seen this Never-Before-Seen Cosmic form of Yours, (never seen by anyone else, as the Lord Himself says at a later stage), I am delighted. But my mind is also afflicted with a lot of fear (trembling with fear to see this dreadful form of the Lord). O Lord of all the Gods! O Supreme Abode of all the Universes! Please be kind to me and show me Your other form (the pleasant form, with four hands, with Sankham, Chakram, Gadha etc..,).
 </details>

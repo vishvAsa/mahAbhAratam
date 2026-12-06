@@ -35,9 +35,51 @@ title = "16 नात्यश्नतस्तु योगोऽस्ति"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Yoga is not attained by one who eats too much or who eats nothing at all, nor by him who sleeps too much or who keeps awake (too much), O Arjuna.
+
+The rules with respect to food etc. to be observed by one practising Yoga are being stated in the two verses beginning with: Yoga etc. By him who eats too much or even by him who eats nothing at all, Yoga, perfect concentration of mind, is not attained, So also by him who sleeps too much or by him who keeps awake too much, Yoga is not attained.
 </details>
 
 <details><summary>Telang</summary>
 
 Devotion is not his, O Arguna! who eats too much, nor his who cats not at all; not his who is addicted to too much sleep, nor his who is (ever) awake.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Devotion is not one's, O Arjuna, who eateth much, nor one's who doth not eat at all;
+</details>
+
+<details><summary>Swarupananda</summary>
+
+(Success in) Yoga is not for him who eats too much or too little—nor, O Arjuna, for him who sleeps too much or too little.
+
+> *Note:* The Yoga-shâstra prescribes: "Half (the stomach) for food and condiments, the third (quarter) for water, and the fourth should be reserved for free motion of air."
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(6.16–17)*
+
+But for earthly needs  
+Religion is not his who too much fasts  
+Or too much feasts, nor his who sleeps away  
+An idle mind; nor his who wears to waste  
+His strength in vigils. Nay, Arjuna! I call  
+That the true piety which most removes  
+Earth-aches and ills, where one is moderate  
+In eating and in resting, and in sport;  
+Measured in wish and act; sleeping betimes,  
+Waking betimes for duty.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Verily yoga is not for him who eateth too much, nor who abstaineth to excess, nor who is too much addicted to sleep, nor even to wakeful-ness, O Arjuna,(16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Verily yoga is not for him who eateth too much, nor who abstaineth to excess, nor who is too much addicted to sleep, nor even to wakefulness, O Arjuna.(16)
+
+**न** not; **अत्यश्नतः** of the much-eating; **तु** indeed; **योगः** yoga; **अस्ति** is; **न** not; **च** and; **एकान्तं** solely (entirely); **अनश्नतः** of the un-eating; **न** not; **च** and; **अतिस्वप्नशीलस्य=अति स्वप्तुं शीलं यस्य तस्य** too much, to sleep, tendency, whose, his; **जाग्रतः** of the waking; **न** not; **एव** even; **च** and; **अर्जुन**OArjuna.
 </details>

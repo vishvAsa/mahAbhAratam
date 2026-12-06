@@ -34,7 +34,9 @@ title = "28 समं सर्वेषु"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-For, seeing the Lord abiding equally everywhere, he does not injure the Self by the self; therefore he attains the supreme goal.
+He who sees the supreme Lord abiding equally in all beings, the imperishable amidst the perishable—he sees indeed.
+
+Having declared the transmigratory existence which arises due to want of discrimination, now is being taught the realization of the Self as discriminated from Prakriti for the cessation of this transmigratory existence: He who etc. He who sees the supreme Lord abiding equally as mere Existence, without attributes, in all beings, animate and inanimate, and therefore who realizes that even when these beings perish. He does not perish—he alone sees rightly and none else.
 </details>
 
 <details><summary>Telang</summary>
@@ -90,4 +92,26 @@ He sees (truly) [^telang_13_p1_n1] [^telang_13_p1_n2] [^telang_13_p1_n3] [^telan
 [^telang_13_p1_n24]: Cf. Sutta Nipâta, p. 49.
 
 who sees the supreme lord abiding alike in all entities, and not destroyed though they are destroyed.
+</details>
+
+<details><summary>Ganguli</summary>
+
+He seeth the Supreme Lord dwelling alike in all beings, the Imperishable in the Perishable.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He sees, who sees the Lord Supreme, existing equally in all beings, deathless in the dying.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Seated equally in all beings, the supreme Lord, unperishing within the perishing—he who thus seeth, he seeth.(28)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Seated equally in all beings, the supreme Lord, unperishing within the perishing—he who thus seeth, he seeth.(27)
+
+**समं** equal; **सर्वेषु** (in) all; **भूतेषु** in beings; **तिष्ठ॑तं** sented; **परमेश्वरम्** the highest Lord; **विनश्यत्सु** among the perishing; **अविनश्यतं** the unperishing; **यः** who; **पश्यति**sees; **सः** he; **पश्यति** sees.
 </details>

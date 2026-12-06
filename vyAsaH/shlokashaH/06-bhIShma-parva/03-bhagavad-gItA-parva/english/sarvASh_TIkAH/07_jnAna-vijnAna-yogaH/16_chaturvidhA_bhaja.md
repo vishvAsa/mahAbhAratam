@@ -35,9 +35,38 @@ title = "16 चतुर्विधा भजन्ते"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Four kinds of people who have done virtuous deeds worship Me, O Arjuna—the distressed person, the aspirant after knowledge, the seeker of wealth and the man of knowledge, O best of Bharatas.
+
+The virtuous, however, worship Me. They are of four kinds according to differences in their virtue. That is being stated: Four kinds, etc. Those who have done virtuous deeds in their previous lives worship Me, and they are of four kinds. The distressed person, one who is overcome by disease etc. If he has done good deeds in the past (lives), then he worships Me; otherwise he worships minor deities and undergoes transmigration. This should be understood as applying to the other cases also. The aspirant after knowledge, one who is desirous of Self-realization: The seeker of wealth, one who wants to have wealth as a means to enjoyment either here or hereafter. The man of knowledge, one who has realized the Self.
 </details>
 
 <details><summary>Telang</summary>
 
 But, O Arguna! doers of good (acts) of four classes worship me: one who is distressed, one who is seeking after knowledge, one who wants wealth, and one, O chief of the descendants of Bharata! who is possessed of knowledge.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Four kinds of virtuous men worship Me, O Arjuna,—the distressed, the seeker of knowledge, the seeker of enjoyment, and the wise, O bull among the Bhâratas.
+
+> *Note:* Seeker of enjoyment: One who wishes for objects of enjoyment, both here and hereafter.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Four sorts of mortals know me: he who weeps,  
+Arjuna! and the man who yearns to know;  
+And he who toils to help; and he who sits  
+Certain of me, enlightened.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Fourfold in division are the righteous ones who worship me, O Arjuna ; the suffering, the seeker for knowledge, the self-interested and the wise, O Lord of the Bhâratas.(16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Fourfold in division are the righteous ones who worship Me, O Arjuna: the suffering, the seeker for knowledge, the self-interested, and the wise, O Lord of the Bharatas.(16)
+
+**चतुर्विधाः** fourfold; **भजंते** worship; **मां** me; **जनाः** people; **सुकृतिनः** well-doing; **अर्जुन** O Arjuna; **आर्तः** the unhappy; **जिज्ञासुः** wisdom-desiring; **अर्थार्थी=अर्थं अर्थयते इति** wealth, seeks, thus; **ज्ञानी** the wise; **च** and; **भरतर्षभ** O Lord of the Bharatas.
 </details>

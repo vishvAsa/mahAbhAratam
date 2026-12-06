@@ -70,6 +70,16 @@ So far the nature of Karma as having the form of knowledge has been described as
 <details><summary>Govindacharya</summary>
 
 'All karma' entirely ceases for him, who has ceased from attachment, who has renounced all, whose mind is wisdom-absorbed, and who works for yajña (sacrifice).'
+
+From his mind being entirely engrossed in ātma-wisdom, his attachment to other things has been withdrawn. Hence he has abandoned all belongings or property. And he lives for the sake of performing sacrifices (yajñās) in the way already described. All past or accumulated karma[^gov_4_23_1], which tends to bind such a person, perishes without residue.
+
+[^gov_4_23_1]: Karma here means past deeds of a man, merit and demerit which tie him down to saṁsāra.
+
+The wisdom-aspect of viewing work as connected with the contemplation of ātma-nature as contradistinguished from prakṛiti (material nature), has now been explained.
+
+And now, a higher view is presented, viz., the wisdom-aspect of work, by contemplating that the Soul of all work, with all its (work's) factors of execution, is the Paramount Spirit, Who is Parabrahma.[^gov_4_23_2]
+
+[^gov_4_23_2]: See note 3, p. 8.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -169,4 +179,11 @@ Page 67 of 105
 etc. So such a person does karmas as yajna – as भगवदाराधन. So here the anvaya for समग्रं  
 प्रविलीयते is with कर्म. And आचरत: also naturally applies to karma and Bhashya is यज्ञादिकर्मनिर्वृत्तये  
 वर्तमानस्य.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“All Karma-s in the form of obstructing sins from time immemorial, are entirely destroyed only for that person, whose attachments are relinquished, who is free from all bondages of samsaara, whose mind is well established in the knowledge of the Supreme-Self, and who offers all Karma-Phalam to the Supreme Lord Sri-Krishna.
+
+(The 3 Great Aachaarya-s – Sri Sankara, Sri Raamaanuja and Sri MaDhva)
 </details>

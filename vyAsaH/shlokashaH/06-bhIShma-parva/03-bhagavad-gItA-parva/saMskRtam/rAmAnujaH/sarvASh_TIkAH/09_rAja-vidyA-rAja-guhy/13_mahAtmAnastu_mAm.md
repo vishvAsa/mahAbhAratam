@@ -72,7 +72,15 @@ As I am extremely dear to them, without worshipping Me they are unable to find s
 
 <details><summary>Govindacharya</summary>
 
-'But the great-souled, Pārtha!, wedded to divine nature, ken Me the Origin of things, and the Inexhaustible, and worship Me with rapt minds.'footnote{Read Ṣāṇḍilya: Sūtras: 56, 57 and 58.}
+'But the great-souled, Pārtha!, wedded to divine nature, ken Me the Origin of things, and the Inexhaustible, and worship Me with rapt minds.'[^gov_v_9_13_1]
+
+[^gov_v_9_13_1]: Read Ṣāṇḍilya: Sūtras: 56, 57 and 58.
+
+But those, whose self-acquired merits have led them to come to Me as their Asylum; whose bonds of sin have been broken down, and who partake of the divine nature, are noble-souled (mahātmās). And they know Me as the Beginning of all things, and the Infinite—i. e., of such a nature, as Whose acts and epithets are beyond reach of word and thought,—Who incarnates in man's guise out of infinite compassion,—to protect the good. Knowing Me thus, they adore Me, with minds exclusively devoted to Me.
+
+Exclusive devotion of the mind means: that exultant state of the mind which is ecstatically so transported with love for Me, that, were it not for such worshipful devotional mood, not the mind alone, but the soul itself, together with the external senses, would become insupportable.
+
+They worship Me, then, in such singleness of mind, as if worship alone constituted their sole end and aim.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -297,4 +305,9 @@ such अधिकारिs.
 Addressing Arjuna as पार्थ indicates that Arjuna who is the son of Indra is of दैवी प्रकृति.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (PruTha is Kunthi - her son PaarTha - Arjuna) Mahaathma-s (great-souled ones, due to their puNya-karma acquired in many past births), taking shelter of My Divine nature (of Pure-Saththva-guNa), worship Me with an unwavering mind (focused on Me only, and unable to survive without Me). They realize that I am the original source of all Beings (in all the Universes) and Immutable (Avyaya - without an end).
 </details>

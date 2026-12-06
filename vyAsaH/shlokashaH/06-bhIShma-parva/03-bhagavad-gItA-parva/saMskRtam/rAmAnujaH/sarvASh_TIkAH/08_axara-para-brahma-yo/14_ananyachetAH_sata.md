@@ -173,7 +173,37 @@ I Myself grant him the capacity to attain full maturity in devotional practice n
 
 <details><summary>Govindacharya</summary>
 
-'Whoso, with undivided mind, and constantly, ever ponders on Myself, to such a Yogī, Pārtha! ambitious of eternal union (with Me,) I am easyfootnote{Sulabhaḥ=I am easy, or I am easily accessible. This is the 823rd name of god. The easy accessibility is further proved by verse IX-26: 'Patram phushpam phalam toyam &c.'}
+'Whoso, with undivided mind, and constantly, ever ponders on Myself, to such a Yogī, Pārtha! ambitious of eternal union (with Me,) I am easy[^gov_v_8_14_1]
+
+[^gov_v_8_14_1]: Sulabhaḥ=I am easy, or I am easily accessible. This is the 823rd name of god. The easy accessibility is further proved by verse IX-26: 'Patram phushpam phalam toyam &c.'
+
+Nityaṣaḥ=ever, means: ever since the time the aspirant devoted himself to Me as his Aim.
+
+Satatam=constantly, means: at all times.
+
+Whoso ponders on Me, implies: that I have become to him the Object of intense impassioned Love, so much so that the moment I am absent from his thoughts, his very life is in jeopardy.
+
+Hence doth he constantly ruminate on Me.
+
+Nitya-yukto yogī: is the man who yearns for eternal union with Me,—the jñānī—the God-lover. To him, I am easily accessible.
+
+What this postulant, jñānī, seeks,—i. e. his Goal—is Myself, meaning that it is not simply the state like unto Mine in wealth etc.,—or what the fortune-seeker attains,—but he gains Myself.
+
+I am, again, happily-accessible to him this-wise:—I, on My part, would not be able to bear separation of them (My lovers) from Me; and therefore I Myself elect him (vṛiṇe).. I carry to fruition the Meditation he adopts for reaching Me; I ward off for him the obstacles which may hamper him in his progress in Meditation; I generate in him the intense love and affection for Me, etc., etc.
+
+Śruti so declares:—'He is attainable by him alone whom He elects.'[^gov_8_14_1]
+
+[^gov_8_14_1]: Kaṭh: Up⁰: II-23. (Yam evāisha vṛiṇute tena labhyaḥ &c.) also vide, Muṇḍ: Up⁰; III-2-3
+
+And further on, in Gītā itself, it is declared:—'Them, ever athirst for union, I, in love, endow with that illumination (buddhi-yoga), by which they may reach Me' (Bh: Gī: x-10).[^gov_8_14_2]
+
+[^gov_8_14_2]: The Mode of Meditation for the God-seeker, is explained away at full length in Lectures IX, X and XII (read verses IX-14, 15 for example). Read Bhāg: III-25-35.
+
+Out of feeling grace for them, I occupy the stream of their thoughts; and, by the shining light of knowledge, destroy ignorance-born darkness' (Bh: Gī: x-11).[^gov_8_14_3]
+
+[^gov_8_14_3]: The Mode of Meditation for the God-seeker, is explained away at full length in Lectures IX, X and XII (read verses IX-14, 15 for example). Read Bhāg: III-25-35.
+
+Now the remaining part of the Lecture is devoted to show that there is no return for the God-lover (jñānī), and soul-lover (kavaly-ārthi), but there is return for the fortune-lover (aiṣvary-ārthī).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -713,4 +743,11 @@ only will take care’.
 ॥‘ (गी. 10-10, 11) इति ।  
 
 I will most lovingly bestow that buddhi yoga by which they can attain ME. I will destroy the darkness of the nature of indulgence in sense experiences by the bright light of knowledge of my auspicious qualities.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna) I am (Bhagavaan Sri-Krishna) easily accessible to that kind of Yogi-s, who are ever united with Me, right from the very beginning, whose minds are not straying onto anything else other than Me, and who are meditating on Me, at all times.
+
+(Such Yogis are unable to live even for a second without thinking of Bhagavaan Sri-Krishna and such devotees are sure to reach Him only. They will always recollect Him each and every second of their lives – sathatham. They feel miserable if they forget Him even for a second, as their whole lives are moulded around Bhagavaan Sri Krishna and He Himself will grant them that mental disposition, as given in the SRuthi - Mundaka-Upanishat 3-2-3: यम् एवैष वृणुते तेन लभ्यस् तस्यैष आत्मा विवृणुते तनूं स्वाम् ॥)
 </details>

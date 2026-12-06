@@ -34,10 +34,42 @@ title = "19 इति क्षेत्रम्"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-Know both Prakriti and Purusha to be beginningless and know the evolutes and the Gunas as born of Prakriti (Nature).
+Thus the Kshetra, knowledge and the Knowable have been stated in brief. Knowing this, My devotee becomes fit to attain My being.
+
+The topic under discussion, viz., the Kshetra etc., together with a description of one qualified for this (knowledge) and the fruit (of this knowledge) is being concluded: Thus etc. Thus what has been taught in detail by Vasishtha and others, viz., the Kshetra consisting of the items beginning with, "The great elements" and ending with "patience" (verses 5-6) knowledge consisting of items beginning with "humility" and ending with "perception of the aim of the knowledge of Truth" (verses 7-11) and the knowable, described in the verses beginning with, "It is the beginningless, supreme Brahman", and ending with "implanted in the heart of all beings" (12-17) have all been stated in brief by Me. Knowing this, My devotee, described in the last chapter, becomes fit, worthy, to attain My being, i.e., Brahmanhood.
 </details>
 
 <details><summary>Telang</summary>
 
 Thus in brief have Kshetra, knowledge, and the object of knowledge been declared. My devotee, knowing this, becomes fit for assimilation with me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Thus Kshetra, and Knowledge, and the Object of Knowledge, have been declared (to thee) in brief.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Thus Kshetra, knowledge, and that which has to be known, have been briefly stated. Knowing this, My devotee is fitted for My state.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+So have I told  
+Of Life's stuff, and the moulding, and the lore  
+To comprehend. Whoso, adoring Me,  
+Perceiveth this, shall surely come to Me!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Thus the Field, Wisdom and the Object of Wisdom, have been briefly told. My devotee, thus knowing, enters into My Being.(19)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Thus the Field, Wisdom and the Object of Wisdom, have been briefly told. My devotee, thus knowing, enters into My Being.(18)
+
+**इति** thus; **क्षेत्रं** the Field; **तथा** also; **ज्ञानं** wisdom; **ज्ञेयं** that which is to be known; **च** and; **उक्तं** said; **समासतः** briefly; **मद्भक्तः=मम भक्तः** my devotee; **एतत्** this; **विज्ञाय** having known; **मद्भावाय=मम भावाय** (to) my, to being; **उपपद्यते** approaches.
 </details>

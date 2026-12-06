@@ -385,6 +385,18 @@ Now Sri Krsna says that not even the slightest grief arising from seeing an enti
 <details><summary>Govindacharya</summary>
 
 'To what is born death is certain; and birth is as certain to what dies. Hence, a matter which cannot be averted, thou shouldst not deplore.'
+
+It is evident that death is inevitable to whatever is born; that is, that it is one that cannot be escaped from. Similarly re-birth is unavoidable to that which has met with death.[^gov_2_27_1] How can a thing which is lost become again? for it is conceivable that that thing which has been can become and it is inconceivable that that which has not been can become. (We say) therefore that nothing can become which has not been. What are called births and deaths are but different conditions of an ever-existent thing. ('Lost' or 'dead' does not mean annihilation, it is but a change of state). Yarn and other materials exist, but when woven into a texture which is a particular arrangement of the yarn itself, it receives the name of cloth, in the changed state. Even the asat-kārya-vādi[^gov_2_27_2] ought to admit the ever-existent 'thing,' for in what we know as cloth (which to him is a new existence) we see the same yarn, which had been before, disposed in a certain arrangement called cloth, but we do not find any new substance (dravya) come into being. There is no necessity for supposing a new substance, for what makes a cloth differ from the yarn is not substance but one self-same substance having undergone a manufacturing process, receiving a new name and becoming fit for several uses.
+
+[^gov_2_27_1]: Cf. 'Jāyate mṛitaye loko, mṛiyate jananāya cha,' Mahopanishat, 3. 'The destruction of one form is only the building of another' p. 23. Building of the Cosmos by Annie Besant.
+
+[^gov_2_27_2]: This is the doctrine that a thing can come into existence from non-existence. This assertion is a mere metaphysical quibble, for the controversialist says that the name cloth did not exist when there was only yarn; and therefore something new came into existence. Rāmānuja's contention is that names denote but different states, but the substance which passes through the states is ever-existent.
+
+Hence coming into being and vanishing out of being are but states into which an ever-existent substrate alone passes. There is the thing in a condition which is called birth, and what is called destruction is but the anti-polar condition to birth, which the same thing passes into.
+
+To a substance intrinsically metamorphic, a series or a concatenation of changes is indispensable, as in the case of a clod of earth transformed into a pot, transformed into potsherds, transformed to dust &c. The acquirement of a postcedent state by a substance is but the annulment of the antecedent state in which it was, and the subsequent state becoming in its turn antecedent to another state and so on. Reasoning thus, and becoming convinced that a succession of changes, each conjugate pair of which stands in the relation of production and destruction, is natural to an inherently changeful substance, and which cannot therefore be prevented, there is no reason to deplore on this account.
+
+Even that slight grief which may be excited by the new state into which, from a prior state, a thing may pass, need not arise in the case of beings such as man, for:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -708,4 +720,11 @@ Another aspect of creation is examined now: If something is again created, what 
 And we have to remember that ‘Dhruvam janma mrutasya’ is for one who does not do sadhanaanushthaana for mokahsa. For one who does sadhana anushthana, the connection with prakruti goes forever and he will no more be a part of creation.
 
 Another objection – an object which is very nice – say a nice vase or ornament etc. if it gets destroyed or broken, does it not lead to shoka ? The answer is that in case of praakrutika vastus, the destroyed state is seen, so we may have some grief. But in case of Page 8 of 57 [[P9]] atman, we do not see the new state when the present state is destroyed. So there is no scope for grief – is told in next sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Death is certain for everyone who is born and rebirth is equally certain for everyone who is dead. Therefore, you should not lament (feel sorry or misplace your compassion) for something which is inevitable.
+
+(Birth and Death are just two simple states of an entity, the body. The Eternal Soul accepting a body that is compatible with the Karma-Phalam that it has to go through with that body is called Birth. The Soul leaving a particular body after it has gone through all the Karma-Phalam that it has to go through with that body is called Death. The repeated cycles of Birth-&-Death and rebirth and death again, will go on and on – until the Soul attains Salvation – until it attains the Lotus Feet of the Supreme Lord Sriman-Narayana in Sri-VaikunTam. All the liberated Souls – Muktha-Jiivaathma-s, along with the Eternally-Liberated-Souls – Nithya-s, will be enjoying Brahmaanandham by doing eternal Kaimkaryam to the Dhivya-Dhampathi-s, Sri-Mahaa-Lakshmi and Lord Sriman-Narayana, in that Sri-VaikunTam, going where, a Soul will never return to this material world – PrakRuthi, which is very temporary and full of misery)
 </details>

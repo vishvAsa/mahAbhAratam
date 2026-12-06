@@ -83,7 +83,19 @@ Listen then to the inconceivable glory of Myself, who am the goal tobe attained:
 
 <details><summary>Govindacharya</summary>
 
-'People, heedless of this Dharma, Parantapa!footnote{Note 4, p. 27.} fail to reach Me, and revolve back into the mortal course of Saṃsāra.footnote{Note 1, p. 61.}
+'People, heedless of this Dharma, Parantapa![^gov_v_9_3_1] fail to reach Me, and revolve back into the mortal course of Saṃsāra.[^gov_v_9_3_2]
+
+[^gov_v_9_3_1]: Note 4, p. 27.
+
+[^gov_v_9_3_2]: Note 1, p. 61.
+
+Dharma is this holy Means known as Upāsana (God-love). It is a virtue that has the fond object, Myself, as its Aim; and the very practice of it is most pleasant and genial. It achieves for the practicer the highest of his ambition, Myself. Whoso, having arrived at the brink of practising this kind of devotion, are found lacking in attention, or fervour united with earnest longing, fall short of reaching Me, and allow themselves to be carried along the current of lethal Saṃsāra.[^gov_9_3_1]
+
+[^gov_9_3_1]: Note 1, p. 61.
+
+Oh! Is this not very strange!!
+
+Listen then to the Ineffable Glory of Me,—the Goal.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -208,4 +220,11 @@ Addressing Arjuna as परन्तप shows that Arjuna is capable of capturin
 now he has to also overcome inernal enemies which cause अश्रद्धा.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (paranthapa - a terror to his enemies) People do not have faith in this Dharma (this king of all knowledge – SaraNagathi - Upaasana). So, unable to attain Me (with no possibility to reach Sri-VaikunTam), they are always remaining here in this world and they are subjected to repeated deaths (repeated cycles of Births-&-Deaths).
+
+(Most of us say we have faith in the Scriptures, but we do not do anything to get out of this Samsaara and subject ourselves to repeated cycles of Births-&-Deaths. It is a great wonder that we allow ourselves to go from one body to another, in an endless way in this world, by not doing SaraNaagathi as advised by Bhagavaan Sri-Krishna).
 </details>

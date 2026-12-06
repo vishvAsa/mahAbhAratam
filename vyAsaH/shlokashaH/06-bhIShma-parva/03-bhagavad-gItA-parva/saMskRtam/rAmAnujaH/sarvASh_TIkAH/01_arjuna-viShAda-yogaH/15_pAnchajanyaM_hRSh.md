@@ -31,3 +31,8 @@ title = "15 पाञ्चजन्यं हृषीकेशो"
 
 Hṛishīkeṣafootnote{The 47th name of Vishṇu, lit. the “Ruler of the senses.” Harivamṣa has, “Hṛishīkāṇy-indriyāṇy-āhuḥ teshām īṣo yato bhavān, Hrishīkeṣas-tato Vishṇuḥ,” &c.} (blew) his Pāñchajanya,footnote{The “nom de guerre” of Kṛishṇa’s conch, made from the bones of giant Pañchajana of the ocean.} and Dhanañjayafootnote{Lit, “The Conqueror of Wealth,”—an epithet of Arjuna.} his Devadatta,footnote{The “nom de guerre” of Arjuna’s conch (a Divine gift.)} and Vṛikodara (Bhīma) footnote{Lit, “He who has fire in his stomach.”} of terrific deeds sounded his Pauṇḍra, the huge conch.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna (HRushiikeSa, the inner controller of all senses) blew His Sankha (Conch-shell) - Paanchajanya (made from the bones of a raakshasa, Panchajana who was killed by Bhagavaan Sri-Krishna), and Arjuna blew his Sankha – Dheva-dhaththa, and Bhiima of terrible deeds, blew his Sankha - Paundram.
+</details>

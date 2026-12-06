@@ -292,4 +292,31 @@ Therefore, as the body is by nature perishable and the self by nature is eternal
 <details><summary>Govindacharya</summary>
 
 These bodies are declared terminable with respect to the eternal, indestructible and undemonstrable (ātmās) indwelling the bodies. Therefore do thou, Bhārata! fight.
+
+The term deha (body) is derived from dih, to increase. And therefore those bodies which increase, have decrease, and therefore are of destructible nature, as in the example of a pot which comes to be a pot by increase, combination, aggregation (or growth), and is therefore subject to decline, or segregable. The elements combine and become bodies for the service of the eternal embodying (ātmā), to enable them to experience therein the fruits of karma (past deeds). Say the Ṣāstras:—
+
+‘By merit, (one becomes) meritorious &c’[^gov_2_18_1] ;
+
+[^gov_2_18_1]: ‘Puṇyaḥ puṇyena Karmaṇā bhavati, pāpaḥ pāpena &c., (Br : Up VI-4-5.)
+
+The bodies last as long as karma has to be exhausted, then they disappear.
+
+As for ātmā, it is indestructible. Why?
+
+Because it is not an object (of demonstration) (aprameya). For ātmā is to be known not as an object to be proved, but as the subject, the prover.[^gov_2_18_2] It is so declared further on.—“The versed (in soul-science) call him who knows this (kshetra), as the knower of kshetra (matter,—the extended) (Bh: Gī XIII-1).
+
+[^gov_2_18_2]: Ātma, the I, being the self-conscious entity is no object of consciousness. I is the Cognizer of all facts of consciousness, and no fact of consciousness can prove the cognizer.
+
+Ātmā is inconceivable as an aggregate of many (substances or elements), for everywhere in bodies it is apprehended in its uniform character of being different from body as prover or cognizer (pramātṛi), by such experience as ‘I know this’. Nor is ātmā apprehensible as of mutable nature as is the case with the various parts of a body. Hence, by reason of its uniform (or changeless) nature (everywhere), ātmā is not an entity which can increase by aggregation. By reason, moreover, of its being the prover (subject) and being the pervader, ātmā is eternal. As regards ‘body,’ because it is aggregable, because it is for the service of the embodied (ātmā) in its experiencing the fruits of karma; because it is multiform; and because it is penetrable; it is destructible.
+
+Hence, because ‘body’ is of perishable nature, and because ātmā is of eternal nature, neither of them can be just ground for regret. And therefore, with fortitude, bear the unavoidable sharp contacts of arrows &c., falling on thee, and bear it in others; and thus going to war &c., but without desire for fruit thereof, prepare thyself for reaching immortality.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, the descendent of Bharatha VamSa) These temporary bodies of the embodied Souls are going to have an end (death). But the Soul itself is eternal, cannot be destroyed and beyond any comprehension. Therefore, get up and fight.
+
+(body is dheham, and it also means that which is liable to grow, and anything that grows is also liable to shrink. So dheham grows and dies also. Likewise, Sariiram means that which is liable to perish. Perishability is a very important characteristic of the body. It is only the bodies that get destroyed, but not the Soul. So, the Soul, which is eternal, is: a) not a complex entity and is with a single form,
+
+b) It is of the form of Knowledge, and c) it pervades the whole body it occupies. Whereas, the body which is perishable, is: a) it is a complex entity of many aggregates, b) the only purpose it serves is for the Soul to experience Karma-Phalam, c) it has so many parts that make it a body and d) it allows itself to be pervaded by the Soul. These bodies will serve the only purpose of experiencing all the Karma-Phalam that the Souls have to go through, as stated in BRuhadhaaraNyaka Upanishat – 4-4-5 as: “…. साधु-कारी साधुर् भवति, पाप-कारी पापो भवति, पुण्यः पुण्येन कर्मणा भवति पापः पापेन । ….” )
 </details>

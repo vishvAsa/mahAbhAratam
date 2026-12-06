@@ -101,6 +101,16 @@ He states the cardinal feature forming the ways of bondage through Sattva etc.
 <details><summary>Govindacharya</summary>
 
 'As for Tamas, Bhārata! it begets ignorance, fascinating all embodied (beings); by listlessness doth it bind (one) to sloth and sleep.'
+
+Ajñāna = ignorance is that which is the reverse of knowledge or wisdom. Jñāna or wisdom is the accurate or right perception of things, and ignorance is perverted or wrong perception. And Tamas (lit: darkness) is the diametrically opposed or completely reversed perception of what a thing actually is.
+
+Mohanam = that which deludes men into obtuse knowledge = Tamas.
+
+This Tamas, being thus the root of pramāda, ālasya, and nidrā, binds (one) fast, through these.
+
+Pramāda = listlessness = the attention being diverted from a work on hand to some other. Ālasya=sloth=inability to engage in any occupation. Nidrā=sleep. Owing to a disinclination on the part of the senses to function, sublation of all such activities ensue. Sublation of the external senses constitutes dream, but when the mind also sublates, it becomes sleep.
+
+The cardinal features of satva etc., and their various impulses, through which one is fettered, is now stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -401,4 +411,11 @@ causes one to be born in evil births. How can that cause bondage is explained as
 अपि उपरतिः सुषुप्तिः. Though we are always in tamas, why only nidraa is told which happens  
 
 sometimes only? When senses get tired due to continuous functioning, to give them rest nidraa happens. In sushupti everything is quiet and only prana is active. How can this become cause of bondage is because it prevents one from performing ordained duties. Lead to one performing duties at wrong times or not doing at prescribed times and so on. That is how it binds the Self.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, born in the Bharatha-VamSa)Thamo-GuNa is born of the false-Knowledge (Ajnaana) and deludes all embodied Souls. It binds all the embodied Souls with attachment to negligence, lethargy and sleep.
+
+(False-Knowledge means that which is not the True Knowledge - understanding Dharma as ADharma and vice-versa, and sometimes called Vipariitha-Jnaana. Knowledge means the correct perception of things from the scriptural perspective. Delusion means erroneous knowledge, that can lead to Vipariitha-Jnaanam. Negligence means not-being-attentive to things that ought to be done and in the right way. Lethargy is postponing things that ought to be done and procrastination that sometimes may lead to, not doing at all, certain must-to-do things).
 </details>

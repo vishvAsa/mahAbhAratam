@@ -35,9 +35,40 @@ title = "45 त्रैगुण्यविषया वेदा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Vedas deal with subjects coming under the three Gunas; O Arjuna, be above the three Gunas, free from the dualities, always established in goodness (Sattva), regardless of acquisition or preservation, and self-possessed.
+
+It may be urged: If heaven etc. are not the highest goal, why do the Vedas prescribe rites as means to them? This is being answered: The Vedas deal etc. The Vedas deal with those aspirants who are under the sway of the three Gunas and are full of desire. That is, they relate the connection between rites and their results for such people. But you be above the three Gunas, or free from desires. The way to that is being stated: Be free from the dualities, the pairs of opposites like heat and cold, happiness and misery, that is, endure them. How? This is explained: Being always established in goodness, that is, taking recourse to fortitude: Likewise, regardless of acquisition or preservation: Acquisition (Yoga) is accepting what one has not, and preservation (Kshema) is, protecting what one already possesses; (be) without (any effort for) both. Self-possessed, vigilant. Certainly it is not possible for one who is swayed by the dualities, is busy with acquisition and preservation, and is inadvertent, to transcend the three Gunas.
 </details>
 
 <details><summary>Telang</summary>
 
 The Vedas (merely) relate to the effects of the three qualities; do you, O Arguna! rise above those effects of the three qualities, and be free from the pairs of opposites, always preserve courage, be free from anxiety for new acquisitions or protection of old acquisitions, and be self-controlled.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Vedas deal with the three Gunas. Be thou free, O Arjuna, from the triad of the Gunas, free from the pairs of opposites, ever-balanced, free from (the thought of) getting and keeping, and established in the Self.
+
+> *Note:* The Vedas deal with etc.: That is to say, the Vedas treat of relativity. Pairs of opposites: Dvandva, all correlated ideas and sensations, e.g., good and bad, pleasure and pain, heat and cold, light and darkness, etc.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Vedas deal with the three attributes[^47]; be
+
+[^47]: "Gunas=attributes, or forms of energy. They aresattva, rhythm, harmony, or purity; rajas, motion, activity, or passion; tamas, inertia, darkness, or stupidity."
+
+1.The following alternative translation of Slokas 42,43, and 44 is offered: "The flowery speech that theunwise utter, O Pârtha, clinging to the word of theVeda, saying there is nothing else, ensouled by desireand longing after heaven, (the speech) that offerethonly rebirth as the (ultimate) fruit of action, that isfull of (recommendations to) various rites for thesake of (gaining) enjoyments and sovereignty-thethought of those misled by that (speech), cleaving topleasures and lordship, not being inspired with resolution, is not engaged in contemplation." This is closerto the original, which is all in one sentence.
+
+thou above these three attributes, O Arjuna ; beyond the pairs of opposites, ever steadfast in purity[^48],careless of possessions, full of the SELF, (45)
+
+[^48]: "Sattva."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The Vedas deal with the three attributes¹; be thou above these three attributes, O Arjuna; beyond the pairs of opposites, ever steadfast in [purity[^12],careless of possessions, full of the SELF. (45)
+
+[^12]: " Sattva."
+
+**त्रैगुण्यविषयाः = त्रैगुण्यं विषयः येषां ते** the three attributes, subject-matter, whose, they; **वेदाः** (the) Vedas; **निस्त्रैगुण्यः** without the three attributes; **भव** be; **अर्जुन** O Arjuna; **निर्द्वद्वः**without the pairs (of opposites ); **नित्यसत्वस्थः = नित्यं सत्वे तिष्ठति इति** constantly, in sattva, (whoj dwells, thus; **निर्योगक्षेमः = न अस्ति योगः च क्षेमः च यस्य सः** not, is, earning, and, maintaining, and, whose, he; **आत्मवान्** full of the Self.
 </details>

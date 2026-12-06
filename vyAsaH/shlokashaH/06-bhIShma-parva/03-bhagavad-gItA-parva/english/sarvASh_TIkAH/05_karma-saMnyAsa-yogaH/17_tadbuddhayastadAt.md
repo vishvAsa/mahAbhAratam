@@ -35,9 +35,28 @@ title = "17 तद्बुद्धयस्तदात्मानस्त�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Those who are decided on That, whose mind is set in That, who are devoted to That, and whose last resort is That, attain to non-return, with their sins winnowed off by knowledge.
+
+The result of such worship of the Lord is being stated: Those who etc. Those who are decided on That alone, i.e., who have a settled conviction about That, whose self or mind, is set in That alone, who are devoted to That alone, whose one aim is That, whose last resort, highest refuge, is That alone, and whose sins have been winnowed off by the knowledge of the Self attained through Its grace, attain to non-return, Liberation.
 </details>
 
 <details><summary>Telang</summary>
 
 And those whose mind is (centred) on it, whose (very) self it is, who are thoroughly devoted to it, and whose final goal it is, go never to return, having their sins destroyed by knowledge.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Those who have their intellect absorbed in That, whose self is That, whose steadfastness is in That, whose consummation is That, their impurities cleansed by knowledge, they attain to Non-return (Moksha).
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Thinking on THAT, merged in THAT, established in THAT, solely devoted to THAT, they go whence there is no return, their sins dispelled by wisdom.(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Thinking on THAT, merged in THAT, stablished in THAT, solely devoted to THAT, they go whence there is no return, their sins dispelled by wisdom. (17)
+
+**तद्बुद्धयः = तस्मिन् बुद्धिः येषां ते** in That, mind, whose, they; **तदात्मानः = तत् एव आत्मा येषां ते** That only, Self, whose, they; **तन्निष्ठाः = तस्मिन् निष्ठा येषां ते** in That establishment, whose, they; **तत्परायणाः = तत् परं अयनं येषां ते** That, supreme, goal, whose, they; **गच्छंति** go; **अपुनरावृत्तिम्** (to) not-again-returning; **ज्ञाननिर्धूतकल्मषाः = ज्ञानेन निर्धूताः कल्मषाः येषाम् ते** by wisdom, dispelled, sin, whose, they.
 </details>

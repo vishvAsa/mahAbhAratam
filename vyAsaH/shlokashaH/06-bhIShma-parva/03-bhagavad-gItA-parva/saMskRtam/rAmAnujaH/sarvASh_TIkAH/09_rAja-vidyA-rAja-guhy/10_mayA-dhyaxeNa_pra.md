@@ -107,6 +107,18 @@ So declare the Srutis: 'The possessor of Maya projects this universe out of this
 <details><summary>Govindacharya</summary>
 
 'By Me, the Superintendent, doth Nature beget all mutables and immutables. Indeed is this the reason, Kaunteya! that the Universe doth revolve.'
+
+As determined by the merits and demerits of embodied souls (kshetrajñas), My material Nature brings forth all moving and non-moving things, under My supervision (i. e., the decreeing of My will). Also by My willing, conformable to the deeds of embodied souls, does the Universe turn.
+
+Behold thus (Arjuna!), My Lordly power, (aiśvaram yogam, see verse 5), or the wonderful manner (of conducting the Universe=), by the Son of Vasudeva; My Sovereign Mastership, My Infallible will, My being exempt from the reproach of mercilessness etc. Say the Śrutis:
+
+'From this doth the Miracle-worker (Māyī) project all this Kosmos; and in it, the other (ātma) is confined by (His) will (māyā).'[^gov_9_10_1]
+
+[^gov_9_10_1]: Śvet: Up: IV-9 (Asmān Māyī sṛijate viṣvam etat, tasmims-ch-ānyo māyayā sanniruddhaḥ).
+
+'What is māya but Nature is so to be understood; as for the Māyī, He is the Great Lord Himself.'[^gov_9_10_2]
+
+[^gov_9_10_2]: Śvet: Up: iv-10. Māyām tu prakṛitim vidyān Māyinam tu Maheśvaram).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -388,4 +400,11 @@ HIS nature of Supreme Lordship due to HIS unsurpassable सौलभ्य.
 The next question that is raised is – if you are telling that you are Bhagavan, everything is under your control and you are the Supreme Being etc, why not everyone take resort in you? The answer is, not all are able to know HIS supreme nature.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Kunthi’s son, Arjuna) It is under My (Bhagavaan Sri-Krishna’s) supervision, this PrakRuthi is giving birth to all these multitudes of Beings as moving and non-moving entities (gods, humans, animals, plants). It is because of My Will (Bhagavaan Sri-Krishna’s), all the worlds undergo the transformations of Creation, Maintenance and Destruction.
+
+(Bhagavaan Sri-Krishna, also known as Vaasudheva, Sriman-Narayana, Para-Vaasudheva, has absolute Sovereignty over PrakRuthi, and His will always prevails, as described in the SRuthi-s like SwethaaSwathaara-Upanishat 4-9 & 4-10 that the Supreme Lord is the controller and possessor of Maaya - PrakRuthi, which brings out all these Universes, along with all the individual Selves, who are under the influence of Maaya: “… अस्मान् मायी सृजते विश्वम् एतत् तस्मिंश् चान्यो मायया सन्निरुद्धः ॥4-9॥ and मायां तु प्रकृतिं विद्यान् मायिनं च महेश्वरम् । तस्यावयव-भूतैस् तु व्याप्तं सर्वम् इदं जगत् ॥4-10॥).
 </details>

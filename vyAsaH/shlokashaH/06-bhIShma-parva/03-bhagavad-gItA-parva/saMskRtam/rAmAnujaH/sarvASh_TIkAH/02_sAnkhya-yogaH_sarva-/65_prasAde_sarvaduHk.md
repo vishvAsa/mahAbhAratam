@@ -58,7 +58,17 @@ Thus, when the mind is serene, the loss of all sorrow surely arises.
 
 <details><summary>Govindacharya</summary>
 
-Peacefootnote{Prasāda is 'the serene and blessed mood' of the poet. Serene contentment or benignant tranquillity.} (or purity) of mind attained, all afflictions to him are at an end. To the pure-minded, soon indeed comes wisdomfootnote{'Wisdom' is the transcendent consciousness with reference to ātmā (ātma-darśana).}'
+Peace[^gov_v_2_65_1] (or purity) of mind attained, all afflictions to him are at an end. To the pure-minded, soon indeed comes wisdom[^gov_v_2_65_2]'
+
+[^gov_v_2_65_1]: Prasāda is 'the serene and blessed mood' of the poet. Serene contentment or benignant tranquillity.
+
+[^gov_v_2_65_2]: 'Wisdom' is the transcendent consciousness with reference to ātmā (ātma-darśana).
+
+When the mind is placidly pure, the cessation of all miseries arising from conjunction with matter (prakṛiti) accrues to the person.
+
+Prasanna-chetaḥ: is he who has his mind expunged of all blemish which blinds it against seeing ātma. And then comes to him the distinct illumination (buddhi or wisdom) to light up ātma.
+
+Hence, when the mind is blessedly pure, all sorrows are certainly at an end.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -121,4 +131,9 @@ distinct compared to the प्रकृति arises. Due to that only when tha
 connected with प्रकृति and not आत्मन् and they appear as औपाधिक in the Atman  
 
 and so they are to be destroyed is the meaning.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Having obtained that serenity (an unperturbed state of the mind), with the mercy of Bhagavaan Sri-Krishna, all miseries of the material world (AaDhyaathmika, AaDhi-bhauthika and AaDhi-dhaivika) will disappear. In such a serene state, one’s intelligence will be firmly established (to serve the Dhivya-Dampathi-s).
 </details>

@@ -127,4 +127,43 @@ The superiority of those who adore the Supreme Being is now stated clearly:
 <details><summary>Govindacharya</summary>
 
 '(But) to these, whose hearts are inclined to (this) indiscernible (ātmā), great are the difficulties. Indeed is this vyakta-path, with struggle, attained by the embodied.'
+
+But those who devote themselves (upāsate) to meditation on akshara=imperishable=individual soul-nature, which is anirdeśya=indefinable, by defining it as the deva etc., because it is distinct from body (or form which, terms such as deva etc., designate); hence avyaktam=indiscernible or immanifest or that which is imperceptible to any of the senses, the eye etc;
+
+Sarvatra-gam and achintyam=all-entering and inconceivable, inasmuch as despite its (the soul's) presence everywhere in the bodies of devas etc., it cannot be conceived as such and such a bodily form, the form not helping towards soul-conception; kūṭastham=stable=uniform, or that which does not change its form consequent on changes of bodies such as of deva etc. Hence, achalam=immovable, because of its singular non-mutatory character; hence dhruvam = durable = everlasting = eternal. Restraining well the sense group = well abstracting them from revelling in the midst of their accustomed objects (external);
+
+Sarvatra sama-buddhayaḥ = equal-minded everywhere, means that the understanding is brought to cognize the fact that soul is everywhere the same by reason of its specific attribute of consciousness (jñāna)—wherever it may happen to dwell for the time being, under cover of the diverse (body-) forms of deva etc.
+
+For this reason, sarva-bhūta-hite ratāḥ = well-disposed towards all beings, or well-removed from wishing ill to any creature; for ill-wishing is indeed a product engendered by the egoity (or personal selfish loves) due to the differences created by the being a deva etc.
+
+Whoso devotes himself thus to sarakah-contemplation (= soul-contemplation) ‘reach Myself,’ meaning that they will realize ātma unconditioned of saṁsāra,—ātma in essence like unto My own essence. So it is declared further on in Stanza:
+
+‘They will have arrived at an equal status to Mine’ (Gī: XIV-2). Also Śruti says:—
+
+‘Washed of stains, he reaches sublime equality’ etc[^gov_12_5_1].
+
+[^gov_12_5_1]: Muṇḍ: Up: III. 1-3: Nirañjanaḥ paramam sāmyam upaiti.
+
+That Parabrahma is affirmed as distinct from the kūtastha = ātma, also designated as akshara, is borne out by the Stanza:
+
+‘The kūtastha (stable) is called akshara (imperishable); but another, the Supreme Purusha, is the Paramātma (Gī: XV-16 and 17).
+
+But in the Śruti passage, referring to akshara-vidya:
+
+“Now that higher (science, parā) by which That Akshara may be reached,”[^gov_12_5_2] Parabrahma Himself is designated by the term Akshara, for, He is the Source of beings. To those whose mind is given to avyakta (soul), difficulties are great.
+
+[^gov_12_5_2]: Muṇḍ: Up; 1-1-5. ‘Atha parā yayā tad aksharam adhigamyate. See Table of the 32 Vidyas at end of Lect: VII.
+
+Avyakta-Path is the getting the mind to think of the subject relating to avyakta = Individual soul. This is attained with great struggle by the embodied i. e., those who love the body as if it were the ātma; for, so do those encased in bodies fancy.
+
+That the worshippers of the Lord are the better equipped (to reach their Goal = yukta-tamāḥ) is now affirmed.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“But, it is of much greater difficulty for those whose minds are attached to the Unmanifested (the nature of which is beyond the grasp of all our senses). Because, the way of the Unmanifested is very hard to reach by the embodied beings, who identify the Soul with the body.
+
+(The path of Jnaana-Yoga with Nirguna-Brahma-upaasana is very difficult for an embodied being like any of us, compared to the Bhakthi-Yoga with SaguNa-Brahma-Upaasana, which is more realistic and practical. Bhagavaan Sri-Krishna says that the Nirguna-upaasana will end up in grief. Akshara is applicable to both individual Self and the Supreme Self.
+
+“Sarvathragam-achinthyam” - the Soul can take any of the different kinds of bodies, such as Sura, Nara, Thiryak and SThaavara – gods, humans, animals and trees. There is a lot of difference between Self-Realization and Bhagavaan-realization, where the former leads to Kaivalya – Aathma-anubhavam and the later leads to the Supreme-Lord-Realization – Bhagavath-anubhavam. But, those who meditate on the Imperishable, Unmanifest, Nirguna-Brahma, will also get released from Samsaara, attaining Kaivalya, as given in the SRuthi texts – Mundaka-Upanishat – 3-1-3 that without any blemish, they attain the Supreme in equality – “यदा पश्यः पश्यते रुक्म-वर्णं कर्तारम् ईशं पुरुषं ब्रह्म-योनिम् । तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति ॥“. As mentioned in Bhagavad-Gita 15-16,17 and 18; the Supreme Lord is Superior to the Perishable – Kshara - all beings and also Superior to the Imperishable – Akshara – the KuutasTha, Self. Hence the Supreme Lord is known as Purushoththama. SRuthi Texts teach this Superior Saasthra by which Akshara can be realized through Akshara-Vidhya in Mundaka-Upanishat 1-1-5 as: “तत्रापरा ऋग्-वेदो यजुर्-वेदः साम-वेदो ऽथर्व-वेदः शिक्षा कल्पो व्याकरणं निरुक्तं छन्दो ज्योतिषम् इति । अथ परा यया तद् अक्षरम् अधिगम्यते ॥५॥“).
 </details>

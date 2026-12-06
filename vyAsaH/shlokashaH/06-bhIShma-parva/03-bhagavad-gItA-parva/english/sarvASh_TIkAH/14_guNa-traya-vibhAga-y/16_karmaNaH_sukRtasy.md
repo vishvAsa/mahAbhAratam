@@ -35,9 +35,50 @@ title = "16 कर्मणः सुकृतस्याहुः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The result of virtuous actions is said to be Sāttvika and pure, the result of Rajas is pain, while ignorance is the result of Tamas.
+
+How Sattva etc., through their characteristic actions produce varied results, is now being stated: The result etc. The result of virtuous, Sāttvika, actions is said by Kapila and others to be happiness which is Sāttvika, i.e., predominating in Sattva, and pure, highly luminous. By Rajas is meant Rājasika action, as this section treats of the results of actions. The result of that is said to be pain. By Tamas is meant Tāmasika action. Ignorance, stupidity, is said to be the result of that. The characteristics of Sāttvika and other actions will be described in the eighteenth chapter (from verse 23 onwards) as, "An action that is ordained and done without attachment" etc.
 </details>
 
 <details><summary>Telang</summary>
 
 The fruit of meritorious action is said to be good, untainted; while the fruit of passion is misery; and the fruit of darkness ignorance.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Likewise, dissolved during darkness, one is born in wombs that beget the ignorant.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The fruit of good action, they say, is Sâttvika and pure; verily, the fruit of Rajas is pain, and ignorance is the fruit of Tamas.
+
+> *Note:* Rajas—means Râjasika action, and Tamas,—Tâmasika action, as this section treats of actions.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(14.16–18)*
+
+The fruit of Soothfastness is true and sweet;  
+The fruit of lusts is pain and toil; the fruit  
+Of Ignorance is deeper darkness. Yea!  
+For Light brings light, and Passion ache to have;  
+And gloom, bewilderments, and ignorance  
+Grow forth from Ignorance. Those of the first  
+Rise ever higher; those of the second mode  
+Take a mid place; the darkened souls sink back  
+To lower deeps, loaded with witlessness!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+It is said the fruit of a good action is harmonious and spotless; verily the fruit of Motion is pain, and the fruit of Inertia unwisdom (16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+It is said the fruit of a good action is harmonious and spotless; verily the fruit of Mobility is pain, and the fruit of Inertia unwisdom. (16)
+
+**कर्मणः** of action; **सकृतस्य** (of) well-done; **आहुः** (they) say; **सात्विकं** harmonious; **निर्मलं** spotless; **फलं** the fruit; **रजसः** of mobility; **तु** indeed; **फलं** the fruit; **दुःखं** pain; **अज्ञानं** ignorance; **तमसः**of inertia; **फलं** the fruit.
 </details>

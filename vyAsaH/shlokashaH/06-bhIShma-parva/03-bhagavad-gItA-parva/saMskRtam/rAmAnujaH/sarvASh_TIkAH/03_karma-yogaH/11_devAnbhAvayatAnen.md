@@ -119,7 +119,21 @@ Thus, supporting each other, may you attain the highest good called Moksa (relea
 
 <details><summary>Govindacharya</summary>
 
-'By this (yajña), serve the devas;footnote{The lower Gods, the agents of God, with several functions allotted to them in creation. 'Bhajanti ye yathā devān devā api tathaiva tān'. Cp. Tait: Up°: Nārāyaṇam, 50th Anuvāka:—'yajña iti yajñena devāḥ &c.'} let the devasfootnote{The lower Gods, the agents of God, with several functions allotted to them in creation. 'Bhajanti ye yathā devān devā api tathaiva tān'. Cp. Tait: Up°: Nārāyaṇam, 50th Anuvāka:—'yajña iti yajñena devāḥ &c.'} serve you. Reciprocating services (thus), you will attain the highest good.'
+'By this (yajña), serve the devas;[^gov_v_3_11_1] let the devas[^gov_v_3_11_2] serve you. Reciprocating services (thus), you will attain the highest good.'
+
+[^gov_v_3_11_1]: The lower Gods, the agents of God, with several functions allotted to them in creation. 'Bhajanti ye yathā devān devā api tathaiva tān'. Cp. Tait: Up°: Nārāyaṇam, 50th Anuvāka:—'yajña iti yajñena devāḥ &c.'
+
+[^gov_v_3_11_2]: The lower Gods, the agents of God, with several functions allotted to them in creation. 'Bhajanti ye yathā devān devā api tathaiva tān'. Cp. Tait: Up°: Nārāyaṇam, 50th Anuvāka:—'yajña iti yajñena devāḥ &c.'
+
+By this (yajña), worship the devas (minor divine functionaries) who constitute My body, and whose Ātmā, I am. For, it is declared further on;—
+
+'(Aham hi etc.,) i.e., I indeed am the Enjoyer of all the Yajñas, and the Lord etc.' (ix-24).
+
+Let the devas,—of whom I am Ātmā,—worshipped by you, grant you your prayers for food, water etc., (i.e., general prosperity and abundance).
+
+Mutually exchanging services thus, you shall reap the highest good, moksha.[^gov_3_11_1]
+
+[^gov_3_11_1]: Cp: Śrī Bhāgavata. XI. 2-6):
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -253,4 +267,11 @@ Himself. The fourth doubt is cleared by स्वाराधनापेक्�
 एवं परस्परं भावयन्तः परं श्रेयो मोक्षाख्यम् अवाप्स्यथ – The fact that it is useful and necessary for attaining  
 मोक्ष is again told in the last paada – परं श्रेय: - The adjective परं excludes the श्रेयस् such as स्वर्ग  
 and others and is made clear in Bhashya as मोक्षाख्यम्.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“By performing these Yajna-s, may you please the gods (all the gods and goddesses for whom the Supreme Lord Sriman-Narayana is also their Anthraathma) and all those gods in turn will bless you to please you. By pleasing each other (humans and gods) through these Yajna-s, may you all attain the highest good.
+
+(We can fulfill all our material desires here, and also attain Salvation, as the enjoyer of all sacrifices is Bhagavaan Sri-Krishna. We should know from learned Aachaarya-s, how to perform the mandatory Pancha-Yajna-s - Brahma-Yajna, Dheva-Yajna, PithRu-Yajna, Bhuutha-Yajna and Manushya-Yajna and do them meticulously, everyday).
 </details>

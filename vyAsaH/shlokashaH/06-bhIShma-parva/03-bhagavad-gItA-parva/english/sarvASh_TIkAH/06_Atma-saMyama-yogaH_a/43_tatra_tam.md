@@ -35,9 +35,32 @@ title = "43 तत्र तम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 There he comes in contact with knowledge acquired in the previous birth, and strives harder than before for perfection, O descendant of Kuru (Arjuna).
+
+What (happens) then? It is being stated in a verse and a half beginning with: There etc. There, in both these kinds of birth, he comes in contact with knowledge about Brahman acquired in the previous birth, and strives harder than before for perfection, Liberation.
 </details>
 
 <details><summary>Telang</summary>
 
 There he comes into contact with the knowledge which belonged to him in his former body, and then again, O descendant of Kuru! he works for perfection.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+There he is united with the intelligence acquired in his former body, and strives more than before, for perfection, O son of the Kurus.
+
+> *Note:* Intelligence—Samskâra: Store of experience in the shape of impressions and habits.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+There he recovereth the characteristics belong-ing to this former body, and with these he again laboureth for perfection, O joy of the Kurus. (43)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+There he recovereth the characteristics belonging
+
+to his former body, and with these he again laboureth for perfection, O joy of the Kurus.(43)
+
+** तत्र** there; **तं**that, **बुद्धिसंयोगं=बुद्धेः संयोगं** of Buddhi, the conjunction; **लभते** obtains; **पौर्वदेहिकम्** belonging to the previous body; **यतते** striver; **च**and; **ततः** thence; **भूयः** again; **संसिद्धौ** in perfection; **कुरुनंदन=कुरूणाम्नन्दन** of the Kuruṣ, O rejoicer.
 </details>

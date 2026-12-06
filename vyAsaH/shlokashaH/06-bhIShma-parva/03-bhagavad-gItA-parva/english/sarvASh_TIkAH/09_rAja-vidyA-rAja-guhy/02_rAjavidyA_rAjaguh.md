@@ -35,9 +35,39 @@ title = "02 राजविद्या राजगुह्यम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 This is royal knowledge, the royal secret, supremely holy, directly experienced, righteous, easy to practise and imperishable.
+
+Further: This is etc. This knowledge is royal knowledge, king of knowledges, and the royal secret, the king of secrets, i.e., amongst knowledges and secrets this is the best. The secondary words in these compounds are placed at the end, since they belong to the group of words like ‘Rājadanta’[^sr1]. This (knowledge) is supremely holy, highly sanctifying; directly experienced, i.e., its result is patent; righteous, not deviating from duty, for it includes the fruit of all virtuous acts (prescribed by the Scriptures); easy to practise, possible to perform without effort; and imperishable, for its result is everlasting.
+
+[^sr1]: In ‘Rājavidyā’ and ‘Rājaguhyam’, as the words Vidyā and Guhyam are secondary in import they ought to come first in the compound; yet they are put last as in the word ‘Rājadanta’ (‘the king of teeth’), which normally would be ‘Dantarāja’.
 </details>
 
 <details><summary>Telang</summary>
 
 It is the best means of sanctification. It is imperishable, not opposed to the sacred law. It is to be apprehended directly, and is easy to practise.
+</details>
+
+<details><summary>Ganguli</summary>
+
+This is royal science, a royal mystery, highly cleansing, directly apprehensible, consistent with the sacred laws, easy to practise, (and) imperishable.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of sciences, the highest; of profundities, the deepest; of purifiers, the supreme, is this; realisable by direct perception, endowed with (immense) merit, very easy to perform, and of an imperishable nature.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Kingly Science, kingly Secret, supreme Purifier, this; intuitional, according to righteousness, \*[^195] very easy to perform, imperishable.(2)
+
+[^195]: "*Dharma,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Kingly Science, kingly Secret, supreme Purifier, this, intuitional, according to righteousness, very easy to perform, imperishable. (2)
+
+**राजविद्या= विद्यानाम् राजा** of sciences, the king; (or= **राज्ञां विद्या** of kings, the wisdon) **राजगुह्यं= गुह्यानां राजा** of secrets, the king; **पवित्रम्** purifier; **इदं** this; **उत्तमम्** highest; **प्रत्यक्षावगमं = प्रत्यक्षेण अवगमः यस्य तत्** by direct (intuition), knowledge, whose, that;
+
+**धर्म्ये** righteous; **सुसुखं** very happy; **कर्तुम्** to do; **अव्ययम्**imperishable.
 </details>

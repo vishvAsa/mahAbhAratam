@@ -15,4 +15,18 @@ title = "46 यतः प्रवृत्तिर्भूतानाम्"
 <details><summary>Subba Rau</summary>
 
 Him from whom beings derive their activity, by whom all this is pervaded, having worshipped Him, the wise man obtains Moksha.
+
+A. Sri Krishna argues out that it is indispensable to devote oneself to duties devolving upon one by nature.
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+**गीताक्षरार्थस्तु** यतः यस्माद् भगवतो भूतानां प्राणिनां प्रवृत्तिश् चेष्टा भवति, येन च इदं सर्वं चराचरात्मकं जगत् ततं व्याप्तं तं भगवन्तं स्वकर्मणा ब्रह्मचर्यशमदमादिपूर्वकं सम्यक् पूजयित्वा मानवो मनुष्यो ब्राह्मणादिः सिद्धिं विन्दति लभते
+
+॥ ४६ ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+यतः सदनन्तगुणालयात् सर्वज्ञादन्तर्यामिणः भूतानां स्थावरजङ्गमानां^१ प्रवृत्तिः उत्पत्तिः, चेष्टा च भवति, येन सर्वनियामकेन इदं सर्वजगत् ततं व्याप्तं स्वकर्मणा वर्णाश्रमोदितेन निष्कामेन भगवत्यर्पितेन तमभ्यर्च्य सन्तः, सिद्धिं भगवदपरोक्षज्ञानरूपां मुक्तिरूपां च मानवो विन्दति लभते।
 </details>

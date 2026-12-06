@@ -77,4 +77,15 @@ Sarpas are single-headed snakes while Nagas are many-headed snakes.
 <details><summary>Govindacharya</summary>
 
 ‘Of weapons, I am Vajra; of kine, the Kāmadhuk; the procreator Kandarpa, I am; and of serpents (sarpas) Vāsuki.
+
+Kāmadhuk = Kāmadhenu = the Divine Cow Surabhi, (lit: the milcher of desires).
+
+Kandarpa = (Manmatha) = the cause of, or motive for, progeny.[^gov_10_28_1] Sarpa = Serpent or one-headed Snake.
+
+[^gov_10_28_1]: The Indian fig (Ficus Religiosa).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among all the weapons, I am the Vajra (Thunderbolt, specially made to kill the Asura - VRuthra, from the bones of a Great Maharshi - DhaDhiichi). Among the cows, I am KaamaDhuk (the celestial cow that can fulfill any and all desires of one and all). I am Kandharpa, the cause of all progeny (Cupid, ManmaTha, son of Lord Sriman-Narayana, reborn as Sri-Krishna’s son Pradhyumna and husband of Rathii-dhevi) and among the serpents, I am Vaasuki (used as a churning rope during Kshiira-Saagara-MaDhanam. Sarpa-s are single-headed whereas Naaga-s are multiple-headed snakes).
 </details>

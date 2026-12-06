@@ -35,9 +35,37 @@ title = "12 श्रेयो हि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Knowledge is superior to (mere) practice, meditation is superior to knowledge, superior to meditation is renunciation of the fruit of action, from renunciation results peace immediately.
+
+This renunciation of the fruit of action is being praised: Knowledge etc. Knowledge based on teaching coupled with reasoning is superior to mere practice without proper comprehension. Meditation based on knowledge is superior even to that, for Sruti texts say, "Then through meditation one realizes that absolute"-(Mu. 3. 1. 8). Superior to this even is renunciation of the fruit of action already described. From such renunciation of the fruit of action, through the consequent non-attachment to work and its fruit, and through My grace, results immediately Liberation from the worldly existence.
 </details>
 
 <details><summary>Telang</summary>
 
 For knowledge is better than continuous meditation; concentration is esteemed higher than knowledge; and the abandonment of fruit of action than concentration; from (that) abandonment, tranquillity soon (results).
+</details>
+
+<details><summary>Ganguli</summary>
+
+Knowledge is superior to application (in devotion); meditation is better than knowledge; the abandonment of the fruit of reaction (is better) than meditation, and tranquillity (results) immediately from abandonment.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Better indeed is knowledge than (blind) Abhyâsa; meditation (with knowledge) is more esteemed than (mere) knowledge; than meditation the renunciation of the fruit of action; peace immediately follows renunciation.
+
+> *Note:* Renunciation of the fruit of all action, as a means to the attainment of Bliss, is merely extolled here by the declaration of the superiority of one over another. Wherefore? Because it constitutes a common factor which immediately precedes Peace, both in the case of the man of wisdom who is steadily engaged in devout contemplation, and also of the ignorant one who, unable to tread the paths taught before, takes it up as the easiest means to Bliss.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Better indeed is wisdom than constant-practice ; than wisdom, meditation is better ;
+
+than meditation, renunciation of the fruit of action; on renunciation follows peace.(12)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Better indeed is wisdom than constant practice; than wisdom meditation is better:than meditation renunciation of the fruit of action; on renunciation follows peace.(12)
+
+** श्रेयः** better; **हि** indeed; **ज्ञानं** wisdom; **अभ्यासात्** than practice; **ज्ञानात्**than wisdom; **ध्यानं** meditation; **विशिष्यते** excels; **ध्यानात्** than meditation; **कर्मफलत्यागः=कर्मणां फलस्य त्यागः** of action, of fruit, renunciation; **त्यागात्** from renunciation; **शांतिः** peace; **अनंतरम्** immediately.
 </details>

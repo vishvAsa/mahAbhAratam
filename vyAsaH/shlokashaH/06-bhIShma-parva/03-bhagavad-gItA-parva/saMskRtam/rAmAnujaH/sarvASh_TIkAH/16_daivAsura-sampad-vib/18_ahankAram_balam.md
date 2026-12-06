@@ -163,6 +163,18 @@ they perform all acts like sacrifices etc., depending only on their egoism.
 <details><summary>Govindacharya</summary>
 
 'Espoused to self-hood, strength, consequence, lust and wrath, do they in malice antagonize Me in their own and others' bodies'
+
+And they perform sacrifices, characterized as follows:
+
+Ahaṅkāra = Self-hood, = the conceit: 'I can do everything without any extraneous aid.'
+
+Balam = In so doing, 'my single strength is all-sufficient.' Hence;
+
+Darpam = Consequence; ='the importance of Myself to the exclusion of others.'
+
+Inasmuch as I am so, 'by My mere lusting or willing after, every desire is fulfilled.' 'And those who cause me evil, I shall slay them all' = wrath (krodha).
+
+Surrendering themselves to such passions, they evince malice towards Me, the Omnific Purushottama, dwelling in themselves as well as in the bodies of others, and make enemies with Me; meaning that by sophistry they endeavour to discover reasons for disproving the very fact of My existence, hate Me, and giving themselves up to passions stated above, perform sacrifices and other acts.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -556,4 +568,11 @@ associated with such people are doomed it is said.
 सर्वं यागादिकम् – Indicates that नामयज्ञै: told earlier is upalakshana to all yajnas.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such demoniac people are only counting on their ego, muscle-power, arrogance, desires and anger (due to their unfulfilled desires). These cruel people hate Me also (Bhagavaan Sri-Krishna) who is there as Antharaathma in their own bodies, and also in the bodies of all other beings. (some such people are close to atheism also).
+
+(Bhagavad-Gita 18-61 clearly mentions that the Supreme Lord Sri-Krishna is in the hearts of Everyone, as Paramaathma, and He is making everyone spin round-and-round, like toys mounted on a wheel of His Maaya. BRuhadhaaraNyaka-Upanishath-3-7-22 also mentions the same: “यो विज्ञाने तिष्ठन् विज्ञानाद् अन्तरो यꣳ विज्ञानं न वेद यस्य विज्ञानꣳ शरीरं यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥“).
 </details>

@@ -35,9 +35,34 @@ title = "28 तत्त्ववित्तु महाबाहो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But he who knows, O mighty-armed one, the truth as to the differentiation of the senses (Gunas) and their functions (from the Self)—he knowing that the Gunas or senses, rest in the Gunas or sense-objects, is not attached.
+
+But the wise man does not think so. This is being stated: But he who etc. 'I am not of the nature of the Gunas or senses'—this is the differentiation between the senses and the Self. 'The actions are not in me'—this is the differentiation between actions and the Self. He who knows the truth as to this differentiation of the senses (Gunas)[^sr1] and their functions from the Self, is not attached, does not cling to the idea of agency. The reason is that he thinks: The senses rest in the sense objects and not I.
+
+[^sr1]: Gunas literally mean the three constituents of Prakriti or Nature, viz., Sattva, Rajas and Tamas. Here, they refer to the products of these constituents, viz., the senses.
 </details>
 
 <details><summary>Telang</summary>
 
 But he, O you of mighty arms! who knows the truth about the difference from qualities and the difference from actions, forms no attachments, believing that qualities deal with qualities.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+But, one, with true insight into the domains of Guna and Karma, knowing that Gunas as senses merely rest on Gunas as objects, does not become attached.
+
+> *Note:* With true insight etc.: Knowing the truth that the Self is distinct from all Gunas, and actions.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But he, O mighty-armed, who knoweth the essence of the divisions of the qualities and functions, holding that "the qualities move amid the qualities[^90]is not attached.(28)
+
+[^90]: "The Gunas, "
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But he, O mighty-armed, who knoweth the essence of the divisions of the qualities and functions, holding that “the qualities move amid id the qualities,”¹is not attached. (28)
+
+**तत्त्ववित्** the essence-knower; **तु** indeed; **महाबाहो** O mightyarmed (ii. 26); **गुणकर्मविभागयोः = गुणानाम् च कर्मणाम् च विभागयोः=**of the qualities, and, of the actions, and, of the (two) divisions²; **गुणाः** the qualities; **गुणेषु** in the qualities; **वर्त्तंते** exist; **इति** thus; **मत्वा** having thought; **न** not; **सज्जते** is attached.
 </details>

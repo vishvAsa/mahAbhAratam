@@ -143,6 +143,12 @@ Na asti there is no; antah, end; me, to My; vistarasya, manifestations. 'Of thos
 <details><summary>Mahadeva Sastri</summary>
 
 Now will I tell thee of My heavenly Glories, in their prominence, O best of the Kurus; there is no limit to My extent.
+
+The Blessed Lord said:
+
+Now I will tell you of My heavenly Glories, in their prominence, i.e., where they are severally the most prominent. It is not, indeed, possible even in a whole century to describe all of them, as there is no limit to the extent of My Glories.
+
+Now, listen to this, in the first place:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -165,4 +171,20 @@ Now will I tell thee of My heavenly Glories, in their prominence, O best of the 
 तस्मात् ब्रह्मात्मा-व्यतिरिक्तत्वेन दिव्या या याः स्वात्म-विभूतयः सन्ति  
 तास्ता विभूतीः प्राधान्यतो हन् ते दानीं ते तुभ्यम् अहं कथयिष्यामि ।  
 स्व-रूप–तटस्थ-लक्षणाभ्याम् आत्मनः स्वरूपमादिशति—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+कुरुश्रेष्ठेत्युपदेशाधिकारप्रदर्शनम् । हन्तेति तदीयस्तुतिनम्रता-प्रयुक्तविनयावस्थानुकारः । या दिव्या आत्मनो मम विभूतयः, ताः प्राधान्यतः प्रधानभूताः काश्चित्ते कथयिष्यामि । विस्तरेण तु वक्तुं श्रोतुं चाशक्याः, यतो मे विभूतीनां विस्तरस्यान्तो नास्ति ।  
+तत्र तावत्प्रथमम् ऽकथं विद्यामहं योगिंस्त्वाम्ऽ इत्यस्योत्तरमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+एवं सख्युः भक्तस्य सप्रेमवाक्यं श्रुत्वा कृपया आह । हंतेति । हंतेति सानुकंपसंबोधनम् । हे कुरुश्रेष्ठ ! कुरुषु कुरुकुलोद्भवेषु राजसु मध्ये श्रेष्ठः तत्संबुद्धौ हे कुरुश्रेष्ठ ! अहं ते तुभ्यं दिव्याः अलौकिकाः आत्मविभूतयः आत्मनः मम विभूतयः अभिव्यक्तिस्थानानि आत्मविभूतीः प्राधान्यतः मुख्यत्वेन कथयिष्यामि उपदेक्ष्यामि । ननु-मया विस्तरेण कथय इति उक्तम् । किमिति प्राधान्येन कथयिष्यामि इति वदसि तत्राह । मे मम विस्तरस्य विभूतिविस्तरस्य अंतः अवधिः नास्ति इति हेतोः प्राधान्यतः कथयिष्यामि इति उक्तमित्यर्थः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+हन्तेति । हन्त ! ते । प्राधान्यतः प्राधान्यात् ।
 </details>

@@ -38,6 +38,20 @@ title = "13 तत्रैकस्थञ्"
 <details><summary>Govindacharya</summary>
 
 Then did Arjuna see there, lying in a spot of the body of the Deva of the Devas, all the Kosmos, divided out in various ways.
+
+In that Divine body of the Deva of the Devas, infinitely long and infinitely broad; of many hands and of many trunks; of many faces and of many eyes; of unlimited effulgence; of countless celestial weapons; of appropriate countless celestial embellishments; of divine garlands and of raiments; redolent with heavenly odours; and teeming with infinite marvels; Arjuna discovered lying in a spot, all the Universe in its multifarious wonderful details of what is Brahmā and others, what are the devas, and what the human, the animal the vegetable and the mineral, kingdoms are;—entities classed out as the enjoyers, diversities of things of enjoyments, the varied instruments of enjoyment are; what,—with Svarga, Pātāḷa, Ataḷa, Vitaḷa, Sutaḷa, etc.,—the localities of enjoyment are; in short, the Universe composed of Prakṛiti and Purusha,—(or composite of matter and spirit); or the universal glory as depicted in the verses :—
+
+'I am the Source of all, from Me moves all' (Gī: X-8);
+
+'So be it, Kuru-Chief! I will unfold to thee My blessed glories' (Gī: X-19);
+
+'I am Ātma, Guḍākeṣa! enthroned in the hearts of all beings' (Gī: X-20); 'Of the Ādityas, I am Vishṇu' (Gī: X-21) ;
+
+'Movable or immovable, nothing exists without Me but with Me' (Gī: X-49) ;
+
+'I with but a fraction (of Myself), uphold all this Kosmos abiding therein (Gī: X-42);
+
+Pāṇḍava = Arjuna, saw all this with the Divine Eye vouchsafed to him by the Blessed Lord's grace.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -454,4 +468,11 @@ as existing in one part of the body, पाण्डवः
 अपश्यत् – Arjuna beheld having been granted the divine eyes  
 
 Arjuna beheld having been granted the divine eyes by Bhagavan with HIS divine grace.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“In that Unique and Supreme Cosmic form of Bhagavaan Sri-Krishna, the undisputed God of all gods (dheva-dheva – the Supreme Lord Sri-Krishna), Paandava (Arjuna, son of king Paandu) saw the Whole Universe, with all its multitudes of divisions, coming together as one Uniquely singular Viraat-Ruupa / ViSva-Ruupa.
+
+(The Whole Universe with all the multitude of divisions, consists of the Achethana PrakRuthi – the Material Nature, and all the Chethanas - all the individual Souls comprising the 330 Millions of gods headed by Brahma, Rudhra, Indhra etc.., and all the Billions of human beings and all the Trillions of animals including all reptiles and all birds and all the Gillions of plants and trees, within all the 14 worlds in this Brahmaanda – Bhuu-Loka, Bhuvar-Loka, Suvar-Loka, Mahar-Loka, Thapo-Loka, Jana-Loka, and Brahma-Loka as the UurDhva-Lokas and Athala, Vithala, Suthala, Thalaathala, Rasaathala, Mahaathala and PaathaaLa-Lokas as the ADho-Loka-s, and many such Millions of Brahmaanda-s, and much more. That is the Visva-Ruupam of the Supreme Lord Sriman-Narayana, who incarnated as Bhagavaan Sri-Krishna in Dhvaapara-Yuga, about 5000 years ago).
 </details>

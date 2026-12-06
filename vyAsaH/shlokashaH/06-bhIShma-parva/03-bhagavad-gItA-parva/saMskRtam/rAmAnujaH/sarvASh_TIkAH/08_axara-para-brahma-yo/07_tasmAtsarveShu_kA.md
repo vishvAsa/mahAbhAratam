@@ -111,6 +111,14 @@ Thus, having laid down the common principle that the attainment of one's end is 
 <details><summary>Govindacharya</summary>
 
 'Then do thou at all times remember Me and fight. Dedicating heart and will to Me, thou shalt doubtless reach Me alone.'
+
+Inasmuch as the last flash of consciousness (in a dying man) will be that to which, one, by constant pondering, will by habit, become accustomed, do thou unceasingly daily practise meditating on Me till the very moment of thy departure.
+
+And fight. This means, do the work that is before thee, and all other Śruti-and-Smṛiti-enjoined works, such as the daily, and occasional duties, apportioned to the several[^gov_8_7_1] castes (varṇas) and orders (āṣramas), so that while discharging them I may be in thy memory daily. This is the most expedient method by which thou canst succeed in keeping thy manas and buddhi (heart and will) set on Me, and thus remembering Me at the last moment, thou shalt reach Me according to thy wish. There is no doubt about this.
+
+[^gov_8_7_1]: with one idea. In consequence of this predominant feeling at such a season, he was born again in the Jambūmārga forest, as a deer, with the faculty of recollecting his former life.' H. H. Wilson. Also Bhāgavata 'mṛiyaśarīram avāpa' V-8-24. 1. Chh: Up°: III-4-1.
+
+Having now stated that to all in common, the attainment of their particular wishes is dependent on the last thought, the different modes of meditative devotion (upāsanā), appropriate for each class, compatible with the aim they cherish to attain to, are now described. Of these, the mode of meditation to be practised by the fortuneseeker among them, and the kind of last thought consistent with the mode of meditation adopted, are now stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -330,4 +338,11 @@ all good. It is also said निस्संशयेष सर्वेष न�
 Bhagavan here.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Therefore, remembering Me (Bhagavaan Sri-Krishna) all the time, fight (O Arjuna!). With your mind and intellect dedicated to Me, you will certainly come to Me (to Sri-VaikunTam, the Abode of Bhagavaan Sri-Krishna), and let there be no doubt about this.
+
+(All devotees should go about doing their ordained duties - Nithya and Naimiththika karma-s, appropriate to their VarNa-AaSrama Dharma-s, with their mind and intellect offered to Bhagavaan Sri-Krishna and thinking of Him in sarva-kaala-sarva-avasTha-s, all the time, under all circumstances, and as long as we live. And all such devotees will certainly reach Sri-VaikunTam, the Supreme abode of Bhagavaan Sri-Krishna (the Supreme Lord Sriman-Narayana), if we are fortunate to think of Sri-Hari in our last moments – just before death – just before the Soul leaves the body).
 </details>

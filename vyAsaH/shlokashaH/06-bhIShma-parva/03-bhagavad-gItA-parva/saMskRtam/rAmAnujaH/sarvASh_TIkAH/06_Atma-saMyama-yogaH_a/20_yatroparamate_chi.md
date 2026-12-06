@@ -111,3 +111,8 @@ and where, perceiving through Yoga 'the self (Atman)' by 'the mind (Atman)' one 
 
 'That, (yoga), wherein by practice, the restrained mind revels, that wherein the mind perceiving ātma, rests content in ātma;'
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“With strict practice of Yoga, the mind should be under complete control (from wandering onto the sense-objects) and should be at rest, for a Yogi. A Yogi will see the Self by the mind, and such a Yogi is completely satisfied by realizing (understanding the Kalyaana-GuNa-s of) the Super-Self, Bhagavaan Sri-Krishna.
+</details>

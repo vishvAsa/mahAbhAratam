@@ -60,6 +60,10 @@ I myself shall sacrifice, I shall give alms and I shall rejoice' - thus they thi
 <details><summary>Govindacharya</summary>
 
 (Say they): "Rich and well-born I am; who else is there like unto me? I will sacrifice, I will give, I will be merry." Thus are they infatuated by ignorance.
+
+"By myself I am rich, and by myself I am born in a good race. Who else is there in this world like me, who has by dint of his own personal exertion secured every happiness for himself?"
+
+"I myself will perform sacrifices, I myself will grant largess, I will myself be merry; no need of Īṣvara's help or grace!!" So do the ignorance-blinded think.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -281,4 +285,9 @@ And all these are due to arrogance (अहङ्कार) is indicated in Bhash
 Without Ishvara’s grace nothing can be done but the asuras say they can achieve everything by themselves. That is bhramaa.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I am the wealthiest person and the high-born. Is there anyone who can equal me? I will do all the sacrifices (even if some of them are prohibited by Scriptures) and I will give to charity. I will give alms to the poor and let me enjoy”, thus will be the thinking of these demons, who are completely deluded by their own ignorance - ajnaanam.
 </details>

@@ -75,4 +75,11 @@ There is no doubt about this.
 <details><summary>Govindacharya</summary>
 
 ‘Whoso will proclaim this Great Secret among My lovers, will love Me deeply and doubtless reach Myself.’
+
+He who will make an exposition of this High Mystery among My lovers, will have his own love for Me multiplied; and he will come to Myself. Of this, there is no doubt.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Anyone who proclaims this supreme mystery (Absolute Surrender to Bhagavaan Sri-Krishna – the true essence of Bhagavad-Gita) to My devotees, will certainly come to Me, acquiring Supreme devotion to Me. Let there be no doubt about this, absolutely.
 </details>

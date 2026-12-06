@@ -49,4 +49,13 @@ These innumerable kings rush to their destruction in Your flaming mouths, even a
 <details><summary>Govindacharya</summary>
 
 'Like unto the moths, precipitating into the flaming fire, to die, so do these men hurl headlong into Thy mouths.'
+
+Like unto the rapid currents of river-waters speeding into the ocean, and like unto the moths fleeing into the blazing fire, so do these countless kings of men furiously rush into Thy fiery mouths, to meet annihilation.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“As all the moths (insects) are rushing to enter a blazing fire, only to be destroyed completely (burnt to ashes), so also, all these men of this world, are rushing to enter Your mouths, only to meet their destruction (to die and disappear from this world).
+
+(in this great fire of the Kurukshethra-war, all these kings on both sides - Kaurava-s and Paandava-s, are sure to get destroyed like moths, rushing into a blazing fire, only to get burnt to ashes and get wiped out completely, without even a trace, in no time – just 18 more days for all of them to disappear from this planet earth).
 </details>

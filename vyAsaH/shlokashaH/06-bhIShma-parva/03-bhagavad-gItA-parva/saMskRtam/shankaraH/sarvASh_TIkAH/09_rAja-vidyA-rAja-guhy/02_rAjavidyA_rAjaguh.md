@@ -330,6 +330,14 @@ Therefore the Lord says it is avyayam, imperishable. From the point of view of i
 <details><summary>Mahadeva Sastri</summary>
 
 The Sovereign Science, the Sovereign Secret, the Supreme Purifier is this; immediately comprehensible, unopposed to Dharma, very easy to perform, imperishable.
+
+Of sciences it is the king, because it is of great splendour. Indeed, the science of Brahman is the most brilliant [^ms_9_2_1] of all sciences. So also, it is the king of secrets. Of all the purifiers, this knowledge of Brahman is the best purifier. That it is a purifier needs no saying, since it reduces karma to ashes in an instant, root and all,—all the karma, dharma and a-dharma, which has been accumulated during many thousand births. Moreover, it [^ms_9_2_2] can be comprehended by pratyaksha, by immediate perception, like the feeling of pleasure and so on. What is possessed of many a desirable quality may be opposed to dharma; but not so is the knowledge of Átman opposed to Dharma; on the other hand it is not separable from Dharma, i. e., not opposed to it. Even then it may be supposed that it is very difficult to attain; but it is not so, says the Lord. It is very easy to acquire, like the power of discriminating gems.[^ms_9_2_3] Now, of the other acts, those which involve little trouble and are easily accomplished are seen to be productive of small results, and difficult acts are found to be productive of great results. Accordingly it may be imagined that this Brahma-jñána which is so easily attained perishes when its effect is exhausted: to prevent this supposition, the Lord says that it is imperishable. It does not perish like an act when the effect is exhausted. Wherefore knowledge of Átman (Self) is worth acquiring.
+
+[^ms_9_2_1]: Greater reverence is shewn to those who know Brahman than to other men of learning.
+[^ms_9_2_2]: The Brahma-jnâna or its effect. Unlike the other things which are, equally with the Brahma-jnâna, revealed by the sruti and the smriti, it is not known through revelation solely, but it is known by pratyaksha, by immediate or intuitive perception, as well.
+[^ms_9_2_3]: Verily this knowledge is easily acquired when taught by an adept; so is Brahma-jñâna.
+
+But,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -391,4 +399,18 @@ The Sovereign Science, the Sovereign Secret, the Supreme Purifier is this; immed
 ननु वक्ष्यमाण-ज्ञानस्याति–सुलभत्वेन सर्वे तद् अवष्टभ्य  
 त्वामेव प्रपद्यन्ते यदि तदा संसारिणां मृग्यत्वात् संसार-निवर्तक-शास्त्रस्य वैरल्यं स्याद् इत्य् अपेक्षायाम् अशुद्ध-चित्तानां तत्र श्रद्धा ऽनुदयेन  
 संसार-कलनाग्रौव्यात् तन्-निवर्तक-शास्त्रस्य नार्किंचित्करतेत्याह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+विद्यानां राजा राजविद्या सर्वविद्यासु श्रेष्ठम् । वक्ष्यति हि— ऽअध्यात्मविद्या विद्यानाम्ऽ इति । तथा गुह्यानां गोप्यानां राजा राजगुह्यं सर्वगोप्यश्रेष्ठम् । उक्तं हि— ऽश्रुत्वाप्येनं वेद न चैव कश्चित्ऽ इति । राजदन्तादित्वादुपसर्जनस्य परनिपातः । यद्वा राज्ञां विद्या राज्ञां गुह्यम् । राजानो हि विस्तीर्णातिगम्भीरमनसः, महामनसामेवेयं विद्या तेषामेव गोप्या; गोपनकुशलानामिदं गोप्यमित्यर्थः । अथ वा मन्विक्ष्वाकुजनकप्रभृतिमहाराजपरिपालितत्वाद्राजगुह्यमित्युक्तिः । किं च इदं ज्ञानमुत्तमं पवित्रं पावनम् । प्रायश्चित्तैर्हि प्रतिपदोक्तैस्तत्तदेव पापं निवर्तते, न सर्वमपि । न हि ब्रह्महत्याप्रायश्चित्तेन सुरापानपापं निवर्तते । निवृत्तमपि पापं न सर्वथा निवृत्तिमधिगच्छति, सूक्ष्मरूपेण स्वकारणे सत्त्वात् । यदाह—ऽकर्मणा कर्मनिर्हारो नैवात्यन्तिक इष्यतेऽ इति । ज्ञानं त्वनेकजन्मसहस्रसंचितमखिलमपि पापं स्थूलसूक्ष्मरूपं तत्कारणमज्ञानं च सद्य एव भस्मीकरोति । उक्तं हि—ऽन हि ज्ञानेन सदृशं पवित्रमिह विद्यतेऽ इति । अतः सर्वोत्तमं पावनमित्यर्थः । किं च प्रत्यक्षावगमम् । अवगम्यतेऽनेनेत्यवगमो मानम्, अवगम्यत इत्यवगमः फलं च । प्रत्यक्षमवगमो मानं फलं च यस्य तत्प्रत्यक्षावगमम्, स्वरूपतः फलतश्च प्रत्यक्षमिति पूर्वश्लोके व्याख्यातोऽयमर्थः । तर्हि किं दुःसंपादम्? नेत्याह—सुसुखं कर्तुमिति । सद्गुरूपदेशात्सुखेन कर्तुं संपादयितुं शक्यम्, न चैवमनायाससाध्यमिति स्वल्पफलम् । अत्र राजविद्या राजगुह्यमित्यनेन ज्ञानस्य भजनादतिशयः, अवशिष्टेन तु कर्मतोऽतिशयः प्रदर्शित इति ध्येयम् ।  
+यद्येवं सुसंपादमक्षयफलं च ज्ञानम्, तर्हि किमिति न सर्वोऽपि तत्र प्रवर्तते? तन्नाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+किंच । पुनः कथंभूतं ज्ञानम् । राजविद्या सर्वासामं विद्यानां राजा इति राजविद्या । पुनः कथंभूतम् । राजगुह्यं सर्वेषां गुह्यानां राजा इति राजगुह्यं अनेकजन्मसुकृतसाध्यं पवित्रं पवेः मृत्योः त्रायते संरक्षते इति पवित्रं जन्मार्जितसंचितशोधकं इदं अनेकजन्मसहस्रसंचितानां सर्वेषामपि पापानां स्थूलसूक्ष्ममात्रस्थानां तत्कारणस्य अज्ञानस्य सद्य एव उच्छेदकम् । पुनः कथंभूतम् । उत्तमं उद्गतं तमः गुणत्रयं यस्मात् तत् उत्तमं संसारदोषशोधकत्वेन सर्वोत्कृष्टम् । पुनः
+
+कथंभूतम् । प्रत्यक्षावगमं अवगम्यते अनेनेति अवगमः प्रत्यक्षः अवगमः साक्षिप्रत्ययः यस्मिन् तत् । पुनः कथंभूतम् । धर्म्यं विषयेद्रियाधिष्ठानत्वेन तत्प्रकाशकत्वेन वर्त्तमानम् । पुनः कथंभूतम् । कर्त्तुं साक्षात्कर्त्तुं सुसुखं अनायासेनैव अनुभवसिद्धम् । पुनः कथंभूतम् । अव्ययं अस्य फलतः व्ययो नास्ति इति अव्ययं अक्षयफलम् ।  
+न चेति । किंच मयि कल्पितानि भूतानि पृथिव्यादीनि स्थावरांतानि सत्यत्वेन मत्स्थानि मयि तिष्ठंति तानि न संति । त्वं अर्जुनः प्राकृतां मनुष्यबुद्धिं हित्वा मे मम ऐश्वरं ईश्वरस्य अयं ऐश्वरः तं योगं युक्तिं अघटितघटनाचातुर्यं पश्य अवलोकय । मदीययोगमायावैभवस्य अवितर्क्यत्वात् न किंचित् विरुद्धमित्यर्थः । अन्यदपि आश्चर्यं पश्येत्याह । भूतभृत् भूतानि बिभर्ति धारयतीति भूतभृत् भूतभावनः भूतानि भावयति पालयतीति भूतभावनः एवंभूतः मम आत्मा परं स्वरूपं भूतस्थः भूतेषु तिष्ठतीति भूतस्थः न भवति । यथा जीवः देहं बिभ्रत् पालयन् अहंकारण युक्तः सन् तिष्ठति । एवं अहं भूतानि धारयन पालयन् अपि तेषु भूतेषु न तिष्ठामि निरहंकारत्वात् ।
 </details>

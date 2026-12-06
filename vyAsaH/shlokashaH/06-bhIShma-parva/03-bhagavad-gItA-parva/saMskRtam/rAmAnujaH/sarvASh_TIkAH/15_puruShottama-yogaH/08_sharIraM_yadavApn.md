@@ -38,7 +38,13 @@ Just as the wind takes away scents with subtle parts from flower-garlands, sanda
 
 <details><summary>Govindacharya</summary>
 
-'Whichever body the lord (soul) enters or it quits, it takes them (the senses) and goes, like the wind the odour from its seat.'footnote{Consult Br: Sū: II-4, 4 to 6 (Aṇavaṣcha etc.,); also III-1-1: 'Tadantara etc.' Also read Lucifer: p: 128, April 1896.}
+'Whichever body the lord (soul) enters or it quits, it takes them (the senses) and goes, like the wind the odour from its seat.'[^gov_v_15_8_1]
+
+[^gov_v_15_8_1]: Consult Br: Sū: II-4, 4 to 6 (Aṇavaṣcha etc.,); also III-1-1: 'Tadantara etc.' Also read Lucifer: p: 128, April 1896.
+
+Whatever body is entered into, or whatever body is departed from, the lord of the senses (the soul) always takes them (the senses) along with him, as also the essences of the elements (or rudimental elementary essences); like the wind abstracting from their seats, the flowers, sandal (chandana), musk etc., their scents along with their fine dust, and carrying them elsewhere.
+
+What these senses are, is explaind :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -204,4 +210,13 @@ sutra तदन्तर प्रतिपत्तौ रंहति सं�
 knowledge – ज्ञानेन्द्रियs are mentioned here, it includes कर्मेन्द्रियs also. The functioning of the  
 
 karmendriyas are under the control of jnaanendriyas and so it is assumed that they are also included.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Whatever body the Soul (who is the Lord of the body) acquires and whatever body the Soul departs from, the Soul will be taking these senses (Subtle body made up of the 11 senses - 5 senses of Knowledge - Jnaana, 5 senses of Karma - action and the Mind) along with it, just as the wind is carrying the scents (fragrances) from their places.
+
+(subtle-body & Soul leave Gross-body, suffer in hell & enjoy in heaven)
+
+(At the time of death, the gross body – sThuula-Sariira, falls down dead and is either buried or cremated. The instant death happens, the Subtle body – Suukshma-Sariira, made up of the 11 senses – 5 Jnaana-Indhriyas – Skin, Eyes, Ears, Tongue and Nose; and 5 Karma-Indhriyas – Mouth, Hands, Legs, Excretory and Genitals; and the Mind - along with the Soul will leave this sThuula-Sariira and goes to hell to experience all the punishments with the help of a newly acquired body - Yaathanaa-Sariira - a body fit to experience all the punishments. The Subtle body along with the Soul will also go to Heaven to experience all the pleasures with the help of another newly acquired body - Bhoga-Sariira - a body fit to enjoy all the Heavenly pleasures. Thereafter, the Subtle-body along with the Soul accepts another new gross-body – sThuula-Sariira, that is appropriate to go through the accumulated Sanchitha-Karma-phalam. For that fortunate Soul that is destined to attain Salvation, both sThuula-Sariira and suukshma-Sariira - gross-body and subtle-body, fall down here itself in Prakruthi. The Soul alone will go beyond PrakRuthi and gets a DIVINE body after taking a holy bath in the river Virajaa, and enters Sri-VaikunTam, to enjoy the eternal Bliss – Brahma-anubhavam, by doing Eternal service to our Divine-Parents – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana. All Liberated Souls - Muktha-s who reached Sri-VaikunTam will never return to this material world that is temporary and full of misery).
 </details>

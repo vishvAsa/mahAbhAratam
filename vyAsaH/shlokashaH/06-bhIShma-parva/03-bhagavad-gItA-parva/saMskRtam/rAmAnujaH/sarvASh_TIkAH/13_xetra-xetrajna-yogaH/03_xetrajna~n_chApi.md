@@ -1069,5 +1069,358 @@ The object of this long polemical passage is to refute the Advaitic interpretati
 
 <details><summary>Govindacharya</summary>
 
-‘Listen from Me briefly, what that Kshetra is, its purpose, its mutations, its origin, its nature; and what he (Kshetrajña) is, and his powers.
+'This, the body, Kaunteya! is designated as Kshetra,[^gov_v_13_2_1] and he who knows it, as the Kshetrajña ;[^gov_v_13_2_2] so say the savants versed (in spiritual lore.)
+
+[^gov_v_13_2_1]: Kshetra = matter, body, habitat, field, place or that which is enjoyed. = Capacity, the container.
+
+[^gov_v_13_2_2]: Kshetrajñā is the soul, the knower, the conscious dweller or he who enjoys the field (Kshetra) = Informer, the contained.
+
+The Blessed Lord continued:
+
+This, the body: That, in correlated connection with which, the experiencer,-soul,-thinks, 'I am Deva,' 'I am man', 'I am corpulent', 'I am slender' etc; that which is distinct from the experiencing soul; and that which the wise who know what bodies are, assert as the field (kshetra)[^gov_13_2_1] for soul's enjoyment.
+
+[^gov_13_2_1]: Kshetra = matter, body, habitat, field, place or that which is enjoyed. = Capacity, the container.
+
+And him—who knows it (body) as composed of members (or parts i. e., divisible), or it, as an aggregated whole; who knows it in the manner of the statement: 'I know this (the body)'; who is thus the cognizer as contradistinguished from the cognized (or cognoscible) which he cognizes—the wise who know what soul is, assert as the 'knower of the field' (kshetra-jña.)[^gov_13_2_2]
+
+[^gov_13_2_2]: Kshetrajñā is the soul, the knower, the conscious dweller or he who enjoys the field (Kshetra) = Informer, the contained.
+
+It may be said that when cognition arises of objects like a pot etc, external to (ones' own) body, the cognition is of the form 'I who am Deva, or I who am man, cognize the pot etc.' implying that the cognizer is the cognizer, the soul, as correlated to an inseparable body (not I, the soul, independently of body). Admitted, but still when the soul has experience of its own body, the experience of the body itself is similar to the cognition of a pot, for, 'I cognize the pot' is equivalent to 'I cognize the body'; hence like the pot, does the body exactly stand in the place of cognized objects, external to a cognizing soul. Hence, as from a cognized pot, so from the cognized body also, the cognizer—the kshetra-jña,— is a distinct entity.
+
+To assert, however, the indiscerptible attributive character of the body to the soul, in accordance with the Law of Co-existence of Subject and Attribute (sāmānādhīkaraṇya) stands to reason in the same manner that a class—like cattle, a generic term—is an inseparable attribute (or common term) of every particular individual, say a cow or bull, falling under that generic term viz: the class, cattle.
+
+Inasmuch as the singularly unique nature of the cognizer (soul) precludes perceivability by any of the senses, the eye etc; and is only conceivable by the mind after the latter's subjection to the process of Yoga (or the practice of introspection developing the sense of intuition in the mind), the ignorant—ignorant by reason of the mere propinquity of matter—misconceive that the mere bodily configuration is itself the cognizer (soul). Thus declares a future stanza:
+
+‘The unenlightened perceive not (him) the guṇa-linked, the quitter, the dweller, the enjoyer; but they perceive, —the wisdom-eyed.’ (Gī: XV-10)
+
+Know that the Kshetrajña (soul) who in the capacity of cognizer abides in (or vivifies) all the tenements, such as those of deva, man etc, is Mine, or is that which is ensouled by Me (mad-ātmakam).
+
+From the adverb ‘also’ (api) in the expression, ‘know me also the Kshetrajña’, it is justly inferable that ‘Kshetra also is Mine’. The purport is that in the same manner as Kshetra (body) is apprehended solely as the inseparable adjunct of Kshetra-jña (soul),—by the Law of the Correlation of Subject and Predicate—so are both Kshetra and Kshetrajña to be understood as inseparably adjectival to Me as relates, according to the same Law of subject-predicate co-inherence.
+
+It will be pointed out further on that Para-brahm—Vāsudeva—is a distinct Postulate of existence, from Kshetrajña—whether the latter belong to the condition of bondage or emancipation—or Postulate defined by the terms Kshara (the perishable=matter-bound souls) and akshara (the imperishable=matter-freed souls); for it is stated:
+
+'Two-fold are the Purushas (=souls) in the world, the Kshara and the Akshara; Kshara is the sum of all existences; the constant (kūtastha) is called the Akshara.' (Gī: XV-16).
+
+'But the Best Purusha (Soul) is Another, Who is proclaimed as the Great Soul, Who, being Infinite and Sovereign, entering the triad of existences, sustains (it)' (Gī: XV-17).
+
+'Since I surpass the Kshara, and even excel the Akshara, I am reputed as Purushottama both in the world and in the Veda' (Gī: XV-18) etc.
+
+That Kshetra, the composite of (the elements) earth etc., and Kshetrajña (souls) do qualitatively constitute the body of the Blessed Lord—the Blessed Lord being their Soul—the Śrutis such as the following declare:
+
+'Who seated in the earth; Who is the Interior of the earth; Whom earth knows not; to Whom earth is body; Who in the inside of the earth rules—, He is thy Soul, Inner Ruler, Immortal'.[^gov_13_3_1]
+
+[^gov_13_3_1]: Bṛi Upº: V-7-3: 'Yaḥ pṛithivyāṃ tishṭhan &c'.
+
+'Who seated in the soul; Who is the Interior of the soul; Whom the soul knows not; to Whom the soul is body; Who in the inside of the soul rules; He is thy Soul, Inner Ruler, Immortal'.[^gov_13_3_2]
+
+[^gov_13_3_2]: Bṛi: Upº: V-7-22: 'Ya ātmani tishṭhan &c.'
+
+The reference to the Lord by the terms Kshetrajña and so on is justified in accordance with the Law of correlation of subject and predicate signifying the abidance of the Lord as the Soul of all Kshetrajñas, internally ruling them.
+
+This Law of correlated reference was seen illustrated in all the stanzas, such as:—
+
+‘Of the Ādityas, I am Vishṇu’ etc., (Gī: X-21), intervening between the general statement to that effect made in the commencement in the stanza:
+
+‘I am Ātma, Guḍākeśa! enshrined in the hearts of all beings.’ (Gī: X-20), and closing up as in such stanzas as:
+
+‘Mutable or immutable, nothing exists that without Me can exist’ (Gī: X-39);
+
+‘Abiding therein, I am in the Kosmos with but a fraction (of Me).’ (Gī: X-42).
+
+I esteem that knowledge, then, as worth knowing viz, the knowledge concerning the distinction between Kshetra and Kshetrajña; and the knowledge that I am their Soul.
+
+Now, some interpret the passage: ‘know the Kshetrajña also as Me,’ to establish unity (or identity) by the Rule of Common Reference. In that case, then, of having to postulate a unic existence, viz: Īśvara, the fact that through, ignorance, He is in the position of a Kshetrajña(=cognizer, implying duality, viz: cognizer and cognized), has to be acknowledged; and that the inculcation of identity is to dispel this ignorance. (The explanation is that) the ignorance due to the imagined (dual) condition as Kshetrajña is dispelled by the precepts of such highly trusty elders as the Blessed Lord, just as by the precept of a trusty elder, teaching ‘this is rope, not snake’, the fancied notion of snake disappears.
+
+Such (interpreters) have to be questioned thus:
+
+(1). Is this Teacher, the Blessed Lord Vāsudeva, the Supreme Īṣvara, One whose ignorance has disappeared by the realization effected of soul-reality?, or is He not such an One?
+
+(2). If He be One Whose ignorance has disappeared on the dawning of soul-illumination, then to imagine that which is adjunct-less (nirviśesha), and which is purely essentially chit (=consciousness) is to imagine a contrary reflection (i.e., imagining a duality in an essential monity) which is objectionable, such as the existence of a duality like Kaunteya (=Arjuna) etc. In that case where too, is there any occasion for such a procedure as the imparting of instruction to them (Arjuna and so on)?
+
+(3). If He is not admitted as such an One (read 2), then no soul-illumination has dawned on him, and therefore ignorance remains undispelled! Then because He is Himself ignorant, whence his fitness to impart soul-knowledge?
+
+Is it not indeed stated elsewhere that:—
+
+'The wise (jñānis)—the seers of truth—shall teach thee wisdom., etc (an explicit declaration of the truth of duality)? (Gī: IV-34).
+
+Hence, all polemics of this nature, opposed as they are to all Śrutis and Smṛitis, Itihāsas and Purāṇas, logic and their own averments,—so rife in order to impose on the world—deserve not to be entertained.
+
+The real philosophy of existence lies in the assertions which the Śrutis make of the distinctive characteristics of (1) 'the experienced,' inherent in the nature of inert matter-stuff (achit), of (2) 'the experiencer,' inherent in the nature of soul-stuff (chit) and of (3) 'the Dictator, inherent in the nature of Para-brahm (or the Supreme Spirit.) Some of the Śrutis which so declare are:—
+
+'From this (matter), the Charmer (Māyi) creates this Kosmos; in which another (soul) is by (His) magic power confined’.[^gov_13_3_3]
+
+[^gov_13_3_3]: Śvet: Up: IV-9: Asmān Māyī sṛijate viṣvam etat tasmīmṣ-ch-ānyo māyayā sanniruddhaḥ’.
+
+‘Know the magic power (māyā) to be verily matter (prakṛiti); as for the Charmer, He is the Great Lord’[^gov_13_3_4].
+
+[^gov_13_3_4]: Śvet: Up: IV-10 ‘Māyāntu prakṛitim vidyān Māyinam tu Maheṣvaram’.
+
+‘The perishable (kshara) is matter (pradhāna), the imperishable (akshara) is the immortal enjoyer (the soul) and the Lord (God) alone rules (both) matter and soul’.[^gov_13_3_5]
+
+[^gov_13_3_5]: Śvet: Up: I-10: ‘Ksharam pradhānam amṛitāksharam haraḥ, ksharātmānāv īṣāte Deva Ekaḥ’.
+
+(Here, amṛit-āksharam haraḥ, stands for the enjoyer viz: the soul. The soul is called haraḥ, because it is he who is capable of seizing (=harati) on matter—the enjoyed—as enjoyer thereof).
+
+‘He (God) is the Cause, is the Lord of the lord of the (bodily) organs (=Lord of the soul); to Him there is no other Lord Progenitor above[^gov_13_3_6];—He is the Master of matter (pradhāna) and soul (kshetrajña); He is the Lord of qualities.[^gov_13_3_7]
+
+[^gov_13_3_6]: Śvet: Up: VI-2: Sa kāraṇam karaṇādhipādhipo, na ch-āsya kaṣchit janitā, na ch-ādhipaḥ’.
+
+[^gov_13_3_7]: Śvet: Up: ‘Pradhāna-kshetrajña-patir guṇeṣaḥ’.
+
+‘The Master of the Kosmos, the Lord of the soul, the Eternal, the Blessed, the Unfailing’.[^gov_13_3_8]
+
+[^gov_13_3_8]: Tait: Nāra: Up: XI-1; Patim viṣvasy-ātmeṣvaram sāṣvatam ṣivam achyutam.’
+
+‘The Knower (God), the not-Knower (soul) are two; both are unborn; the One is Lord, the other is non-lord.’[^gov_13_3_9]
+
+[^gov_13_3_9]: Śvet: Up: I-9; ‘Jñājñau dvāv-ajāv-īṣanīṣau.’
+
+‘The eternal (God) of the eternals (souls), the Intelligent of the intelligents, the One above the many,—Who grants desires’.[^gov_13_3_10] 'Knowing the experiencer (soul), the experienced (matter) and the Dictator (God) etc.'[^gov_13_3_11]
+
+[^gov_13_3_10]: Śvet: Up: VI-13; and Kaṭh Up: V-13; ‘nityonityānām etc.’
+
+[^gov_13_3_11]: Śvet: Up°: i-12; 'Bhoktā bhogyam Preritāram etc.'
+
+'Knowing the soul and the Guide as distinct, and then by serving Him, he (the soul) reaps immortality from Him.'[^gov_13_3_12]
+
+[^gov_13_3_12]: Śvet: Up°: i-6; Pṛithag ātmānam Preitāram etc.'
+
+'Of them, the other (soul) eats of the ripe fruit of karma (svādu pippalam), but the other (God) eats not and shines everywhere.'[^gov_13_3_13]
+
+[^gov_13_3_13]: Śvet: Up°: iv-6, and Muṇḍ Up°: iii-1-1; 'Tayor anyaḥ pippalam svādv atti etc.'
+
+'Verily one unborn (bound soul) lovingly tastes of the one unborn (matter)—red (=light=fluids), white(=water=liquids) and black (=food=solids),—and the latter (matter) begets, in answer to his wishes (sarūpām), manifold progeny; and one unborn (freed soul), discards her (matter) after tasting of her delights.'[^gov_13_3_14]
+
+[^gov_13_3_14]: Śvet: Up°; Tait: Nārā: x-5. 'Ajām ekām lohita-śukla-kṛishṇām etc.'
+
+'This earth (=matter=gauḥ) is beginningless, endless, is the mother having all creatures in its womb'[^gov_13_3_15]
+
+[^gov_13_3_15]: Mantra or Māntrika: Up°: I 'Gaur anādyantavatī sā etc.'
+
+'Dwelling on the same tree (with the Supreme Soul) the deluded soul (the individual soul), immersed (in the relations of the world) is grieved without having a Lord; but when it sees the other, the Lord—the Lovingly Worshippable, the Different (from all wordly relations)—and His glory, then does its (soul's) grief cease'[^gov_13_3_16] etc., ad libitum. Also Stanzas in the Gītā itself, such as those that follow, are ad rem. For example:—
+
+[^gov_13_3_16]: Śvet: Up°: iv-7; Muṇḍ: Up°: 'Samāne vṛikshe purusho nimagno etc.'
+
+‘But this is inferior; know My other Nature, superior—the Jīva (=soul)’ (Gī: VII-5).
+
+‘All creatures, Kaunteya! go into My Nature (=matter), at the end of a Kalpa. Again do I emit them at the beginning of a Kalpa.’ (Gī: IX-7).
+
+‘Again and again do I, resorting to My Nature, emit all this sum of beings, lying helpless in the power of Nature.’ (Gī: IX-8).
+
+‘By Me, the Superintendent, (it)begets all mutables and immutables. Indeed is this the reason, Kaunteya! that the Kosmos turns.’ (Gī: IX-10).
+
+‘Nature as well as Spirit, know, are both beginningless.’ (Gī: XIII-19).
+
+‘The vast brahm (=matter) is My womb, into which I sow the germ (=soul). Thence comes, Bhārata! the birth of all beings.’ (Gī: XIV-3); and so on.
+
+The meaning of the last quoted verse is:
+
+‘The womb (or source or cause) of the Kosmos, this vast extended (=matter-stuff) is Mine, called prakṛiti (=substance), the subtle of the elements, the inert thing (achit.) Into this, I unite the embryonic germ called the chetana (or chit=the conscious entity). Thereafter, from this compound alone of animate and inanimate substances—created by My will—all creatures, from deva down to a tree, confined in matter (achit), are produced.
+
+The term brahma as signifying this primal rudiment of elements (=root-matter) is evident from the Śruti:
+
+‘From Him (His will), this brahma (=unmanifested Kosmos) and the ‘name-form-food’ (=manifested Kosmos), are born.’[^gov_13_3_17]
+
+[^gov_13_3_17]: Muṇḍ: Up°: I-1-9: ‘Tasmād etat brahma’ etc.,
+
+Similarly, Śrutis asseverate that the Intelligents (chit) and non-Intelligents (achit), in all conditions and existing in the relation of ‘experiencer’ and ‘the experienced,’ constitute the body of the Supreme Spirit, and subject to His Will stand to him in indissoluble attributive relation ; and that the Supreme Spirit is their Soul. (In other words, God is the Subject of the matter-and-soul Predicates). Some of the Śrutis are quoted below for reference:
+
+'Who seated in the earth, Who is the Interior of the earth; Whom earth knows not; to Whom earth is body; Who in the inside of the earth rules; He is thy Soul, Inner Ruler, Immortal.'[^gov_13_3_18] Commencing thus, the Śruti closes by saying:
+
+[^gov_13_3_18]: Bṛi: Up°: V-7-3. 'Yaḥ pṛithivyām tishṭhan etc.'
+
+'Who seated in the soul; Who is the Interior of the soul; Whom the soul knows not; to Whom the soul is body; Who in the inside of the soul rules; He is thy Soul, Inner Ruler, Immortal.'[^gov_13_3_19]
+
+[^gov_13_3_19]: Bṛi: Up°: V-7-22. 'Ya ātmani tishṭhan etc.'
+
+Another Upanishat, also commencing by declaring:
+
+'Who, moving in the interior of the earth; to Whom earth is body; Whom the earth knows not,'[^gov_13_3_20]
+
+[^gov_13_3_20]: Subā: Up°: vii. 'Yaḥ pṛithivīm antare sañcharan etc.'
+
+'Who, moving in the interior of akshara (=soul), to Whom, akshara is body; whom akshara knows not,'[^gov_13_3_21]
+
+[^gov_13_3_21]: Subā; Up°: vii. 'Yo'ksharam antare sañcharan etc.,
+
+'Who, moving in the interior of mṛityu (=root-matter) to whom mṛityu is body; whom mṛityu knows not,'[^gov_13_3_22] etc., finishes up by saying:
+
+[^gov_13_3_22]: Subā: Up°: 'Yo mṛityum antare sañcharan etc.'
+
+'He is the Inner Soul of all beings, the Sinless, the Divine, the only Lord, Nārāyaṇa.'[^gov_13_3_23]
+
+[^gov_13_3_23]: Subā: Up°: vii. 'Esha sarvabhūt-āntar-ātma Divyo Deva Eko Nārāyaṇaḥ.'
+
+(The term mṛityu in the above quoted Upanishat, connotes the subtle state of the inanimate (achit) substance, known by the appellation of tamas).
+
+In the same Upanishat again, it is further stated: 'The unmanifest (avyakta) merges into the imperishable (akshara) and akshara into tamas'[^gov_13_3_24] and so on.
+
+[^gov_13_3_24]: Sub.t: Up°: ii. 'Avyaktam akshara etc.'
+
+Elsewhere also it is asserted thus:—
+
+'Penetrating within, the Ruler of creatures, the all-Soul.'[^gov_13_3_25]
+
+[^gov_13_3_25]: Tait: Āraṇ: iii-10. 'Antaḥ pravishṭas śāstā janānām etc.'
+
+Similarly, there are Śrutis which undertake to explicitly impress the truth that the Supreme Spirit alone is the Subject, predicated by the compound body of sentient and insentient elements existing in all conditions; and that He alone is existent as the potential as well as the actual Kosmos. Some of them are cited here:
+
+'This Sat (=existence=God) alone, O Somya (=amiable disciple), was in the beginning, the One Only, the Secondless.[^gov_13_3_26] . . . . . ' That willed: "May I be many!" "May I multiply." It created light (=tejas).[^gov_13_3_27] So begins one Śruti, and closes thus:—
+
+[^gov_13_3_26]: Chh: Up°: vi-2-1. 'Sad eva Somya etc.'
+
+[^gov_13_3_27]: Chh: Up°: vi 2-3. 'Tad aikshata bahu syām etc.'
+
+'In Sat (=Existence) O Somya! has all this offspring (creation) its Root, Sat is its Support, and Sat is its Rest.'[^gov_13_3_28]
+
+[^gov_13_3_28]: Chh: Up°: vi-8-6. 'San-mūlās Somy emās sarvāḥ etc.'
+
+'All this (=the real Kosmos) is ensouled by It (Sat): That is true; That is the Soul; That, O Śvetaketu! thou art.'[^gov_13_3_29]
+
+[^gov_13_3_29]: Chh: Up°: vi-8-7. 'Aitad ātmyam idam sarvam etc.'
+
+In another place, similarly, beginning with:
+
+"He willed: 'May I be manifold!', 'May I procreate' etc." So did He meditate; meditating, He created all this,[^gov_13_3_30] closes by stating:
+
+[^gov_13_3_30]: Tait: Āraṇ: ii-6-2. 'So2kāmayata bahusyām etc.'
+
+'Both the constant (=satyam=soul) and the variant (=anṛitam=matter) became the Truth (=Satyam=God).[^gov_13_3_31]
+
+[^gov_13_3_31]: Tait: Āraṇ: ii-6-3. 'Satyañ chānṛitañ cha.'
+
+The above passage confirms what, in another Upanishat (Chhāndogya), is sung in the same strain viz:—
+
+'Hanta! with this life-soul (=jīvena ātmanā=jīvātmanā), do I interpenetrate these three devatas (=material principles: fire-water-earth), and manufacture names and forms;'[^gov_13_3_32] showing the distinction in essence subsisting between the three substantia, viz: chit (=soul), achit (=matter) and Īṣvara (=God).
+
+[^gov_13_3_32]: Chh: Up°: vi-3-2. 'Hanta2 ham tvā etc' imās tisro devatâ etc.'
+
+The Taittirīya-Upanishat itself declares likewise:
+
+'After creating it (=the composite Kosmos of chit and achit), He (God) entered into it; and entering it, became both the non-mutatory (=Soul) and the mutatory (=matter) ..........., the (one) conscious, the (other) unconscious; the (one) constant, the (other) variable—became the Truth (=God).'[^gov_13_3_33]
+
+[^gov_13_3_33]: Tait: Up°: II-6-2. 'Tat sṛishṭarhi etc,'
+
+From the agreement in sense between the Chhāndogya-text viz:
+
+'With this life-soul (=jīvātma) do I enter into (these three devatas)'[^gov_13_3_34] etc. and the Taittirīya-text: viz.,
+
+[^gov_13_3_34]: Chh: Up°: vi-3-2. 'Hanta2 ham tvā etc' imās tisro devatâ etc.'
+
+'(He), entering it, became both the changeless (=soul) and the changeful (=matter) ...........the conscious and the unconscious'[^gov_13_3_35] etc; as proving the ensoulment of jīva (soul) by Brahm (God), it is seen that the principle intended to be established throughout is the principle of Immanent Co-existence as in the relation of soul and body.
+
+[^gov_13_3_35]: Tait: Up°: II-6-2. 'Tat sṛishṭarhi etc,'
+
+The manufacturing of names and forms is of this (the aforesaid) description; which is further confirmed by another Upanishat also:
+
+'Whereas this verily was (before) unfashioned (avyākṛitam), and which(He now) fashioned into names and forms'[^gov_13_3_36]
+
+[^gov_13_3_36]: Bṛi: Up°: iii-4-7 'Taddhedam
+
+Hence, since the Supreme Spirit alone, with chit and achit correlated to Him as body, is the One Principle, the Cause,—when chit and achit are in subtle condition,—and the Effect,—when chit and achit are in manifested condition. Hence, admitting the identity of Cause and Effect, our position 'that knowledge of Cause is knowledge of Effect ergo, 'that knowledge of the One is the knowledge of all,' is tenable.
+
+In the text: 'Hanta! with this life-soul (=jīvātma), do I enter into these three devatas, and make names and forms,'[^gov_13_3_37] the expression 'three devats' indicate all achit-substance en masse, and that fashioning 'names and forms' is by the medium of life (jīva=soul), the soul of the latter being God Himself. From this it is evident that all names which are sound-symbols do all have reference to the 'Supreme-Soul, adjectivated by matter and soul. Hence the Rule of the identity of substance with its adjuncts finds its primary application in that terms signifying the Supreme Spirit in His causal mode, have reference to terms signifying his mode as effect.
+
+[^gov_13_3_37]: Chh Up⁰: vi-3-2. 'Hantāham imās tisro devatā etc'
+
+Hence since Brahm Itself is the Cause, with soul and matter as Its modes in subtle state, and Brahm Itself the Effect with soul and matter as Its modes in gross state, Brahm may be said to be the Material Cause of the Kosmos. Though Brahm is the Material Cause, that Cause is the Compound (Brahm), and hence no intermingling in their essences, of the triune elements: soul, matter and Brahm, need be supposed. Our assertion therefore that Brahm is the Material Cause of the Kosmos is most tenable.
+
+As in the case of a colored cloth, the material cause of which, say, is the combination of white, black and red threads,—though the cloth is a single substance considered as a whole, yet the qualities, whiteness etc., are confined to just those parts of the whole, where white threads etc., may happen to occur, so, when the compound of matter, soul and God is declared to be the Material Cause, yet in the Effect of that Cause, viz : the Kosmos, there is no confusion of the distinctive characteristics of 'the experiencer,' 'the experienced' and 'Director' which severally pertain to the three distinctive principles,—combining to produce a kosmic effect—of matter, soul and God. But there is a difference, that in the case of the cloth—cited as analogy—the several (colored) threads are capable of being separated, whereas since matter and soul in every and any condition, ever constitute the body of the Supreme Spirit, it is a case where with the indiscerptible attributive character of matter and soul and substantive character of God, it is a Compound Unity. Hence the Supreme Purusha alone so adjectivated by matter and soul, is both the Cause and the Effect; and Supreme Purusha alone is thus He, Whom every verbal symbol ultimately connotes.
+
+As for the differences in the components of this compound, and their non-interchangeable character, the analogy (of the cloth) holds good.
+
+When the case stands thus, it is evident that though Parabrahm enters into the effect,—since there is no transformation of his essential nature therein, there is no transmutation of his substantial character.
+
+That He is Effect is tenable by reason of His being the Soul of the effect, for what is effect but a change of mode?
+
+The contention of 'Brahm devoid of qualities' (= nirguṇa-vāda), is justified. when it is taken to mean that Brahm is devoid of sinful qualities. (It means that when for example Brahm is said to be sin-less it does not necessarily follow that He has no virtues or no attributes whatever). For, certain Śruti passages declare :— '(He is) destitute of sin, of decrepitude, of death, of affliction, of hunger, of thirst'.[^gov_13_3_38] After thus oppugning imperfections (or sinful qualities) to Brahm, the Śruti immediately next declares:—
+
+[^gov_13_3_38]: Chh: Up°: VIII-1-5. 'Apa.. hata-pāpmā etc.'
+
+'(He is) the Fulfilled of desires (= All-sufficient or Self-sufficient), the Possessed of Infallible will'[^gov_13_3_39] etc., thus ascribing virtues (or good qualities) to Brahm; and establishes affirmatively here what elsewhere (in the Śrutis) was generally negatively established that 'devoid of qualities' means the 'negation of evil qualities.'
+
+[^gov_13_3_39]: Chh: Up°: VIII-1-5. 'Satya kāmas satya-saṅkalpaḥ etc.'
+
+Next, the controversy 'that Brahm's nature is mere consciousness (not conscious entity)' becomes intelligible on the ground that Brahm Who is Omniscient, Omnipotent, Opposed to vices and Endowed with Virtues etc., can be aptly defined by the fact of his being endowed with the primary attribute of consciousness, chiefly characterizing Him, the Self-Illuminated.
+
+Śrutis such as: 'Who is Omniscient and All-wise'[^gov_13_3_40];
+
+[^gov_13_3_40]: Mund: Up°: II-2-7. Yas sarvajñas etc.'
+
+'It is heard that His Transcendant Power is manifold, and His natural (attributes of) Wisdom, Energy, Work etc.'[^gov_13_3_41] 'Oh (disciple)! By what is the All Knower to be Known?'[^gov_13_3_42] etc., proclaim Him as the Wise or the Conscious (Being); etc.
+
+[^gov_13_3_41]: Śvet: Up°: IV-8. 'Parās.sya śaktiḥ etc.'
+
+[^gov_13_3_42]: Bri: Up°: IV-4-14. 'Vijñātāram are etc.'
+
+Śrutis such as:
+
+'(He is) Truth, Wisdom,' etc.[^gov_13_3_43], proclaim His being essentially Wise (etc), inasmuch as He is definable as permeated by Wisdom (or Knowledge or Consciousness), and as being essentially Self-Effulgent.
+
+[^gov_13_3_43]: Tait: Up°: II-1-1. 'Satyam jñānam etc.'
+
+Śrutis such as:
+
+“He willed: ‘May I be manifold,”[^gov_13_3_44]
+
+[^gov_13_3_44]: Tait: Upᵒ: II-6-2. ‘So2 kāmayata etc:’
+
+“He contemplated: ‘May I be many,”[^gov_13_3_45]
+
+[^gov_13_3_45]: Chh: Upᵒ: VI-2-3. ‘Tad-aikshata etc.’
+
+‘He fashioned it into names and forms;’[^gov_13_3_46]
+
+[^gov_13_3_46]: Bṛi: Upᵒ: III-4-7. ‘Tan-nāma-rūpābhyām etc.’
+
+‘Oh (disciple)! When, indeed, the Spirit is seen, is heard, is meditated, is understood, all this becomes known;’[^gov_13_3_47]
+
+[^gov_13_3_47]: Bṛi: Upᵒ: VI-5-6. ‘Ātmani khalv-are etc.,
+
+‘All that is to be rejected where all is seen save Ātma;’[^gov_13_3_48]
+
+[^gov_13_3_48]: Bṛi: Upᵒ: VI-5-7. ‘Sarvam tam parādāt etc.’
+
+‘What is Rig-veda but verily the breathings of this Great Being;’[^gov_13_3_49] show that Brahm alone is, by His Self-will, existent in the forms of movable and inmovable (Objects).
+
+[^gov_13_3_49]: Bṛi: Upᵒ: VI-5-11 ‘Tasya ha ā etc.’
+
+Again, that manifold existence without Brahm as Soul is an unreality,—(i, e. in other words, any Multeity that could be supposed to exist without the Unity (Brahm) is a non-entity, or that anything could have a self-existence independent of Brahm),—is the declaration of such Śrutis as:
+
+‘Who perceives Here (in Brahm) the least diversity, deserves the death of death (=doom of saṃsāra)’;[^gov_13_3_50]
+
+[^gov_13_3_50]: Bṛi: Upᵒ: IV-4-19. and Kaṭh Upᵒ: IV-10-11. ‘Mṛityos sa mṛityum etc.’
+
+‘Not Here (in Brahm) is the least diversity,’[^gov_13_3_51]
+
+[^gov_13_3_51]: Bṛi: Upᵒ: VI-4-19. and Kaṭh Upᵒ: IV-10-11. ‘Neha nānā2 sti etc.’
+
+‘Where it may appear to be duality;’[^gov_13_3_52]
+
+[^gov_13_3_52]: Bṛi: Upᵒ: VI-5-15. ‘Yatra hi dvaitam etc.’
+
+‘That as other, the other sees; but where to him all is Soul, who (else) is by what (else) seen?’[^gov_13_3_53]; etc.
+
+[^gov_13_3_53]: Bṛi: Upᵒ: VI-5-15. ‘Tad itara itaram etc.’
+
+Nor is the multiplicity of modes of Brahm, asserted by such Śrutis, as: ‘May I be many!, may I procreate!’[^gov_13_3_54]—showing the assumption by Brahm, by His own will of many names and forms,—denied; for that such is the case has been established at the commencement itself of the Śruti passages, in the midst of which occurs the apparent contrary statement: ‘But where to him all is Soul,’ etc,[^gov_13_3_55] those passages being: ‘All that is to be rejected where all is seen save Ātma’[^gov_13_3_56] ‘What is Ṛig-Veda but verily the breathings of this Great Being’,[^gov_13_3_57] etc. Thus by the Śrutis themselves we see established (1) the essential (or substantial) differences amongst the Categories of chit, achit and Īśvara (or the soul, matter and God); (2) the attributive (or qualitative) differences amongst them; (3) the Law of Cause and Effect; (4) the Relativity of Cause and Effect, etc, and thus a harmony is established amongst all the Śrutis by the Śrutis themselves. Hence there is not the least room for entertaining such doctrines as those of ‘Brahm-nescience’[^gov_13_3_58] (Brahm-ajñāna-vāda) ‘Brahm-difference due to limitations’,[^gov_13_3_59] (Aupādhika-brahma-bheda-vāda) and other similar tenets based on fallacy and opposed to the spirit of the Śrutis; and hence let us take leave of further controversy.
+
+[^gov_13_3_54]: Chh: Upᵒ: VI-2-3. ‘Bahu syām prajāyoga etc.’
+
+[^gov_13_3_55]: Bṛi: Up°: vi-5-15. ‘Yatra tv-asya etc.’
+
+[^gov_13_3_56]: Bṛi: Up°: vi-5-7. ‘Sarvam tam, parādāt etc.’
+
+[^gov_13_3_57]: Bṛi: Up°: vi-5-11. ‘Tasya ha vā etasya etc.’
+
+[^gov_13_3_58]: This is what is called the Brahm-ājñāna-vāda; or Brahm seeming dual through ignorance. (Vide commty: II. 12. Bh: Gi.)
+
+[^gov_13_3_59]: This is what is called Aupā-dhika-Brahma-bheda-vādā; or Brahm become dual on account of limiting conditions. 3. This is Śankara's doctrine, 4. This is Yādava-bhāskara doctrine (vide commentary to II. 12).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, born in the Bharatha VamSa), also know that I (Bhagavaan Sri-Krishna) is the Kshethrajna (knower of the Field) in all the Fields (as Antharyaami). In My view, that knowledge of the Field and the about the actual knower of the Field is the Real-Knowledge (Jnaana).
+
+(Also that, in all bodies, the Self who is the Knower is also Me, Bhagavaan Sri-Krishna . All Sruthi texts are repeatedly saying the same: BRuhadhaaraNyaka-Upanishat 3-7-3 says: He who is in the Earth and the Earth does not know, is the Inner-Controller – यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरो यं पृथिवी न वेद यस्य पृथिवी शरीरं यः पृथिवीम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥. BRuhadhaaraNyaka-Upanishat 3-7-22 also states: He who is residing in the Self as the Super-Self within, whose Body is the Self, is the Inner-Controller and the Immortal-Self – यो विज्ञाने तिष्ठन् विज्ञानाद् अन्तरो यꣳ विज्ञानं न वेद यस्य विज्ञानꣳ शरीरं यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥. SwethaaSwathaara-Upanishat 4-9 and 4-10 also declares that the Possessor of Maaya – Bhagavaan Sri-Krishna, projects this world in which the individual Self is encircled by that Maaya. That Maaya is the PrakRuthi and the Possessor of this Maaya is the Supreme Lord Sriman-Narayana – छन्दांसि यज्ञाः क्रतवो व्रतानि भूतं भव्यं यच् च वेदा वदन्ति । अस्मान् मायी सृजते विश्वम् एतत् तस्मिंश् चान्यो मायया सन्निरुद्धः ॥4-9॥ मायां तु प्रकृतिं विद्यान् मायिनं च महेश्वरम् । तस्यावयव-भूतैस् तु व्याप्तं सर्वम् इदं जगत् ॥4-10॥. SwethaaSwathaara-Upanishat 1-10 also declares that the Supreme Lord Sriman-Narayana is the Supreme Ruler of the perishable PrakRuthi and the imperishable Self - क्षरं प्रधानम् अमृताक्षरं हरः क्षरात्मानाव् ईशते देव एकः । तस्याभिध्यानाद् योजनात् तत्त्व-भावाद् भूयश् चान्ते विश्व-माया-निवृत्तिः ॥. SwethaaSwathaara-Upanishat 6-9 also declares: the Supreme Lord Sriman-Narayana is the Cause, the Supreme Lord and the Lord of all the Senses and He has No creator and No other lord to control Him – न तस्य कश्चित् पतिर् अस्ति लोके न चेशिता नैव च तस्य लिङ्गम् । स कारणं करणाधिपाधिपो न चास्य कश्चिच् जनिता न चाधिपः ॥. SwethaaSwathaara-Upanishat 6-16 also declares that the Supreme Lord Sriman-Narayana is the Lord of PrakRuthi, the Individual Self and the Lord of all GuNa-s – स विश्व-कृद् विश्व-विद् आत्म-योनिर् ज्ञः काल-कालो गुणी सर्व-विद् यः । प्रधान-क्षेत्र-ज्ञ-पतिर् गुणेशः संसार-मोक्ष-स्थिति-बन्ध-हेतुः ॥. SwethaaSwathaara-Upanishat 1-9 also declares that the Supreme Lord Sriman-Narayana is the all-knowing Lord who is Omnipotent and the unknowing individual Self is Not Omnipotent and both are Unborn - ज्ञाज्ञौ द्वाव् अजाव् ईशानीशाव् अजा ह्य् एका भोक्तृ-भोग्यार्थ-युक्ता । अनन्तश् चात्मा विश्व-रूपो ह्य् अकर्ता त्रयं यदा विन्दते ब्रह्मम् एतत् ॥. SwethaaSwathaara-Upanishat 6-13 also declares that the Supreme Lord Sriman-Narayana is the unchanging among the changing, the Intelligent among the intelligents and the Only One who grants the desires of all – नित्यो ऽनित्यानां चेतनश् चेतनानाम् एको बहूनां यो विदधाति कामान् । तत्-कारणं साङ्ख्य-योगाधिगम्यं ज्ञात्वा देवं मुच्यते सर्व-पाशैः ॥. Mundaka-Upanishat,3-1-1,and SwethaaSwathaara-Upanishat 4-6 says that there are two birds on the same tree. Of these two, one eats the sweet Pippala fruits and the other shines in all His Splendour, without eating those fruits…., - द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते । तयोर् अन्यः पिप्पलं स्वाद्व् अत्त्य् अनश्नन्न् अन्यो अभिचाकशीति ॥ Also Mundaka-Upanishat,1-1-9 states that: From Him are produced Brahma, as also the world of matter – PrakRuthi, Soul – Chethana-s having name, form etc.., - तपसा चीयते ब्रह्म ततो ऽन्नम् अभिजायते । अन्नात् प्राणो मनः सत्यं लोकाः कर्मसु चामृतम् ॥ In Thaiththiriiya Upanishat, 2-6-1, it is said that He created it, He entered into it, He became Sat, Thyath, he became Chethana and Achethana, both Sathya and Anrutha … तत् सृष्ट्वा । तद् एवानुप्राविशत् । तद् अनुप्रविश्य । सच् च त्यच् चाभवत् । निरुक्तं चानिरुक्तं च । निलयनं चानिलयनं च । विज्ञानं चाविज्ञानं च । सत्यं चानृतं च सत्यम् अभवत् । यद् इदं किञ्च । तत् सत्यम् इत्य् आचक्षते । तद् अप्य् एष श्लोको भवति ॥).
 </details>

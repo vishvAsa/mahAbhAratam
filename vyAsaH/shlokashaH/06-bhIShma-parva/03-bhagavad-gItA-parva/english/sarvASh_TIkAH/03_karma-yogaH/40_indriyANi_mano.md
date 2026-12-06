@@ -35,9 +35,35 @@ title = "40 इन्द्रियाणि मनो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The senses, the mind, and the intellect are said to be its seat; covering knowledge by these, it deludes the embodied being.
+
+Now, by declaring its seat, the means to conquer it is being stated in the two verses beginning with: The senses etc. As desire arises through seeing, hearing, etc., of the sense-objects, through thinking of them, and through a determination regarding them, the senses, the mind, and the intellect are said to be its seat. Covering discriminative knowledge by these senses etc., which have the function of seeing etc., and which are its support, it deludes the embodied being.
 </details>
 
 <details><summary>Telang</summary>
 
 The senses, the mind, and the understanding are said to be its seat; with these it deludes the embodied (self) after enveloping knowledge.
+</details>
+
+<details><summary>Ganguli</summary>
+
+With these it deludeth the embodied self, enveloping (his) knowledge.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The senses, the mind and the intellect are said to be its abode: through these, it deludes the embodied by veiling his wisdom.
+
+> *Note:* Like a wise general, Krishna points out the fortress of the enemy, by conquering which the enemy is easily defeated.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The senses, the mind\* and the Reasonare said to be its seat; by these enveloping wisdom, it bewilders the dweller in the body.(40)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The senses, the mind and the Reason are said to be its seat; by these, enveloping wisdom, it bewilders the dweller in the body. (40)
+
+**इंद्रियाणि** the senses; **मनः** the mind; **बुद्धि**: the reason; **अस्य** of this; **अधिष्ठानम्** the seat; **उच्यते** is called; **एतैः** by these; **विमोहयति** bewilders; **एषः** this; **ज्ञानम्** wisdom; **आवृत्य** having enveloped; **देहिनम्** the embodied one.
 </details>

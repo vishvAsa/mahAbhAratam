@@ -103,9 +103,37 @@ Thus, as everything constitutes the body of the Supreme Person forming only a mo
 
 <details><summary>Govindacharya</summary>
 
-6½. Naught whatsoever, higher than I, exists, Dhanañjaya!footnote{See note : 2, p. 70.}
+6½. Naught whatsoever, higher than I, exists, Dhanañjaya![^gov_v_7_7_1]
+
+[^gov_v_7_7_1]: See note : 2, p. 70.
 
 'Like unto a row of gems strung on a string, all this is threaded by Me.'
+
+Inasmuch as I am the Cause of the cause of all things, viz., the Twin-Nature (described above); that is to say, inasmuch as I am the Cause as the Lord-King of the compound sum of Intelligent and Non-intelligent things; and inasmuch again as I am the Possessor of the glorious attributes such as wisdom, power, energy &c., I stand The Superior above all, and nothing is there beyond Me, or separate from Me, nor is there any one to whom attributes of the given description may be said to belong.[^gov_7_7_1]
+
+[^gov_7_7_1]: Cp. Bh: Gi: V-39. (na tad asti vinā etc.,) also Cp. Praṣ: Up°: VI-7, (nātaḥparam-astīti).
+
+All this = the sum of things, chit (intelligents) and achit (non-intelligents),—all that exists as the aggregate of causes and effects, and constituting My body.
+
+All this depends on Me as body depends on soul, i. e., I, am their Soul; and they, are My body, in the manner that number of gems are held together by means of a string.[^gov_7_7_2]
+
+[^gov_7_7_2]: Cp. Sub: Up°: X-(Sarva-lokā ātmani brahmaṇi maṇaya iv-autāṣcha protaṣcheti).
+
+In the Antaryāmi-Brāhmaṇa[^gov_7_7_3] and other Upanishad[^gov_7_7_4] passages, the (substance-plus-attribute-like) co-existence of the Universe and Brahm, in the relationship of body and Soul, is set forth thus:—
+
+[^gov_7_7_3]: Brih: Up° V-7-22.
+
+[^gov_7_7_4]: Sub: Up°: Khaṇḍa VI.
+
+'To Whom earth is body, of which He is Soul etc; . . . . . ; He is the Divine Lord, the one, Nārāyaṇa.'[^gov_7_7_5]
+
+[^gov_7_7_5]: Brih: Up°. V-7-22 + Sub: Up° : VI. (Yasya pṛithivī ṣarīram......Divyo Deva Eko Nārāyaṇaḥ).
+
+Hence, all things constitute the body of Parmapurusha,[^gov_7_7_6] Who ensouls them. All things thus are predicative to, or modes of, Paramapurusha; hence Paramapurusha alone exists (the substans), adjectivated by everything else. All terms are thus connotations of Him, by the rule of sāmānādhikaraṇya, or the rule which expresses the inseparable relation existing between substance and attribute, or the invariable co-existence of subject and predicate. (Any term meaning an attribute is, by implication, necessarily connotative [or suggestive] of the substance of which it is attribute).
+
+[^gov_7_7_6]: See note 4, p: 21.
+
+In this sense of the communal relation of terms substantive and adjective referring to one substance in which both are indissolubly combined, the following (four) verses are addressed (to Arjuna):—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -620,4 +648,11 @@ may simply say I know but tell me what is it that you know. Then he goes about t
 Then Gargi asks Yajnavalkya कस्मिस्तदोतं च प्रोतं च and he goes on telling the paramatma svarupa  
 
 as supporting everything. Those teaching are found here being told by the Supreme Paramatman, Krishna, Himself directly.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Dhanamjaya! (Arjuna) There is nothing superior to Me (Bhagavaan Sri-Krishna). All these Universes (with all the beings in all these Universes) are just strung on me, as rows and rows of precious gems on a thread.
+
+(The thread holding all the gems together, may be invisible most often and may be seen sometimes. But, if the thread is not holding all the gems together, they will be scattered in all directions and the beauty and shape as a chain of gems is no longer there. PrakRuthi is Achethana - Aparaa, and the Souls are Chethanaa – Paraa and the Supreme Lord Sri-Krishna is Para-tharam – IiSwara. Lord Sriman-Narayana is Superior to every one in many ways – 1) that He is the CAUSE of both Nithya-Vibhuuthi – Sri-VaikunTam and Liilaa-Vibhuuthi – these material Universes. 2) He is the Master (Seshi) of all. 3) He is the possessor of all the six GuNaas – Jnaana, Bala, AiSwarya, Viirya, Sakthi and Theja, in an unlimited, infinite degree. SRuthi-s declare the same – like Subaala-Upanishat Text 7 that He is the Supreme Lord Sriman-Narayana, the Inner-Self of all beings, the Supreme Lord in Param-Dhaama – and also BruhadhaaraNyaka-Upanishat texts 3-7-3 and 3-7-22 as “He whose body is the Earth …“ and “He whose Body is the Self.“ “स एष सर्व-भूतान्तरात्मापहत-पाप्मा दिव्यो देव एको नारायणः ॥7॥“ “…… यस्य पृथिवी शरीरं यः पृथिवीम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य्-अमृतः ॥3-7-3॥“ “……… यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य्-अमृतः ॥3-7-22॥“).
 </details>

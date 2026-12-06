@@ -141,3 +141,10 @@ Therefore the 'all-pervading Brahman' means here the bodies of all persons of di
 
 'Know that body (brahma) gives forth action ; from akshara (the Imperishable=ātmā) comes body. Hence the all-obtaining body is necessary for Yajña.'
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“All karma-s originate from the physical body and the body originates from the imperishable Soul. Therefore, the bodies of all persons are only due to the Yajna-s or Sacrifices that are done (This is Karma-Yoga, as instructed by Bhagavaan Sri-Krishna).
+
+(Brahman in this context is more appropriately interpreted as Physical Body. The Individual Self is the Imperishable Soul. The all-pervading Brahman in this context mean the Physical bodies of all beings of different kinds. Mundaka-Upanishat 1-1-9-declares that Brahman is the root-cause of all creation in this Universe and this Brahman becomes and manifests with different names, forms, food etc..,: “यः सर्व-ज्ञः सर्व-विद् यस्य ज्ञान-मयं तपः । तस्माद् एतद् ब्रह्म नाम-रूपम् अन्नं च जायते ॥९॥“)
+</details>

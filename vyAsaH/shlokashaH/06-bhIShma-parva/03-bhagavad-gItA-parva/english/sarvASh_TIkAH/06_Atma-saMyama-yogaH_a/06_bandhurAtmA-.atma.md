@@ -35,9 +35,32 @@ title = "06 बन्धुरात्माऽऽत्मनस्तस्�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 To him who has conquered the self (body and senses) by his self, the self is his friend; for the uncontrolled man, however, the self alone is adverse like an enemy.
+
+To what sort of a person is the self itself a friend and to what sort of a person is the self itself an enemy? To answer this the text says: To him etc. To him who has conquered, brought under control, the self, this aggregate of the body and the senses, by his self,—to such a person, verily, the self is his own friend. For the uncontrolled man, however, the self alone is adverse to itself, is harmful, like an enemy.
 </details>
 
 <details><summary>Telang</summary>
 
 To him who has subjugated his self by his self, his self is a friend; but to him who has not restrained his self, his own self behaves inimically, like an enemy.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The self (the active part of our nature) is the friend of the self, for him who has conquered himself by this self. But to the unconquered self, this self is inimical, (and behaves) like (an external) foe.
+
+> *Note:* The self is the friend of one, in whom the aggregate of the body and the senses has been brought under control, and an enemy when such in not the case.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The SELF is the friend of the self of him in Whom the self by the SELF is vanquished; but to he unsubdued self[^129] the SELF verily becometh \*ostile as an enemy. (6)
+
+[^129]: "* Literally, the non-self."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The SELF is the friend of the self of him in whom the self by the SELF is vanquished; but to the unsubdued self, the SELF verily becometh hostile as an enemy.(6)
+
+**बंधुः** the relative; **आत्मा** the self; **आत्मनः** of the self; **तस्य** of him; **येन** by whom; **आत्मा** the self; **एव** even; **आत्मना** by the self; **जितः** conquered; **अनात्मनः**=**न (जितः) आत्मा यस्य तस्य** not (conquered), self, whose, his; **तु** indeed; **शत्रुत्वे** in (for) hostility; **वर्तेत** may (would) become; **आत्मा** the self; **एव** even; **शत्रुवत्** like an enemy.
 </details>

@@ -112,4 +112,49 @@ Hundreds of Srutis declare it: 'That supreme place of Visnu which the sages see'
 <details><summary>Govindacharya</summary>
 
 ‘With all the soul, Bhārata! seek Him as (thy) Refuge. By his Grace shalt thou attain to supreme peace, and eternal state.’
+
+The way to get rid of this māyā is explained:
+
+Such being the case (referring to Stanza 61 ante), with all thy soul (or being), fly for Refuge to Him,—Him the Governor of all,—Him Who governs thee by saying: ‘Do thus etc,’—Him, indeed who out of love for his creatures has condescended even to become thy Charioteer.
+
+Seek Him as Refuge = Follow Him or His directions in every way; i. e., carry out all His injunctions such as prosecuting the (impending) war etc., as, even when thou willest otherwise, thou will find thyself unable to carry out thy mind prompted as thou wilt be,—ignorant as thou art, —by his māyā; and that will lead to thy perishment. Obedience to Him, on the other hand, shall by His grace, procure for thee supreme peace, or cessation of all karma-bonds, and also Eternal State or the Immortal Empyrean.
+
+Śrutis by the hundred declare thus :
+
+‘That is Vishṇu's exalted Empyrean, which Saints ever see’[^gov_18_62_1]
+
+[^gov_18_62_1]: Tait: Sāmh: I-3-6 and IV-2-9: ‘Tad Vishṇoḥ &c.,’
+
+‘Verily do they, become meritorious, reach Heaven, where the Devas Sādhyas dwell.’[^gov_18_62_2]
+
+[^gov_18_62_2]: Tait: Arāṇ: III-12: ‘Teha nakam.’
+
+‘Where the archaic first-born Ṛishis (are).’[^gov_18_62_3]
+
+[^gov_18_62_3]: Tait: Samh: IV-7-13: ‘Yatra ṛishayaḥ.’
+
+‘Which is hidden away beyond the material heaven.’[^gov_18_62_4]
+
+[^gov_18_62_4]: Tait; Nārā: Upº: X-21: Parena nakam &c.,’
+
+‘Who, in the Supreme Heaven, is the Lord of Kosmos’[^gov_18_62_5]
+
+[^gov_18_62_5]: Tait: Brāh: II-8-9: ‘Yoasya &c.,’
+
+‘Now, that Divine Light which shines above this’[^gov_18_62_6]
+
+[^gov_18_62_6]: Chh: Upº: III-13-7: ‘Atha yad ataḥ &.,’
+
+‘He reaches the End of the journey (viz;) Vishṇu's Superb Empyrean’[^gov_18_62_7] etc.
+
+[^gov_18_62_7]: Kaṭh: Upº: I-3-9: ‘So adhavanah &c.,’
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna) Completely Surrender to Me only (Bhagavaan Sri-Krishna, also addressed as Para-Brahma / Sriman-Narayana), in all matters. By My grace, you will find Supreme Peace and will reach the eternal abode.
+
+(we will never return to this material world, when we attain Sri-VaikunTam).
+
+(May we all be fortunate to totally surrender to that Para-Vaasudheva – Bhagavaan Sri-Krishna – Sriman-Narayana and attain that Sri-VaikunTam, which is glorified in many Vedhic texts from SRuthi-s, SmRuthi-s and Upanishath-s: KaTa-Upanishat in 1-3-9: “विज्ञान-सारथिर् यस् तु मनः-प्रग्रहवान् नरः । सो ऽध्वनः पारम् आप्नोति तद् विष्णोः परमं पदम् ॥” and Chandhogya Upanishat in 3-13-7 – “अथ यद् अतः परो दिवो ज्योतिर् दीप्यते विश्वतः पृष्ठेषु सर्वतः पृष्ठेष्व् अनुत्तमेषूत्तमेषु लोकेष्व् इदं वाव तद् यद् इदम् अस्मिन्न् अन्तः पुरुषे ज्योतिः ॥”. And Mahaa-NaaraayaNa-Upanishat in 8-14: “परेण नाकं निहितं गुहायां बिभ्राजते यद् यतयो विशन्ति ॥”, and Yajurveda-Samhitha in 31-16 - “ते ह॒ नाकं॑ महि॒मानः॑ सचन्ते । यत्र॒ पूर्वे॑ सा॒ध्यास् सन्ति॑ दे॒वाः ॥”).
 </details>

@@ -58,6 +58,16 @@ Listen about these, which are differentiated according to the Gunas.
 <details><summary>Govindacharya</summary>
 
 'Knowledge and Actor are (each) threefold as differenced by the Guṇas, declared in the Science of the Guṇas. Hear from Me their true nature as well.'
+
+Knowledge regarding the work (or act) to be performed.
+
+The act or work that is to be performed.
+
+And its Actor is the performer thereof.
+
+Guṇa-saṅkhyāne = When enumerating the varieties of the effects of the Guṇas (or qualities).
+
+Their true nature = The nature of Knowledge etc., as differenced (or affected) by the Guṇas (or qualities).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -220,4 +230,9 @@ not specifically mentioned is परिज्ञाता or ज्ञातृ,
 And ज्ञेय is about कर्म. And करण is included in karma itself and hence not separately told.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Taking into consideration the effect of the three GuNa-s, the Knowledge, the actions done and the agent (one who does, the doer) are declared to be of three types, due to the differences in their GuNa-s - Saththva, Rajas and Thamas and listen about them also, as they truly are (in the right perspective from Bhagavaan Sri-Krishna).
 </details>

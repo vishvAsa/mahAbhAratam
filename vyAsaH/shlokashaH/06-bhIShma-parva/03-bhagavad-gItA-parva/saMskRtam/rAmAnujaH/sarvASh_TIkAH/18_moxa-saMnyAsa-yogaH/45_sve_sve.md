@@ -65,3 +65,8 @@ When a person is devoted to his duty, how he attains perfection, i.e., attains t
 
 'Each devoted to his own duty, man wins perfectness. How the devoted to his duty wins perfectness, listen.'
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Devoted completely to their assigned duties as per their inherent nature, people will attain perfection. Listen now, how people can attain perfection by becoming devoted to their own assigned duties, born of their inherent nature (GuNa-s due to Vaasana-s).
+</details>

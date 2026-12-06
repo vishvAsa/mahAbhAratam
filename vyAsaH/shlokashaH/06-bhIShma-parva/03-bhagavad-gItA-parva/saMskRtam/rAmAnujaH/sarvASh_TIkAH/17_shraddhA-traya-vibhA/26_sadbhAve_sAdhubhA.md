@@ -67,6 +67,12 @@ Similarly, in relation to any praiseworthy worldly act, viz., auspicious underta
 <details><summary>Govindacharya</summary>
 
 ‘In the sense of existence and of goodness, the word SAT is used. SAT is likewise used, Pārtha! in relation to auspicious events.’
+
+In order now to show how the symbol SAT is connected with them, the etymology of that term as in vogue in the world, is (first) examined:
+
+Sad-bhāve = In the sense of Existence. Sādhu-bhāve = In the sense of Goodness. This is the sense in which SAT is used in all things, concerning the world and the Vedas.
+
+Similarly, it is used in relation to any auspicious worldly event undertaken by any person, by calling such an event, ‘a good event’ (sat-karma).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -254,4 +260,11 @@ word साधु indicates something auspicious – punya etc. And that is told
 it is for प्रशस्ते कर्मणि means auspicious karmas. Since it is said as just प्रशस्त, it means  
 मोक्षेतरपुरुषार्थसाधनलक्षणतया सच्छब्दोऽत्र व्यु  
 त्पाद्यते. Sri Shankaracharya says like Vivaha etc.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (PRuTha – Kunthi’s son, Arjuna), This word SATH is used to denote existence and Goodness, and SATH is also used to denote all auspicious actions.
+
+(Here sadhbhaava is existence and saadhu-bhaava is goodness – auspiciousness. All auspicious actions undertaken, which are in conformity with the Vedha-s, are called SATH, will lead to the never-to-return SaaSvatha-Moksha-padham, Sri-VaikunTam).
 </details>

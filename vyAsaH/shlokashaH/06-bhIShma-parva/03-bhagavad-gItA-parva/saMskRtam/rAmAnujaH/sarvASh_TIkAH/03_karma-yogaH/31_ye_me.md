@@ -116,6 +116,22 @@ Sri Krsna now speaks of the evil that will befall those who do not practice this
 <details><summary>Govindacharya</summary>
 
 'Whoso, men, will follow this eternal behest of Mine, filled with faith or (at least) void of ill-will, shall be released from all deeds.
+
+Mānavas = men, the descendants of Manu[^gov_3_31_1], and therefore the followers of Śāstras. They determine to themselves what the main import of the Śāstras is,—which (Ṣāstrās) are no other than My Will formulated—and conduct themselves in accordance therewith.
+
+[^gov_3_31_1]: See note under Bh: Gi. IV-1.
+
+There are those, who, if they cannot bring the Ṣāstra-canons into practice personally, may yet be faithful believers in the tenets inculcated therein.
+
+There may again be those, who though not earnest and believing, may not yet range themselves with blasphemers, and doubt the truthfulness, authority (and so on) of the Ṣāstra-injunctions ; in other words, who will not try to detect errors in Ṣāstras, laying claim, as they may, to perfection.
+
+All these three classes of men shall be delivered from the effects of their vast accumulation of past fructescent deeds, causing their bondage.
+
+Te-2-pi=they also, or at least they: referring to the unvilifying class, is to impressively show that even if they be not men of earnestness, but if only they keep a passive attitude, they are entitled to salvation (gradually.)
+
+This verse thus declares that even those who are unable to exemplify the Ṣāstra-teaching by actual conduct, but if they are earnest in believing its precepts ; and that even those who may not be earnest, but if they at least do not blaspheme, are entitled to absolution from past deeds, the cause of bondage. The (positive) attitude of faith or at least the (negative) attitude of absence of ill-will gradually leads them on to actual conduct as enjoined by Ṣāstra, and then on to liberation (moksha) finally.
+
+The evil to the non-observers of Aupanishad-commandments, the non-earnest, and the blasphemers, is stated thus :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -343,4 +359,9 @@ categories of people. What is seen in other commentaries that all these are comb
 Bhashyakarar. This can also be seen in the end in the sloka ‘इदं ते नातपस्काय नाभक्ताय कदाचन । न  
 चाशुश्रूषवे वाच्यं न च मां योऽभ्यसूयति ॥‘. The last category is told by a separate sentence (vakya) and  
 न च says you should never teach such a person.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those devotees, endowed with faith and always following My teachings (of Bhagavaan Sri-Krishna regarding Karma-Yoga), and also those without any jealousy and interested in this Karma-Yoga, are released from all reactions of their Karma-s.
 </details>

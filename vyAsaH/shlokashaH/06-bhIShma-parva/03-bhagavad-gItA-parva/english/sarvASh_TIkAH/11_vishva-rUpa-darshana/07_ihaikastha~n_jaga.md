@@ -35,9 +35,42 @@ title = "07 इहैकस्थञ् जगत्कृत्स्नम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 See this day the entire universe with movable and immovable objects united here in this My body, O Guḍākesha (Arjuna), and anything else that you like to see.
+
+Further: See this day etc. See this day, this very moment, the entire universe with movable and immovable objects united, integrated as different parts, here in this My body, which (universe) it is impossible to see even in tens of millions of years by a person wandering about from place to place; and see also anything else that you like to see, things such as the Cause which is the substratum of the world, particular states of the world, victory and defeat.
 </details>
 
 <details><summary>Telang</summary>
 
 Within my body, O Gudâkesa! see to-day the whole universe, including (everything) movable and immovable, (all) in one, and whatever else you wish to see.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+See now, O Gudâkesha, in this My body, the whole universe centred in one,—including the moving and the unmoving,—and all else that thou desirest to see.
+
+> *Note:* Centred in one—as part of My body.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Of Brahma, sitting lone  
+Upon His lotus-throne;  
+Of saints and sages, and the serpent races  
+Ananta, Vasuki;  
+Yea! mightiest Lord! I see  
+Thy thousand thousand arms and breasts, and faces,
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Here, to-day, behold the whole universe, movable and immovable, standing in one in My body, O Gudâkesha, with aught else thou desirest to see.(7)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Here, to-day, behold the whole universe, movable and immovable, standing in one in My body, O Guḍâkesha, with aught else thou desirest to see. (7)
+
+**इह** here; **एकस्थं = एके स्थितं**, in one, standing; **जगत्** the world; **कृत्स्नं** all; **पश्य** behold; **अद्य** to-day; **सचराचरं = चरेण अचरेण च सह** (with) moving, (with) unmoving, and, together;
+
+**मम** my; **देहे** in body; **गुडाकेश**O Guḍâkesha; **यत्** what; **च** and; **अन्यत्** other; **द्रष्टुम्** to see; **इच्छसि** desirest.
 </details>

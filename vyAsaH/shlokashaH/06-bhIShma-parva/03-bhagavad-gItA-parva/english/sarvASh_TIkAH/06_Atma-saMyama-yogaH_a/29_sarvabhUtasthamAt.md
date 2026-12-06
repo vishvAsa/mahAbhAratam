@@ -35,9 +35,35 @@ title = "29 सर्वभूतस्थमात्मानं"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The man whose mind is absorbed through Yoga and who sees the same (Brahman) everywhere, sees the Self in all beings and all beings in the Self.
+
+That realization of Brahman is being discribed: The man etc. The man whose mind is absorbed through Yoga, who is self-composed through the practice of Yoga, and who sees the same Brahman alone everywhere, sees his Self bereft of all limitations like the body which are the products of ignorance, existing in all beings, from Brahmā down to inanimate objects, and sees these things in the Self as non-different from it.
 </details>
 
 <details><summary>Telang</summary>
 
 He who has devoted his self to abstraction, by devotion, looking alike on everything, sees the self abiding in all beings, and all beings in the self.
+</details>
+
+<details><summary>Ganguli</summary>
+
+He who hath devoted his self to abstraction casting an equal eye everywhere, beholdeth his self in all creatures and all creatures in his self.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+With the heart concentrated by Yoga, with the eye of evenness for all things, he beholds the Self in all beings and all beings in the Self.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The self, harmonised by yoga, seeth the SELF abiding in all beings, all beings in the SELE ;(29) everywhere he seeth the same.
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The self, harmonised by yoga, seeth the SELF abiding in all beings, all beings in the SELF; everywhere he seeth the same.(29)
+
+**सर्वभूतस्थम्=सर्वेषु भूतेषु तिष्ठति तं** in all, (in) beings, abides, him; **आत्मानं** the self; **सर्वभूतानि=सर्वाणि भूतानि** all, creatures; **च** and; **आत्मानि**in the self; **ईक्षते** sees; **योगयुक्तात्मा=योगेन**
+
+**गुक्तः आत्मा यस्य सः** by yoga, balanced, self, whose, he; **सर्वत्र** everywhere; **समदर्शनः** equal-seeing.
 </details>

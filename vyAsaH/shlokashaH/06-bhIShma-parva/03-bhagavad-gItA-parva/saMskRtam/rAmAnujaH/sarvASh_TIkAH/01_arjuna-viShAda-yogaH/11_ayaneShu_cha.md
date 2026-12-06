@@ -118,3 +118,10 @@ title = "11 अयनेषु च"
 
 Do all of ye (then), each, posted to his division, in the army, forsooth fortify Bhīshma,”.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“All of you, take your allocated positions and must protect Bhiishma (as he is the Commander-in-Chief of the Kaurava Army of DhuryoDhana), all the time and at any cost (without taking any chances).
+
+(this indicates very clearly, that DhuryoDhana is not having that much of faith or confidence in Bhiishma and also how much he is scared now. It is the Commander-in-Chief Bhiishma, whose job is to protect the entire Kaurava army and what an irony is it that DhuryoDhana is asking all the heroes on his side to protect Bhiishma?).
+</details>

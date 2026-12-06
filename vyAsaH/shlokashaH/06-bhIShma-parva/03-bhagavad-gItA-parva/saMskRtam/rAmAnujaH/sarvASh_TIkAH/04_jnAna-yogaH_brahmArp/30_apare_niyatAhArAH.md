@@ -218,3 +218,10 @@ told in ‘ब्रह्मैव तेन गन्तव्य
 
 realization is a necessary pre-requisite for God realization. So first that has to be achieved. Here Brahma does not mean Parabrahman as karmayoga is a saadhana for another saadhana which is Bhaktiyoga.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Others engaged in Karma-Yoga, with highly restricted food habits (practicing aahaara- niyamam with Anna-SuDhdhi), sacrifice the incoming breath in itself. All these are knowledgeable about these sacrifices and eradicate their sins through the Yajna-s.
+
+(Pancha-Mahaa-Yajnas are recommended for all religious people – Dheva-Yajna - propiating the gods with fire-ceremonies; PithRu-Yajna – pleasing the departed ancestors by doing TharpaNa-s, pinda-pradhaana etc..,; Manushya-Yajna – serving the fellow human beings by feeding the guests, the poor and the destitute; Bhuutha-Yajna - feeding other living entities like cows and birds etc..,; and Brahma-Yajna – pleasing the Supreme Lord Sriman-Narayana by chanting the Vedha-manthra-s).
+</details>

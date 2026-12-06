@@ -35,9 +35,33 @@ title = "24 तस्मादोमित्युदाहृत्य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Therefore the acts of sacrifice, gift and austerity enjoined by the ordinance, on the part of the followers of the Vedas, by uttering the word 'Om', are always begun well.
+
+Now in order to show the auspiciousness of very one of these three, 'Om' etc., that of the 'Om' is being stated first: Therefore etc. Since this designation of Brahman is auspicious, therefore the acts of sacrifices etc., enjoined by the ordinance, on the part of the followers of the Vedas, done by uttering the word 'Om', are always begun well, i.e., although they may be defective, they are made efficacious.
 </details>
 
 <details><summary>Telang</summary>
 
 Hence, the performance by those who study the Brahman, of sacrifices, gifts, and penances, prescribed by the ordinances (of scripture), always commence after saying 'Om.'
+</details>
+
+<details><summary>Ganguli</summary>
+
+By that (Brahma), the Brahmanas and the Vedas, and the Sacrifices, were ordained of old.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Therefore, uttering 'Om,' are the acts of sacrifice, gift and austerity as enjoined in the ordinances, always begun by the followers of the Vedas.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Therefore with the pronunciation of "AUM" the acts of sacrifice, gift and austerity as laid down in the ordinances are always commenced by the knowers of the ETERNAL.(24)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Therefore with the pronunciation of “AUM” the acts of sacrifice, gift and austerity, as laid down in the ordinances, are always commenced by the knowers of the ETERNAL.(24)
+
+**तस्मात्** therefore; **ओं** Aum; **इति** thus; **उदाहृत्य** having said; **यज्ञदानतपः क्रियाः = यज्ञस्व च दानस्य च तपसः च क्रियाः** of sacrifice, and, of gift, and, of austerity, and, acts; **प्रवर्तंते** ge forth; **विधानोक्ताः = विधानेन उक्ताः** by the rule, said; **सततं** always; **ब्रह्मवादिनाम्** of Brahman-declarers.
 </details>

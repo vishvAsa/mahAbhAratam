@@ -92,6 +92,16 @@ What is said is this: From the instructions received from the sages who know the
 <details><summary>Govindacharya</summary>
 
 'He shall not exult, attaining the 'agreeable,' nor grieve, encountering the 'disagreeable'. The steady-willed, undeluded, brahma-knower, remains in brahma itself.'
+
+How a karma-yogī might attain to this equal-seeing summit of wisdom, is now taught:
+
+'Agreeable' and 'disagreeable' things happen according to the body in which one may dwell, and according to the past karma-instincts. (These are accidents of embodied existence).
+
+He who would scale the heights of wisdom, shall not evince joy or sorrow, when the 'agreeables (priyam) or the 'disagreeables' (apriyaṁ) may happen, (respectively).
+
+How is this possible? It is, if he is: sthira-buddhiḥ = steady-willed, or he who plants his will in the stable (sthira) ātma. If he is: a-sammūḍhaḥ. I. e, moha is the delusion or the confounding the stable ātma with the unstable body. Asammūḍhaḥ is he who is free from such delusion. How is he to be this? If he is brahma-learned (brahma-vit) and brahma-stationed (brahmaniṣṭhitaḥ). That is, by learning or knowing what brahma (ātma) is, from instruction, and to remain steadily practising in brahma (i.e., constant spiritual culture).
+
+The tenor of the verse is this:— From instruction received from truth-seers (i.e., spiritual preceptors), one shall learn the exact nature of ātma (brahma-vit). He shall then practise the same. He shall then abjure the atma-love which he places in the body, and employ himself in blissful contemplation of the would-be eternal atma-intercourse. And then he shall neither rejoice over ‘agreeables’, nor tremble against ‘disagreeables.’
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -469,4 +479,11 @@ or grief on account of any pleasant or unpleasant experience related to material
 The word तत्त्वविदाम् – shows one should acquire the right knowledge about the realities and not  
 
 get mislead by views which are opposed or outside of those of the Vedas.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That person who knows the Brahman (Bhagavaan Sri-Krishna), who abides in Brahman, and whose mind is set firmly on the Supreme-Self, is not deluded by the body consciousness (mistaking the Self to be the body). Such a person is neither elated when pleasing things happen, nor is sad when unpleasant things happen.
+
+(Both pleasant and unpleasant events are temporary happenings in Nature, and they are due to the accumulated Karma-Phalam over the past Millions of lives in the past Trillions of years. When a higher state of enjoying the Brahman, the Supreme Lord Sriman-Narayana is attained, a learned person is not perturbed by the pleasant and / or unpleasant events that happen in Samsaara from time to time, as routine occurances).
 </details>

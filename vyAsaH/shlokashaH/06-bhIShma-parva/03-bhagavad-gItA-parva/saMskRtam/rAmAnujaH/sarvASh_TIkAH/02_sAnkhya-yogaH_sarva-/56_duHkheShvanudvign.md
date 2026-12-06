@@ -115,7 +115,23 @@ Then, the next state below this is described:
 
 <details><summary>Govindacharya</summary>
 
-'That 'muni' is called steady-willed, whose mind is unagitated by affliction, and unelated by happiness; who is free from love, fear and anger.'footnote{This stage is called Ek-endriya-Samjñā.}
+'That 'muni' is called steady-willed, whose mind is unagitated by affliction, and unelated by happiness; who is free from love, fear and anger.'[^gov_v_2_56_1]
+
+[^gov_v_2_56_1]: This stage is called Ek-endriya-Samjñā.
+
+To be unagitated in mind: is not to become grieved when causes approach to announce the impending affliction consequent on bereavement of something loved etc.
+
+To be unelated in happiness, is to remain in an unattached or passive state when things, loved, may happen.
+
+Love is longing for things not obtained. One must be free from this.
+
+Fear is fear for prospective sorrow which may be caused by bereavements of loved things, and occurences of unwished-for things. One must be free from this.
+
+Anger (or hate) is that disturbed state of mind or irritated feelings, which is pain produced by other people being the cause of separation of loved things, or of the happening of unloved things. One must be free from this.
+
+Such man is the ‘muni’ or the man ‘of profound reflection (or contemplation) on ātmā. And he is called the steady-willed (sthita-dhīḥ or sthita-prajñaḥ).
+
+The next lower stage is now described:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -277,4 +293,11 @@ causing औत्सुक्य - curiosity. In this state even though one know
 something causes सुख, something vauses दु:ख etc. one does not feel for  
 them. In the वशीकारसंज्ञा there will not even be the knowledge of the  
 nature of this is सुख, this is दु:ख etc.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“One who is not perturbed in sorrow (due to the thaapa-thryaas - AaDhyaathmika, AaDhi-bhauthika and AaDhi-dhaivika), who has no desire to enjoy any material pleasures for happiness, who is free from all attachments, fear and anger, is called a Sage of firm wisdom, with his mind focused on Salvation – attaining Sri-VaikunTam.
+
+(Even when there is every reason to be sad - due to the death of a loved one, the Sage will not grieve. The Sage will not enjoy the material affluence, even if it is all there for enjoying. This is at a lower level, compared to the highest stage in verse-55 above).
 </details>

@@ -36,3 +36,25 @@ title = "27 वक्त्राणि ते"
 
 And some with their heads smashed are seen (to be) stuck in the spaces between the teeth.
 </details>
+
+<details><summary>Edwin Arnold</summary>
+
+The Kings and Chiefs drawn in,  
+That gaping gorge within;  
+The best of both these armies torn and riven!  
+Between Thy jaws they lie  
+Mangled full bloodily,  
+Ground into dust and death! Like streams down-driven
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Into Thy gaping mouths they hurrying rush, Tremendous-toothed and terrible to see ; Some caught within the gaps between Thy teeth Are seen, their heads to powder crushed and ground, (27)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Into Thy gaping mouths they hurrying rush, Tremendous-toothed and terrible to see; Some caught within the gaps between Thy teeth Are seen, their heads to powder crushed and ground. (27)
+
+**वक्त्राणि** mouths; **ते** they; **त्वरमाणाः** hurrying; **विशंति** enter; **दंष्ट्राकरालानि** terrible-toothed; **भयानकानि** fear-bringing; **केचित्** some; **विलग्नाः** sticking; **दशनान्तरेषु= दशनानाम् अन्तरेषु** of teeth, in the gaps; **संदृश्यंते** are seen; **चूर्णितैः** (with) pulverised; **उत्तमाङ्गैः** with highest limbs (heads).
+</details>

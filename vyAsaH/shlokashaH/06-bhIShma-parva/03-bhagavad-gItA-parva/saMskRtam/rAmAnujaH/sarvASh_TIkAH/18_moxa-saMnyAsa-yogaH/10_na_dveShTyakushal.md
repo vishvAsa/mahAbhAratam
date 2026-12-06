@@ -117,6 +117,24 @@ Thus, 'the abandonment' according to the Sastras is renunciation of the sense of
 <details><summary>Govindacharya</summary>
 
 ‘The Renouncer, Satva-imbued, wise and quit of doubt(s), is neither vexed at evil act, nor is (he) in love with good (act).’
+
+‘Thus, he, the Renouncer in act, of attachment, fruit and authorship (or agency = kartṛitva), who is full of Satvam; Wise=who has correct knowledge of things, and therefore who is bereft of all doubt; is neither troubled at evil act, nor has he attachment for good act.
+
+Evil act is that which is fraught with undesirable fruit.
+
+Good act is that which brings in such desirable fruit as Svarga, progeny, cattle, food etc.
+
+Inasmuch as 'myness' (mamatā) is absent, there is no occasion for exhibiting either of the emotions, hatred for one or love for another; inasmuch too as every other end (fruit) save Brahm, has been resigned; since, also, the notion of 'agent' (of the act) has been given up.
+
+Evil act, prolific of undesirable fruit, is here intended to indicate that act which one may accidentally or unwittingly happen to perform; not that it means that one may deliberately perform a bad act, for that to one, who has not ceased from wickedness, there is every obstacle to obstaining wisdom, is evidenced by the Śruti:
+
+'Albeit he hath Spirit-knowledge (prajñāna), yet if he be one not divorced from vice, not stilled of passions, not calmed of mind, not quit of dissipation, he cannot gain Him'.[^gov_18_10_1]
+
+[^gov_18_10_1]: Kaṭh: Up°: I-2.24. 'Nārato &c.'
+
+Hence what the Śāstra inculcates is the Renunciation of (1) authorship, (2) attachment and (3) fruit (while doing work); and not total relinquishment of work itself.
+
+This is explained:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -476,4 +494,11 @@ pratyavaaya if not done. So this is explained as प्रामादिक क
 negligence or carelessness – done unknowingly.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Anyone who has truly relinquished, well established in (imbued with) Saththva-guNa, wise (endowed with the correct Knowledge) and who has all doubts dispelled, will not hate any disagreeable actions, nor will have any attachment to the agreeable actions.
+
+(in this context, the teachings of KaTa-Upanishat 1-2-24 are very very pertinent – anyone who is not free from bad conduct, who is not in tranquility, who is not composed, who is not of a peaceful mind, can not reach the Supreme Lord Sriman-Narayana, with any amount of knowledge “.. नाविरतो दुश्चरितान् नाशान्तो नासमाहितः । नाशान्त-मानसो वा ऽपि प्रज्ञानेनैनम् आप्नुयात् ॥“)
 </details>

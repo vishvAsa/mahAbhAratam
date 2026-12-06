@@ -1199,3 +1199,8 @@ first deity in the देवयानमार्ग and hence the name अर�
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”O Arjuna! (the best in the Bharatha vamSa, Bharatharshabha) I will tell you that particular time, in which the departing Yogi-s will go to a state of NO-RETURN (no more rebirths) and also the other time of departure when they (people with meritorious deeds – PuNya-karma-s) will be subject to return (sure to take rebirths).
+</details>

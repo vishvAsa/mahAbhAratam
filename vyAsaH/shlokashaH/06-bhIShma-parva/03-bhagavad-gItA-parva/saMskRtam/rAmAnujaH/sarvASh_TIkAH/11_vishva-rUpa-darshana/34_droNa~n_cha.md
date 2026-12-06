@@ -100,6 +100,10 @@ In slaying them, there is not the slighest trace of cruelty. The purport is that
 <details><summary>Govindacharya</summary>
 
 'Smite thou, Droṇa, Bhīshma, Jayadratha, Karṇa, and the other valiant heroes, already by Me smitten. Regret not. Fight. Thou shalt in the contest be victor over thy enemies.
+
+Already have Droṇa, Bhīshma, Karṇa etc.,—delinquents—been chosen out for destruction. So, do thou the work (of an instrument). Be not embarassed that thou hast to kill these teachers and relations of thine, and others,—who are attached to pleasures—for considerations of right and wrong, fear or friendship, relationship or compassion. Inasmuch as they have been already picked out for destruction, fight without hesitation. Thou shalt overthrow them in the battle-field. Do not in the least imagine that thou mayst be committing deeds of cruelty (etc). Sure, victory shall be thine.
+
+Sañjaya said:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -390,4 +394,11 @@ Krishna says it would not lead to cruelty – so he says मा व्य
 सपत्नान् – One should not be cruel to those who are favourable but not towards enemies is the  
 
 bhaava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Kill all these great warriors - DhroNa, Bhiishma, JayadhraTha, KarNa and all other mighty heroes. All these great heroes are already doomed (to be killed) by Me and do not get distressed. Fight and you will win over your rivals in this battle (by My grace).
+
+(Bhagavaan Sri-Krishna declared that all these great warriors – Bhiishma, DhroNa, KarNa, JayadhraTha - husband of Dhu:ssala - sister of DhuryoDhana, are all guilty by joining the unrighteous side of DhuryoDhana and in slaying them, there is NO sin attached at all that Arjuna will accrue. On the other hand, Arjuna will get all the sin if these sinners are not killed, because they were all silent during Dhraupadhi’s disrobing and nobody came forward to help her, even though they are all capable of helping her).
 </details>

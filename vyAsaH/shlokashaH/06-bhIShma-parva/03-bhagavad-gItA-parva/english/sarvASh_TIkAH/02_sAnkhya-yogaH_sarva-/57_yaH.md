@@ -35,9 +35,34 @@ title = "57 यः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who is free from affection everywhere, and who getting whatever good or evil neither welcomes nor hates them, has steady wisdom.
+
+The question, ‘How does such a person talk?’ is being answered: He who etc. He who is free from affection everywhere, even towards friends, sons, etc., and therefore getting, on account of the recurrence of what has been sublated (by knowledge), whatever good, or what is congenial, and evil, or what is uncongenial, neither welcomes, praises, nor hates, criticises, but talks as one unconcerned, has steady wisdom. This is the meaning.
 </details>
 
 <details><summary>Telang</summary>
 
 His mind is steady, who, being without attachments anywhere, feels no exultation and no aversion on encountering the various agreeable and disagreeable (things of this world).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who is everywhere unattached, not pleased at receiving good, nor vexed at evil, his wisdom is fixed.
+
+> *Note:* Not pleased etc.: consequently he does not praise or blame. This is an answer to the query: "How does he speak?"
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who on every side is without attachments,whatever hap of fair and foul, who neither likesnor dislikes, of such a one the understanding[^66]iswell poised.(57)
+
+[^66]: "Prajnâ"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who on every side is without attachments, whatever hap of fair and foul, who neither likes nor dislikes, of such a one the understanding is well-poised. (57)
+
+**यः** he who; **सर्वत्र** everywhere; **अनभिस्नेहः** un-attached; **तत्** that; **तत्** that (whatever); **प्राप्य** having obtained; **शुभाशुभम् = शुभं च अशुभं च** pleasant, and, unpleasant, and; **न** not; **अभि**-
+
+**नंदति**rejoices; **न** not; **द्वेष्टि**hates; **तस्य** of him; **प्रज्ञा** the intelligence; **प्रतिष्ठिता** is established.
 </details>

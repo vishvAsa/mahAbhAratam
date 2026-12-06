@@ -114,5 +114,46 @@ The supremacy of the self has been described in the text beginning with 'It is t
 
 <details><summary>Govindacharya</summary>
 
-'Who thus kens soul (purusha) and matter (prakṛiti) together with the guṇas ; in whatever condition he exist at present, he is never born again.'
+20½. 'Verily being in matter planted, the soul eats of the matter-bred products.'
+
+'Attachment to qualities (guṇas) is the cause of births in good and evil wombs.'
+
+The term guṇā = lit: quality, is figuratively used here to represent the products of matter.
+
+Prakṛiti-sthaḥ purusha is the soul which by its own intrinsic (soul-) nature, is made for self-bliss; but it is now seated in (i. e., consorts with) matter.
+
+Matter-bred products = The products or manifest effects of the guṇas, satva etc., arising adventitiously from the circumstance of the (matter-soul-) association.
+
+Bhuṅkte = eats of or experiences, joys and griefs.[^gov_13_22_1]
+
+[^gov_13_22_1]: Vide: Br: Su: III-2-4, 5.
+
+How this consorting (or conjunction) with matter has come about, is now explained:
+
+This soul, born in a series of retrospective births among devas, man etc.,—all variations of matter-forms,—delights in (or evinces attachment for) guṇa-sated pleasures etc., varying in their sātvika and other characteristics according to the incidents of such births; and in so doing launches into activities, good or evil, in order to procure for itself such pleasures. In order then to reap the fruits of such good or evil acts, it is inevitably born again in good or evil wombs (respectively). Born, he acts again; acting, he is born again. This circumvolution never stops till he will take to the culture of the virtues: 'Reverence etc.,' (vide, Gī: XIII-7 to 11) leading to soul-acquisition.
+
+Hence, it is declared:
+
+'Attachment to guṇas is the cause of births in good and evil wombs.'
+
+'The purusha dwelling in this body (=soul) is spectator or he who directs by means of the will, the several operations attaching to the body; and permits them; also is he the prop of the body, also the enjoyer of pains and pleasures, born of bodily activities. Thus by virtue of ruling, supporting, and enjoying the body, the purusha is the great lord[^gov_13_23_1] (maheṣvara) of the body, and the senses and the mind therein. That he is such a lord (īṣvara), is further declared thus :
+
+[^gov_13_23_1]: Cp: Bh: Gī: III-27; Tat: Tra: Chit 34: 'Guṇa-samsarga kṛitam;' Yoga Sū: II-17: 'Drashtṛi &c;' Vish: Pur: I-2-1 and VI-7-22. and Bhāg: VI-17-29. 'Dehimām &c.'
+
+'When the lord (īṣvara) goes into the body, and when he goes out of it, he seizes these and goes, like wind (seizing) the scents from their seats.' (Gī: XV-8).
+
+To the body, the senses and the mind, he is also said to be paramātma=supreme spirit,—within the limits of the body. The term 'ātma' is often applied to signify 'body', and 'mind,' as for example in :
+
+'By meditation do some perceive soul in ātma (body, by ātma(mind).' (Gī XIII-24). (Therefore param-ātmā would mean the soul that transcends both the body and the mind).
+
+The conjunctive particle 'api'=also, appears to refer to the epithet 'great lord,' meaning that so far as this body is concerned, the soul may be called the great lord, the paramātma and so on.
+
+Paraḥ purushaḥ=excellent soul: so called from the natural potentialities of infinite consciousness and power pertaining to this purusha (soul) as detailed in Stanza :—
+
+'Beginningless, having Me as Goal'; et seq (Gī: XIII-12)
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The Self in the body is designated by different denominations, as the one who wills (that a particular action be done), approver, supporter (sustainer), experiencer, the great Lord and also the Supreme Self (with respect to the body only) in the body.
 </details>

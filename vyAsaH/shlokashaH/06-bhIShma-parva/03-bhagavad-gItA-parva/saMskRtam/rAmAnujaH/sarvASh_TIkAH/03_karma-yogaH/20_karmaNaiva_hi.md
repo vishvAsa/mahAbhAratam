@@ -158,9 +158,19 @@ At least for the guidance of the world, you should do work even if there is no n
 
 <details><summary>Govindacharya</summary>
 
-19½. 'By action alone, did Janakafootnote{See Chh: Up for Janaka's account. Also Brih: Up.} and others reach the supreme perfection.'
+19½. 'By action alone, did Janaka[^gov_v_3_20_1] and others reach the supreme perfection.'
+
+[^gov_v_3_20_1]: See Chh: Up for Janaka's account. Also Brih: Up.
 
 'Thou hast, besides, need to work, seeing that benefit accrues to the world'; (for) :—
+
+As because Karma-Yoga is commended even to those who are qualified for Jñāna-Yoga, the Maharshis or Royal Sages like Janaka and others,—who were leaders of Jñānīs,[^gov_3_20_1] reached supreme perfection—viz: realization of ātmā—by way of Works alone.
+
+[^gov_3_20_1]: Janaka instructed even Ṣuka, the great Jñānī, the son of Veda-Vyāsa. (Vide: Mahopanishat, 2nd Adhyāya).
+
+Thus it has been shown that for the moksha-aspirant, who is unfit to tread the Path of Knowledge (jñāna-yoga), who is therefore fit to walk the Path of Works (karma-yoga), the latter is the necessary course for him to adopt. It has also been shown, with reasons, that even for the man who is qualified to pursue the jñāna-yoga course, karma-yoga (work) has superior advantages over jñāna-yoga. (Knowledge).
+
+It will now be shown that karma-yoga has another aspect: that of becoming an inevitable duty to a certain class of persons who are specially distinguished and qualified to practise, (and show) it (to others):—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -485,4 +495,11 @@ are the limits of it (अवधि-प्रमाण) are also to be known and 
 लोकनाशजनितं पापं ज्ञानयोगाद् अपि एनं प्रच्यावयेत् – The word अपि means from both karmayoga and  
 
 jnanayoga.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“It is only through the Karma-Yoga, great Royal Sages like Sri Janaka (King of MiThila) and others attained perfection and were fully liberated even while alive. You (Arjuna), should recognize the necessity of the Karma-Yoga for proper upkeep of this world-order and you must perform the ordained duties (as appropriate to varNa-aaSrama-s).
+
+(Royal Sages like Janaka Mahaa-Raaja and others, even though they are all well-qualified to practice Jnaana-Yoga, they still preferred to practice Karma-Yoga only. Other Mahathma-s also practiced Karma-Yoga to show the way to the public at large and not because they are incapable of practicing Jnaana-Yoga, the path of Knowledge).
 </details>

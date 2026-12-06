@@ -73,6 +73,10 @@ That Sattva generates the knowledge of things as they really are, has been taugh
 <details><summary>Govindacharya</summary>
 
 ‘That is deemed Sātvika-Renunciation, where work is done as duty incumbent, but attachment resigned, as also fruit.’
+
+One must understand that all works such as the nitya naimittika etc., Mahāyajñas, prescribed as duties devolving on the several Varṇas and Āśramas are but modes of My worship, being in themselves the end. If he performs thus, forsaking attachment —i. e., destitute of the idea of ‘my-ness’ placed in the work—and also forsaking fruit, this is called (true) Renunciation, viz., Sātvika, or renunciation having its source in Satvam, or that which is the source of producing true Śāstra-knowledge.
+
+That Satvam is originative of correct knowledge of things was already stated in : ‘From Satvam springs forth wisdom’ (Gī: XIV-17); and further on too it is declared : ‘That intellect, Pārtha! is Sātvika which discerns between action and inaction, duty and non-duty, fear and non-fear, bondage and release.’ (Gī: XVIII-30).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -356,4 +360,11 @@ Though sloka says renouncing सङ्ग and फल, कर्तृत्व�
 next sloka, bhashyakarar explains the word त्यागी as कर्मणि सङ्गफल-कर्तृत्वत्यागी.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! When a person does all actions (Nithya and Naimiththika Karmas, as appropriate to the individual’s VarNa-&-AaSrama Dharma-s) with a mind-set that these are must-be-done acts, renouncing all attachment (that I am doing them and that these are my doings) and also to the fruits of all those actions, such relinquishment alone is known as Saaththvik in nature.
+
+(Only from Saththva-GuNa, knowledge is obtained, as given in Bhagavad-Gita 14-17. For attaining Salvation, we all have to do all three thyaaga-s - KarthRuthva-thyaaga, Mamathaa-thyaaga and Phala-thyaaga – sense of agency that I am the doer, attachment to that Karma itself and renouncing all the results from doing that Karma).
 </details>

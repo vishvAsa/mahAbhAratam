@@ -101,6 +101,20 @@ For all the ends of human life can be achieved through the actions which are pre
 <details><summary>Govindacharya</summary>
 
 'The ignorant, non-earnest, skeptic-minded, perishes. To the skeptic-minded, this world is not, nor the other, nor happiness.'
+
+A-jñaḥ or ignorant: is he who is uninstructed in wisdom. A-ṣraddha-dhānaḥ or the non-earnest: is he who lacks faith or fervour, even after instruction.
+
+The skeptic: is he who doubts the knowledge he has received.
+
+The man of this disposition perishes. That is, that to the man who doubts the true nature of ātma, which is taught him, there is neither this material world, nor the other (svarga etc). .
+
+That is to say, he forfeits all the fruits of man's ambition; dharma, artha and kāma[^gov_4_40_1]. while so, whence moksha?
+
+[^gov_4_40_1]: See Commentary: verse 31 p. 160 and note 3, p: 160.
+
+For, all the ambitions of man are gratifiable by carrying out some one or the other of Ṣāstra-enjoined duties. And fulfilment of any desire is dependent on the conviction of an ātma existing distinct from the body.
+
+Whoso doubts therefore the very existence of ātma cannot share in the smallest fraction of (spiritual) bliss.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -276,4 +290,9 @@ entertain any doubt in shastras taught by Acharyas. People doubt very existence 
 सो अर्य: पुष्टी: विज इवामिनाति श्रदस्मै धत्त स जनास इन्द्र: ॥ (II-12-5)  
 
 Whom they ask ‘where is HE?’, that paramatman who is dreadful to His enemies, they say ‘ HE is not there, does not exist’. Lord gets angry and destroy all the wealth of such non-virtuous ones. So have faith in HIM believe that HE exists. Hey people, HE is none other than Indra, Paramatman.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The ignorant (without Knowledge) and the faithless (possessing Knowledge but not practicing Dharma), who is always doubting (full of doubts on the Knowledge obtained), will perish. For the one who is always doubting the Vedic scriptures, there is neither worldly pleasure (first 3 PurushaarTha-s - Dharma, ArTha and Kaama) nor Salvation (4th PurushaarTha – Moksha - Sri-VaikunTha-praapthi) nor any happiness.
 </details>

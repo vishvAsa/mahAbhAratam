@@ -35,9 +35,35 @@ title = "29 अनन्तश्चास्मि नागानाम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Among non-poisonous snakes I am Ananta, of acquatic beings I am Varuṇa, of the manes I am Aryaman, of regulators I am Yama.
+
+Among etc. Among non-poisonous snakes I am their king Ananta or Sesha; of acquatic beings, dwellers in water, I am their king Varuṇa; of the manes I am their king Aryaman; of regulators, of those who mete out punishment, I am Yama.
 </details>
 
 <details><summary>Telang</summary>
 
 Among Nâga snakes I am Ananta; I am Varuna among aquatic beings. And I am Aryaman among the manes, and Yama among rulers.
+</details>
+
+<details><summary>Ganguli</summary>
+
+I am Ananta among Nagas, I am Varuna among acquatic beings, I am Aryaman among the Pitris, and Yama among those that judge and punish.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And Ananta of snakes I am, I am Varuna of water-beings; and Aryaman of Pitris I am, I am Yama of controllers.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And I am Ananta of Nâgas[^233]Varuna of sea-dwellers I; and of ancestors Aryaman; Yama of governors am I.(29)
+
+[^233]: "* Serpents, who were Teachers of Wisdom."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And I am Ananta of Nâgas; Varuṇa of sea-dwellers I; and of ancestors Aryamâ; Yama of governors am I. (29)
+
+**अनन्तः** Ananta; **च** and; **अस्मि** (I) am; **नागानां** of Nâgas; **वरुणः** Varuṇa; **यादसां** of sea-beings; **अहं** I; **पितॄणां** of ancestors; **अर्यमा** Aryamâ; **च** and; **अस्मि** (I) am; **यमः** Yama; **संयमतां** of governors; **अहं** I.
 </details>

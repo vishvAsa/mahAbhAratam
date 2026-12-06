@@ -34,10 +34,33 @@ title = "17 अविभक्तञ् च"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-It is the Light of lights and is said to be beyond all darkness, It is knowledge, the knowable and accessible through knowledge, and is implanted in the heart of all beings.
+It is undivided in beings and yet remains as if divided; that Knowable is the sustainer of beings as also the destroyer and creator.
+
+Further: It is undivided etc. In beings, animate and inanimate, It is undivided, not separate, as the cause, and yet as effect It remains as if divided or manifold. That Knowable mentioned above, is the sustainer, nourisher, of beings during the existence of the world. At the time of dissolution, It is the destroyer, i.e., It consumes everything, and at the time of creation, It is the creator, appearing as various effects.
 </details>
 
 <details><summary>Telang</summary>
 
 Not different in (different) things, but standing as though different, it should be known to be the supporter of (all) things, and that which absorbs and creates (them).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Impartible, yet It exists as if divided in beings: It is to be known as sustaining beings; and devouring, as well as generating (them).
+
+> *Note:* Devouring—at the time of Pralaya.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Not divided amid beings, and yet seated
+
+distributively; THAT is to be known as the supporter of beings; He devours and He generates.(17)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Not divided amid beings, and yet seated distributively; THAT is to be known as the supporter of beings; He devours and He generates.(16)
+
+** अविभक्तं** undivided; **च** and; **भूतेषु** in beings; **विभक्तं** divided; **इव**like; **च** and; **स्थितम्** seated; **भूतभर्तृ=भूतानां भर्तृ** of beings, the supporter; **च** and; **तत्** that; **ज्ञेयं** to be known; **ग्रसिष्णू** absorbing; **प्रभविष्णु** prevailing; **च** and.
 </details>

@@ -28,7 +28,21 @@ Those who take refuge in Me and strive for deliverance from old age and death, i
 
 <details><summary>Govindacharya</summary>
 
-'Those who strive for deliverance from dotage and death, (have to) know (1) the Tad-brahma, (2) the whole Adhyātma and (3) all Karma.footnote{This technology is fully explained in the Succeeding Lecture, the Eighth.}
+'Those who strive for deliverance from dotage and death, (have to) know (1) the Tad-brahma, (2) the whole Adhyātma and (3) all Karma.[^gov_v_7_29_1]
+
+[^gov_v_7_29_1]: This technology is fully explained in the Succeeding Lecture, the Eighth.
+
+'Deliverance from dotage and death' means the disjunction from matter-connections, and achieving ātma-realization in its distinctness therefrom.[^gov_7_29_1]
+
+[^gov_7_29_1]: This aspirant is the Kevali or Soul-Seeker, the jijñāsu of verse 16, ante. Vide-Commentary (36,000 Īḍu) of Bhagavad-Vishaya, Vol I, p: 434.
+
+Those who seek and worship Me with this object have to know what Tad-brahma[^gov_7_29_2] is, what the whole Adhyātma[^gov_7_29_3] is, and what all the Karma[^gov_7_29_4] is.
+
+[^gov_7_29_2]: This technology is fully explained in the Succeeding Lecture, the Eighth.
+
+[^gov_7_29_3]: This technology is fully explained in the Succeeding Lecture, the Eighth.
+
+[^gov_7_29_4]: This technology is fully explained in the Succeeding Lecture, the Eighth.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -137,4 +151,11 @@ and कर्म
 This and the next sloka are introducing the topic of the next chapter. Here यतन्ति means for  
 worship आराधन. The terms ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव, अधियज्ञ, अन्तिमस्मृति are explained in  
 the next chapter. विदु: means they know. Here it means one should know.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those devotees who surrender to ME (the Supreme Lord Sri-Krishna), and yearn for deliverance from old-age and death (possible only if the Soul attains Sri-VaikunTam), should know the three things - nature of the Supreme Lord, ADhyaathma (the Self that is bound by karma and is still in bondage in this material world - PrakRuthi) and all about the related Karma-s (all such actions that will lead to repeated Births-&-Deaths).
+
+(As the SRuthi-s declare in KaTa-Upanishat 1-2-23 and Mundaka-Upanishat 3-2-3 that the Self can not be understood by instruction, or by intelligence or by hearing. Only that person can understand the Self and the Supreme-Self, whom Bhagavaan favors when a devotee is craving to be subservient to Bhagavaan Sri-Krishna - “नायम् आत्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन । यम् एवैष वृणुते तेन लभ्यस् तस्यैष आत्मा विवृणुते तनूं स्वाम् ॥“)
 </details>

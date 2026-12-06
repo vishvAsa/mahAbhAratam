@@ -35,4 +35,23 @@ title = "11 दिव्यमाल्याम्बरधरन्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Wearing celestial garlands and apparel, anointed with heavenly perfumes, full of wonders, resplendent, infinite and having faces on every side.
+
+Further: Wearing etc. (A form) which was wearing celestial garlands and apparel, anointed with heavenly perfumes, having exquisitely scented unctions, full of wonders, abounding in many a marvel, resplendent, self-effulgent, infinite, unlimited, in which there were faces everywhere.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Wearing celestial garlands and apparel, anointed with celestial-scented unguents, the All-wonderful, Resplendent, Boundless and All-formed.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Wearing divine necklaces and vestures, anointed with divine unguents, the God all-marvellous, boundless, with face turned everywhere.(11)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Wearing divine necklaces and vestures, anointed with divine unguents, the God all-marvellous, boundless, with face turned everywhere. (11)
+
+**दिव्यमाल्यांबरधरं = दिव्यानि माल्यानि च अम्बराणि च धरति इति तत्** divine, necklaces, and, garments, and, wears, which, that; **दिव्यगंधानुलेपनम्= दिव्यः गंधः च अनुलेपनम् च यस्य तत्** divine, scent, and, unguents, of which, that; **सर्वाश्चर्यमयं** full of all marvels; **देवम्** God; **अनन्तं** endless; **विश्वतोमुखं** with faces all round.
 </details>

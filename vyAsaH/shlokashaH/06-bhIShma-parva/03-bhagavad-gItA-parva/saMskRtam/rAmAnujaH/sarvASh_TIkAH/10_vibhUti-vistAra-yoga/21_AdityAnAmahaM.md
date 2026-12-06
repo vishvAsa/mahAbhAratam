@@ -132,6 +132,16 @@ Of constellations, I am the moon. The genitive case here is not to specify one o
 <details><summary>Govindacharya</summary>
 
 'Of the Ādityas I am Vishṇu: of the luminous orbs, the radiant Sun; of the Maruts, I am Marīchi: of the stars I am the Moon'.
+
+Of the Ādityas, who are twelve[^gov_10_21_1] in number, the chief one bearing the name Vishṇu is Myself.
+
+[^gov_10_21_1]: Vish: Pur: (1) Dhātṛi (2) Aryamā (3) Mitra (4) Varuṇa (5) Indra, (6) Vivasvān, (7) Pūshan, (8) Parjanya, (9) Aṃṣu, (10) Bhāga, (11) Tvashtṛi (12) Vishṇu.
+
+Of the shining lights in the Universe, I am the Solar group. Of the Maruts[^gov_10_21_2], the chief, by name Marīchi is Myself.
+
+[^gov_10_21_2]: The Seven Maruts are: (1) Āvaha (2) Pravaha (3) Nivaha (4) Paravaha (5) Udvaha (6) Saṃvaha (7) Parivaha (= Marīchi)
+
+I am the Moon of the asterisms. The genetive case 'of' here is not used as specifying one out of many, but as one over all; Moon in the present instance being the Lord over all the stars; as exemplified again in 'I am the intelligence of beings' (Gītā: X-22) where, it means that what exists as intelligence in beings as apart from beings, is Myself.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -735,4 +745,13 @@ should not resort to secondary sense. And here also many of these are not taken 
 भूतानामस्मि चेतना, सर्गाणामादिरन्तश्च  
 , वाद: प्रवदतामहम् and so on. So since Moon does not belong to  
 the class of stars, सम्बन्धसामान्य is considered and interpreted as Lord of Stars.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+In all the following verses, the word “Aham - I” refers to Bhagavaan Sri-Krishna, who is none other than the Supreme Lord Sriman-Narayana.
+
+“Of the twelve Aadhithya-s, I am the twelfth Adhithya, Vishnu. Of the luminous beings, I am the radiant Sun (extremely Bright, Suurya). Among the Forty-nine Maruth-s (sons of Dhithi and Sage KaSyapa), I am Mariichi and among the night time luminaries, I am the Moon (the Lord of all 27 Stellar constellations – Asvani, BharaNi, … upto Revathi).
+
+(Aadhithya-s are Adhithi’s Children through the Prajaapathi Sage KaSyapa. The 12 Aadhithya-s are: Dhaatha, Mithra, Aaryamaa, Indhra, VaruNa, AmSa, Bhaga, Vivasvaan, Puusha, Savitha, Thavshta and VishNu. Some other PuraaNa-s have some variations in these 12 names. Maruth-s got the name from DON’T CRY – maa-rudh – Indhra was afraid that this child of Dhithi will kill him if born. He shouted at them not to cry, as he cut that unborn fetus of Dhithi in her womb, into 49 pieces – hence Maruth-s).
 </details>

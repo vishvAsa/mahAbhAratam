@@ -194,6 +194,17 @@ How this is so is being stated:
 <details><summary>Mahadeva Sastri</summary>
 
 And he who serves Me with unfailing Devotion of Love, he, crossing beyond those three guṇas, is fitted for becoming Brahman.
+
+The attributes described in xiv. 23, 24, 25, form a rule of conduct laid down for the saṃnyāsin who seeks moksha, so long as they are to be achieved by effort; but when they are firmly ingrained in his nature, as may be perceived by himself, they form marks indicating that the devotee has risen above the guṇas. [^ms_14_26_1] [^ms_14_26_2]
+
+[^ms_14_26_1]: These attributes, such as indifference to the various modifications and functions of the guṇas, have to be acquired with special effort prior to the attainment of Self-knowledge (vidyā); and the aspirant for Self-knowledge should therefore cultivate these virtues, as they are the means of attaining it. But, on the rise of Self-knowledge, when
+[^ms_14_26_2]: This action is the continuation of a mere semblance of action which, he knows, does not pertain to him—A.
+
+The Lord proceeds next to answer the question ‘How does one pass beyond these three guṇas?’
+
+A saṁnyâsin (yati), or even a man of works (karmin), who serves Me—the Îśvara, Nârâyaṇa—dwelling in the heart of all beings, with a never-failing Bhakti-Yoga,[^ms_14_26_3] in devotion to discriminative knowledge,—this Bhakti-Yoga being indeed the result of the Grace and Mercy of the Lord,—he crosses beyond the three guṇas mentioned above and is fit for becoming Brahman, i. e., for moksha.
+
+[^ms_14_26_3]: Bhakti-Yoga is that Supreme Love (Parama-preman) which leads to communion with the Supreme. To serve God in Bhakti-Yoga means to constantly contemplate Him by completely withdrawing the mind from all external objects, from the non-Self. In virtue of the Divine Grace, he is endued with right knowledge. Thus enlightened, he becomes Brahman while still alive.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -289,4 +300,28 @@ And he who serves Me with unfailing Devotion of Love, he, crossing beyond those 
 तादृश-कैवल्य-प्रापकम् अनन्य-भक्ति-योग-लक्षणं सम्यग्-ज्ञानं  
 कीदृशमित्य् अपृष्टम् अपि तद् विवक्षया  
 वैराग्याभावे सम्यग्-ज्ञानानुदयात् तद् अर्थम् अध्यायादौ संसारं वर्णयन् सम्यग्-ज्ञानं श्री-भगवानुवाच —
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+भक्तियोगेन भजनं भक्तिः सैव योग स्तेन ज्ञानात्मकेन कर्मात्मकेन वा सेवतेचकारात् पूर्वोक्तानि यत्नसाध्यानि धर्मजातानि सेवते अनुतिष्ठति इत्यर्थः । स यतिः कर्मी वा, एतान् यथोक्तान् गुणान् सत्त्वरजस्तमांसि समतीत्य सम्यग् अतिक्रम्य ब्रह्मभूयाय ब्रह्मभावाय मोक्षाय कल्पते समर्थो भवति । सर्वदाभगवद्भजनं रागद्वेषाऽभावादियथोक्तधर्मजातानुष्ठानसहकृतं गुणातीतभावोपाय इति भावः ।  
+अवतरणम् —गुणातीतः कुतो ब्रह्मभावाय कल्पते इत्यत उच्यते— ब्रह्मणो हीति ।  
+व्याख्या—हि यस्मात् कारणात्, अहं प्रत्यगात्मा, ब्रह्मणः परमात्मनः, प्रतिष्ठा प्रतितिष्ठति अस्मिन् इति प्रतिष्ठा, शक्तिरस्मि । शक्तिमद् ब्रह्म शक्तिरूपे प्रत्यगात्मनि अभेदेन आश्रयते इत्यर्थः । यद् ब्रह्म शक्तिमद्रूपं तत् किं विशेषणम् इत्यत आह--अमृतस्येति । अमृतस्य अविनाशिनः अव्ययस्य अविकारिणः सर्वविकारशून्यस्य च, शाश्वतस्य च नित्यस्य, धर्मस्य ज्ञानयोगधर्मप्राप्यस्य, सुखस्य आनन्दरूपस्य ऐकान्तिकस्य अव्यभिचारिणश्च । अमृतादिस्वभावस्य परमात्मनः प्रत्यगात्मा प्रतिष्ठा यस्मात् तस्मात् सम्यग्ज्ञानेन अविद्यावरणाशाद् ब्रह्मभूयाय कल्पते इति सिद्धम् । अत्र भाष्ये— "यया च ईश्वरशक्त्या भक्तानुग्रहादिप्रयोजनाय ब्रह्म प्रतिष्ठते प्रवर्तते सा शक्ति र्ब्रह्मैव अहम् । शक्तिशक्तिम तोरनन्यत्वाद्—इत्यभिप्रायः । अथवा ब्रह्मशब्दवाच्यत्वात् सविकल्पकं ब्रह्म । तस्य ब्रह्मणो निर्विकल्पकोऽहमेव नान्यः प्रतिष्ठा आश्रयः । किं विशिष्टस्य ? अमृतस्य अमरणधर्मकस्य, अव्ययस्य व्ययरहितस्य किं च शाश्वतस्य च नित्यस्य, धर्मस्य ज्ञाननिष्ठालक्षणस्य, सुखस्य तज्जनितस्य ऐकान्तिकस्य एकान्तनियतस्य च, प्रतिष्ठा, अहम् इति वर्तते ।" इत्युक्तम् । तदेवम् अनेन अध्यायेन क्षेत्रक्षेत्रज्ञसंयोगस्य मिथ्याज्ञानलक्षणस्य संसारकारणत्वं विस्तरेण प्रतिपाद्य सम्यग्ज्ञानेन संसारान्मोक्ष इति च प्रतिपाद्य तत्त्ववित्प्राप्यं ब्रह्म प्रत्यगभिन्नम् इति सिद्धान्तितम् ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+चस्त्वर्थः। यस्तु मां भगवन्तं वासुदेवम् अव्यभिचारेण ऐकान्तिकेन भक्तियोगेन सेवते, स एतान्गुणान्समतील्य ऽनान्यं गुणेभ्यः कर्तारम्ऽ इति प्रागुक्तात्मतत्त्वज्ञानेन सम्यग्नावाप्तेनैवोपमृत्य ब्रह्मभूयाय ब्रह्मत्वाय मोक्षाय कल्पते समर्थो भवति। अनेन गुणातीइतस्य ब्रह्मभावापत्तिरध्यायार्थ इत्युक्तं भवति ।  
+अथ भगवद्वक्त्रेण ब्रह्मभूयप्रतिहेतुत्वमुपपादयति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ननु-यो मां तीव्रेण भक्तियोगेन भजति सः मद्भजनसामर्थ्यात् गुणान् अतिहाय ब्रह्मरूपो भवति । कथं अन्यभजनेन अन्यप्राप्तिः इत्याशंक्य अहमेव सर्वात्मकं ब्रह्म इत्युपलक्षणत्वेन अध्यायर्थं उपसंहरति । ब्रह्मणोहमिति । अहं त्वदुपदेष्टा ब्रह्मणः सत्यज्ञानादिलक्षणस्य प्रतिष्ठा प्रतिरूपं तिष्ठतीति प्रतिष्ठा प्रतिमा अस्मि । यत् सत्यज्ञानानंतादिरूपं सर्वात्मकं अव्यक्तं ब्रह्म तदेवाहं मूर्तिमान् । यथा सर्वावभासकं महाभूततेजोराशिसूर्यमंडलं तद्वदहं ब्रह्मणः प्रतिष्ठानीभूता प्रतिमेत्यर्थः । तथा अमृतस्य मोक्षस्य अहं प्रतिष्ठा स्वरूपं अस्मि । हीति निश्चयेन । कथंभूतस्य अमृतस्य । अव्ययस्य न विद्यते व्ययो कालत्रयेपि नाशः यस्य सः अव्ययः तस्य । चेत्यपरं तथा शाश्वतस्य शश्वत् निरंतरं भवः शाश्वतः तस्य शाश्वतस्य शश्वत्स्वभावस्य धर्मस्य शुद्धसत्त्वात्मकस्य प्रतिष्ठा प्रतिमा अहं अस्मि । हीति निश्चयेन । चेत्यपरं तथा ऐकांतिकस्य निरतिशयस्य मानुषादिब्रह्मांतातिशयरहितस्य सुखस्य परमानंदस्य अहं प्रतिष्ठा स्वरूपं अस्मि । ‘ब्रह्मणो हि प्रतिष्ठाहम्’इत्यनेन ब्रह्मपदं लक्षितम्।‘अव्ययस्यामृतस्य’इत्यनेन ज्ञानपदं लक्षितम् । ‘शाश्वतस्य च धर्मस्य’ इत्यनेन सत्यपदं लक्षितम् । ‘सुखस्यैकांतिकस्य’ इत्यनेन अनंतपदं लक्षितम् । ‘सत्यं ज्ञानमनंतं ब्रह्म’ इति श्रुतेः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+शाश्वतस्य नित्यस्य धर्मस्य मोक्षसाधनस्य सुखस्य ब्रह्मानन्दस्य चैकान्तिकस्याव्यभिचारिणः । तस्मान्मामव्यभिचारेण भक्तियोगेन यः सेवते स त्रीन्गुणान्समतीत्य ब्रह्मभूयाय कल्पते समर्थो भवति ।  
+इति श्रीमद्धनुमद्विरचिते पैशाचभाष्यानामके श्रीमद्भगवद्गीताव्याख्याने चतुर्दशोऽध्यायः ।
 </details>

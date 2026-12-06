@@ -594,3 +594,8 @@ is told in bhashya as विनाशाय.
 
 mouths.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Arjuna could see that) “All these sons of DhRutharaashtra (all the 100 Kaurava-s), along with all the other kings of different provinces, and also Bhiishma, DhroNa and KarNa (suutha-puthra – chariot-driver’s son), along with all the leading warriors of our side (are entering Your mouths only to meet their final destruction and annihilation).
+</details>

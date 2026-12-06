@@ -35,9 +35,30 @@ title = "10 यातयामङ् गतरसम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The food that is pretty cold worthless, putrid, stale partly eaten and impure is liked by the Tāmasika.
+
+Likewise: The food etc. Yātayāma', food cooked three hours before, i.e., which has become pretty cold; worthless, from which the essence has been pressed out; putrid, foul-smelling; stale, cooked the day before; partly eaten, what is left after eating by somebody; and impure, forbidden food, like the meat of an animal killed with a poisoned arrow. Such food is liked by the Tāmasika.
 </details>
 
 <details><summary>Telang</summary>
 
 And the food which is cold, tasteless, stinking, stale, impure, and even leavings, are liked by the dark.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That which is stale, tasteless, stinking, cooked overnight, refuse and impure, is the food liked by the Tâmasika. [
+
+> *Note:* Stale—Yâtayâmam—lit. cooked three hours ago.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That which is stale and flat, putrid and corrupt, leavings also and unclean, is the food dear to the dark.(10)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That which is stale and flat, putrid and corrupt, leavings also and unclean, is the food dear to the dark. (10)
+
+**यातयामं = यातः यामः यस्य तत्** gone, a watch (of ours), whose, it; **गतरसं = गतः रसः यस्य तत्** gone, taste, whose, it; **पूति** putrid; **पर्युषितं** stale; **च** and **यत्** which; **उच्छिष्टम्** left; **अपि** also; **च**and; **अमेध्यं** unclean; **भोजनं** food; **तामसप्रियम् = तामसानाम् प्रियम्** of the tâmasic, dear.
 </details>

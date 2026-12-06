@@ -129,7 +129,19 @@ Sri Krsna expounds the way by which individuals are overpowered to follow their 
 
 <details><summary>Govindacharya</summary>
 
-‘Even the jñāni follows the bent of his naturefootnote{Nature here means the sum of tendencies, dispositions, tastes, inclinations &c., which are seen to evoke in each individual,—the man thus apparently unaccountably differing from another,—the varieties so exhibited being accounted for by the habits formed in previous births, which eventuate in the present birth. (Read my Articles on ‘Predestination and Free-will.’ In the Theosophist, 1896-97).}; all creatures follow naturefootnote{Nature here means the sum of tendencies, dispositions, tastes, inclinations &c., which are seen to evoke in each individual,—the man thus apparently unaccountably differing from another,—the varieties so exhibited being accounted for by the habits formed in previous births, which eventuate in the present birth. (Read my Articles on ‘Predestination and Free-will.’ In the Theosophist, 1896-97).}; what can (Ṣāstra)-restriction avail?’.
+‘Even the jñāni follows the bent of his nature[^gov_v_3_33_1]; all creatures follow nature[^gov_v_3_33_2]; what can (Ṣāstra)-restriction avail?’.
+
+[^gov_v_3_33_1]: Nature here means the sum of tendencies, dispositions, tastes, inclinations &c., which are seen to evoke in each individual,—the man thus apparently unaccountably differing from another,—the varieties so exhibited being accounted for by the habits formed in previous births, which eventuate in the present birth. (Read my Articles on ‘Predestination and Free-will.’ In the Theosophist, 1896-97).
+
+[^gov_v_3_33_2]: Nature here means the sum of tendencies, dispositions, tastes, inclinations &c., which are seen to evoke in each individual,—the man thus apparently unaccountably differing from another,—the varieties so exhibited being accounted for by the habits formed in previous births, which eventuate in the present birth. (Read my Articles on ‘Predestination and Free-will.’ In the Theosophist, 1896-97).
+
+The jñāni,—the man of wisdom—is well acquainted with the Ṣāstra-declarations as regards the distinctive nature of ātmā from matter (prakṛiti), and knows also full well that ātmā should form the sole object of his contemplation. And yet the force of old habits (in connection with matter) is such that he is carried along in the current of old nature’s tendencies, and he finds occupation with material objects. The reason is that creatures become confirmed in whatever habits they form with nature,—whatever habits they create from their association with the inert companion achit=(matter); and in those habits they persist.
+
+In the face of these inured habits, what availeth Ṣāstra, which would impose restraint (on these habits)?[^gov_3_33_1]
+
+[^gov_3_33_1]: Cf. the Mahābhārata verse: ‘Janmāntara sahasreshu yā buddhir bhāvitā nriṇām, tām eva bhajate jantur upadeṣo nirarthakaḥ.’
+
+How one (slavishly) follows (material) nature is now explained:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -386,4 +398,11 @@ appropriate even according to what is going to be told later as अनिच्�
 powerful as it is unquestioned – अपर्यनुयोज्य – one may probably question even Ishvara – as we  
 
 see bhaktas questioning Lord – but Shastras which are apaurusheya cannot be questioned!) So, Gitacharya poses a very big issue here – sounds like fatalistic view. Of what use is restraint? This is the general question raised by Gitacharya, Lord Srikrishna. And our Acharyas explained this as of what use is the restraint of the Shastras or Ishvara himself? If shastra or Page 87 of 110 [[P88]] even Ishvara cannot prevent this, what is the way out? This is an issue present for all beings and what is the solution to this? It is going to be told in the next few slokas.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Sometimes, even those endowed with knowledge, do act according to their own nature, as all people have a tendency to do what their own innate tendencies tell them. What can good instruction do to help them? (inherent Vaasana-s over-ride instruction).
+
+(ViSvaamithra’s falling for Menaka and King Parikshit’s placing a dead snake on Samiika Maharshi are due to Vaasana-s over-riding their Jnaana. Scriptures impose some restrictions for our upliftment, and sometimes, even the wise people will not follow the scriptures, due to some strong puurva-janma-Vaasana-s. The impulsive actions of Sage ViSvaamithra and King Parikshith are examples of such impulsive actions, with no regard to scriptural sanctions and the strict ethical code of conduct).
 </details>

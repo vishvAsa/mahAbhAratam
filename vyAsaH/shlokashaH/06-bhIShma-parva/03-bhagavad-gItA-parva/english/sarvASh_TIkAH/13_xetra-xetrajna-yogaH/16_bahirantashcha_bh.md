@@ -34,10 +34,33 @@ title = "16 बहिरन्तश्च भूतानामचरम्"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-It is undivided in beings and yet remains as if divided; that Knowable is the sustainer of beings as also the destroyer and creator.
+It is without and within all beings, It is moving and unmoving, being subtle, It is incomprehensible, It is far, yet near.
+
+Further: It is without etc. It alone is without and within all beings, moving or stationary, that are Its own products, even as gold is in bracelets and ear-rings, or water is within and without the waves. It alone is all beings, moving and unmoving, animate and inanimate, for the effect is but the cause in another form. Even so, being subtle, having no form etc. It is incomprehensible, is not capable of being definitely known as, "It is this". Therefore to the ignorant It is far, as though hundreds of thousands of miles away, being beyond Nature (Prakriti) that is subject to change. To the wise again, It is near, ever close by, being his very soul. As the Scripture says, "It moves, and it moves not; It is far and again near. It is within all this, and again It is outside of all this" (Ish. 5). Ejati moves; Naijati moves not. Tadvantike should be disjoined as Tat, u and antike.
 </details>
 
 <details><summary>Telang</summary>
 
 It is within all things and without them; it is movable and also immovable; it is unknowable through (its) subtlety; it stands afar and near.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Without and within (all) beings; the unmoving and also the moving; because of Its subtlety incomprehensible; It is far and near.
+
+> *Note:* Incomprehensible—to the unillumined, though knowable in Itself.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Without and within all beings, immovable and also movable; by reason of His subtlety imperceptible; at hand and far away is THAT.(16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Without and within all beings, immovable and also movable; by reason of His subtlety imperceptible; at hand and far away is THAT.(15)
+
+**बहिः** outside; **अंतः** inside; **च**and; **भूतानां** of beings **अचरं** immovable; **चरं** movable; **एव** even **च** and; **सूक्ष्मत्वात्** from subtlety; **तत्** that; **अविज्ञेयं** unknowable, **दूरस्थं=दूरे तिष्ठति इति** in
+
+(all) distance, stands, this; **च** and; **अंतिके**near; **च** and; **तत्** that.
 </details>

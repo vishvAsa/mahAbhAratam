@@ -35,9 +35,28 @@ title = "02 ज्ञानन् तेऽहम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I shall tell you without reserve about this knowledge (Jñāna) together with realization (Vijnāna), knowing which there remains nothing further to be known here.
+
+He praises the knowledge that is going to be taught: I shall, etc. I shall tell (you) without reserve, thoroughly, about this Jñāna, knowledge about Myself derivable from the Scriptures, together with Vijnāna, realization, knowing which there remains nothing further to be known here, to be known by one who is treading the path of well-being. That is to say, he becomes blessed by that alone.
 </details>
 
 <details><summary>Telang</summary>
 
 I will now tell you exhaustively about knowledge together with experience; that being known, there is nothing further left in this world to know.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I shall tell you in full, of knowledge, speculative and practical, knowing which, nothing more here remains to be known.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I will declare to thee this knowledge and wis-dom in its completeness, which, having known, there is nothing more here needeth to be known.(2)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+** I** will declare to thee this knowledge and wisdom in its completeness, which, having known, there isnothing more here needeth to be known.(2)
+
+**ज्ञानं** knowledge; **ते** of (to) thee; **अहं I**; **सविज्ञानम्=विज्ञानेन सह** with knowledge, together; **इदं** this; **वक्ष्यामि** will declare; **अशेषतः** without remainder; **यत्** which; **ज्ञात्वा** having known; **न** not; **इह** here; **भूयः** more; **अन्यत्** other; **ज्ञातव्यम्** (what ought) to be known; **अवशिष्यते** remains.
 </details>

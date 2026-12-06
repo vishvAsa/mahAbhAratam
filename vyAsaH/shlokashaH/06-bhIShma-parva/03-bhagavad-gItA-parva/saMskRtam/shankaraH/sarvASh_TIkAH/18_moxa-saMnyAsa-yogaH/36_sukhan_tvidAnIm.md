@@ -96,7 +96,13 @@ title = "36 सुखन् त्विदानीम्"
 
 <details><summary>Mahadeva Sastri</summary>
 
-And now hear from Me, O lord of the Bharatas, of the threefold pleasure, in which one delights by practice and surely comes to the end of painfootnote{The second half of this verse is construed by other commentators, such as Srîdhara and Madhusûdana, with the next verse. Though the bhâshya does not make it clear how it should be construed, I have, following Anandagiri, made the whole verse appear to be a description of the threefold pleasure—Tr.}.
+And now hear from Me, O lord of the Bharatas, of the threefold pleasure, in which one delights by practice and surely comes to the end of pain[^ms_18_36_v_1].
+
+[^ms_18_36_v_1]: The second half of this verse is construed by other commentators, such as Srîdhara and Madhusûdana, with the next verse. Though the bhâshya does not make it clear how it should be construed, I have, following Anandagiri, made the whole verse appear to be a description of the threefold pleasure—Tr.
+
+The threefold division of actions and of the several factors (kârakas) concerned in action, has been described. Here follows the threefold division of pleasure which is the effect of actions :
+
+Hear: Pay steady attention to. Practice: familiarity, frequency. The end: cessation or alleviation.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -112,4 +118,14 @@ And now hear from Me, O lord of the Bharatas, of the threefold pleasure, in whic
 यद् रमणतो दुःखस्यान्तम् अवसानं नितरां गच्छति मे मम वचनात् इदानीं तु त्रि-विधं सुखं शृणु ।  
 श्रुत्वा रजस्तमः-सुखं निराकृत्य शुद्ध-सत्त्व-सुखाभ्यासे मनः कुर्वित्यर्थः ।  
 तत्र सत्त्वसुखमाह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+व्याख्या—हे भरतर्षभ, इदानीं क्रियाकारकभेदश्रवणानन्तरं तु फलभेदश्रवणस्यावसरे प्राप्ते सति सुखं त्रिविधं त्रिप्रकारं मे मम वचनात् शृणु श्रोतुं समाधेहि । यत्र सुखाऽनुभवे अभ्यासात् परिचयाद् आवृत्तेः, रमते रतिं प्रतिपद्यते दुःखान्तं च दुःखस्य अन्तम् अवसानम्, उपशमं च निगच्छति निश्चयेन प्राप्नोति पुरुष इति शेषः । तत् त्रिविधं सुखं शृणु इति पूर्वेण अन्वयः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+प्रसंगात् सुखस्यापि त्रैविध्यं अर्धेन प्रतिजानीते । सुखमिति । हे भरतर्षभ ! भरतेषु भरतराजेषु ऋषभः श्रेष्ठः भरतर्षभः तत्संबुद्धौ हे भरतर्षभ ! त्वं इदानीं गुणभेदेन त्रिविधं त्रिप्रकारं सुखं मे मम वचनात् शृणु । एवं सुखत्रैविध्यं प्रतिज्ञाय सार्धेन सात्त्विकं सुखं दर्शयति । अभ्यासादिति । पुरुषः यत्र यस्मिन् सुखे अभ्यासात् अतिपरिचयात् रमते यथा शास्त्रेण अतिपरिचयेन तत् सुखं प्रतिपद्य प्राप्य विश्रांतिं आप्नोति तथा अध्यात्मशास्त्रपरिचयात् स्वात्मनि आनंदरूपे रमते न तु विषयेंद्रियसंयोगजन्ये विषयसुखे चेत्यपरं यस्मिन् सुखे रममाणः सन् दुःखांतं दुःखस्य त्रिविधतापस्य अंतः नाशः दुःखांतः तं दुःखांतं निगच्छति नितरां प्राप्नोति ।
 </details>

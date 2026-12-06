@@ -4103,8 +4103,196 @@ The next verse, '(Hear about)…what that field is,' etc., summarizing the purpo
 
 <details><summary>Mahadeva Sastri</summary>
 
-And what that Kshetra is, and of what nature, and what its changes; and whence is what; and who He is and what His powers; this hear thou briefly from Me.
+And do thou also know Me as Kshetrajna in all Kshetras, O Bhârata. The knowledge of Kshetra and Kshetrajna is deemed by Me as the knowledge
 
+Thus Kshetra and Kshetrajna have been described.—Is this all the knowledge that one has to acquire about them?—No. Listen :
+
+Do thou also know the Kshetrajna, described above, to be Myself, to be the Supreme Lord, not a being of the world (samsâra). The meaning is this :—The Kshetrajna who is in all Kshetras, and who is differentiated by the manifold upàdhis or Kshetras, from Brahmâ down to a clump of grass, is, you should understand, really devoid of all the various upádhis (conditions) and is inaccessible to any such word or thought as 'sat' or 'asat', existent or non-existent. As nothing else remains to be known apart from the true nature of Kshetra, Kshetrajna and the Ísvara, that knowledge by which the two objects of knowledge, Kshetra and Kshetrajna, are known is considered by Me—the Lord, Vishnu—to be the right knowledge.
+
+(Objection) :—If only one Being, namely, Îsvara, exists in all Kshetras, if there exists no being, no other enjoyer, distinct from Him, it would follow either that the Îsvara is a samsârin ; or that there is no samsâra because there is no samsárin, none else apart from the Ísvara. Neither conclusion is acceptable; for, then, it would follow that the scriptures which treat of bondage and liberation and their respective causes would have no purpose to serve. Moreover, the conclusion is opposed to all evidence, including sensuous perception (pratyaksha). In the first place, pleasure and pain and their causes, which together constitute the samsàra, are known to us by immediate perception. And from our perception of variety in the world may also be inferred the existence of samsàra arising from dharma and a-dharma. All this would be inexplicable if the Âtman and the Ísvara, the Self and the Lord, be identical.
+
+(Answer) :—No; for, that can be explained as due to a distinction between jnâna and ajnâna, between knowledge and ignorance. It has been said : "These, what is known as wisdom and what is known as unwisdom, are quite distinct and lead to different goals."—(Katha-Up. ii. 4.)
+
+And so also a distinction through effect between vidyà and avidyá, wisdom and unwisdom, as producing quite opposite results,—the right and the sweet,—is pointed out (in the same Upanishad and in the same context), wisdom leading to the right, while the sweet is the effect of unwisdom. Accordingly, Vyàsa says:
+
+‘Then there are these two paths, &c.’—(Moksha-dharma, 24-6.)
+
+‘There are only these two paths,’ &c.
+
+Here (in the Gítà) also two paths have been spoken of. Now, we learn from the sruti, smriti and reasoning, that unwisdom with its effect should be got rid of. As to the sruti, the following passages may be quoted:
+
+"If in this world a person knows (the Self), then the true end is gained; if a person in this world does not know (the Self), then there will be a great calamity."—(Kena-Upanishad, 2-5).
+
+‘He who knows Him (the Supreme Self) thus becomes immortal here; there is no other way to reach the Goal.’—(Purusha-sûkta.)
+
+‘The wise man is afraid of nothing’—(Taittiríya-Upanishad, 2-4).
+
+As regards the ignorant person:—
+
+‘But to him there is the fear (of samsâra).’--(Ibid. 2-7.)
+
+‘Those who live in the midst of avidyâ or ignorance ……go round and with an erring step, deluded as blind people led by the blind!’—(Katha-Upanishad. 2-5).
+
+‘He who knows Brahman is Brahman Itself.’—(Mundaka-Up. 3-2-9).
+
+“Whoever worships another Deity, thinking ‘He is another, another am I,’ he does not know; for, he is like a beast for the Gods.”—(Brihadàranyaka-Up. 1-4-10). As to him who knows the Self,
+
+‘He becomes all this.’—(Ibid. 1-4-10).
+
+“When men can roll up the sky like leather, then (only, not till then) can the end of sorrow be, without men knowing God” (Svetá. Up. 6-20).
+
+And passages from the smṛiti—the Bhagavad-Gîtá v. 15, 19, and xiii. 28,—may also be quoted. By reasoning (nyâya) also we come to the same conclusion. It is said:
+
+‘Men avoid by knowledge serpents, thorns and wells; by ignorance some fall into them; see how estimable is the effect of knowledge.’—(Mokshadharma, 201-16)
+
+Thus[^ms_13_3_1] we see that an ignorant man regards the physical body, etc., as the Self, is impelled by attachment and hatred and the like, performs righteous and unrighteous deeds (Dharma and A-dharma), and is born and dead, while those are liberated who, knowing the Self to be distinct from the body and the like, give up attachment and hatred, and no longer engage in righteous or unrighteous deeds to which those passions may lead. This nobody can deny by argument. Such[^ms_13_3_2] being the case, the Kshetrajña, who is the Ísvara Himself, appears to be a saṃsârin owing to a distinction in the upâdhis set up by avidyâ, in the same way that the Âtman or individual Self appears (by avidyâ) to be identical with the physical body, &c. It is a well-ascertained truth that that notion of identity of the individual Self with the not-Self,—with the physical body and the like,—which is common to all mortal creatures is caused by avidyá, just as a pillar (in darkness) is mistaken (through avidyâ) for a human being. But thereby no essential quality of the man is actually transferred to the pillar, nor is any essential quality of the pillar actually transferred to the man. Similarly, consciousness never actually pertains to the body; neither can it be that any attributes of the body—such as pleasure, pain and dulness—actually pertain to Consciousness, to the Self; for, like decay and death, such attributes are ascribed to the Self through avidyá.
+
+[^ms_13_3_1]: Here follows the nyàya or reasoning above referred to.—(A).
+[^ms_13_3_2]: Knowledge and ignorance being, as shewn above, distinct in kind and in
+
+(Objection):—No, the two cases are dissimilar. The pillar and the man are both objects of cognition (i.e., external to the Self) and are as such mistaken one for the other by the cogniser through avidyá, whereas you say that the body and the Self, which are respectively the cognised and the cogniser, are mistaken one for the other. Thus the illustration differs from what has to be illustrated. Wherefore[^ms_13_3_3] the attribute of the body, though an object of cognition, actually pertains to the Self, the cogniser.
+
+[^ms_13_3_3]: The identifying of the Self with the body being no mere illusion (bhrama).
+
+(Answer):—No; for, then the Self would also become unconscious, &c. If the attributes—such as pleasure, pain, delusion, desire, hatred—of the body, etc., i. e. of Kshetra (Matter) which is an object of cognition, could ever pertain to the Self, the cogniser, then it would be necessary to state a reason for the difference,—i. e., to explain why a few attributes only of Khetra (an object of cognition) which are ascribed to the Self by avidyâ actually pertain to the Self, while others such as decay and death do not. On the other hand, we are led to infer that those qualities of Kshetra do not actually pertain to the Self, because, like decay and death, they also are attributed to the Self by avidyâ; as also because they are objects shunned or sought for, and so on. Such being the case,—inasmuch as saṁsàra which consists in doing and enjoying, and which has its root in the cognized, is only attributed to the cognizer by avidyà,—the cogniser is not thereby affected, just as the âkâsa or ether is not affected by the attributes of dirtiness and concavity which are ascribed to it by children through ignorance.
+
+Thus, it cannot be imagined that the Kshetrajña, the Lord, though existing in all Kshetras, can ever so much as smell of the nature of a saṁsârin. Nowhere in our experience have we found anything improved or spoiled by a quality being falsely attributed through avidyâ.
+
+As to the contention that the illustration is not quite analogous, we reply that it is wrong to say so.—Why?—For, the intended point of agreement between the illustration and the thing illustrated consists in something being falsely attributed through ignorance. In this respect, both agree. But as to the contention that no false attribution of the qualities of the object to the subject is ever experienced, it has been shewn that even this contention fails in the case of decay and death.
+
+(Objection):—As possessed of avidyâ, Kshetrajña is a saṁsârin.
+
+(Answer):—No; for avidyâ is born of Tamas. As partaking of the nature of a veil, avidyâ—whether causing perception of what is quite the contrary of truth, or causing doubt, or causing nescience or non-perception of a truth—is a Tâmasic notion, i.e., a notion born of Tamas; for, on the dawn of the light of discrimination, it disappears; and (for instance) we find the same three modes of avidyâ—such as non-perception, &c.,—arising also from timira (an eye-disease causing dimness of sight), which is Tâmasic, as partaking of the nature of a veil.[^ms_13_3_4]
+
+[^ms_13_3_4]: That is to say, the three forms of avidyâ are due to a certain disorder, and are not therefore attributes of the Self—(A).
+
+(Objection):—Then avidyâ is an inherent property (dharma) of the cogniser.
+
+(Answer):—No; for, we see that it is the organ of sight that is affected with the disease of timira.
+
+(To explain):—You (the opponent) say: Avidyâ is an inherent property of the cogniser. As possessed of this avidyâ, Kshetrajña is a saṁsârin. It is therefore unjust to say that Kshetrajña is the Ísvara Himself and not a saṁsârin.
+
+We reply: It is not right to say so; for, we see that such diseases as lead to the perception of what is contrary to truth, and so on, pertain to the eye, to the organ. Neither the perception of what is contrary to truth, nor the cause thereof (viz., the disease of timira), pertains to the percipient; for, when timira is removed by the treatment of the eye, the percipient is no longer subject to such perception, which is therefore not a property of the percipient. Similarly, non-perception, false perception, and doubt, as well as their cause, properly pertain the instrument, to one or another sense-organ, but not to the Kshetrajña, the cogniser. Moreover, they are all objects of cognition and cannot therefore form the properties of the cogniser, any more than the light of a lamp. And because they are cognisable, it follows also that they can be cognised only through some organ which is distinct from the cogniser; and no philosopher admits that, in the state of liberation wherein all the sense-organs are absent, there is any such evil as avidyà. If they (false perception, &c.) were essential properties of the Self, of the Kshetrajña, as the heat is an essential property of fire, there could be no getting rid of them at any time; and it is impossible for the immutable and formless Self, all-pervading like the àkàsa, to unite or part with anything whatsoever. Wherefore we conclude that the Kshetrajña is ever identical with Îsvara. The Lord also says, "Being beginningless and without qualites."* (xiii. 31).
+
+(Objection):—Then, in the absence of samsâra and samsârins, the conclusion is inevitable that the sástra or scripture serves no purpose, and so on.
+
+(Answer):—No; for, it is admitted by all. The burden of explaining an objectionable point admitted into their systems by all those philosophers who argue the existence of Átman does not lie on only one of them.—In what way do all classes of philosophers admit into their systems this [^ms_13_3_5] objectionable point?—All philosophers who admit the existence of a Self agree that liberated Selfs are not conscious of saṃsâra or of the state of being bound to saṃsâra; still, it is not belived that their systems are open to the objection that the śâstra serves no purpose. So, according to our view, when the Kshetrajñas become one with the Lord, then let the sàstra serve no purpose. It has, however, a purpose to serve where there is avidyà. Just as, with the dualists (dvaitins) of all classes, the sâstra has a purpose to serve only in the state of bondage, but not in the state of liberation, so with us also.
+
+[^ms_13_3_5]: The Lord teaches here that the Self is devoid of attributes.—(A.)
+
+(Objection):—All dualistic philosophers (Dvaitins) hold that states of bondage and liberation are real conditions of the Self, real in the literal sense of the term. Since thus there really exist something to be avoided and something to be attained, as also the means thereto, the śástra has some purpose to serve. But in the case of the non-dualists (Advaitins), the dual world is unreal; and as the bondage of the Self is caused by avidyâ, it is also unreal. Thus the śástra would have no subject to treat of and would therefore serve no purpose.
+
+(Answer):—No; for, the Self cannot (really) exist in different states.—If bondage and liberation be states of the Self, they must be either simultaneous or successive. They cannot be simultaneous states of the Self as they are mutually opposed, just as motion and rest cannot be simultaneous states of one and the same thing. If successive, they are either caused or uncaused by another. If uncaused by another, there can be no liberation. If caused by another, they cannot be inherent in the Self and cannot therefore be real. And this is opposed to the hypothesis[^ms_13_3_6]. Moreover, if we would determine the order of their occurrence, the state of bondage should come first, without a beginning, but having an end; and this is opposed to all evidence. Similarly, it has to be admitted that the state of liberation has a beginning and has no end; which is alike opposed to all evidence. Nor is it possible to maintain the eternality of that which passes from one state to another.
+
+[^ms_13_3_6]: That the states of bondage and liberation are real conditions of the Self.
+
+Now, if, in order to avoid the objection of non-eternality, it be held that the states of bondage and liberation do not pertain to the Self, then even the dualists cannot avoid the objection that the śàstra has no purpose to serve. The dualists and the non-dualists being thus similarly situated, the burden of answering the objection does not lie on the non-dualists alone.
+
+In point of fact, the objection that the śâstra would have no purpose to serve cannot be brought against non-dualism; for, the śàstra is concerned with the ignorant who view things as they present themselves to their consciousness.—It is, indeed, the ignorant who identify themselves with the cause and the effect[^ms_13_3_7], with the not-Self. But not the wise; for, these latter do not identify themselves with the cause and the effect, since they know that the Self is distinct from the cause and the effect. Not even the dullest or the most insane person regards water and fire, or light and darkness, as identical; how much less a wise man. Wherefore, the injunctions and prohibitions of the sástra do not apply to him who knows the Self to be distinct from the cause and the effect. Of course, when a certain person has been commanded to do an action in the words "Do this, O Devadatta," no other person, such as Vishṇu-mitra, though standing near and hearing the word of command, thinks that he (Vishṇu-mitra) has been so ordered; he might, however, think so if he did not understand to whom the injunction has been addressed. So, too, in the case of the cause and the effect here.
+
+[^ms_13_3_7]: The cause is agency and the effect is enjoyment; or the cause is karma, adrishta, and the effect is the body to which karma has given rise.—(A.)
+
+(Objection):—Notwithstanding his knowledge that the Self is unconnected with the cause and the effect, it is quite possible for a wise man to regard himself—in reference to the connection (between the Self and the body, etc.,) once set up by avidyâ (prakṛiti)—as still bound by the injunctions of the sástra, thinking that he has been enjoined to adopt a certain course of action by which to attain a desirable end, and to avoid a certain other course of action which leads to an evil; just as a father and his sons [^ms_13_3_8] regard every one among themselves as bound by the injunctions and prohibitions addressed to every other, notwithstanding their knowledge that they are all persons distinct from each other.
+
+[^ms_13_3_8]: Vide Bṛiha. Up. 1-5-17.
+
+(Answer):--No; it is only prior to the knowledge of the Self unconnected with causes and effects that it is possible for one to identify the Self with them; for, it is only after having duly observed the injunctions and prohibitions of the sàstra—but not before[^ms_13_3_9]—that a person attains to the knowledge that the Self is quite unconnected with causes and effects. Hence the conclusion that the injunctions and prohibitions of the śāstra concern only the ignorant.
+
+[^ms_13_3_9]: Vide Vedánta-Sútras III. iv. 26-27.
+
+(Objection):—Neither those who know that the Self is independent of the body, etc., nor those who regard the mere body as the Self are, (according to non-dualists), concerned with the injunctions such as "He who desires svarga must sacrifice," "Let none eat kalanja"; thus, there being no person who would observe scriptural injunctions, the śástra would have no purpose to serve.
+
+(Answer):—Performance of enjoined acts and abstention from prohibited acts are possible in the case of those who know of the Self only through the Scriptures.—He who knows Brahman and has realised the identity of the Kshetrajña with the Lord does not certainly engage in the Vedic rites. Neither does the person who denies the existence of the Self and of the other world engage in such rites. But, he who derives his idea of the Self only from the scriptural injunctions,—i.e., who believes in the existence of the Self [^ms_13_3_10] because the teaching of the śāstra enjoining certain actions and prohibiting (certain others) would otherwise be inexplicable, but who does not directly know the Self in His essential nature,—cherishes a longing for the results of the Vedic rites and devoutly performs them: a fact which is evident to us all. Wherefore, it cannot be said that the śàstra would have no purpose to serve.
+
+[^ms_13_3_10]: Knowing nothing more than that the Self exists and survives the body; this conviction being formed on the basis of the teaching of the Karma-kānda.
+
+(Objection):—On seeing the wise not performing Vedic rites, their followers also may not perform them; and thus the sàstra would serve no purpose at all.
+
+(Answer):—No; for, very rare is the person who attains wisdom. It is, indeed, only one among many that attains wisdom, as we now see. Nor do the ignorant follow the wise men; for, attachment and other evil passions necessarily lead to action. We do see people engaging in the practice of Black Magic.[^ms_13_3_11] Lastly, action is natural to man, as has been said already, "It is nature that acts" (v. 14).
+
+[^ms_13_3_11]: ★ This fact shews that the ignorant do not always follow the wise men. In spite of protests of wise men, we find some ignorant men resorting to Sorcery or Black Magic.
+
+Therefore, saṁsâra is only based on avidyâ and exists only for the ignorant man who sees the world as it appears to him. Neither avidyâ nor its effect pertains to Kshetrajña pure and simple. Nor is illusory knowledge able to affect the Real Thing. The water of the mirage, for instance, can by no means render the saline soil miry with moisture. So, too, avidyà can do nothing to Kshetrajña. Wherefore it has been said, 'Do thou also know Me as Kshetrajña' (xiii. 2); and 'By unwisdom wisdom is covered' (v. 15).
+
+(Objection):—How is it that the learned (paṇḍits) also feel—"I am so and so[^ms_13_3_12]," "this[^ms_13_3_13] is mine,"—like the saṁsàrins?
+
+[^ms_13_3_12]: Referring to superior birth, etc.
+[^ms_13_3_13]: Referring to wife, children, etc.
+
+(Answer):—Listen. Their learning consists in regarding the body itself as their Self!§
+
+If, on the other hand, they really see the immutable Kshetrajña, they would desire neither pleasure nor action with the attachment 'let it be mine'; for, pleasure and action are but changes of state. [^ms_13_3_14] Thus, then, it is the ignorant man who, longing for results, engages in action. The wise man, on the contrary, who sees the immutable Self, cherishes no longing for results and does not therefore engage in action; and when, as a consequence, the activity of the aggregate—of the body and the senses—ceases, we say, only figuratively, that he abstains from action.
+
+[^ms_13_3_14]: That is to say, those who hold this belief are not paṇḍits in the proper sense of the term. We do admit the existence of such a belief; only we regard it as prâtibhâsika, as due to illusion, while, in point of absolute truth, the Self is unaffected by saṁsára.
+
+There is, again, another sort of learning professed by some other (class of pandits), which may be stated as follows:—The Lord Himself is Kshetrajna, and Kshetra is quite distinct from Kshetrajna who perceives it; but I am a samsàrin subject to pleasure and pain. To bring about the cessation of samsâra I should first acquire a discriminative knowledge of Kshetra and Kshetrajna, then attain a direct perception of the Kshetrajna, the Lord, by means of dhyána or meditation of the Lord, and then dwell in the true nature of the Lord.[^ms_13_3_15] He who is given to know thus and he who teaches thus[^†], neither of them is the Kshetrajna.
+
+[^ms_13_3_15]: The individual Ego is distinct from the Lord, and should strive to attain to the state of Isvara by means of the knowledge which can be brought about through dhyàna.—(A) [^†]: i.e., The pupil and the teacher—(A) [^‡]: In such passages as "That Thou art" "This Self is Brahman."—(Mändûkya—Up.)
+
+He who holds this view and hopes to make out that the sástra concerning bondage and liberation has a meaning is the meanest of the learned. He is the slayer of the Self. Ignorant in himself, he confounds others, devoid as he is of the traditional key (sampradâya) to the teaching of the sástras. Ignoring what is directly taught[^‡], he suggests what is not taught. Therefore, not being acquainted with the traditional interpretation, he is to be neglected as an ignorant man, though learned in all sàstras.
+
+Now as to the objections that the Îsvara would be a samsàrin if He be one with Kshetrajna, and that if Kshetrajnas be one with the Îsvara there can be no samsâra because there is no samsàrin: these objections have been met by saying that knowledge and ignorance are distinct in kind and in effects, as admitted by all.[^ms_13_3_16]—To explain: The Real Entity (viz., Îsvara) is not affected by the defect (samsára) attributed to Him through ignorance of that Real Entity. This has also been illustrated by the fact that the water of the mirage does not wet the saline soil. And the objection raised on the ground that in the absence of a samsàrin there can be no samsára has been answered by explaining that the samsára and the samsärin are creatures of avidyà.
+
+[^ms_13_3_16]: That is to say, by saying that the Lord and the soul are one in reality, while illusion makes Kṣhetrajna a samsârin—(A).
+
+(Objection):—The very fact that Kshetrajña is possessed of avidyâ makes Him a samsárin; and the effect thereof—happiness and misery and so on—is directly perceived.
+
+(Answer)—No; for, what is perceived is an attribute of Kshetra (matter); and Kshetrajna, the cogniser, cannot be vitiated by the blemish due to it. To explain: whatever blemish—not inhering in Kshetrajna—you ascribe to Him, it comes under the cognised, and therefore forms a property of Kshetra, and not a property of Kshetrajna. Nor is Kshetrajna affected by it, since such intimate association of the cogniser and the cognised is impossible. If there should be such an association, then that blemish could not be cognised. That is to say, if misery and nescience were properties of the Self, how could they be objects of immediate perception[^ms_13_3_17]? Or, how could they ever be regarded as the properties of the Self? [^ms_13_3_18] Since it has been determined that all that is knowable is Kshetra (xiii. 5-6) and that Kshetrajña is the knower and none else (xiii. 1), it is nothing but sheer ignorance which may lead one to contradict it by saying that nescience and misery and the like are the attributes and specific properties of Kshetrajña and that they are immediately perceived as such.
+
+[^ms_13_3_17]: If the Self could perceive His own properties, He could also perceive Himself; which is absurd, since one and the same thing cannot be both the agent and the object of an action.
+[^ms_13_3_18]: Whatever is perceived, as for instance form and colour, cannot be a property of the perceiver.
+
+[^ms_13_3_19] Now asks (the opponent):—Whose is this avidyâ? [To explain:—This avidyà which accounts for the mistaken notion is not an independent entity and should inhere in something else which has an independent existence. But it cannot inhere in Chit or Consciousness which is vidyâ by nature, and there is no independent entity outside Chit. Hence the question.—(A)]
+
+[^ms_13_3_19]: In the following discussion, the opponent tries to drive the Advaitin to the conclusion that the Kshetrajna is tainted with Avidyá and cannot therefore be identical with the Isvara, while the Advaitin avoids it by shewing that the Kshetrajna can really have no connection whatever with avidyâ which, cognised as it is by Him, is always distinct from him.
+
+(Reply):—By whomsoever it is seen.
+
+[To explain: Do you ask to know whether avidyá inheres as an attribute in something else which is an independent entity, or to know in particular what that entity is wherein it inheres? In the first case, there is no occasion for the question at all, for, if avidyâ be cognised, then, since it cannot exist by itself, it must be cognised as inhering in something else. If, on the other hand, avidyâ be not cognised, then how do you know that avidyâ exists at all?
+
+The opponent perhaps means to ask what that entity is wherein avidyâ inheres. Hence the question that follows.—(A)]
+
+(Opponent):—By whom is it seen?
+
+(Reply):—As regards this we say: There is no use asking the question, "By whom is avidyâ seen?" For, if avidyâ is perceived, you perceive also the one who has that avidyâ. When its possessor is perceived, it is not proper to ask, "Whose is it?" When the possessor of cows is seen, there is no occasion for the question "whose are the cows?"
+
+[To explain: Since avidyâ is an object of cognition, and since the Self wherein it inheres reveals Himself in one's own consciousness—there is no occasion for the question.—(A)].
+
+(Opponent):—The illustration is not analogous to the case in point. Since the cows and their possessor are objects of immediate perception, their relation is also an object of immediate perception; and so the question has no meaning. But not so are avidyâ and its possessor both objects of immediate perception. If they were, the question would have been meaningless.
+
+(Reply):—If you know to what particular entity, not immediately perceived, avidyâ is related, of what avail is it to you?
+
+[The meaning is:—Though the possessor of avidyâ is not immediately perceived, still, you know in what entity avidyā inheres. Where is then any occasion for your question?
+
+The opponent does not understand the real drift of the reply and proceeds as follows:—(A)]
+
+(Opponent):—Since avidyà is the cause of evil, it is a thing that should be got rid of. [So, I ask to know whose is avidyá.—(A)].
+
+(Reply):—He who has avidyá will get rid of it, [and it can be no other—(A).]
+
+(Opponent):—Why, it is I who have avidyâ, [and I should try and get rid of it—(A).].
+
+(Reply):— Then you know avidyâ and the Self, its possessor, [so that your question has no meaning—(A)].
+
+(Opponent):—I know, but not by immediate perception. [Hence my question—(A)].
+
+(Reply):—Then you know the Self by inference.[^ms_13_3_20] How can you perceive the relation between the Self and avidyá? It is not indeed possible for you to perceive your Self as related to avidyá, at the same moment (that your Self cognises avidyâ); for, the cogniser (the Self) acts at the moment as the percipient of avidyâ.[^ms_13_3_21] Neither can there be a (separate) cogniser of the relation between the cogniser (the Self) and avidyà, nor a separate cognition of that (relation); for then you would commit the fallacy of infinite regress (anavasthâ).—If the relation between the cogniser (the Self) and the cognised could be cognised, another cogniser should be supposed to exist; then another cogniser of that cogniser; then another of that again; and so on; and thus the series would necessarily be endless. If, on the other hand, avidyâ—or, for that matter, anything else—is the cognised, then it is ever the cognised only. So also the cogniser is ever the cogniser; he can never become the cognised. Such being the case,[^ms_13_3_22] Kshetrajna, the cogniser, is not at all tainted by nescience, misery and the like.
+
+[^ms_13_3_20]: The inference meant here may be stated as follows:—I must be the possessor of avidyá, because I feel the effects of avidyâ such as misery. If I have no avidyâ, I should not feel its effects; for, those who have no avidyà, as for instance the liberated souls, do not feel the effects of avidyà—(A).
+[^ms_13_3_21]: The Self cannot be both the perceiver and the perceived at the same time.—(A).
+[^ms_13_3_22]: Because the Self cannot be cognised by anything beyond, there is no proof whatever that avidyâ inheres in the Self. And the Self reveals himself in every phase of consciousness.—(A),
+
+(Objection):—There is in the Self this blemish, viz., that He is the cogniser of Kshetra or matter which is full of blemishes.
+
+(Answer):—No; for, it is only by a figure of speech that the Self, the immutable Consciousness, is spoken of as the cogniser, just as, in virtue of its heat, fire is said, by a figure, to do the act of heating. We have shewn how here, in ii. 19, iii. 27, and v. 15 and other places, the Lord has taught that the Self has in Himself no concern with action or with its accessories or with its results, that they are imputed to the Self by avidyâ, and that they are therefore said to belong to the Self only by a figure of speech. And we shall also explain how the same truth is taught in the sequel.
+
+(Objection):—Well! if the Self has in Himself no concern with action or with its accessories or with its results, and if they are ascribed (to the Self) by avidyâ, then it would follow that the rituals (karmas) are intended only for the ignorant, not for the wise.[^ms_13_3_23]
+
+[^ms_13_3_23]: And this is opposed to the śāstra which often says that one should perform the sacrificial rituals with knowledge.—(A).
+
+(Answer):—Yes,[^ms_13_3_24] it does follow, as we shall explain when commenting on xviii. 11. And in the section (xviii. 50, et seq.) where the teaching of the whole śāstra is summed up, we shall dwell more particularly on this point. No need here to expatiate further on the subject; so we conclude for the present.
+
+[^ms_13_3_24]: The Śāstra demands from the ritualist the knowledge of the existence of a Self beyond the body, not also the knowledge that that Self is free from all attributes, such as hunger.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -4203,4 +4391,38 @@ And what that Kshetra is, and of what nature, and what its changes; and whence i
 तज्-ज्ञानम् एव सम्यग्-ज्ञानम् इति मे मम विष्णोर् मतम् अभिप्रायः ।  
 श्लोक-द्वयम् एवं व्याख्याय प्रथम-श्लोक-पूर्वाधोक्त-क्षेत्र-स्वरूपं प्रपञ्चयितुं प्रतिजानीते—
 
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+ऽचापीति निपातौ भिन्नक्रमौ जीवस्य अक्षरतत्त्वज्ञानस्य देहादन्यत्वज्ञानेन समुच्चयस्य लाभाय - ऽन क्षेत्रज्ञं सांख्यवद् देहाद् दृश्याद् अन्यमेव केवलं विद्धि किन्तु क्षेत्रज्ञं मां चापि विद्धिऽ इति संबध्येतेऽ इत्यानन्दगिरिः । तन्त्रेण यथाश्रुतक्रमौ अपि व्याख्येयौ ऽक्षेत्रज्ञं चापि मां विद्धि चापीतिनिपाताभ्यां पूर्वश्लोकोक्तस्य क्षेत्रस्य अनुकर्षणात् न केवलं क्षेत्रमेव मां विद्धि क्षेत्रस्य मयि कल्पितत्वेन वस्तुतस्तद्रूपेण ममैव सत्त्वात्, किन्तु क्षेत्रज्ञं चापि मां विद्धीऽ त्येवम् इति वयम् । एतेन श्लोकपूर्वार्द्धेन प्रत्यगात्मपरमात्मनोरभेदः पारमार्थिकः प्रोक्तः । तज्ज्ञानं विशिनष्टि-क्षेत्रेति । क्षेत्रक्षेत्रज्ञयोर्दृश्यदर्शंकयोः परस्परविवेकज्ञानाय ज्ञेयभूतयोः र्यद् ज्ञानम्, येन ज्ञानेन क्षेत्रक्षेत्रज्ञौ विषयी क्रियेते। अर्थात् क्षेत्रक्षेत्रज्ञविषयकं ज्ञानम् यत् तद् ऽज्ञानमिऽति, सम्यग्ज्ञानमिति, मतम् अभिप्रायो, ममेश्वरस्य विष्णोः, अस्तीतिशेषः। ऽननु भेदविषयत्वाद् न तज्ज्ञानं सम्यग्ज्ञानमिति युक्तम् इति चेन्नऽ तस्य विवेकज्ञानस्य महावाक्यार्थज्ञानद्वारा मोक्षौपयिकत्वेन सम्यक्त्वसिद्धेरिति भावः।ऽ इत्यानन्दगिरिः। ऽयस्मात् क्षेत्रक्षेत्रज्ञेश्वरयाथात्म्यव्यतिरेकेण न ज्ञानगोचरम् अन्यद् अवशिष्टमस्ति तस्मात् क्षेत्रक्षेत्रज्ञेश्वरज्ञानं सम्यग्ज्ञानमिति मतम् अभिप्रायो ममेश्वरस्य विष्णोःऽ इति हि अत्र भाष्यार्थः। ननु सर्वक्षेत्रेषु एक एव ईश्वररो नान्यस्तद्व्यतिरिक्तो भोक्ता विद्यते चेत् तत ईश्वरस्य संसारित्वं प्राप्तम्, ईश्वरव्यतिरेकेण संसारिणोऽन्यस्याऽभावात्, संसाराऽभावप्रसङ्गो वा ?
+
+तच्चोभयम् अनिष्टम् बन्धमोक्षतद्धेतुशास्त्राऽऽनर्थक्यप्रसङ्गात् प्रत्यक्षादिप्रमाणविरोधाच्च। प्रत्यक्षेण तावत् सुखदुःखतद्धेतुलक्षणःसंसार उपलभ्यते। जगद्वैचित्र्योपलब्धेश्च धर्माऽधर्मनिमित्तः संसारोऽनुमीयते। सर्वमेतद् अनुपपन्नम् आत्मेश्वरैकत्वे। इति चेद् न, आत्मेश्वरैक्येऽपि एकस्यैव अविद्यातः संसारित्वम् विद्यातश्च असंसारित्वम् इति व्यवस्थाया उपपत्तेः। ज्ञानाऽज्ञानयोरन्यत्वात्। ऽदूरमेते विपरीते विषूची अविद्या या च विद्येति ज्ञाताऽ (कठो० १। ४) ऽश्रेयश्च प्रेयश्च मनुष्यमेतस्तौ संपरीत्य विविनक्ति धीरः। श्रेयो हि धीरोऽभिप्रेयसो वृणीते प्रेयो मन्दो योगक्षेमाद् वृणीते।ऽ (कठो० १। २) इति श्रुतिभ्यां हि स्वरूपतः फलतश्च परस्परविलक्षणत्वेन विद्याऽविद्ये निर्दिष्टे। ताभ्यां संसारित्वाऽसंसारित्वव्यवस्थाया उपपत्तिः। इह च द्वे निष्ठे उक्ते ज्ञाननिष्ठा कर्मनिष्ठा चेति। ऽसा = तु अविद्या सह कार्येण विद्यया हातव्याऽ इति श्रुतिस्मृतिन्यायेभ्योऽवगम्यते। श्रुतयस्तावद्-ऽइह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिःऽ (केनो० २।५) ऽतमेवं विद्वान् अमृत इह भवतिऽ ऽनान्यः पन्था विद्यतेऽयनायऽ (तै० २।४) ऽब्रह्म वेद ब्रह्मै व भवतिऽ (मु०३। ९) इति। अविदुषस्तु ऽअथ तस्य भयं भवतिऽ (तै० २।७) ऽअविद्यायामन्तरे वर्तमानाः (कठो० १। ५) ऽअन्योऽसावन्योहमस्मीति न स वेद यथा पशुरेवं स देवानाम्ऽ आत्मविदस्यः-ऽस इदं सर्वं भवतिऽ (बृह० १। ४।१०) यदा चर्मवद्ऽ (श्वे० ६।२०)ऽ इत्याद्याः सहस्रशः।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+क्षेत्रज्ञं मां विद्धीति प्रथममन्वयः । ननु क्षेत्रज्ञाः प्रतिक्षेत्रं भेदेनानुभूयन्ते, देवदत्तो यज्ञदत्तादिर्न इति प्रतीतेः; तत्कथं भिन्नैः सह परमात्मनः स्वत एकस्याभेद इत्याशङ्क्य, क्षेत्रभेदविषयोऽयं प्रत्ययो न क्षेत्रज्ञभेदविषय इत्याह— सर्वक्षेत्रेष्विति । देवदत्तयज्ञदत्तादिरूपेषु सर्वेष्वपि क्षेत्रेषु च स्थितो य एकः क्षेत्रज्ञः, तं मामेव जानीहीत्यर्थः । अनेन ऽन त्वेवाहं जातु नासं न त्वं नेमे जनाधिपाःऽ ऽबहवो ज्ञानतपसा पूता मद्भावमागताःऽ इत्यादिषु यत्र यत्र बहुवचनं तत्सर्वं क्षेत्रबहुत्वनिबन्धनमेव, न तु क्षेत्रज्ञबहुत्वनिबन्धनमिति प्रदर्शितम् । पारमार्थिकजीवभेदवादश्च पूर्वाचार्यग्रन्थेष्वस्माभिश्च वज्रपञ्जरे विस्तरेण निरस्तस्तत्रैवावगन्तव्यः । क्षेत्रज्ञोऽहमित्यनुक्त्वा क्षेत्रज्ञं मां विद्धीति वदन्नुपदेशोऽयमिति दर्शयति । तेन च भक्तिविश्वासाभ्यामवगन्तव्योऽयमर्थ इति सूचितम् । भारतेत्यनेन च— भा ज्ञानम्, तत्र रत आसक्त इत्यर्थः । तेन ज्ञानोपदेशार्थिनस्तव सर्ववेदान्तसिद्धान्तभूतसंपूर्णगीताशास्त्रतात्पर्यविषयीभूततत्त्वज्ञानोपदेशः सोऽयं मया कृत इति दर्शितम् । एतदेवोत्तरार्धेन स्पष्टयति— क्षेत्रेति । ऽअशोच्यानन्वशोचस्त्वम् इति शास्त्रोपक्रमे ऽनानुशोचन्ति पण्डिताःऽ इति यत्पाण्डित्यशब्देनोपक्रान्तम्, यच्चोपसंहारे ऽइति ते ज्ञानमाख्यातम्ऽ इत्युपसंहरिष्यते, तज्ज्ञानमिदमेव क्षेत्रक्षेत्रज्ञयोर्ज्ञानम्; क्षेत्रं नाम शरीरम्, तदभिमानी क्षेत्रज्ञः, स चाहमेवेत्युपदिष्टं यज्ज्ञानं तदेव गीताशास्त्रप्रतिपाद्यं तत्त्वज्ञानमिति मम गीताचार्यस्य भगवतो वासुदेवस्य मतमित्यर्थः । यत्त्वत्र माध्वव्याख्यानम्— ऽक्षेत्रज्ञं सर्वज्ञं मां सर्वक्षेत्रेष्वपि विद्धिऽ इति, यच्च रामानुजव्याख्यानम्— ऽयस्यात्मा शरीरम्ऽ इति श्रुत्वा क्षेत्रज्ञस्य परमेश्वरशरीरत्वोक्तेः शरीरशरीरिभावनिबन्धनमेवेदं सामानाधिकरण्यम्, न तु जीवब्रह्मैक्यनिबन्धनम्ऽ इति, तत्राद्यव्याख्याने क्षेत्रज्ञशब्दस्य सर्वज्ञवाचकत्वाभावादशब्दार्थव्याख्यानम् । न च ऽमहाभूतान्यहंकारःऽ इत्यारभ्य ऽएतत्क्षेत्रं समासेन सविकारमुदाहृतम्ऽ इत्यन्तेन वाक्यशेषेण पृथिव्यादिकं सर्वं क्षेत्रमित्युक्तत्वात्क्षेत्रज्ञशब्दः सर्वज्ञत्वार्थक इति वाच्यम्; अचेतनानामेव तत्र परिगणितत्वेन ततः क्षेत्रशब्दस्य चेतनाचेतनात्मकनिखिलजगद्वाचित्वासिद्धेः, तस्मिन्द्वावपि ऽविष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्ऽ इत्यादिना पूर्वमेव भगवतः सर्वव्यापकत्वस्य बहुशो निरूपितत्वेन ऽसर्वक्षेत्रेष्वपि मां विद्धिऽ इति पुनस्तन्निरूपणवैयर्थ्याच्च, ऽइति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तं समासतःऽ । मद्भक्त एतद्विज्ञाय मद्भावायोपपद्यतेऽ इत्युपसंहारे ऽमद्भावायऽ इति जीवब्रह्मैक्यस्यैव निगमनेन उपक्रमेऽपि ऽक्षेत्रज्ञं मां विद्धिऽ इति तस्यैव प्रतिपाद्यत्वावसायाच्च, क्षेत्रज्ञशब्दस्य ऽयोऽयं शरीर उपद्रष्टा स क्षेत्रज्ञःऽ ऽप्रधानक्षेत्रज्ञपतिगुणेशःऽ ऽप्रकृतेश्च विकाराणां द्रष्टारमगुणान्वितम्। क्षेत्रज्ञमाहुर्जीवं तु कर्तारं गुणसंवृतम्ऽ ऽक्षेत्रज्ञ आत्मा पुरुषःऽ आदिश्रुतिस्मृतिप्रयोगदर्शनेन जीवे रूढत्वाच्च। तस्मान्न माध्वव्याख्यानं युक्तम्। नापि रामानुजव्याख्यानम्, शरीरशरीरिभावनिबन्धनसामानाधिकरण्यस्य प्रागेव निरस्तत्वात्। अतो भगवत्पादीय एव श्लोकार्थः। जीवब्रह्मैक्यसाधकबाधकविचारस्तु भाष्ये प्रपञ्चितोऽस्माभिर्विस्तरभयान्न लिख्यते ।  
+एवं श्लोकद्वयेन संक्षेपेणोपदिष्टमर्थं विवरीतुमारभ्यते—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+क्षेत्रज्ञं मां परमात्मानं विद्धि जानीहि । यथा घटाकाशे जलाकाशरूपेण महाकाशमेव वर्तमानं तथा सर्वशरीरेषु प्रत्यगाभासरूपेण मामेव क्षेत्रज्ञं जानीहि । उक्तमेव अनवद्यं निर्दोषं स्वाभिप्रायेण द्रढयति । क्षेत्रक्षेत्रज्ञयोः क्षेत्रं जडं विकारि च क्षेत्रज्ञः सत्यज्ञानानंतरूपः परमात्मा सदैकरूपः क्षेत्रक्षेत्रज्ञौ तयोः क्षेत्रक्षेत्रज्ञयोः यत् प्रसिद्धं ज्ञानं विवेकः अस्ति तत् प्रसिद्धं ज्ञानं मम मतं मान्यम् । अन्यत् वृथा पांडित्यं बंधहेतुत्वादित्यर्थः ।  
+तत्र क्षेत्रस्वरूपं वदन् ऽसमासेन शृणुऽ इति यदुक्तं तत्तावत् कैः विस्तरेण उक्तं तस्य अयं विस्तारः इत्यपेक्षायामाह । ऋषिभिरिति । ऋषिभिः वसिष्ठादिकऋषिभिः योगशास्त्रेषु तत्साधनांगत्वेन बहुधा बहुप्रकारेण विस्तरेण गीतं उक्तम् । तथा विविधैः कर्मोपास-
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+२ ॥ यदित्यस्यार्थः कार्यमिति
+
+तेषुतेष्वविद्योपाधिषु भिन्नेषु भिन्नानि प्रतिबिम्बानि जीवपदाभिधेयानि बिम्बं त्वेकमेवेश्वरपदाभिधेयमित्युच्यते । ताश्च ब्रह्मांश्रिता ब्रह्मविषयिण्यो जगदुपादानभूताः संभूयैव जगदाकारेण परिणमन्ते । तत्त्वज्ञानेनैकस्या नाशेऽपि पुनद्र्गगेवावस्थितानां परिणामः खण्डपटस्थलवदिति कस्यचिदुपगमः । तत्तज्जीवोपाध्यविद्याना प्रत्येकम्येव जगत्परिणामः संवादश्चैकस्मिन्रिवषये युगपदेकरूपजादानकानेकपुरुषीयसर्पविभ्रमस्थलवदित्यपरस्येति । अन्तःकरणोपाधिषु प्रतिबिम्बभूतास्तैरुपाधिभिरवच्छिन्ना वा जीवास्तदाश्रिताः ब्रह्मविषयिण्यो जगदाकारेण विवर्तमानब्रह्मसहकारिमात्ररूपाः तत्तज्जीवसंसारोभयकल्पनानिमित्तभूतास्तत्तज्जीवतत्त्वज्ञाननिवर्त्या अनिर्वाच्या वाचस्पतिमिश्रैरभ्युपेयन्ते । मतमेतत्प्रागेव परिष्कृतमिति । यद्यपि नीरूपेऽज्ञान उपाधौ नीरूपस्यापि ब्रह्मणोऽविद्यानिरूपणप्रस्तावेऽस्ति प्रतिबिम्बसंभवो दर्शितः एवं प्रतिबिम्बस्थले बिम्बाद्भेदस्यान्यदेशस्थत्वस्याभिमुखत्वादेश्च कल्पनेन कल्पिततादृशधर्मविशिष्टबिम्बस्यैव प्रतिबिम्बपदार्थत्वं धर्मिकल्पनातो धर्मकल्पनाया लघुत्वात् धर्मिकल्पने धर्मकल्पनाया अप्यावश्यकत्वात् । शुक्तिरजतादिस्थले रजतरूपधर्मिकल्पना हि रजतं साक्षात्करोमीतिप्रत्ययान्यथानुपपत्त्योरीकृता दर्पणे मुखं साक्षात्करोमीति हि प्रतिबिम्बस्थलीया प्रतीतिर्बिम्बभूतमुखविषयकत्याप्युपपद्यते ।
+
+स्वच्छद्रव्यप्रतिहतनयनरश्मेर्मुखेन संयोगाद्दोषाच्च मुखे दर्पणस्थत्वाभिमुखत्वादिभानमिति तन्मात्रं तत्र कल्पितमिति दृष्टानुसारिणी हि कल्पना भवतीति प्रतिबिम्बजीवस्थलेऽप्यविद्यास्थल बिम्बभेदादीनामेव कल्पनमिति प्रतिबिम्बम्युपाध्यपगमे सर्वथा मोक्षदशायां न वर्तेत इत्याभावात्कल्पितधर्ममात्रस्यैवापगमाद्वर्धिमन्तः परमार्थसतो जीवनानन्यस्य विद्यमानत्वान्मोक्षानन्वयप्रसङ्गोऽपि न संसारिणो जीवस्य, तथापि नीरूपोपाधौ नीरूपस्यात्यर्थमव्यवहितस्य प्रतिबिम्बे मनस्तोषमलभमाना बिम्बस्योपाध्यन्तर्गतत्वाददर्शनेन बिम्बभूतस्येश्वरस्याण्डाद्वहिरवस्थित्यापत्त्यान्तर्यामिब्राह्मणाद्यसञ्भावं चाकलयन्तः प्रतिबिम्बार्थमप्युपाधेरावश्यकत्वेन तद्विशिष्टवेषेण विशेषणभेदौपाधिकजीवभेदानां व्यवहारनिर्वाहकाणां कल्पने लाघवं च पश्यन्तः तत्तदन्तःकरणावच्छिन्नचैतन्यानां जीवभावमुररीकुर्वन्त्यविद्यावच्छिन्नस्येश्वरत्वं च मूलाविद्यात्वेका तच्छक्यस्तूलाविद्या वा नाना नानैव मूलाविद्या ब्रह्मांश्रिता ब्रह्मविषयिण्यो जीवाश्रिता ब्रह्मविषयिण्यो वाऽस्मिन्नपि पक्षे मतभेदेन द्रष्टव्याः । नवावच्छेदपक्षे यस्यान्तःकरणावच्छिन्नस्य कर्तृत्वं तदन्यस्यैवान्तःकरणावच्छिन्नप्रदेशस्य भोक्तृत्वमिति कृतहान्यकृताभ्यागमप्रसङ्ग इति वाच्यम् । यदेव ह्यन्तःकरणं कर्तृत्वावच्छेदकं तदेव भोक्तृत्वस्याप्यवच्छेद्यमन्येकमेव तस्य कर्तृत्वाश्रययत्तादात्म्याभिमानात्कर्तृत्वं तत्फलसुखाद्याश्रयतत्तादात्म्यादेव भोक्तृत्वमपीति न कृतहान्यकृताभ्यागमप्रसङ्गः ।
+
+प्रदेशभेदस्याकिंचित्करत्वान्निरवयवस्य वास्तविकप्रदेशाभावेनावच्छेदककृतप्रदेशभेदस्यैव वाच्यतया तस्यैक्ये प्रदेशभेदस्याप्यभावाच्चेति । प्रमाणं चात्र ऽघटसंवृतमाकाशं नीयमाने यथा घटे । घटो नीयेत नाकाशं तथा जीवो नभोपमऽ इति श्रुतिरेषो नानाव्यपदेशादिति सूत्रं च । अस्मिन्पक्षे यथा ऽस्वयंज्योतिरात्माऽ इति श्रुतिरपि प्रतिबिम्बपक्षस्याञ्जस्येनोपपादयितुमशक्यत्वे सति यथा विवस्वानापोऽनुगच्छति तन्त्र प्रतिबिम्बितस्तदनुकारी भवति तच्चलने चलतीव तद्वृद्धौ वर्धत इवेत्यादि । तथैवोपाधिना देवोयमात्माभेदरूपोऽनेकरूपः क्रियते उपाधौ सुखिनि सुखीव दुःखिनि दुःखीयोपाधिना क्रियत इत्यर्थकतया नेतव्या । स्पष्टं चैतदम्बुवदग्रहणात् तथात्वमित्यधिकरणभाष्य इति । यत्त्वविद्योपाधिकजीवपक्षे व्यापकस्य तस्य कायव्यूहाधिष्ठानं संभवति योगबलसृष्टानेकशरीरस्थलादन्तःकरणोपाधिकजीवपक्षेऽव्यापकस्य तस्य शरीरान्तरेऽवस्थानासंभवात्तदसंबद्धस्य तच्चेष्टाद्यजनकलात्तच्छरीरविषयसंबन्धजनितसुखदुःखादिसंवेदनस्याप्यसंभवाच्च कायव्यूहाधिष्ठानं योगिनः संभवतीति । तन्न । एकाविद्यैकजीववादपक्षे योगिनः कायव्यूहाधिष्ठानं नायोगिन इति हि विभागस्तत्तच्छरीराधिष्ठितान्तःकरणरूपामिव्यक्तिनियामकभेदभिन्नप्रदेशेऽन्तःकरणस्य योगयुक्तत्वे योगित्वमन्यथा त्वयोगित्वमिति विभागाभ्युपगमेन निर्वाद्यस्तथासति योगिनः शरीरान्तरासंबन्धस्तुल्यो ह्ययोगिनः संबन्धसंभवेऽपि योगिनः किमायातं तदधिष्ठायकलेऽविद्याभेदेन जीवभेदपक्षेऽपि व्यापकस्यैव तत्तज्जीवस्य ।
+
+योगिलायोगित्वयोः स्वतःसंभवेऽपि योगिसृष्टशरीरेषु तत्संबन्धसंभवेऽपि च जीवन्तरशरीरे जीवन्तरस्य व्यापकस्य शीतोष्णाद्यनुपलब्धिसिद्धये सत्यपीन्द्रियविषयसंबन्धे कदाचित्तदज्ञानादिसिद्धये च ज्ञानसुखादिनियामकस्य प्रतिशरीरमन्तःकरणभेदस्य तत्तघटसमानसत्ताकभेदस्यैव तथात्वेन सिद्धसाधनात् । ब्रह्मतादात्म्यस्य तथात्वे ब्रह्मसमानसत्ताकभेदस्य तथात्वेनाप्रसिद्धसमर्गता । नहि संसर्गघटकतया शशशृङ्गमपि सिद्ध्यति । नच स्वप्रतियोगिवृत्तित्वस्वानुयोगिवृत्तित्वोभयसंबन्धेन भेदविशिष्टान्यधर्मत्वमेवानुगतं तादात्म्यमिति वाच्यम् । स्वस्यापि रूपान्तरेण खभिन्नत्वान्नीलो घटः सन् घट इत्यादिसामानाधिकरण्यप्रत्ययात्तत्र भेदसमानाधिकरणामेदस्य विषयतया उपपादनात् धर्ममात्रस्य भेदविशिष्टत्वेन तादृशधर्माप्रसिद्धेः साधारणेडपि धर्मे काल्पनिकभेदविशिष्टान्यत्वसत्त्वेन सिद्धसाधनतादवस्थ्यात् तत्रापि पारमार्थिकत्वोपादाने पुनरप्यप्रसिद्धतादवस्थ्यादिति । एतेन स्वज्ञानाबाध्यत्वस्य स्वज्ञानाकार्यत्वस्य यावत्स्वरूपमनुवर्तमानलस्य च विशेषणत्वमप्यपास्तम् । स्वलाननुगमेन दोषस्य तावदवस्थ्यात् । ब्रह्मपक्षकानुमानेषु शुद्धस्य पक्षत्वे सर्वसाधनानां तत्रासत्त्वेन स्वरूपासिद्धिरुपहितस्य पक्षत्वे सिद्धसाधनम् । अथ जीवब्रह्मणोरभेदः स्याज्जीवबह्मणोऽपि दुःखाद्यनुसंधातृत्वं दुःखलादिकं च स्यात् जीवानां परस्परमभेदः स्यात् एकस्य दुःखादिमत्त्वे दुःखाद्यनुसंधातृत्वे च सर्व दुःखादिमत्तदनुसंधातृ च स्यात् । एकस्मिन्मुक्ते सर्व मुक्तं स्यात् ।
+
+बद्धे चैकस्मिन् सर्व बद्धं स्यादित्यादिकं भेदग्राहकानुमानेऽनुकूलतर्कजातमप्यविद्याकल्पितैरन्तःकरणाद्युपाधिभिः कृतकल्पनैराविद्यकभेदैः सर्वोपपत्तेः सत्येव जीवब्रह्मणोर्जीवानां च पारमार्थिके ह्यमेदे परीहारदाभासतामुपगतं नानुमानं प्रबलीकरोति । अथ नचोपाधिरसंबद्ध उपहितभेदप्रयोजक इत्युपाधिस्तत्र संबद्घो वाच्यः । स च शुद्धे वर्तत उपहिते वा शुद्धे चेत्तस्य भेदकत्वानुपपत्तिरुपहिते चेत्तेनैवोपाधिनोपहितेऽन्येन वा तेन चेदात्माश्रयोऽन्येन चेदन्योन्याश्रयादिरिति चेन्न । उपहितपक्षे ह्यदोषात् । तेनोपहितेऽपि वृत्तावात्माश्रयविरहात् विशेषणवदुपाधेस्तत्स्वरूपाघटकत्वात् । ननु शुद्ध उपाधिरंशतो वर्तते कार्त्स्न्येन वा । नाद्यो निरवयवस्यांशाभावात् । न द्वितीय एकैकेनैवोपाधिना कृत्स्नस्यावृष्टव्यतया तेनतेनोपाधिना भेदासम्भव इति चेन्न । वस्तुतोऽशाभावेऽप्यविद्याकल्पितेन तेन तेनोपाधिना कृतकल्पनेन भेदेन कल्पितांशोपपत्तेराविद्यकभेदतन्निबन्धनव्यवहारवैलक्षण्याद्युपगन्तॄणामस्माकमनुपपत्तेर्भूषणत्वादाविद्यकव्यवव्यवस्थापकत्वादिति ।
 </details>

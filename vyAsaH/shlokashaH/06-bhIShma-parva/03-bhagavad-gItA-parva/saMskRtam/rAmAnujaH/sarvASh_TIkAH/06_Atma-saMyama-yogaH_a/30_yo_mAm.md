@@ -135,7 +135,17 @@ Sri Krsna describes a still more mature steps (of Yoga):
 
 <details><summary>Govindacharya</summary>
 
-'Whoso perceiveth Me everywhere, and perceiveth all in Me, to him I am never lost, nor to Me is he lost.'footnote{Cp. IV-35.—(Nehābhikrama &c.,) 'lost' means 'lost sight of', for says Amarakōṣa: vināśas-syād-adarśanam.'}
+'Whoso perceiveth Me everywhere, and perceiveth all in Me, to him I am never lost, nor to Me is he lost.'[^gov_v_6_30_1]
+
+[^gov_v_6_30_1]: Cp. IV-35.—(Nehābhikrama &c.,) 'lost' means 'lost sight of', for says Amarakōṣa: vināśas-syād-adarśanam.'
+
+Even more advanced (in yoga) is he who approaches nearer to My nature, in the manner declared in the Śruti:—'Stainless, he attains to supreme equality (or sameness).'[^gov_6_30_1] Whoso thus realizes that ātma-nature, when viewed in its essence, in its state of purity or exemption from all good and evil, is equal, or comparable, to Me; whoso, so seeing, realizes again that I am in all ātma-principle, and realizes that all ātma-principle is in Me, that is to say, realizes that when the nature of ātma is known in one instance (as described) it is known in other cases; to him, who so realizes his own ātma-nature, I do not veil Myself, for My nature is the same as his. On My part, I take him who sees the equality of his own nature with Me as My Ownself; I look upon him to be equal to Myself, and ever reveal Myself to his vision.[^gov_6_30_2]
+
+[^gov_6_30_1]: 'Nirañjanaḥ paramam sāmyam-upaiti.' Muṇḍ: Upᵒ. iii-1-3.
+
+[^gov_6_30_2]: Equivalent to: 'I seek him who seeks Me.'
+
+The still more mature stage of meditation is (now) described:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -344,4 +354,13 @@ Page 45 of 78
 [[P46]] मम अपि मां पश्यतः, मत्साम्यात् स्वात्मानं मत्समम् अवलोकयन् स न अदर्शनम् उपयाति – The Lord who has the  
 
 quality of perceiving everything directly also perceives the similarity in the essential nature and so a meditator who is seeing the similarity with paramatman will not be unseen by Paramatman as well.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A Yogi will see the Supreme Lord Sri-Krishna in every being and every being in Bhagavaan Sri-Krishna. The Supreme Lord Sri-Krishna is never lost to such a Yogi and that kind of Yogi is never lost to Bhagavaan Sri-Krishna also (on reciprocity).
+
+(The Yogi and Bhagavaan Sri-Krishna will always see each other. Mundaka Upanishat 3-1-3 declares that the Yogi attains the highest degree of equality with the Supreme Lord Sriman-Narayana, after purging out all his Karma in the form of PuNya and Paapa: “यदा पश्यः पश्यते रुक्म-वर्णं कर्तारम् ईशं पुरुषं ब्रह्म-योनिम् । तदा विद्वान् पुण्य-पापे विधूय निरञ्जनः परमं साम्यम् उपैति ॥“. If paapa
+
+karma is taking us to Naraka, puNya karma is taking us to Heaven and both Heaven and Hell are not Sri-VaikunTam. For a Yogi desiring Liberation from the repeated cycles of Births-&-Deaths, Heaven is as useless as Hell and a Yogi has to become free from both PuNya and Paapa for Sri-VaikunTa-praapthi).
 </details>

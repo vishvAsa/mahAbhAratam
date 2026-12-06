@@ -35,9 +35,37 @@ title = "04 यजन्ते सात्त्विका"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Sāttvika worship the gods, the Rājasika (worship) the Yakshas and Rākshasas, while others the Tāmasika men, worship spirits and goblins.
+
+The (threefold) division of Sāttvika and the rest is being delineated through differences in actions: The Sāttvika etc. The Sāttvika men worship the gods alone, who are of a Sāttvika nature. The Rājasika worship the Yakshas and Rākshasas, who are of a Rājasika nature. While others, those different from these two, viz., the Tāmasika men, worship only spirits and goblins. That is to say, by the inclination to worship particular deities of Sāttvika and other natures, the nature of their worshippers also as being Sāttvika etc., is to be known.
 </details>
 
 <details><summary>Telang</summary>
 
 Those of the quality of goodness worship the gods; those of the quality of passion the Yakshas and Rakshases; and the others, the people of the quality of darkness, worship departed (spirits) and the multitudes of Bhûtas.
+</details>
+
+<details><summary>Ganguli</summary>
+
+They that are of the quality of goodness worship the gods; they that are of the quality of passion (worship) the Yakshas and the Rakshasas; other people that are of the quality of darkness worship departed spirits and hosts of Bhutas.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Sâttvika men worship the Devas; Râjasika, the Yakshas and the Râkshasas; the others—the Tâmasika men—the Pretas and the hosts of Bhutas.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Pure men worship the Gods; the passionate the gnomes and giants[^316]; the others, the dark folk, worship ghosts and troops of naturespirits[^317].(4)
+
+[^316]: "Yakshas, gnomes, are the servants of the Lord of Wealth, i. e., are connected with metals; Rakshasas, giants, or Titans, are the gigantic inhabitants of Atlantis versed in magic and sorcery."
+
+[^317]: "Pretas, ghosts, are departed men; while Bhutas, nature-spirits, are of a somewhat goblin-like type."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Pure men worship the Gods; the passionate the gnomes and giants; the others, the dark folk, worship ghosts and troops of nature-spirits.(4)
+
+** यजंते** worship: **सात्विकाः** the sâtvic; **देवान्** the Gods; **यक्षरक्षांसि = यक्षांसि च रक्षांसि च** Yakṣhas, and, Râkṣhasas, and; **राजसाः** the râjasic; **प्रेतान्** ghosts **भूतगणान् = भूतानाम् गणान्** of elementals, the hosts **च** and; **अन्ये** others; **यजंते** worship; **तामसाः** tâmasic; **जनाः** people.
 </details>

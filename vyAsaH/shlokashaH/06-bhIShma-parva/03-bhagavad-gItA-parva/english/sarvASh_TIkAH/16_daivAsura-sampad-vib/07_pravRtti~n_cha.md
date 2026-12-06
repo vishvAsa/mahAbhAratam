@@ -35,9 +35,59 @@ title = "07 प्रवृत्तिञ् च"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Persons of a demoniac nature do not know what to do and what to refrain from; they have neither purity nor good conduct nor truth.
+
+The demoniac nature is being described at length in the twelve verses beginning with: Persons etc. Persons of a demoniac nature do not know how to perform right conduct or to refrain from wrong conduct. Therefore, verily, they have neither purity nor good conduct nor truth.
 </details>
 
 <details><summary>Telang</summary>
 
 Demoniac persons know not action or inaction, neither purity nor yet (correct) conduct nor veracity are in them.
+</details>
+
+<details><summary>Ganguli</summary>
+
+The god-like have been described at length.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The persons of Asurika nature know not what to do and what to refrain from; neither is purity found in them nor good conduct, nor truth.
+
+> *Note:* What to do... from: What acts they should perform to achieve the end of man, nor what acts they should abstain from to avert evil.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(16.7–11)*
+
+They comprehend not, the Unheavenly,  
+How Souls go forth from Me; nor how they come  
+Back unto Me: nor is there Truth in these,  
+Nor purity, nor rule of Life. "This world  
+Hath not a Law, nor Order, nor a Lord,"  
+So say they: "nor hath risen up by Cause  
+Following on Cause, in perfect purposing,  
+But is none other than a House of Lust."  
+And, this thing thinking, all those ruined ones-  
+Of little wit, dark-minded- give themselves  
+To evil deeds, the curses of their kind.  
+Surrendered to desires insatiable,  
+Full of deceitfulness, folly, and pride,  
+In blindness cleaving to their errors, caught  
+Into the sinful course, they trust this lie  
+As it were true- this lie which leads to death-  
+Finding in Pleasure all the good which is,  
+And crying "Here it finisheth!"
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Demoniacal men know neither right energy nor right abstinence ; nor purity, nor even propriety, nor truth is in them,(7)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Demoniacal men know neither right energy nor right abstinence; nor purity, nor even propriety, nor truth is in them.(7)
+
+**प्रवृत्तिं** forthgoing; **च** and; **निवृत्तिं** return; **च** and; **जनाः** men; **न** not; **विदुः** know; **आसुराः** demoniacal; **न** not; **शौचं** purity; **न** not; **अपि** also; **च** and; **आचारः** right conduct; **न** not; **सत्य** truth; **तेषु** in them; **विद्यते** is.
 </details>

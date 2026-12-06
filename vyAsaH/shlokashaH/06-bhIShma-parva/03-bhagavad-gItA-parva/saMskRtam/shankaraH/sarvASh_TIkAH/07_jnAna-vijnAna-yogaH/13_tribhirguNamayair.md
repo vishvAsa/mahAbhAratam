@@ -136,6 +136,12 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 <details><summary>Mahadeva Sastri</summary>
 
 Deluded by these three (sorts of) things composed of guṇas, all this world knows not Me as distinct from them and immutable.
+
+The Lord now expresses His regret that the world does not understand Him, who is thus the Supreme Lord; who by nature is eternal, pure, intelligent and free; who is the Self of all beings, devoid of all attributes; by knowing whom they might burn up the evil which is the seed of saṁsâra.—What is this ignorance on the part of the world due to?—Listen.
+
+All living beings are deluded by such things as love, hatred and attachment, which are all modifications of guṇas. Immutable: devoid of such changes as birth and the like, which pertain to all things in the world.
+
+How then can one surmount this Divine Illusion (Màyà) of Vishṇu made up of the three guṇas?—Listen:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -177,4 +183,21 @@ Deluded by these three (sorts of) things composed of guṇas, all this world kno
 यत एवम् अत एभ्यः सत्त्वादि-गुण तत्-कार्यभ्यः परं व्यतिरिक्तं षड्भाव–विकार-रहितत्वाद् अव्ययं सर्वात्मानं नित्य-शुद्ध-बुद्ध-परम् आनन्द-ब्रह्म-रूपं मां न जानाति कृत्स्नस्य जगतो मन्माया-मोहितत्वात् ।  
 जगतो माया-मोहितत्वेन मायाशक्तेः दुरतिक्रमत्वेन च यस्य कस्य वा जन्तोस् त्वद्-भावापत्तेः वैरल्यात् तत्-प्रतिपादक-शास्त्रस्याप्यकिंचित्करता  
 ऽनिवार्यता-पदमेवार्हतीति तत्राह—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१३ ॥ एषा साक्षिप्रत्यक्षत्वेनापलापानर्हेति । अविद्यास्वरूपलक्षणप्रमाणादिभिस्तृतीयाध्यायसप्तविंशतिश्लोकव्याख्याने सविस्तरं निरूपितेति नेह तत्र किंचिदुच्यत इति ॥ नैवात्मन इति । निजलाभपूर्णः परिपूर्णाखिलकामो यमीश्वरोऽविदुषो जनान्तस्तसकाशादात्मनो मानं पूजा न वृणीते । यद्यन्मानं विदधीत भगवते भगवन्तमनुकूलयितुं तदात्मन आत्मानं परं सुखयितुं विधत्त इत्यर्थः । दृष्टान्तं विवृणोति-दर्पणेत्यादिना
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+गुणमयैः सत्त्वरजस्तमोगुणाधिकारैः, अत एव त्रिभिः त्रिविधैः एभिः पूर्वोक्तैर्भावैः पदार्थैः सर्वमिदं जगत् मोहितमविवेकं प्रापितम्, अत एव एभ्यो गुणमयेभ्यः परम् एषां कल्पनाधिष्ठानम्, अत एवाव्ययं सर्वविकारशून्यं च मां नाभिजानाति । अहो दौर्भाग्यमविवेकिलोकस्येत्यभिप्रायः ।  
+यदि सर्वमपि जगत्त्रैगुण्यमोहितम्, तर्हि मोहरहितः कश्चिदपि नास्तीति जगदनिर्मोक्ष एव भविता; तत्राह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+रूपं विस्मार्य अन्यथात्वं नीतं सत् मां स्वात्मभूतं सर्वतः वर्त्तमानं नाभिजानाति स्वात्मानं न पश्यति । कथंभूतं माम् । एभ्यः भावेभ्यः परं एभिर्भावैः अस्पृष्टं एतेषां भावानां नियंतारं अत एव अव्ययं न विद्यते व्ययो नाशः यस्य तत् अव्ययं निर्विकारम् । कथंभूतैः भावैः। गुणमयैः गुणप्रचुराः गुणमयाः तैः गुणमयैः सत्त्वरजस्तमोगुणविकारैः ।  
+न मामिति । हे अर्जुन ! नराधमाः नरेषु मध्ये अधमाः नराधमाः इह लोके साधुभिः
 </details>

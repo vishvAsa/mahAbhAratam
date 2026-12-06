@@ -45,7 +45,11 @@ Of those who reckon with the desire to cause evil, I am the god of death - (here
 
 <details><summary>Govindacharya</summary>
 
-'Of Daityas,footnote{The Projeny of Diti.} I am Prahlāda; of meters, Time, I (am); of animals too, I (am) the lion, and of birds, Vainateya.'
+'Of Daityas,[^gov_v_10_30_1] I am Prahlāda; of meters, Time, I (am); of animals too, I (am) the lion, and of birds, Vainateya.'
+
+[^gov_v_10_30_1]: The Projeny of Diti.
+
+Kāla = Time = Mṛityu = Death, one of those agencies that keep reckoning at time to cause catastrophes.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -103,4 +107,11 @@ than मरण is the bhaava.
 Lion is well known as king of animals and among birds, Vainateya is well known for his
 
 superiority due to speed and for वेदमयत्व.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among the demons (dhaithyaas, children of Dhithi, one wife of Kashyapa-Prajaapathi and mother of HiraNyaaksha and HiraNya-kaSipu), I am Prahlaadha (a parama-aikaanthika-Bhaagavatha-uththama, son of HiraNya-KaSipu). Among the reckoners of life (experts in counting), I am the Time (Kaala, the most powerful one). Among all the animals, I am the Lion, the king of all animals and among all the Birds, I am Garuda (son of Vinatha and Kashyapa-Prajaapathi, another ever-liberated-soul, Divine Carrier of Bhagavaan Sriman-Narayana, who incarnated as PeriayaaLvaar in Kali-Yuga).
+
+(Great devotee Prahlaadha and Vinatha-sutha – Garuda are Sri-Krishna’s AmSa-s)
 </details>

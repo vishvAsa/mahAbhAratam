@@ -65,5 +65,18 @@ title = "23 योत्स्यमानानवेक्षेऽहं य"
 
 That I may cast my look on those who are going to fight,—come here, as they are, to please the evil-minded Duryodhana.'
 
-"O Bhāratafootnote{The descendant of Bharata.} (i. e. Dhṛitarāshtra)! Guḍākeṣafootnote{A name of Arjuna. Lit., "Curl-haired or Sleepless."} thus addressing, Hṛishīkeṣa planted the splendid chariot between the two armies,
+"O Bhārata[^gov_v_1_23_1] (i. e. Dhṛitarāshtra)! Guḍākeṣa[^gov_v_1_23_2] thus addressing, Hṛishīkeṣa planted the splendid chariot between the two armies,
+
+[^gov_v_1_23_1]: The descendant of Bharata.
+
+[^gov_v_1_23_2]: A name of Arjuna. Lit., "Curl-haired or Sleepless."
+
+(Sañjaya continues) एवमुक्तो &c.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna continued: “I want to see all those gathered there, who came to please the evil-minded DhuryoDhana, the son of DhRutharaashtra, and came to this war here”.
+
+(actually, DhRutharaashtra is more evil-minded than DhuryoDhana, and is the root cause of all the destruction in the Kurukshethra war of Mahaa-Bhaaratha. DhRutharaashtra had all the power - to stop setting fire to that house of wax, to stop that unfortunate and deceitful gambling, to stop the disrobing of Dhraupadhi, to stop the Paandava-s from going to the forest, to give half the Kingdom to the Paandava-s which is their birth-right, to stop this unfortunate and unwanted Kurukshethra war and to stop all the unnecessary killing in the war – and yet he did not do any of these things, all because he wanted to please his personified evil son - DhuryoDhana).
 </details>

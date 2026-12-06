@@ -149,6 +149,22 @@ These are the alities that are found in one born for a demoniac destiny. Asuras 
 <details><summary>Govindacharya</summary>
 
 'Ostentation, pride, and conceit, ire as also hauteur; and ignorance,—(these), Pārtha! become his who is born of the Non-divine kind.'
+
+Dambha = Ostentation = A display of virtue, or pretentious parade of righteous acts to invite flattery.
+
+Darpa = Pride = That unnatural exultation arising from experiencing sense-objects, depriving one (afterwards) of the discretion to do what is right and avoid what is wrong.
+
+Abhimānaḥ = Conciet or self-opinion of one's own importance unwarranted by either learning or high birth etc.
+
+Krodha = Ire = Disposition of the mind to cause others suffering, and enjoy that as one's own fruit (or pleasure).
+
+Pārushyam = Hauteur = Overbearing or supercilious demeanour towards good and great men so as to rouse their righteous indignation.
+
+Ajñānam = Ignorance = The being destitute of understanding as to what is duty and what is not; and unacquaintance with truths great and small.
+
+These constitute the character of him who is born of the Non-divine kind.
+
+The Non-divine (=āsurī = demoniac = vile) are those who rebel against Bhagavān's Laws or Commands.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -365,4 +381,11 @@ says about those who believe body as the self as असुराणां हि
 those who are interested in trivarga only due to देहात्माभिमान etc. They take pleasure in  
 
 transgressing Bhagavan’s commands which are ordained in the Vedas.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (PRuTha’s son, Arjuna) Showmanship, arrogance, self-conceit (over-estimation of one’s own status), anger, harshness (in speech and actions towards Bhaagavatha-s) and ignorance (lack of discrimination between Dharma and ADharma - what is to be done and what is not to be done) – these qualities belong to the persons born with a demoniac nature – raakshasa-pravRuththi.
+
+(These demoniac qualities are familiar to all of us in such people as HiraNya-kaSipu, Vaali, RaavaNa, Kamsa, JaraasanDha, SiSupaala, DhuryoDhana, Sakuni etc..,,).
 </details>

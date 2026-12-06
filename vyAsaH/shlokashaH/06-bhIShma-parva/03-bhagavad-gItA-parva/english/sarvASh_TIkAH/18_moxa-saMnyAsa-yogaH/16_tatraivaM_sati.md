@@ -35,9 +35,33 @@ title = "16 तत्रैवं सति"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Such being the case, he who owing to his unrefined understanding looks upon the Absolute Self as the agent, is foolish, and does not see.
+
+What then? It is being stated: Such being etc. Such being the case, because these five are the causes of all actions, he who looks upon the Absolute, i.e., free from all limiting adjuncts, non-attached Self as the agent, owing to his understanding being unrefined by the teachings of the Scriptures and the perceptor, is foolish, and does not see truly.
 </details>
 
 <details><summary>Telang</summary>
 
 That being so, the undiscerning man, who being of an unrefined understanding, sees the agent in the immaculate self, sees not (rightly).
+</details>
+
+<details><summary>Ganguli</summary>
+
+That being so, he that, owing to an unrefined understanding, beholdeth his own self as solely the agent, he, dull in mind, beholdeth not.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Such being the case, he who through a non-purified understanding looks upon his Self, the Absolute, as the agent, he of perverted mind sees not.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That being so, he verily who-owing to untrained Reason †[^44]-looketh on his SELF, which is isolated, as the actor, he of perverted intelligence, seeth not.(16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That being so, he verily who owing to untrained Reason—looketh on his SELF, which is isolated, as the actor, he, of perverted intelligence, seeth not. (16)
+
+**तत्र** there; **एवं** thus; **सति** in being; **कर्तारं** actor; **आत्मानं** the Self; **केवलं** alone **तु** indeed; **यः**who; **पश्यति** sees; **अकृतबुद्धित्वात् = न कुता बुद्धिः येन, तस्य भावात्** not, achieved, intelligence, by whom, of him, from the condition; **न** not; **सः** he; **पश्यति** sees; **दुर्मतिः** evil-minded.
 </details>

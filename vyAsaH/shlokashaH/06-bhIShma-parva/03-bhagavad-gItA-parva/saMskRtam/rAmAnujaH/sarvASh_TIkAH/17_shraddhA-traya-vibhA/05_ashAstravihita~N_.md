@@ -571,3 +571,8 @@ the order of Bhagavan we say at the very beginning.
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those people who are practicing terrible forms of austerity, not authorized by the scriptures, are only doing so with arrogance and to create a show that they are religious (including self-conceit). In reality, such worship is only prompted by the force of passion for sense-gratification (just to fulfill their desires – like, some kind of special-Poojas-for-made-to-order-Results, that will lead them to Rebirths-&-Deaths).
+</details>

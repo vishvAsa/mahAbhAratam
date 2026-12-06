@@ -381,7 +381,42 @@ It has been asserted that the state of mundane existence of the soul consists in
 
 <details><summary>Mahadeva Sastri</summary>
 
-Purusha,'when seated in Prakṛiti, experiences the qualities born of Prakṛiti. Attachment to the qualities is the cause of his birth in good and evil wombs.
+As the producer of the effect and the instruments[^ms_13_21_v_1], Prakṛiti is said to be the cause ; as experiencing pleasure and pain, Purusha is said to be the cause.
+
+[^ms_13_21_v_1]: Or, (according to another interpretation), the effect and the cause.
+
+If, on the other hand, the Prakṛitis of the Íśvara be eternal, all this can be explained.—How?—Know thou that all forms, all emanations (vikāras) from buddhi down to the physical body, and all qualities (guṇas) such as those which manifest themselves as pleasure, pain, delusion and other mental states to be described hereafter, spring from Prakṛiti, Mâyâ, composed of the three guṇas, that Energy of the Îśvara which constitutes the cause of (all) emanations. Know thou that they are all modifications of Prakṛiti.[^ms_13_21_1]
+
+[^ms_13_21_1]: Prakṛiti is that out of which all forms and qualities come into existence. Since Prakṛiti is thus eternal and is the source of all forms (vikâras) and qualities (guṇas), Âtman remains ever changeless and without qualities.—(A)
+
+What then are those forms and qualities which are said to be born of Prakṛiti?—Says the Lord :
+
+The effect (kârya) is the physical body, and the instruments (karaṇas) are the thirteen [^ms_13_21_2] located in the body. The five elements (bhûtas) which build up the body, and the five sense-objects which are the emanations of Prakṛiti as mentioned above, are included under the term 'effect ;' and all qualities, such as pleasure, pain and delusion, which are born of Prakṛiti, are included under the term 'instruments,' since those qualities are seated in the instruments, the senses. In the production of the physical body, of the senses and their sensations, Prakṛiti is said to be the cause, for, it generates them all. Thus, as producing the physical body and the senses, Prakṛiti is the cause of saṁsâra.
+
+[^ms_13_21_2]: Five organs of sensation, five of activity, Manas, Buddhi, and Ahaṅkâra.
+
+In the place of 'karaṇa' which means instrument, some read 'kâraṇa' which means cause.—Whatever is a modification of another is the effect or emanation (vikâra) of that other; and that from which it emanates is the cause (kāraṇa). Prakṛiti is the source of the cause and the effect, which comprise the same things (that were denoted by the terms 'the effect and the instruments'). Or, it may be that the sixteen vikâras [^ms_13_21_3] or emanations are here spoken of as the effect; and the seven [^ms_13_21_4] which are at once prakṛiti and vikṛiti, cause and effect, and which are therefore called Prakṛiti-Vikṛitis, are spoken of as the cause. In the production of these, the cause is Prakṛiti, as generating them all.
+
+[^ms_13_21_3]: The ten sense-organs, Manas and the five sense-objects.—(A),
+[^ms_13_21_4]: viz., Mahat, Ahaṁkára, and the five Tanmâtras or rudimental elements. Each of these is an emanation from its predecessor and is in turn the cause of its successor. As producing all these, the Mûlaprakṛiti is their cause; their basis.—(A),
+
+And now will be shown how Purusha is the cause of saṁsâra. 'Purusha,' 'Jîva,' 'Kshetrajna,' 'Bhoktri (Enjoyer)' [^ms_13_21_5] are all synonymous terms. Purusha is said to be the cause, as perceiving pleasure, pain, and other objects of experience.
+
+[^ms_13_21_5]: The three last terms are respectively intended to show that Purusha here referred to is not the Paramâtman or the Highest Self, is an intelligent (chetana) principle, is a conditioned being.—(A)
+
+(Objection):—Why should Prakṛiti and Purusha be regarded as the cause of saṁsâra by way of generating causes and effects and experiencing pleasure and pain?
+
+(Answer):—How could there be saṁsàra at all without Prakṛiti transforming itself as causes and effects, as the body and the senses, as pleasure and pain, and without the conscious Purusha experiencing them? [§] When, on the other hand, there is a conjunction—in the form of avidyà or nescience—of Purusha, the experiencer, with Prakṛiti, the opposite, the object of experience, in all its [^ms_13_21_6] transformations as the body and the senses, as pleasure and pain, as causes and effects, then only is saṃsāra possible. Wherefore it is but right to say that Prakṛiti and Purusha are the cause of saṃsāra; the one generating the body and the senses, the other experiencing pleasures and pains.
+
+[^ms_13_21_6]: For, the Atman who is ever free (nitya-mukta) from saṁsâra, cannot of Himself be subject to saṁsâra—(A).
+
+(Objection):—What, then, is this saṃsāra?[^ms_13_21_7]
+
+[^ms_13_21_7]: The objector means: If Ātman be immutable (avikriya), not subject to changes of state, then it is not proper to say that He is ever subject to saṃsāra.—(A).
+
+(Answer):—Saṃsāra is the experience of pleasure and pain; and Purusha is the saṃsārin, as the experiencer of pleasure and pain.[^ms_13_21_8]
+
+[^ms_13_21_8]: That is to say: while experiencing pleasure or pain, the Self, the experiencer remains quite unchanged. It is this experience (bhoga) which constitutes His saṃsāra, and which makes Him a saṃsārin—(A).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -445,4 +480,27 @@ Purusha,'when seated in Prakṛiti, experiences the qualities born of Prakṛiti
 भोक्तृत्वं तु सुख-दुःख-संवेदनम् ।  
 तस्य प्रकृत्य्-अवच्छिन्न-चेतन-धर्मत्वादित्यर्थः ।  
 पुरुषस्य निर्विकारत्वेन सद्धोधानन्द-रूपत्वात् तस्य सुख-दुःख-भोक्तृत्वं किं-निमित्तम् इति तत्राह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+समासेन सविकारमुदाहृतम्ऽ इति, ऽइति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तम्ऽ इत्येवं च ऽक्षेत्रक्षेत्रज्ञोभयप्रकरणोपसंहारपरकमूलविरोधाच्चेतिदिक् ।  
+अवतरणम्-के पुनः पूर्वश्लोके उक्ता विकारा गुणाश्च प्रकृतिसंभवाः सन्ति ? कथञ्च पुरुषः संसारकारणम् (भूतयोनिरिति) ? इत्यत आहकार्येति ।  
+व्याख्या-अत्र भाष्यम्-"कार्यकरणकर्तृत्वे कार्यं शरीरं करणानि तत्स्थानिं त्रयोदश (पञ्च ज्ञानेन्द्रियाणि पञ्च कर्मेन्द्रियाणि मनोबुद्ध्यहङ्काराश्चेति) । देहस्यारम्भकाणि भूतानि विषयाश्च प्रकृतिसंभवा विकाराः पूर्वोक्ता इह कार्यग्रहणेन गृह्यन्ते । गुणाश्च प्रकृतिसंभवाः । सुखदुःखमोहात्मकाः करणाश्रयत्वात् करणग्रहणेन गृह्यन्ते ।" इति । अयं भावः यद्यपि कार्यशब्देन वाच्यवृत्त्या शरीरमात्रस्य ग्रहणम् । करणशब्देन च वाच्यवृत्त्या । अन्तःकरणबर्हिष्करणानां त्रयोदशानां ग्रहणं भवति अन्यत्र, तथापि अत्र लक्षणया कार्यस्य देहस्य आरम्भकाणि पूर्वोक्तानि त्रयोदश करणानि चक्षुरादीनि पञ्च ज्ञानेन्द्रियाणि हस्तपादादीनि पञ्च कर्मेन्द्रियाणि मनोबुद्ध्यहंकाराश्चेति, तथा पञ्च महाभूतानि पञ्च रूपादीनि सूक्ष्मभूतानि चेति त्रयोविंशतिस्तत्त्वानि सांख्योक्तानि कार्यशब्देन गृह्यन्ते पूर्वत्र श्लोके यानि त्रयोविंशतिस्तत्त्वानि विकारशब्देन कथितानि । ये तु पूर्वश्लोके गुणशब्देन कथितास्ते अत्र करणाश्रयत्वाल्लक्षणया करणशब्देन गृह्यन्ते सत्त्वादयः गुणाः सुखदुःखमोहाकारेण परिणताः । एवञ्च कार्यकरणकर्तृत्वे कार्याणां बुद्ध्यादिदेहेन्द्रियान्तानां त्रयोविंशतेस्तत्त्वानां करणानां च सुखदुःखमोहाकारैः परिणतानां सत्त्वादीनां गुणानां, कर्तृत्वे उत्पादकत्वे । कर्मणि षष्ठ्या समासः प्रकृतिः पारमेश्वरी शक्तिर्मायाख्या मूलप्रकृतिः । हेतुः कारणम् उच्यते कथ्यते आरम्भकत्वेनेत्यर्थः । कार्य-करणानाम् उत्पादकत्वे-हेतुः कार्यकरणकर्मकोत्पादकत्वस्य आश्रयः प्रकृतिः कार्यकरणानाम् पूर्वोक्तानाम् उत्पादिका प्रकृतिरित्यर्थः इति यावत् । एवं कार्यकरणकर्तृत्वेन संसारस्य करणं प्रकृतिर्भवतीति भावः । कारणं द्विविधं भवति आरम्भकम् निष्पादकाऽपरपर्यायम्, ज्ञापकञ्चेति । इह प्रकृतिरारम्भककारणम् न तु ज्ञापकं कारणमिति भावः ।
+
+क्वचित् कार्य्यकारणकर्तृत्वे इति पाठः । तत्रापि स एवार्थः । कार्यं विकारः कारणं विकारि । विकारः पूर्वोक्ता बुद्धयादयस्त्रयोविंशतिरेव । विकारिणः सुखदुःखमोहाः सत्त्वादिपरिणामाः । तेषां कर्तृत्वे इत्याद्यर्थः पूर्वोक्तः । अथवा षोडश विकाराः पञ्च महाभूतानि दशेन्द्रियाणि मनश्चेतिकार्य्यम् । महदहङ्कारशब्दस्पर्शरूपरसगन्धा इति सप्त प्रकृतिविकृतयः कारणम् । तयोः कार्य्यकारणयोः कर्तृत्वे प्रकृतिर्हेतुराश्रय उच्यते आरम्भकत्वेनैव इत्यर्थः । पुरुषः संसारस्य यथा कारणं भवति तदुच्यते - “पुरुषो जीवः क्षेत्रज्ञो भोक्ता इति पर्यायः” इति भाष्यम् । पुरुषो जीवः-सोपाधिकः क्षेत्रज्ञः सुखदुःखानां भोग्यानां भोक्तृत्वे उपलब्धृत्वे हेतुर् उपलब्धेराश्रय उच्यते इत्यर्थः । कथं पुनरनेन कार्य्यकरणकर्तृत्वेन सुखदुःखभोक्तृत्वेन च प्रकृतिपुरुषौ संसारस्य कारणम् ? अत्रोच्यते -प्रकृतेः कार्य्यकरणसुखदुःखरूपेण परिणामाऽभावे पुरुषस्य चेतनस्य प्रकृतिस्थस्य उपलब्धिरुपलब्धृत्वाऽभावे च कुतः संसारः स्यात् ? यदा पुनः कार्य्यकरणसुखदुःखरूपेण हेतुफलात्मना परिणतया प्रकृत्या भोग्यया पुरुषस्य तद्विपरीतस्य भोक्तुर्भोक्तृत्वेन अविद्यारूप एव संयोगः स्यात् तदैव संसारः स्यादिति । अतो यत् प्रकृतिपुरुषयोः कार्य्यकरणकर्तृत्वेन सुखदुःखभोक्तृत्वेन च संसारकारणत्वं भूतयोनित्वम् उक्तं तद् युक्तमुक्तम् । सुखदुःखभोग एव संसारः । पुरुषस्य जीवस्य सुखदुःखभोक्तृत्वमेव संसारित्वम् इत्यलम् ।  
+अवतरणम् -ननु असङ्गस्य पुरुषस्य कथं सुखदुःखभोक्तृत्वम् इत्यपेक्षायां तत्र कारणमाह-पुरुषः प्रकृतिस्थो हीति ।  
+व्याख्या-हि यस्मात्, पुरुषः स्वतः सच्चिदानन्दघनोऽपि प्रकृतिस्थः प्रकृतौ अविद्यालक्षणायां मायायां कार्य्यकरणरूपेण परिणतायां स्थितः प्रकृतिमेव अनादिकालाद् आत्मत्वेन अभिमन्यमानोऽस्तीत्यर्थः । तस्मात् कारणात् प्रकृतिजान् प्रकृतितो जातान् गुणान् सुखदुःखमोह-रूपेण परिणतान् भुङ्क्ते उपलभते ऽसुखी दुःखी मूढः पण्डितोऽहम्ऽ इत्येवम् । सत्यामपि अविद्यायाम् अस्य पुरुषस्य भोक्तुः, गुणसङ्गः गुणेषु सुखदुःखमोहेषु भुज्यमानेषु यः सङ्गः = आत्मभावः सोऽस्य पुरुषस्य सदसद्योनिजन्मसु सत्यो योनयः सद्योनयो देवादि-
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+पुरुषः क्षेत्रज्ञः परा प्रकृतिरिति प्रागुक्तः सुखदुःखानां भोक्तृत्वे हेतुरुच्यते, भोक्ता भवतीत्यर्थः ।  
+ननु निर्विशेषपरब्रह्मात्मकत्वेनोक्तस्य पुरुषस्य कथं सुखदुःखभोक्तृत्वरूपः संसार इत्याशङ्क्य, आध्यासिक एवायं न स्वत इत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+र्यकारणाभ्यां जडाजडविभागेन दर्शयति । कार्यकारणेति । कपिलादिभिरिति शेषः । प्रकृतिः जडभागः कार्यकारणकर्तृत्वे कार्यं शरीरं स्थूलभागं च कारणानि च सुखदुःखादिसाधनानि इंद्रियाणि कार्यकारणानि कार्यकारणानां कर्तृत्वं कार्यकारणकर्तृत्वं तस्मिन् तत्तदाकाररूपपरिणामे हेतुः उपादानं कारणं उच्यते कथ्यते । पुरुषः अजडः चेतनो भागः सुखदुःखानां सुखानि च दुःखानि च सुखदुःखानि तेषां भोक्तृत्वे भोगार्थे हेतुः कारणं उच्यते कथ्यते । अयं अभिप्रायः । यद्यपि अचेतनायाः प्रकृतेः स्वतःकर्तृत्वं न संभवति तथा पुरुषस्यापि अंविकारिणः भोक्तृत्वं न संभवति तथापि कर्तृत्वं नाम क्रियानिर्वर्त्तकत्वं, तत्तु अचेतनस्यापि चेतनादृष्टवशात् संभवति । यथा अयस्कांतसंनिधौ लोहस्य चलनमित्र । तथा पुरुषसंनिधौ प्रकृतेः अचेतनायाः कार्यकारणकर्तृत्वं संभवति. ।  
+तथापि अविकारिणः जन्मरहितस्य च भोक्तृत्वं कथं इत्यत आह । पुरुष इति । हि यस्मात् पुरुषः परिपूर्णः परमात्मा प्रकृतिस्थः सन् प्रकृतौ प्रकृतिकार्ये देहे तादात्म्येन तिष्ठतीति प्रकृतिस्थः प्रकृतिजान् प्रकृतेः कार्यकारणरूपेण विद्यमानायाः जाताः प्रकृतिजाः तान् प्रकृतिजान् प्रकृतिसंभवान् गुणान् सुखदुःखादीन् भुंक्ते । ऽध्यायतीव लालयतीवऽ इति श्रुतेः । ननु-एवं सति संसारो नास्त्येव प्रत्यक्षतस्तु उपलभ्यते इत्याशंक्य तथा विवेकाभावात् देहाभिमानेन अविद्यमानोपि संसारो अवभाति इत्याशयेनाह । अस्य स्वाधिष्ठानचिदाभासस्य सदसद्योनिजन्मसु सती च देवादियोनिः असती च तिर्यगादियोनिः
 </details>

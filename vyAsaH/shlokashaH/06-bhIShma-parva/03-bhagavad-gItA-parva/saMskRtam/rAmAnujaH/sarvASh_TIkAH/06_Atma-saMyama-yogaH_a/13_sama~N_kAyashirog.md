@@ -121,3 +121,8 @@ holding the mind in check; and fixing his thoughts on Me - he should sit in Yoga
 
 'Keeping the body, head and neck straight, unmoving and firm, fixing the gaze on the nose-tipfootnote{See note 1. p: 189. The tip of the nose is the directrix to bring the gaze to the middle of the eye-brows.} (so as to be) unwandering into space,
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Yoga should be practiced keeping the body (trunk), head and the neck in an upright position and be firm (not leaning on any support) and motionless. While Yoga is practiced, mind (and senses) should be under control and the eyes should be focused on the tip of the nose and should not be looking in any other direction or anything else.
+</details>

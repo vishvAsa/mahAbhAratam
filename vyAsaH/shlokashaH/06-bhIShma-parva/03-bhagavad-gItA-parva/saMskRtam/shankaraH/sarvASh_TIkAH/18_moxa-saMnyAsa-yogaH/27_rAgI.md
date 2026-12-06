@@ -76,6 +76,8 @@ title = "27 रागी"
 <details><summary>Mahadeva Sastri</summary>
 
 Passionate, desiring to attain the fruit of action, greedy, cruel, impure, subject to joy and sorrow, such an agent is said to be Rājasic.
+
+Greedy: thirsting for another's property, not giving away one's own property to worthy persons, &c. Cruel: doing harm to others. Impure: devoid of external and internal purity. Subject to joy and sorrow: rejoicing on the attainment of what is desirable, and feeling sorry on the attainment of what is not desirable or on parting with what is desirable. Joy or sorrow may arise at the success or failure of the action in which he is engaged.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -100,4 +102,20 @@ Passionate, desiring to attain the fruit of action, greedy, cruel, impure, subje
 देश-काल-पात्रेषु स्व-द्रव्यापरित्यागी वा, प्राणि-मात्र-हिंसाऽऽत्मकः, अशुचिः विहित-बाह्याभ्यन्तर-शौच-पराङ्मुखः, इष्टानिष्ट-लाभालाभ–प्रयुक्त–हर्ष-विषादान्वितः,  
 एवं-भूतो यः कर्ता स राजसः परिकीर्तितः ।  
 तामसकर्मकर्तारमाह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+रागी कामपरवशः, अत एव कर्मफलप्रेप्सुः; यद्वा दीक्षितोऽयमग्निहोत्रीत्यादिदयशोर्थी रागी, कर्मफलप्रेप्सुः स्वर्गपशुपुत्रादिकर्मफलकामी, लुब्धः कर्मापेक्षितदक्षिणाद्रव्यत्यागासहिष्णुः, हिंसात्मकः परान्पीडयित्वा तैः कर्म कुर्वाणः, अशुचिः कर्मापेक्षितशुद्धिरहितः, फलसिद्ध्यसिद्ध्योर्हर्षशोकान्वितः, इष्टशः कर्ता राजसः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+पुनः कथं भूततः सः । अशुचिः यथोक्तशौचशून्यः । पुनः कथंभूतः सः । हर्षशोकान्वितः हर्षः लाभजनितः च शोकः अलाभजनितः हर्षशोकौ हर्षशोकाभ्यां अन्वितः युक्तः हर्षशोकान्वितः ।  
+इदानीं बुद्धेः त्रैविध्यं दर्शयति । बुद्धेरिति । हे धनंजय ! धनं आत्मधनं जयतीति धनंजयः तत्संबुद्धौ हे धनंजय हे अर्जुन ! त्वं बुद्धेः निश्चयात्मिकायाः बुद्धेः चेत्यपरं धृतेः धारणायाः गुणतः गुणेभ्यः इति गुणतः सत्त्वादिगुणेभ्यः त्रिविधं त्रिप्रकारकं भेदं शृणु अवधारय । कथंभूतं भेदम् । पृथक्त्वेन सत्त्वादिभिन्नभावेन मया प्रोच्यमानं
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+रागोऽस्यास्तीति रागी, लुब्धो दक्षिणात्यागवर्जितः, हर्षशोकाभ्यामन्वितो हर्षशोकान्वितः, एवम्भूतः कर्ता राजसः ।
 </details>

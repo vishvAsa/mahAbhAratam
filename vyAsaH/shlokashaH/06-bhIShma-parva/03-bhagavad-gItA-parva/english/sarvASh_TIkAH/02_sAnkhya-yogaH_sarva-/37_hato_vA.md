@@ -35,9 +35,33 @@ title = "37 हतो वा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Either, killed (in battle), you will attain heaven, or, being victorious, you will enjoy the earth. Therefore arise, O son of Kunti, resolved to fight.
+
+The statement made before, viz., “And we do not know which would be the better course for us—whether we should conquer them or they should conquer us” (II. 6), is being answered: Either etc. That is to say, in either case you will only be a gainer.
 </details>
 
 <details><summary>Telang</summary>
 
 Killed, you will obtain heaven; victorious, you will enjoy the earth. Therefore arise, O son of Kuntî! resolved to (engage in) battle.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Therefore, arise, O son of Kunti, resolved for battle.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Dying thou gainest heaven; conquering thou enjoyest the earth. Therefore, O son of Kunti, arise, resolved to fight.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Slain, thou wilt obtain heaven ; victorious,thou wilt enjoy the earth; therefore stand up, Oson of Kuntî, resolute to fight.(37)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Slain, thou wilt obtain heaven ; victorious, thou wilt enjoy the earth; therefore stand up, O son of Kuntî, resolute to fight. (37)
+
+**हतः** slain; **वा** or; **प्राप्स्यसि** (thou) wilt obtain; **स्वर्गं**heaven; **जित्वा**having conquered; **वा**or; **भोक्ष्यसे** (thon ) wilt enjoy;**महीम्**the earth; **तस्मात्** therefore; **उत्तिष्ठ** stand up; **कौंतेय** O Kaunteya; **युद्धाय** for battle; **कृतनिश्चयः** = **कृतः निश्चयः येन सः** made, decision, by whom, he.
 </details>

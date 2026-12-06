@@ -35,6 +35,8 @@ title = "23 उदासीनवदासीनो गुणैर्यो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who rests like one indifferent and is not disturbed by the Gunas, who, realizing that the Gunas alone function, is steady and does not waver ;
+
+Thus having given those characteristics of such a person that can be known only by him, now in order to state those characteristics that can be known by others, the answer to the second question, viz., "What is his conduct ?" is being stated in the three verses beginning with: He who rests etc. He who rests, abides, like one indifferent, like a witness, and is not disturbed, is unshaken from his real nature, by the Gunas, by the effects of the Gunas, viz., happiness, misery, etc., nay, who, realizing that the Gunas alone are abiding in their effects, and who, through the discriminative knowledge, "I have no connection whatsoever with these," is steady and does not waver, does not move. The use of the suffix ti instead of te in the verb is license allowed to seers.
 </details>
 
 <details><summary>Telang</summary>
@@ -42,4 +44,21 @@ He who rests like one indifferent and is not disturbed by the Gunas, who, realiz
 [^telang_14_p2_n1]
 
 [^telang_14_p2_n1]: Cf. as to what follows what is said in chapter II about 'one whose mind is steady.'
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who, sitting like one unconcerned, is moved not by the Gunas, who, knowing that the Gunas operate, is Self-centred and swerves not;
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who, seated as a neutral, is unshaken by the qualities[^289]; who, saying, “ The qualities[^289] revolve,”standeth apart immovable.(23)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who, seated as a neutral, is unshaken by the qualities; who saying: “The qualities revolve,” standeth apart, immovable,(23)
+
+**उदासीनवत्** like the neutral; **आसीनः** seated; **गुणैः** by the qualities; **यः** who; **न** not **विचाल्यते** is shaken; **गुणाः** the qualities **वर्तेते** move; **इति** thus; **एव** even; **यः** who; **अवतिष्ठति** stands away; **न** not; **इंगते** moves.
 </details>

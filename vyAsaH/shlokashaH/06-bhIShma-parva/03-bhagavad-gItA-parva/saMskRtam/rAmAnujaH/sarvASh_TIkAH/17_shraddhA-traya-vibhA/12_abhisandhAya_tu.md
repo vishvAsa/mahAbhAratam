@@ -28,6 +28,8 @@ That sacrifice, performed to gain fruits, full of ostentation and with fame as i
 <details><summary>Govindacharya</summary>
 
 'But that Yajña, know, Bharata-Chief! is Rājasa, which with an aim for fruit and for display—, one performs.'
+
+Know that Yajña to be of the Rajas-character, which is done for the sake of fruit, and which is vitiated further by the desire for notoriety.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -90,4 +92,13 @@ performing Yajna and not the fruit. They have desire in ऐहिकामुष
 and other worlds. Raajasatva is due to this desire in ऐहिकामुष्मिकफल.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(do Puuja expecting money & get money as returns-for-doing Puuja)
+
+“O Bharatha-SreshTa! (Arjuna) Those Sacrifices (Yajnaas / Puuja-s) which are performed expecting some benefits (done only for the karma-phalam, only for results-as-rewards for those prayers) and done for the sake of creating a show (called dhambha-arTham, to create an image of religiosity), are certainly Raajasik in nature.
+
+(some examples of Raajasik prayers are: if I pass my examination, I will donate money to a particular Temple; If I get that particular high-paying-job, I will fast on all Saturdays for one Year; If I get a job and can also go abroad, I will offer my hair at a particular Temple or I will go round and round a particular Temple 108 times, etc.., ).
 </details>

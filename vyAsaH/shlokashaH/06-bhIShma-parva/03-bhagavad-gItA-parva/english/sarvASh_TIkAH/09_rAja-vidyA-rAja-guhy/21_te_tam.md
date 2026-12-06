@@ -35,9 +35,48 @@ title = "21 ते तम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Having enjoyed the extensive heavenly sphere, when their virtue is exhausted, they enter the mortal world. Thus those who take refuge in the religion of the Vedas, desirous of enjoyments, go and come.
+
+And then, Having enjoyed etc. They, those who desire heaven, having enjoyed that extensive heavenly sphere desired by them, i.e., its enjoyments, when their virtue which led to this enjoyment is exhausted, (again) enter the mortal world. Again performing thus, in the self same way, the sacrifices prescribed by the three Vedas and desirous of enjoyments, they go and come.
 </details>
 
 <details><summary>Telang</summary>
 
 And having enjoyed that great heavenly world, they enter the mortal world when (their) merit is exhausted. Thus those who wish for objects of desire, and resort to the ordinances of the three (Vedas), obtain (as the fruit) going and coming.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Having enjoyed the vast Swarga-world, they enter the mortal world, on the exhaustion of their merit: Thus, abiding by the injunctions of the three (Vedas), desiring desires, they (constantly) come and go.
+
+> *Note:* Injunctions—Ritualistic, the Karma-Kânda.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(9.21–22)*
+
+Of great gods feed them in high Indra's heaven.  
+Yet they, when that prodigious joy is o'er,  
+Paradise spent, and wage for merits given,  
+Come to the world of death and change once more.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+They, having enjoyed the spacious heaven world, their holiness withered,+[^211] come back to
+
+[^211]: "+The fruit of their good deeds finished, their re- vard exhausted."
+
+this world of death. Following the virtues enjoined by the three[^212]desiring desires, they obtain the transitory.(21)
+
+[^212]: "* Vedas,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+They, having enjoyed the spacious heaven-world, their holiness withered, come back to this world of death. Following the virtues enjoined by the three[^23], desiring desires, they obtain the transitory. (21)
+
+[^23]: "The three Vedas."
+
+**ते** they; **तं** that; **भुक्त्वा** having enjoyed; **स्वर्गलोकं** svarga-world; **विशालं** vast; **क्षीणे** (in the state of being) withered; **पुण्ये** (in) merit; **मर्त्यलोकं = मर्त्यानां लोकं** of mortals, the world; **विशंति** enter; **एवं** thus; **त्रयीधर्म = त्रय्याः धर्मं**, of the three (Vedas), the duty; **अनुप्रपन्नाः** devoted (to); **गतागतम् = गतं च आगतम् च** going, and, coming, and; **कामकामाः** **= कामानाम् कामः येषाम् ते** of (objects of) desire, desire, whose, they; **लभंते** obtain.
 </details>

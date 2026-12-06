@@ -176,6 +176,12 @@ There (in th previous two verses) it involves a contradiction to say, 'Remaining
 <details><summary>Mahadeva Sastri</summary>
 
 Nor do these acts, O Dhananjaya, bind Me, remaining like one unconcerned, unattached to those acts.
+
+Then as creating this multitude of beings of unequal conditions, Thou, the Supreme Lord, shalt be subject to dharma and a-dharma arising from that act?—In reply, the Lord says:
+
+The acts involved in the unequal creation of the multitudinous beings do not bind Me, the Îśvara.—Now, the Lord gives the reason why He is not affected by the acts:—I, knowing the immutability of the Self, remain like one who is unconcerned, without attachment for the fruit of the act, i.e., without the egotistic feeling 'I do.' Wherefore, in the case of others also, the absence of the egotistic feeling of agency and the absence of attachment for results is the cause of freedom (from dharma and a-dharma). Otherwise, the deluded man is bound by his own acts like the silk-worm in the cocoon.
+
+Now, the statements 'I send forth this multitude of beings' (ix. 7) and 'remaining like one unconcerned' involve a self-contradiction. In explanation thereof, the Lord says:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -196,4 +202,10 @@ Nor do these acts, O Dhananjaya, bind Me, remaining like one unconcerned, unatta
 तथा कूट-स्थरूपेणासीनं नित्य-शुद्ध-बुद्धा-परिमप्तानन्दं फल्गुफलवन्ति कर्माणि स्प्रष्टुमपि न पारयन्तीत्यर्थः ।  
 एवं मद्-भावारूढस्य यस्य कस्यचित् फल-कामना-कर्तृत्वाभिमानाभावो धर्माधर्माश्लेषे कारणम् इति भावः ।  
 तवेश्वरस्य जगत्-स्रष्टृत्वं तत्रोदासीनत्वं च तमःप्रकाशवद्विरुद्धमित्याशङ्क्याह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+मां पारमार्थिकाद्वैतस्वरूपं तानि मायामात्रप्रपञ्चसृष्ट्यादीनि कर्माणि न निबध्नन्ति पारमार्थिकाद्वैतस्वरूपप्रच्यावनेन सद्वितीयस्वरूपं न कुर्वन्ति। न हि स्वाप्निकप्रपञ्चस्य द्रष्टा स्वप्नदृक्प्रपञ्चो भवति, न वा इन्द्रजालमयकारितुरगादिसंपन्नः प्रभुर्भवतीति भावः। धनंजयेत्यनेन धर्मपुत्रराजसूये बहुशत्रुजयेन धनमाहृतवतस्तव मोहादिशत्रुविजयेनेदमद्वैतज्ञानमाहर्तुमुचितमिति व्यज्यते। न निबध्नन्तीत्यत्र हेत्वन्तरमाह— उदासीनवदिति। स्वार्थे वतिप्रत्ययः। यद्वा यथा द्वयोर्विवदमानयोस्तदुपेक्षकः कश्चित्तदीयजयपराजयासंसर्गी तत्कृतहर्षविषादाभ्यामस्पृष्टो निर्विकार आस्ते, तद्वदुदासीनमित्यर्थः । अत एव निर्विकारत्वात्तेषु कर्मसु सृष्ट्यादिष्वसक्तम् ऽअहं करोमिऽ इत्यभिमानरूपसङ्गरहितं मां न निबध्नन्ति । अतोऽन्यमपि कर्तृत्वाभिमानफलसङ्गरहितं कर्माणि न निबध्नन्तीत्यभिप्रायः ।  
+ननु ऽभूतग्रामं विसृजामिऽ ऽउदासीनवदासीनम्ऽ इति च परस्परविरुद्धमित्याशङ्क्य परिहरति—
 </details>

@@ -35,9 +35,32 @@ title = "48 सहजङ् कर्म"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 One should not, O son of Kunti, relinquish the duty to which one is born, although it may be attended with evil; for all undertakings are covered by defect, as fire by smoke.
+
+If, however, according to the Sāṅkya viewpoint, you think the duty of another to be superior, considering the evil of killing etc., in your own duty, then you should know that the duty of another is also equally attended with evil. Having this in view the Lord says: One should not etc. One should not relinquish the duty to which one is born, which is ordained by one's nature, although it may be attended with evil; for all undertakings, all actions, yielding visible or invisible results, are indeed covered by some defect or other, even as fire is enveloped by its concomitant smoke. Hence, just as discarding the evil—smoke—the heat of the fire is used to remove darkness, cold, etc., even so rejecting the evil part in work, the good part alone is accepted for the purification of the mind. This is the sense.
 </details>
 
 <details><summary>Telang</summary>
 
 O son of Kuntî! one should not abandon a natural duty though tainted with evil; for all actions are enveloped by evil, as fire by smoke.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+One should not relinquish, O son of Kunti, the duty to which one is born, though it is attended with evil; for, all undertakings are enveloped by evil, as fire by smoke.
+
+> *Note:* Duty etc.—this need not mean caste duty.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+** **Congenital duty[^178], O son of Kunti, though defective, ought not to be abandoned. All undertakings indeed are clouded by defects as fire by smoke.(48)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Congenital duty, O son of Kuntî, though defective, ought not to be abandoned. All undertakings indeed are clouded by defects as fire by smoke.(48)
+
+** सहजं** congenital; **कर्म** action; **कौतेंय** O Kaunteya; **सदोषम्** with fault; **अपि** even; **न** not; **त्यजेत्** let (him) abandon;
+
+**सर्वारंभाः = सर्वे आरंभाः** all, undertakings; **हि** indeed; **दोषेण** by fault; **घूमेन** by smoke; **अग्निः** fire; **इव** like; **आवृताः** enwrapped.
 </details>

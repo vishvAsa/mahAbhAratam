@@ -78,6 +78,10 @@ and following impious vows, viz., associated with the vows prohibited in the Sas
 <details><summary>Govindacharya</summary>
 
 'Surrendered to unappeasable desires, seizing unlawful hold of things through (that) delusion; associated with hypocrisy, pride and passion; and practising unholy vows, they prevail.'
+
+(They are) overtaken by lust or desires which are insatiable or beyond hope of being gratified. The endeavour to procure them is moha = delusion = ignorance;—through ignorance, unlawfully taking hold of things (for their enjoyment).
+
+Aṣuchi-vratāḥ = Doing impure acts with a vow, such as acts prohibited by Ṣāstra, or doing what is not Ṣāstra-ordained. With hypocrisy, pride and passion added, these (demoniac natures) prevail or flourish (in the world).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -232,4 +236,9 @@ Vedas. That can also be said to be vratas here. Even those performing शास�
 performing as worship of Bhagavan would lead to शास्त्रविरुद्ध only because that is not शास्त्रविहित.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“These demoniac people only turn to insatiable desires, and being deluded, will acquire resources through unjustified means, and follow some rituals not prescribed in scriptures. They indulge in all such practices that reveal their pretentions – complete hypocrisy, pride and arrogance.
 </details>

@@ -152,5 +152,44 @@ Thus, it has been declared here that attachment causes births in good and evil w
 
 <details><summary>Govindacharya</summary>
 
-'In this body, this soul excellent, is spectator and permitter, supporter and enjoyer, the great lord, and is also called paramātma.'
+'"For creating effect and instruments, matter is said to be the cause; for experiencing joys and griefs, the soul is said to be the cause.'
+
+Kārya=effect=body.
+
+Kāraṇāni=the instruments viz: the senses of perception, the organs of action, with manas (=mind). In the making of these two (body and senses) to function the sou envisaged matter alone is the cause. That is to say that all work—or manifested activity—as means to afford enjoyment or experiences (to the soul) is dependent on matter in its state of 'the field' impulsed by the soul. The soul simply carries with it the function of the 'director' or 'superintendent' (adhishṭhātṛi). In this sense, the following Vedānta Aphorism applies to the soul viz:—
+
+'(The soul is) agent, because Ṣāstra's purport is (then) fulfilled,'[^gov_13_21_1] etc.
+
+[^gov_13_21_1]: Br: Su: II-3-33: 'Kartā ṣāstrārthavatvāt.''
+
+What is agency (or being the doer), to the soul but the being the cause of initiating effort through the medium (or by the governing) of matter?
+
+The soul is the cause for experiencing joy and grief: means that the matter-consorting soul is the seat for such experiences.[^gov_13_21_2]
+
+[^gov_13_21_2]: Consult Bh: Gī: III-27 to 29 in this connection. Also read Bhāg: III-26-9: 'Kārya-kāraṇa kartṛitve etc.'
+
+Thus difference of function each appropriate to matter and soul—when in conjunction,—has been mentioned. Next it is shown how the soul which is inherently fit for self-blessedness, comes to experience pleasures and pains derived from objects (products of matter).
+
+The term guṇā = lit: quality, is figuratively used here to represent the products of matter.
+
+Prakṛiti-sthaḥ purusha is the soul which by its own intrinsic (soul-) nature, is made for self-bliss; but it is now seated in (i. e., consorts with) matter.
+
+Matter-bred products = The products or manifest effects of the guṇas, satva etc., arising adventitiously from the circumstance of the (matter-soul-) association.
+
+Bhuṅkte = eats of or experiences, joys and griefs.[^gov_13_22_1]
+
+[^gov_13_22_1]: Vide: Br: Su: III-2-4, 5.
+
+How this consorting (or conjunction) with matter has come about, is now explained:
+
+This soul, born in a series of retrospective births among devas, man etc.,—all variations of matter-forms,—delights in (or evinces attachment for) guṇa-sated pleasures etc., varying in their sātvika and other characteristics according to the incidents of such births; and in so doing launches into activities, good or evil, in order to procure for itself such pleasures. In order then to reap the fruits of such good or evil acts, it is inevitably born again in good or evil wombs (respectively). Born, he acts again; acting, he is born again. This circumvolution never stops till he will take to the culture of the virtues: 'Reverence etc.,' (vide, Gī: XIII-7 to 11) leading to soul-acquisition.
+
+Hence, it is declared:
+
+'Attachment to guṇas is the cause of births in good and evil wombs.'
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“It is the Self seated in PrakRuthi, that enjoys the GuNa-s born of PrakRuthi and it is the attachment to these GuNa-s that is the real cause of birth in good and evil wombs.
 </details>

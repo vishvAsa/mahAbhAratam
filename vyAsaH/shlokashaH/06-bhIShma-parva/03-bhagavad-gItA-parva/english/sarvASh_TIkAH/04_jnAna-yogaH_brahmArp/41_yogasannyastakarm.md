@@ -35,9 +35,37 @@ title = "41 योगसन्न्यस्तकर्माणञ्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 (But) he who has renounced (the fruit of) actions through Yoga, whose doubts have been destroyed by knowledge, and who is self-possessed, O Dhananjaya (Arjuna), is not bound by actions.
+
+The twofold devotion to Brahman, viz., through action and knowledge, taught in the (last) two chapters as the earlier and the later stage, is being concluded in the two verses beginning with: (But) he who etc. He who has renounced actions, who has offered his actions to the Lord, through Yoga consisting in worship to Him, and therefore whose doubts in the form of ego-consciousness with respect to the body etc. have been destroyed by knowledge, by the consciousness of his being a non-agent, and who is self-Possessed, alert, is not bound by actions, whether those done for the inducement of people or natural ones, through their results.
 </details>
 
 <details><summary>Telang</summary>
 
 Actions, O Dhanañgaya! do not fetter one who is self-possessed, who has renounced action by devotion, and who has destroyed misgivings by knowledge.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Actions do not fetter him, O Dhananjaya, who hath cast off action by devotion, whose doubts have been dispelled by knowledge, and who is self-restrained.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+With work renounced by Yoga and doubts rent asunder by knowledge, O Dhananjaya, actions do not bind him who is poised in the Self.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who hath renounced actions by yoga, who hath cloven asunder doubt by wisdom, who is ruled by the SELF[^113]actions do not bind him, O Dhananjaya. (41)
+
+[^113]: "* Madhusûdana explains âtmavantam as always watchful."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who hath renounced action by yoga, who hath cloven asunder doubt by wisdom, who is ruled by the SELF[^15], actions do not bind him, O Dhanañjaya, (41)
+
+[^15]: "Madhusûdana explains âtmarantam as “always watchful.”"
+
+**योगसंन्यस्तकर्माणं = योगेन संन्यस्तं कर्म येन तं** by Yoga, renounced, action, by whom, him; **ज्ञानसंछिन्नसंशयम् = ज्ञानेन संछिन्नः संशयः यस्य सः** by knowledge, cut away, doubt, whose, him, **आत्मवंतं** possessing the Self; **न** not; **कर्माणि** actions ; **निबधंति** bind ; **धनंजय** O Dhanañjaya.
 </details>

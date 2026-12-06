@@ -213,6 +213,40 @@ Why, then do all not take recourse to refuge in the Lord which is conducive to t
 13½. 'Verily is this, My divine guṇa-imbued māyā, hard to surmount.'
 
 'Those alone who resort to Me as their Refuge overcross this māyā.'
+
+Inasmuch as this my māyā,—permeate with the characteristics of satva, rajas, and tamas,—is daivī or created by Me,—the Deva—, for purposes of sport (div=to play with, being the root-meaning), it is difficult for all to overcome it.
+
+Its designation by the term māyā is on account of its power to produce marvellous effects (the protean phenomenal nature=matter), analogous to such effects as the magic missiles (arrows etc., used in war) of Asuras[^gov_7_14_1] and Rākshasas[^gov_7_14_2] produced, as stated, for example, in:—
+
+[^gov_7_14_1]: Asuras are the demons of the first order descended from Diti by Kaṣyapa, in perpetual hostility with the Devas or gods.
+
+[^gov_7_14_2]: Rākshasas are the imps, fiends and goblins who wage war with men disturbing sacrifices, eating them &c.
+
+'Then the discuss Sudarṣana, despatched by Bhagavān, and wreathed in flames,—at His mandate—, arrived. By this rapidly whirling discus, the body of the youth (Prahlāda) was shielded, and the thousand magic (=marvellous =māyā) designs of Ṣambara (on the youth), (failed one after another.'[^gov_7_14_3]
+
+[^gov_7_14_3]: Vish: Pur: I-19, 20 (Tato Bhagavatā tasya rakshārtham etc.,)
+
+The term māyā never signifies what is false.[^gov_7_14_4] The term māyāvī is applied to one who produces real impressions on anothers' imagination. The effect is real though the cause is illusory. The magician (indrajālika), by his art of conjuring, produces marvellous effects by means of incantations or herbs, so that when māyāvī designates a producer of real effects, the term māyā denotes the real incantation or the herb itself through which such effects are produced.
+
+[^gov_7_14_4]: Māyā never signifies what is false or unreal. Vide, Introduction to Thebaut's Vedāntā-Sūtras, Vol I, p: XCIV. Vide, Colebrook's Hindus, p: 242. Vide, Ṣāṇḍilya Sūtra, 42: 'Ṣaktitvān nānṛitam vedyam,
+
+Wherever therefore the term māyā is found used, that it invariably means 'that which is capable of producing marvellous protean effects' is universally acceptable. While so when it may happen to be used so as to mean an unreality instead of the real impression which is produced on the imagination, such application is but figurative. (So that the universal sense is not to be sacrificed to a partial figurative sense). As for example, when they say:—
+
+This māyā (or matter considered in its aspect of producing marvellous effects), sated with guṇās, is verily of Bhagavān (Lord). It is the māyā that is alluded to in:—
+
+The work that māyā does is to veil the true nature of Bhagavān, and lure men to find their pleasures in itself.
+
+Hence, all the world, bewitched by this māyā of Bhagavān, fails to recognize Bhagavān, Who is of immeasurably Superb Blissful Nature.
+
+The way of deliverance from (this) māyā is now stated:
+
+Those, who resign themselves to Me alone as their[^gov_7_14_5][^gov_7_14_6] Refuge and Protection,—Me, the Firm-Willed,—Me, the most Merciful—Me, the Just Shelter to all worlds—, shall be able to cross beyond this guṇa-full māyā. In other words such people abjure māyā, and exclusively devote themselves to Me.
+
+[^gov_7_14_5]: This is the figure metonymy in Saṁskṛit Rhetoric, as for example 'a hundred lances' means the hundred men who bear the lances; 'read Bacon' means, read the works of Bacon.
+
+[^gov_7_14_6]: Svet: Up°: 10. (māyān-tu prakṛitim vidyāt māyinan-tu Maheṣvaram). Cp. Svet: Up°: IV-9 (asmān māyī sṛijate viṣvam etat).
+
+If it be asked why do not all adopt this Path of Resignation to Bhagavān (prapatti) conducive of devotion to Him, the reason is given :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -1060,4 +1094,11 @@ In the Bhashya मदीयां गुणमयीं मायां तर�
 मायाम् उत्सृज्य माम् एव उपासत इत्यर्थः – Since this is उपासनाप्रकरण and this प्रपत्ति is equally applicable  
 to all four bhaktas which is going to be told later, the प्रपत्ति told here is to be taken as अङ्गभूत or  
 accessory to उपासना. That is shown in Bhashya as मायाम् उत्सृज्य मामेव उपासते.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“This Divine illusion - Maaya, (which is subservient to Bhagavaan Sri-Krishna, engaged in the creation, maintenance and dissolution of all the worlds), consisting of the three GuNa-s, is very difficult to overcome. But only those devotees who completely Surrender to Me (Bhagavaan Sri-Krishna only), shall cross this Maaya.
+
+(Prapaththi, also called SaraNaagathi or Bhara-SamarpaNam or Bhara-nyaasam and involves total-surrender to the Supreme Lord Sriman-Narayana or His other forms like Sri Lakshmi-NRusimha, Sri Raama, Sri Krishna or Sri Srinivaasa. This Prapaththi consists of five angaas - 1: the willingness to do only those things that are favourable to the Lord, 2: The determination NOT to do anything that is NOT favourable to the Lord (like indulging in violence and eating prohibited foods etc..,), 3: having Absolute Faith in the Supreme Lord Sriman-Narayana that He will protect us and bless us with Salvation, 4: accepting the Lord as our Protector and 5: realizing our complete helplessness to attain Salvation by any of our known means like Jnaana, Karma or Bhakthi. It is declared in Puranas / SRuthi-s – SvethaaSwathaara-Upanishat 4-10 that Maaya consists of the 3 GuNa-s of PrakRuthi and that Bhagavaan Sri-Krishna is the Lord of Maaya – “मायां तु प्रकृतिं विद्यान् मायिनं च महेश्वरम् । तस्यावयव-भूतैस् तु व्याप्तं सर्वम् इदं जगत् ॥“)
 </details>

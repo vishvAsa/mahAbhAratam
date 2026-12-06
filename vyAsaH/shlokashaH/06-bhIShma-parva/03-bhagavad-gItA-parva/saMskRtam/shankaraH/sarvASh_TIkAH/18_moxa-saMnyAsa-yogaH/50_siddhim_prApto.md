@@ -1069,6 +1069,8 @@ But this is not the case. Therefore knowledge is ite self-revealing, and for the
 <details><summary>Mahadeva Sastri</summary>
 
 How he who has attained perfection reaches Brahman, that in brief do thou learn from Me, O son of Kuntî,—that supreme consummation of knowledge.
+
+The perfection he has already attained consists in the body and the senses being prepared for devotion to knowledge, as a result of the Grace of the Lord worshipped through his duty. Reference to this (perfection) serves as a prelude to what follows. — What is that perfection to which that reference forms a prelude?—It is the process of jñāna-nishṭhā, or devotion to knowledge, by which he attains Brahman, the Supreme Self. That process, the way to the attainment of jñāna-nishṭhā, do thou understand with certainty from my speech.—Is it to be described at length? —No, says the Lord; it will be described only in brief.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -1166,4 +1168,15 @@ How he who has attained perfection reaches Brahman, that in brief do thou learn 
 निबोधेति वचनात् प्रतिज्ञाता या मुक्तिः तामेव निर्दिशति—निष्ठेति ।  
 प्रत्यग्-अभिन्न–ब्रह्म-ज्ञानस्य या परा प्रकृष्टा निष्ठा काष्ठा पर्यवसानं परिसमाप्तिः, सैव मुक्तिर् इत्यर्थः ।  
 ज्ञानस्य या परा निष्ठोक्ता सा कथं सेव्येत्यपेक्षायामाह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+एवमुक्तरीत्या परमेश्वरैकाराधनात्मककर्मानुष्ठानरूपसात्त्विकसंन्यासप्रसूतभगवदनुग्रहजां सर्वकर्मत्यागपर्यन्तां ज्ञानोत्पत्तियोग्यतारूपां सिद्धिं प्राप्नो यथा येन प्रकारेण ब्रह्म प्राप्नोति साक्षात्करोति। नित्यप्राप्तस्य ब्रह्मणः कण्ठचामीकरादिवत्प्राप्तत्वभ्रमनिवृत्तिरेव प्राप्तिरिति तादृशभ्रमनिवृत्तिहेतुर्ब्रह्मसाक्षात्कार एवात्र प्राप्नोतिना निर्दिष्टः। तथा तं प्रकारं मे मुक्तात्समासेन संक्षेपेणैव निबोध जानीहि। ब्रह्म प्राप्नोतीत्येतदेव विवृणोति— निष्ठा ज्ञानस्य या परेति । या ब्रह्मप्राप्तिर्ज्ञानस्य परा निष्ठा परिसमाप्तिः, ज्ञानानन्तरं ब्रह्मप्राप्त्यर्थमनुष्ठेयसाधनान्तराभावात्। अतस्तादृशीं ज्ञाननिष्ठारूपां ब्रह्मप्राप्तिं प्रति साधनक्रममाकर्णयेत्यर्थः ।  
+तमेव क्रममाह त्रिभिः:—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+उक्तविशेषणविशिष्टः कथं सिद्धिं प्राप्नोति इत्यपेक्षायामाह । सिद्धिं प्राप्त इति । हे कौंतेय ! पुरुषः इति अध्याहारः । सिद्धिं नैष्कर्म्यसिद्धिं प्राप्तः सन् अधिकारी सन् यथा येन प्रकारेण ब्रह्म प्रत्यक्स्वरूपं प्राप्नोति आत्मत्वेन जानाति तथा तेन प्रकारेण त्वं समासेन संक्षेपेण मे मत्तः परात्परगुरोः निबोध जानीहि । ननु-एवं साधारणं किमिति नियोजयसि इत्याशंक्य इयमेव ज्ञानस्य पराकाष्ठा इत्यभिप्रायेणाह। या प्रसिद्धा ज्ञानस्य परा सर्वोत्कृष्टा निष्ठा सीमा अस्ति सर्वांतरं ब्रह्मैव ज्ञानस्य परमा सीमेत्यर्थः ।
 </details>

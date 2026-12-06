@@ -35,6 +35,10 @@ title = "43 एवम् बुद्धेः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Thus knowing that which is beyond the intellect, and controlling the self (mind) by the self (intellect), kill, O mighty-armed one (Arjuna), the enemy in the form of desire, which is difficult to conquer.
+
+The topic is being concluded: Thus etc. Modifications like desire, which are due to the senses and their objects, are only of the intellect, but the Self is changeless, the witness of these changes—thus knowing the Self which is beyond the intellect, controlling, pacifying the self, the mind, by the self, by the intellect having this kind of conviction, kill, destroy, this enemy in the form of desire. Difficult to conquer, to put down, of incomprehensible activity.
+
+Worshipping whom with devotion through the performance of their duties, the wise have attained Liberation, that Krishna, the supreme Bliss, should be propitiated through all acts.
 </details>
 
 <details><summary>Telang</summary>
@@ -54,4 +58,40 @@ Thus knowing that which is higher than the understanding, and restraining (your)
 [^telang_3_p5_n6]: Kathopanishad, p. 114; and see also pp. 148, 149.
 
 [^telang_3_p5_n7]: I. e. the supreme Being, as in the Kathopanishad.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Thus knowing that which is superior to knowledge and restraining (thy) self by self, slay, O mighty-armed one, the enemy in the shape of desire which is difficult to conquer.'" [^g6_6_27_4_n1] [^g6_6_27_4_n2] [^g6_6_27_4_n3]
+
+[^g6_6_27_4_n1]: Desire, if not gratified, results in wrath. Thus say the commentators.
+
+[^g6_6_27_4_n2]: Prajahi is explained by both Sankara and Sreedhara as parityaja (cast off).
+
+[^g6_6_27_4_n3]: He is the Supreme Soul or Being.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Thus, knowing Him who is superior to the intellect, and restraining the self by the Self, destroy, O mighty-armed, that enemy, the unseizable foe, desire.
+
+*The end of the third chapter, designated The Way of Action.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Thus understanding Him as greater than the Reason[^99]restraining the self by the SELF, slay thou, O mighty-armed, "the enemy in the form of desire, difficult to overcome.(43)
+
+[^99]: "* Buddhi."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Thus understanding Him as greater than the Reason, restraining the self by the SELF, slay thou, O mighty-armed, the enemy in the form of desire, difficult to overcome. (43)
+
+**एवं** thus; **बुद्धेः** than the Reason; **परं** the greater; **बुद्धा** having
+
+known; **संस्तभ्य**having steadied; **आत्मानम्** the self; **आत्मना** by the Self; **जहि** slay (thou); **शत्रुं** the enemy; **महाबाहो** (ii. 26); o mighty-armed; **कामरुपं** (39) (of) the form of desire; **दुरासदम्**difficult to approach.
+
+**
 </details>

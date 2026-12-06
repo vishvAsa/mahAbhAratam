@@ -91,7 +91,17 @@ Sri Krsna gives the purpose of His birth.
 
 <details><summary>Govindacharya</summary>
 
-'Whensoever and wheresoever, Bhārata!,footnote{See note 2, p. 42.} virtue wanes and vice waxes, then (and there) do I create Myself.'
+'Whensoever and wheresoever, Bhārata!,[^gov_v_4_7_1] virtue wanes and vice waxes, then (and there) do I create Myself.'
+
+[^gov_v_4_7_1]: See note 2, p. 42.
+
+No fixed periods are appointed for My Avatāras. Whensoever dharma (righteousness etc.,) as is ordained to be practised by the four varṇas[^gov_4_7_1] and the four āśramās[^gov_4_7_2] decline, and wheresoever its opposite adharma increases, then do I manifest Myself in Incarnations, of My own free-will, in the manner explained already (verse 7, ante).
+
+[^gov_4_7_1]: See notes 1 and 2 p: 65.
+
+[^gov_4_7_2]: See notes 1 and 2 p: 65.
+
+The purpose of the Avatāras is now stated :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -225,4 +235,11 @@ but it is अवतारविग्रहविशिष्टस्
 जन्मन: : : : प्रयोजनमाह  
 प्रयोजनमाह  
 प्रयोजनमाह -
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, born in the Bharatha VamSa) Whenever there happens a decline of the Vedhic Dharma and an increase of the unrighteousness, I (the Supreme Lord Sri-Krishna), Myself will decide to appear with a Divine Body, at all those times.
+
+(The Supreme Lord, Bhagavaan Sriman-Narayana will Incarnate whenever the Vedic Dharma-s are on the decline, anywhere, anytime, on His own will, with a Divine Body of His Choice, as an animal like Sri-Varaaha, as a Human being like Sri-Raama, half-animal-half-human like Sri Lakshmi-NRusimha, or completely Divine Like Bhagavaan Sri-Krishna, at any place of His choice like AyoDhya, MaThura, Ahobilam etc…,).
 </details>

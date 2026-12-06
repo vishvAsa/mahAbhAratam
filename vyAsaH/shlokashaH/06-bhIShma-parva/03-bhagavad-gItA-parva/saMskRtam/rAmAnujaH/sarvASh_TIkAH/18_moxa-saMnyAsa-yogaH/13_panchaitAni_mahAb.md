@@ -114,6 +114,20 @@ But the understanding according to the Vedas (Vaidiki-buddhi) is that the Suprem
 <details><summary>Govindacharya</summary>
 
 'Learn from Me, O Mighty-armed! these five causes for the fulfilment of all acts, declared in the sāṅkhya-system.'
+
+Sankhyā = Sense or reasoning or ratiocination. Sāṅkhye kṛitānte = The system composed according to the reasoning in the (or the sense of the) Vaidika-tenets, regarding the categorical nature of things. These five causes are component factors, all combining to produce one work.
+
+Learn from Me=Through Me, learn to contemplate on them.
+
+This Vaidika-sense is verily that which conclusively regards, Paramātma alone as the Author, having jīvātma (soul), prāṇa, (life) the senses, and the body, as His instruments, as evidenced by such passages as:
+
+‘Who is seated in ātma, Who the Interior of ātma, Whom ātma knows not, of Whom ātmā is body, Who rules in the interior of ātma,—He is thy Ātma, the Inner Guide, the Immortal’[^gov_18_13_1]
+
+[^gov_18_13_1]: Bṛi: Up: V-7-22: ‘Ya ātmani &c.’
+
+‘Penetrating the interior, the Director of creatures, the Soul of all.’[^gov_18_13_2]
+
+[^gov_18_13_2]: Tait Araṇ: III-11-2.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -595,4 +609,11 @@ establishes the fact that this prakarana is not conducive to sankhya sidhanta wh
 indriyas, praana and Jivatman as instruments is explained here. Instrument or उपकरण is that  
 
 which is used to execute an act that is intended to be performed. Slokas Slokas 18.14, 18
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (mahaa-baaho – mighty armed) Learn from Me the 5 causes responsible for all actions to be accomplished, as described in Saankhya – krithaantha, a science for the correct understanding of the procedures for proper accomplishment of all actions.
+
+(Saankhya means intelligent reasoning, and Saankhya-krithaantha means that which is determined after intelligent reasoning, in accordance with the Vedic Scriptures. That the Supreme-Self – the Supreme Lord Sriman-Narayana alone is the real Agent working through the body, the senses, the PraaNa-s and the Self, is well explained in vedhic Texts - BRuhadhaaraNyaka-Upanishat 3-7-22 as: “ … यो विज्ञाने तिष्ठन् विज्ञानाद् अन्तरो यꣳ विज्ञानं न वेद यस्य विज्ञानꣳ शरीरं यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥“).
 </details>

@@ -98,6 +98,8 @@ Hi, certainly; bhagavan, O Lord; na devah, neither the gods; na danavah, nor the
 <details><summary>Mahadeva Sastri</summary>
 
 I believe to be true all this which Thou sayest to me; for neither the Gods nor the Dânavas, O Lord, know Thy manifestation.
+
+Because Thou art the source of the Devas and others, therefore,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -116,4 +118,9 @@ I believe to be true all this which Thou sayest to me; for neither the Gods nor 
 तथा दानवा अपि अस्मद्-दौरात्म्योत् पाटनेन सन्मार्गे नियोजयितुम् इति न विदुर् एव ।  
 हि शब्दो ऽवधारणार्थः ।  
 यतस् त्वद्-रूपं देवादीनाम् अपि दुर्विज्ञेयम् अतः त्वम् एव जानासीत्याह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+सर्वमेतदिति । हे केशव ! हे ब्रह्मेशकार्यशक्तिप्रापक ! त्वं यत् इदानीं स्वात्मरहस्यं वदसि कथयसि तत् तदेव सर्वं संपूर्ण ऋतं अनुभवारूढं यथास्यात्तथा मन्ये जानामि । किं च यदुक्तं ‘न मे विदुः सुरगणाः प्रभवम्’ इति तदपि इदानीं प्रत्यक्षं अनुभवामीत्याह । हे भगवन् ! हे षड्गुणे छेच्क् (षड्गुणैश्वर्यसंपन्न) ! देवाः दीव्यंति ते देवाः दीव्यंति प्रकाशमाना भवंति ते देवाः चेत्यपरं दानवाः दनोः अपत्यानि पुमांसः दानवाः प्रजापतेरपत्यभूता अपि ते तव व्यक्तिं अभिव्यक्तिं न विदुः न जानंति । अनादित्वात् ।
 </details>

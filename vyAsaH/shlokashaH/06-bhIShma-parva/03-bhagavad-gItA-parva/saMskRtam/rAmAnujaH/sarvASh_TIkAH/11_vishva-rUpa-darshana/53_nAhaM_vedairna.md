@@ -464,3 +464,8 @@ are ordained as means. The shruti यमेवैष वृणुते establis
 
 Bhagavan to choose one is Bhakti only.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I (the Supreme Lord Sri-Krishna, in the Cosmic form ) can not be seen like this as you have seen now, either by the study and teaching of the Vedha-s, or by practicing austerities, or by giving gifts of charity, or by performing any number of the prescribed Vedhic Sacrifices (Yaaga-s etc..,).
+</details>

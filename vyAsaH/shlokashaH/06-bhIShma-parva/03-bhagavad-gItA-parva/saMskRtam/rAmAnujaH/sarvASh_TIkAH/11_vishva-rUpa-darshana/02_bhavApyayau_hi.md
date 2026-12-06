@@ -68,6 +68,12 @@ Here the term, 'hi' (verily) expresses the desire to have the vision which is go
 <details><summary>Govindacharya</summary>
 
 ‘In detail, verily, from Thee, O Lotus-eyed! have been heard by me, (the Whence of) the ingress and egress of beings, as also (Thy) eternal Majesty.’
+
+Likewise, beginning from the Seventh, up to the end of the Tenth Discourses, I have heard of Thee, O Lotus-eyed! the efflux of all beings from Thee, as well of their influx into Thyself, Paramātma.
+
+Avyayam=Exhaustless=Eternal.
+
+Māhātmyam=Majesty or Greatness consisting in being the Unrelate to all the related things, Sentient and Non-sentient; in Thy Supremacy, by reason of Thy countless glorious attributes of Omniscience, Omnipotence etc; in Thy being the all-Prop; in Thyself being the Director of every thought and every wink, and so on ad infinitum.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -318,4 +324,11 @@ loving devotion towards such Supreme Person. All the activities of all are contr
 can happen through HIS sankalpa only. Bhashyakarar says चिन्तित निमिषितादि सर्व प्रवृत्तिषु – he is  
 
 the motivator or actuator in every act whether of the mind or done volunatiryly or involuntarily such as blinking of the eye lids etc. That is the greatness of Bhagavan which Arjuna says he has heard directly from Bhagavan.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kamala-pathra-aksha! (the lotus-petal-eyed, Bhagavaan Sri-Krishna) The creation and dissolution of all beings, as coming from You, is heard by me in full detail and at great length. I have also heard of Your immutable (eternal and unlimited) greatness.
+
+(Bhagavaan Sri-Krishna’s greatness is that He is the Supreme Lord / Master / Seshi, of all Chethana-s and Achethana – Sentient and non-Sentient – all Souls and PrakRuthi. The Supreme Lord Sriman-Narayana is the principal driving force behind all our daily activities - thinking, eating, sleeping etc…, and He is the Master of Chith and Achith).
 </details>

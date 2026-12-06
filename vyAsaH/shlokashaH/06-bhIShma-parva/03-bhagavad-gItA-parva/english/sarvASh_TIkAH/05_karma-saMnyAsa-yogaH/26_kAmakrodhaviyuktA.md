@@ -35,9 +35,28 @@ title = "26 कामक्रोधवियुक्तानां"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Sages who are free from passion and anger, who have controlled their mind, and who have realized the Self, attain absorption in Brahman here and hereafter.
+
+Further, Sages etc, Sages or Sannyāsins, who are free from passion and anger, who have controlled their mind, and who have realized the Self,—attain absorption in Brahman here and hereafter, lit. both ways, i.e., whether living or dead. That is to say, they merge in Brahman not only after death but also while living.
 </details>
 
 <details><summary>Telang</summary>
 
 To the ascetics, who are free from desire and wrath, and whose minds are restrained, and who have knowledge of the self, the Brahmic bliss is on both sides (of death).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Released from lust and anger, the heart controlled, the Self realised, absolute freedom is for such Sannyâsis, both here and hereafter.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Peace of the ETERNAL lies near to those who know themselves, who are disjoined from desire and passion, subdued in nature, of subdued thoughts. (26)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The Peace of the ETERNAL lies near to those who know themselves, who are disjoined from desire and passion, subdued in nature, of subdued thoughts.(26)
+
+** कामक्रोधवियुक्तानां=कामात् च कोधात् च वियुक्तानाम्** from desire. and, from anger and (of) the disjoined; **यतीनाम्** of the controlled ascetics; **यतचेतसाम्= यतं चेतः येषाम् तेषाम्** controlled, mind, whose, of these; **अभितः** near; **ब्रह्मनिर्वाणं** Brahma-nirvâṇa; **वर्तते** exists; **विदितात्मनाम्=विहितः आत्मा येषाम् तेष तेषाम्** known, of selves, whose, of those.
 </details>

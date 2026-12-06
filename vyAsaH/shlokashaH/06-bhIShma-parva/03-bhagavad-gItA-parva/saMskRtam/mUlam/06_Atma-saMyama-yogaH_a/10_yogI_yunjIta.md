@@ -11,3 +11,9 @@ title = "10 योगी युञ्जीत"
 
 This verse is the same as Ch. V, verse 19 of the Vulgate. See above.
 </details>
+
+<details><summary>मूलम् - पालिमारु-पाठः</summary>
+
+योगी युञ्जीत सततमात्मानं रहसि स्थितः ।  
+एकाकी जितचित्तात्मा निराशीरपरिग्रहः॥१०॥
+</details>

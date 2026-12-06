@@ -94,5 +94,28 @@ The Lord explains the significance immediately afterwards:
 
 <details><summary>Govindacharya</summary>
 
-As are childhood, youth and senility in this body, so is translation to other bodies. No wise manfootnote{i.e., mukti must be the grandest of delusions; and the whole system of Vedāntism (a-dvaitism), all its texts and sayings, its precepts and promises, its āchārya and adhikārī (qualified pupil) are therefore built like a house (as Rāmānuja suggests) upon an imaginary mathematical line.” Dialogues on Hindu Philosophy p: 421. Ṣrī Yāmunāchārya argues thus :—To whom is Moksha? To jīv-ātma (individual soul)? But individual soul is to you a non-entity, so that Moksha is to an unreal jīva, which is a reductio ad absurdum. And therefore follow this advice when any one comes to preach you this kind of Moksha :—‘Aham-artha-vināṣaṣ-chet moksha-ity adhyavasyati, apasarῤed asau moksha-kathā-prastāva-gandha taḥ.’ Read also verse: 4, Decem: 8, Cent: 2, Vol: II. Bhagavad-vishaya. 1. Dhīra is translated as wise man from the root ‘dhiyā ramate.’} errs (or gets deluded) in that.
+As are childhood, youth and senility in this body, so is translation to other bodies. No wise man[^gov_v_2_13_1] errs (or gets deluded) in that.
+
+[^gov_v_2_13_1]: i.e., mukti must be the grandest of delusions; and the whole system of Vedāntism (a-dvaitism), all its texts and sayings, its precepts and promises, its āchārya and adhikārī (qualified pupil) are therefore built like a house (as Rāmānuja suggests) upon an imaginary mathematical line.” Dialogues on Hindu Philosophy p: 421. Ṣrī Yāmunāchārya argues thus :—To whom is Moksha? To jīv-ātma (individual soul)? But individual soul is to you a non-entity, so that Moksha is to an unreal jīva, which is a reductio ad absurdum. And therefore follow this advice when any one comes to preach you this kind of Moksha :—‘Aham-artha-vināṣaṣ-chet moksha-ity adhyavasyati, apasarῤed asau moksha-kathā-prastāva-gandha taḥ.’ Read also verse: 4, Decem: 8, Cent: 2, Vol: II. Bhagavad-vishaya. 1. Dhīra is translated as wise man from the root ‘dhiyā ramate.’
+
+As, dwelling in a single body itself, the dweller (ātmā) does not grieve at the transition taking place from infancy to youth &c., believing that in that transition the ātmā is in any way lost (i. e., affected), so no man who is wise will, similarly, regret at having to pass from one body to another, knowing that (as is the case in the single body) ātmā ever endures.
+
+What practically one has to do (in these circumstances) is this:—Ātmās are eternal. Bound down by deeds (karma)[^gov_2_13_1] done in the eternal past, they incarnate in bodies such as are determined[^gov_2_13_2] by karma; with these very bodies, they have to work out liberation from bondage by engaging in Ṣāstra-sanctioned works (karma) such as undertaking a war &c., appropriate to the (several) castes (in which they may find themselves born), but performing them with no desire for the ultimate fruit thereof.
+
+[^gov_2_13_1]: Karma is either past deeds or present work. Done with motive, it binds; motiveless, leaves one free.
+
+[^gov_2_13_2]: This is reaping what is sown.
+
+To men who are so environed, the experiences of pleasure and pain are unavoidable, inasmuch as they are the product of 'colds and heats'[^gov_2_13_3] which the senses sensate by coming in contact with external objects. Hence one needs tolerate such experiences happening to one during the prosecution, and until termination, of any work undertaken.
+
+[^gov_2_13_3]: The sense-contacts with external phenomena is sensations which are the sense-with-mind-contacts, 'cold-heat' &c., and then follow the reactions, pleasures and pains.
+
+This is explained in the following verse:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The Soul residing in a body, goes through various stages in life as childhood, youth and old age. So also the soul passes on to another body (after leaving this body) and a wise person is not deluded by this routine course of events.
+
+(Arjuna, you could accept a child becoming a youth, middle-aged man becoming an old man, but why then, you cannot accept the Soul leaving a body and accepting another body. Death is only for the body and not for the Soul. It is the beginningless Karma that forces the Soul to accept an appropriate body to go through the Karma-Phalam. Based on that Karma-Phalam, the Soul acquires a new body, which can be that of a god, a human, an animal or a plant. This process of transmigration from one-body-to-another continues, until the Soul is fortunate to attain Salvation and reach the lotus Feet of Bhagavaan Sri-Krishna in Sri-VaikunTam).
 </details>

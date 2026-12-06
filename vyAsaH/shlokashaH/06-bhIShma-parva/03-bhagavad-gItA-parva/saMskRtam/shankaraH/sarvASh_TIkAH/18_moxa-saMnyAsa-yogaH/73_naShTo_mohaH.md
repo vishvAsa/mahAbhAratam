@@ -211,6 +211,8 @@ The teaching of the Scripture is concluded. There-after, now in order to show th
 <details><summary>Mahadeva Sastri</summary>
 
 Destroyed is delusion, and I have gained recognition through Thy Grace, O Achyuta. I am firm, with doubts gone. I will do Thy word.
+
+Delusion: born of ajñána or ignorance, the cause of the whole evil of samsára, hard to cross like the ocean. I: who have sought Thy Grace. Recognition: of the true nature of the Self. When this recognition is obtained, then will all the ties of the heart be loosened.—This questioning and answering about the destruction of delusion shows conclusively what the purpose of a knowledge of the teaching of the whole Śàstra is, namely, the destruction of delusion and the attainment of a recognition of the Self. So the śruti (Chhà. Up. 7-1-3, 26-2) begins with the words "Not knowing the Self, I grieve" and then speaks of the loosening of all ties by means of Self-knowledge. There are also scriptural passages such as "The tie of the heart is broken" (Munḍ. Up. 2-2-8) and "To him who sees unity, what delusion is there, what grief?" (Ísa. Up. 7). I am firm: in Thy command. Do thy word: Arjuna means to say "Through Thy Grace I have achieved the end of life; I have naught to do,"
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -275,4 +277,16 @@ Destroyed is delusion, and I have gained recognition through Thy Grace, O Achyut
 न मे कर्तृत्वम् अस्ति, त्वद्-उपदेशतो मम कृतार्थत्वादित्यर्थः ।  
 एवं कृष्णार्जुन-संवादं धृतराष्ट्रं प्रत्युक्त्वा  
 ऽथ कथा-संबन्ध-प्रदर्शनार्थं संजय उवाच—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+नष्ट उच्छिन्नो मोहोऽज्ञानकृतो विपर्ययः । तन्नाशकमाह— स्मृतिर्लब्धा त्वत्प्रसादान्मया, यस्मात्त्वदुपदेशादात्मज्ञानं लब्धं सर्वसंशयानाक्रान्ततया प्राप्तम् । अतः सर्वप्रतिबन्धशून्येनात्मज्ञानेन मोहो नष्ट इत्यर्थः । हे अच्युत, आत्मत्वेन निश्चितत्वात् । वियोगायोग्यस्मृतिलम्भे सर्वग्रन्थीनां विप्रमोक्ष इति श्रुत्यर्थमनुभवन्नाह— स्थितोऽस्मि गतसंदेहः निवृत्तसंदेहः स्थितोऽस्मि युद्धकर्तव्यतारूपे त्वच्छासने; यावज्जीवं च करिष्ये वचनं तव भगवतः परमगुरोराज्ञां पालयिष्यामीति प्रयाससाफल्यकथनेन भगवन्तमर्जुनः परितोषयामास । अनेन गीताशास्त्राध्यायिनो भगवत्प्रसादादवश्यं मोक्षफलपर्यन्तं ज्ञानं भवतीति शास्त्रफलमुपसंहृतम् ऽतद्वास्य विजज्ञौऽ इतिवत् ।  
+ऽसमासः शास्त्रार्थः; कथासंबन्धमिदानीमनुसंदधानः
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+णेन इति शेषः । मम मोहः अनात्मविषयः अविवेकः नष्टः गतः सूर्यप्रकाशात् रात्रिगतं तम इव । किंच त्वत्प्रसादात् तव प्रसादः अनुग्रहः त्वत्प्रसादः तस्मात् मम स्मृतिः एक एव अहं आत्मा सर्वक्रियाशून्यः निर्विकार इति अनुसंधानरूपा स्मृतिः लब्धा प्राप्ता अहं गतसंदेहः सन् गतः ध्वस्तः संदेहः संशयः यस्य सः गतसंदेहः स्थितः अस्मि स्वरूपेण अवस्थानं प्राप्तोस्मि । इदानीं अहं तव उपदेशकर्तुः वचनं आज्ञां करिष्ये करिष्यामि अत्र संशयो नास्ति ।  
+ननु-मन्निकटे वर्तमानस्य तव देशांतरवृत्तश्रवणं कथं इत्याशंक्य हेतुत्वेन कारणत्वेन श्लोकं अवतारयति । व्यासेति । अहं तव निकटस्थः सन्नपि
 </details>

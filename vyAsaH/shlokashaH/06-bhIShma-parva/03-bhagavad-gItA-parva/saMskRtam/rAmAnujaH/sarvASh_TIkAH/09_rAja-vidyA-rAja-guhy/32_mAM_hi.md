@@ -297,3 +297,8 @@ Bhatta Bhashkara Bhashya - स्त्रिय: एव अज्ञा एव 
 
 Page 80 of 88 [[P81]] One who has the knowledge of the Real is called a Man even though such a person is by bodystructure a woman. One who does not have such knowledge is a woman even if bodily such a person looks a male.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna, PruTha’s son) By taking refuge in Me (by surrendering to Me with the due process of SaraNaagathi, through an Aachaarya who follows verbatim the SaraNaaagathi path), all persons born in any kind of family because of their sinful acts, or women, or people indulged in business and / or agriculture, and people engaged in labour or artisans working for some wages, will certainly attain the Supreme State of Liberation from the repeated and never ending cycles of Births-&-Deaths.
+</details>

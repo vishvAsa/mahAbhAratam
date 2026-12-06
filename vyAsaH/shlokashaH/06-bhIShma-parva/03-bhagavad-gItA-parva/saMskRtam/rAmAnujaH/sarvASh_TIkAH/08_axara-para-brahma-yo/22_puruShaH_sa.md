@@ -126,7 +126,79 @@ On account of the passage, 'He leads them to the Brahman' (Ibid., 4.15.5), which
 
 <details><summary>Govindacharya</summary>
 
-'Supreme is that Spirit (purusha), Pārtha! Who is attainable but by unswerving love; in Whom are all beings, by Whom is all this pervaded.'footnote{This is Īṣvara or the Third Postulate, vide Bh: Gī: VII-6.}
+'Supreme is that Spirit (purusha), Pārtha! Who is attainable but by unswerving love; in Whom are all beings, by Whom is all this pervaded.'[^gov_v_8_22_1]
+
+[^gov_v_8_22_1]: This is Īṣvara or the Third Postulate, vide Bh: Gī: VII-6.
+
+The Purusha, Supreme, is He in Whom all things reside, Who enters into all things; He who was declared in:—
+
+'Naught whatsoever, higher than I, Dhanañjaya! exists. Like unto a row of gems strung on a string, all this is threaded by Me.' (VII-7).
+
+'I am the Exhaustless, Superior to these' (VII-13).
+
+This is the Supreme Purusha, Who is accessible to unswerving love (bhakti) as declared already in:—
+
+'Whoso, with undivided mind, ever etc' (VIII-14).
+
+Next, the journey that is called Archir-ādi (or the spiritual road (beginning with light) which is common to both the knower of the true ātma (or soul-lover) and him who is devoted to Parama-Purusha (God-lover), is discoursed on :—
+
+That archir-ādi is the road by which both these kinds of devotees travel is declared in the Śruti. It is the road, travelled by which, there is no returning (or retracing). Says the Śruti, when treating on the Science of the Five Fires (Pañch-āgni-vidyā) thus :
+
+‘Those who know (ātma) to be thus ; and those again who meditate on Tapas[^gov_8_22_1] (Brahm = God) with Śraddhā[^gov_8_22_2] (Lakshmī = Mediatrix, in Me), in a retired place, reach (the deity of) Archiḥ = light ; from (the deity of) light, to (the deity of) day, etc.’[^gov_8_22_3]
+
+[^gov_8_22_1]: Tapas = Fatherhood of God.
+
+[^gov_8_22_2]: Śraddhā = Motherhood of God. Śraddhā-Tapas means the approaching of the Father through the Mother. Father is symbolical of Wisdom, Mother of Love. Vide note, 1, p: 6, and Lakshmī-Tantra for other esoteric interpretations.
+
+[^gov_8_22_3]: Chh: Up°: V-2-15.) (Tad ya itthm vidur, ye ch-eme2 raṇye Śraddhā Tapa-ity-upāsate ff.).
+
+That he who travels by the archir-ādi road, reaches Para-brahma, and that he returns not, is thus announced in the Śruti :
+
+‘He (the spirit or angel or cherub, named Amānava) conducts them (the redeemed souls) to Brahm………… Travelled by this road, they return not to this mortal round of existence.’[^gov_8_22_4]
+
+[^gov_8_22_4]: Chh: Up°: IV-15-6 (Sa enān Brahma gamayati………etena pratīpadyamānā imam mānavam āvartam n-āvartante).
+
+The Śruti : referring to :—
+
+‘Those who know it (ātma) to be thus,’[^gov_8_22_5] is not to be understood as having reference to those aspirants who follow the Prajāpati-declared Para-vidyā (or God-science or Wisdom), auxiliary to which they have to know ātma (or their own soul, first); for if it did refer to the God-seekers, then the mention of God-seekers or God-wisdom (Para-vidyā) again (immediately after the above-cited passage, viz:—
+
+[^gov_8_22_5]: Chh: Up°: V-10-1. (Tad ya ittham viduḥ).
+
+‘And those who meditate on Śraddhā-united Tapas or Mother-Father God)’[^gov_8_22_6] would be superfluous and meaningless.
+
+[^gov_8_22_6]: Chh: Up°: V-10-1 (ye ch-emez raṇye Śraddhā-Tapa ity upāsate).
+
+In the texts of Pañch-āgni-vidyā, viz:—
+
+‘Thus do the waters come to be designated as the Purusha, in the fifth oblation’ etc.,[^gov_8_22_7] and,
+
+[^gov_8_22_7]: Chh: Up°: V-9-1 (Iti tu pañchamyām āhutāv āpaḥ purusha-vachaso bhavanti).
+
+‘Those of righteous deeds, those of iniquitous deeds’ etc.,[^gov_8_22_8] have reference to the (physical) forms alone like man etc., fashioned according to virtuous or wicked deeds, out of waters in conjunction with other elements, and that ātma is but in association with those forms. After thus declaring the distinction between Intelligent and Non-intelligent Principles, then next, the Śruti:—
+
+[^gov_8_22_8]: Chh: Up°: V-10-7 (Ramaṇīya-charaṇāḥ kapūya-charaṇāḥ).
+
+‘Those who know it (ātma) thus......join (the road of) Archiḥ; and return not to this whirl of mortal existence etc’,[^gov_8_22_9]
+
+[^gov_8_22_9]: ‘Ye ittham viduḥ,’ Chh: Up°: V-2-15.
+
+Teaches that the non-intelligent nature (matter) is a thing fit to be discarded, and the intelligent nature (ātma) is the thing fit to be espoused; so that it is learnt that,
+
+‘Those who understand it (ātma) thus’[^gov_8_22_10] are those (the soul-seekers) who go by the road of Archiḥ, and return not.
+
+[^gov_8_22_10]: ‘Ye ittham viduḥ,’ Chh: Up°: V-2-15.
+
+The passage,—‘He conducts these to Brahm,’[^gov_8_22_11] as meaning ‘Brahm is attained,’ is applicable to both the aspirant for the realization of pure ātma-essence (or soul-seeker), and the aspirant devoted to Parama-purusha (or God-seeker), in the light that the mode of meditation for the former also consists in the contemplating of matter-exempt ātma-principle, as Brahm-ensouled, and in the relation that ātma is essentially leige to Brahm.[^gov_8_22_12] This holds conformably to the Vedānta-axiom called the tat-kratu-nyāya [or the truth 'that the like effort begets like result; and therefore when Brahm is to be the fruit of a devotee, he should have devoted himself to contemplation of Brahm. In the present case, when the fruit Brahm,—as declared in; 'He conducts those to Brahm,'—is mentioned, it is inferred that the soul-seeker's contemplative mode involves contemplation of Brahm. How he contemplates on Brahm was mentioned, viz., he contemplates on Brahm as ancillary to ātma,—ātma (Soul) being his chief aim,—whereas the God-seeker's contemplation is Brahm Itself, with his soul as ancillary to Brahm,—Brahm (God) being his sole Aim, not ātma (soul)].
+
+[^gov_8_22_11]: Chh: Up°: V-10-7 (Ramaṇīya-charaṇāḥ kapūya-charaṇāḥ).
+
+[^gov_8_22_12]: This is a very difficult passage to understand. It is enough here to state that the soul-seeker contemplates on soul in its relation to God; whereas the God-seeker contemplates on God in His relation to soul.
+
+As regards meditation being of the nature that ātma shall therein be regarded as by essence standing in the relation of fealty to the Sovereign God, authority is found in the Śruti:
+
+‘Who (Brahm) abides in ātma (as Soul……), of Whom ātma is body etc.’[^gov_8_22_13]
+
+[^gov_8_22_13]: Bṛi: Up°: V-7-22, Kāṇva-pāṭha (Ya ātmani tishṭhan……yasy-ātma śarīram &c.)
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -270,4 +342,11 @@ slokas is the bhava.
 
 येन च परेण पुरुषेण सर्वमिदं ततम् – This is as per Shruti pramanas – यस्मात् परं नापरमस्ति किञ्चित् (श्वे. 3-9,  
 महा) and तेनेदं पूर्णं पुरुषेण सर्वम् (श्वे. 3-9).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The goal is to attain that Supreme Person (Purusha, Bhagavaan, the Supreme Lord Sri-Krishna, exactly the same as Lord Sriman-Narayana) through unalloyed devotion (single-minded Bhakthi-Yoga– pure loving devotion, with no expectations of any kind). That Supreme Person, Bhagavaan Sri-Krishna, pervades this whole universe, in whom all beings (animate and inanimate), abide.
+
+(Chandhogya Upanishat 5-9-1 says that - in the fifth oblation, the waters will become Purusha - “इति तु पञ्चम्याम् आहुताव् आपः पुरुष-वचसो भवन्तीति…“ ॥)
 </details>

@@ -35,4 +35,25 @@ title = "57 चेतसा सर्वकर्माणि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Resigning mentally all actions to Me, regarding Me as the supreme goal, and resorting to Yoga through the intellect, ever fix your mind on Me.
+
+Since it is so, therefore Resigning etc. Resigning, offering, mentally all actions to Me, regarding Me as the supreme goal, the highest end of life to be attained, retsoring to Yoga through the intellect, whose nature is determination, ever, i.e., even while performing work, fix your mind on Me alone in the manner stated in. “The ladle is Brahman, the oblation is Brahman” etc. (IV 24).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Resigning mentally all deeds to Me, having Me as the highest goal, resorting to Buddhi-Yoga do thou ever fix thy mind on Me.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Renouncing mentally all works in Me, intent on Me, resorting to the yoga of discrimination[^361] , have thy thought ever on Me.(57)
+
+[^361]: "Buddhi-yoga."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Renouncing mentally all works in Me, intent on Me, resorting to the yoga of discrimination have thy thought ever on Me.(57)
+
+**चेतसा** with the mind; **सर्वकर्माणि** all actions; **मयि** in me; **सन्यस्य** having renounced; **मत्परः** intent on me; **बुद्धियोगम्** the yoga of reason; **उपाश्रित्य** having taken refuge in; **मच्चित्तः = मयि चित्तं यस्य सः** in me, mind, whose, he; **सततं** always; **भव** be.
 </details>

@@ -37,6 +37,16 @@ The Lord said He does not hate the effects of Sattva, Rajas and Tamas known as i
 <details><summary>Govindacharya</summary>
 
 'He (the man who has crossed the qualities) is one, Pāṇḍava! who is exempt from hate, when lucidity, activity and folly prevail; who, when they prevail not, desireth them not.'
+
+The Blessed Lord answers:
+
+Prakāśa=lucidity, or brightness of, disposition, the effect of Satvam.
+
+Pravṛitti=Effort or activity or the disposition to engage in active work, is the effect of Rajas.
+
+Moha=Folly or infatuation or having a distorted disposition, is the effect of Tamas.
+
+Things external to ātma are of a two-fold character, the one which men desire to have; the other which they hatefully shun. (The sign by which one may understand that he is above the qualities is that of his) not feeling a hatred when lucidity etc., may be found to be prevailing regarding things unwished for, and not feeling a longing when they (lucidity etc.,) may be found to be not prevailing regarding things wished for.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -168,4 +178,11 @@ becomes इष्टसाधन in respect of medicines etc.
 मोह – Leads to अनिष्ट when it generates wrong knowledge such as what is favourable as  
 
 unfavourable and vice versa.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “O Paandava! (King Paandu’s son, Arjuna) That person who crossed beyond the three GuNa-s does not hate illumination, nor activity and not even delusion, when they are present. Nor, such a person will crave for those very same things when they are not present there.
+
+(illumination is knowledge due to Saththva-Guna, activity is due to Rajo-GuNa, and delusion is due to Thamo-GuNa. Both hatred and longing for anything, be it the three-GuNa-s or their effects, is not conducive for Self-realization or for God-Realization. So, a Realized person does not hate any of the three GuNa-s or their manifestations, nor crave for them if they are not manifested, but will only focus on how to get Liberation).
 </details>

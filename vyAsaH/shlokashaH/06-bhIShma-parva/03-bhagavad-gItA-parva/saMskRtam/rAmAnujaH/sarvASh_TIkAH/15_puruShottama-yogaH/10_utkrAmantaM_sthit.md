@@ -77,6 +77,10 @@ However, those who possess the eye of knowledge, i.e., have the knowledge concer
 <details><summary>Govindacharya</summary>
 
 'The unenlightened perceive not (it, the soul), the Guṇa-conjoined quitter, dweller, enjoyer; but they perceive,—the wisdom-eyed.'
+
+Vimūḍhāḥ = the unenlightened = those who fancy the corporeal outward configuration, man etc., to be the soul; and these perceive not the soul itself—which is guṇa-conjoined i. e., is bound into the conditions of man and other guṇa-full matter-moulded forms,—or as it which is discover'd to quit such corporeal forms,—or as it which is seen to abide in such forms,—or as it which is seen to enjoy or taste of guṇa-sated sense-objects,—or as it which is distinct from all human and other matter-made fleshly forms, or as it which is essentially intelligent (jñānaik-ākāram).
+
+Jñāna-chakshushaḥ = The wisdom-eyed: are those who are enlightened as to how ātma-nature differs from body-forms. And these perceive ātma in its essential nature, wherever it may dwell or whatever it may be doing.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -322,4 +326,11 @@ the bhaava.
 see Atman as the vyavahara is I eat, I see etc addressing Atman as differently only. The answer is they do not perceive the Self of the nature of only consciousness and as different from bodies of human and others.
 
 विमूढा: - This applies to the wrong knowledge about the nature of body and nature of Atman.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The deluded person can NOT perceive the Self, when It is conjoined with the GuNa-s, either when departing from the body, or while staying in the body or while experiencing the Karma-Phalam. Only those who are blessed with the Jnaana-Nethra (the Eye-of-Knowledge) can see the Soul (and the Super-Soul Bhagavaan Sri-Krishna).
+
+(The deluded are those who are under the misconception that the body is the Self. The wise are those who are endowed with the Eye-of-Knowledge, who can differentiate between the body and the Soul and the Supreme Lord Sriman-Narayana. The Supreme Lord – Bhagavaan Sri-Krishna is within every Soul, as Antharyaami, in every being – be they a god, or a human or an animal or a tree - pipiilika-aadhi-Brahma-paryantham – from an insignificant worm, all the way upto the Creator – the four-faced Brahma, as given in Bhagavad-Gita 18-61).
 </details>

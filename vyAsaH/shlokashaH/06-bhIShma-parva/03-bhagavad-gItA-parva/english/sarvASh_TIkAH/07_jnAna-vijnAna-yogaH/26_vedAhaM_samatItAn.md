@@ -35,9 +35,33 @@ title = "26 वेदाहं समतीतानि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I know, O Arjuna, all beings past, present and future, but nobody knows Me.
+
+It has been said (by the Lord), "Not knowing My supreme nature, the ignorant" etc., (VII. 24). By showing that very supreme nature of His as consisting in His omniscience, just the ignorance of others is being stated (by the Lord): I know, etc. I know all beings immovable and movable of all times—past, those that have perished, present and future, that are yet to come into existence; for as is well known, Māyā rests on Me, and it cannot delude the person on whom it rests. But nobody knows Me, being deluded by My Māyā. It is indeed well known in this world that Māyā is subservient to the person on whom it rests, while it deludes others.
 </details>
 
 <details><summary>Telang</summary>
 
 I know, O Arguna! the things which have been, those which are, and those which are to be. But me nobody knows.
+</details>
+
+<details><summary>Ganguli</summary>
+
+I know, O Arjuna, all things that have been past, and all things that are present, and all things that are to be. But there is nobody that knoweth me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I know, O Arjuna, the beings of the whole past, and the present, and the future, but Me none knoweth.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I know the beings that are past, that are present, that are to come, O Arjuna, but no one knoweth Me.(26)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+I know the beings that are past, that are present, that are to come, O Arjuna, but no one knoweth Me.(26)
+
+**वेद** know; **अहं I**; **समतीतानि** past; **वर्तमानानि** present; **च** and; **अर्जुन** O Arjnna; **भविष्याणि** future; **च** and; **भूतानि** beings; **मां** me; **तु** indeed; **वेद** knows; **न** not; **कश्चन** any one.
 </details>

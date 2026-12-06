@@ -53,7 +53,15 @@ Thus there are four stages of devotion to knowledge, each stage being perfected 
 
 <details><summary>Govindacharya</summary>
 
-‘His will is installed, who like the tortoise indrawing its limbs, abstracts the senses from their pursuit after objects of sense.’footnote{This stage is called Yatamāna Samjñā.}
+‘His will is installed, who like the tortoise indrawing its limbs, abstracts the senses from their pursuit after objects of sense.’[^gov_v_2_58_1]
+
+[^gov_v_2_58_1]: This stage is called Yatamāna Samjñā.
+
+When one, in the manner of the tortoise contracting its members, indraws his senses running out to contact their sensual objects of pleasure, and who pins his mind to (think on) ātmā, he also is a ‘sthita-prajñaḥ.’
+
+These are the four stages of wisdom-culture (or will-culture), each of which developes, in order, back from its precedent stage.
+
+The difficulty of following this wisdom-course and how to attain the same is now stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -208,4 +216,9 @@ So, the four questions asked in the sloka स्थितप्रज्ञा�
 किमासीत, व्रजेत किम् – are answered thus:  
 आत्मरतित्वं तस्य स्वरूपम्, 2. तस्य तदेकभाषणम्, 3. तदनुसन्धानरूपं तदासनम्, and 4. तत् प्राप्त्यर्थ-  
 प्रवृत्तिरूपं तस्य व्रजनम्.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“When a person can withdraw all the senses (jnana-indhriyaas - Thvak, Chakshu, Srothra, Jihva and GhraaNa – skin, eyes, ears, tongue and nose) from the sense-objects (SparSa, Ruupa, Sabdha, Rasa and Gandha – touch, form, sound, taste and smell), similar to a turtle withdrawing its limbs into its shell, then that person’s wisdom is said to be well established. (This is the first stage of a sThitha-Prajna, lower than the stage given verse-57, beginners stage - withdraw the senses from the sense-objects).
 </details>

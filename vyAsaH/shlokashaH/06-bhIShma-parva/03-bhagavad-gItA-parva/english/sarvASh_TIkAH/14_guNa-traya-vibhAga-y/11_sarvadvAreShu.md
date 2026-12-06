@@ -35,9 +35,30 @@ title = "11 सर्वद्वारेषु"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 When through all the sense-openings in this body the light of knowledge radiates, then indeed one should know that Sattva predominates.
+
+Now the chacteristics of developed Sattva etc. are being described in the three verses beginning with: When through etc. When through all the sense-openings, viz., the ears etc., in this body, the seat of experience for the soul, the light of knowledge concerning sound, etc., radiates, manifests, then by this characteristic, viz., the light, one should know, understand, that Sattva predominates. The word Uta (‘so forth’) suggests that one should know it through signs such as happiness as well.
 </details>
 
 <details><summary>Telang</summary>
 
 When in this body at all portals light (that is to say) knowledge prevails, then should one know goodness to be developed.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+When through every sense in this body, the light of intelligence shines, then it should be known that Sattva is predominant.
+
+> *Note:* Every sense—lit., all the gates. All the senses are for the Self the gateways of perception.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+When the wisdom-light streameth forth from all the gates of the body, then it may be known that Harmony is increasing.(11)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+When the wisdom-light streameth forth from all the gates of the body, then it may be known that Harmony is increasing.(11)
+
+** सर्वद्वारेषु=सर्बेषु द्वारेषु** (in) all, in gates; **देहे** in the body; **अस्मिन्** in this; **प्रकाशः** light; **उपजायते** is born; **ज्ञानं** wisdom; **यदा** when; **तदा** then; **विद्यात्** let (him) know; **विवृद्धं** increased; **सत्वं** harmony; **इति** thus; **उत** indeed.
 </details>

@@ -78,6 +78,10 @@ and so 'rests unshaken,' i.e, does not act in accordance with the effects of the
 <details><summary>Govindacharya</summary>
 
 'Sitting unconcerned, whoso is by qualities not ruffled, whoso calmly reflects: "the qualities revolve," is not disturbed.'
+
+Like one unconcerned (udāsinavat), because his delight consists in ātma-vision, and therefore he is indifferent to anything else.
+
+Whoso is never agitated by desires and aversions which the qualities beget; and who keeps silent by reflecting: 'It is natural for the qualities to parade themselves as lucidity (prakāśa) etc.,' is never disturbed i. e., does not allow himself to be impelled to act as the qualities would provoke him so to act.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -250,4 +254,11 @@ thinking ‘what do I have to do if satva and others are simply doing their work
 अवतिष्ठति – The word is actually आत्मनेपद and should be अवतिष्ठते but it is आर्षप्रयोग so as not to  
 
 break the chandas. In bhashya it is atmanepadi.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such a person, who is satisfied with the vision of the Self / Super-Self, is indifferent, (not concerned) and undisturbed by the effects of the three GuNa-s. That person is aware that it is the GuNa-s that are acting and remains very calm and unperturbed.
+
+(Such persons are always immersed in the task of Self-realization and / or Bhagavaan-realization and their only satisfaction is the Knowledge that the Self is different from the body and its GuNa-s. They do not act according to the effects of the three GuNa-s that are appearing as illumination, activity and delusion, but will only think of Mukthi).
 </details>

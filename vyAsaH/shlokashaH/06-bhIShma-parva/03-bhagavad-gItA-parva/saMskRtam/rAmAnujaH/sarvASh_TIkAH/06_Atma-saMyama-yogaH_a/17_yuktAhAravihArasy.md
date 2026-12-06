@@ -64,4 +64,15 @@ The 'yoga which destroys all sorrows,' i.e., unties bondages, is successfully pr
 <details><summary>Govindacharya</summary>
 
 'Meditation becomes the woe-destroyer to him who is careful in food and careful in exercise; who carefully employs himself in works, and who regulates sleep and waking.'
+
+Over-eating or never eating are both prejudicial to meditation (Yoga). So are excessive activity and complete inactivity. So are inordinate sleeping and over-vigilance. So are over-work (to exhaustion) and so idleness.
+
+To him, who is discreet in food and exercise, who does not fatigue himself (in life's multifarious avocations), and who is regular in sleep and waking, meditation becomes the exterminator of all afflictions, i. e., the untier of all (material) bondages.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Karma-Yoga is for that person who maintains appropriate and regulated habits with regards to eating, recreation, all actions, sleeping and keeping awake. Then only that Karma-Yoga becomes perfect, and all sorrows are wiped out for that person.
+
+(Karma-Yoga is to UN-TIE all our Samsaara-banDhana-s and help us make progress in spiritual life, to attain Salvation. That Karma-Yoga is possible when everything is done in an appropriate way, be it eating or recreation, or all actions done, or sleeping or keeping awake. Material world is only filled with sorrows – someone losing their father, mother, husband, wife, children, property etc.., and the only way to come out of the sorrows of the material world is by attaining that Sri-VaikunTam, the abode of the Supreme Lord Sriman-Narayana. The easiest and guaranteed way to attain Salvation is through Total Surrender – SaraNaagathi as given Bhagavaan Sri-Krishna in B.G-18-66, through an Aachaarya who offers our Soul at the Holy Feet of Bhagavaan Sri-Krishna.
 </details>

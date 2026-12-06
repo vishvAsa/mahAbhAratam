@@ -114,6 +114,10 @@ title = "37 अयतिः श्रद्धयोपेतो"
 <details><summary>Mahadeva Sastri</summary>
 
 He who strives not, but who is possessed of faith, whose mind wanders away from Yoga,—having failed to attain perfection in Yoga, what end, O Krishna, does he meet ?
+
+On engaging in the practice of Yoga, all works which are the means of attaining success in this world and in the other world have been renounced, while the right knowledge, which is the result of perfection in Yoga and which is the means to moksha, has not yet been attained; and the Yogin’s mind strays away from the path of Yoga at the time of death. Arjuna thought that such a man would meet destruction and therefore asked:
+
+He has faith in the efficacy of Yoga but does not strive in the path of Yoga ; and during the last moments of life his mind wanders away from Yoga, with memory lost. Having failed to attain the fruition of Yoga—namely, right knowledge—what end does such a man meet ?
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -131,4 +135,9 @@ He who strives not, but who is possessed of faith, whose mind wanders away from 
 योगाभ्यासाप्रयत्नवान्, अत एव योगाच् चलित-मानसो भ्रष्ट-स्मृतिः सन् योगी  
 योगफलसिद्धिं कैवल्यम् अप्राप्य कां गतिं गच्छति ।  
 प्रश्नाभिप्रायं प्रकटयति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ऽअयतिरिति । हे कृष्ण ! हे सदानंदरूप ! पूर्वं प्रथमं श्रद्धया आस्तिक्यबुद्ध्या उपेतः सन् युक्तः सन् योगे प्रवृत्तः सन्नपि पश्चात् अयतिः सन् यततीति यतिः न यतिः अयतिः प्रयत्नशिथिलः सन् योगात् योगाभ्यासात् चलितमानसः चलितं योगफलं अप्राप्तं मानसं यस्य सः चलितमानसः तथोक्तः सन् योगसंसिद्धिं योगस्य संसिद्धिः पुनरावृत्तिरहितं ज्ञानं योगसंसिद्धिः तां अप्राप्य न प्राप्य तत्त्वज्ञः मृतः सन् कां गतिं गम्यत इति गतिः तां गतिं फलं वा सुगतिं वा दुर्गतिं गच्छति प्राप्नोति कर्मणां परित्यागात् चेत्यपरं ज्ञानस्य अनुत्पत्तेः ।
 </details>

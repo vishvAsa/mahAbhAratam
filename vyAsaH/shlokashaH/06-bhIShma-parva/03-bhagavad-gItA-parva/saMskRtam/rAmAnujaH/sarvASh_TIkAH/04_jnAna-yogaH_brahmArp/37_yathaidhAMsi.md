@@ -94,3 +94,8 @@ Page 94 of 105
 
 out one experiencing the fruits even if it takes hundreds of crores of kalpas. So jnana can only delay the fruits of karmas and how can it destroy is the doubt. Purvamimamsakas and Jains both accept that karmas cannot be got rid of without experiencing the fruits. This sloka answers this doubt. In the previous sloka it was told that a knower of Atman would cross over the ocean of karmas. Then there could be a possibility that he may enter into it again. In order to eliminate such doubts, it is made clear here that it is destroyed just as fuel sticks are completely destroyed by a glowing fire. So there is no possibility of karmas becoming active again. Destroying karmas here means making them not give the fruits.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! Just as a raging fire can reduce all the firewood into ashes, Jnaana - the fire of Knowledge, can wipe out all our Karma (all Karma-Phalam we accumulated over the past Billions of lives and the Sanchitha-Karma we have to go through in the next Millions of lives, will be reduced to ashes by Jnaana of the Supreme-Self, the Supreme Lord, Bhagavaan Sri-Krishna, when we do SaraNaagathi through an Aachaarya).
+</details>

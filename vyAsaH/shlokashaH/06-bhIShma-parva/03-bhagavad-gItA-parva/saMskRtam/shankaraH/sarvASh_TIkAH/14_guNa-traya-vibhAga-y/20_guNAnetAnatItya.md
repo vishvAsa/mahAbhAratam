@@ -188,6 +188,10 @@ This is the idea. Getting a clue to a estion from the statement that one experie
 <details><summary>Mahadeva Sastri</summary>
 
 Having crossed beyond these three guṇas, which are the source of the body, the embodied one is freed from birth, death, decay and pain, and attains the immortal.
+
+The wise man crosses, while still alive, beyond the three guṇas which constitute the upàdhi of Mâyá[^ms_14_20_1] and the seed out of which the body is evolved. He is emancipated, while still alive, from birth, death, decay and pain, and attains to immortality: in this way he attains to My being.
+
+[^ms_14_20_1]: The three guṇas are the constituents of Mâyà, the upàdhi, and are the source of all evil.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -214,4 +218,25 @@ Having crossed beyond these three guṇas, which are the source of the body, the
 जीवन्नेव विमुक्तः सन् अमृतं भूमानन्द-लक्षणं कैवल्यम् अश्नुते ।  
 गुणान् एतानतीत्यामृतमश्नुत इति प्रश्न-बीजम् उपलभ्य  
 गुणातीत-लक्षणं तद् आचारं गुण-त्यागोपायं च बुभुत्सुरर्जुन उवाच—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+कथं ब्रह्मभावम् अधिगच्छतीत्युच्यते-गुणानेतानिति । देही देहसमुद्भवान् समुद्भवन्ति एभ्य इति समुद्भवाः, देहानां समुद्भवा देहसमुद्भवास्तान्, देहोत्पत्तिबीजभूतान् एतान् यथोक्तान्-त्रीन् गुणान् सत्त्वरजस्तमांसि अतीत्य अतिक्रम्य जीवन् एव जन्ममृत्युजरादुःखैः संसारदुःखैर्विमुक्तः सन् अमृतम् अश्नुते । एवं ब्रह्मभावं विद्वान् अधिगच्छतीत्यर्थः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+देहसमुद्भवान्देहोत्पत्तिहेतुभूतानेतान्त्रिगुणानतीत्य तत्त्वज्ञानेन बाधित्वा जन्ममृत्युजरादुःखैर्विमुक्तो जीवन्नेव अमृतं मोक्षं प्राप्नोति ॥  
+ऽगुणानेतानतीत्यामृतमश्नुतेऽ इति श्रुत्वा गुणातीतलक्षणं बुभुत्सुः,
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+मद्भावं गच्छति इति उक्तं तदेव दर्शयति । गुणानेतानिति । देही देहोऽस्यास्तीति देही विवेकी एतान् प्रकृतान् गुणान् सत्त्वादीन् अतीत्य अतिक्रम्य अनात्मत्वेन त्यक्त्वा जन्ममृत्युजरादुःखैः जन्म च मृत्युश्च जरा च दुःखं च जन्ममृत्युजरादुःखानि तैः जन्म जनकजननीरेतोग्धिरोत्पत्तिः । मृत्युः शरीरवियोगः । जरा वलीपलिताश्वेतालकालंकारवती । दुःखं आध्यात्मिकादिभेदभिन्नम् । जन्ममृत्युजरादुःखैः विमुक्तः सन् जीवन् असंस्पृष्टः सन् प्रारब्धकर्मणि क्षीणे सति अमृतं जन्ममरणरहितं स्वस्य वास्तवं रूपं ब्रह्म अश्नुते प्राप्नोति । तद्रूपो भवतीत्यर्थः । कथंभूतान् गुणान् । देहसमुद्भवान् गुणत्रयकार्यत्वात् देहस्य समुद्भवो येभ्यस्ते देहसमुद्भवाः तान् यद्वा बीजतरुन्यायेन अन्योन्यहेतुत्वात् देहात् समुद्भवो प्रादुर्भावो येषां ते देहसमुद्भवाः तान् देहसमुद्भवान् ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+गुणानिति । देहसमुद्भवान्देहस्य कारणभूतान् ।
 </details>

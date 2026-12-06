@@ -57,4 +57,11 @@ Has your delusion caused by ignorance, been dispelled - that ignorance deluded b
 <details><summary>Govindacharya</summary>
 
 'Has this been heard by thee, Pārtha! with one-pointed mind? Has thy ignorance-bred folly, Dhanañjaya! vanished?
+
+Has this Exposition (of Spiritual Doctrines) made by Me been heard by thee with close attention? Ignorance-bred folly=Ignorance or want of wisdom making thee fatuous enough so as to make thee say: 'I will not fight' (Bh: Gi. II-9).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (Arjuna), did you hear this (what I spoke to you - Bhagavad-Gita) with a focused mind and with utmost concentration? Has your delusion due to ignorance (that I will not fight), disappeared (destroyed, wiped out), O Dhanamjaya! (Arjuna)?
 </details>

@@ -196,6 +196,12 @@ Since the father himself becomes the son, therefore the son also is called tata.
 O Pârtha, neither in this world nor in the next is there destruction for him ; none, verily, who does good, My son, ever comes to grief.
 
 Having attained to the worlds of the righteous, and having dwelt there for eternal years, he who failed in Yoga is reborn in a house of the pure and wealthy.
+
+He who has failed in Yoga will not be subject to a lower birth than the present one either here or hereafter. My son : [Sk. ‘tàta’ is translated into ‘son’]. ‘Tàta’ in Sanskrit means ‘father’ because the father propagates (Sk, root ‘tan’) himself in the form of his son. Since thus the father himself is the son, the son also is called tàta. Even a disciple, though not a son, is addressed as son because he is like a son.
+
+What, then, will happen to him ?
+
+This is said, as the context shows, of a samnyâsin engaged in the path of (Dhyàna-) Yoga. The righteous : those who worship by the asva-medha or horse-sacrifice, &c. Having completely enjoyed the pleasure (he is entitled to) in such a world, he is reborn in a house of the pure and wealthy. The pure : acting according to the prescribed rules.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -262,4 +268,21 @@ Having attained to the worlds of the righteous, and having dwelt there for etern
 ‘पितेव पुत्रः पुत्रवच्छिष्यः’ इति वचनात् शिष्यो ऽपि तात उच्यते ।  
 शिष्य-पालनार्थं तातेति संबुद्धिर् इत्यर्थः ।  
 इहामुत्र च विनाश-रहितो यदि योग-भ्रष्टः, तदा कं लोकं प्राप्य पुनर्-आवर्तत इति तत्राह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+तस्य यथाशास्त्रमनुष्ठितसर्वकर्मसंन्यासस्य सर्वतो विरक्तस्य श्रवणादि कुर्वतो मध्ये मृतस्य योगभ्रष्टस्य इह अमुत्र च विनाशोऽनिष्ठावार्तिः न विद्यत एव । इहानिष्टं नामोभयभ्रष्टोऽयमिति शिष्टजनगर्हारूपम् , अमुत्रानिष्टं तु नरकपातः ; तदुभयमपि नास्ति । तत्र हेतुः— न हीति । हि यस्मात् कल्याणकृच्छास्त्रविहितकारी कश्चिदपि दुर्गतिमकीर्त्तिं निरयरूपां वा न गच्छति । किमु वक्तव्यं निरतिशयकल्याणकृदयं दुर्गातिं न गच्छतीति ? तातेति स्नेहात्सल्यसंबोधनम् ।  
+तर्हि कीदृशी तस्य गतिः ? तन्नाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+गोप्यमपि त्वदुद्देशेन कथयामि तस्य श्रद्धाअत्त्र्योगे प्रवृत्तस्य यथाशास्त्रं कृतसर्वकर्मसंन्यासस्य वेदांतश्रवणादि कुर्वतः अंतराले मृतस्य इह अस्मिन् मनुष्यलोके वक्ष्यमाणप्रकारेण विनाशः अनिष्टं नास्त्येव । हीति अव्ययं विकल्पे । हि अथवा अमुत्र परलोके विनाशः अनिष्टं नास्त्येव । हे तात! इति लोकररीत्या लालयन् संबोधयति । कश्चिदपि कल्याणकृत् कल्याणं परमपुरुषार्थं करोति साधयतीति कल्याणकृत् दुर्गतिं दुष्टा चासौ गतिश्च दुर्गतिः तां दुर्गतिं इह अकीर्ति परत्र कीटकादिरूपां नारकीं योनिं न गच्छति न प्राप्नोति । अयं तु सर्वोत्कृष्ट एव सन् दुर्गतिं न गच्छति इति किमु वक्तव्यम् ।  
+मंदाभ्यासवतः योगभ्रष्टस्य गतिं उक्त्वा इदानीं चिरकालाभ्यस्तस्य योगभ्रष्टस्य गतिमाह । अथवेति । अथेत्यनंतरं
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+श्रीभगवानुवाच - पार्थेति । पार्थ ! नैवेह लोके नामुत्र परस्मिꣳल्लोके वा विनाशस्तस्य विद्यते नास्ति । नाशो नाम पूर्वस्माद्धीनजन्मप्राप्तिः, स योगभ्रष्टे नास्तीति । न हि यस्मात् कल्याणकृच्छुभकृत्कश्चिद्दुर्गतिं कुत्सितां गतिं हे तात-तारयिताऽऽत्मानं पुत्ररूपेणेति पिता तात उच्यते, पितेव पुत्र इति पुत्रोऽपि तात उच्यते- (शिष्योऽपि पुत्र उच्यते) -गच्छति प्राप्नोति ।
 </details>

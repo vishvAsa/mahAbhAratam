@@ -68,6 +68,10 @@ He teaches that this changing preponderance of the Gunas can be inferred from th
 <details><summary>Govindacharya</summary>
 
 'Overpowering Rajas and Tamas, Bhārata! Satvam prevails; Rajas, similarly, over Satvam and Tamas; and Tamas, over Satvam and Rajas'.
+
+If Satvam and other qualities are the natural qualities of matter which organizes into forms known as bodies,—then it is evident that they all dwell together in matter. How then do they each give birth to consequences so very conflicting with each other? Reply:
+
+It is admitted that all the three, Satvam etc., are qualities attaching to matter-bound Souls. But owing to conditions imposed by past karma, and determined further by the varieties of food eaten for supporting the body, Satvam and other qualities so exist as one to predominate over the other, or working at cross purposes to each other; sometimes Satvam subordinating Rajas and Tamas, sometimes Rajas, and at other times Tamas.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -294,4 +298,11 @@ preponderates. It is like ततो देवा अभवन् परासु
 And this teaching of उद्भव-अभिभव is mainly to get rid of rajas and tamas – observes Swamy  
 
 Deshikan.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bhaaratha! (Arjuna, born in the Bharatha-VamSa) Saththva GuNa dominates when it overpowers Rajas and Thamas. Likewise, Rajas is dominating by over-powering Saththva and Thamas and Thamas preponderates prevailing over Saththva and Rajas.
+
+(The three GuNa-s – Saththva, Rajas and Thamas are inherent in PrakRuthi – Nature. From PrakRuthi, the body is manifested. The Self, compounded with the PrakRuthi, in the form of a body of a god or a human or an animal, or a plant, exhibits the three GuNa-s as and when they are in ascendance, due to aneka-koti-puurva-janma-karma-vaasana-s. One of the three GuNa-s will dominate over the other two GuNa-s in the respective Saaththvic, Raajasic and Thaamasik modes. It is also the type of food that we eat, that makes one of the three GuNa-s to overpower the other two GuNa-s).
 </details>

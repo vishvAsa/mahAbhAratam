@@ -145,7 +145,74 @@ Then, in order to prove that the nature of both is identical and that it is such
 
 <details><summary>Govindacharya</summary>
 
-'Of Sannyāsa,footnote{Surrendering oneself to actionless contemplation (= Jñāna-yoga or Sannyāsa in the sense employed in St: 1, 2 and 3., Lec: V) = Positive side of Renunciation.} Strong-armed! and of Tyāga,footnote{Abandonment of action = Negative side of Renunciation.} Hṛishīkeṣa!, I would fain distinctly know the truth, O Keṣi-Slayer.'
+'Of Sannyāsa,[^gov_v_18_1_1] Strong-armed! and of Tyāga,[^gov_v_18_1_2] Hṛishīkeṣa!, I would fain distinctly know the truth, O Keṣi-Slayer.'
+
+[^gov_v_18_1_1]: Surrendering oneself to actionless contemplation (= Jñāna-yoga or Sannyāsa in the sense employed in St: 1, 2 and 3., Lec: V) = Positive side of Renunciation.
+
+[^gov_v_18_1_2]: Abandonment of action = Negative side of Renunciation.
+
+Thus closes Discourse Seventeen Named Śraddhā-Traya-Vibhāga-Yoga, or The Book of the Threefold Division of Faith, With Śrī Rāmānuja's Commentary thereon, Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Theosophy of the Upanishads Or the Chants of Śrī Bhagavān. The Bhagavad-Gītā.
+
+Gītārtha-Saṅgraha by Ṣrī Yāmunāchārya,
+
+(1) Trust that God’s Actor, (2) that Satva’s worthy to grow  
+(3) What the end of efforts,—in Eighteenth Git does show.
+
+BY the two preceding Lectures (XVI and XVII), the following matters were discussed:
+
+1. That the only Means for achieving either material prosperity (abhyudaya) or spiritual freedom (niṣ-ṣreyas), is the observance of Yajña,[^gov_18_1_1] Tapas[^gov_18_1_2] and Dāna,[^gov_18_1_3] along the lines laid down by the Veda; and no other.
+
+[^gov_18_1_1]: Ritualistic Sacrifices.
+
+[^gov_18_1_2]: Austerities, such as mortification of the flesh by fasting &c.,
+
+[^gov_18_1_3]: Gifts; Charitable works.
+
+2. That all Vaidika observances are commonly characterized by the use of Praṇava (OM) in relation therewith.
+
+3. That the difference between the Means leading to Moksha and that leading to material goods, is symbolized by the term TAT, for the former, and SAT for the latter. 4. That Yajña etc., when performed for the sake of acquiring Moksha, must be performed without aiming at fruit.
+
+5. That so performing them is the result of the Satva-Guṇa gaining prominence; and that Satva-growth is caused by taking Sātvika-food.
+
+Next (in this Lecture), the following points are expounded:
+
+1. Tyāga[^gov_18_1_4] and Sannyāsa[^gov_18_1_5], indicated as Means to Moksha, are identical.
+
+[^gov_18_1_4]: Tyāga is literally 'giving up'
+
+[^gov_18_1_5]: Sannyāsa is literally 'putting away.' Both terms mean renunciation, resignation, or surrender; their technical application may be learnt in the following pages, and also their ultimate significance.
+
+2. The nature of Tyāga.
+
+3. The contemplation that in the Sovereign Lord Bhagavān rests the agency of all acts.
+
+4. A description of the effects produced by the Guṇas Satva, Rajas and Tamas, in order to show that Satva alone is worthy of acceptance (or culture).
+
+5. How the acts appropriate to Castes,—which are but acts of worship to Paramapurusha—effect or accomplish the gaining of Paramapurusha. And that,
+
+6. The Quintessence of the Holy Writ of Bhagavad-gītā, is the Teaching or Exposition of Bhakti-Yoga.
+
+And here to begin with, Arjuna asks that he may be enlightened as to whether Tyāga[^gov_18_1_6] and Sannyāsa[^gov_18_1_7] are identical or distinct, and what is their nature:
+
+[^gov_18_1_6]: Tyāga is literally 'giving up'
+
+[^gov_18_1_7]: Sannyāsa is literally 'putting away.' Both terms mean renunciation, resignation, or surrender; their technical application may be learnt in the following pages, and also their ultimate significance.
+
+Notably, Tyāga (renunciation)[^gov_18_1_8] and Sannyāsa (resignation)[^gov_18_1_9] were dictated as the Means to Moksha, according to the Śrutis, for example:
+
+[^gov_18_1_8]: See footnote 4, p. 520.
+
+[^gov_18_1_9]: See footnote 3, p. 520.
+
+‘Some by Tyāga (renunciation) achieve Immortality, not by action, not by (means of) progeny, nor money, (=property).’[^gov_18_1_10]
+
+[^gov_18_1_10]: Tait: Up: Nārā: X-21. ‘Na karmaṇā &c.’ Ranga Rāmānuja quotes the authority ‘Sannyāsas tyāga ity uktaṣ śaraṇāgatir ity api’ according to which Sannyāsa and Tyāga mean one and mean seeking the Lord as the One Refuge. Tyāga here is the negative side of Renunciation.
+
+‘Those Yatis (or Sannyāsins)-all, who ascertaining to themselves of what is good, from the knowledge acquired from the Vedāntas; and made pure of heart by means of Sannyāsa-yoga (=resignation), are delivered (from bondage) by reaching the Immortal (=God) in the Brahma-loka at the close of mortal life (=parānta-kāle=at the dissolution of the last karma-body, vide., Ranga Rāmānuja's Commentary on Taittirīya-Upanishat, Nārāyaṇam).’[^gov_18_1_11]
+
+[^gov_18_1_11]: Tait: Up: Nārā: X-22; also Muṇḍ: Up: III-2-6. ‘Vedānta vijñāna &c.’ Ranga Rāmānuja explains Sannyāsa in this passage to mean Prapadana or unconditional surrender (to the Deity) = the positive side of Renunciation.
+
+Distinctly do I desire to know the truth regarding Sannyāsa and Tyāga. The import is this: Do these two terms mean different things, or do they mean the same thing? If they mean different, I wish to learn in what does the difference consist; if not, what is the unic sense conveyed by both?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -468,4 +535,15 @@ knowing the nature of something without any doubt or wrong perception etc.
 So it is not that Arjuna wanted to know their difference as it is not decided that they are different and there is no reason why he should think already that they are different. He wanted to know whether they are different or same. If different what is the difference, if same, what is that meaning. Hence the question is quite proper and that is the abhipraaya of Arjuna as explained in bhashya.
 
 Page 5 of 83 [[P6]] Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna asked: “O mighty-armed HRushiikeSa! (the Lord of all senses, Bhagavaan Sri-Krishna) I wish to know the true meaning of renunciation (Samnyaasa). Also, O KeSava! (Lord Sri-Krishna, who killed the demon KeSi) Tell me about relinquishment (abnegation - Thyaaga), in detail.
+
+(whether these two words – renunciation and relinquishment are different, or they mean the same).
+
+(True Samnyaasa of Raamaanuja & real thyaaga of all comforts of DheSika)
+
+(Thyaaga is glorified in Mahaa-NaaraayaNa-Upanishat 5-14 as: “ … न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वम् आनशुः ।“. The same Mahaa-NaaraayaNa- Upanishat also glorifies Samnyaasa in 5-15 (and exactly the same verse is also found in Mundaka-Upanishat 3-2-6):…. वेदान्त-विज्ञान-विनिश्चितार्थाः संन्यास-योगाद् यतयः शुद्ध-सत्त्वाः । ते ब्रह्म-लोके तु परान्त-काले परामृताः परिमुच्यन्ति सर्वे ॥ ….”).
 </details>

@@ -150,6 +150,14 @@ title = "45 स्वे स्वे"
 <details><summary>Mahadeva Sastri</summary>
 
 Devoted each to his own duty, man attains perfection; how one, devoted to one's own duty, attains success, that do thou hear.
+
+These duties, respectively enjoined on the several castes, lead, when rightly performed, to Svarga as their natural result, as stated in the smṛitis, such as the following: "Men of several castes and orders, each devoted to his respective duties, reap the fruits of their actions after death, and then by the residual (karma) attain to births in superior countries, castes and families, possessed of comparatively superior dharma, span of life, learning, conduct, wealth, happiness and intelligence." (Âpastamba-Dharmasûtra, 2-2-2, 3). And in the Purâṇa also are specified the different results and worlds which the several castes and orders attain. But, from the operation of a new cause [^ms_18_45_1] the following result accrues:
+
+[^ms_18_45_1]: That is, when the same duties are performed, not for the sake of their immediate results, but for the sake of Moksha.—A.
+
+Each to his own duty: as ordained according to his nature. Man: he who is qualified (for Karma-Yoga). Perfection (saṁsiddhi): which consists in the body and senses being qualified for the devotion of knowledge (jñâna-nishṭhâ) after all their impurities have been washed away by the performance of one's own duty.—Can this perfection be attained directly by the mere performance of one's own duty [^ms_18_45_2]?— No.—How then?—Learn how it can be attained:
+
+[^ms_18_45_2]: The questioner understands 'perfection' in the sense of absolute perfection i.e., Moksha. It is, of course, impossible to attain Moksha by works alone.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -183,4 +191,24 @@ Devoted each to his own duty, man attains perfection; how one, devoted to one's 
 एवम् अधिकृतः पुरुषः स्व-कर्म-निरतः सन् सिद्धिं यथा येन प्रकारेण विन्दति तद् इदानीं शृणु ।  
 श्रुत्वा ऽवधारयेत्यर्थः ।  
 तद् एव स्फुटयति—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यथा येन प्रकारेण स्वकर्मपरिनिष्ठितः सिद्धिं ज्ञानयोग्यतां विन्दति तं प्रकारं शृणु ।  
+तमेवाह— यतः परमेश्वरात् भूतानां ब्रह्मादिस्तम्बान्तानां प्रवृत्तिश्चेष्टा भवति, येन च परमेश्वरेण सर्वमिदं चेतनाचेतनात्मकं जगत्ततं रज्ज्वेव सर्पधारादिकमधिष्ठानतया व्याप्तम्, तमीश्वरं स्वकर्मणाभ्यर्च्य आराध्य सिद्धिं ज्ञानयोग्यतां विन्दति मानवः । देवादयस्तूपासनामात्रेणेति भावः । अत्र स्वकर्मणा तमभ्यर्च्येत्यनेन परमेश्वराराधनस्वरूपः कर्मानुष्ठानप्रकार इत्युक्तः । यतः प्रवृत्तिरित्यनेन सर्वकर्मप्रेरकतया सर्वनियामके परमेश्वरे भृत्येनेव राज्ञि तत्सेवारूपस्य तदात्मकस्य कर्मणः समर्पणं युक्तमिति दर्शितम् । येन सर्वमिदं ततमित्यनेन सर्वकल्पनाधिष्ठानस्य कर्मार्पणकृतविकाराभावोक्तिः ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अनलसता चेत्यपरं युद्धे संग्रामे अपलायनं न पलायनं अपलायनं अपराङ्मुखता चेत्यपरं दानं औदार्यं याचकेषु मुक्तहस्तता चेत्यपरं ईश्वरभावः नियमनशक्तिः ।  
+किमभिप्रायं ब्राह्मणादिस्वभावजकर्माभिधानं इत्यत आह । स्वे स्वे इति । हे पार्थ ! यः नरः स्वे स्वे स्वकीये स्वकीये कर्मणि वर्णात्मके कर्मणि अभिरतः सन् तात्पर्येण कर्त्तव्यतया परिनिष्ठितः सन् संसिद्धिं सम्यक् सिद्धिः संसिद्धिः तां संसिद्धिं चित्तशुद्धिद्वारा स्वरूपावस्थानलक्षणां परमात्मप्राप्तिं लभते प्राप्नोति । स्वे स्वे कर्मण्यभिरतः कथं संसिद्धिं
+
+लभते इत्याक्षिप्य येन क्रमेण सिद्धिं प्राप्नोति तं क्रमं दर्शयन् सन् श्रोतारं अभिमुखीकरोति । सः नरः यथा येन प्रकारेण स्वकर्मनिरतः सन् स्वस्य आत्मनः कर्म स्वकर्म स्वकर्मणि निरतः अत्यंतंरतः स्वकर्मनिरतः सिद्धिं परमात्मप्राप्तिरूपां मुक्तिं विंदति लभते । त्वं तत् तथाप्रकारं शृणु ।  
+ननुस्वकर्मणेति नियमः किमिति क्रियते ? कदाचित् स्वकर्म विगुणं चेत् परकर्मणा परमात्मारराधनं भवतु इत्याशंक्याह । श्रेयानिति । हे पार्थ ! स्वनुष्ठितात् सम्यक् अनुष्ठितः अधिष्ठितः स्वनुष्ठितः तस्मात् स्वनुष्ठितात् परधर्मात् परेषां अन्येषां धर्मः परधर्मः तस्मात् परधर्मात् विगुणः विगतः गुणो यस्य सः विगुणः सदोषः स्वधर्मः स्वस्य
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+स्वे स्व इति । स्वकीये कर्मण्यभिरतः सिद्धिं यथा विन्दति तच्छृणु ।
 </details>

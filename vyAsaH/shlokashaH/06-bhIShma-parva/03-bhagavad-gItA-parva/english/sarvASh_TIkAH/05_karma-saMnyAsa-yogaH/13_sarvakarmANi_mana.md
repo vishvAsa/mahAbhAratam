@@ -35,9 +35,39 @@ title = "13 सर्वकर्माणि मनसा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The self-controlled embodied being, renouncing all actions through his mind, rests at ease in the city of nine gates (the body), neither acting nor causing to act.
+
+Thus it has been expounded so far that for one who is without purity of mind, the way of selfless action is superior to renunciation of action. Now it is being stated that for the pure-minded person renunciation of action is the best: The self-controlled etc. The self controlled, one who has controlled his mind, renouncing through his discriminative mind all actions which distract at, rests at ease, devoted to knowledge. Where does he rest? This is being stated: The embodied being rests in the city of nine gates, in the body, which has got nine gates—seven in head, viz., the two eyes, the two nostrils, the two ears and the mouth, and two in the lower region. viz., the organs of excretion and generation—which is like a city, and with which he does not identify himself. Just because of the absence of identification, he neither acts himself through that body nor causes it to act, having no sense of ownership in it. Thus is he differentiated from the impure-minded person. For the latter, even after renouncing, acts and causes (the body) to act; but not so, however, this person. Therefore he rests at ease. This is the idea.
 </details>
 
 <details><summary>Telang</summary>
 
 The self-restrained, embodied (self) lies at case within the city of nine portals, renouncing all actions by the mind, not doing nor causing (any thing) to be done.
+</details>
+
+<details><summary>Ganguli</summary>
+
+The self-restrained embodied (self), renouncing all actions by the mind, remains at ease within the house of nine gates, neither acting himself nor causing (anything) to act.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The subduer (of the senses), having renounced all actions by discrimination, rests happily in the city of the nine gates, neither acting, nor causing (others) to act.
+
+> *Note:* All actions: 1st, Nitya, or obligatory—the performance of which does not produce any merit while the non-performance produces demerit. 2nd, Naimittika, those arising on the occurrence of some special events, as the birth of a son: these also are customary. 3rd, Kâmya—those intended for securing some special ends: these are only optional. 4th, Nishiddha—or forbidden. He rests happily in the body (of nine organic openings), seeing inaction in action: just exhausting his Prârabdha—not relating or identifying himself with anything of the dual universe.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Mentally renouncing all actions, the sovereign dweller in the body resteth serenely in the nine gated city[^119]neither acting nor causing to act. (13)
+
+[^119]: "* The body, often called the city of the ETERNAL."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Mentally renouncing all actions, the sovereign dweller in the body resteth serenely in the nine-gated city[^16], neither acting nor causing to act. (13)
+
+[^16]: "The body, often called the eity of Brahman."
+
+**सर्वकर्माणि** all actions (as before); **मनसा** by the mind; **संन्यस्य** having abandoned; **आस्ते** sits; **सुखं** happy; **वशी** the ruler (of himself); **नवद्वारे** (in) the nine-gated; **पुरे** in the eity; **देही** the embodied; **न** not; **एव** even; **कुर्वन्** acting**; न** not; **कारयन्** causing action.
 </details>

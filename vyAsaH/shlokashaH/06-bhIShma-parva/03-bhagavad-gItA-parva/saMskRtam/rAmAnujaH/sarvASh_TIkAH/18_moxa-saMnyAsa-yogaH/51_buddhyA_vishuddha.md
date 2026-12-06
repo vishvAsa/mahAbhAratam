@@ -220,3 +220,8 @@ One who has become like this and performs the Yoga of meditation becomes worthy 
 
 'With Buddhi made holy, with Manas firmly reined in; with (sense) objects such as sound, resigned; and with loves and hates rejected.;
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“With a pure and clear understanding, controlling the mind with firmness, abandoning sound and other sense-objects and eliminating both love and hatred (a person will be worthy of experiencing Bhagavaan Sri-Krishna / the Supreme Lord Sriman-Narayana).
+</details>

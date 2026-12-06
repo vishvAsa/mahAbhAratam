@@ -61,5 +61,16 @@ After saying so, Arjuna surrendered himself at the feet of the Lord, overcome wi
 
 <details><summary>Govindacharya</summary>
 
-Though I obtain unrivalled sway over this prosperous earth, though I obtain even sovereignty over the Suras,footnote{Or Devas, the celestials.} I do yet indeed fail to see that which could assuage my sense-witheringfootnote{Meaning affliction or grief which deprives one of his faculties.} affliction.'
+Though I obtain unrivalled sway over this prosperous earth, though I obtain even sovereignty over the Suras,[^gov_v_2_8_1] I do yet indeed fail to see that which could assuage my sense-withering[^gov_v_2_8_2] affliction.'
+
+[^gov_v_2_8_1]: Or Devas, the celestials.
+
+[^gov_v_2_8_2]: Meaning affliction or grief which deprives one of his faculties.
+
+Sañjaya continued:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Even if I (Arjuna) were to get an unchallenged and absolute sovereignty over the whole Earth or lordship over all the dhevas (gods), I do not think it will wipe out my grief that is drying up all my senses”.
 </details>

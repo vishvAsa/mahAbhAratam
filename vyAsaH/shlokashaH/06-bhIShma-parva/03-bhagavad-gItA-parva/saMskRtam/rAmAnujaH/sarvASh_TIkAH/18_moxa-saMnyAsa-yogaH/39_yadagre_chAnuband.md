@@ -121,4 +121,19 @@ Therefore what is meant is this: subduing Rajas and Tamas, the Sattva alone shou
 <details><summary>Govindacharya</summary>
 
 'That is said to be Tāmasa-Happiness, which enthrals ātma, both in the beginning and the end; and which springs from sleep, sloth and listlessness.'
+
+The beginning is during experience, the end is when the experience shows itself in results. Always it (this Happiness) enthrals ātma. Infatuation (moha) means the obscuration of things from appearing in their true lights.
+
+Sleep etc., are causes of delusion even during the time of enjoyment. The delusive character of sleep is self-evident.
+
+Sloth (ālasya) = the languidness of sense-functions. When senses are dull, certainly dullness of intellect follows suite.
+
+Heedlessness (pramāda) is inattention to work on hand. Here also the dullness of intellect is patent. Hence the delusive character of sloth and heedlessness as well, (like sleep). Hence this Happiness is of the Tāmasa-kind.
+
+Thus it has been shown that both Rajas and Tamas are fit to be suppressed by the Moksha-aspirant, and Satvam acquired.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That pleasure (sukham) is declared Thaamasik, which deludes a person at both the beginning and at the end (due to the absence of Jnaana about the true nature of Chith, Achith and IiSwara – Soul, Matter and Bhagavaan Sri- Krishna), through sleep (not as directed in Scriptures), laziness (sloth, indolence), and blunders (due to negligence and ignorance - not knowing what ought to be done and should not be done).
 </details>

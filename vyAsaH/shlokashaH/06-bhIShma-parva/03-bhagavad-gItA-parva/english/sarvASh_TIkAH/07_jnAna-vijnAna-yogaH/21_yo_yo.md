@@ -35,9 +35,35 @@ title = "21 यो यो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Whatever form a particular devotee wishes to worship with faith—concerning that alone I make his faith unflinching.
+
+Amongst those who worship particular deities whatever form etc. Whatever form, deity, who is but an image of Myself, a particular devotee wishes, proceeds, to worship with faith, concerning that very form I, the Inner Ruler, make his, that devotee's, faith unflinching, firm.
 </details>
 
 <details><summary>Telang</summary>
 
 Whichever form (of deity) any worshipper wishes to worship with faith, to that form I render his faith steady. Possessed Of that faith, he seeks to propitiate (the deity in) that (form), and obtains from it those beneficial things which he desires, (though they are) really given by me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(7.21–23)*
+
+They that have no discernment, regard me who am (really) unmanifest to have become manifest, because they do not know the transcendent and undecaying state of mine than which there is nothing higher.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Whatsoever form any devotee seeks to worship with Shraddhâ,—that Shraddhâ of his do I make unwavering.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Any devotee who seeketh to worship with faith any such aspect, I verily bestow the unswerving faith of that man.(21)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Any devotee who seeketh to worship with faith any such aspect, I verily bestow the unswerving faith of that man. (21)
+
+**यः** who; **यः** who; **यां** which; **यां** which; **तनुं** shape; **भक्तः** devotee; **श्रद्धया** with faith; **अर्चितुम्** to worship; **इच्छति** wishes; **तस्य** of him; **अचलां** steady; **तस्य** of him; **श्रद्धां** faith; **ताम्** that; **एव** even; **विदधामि** make; **अहं I**.
 </details>

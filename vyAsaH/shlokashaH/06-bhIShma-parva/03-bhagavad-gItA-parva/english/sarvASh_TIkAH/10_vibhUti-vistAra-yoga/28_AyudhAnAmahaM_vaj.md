@@ -35,9 +35,35 @@ title = "28 आयुधानामहं वज्रम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Of weapons I am the thunderbolt, of cows I am the Kāmadhenu, I am the productive passion, and of poisonous serpents I am Vāsuki.
+
+Of weapons etc. Of weapons (I am) the thunderbolt. Kāmadhenu, (Vasishtha's) cow (called Surabhi) yielding all desired objects. I am the productive passion that is meant for the begetting of offspring; but that passion which only seeks enjoyment is not My glory, for it is prohibited by the Scriptures[^sr1]. Of poisonous serpents I am their king Vāsuki.
+
+[^sr1]: The Scripture enjoins on all householders to beget sons so that the departed ancestors may not go without the funeral cakes offered to the manes at the Shrāddha ceremony. So it was a sacred duty on all to keep the line of descent in tact. But sexual enjoyment for its own sake only panders to the senses and is prohibited by the Scriptures.
 </details>
 
 <details><summary>Telang</summary>
 
 I am the thunderbolt among weapons, the wish-giving (cow) among cows. And I am love which generates. Among serpents I am Vâsuki.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Among weapons I am the thunderbolt, among cows I am (she called) Kamadhuk. I am Kandarpa the cause of reproduction, I am Vasuki among serpents.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of weapons I am the thunderbolt, of cows I am Kâmadhuk; I am the Kandarpa, the cause of offspring; of serpents I am Vâsuki.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Of weapons I am the thunderbolt; of cows I am Kâmadhuk; I am Kandarpa of the progenitors ; of serpents Vâsuki am I.(28)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Of weapons I am the thunderbolt; of cows I am Kâmadhuk; I am Kandarpa of the progenitors; of serpents Vâsuki am I. (28)
+
+**आयुधानाम्** of weapons; **अहं** I; **वज्रं** the thunderbolt; **धेनूनाम्** of cows; **अस्मि** (I) am; **कामधुक् = कामान् दोग्धि इति** desires, milks, thus (Kâmadhuk); **प्रजनः** the progenitor; **च** and; **अस्मि** (I) am; **कंदर्पः** Kandarpa; **सर्पाणाम्** of serpents; **अस्मि** (I) am; **वासुकिः** Vâsuki.
 </details>

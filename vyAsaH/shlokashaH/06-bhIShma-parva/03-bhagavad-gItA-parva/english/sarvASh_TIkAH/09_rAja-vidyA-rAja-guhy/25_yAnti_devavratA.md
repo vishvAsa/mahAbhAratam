@@ -35,6 +35,8 @@ title = "25 यान्ति देवव्रता"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The worshippers of the gods go to the gods, the worshippers of the manes go to the manes, the worshippers of the spirits go to the spirits, and My worshippers too come to me.
+
+That very thing is being demonstrated: The worshippers etc. The worshippers, devotees, of the gods, Indra and others, go to the gods who are limited (beings.) The worshippers of the manes, those who perform the Shrāddha and other rites, go to the manes. The worshippers of the spirits like Vināyaka and the female demigods, go to the spirits. My worshippers, those who are accustomed to worship Me, however, come to Me alone, the embodiment of undecaying supreme bliss, Nārāyana.
 </details>
 
 <details><summary>Telang</summary>
@@ -66,4 +68,27 @@ Those who make vows to the gods go to the gods; [^telang_9_p3_n1] [^telang_9_p3_
 [^telang_9_p3_n12]: I. e. some regulation as to mode of worship. Cf. also p. 76 supra.
 
 those who make vows to the manes go to the manes, those who worship the Bhûtas go to the Bhûtas; and those likewise who worship me go to me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Votaries of the Devas go to the Devas; to the Pitris, go their votaries; to the Bhutas, go the Bhuta worshippers; My votaries too come unto Me.
+
+> *Note:* Bhutas—beings lower than the Devas, but higher than human beings.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+They who worship the Shining Ones go to the Shining Ones; to the Ancestors\*[^213] go the Ancestor worshippers; to the Elements+[^214] go those who sacrifice to Elementals; but My worshippers come unto Me.(25)
+
+[^213]: "* Pitris."
+
+[^214]: "+ Bhutas, Elementals or nature-spirits,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+They who worship the Shining Ones go to the Shining Ones; to the ancestors go the ancestor-worshippers; to the Elementals go those who sacrifice to Elementals; but My worshippers come unto Me. (25)
+
+**यांति** go; **देवव्रताः = देवेषु व्रतं येषाम् ते** in the gods, vow, whose, they; **देवान्** to the gods; **पितॄन्** to the pitṛis : **यांति** go; **पितृव्रताः = पितृषु व्रतं येषाम् ते** in the pitṛis, vow, whose they; **भूतानि** to the Bhûtas; **यांति**go; **भूतेज्याः = भूतेभ्यः इज्या येषां ते**, for the Bhûtas, sacrifice, whose, they; **यांति** go; **मद्याजिनः मां यजंते इति** me, sacrifice, thus; **अपि** also; **मां** to me.
 </details>

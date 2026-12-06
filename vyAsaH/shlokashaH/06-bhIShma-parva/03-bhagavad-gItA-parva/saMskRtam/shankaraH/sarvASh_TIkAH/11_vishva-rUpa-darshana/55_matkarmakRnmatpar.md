@@ -243,6 +243,10 @@ Sah, he who is such a devotee of Mine; eti, attains; mam, Me. I alone am his sup
 <details><summary>Mahadeva Sastri</summary>
 
 He who does works for Me, who looks on Me as the Supreme, who is devoted to Me, who is free from attachment, who is without hatred for any being, he comes to Me, O Pàndava.
+
+Now the essential teaching of the whole Gîtâ-sâstra which conduces to Highest Bliss will be summed up here, the teaching being such as every one should follow :
+
+A servant works for his master, but he does not look upon that master as the highest goal for him to reach after death; but My devotee works for Me and also looks on Me as the Supreme Goal; I am his Supreme Goal. He is devoted to me; he serves Me alone in all manner of ways, with his heart and soul. He is not attached to wealth, to progeny, to friends, to wife, to kinsmen, or to pleasures; for them he has no attachment or love. He cherishes no feeling of enmity for any of the creatures, even though these latter may have done great injury to him. Such a man comes to Me. I am his highest Goal, and he seeks nothing else. This is the teaching I have to offer to thee, O Pàndava.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -311,4 +315,17 @@ He who does works for Me, who looks on Me as the Supreme, who is devoted to Me, 
 विश्व-रूपाध्याये तु सकल–ब्रह्म–गोचर–भक्ति-निष्ठया च तयोर् निष्कल-सकल–ब्रह्म-भक्ति-निष्ठयोर् मध्ये  
 यद् भक्ति-निष्ठाऽऽरूढो योगी त्वामव्यवधानेनोपैतीति  
 तद् विशेषं बुभुत्सुरर्जुन उवाच—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+ॐ तत् सदिति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे विश्वरूपदर्शनयोगो नाम एकादशोऽध्यायः ।  
+व्याख्या हे पाण्डव, मत्कर्मकृत् मदर्थं कर्म मत्कर्म, तत्करोतीति मत्कर्मकृत् । मत्परमः अहं परमः परा गतिर्यस्य सः । करोति भृत्यः स्वामिकर्म, न त्वात्मनः परमा प्रेत्य गन्तव्या गतिरिति स्वामिनं प्रतिपद्यते । अयं तु मत्कर्मकृद् मामेव परमां गतिं प्रतिपद्यते । (तथा) मद्भक्तः मामेव सर्वप्रकारैः सर्वात्मना सर्वोत्साहेन भजते इति मद्भक्तः, सङ्गवर्जितः धनमित्रपुत्रकलत्रबन्धुवर्गेषु सङ्गवर्जितः सङ्गः प्रीतिस्तेन वर्जितः रहितः । निर्वैरः, निर्गतवैरः अतः सर्वभूतेषु शत्रुभावरहितः आत्मनोऽत्यन्तापकारप्रवृत्तेष्वपि इति शेषः । अनेन सर्वभूतेषु भगवद्भावं-पश्यन्निति ज्ञानयोग उक्तः । य ईदृशो मद्भक्तः स मामेति, अहमेव तस्य परा गति र्नाऽन्या कदाचिद् भवति ॥ तदेवम् अनेनाध्यायेन भगवतो विश्वरूपस्य सर्वेश्वरस्य सर्वात्मनः सर्वज्ञस्य मत्कर्मकृदित्यादि न्यायेन क्रममुक्तिफलमभिध्यानं वदता तत्पदवाच्योऽर्थ ईश्वरो निरूपितः ।  
+ॐ तत् सद् इति श्रीमद्भगवद्गीतासूपनिषत्सु शाङ्करभाष्यानुसारिण्यां वंशीव्याख्यायां वंशीधरमिश्रकृतायां विश्वरूपदर्शनयोगो नामैकादशोऽध्यायः इति श्रीकृष्णार्पणमस्तु ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+मदर्थे कर्माणि श्रौतस्मार्तानि करोतीति मत्कर्मकृत् । मदर्थकर्मानुष्ठानमपि मदेकोद्देण कर्तव्यं न तु फलोद्देशेनेत्याह— मत्परम इति। अहमेव परमः प्राप्यपुरुषार्थतया श्रेष्ठो यस्य स मत्परमः। इदं च मत्परमत्वं रागद्वेषवतो न संभवतीति तद्राहित्यस्य तद्धेतुत्वं दर्शयति— सङ्गवर्जितो निर्वैरः सर्वभूतेष्विति। एवंभूतो यः स मद्भक्तो मामेति। तथा च ऽनाहं वेदैःऽ इत्यादिनिषेधो मद्भजनात्मककर्मविषय इति भावः ।  
+इति श्रीमत्परमहंसपरिव्राजकसार्वभौमश्रीमद्द्वैतविद्याप्रतिष्ठापनाभिनवशंकराचार्यसर्वतन्त्रस्वतन्त्रश्रीमद्रामब्रह्मानन्दतीर्थभगवत्पूज्यपादानां शिष्येण श्रीवेंकटनायेन कृते ब्रह्मानन्दगिर्याख्याने भगवद्गीताव्याख्याने एकादशोऽध्यायः ॥ एकादशोऽध्याये भगवतो विश्वरूपं प्रदर्शितम्। द्वादशे तु तदेव सगुणब्रह्मरूपं मुमुक्षुभिः प्रथममुपास्यमिति प्रतिपाद्यते। तत्र मुक्त्यर्थमादौ किं सगुणब्रह्मनिष्ठा कर्तव्या किं वा निर्गुणब्रह्मनिष्ठैवेति संदिहानः
 </details>

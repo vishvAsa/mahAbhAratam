@@ -82,6 +82,12 @@ Listen about this distinction, which is being described, about foods, sacrifices
 <details><summary>Govindacharya</summary>
 
 ‘To all (beings) food also is three-fold and liked (by them). So are Sacrifice, Austerity, Charity. Listen to this their distinction.’
+
+Food also, by reason of its relation to the three qualities, Satvam etc., becomes of three kinds, and is liked by all living beings.
+
+Similarly Yajña—Sacrifices—are of three kinds; as also Tapas—Austerities—; and Dānam—Charities.
+
+Hear how food, Sacrifices, Austerities and Charities all vary as the qualities vary as will be shown further on.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -331,4 +337,11 @@ means all beings have reminiscent impressions which is – वासना. They
 generated out of experiences when satva was high etc. When one has more of saatvika vaasanaa, they would like to consume saativa aahaara as it generates interest in those respective objects through saatvika vaasanaa etc. That is why beings prefer food qualified by specific gunas.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Even the food we eat, which all people are very fond of, is of three types. So also, the sacrifices – Yajna-s, Austerities – ThapaSya and the Charity – dhaanam (giving gifts without any expectations for the returns). Listen about the distinctions among them.
+
+(These food items include the four types mentioned in Bhagavad-Gita 15-14 as those that are Chewed, Sucked, Licked and Drunk. Chandhogya-Upanishat-6-5-4 talks about the food we eat - that the mind is influenced by the food we eat:“ अन्न-मयꣳ हि सोम्य मनः आपो-मयः प्राणस् तेजो-मयी वाग् इति भूय एव मा भगवान् विज्ञापयत्व् इति तथा सोम्येति होवाच ॥ “ and also that only when the food we eat is pure, a person becomes pure in mind, as given in Chandhogya-Upanishat-7-26-2 as:“…… आहार-शुद्धौ सत्त्व-शुद्धौ ध्रुवा स्मृतिः ….” ).
 </details>

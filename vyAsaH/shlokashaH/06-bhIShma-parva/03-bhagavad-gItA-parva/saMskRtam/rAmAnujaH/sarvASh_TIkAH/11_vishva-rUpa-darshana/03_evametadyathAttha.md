@@ -67,7 +67,15 @@ O Supreme Person, O ocean of compassion for your dependants! I, however, wish to
 
 <details><summary>Govindacharya</summary>
 
-. 3. 'As didst Thyself declare, Parameṣvara!footnote{The 379th name of Vishṇu=The Supreme Sovereign.} so do I wish to see Thy Sovereign Form, Purushottama!
+. 3. 'As didst Thyself declare, Parameṣvara![^gov_v_11_3_1] so do I wish to see Thy Sovereign Form, Purushottama!
+
+[^gov_v_11_3_1]: The 379th name of Vishṇu=The Supreme Sovereign.
+
+Hi=verily, is an adverb indicative of the approaching vision (of God):
+
+O Parameṣvara![^gov_11_3_1] Thou didst describe Thyself as thus, and as such. And I do desire to realize the same by sight O Ocean of Compassion for Thy lieges!—realize Thy Unparalleled Sovereign Form, expressive of Thy Divine Aspects (or Powers of ruling, protecting, creating, destroying and supporting; of Thy being the Harbour of Glorious attributes; of Thy Super-excellency; of Thy Uniqueness from everything else, etc.
+
+[^gov_11_3_1]: The 379th name of Vishṇu=The Supreme Sovereign.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -263,4 +271,11 @@ Bhagavan’s wonderful essential nature. So रूप indicates the unique form 
 म् – though this is used to denote दर्शनसमानाकार ज्ञान,  
 here it denotes चाक्षुषज्ञान – Arjuna desires to see Lord with his eyes in front of him – साक्षात्कार्तुम्  
 इच्छामि is bhashya. साक्षात्कार is अक्ष्णो: पुरत: - in front of eyes.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Most Supreme Lord - ParameSvara! (the Supreme Lord of all the Lords) You are, what You described Yourself (because, no one else can describe You as what You are). I (Arjuna) wish to see Your Divine Cosmic Form as the Lord of all the Universes, O Most Supreme-Person! (Purushoththama – the most exalted of all the Purusha-s).
+
+(ParameSvara also means that there is none to rule over Him and that He commands everyone else in all the Universes - like Brahma, Rudhra, Indhra etc.., - all the dhevi-dhevathas. AiSwaram ruupam is very unique to the Supreme Lord, as a Creator, Protector, Supporter, the Supreme Master and Destroyer of all the 14 worlds in this Brahmaanda and all other Brahmaanda-s and all the beings in all these Brahmaanda-s).
 </details>

@@ -83,6 +83,12 @@ Therefore, one should renounce these three. Therefore, since they constitute the
 <details><summary>Govindacharya</summary>
 
 'Triple is this door to Naraka, compassing souls' ruin: lust, wrath and greed. Hence shun this triad,'
+
+The Non-divine (=āsura) nature is itself the Infernum (naraka). The portal leading to it is triple which is souls' ruin; viz: lust, wrath and greed. The nature of these passions has already been described.
+
+Dvāra = Door = path = cause.
+
+Hence, fling to a distance, or completely eschew these three (enemies), called lust, wrath and greed, since they constitute the cause that leads to the most dreadful Naraka.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -318,4 +324,11 @@ Purpose of all these teachings is that knowing this one should find ways to esca
 why he created this work – सारासारविवेकज्ञा: गरीयंसो विमत्सरा: । प्रमाणशरणा: सन्तीति कृतो वेदार्थसंग्रह: । -  
 
 what is saara what is asaara one should know. And one should accept shastra as pramaana for everything – pramaana sharanaaha – else they will be like aasura svabhaavas. Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Shut the 3 gateways – Desire, Anger and Greed and avoid going to Hell)
+
+“Desires (that are forbidden by the Scriptures), Anger (due to those prohibited desires not being fulfilled) and Greed (not giving to any deserving people for charitable work and thinking that this hoarded wealth will fulfill their desires in the future), are the three gateways to Naraka (demoniac nature itself is a Hell), that will destroy the Self. Therefore, one should totally renounce those three (desires, anger and greed).
 </details>

@@ -35,9 +35,33 @@ title = "24 पुरोधसाञ् च"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Know that I am Brihaspati, the foremost among priests, O Pārtha; of army leaders I am Skanda, of natural reservoirs I am the ocean.
+
+Know that etc. Among priests know that I am Brihaspati the foremost one, he being the priest of the gods; of army leaders, generals, I am Skanda (Kārtika), the commander-in-chief of the gods; of stationary reservoirs of water, I am the ocean.
 </details>
 
 <details><summary>Telang</summary>
 
 And know me, O Arguna! to be Brihaspati, the chief among domestic priests. I am Skanda among generals. I am the ocean among reservoirs of water.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Know me, O son of Pritha, to be Vrihaspati, the chief of household priests. I am Skanda among commanders of forces. I am Ocean among receptacles of water. I am Bhrigu among the great Rishis, I am the One, undestructible (syllable Om) among words.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And of priests, O son of Prithâ, know Me the chief, Brihaspati; of generals, I am Skanda; of bodies of water, I am the ocean.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+And know Me, O Pârtha, of household priests the chief, Brihaspati : of generals I am Skanda ; of lakes I am the ocean. (24)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+And know Me, O Pârtha, of household priests the chief, Bṛihaspati; of generals I am Skanda; of lakes I am the ocean. (24)
+
+**पुरोधसां** of house-priests; **च** and; **मुख्यं** the chief; **मां** me; **विद्धि** know; **पार्थ** O Pârtha; **बृहस्पतिम्** Bṛihaspati; **सेनानीनाम् = सेनां नयंति इति तेषां** the army, leads, thus, of them; **अहं** I; **स्कंदः** Skanda; **सरसाम्** of lakes; **अस्मि** (I) am; **सागरः** the ocean.
 </details>

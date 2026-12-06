@@ -68,7 +68,19 @@ The independence of Jnana Yoga and Karma Yoga from each other as means for attai
 
 <details><summary>Govindacharya</summary>
 
-'He is to be known as ever sannyāsi,footnote{This term is applied to an ascetic or one who retires from the world. It means one who surceases from world's activities, as well as Vedic ceremonies.} who neither hates nor craves. He who is above the 'pairs,'footnote{See note 3, p: 42.} Mahā-bāho!footnote{A war-name of Arjuna, lit: the 'strong-armed,'} easily escapes from bondage.'
+'He is to be known as ever sannyāsi,[^gov_v_5_3_1] who neither hates nor craves. He who is above the 'pairs,'[^gov_v_5_3_2] Mahā-bāho![^gov_v_5_3_3] easily escapes from bondage.'
+
+[^gov_v_5_3_1]: This term is applied to an ascetic or one who retires from the world. It means one who surceases from world's activities, as well as Vedic ceremonies.
+
+[^gov_v_5_3_2]: See note 3, p: 42.
+
+[^gov_v_5_3_3]: A war-name of Arjuna, lit: the 'strong-armed,'
+
+The karma-yogī who has experienced ātma-bliss that is involved in karma-yoga, does not desire for anything else than ātma. He has thus no occasion to hate anything. And therefore also is he one, capable of enduring the 'pairs.'[^gov_5_3_1] Such person is to be known as the constant sannyāsi, i. e., as he who is the constant practiser of jñāna (wisdom). Such person easily practises karma-yoga and he easily escapes bondage.
+
+[^gov_5_3_1]: See note 3, p: 42.
+
+That, independently, both Karma-Yoga and Jñāna-Yoga, are each capable of conducting to ātma-attainment, is now shown:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -208,4 +220,9 @@ a’s शैᯚय
 शैᯚय is going to be taught in the next  
 
 is going to be taught in the next few slokas.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O mighty armed Arjuna! That Karma-Yogi, who neither hates nor desires and who is beyond the dualities (pairs of opposites – pleasure-pain, happiness-distress, hot-cold, praise-censure etc..,), is said to be recognized as ever-renounced (devoted to Jnaana-Yoga). That person is easily set to be freed from all bondages (Samsaara-bandhana-s, that lead to transmigration of the Soul through repeated cycles of Births-&-Deaths).
 </details>

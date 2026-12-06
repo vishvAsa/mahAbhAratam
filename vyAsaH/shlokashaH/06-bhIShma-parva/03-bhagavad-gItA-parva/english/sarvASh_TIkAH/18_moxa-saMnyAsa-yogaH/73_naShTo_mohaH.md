@@ -35,6 +35,8 @@ title = "73 नष्टो मोहः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Arjuna said: My delusion is destroyed, and I have gained my memory, through Your grace, O Achyuta. I stand; free from doubt I will carry out Your behest.
+
+Being blessed, Arjuna said: My delusion etc. (My) delusion about the Self is destroyed, for I have gained my memory, consisting in the realization of one's nature as, 'I am this', though Your grace. Therefore I stand, arise for battle. I, who am free from doubt about my duties, will carry out Your command.
 </details>
 
 <details><summary>Telang</summary>
@@ -44,4 +46,34 @@ I stand freed from doubts. I will do your bidding. [^telang_18_p3_n1] [^telang_1
 [^telang_18_p3_n1]: I. e. understand my real essence, what I am, &c.
 
 [^telang_18_p3_n2]: As to whether the battle was right or not.
+</details>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'My delusion hath been destroyed, and the recollection (of what I am) hath been gained by me, O Undeteriorating one, through thy favour. I am now firm. My doubts have been dispelled. I will do thy bidding.'"
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Arjuna said: Destroyed is my delusion, and I have gained my memory through Thy grace, O Achyuta. I am firm; my doubts are gone. I will do Thy word.
+
+> *Note:* Memory—of the true nature of the Self.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+**Arjuna said :**
+
+Destroyed is my delusion. I have gained knowledge[^367] through Thy grace, O Immutable I am firm, my doubts have fled away. I will do according to Thy word.(73)
+
+[^367]: "Literally "
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**Arjuna said:**
+
+Destroyed is my delusion. I have gained knowledge through Thy grace, O Immutable One. I am firm, my doubts have fled away. I will do according to Thy word(73)
+
+** नष्टः destroyed; मोहः delusion स्मृतिः** memory; **लब्धा** obtained; **त्वत्प्रसादात् = तव प्रसादात्** of thee, by grace; **मया** by me; **अच्युत** O Achyuta **स्थितः** firm; **अस्मि** (I) am; **गतसंदेहः गतः संदेहः यस्य सः** gone, doubt, whose, he; **करिष्ये** (I) will do; **वचनं** word; **तव** Thy.
 </details>

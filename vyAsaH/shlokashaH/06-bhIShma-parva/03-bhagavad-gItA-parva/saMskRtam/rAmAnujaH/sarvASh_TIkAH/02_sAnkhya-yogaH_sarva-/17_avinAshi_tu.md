@@ -207,5 +207,26 @@ So, the essential nature of the self being subtler than anything else, It is imp
 
 <details><summary>Govindacharya</summary>
 
-'Know that that verily is indestructible by which all this is pervaded. No one can cause destruction to this 'exhaustless.'footnote{Means that which cannot be expended, and therefore infinite.}
+'Know that that verily is indestructible by which all this is pervaded. No one can cause destruction to this 'exhaustless.'[^gov_v_2_17_1]
+
+[^gov_v_2_17_1]: Means that which cannot be expended, and therefore infinite.
+
+Know that the ātmā-category is indestructible, i.e. that sentient category (or principle) by which all this insentient category (or inert matter) is permeated. The latter is quite distinct from the former. By reason of the pervasive nature of ātmā, it is exceedingly subtle[^gov_2_17_1], and is incapable of perishment. Nothing which is of a different kind or of dissimilar nature from it (ātmā) is capable of destroying it (ātmā), for it (the other thing) is the pervaded, by (the pervading) ātmā, and is grosser than ātmā (which is subtle[^gov_2_17_2]). Such things as weapons, water, fire, air &c., can as agents of destruction, enter into such things as are of the destructible kind, and cause disintegration thereof.
+
+[^gov_2_17_1]: The idea is the subtle always penetrates, the gross is penetrated. Light penetrates glass. Glass may get broken, but it never can destroy light. As glass is to light, so body is to ātmā.
+
+[^gov_2_17_2]: The idea is the subtle always penetrates, the gross is penetrated. Light penetrates glass. Glass may get broken, but it never can destroy light. As glass is to light, so body is to ātmā.
+
+The rationale of a club or a mallet &c., striking a thing and destroying it is thus given:—(The mere contact of the club with the thing does not destroy, the mere force caused by wielding the club, without coming in contact with the thing cannot destroy. Therefore), the club when used with force and the thing is struck, what happens is that rapid vibration is produced in the air-particles, which, entering into the thing, produces molecular disruption.[^gov_2_17_3] Hence the ātmā-principle is indestructible.
+
+[^gov_2_17_3]: We know of loud noises, like the thunder-clap, shattering glass-panes. A loud noise is a sound, a sound is but a rapid commotion and agitation set up among the air-particles, which strike each other and produce the sound.
+
+The next verse tells (us) that perishability is the very nature of bodies:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Realize that the indestructible (the Soul) pervades the entire body (which is perishable or destructible and temporary). None can destroy (by any means) the indestructible and the imperishable, eternal Soul.
+
+(So long as the Soul is pervading the body, we are alive, in every part of this body. The moment the Soul leaves this body, we are simply dead, plain simple dead, in every part of this temporary and destructible body. Let us try to focus on the Soul and not on the body. That means, we should pay maximum attention to the parrot inside a cage, but not to the cage holding that parrot. If we are taking care of the cage only – keeping the cage clean and polished everyday, and forget about the parrot inside the cage, the parrot will not be happy at all. Similarly, if we are only taking care of the body, bathing it, dressing it etc.., and if we forget about the Soul inside this body - that the Soul must attain Salvation by total surrender - SaraNaagathi, we are indirectly forcing the Soul to accept repeated Births-&-Deaths in an endless manner).
 </details>

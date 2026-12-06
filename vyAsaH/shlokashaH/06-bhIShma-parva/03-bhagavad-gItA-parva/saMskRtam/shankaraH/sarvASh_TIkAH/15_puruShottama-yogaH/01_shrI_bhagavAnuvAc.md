@@ -724,6 +724,33 @@ An imagery of the other parts of that very Tree of the World is being presented:
 <details><summary>Mahadeva Sastri</summary>
 
 The Blessed Lord said: They speak of the indestructible Asvattha having its root above and branches below, whose leaves are the metres. He who knows it knows the Vedas.
+
+Because all living beings are dependent on Me for the fruits of (their) actions, and the wise for the fruit of their knowledge, therefore those who serve Me with Bhakti-Yoga (Devotion of Love) cross beyond the guṇas by My Grace, through the attainment of knowledge, and attain liberation (moksha); much more so those who rightly understand the real nature of the Self. Wherefore the Lord proceeds in the present discourse to teach the real nature of the Self, though unasked by Arjuna.
+
+First he describes the nature of saṁsâra or mundane existence by a figurative representation as a tree[^ms_15_1_1] in order to produce vairâgya or absence of all attachment. For, he alone who is free from all attachment, and no other person, is fit for attaining the knowledge of the real nature of the Lord.
+
+[^ms_15_1_1]: Saṁsâra is represented as a tree because it can be cut off like a tree.—A.
+
+As Brahman with Mâyâ[^ms_15_1_2] or the unmanifested potentiality is subtle in point of time, as He is the Cause[^ms_15_1_3], as He is eternal, as He is great, He is spoken of as the One above. The One above is the root of this Tree of Saṃsára, which is therefore said to have its root above. The Sruti says:
+
+[^ms_15_1_2]: Brahman who is Kûtastha (immutable) cannot by Himself be the cause.—A.
+[^ms_15_1_3]: This is to shew how Brahman is "subtle in point of time." Brahman is the Cause because He is the invariable antecedent of all effects.—A.
+
+“With root above and branches below, this Asvattha is eternal.” (Kaṭha-Up. 3-2-1).
+
+In the Purâna also it is said:
+
+“The root from which the Eternal Tree of Brahman[^ms_15_1_4] has sprung is the Avyakta, the Unmanifested. It has developed by the strength of the same (Avyakta). Its trunk is Buddhi, the sense-apertures Its hollows, the great elements Its boughs, the sense-objects Its leaves and branches, dharma and a-dharma Its fair blossoms, pleasure and pain Its fruits affording livelihood to all creatures. And this is the resort[^ms_15_1_5] of Brahman (the Highest Self), and that Highest Self is (the essence) of that Tree of Brahman. Having cut asunder and split the Tree with the mighty sword of knowledge[^ms_15_1_6] and then attained to the Bliss of the Self, none comes back from there again.”
+
+[^ms_15_1_4]: i. e., the Tree occupied, presided over, led, governed, guided, by Brahman. It is said to be eternal because it cannot be cut except by knowledge.—A.
+[^ms_15_1_5]: It is in this Tree of saṃsâra that Brahman abides.—This portion is interpreted to mean “Brahman is the resort of this Tree of saṃsàra; for, this infinite universe has its basis in Brahman and in nothing else. It is indeed Brahman Himself that, owing to avidyâ, manifests Himself in the form of this universe.—A.
+[^ms_15_1_6]: The knowledge “I am Brahman.”—A.
+
+They speak of the illusory saṃsàra as a tree rooted above. The Mahat, the Ahaṃkàra (Egoism), the Tanmàtras (the Elemental Essences), etc., are its branches as it were, and these extend downwards; whence the Tree is said to have its branches below. They call this tree ‘Asvattha’ because it will not abide the same even till tomorrow, because it undergoes destruction every moment. The illusion (Māyā) of samsāra having existed in time without beginning, they say that this Tree of samsára is eternal; for, it rests, as is well known, on a continuous series of births which is without beginning or end and is thus eternal. The Tree of Samsára is further qualified thus: The metres (chhandases) are its leaves as it were; they are so called because, like leaves, the metres (Vedas) such as Rik, Yajus and Sáman protect (‘chhad’ to cover) the Tree of Samsâra. Just as the leaves of a tree serve to protect the tree, so do the Vedas[^ms_15_1_7] serve to protect the Tree of Samsâra, as treating of dharma (merit) and a-dharma (demerit), with their causes and fruits. He who knows the Tree of Samsára and its Root as described above is a knower of the Teaching of the Vedas. Indeed nothing else, not even an iota, remains to be known beyond this Tree of Samsára and its Root. He who knows It is therefore omniscient.—This is to extol the knowledge of the Tree of Samsâra and its Root.
+
+[^ms_15_1_7]: The ritualistic sections of the Veda of the soul; they protect samsàra by treat of the path of ascent and descent concealing its defects.—A.
+
+Now follows another figurative representation of the members of this Tree of Samsàra.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -751,4 +778,35 @@ The Blessed Lord said: They speak of the indestructible Asvattha having its root
 न हि समूल-संसार-वृक्षादात्मानात्म-रूपाद् अन्यज् ज्ञेयं वस्त्व् अस्ति ।  
 यत एवम् अतस् तज्-ज्ञानिनः सर्व-वेदार्थविदिति  
 स्तुतिर् उपपद्यतेतराम् इति भावः ।
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+प्रेमपूर्वकेण भजनेनेत्यर्थः । प्रेमैव वा भजनं तेनेत्यर्थः ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—यस्मात्कारणात् कर्मिणां कर्मफलं जिज्ञासूनां च ज्ञानयोगफलम् ईश्वराधीनम् क्रमशः ऽफलमत उपपत्तेःऽ (ब्र० सू० ३।  
+व्याख्या—तत्र तावद् वृक्षरूपक कल्पनया वैराग्यहेतोः संसारस्वरूपं वर्णयति, विरक्तस्य हि संसाराद् भगवत्तत्त्वज्ञानेऽधिकारो नान्यस्येति । "ऊर्ध्वमूलम्–कालतः सूक्ष्मत्वात् कारणत्वात् नित्यत्वाद् महत्त्वाच्च ऊर्ध्वम् उच्यते ब्रह्म-अव्यक्तमायाशक्तिमत् । तद् मूलम् अस्येति सोऽयं संसारवृक्षऊर्ध्वमूलः । श्रुतेश्च ऽऊर्ध्वमूलोऽवाक्शाखःऽ (कठो० २।  
+६।१) इति । पुराणे च—ऽअव्यक्तमूलप्रभवस्तस्यैवानुग्रहोत्थितः । बुद्धि-स्कन्धमयश्चैव इन्द्रियान्तरकोटरः ॥ महाभूतविशाखश्च विषयैः पत्रवां स्तथा । धर्माऽधर्मसुपुष्पश्च सुखदुःखफलोदयः ॥ आजीव्यः सर्वभूतानां ब्रह्मवृक्षः सनातनः । एतद् ब्रह्मवनं चैव ब्रह्मा चरति नित्यशः ॥ एतच्छित्त्वा च भित्त्वा च ज्ञानेन परमासिना । ततश्चात्मरतिं प्राप्य तस्मान्नावर्तते पुनः ॥ऽ इत्यादि । तम्, ऊर्ध्वमूलम् संसारं मायामयं वृक्षम् ।" इति भाष्यम् । अधःशाखम् अधो लक्षणया अव्यक्तमायाशक्तिमतो ब्रह्मणो निकृष्टा गह्दङ्कारतन्मात्रादयः शाखा इव शाखा यस्य तम् । अव्ययम् अनादिकालप्रवृत्तदेहादिसन्तानप्रवाहाश्रयत्वरूपेण नित्यम् । अश्वत्थम् न श्वोऽपि स्थाता इति अश्वत्थः क्षणप्रध्वंसी तम्, ८) इति । ऽसदाधार पृथिवींऽ (तै० सं० ४।  
+८) इत्यादिश्च । अतो गामाविश्य च भूतानि चराऽचराणि धारयामीति युक्तमुक्तम् । किञ्च, अहं सर्वा ओषधीः पृथिव्यां जाता व्रीहियवाद्याः, रसात्मको रसस्वभावः सोमश्चन्द्रो भूत्वा पुष्णामि पुष्टिमती रसस्वादुमतीश्च करोमि । ऽसोमो हि सर्वरसानाम् आकरः । सर्वा ओषधीः स्वात्मरसानुप्रवेशेन पुष्णातिऽ -इति भाष्ये ।
+
+३८) इति न्यायात् ऽततोह्यस्य बन्धविपर्ययौऽ (ब्र० सू० ३।  
+५) इति न्यायाच्चेति । तस्मात्कारणाद् मां परमेश्वरं नारायणं भक्तियोगेन ये सेवन्ते ते मत्प्रसादाज्ज्ञानप्राप्ति क्रमेण गुणातीता मोक्षं गच्छन्ति । किमु वक्तव्यम् आत्मनस्तत्त्वमेव सम्यग् विजानन्तो तेन ज्ञानेन गुणातीताः सन्तः मोक्षं गच्छन्तीति ? अतोऽर्जुनेन अपृष्टमपि आत्मनस्तत्त्वं विवक्षुर्भक्तवत्सलः पञ्चदशमध्यायमारभमाणः—श्रीभगवान् उवाच ।  
+लक्षणया अश्वत्थनामकवृक्षसदृशम् जन्ममरणाऽविच्छेदलक्षणं संसारम् आहुः कथयन्ति (पूर्वोक्तानि) श्रुतिपुराणानीति शेषः । यस्य अश्वत्थस्येव संसारस्य मायामयस्य, पर्णानि पत्राणि लक्षणया पत्राणीव परिरक्षणार्थानि, छन्दांसि छादनाद् रक्षणाद् ऋग्यजुः-सामरूपाणि कर्मकाण्डस्थानि वेदवाक्यानि सन्तीति शेषः । यथा पर्णानि वृक्षस्य परिरक्षणार्थानि भवन्ति तथैव कर्मकाण्डस्थवेदा धर्माऽधर्मतद्धेतुफलप्रकाशनार्थत्वात् संसारपरिरक्षणार्थाः सन्तीति भावः । यः पुरुषस् तम् संसारवृक्षं समूलम् यथाव्याख्यातम्, वेद विजानाति स वेदविद् वेदार्थविद् इत्यर्थः । अत्र भाष्यम् - ऽन हि संसारवृक्षाद् अस्मात् समूलाद्, ज्ञेयोऽन्योऽणु मात्रोऽपि अवशिष्टोऽस्ति । अतः सर्वज्ञः स यो वेदार्थविदिति समूलवृक्षज्ञानं स्तौति ॥ऽ इति । ऊर्ध्वमूलस्य अधःशाखस्य च वृक्षस्य मायामयस्यैव संभवात्संसारस्य मायामयत्वबोधनाय इयं रूपककल्पना ।  
+अवतरणम्-तस्यैव संसारवृक्षस्य अपरान् अवयवान् आह- अधश्चेति : व्याख्या--तस्य ऊर्ध्वमूलस्य अधःशाखस्य अश्वत्थस्य मायामयस्य संसारवृक्षस्य गुणप्रवृद्धाः गुणैः सत्त्वरजस्तमोभिरुपादानभूतैः प्रवृद्धाः स्थूलीकृताः, विषयप्रवालाः विषयाः शब्दादयः प्रवालाः प्रवाला इव देहादिकर्मफलेभ्यः शाखाभ्योऽङ्कुरी भवन्तीव याभ्यस्ताः- शाखाः शाखा इव शाखाः यथाश्रुतं यथाकर्म च तत्तद्योनिषु ज्ञानकर्मफलभूतानि जन्मानि अधश्च मनुष्यादिभ्यो यावत्-स्थावरम् । ऊर्ध्वं च यावद् ब्रह्माणम् प्रतताः सन्ति । च = अपि च, अधः-देवाद्यपेक्षया अधोवर्तिनि मनुष्यदेहे इति इत्यर्थः । निकृष्टे मनुष्यलोके लोक्यते इति लोको देहः । मनुष्यश्चासौ लोकश्चेति मनुष्यलोकस्तत्र । ब्राह्मणत्वादि विशिष्टदेहे, कर्मानुबन्धीनि कर्म अनुबन्धः पश्चाद्भावि येषां तानि कर्मप्रयोजकानि, धर्माऽधर्मप्रवृत्तिकारणभूतानि मूलानि तस्य संसारस्य वृक्षस्य अवान्तरमूलानीव अवान्तरमूलानि कर्मफलभोगजनितअवतरणम्–‘को अद्धा वेद क इह प्रवोचत् कुत आजाता कुत इयं विसृष्टिः’ (तै० ब्रा० २।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+ऊर्ध्वाधःशब्दावुत्कृष्टापकृष्टवाचिनौ । ऊर्ध्वे सर्वसंसारभ्रमाधिष्ठानत्वेन स्वप्रकाशपरमानन्दचैतन्यरूपत्वेन च सर्वोत्कृष्टं परब्रह्म मूलं यस्य संसारवृक्षस्य; यद्वा ऊर्ध्वे क्षराक्षराभ्यामुत्कृष्टं पुरुषोत्तमाख्यं मायाशवलितं ब्रह्म मूलं यस्य तमूर्ध्वमूलम्, ऽतमेव चाद्यं पुरुषं प्रपद्ये यतः प्रवृत्तिः प्रसृता पुराणीऽ इति वक्ष्यमाणत्वात् । अधःशाखम्, ब्रह्मणोऽधस्तना हिरण्यगर्भादयः कार्योपाधयो जीवा महदहंकारतन्मात्रादयो वा नानादिक्प्रसृतत्वाच्छाखा इव शाखा यस्य तमधःशाखम् । अथ वा ऊर्ध्वाधःशब्दावुपर्यधःप्रदेशरूपप्रसिद्धार्थकावेव ऽअधश्चोर्ध्वं च प्रस्तःऽ— तास्तस्य शाखाःऽ इत्यग्निमश्लोकानुसारात्। तत्र सप्तलोकोपरिस्थितच्चतुर्मुखादित्वेन संसारस्योर्ध्वमूलत्वम्। ब्रह्माणमारभ्य हि संसारः प्रवृत्तः, ऽस वै शरीरी प्रथमःऽ इत्यादिस्मृतेः। एवं भूमिस्थमनुष्यपशुपक्ष्यादिस्थावरान्तत्वेनाधःशाखत्वं च द्रष्टव्यम्। अत्र चोर्ध्वमूलाधःशाखत्वोक्त्या महानदीप्रवाहनिपाततत्तीरतिर्यङ्निपतितार्धोन्मूलितवृक्षत्वरूपणमभिव्यज्यते। तेन च संसारस्यातिजिहास्यत्वमाविष्कृतम्। न हि तादृशो वृक्षः पक्षिभिः पथिकैरन्यैर्वा कैश्चिदाश्रीयते, न वा स्वयं चिरं जीवितुमर्हति। अत एव श्रोऽपि न तिष्ठतीत्यश्वत्थमाशुविनाशिनम्। न चायमाशुविनाशीति स्वत एव नश्यति, किं त्वव्ययम्, ज्ञानपरशुं विनानुच्छेद्यमित्यर्थः। एवंविधं संसारं प्राहुः, श्रुतिस्मृतय इति शेषः। तत्र श्रुतयस्तावत्— ऽऊर्ध्वमूलोऽवाक्शाख एषोऽश्वत्थः सनातनःऽ ऽऊर्ध्वमूलमवाक्शाखं वृक्षं यो वेद सं प्रतिऽ इत्याद्याः। तथा स्मृतयश्च— ऽअव्यक्तमूलप्रभवस्तस्यैवानुग्रहोत्थितः। बुद्धिस्कन्धमयश्चैव इन्द्रियान्तरकोटरःऽ इत्याद्याः। यस्य संसारवृक्षस्य च्छन्दांसि ऋग्यजुःसामरूपाणि पर्णानीव पर्णानि। यथा वृक्षस्य रक्षार्थानि पर्णानि भवन्ति तथा संसारवृक्षस्य रक्षणार्थानि कर्मकाण्डात्मकानि छन्दांसि तेपां संसाराभिवृद्धिकरधर्मा-धर्मप्रतिपादकत्वात्। य एवंभूतमश्वत्थं वेद जानाति, स वेदवित्। संसारवृक्षस्य हि ब्रह्मैव मूलम्, जीवास्तस्य शाखाः; स च स्वरूपेण विनश्वरो विज्ञानं विनानुच्छेद्यः कर्माभिश्चाभिवर्धते ब्रह्मात्मतत्त्वज्ञानेन च्छिद्यत इत्येतावानेव हि सर्ववेदार्थः। अत ईदृशसंसारवृक्षज्ञानी वेदवितिति युक्तैव स्तुतिः।  
+तस्यैव संसारवृक्षस्याव्ययपदोक्तमनुच्छेद्यत्वमुपपादयति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+जीवाश्रयत्वेन पर्णानि संति । यः पुरुषः तं एवंभूतं अश्वत्थं वेद जानाति सः पुरुषः वेदवित् वेदार्थवित् भवति । कः वेदार्थः ? । संसारवृक्षस्य मूलं ईश्वरः श्रीमन्नारायणः शाखाः नारायणांशभूताः ब्रह्मादयो देवाः प्रवाहरूपेण नित्यः वेदोक्तैः कर्मफलैः सेव्यतां प्राप्तः । अयं वेदार्थः । एवं यः विद्वान् सः वेदवित् इति स्तूयते ।  
+तानि विरूढानि वटवृक्षवत् अवांतराणि मूलानीत्यर्थः । किंच अधः अधोभागे चशब्दात् ऊर्ध्वं ऊर्ध्वभागे मूलानि अनु अनुलक्षेण संततानि विरूढानि संति । मुख्यं मूलं ईश्वरः एक एव । इमानि अवांतरमूलानि तत्तद्भोगवासनालक्षणानि । तेषां कार्यमाह । मनुष्यलोके मनुष्याणां लोकः मनुष्यलोकः तस्मिन् कर्मानुबंधीनि कर्म अनुबंधः अनंतरभावि येषां तानि कर्मानुबंधीनि ऊर्ध्वाधोलोकेषु उपभुक्त भोगवासनाभिः कर्मक्षये मनुष्यलोके प्राप्तानां तदनुरूपा कर्मप्रवृत्तिः भवति ।  
+ननु-एवं ब्रह्ममूलत्वात् अयं वृक्षः वास्तव एव इत्याशंक्य विवर्त्तत्वात् अस्य वृक्षस्य वास्तवत्वं न घटते इत्यभिप्रायेणाह । न रूपमिति । संसारे स्थितैः प्राणिभिः अस्य संसारवृक्षस्य इह मूलकारणे ब्रह्मणि रूपं स्वरूपं न उपलभ्यते न दृश्यते । भ्रांत्या दृष्टमपि मृषेत्यर्थः । तथा त्वं युक्त्या भावयसि । ततः ब्रह्ममूलत्वाद्धेतोः अस्य संसारवृक्षस्य आदिः परिणामारंभादिवत् उत्पत्तिः नास्ति । किंच अस्य संसारवृक्षस्य उत्पत्तेः अभावात् अंतः नाशः नास्ति । आद्यंतयोः अभावात् स्वप्नवित्र प्रतिष्ठापि स्थितिरपि नास्ति । कथं तिष्ठति इति नोपलभ्यते न दृश्यते । आद्यंतयोः यत् स्वरूपं नास्ति तत् स्वरूपं मध्येपि नास्ति । विवर्त्तत्वात् । रज्वादौ सर्पादिवदित्यर्थः । एवं मृषा चेत् अस्य का भीतिः इति न मंतव्यम् । मिथ्यापि बालग्रहवत् अनर्थाय भवति इत्याशयेन उपायेन च तं वृक्षं उन्मूल्य तदा॥ इति श्रीबालबोधिन्यां श्रीमद्भगवद्गीताटीकायां पंचदशोऽध्यायः ।
 </details>

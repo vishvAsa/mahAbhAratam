@@ -35,9 +35,37 @@ title = "25 नाहम् प्रकाशः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am not manifest to all, being veiled by My mysterious power (Yoga-māyā). This ignorant world does not know Me, the unborn and immutable.
+
+The cause of their ignorance about Himself is being stated (by the Lord): I am etc. I am not manifest, visible, to all people, but only to My devotees, for I am veiled by My mysterious power (Yogamāyā). 'Yoga' means bringing about, i.e., some mysterious play of My intelligence; that itself is Māyā (illusion)—the dexterity to make impossible things possible. The ignorant are veiled by that Māyā. Therefore being ignorant about My nature, this world does not know Me, the unborn and immutable.
 </details>
 
 <details><summary>Telang</summary>
 
 Surrounded by the delusion of my mystic power, I am not manifest to all. This deluded world knows not me unborn and inexhaustible.
+</details>
+
+<details><summary>Ganguli</summary>
+
+This deluded world knoweth not me that I am unborn and undecaying.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Veiled by the illusion born of the congress of the Gunas, I am not manifest to all. This deluded world knows Me not, the Unborn, the Immutable.
+
+> *Note:* This Yoga-Mâyâ spread over the Lord, which veils the understanding of others in recognising Him, does not obscure His own knowledge, as it is His, and He is the wielder of it,—just as the glamour (Mâyâ) caused by a juggler (Mâyâvin) does not obstruct his own knowledge. This illusion which binds others, cannot dim His vision.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Nor am I of all discovered, enveloped in My. creation-illusion.\*[^167] This deluded world knoweth Me not, the unborn, the imperishable.(25)
+
+[^167]: "*Yoga-Maya, the creative power of Yoga, all things being the thought-forms of the One."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Nor am I of all discovered, enveloped in My creative illusion¹. This deluded world knoweth Me not, the unborn, the imperishable.(25)
+
+**न** not; **अहं I**; **प्रकाशः** known; **सर्वस्य** of all; **योगमायासमावृतः=योगमायया समावृतः** by yoga-mâyâ, covered; **मूढः** deluded; **अयं** this; **न**not; **अभिजानाति** knows; **लोकः** world; **माम्** me; **अजम्** unborn; **अव्ययम्** imperishable.
 </details>

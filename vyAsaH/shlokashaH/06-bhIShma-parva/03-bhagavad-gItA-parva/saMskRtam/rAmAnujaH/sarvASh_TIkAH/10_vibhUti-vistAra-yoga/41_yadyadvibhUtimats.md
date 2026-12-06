@@ -69,6 +69,14 @@ Power (Tejas) is the capacity to overcome opposition. The meaning is, know them 
 <details><summary>Govindacharya</summary>
 
 'Whatever thing is beaming with glory, prosperous or brilliant, know thou that as solely emanated from a scintilla of My glory.'
+
+(1) Whatever things exist which manifest the glory of being under My direction (vibhūtimat);
+
+(2) Whatever things exist which are splendid and grand, or prosperous in kind or coin;
+
+(3) Whatever things are seen attended with enthusiasm and eclat in any undertaking;
+
+Know them all as arising from but a fraction of My glory. Glory or tejas is irresistible Energy or Power. All the glories that are manifested, know, as springing from a fragment of My directive Power, out of My inconceivable Power.'
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -190,4 +198,9 @@ useful to the context here.
 my Tejas – is the bhaava. नियमनशक्त्या – Implies सर्वगोचरत्व, अभङ्गुरत्व, अघटितघटनात्व etc. It is  
 
 similar to how moving a blade of grass happens by a fraction of the speed of a hurricane which can shake a mountain. That is the bhaava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“What-so-ever being is possessed with majesty (power / capacity to rule) or splendor (prosperity, wealth etc…,) or energy (to engage in auspicious undertakings) or any other form of greatness, know that as coming from just one fragment of my (Bhagavaan Sri-Krishna’s) inconceivable Power (ability to rule over all the Universes in all the innumerable Brahmaanda-s and overcome any and all obstacles – such as HiraNyaaksha, HiraNyakaSipu, RaavaNa, SiSupaala, BaaNaasura, Bhasmaasura etc…, ).
 </details>

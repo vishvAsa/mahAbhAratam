@@ -215,6 +215,14 @@ Soma consists of all the juices; it is the source of all juices. Indeed, it nour
 <details><summary>Mahadeva Sastri</summary>
 
 Penetrating the earth I support all beings by (My) Energy; and having become the watery moon I nourish all herbs.
+
+Moreover,
+
+Energy (ojas): the energy of the Îsvara. It is devoid of desires and passions. It permeates the earth for supporting the world. Held by that energy, the massive earth does not fall down and is not shattered to pieces. So it is chanted as follows:—
+
+"Whereby the vast heaven and the earth are firmly held." "He held the earth firm."—(Taittirîya-Samhitâ, 4-1-8).
+
+Thus do I, penetrating the Earth, support the moving and unmoving objects. Moreover, becoming the savoury moon, I nourish all the herbs germinating on the Earth, such as rice and wheat, and make them savoury. Soma (the moon) is the repository of all savours. It is indeed the savoury moon that nourishes all herbs by infusing savours into them.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -231,4 +239,11 @@ Penetrating the earth I support all beings by (My) Energy; and having become the
 स्वात्म-रसानुप्रवेशेन व्रीह्य्-आदि-सर्वौषधीः पुष्णामि  
 पुष्टिमतीः स्वादु-मतीश् च करो मीत्यर्थः ।  
 इतश् च स्वस्य सर्वात्मकत्वे हेत्वन्तरमाह—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम् —किञ्च-(अयञ्च विभूतिसंक्षेप ईश्वरस्य)—गामिति । व्याख्या —गां पृथिवीम्, आविश्य प्रविश्य (अहम्) ओजसा बलेन भूतानि जगद् धारयामि बिभर्मि । यद् बलं मम कामरागविवर्जितं वैष्णवम् ऐश्वरं जगद्विधारणाय पृथिव्या अन्तः-प्रविष्टम्, तेन बलेन जगद् धारयामीत्यर्थः । येन कारणेन गुर्वी अपि पृथिवी नाधःपतति, न च विदीर्यंते । तथा च
+
+मन्त्रवर्णः- ऽयेन द्यौरुप्रा पृथिवी च दृढाऽ (तै० सं० ४।
 </details>

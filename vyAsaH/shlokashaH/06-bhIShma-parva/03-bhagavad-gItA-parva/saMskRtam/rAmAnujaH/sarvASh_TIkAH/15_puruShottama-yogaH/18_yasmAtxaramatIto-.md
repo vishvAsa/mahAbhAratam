@@ -164,6 +164,14 @@ In the Smrti we have texts like 'I will approach Him (Sri Krsna), the Supreme Pe
 <details><summary>Govindacharya</summary>
 
 'Since I do surpass the Kshara and even do excel the Akshara, I am reputed as Purushottama both in the Smṛitis and the Vedas.'
+
+Inasmuch as, for reasons stated aforesaid, I am beyone the Kshara-soul—described—and transcend also the Akshara-soul—the mukta, described—(hence), I am renowned as Purushottama—the Sublimest Purusha.
+
+Loka=Smṛiti, by reason of its seeing (inquiring or understanding) the meanings of the Vedas. So, as Purushottama, I am famous both in the Smṛitis and the Vedas. Śruti for example: 'Reaching the Sublime Light, (the soul) resuscitates in its own nature. He is the Person Supremest.'[^gov_15_18_1] Smṛiti for example: 'Verily the incarnate (or descended) portion of Purushottama, of Vishṇu, who is without beginning, middle or end '[^gov_15_18_2].
+
+[^gov_15_18_1]: Chh: Up: VIII.12-2,
+
+[^gov_15_18_2]: Vish: Pur: V-17-33.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -515,4 +523,11 @@ is picked as स उत्तम: पुरुष:.
 What is told as प्रथित: पुरुषोत्तम: is justified with the smruti pramana which explains it as, अंशावतारं  
 पुरुषोत्तमस्य. Here the two words are combined into पुरुषोत्तम:. Other usages are also well known न  
 च तेन विना निद्रां लभते पुरुषोत्तम: (रा.बा. 18-29), क: पुण्डरीकनयन: पुरुषोत्तम: क: (स्तोत्ररत्नम्. 12).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Because, I (Bhagavaan Sri-Krishna) transcend the perishable person - Kshara, and I am also superior to the imperishable person - Akshara, I am (Bhagavaan Sri-Krishna) therefore designated as the SUPREME-PERSON – Purushoththama, by the Vedha-s.
+
+(Chaandhogya-Upanishath-8-12-3: He is Purushoththama, the Supreme-Person, who appears in His own nature,:“ एवम् एवैष सम्प्रसादो ऽस्माच् छरीरात् समुत्थाय परं ज्योतिः उपसम्पद्य स्वेन रूपेणाभिनिष्पद्यते स उत्तम-पुरुषः …… “, is Uththama-Purusha).
 </details>

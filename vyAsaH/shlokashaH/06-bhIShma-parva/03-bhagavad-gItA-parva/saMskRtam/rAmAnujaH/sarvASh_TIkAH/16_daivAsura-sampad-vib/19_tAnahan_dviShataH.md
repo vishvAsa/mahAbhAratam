@@ -84,6 +84,8 @@ The meaning is that I shall connect them to cruel minds as would impel them to a
 <details><summary>Govindacharya</summary>
 
 'Them, the hating, cruel, evil, vile men, I ever do place in saṁsāra, aye in wombs demoniac.'
+
+Whoso,—these vile, evil, impure men,—antagonize Me, I hurl them, ever into the current of existence, constituting birth, dotage and death. Even there, I fling them into demoniac wombs, i. e., such births as may help to increase their aversion for Me; in other words I Myself will give them such cruel understanding as would impel them to actions as are well suited to the circumstances of birth in which they are born.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -285,4 +287,9 @@ explained in bhashya as तत्तत् जन्म प्राप्ति
 bhaktas, Bhagavan said तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम् । ददामि बुद्धियोगं तं येन मामुपयान्ति ते ॥.  
 
 And for throwing them in such lowly cruel births, the karmas of those only are responsible and hence there is no defect of vaishamya or nairghruNya on the part of Bhagavan. If Bhagavan who is most compassionate has to do like this, we can imagine how much such people hate Bhagavan and they find defects only in HIS auspicious attributes. Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such demoniac people hate Me (Bhagavaan Sri-Krishna) and they are very cruel, and are the lowest among mankind. They are thrown into this Samsaara by Me (to undergo repeated cycles of Births-&-Deaths), into the wombs of demons again and again.
 </details>

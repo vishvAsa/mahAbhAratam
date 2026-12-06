@@ -35,9 +35,28 @@ title = "15 यस्मान्नोद्विजते लोको"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 From whom the world gets no trouble, and who gets no trouble from the world, who is free from elation, jealousy, fear and anxiety—he is dear to Me.
+
+Further: From whom etc. From whom the world, people, gets no trouble, agitation through apprehension of danger, and who gets no trouble from the world, and who is free from natural elation etc.—of these, elation is joy at attaining what one desires, jealousy is envy at another's gain, fear is terror, and anxiety is ruffling of the mind due to fear etc.—that devotee of Mine who is free from these, is dear to Me.
 </details>
 
 <details><summary>Telang</summary>
 
 He through whom the world is not agitated, and who is not agitated by the world, who is free from joy and anger and fear and agitation, he too is dear to me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He by whom the world is not agitated and who cannot be agitated by the world, who is freed from joy, envy, fear and anxiety,—he is dear to Me.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He from whom the world doth not shrink away, who doth not shrink away from the world, freed from the anxieties of joy, anger, and fear, he is dear to me.(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He from whom the world doth not shrink away, who doth not shrink away from the world, freed from the anxieties of joy, anger and fear, he is dear to Me.(15)
+
+** यस्मात्** from whom; **न** not ; **उद्विजते** is agitated; **लोकः** the world; **लोकात्** from the world; **न** not; **उद्विजते** is agitated; **च** and; **यः** who; **हर्षामर्षभयोद्वेगैः=हर्षस्य च अमर्षस्य च भयस्य च उद्वेगैः** of joy, and, of impatience, and, of fear, and, by (from) the agitations; **मुक्तः** freed; **यः** who; **सः** he; **च** and; **मे** to me; **प्रियः** dear.
 </details>

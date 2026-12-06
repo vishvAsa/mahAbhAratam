@@ -169,7 +169,31 @@ Now, after completing the incidental topic (with regard to divine incarnations),
 
 <details><summary>Govindacharya</summary>
 
-‘In the way they resort to Me (prapadyante),footnote{This word has a special sense indicating the method of ‘Prapatti’} in that way do I serve to them. All men (of My ways) Pārthafootnote{Arjuna (note 1, p. 15).}! go after Me in every way.’
+‘In the way they resort to Me (prapadyante),[^gov_v_4_11_1] in that way do I serve to them. All men (of My ways) Pārtha[^gov_v_4_11_2]! go after Me in every way.’
+
+[^gov_v_4_11_1]: This word has a special sense indicating the method of ‘Prapatti’
+
+[^gov_v_4_11_2]: Arjuna (note 1, p. 15).
+
+‘The wise (dhīrāḥ) know the rationale or secret (yonim) of Him’[^gov_4_11_1]. Only the dhīras or the most eminent amongst the spiritually enlightened (the wise), understand the nature, mode etc., of His Incarnations :
+
+[^gov_4_11_1]: ‘Tasya dhīrāḥ parijānanti yonim’ (Tait Up⁰: Purusha-sūkta-19. The rationale or secret of Him is in allusion to the Avatārs. Also Tait : Āraṇ. III-13. The wise are Nārada etc., (vide commentary on Purusha-sūktā).
+
+Not only, by the method of Incarnations, in the forms of devas, men etc., I am saviour to those who seek Me as their Refuge, but any other method or form,[^gov_4_11_2] which it may be their pleasing option to select.[^gov_4_11_3] Whatever that is, to that I adapt Myself. By whatever conception[^gov_4_11_4] they choose to seek Me, I manifest Myself to them in that mode.[^gov_4_11_5]
+
+[^gov_4_11_2]: This verse is a wonderful proof of the catholicity of the religion of Gītā. It affords freedom of worship to all in any manner. As such, the verse is an authority for image-worship (Read, Bh: Gī: VII-21, IX-23 and 25., also Bhāgavata, XI-3-52.
+
+[^gov_4_11_3]: Vide: Śrī Bhāgavata, III-24-30: Tāny eva te a bhirūpāṇi etc.
+
+[^gov_4_11_4]: This verse is a wonderful proof of the catholicity of the religion of Gītā. It affords freedom of worship to all in any manner. As such, the verse is an authority for image-worship (Read, Bh: Gī: VII-21, IX-23 and 25., also Bhāgavata, XI-3-52.
+
+[^gov_4_11_5]: This verse is a wonderful proof of the catholicity of the religion of Gītā. It affords freedom of worship to all in any manner. As such, the verse is an authority for image-worship (Read, Bh: Gī: VII-21, IX-23 and 25., also Bhāgavata, XI-3-52.
+
+Bhajāmi is literally 'I serve (in love).' Here it means, 'I appear to them' (darśayāmi).
+
+In short, albeit My nature is such as even Yogis (exclusively God-devoted men) find it to be transcending thought and speech, yet to all who are of My ways, I suit Myself in a manner that I am, to them, not only a Visible Demonstration, but they may enjoy Me by every one of their sense-faculties, and in all diverse ways.
+
+Bringing now to a close, the digressive topic (of Avatāras), the subject of karma-yoga is resumed. Before presenting the jñāna-aspect of karma-yoga, it is first shown how rare are the persons who practise that kind of karma-yoga.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -423,4 +447,11 @@ manifestations are all प्रमाणs or fully valid. Thus the various aspe
 established in this prakarana.
 
 Page 38 of 105
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (PRuTha’s son Arjuna) For all the devotees who resort (Surrender) to Me in whatever way, I (Bhagavaan Sri-Krishna) reciprocate with them in the same way (as they wish). All Devotees experience My nature in many different ways of their liking.
+
+(Many Pure Devotees experienced Bhagavaan Sri-Krishna, in this material world itself, with their own eyes and with their own senses. YaSodha and Nandha enjoyed Bhagavaan Sri-Krishna’s pastimes as a Child; Sudhaama had the fortune of being a good Friend of Bhagavaan Sri-Krishna; the most fortunate Gopika-s had the unique Bhaagyam of having Bhagavaan Sri-Krishna as their very life itself; RukmiNi, Sathyabhaama, Jaambavathi, KaaLindhi, Mithravindha, Naagnajithi, Bhadhra and LakshaNa became the Divine-Spouses of Bhagavaan Sri-Krishna; and Vidhura had Lord Sri-Krishna as his Master – his very Supreme Lord. The list is endless, Dhevaki, Vasudheva, UDhdhava and many many more. Some of those devotees in Vaatsalya-bhaava (YaSodha, Nandh etc..,), some in Sakhya-bhaava (Sudhaama, Arjuna etc..,), some in MaaDhurya-bhaava (Gopika-s) and some in Dhaasya-bhaava (Vidura etc..,). Bhagavaan Sri-Krishna reciprocated with all of them in the same bhaava, as they approached Him with whatever bhaava they had, due to their Puurva-Janma-SukRutham).
 </details>

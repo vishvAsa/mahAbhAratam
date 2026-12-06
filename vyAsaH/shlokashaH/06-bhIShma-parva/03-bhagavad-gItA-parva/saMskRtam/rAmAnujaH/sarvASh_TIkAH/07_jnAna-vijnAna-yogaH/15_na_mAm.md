@@ -122,6 +122,22 @@ The intensity of sinfulness in these types in the order in which they are succes
 <details><summary>Govindacharya</summary>
 
 'Men of evil deeds, the ignorant, ignoble men, divorced of understanding by māyā, and men of demoniac nature, do not resort to Me.'
+
+Men of evil or wicked deeds are of four kinds, distinguished by the deeds done by them. It is those who do not come to Me in resignation.
+
+The four kinds of wicked men are :—
+
+(1) the mūḍhāḥ=the ignorant: those of wrong or perverted understanding, those who think what is God's own as theirs, for example the ātma (soul) which is specifically characterized as that which is essentially liege to (or the property of) Bhagavān ; and in the same way all the objects of enjoyment (the world) (they consider as their own).
+
+(2) the nar-ādhamāḥ=the ignoble men : those who, albeit knowing My nature in a general way, are yet distant with respect to My love (or loving Me).
+
+(3) the māyayā apahṛita-jñānāḥ=those who have forfeited the understanding they had acquired concerning Me and My Sovereign Glory by means of irrelevant and adverse specious reasonings (or logic).
+
+(4) the āsuram bhāvam āśritāḥ=those of demoniac[^gov_7_15_1] nature: those whose well-settled understanding as regards Me and My Sovereign Glory serves them only as means to cultivate enmity with Me.
+
+[^gov_7_15_1]: See Lecture XVI for a full description of this class.
+
+In the order stated, one class is more sinful than the other.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -477,4 +493,11 @@ Page 44 of 81
 comparatively they become more sinful too as per the the न्याय – ‘विदुषो अतिक्रमे दण्डभूयस्त्वम्’. The  
 
 cause of such misconceptions is due to the abundance of sin only is to be understood here.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those who are sinful and do evil actions, the worst of men and who are completely ignorant (deprived of any Jnaana), being deluded by Maaya and dominated by demoniac nature (hatred for Bhagavaan Sri-Krishna and His surrendered devotees), will not surrender to Me (Bhagavaan Sri-Krishna).
+
+(Those who indulge in evil actions are four types: those who are foolish with misconceived knowledge; those who are the lowest among the human beings who know the Supremacy of Lord Sri-Krishna but cannot surrender to Him; those who lack Jnaana and are overpowered by Maayaa resorting to deceitful reasonings; and those with raakshasa-pravRuththi that leads them to hate Bhagavaan Sri-Krishna).
 </details>

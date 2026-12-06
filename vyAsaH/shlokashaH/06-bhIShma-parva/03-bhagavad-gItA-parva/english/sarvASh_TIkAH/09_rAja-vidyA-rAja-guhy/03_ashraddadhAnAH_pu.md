@@ -35,9 +35,47 @@ title = "03 अश्रद्दधानाः पुरुषा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Persons wanting in faith in this teaching, O scorcher of foes, return to the path of this mortal world without attaining Me.
+
+If this were so very easy to attain, who would be subject to transmigration? It is being answered: Persons etc. Persons who are wanting in faith in this teaching, who do not accept it with faith, though they may have tried to attain Me by other means—they without attaining Me return to the path of this mortal world, i.e., they go round and round in this world where death stalks freely.
 </details>
 
 <details><summary>Telang</summary>
 
 O terror of your foes! those men who have no faith in this holy doctrine, return to the path of this mortal world, without attaining to me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Those persons, O chastiser of foes, who have no faith in this sacred doctrine, not attaining to me, return to the path of this world that is subject to destruction.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Persons without Shraddhâ for this Dharma, return, O scorcher of foes, without attaining Me, to the path of re-birth fraught with death.
+
+> *Note:* Without... Dharma: Who have no faith in this knowledge of the Self, regarding the physical body itself as the Self.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+They that receive not this, failing in faith  
+To grasp the greater wisdom, reach not Me,  
+Destroyer of thy foes! They sink anew  
+Into the realm of Flesh, where all things change!
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Men without faith in this knowledge, \*[^196] 0
+
+[^196]: "Darmah,"
+
+Parantapa, not reaching Me, return to the paths of this world of death.(3)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Men without faith in this knowledge, O Parantapa, not reaching Me, return to the paths of this world of death. (3)
+
+**अश्रद्दधानाः** unbelieving; **पुरुषाः** men; **घर्मस्य** of duty; **अस्य** (of) this; **परंतप**O Parantapa; **अप्राप्य** not having obtained; **मां** me; **निवर्तंते** return; **मृत्युसंसारवर्त्मनि = मृत्योः** **संसारस्य च वर्त्मनि** of death, (of) world, and, in the path.
 </details>

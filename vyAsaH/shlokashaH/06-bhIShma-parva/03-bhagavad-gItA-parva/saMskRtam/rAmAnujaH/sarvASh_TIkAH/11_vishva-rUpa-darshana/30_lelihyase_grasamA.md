@@ -66,6 +66,8 @@ You have manifested Yourself in this terrible form for revealing Your limitless 
 <details><summary>Govindacharya</summary>
 
 'Lappest Thou all round, with Thy fiery mouths, all the worlds, morsels-made. The lights of Thy fierce rays, Vishṇu! fill the Kosmos, and burn.
+
+The royal folk, Thou catchest in Thy burning mouths, and in Thy rage, violent, lickest the blood that wets thy lips, again and again. Thy fierce rays encompass the worlds with their light and deadly burn.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -221,4 +223,11 @@ commented as रश्मय: and तेजोभि: as स्वकीयै: 
 प्रतपन्ति – It was scorching everything – even Brahma and others felt inteolarable heat is the  
 
 bhaava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“You are devouring all the worlds, on all sides, with Your flaming mouths, just by licking them up. The whole Universe, filled with Your fiery rays, is being scorched by Your radiance, O Supreme Lord Vishnu! (who assumed the all pervading Cosmic form).
+
+(All the evil kings - DhuryoDhana, DhuSsaasana, Sakuni, KarNa, JayaDhraTha etc.., are embracing their own death. All their sins committed in the past made Bhagavaan Sri-Krishna angry like a blazing fire, ready to wipe out all the 18 AkshauhiNi-s of the Army, along with all the commanders on both sides, in this War-for-Justice at Kurukshethra).
 </details>

@@ -35,9 +35,58 @@ title = "12 अभिसन्धाय तु"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 But know that sacrifice to be Rājasika, O best of the Bharatas, which is performed aiming at its fruit, as also for ostentation.
+
+The Rājasika sacrifice is being stated : But know etc. But know that sacrifice to be Rājasika which is performed, undertaken, aiming at, caring for, its fruit, as also for ostentation, for parading one's greatness.
 </details>
 
 <details><summary>Telang</summary>
 
 But when a sacrifice is performed, O highest of the descendants of Bharata! with an expectation of fruit (from it), and for the purpose of ostentation, know that sacrifice (to be) passionate.
+</details>
+
+<details><summary>Ganguli</summary>
+
+But that which is performed in expectation of fruit and even for the sake of ostentation, know that sacrifice, O chief of the sons of Bharata, to be of the quality of passion.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That which is performed, O best of the Bhâratas, seeking for fruit and for ostentation, know it to be a Râjasika Yajna.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(17.12–14)*
+
+Thus with rites;-  
+A sacrifice not for rewardment made,  
+Offered in rightful wise, when he who vows  
+Sayeth, with heart devout, "This I should do!  
+Is "Soothfast" rite. But sacrifice for gain,  
+Offered for good repute, be sure that this,  
+O Best of Bharatas! is Rajas-rite,  
+With stamp of "passion." And a sacrifice  
+Offered against the laws, with no due dole  
+Of food-giving, with no accompaniment  
+Of hallowed hymn, nor largesse to the priests,  
+In faithless celebration, call it vile,  
+The deed of "Darkness!"- lost!  
+Worship of gods  
+Meriting worship; lowly reverence  
+Of Twice-borns, Teachers, Elders; Purity,  
+Rectitude, and the Brahmacharya's vow,  
+And not to injure any helpless thing,-  
+These make a true religiousness of Act.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The sacrifice offered with a view verily to fruit, and also indeed for selfglorification, O best of the Bhâratas; know thou that to be of passion.(12)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The sacrifice offered with a view verily to fruit, and also indeed for self-glorification, O best of the Bharatas; know thou that to be of passion.(12)
+
+**अभिसंधाय** having aimed at; **तु** indeed; **फलं** fruit; **दंभार्थम् = दंभस्य अर्थे** of hypocrisy, for the sake; **अपि** also; **एव** even; **च** and; **यत्** which; **इज्यते** is offered; **भरतश्रेष्ठ** O best of the Bharatas; **तं** that; **यज्ञं** sacrifice; **विद्धि** know; **राजसम्** râjasic.
 </details>

@@ -35,9 +35,39 @@ title = "18 समः शत्रौ"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Alike to foe and friend, in honour and dishonour, in heat and cold, happiness and misery, free from attachment, alike in praise and censure, reticent, satisfied with anything, without a home, steady in mind—such a devoted person is dear to Me.
+
+Further: Alike to foe etc. Alike, same, to foe and friend; alike even in honour and dishonour, that is, free from joy and sorrow respectively; alike in heat and cold, happiness and misery; free from attachment, not attached to anything; to whom praise and censure are alike; reticent, of controlled speech; satisfied with anything, with whatever is obtained; without a home, having no fixed shelter; steady or sober in mind—such a devoted person is dear to Me.
 </details>
 
 <details><summary>Telang</summary>
 
 He who is alike to friend and foe, as also in honour and dishonour, who is alike in cold and heat, pleasure and pain, who is free from attachments, to whom praise and blame are alike, who is taciturn, and contented with anything whatever (that comes), who is homeless, and of a steady mind, and full of devotion, that man is dear to me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(12.18–19)*
+
+He who is alike to friend and foe, as also in honour and dishonour, who is alike in cold and heat, (and pleasure and pain), who is free from attachment, to whom censure and praise are equal, who is taciturn, who is contented with anything that cometh (to him), who is homeless, of steady mind and full of faith, even that man is dear to me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+*(12.18–19)*
+
+He who is the same to friend and foe, and also in honour and dishonour; who is the same in heat and cold, and in pleasure and pain; who is free from attachment; to whom censure and praise are equal; who is silent, content with anything, homeless, steady-minded, full of devotion,—that man is dear to Me.
+
+> *Note:* Content with anything, homeless: content with the bare means of bodily sustenance. Says the Mahabharata,—
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Alike to foe and friend, and also in fame and ignominy, alike in cold and heat, pleasures and pains, destitute of attachment,(18)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Alike to foe and friend, and also in fame and ignominy, alike in cold and heat, pleasures and pains, destitute of attachment,(18)
+
+**समः** equal; **शत्रौ** (to) in the enemy; **च** and; **मित्रे** (to) in the friend; **च** and; **तथा** also; **मानापमानयोः=माने च अपमाने च** in fame, and, in ignominy, and; **शीतोष्णसुखदुःखेषु=शीते च उष्णे च सुखे च दुःखे च** in cold, and, in heat, and, in pleasure, and, in pain, and; **समः** equal; **संगविवर्जितः=संगात् विवर्जितः** from attachment, freed.
 </details>

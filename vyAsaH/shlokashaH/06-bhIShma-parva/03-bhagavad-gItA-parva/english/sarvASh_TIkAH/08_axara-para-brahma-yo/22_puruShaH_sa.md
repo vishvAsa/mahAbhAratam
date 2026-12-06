@@ -2,6 +2,11 @@
 title = "22 पुरुषः स"
 +++
 
+<details><summary>आदिदेवानन्दः</summary>
+
+8.22 But the Supreme Person in whom all beings abide and by whom all this is pervaded is to be attained by undivided devotion, O Arjuna.
+</details>
+
 <details><summary>गम्भीरानन्दः</summary>
 
 8.22 O son of Prtha, that supreme Person-in whom are included (all) the beings and by whom all this is pervaded-is, indeed, reached through one-pointed devotion.
@@ -30,9 +35,34 @@ title = "22 पुरुषः स"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That supreme Being, O Pārtha, in whom are all beings and by whom all this is pervaded, is attainable by one-pointed devotion.
+
+It has already been declared that the direct means to attain Him is devotion. That very thing is reiterated: That etc. And I, that supreme Being, am attainable by one-pointed devotion, by devotion which knows no other refuge than Myself, and not by any other means. His supremeness is being stated: In whom as the cause are all beings, and by whom as the cause all this is pervaded or permeated.
 </details>
 
 <details><summary>Telang</summary>
 
 That supreme Being, O son of Prithâ! he in whom all these entities dwell, and by whom all this is permeated, is to be attained to by reverence not (directed) to another.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And that Supreme Purusha is attainable, O son of Prithâ, by whole-souled devotion to Him alone, in Whom all beings dwell, and by Whom all this is pervaded.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He, the highest Spirit,\*[^190] O Pârtha, may be reached by unswerving devotion to Him alone, in whom all beings abide, by whom all This[^191] is pervaded. (22)
+
+[^190]: "*Purusha. "
+
+[^191]: " This, the universe, in opposition to THAT, the source of all."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He, the highest Spirit, O Pârtha, may be reached by unswerving devotion to Him alone, in whom all beings abide, by whom all This[^21]is pervaded.(22)
+
+[^21]: "This, the universe, in opposition to THAT, the source of all."
+
+**पुरुषः** spirit; **सः** He; **परः** highest; **पार्थ**O Pârtha; **भक्त्या** by devotion; **लभ्यः** obtainable; **तु** indeed; **अनन्यया** without another (object); **यस्य** of whom; **अंतःस्थानि=अंतः तिष्ठंति इति तानि** inside. stand, thus, they; **भूतानि** beings; **येन** by whom; **सर्वम्** all; **इदम्** this; **ततम्** spread out.
 </details>

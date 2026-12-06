@@ -38,3 +38,15 @@ The sage who excludes (from his mind)
 
 external objects, (concentrates) the visual power between the brows, and making the upward and downward life-breaths even, confines their movements within the nose, who restrains senses, mind, and understanding, whose highest goal is final emancipation, from whom desire, fear, and wrath have departed, is, indeed, for ever released (from birth and death).
 </details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+With senses, mind[^82]and Reason[^74] ever con-trolled, solely pursuing liberation, the Sage,having for ever cast away desire, fear and passion, verily is liberated. (28)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+With senses, mind and Reason ever controlled, solely pursuing liberation, the Sage, having for ever cast away desire, fear and passion, verily is liberated.(28)
+
+** यतेंद्रियमनोबुद्धिः=यतानि इंद्रियाणि च मनः च बुद्धिः च यस्य सः** controlled, senses, and. mind, and, reason, and, whose, he; **मुनिः** the muni; **मोक्षपरायणः=मोक्षः परायणं यस्य सः** liberation, goal, whose, he; **विगतेच्छाभयक्रोधः=विगता इच्छा च भयं च क्रोधः च यस्य सः** gone, desire, and, fear, and, anger, and, whose, he; **यः** who; **सदा** always ; **मुक्तः** freed; **एव** even; **सः** he.
+</details>

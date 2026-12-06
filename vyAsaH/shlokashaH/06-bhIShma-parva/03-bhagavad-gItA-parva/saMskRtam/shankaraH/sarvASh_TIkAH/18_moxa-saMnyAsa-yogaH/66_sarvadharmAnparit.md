@@ -3144,6 +3144,20 @@ Conseently, it is established that it ceases absolutely as a result of full enli
 <details><summary>Mahadeva Sastri</summary>
 
 Abandoning all righteous deeds, seek Me as thy sole Refuge; I will liberate thee from all sins; do thou not grieve.
+
+Having taught in conclusion that the supreme secret of the Devotion of Karma-Yoga, is the regarding of the Lord as the sole Refuge, the Lord now proceeds to speak of the Right Knowledge, the fruit of the Devotion of Karma-Yoga, as taught in the essential portions of all the Vedântas (Upanishads):
+
+Righteous deeds (dharma): including unrighteous deeds (a-dharma) also, since naishkarmya or freedom from all action is intended to be taught here. Here may be cited such passages of the śruti and the smṛiti as the following :
+
+“ Not he who has not abstained from evil deed...can attain It.”—(Kaṭha-Up. 1-2-24)
+
+“ Abandon dharma and a-dharma.”
+
+So, the passage means “ renouncing all works.” Me alone : the Îśvara, the Self of all, dwelling the same in all. Seek Me as thy sole Refuge : in the belief “ I myself am that Îśvara ;” i.e., do thou understand that there is naught else except Me. When thou art firm in this faith, I shall liberate thee from all sins, from all bonds of dharma and a-dharma, by manifesting Myself as thy own Self. So it has been already said here,
+
+“ I destroy the darkness born of ignorance by the luminous lamp of wisdom, abiding in their self.”—(x. 11.)
+
+Wherefore do thou not grieve.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -3234,4 +3248,10 @@ Abandoning all righteous deeds, seek Me as thy sole Refuge; I will liberate thee
 एवं-रूपा भगवत्-प्रपत्तिः मां तारयेन्न वेति संदिग्ध मा शुचः शोकं मा कार्षीर् इत्य् अर्थः ।  
 एवं स्वाविद्या-द्वय तत्-कार्य-निवर्तकत्वेन प्रसिद्धं सर्व-वेदान्त-सिद्धान्त-सार-संग्रह-भूतं निष्ठाद्वयम् अधिकृत्य  
 प्रवृत्तं गीताशास्त्रमुपदिश्याथेदानीं सर्व-शास्त्र-संप्रदाय नियमविधिमुपदिशति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+भ्यः अहं कथं मुक्तः स्यां इति मा शुचः शोकं माकार्षीः। इति श्रीकृष्णभिप्रायः । यद्वा द्वितीयार्थः-सर्वधर्मानिति । हे पार्थ ! त्वं सर्वधर्मान् सर्वे च ते धर्माः नित्यनैमित्तिकधर्माः सर्वधर्माः तान् सर्वधर्मान् वर्णाश्रमविहितधर्मान् परित्यज्य विधिना संन्यस्य संन्यासं कृत्वा एकं सजातीयादिभेदरहितं मां निरुपहितं ब्रह्म शरणं व्रज वाक्यज्ञानेन ऐक्यं गच्छ । ननु-यावज्जीवपर्यतं वेदप्रेरितानि कर्माणि परित्यज्य वर्तमानस्य पुरुषस्य वर्णाश्रमविहिताकरणप्रत्यवायोत्थपापानि स्युः इत्याशंक्याह । अहं सर्वाधिष्ठाता त्वां बहिर्मुखं सर्वपापेभ्यः विहिताकरणपापेभ्यः मोक्षयिष्यामि । यदा त्वं देहात्मबुद्धिं हित्वा अहं ब्रह्मास्मि इति मां शरणं गच्छसि तदैव तव सर्वपापविमोकः भविष्यति । इति हेतोः मा शुचः शोकं मा कुरु । अयं चिदानंदाभिप्रायः । अस्मिन्पक्षे पूर्वोक्तः सर्वार्थः अंतर्भवति इति ज्ञेयम् । अतोपि गुह्यतमं आह । यद्वा तृतीयार्थः । सर्वधर्मानिति । हे पार्थ ! त्वं सर्वधर्मान् सर्वे संपूर्णाः च ते धर्माः वर्णाश्रमधर्माः सर्वधर्माः तान् सर्वधर्मान् परित्यज्य भक्त्यैव सर्वं भविष्यति इति दृढविश्वासेन त्यक्त्वा एकं अद्वितीयं मां परमेश्वरं शरणं व्रज मदैकशरणः भव । एवं वर्त्तमानः त्वं कर्मत्यागनिमित्तं पापं मा शुचः शोकं मा कार्षीः। यतः हेतोः अहं त्वां मदेकशरणं सर्वपापेभ्यः मोक्षयिष्यामि मुक्तं करोमि इति श्रीधराभिप्रायः ।  
+एवं गीतार्थं उपदिश्य तत्संप्रदायप्रवर्त्तने नियममाह । इदमिति । हे अर्जुन ! इदं मयोक्तं गीतातत्त्वं ते त्वया अतपस्काय स्वधर्मानुष्ठा-
 </details>

@@ -32,6 +32,14 @@ Whatever knowledge perceives in Brahmana etc., at the time of work, the entity k
 <details><summary>Govindacharya</summary>
 
 'But that Knowledge, know, is Rājasa, which apprehends among all beings, plurality in substance, and variety in quality, as distinct.'
+
+Distinctness is that which appearances such as Brāhmaṇa etc., among beings, cause.
+
+Plurality in substance is considering ātma-substance to vary with the variance of the bodies.
+
+Variety in quality is considering ātma to have the qualities of whiteness, length etc.
+
+And this is Knowledge of the Rājasa-kind, which also includes those engaged in an act as having interest for the fruit thereof.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -176,4 +184,11 @@ atman here and hence explained as अत्माख्यान् भावा
 फलादिसंयोगयोग्यान् कर्माधिकारवेलायां यद् ज्ञानं वेत्ति, - The words ज्ञानं वेत्ति is कर्तृत्वोपचार. Knows the  
 
 knowledge – means knows as such or has such knowledge. That is raajasa. Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That Knowledge is called Raajasik, which makes a person see as different entities (Souls) of different nature, due to their different individualities. They see this difference due to the rewards they are experiencing.
+
+(due to the differences in the four VarNa-AaSrama-s, and also in different bodies of gods, humans, animals and plants, and with different physical features - tall, short, hefty, lean, fair, dark etc…, the Soul is seen as different due to these body attributes) .
 </details>

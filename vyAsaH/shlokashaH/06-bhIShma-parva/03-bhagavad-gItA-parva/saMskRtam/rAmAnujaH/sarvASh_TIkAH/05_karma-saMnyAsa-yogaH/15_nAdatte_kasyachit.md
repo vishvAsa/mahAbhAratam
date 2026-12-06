@@ -135,7 +135,25 @@ Sri Krsna now brings into proper seence what has been taught before in the follo
 
 <details><summary>Govindacharya</summary>
 
-‘The vibhufootnote{So called, by the all-pervasive, or all-diffusive nature of consciousness.} (ātma) taketh not away one’s sin or merit. It is by ignorance that wisdom is wrapped, creatures being thereby deluded.’
+‘The vibhu[^gov_v_5_15_1] (ātma) taketh not away one’s sin or merit. It is by ignorance that wisdom is wrapped, creatures being thereby deluded.’
+
+[^gov_v_5_15_1]: So called, by the all-pervasive, or all-diffusive nature of consciousness.
+
+Ātma cannot snatch away the sin,—i. e., misery or suffering,—though it may attach to a beloved son etc., nor can it steal away the merit—i. e., happiness—which may belong to one who is hated. Because ātma is not insignificant (kvāchitikaḥ), constrained to keep to a certain limited sphere as when confined in the body of a deva and so on; and, inasmuch as ātma is of a nature that can have neither the relationship called amity, nor antagonism called enmity, all such notions (friends, foes etc.) are caused by vāsanā (material instinct). How then does such instinct come to ātma of the above-described nature? The reason is ignorance. Ignorance covers (or veils) wisdom. Ignorance (or nescience) is that which is opposed to wisdom (or knowledge). By this wisdom-hostile ignorance,—due to the retrospective karma (deeds),—the intelligence (or consciousness) of this ātma becomes contracted, so as to subject it (ātma) to the predicament of becoming an enjoyer of the fruits thereof (of karma). By karma then, which confines (or obscures) intelligence, the linking with such bodies as deva &c., is forged. From love for the bodies, arises infatuation. This infatuation persisting, becomes the instinct (vāsanā), (which constitutes the germ for further material existence). Thence spring forth the further body-loving instincts, and karma-instincts (i. e., pruriency or impulse to act).[^gov_5_15_1] From these instincts, further perverted[^gov_5_15_2] love issue, and further impulses to action are engendered.[^gov_5_15_3]
+
+[^gov_5_15_1]: So, instinct is of two kinds, the instinct to love (abhimāna) and the instinct to act (karma). Vāsana is lit : scent, (it means habit, tendency, nascent inclination etc).
+
+[^gov_5_15_2]: Love for matter etc.
+
+[^gov_5_15_3]: Here ends the manner in which one is to fancy disavowal of all authorship of acts to ātma. Next, the subject-matter of Lec: IV is reviewed.
+
+Now the topic of wisdom,—as alluded to in :
+
+(Sarvaṁ jñāna): ‘Thou shouldst yet with this wisdom-bark swim across all evil’ (IV-36) ;
+
+(Jñān-āgniḥ): ‘The fire of wisdom reduces all action to ashes’ (IV-37). ;
+
+(Nahi jñānena) ‘No purifier like wisdom’ ; (IV-38)—is opportunely brought in here :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -394,4 +412,11 @@ The fact of a Self engaging in deeds which are to one’s like or dislikes is du
 not in the real nature of Self. From that the आत्माभिमान or selfish complex which is opposed to  
 
 one’s nature of consciousness will ensue and the Self starts to engage in karmas in accordance to the vasana.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The all-pervading Soul neither carries the sin (sorrows as a result of sinful actions), nor wipes out the punya (happiness due to positive actions) of anyone else. Because our Jnaana (Knowledge) is covered by ignorance due to our past Karma-s, and all beings are completely deluded (mistaking body as Soul and caught up in Samsaara).
+
+(This Soul is all-pervading, not limited to any particular area or space, and can accept the body of a god or human being or an animal or a plant / tree. A Soul cannot remove the suffering of another person like his / her son or daughter, nor can the Soul take away the happiness of another person whom this body hates. Because the Knowledge is enveloped by ignorance, due to the accumulated Karma-s from the past Millions of lives over the past Trillions of years, each of us are deluded by the false notion that the body is the Soul. What do we mean when we say – I am angry with you – the body or the Soul ? Who is that I that is angry with and who is that you with whom that I is angry with ? Both words I & You are simply two bodies only, but not the two Souls).
 </details>

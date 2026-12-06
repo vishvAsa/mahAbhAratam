@@ -94,6 +94,10 @@ title = "06 महर्षयः सप्त"
 <details><summary>Mahadeva Sastri</summary>
 
 The seven Great Ṛishis as well as the four ancient Manus, with their being in Me, were born of mind; and theirs are these creatures in the world.
+
+The seven great Ṛishis such as Bhṛigu, as well as the four Manus of the past ages known as Sàvarṇas, had directed their thoughts to Me exclusively and were therefore endowed with the power of Vishṇu. They were produced by Me by mind alone. Born in the creation of these Manus and of the Great Ṛishis are these creatures comprising the moving and the unmoving beings.[^ms_10_6_1]
+
+[^ms_10_6_1]: The Lord is not only the material cause (prakriti) of all, but, as the Omniscient Lord of all, He is also the Ruler of all, for He produced the Great Ṛishis and the Manus. The Great Ṛishis, from Bhṛigu to Vasishṭha, were omniscient and were the original teachers of the Traditional wisdom. The Manus were the Rulers of creatures and were themselves Lords. Both these belonged to the primeval age and were born of the mind of the Lord. The Great Ṛishis and the Manus had their thought directed to the Omniscient Lord and were therefore endowed with the power of Vishṇu and obtained wisdom and power. The present denizens of this world are their creatures, by birth and by knowledge.—(A.)
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -117,4 +121,19 @@ The seven Great Ṛishis as well as the four ancient Manus, with their being in 
 येषा मन्त्र्यादीनां पुत्र-पौत्र-प्रशिष्यादि-रूपा इमाः प्रजा  
 ब्राह्मणाद्या इहास्मिन् लोके अद्यापि दृश्यन्ते, ते सर्वे तत् तद् आत्मना मयैव जाता इत्य् अर्थः ।  
 सोपाधिकं भावम् उक्त्वा तज्-ज्ञान-फलं प्रकटयति—
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्- इतश्चाऽहं महेश्वरो लोकानाम् मह्वेति । व्याख्या-पूर्वे अतीतकालसम्बन्धिनः, सप्त महर्षयो भृग्वादयो भृगुर्मरीचिरत्रिः पुलस्त्यः पुलहः क्रतुः । वसिष्ठश्चेति । तथा च पुराणम्-भृगुं-
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+महर्षय इति । किं च सप्त सप्तसंख्याकाः महर्षयः भृग्वादयः तेभ्योपि भृग्वादिभ्योपि पूर्वे अन्ये चत्वारः महर्षयः सनकादयः तथा मनवः स्वायंभुवादयः चतुर्दश मनवः एते सर्वे मद्भावाः संतः मदीयः भावः प्रभावः येषु ते मद्भावाः मानसाः ममैव हिरण्यगर्भात्मनः मनसः संकल्पमात्रात् जाताः मानसाः । मत्त एव जाताः इति शेषः । लोके त्रैलोक्ये येषां भृग्वादीनां च सनकादीनां च मनूनां इमाः ब्राह्मणाद्याः वर्त्तमानाः पुत्रपौत्रादिरूपाः शिष्यप्रशिष्यादिरूपाः प्रजाः संततयः । वर्तंते इति शेषः ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+१४ ) इति सायणेओक्तस्तथाविधानां मरुतां मरीचिराश्रयभूतोऽन्तरिक्षलोकः, ऽअन्तरिक्षं मरीचयःऽ ( ऐ. उ. १।२ ) इति श्रुतेः । ऽसूर्यमरीचीनामाधारत्वादन्तरिक्षलोको मरीचय इति शब्देनोच्यतेऽ इति तत्र सायणः ॥ यद्वा मरुद्विजातीयोऽपि मरीचिस्तेषामुत्तमत्वप्रदो ज्ञेयः । क्वचिन्मरुत्स्वेव मरीचिनाम्न उपलब्धे तु सर्वं सुस्थमेव ॥—
 </details>

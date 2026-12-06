@@ -136,6 +136,24 @@ He who is without hatred towards any being, is one who fulfils all the following
 <details><summary>Govindacharya</summary>
 
 ‘Doing work for Me, having Me as Aim, being My votary, weaned from attachments, and exempt, Pāṇḍava! from hating any one, he cometh unto Me’.
+
+Māt-karma-kṛit=He who does work for Me=He who studies the Vedas and does all similar (spiritual) work, considering that it is all but several modes of worship rendered to Me.
+
+Mat-paramaḥ=He who has Me as his Aim=He who looks on Me alone as his Supreme End, towards which every effort is to be directed.
+
+Mad-bhaktaḥ=My votary or lover=He to whom I am the Sole Object of aspiration or his only Hope; he who, out of his plenitude of love for Me, is unable to live unless he is ever engaged in hymning Me, praising Me, meditating Me, worshipping Me, prostrating to Me, etc.
+
+Saṅga-varjitaḥ = weaned from other attachments, on account of his love-attraction towards Me alone.
+
+Nirvairas-sarva-bhūteshu = Hateless towards any creature. This arises from a three-fold consideration, viz :,
+
+Firstly ; the bhakta's only happiness consists in being with Me, and misery in being without Me. (Hence his concern is not with other creatures).
+
+Secondly ; The bhakta attributes all his afflictions to his own guilt. (Hence he has no reason to hate others).
+
+Thirdly : the bhakta has implicit faith in all beings being subject to God's Sovereign Rule and Providence. Hence he has no cause to attribute motives of harm as independently arising from any of his creatures).
+
+Hence the bhakta is exempt from all enmity. He who possesses these qualifications comes unto Me. Coming unto Me means realizing Me as I am in reality ; i. e., resting in blessed enjoyment of the Divine that is devoid of the faintest traces of anything like the defects of nescience (avidyā) etc.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -520,4 +538,21 @@ Shri Brahmanandagiri bhashya says – मदर्थं कर्माणि �
 एकादशोऽध्यायः  
 
 Page 89 of 89
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Paandava! (King Paandu’s son, Arjuna), only that particular Devotee, who works for Me, who considers Me as the Highest (the Supreme goal, means and purpose of all endeavors), and is ever devoted to Me (with unshakable faith, similar to that of Prahlaadha), free from all attachments and with no hatred towards any being, will certainly come to Me (Bhagavaan Sri-Krishna in Sri-VaikunTam – Parama-Padham).
+
+(Bhagavaan Sri-Krishna is the means, the end and the beneficiary of all activities of a pure devotee who practices Pathivratha-Bhakthi - Avyabhichaara-bhakthi, as given by Bhagavaan Sri-Krishna in Bhagavad-Gita - BG - 13-10, 14-26 and 18-33. Only such devotees, who are One-in-a-Million, will attain Sri-VaikunTam – the Supreme Abode, as given in BG-7-3. Free from all attachments to material things actually means - attachment only to Bhagavaan Sri-Krishna. No hatred for any being is important because that devotee could see Bhagavaan Sri-Krishna in all beings, as given in 18-61 and will try to realize the Paramaathma in every being).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे विश्व-रूप-दर्शन-योगो नामैकादशो ऽध्यायः ॥११॥
+
+ithi Sriimath Bhagavath Giithaasu Upanishathsu Bramha vidhyaayaam Yoga SaaSthre Sri  
+Krishna-Arjuna samvaadhe  
+ViSva-Ruupa-dharSana Yogo naama ekaadhaSa:-aDhyaaya: 11
+
+Thus ends the 11th Chapter named ViSva-Ruupa-dharSana Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a Science of Yoga, as a dialogue between Bhagavaan Sri-Krishna and Arjuna.
+
+***
 </details>

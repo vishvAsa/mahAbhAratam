@@ -91,7 +91,17 @@ The meaning is that agency, etc., do not originate from the natural or pristine 
 
 <details><summary>Govindacharya</summary>
 
-'Neither actorship nor act, doth the (prabhufootnote{Ātma is prabhu from the root pra-bhavati. It lives (in contrast with lifeless matter). See Dvaita Commentary.}) lord of the body create for the world; nor even the bond between act and (its) fruit. 'Tis Nature (svabhāva) that prevails.'footnote{Vide, Bh: Gī: VI-5, 6; XIII-5, 6, 19 to 21; and Theosophist, Vol: VIII, p: 436.}
+'Neither actorship nor act, doth the (prabhu[^gov_v_5_14_1]) lord of the body create for the world; nor even the bond between act and (its) fruit. 'Tis Nature (svabhāva) that prevails.'[^gov_v_5_14_2]
+
+[^gov_v_5_14_1]: Ātma is prabhu from the root pra-bhavati. It lives (in contrast with lifeless matter). See Dvaita Commentary.
+
+[^gov_v_5_14_2]: Vide, Bh: Gī: VI-5, 6; XIII-5, 6, 19 to 21; and Theosophist, Vol: VIII, p: 436.
+
+The prabhu is the ruler of the body=ātma. By essence, he is above the influences of deeds (karma) and abides in his own nature. This prabhu is not the originator—in the world or regions abounding in matter-bound existences, viz., the four-fold divisions of deva, animal, human and immovable (minerals etc.,) kingdoms—of the several kinds of agencies (or authorships of acts) pertaining thereto, nor of actions themselves, emanating from those entities; nor of the links which connect act to act-born fruit, such as becoming a deva etc.,
+
+What is it, then, that does all this? It is the Nature that prevails. By Nature is meant the material reminiscence or instinct (vāsanā). This kind of actorship etc., springs from union with matter in its forms of deva etc., fashioned by the chain of deeds generated in the immemorial past. The actorship etc., is also the result of the habit or instinct (vāsanā) of the mistaken notion that the forms of deva etc., do themselves constitute the ātma.
+
+Hence actorship (or authorship) of acts etc.,—which is the product of union with matter—is no essential characteristic of ātma.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -293,4 +303,9 @@ Page 32 of 63 [[P33]] like getting the idea of fire in a molten iron which actua
 
 word संसर्गकृत indicates it is like that.  
 (वासनाकृतम् – This shows that it is due to उपाधि of the special cause called वासना.)
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such a Soul, the Lord of the body (in a liberated state of mind, while still in the body), will not be the Kartha, Karma or Kriya (does not create or be an agency – Kartha, or the actions done - Karma or doing the actions – Kriya). So, there is no attachment to the Karma-Phalam, in relation to the world of the Souls. Ultimately, it is only the inherent tendencies (swabhaava - very very subtle impressions called Vaasana-s, from the past Millions of lives and from time immemorial) that do all these actions.
 </details>

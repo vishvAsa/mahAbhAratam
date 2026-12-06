@@ -270,7 +270,18 @@ Further,
 
 <details><summary>Mahadeva Sastri</summary>
 
-Absence of attachment for objects of the senses, and also absence of egoism; perception of evil in birth, death and old age, in sickness and pain;
+Humility, modesty, innocence, patience, uprightness, service of the teacher, purity, steadfastness, self-control;
+
+The Kshetra, of which the various modifications in their totality have been spoken of as “this body” (xiii. 1), has been described in all its different forms, from ‘the Great Elements’ to ‘courage’ (xiii. 5-6).[^ms_13_8_1] The characteristic marks of Kshetrajña will be shortly described. In xiii. 12, the Lord Himself will describe Kshetrajña in detail,—that Kshetrajña through a knowledge of whose powers immortality can be attained. But, now, the Lord prescribes, as means to that knowledge, virtues such as humility, which qualify a person for a knowledge of the Knowable, intent on which a saṁnyàsin is said to be a jñána-nishṭha, a firm devotee in the path of konwledge, and which are designated as knowledge (jñána) because they are the means of attaining knowledge.
+
+[^ms_13_8_1]: *. The cosmic body and the individual bodies (samaṣhṭideha and vyaṣhṭidehas) have been described here with a view to shew that he alone who has grown indifferent (virakta) to them is qualified for knowledge.—(A)
+
+Humility: absence of self-esteem. Modesty: not proclaiming one's own virtues. Innocence: doing no injury to any living being. Patience: not being affected when others have done any injury. Service of the teacher: doing acts of service to the preceptor (âchàrya) who teaches the means of attaining moksha. Purity: washing away the dirt from the body by means of water and earths,—the inner purity of mind consisting in the removal from it of the dirt of attachment and other passions by cultivating the idea[^ms_13_8_2] that is inimical to them. Steadfastness: concentration of all efforts exclusively in the path of salvation. Self-control: control of the self, of the aggregate of the body and the senses. This aggregate is spoken of as the self, because it is of some service to the true Self.[^ms_13_8_3] Self-control consists in directing exclusively to the right path the body and the mind which are by nature attracted in all directions.
+
+[^ms_13_8_2]: The recognition of evil in all objects of senses.—(A)
+[^ms_13_8_3]: There is another reading of the commentary which means that 'the aggregate' is inimical to the Self and should therefore be restrained.
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -296,4 +307,15 @@ Absence of attachment for objects of the senses, and also absence of egoism; per
 सदा श्रेयो-मार्ग-व्यवसायित्वं स्थिरतेत्याह-स्थैर्यमिति ।  
 आत्म-शब्द-वाच्य–कार्य–करण-संघातस्योपवासादिना श्रेयो-मार्ग नियमनं निग्रह इत्याह आत्मविनिग्रह इति ।  
 न केवलं ज्ञानस्यान्तरङ्ग-साधनान्यमानित्वादीनि, किं तु तथा-विधानि वैराग्यादीन्यपीति विशिनष्टि-
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+विद्यमानैरविद्यमानैर्वा गुणैरात्मनः श्लाघारूपं सम्मानं मानित्वम्, तद्राहित्यममानित्वम्, न त्वनहंकारित्वम् ऽअनहंकार एव चऽ इति वक्ष्यमाणत्वेन पौनरुक्त्यात् । ख्यातिलाभपूजार्थं स्वधर्मप्रकटनं दम्भः, तद्राहित्यमदम्भित्वम् । त्रिकरण्या परपीडावर्जनमहिंसा । परैरभिभूयमानस्यापि तान्प्रत्यविकृतचित्तत्वं क्षान्तिः । मनोवाक्कायानामैकरूप्यमार्जवम् । प्रणिपातपरिप्रश्नसेवाभिराचार्यानुवर्तनमाचार्योपासनम् । शौचं बाह्यमलानां मृज्जलाभ्यामन्तर्मलानां रागादीनां विषयदोषदर्शनाभ्यासेन प्रक्षालनया बहिरन्तःशुचित्वम् । स्थैर्यं मुक्तिसाधनप्रवृत्तस्य विघ्नसंभवेऽपि तदपरित्यागेन पुनः पुनर्यन्नाधिक्यम् । आत्मविनिग्रहः आत्मनो देहेन्द्रियादेर्मोक्षसाधनप्रातिकूल्यस्वभावनिरोधनेन तदनुकूलतया व्यवस्थापनम् । एतज्ज्ञानमिति प्रोक्तमिति पञ्चमेनान्वयः ।  
+किं च,
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+क्षेत्रक्षेत्रज्ञयोः मध्ये क्षेत्रस्वरूपं संक्षेपेण उक्तम् । क्षेत्रज्ञस्य मुख्यं स्वरूपं अहमेव तत्स्वरूपं ज्ञानैकगम्यं इति मत्वा उपायत्वेन ज्ञानसाधनानि आह । अमानित्वमिति । अमानित्वं मानः अविवेकद्वारेण अहꣳभावः यस्यास्तीति मानी मानिनः भावः मानित्वं न मानित्वं अमानित्वं देहाद्यभिमानादिराहित्यं अदंभित्वं दंभः देहोद्देशेन धर्मातिशयप्रदर्शकः यस्यास्तीति दंभी दंभिनः भावः दंभित्वं न दंभित्वं अदंभित्वं ज्ञानसाधनत्वेन ज्ञानं अहिंसा न हिंसा अहिंसा मनोवाक्कायजन्याभिः संकल्पवचनक्रियाभिः परपीडाराहित्यं क्षांतिः आकृष्टे ताडितेपि क्षमा आर्जवं सर्वत्र कौटिल्यराहित्येन ऋजुता आचार्योपासनं आचार्यस्य अंतर्यामिणः गुरोः उपासनं सेवा आचार्योपासनं गुरोः देहे वर्तमाने सति शब्दस्पर्शरूपरसगंधादिभोगपर्यवसानाधिष्ठानानुचिंतनम् । एवं जीवता म्रियमाणेनापि अनुसंधानं सेवनं शौचं बाह्याभ्यंतरभेदेन द्विविधं मृज्जलाभ्यां बाह्यं शौचं अंतः भावशुद्धिःअंतःशौचम् । शौचस्य ज्ञानाभिसाधनमिति भावः। स्थैर्यं स्थूलदेहचेष्टाराहित्यम् । तत्र हेतुत्वं न । ज्ञानसाधनांतरमाह । आत्मविनिग्रहः आत्मनः मनसः विनिग्रहः विविधसंकल्परूपपरित्यागेन अत्यंतग्रहणं आत्मविनिग्रहः मनोनिरोधः । स्थूलदेह-
 </details>

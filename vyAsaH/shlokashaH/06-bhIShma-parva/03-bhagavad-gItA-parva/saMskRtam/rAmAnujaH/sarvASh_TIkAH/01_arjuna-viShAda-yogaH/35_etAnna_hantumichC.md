@@ -21,3 +21,8 @@ title = "35 एतान्न हन्तुमिच्छामि"
 
 Madhusūdana!footnote{The 74th name of God. one etymology is "Madhur-indriya nāmā sa tato madhu-Nishūdanaḥ."} I would rather that I were killed than that I should desire to kill these, even if all the three worlds were to be my reward;—let the earth alone.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Even if they want to kill me, O Krishna! (MaDhu-suudhana - one who killed the demon MaDhu) I will not kill these relatives. I will not kill them for gaining the lordship over the three worlds. Then why do I kill them just for the sake of this kingdom (a small patch of land on this small planet Earth).
+</details>

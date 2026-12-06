@@ -147,6 +147,16 @@ Likewise, the decisive teaching is about Tyaga alone in the statement: 'Hear My 
 <details><summary>Govindacharya</summary>
 
 ‘Learned men understand by Sannyāsa, the abandonment of kāmya-works; (others) the wise, declare that Tyāga is the fruit-abandonment of all works.’
+
+In order to prove that the nature of both is identical and to show what that nature is, Śrī Bhagavān first exhibits the error of an objector. He says:
+
+Some learned men understand that Sannyāsa is the abandonment of—or abstention from—doing frugiferous (=kāmya) actions. And some other wise men assert that in the authoritative works treating of Moksha, Tyāga means the resignation of the fruits attached to all actions, whether they be of the kind of nitya (daily duties), naimittika (casual duties) or kāmya (specific acts prescribed for specific objects). The contention here is whether the tone of the Sāstras (Authoritative Works) is for the abandonment of kāmya works alone or whether it is for the resignation of the fruits of all kinds of works (nitya, etc). In the former spense, the term Sannyāsa was used, and in the latter Tyāga. In both cases what is common is ‘renunciation,’ (of something or other). In this sense both Tyāga and Sannyāsa are identical. That they are used synonymously and to signify the same sense is evident from such passages also such as:
+
+‘Hear from Me, O Best of Bharatas! the truth about this Tyāga’ (Gī: XVIII-4),—where Tyāga ultimately deceides the question as meaning Renunciation (i. e., not abandonment of works, but doing them as duty and therefore abandoning fruits or returns therefor only);—and other passages also such: as.
+
+‘The abandonment of obligatory work is improper. Its abandonment from misconception is declared to be Tāmasa.’ (Gī: XVIII-7).
+
+‘Three-fold is the fruit of work, undesirable, desirable and mixed, which non-renouncers reap hereafter, and never the renouncers’ (Gī: XVIII-12).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -689,4 +699,9 @@ Bhashyakarar shows various slokas here where sanyaasa and tyaaga are used togeth
 accepted by whom – प्रतिवक्त्रा भगवता इति शेष:. Bhagavan is going to tell HIS view later. So it is  
 
 accepted means accepted by Bhagavan Himself is the meaning. Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “The learned Sages are of the opinion that Samnyaasa is the giving-up of all Desire-Motivated-Works, in total. The discriminating people (with deep understanding) declare that Thyaaga is the relinquishing (abandonment) of the fruits of all actions. (more details on Thyaaga are in Bhagavad-Gita 18-4, 18-7 & 18-12).
 </details>

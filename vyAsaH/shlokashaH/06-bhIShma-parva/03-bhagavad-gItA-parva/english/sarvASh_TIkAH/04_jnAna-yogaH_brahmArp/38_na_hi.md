@@ -35,9 +35,28 @@ title = "38 न हि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 There is indeed nothing so purifying here as knowledge. One perfected in Yoga attains that automatically in himself in time.
+
+The reason for that is being given: There is etc. Here, i.e., amidst penances, Yogas, etc., there is indeed nothing so pure, purifying, as knowledge. Then why don't all strive for Self-knowledge alone? This is being answered in the next one and a half verse: One perfected etc. That knowledge about the Self one attains automatically, without effort, in time, when through an intense practice of Karma-Yoga he becomes perfected, fit, and not without (the practice of) Karma-Yoga.
 </details>
 
 <details><summary>Telang</summary>
 
 For there is in this world no means of sanctification like knowledge, and that one perfected by devotion finds within one's self in time.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Verily there exists nothing in this world purifying like knowledge. In good time, having reached perfection in Yoga, one realises that oneself in one's own heart.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Verily there is no purifier in this world like wisdom; he that is perfected in yoga finds it in the SELF in due season.(38)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Verily there is no purifier in this world like wisdom; he that is perfected in yoga finds it in the SELF in due season. (38)
+
+**नहि** uot; **ज्ञानेन** by (to) wisdom; **सदृशं** similar; **पवित्रम्** purifier; **इह** here; **विद्यते** is: **तत्** that; **स्वयं** itself; **योगसंसिद्धः = योगे संसिद्धः** in yoga, perfected; **कालेन** by (in) time; **आत्मनि** in the self; **विंदति** finds.
 </details>

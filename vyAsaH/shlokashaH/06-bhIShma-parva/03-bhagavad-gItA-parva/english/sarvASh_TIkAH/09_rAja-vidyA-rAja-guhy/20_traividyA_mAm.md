@@ -35,9 +35,32 @@ title = "20 त्रैविद्या माम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The knowers of the Vedas, purified from sins by drinking the Soma juice and worshipping Me with sacrifices, pray for access to heaven; they having attained the meritorious sphere of Indra, experience in heaven celestial enjoyments of the gods.
+
+In this way it has been shown in the two verses beginning with, "The ignorant deride Me", etc. (Verse 11), that people who worship other gods with the hope of getting quick results do not regard the Lord, and thereby the non-devotees have been described. And by, "But the greatsouled ones, O Pārtha", etc. (Verse 13), the Lord's devotees have been described. Now, for those who do not worship the Lord Vāsudeva either as identical with or as separate from themselves a succession of births and deaths is inevitable. This is being stated in the two verses beginning with: The knowers etc. Traividyā; The knowers of the three forms of knowledge (the Vedas), viz., Ṛich, Yajus and Sāman are Trividyā. 'Traividyā' is the same as 'Trividyā', the lengthening of the first vowel introducing no new meaning. Or it may mean: Those who study or know the three forms of knowledge, i.e., those who are devoted to rituals prescribed by the three Vedas. Worshipping Me with sacrifices prescribed by the three Vedas—in reality worshipping Me alone in the form of Indra and other gods, though not knowing that they are but manifestations of Myself, drinking the Soma juice, the remains of the sacrifice, and by that very act being purified from sins, cleansed of all taints, those who pray for access to heaven—they having attained the meritorious—attained as a result of virtuous deeds—sphere of Indra or heaven, experience in heaven, celestial, excellent, enjoyments of the gods.
 </details>
 
 <details><summary>Telang</summary>
 
 Those who know the three (branches of) knowledge, who drink the Soma juice, whose sins are washed away, offer sacrifices and pray to me for a passage into heaven; and reaching the holy world of the lord of gods, they enjoy in the celestial regions the celestial pleasures of the gods.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The knowers of the three Vedas, worshipping Me by Yajna, drinking the Soma, and (thus) being purified from sin, pray for passage to heaven; reaching the holy world of the Lord of the Devas, they enjoy in heaven the divine pleasures of the Devas.
+
+> *Note:* Lord of the Devas—Indra, who is called Satakratu, because he had performed a hundred sacrifices.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The knowers of the three,\*[^210] the Soma-drinkers, the purified from sin, worshipping Me with sacrifice, pray of Me the way to heaven ; they, ascending to the holy world of the Ruler of the Shining Ones, eat in heaven the divine feasts of the Shining Ones.(20)
+
+[^210]: "* The Three Vedas."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The knowers of the three, the Soma-drinkers, the purified from sin, worshipping Me with sacrifice, pray of Me the way to heaven; they, ascending to the holy world of the Ruler of the Shining Ones, eat in heaven the divine feasts of the Shining Ones. (20)
+
+**त्रैविद्याः = तिस्त्रः विद्याः येषां ते** three, sciences (Vedas), whose, they; **मां** me; **सोमपाः = सोमं पिबंति इति** the soma, drink, thus; **पूतपापाः= पूतं पापं येषाम् ते** purified, sin, whose, they; **यज्ञैः** with; sacrifices; **इष्ट्वा** having sacrificed; **स्वर्गतिं** heaven-way; **प्रार्थयंते** ask; **ते** they; **पुण्यं** pure; **आसाद्य** having reached; **सुरेंद्रलोकम् = सुराणां इंद्रस्य लोकं** of the Gods, (of) Indra, the world; **अश्नंति** eat; **दिव्यान्** divine; **दिवि** in heaven; **देवभोगान् = देवानाम्** **भोगान्** of the Gods, the enjoyments,
 </details>

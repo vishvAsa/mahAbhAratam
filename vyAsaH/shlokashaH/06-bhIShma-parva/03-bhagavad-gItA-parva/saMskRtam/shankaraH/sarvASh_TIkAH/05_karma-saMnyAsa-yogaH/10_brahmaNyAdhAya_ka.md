@@ -117,6 +117,12 @@ The only result that will certainly accrue from such action will be the purifica
 <details><summary>Mahadeva Sastri</summary>
 
 He who does actions, offering them to Brahman, abandoning attachment, is not tainted by sin, as a lotus leaf by water.
+
+But as to the man who is not a truth-knower and is engaged in action :
+
+He offers all actions to the Îsvara, in the faith that ‘I act for His sake’, as a servant acts for the sake of the master. He has no attachment for the result, even for moksha. The result of actions so done is only purity of the mind, and nothing else.
+
+Because,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -143,4 +149,19 @@ He who does actions, offering them to Brahman, abandoning attachment, is not tai
 पुण्य-पाप-तन्-मिश्र-कर्मणा ज्ञानीव न लिप्यते ।  
 मत्-प्रसाद-लब्ध-ज्ञानतो निर्लेपो भवतीत्यर्थः ।  
 निष्काम् अकर्मानुष्ठातुः कर्म-बन्धनाभावे शिष्टाचारं प्रमाणयति-
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१०-१३ ॥ संन्यासे सतीति ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+ब्रह्माणि परमेश्वरे आधाय भृत्य इव स्वाम्यर्थमहमीश्वराय कर्म करोमीति बुद्ध्या समर्प्य मोक्षेऽपि फले सङ्गमभिलाषं त्यक्त्वा यः कर्माणि करोति, सः पापेन पापपुण्यात्मकेन कर्मणा न लिप्यते न बध्यते, यथा पद्मपत्रमुपरि प्रक्षिप्तेनाम्भसा न लिप्यते तद्वत् ॥ अस्मिन्नर्थे शिष्टाचारं प्रमाणयति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ब्रह्मणीति । यः प्रारब्धपुण्योपचयवान् निष्कामः कर्माणि वर्णाश्रमकर्माणि ब्रह्मणि परमेश्वरे आधाय समर्प्य संगं फलाभिलाषं त्यक्त्वा करोति ईश्वरोद्देशेन करोति सः मदर्थं कर्म कर्ता पापेन आत्मसाक्षात्कारप्रतिबंधकेन कर्मणा न लिप्यते न लिप्तो भवति । यथा अंभसि विद्यमानमपि पद्मपत्रं पद्मस्य कमलस्य पत्रं दलं अंभसा उदकेन न लिप्यते ।
 </details>

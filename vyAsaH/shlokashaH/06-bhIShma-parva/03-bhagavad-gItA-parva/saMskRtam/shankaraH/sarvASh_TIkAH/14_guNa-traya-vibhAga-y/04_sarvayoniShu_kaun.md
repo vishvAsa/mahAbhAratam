@@ -117,6 +117,8 @@ title = "04 सर्वयोनिषु कौन्तेय"
 <details><summary>Mahadeva Sastri</summary>
 
 Whatever forms are produced, O son of Kuntî, in any wombs whatsoever, the Great Brahman is their womb, I the seed-giving Father.
+
+Wombs: such as the Devas, the Pitṛis, men, cattle, beasts. Forms: such as the bodies which are the condensed aggregations of several parts and limbs. Of these forms, the Great Brahman (Prakṛiti) which passes through all states of matter is the cause; and I, the Îsvara, am the Father, the author of impregnation of the seed in the womb.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -144,4 +146,21 @@ Whatever forms are produced, O son of Kuntî, in any wombs whatsoever, the Great
 स एव स्वाविद्यया संसरतीत्यर्थाद् उक्तं भवतीति भावः ।  
 एवम् ईश्वराधीन–क्षेत्र-क्षेत्रज्ञ-संयोगतो भूतोत्पत्तिं निरूप्येदानीं प्रकृति-गुण-संयोगेन  
 पुरुषस्य संसारित्वं साधयति—सत्त्वमित्यादिभिश्चतुर्दशभिः —
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+देवपितृमनुष्यपशुपक्षिसरीसृपादिसर्वयोनिषु यास्तत्तन्मूर्तयो जायन्ते तासां मूर्तीनां महद्ब्रह्म प्रकृतिः योनिर्मातृस्थानीया; अहमीश्वरो बीजप्रदो गर्भाधानकर्ता पिता ।  
+एवं क्षेत्रक्षेत्रज्ञसंयोगस्येश्वराधीनत्वमुक्तम् । इदानीं के गुणाः कथं वा बध्नन्तीत्यस्योत्तरमाह चतुर्भिः—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+भूतसृष्टौ आरब्धायामपि नोपजायंते नोत्पद्यंते जन्मविक्रियां नानुभवंति चेत्यपरं प्रलये संहारकाले न व्यथंति मरणदुःखमपि नानुभवंति ।  
+सर्वत्र सर्वभूतोत्पत्तिः मदधिष्ठानाभ्यां प्रकृतिपुरुषाभ्यामेव भवति इति अभिप्रायेणाह । सर्वयोनीति । हे कौंतेय हे कुंतीपुत्र ! सर्वयोनिषु सर्वाश्च ताः योनयश्च सर्वयोनयः तासु सर्वयोनिषु चराचरोत्पत्तिनिमित्तेषु मनुष्यादिषु याः प्रसिद्धाः मूर्त्तयः स्थावरजंगमात्मिकाः शरीराकृतयः संभवंति उत्पद्यंते तासां मूर्तीनां महत् महती ब्रह्म प्रकृतिः योनिः मातृस्थानीया अस्ति । तत्र योनौ अहं बीजप्रदः बीजं गर्भाधानं प्रददातीति बीजप्रदः गर्भाधानादिकर्त्ता
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+सर्वैति । सर्वयोनिषु देवाद्यासु मूर्तयः संस्थानानि विशिष्टानि भूतानि । तासां महद्योनिरहं ब्रह्म वासुदेवः ।
 </details>

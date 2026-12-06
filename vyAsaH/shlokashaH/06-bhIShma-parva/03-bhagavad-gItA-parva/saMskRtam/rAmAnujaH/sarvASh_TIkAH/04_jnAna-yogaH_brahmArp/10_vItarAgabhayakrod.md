@@ -97,7 +97,11 @@ It is not that I protect only those who resort to Me in incarnations in the shap
 
 <details><summary>Govindacharya</summary>
 
-‘Weaned are they from desire, dread and passion; full of Me, are they; entirely reliant on Me, are they; manyfootnote{A distinct declaration of the plurality of souls.} are they, who, purified by wisdom-meditation (jñāna-tapas), have come to My state (mad-bhāva).’
+‘Weaned are they from desire, dread and passion; full of Me, are they; entirely reliant on Me, are they; many[^gov_v_4_10_1] are they, who, purified by wisdom-meditation (jñāna-tapas), have come to My state (mad-bhāva).’
+
+[^gov_v_4_10_1]: A distinct declaration of the plurality of souls.
+
+Legion are the souls, who have become purified by contemplation on the wisdom (or knowledge) of My Avatāras and Acts. Śruti declares likewise :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -281,4 +285,11 @@ The word धीर means having constant steadfast knowledge till the attainment
 ‘अखिललोकानुग्रहार्थम् अवाप्तलीलामानुष्यम् आश्रितजनसुलब्भम् अतिलीलकारुण्यम् उपाश्रिता:  
 एकान्तप्रेमलक्षणभक्त्याचरणमुपागता: ततो मन्मया: मदेकताना: मां विना क्षणमात्रमपि प्राणधारणमलभमाना: तत एव  
 वीतरागभयक्रोधा:’.They are not interested in even the status of चतुर्मुखब्रह्म etc.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Being purified by their austerities – Thapasya and Knowledge, getting rid of their attachments, fear and anger and completely absorbed in My contemplation and having Surrendered to Me, many devotees have attained My highest state (Parama-Padham).
+
+(Many Mahaathma-s like Prahlaadha, Ambariisha, Pundariika, Annamayya, Raama-dhaasa, Miiraa-Bai, Purandhara-dhaasa, etc.., attained Sri-VaikunTam by absolutely Surrendering at the Holy-Feet of the Supreme Lord Sriman-Narayana. The Process of SaraNaagathi involves Parama-Aikaanthika-Bhakthi, like the devotion of a Pathi-Vratha to her husband, who is her only Lord and her everything, physical and Spiritual).
 </details>

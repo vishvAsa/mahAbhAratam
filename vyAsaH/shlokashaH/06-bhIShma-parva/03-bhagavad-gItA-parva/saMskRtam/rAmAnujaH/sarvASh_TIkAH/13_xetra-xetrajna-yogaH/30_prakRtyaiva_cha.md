@@ -71,5 +71,26 @@ and that the self's conjunction with the Prakrti, Its direction of the body and 
 
 <details><summary>Govindacharya</summary>
 
-‘When he percieves the diversity of existence centred in the unity; that from thence (unity) alone is expansion, then doth he attain to brahma (soul).’
+'Verily, by seeing the lord (soul) abiding alike everywhere, one causes not to his self mental injury; thereby doth he pass to the highest goal.'[^gov_v_13_29_1]
+
+[^gov_v_13_29_1]: I draw the attention of the readers to the excellent article: 'Theosophical Axioms illustrated,' No. II. Religious consciousness, by W. A. Mayers (Theosophist for Octr: 1898 p. 31, 32 where reference is made to the 'Spiritual Soul as the Basis of Unity' &c., much in accord with Rāmānuja's System.
+
+Īṣvara=lord=ātma=soul, which resides everywhere in the bodies of deva and the rest, as their sovereign (ṣeshi), their prop (ādhāra) and ruler (niyantṛi); and which is free from the corporeal differences brought on by being a deva etc.,
+
+Seeing alike=seeing that the soul wherever it do abide, is, by its, essential character of intelligence (jñāna or consciousness), the same.
+
+By thus comprehending ātma-nature, one harms not that nature by his mind (i., e., by thinking otherwise than as stated). Harms not=saves=deliverance (or redemption from saṁsāra. (i. e., the soul is saved by understanding its nature aright).
+
+And then, by such knowledge,—viz : by comprehending ātma as the 'knower' and of uniform nature wherever it do dwell—one reaches the supreme goal ; i. e., one realizes the highest ambition, by obtaining ātma-vision, in its true light. But if he should view ātma as different in the differentiating light which the diverse bodily forms, deva etc., present, he injures it i. e., he hurls it into the midst of the ocean of saṁsāra.
+
+Whoso sees—that all actions proceed from the agency of matter in the manner previously averred in:
+
+‘For creating effect and instruments, matter is said to be the cause’ (Gī: XIII-20); and sees that the soul being one of intelligence is not the actor; and therefore sees, that it is ignorance in the shape of karma, that brings about (1) the associating with matter, (2) the condition of informing it, and (3) the experiencing of joys and griefs occasioned thereby,—such a man—sees ātma in its true light.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That person alone can realize (see) the reality (knows the Self), when one can realize that all the acts in this universe are carried out by PrakRuthi alone (body), and that the individual Self is not the one doing.
+
+(All acts are done by PrakRuthi means – as said in Bhagavad-Gita 13-20 that PrakRuthi is the cause of agency to the body and the sense-organs. Also, one has to realize that the Self being of the form of Pure Knowledge – Jnaana, is Not the doer, not the Kartha).
 </details>

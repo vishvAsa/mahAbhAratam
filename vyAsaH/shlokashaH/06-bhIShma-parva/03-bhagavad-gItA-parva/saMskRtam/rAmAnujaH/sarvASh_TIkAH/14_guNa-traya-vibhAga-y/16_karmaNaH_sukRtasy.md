@@ -52,6 +52,14 @@ But the 'fruit of Rajas,' dominating at the time of death, is 'suffering in Sams
 <details><summary>Govindacharya</summary>
 
 'The fruit of good works, they (the wise) say, is Sātvika-purity; but pain is the fruit of Rajas, and unwisdom the fruit of Tamas.'
+
+Thus, one who dies when Satvam is predominant, is born amid the ātma-enlightened (=sages). He performs virtuous acts with no motives for fruit, but such as are solely intended to be for My worship. The fruit for such work would be the gaining of more of Satvam. Purity means painlessness. So say those who are in a position to judge of such matters.
+
+The result of Rajas reigning at the time of death is birth among those who, desirous of fruit, are tied down to works; who actually engage in works with such intent; birth again for enjoying the fruits of such works; and then again embarking on such fructiferous works as tend to develope more and more of Rajas; thus a perpetuation of the sorrows of Saṃsāra. So say the connoisseurs of the ways of the Rajas-quality.
+
+Similarly, the fruit of Tamas is unwisdom or ignorance, i. e., a perpetuation thereof.
+
+What that pure (or happy) fruits born of Satva etc., are now stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -312,4 +320,11 @@ Bhagavan are known as सुकृतs. As told earlier यत्करोषि
 performing all karmas which are not prohibited by shastras as worship of Bhagavan, the quality of satva increases further. While those for whom rajas is high at the time of death would be caught in this cycle of births and will be experiencing the griefs of samsara in successive births. Due to some sukruta done knowingly or unknowingly if one gets the grace of Bhagavan and desires to get rid of this samsara, they would get rid of attachment to karmas with desire in fruits and perform the required means to attain moksha.
 
 Page 32 of 53 [[P33]] One who has excess of tamo guna cannot avoid births filled with ignorance and hence one should be very careful not to allow tamas to increase. That is the teaching here.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Pure are the results of our good actions that are Saathvic in nature. The results of the actions in Rajo-GuNa is grief and pain (that cause misery) and the fruits of the actions in Thamo-GuNa is ignorance (lack of Knowledge – Ajnaana that leads to endless cycles of Births-&-Deaths).
+
+(those who did good deeds, are sure to be born in the families of very prosperous or religious or Self-realized Yogi-s. The results of Rajo-Guna is suffering in Samsaara with endless and repeated cycles of Births-&-Deaths. The result of death while Thamo-GuNa is prevalent is a birth as animals and /or plants and trees, with no chance of Self-Realization or God-Realization during those births).
 </details>

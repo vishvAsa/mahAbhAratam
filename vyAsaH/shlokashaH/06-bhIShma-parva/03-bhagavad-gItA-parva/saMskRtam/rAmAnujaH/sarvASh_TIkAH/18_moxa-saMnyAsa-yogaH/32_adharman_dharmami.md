@@ -60,6 +60,8 @@ The meaning is that it regards Adharma as Dharma and Dharma as Adharma, existent
 <details><summary>Govindacharya</summary>
 
 'That is Tāmasa-Reason, Pārtha! which enwrapped in gloom, understands all things pervertedly: Adharma as Dharma (etc).'
+
+As for the Tāmasa-Reason, enveloped as it is in Tamas, it perceives all things contrariwise, such as mistaking Adharma (wrong) for Dharma (right); Dharma for Adharma or a fact for a figment; a fancy for a fact; a superior ideal for a base one; a base one for a superior ideal; and so on.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -252,4 +254,9 @@ because bhashya mentions सर्वार्थान्.
 prakaari (object qualified by the mode). In both cases wrong attributes are superimposed on the qualified object (dharmi). Even then, in case of taamasa buddhi, a conch is wrongly perceived as silver as it is shining like a silver. So the very object is perceived wrongly. While in raajasa buddhi, a conch is seen as yellow conch instead of white due to reflection of yellow colour on it from the object placed next to it. So it is the attribute that is perceived wrongly. These are two views Swamy Deshikan mentions here.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O PaarTha! (PRuTha’s son - Arjuna) That intellect, enveloped in darkness (ajnaana - ignorance), is Thaamasik in nature, which presents wrong as right (aDharma as Dharma) and which gives a perverse interpretation of every virtue (gives a diabolically opposite view – like aDharma as Dharma, asath as sath, false as truth etc…,).
 </details>

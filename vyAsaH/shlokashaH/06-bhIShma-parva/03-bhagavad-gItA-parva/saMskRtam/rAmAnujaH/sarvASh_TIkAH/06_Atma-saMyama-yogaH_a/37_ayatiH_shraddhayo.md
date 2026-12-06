@@ -507,3 +507,8 @@ Sri Nathamuni acharya. So that is refered here.
 
 Page 59 of 78 [[P60]] So Arjuna is making sure there will be no problems if he starts practicing yoga as taught by Krishna and for some reason it breaks in between and so on. Even before starting Arjuna is asking several doubts and Krishna patiently answers and highlights the greatness of Yoga and that the power of Yoga is such that once it is started it will bestow all benefits and unlimited unlike Yajna/yaga and other karmas and such a person will some time or other complete it and get the ultimate benefits also in following slokas.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Arjuna said:”O Sri-Krishna! What will be the fate of a person who is endowed with faith and is eager to do his best, but puts in insufficient effort, and with a mind drifting away from Yoga, fails to attain perfection in Yoga (in this present life-time of that Yogi)?
+</details>

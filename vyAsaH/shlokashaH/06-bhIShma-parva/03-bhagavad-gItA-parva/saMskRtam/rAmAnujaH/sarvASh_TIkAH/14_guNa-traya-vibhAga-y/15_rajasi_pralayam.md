@@ -40,6 +40,10 @@ title = "15 रजसि प्रलयम्"
 <details><summary>Govindacharya</summary>
 
 'Dying when Rajas is regnant, one is born among those who are attached to works. Likewise, dying when Tamas is regnant, one is born in the wombs of the witless'.
+
+If one breathes his last when Rajas holds sway, he comes to be born among those who perform works for the sake of reward. And having been so born, he will prevail on himself to launch on such works as would procure for him Svarga and similar material fruit.
+
+Similarly, if one departs when under the influence of Tamas, he comes to be born in such wombs as those of dogs, swine etc., where he would be utterly incapacitated for the performance of such works as would lead to the acquisition of any of the usual ambitions of men (riches etc.,)
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -204,4 +208,11 @@ That means he will take on births in which he will not be qualified to start kar
 सकलपुरुषार्थारम्भानर्हो जायते – In births such as that of tiryaks, say dog, pig and so on, there be no  
 
 possibility of performing karmas to attain any of the purusharthas dharma, artha, kaama or moksha. That also means one should put effort to avoid being born in such births with increased tamas. Having been born as human due to some great good deeds, one should put all efforts to make the best use of it. So one should put efforts to increase the quality of satva and acquire knowledge and perform means to liberation is the teaching in these slokas.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“If the Soul leaves the body when Rajo-GuNa is prevailing, one is born in a family that is attached to doing desire-motivated-works. Similarly, if the Soul leaves the body when Thamo-GuNa is predominant, that Soul is sure to be born in the wombs of those beings who do not have Jnaana (like, animals, snakes, birds, plants, trees etc..,).
+
+(Those beings who lack intelligence are the thiryak-s – animals whose vertebral column is horizontal, like dogs, pigs, snakes, birds etc…, and sThaavara-s who can not move – like plants, trees etc.., . Taking birth as animals and trees, one is not capable of realizing any of the four PurushaarThaas – Dharma, ArTha, Kaama and Moksha. To a very great extent, it is the food that we eat, which produces the Saathvik, Raajasik and Thaamasik GuNa-s. Rajo-GuNa motivates a person to do desire-motivated works, including enjoying in Heavens and Thamo-Guna will send the Souls to births in animal and plant species, as Bhagavaan Sri-Krishna said).
 </details>

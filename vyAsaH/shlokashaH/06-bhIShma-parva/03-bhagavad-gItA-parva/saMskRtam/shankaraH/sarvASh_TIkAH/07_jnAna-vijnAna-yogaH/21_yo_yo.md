@@ -129,6 +129,10 @@ title = "21 यो यो"
 <details><summary>Mahadeva Sastri</summary>
 
 Whatever devotee seeks to worship with faith what form soever, that same faith of his I make unflinching.
+
+Whatever form of God (Devatâ) a man of desire worships in devotion and faith, I confirm his faith in the worship of that same form.
+
+By whatever faith a man is naturally actuated and seeks to worship a particular form of Devatâ,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -157,4 +161,9 @@ Whatever devotee seeks to worship with faith what form soever, that same faith o
 तेषां मद्-अन्य देवता-याजिनां मध्ये यो यो यस्यां यस्या देवताया भक्तः मदभिन्नां यां यां तनुं मूर्तिं श्रद्धया भक्त्या चार्चितुं पूजयितुम्  
 इच्छति तस्य तस्य तत् तद् देवता-भक्तस्य कामिनः तामेव तत् तद् देवता-विषयामचलां निश्चलां श्रद्धाम् आस्तिक्यबुद्धिं भक्तिं च विदधामि प्रयच्छामीत्यर्थः ।  
 ततः किमित्यत आह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यो यो यां यामिति । तेषां मध्ये यः यः कामी क्षुद्रफलेप्सुः भक्तः भजकः यां यां प्रसिद्धां तत्तत्फलप्राप्त्यर्थं भजनीयां तनुं मूर्तिं देवतां श्रद्धया जन्मांतरवासनाबलप्रादुर्भूतया भक्त्या संयुक्तः सन् अर्चितुं पूजयितुं इच्छति इच्छां करोति तस्य तस्य कामिनः भक्तस्य अहं अंतर्यामी तामेव तत्तद्देवताविषयामेव पूर्ववासनावशात् प्राप्तां भक्तिं अचलां न चला अचलां तां अचलां स्थिरां श्रद्धां विदधामि करोमि । न तु मद्विषयां श्रद्धां तस्य तस्य करोमीत्यर्थः ।
 </details>

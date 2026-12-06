@@ -21,3 +21,10 @@ title = "09 अन्ये च"
 
 And heroes, many, ready to lay down their lives for me, armed with bows and other war-implements, all versed in the arts of war.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“There are many other heroes who are all willing to give up their lives for my (DhuryoDhana’s) sake. All of them are experts in warfare, and are also highly skilled in the use of great weapons (Sasthras and Asthras – that can kill one and many people).
+
+(DhuryoDhana’s mentioning the name of Dhronaachaarya first and then Bhiishma, is not correct according to military protocol. Bhiishma’s name should have been mentioned First, as he is the Commander-in-Chief, and then DhroNaachaarya’s. But, DhuryoDhana never followed the right protocol and is now trying to please his Achaarya - DhroNa, whom he offended just now, by questioning why did he train Dhrupadha’s son, DhRushtadhyumna, knowing very well that he is born only to kill DhroNaachaarya in this battle of Kurukshethra).
+</details>

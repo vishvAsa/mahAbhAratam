@@ -35,6 +35,8 @@ title = "03 स एवायम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That very ancient Yoga has been taught by Me to you this day, since you are My devotee and friend; for this is a supreme secret.
+
+That very etc. That very Yoga, the promulgators of it having become extinct, has been taught by Me to you again this day, since you are My devotee and friend. It is not taught to others by Me, for this is a supreme secret.
 </details>
 
 <details><summary>Telang</summary>
@@ -44,4 +46,23 @@ That same primeval devotion I have declared to you to-day, seeing. that you are 
 [^telang_4_p1_n1]: Because its fruit is imperishable, viz. final emancipation.
 
 [^telang_4_p1_n2]: In the Khândogya-upanishad, Manu is the channel of communication for some doctrine taught by Pragâpati, which Manu teaches the 'people,' interpreted by Sankara to mean Ikshvâku, &c. (p. 178; see too p. 625).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I have this day told thee that same ancient Yoga, (for) thou art My devotee, and My friend, and this secret is profound indeed.
+
+> *Note:* Secret: Not as the privilege of an individual or a sect, but because of its profundity. It is a secret to the unworthy only.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+This same ancient yoga hath been to-day declared to thee by Me, for thou art My devotee and My friend; it is the supreme Secret. (3)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+This same ancient yoga hath been to-day declared to thee by Me, for thou art My devotee and My friend; it is the supreme Secret. (3)
+
+**सः** this; **एव** even; **अयम्** this; **मया** by me; **ते** to thee; ere to-day; **योगः**yoga; **प्रोक्तः** declared; **पुरातनः** ancient; **भक्तः** devotee; **असि** (thon) art; **मे** my; **सखा** friend; **च** and; **इति** thus; **रहस्यं**secret; **हि** indeed; **एतत्** this; **उत्तमम्** best.
 </details>

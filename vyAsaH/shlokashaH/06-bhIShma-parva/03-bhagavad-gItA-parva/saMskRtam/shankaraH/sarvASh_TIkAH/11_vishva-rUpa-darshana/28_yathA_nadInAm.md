@@ -90,6 +90,10 @@ Why do they enter, and how; In answer Arjuna says:
 <details><summary>Mahadeva Sastri</summary>
 
 As many torrents of rivers flow direct towards the sea, so do these heroes in the world of men enter Thy flaming mouths.
+
+These: such as Bhíshma.
+
+Why and how do they enter? — Arjuna says:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -109,4 +113,10 @@ As many torrents of rivers flow direct towards the sea, so do these heroes in th
 सर्वतः प्रदीन्यमानानि तव वक्त्राणि प्रविशन्ति ।  
 नदी-दृष्टान्ते नाबुद्धि-पूर्वक-प्रवेशम् उक्त्वा  
 पतङ्ग-दृष्टान्तेन बुद्धिपूर्वकप्रवेशमाचष्टे—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+वेगाः प्रवाहाः समुद्रमेव लवणार्णवमेव अभिमुखाः संतः आभिमुख्येन प्रवर्त्तमानाः संतः द्रवंति प्रतिबंधराहित्येन समुद्रं प्रविशंति । तथा तेन प्रकारेण अमी प्रसिद्धाः नरलोकवीराः नराणां लोकः नरलोकः नरलोके वीराः शूराः तव वक्त्राणि मुखानि विशंति प्रविशंति । कथंभूतानि वक्त्राणि । अभिविज्वलंति अभि आसमंताद्भागे विशेषेण ज्वलंति प्रदीप्यमानानि भवंति तानि अभिविज्वलंति ।  
+हे भगवन्! अन्यदपि आश्चर्य दृष्टं तत् आह । लेलिह्यस इति। हे विष्णो! हे व्यापकशील! त्वं महाध्वरेषु महायज्ञेषु प्रक्षिप्तं हविर्द्रव्यं
 </details>

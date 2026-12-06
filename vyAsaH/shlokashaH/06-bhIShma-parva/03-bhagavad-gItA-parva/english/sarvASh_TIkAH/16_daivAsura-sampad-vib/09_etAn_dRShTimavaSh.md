@@ -35,9 +35,32 @@ title = "09 एतान् दृष्टिमवष्टभ्य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Holding this view, these ruined souls of small intellects and of fierce deeds, are born for the destruction of the world as its enemies.
+
+Further: Holding etc. Holding this view of the materialists, these ruined souls, i.e., of impure mind, of small intellects, accepting only what is perceived by the senses, and who are therefore of fierce, cruel, deeds, are born for the destruction of the world as its enemies.
 </details>
 
 <details><summary>Telang</summary>
 
 Holding this view, (these) enemies of the world, of ruined selfs, of little knowledge, and of ferocious actions, are born for the destruction (of the world).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Holding this view, these ruined souls of small intellect and fierce deeds, rise as the enemies of the world for its destruction.
+
+> *Note:* Small intellect—as it concerns itself only with sense-objects and cannot soar higher.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Holding this view, these ruined selves of small understanding[^312], of fierce deeds, come forth as enemies for the destruction of the world.(9)
+
+[^312]: "Buddhi,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Holding this view, these ruined selves of small understanding, of fierce deeds, come forth as enemies for the destruction of the world, (9)
+
+**एतां** this; **दृष्टिम्** view; **अवष्टभ्य** having held fast; **नष्टात्मानः = नष्टाः आत्मानः येषां ते** ruined, selves, whose, they; **अल्पबुद्धयः = अल्पा बुद्धिः येषाम् ते** small, reason, whose, they **प्रभवंति** come forth; **उग्रकर्माणः = उग्राणि कर्माणि येषाम् ते** fierce, actions, whose, they; **क्षयाय** for destruction; **जगतः** of the world; **अहिताः** enemies.
 </details>

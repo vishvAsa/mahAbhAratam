@@ -194,6 +194,12 @@ So, he who cherishes undecaying happiness in the Self should withdraw the organs
 <details><summary>Mahadeva Sastri</summary>
 
 With the self unattached to external contacts, he finds the joy which is in the Self; with the Self engaged in the contemplation of Brahman he attains the endless joy.
+
+Moreover, resting in Brahman,
+
+When his intuition (antaḥ-karaṇa) is uncontaminated by attachment to things contacted by the senses, to the sound and other sense-objects which are all external (to the Self), the sage realises the joy which there is in the Self. When his intuition (antaḥ-karaṇa) is engaged in Yoga, in Samādhi, in a deep and steady contemplation of Brahman, then the sage attains the imperishable bliss. Therefore, he who seeks for the endless joy of the Self should withdraw the senses from the momentary pleasure of external objects.
+
+For the following reason also he should withdraw (the senses from external objects) :—
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -222,4 +228,10 @@ With the self unattached to external contacts, he finds the joy which is in the 
 अक्षय-सुखार्थिनेष्टानिष्ट-विषय-करागद्वेषावरणोद्घाटनाय स्वार्थेभ्य इन्द्रियाणि निग्रहीत-व्यानीत्यर्थः ।  
 यतो बाह्यान्तरिन्द्रिय-द्वय-विजृम्भित-विषय-द्वय–विमुखस्याक्षय-सुखावाप्तिर् दर्शिता  
 वैषयिक-सुखानाम् आद्यन्तवत्त्वेन प्रसिद्धत्वाद् अतः तेषु रमणं न कार्यमित्याह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+स्पृश्यन्त इति स्पर्शाः शब्दादयो विषयाः । ते च बाह्या अनात्मधर्मत्वात् । तेष्वसक्तात्मा अनासक्तचित्तः सन् तृष्णाशून्यतया आत्मन्यन्तःकरण एव बाह्यविषयनिरपेक्षं यदुपशमसुखं तद्विन्दति सत्त्ववृत्त्या लभते; ऽयच्च कामसुखं लोके यच्च दिव्यं महत्सुखम् । तृष्णाक्षयसुखस्यैते नार्हतः षोडशीं कलाम्ऽ इति स्मृतेः । न केवलमुपशमसुखमेव लभते; किं त्वखण्डब्रह्मसुखमपीत्याह— स इति । स तृष्णाशून्यः तत्पदार्थभेदानुभवरूपेण ब्रह्मयोगेण युक्तः समाहित आत्मा मनो यस्य तथाभूतः सन् अक्षयमनन्तं सुखं प्राप्नोति । अनेनाखण्डनिजात्मसुखनिष्ठत्वं जीवन्मुक्तस्य लक्षणम्, तदर्थिनो मुमुक्षोः साधकस्य बाह्यविषयप्रीतिपरित्यागः साधनमिति चोक्तं भवति ।  
+विषयप्रीतिनिवृत्त्युपायमाह—
 </details>

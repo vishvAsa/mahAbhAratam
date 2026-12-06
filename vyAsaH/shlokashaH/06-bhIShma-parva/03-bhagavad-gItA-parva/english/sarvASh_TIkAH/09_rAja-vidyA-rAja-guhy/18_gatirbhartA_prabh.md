@@ -35,4 +35,25 @@ title = "18 गतिर्भर्ता प्रभुः"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am the goal, the sustainer, the Lord, the witness, the abode, the refuge, the friend, the source, the destroyer, the support, the repository and the eternal seed.
+
+Futher: I am etc. That which is attained is the goal, the fruit of actions. The sustainer, nourisher. The Lord, the controller. The witness, the observer of good and evil. The abode, the place of enjoyment. The refuge, the protector. The friend, one who does good. The source, that from which a thing pre-eminently comes into existence, i.e., the creator. The dissolution, that by which a thing meets its dissolution, the destroyer. The support, that in which a thing rests. The repository, that in which a thing remains latent. Seed, cause, and that too eternal, not destructible like seeds of the rice etc.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Goal, the Supporter, the Lord, the Witness, the Abode, the Refuge, the Friend, the Origin, the Dissolution, the Substratum, the Storehouse, the Seed immutable.
+
+> *Note:* Seed: cause of the origin of all things.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Path, Husband, Lord, Witness, Abode, Shelter, Lover, Origin, Dissolution, Foundation, ho use, Seed imperishable.(18)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The Path, Husband, Lord, Witness, Abode, Shelter, Lover, Origin, Dissolution, Foundation, Treasure-house, Seed imperishable. (18)
+
+**गतिः** the path; **भर्ता** the husband; **प्रभुः** the lord; **साक्षी** the witness; **निवासः** the abode; **शरणं** the shelter; **सुहृत्** the lover; **प्रभवः** the origin; **प्रलयः** the dissolution; **स्थानं** the foundation; **निधानं** the treasure-house; **बीजं** the seed; **अव्ययम्** inexhaustible.
 </details>

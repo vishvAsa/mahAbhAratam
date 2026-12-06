@@ -104,6 +104,10 @@ Tasmat, therefore; O Arjuna, bhava, be you; yoga-yuktah, steadfast in Yoga; sarv
 <details><summary>Mahadeva Sastri</summary>
 
 Knowing these paths, O son of Pṛithâ, no Yogin is deluded : wherefore at all times be steadfast in Yoga, O Arjuna.
+
+The Yogin who knows that one of the two foregoing paths leads to saṃsâra and that the other leads to moksha is no longer deluded. [^ms_8_27_1]
+
+[^ms_8_27_1]: As the Yogin includes the Path of Light in his Meditation, he will not regard the other path as the one he should resort to.—(A.)
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -132,4 +136,15 @@ Knowing these paths, O son of Pṛithâ, no Yogin is deluded : wherefore at all 
 तस्मात् कारणात्त्वम् अपि मार्ग-द्वये मोह-विधुरो भूत्वा  
 सर्वेषु कालेषु प्रत्यगभिन्न-ब्रह्म-ध्यान–योग-युक्तो भव ।  
 उक्तस्व-प्रापक-ध्यान-योगं स्तुवन्नुपसंहरति—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+एते शुक्लकृष्णे सृती मार्गौ जानन्संसारमोक्षफलत्वेनावगच्छन् कश्चिदपि न मुह्यति, धूमादिमार्गप्रापककर्मनिष्ठां न करोति, किं तु योगी देवयानमार्गप्रापकपरमेश्वरभजनपरिनिष्ठित एव भवति । यस्मादेवं तस्मात् सर्वेषु कालेषु योगयुक्तो भव शुक्लगतिप्रापकपरमेश्वरभजनपरिनिष्ठितो भव । अर्जुनत्वेन परिशुद्धस्वभावस्य तव शुक्लगत्यनुवन्धिनी योगनिष्ठैव युक्तेति सूचयितुं पार्थेत्युक्त्वापि पुनर्जुनेति संबोधितम् । योगयुक्तो भवेत्यध्यायार्थोपसंहारः ।  
+उपसंहृतस्याध्यायार्थस्य वेदने फलमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+नैत इति । हे पार्थ! कश्चन कश्चिदपि योगी ध्याननिष्ठः एते उक्तलक्षणे सृती मार्गौ जानन् सन् जानातीति जानन् क्रमेण एका मोक्षाय अपरा संसाराय इति जानन् न मुह्यति न मोहं प्राप्नोति केवलं धूमादिमार्गप्रापकं कर्म न करोति । हे अर्जुन! त्वं तस्मात् योगस्य अपुनरावृत्तिफलत्वात् सर्वेषु सर्वासु कालेषु अवस्थासु योगयुक्तः योगेन मदैक्येन युक्तः संबद्धः योगयुक्तः समाहितचित्तः भव अपुनरावृत्तये स्थिरो भव ।
 </details>

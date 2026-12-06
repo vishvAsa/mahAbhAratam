@@ -35,9 +35,35 @@ title = "18 अन्तवन्त इमे"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 These bodies of the eternal, imperishable, immeasurable, embodied self are said to have an end; therefore, fight, O descendant of Bharata.
+
+That which is characterised by a beginning and an end is being pointed out to be unreal: These bodies etc. These bodies, characterised by pleasure, pain, etc., of the embodied self, that is, the self which possesses a body, which (self) is eternal, exists always in the same condition, and consequently imperishable, and which is immeasurable, unlimited, are said to have an end by men of realization. Inasmuch as the self is indestructible and has no connection with pleasure, pain, etc., therefore giving up this grief born of confusion, fight, i.e., don't give up your duty.
 </details>
 
 <details><summary>Telang</summary>
 
 These bodies appertaining to the embodied (self) which is eternal, indestructible, and indefinable, are said to be perishable; therefore do engage in battle, O descendant of Bharata!
+</details>
+
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, fight, O Bharata.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Of this indwelling Self, the ever-changeless, the indestructible, the illimitable,—these bodies are said to have an end. Fight therefore, O descendant of Bharata.
+
+> *Note:* Arjuna's grief which deters him from his duty of fighting against the Kauravas is born of ignorance as to the true nature of the Soul. Hence Sri Bhagavân's strong and repeated attempts to illumine him on the subject.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+These bodies of the embodied One, who iseternal, indestructible and immeasurable, areknown as finite. Therefore fight, O Bhârata. (18)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+These bodies of the embodied One, who is eternal,. indestructible and bo ind boundless, are known as finite.Therefore fight, O Bhârata.॥(18)
+
+**अंतवंतः** having end; **इमे** these; **देहाः** bodies; **नित्यस्य** of the everlasting; **उक्ताः** (are) said; **शरीरिणः** of the embodied; **अनाशिनः** of the indestructible; **अप्रमेयस्य** of the immeasurable; **तस्मात्** therefore; **युद्ध्यस्व** fight (thou); **भारत** O Bharata.
 </details>

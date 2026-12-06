@@ -35,4 +35,23 @@ title = "22 स तया"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Endowed with that faith, he worships that deity, and from him gets his desires, which are indeed granted by Me alone.
+
+Endowed etc. Then he, that devotee, endowed with that unflinching faith, worships that particular deity and from him, from that particular deity, gets his, particular desires, objects coveted by himself, which, however, are obviously granted, bestowed, by Me alone as the Inner Ruler of that deity, inasmuch as those deities are also under My control and are but forms of Mine. This is the idea.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Endued with that Shraddhâ, he engages in the worship of that, and from it, gains his desires,—these being verily dispensed by Me alone.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He endowed with that faith, seeketh the worship of such a one, and from him he obtaineth his desires, I verily decreeing the benefits; (22)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He, endowed with that faith, seeketh the worship of such a one, and from him he obtaineth his desires, I verily decreeing the benefits; (22)
+
+** सः** he; **तया** (with) that; **श्रद्धया** with faith; **युक्तः**united, **तस्य** of it; **आराधनम्** worship; **ईहते** wishes; **लभते** (he) obtains; **च** and; **ततः** thence; **कामान्** desires; **मया** by me; **एव** indeed; **विहितान्** decreed;**हितान्** benefits.
 </details>

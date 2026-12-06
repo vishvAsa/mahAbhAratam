@@ -90,4 +90,13 @@ The meaning is that whateve sacrifice of knowledge is taught herein, by that I s
 <details><summary>Govindacharya</summary>
 
 'Whoso, furthermore, will recite this Pious Discourse between us, I shall consider Myself paid by him the wisdom-sacrifice. Such is My mind.'
+
+My mind or will is this, that whoso will rehearse our conversation brimming with (righteousness), I shall consider Myself served by him with a Sacrifice (Yajña)—the wisdom-sacrifice, consisting in the rehearsal of this our Conversation.
+
+The wisdom-sacrifice is that which is inculcated in this Conversation. The mere recital is tantamount to having made a sacrifice to Me.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“This is My (Bhagavaan Sri-Krishna’s) view that the devotee who studies (properly from a Preceptor), this dialogue of ours (between Bhagavaan Sri-Krishna and Arjuna), which is consistent with the highest level of Dharma, is actually worshipping Me through the Jnaana-Yajna (Yajna – sacrifice, in the form of knowledge).
 </details>

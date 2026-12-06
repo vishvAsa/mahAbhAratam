@@ -72,6 +72,10 @@ Sri Krsna expounds the same lucidly thus:
 <details><summary>Govindacharya</summary>
 
 'No purifier, like wisdom, is there existing. He who is (karma-) yoga-perfect realizes it in himself in time'.
+
+Inasmuch as there exists here—in the universe—no other purer (or more sanctifying) thing than ātma-wisdom, it is destructive of all sin. By perfecting oneself, therefore, by easily practising karma-yoga (yoga-saṁsiddhaḥ), in the way taught, one realizes in himself, in due course of time, the ātma-nature.
+
+The same is made (further) clearer.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -175,4 +179,9 @@ attained fruition, knowledge arises by itself.
 
 आत्मनि – The usage is विषयसप्तमी regarding the Atman or अधिकरणार्थ – because now it does not  
 exit in Self but will arise during विपाकावस्था - the state of perfection or fruition.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Certainly, there is no pure entity equal to this Jnaana in this world (Knowledge of the Soul and the Supreme-Soul is pure like Fire). That person who becomes perfect in this Karma-Yoga, will automatically acquire this Jnaana, from within, in due course of time.
 </details>

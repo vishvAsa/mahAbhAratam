@@ -67,6 +67,10 @@ Next Sri Krsna speaks of the fruit of knowing the import of the Sastras, as taug
 <details><summary>Govindacharya</summary>
 
 'Knowing these Paths, Pārtha! no yogī will be deluded. At all times, therefore, Arjuna! be united in yoga.
+
+Knowing these Paths, the yogī will not be under infatuation, at the time of departure (from earth). He shall travel by his own (rightful) deva-yāna, or Divine Path. Hence, daily ponder over this Path of archir-ādi. This daily meditation of the Path constitutes the yoga-yukta, or he who is joined to the contemplation (of the Path).
+
+Now the fruit of knowing the Śāstra-import of the Two Lectures (the Seventh and the Eighth), is stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -185,4 +189,9 @@ And that meditation is of the form of thinking about the path of departure – �
 Bhashya गतिचिन्तनाख्य योगयुक्तो भव.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That Yogi who clearly understands these two paths (the bright and the dark paths) will never be deluded. Therefore, O Arjuna! Meditate on this Yoga at all times. (be an ardent practitioner of this Archiraadhi maarga, the path of light, which is very distinct from the path of the darkness – Dhumaadhi-maarga and try to attain Salvation).
 </details>

@@ -2,6 +2,11 @@
 title = "17 सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो"
 +++
 
+<details><summary>आदिदेवानन्दः</summary>
+
+8.17 Those who know the duration of the day and night understand a day of Brahmā to last for a thousand Yugas, and a night of Brahmā to last for another thousand Yugas.
+</details>
+
 <details><summary>गम्भीरानन्दः</summary>
 
 8.17 Those poeple who are knowers of what day and night are, know the day of Brahma which ends in a thousand yugas \[The four yugas (in the human worlds), viz Satya, Treta, Dwapara, and Kali are made up of 4,320,000 years. This period multiplied by a thousand constitutes one day of Brahma. His night also extends over an eal period. See M.S. and V.S.A.\], and His night which ends in a thousand yugas.
@@ -60,9 +65,37 @@ His lifetime of 311;040;000;000;000The world is absorbed in the Avyakta or the U
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Those who know Brahmā's day that lasts for a thousand Yugas and his night that lasts for a thousand Yugas, are knowers of day and night.
+
+But then, from Purāṇic statements like : "The contemplative, the charitable, the dispassionate and the hardy attain an abode higher than the three worlds (viz., earth, heaven and the nether region) that is free from afflictions," we understand that Maharloka, etc., are superior to the three worlds. But if destruction is the common lot of all the worlds, how can there be that distinction ? Anticipating such a question, in order to convey that the difference lies in the fact that Maharloka, etc., last for a long time, while the other three last for a short time, by showing that on each day of Brahmā who lives a hundred years according to his own scale, the three worlds are created, and on each night of his they are dissolved, the Lord states the duration of Brahmā's day and night: Those who etc. Those who through their Yoga power know Brahmā's day, that lasts for a thousand Yugas, and who know his night, that lasts for a thousand Yugas—those all-knowing persons alone are knowers of day and night. But those whose knowledge comes only from the motion of the sun and the moon, are not such knowers of day and night, for their vision is limited. By 'Yuga' is here meant a quartet of Yugas. For the Vishnu Purāna says: "Brahmā's day lasts a thousand quartets of Yugas." The word 'Brahmā' in the text includes the inhabitants of Maharloka, etc., by implication. Now that is the method of computing time: One year of men is equal to a day and night of the gods. Computing fortnights, months, etc., with such days and nights, one complete quartet of Yugas stands for twelve thousand (such) years. A thousand such Yugas is Brahmā's day, and (his) night also is of equal duration. Computing fortnights, months, etc., with such days and nights, Brahmā's lifetime lasts a hundred (such) years.
 </details>
 
 <details><summary>Telang</summary>
 
 Those who know a day of Brahman to end after one thousand ages, and the night to terminate after one thousand ages, are the persons who know day and night.
+</details>
+
+<details><summary>Ganguli</summary>
+
+They who know a day of Brahman to end after a thousand Yugas, and a night (of his) to terminate after a thousand Yugas are persons that know day and night.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+They who know (the true measure of) day and night, know the day of Brahmâ, which ends in a thousand Yugas, and the night which (also) ends in a thousand Yugas.
+
+> *Note:* Day and night—mean evolution and involution of the whole universe respectively.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The people who know the day of Brahmâ, a thousand ages\*[^189] in duration, and the night athousand ages in ending, they know day and night. (17)
+
+[^189]: "* Yugas."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The people who know the day of Brahmâ, a thousand ages in duration, and the night, a thousand ages in ending, they know day and night.(17)
+
+** सहस्रयुगपर्यंतम्=सहस्रं युगानि पर्यंतः यस्य तत्** thousand, yugas. bonudary, of whicn, that; **अहः** day; **यत्** which; **ब्रह्मणः** of Brahmâ; **विदुः**know; **रात्रिं** the night;**युगसहस्रांतां=युगानाम् सहस्रेण अन्तः यस्याः ताम्**of yugas, by (a) thousand, end, of which, that; **ते** they; **अहोरात्रविदः=अहः च रात्रिं च विदंति इति** : day, and, night, and, know, thus; **जनाः**people.
 </details>

@@ -35,9 +35,35 @@ title = "19 मूढग्राहेणात्मनो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 That austerity which is practised out of a foolish notion, with self-torture, or for the purpose of ruining another, is called Tāmasika.
+
+The Tāmasika austerity is being stated: That austerity etc. That austerity which is practised out of a foolish notion, practised through fool-hardiness due to non-discrimination, with self-torture, or for the purpose of ruining, destroying, another, like black magic, is called, said to be, Tāmasika.
 </details>
 
 <details><summary>Telang</summary>
 
 And that penance is described as dark, which is performed under a misguided conviction, with pain to oneself, or for the destruction of another.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+That austerity which is practised out of a foolish notion, with self-torture or for the purpose of wining another, is declared to be Tâmasika.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+Religion followed by a witless will  
+To torture self, or come at power to hurt  
+Another,- 'tis of Tamas, dark and ill.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+That austerity done under a deluded under- standing, with self-torture, or with the object of destroying another, that is declared of darkness.(19)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+That austerity done under a deluded understanding, with self-torture, or with the object of destroying, another, that is declared of darkness.(19)
+
+**मूढग्राहेण = मूढेन ग्राहेण** by foolish, seizing, (stubbornness); **आत्मनः** of the self; **यत्** which **पीडया** with torture; **क्रियते** is done; **तपः** austerity **परस्य** of another; **उत्सादनार्थं = उत्सादनस्य अर्थं** of destruction, for the sake; **वा** or; **तत्** that: **तामसम्** tâmasie; **उदाहृतम्** is called,
 </details>

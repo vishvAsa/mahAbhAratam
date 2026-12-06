@@ -35,9 +35,39 @@ title = "39 एषा तेऽभिहिता"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The (requisite) mental attitude towards the Self has just been taught to you, now hear about it in respect of the way of action (Karma-Yoga), being endowed with which (attitude), O Pārtha, you will get rid of the bondage of actions.
+
+The way of knowledge that has been taught is being concluded, and the way of action (Karma-Yoga), which is a means to that, is being introduced: The (requisite) mental etc. That by which the nature of the Reality is described or revealed, is Sankhyā, i.e., adequate knowledge, and the nature of the Self that is revealed through it is Sānkhya; the mental attitude that you have to create with respect to it has just been taught to you. If, in spite of this attitude towards the Self being thus imparted, you do not have the intuition of the nature of the Self, then hear about it, this attitude, in respect of the way of action (Karma-Yoga) for attaining this intuition of the Self through the purification of the mind. Endowed with which attitude, you will attain purity of mind through the way of the surrender of actions to the Lord, and you will completely get rid of the bondage consisting of actions by means of intuitional knowledge obtained through His grace.
 </details>
 
 <details><summary>Telang</summary>
 
 The knowledge here declared to you is that relating to the Sânkhya,. Now hear that relating to the Yoga. Possessed of this knowledge, O son of Prithâ! you will cast off the bonds of action. In this (path to final emancipation) nothing that is commenced becomes abortive; no obstacles exist;
+</details>
+
+<details><summary>Ganguli</summary>
+
+This knowledge, that hath been communicated to thee is (taught) in the Sankhya (system).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The wisdom of Self-realisation has been declared unto thee. Hearken thou now to the wisdom of Yoga, endued with which, O son of Prithâ, thou shalt break through the bonds of Karma.
+
+> *Note:* Yoga:—Karma Yoga, or that plan of conduct which secures the working out of past Karma; non-accumulation of new; and the striving for Self-realisation with the whole of the will. In this discipline, one's sole object in life is Self-realisation; hence no importance is attached to anything else. Thus all actions are performed without attachment, or care for results. So no new Karma is made: only the already accumulated is exhausted. And at the same time, the whole will is left free to devote itself to the achievement of Self-realisation alone.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+This teaching set forth to thee is in accordancewith the Sâñkhya[^38]; hear it now according to theYoga[^39], imbued with which teaching, O Pârtha,thou shalt cast away the bonds of action.(39)
+
+[^38]: "One of the six systems of Indian philosophy dealing with evolution."
+
+[^39]: "Another of the same systems, dealing with meditation."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+This teaching set forth to thee is in accordance with the Sâṅkhya; hear it now according to the Yoga, imbued with which teaching, O Pârtha, thou shalt cast away the bonds of action. (39)
+
+**एषा** this; **ते** of (to) thee; **अभिहिता** (is) declared; **सांख्ये** in Sâṅkhya; **बुद्धिः** knowledge; **योगे** in the Yoga; **तु** indeed; **इमां** this; **शृणु** hear; **बुद्ध्या** with knowledge; **युक्तः** joined; **यया** with which; **पार्थ** O Pârtha; **कर्मबंधं = कर्मणः** **बंधं** of karma, the bond; **प्रहास्यासे** (thou) shalt cast away.
 </details>

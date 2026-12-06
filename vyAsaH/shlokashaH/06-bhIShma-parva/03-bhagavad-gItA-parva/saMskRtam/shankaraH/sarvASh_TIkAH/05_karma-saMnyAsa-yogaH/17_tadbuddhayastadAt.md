@@ -169,6 +169,10 @@ How do those learned ones, whose ignorance regarding the Self has been destroyed
 <details><summary>Mahadeva Sastri</summary>
 
 With their consciousness in That, their Self being That, intent on That, with That for their supreme goal, they go never again to return, their sins shaken off by means of wisdom.
+
+The Supreme Reality having been illuminated by wisdom,
+
+Fixing their consciousness in Brahman and realising that the very Supreme Brahman is their Self, they renounce all actions and dwell in Brahman alone,—the Supreme Brahman being their highest goal, their delight being solely in the unconditioned Self. In the case of such men, all sins and other causes of mundane existence (saṁsāra) are destroyed by wisdom described above, and they depart from here, never returning to embodied life.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -201,4 +205,19 @@ With their consciousness in That, their Self being That, intent on That, with Th
 तद्बुद्धय इत्य्-अनेन ब्रह्म-विद्यतीनां सर्वदा कर्तव्यत्वेन  
 यद् विहितं कल्पित-नाम-रूपाद्य-ग्रहणेन  
 सर्वत्र ब्रह्म-दर्शनं तद्विशदयति-
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अत्र तद्द्वय इत्यादौ पूर्वंपूर्वं प्रत्युत्तरोत्तरस्य हेतुत्वम्। तथा हि— तत्परायणाः। तच्छब्देन ऽप्रकाशयति तत्परम्ऽ इति पूर्वोक्तमात्मतत्त्वमुच्यते। तदेव परमयनं प्राप्यं येषां ते तत्परायणाः। सर्वतो विरक्ता इत्यर्थः। ततस्तन्निष्ठाः तस्मिन्नेवात्मतत्त्वे निष्ठा स्थितिर्येषां ते तन्निष्ठाः। अनेन सर्वकर्मसंन्यासपूर्वकश्रवणमनन- परिपाको दर्शितः। ततस्तदात्मानः तस्मिन्नेवात्मतत्त्वे आत्मा विजातीयप्रत्ययानन्तरितसजातीयप्रत्ययप्रवाहरूपं मनो येषां ते तदात्मान इति निदिध्यासनोक्तिः। ततस्तद्द्वयः तत्साक्षात्कारवन्तः सन्तः अपुनरावृत्तिं पुनर्देहसंबन्धाभावरूपां मुक्तिं गच्छन्ति। अत्र हेतुः— ज्ञानेन निर्धूतं समूलमुन्मूलितं पुनर्देहकारणं कल्मषं पुण्यपापात्मकं कर्म येषां ते तथोक्ताः ।  
+ज्ञानस्य द्वे फले विदेहकैवल्यं जीवन्मुक्तिश्चेति। देहपातादनन्तरं विदेहमुक्तिः, ततः पूर्वं जीवन्मुक्तिः। तत्र विदेहमुक्तिः पूर्वमुक्ता। जीवन्मुक्तिमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+त्वादिरूपेण प्रवर्त्तनं करोति । यस्य पुरुषस्य विवेकज्ञानं अस्ति सोपि ईश्वरात् भिन्नो न भवति ।  
+तद्बुद्धय इति । ते ज्ञानिनः अपुनरावृत्तिं पुनरावृत्तिरहितां जन्ममरणशून्यां
+
+स्वरूपावस्थां गच्छंति प्राप्नुवंति । कथंभूताः ते । तद्बुद्धयः तस्मिन्नेव ज्ञानरूपे ब्रह्मण्येव बुद्धिः ब्रह्मैवेति निश्चयात्मिका येषां ते तद्बुद्धयः । पुनः कथंभूताः ते । तदात्मानः तस्मिन्नेव आत्मा संकल्पविकल्परहितं मनः येषां ते तदात्मानः । पुनः कथंभूताः ते । तन्निष्ठाः तस्मिन् ज्ञानरूपे ब्रह्मण्येव निष्ठा चित्तवृत्तिः येषां ते । पुनः कथंभूताः ते । तत्परायणाः तदेव परं श्रेष्ठं अयनं आलंबनं येषां ते तत्परायणाः । पुनः कथंभूताः ते । ज्ञाननिर्धूतकल्मषाः ज्ञानेन स्वरूपसाक्षात्कारेण निर्धूतं नाशितं कल्मषं पुण्यपापात्मकं कर्म येषां ते ज्ञाननिर्धूतकल्मषाः ।  
+इहैवेति । इहैव जीवनदशायामेव तैः समद-
 </details>

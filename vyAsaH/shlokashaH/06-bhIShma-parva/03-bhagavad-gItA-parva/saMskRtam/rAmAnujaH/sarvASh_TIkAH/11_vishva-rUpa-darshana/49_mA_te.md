@@ -47,6 +47,8 @@ I shall show you the benign form to which you were accustomed before. Behold now
 <details><summary>Govindacharya</summary>
 
 'Be not alarmed, be not much perplexed, beholding this My terrible form of Form. Rid of dread and glad of heart, perceive thou again My former Form.'
+
+Whatever fear and whatever perplexity, might have been caused thee by witnessing this, My Awful Form, let them leave thee. I shall present thee now with My lovely Form, the Form to which thou art already accustomed. Behold it.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -189,4 +191,9 @@ To clear that bhashya is अभ्यस्तपूर्वमेव सौम
 pleasant form, the second usage is taken to mean वर्तमानसामीप्य and commented as दर्शयामि –  
 
 the form that is going to be revealed.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“You need not be afraid any more, nor perplexed by looking at this fearful (terrifying) form of Mine. Be free from fear and with a contented heart, see this pleasant form of Mine (that you are already familiar with – with Piithaambaram, Vaijayanthi-maala, Srivathsam, four hands with Sankha, Chakra, Gadha, Padhma etc..,).
 </details>

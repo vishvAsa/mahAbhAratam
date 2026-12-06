@@ -38,6 +38,10 @@ title = "20 ये तु"
 Those devotees who practise this nectar-like religion just taught with faith, and with Me as their supreme goal, are extremely dear to Me.
 
 who practise, follow, this religion just taught—nectar-like, because it leads to immortality—with faith, and with Me as their supreme goal, are extremely dear to Me.
+
+The religion taught above together with its fruit is being concluded: Those etc. Those devotees
+
+The way of the Unmanifest is difficult and is attained with many obstacles; therefore the wise man should take to the easier and noble path of devotion to the lotus feet of Sri Krishna.
 </details>
 
 <details><summary>Telang</summary>
@@ -71,4 +75,36 @@ But those devotees who, imbued with faith, and (regarding) me as their highest (
 [^telang_12_p2_n13]: I. e. governs his tongue properly. Cf. Sutta Nipâta, p. 55, and Dhammapada, stanza 96.
 
 [^telang_12_p2_n14]: Cf. Sutta Nipâta, pp. 94, 101, 122; Âpastamba, Dharma-sûtra, p. 86 (p. 152 in this series); and Dhammapada, stanzas 40-91 (where the identical word is used).
+</details>
+
+<details><summary>Ganguli</summary>
+
+They who resort to this righteousness (leading to) immortality which hath been (already) declared,--those devotees full of faith and regarding me as the highest object (of their acquisition) are the dearest to me.' [^g6_6_36_2_n1] [^g6_6_36_2_n2]
+
+[^g6_6_36_2_n1]: Ata urddham is 'after this,' or 'hereafter on high' as Mr. Davies renders it.
+
+[^g6_6_36_2_n2]: Although the limitation "for fruit" does not occur in the text, yet, it is evident, it should be understood. Krishna does not recommend the total abandonment of actions, but abandonment for their fruit. Mr. Davies renders arambha as "enterprise."
+</details>
+
+<details><summary>Swarupananda</summary>
+
+And they who follow this Immortal Dharma, as described above, endued with Shraddhâ, regarding Me as the Supreme Goal, and devoted,—they are exceedingly dear to Me.
+
+*The end of the twelfth chapter designated, The Way of Devotion.*
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+They verily who partake of this life-giving wisdom[^252] as taught herein, endued with faith, I their supreme Object, devotees, they are sur-passingly dear to Me.(20)
+
+[^252]: "*Amrita-Dharma."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+They verily who partake of this life-giving wisdom as taught herein, endued with faith, I their Supreme Object, devotees, they are surpassingly dear to Me.(20)
+
+**ये** who; **तु** indeed; **धर्म्यामृतम्=धर्म्यं च तत् अमृतं च** righteous, and, that (same), nectar, and; **यथा** as; **उक्तं** said; **पर्युपासते** wor ship; **श्रद्दधानाः** faith endowed; **मत्परमाः** (believing in) me (as) the Supreme; **भक्ताः** devotees; **ते** they; **अति**very; **इव** asif; **मे** of (to) me; **प्रियाः**dear.
+
+**
 </details>

@@ -169,6 +169,10 @@ Listen about this faith.
 <details><summary>Govindacharya</summary>
 
 'Threefold is the faith of the embodied, according as it is begotton of Satva, of Rajas or of Tamas disposition. Do thou hear it.'
+
+Thus questioned, Bhagavān, reserving the subject of the futility of performing anti-Śāstra Sacrifices etc., albeit they be performed in faith, first expounds the three-fold nature of even the Śāstra-conforming works, thus:
+
+Three-fold is the faith of all the embodied (=mankind); and it conforms with the several dispositions or characteristics peculiar to themselves. The tendencies carried forward from past incarnations beget corresponding tastes (or likings). And for whatever is the taste, faith is born therefor. Faith is indicated where there is a display of enthusiasm shown for a work lovingly undertaken with the belief that the object for which it is undertaken will be successfully fulfilled. Tendency, taste and faith are powers or properties of ātma, but they are only evoked when ātma happens to come in contact with the Guṇas. The causes which provoke those ātma-affections, are the Satva, Rajas and Tamas qualities inhering in the body, the senses and the mind (antaḥ-karaṇa). That such is the case is deducible from the effects which those qualities manifest. These effects are the sensuous experiences one derives from the guṇa-imbued body. From this bodily experience comes the three-fold faith pertaining to Satvam, or Rajas or Tamas. Listen now to an exposition which will give (thee notions as to which of the three kinds it may belong.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -591,4 +595,13 @@ experiences of body, sense organs and mind which are made of triguna – satva, 
 order to teach the various modes etc.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna Said: “The faith, that is born of their own nature (inherent, due to latent, very subtle impressions – vaasana-s, from Billions of past lives) of all beings, is classified into 3 ways and listen about Saaththvik, Raajasik and Thaamsik modes.
+
+(the three things – Vaasana-s – very subtle impressions from previous lives, Ruchi - taste or preferences for certain items and Faith – SraDhdhaa, are the qualities of the Soul, born because of the Soul’s association with the three GuNas – Saathvik, Raajasik and Thaamasik, in all those Billions of previous lives. These three GuNa-s, can only be understood through their effects, as shown above, in various human traits).
+
+Saathvik Raajasik Thaamasik
 </details>

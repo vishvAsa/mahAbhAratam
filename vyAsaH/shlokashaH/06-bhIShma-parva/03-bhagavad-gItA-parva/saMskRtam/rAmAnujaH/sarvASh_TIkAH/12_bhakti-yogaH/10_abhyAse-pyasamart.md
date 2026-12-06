@@ -86,6 +86,10 @@ Even performing such works which are exceedingly dear to Me, you will, before lo
 <details><summary>Govindacharya</summary>
 
 'If for this effort also, thou art unfit, then devote thyself to My works. Doing works for My sake, thou shalt gain the Goal.'
+
+If thou art unable to inure thy mind for ceaseless contemplation of Me, then betake thyself to My works or services such as construction of temples, creation of (flower etc—) gardens, lighting up lamps (in) and sweeping (My temples), sprinkling waters and otherwise beautifying (with paints, devices, scrolls etc., My places of worship), gathering flowers (for My worship), and worshipping Me therewith; singing My Names, perambulating (My temples and My images), praising by psalms, bowing, prostrating etc.
+
+Perform these acts in ardent affection. So performing, for My sake, thou shalt (1) soon get thy mind prepared for memory-practice (smṛity-abhyāsa) and then (2) its firm fixture in Me.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -298,4 +302,11 @@ Each and every karma told here are most sacred and while performing each one of 
 
 should be contemplating on Bhagavan and that is why they lead very quickly to अभ्यास. That is  
 indicated as अचिरात् अभ्यासयोगपूर्विकाम्.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”If you are incapable of even this practice of repetitive chanting (of My Holy Names and activities with deep love), then devote yourself to My service. By rendering service to Me, you will also attain perfection in spiritual life.
+
+(Service to Bhagavaan Sri-Krishna includes such activities like constructing His Temples, laying out flower and Thulasi gardens for Him, lighting lamps in His Temples, sweeping the Temple floors and decorating the Temple premises, Chanting His names, doing pradhakshina-s around His Shrines, Prostrating in front of His Temples, so that the dust from the feet of great Bhaagavatha-s and devotees of the Lord will stick to our head and thereby we will get rid of our karma-banDhana-s, etc..,).
 </details>

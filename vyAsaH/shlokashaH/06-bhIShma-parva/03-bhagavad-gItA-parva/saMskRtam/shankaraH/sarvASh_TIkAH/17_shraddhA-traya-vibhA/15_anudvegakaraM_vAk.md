@@ -218,6 +218,10 @@ What, again, is that austerity (of speech); That utterance which is true as also
 <details><summary>Mahadeva Sastri</summary>
 
 The speech which causes no excitement and is true, as also pleasant and beneficial, and also the practice of sacred recitation, are said to form the austerity of speech.
+
+Excitement: pain to living beings. Pleasant and beneficial: having respectively to do with the seen and the unseen. 'Speech' is specified by the attributes of 'causing no excitement' and so on. An invariable combination of all these attributes is here meant. That speech addressed to others which, though causing no pain, is devoid of one, two or three of the other atttributes—i.e., is not true, not pleasant and not beneficial—cannot form the austerity of speech; so, that speech which, though true, is wanting in one, two, or three of the other attributes cannot form the austerity of speech; so, an agreeable speech which is wanting in one, two or three of the other attributes cannot form the austerity of speech. So, the speech which, though beneficial, is wanting in one, two, or three of the other attributes cannot form the austerity of speech.—What forms the austerity then?—The speech that is true, that causes no excitement, that is agreeable and good, forms the austerity of speech; [^ms_17_15_1] as for example, "Be tranquil, my son, study (the Vedas) and practise yoga, and this will do thee good." Practice of sacred recitation: according to ordinances.
+
+[^ms_17_15_1]: i. e. the austerity practised specially in regard to speech, i. e., in which speech plays the leading part.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -250,4 +254,25 @@ The speech which causes no excitement and is true, as also pleasant and benefici
 स्वाध्याय ऋगादिः, तस्यावर्तनम् अभ्यसनं चैव  
 वागिन्द्रिय-निर्वर्त्यत्वात् वाङ्मयं तप उच्यते ।  
 मानसं तपो विशिनष्टि--
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१५-२२ ॥ अवयवा इति । ओमिति तदिति सदिति च त्रयोऽवयवा इत्यर्थः । एकवचसेति । एकोक्तयेत्यर्थः । ब्रह्मरूपैकार्थाभिधानावच्छेदकविशिष्टानुपूर्वीरूपैकधर्मेणेति परमार्थः । एकं नामेत्यनेनान्वयः । सावयवमित्युक्त्याऽवयववृत्त्यापीदं नाम तस्यैवार्थस्य प्रतिपादकमिति सूचितम् । यन्नाम्नोऽवयवाः स्वातन्त्र्येण परस्परं मिलितावावृत्त्या विशिष्टाभिधेयार्थाभिधानासमर्थास्तन्नाम निरवयवं तादृशाभिधानसमर्था यदवयवास्तद्धि सावयवमिति तेनैकाक्षरकोषावधृतशक्तिकतत्तद्वर्णावयवकलेऽपि प्रायः सर्वपदानां न क्षतिः । प्रणववदिति । यथा प्रणवं ब्रह्मप्रतिपादकाकारोकारमकारात्मकत्र्यवयवकमपि समुदायशक्त्यापि ब्रह्मप्रतिपादकं तथेदमपीत्यर्थः । कल्प्यत इति । यद्यपि स्मृत इत्येतावन्मात्रं श्रूयते नतु विधिविभक्तिस्तथापि तावन्मात्रस्य प्रकृतासङ्गतत्वात्प्रमादजनिताङ्गवगुण्यशान्तिफलकतया विशिष्टस्मरणस्याप्राप्तत्वेनापूर्वतया विधातुं योग्यत्वाच्च प्रकृतसङ्गतय उक्तवैगुण्यशान्तिकामेनोक्तनिर्देशः कर्तव्य इति विधिः कल्प्यत इत्यर्थः । इवेति । यथा वषट्कर्तुरिलादौ विधिविभक्तेरश्रुतलेऽपि वषट्कर्तृसम्बन्धिप्राथम्यविशिष्टभक्षणस्यान्यतोऽप्राप्तत्वेन विधिः कल्प्यते तथेत्यर्थः । वचनानि त्वपूर्वत्वादिति । प्रतिपाद्यस्यापूर्वत्वाद्धेतोर्वचनानि विधिपराणि भवन्तीत्यर्थः । परस्पराकाङ्क्ष्येति । यज्ञादीनां सात्त्विकादितया प्रतिपादितानामङ्गवैगुण्ये तदुपशामकं मे किं स्यादित्यस्त्युपशामकाकाङ्क्षास्मरणस्य प्रतिपादितस्यास्ति साध्याकाङ्क्तेति परस्पराकाङ्क्ष्येत्यर्थः । स्तूयत इति । ब्राह्मणास्तेनेत्यादिना
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्—सामान्येन शारीरं तप उक्त्वा वाङ्मयं तत् सामान्येनाह— अनुद्वेगेति । व्याख्या—अनुद्वेगकरम् प्राणिनाम् अदुःखकरम् सत्यं यथादृष्टार्थप्रतिपादकम्, प्रियं श्रुतिसुखं, हितं परिणामे सुखकरम् । प्रियं दृष्टार्थम्, हितम् अदृष्टार्थम् इति च तयोर्विभागः। अत्र भाष्यम्—ऽप्रियहिते दृष्टादृष्टार्थे । अनुद्वेगकरत्वादिभिर्धर्मैर्वाक्यं विशेष्यते । विशेषणधर्मसमुच्चयार्थश्चशब्दः । परप्रत्यायनार्थं प्रयुक्तस्य वाक्यस्य सत्यप्रियहिताऽनुद्वेगकरत्वानाम् अन्यतमेन द्वाभ्यां त्रिभिर्वा हीनता स्याद् यदि न तद्वाङ्मयं तपःऽ इति । यद् वाक्यं वचनं तत् । स्वाध्यायाऽभ्यसनं चैव यथाविधि (प्राङ्मुखत्व-पवित्रपाणित्व-यथो चितस्वरवर्णमात्रादिसाहित्यादिविधिम् अनतिक्रम्य) स्वाध्यायस्य स्वपाठवेदादेरभ्यसनम् आवर्तनञ्च वाङ्मयं वाक् प्रकृता प्राचुर्येण प्रस्तुताऽस्मिन् इति वाङ्मयंवाक्प्रधानं वाक्प्रधानैः कर्मादिभिः साध्यत्वाद् वाङ्मयं तप उच्यते । शुद्धिकरत्वात् तादृशवाक्यस्य तपस्त्वम् इति भावः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+उद्वेगो दुःखम् । प्राणिनामुद्वेगकरं सत्यमबाधितार्थं प्रियं श्रोतुस्तत्कालश्रुतिसुखं हितं परिणामे सुखकरम् । चकारो विशेषणानां समुच्चयार्थः । अनुद्वेगकरत्वादिविशेषणचतुष्टययुक्तं न त्वेकेनान्यूनं यद्वाक्यम्, तथा स्वाध्यायाभ्यसनं यथाविधि वेदाभ्यासश्च वाङ्मयं वाचिकं तप उच्यते ।
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ध्यायाभ्यसनं स्वाध्यायस्य स्वधीतब्रह्मयज्ञस्य अभ्यसनं प्रतिदिनमावृत्तिः स्वाध्यायाभ्यसनं यत् एतत् वाङ्मयं तपः उच्यते ।  
+एवं शारीरादिभेदेन त्रिविधं तपः उक्त्वा इदानीं गुणभेदेन त्रिविधं तपः दर्शयन् सन् प्रथमं सात्त्विकं तपः आह । श्रद्धयेति । हे पार्थ! शिष्यः इति शेषः । तत् उक्तप्रकारं त्रिविधं तिस्रः विधाः प्रकाराः यस्य तत् त्रिविधं शारीरादिभेदभिन्नं तपः अनुष्ठानं सात्त्विकं सत्त्वस्य सत्त्वगुणयुक्तस्य इदं सात्त्विकं परिचक्षते कथयंति । कथंभूतं तपः। नरैः पुरुषैः परया श्रेष्ठया श्रद्धया आत्यंतिक्या आस्तिक्यबुद्धया तप्तं अनुष्ठितम् । कथंभूतैः नरैः। अफलाकांक्षिभिः फलानां आकांक्षा इच्छा
 </details>

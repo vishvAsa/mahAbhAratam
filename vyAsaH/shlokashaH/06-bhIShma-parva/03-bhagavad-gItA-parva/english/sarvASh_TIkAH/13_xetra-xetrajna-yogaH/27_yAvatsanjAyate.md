@@ -34,10 +34,36 @@ title = "27 यावत्सञ्जायते"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-He who sees the supreme Lord abiding equally in all beings, the imperishable amidst the perishable—he sees indeed.
+Whatever being is born, moving or unmoving (animate or inanimate), know that, O best of Bharatas, to come from the mixing of the Kshetra and the Ksheトラjna.
+
+Inasmuch as the path of selfless action has been taught in chapters three to five, and Yoga and meditation in chapters six and eight, and as meditation is concerning the Self that is discriminated by (the path of) knowledge, therefore knowledge alone is being declared from Whatever etc., up to the end of the chapter. Whatever being or thing is born, know all that to come from the mixing, mutual superimposition of identity, of the Kshetra and the Ksheトラjna, due to want of discrimination between them.
 </details>
 
 <details><summary>Telang</summary>
 
 Whatever thing movable or immovable comes into existence, know that to be from the connexion of Kshetra and Kshetragña, O chief of the descendants of Bharata!
+</details>
+
+<details><summary>Ganguli</summary>
+
+Whatever entity, immobile or mobile, cometh into existence, know that, O bull of Bharata's race, to be from the connection of Kshetra and Kshetrajna (matter and spirit).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Whatever being is born, the moving or the unmoving, O bull of the Bhâratas, know it to be from the union of Kshetra and Kshetrajna.
+
+> *Note:* Union... Kshetrajna: The union of Kshetra and Kshetrajna, of the object and the subject, is of the nature of mutual Adhyâsa which consists in confounding them as well as their attributes with each other, owing to the absence of discrimination of their real nature. This false knowledge vanishes when one is able to separate Kshetra from Kshetrajna.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Whatsoever creature is born immobile or mobile, know thou, O best of the Bhâratas, that it is from the union between the Field and the Knower of the Field.(27)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Whatsoever creature is born, immobile or mobile, know thou, O best of the Bhâratas, that it is from the union between the Field and the Knower of the Field.(26)
+
+**यावत्** whatsoever;**संजायते** is born; **किंचित्** any; **सत्वं** being; **स्थावरजंगमम्=स्थावरं च जंगमम्च** unmoving, and moving, and; **क्षेत्रक्षेत्रज्ञसंयोगात्= क्षेत्रस्य च क्षेत्रज्ञस्य च संयोगात्** of the field, and, of the field knower, and, from the union; **तत्** that; **विद्धि** know; **भरतर्षभ** O best of the Bhâratas.
 </details>

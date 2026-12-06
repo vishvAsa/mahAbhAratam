@@ -376,3 +376,8 @@ indicates the state of realization of Self during योग. So commented as आ
 सदा मुक्त एव स: - साध्यदशायाम् इव साधनदशायाम् अपि मुक्त एव स इत्यर्थः – The meaning of मुक्त एव is  
 मुक्तप्राय:.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Such Sages will shut off all external contacts (all the senses kept away from their respective sense-objects) and have their eyes fixed between the eye-brows. They practice PraaNaayaama (breath-control), by equalizing the inhaling and exhaling breaths, passing through their nostrils.
+</details>

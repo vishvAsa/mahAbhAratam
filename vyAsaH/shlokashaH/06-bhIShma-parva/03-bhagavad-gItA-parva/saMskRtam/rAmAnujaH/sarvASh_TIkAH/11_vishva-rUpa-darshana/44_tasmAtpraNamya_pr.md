@@ -48,6 +48,8 @@ Just as, when entreated with salutation, a father will show mercy to his son, or
 <details><summary>Govindacharya</summary>
 
 'Therefore bowing and with body bent, I ask grace of Thee, Lord and Adorable! As Father to son, as Friend to friend, t'is meet, O Lord! to bear with me, as Lover to the loved.
+
+Inasmuch as Thou art Father of all; the Most Adorable; the Teacher; and the Exalted above all, by thy Mercy and other virtues, I implore Thee, Lord Adorable!,—by bowing, and by stretching myself before Thee at full length, ---to smile on Me in grace. Though culprit the son, yet as the father reconciles himself to him; and as a friend overlooks a friend's (defects), and as thus harmony and benignity establish themselves, as a result of supplication, so do Thou, O most Merciful! suffer—Thou, the Lover,—with me, Thy beloved.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -271,4 +273,9 @@ Guru who is to be worshipped. That is continued as तस्मात् here.
 indicates by the word तस्मात् (which denotes पितृत्व and others told earlier and also अहम् here.  
 प्रणिधाय कायम् – Shows whatever is desired in mind is taken to completion with the body.  
 प्रणम्य प्रसादये – I prostrate unto you in order to gain your mercy is the meaning.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Therefore, O beloved Lord Sri-Krishna! Bowing down to you, prostrating with all the body (sa-ashta-anga-dhanda-praNaama = falling flat, like a stick, with all the 8 parts of the body), I beg for Your Mercy. As a father bears with his son and a friend with a friend, it is proper that You, who are very dear to me, should likewise bear with me, as I am equally dear to You.
 </details>

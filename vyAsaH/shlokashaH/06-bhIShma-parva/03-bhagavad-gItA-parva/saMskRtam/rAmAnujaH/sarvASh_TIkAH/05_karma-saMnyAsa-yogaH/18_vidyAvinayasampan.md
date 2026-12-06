@@ -90,7 +90,15 @@ conseently they, the wise, perceive the self as the same everywhere, because all
 
 <details><summary>Govindacharya</summary>
 
-'The wise equally regard the brāhmaṇa, or one of culture and conduct, or the cow, or the elephant, or even the dog or even the abject outcaste.'footnote{Śvapāka, lit; he who cooks a dog and eats.}
+'The wise equally regard the brāhmaṇa, or one of culture and conduct, or the cow, or the elephant, or even the dog or even the abject outcaste.'[^gov_v_5_18_1]
+
+[^gov_v_5_18_1]: Śvapāka, lit; he who cooks a dog and eats.
+
+Brāhmāṇa (by mere birth) or brāhmaṇa (the spiritual class in India; any spiritual men generally) possessed of learning and conduct. Cow, elephant, dog, an abject outcaste and so on, are examples by which to illustrate the great differences between one another, in which (embodied) ātmas seemingly so appear.
+
+The equal-seeing (or regarding), for the knowers of ātma-nature, consists in the regarding of all ātmas (residing in those bodies) as equal, by reason of their essential characteristic, viz., intelligence (jñāna) being a common property. The varied appearances are due to (prakṛiti) matter; not to (ātma) spirit.
+
+The wise see that all ātmas (in whatever bodies they may chance to dwell) are equal, viewed by the standard of the attribute of intelligence being shared by them all in common.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -224,4 +232,11 @@ essential nature of the Individual Selves. The nature of pure selves is equal in
 is the meaning. In reality, there is no difference in the essential nature of Selves (स्वरूप). Some  
 
 darshanas say that the Self is of the size of the body – in an Elephant it is of the size of elephant, in an ant it is of the size of ant etc. This is against pramanas and we do not accept that. In their essential nature or svarupa, all selves are same. The bodily differences and differences in their attributive consciousness are due to the upadhi of karma.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The highly learned sages (who realized Bhagavaan Sri-Krishna) look at everyone with an equal eye, be that person a highly learned scholar with humility, or a simple BraahmaNa, or a cow or an elephant, or a dog or one who eats a dog also (one who even kills and eats a dog).
+
+(The learned sages are those who know the real nature of the Supreme-Self, Bhagavaan Sri-Krishna. Based on the Karma-Phalam that the Soul has to go through, it will be associated with a body of a particular being and that body can be that of a god, or a human, or an animal or a plant / tree. The Soul is of the same nature in any body, and that nature of the Self is pure Knowledge - Jnaana. The differences in the bodies occupied by that Self, is due to PrakRuthi and again in the Liberated state also – after attaining Salvation, all Souls are the same in Sri-VaikunTam, as Muktha-s).
 </details>

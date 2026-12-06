@@ -35,9 +35,41 @@ title = "55 भक्त्या मामभिजानाति"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 By devotion he knows Me truly, how much and what I am. Then, having known Me truly, he forthwith enters into Me.
+
+Then, By devotion etc. By that supreme devotion he knows Me truly: As of what, nature? How much, i.e., all pervading, and what, i.e., Existence, Knowledge, Bliss Absolute, I am. Then, having known Me truly, after that when his knowledge, too, is at rest, he enters into Me, that is to say, he becomes one with supreme Bliss.
 </details>
 
 <details><summary>Telang</summary>
 
 By (that) devotion he truly understands who I am and how great. And then understanding me truly, he forthwith enters into my (essence).
+</details>
+
+<details><summary>Ganguli</summary>
+
+*(18.55–61)*
+
+By (that) devotion he truly understandeth Me. What I am, and who I am; then understanding Me truly, he entereth into Me forthwith.
+
+Even performing all actions at all times having refuge in Me, he obtaineth, through my favour, the seat that is eternal and imperishable. Dedicating in thy heart all actions to Me, being devoted to Me, resorting to mental abstraction, fix thy thoughts constantly on Me. Fixing thy thoughts on Me, thou wilt surmount all difficulties through my grace. But if from self-conceit thou wilt not listen, thou wilt (then) utterly perish. If, having recourse to self-conceit, thou thinkest--I will not fight,--that resolution of thine would be vain, (for) Nature will constrain thee. That which, from delusion, thou dost not wish to do, thou wilt do involuntarily, bound by thy own duty springing from (thy own) nature. The Lord, O Arjuna, dwelleth in the region of the heart of beings, turning all beings as if mounted on a machine, by his illusive power. Seek shelter with Him in every way, O Bharata.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+By devotion he knows Me in reality, what and who I am; then having known Me in reality, he forthwith enters into Me.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+By devotion he knoweth Me in essence, who and what I am ; having thus known Me in essence he forthwith entereth into the Supreme[^360] (55)
+
+[^360]: " THAT."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+By devotion he knoweth Me in essence, who and what I am; having thus known Me in essence he forthwith entereth into the Supreme.(55)
+
+**भक्त्या** by devotion; **मां** me; **अभिजानाति** (he) knows; **यावान्** how much; **यः** who; **च** and **अस्मि** (I) am; **तत्त्वतः** essentially; **ततः** thence; **मां** me; **तत्त्वतः** essentially; **ज्ञात्वा**
+
+having known; **विशते** (he) enters; **तत्** that; **अनंतरम्** afterwards.
 </details>

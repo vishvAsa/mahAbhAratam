@@ -115,5 +115,28 @@ Scriptural texts like 'You shall not cause injury to beings' and 'The Brahmana s
 
 <details><summary>Govindacharya</summary>
 
-‘Both of them lack understanding, he who thinketh this ātmā to be the destroyer and he who thinketh it as the destroyed. For (ātmā) neither killeth nor is killable.footnote{Cp. ‘Hantā chen-manyate hantum, hataschen-manyate hatam, ubhau tan navijānīto nāyaṁ hanti na hanyate. Kat: Up: II-19.}’
+‘Both of them lack understanding, he who thinketh this ātmā to be the destroyer and he who thinketh it as the destroyed. For (ātmā) neither killeth nor is killable.[^gov_v_2_19_1]’
+
+[^gov_v_2_19_1]: Cp. ‘Hantā chen-manyate hantum, hataschen-manyate hatam, ubhau tan navijānīto nāyaṁ hanti na hanyate. Kat: Up: II-19.
+
+Whoever fancies that any one can be an instrument for killing ātmā, and whoever fancies that ātmā is killable by any cause, both of them are short of wisdom. For reasons stated (already) that ātmā is of eternal character (&c), it can never be the cause of destruction; ergo, ātmā can never destroy. The root hanti, to kill, connotes an act which requires ātmā as its object. But the act is expressive of that which causes a separation, viz: separation of ātmā from body'.
+
+The Ṣāstra-injunctions such as:
+
+'No creature shall be harmed'.[^gov_2_19_1]
+
+[^gov_2_19_1]: 'Na himsyād bhūtāni.'
+
+'No brāhmaṇa shall be killed'[^gov_2_19_2] &c.
+
+[^gov_2_19_2]: 'Brāhmaṇo na hantavyaḥ.'
+
+are but expressions indicating that, unlawfully, no separation of ātmās from bodies shall be caused.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Anyone who thinks that Soul is killing someone, or someone who thinks that the Soul is being killed, both are ignorant (have not understood the true nature of the Soul). Because, the Soul neither kills nor gets killed (by any weapon or by any means).
+
+(The differences between a Soul and the body are: The Soul is Real and Non-Perishable whereas the body is unreal – temporary and perishable. KaNva Smruthi talks about ahimsa – non-violence is – not to cause separation for the body from the Self: “na himsyaath sarva bhuuthaani, …. braahmaNo na hanthavya: “ ).
 </details>

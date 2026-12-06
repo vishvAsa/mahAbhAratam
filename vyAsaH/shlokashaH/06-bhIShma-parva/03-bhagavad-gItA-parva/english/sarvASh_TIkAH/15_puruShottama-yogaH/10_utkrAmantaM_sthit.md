@@ -35,9 +35,34 @@ title = "10 उत्क्रामन्तं स्थितम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The deluded do not see him departing (from this body) or residing (in it) or experiencing (objects), being associated with the senses; but they who have the eye of knowledge see him.
+
+Do not all see such a self as different from the body and organs? It is being answered. The deluded etc. The deluded do not see, perceive the individual soul departing, going from one body to another, or residing in that body or experiencing (enjoying) the sense-objects, being associated with the Guṇas, being endowed with the senses. They whose knowledge is their eye, i.e., the discriminative, see him.
 </details>
 
 <details><summary>Telang</summary>
 
 Those who are deluded do not see (him) remaining in or quitting (a body), enjoying or joined to the qualities; they see, who have eyes of knowledge. Devotees making efforts perceive him abiding within their selfs. But those whose selfs have not been refined, and who have no discernment, do not perceive him even (after) making efforts.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Him while transmigrating from one body to another, or residing (in the same) or experiencing, or when united with the Gunas,—the deluded do not see; but those who have the eye of wisdom behold Him.
+
+> *Note:* Though Atman is nearest and comes most easily within the range of their consciousness in a variety of functions, still all do not see Him, because of their complete subservience to sense-objects.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The deluded do not perceive (Him) when He departeth or stayeth or enjoyeth, swayed by thequalities[^303]; the wisdom-eyed perceive.(10)
+
+[^303]: "*Gunas."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+The deluded do not perceive Him when He
+
+departeth or stayeth, or enjoyeth, swayed by the qualities; the wisdom-eyed perceive.(10)
+
+** उत्क्रामंतं** departing; **स्थितं** staying; **वा** or; **अपि** also **भुंजानं** enjoying; **वा** or; **गुणान्वितम् = गुणैः अन्वितं** by the qualities, accompanied; **विमूढाः** the deluded; **न** not; **अनुपश्यंति** perceive; **पश्यंति** see; **ज्ञानचक्षुषः = ज्ञानं चक्षुः येषां ते** wisdom, eyes, whose, they.
 </details>

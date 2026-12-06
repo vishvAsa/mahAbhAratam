@@ -147,4 +147,29 @@ But the great souls meditating on Me, who am incomparably dear to them, attain b
 <details><summary>Govindacharya</summary>
 
 'They, after enjoying that spacious world of Svarga, merit (puṇya)-exhausted, enter into the world of mortals. Thus do the addictors to the ways of the three (Vedas),—pursuers of desires,—obtain the transitory (states).'²
+
+The Three Vidyās or Lower Spiritual Sciences are the three Vedas, Ṛik, Yajus and Sāma. The followers of these are called the Trai-vidyāḥ. They are mere followers of these, and not the devotees of the Ends of the Vedās, or the Vedāntas (=Upanaishads=Theosophy=Divine Wisdom=The Highest Spiritual Science). The latter, the followers of the Vedāntas are indeed the Mahātmas (High Souls) And it, is they who, as beforementioned, know Myself, as the Object, taught by all the Vedas to be known, and by 'chanting My hymns' etc., (verse 14) and intellectually contemplating Me by the 'Sacrifice of Knowledge' etc., (verse 15,)--both stimulated by their intense love for Me—worship Myself as their sole Acme of ambition.
+
+Whereas, those who are addicted to the three Vedas pray for Svarga as their chief end, by partaking of the Soma¹ after offering it to Indra and other ordinary divinities in Sacrifices, in the manner prescribed by those Vedas. The[^gov_9_21_1][^gov_9_21_2] barriers of sin which obstruct the passage to Svarga are thus removed; and they adore Me as Indra etc., to whom the sacrifices relate, not knowing that behind the forms represented by Indra etc., it is I that am.
+
+[^gov_9_21_1]: The juice of the 'Asclepias or Æsculapius.' But Aṇṇa Moreṣvar Kunte in his work Ashṭāṅga-hṛidaya says, it is 'Sarcostema Viminalis.' (P.: 3).
+
+[^gov_9_21_2]: Read Bra: Sū: III-1.9 kṛitāt-yaye 2 nuṣayavān &c.' And Bhāg III-32-21: 'Tatas te kshīṇa-sukṛi-tāḷḥ &c.'
+
+Rid of affliction, they enter the world of Indra—the Lord of the Suras—and there taste the exquisite delights of the celestials (devas).
+
+Thus do they abandon themselves to the delectations provided in the vast regions of Svarga; but when the merit which secured them all this fruit, gets exhausted, they again enter the world of the mortals.
+
+They thus forego the advantages of the ripe wisdom enshrined in the Trayyantas (=Vedāntas), but merely hunger after the material delights of Svarga etc., thus devoting themselves to the behests contained in the three Vedas, and only obtain states involving elevations and reversions (=gat-āgatam=transitory states): meaning that their enjoyments in Svarga etc., are of a trivial and transient nature, involving a turning back.[^gov_9_21_3]
+
+[^gov_9_21_3]: Read. Bra. Sū; III-1-7.
+
+Whereas, the Mahātmas (God-wise Saints) give themselves up to ardent loving reflections of Myself, and achieve Myself, Who am the inexpressible measureless Bliss Itself, and never return. The other features distinguishing these Mahātmas are further dwelt on:—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Having enjoyed all the pleasures in the spacious heavens, they return to the mortal world when their merit (puNya-Phalam) gets exhausted. Thus, the devotees who follow the Vedhic rituals and are motivated by their desires, keep coming and going (from the mortals’ world to heavens and from heavens back to the mortals’ world, repeatedly, birth-after-birth).
+
+(all devotees aspiring for heavens will only have a very limited and temporary stay there, proportionate to the amount of meritorious deeds they did. All such persons must return to the world of mortals after their allowed duration of stay in heavens has expired. Everyone who enters the heavens will be identified with a tag, clearly marked with the expiration date for their stay in heavens and also the limited access to the celestial pleasures they are entitled to, before all their puNya-phalam expires. Then they must leave heavens and return to this mortal world to take birth again and again).
 </details>

@@ -35,9 +35,35 @@ title = "66 नास्ति बुद्धिरयुक्तस्य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 For the uncontrolled person there is no knowledge, nor is there meditation for him; and for the unmeditative person there is no peace, and for one bereft of peace how can there be happiness?
+
+The control of the senses as a means to the attainment of 'a steady wisdom' is being demonstrated in a converse way: For the etc. For the uncontrolled person, one who has not his senses under control, there is no knowledge or wisdom even about the Self derived from the teachings of the Scripture and the preceptor; so its steadiness is out of the question. Why? That is being stated: For the uncontrolled etc. And for the uncontrolled person there is no meditation. By meditation alone the intellect gets established in the Self, and this the uncontrolled person, has not. And for the unmeditative person, one who does not meditate on the Self, there is no peace, resting of the mind in the Self, and for one bereft of peace, how can there be happiness, the bliss of Liberation?
 </details>
 
 <details><summary>Telang</summary>
 
 He who is not self-restrained has no steadiness of mind; nor has he who is not self-restrained perseverance in the pursuit of self-knowledge; there is no tranquillity for him who does not persevere in the pursuit of self-knowledge; and whence can there be happiness for one who is not tranquil?
+</details>
+
+<details><summary>Ganguli</summary>
+
+Whence can there be happiness for him who hath no peace (of mind)?
+</details>
+
+<details><summary>Swarupananda</summary>
+
+No knowledge (of the Self) has the unsteady. Nor has he meditation. To the unmeditative there is no peace. And how can one without peace have happiness?
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+There is no Pure Reason for the non-harmo-nised, nor for the non-harmonised is there concentration[^75] for him without concentration there is no peace, and for the unpeaceful how can there be happiness? (66)
+
+[^75]: "Bhâvanâ"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+There is no pure Reason for the non-harmonised, nor for the nonharmonised is there concentration; for him without concentration there is no peace, and for the unpeaceful how can there be happiness? (66)
+
+**न** not; **अस्ति** is; **बुद्धिः** Reason: **अयुक्तस्य**of the uncontrolleld; **न** not; **च** and; **अयुक्तस्य** of the uncontrolled; **भावना** meditation; **न** not; **च** and; **अभावयतः** of the non-meditating; **शांतिः** peace; **अशांतस्य** of the unpeaceful; **कुतः** whence; **सुखं** happiness.
 </details>

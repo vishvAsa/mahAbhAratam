@@ -99,6 +99,10 @@ And idam, this; asti, is in hand; punah, again; idam, this; dhanam, wealth; api,
 <details><summary>Mahadeva Sastri</summary>
 
 This to-day has been gained by me; this desire I shall attain; this is mine, and this wealth also shall be mine in future.
+
+Their aspiration is expressed as follows:
+
+In future: in the coming year this wealth also shall be mine, and thereby I shall be known to be a man of wealth.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -114,4 +118,20 @@ This to-day has been gained by me; this desire I shall attain; this is mine, and
 मद्रिपूणां यद् इदं धनम् अस्ति तद् इदम् अपि मे मम पुनर्-आगामिवर्षे भविष्यति ।  
 अत ऊर्ध्वम् अहं धनी स्याम् इत्यर्थः ।  
 निःसपत्नं मनोर् अज्यं करोतीत्याह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अद्यास्मिन्दिने इदं धनं मया लब्धम् । श्वः परश्वो वा इदम-न्यदपि धनं प्राप्स्यामि । कीदशं तत् ? मनोरथं मनोरथविषयत्वान्मनोरथम्, आकाङ्क्षितमित्यर्थः । इदं पूर्वसंचितं मम गृहेऽस्ति । एवंविधमिदं धनं पुनरपि भविष्यति, अर्थप्रयोगादिभिरधिगतं भविष्यति । इत्यज्ञानविमोहिता इत्यग्रिमेणान्वयः ।  
+अथ क्रोधपारवश्यं विवृणोति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+प्रलयांतां अपरिमेयां उक्तां चिंतां प्रपंचयति चतुर्भिः । इदमद्येति । अद्य अधुना मया इदं अर्थजातं लब्धं प्राप्तं अहं इमं काममानं सर्वं प्राप्स्ये प्राप्स्यामि । किंच अपरमपि मनोरथं मनसः प्रियं प्राप्स्ये इदं वर्त्तमानं धनं पदार्थजातं मे मम गृहे अस्ति इदं एतज्जातीयं धनं बहुतरं धनं पुनः भविष्यति ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+इदमद्येति । इदं द्रव्यं सुवर्णाद्यस्मिन्नहनि प्राप्तम्, इमं मनोरथं प्राप्स्येऽहम् ; मनोरथमभिमतविषयम् ; इदं धनमस्ति, इदमपि धनं भविष्यति ।
 </details>

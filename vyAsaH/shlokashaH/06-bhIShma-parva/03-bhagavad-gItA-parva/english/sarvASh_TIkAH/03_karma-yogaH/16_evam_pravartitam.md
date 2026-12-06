@@ -35,9 +35,35 @@ title = "16 एवम् प्रवर्तितम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 He who does not follow here this cycle thus set revolving, who leads a sinful life and delights in the senses, in vain, O Pārtha (Arjuna), does he live.
+
+Thus as the Lord Himself has set in motion this cycle of action etc., so that beings may realize the sumum bonum of life, therefore the life of one who does not practise it, is in vain. This is being stated: He who does not etc. From Brahman called the Veda, which is but the word of the Lord, comes the prediliction of men for action, from that the accomplishment of action, from that rain, from rain food, from food beings and again the prediliction of (these) beings for action, as before; he who does not follow, act in keeping with, this cycle thus set revolving, who leads a sinful life, for he rejoices through his senses in the sense-objects alone, and not in action performed for worshipping the Lord; therefore in vain, uselessly, does he live.
 </details>
 
 <details><summary>Telang</summary>
 
 He who in this world does not turn round the wheel revolving thus, is of sinful life, indulging his senses, and, O son of Prithâ! he lives in vain.
+</details>
+
+<details><summary>Ganguli</summary>
+
+He who conformeth not to this wheel that is thus revolving, that man of sinful life delighting (the indulgence of) his senses, liveth in vain, O Partha.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He, who here follows not the wheel thus set revolving, living in sin, and satisfied in the senses, O son of Prithâ,—he lives in vain.
+
+> *Note:* The wheel of action started by Prajâpati on the basis of Veda and sacrifice.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who on earth doth not follow the wheel thus revolving, sinful of life and rejoicing in the senses, he, O son of Pritha, liveth in vain.(16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who on earth doth not follow the wheel thus revolving, sinful of life and rejoicing in the senses, he, O son of Pṛithâ, liveth in vain. (16)
+
+**एवं** thus; **प्रवर्तितं** set turning; **चक्रं** wheel; **न** not; **अनुवर्तयाते** follows; **इह** here; **यः** who; **अघायुः = अघं आयुः यस्य सः** evil, life, whose, he; **इंद्रियारामः = इंद्रियेषु आरामः यस्य सः** in the senses, rejoicing, whose, he; **मोघं** uselessly **पार्थ** O Parthâ; **सः** be; **जीवति** lives.;
 </details>

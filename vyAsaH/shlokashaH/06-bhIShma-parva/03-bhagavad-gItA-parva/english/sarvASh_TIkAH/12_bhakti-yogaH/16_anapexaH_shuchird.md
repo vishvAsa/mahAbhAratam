@@ -35,9 +35,30 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Independent, clean, dexterous, indifferent, untroubled, and discarding all endeavours—such a devotee of Mine is dear to Me.
+
+Further: Independent etc. Independent, indifferent even to objects that have come of themselves; clean, having external and internal purity; dexterous, not lazy; indifferent, not taking sides; untroubled, free from anguish; and discarding, habitually giving up all endeavours, undertakings bearing visible or invisible results—such a devotee of Mine is dear to Me.
 </details>
 
 <details><summary>Telang</summary>
 
 That devotee of mine, who is unconcerned, pure, assiduous, impartial, free from distress, who abandons all actions (for fruit), he is dear to me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+He who is free from dependence, who is pure, prompt, unconcerned, untroubled, renouncing every undertaking,—he who is thus devoted to Me, is dear to Me.
+
+> *Note:* Free from dependence—on the body, the senses, the sense-objects, and their mutual connections.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+He who wants nothing, is pure, expert, passionless, untroubled, renouncing every under-taking, he, My devotee, is dear to Me.(16)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+He who wants nothing, is pure, expert, passionless, untroubled, renouncing every undertaking, he, My devotee, is dear to Me.(16)
+
+**अनपेक्षः** not looking to (anything) **शुचिः** pure; **दक्षः** skilful; **उदासीनः**unconcerned; **गतव्यथः=गता व्यथा यस्य सः** gave, pain, whose, he; **सर्वारंभपरित्यागी=सर्वेषाम् आरम्भाणाम् परित्यागी** all, (of) undertakings, renouncer; **सः** who; **मम** my; **भक्तः** devotee; **सः** he; **मे** to me; **प्रियः** dear.
 </details>

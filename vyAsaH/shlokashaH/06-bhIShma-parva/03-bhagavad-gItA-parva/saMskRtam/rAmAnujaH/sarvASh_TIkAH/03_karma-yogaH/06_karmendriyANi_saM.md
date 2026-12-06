@@ -112,6 +112,10 @@ The meaning is that by practising the knowledge of the self in this way, he beco
 <details><summary>Govindacharya</summary>
 
 ‘Pretender is that ātma-ignorant man, who in inhibiting the functions of the senses, yet, in mind, broods over sense-objects.’
+
+Whoso, with the load of sins, not yet disburdened, with no control yet acquired over the inner and outer-sense-activities, strives for ātma-wisdom, but if he allow his thoughts to dwell on sense-objects, implying his love for them (not yet ceased),—and therefore his thoughts are absent from ātmā,—his conduct is false, for while he pretends to be doing one thing, he is doing another.
+
+A man of this description striving for ātmā-knowledge, surely misses his mark and perishes. (i.e., fails.)
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -290,4 +294,11 @@ the result will also be contrary and one will be lost. This was also highlighted
 
 starting with ध्यायतो विषयान् पुंस:… and ending with बुद्धिनाशात्प्रणश्यति. The word प्रणश्यति is told here  
 as विनष्टो भवति.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“A person who is just controlling the Karma-Indhriyas (organs of action – Vaak, PaaNi, Paadha, Paayu, UpasTha-s - tongue, hands, feet, excretory and reproductory organs), but allows the mind to dwell over the sense-objects, is deluded and is certainly a pretender (hypocrite – practices the opposite of what he / she preached to all others).
+
+(Minds are more attached to the Sense-Objects due to Vaasana-s from the past Millions of births and people are not focused on the Soul or on Bhagavaan Sri-Krishna. Most people are struggling hard to become perfect in Jnaana-Yoga and as such they are becoming pretenders or hypocrites, who cannot practice what they preach. Some Mahaathma-s become Aachaarya-s, because they practice what they preach to others).
 </details>

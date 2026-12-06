@@ -41,7 +41,11 @@ But it has been described to some extent by Me in brief by means of a few illust
 
 <details><summary>Govindacharya</summary>
 
-'There is no end, Parantapa! of My Glories, Divine. As for this account of My Glories, I have but given (thee) a summary.footnote{Vide Bh: Gī: VII-8-9.}
+'There is no end, Parantapa! of My Glories, Divine. As for this account of My Glories, I have but given (thee) a summary.[^gov_v_10_40_1]
+
+[^gov_v_10_40_1]: Vide Bh: Gī: VII-8-9.
+
+Of My glories, Divine or Auspicious, no end is there. As for the account of Glories, I have stated in brief here, they are those which are manifested under some limitation or other.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -115,4 +119,11 @@ My Divine My Divine – meaning auspicious manifestations, there is no end to th
 teaching so far about all auspicious manifestations. So bhashya is कल्याणीनाम्. It is as per what  
 was told in the beginning विभूतीरात्मनश्शुभा: (10-19).  
 उद्देशत: - The bhaava is that one part of the manifestations is told here so as to be useful.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Paranthapa! (one who is a terror to all his enemies and conquered them all, Arjuna) There is no end (upper-limit) for all My Auspicious manifestations and what is described here is a very brief account of My innumerable (Infinite) manifestations.
+
+(Vibhuuthi – Manifestations are unlimited and they are different from the Incarnations like Sri-Raama and Sri-Krishna. Let us assume that there is at least one Incarnation per Yuga and 4 Yugas will make 1 Maha-Yuga. So 4 Incarnations at least in 1 Maha-Yuga. 1000 such Maha-Yugas is 12 hours of the day-time of the Creator – the 4-faced-Brahma. So in just one day of Brahma, there are 4,000 Incarnations. In 1 year of Brahma there are (365 x 4,000) = 1,460,000 Incarnations. In the 100 years of the Life-time of 1 Brahma, there are 146,000,000 Incarnations. The present Brahma is the SEVENTH Brahma created by Lord Sriman-Narayana, who just completed 50 years of his 100 years life-time. So, there are at least (6 x 146,000,000) Incarnations in the past 6 Brahma-s life-time plus 73,000,000 in the Present 7th Brahma’s 50 years. So, there are at least a Total of 949,000,000 Incarnations of Lord Sriman-Narayana so far, and add a few more for the current 51st year of this Brahma and for some multiple Incarnations in some Yugas, like ParaSu-Raama and DhaSaraTha-Raama and Bala-Raama and Krishna in the Same Yuga etc.., and that will be more than a Billion Incarnations, so far).
 </details>

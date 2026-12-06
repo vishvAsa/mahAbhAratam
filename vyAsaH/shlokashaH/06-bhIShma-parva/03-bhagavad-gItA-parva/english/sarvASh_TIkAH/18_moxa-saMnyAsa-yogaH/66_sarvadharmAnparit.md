@@ -35,9 +35,39 @@ title = "66 सर्वधर्मान्परित्यज्य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Giving up all duties, take refuge in Me alone. I will liberate you from all sins, do not grieve.
+
+More secret than even what has been stated is being declared: Giving up etc. With the firm conviction that everything will come through devotion to Me, giving up the slavery to injunctions, take refuge in Me alone. Do not grieve that by living like that you will incur sin for abjuring your duties, for I will liberate you, whose sole refuge is Myself from all sins.
 </details>
 
 <details><summary>Telang</summary>
 
 Forsaking all duties, come to me as (your) sole refuge. I will release you from all sins. Be not grieved.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Forsaking all (religious) duties, come to Me as thy sole refuge.
+
+I will deliver thee from all sins. Do not grieve.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Relinquishing all Dharmas take refuge in Me alone; I will liberate thee from all sins; grieve not.
+
+> *Note:* All Dharmas—including Adharma also: all actions, righteous or unrighteous, since absolute freedom from the bondage of all action is intended to be taught here.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Abandoning all duties[^365]come unto Me alone for shelter; sorrow not, I will liberate thee from all sins.(66)
+
+[^365]: "Dharmas."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Abandoning all duties, come unto Me alone for shelter : sorrow not, I will liberate thee from all sins. (66)
+
+**सर्वधमीन् = सर्वान् धर्मान्** all duties; **परित्यज्य** having abandoned; **मां** to me; **शरणं** refuge; **व्रज** come; **अहं** I; **त्वां** thee; **सर्वपापेभ्यः = सर्वेभ्यः पापेभ्यः** (from) all, from sins; **मोक्षयिष्यामि** will free; **मा** not; **शुचः** grieve.
 </details>

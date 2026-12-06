@@ -227,6 +227,16 @@ The attainment of this state of mind reires innumerable auspicious births. It is
 <details><summary>Govindacharya</summary>
 
 ‘Noble are they all; but the jñānī is to be known as My very soul. Is not he My sole-devoted, dependent on Me as the only Unsurpassed Goal?’
+
+Inasmuch as they all[^gov_7_18_1] resort to Me, they all are noble. Noble or generous (udārāḥ) are they, inasmuch as when they accept any little gift from Me—(this is their generosity, that when out of love for Me they accept any little thing from Me, they do Me an act of great favour)—I shall have to consider that by that act of their acceptance of the gift they paid Me with their all.[^gov_7_18_2]
+
+[^gov_7_18_1]: The four classes mentioned in verse 16. ante.
+
+[^gov_7_18_2]: Cp. 'God's paid when man receives the gift.'
+
+As for the jñāni, I deem him as My own self (or soul), i. e., My very life depends on him. If it be asked how, the reason is that in the same manner that he cannot live without Me,—his Highest Goal,—I cannot live without him.
+
+Verily therefore is he My very life (ātma).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -538,4 +548,11 @@ Other devotees who are desirous of getting ऐश्वर्य and others from
 or excellence to the स्वरूप of Bhagavan. But a Jnani is responsible for the very existence of स्  
 वरूप of Bhagavan. So according to the definition of आत्मा, it is the आधार and so a ज्ञानी is my  
 आत्मा is the भाव.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“All these four kinds of devotees are very generous, but I (Bhagavaan Sri-Krishna) consider that person with the right Jnaana (that the Soul is eternally subservient to the Super-Soul, Lord Sri-Krishna) to be My very Self itself. That kind of a Jnaani is equipped with the well-settled knowledge, is ever devoted to Me alone, and keeping Me only as the Supreme goal to be attained (Parama-Purusha in Parama-Padham).
+
+(The person well-established in Jnaana – Knowledge of the Self and the Supreme-Self, is fully convinced that the Self is happy only in the service of the Supreme Lord Sri-Krishna, and that eternal happiness can only be achieved by being His eternal servant - Sesha, of the Supreme Lord Sri-Krishna, who is the Seshi, the Master. The guaranteed path to attain that Sri-VaikunTam is through SaraNaagathi, also called Prapaththi).
 </details>

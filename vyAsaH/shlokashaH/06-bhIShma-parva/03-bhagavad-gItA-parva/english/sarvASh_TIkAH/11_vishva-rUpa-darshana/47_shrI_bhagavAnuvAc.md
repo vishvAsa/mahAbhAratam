@@ -35,9 +35,46 @@ title = "47 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 The Blessed Lord said : Being pleased, I have shown you, O Arjuna, through My Yoga power, this supreme form of Mine, resplendent, universal, infinite and primeval, which has not been seen before by any one else than you.
+
+Being thus entreated, the Lord cheering up Arjuna said in the three verses beginning with: Being pleased, etc. O Arjuna, why are you afraid when being pleased, out of grace, I have shown you this supreme, excellent, form of Mine through My Yoga power, by virtue of My miraculous power (Yoga-māyā). Its very excellence is being stated: (Which is) resplendent, universal, infinite and primeval and which has not been seen before by any one else than you, by any one else except a devotee like you.
 </details>
 
 <details><summary>Telang</summary>
 
 The Deity said: O Arguna! being pleased (with you), I have by my own mystic power shown you this supreme form, full of glory, universal, infinite, primeval, and which has not been seen before by any one else but you, O you hero among the Kauravas!
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: Graciously have I shown to thee, O Arjuna, this Form supreme, by My own Yoga power, this resplendent, primeval, infinite, universal Form of Mine, which hath not been seen before by anyone else.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(11.47–49)*
+
+Let me once more behold  
+The form I loved of old,  
+Thou of the thousand arms and countless eyes!  
+This frightened heart is fain  
+To see restored again  
+My Charioteer, in Krishna's kind disguise.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+Arjuna, by My favour thou hast seen, This loftiest Form by yoga's self revealed!
+
+Radiant, all-penetrating, endless, first, That none except thyself hath ever seen.(47)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+Arjuna, by My favour thou hast seen This loftiest form by Yoga's self revealed! Radiant; all-penetrating, endless, first, That none except thyself hath ever seen. (47)
+
+**मया** by me; **प्रसन्नेन** (by) pleased; **तव** of (to) thee; **अर्जुन**O Anjnna; **इदं** this; **रूपं** form; **परं** highest; **दर्शितम्** (been) shown; **आत्मयोगात् = आत्मनः योगात्** of Self, from the yoga; **तेजोमयं** made of light; **विश्वं** the universe; **अनंत** endless; **आद्यं** first; **यत्** which; **मे** of me; **त्वत्** from (thou) thee; **अन्येन** by another; **न** not; **दृष्टपूर्वम्** seen before.
 </details>

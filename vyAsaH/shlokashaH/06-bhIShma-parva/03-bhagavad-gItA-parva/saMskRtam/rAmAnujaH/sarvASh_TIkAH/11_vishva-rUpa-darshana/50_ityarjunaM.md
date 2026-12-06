@@ -69,6 +69,24 @@ Possession of His own four-armed form alone is proper to this Lord of all, the S
 <details><summary>Govindacharya</summary>
 
 Speaking thus to Arjuna, Vāsudeva did again reveal His wonted figure. Donning again the milder-looking guise, the High-Souled (God) comforted him, the dismayed (Arjuna).
+
+Sañjaya now said:
+
+Thus did the son of Vasudeva discourse with the son of Pāṇḍu, and once more did display His familiar Four-armed Form. Arjuna had been startled at the unusual vision which he had witnessed; and he was now soothed by the Lord appearing in His accustomed gentler Appearance (as Kṛishṇa)
+
+Mahātma=(Lit): High-Souled, meaning, He Who is of Indomitable Will.
+
+The manifestation of this Lord of all,—Supreme Spirit and Parabrahma,—in human shape—to bless the world,—and as son of Vasudeva,—was with Four Arms; but in answer to the prayer of Vasudeva, who was in terror of Kaṁsa, two arms were rendered invisible till the event befel, of Kaṁsa's death, becoming visible again after that event. Vasudeva prayed thus:—
+
+‘Art Thou Incarnate, O Lord of the lord of lords! bearing the conch, the wheel, the mace? O God! this Figure is Divine; be thou pleased to conceal and conceal it.’[^gov_11_50_1]
+
+[^gov_11_50_1]: Vish: Pur: V-3-10: ‘Jātosi deva-deveṣa! śaṅkha-chakra gadā-dhara, divyam rūpam idam Deva! prasāden-opasaṁhara.
+
+O World-soul! this Four-Armed appearance etc.’[^gov_11_50_2]
+
+[^gov_11_50_2]: Vish: Pur. V-3-12: ‘Upasaṁhara Viśvātman! rūpam etam chaturbhujam.’
+
+This four-armed figure of the son of Vasudeva was what constantly haunted Śiṣupāla even, the enemy, so it is said:
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -541,4 +559,11 @@ present chaturbhuja which he was used to.
 महात्मा – This word is interpreted as सत्यसङ्कल्प: based on Bhagavan’s capability to take on any  
 form desired by mere willing. His True Will is unchallenged. स्  
 वकीयं रूपम् – The form which is natural to Bhagavan during Krishnavatara is indicated by this.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Sanjaya said: “Having said that to Arjuna, Vaasudheva (Vasudheva’s son is Vaasudheva, Bhagavaan Sri-Krishna), revealed His other most pleasant Form. The Mahaathmaa (Bhagavaan Sri-Krishna, the most exalted Purusha and whose resolves are always True – Sathya-Samkalpa), assuming a Pleasant Form (with Four Hands, having Sankha, Chakra etc..,), reassured him, who was struck with fear by looking at the fearful ViSva-ruupam.
+
+(according to Vishnu-PuraaNa, 4-15-10 & 13, SiSupaala constantly thought of this four-handed form of Bhagavaan Sri-Krishna - “udhaarapiivara chathur-baahum Sankha-Chakra-Gadhaa-Dharam …“, even though he had so much of hatred for Sri-Krishna, all the time. Also Sri Vasudheva, Lord Sri-Krishna’s father, out of fear that a terrible harm from Kamsa is imminent, begged Bhagavaan Sri-Krishna to withdraw His four-handed form, at the time of His very Incarnation itself: “jaathosi dheva dheveSa Sankha-Chakra-Gadhaa-Dhara, dhivya ruupam-idham dheva prasaadhena upasamhara“, and Bhagavaan Sri-Krishna withdrew His four-handed form).
 </details>

@@ -35,9 +35,32 @@ title = "45 प्रयत्नाद्यतमानस्तु योग�
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Verily, a Yogi who practises assiduously, being purified of all sins, is perfected through many births, (and) then attains the supreme Goal.
+
+If a Yogi of even such lukewarm practice attains Liberation, then it goes without saying that a Yogi who practises assiduously, is devoted more and more to Yoga, being purified of, freed from, all sins, through Yoga itself, attains perfection, is perfected, thoroughly illumined, through the accumulated Yoga of many births, (and) then attains the supreme Goal.
 </details>
 
 <details><summary>Telang</summary>
 
 But the devotee working with great efforts, and cleared of his sins, attains perfection after many births, and then reaches the supreme goal.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Yogi, striving assiduously, purified of taint, gradually gaining perfection through many births, then reaches the highest goal.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+But the Yogî, labouring with assiduity, purified
+
+from sin, fully perfected through manifold births,he reacheth the supreme goal. (45)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+But the Yogî, labouring with assiduity, purified from sin, fully perfected through manifold births, he reacheththe supreme goal.(45)
+
+**प्रयत्नात्** from (with) perseverance; **यतमानः** striving; **तु** indeed; **योगी** the yogî; **संशुद्धकिल्विषः=संशुद्धं किल्विषं यस्य सः** completely purified, sin, whose, he; **अनेकजन्मसंसिद्धः=अनेकै**
+
+**जन्मभिः संसिद्धः** by many, (by) births, perfected; **ततः** thence; **याति** goes; **पराम्** to the highest; **गतिम्** path.
 </details>

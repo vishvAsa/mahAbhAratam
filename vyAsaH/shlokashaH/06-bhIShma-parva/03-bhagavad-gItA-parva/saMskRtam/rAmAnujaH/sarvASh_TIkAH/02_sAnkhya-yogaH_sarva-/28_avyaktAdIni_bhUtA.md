@@ -96,7 +96,15 @@ After thus saying that there is no cause for grief even according to the view wh
 
 <details><summary>Govindacharya</summary>
 
-(All) creatures, O Bhārata!footnote{Arjuna (see note 2 p. 43).} have an unmanifest origin, a manifest middle, and again an unmanifest end. Such being the case, where is cause for sorrow?'
+(All) creatures, O Bhārata![^gov_v_2_28_1] have an unmanifest origin, a manifest middle, and again an unmanifest end. Such being the case, where is cause for sorrow?'
+
+[^gov_v_2_28_1]: Arjuna (see note 2 p. 43).
+
+Beings like mankind &c., though ever-existent entities, have a non-manifest (or latent) ante-natal condition, a manifest middle condition, and proceed again into an unmanifest post-natal condition. Such vicissitudes constitute a natural law. This therefore need cause no grief[^gov_2_28_1].
+
+[^gov_2_28_1]: Cf. with Śrī Bhāgavata, (Śruti-Gītā, X, 87, 38), "na yadidam agra āsa, na bhavishy繁adato, nidhanād-anumitamantar tvayiā vibhūti &c.'
+
+Having thus shown that even if it were true that body itself was ātmā, even then there was no reason to grieve for, the next verse declares that seldom is a person found who would see, hear, converse, or who would be convinced from hearing (from others who know), about the wonderful nature of ātmā, which is distinct from body:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -240,4 +248,11 @@ etc but this is coming on account of wrong thinking that the body is most enjoya
 
 writes, Krishna is asking Arjuna - ‘देहात्म-मोह-महाग्रह-गृहीत: त्वं लोकायतसमय-  
 रहस्य-तत्त्व-विचारेणापि न कथञ्चिदपि शोचितुमर्हसि इति परिदेवना किं निमित्ता ?’
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bharatha! (Arjuna, born in the Bharatha vamSa) Unknown are these beings in the beginning (before they are born), known only in the interim stage (after birth and until death) and unknown again when annihilated at the end (after death, where the Soul is going to go – heaven or hell and where will be the rebirth and in what form – as a god, a human, an animal or a tree, or has the Soul attained Parama-padham - Salvation). What is the need for grieving over this?
+
+(It is beyond the control of any human being or even any god or animal or plant to choose the next body. The Only one who can bless us with Salvation is the Supreme Lord Sriman-Narayana or His other forms like Bhagavaan Sri-Lakshmi-NRusimha, Sri-Raama, Sri-Krishna etc.., )
 </details>

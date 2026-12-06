@@ -119,7 +119,39 @@ O Visnu, namely, O Pervader, beholding You pervading everything, incomparable in
 
 <details><summary>Govindacharya</summary>
 
-'O Vishṇu! footnote{The 259th and 663rd name of God = He who pervades all.} my very inner self quakes at seeing Thee reaching the firmament, effulgent, of numerous colors, wide-opened mouths, and large shining eyes; and neither courage nor peace can I command.'
+'O Vishṇu![^gov_v_11_24_1] my very inner self quakes at seeing Thee reaching the firmament, effulgent, of numerous colors, wide-opened mouths, and large shining eyes; and neither courage nor peace can I command.'
+
+[^gov_v_11_24_1]: The 259th and 663rd name of God = He who pervades all.
+
+The term nabhas = firmament or vault above, is in reference to the parama-vyoma or the Supreme Space or Regions above, beyond the three Guṇas, (or the Heavens) chanted in the Śrutis as :—
+
+‘That in the High Imperishable Vault (vyoma) ’[^gov_11_24_1].,
+
+[^gov_11_24_1]: ‘Tad akshare parame vyoman’ ahā-Nār : Up° : 1.
+
+‘The Sun-colored, beyond Tamas ’[^gov_11_24_2],.
+
+[^gov_11_24_2]: ‘Āditya-varṇam tamasaḥ parastāt’ Tait : Araṇ : III-13.
+
+‘The Dweller beyond this Rajas ’[^gov_11_24_3],.
+
+[^gov_11_24_3]: ‘Kshayantam asya rajasaḥ parāke’ Tait : Saṁh : II-2-12.
+
+‘He who is his (soul’s) Supervisor, in the sublime firmament (vyoma),’[^gov_11_24_4] etc.
+
+[^gov_11_24_4]: ‘Yo asy-ādhyakshaḥ parame vyoman’. Tait : Saṁh : II-2-12.
+
+Nabhas-spṛiśam = reaching the firmament, means that Thou art the (infinite) Shelter or Receptacle of all the changeful Prakṛiti-principle, and the Purusha-principle in all its several states of existence (bound, free etc). Also in a previous stanza, it was declared :—
+
+‘Indeed is the interval betwixt the heavens and the earth filled’ etc (Gītā : XI—20.
+
+Antarātma = my very inner soul, means the mind.
+
+Courage : To sustain bodily existence.
+
+Peace = Placidity for the senses. O Vishṇu=O Thou, Who art all-Pervading!
+
+At sight of Thy most Miraculous and Awful Apparition, all my limbs quiver and all my senses are aghast.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -584,4 +616,11 @@ Though विष्णुशब्द here is संज्ञामात्र�
 context and hence व्य  
 ापिन् is the bhashya.  
 अतिमात्रम् means महापरिमाणम्.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”O Supreme Lord Sri-Mahaa-VishNu! Looking at Your form, almost touching the Heavens, dazzling, with so many colors, with yawning mouths and with large radiant eyes, my inner self is trembling with fear and I could not find any support or peace.
+
+(Mahaa-NaaraayaNa-Upanishat 1-2 glorifies that Supreme Heaven as Parama-Vyoma that never disappears – “…. तदक्षरे परमे व्योमन्“. Likewise, SvethaaSvathaara-Upanishat 3-8 says that the Supreme Lord Sriman-Narayana is of the Colour of Sun and is beyond darkness, “वेदाहम् एतं पुरुषं महान्तम् आदित्य-वर्णं तमसः परस्तात्“. That Supreme Lord Sriman-NarayaNa, who is Imperishable (Akshara / Avyaya ) is glorified in the Rig-Veda Samhitha as the Dweller beyond Rajas, the Lord of the Supreme Heavens etc.., ).
 </details>

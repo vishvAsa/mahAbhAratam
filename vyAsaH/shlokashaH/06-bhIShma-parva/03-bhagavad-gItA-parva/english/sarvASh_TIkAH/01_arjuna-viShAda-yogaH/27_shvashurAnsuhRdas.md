@@ -35,6 +35,8 @@ title = "27 श्वशुरान्सुहृदश्चैव"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Seeing all these kinsmen gathered together, the son of Kunti, overcome with great compassion, spoke thus in grief.
+
+What did Arjuna do then? In answer to this the text says: Seeing etc. Overcome, smitten with or possessed of; Vishidat means greatly despondent, or feeling down-hearted.
 </details>
 
 <details><summary>Telang</summary>
@@ -44,4 +46,27 @@ And seeing all those kinsmen standing (there), the son of Kuntî was overcome by
 [^telang_1_p6_n1]: Generally interpreted 'lord of sleep,' i. e. not indolent. Nîlakantha also suggests, that it may mean 'of thick hair.'
 
 [^telang_1_p6_n2]: The son of Dushyanta and Sakuntalâ, after whom India is called 'Bhâratavarsha,' and from whom both Pândavas and Kauravas were descended.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Then he, the son of Kunti, seeing all those kinsmen stationed in their ranks, spoke thus sorrowfully, filled with deep compassion.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Fathers-in-law and benefactors also in botharmies; seeing all these kinsmen thus standingarrayed, Kaunteya[^19],(27)
+
+[^19]: "The son of Kunti, Arjuna."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Fathers-in-law and friends also in both armies.
+
+Seeing all these kinsmen, thus standing arrayed, Kaunteya[^9], (27)
+
+[^9]: "The son of Kuntî, Arjuna."
+
+**श्वशुरान्** fathers-in-law ; **सुहृदः** good-hearts; **च** and; **एव** also;**सेनयोः** in (two) armies; **उभयोः** (in) both; **अपि** also; **तान्** these; **समीक्ष्य** having seen; **सः** he; **कौंतेयः** Kannteya; **सर्वान्** all; **बंधून्** relatives; **अवस्थितान्** standing.
 </details>

@@ -114,7 +114,15 @@ Now then, having stated in this chapter the knowledge of the real nature of the 
 
 <details><summary>Mahadeva Sastri</summary>
 
-He who, undeluded,footnote{Never looking upon the physical body, etc., as himself or as belonging to himself.—A.} thus knows Me, the Highest Spirit, he, knowing all, worships Me with his whole being, O Bhârata.
+He who, undeluded,[^ms_15_19_v_1] thus knows Me, the Highest Spirit, he, knowing all, worships Me with his whole being, O Bhârata.
+
+[^ms_15_19_v_1]: Never looking upon the physical body, etc., as himself or as belonging to himself.—A.
+
+Now the Lord speaks of the fruit accruing to him who realises the Self as described above :
+
+Me: the Lord as above specified. Knows: 'that I am He.' With his whole being: with his whole thought devoted exclusively to the Self of all.
+
+A knowledge of the true nature of the Lord having been imparted in this discourse,—a knowledge which leads to moksha,—it is now extolled as follows:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -151,4 +159,17 @@ He who, undeluded,footnote{Never looking upon the physical body, etc., as himsel
 सो ऽयं विद्वान् सर्वात्मानं मां वेत्तीति सर्व-वित् सर्वज्ञो भवति ।  
 सर्वात्मभाव-लक्षणां विदेहमुक्तिं प्राप्नोतीत्यर्थः ।  
 स्व-तत्त्व-ज्ञानिनः कैवल्य-फलम् उक्त्वा ऽध्यायर्थमुपसंहरति—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+यः पुमानसंमूढः परिच्छिन्नोऽयमिति संमोहवर्जितः सन् एवं यथोक्तनामनिर्वचनप्रकारेण मां पुरुषोत्तमं जानाति निखिलजगदधिष्ठानभूतं नित्यशुद्धबुद्धमुक्तस्वभावमद्वितीयं ब्रह्मैवेति प्रतिपद्यते, स सर्ववित् सर्वज्ञः ऽयस्मिन्विज्ञाते सर्वमिदं विज्ञातं भवतिऽ इति श्रुतेः, तथा सर्वभावेन ऽवासुदेवः सर्वमिति स महात्मा सुदुर्लभःऽ इत्युक्तरूपेण सर्वात्मकत्वेन मां भजते, कृतकृत्यो भवतीत्यर्थः ॥  
+अध्यायार्थमुपसंहरति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इति श्रीमद्भगवद्गीतासूपनिषत्सु० पुराणपुरुषोत्तमयोगो नाम पंचदशोध्यायः।  
+वेत्तीति सर्ववित् सर्वज्ञः सन् सर्वभावेन सर्वेषु ब्रह्मादिस्तंबपर्यंतेषु सत्तारूपेण वर्त्तत इति सर्वभावः तेन सर्वभावेन मां पुरुषोत्तमं भजति । अनन्यत्वेन मां सेवते इत्यर्थः । भारतेति संबोधनेन शुद्धवंशत्वात् तवापि अत्र अधिकारः अस्ति इति ध्वनितम् ।  
+मूलाज्ञाने वर्धतेऽश्वत्थवृक्षो ज्ञाते तस्मिन् लीयते स्थाणुपुंवत् । इत्येवं यत् सर्वशास्त्रार्थसारं येनावादि श्रीहरिं तं नमामि ।
 </details>

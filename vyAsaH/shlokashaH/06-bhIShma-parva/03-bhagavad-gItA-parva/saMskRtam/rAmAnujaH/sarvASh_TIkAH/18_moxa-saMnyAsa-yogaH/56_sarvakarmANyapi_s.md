@@ -61,4 +61,21 @@ Since it is so, therefore:
 <details><summary>Govindacharya</summary>
 
 'Doing all works, at all times, with trust reposed in Me, one, through My Grace, wins the eternal infinite State.'
+
+The fruition of such works as those of nitya and naimittika,—performed with fruits therefor resigned, etc., performed as but modes of worshipping Paramapurusha—, has now been told. That the same fruition attends the works of the kāmya kind—performed in the same manner—, is now declared:
+
+All works: Not merely the nitya and the naimittika works but all works inclusive of those of the kāmya kind.
+
+Trust reposed in Me=Accrediting Me with or-ascribing to Me all Authorship etc.
+
+State=That which is reached (padam)=Goal=Myself. By doing all works (in the manner aforesaid) I am reached,—I who am Eternal (śāśvata in time) and Infinite (avyaya, in space).
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Absolutely surrendering to Me (Bhagavaan Sri-Krishna), and constantly performing all actions (Nithya, Naimiththika and Kaamya karma-s – the daily, occasional and desire-motivated actions, as an offering to Me, along with Saathvika-thyaaga), a devotee attains the Eternal and Imperishable abode of Mine - Sri-VaikunTam, through My grace.
+
+(Meera-Bai, Annamayya etc.., Surrendered to Bhagavaan Sri-Krishna)
+
+(Absolute Surrender to Bhagavaan Sri-Krishna includes the three Thyaaga-s – KarthRuthva-thyaaga, Svaruupa-thyaaga and Phala-thyaaga. Padham is that which has to be attained – the Parama-Padham – the Supreme place to be attained, Sri-VaikunTam. The greatest blessing for all of us, is that our Supreme Lord Sriman-Narayana is very magnanimous to accept even the Kaamya-Karma-s, if only we can do them as an offering to Him, saying Karma-phalam sarvam Sri Krishna-arpaNam-asthu).
 </details>

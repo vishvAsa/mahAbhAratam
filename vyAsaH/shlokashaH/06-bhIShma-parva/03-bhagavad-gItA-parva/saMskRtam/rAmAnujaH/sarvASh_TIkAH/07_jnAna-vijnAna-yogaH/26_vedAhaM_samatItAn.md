@@ -54,7 +54,15 @@ Therefore, the one who knows Me really (Jnanin) is extremely difficult to be fou
 
 <details><summary>Govindacharya</summary>
 
-'All beings that were, are, and will be, I know, Arjuna!. But Me, not one knows.'footnote{Cp. VI-5. Bh: Gī:}
+'All beings that were, are, and will be, I know, Arjuna!. But Me, not one knows.'[^gov_v_7_26_1]
+
+[^gov_v_7_26_1]: Cp. VI-5. Bh: Gī:
+
+'I know all the creatures of the past, of the present, and of the future, but none knows Me.' This is meant to say that while to Me, all creatures, whether existing in the past, the present or the future, are objects of constant loving concern, no one discerneth Me as Vāsudeva Incarnate, a Ready Refuge to him who may seek.
+
+Hence, the jñāni or wisdom-ripe sage is very rare (See Proem to verse 20).
+
+Because:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -237,4 +245,9 @@ knowing HIM thus is explained as taking refuge in HIM only. The meaning of न �
 except a Jnanai no one else has known ME thus. For that reason only a Jnanai is very rare to
 
 find is the भाव.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (one who does only Pure, saathvic deeds) I am the Lord of all beings (Bhagavaan Sri-Krishna) and know all these beings, in their past present and future lives (or those who are yet to be born). But no one knows Me, (Bhagavaan Sri-Krishna).
 </details>

@@ -35,9 +35,28 @@ title = "36 अपि चेदसि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Even if you be the worst sinner amongst all sinners, (yet) you will cross all sin by the boat of knowledge alone.
+
+Further, Even if etc. Even if you be a pre-eminent sinner amongst all sinners, yet, you will easily cross the ocean of all sin by the boat of knowledge alone.
 </details>
 
 <details><summary>Telang</summary>
 
 Even if you are the most sinful of all sinful men, you will cross over all trespasses by means of the boat of knowledge alone.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Even if thou be the most sinful among all the sinful, yet by the raft of knowledge alone thou shalt go across all sin.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Even if thou art the most sinful of all sinners, yet shalt thou cross over all sin by the raft of wisdom.(36)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Even if thou art the most sinful of all sinners, yet shalt thou cross over all sin by the raft of wisdom. (36)
+
+**अपि** even; **चेत्** if; **असि** (thou) art; **पापेभ्यः** than sinners; **सर्वेभ्यः** (than) all; **पापकृत्तमः**most sin-doing; **सर्वं**all; **ज्ञानप्लवेन** = **ज्ञानस्य प्लवेन** of wisdom, by the raft; **एव** only; **वृजिनं** sin; **संतरिष्यसि** (thou) shalt cross over.
 </details>

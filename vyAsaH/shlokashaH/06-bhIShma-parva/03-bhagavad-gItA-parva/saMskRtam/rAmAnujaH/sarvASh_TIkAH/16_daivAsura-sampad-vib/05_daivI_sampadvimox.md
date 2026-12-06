@@ -82,6 +82,12 @@ To Arjuna who, on hearing this, became alarmed and anxious about the classficati
 4½. 'The Divine character is destined for complete deliverance (or salvation); the Non-divine for bondage.'
 
 'Grieve not, Pāṇḍava! thou art born of the Divine kind.'
+
+The Divine character (= daivī-sampat) is that character which consists in obedience to the authority of My will; and which in due course promises to procure release from bondage, The Non-divine character (=āsurī-sampat) is that character which consists in the refusal to obey, or to violate, My Mandates; which would therefore lead to bondage, or help his downfall.
+
+Seeing Arjuna doubting and fearing what his own proper character may be, the Lord assures him thus:
+
+Sorrow not. As for thyself, thou belongest to the Divine lot, for art thou not Pāṇḍava? or the son of Pāṇḍu that most eminent amd righteous of men?
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -285,4 +291,9 @@ Indicating Arjuna that his grief is misplaced, Krishna tells him not to feel sad
 order to get him rid of that grief, Krishna says मा शुच: here is the explanation of Bhashyakaarar.  
 It also indicates that those who are of देवप्रकृतिs and are virtuous would not get children of  
 असुरस्वभाव. That is why Arjuna is addressed as पाण्डव here.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The Divine disposition (nature that helps us to obey the Divine commands of Bhagavaan Sri-Krishna) seen in people is sure to lead us to attain Liberation (from the repeated cycles of Births-&-Deaths), whereas the demoniac nature (that makes us transgress the Dharma – the commands of Bhagavaan Sri-Krishna) will force us to worldly bondage (karma-banDhana-s that force us to have repeated Births-&-Deaths). O Paandava! (Arjuna, King Paandu’s son) Grieve not, you are born with Divine nature.
 </details>

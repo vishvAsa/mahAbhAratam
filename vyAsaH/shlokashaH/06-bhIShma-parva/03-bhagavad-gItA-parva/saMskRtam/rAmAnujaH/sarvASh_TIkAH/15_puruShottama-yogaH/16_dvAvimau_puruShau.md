@@ -103,6 +103,14 @@ Here also the designation of the term in singular (as expressing a generic class
 <details><summary>Govindacharya</summary>
 
 'Twofold are the souls in the world, the Kshara and the Akshara; the Kshara is the sum of all (bound) beings, Akshara is the Constant.'
+
+And therefore learn from Myself the essence of all Veda-teaching:
+
+Two kinds of souls are known in this world, the Kshara (Perishable) and the Akshara (Imperishable).
+
+The soul designated by the term kshara is that which may be called Jīva or the sum of matter-tied creatures from Brahmā down to the blade of grass, all of momentarily enduring existences. The singular term 'soul' is to denote the totality of all creatures by the fact of all of them being subjected to the one common condition of being matter-wedded.
+
+By the term Akshara, the Constant, the Imperishable or the freed soul, as detached from matter's connections and as found in its own essential nature is denoted. It is called Constant (kūtastha) inasmuch as when it is exempted from matter no connection with such bodies as those of Brahmā etc.,—which are but modifications of matter-stuff—is formed. The singular case of this term also, viz., kūtastha is because it is a collective term denoting the totality of all those souls whose one common characteristic has come to be that of being matter-free. It does not therefore mean that there is but a single liberated (mukta) soul; for that of such there are inumerable, declare such passages as: 'Many are they who purified by wisdom-meditation, have come to My state.' (Gī: IV-10). '(They) are neither born at creation nor suffer at dissolution' (Gī: XIV-2).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -626,4 +634,9 @@ singular it means all the liberated souls are having the same adjunct of the nat
 अचित्संसर्गवियोग. That is explained with reason also as ‘नहि इत: पूर्वमनादौ काले मुक्त: एक एव’ along  
 
 with Bhagavan’s own words mentioning multiplicity of liberated souls.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“There are two kinds of persons – Purusha-s, as revealed in the scriptures – the perishable - Kshara and the imperishable - Akshara. The perishable one - Kshara are all the beings (all the bodies made up of achethana matter, occupied by the four-faced Brahma to a blade of grass, called Jiva-s – individual selves that are bound by their individual karma – baDhdha-Jiivaathma-s) and the imperishable one – Akshara, are the unchanging – KuutasTha (the Liberated Souls that reached Sri-VaikunTam– muktha-Jiivaathmas, with no association with achethana matter - PrakRuthi).
 </details>

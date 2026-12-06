@@ -35,9 +35,48 @@ title = "45 स्वे स्वे"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Devoted to his own duty, a man attains perfection. Listen how one engaged in one's own duty attains perfection.
+
+How such duties of the Brāhmaṇa and others lead to knowledge is being stated: Devoted etc. Devoted to, heartily engaged in, duty according to his own qualifications, a man attains perfection, fitness for knowledge How duties lead to knowledge is being stated in a verse and a half: Listen etc. Listen how, by what method, one sincerely engaged in one's own duty attains knowledge of the Truth.
 </details>
 
 <details><summary>Telang</summary>
 
 (Every) man intent on his own respective duties obtains perfection. Listen, now, how one intent on one's own duty obtains perfection.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Every man, engaged in his own duties, attains to perfection.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Devoted each to his own duty, man attains the highest perfection. How engaged in his own duty, he attains perfection, that hear.
+
+> *Note:* Own—according to his nature.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+*(18.45–46)*
+
+Whoso performeth- diligent, content-  
+The work allotted him, whate'er it be,  
+Lays hold of perfectness! Hear how a man  
+Findeth perfection, being so content:  
+He findeth it through worship- wrought by work-  
+Of HIM that is the Source of all which lives,  
+Of HIM by Whom the universe was stretched.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Man reacheth perfection by each being intent on his own duty.[^178] Listen thou how perfection is won by him who is intent on his own duty[^178], (45)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Man reacheth perfection by each being intent on his own duty. Listen thou how perfection is won by him who is intent on his own duty. (45)
+
+** स्वे** in own; **स्वे** in own; **कर्मणि** in action; **अभिरतः** engaged;**संसिद्धिं** perfection; **लभते** obtains; **नरः** a man **स्वकर्मनिरतः = स्वस्य** **कर्माणि निरतः** of own, in action, enjoyed **सिद्धिं** perfection: **यथा** also; **विंदति**finds; **तत्** that; **शृणु** hear.
 </details>

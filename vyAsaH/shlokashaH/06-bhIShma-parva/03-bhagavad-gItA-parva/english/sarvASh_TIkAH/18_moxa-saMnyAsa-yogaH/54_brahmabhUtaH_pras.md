@@ -35,9 +35,35 @@ title = "54 ब्रह्मभूतः प्रसन्नात्मा"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Becoming Brahman and tranquil-minded, he neither grieves nor desires; alike to all beings, he attains supreme devotion to Me.
+
+The result of remaining steady in the idea 'I am Brahman', is being stated: Becoming Brahman etc. Becoming Brahman, i.e., remains in Brahman (-consciousness), and tranquil-minded, he neither grieves for what is lost nor desires what is not attained, for he does not identify himself with the body etc. Therefore being alike to all beings, owing to the absence of distractions arising out of desire and aversion, he attains supreme devotion to Me which consists in looking upon all beings as Myself.
 </details>
 
 <details><summary>Telang</summary>
 
 Thus reaching the Brahman, and with a tranquil self, he grieves not, wishes not; but being alike to all beings, obtains the highest devotion to me.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Becoming one with Brahma, tranquil in spirit, (such a) one grieveth not, desireth not; alike to all beings, he obtaineth the highest devotion to Me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Brahman-become, tranquil-minded, he neither grieves nor desires; the same to all beings, he attains to supreme devotion unto Me.
+
+> *Note:* Brahman-become: not that he is yet freed and become the Absolute, but is firmly grounded in the knowledge that he is Brahman. His attainment of freedom is described in the next verse.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Becoming the ETERNAL, serene in the SELF, he neither grieveth nor desireth; the same to all beings, he obtaineth supreme devotion unto Me. (54)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Becoming Brahman, serene in the SELF, he neither grieveth nor desireth; the same to all beings, he obtaineth supreme devotion unto Me.(54)
+
+**ब्रह्मभूतः** Brahman-become; **प्रसन्नात्मा = प्रसन्नः आत्मा यस्य सः** tranquil, self, whose, he; न not; **शोचति** grieves; **न** not; **कांक्षति** desires; **समः** equal; **सर्वेषु** among all **भूतेषु** among beings; **मद्भक्ति = मयि भक्तिं** in me, devotion; **लभते** obtains; **पराम्** highest.
 </details>

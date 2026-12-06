@@ -67,6 +67,12 @@ Sri Krsna teaches the mode of this envelopement:
 <details><summary>Govindacharya</summary>
 
 'Like the fire enveloped by smoke, the mirror by stain, and the embryo by the amnion, so is this (world) wrapped in it (lust).'
+
+This=all creatures (the world): is immersed in desires, like smoke enveloping the fire; like the stain obscuring the brightness of a looking glass, like the fœtus ensheathed in its (membraneous) cover[^gov_3_38_1].
+
+[^gov_3_38_1]: Ulba:—Śruti defines it as "Uttarṁ vā ulbāj jarāyuḥ."
+
+How it envelopes is explained :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -149,4 +155,11 @@ according to Vishnu Purana pramana – यथा क्षेत्रज्ञ�
 अनादिवासना – impressions which are beginningless. So the example of fire is given. The second  
 
 example of mirror is given to show that even if it is eliminated, it keeps appearing again according to circumstances. The third example of embryo is given to show that it is impossible to get rid of by ones’ own willing.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Just as fire is covered by smoke, a mirror is covered with dust, and as a foetus is encased in the membrane (amnion), so also, all these embodied Souls are enveloped by these desires (and anger due to Rajo-GuNa).
+
+(If the smoke is blown away, fire is seen; if the dirt is removed, the mirror shines; and once the membrane is broken, the child will come out. So too, if the desire to indulge in sense-gratification is curbed, and the anger is subdued, the Soul exhibits its true nature of Jnaana / Pure Knowledge).
 </details>

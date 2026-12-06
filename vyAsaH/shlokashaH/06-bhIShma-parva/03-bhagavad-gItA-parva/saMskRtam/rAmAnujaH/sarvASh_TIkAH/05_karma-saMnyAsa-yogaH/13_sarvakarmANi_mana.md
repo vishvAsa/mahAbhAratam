@@ -74,6 +74,10 @@ The embodied self who is self-controlled, renounces all actions to the city of n
 <details><summary>Govindacharya</summary>
 
 'Neither doing aught, nor causing any act, the embodied mentally consigns all acts to the nine-gated city (body), and sits therein the happy victor.'
+
+Distinguishing in the mind that all authorship of work rests in the body,—with which ātma is conjoined as a result of past deeds—, and that, therefore, authorship does not proceed as an essential attribute of ātma, the embodied ātma shall assign all acts to the nine-gated city (body). Himself, independent (vaṣi or victor), remains happy, not doing aught as a consequence of his residing in the body, nor causing the body to act.
+
+What is really the true nature of (this independent) ātma? It is stated:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -222,4 +226,11 @@ as the body does’. So नैव कुर्वन्न कारयन् me
 will make the body engage in action’
 
 Page 29 of 63
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The Soul can live happily (experiencing Bhagavaan Sri-Krishna as the Anthraathma) inside any body (of a god, human, animal or a plant), with a clear mental disposition (devoid of any attachment) that all actions (done by the senses) are belonging to the body – the city of nine gates. Such a Soul will not be acting or allow the body to act.
+
+(To go through the Karma-Phalam, this Soul is in the body - a city with 9 entrances or gates – 2 eyes, 2 nostrils, 2 ears, 1 mouth, 1 genitals and 1 excretory openings. All our bodies with these nine gates, are filled with some air, blood, bones, flesh, urine and feces, and is nicely zipped-up in a smooth leather bag - skin. This body is not at all a perfect place to be for the Pure Soul, whose essential nature is Jnaana - Knowledge).
 </details>

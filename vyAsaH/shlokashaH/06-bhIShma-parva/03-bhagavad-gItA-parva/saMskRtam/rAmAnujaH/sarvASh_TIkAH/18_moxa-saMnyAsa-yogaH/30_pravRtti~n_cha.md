@@ -87,6 +87,24 @@ It enables one to distinguish between bondage and release, the true nature of Sa
 <details><summary>Govindacharya</summary>
 
 'That is Sātvika-Reason, Pārtha! which discerns action and inaction, duty and non-duty, fear and non-fear, bondage and release.'
+
+Action or advance (pravṛitti)[^gov_18_30_1]=the Dharma (or method) to be observed for achieving material goods (abhyudaya.)
+
+[^gov_18_30_1]: Lit: Circling forward=moving=action=outgoing impulses, or evolution.
+
+Inaction or retiring (nivṛitti)[^gov_18_30_2]=the Dharma (or method) by which Moksha, (release) is effectible.
+
+[^gov_18_30_2]: Lit: Circling backward or inward=retiring=inaction=Ingoing tendencies, or involution.
+
+Duty and non-duty (kāry-ākārye)=The knowing by a person of what may be done and what may be avoided, according to time, place and circumstances; by a person who may have embraced either of the courses of pravṛitti or nivṛitti.
+
+Fear and non-fear (bhay-ābhaye). Fear is that which is occasioned by infraction of Ṣāstra. Non-fear is that which is occasioned by observance of Ṣāstra.
+
+Bondage (bandha)=the exact nature of Saṁsāra.
+
+Release (mokshu)=the exact nature of liberation there-from (i. e., from bondage).
+
+The Sātvika-Reason is that which discriminates all this.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -342,4 +360,9 @@ liberation is attaining an inert state where there is no experience – पा�
 set aside.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”O PaarTha! (Arjuna) That intellect is Saathvik which knows what activity leads to material gain (only the first three PurushaarThas - Dharma, ArTha and Kaama) and what activity leads to Liberation, what must be done and what should not be done (to be avoided, based on time, place and circumstances), what is to be afraid of and when to be fearless, what leads to bondage and what leads to Liberation (attain Salvation).
 </details>

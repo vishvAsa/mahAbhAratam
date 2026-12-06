@@ -70,6 +70,18 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 <details><summary>Govindacharya</summary>
 
 'When Rajas, Bharata-chief! is uppermost, then are bred parsimony, unrest, engaging in works, disquiet and craving.'
+
+Lobha = parsimony or acquisitiveness = close-fistedness in the expenditure of one's own money etc.,
+
+Pravṛittiḥ = Unrest = a disposition to be active with no definite purpose in view.
+
+Ārambhaḥ = Engagement in frugiferous works.
+
+Aṣamaḥ = The disquiet of sense-activities.
+
+Spṛihā = craving for (sense-) objects (or sensual indulgences)
+
+These spring up when Rajas is in the ascendancy; i.e., to say, when parsimony etc., are discovered to exist, the inference therefrom is that Rajas is predominating.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -283,4 +295,11 @@ Earlier Bhagavan said, विषया विनिवर्तन्ते न�
 Spruhaa can be controlled by taking away the objects of senses out of contact of sense organs. We are enjoying some good music. If that is stopped, the object will not be there. But even then the mind cannot be controlled. In the mind one can still be thinking of that good music and how enjoyable it is and so on.
 
 The purpose of this sloka is to teach how to know when the quality of rajas is prominent. First one should be able to know when which quality is pronounced so that one can take suitable steps to control it. And the state of these qualities can be known ony by observing the effects.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Bharatharshabha! (Arjuna, the Best in Bharatha-VamSa) When greed, enhanced activity, constant undertaking of new endeavors, unrest and craving for sense-objects are manifested, we should know that Rajas is prevailing by dominating over the other two GuNa-s – Sathva and Thamas.
+
+(Greediness is that trait of not spending one’s own wealth and resources. Enhanced activity is that activity which is not associated with a proper purpose. Undertaking of new-works is the engaging in works with expectations of results. Unrest is when the senses are not at rest and over-active. Craving is for insatiable sense-gratification).
 </details>

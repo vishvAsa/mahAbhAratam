@@ -41,6 +41,10 @@ Beholding Your mighty form, as described earlier, which is an exceedingly terrif
 <details><summary>Govindacharya</summary>
 
 ‘The worlds are put into a tremor, and Myself too, at seeing, O Strong-armed! Thy Magnificent Image, of many faces and many eyes, of many arms and feet, many breasts, and terror-striking tushes.’
+
+‘Tushes etc’ = with teeth numerous, a most awe-inspiring appearance. The worlds, are the Three Worlds above-mentioned, containing the three classifications of beings, the[^gov_11_23_1] friendly, the antagonistic and the indifferent. They and all and Myself are put into trembling at sight of this Thy Vision.
+
+[^gov_11_23_1]: Tait: Brah: i-10. ‘Ushma-bhāgāhi pitaraḥ.’
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -125,4 +129,9 @@ indicates the प्रकर्ष of व्य
 थिता: is चलिता: or भीता: - shaken or scared.  
 
 Page 36 of 89
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O mighty-armed Supreme Lord Sri-Krishna! Looking at Your Magnificent form, with so many mouths, eyes, arms, thighs and feet, with so many stomachs and with so many terrible fangs like teeth, all the worlds are trembling and so am I.
 </details>

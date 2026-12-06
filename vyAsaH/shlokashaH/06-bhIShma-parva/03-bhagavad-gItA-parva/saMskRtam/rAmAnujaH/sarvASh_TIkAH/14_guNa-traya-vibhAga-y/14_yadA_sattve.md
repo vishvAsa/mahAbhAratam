@@ -38,6 +38,14 @@ The purport is this: If Satva preponderates in a person at the time of death, he
 <details><summary>Govindacharya</summary>
 
 'If the embodied passes into death, when Satvam is regnant, then doth he attain to the spotless abodes of the blest.'
+
+If the ego meets death when satvam holds sway, then he attains to the numerous blessed regions of those men who are knowers of the good=knowers of the good truth viz: the truth of ātma.[^gov_14_14_1]
+
+[^gov_14_14_1]: 'The knowers of good (uttamavidām) or ātma-knowers.
+
+Amalān=Spotless or exempt from blemish, meaning devoid of ignorance.
+
+The purport is that the fate of the person who dies under the influence of Satvam would be such as to determine his future incarnations to take place in the environments of such holy people as are ātma-enlightened, and having been so born, would be impulsed to persist in the path of doing meritorious works, enabling him to further improve his ātma-knowledge thereby.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -222,4 +230,11 @@ so उत्तमविदां लोकान् in the sloka means successi
 liberation परमात्मोपासने or prapatti is a must. That is explained in bhashya as पुण्यकर्मसु अधिकरोति.  
 
 Through the grace of Bhagavan such a one would get the ultimate benefit is the bhaava.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“If the Soul leaves the body (this paancha-bhauthika-Sariira – the physical body) when Saththva GuNa is predominant, that Soul attains the Pure worlds (Indhra-Loka, Suurya-Loka or Brahma-Loka) of those who know the Higher subjects (about the Soul & Super-Soul - Bhagavaan Sri-Krishna).
+
+(Here, the Pure world means, the Soul will attain such worlds as – Indhra-Loka, Suurya-Loka, Brahma-Loka etc.., where it is more conducive to practice Self-Realization and also God-Realization. After that, the Soul will take birth in the families of highly religious or prosperous devotees or that of great Yogis, as given in Bhagavad-Gita 6-41 & 6-42. The Highest goal anyone can aspire for is enjoying that Eternal Bliss – Brahma-anubhavam, of serving our Divine Parents – Sri-Mahaa-Lakshmi and the Supreme Lord Sriman-Narayana, in Sri-VaikunTam).
 </details>

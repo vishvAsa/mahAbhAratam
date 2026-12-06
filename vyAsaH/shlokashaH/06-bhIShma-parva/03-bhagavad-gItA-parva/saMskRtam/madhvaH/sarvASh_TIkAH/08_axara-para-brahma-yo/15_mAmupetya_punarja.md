@@ -15,4 +15,13 @@ title = "15 मामुपेत्य पुनर्जन्म"
 <details><summary>Subba Rau</summary>
 
 The Mahatmas that have achieved the highest accomplishment, having (once) reached Me do not again obtain birth, the abode of misery, the impermanent state.
+
+V. Mahatmas: lit. those of great mind, i.e., perfect in wisdom. Highest accomplishment: Moksha. (15.)
+
+A. If it be supposed that even those going to Brahma and others do not come back to birth and death, and there can be no special advantage in going to the Lord, Sri Krishna says:
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+मां सर्वेश्वरं प्राप्य। पुनर्जन्म मनुष्यादिदेहसम्बन्धम्। कीदृशम् ? दुःखालयं गर्भवासयोनिनिर्गमनाद्यनेकदुःखस्थानम्। अशाश्वतम् अस्थिरम्। नाप्नुवन्ति पुनर्नावर्तन्ते। यतः महात्मानः महाशया गम्भीराशयाः प्राकृतभोगेभ्यो निवृत्तचित्ता इत्यर्थः। मां प्राप्य मत्प्रसादात् स्वस्वरूपाविर्भावरूपां सम्यक् सिद्धिं परमां निवृतताशेषप्राकृताशतया विदेहकैवल्यरूपाम् ध्वस्तलिङ्गतयाऽपुनरावृत्तिरूपां गताः। ‘परं ज्योतिरुपसम्पद्य स्वेन रूपेणाभिनिष्पद्यते’¹ ‘स तत्र पर्येति जक्षन् क्रीडन् रममाणः’² इत्यादिश्रुतेः ‘विहारोपदेशात्’³ इति सूत्राच्च। भगवन्तं प्राप्तानां ध्वस्तलिङ्गतवादपुनरावृत्तिमुक्त्वा सम्यग्भगवद्दर्शनहीनानामत एव तदप्राप्तानां सत्यलोकं गतानामपि लिङ्गदेहस्य सत्वेन पुनरावृत्तिर्भवतीत्याह - आब्रह्मेति॥
 </details>

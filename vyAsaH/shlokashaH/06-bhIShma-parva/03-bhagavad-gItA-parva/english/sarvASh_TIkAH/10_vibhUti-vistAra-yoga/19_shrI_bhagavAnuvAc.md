@@ -35,9 +35,41 @@ title = "19 श्री भगवानुवाच"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 All right, I shall tell you about My principal divine glories, O best of the Kurus (Arjuna); for there is no end to the details of My glories.
+
+The Blessed Lord said :
+
+Being thus prayed to (by Arjuna), the Blessed Lord said : All right, etc. 'All right' (Hanta) is a compassionate term of address. Of My divine glories I shall tell you the principle ones; since there is no end to the details of My minor glories, therefore I shall tell (you) a few major ones.
 </details>
 
 <details><summary>Telang</summary>
 
 The Deity said: Well then, O best of Kauravas! I will state to you my own divine emanations; but (only) the chief (ones), for there is no end to the extent of my (emanations).
+</details>
+
+<details><summary>Ganguli</summary>
+
+"The Holy One said,--'Well, unto thee I will declare my divine perfections, by means of the principal ones (among them), O chief of the Kurus, for there is no end to the extent of my (perfections).
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: I shall speak to thee now, O best of the Kurus, of My divine attributes, according to their prominence; there is no end to the particulars of My manifestation.
+
+> *Note:* According to their prominence, i.e., only where they are severally the most prominent.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+Blessed be thou! I will declare to thee My divine glory by its chief characteristics, O best of the Kurus ; there is no end to details of Me. (19)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said :**
+
+Blessed be thou! I will declare to thee My divine glory by its chief characteristics, O best of the Kurus; there is no end to details of Me. (19)
+
+**हंत** well; **ते** (to) thee; **कथयिष्यामि** (I) will declare; **दिव्याः** divine; **हि** indeed; **आत्मविभूतयः** my glories; **प्राधान्यतः** in the main; **कुरुश्रेष्ठ** O best of the Kurus; **न** not; **अस्ति** is; **अन्तः** end; **विस्तरस्य** of detail; **मे** of me.
 </details>

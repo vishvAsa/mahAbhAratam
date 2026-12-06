@@ -50,6 +50,8 @@ You, who are identifiable with Your divine diadem, mace and discus, are indefina
 <details><summary>Govindacharya</summary>
 
 I see Thee, crowned, with mace and discus in the hands; a pile of light, dazzling everywhere, and on all sides dazing the sight; blazing with sun-and-moon-like glow; measureless'.
+
+A huge mass of glory; resplendent everywhere, blinding the sight on all sides; having a brilliance like the sun and the moon blazing. I see Thee thus measureless, with crown (kirīṭa), sceptre (gadā), wheel (chakra) etc.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -159,4 +161,9 @@ was प्रसिद्धमूर्ध्वज्वलनं हविर
 तेजोराशि, then सर्वतो दीप्तिमन्तं समन्तात् दुर्निरीक्ष्यम्, दीप्तानलार्कद्यु  
 तिम्, अप्रमेयम् and then किरीटिनं गदिनं  
 चक्रिणम्.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I see You, O Supreme Lord Sri-Krishna, as a huge mass of Infinite Light illuminating the whole Universe, with Your Kiriitam (crown / diadem), Your Mace (Kaumodhaki, the gadha – club) and Your Chakra (SudharSana). It is very difficult to see You in this form like a blazing Fire and a dazzling Sun and of immeasurable luster on all sides.
 </details>

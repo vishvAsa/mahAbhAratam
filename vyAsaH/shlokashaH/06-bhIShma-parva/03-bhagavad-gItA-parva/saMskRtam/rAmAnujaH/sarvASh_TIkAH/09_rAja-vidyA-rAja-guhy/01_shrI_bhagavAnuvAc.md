@@ -129,6 +129,22 @@ To you whose mind is thus prepared, I shall declare that knowledge by aciring wh
 <details><summary>Govindacharya</summary>
 
 'This, the highest mystery of jñāna coupled with vijñāna, I shall declare to thee,—the artless,—knowing which thou shalt, from all that is impure, be delivered.
+
+‘Kṛishṇa’s own omnipresent greatness; might, spite man’s form; Great soul’s ‘xcellence; Love’s way; of these th’ Eighth doth inform. Śrī Yogī Pārthasārathi Aiyangār.
+
+Śrī Bhagavān continued :—
+
+THE fundamental principles distinguishing the different kinds of (God)-devotees (upāsakas), were discussed (in Lect: VIII).
+
+Now (in Lect IX) (1), the glorious greatness of Parama-Purusha, the Object of devotion ;—(2) The importance of the jñānīs (God-Saints) ; and (3) The nature of devotion called Bhakti or Upāsana (God-love), will be examined into :
+
+Kṛishṇa, addressing Arjuna, says :— 'To thee Arjuna! who art artless, I will impart the mysterious knowledge (jñāna) relating to bhakti or devotional contemplation,' and the further knowledge (vijñāna) relating to the important goal to which it leads.[^gov_9_1_1]
+
+[^gov_9_1_1]: This mystery of the Path of Bhakti is again taught in the XVIIIth Lecture, vide verses, 64 and 66, (called charama-śloka). On jñāna and vijñāna, see notes 3 and 4, p: 125. Also see VII-2.
+
+Artless or undistrusting or hateless (anasūyave), means that thou art of such a (Godly) disposition that when thou hearest of the limitless glory of Myself—a glory extraordinary and matchless—, thou hast confidence or perfect trust that it is so.
+
+Knowing that knowledge, and reducing the same to the extent of practising it, thou shalt be relieved of all the (ills) or impurities that obstruct the way to thy attaining Me.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -344,4 +360,13 @@ are included in अशुभ which are opposed to attaining Bhagavan. Shruti say
 परमसाम्य with Bhagavan.  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “I will declare to you (Arjuna), who is without any jealousy (after listening to all My glories), this most mysterious knowledge (Jnaana), along with that Special knowledge (Vijnaana - distinguishing Jnaana of Upaasana). Knowing and practicing this great science, you will be freed from all sins.
+
+(maam ekam SaraNam vraja - Aham thvaa sarva paapebhyo mokshayishyaami maa Sucha:)
+
+(it is our sins which are blocking our way to attain Bhagavaan Sri-Krishna in Sri-VaikunTam. That is why, in the 18th Chapter, Bhagavaan Sri-Krishna said that He will wipe out all our sins when we surrender to Him, in SaraNaagathi. When all our sins are wiped out through our SaraNaagathi, then we will attain Sri-VaikunTam. Without Surrendering to the Supreme Lord Sriman-Narayana, we will not be able to attain Him by our own efforts, even if we try for Trillions of Years, as mentioned in Sri-VaikunTa-Gadhyam – “… thath praapthayecha thvath paadhaambuja dhvaya Prapaththe: anyath-na me Kalpa Koti SahasreNaapi saaDhanmasthi-ithi manvaana: …“. We were doing our best to attain Sri-VaikunTam for the past Trillions of years and we are not successful yet, since we did everything except SaraNaagathi that guarantees Salvation to Everyone, irrespective of birth, gender or past sins).
 </details>

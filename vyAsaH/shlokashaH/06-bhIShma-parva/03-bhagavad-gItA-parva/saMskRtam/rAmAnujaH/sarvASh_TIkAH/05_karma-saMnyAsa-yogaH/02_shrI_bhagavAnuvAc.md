@@ -60,6 +60,12 @@ Sri Krsna explains why this is so.
 <details><summary>Govindacharya</summary>
 
 'Renunciation' and Karma-Yoga, both conduct to bliss. Of these two however, Karma-Yoga is declared better than Karma-renouncal.'
+
+Sannyāsa (lit: putting away) is cessation from work, and therefore means Jñāna-Yoga.
+
+Both Jñāna-Yoga and Karma-Yoga, are each, independently capable of achieving bliss. But of the two, however, Karma-Yoga is better than Jñāna-Yoga,—the renunciation of works.
+
+If it be asked how this is, it is said:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -141,4 +147,9 @@ desired. Why should there be special stress on adopting Karmayoga for all? The w
 तु – but of these two, shows the specialty of Karmayoga. That is nothing but ease of adoption  
 
 and how quickly one can get the end result. Anyone who is particular about these should take up Karmayoga only.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Bhagavaan Sri-Krishna said: “Both Yoga-s - renunciation of all actions (Jnaana-Yoga) and also the performance of all actions (Karma-Yoga), will lead a person to the highest state of Excellence. But, of these two Yoga-s mentioned above, Karma-Yoga is certainly better than the renunciation of all actions (Jnaana-Yoga).
 </details>

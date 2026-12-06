@@ -477,3 +477,10 @@ interest in Moksha, one should not have any interest in the karmas which bind on
 
 This is the meaning of ‘असङ्गकर्मेहा’.
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (PruTha is Kunthi and her son PaarTha, Arjuna) The not so intelligent, who just rejoice in the word-by-word chanting of the Vedha-s (not realizing that the real purpose of the Vedha-s is to realize that Bhagavaan Sri-Krishna), say that there is nothing else.
+
+(Only those not-so-intelligent ones will say that there is nothing like Liberation, nothing like reaching Sri-VaikunTam and no Supreme Lord Sriman-Narayana or no rebirth and such people will always say - who knows what happens after death – whether we go to heaven, hell, or somewhere else and what will be our next birth or we get Salvation? ).
+</details>

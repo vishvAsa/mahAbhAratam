@@ -93,6 +93,14 @@ Therefore, there is difference in fruits according to the Gunas regarding sacrif
 <details><summary>Govindacharya</summary>
 
 'Those of Satvam worship the Devas; those of Rajas, the Yakshas and Rakshas; and then those of Tamas worship the Pretas and the hosts of the Bhūtas.'
+
+The subject is further expanded:
+
+Those in whom the Satva quality reigns, become united to the Satva-kind of faith, and they worship the Devas. That faith is called the faith of Satva, which concerns itself with the supreme bliss-fraught Deva-Sacrifices,—bliss unmixed with pain :
+
+Those of Rajas-quality (similarly) resort to the worship of Yakshas and Rakshas; and those of Tamas-quality to Pretas and hosts of Bhūtas. The Rajas-faith is that which gives birth to some happiness but mixed with pain; the Tamas-faith is that which gives birth to little or no happiness, tantamount to pain itself.
+
+Thus, fruits differ according to the qualities with which Sacrifices etc., are performed in faith even, when those Sacrifices are in accordance with Śāstra. (Lord Kṛishṇa) now declares what he had before reserved in his mind that not the smallest modicum of happiness attends the performance of anti-Śāstra penances, Sacrifices etc., inasmuch as they are opposed to His Mandates. Not only that no happiness results but positive evil attends.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -288,4 +296,11 @@ is not आत्यन्तिकसुख which is moksha. Taamasa are differe
 is indicated in sloka as अन्ये. भूतगणs are the पार्षदs or members of the court of Rudra.  
 
 Slokas Slokas 17.5, 17.6
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“People associated with Saathvik nature worship the gods. Those with Raajasik nature worship Yaksha-s (one kind of demi-gods, like Kubera, the treasurer of gods etc.., ) and Raakshasa-s. The others with Thaamasik nature worship the deceased ancestors and hosts of Bhuutha-gaNa-s.
+
+(Worship of gods leads a person with Saathvik nature, to happiness, without any pain, in the world of gods. People with Raajasik nature worship Yaksha-s and Raakshasa-s, aspiring for physical comforts to enjoy life here, which is always mixed with some pain also. People with Thaamasik nature worship Bhuutha-Pretha GaNa-s, with very little happiness, and always very close to pain, here and hereafter).
 </details>

@@ -162,6 +162,11 @@ And the Lord regrets this saying, 'Alas! How sorrowful this is!' Those others, a
 <details><summary>Mahadeva Sastri</summary>
 
 Him who departs, stays and enjoys, who is conjoined with guṇas, the deluded perceive not; they see, who possess the eye of knowledge.
+
+Him who thus dwells in the body, who leaves the body once acquired, who stays in the body, who perceives sound and other objects, who is always in association with guṇas, *i. e.*, whom all dispositions of mind—such as pleasure, pain delusion—invariably accompany, the deluded do not recognise. They do not see Him, though in this way He comes quite within the range of their vision, because they are deluded in various ways, their minds being forcibly attracted by the enjoyment of objects seen and unseen.[^ms_15_10_1] Ah! such is human perversity.—Thus does the Lord regret.—But those whose wisdom-eye[^ms_15_10_2] has been opened by an authoritative source of knowledge, *i.e.*, who possess the power of discrimination, do recognise Him.
+
+[^ms_15_10_1]: Though Ātman is nearest and therefore most easily perceivable, still, all do not see Him, because of their complete subservience to sense-objects.—A.
+[^ms_15_10_2]: The wisdom-eye here spoken of refers to the scriptures (śāstra), aided by reflection and reason (nyāyānugṛihīta), which form a means to knowledge.—A.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -194,4 +199,15 @@ Him who departs, stays and enjoys, who is conjoined with guṇas, the deluded pe
 श्रुत्य्-आचार्य-प्रसादतो विचारित–वेदान्त-सिद्धान्त-वाक्यार्थ-प्रत्यक्-परैक्य-ज्ञानम् एव चक्षुर्येषां विदुषां ते ज्ञान-चक्षुषो देहातिरिक्तं प्रत्यञ्चं पराभेदेन पश्यन्ति जानन्तीत्यर्थः ।  
 ऽपश्यन्ति ज्ञानचक्षुषःऽ इत्य् उक्तम् ।  
 किं सर्वे शास्त्रार्थ-दृशः पश्यन्तीत्यपेक्षायाम् एवम् अनेकेषु सत्सु केचिद् एव पश्यन्तीत्याह-
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+उत्क्रामन्तं देहाद्देहान्तरं गच्छन्तं तस्मिन्नेव देहे स्थितं वा विषयान्भुञ्जानं वा गुणैः सुखदुःखमोहात्मकैः सत्त्वरजस्तमोभिरन्वितं सर्वावस्थासु दर्शनयोग्यमप्येनं मूढा देहात्ममोहप्रस्ता नानुपश्यन्ति। ये तु ज्ञानचक्षुषः शास्त्राचार्योपदेशलब्धदेहात्मविवेकाः, त एव पश्यन्ति ।  
+एतदेव विवृणोति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+ननु-एवं सति सर्वेपि कार्यकारणविलक्षणं आत्मानं किं न पश्यंति इत्याशंक्याह । उत्क्रामंतमिति । हे अर्जुन ! विमूढाः विशेषेण मूढाः पामराः विमूढाः बहिर्दृष्टयः जीवभूतं ममांशं नानुपश्यंति नावलोकयंति । के पश्यंति इत्यपेक्षायामाह । ज्ञानचक्षुषः ज्ञानमेव चक्षुः चक्षुरिंद्रियं येषां ते ज्ञानचक्षुषः विवेकिनः मां सर्वांतरात्मानं पश्यंति अवलोकयंति । कथंभूतं ममांशम् । उत्क्रामंतं उत्क्रामतीति उत्क्रामन् तं उत्क्रामंतं प्रारब्धकर्मणि क्षीणे सति पूर्वं शरीरं विहाय शरीरांतरं गच्छंतं अथवा स्थितं तस्थौ इति स्थितः तं स्थितं तस्मिन्नेव शरीरे तिष्ठंतं अथवा भुंजानं भुनक्तीति भुंजानः तं भुंजानं विषयान् सेवमानं अथवा गुणान्वितं गुणैः सत्त्वादिभिः अन्वितः युक्तः गुणान्वितः तं गुणान्वितं बाह्यांतःकरणैः अवगुंठितम् ।
 </details>

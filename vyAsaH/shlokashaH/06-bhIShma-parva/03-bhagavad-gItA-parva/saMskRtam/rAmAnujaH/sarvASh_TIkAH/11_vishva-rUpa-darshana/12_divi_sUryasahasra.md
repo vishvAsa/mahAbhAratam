@@ -35,6 +35,10 @@ This is for illustrating that His splendour is infinite. The meaning is that it 
 <details><summary>Govindacharya</summary>
 
 'Were a thousand suns to all at once burst forth in the heavens, then might the Majestic Soul's radiance be compared to that brilliance.
+
+That which was described by the term Divya or brilliant is now explained:
+
+This is but a mere illustration to show the infinite splendour of the Form; a splendour, the radiance of which is never decreasing.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -104,4 +108,11 @@ The Tejas of Bhagavan cannot be determined by saying सहस्र - as this m
 that clear bhashya is तेजसः अपरिमितत्वदर्शनार्थम्.  
 
 Page 18 of 89
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That Supreme Purusha - Bhagavaan Sri-Krishna’s Cosmic form, has an unimaginable Splendour that was comparable only to that of a Thousand (can be a Million or Billion or a Trillion) Suns rising in the sky, all at the same time, with inexhaustible radiance.
+
+(Suurya-sahasrasya actually refers to the Splendour – brilliance of a Thousand / a Million / a Billion / a Trillion / an Infinite number of Suns, rising in the sky, all at the same time, with never ending radiance, which no human or god can look at, with their eyes of flesh and blood. That is why, Bhagavaan Sri-Krishna blessed Arjuna with Divine-Eyes to see His Cosmic form. But Arjuna confessed later that even with those Divine-Eyes granted by Bhagavaan Sri-Krishna, he could not look at that fearful Cosmic form).
 </details>

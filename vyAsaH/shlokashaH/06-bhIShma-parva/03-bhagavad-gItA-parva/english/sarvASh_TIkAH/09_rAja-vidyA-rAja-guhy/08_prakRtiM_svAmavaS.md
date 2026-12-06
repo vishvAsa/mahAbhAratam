@@ -35,9 +35,41 @@ title = "08 प्रकृतिं स्वामवष्टभ्य"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Presiding over My Nature (Prakriti), I again and again send forth this entire aggregate of helpless beings, according to their nature.
+
+How do you, who is non-attached and changeless, create? That is being answered: Presiding etc. Resting upon, presiding over, My Nature (Prakriti) which is under Me, I again and again send forth diversely this entire fourfold aggregate of beings that remain merged at the time of dissolution and are helpless, dominated by their past actions etc. How do I send them forth? According to their nature, on the strength of their respective natures, the result of their past actions.
 </details>
 
 <details><summary>Telang</summary>
 
 Taking the control of my own nature, I bring forth again and again this whole collection of entities, without a will of its own, by the power of nature.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Animating My Prakriti, I project again and again this whole multitude of beings, helpless under the sway of Prakriti.
+
+> *Note:* Animating My Prakriti—invigorating and fertilising the Prakriti dependent on Him, which had gone to sleep at the universal dissolution, at the end of the Kalpa.
+</details>
+
+<details><summary>Edwin Arnold</summary>
+
+By Energy  
+And help of Prakriti, my outer Self,  
+Again, and yet again, I make go forth  
+The realms of visible things- without their will-  
+All of them- by the power of Prakriti.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Hidden in Nature[^201]which is mine own, I emanate again and again all this multitude of beings, helpless, by the force of Nature[^201] (8)
+
+[^201]: "Prakriti"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Hidden in Nature, which is Mine own, I emanate forth again and again all this multitude of beings, helpless, by the force of Nature. (8)
+
+**प्रकृतिं** nature; **स्वाम्** own; **अवष्टभ्य** having embraced; **विसृजामि** emanate; **पुनः** again; **पुनः** again; **भूतग्रामम् = भूतानाम् ग्रामं** of beings, assemblage; **इमं** this; **कृत्स्नम्** all; **अवशं** helpless; **प्रकृतेः** of nature; **वशात्** by force.
 </details>

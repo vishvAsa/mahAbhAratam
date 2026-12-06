@@ -919,3 +919,10 @@ ocean are identified as ocean while the ocean is not identified by the waves. So
 
 Sloka
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“This whole Universe (comprising of the Sentient and Non-Sentient – Chethanas and Achethanas - Souls and PrakRuthi) is pervaded by Me (the Supreme Lord Sri-Krishna) in an unmanifest way. All beings abide in Me, But I (Bhagavaan Sri-Krishna) do not abide in them (He does not depend on any and all beings for any of His Divine-Liila-s).
+
+(As Soul pervades a whole body, Bhagavaan Sri-Krishna pervades all the Universes. All beings rest on Him, depend on Him for their existence and He is the Supreme Inner-controller of all beings – Seshi – the Master, and He does not depend on them for His existence or for His Divine Liila-s. This is based on BRuhadhaaraNayaka-Upanishath passages 3-7-3 and 3-7-22, where it is stated that “… He, who pervades the Earth and the Earth does not know Him …“ and “.. He who resides in the Self and whom the Self does not know Him …“ etc.., and the same passages also say that it is HE who controls the Earth and the Self from within. “यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरो यं पृथिवी न वेद यस्य पृथिवी शरीरं यः पृथिवीम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य् अमृतः ॥“ 3-7-3 & “यो विज्ञाने तिष्ठन् विज्ञानाद् अन्तरो यꣳ विज्ञानं न वेद यस्य विज्ञानꣳ शरीरं यो विज्ञानम् अन्तरो यमयत्य् एष त आत्मा ऽन्तर्याम्य्-अमृतः ॥“ 3-7-22).
+</details>

@@ -239,3 +239,10 @@ The Advaita bhashya by Sri Brahmanandagiri also known as Venkatanatha is like th
 भाषत  
 भाषत ।
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Then, Dhanamjaya (Arjuna, who conquered all the wealth), was overwhelmed with amazement, his hair standing erect (having horripilations), bowed down with his head to Bhagavaan Sri-Krishna and spoke with his hands folded in respectful Anjali mudhra.
+
+(bringing the two palms of our hands together in supplication is the Anjali mudhra, and that alone can appeal to the mercy of the Supreme Lord Sri-Krishna – “Anjali – am jalayathi - Anjali:“ - that which can melt the Heart of the Supreme Lord Sriman-Narayana and make His Mercy flow towards the Prapanna-s – those who Surrendered to Him, is Anjali. PraNamya Sirasaa – Arjuna prostrated before that Cosmic form – Saashtaanga-dhanda-PraNaama – falling down like a stick, with joined palms, and with all the eight parts of the body touching the ground).
+</details>

@@ -15,4 +15,18 @@ title = "10 तेषां सततयुक्तानाम्"
 <details><summary>Subba Rau</summary>
 
 On them who are constantly endeavouring and are worshipping with delight. I bestow that means, viz., knowledge by which they come unto Me.
+
+A. The eternal (beginningless) bonds of Nescience existing, how does it become possible to attain to this result? Sri Krishna says:
+</details>
+
+<details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
+
+य एवं भजन्तस् तेषां सततयुक्तानां नित्याभियुक्तानां नित्यं मयि निबद्धमनसां प्रीतिपूर्वकं भक्तिपूर्वकं भजतां सेवमानानां ध्यायतां बुद्धियोगम् अपरोक्ष-ज्ञानरूपम् उपायं प्रीतिपूर्वकं ददामि न तु प्रसभात् । येन बुद्धियोगेन मामुपयान्ति ते
+
+॥ १० ॥
+</details>
+
+<details><summary>वनमाली-मिश्रः (गूढार्थचन्द्रिका)</summary>
+
+सततं = सर्वदा युक्तानां = मय्येकाग्रबुद्धीनाम्, अत एव लाभपूजाख्यात्याद्यनभिसन्धाय प्रीतिपूर्वकम् एव भजतां तेषां बुद्धियोगम् अनन्तगुणालयस्य मम साक्षात्कारम्। येन निर्मुक्ताविद्याबन्धनाः सन्तः मां श्रीवैकुण्ठाधिपतिं सुखैकतानं प्राप्य पूर्णानन्दाविर्भावरूपमोक्षभाजो भवन्तीति भावः।१ १०॥ दीयमानस्य स्वापरोक्षज्ञानस्य मोक्षरूपे फले मध्यवर्तिनं व्यापारमाह - तेषामिति॥
 </details>

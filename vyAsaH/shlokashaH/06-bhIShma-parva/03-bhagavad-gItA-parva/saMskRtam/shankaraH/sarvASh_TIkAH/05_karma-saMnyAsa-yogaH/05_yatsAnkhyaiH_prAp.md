@@ -219,6 +219,12 @@ How does it lead to that; The answer is:
 <details><summary>Mahadeva Sastri</summary>
 
 That state which is reached by Sânkhyas is reached by Yogins also. He sees, who sees Sânkhya and Yoga as one.
+
+Sànkhyas are those who are devoted to knowledge and have renounced the world. They reach the state called moksha. The same state is reached by Yogins also,—but indirectly, through the attainment of true knowledge and renunciation,—by those who perform their duties as a means of attaining knowledge, dedicating them to the Îsvara, and having no selfish end in view. That man sees rightly who sees that Sànkhya and Yoga are one, as leading to an identical result.
+
+(Question):—If so, Samnyâsa must be superior to Yoga. How then is it that it has been declared that Karma-Yoga is better than Karma-samnyâsa.
+
+(Answer):—Listen why it is so. It is the simple Karma-samnyâsa and the simple Karma-Yoga with reference to which you have asked me "which one is the better of the two?" In accordance with the question, My answer has been given—without having regard to knowledge—that Karma-Yoga is superior to Karma-samnyasa. But that Samnyâsa which is based upon knowledge is regarded by Me as Sánkhya, and Sánkhya itself is the true (paramàrtha) Yoga. It is only by a figure that the Yoga through Vedic rites is called Yoga or Samnyása, inasmuch as it conduces to that (true Yoga or Samnyása).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -265,4 +271,10 @@ That state which is reached by Sânkhyas is reached by Yogins also. He sees, who
 सर्व-वेदान्त-संमतत्वाद्यथोक्त-कर्मयोगात् यथोक्त-कर्म-संन्यास एव श्रेयानित्यर्थः ।  
 अन्वय-व्यतिरेकाभ्यामीश्वराराधन-लक्षण निष्काम–कर्मयोगस्य पारमार्थिक-सर्व-कर्म-संन्यास  
 लक्षण-सांख्य-बुद्ध्य्-उपायत्वं स्फुटयति--
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यत्सांख्यैरिति । सांख्यैः ज्ञाननिष्ठैः संन्यासिभिः ऐहिककर्मानुष्ठानशून्यत्वेपि प्राग्भवीयकर्मभिरेव संस्कृतांतःकरणैः यत् प्रसिद्धं स्थानं तिष्ठति यस्मिन् इति स्थानं मोक्षाख्यं प्राप्यते तत् योगैः योगाः भगवदर्पणबुद्ध्या फलाभिसंधिराहित्येन कृतानि कर्माणि येषां संति ते योगाः तैः योगैरपि योगिभिरपि मोक्षाख्यस्थानं गम्यते प्राप्यते । यः पुरुषः सांख्यं ज्ञानयोगं चेत्यपरं योगं स्वधर्मानुष्ठानं एकं एकफलं पश्यति । सः पुरुषः सम्यक् यथाशास्त्रं पश्यति । तदुक्तम्‘यान्यतोन्पानि जन्मानि तेषु नूनं कृतं भवेत् । यत्कृतं पुरुषेणेह नान्यथा ब्रह्मणि स्थितिः’ ॥ अतः मुमुक्षुणा अंतःकरणशुद्धये प्रथमं कर्मयोगः अनुष्ठेयः ।  
+योगयुक्त इति । योगयुक्तः योगेन कर्मानुष्ठानेन युक्तः समाहितः योगयुक्तः यतिः स्वधर्मं कुर्वन् सन्नपि
 </details>

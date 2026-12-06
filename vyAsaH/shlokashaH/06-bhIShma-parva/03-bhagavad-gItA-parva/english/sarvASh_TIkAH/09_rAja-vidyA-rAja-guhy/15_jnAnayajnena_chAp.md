@@ -35,9 +35,30 @@ title = "15 ज्ञानयज्ञेन चाप्यन्ये"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Worshipping through the knowledge-sacrifice others adore Me, either as identical or as separate, or they adore Me, the manifold, in different forms.
+
+Further: Worshipping etc. The realization of Him as the universal Self in the form, "All this is Vāsudeva", is knowledge; that itself is the sacrifice. Worshipping through that knowledge-sacrifice others adore Me. Of these, again, some adore Me as being identical, thinking themselves to be non-separate from Me; some adore Me as being separate, thinking, 'I am His servant'; but some adore Me, the manifold, the universal Self, in different forms, in the form of Brahmā, Rudra, etc.
 </details>
 
 <details><summary>Telang</summary>
 
 And others again, offering up the sacrifice of knowledge, worship me as one, as distinct, and as all-pervading in numerous forms.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Others, too, sacrificing by the Yajna of knowledge (i.e., seeing the Self in all), worship Me the All-Formed, as one, as distinct, as manifold.
+
+> *Note:* All-Formed: He who has assumed all the manifold forms in the universe.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Others also, sacrificing with the sacrifice of wisdom, worship Me as the One and the Manifold everywhere present.(15)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Others also sacrificing with the sacrifice of wisdom, worship Me as the One and the Manifold everywhere present. (15)
+
+**ज्ञानयज्ञेन = ज्ञानस्य यज्ञेन** of wisdom, with the sacrifice; **च** and; **अपि** also; **अन्ये** others; **यजंतः** sacrificing; **मां** me; **उपासते** worship; **एकत्वेन** by the oneness; **पृथक्त्वेन** by the manifoldness; **बहुधा** by the many; **विश्वतोमुखम् = विश्वतः मुखं यस्य तम्** on all sides, face, whose, him.
 </details>

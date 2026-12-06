@@ -95,7 +95,19 @@ Sri Krsna explains here how this is possible.
 
 <details><summary>Govindacharya</summary>
 
-‘The fourfold varṇafootnote{See notes, 1 & 2 p. 65.} (class or caste) was created by Me according to dispositions (guṇa), and occupations (karma). Though I am its Creator, know Me to be the Imperishable Non-creator.’
+‘The fourfold varṇa[^gov_v_4_13_1] (class or caste) was created by Me according to dispositions (guṇa), and occupations (karma). Though I am its Creator, know Me to be the Imperishable Non-creator.’
+
+[^gov_v_4_13_1]: See notes, 1 & 2 p. 65.
+
+The whole Universe, from the (four-faced) Brahmā down to the blade of grass, is divided by Me into the fourfold classification, in conformity with the dispositions, or qualities, viz, satva[^gov_4_13_1] etc., and in conformity with the occupations[^gov_4_13_2] (or communal division of labour), suited to the qualities that the several classes possess; for example: the practice of the śama quality, (or restraint of the desires etc., by the brāhmaṇa). 'Creation' (sṛishṭi) implies the other conditions of the Universe, viz; that of sustentation (for a period) and disappearance,—all which, I do.
+
+[^gov_4_13_1]: ‘Tamas śūdre, rajaḥ kshatre, brāhmaṇe satvam-uttamam.’ i. e., tamas-quality in the Śūdra-class, rajas-quality in the kshatriya-class, and satva-quality in the brāhmaṇa-class. (Tātparya-chandrika).
+
+[^gov_4_13_2]: As described in Gi XXIII-41. 'Brāhmaṇa kshatriya viṣām' etc.
+
+Though I am the Author of these several acts, creation etc., know Me yet to be No-author.
+
+How (Author and yet No-author)? It is explained:—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -242,4 +254,11 @@ Page 43 of 105
 
 [[P44]] Incidentally, Brahmanandagiri comments here: निर्विशेषब्रह्मवाद-जयदुंदुभि: अयं श्लोक:. He says here it  
 is told clearly that everything is मिथ्या.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The system of four divisions was created by Me (Bhagavaan Sri-Krishna) according to the Guna-s (Sathva, Rajas and Thamo GuNa-s) and Karma-s people do, as appropriate for these four divisions. Even though I am (Bhagavaan Sri-Krishna) their creator, know that I am (Bhagavaan Sri-Krishna) not the agent and I am Imperishable (Avyaya).
+
+(All Souls, beginning with the four-faced creator Brahma, to a small blade of grass, are classified as belonging to these four divisions based on their GuNa-s – Saththva, Rajas and Thamo GuNa-s. All the Universes are in-fact created, maintained and annihilated by the Supreme Lord Sriman-Narayana, who is Avyaya – the only imperishable Lord).
 </details>

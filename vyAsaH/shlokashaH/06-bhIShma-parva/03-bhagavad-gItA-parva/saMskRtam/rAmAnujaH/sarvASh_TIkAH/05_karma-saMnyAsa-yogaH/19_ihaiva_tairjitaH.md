@@ -96,6 +96,18 @@ Sri Krsna now teaches that mode of life by following which the maturity of knowl
 <details><summary>Govindacharya</summary>
 
 'By them, whose mind is fixed in (this) equality (or sameness), even here is migration (sarga) overcome. Verily is brahma (ātma) stainless and equal. Hence are they fixed in brahma.'
+
+Even here = Even during the progress(of the Karma-yoga practice). Sarga = taking up of continued physical existences, is overcome. That is, saṁsāra[^gov_5_19_1] (mundane life) is conquered by him, whose mind is imbued with the notion of equality of all ātmas, as above described.
+
+[^gov_5_19_1]: See note 1, p. 61.
+
+Brahma or the ātma-category is indeed equal (or equal-natured), when it is stainless, i-e., divested from the stain accruing from matter-consorted existence.
+
+When their mind is fixed in the ātma-equality, (it may then be considered that) they are fixed in ātma itself.
+
+Fixture in brahma (ātma) is indeed the victory over saṁsāra (worldliness).
+
+The sense is that those who could reflect on the equalness of all ātmas are, indeed, muktas (liberated beings).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -331,4 +343,11 @@ wisdom etc – this kind of differentiation is due to the attributive consciousn
 आत्मसु ज्ञानैकाकारतया साम्यम् एव अनुसन्दधाना मुक्ता एव इत्यर्थः – This is the gist. Such karmayogins are  
 
 equal to the liberated ones.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Those with their minds set on equality, can overcome the samsaara-banDhana-s here itself. They realized that the Brahman, Anthryaami, the Super-Soul, is the same in all bodies. Therefore, the learned ones abide in Brahman - the Supreme Lord Sri-Krishna.
+
+(Those who can see the oneness of all Souls, have conquered this mortal world, while still living on this Earth itself. They know the Self, as servant of Brahman, Bhagavaan Sri-Krishna, is the same in all beings, whether that Soul is in the body of a god, or a human or an animal or a plant. As long as the Self is not contaminated with the PrakRuthi – the material nature, such great people can abide in the pure Self, and living in constant thoughts of Bhagavaan Sri-Krishna is Mukthi – winning over samsaara).
 </details>

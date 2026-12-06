@@ -62,6 +62,16 @@ Sri Krsna now teaches about the manner of those in whom the Sattva has gradually
 <details><summary>Govindacharya</summary>
 
 'Upward rise those fixed in Satva; in the middle stay those of Rajas; downward go those fixed in the low impulses of Tamas-quality.'
+
+Thus in the manner explained, those who are established in Satva rise upward, i.e., gradually accomplish liberation from saṃsāra-bondage.
+
+Staying in the middle are those who from a greed for Svarga and such like fruits are of Rajas-disposition, who therefore engage in such activities as would fetch them reward; and then getting it and enjoying it, they are born again, and again engage in similar works. Hence, inasmuch as this quality is attended with recurrence of (material) births, it is full of misery.
+
+Those of Tamas are engaged in low occupations, and descend more and more into doing meaner acts. These go downward. i. e., retrograde into the lowest types of humanity, then back into animals, then worms, insects etc, then into plants, going even there into the condition of creepers and thickets; thence still more back into the condition of grass (the lowest type of plants), sticks, clod, stones etc.
+
+How the upward ascent takes place is now explained,—by those who, by adopting a strict course of food[^gov_14_18_1], and by the disinterested performance of meritorious works, gradually become more and more Satva-natured, and transcend the (combination of the) qualities.
+
+[^gov_14_18_1]: As detailed is Bh: Gī: XVII-7 and 8; VI-16-17, XVIII-52.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -342,4 +352,13 @@ karmas which are the means to such fruits and continue to be born in this world 
 अधो गच्छन्ति – Those of tamasa guna, engage in lowly activities and will be born in births lower  
 
 than that of humans – which means as animals or birds or insects and so on. Page 35 of 53
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Saathvik People may become gods, Rajasik humans & Thamasik animals etc.., )
+
+“Those who are well-established (steadfast) in Saththva-GuNa will move upwards. Those who are abiding in Rajo-GuNa will be staying in the middle. Those who are clinging to the tendencies of Thamo-GuNa will simply degrade downwards.
+
+People with Saaththvic nature go upwards, to the worlds of gods, like Indhra-Loka, Brahma-Loka etc.., and finally move towards Liberation from the Samsara-Saagara in a phased manner. Those with Rajo-Guna remain in the middle – they keep taking birth-after-birth repeatedly and engage in kaamya-karma-s – will keep on doing desire-motivated works, that makes them eligible for heavenly pleasures and again rebirths, as mentioned in Bhagavad-Gita 9-21. Those who are in Thamo-GuNa go downwards – degrade to the lowest level among humans – with NO human values, then as animals, as worms, as insects etc…, and then as trees, plants etc…,).
 </details>

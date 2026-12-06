@@ -93,6 +93,13 @@ title = "24 समदुःखसुखः स्वस्थः"
 <details><summary>Mahadeva Sastri</summary>
 
 He to whom pain and pleasure are alike, who dwells in the Self, to whom a clod of earth and stone and gold are alike, to whom the dear and the undear are alike, who is a man of wisdom, to whom censure and praise are same;
+
+The Self-knowing saṁnyāsin, like a neutral man who inclines to neither party,[^ms_14_24_1] treads firmly the path[^ms_14_24_2] by which he seeks to rise above the guṇas; he does not swerve from the state of discrimination. This is made clearer by what follows next: the guṇas transforming themselves into the body, senses and sense-objects, act and react upon each other. Thus thinking, he remains unshaken, i. e., he remains in his own true nature.—There is another reading which makes this part mean "thus thinking, he acts.*" Who dwells in the Self: who is calm.
+
+[^ms_14_24_1]: This is to illustrate how the Self-knower, in virtue of his knowledge of the immutability of the Self, ceases to regard himself as the doer of actions and does not engage in any action.—A.
+[^ms_14_24_2]: This path is Self-knowledge.—A.
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -110,4 +117,13 @@ He to whom pain and pleasure are alike, who dwells in the Self, to whom a clod o
 स्वात्मनो निन्दा स्तुतिश् च यस्य तुल्या सो ऽयं तुल्य-निन्दाऽऽत्म-संस्तुतिः निन्दाऽऽद्य-विषयत्वात् ।  
 एवं-विशेषण-विशिष्टा धीः यस्य स धीरो ब्रह्मात्म-निष्ठः, स गुणातीत उच्यत इत्य् अन्वयः ।  
 इतश् च गुणातीतत्वे हेत्वन्तरमाह—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+दीनि निवृत्तानि निवृत्तिं गतानि मोहादिनिरासाय न कांक्षति तन्निरसनेन मम कल्याणं भवतु इति नेच्छति सः गुणातीतः उच्यते इति चतुर्थेनान्वयः ।  
+किंच ततोपि परसंवेद्यलक्षणं अनुवदति । समदुःख इति । कथंभूतः यः । समदुःखसुखः दुःखं प्रतिकूलं च सुखं अनुकूलं दुःखसुखे समे प्रातिभासिकस्वरूपे मिथ्यात्वेन तुल्ये दुःखसुखे यस्य सः समदुःखसुखः । तत्र हेतुः-स्वस्थः स्वे स्वरूपे तिष्ठतीति स्वस्थः स्वरूपात् अप्रच्युतस्वभावः अत एव स्वरूपातिरिक्तं न किमपि सत्यमिति दर्शनात् । समलोष्टाश्मकांचनः लोष्टं पांसुपिंडः च अश्मा पाषाणः च कांचनं सुवर्णं लोष्टा-
+
+श्मकांचनानि समानि तुल्यानि लोष्टाश्मकांचनानि यस्य सः समलोष्टाश्मकांचनः । तथा तुल्यप्रियाप्रियः प्रियं प्रीतिविषयं च अप्रियं तद्विपरीतं प्रियाप्रिये तुल्ये आत्मत्वेन समे प्रियाप्रिये यस्य सः तुल्यप्रियाप्रियः । तत्र हेतुः धीरः धीमान् ज्ञानी । पुनः कथंभूतः यः । तुल्यनिंदात्मसंस्तुतिः आत्मनः संस्तुतिः आत्मसंस्तुतिः निंदा च आत्मसंस्तुतिश्च निंदात्मसंस्तुती तुल्ये निंदात्मसंस्तुती यस्य सः तुल्यनिंदात्मसंस्तुतिः आत्मानुसंधानात् निंदास्तुत्यादेः कुतोऽनुसंधानं स्यादित्यर्थः।  
+इदानीं कथं चैतान् त्रीन् गुणान् अतिवर्तते इत्यस्य उत्तरं एकेन श्लोकेनाह । मां चेति । यः यतिः अव्यभिचारेण न विद्यते व्यभिचारो भेदः यस्य सः अव्यभिचारः तेन भक्तियोगेन सप्रेमाखंडैकरसवाक्यार्थज्ञानेन मां ब्रह्मरूपं परमेश्वरं नारायणं सेवते भजते सः यतिः एतान् सत्त्वादीन् गुणान् अतीत्य
 </details>

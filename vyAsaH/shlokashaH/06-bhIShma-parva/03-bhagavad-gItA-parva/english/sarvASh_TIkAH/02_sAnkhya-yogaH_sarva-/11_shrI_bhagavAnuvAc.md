@@ -37,9 +37,38 @@ title = "11 श्री भगवानुवाच"
 The Blessed Lord said:
 
 You have been sorrowing for those who should not be grieved for, and (yet) you are talking learned words. The learned grieve neither for the dead nor for the living.
+
+Finding that this grief of Arjuna was due to lack of discrimination between the Self and the body, in order to show their distinction the Blessed Lord said: You have been sorrowing etc. "Seeing these kinsmen, O Krishna, gathered for battle" etc. (I. 28)—in these words you have been sorrowing for those relations who were not indeed objects of sorrow. And though I instructed you saying, "Whence has this weakness come on you at this crisis" etc. (II. 2), yet you are again merely talking learned words, words befitting the wise, such as, "How shall I in battle fight against Bhishma" etc. (II. 4), but (in reality) you are not a wise man, because the learned, the wise, grieve neither for the relations that are dead nor for the living ones, saying, 'How will they live having lost their relations?'
 </details>
 
 <details><summary>Telang</summary>
 
 The Deity said: You have grieved for those who deserve no grief, and you talk words of wisdom. Learned men grieve not for the living nor the dead.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+The Blessed Lord said: Thou hast been mourning for them who should not be mourned for. Yet thou speakest words of wisdom. The (truly) wise grieve neither for the living nor the dead.
+
+> *Note:* Words of wisdom: Vide I. 35-44.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+The Blessed Lord said:
+
+Thou grievest for those that should not be grieved for, yet speakest words of wisdom[^31].\* The wisegrieve neither for the living nor for the dead. (11)
+
+[^31]: "Words that sound wise, but miss the deeper senseof wisdom."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+**The Blessed Lord said:**
+
+Thou grievest for those that should not be grieved for, yet speakest words of wisdom[^10]. The wise grieve neither for the living nor for the dead.(11)
+
+[^10]: "Words that sound wise but miss the deeper sense of wisdom."
+
+**अशोच्यान्** unbewailable; **अन्वशोचः** hast bewailed; **त्वं**thon; **प्रज्ञावादान्** = **प्रज्ञायाः वादान्** of wisdom, words; **च**and; **भाषसे** speakest; **गतासून् = गताः असवः** **येषां तान्** gone, life-breaths, whose, those; **अगतासून्** not, gone, life-breaths, whose, those; **च** and; **न** not; **अनुशोचति** grieve; **पंडिताः** the wise.
 </details>

@@ -88,7 +88,13 @@ He who knows what they themselves are, i.e., know themselves as Atman, will not 
 
 <details><summary>Govindacharya</summary>
 
-‘As verily the contact-derived delights are wombs of grief, with beginnings and endings, no sage, Kaunteya !footnote{Cognomen of Arjuna (See note 1, p. 42).} delights in them.’
+‘As verily the contact-derived delights are wombs of grief, with beginnings and endings, no sage, Kaunteya ![^gov_v_5_22_1] delights in them.’
+
+[^gov_v_5_22_1]: Cognomen of Arjuna (See note 1, p. 42).
+
+That material (or sense-) joy is easily abondonable, is now shown :
+
+The contacts are the contacts of the senses with their objects. Joys are those born of such contacts. Wombs of grief, means that the sense-contacts are the source of pain and suffering. Moreover they are well-known to have beginnings and endings, or of a transient nature. He who knows their nature to be so, will not delight therein.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -212,4 +218,9 @@ also told in सांख्य कारिका -50 as बाह्य
 ा विषयोपरमात्पञ्च च नव तुष्टयो अभिमता: । They teach nine forms of  
 
 contentments out of which five are due to abstinence from sense objects by seeing the defects in them.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kauntheya! (Kunthi’s son, Arjuna) All the different kinds of pleasures from external contacts (between the senses and sense-objects) are only a source of unhappiness. All such pleasures have a beginning and therefore will have an end also, as it is the law-of-nature. All intelligent people (who can discriminate between the temporary and everlasting Bliss) will not rejoice in such pleasures from external contacts.
 </details>

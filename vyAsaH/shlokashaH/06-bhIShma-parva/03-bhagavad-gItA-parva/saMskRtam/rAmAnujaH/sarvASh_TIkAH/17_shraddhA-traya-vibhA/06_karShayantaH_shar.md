@@ -197,4 +197,27 @@ Now, Sri Krsna, resuming the subject, details the differences according to the G
 <details><summary>Govindacharya</summary>
 
 Those fools molest the group of elements imbedded in the body, and Me too planted therein. Know them to be of demon-nature.'
+
+Tapas=Austerities etc. This term implies Sacrifices (Yagās) and other works practised.
+
+Me too planted=Means Me, the soul; or the soul who is of My nature and who dwells in the body.
+
+Whoso men, then, perform anti-Śāstra Sacrifices etc., practise penances etc., at the loss of much energy,—wedded to pretence, selfness (ahaṅkāra), lust etc., and torturing the elements lodged in the body, and also the jīvātma (soul) lodged in the body—, conclude them to be really the demons (asuras).
+
+Asuras are those Non-divine beings who act contrary to My Commands. Owing to this disposition of setting My laws at defiance, they do not derive the smallest particle of happiness, but as already declared in: 'They fall into the evil Naraka' (Gī: XVI-16), they fling themselves into a congeries of evils.
+
+Resuming the subject of Śāstra-bid Yajñas etc., the subject that their natures differ according to the qualities which may influence them, is now enlarged upon. To begin with, it is said that the Satva and other qualities are (in their turn) the effect of food eaten. The three-fold nature of food therefore is first described, the Śruti itself procaiming to that effect as in passages such as:— ‘O Saumya! the mind verily is made up of food.’[^gov_17_6_1] ‘Food being pure, mind becomes pure, etc.’[^gov_17_6_2]
+
+[^gov_17_6_1]: Chh: Up°: VI-5-4. ‘Anna-mayam hi Soumya manaḥ etc.’
+
+[^gov_17_6_2]: Chh: Up°: VII-26-2: ‘Āhāra-śuddhau satva-śuddhiḥ etc.’
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“These ignorant people, torturing the Pancha-Bhuutha-s (the five elements – Earth, Water, Fire, Air and Ether) in their bodies and also Me (Self which is a part of the Supreme-Self, Bhagavaan Sri-Krishna and who is dwelling within all the Souls), are certainly to be known as demoniac in their faith.
+
+(many animals are sacrificed cruelly in Thaamasik rituals of demoniac faith)
+
+(such demoniac people will often resort to violence in the name of Thaamasik rituals – involving animal and human sacrifices, which are not in accordance with Vedhic Scriptures. Such sacrifices are only done by demoniac persons, who expect some results for their personal sense-gratification. Ultimately, they all have to end up in Naraka only, the hellish planets, as given in Bhagavad-Gita 16-16)
 </details>

@@ -35,9 +35,34 @@ title = "05 न हि"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Verily, no one ever remains inactive even for a moment; for all are forcibly made to act by the qualities born of Prakriti.
+
+Renunciation of actions means being only unattached to them, and not actually giving them up, for this is impossible. This is being stated: Verily, no one etc. No one whether wise or ignorant, ever, under any circumstances whatsoever, remains inactive, without doing work, even for a moment. The reason being, that all men are made to act, are engaged in action, forcibly, being compelled, by the qualities like attachment and aversion born of Prakriti, arising out of one's own nature.
 </details>
 
 <details><summary>Telang</summary>
 
 For nobody ever remains even for an instant without performing some action; since the qualities of nature constrain everybody, not having free-will (in the matter), to some action.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Verily none can ever rest for even an instant, without performing action; for all are made to act, helplessly indeed, by the Gunas, born of Prakriti.
+
+> *Note:* All are made to act: All men living under bondage.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Nor can anyone, even for an instant, remain really actionless; for helplessly is everyone driven to action by the qualities[^80]born of nature[^81]. (5)
+
+[^80]: "* Gunas."
+
+[^81]: "+ Prakriti."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Nor can anyone, even for an instant, remain really actionless; for helplessly is everyone driven to action by the qualities born of nature. (5)
+
+**नहि** not; **कश्चित्** anyone ; **क्षणम्** a moment; **अपि** even ; **जातु** in reality; **तिष्ठति** stands; **अकर्मकृत्** un-action-performing; **कार्यते** is made to do; **हि** indeed; **अवशः** helpless ; **कर्म** action ; **सर्वः** all ; **प्रकृतिजैः** (by) the nature-born ; **गुणैः** qualities.
 </details>

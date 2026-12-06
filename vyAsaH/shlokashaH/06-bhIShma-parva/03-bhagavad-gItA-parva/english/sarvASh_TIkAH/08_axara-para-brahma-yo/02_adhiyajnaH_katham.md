@@ -2,6 +2,11 @@
 title = "02 अधियज्ञः कथम्"
 +++
 
+<details><summary>आदिदेवानन्दः</summary>
+
+8.2 Who is Adhiyajña in this body, and how is he the Adhiyajña, O Kṛṣṇa? And how are You to be known at the time of death by the self-controlled?
+</details>
+
 <details><summary>गम्भीरानन्दः</summary>
 
 8.2 O Madhusudana, how, and who, is the entity existing in the sacrifice here in this body; And at the time of death, how are You to be known by people of concentrated minds;
@@ -46,9 +51,37 @@ they lose their vitality) how can the man of onepointedness and of steadfast min
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Who and how is the Adhiyajna in this body, O slayer of Madhu (Sri Krishna)? And how are You known at the time of death by the self-restrained?
+
+Further: Who and how etc. Who is the Adhiyajna the presiding deity—the director of action and bestower of its fruit—in the sacrifice that is going on in this body? Having asked separately about the nature (of the Adhiyajna), he now questions about the manner of his dwelling (in this body). How, residing in what manner, in this body does he preside over the sacrifice? The word 'sacrifice' implies all ritualistic actions. And at the time of death how, by what means, are You known by persons who have restrained their minds.
 </details>
 
 <details><summary>Telang</summary>
 
 And who is the Adhiyagña, and how in this body, O destroyer of Madhu? And how, too, are you to be known at the time of departure (from this world) by those who restrain their selfs?
+</details>
+
+<details><summary>Ganguli</summary>
+
+Who is here Adhiyajna, and how, in this body, O slayer of Madhu? And how at the time of departure art thou to be known by those that have restrained their self'?--
+
+"The Holy One said, 'Brahman is the Supreme and indestructible.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Who, and in what way, is Adhiyajna here in this body, O destroyer of Madhu? And how art Thou known at the time of death, by the self-controlled?
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+What is the knowledge of Sacrifice[^175] in this body, and how, O, Madhusûdana? And how, at the time of forthgoing art Thou known by the SELF-controlled ? (2)
+
+[^175]: "Adhiyajña."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+What is knowledge of Sacrifice in this body, and how, O Madhusûdana? And how at the time of forthgoing art Thou known by the SELF-controlled?(2)
+
+**अधियज्ञः** adhiyajña;**कथं** how; **कः** who; **अत्र** here; **देहे** in body; **अस्मिन्** this **मधुसूदन** O Madhusûdana; **प्रयाणकाले** in (at) the time of departure; **च** and; **कथं** how; **ज्ञेयः** to be known; **असि** art (thou); **नियतात्मभिः=नियतः आत्मा येषाम् तैः** controlled, self, wlose, by them.
 </details>

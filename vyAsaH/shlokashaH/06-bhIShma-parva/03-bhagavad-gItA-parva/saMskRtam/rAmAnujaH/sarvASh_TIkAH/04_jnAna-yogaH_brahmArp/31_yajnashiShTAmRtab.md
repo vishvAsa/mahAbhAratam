@@ -67,6 +67,32 @@ As Moksa, man's supreme end, has been mentioned, other objectives different from
 30½. 'The eaters of the nectar-like remnants of yajña-offered food repair to the eternal Brahm.'
 
 'To the non-sacrificer, this world is not; whence the other (world), O Kuru-best!?'
+
+Beginning from 'wealth-sacrifice' and up to 'Prāṇāyāma,' are the several varieties of Karma-Yoga, engaged in by men according to their tastes. All these are yajña-knowers, or those who engage in the Mahāyajñas[^gov_4_31_1] and other daily and incidental yajñas, referred to in:—
+
+[^gov_4_31_1]: Vide, note, 2, p: 96.
+
+And therefore they are those whose evils have become destroyed by means of the yajñas.
+
+Living on nectar-like remnants of Yajña-dedicated food, these practicers of Karma-Yoga reach the Eternal Brahm.
+
+To the man, who is without yajña (sacrifice),—i.e., who does not perform the Mahāyajñas[^gov_4_31_2] and other enjoined daily (nitya[^gov_4_31_3]) occassional (naimittika[^gov_4_31_4]) etc, sacrificial acts,—this world is not, i.e., no profit does he derive in the material regions, such as those which mankind aspire for, dharma[^gov_4_31_5], (Ṣāstra-enjoined duties etc., which promises rewards in this or other material worlds), artha[^gov_4_31_6] (riches and prosperity in general), and kāma[^gov_4_31_7] (desires or enjoyments). While such is the case, how is the man, without yajñas, to achieve that ambition of his,—the other than all these—called moksha[^gov_4_31_8] (final liberation, or spiritual state)?
+
+[^gov_4_31_2]: Vide, note, 2, p: 96.
+
+[^gov_4_31_3]: See note 2, p. 97.
+
+[^gov_4_31_4]: See note 2, p. 97.
+
+[^gov_4_31_5]: Dharma and Artha are Sādhanas (means); Kāma and Moksha are Sādhyas ends or goals).
+
+[^gov_4_31_6]: Vide, note, 2, p: 96.
+
+[^gov_4_31_7]: Vide, note, 2, p: 96.
+
+[^gov_4_31_8]: Vide, note, 2, p: 96.
+
+Moksha is the Noblest Ambition for man. As all the discourse (of Gītā) is about moksha, the term 'this world' (ayam loka) is used with reference to the other (three) ambitions of man (dharma etc.), and these (latter) are material.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -168,4 +194,9 @@ naimittika karmas only then, one would even be prompted to perform nitya, naimit
 addressed as ‘अयं लोक:’ and to indicate that that is opposed to attainment of Moksha, Bhashya is  
 स हि प्राकृत:. These are all associated with Prakruti and attainment of these would lead to  
 attaining something material only and so they are called as प्राकृत.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Kuru-saththama! (the best among the Kurus, Arjuna) Those Karma-Yogi-s, who do the Pancha-Mahaa-Yajna-s and eat the remnants of Yajna-s only (prasaadham which is like amrutham, the celestial nectar) as their daily food, will attain that eternal Para-Brahman (Bhagavaan Sri-Krishna). This world is not for them who do not perform their ordained karmas (Nithya and Naimiththika Karma-s - ordained duties like SanDhya-vandhana, Pancha-Yajnas and occasional duties like tharpaNam etc..,) and why talk about the benefits in the other worlds (i.e., they will not even be eligible for Swargam or Brahma-lokam etc.., so why talk about VaikunTam - certainly not eligible for Salvation).
 </details>

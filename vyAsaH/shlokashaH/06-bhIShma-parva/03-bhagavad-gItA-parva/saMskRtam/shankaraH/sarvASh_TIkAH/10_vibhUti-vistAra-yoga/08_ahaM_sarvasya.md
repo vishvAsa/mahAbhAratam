@@ -116,6 +116,13 @@ Besides,
 <details><summary>Mahadeva Sastri</summary>
 
 I am the source of all; from Me everything evolves; thus thinking the wise worship Me, endowed with contemplation.
+
+I, the Supreme Brahman, termed Vâsudeva, am the source of the whole world. From Me [^ms_10_8_1] alone evolves the whole universe in all its changes, including existence and disappearance, action, effect and enjoyment. Thus thinking, the wise who know the Supreme Reality [^ms_10_8_2] worship Me, ardently engaged in the contemplation of the Supreme Reality.
+
+[^ms_10_8_1]: Controlled and impelled by Me as the Inner Regulator, every thing moves on in accordance with the Law.—(A.)
+[^ms_10_8_2]: It is only those who see the emptiness of the worldly life that are fit for a life of devotion to the Lord. When men know the Lord as the Self of all, the Cause of all, the Omniscient Lord of all, they become devoted to Me. The knowledge of the Supreme Reality leads to love, regard and earnestness, and these lead to devotion to the Lord.—(A.)
+
+Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -148,4 +155,31 @@ I am the source of all; from Me everything evolves; thus thinking the wise worsh
 मन्निष्ठा भवन्तीत्यर्थः ।  
 त्वन्-निष्ठायाम् उपायः क इत्य् अपेक्षायां प्रत्यग्-अभिन्न-ब्रह्मणो ऽन्यत्र चित्त-प्रचार-विकलत्वं  
 मद्भजनपरमसाधनमित्यादिशति—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+८ ॥ मयि चित्तमिति । वृत्त्यात्मना परिणतं चित्तमित्यर्थो मदेकाकारचित्तवृत्तिरूपयोगवत्त इति यावत् । मद्भजननिमित्तेति । मम भजनं सेवा प्रीत्युत्पत्त्यनुकूलो व्यापारः मन्मूर्त्यालोकनार्चनवन्दनस्तुतिकीर्तिश्रवणादिलक्षणस्तस्य निमित्तानि चक्षुरादयो येषां त इत्यर्थः । मय्युपसंहृतसर्वकरणा इति । उपसंहारः समर्पणम् । नैतानि मदर्थानि नाहमेषामधिष्ठाता अपितु परमेश्वरभजनार्थानि स एवाधिष्ठातेति बुद्धिरिति ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+काशादेव, सर्वं स्थितिनिआशक्रियाफलोपभोगलक्षणं विक्रियारूपं जगत् प्रवर्तते मयाऽन्तर्यामिणा प्रेर्यमाणं यथास्वं मर्यादामनतिक्रम्य चेष्टते । इति इत्येवं मम सर्वात्मत्वं सर्वनिइमत्तोपादानत्वं सर्वेश्वरत्वं सर्वज्ञत्वं च मत्वा बुधा अवगतसंसाराऽसारत्वार्था जनाः, भावसमन्विताः भावो भावना परमार्थतत्त्वाऽभिनिवेशस्तेन समन्विताः संयुक्ताः, मां भजन्ते सेवन्ते । भगवद्विभूतियोगज्ञानमाहात्म्यात् प्रतिष्ठिता भगवन्निष्ठा सिद्ध्यतीति भावः ।  
+अवतरणम् — यथोक्तां भगवतो विभूतिं योगं च श्रुत्वा — अर्जुनौवाच । व्याख्या—निरस्ताशेषविशेषं निरुपाधिकं सोपाधिकञ्च सर्वात्मत्वादि भगवतो रूपं तद्धीफलं कैवल्यञ्च श्रुत्वा निरुपाधिकरूपस्य प्राकृतबुद्ध्यनवगाह्यत्वोक्तिपूर्वकं मन्दानुग्रहार्थं सर्वं बुद्धिग्राह्यं सोपाधिकं रूपं विस्तरेण श्रोतुमिच्छन् अर्जुनः सप्तभिः श्लोकैरूवाच — परं सर्वोत्कृष्टं धाम तेजोरूपं चैतन्यम् (तथा) परमं निरतिशयं पवित्रं पावनं (यत्) परं सर्वजगदुपादानं
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+अहमेव सर्वस्य जगतः प्रभवः मन्वादिविभूतिरूपेणोत्पत्तिहेतुः ; मत्त एव च बुद्धिर्ज्ञानमित्यादि सर्वं प्रवर्तते; इत्येवं मद्विभूतियोगौ मत्वा सम्यगवधार्य तत एव बुधा विवेकिनः भावसमन्विताः प्रेमविशेषसहिताः सन्तो मां भजन्ते ।  
+प्रेमभजनमेव दर्शयति—
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+अहमिति । अहं सच्चिदानंदविग्रहः सर्वस्य कार्यकारणस्य भूतजातस्य प्रभवः प्रभवति अस्मादिति प्रभवः निमित्तोपादानभूतः अस्मि । अत एव मत्तः सकाशात् सर्वं निखिलं दृष्टश्रुतं प्रवर्त्तते उत्पन्नं भवति । बुधाः सर्वत्र मत्प्राप्तिविदः इति एवं प्रकारेण मत्वा ज्ञात्वा भावसमन्विताः संतः भावेन अविद्यमानमपि विश्वं मत्सत्तया सत्यवत् भाति इति विश्वासेन समन्विताः युक्ताः भावसमन्विताः मां जगति सच्चिदानंदविग्रहं भजंते सर्वात्मत्वेन सेवंते ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+१५ ) इत्यादिना तस्यापि प्रसिद्धत्वात् ॥
 </details>

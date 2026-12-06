@@ -83,6 +83,10 @@ I am the wisdon of those who are wise.
 <details><summary>Govindacharya</summary>
 
 'Of punishers, I am the Punishment (or the Rod); of aspirants for success, I am Polity; and of secrets, I am Taciturnity; and of the wise, Wisdom.'
+
+I am the Punishment of those who punish infringement of law. Of those who seek to succeed (in debate or conflict) I am the means of success, viz: Polity.
+
+Of matters connected with secrecy, I am Silence; and also I am the Wisdom of the wise.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -215,4 +219,11 @@ Purana, संज्ञायते येन तदस्तदोषं शु
 (वि.पु. 6-5-87).  
 
 Page 71 of 77
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Among those who inflict punishment, I am the very principle of punishment. Among those who are after victory, I am the right means to victory. Of all the secrets, I am the practice of Silence and among those who are wise, I am the Wisdom.
+
+(The wise are those who seek liberation by knowing the reality of the three thathva-s – Thaththva-thrayam - Sentient, Non-sentient and the Supreme-Lord – Chith, Achith and IiSwara. That IiSwara – Master, is the Supreme Lord Sriman-NaaraayaNa, also known as Para-Brahma, Para-Vaasudheva and Antharyaami and His Pari-Puurna-Avathaara is Bhagavaan Sri-Krishna, who is glorified in Srimath-Bhaagavatham 1-3-28 as “.. Krishnasthu Bhagavaan svayam ..” that Lord Sriman-NarayaNa Himself is Sri-Krishna).
 </details>

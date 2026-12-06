@@ -587,3 +587,60 @@ title = "_index"
 गुरून् अपि गरीयसः । **क्रियते** शिष्य-शिक्षायै  
 गीता-भाष्य-**विवेचनम्** ॥ ३ ॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Nârâyana is beyond the Avyakta;  
+From the Avyakta the Mundane Egg is born;  
+Within the Mundane Egg, verily, are these worlds  
+And the Earth made up of the seven Dvîpas.
+
+[This is a paurânic verse speaking of the Antaryâmin, the Inner Guide and Regulator of all souls. It is quoted here by the commentator in order that he may begin his important work, after the orthodox fashion, with the contemplation of his favorite God (Ishta-Devatâ), namely, Nârâyana, and further with a view to shew that the Purâna (archaic history), the Itihâsa (ancient tradition) and the Gîtâ teach one and the same doctrine. Nârâyana is, in the popular conception, the Creator who was brooding over the waters just before the beginning of Creation. Cf. Manu I. 10. According to a subtler conception, Nârâyana is the Antaryâmin, the Divine Being in whom all embodied souls have their being. He is not a creature of the Avyakta, but far transcends it. It is the Avyakta, the Avyâkrita, Mâyâ, the undifferentiated matter, out of which, when in apparent union with Îsvara, is evolved the principle of Hiranyagarbha, here spoken of as Anda or the Mundane Egg, which is composed of the five simple rudimental elements of matter. An intermingling of the five rudimental elements of matter gives rise to the principle of the Virâj, of which are formed the Earth and all the other lokas or inhabited regions.—(Ânandagiri). The seven Dvîpas or insular continents are Jambû, Plaksha, Kusa, Krauñcha, Sâka, Sâlmala and Pushkara. For further particulars regarding these, see Wilson's Vishnupurâna Vol. I, p. 109 ff.]
+
+The Lord created the universe, and wishing to secure order therein He first created the Prajâpatis[^ms_intro_1] (Lords of creatures) such as Marîchi and caused them to adopt the Pravritti-Dharma, the Religion of Works. He then created others such as Sanaka and Sanandana[^ms_intro_2] and caused them to adopt the Nivritti-Dharma, the Religion of Renunciation, characterised by knowledge and indifference to worldly objects. It is the twofold Vedic Religion of Works and Renunciation that maintains order in the universe. This Religion which directly leads to liberation and worldly prosperity has long[^ms_intro_3] been practised by all castes and religious orders (varṇa-âsrama)—from the brâhmanas downwards,—who sought welfare.
+
+[^ms_intro_1]: They are ten in number. Cf. Manu I. 34, 35. Authorities differ as to their names and number. See Wilson's Vishṇupurâna, Vol. I, pp. 100—102.
+[^ms_intro_2]: They were 'without desire or passion, inspired with holy wisdom, estranged from the universe and undesirous of progeny.' See Vishṇupurâna, Part I, Ch. VII. The authorities differ as to their names and number; see Wilson's V. P., Vol. I, pp. 77—78. These, declining to create progeny, remained—as the name of the first, Sanatkumâra, implies—ever boys, Kumâras, that is, ever pure and innocent.
+[^ms_intro_3]: The words 'dîrgheṇa kâlena' (meaning a long time) in the Com. are also construed, as an alternative interpretation, with the next following sentence. Then it means 'a long time after,' i. e., when the Kṛita and the Tretâ Yugas had been over and the Dvâpara-Yuga was approaching its end.—(A)
+
+When, owing to the ascendancy of lust in its votaries, religion was overpowered by irreligion caused by the vanishing faculty of discrimination, and irreligion was advancing, it was then that the original Creator (Âdi-kartṛi), Vishṇu, known as Nârâyaṇa, wishing to maintain order in the universe, incarnated [^ms_intro_4] Himself as Kṛishṇa, begotten in Devakî by Vasudeva, for the preservation of the ‘earthly Brahman,’ [^ms_intro_5] of spiritual life (Brâhmaṇatva) on the earth. For it was by the preservation of spiritual life that the Vedic Religion could be preserved, since thereon depend all distinctions [^ms_intro_6] of caste and religious order. The Lord, always possessed as He is of (infinite) knowledge, supremacy, power, strength, might and vigour, controls the Mâyâ,—belonging to Him as Vishṇu,—the Mûlaprakṛiti, the First Cause, composed of three Guṇas [^ms_intro_7] or energies, and He appears to the world as though He is born and embodied and helping the world at large; whereas really He is unborn and indestructible, is the Lord of creatures, and is by nature Eternal, Pure, Intelligent and Free.
+
+[^ms_intro_4]: The words in the Com. corresponding to this are ‘aṁsena sambabhûva.’ As aṁsa means a part, it would mean that Kṛishṇa was a partial incarnation of God Vishṇu. But of the several forms of the incarnation of God, Kṛishṇa is on all hands recognised as a full incarnation of Vishṇu. Accordingly, Ânandagiri explains ‘aṁsena’ to mean ‘svechchhâ-nirmitena-mâyâmayena svarûpena,’ that is, ‘in an illusory form created by His own will.’
+[^ms_intro_5]: The Commentator here refers to the following passage :
+[^ms_intro_6]: Kshatriyas and others require the help of the brâhmaṇas, the spiritual class in the performance of sacred rites and in the study of Scriptures.—(A.)
+[^ms_intro_7]: For a full description of the Guṇas see xiv. 5 et seq.
+
+[The special stress laid here on Mâyâ as belonging to and being under the control of the Îsvara is chiefly intended to impress the idea that Mâyâ does not exist or act independently of Brahman, the Îsvara. He is quite independent of Mâyâ, unlike the individual souls who are subject to its influence. The followers of the historical school of the Sânkhya-darsana hold, on the other hand, that Matter and Spirit, Prakriti and Purusha, are two distinct principles, the former being as real as the latter and acting in unison with it.—(A.)]
+
+Without any interest of His own, but with the sole intention of helping His creatures, He taught to Arjuna, who was deeply plunged in the ocean of grief and delusion, the twofold Vedic Religion, evidently thinking that the Religion would widely spread when accepted and practised by men of high character.
+
+It is this Religion which was taught by the Lord that the omniscient and adorable Veda-Vyâsa (the arranger of the Vedas) embodied in the seven hundred verses called Gîtâs.
+
+This famous Gîtâ-Sâstra is an epitome of the essentials of the whole Vedic teaching; and its meaning is very difficult to understand. Though, to afford a clear view of its teaching, it has been explained word by word and sentence by sentence, and its import critically examined by several commentators, still I have found that to the laity it appears to teach diverse and quite contradictory doctrines. I propose, therefore, to write a brief commentary with a view to determine its precise meaning.
+
+The aim of this famous Gîtâ-Sâstra is, briefly, the Supreme Bliss, a complete cessation of saṃsâra or transmigratory life and of its cause. This accrues from that Religion (Dharma) which consists in a steady devotion to the knowledge of the Self, preceded by the renunciation of all works. So, with reference to this Religion, the doctrine of the Gîtâ, the Lord says in the Anu-Gîtâ[^ms_intro_8] as follows:
+
+[^ms_intro_8]: This forms part of the Asvamedhaparva and is contained in chapters 16-51 of that parva or section. It professes to be a sort of recapitulation of the teaching of the Bhagavad-Gîtâ. Sometime after the fratricidal war was over, Arjuna requested Krishṇa "to repeat the instruction which had been conveyed to him on the holy field of Kurukshetra, but which had gone out of his degenerate mind. Krishṇa thereupon protested that He was not equal to a verbatim recapitulation of the Bhagavad-gîtâ, but agreed, in lieu of that, to impart to Arjuna the same instruction in other words through the medium of a certain ancient story."—See Sacred Books of the East, Vol. VIII, pp. 197—198.
+
+"That religion, indeed, is quite sufficient for the realisation of the state of Brahman, the Absolute." (Asv. Parva xvi. 12.)
+
+In the same place it is also said:
+
+"He is without merit and without sin, without weal and woe,—he who is absorbed in the one seat, silent and thinking nothing."
+
+And He also says:
+
+"Knowledge is characterised by renunciation." (Ibid. xliii. 26.)
+
+Here also at the end Arjuna is thus exhorted:
+
+"Abandoning all dharmas, come to Me alone for shelter." (xviii. 66).
+
+Though the Religion of Works,—which, as a means of attaining worldly prosperity, is enjoined on the several castes and religious orders,—leads the devotee to the region of the Devas and the like, still, when practised in a spirit of complete devotion to the Lord and without regard to the (immediate) results, it conduces to the purity of the mind (sattva-suddhi). The man whose mind is pure is competent to tread the path of knowledge, and to him comes knowledge; and thus (indirectly) the Religion of Works forms also a means to the Supreme Bliss. Accordingly, with this very idea in mind, the Lord says:
+
+“He who does actions, placing them in Brahman,” …… “Yogins perform actions, without attachment, for the purification of the self.” (v. 10, 11).
+
+The Gîtâ Sâstra expounds this twofold Religion, whose aim is the Supreme Bliss. It expounds specially the nature of the Supreme Being and Reality known as Vâsudeva, the Parabrahman, who forms the subject of the discourse. Thus [^ms_intro_9] the Gîtâ-Sâstra treats of a specific subject with a specific object and bears a specific relation (to the subject and object). A knowledge of its teaching leads to the realisation of all human aspirations. Hence my attempt to explain it.
+
+[^ms_intro_9]: It is considered incumbent on a commentator to state, before commenting on a work, the subject and the object, as well as the class of persons for whom it is intended, and the relation in which it stands to the three severally. Here the subject is the Para-Brahman; the object is Salvation, Moksha. It is intended for those who seek deliverance from the turmoil of samsâra. It is related to the subject as an exposition thereof, and to the object as a means of attaining it.
+</details>

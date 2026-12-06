@@ -460,6 +460,12 @@ Nirmamah, he who has no idea of 'mine'; nirahankarah, who has no idea of egoism;
 <details><summary>Mahadeva Sastri</summary>
 
 He who hates no single being, who is friendly and compassionate to all, who is free from attachment and egoism, to whom pain and pleasure are equal, who is enduring, ever content and balanced in mind, self-controlled, and possessed of firm conviction, whose thought and reason are directed to Me, he who is (thus) devoted to Me is dear to Me.
+
+Here, it is by presupposing a distinction between Îsvara and Âtman, the Lord and the Self, that Yoga—which consists in concentrating thought on the Lord, on the Universal Form,—and the performance of works for the sake of the Lord have been taught. As it is hinted—in the words ‘If thou art unable to do this either’ (xii. 11)—that Karma-Yoga is associated with ignorance (ajñâna), we should understand that the Lord here means to say that Karma-yoga is not meant for the worshipper of the Akshara, for him who sees no distinction (between the Lord and the Self). Similarly, the Lord shows the impossibility of the worship of the Akshara to a Karma-yogin. To explain: Having—in the words ‘They reach Myself’ (xii. 3)—declared that the worshippers of the Akshara are independent as regards the attainment of liberation (kaivalya), the Lord (xii. 7) has shewn—in the words ‘for them I become the deliverer’ (xii. 7)—that the others are dependent on the Lord, on an external Being. If these were deemed as the very Self of the Lord, they would be the very Akshara themselves owing to their realisation of the identity; so that it would have been inappropriate to speak of them as persons to be delivered by the Lord. Moreover,[^ms_12_13_1] the Lord who is pre-eminently a well-wisher of Arjuna recommends to him only Karma-yoga (iv. 15) based on an idea of distinction and quite dissociated from right knowledge. Nor would any man like to be subordinate to another after knowing himself to be the Lord through proper sources of right knowledge; for, the two are mutually opposed states. Therefore[^†] it is with reference to the worshippers of the Akshara, to the saṁnyāsins who are devoted to right knowledge and have abandoned all desires, that He proceeds to teach those attributes—such as 'absence of hatred of any being'—which form the direct means to immortality:
+
+[^ms_12_13_1]: This is another reason why Karma-yoga cannot be combined with Akshara-Upāsana in one and the same person at one and the same time.—(A). [^†]: Because the attributes mentioned below cannot, all of them, be cultivated by the followers of Karma, who are ignorant of Self—(A).
+
+He hates nothing, not even that which causes him pain. He regards all beings as himself. He is friendly and compassionate. He is full of compassion for the distressed; i. e., he has offered security of life to all beings, he is a saṃnyâsin. He does not regard anything as 'mine' and is free from egoism, from the notion of 'I'. Pain and pleasure do not cause in him hatred and attachment. He remains unaffected when abused or beaten. He is always content; he thinks he has enough whether he obtains or not the means of bodily sustenance. He is also satisfied whether he comes by a good thing or not. He is a yogin, always steadfast in thought. He has a firm conviction regarding the essential nature of the Self. This saṃnyâsin has directed to Me exclusively his Manas—purposes and thoughts—as well as his Buddhi—the faculty of determining. Such a devotee is dear to Me. The same truth which was indicated in vii. 17—'I am very dear to the wise man and he is dear to Me'—is here described at length.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -544,4 +550,21 @@ He who hates no single being, who is friendly and compassionate to all, who is f
 उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम् ।  
 ऽ इत्य् उक्तत्वात् ॥ १३, १४ ॥  
 कुत्राप्य् उद्वेगादि-राहित्यम् अपि मन्निष्कलभक्तिनिष्ठलक्षणमाह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+द्विविधानि भूतानि— प्रतिकूलान्यप्रतिकूलानि च। अप्रतिकूलानि च द्विविधानि— तत्त्वबुभुत्सयोपसन्नानि तदन्यानि च। तत्र प्रतिकूलेष्वद्वेष्टा, अप्रतिकूलेषु तत्त्वबुभुत्सुषु मैत्रो मैत्रवान्। अर्थआदिभ्योऽञ्। हितोपदेष्टेत्यर्थः। अतत्त्वबुभुत्सुषु संसारदुःखमग्नेषु करुणः, करुणावान्। अद्वेष्टृत्वे हेतुः— निर्ममः प्रतिकुलजनबाध्यदेहादिषु ममकारशून्यः । तत्रापि हेतुः— निरहंकारः । ततो निर्ममः; अहंकारपूर्वकत्वान्ममकारस्येति भावः । तथापि सुखदुःखाभ्यां रागद्वेषयोरवश्यंभावात्कथमद्वेष्टृत्वम् ? तत्राह— समदुःखसुख इति । समाध्यवस्थायां सुखदुःखयोरप्रतीतेर्युत्थाने तत्प्रतीतेर्भासेऽपि स्वाप्निकसुखदुःखयोरिव जागरे तन्मिथ्यात्वनिश्चयेन हर्षविषादाभावात्समदुःखसुखत्वमिति प्राग्व्याख्यातम् । समदुःखसुखत्वमेव विवृणोति— क्षमीति । निन्दास्तुत्यादिषु निर्विकार इत्यर्थः ।  
+किं च,
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+इति मैत्रः । पुनः कथंभूतः । करुणः कृपायुक्तः । परदुःखासहिष्णुरित्यर्थः । पुनः कथंभूतः । निर्ममः ममताशून्यः । निर्ममत्वे हेतुः । निरहंकारः निर्गतः अहंकारो यस्य सः निरहंकारः अहंकारशून्यः । पुनः कथंभूतः । समदुःखसुखः दुःखं च सुखं च दुःखसुखे समे ब्रह्मरूपे दुःखसुखे यस्य सः समदुःखसुखः । पुनः कथंभूतः । क्षमी क्षमा विद्यते यस्य सः क्षमी क्षमावान् ।  
+यस्मादिति । किंच यथा जनः सर्वभावेन भजनीयात् नृपदेवात् रुद्धस्वभावतया उद्विजते भयं प्राप्नोति तथा यस्मात् यतेः लोकः प्राकृतोऽयं जनसमूहः नोद्विजते उद्वेगं न प्राप्नोति भयशंकया संक्षोभं न याति । तथा यः यतिर्लोकात् प्राकृतजनात् नोद्विजते भयशंकया
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+१३–१६ ॥ विवृणोतीति । पौनरुक्त्यनिरासाय
 </details>

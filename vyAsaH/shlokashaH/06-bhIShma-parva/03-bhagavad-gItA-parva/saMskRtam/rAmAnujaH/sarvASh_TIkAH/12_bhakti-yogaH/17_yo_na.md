@@ -104,6 +104,18 @@ he who is like this and devoted to Me is dear to Me.
 <details><summary>Govindacharya</summary>
 
 'Who exults not, hates not, grieves not, craves not, the renouncer of good and evil, that Bhakta is dear to Me.'
+
+The karma-yogi who exults not on obtaining things which cause joy to mankind;
+
+Hates not on the reverse of the above happening;
+
+Grieves not over events which cause grief to mankind such as the loss of wife, son, wealth etc;
+
+Craves not that such prosperity should accrue to him;
+
+The renouncer of both good and evil, inasmuch as both merit and sin are one like the other in causing bondage;
+
+Such a Bhakta is dear to Me.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -293,4 +305,13 @@ renounces both punya and paapa as punya is also equally responsible for bondage 
 प्रियः – one who is such a devotee is dear to ME.  
 
 one who is such a devotee is dear to ME.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+(Dhuurvaasa offended Ambariisha & Sri-Krishna’s Chakra protected him).
+
+”That devotee who neither rejoices nor hates, neither grieves (by such common sorrows, like - death of a relative or loss of wealth etc..,), nor desires (hankering for such common pleasures, like - spouse, children, wealth etc..,), and who renounces all good and bad and full of loving devotional service to Me, is very dear to Me (Bhagavaan Sri-Krishna).
+
+(If evil actions are like steel shackles, good actions are like gold shackles. Both good and bad Karma-s are keeping a person as a bonded slave to this Samsaara. If evil actions lead a person to hell for punishment, good actions lead to heaven for enjoyment and both will result in rebirth, and both are obstacles for attaining Salvation – Sri-VaikunTa-praapthi).
 </details>

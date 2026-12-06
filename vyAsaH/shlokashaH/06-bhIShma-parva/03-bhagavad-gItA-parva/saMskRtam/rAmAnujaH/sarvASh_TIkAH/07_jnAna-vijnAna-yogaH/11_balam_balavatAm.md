@@ -108,4 +108,13 @@ Thus I alone exist while all of them are only My modes.
 <details><summary>Govindacharya</summary>
 
 And, of the strong, I am the strength, divorced from lust and love. And desire, unconflicting with virtue (dharma), I am, O Chief of Bhāratas!'
+
+All these things of distinguishing qualities are sprung from Me alone. They are My belongings, and constitute My body. Hence they are ever in Me. Hence I am the Sole Existence, they standing to Me 'in the relation of My predicates.
+
+Things are now viewed in another way :—
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Arjuna! (Bharatharshabha, the great in the Bharatha-vamSa) I am (Bhagavaan Sri-Krishna) the strength of the strong, without any desires and attachments. In all living entities, I am (Bhagavaan Sri-Krishna) the desire that is not forbidden by Dharma (the right code of conduct, which is not against Dharma as given in the Vedhic Scriptures).
 </details>

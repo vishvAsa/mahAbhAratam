@@ -133,4 +133,57 @@ Such are the duties of the Brahmana arising from his inherent nature.
 <details><summary>Govindacharya</summary>
 
 'Restraint, governance, austerity, purity, forgiveness, and uprightness; knowledge, wisdom, faith;—these are duties native to Brāhmaṇas.'
+
+Śama = Restraint = The Discipline of the outer senses. Dama = Governance = The Discipline of the inner sense (=antaḥ-karaṇa = mind).
+
+Tapas = Austerity = The denial or forbearing to indulge one's own appetites, and imposing on self bodily restrictions dictated by Śāstras.
+
+Śaucham = Purity = The preparatory holiness required for discharging a Śāstra-ordained duty.
+
+Kshānti = Forgiveness = The preserving the composure of the mind against provocation offered by other parties.
+
+Ārjavam = Uprightness = The correct outward expression to others of what is thought of in the mind.
+
+Jñānam[^gov_18_42_1] = Knowledge of the higher and lower Truths or Verities of the Kosmos.
+
+[^gov_18_42_1]: Cp. Tait: Up: VI-10 22. Also vijñāna &c.' Muṇḍ: Up: III-2-6. 'Vedānta-
+
+Vijñānam[^gov_18_42_2] = Wisdom, or knowledge relating to the characteristics or attributes of these Verities.
+
+[^gov_18_42_2]: Cp. Tait: Up: VI-10 22. Also vijñāna &c.' Muṇḍ: Up: III-2-6. 'Vedānta-
+
+Āstikyam = Faith = Implicit belief and trust in all the averments of the Vedas;—such that it remains impregnable against any attempt to shake it. This firm conviction consists (in the main) in the belief that:
+
+1. Vāsudeva is Bhagavān, the Purushottama, and Para-brahma.
+
+2. He is Beyond all evil.
+
+3. He is possessed of the countless Illustrious Attributes, such as Omniscience, Omnipotence etc., which are innate and transcendent. 4. He is the Object of knowledge to be known by all the Vedāntas.[^gov_18_42_3]
+
+[^gov_18_42_3]: Cp: Kaṭh: Upṣ: “Sarve Vedā yat-padam āmananti”.
+
+5. He is the Sole Cause of the infinite Kosmos.
+
+6. He is the Sole Prop of the infinite Kosmos.
+
+7. He is the Sole Director of all Kosmic operations.
+
+8. All Veda-enjoined duties are but various Modes of His worship.
+
+9. And so worshipped, He confers on men, each according to the terms of his petition, their several wants such as Dharma, Artha, Kāma and Moksha.[^gov_18_42_4]
+
+[^gov_18_42_4]: Read: p: 9. for an explanation of these terms.
+
+That such is the sense has already been evidenced by such Texts as: ‘By all the Vedas, I am the Sole Object to be known’: (Gī: XV-15); ‘I am the Origin of all, from Me all moves’: (Gī: X-8); ‘In Me is all this woven’: (Gī: VII-7); ‘I am the Enjoyer of all Yajña and Tapas…….,knowing Me, Peace is attained’: (Gī: V-29); ‘There is nothing exists higher than Me, Dhanañjaya!: (Gī: VII-6½); ‘Whoso knows Me, the Birthless, the Beginningless, and the great Lord of the Kosmos’: (Gī: X-3); and further illustrated in such Texts as: ‘Whence impulses of all beings are derived, by Whom all this is permeated, Him does man, worshipping by his act, gain.’ (Gī XVIII-46).
+
+Such are the duties proper to a Brāhmaṇa.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The following are the duties of BraahmaNa-s, born of their inherent nature – strict control of the Senses (Sama, not to enjoy forbidden sense-gratification – not living a life worse than that of animals), control of the mind (dhama), Austerity (meditation - thapasya), purity (Saucham - purity in thri-karaNas - mind, speech and actions), forbearance (kshaanthi), uprightness (aarjavam), knowledge (jnaanam), special knowledge (about the Supreme-Lord, vijnaanam) and absolute faith – Aasthikyam.
+
+(The Great Aachaaryas revived the Vedhic Dharma-s given by Bhagavaan Sri-Krishna)
+
+(It is very difficult to come across a True BraahmaNa with the qualifications Bhagavaan Sri-Krishna has mentioned in this verse. Other Vedhic Scriptures mention of 6 other qualities that makes one a true BraahmaNa – aDhyayanam, aDhyaapakam, yajanam, yaajanam, dhaanam and prathigRuhiithvam. Aasthikyam is the most important virtue of a BraahmaNa, and that is to maintain Absolute Faith in the teachings of Vedha-s and Vedhic Scriptures that taught the following Eight principles: 1: The Supreme Lord Sriman-Narayana is Para-Brahma, Para-Vaasudheva, Sri-Krishna; 2: He is the embodiment of Infinite number of KalyaaNa-GuNa-s and that He alone is Shaad-GuNya-Pari-puurNa – Jnaana, Bala, AiSwarya, Viirya, Sakthi, Theja, etc…,; 3: He does not have even a trace of any Evil – dhosha; 4: Vedhas’ and Vedhaantha’s only purpose is to know That Supreme-Lord Sriman-Narayana and that He can be understood only through Vedha-s and Vedhaantha; 5: He alone is the sole cause and foundation of the countless number of Universes; 6: that He alone is the actuator – Pravarthaka of all; 7: All Vedhic actions are different forms of His worship and 8: He alone can confer all the 4 PurushaarThas – Dharma, ArTha, Kaama and Moksha, when devotees worship Him through the Vedhic-Karmas. All these 8 statements are very clearly explained in Bhagavad-Gita:15-15 – “वेदैश् च सर्वैर् अहम् एव वेद्यो - वेदान्त-कृद् वेद-विद् एव चाहम् ॥; 10-8 “अहं सर्वस्य प्रभवो - मत्तः सर्वं प्रवर्तते । “; 7-7 “ मत्तः परतरं नान्यत् किञ्चिद् अस्ति धनञ्जय । मयि सर्वम् इदं प्रोतं - सूत्रे मणि-गणा इव ॥“; 5-29 “ भोक्तारं यज्ञ-तपसां - सर्व-लोक-महेश्वरम् ।“; 18-46 “यतः प्रवृत्तिर् भूतानां - येन सर्वम् इदं ततम् । स्व-कर्मणा तम् अभ्यर्च्य - सिद्धिं विन्दति मानवः ॥“ and 10-3 “ यो माम् अजम् अनादिं च - वेत्ति लोक-महेश्वरम् .. ।“ etc.., ).
 </details>

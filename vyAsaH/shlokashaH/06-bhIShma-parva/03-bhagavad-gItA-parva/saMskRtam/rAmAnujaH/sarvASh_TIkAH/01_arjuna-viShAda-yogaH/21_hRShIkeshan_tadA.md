@@ -63,3 +63,12 @@ title = "21 हृषीकेशन् तदा"
 
 Address Hrishīkeṣafootnote{Kṛishṇa's name, see note 2, p. 13.} this-wise:—'O Lord of Earth! Achyutafootnote{Do. see note 3, p. 2.}! do Thou place my chariot between the two armies,
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O king DhRutharaashtra! Arjuna told Bhagavaan Sri-Krishna:
+
+(HRushiikeSa, one who knows what is in the hearts of all beings) “O Achyutha! Please position my chariot between the two armies of Paandava-s and Kaurava-s.
+
+(HRushiikeSa also means the Supreme Lord in whom All the Six Opulances are there in their entirety, pari-puurnam – Jnaana - Knowledge; Bala – Strength; Aiswarya – Lordship; Viirya – Virility; Sakthi – Potency and Thejas – Splendour. HRushiikesa also means the controller of all the senses – indhriyaas of all the jiiva-s, including the senses of all the 33 crores or 330 Millions of gods, like - Brahma, Rudhra, Indhra, Chandhra etc.., . Achyutha is one who never has any diminution of His power due to time, space and circumstances or any limitations as applicable to other gods, humans etc..,).
+</details>

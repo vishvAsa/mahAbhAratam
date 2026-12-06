@@ -34,10 +34,34 @@ title = "34 यथा प्रकाशयत्येकः"
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
-Those who thus perceive with the eye of knowledge the difference between the Kshetra and the Kshetrajna, as also (the means of) freedom from the cause of beings (Nature)—attain the Supreme.
+Even as the one sun illumines the whole world, even so, O descendant of Bharata, does the embodied soul illumine all bodies.
+
+By the example of the ether it has been shown that the Self is not contaminated, being unattached. Now by the example of the sun it is being shown that the Self, since it illumines all bodies, is not contaminated by the properties of the objects illumined. The rest is clear.
 </details>
 
 <details><summary>Telang</summary>
 
 As the sun singly lights up all this world, so the Kshetragña, O descendant of Bharata! lights up the whole Kshetra.
+</details>
+
+<details><summary>Ganguli</summary>
+
+As the single Sun lights up the entire world, so the Spirit, O Bharata, lights up the entire (sphere of) matters.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+As the one sun illumines all this world, so does He who abides in the Kshetra, O descendant of Bharata, illumine the whole Kshetra.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+As the one sun illumineth the whole earth, so the Lord of the Field illumineth the whole Field, O Bhârata.(34)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+As the one sun illumineth the whole earth, so the Lord of the Field illumineth the whole Field, O Bhârata.(33)
+
+** यथा** as; **प्रकाशयति** illuminates; **एकः** one; **कृत्स्नं** the whole; **लोकं** world; **इमं** this; **रविः** sun; **क्षेत्रं** the field; **क्षेत्री** the field-owner; **तथा** so; **कृत्स्नं** the whole; **प्रकाशयति** illuminates; **भारत** O Bhârata.
 </details>

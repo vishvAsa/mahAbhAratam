@@ -121,6 +121,8 @@ For whatever is rejected by Me, from whatever I withdraw Myself will have no sub
 <details><summary>Mahadeva Sastri</summary>
 
 And what is the seed of all beings, that also am I, O Arjuna. There is no being, whether moving or unmoving, that can exist without me.
+
+To conclude the present section, the Lord summarises His Glory (vibhùti) as follows:—There is no being without Me; for, anything into which I have not entered would be without Self (could not exist) and would be void (sùnya). Wherefore, everything is of My nature, (i.e., I am the essence of everything).
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -144,4 +146,19 @@ And what is the seed of all beings, that also am I, O Arjuna. There is no being,
 तत्र हेतुमाह—न तद् इति ।  
 मया परमेश्वरेण विना चराचरात्मकं भूत-जातं यत्स्याद् इति मन्यसे तत्सर्वं नास्तीति निश्चिन्वित्यर्थः ।  
 स्वविभूतीनां परिमितत्वशङ्कां शातयति—
+</details>
+
+<details><summary>धर्मदत्त-शर्मा (गूढार्थतत्त्वालोकः)</summary>
+
+उपायभूता इति । सोपाधिकध्याने उपाधिभूततत्तद्विभूतिविशिष्टस्य विषयत्वेन तत्र विशेषणीभूतविभूतिज्ञानस्य हेतुतया तद्विषयत्वेन तासामुपायत्वात् निरुपाधिकज्ञाने च ध्यानजनितधर्मविशेषादिनाऽन्तरायनिवारणनिर्विकल्पसमाधिसंपादनादिद्वारा विशिष्टद्वयानन्वयबाधाद्युपस्थापनभागलक्षणाशुद्धार्थतात्पर्यग्रहसंपादनाद्वारा वोपायत्वाच्चामिहितम् ।
+</details>
+
+<details><summary>वंशीधर-मिश्रः (वंशी)</summary>
+
+अवतरणम्-किञ्च-यच्चेति । व्याख्या-हे अर्जुन; यच्चापि सर्वभूतानां बीजं प्ररोहकारणं तदहमेवास्मि । ऽनिधानं बीजमव्ययम्ऽ (९।१८) इत्युक्तमपि प्रकरणोपसंहाराय
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+यच्चापीति । किं च सर्वभूतानां चराचराणां यत् बीजं प्ररोहकारणं अस्ति तत् प्ररोहकारणं अहं अस्मि । किं बहुनोक्तेन मद्विना किमपि नास्तीत्याह । हे अर्जुन! यत् चराचरभूतं स्यात् चेत्यपरं भवेत् तत् भूतं चराचरभूतं मया विना नास्ति ।
 </details>

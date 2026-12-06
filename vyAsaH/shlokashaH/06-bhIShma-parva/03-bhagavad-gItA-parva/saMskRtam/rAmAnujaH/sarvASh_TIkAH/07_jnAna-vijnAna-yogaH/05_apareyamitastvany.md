@@ -57,6 +57,12 @@ But know My higher Prakrti which is different from this, i.e., whose nature is d
 <details><summary>Govindacharya</summary>
 
 'But this (Nature) is inferior; know My other Nature, superior (than that),—the jīva (=soul),—by which, O Strong-armed! this Universe is sustained.'
+
+But this (i. e., matter-stuff) is My lower Nature. Know My other higher Nature which is different from that insentient Nature, the latter but contributing to the enjoyment of My other Nature, the sentient beings. This other higher Nature is the living Nature, forming a distinct class from that of the lower lifeless Nature. This higher Nature stands to the lower Nature in the relation of the enjoyer (to the enjoyed), and the higher Nature is further characterized by intelligence (absent in the lower Nature). (As the lower Nature [matter] is of Me) so also is the higher Nature [soul] of Me.
+
+By this higher Nature, all this inert or non-intelligent Nature,—the Universe,—is upheld.[^gov_7_5_1]
+
+[^gov_7_5_1]: Verses 4 and 5 thus represent the Achit and the Chit, or the Objective and the Subjective aspects of Īṣvara (God.) Vide, note 1, p: 37, and table at end of Lec: VII.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -179,4 +185,11 @@ These two are told as प्रकृतिs. Prakruti means cause or कार�
 but are under the control of Paramatman and HE uses them as the causes for creation. The whole world is made of only these two namely chit and achit and ofcourse Paramatman is supporting everything as inner controller.
 
 It is possible to perceive matter and also infer the presence of Jivatma but Paramatman cannot be perceived by these pramanas but known only from shastra. Krishna is telling clearly that all these are HIS meaning for HIS purpose and supported and controlled by HIM.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“The eight-fold Prakruthi is My lower nature. (material nature – Achethana is Bhagavaan Sri-Krishna’s inferior, non-sentient, lower nature). But, O mighty armed Arjuna, there is another, different from this Achethana nature, of a higher (exalted) nature of Mine and it is the life-principle (Jiiva-bhuutha - aggregate of all Souls), by which the lower nature is sustained.
+
+(As mentioned earlier, PrakRuthi is the Upaadhaana-Kaarana – the material cause of this universe and consists of: Pancha-Bhuuthas (5 gross elements) – Earth, water, Fire, Air and Ether; and Pancha-Thanmaathras (5 subtle elements) – smell, taste, sight, touch and sound; and Manas (mind), and 5 Karma-Indhriyas – mouth, hands, feet, excretory and genitals, and 5 Jnaana-Indhriyas – nose, tongue, eyes, ears and skin, and BuDhdhi (the Principle Mahath) and Ahankaara (evolute of Mahath, not I and MY).
 </details>

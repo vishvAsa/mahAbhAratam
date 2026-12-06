@@ -135,4 +135,19 @@ He explains the same resplendence expressed by the term 'Divyam':
 <details><summary>Govindacharya</summary>
 
 Wreathed in divine garlands, robed in divine garments, anointed in divine unguents, all-wonderful, brilliant, infinite and all-faced.
+
+Devam = The brilliant, shining, resplendent.
+
+Anantam = The infinite, or that which is the receptacle of all the Universes, of the past, the present, and the future. Hence that which is not measurable by space, time etc.
+
+Viṣvato-mukham = All-faced, of face turned to all sides of the Kosmos.
+
+And that which has its appropriate Divine garments, unguents, garlands, ornaments and weapons.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That Supreme Cosmic Person was wearing celestial flower-garlands and Divine yellow-silk-clothes (Piithaambaram). He was anointed with very highly fragrant Divine Sandal-Paste. His form was full of all kinds of wonders, with no limits of time and space for His Opulences and with many faces in all the different directions.
+
+(The Flower-garlands and the Piithaambaram are Divine – nowhere seen before, even by the gods, as these are all from Sri-VaikunTam. Anantham – No end at all for that Cosmic-Form, extending beyond the limits of Space and Time – with absolutely no Space-Time-Constraints. Facing all directions – Arjuna could see that Cosmic-Form of Bhagavaan Sri-Krishna in any every direction he turned to, 360 degrees, with no end).
 </details>

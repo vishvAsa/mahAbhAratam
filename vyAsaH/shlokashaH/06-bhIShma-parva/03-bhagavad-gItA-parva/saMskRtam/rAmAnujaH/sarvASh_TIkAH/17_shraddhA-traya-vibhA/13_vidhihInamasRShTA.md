@@ -67,6 +67,14 @@ Now, to explain the threefold division of austerities according to their source 
 <details><summary>Govindacharya</summary>
 
 'That Yajña, they say, is Tāmasa, which is void of authority, which is devoid of earned food, devoid of Mantra and money-gifts; and devoid of faith.'
+
+Vidhi-hīna=Void of authority, or the sanction of the Brāhmaṇas, who are wise both in precept and practice; devoid of their verbal sanction such as: 'Do this Sacrifice.'
+
+Asṛishṭānnam=Food not lawfully earned. Food means things=(dravya), required for performing a Sacrifice. Means unprescribed food (by Law), or food prohibited (by Law)[^gov_17_13_1]=achodita-dravya.
+
+[^gov_17_13_1]: Tātparya-chandrikā tells us that sṛishṭa means 'earned by rightful means for the sake of yajña, and not obtained from Śūdras. The prohibition of the Law is not to acquire things for yajña in this manner.
+
+And (Sacrifices (Yajña) so performed, and unaccompanied by Mantras (=recitations of Holy Formulæs), by money-gifts, and done without faith, is declared to be of Tamas-character.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -212,4 +220,11 @@ have earned thru righteous means. What is other than that is असृष्ट�
 यज्ञार्थं धनं शूद्राद्विप्रो भिक्षेत धर्मवित् । यजमानो हि भिक्षित्वा प्रेत्य चण्डालतां व्रजेत् (मनु. 11-24).  
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+Those Sacrifices (Yajnaas / Puuja-s) which are not conforming to Vedhic-authority, and with offerings not sanctioned by the Scriptures, performed without chanting the appropriate Manthra-s and done without proper gifts (proper dhakshiNa to the Priests who performed that Puuja), and done without any faith in those yajna-s / puuja-s, are Thaamasik in nature.
+
+(asRushta-annam – some puujas, where some materials are used which are not permitted or even prohibited by Scriptures – Our Great Puurva-Aachaaryas gave some examples – not doing Anna-dhaanam after Bhagavaan’s KalyaaNa-Utsavam, specifically Sri Srinivasa-KalyaNam; distributing some food items that are NOT offered to the Supreme Lord Sriman-Narayana after the puuja-s; distributing non-vegetarian items and food items with onions and garlic that cannot be offered to Bhagvaan Sri-Krishna after religious events etc., are considered Thaamasik in nature).
 </details>

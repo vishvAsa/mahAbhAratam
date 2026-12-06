@@ -111,6 +111,20 @@ Sri Krsna says: 'One who endeavours to subdue the senses, depending on one's own
 <details><summary>Govindacharya</summary>
 
 'Restraining them all, and (mind)-collected, let him remain absorbed in Me. His wisdom (or will) is confirmed indeed whose senses are under control.'
+
+Whoso wishes to succeed in overcoming (the difficulty presented by the mutual dependence of sense-conquest and ātmā-cognition, explained in the previous verse), he ought to rein in the senses,—which on account of their cravings for pleasures, it is so difficult to govern—and make Me the Holy Subject for his mind's occupation; and thus, established in undisturbed serenity (yuktaḥ), let him be.
+
+When the mind is so drilled as to have Me for it to muse over, all impurities are burnt up; the mind is purified and clear, and freed from all longings. Then the mind has control over the senses. The mind, with senses (thus) under control, is then capable of achieving ātmā-perception. It is declared (in Vishṇu Purāṇa):—
+
+"In the same manner that blazing fire, fanned by the (blowing) wind, burns up dry wood, so does Vishṇu, enthroned in the hearts of Yogīs, (burn up) all sin"[^gov_2_61_1].
+
+[^gov_2_61_1]: Vishṇu Purāṇa vi-7-74, 'Yathā agniruddhata-śikhaḥ &c.'
+
+And then it is that: 'His wisdom (or will) is confirmed[^gov_2_61_2] indeed, whose senses are under control' (Bh: Gītā: ii-61).
+
+[^gov_2_61_2]: This means that ātmā-consciousness becomes an actual fact to the neophyte &c, or in other words, ātmā is demonstrated to him, and is no more a hypothetical basis for belief.
+
+But with his mind not entered into Me, whoso attempts to win the senses over, by might of self-effort, is destined to fail, for;—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -290,4 +304,11 @@ Page 17 of 33
 इति  
 - By this the साध्यसाधनभाव which was told  
 as आत्मदर्शनम् इन्द्रियजयाधीनम् also becomes reasonable.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Having complete control over the senses, let a person remain in deep meditation, realizing Me (Bhagavaan Sri-Krishna’s Dhivya-Mangala-ruupam, with all the Kalyaana-GuNa-s) as the Supreme Lord of Chith and Achith (Chethana and Achethana – Souls and PrakRuthi). Only that person’s knowledge is perfectly set, whose senses are completely under control.
+
+(Thaththva-thraya deals with Chith, Achith and iiswara. iiswara is the Lord of both Chethana-s and Achethana PrakRuthi. Both Chethana-s and Achethana are eternally subservient – Sesha, to the iiswara, the Seshi – the Master. After liberation, the Chethana-s are called Muktha-s, and are still subservient to the Supreme Lord – Sriman-Narayana, iiswara, in Sri-VaikunTam also. After Liberation, all Muktha-s are similar to the Nithya-s, who are the eternally liberated Souls – Anatha, Garuda, Vishvaksena etc..,, who never took birth to go through Karma-phalam).
 </details>

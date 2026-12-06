@@ -126,6 +126,8 @@ Moreover, na bhavita, nor will there be in future; anyah, anyone else, a second 
 <details><summary>Mahadeva Sastri</summary>
 
 Nor is there any among men who does dearer service to Me than he; nor shall there be another on earth dearer to Me than he.
+
+Nor, &c.: There is none in the present generation. He: the man who hands down the sāstra. Shall be: in future time. On earth: in this world.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -152,4 +154,15 @@ Nor is there any among men who does dearer service to Me than he; nor shall ther
 तस्मान् महानुभावान् मम परमेश्वरस्य कश्चिद् अप्य् अन्यः प्रिय-कृत्तमो  
 न चास्ति लोके ऽस्मिन् भुवि तस्माद् अन्यः प्रियतरो न च भविता न भविष्यतीत्यर्थः ।  
 पाठयितुः फलमाह—
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+तस्मान्मद्भक्तेषु शास्त्रोपदेष्टुः सकाशादन्यो मनुष्येषु मध्ये कश्चिदपि मे प्रियकृत्तमः अतिशयेन प्रीतिकर्ता नासीत्नास्ति न च भविष्यति। तथा तस्मादन्यो मे मम प्रियतरश्च भुवि नासीन्नास्ति न भविष्यति। मनुष्याधिकारत्वाच्छास्त्रस्य भुवि मनुष्येष्वित्युक्तम्। दिवि देवेषु च नास्त्येव तत्प्रसक्तिरित्यर्थः । एवं च कालत्रयवर्तिनिखिलभक्तजनातिशायिप्रियाय तस्मै भक्तमात्रसाधारणं मत्प्राप्तिरूपं मोक्षं दिशन्नहं तदीयनिरतिशयत्वानुगुणं फलं दानुमपश्यन्नवमर्थ एव तस्य भवामीति भगवतोऽभिप्रायः ।  
+एवं संप्रदायकर्तुरध्यापकस्य फलमुक्त्वाध्येतुः फलमाह—
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+न चेति । न च तस्माच्छास्त्रसम्प्रदायकृतो मनुष्येषु मध्ये कश्चिन्मे प्रियकृत्तमोऽतिशयेन प्रियकृदन्यो नास्तीति प्रकृतेन सम्बन्धः । न च भविता तस्मादन्यः प्रियतरो भुवि भूमौ ।
 </details>

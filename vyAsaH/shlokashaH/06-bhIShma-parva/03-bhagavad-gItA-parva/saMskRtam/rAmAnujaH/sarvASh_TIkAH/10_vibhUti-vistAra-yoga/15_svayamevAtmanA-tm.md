@@ -106,6 +106,16 @@ O Ruler of the universe, O Master of the universe!
 <details><summary>Govindacharya</summary>
 
 'O Purushottama! Source of beings! Lord of beings! God of gods! King of the Universe! by Thyself (alone) knowest Thou Thee Thyself.'
+
+O, Purushottama! Thy nature, Thou knowest Thyself by Thy own knowledge.
+
+Bhūta-bhāvana!=The Progenitor of all beings.
+
+Bhūt-eṣa!=The Governor of all creatures.
+
+Deva-deva!=God of even gods, i. e., that even as the devatas or celestial beings excel the lower creatures, man animals, birds, reptiles etc., by their innumerable auspicious qualities of beauty, habits etc., even so, much more, dost Thou excel the devatas.
+
+Jagat-pate!=The Lord or Master of the Universe.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -379,4 +389,9 @@ are mentioned. सरीसृप means serpent, insects etc. Just as the differ
 Gods (who are 100 times superior to humans) exists, the same is true between Gods and Bhagavan is the bhaava.
 
 Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O Purushoththama! (the Supreme-Person) O Creator of all beings! O Lord of all beings! (gods, humans, animals including birds and reptiles and plants and trees ) O Supreme God of all gods! O Ruler of all Universes! You alone know Yourself by Yourself, through Your own Divine Knowledge.
 </details>

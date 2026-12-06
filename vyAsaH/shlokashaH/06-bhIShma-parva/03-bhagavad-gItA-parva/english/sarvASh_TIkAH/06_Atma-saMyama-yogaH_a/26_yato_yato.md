@@ -35,9 +35,33 @@ title = "26 यतो यतो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 Wheresoever the restless and unsteady mind wanders, from that very object it should be restrained and brought under the control of the Self alone.
+
+Even after that has been done, if the mind should waver through the influence of Rajas (activity), then it should be again brought under control through self-withdrawal. So it is being stated: Wheresoever etc. After whatever object the unsteady mind, which by nature is restless goes out, although controlled, from that very object it should be withdrawn and steadied in the Self alone.
 </details>
 
 <details><summary>Telang</summary>
 
 Wherever the active and unsteady mind breaks forth, there one should ever restrain it, and fix it steadily on the self alone.
+</details>
+
+<details><summary>Ganguli</summary>
+
+Wheresoever the mind, which is (by nature) restless and unsteady, may run, restraining it from those, one should direct it to self alone.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+Through whatever reason the restless, unsteady mind wanders away, let him curbing it from that, bring it under the subjugation of the Self alone.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+As often as the wavering and unsteady mind[^139]goeth forth, so often reining it in, let him bring it under the control of the SELF.(26)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+As often as the wavering and unsteady mind goeth forth, so often reining it in, let him bring it under the control of the SELF.(26)
+
+**यतः** whence; **यतः** whence; **निष्चरति** runs out; **मनः** mind; **चंचलम्** unstable; **अस्थिरम्** unsteady; **ततः** thence; **नियम्य** having restrained ; **एतत्** this; **आत्मनि** in the self; **एव** even; **वशं** (in) to control; **नयेत्** let (him) lead.
 </details>

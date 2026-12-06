@@ -52,7 +52,11 @@ They endeavour to prevent the mind from getting attached to the functions of the
 
 <details><summary>Govindacharya</summary>
 
-'Others sacrifice all sense-activities and prāṇafootnote{The life-force which performs all organic functions in the body, digestion, respiration, circulation etc.,}-activities in the wisdom-fanned ātma-saṁyama-yoga-fire?'
+'Others sacrifice all sense-activities and prāṇa[^gov_v_4_27_1]-activities in the wisdom-fanned ātma-saṁyama-yoga-fire?'
+
+[^gov_v_4_27_1]: The life-force which performs all organic functions in the body, digestion, respiration, circulation etc.,
+
+Others offer up (or burn up) all the functions of the senses, and all the functions of prāṇa,—the vital energy (in the body),—in the fire of mind-restraint. (ātma=mind). That is, they direct their efforts towards disciplining the mind to retire from its love for sense-and-life-activities.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -141,4 +145,9 @@ understood they said – दयध्वम् – be compassionate or have merc
 all these three are important. Even now the thunder that we hear from the clouds is the Even now the thunder that we hear from the clouds is the heavenly voice instructing all to have sense control, mercy and to donate heavenly voice instructing all to have sense control, mercy and to donate. If these are missing, it Page 75 of 105 [[P76]] does not rain they say. So sense control is very important. These three mean one has to win
 
 over काम, क्रोध and लोभ.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Some Karma-Yogi-s offer all the functions of the senses and the activities of the PraaNa breath, as aahuthi (oblations) into the yogic fire of mind-control as ignited by the Knowledge of the Self (will not allow the mind to be carried away by the senses).
 </details>

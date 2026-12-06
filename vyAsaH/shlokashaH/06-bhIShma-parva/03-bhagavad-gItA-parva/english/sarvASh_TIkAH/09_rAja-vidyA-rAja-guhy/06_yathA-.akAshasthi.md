@@ -35,9 +35,32 @@ title = "06 यथाऽऽकाशस्थितो नित्यम्"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 As the vast wind blowing everywhere ever abides in space, know, even so do all beings abide in Me.
+
+The relation of supporter and the thing supported even between two objects not in contact with each other is being stated through an example. As etc. Just as the wind, though vast and blowing everywhere, ever abides in space, for without space it is not possible for an object to exist, and yet it is not connected with space, as space has no parts and is therefore incapable of any contact (union) with any object, know, even so do all beings abide in Me.
 </details>
 
 <details><summary>Telang</summary>
 
 As the great and ubiquitous atmosphere always remains in space, know that similarly all entities live in me.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+As the mighty wind, moving always everywhere, rests ever in the Akâsha, know thou, that even so do all beings rest in Me.
+
+> *Note:* Rests ever in the Akâsha—without being attached to it.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+As the mighty air every where moving is rooted in the Ether,\*[^197] so all beings rest rooted in Me—thus know thou.(6)
+
+[^197]: "* Akâsha,"
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+As the mighty air everywhere moving is rooted in the Âkâsha, so all beings rest rooted in Me—thus know thou. (6)
+
+**यथा** as; **आकाशस्थितः = आकाशे स्थितः** in the ether, placed; **नित्यं** ever; **वायुः** the air; **सर्वत्रगः = सर्वत्र गच्छति इति** every where, goes, thus; **महान्** great; **तथा** so; **सर्वाणि** all; **भूतानि** beings; **मत्स्थानि** existing in me; **इति** thus; **उपधारय** know.
 </details>

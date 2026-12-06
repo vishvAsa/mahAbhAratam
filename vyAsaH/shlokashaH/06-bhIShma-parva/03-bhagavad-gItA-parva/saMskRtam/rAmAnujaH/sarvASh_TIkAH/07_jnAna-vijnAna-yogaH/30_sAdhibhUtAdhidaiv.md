@@ -114,7 +114,29 @@ By this, even the Jnanin knows Me as being connected with the sacrifice on accou
 
 <details><summary>Govindacharya</summary>
 
-‘Those, the others, (have to) know Me as Adhibhūtafootnote{For Mahā-yajñas, read note 2, p: 96,}, as Adhidaiva, and as Adhiyajña; and all of them (have to) know Me, at time of death, mind-collected.’
+‘Those, the others, (have to) know Me as Adhibhūta[^gov_v_7_30_1], as Adhidaiva, and as Adhiyajña; and all of them (have to) know Me, at time of death, mind-collected.’
+
+[^gov_v_7_30_1]: For Mahā-yajñas, read note 2, p: 96,
+
+The plural pronoun ‘ye’=those, the others, is repeated in this verse, in order to show that the pronoun does not relate to the ‘votaries already referred to (in verse 29).
+
+Though a relative pronoun has invariably the force of referring back to a previously noted subject, yet the pronoun in this verse, viz., ‘ye’ (those) has an independent sense, inasmuch as it is indicative of another class of votaries viz., those who seek fortune, the aiśvary-ārthī, to whom the knowledge of Me as identified with Adhibūta, and as identified with Adhidaiva are requisites. To him therefore, the preceding verse has no allusion.
+
+The knowledge of Me as identified with Adhi-yajña, is a knowledge which all the three classes of God-worshippers have to acquire, in common; for it is evident that the obligation to perform the Mahā-yajñās[^gov_7_30_1] etc., in the shape of daily and casual duties, devolves equally on all of them.
+
+[^gov_7_30_1]: For Mahā-yajñas, read note 2, p: 96,
+
+All of them have also, in common, to know Me (i. e., remember Me) at the time of departure or death, the character of that memory of Me being in accordance with the ideal which each class of the votaries (mentioned) has prescribed to itself as its goal.
+
+That the class who ‘strive for deliverance from dotage and death’ (verse 29 ante) comes in for the above-said memory-requisite at time of death, is indicated by the conjunctive particle ‘cha’ meaning ‘and’ (all of them).
+
+The conclusion from the tenor of the verses above (viz., 29 and 30) is that it is a requisite for the jñāni (the God-sage also,—compatible with the ideal of his own Goal—to know Me as indentified with Adhi-yajña, and have My memory at the time of death.[^gov_7_30_2]
+
+[^gov_7_30_2]: The terms Adhibhūta, Adhidaiva, Adhiyajña, Tad-Brahma, Adhyātma, and all-Karma form the subject-matter of Lecture VIII, following.
+
+OM TAT SAT.
+
+Thus closes The Seventh Discourse, Named Paramahaṁsa-Vijñāna-Yoga, Or Supreme Saintly Wisdom, With Śrī Rāmānuja's Commentary thereon, Between ŚRĪ KRISHṆA and Arjuna, In the Science of Yoga, In the Divine Wisdom of the Upanishads, Or the Chants of Śrī Bhagavān, The Bhagavad-Gītā.
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -401,4 +423,20 @@ made clear in this part of the Bhashya.
 सप्तमोऽध्यायः  
 
 Page 81 of 81
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Also, those devotees who know Me (Bhagavaan Sri-Krishna) along with Adhi-bhuutha (higher material entities), Adhi-dhaiva (higher than gods like Indhra, Prajaapathi etc..) and ADhi-Yajna (the Supreme Lord Sri-Krishna, who is propitiated by all the Yajna-s), should think of Me at the time of death, with their minds focused in meditation.
+
+(Devotees seeking AiSvarya – lordship, should know ADhi-bhuutha and ADhi-dhaiva, and those seeking Kaivalya - Self-Realization and the Jnaani, seeking the Lord Himself – Sri-VaikunTa Praapthi, should know ADhi-yajna and anthima-smRuthi – the final remembrance of Bhagavaan Sri-Krishna, at the last moment. Chandhogya-Upanishat 7-26-2 says that when the memory is well established, release from the knots of the heart happens - “… स्मृति-लम्भे सर्व-ग्रन्थीनां विप्रमोक्षस् तस्मै मृदित-कषायाय तमसस् पारं दर्शयति …“ and Mundaka-Upanishat 2-2-8 says that the chains of the heart are broken when all karmas perish - “भिद्यते हृदय-ग्रन्थिश् छिद्यन्ते सर्व-संशयाः । क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे ॥“).
+
+इति श्रीमद्-भगवद्-गीतासूपनिषत्सु, ब्रह्म-विद्यायां योग-शास्त्रे श्री-कृष्णार्जुन-संवादे ज्ञान-विज्ञान-योगो नाम सप्तमो ऽध्यायः ॥७॥
+
+ithi Sriimath Bhagavadh-Giithaasu Upanishathsu Brahma vidhyaayaam Yoga Saasthre  
+Sri Krishna-Arjuna samvaadhe Jnaana-Vijnaana yogo naama sapthama:-aDhyaaya: 7.
+
+Thus ends the Seventh Chapter named Jnaana-Vijnaana Yoga, in the Upanishath Bhagavath-Gita, which is a Brahma-Vidhya and also a science of Yoga, as a dialogue between Bhagavaan Sri-Krishna and Arjuna.
+
+***
 </details>

@@ -35,9 +35,30 @@ title = "58 यदा संहरते"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 And when he completely withdraws his senses from the sense-objects, even as a tortoise its limbs, (then) his wisdom is steady.
+
+Further, And when etc. When this Yogi withdraws, controls, his senses from sense-objects like sound, (then his wisdom is steady). In this matter of withdrawal (of the senses) without effort, an example is being given: Even as a tortoise withdraws (within itself) its limbs—hands, feet, etc., with ease.
 </details>
 
 <details><summary>Telang</summary>
 
 A man's mind is steady, when he withdraws his senses from (all) objects of sense, as the tortoise (withdraws) its limbs from all sides.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+When also, like the tortoise its limbs, he can completely withdraw the senses from their objects, then his wisdom becomes steady.
+
+> *Note:* Withdraw the senses: bring the mind back upon the Self from all sense-objects. This is known as Pratyâhâra in Yoga.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+When, again, as a tortoise draws in on all sidesits limbs, he withdraws his senses from the objects of sense, then is his understanding[^59]wellpoised.(58)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+When, again, as a tortoise draws in on all sides its limbs, he withdraws his senses from the objects of sense then is his understanding well-poised. (58)
+
+**यदा** when; **संहरते** draws in; **च** and; **अयं** this one; **कूर्मः** tortoise; **अङ्गााने** limbs ; **इव** like; **सर्वशः** everywhere; **इन्द्रियाणि** the senses; **इंद्रियार्थेभ्यः** = **इंद्रियाणाम् अर्थेभ्यः** of the senses, from the objects; **तस्य** of him; **प्रज्ञा** the intelligence; **प्रतिष्ठिता** is established.
 </details>

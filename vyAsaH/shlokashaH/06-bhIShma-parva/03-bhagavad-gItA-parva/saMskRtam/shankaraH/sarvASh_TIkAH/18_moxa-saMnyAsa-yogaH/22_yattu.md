@@ -178,6 +178,11 @@ This kind of knowledge is indeed found in non-discriminating creatures in whom t
 <details><summary>Mahadeva Sastri</summary>
 
 But that which clings to one single effect as if it were all, without reason, having no real object, and narrow, that is declared to be Tâmasic.
+
+Tâmasic knowledge is engrossed in one single effect,—such as the body or an external idol—as though it is all-comprehensive, thinking 'this body is the Self' or 'that is God', and that there is nothing higher than that. Jîva (soul), for example, dwelling in the body is regarded by the naked Sramaṇakas[^ms_18_22_1], etc., as being of the size of that body; and the Îsvara is regarded (by some) to be the mere stone or piece of wood[^ms_18_22_2]. This knowledge is not founded on reason and does not perceive things as they are. Because it is not founded on reason, it is narrow, as extending over a limited area, or as producing very small results. This knowledge is said to be Tâmasic, because it is found only in Tâmasic beings possessing no faculty of discrimination.
+
+[^ms_18_22_1]: The Jains. Some MSS. read Kshapaṇakas.
+[^ms_18_22_2]: The material of which the image is made.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -214,4 +219,20 @@ But that which clings to one single effect as if it were all, without reason, ha
 तामस-प्राणि-ज्ञानम् ईदृशमित्यर्थः ।  
 ज्ञानस्य त्रैविध्यम् उक्त्वा कर्मणस्  
 त्रै-विध्यम् आह —नियमिति त्रिभिः ।
+</details>
+
+<details><summary>वेङ्कटनाथः (ब्रह्मानन्दगिरी)</summary>
+
+एकस्मिन्कार्ये देहे प्रतिमादौ वा कृत्स्नवत्परिपूर्णवत्सक्तम् एतावा-नेवात्मा ईश्वरो वा इत्यभिनिवेशयुक्तम्, अहेतुकमुपपत्तिशून्यम्, अत एवातत्त्वार्थवत् परमार्थालम्बनशून्यम्, अत एव चाल्पं तुच्छ-मल्पविषयत्वादल्पफलत्वाच्च, इष्टशं देहाद्यात्माभिमानरूपं चार्वा-कादीनां यज्ज्ञानम्, तत्तामसमुदाहृतम् ।  
+एवमद्वैतात्मज्ञानं सात्त्विकं द्वैतात्मज्ञानं राजसं देहाद्यात्मज्ञानं तु तामसमिति ज्ञानत्रैविध्यमुक्तम् । इदानीं कर्मत्रैविध्यमाह त्रिभिः —
+</details>
+
+<details><summary>गणेश-शास्त्री पाठकः (बालबोधिनी)</summary>
+
+तामसं ज्ञानमाह । यत्त्विति । हे पार्थ ! यत् ज्ञानं एकस्मिन् कार्ये एकस्यां पार्थिवप्रतिमादौ कृत्स्नवत् कृत्स्नेन संपूर्शेन तुल्यं कृत्स्नवत् । यथा वेदांतिनां ब्रह्मैव एकं परिपूर्णं तथा प्रतिमादिकं परिपूर्णं अस्ति नान्यत्किंचिद्देववतांतरमित्यर्थः । कथंभूतं ज्ञानम् । असक्तं अभिनिवेशयुक्तम् । पुनः कथंभूतम् । अहैतुकं हेतुकं न भवति तत् अहैतुकं युक्तिरहितम् । पुनः कथंभूतम् । अतत्वार्थवत् तत्त्वानां अर्थः तत्त्वार्थः तत्त्वार्थेन तुल्यं तत्त्वार्थवत् तत्त्वार्थवत् न भवति तत् अतत्त्वार्थवत् परमार्थगंधशून्यम् । पुनः कथंभूतम् । अल्पं क्षुद्रविषयनिष्ठं तुच्छम् । पंडितैः इति शेषः । तत् ज्ञानं तामसं तमसः तमोगुणस्य इदं तामसं तमोगुणसंबंधि उदाहृतं उच्चारितम् ।
+</details>
+
+<details><summary>हनुमत् (पैशाचभाष्यम्)</summary>
+
+यज्ज्ञानं कृत्स्नवत्सर्वेष्विवैकस्मिन्कार्ये देहे प्रतिमादौ वा सक्तं निविष्टं नातः परमस्तीति। अहेतुकमयुक्तिनिर्मितमतत्त्वार्थवदल्पं चापरमार्थविषयमल्पं चाल्पत्वादल्पविषयत्वादल्पफलं वा तज्ज्ञानं तामसं तमःप्रभवमुदाहृतमुक्तम् । तामसानां हि प्राणिनामविवेकिनामीदृशं ज्ञानं दृश्यते ।
 </details>

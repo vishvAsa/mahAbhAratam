@@ -102,6 +102,14 @@ let alone the attainment of the supreme state. It is not possible for him to do 
 <details><summary>Govindacharya</summary>
 
 'Whoso discarding Śāstra's rubric, freely roams at will, he attains not to perfection, nor happiness nor Highest Goal.'
+
+That disregard of Śāstra is the sure cause of leading to Naraka is now pointed out:
+
+Śāstra = Vedas (= the Inspired knowledge of Revealed Religion)
+
+Vidhi = Rubric = a Scriptural injunction.
+
+Vedas are My Mandates. Whoso abandons them and drifts in the way his unlicensed will may lead, he will not attain to (1) siddhi = perfection = transmundane perfections; nor to (2) sukham=happiness of any kind (sublunary); never therefore to (3) Supreme Goal (the Acme of spiritual beatitude, joining God).
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -335,4 +343,11 @@ not get any happiness here in this world also. Because even the happiness which 
 why it is said अनाराधितगोविन्दा: ये नरा: दु:खभागिन: (वि. ध. 19-13).  
 
 Page 48 of 52 [[P49]] Bhagavan clearly says here that one cannot do anything opposed to shastra. In the next chapter Arjuna raises another question related to this – which was not necessary but to confirm again – if one does karmas in a way opposed to what is ordained in shastra but with lot of shraddhe – what happens to them – we will see how Bhagavan answers this in next chapter. Sloka
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“Anyone who is transgressing the injunctions – commandments of the Scriptures - Vedha-s (a few portions are given below for reference only), and does all activities under the influence of one’s desires, will not attain perfection in this life, nor happiness nor the Supreme State of Liberation.
+
+(such demoniac people cannot attain the Supreme Abode, Sri-VaikunTam, to serve Bhagavaan Sri-Krishna nor enjoy the Brahma-anubhavam, but will be born again and again. The only way to get out of these repeated Births-&-Deaths is to practice one of the 32-Brahma-Vidhya-s after proper UpadheSam from an Aachaarya or to undergo and adopt SaraNaagathi as a guaranteed path to Salvation, after this life. Some Vedha-Saakha-s are: Rig-Vedha has Saakala and Saankhyaayana Saakha-s; Aithareya and KauSiithaki AaraNyaka-s and Aithareya and KauSiithaki BraahmaNa-s. Yajur-Vedha has Thaiththiriiya, MaithraayaNiiya, KaNva and MaaDhyandhina Saakha-s; Thaiththiriiya, BRuhadhaaraNyaka and MythraayaNiiya AaraNyaka-s and Thaiththiriiya, KaNva-SathapaTha and MaDhyandhina-SathapaTha BraahmaNa-s. Saama-Vedha has RaaNaayaNiiya, Jaiminiiya and Gauthama Saakha-s and Thaalavakra, PanchavimSa, VamSa, AarSeya, SadhvimSa, Chaandhogya, Manthra, Dhaivatha, Jaiminiiya, Samvidhana and Sahithopanishat BraahmaNa-s. ATharva-Vedha has Saunaka and Pippalaadha Saakha-s and GopaTha Braahmana).
 </details>

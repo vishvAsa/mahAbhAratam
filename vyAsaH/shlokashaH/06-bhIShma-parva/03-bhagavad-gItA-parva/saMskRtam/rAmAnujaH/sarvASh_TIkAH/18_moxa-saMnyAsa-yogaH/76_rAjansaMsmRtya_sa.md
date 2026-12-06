@@ -35,4 +35,11 @@ Remembering this auspicious and wondrous dialogue between Sri Krsna and Arjuna, 
 <details><summary>Govindacharya</summary>
 
 More and more do I joy, King! the oftener and oftener I recollect this Marvellous and Holy Colloquy between Keśava and Arjuna.
+
+Inasmuch as this wondrous and sanctifying Dialogue between Keśava and Arjuna was directly (through the power of distant hearing) heard by me, my joy, the more passes measure, the more I bring it (Dialogue) to my memory.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“O King DhRutharaashtra! I (Sanjaya) am remembering this wonderful and auspicious (sacred) dialogue between Bhagavaan Sri-Krishna (KeSava – the Lord of Brahma and Sankara) and Arjuna, again and again, and I (Sanjaya) am rejoicing again and again.
 </details>

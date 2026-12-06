@@ -31,3 +31,15 @@ title = "25 भीष्मद्रोणप्रमुखतः"
 
 1.25 भीष्मद्रोणप्रमुखतः in front of Bhishma and Drona; सर्वेषाम् of all; च and; महीक्षिताम् rulers of the earth; उवाच said; पार्थ O Partha; पश्य behold; एतान् these; समवेतान् gathered; कुरून् Kurus; इति thus.No Commentary.
 </details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+Over against Bhîshma, Drona and all the rulersof the world, said : “0 Pârtha, behold theseKurus gathered together." (25)
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+Over against Bhîṣhma, Droṇa and all the rulers of the world, said: “O Pârtha, behold these Kurus gathered together.” (25)
+
+**भीष्मद्रोणप्रमुखतः = भीष्मस्य च द्रोणस्य च प्रमुखतः** of Bhîṣhma, and of Droṇa, and, in presence; **सर्वेषां** of all ; **च** and; **महीक्षिताम् = महीं क्षियति इति महीक्षित् तेषां** the earth, sees, such, (is) the protector of the earth, of them ; **उवाच** said ; **पार्थ** O Pârtha; **पश्य** behold; **एतान्** these ; **समवेतान्** gathered ; **कुरून्** Kurus; **इति** thus .
+</details>

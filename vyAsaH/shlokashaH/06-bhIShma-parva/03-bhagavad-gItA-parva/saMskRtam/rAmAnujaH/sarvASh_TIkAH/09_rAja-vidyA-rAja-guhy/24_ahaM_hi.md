@@ -52,6 +52,10 @@ How wonderful is this, that though devoting themselves to the same kind of actio
 <details><summary>Govindacharya</summary>
 
 Verily am I the Enjoyer of all sacrifices, and the sole Lord. But they know Me not rightfully. Hence do they fall.'
+
+Prabhuḥ-eva cha = I am the sole Lord, means : I everywhere am the Granter of fruit
+
+Stupendously strange it is, indeed, that by the self-same karma (sacrificial ceremonies etc)., engaged in (by men) with the simple difference of motive (with which it is performed) some merit poor fruit, and lose it again; but others come to possess the unlimited and transcendentally blissful fruit,—Paramātma Himself,—and not losing it for ever. This is explained :—
 </details>
 
 <details><summary>नरसिंहन् (En)</summary>
@@ -169,4 +173,11 @@ obtained by the performer at some other time? This is told as आराध्य
 The अवधारण एव in प्रभुरेव च indicates that when rituals are performed thinking Indra and others  
 
 are the Gods, there also I am the bestower of fruits and when they are performed with proper knowledge, there is no one else to give the fruits except ME.
+</details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“I am (Bhagavaan Sri-Krishna) the enjoyer of all Yajna-s (sacrifices) and also I am the Only One Supreme Lord, to be propitiated by all Yajna-s (and bestower of all results of all those Yajna-s). They (those who are worshipping other gods) do not know My (Bhagavaan Sri-Krishna’s) true nature and so they obtain very limited benefits from other gods, and all such benefits are perishable (gone by the end of 1 day of Brahma).
+
+(Since the Svarga-Loka with all its inhabitant gods and goddesses is wiped out at the end of everyday of Brahma, all the benefits granted by those gods will also expire at the end of the day of Brahma – after 4.32 Billion years. Those who worship other gods and goddesses fail to attain Salvation during their lifetime, because such worship is an improper way of worship of Bhagavaan Sri-Krishna, that is not authorized by Him. Bhagavad-Gita is the Only one scripture given by Bhagavaan Sri-Krishna – ekam Saasthram Dhevakii-puthra giitham and may we all be fortunate to follow the same).
 </details>

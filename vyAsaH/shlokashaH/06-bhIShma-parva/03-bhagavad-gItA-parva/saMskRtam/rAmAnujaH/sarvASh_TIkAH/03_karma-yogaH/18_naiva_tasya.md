@@ -71,3 +71,10 @@ For these reasons, Karma Yoga is better as a means for the vision of the Atman.
 
 ‘Here, neither Work nor No-work serves him any purpose. For, naught is there in creation he hath to depend on.’
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+“That Self-Realized (and God-Realized), liberated Soul has no necessity to do any work nor going to gain anything by doing any work or no blemish for anything left undone. That person has no need to rely on any created things for anything or for any benefit.
+
+(A Self-Realized person will soon move on to God-Realization, as Chandhogya-Upanishat 8-7-1 that “That Supreme Lord, who is the Self, who has NO evil at all, whose will is always True,.. “य आत्मापहत-पाप्मा विजरो विमृत्युर् विशोको विजिघत्सो ऽपिपासः सत्य-कामः सत्य-सङ्कल्पः सो ऽन्वेष्टव्यः स विजिज्ञासितव्यः स सर्वाꣳश् च लोकान् आप्नोति सर्वाꣳश् च कामान् यस् तम् आत्मानम् अनुविद्य विजानातीति ह प्रजापतिर् उवाच ॥)
+</details>

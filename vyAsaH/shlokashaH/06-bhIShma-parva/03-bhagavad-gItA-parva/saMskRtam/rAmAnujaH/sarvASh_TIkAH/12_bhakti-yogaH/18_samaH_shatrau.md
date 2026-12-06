@@ -348,3 +348,8 @@ in bhashya as असक्त:.
 
 Page 38 of 40
 </details>
+
+<details><summary>कृष्ण-देशिक-जीयर् (En)</summary>
+
+”That devotee who is the same to an enemy and a friend, who treats equally honour and dishonor, who is indifferent to the dualities (cold-hot or pleasure-pain and who is free from all attachments (to spouse, children, wealth, possessions etc..,) is very dear to Me (Bhagavaan Sri-Krishna).
+</details>

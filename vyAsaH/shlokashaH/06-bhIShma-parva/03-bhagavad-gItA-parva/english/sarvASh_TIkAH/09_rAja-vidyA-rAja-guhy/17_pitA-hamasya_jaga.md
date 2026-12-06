@@ -35,9 +35,34 @@ title = "17 पिताऽहमस्य जगतो"
 <details><summary>Vireswarananda (Śrīdhara)</summary>
 
 I am the father of this world, the mother, the dispenser, the grandsire, that which is to be known, the purifier, the Om and also the Vedas—Rich, Sāman and Yajus.
+
+Further: I am etc. I am the dispenser, awarder of the fruits of one's actions. That which is to be known, the object to be realized. The purifier, sanctifier. The Om, the sacred Vedic syllable. And also the Rich and other Vedas. The rest is clear.
 </details>
 
 <details><summary>Telang</summary>
 
 I am the father of this universe, the mother, the creator, the grandsire, the thing to be known, the means of sanctification, the syllable Om, the Rik, Sâman, and Yagus also; the goal, the sustainer, the lord, the supervisor, the residence, the asylum, the friend, the source, and that in which it merges, the support, the receptacle, and the inexhaustible seed.
+</details>
+
+<details><summary>Swarupananda</summary>
+
+I am the Father of this world, the Mother, the Sustainer, the Grandfather; the Purifier, the (one) thing to be known, (the syllable) Om, and also the Rik, Sâman and Yajus.
+
+> *Note:* Sustainer—by dispensing fruit of action.
+</details>
+
+<details><summary>Annie Besant (यान्त्रिक-पाठः)</summary>
+
+I the Father of this universe, the Mother, the Supporter, the Grandsire, the Holy one to be know n, the Word of Power, \*[^207] and also the Rik, Sâma, and Yajur,+[^208] (17)
+
+[^207]: "* Aumkara, the Sacred Word, Aum."
+
+[^208]: "+ The Three Vedas."
+</details>
+
+<details><summary>Besant & Bhagavan Das (यान्त्रिक-पाठः)</summary>
+
+I the Father of this universe, the Mother, the Supporter, the Grandsire, the Holy One to be known, the Word of Power, and also the Ṛik, Sâma, and Yajur, (17)
+
+**पिता** father; **अहं** I; **अस्य** of this; **जगतः** (of) world; **माता** mother; **धाता** supporter; **पितामहः** grandfather; **वेद्यं** to be known; **पवित्रं** purifier; **ओंकारः** the omkâra; **ऋक्** Ṛik; **साम** Sâma; **यजुः** Yajuḥ; **एव** even; **च** and;
 </details>
