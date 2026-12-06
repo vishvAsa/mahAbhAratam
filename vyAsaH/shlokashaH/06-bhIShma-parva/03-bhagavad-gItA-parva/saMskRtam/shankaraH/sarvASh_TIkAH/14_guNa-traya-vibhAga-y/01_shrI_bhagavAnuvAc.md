@@ -4,83 +4,6 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>शङ्करः</summary>
 
-सर्वम् उत्पद्यमानं क्षेत्र-क्षेत्रज्ञ-संयोगात् उत्पद्यते इति उक्तम् ।   
-तत् कथम् इति, तत्-प्रदर्शनार्थम् ‘परं भूयः’ इत्य्-आदिः अध्यायः आरभ्यते ।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>गम्भीरानन्दः</summary>
-
-14.1 The word param should be connected with the remote word jnanam.
-
-</details>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥14.1॥
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-॥14.1॥ क्षेत्रक्षेत्रज्ञसंयोगस्य सर्वोत्पत्तिनिमित्तत्वमज्ञातं ज्ञापयितुमध्यायान्तरमवतारयन्नध्याययोरुत्थाप्योत्थापकत्वरूपां संगतिमाह -- **सर्वमिति।**
-
-</details>
-
-<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
-
-उऱ्पत्तियाऩ ऎल्ला पॊरुळ्गळुम् क्षेत्तिरम्, क्षेत्रक् ञऩ् इवर्गळुडैय सेर्क्कैयाल् उण्डायिऩ (उऱ्पत्ति यायिऩ) ऎऩ्ऱु कूऱप्पट्टदु ऎव्वाऱु ऎऩ्ऱु काण्बिप्पदऱ्काग (परम् पूय:) ऎऩ्बदु मुदलिय स्लोगङ्गळाल् इन्द अत्तियायम् आरम्बिक्कप्पडुगिऱदु।
-
-</details>
-
-</details>
-
-  
-अथवा, ईश्वर-पर-तन्त्रयोः क्षेत्र-क्षेत्र-ज्ञयोः जगत्-कारणत्वं  
-न तु साङ्ख्यानाम् इव स्व-तन्त्रयोः इत्य्-एवम्-अर्थम् ।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आनन्दगिरिः</summary>
-
-विधान्तरेणाध्यायारम्भं सूचयति -- **अथवेति।** तदेव वक्तुमुक्तमनुवदति -- **ईश्वरेति।**
-
-</details>
-
-<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
-
-अल्लदु ईस्वरऩिऩ् आदीऩमागवे क्षेत्तिरम्, क्षेत्ति रक्ञऩ् इवर्गळ् जगत्तिऱ्कु कारणमागिऱार्गळ्। साङ्गिय मदत् तिऩ् पडि स्वदन्दिरमाग अल्ल ऎऩ्बदैक् काण्बिक्किऱार्।
-
-</details>
-
-</details>
-
-  
-प्रकृति-स्थत्वं गुणेषु च सङ्गः संसार-कारणम् इति उक्तम् ।   
-कस्मिन् गुणे कथं सङ्गः ? के वा गुणाः ?
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-तथा जो यह कहा कि प्रकृतिमें स्थित होना और गुणविषयक आसक्ति -- यही संसारका कारण है; सो किस गुणमें किस प्रकारसे आसक्ति होती है गुण कौनसे हैं वे कैसे बाँधते हैं गुणोंसे छुटकारा कैसे होता है तथा मुक्तका लक्षण क्या है यह सब बातें बतलानेके लिये भी इस अध्यायका आरम्भ किया जाता है --,श्रीभगवान् बोले -- परम् इस पदका दूरस्थ ज्ञानम् पदके साथ सम्बन्ध है।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-प्रकृतिस्थत्वं पुरुषस्य प्रकृत्या सहैक्याध्यासस्तस्यैव गुणेषु शब्दादिविषयेषु सङ्गोऽभिनिवेशः। षड्विधामाकाङ्क्षां निक्षिप्य तदुत्तरत्वेनाध्यायारम्भे पूर्ववदेव पूर्वाध्यायसंबन्धसिद्धिरित्याह -- **कस्मिन्निति।** पूर्वोक्तेनार्थेनास्याध्यायस्य समुच्चयार्थश्चकारः।
-
-</details>
-
-<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
-
-पिरक्रुदियिल् उळ्ळ कुणङ्गळिल् उळ्ळ सम्बन्दम् (आसक्ति ये) संसारत्तिऱ्कुक् कारणम् ऎऩ्ऱु कूऱप्पट्टदु। ऎन्द कुणत् तिल्? ऎव्वाऱु आसक्ति एऱ्पट्टदु? कुणङ्गळ् ऎवैगळ्? ऎव् वाऱु अवैगळ् पन्दप्पडुत्तुगिऱदु? अन्द कुणङ्गळिलिरुन्दु ऎव्वाऱु विडुदलै पॆऱुवदु? अव्वाऱे मोक्षत्तिऩ् लक्ष णम् कूऱवेण्डुम् ऎऩ्बदाल् आरम्बिक्कप्पडुगिऱदु-
-
-</details>
-
-</details>
-
 कथं वा ते बध्नन्ति  
 इति ? गुणेभ्यश् च मोक्षणं कथं स्यात् ? मुक्तस्य च लक्षणं वक्तव्यम् , इत्य्-एवम्-अर्थं च भगवान् उवाच —
 
@@ -233,7 +156,6 @@ And the Lord shows the infallibility of this Perfection:
 </details>
 
 </details>
-
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -258,7 +180,7 @@ And the Lord shows the infallibility of this Perfection:
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥14.1॥ पूर्वाध्यायेयावत् संजायते किंचित्सत्त्वं स्थावर-जङ्गमम्। क्षेत्र-क्षेत्रज्ञ-संयोगात् तद् विद्धि इत्य् उक्तं; तत्र निरीश्वर-साङ्ख्य-निराकरणेन क्षेत्र-क्षेत्रज्ञ-संयोगस्येश्वराधीनत्वं वक्तव्यम्; एवं-कारणं गुण-सङ्गो ऽस्य सदसद्-योनिजन्मसु इत्य्-उक्तं तत्र कस्मिन् गुणे कथं सङ्गः के वा गुणाः कथं वा ते बध्नन्तीति वक्तव्यम्; तथा-भूत-प्रकृति-मोक्षं च ये विदुर्यान्ति ते परम् इत्य् उक्तं तत्र भूत-प्रकृति-शब्दितेभ्यो गुणेभ्यः कथं मोक्षणं स्यान्मुक्तस्य च किं लक्षणम् इति वक्तव्यं; तद् एतत् सर्वं विस्तरेण वक्तुं चतुर्दशो ऽध्याय आरभ्यते। तत्र वक्ष्यमाणम् अर्थं द्वाभ्यां स्तुवन् श्रोतॄणां रुच्युत्पत्तये श्री-भगवानुवाच -- ज्ञायते ऽनेनेति ज्ञानं परमात्म-ज्ञान-साधनं परं श्रेष्ठं परवस् तुविषयत्वात्।  
+॥14.1॥ तत्र वक्ष्यमाणम् अर्थं द्वाभ्यां स्तुवन् श्रोतॄणां रुच्युत्पत्तये श्री-भगवानुवाच -- ज्ञायते ऽनेनेति ज्ञानं परमात्म-ज्ञान-साधनं परं श्रेष्ठं परवस् तुविषयत्वात्।  
 कीदृशं तत्।  
 ज्ञानानां ज्ञान-साधनानां बहिर्-अङ्गाणां यज्ञादीनां मध्ये उत्तमं उत्तमफलत्वात्।  
 न त्वमानित्वादीनाम्। तेषामन्तरङ्गत्वेनोत्तमफलत्वात्।  
@@ -386,10 +308,6 @@ And the Lord shows the infallibility of this Perfection:
 
 I shall again declare that sublime knowledge, the best of all knowledges; which having learnt, all the sages have passed to high perfection from here.
 
-It has been said that all that is born is produced by the conjunction of Kshetra and Kshetrajña.—How can it be so?—The present discourse is intended as an answer to this question.
-
-Or the connection may be explained thus: With a view to show that it is Kshetra and Kshetrajña, both dependent on the Îsvara,—but not independent in themselves as the Sânkhyas hold,—that constitute the cause of the universe, it has been stated that the dwelling (of the Kshetrajña) in the Kshetra (i. e., his self-identification with Kshetra) and his attachment for the Guṇas form the cause of saṁsâra (xiii. 21).—In what Guṇas and in what way is He attached? What are the Guṇas? How do they bind him? How is liberation from the Guṇas attained? What are the characteristics of a liberated soul?—With a view to answer these questions, the Lord proceeds as follows:
-
 The Blessed Lord said:
 
 Though declared more than once in the preceding discourses, I shall again declare that knowledge which is sublime as concerning itself with the Supreme Being, and which is the best of all knowledges as productive of the best result. 'All knowledges' does not refer to those which have been spoken of as knowledge in the verses xiii. 7-10, but to those kinds of knowledge which relate to sacrifices and other such things to be known. These (latter kinds of knowledge) do not lead to salvation, whereas the knowledge which is going to be imparted in this discourse does lead to salvation. So, the Lord praises this latter knowledge by the epithets 'sublime' and 'best,' in order to rouse interest in the minds of the hearers. And having learnt this knowledge, all the sages (munis)—the saṃnyâsins, those who are devoted to contemplation (manana)—have passed from here—from this bondage of the body—to high perfection, known as moksha or liberation.
@@ -463,8 +381,5 @@ The Lord now proceeds to declare that this knowledge unfailingly leads to perfec
 
 <details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
 
-॥14.1॥ पुंप्रकृत्योः स्वतन्त्रत्वं वारयन्गुणसङ्गतः। प्राह संसारवैचित्र्यं विस्तरेण चतुर्दशे॥1॥  
-  
-यावत्संजायते किंचित्सत्त्वं स्थावरजङ्गमम्। क्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धि भरतर्षभ इत्युक्तम्। स च क्षेत्रक्षेत्रज्ञयोः संयोगो निरीश्वरसाङ्ख्यानामिव न स्वातन्त्र्येण किं त्वीश्वरेच्छयैवेति कथनपूर्वकंकारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु इत्यनेनोक्तं सत्त्वादिगुणकृतं संसारवैचित्र्यं प्रपञ्चयिष्यन्नेवंभूतं वक्ष्यमाणमर्थं स्तौति। श्रीभगवानुवाच **-- परं भूय इति द्वाभ्याम्**। परं परमार्थनिष्ठं; ज्ञायतेऽनेनेति ज्ञानमुपदेशं भूयोऽपि तुभ्यं प्रकर्षेण वक्ष्यामि। कथंभूतम्। ज्ञानानां तपःकर्मादिविषयाणां मध्ये उत्तमम्; मोक्षहेतुत्वात्। तदेवाह। यज्ज्ञात्वा प्राप्य मुनयो मननशीलाः सर्वे इतो देहबन्धनात्परां सिद्धिं गताः प्राप्ताः।
-
+॥14.1॥ यावत्संजायते किंचित्सत्त्वं स्थावरजङ्गमम्। क्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धि भरतर्षभ इत्युक्तम्। स च क्षेत्रक्षेत्रज्ञयोः संयोगो निरीश्वरसाङ्ख्यानामिव न स्वातन्त्र्येण किं त्वीश्वरेच्छयैवेति कथनपूर्वकंकारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु इत्यनेनोक्तं सत्त्वादिगुणकृतं संसारवैचित्र्यं प्रपञ्चयिष्यन्नेवंभूतं वक्ष्यमाणमर्थं स्तौति। श्रीभगवानुवाच **-- परं भूय इति द्वाभ्याम्**। परं परमार्थनिष्ठं; ज्ञायतेऽनेनेति ज्ञानमुपदेशं भूयोऽपि तुभ्यं प्रकर्षेण वक्ष्यामि। कथंभूतम्। ज्ञानानां तपःकर्मादिविषयाणां मध्ये उत्तमम्; मोक्षहेतुत्वात्। तदेवाह। यज्ज्ञात्वा प्राप्य मुनयो मननशीलाः सर्वे इतो देहबन्धनात्परां सिद्धिं गताः प्राप्ताः।
 </details>

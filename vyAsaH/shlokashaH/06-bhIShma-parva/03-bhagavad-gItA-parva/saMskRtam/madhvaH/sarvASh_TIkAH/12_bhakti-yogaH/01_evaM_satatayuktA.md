@@ -16,8 +16,6 @@ title = "01 एवं सततयुक्ता"
 
 Arjuna said: Those that are always engaged in contemplation,—the devotees who thus with faith worship Thee such, (of these and of) those who devoutly worship the imperishable Avyakta, which are the best that have known Yoga?
 
-Of the two courses of worship of Deva, the Lord, and of Devi, Lakshmi, the Lord's worship is superior. To demonstrate this a discussion on the worship of Devi is held in this Adhyaya. Since the conclusion of this Adhyaya is the superiority of worshipping the Lord, it is properly included in this group of six dealing with the Lord's glories.
-
 In the Purusha Sukta the contemplation of the Lord alone is laid down as the path to immortality. Another Sukta says, "Those that worship and contemplate Sri attain immortality." Naturally the two sets of texts may cause a doubt to the ordinary enquirer. Taking up that position Arjuna inquires about it with a view to learning special reasons for the preference.
 
 V. Thus worship: worship in the manner laid down above. (Vide verse 55 last chapter, &c.,) Thee such: in the form seen and heard. The particle Evam should be construed as an adjunct both to the verb and to the object, Tvaam. The imperishable Avyakta: the intelligent Prakriti who like the Supreme Being is eternally blessed and never a sufferer in Samsāra and is full of glories.

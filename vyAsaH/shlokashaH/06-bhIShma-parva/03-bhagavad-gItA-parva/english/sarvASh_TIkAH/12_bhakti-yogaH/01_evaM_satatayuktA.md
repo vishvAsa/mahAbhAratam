@@ -36,8 +36,6 @@ title = "01 एवं सततयुक्ता"
 
 Arjuna said: Between those devotees who worship You being thus ever devoted, and those who worship the Imperishable, the Unmanifest, who are better versed in Yoga?
 
-The twelfth chapter sets about to determine which of the two, viz, the worship of the Impersonal or that of the Personal, is superior.
-
 At the end of the last chapter in, "He who works for Me, has Me for the supreme goal" etc., the superiority of one who is steadfast in devotion has been declared. Here and there, in verses like, "O son of Kunti, proclaim (to the world)" etc. (IX. 31) his (the devotee's) superiority alone has been described. Similarly the superiority of one who is devoted to knowledge has also been declared in, "Of these, the man of knowledge, who is constantly in communion and single-minded in devotion excels" etc. (VII-17) and in, "You will cross all sin by the boat of knowledge alone" etc. (IV. 36). Thus though both are good, (yet) in order to know which one is superior, Arjuna questioned the Lord thus: Between etc. Between those devotees who being thus, by offering You all actions, ever devoted, attached to You, worship, meditate on, You of the universal form, the omniscient and omnipotent one, and those who worship the Imperishable Brahman, the Unmanifest, the Impersonal, who are better versed in Yoga, i.e., who excel?
 </details>
 

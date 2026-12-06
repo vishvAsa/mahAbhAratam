@@ -119,8 +119,6 @@ Thus closes Lecture Five, Named Karma-Sannyāsa-Yoga, Or the Path of (mind)-reno
 
 ŚRĪ BHAGAVĀN Continued :—
 
-Karma-yoga with all its constituents has so far been expounded. The rules for the practice of yoga or meditation to secure ātma-vision, through Jñāna-yoga and Karma-yoga, will now be declared.
-
 This verse is a short recapitulatory re-assertion of what has already been stated, viz., that (1) Karma-yoga is the immediate (or unaided) means (for ātma-attainment); that (2) it has in it the wisdom-aspect; and that (3) Karma-yoga has for its aim yoga (meditation which precedes ātma-vision).
 
 Independently of the rewards of works, such as svarga etc., whosoever performs work as a duty, with no other idea than that it is worshipful service rendered to the Supreme Spirit,—Who is in every way our Real Loving Friend,—he is the sannyāsī or the Jñāna-yogī; and he is the true yogī or Karma-yogī. Such a person may be considered as walking both the paths (of Karma and of Jñāna), leading to ātma-realization.

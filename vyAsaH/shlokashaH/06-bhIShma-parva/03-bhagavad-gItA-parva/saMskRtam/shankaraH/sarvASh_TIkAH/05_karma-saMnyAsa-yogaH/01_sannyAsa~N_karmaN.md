@@ -124,7 +124,6 @@ While stating His own opinion in order to arrive at a conclusion-
 </details>
 
 </details>
-
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -155,9 +154,7 @@ While stating His own opinion in order to arrive at a conclusion-
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥5.1॥ अध्यायाभ्यां कृतो द्वाभ्यां निर्णयः कर्म-बोधयोः। कर्म तत्-त्यागयोर्द्वाभ्यां निर्णयः क्रियते ऽधुना॥  
-  
-तृतीये ऽध्याये ज्यायसी चेत्कर्मणस् ते इत्य्-आदिना ऽर्जुनेन पृष्टो भगवाञ्ज्ञान-कर्मणोर् विकल्प-समुच्चया-संभवेनाधिकारि-भेद-व्यवस्थया लोके ऽस्मिन्द्विविधा निष्ठा पुरा प्रोक्ता मया इत्य्-आदिना निर्णयं कृतवान्।  
+॥5.1॥ तृतीये ऽध्याये ज्यायसी चेत्कर्मणस् ते इत्य्-आदिना ऽर्जुनेन पृष्टो भगवाञ्ज्ञान-कर्मणोर् विकल्प-समुच्चया-संभवेनाधिकारि-भेद-व्यवस्थया लोके ऽस्मिन्द्विविधा निष्ठा पुरा प्रोक्ता मया इत्य्-आदिना निर्णयं कृतवान्।  
 तथाचाज्ञाधिकारिकं कर्म न ज्ञानेन सह समुच्चीयते तेजस्  
 तिमिरयोर् इव युगपदसंभवात् कर्माधिकार-हेतु-भेद-बुद्ध्य्-अपनोदकत्वेन ज्ञानस्य तद् विरोधित्वात्।  
 नापि विकल्प्यते एकार्थत्वाभावात् ज्ञान-कार्यस्याज्ञान-नाशस्य कर्मणा कर्तुम् अशक्यत्वात्।  
@@ -620,37 +617,6 @@ While stating His own opinion in order to arrive at a conclusion-
 <details><summary>Mahadeva Sastri</summary>
 
 Renunciation of actions, O Krishna, Thou praisest, and again Yoga. Tell me conclusively that which is the better of the two.
-
-In iv. 18, 19, 21, 22, 24, 32, 33, 37 and 41, the Lord has spoken of the renunciation of all actions; and in iv. 42 He has exhorted Arjuna to engage in Yoga, in performance of action. Owing to the mutual opposition between performance of action and renunciation thereof as between motion and rest, the two cannot be accomplished by an individual at one and the same time. Neither have two distinct periods of time been prescribed for their respective observance. By inference, therefore, only one of them forms Arjuna's duty; so that thinking that, of the two,—performance of action and renunciation thereof,—he should resort to the better of the two to the exclusion of the other, Arjuna asks (v. 1) of the Lord with a desire to know which is the better of the two.
-
-(Objection):—As going to speak of entire devotion to Jñāna-yoga on the part of him who has realised the Self, the Lord has taught, in the passages quoted above, that such a man has to renounce action, but not he who has not realised the Self. Since performance of action and renunciation of action thus pertain to two distinct classes of people respectively, Arjuna's question with a view to know which of the two is better than the other is irrelevant.
-
-(Answer):—Yes; from your standpoint the question is irrelevant. But from the questioner's (Arjuna's) own standpoint, the question, we say, is quite relevant.—How?—In the passages quoted above, the Lord enjoins renunciation as a duty (in the form "Let the wise man renounce"); and it cannot be enjoined as a duty unless it (the term 'renounce') is more important than the agent (i.e., the term 'wise'); so that this injunction of renunciation should be extended so as to apply to that man also who has not realised the Self, because renunciation is elsewhere enjoined on him also.[^ms_5_1_1] It cannot be made out that renunciation of action is here intended for that man only who has realised the Self.[^ms_5_1_2] Thus arguing, Arjuna thinks that an ignorant man may either perform action or renounce it. But, owing to the mutual opposition of the two courses as shown above, only one of them can form the duty (of an individual at a time). And inasmuch as it is the better one of the two that should be followed, but not the other, the question with a view to know which of the two is the better is not irrelevant.
-
-[^ms_5_1_1]: When he is full of vairâgya or indifference to all worldly concerns.—(A).
-[^ms_5_1_2]: The Mîmâmsakas hold that a single proposition can embody but a single injunction. Accordingly, if the proposition "The wise should renounce" be meant to enjoin renunciation, it cannot at the same time enjoin that renunciation should be resorted to by the wise alone Else it would involve the fallacy of a double injunction in a single proposition.
-
-That this is the meaning of Arjuna's question is also evident from an examination of the meaning of the words in reply.—How?—The reply runs as follows: "Saṃnyāsa and Karma-Yoga both lead to the highest bliss; but Karma- Yoga is the better of the two" (v.2). We should now ascertain: Is it in reference to the Karma-Yoga and the Karma-Samnyâsa resorted to by a man who has realised the Self that it is said that they lead to the highest bliss as their result, and that the Karma-Yoga is for some reason the better of the two? Or is it in reference to those resorted to by a man who has not realised the Self that the statement is made?—What then?[^ms_5_1_3]—Listen: As a man who has realised the Self resorts to neither Karma-Yoga nor Samnyâsa, it is not right to speak of them as alike leading to the highest bliss, or of the superiority of his Karma-Yoga to his Karma-Samnyâsa. If, for a man who has realised the Self, Karma-Samnyâsa and its opposite—Karma-Yoga (performance of action)—were possible, then it would have been right to speak of them as alike leading to the highest bliss or to speak of the superiority of his Karma-Yoga to his Karma-Samnyâsa. Inasmuch as, however, neither Karma-Samnyâsa nor Karma-Yoga is possible for a man who has realised the Self, it is not right to speak of them as alike leading to the highest bliss, or to say that Karma-Yoga is better than Karma-Samnyâsa.
-
-[^ms_5_1_3]: How is the former supposition liable to objection? or how is the latter reasonable?—(Anandagiri) [Here the two suppositions are repeated in the Bhâshya, but they have been omitted in the translation].
-
-(Question):—Are both Karma-Yoga and Karma-Samnyâsa impossible, or is only one of them impossible, for a man who has realised the Self? If only one of them, is it Karma-Yoga or Karma-Samnyása? What is the reason for the impossibility?
-
-(Answer):—Since the man who has realised the Self is free from illusory knowledge, Karma-Yoga which is based upon illusion must be impossible for him. Here, in the Gîtâ-sàstra, in the sections treating of the real nature of the Self, it is said that a man who knows the Self, who knows himself to be the Self that is devoid of all changes of birth, &c., and is actionless, and whose illusory knowledge has been replaced by right knowledge,—that such a man has to renounce all actions, ever dwelling in the true actionless Self; and it is further said that, owing to the opposition between right knowledge and illusory knowledge as well as between their effects, he has nothing to do with Karma-Yoga, the reverse of Karma-Saṃnyâsa, presupposing an active Self and based on the idea of agency caused by illusory knowledge. Wherefore it is but right to say that, for him who has realised the Self and who is free from illusory knowledge, Karma-Yoga which is based upon illusory knowledge is impossible.
-
-(Question):—What, then, are the sections treating of the real nature of the Self in which the man who knows the Self is said to have no action to do?
-
-(Answer):—In ii. 17, in ii. 19 and ii. 21, and in other places here and there, the man who has realised the Self is said to have no action to do.
-
-(Objection):—Karma-Yoga is also taught here and there in the sections treating of the real nature of the Self, e.g., in ii. 18, 31, 47, &c. How, then, can Karma-Yoga be said to be impossible for a man who has realised the Self?
-
-(Answer):—It is so, because there is an opposition between right knowledge and illusory knowledge as well as between their effects. In iii. 3 it is said that the Sānkhyas who have realised the true nature of the Self apply themselves to devotion in the path of wisdom—ever dwelling in the actionless Self—as distinguished from devotion in the path of action which is intended for those who have not realised the Self. The man who has realised the Self has no longer any object to gain, since he has achieved all. In iii. 17 it is said that he has no more duties to perform. In such passages as iii. 4 and v. 6 Karma-Yoga is enjoined as an accessory to the acquisition of the knowledge of the Self, while in vi. 3 it is said that the man who has obtained right knowledge has no longer anything to do with Karma-Yoga. Further, in iv. 21 all action is denied to him except that which is required for bodily maintenance; and even with reference to such acts of hearing and seeing as may be required for mere bodily maintenance, the man who knows the true nature of the Self is directed in v. 8 always to meditate with a concentrated mind on the idea that ‘it is not I that do it.’ It is not possible to imagine even in a dream that the man who knows the Self can have anything to do with Karma-Yoga, so opposed to right knowledge and entirely based upon illusory knowledge. Wherefore it is the Samnyāsa and the Karma-Yoga of the man who has not realised the Self that are spoken of (in this connection) as leading alike to moksha. This Samnyāsa, which consists in renouncing a few actions only while yet there is an idea of agency,[^ms_5_1_4] is different from the one already spoken of, from the renunciation of all actions,—which is resorted to by the man who has realised the Self. The former becomes very difficult of performance as it is further associated with 'yama' and 'ni-yama' and the like (which are the various forms of self-control). Karma-Yoga is comparatively easier of performance and is therefore spoken of as the better of the two. Thus an examination of the meaning of the words in reply leads also to the same conclusion as has been arrived at before as regards the meaning of Arjuna's question.
-
-[^ms_5_1_4]: He thinks that he has yet to learn what the Vedāntas or the Upanishads teach, to reason about it and to meditate upon it. He has renounced only those actions which are specially enjoined on the grihasthas or the second religious order (āsrama). This sort of renunciation is thus partial and is meant to afford to the aspirant greater leisure to apply himself to the acquisition of spiritual wisdom.
-
-At the beginning of the Third Discourse, Arjuna, seeing that knowledge and action could not coexist in one man, asked the Lord "tell me that which is the better of the two;" and in reply the Lord declared decisively that devotion in the path of knowledge was meant for the Sànkhyas—the renouncers, the Saṃnyásins,—and that devotion in the path of action was meant for the Yogins. And from the statement "nor by mere renunciation does he attain perfection," (iii. 4) it is clear that, in the view of the Lord, renunciation with knowledge is a means of attaining perfection. And Karma-Yoga, too, must lead to perfection, inasmuch as it has been enjoined (iv. 42). Arjuna now asks with a view to know as to which one of them, Karma-Yoga or Saṃnyàsa, is better for a man who has no knowledge.
-
-Thou teachest renunciation of those actions which are enjoined in the sástras, and Thou teachest also that performance of those very actions is necessary. I have, therefore, a doubt as to which of them is better, performance of (prescribed) actions or renunciation of those actions. It is the better course which must be followed. Wherefore tell me conclusively that one,—it being impossible for one man to resort to both at the same time,—be it performance of actions or renunciation of actions, by which you think I may attain to perfection.
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -695,8 +661,5 @@ Thou teachest renunciation of those actions which are enjoined in the sástras, 
 
 <details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
 
-॥5.1॥ निर्वाय संशयं जिष्णोः कर्मसंन्यासयोगयोः। जितेन्द्रियस्य च यतेः पञ्चमे मुक्तिमब्रवीत्॥1॥  
-  
-अज्ञानसंभूतं संशयं ज्ञानासिना छित्त्वा कर्मयोगमातिष्ठेत्युक्तं तत्र पूर्वापरविरोधं मन्वानोऽर्जुन उवाच **संन्यासमिति।**यस्त्वात्मरतिरेव स्यात् इत्यादिनासर्वं कर्माखिलं पार्थ इत्यादिना च ज्ञानिनः कर्मसंन्यासं कथयसि। ज्ञानासिना संशयं छित्त्वा योगमातिष्ठेति पुनर्योगं च कथयसि। न च कर्मसंन्यासः कर्मयोगश्चैकस्यैकदैव संभवतः विरुद्धस्वरूपत्वात्। तस्मादेतयोर्मध्ये एकस्मिन्ननुष्ठातव्ये सति मम यच्छ्रेयः श्रेष्ठं सुनिश्चितं तदेकं ब्रूहि।
-
+॥5.1॥ अज्ञानसंभूतं संशयं ज्ञानासिना छित्त्वा कर्मयोगमातिष्ठेत्युक्तं तत्र पूर्वापरविरोधं मन्वानोऽर्जुन उवाच **संन्यासमिति।**यस्त्वात्मरतिरेव स्यात् इत्यादिनासर्वं कर्माखिलं पार्थ इत्यादिना च ज्ञानिनः कर्मसंन्यासं कथयसि। ज्ञानासिना संशयं छित्त्वा योगमातिष्ठेति पुनर्योगं च कथयसि। न च कर्मसंन्यासः कर्मयोगश्चैकस्यैकदैव संभवतः विरुद्धस्वरूपत्वात्। तस्मादेतयोर्मध्ये एकस्मिन्ननुष्ठातव्ये सति मम यच्छ्रेयः श्रेष्ठं सुनिश्चितं तदेकं ब्रूहि।
 </details>

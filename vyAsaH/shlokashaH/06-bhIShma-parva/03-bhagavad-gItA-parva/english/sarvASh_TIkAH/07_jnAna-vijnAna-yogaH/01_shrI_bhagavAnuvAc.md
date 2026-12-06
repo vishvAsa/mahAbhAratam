@@ -36,8 +36,6 @@ title = "01 श्री भगवानुवाच"
 
 The Blessed Lord said: Listen how, with the mind intent on Me, taking refuge in Me, and practising Yoga, O Pārtha (Arjuna), you will know Me in full, free from doubt.
 
-The true nature of the Self that is to be known has been declared together with Yoga. Now is being described the Divine Form that is to be worshipped.
-
 At the end of the last chapter it was said, "Of all yogis even, he who, possessed of faith, worships Me with his mind absorbed in Me, is in My opinion the greatest." Now, of what nature are You to whom worship is to be made? To answer this possible question the Blessed Lord with a view to describing His own nature, said: Listen how etc. He whose mind is intent, engrossed, on Me, the Lord; taking refuge in Me, to whom I am the sole refuge, and practising Yoga, listen how, listen to the knowledge—to be presently described—by which, you will know Me in full, i e., with all My manifestations, might, Lordship, etc., free from doubt, so as to leave no room for doubt.
 </details>
 

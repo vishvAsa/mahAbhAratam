@@ -1,0 +1,85 @@
++++
+title = "+रामानुजः"
++++
+
+<details><summary>रामानुजः</summary>
+
+अतीतेनाध्याय-त्रयेण प्रकृति-पुरुषयोर् विविक्तयोः संसृष्टयोश् च याथात्म्यं तत्-संसर्ग-वियोगयोश् च गुण-सङ्ग--तद्-विपर्यय-हेतुत्वम्, सर्व-प्रकारेणावस्थितयोः प्रकृति-पुरुषयोर् भगवद्-विभूतित्वम्, विभूतिमतो भगवतो विभूति-भूताद् अचिद्-वस्तुनश् चिद्-वस्तुनश् च बद्ध-मुक्तोभय-रूपाद् अव्ययत्व-व्यापन-भरण-स्वाम्यैर् अर्थान्तरतया पुरुषोत्तमत्वेन याथात्म्यञ् च वर्णितम्।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥16.1॥ तृतीय-षट्कस्य त्रिक-भेदादि-प्रकारः प्राग् एवास्माभिः प्रपञ्चितः।  
+तत्र त्रिक-भेदं प्रदर्श्य त्रिभिः सङ्गततया षोडशम् अवतारयितुं  
+तत्त्व-त्रय-विशोधन-परस्य त्रयोदशादि-त्रिकस्यार्थं क्रमाद् अनुवदति -- **अतीतेनाध्याय-त्रयेणे**ति।  
+**गुण-सङ्ग--तद्-विपर्यय-हेतुत्वम्** इति पाठः।  
+क-प्रत्यय-प्रयोगाभावे ऽप्य् अत्र बहुव्रीहित्वम् एवेति।
+</details>
+</details>
+
+अनन्तरम्, उक्तस्य कृत्स्नस्यार्थस्य स्थेम्ने शास्त्र-वश्यतां वक्तुं शास्त्र-वश्य--तद्-विपरीतयोर् देवासुर-सर्गयोर् विभागम् --
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+> इति गुह्यतमं शास्त्रम् \[15।20\]
+
+इति पूर्वाध्यायान्ते शास्त्रम् उपक्षिप्तम्।  
+"अनघ", "भारत" शब्दाभ्यां च तद्-अधिकारी सूचितः।  
+स एव हि
+
+> मा शुचः सम्पदं दैवीम् अभिजातोऽसि पाण्डव \[16।5\]
+
+इति वक्ष्यते।  
+तत्रोक्तार्थ-व्यवसायस्य शास्त्राधीनत्वात् पुरुषस्य शास्त्र-वश्यत्वं तावद् वक्तव्यम्।  
+तच् च --
+
+> तस्माच् छास्त्रं प्रमाणं ते कार्याकार्य-व्यवस्थितौ।  
+> ज्ञात्वा शास्त्र-विधानोक्तं कर्म कर्तुम् इहार्हसि \[16।24\]
+
+इत्य् अध्यायान्ते वक्ष्यति।  
+तद्-अर्थम् एव च पूर्वाध्यायान्त-सूचिताधिकारि-विशेष-विवेचनायात्रादौ दैवासुर-विभागोक्तिः।  
+तद्-अभिप्रायेण सङ्गृहीतं --
+
+> दैवासुर-विभागोक्ति-पूर्विका शास्त्र-वश्यता।  
+> तत्त्वानुष्ठान-विज्ञान-स्थेम्ने षोडश उच्यते॥ \[गी.सं.20\]
+
+इति। तद् एतत् सर्वम् अभिप्रेत्याह -- **अनन्तरम्** इति।
+
+**उक्तस्य कृत्स्नस्यार्थस्ये**ति -- वक्ष्यमाणस्यानुष्ठान-विवेकस्याप्य् उपलक्षणम्।  
+उक्तैकदेश-विशोधन-रूपत्वाद् वा तद्-अविवक्षा।  
+सङ्ग्रह-श्लोकोक्तानुष्ठानम् अपि **कृत्स्नस्ये**ति विशेषणेनान्तर्भावितम्।  
+हेयोपादेय-स्वभाव-कथनस्य हानोपादानार्थतया फलितम् आह -- **शास्त्र-वश्यतां वक्तुम्** इति।  
+शास्त्र-वश्यत्व-कथने दैवासुर-विभागोक्तिः कुत्रोपकुरुते? तत्राह -- **शास्त्र-वश्य--तद्-विपरीतयोर्** इति।  
+भगवद्-आज्ञा हि शास्त्रं; तद्-अनुवर्तिनो देवास् तेनानुगृह्यन्ते, अतस् तथा वर्तितव्यम्।  
+तद्-आज्ञातिक्रामिणो ऽसुरास् तेन निगृह्यन्ते, अतस् तथा न वर्तितव्यम् इति भावः।  
+नैसर्गिक-विरोध-द्योतनायात्र वक्ष्यमाण-सर्ग-शब्दोपादानम्।  
+विभागो ऽत्र गुण-क्रियादिभिर् वक्ष्यमाणैर् "यया स्वप्नं (सुप्तं) भयं शोकम्" \[18।35\] इत्यादिभिः।
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+Ṣrī Yamunāchārya, Gītārtha-Saṅgraha: (Stanza, 19). 'Natures Divine and Undivine', — is Sixteenth's lore To Law to bind; Truth's wisdom, and discipline sure.
+
+IN the preceding three Lectures (xiii-xiv-xv), the topics dealt with were:
+
+(1). The essential natures of matter and spirit (or soul) when separate, and when in conjunction;
+
+(2). That conjunction was the result of attachment to matter's qualities (guṇas), and that separation was the result of non-attachment thereto;
+
+(3). That matter and spirit,—in whatever condition they be,—both constitute Bhagavān's Glorious kosmos;
+
+(4). That Bhagavān, the Container (or Owner of such Glory, is distinct from the contained (or what is owned) viz: that which is comprised of the matter-stuff (achit) and the spirit-stuff (chit) of the twofold division,—the bound and the freed (souls),—inasmuch as He is possessed of such attributes and powers as (1) Infinity, (2) Pervasion, (3) Sustenance, and (4) Lordship, Paramount.
+
+In order now to strengthen conviction in all that has been said, adherence or submission to Ṣāstra's authority is inculcated. This is done by instituting a comparison between the Divine (Daiva)[^gov_16_1_1] and Non-divine (Āsura)[^gov_16_1_2] natures, found in creation who respectively profess and disown allegiance to Ṣāstra.[^gov_16_1_3]
+
+[^gov_16_1_1]: Vide: Bṛi: Up°: III-3
+
+[^gov_16_1_2]: Vide: Bṛi: Up°: III-3
+
+[^gov_16_1_3]: Vide note 2, p: 37.
+</details>

@@ -36,8 +36,6 @@ title = "01 श्री भगवानुवाच"
 
 The Blessed Lord said : He who does the prescribed work without caring for its fruit, is a Sannyāsi as also a Yogi, and not he who is without the (sacred) fire and without action.
 
-Even though the mind be purified, yet without meditation Liberation cannot result from mere renunciation (of action); hence the Yoga of meditation is expounded in this sixth (chapter).
-
 In order to explain in detail the Yoga referred to in brief at the end of the last chapter, the sixth chapter is begun. As the practice of knowledge preceded by renunciation of action has been depicted there as the main theme in the verses beginning with, “The self-controlled, embodied being, renouncing all actions through his mind” etc. (V. 13), and as performance of work is painful, lest one should commit the mistake of suddenly renouncing action the Blessed Lord, in order to prevent such a contingency, said, praising the way of action as superior to renunciation, in the two verses beginning with: He who etc. He who does the work prescribed as obligatory, without caring for or desiring its fruit, he is a Sannyāsi as also a Yogi, and not he who is without the (sacred) fire, i.e., who has renounced sacrificial rites called Ishta performed in the (sacred) fire, and without action, i.e., who has given up the philanthropic acts called Purta, performed without the aid of any fire.
 </details>
 

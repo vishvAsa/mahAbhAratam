@@ -16,27 +16,11 @@ title = "01 सन्न्यासस्य महाबाहो"
 
 Arjuna said : I wish, O Mighty-armed, to know distinctly the true nature of Sanyasa and that of Tyâga, O Hrishikesa, the slayer of Kesin.
 
-In all the foregoing chapters lie scattered the teachings about the means of gaining that knowledge which leads to Moksha, the highest good for man. They are all collected here to place them within the easy grasp of the dull-witted. Here is a description also of the effect of the three Gunas dealt with in Chapter XIV. Sanyasa and Yoga in the fifth, and the relinquishing of fruit (Tyâga) in the twelfth, have been stated to be the way leading to the highest purpose. To gain a conclusive notion of their nature Arjuna inquires :
+Sanyasa and Yoga in the fifth, and the relinquishing of fruit (Tyâga) in the twelfth, have been stated to be the way leading to the highest purpose. To gain a conclusive notion of their nature Arjuna inquires :
 
 V. Hrishika + Esa : the sole master and ruler of the organs. Sanyasa and Tyaga seem to convey the same idea. Hence the inquiry to know one distinct from the other. (1.)
 
 A. However the terms have different ideas to convey according to the intention of the speaker—says Sri Krishna in His reply.
-</details>
-
-<details><summary>उमर्जीकृष्णाचार्यः - भावप्रकाशः</summary>
-
-ननु ‘त्यागो हि पुरुषव्याघ्र त्रिविधः’ इत्यादिना त्यागादीनां गुणनिमित्तकभेदोऽप्युच्यते । तत्कथं साधनमित्येवोक्तमित्यत आह– अनुक्तं त्रैगुण्यमिति ॥ गुणनिमित्तकभेदमित्यर्थः । ननु चतुर्दशादौ त्रैगुण्यस्योक्तत्वात् पुनरुक्तिरित्यत उक्तम्– अनुक्त-मिति ॥ चतुर्दशाद्यनुक्तमित्यर्थः ॥ १ ॥
-</details>
-
-<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
-
-प्रणम्य यादवाचार्यगुरूणां पदपङ्कजे
-
-क्रियतेऽष्टादशाध्यायटीका **भावप्रदीपिका**
-
-॥ १ ॥
-
-॥ व्यर्थेति ॥ तथा च पुनरुक्तिरिति भावः । सङ्क्षिप्योपसंहरतीति ॥ तथा चोप-संहारार्थत्वान् न पुनरुक्तिरिति भावः । ननु ‘ज्ञानं कर्म च कर्ता च’ इत्यादिना त्रैगुण्यस्यापि वचनात् कथमन्याप्रतिपाद्यत्वेन साधनमेवोक्तम् इत्यतः ‘अनुक्तत्रैगुण्यवादी चायम्’ इति तात्पर्यं मनसि निधायाह– अनुक्तमिति ॥ चतुर्दशाध्यायादावनुक्तमित्यर्थः ॥
 </details>
 
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
@@ -46,51 +30,6 @@ A. However the terms have different ideas to convey according to the intention o
 **गीताक्षरार्थस्तु**– पूर्वाध्यायेषु तत्र तत्र यद् विप्रकीर्णतयोक्तं पुरुषार्थसाधनज्ञानसाधनं तन्मन्दानां बुद्ध्यारोहार्थं सङ्क्षेपेणास्मिन्नष्टादशाध्याये निरूप्यते । चतुर्दशाद्यनुक्तं त्रैगुण्यं चोच्यते । पूर्वं ‘सन्न्यासः कर्मयोगश्च निःश्रेयसकरावुभौ’, ‘सर्वकर्माणि मनसा सन्न्यस्यास्ते सुखं वशी’ इत्यादौ सन्न्यास उपदिष्टः । ‘त्यागाच्छान्तिरनन्तरम्,’ ‘त्यक्त्वा कर्मफलासङ्गं नित्यतृप्तो निराश्रयः’, ‘सर्वकर्मफलत्यागं ततः कुरु यतात्मवान्’ इत्यादौ त्यागश्च । तयोः स्वरूप-निर्धारणाय अर्जुनोऽपृच्छदित्युच्यते– अर्जुन उवाच सन्न्यासस्येति ॥
 
 सन्न्यासस्य च त्यागस्य च पृथग् इतरेतरविभागस् तत्त्वम् अनारोपितं रूपं वेदितुं ज्ञातुम् इच्छामि । हे महाबाहो हृषीकेश इन्द्रियप्रेरक केशिनिषूदन हयासुरनिबर्हण इति श्रीकृष्णस्य सम्बुद्धिः ॥ १ ॥
-</details>
-
-<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
-
-॥ पूर्वोक्तमिति ॥ पूर्वतनेष्वध्यायेषु विप्रकीर्णतयोक्तमित्यर्थः ॥ अनुक्तं त्रैगुण्यं चेति ॥ ‘कारणं गुणसङ्गोऽस्य’ (१३.२१) इत्यादिना त्रयोदशे, ‘सत्त्वं रजस्तम इति गुणाः प्रकृतिसम्भवाः’ (१४.५) इत्यादिना चतुर्दशादावुक्तादन्यदेव त्रैगुण्यमित्यर्थः ॥ वक्तीति ॥ ‘ज्ञानं कर्म च कर्ता च त्रिधैव गुणभेदतः’ इत्यादिना वक्तीत्यर्थः ॥ १ ॥
-</details>
-
-<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
-
-ननु ‘ज्ञानं कर्म च कर्ता च त्रिधैव गुणभेदतः’ इत्यादिना त्रैगुण्यस्यापि वचनात्कथमध्यायप्रतिपाद्यत्वेन साधनमेवोक्तमित्यतो ऽनुक्तत्रैगुण्यवादी चायमिति तात्पर्यं हृदि कृत्वाऽह– अनुक्तमिति ॥ चतुर्दशाध्यायानुक्तमित्यर्थः ।
-</details>
-
-<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
-
-एतदध्यायप्रतिपाद्यमाह– पूर्वोक्तेति ।
-</details>
-
-<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
-
-॥ अथ अष्टादशोऽध्यायः ॥ हरिः ॐ ॥ सर्वाध्यायोक्तधर्मस्य समासतो निर्णयात्मकोऽनुक्तत्रैगुण्यवादी चायम् ॥ १-२ ॥
-</details>
-
-<details><summary>राघवेन्द्रतीर्थः - भावदीपः</summary>
-
-॥ अथ अष्टादशोऽध्यायः ॥
-</details>
-
-<details><summary>पद्मनाभतीर्थः - प्रकाशिका</summary>
-
-अनेनाध्यायेन प्रतिपाद्यं दर्शयति ॥ सर्वेति ॥ ‘‘ज्ञानं कर्म च कर्ता च त्रिधैव गुणभेदत’’ इत्यादिचतुर्दशाध्यायाद्यनुक्तत्रैगुण्यवादी चायमध्याय इत्यर्थः ॥ १२ ॥
-</details>
-
-<details><summary>श्रीनिवासतीर्थः - न्यायदीपकिरणावली</summary>
-
-चतुर्दशादीति ॥ चतुर्दशाध्यायमारभ्य त्रैगुण्यकथनादत्रापि तदुक्तमात्रकथने पौनरुक्तयादत्र ज्ञानं कर्मच कर्ता च त्रिधैव गुणभेदत इत्यादिना तदनुक्तं त्रैगुण्यं चोच्यत इत्यर्थः ॥ १,२ ॥
-</details>
-
-<details><summary>सत्यप्रज्ञतीर्थः - न्यायदीपिकाभावप्रकाशः</summary>
-
-चतुर्दशाद्यनुक्तत्रैगुण्यं चेति । चतुर्दशाध्यायमारभ्यैव त्रैगुण्यकथनादिति भावः ॥ १२ ॥
-</details>
-
-<details><summary>सत्यनाथतीर्थः - वाक्यविवेकः</summary>
-
-अध्यायस्वरूपनिरूपणेन प्रतिपाद्यनिरूपणमपि कृतमिति भावेनाह । एतदध्यायेति । चतुर्दशाद्यनुक्तेति ॥ पूर्वाध्यायेष्वपि त्रैगुण्यस्वरूपं नोक्तं तथापि चतुर्दशाध्यायेषु प्रसङ्गसद्भावाद् वक्तव्यमपि नोक्तमिति शेषमालंब्य चतुर्दशाद्यध्यायेषु नोक्तमित्युक्तमिति बोध्यम् ॥१,२॥
 </details>
 
 <details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>

@@ -21,8 +21,6 @@ title = "01 श्री भगवानुवाच"
 
 The blessed Lord said: He is both Yogin and Sanyasin who not resorting to the fruit of action does what should be done, but not he who is without fire and without action.
 
-In verse 49 of the Second Adhyaya an account of Yoga has been promised. The Yoga which is to be dwelt upon in the next six chapters is the means of knowing the glorious Lord. It is of two kinds, viz. : (1) Karmayoga, how to perform duties and what their performance means; (2) Dhyanayoga, contemplation as a means of securing direct knowledge of God. Of these the first is an external and preliminary condition for knowledge; so it has been briefly described ( ) in the Second, and more fully in the Third and subsequent Chapters. Now as the result of Karmayoga and the immediate step towards knowledge--which step is about to be explained—Samadhiyoga briefly referred to in verse 27 of the preceding Chapter is fully expounded in this Adhayaya.
-
 Posture and other conditions are accessory to it and they will also be presently spoken of. However they are all meant to promote only Dhyana or contemplation, which therefore is the main topic for consideration. This topic is commenced in verse 5 ; first, in order to show that he who is well-practised and conformed in Sanyasayoga is really fit for this meditation, the Lord summarises the description of Sanyasa which consists in eschewing Love, Hate and other passions, and that of Yoga which is performing one's own duties as the worship of the Lord:
 
 V. Not resorting......action : not actuated by the consequences of action, i.e., without a motive. What should be done: duties which devolve upon one by virtue of his birth and station in life, i.e., what he may be bound to do in his Varna and Asrama. Both......Yogin: the same person unites in himself the merits of Sanyasa and Yoga together. Such a one is really fit for practising meditation.
@@ -82,11 +80,6 @@ A. The use of the terms Sanyasin and Yogin may cause the mistake that Sanyasa is
 <details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
 
 भाष्यमित्युुपलक्षणं मत्वाऽह– तत्साध्यत्वादिति ॥ कर्मयोग-साध्यत्वादित्यर्थः ॥ स्पर्शान् कृत्वा (५.२७) इत्यत्र ध्यानयोगस्योक्तत्वात् पुनरुक्तिदोषमा-शङ्क्याऽह– पञ्चमान्तेति ॥ विधातुमिति ॥ योगी युञ्जीत इत्यादिनेति योज्यम् ॥ प्राग्विवक्षितमिति ॥ ज्ञेयः स नित्यसन्न्यासी इत्यत्रेति भावः ॥ ननु कामहीनकर्मानुष्ठानं योगः, कामवर्जनं सन्न्यासः । ‘योगेन सह आह’ इति कथम् इत्यतोऽत्र योगशब्द एकदेशपर इति भावेनाऽह– ईश्वरेति ॥ १ ॥
-</details>
-
-<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
-
-स्पर्शान् कृत्वेति समाधेरुक्तत्वात्पुनरुक्तिदोष इत्यत आह– पञ्चमान्त इति ॥
 </details>
 
 <details><summary>नरहरितीर्थः - भावप्रकाशिका</summary>

@@ -36,8 +36,6 @@ title = "01 श्री भगवानुवाच"
 
 The Blessed Lord said : I shall tell you again the supreme knowledge—the best of all knowledges, knowing which all the sages have attained supreme felicity from hence.
 
-Refuting the independence of Prakriti and Purusha, in the fourteenth chapter is described at length the manifold phenomenal existence of the soul arising out of the association with the Gunas.
-
 It has been told in the last chapter, “What-ever being is born, animate and inanimate, know that, O best of Bharatas, to come from the mixing of the Kshetra and the Kshetrajna” (XIII. 26). By declaring that this union of the Kshetra and Kshetrajna does not take place independently, as held by the Sānkhyas, who do not posit an Ishvara (Lord), but solely through the will of the supreme Lord, in order to delineate the manifoldness of the world on account of the Guṇas, Sattva, etc., as stated in, "The cause of its birth from good and evil sources is its attachment to the Guṇas" (XIII. 21), the Lord (first) praises[^sr1] the subject-matter, to the above effect, that is going to be told in the two verses beginning with: I shall tell you etc. Supreme, devoted to the ultimate goal; knowledge, that by which a thing is known, i.e., teaching; I shall tell you that again in detail. What kind of knowledge? The best of all knowledges devoted to penance, rituals, etc., for this leads to Liberation. That is being told: Knowing, attaining, which (knowledge) all the sages, those devoted to contemplation, have gone to, attained, supreme felicity, Liberation, from hence, from the bondage of the body.
 
 [^sr1]: In order to make Arjuna attentive.

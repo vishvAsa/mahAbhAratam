@@ -145,7 +145,6 @@ On the other hand, \[If the opponent's view be that Knowledge is to be combined 
 </details>
 
 </details>
-
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -277,95 +276,6 @@ On the other hand, \[If the opponent's view be that Knowledge is to be combined 
 <details><summary>Mahadeva Sastri</summary>
 
 If it be thought by Thee that knowledge is superior to action, O Janârdana, why then dost Thou, O Kesava, direct me to this terrible action?
-
-The two aspects of wisdom—relating respectively to Pravritti and Nivritti, i.e., to the Path of Works and the Path of Renunciation—with which the Gîtâ-Sâstra is concerned have been pointed out by the Lord in the Second Discourse, speaking of them as wisdom concerning Sánkhya and wisdom concerning Yoga. From ii. 55 to the end of the Discourse, He has recommended renunciation of action to those who hold to the Sànkhya-buddhi (Sánkhya aspect of wisdom) and has added in ii. 72 that their end can be achieved by being devoted to that alone. And as to Arjuna, He has declared in ii. 47 that he should resort to works (karma) alone as based on Yoga-buddhi (the Yoga aspect of wisdom), while it has not been said that the Highest Good can be attained by that alone.[^ms_3_1_1] Seeing this, Arjuna is troubled in mind and therefore puts a question to the Lord. (III. 1, 2).
-
-[^ms_3_1_1]: Vide ii. 49—(A)
-
-This perplexity in Arjuna's mind is quite explicable. He thinks, "how might the Lord first describe to me—a devout seeker of Bliss—the direct means of attaining Bliss, namely adherence to the Sânkhya aspect of wisdom, and then command me to do action which is fraught with many a tangible evil and which is but an indirect and uncertain means of attaining Bliss? Arjuna's question, too points to this state of mind; and the Lord's words in reply to the question are explicable only when the sàstra makes such a distinction (between Sànkhya and Yoga) as has been described above.
-
-A certain commentator[^ms_3_1_2] interprets the meaning of Arjuna's question differently and explains the Lord's reply as opposed (to the question) in meaning. So also, he sums up the teaching of the Gîtà-sàstra in one way in the introductory portion of his commentary, while he interprets the question and answer in this connection in a different way.—How?—It is stated in the introduction that a simultaneous conjunction of knowledge and action for men in all stages of religious life is inculcated in the Gîtâ-sástra; and moreover a specific statement is made amounting to an emphatic denial of the doctrine that moksha can be attained by knowledge alone, i.e., without those works which are enjoined by the scriptures as obligatory throughout life. But here, in the Third Discourse, he makes out that devotion to only one of the two paths is taught. This is tantamount to saying that the very works which are enjoined by the scriptures as obligatory throughout life have to be renounced. How is it possible either for the Lord to teach such contradictions or for the disciple to accept them?
-
-[^ms_3_1_2]: The Vrittikâra is here referred to. Vide ante note on p. 16.
-
-That commentator may perhaps explain away the contradiction thus:—It is only to the grihasthas (to the order of married house-holders)—but not to other orders—that salvation by mere knowledge, preceded by the renunciation of works enjoined in the sruti and in the smriti, is denied.[^ms_3_1_3]
-
-[^ms_3_1_3]: In the iii. Discourse salvation by mere knowledge is said to be possible in the case of other orders. Thus, they hold, there is no contradiction.
-
-This, too, involves a self-contradiction. For, after declaring (in the introduction) that a simultaneous conjunction of knowledge and action is meant for all religious orders by the Gîtà-sàstra, how could he, in contradiction thereto, say here (in iii. Discourse) that salvation by mere knowledge is meant for some religious orders?
-
-Then the commentator may explain away the contradiction thus: It is with reference to the srauta-karma (action enjoined in the sruti) that the assertion is made that salvation by mere—i.e., unconjoined with the srautakarma—knowledge is denied to the grihasthas. The smárta-karma (action enjoined in the smṛiti) that is meant for a grihastha is ignored as if it were absent.[*] It is in this sense that salvation by mere knowledge is denied in the case of grihasthas.[‡]
-
-This also involves an absurdity. For, how is it possible for any intelligent man to believe that salvation by knowledge conjoined only with the smárta-karma is denied to a grihastha alone, but not to other orders? On the other hand, if, as a means of obtaining salvation, the smârta-karma should be conjoined with knowledge in the case of the saṃnyâsins—the fourth religious order,—then it follows [^ms_3_1_4] [^ms_3_1_5] that, for the grihasthas also, knowledge should be conjoined only with the smârta-karma, not with the srauta-karma.
-
-[^ms_3_1_4]: [*] Because it is of secondary importance to him.
-[^ms_3_1_5]: [‡] It may be further explained thus: The saṃnyàsins have renounced only the srauta-karma, but they have yet to do certain acts and be bound by certain restrictions as enjoined in the smṛiti. Thus a conjunction of knowledge with action as a means of obtaining salvation holds good in the case of saṃnyàsins. On the other hand, the srauta-karma is binding on a grihastha; that is to say, he cannot attain salvation by knowledge unconjoined with the srauta-karma. The smârta-karma which he is bound to do is only of secondary importance to him; and in the absence of the srauta-karma, which is of primary importance to him, the existence of the smàrta-karma may be ignored in his case. Thus, while a saṃnyásin can attain salvation by knowledge conjoined with the smârta-karma, a grihastha can obtain it by knowledge conjoined with the srauta-karma.
-
-Then, he may explain away the contradiction thus: it is only in the case of a grihastha that a conjunction (of knowledge) with both the srauta-karma and the smârta-karma—both being of equal importance to him—is necessary for salvation, whereas the samnyâsins can attain moksha by knowledge conjoined with the smârta-karma only.
-
-If so, too much exertion in the shape of both the srauta-karma and the smârta-karma, very painful in themselves, falls to the lot of the grihastha.
-
-The commentator in question may now say: Because of this multiplicity of exertion, salvation is attained only by a grihastha, but not by other religious orders who have not to do the nitya or obligatory srauta-karma. [^ms_3_1_6]
-
-[^ms_3_1_6]: According to a certain ritualistic school of Mîmâmsakas, renunciation of the srauta-karma is intended for those who are afflicted with physical disabilities, for the lame and the blind who cannot perform the complicated Vedic sacrifices according to prescribed rules. According to this view, the samnyâsins cannot attain moksha, as they have not performed the srauta-karma.
-
-This, too, is wrong; for, in all the Upanishads, in the Itihasas, in the Purâna, and in the Yoga-sâstra, renunciation of all karma is enjoined on the seeker of moksha as an accessory [^ms_3_1_7] to knowledge. Both in the sruti [§] and in the smṛiti, a gradual passage (through the three orders to the fourth order) is enjoined, as well as a sudden jump (from any one of the three to the fourth order).
-
-[^ms_3_1_7]: If samnyása were meant for the lame and the blind only, it could not have been meant as an accessory to knowledge. Hence that view is wrong. [§]: "On the completion of the student-life one should become an house-holder; then, leaving home, he should become a forest-dweller and then retire from the world. Or he may retire from the world when he is yet a student, or retire from the house or from the forest, whether he is engaged in austerities or not, whether he has completed or not the student's career, whether he has quenched the sacrificial fires or not. In short, the very day on which he may get disgusted with the world, the same day he should retire from it." Jábála-Upanishad, 4.
-
-If so—the commentator in question may retort—it follows that a conjunction of knowledge with action is necessary for all religious orders. [^ms_3_1_8]
-
-[^ms_3_1_8]: When it is said that all the religious orders are sanctioned by the śruti, the duties also that are assigned to them respectively are binding on them. A conjunction of knowledge with action is thus proved to be necessary in the case of all ásramas or religious orders.
-
-No, (we reply). For, renunciation of all action is enjoined on the seeker of moksha, as the following passages from the śruti show :
-
-“Having given up all desire for progeny, for wealth, and for the world, they lead a mendicant life.”—(Bri. Up. 3-5-1.)
-
-“Wherefore, of these austerities, renunciation, they say, is excellent.” “Renunciation alone excelled.” (Taittirîya-Up..4-79,78).
-
-“Not by action, not by progeny, not by wealth, but by renunciation, some attained immortality.” (Ibid. 4-12).
-
-“One may renounce the world when yet a student.” (Jâbâla-Upanishad, 4).
-
-The following passages from the smṛiti may also be quoted:—
-
-“Give up religion, give up irreligion. Give up truth, give up untruth. Having given up both truth and untruth, give up that [^ms_3_1_9] by which you give them up.” "Finding the saṃsâra (mundane existence) worthless and wishing to get at the essence, the unmarried grow quite weary of life and renounce the world."—(Bṛihaspati).
-
-[^ms_3_1_9]: Even that idea of personality which is implied in the thought, ‘I have abandoned these.
-
-Suka's teaching runs as follows:
-
-"By action a person is bound, and by wisdom he is released. Therefore, the sages who see the goal do no action." (Sántiparva, Mokshadharma, 241-7).
-
-Here (in the Bhagavad-gîtá) also we have, "Renouncing all actions by thought," &. (v. 12).
-
-Moksha, too, being no effect of an act, no action will avail a mumukshu, a seeker of moksha.
-
-(Objection):—The performance of obligatory duties is intended for the mere avoidance of the sin (of their omission).
-
-(Answer):—No. For, the sin arises only in the case of one who has not formally entered the fourth order, the order of saṃnyâsins. It is certainly (as the opponent must admit) not possible to imagine that a saṃnyâsin will incur sin by omitting the agni-kârya—worship of the sacred fire—as students (Brahmachârins) do thereby incur when they are not yet saṃnyàsins, i.e., when they have not formally renounced works.[^ms_3_1_10]
-
-[^ms_3_1_10]: It is admitted by all that a Brahmachârin alone incurs sin by omitting agnikârya (throwing fuel into the sacred fire) and the Vedic study, which are both enjoined only on the first order (âsrama). No sin in fact is incurred by any religious order of men neglecting the duties not enjoined on that order.
-
-Neither is it, indeed, possible to imagine the generation of sin—which is a bhâva or positive effect—out of the omission of the obligatory duties,—which is an abhâva or mere negation; for, that the generation of existence out of non-existence is impossible is taught by the sruti in the words "How can existence arise out of non-existence?" (Chhândogya-Upanishad, 6-2). If the Veda should teach what is inconceivable to us, viz., that evil arises from the omission of prescribed duties, it is tantamount to saying that the Veda conduces to no good and is therefore no authority; for, performance and non-performance alike would only produce pain. This would further lead to the absurd [^ms_3_1_11] conclusion that sastra or revelation is creative, not indicative, a conclusion which is acceptable to none. Hence no karma for samnyásins; and hence also the absurdity of a conjunction of knowledge and action.
-
-[^ms_3_1_11]: For, it is tantamount to saying that an abhàva which in itself cannot produce anything, is invested with a power to do so by the sâstra which is of absolute authority.
-
-Arjuna's question (in iii,) would also be inexplicable. If, in the Second Discourse, it was said by the Lord that both knowledge and action should be simultaneously conjoined in Arjuna himself, then his question in iii. 1. cannot be explained. If it was taught to Arjuna that both knowledge and action should be conjoined in him, knowledge which is superior to action must certainly have been meant for him. Then there could be no occasion for the question, or the blame, which is implied in Arjuna's words "then why dost Thou, O Kesava, direct me to this terrible action?" (iii. 1.) It can by no means be supposed that knowledge, the superior of the two, was forbidden to Arjuna alone by the Lord in His previous teaching,—in which case the question on the part of Arjuna distinguishing (one path from the other) might arise. If, on the other hand, it has been previously taught by the Lord that knowledge and action are intended for two distinct classes of men respectively, on the ground that a simultaneous devotion—on the part of one man—to knowledge and action was impossible owing to their mutual opposition, then the question (in iii. 1) becomes explicable. Even supposing that the question was asked from ignorance, the Lord's answer that devotion to knowledge and devotion to action are assigned to two distinct classes of men cannot be explained. Neither can the reply of the Lord be attributed to His ignorance. From this very answer of the Lord—that devotion to knowledge and devotion to action are assigned to distinct classes of persons—follows the impossibility of a conjunction of knowledge and action.
-
-Wherefore the conclusion of the Gîtâ and of all the Upanishads is this, that moksha can be obtained by knowledge alone, unaided (by action).
-
-If a conjunction of the two were possible (for one man), Arjuna's request to the Lord to teach him only one of the two, jnàna or karma, would be unaccountable. The Lord, moreover, emphatically teaches the impossibility of devotion to jnâna in the case of Arjuna, in the words "do thou therefore perform action only." (iv. 15).
-
-If it had been meant that knowledge and action should be conjoined, then the means of salvation would be one only; and, in that case, a groundless separation of knowledge from action would have been made by Arjuna declaring knowledge to be superior to action. If the two be regarded as constituting together a single means to a single end, they cannot at the same time be regarded to be distinct as producing distinct effects.[^ms_3_1_12] Neither could we account for what Arjuna said—"Why then dost Thou direct me to this terrible action?"—as if meaning to censure the Lord, on finding that He—for what reason Arjuna could not see clearly—had exhorted him to follow the unwholesome course of action after declaring that knowledge was superior to action.
-
-[^ms_3_1_12]: This may be explained with reference to the present case thus:— When knowledge and action are held to form together but one means to moksha, they cannot at the same time be supposed to become distinct as producing distinct effects. If this were possible, Arjuna's considering of the two as distinct from each other might find some justification.
-
-Now, if a conjunction of knowledge with the smārta-karma only were intended for all by the Lord and understood by Arjuna as so intended, how could we then justify the words of Arjuna[^ms_3_1_13] "why dost Thou direct me to this terrible action?"
-
-[^ms_3_1_13]: For, then, the Lord who had taught a conjunction of knowledge and action could not have enjoined mere action on Arjuna, and so there would be no occasion for Arjuna's complaint.
-
-Moreover,
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
@@ -406,5 +316,4 @@ Moreover,
 <details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
 
 ॥3.1॥ एवं तावत्अशोच्यानन्वशोचस्त्वम् इत्यादिना प्रथमं मोक्षसाधनत्वेन देहात्मविवेकबुद्धिरुक्ता। तदनन्तरंएषा तेऽभिहिता साङ्ख्ये बुद्धिर्योगे त्विमां शृणु इत्यादिना कर्म चोक्तम्। नच तयोर्गुणप्रधानभावः स्पष्टं दर्शितः। तत्र बुद्धियुक्तस्य स्थितप्रज्ञस्य निष्कामत्वनितयेन्द्रियत्वनिरहंकारत्वाद्यभिधानात्एषा ब्राह्मी स्थितिः पार्थ इति सप्रशंसमुपसंहाराच्च बुद्धिकर्मणोर्मध्ये बुद्धेः श्रैष्ठ्यं भगवतोऽभिमतं मन्वानोऽर्जुन उवाच **ज्यायसी चेदिति।** कर्मणः सकाशान्मोक्षान्तरङ्गत्वेन बुद्धिर्ज्यायस्यधिकतरा श्रेष्ठा चेत्तव संमता तर्हि किमर्थं तद्युध्यस्वेति तस्मादुत्तिष्ठेति च वारंवारं वदन्घोरे हिंसात्मके कर्मणि मां नियोजयसि प्रवर्तयसि।
-
 </details>

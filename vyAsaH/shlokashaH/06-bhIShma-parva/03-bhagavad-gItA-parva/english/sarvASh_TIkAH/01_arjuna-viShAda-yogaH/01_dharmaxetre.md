@@ -53,8 +53,6 @@ Dhritarâshtra said: What did my (people) and the Pândavas do, O Sañgaya! when
 
 <details><summary>Ganguli</summary>
 
-(This where is the Bhagavad Gita proper starts. I have added the chapter headings to aid in comparison with other translations, they are not part of the original Ganguli text.--John Bruno Hare)
-
 Dhritarashtra said,--"Assembled together on the sacred plain of Kurukshetra from desire of fighting what did my sons and the Pandavas do. O Sanjaya."
 </details>
 

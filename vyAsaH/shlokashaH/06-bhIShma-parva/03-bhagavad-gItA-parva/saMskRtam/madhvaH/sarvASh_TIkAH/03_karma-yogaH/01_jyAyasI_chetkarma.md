@@ -16,8 +16,6 @@ title = "01 ज्यायसी चेत्कर्मणस्ते"
 
 Arjuna said: If, in Thy judgment, knowledge is superior to action, O Janardana, why dost Thou, O Kesava (still) urge me on (1) to action, (2) to this terrible action?
 
-In the foregoing chapter the nature of the Supreme Lord and the soul has been discussed (12—40); the means of gaining that knowledge has been premised in 40 and described thereafter (45, &c.,) and slightly explained from 51. In this Adhyaya the aforesaid Yoga which consists of Nivritta Karma and becomes the way to wisdom is dwelt upon at greater length, so that the necessity for its observance may be impressed.
-
 With reference to the observation "Far inferior is this Karma, &c., (I, 49), Arjuna finds other doubts to set forth; accordingly he enquires:
 
 V. There are two questions here as indicated above. Terrible: because the battlefield is the occasion and place for the utmost display of animosity and other cruel passions. Arjuna's idea may be put thus: "As the Sruti declares, 'All these attain to abodes of happiness,' all the acts enjoined upon man, as well as this war enjoined upon the Kshatriya, are all of the Kamya class. O Sri Krishna, Thou hast also observed: 'Though slain, thou shalt attain to Svarga.' So, these are all inferior to the path of knowledge. On the other hand, the virtues required to be practised in the ascetic life are not spoken of as Kamya-Karma. Therefore, the duties attached to that life are of the A-Kamya class, i.e., are such as are not prompted by desires or undertaken for their fulfilment. They only lead to pure wisdom. It is then fit that I should be commanded to enter upon the ascetic life and to be constant in practising the virtues and duties proper to it. But it is not fit that I should be urged on to this terrible battle, the scene of atrocities committed from the worst of motives."
@@ -137,25 +135,6 @@ A. Should it be said that even this warfare is an action tending to the attainme
 तत्किं कर्मणि घोरे मां नियोजयसीति ॥’’
 
 दूरेणेति ॥ १ ॥
-</details>
-
-<details><summary>श्रीनिवासतीर्थः - न्यायदीपकिरणावली</summary>
-
-आत्मस्वरूपं ज्ञानसाधनं चोक्तं पूर्वत्र ज्ञानसाधनत्वेनाकर्म विनिन्द्यकर्मविधीयत उत्तराध्याय इति भाष्यं मनसि निधाय ज्ञानयोगशब्दयोरर्थमाह ॥ एषेति ॥ ईश्वरादीत्यादिपदेन जीवो गृह्यते ॥ ततो ऽध्यायपरिसमाप्तिपर्यन्तमिति ॥ एषा तेऽभिहिता सांख्ये बुद्धिर्योगेत्विमां ृणु इत्यादिनेति भावः । नचैवं द्वितीयाध्यायस्यैकवाक्यत्वानुपपत्तिः । साधनस्यैव प्राचुर्यात् । प्राचुर्येण प्रतिपादनमात्रेणाध्यायपादैकवाक्यतायाः सूत्रे व्यवस्थापितत्वात् । ज्ञानमित्यादितु प्रकरणभेदप्रदर्शनायोक्तमिति ॥ तत्स्वरूपज्ञानोपाय इति ॥ कर्मसमाधिलक्षणज्ञानोपाय इत्यर्थः ।
-
-इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः ।
-
-तानि सर्वाणि संयम्य युक्त आसीतः मत्पर इति ध्यानयोगस्यापि विहितत्वात् ॥ प्रागुक्तमेव कर्मयोगमिति ॥ प्रागुक्तं कर्मयोगमेवेत्यर्थः ॥ १२ ॥
-</details>
-
-<details><summary>सत्यप्रज्ञतीर्थः - न्यायदीपिकाभावप्रकाशः</summary>
-
-पूर्वाध्यायसङ्गतत्वेनेति । पूर्वोत्तराध्याययोर्भेदसिध्यर्थं स्वस्मिन्नेकवाक्यतासिध्यर्थं चेति शेषः । आत्मस्वरूपं ज्ञानसाधनं चोक्तं पूर्वत्रेति भाष्यं मनसि निधाय ज्ञानयोगशब्दयोरर्थमाह । ज्ञायत इतीति ॥ कर्मयोगमित्युक्तया सिद्धं योगविभागमाह । योगोऽपि द्विविध इति ॥ कर्मयोगापेक्षया विज्ञानस्यैव प्राधान्यात्कथं विशेषत इत्युक्तमित्यत आह । प्राचुर्येणेति ॥ तथा च प्रायिकत्वाच्चाध्यायानां पादानां च न विरोध इति सूत्रभाष्योक्तरीत्या कर्मयोगं प्रपञ्चयतीत्युक्तिरुपपन्नेति भावः ॥ १२ ॥
-</details>
-
-<details><summary>सत्यनाथतीर्थः - वाक्यविवेकः</summary>
-
-ननु ज्ञानयोगश्चोक्त इत्यनुपपन्नम् । ज्ञानस्य प्रागनभिधानाद् इत्यत आह । ज्ञायत इतीति । कृत्यल्युटो बहुलमिति स्मरणात् कर्मणि ल्युटि ज्ञानमिति रूपमिति द्रष्टव्यम् ॥ १२ ॥
 </details>
 
 <details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>

@@ -36,8 +36,6 @@ title = "01 श्री भगवानुवाच"
 
 The Blessed Lord said: This eternal Yoga I taught to Vivaswat, Vivaswat taught it to Manu and Manu taught it to Ikshvāku.
 
-The Lord Hari Himself praises the way of action (Karma-Yoga) in order to reveal (the true nature of) the manifestation and disappearance (of an Incarnation) and to discriminate between the two entities, 'That' and 'thou' (of the Vedic dictum, 'That thou art').
-
 Thus far, in the two (previous) chapters, the way of knowledge (Jnāna-Yoga) attained through the way of action (Karma-Yoga) has been declared as the means to Liberation. In order to elaborate that very thing through injunctions regarding accessories[^sr1] like, "Brahman is the ladle"[^sr2] etc. and through the discrimination of the two entities 'That' and 'thou', the Blessed Lord, praising it (this Yoga) at the very outset as traditionally handed down, said in the three verses beginning with: This etc. This Yoga which is eternal, as it yields eternal fruit, I taught of yore to Vivaswat, the Sun. He taught it to his son Manu Shrāddhadeva,[^sr3] and Manu again taught it to his son Ikshvāku.
 
 [^sr1]: One of the varieties of injunctions. Verse 24 of this chapter enjoins on one who sacrifices, to sublate the various paraphernalia of a sacrifice like the ladle, the oblations and fire, with the idea of Brahman, i.e., that all these things are

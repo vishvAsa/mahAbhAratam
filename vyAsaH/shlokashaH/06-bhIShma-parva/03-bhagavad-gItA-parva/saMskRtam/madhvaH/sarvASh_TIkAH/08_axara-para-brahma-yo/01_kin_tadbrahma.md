@@ -16,8 +16,6 @@ title = "01 किन् तद्ब्रह्म"
 
 Arjuna said: What is that Brahman, what is the Adhyatma, what is Karma, O Purushottama? And what is declared to be the Adhibhuta and what is spoken of as Adhidaiva?
 
-In this Adhyaya is mainly given the explanation of what has been referred to in the latter half of 29 and 30. Incidentally are dealt with the consequence of remembering the Lord at the departing hour, the means of securing such remembrance and the path leading to Brahman. Thus the sequence of this Adhyaya and the unity of the subject in itself are seen. The Lord's glory in that He is the object of such remembrance, the goal of attainment, forms the purport of this Adhyaya; so it has a place in the second group.
-
 Brahman has been above spoken of in the third person as something distant and unknown and this induces the supposition that Brahman is different from the glorious Lord Krishna. Again the description given in the first half of verse 30 supra seems to distinguish the knowledge of the Lord from that of Brahman. From such statements as 'Vâsudeva is Brahman,' it appears that the Lord Himself is Brahman. These varying statements having caused a doubt, Arjuna puts these questions.
 </details>
 

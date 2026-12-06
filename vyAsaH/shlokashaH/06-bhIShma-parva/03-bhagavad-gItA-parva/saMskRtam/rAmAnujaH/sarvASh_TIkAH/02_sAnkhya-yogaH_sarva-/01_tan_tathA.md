@@ -172,10 +172,6 @@ The line down to Śāntanu has many omissions. The full line is given in Profess
 
 7. Adopted from Davies.
 
-‘Wisdom:—(1) Soul’s' ternal'ty, (2) work of unselfishness,  
-‘And (3) mind-calm, Book Two taught, to cure his foolishness.’  
-Yogī S. Pārthasārathi Aiyangār.
-
 Sañjaya Continued :—
 </details>
 

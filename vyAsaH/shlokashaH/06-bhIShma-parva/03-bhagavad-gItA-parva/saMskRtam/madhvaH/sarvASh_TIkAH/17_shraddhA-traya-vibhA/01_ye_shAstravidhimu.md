@@ -16,8 +16,6 @@ title = "01 ये शास्त्रविधिमुत्सृज्य"
 
 Arjuna said: But what is the position or course, O Krishna, for those who without attending to the Sastraic rules, worship with faith alone, is it Satva, Rajas, or Tamas?
 
-In the fourteenth Adhyaya from verse 19 it has been said that all modifications are the effect of gunas. The same is here treated of at length by drawing the distinction between the various forms of Sraddha or faith, which are also caused by the gunas, between the kinds of food, Tapas, (austerity) and other courses of the different classes of souls, and by showing what is good or bad in each case.
-
 When it has been said that duties ought to be done with a proper knowledge of the rules of Sastra, Arjuna finds an opportunity to inquire what the course of procedure is for those who are ignorant of the rules of Sastra.
 
 V. The question is whether such people should be classed as Sátvikas, Râjasas or Tâmasas. (1.)
@@ -53,29 +51,9 @@ A. Indeed there are souls of all the three classes. So faith or Sraddha which ha
 **भावदीपिका**यां तु गुणभेदज्ञानमन्तरेण श्रद्धादिसाधनानुष्ठानासम्भवात् साधनमेवोक्तं भवतीत्यध्यायार्थप्रतिपादकभाष्यभाव उक्तः । ‘शास्त्रविधिं वेदविधानं श्रुतिस्मृतिचोदनां परित्यज्य’ इति शङ्करभाष्यं सपरिकरं हृदि कृत्वोक्तम् – इत्यर्थप्रतीतिमिति ॥ भाष्यस्थैवकारतात्पर्यमाह– अज्ञानमेवेति ॥ एवं च सति चैवं प्रतीतार्थस् त्यागरूपोऽर्थः । नाज्ञात्वेतीति ॥ ‘अर्थः’ इति शेषः ॥
 </details>
 
-<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
-
-गुणैर्भेदाः श्रद्धाहारयज्ञतपःप्रभृतीनामिति विग्रहमुपेत्याह– गुण-निमित्ता इति ॥ इत्युक्तत्वादिति ॥ ‘परिणामः सर्वोऽपि गुणकृतः’ इत्युक्तत्वाच्चतुर्दश इत्यर्थः ॥ प्रपञ्चनं किमर्थम् इत्यत आह– सात्विकानामिति॥ धर्माणामित्यर्थः ॥
-</details>
-
-<details><summary>रघूत्तमतीर्थः - भावबोधः</summary>
-
-॥ गुणनमित्ता इति ॥ अनेन गुणैर्भेदानिति विग्रहः श्रद्धादीना-मिति शेषः सूचितो भवति । इत्युक्तत्वादिति ॥ परिणामिकर्तारं गुणेभ्योऽन्यं न पश्यतीति व्याख्यातत्वादिति भावः ।
-</details>
-
 <details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
 
 एतदध्यायप्रतिपाद्यं दर्शयति– गुणेति ॥ गुणभेदज्ञान-मन्तरेण साधनानुष्ठानासम्भवात् साधनमेवोक्तं भवति । ये शास्त्रविधिमुत्सृज्य इत्यत्र हेयताबुद्ध्या विसर्ग इत्यन्यथाप्रतीतिनिरासायाह– शास्त्रेति ॥ प्राप्तस्यैव त्याज्यत्वात् कथमज्ञाने विसर्गशब्दः ? इत्यत आह– वेद इति ॥
-</details>
-
-<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
-
-॥ अथ सप्तदशोऽध्यायः ॥ हरिः ॐ ॥ सदसत्कर्मविवेकः ॥ १-२ ॥
-</details>
-
-<details><summary>राघवेन्द्रतीर्थः - भावदीपः</summary>
-
-॥ अथ सप्तदशोऽध्यायः ॥
 </details>
 
 <details><summary>राघवेन्द्रतीर्थः - गीताविवृतिः (यान्त्रिक-पाठः)</summary>

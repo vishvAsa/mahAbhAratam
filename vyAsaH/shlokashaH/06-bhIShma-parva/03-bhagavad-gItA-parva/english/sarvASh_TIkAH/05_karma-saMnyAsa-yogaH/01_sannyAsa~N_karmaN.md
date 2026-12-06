@@ -36,8 +36,6 @@ title = "01 सन्न्यासङ् कर्मणाम्"
 
 Arjuna said: O Krishna, You teach renunciation of actions and again action; tell (me) decisively that one of the two which is good for me.
 
-In the fifth chapter, the Lord, removing the doubt about the path of action and the renunciation of action, declares that Liberation is attained by the Sannyāsin who has conquered the senses.
-
 It has been stated (in the previous chapter): “Therefore, destroying this doubt born of ignorance with the sword of knowledge, take to Yoga (Karma-Yoga).” Arjuna who thought this to be inconsistent with what was taught earlier, said: O Krishna etc. You teach renunciation of actions for the man of knowledge in, “But that person who delights only in the Self” etc. (III.17) and “All action in their entirety” etc. (IV.33). Again You teach action (Yoga) in “Destroying this doubt with the sword of knowledge take to Yoga (action)” (IV.42). It is not possible for the same person to practise simultaneously renunciation of action and its performance, as they are self-contradictory. There-fore, since one of these two is to be practised, tell (me) decisively that one which is good for me.
 </details>
 

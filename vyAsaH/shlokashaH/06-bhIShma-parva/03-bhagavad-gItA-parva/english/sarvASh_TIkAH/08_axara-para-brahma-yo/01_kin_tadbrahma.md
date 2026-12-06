@@ -36,8 +36,6 @@ title = "01 किन् तद्ब्रह्म"
 
 Arjuna Said: 1. what is that Brahman, what is Adhyātma, and what is action, O best of men? What is called the Adhibhuta and what is said to be the Adhidaiva?
 
-Those whose mind is fixed on Sri Krishna alone know the Brahman, action, Adhibhuta. etc.—the Brahman, action, etc., mentioned thus (in the last chapter) are clearly explained in the eighth (chapter).
-
 Arjuna, who desired to know the real nature of the seven categories, viz., Brahman, Ahyātma, etc., which were mentioned by the Lord at the end of the last chapter, said in two verses beginning with: What is etc. The meaning (of this verse) is quite clear.
 </details>
 

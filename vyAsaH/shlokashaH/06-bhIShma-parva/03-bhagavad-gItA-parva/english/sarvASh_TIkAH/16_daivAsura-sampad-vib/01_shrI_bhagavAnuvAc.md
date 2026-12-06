@@ -38,8 +38,6 @@ Fearlessness, purity of heart, steadfastness in the Yoga of knowledge, charity, 
 
 The Blessed Lord said :
 
-In order to determine that persons who renounce demoniac wealth and take only to divine wealth are freed, these two (kinds of wealth) are distinguished in the sixteenth chapter.
-
 At the end of the last chapter it was said, "Knowing this, one becomes wise, and accomplished are all his duties, O descendant of Bharata." Now, who knows this Truth, and who does not? As an answer to this, the sixteenth chapter is begun to distinguish between a fit and an unfit aspirant after true knowledge. It is only when the object to be accomplished has been determined that the inquiry about a fit aspirant arises. As Kumarila Bhatta has said: "Only when a load that is to be carried by somebody has been weighed, can one fix who is to carry it."
 
 Now the divine wealth that characterizes a fit aspirant is being stated in the three verses beginning with: Fearlessness, etc. Fearlessness, absence of fear; purity of heart, perfect serenity of the mind; steadfastness in the Yoga of knowledge, steady devotion to the means for attaining Self-knowledge; charity, a proper apportionment of one's food; self-control, control of the external organs; sacrifice, performing rituals like Darshapurnamāsa according to one's fitness; study of the Vedas (Swādhyāya), teaching and reciting the Vedas, or it may mean repetition of holy names; austerity, that pertaining to the body etc., to be described in the next chapter; uprightness, straightforwardness;

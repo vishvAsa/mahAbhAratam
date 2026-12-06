@@ -4,35 +4,6 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>शङ्करः</summary>
 
-यो ऽयं योगो ऽध्याय-द्वयेनोक्तो ज्ञान-निष्ठा-लक्षणः,  
-स-संन्यासः कर्म-योगोपायः,  
-यस्मिन् वेदार्थः परिसमाप्तः प्रवृत्ति-लक्षणो निवृत्ति-लक्षणश् च,  
-गीतासु च सर्वास्व् अयम् एव योगो विवक्षितो भगवता ।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥4.1॥
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-॥4.1॥ पूर्वाभ्यामध्यायाभ्यां निष्ठाद्वयात्मनो योगस्य गीतत्वाद् वेदार्थस्य च समाप्तत्वाद् वक्तव्य-शेषाभावाद् उक्त-योगस्य कृत्रिमत्वशङ्का-निवृत्तये वंश-कथन-पूर्विका स्तुतिं भगवानुक्तवानित्याह **श्री-भगवान् इति।** तद् एतद् भगवद्-वचनं वृत्तानुवाद-द्वारेण प्रस्तौति **योऽयमिति।** उक्तम् एव योगं विभज्यानुवदति **ज्ञानेति।** संन्यासेनेतिकर्तव्यतया सहितस्य ज्ञानात्मनो योगस्य कर्माख्यो योगो हेतु-रतश् चोपायोपेय-भूतं निष्ठाद्वयं प्रतिष्ठापितमित्य् अर्थः। उक्ते योग-द्वये प्रमाणम् उपन्यस्यति **यस्मिन्निति।** अथवा  
-ज्ञान-योगस्य कर्म-योगोपायत्वम् एव स्फुटयति **यस्मिन्निति।** प्रवृत्त्या लक्ष्यते ज्ञायते कर्मयोगो निवृत्त्या च लक्ष्यते ज्ञान-योग इति विभागः। यद्यपि पूर्वस्मिन्नध्याय-द्वये यथोक्त-निष्ठा-द्वयं व्याख्यातं तथापि वक्ष्यमाणाध्यायेषु वक्तव्यान्तरमस्तीत्याशङ्क्याह **गीतासु** **चेति।**
-
-</details>
-
-<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
-
-कर्मयोगत्तै उबायमाग उडैय सन्नियासत्तुडऩ् कूडिय ञाऩनिष्ट्टै लक्षणमाऩ ञाऩ योगमाऩदु मुऩ् इरण्डु अत्तियायङ्गळिल् विळक्कप्पट्टदु। पिरविरुत्ति लक्षण, निविर्त्ति लक्षणमागिय वेदत्तिऩ् तात्पर्यम् ऎदिल् मुडिवडैगिऱदो अन्द योगत्तैप् पऱ्ऱि कीदै मुऴुवदुम् विळक्कमाग पगवाऩाल् कूऱप्पट्टदु। आगैयाल् वेदार्त्तम् पूर्णमाग मुडियप्पॆऱ्ऱ तागक् कॊण्डु पगवाऩ् वंस परम्बरैयैक् कूऱि अदै (ञाऩ निष्ट्टारूबत्तै) स्तुदि (पोऱ्ऱुगिऱार्) सॆय्गिऱार्।
-
-</details>
-
-</details>
-
-  
 अतः परिसमाप्तं वेदार्थं मन्वानस्  
 तं वंश-कथनेन स्तौति श्री-भगवान् —
 
@@ -157,7 +128,6 @@ And he, Vivasvan, praha, taught (this); manave, to Manu. Manu abravit, transmitt
 </details>
 
 </details>
-
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -231,8 +201,6 @@ And he, Vivasvan, praha, taught (this); manave, to Manu. Manu abravit, transmitt
 
 I taught this imperishable Yoga to Vivasvat ; Vivasvat taught it to Manu ; Manu taught it to Ikshvâku.
 
-This Yoga of Devotion to knowledge taught in the last two Discourses, accompanied with renunciation and attained by means of Karma-Yoga,—this Yoga in which the Vedic teaching regarding the life of activity and retirement (Pravṛitti and Nivṛitti) is comprehended,—it is this Yoga which forms the subject of the Lord's teaching throughout the Gîtâ. Thinking, therefore, that the Vedic Doctrine has been concluded, He extols it by relating its pedigree.
-
 The Blessed Lord said :
 
 This Yoga, treated of in the two preceding Discourses, I taught to the Sun (Vivasvat) at the commencement of Evolution in order to infuse strength into the kshatriyas, the rulers of the world. It is only when possessed of the strength of this Yoga, that they can protect the brâhmaṇas, the spiritual class. And when the spiritual and ruling classes are well maintained, it is possible to maintain the world. That Yoga is imperishable, because of its imperishable results. Indeed, Moksha, the fruit of this Yoga of complete devotion to right knowledge, never perishes. Vivasvat taught it to Manu; and Manu taught it to his son Ikshvâku the first ruler.
@@ -292,8 +260,5 @@ This Yoga, treated of in the two preceding Discourses, I taught to the Sun (Viva
 
 <details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
 
-॥4.1॥ आविर्भावतिरोभावावाविष्कर्तुं स्वयं हरिः। तत्त्वंपदविवेकार्थं कर्मयोगं प्रशंसति॥1॥  
-  
-एवंतावदध्यायद्वयेन कर्मयोगोपायो ज्ञानयोगोपायश्च मोक्षसाधनत्वेनोक्तः तमेव ब्रह्मार्पणादिगुणविधानेन त्वंपदार्थविवेकादिना च प्रपञ्चयिष्यन्प्रथमं तावत्परम्पराप्राप्तत्वेन स्तुवन्श्रीभगवानुवाच **इममिति** त्रिभिः। अव्ययफलत्वादव्ययं इमं योगं पुराहं विवस्वते आदित्याय कथितवान् स च स्वपुत्राय मनवे श्राद्धदेवाय प्राह स च मनुः स्वपुत्रायेक्ष्वाकवेऽब्रवीत्।
-
+॥4.1॥ एवंतावदध्यायद्वयेन कर्मयोगोपायो ज्ञानयोगोपायश्च मोक्षसाधनत्वेनोक्तः तमेव ब्रह्मार्पणादिगुणविधानेन त्वंपदार्थविवेकादिना च प्रपञ्चयिष्यन्प्रथमं तावत्परम्पराप्राप्तत्वेन स्तुवन्श्रीभगवानुवाच **इममिति** त्रिभिः। अव्ययफलत्वादव्ययं इमं योगं पुराहं विवस्वते आदित्याय कथितवान् स च स्वपुत्राय मनवे श्राद्धदेवाय प्राह स च मनुः स्वपुत्रायेक्ष्वाकवेऽब्रवीत्।
 </details>

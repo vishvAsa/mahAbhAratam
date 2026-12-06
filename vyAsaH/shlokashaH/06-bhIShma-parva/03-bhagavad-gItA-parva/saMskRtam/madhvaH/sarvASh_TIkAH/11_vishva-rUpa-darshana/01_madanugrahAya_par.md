@@ -16,7 +16,7 @@ title = "01 मदनुग्रहाय परमम्"
 
 Arjuna said : What word, out of compassion for me, the supreme secret called the Adhyatma, has been spoken by Thee, by that my present delusion is gone.
 
-At the close of the last preceding chapter the contemplation of the all-pervading form of the Lord has been briefly mentioned. That is not sufficient for proper comprehension so as to induce deep meditation. For that purpose a connected view of the all-pervading form is given in this chapter. Hence the sequence of this chapter, which as explaining a topic just mentioned differs from the previous one. Before he would request the imparting of further knowledge, Arjuna recapitulates what he has been taught.
+Before he would request the imparting of further knowledge, Arjuna recapitulates what he has been taught.
 
 V. Adhyatma : (Atma : the Lord) ; regarding the Lord ; treating of the Lord. Delusion, viz., my false attachment to kinsmen, &c. (1.)
 </details>
@@ -32,15 +32,6 @@ V. Adhyatma : (Atma : the Lord) ; regarding the Lord ; treating of the Lord. Del
 यत् त्वयोक्तं वचस्तेन मोहोऽयं विगतो मम ॥ १ ॥
 </details>
 
-<details><summary>श्रीनिवासतीर्थः - भावदीपिका</summary>
-
-प्रणम्य यादवाचार्यगुरूणां पदपङ्कजे ।
-
-कुर्म एकादशाध्यायटीकां **भावप्रदीपिका**म् ॥
-
-॥ अनुवादेनेति ॥ ‘अनुवादरूपेण’ इत्यर्थः ॥ १ ॥
-</details>
-
 <details><summary>सुमतीन्द्रतीर्थः - भावरत्नकोशः</summary>
 
 ‘एतदध्याय’ इत्यतः पूर्वं ‘पूर्वसङ्गतिं सूचयन्’ इति शेषः । तामेव भाष्यसूचितां सङ्गतिं व्यक्तीकर्तुं तदर्थमाह– दशमान्त इति ॥ ध्यानम् उपासनम् । ‘यथा’ इत्यस्यार्थः– यथाभूत इति ॥ ‘श्रुते’ इत्यस्य विशेष्यपूरणम््– व्याप्तरूप इति ॥ ध्यानं शक्यं भवतीति ॥ तथा च पूर्वाध्यायोक्तध्यानसमर्थनार्थत्वाद् अस्याध्यायस्य सिध्यति तेन सङ्गतिरिति भावः । ‘पश्य मे पार्थ रूपाणि’ इत्यादिना विश्वरूपस्य प्रदर्शनमेव कृतम्, न तु वचनम् । तत्कथं ‘तथाभूतस्वरूपस्थितिरुच्यते’ इत्युक्तिः? इत्यत उक्तम्– अर्जुनाय प्रदर्शितस्यानुवादेनेति ॥ एतच्च अध्यायविशेषणम् । उच्यते ‘अनेकबाहूदरवक्त्रनेत्रम्’ इत्यादिना । ‘मायादिना’ इत्यत्रादिशब्देन न्यायदीपिकोक्तं प्रधानं ग्राह्यम् ॥ १३ ॥
@@ -48,16 +39,6 @@ V. Adhyatma : (Atma : the Lord) ; regarding the Lord ; treating of the Lord. Del
 **गीताक्षरार्थस्तु** दशमान्ते ‘विष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्’ इति व्याप्तोपासनं संक्षेपेणोेक्तम् । न च संक्षेपेणोक्तस्य ध्यानं कर्तुं शक्यम्, बुद्धावनारोहात् । अतो यथाभूते व्याप्तरूपे विस्तरेण श्रुते ध्यानं शक्यं भवति तथाभूत-स्वरूपस्थितिर् अर्जुनाय प्रदर्शितस्यानुवादेन अनेनैकादशाध्यायेन विस्तरेणोच्यत इति, पूर्वाध्यायानन्तर्यम् अर्थभेदश्चेति द्रष्टव्यम् ।
 
 विश्वरूपं दिदृक्षुरर्जुनः प्रागुक्तमभिनन्दन् आहेत्युच्यते अर्जुन उवाच, मदनुग्रहायेत्यादि चतुःश्लोक्या । हे कमलपत्राक्ष, मदनुग्रहाय माम् अनुग्रहीतुं परमं निरतिशयं गुह्यं गोप्यम् अध्यात्मसंज्ञितम् आत्मानं भगवन्तं जीवं वाऽधिकृत्य स्थितमध्यात्मम्, तन्नामकम् आत्मज्ञानतदुपायकर्मयोग, समाधियोगप्रतिपादकम् ‘अशोच्यानन्वशोचस्त्वम्’ इत्यादि आषष्ठ-समाप्ति यद् वचस् त्वयोक्तं तेनायं बन्धुस्नेहादिरूपमोहो मम विगतः मत्तोऽपगतः ॥ १ ॥
-</details>
-
-<details><summary>राघवेन्द्रतीर्थः - भाष्य-भावदीपः</summary>
-
-॥ तथाभूतस्वरूपस्थितिरिति ॥ अस्य ‘उच्यते’ इत्यने-नान्वयः ॥ ‘अनुवादेन’ इति अध्यायविशेषणम् ॥
-</details>
-
-<details><summary>पद्मनाभतीर्थः - भावप्रदीपिका</summary>
-
-अध्यायप्रतिपाद्यमाह– यथेति ॥
 </details>
 
 <details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>

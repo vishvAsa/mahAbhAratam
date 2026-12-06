@@ -1,110 +1,8 @@
 +++
 title = "01 प्रकृतिम् पुरुषम्"
 +++
+
 <details><summary>शङ्करः</summary>
-
-सप्तमे अध्याये सूचिते द्वे प्रकृती ईश्वरस्य — त्रिगुणात्मिका अष्टधा भिन्ना अपरा, संसार-हेतुत्वात् ; परा च अन्या  
-जीव-भूता क्षेत्रज्ञ-लक्षणा ईश्वरात्मिका — याभ्यां प्रकृतिभ्यामीश्वरः जगद्-उत्पत्ति-स्थिति-लय-हेतुत्वं प्रतिपद्यते ।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥13.1॥
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-॥13.1॥ प्रथम-मध्यमयोः षट्कयोस्त्वं तत्-पदार्थावुक्तौ; अन्तिमस् तु षट्को वाक्यार्थ-निष्ठः सम्यग्धीप्रधानो ऽधुनारभ्यते। तत्र क्षेत्राध्यायमन्तिमषट्काद्यमवतितारयिषुव्यवहितं वृत्तं कीर्तयति -- **सप्तम इति।** प्रकृति-द्वयस्य स्वातन्त्र्यं वारयति -- **ईश्वरस्येति।** भूमिर् इत्यादिनोक्ता सत्त्वादि-रूपा प्रकृतिर् अपरेत्य्-अत्र हेतुम् आह -- **संसारेति।** इतस्त्व् अन्याम् इत्य्-आदिनोक्तां प्रकृतिमनुक्रामति -- **परा चेति।** परत्वे हेतुं सूचयति -- **ईश्वरात्मिकेति।** किम्-अर्थम् ईश्वरस्य प्रकृतिद्वयमित्याशङ्क्य कारणत्वार्थमित्याह -- **याभ्याम् इति।**
-
-</details>
-
-<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
-
-एऴावदु अत्यायत्तिल् ईस्वरऩुक्कु इरुविद प्रगिरुदि काण्बिक्कप्पट्टदु। मुदलिल् ऎट्टुविदमाग पिरिक्कप्पट्ट मुक्कुण स्वरूबमाऩ पिरगिरुदियाऩदु संसारत्तिऱ्कुक् कारणमाय् इरुप्पदाल् अबरा (ताऴ्मैयाऩदु). मेलुम् मऱ्ऱ परा(मेलाऩ) पिरगिरुदि जीवस्वरूबमाऩदु मऱ्ऱुम् ईस्वर स्वरूबमागिय क्षेत्रक्ञ स्वरूबऩ्।
-
-</details>
-
-</details>
-
-  
-तत्र क्षेत्र-क्षेत्रज्ञ-लक्षण-प्रकृति-द्वय-निरूपणद्वारेण तद्वतः ईश्वरस्य तत्त्व-निर्धारणार्थं क्षेत्राध्यायः आरभ्यते ।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आनन्दगिरिः</summary>
-
-वृत्तम् अनूद्य वर्तिष्यमाणाध्यायारम्भ-प्रकारम् आह -- **तत्रेति।**
-
-</details>
-
-<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
-
-इव्विरुविद पिरगिरुदियिऩाल् ईस्वरऩ् उलगिऩ् उऱ्पत्ति, स्तिदि, लयत्तिऱ्कुक् कारणत् तऩ्मैयै अडैगिऱाऩ्। इऩि क्षेत्रम्,क्षेत्रक्ञऩ् ऎऩ्ऱ लक्षणङ्गळुडऩ् कूडिय इरु पिर किरुदि निरुबणत्तिऩ् मूलमाग ईस्वरऩुडैय तत्तुवत्तै निच्च यमाग निर्णयम् सॆय्युम् पॊरुट्टु क्षेत्रक्षेत्रक्ञ अत्ति यायमाऩदु आरम्बिक्कप्पडुगिऱदु।
-
-</details>
-
-</details>
-
-  
-अतीतानन्तराध्याये च ‘अद्वेष्टा सर्व-भूतानाम्’ (भ. गी. १२ ।  
-१३) इत्य्-आदिना यावत् अध्याय-परिसमाप्तिः  
-तावत् तत्त्व-ज्ञानिनां संन्यासिनां निष्ठा यथा ते वर्तन्ते इत्य् एतत् उक्तम् ।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आनन्दगिरिः</summary>
-
-व्यवहितेन संबन्धम् उक्त्वा ऽव्यवहितेन तं विवक्षुरव्यवहितमनुवदति -- **अतीतेति।** निष्ठोक्तेति संबन्धः। निष्ठाम् एव व्याचष्टे -- **यथेति।** वर्तन्ते धर्म-जातम् अनुतिष्ठन्ति तथा पूर्वोक्तेन प्रकारेण सर्वम् उक्तम् इति योजना।
-
-</details>
-
-<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
-
-सॆऩ्ऱ अत्तियायत्तिल् अत्वेष्ट्टा सर्व पूदाऩाम्, ऎऩ् पदु मुदलियवैगळाल् अत्यायम् मुडियुम् वरैयिलुम् तत्तुव ञाऩिगळागिय सन्नियासिगळिऩ् निष्ट्टै ऎव्वाऱु उळ्ळऩ ऎऩ् पदु कूऱप्पट्टदु। मऱुबडियुम् ऎन्द तत्तुव ञाऩत्तै उडैयवर् कळागि कूऱप्पट्ट तर्मत्तै कडैप्पिडिप्पदऩाल् पगवाऩुक्कु पिरियमुडैयवर्गळाग आवार्गळ् ऎऩ्बदिऩ् पॊरुट्टु इन्द अत्यायमाऩदु आरम्बिक्कप्पडुगिऱदु।
-
-</details>
-
-</details>
-
-  
-केन पुनः ते तत्त्व-ज्ञानेन युक्ताः यथोक्त-धर्माचरणात् भगवतः प्रिया भवन्तीति  
-एवम्-अर्थश् च अयम् अध्यायः आरभ्यते ।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आनन्दगिरिः</summary>
-
-अव्यवहितम् एवानूद्य तेनोत्तरस्य संबन्धं संगिरते -- **केनेति।** तत्त्व-ज्ञानोक्तेरुक्तार्थेन समुच्चयार्थश् चकारः।
-
-</details>
-
-</details>
-
-  
-प्रकृतिश् च त्रिगुणात्मिका सर्व-कार्य-करण-विषया-कारेण परिणता पुरुषस्य भोगापवर्गार्थ-कर्तव्यतया  
-देहेन्द्रियाद्याकारेण संहन्यते ।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आनन्दगिरिः</summary>
-
-जीवानां सुख-दुःखादि-भेद-भाजां प्रतिक्षेत्रं भिन्नानां नाक्षरेणैक्यमित्याशङ्क्य संसारस्यात्म-धर्मत्वं निराकृत्य संघातनिष्ठत्वं वक्तुं संघातोत्पत्ति-प्रकारम् आह -- **प्रकृतिश् चेति।** भोगश् चापवर्गश् चार्थौ तयोर् एव कर्तव्यतयेति यावत्।
-
-</details>
-
-<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
-
-मुक्कुणात्मगमाऩ पिरक्रुदि ऎल्लाक् कारिय, करण विषया कारमाग परिणामम् अडैन्द पुरुषऩुक्कु पोगत्तै अडैवदऱ्कुम्, मोक्षत्तै अडैवदऱ्कुम् वेण्डियवै कळै सॆय्य वेण्डियदिरुप्पदाल् तेह, इन्दिरियम् मुदलिय आगारमाग ऒऩ्ऱु सेर्क्कप्पडुगिऱदु। इन्द सेर्क्कैदाऩ् इन्द सरीरम् अदै वर्णऩै सॆय्वदऱ्काग-
-
-</details>
-
-</details>
-
-  
-सो ऽयं सङ्घातः इदं शरीरम् ।   
-तद् एतत् भगवान् उवाच —
 
 ॥13.1॥ -- No Commentary
 
@@ -123,7 +21,6 @@ Many editions of the Bhagavadgita do not contain this sloka. If this sloka is in
 </details>
 
 </details>
-
 </details>
 
 <details><summary>रामरायः - १</summary>
@@ -140,15 +37,6 @@ Many editions of the Bhagavadgita do not contain this sloka. If this sloka is in
 प्रकृतेः, कारणावस्थ-प्रकृतेश् चापरिणतायाः सत्त्वात्।  
 एवं क्षेत्रज्ञः संसारी प्रमाता, तस्यैव ज्ञातृत्वात्।  
 पुरुषस् तु साक्षी, उदासीनत्वाद् इति पुरुष-क्षेत्रज्ञावपि द्वौ पदार्थावित्य् अभिप्रायात् पदार्थ-षट्क-प्रश्नो ऽर्जुनस्य युक्त इति।
-</details>
-
-<details><summary>Mahadeva Sastri</summary>
-
-In the Seventh Discourse two Prakṛitis (Natures) of the Supreme Lord were shown,—the one composed of the three guṇas and divided eightfold, forming the inferior (aparā) Prakṛiti, because of its being the cause of saṁsāra or mundane life; and the other, the superior (parā) Prakṛiti, forming the very life (jīva), the Kshetrajña or 'the Knower of Matter', being essentially one with the Lord Himself. And through these two Prakṛitis, the Lord becomes the cause of the origin, sustenance and dissolution of the Universe. Now this discourse on Kshetra (Matter) is commenced with a view—by way of describing the two Prakṛitis of Kshetra and Kshetrajña—to determine the essential nature of their possessor, the Lord (Īśvara).
-
-Again, in the last preceding discourse, from verse 13 to the end, the path of the saṁnyāsins who possess the knowledge of Truth,—i.e., what sort of life they lead,—has been described. Now arises the question: Possessed of what sort of knowledge of truth do they become dear to the Lord by following the rule of life set forth above?—The present discourse is also intended as an answer to this question.
-
-That Prakṛiti which is composed of the three guṇas transforms itself into all objective forms, such as the bodies (kārya), the senses (karaṇa), and sense-objects (vishaya), and is combined into various aggregates of the body and the senses, to subserve the two ends of Purusha or Spirit, viz., enjoyment and liberation. Such an aggregate is this, our body. In reference to this body, the Lord says:
 </details>
 
 <details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>

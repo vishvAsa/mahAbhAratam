@@ -36,8 +36,6 @@ title = "01 श्री भगवानुवाच"
 
 The Blessed Lord said: Hear again, O Mighty-armed one, My supreme word, which I, wishing your welfare, shall tell you who take delight in it.
 
-The glories of the Lord have previously been stated in brief in chapters seven, etc. In the tenth these are being expanded for the vision of God in everything.
-
 Thus in the three chapters, the seventh and the next two, the form of the Lord which is to be worshipped has been determined. And His glories have been briefly stated in the seventh chapter in, 'I am, O son of Kunti, sapidity in waters', etc. (VII. 8) and the following verses. In the eighth chapter in the verse, "What is that Brahman, what is Adhyātma", etc. (VIII. 1) and the next one seven entities have been introduced by Arjuna. They are verily glories of the Lord, since it is mentioned, "Those who know Me together with what concerns beings", etc. (VII. 30). In the ninth chapter in, "I am Kratu, I am Yajna", etc. (IX. 16( and the following verses, His glories have been pointed out. Now in order to delineate those very glories and state that devotion to the Lord must be practised, the Blessed Lord said: Hear again, etc. O mighty-armed one, one whose hands are mighty, dexterous in the performance of one's duty like fighting, and service to the great, hear again My word. What kind of word? Supreme word, word relating to the supreme Truth, which I, wishing your welfare, shall tell you who take delight in My words as in nectar.
 </details>
 

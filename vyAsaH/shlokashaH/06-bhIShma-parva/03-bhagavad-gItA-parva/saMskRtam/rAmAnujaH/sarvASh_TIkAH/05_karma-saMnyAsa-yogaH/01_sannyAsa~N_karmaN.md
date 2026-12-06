@@ -4,36 +4,6 @@ title = "01 सन्न्यासङ् कर्मणाम्"
 
 <details><summary>रामानुजः</summary>
 
-चतुर्थे ऽध्याये कर्म-योगस्य ज्ञानाकारता-पूर्वक-स्वरूप-भेदो ज्ञानांशस्य च प्राधान्यम् उक्तम्;  
-ज्ञान-योगाधिकारिणो ऽपि कर्म-योगस्यान्तर्गतात्म-ज्ञानत्वाद् अप्रमादत्वात् सुकरत्वान् निरपेक्षत्वाच् च ज्यायस्त्वं तृतीय एवोक्तम्।  
-इदानीं कर्म-योगस्यात्म-प्राप्ति-साधनत्वे ज्ञान-निष्ठायाश् शैघ्र्यं,  
-कर्म-योगान्तर्गताकर्तृत्वानुसन्धान-प्रकारं च प्रतिपाद्य तन्-मूलं ज्ञानं च विशोध्यते॥
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>वेङ्कटनाथः</summary>
-
-अथ पञ्चमस्यांशतस् तृतीय-चतुर्थाभ्यां सङ्गति-प्रदर्शनायोक्तानुक्तांश-विवेकेन  
-पञ्चमस्यानुक्तांशे तात्पर्य-प्रदर्शनाय चाह -- **चतुर्थे ऽध्याय** इति।  
-**कर्म-योगस्य ज्ञानाकारतेत्य्** आदिकं चतुर्थाध्याय-प्रधानार्थो ऽयम् इति द्योतनार्थं सङ्गति-प्रदेश-प्रदर्शनार्थं च।  
-**तृतीय एवेति** कर्तव्यतोपदेश-लक्षण एवेत्य् अर्थः।  
-पञ्चमार्थम् आह -- **इदानीम्** इति।  
-अत्रैवं सङ्ग्रह-श्लोकः --  
-
-> कर्म-योगस्य सौकर्यं शैघ्र्यं काश्चन तद्विधाः।  
-> ब्रह्म-ज्ञान-प्रकारश् च पञ्चमाध्याय उच्यते॥ (गी.सं.9)  
-
-इति।  
-अत्र "सौकर्यं शैघ्र्यम्" इति सङ्गृहीतत्वे ऽपि भाष्ये शैघ्र्य-मात्र-वचनं  
-सौकर्यस्य तृतीयाध्यायोक्तस्यैवानुवादः पञ्चमे शैघ्र्यौपयिकतया क्रियत इति ज्ञापनार्थं;  
-शैघ्र्यं तु तत्रानुक्तत्वाद् अत्र साक्षात् प्रतिपाद्यम्।  
-"काश्चन तद्विधाः" "ब्रह्म-ज्ञान-प्रकारश् च" इत्य् उभयोर् व्याख्यान-रूपेण **कर्म-योगेत्यादिना** तृतीय-चतुर्थाभ्याम् अंशतः सङ्गतिर् उक्ता भवति।  
-**ज्ञान-निष्ठाया** इति पञ्चमी।  
-तत्र **प्रकार**-शब्देन **विशोध्यत** इति वचनाच् चानुक्तांश-तात्पर्येणापौनरुक्त्यं दर्शितम्।  
-**तन्-मूलं ज्ञानम्** इति विपाक-दशापन्न-ज्ञानं विवक्षितम्।
-</details>
-</details>
-
 ॥5.1॥ अर्जुन उवाच -- **कर्मणां सन्न्यासं** ज्ञान-योगं **पुनः** कर्म-**योगं च शंससि।**
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -110,16 +80,6 @@ Therefore, of these two, Jnana Yoga and Karma Yoga - tell me precisely which by 
 [^gov_v_5_1_1]: See note 4, p-15.
 
 Thus closes Discourse Four, named, Jñāna-Yoga, or the Path of Knowledge With Śrī Rāmānuja's Commentary thereon. Between Śrī Kṛishṇa and Arjuna, In the Science of Yoga, In the Divine Knowledge of the Upanishads Or the Chants of Bhagavān. The Bhagavad-Gīta.
-
-‘To show, that mode of works, bings soon the fruit, to men, Book Five begins, and then dwells on the Brahma-Ken.’
-
-IN Lecture Four, the wisdom-(or knowledge) aspect of Karma-Yoga was treated of, with special reference to the importance of the wisdom-element in it.
-
-In Lecture Three, it was shown that even to the person who may be qualified to practise Jñāna-Yoga, Karma-Yoga (or method of works) was still preferable, inasmuch as jñāna or ātma-wisdom is involved therein; inasmuch as works are destitute of accidents (such as attend jñāna-yoga), easy to perform, and constitute per se an independent Means.
-
-In the Present (Fifth) Lecture, Karma-Yoga is examined in its character of expeditiousness as compared with Jñāna-Yoga,—in effecting ātma-attainment; and as to how it should be practised by eliminating the element there-from of ones' being the actor.
-
-How jñāna (wisdom) is seen from this stand-point is also investigated.
 
 Questions Arjuna:—
 

@@ -21,8 +21,6 @@ title = "01 श्री भगवानुवाच"
 
 The blessed Lord said: This, verily the profoundest secret, Gnana with Vignana, I shall declare to thee, the uncarping; which, having known, thou shalt be freed from evil.
 
-At the close of the Seventh Adhyaya the glorious Lord has been briefly mentioned by the expressions, Sâdhibhuta etc., and in this chapter His glory is more fully explained. However it should not be supposed that this chapter should be placed immediately after the Seventh; for the further exposition of the topic is possible only after the terms Adhibhuta, &c., are clearly explained, which has been done in the Eighth.
-
 A. The most wonderful glories of the Lord are about to be described. To enlist undivided attention, the topic itself is praised at the outset.
 
 V. The profoundest secret: that which is to be very carefully kept from the unworthy. Gnana: what ought to be known, Vignana: what ought to be known more fully. The uncarping: one that is free from jealousy and other evil tendencies. This attribute is intended to define those that are worthy of sacred trust to be reposed in them. (1)

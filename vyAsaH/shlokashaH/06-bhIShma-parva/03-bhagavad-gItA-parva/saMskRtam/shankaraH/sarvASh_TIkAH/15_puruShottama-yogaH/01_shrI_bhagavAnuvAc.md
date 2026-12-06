@@ -4,70 +4,6 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>शङ्करः</summary>
 
-यस्मात् मद्-अधीनं कर्मिणां कर्म-फलं ज्ञानिनां च ज्ञान-फलम् , अतः भक्ति-योगेन मां ये सेवंते ते मम प्रसादात् ज्ञान-प्राप्ति-क्रमेण गुणातीताः मोक्षं गच्छन्ति ।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-॥15.1॥
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-॥15.1॥ ज्ञानेन गुणात्यये दर्शिते नाशित्वे तेषां विना ज्ञानेनानत्ययादनाशित्वे तेनापि तद् योग्यत्वान्न ज्ञानं गुणात्यय-हेतुर् इत्य् आशङ्कां निरस्य साक्षाद् एव श्रवणादिहेतुं संन्यासं विधित्सुर् ब्रह्मत्वस्य परम-पुरुषार्थतां च विवक्षुरध्यायान्तरमारभते -- **यस्माद् इति।** कर्मिणो ज्ञानिनश् च शास्त्रे ऽधिकृतास् तत्र कर्मिणां कर्मानुकूलं फलम् ईश्वरायत्तं-फलम् अत उपपत्तेः इति न्यायाज्ज्ञानिनाम् अपि तत्-फलम् ईश्वरायत्तम् एव ततो ह्यस्य बन्ध-विपर्ययौ इत्य्-उक्तत्वाद्; यस्माद् एवं तस्माद्ये भक्त्य्-आख्येन योगेन मामेव सेवन्ते ते मत्-प्रसाद-द्वारा ज्ञानं प्राप्य गुणातीताः मुक्ता भवन्तीति स्थितमित्यर्थः।
-
-</details>
-
-<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
-
-ऎदऩाल् कर्मम् सॆय्बवर्गळुक्कु कर्मबलऩुम्, ञाऩिगळुक्कु ञाऩबलऩुम् ऎऩ्ऩुडैय अदीऩमाग इरुक्किऱदो अदऩाल् ऎऩ्ऩै पक्तियोगत्ताल् ऎवर्गळ् सेविक्किऩ्ऱार्गळो अवर्गळ् ऎऩ्ऩुडैय पिरसादत्ताल् किरममाग ञाऩम् अडैवदिऩ् वायिलाग कुणङ्गळैक् कडन्दु मोक्षत्तै अडैगिऩ्ऱऩर्। अव्वाऱु इरुक्कैयिल् आत्मदत् तुवत्तै नऩ्ऱाग अऱिन्दवर्गळैप् पऱ्ऱि कूऱवुम् वेण्डुमो? आगैयाल् अर्जुऩऩाल् आत्मदत्तुवत्तैप् पऱ्ऱि केट्का विट्टालुम् अदैप्पऱ्ऱि विळक्कुवदऱ्कु इच्चै उळ्ळवरागिक् कूऱुगिऱार्। ऊर्त्वमूलम् मुदलिय सुलोगङ्गळाल्।
-
-</details>
-
-</details>
-
-  
-किमु वक्तव्यम् आत्मनः तत्त्वम् एव सम्यक् विजानन्तः  
-इति अतः भगवान् अर्जुनेन अपृष्टो ऽपि आत्मनः तत्त्वं विवक्षुः  
-उवाच ‘ऊर्ध्वम् ऊलम्’ इत्य्-आदिना ।
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>आनन्दगिरिः</summary>
-
-ये त्वात्मनस्तत्त्वम् एव संदेहाद्यपोहेन जानन्ति ते तेन ज्ञानेन गुणातीताः सन्तो मुक्तिं गच्छन्तीति किमु वक्तव्यम् इत्यर्थ-सिद्धम् अर्थम् आह -- **किमु वक्तव्यम् इति।** आत्म-तत्त्वाज्ञानं यतः संसार-हेतुः; ज्ञानं मोक्षानुकूलमतो ऽर्जुनेन किं तद् इत्य् अपृष्टम् अपि तत्त्वं भगवानुक्तवान् प्रश्नाभावे ऽपि तस्य तद्व्युत्पादनाभिमानादित्याह -- **अति इति।**
-
-</details>
-
-</details>
-
-  
-तत्र तावत् वृक्ष-रूपक-कल्पनया वैराग्य-हेतोः संसार-स्वरूपं वर्णयति — विरक्तस्य हि संसारात् भगवत्-तत्त्व-ज्ञाने अधिकारः, न अन्यस्येति ॥
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>हरिकृष्णदासः</summary>
-
-यहाँ पहले वैराग्यके लिये वृक्षस्वरूपकी कल्पना करके; संसारके स्वरूपका वर्णन करते हैं क्योंकि संसारसे विरक्त हुए पुरुषको ही भगवान्का तत्त्व जाननेमें अधिकार है; अन्यको नहीं। अतः श्रीभगवान् बोले --, ( यह संसाररूप वृक्ष ) ऊर्ध्वमूलवाला है।
-
-</details>
-
-<details><summary>आनन्दगिरिः</summary>
-
-तत्त्वे विवक्षिते किम् इति संसारो वर्ण्यते तत्राह -- **तत्रेति।** अध्यायादिः सप्तम्य्-अर्थः। वैराग्यम् अपि किम् इति मृग्यते तत्राह -- **विरक्तस्येति।**
-
-</details>
-
-<details><summary>सुदर्शन-राम-सुब्रह्मण्य-राजा (तमिऴ्)</summary>
-
-संसारत्तिल् विरक्ति उळ्ळवऩुक्के पगवाऩुडैय तत्वञाऩत्तिल् अदिगारम् मऱ्ऱवर्गळुक्कु अल्ल ऎऩ्बदाल् मररूबमाग कल्बऩै सॆय्दु वैराक्कियम् एऱ्पडुवदऱ्काग संसारत्तिऩ् स्वरूबत्तै विळक्कुगिऱार्।
-
-</details>
-
-</details>
-
 ॥15.1॥ -- **ऊर्ध्वमूलं** कालतः सूक्ष्मत्वात् कारणत्वात् नित्यत्वात् महत्त्वाच्च  
 ऊर्ध्वम् उच्यते ब्रह्म अव्यक्तं माया-शक्तिमत्; तत् मूलं अस्येति सो ऽयं संसार-वृक्षः ऊर्ध्वमूलः।
 
@@ -343,7 +279,6 @@ An imagery of the other parts of that very Tree of the World is being presented:
 </details>
 
 </details>
-
 </details>
 
 <details><summary>नीलकण्ठः</summary>
@@ -412,10 +347,7 @@ An imagery of the other parts of that very Tree of the World is being presented:
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥15.1॥ पूर्वाध्याये भगवता संसार-बन्ध-हेतून् गुणान् व्याख्याय तेषामत्ययेन ब्रह्म-भावो मोक्षो मद्-भजनेन लभ्यत इत्य् उक्तंमां च योऽव्यभिचारेण भक्ति-योगेन सेवते।  
-स गुणान् समतीत्यैतान् ब्रह्म-भूयाय कल्पते इति।  
-तत्र मनुष्यस्य तव भक्ति-योगेन कथं ब्रह्म-भाव इत्य् आकाङ्क्षायां स्वस्य ब्रह्म-रूपताज्ञापनाय सूत्र-भूतो ऽयं श्लोको भगवतोक्तः-ब्रह्मणो हि प्रतिष्ठाहममृतस्याव्ययस्य च। शाश्वतस्य च धर्मस्य सुखस्यैकान्तिकस्य च इत्य् अस्य सूत्रस्य वृत्ति-स्थानीयो ऽयं पञ्चद् अशोध्याय आरभ्यते।  
-भगवतः श्री-कृष्णस्य हि तत्त्वं ज्ञात्वा तत्-प्रेम-जननेन गुणातीतः सन् ब्रह्म-भावं कथम् आप्नुयाल् लोक इति; तत्र ब्रह्मणो हि प्रतिष्ठाहमित्यादि-भगवद्-वचनमाकर्ण्य मम तुल्यो मनुष्यो ऽयं कथम् एवं वदतीति विस्मयाविष्टमतिभयाल्लज्जया च किंचिद् अपि प्रष्टुम् अशक्नुवन्तम् अर्जुनम् आलक्ष्य कृपया  
+॥15.1॥ भगवतः श्री-कृष्णस्य हि तत्त्वं ज्ञात्वा तत्-प्रेम-जननेन गुणातीतः सन् ब्रह्म-भावं कथम् आप्नुयाल् लोक इति; तत्र ब्रह्मणो हि प्रतिष्ठाहमित्यादि-भगवद्-वचनमाकर्ण्य मम तुल्यो मनुष्यो ऽयं कथम् एवं वदतीति विस्मयाविष्टमतिभयाल्लज्जया च किंचिद् अपि प्रष्टुम् अशक्नुवन्तम् अर्जुनम् आलक्ष्य कृपया  
 स्व-स्वरूपं विवक्षुः श्री-भगवानुवाच -- तत्र विरक्तस्यैव संसाराद् भगवत्-तत्त्व-ज्ञाने ऽधिकारो नान्यथेति पूर्वाध्यायोक्तं परमेश्वराधीन-प्रकृति-पुरुष-संयोग-कार्यं संसार-वृक्ष-रूप-कल्पनया वर्णयति वैराग्याय।  
 प्रस्तुत-गुणातीतत्वोपायत्वात् तस्य -- ऊर्ध्व-मूलम् इति।  
 ऊर्ध्वम् उत्कृष्टं मूलं कारणं स्व-प्रकाश-परम् आनन्द-रूपत्वेन नित्यत्वेन च ब्रह्म; अथवोर्ध्वं सर्व-संसार-बाधेऽप्यबाधितं सर्व-संसार-भ्रमाधिष्ठानं ब्रह्म तद् एव मायया मूलमस्येत्यूर्ध्वमूलम्।  
@@ -725,15 +657,10 @@ An imagery of the other parts of that very Tree of the World is being presented:
 
 The Blessed Lord said: They speak of the indestructible Asvattha having its root above and branches below, whose leaves are the metres. He who knows it knows the Vedas.
 
-Because all living beings are dependent on Me for the fruits of (their) actions, and the wise for the fruit of their knowledge, therefore those who serve Me with Bhakti-Yoga (Devotion of Love) cross beyond the guṇas by My Grace, through the attainment of knowledge, and attain liberation (moksha); much more so those who rightly understand the real nature of the Self. Wherefore the Lord proceeds in the present discourse to teach the real nature of the Self, though unasked by Arjuna.
-
-First he describes the nature of saṁsâra or mundane existence by a figurative representation as a tree[^ms_15_1_1] in order to produce vairâgya or absence of all attachment. For, he alone who is free from all attachment, and no other person, is fit for attaining the knowledge of the real nature of the Lord.
-
-[^ms_15_1_1]: Saṁsâra is represented as a tree because it can be cut off like a tree.—A.
-
 As Brahman with Mâyâ[^ms_15_1_2] or the unmanifested potentiality is subtle in point of time, as He is the Cause[^ms_15_1_3], as He is eternal, as He is great, He is spoken of as the One above. The One above is the root of this Tree of Saṃsára, which is therefore said to have its root above. The Sruti says:
 
 [^ms_15_1_2]: Brahman who is Kûtastha (immutable) cannot by Himself be the cause.—A.
+
 [^ms_15_1_3]: This is to shew how Brahman is "subtle in point of time." Brahman is the Cause because He is the invariable antecedent of all effects.—A.
 
 “With root above and branches below, this Asvattha is eternal.” (Kaṭha-Up. 3-2-1).
@@ -743,7 +670,9 @@ In the Purâna also it is said:
 “The root from which the Eternal Tree of Brahman[^ms_15_1_4] has sprung is the Avyakta, the Unmanifested. It has developed by the strength of the same (Avyakta). Its trunk is Buddhi, the sense-apertures Its hollows, the great elements Its boughs, the sense-objects Its leaves and branches, dharma and a-dharma Its fair blossoms, pleasure and pain Its fruits affording livelihood to all creatures. And this is the resort[^ms_15_1_5] of Brahman (the Highest Self), and that Highest Self is (the essence) of that Tree of Brahman. Having cut asunder and split the Tree with the mighty sword of knowledge[^ms_15_1_6] and then attained to the Bliss of the Self, none comes back from there again.”
 
 [^ms_15_1_4]: i. e., the Tree occupied, presided over, led, governed, guided, by Brahman. It is said to be eternal because it cannot be cut except by knowledge.—A.
+
 [^ms_15_1_5]: It is in this Tree of saṃsâra that Brahman abides.—This portion is interpreted to mean “Brahman is the resort of this Tree of saṃsàra; for, this infinite universe has its basis in Brahman and in nothing else. It is indeed Brahman Himself that, owing to avidyâ, manifests Himself in the form of this universe.—A.
+
 [^ms_15_1_6]: The knowledge “I am Brahman.”—A.
 
 They speak of the illusory saṃsàra as a tree rooted above. The Mahat, the Ahaṃkàra (Egoism), the Tanmàtras (the Elemental Essences), etc., are its branches as it were, and these extend downwards; whence the Tree is said to have its branches below. They call this tree ‘Asvattha’ because it will not abide the same even till tomorrow, because it undergoes destruction every moment. The illusion (Māyā) of samsāra having existed in time without beginning, they say that this Tree of samsára is eternal; for, it rests, as is well known, on a continuous series of births which is without beginning or end and is thus eternal. The Tree of Samsára is further qualified thus: The metres (chhandases) are its leaves as it were; they are so called because, like leaves, the metres (Vedas) such as Rik, Yajus and Sáman protect (‘chhad’ to cover) the Tree of Samsâra. Just as the leaves of a tree serve to protect the tree, so do the Vedas[^ms_15_1_7] serve to protect the Tree of Samsâra, as treating of dharma (merit) and a-dharma (demerit), with their causes and fruits. He who knows the Tree of Samsára and its Root as described above is a knower of the Teaching of the Vedas. Indeed nothing else, not even an iota, remains to be known beyond this Tree of Samsára and its Root. He who knows It is therefore omniscient.—This is to extol the knowledge of the Tree of Samsâra and its Root.
@@ -813,8 +742,5 @@ Now follows another figurative representation of the members of this Tree of Sam
 
 <details><summary>श्रीधर-स्वामी (सुबोधिनी)</summary>
 
-॥15.1॥ वैराग्येण विना ज्ञानं न च भक्तिरतः स्फुटम्। वैराग्योपस्कृतं ज्ञानमीशः पञ्चदशेऽदिशत्॥1॥  
-  
-पूर्वाध्यायान्तेमां च योऽव्यभिचारेण भक्तियोगेन सेवते इत्यादिना परमेश्वरमेकान्तभक्त्या भजतस्तत्प्रसादलब्धज्ञानेन ब्रह्मभावो भवतीत्युक्तम्; नचैकान्तभक्तिर्ज्ञानं वाऽविरक्तस्य संभवतीति वैराग्यपूर्वकं ज्ञानमुपदेष्टुकामः प्रथमं तावत्सार्धश्लोकाभ्यां संसारस्वरूपं वृक्षरूपकालंकारेण वर्णयन्श्रीभगवानुवाच **-- ऊर्ध्वमूलमिति।** ऊर्ध्वमुत्तमः क्षराक्षराभ्यामुत्कृष्टः पुरुषोत्तमो मूलं यस्य तम्। अध इति ततोऽर्वाचीनाः कार्योपाधयो हिरण्यगर्भादयो गृह्यन्ते; ते तु शाखा इव शाखा यस्य तम्। विनश्वरत्वेन श्वः प्रभातपर्यन्तमपि न स्थास्यतीति विश्वासानर्हत्वादश्वत्थं प्राहुः। प्रवाहरूपेणाविच्छेदादव्ययं च प्राहुःऊर्ध्वमूलोऽवाक्शाख एषोऽश्वत्थः सनातनः इत्याद्याः श्रुतयः। छन्दांसि वेदाः यस्य पर्णानि; धर्माधर्मप्रतिपादनद्वारेण छायास्थानीयैः कर्मफलैः संसारवृक्षस्य सर्वजीवाश्रयणीयत्वापादनात्पर्णस्थानीया वेदाः। यस्तमेवंभूतमश्वत्थं वेद स एव वेदार्थवित् संसारप्रपञ्चवृक्षस्य मूलमीश्वरः श्रीनारायणः; ब्रह्मादयस्तदंशाः शाखास्थानीयाः; स च संसारवृक्षो विनश्वरः प्रवाहरूपेण नित्यश्च वेदोक्तैः कर्मभिः सेव्यतामापादितश्चेत्येतावानेव हि वेदार्थः। अतएव विद्वान्वेदविदिति स्तूयते।
-
+॥15.1॥ पूर्वाध्यायान्तेमां च योऽव्यभिचारेण भक्तियोगेन सेवते इत्यादिना परमेश्वरमेकान्तभक्त्या भजतस्तत्प्रसादलब्धज्ञानेन ब्रह्मभावो भवतीत्युक्तम्; नचैकान्तभक्तिर्ज्ञानं वाऽविरक्तस्य संभवतीति वैराग्यपूर्वकं ज्ञानमुपदेष्टुकामः प्रथमं तावत्सार्धश्लोकाभ्यां संसारस्वरूपं वृक्षरूपकालंकारेण वर्णयन्श्रीभगवानुवाच **-- ऊर्ध्वमूलमिति।** ऊर्ध्वमुत्तमः क्षराक्षराभ्यामुत्कृष्टः पुरुषोत्तमो मूलं यस्य तम्। अध इति ततोऽर्वाचीनाः कार्योपाधयो हिरण्यगर्भादयो गृह्यन्ते; ते तु शाखा इव शाखा यस्य तम्। विनश्वरत्वेन श्वः प्रभातपर्यन्तमपि न स्थास्यतीति विश्वासानर्हत्वादश्वत्थं प्राहुः। प्रवाहरूपेणाविच्छेदादव्ययं च प्राहुःऊर्ध्वमूलोऽवाक्शाख एषोऽश्वत्थः सनातनः इत्याद्याः श्रुतयः। छन्दांसि वेदाः यस्य पर्णानि; धर्माधर्मप्रतिपादनद्वारेण छायास्थानीयैः कर्मफलैः संसारवृक्षस्य सर्वजीवाश्रयणीयत्वापादनात्पर्णस्थानीया वेदाः। यस्तमेवंभूतमश्वत्थं वेद स एव वेदार्थवित् संसारप्रपञ्चवृक्षस्य मूलमीश्वरः श्रीनारायणः; ब्रह्मादयस्तदंशाः शाखास्थानीयाः; स च संसारवृक्षो विनश्वरः प्रवाहरूपेण नित्यश्च वेदोक्तैः कर्मभिः सेव्यतामापादितश्चेत्येतावानेव हि वेदार्थः। अतएव विद्वान्वेदविदिति स्तूयते।
 </details>

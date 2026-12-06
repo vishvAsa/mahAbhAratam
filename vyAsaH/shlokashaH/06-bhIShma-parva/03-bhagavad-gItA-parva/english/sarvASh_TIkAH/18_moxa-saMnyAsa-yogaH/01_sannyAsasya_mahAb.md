@@ -36,8 +36,6 @@ title = "01 सन्न्यासस्य महाबाहो"
 
 Arjuna said : I desire to know distinctly the true nature of renunciation (Sannyāsa), O Hrishikesa, as also of relinquishment (Tyāga), O mighty-armed One, O slayer of Keshin.
 
-In order to decide the final goal, the essence of the whole Gītā is taught clearly in the eighteenth chapter by distinguishing between renunciation and relinquishment.
-
 In the foregoing pages, complete renunciation of action has been taught in texts like, “Renouncing all actions through his mind, he rests at ease” etc. (V. 13), and “With your mind endowed with the Yoga of renunciation” etc. (IX. 28). Likewise, the performance of action, renouncing merely its fruit, has been taught in texts like, “Renouncing the attachment for action and its fruit, ever contented, and without any refuge” etc. (IV. 20), and "Being self-controlled, renounce the fruit of all actions" (XII. 11). And the infinitely merciful and omniscient Lord cannot teach self-contradictory things. Therefore Arjuna, who was eager to know the way to reconcile these two, viz., the renunciation of work and its performance, said: I desire etc. O Hrishikesha, controller of all the senses, O slayer of Keshin. A great demon called Keshin, with the form of a horse, came with a gaping mouth to devour Sri Krishna in a fight. Sri Krishna thrust His left hand into that terribly gaping mouth, and then enlarging it, He killed the demon through that alone then and there, splitting him like a cucumber; hence the term of address, O mighty-armed One. I desire to know distinctly, as distinguished from each other, the true nature of renunciation (Sannyāsa) and relinquishment.
 </details>
 

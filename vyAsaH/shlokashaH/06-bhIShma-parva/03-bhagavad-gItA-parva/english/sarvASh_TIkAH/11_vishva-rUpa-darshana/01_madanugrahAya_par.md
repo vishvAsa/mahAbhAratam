@@ -36,8 +36,6 @@ title = "01 मदनुग्रहाय परमम्"
 
 Arjuna said : By the supreme and secret discourse known as Adhyātma that You have delivered for favouring me, this delusion of mine has been destroyed.
 
-The Lord Hari, having declared out of extreme compassion the greatness of His glory, next showed His universal form to Arjuna, who was eager to see it.
-
 At the end of the last chapter in, "I exist pervading this entire universe by a portion of Myself," the universal form of the Lord has been mentioned. Arjuna, who desired to see it, applauded what had been spoken before (by the Lord) and said in the four verses beginning with: By the supreme etc. By the supreme, devoted to the highest reality, discourse known as Adhyātma, dealing with the discrimination between the Self and the non-Self, which though secret, esoteric, You have delivered for favouring me, for removing my grief—i.e., the talk beginning from, "You have been sorrowing for those who should not be grieved for", etc. (II. 11), and ending with the sixth chapter—this delusion of mine, consisting in erroneous ideas like, 'I am the slayer', 'These are slain', has been removed or destroyed, since the Self has been taught to be a non-agent, etc.
 </details>
 

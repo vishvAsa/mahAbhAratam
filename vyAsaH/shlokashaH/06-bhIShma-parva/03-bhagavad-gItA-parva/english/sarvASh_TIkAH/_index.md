@@ -15,3 +15,9 @@ title = "+सर्वाष् टीकाः"
 The extremely gracious Lord, Sri Krishna, the son of Devaki, incarnated Himself in this world for the good of humanity, when His feet were worshipped by all. He rescued Arjuna, who was intent on giving up his own duties (viz., those of a Kshatriya) and taking to those of another (viz., of a Brāhmana), owing to his discrimination being overpowered by grief and infatuation, resulting from ignorance of the Truth, from that ocean of grief and infatuation, with the boat consisting of teachings on esoteric wisdom relating to duties. That very subject-matter taught by the Lord, Krishna-Dvaipāyana (Vyāsa) has treated in seven hundred verses. Therein he has written down mostly the very verses uttered by Sri Krishna, composing (only) a few verses of his own to bring out the connection As has been stated in the Greatness of the Gītā: “That Gītā which issued from the lotus-like lips of Padmanābha (Sri Krishna) Himself, must be well assimilated; what is the use of a multiplicity of other Scriptures?”
 
 </details>
+
+<details><summary>Ganguli - Editorial Note</summary>
+
+(This where is the Bhagavad Gita proper starts. I have added the chapter headings to aid in comparison with other translations, they are not part of the original Ganguli text.--John Bruno Hare)
+
+</details>

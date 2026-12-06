@@ -12,16 +12,9 @@ title = "01 श्री भगवानुवाच"
 ॥16.1॥ अध्यायप्रतिपाद्यं दर्शयति -- **पुमर्थे**ति। यद्यपि पूर्वयोरध्याययोः साधनप्रतिपादन एव तात्पर्यं; तथापि तन्न प्रपञ्चितम्। किं नाम बन्धस्वरूपम्। साधनमनुतिष्ठता च तद्विरोधिनां त्यागोऽवश्यं करणीयः। पूर्वाध्याये चनिर्मानमोहाः \[15।5\] इत्यादिना पुमर्थयोर्ज्ञानमोक्षयोः साधनंयतन्तोऽप्यकृतात्मानः \[15।11\] इत्यादिना तद्विरोधि च सङ्क्षेपेणोक्तम्; तदुभयमिदानीं प्रपञ्चनीयम्। सुरासुरलक्षणं च तथेति तदनेनाध्यायेन दर्शयतीत्यर्थः। तपो वक्ष्यमाणं इति कश्चित् (शां.) तदसत्;देवद्विजगुरुप्राज्ञ -- \[17।14\] इत्यादिनोक्तस्यात्र ग्रहणे शौचादेरपि तपोग्रहणेन गृहीतत्वात् पुनरुक्तिप्रसङ्गात्; अतो वक्ष्यमाणान्तर्गतं यदत्र पृथगुच्यते तद्व्यतिरिक्तमेव; तच्च प्रधानस्यैवोपलक्षणत्वोपपत्तेर्नोपवासादीति भावेन सप्रमाणकमाह -- **तप** इति।
 </details>
 
-<details><summary>जयतीर्थः - न्यायदीपिका</summary>
-
-हरिः ॐ॥ एतदध्यायप्रतिपाद्यमर्थं दर्शयति ॥ देवेति ॥ अभयादिदेवतालक्षणानां मोक्षहेतुत्वात् तदापादनाय दम्भाद्यसुरलक्षणानां तद्विरोधित्वात् तत्परित्यागाय तदुभयमस्मिन्नध्याये निरूप्यत इति भावः ।
-</details>
-
 <details><summary>Subba Rau</summary>
 
 The blessed Lord said: Absence of fear, serenity of mind, steadfast pursuit of knowledge, charity, restraint of the senses, sacrificing, the study of Vedas, austerity, uprightness;
-
-In the last preceding chapter the steps leading to wisdom and Moksha have been briefly stated in verses "Those who are free from pride," &c.; also the obstacle to the attainment of the highest purpose has been noted in "Those striving, those whose mind is not pure, &c." By these statements the definition of Devas and Asuras has been implied, and this is dwelt upon at length in this chapter. Hence its place after the Ffteenth as a separate Adhyaya When mention is made of the opposite influence, it is plainly a warning to the worker of the obstacles and dangers that he should try to avoid by steadily following the right course.
 
 A. Now to begin with the definition of the Devas or Gods, is taken up on the principle of pre-eminence:
 
