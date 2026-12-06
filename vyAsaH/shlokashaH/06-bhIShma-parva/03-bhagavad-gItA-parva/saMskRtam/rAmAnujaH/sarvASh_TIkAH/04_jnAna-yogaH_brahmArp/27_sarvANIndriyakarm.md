@@ -36,6 +36,11 @@ Some others perform homa with the activities or functions of senses and prana in
 अन्ये ज्ञानदीपिते मनः संयमयोगाग्नौ सर्वाणि इन्द्रियकर्माणि प्राणकर्माणि च जुह्वाति – As told in kathopanishat, अर्थेभ्यश्च परं मनः, the mind is to be controlled next and that is told here. So here the meaning of आत्मसंयम is interpreted as मनोनियमन and bhashya is मनःसंयमयोगाग्नौ for आत्मसंयमयोगाग्नौ in mula sloka. Controlling the mind being the योगसाधन, means for yoga, it is said as yoga itself. Or it can also mean the योग of मनःसंयम and yoga would mean प्राप्ति, attaining control of mind. That gets enlightened by knowledge due to the contemplation on the Self which is pure and distinct from body.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+भाष्यार्थवु :- हिंदिन श्लोकदल्लि “इन्नियेभ्यः परार्था” ऎंब श्रुत्यर्थद रूपदल्लि नियमनवु हेळल्पट्टितु. ई श्लोकदल्लि “ अर्थभ्यश्च परं मनः” ऎंब श्रुत्यर्थवन्नु उपसादिसुव कर्मयोगनिष्ठॆ यु हेळल्पडुत्तदॆ. “आत्मसंयम योगाग” ऎंबल्लिरुव आत्म शब्दवु मनस्सन्नु बोधिसुत्तदॆ. सर्वाणि इंद्रिय कर्माणि - समस्त इंद्रिय कर्मगळन्नू, प्राण कर्माणि च - प्राणवायु निन चेष्टितगळन्नू कूड, जुहूति - होममाडुत्तारॆ इदर तात्पर्यवे नॆंबुदन्नु तिळिसुत्तारॆ.-मनसः - मनस्सिगॆ, इंद्रिय प्राण कर प्रवणता निवारणे - इंद्रियगळिगू मत्तु प्राणक्कू अवुगळ कर्मगळल्लि आकॆयन्नु तप्पि सुवदरल्लि, प्रयतन्ने इत्यर्थ - प्रयत्नपडुत्तारॆंब तात्पर्यवु ॥२६॥
+</details>
 </details>
 
 मनसा इन्द्रिय-प्राणानां कर्म-प्रवणता-निवारणे प्रयतन्त इत्य् अर्थः।
@@ -68,6 +73,11 @@ Controlling senses is very important. In Brihadaranyaka 5th chapter, there is an
 
 Gods, Prajapati said ‘द’ and they said they understood. He asks them what they understood. Gods said ‘दाम्यत’ - control yourselves. Because they were infactuated by experience of wealth and sensual pleasures and so they knew what they had to do. Then manushyas went and asked Prajapati and again he said ‘द’ and they said they understood what he meant by that. He again asks them to tell what they understood to which they say ‘दत्त’ – do daana or donate or give away. This is what they lacked as they accumulate wealth for themselves. Then Asuras also same thing happened. Prajapati again said ‘द’ and when he asked them what they understood they said – दयध्वम् – be compassionate or have mercy. This is what they lacked. So all these three are important. Even now the thunder that we hear from the clouds is the heavenly voice instructing all to have sense control, mercy and to donate. If these are missing, it does not rain they say. So sense control is very important. These three mean one has to win over काम, क्रोध and लोभ.
 
+</details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+अन्ने - इन्नु कॆलवु कर्मयोगिगळु, ज्ञानदीपिते - ज्ञानदिंद प्रकाशिसल्पट्ट मनस्संयम योगा - मनस्सन्नु निग्रहिसुवदे ऒंदु योगवु, तद्रूप वाद अग्नियल्लि (अग्नियु आज्यदिंद हेगॆ प्रकाशिसुत्तदॆयो हागॆ मनस्स॰यम वॆंबग्नियु मेलॆ हेळिद ऎरडु विध ज्ञानाकारतॆयिंदलू प्रकाशवन्नु हॊंदिरु वदु ऎंब भाववु.) इल्लि इंद्रिय कर्मगळॆंदु हेळल्पट्टिरुवदु दर्शन, स्पर्शन, मॊदलादवू, भाषण दान मॊदलादवुगळू प्राण कर्मगळु-उस नि निश्वा सगळू, आहार सेवनादिगळु मॊदलादवु ; इवु प्राणेंद्रियगळ संवाददल्लि तोरिबरुव हागॆ इंद्रियव्यापारगळिगू हेतु भूतवादवु.
 </details>
 </details>
 </details>

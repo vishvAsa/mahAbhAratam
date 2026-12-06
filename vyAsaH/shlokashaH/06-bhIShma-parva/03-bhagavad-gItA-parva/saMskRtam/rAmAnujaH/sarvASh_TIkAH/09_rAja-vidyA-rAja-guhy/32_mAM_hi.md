@@ -33,6 +33,11 @@ That being so, पुण्याः those of meritorious deeds भक्ता�
 स्त्रियो वैश्याः शूद्राः च पापयोनयः अपि मां व्य पाश्रित्यव्य पाश्रित्य परां गति यान्ति । किं पुनः पुण्ययोनयो ब्राह्मणाः राजर्षयः च मद्भक्तिम् आश्रिताः - Women, vaishyas and shudras even though are having sinful birth, will attain the supreme goal by taking refuge in ME. That being so is it needed to say that Brahmanas and Rajarshis who are of virtuous birth will attain ME having bhakti in ME.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[३३-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 **स्त्रियो वैश्याः शूद्राश्** च **पाप-योनयो ऽपि मां व्यपाश्रित्य परां गतिं यान्ति।**

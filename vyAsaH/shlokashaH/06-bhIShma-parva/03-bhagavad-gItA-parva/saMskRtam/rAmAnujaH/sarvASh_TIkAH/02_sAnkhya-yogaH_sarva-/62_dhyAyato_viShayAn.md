@@ -28,6 +28,11 @@ One who is not get his deep desire in sense objects by not establishing the mind
 - For one who is thinking of sense objects thus, the desire in those sense objects will keep increasing to great level.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[६३-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 

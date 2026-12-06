@@ -25,3 +25,8 @@ title = "02 एवम् परम्पराप्राप्तमिमम�
 
 **Translation:** Oh torturer of enemies! In this manner the royal sages such as janaka came to know about this karma yOga as taught through succession of teachers in the form of sun/grandson. Due to the long length of time, that karma yOga disappeared in this word.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>

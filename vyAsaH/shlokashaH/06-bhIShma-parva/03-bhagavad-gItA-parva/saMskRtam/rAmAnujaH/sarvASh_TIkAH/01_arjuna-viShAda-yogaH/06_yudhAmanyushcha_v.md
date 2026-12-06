@@ -25,3 +25,8 @@ The heroic Uttamaujas, the dauntless Saubhadrafootnote{The son of Subhadra and A
 
 **Translation:** Victorious yudhAmanyu, King named uththamaujA who has valour, abhimanyu, the son of subhadhrA, the 5 sons of dhraupadhi who are called young-pANdavas are all mahArathas.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[४-तमस्य व्याख्या दृश्या।]]
+</details>

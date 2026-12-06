@@ -25,3 +25,8 @@ Keṣava!footnote{The 23rd and 654th name of God. The etymology is given thus in
 
 **Translation:** Oh kESava (kESava means one who has beautiful locks, one who killed kESi demon, one who removes sufferings, one who is the creator of brahmA and rudhra)! I am seeing inauspicious omens which lead to evil occurrences; I am not seeing any benefit in killing my own people in the battle.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[२८-तमस्य व्याख्या दृश्या।]]
+</details>

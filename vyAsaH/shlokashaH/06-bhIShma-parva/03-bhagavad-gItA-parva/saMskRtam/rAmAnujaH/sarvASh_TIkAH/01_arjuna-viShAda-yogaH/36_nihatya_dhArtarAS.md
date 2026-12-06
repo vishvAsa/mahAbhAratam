@@ -27,3 +27,8 @@ Janārdana!footnote{The 128th name of God. One etymology is 'Dasyu-trāṇāj-Ja
 
 **Translation:** Oh janArdhan! what pleasure is acquired for us by killing the sons of dhritharAshtra? We being ones who are endeavouring to kill these (sons of dhritharAshtra), by killing them, we will surely accumulate sins.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[३७-तमस्य व्याख्या दृश्या।]]
+</details>

@@ -34,6 +34,11 @@ Vasanta.
 साम्नां बृहत्साम अहम् – Among Saamas, the Bruhatsaama is well known to be superior from the shrutis. Aitareya Brahmana says बृहच्च वा इदमग्रे रथन्तरं च आस्तां वाक् च etc. Saama is singing of Ruk mantras. As told, ऋचि अध्यूढं साम (छा.1-6-1), गीतिषु सामाख्या. There are seven notes or swaras in saama called कृष्ट, प्रथमा, द्वितीया, तृतीया, चतुर्थ, मन्द्र, अतिस्वार. There are many types of saamas called Bruhat, Rathantara, Gayatra, Vaamadevya, Vairupa, Shakvaree, Yajnaa-yajniya etc. These are all dealt with in Chandogya Upanishat which belongs to the Saama Veda for various types of upasanas and fruits etc.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+भाष्यार्थवु:-सामारि - सामवेदगळल्लि, बृहत्सानवु नाने, बृह तामक्कॆ श्रुतियल्ले माहात्रॆयु हेळल्पट्टिरुत्तदॆ. इदू रथन्तरवू अत्यु तम स्तोत्रवॆंदु हॊगळल्पट्टिरुत्तवॆ. छंदसां - वैदिक छंदस्सुगळल्लि, गायहम् - गायत्रिमंत्रविरुव छंद नाने. ब चोप निषत्तिनल्लि अग्रं वै छंदसारि गायत्रि ” ऎंदु गायत्रिगॆ महा
+</details>
 </details>
 
 **छन्दसां गायत्र्य्** अहम्;
@@ -49,6 +54,11 @@ Of meters, I am the Gayatri.
 
 गायत्र्याश् छन्दसां मातृत्वेनोत्कर्षः श्रुतिषु च्छन्दोविचित्यां च प्रपञ्चितः।  
 यथा बह्वृचोपनिषदि -- "अग्रं वै छन्दसां गायत्री" इति।
+</details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+यु हेळल्पट्टिदॆ ऎंदु श्रीदेशिकरु उदाहरिसुत्तारॆ. शीर्षिहम् ऎंबल्लि धनुर्मास पूजा माहात्रॆयु सर्वरिगू वेद्या॰श वादुदरिंद अदक्कॆ व्याख्यानवन्नु बरॆयलिल्लवु.
 </details>
 </details>
 
@@ -73,6 +83,11 @@ Of seasons, I am the season of flowers (spring).
 
 छन्दसां गायत्री अहम् – Gayatri is hailed as छन्दसां माता. That is the excellence of this meter. In बह्वृचोपनिषत् it is said अग्रं वै छन्दसां गायत्री. मार्गशीर्षः - This is the month during which the clouds are formed and that is its excellence. Also because Kashava who is the presiding deity - अधिदेवता of that month is the first among the अधिदेवताs of the twelve months. कुसुमाकरः वसन्तः – The वसन्तऋतु or spring season is well known for bringing happiness to all beings. It is also the season which is prescribed to be the best time for performing ज्योतिष्टोम याग as said वसन्ते ज्योतिषा यजेत.
 
+</details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+ऋतूनां कुसुमाकर:- ऎंबुदक्कॆ अहमेव ऎंबुदन्नु सेरिसिकॊळ्ळतक्कद्दागिरुत्तदॆ. कुसुमाकरः- ऎंदरॆ वसंतर्तु ऎंदु व्याख्यान माडिरुत्तारॆ. आ कालदल्लि सर्वप्राणिगळिगू सुखातिशयवुंटॆंबुदु प्रत्यक्षसिद्धवॆंदु कुसुमाकरशब्दवु सूचिसुत्तदॆ. दवस धान्यगळ समृद्धियु ऒदगि, यज्ञयाग विवाहादि सर्व शुभ कर्मगळिगू वसंत ऋतुवु श्रेष्ठवाद कालवॆंबुदु “वस वसन्ने ज्योतिषा यजेत” ऎंब “वस दीक्षये द्विप्रं ग्रीष्म राजन्य मेवच” ऎंब उक्तिगळिंदलू व्यक्तवु ॥ ३५ ॥
 </details>
 </details>
 </details>

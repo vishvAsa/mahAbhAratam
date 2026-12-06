@@ -26,3 +26,8 @@ title = "10 बीजम् माम्"
 
 **Translation:** Oh pArtha! Know me as the eternal ability which causes the transformation in all entities which undergo transformation; I am the intellect of the intelligent and the lustre of the illustrious.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>

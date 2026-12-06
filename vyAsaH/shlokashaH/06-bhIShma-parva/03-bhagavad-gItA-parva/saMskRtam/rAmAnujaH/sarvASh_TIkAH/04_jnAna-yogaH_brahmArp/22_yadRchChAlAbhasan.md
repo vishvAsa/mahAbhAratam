@@ -26,6 +26,11 @@ title = "22 यदृच्छालाभसन्तुष्टो"
 One who is happy and contented with whatever one gets without any effort for the purposes of maintaining the body, one who tolerates the dualities of life such as cold, heat etc. as unavoidable till the completion of adopted means. Not being jealous of others due to the clear understanding that whatever bad happens is due to one’s own karma. Treating equally gains such as win and losses in war and other karmas. Such a person will not get into samsara even though he is engaged only in karma and not having ज्ञाननिष्ठा or not adopting jnanayoga. In the previous sloka it was told शारीरं केवलं कर्म कुर्वन् न आप्नोति किल्बिषम्. But for supporting the body one has to be engaged in earning materials, winning wars and so on based on varna, ashrama etc. During such acts, one may get hurt due to weapons etc. and experiencing cold, heat and such dualities also is unavoidable. And, if anyone obstructs or opposes, we may get angry with such persons. If our efforts yield fruits, we may feel elated and if not, we get depressed. So all these things are possible and these are all against the practice of karmayoga and hence prevent one from performing karmayoga. So how can such a person get rid of samsara? Is the doubt which is answered here.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+मूलक्कॆ अर्थवु :- यदच्लाभसंतुष्ट - सर्वॆश्वरन इष्टानु सार प्राप्तवादुदल्ले संतुष्टनागि, हागॆ प्राप्तवागुव संदर्भदल्लि अनुकूल प्रति कूल भावगळु तप्पिदल्लवु, अनुकूलभाववे सुखवु, प्रतिकूलभाववे दुःखवु हीगॆ “सुखस्यानंतरं दुःखं दुःखस्यानंतर सुखं” ऎंदु परंपर या प्राप्तवागुवागलू इवनिगॆ आत्म याथात्मज्ञानवु हुट्टिरुवदरिंद द्वंदा तीतः - शीतोष्ण सुखदुःखानुभवगळिगू अतीतनु, दाटिदवनु, अवुगळन्नु परिगणिसदे इरुववनॆंबर्थवु, प्रतिकूलवागि यारादरू आचरिसिदरॆ साधारण मनुष्यनिगॆ अवरल्लि मात्सर्य उंटागुत्तदॆ, ईतनिगॆ आत्म यापात्म स्वरूप ज्ञानविरुवदरिंद, इदक्कॆ अवरुगळु कारणवल्लवु, तन्न कर्मवे करणवॆंदु भाविसि, अवरुगळल्लि विमत्सर - मात्सर्यविल्लदवनु, हीगॆ सिदा च - तानु प्रवर्तिसिद कॆलसदिंद फलसिद्धियुंटागलि युंटागदॆ इरलि, फलसिद्धि यिंद वर्षवू असिद्धियिंद शोकवू इल्लदॆ, समः - सम मनस्सनागिरुववनु, इंतावनु, कृ सि - इदक्कॆ कर्मवु हेळल्पडलिल्लवागि, हिंडि श्लोकद शारीरं केवलं कर - कर्मयोगदल्लि शरीरयात्रॆगॆ बेकाद कर्मगळन्नू माडिदरू कूड, इदरिंद ज्ञानयोगद आवश्यकतॆयिल्लदॆ कर्मयोगद कर्मगळन्नु मात्रवे अनुष्ठिसिदरू कूड, ननिते संसारबंधक्कॆ सिक्कुवदिवु. ॥
+</details>
 </details>
 
 यदृच्छोपनत-शरीर-धारण-हेतु-वस्तु-सन्तुष्टः,
@@ -51,6 +56,11 @@ Content with whatever chance may bring for the maintenance of the body;
 यदृच्छोपनतशरीरधारणहेतु-वस्तुसन्तुष्टः – The word यदृच्छालाभसंतुष्टः is commented thus. It indicates giving up any efforts specifically for purposes of supporting the body and just being contended with whatever comes by itself. So it does not bar all activities but अभिसन्धि - having an interest is only barred in engaging in acts to support body etc.. In Ramayana we find a mention of sages who were हस्तादानाः मुखादानाः etc – they were performing penance. Some would just stretch their hands to receive any food given if someone comes and gives them there. Some would not even do that. They would just open their mouth if anyone gives food directly into their mouth. Etc. If no ones comes to give food, they are least bothered. यदृच्छालाभसंतुष्टः is like that. It means if something is obtained to support the body, one should not again try to get something else more likeable, having better taste and so on.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+भाष्यार्थवु:- ई आत्मयापात्मज्ञानद मूलक, यज्ञ पनत देव कॊट्टिद्दरिंद प्राप्तवाद, शरीरधार बेतु वस्तु-शरीरधारणॆगॆ बेकाद वस्तुवि निंद, संतु:हर्षगॊ॰डवनागि, इदु यदृच्छालाभ संतुष्ट ऎ॰बुदरर्थवु
+</details>
 </details>
 
 **द्वन्द्वातीतो** यावत्-साधन-समाप्त्य्-अवर्जनीय-शीतोष्णादि-सहः,
@@ -71,6 +81,11 @@ Content with whatever chance may bring for the maintenance of the body;
 
 द्वन्द्वातीतः यावत्साधनसमाप्ति अवर्जनीय-शीतोष्णादिसहः – Was told earlier as मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः etc. विमत्सरः अनिष्टोपनिपातहेतुभूत-स्वकर्मनिरूपणेन परेषु विगतमत्सरः – Does not envy others. Because of justifying with reasons that अनिष्ट - anything bad happens to one only due to one’s own karmas and not due to others. Things such as Sun’s heat etc cause pain due to one’s own karma and similarly any अनिष्ट is treated. समः सिद्धौ असिद्धौ च युद्धादिकर्मसु जयादिसिद्ध्योः समचित्तः – It is similar to what was told earlier in slokas सुखदुःखे समेकृत्वा लाभालाभौ जयाजयौ (2-38), सिद्ध्योः समो भूत्वा (2-48) etc. कर्म एव कृत्वा अपि – Mula sloka just has कृत्वापि and here it means कर्मैव कृत्वापि. ज्ञाननिष्ठां विना अपि – न निबध्यते does not mean even if the causes of bondage exist one does not get bound. So it is made clear as ज्ञाननिष्ठां विना अपि. It means without engaging in ज्ञानयोग after कर्मयोग but directly by Karmayoga itself without even entering into Jnanayoga. The contemplation on the Self which is very much part of Karmayoga itself would lead one to the vision of the Self is the meaning.
 
+</details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+द्वंद्वातीक ऎंदरॆ याव त्साधन समाप्ति अवर नीय शीघ्र. ( इदि सहः - कर्मसाधनॆयु समाप्तियन्नु हॊंदुववरॆगू तप्पिदल्लवाद शीतोष्ण मॊदलाद सुखदुःखगळन्नु सहिसुववनागि, हिंदॆ गीता २.१४ रल्लि “माता स्पर्शास्तु” ऎंबल्लि हेळिदभिप्रायवे इल्लि सूचिसल्पट्टितु. विमत्सर' ऎंदरॆ आनिपनिपात हेतु भूतकर्म निरूपणीन परेषु निगतमत्सर, अनिष्टवादुदु उंटागु पुडक्कॆ कारणभूतवादुदु तन्न प्रारब्ध कर्मवु ऎंदु हेळुवदरिंद आ अनिष्टक्कॆ कारण रागि तोरुव इतररल्लि होगल्पट्ट मात्सर्यववनु, समस्सिद्दाव सिद्ध च ऎंदरॆ युद्धादि करसु जयादि सिद्धसिद्ध समचित्त8 - युद्धवे मॊद लाद कर्मगळल्लि जयवे मॊदलाद सिद्धियागलि असिद्धियागलि उंटादरू मनस्सु परितापादिगळन्नु हॊंददॆ समवागिरुव मनस्सुळ्ळवनु, ई अभिप्रा यवु हिंदॆयू “ सुखदुःखे सवेकृता” ऎंब (२. ३८.) शोकदल्ल, “सिद्ध, ऎंब (२. ४८) कद उपप दितवु, सिद्धान सिद्दच ऎंदु सामान्यवागि हेळल्पट्टिद्दरू, क्षत्रियनाद अर्जुननिगॆ उपदेशि सुव प्रकरणवादुदरिंद युध्यादि कसु जयादि सिद्ध सिद्यो ऎंदु भाष्यवु. आदरॆ ब्राह्मणादि इतररिगू अन्वयिसुवदक्कागि, आदिशब्द प्रयोगवु. करॆवकृत्यापि - कृत्यापि ऎंबुदु कर्मवन्न पेक्षिसुत्तदॆ. आदुदरिंद कव कृषि ऎ॰दु व्याख्यान माडिरुत्तारॆ, कर्मयोग॰तर्गत उरीरादि कर्मग ळन्नु माडिदरू कूड, ज्ञाननिष्ठांविनापि - ज्ञानयोगद निष्ठॆयिल्लदिद्दरू कूड, ननिबध्यते ऎंदरॆ न संसारं प्रतिपद्यते - पुनः संसारवन्नु हॊंदु वदिल्लवु. आत्मयापात्मस्वरूप ज्ञानद महिमॆयिंद, ई कर्मयोगारंभ कनु शरीरधारणॆगॆ बेकाद वस्तुगळन्नु देवरु कॊट्टिद्दरल्ले तृप्तनागि, इन्नू बेकु, इन्नू बेकु ऎंब दुराशॆ क्षेशगळिगॆ ऒळगागुवदिल्लवु. इदन प्रवृत्तिगळल्लि कॆलवु अनकूलवागियू कॆलवु प्रतिकूलवागियू परिणमिसुवुवु. इवुगळु हेगॆ परिणमिसिदरू सहिसिकॊळ्ळुवरु यार मूलक रागियागलि प्रतिकूलवाद अनिष्टवु प्रप्तवादरू तन्न प्रारानुगुणवागि उ ायनु तिळिदवनागि आ अनिष्टक्कॆ हेतुभूतरादवरल्लि मात्सर्यविल्लदे इरुवनु, मत्तु अदरिंद तप्पिसिकॊळ्ळलु याव प्रयत्नवो अदन्नु माडुवनु सूर्यन तापवु हॆच्चा दाग सूर्यन मेलॆ कोपिसि फलवेनु ? अदर निगागि चित्रवन्नु हिडिदु कॊळ्ळुवदु हेगॆ युक्तवो, हागॆये इतररिंद ननगॆ तॊंयादरॆ, अदक्कॆ कारणवु नम्म प्रारब्ध कर्मनादुदरिंद अवरन्नु द्वेषिसदॆ, अवनिगॆ प्रतीकारवन्नु माडदे, अदरि॰द तप्पिसिकॊळ लु यत्निसुवनु, कार्यसिद्धि युगलि उंटागदॆ इरलि समचित्तनागिरुवनु. हीगॆ कर्मयोगदल्लि प्रवर्तिसिदवनिगॆ कर्मयोगा
 </details>
 </details>
 
@@ -108,6 +123,11 @@ Content with whatever chance may bring for the maintenance of the body;
 "सिद्ध्य्-असिद्ध्योः समो भूत्वा" \[2।48\]  
 इत्यादिकं स्मारितम्।
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+अवतारिकॆ-आत्म यानात्म ज्ञानदॊंदिगॆ कर्मयोगवन्ननुषिसुवव निगॆ आ ज्ञानमयिंद कर्मयोग प्रतिबंधकगळाद सकल कर्मगळू तॊलगि, उपाय निष्पत्ति मूलक समस्त कर्मगळू नाशवागुवुवु. हीगॆ सर्वा निष्ट निवृत्तियुंटागुव द्वारा इष्ट प्राप्तियुंटागुत्तदॆंदु हेळुत्तारॆ.
+</details>
 </details>
 
 कर्मैव **कृत्वापि** ज्ञान-निष्ठां विनापि **न निबध्यते**, न संसारं प्रतिपद्यते।
@@ -131,6 +151,11 @@ such a person 'is not bound,' i.e., he does not fall into Samsara, though devote
 
 न निबध्यते, न संसारं प्रतिपद्यते – So when gets the end result of ज्ञाननिष्ठा through Karmayoa itself, one does not get bound to samsara.
 
+</details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+हीगॆ २१, २२, २३ ई मूरु श्लोकगळ मूलक आत्मयाथात्म ज्ञानद महिमॆयू अदरि॰द तात्कालिक मत्तु उत्तरोत्तर उंटागुव प्रयोजनगळॆल्ला उपपादिस ल्पट्टवु. स्यमंत - तीर्थदल्लि वसुदेवनु अल्लि नॆरदिरुव ऋषिगळन्नु कुरितु प्रश्नॆ सुत्तानॆ एनॆंदरॆ... "कणाकर निरारो यथास्वान्नस्त्र दुच्च तां" कर्मदिंद ऎंदरॆ कर्मयोगदिंद कर्मनाशवु, भक्तियोगवाद उपायानुष्ठानक्कॆ प्रति बंधकगळाद प्राचीन कर्मगळ नाशवु हेगॆ उंटागुत्तदो अदन्नु नमगॆ दय माडिउपदेशिसतक्कद्दु, ऎन्नलु, अदक्कॆ खुषिगळु “अयं स्वस्थयनःपना' इदीग श्रेयः प्रापक मार्गपु, अदु यावुदॆंदरॆ,-“यच्छद्ध यात्तवित्तेन शुक्लने जैत पूरुषः” शुद्धवागि आर्जिसिद धनदिंद ऎंदरॆ परपीडादिगळिल्लदॆ धर्मदिंद संपादिसल्पट्ट धनदिंद परम पुरुषनन्नु श्रद्धॆयिंद आराधिसोणवु यावुदो अदु ऎंदु उपदेशिसिदरु. भागवत दशमस्कंध ८४नॆय अध्यायवन्नु नोडि; आदुदरिंद आत्म याथात्म ज्ञानदिंद परम पुरुषाराधन रूपवाद यज्ञगळुळ्ळ कर्मयोगवन्नु फलाभिसंधिरहितनागि अनुष्ठिसिदरॆ उपायानुष्ठा नक्कॆ प्रतिबंधकगळाद पापगळॆल्ला तॊलगि उपायनिष्पत्तियुंटागि अनिष्ट निवृत्ति यॊंदिगॆ इष्ट प्राप्तियुंटागुत्तदॆंदु ई मूरु श्लोकगळिंदलू हेळल्पट्टवु.
 </details>
 </details>
 </details>

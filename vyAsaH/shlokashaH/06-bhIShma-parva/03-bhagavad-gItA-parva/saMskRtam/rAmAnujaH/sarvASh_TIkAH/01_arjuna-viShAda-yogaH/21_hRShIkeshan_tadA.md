@@ -31,3 +31,8 @@ Address Hrishīkeṣafootnote{Kṛishṇa's name, see note 2, p. 13.} this-wise:
 
 **Translation:** (sanjaya said) Oh dhritharAshtra, the leader of the earth! (arjuna) spoke the following words towards krishNa “Oh achyutha! Position my chariot in between the line ups of both armies”.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[२०-तमस्य व्याख्या दृश्या।]]
+</details>

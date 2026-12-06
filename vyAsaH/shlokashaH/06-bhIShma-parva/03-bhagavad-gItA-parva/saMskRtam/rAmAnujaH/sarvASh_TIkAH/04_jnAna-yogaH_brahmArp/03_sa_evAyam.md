@@ -35,6 +35,11 @@ It is the same ancient, unchanged Yoga which is now taught to you, who out of fr
 परिकरो ऽङ्गं, शब्दस्य प्रपञ्चो विस्तरः;  
 अङ्गोक्तिर् अप्य् अत्र सविस्तरेति भावः।
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 मद्-अन्येन केनापि ज्ञातुं वक्तुं वा न शक्यं  

@@ -23,6 +23,15 @@ The gist is: Hey Arjuna, earlier two types of being steadfast was told by me. Th
 What I told you earlier was not understood by you properly. It was told by me earlier that in this word which is filled with variety of people desirous of various fruits there are two specific means having action and knowledge as their central theme and are clearly different without any mixup and these are meant for specific individuals based on their needs. Even if all the people in this world become desirous of getting liberation, they will not become eligible for ज्ञानयोग centered on knowledge of the Individual Self. On the contrary, by performing the duties without desire for fruits thereof and with the idea that it is done only as worship of the Lord they get rid of the defects and impurities of their mind and their senses would be unwavering and then they become eligible for achieving steadfastness in tne Individual Self. This will be told later as ‘Because of whom all the activities of all beings happen, by whom all these are pervaded, by worshipping HIM through the performance of the duties of ones station in life, man gets the benefits’ (18-46) meaning the very nature of the duties or karmas is worship of the Lord. Even here, by ‘for you the eligibility is only in performing duties and not the fruits thereof’ etc. it is ordained that one should do karma without interest in the fruits. By performing duties in that way, for one who has a steadfast mind which has overcome the confusion of the form of turbulence arising out of the diverse interests in the senses Jnanayoga was told as ‘when he leaves all desires completely’ etc. So the steadfastness in the knowledge of the Individual Self was told for Sankhyas’. For yogis, steadfastness in karmayoga was told. Sankhyaa means buddhi. Those having a mind which has only Atman as the object are saankhyas. Those who are not eligible for that are eligible for karmayoga. They are yogis. The eligibility for jnaana was told for those who do have a steady mind undisturbed by the senses. So there is nothing contradicting here.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+मूलक्कॆ अर्थवु:-अर्जुनन ऎरडु शस्त्रागळ निवारणॆगागि सर्वेश्वरनु मुंदिन श्लोकदिंदारंभिसि हेळुत्तानॆ:- तानु हिंदॆ उपदेशिसिद्दरल्लि एनॊंदू व्यामिश्रविल्लवॆंदु तिळिसलु उपक्रमिसुत्तारॆ. : हे अनघ - ओ दोषरहितनाद अर्जुनने, अदेकॆ हागॆ संबोधनॆ ऎंदरॆ, निन्न वाक्यदल्लि व्यामिश्रविरुवहागॆ तोरिबरुत्तदॆंदु, सरेश्वरन उपदेशदल्लि दोषवन्नॆणिसदॆ, तन्न तिळुवळिकॆयल्ले दोषवन्नु ऒप्पिकॊंडिदुदरिंद इतररल्लि दोषवन्नॆणिसद अनघने ऎंब संबो धनॆयु, नीनु नन्न सदुपदेशवन्नु सरियागि ग्रहिसलिल्लवादुदरिंद निनगॆ इंतह ता उत्पन्नवागिदॆ, परस्पर विरुद्ध मातुगळन्नु आडलिल्लवु ; हिंदॆ हेळि दुदन्ने व्यक्तपडिसुत्तेनॆ सावधानदिंद केळु ऎंदु हेळुवहागॆ हे अनघ ऎंदु वात्सल्यदिंद संबोधिसिरुत्तारॆ. आर्स्टि लोके - नानाविधाधिकारिगळिंद तुंबि रुव ई लोकदल्लि, पुरा - हिंदॆ नानु माडिदुपदेशदल्लि, द्वि विधानिष्ठा - ऎरडु विधगळुळ्ळ निष्ठॆयु, मया - नन्निंद, प्रॊका - चन्नागिये एनॊंदू व्या मिश्रकवकाशविल्लद हागॆये हेळल्पट्टवु. अवु याववॆंदरॆ, सांख्यानां-आत्म तत्व विषयकज्ञान बेकादवरिगॆ, ज्ञानयोगेन निष्ठा - ज्ञानयोगदिंद निष्ठॆ यू, योगिनां - फलसिद्ध सिद्धिगळल्लि समचित्तरागिरुव अधिकारिगळिगॆ, कर्म यो गेन निष्ठा - फलाभि संधिरहितवाद कर्मयोगानुष्ठानवू मया प्रॊ का'- नन्निंद चॆन्नागि हेळल्पट्टवॆंदु अन्वयवु.
+
+भाष्यार्थवु :- हिंदॆ हेळिद उपदेशदल्लू व्यामिश्रविल्लवु. नीनु परस्पर विरुद्धवाद मातन्नु आडिदनॆंदु भाविसिरुत्तीयॆ, एनॊंदू विरोधविल्लवॆंदु व्यक्तवागि तोरिसुत्तेनॆ केळु ऎंदु श्री कृष्ण भगर्वारवरु हेळुत्तारॆ. पू कं - नानु हिंदॆ उपदेशिसिदुदु, त्वया- निन्निंद, न सम्यगवद्भतं-चन्नागि
+
+तिळियल्पडलिल्लवु, स्वल्पवू तिळियले इल्लवॆंदल्लवु, निस्संशयवागि नीनु तिळिय लिल्लवॆंब भाववु.
+</details>
 </details>
 
 
@@ -98,6 +107,11 @@ In this world, full of people with varying degrees of alifications, I have taugh
 अनघ – You are अनघ, one who is free of defects or blemishless, and so are eligible for attaining liberation. Others are only eligible for those works giving lesser fruits (काम्यकर्मs). And for one who is just anagha, the eligibility is only in karmayoga. For those who have gone further (अनघतर) are eligible for jnaana. So Lord Krishna who is a doctor who is संसार-दाह-ज्वर-चिकित्सक and सर्वज्ञ has taught respective means for people in different states.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+पुराहि - हिंदॆयेने, विचित्राधिकारिगळिंद पूर्णवागि रुव, अर्स्ति लोके - ई लोकदल्लि, ज्ञानकर्मगळ विषयवाद, द्विविधा निष्ठा - ऎरडु विधगळुळ्ळ निष्ठॆयु, यथाधिकारं - अहरसरुगळ अधिकारानुगुण वागि, अर्सव - परस्पर विरुद्धार्थगळिंद सेरपेने, मयोक्ता - नन्निंद हेळल्पट्टितु. इल्लि उक्ता अथवा प्रोक्ता ऎंदिष्टे हेळिद्दरे साकागित्तु; मया प्रोक्ता ऎंदु हेळिरुवदरिंद, सर्वज्ञनाद तनगॆ भ्रमॆ, विप्रलंभ, प्रमाद, अश ये मॊदलादवू इल्लदॆ स्पष्टवागि अवरवरुगळ अधिकारानुगुणवागि हितमाड बेकॆंब कुतूहलविरुव मया-नन्निंद, प्रॊका - स्पष्टवागिये हेळल्प ट्टितु.
+</details>
 </details>
 
 न हि सर्वो लौकिकः पुरुषः  
@@ -139,6 +153,11 @@ It is not possible for all people of the world in whom the desire for release ha
 द्विविधा निष्ठा ज्ञानकर्मविषया यथाधिकारम् असंकीर्णा एव मया उक्ता - What was told as प्रोक्ता meaning प्रकर्षेण उक्ता – is explained further. The प्रकर्ष is अधिकार-अनतिलङ्घन – so it is commented as यथाधिकारम्. मया – by ME who knows the difference in capability of respective persons and who is always thinking about their utmost good, who is far from any defect of the nature of confusion or cheating or accidental mistakes or incapability etc. (तत्तद्धितकामेन अस्पृष्ट-भ्रम-विप्रलम्भ-प्रमाद-अशक्तिगन्धेन मया). न हि सर्वो लौकिकः पुरुषः संजातमोक्षाभिलाषः तदानीम् एव ज्ञानयोगाधिकारे प्रभवति, अपि तु अनभिसंहितफलेनकेवलपरमपुरुषाराधनवेषेण अनुष्ठितेन कर्मणा विध्वस्तस्वान्तमलः अव्याकुलेन्द्रियो ज्ञाननिष्ठायाम् अधिकरोति – Even if desire for liberation arises, only those who have got all their impurities of mind destroyed through all the good acts done during hundreds of births are only eligible for jnaanayoga immediately (जन्मान्तरशत-सुचरित-मृदितकल्मषाणाम्). So the applicability of ज्ञान and कर्म is well established for the capable and the incapable. But that does not mean that ज्ञान is never applicable to the incapable. Because if one does निष्कामकर्म with the idea that it is परमपुरुषाराधनरूप, then the all capable(सर्वशक्ति), all knowing(सर्वज्ञ) compassionate (कारुण्यविशिष्ट) Bhagavan will bestow upon such a person the ability to practice ज्ञानयोग (through HIS अनुग्रहरूप-अदृष्ट).
 - 'यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् । स्वकर्मणा तमभ्यर्च्य सिद्धि विन्दति मानवः ॥ (गीता 18।46) इति परमपुरुषाराधनैकवेषता कर्मणां वक्ष्यते ।इहापि 'कर्मण्येवाधिकारस्ते' (गीता 2।47) इत्यादिना अनभिसंहितफलं कर्म अनुष्ठेयं विधाय तेन विषयव्याकुलतारूपमोहाद् उत्तीर्णबुद्धेः 'प्रजहाति यदा कामान्' (गीता 2।55) इत्यादिना ज्ञानयोग उदितः – Having sense organs which easily get disturbed prevents one from getting steadfastness in knowledge of Atman. The sense organs get disturbed thus due to impurities of mind. The impurities themselves are the effects of रजस् and तमस् which are due to the bad deeds done from beginningless time. These impurities should be removed by performing निष्कामकर्म which causes increase in सत्व. And that will lead to शान्ति which further helps one to attain ज्ञाननिष्ठा. So कर्मयोग is that way helpful only as it leads to that kind of शान्ति. These are told in shrutis as धर्मेण पापमपनुदति (तै.महा) etc. Dharma here is वर्णाश्रमधर्म and निष्काम कर्म. विषयव्याकुलतारूपमोहाद् उत्तीर्णबुद्धेः – What was said earlier as ‘यदा ते मोहकलिलं बुद्धिव्य तितरिष्यति’, ‘श्रुतिविप्रतिपन्ना ते यदा स्थास्यति निश्च ला समाधौ अचला बुद्धिः’ etc. is reminded here.
 
+</details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+सरो लौकिक पुरुष - समस्त लोकद जनवू, संजात मोक्षाभि लाषः - मोक्षाभिलाषॆयुंटादवनागलु, तदानीमेव - आ कूडलेने, ज्ञान योगद अधिकारक्कॆ, न प्रभवतिहि समर्थनागुवदिल्लवष्टे ? मोक्षेच्छॆयुंटाद ऒडनॆये आतनु ज्ञाननिष्ठॆगॆ अधिकारियागुवदिल्लवॆंबर्थवु. आतनु कर्मयोग वन्नु अनुष्ठिसिदनंतरवे योग्यनागुत्तानॆंदु हेळुत्तारॆ. नीनु अनघनागि सुकृतियु, कर्मयोगक्कॆ अधिकारियु, अनंतर अनघतर अधिकारियागि ज्ञान योगानुष्ठानक्कॆ नीनु योग्यनागुवॆ ऎंब भाववू सूचितवु. हागादरॆ ऎंत वनु ज्ञाननिष्ठॆगॆ अधिकारि ऎंबुदन्नु तिळिसुत्तारॆ:- अपितु - मत्तेनॆंदरॆ, अनभि संहित फलेन - फलापेक्षॆयिल्लद, केवल परम पुरुषन, आराधन वेषेण – आराधनरूपवागि, अनुषितेन कर्मण - शास्त्र रीत्या माडल्पट्ट कर्मदिंद विध्यस्त, स्वांतमलः - मनस्सिन कामक्रोधादि सर्व मलगळन्नू कळकॊंडव नाद, अव्याकुलेंद्रियः - शब्दादि विषयगळिंद पीडितनागदिरुव इंद्रियग सुळ्ळ पुरुषनीग, ज्ञाननिष्ठायां अधिकरोति - ज्ञान निष्ठॆयल्लि अधिकार हॊंदुवनु. फलक्कॆ आसॆपडदॆ, तानुमाडुव कर्मवु भगवत्यर्थवागि तदारा धन रूपदल्लि माडुत्तेनॆंब भावनॆ इद्दुदादरॆ आतन दुनस्सिन मलवॆल्ला तॊलगु इवॆ. आग कर्मगळिगॆ पावनत्वरूप संस्कारवुंटागुवदरिंद आतनु इंद्रियग ळन्नॆल्ला जयिसि ज्ञाननिष्ठॆगॆ अधिकारियागुत्तानॆ. इदरिंद कर्मयोगाधिकारिये कॊनॆगॆ कष्टदिंद इंद्रियगळन्नॆल्ला जयिसि तन्न सुकृतपरिपाक मूलकवागि, पर मात्मन कृपाद्वारु ज्ञानयोगक्कॆ अधिकारियागुत्तानॆंब भाववु. इदरिंद ज्ञानयोगवु कर्मयोगद मूलकवे अधिकारवन्नु हॊंदबेके विना स्वतंत्र वागि इल्लवॆंबुदु स्पुटवु. अदु हेगॆ ऎंदरॆ ज्ञाननिष्ठॆगॆ विरोधियु व्याकुलें
 </details>
 </details>
 
@@ -196,6 +215,11 @@ Chapter 3, Sloka 4 A doubt arises here; When one gets a desire to attain liberat
 For anyone, if a desire to attain liberation has come, then immediately they will not be able to engage in jnanayoga as it is very difficult is being told.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+द्रियत्ववु ; इदु मनस्सिन मुलगळ मूलक उंटागतक्कद्दु ; ई मनस्सिन मलग ळादरो अनादियागि बंद इन्म परंपरॆगळल्लिन दुष्कर्म मूलक प्राप्तवाद रज मोगुणगळाधिक्यदिंद उंटादवु. इंतह दुष्कर्मदिंदुंटाद रजस्तमोगु णाधिक्य कळॆयबेकादरॆ “कषाये कर्मभिः प ततोज्ञानं प्रवर्तते” ऎंदु हेळिरुवहागॆ कर्मयोगानुष्ठानवन्नु कैकॊंडु परम पुरुषाराधन रूपदल्लि फलाभिसंधियिल्लदॆ कर्मानुष्ठानमाडिदरॆ, आग ज्ञानयोगक्कॆ अधिकारि यागुवनु. हागॆये “धर्मेणपाप मपनुदति” (तै. नारा, ६. ५०) ऎंब श्रुतियु अनभिसंहित फलदिंद अनुषिसल्पट्ट शास्त्रविहित कर्मयोगदिंद परब्रह्म प्राप्तिगॆ आवश्यकवागिरुव उपायानुष्ठानक्कॆ आज्ञवागिरुव अत्मा वलोकनक्कॆ विरोधियाद पापवु तॊलगि ज्ञानउंटागुत्तदॆंदु हेळिरुत्तदॆ. कर्मयोगदल्लि अडगिरुव “यदान, तपव पावनानि मनीषिणां” ऎंदु हेळिरुवहागॆ, ई यज्ञदान तपस्सुगळु ज्ञानोत्पत्तिगॆ प्रतिबंधक पापगळन्नु होगलाडिसुत्तवॆंदु आमूलक पावनानि ऎंदु हेळल्पट्टिवॆ. इद रिंद ज्ञानयोगक्कॆ कर्मयोगद सापेक्षत्ववु स्थापितवु. हीगॆ ज्ञानयोगा धिकारियागि मोक्षवन्नु हॊंदबेकॆंबभिलाषॆयुळ्ळवनिगॆ परम पुरुषाराधन रूप कर्मयोगवू आवश्यकवॆंदु हेळिदुदक्कॆ गीतावाक्य प्रमाणवन्ने मुंदॆ उदाहरिसुत्तारॆ :-भूतानां प्रवृत्ति - चेतनर प्रवृत्तिगळॆल्ला, यतः - याव परमात्मन दॆशॆयिंदलो, सर्वमिदं - ई चिदचित्तुगळिंद कूडिद जगत्तॆल्ला, येन - याव परमात्मनिंद, ततं - व्यापिसल्पट्टिरुत्तदो, तं .
+</details>
 </details>
 
 > यतः प्रवृत्तिर् भूतानां  
@@ -233,6 +257,13 @@ The gist is: Probably Arjuna was thinking that he can start to meditate upon the
 
 By mere not starting of the ordained duties, one will not be able to achieve ज्ञाननिष्ठा that is steadfastness in the meditation of the Individual Self. Not even by giving up the duties which one has started. This is because, such a state of steadfastness is the result of karmayoga – performing duties without desire in fruits. Those who do not engage in such duties without desire in fruits, without performing them as worship of Lord Govinda thereby getting destroyed the endless collection of पापs (sins) which is not destroyed from beginningless time. Such a state of steadfastness needs undisturbed, steady and pure senses and it can only be achieved through karmayoga.
 
+</details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+अंतह सर्वॆश्वरनन्नु, करणा-नित्य नैमित्ति कादि कर्मगळिंद कूडिद कर्मयोगानुष्ठानदिंद, अभ्यर्च्य - आराधिसि, मानवः - मनुष्यनु, परम श्रेयस्सन्नु हॊंदुवनु”, इति - ऎंबदागि, कर्मणां - कर्मगळिगॆ, परम पुरुषाराधक वेषता - परम पुरुषन आराधनॆये मुख्यवाद भाववु, नक्षते - हेळल्पडुत्तदॆ, इहासि - ई संदर्भदल्लियू कूड, “कर्म हैवाधिकारस्तॆ” इत्यादिना - ऎंबिवे मॊदलादवुगळिंद, अनभि संहित फलं कर्म फलापेक्षॆयिल्लद कर्मवु अनुयं - अनुष्ठि सतक्कद्दॆंबुदन्नु, विधाय - विधिसि, तेन - अंतह कर्मानुष्ठानदिंद, विषय व्याकुलता रूपमोहात् - शब्दादि विषयगळिंद व्याकुलता रूप मोहदिंद, उत्तीर्ण
+
+(१) गी, १८, ४६. (२) गी, २. ४७.
 </details>
 </details>
 
@@ -317,6 +348,12 @@ Sankhya means Buddhi and those who are endowed with the Buddhi (intellectual or 
 योगि-शब्द-स्थो योगो ह्य् अत्र कर्म-योगः,  
 +++(इन्-)+++प्रत्ययार्थः सम्बन्धश् चात्र तद्-योग्यता-रूप इत्य् अर्थः।
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+बुद्धः - बिडल्पट्ट बुद्दिगॆ ऎंदरॆ बुद्धियुळ्ळ, अधिकारिगॆ, “प्रजपाति: यदु
+- कार्वा' इत्यादिना'-ऎंबिवे मॊदलादुदरिंद, ज्ञानयोग - ज्ञाननिष्ठॆयु, उनितः- हेळल्पट्टितु. कठश्रुतियल्लि हेगॆ हेळिदॆये हागॆये ई गीतॆयल्लि हेळ ल्पट्टिदॆ. कर्मवाधिकारस्तॆ (५.२.४७) ऎंब श्लोकदल्लि व्यावि वेसल्लदॆ, विशदवागि निनगॆ कर्मदल्लि मात्रवे आधिकारवॆंदु हेळिदनंतर कर्मयोगवु आवश्यकवॆंदु हेळिदुदन्नु अर्जुननु ग्रहिसिरुत्तानॆ: अधिकार उंटॆंदरॆ आ कर्मक्कॆ तानु मात्रवे हेतुवॆंदू, फलक्कू ताने हेतुवॆंदू ऎल्लि तिळियु तानो ऎंदु आलोचिसि, माक र्म फल हेतुभ53 - ऎंदू श्रीकृष्णनु पदे शिसिरुत्तानॆ; आदुदरिंद कर्मयोगद नित्य नैमित्तिक काम्य कर्मगळन्नु अनु ष्ठिसुव संदर्भदल्लि अनभिसंहितफलरूपवागि कर्मवु अनुयवॆंदु हेळु ट्टिरुत्तदॆ. हीगॆ अनुष्ठिसि ई विषय वैराग्य हुट्टि सर्वॆंद्रियोगरतियु वादवनिगेने ज्ञानयोगदल्लि अधिकारवॆंदु हिंदॆ हेळल्पट्टिरुत्तदॆंब “भ ववु. अतः . आ कारणदिंद सांख्यानामेव - यथार्थवाद आत्मज्ञान बेकॆंबुव गेने, नयोगेन स्थिति - ज्ञाननिष्ठॆयल्लि अधिकारवु उत्ता - हेळल्पट्टितु. योगिग गादरो, कर्मयोगदल्लि आधिकारवु.. मुंदॆ सांख्यरु ऎंदरॆ कॆल वरु अर्थ माडिरुवहागॆ कापिल सिद्धांतिगळल्लवु ; अवर सिद्धांतवु इल्लि अप्रस्तुतवू अनुपादेयवू. आदुदरिंद सांख्यरॆंदरॆ यारु ? योगिगळॆंदरॆ यारु ? ऎंबु दन्नु इन्नॊंदुसल विशदवागि तिळिसुत्तारॆ. संख्या ऎंदरॆ बुद्दियु अंतह बुद्दि यिंद, युक्ताः सेरिरुववरु सांख्यरॆंदु हेळिसिकॊळ्ळुत्तारॆ. आ बुद्धियु ऎंथाद्दॆंबुदन्नु तिळिसुत्तारॆ : आदुदरिंद आत्मविषयया बुद्दु संबं धिनः - जीवात्मस्वरूप निश्चयज्ञानदिंद नलकरादवरु सांख्यरु, अ हाकि अदक्कॆ योग्यतॆयिल्लदवरु ऎंदरॆ अशक्तरु कर्मयोगाधिकारिगळु योगिन अवरिगॆ योगिगळॆंदु हॆसरु. (गी, २. ४नॆय तकवन्नु परांबरिसि, श्री कृष्णने योग शब्दक्कॆ अर्थवन्नु हेरुत्तानॆ) विषय व्याकर बुद्धियु कानां - विषयगळिंद व्याकुलि, बुद्धियुळ्ळवनरिगॆ, कर्मयोगदल्लि अधिकारवु, अव्याकुल बुद्दिनांतु. हागॆ एष मगळिंद व्याकुलितवागदॆ बुद्धियुळ्ळवरिग दरो ऎंदरॆ इंद्रियगळन्नु निग्रहिसिदमगा, जिनयोगदल्लि अधिकारवु,
+</details>
 </details>
 
 विषय-व्याकुल-बुद्धि-युक्तानां कर्म-योगे ऽधिकारो  
@@ -355,6 +392,11 @@ The usage of पञ्चमी विभक्ति in अनारम्भ�
 
 those who are trying to give up such कर्मयोग and are trying to start ज्ञानयोग would be just like a person who is trying to build the seventh floor of the seven-storied building before building the ground floor!
 
+</details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+उक्ता - हेळल्पट्टितु ; इति - ऎंदु, विरुद्धं व्यामिश्र॰ - विरुद्धवादुदागि नीनु हेळिद हागॆ व्यामिश्रवागिरुवु, न किंच दभिहितव स्वल्पवू कूड हेळ ल्पडलिल्लवु, ऎंब तात्पर्यवु. ई अर्थवॆल्ला मूलदल्लि ऎल्लिदॆ ऎंदरॆ प्रॊका ऎंबल्लिरुव “प्र” ऎंब उपसर्गदिंद चॆन्नागि हेळल्पट्टितु ऎंदरॆ निनगॆ तोरिद व्यामिश्र मुंताद्दु यावुदू इल्लदॆ हेळल्पट्टितु ऎंब भाववु तोरिबरुत्तदॆ. मया प्रोक्ता ऎंदु हेळिरुवदरिंद, याव याव अधिकारिगॆ याव याव अनु ज्ञानवु युक्तवॆंदु तिळिद मत्तु आ अधिकारिगळिगॆ हेगॆ हितवन्नुंटु माडबेकॆं दिरुव सर्वज्ञनाद नन्निंद ऎंबर्थवु; मत्तु अविद्यागृहीतत्ववेनू तनगिल्लदि रुवदरिंद भ्रम विप्रलंभ प्रमाद आलस्य मॊदलाद दोषगळिल्लदिरुव मया नन्नि॰द हेळल्पट्टितु ऎंदिरुवदरिंद व्याविश्रादिदोषवु तन्न वाक्यक्किल्लदॆ प्रोक्ता ऎंब भाववु. ज्ञानयोगवु श्रेष्ठवादुदागिरुवाग कर्मयोगॊ पदेशवे समंजसवल्लवॆंब पूर्वपक्षक्कॆ समाधानवन्नु हेळुत्तारॆ. मो क्षाभिलाषॆयुं टाद ऒडनॆये ज्ञानयोगवलंबिसलु साध्यवल्लवु. सुकृत परिपाकवु विशेषवागिद्दु पापगळ बहुळ्यविल्लदिरुवदरिगीग बेग ज्ञानयोगदल्लि अधिकार उंटादीतु. आदरॆ साधारणवागि मोक्षॆ कैयुंटादमेलॆ तुंबा कष्टदिंद वैराग्यउंटागि, इंद्रियगळन्नु जयिसि, ज्ञानयोगदल्लि अधिकारवु प्राप्तवागु तदॆ. विषयगळिंद व्याकुलितगळागद अधिकारिगळिगेने ज्ञानयोगदल्लि अधिकार वॆंब तात्पर्यवु. हागॆ विषय व्याकुलतॆयु तॊलगुवदक्कागि, फलाभिसंधिरहित वागि परमात्म प्रीणनक्कागि परमात्माराधन रूपवागि कर्मयोगानुष्ठानवन्नु माडबेकॆंदु हेळल्पट्टितु.
 </details>
 </details>
 </details>

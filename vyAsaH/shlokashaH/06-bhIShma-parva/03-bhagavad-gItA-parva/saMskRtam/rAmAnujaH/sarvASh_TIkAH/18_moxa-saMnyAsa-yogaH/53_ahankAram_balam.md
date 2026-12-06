@@ -54,3 +54,8 @@ Peace=The serenity of bliss accruing from ātma-enjoyment; when a person so char
 
 **Translation:** … giving up the consideration of dhEham (body) to be AthmA (self) and the strength of the impressions which nurture such ahankAram, (and the resulting) pride, greed. anger and relatives, without possessiveness on anything which is not owned by him, only considering self-realisation as enjoyable, one who practices dhyAna yOga will truly be self-realised.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[५१-तमस्य व्याख्या दृश्या।]]
+</details>

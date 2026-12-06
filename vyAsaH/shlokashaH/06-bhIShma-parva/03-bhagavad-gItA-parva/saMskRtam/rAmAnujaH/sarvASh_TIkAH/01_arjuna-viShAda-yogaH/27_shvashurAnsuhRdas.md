@@ -25,3 +25,8 @@ Arjuna saw them all, his own relatives - fathers-in-law and well-wishers, on bot
 
 **Translation:** He also saw his fathers-in-law and well-wishers in both the armies. kunthi’s son arjuna, saw those relatives who are standing (to fight) well.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[२६-तमस्य व्याख्या दृश्या।]]
+</details>

@@ -25,3 +25,8 @@ title = "09 पुण्यो गन्धः"
 
 **Translation:** I am the fragrance in the earth, the light in the fire, the life in all creatures and the penance in those persons who carry out penance.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>

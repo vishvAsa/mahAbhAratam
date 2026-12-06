@@ -63,6 +63,11 @@ So, it cannot be accepted that such Vedas would teach one means which would only
 अर्जुन Hey Arjuna, वेदाः the Vedas are त्रैगुण्य विषयाः addressing those who have abundance of the gunas - satva, rajas and tamas. निस्त्रिगुण्यो भव You do not become one having abundance of the three gunas. निर्द्वन्द्वः Not being under the control of the dualities of samsara, नित्यसत्वस्थः having stayed steadfast in excess of satva guna alone निर्योगक्षेमः not focusing on attaining and protecting the wordly benefits आत्मवान् become one who has known the nature of the individual self, become one who knows जीवात्म वरूप. सर्वतः संप्लुतोदके उदपाने In a waterbed which has water all around यावानर्थः तावान् one needs as much as one has use for it. सर्वेषु वेदेषु In all theh Vedas विजानतः ब्राह्मणस्य for a Brahmin who is knowledgeable यावानर्थः तावान् only the beneficial part is to be used.
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[४६-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 ॥2.45॥ त्रयो गुणाः **त्रैगुण्यं** सत्त्व-रजस्-तमांसि;  

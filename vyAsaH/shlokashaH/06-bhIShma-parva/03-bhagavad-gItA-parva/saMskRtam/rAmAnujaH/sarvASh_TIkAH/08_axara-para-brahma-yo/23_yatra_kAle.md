@@ -316,6 +316,11 @@ Sloka 8.23 8.23 8.23, 24, 24
 भरतर्षभ Hey Respected of the Bharata Vamsha, यत्रकाले In which path shown by the Presiding Gods or Abhimaani Devas of Kaala, प्रयाताः योगिनः the four types of devotees having departed अनावृत्तिम् आवृत्ति च यान्ति attain non-return and retun तं कालं वक्ष्यामि I will teach you about that time. अत्र कालशब्दो मार्गस्य अहःप्रभृति संवत्सरान्त कालाभिमानिदेवताभूयस्तया मार्गोपलक्षणार्थः । यस्मिन् मार्गे प्रयाता योगिनो अनावृत्ति पुण्यकर्माणः च आवृत्ति यान्ति, तं मार्गं वक्ष्यामि इत्यर्थः ।
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[२४-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 अत्र काल-शब्दो मार्गस्याहः-प्रभृति-संवत्सरान्त-कालाभिमानि-देवता-भूयस्तया मार्गोपलक्षणार्थः।

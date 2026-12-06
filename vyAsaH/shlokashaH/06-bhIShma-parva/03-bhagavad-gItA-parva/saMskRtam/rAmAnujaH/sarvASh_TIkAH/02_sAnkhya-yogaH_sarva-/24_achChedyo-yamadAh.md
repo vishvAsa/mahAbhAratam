@@ -27,3 +27,8 @@ Weapons have no power to cut (or inflict wounds on), nor fire power to consume, 
 
 **Translation:** This AthmA cannot be cut, burnt, dissolved and withered; he has pervaded in all insentient entities, eternal, firmly fixed, cannot be moved and ancient.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[२३-तमस्य व्याख्या दृश्या।]]
+</details>

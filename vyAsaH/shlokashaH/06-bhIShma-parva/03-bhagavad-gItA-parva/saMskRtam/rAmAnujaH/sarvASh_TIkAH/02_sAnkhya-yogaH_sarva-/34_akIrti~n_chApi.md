@@ -23,6 +23,11 @@ title = "34 अकीर्तिञ् चापि"
 अपिच Also, भूतानि all beings ते अ याम् अकीᳺत कथयिष्यन्ति will keep telling about your never dieing ill fame संभावितस्य For a respected person च अकीर्तिः such ill fame मरणात् अतिरिच्यते is bigger than death (means worse than death).
 
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[३३-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 न केवलं निरतिशय-सुख-कीर्ति-हानि-मात्रम्।  

@@ -35,3 +35,8 @@ Arjuna continued: “I want to see all those gathered there, who came to please 
 
 **Translation:** (arjuna said thus) Let me see bhIshma, dhrONa et al who are assembled in the battle field and are desirous to fight us to please the evil-minded dhuryOdhana.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[२२-तमस्य व्याख्या दृश्या।]]
+</details>

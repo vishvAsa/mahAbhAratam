@@ -24,3 +24,8 @@ title = "13 ओमित्येकाक्षरम् ब्रह्म"
 
 **Translation:** Restraining all sense organs which are entrances (to emit knowledge), engaging the mind in me who is the akshara purusha in the heart, having attained the state of fixed concentration, reciting praNavam, the main syllable which indicates me, the brahmam, meditating upon me (who is the meaning of that syllable), making his vital air enter (through the sushumnA nerve) in his head, if one gives up his body, he attains return-less (no need to return to samsAram (material realm)) destination of self-realisation which is free from worldly matter.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१२-तमस्य व्याख्या दृश्या।]]
+</details>

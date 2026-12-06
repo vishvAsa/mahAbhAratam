@@ -30,3 +30,8 @@ When race declines, its eternal canons of righteousness (dharma) also do decline
 
 **Translation:** When the race is destroyed, the ancient practices/virtues are destroyed. When the practices/virtues are destroyed, vice takes over the whole race and prevails.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[३९-तमस्य व्याख्या दृश्या।]]
+</details>

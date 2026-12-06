@@ -37,3 +37,8 @@ Arjuna not appreciating the wise counsellings of Bhagavān,—because he was sti
 
 **Translation:** Oh son of kunthI! do not acquire cowardice because that does not befit your nature; Oh destroyer of enemies! arise, giving up the weakness in your mind.
 </details>
+
+<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
